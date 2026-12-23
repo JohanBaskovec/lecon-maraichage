@@ -1,0 +1,60 @@
+title = "Contrôle de connaissances — Le sol vivant"
+intro = "Vérifiez que vous maîtrisez les bases du sol vivant avant de découvrir les outils manuels. Pas de piège : chaque réponse est expliquée immédiatement."
+
+[[questions]]
+kind = "choice"
+id = "sol-q1"
+prompt = "En maraîchage biologique manuel, quel est le rôle principal du maraîcher vis-à-vis du sol ?"
+options = [
+  "Stériliser la terre avant chaque semis pour éliminer tout organisme vivant",
+  "Nourrir et protéger la vie du sol (humus, micro-organismes, vers) qui nourrira ensuite les plantes",
+  "Retourner la terre sur 30 cm chaque automne pour aérer le sous-sol",
+  "Ajouter des engrais minéraux liquides à chaque arrosage"
+]
+correct_index = 1
+explanation = "Un sol vivant fonctionne comme un écosystème : bactéries, champignons et vers de terre transforment la matière organique (compost, paillis) en nutriments assimilables par les racines."
+
+[[questions]]
+kind = "choice"
+id = "sol-q2"
+prompt = "Lors du test du bocal, quelle fraction minérale se dépose en premier, tout au fond, en moins d'une minute ?"
+options = [
+  "L'argile, car ses particules sont très collantes",
+  "L'humus, car il est riche en carbone",
+  "Le sable, car ses grains sont les plus gros et les plus lourds",
+  "Le limon, car il se dissout immédiatement dans l'eau"
+]
+correct_index = 2
+explanation = "La sédimentation classe les particules par masse : le sable (0,05 à 2 mm) tombe en 1 minute, le limon en ~2 heures, et la très fine argile met 24 à 48 heures à se déposer."
+
+[[questions]]
+kind = "boolean"
+id = "sol-q3"
+prompt = "Vrai ou faux : travailler une terre argileuse juste après une grosse pluie est plus facile et meilleur pour sa structure."
+answer = false
+explanation = "Faux ! Travailler une terre gorgée d'eau (surtout argileuse) lisse et compacte les agrégats, formant des mottes dures comme de la brique en séchant. On attend toujours que le sol soit « ressuyé » (la boule s'effrite sous le pouce)."
+
+[[questions]]
+kind = "choice"
+id = "sol-q4"
+prompt = "Que provoque le retournement complet du sol à la bêche par rapport à l'aération à la grelinette ?"
+options = [
+  "Il réduit durablement le nombre de mauvaises herbes en les détruisant toutes",
+  "Il enfouit la vie aérobie de surface et remonte à la lumière des graines d'adventices dormantes",
+  "Il accélère la croissance des filaments de mycélium",
+  "Il empêche la formation d'une croûte de battance"
+]
+correct_index = 1
+explanation = "Le retournement inverse les horizons : les micro-organismes de surface qui ont besoin d'air sont étouffés en profondeur, tandis que les graines d'adventices enfouies retrouvent la lumière et germent massivement."
+
+[[questions]]
+kind = "order"
+id = "sol-q5"
+prompt = "Remettez dans le bon ordre les 4 étapes pour réaliser le test du bocal chez vous :"
+steps = [
+  "Prélever une poignée de terre sous les 3 premiers centimètres, sans cailloux ni herbes",
+  "Remplir le bocal au tiers de terre puis compléter avec de l'eau claire",
+  "Secouer vigoureusement pendant 2 minutes pour bien séparer toutes les particules",
+  "Laisser reposer sans bouger et marquer les dépôts à 1 min (sable), 2 h (limon) puis 24–48 h (argile)"
+]
+explanation = "Un prélèvement propre sous la croûte de surface, un bon brassage puis trois lectures espacées dans le temps donnent une mesure fiable de votre texture minérale."

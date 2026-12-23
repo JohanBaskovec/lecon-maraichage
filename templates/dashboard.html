@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section dashboard-page" id="dashboard-root">
+  <div class="container">
+    <header class="dashboard-header">
+      <div>
+        <p class="eyebrow">Carnet de bord</p>
+        {% match user %}
+          {% when Some with (u) %}
+          <h1>Bonjour {{ u.display_name }}</h1>
+          <p class="section-desc">Votre progression est synchronisée sur votre compte (<code>@{{ u.username }}</code>).</p>
+          {% when None %}
+          <h1>Votre carnet de terrain</h1>
+          <p class="section-desc">Votre avancée est mémorisée automatiquement sur cet appareil. Créez un compte gratuit pour la retrouver partout.</p>
+        {% endmatch %}
+      </div>
+
+      {% if user.is_none() %}
+      <div class="sync-callout">
+        <p><strong>Sauvegarder ma progression ?</strong></p>
+        <p>Vos chapitres lus et scores locaux seront importés automatiquement à la création du compte.</p>
+        <a class="btn btn-primary" href="/compte">Créer un compte / Se connecter</a>
+      </div>
+      {% endif %}
+    </header>
+
+    <div class="stats-row">
+      <div class="stat-box">
+        <span class="stat-label">Chapitres lus</span>
+        <strong class="stat-value" id="dash-read-count">{{ read_count }} / {{ published_count }}</strong>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Ateliers pratiques réussis</span>
+        <strong class="stat-value" id="dash-ex-count">{{ exercises_done }} / {{ exercises_total }}</strong>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Points à réviser</span>
+        <strong class="stat-value" id="dash-missed-count">{{ missed_items.len() }}</strong>
+      </div>
+    </div>
+
+    <section class="dash-section" aria-labelledby="dash-chapters-heading">
+      <h2 id="dash-chapters-heading">Suivi par chapitre</h2>
+      <div class="dash-table-wrap">
+        <table class="dash-table">
+          <thead>
+            <tr>
+              <th>Chapitre</th>
+              <th>Lecture</th>
+              <th>Atelier JS</th>
+              <th>Contrôle</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="dash-chapters-body">
+            {% for row in rows %}
+            <tr data-dash-slug="{{ row.slug }}">
+              <td>
+                <span class="dash-ch-num">{{ row.number }}</span>
+                <strong>{{ row.title }}</strong>
+                <div class="dash-mod-sub">{{ row.module_title }}</div>
+              </td>
+              <td data-dash-read>
+                {% if row.is_read %}
+                  <span class="tag tag-ok">✓ Lu</span>
+                {% else %}
+                  <span class="tag tag-muted">À lire</span>
+                {% endif %}
+              </td>
+              <td data-dash-ex>
+                {% if row.exercise_count == 0 %}
+                  <span class="tag tag-muted">—</span>
+                {% else if row.exercise_done == row.exercise_count %}
+                  <span class="tag tag-ok">✓ {{ row.exercise_done }}/{{ row.exercise_count }}</span>
+                {% else %}
+                  <span class="tag tag-muted">{{ row.exercise_done }}/{{ row.exercise_count }}</span>
+                {% endif %}
+              </td>
+              <td data-dash-quiz>
+                {% match row.quiz_best %}
+                  {% when Some with (score) %}
+                    <span class="tag {% if row.quiz_perfect %}tag-ok{% else %}tag-warn{% endif %}">
+                      {{ score }} / {{ row.quiz_total }} ({{ row.quiz_attempts }} essai{% if row.quiz_attempts > 1 %}s{% endif %})
+                    </span>
+                  {% when None %}
+                    <span class="tag tag-muted">Non passé</span>
+                {% endmatch %}
+              </td>
+              <td class="dash-action">
+                <a class="btn btn-secondary btn-sm" href="/cours/{{ row.slug }}">Ouvrir</a>
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="dash-section" aria-labelledby="dash-review-heading">
+      <h2 id="dash-review-heading">Réviser mes erreurs</h2>
+      <div id="dash-missed-list">
+        {% if missed_items.is_empty() %}
+        <p class="empty-state">Aucune erreur en attente de révision. Dès que vous manquerez une question dans un contrôle, son explication apparaîtra ici pour une révision rapide.</p>
+        {% else %}
+        <div class="review-cards">
+          {% for item in missed_items %}
+          <article class="review-card">
+            <p class="review-chapter">{{ item.chapter_title }}</p>
+            <h3>{{ item.question_prompt }}</h3>
+            <p class="review-explanation">{{ item.explanation }}</p>
+            <a href="/cours/{{ item.chapter_slug }}#controle-connaissances">Refaire le contrôle →</a>
+          </article>
+          {% endfor %}
+        </div>
+        {% endif %}
+      </div>
+    </section>
+
+    <script type="application/json" id="dashboard-catalog">{{ catalog_json|safe }}</script>
+  </div>
+</section>
+{% endblock %}

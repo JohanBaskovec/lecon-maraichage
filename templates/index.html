@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Manuel interactif • Débutant absolu • 100 % manuel</p>
+      <h1>Apprendre le maraîchage bio à la main, <em>depuis la toute première graine.</em></h1>
+      <p class="hero-lead">{{ course_subtitle }}</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/cours/{{ first_chapter_slug }}" id="hero-start-cta">Commencer le chapitre 1.1</a>
+        <a class="btn btn-secondary" href="#programme">Découvrir le programme</a>
+      </div>
+      <dl class="hero-facts">
+        <div>
+          <dt>Zéro prérequis</dt>
+          <dd>Pensé pour qui n'a jamais touché de terre</dd>
+        </div>
+        <div>
+          <dt>Ateliers pratiques</dt>
+          <dd>Simulateurs interactifs &amp; contrôles illustrés</dd>
+        </div>
+        <div>
+          <dt>Accès libre</dt>
+          <dd>Suivi sans compte, ou synchronisé avec un compte</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="hero-visual">
+      <figure class="hero-plate">
+        <img src="/static/img/hero-potager.webp" alt="Aquarelle d'un potager maraîcher biologique cultivé à la main avec planches paillées, légumes et outils traditionnels" width="1344" height="756">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section principles">
+  <div class="container">
+    <div class="principles-grid">
+      <article class="principle">
+        <span class="principle-num">I</span>
+        <h2>Un sol vivant, jamais retourné</h2>
+        <p>Comprendre l'humus, la texture et la vie souterraine pour travailler avec la nature plutôt que contre elle.</p>
+      </article>
+      <article class="principle">
+        <span class="principle-num">II</span>
+        <h2>Six outils manuels bien choisis</h2>
+        <p>Grelinette, râteau, sarcloir oscillant, plantoir, cordeau et arrosoir : silencieux, durables et doux pour le dos.</p>
+      </article>
+      <article class="principle">
+        <span class="principle-num">III</span>
+        <h2>Apprendre en manipulant</h2>
+        <p>Planches naturalistes, simulateurs de terrain et contrôles de connaissances pour ancrer chaque réflexe.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section curriculum" id="programme">
+  <div class="container">
+    <header class="section-header">
+      <div>
+        <p class="eyebrow">Le parcours complet</p>
+        <h2>Programme en 8 modules</h2>
+        <p class="section-desc">
+          {{ published_count }} chapitres pilotes complets sont déjà ouverts (avec planches illustrées, ateliers JS et contrôles de connaissances) sur les {{ total_chapters_count }} chapitres prévus.
+        </p>
+      </div>
+      <div class="progress-pill-box" id="home-progress-summary" data-published-count="{{ published_count }}">
+        <span class="progress-label">Votre avancée</span>
+        <strong id="home-progress-text">{{ read_set.len() }} / {{ published_count }} chapitres lus</strong>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="home-progress-bar" style="width: 0%"></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="modules-list">
+      {% for module in modules %}
+      <section class="module-block" aria-labelledby="mod-{{ module.id }}">
+        <div class="module-head">
+          <span class="module-number">Module {{ module.number }}</span>
+          <div>
+            <h3 id="mod-{{ module.id }}">{{ module.title }}</h3>
+            <p>{{ module.summary }}</p>
+          </div>
+        </div>
+
+        <ol class="chapter-cards">
+          {% for ch in module.chapters %}
+          <li class="chapter-card {% if ch.published %}is-published{% else %}is-upcoming{% endif %}" data-chapter-slug="{{ ch.slug }}">
+            {% if ch.published %}
+            <a class="chapter-link" href="/cours/{{ ch.slug }}">
+              <div class="chapter-meta-row">
+                <span class="chapter-num">Chapitre {{ ch.number }}</span>
+                <span class="chapter-status" data-status-badge="{{ ch.slug }}">
+                  {% if self.is_read(ch.slug.as_str()) %}✓ Lu{% else %}{{ ch.reading_minutes }} min de lecture{% endif %}
+                </span>
+              </div>
+              <h4>{{ ch.title }}</h4>
+              <p>{{ ch.subtitle }}</p>
+              <div class="chapter-footer">
+                <span class="chapter-tags">
+                  {% if !ch.exercises.is_empty() %}Atelier interactif{% endif %}
+                  {% if !ch.exercises.is_empty() && ch.has_quiz %} • {% endif %}
+                  {% if ch.has_quiz %}Contrôle ({{ ch.quiz_question_count }} questions){% endif %}
+                </span>
+                <span class="chapter-arrow" aria-hidden="true">Lire →</span>
+              </div>
+            </a>
+            {% else %}
+            <div class="chapter-upcoming-inner">
+              <div class="chapter-meta-row">
+                <span class="chapter-num">Chapitre {{ ch.number }}</span>
+                <span class="chapter-soon">À venir</span>
+              </div>
+              <h4>{{ ch.title }}</h4>
+              <p>{{ ch.subtitle }}</p>
+            </div>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

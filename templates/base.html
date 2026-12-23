@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ meta_description }}">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-authenticated="{% if user.is_some() %}true{% else %}false{% endif %}">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 25V12"/>
+            <path d="M14 14C14 8.5 18.5 5 24 5c0 5.5-3.5 9.5-10 9z"/>
+            <path d="M14 17C14 12 9.5 9 4 9c0 5 3.5 8 10 8z"/>
+            <path d="M8 25h12"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>L'Atelier du Sol Vivant</strong>
+          <small>Maraîchage bio à la main</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="/" {% if active_nav == "accueil" %}aria-current="page"{% endif %}>Programme</a>
+        <a href="/carnet" {% if active_nav == "carnet" %}aria-current="page"{% endif %}>Carnet de bord</a>
+        {% match user %}
+          {% when Some with (u) %}
+            <div class="nav-user">
+              <a href="/carnet" class="user-chip" title="Connecté en tant que {{ u.username }}">
+                <span class="user-initial" aria-hidden="true">{{ u.display_name.chars().next().unwrap_or('M') }}</span>
+                <span>{{ u.display_name }}</span>
+              </a>
+              <button type="button" class="btn-link" id="logout-btn">Déconnexion</button>
+            </div>
+          {% when None %}
+            <a href="/compte" class="nav-cta" {% if active_nav == "compte" %}aria-current="page"{% endif %}>Compte</a>
+        {% endmatch %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <strong>L'Atelier du Sol Vivant</strong>
+        <p>Cours libre de maraîchage biologique manuel — sans moteur, sans chimie de synthèse, pas à pas.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Programme complet</a>
+        <a href="/carnet">Carnet de bord</a>
+        <a href="/compte">Mon compte</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/static/js/app.js"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

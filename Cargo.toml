@@ -1,0 +1,31 @@
+[package]
+name = "maraichage"
+version = "0.1.0"
+edition = "2021"
+description = "Cours complet de maraîchage bio manuel — application web tout-en-un en Rust"
+
+[dependencies]
+argon2 = "0.5"
+askama = "0.12"
+axum = { version = "0.8", features = ["macros"] }
+axum-extra = { version = "0.10", features = ["cookie"] }
+hex = "0.4"
+include_dir = "0.7"
+mime_guess = "2"
+pulldown-cmark = "0.12"
+rand = "0.8"
+rusqlite = { version = "0.32", features = ["bundled"] }
+rust-embed = "8"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+time = { version = "0.3", features = ["formatting", "macros"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal"] }
+toml = "0.8"
+tower-http = { version = "0.6", features = ["compression-gzip", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[dev-dependencies]
+http-body-util = "0.1"
+tower = { version = "0.5", features = ["util"] }

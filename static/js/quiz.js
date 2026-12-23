@@ -1,0 +1,249 @@
+import { escapeHtml, recordQuizAttempt } from "./app.js";
+
+function deterministicShuffle(steps) {
+  // Reorder steps predictably so they never start already solved.
+  const indexed = steps.map((text, idx) => ({ text, origIdx: idx }));
+  if (indexed.length >= 4) {
+    return [indexed[2], indexed[0], indexed[3], indexed[1], ...indexed.slice(4)];
+  }
+  return indexed.slice().reverse();
+}
+
+function mountQuiz() {
+  const mount = document.getElementById("quiz-mount");
+  const dataEl = document.getElementById("quiz-data");
+  if (!mount || !dataEl) return;
+
+  let quiz;
+  try {
+    quiz = JSON.parse(dataEl.textContent || "null");
+  } catch {
+    return;
+  }
+  if (!quiz || !Array.isArray(quiz.questions) || quiz.questions.length === 0) return;
+
+  const chapterSlug = mount.dataset.chapterSlug;
+  const orderState = new Map();
+
+  function resetOrderState() {
+    orderState.clear();
+    for (const q of quiz.questions) {
+      if (q.kind === "order") {
+        orderState.set(q.id, deterministicShuffle(q.steps));
+      }
+    }
+  }
+
+  function render() {
+    resetOrderState();
+    const questionsHtml = quiz.questions
+      .map((q, idx) => renderQuestion(q, idx))
+      .join("");
+
+    mount.innerHTML = `
+      <div class="quiz-box">
+        <p class="lab-kicker">Validation des acquis</p>
+        <h2 id="quiz-heading">${escapeHtml(quiz.title)}</h2>
+        <p class="quiz-intro">${escapeHtml(quiz.intro)}</p>
+        <form id="quiz-form" novalidate>
+          ${questionsHtml}
+          <div class="quiz-actions">
+            <button type="submit" class="btn btn-primary" id="quiz-submit-btn">Vérifier mes réponses</button>
+            <button type="button" class="btn btn-secondary" id="quiz-reset-btn" hidden>Refaire le contrôle</button>
+          </div>
+          <div id="quiz-summary" hidden></div>
+        </form>
+      </div>
+    `;
+
+    attachOrderListeners();
+    attachFormListeners();
+  }
+
+  function renderQuestion(q, idx) {
+    const num = idx + 1;
+    let body = "";
+
+    if (q.kind === "choice") {
+      body = `<div class="quiz-options">${q.options
+        .map(
+          (opt, i) => `
+          <label class="quiz-option" data-opt-index="${i}">
+            <input type="radio" name="q_${escapeHtml(q.id)}" value="${i}">
+            <span>${escapeHtml(opt)}</span>
+          </label>`
+        )
+        .join("")}</div>`;
+    } else if (q.kind === "boolean") {
+      body = `
+        <div class="quiz-bool-row">
+          <label class="quiz-option" data-bool="true">
+            <input type="radio" name="q_${escapeHtml(q.id)}" value="true">
+            <span>Vrai</span>
+          </label>
+          <label class="quiz-option" data-bool="false">
+            <input type="radio" name="q_${escapeHtml(q.id)}" value="false">
+            <span>Faux</span>
+          </label>
+        </div>`;
+    } else if (q.kind === "order") {
+      const items = orderState.get(q.id) || [];
+      body = `<ol class="order-list" data-order-list="${escapeHtml(q.id)}">${renderOrderItems(
+        q.id,
+        items
+      )}</ol>`;
+    }
+
+    return `
+      <div class="quiz-question" data-question-id="${escapeHtml(q.id)}">
+        <p class="quiz-q-title">${num}. ${escapeHtml(q.prompt)}</p>
+        ${body}
+        <div class="quiz-explanation" data-explanation="${escapeHtml(q.id)}" hidden></div>
+      </div>
+    `;
+  }
+
+  function renderOrderItems(qid, items) {
+    return items
+      .map(
+        (item, idx) => `
+        <li class="order-item">
+          <span class="order-num">${idx + 1}.</span>
+          <span class="order-text">${escapeHtml(item.text)}</span>
+          <span class="order-btns">
+            <button type="button" class="order-move-btn" data-move-up="${escapeHtml(qid)}" data-pos="${idx}" aria-label="Monter l'étape ${idx + 1}" ${idx === 0 ? "disabled" : ""}>↑</button>
+            <button type="button" class="order-move-btn" data-move-down="${escapeHtml(qid)}" data-pos="${idx}" aria-label="Descendre l'étape ${idx + 1}" ${idx === items.length - 1 ? "disabled" : ""}>↓</button>
+          </span>
+        </li>`
+      )
+      .join("");
+  }
+
+  function attachOrderListeners() {
+    mount.addEventListener("click", (e) => {
+      const upBtn = e.target.closest("[data-move-up]");
+      const downBtn = e.target.closest("[data-move-down]");
+      if (!upBtn && !downBtn) return;
+
+      const qid = upBtn ? upBtn.dataset.moveUp : downBtn.dataset.moveDown;
+      const pos = Number((upBtn || downBtn).dataset.pos);
+      const list = orderState.get(qid);
+      if (!list) return;
+
+      const swapWith = upBtn ? pos - 1 : pos + 1;
+      if (swapWith < 0 || swapWith >= list.length) return;
+      [list[pos], list[swapWith]] = [list[swapWith], list[pos]];
+
+      const ol = mount.querySelector(`[data-order-list="${qid}"]`);
+      if (ol) {
+        ol.innerHTML = renderOrderItems(qid, list);
+      }
+    });
+  }
+
+  function attachFormListeners() {
+    const form = document.getElementById("quiz-form");
+    const submitBtn = document.getElementById("quiz-submit-btn");
+    const resetBtn = document.getElementById("quiz-reset-btn");
+    const summaryEl = document.getElementById("quiz-summary");
+    if (!form) return;
+
+    resetBtn?.addEventListener("click", () => {
+      render();
+      mount.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      let score = 0;
+      const total = quiz.questions.length;
+      const missedIds = [];
+
+      for (const q of quiz.questions) {
+        const container = mount.querySelector(`[data-question-id="${q.id}"]`);
+        const expEl = mount.querySelector(`[data-explanation="${q.id}"]`);
+        if (!container || !expEl) continue;
+
+        let isCorrect = false;
+
+        if (q.kind === "choice") {
+          const checked = form.querySelector(`input[name="q_${q.id}"]:checked`);
+          const selected = checked ? Number(checked.value) : -1;
+          isCorrect = selected === q.correct_index;
+
+          container.querySelectorAll(".quiz-option").forEach((lbl) => {
+            const i = Number(lbl.dataset.optIndex);
+            lbl.classList.remove("is-correct", "is-wrong");
+            if (i === q.correct_index) lbl.classList.add("is-correct");
+            else if (i === selected) lbl.classList.add("is-wrong");
+          });
+        } else if (q.kind === "boolean") {
+          const checked = form.querySelector(`input[name="q_${q.id}"]:checked`);
+          const selected = checked ? checked.value === "true" : null;
+          isCorrect = selected === q.answer;
+
+          container.querySelectorAll(".quiz-option").forEach((lbl) => {
+            const val = lbl.dataset.bool === "true";
+            lbl.classList.remove("is-correct", "is-wrong");
+            if (val === q.answer) lbl.classList.add("is-correct");
+            else if (val === selected) lbl.classList.add("is-wrong");
+          });
+        } else if (q.kind === "order") {
+          const list = orderState.get(q.id) || [];
+          isCorrect = list.every((item, idx) => item.origIdx === idx);
+          const ol = container.querySelector(".order-list");
+          if (ol) {
+            ol.querySelectorAll(".order-item").forEach((li, idx) => {
+              li.style.borderColor =
+                list[idx]?.origIdx === idx ? "var(--forest)" : "var(--terracotta)";
+            });
+          }
+        }
+
+        if (isCorrect) {
+          score += 1;
+        } else {
+          missedIds.push(q.id);
+        }
+
+        expEl.hidden = false;
+        expEl.className = `quiz-explanation ${isCorrect ? "is-ok" : "is-err"}`;
+        expEl.innerHTML = `<strong>${isCorrect ? "✓ Bonne réponse." : "✕ À revoir."}</strong> ${escapeHtml(
+          q.explanation
+        )}`;
+      }
+
+      // Disable inputs after submission until reset
+      form.querySelectorAll("input, .order-move-btn").forEach((el) => {
+        el.disabled = true;
+      });
+      if (submitBtn) submitBtn.hidden = true;
+      if (resetBtn) resetBtn.hidden = false;
+
+      if (summaryEl) {
+        const perfect = score === total;
+        summaryEl.hidden = false;
+        summaryEl.className = `quiz-result-banner ${perfect ? "" : "needs-review"}`;
+        summaryEl.innerHTML = perfect
+          ? `<strong>Score parfait : ${score} / ${total} !</strong> Toutes les notions clés de ce chapitre sont acquises.`
+          : `<strong>Résultat : ${score} / ${total}.</strong> Relisez les explications ci-dessus — les questions à consolider sont enregistrées dans votre <a href="/carnet">Carnet de bord</a>.`;
+      }
+
+      const tocScore = document.getElementById("toc-quiz-score");
+      if (tocScore) {
+        tocScore.textContent = `Dernier score : ${score} / ${total}`;
+      }
+
+      try {
+        await recordQuizAttempt(chapterSlug, score, total, missedIds);
+      } catch {
+        // Non-blocking UI feedback even if network temporarily fails
+      }
+    });
+  }
+
+  render();
+}
+
+document.addEventListener("DOMContentLoaded", mountQuiz);

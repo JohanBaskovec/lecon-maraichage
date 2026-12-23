@@ -1,0 +1,334 @@
+import { isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+
+const PRESETS = [
+  { id: "franc", label: "Sol franc (idéal)", sand: 40, silt: 40, clay: 20 },
+  { id: "argile", label: "Terre très argileuse", sand: 20, silt: 25, clay: 55 },
+  { id: "sable", label: "Sol sableux léger", sand: 78, silt: 14, clay: 8 },
+  { id: "limon", label: "Sol limoneux battant", sand: 15, silt: 72, clay: 13 },
+];
+
+function classifySoil(sand, silt, clay) {
+  if (clay >= 40) {
+    return {
+      key: "argileux",
+      name: "Sol argileux (lourd)",
+      desc: "Très riche en réserve d'eau et d'éléments nutritifs, mais collant sous la pluie et long à se réchauffer au printemps.",
+      water: 92,
+      drainage: 24,
+      advice: [
+        "Privilégiez une grelinette à 4 dents (plus maniable que 5 dents en terre lourde).",
+        "Ne travaillez jamais ce sol mouillé : attendez toujours qu'il soit bien ressuyé.",
+        "Apportez du compost mûr en surface et un paillage carboné pour favoriser la vie des vers de terre.",
+      ],
+    };
+  }
+  if (sand >= 70 && clay < 15) {
+    return {
+      key: "sableux",
+      name: "Sol sableux (léger)",
+      desc: "Très facile à travailler et rapide à réchauffer au printemps, mais il laisse filer l'eau et les nutriments comme une passoire.",
+      water: 26,
+      drainage: 95,
+      advice: [
+        "L'humus est votre meilleur allié : apportez du compost bien décomposé chaque saison.",
+        "Paillez généreusement (foin, paille, feuilles mortes) pour freiner l'évaporation estivale.",
+        "Arrosez un peu plus souvent mais sans excès, pour éviter de lessiver les éléments nutritifs.",
+      ],
+    };
+  }
+  if (silt >= 60 && clay < 28) {
+    return {
+      key: "limoneux",
+      name: "Sol limoneux (soyeux mais battant)",
+      desc: "Fertile et très agréable à travailler à la main, mais exposé à la « battance » : la pluie forme une croûte dure s'il reste nu.",
+      water: 70,
+      drainage: 56,
+      advice: [
+        "Gardez la surface couverte en permanence (paillage ou engrais vert) pour amortir les gouttes de pluie.",
+        "Évitez d'affiner la terre en poudre trop fine au râteau avant un orage.",
+        "Un apport régulier de compost renforce la stabilité des petits grumeaux.",
+      ],
+    };
+  }
+  if (clay >= 27 && clay < 40) {
+    return {
+      key: "limono-argileux",
+      name: "Sol argilo-limoneux (fertile et soutenu)",
+      desc: "Excellente réserve d'eau et belle fertilité naturelle ; demande simplement un peu de vigilance sur l'humidité avant de passer la grelinette.",
+      water: 82,
+      drainage: 48,
+      advice: [
+        "Très bon sol pour les légumes gourmands (choux, courges, tomates, poireaux).",
+        "Aérez à la grelinette au printemps sur terre ressuyée et évitez tout piétinement des planches.",
+        "Un paillage fin en été évite les fissures de sécheresse en surface.",
+      ],
+    };
+  }
+  return {
+    key: "franc",
+    name: "Sol franc / équilibré (idéal pour le maraîchage)",
+    desc: "Le meilleur des trois mondes : il garde l'humidité sans asphyxier les racines, se réchauffe vite et se travaille facilement à la main.",
+    water: 74,
+    drainage: 74,
+    advice: [
+      "Idéal pour la quasi-totalité des légumes, des carottes droites aux laitues tendres.",
+      "Entretenez cet équilibre avec 2 à 3 cm de compost mûr par an en surface.",
+      "Une grelinette à 5 dents permet d'aérer vos planches très rapidement sans effort.",
+    ],
+  };
+}
+
+function mountBocalWidget() {
+  const host = document.querySelector('[data-widget="test-bocal"]');
+  if (!host) return;
+
+  // Raw heights in arbitrary units (normalized to 100%)
+  let rawSand = 40;
+  let rawSilt = 40;
+  let rawClay = 20;
+  let visitedFranc = false;
+  let visitedArgile = false;
+  let challengeDone = isExerciseCompletedLocal("test-bocal");
+
+  host.innerHTML = `
+    <div class="lab-header">
+      <div>
+        <p class="lab-kicker">Atelier interactif • Simulateur de sol</p>
+        <h3>Interpréter votre « test du bocal »</h3>
+      </div>
+      <span class="lab-badge ${challengeDone ? "is-done" : ""}" id="bocal-status-badge">
+        ${challengeDone ? "✓ Atelier validé" : "Défi en cours"}
+      </span>
+    </div>
+
+    <div class="bocal-presets" role="group" aria-label="Exemples de sols types">
+      ${PRESETS.map(
+        (p, i) =>
+          `<button type="button" class="preset-btn ${i === 0 ? "is-active" : ""}" data-preset="${p.id}">${p.label}</button>`
+      ).join("")}
+    </div>
+
+    <div class="bocal-grid">
+      <div class="bocal-jar-panel">
+        <svg viewBox="0 0 180 235" width="180" height="235" role="img" aria-label="Bocal de sédimentation animé">
+          <!-- Lid -->
+          <rect x="46" y="10" width="88" height="16" rx="4" fill="#B5AA9A" stroke="#5A4E41" stroke-width="2"/>
+          <rect x="52" y="26" width="76" height="10" fill="#D9CFC0" stroke="#5A4E41" stroke-width="1.6"/>
+          <!-- Jar glass body -->
+          <path d="M 52 36 Q 30 46, 30 68 L 30 202 Q 30 220, 48 220 L 132 220 Q 150 220, 150 202 L 150 68 Q 150 46, 128 36 Z"
+                fill="#F7F3E8" stroke="#5A4E41" stroke-width="2.2"/>
+          <defs>
+            <clipPath id="jar-clip">
+              <path d="M 33 68 L 33 201 Q 33 217, 49 217 L 131 217 Q 147 217, 147 201 L 147 68 Q 147 50, 128 40 L 52 40 Q 33 50, 33 68 Z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#jar-clip)">
+            <!-- Water -->
+            <rect x="30" y="54" width="120" height="166" fill="#E8E1CC"/>
+            <!-- Floating humus flecks -->
+            <ellipse cx="62" cy="59" rx="7" ry="2.2" fill="#4A3726"/>
+            <ellipse cx="96" cy="58" rx="9" ry="2.3" fill="#3E2E1F"/>
+            <ellipse cx="122" cy="60" rx="5" ry="2" fill="#4A3726"/>
+            <!-- Clay layer (top of sediment) -->
+            <rect id="jar-clay" x="30" y="100" width="120" height="24" fill="#9A5438"/>
+            <!-- Silt layer (middle) -->
+            <rect id="jar-silt" x="30" y="124" width="120" height="48" fill="#A68763"/>
+            <!-- Sand layer (bottom) -->
+            <rect id="jar-sand" x="30" y="172" width="120" height="48" fill="#D1B27A"/>
+          </g>
+          <!-- Glass specular shine -->
+          <path d="M 44 68 L 44 198" stroke="rgba(255,255,255,0.65)" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <div class="bocal-legend">
+          <span><i class="bocal-dot" style="background:#9A5438"></i>Argile</span>
+          <span><i class="bocal-dot" style="background:#A68763"></i>Limon</span>
+          <span><i class="bocal-dot" style="background:#D1B27A"></i>Sable</span>
+        </div>
+      </div>
+
+      <div class="bocal-controls">
+        <p style="margin:0;font-size:0.94rem;color:var(--ink-soft);">
+          Déplacez les curseurs selon la hauteur de chaque couche mesurée dans votre bocal (les proportions s'ajustent automatiquement à 100 %) :
+        </p>
+        <div class="slider-row">
+          <label for="slider-sand">
+            <span>Couche du bas — Sable</span>
+            <strong id="val-sand">40 %</strong>
+          </label>
+          <input id="slider-sand" type="range" min="0" max="100" value="40">
+        </div>
+        <div class="slider-row">
+          <label for="slider-silt">
+            <span>Couche du milieu — Limon</span>
+            <strong id="val-silt">40 %</strong>
+          </label>
+          <input id="slider-silt" type="range" min="0" max="100" value="40">
+        </div>
+        <div class="slider-row">
+          <label for="slider-clay">
+            <span>Couche du haut — Argile</span>
+            <strong id="val-clay">20 %</strong>
+          </label>
+          <input id="slider-clay" type="range" min="0" max="100" value="20">
+        </div>
+      </div>
+    </div>
+
+    <div class="bocal-diagnosis">
+      <div>
+        <h4 class="diag-title" id="diag-name"></h4>
+        <p class="diag-desc" id="diag-desc"></p>
+        <div class="gauges">
+          <div class="gauge-item">
+            <span>Rétention d'eau</span>
+            <div class="gauge-bar"><div class="gauge-fill" id="gauge-water"></div></div>
+          </div>
+          <div class="gauge-item">
+            <span>Drainage &amp; aération</span>
+            <div class="gauge-bar"><div class="gauge-fill" id="gauge-drain"></div></div>
+          </div>
+        </div>
+        <ul class="diag-advice" id="diag-advice"></ul>
+      </div>
+
+      <div style="text-align:center;">
+        <svg viewBox="0 0 210 190" width="200" height="180" role="img" aria-label="Triangle simplifié des textures du sol">
+          <!-- Equilateral texture triangle: Top=100% Clay (105,18), BottomLeft=100% Sand (22,162), BottomRight=100% Silt (188,162) -->
+          <polygon points="105,18 22,162 188,162" fill="#FBF8F1" stroke="#5A4E41" stroke-width="1.8"/>
+          <!-- Ideal loam zone highlight -->
+          <polygon points="105,100 68,144 138,144" fill="#DCEBD7" opacity="0.85"/>
+          <!-- Clay top zone line -->
+          <line x1="72" y1="76" x2="138" y2="76" stroke="#C9BAA2" stroke-dasharray="3 3"/>
+          <!-- Labels -->
+          <text x="105" y="13" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9A5438">100 % Argile</text>
+          <text x="24" y="178" text-anchor="start" font-size="10.5" font-weight="700" fill="#8C6D34">Sable</text>
+          <text x="186" y="178" text-anchor="end" font-size="10.5" font-weight="700" fill="#6E573E">Limon</text>
+          <text x="105" y="136" text-anchor="middle" font-size="9.5" font-weight="600" fill="#2F5938">Zone idéale</text>
+          <!-- Crosshair marker -->
+          <circle id="tri-point" cx="105" cy="126" r="6" fill="#A6492E" stroke="#fff" stroke-width="2"/>
+        </svg>
+        <div style="font-size:0.78rem;color:var(--ink-muted);">Triangle des textures</div>
+      </div>
+    </div>
+
+    <div class="bocal-challenge ${challengeDone ? "is-solved" : ""}" id="bocal-challenge-box">
+      <span id="bocal-challenge-text"></span>
+    </div>
+  `;
+
+  const sSand = host.querySelector("#slider-sand");
+  const sSilt = host.querySelector("#slider-silt");
+  const sClay = host.querySelector("#slider-clay");
+
+  function update() {
+    const sum = rawSand + rawSilt + rawClay;
+    const sandPct = sum === 0 ? 34 : Math.round((rawSand / sum) * 100);
+    const siltPct = sum === 0 ? 33 : Math.round((rawSilt / sum) * 100);
+    const clayPct = Math.max(0, 100 - sandPct - siltPct);
+
+    host.querySelector("#val-sand").textContent = `${sandPct} %`;
+    host.querySelector("#val-silt").textContent = `${siltPct} %`;
+    host.querySelector("#val-clay").textContent = `${clayPct} %`;
+
+    // Update SVG jar layers (total sediment height = 128px, bottom at y=218)
+    const totalH = 128;
+    const bottomY = 218;
+    const sandH = (sandPct / 100) * totalH;
+    const siltH = (siltPct / 100) * totalH;
+    const clayH = (clayPct / 100) * totalH;
+
+    const jarSand = host.querySelector("#jar-sand");
+    const jarSilt = host.querySelector("#jar-silt");
+    const jarClay = host.querySelector("#jar-clay");
+
+    jarSand.setAttribute("y", String(bottomY - sandH));
+    jarSand.setAttribute("height", String(sandH + 2));
+
+    jarSilt.setAttribute("y", String(bottomY - sandH - siltH));
+    jarSilt.setAttribute("height", String(siltH + 1));
+
+    jarClay.setAttribute("y", String(bottomY - sandH - siltH - clayH));
+    jarClay.setAttribute("height", String(clayH + 1));
+
+    // Update barycentric coordinate on triangle:
+    // Clay=(105,18), Sand=(22,162), Silt=(188,162)
+    const cx = (clayPct * 105 + sandPct * 22 + siltPct * 188) / 100;
+    const cy = (clayPct * 18 + sandPct * 162 + siltPct * 162) / 100;
+    const pt = host.querySelector("#tri-point");
+    pt.setAttribute("cx", cx.toFixed(1));
+    pt.setAttribute("cy", cy.toFixed(1));
+
+    const diag = classifySoil(sandPct, siltPct, clayPct);
+    host.querySelector("#diag-name").textContent = diag.name;
+    host.querySelector("#diag-desc").textContent = diag.desc;
+    host.querySelector("#gauge-water").style.width = `${diag.water}%`;
+    host.querySelector("#gauge-drain").style.width = `${diag.drainage}%`;
+    host.querySelector("#diag-advice").innerHTML = diag.advice
+      .map((a) => `<li>${a}</li>`)
+      .join("");
+
+    // Track challenge progress (explore both argileux and franc)
+    if (diag.key === "franc") visitedFranc = true;
+    if (diag.key === "argileux") visitedArgile = true;
+
+    const box = host.querySelector("#bocal-challenge-box");
+    const txt = host.querySelector("#bocal-challenge-text");
+    const badge = host.querySelector("#bocal-status-badge");
+
+    if (!challengeDone && visitedFranc && visitedArgile) {
+      challengeDone = true;
+      recordExerciseComplete("test-bocal", { tested: ["franc", "argileux"] });
+    }
+
+    if (challengeDone) {
+      box.classList.add("is-solved");
+      badge.classList.add("is-done");
+      badge.textContent = "✓ Atelier validé";
+      txt.innerHTML =
+        "<strong>✓ Bravo !</strong> Vous savez désormais lire le triangle des textures et adapter vos gestes à la nature de votre terre.";
+    } else {
+      txt.innerHTML = `<strong>Mini-défi pratique :</strong> comparez un <em>sol très argileux</em> (${
+        visitedArgile ? "✓ vu" : "à tester"
+      }) et un <em>sol franc équilibré</em> (${
+        visitedFranc ? "✓ vu" : "à tester"
+      }) pour valider cet atelier.`;
+    }
+  }
+
+  function syncSliders() {
+    sSand.value = String(rawSand);
+    sSilt.value = String(rawSilt);
+    sClay.value = String(rawClay);
+  }
+
+  [
+    [sSand, (v) => (rawSand = v)],
+    [sSilt, (v) => (rawSilt = v)],
+    [sClay, (v) => (rawClay = v)],
+  ].forEach(([el, setter]) => {
+    el.addEventListener("input", () => {
+      setter(Number(el.value));
+      host.querySelectorAll(".preset-btn").forEach((b) => b.classList.remove("is-active"));
+      update();
+    });
+  });
+
+  host.querySelectorAll(".preset-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const p = PRESETS.find((item) => item.id === btn.dataset.preset);
+      if (!p) return;
+      rawSand = p.sand;
+      rawSilt = p.silt;
+      rawClay = p.clay;
+      syncSliders();
+      host.querySelectorAll(".preset-btn").forEach((b) => {
+        b.classList.toggle("is-active", b === btn);
+      });
+      update();
+    });
+  });
+
+  update();
+}
+
+document.addEventListener("DOMContentLoaded", mountBocalWidget);

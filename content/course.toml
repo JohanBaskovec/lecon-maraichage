@@ -1,0 +1,148 @@
+title = "L'Atelier du Sol Vivant"
+subtitle = "Cours complet de maraîchage biologique à la main — pensé pour partir de zéro, sans aucune machine lourde, avec des outils traditionnels."
+
+[[modules]]
+id = "sol-vivant"
+number = 1
+title = "Observer et comprendre le sol vivant"
+summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos pieds : la vie du sol, sa texture, et pourquoi un maraîcher bio ne retourne pas la terre."
+
+  [[modules.chapters]]
+  slug = "le-sol-vivant"
+  number = "1.1"
+  title = "Le sol est vivant (et pourquoi on ne le retourne pas)"
+  subtitle = "Texture minérale, humus, vers de terre, test du bocal interactif et principe de l'aération sans retournement."
+  published = true
+  file = "chapters/01-sol-vivant.md"
+  quiz = "chapters/01-sol-vivant.quiz.toml"
+  cover_image = "sol-vivant-coupe.webp"
+
+    [[modules.chapters.exercises]]
+    id = "test-bocal"
+    title = "Simulateur du test du bocal"
+
+  [[modules.chapters]]
+  slug = "observer-son-terrain"
+  number = "1.2"
+  title = "Observer son terrain : soleil, eau, vent et microclimat"
+  subtitle = "Tracer la course du soleil, repérer les zones humides et choisir le meilleur emplacement pour ses premières planches."
+  published = false
+
+[[modules]]
+id = "outils-manuels"
+number = 2
+title = "Les outils traditionnels & le geste juste"
+summary = "Un petit jeu d'outils bien choisis suffit pour cultiver plusieurs centaines de mètres carrés à la main, sans fatigue inutile."
+
+  [[modules.chapters]]
+  slug = "les-six-outils-manuels"
+  number = "2.1"
+  title = "Les 6 outils indispensables du maraîcher à la main"
+  subtitle = "Grelinette, râteau, sarcloir oscillant, plantoir, cordeau et arrosoir : usages précis, ergonomie du dos et entretien."
+  published = true
+  file = "chapters/02-six-outils.md"
+  quiz = "chapters/02-six-outils.quiz.toml"
+  cover_image = "six-outils-planche.webp"
+
+    [[modules.chapters.exercises]]
+    id = "outils-gestes"
+    title = "Atelier : quel outil pour ce geste ?"
+
+  [[modules.chapters]]
+  slug = "affuter-et-entretenir"
+  number = "2.2"
+  title = "Affûter, nettoyer et faire durer ses outils toute une vie"
+  subtitle = "Lime plate, huile de lin sur les manches en frêne et réflexes de fin de séance."
+  published = false
+
+[[modules]]
+id = "planches-permanentes"
+number = 3
+title = "Créer et préparer ses planches permanentes"
+summary = "Dessiner des planches de 75 à 80 cm de large qu'on ne piétine plus jamais, désherber en douceur et nourrir le sol au compost."
+
+  [[modules.chapters]]
+  slug = "tracer-une-planche"
+  number = "3.1"
+  title = "Passer d'une pelouse à une planche cultivable sans motoculteur"
+  subtitle = "Occultation par bâche ou carton, apport de compost mûr et préparation du lit de semence."
+  published = false
+
+  [[modules.chapters]]
+  slug = "faux-semis"
+  number = "3.2"
+  title = "La technique du faux-semis pour diviser le désherbage par cinq"
+  subtitle = "Faire germer les graines d'adventices avant la culture, puis passer le sarcloir au stade fil blanc."
+  published = false
+
+[[modules]]
+id = "semis-et-plants"
+number = 4
+title = "Graines, semis et repiquage"
+summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semis en pleine terre comme en godets, puis repiquer au jardin."
+
+  [[modules.chapters]]
+  slug = "lire-un-sachet-et-semer"
+  number = "4.1"
+  title = "Décrypter un sachet de graines et réussir son semis direct"
+  subtitle = "Profondeur, espacement, contact terre-graine et arrosage en pluie fine."
+  published = false
+
+  [[modules.chapters]]
+  slug = "semis-en-godets"
+  number = "4.2"
+  title = "Élever ses plants en godets, éclaircir et endurcir"
+  subtitle = "Terreau de semis, lumière, repiquage en mottes et acclimatation avant la mise en terre."
+  published = false
+
+[[modules]]
+id = "rotations-associations"
+number = 5
+title = "Familles botaniques, rotations et associations"
+summary = "Éviter d'épuiser la terre et limiter naturellement les maladies grâce aux grandes familles de légumes et aux engrais verts."
+
+  [[modules.chapters]]
+  slug = "grandes-familles-legumes"
+  number = "5.1"
+  title = "Reconnaître les 7 grandes familles potagères et organiser ses rotations"
+  subtitle = "Solanacées, Brassicacées, Fabacées, Apiacées, Cucurbitacées, Alliacées et Chénopodiacées."
+  published = false
+
+[[modules]]
+id = "eau-et-paillage"
+number = 6
+title = "L'eau, le paillage et l'entretien quotidien"
+summary = "Garder l'humidité dans le sol, protéger la terre du soleil brûlant et arroser moins souvent mais beaucoup plus efficacement."
+
+  [[modules.chapters]]
+  slug = "pailler-et-arroser"
+  number = "6.1"
+  title = "Paillage vivant et arrosage raisonné"
+  subtitle = "Paille, foin, tontes séchées, feuilles mortes : quel paillis pour quel légume, et quand arroser."
+  published = false
+
+[[modules]]
+id = "sante-cultures"
+number = 7
+title = "Santé des cultures : prévention & alliés naturels"
+summary = "Inviter les auxiliaires au potager, poser un filet anti-insectes au bon moment et diagnostiquer sereinement les petits soucis."
+
+  [[modules.chapters]]
+  slug = "auxiliaires-et-prevention"
+  number = "7.1"
+  title = "Reconnaître ses alliés et prévenir les ravageurs en bio"
+  subtitle = "Coccinelles, syrphes, carabes, filets fins, gestion douce des limaces et prévention du mildiou."
+  published = false
+
+[[modules]]
+id = "premiere-saison"
+number = 8
+title = "Planifier sa première année et récolter"
+summary = "Enchaîner des cultures simples du printemps à l'hiver, récolter au meilleur goût et conserver ses légumes."
+
+  [[modules.chapters]]
+  slug = "calendrier-premiere-saison"
+  number = "8.1"
+  title = "Votre premier calendrier de culture mois par mois"
+  subtitle = "Des radis en 25 jours aux courges de garde : construire un plan réaliste dès la première année."
+  published = false

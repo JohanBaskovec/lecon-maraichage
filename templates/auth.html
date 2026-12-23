@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section auth-page">
+  <div class="container auth-container">
+    {% match user %}
+      {% when Some with (u) %}
+      <div class="auth-card">
+        <p class="eyebrow">Session active</p>
+        <h1>Connecté en tant que {{ u.display_name }}</h1>
+        <p class="section-desc">Identifiant : <code>@{{ u.username }}</code></p>
+        <div class="auth-actions-row">
+          <a class="btn btn-primary" href="/carnet">Voir mon carnet de bord</a>
+          <button type="button" class="btn btn-secondary" id="auth-page-logout-btn">Se déconnecter</button>
+        </div>
+      </div>
+      {% when None %}
+      <div class="auth-card">
+        <p class="eyebrow">Carnet personnel</p>
+        <h1>Suivre mon apprentissage</h1>
+        <p class="auth-intro">Créez un compte en 10 secondes (aucun e-mail requis) pour conserver vos chapitres lus, vos ateliers validés et vos scores aux contrôles sur tous vos appareils.</p>
+
+        <div class="auth-tabs" role="tablist" aria-label="Connexion ou inscription">
+          <button type="button" role="tab" id="tab-register" aria-selected="true" class="auth-tab is-active" data-auth-tab="register">Créer un compte</button>
+          <button type="button" role="tab" id="tab-login" aria-selected="false" class="auth-tab" data-auth-tab="login">Se connecter</button>
+        </div>
+
+        <div class="form-alert" id="auth-error" role="alert" hidden></div>
+        <div class="form-notice" id="local-sync-notice" hidden></div>
+
+        <form id="register-form" class="auth-form" novalidate>
+          <div class="field">
+            <label for="reg-username">Nom d'utilisateur</label>
+            <input id="reg-username" name="username" type="text" autocomplete="username" required minlength="3" maxlength="32" placeholder="ex. camille_potager">
+            <small>Lettres sans accent, chiffres, tirets ou underscores (3 à 32 caractères).</small>
+          </div>
+          <div class="field">
+            <label for="reg-display">Prénom ou nom affiché <span class="opt">(optionnel)</span></label>
+            <input id="reg-display" name="display_name" type="text" maxlength="48" placeholder="ex. Camille">
+          </div>
+          <div class="field">
+            <label for="reg-password">Mot de passe</label>
+            <input id="reg-password" name="password" type="password" autocomplete="new-password" required minlength="8" placeholder="8 caractères minimum">
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Créer mon compte</button>
+        </form>
+
+        <form id="login-form" class="auth-form" hidden novalidate>
+          <div class="field">
+            <label for="login-username">Nom d'utilisateur</label>
+            <input id="login-username" name="username" type="text" autocomplete="username" required placeholder="Votre nom d'utilisateur">
+          </div>
+          <div class="field">
+            <label for="login-password">Mot de passe</label>
+            <input id="login-password" name="password" type="password" autocomplete="current-password" required placeholder="Votre mot de passe">
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Se connecter</button>
+        </form>
+      </div>
+    {% endmatch %}
+  </div>
+</section>
+{% endblock %}

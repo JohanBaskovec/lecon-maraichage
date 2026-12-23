@@ -1,0 +1,60 @@
+title = "Contrôle de connaissances — Les outils manuels"
+intro = "Vérifiez que vous associez le bon outil à chaque geste et que vous connaissez les règles d'ergonomie qui protègent votre dos."
+
+[[questions]]
+kind = "choice"
+id = "outils-q1"
+prompt = "Pourquoi un maraîcher bio tend-il un cordeau avant de tracer ses rangs de semis ?"
+options = [
+  "Uniquement pour que le jardin soit plus joli sur les photos",
+  "Parce que des rangs droits permettent ensuite de sarcler très vite entre les lignes sans couper les légumes",
+  "Pour éloigner les oiseaux grâce à la ficelle en jute",
+  "Pour retenir l'eau d'arrosage le long du fil"
+]
+correct_index = 1
+explanation = "Un rang parfaitement rectiligne permet de faire glisser le sarcloir oscillant au ras des jeunes plants en toute confiance, ce qui divise considérablement le temps de désherbage."
+
+[[questions]]
+kind = "choice"
+id = "outils-q2"
+prompt = "Comment doit-on orienter la pomme d'un arrosoir lorsqu'on arrose un semis tout juste fait ?"
+options = [
+  "Retirer la pomme pour verser l'eau plus rapidement directement au goulot",
+  "Diriger les trous verticalement vers le bas au plus près du sol",
+  "Orienter les trous vers le haut pour que l'eau retombe en pluie fine par gravité",
+  "Arroser uniquement avec un tuyau à forte pression"
+]
+correct_index = 2
+explanation = "Trous vers le haut, l'eau décrit un petit arc et retombe doucement en fines gouttelettes : les graines légères restent bien à leur place et la terre ne se tasse pas."
+
+[[questions]]
+kind = "boolean"
+id = "outils-q3"
+prompt = "Vrai ou faux : le sarcloir oscillant est conçu pour arracher de grandes mauvaises herbes déjà hautes de 30 cm et bien enracinées."
+answer = false
+explanation = "Faux ! Le sarcloir oscillant brille en prévention, au stade « fil blanc » ou sur de toutes jeunes plantules de 1 à 3 cm qu'il tranche en surface en quelques secondes."
+
+[[questions]]
+kind = "choice"
+id = "outils-q4"
+prompt = "Quelle est la bonne longueur de manche pour un râteau ou un sarcloir utilisé debout ?"
+options = [
+  "Jusqu'au genou, pour avoir plus de précision près du sol",
+  "Jusqu'à la taille, comme une canne de marche",
+  "Entre l'épaule et le menton, afin de travailler le dos droit",
+  "La longueur n'a aucune importance si l'outil est léger"
+]
+correct_index = 2
+explanation = "Un manche arrivant entre l'épaule et le menton évite de vous courber en avant et protège durablement vos lombaires."
+
+[[questions]]
+kind = "order"
+id = "outils-q5"
+prompt = "Remettez dans le bon ordre les 4 étapes pour préparer une planche à la main avant un semis :"
+steps = [
+  "Aérer le sol sur place à la grelinette en reculant pour ne pas piétiner la planche",
+  "Affiner les mottes et niveler la surface avec le râteau droit",
+  "Tendre le cordeau entre deux piquets pour tracer un sillon bien rectiligne",
+  "Semer, refermer légèrement puis arroser en pluie fine avec l'arrosoir à pomme"
+]
+explanation = "Aérer en profondeur, affiner en surface, aligner au cordeau puis arroser en douceur : c'est la chorégraphie classique de toute mise en culture réussie."

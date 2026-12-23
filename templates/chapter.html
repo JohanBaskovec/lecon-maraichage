@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="chapter-shell" data-chapter-page="{{ chapter.summary.slug }}">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="/">Programme</a>
+      <span aria-hidden="true">/</span>
+      <span>Module {{ chapter.summary.module_number }} — {{ chapter.summary.module_title }}</span>
+    </nav>
+
+    <header class="chapter-hero">
+      <div class="chapter-kicker">
+        <span>Chapitre {{ chapter.summary.number }}</span>
+        <span aria-hidden="true">•</span>
+        <span>{{ chapter.summary.reading_minutes }} min de lecture</span>
+        {% if chapter.summary.has_quiz %}
+        <span aria-hidden="true">•</span>
+        <a href="#controle-connaissances">Contrôle ({{ quiz_total }} questions)</a>
+        {% endif %}
+      </div>
+      <h1>{{ chapter.summary.title }}</h1>
+      <p class="chapter-subtitle">{{ chapter.summary.subtitle }}</p>
+    </header>
+
+    <div class="chapter-layout">
+      <aside class="chapter-toc" aria-label="Sommaire du chapitre">
+        <div class="toc-sticky">
+          <p class="toc-heading">Dans ce chapitre</p>
+          <ol class="toc-list">
+            {% for item in chapter.toc %}
+            <li><a href="#{{ item.id }}">{{ item.text }}</a></li>
+            {% endfor %}
+            {% if chapter.summary.has_quiz %}
+            <li><a href="#controle-connaissances">Contrôle de connaissances</a></li>
+            {% endif %}
+          </ol>
+
+          <div class="toc-progress-card">
+            <p class="toc-status-line" id="toc-read-status">
+              {% if is_read %}✓ Chapitre marqué comme lu{% else %}En cours de lecture{% endif %}
+            </p>
+            {% match quiz_best_score %}
+              {% when Some with (score) %}
+              <p class="toc-quiz-score" id="toc-quiz-score">Meilleur score : {{ score }} / {{ quiz_total }}</p>
+              {% when None %}
+              <p class="toc-quiz-score" id="toc-quiz-score"></p>
+            {% endmatch %}
+          </div>
+        </div>
+      </aside>
+
+      <article class="chapter-article">
+        <div class="prose">
+          {{ chapter.html_body|safe }}
+        </div>
+
+        {% if chapter.summary.has_quiz %}
+        <section class="quiz-section" id="controle-connaissances" aria-labelledby="quiz-heading">
+          <div id="quiz-mount" data-chapter-slug="{{ chapter.summary.slug }}"></div>
+          <script type="application/json" id="quiz-data">{{ chapter.quiz_json|safe }}</script>
+        </section>
+        {% endif %}
+
+        <section class="chapter-completion-bar" aria-label="Validation du chapitre">
+          <div>
+            <h2>Fin du chapitre {{ chapter.summary.number }}</h2>
+            <p id="completion-hint">
+              {% if is_read %}
+                Bravo ! Ce chapitre est enregistré dans votre carnet de bord.
+              {% else %}
+                Une fois la lecture et les exercices terminés, marquez ce chapitre comme lu pour suivre votre progression.
+              {% endif %}
+            </p>
+          </div>
+          <button
+            type="button"
+            id="toggle-read-btn"
+            class="btn {% if is_read %}btn-completed{% else %}btn-primary{% endif %}"
+            data-chapter-slug="{{ chapter.summary.slug }}"
+            data-completed="{% if is_read %}true{% else %}false{% endif %}"
+          >
+            {% if is_read %}✓ Chapitre lu{% else %}Marquer ce chapitre comme lu{% endif %}
+          </button>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Navigation entre chapitres">
+          {% match chapter.prev_slug %}
+            {% when Some with (ps) %}
+            <a class="pager-link pager-prev" href="/cours/{{ ps }}">
+              <span>← Chapitre précédent</span>
+              <strong>{{ chapter.prev_title.as_deref().unwrap_or("") }}</strong>
+            </a>
+            {% when None %}
+            <a class="pager-link pager-prev" href="/">
+              <span>← Retour</span>
+              <strong>Programme du cours</strong>
+            </a>
+          {% endmatch %}
+
+          {% match chapter.next_slug %}
+            {% when Some with (ns) %}
+            <a class="pager-link pager-next" href="/cours/{{ ns }}">
+              <span>Chapitre suivant →</span>
+              <strong>{{ chapter.next_title.as_deref().unwrap_or("") }}</strong>
+            </a>
+            {% when None %}
+            <a class="pager-link pager-next" href="/carnet">
+              <span>Voir ma progression →</span>
+              <strong>Ouvrir mon carnet de bord</strong>
+            </a>
+          {% endmatch %}
+        </nav>
+      </article>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="/static/js/widget-bocal.js"></script>
+<script type="module" src="/static/js/widget-outils.js"></script>
+<script type="module" src="/static/js/quiz.js"></script>
+{% endblock %}
