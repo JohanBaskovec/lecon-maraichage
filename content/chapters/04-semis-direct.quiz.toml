@@ -1,0 +1,60 @@
+title = "Contrôle de connaissances — Graines & semis direct"
+intro = "Vérifiez que vous maîtrisez la lecture d'un sachet de graines, la profondeur de semis, le plombage et l'éclaircissage."
+
+[[questions]]
+kind = "choice"
+id = "semis-q1"
+prompt = "Pourquoi tasse-t-on légèrement la terre (« plombage ») avec le dos du râteau juste après avoir recouvert un semis ?"
+options = [
+  "Pour empêcher complètement l'air d'entrer dans le sol",
+  "Pour mettre la terre en contact intime avec la graine et faire remonter l'humidité par capillarité",
+  "Pour écraser le tégument des graines afin qu'elles germent plus vite",
+  "Pour empêcher les vers de terre de remonter"
+]
+correct_index = 1
+explanation = "Le plombage supprime les poches d'air autour de la graine et rétablit un réseau fin qui amène l'eau jusqu'au micropyle par capillarité."
+
+[[questions]]
+kind = "choice"
+id = "semis-q2"
+prompt = "À quelle profondeur doit-on semer des graines très fines comme la carotte ou la laitue ?"
+options = [
+  "À 4 à 5 cm de profondeur",
+  "Entre 2 et 5 mm (presque en surface, 2 à 3 fois l'épaisseur de la graine)",
+  "À 10 cm pour qu'elles restent au frais",
+  "Exactement la même profondeur que les courges (4 cm)"
+]
+correct_index = 1
+explanation = "Les minuscules graines n'ont presque aucune réserve dans leurs cotylédons : elles doivent rester à 2–5 mm de la surface pour atteindre la lumière avant d'épuiser leur énergie."
+
+[[questions]]
+kind = "boolean"
+id = "semis-q3"
+prompt = "Vrai ou faux : pour une graine de betterave (glomérule), il est tout à fait normal que 2 ou 3 jeunes pousses sortent au même endroit."
+answer = true
+explanation = "Vrai ! Le glomérule de betterave (et de blette) est un fruit sec qui contient naturellement 2 à 4 graines soudées ensemble. On éclaircit ensuite pour ne garder que le plus beau plant."
+
+[[questions]]
+kind = "choice"
+id = "semis-q4"
+prompt = "Pourquoi un semis de carottes échoue-t-il souvent chez les débutants pendant les 2 à 3 premières semaines ?"
+options = [
+  "Parce que les carottes ne germent qu'en hiver",
+  "Parce que leur levée est lente (14 à 21 jours) et qu'un seul après-midi de surface complètement sèche tue les germes naissants",
+  "Parce qu'il faut absolument les planter en pot avant de les repiquer",
+  "Parce qu'elles demandent 5 cm de profondeur"
+]
+correct_index = 1
+explanation = "Les carottes mettent 2 à 3 semaines à lever ; la fine couche de terre superficielle doit rester constamment humide (arrosage fin quotidien si besoin, voire toile de jute posée quelques jours) jusqu'à la sortie des plantules."
+
+[[questions]]
+kind = "order"
+id = "semis-q5"
+prompt = "Remettez dans l'ordre les 4 gestes d'un semis direct réussi en pleine terre :"
+steps = [
+  "Affiner la surface au râteau et tendre le cordeau pour tracer un sillon à la bonne profondeur",
+  "Déposer les graines en semant clair et régulièrement le long du sillon",
+  "Recouvrir de terre fine puis plomber délicatement avec le dos du râteau",
+  "Arroser en pluie douce (pomme vers le haut) et maintenir frais jusqu'à la levée"
+]
+explanation = "Lit de semence fin + cordeau → semis clair → recouvrement & plombage → arrosage fin et régulier : la recette universelle du semis direct !"

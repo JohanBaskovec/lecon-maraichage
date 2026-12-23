@@ -1,0 +1,61 @@
+title = "Contrôle de connaissances — Observer son terrain & microclimats"
+intro = "Vérifiez vos réflexes d'observation du soleil, du vent, du relief et de l'eau avant de dessiner vos premières planches."
+
+[[questions]]
+kind = "choice"
+id = "terrain-q1"
+prompt = "Combien d'heures de soleil direct par jour faut-il au minimum pour que des légumes-fruits (tomates, courgettes, haricots) produisent bien ?"
+options = [
+  "1 à 2 heures suffisent largement",
+  "6 à 8 heures et plus",
+  "Ils préfèrent l'ombre complète toute la journée",
+  "La lumière n'influence pas la production des fruits"
+]
+correct_index = 1
+explanation = "Les légumes-fruits fabriquent beaucoup de sucres pour nourrir leurs fleurs et leurs fruits : ils ont besoin d'au moins 6 à 8 heures de plein soleil direct par jour."
+
+[[questions]]
+kind = "choice"
+id = "terrain-q2"
+prompt = "Pourquoi un potager placé au tout fond d'une cuvette ou d'un vallon gèle-t-il plus souvent qu'à mi-pente ?"
+options = [
+  "Parce que le soleil ne brille jamais dans les vallées",
+  "Parce que l'air froid, plus dense et plus lourd, coule le long des pentes et s'accumule dans les points bas",
+  "Parce que la terre est toujours sableuse en bas de pente",
+  "Parce que les vers de terre refroidissent le sol"
+]
+correct_index = 1
+explanation = "Par nuit claire sans vent, l'air refroidi au contact du sol descend par gravité vers les points bas et forme une « poche de gel ». Une mi-pente exposée au sud reste naturellement plus douce."
+
+[[questions]]
+kind = "boolean"
+id = "terrain-q3"
+prompt = "Vrai ou faux : un mur plein totalement étanche protège les cultures du vent beaucoup plus loin qu'une haie arbustive perméable."
+answer = false
+explanation = "Faux ! Un mur plein crée de violents tourbillons rabattants et ne protège guère au-delà de 3 fois sa hauteur. Une haie perméable à ~50 % freine doucement l'air et abrite le jardin sur 10 à 12 fois sa hauteur."
+
+[[questions]]
+kind = "choice"
+id = "terrain-q4"
+prompt = "Quel type de légumes tire le meilleur parti d'une zone ne recevant que 3 à 5 heures de soleil (mi-ombre légère l'après-midi) ?"
+options = [
+  "Les aubergines et les melons",
+  "Les tomates cerises",
+  "Les laitues, épinards, mâche et persil",
+  "Les courges butternut"
+]
+correct_index = 2
+explanation = "Les légumes-feuilles se contentent de 3 à 5 heures de soleil direct ; une ombre fraîche en plein après-midi d'été limite même leur montée en graine précoce."
+
+[[questions]]
+kind = "choice"
+id = "terrain-q5"
+prompt = "Quel est l'effet d'un mur en pierre exposé plein sud juste derrière une planche de tomates ?"
+options = [
+  "Il refroidit le sol en bloquant la pluie",
+  "Il stocke la chaleur solaire la journée et la restitue la nuit par inertie thermique (+2 à +4 °C)",
+  "Il empêche la photosynthèse des tomates",
+  "Il attire systématiquement les gelées tardives"
+]
+correct_index = 1
+explanation = "La masse minérale du mur accumule l'énergie solaire diurne et la rayonne lentement la nuit, créant un microclimat plus chaud et précoce."

@@ -6,6 +6,9 @@ pub fn render_svg(id: &str) -> Option<&'static str> {
         "complexe-argilo-humique" => Some(COMPLEXE_ARGILO_HUMIQUE),
         "photosynthese-seve" => Some(PHOTOSYNTHESE_SEVE),
         "graine-coupe" => Some(GRAINE_COUPE),
+        "haie-brise-vent" => Some(HAIE_BRISE_VENT),
+        "occultation-chronologie" => Some(OCCULTATION_CHRONOLOGIE),
+        "profondeur-semis-echelle" => Some(PROFONDEUR_SEMIS_ECHELLE),
         _ => None,
     }
 }
@@ -405,4 +408,217 @@ const GRAINE_COUPE: &str = r##"<figure class="diagram-figure" aria-labelledby="s
     </g>
   </svg>
   <figcaption>Schéma 4 — Une graine n'est pas inerte : c'est un embryon en vie ralentie accompagné de son propre stock de nourriture. C'est pourquoi une petite graine (laitue) ne peut jamais être enfouie profondément.</figcaption>
+</figure>"##;
+
+const HAIE_BRISE_VENT: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-vent-title">
+  <svg viewBox="0 0 820 350" role="img" aria-labelledby="svg-vent-title svg-vent-desc" class="edu-svg">
+    <title id="svg-vent-title">Aérodynamique au jardin : mur plein contre haie brise-vent perméable</title>
+    <desc id="svg-vent-desc">Un mur plein dévie brutalement le vent vers le haut et crée des tourbillons violents juste derrière lui. Une haie vive perméable laisse passer environ la moitié de l'air en le freinant, protégeant les cultures sur dix fois sa hauteur.</desc>
+
+    <!-- Top panel: Solid wall -->
+    <rect x="10" y="10" width="800" height="156" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="28" y="36" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#8C3B2B">Mur plein ou palissade étanche : zone de tourbillons</text>
+    <rect x="28" y="128" width="764" height="14" rx="3" fill="#8A6B4D"/>
+    <!-- Wall -->
+    <rect x="220" y="66" width="18" height="62" fill="#A89B87" stroke="#5E5448" stroke-width="1.6"/>
+    <!-- Incoming wind -->
+    <g stroke="#3B7A8C" stroke-width="2.2" fill="none" stroke-linecap="round">
+      <path d="M 48 84 L 195 84"/>
+      <path d="M 48 106 L 195 106"/>
+      <!-- Deflected violently over wall & curling down -->
+      <path d="M 195 84 C 218 50, 260 44, 330 68 C 365 82, 385 112, 435 116 L 760 116"/>
+      <path d="M 195 106 C 215 62, 245 58, 290 88 C 312 104, 286 122, 268 112 C 254 104, 266 90, 282 96" stroke="#B54A35" stroke-dasharray="4 3"/>
+    </g>
+    <text x="120" y="74" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2B5E6E">Vent dominant →</text>
+    <text x="295" y="124" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#8C3B2B">Tourbillons rabattants</text>
+    <text x="610" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#6E5D4F">Protection courte (~3 × hauteur du mur)</text>
+
+    <!-- Bottom panel: Permeable living hedge -->
+    <rect x="10" y="182" width="800" height="158" rx="10" fill="#F7FAF4" stroke="#C7D7BE" stroke-width="1.5"/>
+    <text x="28" y="208" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#2F5938">Haie vive perméable (~50 %) : freinage doux &amp; abri long</text>
+    <rect x="28" y="302" width="764" height="14" rx="3" fill="#6E533B"/>
+    <!-- Hedge -->
+    <ellipse cx="229" cy="264" rx="22" ry="38" fill="#6CA361" stroke="#2F5938" stroke-width="1.8"/>
+    <circle cx="220" cy="248" r="14" fill="#7CB270" opacity="0.7"/>
+    <circle cx="238" cy="262" r="13" fill="#5D9252" opacity="0.7"/>
+    <!-- Smooth filtered wind -->
+    <g stroke="#3B7A8C" stroke-width="2.2" fill="none" stroke-linecap="round">
+      <path d="M 48 256 L 196 256"/>
+      <path d="M 48 278 L 196 278"/>
+      <!-- Filtered gentle air passing through -->
+      <path d="M 200 256 C 240 236, 360 234, 760 252" stroke-width="1.8" opacity="0.75"/>
+      <path d="M 255 278 L 760 278" stroke-dasharray="6 5" stroke-width="1.6" opacity="0.7"/>
+    </g>
+    <!-- Sheltered zone highlight -->
+    <rect x="266" y="284" width="516" height="16" rx="4" fill="#DCEBD7"/>
+    <text x="524" y="296" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.6" font-weight="700" fill="#214128">Zone abritée calme : 10 à 12 × la hauteur H (moins d'évaporation, auxiliaires)</text>
+    <text x="120" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2B5E6E">Vent dominant →</text>
+    <text x="229" y="330" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">Hauteur H</text>
+  </svg>
+  <figcaption>Schéma 5 — Pourquoi une haie arbustive mélangée protège beaucoup mieux et plus loin qu'un mur plein, tout en hébergeant oiseaux et insectes auxiliaires.</figcaption>
+</figure>"##;
+
+const OCCULTATION_CHRONOLOGIE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-occ-title">
+  <svg viewBox="0 0 820 265" role="img" aria-labelledby="svg-occ-title svg-occ-desc" class="edu-svg">
+    <title id="svg-occ-title">Transformer une pelouse en planche permanente en 4 étapes sans motoculteur</title>
+    <desc id="svg-occ-desc">Étape 1 : tonte rase et arrosage. Étape 2 : occultation opaque pendant 6 à 12 semaines. Étape 3 : retrait ou décomposition, apport de compost mûr et grelinette. Étape 4 : planche permanente de 80 cm prête à semer.</desc>
+
+    <rect x="8" y="8" width="804" height="249" rx="12" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="36" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#25201A">D'une pelouse à une planche cultivable sans moteur (chronologie)</text>
+
+    <!-- Step 1 -->
+    <g transform="translate(24,56)">
+      <rect width="176" height="178" rx="9" fill="#FFFDF8" stroke="#DFD5C3" stroke-width="1.4"/>
+      <circle cx="24" cy="24" r="13" fill="#2F5938"/>
+      <text x="24" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#fff">1</text>
+      <text x="46" y="28" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#25201A">Tonte &amp; eau</text>
+      <!-- Visual -->
+      <rect x="16" y="88" width="144" height="28" rx="4" fill="#7D6248"/>
+      <path d="M 24 88 L 28 74 L 34 88 M 48 88 L 52 72 L 58 88 M 82 88 L 86 76 L 92 88 M 118 88 L 122 73 L 128 88" stroke="#5A8F4E" stroke-width="2.2" fill="none"/>
+      <text x="88" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#4E453B">Couper l'herbe très ras</text>
+      <text x="88" y="154" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#4E453B">puis bien arroser le sol</text>
+    </g>
+
+    <!-- Arrow 1->2 -->
+    <path d="M 205 144 L 219 144 M 214 139 L 220 144 L 214 149" fill="none" stroke="#9C8D78" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Step 2 -->
+    <g transform="translate(224,56)">
+      <rect width="176" height="178" rx="9" fill="#FFFDF8" stroke="#DFD5C3" stroke-width="1.4"/>
+      <circle cx="24" cy="24" r="13" fill="#2F5938"/>
+      <text x="24" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#fff">2</text>
+      <text x="46" y="28" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#25201A">Occultation</text>
+      <!-- Visual -->
+      <rect x="16" y="88" width="144" height="28" rx="4" fill="#634B35"/>
+      <rect x="14" y="76" width="148" height="12" rx="3" fill="#C49A62" stroke="#8A6434" stroke-width="1.4"/>
+      <rect x="20" y="68" width="136" height="8" rx="2" fill="#E3C67D"/>
+      <text x="88" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#4E453B">Carton brun + paille</text>
+      <text x="88" y="154" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#4E453B">(ou bâche) 6 à 12 sem.</text>
+    </g>
+
+    <!-- Arrow 2->3 -->
+    <path d="M 405 144 L 419 144 M 414 139 L 420 144 L 414 149" fill="none" stroke="#9C8D78" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Step 3 -->
+    <g transform="translate(424,56)">
+      <rect width="176" height="178" rx="9" fill="#FFFDF8" stroke="#DFD5C3" stroke-width="1.4"/>
+      <circle cx="24" cy="24" r="13" fill="#2F5938"/>
+      <text x="24" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#fff">3</text>
+      <text x="46" y="28" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#25201A">Compost &amp; air</text>
+      <!-- Visual -->
+      <rect x="16" y="88" width="144" height="28" rx="4" fill="#6E533B"/>
+      <rect x="16" y="76" width="144" height="12" rx="3" fill="#3F2E1E"/>
+      <g stroke="#2F5938" stroke-width="2" stroke-linecap="round">
+        <line x1="60" y1="62" x2="60" y2="108"/>
+        <line x1="88" y1="62" x2="88" y2="108"/>
+        <line x1="116" y1="62" x2="116" y2="108"/>
+        <line x1="56" y1="62" x2="120" y2="62" stroke-width="3"/>
+      </g>
+      <text x="88" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#4E453B">3 à 5 cm de compost</text>
+      <text x="88" y="154" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#4E453B">+ 1 passe de grelinette</text>
+    </g>
+
+    <!-- Arrow 3->4 -->
+    <path d="M 605 144 L 619 144 M 614 139 L 620 144 L 614 149" fill="none" stroke="#9C8D78" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Step 4 -->
+    <g transform="translate(624,56)">
+      <rect width="172" height="178" rx="9" fill="#F4F9F2" stroke="#B8D4B2" stroke-width="1.5"/>
+      <circle cx="24" cy="24" r="13" fill="#2F5938"/>
+      <text x="24" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#fff">4</text>
+      <text x="46" y="28" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#214128">Planche prête</text>
+      <!-- Visual -->
+      <path d="M 18 116 L 28 84 L 144 84 L 154 116 Z" fill="#4E3A28"/>
+      <path d="M 54 84 C 48 68, 56 64, 62 74 C 66 64, 74 68, 66 84" fill="#639A58"/>
+      <path d="M 106 84 C 100 68, 108 64, 114 74 C 118 64, 126 68, 118 84" fill="#639A58"/>
+      <text x="86" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#214128">80 cm de large</text>
+      <text x="86" y="154" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#4C634E">jamais piétinée !</text>
+    </g>
+  </svg>
+  <figcaption>Schéma 6 — L'occultation supprime l'herbe par privation de lumière tout en conservant la chaleur, l'humidité et les vers de terre actifs sous la couverture.</figcaption>
+</figure>"##;
+
+const PROFONDEUR_SEMIS_ECHELLE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-semis-title">
+  <svg viewBox="0 0 820 340" role="img" aria-labelledby="svg-semis-title svg-semis-desc" class="edu-svg">
+    <title id="svg-semis-title">Profondeur de semis à l'échelle selon la taille de la graine</title>
+    <desc id="svg-semis-desc">Coupe du sol graduée de 0 à 50 millimètres montrant que la laitue se sème à 3 mm, la carotte à 5 mm, le radis à 10 mm, le haricot à 30 mm et la courge à 40 mm, selon la règle des 2 à 3 fois la taille de la graine.</desc>
+
+    <rect x="8" y="8" width="804" height="324" rx="12" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="17.5" font-weight="700" fill="#25201A">Profondeur de semis : la règle des « 2 à 3 fois la taille de la graine »</text>
+
+    <!-- Sky & Soil -->
+    <rect x="74" y="58" width="714" height="50" fill="#F4F8F2"/>
+    <rect x="74" y="108" width="714" height="178" fill="#7D5E43"/>
+    <line x1="74" y1="108" x2="788" y2="108" stroke="#3F2E1E" stroke-width="2.5"/>
+
+    <!-- Depth scale (0 to 50 mm, 3.2px per mm) -->
+    <g font-family="system-ui, sans-serif" font-size="11" fill="#594F44" text-anchor="end">
+      <line x1="74" y1="108" x2="788" y2="108" stroke="#3F2E1E" stroke-width="1.5"/>
+      <text x="64" y="112" font-weight="700">0 mm</text>
+
+      <line x1="74" y1="140" x2="788" y2="140" stroke="rgba(255,250,240,0.28)" stroke-dasharray="4 4"/>
+      <text x="64" y="144">10 mm</text>
+
+      <line x1="74" y1="172" x2="788" y2="172" stroke="rgba(255,250,240,0.28)" stroke-dasharray="4 4"/>
+      <text x="64" y="176">20 mm</text>
+
+      <line x1="74" y1="204" x2="788" y2="204" stroke="rgba(255,250,240,0.28)" stroke-dasharray="4 4"/>
+      <text x="64" y="208">30 mm</text>
+
+      <line x1="74" y1="236" x2="788" y2="236" stroke="rgba(255,250,240,0.28)" stroke-dasharray="4 4"/>
+      <text x="64" y="240">40 mm</text>
+
+      <line x1="74" y1="268" x2="788" y2="268" stroke="rgba(255,250,240,0.28)" stroke-dasharray="4 4"/>
+      <text x="64" y="272">50 mm</text>
+    </g>
+
+    <!-- 1. Laitue (3 mm -> y=118) -->
+    <g transform="translate(148,0)">
+      <text x="0" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#25201A">Laitue</text>
+      <text x="0" y="96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2F5938">2–3 mm</text>
+      <line x1="0" y1="108" x2="0" y2="117" stroke="#FAF5EB" stroke-width="1.5"/>
+      <ellipse cx="0" cy="118" rx="4" ry="1.8" fill="#2D2A26"/>
+      <text x="0" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#FAF5EB">Presque en surface</text>
+    </g>
+
+    <!-- 2. Carotte (5 mm -> y=124) -->
+    <g transform="translate(284,0)">
+      <text x="0" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#25201A">Carotte</text>
+      <text x="0" y="96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2F5938">5 mm</text>
+      <line x1="0" y1="108" x2="0" y2="124" stroke="#FAF5EB" stroke-width="1.5"/>
+      <ellipse cx="0" cy="124" rx="4.5" ry="2.4" fill="#D5B886" stroke="#5A422E" stroke-width="0.9"/>
+      <text x="0" y="146" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#FAF5EB">Terre très fine</text>
+    </g>
+
+    <!-- 3. Radis (10 mm -> y=140) -->
+    <g transform="translate(422,0)">
+      <text x="0" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#25201A">Radis</text>
+      <text x="0" y="96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2F5938">10 mm (1 cm)</text>
+      <line x1="0" y1="108" x2="0" y2="140" stroke="#FAF5EB" stroke-width="1.5"/>
+      <circle cx="0" cy="140" r="4.5" fill="#B56E4B" stroke="#4D2918" stroke-width="1"/>
+      <text x="0" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#FAF5EB">Levée en 4 jours</text>
+    </g>
+
+    <!-- 4. Haricot (30 mm -> y=204) -->
+    <g transform="translate(566,0)">
+      <text x="0" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#25201A">Haricot</text>
+      <text x="0" y="96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2F5938">25–30 mm</text>
+      <line x1="0" y1="108" x2="0" y2="200" stroke="#FAF5EB" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <ellipse cx="0" cy="204" rx="11" ry="6.5" fill="#8C4233" stroke="#3D1A12" stroke-width="1.3"/>
+      <text x="0" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#FAF5EB">Grosses réserves</text>
+    </g>
+
+    <!-- 5. Courge (40 mm -> y=236) -->
+    <g transform="translate(710,0)">
+      <text x="0" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#25201A">Courge</text>
+      <text x="0" y="96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2F5938">35–40 mm</text>
+      <line x1="0" y1="108" x2="0" y2="232" stroke="#FAF5EB" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <ellipse cx="0" cy="236" rx="13" ry="7.5" fill="#F2E4C2" stroke="#7A6542" stroke-width="1.3"/>
+      <text x="0" y="260" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#FAF5EB">Pointe vers le bas</text>
+    </g>
+
+    <!-- Footer tip -->
+    <text x="410" y="312" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="600" fill="#2F5938">Après recouvrement, on « plombe » au dos du râteau : le contact terre-graine fait remonter l'eau par capillarité.</text>
+  </svg>
+  <figcaption>Schéma 7 — Plus la graine est petite, plus elle doit rester proche de la lumière ; plus elle est grosse, plus elle profite de l'humidité stable en profondeur.</figcaption>
 </figure>"##;

@@ -38,9 +38,16 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
   [[modules.chapters]]
   slug = "observer-son-terrain"
   number = "1.3"
-  title = "Observer son terrain : soleil, eau, vent et microclimat"
-  subtitle = "Tracer la course du soleil, repérer les zones humides et choisir le meilleur emplacement pour ses premières planches."
-  published = false
+  title = "Observer son terrain : soleil, eau, vent et microclimats"
+  subtitle = "Heures de soleil par légume, inertie thermique, poches de gel, haie brise-vent et simulateur d'ensoleillement."
+  published = true
+  file = "chapters/01c-observer-terrain.md"
+  quiz = "chapters/01c-observer-terrain.quiz.toml"
+  cover_image = "course-soleil-potager.webp"
+
+    [[modules.chapters.exercises]]
+    id = "boussole-terrain"
+    title = "Simulateur d'ensoleillement et d'ombres"
 
 [[modules]]
 id = "outils-manuels"
@@ -79,8 +86,15 @@ summary = "Dessiner des planches de 75 à 80 cm de large qu'on ne piétine plus 
   slug = "tracer-une-planche"
   number = "3.1"
   title = "Passer d'une pelouse à une planche cultivable sans motoculteur"
-  subtitle = "Occultation par bâche ou carton, apport de compost mûr et préparation du lit de semence."
-  published = false
+  subtitle = "Planches permanentes de 80 cm, occultation sans moteur, science du compostage (rapport C/N) et mélangeur interactif."
+  published = true
+  file = "chapters/03-planches-compost.md"
+  quiz = "chapters/03-planches-compost.quiz.toml"
+  cover_image = "planche-permanente-coupe.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-compost"
+    title = "Mélangeur scientifique de compost (C/N)"
 
   [[modules.chapters]]
   slug = "faux-semis"
@@ -99,8 +113,15 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
   slug = "lire-un-sachet-et-semer"
   number = "4.1"
   title = "Décrypter un sachet de graines et réussir son semis direct"
-  subtitle = "Profondeur, espacement, contact terre-graine et arrosage en pluie fine."
-  published = false
+  subtitle = "Taille des graines, règle de profondeur, physique du plombage, éclaircissage et atelier interactif de semis."
+  published = true
+  file = "chapters/04-semis-direct.md"
+  quiz = "chapters/04-semis-direct.quiz.toml"
+  cover_image = "semis-ligne-sillon.webp"
+
+    [[modules.chapters.exercises]]
+    id = "sachet-graines"
+    title = "Atelier : décrypter un sachet et semer juste"
 
   [[modules.chapters]]
   slug = "semis-en-godets"

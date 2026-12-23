@@ -86,6 +86,24 @@ async fn pages_and_static_assets_render() {
     assert!(!ch1b.contains("<pre><code>"));
     assert!(ch1b.contains("id=\"quiz-data\""));
 
+    // Chapter 1.3 page (terrain & microclimates)
+    let res = app
+        .clone()
+        .oneshot(
+            Request::get("/cours/observer-son-terrain")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let ch1c = body_text(res).await;
+    assert!(ch1c.contains("data-widget=\"boussole-terrain\""));
+    assert!(ch1c.contains("svg-vent-title"));
+    assert!(ch1c.contains("course-soleil-potager.webp"));
+    assert!(ch1c.contains("poche-gel-pente.webp"));
+    assert!(!ch1c.contains("<pre><code>"));
+
     // Chapter 2.1 page
     let res = app
         .clone()
@@ -105,6 +123,42 @@ async fn pages_and_static_assets_render() {
     assert!(ch2.contains("<rect x=\"10\""));
     assert!(!ch2.contains("<pre><code>"));
 
+    // Chapter 3.1 page (permanent beds & compost)
+    let res = app
+        .clone()
+        .oneshot(
+            Request::get("/cours/tracer-une-planche")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let ch3 = body_text(res).await;
+    assert!(ch3.contains("data-widget=\"atelier-compost\""));
+    assert!(ch3.contains("svg-occ-title"));
+    assert!(ch3.contains("planche-permanente-coupe.webp"));
+    assert!(ch3.contains("tas-compost-couches.webp"));
+    assert!(!ch3.contains("<pre><code>"));
+
+    // Chapter 4.1 page (direct sowing)
+    let res = app
+        .clone()
+        .oneshot(
+            Request::get("/cours/lire-un-sachet-et-semer")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let ch4 = body_text(res).await;
+    assert!(ch4.contains("data-widget=\"sachet-graines\""));
+    assert!(ch4.contains("svg-semis-title"));
+    assert!(ch4.contains("graines-comparaison-taille.webp"));
+    assert!(ch4.contains("semis-ligne-sillon.webp"));
+    assert!(!ch4.contains("<pre><code>"));
+
     // Favicon
     let res = app
         .clone()
@@ -115,13 +169,23 @@ async fn pages_and_static_assets_render() {
 
     // Embedded WebP illustrations
     for img in [
+        "hero-potager.webp",
         "sol-vivant-coupe.webp",
+        "test-bocal-sol.webp",
+        "grelinette-ergonomie.webp",
+        "six-outils-planche.webp",
         "vers-de-terre-familles.webp",
         "reseau-mycorhizes.webp",
         "anatomie-plante-haricot.webp",
         "germination-graine-haricot.webp",
         "sarcloir-fil-blanc.webp",
         "entretien-outils-huile.webp",
+        "course-soleil-potager.webp",
+        "poche-gel-pente.webp",
+        "planche-permanente-coupe.webp",
+        "tas-compost-couches.webp",
+        "graines-comparaison-taille.webp",
+        "semis-ligne-sillon.webp",
     ] {
         let res = app
             .clone()
@@ -242,7 +306,7 @@ async fn auth_and_progress_flow_with_local_sync() {
     assert_eq!(res.status(), StatusCode::OK);
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille"));
-    assert!(dash.contains("2 / 3"));
+    assert!(dash.contains("2 / 6"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("travailler une terre argileuse juste après une grosse pluie"));
 

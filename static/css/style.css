@@ -1199,6 +1199,144 @@ code {
   color: #7c2e19;
 }
 
+/* Compost C/N mixer */
+
+.ing-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.ing-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--rule);
+  background: var(--paper);
+}
+
+.ing-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+}
+
+.ing-meta small {
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+}
+
+.ing-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.14rem 0.48rem;
+  border-radius: 999px;
+}
+
+.ing-pill.is-green {
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+}
+
+.ing-pill.is-brown {
+  background: var(--ochre-tint);
+  color: #7a5410;
+}
+
+.ing-qty {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.ing-num {
+  min-width: 1.4rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Heirloom seed packet workshop */
+
+.sachet-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 1.4rem;
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.seed-packet-card {
+  padding: 1.2rem 1.3rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(180deg, #f6eedb 0%, #efe3c7 100%);
+  border: 1.5px solid #cbb58a;
+  box-shadow: inset 0 0 0 4px rgba(255, 253, 248, 0.45);
+}
+
+.packet-ab {
+  margin: 0 0 0.4rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--forest);
+}
+
+.seed-packet-card h4 {
+  font-size: 1.35rem;
+  margin: 0 0 0.15rem;
+}
+
+.packet-latin {
+  margin: 0 0 0.85rem;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.packet-specs {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  font-size: 0.88rem;
+  border-top: 1px dashed #bfa779;
+  padding-top: 0.75rem;
+}
+
+.packet-specs > div {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  gap: 0.5rem;
+}
+
+.packet-specs dt {
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.packet-specs dd {
+  margin: 0;
+  color: var(--ink);
+}
+
+.select-input {
+  width: 100%;
+  padding: 0.58rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--rule-strong);
+  background: var(--paper);
+  font-family: inherit;
+  font-size: 0.96rem;
+  color: var(--ink);
+}
+
 /* ---------- Quiz Section ---------- */
 
 .quiz-section {
@@ -1854,7 +1992,8 @@ code {
   }
 
   .bocal-grid,
-  .bocal-diagnosis {
+  .bocal-diagnosis,
+  .sachet-grid {
     grid-template-columns: 1fr;
   }
 }

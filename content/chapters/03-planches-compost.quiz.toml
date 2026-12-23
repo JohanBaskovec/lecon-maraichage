@@ -1,0 +1,60 @@
+title = "Contrôle de connaissances — Planches permanentes & compost"
+intro = "Vérifiez que vous maîtrisez l'ergonomie des planches permanentes, le principe de l'occultation et la science du rapport Carbone / Azote au compost."
+
+[[questions]]
+kind = "choice"
+id = "planche-q1"
+prompt = "Pourquoi recommande-t-on une largeur de 75 à 80 cm pour une planche permanente en maraîchage manuel ?"
+options = [
+  "Parce que c'est la largeur d'un tracteur agricole",
+  "Parce qu'elle permet d'atteindre le centre des deux côtés sans jamais marcher sur la terre ni se casser le dos",
+  "Parce que les légumes refusent de pousser sur des planches plus étroites",
+  "Uniquement pour économiser le bois des bordures"
+]
+correct_index = 1
+explanation = "À 75–80 cm de large, chaque moitié mesure 40 cm : on atteint toute la planche depuis les passe-pieds sans jamais piétiner le sol cultivé."
+
+[[questions]]
+kind = "choice"
+id = "planche-q2"
+prompt = "Comment l'occultation (carton + paillage ou bâche opaque) supprime-t-elle une pelouse sans retourner la terre ?"
+options = [
+  "En empoisonnant chimiquement les racines de l'herbe",
+  "En privant l'herbe de lumière : sans photosynthèse, elle épuise ses réserves et se décompose sur place en nourrissant la vie du sol",
+  "En brûlant complètement les vers de terre sous la bâche",
+  "En asséchant totalement le terrain pendant un an"
+]
+correct_index = 1
+explanation = "L'occultation bloque la photosynthèse tout en préservant l'humidité et la chaleur : l'herbe dépérit et les vers de terre digèrent la matière organique directement en place."
+
+[[questions]]
+kind = "boolean"
+id = "planche-q3"
+prompt = "Vrai ou faux : un tas de compost composé uniquement de tontes de gazon fraîches (très riche en azote) se transforme vite en un compost inodore et aéré."
+answer = false
+explanation = "Faux ! Trop d'azote et d'humidité sans matières brunes carbonées (C/N trop bas) tasse le tas, chasse l'oxygène et déclenche une fermentation anaérobie malodorante (ammoniaque / putréfaction)."
+
+[[questions]]
+kind = "choice"
+id = "planche-q4"
+prompt = "Quel est le rapport Carbone / Azote (C/N) idéal pour déclencher une belle montée en température aérobie (55–65 °C) dans un composteur ?"
+options = [
+  "Autour de 5 à 10 (presque uniquement de l'azote)",
+  "Entre 25 et 35 (équilibre matières vertes et matières brunes)",
+  "Au-dessus de 120 (uniquement de la sciure ou du bois sec)",
+  "Le rapport C/N n'a aucun effet sur la température"
+]
+correct_index = 1
+explanation = "Un ratio C/N entre 25 et 35 donne aux bactéries aérobies exactement le bon équilibre entre énergie (carbone), protéines (azote) et porosité à l'air pour chauffer à 55–65 °C."
+
+[[questions]]
+kind = "order"
+id = "planche-q5"
+prompt = "Remettez dans l'ordre les 4 étapes pour créer une planche permanente sur une pelouse sans motoculteur :"
+steps = [
+  "Tondre l'herbe très ras puis arroser copieusement la zone",
+  "Couvrir de cartons bruns sans scotch + paillage (ou bâche opaque) pendant 6 à 12 semaines",
+  "Étaler 3 à 5 cm de compost mûr en surface et passer un coup de grelinette",
+  "Délimiter la planche de 80 cm au cordeau et pailler les passe-pieds autour"
+]
+explanation = "Tonte & eau → occultation opaque → compost & aération verticale → mise en culture sur planche jamais piétinée !"
