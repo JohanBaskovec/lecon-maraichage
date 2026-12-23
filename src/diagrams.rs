@@ -9,6 +9,10 @@ pub fn render_svg(id: &str) -> Option<&'static str> {
         "haie-brise-vent" => Some(HAIE_BRISE_VENT),
         "occultation-chronologie" => Some(OCCULTATION_CHRONOLOGIE),
         "profondeur-semis-echelle" => Some(PROFONDEUR_SEMIS_ECHELLE),
+        "rotation-quatre-ans" => Some(ROTATION_QUATRE_ANS),
+        "paillage-thermique-eau" => Some(PAILLAGE_THERMIQUE_EAU),
+        "equilibre-proie-predateur" => Some(EQUILIBRE_PROIE_PREDATEUR),
+        "calendrier-premiere-annee" => Some(CALENDRIER_PREMIERE_ANNEE),
         _ => None,
     }
 }
@@ -621,4 +625,333 @@ const PROFONDEUR_SEMIS_ECHELLE: &str = r##"<figure class="diagram-figure" aria-l
     <text x="410" y="312" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="600" fill="#2F5938">Après recouvrement, on « plombe » au dos du râteau : le contact terre-graine fait remonter l'eau par capillarité.</text>
   </svg>
   <figcaption>Schéma 7 — Plus la graine est petite, plus elle doit rester proche de la lumière ; plus elle est grosse, plus elle profite de l'humidité stable en profondeur.</figcaption>
+</figure>"##;
+
+const ROTATION_QUATRE_ANS: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-rot-title">
+  <svg viewBox="0 0 820 390" role="img" aria-labelledby="svg-rot-title svg-rot-desc" class="edu-svg">
+    <title id="svg-rot-title">Cycle de rotation des cultures sur 4 ans sur une même planche</title>
+    <desc id="svg-rot-desc">Année 1 : légumes-fruits gourmands sur compost mûr ; Année 2 : légumes-racines sans fumure fraîche ; Année 3 : légumes-feuilles sur compost léger ; Année 4 : légumineuses fixatrices d'azote atmosphérique N2.</desc>
+
+    <rect x="10" y="10" width="800" height="370" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="17.5" font-weight="700" fill="#25201A">Cycle de rotation classique sur 4 ans (sur une même planche)</text>
+
+    <!-- Year 1: Top-Left -->
+    <rect x="34" y="60" width="318" height="106" rx="9" fill="#FDF3EE" stroke="#C97E63" stroke-width="1.6"/>
+    <text x="50" y="85" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#8C3B2B">Année 1 — Légumes-fruits (gourmands)</text>
+    <text x="50" y="107" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#3D2D20">Solanacées &amp; Cucurbitacées</text>
+    <text x="50" y="125" font-family="system-ui, sans-serif" font-size="11" fill="#5E4D3E">Tomate, courgette, courge, aubergine, poivron</text>
+    <text x="50" y="149" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#8C3B2B">Sol : 4 à 5 cm de compost mûr en surface</text>
+
+    <!-- Year 2: Top-Right -->
+    <rect x="468" y="60" width="318" height="106" rx="9" fill="#FBF5E6" stroke="#C9A45C" stroke-width="1.6"/>
+    <text x="484" y="85" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#8B6318">Année 2 — Légumes-racines &amp; bulbes</text>
+    <text x="484" y="107" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#3D2D20">Apiacées, Alliacées, Chénopodiacées</text>
+    <text x="484" y="125" font-family="system-ui, sans-serif" font-size="11" fill="#5E4D3E">Carotte, oignon, ail, échalote, betterave</text>
+    <text x="484" y="149" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#8B6318">Sol : zéro fumure fraîche (racines droites)</text>
+
+    <!-- Year 3: Bottom-Right -->
+    <rect x="468" y="224" width="318" height="106" rx="9" fill="#F1F7EC" stroke="#7DA174" stroke-width="1.6"/>
+    <text x="484" y="249" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#2F5938">Année 3 — Légumes-feuilles</text>
+    <text x="484" y="271" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2D3D2E">Brassicacées &amp; Astéracées</text>
+    <text x="484" y="289" font-family="system-ui, sans-serif" font-size="11" fill="#465947">Chou, laitue, épinard, blette, radis, navet</text>
+    <text x="484" y="313" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">Sol : 2 cm de compost fin + paillis léger</text>
+
+    <!-- Year 4: Bottom-Left -->
+    <rect x="34" y="224" width="318" height="106" rx="9" fill="#EDF4F4" stroke="#5A8C89" stroke-width="1.6"/>
+    <text x="50" y="249" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#2B5E5B">Année 4 — Légumineuses (régénération)</text>
+    <text x="50" y="271" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#243D3B">Fabacées &amp; engrais verts</text>
+    <text x="50" y="289" font-family="system-ui, sans-serif" font-size="11" fill="#3E5C5A">Haricot, petit pois, fève, trèfle incarnat</text>
+    <text x="50" y="313" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2B5E5B">Sol : fixation du N₂ de l'air (+ azote naturel)</text>
+
+    <!-- Arrows connecting the 4 steps clockwise -->
+    <!-- 1 -> 2 -->
+    <line x1="360" y1="113" x2="454" y2="113" stroke="#6E5D4F" stroke-width="2.6"/>
+    <polygon points="462,113 450,106 450,120" fill="#6E5D4F"/>
+    <text x="410" y="102" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#6E5D4F">An 2</text>
+
+    <!-- 2 -> 3 -->
+    <line x1="627" y1="173" x2="627" y2="210" stroke="#6E5D4F" stroke-width="2.6"/>
+    <polygon points="627,218 620,206 634,206" fill="#6E5D4F"/>
+    <text x="642" y="199" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#6E5D4F">An 3</text>
+
+    <!-- 3 -> 4 -->
+    <line x1="460" y1="277" x2="366" y2="277" stroke="#6E5D4F" stroke-width="2.6"/>
+    <polygon points="358,277 370,270 370,284" fill="#6E5D4F"/>
+    <text x="410" y="295" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#6E5D4F">An 4</text>
+
+    <!-- 4 -> 1 -->
+    <line x1="193" y1="217" x2="193" y2="180" stroke="#2F5938" stroke-width="2.6"/>
+    <polygon points="193,172 186,184 200,184" fill="#2F5938"/>
+    <text x="208" y="199" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#2F5938">Retour An 1</text>
+
+    <!-- Center summary pill -->
+    <rect x="332" y="175" width="156" height="40" rx="20" fill="#FFFFFF" stroke="#C7D7BE" stroke-width="1.4"/>
+    <text x="410" y="193" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#2F5938">4 ans d'intervalle</text>
+    <text x="410" y="207" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#5E4D3E">entre deux mêmes familles</text>
+
+    <!-- Bottom summary -->
+    <text x="410" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#2F5938">Chaque famille explore une profondeur et des minéraux différents : les parasites spécialisés ne trouvent plus leur hôte.</text>
+  </svg>
+  <figcaption>Schéma 8 — En faisant tourner 4 grands groupes sur 4 ans, on répartit l'usage des minéraux, on profite de l'azote fixé par les légumineuses et on casse le cycle des maladies du sol.</figcaption>
+</figure>"##;
+
+const PAILLAGE_THERMIQUE_EAU: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-paillis-title">
+  <svg viewBox="0 0 820 380" role="img" aria-labelledby="svg-paillis-title svg-paillis-desc" class="edu-svg">
+    <title id="svg-paillis-title">Effet thermique et hydrique du paillage en plein été comparé à un sol nu</title>
+    <desc id="svg-paillis-desc">À gauche, un sol nu sous un soleil d'été à 32 degrés monte à 42–50 degrés en surface, perd jusqu'à 70 pour cent de son eau par évaporation et forme une croûte dure. À droite, sous 8 cm de paillis végétal, le sol reste à 20–23 degrés, humide, grumeleux et peuplé de vers de terre actifs.</desc>
+
+    <!-- Panels -->
+    <rect x="10" y="10" width="388" height="360" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <rect x="422" y="10" width="388" height="360" rx="10" fill="#F7FAF4" stroke="#C7D7BE" stroke-width="1.5"/>
+
+    <text x="204" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="16.5" font-weight="700" fill="#8C3B2B">Sol nu en plein été (air 32 °C)</text>
+    <text x="616" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="16.5" font-weight="700" fill="#2F5938">Sol paillé (8 cm de foin / paille)</text>
+
+    <!-- LEFT: Sky & hot sun -->
+    <rect x="30" y="54" width="348" height="82" rx="6" fill="#FBF1DD"/>
+    <circle cx="82" cy="84" r="18" fill="#E39B3B"/>
+    <g stroke="#D47E28" stroke-width="2" stroke-linecap="round">
+      <line x1="82" y1="58" x2="82" y2="63"/>
+      <line x1="106" y1="84" x2="112" y2="84"/>
+      <line x1="99" y1="68" x2="104" y2="63"/>
+      <line x1="99" y1="100" x2="104" y2="105"/>
+    </g>
+    <!-- Upward evaporation arrows -->
+    <g stroke="#B54A35" stroke-width="2.2" fill="none" stroke-linecap="round">
+      <path d="M 164 130 Q 158 112 166 96 Q 174 82 166 68"/>
+      <path d="M 224 130 Q 218 112 226 96 Q 234 82 226 68"/>
+      <path d="M 284 130 Q 278 112 286 96 Q 294 82 286 68"/>
+    </g>
+    <polygon points="166,62 161,72 171,72" fill="#B54A35"/>
+    <polygon points="226,62 221,72 231,72" fill="#B54A35"/>
+    <polygon points="286,62 281,72 291,72" fill="#B54A35"/>
+    <text x="336" y="88" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#8C3B2B">Évaporation</text>
+    <text x="336" y="103" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#8C3B2B">intense</text>
+
+    <!-- Bare cracked crust + dry soil -->
+    <rect x="30" y="136" width="348" height="22" fill="#C4A57B"/>
+    <path d="M 86 136 L 94 152 L 88 158 M 192 136 L 186 148 L 196 158 M 298 136 L 306 150 L 300 158" stroke="#6E5238" stroke-width="1.6" fill="none"/>
+    <rect x="30" y="158" width="348" height="148" rx="4" fill="#AE8C64"/>
+
+    <!-- Temp pill left -->
+    <rect x="104" y="168" width="200" height="28" rx="14" fill="#8C3B2B"/>
+    <text x="204" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFF8F0">Surface : 42 à 50 °C</text>
+
+    <text x="48" y="220" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2E2118">• Croûte dure : l'eau ruisselle en surface</text>
+    <text x="48" y="242" font-family="system-ui, sans-serif" font-size="11.5" fill="#2E2118">• Microbes et mycorhizes brûlés en haut</text>
+    <text x="48" y="264" font-family="system-ui, sans-serif" font-size="11.5" fill="#2E2118">• Vers en léthargie à plus de 30 cm</text>
+    <text x="48" y="286" font-family="system-ui, sans-serif" font-size="11.5" fill="#2E2118">• Lumière directe = levée d'herbes folles</text>
+
+    <text x="204" y="332" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#8C3B2B">Perte d'eau rapide • Stress hydrique</text>
+    <text x="204" y="352" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6E5D4F">Oblige à arroser presque chaque soir</text>
+
+    <!-- RIGHT: Sky & buffered sun -->
+    <rect x="442" y="54" width="348" height="66" rx="6" fill="#EEF4EA"/>
+    <circle cx="494" cy="82" r="16" fill="#E39B3B"/>
+    <text x="640" y="80" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2F5938">Rayonnement solaire intercepté</text>
+    <text x="640" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4B664E">Évaporation divisée par 2 à 3</text>
+
+    <!-- Mulch blanket -->
+    <rect x="442" y="120" width="348" height="32" fill="#DEC176" stroke="#B59347" stroke-width="1"/>
+    <g stroke="#9E7E36" stroke-width="1.3" stroke-linecap="round">
+      <line x1="452" y1="128" x2="482" y2="134"/>
+      <line x1="456" y1="143" x2="486" y2="138"/>
+      <line x1="744" y1="129" x2="778" y2="135"/>
+      <line x1="742" y1="144" x2="774" y2="139"/>
+    </g>
+    <rect x="492" y="125" width="248" height="22" rx="11" fill="#F8E9BE" opacity="0.92"/>
+    <text x="616" y="140" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#4A3814">Couverture végétale (8 cm d'air isolant)</text>
+
+    <!-- Dark moist humus soil -->
+    <rect x="442" y="152" width="348" height="154" rx="4" fill="#5D4532"/>
+
+    <!-- Temp pill right -->
+    <rect x="516" y="168" width="200" height="28" rx="14" fill="#2F5938"/>
+    <text x="616" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F5FAF2">Sous paillis : 20 à 23 °C</text>
+
+    <text x="460" y="220" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#FAF5EB">• Terre fraîche, humide et grumeleuse</text>
+    <text x="460" y="242" font-family="system-ui, sans-serif" font-size="11.5" fill="#EFE4D2">• Vers de terre et champignons très actifs</text>
+    <text x="460" y="264" font-family="system-ui, sans-serif" font-size="11.5" fill="#EFE4D2">• Décomposition lente → humus gratuit</text>
+    <text x="460" y="286" font-family="system-ui, sans-serif" font-size="11.5" fill="#EFE4D2">• Obscurité totale = 80 % d'herbes en moins</text>
+
+    <text x="616" y="332" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#2F5938">Réserve d'eau protégée • Sol vivant</text>
+    <text x="616" y="352" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4D5F4F">Un bon arrosage tient 4 à 7 jours</text>
+  </svg>
+  <figcaption>Schéma 9 — Le paillage agit exactement comme la litière d'une forêt : il coupe l'évaporation, amortit les chocs thermiques et nourrit la vie du sol par le dessus.</figcaption>
+</figure>"##;
+
+const EQUILIBRE_PROIE_PREDATEUR: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-eq-title">
+  <svg viewBox="0 0 820 365" role="img" aria-labelledby="svg-eq-title svg-eq-desc" class="edu-svg">
+    <title id="svg-eq-title">Courbe écologique proies et prédateurs au potager</title>
+    <desc id="svg-eq-desc">Les pucerons augmentent d'abord pendant 2 semaines, puis les auxiliaires (coccinelles et syrphes) arrivent avec 10 à 15 jours de décalage et font chuter les pucerons sous le seuil de tolérance de la plante.</desc>
+
+    <rect x="10" y="10" width="800" height="345" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#25201A">Dynamique proies / prédateurs : pourquoi attendre 10 à 15 jours</text>
+
+    <!-- Plot axes -->
+    <line x1="74" y1="68" x2="74" y2="266" stroke="#6E5D4F" stroke-width="1.8"/>
+    <line x1="74" y1="266" x2="776" y2="266" stroke="#6E5D4F" stroke-width="1.8"/>
+    <text x="80" y="72" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#5E4D3E">Effectifs d'insectes</text>
+
+    <!-- Subtle horizontal grid -->
+    <line x1="74" y1="128" x2="776" y2="128" stroke="#E8E0D0" stroke-width="1"/>
+    <line x1="74" y1="196" x2="776" y2="196" stroke="#C9A45C" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+    <!-- X-axis ticks -->
+    <g font-family="system-ui, sans-serif" font-size="11" fill="#5E4D3E" text-anchor="middle">
+      <text x="115" y="284">Sem. 1</text>
+      <text x="230" y="284">Sem. 2</text>
+      <text x="345" y="284">Sem. 3</text>
+      <text x="460" y="284">Sem. 4</text>
+      <text x="575" y="284">Sem. 5</text>
+      <text x="690" y="284">Sem. 6</text>
+    </g>
+
+    <!-- Prey curve (Aphids - terracotta) -->
+    <path d="M 86 254 C 155 248, 210 112, 278 106 C 344 100, 394 218, 466 232 C 540 246, 640 242, 756 244"
+          fill="none" stroke="#B54A35" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="278" cy="106" r="5" fill="#B54A35"/>
+    <text x="220" y="102" text-anchor="end" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#8C3B2B">Pic de pucerons</text>
+
+    <!-- Predator curve (Ladybugs & hoverflies - forest green) -->
+    <path d="M 86 262 C 195 260, 295 232, 378 124 C 440 120, 488 214, 566 236 C 636 252, 700 246, 756 248"
+          fill="none" stroke="#2F5938" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="378" cy="124" r="5" fill="#2F5938"/>
+    <rect x="389" y="96" width="128" height="32" rx="6" fill="#FBF8F1" opacity="0.95"/>
+    <text x="394" y="110" font-family="system-ui, sans-serif" font-size="11.2" font-weight="700" fill="#2F5938">Arrivée des larves</text>
+    <text x="394" y="124" font-family="system-ui, sans-serif" font-size="10.4" fill="#2F5938">(coccinelles, syrphes)</text>
+
+    <!-- Threshold label cleanly on the right, away from curves -->
+    <rect x="524" y="177" width="248" height="17" rx="4" fill="#FBF8F1" opacity="0.95"/>
+    <text x="770" y="189" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#8B6318">Seuil de tolérance (dégâts négligeables)</text>
+
+    <!-- Lag bracket -->
+    <line x1="278" y1="84" x2="378" y2="84" stroke="#6E5D4F" stroke-width="1.6"/>
+    <line x1="278" y1="79" x2="278" y2="89" stroke="#6E5D4F" stroke-width="1.6"/>
+    <line x1="378" y1="79" x2="378" y2="89" stroke="#6E5D4F" stroke-width="1.6"/>
+    <text x="328" y="76" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#4A3F35">Décalage : 10–15 jours</text>
+
+    <!-- Insecticide warning box -->
+    <rect x="526" y="76" width="244" height="96" rx="8" fill="#FDF3EE" stroke="#D19582" stroke-width="1.4"/>
+    <text x="540" y="97" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#8C3B2B">Piège du traitement chimique</text>
+    <text x="540" y="117" font-family="system-ui, sans-serif" font-size="10.8" fill="#3D2D20">• Élimine aussi les auxiliaires</text>
+    <text x="540" y="135" font-family="system-ui, sans-serif" font-size="10.8" fill="#3D2D20">• Les pucerons reviennent 3× plus vite</text>
+    <text x="540" y="153" font-family="system-ui, sans-serif" font-size="10.8" font-weight="600" fill="#8C3B2B">• Sans prédateurs : effet rebond !</text>
+
+    <!-- Legend -->
+    <line x1="150" y1="312" x2="180" y2="312" stroke="#B54A35" stroke-width="3.2"/>
+    <text x="188" y="316" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#3D2D20">Ravageurs (pucerons)</text>
+    <line x1="390" y1="312" x2="420" y2="312" stroke="#2F5938" stroke-width="3.2"/>
+    <text x="428" y="316" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#3D2D20">Auxiliaires (prédateurs naturels)</text>
+
+    <text x="410" y="342" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">Tolérer quelques pucerons au printemps, c'est offrir le repas qui fixe les coccinelles au jardin tout l'été.</text>
+  </svg>
+  <figcaption>Schéma 10 — Les prédateurs arrivent toujours après leurs proies. Agir trop vite avec un insecticide casse cet équilibre et déclenche souvent une pullulation encore plus forte.</figcaption>
+</figure>"##;
+
+const CALENDRIER_PREMIERE_ANNEE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-cal-title">
+  <svg viewBox="0 0 820 390" role="img" aria-labelledby="svg-cal-title svg-cal-desc" class="edu-svg">
+    <title id="svg-cal-title">Calendrier repère de semis et récoltes de première année (mars à novembre)</title>
+    <desc id="svg-cal-desc">Fenêtres de semis ou plantation et de récolte de 8 légumes faciles pour débutants (radis, laitue, petit pois, carotte, haricot nain, courgette, épinard, mâche) de mars à novembre, avec le repère des dernières gelées vers la mi-mai.</desc>
+
+    <rect x="10" y="10" width="800" height="370" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="36" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#25201A">Calendrier repère de 1ʳᵉ année (climat tempéré, pleine terre)</text>
+
+    <!-- Month header strip (9 months: x=160..790, step=70px) -->
+    <rect x="160" y="50" width="630" height="24" rx="4" fill="#F1EADE"/>
+    <g font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#4A3F35" text-anchor="middle">
+      <text x="195" y="66">Mars</text>
+      <text x="265" y="66">Avril</text>
+      <text x="335" y="66">Mai</text>
+      <text x="405" y="66">Juin</text>
+      <text x="475" y="66">Juil.</text>
+      <text x="545" y="66">Août</text>
+      <text x="615" y="66">Sept.</text>
+      <text x="685" y="66">Oct.</text>
+      <text x="755" y="66">Nov.</text>
+    </g>
+
+    <!-- Vertical month gridlines -->
+    <g stroke="#E6DEC9" stroke-width="1">
+      <line x1="160" y1="74" x2="160" y2="322"/>
+      <line x1="230" y1="74" x2="230" y2="322"/>
+      <line x1="300" y1="74" x2="300" y2="322"/>
+      <line x1="370" y1="74" x2="370" y2="322"/>
+      <line x1="440" y1="74" x2="440" y2="322"/>
+      <line x1="510" y1="74" x2="510" y2="322"/>
+      <line x1="580" y1="74" x2="580" y2="322"/>
+      <line x1="650" y1="74" x2="650" y2="322"/>
+      <line x1="720" y1="74" x2="720" y2="322"/>
+      <line x1="790" y1="74" x2="790" y2="322"/>
+    </g>
+
+    <!-- Subtle alternating row bands -->
+    <g fill="#F6F1E6">
+      <rect x="28" y="76" width="762" height="29"/>
+      <rect x="28" y="136" width="762" height="29"/>
+      <rect x="28" y="196" width="762" height="29"/>
+      <rect x="28" y="256" width="762" height="29"/>
+    </g>
+
+    <!-- Crop labels -->
+    <g font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#25201A">
+      <text x="38" y="95">Radis (25 j)</text>
+      <text x="38" y="125">Laitue</text>
+      <text x="38" y="155">Petit pois</text>
+      <text x="38" y="185">Carotte</text>
+      <text x="38" y="215">Haricot nain</text>
+      <text x="38" y="245">Courgette</text>
+      <text x="38" y="275">Épinard</text>
+      <text x="38" y="305">Mâche</text>
+    </g>
+
+    <!-- Bars: top half (#C8963E) = Semis / Plantation, bottom half (#2F5938) = Récolte -->
+    <!-- 1. Radis: Semis Mars->mi-Sept (160..615), Récolte Avril->mi-Oct (225..685) -->
+    <rect x="164" y="80" width="450" height="9" rx="4" fill="#C8963E"/>
+    <rect x="225" y="92" width="460" height="9" rx="4" fill="#2F5938"/>
+
+    <!-- 2. Laitue: Semis/Plant Mars->Août (164..576), Récolte Mai->Oct (290..715) -->
+    <rect x="164" y="110" width="412" height="9" rx="4" fill="#C8963E"/>
+    <rect x="290" y="122" width="425" height="9" rx="4" fill="#2F5938"/>
+
+    <!-- 3. Petit pois: Semis Mars->Avril (164..298), Récolte mi-Mai->mi-Juil (335..480) -->
+    <rect x="164" y="140" width="134" height="9" rx="4" fill="#C8963E"/>
+    <rect x="335" y="152" width="145" height="9" rx="4" fill="#2F5938"/>
+
+    <!-- 4. Carotte: Semis Avril->Juil (234..506), Récolte Juil->Nov (442..784) -->
+    <rect x="234" y="170" width="272" height="9" rx="4" fill="#C8963E"/>
+    <rect x="442" y="182" width="342" height="9" rx="4" fill="#2F5938"/>
+
+    <!-- 5. Haricot nain: Semis mi-Mai->Juil (335..508), Récolte Juil->Sept (455..646) -->
+    <rect x="335" y="200" width="173" height="9" rx="4" fill="#C8963E"/>
+    <rect x="455" y="212" width="191" height="9" rx="4" fill="#2F5938"/>
+
+    <!-- 6. Courgette: Plant/Semis mi-Mai->Juin (335..438), Récolte Juil->Sept (445..646) -->
+    <rect x="335" y="230" width="103" height="9" rx="4" fill="#C8963E"/>
+    <rect x="445" y="242" width="201" height="9" rx="4" fill="#2F5938"/>
+
+    <!-- 7. Épinard: 2 windows (Printemps + Automne) -->
+    <rect x="164" y="260" width="132" height="9" rx="4" fill="#C8963E"/>
+    <rect x="284" y="272" width="146" height="9" rx="4" fill="#2F5938"/>
+    <rect x="514" y="260" width="132" height="9" rx="4" fill="#C8963E"/>
+    <rect x="640" y="272" width="144" height="9" rx="4" fill="#2F5938"/>
+
+    <!-- 8. Mâche: Semis Août->Sept (514..646), Récolte Oct->Nov+ (652..784) -->
+    <rect x="514" y="290" width="132" height="9" rx="4" fill="#C8963E"/>
+    <rect x="652" y="302" width="132" height="9" rx="4" fill="#2F5938"/>
+
+    <!-- Mid-May frost line (Saints de Glace) -->
+    <line x1="335" y1="74" x2="335" y2="322" stroke="#B54A35" stroke-width="1.8" stroke-dasharray="5 4"/>
+
+    <!-- Legend -->
+    <rect x="68" y="341" width="22" height="10" rx="4" fill="#C8963E"/>
+    <text x="98" y="350" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#3D2D20">Semis ou plantation</text>
+
+    <rect x="266" y="341" width="22" height="10" rx="4" fill="#2F5938"/>
+    <text x="296" y="350" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#3D2D20">Récoltes</text>
+
+    <line x1="406" y1="346" x2="432" y2="346" stroke="#B54A35" stroke-width="2" stroke-dasharray="5 3"/>
+    <text x="440" y="350" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#8C3B2B">Fin des gelées (~15 mai : cultures frileuses après)</text>
+  </svg>
+  <figcaption>Schéma 11 — Dès le mois de mars on sème les cultures résistantes au frais (radis, pois, épinard), puis après les dernières gelées on installe haricots et courgettes, et dès août on prépare déjà l'hiver.</figcaption>
 </figure>"##;

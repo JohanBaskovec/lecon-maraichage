@@ -1,0 +1,60 @@
+title = "Contrôle de connaissances — Paillage vivant & arrosage raisonné"
+intro = "Vérifiez que vous maîtrisez les effets thermiques et hydriques du paillage, le choix des matériaux et les règles d'un arrosage vraiment efficace."
+
+[[questions]]
+kind = "choice"
+id = "eau-q1"
+prompt = "En plein été (air à 32 °C), quel écart de température observe-t-on couramment en surface entre un sol nu et un sol couvert de 8 cm de paillis ?"
+options = [
+  "Aucune différence, les deux restent exactement à 32 °C",
+  "Le sol nu peut grimper à 42–50 °C alors que le sol paillé reste frais autour de 20–23 °C",
+  "Le paillis chauffe le sol jusqu'à 60 °C et cuit les racines",
+  "Le sol nu est toujours plus froid que le sol paillé"
+]
+correct_index = 1
+explanation = "La couche d'air piégée dans un paillis végétal agit comme un isolant thermique puissant : elle protège les racines, les vers de terre et les micro-organismes des brûlures estivales."
+
+[[questions]]
+kind = "choice"
+id = "eau-q2"
+prompt = "Pour des tomates ou des courgettes déjà bien installées en été, quelle stratégie d'arrosage forme les racines les plus profondes et résistantes ?"
+options = [
+  "Un petit filet de 2 minutes tous les soirs sur les feuilles",
+  "Des arrosages copieux (10–15 L/m²) et espacés (tous les 3 à 5 jours) versés lentement au pied, sous paillis",
+  "Arroser uniquement à midi en plein soleil pour réchauffer l'eau",
+  "Ne jamais pailler pour mieux voir si la terre craquelle"
+]
+correct_index = 1
+explanation = "Un arrosage copieux humecte le sol en profondeur (15–20 cm), ce qui invite les racines à plonger loin de la surface chaude, tandis que le paillis conserve cette réserve plusieurs jours."
+
+[[questions]]
+kind = "boolean"
+id = "eau-q3"
+prompt = "Vrai ou faux : on peut étaler directement 15 cm de tontes de gazon fraîches et humides au pied des légumes sans les faire sécher."
+answer = false
+explanation = "Faux ! Une couche épaisse de tontes fraîches riches en azote s'agglomère, manque d'oxygène, chauffe et fermente en une croûte anaérobie qui étouffe les plants. Il faut toujours les faire faner 24–48 h et les poser en couches fines (2–3 cm)."
+
+[[questions]]
+kind = "choice"
+id = "eau-q4"
+prompt = "Pourquoi évite-t-on de mouiller le feuillage des tomates, courges et haricots lors de l'arrosage (surtout le soir) ?"
+options = [
+  "Parce que les feuilles ne supportent aucune goutte d'eau même de pluie",
+  "Parce que l'humidité prolongée sur les feuilles la nuit favorise la germination des champignons comme le mildiou et l'oïdium",
+  "Parce que les tomates absorbent l'eau uniquement par leurs fruits",
+  "Parce que cela attire les vers de terre sur les tiges"
+]
+correct_index = 1
+explanation = "Les spores de mildiou ont besoin d'un film d'eau liquide pendant plusieurs heures sur les feuilles pour germer. Arroser au pied le matin garde le feuillage sec et sain !"
+
+[[questions]]
+kind = "order"
+id = "eau-q5"
+prompt = "Remettez dans l'ordre le bon déroulement de la gestion du paillis du printemps à l'été :"
+steps = [
+  "En mars-avril, écarter légèrement le paillis d'hiver pour laisser le soleil réchauffer la terre avant le semis",
+  "Semer ou repiquer et laisser les jeunes plants atteindre 8 à 10 cm de hauteur",
+  "Arroser généreusement une première fois le sol encore nu pour charger la réserve profonde",
+  "Poser 6 à 8 cm de paillis végétal entre les plants pour enfermer l'humidité et la fraîcheur"
+]
+explanation = "On réchauffe d'abord la terre nue au printemps, on laisse lever les jeunes plants, puis on arrose bien AVANT de poser le paillis (sinon le paillis bloque la fraîcheur sur une terre sèche !)."

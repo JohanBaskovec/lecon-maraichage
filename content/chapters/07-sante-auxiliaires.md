@@ -1,0 +1,68 @@
+Le réflexe le plus fréquent quand on débute et qu'on découvre des pucerons sur une jeune fève ou une feuille trouée sur un chou, c'est de paniquer et de vouloir « traiter » immédiatement. Pourtant, dans un potager biologique sain, **un insecte sur une feuille n'est presque jamais une catastrophe : c'est le signe que la chaîne alimentaire démarre !**
+
+En maraîchage biologique, on ne cherche pas un potager stérile (impossible et contre-productif), mais un **écosystème équilibré** fondé sur trois piliers : **une plante bien nourrie dans un sol vivant**, **une armée d'auxiliaires prédateurs** et **des barrières physiques simples** quand un ravageur est vraiment trop pressant.
+
+## Reconnaître ses meilleurs alliés : la brigade des auxiliaires
+
+Dans un mètre carré de potager diversifié (avec quelques fleurs et du paillis), des dizaines de prédateurs discrets travaillent gratuitement jour et nuit pour protéger vos légumes. **Le piège classique du débutant ? Écraser la larve d'un auxiliaire en croyant voir un monstre !**
+
+{{figure:auxiliaires-potager-planche.webp|Planche 1 — Cinq alliés majeurs du maraîcher bio : la coccinelle adulte ET sa larve gris-ardoise tachée d'orange (en forme de minuscule crocodile, capable de manger 100 pucerons par jour !), le syrphe ceinturé (fausse petite guêpe totalement inoffensive), la chrysope aux ailes de dentelle verte, le carabe doré (chasseur nocturne de limaces) et le hérisson.|Planche naturaliste aquarelle présentant cinq auxiliaires du potager : coccinelle et sa larve, syrphe, chrysope, carabe doré et hérisson}}
+
+- **La coccinelle… et surtout sa larve** : tout le monde aime la petite boule rouge à points noirs, mais sa **larve** (allongée, gris-noir avec des taches orange, sans ailes) est un **ogre à pucerons** qui en dévore jusqu'à **100 à 150 par jour** ! Ne la confondez jamais avec un ravageur.
+- **Le syrphe ceinturé** : cette petite mouche rayée jaune et noir fait du **vol stationnaire** comme un hélicoptère au-dessus des fleurs (ombellifères, phacélie, souci). Elle ne pique pas ! Sa petite larve verdâtre, en forme de goutte d'eau sans pattes, aspire plusieurs centaines de pucerons avant de se métamorphoser.
+- **La chrysope (« demoiselle aux yeux d'or »)** : fine, vert pâle, aux ailes translucides nervurées. Sa larve est surnommée le « lion des pucerons » et dévore aussi acariens et œufs de chenilles.
+- **Le carabe doré (et le staphylin)** : ces coléoptères coureurs aux reflets vert métallisé vivent **sous le paillis et les pierres plates**. La nuit, ils patrouillent sur vos planches et croquent limaces, œufs d'escargots et larves souterraines.
+- **Le hérisson, le crapaud et les mésanges** : un couple de mésanges nourrissant sa nichée prélève **plusieurs milliers de chenilles** autour de votre jardin au printemps !
+
+## La loi proies / prédateurs : pourquoi attendre 10 à 15 jours
+
+C'est l'une des lois les plus importantes de l'écologie scientifique : **les prédateurs arrivent toujours avec un léger retard sur leurs proies**. Pourquoi ? Tout simplement parce qu'une femelle coccinelle ou syrphe ne pond ses œufs que lorsqu'elle détecte déjà une colonie de pucerons suffisante pour nourrir ses futures larves !
+
+{{svg:equilibre-proie-predateur}}
+
+Si vous pulvérisez un insecticide (même « naturel » à large spectre) dès les premiers pucerons, vous tuez aussi les œufs et larves des auxiliaires, beaucoup plus lents à se reproduire que les pucerons (qui se clonent par parthénogenèse en quelques jours). Résultat : deux semaines plus tard, les pucerons reviennent **sans aucun prédateur en face** — c'est le célèbre **effet rebond**.
+
+:::retenir Comment inviter les auxiliaires à rester toute l'année ?
+Trois aménagements gratuits suffisent sur quelques mètres carrés :
+1. **Une bande fleurie** (phacélie, souci, bourrache, cosmos, aneth ou fenouil laissé en fleurs) : les adultes de syrphes et de chrysopes mangent du **pollen et du nectar** avant de pondre près des pucerons !
+2. **Des abris au sol** : du paillis permanent, un petit tas de bois mort ou quelques pierres plates non retournées pour les carabes et les hérissons.
+3. **Un point d'eau peu profond** (soucoupe garnie de cailloux) pour les oiseaux, guêpes solitaires et abeilles.
+:::
+
+## Les 4 grands ravageurs à connaître (et comment les calmer en bio)
+
+Savoir identifier calmement **qui** a mangé une feuille évite 90 % des erreurs : on ne répond pas de la même manière à une limace, à une chenille ou à une altise !
+
+{{figure:ravageurs-potager-planche.webp|Planche 2 — Quatre ravageurs très fréquents et leur signature visuelle : colonie de pucerons verts serrés sous une jeune tige ; limace grise laissant des découpes irrégulières et du mucus brillant ; minuscules altises sauteuses perçant des petits trous ronds en « passoire » sur feuille de radis ; piéride du chou (papillon blanc) et sa chenille jaune-vert.|Planche aquarelle naturaliste montrant pucerons, limace, altises sur radis et piéride du chou avec chenille}}
+
+| Ravageur | Signature sur la plante | Solution biologique douce & efficace |
+| --- | --- | --- |
+| **Pucerons** | Grappes d'insectes mous sur les jeunes pousses tendres ; fourmis qui montent « traire » leur miellat sucré. | **Patience 10–15 jours** (auxiliaires) + éviter les excès d'azote frais qui ramollissent la sève ; si la jeune plante étouffe vraiment, un **jet d'eau fraîche** ou du **savon noir dilué (1 à 2 %)** le soir. |
+| **Limaces** | Jeunes semis rasés en une nuit, gros trous irréguliers, traces de bave argentée. | **Arroser le matin** plutôt que le soir ; poser des planches-pièges humides pour les récolter le matin à la main ; favoriser carabes, crapauds et hérissons ; si invasion sur semis fragiles, granulés de **phosphate ferrique** (utilisable en AB, inoffensif pour les hérissons). |
+| **Altises** | Minuscules coléoptères noirs qui sautent comme des puces quand on approche la main ; feuilles de radis, navets ou roquette criblées de **petits trous ronds** par temps chaud et sec. | Elles détestent l'humidité et l'ombre fraîche ! **Maintenir le sol humide et paillé**, arroser en fine brume, ou poser un **filet anti-insectes très fin** dès le semis. |
+| **Piéride du chou** | Papillon blanc à pointes noires pondant des œufs jaunes sous les feuilles ; chenilles voraces dévorant les choux jusqu'aux nervures. | **Inspecter le revers des feuilles** une fois par semaine (écraser les pontes jaunes au doigt) et surtout : **poser un filet anti-insectes** sur les choux dès la plantation ! |
+
+## L'arme absolue du maraîcher bio : le filet anti-insectes
+
+Plutôt que de pulvériser quoi que ce soit, les maraîchers bio professionnels utilisent un outil mécanique d'une simplicité géniale : le **filet anti-insectes à maille fine** (0,8 × 0,8 mm), posé sur de petits arceaux souples au-dessus de la planche de 80 cm.
+
+{{figure:filet-anti-insectes-arceaux.webp|Planche 3 — Coupe pédagogique d'un tunnel sous filet anti-insectes : le voile laisse passer la pluie, l'air et 85 % de la lumière tout en bloquant net la piéride du chou, la mouche de la carotte et l'altise. Sur le terrain, les deux extrémités sont également bien fermées et lestées au sol par des pierres ou des sacs de sable.|Illustration aquarelle d'une planche de choux et radis protégée par un filet anti-insectes sur arceaux lesté de pierres}}
+
+- Il laisse passer **l'air, la pluie et le soleil**, sans surchauffer les plants en été (contrairement aux plastiques).
+- Il dure **8 à 10 ans** s'il est rangé à l'abri du soleil l'hiver.
+- Il protège à **100 %** les choux (piéride), les radis et navets (altises), les carottes (mouche de la carotte) et les poireaux (teigne).
+- **Seule règle** : ne le posez pas sur les plantes qui ont besoin des abeilles pour polliniser leurs fruits (courgettes, courges, concombres, tomates en fleurs), ou retirez-le dès l'apparition des fleurs !
+
+:::terrain Prévenir le mildiou sans produit miracle
+Les maladies fongiques (mildiou sur tomate/pomme de terre, oïdium sur courgette) ne se guérissent presque jamais une fois installées : **elles se préviennent**. Votre bouclier en 4 points :
+1. **Espacez bien vos plants** (60–70 cm entre tomates) pour que le vent sèche les feuilles en quelques minutes après la rosée.
+2. **Arrosez toujours au pied**, jamais sur le feuillage (chapitre 6.1).
+3. **Paillez le sol** pour éviter que la pluie ne projette des éclaboussures de terre chargées de spores sur les feuilles basses.
+4. **Respectez les rotations sur 4 ans** et retirez dès l'apparition toute feuille basse jaunie qui touche le sol.
+:::
+
+## Atelier diagnostic : allié précieux ou ravageur à réguler ?
+
+Saurez-vous garder votre sang-froid au jardin ? Six situations concrètes d'observation sur vos planches vous attendent : identifiez s'il s'agit d'un **auxiliaire à protéger**, d'un **ravageur**, et choisissez le **bon réflexe biologique**.
+
+{{widget:ami-ou-ravageur|Atelier interactif : reconnaître ses alliés et adopter le bon réflexe bio}}

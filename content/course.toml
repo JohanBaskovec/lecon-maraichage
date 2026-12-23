@@ -140,8 +140,15 @@ summary = "Éviter d'épuiser la terre et limiter naturellement les maladies gr�
   slug = "grandes-familles-legumes"
   number = "5.1"
   title = "Reconnaître les 7 grandes familles potagères et organiser ses rotations"
-  subtitle = "Solanacées, Brassicacées, Fabacées, Apiacées, Cucurbitacées, Alliacées et Chénopodiacées."
-  published = false
+  subtitle = "Solanacées, Brassicacées, Fabacées (fixation du N₂), engrais verts, associations et simulateur de rotation sur 4 ans."
+  published = true
+  file = "chapters/05-familles-rotations.md"
+  quiz = "chapters/05-familles-rotations.quiz.toml"
+  cover_image = "familles-botaniques-planche.webp"
+
+    [[modules.chapters.exercises]]
+    id = "simulateur-rotation"
+    title = "Simulateur de rotation sur 4 planches et 4 ans"
 
 [[modules]]
 id = "eau-et-paillage"
@@ -153,8 +160,15 @@ summary = "Garder l'humidité dans le sol, protéger la terre du soleil brûlant
   slug = "pailler-et-arroser"
   number = "6.1"
   title = "Paillage vivant et arrosage raisonné"
-  subtitle = "Paille, foin, tontes séchées, feuilles mortes : quel paillis pour quel légume, et quand arroser."
-  published = false
+  subtitle = "Physique du paillis, rapport C/N des 4 paillis, racines profondes, arrosage au pied et simulateur d'été sur 7 jours."
+  published = true
+  file = "chapters/06-eau-paillage.md"
+  quiz = "chapters/06-eau-paillage.quiz.toml"
+  cover_image = "quatre-paillis-planche.webp"
+
+    [[modules.chapters.exercises]]
+    id = "simulateur-arrosage"
+    title = "Simulateur d'été : paillage et arrosage sur 7 jours"
 
 [[modules]]
 id = "sante-cultures"
@@ -166,8 +180,15 @@ summary = "Inviter les auxiliaires au potager, poser un filet anti-insectes au b
   slug = "auxiliaires-et-prevention"
   number = "7.1"
   title = "Reconnaître ses alliés et prévenir les ravageurs en bio"
-  subtitle = "Coccinelles, syrphes, carabes, filets fins, gestion douce des limaces et prévention du mildiou."
-  published = false
+  subtitle = "Coccinelles et larves, syrphes, carabes, dynamique proies/prédateurs, filets anti-insectes et diagnostic interactif."
+  published = true
+  file = "chapters/07-sante-auxiliaires.md"
+  quiz = "chapters/07-sante-auxiliaires.quiz.toml"
+  cover_image = "auxiliaires-potager-planche.webp"
+
+    [[modules.chapters.exercises]]
+    id = "ami-ou-ravageur"
+    title = "Atelier diagnostic : allié précieux ou ravageur ?"
 
 [[modules]]
 id = "premiere-saison"
@@ -179,5 +200,13 @@ summary = "Enchaîner des cultures simples du printemps à l'hiver, récolter au
   slug = "calendrier-premiere-saison"
   number = "8.1"
   title = "Votre premier calendrier de culture mois par mois"
-  subtitle = "Des radis en 25 jours aux courges de garde : construire un plan réaliste dès la première année."
-  published = false
+  subtitle = "8 légumes faciles, successions sur une même planche, récolte au meilleur goût, conservation naturelle et planificateur annuel."
+  published = true
+  file = "chapters/08-premiere-saison.md"
+  quiz = "chapters/08-premiere-saison.quiz.toml"
+  cover_image = "quatre-saisons-recoltes.webp"
+
+    [[modules.chapters.exercises]]
+    id = "planificateur-saison"
+    title = "Planificateur de 3 cultures successives sur l'année"
+

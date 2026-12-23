@@ -159,6 +159,86 @@ async fn pages_and_static_assets_render() {
     assert!(ch4.contains("semis-ligne-sillon.webp"));
     assert!(!ch4.contains("<pre><code>"));
 
+    // Chapter 5.1 page (botanical families & rotations)
+    let res = app
+        .clone()
+        .oneshot(
+            Request::get("/cours/grandes-familles-legumes")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let ch5 = body_text(res).await;
+    assert!(ch5.contains("data-widget=\"simulateur-rotation\""));
+    assert!(ch5.contains("svg-rot-title"));
+    assert!(ch5.contains("familles-botaniques-planche.webp"));
+    assert!(ch5.contains("engrais-verts-phacelie-trefle.webp"));
+    assert!(ch5.contains("association-trois-soeurs.webp"));
+    assert!(!ch5.contains("<pre><code>"));
+    assert!(ch5.contains("id=\"quiz-data\""));
+
+    // Chapter 6.1 page (mulching & smart watering)
+    let res = app
+        .clone()
+        .oneshot(
+            Request::get("/cours/pailler-et-arroser")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let ch6 = body_text(res).await;
+    assert!(ch6.contains("data-widget=\"simulateur-arrosage\""));
+    assert!(ch6.contains("svg-paillis-title"));
+    assert!(ch6.contains("quatre-paillis-planche.webp"));
+    assert!(ch6.contains("arrosage-racines-profondes.webp"));
+    assert!(ch6.contains("arrosage-pied-tomate.webp"));
+    assert!(!ch6.contains("<pre><code>"));
+    assert!(ch6.contains("id=\"quiz-data\""));
+
+    // Chapter 7.1 page (beneficial insects & prevention)
+    let res = app
+        .clone()
+        .oneshot(
+            Request::get("/cours/auxiliaires-et-prevention")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let ch7 = body_text(res).await;
+    assert!(ch7.contains("data-widget=\"ami-ou-ravageur\""));
+    assert!(ch7.contains("svg-eq-title"));
+    assert!(ch7.contains("auxiliaires-potager-planche.webp"));
+    assert!(ch7.contains("ravageurs-potager-planche.webp"));
+    assert!(ch7.contains("filet-anti-insectes-arceaux.webp"));
+    assert!(!ch7.contains("<pre><code>"));
+    assert!(ch7.contains("id=\"quiz-data\""));
+
+    // Chapter 8.1 page (first-year calendar & storage)
+    let res = app
+        .clone()
+        .oneshot(
+            Request::get("/cours/calendrier-premiere-saison")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let ch8 = body_text(res).await;
+    assert!(ch8.contains("data-widget=\"planificateur-saison\""));
+    assert!(ch8.contains("svg-cal-title"));
+    assert!(ch8.contains("quatre-saisons-recoltes.webp"));
+    assert!(ch8.contains("succession-planche-annee.webp"));
+    assert!(ch8.contains("conservation-legumes-garde.webp"));
+    assert!(!ch8.contains("<pre><code>"));
+    assert!(ch8.contains("id=\"quiz-data\""));
+
     // Favicon
     let res = app
         .clone()
@@ -167,7 +247,7 @@ async fn pages_and_static_assets_render() {
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
 
-    // Embedded WebP illustrations
+    // Embedded WebP illustrations (39 plates)
     for img in [
         "hero-potager.webp",
         "sol-vivant-coupe.webp",
@@ -196,6 +276,18 @@ async fn pages_and_static_assets_render() {
         "occultation-carton-paille.webp",
         "eclaircissage-carottes.webp",
         "betterave-glomerule-levee.webp",
+        "familles-botaniques-planche.webp",
+        "engrais-verts-phacelie-trefle.webp",
+        "association-trois-soeurs.webp",
+        "quatre-paillis-planche.webp",
+        "arrosage-racines-profondes.webp",
+        "arrosage-pied-tomate.webp",
+        "auxiliaires-potager-planche.webp",
+        "ravageurs-potager-planche.webp",
+        "filet-anti-insectes-arceaux.webp",
+        "quatre-saisons-recoltes.webp",
+        "succession-planche-annee.webp",
+        "conservation-legumes-garde.webp",
     ] {
         let res = app
             .clone()
@@ -316,7 +408,7 @@ async fn auth_and_progress_flow_with_local_sync() {
     assert_eq!(res.status(), StatusCode::OK);
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille"));
-    assert!(dash.contains("2 / 6"));
+    assert!(dash.contains("2 / 10"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("travailler une terre argileuse juste après une grosse pluie"));
 

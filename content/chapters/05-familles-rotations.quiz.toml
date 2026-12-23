@@ -1,0 +1,60 @@
+title = "Contrôle de connaissances — Familles botaniques & rotations"
+intro = "Vérifiez que vous reconnaissez les grandes familles potagères, le fonctionnement de la rotation sur 4 ans, la fixation d'azote des légumineuses et le rôle des engrais verts."
+
+[[questions]]
+kind = "choice"
+id = "rot-q1"
+prompt = "Pourquoi ne faut-il pas planter des tomates juste après des pommes de terre sur la même planche ?"
+options = [
+  "Parce que la pomme de terre refroidit définitivement le sol",
+  "Parce qu'elles appartiennent toutes deux aux Solanacées, consomment les mêmes minéraux et partagent les mêmes maladies (comme le mildiou)",
+  "Parce que les racines de pommes de terre empêchent toute autre plante de germer",
+  "Parce que la tomate est une légumineuse qui n'aime pas l'azote"
+]
+correct_index = 1
+explanation = "Tomates, pommes de terre, aubergines et poivrons sont des Solanacées : les faire se succéder maintient les spores de mildiou sur place et épuise les mêmes réserves minérales."
+
+[[questions]]
+kind = "choice"
+id = "rot-q2"
+prompt = "Que faut-il faire des racines de vos haricots ou petits pois une fois la récolte terminée ?"
+options = [
+  "Les arracher intégralement et les brûler loin du potager",
+  "Couper les tiges au ras du sol et laisser les racines dans la terre avec leurs nodosités riches en azote",
+  "Les retourner profondément à la bêche dès le soir même",
+  "Les arroser d'eau salée pour accélérer leur décomposition"
+]
+correct_index = 1
+explanation = "Les petites billes (nodosités) sur les racines des Fabacées abritent les bactéries Rhizobium ayant fixé l'azote de l'air : en laissant les racines en place, cet azote organique nourrira directement la culture suivante !"
+
+[[questions]]
+kind = "boolean"
+id = "rot-q3"
+prompt = "Vrai ou faux : il est conseillé d'apporter une épaisse couche de fumier frais juste avant de semer des carottes."
+answer = false
+explanation = "Faux ! Le fumier ou le compost frais fait fourcher les racines de carottes et attire la mouche de la carotte. Les légumes-racines se placent en Année 2, après les légumes gourmands, sur un sol déjà digéré."
+
+[[questions]]
+kind = "choice"
+id = "rot-q4"
+prompt = "Pourquoi la phacélie est-elle un engrais vert particulièrement pratique pour un débutant ?"
+options = [
+  "Parce qu'elle n'appartient à aucune grande famille potagère, couvre vite le sol et gèle naturellement en hiver",
+  "Parce que ses racines se mangent comme des carottes en hiver",
+  "Parce qu'elle remplace complètement le besoin d'eau tout l'été",
+  "Parce qu'elle empêche les abeilles de venir au jardin"
+]
+correct_index = 0
+explanation = "La phacélie (Boraginacées) n'a aucun cousin parmi les légumes classiques (zéro souci de rotation), structure magnifiquement la terre, nourrit les pollinisateurs et s'affaisse en paillis naturel au premier vrai gel."
+
+[[questions]]
+kind = "order"
+id = "rot-q5"
+prompt = "Remettez dans l'ordre classique les 4 années d'une rotation sur une même planche permanente :"
+steps = [
+  "Année 1 : Légumes-fruits gourmands (tomates, courges) sur compost mûr",
+  "Année 2 : Légumes-racines et bulbes (carottes, oignons) sans fumure fraîche",
+  "Année 3 : Légumes-feuilles (choux, salades, épinards) sur compost léger",
+  "Année 4 : Légumineuses (haricots, pois, fèves) qui rechargent le sol en azote"
+]
+explanation = "Gourmands → Racines → Feuilles → Légumineuses : chaque groupe prépare idéalement le terrain pour le suivant tout en brisant les cycles de parasites."
