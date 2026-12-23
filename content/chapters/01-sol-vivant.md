@@ -50,6 +50,48 @@ Essayez l'atelier interactif ci-dessous pour apprendre à interpréter n'importe
 
 {{widget:test-bocal|Simulateur interactif du test du bocal}}
 
+## Les minéraux de la Terre et le « garde-manger » du sol
+
+D'où viennent les éléments minéraux qui nourrissent nos légumes ? De la lente dégradation de la **roche-mère** (granite, calcaire, schiste…) sous l'effet de la pluie, du gel, des racines et des acides sécrétés par les micro-organismes, complétée par le recyclage permanent des plantes mortes.
+
+Mais un sable pur, même riche en grains de quartz (silice), laisse tout filer dès la première averse. Pour que les nutriments restent disponibles pour les racines au lieu d'être lessivés dans la nappe phréatique, le sol a inventé une merveille de chimie naturelle : le **complexe argilo-humique (CAH)**.
+
+Les feuillets microscopiques d'**argile** et les molécules d'**humus** portent tous deux une charge électrique **négative (−)**. Reliés entre eux par des ions **calcium (Ca²⁺)** chargés positivement qui servent de « ponts », ils forment des grumeaux stables capables d'aimanter et de stocker les principaux minéraux nutritifs :
+
+- **Macro-éléments majeurs** : l'**azote** (NH₄⁺ / NO₃⁻), le **phosphore** (P) et le **potassium** (K⁺) — le fameux trio **N-P-K**.
+- **Éléments secondaires** : le **calcium** (Ca²⁺), le **magnésium** (Mg²⁺, au cœur de la molécule de chlorophylle) et le **soufre** (S).
+- **Oligo-éléments** : **fer** (Fe), **bore** (B), **zinc** (Zn), **manganèse** (Mn)… nécessaires en quantités minuscules mais indispensables au bon fonctionnement des enzymes végétales.
+
+{{svg:complexe-argilo-humique}}
+
+:::retenir Le rôle du pH du sol
+Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 à 14 (7 étant neutre). La grande majorité des légumes potagers s'épanouissent entre **pH 6,2 et 7,2** : dans cette zone, presque tous les minéraux restent solubles et faciles à absorber. Un sol trop acide (pH < 5,5, terre de bruyère) bloque le phosphore et le calcium ; un sol très calcaire (pH > 8) bloque souvent le fer, provoquant le jaunissement des jeunes feuilles (chlorose). Là encore, **l'humus du compost joue un rôle de tampon** qui ramène doucement les deux extrêmes vers l'équilibre.
+:::
+
+## Les ingénieurs souterrains : vers de terre et mycorhizes
+
+Comment la matière organique posée en surface (paille, feuilles mortes, compost) descend-elle nourrir le complexe argilo-humique ? Grâce à deux équipes d'alliés infatigables :
+
+### Les trois familles de vers de terre
+
+Contrairement aux idées reçues, tous les vers de terre ne font pas le même métier. Un sol sain héberge trois groupes complémentaires :
+
+1. **Les épigés** (petits, rouge foncé) : ils vivent tout en haut, directement dans la litière et le paillis, qu'ils grignotent et fragmentent en fin terreau.
+2. **Les endogés** (pâles, rosés ou grisâtres) : ils creusent des galeries horizontales entre 5 et 30 cm, avalant de la terre qu'ils mélangent intimement avec l'humus.
+3. **Les anéciques** (les gros « lombrics » à tête sombre) : ce sont les véritables laboureurs gratuits du maraîcher ! Chaque nuit, ils montent chercher des débris végétaux en surface pour les entraîner dans leurs galeries verticales profondes (jusqu'à 1 ou 2 mètres), en laissant de petits tortillons fertiles (*turricules*) riches en bactéries et minéraux assimilables.
+
+{{figure:vers-de-terre-familles.webp|Planche 3 — Les trois étages des vers de terre : épigés dans la litière de feuilles en surface, endogés creusant à l'horizontale dans la terre meuble, et grand ver anécique tirant une feuille de chêne dans sa galerie verticale bordée de turricules.|Illustration aquarelle en coupe montrant les trois familles de vers de terre dans leurs horizons respectifs du sol}}
+
+### Le réseau des mycorhizes : l'« Internet » des racines
+
+Les racines d'un jeune légume n'explorent directement qu'une petite fraction du volume de terre. Heureusement, **plus de 85 % des plantes potagères** (tomates, carottes, poireaux, courges, haricots… à l'exception notable des choux et des épinards) concluent un pacte avec des champignons microscopiques bénéfiques appelés **mycorhizes**.
+
+Leurs filaments d'une finesse extrême (les *hyphes*) se branchent sur les racines et multiplient par **10 à 100** la surface d'exploration du sol ! Le marché est gagnant-gagnant :
+- Le champignon va chercher dans les minuscules pores de la terre de l'**eau** et du **phosphore** inaccessibles aux racines seules.
+- En échange, la plante lui livre une partie des **sucres** qu'elle fabrique grâce au soleil.
+
+{{figure:reseau-mycorhizes.webp|Planche 4 — Symbiose mycorhizienne : autour des racines d'un jeune plant, un fin réseau de filaments fongiques blancs explore chaque recoin entre les grains minéraux et les grumeaux d'humus.|Illustration aquarelle rapprochée des racines d'une jeune plante reliées à un réseau de mycélium blanc dans la terre}}
+
 ## Pourquoi ne retourne-t-on pas la terre en maraîchage bio ?
 
 Pendant des générations, on a appris qu'un « jardin propre » devait être bêché chaque automne ou passé au motoculteur. Pourtant, retourner la terre sur 25 cm met sens dessus dessous un écosystème minutieusement organisé en étages.

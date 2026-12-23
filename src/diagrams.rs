@@ -3,6 +3,9 @@ pub fn render_svg(id: &str) -> Option<&'static str> {
     match id {
         "beche-vs-grelinette" => Some(BECHE_VS_GRELINETTE),
         "posture-dos" => Some(POSTURE_DOS),
+        "complexe-argilo-humique" => Some(COMPLEXE_ARGILO_HUMIQUE),
+        "photosynthese-seve" => Some(PHOTOSYNTHESE_SEVE),
+        "graine-coupe" => Some(GRAINE_COUPE),
         _ => None,
     }
 }
@@ -173,4 +176,233 @@ const POSTURE_DOS: &str = r##"<figure class="diagram-figure" aria-labelledby="sv
     <text x="617" y="316" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#4C634E">On travaille en reculant sans jamais piétiner la planche</text>
   </svg>
   <figcaption>Schéma 2 — Règle d'or de l'ergonomie manuelle : adapter la longueur du manche à sa taille et utiliser le poids du corps plutôt que les lombaires.</figcaption>
+</figure>"##;
+
+const COMPLEXE_ARGILO_HUMIQUE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-cah-title">
+  <svg viewBox="0 0 820 350" role="img" aria-labelledby="svg-cah-title svg-cah-desc" class="edu-svg">
+    <title id="svg-cah-title">Le complexe argilo-humique : le garde-manger magnétique du sol vivant</title>
+    <desc id="svg-cah-desc">Les feuillets d'argile et l'humus, tous deux chargés négativement, sont reliés par des ponts de calcium (Ca2+). Ensemble ils retiennent les ions minéraux positifs (K+, Mg2+, NH4+) que les poils absorbants des racines peuvent ensuite prélever.</desc>
+
+    <rect x="8" y="8" width="804" height="334" rx="12" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#25201A">Le complexe argilo-humique (CAH) : le « garde-manger » du sol</text>
+    <text x="410" y="58" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#6E6254">Comment argile et humus s'associent comme des aimants pour retenir les minéraux malgré la pluie</text>
+
+    <!-- Clay sheets (left) -->
+    <g>
+      <rect x="44" y="108" width="196" height="24" rx="5" fill="#B66A48" stroke="#7A3F25" stroke-width="1.5"/>
+      <rect x="44" y="142" width="196" height="24" rx="5" fill="#A65A3A" stroke="#7A3F25" stroke-width="1.5"/>
+      <rect x="44" y="176" width="196" height="24" rx="5" fill="#B66A48" stroke="#7A3F25" stroke-width="1.5"/>
+      <text x="142" y="124" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFDF8">Feuillet d'argile ( − )</text>
+      <text x="142" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFDF8">Feuillet d'argile ( − )</text>
+      <text x="142" y="192" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFDF8">Feuillet d'argile ( − )</text>
+      <text x="142" y="222" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#6E5544">Chargé négativement (−)</text>
+    </g>
+
+    <!-- Calcium bridge -->
+    <g>
+      <line x1="242" y1="154" x2="314" y2="154" stroke="#8C7A65" stroke-width="2.5" stroke-dasharray="4 3"/>
+      <circle cx="278" cy="154" r="24" fill="#EFE6D2" stroke="#9C7A3C" stroke-width="2"/>
+      <text x="278" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#6E4E12">Ca²⁺</text>
+      <text x="278" y="214" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#6E4E12">Pont calcium</text>
+      <text x="278" y="229" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#7D6B5D">(« colle » naturelle)</text>
+    </g>
+
+    <!-- Humus organic cloud (center) -->
+    <g>
+      <ellipse cx="426" cy="154" rx="108" ry="62" fill="#4E3A28" stroke="#2F2116" stroke-width="1.8"/>
+      <text x="426" y="144" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#FAF5EB">Humus ( − )</text>
+      <text x="426" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#E8DCC8">Compost, feuilles et racines</text>
+      <text x="426" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#E8DCC8">transformés par la vie du sol</text>
+    </g>
+
+    <!-- Held mineral cations around humus -->
+    <g font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">
+      <circle cx="372" cy="88" r="20" fill="#EBF2E9" stroke="#2F5938" stroke-width="1.8"/>
+      <text x="372" y="92" fill="#214128">NH₄⁺</text>
+
+      <circle cx="432" cy="82" r="20" fill="#FBF5E6" stroke="#B5842C" stroke-width="1.8"/>
+      <text x="432" y="86" fill="#7A5410">K⁺</text>
+
+      <circle cx="490" cy="92" r="20" fill="#E8F1F5" stroke="#366E82" stroke-width="1.8"/>
+      <text x="490" y="96" fill="#234F60">Mg²⁺</text>
+
+      <circle cx="426" cy="236" r="20" fill="#FBF0EC" stroke="#A6492E" stroke-width="1.8"/>
+      <text x="426" y="240" fill="#7C2E19">Fe²⁺</text>
+    </g>
+
+    <!-- Root hair exchanging ions (right) -->
+    <g>
+      <path d="M 785 112 C 720 112, 680 128, 635 144 L 560 144 C 546 144, 546 164, 560 164 L 635 164 C 680 180, 720 194, 785 194 Z"
+            fill="#F4EBD7" stroke="#8C7355" stroke-width="1.8"/>
+      <text x="690" y="148" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#3A2D20">Poil absorbant</text>
+      <text x="690" y="166" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#5C4D3D">d'une racine</text>
+
+      <!-- Exchange arrows -->
+      <path d="M 526 136 L 552 136 M 546 131 L 553 136 L 546 141" fill="none" stroke="#2F5938" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 552 172 L 526 172 M 532 167 L 525 172 L 532 177" fill="none" stroke="#A6492E" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="665" y="102" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">La racine puise K⁺, Mg²⁺, NH₄⁺</text>
+      <text x="665" y="218" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#8C3B2B">en échange d'ions H⁺</text>
+    </g>
+
+    <!-- Legend strip at bottom -->
+    <rect x="26" y="274" width="768" height="52" rx="8" fill="#F2ECE0"/>
+    <text x="410" y="296" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#25201A">NH₄⁺ : Azote (feuilles)  •  K⁺ : Potassium (fruits &amp; résistance)  •  Mg²⁺ : Magnésium (chlorophylle)  •  Fe²⁺ : Fer (oligo-élément)</text>
+    <text x="410" y="315" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#594F44">Sans humus, la pluie lessive ces minéraux en profondeur ; avec du compost, le sol les stocke et les libère à la demande.</text>
+  </svg>
+  <figcaption>Schéma 2 — Le complexe argilo-humique retient les éléments minéraux nutritifs à la portée des racines tout en formant des grumeaux aérés.</figcaption>
+</figure>"##;
+
+const PHOTOSYNTHESE_SEVE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-photo-title">
+  <svg viewBox="0 0 820 430" role="img" aria-labelledby="svg-photo-title svg-photo-desc" class="edu-svg">
+    <title id="svg-photo-title">Comment pousse une plante : photosynthèse, sève brute et sève élaborée</title>
+    <desc id="svg-photo-desc">Les racines absorbent eau et minéraux qui montent en sève brute jusqu'aux feuilles. Grâce à la lumière du soleil et au CO2 de l'air, la photosynthèse fabrique des sucres qui redescendent en sève élaborée pour bâtir toute la plante.</desc>
+
+    <!-- Frame -->
+    <rect x="8" y="8" width="804" height="414" rx="12" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#25201A">Le moteur d'une plante : photosynthèse &amp; double circulation de sève</text>
+
+    <!-- Sky & Soil zones -->
+    <rect x="28" y="54" width="764" height="226" rx="8" fill="#F4F8F2"/>
+    <rect x="28" y="280" width="764" height="122" rx="8" fill="#6C523B"/>
+    <rect x="28" y="276" width="764" height="8" fill="#D5B46A"/>
+
+    <!-- Sun -->
+    <circle cx="96" cy="108" r="28" fill="#F2C85B" stroke="#C89328" stroke-width="2"/>
+    <g stroke="#D9A332" stroke-width="2.4" stroke-linecap="round">
+      <line x1="96" y1="68" x2="96" y2="75"/>
+      <line x1="96" y1="141" x2="96" y2="148"/>
+      <line x1="56" y1="108" x2="63" y2="108"/>
+      <line x1="129" y1="108" x2="136" y2="108"/>
+      <line x1="120" y1="130" x2="290" y2="165" stroke-dasharray="5 5"/>
+    </g>
+    <text x="96" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#8A6112">Énergie lumineuse</text>
+
+    <!-- Plant stem -->
+    <path d="M 410 280 L 410 118" stroke="#3D7344" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- Left & Right leaves -->
+    <path d="M 405 186 C 350 156, 298 158, 286 184 C 310 212, 362 214, 405 186 Z" fill="#639A58" stroke="#2F5938" stroke-width="2"/>
+    <path d="M 415 156 C 470 124, 526 126, 540 154 C 514 182, 462 184, 415 156 Z" fill="#6CA361" stroke="#2F5938" stroke-width="2"/>
+    <path d="M 408 122 C 384 88, 398 70, 412 72 C 430 74, 436 96, 412 122 Z" fill="#77AE6B" stroke="#2F5938" stroke-width="2"/>
+
+    <!-- Roots -->
+    <g stroke="#EFE1C6" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M 410 282 L 410 368"/>
+      <path d="M 410 302 C 374 316, 344 334, 318 358"/>
+      <path d="M 410 310 C 446 322, 478 340, 504 364"/>
+      <path d="M 410 334 C 386 350, 368 366, 354 382"/>
+      <path d="M 410 340 C 434 354, 452 370, 468 384"/>
+    </g>
+
+    <!-- Sève brute (UP arrow, left of stem) -->
+    <path d="M 382 325 L 382 198" fill="none" stroke="#2C6E8A" stroke-width="3.5" stroke-linecap="round"/>
+    <polygon points="382,190 375,203 389,203" fill="#2C6E8A"/>
+
+    <!-- Sève élaborée (DOWN arrow, right of stem) -->
+    <path d="M 438 178 L 438 320" fill="none" stroke="#C87D28" stroke-width="3.5" stroke-linecap="round"/>
+    <polygon points="438,328 431,315 445,315" fill="#C87D28"/>
+
+    <!-- Callout boxes: Left (CO2 + Sève brute) -->
+    <rect x="46" y="188" width="218" height="72" rx="8" fill="#FFFDF8" stroke="#B7D2DF" stroke-width="1.5"/>
+    <text x="155" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#23576E">1. Sève brute (xylème ↑)</text>
+    <text x="155" y="229" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#445660">Eau + minéraux dissous (N, P, K…)</text>
+    <text x="155" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#445660">puisés par les poils absorbants</text>
+
+    <!-- Callout box: Top Right (Photosynthèse) -->
+    <rect x="548" y="72" width="232" height="92" rx="8" fill="#FFFDF8" stroke="#B8D4B2" stroke-width="1.5"/>
+    <text x="664" y="94" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#214128">2. Photosynthèse (feuilles)</text>
+    <text x="664" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#3B4D3E">CO₂ de l'air + Eau + Soleil</text>
+    <text x="664" y="132" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#2F5938">→ Sucres (glucose) + O₂</text>
+    <text x="664" y="151" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.4" fill="#596A5C">90 % de la matière sèche vient de l'air !</text>
+
+    <!-- Callout box: Bottom Right (Sève élaborée) -->
+    <rect x="556" y="184" width="220" height="76" rx="8" fill="#FFFDF8" stroke="#E5C896" stroke-width="1.5"/>
+    <text x="666" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#8F5512">3. Sève élaborée (phloème ↓)</text>
+    <text x="666" y="225" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#5C4934">Redistribue les sucres aux tiges,</text>
+    <text x="666" y="242" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#5C4934">fruits, racines et mycorhizes</text>
+
+    <!-- Soil labels -->
+    <text x="155" y="324" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FAF5EB">Sol vivant &amp; humide</text>
+    <text x="155" y="344" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#E9DCC8">Eau + ions minéraux (N, P, K, Ca, Mg)</text>
+    <text x="155" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#E9DCC8">+ oxygène pour la respiration racinaire</text>
+
+    <text x="666" y="324" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FAF5EB">Échange souterrain</text>
+    <text x="666" y="344" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#E9DCC8">La plante cède jusqu'à 20 % de ses</text>
+    <text x="666" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#E9DCC8">sucres aux champignons et bactéries</text>
+  </svg>
+  <figcaption>Schéma 3 — La plante construit l'essentiel de son corps avec le carbone du CO₂ de l'air et l'eau du sol, en utilisant les minéraux comme outils chimiques indispensables.</figcaption>
+</figure>"##;
+
+const GRAINE_COUPE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-graine-title">
+  <svg viewBox="0 0 820 330" role="img" aria-labelledby="svg-graine-title svg-graine-desc" class="edu-svg">
+    <title id="svg-graine-title">Anatomie interne d'une graine de haricot</title>
+    <desc id="svg-graine-desc">Coupe d'une graine montrant le tégument protecteur à l'extérieur, le cotylédon rempli de réserves nutritives, et l'embryon complet composé de la gemmule, de la tigelle et de la radicule près du micropyle.</desc>
+
+    <rect x="8" y="8" width="804" height="314" rx="12" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#25201A">Dans le secret d'une graine : une plante miniature + son sac à dos</text>
+
+    <!-- Outer seed coat (tégument) -->
+    <path d="M 355 78 C 460 72, 515 130, 502 206 C 490 272, 405 294, 342 266 C 296 246, 294 202, 316 176 C 328 162, 324 142, 310 128 C 296 108, 314 80, 355 78 Z"
+          fill="#9E623C" stroke="#5A341C" stroke-width="2.5"/>
+
+    <!-- Inner cotyledon (réserves nutritives) -->
+    <path d="M 358 90 C 448 86, 498 136, 488 202 C 478 258, 404 278, 348 254 C 312 238, 310 202, 328 180 C 340 164, 336 140, 324 126 C 314 112, 326 92, 358 90 Z"
+          fill="#F5E9CB" stroke="#C7AD7B" stroke-width="1.8"/>
+
+    <!-- Embryo inside left curve -->
+    <!-- Gemmule (tiny folded leaves) -->
+    <path d="M 354 146 C 368 128, 392 126, 402 140 C 388 152, 370 156, 354 146 Z" fill="#639A58" stroke="#2F5938" stroke-width="1.8"/>
+    <path d="M 358 152 C 378 144, 398 150, 406 164 C 388 170, 370 166, 358 152 Z" fill="#77AE6B" stroke="#2F5938" stroke-width="1.8"/>
+    <!-- Tigelle (embryonic stem) -->
+    <path d="M 354 148 C 344 162, 342 178, 348 192" fill="none" stroke="#4F8348" stroke-width="7" stroke-linecap="round"/>
+    <!-- Radicule (embryonic root) -->
+    <path d="M 348 192 C 350 210, 340 226, 328 234" fill="none" stroke="#DFC896" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M 348 192 C 350 210, 340 226, 328 234" fill="none" stroke="#8C734B" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Micropyle dot -->
+    <circle cx="315" cy="182" r="4.5" fill="#2C6E8A"/>
+
+    <!-- Left callouts -->
+    <g font-family="system-ui, sans-serif">
+      <!-- Tégument -->
+      <line x1="258" y1="100" x2="316" y2="100" stroke="#7A5238" stroke-width="1.5"/>
+      <text x="248" y="96" text-anchor="end" font-size="13" font-weight="700" fill="#7A3F25">Tégument</text>
+      <text x="248" y="113" text-anchor="end" font-size="11.2" fill="#5C4E42">Coque protectrice contre le sec</text>
+      <text x="248" y="128" text-anchor="end" font-size="11.2" fill="#5C4E42">et les moisissures</text>
+
+      <!-- Micropyle -->
+      <line x1="258" y1="182" x2="309" y2="182" stroke="#2C6E8A" stroke-width="1.5"/>
+      <text x="248" y="178" text-anchor="end" font-size="13" font-weight="700" fill="#23576E">Micropyle</text>
+      <text x="248" y="195" text-anchor="end" font-size="11.2" fill="#5C4E42">Porte d'entrée de l'eau</text>
+      <text x="248" y="210" text-anchor="end" font-size="11.2" fill="#5C4E42">qui déclenche la germination</text>
+
+      <!-- Radicule -->
+      <line x1="258" y1="242" x2="326" y2="232" stroke="#8C734B" stroke-width="1.5"/>
+      <text x="248" y="244" text-anchor="end" font-size="13" font-weight="700" fill="#6E5532">Radicule</text>
+      <text x="248" y="261" text-anchor="end" font-size="11.2" fill="#5C4E42">Sort toujours en premier vers</text>
+      <text x="248" y="276" text-anchor="end" font-size="11.2" fill="#5C4E42">le bas pour ancrer la plante</text>
+    </g>
+
+    <!-- Right callouts -->
+    <g font-family="system-ui, sans-serif">
+      <!-- Gemmule -->
+      <line x1="406" y1="138" x2="554" y2="104" stroke="#2F5938" stroke-width="1.5"/>
+      <text x="564" y="102" text-anchor="start" font-size="13" font-weight="700" fill="#214128">Gemmule</text>
+      <text x="564" y="119" text-anchor="start" font-size="11.2" fill="#5C4E42">Déjà 2 vraies feuilles miniatures</text>
+      <text x="564" y="134" text-anchor="start" font-size="11.2" fill="#5C4E42">pliées, prêtes à capter la lumière</text>
+
+      <!-- Tigelle -->
+      <line x1="354" y1="176" x2="554" y2="176" stroke="#4F8348" stroke-width="1.5"/>
+      <text x="564" y="174" text-anchor="start" font-size="13" font-weight="700" fill="#2F5938">Tigelle</text>
+      <text x="564" y="191" text-anchor="start" font-size="11.2" fill="#5C4E42">Future tige qui soulève le germe</text>
+      <text x="564" y="206" text-anchor="start" font-size="11.2" fill="#5C4E42">à travers la terre</text>
+
+      <!-- Cotylédon -->
+      <line x1="464" y1="234" x2="554" y2="246" stroke="#A6823B" stroke-width="1.5"/>
+      <text x="564" y="244" text-anchor="start" font-size="13" font-weight="700" fill="#8A6112">Cotylédons (réserves)</text>
+      <text x="564" y="261" text-anchor="start" font-size="11.2" fill="#5C4E42">Amidon, protéines et lipides :</text>
+      <text x="564" y="276" text-anchor="start" font-size="11.2" fill="#5C4E42">nourrissent le plant avant le soleil</text>
+    </g>
+  </svg>
+  <figcaption>Schéma 4 — Une graine n'est pas inerte : c'est un embryon en vie ralentie accompagné de son propre stock de nourriture. C'est pourquoi une petite graine (laitue) ne peut jamais être enfouie profondément.</figcaption>
 </figure>"##;

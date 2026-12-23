@@ -30,6 +30,8 @@ Si vous ne connaissez pas encore cet outil, il va transformer votre rapport au d
 - **Son rôle** : trancher les très jeunes herbes indésirables **juste sous la surface** (1 à 2 cm de profondeur) en un simple va-et-vient, **sans se pencher**.
 - **Le secret** : il ne sert pas à arracher de gros chardons de 30 cm, mais à passer très vite quand les herbes ont à peine deux minuscules feuilles (le stade « fil blanc »).
 
+{{figure:sarcloir-fil-blanc.webp|Planche 3 — Le geste exact du sarcloir oscillant : la lame étrier glisse horizontalement à 1 ou 2 cm sous la surface pour trancher les jeunes adventices au stade « fil blanc », sans jamais déranger le rang de légumes voisins.|Illustration aquarelle d'un sarcloir oscillant tranchant de jeunes pousses d'adventices au ras d'un rang de légumes}}
+
 ### 4. Le plantoir en bois (en T) — *Repiquer à la bonne profondeur*
 
 Un simple bâton de bois dur (frêne ou buis) taillé en pointe, avec une poignée transversale en T.
@@ -61,10 +63,15 @@ Retenez ces trois règles simples avant chaque geste :
 2. **Le poids du corps, pas les lombaires** : pour enfoncer une grelinette, montez tranquillement sur la barre d'appui avec votre pied et laissez la gravité faire le travail. Pour tirer les manches vers vous, **reculez d'un pas en gardant le dos droit**.
 3. **Ne marchez jamais sur vos planches** : travaillez toujours depuis l'allée (ou en reculant derrière la grelinette). Une terre jamais piétinée reste souple et demande trois fois moins de force à travailler la saison suivante !
 
+## Entretenir ses outils pour qu'ils durent vingt ans
+
+Un bon outil en acier forgé et bois de frêne ne s'use presque pas — il s'abîme surtout par négligence : l'humidité de la terre collée provoque l'**oxydation (rouille)** du fer, tandis que le soleil et la pluie dessèchent les fibres du bois jusqu'à le fendre.
+
+{{figure:entretien-outils-huile.webp|Planche 4 — Le coin entretien du maraîcher : brosse dure pour ôter la terre, lime plate pour raviver le tranchant du sarcloir, et chiffon imbibé d'huile de lin qui polymérise au contact de l'air pour imperméabiliser naturellement les manches en frêne.|Illustration aquarelle d'un établi d'entretien d'outils avec huile de lin, chiffon en lin, lime plate, brosse et tête de sarcloir propre}}
+
 :::retenir L'entretien en 30 secondes chrono
-Un bon outil dure plusieurs décennies grâce à deux gestes simples :
-- **Après chaque séance** : brossez la terre collée sur l'acier avant de ranger l'outil au sec (la terre humide fait rouiller les dents et les lames).
-- **Une fois par an (en hiver)** : passez un chiffon imbibé d'**huile de lin** sur les manches en bois (pour éviter qu'ils ne sèchent et fassent des échardes) et un coup de lime sur la lame du sarcloir.
+- **Après chaque séance** : brossez la terre collée sur l'acier avant de ranger l'outil au sec. Une lame propre et affûtée pénètre deux fois plus facilement dans le sol.
+- **Une fois par an (en hiver)** : passez un chiffon imbibé d'**huile de lin** sur les manches en bois (pour éviter les échardes et les fissures) et donnez trois coups de lime plate sur le biseau du sarcloir.
 :::
 
 ## À vous de jouer : quel outil pour quelle situation ?

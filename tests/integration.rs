@@ -45,7 +45,7 @@ async fn pages_and_static_assets_render() {
     assert!(html.contains("Le sol est vivant"));
     assert!(html.contains("Les 6 outils indispensables"));
 
-    // Chapter 1 page with SVG + widget + quiz
+    // Chapter 1.1 page with both SVGs + widget + quiz
     let res = app
         .clone()
         .oneshot(
@@ -59,11 +59,34 @@ async fn pages_and_static_assets_render() {
     let ch1 = body_text(res).await;
     assert!(ch1.contains("data-widget=\"test-bocal\""));
     assert!(ch1.contains("svg-beche-title"));
+    assert!(ch1.contains("svg-cah-title"));
+    assert!(ch1.contains("vers-de-terre-familles.webp"));
+    assert!(ch1.contains("reseau-mycorhizes.webp"));
     assert!(ch1.contains("<rect x=\"10\""));
     assert!(!ch1.contains("<pre><code>"));
     assert!(ch1.contains("id=\"quiz-data\""));
 
-    // Chapter 2 page
+    // Chapter 1.2 page (plant & seed biology)
+    let res = app
+        .clone()
+        .oneshot(
+            Request::get("/cours/comment-pousse-une-plante")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let ch1b = body_text(res).await;
+    assert!(ch1b.contains("data-widget=\"croissance-plante\""));
+    assert!(ch1b.contains("svg-photo-title"));
+    assert!(ch1b.contains("svg-graine-title"));
+    assert!(ch1b.contains("anatomie-plante-haricot.webp"));
+    assert!(ch1b.contains("germination-graine-haricot.webp"));
+    assert!(!ch1b.contains("<pre><code>"));
+    assert!(ch1b.contains("id=\"quiz-data\""));
+
+    // Chapter 2.1 page
     let res = app
         .clone()
         .oneshot(
@@ -77,6 +100,8 @@ async fn pages_and_static_assets_render() {
     let ch2 = body_text(res).await;
     assert!(ch2.contains("data-widget=\"outils-gestes\""));
     assert!(ch2.contains("svg-posture-title"));
+    assert!(ch2.contains("sarcloir-fil-blanc.webp"));
+    assert!(ch2.contains("entretien-outils-huile.webp"));
     assert!(ch2.contains("<rect x=\"10\""));
     assert!(!ch2.contains("<pre><code>"));
 
@@ -88,21 +113,31 @@ async fn pages_and_static_assets_render() {
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
 
-    // Embedded WebP illustration
-    let res = app
-        .clone()
-        .oneshot(
-            Request::get("/static/img/sol-vivant-coupe.webp")
-                .body(Body::empty())
-                .unwrap(),
-        )
-        .await
-        .unwrap();
-    assert_eq!(res.status(), StatusCode::OK);
-    assert_eq!(
-        res.headers().get(header::CONTENT_TYPE).unwrap(),
-        "image/webp"
-    );
+    // Embedded WebP illustrations
+    for img in [
+        "sol-vivant-coupe.webp",
+        "vers-de-terre-familles.webp",
+        "reseau-mycorhizes.webp",
+        "anatomie-plante-haricot.webp",
+        "germination-graine-haricot.webp",
+        "sarcloir-fil-blanc.webp",
+        "entretien-outils-huile.webp",
+    ] {
+        let res = app
+            .clone()
+            .oneshot(
+                Request::get(format!("/static/img/{img}"))
+                    .body(Body::empty())
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
+        assert_eq!(res.status(), StatusCode::OK, "image {img} missing");
+        assert_eq!(
+            res.headers().get(header::CONTENT_TYPE).unwrap(),
+            "image/webp"
+        );
+    }
 
     // Health check
     let res = app
@@ -165,7 +200,7 @@ async fn auth_and_progress_flow_with_local_sync() {
         4
     );
 
-    // Mark chapter 2 as read while authenticated
+    // Mark chapter 2.1 as read while authenticated
     let res = app
         .clone()
         .oneshot(
@@ -179,7 +214,7 @@ async fn auth_and_progress_flow_with_local_sync() {
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
 
-    // Submit a quiz attempt on chapter 2
+    // Submit a quiz attempt on chapter 2.1
     let res = app
         .clone()
         .oneshot(
@@ -207,7 +242,7 @@ async fn auth_and_progress_flow_with_local_sync() {
     assert_eq!(res.status(), StatusCode::OK);
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille"));
-    assert!(dash.contains("2 / 2"));
+    assert!(dash.contains("2 / 3"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("travailler une terre argileuse juste après une grosse pluie"));
 

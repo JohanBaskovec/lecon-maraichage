@@ -11,7 +11,7 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
   slug = "le-sol-vivant"
   number = "1.1"
   title = "Le sol est vivant (et pourquoi on ne le retourne pas)"
-  subtitle = "Texture minérale, humus, vers de terre, test du bocal interactif et principe de l'aération sans retournement."
+  subtitle = "Texture minérale, chimie du complexe argilo-humique, vers de terre, mycorhizes, test du bocal interactif et aération sans retournement."
   published = true
   file = "chapters/01-sol-vivant.md"
   quiz = "chapters/01-sol-vivant.quiz.toml"
@@ -22,8 +22,22 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     title = "Simulateur du test du bocal"
 
   [[modules.chapters]]
-  slug = "observer-son-terrain"
+  slug = "comment-pousse-une-plante"
   number = "1.2"
+  title = "Comment pousse une plante ? (anatomie, photosynthèse & vie d'une graine)"
+  subtitle = "De quoi est faite une plante, rôle des minéraux N-P-K, circulation des deux sèves, anatomie d'une graine et simulateur de germination."
+  published = true
+  file = "chapters/01b-biologie-plante.md"
+  quiz = "chapters/01b-biologie-plante.quiz.toml"
+  cover_image = "anatomie-plante-haricot.webp"
+
+    [[modules.chapters.exercises]]
+    id = "croissance-plante"
+    title = "Simulateur de germination et croissance"
+
+  [[modules.chapters]]
+  slug = "observer-son-terrain"
+  number = "1.3"
   title = "Observer son terrain : soleil, eau, vent et microclimat"
   subtitle = "Tracer la course du soleil, repérer les zones humides et choisir le meilleur emplacement pour ses premières planches."
   published = false

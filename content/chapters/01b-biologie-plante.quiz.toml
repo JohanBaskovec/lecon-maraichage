@@ -1,0 +1,60 @@
+title = "Contrôle de connaissances — Biologie de la plante et de la graine"
+intro = "Vérifiez que vous maîtrisez l'origine de la matière végétale, la photosynthèse, le rôle des minéraux et l'anatomie d'une graine."
+
+[[questions]]
+kind = "choice"
+id = "plante-q1"
+prompt = "D'où provient plus de 90 % de la matière sèche (carbone, oxygène, hydrogène) qui constitue le corps d'une plante ?"
+options = [
+  "Des grains de sable et d'argile digérés par les racines",
+  "Du dioxyde de carbone (CO₂) de l'air et de l'eau (H₂O) assemblés par la photosynthèse",
+  "Uniquement du phosphore et du potassium présents dans le compost",
+  "De l'enveloppe de la graine qui grandit avec la tige"
+]
+correct_index = 1
+explanation = "La photosynthèse capte le carbone du CO₂ de l'air et le combine à l'eau grâce à la lumière du soleil pour fabriquer sucres et cellulose. Les minéraux du sol ne représentent que 5 à 10 % de la matière sèche, mais sont vitaux comme outils chimiques."
+
+[[questions]]
+kind = "choice"
+id = "plante-q2"
+prompt = "Quelle est la différence entre la sève brute et la sève élaborée ?"
+options = [
+  "La sève brute descend des feuilles vers les racines ; la sève élaborée monte du sol",
+  "La sève brute (eau + minéraux) monte des racines par le xylème ; la sève élaborée (sucres) redescend des feuilles par le phloème",
+  "La sève brute ne circule que la nuit et la sève élaborée uniquement en hiver",
+  "Ce sont deux noms différents pour la même eau de pluie"
+]
+correct_index = 1
+explanation = "Le xylème fait monter la sève brute (eau et ions minéraux dissous) vers le feuillage, tandis que le phloème redistribue la sève élaborée riche en sucres issus de la photosynthèse vers toute la plante et même les mycorhizes."
+
+[[questions]]
+kind = "boolean"
+id = "plante-q3"
+prompt = "Vrai ou faux : une minuscule graine de carotte ou de laitue doit être enterrée à 5 cm de profondeur pour être bien à l'abri."
+answer = false
+explanation = "Faux ! Une petite graine ne possède qu'une minuscule réserve nutritive dans ses cotylédons. Enterrée à 5 cm, elle épuise tout son carburant dans l'obscurité avant d'atteindre la lumière. On sème toujours à 2 à 3 fois l'épaisseur de la graine."
+
+[[questions]]
+kind = "choice"
+id = "plante-q4"
+prompt = "Dans une graine, quelle partie sort systématiquement en premier vers le bas pour ancrer la jeune plante et boire l'eau ?"
+options = [
+  "La gemmule",
+  "Les cotylédons",
+  "La radicule",
+  "Le tégument"
+]
+correct_index = 2
+explanation = "Dès que la graine s'imbibe d'eau par le micropyle, la radicule perce le tégument en premier et plonge vers le bas (gravitropisme) pour sécuriser l'alimentation en eau avant même la sortie de la tige."
+
+[[questions]]
+kind = "order"
+id = "plante-q5"
+prompt = "Remettez dans l'ordre chronologique les 4 étapes de la germination d'une graine de haricot :"
+steps = [
+  "L'eau pénètre par le micropyle et fait gonfler la graine (imbibition)",
+  "La radicule perce le tégument et s'enfonce vers le bas pour former la première racine",
+  "La tigelle en crosse pousse vers le haut en soulevant les cotylédons hors de terre",
+  "Les premières vraies feuilles vertes se déploient et prennent le relais grâce à la photosynthèse"
+]
+explanation = "Imbibition → ancrage par la radicule → levée de la tigelle grâce aux réserves des cotylédons → autonomie lumineuse dès que les premières vraies feuilles vertes s'ouvrent."
