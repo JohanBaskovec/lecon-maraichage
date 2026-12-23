@@ -12,6 +12,8 @@ Avant d'ouvrir votre sillon, regardez attentivement la taille et la forme de vos
 Regardez la 4ᵉ graine sur la planche ci-dessus : ce petit liège bosselé s'appelle un **glomérule**. C'est un fruit sec qui renferme en réalité **2 à 4 vraies graines** collées ensemble ! Ne soyez donc pas surpris si trois petites pousses sortent au même endroit pour une seule « graine » semée : il suffira d'en garder une et de couper les deux autres.
 :::
 
+{{figure:betterave-glomerule-levee.webp|Planche 2 — Levée caractéristique d'un seul glomérule de betterave : trois petites tiges rouge carmin surgissent exactement du même point, prêtes à être éclaircies au stade 2–3 feuilles.|Coupe botanique aquarelle d'un glomérule de betterave donnant naissance à trois pousses rouges groupées}}
+
 ## Lire un sachet de graines comme un pro
 
 Le dos d'un sachet de graines bio est une véritable fiche technique concentrée en cinq informations clés :
@@ -32,7 +34,7 @@ Plus la graine est petite, plus la surface doit être fine et débarrassée des 
 ### 2. Tracer un sillon droit au cordeau
 Tendez votre cordeau entre deux piquets et tracez une rigole régulière avec le coin du râteau ou le manche du plantoir, **à la profondeur exacte adaptée à votre graine**.
 
-{{figure:semis-ligne-sillon.webp|Planche 2 — Le geste du semis en ligne : sillon rectiligne tracé le long du cordeau, graines de radis déposées régulièrement à la main, avant de refermer délicatement et de « plomber » au dos du râteau.|Illustration aquarelle d'un semis manuel en ligne le long d'un cordeau avec sachet kraft, graines de radis et râteau}}
+{{figure:semis-ligne-sillon.webp|Planche 3 — Le geste du semis en ligne : sillon rectiligne tracé le long du cordeau, graines de radis déposées régulièrement à la main, avant de refermer délicatement et de « plomber » au dos du râteau.|Illustration aquarelle d'un semis manuel en ligne le long d'un cordeau avec sachet kraft, graines de radis et râteau}}
 
 ### 3. Semer clair (et résister à la tentation de vider le sachet !)
 C'est l'erreur numéro 1 du débutant : semer dix fois trop serré. Les jeunes pousses se font alors concurrence pour la lumière, l'eau et les minéraux, et restent chétives. Mieux vaut prendre son temps et espacer régulièrement.
@@ -48,6 +50,8 @@ Arrosez immédiatement avec la pomme fine orientée **vers le haut**. Tant que l
 :::retenir L'éclaircissage : un mal nécessaire pour de beaux légumes
 Même en semant soigneusement, les petites graines (radis, carottes, navets, betteraves) lèvent souvent un peu trop serrées. Dès que les plants ont **2 à 4 vraies feuilles**, il faut **éclaircir** : retirez les plants en trop pour laisser l'espacement final entre deux légumes. Faites-le sur terre humide (après un arrosage) ou coupez aux ciseaux au ras du sol pour ne pas déraciner le voisin — et mangez les jeunes pousses éclaircies en salade !
 :::
+
+{{figure:eclaircissage-carottes.webp|Planche 4 — L'éclaircissage délicat aux ciseaux : couper les jeunes pousses de carottes en excès au ras de la terre préserve intactes les fines racines des plants voisins que vous gardez.|Illustration aquarelle d'une main éclaircissant un rang de jeunes carottes avec de petits ciseaux en acier}}
 
 ## Atelier interactif : décryptez le sachet et semez sans erreur
 

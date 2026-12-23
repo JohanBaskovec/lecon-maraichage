@@ -186,6 +186,16 @@ async fn pages_and_static_assets_render() {
         "tas-compost-couches.webp",
         "graines-comparaison-taille.webp",
         "semis-ligne-sillon.webp",
+        "test-boule-main.webp",
+        "croute-vs-grumeaux.webp",
+        "feuille-stomates-micro.webp",
+        "carences-feuilles-comparaison.webp",
+        "recuperateur-eau-pluie.webp",
+        "plantoir-repiquage-poireau.webp",
+        "arrosoir-pomme-haut.webp",
+        "occultation-carton-paille.webp",
+        "eclaircissage-carottes.webp",
+        "betterave-glomerule-levee.webp",
     ] {
         let res = app
             .clone()

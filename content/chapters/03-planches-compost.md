@@ -35,6 +35,8 @@ Le principe scientifique est imparable : **privée de lumière, la pelouse ne pe
 - **La méthode carton + paillage (100 % biodégradable)** : après avoir tondu très ras et bien arrosé la pelouse, posez des **cartons bruns non imprimés** (sans scotch ni agrafes, en les faisant se chevaucher de 15 cm), mouillez-les abondamment puis recouvrez-les de **5 cm de compost mûr ou de 15 cm de paille/foin**. En 2 à 3 mois (ou tout l'hiver), les vers digèrent le carton et l'herbe en dessous : au printemps, la terre est noire et grumeleuse !
 - **La méthode bâche opaque réutilisable** (type bâche d'ensilage noire/blanche lestée de sacs de terre) : idéale si vous avez beaucoup d'herbes coriaces (chiendent, liseron, renoncule). En 6 semaines au printemps/été (ou 3 mois en hiver), la planche est propre, humide et prête pour un simple passage de grelinette.
 
+{{figure:occultation-carton-paille.webp|Planche 2 — Vue en couches de l'occultation biodégradable (de droite à gauche) : herbe tondue ras, cartons bruns bien mouillés qui se chevauchent sans jour, couche sombre de compost mûr puis épaisse couverture de paille dorée.|Illustration aquarelle en couches étagées d'une occultation sur pelouse avec carton brun, compost et paille}}
+
 ## La science du compost : l'équilibre Carbone / Azote (C/N)
 
 Pour nourrir vos planches permanentes sans engrais industriels, le **compost mûr** est votre or noir. Mais pourquoi certains tas de compost sentent-ils mauvais alors que d'autres restent secs et intacts pendant deux ans ? Tout se résume à un chiffre biologique simple : le **rapport Carbone / Azote (C/N)**.
@@ -43,7 +45,7 @@ Les bactéries et champignons qui fabriquent le compost ont besoin d'un régime 
 - **Les matières « vertes » (riches en Azote — N, C/N bas entre 12 et 25)** : épluchures de cuisine, tontes de gazon fraîches, marc de café, fanes vertes. Elles apportent l'humidité et les protéines qui font démarrer les bactéries à toute vitesse.
 - **Les matières « brunes » (riches en Carbone — C, C/N élevé entre 50 et 100+)** : feuilles mortes sèches, paille, carton brun déchiré, petits branchages broyés (BRF). Elles apportent l'énergie durable et surtout **la structure aérée** qui laisse circuler l'oxygène !
 
-{{figure:tas-compost-couches.webp|Planche 2 — Anatomie d'un composteur vivant en bois : en haut, l'alternance de couches brunes (feuilles, paille) et vertes (épluchures, fanes) déclenche une montée en température (vapeur) ; au milieu, vers du fumier et cloportes affinent la matière ; en bas s'accumule un humus noir grumeleux.|Illustration aquarelle en coupe d'un composteur en bois montrant couches carbone/azote, vapeur douce, vers rouges et compost mûr en bas}}
+{{figure:tas-compost-couches.webp|Planche 3 — Anatomie d'un composteur vivant en bois : en haut, l'alternance de couches brunes (feuilles, paille) et vertes (épluchures, fanes) déclenche une montée en température (vapeur) ; au milieu, vers du fumier et cloportes affinent la matière ; en bas s'accumule un humus noir grumeleux.|Illustration aquarelle en coupe d'un composteur en bois montrant couches carbone/azote, vapeur douce, vers rouges et compost mûr en bas}}
 
 ### La magie de la phase thermophile (55–65 °C)
 

@@ -29,11 +29,13 @@ Avant d'acheter du compost ou de décider comment arroser, il faut connaître la
 
 Le sol idéal pour le maraîchage s'appelle un **sol limono-sableux** ou **franc** : un mélange équilibré des trois, enrichi en humus. Mais rassurez-vous : **aucun sol n'est perdu**. Qu'il soit trop sableux ou très argileux, des apports réguliers de matière organique (compost mûr et paillage) corrigent les deux extrêmes en liant le sable et en allégeant l'argile.
 
+{{figure:croute-vs-grumeaux.webp|Planche 2 — Effet de la pluie sur deux structures opposées : à gauche, un sol limoneux nu tassé forme une croûte de battance imperméable où l'eau stagne ; à droite, une terre riche en humus protégée par un paillis boit instantanément la pluie jusqu'aux racines.|Comparaison aquarelle en coupe d'une croûte de battance fissurée avec flaques et d'un sol vivant grumeleux paillé}}
+
 ## Faire le « test du bocal » chez soi
 
 Vous n'avez besoin d'aucun laboratoire pour connaître la texture de votre terre. Un simple bocal en verre transparent (type pot de confiture ou bocal à conserves) et un peu d'eau suffisent.
 
-{{figure:test-bocal-sol.webp|Planche 2 — Après 24 à 48 heures de repos, les particules minérales se déposent par ordre de poids : le sable grossier au fond, le limon au milieu, puis la fine argile au sommet. Les petits débris végétaux flottent à la surface.|Illustration aquarelle d'un bocal en verre contenant un test de sédimentation de sol montrant trois couches distinctes sable, limon et argile}}
+{{figure:test-bocal-sol.webp|Planche 3 — Après 24 à 48 heures de repos, les particules minérales se déposent par ordre de poids : le sable grossier au fond, le limon au milieu, puis la fine argile au sommet. Les petits débris végétaux flottent à la surface.|Illustration aquarelle d'un bocal en verre contenant un test de sédimentation de sol montrant trois couches distinctes sable, limon et argile}}
 
 ### Comment réaliser le test en 5 minutes
 
@@ -80,7 +82,7 @@ Contrairement aux idées reçues, tous les vers de terre ne font pas le même m�
 2. **Les endogés** (pâles, rosés ou grisâtres) : ils creusent des galeries horizontales entre 5 et 30 cm, avalant de la terre qu'ils mélangent intimement avec l'humus.
 3. **Les anéciques** (les gros « lombrics » à tête sombre) : ce sont les véritables laboureurs gratuits du maraîcher ! Chaque nuit, ils montent chercher des débris végétaux en surface pour les entraîner dans leurs galeries verticales profondes (jusqu'à 1 ou 2 mètres), en laissant de petits tortillons fertiles (*turricules*) riches en bactéries et minéraux assimilables.
 
-{{figure:vers-de-terre-familles.webp|Planche 3 — Les trois étages des vers de terre : épigés dans la litière de feuilles en surface, endogés creusant à l'horizontale dans la terre meuble, et grand ver anécique tirant une feuille de chêne dans sa galerie verticale bordée de turricules.|Illustration aquarelle en coupe montrant les trois familles de vers de terre dans leurs horizons respectifs du sol}}
+{{figure:vers-de-terre-familles.webp|Planche 4 — Les trois étages des vers de terre : épigés dans la litière de feuilles en surface, endogés creusant à l'horizontale dans la terre meuble, et grand ver anécique tirant une feuille de chêne dans sa galerie verticale bordée de turricules.|Illustration aquarelle en coupe montrant les trois familles de vers de terre dans leurs horizons respectifs du sol}}
 
 ### Le réseau des mycorhizes : l'« Internet » des racines
 
@@ -90,7 +92,7 @@ Leurs filaments d'une finesse extrême (les *hyphes*) se branchent sur les racin
 - Le champignon va chercher dans les minuscules pores de la terre de l'**eau** et du **phosphore** inaccessibles aux racines seules.
 - En échange, la plante lui livre une partie des **sucres** qu'elle fabrique grâce au soleil.
 
-{{figure:reseau-mycorhizes.webp|Planche 4 — Symbiose mycorhizienne : autour des racines d'un jeune plant, un fin réseau de filaments fongiques blancs explore chaque recoin entre les grains minéraux et les grumeaux d'humus.|Illustration aquarelle rapprochée des racines d'une jeune plante reliées à un réseau de mycélium blanc dans la terre}}
+{{figure:reseau-mycorhizes.webp|Planche 5 — Symbiose mycorhizienne : autour des racines d'un jeune plant, un fin réseau de filaments fongiques blancs explore chaque recoin entre les grains minéraux et les grumeaux d'humus.|Illustration aquarelle rapprochée des racines d'une jeune plante reliées à un réseau de mycélium blanc dans la terre}}
 
 ## Pourquoi ne retourne-t-on pas la terre en maraîchage bio ?
 
@@ -115,6 +117,8 @@ Un réflexe essentiel du débutant : **ne travaillez jamais un sol détrempé**,
 - Si de l'eau suinte ou si la boule reste collante comme de la pâte à modeler, **attendez quelques jours**. Travailler une terre mouillée détruit sa structure et crée des mottes dures comme de la pierre dès qu'elle sèche.
 - Si la boule s'effrite facilement d'une simple pression du pouce, le sol est **ressuyé** : c'est le moment idéal pour intervenir !
 :::
+
+{{figure:test-boule-main.webp|Planche 6 — Le test de la boule dans la paume : à gauche, une terre gorgée d'eau qui colle et brille (interdit d'y toucher) ; à droite, une terre « ressuyée » qui s'effrite en beaux grumeaux sous le pouce (prête à être aérée).|Illustration aquarelle de deux mains comparant une boule de terre trop mouillée et collante avec une terre ressuyée grumeleuse}}
 
 :::terrain Votre premier exercice concret dès cette semaine
 Avant même de passer au chapitre suivant, allez dehors avec un bocal, une petite pelle ou même une vieille cuillère. Prenez une poignée de terre, sentez son odeur (un sol vivant sent le sous-bois frais, jamais l'œuf pourri), faites le test de la boule dans votre main, puis lancez votre premier test du bocal sur le rebord d'une fenêtre !

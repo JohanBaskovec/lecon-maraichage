@@ -45,8 +45,10 @@ Une **haie vive champêtre** (noisetier, aubépine, sureau, charme, petits fruit
 
 Deux critères très concrets font la différence entre un potager abandonné en juillet et un potager qui nourrit la maison toute l'année :
 
-1. **La distance à l'eau** : un arrosoir plein pèse **10 à 12 kg**. Si votre robinet ou récupérateur d'eau de pluie est à 60 mètres, vous finirez par moins arroser. Placez votre récupérateur d'eau de pluie au plus près des planches (surélevé sur des parpaings pour glisser l'arrosoir dessous !).
+1. **La distance à l'eau** : un arrosoir plein pèse **10 à 12 kg**. Si votre robinet ou récupérateur d'eau de pluie est à 60 mètres, vous finirez par moins arroser. Placez votre récupérateur d'eau de pluie au plus près des planches (surélevé sur des parpaings ou des pierres pour glisser l'arrosoir dessous !).
 2. **La règle du « chemin quotidien »** : installez vos premières planches **là où vous passez tous les jours** (près de la cuisine ou de l'allée d'entrée), pas au fond caché du terrain. On dit en maraîchage que *« le meilleur engrais, c'est l'ombre du jardinier »* : passer 3 minutes chaque matin permet de repérer une attaque de limaces ou une terre qui sèche avant qu'il ne soit trop tard.
+
+{{figure:recuperateur-eau-pluie.webp|Planche 3 — Récupérateur d'eau de pluie en chêne raccordé à la gouttière et surélevé sur des pierres plates : l'arrosoir se remplit en quelques secondes juste à côté des premières planches, avec une eau douce à température ambiante.|Illustration aquarelle d'un tonneau récupérateur d'eau de pluie surélevé remplissant un arrosoir près d'un potager}}
 
 :::terrain Votre carnet d'observation sur 1 journée
 Choisissez une journée ensoleillée cette semaine et jetez un œil à votre terrain à **9 h, 13 h et 17 h**. Notez simplement sur une feuille :

@@ -25,6 +25,8 @@ Chaque organe de la plante remplit une fonction précise et coordonnée. Observo
 - **Les feuilles et leurs stomates** : ce sont les panneaux solaires de la plante. Leur couleur verte vient de la **chlorophylle**, un pigment qui capte l'énergie lumineuse. Sous chaque feuille, des milliers de minuscules bouches réglables appelées **stomates** s'ouvrent pour laisser entrer le CO₂ et relâcher l'oxygène (O₂) ainsi que la vapeur d'eau.
 - **Les fleurs, puis les fruits et les graines** : une fois pollinisée (par le vent ou les insectes), la fleur se transforme en fruit (gousse, tomate, courgette) chargé de protéger les graines qui assureront la génération suivante.
 
+{{figure:feuille-stomates-micro.webp|Planche 2 — Face inférieure d'une feuille nervurée et agrandissement naturaliste de l'épiderme : les petits orifices ovales bordés de deux cellules en forme de haricot sont les stomates, par lesquels la plante respire et capte le CO₂.|Planche botanique d'une feuille verte avec médaillon microscopique montrant les stomates ouverts}}
+
 ## Comment poussent les plantes : photosynthèse et double sève
 
 Pour grandir, une plante combine deux flux permanents qui circulent en sens inverse dans sa tige :
@@ -47,6 +49,8 @@ Savoir à quoi sert chaque minéral aide à comprendre ce que vos plantes essaie
 | **Calcium (Ca)** | Solidifie les parois des cellules végétales (le « ciment » cellulaire) | Extrémités jeunes déformées ; « cul noir » sur les tomates en cas d'arrosage irrégulier |
 | **Magnésium (Mg)** | Atome central de la molécule de **chlorophylle** | Jaunissement entre les nervures vertes sur les feuilles âgées |
 
+{{figure:carences-feuilles-comparaison.webp|Planche 3 — Lire un feuillage comme un livre ouvert (de gauche à droite) : feuille saine bien verte ; jaunissement uniforme par manque d'azote (N) ; reflets violacés par manque de phosphore (P) ; chlorose internervaire (nervures vertes sur fond jaune) typique d'un blocage de magnésium ou de fer.|Planche botanique diagnostique comparant quatre feuilles de tomate : saine, carence azote, carence phosphore et chlorose internervaire}}
+
 :::attention Attention à la fausse carence !
 Si une feuille jaunit, cela ne signifie pas forcément que le sol manque de minéraux ! Très souvent, les minéraux sont bien là, mais les racines **ne peuvent pas les absorber** parce que la terre est trop sèche, trop froide, ou au contraire noyée d'eau (asphyxie). Vérifiez toujours l'humidité et l'aération du sol avant d'ajouter quoi que ce soit.
 :::
@@ -63,7 +67,7 @@ Pourtant, si vous ouvrez un haricot préalablement trempé une nuit dans l'eau, 
 2. **L'embryon** : la future plante déjà dessinée en trois pièces — la **radicule** (future racine), la **tigelle** (future tige) et la **gemmule** (deux minuscules premières vraies feuilles repliées).
 3. **Les cotylédons (réserves nutritives)** : gorgés d'amidon, de protéines et de lipides, ils nourrissent le bébé plant dans l'obscurité totale du sol jusqu'à ce qu'il perce la surface et déploie ses premières feuilles vertes au soleil.
 
-{{figure:germination-graine-haricot.webp|Planche 2 — De la graine ouverte à la jeune plantule : (1) coupe montrant tégument, cotylédons et embryon ; (2) sortie de la radicule vers le bas ; (3) levée de la tigelle en crosse à travers la terre ; (4) ouverture des deux cotylédons et déploiement des premières vraies feuilles nervurées.|Planche naturaliste montrant en quatre étapes la coupe d'une graine de haricot et sa germination progressive}}
+{{figure:germination-graine-haricot.webp|Planche 4 — De la graine ouverte à la jeune plantule : (1) coupe montrant tégument, cotylédons et embryon ; (2) sortie de la radicule vers le bas ; (3) levée de la tigelle en crosse à travers la terre ; (4) ouverture des deux cotylédons et déploiement des premières vraies feuilles nervurées.|Planche naturaliste montrant en quatre étapes la coupe d'une graine de haricot et sa germination progressive}}
 
 ### Les 3 clés scientifiques de la germination
 

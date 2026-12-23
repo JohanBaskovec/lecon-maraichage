@@ -2,7 +2,7 @@ Quand on entre dans une jardinerie pour la première fois, on se retrouve face �
 
 Pas besoin de motoculteur bruyant, pas besoin d'essence, pas besoin de dizaines de gadgets. Mieux vaut investir dans **peu d'outils, mais solides, bien équilibrés et adaptés à votre taille** : ils vous accompagneront pendant vingt ans et rendront chaque séance au jardin fluide et silencieuse.
 
-{{figure:six-outils-planche.webp|Planche 3 — La panoplie complète du maraîcher à la main : de gauche à droite, la grelinette (5 dents), le râteau droit, le sarcloir oscillant, le plantoir en T, le cordeau en jute et l'arrosoir en zinc muni de sa pomme fine.|Planche naturaliste montrant six outils manuels de maraîchage alignés : grelinette, râteau, sarcloir oscillant, plantoir, cordeau et arrosoir}}
+{{figure:six-outils-planche.webp|Planche 1 — La panoplie complète du maraîcher à la main : de gauche à droite, la grelinette (5 dents), le râteau droit, le sarcloir oscillant, le plantoir en T, le cordeau en jute et l'arrosoir en zinc muni de sa pomme fine.|Planche naturaliste montrant six outils manuels de maraîchage alignés : grelinette, râteau, sarcloir oscillant, plantoir, cordeau et arrosoir}}
 
 ## Présentation des 6 outils indispensables
 
@@ -15,7 +15,7 @@ C'est la pièce maîtresse du maraîchage manuel moderne. Inventée en France da
 - **Son rôle** : décompacter et aérer la terre sur 20 à 25 cm avant d'installer une culture, sans jamais inverser les couches du sol.
 - **Combien de dents choisir ?** En sol léger ou équilibré, une **5 dents** avance vite ; en sol très argileux ou lourd (ou si vous avez un petit gabarit), une **4 dents** demande beaucoup moins d'effort.
 
-{{figure:grelinette-ergonomie.webp|Planche 4 — La grelinette en action : les deux manches en frêne permettent de répartir l'effort de façon symétrique sur les deux épaules et d'utiliser simplement le poids du corps pour enfoncer les dents.|Illustration aquarelle d'une grelinette française à 5 dents plantée dans une terre brune grumeleuse avec un trèfle et un ver de terre}}
+{{figure:grelinette-ergonomie.webp|Planche 2 — La grelinette en action : les deux manches en frêne permettent de répartir l'effort de façon symétrique sur les deux épaules et d'utiliser simplement le poids du corps pour enfoncer les dents.|Illustration aquarelle d'une grelinette française à 5 dents plantée dans une terre brune grumeleuse avec un trèfle et un ver de terre}}
 
 ### 2. Le râteau droit en acier — *Niveler et préparer le lit de semence*
 
@@ -38,6 +38,8 @@ Un simple bâton de bois dur (frêne ou buis) taillé en pointe, avec une poign�
 
 - **Son rôle** : ouvrir un trou propre et calibré dans la terre meuble pour y glisser des plants à racines nues (poireaux, oignons, salades) ou de petites mottes, puis refermer délicatement la terre autour des racines.
 
+{{figure:plantoir-repiquage-poireau.webp|Planche 4 — Repiquage d'un poireau au plantoir en T : le bois dur ouvre un puits conique propre de 10 cm dans la terre meuble où les racines habillées descendent droites sans se plier.|Coupe aquarelle montrant un plantoir en T creusant un trou à côté d'un jeune poireau repiqué}}
+
 ### 5. Le cordeau — *Semer droit pour mieux entretenir*
 
 Une bobine de ficelle en jute ou en lin tendue entre deux piquets de bois pointus.
@@ -50,6 +52,8 @@ Choisissez un arrosoir de 10 à 12 litres (en zinc durable ou en plastique épai
 
 - **Son rôle** : mouiller en pluie douce. Un jet d'eau brutal déplace les graines de laitue ou de carotte et tasse la surface de la terre en croûte dure.
 - **Astuce de pro** : orientez les trous de la pomme **vers le haut** pour que l'eau retombe en gouttelettes légères par gravité, comme une pluie de printemps !
+
+{{figure:arrosoir-pomme-haut.webp|Planche 5 — Le secret d'un arrosage qui ne déplace jamais les graines : pomme en laiton orientée vers le ciel pour créer un arc de pluie fine retombant en douceur sur les sillons fraîchement semés.|Illustration aquarelle d'un arrosoir en zinc avec la pomme orientée vers le haut arrosant un semis en pluie fine}}
 
 ## L'ergonomie : travailler longtemps sans jamais avoir mal au dos
 
@@ -67,7 +71,7 @@ Retenez ces trois règles simples avant chaque geste :
 
 Un bon outil en acier forgé et bois de frêne ne s'use presque pas — il s'abîme surtout par négligence : l'humidité de la terre collée provoque l'**oxydation (rouille)** du fer, tandis que le soleil et la pluie dessèchent les fibres du bois jusqu'à le fendre.
 
-{{figure:entretien-outils-huile.webp|Planche 4 — Le coin entretien du maraîcher : brosse dure pour ôter la terre, lime plate pour raviver le tranchant du sarcloir, et chiffon imbibé d'huile de lin qui polymérise au contact de l'air pour imperméabiliser naturellement les manches en frêne.|Illustration aquarelle d'un établi d'entretien d'outils avec huile de lin, chiffon en lin, lime plate, brosse et tête de sarcloir propre}}
+{{figure:entretien-outils-huile.webp|Planche 6 — Le coin entretien du maraîcher : brosse dure pour ôter la terre, lime plate pour raviver le tranchant du sarcloir, et chiffon imbibé d'huile de lin qui polymérise au contact de l'air pour imperméabiliser naturellement les manches en frêne.|Illustration aquarelle d'un établi d'entretien d'outils avec huile de lin, chiffon en lin, lime plate, brosse et tête de sarcloir propre}}
 
 :::retenir L'entretien en 30 secondes chrono
 - **Après chaque séance** : brossez la terre collée sur l'acier avant de ranger l'outil au sec. Une lame propre et affûtée pénètre deux fois plus facilement dans le sol.
