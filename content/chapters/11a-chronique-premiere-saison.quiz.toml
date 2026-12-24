@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 11.1 — Chronique d'une première saison réelle"
+intro = "Cinq questions pratiques pour traverser les aléas d'une première année sur 4 planches, vacances comprises."
+
+[[questions]]
+id = "chr-q1"
+kind = "choice"
+image = "vacances-ete-potager.webp"
+prompt = "Vous partez 14 jours en vacances fin juillet. Quel geste, souvent oublié la veille du départ, évite que vos pieds de courgettes et de haricots ne s'épuisent et stoppent leur production ?"
+options = [
+  "Laisser toutes les petites courgettes et jeunes haricots grossir sur pied pour les retrouver énormes au retour.",
+  "Récolter à blanc tous les fruits et gousses formés (même petits), pailler à 10–12 cm, arroser profondément la veille et, si possible, proposer au voisin de cueillir les récoltes pendant votre absence.",
+  "Retirer le paillage pour que la pluie entre mieux.",
+  "Semer une grande planche de carottes deux jours avant de fermer le portail."
+]
+correct_index = 1
+explanation = "Une courgette ou un haricot qui monte en graines envoie un signal hormonal à la plante d'arrêter sa floraison ! Récolter à blanc (et partager avec un voisin) garde les pieds productifs jusqu'en octobre."
+
+[[questions]]
+id = "chr-q2"
+kind = "choice"
+image = "chronique-quatre-planches.webp"
+prompt = "Sur un potager de 4 planches permanentes (4 m × 0,80 m = 12,8 m² cultivés), pourquoi recommande-t-on de commencer à cette échelle la première année ?"
+options = [
+  "Parce qu'il est interdit de cultiver plus de 15 m² sans tracteur.",
+  "Parce que 4 planches permettent déjà une rotation complète sur 4 ans et des dizaines de kilos de récoltes, tout en restant faciles à entretenir en 2 à 3 heures par semaine sans se laisser déborder.",
+  "Parce que les vers de terre ne colonisent jamais plus de quatre planches.",
+  "Parce que cela évite d'avoir besoin d'eau en été."
+]
+correct_index = 1
+explanation = "La première cause d'abandon en année 1 est de voir trop grand (100 m² envahis d'herbes en juin). Quatre planches maîtrisées produisent bien plus que dix planches délaissées !"
+
+[[questions]]
+id = "chr-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : Après la récolte des haricots en septembre, mieux vaut laisser la planche totalement nue tout l'hiver afin que le gel « repose » la terre."
+answer = false
+explanation = "Faux ! Un sol nu sous les pluies d'automne-hiver subit battance et lessivage des nitrates. On sème un engrais vert (moutarde, phacélie) ou l'on couvre de compost et feuilles mortes."
+
+[[questions]]
+id = "chr-q4"
+kind = "choice"
+prompt = "En avril, vos jeunes laitues à peine levées sont rasées par les limaces en une nuit pluvieuse. Quelle est la stratégie la plus fiable pour réussir immédiatement la relève ?"
+options = [
+  "Ressémer des graines directement sous un paillis de paille humide collé au sillon.",
+  "Repiquer des plants en mottes déjà vigoureux (4–5 feuilles), dégager le paillis sur 5 cm autour du collet et arroser le matin plutôt que le soir.",
+  "Retourner la planche à la bêche pour enfouir les limaces.",
+  "Renoncer aux laitues jusqu'à l'année prochaine."
+]
+correct_index = 1
+explanation = "Les limaces détruisent facilement des plantules à deux cotylédons, mais s'attaquent beaucoup moins à un plant déjà fort de 4–5 feuilles dont le collet reste sec et dégagé."
+
+[[questions]]
+id = "chr-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre la check-list des 48 heures avant un départ en vacances d'été :"
+steps = [
+  "Récolter à blanc courgettes, haricots, concombres et tomates mûrissantes",
+  "Désherber légèrement puis renforcer le paillis à 10–12 cm autour des pieds",
+  "Arroser profondément la veille au soir et remplir oyas ou cuve du goutte-à-goutte",
+  "Poser un voile d'ombrage sur les salades et inviter un voisin à cueillir les fruits d'été"
+]
+explanation = "Avec cette préparation de 90 minutes, un potager sur sol vivant traverse deux semaines d'été sans stress et vous attend encore productif au retour !"

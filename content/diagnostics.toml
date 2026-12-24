@@ -432,3 +432,52 @@ action_now = "Inspection matinale 2 fois par semaine dès mai : ramassez les adu
 prevention = "Rotation stricte de 4 ans, paillage épais (freine l'émergence et abrite les carabes), et association avec des haricots ou du lin."
 chapter_slug = "auxiliaires-et-prevention"
 chapter_number = "7.1"
+
+[[cases]]
+id = "grele-feuillage"
+category = "feuilles"
+plants = ["courges", "tomate-solanacees", "feuilles-salades", "toutes"]
+image = "grele-plantes-secours.webp"
+quick_check = "Feuilles subitement criblées de déchirures franches et tiges cassées juste après un orage violent ?"
+symptom = "Feuilles lacérées ou perforées de gros trous irréguliers, tiges brisées et fruits marqués d'impacts juste après un orage"
+kind = "physiologique"
+kind_label = "Aléa climatique (grêle)"
+diagnosis = "Dégâts d'orage de grêle"
+cause = "Impact mécanique de grêlons sur les limbes tendres et les apex."
+action_now = "Attendez 24–48 h que le soleil sèche les plaies, coupez proprement les tiges nettement brisées (en gardant les feuilles trouées encore vertes), n'apportez aucun engrais azoté et re-semez vite des cycles courts sur les vides."
+prevention = "Les filets anti-insectes (0,8 mm) ou filets d'ombrage posés sur arceaux amortissent très efficacement les petits et moyens grêlons."
+chapter_slug = "aleas-climatiques-resilience"
+chapter_number = "10.2"
+
+[[cases]]
+id = "gelee-tardive-feuilles"
+category = "feuilles"
+plants = ["tomate-solanacees", "legumineuses", "courges", "toutes"]
+image = "abris-saison-froide.webp"
+quick_check = "Feuilles noircies, molles et translucides au lever du soleil après une nuit claire et froide d'avril ou mai ?"
+symptom = "Jeunes pousses de pommes de terre, haricots, tomates ou courgettes soudainement molles, vitreuses puis noircies après une nuit claire"
+kind = "physiologique"
+kind_label = "Aléa climatique (gel tardif)"
+diagnosis = "Brûlure par gelée blanche ou gelée noire"
+cause = "Cristallisation de l'eau intracellulaire lorsque la température au ras du sol passe sous 0 °C (surtout en creux de pente)."
+action_now = "N'arrachez rien tout de suite ! Ombrez les plants pendant la matinée pour éviter un dégel trop brutal au soleil et patientez 5 à 7 jours : beaucoup de plants repartent des bourgeons bas."
+prevention = "Double voile P17 tendu sur arceaux dès 18 h la veille (sans toucher les feuilles), bords bien lestés au sol, et respect de la date locale de fin des gelées."
+chapter_slug = "aleas-climatiques-resilience"
+chapter_number = "10.2"
+
+[[cases]]
+id = "oiseaux-semis"
+category = "jeunes-plants"
+plants = ["legumineuses", "feuilles-salades", "toutes"]
+image = "campagnol-oiseaux-protection.webp"
+quick_check = "Jeunes pousses de petits pois ou haricots pincées net en plein jour, ou paillis tout retourné sur la planche ?"
+symptom = "Jeunes pousses de pois, haricots ou laitues sectionnées ou déterrées de jour, sans traces de mucus, avec paillis gratté"
+kind = "ravageur"
+kind_label = "Faune sauvage (protection douce)"
+diagnosis = "Grattage ou prélèvement par oiseaux (merles, pigeons, moineaux)"
+cause = "Les merles cherchent des vers sous le paillis frais et les pigeons/moineaux adorent les pousses sucrées de pois et laitues au printemps."
+action_now = "Posez immédiatement un filet léger à mailles serrées (≤ 15 mm ou filet 0,8 mm) bien tendu sur arceaux jusqu'à ce que les plants atteignent 15 cm."
+prevention = "Protégez systématiquement les semis de pois dès le jour du semis et réservez un petit abreuvoir ou tas de feuilles en bordure pour les merles, précieux alliés contre les larves le reste de l'année."
+chapter_slug = "autonomie-eau-biodiversite"
+chapter_number = "10.3"
+

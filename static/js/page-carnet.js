@@ -123,15 +123,16 @@ function initGardenProfileDashboard() {
         const grid = JSON.parse(gp.rotation_grid_json);
         if (Array.isArray(grid) && grid.length === 4) {
           const labels = {
-            fruits: "Fruits (An 1)",
-            racines: "Racines/Bulbes (An 2)",
-            feuilles: "Feuilles (An 3)",
-            fabacees: "Fabacées (An 4)",
+            fruits: "Fruits (gourmands)",
+            racines: "Racines / Bulbes",
+            feuilles: "Feuilles",
+            legum: "Légumineuses (+N₂)",
+            fabacees: "Légumineuses (+N₂)",
           };
           const rows = grid
             .map(
               (row, i) =>
-                `<tr><td><strong>Planche ${i + 1}</strong></td>${row
+                `<tr><td><strong>Planche ${String.fromCharCode(65 + i)}</strong></td>${row
                   .map((k) => `<td>${escapeHtml(labels[k] || k)}</td>`)
                   .join("")}</tr>`
             )
@@ -151,8 +152,18 @@ function initGardenProfileDashboard() {
     if (gp.garden_plan_json) {
       try {
         const plan = JSON.parse(gp.garden_plan_json);
-        if (plan && Array.isArray(plan.slots)) {
+        const bedIds = Array.isArray(plan?.beds)
+          ? plan.beds
+          : Array.isArray(plan?.slots)
+          ? plan.slots
+          : null;
+        if (bedIds && bedIds.length > 0) {
           const names = {
+            "tomates-rames": "Tomates tuteurées & haricots à rames (haute, 1,80 m)",
+            "pommes-de-terre": "Pommes de terre buttées (moyenne, 60 cm)",
+            "carottes-poireaux": "Carottes & poireaux alternés (moyenne, 40 cm)",
+            "choux-betteraves": "Choux & betteraves sous filet (moyenne, 50 cm)",
+            "laitues-fleurs": "Laitues, radis, aromatiques & œillets d'Inde (basse, 20 cm)",
             tomates: "Tomates tuteurées",
             haricots_rames: "Haricots à rames",
             carottes: "Carottes & poireaux",
@@ -160,16 +171,36 @@ function initGardenProfileDashboard() {
             laitues: "Laitues & radis",
             aromatiques: "Aromatiques & fleurs",
           };
-          const rows = ["Planche Nord", "Planche Centre", "Planche Sud"]
-            .map((lbl, idx) => `<li><strong>${lbl} :</strong> ${escapeHtml(names[plan.slots[idx]] || plan.slots[idx] || "—")}</li>`)
+          const weedLabels = {
+            "grelinette-extraction": "Extraction entière des rhizomes à la grelinette",
+            motoculteur: "Motoculteur (à éviter — fragmente les rhizomes)",
+            "tonte-rase": "Tonte rase seule (insuffisant contre le chiendent)",
+          };
+          const slotLabels =
+            bedIds.length === 4
+              ? ["Planche 1 (Nord)", "Planche 2 (Centre-Nord)", "Planche 3 (Centre-Sud)", "Planche 4 (Sud)"]
+              : ["Planche Nord", "Planche Centre", "Planche Sud"];
+          const rows = bedIds
+            .map(
+              (id, idx) =>
+                `<li><strong>${slotLabels[idx] || `Planche ${idx + 1}`} :</strong> ${escapeHtml(
+                  names[id] || id || "—"
+                )}</li>`
+            )
             .join("");
+          const weedLine = plan?.weedStrategy
+            ? `<p class="saved-plan-meta"><strong>Gestion du chiendent :</strong> ${escapeHtml(
+                weedLabels[plan.weedStrategy] || plan.weedStrategy
+              )}</p>`
+            : "";
           cards.push(`
             <div class="saved-plan-card">
               <div class="saved-plan-head">
-                <h3>Mon plan par strates</h3>
+                <h3>Mon plan par strates (Nord → Sud)</h3>
                 <a class="no-print" href="/cours/plan-potager-associations-vivaces#lab-plan-potager">Modifier →</a>
               </div>
               <ul class="saved-plan-list">${rows}</ul>
+              ${weedLine}
             </div>`);
         }
       } catch {}
@@ -178,16 +209,19 @@ function initGardenProfileDashboard() {
     if (gp.season_plan_json) {
       try {
         const s = JSON.parse(gp.season_plan_json);
-        if (s && s.spring) {
+        if (s && (s.springName || s.spring)) {
+          const sp = s.springName || s.spring;
+          const su = s.summerName || s.summer || "—";
+          const au = s.autumnName || s.autumn || "—";
           cards.push(`
             <div class="saved-plan-card">
               <div class="saved-plan-head">
                 <h3>Ma succession annuelle (3 récoltes)</h3>
                 <a class="no-print" href="/cours/calendrier-premiere-saison#lab-planificateur-saison">Modifier →</a>
               </div>
-              <p><strong>Printemps :</strong> ${escapeHtml(s.spring)} → <strong>Été :</strong> ${escapeHtml(
-            s.summer || "—"
-          )} → <strong>Automne-Hiver :</strong> ${escapeHtml(s.autumn || "—")}</p>
+              <p><strong>Printemps :</strong> ${escapeHtml(sp)} → <strong>Été :</strong> ${escapeHtml(
+            su
+          )} → <strong>Automne-Hiver :</strong> ${escapeHtml(au)}</p>
             </div>`);
         }
       } catch {}
@@ -504,6 +538,7 @@ function initExpressReview() {
   const startBtn = document.getElementById("start-express-review-btn");
   const mount = document.getElementById("express-review-mount");
   const bankEl = document.getElementById("revision-bank");
+  const serverProgEl = document.getElementById("server-progress-data");
   if (!startBtn || !mount || !bankEl) return;
 
   let bank = [];
@@ -515,6 +550,13 @@ function initExpressReview() {
   const eligible = bank.filter((q) => q.kind === "choice" || q.kind === "boolean");
   if (eligible.length === 0) return;
 
+  let serverProgress = null;
+  if (isAuthenticated() && serverProgEl) {
+    try {
+      serverProgress = JSON.parse(serverProgEl.textContent || "null");
+    } catch {}
+  }
+
   function shuffle(arr) {
     const copy = arr.slice();
     for (let i = copy.length - 1; i > 0; i--) {
@@ -524,32 +566,83 @@ function initExpressReview() {
     return copy;
   }
 
-  function pickQuestions() {
+  function getActiveProgressState() {
+    if (isAuthenticated() && serverProgress && typeof serverProgress === "object") {
+      return {
+        readChapters: Array.isArray(serverProgress.read_chapters) ? serverProgress.read_chapters : [],
+        quizzes: serverProgress.quizzes && typeof serverProgress.quizzes === "object" ? serverProgress.quizzes : {},
+        mastered: Array.isArray(serverProgress.mastered_questions) ? serverProgress.mastered_questions : [],
+        srsItems: Array.isArray(serverProgress.srs_items) ? serverProgress.srs_items : [],
+      };
+    }
     const local = loadLocalProgress();
-    const masteredSet = new Set(loadMasteredQuestionsLocal());
-    const missedKeys = new Set();
-    for (const [slug, q] of Object.entries(local.quizzes || {})) {
-      for (const id of q.last_missed_ids || []) {
-        const key = `${slug}::${id}`;
-        if (!masteredSet.has(key)) missedKeys.add(key);
+    return {
+      readChapters: local.read_chapters || [],
+      quizzes: local.quizzes || {},
+      mastered: loadMasteredQuestionsLocal(),
+      srsItems: [],
+    };
+  }
+
+  function pickQuestions() {
+    const state = getActiveProgressState();
+    const nowIso = new Date().toISOString();
+    const srsMap = new Map();
+    for (const item of state.srsItems) {
+      if (item && item.chapter_slug && item.question_id) {
+        srsMap.set(`${item.chapter_slug}::${item.question_id}`, item);
       }
     }
-    const readSet = new Set(local.read_chapters || []);
 
+    const masteredFreshSet = new Set();
+    const dueSrsKeys = new Set();
+    for (const key of state.mastered) {
+      const item = srsMap.get(key);
+      if (item && item.next_review_at && item.next_review_at <= nowIso) {
+        dueSrsKeys.add(key);
+      } else {
+        masteredFreshSet.add(key);
+      }
+    }
+    for (const [key, item] of srsMap.entries()) {
+      if (item.status === "review" || (item.next_review_at && item.next_review_at <= nowIso)) {
+        dueSrsKeys.add(key);
+      }
+    }
+
+    const missedKeys = new Set();
+    for (const [slug, q] of Object.entries(state.quizzes || {})) {
+      for (const id of q.last_missed_ids || []) {
+        const key = `${slug}::${id}`;
+        if (!masteredFreshSet.has(key)) missedKeys.add(key);
+      }
+    }
+    const readSet = new Set(state.readChapters);
+
+    const prioritySet = new Set([...missedKeys, ...dueSrsKeys]);
     const missedPool = shuffle(eligible.filter((q) => missedKeys.has(`${q.chapter_slug}::${q.id}`)));
+    const duePool = shuffle(
+      eligible.filter(
+        (q) => !missedKeys.has(`${q.chapter_slug}::${q.id}`) && dueSrsKeys.has(`${q.chapter_slug}::${q.id}`)
+      )
+    );
     const readPool = shuffle(
-      eligible.filter((q) => !missedKeys.has(`${q.chapter_slug}::${q.id}`) && readSet.has(q.chapter_slug))
+      eligible.filter(
+        (q) => !prioritySet.has(`${q.chapter_slug}::${q.id}`) && readSet.has(q.chapter_slug)
+      )
     );
     const otherPool = shuffle(
-      eligible.filter((q) => !missedKeys.has(`${q.chapter_slug}::${q.id}`) && !readSet.has(q.chapter_slug))
+      eligible.filter(
+        (q) => !prioritySet.has(`${q.chapter_slug}::${q.id}`) && !readSet.has(q.chapter_slug)
+      )
     );
-    return [...missedPool, ...readPool, ...otherPool].slice(0, 8);
+    return [...missedPool, ...duePool, ...readPool, ...otherPool].slice(0, 8);
   }
 
   async function persistSrsAnswer(q, isOk) {
     if (isAuthenticated()) {
       try {
-        await fetch("/api/v1/revision/answer", {
+        const res = await fetch("/api/v1/revision/answer", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
@@ -558,6 +651,12 @@ function initExpressReview() {
             correct: isOk,
           }),
         });
+        if (res.ok) {
+          const body = await res.json().catch(() => ({}));
+          if (body && body.progress) {
+            serverProgress = body.progress;
+          }
+        }
       } catch {
         recordRevisionAnswerLocal(q.chapter_slug, q.id, isOk);
       }

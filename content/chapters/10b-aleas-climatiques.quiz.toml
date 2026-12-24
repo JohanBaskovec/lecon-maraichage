@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 10.2 — Aléas climatiques et résilience au potager"
+intro = "Cinq questions pour adopter les bons réflexes face aux canicules, gelées tardives, orages de grêle et pluies prolongées."
+
+[[questions]]
+id = "cli-q1"
+kind = "choice"
+image = "voile-ombrage-canicule.webp"
+prompt = "Lors d'une canicule à 38 °C, les fleurs de vos tomates tombent sans former de fruits et les feuilles de courgettes pendent à 15 h. Quelle est l'analyse juste ?"
+options = [
+  "Il s'agit d'une attaque foudroyante de mildiou : pulvérisez immédiatement de la bouillie bordelaise.",
+  "Le pollen devient temporairement stérile au-dessus de 32–34 °C (coulure thermique) et les grandes feuilles limitent leur transpiration : posez un voile d'ombrage 30–50 %, maintenez 10 cm de paillis et vérifiez la turgescence le lendemain matin.",
+  "Il faut arroser abondamment tout le feuillage à 14 h en plein soleil pour le rafraîchir.",
+  "Il faut retirer tout le paillage pour que la terre respire mieux au soleil."
+]
+correct_index = 1
+explanation = "Au-delà de 32–34 °C, la coulure thermique est purement physiologique. Un voile d'ombrage sur arceaux baisse la température foliaire de 4 à 6 °C, et vérifier les feuilles à 7 h du matin évite de sur-arroser inutilement."
+
+[[questions]]
+id = "cli-q2"
+kind = "choice"
+image = "grele-plantes-secours.webp"
+prompt = "Un orage de grêle vient de perforer les feuilles de vos courgettes et de casser la tête d'un pied de tomate. Quel geste faut-il absolument ÉVITER dans les 48 heures ?"
+options = [
+  "Couper proprement les tiges nettement brisées une fois le feuillage ressuyé.",
+  "Laisser repartir un gourmand sain sur la tomate étêtée.",
+  "Retirer toutes les feuilles encore vertes simplement percées et booster le sol au purin d'ortie pur.",
+  "Re-semer une culture à cycle court (radis, laitues à couper) sur les zones totalement détruites."
+]
+correct_index = 2
+explanation = "Les feuilles trouées mais vertes continuent la photosynthèse pour cicatriser la plante, et un coup de fouet azoté juste après des blessures favorise les maladies cryptogamiques."
+
+[[questions]]
+id = "cli-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : Par veille de gelée tardive en mai, il est recommandé de laisser le voile P17 reposer directement sur les feuilles mouillées des pommes de terre et haricots pour bien les serrer."
+answer = false
+explanation = "Faux ! Le contact direct d'un voile humide gèle les tissus foliaires par conduction. On tend toujours le voile P17 (idéalement en double épaisseur) sur des arceaux sans toucher le feuillage, en lestant bien les bords au sol."
+
+[[questions]]
+id = "cli-q4"
+kind = "choice"
+prompt = "Après quinze jours de pluies continues sur votre sol argileux saturé d'eau, quelle est la règle absolue pour ne pas abîmer votre potager pour toute l'année ?"
+options = [
+  "Passer immédiatement la grelinette en profondeur pour faire descendre l'eau.",
+  "Ne jamais marcher ni travailler dans la terre saturée : rester dans les passe-pieds broyés, dégager le paillis autour des collets et attendre que le sol soit ressuyé.",
+  "Retourner toute la parcelle à la bêche dès la première éclaircie.",
+  "Recouvrir toute la planche d'une bâche plastique hermétique posée sur les légumes."
+]
+correct_index = 1
+explanation = "Travailler ou piétiner une argile saturée d'eau détruit la structure grumeleuse et crée des mottes bétonnées pour des mois. Patience dans les passe-pieds jusqu'au ressuyage !"
+
+[[questions]]
+id = "cli-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre les gestes de récupération après un violent orage de grêle en juin :"
+steps = [
+  "Patienter 24 à 48 heures que le soleil sèche les plaies avant de toucher aux feuillages",
+  "Tailler proprement au sécateur les tiges cassées et fruits fendus en gardant les feuilles trouées encore vertes",
+  "S'abstenir d'apporter de l'azote rapide afin de laisser les plantes cicatriser sans pousses fragiles",
+  "Re-semer des cultures rapides (haricots nains, radis, laitues) dans les espaces laissés vides"
+]
+explanation = "Sécher d'abord, nettoyer sobrement sans défolier, ne pas forcer à l'azote, puis combler les trous avec des cycles courts : c'est la recette d'un rebond rapide et sain."

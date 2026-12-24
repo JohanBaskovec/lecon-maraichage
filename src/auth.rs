@@ -111,6 +111,30 @@ pub fn generate_session_token() -> String {
     hex::encode(bytes)
 }
 
+/// Generates a human-readable, printable 80-bit recovery code (`XXXX-XXXX-XXXX-XXXX`)
+/// using an unambiguous 32-character alphabet (no 0/O/1/I).
+pub fn generate_recovery_code() -> String {
+    const ALPHABET: &[u8; 32] = b"23456789ABCDEFGHJKLMNPQRSTUVWXYZ";
+    let mut bytes = [0u8; 16];
+    rand::thread_rng().fill_bytes(&mut bytes);
+    let mut out = String::with_capacity(19);
+    for (i, b) in bytes.iter().enumerate() {
+        if i > 0 && i % 4 == 0 {
+            out.push('-');
+        }
+        out.push(ALPHABET[(b & 31) as usize] as char);
+    }
+    out
+}
+
+/// Normalizes a user-supplied recovery code (strips spaces/hyphens and uppercases).
+pub fn normalize_recovery_code(raw: &str) -> String {
+    raw.chars()
+        .filter(|c| c.is_ascii_alphanumeric())
+        .map(|c| c.to_ascii_uppercase())
+        .collect()
+}
+
 pub fn hash_session_token(token: &str) -> String {
     let mut hasher = Sha256::new();
     hasher.update(token.as_bytes());

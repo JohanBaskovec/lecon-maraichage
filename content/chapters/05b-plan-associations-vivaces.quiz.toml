@@ -4,6 +4,7 @@ intro = "Vérifiez que vous savez orienter vos strates végétales, choisir de v
 [[questions]]
 kind = "choice"
 id = "plan-q1"
+image = "plan-potager-strates.webp"
 prompt = "Dans un potager situé dans l'hémisphère Nord, où faut-il placer les cultures hautes (tomates tuteurées, haricots à rames) par rapport aux légumes bas (laitues, radis) ?"
 options = [
   "Au Nord du potager, afin que leur ombre ne tombe jamais sur les légumes bas",
@@ -30,6 +31,7 @@ explanation = "C'est une complémentarité temporelle : le radis germe vite (3�
 [[questions]]
 kind = "boolean"
 id = "plan-q3"
+image = "vivaces-racines-potager.webp"
 prompt = "Vrai ou faux : passer un motoculteur à fraises rotatives est la meilleure méthode rapide pour éliminer définitivement le chiendent et le liseron."
 answer = false
 explanation = "Faux ! Les lames découpent les rhizomes du chiendent et les racines du liseron en dizaines de tronçons, et chaque morceau muni d'un bourgeon redonne un nouveau plant. On extrait entier à la grelinette/fourche (chiendent) ou on épuise sans lumière (liseron)."

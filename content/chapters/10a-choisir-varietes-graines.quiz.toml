@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 10.1 — Variétés, panier de graines et faculté germinative"
+intro = "Cinq questions pour choisir des semences adaptées à votre climat et éviter les semis perdus."
+
+[[questions]]
+id = "var-q1"
+kind = "choice"
+prompt = "Quelle est la principale différence agronomique entre une variété population (reproductible) et un hybride F1 au potager familial ?"
+options = [
+  "Un hybride F1 est forcément un organisme génétiquement modifié (OGM) interdit en agriculture biologique.",
+  "La variété population donne des graines fidèles d'une année sur l'autre (surtout chez les autogames), alors que les graines ressemées d'un hybride F1 donnent des plants hétérogènes.",
+  "Les variétés populations ne germent jamais en dessous de 25 °C.",
+  "Un hybride F1 ne nécessite aucun arrosage ni aucun compost."
+]
+correct_index = 1
+explanation = "Un hybride F1 n'est pas un OGM (c'est un croisement classique de deux lignées parentales), mais sa descendance F2 éclate génétiquement. Les variétés populations reproductibles permettent de récolter ses propres semences fidèles et étalent mieux les récoltes."
+
+[[questions]]
+id = "var-q2"
+kind = "choice"
+image = "legume-panais.webp"
+prompt = "Vous retrouvez au fond d'un tiroir un sachet entamé de graines de panais vieux de trois ans. Quelle est la réaction la plus prudente ?"
+options = [
+  "Le semer tel quel sur toute une planche de 4 m sans vérification : toutes les graines se gardent 10 ans.",
+  "Racheter un sachet frais de l'année (ou faire d'abord un test sur essuie-tout humide), car la faculté germinative du panais chute dès 1 à 2 ans.",
+  "Faire bouillir les graines 5 minutes pour les réveiller avant de semer.",
+  "Les enterrer à 10 cm de profondeur pour les protéger du froid."
+]
+correct_index = 1
+explanation = "Le panais (avec l'oignon) possède l'une des durées germinatives les plus courtes du potager (1 à 2 ans maximum). Semer un vieux sachet sans test fait perdre un mois entier sur une planche."
+
+[[questions]]
+id = "var-q3"
+kind = "choice"
+image = "varietes-catalogue-graines.webp"
+prompt = "Lors d'un test sur essuie-tout humide avec 10 graines de laitue vieilles de quatre ans, seulement 3 graines sortent une radicule au bout de 10 jours (30 %). Que décidez-vous ?"
+options = [
+  "Je renouvelle le sachet : sous 50 % de germination, les plantules restantes manquent souvent de vigueur et risquent de laisser la planche clairsemée.",
+  "C'est un taux excellent, je sème une seule graine tous les 50 cm.",
+  "Je stocke le sachet au soleil sur un radiateur pendant une semaine pour le recharger.",
+  "Je mélange les graines avec du marc de café pur pour stimuler la levée."
+]
+correct_index = 0
+explanation = "En dessous de 50 % de germination, non seulement la moitié des graines ne lèvent pas, mais celles qui germent tardivement produisent souvent des plantules faibles. Mieux vaut renouveler le sachet."
+
+[[questions]]
+id = "var-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : En climat continental ou de montagne (gelées tardives fin mai, froid dès fin septembre), choisir des variétés de tomates « hâtives » (cycle court de 55–65 jours) est bien plus déterminant que d'ajouter plus d'engrais."
+answer = true
+explanation = "Vrai ! Aucun engrais ne peut compenser une saison trop courte pour une variété tardive de 90 jours. La précocité variétale est l'outil numéro un d'adaptation au climat local."
+
+[[questions]]
+id = "var-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre les étapes d'un test de germination fiable sur essuie-tout :"
+steps = [
+  "Humidifier sans excès une feuille d'essuie-tout pliée et la poser dans une soucoupe",
+  "Disposer 10 graines bien espacées, replier et couvrir pour garder l'humidité à 18–22 °C",
+  "Observer l'apparition des radicules sur 4 à 10 jours selon l'espèce",
+  "Compter les graines germées sur 10 pour décider : semis normal (≥ 8), plus dense (5–7) ou renouvellement (< 5)"
+]
+explanation = "Simple, gratuit et rigoureux : compter sur 10 graines donne immédiatement le pourcentage germinatif réel avant d'engager une planche entière."

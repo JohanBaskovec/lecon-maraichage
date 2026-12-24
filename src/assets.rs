@@ -424,6 +424,7 @@ pub async fn serve_sw() -> Response {
         "/glossaire".into(),
         "/legumes".into(),
         "/diagnostic".into(),
+        "/defi".into(),
         "/search-index.json".into(),
         asset_url("css/fonts.css"),
         asset_url("css/style.css"),

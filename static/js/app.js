@@ -150,16 +150,17 @@ export function loadLocalProgress() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) {
-      return { read_chapters: [], completed_exercises: [], quizzes: {} };
+      return { read_chapters: [], completed_exercises: [], completed_missions: [], quizzes: {} };
     }
     const parsed = JSON.parse(raw);
     return {
       read_chapters: Array.isArray(parsed.read_chapters) ? parsed.read_chapters : [],
       completed_exercises: Array.isArray(parsed.completed_exercises) ? parsed.completed_exercises : [],
+      completed_missions: Array.isArray(parsed.completed_missions) ? parsed.completed_missions : [],
       quizzes: parsed.quizzes && typeof parsed.quizzes === "object" ? parsed.quizzes : {},
     };
   } catch {
-    return { read_chapters: [], completed_exercises: [], quizzes: {} };
+    return { read_chapters: [], completed_exercises: [], completed_missions: [], quizzes: {} };
   }
 }
 
@@ -176,6 +177,7 @@ export function hasLocalProgress() {
   return (
     p.read_chapters.length > 0 ||
     p.completed_exercises.length > 0 ||
+    p.completed_missions.length > 0 ||
     Object.keys(p.quizzes).length > 0 ||
     loadMasteredQuestionsLocal().length > 0
   );
@@ -197,6 +199,7 @@ export function buildSyncPayload() {
   return {
     read_chapters: p.read_chapters,
     completed_exercises: p.completed_exercises,
+    completed_missions: p.completed_missions,
     quizzes,
     mastered_questions: loadMasteredQuestionsLocal(),
   };
@@ -252,6 +255,49 @@ export async function setChapterRead(slug, completed) {
     saveLocalProgress(local);
     return local;
   }
+}
+
+export async function setMissionCompleted(slug, completed) {
+  if (isAuthenticated()) {
+    const res = await fetch(`/api/v1/chapters/${encodeURIComponent(slug)}/mission`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ completed }),
+    });
+    if (!res.ok) throw new Error("Impossible d'enregistrer la mission.");
+    return (await res.json()).progress;
+  } else {
+    const local = loadLocalProgress();
+    const set = new Set(local.completed_missions);
+    if (completed) set.add(slug);
+    else set.delete(slug);
+    local.completed_missions = Array.from(set);
+    saveLocalProgress(local);
+    return local;
+  }
+}
+
+export async function addGardenLogQuick(entry) {
+  const payload = {
+    log_date: entry.log_date || new Date().toISOString().slice(0, 10),
+    bed_number: Number(entry.bed_number) || 0,
+    crop_slug: entry.crop_slug || "",
+    action_kind: entry.action_kind || "observation",
+    note: entry.note || "",
+  };
+  if (isAuthenticated()) {
+    const res = await fetch("/api/v1/garden/logs", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    if (!res.ok) throw new Error("Impossible d'enregistrer dans le journal.");
+    return (await res.json()).log;
+  }
+  const cur = loadGardenLogsLocal();
+  const created = { id: Date.now(), ...payload, created_at: new Date().toISOString() };
+  saveGardenLogsLocal([created, ...cur].slice(0, 500));
+  return created;
 }
 
 export async function recordQuizAttempt(slug, score, total, missedIds) {
@@ -447,6 +493,75 @@ function initChapterReadToggle() {
       btn.disabled = false;
     }
   });
+}
+
+function initFieldMission() {
+  const toggleBtn = document.getElementById("toggle-mission-btn");
+  const logBtn = document.getElementById("log-mission-btn");
+  if (!toggleBtn) return;
+
+  const slug = toggleBtn.dataset.chapterSlug;
+  const pill = document.getElementById("mission-status-pill");
+  const feedback = document.getElementById("mission-log-feedback");
+
+  function applyMissionState(done) {
+    toggleBtn.dataset.missionDone = done ? "true" : "false";
+    toggleBtn.textContent = done ? "✓ Mission réalisée" : "Valider ma mission terrain";
+    toggleBtn.classList.toggle("btn-completed", done);
+    toggleBtn.classList.toggle("btn-primary", !done);
+    if (pill) {
+      pill.textContent = done ? "✓ Mission accomplie" : "À faire sur le terrain";
+      pill.classList.toggle("is-done", done);
+    }
+  }
+
+  if (!isAuthenticated()) {
+    const local = loadLocalProgress();
+    if (Array.isArray(local.completed_missions) && local.completed_missions.includes(slug)) {
+      applyMissionState(true);
+    }
+  }
+
+  toggleBtn.addEventListener("click", async () => {
+    const next = toggleBtn.dataset.missionDone !== "true";
+    toggleBtn.disabled = true;
+    try {
+      await setMissionCompleted(slug, next);
+      applyMissionState(next);
+    } catch (err) {
+      if (feedback) feedback.textContent = err.message || "Erreur lors de l'enregistrement.";
+    } finally {
+      toggleBtn.disabled = false;
+    }
+  });
+
+  if (logBtn) {
+    logBtn.addEventListener("click", async () => {
+      logBtn.disabled = true;
+      try {
+        const title = logBtn.dataset.missionTitle || "Mission terrain";
+        const actionKind = logBtn.dataset.logAction || "observation";
+        const cropSlug = logBtn.dataset.logCrop || "";
+        await addGardenLogQuick({
+          action_kind: actionKind,
+          crop_slug: cropSlug,
+          note: `Mission terrain : ${title}`,
+        });
+        if (toggleBtn.dataset.missionDone !== "true") {
+          await setMissionCompleted(slug, true);
+          applyMissionState(true);
+        }
+        if (feedback) {
+          feedback.innerHTML =
+            'Consigné dans votre <a href="/carnet#dash-log-heading">Journal de terrain</a> ✓';
+        }
+      } catch (err) {
+        if (feedback) feedback.textContent = err.message || "Impossible de consigner.";
+      } finally {
+        logBtn.disabled = false;
+      }
+    });
+  }
 }
 
 function initChapterReadingUX() {
@@ -697,10 +812,33 @@ function initAnonymousDashboard() {
 
   const readEl = document.getElementById("dash-read-count");
   const exEl = document.getElementById("dash-ex-count");
+  const missionEl = document.getElementById("dash-mission-count");
   const missedEl = document.getElementById("dash-missed-count");
   if (readEl) readEl.textContent = `${readCount} / ${catalog.length}`;
   if (exEl) exEl.textContent = `${exDoneTotal} / ${exTotal}`;
+  if (missionEl) {
+    const missionSet = new Set(Array.isArray(local.completed_missions) ? local.completed_missions : []);
+    const validSlugs = new Set(catalog.map((c) => c.slug));
+    let mDone = 0;
+    for (const s of missionSet) {
+      if (validSlugs.has(s)) mDone += 1;
+    }
+    missionEl.textContent = `${mDone} / ${catalog.length}`;
+  }
   if (missedEl) missedEl.textContent = String(missedCards.length);
+
+  const challEl = document.getElementById("dash-challenge-summary");
+  if (challEl) {
+    try {
+      const saved = JSON.parse(localStorage.getItem("maraichage_challenge_best_v1") || "null");
+      if (saved && typeof saved.best_score === "number") {
+        const attempts = Number(saved.attempts) || 1;
+        challEl.innerHTML = `Meilleur score : <strong>${saved.best_score} / 100</strong> (${escapeHtml(
+          saved.best_badge || ""
+        )}) · ${attempts} saison${attempts > 1 ? "s" : ""} jouée${attempts > 1 ? "s" : ""}.`;
+      }
+    } catch {}
+  }
 
   const listEl = document.getElementById("dash-missed-list");
   if (listEl && missedCards.length > 0) {
@@ -722,9 +860,15 @@ function initAnonymousDashboard() {
 function initAuthForms() {
   const regForm = document.getElementById("register-form");
   const loginForm = document.getElementById("login-form");
+  const recoverForm = document.getElementById("recover-form");
+
   if (regForm && loginForm) {
     const errorBox = document.getElementById("auth-error");
     const noticeBox = document.getElementById("local-sync-notice");
+    const regRecoveryBox = document.getElementById("register-recovery-box");
+    const regRecoveryCodeEl = document.getElementById("register-recovery-code");
+    const copyRegRecoveryBtn = document.getElementById("copy-reg-recovery-btn");
+    const printRegRecoveryBtn = document.getElementById("print-reg-recovery-btn");
 
     const hasProg = hasLocalProgress();
     const hasGarden = hasLocalGardenProfile();
@@ -744,6 +888,27 @@ function initAuthForms() {
       errorBox.textContent = msg || "";
     }
 
+    function revealOneTimeRecoveryCode(code) {
+      if (!regRecoveryBox || !regRecoveryCodeEl || !code) {
+        window.location.href = "/carnet";
+        return;
+      }
+      regForm.hidden = true;
+      loginForm.hidden = true;
+      if (recoverForm) recoverForm.hidden = true;
+      const tabBar = document.querySelector(".auth-tabs");
+      if (tabBar) tabBar.hidden = true;
+      if (noticeBox) noticeBox.hidden = true;
+      regRecoveryCodeEl.textContent = code;
+      regRecoveryBox.hidden = false;
+      copyRegRecoveryBtn?.addEventListener("click", () => {
+        navigator.clipboard?.writeText(code).then(() => {
+          copyRegRecoveryBtn.textContent = "✓ Code copié";
+        }).catch(() => {});
+      });
+      printRegRecoveryBtn?.addEventListener("click", () => window.print());
+    }
+
     const tabs = Array.from(document.querySelectorAll("[data-auth-tab]"));
     function activateTab(target) {
       tabs.forEach((t) => {
@@ -754,6 +919,7 @@ function initAuthForms() {
       });
       regForm.hidden = target !== "register";
       loginForm.hidden = target !== "login";
+      if (recoverForm) recoverForm.hidden = target !== "recover";
       showError("");
     }
 
@@ -804,7 +970,7 @@ function initAuthForms() {
             localStorage.removeItem(GARDEN_DIRTY_KEY);
           } catch {}
         }
-        window.location.href = "/carnet";
+        revealOneTimeRecoveryCode(body.recovery_code);
       } catch {
         showError("Erreur réseau. Réessayez dans un instant.");
       } finally {
@@ -852,11 +1018,39 @@ function initAuthForms() {
         submitBtn.disabled = false;
       }
     });
+
+    recoverForm?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      showError("");
+      const username = recoverForm.username.value.trim();
+      const recovery_code = recoverForm.recovery_code.value.trim();
+      const new_password = recoverForm.new_password.value;
+      const submitBtn = recoverForm.querySelector("button[type='submit']");
+      submitBtn.disabled = true;
+      try {
+        const res = await fetch("/api/v1/auth/recover", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ username, recovery_code, new_password }),
+        });
+        const body = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          showError(body.error || "Impossible de réinitialiser le mot de passe.");
+          return;
+        }
+        revealOneTimeRecoveryCode(body.recovery_code);
+      } catch {
+        showError("Erreur réseau. Réessayez dans un instant.");
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
   }
 
   // Account management forms when logged in
   const profileForm = document.getElementById("profile-form");
   const passwordForm = document.getElementById("password-form");
+  const recoveryRegenForm = document.getElementById("recovery-regen-form");
   const deleteForm = document.getElementById("delete-account-form");
   const accErr = document.getElementById("account-error");
   const accOk = document.getElementById("account-success");
@@ -924,6 +1118,46 @@ function initAuthForms() {
       }
       passwordForm.reset();
       setAccountMsg("Mot de passe modifié ! Toutes les autres sessions ont été déconnectées.", "");
+    } catch {
+      setAccountMsg("", "Erreur réseau. Réessayez dans un instant.");
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
+  });
+
+  recoveryRegenForm?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    setAccountMsg("", "");
+    const current_password = recoveryRegenForm.current_password.value;
+    const submitBtn = recoveryRegenForm.querySelector("button[type='submit']");
+    if (submitBtn) submitBtn.disabled = true;
+    try {
+      const res = await fetch("/api/v1/account/recovery-code", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ current_password }),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setAccountMsg("", body.error || "Impossible de renouveler le code de secours.");
+        return;
+      }
+      recoveryRegenForm.reset();
+      const box = document.getElementById("account-recovery-box");
+      const val = document.getElementById("account-recovery-code");
+      const copyBtn = document.getElementById("copy-account-recovery-btn");
+      const printBtn = document.getElementById("print-account-recovery-btn");
+      if (box && val && body.recovery_code) {
+        val.textContent = body.recovery_code;
+        box.hidden = false;
+        copyBtn?.addEventListener("click", () => {
+          navigator.clipboard?.writeText(body.recovery_code).then(() => {
+            copyBtn.textContent = "✓ Code copié";
+          }).catch(() => {});
+        });
+        printBtn?.addEventListener("click", () => window.print());
+      }
+      setAccountMsg("Nouveau code de secours généré ! Notez-le ou imprimez-le maintenant.", "");
     } catch {
       setAccountMsg("", "Erreur réseau. Réessayez dans un instant.");
     } finally {
@@ -1101,6 +1335,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initLogoutButtons();
   initHomeProgress();
   initChapterReadToggle();
+  initFieldMission();
   initChapterReadingUX();
   initBackToTop();
   initLightbox();

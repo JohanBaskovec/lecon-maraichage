@@ -1,5 +1,5 @@
 import { escapeHtml, loadGardenProfileLocal, saveGardenProfilePatch } from "./app.js";
-import { shiftMonths } from "./agronomy-math.js";
+import { shiftCropMonths } from "./agronomy-math.js";
 
 function initAgendaPage() {
   const root = document.getElementById("agenda-root");
@@ -66,7 +66,8 @@ function initAgendaPage() {
 
   function render() {
     const cl = climateMap[activeClimate] || climates[0];
-    const shift = cl ? Number(cl.spring_shift_months) || 0 : 0;
+    const springShift = cl ? Number(cl.spring_shift_months) || 0 : 0;
+    const autumnShift = cl ? Number(cl.autumn_shift_months) || 0 : 0;
     const guide = monthMap[activeMonth] || months[0];
 
     climateBtns.forEach((b) => {
@@ -103,9 +104,9 @@ function initAgendaPage() {
     const toHarvest = [];
 
     for (const crop of crops) {
-      const sow = shiftMonths(crop.sow_months || [], shift);
-      const plant = shiftMonths(crop.plant_months || [], shift);
-      const harvest = shiftMonths(crop.harvest_months || [], shift);
+      const sow = shiftCropMonths(crop.sow_months || [], springShift, autumnShift);
+      const plant = shiftCropMonths(crop.plant_months || [], springShift, autumnShift);
+      const harvest = shiftCropMonths(crop.harvest_months || [], springShift, autumnShift);
       if (sow.includes(activeMonth)) toSow.push(crop);
       if (plant.includes(activeMonth)) toPlant.push(crop);
       if (harvest.includes(activeMonth)) toHarvest.push(crop);

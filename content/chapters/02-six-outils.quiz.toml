@@ -17,6 +17,7 @@ explanation = "Un rang parfaitement rectiligne permet de faire glisser le sarclo
 [[questions]]
 kind = "choice"
 id = "outils-q2"
+image = "arrosoir-pomme-haut.webp"
 prompt = "Comment doit-on orienter la pomme d'un arrosoir lorsqu'on arrose un semis tout juste réalisé ?"
 options = [
   "Trous vers le haut pour que l'eau retombe en pluie très fine",
@@ -30,6 +31,7 @@ explanation = "Trous vers le haut, l'eau décrit un petit arc et retombe douceme
 [[questions]]
 kind = "boolean"
 id = "outils-q3"
+image = "sarcloir-fil-blanc.webp"
 prompt = "Vrai ou faux : le sarcloir oscillant est conçu pour arracher de grandes mauvaises herbes déjà hautes de 30 cm et bien enracinées."
 answer = false
 explanation = "Faux ! Le sarcloir oscillant brille en prévention, dès le stade « fil blanc » (minuscule germe blanc sous ou au ras de la croûte) ou au stade cotylédons, qu'il tranche à 1–2 cm de profondeur en quelques secondes."

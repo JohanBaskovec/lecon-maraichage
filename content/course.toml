@@ -22,6 +22,17 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     title = "Simulateur du test du bocal"
     script = "widget-bocal.js"
 
+
+    [modules.chapters.mission]
+    title = "Réaliser le test du bocal et du boudin sur votre terre"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Prélevez deux poignées de terre à 5–15 cm de profondeur (hors cailloux et racines) dans votre jardin ou bac.",
+      "Faites le test tactile (boudin humide entre les paumes) puis versez 1/3 de terre et 2/3 d'eau dans un bocal transparent et secouez 1 minute.",
+      "Observez le sable au fond après 1 min, puis le limon et l'argile 24 h plus tard, et notez votre texture dans votre Profil Potager.",
+    ]
   [[modules.chapters]]
   slug = "comment-pousse-une-plante"
   number = "1.2"
@@ -37,6 +48,17 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     title = "Simulateur de germination et croissance"
     script = "widget-plante.js"
 
+
+    [modules.chapters.mission]
+    title = "Disséquer une graine de haricot trempée à l'œil nu"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = "haricot-vert"
+    steps = [
+      "Faites tremper 2 graines sèches de haricot ou de fève dans un verre d'eau tiède pendant quelques heures.",
+      "Retirez délicatement le tégument (la peau) et ouvrez les deux cotylédons comme un petit livre sans les casser.",
+      "Repérez à l'intérieur l'embryon miniature (radicule et premières feuilles) et imaginez ses réserves face à une graine minuscule de laitue.",
+    ]
   [[modules.chapters]]
   slug = "observer-son-terrain"
   number = "1.3"
@@ -52,6 +74,17 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     title = "Simulateur d'ensoleillement et d'ombres"
     script = "widget-boussole.js"
 
+
+    [modules.chapters.mission]
+    title = "Cartographier le soleil, le vent et les ombres de votre parcelle"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Repérez le plein Sud (boussole de téléphone ou soleil à midi solaire) et notez les murs, haies ou arbres qui portent ombre le matin et le soir.",
+      "Identifiez le sens du vent dominant (souvent Ouest/Sud-Ouest ou Nord-Est) et l'éventuel point bas où l'air froid ou l'eau stagne.",
+      "Esquissez la zone la plus lumineuse (6 h+ de soleil) pour vos futures planches d'été et notez votre zone climatique dans le carnet.",
+    ]
 [[modules]]
 id = "outils-manuels"
 number = 2
@@ -73,6 +106,17 @@ summary = "Un petit jeu d'outils bien choisis suffit pour cultiver plusieurs cen
     title = "Atelier : quel outil pour ce geste ?"
     script = "widget-outils.js"
 
+
+    [modules.chapters.mission]
+    title = "Faire l'inventaire ergonomique de vos outils à la maison"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Rassemblez les outils déjà présents chez vous et vérifiez la longueur de chaque manche (un manche de râteau ou sarcloir doit arriver entre votre épaule et votre oreille).",
+      "Repérez les outils réellement utiles sur sol vivant (fourche/grelinette, sarcloir, râteau, transplantoir, cordeau, arrosoir à pomme fine).",
+      "Notez l'unique outil prioritaire à acquérir ou emprunter avant le printemps au lieu d'acheter un lot complet inutile.",
+    ]
   [[modules.chapters]]
   slug = "affuter-et-entretenir"
   number = "2.2"
@@ -88,6 +132,17 @@ summary = "Un petit jeu d'outils bien choisis suffit pour cultiver plusieurs cen
     title = "Atelier : 5 diagnostics d'entretien d'outils"
     script = "widget-entretien.js"
 
+
+    [modules.chapters.mission]
+    title = "Nettoyer, affûter à 25–30° et huiler un outil coupant"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Brossez la terre sèche d'une lame (binette, sarcloir ou sécateur) puis essuyez-la au chiffon sec.",
+      "Passez une lime plate ou pierre à affûter en respectant l'angle d'origine (25–30° côté biseau uniquement) en poussant toujours vers l'extérieur.",
+      "Passez un chiffon légèrement imbibé d'huile de lin (ou végétale) sur l'acier et le manche en bois pour le protéger de la rouille.",
+    ]
 [[modules]]
 id = "planches-permanentes"
 number = 3
@@ -109,6 +164,17 @@ summary = "Dessiner des planches de 75 à 80 cm de large qu'on ne piétine plus 
     title = "Mélangeur scientifique de compost (C/N)"
     script = "widget-compost.js"
 
+
+    [modules.chapters.mission]
+    title = "Piqueter votre première planche permanente de 80 cm"
+    duration = "15 min"
+    log_action = "paillage"
+    log_crop = ""
+    steps = [
+      "Plantez 4 piquets reliés au cordeau pour délimiter une planche de 80 cm de large (longueur 2 à 4 m) bordée d'un passe-pied de 30–40 cm.",
+      "Vérifiez que vous atteignez confortablement le centre de la planche des deux côtés sans jamais poser le pied sur la zone cultivée.",
+      "Si vous démarrez sur pelouse, tondez ras, arrosez et posez une première couche de cartons bruns sans ruban adhésif lestés de feuilles ou paille.",
+    ]
   [[modules.chapters]]
   slug = "faux-semis"
   number = "3.2"
@@ -124,6 +190,17 @@ summary = "Dessiner des planches de 75 à 80 cm de large qu'on ne piétine plus 
     title = "Simulateur de faux-semis et profondeur de sarclage"
     script = "widget-faux-semis.js"
 
+
+    [modules.chapters.mission]
+    title = "Lancer un faux-semis test sur 1 m² de planche"
+    duration = "15 min"
+    log_action = "semis"
+    log_crop = "carotte"
+    steps = [
+      "Émiettez finement les 3 premiers centimètres au râteau (sans gratter en profondeur) sur une planche ressuyée.",
+      "Arrosez en pluie fine comme si vous veniez de semer des carottes et notez la date d'aujourd'hui dans votre journal.",
+      "Programmez un rappel dans 10 à 14 jours pour scalper tous les fils blancs sur 2 cm juste avant le vrai semis.",
+    ]
 [[modules]]
 id = "semis-et-plants"
 number = 4
@@ -145,6 +222,17 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
     title = "Atelier : décrypter un sachet et semer juste"
     script = "widget-sachet.js"
 
+
+    [modules.chapters.mission]
+    title = "Décrypter un sachet et réussir une ligne de radis calibrée"
+    duration = "15 min"
+    log_action = "semis"
+    log_crop = "radis"
+    steps = [
+      "Prenez un sachet de graines (ex. radis ou haricots) et vérifiez 4 repères : mois de semis, profondeur (2–3× l'épaisseur), espacement et durée de levée.",
+      "Tracez un sillon régulier le long du cordeau (1 cm pour le radis), semez clair, refermez au terreau fin ou compost tamisé.",
+      "Plombez légèrement au dos du râteau et arrosez en pluie très fine à la pomme d'arrosoir sans creuser le sillon.",
+    ]
   [[modules.chapters]]
   slug = "semis-en-godets"
   number = "4.2"
@@ -160,6 +248,17 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
     title = "Simulateur pépinière : élever un plant trapu en godets"
     script = "widget-godets.js"
 
+
+    [modules.chapters.mission]
+    title = "Préparer un plateau de 6 godets de laitue ou basilic"
+    duration = "15 min"
+    log_action = "semis"
+    log_crop = "laitue"
+    steps = [
+      "Humidifiez votre terreau de semis dans un seau avant de remplir les godets (il doit rester souple sans goutter quand on le presse).",
+      "Tassez légèrement les coins, déposez 2 graines par godet à 2 mm de profondeur et recouvrez d'une fine pincée de terreau tamisé.",
+      "Placez le plateau en pleine lumière près d'une fenêtre fraîche (ou châssis) et prévoyez d'arroser par capillarité dans la soucoupe.",
+    ]
 [[modules]]
 id = "rotations-associations"
 number = 5
@@ -181,6 +280,17 @@ summary = "Éviter d'épuiser la terre grâce aux grandes familles et aux engrai
     title = "Simulateur de rotation sur 4 planches et 4 ans"
     script = "widget-rotation.js"
 
+
+    [modules.chapters.mission]
+    title = "Classer vos légumes préférés en 4 groupes de rotation"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Listez les 8 à 10 légumes que vous mangez vraiment chaque semaine en cuisine.",
+      "Regroupez-les en 4 familles de rotation : Fruits gourmands, Racines/Bulbes, Feuilles et Légumineuses fixatrices d'azote.",
+      "Associez chaque groupe à une planche numérotée (1 à 4) et enregistrez votre schéma de rotation dans votre carnet.",
+    ]
   [[modules.chapters]]
   slug = "plan-potager-associations-vivaces"
   number = "5.2"
@@ -196,6 +306,17 @@ summary = "Éviter d'épuiser la terre grâce aux grandes familles et aux engrai
     title = "Atelier : dessiner son plan de potager par strates"
     script = "widget-plan-potager.js"
 
+
+    [modules.chapters.mission]
+    title = "Repérer les vivaces traçantes et tracer vos strates Nord-Sud"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Faites le tour de votre parcelle pour identifier les éventuelles vivaces (chiendent, liseron, rumex, bouton d'or) afin de les extraire entières à la fourche.",
+      "Placez sur votre plan les cultures hautes (tomates, pois/haricots ramés) côté Nord et les cultures basses (radis, laitues, aromatiques) côté Sud.",
+      "Prévoyez 2 emplacements fleuris en bout de planche (soucis, œillets d'Inde, bourrache) pour accueillir les auxiliaires.",
+    ]
 [[modules]]
 id = "eau-et-paillage"
 number = 6
@@ -217,6 +338,17 @@ summary = "Garder l'humidité dans le sol, protéger la terre du soleil brûlant
     title = "Simulateur d'été : paillage et arrosage sur 7 jours"
     script = "widget-arrosage.js"
 
+
+    [modules.chapters.mission]
+    title = "Faire le test du doigt et pailler une planche à 8 cm"
+    duration = "15 min"
+    log_action = "paillage"
+    log_crop = ""
+    steps = [
+      "Enfoncez votre index à 5 cm de profondeur sur un coin nu et sur un coin couvert de feuilles/paille pour comparer fraîcheur et humidité.",
+      "Arrosez lentement au pied si la terre est sèche en profondeur, puis étalez 8 à 10 cm de paille, foin ou feuilles mortes en dégageant 5 cm autour des tiges tendres.",
+      "Notez le jour de votre dernier arrosage pour observer combien de jours supplémentaires le paillis fait gagner.",
+    ]
   [[modules.chapters]]
   slug = "tuteurage-taille-irrigation"
   number = "6.2"
@@ -232,6 +364,17 @@ summary = "Garder l'humidité dans le sol, protéger la terre du soleil brûlant
     title = "Atelier : 5 gestes d'entretien d'été au potager"
     script = "widget-taille.js"
 
+
+    [modules.chapters.mission]
+    title = "Installer un tuteur solide (nœud en 8) ou enterrer une oya"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = "tomate"
+    steps = [
+      "Plantez un tuteur d'au moins 1,80 m enfoncé sur 35–40 cm côté vent dominant avant que les racines de tomate ne soient étendues.",
+      "Exercez-vous au nœud en 8 (ficelle naturelle croisée entre tuteur et tige sans jamais étrangler la plante).",
+      "Si vous utilisez des oyas, enterrez-en une jusqu'au col au pied d'une courgette ou entre deux tomates, remplissez-la et couvrez-la d'une soucoupe.",
+    ]
 [[modules]]
 id = "sante-cultures"
 number = 7
@@ -253,6 +396,17 @@ summary = "Inviter les auxiliaires au potager, poser un filet anti-insectes au b
     title = "Atelier diagnostic : allié précieux ou ravageur ?"
     script = "widget-auxiliaires.js"
 
+
+    [modules.chapters.mission]
+    title = "Mener un safari de 10 minutes à la recherche de vos alliés"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Inspectez doucement le dessous des feuilles et le paillis le matin : cherchez coccinelles (adultes ou larves), syrphes, carabes, araignées ou chrysopes.",
+      "Si vous repérez une colonie de pucerons sur un rosier ou une fève, observez s'il y a déjà des prédateurs à proximité avant de décider de ne rien pulvériser.",
+      "Installez un petit abri simple (tuile retournée sur deux cailloux ou quelques tiges creuses sèches) en bordure d'une planche.",
+    ]
   [[modules.chapters]]
   slug = "maladies-et-diagnostics"
   number = "7.2"
@@ -268,6 +422,17 @@ summary = "Inviter les auxiliaires au potager, poser un filet anti-insectes au b
     title = "Atelier diagnostic : quelle maladie ou quel trouble physiologique ?"
     script = "widget-maladies.js"
 
+
+    [modules.chapters.mission]
+    title = "Inspecter 5 plantes du bas vers le haut avec l'œil prophylactique"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = "tomate"
+    steps = [
+      "Observez les feuilles basses de vos tomates, courges ou choux : repérez les éventuelles taches (duvet au revers ? cercles concentriques ? poudre blanche ?).",
+      "Supprimez proprement au sécateur les feuilles basses touchant le sol (épamprage sur 25–30 cm pour les tomates) par temps sec.",
+      "En cas de doute sur un symptôme, testez immédiatement le guide SOS Potager (/diagnostic) et consignez l'observation dans le journal.",
+    ]
 [[modules]]
 id = "premiere-saison"
 number = 8
@@ -289,6 +454,17 @@ summary = "Enchaîner des cultures simples du printemps à l'hiver, prolonger la
     title = "Planificateur de 3 cultures successives sur l'année"
     script = "widget-saison.js"
 
+
+    [modules.chapters.mission]
+    title = "Planifier vos 3 prochains gestes du mois selon votre climat"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Ouvrez l'agenda « Ce mois-ci » (/ce-mois) et sélectionnez votre zone climatique exacte.",
+      "Choisissez exactement 3 actions réalistes pour les 15 prochains jours (1 semis ou plantation, 1 soin/paillage, 1 préparation de relais).",
+      "Inscrivez ces 3 objectifs datés dans votre carnet pour jardiner sereinement sans vous disperser.",
+    ]
   [[modules.chapters]]
   slug = "quatre-saisons-et-graines"
   number = "8.2"
@@ -304,6 +480,17 @@ summary = "Enchaîner des cultures simples du printemps à l'hiver, prolonger la
     title = "Simulateur d'abris froids : protéger sans surchauffer"
     script = "widget-abris.js"
 
+
+    [modules.chapters.mission]
+    title = "Poser un arceau + voile P17 ou récolter vos premières graines"
+    duration = "15 min"
+    log_action = "recolte"
+    log_crop = ""
+    steps = [
+      "En saison fraîche : montez 3 arceaux souples sur une planche et fixez un voile P17 bien lesté aux bords pour gagner +2 à +3 °C.",
+      "En été-automne : choisissez une belle tomate (ou gousse sèche de haricot/pois) d'une variété reproductible pour extraire et sécher 20 graines sur papier cuisson.",
+      "Étiquetez aussitôt votre sachet maison avec le nom de la variété et l'année.",
+    ]
 [[modules]]
 id = "aller-plus-loin"
 number = 9
@@ -325,6 +512,17 @@ summary = "Installer des petits fruits et légumes vivaces pour récolter chaque
     title = "Atelier : 5 décisions sur les petits fruits et vivaces"
     script = "widget-vivaces.js"
 
+
+    [modules.chapters.mission]
+    title = "Repérer un emplacement de bordure pour vos vivaces comestibles"
+    duration = "15 min"
+    log_action = "plantation"
+    log_crop = "fraise"
+    steps = [
+      "Choisissez une bande ensoleillée en périphérie (hors rotation annuelle) pour des fraisiers, framboisiers, ciboulette ou thym-romarin.",
+      "Si vous avez déjà des fraisiers, repérez un beau stolon vigoureux et fixez sa petite rosette sur un godet de terreau pour créer un plant gratuit.",
+      "Si vous avez des framboisiers en hiver, identifiez les cannes sèches ayant déjà fructifié pour les tailler au ras.",
+    ]
   [[modules.chapters]]
   slug = "mottes-pressees-et-pepiniere"
   number = "9.2"
@@ -340,6 +538,17 @@ summary = "Installer des petits fruits et légumes vivaces pour récolter chaque
     title = "Simulateur pépinière : mottes pressées & couche chaude"
     script = "widget-mottes.js"
 
+
+    [modules.chapters.mission]
+    title = "Vérifier l'étiquette d'un terreau et tester la consistance à la main"
+    duration = "15 min"
+    log_action = "semis"
+    log_crop = ""
+    steps = [
+      "Lisez la composition de votre sac de terreau actuel (présence de tourbe ? granulométrie ? utilisable en agriculture biologique ?).",
+      "Testez l'humidité idéale façon presse-mottes sur une poignée dans un bol : pressée fort, elle se tient en bloc compact et laisse perler à peine 1 à 2 gouttes d'eau.",
+      "Repérez un emplacement très lumineux (ou un petit châssis) où vos futurs plants ne fileront pas.",
+    ]
   [[modules.chapters]]
   slug = "mythes-et-science-potager"
   number = "9.3"
@@ -354,3 +563,183 @@ summary = "Installer des petits fruits et légumes vivaces pour récolter chaque
     id = "atelier-mythes"
     title = "Atelier esprit critique : 6 affirmations — Science ou Mythe ?"
     script = "widget-mythes.js"
+
+
+    [modules.chapters.mission]
+    title = "Mettre en place votre premier essai « demi-planche témoin »"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Choisissez une seule hypothèse concrète à vérifier chez vous (ex. deux types de paillis, ou arrosage avec/sans extrait de consoude).",
+      "Partagez une planche homogène en deux moitiés (A témoin inchangé / B test) séparées par un simple piquet visible.",
+      "Consignez aujourd'hui le protocole dans votre journal pour comparer objectivement les deux moitiés dans 4 semaines.",
+    ]
+[[modules]]
+id = "resilience-autonomie"
+number = 10
+title = "Résilience, autonomie & conservation naturelle"
+summary = "Choisir des variétés adaptées à son climat, absorber les aléas météo, dimensionner sa récupération d'eau de pluie, cohabiter avec la faune et maîtriser la lactofermentation."
+
+  [[modules.chapters]]
+  slug = "choisir-varietes-et-graines"
+  number = "10.1"
+  title = "Choisir ses variétés, composer son panier de graines et tester la germination"
+  subtitle = "Populations reproductibles vs hybrides F1, précocité, panier socle de 8 sachets, durée germinative par espèce et test scientifique sur essuie-tout."
+  published = true
+  file = "chapters/10a-choisir-varietes-graines.md"
+  quiz = "chapters/10a-choisir-varietes-graines.quiz.toml"
+  cover_image = "varietes-catalogue-graines.webp"
+
+    [[modules.chapters.exercises]]
+    id = "panier-graines"
+    title = "Atelier semences : variétés, précocité & test germinatif"
+    script = "widget-graines.js"
+
+
+    [modules.chapters.mission]
+    title = "Trier votre boîte à graines et lancer un test sur essuie-tout"
+    duration = "15 min"
+    log_action = "semis"
+    log_crop = ""
+    steps = [
+      "Sortez tous vos sachets de graines, inscrivez l'année au feutre sur chacun et séparez les sachets de plus de 2 ans (surtout panais, oignon, carotte).",
+      "Déposez 10 graines de votre plus vieux sachet sur une feuille d'essuie-tout humide pliée dans une soucoupe couverte à 20 °C.",
+      "Rangez votre boîte au frais et au sec (10–16 °C) et comptez les radicules dans 5 à 8 jours pour connaître le taux exact.",
+    ]
+  [[modules.chapters]]
+  slug = "aleas-climatiques-resilience"
+  number = "10.2"
+  title = "Aléas climatiques & résilience : canicule, gelée tardive, grêle et excès d'eau"
+  subtitle = "Voile d'ombrage et coulure thermique, double P17 contre le gel, gestes calmes après la grêle, protection du sol saturé et atelier de gestion de crises."
+  published = true
+  file = "chapters/10b-aleas-climatiques.md"
+  quiz = "chapters/10b-aleas-climatiques.quiz.toml"
+  cover_image = "voile-ombrage-canicule.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-climat"
+    title = "Atelier résilience : 5 crises climatiques au potager"
+    script = "widget-climat.js"
+
+
+    [modules.chapters.mission]
+    title = "Constituer votre kit d'urgence météo prêt en 5 minutes"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Rassemblez au même endroit accessible (cabanon ou garage) : 4 à 6 arceaux, un voile P17, un filet d'ombrage (ou vieux drap clair) et des pinces/pierres de lestage.",
+      "Vérifiez que votre paillis d'été atteint bien 8–10 cm sur les planches sensibles (tomates, courgettes, laitues).",
+      "Repérez la prévision des températures nocturnes ou des pics > 34 °C des 7 prochains jours pour anticiper sans stress.",
+    ]
+  [[modules.chapters]]
+  slug = "autonomie-eau-biodiversite"
+  number = "10.3"
+  title = "Autonomie en eau, biodiversité fonctionnelle et faune « oubliée »"
+  subtitle = "Récupération d'eau de pluie et calculateur de cuve, mare et haie fleurie, parades mécaniques éthiques face aux campagnols, oiseaux et chats."
+  published = true
+  file = "chapters/10c-autonomie-eau-biodiversite.md"
+  quiz = "chapters/10c-autonomie-eau-biodiversite.quiz.toml"
+  cover_image = "mare-haie-biodiversite.webp"
+
+    [[modules.chapters.exercises]]
+    id = "calculateur-cuve"
+    title = "Calculateur de cuve d'eau de pluie & autonomie hydrique"
+    script = "widget-cuve.js"
+
+
+    [modules.chapters.mission]
+    title = "Mesurer votre toiture captante et poser un point d'eau pour la faune"
+    duration = "15 min"
+    log_action = "arrosage"
+    log_crop = ""
+    steps = [
+      "Mesurez au pas la longueur et la largeur de la toiture la plus proche du potager (cabanon, abri, garage) et entrez cette surface dans le calculateur du chapitre.",
+      "Vérifiez la présence d'un filtre crapaudine ou d'une moustiquaire sur votre cuve (ou repérez l'emplacement plat idéal pour en installer une).",
+      "Placez une petite soucoupe peu profonde remplie d'eau avec 3 galets (piste d'atterrissage pour abeilles et oiseaux) à l'ombre d'une bordure.",
+    ]
+  [[modules.chapters]]
+  slug = "conservation-lactofermentation"
+  number = "10.4"
+  title = "Conservation naturelle avancée, lactofermentation et cuisine zéro-gaspi"
+  subtitle = "Microbiologie des bactéries lactiques (sel 2–3 %, anaérobiose, pH < 4,5), silos de sable, tressage, séchage doux et doseur exact de saumure."
+  published = true
+  file = "chapters/10d-conservation-lactofermentation.md"
+  quiz = "chapters/10d-conservation-lactofermentation.quiz.toml"
+  cover_image = "lactofermentation-bocaux.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-conservation"
+    title = "Atelier conservation : saumure exacte & garde zéro-gaspi"
+    script = "widget-conservation.js"
+
+
+    [modules.chapters.mission]
+    title = "Lancer votre premier bocal de carottes ou radis lactofermentés"
+    duration = "15 min"
+    log_action = "recolte"
+    log_crop = "carotte"
+    steps = [
+      "Lavez un bocal à joint caoutchouc à l'eau chaude savonneuse et préparez 500 mL de saumure à 3 % (15 g de sel gris non iodé dissous dans 500 mL d'eau non chlorée).",
+      "Tassez des bâtonnets de carottes, radis ou haricots frais jusqu'à 2 cm du bord, couvrez totalement de saumure (avec une feuille de chou ou un poids) et fermez.",
+      "Posez le bocal sur une assiette à 18–22 °C sans l'ouvrir pendant 10 jours, puis goûtez votre première conserve vivante !",
+    ]
+[[modules]]
+id = "premiere-saison-micro-maraichage"
+number = 11
+title = "De la première saison au micro-maraîchage"
+summary = "Vivre une première année complète sur 4 planches (ratés réels et vacances d'été inclus) puis maîtriser le changement d'échelle manuel et la lecture d'une analyse de sol."
+
+  [[modules.chapters]]
+  slug = "chronique-premiere-saison"
+  number = "11.1"
+  title = "Chronique d'une première saison réelle sur 4 planches (mars à février)"
+  subtitle = "Étude de cas fil rouge sur 12,8 m² : les trois ratés classiques du printemps, la check-list de départ en vacances d'été et les relais d'automne-hiver."
+  published = true
+  file = "chapters/11a-chronique-premiere-saison.md"
+  quiz = "chapters/11a-chronique-premiere-saison.quiz.toml"
+  cover_image = "chronique-quatre-planches.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-imprevus"
+    title = "Atelier fil rouge : 6 imprévus d'une première saison"
+    script = "widget-imprevus.js"
+
+
+    [modules.chapters.mission]
+    title = "Rédiger votre feuille de route de saison (et votre plan vacances)"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Indiquez dans votre carnet vos 4 planches (ou vos bacs) avec la culture de printemps, la culture d'été et le relais d'automne prévus sur chacune.",
+      "Bloquez sur votre agenda les dates de vos absences estivales afin de ne planifier aucun semis fragile dans les 10 jours précédents.",
+      "Identifiez dès maintenant le voisin ou l'ami ravi de venir récolter courgettes et tomates en échange d'un coup d'œil deux fois par semaine.",
+    ]
+  [[modules.chapters]]
+  slug = "passer-au-micro-maraichage"
+  number = "11.2"
+  title = "Passer à l'échelle : micro-maraîchage manuel & lecture d'une analyse de sol"
+  subtitle = "Standardisation des planches (200–1 500 m²), houe maraîchère, semoir de précision, tunnel chenille et interprétation de pH, MO %, C/N et CEC en laboratoire."
+  published = true
+  file = "chapters/11b-passer-au-micro-maraichage.md"
+  quiz = "chapters/11b-passer-au-micro-maraichage.quiz.toml"
+  cover_image = "outils-micro-maraichage.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-microferme"
+    title = "Atelier micro-maraîchage : analyse de sol labo & changement d'échelle"
+    script = "widget-microferme.js"
+
+
+    [modules.chapters.mission]
+    title = "Auditer vos dimensions de planches et prélever un échantillon de sol"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Mesurez vos planches actuelles : pouvez-vous harmoniser largeur (75–80 cm) et longueur pour rendre filets, voiles et arrosage 100 % interchangeables ?",
+      "Si vous envisagez un agrandissement (> 200 m²), notez les 10 points en zigzag où prélever vos carottes de terre (0–20 cm) pour une analyse labo pH / MO / C/N / CEC.",
+      "Passez enfin au simulateur « 12 mois au potager » (/defi) pour tester l'ensemble de vos réflexes sur une saison complète !",
+    ]

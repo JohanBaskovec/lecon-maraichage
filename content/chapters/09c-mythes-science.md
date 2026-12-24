@@ -1,6 +1,6 @@
 Dès qu'on ouvre un livre, une vidéo ou un forum de jardinage, on tombe sur des dizaines de « recettes miracles » souvent contradictoires : *« ne semez jamais en lune descendante ! »*, *« le marc de café fait des merveilles partout ! »*, *« le purin d'ortie guérit le mildiou ! »*, *« les buttes de permaculture remplacent tout arrosage ! »*.
 
-Ce dernier chapitre vous donne l'outil le plus précieux d'un maraîcher autonome — plus durable encore que la grelinette : **l'esprit critique et la méthode d'observation scientifique**. Savoir distinguer ce qui repose sur de la chimie et de la biologie mesurables de ce qui relève du folklore fait gagner un temps fou et évite bien des déceptions.
+Ce chapitre vous donne l'outil le plus précieux d'un maraîcher autonome — plus durable encore que la grelinette : **l'esprit critique et la méthode d'observation scientifique**. Savoir distinguer ce qui repose sur de la chimie et de la biologie mesurables de ce qui relève du folklore fait gagner un temps fou et évite bien des déceptions.
 
 ## 1. Jardiner avec la lune : que disent les essais contrôlés ?
 

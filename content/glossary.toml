@@ -651,3 +651,124 @@ definition = "Matière végétale fossile issue de tourbières humides (puits de
 chapter_number = "9.2"
 chapter_slug = "mottes-pressees-et-pepiniere"
 aliases = ["sans tourbe"]
+
+[[entries]]
+slug = "faculte-germinative"
+term = "Faculté germinative"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Pourcentage de graines d'un lot capables de produire une plantule normale dans des conditions favorables. Elle varie de 1–2 ans (panais, oignon) à 5–6 ans (tomate, courge, chou) et se vérifie par un test sur essuie-tout humide."
+chapter_number = "10.1"
+chapter_slug = "choisir-varietes-et-graines"
+aliases = ["durée germinative", "pouvoir germinatif"]
+
+[[entries]]
+slug = "variete-population"
+term = "Variété population (reproductible)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Variété libre de droits stabilisée par sélection paysanne ou artisanale, dont les graines récoltées sur les cultures autogames (tomates, haricots, pois, laitues) reproduisent fidèlement la variété d'une saison à l'autre."
+chapter_number = "10.1"
+chapter_slug = "choisir-varietes-et-graines"
+aliases = ["variétés populations", "semences reproductibles"]
+
+[[entries]]
+slug = "precocite"
+term = "Précocité variétale"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Durée nécessaire entre le semis (ou repiquage) et la première récolte. En climat frais ou d'altitude, les variétés hâtives (cycle court) sécurisent la récolte avant les gelées d'automne."
+chapter_number = "10.1"
+chapter_slug = "choisir-varietes-et-graines"
+aliases = ["hâtive", "variété hâtive"]
+
+[[entries]]
+slug = "voile-ombrage"
+term = "Voile d'ombrage (30–50 %)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Filet aéré tendu sur arceaux au-dessus des planches lors des canicules (> 34 °C) : il abaisse la température foliaire de 4 à 6 °C, limite la coulure des fleurs et protège les salades de la montaison."
+chapter_number = "10.2"
+chapter_slug = "aleas-climatiques-resilience"
+aliases = ["filet d'ombrage"]
+
+[[entries]]
+slug = "cuve-eau-pluie"
+term = "Récupération d'eau de pluie"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Stockage en cuve opaque (avec filtre crapaudine et trop-plein moustiquaire) des eaux de toiture non chlorées : Volume (L) ≈ Surface toiture (m²) × Pluie (mm) × 0,85."
+chapter_number = "10.3"
+chapter_slug = "autonomie-eau-biodiversite"
+aliases = ["filtre crapaudine", "cuve de pluie"]
+
+[[entries]]
+slug = "campagnol-terrestre"
+term = "Campagnol terrestre (rat taupier)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Rongeur souterrain strictement herbivore (à ne pas confondre avec la taupe insectivore !) qui creuse des galeries horizontales superficielles pour consommer racines et bulbes. Se régule sans poison par paniers grillagés, perchoirs à rapaces et piégeage mécanique."
+chapter_number = "10.3"
+chapter_slug = "autonomie-eau-biodiversite"
+aliases = ["campagnol", "rat taupier"]
+
+[[entries]]
+slug = "saumure"
+term = "Saumure (lactofermentation)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Solution d'eau non chlorée et de sel non iodé (généralement 3 %, soit 30 g de sel par litre d'eau) utilisée pour immerger les légumes entiers ou en rondelles en lactofermentation."
+chapter_number = "10.4"
+chapter_slug = "conservation-lactofermentation"
+aliases = ["salage à sec"]
+
+[[entries]]
+slug = "anaerobiose"
+term = "Anaérobiose"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Milieu privé d'oxygène (O₂). Indésirable dans le sol ou un purin (où elle provoque asphyxie et putréfaction), elle est au contraire indispensable en bocal de lactofermentation pour bloquer les moisissures et laisser travailler les bactéries lactiques."
+chapter_number = "10.4"
+chapter_slug = "conservation-lactofermentation"
+aliases = ["anaérobie"]
+
+[[entries]]
+slug = "cec"
+term = "CEC (Capacité d'Échange Cationique)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Mesure de laboratoire (en meq/100 g) indiquant la taille du réservoir électrostatique du complexe argilo-humique capable de retenir les cations nutritifs (Ca²⁺, K⁺, Mg²⁺, NH₄⁺). Faible (< 10) en sol sableux, élevée (> 20) en sol argilo-humifère."
+chapter_number = "11.2"
+chapter_slug = "passer-au-micro-maraichage"
+aliases = ["capacité d'échange cationique"]
+
+[[entries]]
+slug = "houe-maraichere"
+term = "Houe maraîchère"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Outil manuel sur roue muni d'une lame oscillante (ou sarcloir) poussé debout à hauteur des hanches : il divise par 4 à 5 le temps de désherbage entre rangs au stade fil blanc dès 150–200 m²."
+chapter_number = "11.2"
+chapter_slug = "passer-au-micro-maraichage"
+aliases = ["pousse-pousse"]
+
+[[entries]]
+slug = "semoir-precision"
+term = "Semoir manuel de précision"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Semoir poussé sur roues qui ouvre le sillon, dépose la graine à un espacement calibré par disque, referme et plombe en un seul passage, réduisant drastiquement le travail d'éclaircissage en micro-maraîchage."
+chapter_number = "11.2"
+chapter_slug = "passer-au-micro-maraichage"
+aliases = ["semoir manuel"]
+
+[[entries]]
+slug = "tunnel-chenille"
+term = "Tunnel chenille (tunnel froid)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Abri démontable léger composé d'arceaux souples et d'une bâche tendue par cordelettes couvrant 2 à 3 planches standardisées : prolonge la saison de 6 à 8 semaines et protège les tomates de la pluie sans permis de construire."
+chapter_number = "11.2"
+chapter_slug = "passer-au-micro-maraichage"
+aliases = ["tunnel froid"]
+

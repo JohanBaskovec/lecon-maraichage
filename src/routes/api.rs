@@ -1,7 +1,8 @@
 use crate::auth::{
     build_logout_cookie, build_session_cookie, current_user, extract_session_token,
-    generate_session_token, hash_password, hash_session_token, validate_password,
-    validate_username, verify_dummy_password, verify_password,
+    generate_recovery_code, generate_session_token, hash_password, hash_session_token,
+    normalize_recovery_code, validate_password, validate_username, verify_dummy_password,
+    verify_password,
 };
 use crate::db::{CreateUserError, SyncPayload};
 use crate::AppState;
@@ -142,9 +143,21 @@ pub async fn register(
         }
     };
 
+    let raw_recovery_code = generate_recovery_code();
+    let recovery_hash = match hash_password(normalize_recovery_code(&raw_recovery_code)).await {
+        Ok(h) => h,
+        Err(e) => {
+            tracing::error!("Argon2 recovery error: {e}");
+            return json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Erreur lors de la génération du code de secours.",
+            );
+        }
+    };
+
     let user = match state
         .db
-        .create_user_async(username, display_name, password_hash)
+        .create_user_async(username, display_name, password_hash, recovery_hash)
         .await
     {
         Ok(u) => u,
@@ -218,6 +231,7 @@ pub async fn register(
             "user": user,
             "progress": progress,
             "synced": synced,
+            "recovery_code": raw_recovery_code,
         })),
     )
         .into_response()
@@ -1006,6 +1020,276 @@ pub async fn delete_garden_log(
             json_error(
                 StatusCode::INTERNAL_SERVER_ERROR,
                 "Impossible de supprimer l'entrée.",
+            )
+        }
+    }
+}
+
+#[derive(Deserialize)]
+pub struct RecoverAccountRequest {
+    pub username: String,
+    pub recovery_code: String,
+    pub new_password: String,
+}
+
+pub async fn recover_account(
+    State(state): State<AppState>,
+    headers: HeaderMap,
+    jar: CookieJar,
+    Json(req): Json<RecoverAccountRequest>,
+) -> Response {
+    let ip_key = client_rate_key(&headers);
+    if !state.auth_limiter.check(&ip_key) {
+        return json_error(
+            StatusCode::TOO_MANY_REQUESTS,
+            "Trop de tentatives récentes. Patientez quelques minutes avant de réessayer.",
+        );
+    }
+
+    let username = req.username.trim().to_ascii_lowercase();
+    let norm_code = normalize_recovery_code(&req.recovery_code);
+    if username.is_empty() || norm_code.len() < 12 {
+        return json_error(
+            StatusCode::BAD_REQUEST,
+            "Indiquez votre nom d'utilisateur et votre code de secours complet.",
+        );
+    }
+    if let Err(e) = validate_password(&req.new_password) {
+        return json_error(StatusCode::BAD_REQUEST, e);
+    }
+
+    let acct_key = format!("acct:{username}");
+    if !state.auth_limiter.check(&acct_key) {
+        return json_error(
+            StatusCode::TOO_MANY_REQUESTS,
+            "Trop de tentatives pour ce compte. Patientez quelques minutes avant de réessayer.",
+        );
+    }
+
+    let found = match state.db.find_user_for_recovery_async(username).await {
+        Ok(Some(pair)) => pair,
+        Ok(None) => {
+            verify_dummy_password(norm_code).await;
+            return json_error(
+                StatusCode::UNAUTHORIZED,
+                "Nom d'utilisateur ou code de secours invalide.",
+            );
+        }
+        Err(e) => {
+            tracing::error!("recover_account lookup error: {e}");
+            return json_error(StatusCode::INTERNAL_SERVER_ERROR, "Erreur interne.");
+        }
+    };
+
+    let (user, stored_recovery_hash) = found;
+    if stored_recovery_hash.is_empty() {
+        verify_dummy_password(norm_code).await;
+        return json_error(
+            StatusCode::UNAUTHORIZED,
+            "Aucun code de secours actif n'est configuré sur ce compte.",
+        );
+    }
+    if !verify_password(norm_code, stored_recovery_hash).await {
+        return json_error(
+            StatusCode::UNAUTHORIZED,
+            "Nom d'utilisateur ou code de secours invalide.",
+        );
+    }
+
+    let new_password_hash = match hash_password(req.new_password).await {
+        Ok(h) => h,
+        Err(e) => {
+            tracing::error!("Argon2 error on recover_account: {e}");
+            return json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible de sécuriser le nouveau mot de passe.",
+            );
+        }
+    };
+    let next_recovery_code = generate_recovery_code();
+    let next_recovery_hash = match hash_password(normalize_recovery_code(&next_recovery_code)).await
+    {
+        Ok(h) => h,
+        Err(e) => {
+            tracing::error!("Argon2 recovery rotation error: {e}");
+            return json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible de renouveler le code de secours.",
+            );
+        }
+    };
+
+    let raw_token = generate_session_token();
+    let token_hash = hash_session_token(&raw_token);
+    if let Err(e) = state
+        .db
+        .reset_password_with_recovery_async(
+            user.id,
+            new_password_hash,
+            next_recovery_hash,
+            token_hash,
+        )
+        .await
+    {
+        tracing::error!("reset_password_with_recovery error: {e}");
+        return json_error(
+            StatusCode::INTERNAL_SERVER_ERROR,
+            "Impossible de réinitialiser le mot de passe.",
+        );
+    }
+
+    let jar = jar.add(build_session_cookie(raw_token, state.config.secure_cookie));
+    (
+        StatusCode::OK,
+        jar,
+        Json(serde_json::json!({
+            "user": user,
+            "recovery_code": next_recovery_code,
+        })),
+    )
+        .into_response()
+}
+
+#[derive(Deserialize)]
+pub struct RegenerateRecoveryRequest {
+    pub current_password: String,
+}
+
+pub async fn regenerate_recovery_code(
+    State(state): State<AppState>,
+    headers: HeaderMap,
+    jar: CookieJar,
+    Json(req): Json<RegenerateRecoveryRequest>,
+) -> Response {
+    let ip_key = client_rate_key(&headers);
+    if !state.auth_limiter.check(&ip_key) {
+        return json_error(
+            StatusCode::TOO_MANY_REQUESTS,
+            "Trop de tentatives récentes. Patientez quelques minutes avant de réessayer.",
+        );
+    }
+    let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    let Some(existing_hash) = state
+        .db
+        .get_password_hash_async(user.id)
+        .await
+        .ok()
+        .flatten()
+    else {
+        return json_error(StatusCode::INTERNAL_SERVER_ERROR, "Compte introuvable.");
+    };
+    if !verify_password(req.current_password, existing_hash).await {
+        return json_error(
+            StatusCode::UNAUTHORIZED,
+            "Le mot de passe actuel est incorrect.",
+        );
+    }
+
+    let next_code = generate_recovery_code();
+    let next_hash = match hash_password(normalize_recovery_code(&next_code)).await {
+        Ok(h) => h,
+        Err(e) => {
+            tracing::error!("Argon2 recovery regen error: {e}");
+            return json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible de générer un nouveau code de secours.",
+            );
+        }
+    };
+    if let Err(e) = state
+        .db
+        .update_recovery_code_hash_async(user.id, next_hash)
+        .await
+    {
+        tracing::error!("update_recovery_code_hash error: {e}");
+        return json_error(
+            StatusCode::INTERNAL_SERVER_ERROR,
+            "Impossible d'enregistrer le code de secours.",
+        );
+    }
+    (
+        StatusCode::OK,
+        Json(serde_json::json!({ "recovery_code": next_code })),
+    )
+        .into_response()
+}
+
+#[derive(Deserialize)]
+pub struct MissionCompleteRequest {
+    pub completed: bool,
+}
+
+pub async fn set_mission_completed(
+    State(state): State<AppState>,
+    jar: CookieJar,
+    Path(slug): Path<String>,
+    Json(req): Json<MissionCompleteRequest>,
+) -> Response {
+    let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    if !state.catalog.valid_chapters.contains(&slug) {
+        return json_error(StatusCode::NOT_FOUND, "Chapitre introuvable.");
+    }
+    if let Err(e) = state
+        .db
+        .set_mission_completed_async(user.id, slug, req.completed)
+        .await
+    {
+        tracing::error!("set_mission_completed error: {e}");
+        return json_error(
+            StatusCode::INTERNAL_SERVER_ERROR,
+            "Impossible d'enregistrer la mission.",
+        );
+    }
+    match state.db.get_user_progress_async(user.id).await {
+        Ok(progress) => (
+            StatusCode::OK,
+            Json(serde_json::json!({ "progress": progress })),
+        )
+            .into_response(),
+        Err(e) => {
+            tracing::error!("get_user_progress error: {e}");
+            json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Erreur de lecture de progression.",
+            )
+        }
+    }
+}
+
+#[derive(Deserialize)]
+pub struct ChallengeScoreRequest {
+    pub score: i64,
+    pub harvest_kg: f64,
+    pub soil_health: i64,
+}
+
+pub async fn record_challenge_run(
+    State(state): State<AppState>,
+    jar: CookieJar,
+    Json(req): Json<ChallengeScoreRequest>,
+) -> Response {
+    let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    match state
+        .db
+        .record_challenge_run_async(user.id, req.score, req.harvest_kg, req.soil_health)
+        .await
+    {
+        Ok(summary) => (
+            StatusCode::OK,
+            Json(serde_json::json!({ "challenge": summary })),
+        )
+            .into_response(),
+        Err(e) => {
+            tracing::error!("record_challenge_run error: {e}");
+            json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible d'enregistrer votre score du défi.",
             )
         }
     }

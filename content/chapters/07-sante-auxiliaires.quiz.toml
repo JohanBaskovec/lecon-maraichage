@@ -4,6 +4,7 @@ intro = "Vérifiez que vous reconnaissez les principaux auxiliaires, la dynamiqu
 [[questions]]
 kind = "choice"
 id = "sante-q1"
+image = "auxiliaires-potager-planche.webp"
 prompt = "Sur une jeune tige couverte de pucerons, vous observez une larve allongée gris-ardoise tachée d'orange qui ressemble à un minuscule crocodile. Quel est le bon réflexe ?"
 options = [
   "L'écraser rapidement à la main, car c'est une larve de doryphore qui dévore le feuillage",
@@ -30,6 +31,7 @@ explanation = "Les prédateurs (coccinelles, syrphes, chrysopes) arrivent nature
 [[questions]]
 kind = "boolean"
 id = "sante-q3"
+image = "filet-anti-insectes-arceaux.webp"
 prompt = "Vrai ou faux : un filet anti-insectes dispense de la rotation des cultures, car il suffit de le tendre sur la planche où poussaient déjà des carottes ou des choux l'an dernier."
 answer = false
 explanation = "Faux ! Si vous posez un filet sur une planche ayant porté la même famille l'année précédente, les pupes hivernantes (mouche de la carotte, mouche du chou) émergeront à l'intérieur du filet, enfermées avec votre récolte sans prédateurs. Filet et rotation vont toujours ensemble !"
@@ -37,6 +39,7 @@ explanation = "Faux ! Si vous posez un filet sur une planche ayant porté la mê
 [[questions]]
 kind = "choice"
 id = "sante-q4"
+image = "ravageurs-potager-planche.webp"
 prompt = "Par temps chaud et sec, vos feuilles de radis sont criblées de minuscules trous ronds et de petits points noirs sautent au passage de la main. Comment réagir ?"
 options = [
   "Ce sont des jeunes limaces : épandre aussitôt du phosphate ferrique et arrêter tout arrosage",

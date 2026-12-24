@@ -78,155 +78,198 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("application/ld+json"));
     assert!(html.contains("/manifest.webmanifest"));
     assert!(html.contains("Aller au contenu principal"));
-    assert!(html.contains("20 chapitres complets"));
+    assert!(html.contains("26 chapitres complets"));
     assert!(html.contains("<script type=\"importmap\">"));
     assert!(html.contains("href=\"/ce-mois\""));
+    assert!(html.contains("href=\"/defi\""));
 
-    // All 20 published chapters with their unique widget, SVG, plate, script, inline glossary tooltips, and image dimensions
+    // All 26 published chapters with their unique widget, annotated watercolor diagram, plate, script, field mission, inline glossary tooltips, and image dimensions
     let chapters: &[(&str, &str, &str, &str, &str)] = &[
         (
             "le-sol-vivant",
             "test-bocal",
-            "svg-beche-title",
+            "data-diagram-id=\"beche-vs-grelinette\"",
             "vers-de-terre-familles.webp",
             "widget-bocal.js",
         ),
         (
             "comment-pousse-une-plante",
             "croissance-plante",
-            "svg-photo-title",
+            "data-diagram-id=\"photosynthese-seve\"",
             "anatomie-plante-haricot.webp",
             "widget-plante.js",
         ),
         (
             "observer-son-terrain",
             "boussole-terrain",
-            "svg-vent-title",
+            "data-diagram-id=\"haie-brise-vent\"",
             "course-soleil-potager.webp",
             "widget-boussole.js",
         ),
         (
             "les-six-outils-manuels",
             "outils-gestes",
-            "svg-posture-title",
+            "data-diagram-id=\"posture-dos\"",
             "sarcloir-fil-blanc.webp",
             "widget-outils.js",
         ),
         (
             "affuter-et-entretenir",
             "atelier-entretien",
-            "svg-aff-title",
+            "data-diagram-id=\"angle-affutage-biseau\"",
             "affutage-lime-sarcloir.webp",
             "widget-entretien.js",
         ),
         (
             "tracer-une-planche",
             "atelier-compost",
-            "svg-occ-title",
+            "data-diagram-id=\"occultation-chronologie\"",
             "planche-permanente-coupe.webp",
             "widget-compost.js",
         ),
         (
             "faux-semis",
             "simulateur-faux-semis",
-            "svg-faux-title",
+            "data-diagram-id=\"calendrier-faux-semis\"",
             "faux-semis-trois-etapes.webp",
             "widget-faux-semis.js",
         ),
         (
             "lire-un-sachet-et-semer",
             "sachet-graines",
-            "svg-semis-title",
+            "data-diagram-id=\"profondeur-semis-echelle\"",
             "graines-comparaison-taille.webp",
             "widget-sachet.js",
         ),
         (
             "semis-en-godets",
             "atelier-godets",
-            "svg-godet-title",
+            "data-diagram-id=\"etapes-godet-endurcissage\"",
             "plant-trapu-vs-file.webp",
             "widget-godets.js",
         ),
         (
             "grandes-familles-legumes",
             "simulateur-rotation",
-            "svg-rot-title",
+            "data-diagram-id=\"rotation-quatre-ans\"",
             "familles-botaniques-planche.webp",
             "widget-rotation.js",
         ),
         (
             "plan-potager-associations-vivaces",
             "plan-potager",
-            "svg-strates-title",
+            "data-diagram-id=\"plan-orientation-strates\"",
             "plan-potager-strates.webp",
             "widget-plan-potager.js",
         ),
         (
             "pailler-et-arroser",
             "simulateur-arrosage",
-            "svg-paillis-title",
+            "data-diagram-id=\"paillage-thermique-eau\"",
             "quatre-paillis-planche.webp",
             "widget-arrosage.js",
         ),
         (
             "tuteurage-taille-irrigation",
             "atelier-taille",
-            "svg-taille-title",
+            "data-diagram-id=\"taille-et-irrigation\"",
             "tuteurage-taille-tomate.webp",
             "widget-taille.js",
         ),
         (
             "auxiliaires-et-prevention",
             "ami-ou-ravageur",
-            "svg-eq-title",
+            "data-diagram-id=\"equilibre-proie-predateur\"",
             "auxiliaires-potager-planche.webp",
             "widget-auxiliaires.js",
         ),
         (
             "maladies-et-diagnostics",
             "atelier-maladies",
-            "svg-tri-title",
+            "data-diagram-id=\"triangle-maladie\"",
             "maladies-feuilles-diagnostic.webp",
             "widget-maladies.js",
         ),
         (
             "calendrier-premiere-saison",
             "planificateur-saison",
-            "svg-cal-title",
+            "data-diagram-id=\"calendrier-premiere-annee\"",
             "quatre-saisons-recoltes.webp",
             "widget-saison.js",
         ),
         (
             "quatre-saisons-et-graines",
             "simulateur-abris",
-            "svg-abri-title",
+            "data-diagram-id=\"abris-thermiques\"",
             "abris-saison-froide.webp",
             "widget-abris.js",
         ),
         (
             "petits-fruits-et-vivaces",
             "atelier-vivaces",
-            "svg-vivaces-title",
+            "data-diagram-id=\"petits-fruits-taille\"",
             "petits-fruits-vivaces.webp",
             "widget-vivaces.js",
         ),
         (
             "mottes-pressees-et-pepiniere",
             "simulateur-mottes",
-            "svg-mottes-title",
+            "data-diagram-id=\"motte-pressee-air-pruning\"",
             "presse-mottes-semis.webp",
             "widget-mottes.js",
         ),
         (
             "mythes-et-science-potager",
             "atelier-mythes",
-            "svg-mythes-title",
+            "data-diagram-id=\"mythes-vs-science\"",
             "purins-plantes-jardin.webp",
             "widget-mythes.js",
         ),
+        (
+            "choisir-varietes-et-graines",
+            "panier-graines",
+            "data-diagram-id=\"duree-germinative\"",
+            "varietes-catalogue-graines.webp",
+            "widget-graines.js",
+        ),
+        (
+            "aleas-climatiques-resilience",
+            "atelier-climat",
+            "data-diagram-id=\"reflexes-aleas\"",
+            "voile-ombrage-canicule.webp",
+            "widget-climat.js",
+        ),
+        (
+            "autonomie-eau-biodiversite",
+            "calculateur-cuve",
+            "data-diagram-id=\"cuve-pluie\"",
+            "mare-haie-biodiversite.webp",
+            "widget-cuve.js",
+        ),
+        (
+            "conservation-lactofermentation",
+            "atelier-conservation",
+            "data-diagram-id=\"lactofermentation\"",
+            "lactofermentation-bocaux.webp",
+            "widget-conservation.js",
+        ),
+        (
+            "chronique-premiere-saison",
+            "atelier-imprevus",
+            "data-diagram-id=\"chronique-annee\"",
+            "chronique-quatre-planches.webp",
+            "widget-imprevus.js",
+        ),
+        (
+            "passer-au-micro-maraichage",
+            "atelier-microferme",
+            "data-diagram-id=\"analyse-sol-labo\"",
+            "outils-micro-maraichage.webp",
+            "widget-microferme.js",
+        ),
     ];
 
-    for (slug, widget_id, svg_id, plate, script_name) in chapters {
+    for (slug, widget_id, diagram_attr, plate, script_name) in chapters {
         let res = app
             .clone()
             .oneshot(
@@ -242,8 +285,15 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
             html.contains(&format!("data-widget=\"{widget_id}\"")),
             "chapter {slug} missing widget {widget_id}"
         );
-        assert!(html.contains(svg_id), "chapter {slug} missing SVG {svg_id}");
+        assert!(
+            html.contains(diagram_attr),
+            "chapter {slug} missing diagram {diagram_attr}"
+        );
         assert!(html.contains(plate), "chapter {slug} missing plate {plate}");
+        assert!(
+            html.contains("id=\"mission-terrain\""),
+            "chapter {slug} missing 15-min field mission card"
+        );
         assert!(
             html.contains("width=\"") && html.contains("height=\""),
             "chapter {slug} plates missing explicit width/height for CLS"
@@ -267,9 +317,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
 
     // Glossary, crops, diagnostics, calendar & sheets integrity loaded from TOML
     let catalog = CourseCatalog::load().expect("catalog");
-    assert!(catalog.glossary.len() >= 68);
+    assert!(catalog.glossary.len() >= 80);
     assert_eq!(catalog.crops.len(), 32);
-    assert_eq!(catalog.diagnostics_cases.len(), 25);
+    assert_eq!(catalog.diagnostics_cases.len(), 28);
     assert_eq!(catalog.calendar_months.len(), 12);
     assert_eq!(catalog.sheets.len(), 6);
     assert_eq!(catalog.climates.len(), 4);
@@ -539,9 +589,21 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         .unwrap();
     assert_eq!(fav_304.status(), StatusCode::NOT_MODIFIED);
 
-    // Every embedded WebP illustration (68 total) is served AND referenced by the course (zero orphans)
+    // Capstone simulator page (/defi)
+    let res = app
+        .clone()
+        .oneshot(Request::get("/defi").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let defi_html = body_text(res).await;
+    assert!(defi_html.contains("id=\"challenge-mount\""));
+    assert!(defi_html.contains("/static/js/page-challenge.js?v="));
+    assert!(!defi_html.contains("onclick="));
+
+    // Every embedded WebP illustration (138 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 68, "expected 68 botanical WebP plates");
+    assert_eq!(all_webps.len(), 138, "expected 138 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
@@ -563,7 +625,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Shared helpers, print CSS, split page scripts, Module 9 widgets & PWA PNG icons served cleanly
+    // Shared helpers, print CSS, split page scripts, Module 9-11 widgets & PWA PNG icons served cleanly
     for path in [
         "css/print.css",
         "js/search.js",
@@ -573,6 +635,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         "js/page-diagnostic.js",
         "js/page-sheets.js",
         "js/page-carnet.js",
+        "js/page-challenge.js",
         "js/widget-common.js",
         "js/widget-plan-potager.js",
         "js/widget-taille.js",
@@ -581,6 +644,12 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         "js/widget-vivaces.js",
         "js/widget-mottes.js",
         "js/widget-mythes.js",
+        "js/widget-graines.js",
+        "js/widget-climat.js",
+        "js/widget-cuve.js",
+        "js/widget-conservation.js",
+        "js/widget-imprevus.js",
+        "js/widget-microferme.js",
         "icons/icon-192.png",
         "icons/icon-512.png",
         "icons/apple-touch-icon.png",
@@ -875,7 +944,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let gp_get_json: serde_json::Value = serde_json::from_str(&body_text(gp_get).await).unwrap();
     assert_eq!(gp_get_json["profile"]["notes"], "4 planches Nord-Sud");
 
-    // Dashboard reflects updated name, 2 / 20 published chapters, Mon Potager, and Révision express
+    // Dashboard reflects updated name, 2 / 26 published chapters, Mon Potager, and Révision express
     let res = app
         .clone()
         .oneshot(
@@ -890,7 +959,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille Jardin"));
     assert!(dash.contains("Atelier pratique"));
-    assert!(dash.contains("2 / 20"));
+    assert!(dash.contains("2 / 26"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("Mon Potager"));
     assert!(dash.contains("id=\"revision-bank\""));
@@ -1337,4 +1406,207 @@ async fn agenda_progress_server_quiz_srs_and_garden_logs_flow() {
     assert_eq!(del_log.status(), StatusCode::OK);
     let del_json: serde_json::Value = serde_json::from_str(&body_text(del_log).await).unwrap();
     assert_eq!(del_json["deleted"], true);
+}
+
+#[tokio::test]
+async fn recovery_code_missions_and_challenge_flow() {
+    let app = test_app();
+
+    // 1. Register returns a 16-char Crockford recovery code (XXXX-XXXX-XXXX-XXXX)
+    let reg = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/auth/register")
+                .header(header::CONTENT_TYPE, "application/json")
+                .body(Body::from(
+                    serde_json::json!({
+                        "username": "louise_sol",
+                        "display_name": "Louise",
+                        "password": "initialpassword123"
+                    })
+                    .to_string(),
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(reg.status(), StatusCode::CREATED);
+    let cookie = reg
+        .headers()
+        .get(header::SET_COOKIE)
+        .expect("session cookie")
+        .to_str()
+        .unwrap()
+        .split(';')
+        .next()
+        .unwrap()
+        .to_string();
+    let reg_json: serde_json::Value = serde_json::from_str(&body_text(reg).await).unwrap();
+    let initial_code = reg_json["recovery_code"]
+        .as_str()
+        .expect("recovery_code returned on register")
+        .to_string();
+    assert_eq!(initial_code.len(), 19); // XXXX-XXXX-XXXX-XXXX
+
+    // 2. Regenerate recovery code when logged in (rotates code so old code stops working)
+    let regen = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/account/recovery-code")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header(header::COOKIE, &cookie)
+                .body(Body::from(
+                    serde_json::json!({ "current_password": "initialpassword123" }).to_string(),
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(regen.status(), StatusCode::OK);
+    let regen_json: serde_json::Value = serde_json::from_str(&body_text(regen).await).unwrap();
+    let rotated_code = regen_json["recovery_code"].as_str().unwrap().to_string();
+    assert_ne!(rotated_code, initial_code);
+
+    // 3. Old code is rejected by /api/v1/auth/recover
+    let bad_recover = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/auth/recover")
+                .header(header::CONTENT_TYPE, "application/json")
+                .body(Body::from(
+                    serde_json::json!({
+                        "username": "louise_sol",
+                        "recovery_code": initial_code,
+                        "new_password": "nouveaumotdepasse456"
+                    })
+                    .to_string(),
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(bad_recover.status(), StatusCode::UNAUTHORIZED);
+
+    // 4. Current recovery code resets password, signs user in, and issues a fresh one-time code
+    let ok_recover = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/auth/recover")
+                .header(header::CONTENT_TYPE, "application/json")
+                .body(Body::from(
+                    serde_json::json!({
+                        "username": "louise_sol",
+                        "recovery_code": rotated_code,
+                        "new_password": "nouveaumotdepasse456"
+                    })
+                    .to_string(),
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(ok_recover.status(), StatusCode::OK);
+    let new_cookie = ok_recover
+        .headers()
+        .get(header::SET_COOKIE)
+        .expect("new session cookie after recovery")
+        .to_str()
+        .unwrap()
+        .split(';')
+        .next()
+        .unwrap()
+        .to_string();
+    let rec_json: serde_json::Value = serde_json::from_str(&body_text(ok_recover).await).unwrap();
+    let fresh_code = rec_json["recovery_code"].as_str().unwrap();
+    assert_ne!(fresh_code, rotated_code);
+
+    // 5. Login succeeds with the new password
+    let login = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/auth/login")
+                .header(header::CONTENT_TYPE, "application/json")
+                .body(Body::from(
+                    serde_json::json!({
+                        "username": "louise_sol",
+                        "password": "nouveaumotdepasse456"
+                    })
+                    .to_string(),
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(login.status(), StatusCode::OK);
+
+    // 6. Toggle 15-min Field Mission on Chapter 10.3 & verify persisted on chapter page + dashboard
+    let mis = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/chapters/autonomie-eau-biodiversite/mission")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header(header::COOKIE, &new_cookie)
+                .body(Body::from(r#"{"completed":true}"#))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(mis.status(), StatusCode::OK);
+    let mis_json: serde_json::Value = serde_json::from_str(&body_text(mis).await).unwrap();
+    assert_eq!(
+        mis_json["progress"]["completed_missions"],
+        serde_json::json!(["autonomie-eau-biodiversite"])
+    );
+
+    let ch_html = body_text(
+        app.clone()
+            .oneshot(
+                Request::get("/cours/autonomie-eau-biodiversite")
+                    .header(header::COOKIE, &new_cookie)
+                    .body(Body::empty())
+                    .unwrap(),
+            )
+            .await
+            .unwrap(),
+    )
+    .await;
+    assert!(ch_html.contains("✓ Mission accomplie"));
+
+    // 7. Record a 12-month challenge run & verify badge/score reflected on /carnet
+    let chall = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/challenge/score")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header(header::COOKIE, &new_cookie)
+                .body(Body::from(
+                    serde_json::json!({
+                        "score": 89,
+                        "harvest_kg": 48.5,
+                        "soil_health": 92
+                    })
+                    .to_string(),
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(chall.status(), StatusCode::OK);
+    let chall_json: serde_json::Value = serde_json::from_str(&body_text(chall).await).unwrap();
+    assert_eq!(chall_json["challenge"]["best_score"], 89);
+    assert_eq!(chall_json["challenge"]["runs"], 1);
+
+    let dash_html = body_text(
+        app.oneshot(
+            Request::get("/carnet")
+                .header(header::COOKIE, &new_cookie)
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap(),
+    )
+    .await;
+    assert!(dash_html.contains("1 / 26"));
+    assert!(dash_html.contains("89 / 100"));
 }

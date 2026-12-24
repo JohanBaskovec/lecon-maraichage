@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 10.4 — Conservation naturelle, lactofermentation et zéro-gaspi"
+intro = "Cinq questions pour maîtriser la microbiologie de la lactofermentation et stocker chaque légume dans son climat idéal."
+
+[[questions]]
+id = "con-q1"
+kind = "choice"
+image = "lactofermentation-bocaux.webp"
+prompt = "Pourquoi la lactofermentation en bocal à joint caoutchouc bloque-t-elle naturellement le développement des bactéries pathogènes sans aucune cuisson ?"
+options = [
+  "Parce que l'on ajoute 30 % de sel pour momifier les légumes.",
+  "Parce que le sel (2–3 %) et l'absence d'oxygène sélectionnent les bactéries lactiques, qui transforment les sucres en acide lactique et abaissent le pH sous 4,5.",
+  "Parce que le verre du bocal émet des rayons ultraviolets stérilisants.",
+  "Parce qu'il faut ouvrir le bocal deux fois par jour pour aérer les légumes."
+]
+correct_index = 1
+explanation = "Sous pH 4,5 en anaérobiose, les bactéries pathogènes (notamment Clostridium botulinum) ne peuvent plus se développer : c'est l'acidification naturelle par l'acide lactique qui stabilise les bocaux pour des mois."
+
+[[questions]]
+id = "con-q2"
+kind = "choice"
+prompt = "Vous préparez une choucroute maison (salage à sec à 2 %) avec 1,5 kg de chou finement râpé. Quelle masse exacte de sel gris non iodé devez-vous peser ?"
+options = [
+  "15 g de sel.",
+  "30 g de sel (20 g par kilogramme de légumes).",
+  "75 g de sel.",
+  "150 g de sel."
+]
+correct_index = 1
+explanation = "2 % de 1 500 g = 30 g de sel (20 g/kg). Le sel non iodé fait dégorger le chou par osmose et sélectionne la flore lactique."
+
+[[questions]]
+id = "con-q3"
+kind = "choice"
+image = "silo-sable-sechage.webp"
+prompt = "Vous venez de récolter de superbes potimarrons et oignons jaunes en fin d'été. Où se conserveront-ils le mieux tout l'hiver ?"
+options = [
+  "Dans une cave froide (3 °C) et très humide (90 %) à côté des carottes dans le sable.",
+  "Dans un local sec, aéré et tempéré (12–16 °C), bien distinct de la cave fraîche et humide réservée aux racines.",
+  "Directement au congélateur entier sans les éplucher.",
+  "Dans un sac plastique fermé hermétiquement au garage."
+]
+correct_index = 1
+explanation = "Courges et alliacées (ail, oignon, échalote) pourrissent au froid humide : elles réclament un air sec à 12–16 °C, alors que carottes et betteraves demandent du froid humide (1–5 °C) en sable."
+
+[[questions]]
+id = "con-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pendant la première semaine de lactofermentation (18–22 °C), il est tout à fait normal de voir de fines bulles de CO₂ monter et parfois un peu de saumure suinter par le joint caoutchouc."
+answer = true
+explanation = "Vrai ! Le dégagement de CO₂ prouve que les bactéries lactiques travaillent activement, et le joint caoutchouc joue son rôle de soupape à sens unique : il laisse sortir le gaz sans laisser entrer l'oxygène."
+
+[[questions]]
+id = "con-q5"
+kind = "choice"
+prompt = "Dans une démarche zéro-gaspi au potager, quelles feuilles sont parfaitement comestibles et lesquelles sont toxiques ?"
+options = [
+  "Les fanes tendres de radis, carottes et betteraves sont comestibles, tandis que les feuilles de rhubarbe, de tomate et de pomme de terre sont toxiques.",
+  "Toutes les feuilles vertes du potager se mangent en salade sans exception.",
+  "Les feuilles de rhubarbe sont délicieuses crues, mais les fanes de radis sont mortelles.",
+  "Seules les racines sont comestibles au potager."
+]
+correct_index = 0
+explanation = "Fanes de radis, carottes jeunes, navets et feuilles de betterave/brocoli enrichissent soupes et pestos ; en revanche, les feuilles de rhubarbe (acide oxalique) et des Solanacées (alcaloïdes) vont uniquement au compost."

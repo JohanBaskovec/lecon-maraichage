@@ -161,8 +161,12 @@ export function mountCaseQuizWidget({
           answers.size === cases.length
             ? `<span class="aux-score-note" aria-live="polite">${escapeHtml(
                 score >= minPassScore
-                  ? passMessage(score, cases.length)
-                  : failMessage(score, cases.length, minPassScore)
+                  ? typeof passMessage === "function"
+                    ? passMessage(score, cases.length)
+                    : passMessage
+                  : typeof failMessage === "function"
+                    ? failMessage(score, cases.length, minPassScore)
+                    : failMessage
               )}</span>`
             : ""
         }

@@ -4,6 +4,7 @@ intro = "Vérifiez que vous maîtrisez l'ergonomie des planches permanentes, les
 [[questions]]
 kind = "choice"
 id = "planche-q1"
+image = "grelinette-ergonomie.webp"
 prompt = "Pourquoi recommande-t-on une largeur de 75 à 80 cm pour une planche permanente en maraîchage manuel ?"
 options = [
   "Pour correspondre à l'écartement standard des roues de motoculteur",
@@ -17,6 +18,7 @@ explanation = "À 75–80 cm de large, chaque moitié mesure 40 cm : on atteint 
 [[questions]]
 kind = "choice"
 id = "planche-q2"
+image = "occultation-carton-paille.webp"
 prompt = "Pourquoi trois mois d'occultation en plein hiver ne suffisent-ils pas à éliminer des vivaces traçantes comme le chiendent ?"
 options = [
   "Parce que le gel empêche la bâche noire de rester plaquée sur la terre",

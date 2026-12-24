@@ -17,6 +17,7 @@ explanation = "Un sol nu en plein soleil absorbe le rayonnement et peut atteindr
 [[questions]]
 kind = "choice"
 id = "eau-q2"
+image = "arrosage-racines-profondes.webp"
 prompt = "Pour des tomates ou des courgettes bien installées en été, quelle stratégie d'arrosage forme les racines les plus profondes et résistantes ?"
 options = [
   "Un petit arrosage quotidien chaque soir pour maintenir les 3 premiers centimètres humides",
@@ -37,6 +38,7 @@ explanation = "Vrai ! Si on enfouit du bois ou de la paille dans la terre, les m
 [[questions]]
 kind = "choice"
 id = "eau-q4"
+image = "arrosage-pied-tomate.webp"
 prompt = "Pourquoi évite-t-on de mouiller le feuillage des tomates et pommes de terre lors de l'arrosage, surtout en fin de journée ?"
 options = [
   "Parce qu'un film d'eau prolongé la nuit permet aux spores de mildiou et d'alternariose de germer",

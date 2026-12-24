@@ -1,5 +1,5 @@
 import { loadGardenProfileLocal, saveGardenProfilePatch } from "./app.js";
-import { MONTHS_FULL, MONTHS_SHORT, norm, shiftMonths } from "./agronomy-math.js";
+import { MONTHS_FULL, MONTHS_SHORT, norm, shiftCropMonths } from "./agronomy-math.js";
 
 function initCropsDirectory() {
   const root = document.getElementById("crops-root");
@@ -42,9 +42,17 @@ function initCropsDirectory() {
   const climTitleEl = document.getElementById("crops-climate-title");
   const climDescEl = document.getElementById("crops-climate-desc");
 
-  function renderCalendars() {
+  function getClimateShifts() {
     const cl = climateMap[activeClimate] || climates[0];
-    const shift = cl ? Number(cl.spring_shift_months) || 0 : 0;
+    return {
+      cl,
+      springShift: cl ? Number(cl.spring_shift_months) || 0 : 0,
+      autumnShift: cl ? Number(cl.autumn_shift_months) || 0 : 0,
+    };
+  }
+
+  function renderCalendars() {
+    const { cl, springShift, autumnShift } = getClimateShifts();
 
     if (climTitleEl && cl) {
       climTitleEl.textContent = `${cl.label} — fin des gelées : ${cl.frost_end}`;
@@ -60,9 +68,9 @@ function initCropsDirectory() {
       const bar = card.querySelector(`[data-months-bar="${CSS.escape(slug)}"]`);
       if (!bar) continue;
 
-      const sow = new Set(shiftMonths(crop.sow_months || [], shift));
-      const plant = new Set(shiftMonths(crop.plant_months || [], shift));
-      const harvest = new Set(shiftMonths(crop.harvest_months || [], shift));
+      const sow = new Set(shiftCropMonths(crop.sow_months || [], springShift, autumnShift));
+      const plant = new Set(shiftCropMonths(crop.plant_months || [], springShift, autumnShift));
+      const harvest = new Set(shiftCropMonths(crop.harvest_months || [], springShift, autumnShift));
 
       bar.innerHTML = MONTHS_SHORT.map((letter, idx) => {
         const m = idx + 1;
@@ -76,11 +84,11 @@ function initCropsDirectory() {
     }
   }
 
-  function periodMatches(crop, shift) {
+  function periodMatches(crop, springShift, autumnShift) {
     if (activePeriod === "all") return true;
-    const sow = shiftMonths(crop.sow_months || [], shift);
-    const plant = shiftMonths(crop.plant_months || [], shift);
-    const harvest = shiftMonths(crop.harvest_months || [], shift);
+    const sow = shiftCropMonths(crop.sow_months || [], springShift, autumnShift);
+    const plant = shiftCropMonths(crop.plant_months || [], springShift, autumnShift);
+    const harvest = shiftCropMonths(crop.harvest_months || [], springShift, autumnShift);
     const activeSet = new Set([...sow, ...plant, ...harvest]);
 
     if (activePeriod === "now") return activeSet.has(currentMonth);
@@ -101,8 +109,7 @@ function initCropsDirectory() {
 
   function applyFilters() {
     const q = norm(searchInput?.value.trim() || "");
-    const cl = climateMap[activeClimate] || climates[0];
-    const shift = cl ? Number(cl.spring_shift_months) || 0 : 0;
+    const { springShift, autumnShift } = getClimateShifts();
     let shown = 0;
 
     for (const card of cards) {
@@ -111,7 +118,7 @@ function initCropsDirectory() {
       const diffOk = activeDiff === "all" || card.dataset.difficulty === activeDiff;
       const catOk = categoryMatches(card.dataset.category || "");
       const textOk = !q || norm(card.dataset.search).includes(q);
-      const perOk = crop ? periodMatches(crop, shift) : true;
+      const perOk = crop ? periodMatches(crop, springShift, autumnShift) : true;
       const visible = diffOk && catOk && textOk && perOk;
       card.hidden = !visible;
       if (visible) shown += 1;

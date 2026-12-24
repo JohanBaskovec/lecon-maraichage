@@ -4,6 +4,7 @@ intro = "Vérifiez vos réflexes d'observation du soleil, du vent, du relief et 
 [[questions]]
 kind = "choice"
 id = "terrain-q1"
+image = "course-soleil-potager.webp"
 prompt = "Combien d'heures de soleil direct par jour faut-il au minimum pour que des légumes-fruits (tomates, courgettes, haricots) produisent bien ?"
 options = [
   "Environ 2 à 3 heures de soleil le matin",
@@ -17,6 +18,7 @@ explanation = "Les légumes-fruits fabriquent beaucoup de sucres pour nourrir le
 [[questions]]
 kind = "choice"
 id = "terrain-q2"
+image = "poche-gel-pente.webp"
 prompt = "Pourquoi un potager installé au fond d'un vallon gèle-t-il plus souvent au printemps qu'une parcelle située à mi-pente ?"
 options = [
   "L'air froid, plus dense, glisse le long des pentes et stagne en bas",

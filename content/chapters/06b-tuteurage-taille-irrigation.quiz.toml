@@ -3,6 +3,7 @@ intro = "Cinq questions pour vérifier que vous maîtrisez les gestes d'entretie
 
 [[questions]]
 id = "taille-q1"
+image = "tuteurage-taille-tomate.webp"
 kind = "choice"
 prompt = "Pourquoi ne faut-il PAS supprimer les gourmands d'une variété de tomate à port déterminé (type Roma) ?"
 options = [
@@ -16,6 +17,7 @@ explanation = "Une tomate à port déterminé (buissonnante) cesse de croître a
 
 [[questions]]
 id = "taille-q2"
+image = "ramage-buttage-planche.webp"
 kind = "choice"
 prompt = "Au-delà du rendement, quelle raison sanitaire impose de butter les pommes de terre pendant leur croissance ?"
 options = [
@@ -36,6 +38,7 @@ explanation = "Faux ! On retire uniquement les feuilles basses proches du sol (2
 
 [[questions]]
 id = "taille-q4"
+image = "irrigation-gravitaire-oya.webp"
 kind = "choice"
 prompt = "Quel principe physique permet à une oya en terre cuite enterrée d'économiser 50 à 70 % d'eau par rapport à un arrosage de surface ?"
 options = [

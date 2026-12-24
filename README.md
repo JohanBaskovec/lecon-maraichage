@@ -2,7 +2,7 @@
 
 Cours complet de maraîchage biologique à la main, pensé pour des débutants absolus, sans aucune machine lourde.
 
-Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les chapitres Markdown, les contrôles de connaissances TOML, les schémas SVG, les modules JavaScript interactifs et les planches illustrées WebP (`rust-embed`), avec base SQLite intégrée (`rusqlite`).
+Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les 26 chapitres Markdown (11 modules), les contrôles de connaissances TOML, les planches didactiques aquarelles annotées, les modules JavaScript interactifs (dont le simulateur `/defi`) et les 138 planches illustrées WebP (`rust-embed`), avec base SQLite intégrée (`rusqlite`).
 
 ## Lancer en local
 
@@ -23,27 +23,29 @@ Variables d'environnement disponibles :
 ## Tests
 
 ```bash
+cargo fmt --check
+cargo clippy --all-targets -- -D warnings
 cargo test
+node --test tests/js/agronomy.test.mjs
 ```
 
 ## Structure du contenu
 
-- `content/course.toml` : plan complet des modules, chapitres (`published = true/false`) et ateliers (`script`).
-- `content/glossary.toml` : glossaire scientifique (alimente `/glossaire` et les infobulles en ligne dans les chapitres).
-- `content/crops.toml` : répertoire des 16 légumes essentiels (`/legumes`) et des 4 zones climatiques.
+- `content/course.toml` : plan complet des 11 modules, 26 chapitres (`published = true/false`), 26 missions terrain (15 min) et ateliers (`script`).
+- `content/glossary.toml` : glossaire scientifique de 80 termes (alimente `/glossaire` et les infobulles en ligne dans les chapitres).
+- `content/crops.toml` : répertoire des 32 légumes, aromatiques et petits fruits avec portraits botaniques dédiés (`/legumes`) et des 4 zones climatiques (décalages printemps et automne séparés).
+- `content/diagnostics.toml` : assistant SOS Potager et 28 fiches illustrées (`/diagnostic`).
+- `content/calendar.toml` : guide mensuel vivant (`/ce-mois`).
 - `content/chapters/*.md` : chapitres en Markdown enrichi de directives (validées strictement au démarrage) :
   - `{{figure:fichier.webp|Légende|Texte alternatif}}`
-  - `{{svg:identifiant}}` (définis dans `src/diagrams.rs`)
+  - `{{svg:identifiant}}` / `{{schema:identifiant}}` (28 planches didactiques aquarelles annotées enregistrées dans `src/diagrams.rs`)
   - `{{widget:identifiant|Titre}}` (modules ES dans `static/js/`)
   - `:::retenir Titre` / `:::terrain Titre` / `:::attention Titre` ... `:::`
-- `content/chapters/*.quiz.toml` : contrôles de connaissances (`choice`, `boolean`, `order`).
+- `content/chapters/*.quiz.toml` : contrôles de connaissances (`choice`, `boolean`, `order`) avec 55 questions illustrées sur 130.
+- `/defi` : simulateur de synthèse interactif « 12 mois au potager » (`templates/challenge.html`, `static/js/page-challenge.js`).
 
 ## Direction artistique & conventions
 
-Le modèle de prompt Gemini complet, la palette, les règles d'exactitude botanique, le script WebP et les standards de schémas SVG sont figés dans [docs/STYLE_GUIDE.md](docs/STYLE_GUIDE.md) (ainsi que dans [CLAUDE.md](CLAUDE.md) pour toute session d'agent future).
+Les modèles de prompts Gemini (planches muettes Delachaux & Niestlé et planches didactiques annotées façon Deyrolle), la palette, les règles d'exactitude botanique et le script WebP sont figés dans [docs/STYLE_GUIDE.md](docs/STYLE_GUIDE.md) (ainsi que dans [CLAUDE.md](CLAUDE.md)).
 
-Prompt canonique résumé :
-
-> *Editorial naturalist field-guide illustration in the style of classic French botanical watercolors (Delachaux & Niestlé), rendered with delicate fine sepia-charcoal ink linework and soft translucent watercolor washes on warm cream textured paper (#FAF7F0). [Sujet précis et exactitude botanique/technique]. Generous clean cream paper margins (#FAF7F0). Warm harmonious earthy palette of sage green, terracotta, golden ochre, burnt umber, and muted steel grey. Strictly no text, no letters, no labels, no arrows, no numbers, no watermark, no frame.*
-
-Convertir ensuite les images en WebP dans `static/img/` (largeur max 1100 px en 4:3, 1400 px en 16:9, qualité 84).
+Convertir ensuite les images en WebP dans `static/img/` (largeur max 1400 px en 16:9, 1100 px en 4:3, 900 px pour les portraits `/legumes`, qualité 84).

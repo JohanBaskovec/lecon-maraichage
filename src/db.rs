@@ -49,13 +49,38 @@ pub struct SrsItem {
     pub next_review_at: String,
 }
 
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct ChallengeSummary {
+    pub best_score: i64,
+    pub best_harvest_kg: f64,
+    pub best_soil_health: i64,
+    pub runs: i64,
+    pub updated_at: String,
+}
+
+impl ChallengeSummary {
+    pub fn badge(&self) -> &'static str {
+        if self.best_score >= 85 {
+            "Maître du Sol Vivant"
+        } else if self.best_score >= 70 {
+            "Maraîcher Autonome"
+        } else if self.best_score >= 55 {
+            "Apprenti Prometteur"
+        } else {
+            "Première Saison d'Apprentissage"
+        }
+    }
+}
+
 #[derive(Debug, Clone, Default, Serialize)]
 pub struct UserProgress {
     pub read_chapters: Vec<String>,
     pub completed_exercises: Vec<String>,
+    pub completed_missions: Vec<String>,
     pub quizzes: HashMap<String, QuizSummary>,
     pub mastered_questions: Vec<String>,
     pub srs_items: Vec<SrsItem>,
+    pub challenge_best: Option<ChallengeSummary>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -122,6 +147,8 @@ pub struct SyncPayload {
     pub read_chapters: Vec<String>,
     #[serde(default)]
     pub completed_exercises: Vec<String>,
+    #[serde(default)]
+    pub completed_missions: Vec<String>,
     #[serde(default)]
     pub quizzes: Vec<SyncQuizEntry>,
     #[serde(default)]
@@ -328,6 +355,35 @@ impl Db {
             tx.commit().map_err(|e| e.to_string())?;
         }
 
+        if current_version < 4 {
+            let tx = conn.transaction().map_err(|e| e.to_string())?;
+            tx.execute_batch(
+                "
+                ALTER TABLE users ADD COLUMN recovery_code_hash TEXT NOT NULL DEFAULT '';
+
+                CREATE TABLE IF NOT EXISTS completed_missions (
+                    user_id      INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                    chapter_slug TEXT NOT NULL,
+                    completed_at TEXT NOT NULL,
+                    PRIMARY KEY (user_id, chapter_slug)
+                );
+
+                CREATE TABLE IF NOT EXISTS challenge_scores (
+                    user_id          INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+                    best_score       INTEGER NOT NULL DEFAULT 0,
+                    best_harvest_kg  REAL NOT NULL DEFAULT 0.0,
+                    best_soil_health INTEGER NOT NULL DEFAULT 0,
+                    runs             INTEGER NOT NULL DEFAULT 0,
+                    updated_at       TEXT NOT NULL
+                );
+
+                PRAGMA user_version = 4;
+                ",
+            )
+            .map_err(|e| format!("Erreur migration SQLite v4: {e}"))?;
+            tx.commit().map_err(|e| e.to_string())?;
+        }
+
         Ok(())
     }
 
@@ -363,6 +419,7 @@ impl Db {
         username: &str,
         display_name: &str,
         password_hash: &str,
+        recovery_code_hash: &str,
     ) -> Result<User, CreateUserError> {
         let conn = self
             .conn
@@ -370,9 +427,9 @@ impl Db {
             .map_err(|e| CreateUserError::Db(e.to_string()))?;
         let created_at = now_iso();
         conn.execute(
-            "INSERT INTO users (username, display_name, password_hash, created_at)
-             VALUES (?1, ?2, ?3, ?4)",
-            params![username, display_name, password_hash, created_at],
+            "INSERT INTO users (username, display_name, password_hash, recovery_code_hash, created_at)
+             VALUES (?1, ?2, ?3, ?4, ?5)",
+            params![username, display_name, password_hash, recovery_code_hash, created_at],
         )
         .map_err(|e| {
             if let rusqlite::Error::SqliteFailure(err, _) = &e {
@@ -396,13 +453,124 @@ impl Db {
         username: String,
         display_name: String,
         password_hash: String,
+        recovery_code_hash: String,
     ) -> Result<User, CreateUserError> {
         let db = self.clone();
         tokio::task::spawn_blocking(move || {
-            db.create_user(&username, &display_name, &password_hash)
+            db.create_user(
+                &username,
+                &display_name,
+                &password_hash,
+                &recovery_code_hash,
+            )
         })
         .await
         .map_err(|e| CreateUserError::Db(e.to_string()))?
+    }
+
+    pub fn find_user_for_recovery(&self, username: &str) -> Result<Option<(User, String)>, String> {
+        let conn = self.read_conn().lock().map_err(|e| e.to_string())?;
+        conn.query_row(
+            "SELECT id, username, display_name, created_at, recovery_code_hash
+             FROM users WHERE username = ?1",
+            params![username],
+            |row| {
+                Ok((
+                    User {
+                        id: row.get(0)?,
+                        username: row.get(1)?,
+                        display_name: row.get(2)?,
+                        created_at: row.get(3)?,
+                    },
+                    row.get(4)?,
+                ))
+            },
+        )
+        .optional()
+        .map_err(|e| e.to_string())
+    }
+
+    pub async fn find_user_for_recovery_async(
+        &self,
+        username: String,
+    ) -> Result<Option<(User, String)>, String> {
+        self.run(move |db| db.find_user_for_recovery(&username))
+            .await
+    }
+
+    pub fn update_recovery_code_hash(
+        &self,
+        user_id: i64,
+        recovery_code_hash: &str,
+    ) -> Result<(), String> {
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        conn.execute(
+            "UPDATE users SET recovery_code_hash = ?1 WHERE id = ?2",
+            params![recovery_code_hash, user_id],
+        )
+        .map_err(|e| e.to_string())?;
+        Ok(())
+    }
+
+    pub async fn update_recovery_code_hash_async(
+        &self,
+        user_id: i64,
+        recovery_code_hash: String,
+    ) -> Result<(), String> {
+        self.run(move |db| db.update_recovery_code_hash(user_id, &recovery_code_hash))
+            .await
+    }
+
+    /// Atomically updates password + rotates one-time recovery code + revokes all prior sessions + creates one fresh session.
+    pub fn reset_password_with_recovery(
+        &self,
+        user_id: i64,
+        new_password_hash: &str,
+        new_recovery_hash: &str,
+        new_token_hash: &str,
+    ) -> Result<(), String> {
+        let mut conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let tx = conn.transaction().map_err(|e| e.to_string())?;
+        tx.execute(
+            "UPDATE users SET password_hash = ?1, recovery_code_hash = ?2 WHERE id = ?3",
+            params![new_password_hash, new_recovery_hash, user_id],
+        )
+        .map_err(|e| e.to_string())?;
+        tx.execute("DELETE FROM sessions WHERE user_id = ?1", params![user_id])
+            .map_err(|e| e.to_string())?;
+        let now = OffsetDateTime::now_utc()
+            .replace_nanosecond(0)
+            .unwrap_or_else(|_| OffsetDateTime::now_utc());
+        let created_at = now.format(&Rfc3339).map_err(|e| e.to_string())?;
+        let expires_at = (now + Duration::days(30))
+            .format(&Rfc3339)
+            .map_err(|e| e.to_string())?;
+        tx.execute(
+            "INSERT INTO sessions (token_hash, user_id, created_at, expires_at)
+             VALUES (?1, ?2, ?3, ?4)",
+            params![new_token_hash, user_id, created_at, expires_at],
+        )
+        .map_err(|e| e.to_string())?;
+        tx.commit().map_err(|e| e.to_string())?;
+        Ok(())
+    }
+
+    pub async fn reset_password_with_recovery_async(
+        &self,
+        user_id: i64,
+        new_password_hash: String,
+        new_recovery_hash: String,
+        new_token_hash: String,
+    ) -> Result<(), String> {
+        self.run(move |db| {
+            db.reset_password_with_recovery(
+                user_id,
+                &new_password_hash,
+                &new_recovery_hash,
+                &new_token_hash,
+            )
+        })
+        .await
     }
 
     pub fn find_user_for_login(&self, username: &str) -> Result<Option<(User, String)>, String> {
@@ -851,6 +1019,17 @@ impl Db {
             }
         }
 
+        for slug in payload.completed_missions.iter().take(MAX_SYNC_ITEMS) {
+            if catalog.valid_chapters.contains(slug) {
+                tx.execute(
+                    "INSERT OR IGNORE INTO completed_missions (user_id, chapter_slug, completed_at)
+                     VALUES (?1, ?2, ?3)",
+                    params![user_id, slug, now],
+                )
+                .map_err(|e| e.to_string())?;
+            }
+        }
+
         for key in payload.mastered_questions.iter().take(MAX_SYNC_ITEMS) {
             if let Some((slug, qid)) = key.split_once("::") {
                 if catalog.valid_chapters.contains(slug) && !qid.is_empty() && qid.len() <= 64 {
@@ -889,6 +1068,98 @@ impl Db {
             .await
     }
 
+    pub fn set_mission_completed(
+        &self,
+        user_id: i64,
+        chapter_slug: &str,
+        completed: bool,
+    ) -> Result<(), String> {
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        if completed {
+            let now = now_iso();
+            conn.execute(
+                "INSERT INTO completed_missions (user_id, chapter_slug, completed_at)
+                 VALUES (?1, ?2, ?3)
+                 ON CONFLICT(user_id, chapter_slug) DO UPDATE SET completed_at = excluded.completed_at",
+                params![user_id, chapter_slug, now],
+            )
+            .map_err(|e| e.to_string())?;
+        } else {
+            conn.execute(
+                "DELETE FROM completed_missions WHERE user_id = ?1 AND chapter_slug = ?2",
+                params![user_id, chapter_slug],
+            )
+            .map_err(|e| e.to_string())?;
+        }
+        Ok(())
+    }
+
+    pub async fn set_mission_completed_async(
+        &self,
+        user_id: i64,
+        chapter_slug: String,
+        completed: bool,
+    ) -> Result<(), String> {
+        self.run(move |db| db.set_mission_completed(user_id, &chapter_slug, completed))
+            .await
+    }
+
+    pub fn record_challenge_run(
+        &self,
+        user_id: i64,
+        score: i64,
+        harvest_kg: f64,
+        soil_health: i64,
+    ) -> Result<ChallengeSummary, String> {
+        let clean_score = score.clamp(0, 100);
+        let clean_kg = if harvest_kg.is_finite() {
+            (harvest_kg.clamp(0.0, 500.0) * 10.0).round() / 10.0
+        } else {
+            0.0
+        };
+        let clean_soil = soil_health.clamp(0, 100);
+        let now = now_iso();
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        conn.execute(
+            "INSERT INTO challenge_scores (user_id, best_score, best_harvest_kg, best_soil_health, runs, updated_at)
+             VALUES (?1, ?2, ?3, ?4, 1, ?5)
+             ON CONFLICT(user_id) DO UPDATE SET
+                best_score = MAX(challenge_scores.best_score, excluded.best_score),
+                best_harvest_kg = MAX(challenge_scores.best_harvest_kg, excluded.best_harvest_kg),
+                best_soil_health = MAX(challenge_scores.best_soil_health, excluded.best_soil_health),
+                runs = challenge_scores.runs + 1,
+                updated_at = excluded.updated_at",
+            params![user_id, clean_score, clean_kg, clean_soil, now],
+        )
+        .map_err(|e| e.to_string())?;
+        conn.query_row(
+            "SELECT best_score, best_harvest_kg, best_soil_health, runs, updated_at
+             FROM challenge_scores WHERE user_id = ?1",
+            params![user_id],
+            |row| {
+                Ok(ChallengeSummary {
+                    best_score: row.get(0)?,
+                    best_harvest_kg: row.get(1)?,
+                    best_soil_health: row.get(2)?,
+                    runs: row.get(3)?,
+                    updated_at: row.get(4)?,
+                })
+            },
+        )
+        .map_err(|e| e.to_string())
+    }
+
+    pub async fn record_challenge_run_async(
+        &self,
+        user_id: i64,
+        score: i64,
+        harvest_kg: f64,
+        soil_health: i64,
+    ) -> Result<ChallengeSummary, String> {
+        self.run(move |db| db.record_challenge_run(user_id, score, harvest_kg, soil_health))
+            .await
+    }
+
     pub fn get_user_progress(&self, user_id: i64) -> Result<UserProgress, String> {
         let conn = self.read_conn().lock().map_err(|e| e.to_string())?;
 
@@ -923,6 +1194,23 @@ impl Db {
                 .map_err(|e| e.to_string())?;
             for r in rows {
                 completed_exercises.push(r.map_err(|e| e.to_string())?);
+            }
+        }
+
+        let mut completed_missions = Vec::new();
+        {
+            let mut stmt = conn
+                .prepare(
+                    "SELECT chapter_slug FROM completed_missions
+                     WHERE user_id = ?1
+                     ORDER BY chapter_slug",
+                )
+                .map_err(|e| e.to_string())?;
+            let rows = stmt
+                .query_map(params![user_id], |row| row.get::<_, String>(0))
+                .map_err(|e| e.to_string())?;
+            for r in rows {
+                completed_missions.push(r.map_err(|e| e.to_string())?);
             }
         }
 
@@ -1003,12 +1291,32 @@ impl Db {
             }
         }
 
+        let challenge_best = conn
+            .query_row(
+                "SELECT best_score, best_harvest_kg, best_soil_health, runs, updated_at
+                 FROM challenge_scores WHERE user_id = ?1",
+                params![user_id],
+                |row| {
+                    Ok(ChallengeSummary {
+                        best_score: row.get(0)?,
+                        best_harvest_kg: row.get(1)?,
+                        best_soil_health: row.get(2)?,
+                        runs: row.get(3)?,
+                        updated_at: row.get(4)?,
+                    })
+                },
+            )
+            .optional()
+            .map_err(|e| e.to_string())?;
+
         Ok(UserProgress {
             read_chapters,
             completed_exercises,
+            completed_missions,
             quizzes,
             mastered_questions,
             srs_items,
+            challenge_best,
         })
     }
 

@@ -4,7 +4,7 @@ use crate::content::{
     escape_json_for_script, ChapterPage, ClimateZone, CropEntry, DiagnosticCase,
     DiagnosticCategory, GlossaryEntry, MemoSheet, ModuleView, MonthGuide, QuizQuestion,
 };
-use crate::db::{GardenProfile, User, UserProgress};
+use crate::db::{ChallengeSummary, GardenProfile, User, UserProgress};
 use crate::AppState;
 use askama::Template;
 use axum::extract::{Path, State};
@@ -30,6 +30,7 @@ pub struct AssetLinks {
     pub page_sheets_js: String,
     pub page_agenda_js: String,
     pub page_carnet_js: String,
+    pub page_challenge_js: String,
     pub hero_img: String,
     pub import_map_json: &'static str,
 }
@@ -47,6 +48,7 @@ impl AssetLinks {
             page_sheets_js: asset_url("js/page-sheets.js"),
             page_agenda_js: asset_url("js/page-agenda.js"),
             page_carnet_js: asset_url("js/page-carnet.js"),
+            page_challenge_js: asset_url("js/page-challenge.js"),
             hero_img: asset_url("img/hero-potager.webp"),
             import_map_json: import_map_json(),
         }
@@ -111,6 +113,7 @@ struct ChapterTemplate<'a> {
     user: Option<User>,
     chapter: &'a ChapterPage,
     is_read: bool,
+    is_mission_done: bool,
     quiz_best_score: Option<i64>,
     quiz_total: usize,
     completed_exercises_json: String,
@@ -156,8 +159,12 @@ struct DashboardTemplate<'a> {
     published_count: usize,
     exercises_done: usize,
     exercises_total: usize,
+    missions_done: usize,
+    missions_total: usize,
+    challenge_best: Option<ChallengeSummary>,
     catalog_json: &'a str,
     revision_bank_json: &'a str,
+    user_progress_json: String,
     garden_profile_json: String,
     garden_logs_json: String,
     offline_urls_json: &'a str,
@@ -260,6 +267,21 @@ struct SheetsTemplate<'a> {
     climates_json: &'a str,
     crops: &'a [CropEntry],
     diagnostics_cases: &'a [DiagnosticCase],
+}
+
+#[derive(Template)]
+#[template(path = "challenge.html")]
+struct ChallengeTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
+    challenge_best_json: String,
+    garden_profile_json: String,
 }
 
 #[derive(Template)]
@@ -385,6 +407,7 @@ pub async fn chapter(
     };
 
     let is_read = progress.read_chapters.iter().any(|s| s == &slug);
+    let is_mission_done = progress.completed_missions.iter().any(|s| s == &slug);
     let quiz_best_score = progress.quizzes.get(&slug).map(|q| q.best_score);
     let completed_exercises_json =
         serde_json::to_string(&progress.completed_exercises).unwrap_or_else(|_| "[]".into());
@@ -445,6 +468,7 @@ pub async fn chapter(
         user,
         chapter,
         is_read,
+        is_mission_done,
         quiz_best_score,
         quiz_total: chapter.summary.quiz_question_count,
         completed_exercises_json,
@@ -654,6 +678,26 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
     }
 
     let catalog_json = state.catalog.dashboard_catalog_json.as_str();
+    let user_progress_json =
+        escape_json_for_script(&serde_json::to_string(&progress).unwrap_or_else(|_| "{}".into()));
+    let mission_set: HashSet<&str> = progress
+        .completed_missions
+        .iter()
+        .map(String::as_str)
+        .collect();
+    let missions_total = state
+        .catalog
+        .published_chapters()
+        .iter()
+        .filter(|ch| ch.summary.mission.is_some())
+        .count();
+    let missions_done = state
+        .catalog
+        .published_chapters()
+        .iter()
+        .filter(|ch| ch.summary.mission.is_some() && mission_set.contains(ch.summary.slug.as_str()))
+        .count();
+    let challenge_best = progress.challenge_best.clone();
     let canonical_url = abs_url(&state.config.site_origin, "/carnet");
 
     render_template(DashboardTemplate {
@@ -669,10 +713,14 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
         published_count: rows.len(),
         exercises_done,
         exercises_total,
+        missions_done,
+        missions_total,
+        challenge_best,
         rows,
         missed_items,
         catalog_json,
         revision_bank_json: &state.catalog.revision_bank_json,
+        user_progress_json,
         garden_profile_json,
         garden_logs_json,
         offline_urls_json: &state.catalog.offline_urls_json,
@@ -695,6 +743,46 @@ pub async fn auth_page(State(state): State<AppState>, jar: CookieJar) -> Respons
         assets: AssetLinks::current(),
         active_nav: "compte",
         user,
+    })
+}
+
+pub async fn challenge(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let challenge_best = match user.as_ref() {
+        Some(u) => state
+            .db
+            .get_user_progress_async(u.id)
+            .await
+            .ok()
+            .and_then(|p| p.challenge_best),
+        None => None,
+    };
+    let garden_profile = match user.as_ref() {
+        Some(u) => state
+            .db
+            .get_garden_profile_async(u.id)
+            .await
+            .unwrap_or_default(),
+        None => GardenProfile::default(),
+    };
+    let challenge_best_json = escape_json_for_script(
+        &serde_json::to_string(&challenge_best).unwrap_or_else(|_| "null".into()),
+    );
+    let garden_profile_json = escape_json_for_script(
+        &serde_json::to_string(&garden_profile).unwrap_or_else(|_| "{}".into()),
+    );
+    let canonical_url = abs_url(&state.config.site_origin, "/defi");
+    render_template(ChallengeTemplate {
+        page_title: "Défi « 12 mois au potager » — L'Atelier du Sol Vivant",
+        meta_description: "Simulateur agronomique de synthèse sur 12 mois : gérez la santé du sol, la réserve d'eau, la biodiversité et vos récoltes face aux aléas climatiques.",
+        canonical_url,
+        og_image: abs_url(&state.config.site_origin, "/static/img/chronique-quatre-planches.webp"),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "defi",
+        user,
+        challenge_best_json,
+        garden_profile_json,
     })
 }
 
@@ -728,6 +816,7 @@ pub async fn sitemap_xml(State(state): State<AppState>) -> Response {
         ("/diagnostic", "0.9"),
         ("/glossaire", "0.8"),
         ("/fiches", "0.8"),
+        ("/defi", "0.8"),
     ] {
         xml.push_str(&format!(
             "  <url><loc>{origin}{path}</loc><priority>{priority}</priority></url>\n"

@@ -204,6 +204,7 @@ pub fn build_router(state: AppState) -> Router {
         .route("/legumes", get(routes::pages::crops))
         .route("/diagnostic", get(routes::pages::diagnostic))
         .route("/fiches", get(routes::pages::sheets))
+        .route("/defi", get(routes::pages::challenge))
         .route("/carnet", get(routes::pages::dashboard))
         .route("/compte", get(routes::pages::auth_page))
         // SEO, search index & PWA
@@ -217,6 +218,7 @@ pub fn build_router(state: AppState) -> Router {
         // JSON API
         .route("/api/v1/auth/register", post(routes::api::register))
         .route("/api/v1/auth/login", post(routes::api::login))
+        .route("/api/v1/auth/recover", post(routes::api::recover_account))
         .route("/api/v1/auth/logout", post(routes::api::logout))
         .route("/api/v1/auth/me", get(routes::api::me))
         .route("/api/v1/progress", get(routes::api::get_progress))
@@ -225,10 +227,18 @@ pub fn build_router(state: AppState) -> Router {
             "/api/v1/account/password",
             post(routes::api::change_password),
         )
+        .route(
+            "/api/v1/account/recovery-code",
+            post(routes::api::regenerate_recovery_code),
+        )
         .route("/api/v1/account", delete(routes::api::delete_account))
         .route(
             "/api/v1/chapters/{slug}/read",
             post(routes::api::set_chapter_read),
+        )
+        .route(
+            "/api/v1/chapters/{slug}/mission",
+            post(routes::api::set_mission_completed),
         )
         .route(
             "/api/v1/quizzes/{slug}/attempt",
@@ -245,6 +255,10 @@ pub fn build_router(state: AppState) -> Router {
         .route(
             "/api/v1/exercises/{id}/complete",
             post(routes::api::complete_exercise),
+        )
+        .route(
+            "/api/v1/challenge/score",
+            post(routes::api::record_challenge_run),
         )
         .route("/api/v1/sync", post(routes::api::sync_progress))
         .route(

@@ -3,6 +3,7 @@ intro = "Cinq questions pour vérifier que vous savez protéger vos cultures du 
 
 [[questions]]
 id = "abri-q1"
+image = "abris-saison-froide.webp"
 kind = "choice"
 prompt = "Quel est le principal risque d'un châssis froid ou d'un mini-tunnel laissé totalement fermé lors d'une journée ensoleillée de mars (10 °C dehors) ?"
 options = [
@@ -23,6 +24,7 @@ explanation = "Faux ! Un hybride F1 est obtenu par croisement classique (pollini
 
 [[questions]]
 id = "abri-q3"
+image = "recolte-graines-maison.webp"
 kind = "choice"
 prompt = "Pourquoi déconseille-t-on aux débutants de ressemer des graines récoltées sur leurs propres courges ou courgettes ?"
 options = [

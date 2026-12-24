@@ -35,10 +35,30 @@
         <strong class="stat-value" id="dash-ex-count">{{ exercises_done }} / {{ exercises_total }}</strong>
       </div>
       <div class="stat-box">
+        <span class="stat-label">Missions terrain (15 min)</span>
+        <strong class="stat-value" id="dash-mission-count">{{ missions_done }} / {{ missions_total }}</strong>
+      </div>
+      <div class="stat-box">
         <span class="stat-label">Points à réviser</span>
         <strong class="stat-value" id="dash-missed-count">{{ missed_items.len() }}</strong>
       </div>
     </div>
+
+    <section class="challenge-banner-card no-print" aria-label="Simulateur de synthèse 12 mois au potager">
+      <div>
+        <p class="eyebrow">Simulateur de synthèse</p>
+        <h2>Défi « 12 mois au potager »</h2>
+        <p id="dash-challenge-summary">
+          {% match challenge_best %}
+            {% when Some with (cb) %}
+              Meilleur score : <strong>{{ cb.best_score }} / 100</strong> ({{ cb.badge() }}) · {{ cb.runs }} saison{% if cb.runs > 1 %}s{% endif %} jouée{% if cb.runs > 1 %}s{% endif %}.
+            {% when None %}
+              Mettez tous vos acquis à l'épreuve de janvier à décembre : sol, eau, biodiversité et récoltes face aux aléas météo.
+          {% endmatch %}
+        </p>
+      </div>
+      <a class="btn btn-primary" href="/defi">Lancer le défi 12 mois →</a>
+    </section>
 
     <!-- Completion certificate (revealed automatically once 100% of chapters are read) -->
     <section class="certificate-card" id="course-certificate" hidden aria-labelledby="cert-heading">
@@ -305,6 +325,7 @@
 
     <script type="application/json" id="dashboard-catalog">{{ catalog_json|safe }}</script>
     <script type="application/json" id="revision-bank">{{ revision_bank_json|safe }}</script>
+    <script type="application/json" id="server-progress-data">{{ user_progress_json|safe }}</script>
     <script type="application/json" id="garden-profile-data">{{ garden_profile_json|safe }}</script>
     <script type="application/json" id="garden-logs-data">{{ garden_logs_json|safe }}</script>
     <script type="application/json" id="dashboard-crops-data">{{ crops_json|safe }}</script>

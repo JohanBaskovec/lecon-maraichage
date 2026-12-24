@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 10.3 — Autonomie en eau, biodiversité et cohabitation faune"
+intro = "Cinq questions pour dimensionner votre récupération d'eau de pluie et cohabiter efficacement avec la faune du jardin."
+
+[[questions]]
+id = "eau-q1"
+kind = "choice"
+prompt = "Avec une toiture de cabanon de 20 m² et une pluie d'été de 100 mm (coefficient de rendement 0,85), quel volume d'eau de pluie pouvez-vous récupérer ?"
+options = [
+  "170 litres (à peine 17 arrosoirs).",
+  "1 700 litres (de quoi remplir une cuve de 1 000 L et arroser 4 planches paillées pendant plus de deux mois).",
+  "17 000 litres.",
+  "200 litres exactement."
+]
+correct_index = 1
+explanation = "20 m² × 100 mm × 0,85 = 1 700 litres ! On sous-estime presque toujours la quantité d'eau considérable qui tombe même sur un petit toit."
+
+[[questions]]
+id = "eau-q2"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une cuve d'eau de pluie transparente placée en plein soleil est préférable à une cuve opaque car la lumière purifie l'eau pour le goutte-à-goutte."
+answer = false
+explanation = "Faux ! La lumière dans une cuve transparente fait proliférer des algues vertes qui encrassent rapidement filtres et goutteurs. On choisit toujours une cuve opaque (ou habillée de bois) munie d'un filtre crapaudine."
+
+[[questions]]
+id = "eau-q3"
+kind = "choice"
+image = "campagnol-oiseaux-protection.webp"
+prompt = "Une belle laitue fane subitement en quelques heures et vient toute seule sans racine quand vous tirez dessus. Qui est le coupable et comment réagir ?"
+options = [
+  "Une taupe carnivore : utilisez immédiatement des granulés anticoagulants.",
+  "Un campagnol (rongeur herbivore) : protégez les racines vivaces par des paniers grillagés, installez des perchoirs à rapaces et, si pullulation, utilisez un piégeage mécanique ciblé sans aucun poison.",
+  "Un merle qui a mangé la racine par en dessous.",
+  "Un manque de soleil : arrachez toutes les autres laitues."
+]
+correct_index = 1
+explanation = "Contrairement à la taupe (insectivore), le campagnol terrestre coupe les racines par des galeries horizontales superficielles. Jamais de poison (qui tue chouettes, buses et chats) : paniers grillagés, prédateurs naturels et pièges mécaniques ciblés."
+
+[[questions]]
+id = "eau-q4"
+kind = "choice"
+image = "mare-haie-biodiversite.webp"
+prompt = "Pourquoi une petite mare naturelle (même 1 m²) sans poissons ne devient-elle pas un foyer à moustiques mais au contraire une alliée du potager ?"
+options = [
+  "Parce que les moustiques ne pondent jamais dans l'eau de pluie.",
+  "Parce qu'elle est rapidement colonisée par des prédateurs aquatiques (larves de libellules, notonectes) et amphibiens (grenouilles) qui dévorent les larves de moustiques ainsi que les limaces autour des planches.",
+  "Parce que les iris sécrètent un insecticide mortel dans l'eau.",
+  "Uniquement si l'on verse un verre d'eau de Javel chaque semaine."
+]
+correct_index = 1
+explanation = "Une eau stagnante dans un seau ou une soucoupe élève des moustiques ; une vraie mini-mare plantée héberge libellules, tritons et grenouilles qui régulent larves de moustiques et limaces !"
+
+[[questions]]
+id = "eau-q5"
+kind = "choice"
+prompt = "Comment empêcher simplement les chats du quartier de gratter votre planche de semis de carottes tout juste ratissée ?"
+options = [
+  "Poser temporairement des branchages légers ou un grillage plat à même la planche (et garder la surface humide) jusqu'à la levée.",
+  "Saupoudrer de la chaux vive sur le semis.",
+  "Laisser le sol totalement sec et poussiéreux pendant trois semaines.",
+  "Retourner la planche à la bêche chaque soir."
+]
+correct_index = 0
+explanation = "Quelques rameaux croisés ou un grillage posé à plat rendent le grattage impossible sans bloquer ni la lumière ni la pluie ; dès que les feuilles couvrent le rang, le problème disparaît."

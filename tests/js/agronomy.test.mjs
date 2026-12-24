@@ -2,10 +2,13 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {
   computeBedStats,
+  computeBrineSalt,
   computeNextSrsInterval,
+  computeRainwaterTank,
   computeStarterShoppingList,
   formatGardenLogsCsv,
   norm,
+  shiftCropMonths,
   shiftMonths,
 } from "../../static/js/agronomy-math.js";
 
@@ -17,6 +20,15 @@ test("shiftMonths wraps around 12-month boundary without duplicates", () => {
   assert.deepEqual(shiftMonths([1, 2, 12], -1), [12, 1, 11]);
   assert.deepEqual(shiftMonths([11, 12], 1), [12, 1]);
   assert.deepEqual(shiftMonths([3, 4], 0), [3, 4]);
+});
+
+test("shiftCropMonths shifts spring and autumn independently for continental and mediterranean climates", () => {
+  // Continental (+1 spring, -1 autumn): delays spring sowings [3,4] -> [4,5] AND advances autumn [8,9] -> [7,8]
+  assert.deepEqual(shiftCropMonths([3, 4, 8, 9], 1, -1), [4, 5, 7, 8]);
+  // Mediterranean (-1 spring, +1 autumn): advances spring [3,4] -> [2,3] AND extends autumn [8,9] -> [9,10]
+  assert.deepEqual(shiftCropMonths([3, 4, 8, 9], -1, 1), [2, 3, 9, 10]);
+  // Tempere (0, 0): unchanged
+  assert.deepEqual(shiftCropMonths([3, 4, 8, 9], 0, 0), [3, 4, 8, 9]);
 });
 
 test("computeBedStats computes accurate bed area, compost, water savings, and plant counts", () => {
@@ -69,3 +81,35 @@ test("formatGardenLogsCsv generates semicolon CSV with proper quoting", () => {
   assert.equal(lines[0], "Date;Planche;Action;Culture;Observation");
   assert.equal(lines[1], '2026-04-12;Planche 2;semis;Carotte;"Semis ""Touchon""; faux-semis OK"');
 });
+
+test("computeRainwaterTank calculates harvestable roof volume and mulched autonomy accurately", () => {
+  const res = computeRainwaterTank({
+    roofAreaM2: 30,
+    annualRainMm: 600,
+    beds: 4,
+    bedLengthM: 4,
+    mulched: true,
+    tankLiters: 1000,
+  });
+  assert.equal(res.annualCollectL, 15300);
+  assert.equal(res.gardenAreaM2, 12.8);
+  assert.equal(res.weeklyNeedL, 154);
+  assert.equal(res.autonomyWeeks, 6.5);
+
+  const bare = computeRainwaterTank({
+    roofAreaM2: 30,
+    annualRainMm: 600,
+    beds: 4,
+    bedLengthM: 4,
+    mulched: false,
+    tankLiters: 1000,
+  });
+  assert.equal(bare.weeklyNeedL, 320);
+  assert.ok(res.autonomyWeeks > bare.autonomyWeeks * 1.9);
+});
+
+test("computeBrineSalt computes 2% dry-salting and 3% brine salt mass", () => {
+  assert.equal(computeBrineSalt("dry", 1500).saltG, 30);
+  assert.equal(computeBrineSalt("brine", 2).saltG, 60);
+});
+

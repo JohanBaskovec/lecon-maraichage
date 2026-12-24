@@ -80,6 +80,50 @@
         </section>
         {% endif %}
 
+        {% match chapter.summary.mission %}
+          {% when Some with (m) %}
+          <section class="field-mission-card" id="mission-terrain" aria-labelledby="mission-heading">
+            <div class="field-mission-head">
+              <div>
+                <p class="eyebrow">Passage à l'action • {{ m.duration }}</p>
+                <h2 id="mission-heading">Mission terrain : {{ m.title }}</h2>
+              </div>
+              <span class="mission-status-pill {% if is_mission_done %}is-done{% endif %}" id="mission-status-pill" aria-live="polite">
+                {% if is_mission_done %}✓ Mission accomplie{% else %}À faire sur le terrain{% endif %}
+              </span>
+            </div>
+            <ol class="field-mission-steps">
+              {% for step in m.steps %}
+              <li>{{ step }}</li>
+              {% endfor %}
+            </ol>
+            <div class="field-mission-actions no-print">
+              <button
+                type="button"
+                id="toggle-mission-btn"
+                class="btn {% if is_mission_done %}btn-completed{% else %}btn-primary{% endif %}"
+                data-chapter-slug="{{ chapter.summary.slug }}"
+                data-mission-done="{% if is_mission_done %}true{% else %}false{% endif %}"
+              >
+                {% if is_mission_done %}✓ Mission réalisée{% else %}Valider ma mission terrain{% endif %}
+              </button>
+              <button
+                type="button"
+                id="log-mission-btn"
+                class="btn btn-secondary"
+                data-chapter-slug="{{ chapter.summary.slug }}"
+                data-mission-title="{{ m.title }}"
+                data-log-action="{{ m.log_action }}"
+                data-log-crop="{{ m.log_crop }}"
+              >
+                Consigner dans le Journal de terrain
+              </button>
+              <span class="plan-saved-note" id="mission-log-feedback" role="status" aria-live="polite"></span>
+            </div>
+          </section>
+          {% when None %}
+        {% endmatch %}
+
         <section class="chapter-completion-bar" aria-label="Validation du chapitre">
           <div>
             <h2>Fin du chapitre {{ chapter.summary.number }}</h2>

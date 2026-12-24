@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 11.2 — Micro-maraîchage manuel et analyse de sol"
+intro = "Cinq questions pour dimensionner des planches standardisées et lire les indicateurs clés d'un bulletin de laboratoire."
+
+[[questions]]
+id = "mic-q1"
+kind = "choice"
+image = "outils-micro-maraichage.webp"
+prompt = "Pourquoi standardiser toutes les planches à une largeur identique (75 ou 80 cm) et une même longueur devient-il crucial à partir de 200 m² ?"
+options = [
+  "Uniquement pour faire joli sur les photos aériennes.",
+  "Parce que filets, bâches, arceaux, rampes d'arrosage, houe maraîchère et calculs de compost deviennent instantanément interchangeables d'une planche à l'autre sans perte de temps.",
+  "Parce que les légumes refusent de pousser sur des planches de longueurs différentes.",
+  "Pour permettre le passage d'un tracteur lourd au milieu des carottes."
+]
+correct_index = 1
+explanation = "La standardisation géométrique est la clé du maraîchage sur petite surface : tout le matériel (filets, voiles, goutte-à-goutte, outils) se transpose en 2 minutes d'une planche à l'autre."
+
+[[questions]]
+id = "mic-q2"
+kind = "choice"
+prompt = "Une analyse de sol de votre future parcelle de 400 m² indique : pH = 6,6 ; Matière Organique (MO) = 1,6 % ; CEC = 7 meq/100 g (sol sableux). Quelle est la priorité agronomique n° 1 ?"
+options = [
+  "Chauler massivement pour faire monter le pH à 8,5.",
+  "Construire le réservoir d'humus par des apports réguliers et fractionnés de compost mûr et d'engrais verts, car le pH est déjà optimal mais la MO et la CEC sont trop faibles.",
+  "Épandre 10 cm de bois frais broyé et l'enfouir profondément à la motobineuse.",
+  "Ne rien apporter du tout pendant 5 ans."
+]
+correct_index = 1
+explanation = "Avec un pH parfait (6,6), le point faible est la faible MO (1,6 %) et la petite CEC sableuse (7) : il faut bâtir de l'humus par apports fractionnés de compost mûr et couverts végétaux."
+
+[[questions]]
+id = "mic-q3"
+kind = "choice"
+prompt = "Que signale un rapport C/N du sol égal à 16 sur un bulletin d'analyse (alors que la zone équilibrée d'un sol est de 9 à 12) ?"
+options = [
+  "Un excès d'azote qui brûle immédiatement les plantes.",
+  "Une matière organique encore trop carbonée qui se décompose lentement, avec un risque marqué de faim d'azote pour les cultures.",
+  "Un sol parfaitement équilibré pour les laitues.",
+  "Un taux de calcaire mortel."
+]
+correct_index = 1
+explanation = "Dans un sol cultivé (à ne pas confondre avec un tas de compost !), un C/N > 14 signale un blocage de la minéralisation et une probable faim d'azote."
+
+[[questions]]
+id = "mic-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Si une analyse de sol montre déjà 11 % de matière organique après cinq ans d'apports massifs de compost, il faut continuer à étaler 5 cm de compost chaque année pour être encore plus fertile."
+answer = false
+explanation = "Faux ! Au-delà de 8–10 % de matière organique, l'accumulation excessive de phosphore et de nitrates peut déséquilibrer le sol et polluer la nappe : on passe à un entretien léger (engrais verts, paillis carbonés)."
+
+[[questions]]
+id = "mic-q5"
+kind = "choice"
+image = "outils-micro-maraichage.webp"
+prompt = "Quel outil manuel permet de diviser par 4 à 5 le temps de désherbage entre les rangs sur une parcelle de 300 m² tout en gardant le dos parfaitement droit ?"
+options = [
+  "Une petite griffe à fleurs à manche de 30 cm.",
+  "Une houe maraîchère équipée d'une lame oscillante passée régulièrement au stade fil blanc.",
+  "Une bêche plate traditionnelle utilisée tous les dix jours.",
+  "Un motoculteur à fraises rotatives passé entre les carottes."
+]
+correct_index = 1
+explanation = "La houe maraîchère à lame oscillante tranche les plantules au stade fil blanc en marchant à vitesse normale, sans retourner le sol ni courber le dos."

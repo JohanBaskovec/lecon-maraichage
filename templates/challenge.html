@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section challenge-page" id="challenge-page">
+  <div class="container">
+    <header class="page-head">
+      <p class="eyebrow">Simulateur de synthèse • 12 tours mensuels</p>
+      <h1>Défi « 12 mois au potager »</h1>
+      <p class="section-desc">
+        Pilotez quatre planches permanentes de janvier à décembre : préservez la vie du sol, gérez l'eau de pluie, accueillez les auxiliaires et remplissez votre panier malgré les aléas climatiques.
+      </p>
+    </header>
+
+    <div id="challenge-mount" class="challenge-shell">
+      <noscript>
+        <p>Activez JavaScript pour jouer au simulateur « 12 mois au potager ».</p>
+      </noscript>
+    </div>
+
+    <script type="application/json" id="challenge-best-data">{{ challenge_best_json|safe }}</script>
+    <script type="application/json" id="challenge-profile-data">{{ garden_profile_json|safe }}</script>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_challenge_js }}"></script>
+{% endblock %}

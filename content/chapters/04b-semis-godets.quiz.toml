@@ -4,6 +4,7 @@ intro = "Vérifiez que vous maîtrisez le choix des espèces en godets, la prév
 [[questions]]
 kind = "choice"
 id = "god-q1"
+image = "plant-trapu-vs-file.webp"
 prompt = "Pourquoi un jeune plant de tomate semé dans un salon chaud à 22 °C loin de la fenêtre « file-t-il » en une tige longue et pâle ?"
 options = [
   "Le terreau spécial semis manque d'azote dès les cinq premiers jours",
@@ -37,6 +38,7 @@ explanation = "Vrai ! La tige de la tomate produit de vigoureuses racines advent
 [[questions]]
 kind = "choice"
 id = "god-q4"
+image = "endurcissage-repiquage-motte.webp"
 prompt = "À quoi sert la semaine d'endurcissage progressif avant de repiquer ses plants de godets en pleine terre ?"
 options = [
   "À provoquer un léger stress hydrique pour accélérer la floraison",

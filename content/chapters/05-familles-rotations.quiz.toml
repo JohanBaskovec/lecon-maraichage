@@ -4,6 +4,7 @@ intro = "Vérifiez que vous reconnaissez les grandes familles potagères, le fon
 [[questions]]
 kind = "choice"
 id = "rot-q1"
+image = "familles-botaniques-planche.webp"
 prompt = "Pourquoi évite-t-on de planter des tomates juste après des pommes de terre sur la même planche ?"
 options = [
   "Parce que les pommes de terre acidifient durablement le pH du sol pour toute la saison suivante",
@@ -37,6 +38,7 @@ explanation = "Faux ! Le fumier ou le compost frais fait fourcher les racines de
 [[questions]]
 kind = "choice"
 id = "rot-q4"
+image = "engrais-verts-phacelie-trefle.webp"
 prompt = "Pourquoi la phacélie est-elle un engrais vert particulièrement pratique pour un débutant ?"
 options = [
   "Parce qu'elle fixe directement l'azote de l'air grâce à des nodosités rosées sur ses racines",

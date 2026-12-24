@@ -30,6 +30,7 @@ explanation = "Les minuscules graines n'ont qu'une infime réserve (dans les cot
 [[questions]]
 kind = "boolean"
 id = "semis-q3"
+image = "betterave-glomerule-levee.webp"
 prompt = "Vrai ou faux : pour un glomérule de betterave ou de blette, il est tout à fait normal que 2 à 4 jeunes pousses sortent au même endroit."
 answer = true
 explanation = "Vrai ! Le glomérule de betterave (et de blette) est un fruit sec qui contient naturellement 2 à 4 graines soudées ensemble. On éclaircit ensuite au stade 2–4 feuilles pour ne garder que le plus beau plant."
@@ -37,6 +38,7 @@ explanation = "Vrai ! Le glomérule de betterave (et de blette) est un fruit sec
 [[questions]]
 kind = "choice"
 id = "semis-q4"
+image = "eclaircissage-carottes.webp"
 prompt = "Quelle précaution limite l'attraction de la mouche de la carotte au moment d'éclaircir un rang de jeunes carottes ?"
 options = [
   "Éclaircir en plein soleil de midi puis laisser les fanes en paillis",

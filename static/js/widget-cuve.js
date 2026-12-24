@@ -1,0 +1,167 @@
+import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { computeRainwaterTank } from "./agronomy-math.js";
+
+const host = document.querySelector('[data-widget="calculateur-cuve"]');
+
+if (host) {
+  let state = {
+    roofAreaM2: 30,
+    annualRainMm: 650,
+    beds: 4,
+    bedLengthM: 4,
+    mulched: true,
+    tankLiters: 1000,
+    checked: false,
+  };
+  let done = isExerciseCompletedLocal("calculateur-cuve");
+
+  const PRESETS = [
+    { label: "Océanique (850 mm)", rain: 850 },
+    { label: "Tempéré (650 mm)", rain: 650 },
+    { label: "Continental (750 mm)", rain: 750 },
+    { label: "Méditerranéen (500 mm)", rain: 500 },
+  ];
+
+  function render() {
+    const r = computeRainwaterTank(state);
+    const toneClass = r.autonomyWeeks >= 4 ? "is-ok" : "is-warn";
+    const verdict =
+      r.autonomyWeeks >= 6
+        ? `Excellente autonomie ! Avec ${r.tank.toLocaleString("fr-FR")} L stockés sur sol ${
+            state.mulched ? "paillé" : "nu"
+          }, vous tenez ${r.autonomyWeeks} semaines sèches complètes sans ouvrir le robinet du réseau.`
+        : r.autonomyWeeks >= 3
+          ? `Bonne réserve intermédiaire (${r.autonomyWeeks} semaines sèches). ${
+              !state.mulched
+                ? "Activez le paillage 10 cm : il double instantanément votre autonomie !"
+                : `Pour viser 5 semaines sans pluie, une cuve d'environ ${r.recommendedTankL.toLocaleString("fr-FR")} L est idéale.`
+            }`
+          : `Réserve courte (${r.autonomyWeeks} semaines sans pluie). ${
+              !state.mulched
+                ? "Priorité n° 1 : paillez à 10 cm pour diviser votre consommation par deux avant même d'agrandir la cuve !"
+                : `Envisagez de coupler une cuve supplémentaire pour approcher ${r.recommendedTankL.toLocaleString("fr-FR")} L.`
+            }`;
+
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Calculateur hydrique • Chapitre 10.3</p>
+          <h3>Dimensionner votre cuve d'eau de pluie</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
+          ${done ? "✓ Calculateur validé" : "Simulation interactive"}
+        </span>
+      </div>
+
+      <p class="lab-intro">
+        Ajustez la surface de toiture disponible (cabanon, garage, maison), votre pluviométrie locale et la taille de votre potager pour comparer votre potentiel de récupération à vos besoins d'été.
+      </p>
+
+      <div class="cuve-presets" role="group" aria-label="Préréglages climatiques de pluviométrie">
+        ${PRESETS.map(
+          (p) => `
+          <button type="button" class="pill-btn ${state.annualRainMm === p.rain ? "is-active" : ""}" data-rain="${p.rain}">
+            ${escapeHtml(p.label)}
+          </button>`
+        ).join("")}
+      </div>
+
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Surface de toiture captée : <strong>${state.roofAreaM2} m²</strong></span>
+          <input type="range" min="6" max="150" step="2" value="${state.roofAreaM2}" data-field="roofAreaM2" />
+        </label>
+
+        <label class="lab-field">
+          <span>Pluviométrie annuelle : <strong>${state.annualRainMm} mm/an</strong></span>
+          <input type="range" min="350" max="1400" step="25" value="${state.annualRainMm}" data-field="annualRainMm" />
+        </label>
+
+        <label class="lab-field">
+          <span>Nombre de planches (largeur 80 cm) : <strong>${state.beds}</strong></span>
+          <input type="range" min="1" max="20" step="1" value="${state.beds}" data-field="beds" />
+        </label>
+
+        <label class="lab-field">
+          <span>Longueur de chaque planche : <strong>${state.bedLengthM} m</strong></span>
+          <input type="range" min="2" max="15" step="1" value="${state.bedLengthM}" data-field="bedLengthM" />
+        </label>
+
+        <label class="lab-field">
+          <span>Capacité de cuve envisagée : <strong>${state.tankLiters.toLocaleString("fr-FR")} L</strong></span>
+          <input type="range" min="300" max="5000" step="100" value="${state.tankLiters}" data-field="tankLiters" />
+        </label>
+
+        <label class="lab-field lab-checkbox-field">
+          <input type="checkbox" ${state.mulched ? "checked" : ""} data-field="mulched" />
+          <span><strong>Planches paillées (8–10 cm)</strong> — 12 L/m²/semaine au lieu de 25 L/m² sur sol nu</span>
+        </label>
+      </div>
+
+      <div class="calc-kpi-grid">
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Eau récupérable / an</span>
+          <strong class="calc-kpi-val">${r.annualCollectL.toLocaleString("fr-FR")} L</strong>
+          <small>dont ~${r.summerCollectL.toLocaleString("fr-FR")} L en été</small>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Besoin d'été (${r.gardenAreaM2} m²)</span>
+          <strong class="calc-kpi-val">${r.weeklyNeedL.toLocaleString("fr-FR")} L / sem.</strong>
+          <small>${r.summerNeed12WeeksL.toLocaleString("fr-FR")} L sur 12 semaines</small>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Autonomie sèche (cuve pleine)</span>
+          <strong class="calc-kpi-val">${r.autonomyWeeks} sem.</strong>
+          <small>Couverture estivale estimée : ${r.coveragePct} %</small>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Cuve conseillée (5 sem. sans pluie)</span>
+          <strong class="calc-kpi-val">${r.recommendedTankL.toLocaleString("fr-FR")} L</strong>
+          <small>Cuve opaque + filtre crapaudine</small>
+        </div>
+      </div>
+
+      <div class="lab-diagnosis ${toneClass}" aria-live="polite">
+        <p>${escapeHtml(verdict)}</p>
+      </div>
+
+      <div class="lab-actions-row">
+        <button type="button" class="btn btn-primary" data-action="validate">
+          ${done ? "✓ Enregistrer ce nouveau dimensionnement" : "Valider mon dimensionnement d'eau"}
+        </button>
+      </div>
+    `;
+
+    host.querySelectorAll("[data-rain]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.annualRainMm = Number(btn.dataset.rain);
+        render();
+      });
+    });
+
+    host.querySelectorAll("[data-field]").forEach((input) => {
+      const eventName = input.type === "checkbox" ? "change" : "input";
+      input.addEventListener(eventName, () => {
+        const key = input.dataset.field;
+        state[key] = input.type === "checkbox" ? input.checked : Number(input.value);
+        render();
+      });
+    });
+
+    host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
+      done = true;
+      state.checked = true;
+      recordExerciseComplete("calculateur-cuve", {
+        roofAreaM2: state.roofAreaM2,
+        annualRainMm: state.annualRainMm,
+        gardenAreaM2: r.gardenAreaM2,
+        tankLiters: state.tankLiters,
+        autonomyWeeks: r.autonomyWeeks,
+        mulched: state.mulched,
+      });
+      render();
+    });
+  }
+
+  render();
+}

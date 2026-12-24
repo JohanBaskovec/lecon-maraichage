@@ -1,5 +1,5 @@
 use crate::assets::{asset_exists, asset_url, webp_dimensions};
-use crate::diagrams::render_svg;
+use crate::diagrams::lookup_diagram;
 use include_dir::{include_dir, Dir};
 use pulldown_cmark::{html, Options, Parser};
 use serde::{Deserialize, Serialize};
@@ -39,6 +39,8 @@ struct ChapterManifest {
     pub cover_image: Option<String>,
     #[serde(default)]
     pub exercises: Vec<ExerciseMeta>,
+    #[serde(default)]
+    pub mission: Option<FieldMission>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -46,6 +48,17 @@ pub struct ExerciseMeta {
     pub id: String,
     pub title: String,
     pub script: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct FieldMission {
+    pub title: String,
+    pub duration: String,
+    pub steps: Vec<String>,
+    #[serde(default)]
+    pub log_action: String,
+    #[serde(default)]
+    pub log_crop: String,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -78,6 +91,8 @@ pub struct ClimateZone {
     pub label: String,
     pub short_label: String,
     pub spring_shift_months: i32,
+    #[serde(default)]
+    pub autumn_shift_months: i32,
     pub frost_end: String,
     pub summary: String,
     pub spring_note: String,
@@ -310,6 +325,7 @@ pub struct ChapterSummary {
     pub has_quiz: bool,
     pub quiz_question_count: usize,
     pub exercises: Vec<ExerciseMeta>,
+    pub mission: Option<FieldMission>,
 }
 
 #[derive(Debug, Clone)]
@@ -532,6 +548,7 @@ impl CourseCatalog {
                         has_quiz: quiz.is_some(),
                         quiz_question_count,
                         exercises: ch.exercises.clone(),
+                        mission: ch.mission.clone(),
                     };
 
                     chapters_by_slug.insert(
@@ -565,6 +582,7 @@ impl CourseCatalog {
                         has_quiz: false,
                         quiz_question_count: 0,
                         exercises: Vec::new(),
+                        mission: None,
                     });
                 }
             }
@@ -860,6 +878,14 @@ impl CourseCatalog {
                 "keywords": format!("{} {} {}", d.symptom, d.cause, d.prevention),
             }));
         }
+        search_items.push(serde_json::json!({
+            "kind": "atelier",
+            "badge": "Simulateur de synthèse",
+            "title": "Défi « 12 mois au potager »",
+            "snippet": "Pilotez 4 planches permanentes de janvier à décembre : santé du sol, eau, biodiversité et récoltes.",
+            "url": "/defi",
+            "keywords": "defi simulateur 12 mois saison potager jeu synthese",
+        }));
 
         // Offline course manifest for the 1-click "Télécharger tout le cours hors-ligne" button in /carnet.
         let mut offline_urls: Vec<String> = vec![
@@ -869,6 +895,7 @@ impl CourseCatalog {
             "/diagnostic".into(),
             "/glossaire".into(),
             "/fiches".into(),
+            "/defi".into(),
             "/search-index.json".into(),
             asset_url("css/fonts.css"),
             asset_url("css/style.css"),
@@ -883,6 +910,7 @@ impl CourseCatalog {
             asset_url("js/page-sheets.js"),
             asset_url("js/page-agenda.js"),
             asset_url("js/page-carnet.js"),
+            asset_url("js/page-challenge.js"),
         ];
         for slug in &published_order {
             offline_urls.push(format!("/cours/{slug}"));
@@ -1015,7 +1043,10 @@ fn validate_internal_markdown_links(
                     ));
                 }
             }
-        } else if !matches!(path_no_query, "/" | "/ce-mois" | "/carnet" | "/compte") {
+        } else if !matches!(
+            path_no_query,
+            "/" | "/ce-mois" | "/carnet" | "/compte" | "/defi"
+        ) {
             return Err(format!(
                 "Route interne inconnue dans le chapitre {chapter_slug} : {target}"
             ));
@@ -1178,19 +1209,40 @@ fn render_chapter_markdown(
             continue;
         }
 
-        // Crisp SVG diagram directive: {{svg:id}}
+        // Annotated watercolor didactic plate directive: {{svg:id}} or {{schema:id}}
         if let Some(id) = trimmed
             .strip_prefix("{{svg:")
+            .or_else(|| trimmed.strip_prefix("{{schema:"))
             .and_then(|s| s.strip_suffix("}}"))
         {
             let id_clean = id.trim();
-            let Some(svg_html) = render_svg(id_clean) else {
+            let Some(diag) = lookup_diagram(id_clean) else {
                 return Err(format!(
-                    "Schéma SVG inconnu dans le chapitre {chapter_slug} : {id_clean}"
+                    "Schéma didactique inconnu dans le chapitre {chapter_slug} : {id_clean}"
                 ));
             };
+            if !asset_exists(&format!("img/{}", diag.file)) {
+                return Err(format!(
+                    "Planche de schéma introuvable dans le chapitre {chapter_slug} : static/img/{}",
+                    diag.file
+                ));
+            }
+            chapter_images.push(diag.file.to_string());
+            let dims_attr = webp_dimensions(diag.file)
+                .map(|(w, h)| format!(" width=\"{w}\" height=\"{h}\""))
+                .unwrap_or_default();
+            let img_src = asset_url(&format!("img/{}", diag.file));
             let token = format!("MARAICHAGEBLOCK{}END", post_replacements.len());
-            post_replacements.push((format!("<p>{token}</p>"), svg_html.to_string()));
+            post_replacements.push((
+                format!("<p>{token}</p>"),
+                format!(
+                    "<figure class=\"plate-figure diagram-plate\" data-diagram-id=\"{id_esc}\"><img src=\"{src}\" alt=\"{alt}\"{dims_attr} loading=\"lazy\" decoding=\"async\"><figcaption>{cap}</figcaption></figure>",
+                    id_esc = escape_html(diag.id),
+                    src = escape_html(&img_src),
+                    alt = escape_html(diag.alt),
+                    cap = escape_html(diag.caption),
+                ),
+            ));
             preprocessed.push_str(&format!("\n{token}\n\n"));
             continue;
         }

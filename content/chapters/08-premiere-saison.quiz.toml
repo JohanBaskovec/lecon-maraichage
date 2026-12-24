@@ -17,6 +17,7 @@ explanation = "Haricots, courgettes, courges et tomates sont originaires de clim
 [[questions]]
 kind = "choice"
 id = "saison-q2"
+image = "legume-courgette.webp"
 prompt = "Pourquoi recommande-t-on de cueillir les courgettes jeunes (18–20 cm) et régulièrement plutôt que de les laisser grossir au maximum ?"
 options = [
   "Parce qu'au-delà de 25 cm la peau devient amère et concentre des alcaloïdes indigestes",
@@ -37,6 +38,7 @@ explanation = "Vrai ! C'est le grand secret des récoltes hivernales : mâche (C
 [[questions]]
 kind = "choice"
 id = "saison-q4"
+image = "conservation-legumes-garde.webp"
 prompt = "Quelle méthode permet de conserver des courges et potimarrons pendant 4 à 8 mois sans qu'ils pourrissent ?"
 options = [
   "Les récolter après la première gelée pour concentrer les sucres, puis les placer au frais à 2–4 °C",

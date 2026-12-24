@@ -30,6 +30,7 @@ explanation = "Le xylème fait monter la sève brute (eau et ions minéraux diss
 [[questions]]
 kind = "boolean"
 id = "plante-q3"
+image = "graines-comparaison-taille.webp"
 prompt = "Vrai ou faux : une minuscule graine de carotte ou de laitue doit être enterrée à 5 cm de profondeur pour rester bien protégée du sec."
 answer = false
 explanation = "Faux ! Une petite graine ne possède qu'une minuscule réserve nutritive (dans son albumen chez la carotte ou ses cotylédons chez la laitue). Enterrée à 5 cm, elle épuise tout son carburant dans l'obscurité avant d'atteindre la lumière. On sème toujours à 2 à 3 fois l'épaisseur de la graine."
@@ -37,6 +38,7 @@ explanation = "Faux ! Une petite graine ne possède qu'une minuscule réserve nu
 [[questions]]
 kind = "choice"
 id = "plante-q4"
+image = "carences-feuilles-comparaison.webp"
 prompt = "Sur un pied de tomate, comment distinguer une chlorose internervaire due au magnésium d'un blocage de fer ?"
 options = [
   "Le manque de magnésium touche les vieilles feuilles, le fer les jeunes",

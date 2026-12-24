@@ -45,6 +45,27 @@
 
         <hr class="account-divider">
 
+        <form id="recovery-regen-form" class="auth-form" novalidate>
+          <h2>Code de secours imprimable</h2>
+          <p class="section-desc">Comme ce site ne demande aucun e-mail, votre code de secours à 16 caractères est l'unique moyen de réinitialiser votre mot de passe en cas d'oubli. Générer un nouveau code invalide l'ancien.</p>
+          <div class="field">
+            <label for="regen-pwd">Mot de passe actuel</label>
+            <input id="regen-pwd" name="current_password" type="password" autocomplete="current-password" required>
+          </div>
+          <button type="submit" class="btn btn-secondary">Générer un nouveau code de secours</button>
+        </form>
+
+        <div class="recovery-code-box" id="account-recovery-box" hidden aria-live="polite">
+          <p class="eyebrow">À conserver hors-ligne ou imprimer</p>
+          <p class="recovery-code-value" id="account-recovery-code"></p>
+          <div class="auth-actions-row no-print">
+            <button type="button" class="btn btn-secondary btn-sm" id="copy-account-recovery-btn">Copier le code</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="print-account-recovery-btn">Imprimer</button>
+          </div>
+        </div>
+
+        <hr class="account-divider">
+
         <details class="danger-zone">
           <summary>Supprimer définitivement mon compte</summary>
           <p class="danger-text">Cette action supprime immédiatement votre compte et tout votre historique de progression sur le serveur. Elle est irréversible.</p>
@@ -63,13 +84,26 @@
         <h1>Suivre mon apprentissage</h1>
         <p class="auth-intro">Créez un compte en 10 secondes (aucun e-mail requis) pour conserver vos chapitres lus, vos ateliers validés et vos scores aux contrôles sur tous vos appareils.</p>
 
-        <div class="auth-tabs" role="tablist" aria-label="Connexion ou inscription">
+        <div class="auth-tabs" role="tablist" aria-label="Connexion, inscription ou récupération">
           <button type="button" role="tab" id="tab-register" aria-selected="true" aria-controls="register-form" tabindex="0" class="auth-tab is-active" data-auth-tab="register">Créer un compte</button>
           <button type="button" role="tab" id="tab-login" aria-selected="false" aria-controls="login-form" tabindex="-1" class="auth-tab" data-auth-tab="login">Se connecter</button>
+          <button type="button" role="tab" id="tab-recover" aria-selected="false" aria-controls="recover-form" tabindex="-1" class="auth-tab" data-auth-tab="recover">Code de secours</button>
         </div>
 
         <div class="form-alert" id="auth-error" role="alert" hidden></div>
         <div class="form-notice" id="local-sync-notice" role="status" hidden></div>
+
+        <div class="recovery-code-box" id="register-recovery-box" hidden aria-live="polite">
+          <p class="eyebrow">Compte créé • Code de secours unique</p>
+          <h2>Notez ou imprimez votre code de secours</h2>
+          <p>Aucun e-mail n'est demandé sur ce site. Ce code est <strong>l'unique clé</strong> permettant de récupérer votre carnet si vous oubliez votre mot de passe — il ne sera plus réaffiché ensuite :</p>
+          <p class="recovery-code-value" id="register-recovery-code"></p>
+          <div class="auth-actions-row no-print">
+            <button type="button" class="btn btn-secondary btn-sm" id="copy-reg-recovery-btn">Copier le code</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="print-reg-recovery-btn">Imprimer ce code</button>
+            <a class="btn btn-primary" href="/carnet" id="continue-after-recovery-btn">J'ai noté mon code → Mon carnet</a>
+          </div>
+        </div>
 
         <form id="register-form" class="auth-form" role="tabpanel" aria-labelledby="tab-register" novalidate>
           <div class="field">
@@ -98,6 +132,23 @@
             <input id="login-password" name="password" type="password" autocomplete="current-password" required placeholder="Votre mot de passe">
           </div>
           <button type="submit" class="btn btn-primary btn-full">Se connecter</button>
+        </form>
+
+        <form id="recover-form" class="auth-form" role="tabpanel" aria-labelledby="tab-recover" hidden novalidate>
+          <p class="section-desc">Mot de passe oublié ? Utilisez le code de secours imprimé lors de la création de votre compte pour définir un nouveau mot de passe (un nouveau code de secours sera généré automatiquement).</p>
+          <div class="field">
+            <label for="rec-username">Nom d'utilisateur</label>
+            <input id="rec-username" name="username" type="text" autocomplete="username" required placeholder="Votre nom d'utilisateur">
+          </div>
+          <div class="field">
+            <label for="rec-code">Code de secours (16 caractères)</label>
+            <input id="rec-code" name="recovery_code" type="text" autocomplete="off" required placeholder="XXXX-XXXX-XXXX-XXXX">
+          </div>
+          <div class="field">
+            <label for="rec-new-pwd">Nouveau mot de passe</label>
+            <input id="rec-new-pwd" name="new_password" type="password" autocomplete="new-password" required minlength="8" placeholder="8 caractères minimum">
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Réinitialiser mon mot de passe</button>
         </form>
       </div>
     {% endmatch %}

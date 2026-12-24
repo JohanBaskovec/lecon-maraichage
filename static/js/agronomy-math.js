@@ -39,6 +39,29 @@ export function shiftMonths(months, shift) {
   );
 }
 
+/**
+ * Agronomically realistic seasonal shift:
+ * - Spring / early-summer window (Feb–Jun, months 2..6) shifts by `springShift` (clamped 1..7)
+ * - Autumn / late-summer window (Aug–Nov, months 8..11) shifts by `autumnShift` (clamped 7..12)
+ * - Mid-summer (7) and mid-winter (12, 1) stay anchored unless spring/autumn extends into them.
+ */
+export function shiftCropMonths(months, springShift = 0, autumnShift = 0) {
+  if (!Array.isArray(months)) return [];
+  if (!springShift && !autumnShift) return months.slice();
+  const out = new Set();
+  for (const raw of months) {
+    const m = Number(raw);
+    if (m >= 2 && m <= 6) {
+      out.add(Math.max(1, Math.min(7, m + springShift)));
+    } else if (m >= 8 && m <= 11) {
+      out.add(Math.max(7, Math.min(12, m + autumnShift)));
+    } else if (m >= 1 && m <= 12) {
+      out.add(m);
+    }
+  }
+  return Array.from(out).sort((a, b) => a - b);
+}
+
 export function computeBedStats(bedsRaw, lengthRaw, crop) {
   const beds = Math.max(1, Math.min(50, Number(bedsRaw) || 4));
   const len = Math.max(1, Math.min(50, Number(lengthRaw) || 4));
@@ -158,3 +181,72 @@ export function formatGardenLogsCsv(logs, cropMap = {}) {
   ]);
   return [header, ...rows].map((row) => row.map(csvEscape).join(";")).join("\r\n");
 }
+
+/**
+ * Rainwater harvesting & summer autonomy sizing helper (Ch. 10.3).
+ * Yield coefficient defaults to 0.85 for pitched tile/metal roofs.
+ */
+export function computeRainwaterTank({
+  roofAreaM2 = 30,
+  annualRainMm = 650,
+  summerShare = 0.2,
+  beds = 4,
+  bedLengthM = 4,
+  mulched = true,
+  tankLiters = 1000,
+  runoffCoeff = 0.85,
+} = {}) {
+  const roof = Math.max(4, Math.min(300, Number(roofAreaM2) || 30));
+  const rain = Math.max(200, Math.min(2000, Number(annualRainMm) || 650));
+  const bedCount = Math.max(1, Math.min(40, Number(beds) || 4));
+  const bedLen = Math.max(1, Math.min(30, Number(bedLengthM) || 4));
+  const tank = Math.max(200, Math.min(15000, Number(tankLiters) || 1000));
+
+  const gardenAreaM2 = Number((bedCount * bedLen * 0.8).toFixed(1));
+  const annualCollectL = Math.round(roof * rain * runoffCoeff);
+  const summerCollectL = Math.round(annualCollectL * summerShare);
+
+  // Mulched living soil ~12 L/m²/wk vs bare soil ~25 L/m²/wk in peak summer
+  const weeklyNeedL = Math.round(gardenAreaM2 * (mulched ? 12 : 25));
+  const summerNeed12WeeksL = weeklyNeedL * 12;
+
+  const autonomyWeeks = weeklyNeedL > 0 ? Number((tank / weeklyNeedL).toFixed(1)) : 0;
+  const recommendedTankL = Math.max(
+    300,
+    Math.ceil((weeklyNeedL * 5) / 250) * 250 // 5 weeks of dry-spell buffer rounded up to 250 L steps
+  );
+  const coveragePct =
+    summerNeed12WeeksL > 0
+      ? Math.min(100, Math.round(((tank + summerCollectL) / summerNeed12WeeksL) * 100))
+      : 100;
+
+  return {
+    roof,
+    rain,
+    gardenAreaM2,
+    annualCollectL,
+    summerCollectL,
+    weeklyNeedL,
+    summerNeed12WeeksL,
+    tank,
+    autonomyWeeks,
+    recommendedTankL,
+    coveragePct,
+  };
+}
+
+/**
+ * Lactofermentation salt calculator (Ch. 10.4).
+ * - mode "dry": 2% of vegetable weight in grams (20 g / kg)
+ * - mode "brine": 3% of water volume in grams (30 g / L)
+ */
+export function computeBrineSalt(mode, amount) {
+  const val = Math.max(0, Number(amount) || 0);
+  if (mode === "brine") {
+    const saltG = Math.round(val * 30);
+    return { saltG, pct: 3, unitLabel: `${val} L d'eau`, note: "30 g de sel non iodé par litre d'eau (saumure à 3 %)" };
+  }
+  const saltG = Math.round((val * 2) / 100);
+  return { saltG, pct: 2, unitLabel: `${val} g de légumes`, note: "2 % du poids des légumes râpés (20 g / kg)" };
+}
+
