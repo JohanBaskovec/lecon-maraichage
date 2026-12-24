@@ -90,6 +90,25 @@
         </form>
 
         <div class="garden-advice-box" id="gp-advice-box" aria-live="polite"></div>
+
+        <div class="bed-calc-box" id="bed-calc-box">
+          <div class="bed-calc-head">
+            <div>
+              <h3>Calculateur de planche</h3>
+              <p class="bed-calc-sub">Calculs automatiques d'après vos <strong id="calc-beds-label">4 planches × 4 m (12,8 m²)</strong>.</p>
+            </div>
+            <div class="bed-calc-select-wrap no-print">
+              <label for="calc-crop-select">Estimer les plants pour :</label>
+              <select id="calc-crop-select" class="season-select">
+                {% for c in crops %}
+                <option value="{{ c.slug }}">{{ c.name }} ({{ c.spacing }})</option>
+                {% endfor %}
+              </select>
+            </div>
+          </div>
+          <div class="bed-calc-grid" id="bed-calc-output" aria-live="polite"></div>
+        </div>
+
         <div class="garden-saved-plans" id="gp-saved-plans"></div>
       </div>
     </section>
@@ -183,9 +202,25 @@
       </div>
     </section>
 
+    <section class="dash-section no-print" aria-labelledby="dash-backup-heading">
+      <div class="backup-bar" id="carnet-backup-bar">
+        <div>
+          <h2 id="dash-backup-heading">Sauvegarde &amp; transfert JSON</h2>
+          <p class="section-desc">Exportez votre carnet (chapitres lus, quiz, ateliers, profil potager et plans) en fichier JSON, ou importez une sauvegarde sur cet appareil.</p>
+        </div>
+        <div class="backup-actions">
+          <button type="button" class="btn btn-secondary btn-sm" id="export-carnet-btn">Exporter mon carnet (.json)</button>
+          <label class="btn btn-secondary btn-sm backup-import-label" for="import-carnet-input">Importer un fichier (.json)</label>
+          <input type="file" id="import-carnet-input" accept="application/json,.json" hidden>
+        </div>
+        <p class="plan-saved-note" id="backup-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
     <script type="application/json" id="dashboard-catalog">{{ catalog_json|safe }}</script>
     <script type="application/json" id="revision-bank">{{ revision_bank_json|safe }}</script>
     <script type="application/json" id="garden-profile-data">{{ garden_profile_json|safe }}</script>
+    <script type="application/json" id="dashboard-crops-data">{{ crops_json|safe }}</script>
   </div>
 </section>
 {% endblock %}

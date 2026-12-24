@@ -101,6 +101,10 @@ pub struct CropEntry {
     pub temp_soil: String,
     pub germination_days: String,
     pub spacing: String,
+    #[serde(default)]
+    pub plants_per_m2: f64,
+    #[serde(default)]
+    pub unit_label: String,
     pub rows_per_bed: String,
     pub sun_hours: String,
     pub compost_need: String,
@@ -111,6 +115,35 @@ pub struct CropEntry {
     pub main_issue: String,
     pub harvest_tip: String,
     pub storage_tip: String,
+    pub chapter_slug: String,
+    pub chapter_number: String,
+}
+
+#[derive(Debug, Clone, Deserialize)]
+struct DiagnosticsManifest {
+    pub categories: Vec<DiagnosticCategory>,
+    pub cases: Vec<DiagnosticCase>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct DiagnosticCategory {
+    pub id: String,
+    pub label: String,
+    pub icon: String,
+    pub summary: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct DiagnosticCase {
+    pub id: String,
+    pub category: String,
+    pub symptom: String,
+    pub kind: String,
+    pub kind_label: String,
+    pub diagnosis: String,
+    pub cause: String,
+    pub action_now: String,
+    pub prevention: String,
     pub chapter_slug: String,
     pub chapter_number: String,
 }
@@ -232,6 +265,8 @@ pub struct CourseCatalog {
     pub glossary: Vec<GlossaryEntry>,
     pub crops: Vec<CropEntry>,
     pub climates: Vec<ClimateZone>,
+    pub diagnostics_categories: Vec<DiagnosticCategory>,
+    pub diagnostics_cases: Vec<DiagnosticCase>,
     pub dashboard_catalog_json: String,
     pub revision_bank_json: String,
     pub search_index_json: String,
@@ -269,6 +304,15 @@ impl CourseCatalog {
             .map_err(|e| format!("Erreur de parsing dans content/crops.toml: {e}"))?;
         let climates = crops_manifest.climates;
         let crops = crops_manifest.crops;
+
+        let raw_diagnostics = CONTENT_DIR
+            .get_file("diagnostics.toml")
+            .and_then(|f| f.contents_utf8())
+            .ok_or("content/diagnostics.toml introuvable")?;
+        let diagnostics_manifest: DiagnosticsManifest = toml::from_str(raw_diagnostics)
+            .map_err(|e| format!("Erreur de parsing dans content/diagnostics.toml: {e}"))?;
+        let diagnostics_categories = diagnostics_manifest.categories;
+        let diagnostics_cases = diagnostics_manifest.cases;
 
         let mut modules = Vec::new();
         let mut chapters_by_slug = HashMap::new();
@@ -441,6 +485,31 @@ impl CourseCatalog {
                 return Err(format!(
                     "Fiche légume '{}' pointe vers un chapitre invalide : {}",
                     c.name, c.chapter_slug
+                ));
+            }
+        }
+
+        let mut seen_diag_cats = HashSet::new();
+        for cat in &diagnostics_categories {
+            if !seen_diag_cats.insert(cat.id.as_str()) {
+                return Err(format!("Catégorie diagnostic dupliquée : {}", cat.id));
+            }
+        }
+        let mut seen_diag_cases = HashSet::new();
+        for d in &diagnostics_cases {
+            if !seen_diag_cases.insert(d.id.as_str()) {
+                return Err(format!("Cas de diagnostic dupliqué : {}", d.id));
+            }
+            if !seen_diag_cats.contains(d.category.as_str()) {
+                return Err(format!(
+                    "Cas diagnostic '{}' référence une catégorie inconnue : {}",
+                    d.id, d.category
+                ));
+            }
+            if !valid_chapters.contains(&d.chapter_slug) {
+                return Err(format!(
+                    "Cas diagnostic '{}' pointe vers un chapitre invalide : {}",
+                    d.id, d.chapter_slug
                 ));
             }
         }
@@ -626,6 +695,16 @@ impl CourseCatalog {
                 "keywords": desc,
             }));
         }
+        for d in &diagnostics_cases {
+            search_items.push(serde_json::json!({
+                "kind": "diagnostic",
+                "badge": format!("SOS · {}", d.kind_label),
+                "title": d.diagnosis,
+                "snippet": format!("{} — {}", d.symptom, d.action_now),
+                "url": format!("/diagnostic#cas-{}", d.id),
+                "keywords": format!("{} {} {}", d.symptom, d.cause, d.prevention),
+            }));
+        }
         let search_index_json =
             serde_json::to_string(&search_items).unwrap_or_else(|_| "[]".into());
         let crops_json =
@@ -646,6 +725,8 @@ impl CourseCatalog {
             glossary,
             crops,
             climates,
+            diagnostics_categories,
+            diagnostics_cases,
             dashboard_catalog_json,
             revision_bank_json,
             search_index_json,

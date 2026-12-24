@@ -284,7 +284,22 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(crops_html.contains("id=\"legume-pomme-de-terre\""));
     assert!(crops_html.contains("data-climate-select=\"mediterraneen\""));
 
-    // Printable Sheets: 6 sheets + climate switcher, no inline onclick for strict CSP
+    // SOS Potager diagnostic page (/diagnostic)
+    let res = app
+        .clone()
+        .oneshot(Request::get("/diagnostic").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let diag_html = body_text(res).await;
+    assert!(diag_html.contains("id=\"diagnostic-root\""));
+    assert!(diag_html.contains("data-diag-cat=\"feuilles\""));
+    assert!(diag_html.contains("id=\"cas-mildiou-tomate\""));
+    assert!(diag_html.contains("id=\"cas-cul-noir-tomate\""));
+    assert!(diag_html.contains("id=\"cas-larve-coccinelle\""));
+    assert!(!diag_html.contains("onclick="));
+
+    // Printable Sheets: 6 sheets + dynamic Fiche 2 (all 16 crops) + climate switcher, no inline onclick for strict CSP
     let res = app
         .clone()
         .oneshot(Request::get("/fiches").body(Body::empty()).unwrap())
@@ -292,11 +307,29 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
     let sheets = body_text(res).await;
+    assert!(sheets.contains("id=\"fiche-2\""));
+    assert!(sheets.contains("Pomme de terre"));
+    assert!(sheets.contains("Poireau"));
+    assert!(sheets.contains("Oignon"));
     assert!(sheets.contains("id=\"fiche-4\""));
     assert!(sheets.contains("data-sheet-climate=\"continental\""));
     assert!(sheets.contains("id=\"fiche-6\""));
     assert!(sheets.contains("id=\"print-sheets-btn\""));
     assert!(!sheets.contains("onclick="));
+
+    // Dashboard (/carnet): Bed Calculator + JSON Export/Import bar
+    let res = app
+        .clone()
+        .oneshot(Request::get("/carnet").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let carnet = body_text(res).await;
+    assert!(carnet.contains("id=\"bed-calc-box\""));
+    assert!(carnet.contains("id=\"calc-crop-select\""));
+    assert!(carnet.contains("id=\"export-carnet-btn\""));
+    assert!(carnet.contains("id=\"import-carnet-input\""));
+    assert!(carnet.contains("id=\"dashboard-crops-data\""));
 
     // SEO & search index & PWA endpoints
     let robots = app
@@ -318,6 +351,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     let sm_xml = body_text(sitemap).await;
     assert!(sm_xml.contains("/cours/plan-potager-associations-vivaces"));
     assert!(sm_xml.contains("/legumes"));
+    assert!(sm_xml.contains("/diagnostic"));
 
     let search = app
         .clone()
@@ -330,7 +364,12 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         .unwrap();
     assert_eq!(search.status(), StatusCode::OK);
     let search_json: serde_json::Value = serde_json::from_str(&body_text(search).await).unwrap();
-    assert!(search_json.as_array().unwrap().len() >= 100);
+    let search_arr = search_json.as_array().unwrap();
+    assert!(search_arr.len() >= 120);
+    assert!(
+        search_arr.iter().any(|x| x["kind"] == "diagnostic"),
+        "search index should contain diagnostic entries"
+    );
 
     let manifest = app
         .clone()
@@ -353,6 +392,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         .unwrap();
     assert_eq!(sw.status(), StatusCode::OK);
     assert_eq!(sw.headers().get("service-worker-allowed").unwrap(), "/");
+    assert!(body_text(sw).await.contains("\"/diagnostic\""));
 
     // 404 page
     let res = app
@@ -364,7 +404,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     let nf = body_text(res).await;
     assert!(nf.contains("Cette planche est encore en jachère"));
 
-    // Fingerprinted CSS served immutable; unversioned CSS supports Strong + Weak ETag 304
+    // Fingerprinted modular CSS bundle served immutable; unversioned CSS supports Strong + Weak ETag 304
     let versioned_css_url = asset_url("css/style.css");
     let v_css = app
         .clone()
@@ -383,6 +423,12 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         .to_str()
         .unwrap()
         .contains("immutable"));
+    let css_body = body_text(v_css).await;
+    assert!(css_body.contains(".site-header"));
+    assert!(css_body.contains(".interactive-lab"));
+    assert!(css_body.contains(".glossary-grid"));
+    assert!(css_body.contains(".diag-card"));
+    assert!(css_body.contains(".bed-calc-box"));
 
     let css_res = app
         .clone()
@@ -574,7 +620,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
         );
     }
 
-    // Register user with anonymous localStorage progress (including higher best_score than last_score)
+    // Register user with anonymous localStorage progress + garden_profile
     let register_body = serde_json::json!({
         "username": "camille_bio",
         "display_name": "Camille",
@@ -591,6 +637,13 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
                     "missed_ids": ["sol-q3", "bogus-id"]
                 }
             ]
+        },
+        "garden_profile": {
+            "soil_type": "argileux",
+            "climate_zone": "oceanique",
+            "bed_count": 6,
+            "bed_length_m": 5.0,
+            "notes": "Exposition sud-est"
         }
     });
 
@@ -624,6 +677,24 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
         serde_json::json!(["sol-q3"])
     );
 
+    // Verify garden_profile passed at registration was persisted
+    let gp_res = app
+        .clone()
+        .oneshot(
+            Request::get("/api/v1/garden/profile")
+                .header(header::COOKIE, &cookie_pair)
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(gp_res.status(), StatusCode::OK);
+    let gp_json: serde_json::Value = serde_json::from_str(&body_text(gp_res).await).unwrap();
+    assert_eq!(gp_json["profile"]["soil_type"], "argileux");
+    assert_eq!(gp_json["profile"]["climate_zone"], "oceanique");
+    assert_eq!(gp_json["profile"]["bed_count"], 6);
+    assert_eq!(gp_json["profile"]["notes"], "Exposition sud-est");
+
     // Duplicate username returns 409 Conflict
     let dup_res = app
         .clone()
@@ -639,7 +710,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
         .unwrap();
     assert_eq!(dup_res.status(), StatusCode::CONFLICT);
 
-    // Authenticated home page smart resume CTA points to next unread chapter (1.2)
+    // Authenticated home page smart resume CTA points to next unread chapter (1.2) + toolbox strip
     let home_res = app
         .clone()
         .oneshot(
@@ -652,6 +723,8 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
         .unwrap();
     let home_html = body_text(home_res).await;
     assert!(home_html.contains("Reprendre : Chapitre 1.2"));
+    assert!(home_html.contains("toolbox-strip"));
+    assert!(home_html.contains("href=\"/diagnostic\""));
 
     // Mark chapter 2.1 as read, complete exercise, submit quiz, and sync improved offline score
     let res = app

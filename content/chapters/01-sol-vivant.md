@@ -67,7 +67,7 @@ Mais un sable pur, même riche en grains de quartz (silice), laisse tout filer d
 
 Les feuillets microscopiques d'**argile** et les molécules d'**humus** portent tous deux une charge électrique **négative (−)**. Reliés entre eux par des ions **calcium (Ca²⁺)** chargés positivement qui servent de « ponts », ils forment des grumeaux stables capables d'aimanter et de stocker les ions nutritifs chargés **positivement (cations)** : l'**ammonium (NH₄⁺)**, le **potassium (K⁺)**, le **calcium (Ca²⁺)** et le **magnésium (Mg²⁺)**.
 
-En revanche, les **nitrates (NO₃⁻)** portent une charge **négative (−)** : repoussés par le complexe argilo-humique comme deux pôles identiques d'aimants, ils restent libres dans l'eau du sol et sont très facilement **lessivés** par les pluies d'hiver sur une terre laissée nue — voilà pourquoi nous couvrirons toujours les planches d'engrais verts au module 5 ! Quant aux **phosphates**, également chargés négativement, ils sont retenus de façon indirecte grâce à des ponts de calcium ou d'oxydes de fer.
+En revanche, les **nitrates (NO₃⁻)** portent une charge **négative (−)** : repoussés par le complexe argilo-humique comme deux pôles identiques d'aimants, ils restent libres dans l'eau du sol et sont très facilement **lessivés** par les pluies d'hiver sur une terre laissée nue — voilà pourquoi nous couvrirons toujours les planches d'engrais verts au [chapitre 5.1](/cours/grandes-familles-legumes) ! Quant aux **phosphates**, également chargés négativement, ils sont retenus de façon indirecte grâce à des ponts de calcium ou d'oxydes de fer.
 
 Les plantes puisent ainsi trois grandes familles de minéraux :
 

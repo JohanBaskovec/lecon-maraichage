@@ -1,9 +1,12 @@
 import {
+  buildSyncPayload,
+  clearLocalProgress,
   escapeHtml,
   isAuthenticated,
   loadGardenProfileLocal,
   loadLocalProgress,
   saveGardenProfilePatch,
+  saveLocalProgress,
 } from "./app.js";
 
 const MONTHS_SHORT = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"];
@@ -880,3 +883,357 @@ export function initExpressReview() {
 
   startBtn.addEventListener("click", startSession);
 }
+
+/* ---------- 7. Interactive SOS Potager Diagnostic Tree (/diagnostic) ---------- */
+
+export function initDiagnosticTree() {
+  const root = document.getElementById("diagnostic-root");
+  if (!root) return;
+
+  const catBtns = Array.from(root.querySelectorAll("[data-diag-cat]"));
+  const kindBtns = Array.from(root.querySelectorAll("[data-diag-kind]"));
+  const searchInput = document.getElementById("diag-search");
+  const countEl = document.getElementById("diag-count");
+  const emptyEl = document.getElementById("diag-empty");
+  const resetBtn = document.getElementById("diag-reset-btn");
+  const cards = Array.from(root.querySelectorAll(".diag-card"));
+
+  let activeCat = "all";
+  let activeKind = "all";
+
+  function applyFilters() {
+    const q = norm(searchInput?.value.trim() || "");
+    let shown = 0;
+
+    for (const card of cards) {
+      const catOk = activeCat === "all" || card.dataset.diagCat === activeCat;
+      const kindOk = activeKind === "all" || card.dataset.diagKind === activeKind;
+      const textOk = !q || norm(card.dataset.diagText).includes(q);
+      const visible = catOk && kindOk && textOk;
+      card.hidden = !visible;
+      if (visible) shown += 1;
+    }
+
+    if (countEl) {
+      countEl.textContent = `${shown} fiche${shown > 1 ? "s" : ""} de diagnostic`;
+    }
+    if (emptyEl) emptyEl.hidden = shown > 0;
+    if (resetBtn) {
+      resetBtn.hidden = activeCat === "all" && activeKind === "all" && !q;
+    }
+  }
+
+  catBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = btn.dataset.diagCat;
+      activeCat = activeCat === target ? "all" : target;
+      catBtns.forEach((b) => {
+        const active = b.dataset.diagCat === activeCat;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      applyFilters();
+    });
+  });
+
+  kindBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeKind = btn.dataset.diagKind || "all";
+      kindBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      applyFilters();
+    });
+  });
+
+  searchInput?.addEventListener("input", applyFilters);
+
+  resetBtn?.addEventListener("click", () => {
+    activeCat = "all";
+    activeKind = "all";
+    if (searchInput) searchInput.value = "";
+    catBtns.forEach((b) => {
+      b.classList.remove("is-active");
+      b.setAttribute("aria-pressed", "false");
+    });
+    kindBtns.forEach((b) => {
+      const isAll = b.dataset.diagKind === "all";
+      b.classList.toggle("is-active", isAll);
+      b.setAttribute("aria-pressed", isAll ? "true" : "false");
+    });
+    applyFilters();
+  });
+
+  // Highlight deep-linked case from global search (/diagnostic#cas-...)
+  const highlightHash = () => {
+    cards.forEach((c) => c.classList.remove("is-highlighted"));
+    const hash = window.location.hash;
+    if (hash && hash.startsWith("#cas-")) {
+      const target = document.getElementById(hash.slice(1));
+      if (target && target.classList.contains("diag-card")) {
+        target.hidden = false;
+        target.classList.add("is-highlighted");
+        target.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+  };
+  window.addEventListener("hashchange", highlightHash);
+  applyFilters();
+  highlightHash();
+}
+
+/* ---------- 8. Bed Calculator in /carnet ("Mon Potager") ---------- */
+
+export function initBedCalculator() {
+  const box = document.getElementById("bed-calc-box");
+  const dataEl = document.getElementById("dashboard-crops-data");
+  const outEl = document.getElementById("bed-calc-output");
+  if (!box || !dataEl || !outEl) return;
+
+  let crops = [];
+  try {
+    crops = JSON.parse(dataEl.textContent || "[]");
+  } catch {
+    return;
+  }
+  if (!Array.isArray(crops) || crops.length === 0) return;
+
+  const cropMap = Object.fromEntries(crops.map((c) => [c.slug, c]));
+  const bedsInput = document.getElementById("gp-beds");
+  const lenInput = document.getElementById("gp-length");
+  const cropSel = document.getElementById("calc-crop-select");
+  const bedsLabel = document.getElementById("calc-beds-label");
+
+  const fmtFr = (n, decimals = 1) =>
+    Number(n).toLocaleString("fr-FR", {
+      minimumFractionDigits: 0,
+      maximumFractionDigits: decimals,
+    });
+
+  function renderCalc() {
+    const beds = Math.max(1, Math.min(50, Number(bedsInput?.value) || 4));
+    const len = Math.max(1, Math.min(50, Number(lenInput?.value) || 4));
+    const bedArea = 0.8 * len;
+    const totalArea = beds * bedArea;
+
+    if (bedsLabel) {
+      bedsLabel.textContent = `${beds} planche${beds > 1 ? "s" : ""} × ${fmtFr(len)} m (${fmtFr(
+        totalArea
+      )} m²)`;
+    }
+
+    // 2 cm = 20 L/m² (entretien courant), 4 cm = 40 L/m² (cultures gourmandes). 1 brouette ≈ 60 L.
+    const compost2L = Math.round(totalArea * 20);
+    const compost2B = compost2L / 60;
+    const compost4L = Math.round(totalArea * 40);
+    const compost4B = compost4L / 60;
+
+    // Summer water: ~12 L/m²/week mulched (1-2 deep waterings) vs ~25 L/m²/week bare soil.
+    const waterMulch = Math.round(totalArea * 12);
+    const waterBare = Math.round(totalArea * 25);
+    const waterSaved = Math.max(0, waterBare - waterMulch);
+
+    const crop = cropMap[cropSel?.value] || crops[0];
+    const density = Number(crop?.plants_per_m2) || 4;
+    const perBed = Math.max(1, Math.round(bedArea * density));
+    const totalPlants = Math.max(1, Math.round(totalArea * density));
+    const unit = crop?.unit_label || "plants";
+
+    outEl.innerHTML = `
+      <div class="bed-calc-tile">
+        <span class="bed-calc-label">Compost d'entretien (2 cm)</span>
+        <strong class="bed-calc-val">${fmtFr(compost2L, 0)} L</strong>
+        <span class="bed-calc-note">≈ ${fmtFr(compost2B)} brouettes de 60 L (feuilles, racines, entretien annuel)</span>
+      </div>
+      <div class="bed-calc-tile">
+        <span class="bed-calc-label">Compost gourmands (4 cm)</span>
+        <strong class="bed-calc-val">${fmtFr(compost4L, 0)} L</strong>
+        <span class="bed-calc-note">≈ ${fmtFr(compost4B)} brouettes de 60 L (tomates, courges, choux, pommes de terre)</span>
+      </div>
+      <div class="bed-calc-tile">
+        <span class="bed-calc-label">Eau en été (paillé)</span>
+        <strong class="bed-calc-val">${fmtFr(waterMulch, 0)} L / sem.</strong>
+        <span class="bed-calc-note">Contre ~${fmtFr(waterBare, 0)} L sur sol nu (soit ~${fmtFr(
+      waterSaved,
+      0
+    )} L économisés / sem.)</span>
+      </div>
+      <div class="bed-calc-tile is-highlight">
+        <span class="bed-calc-label">${escapeHtml(crop.name)}</span>
+        <strong class="bed-calc-val">${fmtFr(perBed, 0)} ${escapeHtml(unit)} / planche</strong>
+        <span class="bed-calc-note">${fmtFr(totalPlants, 0)} ${escapeHtml(
+      unit
+    )} sur ${beds} planche${beds > 1 ? "s" : ""} · ${escapeHtml(crop.rows_per_bed)}</span>
+      </div>
+    `;
+  }
+
+  [bedsInput, lenInput, cropSel].forEach((el) => {
+    el?.addEventListener("input", renderCalc);
+    el?.addEventListener("change", renderCalc);
+  });
+
+  renderCalc();
+}
+
+/* ---------- 9. Carnet JSON Export / Import (/carnet) ---------- */
+
+export function initCarnetBackup() {
+  const exportBtn = document.getElementById("export-carnet-btn");
+  const importInput = document.getElementById("import-carnet-input");
+  const statusEl = document.getElementById("backup-status");
+  if (!exportBtn || !importInput) return;
+
+  function setStatus(msg) {
+    if (statusEl) statusEl.textContent = msg;
+  }
+
+  exportBtn.addEventListener("click", async () => {
+    exportBtn.disabled = true;
+    try {
+      let progress = loadLocalProgress();
+      let gardenProfile = loadGardenProfileLocal();
+
+      if (isAuthenticated()) {
+        try {
+          const [progRes, gpRes] = await Promise.all([
+            fetch("/api/v1/progress"),
+            fetch("/api/v1/garden/profile"),
+          ]);
+          if (progRes.ok) {
+            const pData = await progRes.json();
+            if (pData && pData.progress) progress = pData.progress;
+          }
+          if (gpRes.ok) {
+            const gData = await gpRes.json();
+            if (gData && gData.profile) gardenProfile = gData.profile;
+          }
+        } catch {
+          // Fall back to local data if temporarily offline.
+        }
+      }
+
+      const payload = {
+        version: 1,
+        app: "atelier-du-sol-vivant",
+        exported_at: new Date().toISOString(),
+        progress,
+        garden_profile: gardenProfile,
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], {
+        type: "application/json;charset=utf-8",
+      });
+      const url = URL.createObjectURL(blob);
+      const day = new Date().toISOString().slice(0, 10);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `carnet-atelier-sol-vivant-${day}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      setStatus("✓ Sauvegarde JSON téléchargée.");
+    } catch {
+      setStatus("Impossible de générer la sauvegarde JSON.");
+    } finally {
+      exportBtn.disabled = false;
+    }
+  });
+
+  importInput.addEventListener("change", async () => {
+    const file = importInput.files?.[0];
+    if (!file) return;
+    if (file.size > 512 * 1024) {
+      setStatus("Fichier trop volumineux (maximum 512 Ko).");
+      importInput.value = "";
+      return;
+    }
+
+    try {
+      const text = await file.text();
+      const data = JSON.parse(text);
+      if (!data || typeof data !== "object" || (!data.progress && !data.garden_profile)) {
+        setStatus("Fichier JSON non reconnu : aucun carnet ni profil potager trouvé.");
+        importInput.value = "";
+        return;
+      }
+
+      if (data.progress && typeof data.progress === "object") {
+        const cur = loadLocalProgress();
+        const readSet = new Set(cur.read_chapters);
+        if (Array.isArray(data.progress.read_chapters)) {
+          for (const s of data.progress.read_chapters) {
+            if (typeof s === "string" && s.length > 0 && s.length < 120) readSet.add(s);
+          }
+        }
+        const exSet = new Set(cur.completed_exercises);
+        if (Array.isArray(data.progress.completed_exercises)) {
+          for (const id of data.progress.completed_exercises) {
+            if (typeof id === "string" && id.length > 0 && id.length < 120) exSet.add(id);
+          }
+        }
+        const mergedQuizzes = { ...(cur.quizzes || {}) };
+        if (data.progress.quizzes && typeof data.progress.quizzes === "object") {
+          for (const [slug, q] of Object.entries(data.progress.quizzes)) {
+            if (q && typeof q === "object") {
+              const prev = mergedQuizzes[slug];
+              const best = Math.max(Number(prev?.best_score) || 0, Number(q.best_score) || 0);
+              mergedQuizzes[slug] = {
+                chapter_slug: slug,
+                best_score: best,
+                total: Number(q.total) || Number(prev?.total) || 0,
+                attempts: Math.max(Number(prev?.attempts) || 0, Number(q.attempts) || 1),
+                last_score: Number(q.last_score ?? best),
+                last_missed_ids: Array.isArray(q.last_missed_ids) ? q.last_missed_ids : [],
+                last_attempt_at: q.last_attempt_at || new Date().toISOString(),
+              };
+            }
+          }
+        }
+        saveLocalProgress({
+          read_chapters: Array.from(readSet),
+          completed_exercises: Array.from(exSet),
+          quizzes: mergedQuizzes,
+        });
+
+        if (isAuthenticated()) {
+          try {
+            const res = await fetch("/api/v1/sync", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(buildSyncPayload()),
+            });
+            if (res.ok) {
+              const body = await res.json().catch(() => ({}));
+              if (body.synced !== false) clearLocalProgress();
+            }
+          } catch {}
+        }
+      }
+
+      if (data.garden_profile && typeof data.garden_profile === "object") {
+        const gp = data.garden_profile;
+        await saveGardenProfilePatch({
+          soil_type: typeof gp.soil_type === "string" ? gp.soil_type : "",
+          climate_zone: typeof gp.climate_zone === "string" ? gp.climate_zone : "tempere",
+          bed_count: Number(gp.bed_count) || 4,
+          bed_length_m: Number(gp.bed_length_m) || 4,
+          rotation_grid_json: typeof gp.rotation_grid_json === "string" ? gp.rotation_grid_json : "",
+          season_plan_json: typeof gp.season_plan_json === "string" ? gp.season_plan_json : "",
+          garden_plan_json: typeof gp.garden_plan_json === "string" ? gp.garden_plan_json : "",
+          notes: typeof gp.notes === "string" ? gp.notes : "",
+        });
+      }
+
+      setStatus("✓ Sauvegarde importée ! Actualisation du carnet…");
+      setTimeout(() => window.location.reload(), 650);
+    } catch {
+      setStatus("Erreur de lecture : vérifiez qu'il s'agit bien d'un fichier JSON valide.");
+    } finally {
+      importInput.value = "";
+    }
+  });
+}
+

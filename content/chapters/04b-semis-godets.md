@@ -8,7 +8,7 @@ Toutes les racines n'aiment pas être déplacées ! La règle botanique est trè
 - **Champions des godets (supportent très bien le repiquage)** : **tomates, poivrons, aubergines, laitues, choux, basilic, blettes**.
 - **Cas particuliers à connaître** :
   - **Cucurbitacées (courgettes, courges, concombres, melons)** : elles tolèrent mal qu'on dérange leurs racines ! Semez-les en **godet individuel** (8–9 cm) pour les garder **3 à 4 semaines maximum**, et plantez-les avec leur **motte parfaitement intacte** sans jamais briser les racines.
-  - **Poireaux et oignons** : on les élève plutôt **serrés en caissette ou en rang de pépinière** avant de les repiquer à racines nues au plantoir en T (chapitre 2.1), plutôt qu'en godets individuels.
+  - **Poireaux et oignons** : on les élève plutôt **serrés en caissette ou en rang de pépinière** avant de les repiquer à racines nues au plantoir en T ([chapitre 2.1](/cours/les-six-outils-manuels)), plutôt qu'en godets individuels.
 - **À semer directement en pleine terre (racine pivotante sensible)** : **carottes, radis, navets, panais**. Si vous tordez ou cassez la pointe de leur jeune racine pivotante en repiquant, la carotte fourche en trois branches !
 
 ## Le secret d'un bon semis en godet : terreau fin & arrosage par le bas

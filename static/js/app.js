@@ -1,5 +1,6 @@
 const STORAGE_KEY = "maraichage_local_progress_v1";
 const GARDEN_PROFILE_KEY = "maraichage_garden_profile_v1";
+const GARDEN_DIRTY_KEY = "maraichage_garden_dirty_v1";
 
 export function isAuthenticated() {
   return document.body.dataset.authenticated === "true";
@@ -45,6 +46,25 @@ export function loadGardenProfileLocal() {
   }
 }
 
+export function hasLocalGardenProfile() {
+  try {
+    if (!localStorage.getItem(GARDEN_PROFILE_KEY)) return false;
+  } catch {
+    return false;
+  }
+  const gp = loadGardenProfileLocal();
+  return Boolean(
+    gp.soil_type ||
+      (gp.climate_zone && gp.climate_zone !== "tempere") ||
+      gp.bed_count !== 4 ||
+      gp.bed_length_m !== 4 ||
+      gp.rotation_grid_json ||
+      gp.season_plan_json ||
+      gp.garden_plan_json ||
+      gp.notes
+  );
+}
+
 export async function saveGardenProfilePatch(patch) {
   const merged = { ...loadGardenProfileLocal(), ...patch };
   try {
@@ -60,15 +80,25 @@ export async function saveGardenProfilePatch(patch) {
       });
       if (res.ok) {
         const data = await res.json();
+        try {
+          localStorage.removeItem(GARDEN_DIRTY_KEY);
+        } catch {}
         if (data.profile) {
           try {
             localStorage.setItem(GARDEN_PROFILE_KEY, JSON.stringify(data.profile));
           } catch {}
           return data.profile;
         }
+      } else {
+        try {
+          localStorage.setItem(GARDEN_DIRTY_KEY, "1");
+        } catch {}
       }
     } catch {
-      // Keep local fallback when offline.
+      // Keep local fallback and mark dirty for auto-sync when back online.
+      try {
+        localStorage.setItem(GARDEN_DIRTY_KEY, "1");
+      } catch {}
     }
   }
   return merged;
@@ -647,10 +677,16 @@ function initAuthForms() {
     const errorBox = document.getElementById("auth-error");
     const noticeBox = document.getElementById("local-sync-notice");
 
-    if (hasLocalProgress() && noticeBox) {
+    const hasProg = hasLocalProgress();
+    const hasGarden = hasLocalGardenProfile();
+    if ((hasProg || hasGarden) && noticeBox) {
       noticeBox.hidden = false;
       noticeBox.textContent =
-        "Progression locale détectée sur cet appareil : elle sera importée automatiquement dans votre compte.";
+        hasProg && hasGarden
+          ? "Progression et profil potager détectés sur cet appareil : ils seront importés automatiquement dans votre compte."
+          : hasGarden
+          ? "Profil potager détecté sur cet appareil : il sera importé automatiquement dans votre compte."
+          : "Progression locale détectée sur cet appareil : elle sera importée automatiquement dans votre compte.";
     }
 
     function showError(msg) {
@@ -702,6 +738,7 @@ function initAuthForms() {
             display_name,
             password,
             local_progress: hasLocalProgress() ? buildSyncPayload() : null,
+            garden_profile: hasLocalGardenProfile() ? loadGardenProfileLocal() : null,
           }),
         });
         const body = await res.json().catch(() => ({}));
@@ -711,6 +748,9 @@ function initAuthForms() {
         }
         if (body.synced !== false) {
           clearLocalProgress();
+          try {
+            localStorage.removeItem(GARDEN_DIRTY_KEY);
+          } catch {}
         }
         window.location.href = "/carnet";
       } catch {
@@ -736,6 +776,7 @@ function initAuthForms() {
             username,
             password,
             local_progress: hasLocalProgress() ? buildSyncPayload() : null,
+            garden_profile: hasLocalGardenProfile() ? loadGardenProfileLocal() : null,
           }),
         });
         const body = await res.json().catch(() => ({}));
@@ -745,6 +786,9 @@ function initAuthForms() {
         }
         if (body.synced !== false) {
           clearLocalProgress();
+          try {
+            localStorage.removeItem(GARDEN_DIRTY_KEY);
+          } catch {}
         }
         window.location.href = "/carnet";
       } catch {
@@ -909,22 +953,70 @@ function initGlossarySearch() {
 }
 
 async function initAutoSync() {
-  if (!isAuthenticated() || !hasLocalProgress()) return;
-  try {
-    const res = await fetch("/api/v1/sync", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(buildSyncPayload()),
-    });
-    if (res.ok) {
-      const body = await res.json().catch(() => ({}));
-      if (body.synced !== false) {
-        clearLocalProgress();
+  if (!isAuthenticated()) return;
+  if (hasLocalProgress()) {
+    try {
+      const res = await fetch("/api/v1/sync", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(buildSyncPayload()),
+      });
+      if (res.ok) {
+        const body = await res.json().catch(() => ({}));
+        if (body.synced !== false) {
+          clearLocalProgress();
+        }
       }
+    } catch {
+      // Retry on next online page load.
     }
-  } catch {
-    // Retry on next online page load.
   }
+  let gardenDirty = false;
+  try {
+    gardenDirty = localStorage.getItem(GARDEN_DIRTY_KEY) === "1";
+  } catch {}
+  if (gardenDirty && hasLocalGardenProfile()) {
+    try {
+      const res = await fetch("/api/v1/garden/profile", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(loadGardenProfileLocal()),
+      });
+      if (res.ok) {
+        try {
+          localStorage.removeItem(GARDEN_DIRTY_KEY);
+        } catch {}
+      }
+    } catch {
+      // Retry on next online page load.
+    }
+  }
+}
+
+function initBackToTop() {
+  const btn = document.getElementById("back-to-top-btn");
+  if (!btn) return;
+  let raf = false;
+  const update = () => {
+    raf = false;
+    btn.hidden = window.scrollY < 480;
+  };
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!raf) {
+        raf = true;
+        window.requestAnimationFrame(update);
+      }
+    },
+    { passive: true }
+  );
+  btn.addEventListener("click", () => {
+    const reduced =
+      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" });
+  });
+  update();
 }
 
 function initServiceWorker() {
@@ -955,6 +1047,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initHomeProgress();
   initChapterReadToggle();
   initChapterReadingUX();
+  initBackToTop();
   initLightbox();
   initAnonymousDashboard();
   initAuthForms();
@@ -969,7 +1062,10 @@ document.addEventListener("DOMContentLoaded", () => {
       mod.initCropsDirectory();
       mod.initSheetsClimate();
       mod.initGardenProfileDashboard();
+      mod.initBedCalculator();
       mod.initExpressReview();
+      mod.initDiagnosticTree();
+      mod.initCarnetBackup();
     })
     .catch(() => {});
 });

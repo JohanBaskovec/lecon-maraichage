@@ -1,0 +1,1473 @@
+/* ---------- Responsive ---------- */
+
+@media (max-width: 960px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .principles-grid {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+  }
+
+  .module-head {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .chapter-cards {
+    padding-left: 0;
+  }
+
+  .chapter-layout {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+
+  .toc-sticky {
+    position: static;
+    padding: 1rem 1.15rem;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius-md);
+  }
+
+  .bocal-grid,
+  .bocal-diagnosis,
+  .sachet-grid,
+  .water-sim-grid,
+  .season-slots,
+  .glossary-grid,
+  .sheet-seasons-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-facts,
+  .stats-row,
+  .tool-choices,
+  .chapter-pager,
+  .chapter-cards:has(> :only-child) .chapter-link-with-thumb {
+    grid-template-columns: 1fr;
+  }
+
+  .chapter-thumb {
+    width: 100%;
+  }
+
+  .pager-next {
+    text-align: left;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.75rem 1.25rem;
+  }
+
+  .rot-grid-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .rot-grid {
+    min-width: 460px;
+  }
+}
+
+/* ---------- Chapter glossary chips, quiz fieldsets & lightbox zoom hint ---------- */
+
+.chapter-glossary-bar {
+  margin: 2.2rem 0 0;
+  padding: 1.15rem 1.35rem;
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+}
+
+.chapter-glossary-title {
+  margin: 0 0 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.chapter-glossary-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.glossary-chip {
+  display: inline-block;
+  padding: 0.32rem 0.72rem;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--rule-strong);
+  color: var(--forest-deep);
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.glossary-chip:hover {
+  background: var(--forest-tint);
+  border-color: var(--forest);
+}
+
+.glossary-card:target {
+  border-color: var(--forest);
+  box-shadow: 0 0 0 3px rgba(47, 89, 56, 0.2);
+  scroll-margin-top: 5rem;
+}
+
+.quiz-fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.quiz-fieldset legend {
+  width: 100%;
+  padding: 0;
+}
+
+.quiz-expected-order {
+  margin: 0.6rem 0 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+.quiz-expected-order li + li {
+  margin-top: 0.25rem;
+}
+
+figure.has-zoom-hint {
+  position: relative;
+}
+
+.zoom-hint {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(37, 32, 26, 0.76);
+  color: #faf7f0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Global Search Modal & Header Search Button ---------- */
+
+.nav-search-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule-strong);
+  background: var(--card);
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.nav-search-btn:hover {
+  border-color: var(--forest);
+  color: var(--forest-deep);
+  background: var(--forest-tint);
+}
+
+.nav-search-btn kbd {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  padding: 0.08rem 0.34rem;
+  border-radius: 4px;
+  background: var(--paper-warm);
+  border: 1px solid var(--rule-strong);
+  color: var(--ink-soft);
+}
+
+.search-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(29, 25, 20, 0.56);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 8vh 1rem 1rem;
+}
+
+.search-backdrop[hidden] {
+  display: none;
+}
+
+.search-dialog {
+  width: min(680px, 100%);
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 24px 60px rgba(20, 16, 12, 0.28);
+  overflow: hidden;
+}
+
+.search-input-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem 1.05rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--card);
+}
+
+.search-icon {
+  font-size: 1.25rem;
+  color: var(--forest);
+  line-height: 1;
+}
+
+.global-search-input {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  outline: none;
+}
+
+.search-close-btn {
+  padding: 0.25rem 0.55rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 6px;
+  background: var(--paper-warm);
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-results {
+  overflow-y: auto;
+  padding: 0.55rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.search-result-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  text-decoration: none;
+  color: var(--ink);
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.search-result-item:hover,
+.search-result-item.is-active {
+  background: var(--forest-tint);
+  border-color: var(--forest);
+}
+
+.search-kind-badge {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--forest-deep);
+}
+
+.search-kind-badge.kind-legume {
+  color: #8b6318;
+}
+
+.search-kind-badge.kind-glossaire {
+  color: #2b5e5b;
+}
+
+.search-kind-badge.kind-fiche {
+  color: var(--terracotta);
+}
+
+.search-result-title {
+  font-size: 0.96rem;
+  color: var(--ink);
+}
+
+.search-result-snippet {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.search-empty {
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.search-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.55rem 1rem;
+  border-top: 1px solid var(--rule);
+  background: var(--paper-warm);
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+/* ---------- Inline Glossary Tooltips ---------- */
+
+.glossary-inline-term {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-bottom: 1.5px dotted var(--forest);
+  padding: 0 0.05rem;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  cursor: help;
+  border-radius: 2px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.glossary-inline-term:hover,
+.glossary-inline-term[aria-expanded="true"] {
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+}
+
+.glossary-popover {
+  position: absolute;
+  z-index: 1050;
+  background: var(--card);
+  border: 1px solid var(--forest);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.05rem;
+  box-shadow: 0 12px 32px rgba(25, 22, 16, 0.18);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.glossary-popover[hidden] {
+  display: none;
+}
+
+.glossary-popover-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+}
+
+.glossary-popover-head strong {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  color: var(--forest-deep);
+}
+
+.glossary-popover-close {
+  border: 0;
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 0.1rem 0.3rem;
+}
+
+.glossary-popover p {
+  margin: 0 0 0.65rem;
+  color: var(--ink);
+}
+
+.glossary-popover-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.glossary-popover-links a {
+  color: var(--forest-deep);
+  text-decoration: none;
+}
+
+.glossary-popover-links a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Collapsible Mobile TOC ---------- */
+
+.toc-details > summary.toc-heading {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.toc-details > summary.toc-heading::-webkit-details-marker {
+  display: none;
+}
+
+.toc-details > summary.toc-heading::after {
+  content: "▾";
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  transition: transform 0.15s ease;
+}
+
+.toc-details:not([open]) > summary.toc-heading::after {
+  transform: rotate(-90deg);
+}
+
+/* ---------- Crops Directory (/legumes) & Climate Switcher ---------- */
+
+.climate-banner {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--forest);
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.climate-banner-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 0.55rem;
+}
+
+.climate-kicker {
+  margin: 0 0 0.15rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--forest);
+}
+
+.climate-banner-text {
+  margin: 0;
+  font-size: 0.93rem;
+  color: var(--ink-soft);
+}
+
+.crops-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 1.4rem;
+}
+
+.crops-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.crops-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.crop-card {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  scroll-margin-top: 5rem;
+}
+
+.crop-card:target {
+  border-color: var(--forest);
+  box-shadow: 0 0 0 3px rgba(47, 89, 56, 0.2);
+}
+
+.crop-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.crop-card-head h2 {
+  margin: 0.2rem 0 0;
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  color: var(--ink);
+}
+
+.crop-family-pill {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--forest-deep);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.crop-diff-badge {
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.crop-diff-badge.is-easy {
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+}
+
+.crop-diff-badge.is-mid {
+  background: #fbf2de;
+  color: #8b6318;
+}
+
+.crop-mode {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.crop-calendar-strip {
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.7rem;
+}
+
+.crop-cal-legend {
+  display: flex;
+  gap: 0.9rem;
+  font-size: 0.76rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.4rem;
+}
+
+.cal-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+.cal-dot.is-sow {
+  background: #b5842c;
+}
+
+.cal-dot.is-plant {
+  background: #2b5e5b;
+}
+
+.cal-dot.is-harvest {
+  background: #2f5938;
+}
+
+.crop-months-bar {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 3px;
+}
+
+.crop-m-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 0.25rem 0.1rem;
+  border-radius: 4px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  min-height: 44px;
+}
+
+.crop-m-cell.is-now {
+  border-color: var(--forest);
+  background: var(--forest-tint);
+}
+
+.crop-m-lbl {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.crop-m-dots {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+}
+
+.crop-specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem 0.85rem;
+  margin: 0;
+  font-size: 0.86rem;
+}
+
+.crop-specs dt {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+.crop-specs dd {
+  margin: 0.08rem 0 0;
+  color: var(--ink);
+}
+
+.crop-notes p {
+  margin: 0 0 0.4rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.crop-notes p:last-child {
+  margin-bottom: 0;
+}
+
+.crop-companions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.86rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--rule);
+}
+
+.comp-ok {
+  color: var(--forest-deep);
+}
+
+.comp-no {
+  color: var(--terracotta);
+}
+
+/* Sheets Climate Bar */
+
+.sheet-climate-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.sheet-climate-label {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.sheet-climate-box {
+  background: var(--forest-tint);
+  border: 1px solid #c7d7be;
+  border-radius: var(--radius-sm);
+  padding: 0.7rem 0.9rem;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  color: var(--ink);
+}
+
+.sheet-season-climate {
+  margin: 0.65rem 0 0;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--rule-strong);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--forest-deep);
+}
+
+/* ---------- Dashboard: Mon Potager & Révision Express ---------- */
+
+.dash-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.dash-section-head h2 {
+  margin-bottom: 0.2rem;
+}
+
+.garden-profile-card {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.garden-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem 1.15rem;
+}
+
+.garden-notes-field,
+.garden-form-actions {
+  grid-column: 1 / -1;
+}
+
+.garden-profile-card textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  font: inherit;
+  color: var(--ink);
+  resize: vertical;
+}
+
+.garden-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.gp-surface-pill {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--forest-deep);
+  background: var(--forest-tint);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+}
+
+.garden-advice-box {
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--forest);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.1rem;
+}
+
+.garden-advice-title {
+  margin: 0 0 0.45rem;
+  font-weight: 700;
+  color: var(--forest-deep);
+  font-size: 0.92rem;
+}
+
+.garden-advice-box ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  font-size: 0.9rem;
+}
+
+.garden-advice-box li + li {
+  margin-top: 0.35rem;
+}
+
+.saved-plans-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.saved-plan-box {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.1rem;
+}
+
+.saved-plan-box h3 {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  color: var(--forest-deep);
+}
+
+.saved-plan-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.92rem;
+}
+
+.saved-plan-list li + li {
+  margin-top: 0.25rem;
+}
+
+.plan-saved-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--forest-deep);
+}
+
+.express-card {
+  background: var(--card);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+  margin-top: 0.85rem;
+}
+
+.express-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.45rem;
+}
+
+.express-score-pill {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--forest-deep);
+  background: var(--forest-tint);
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+}
+
+/* ---------- Chapter 5.2 Plan Potager Widget ---------- */
+
+.plan-compass-bar {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+  margin-bottom: 0.6rem;
+  padding: 0.35rem 0.75rem;
+  background: var(--paper-warm);
+  border-radius: var(--radius-sm);
+}
+
+.plan-beds-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.1rem;
+}
+
+.plan-bed-row {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.8rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--rule-strong);
+  background: var(--paper);
+}
+
+.plan-bed-meta strong {
+  display: block;
+  font-size: 0.92rem;
+}
+
+.plan-bed-meta small {
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+}
+
+.plan-bed-control {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.plan-bed-fam {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.plan-weed-box {
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  padding: 0.95rem 1.05rem;
+  margin-bottom: 1rem;
+}
+
+.plan-weed-title {
+  margin: 0 0 0.6rem;
+  font-size: 0.92rem;
+}
+
+.plan-weed-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.plan-weed-opt {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--rule);
+  background: var(--card);
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.plan-weed-opt.is-selected {
+  border-color: var(--forest);
+  background: var(--forest-tint);
+}
+
+/* ---------- Wave 2: Homepage Toolbox Strip ---------- */
+
+.toolbox-strip {
+  padding-top: 0.5rem;
+  padding-bottom: 2.2rem;
+}
+
+.toolbox-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.toolbox-sub {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--ink-soft);
+}
+
+.toolbox-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.95rem;
+}
+
+.toolbox-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1.05rem 1.1rem;
+  background: var(--card);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.toolbox-card:hover,
+.toolbox-card:focus-visible {
+  border-color: var(--forest);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(28, 36, 29, 0.07);
+}
+
+.toolbox-card h3 {
+  margin: 0.1rem 0 0;
+  font-size: 1.04rem;
+  color: var(--ink);
+}
+
+.toolbox-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.toolbox-badge {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+}
+
+.toolbox-badge.badge-sos {
+  background: #faebe5;
+  color: #963a22;
+}
+
+/* ---------- Wave 2: SOS Potager Diagnostic Page ---------- */
+
+.diag-step-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.diag-cat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  text-align: left;
+  padding: 1rem 1.05rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--rule-strong);
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.diag-cat-card:hover {
+  border-color: var(--forest);
+  transform: translateY(-1px);
+}
+
+.diag-cat-card.is-active {
+  border-color: var(--forest);
+  background: var(--forest-tint);
+  box-shadow: 0 0 0 2px rgba(47, 89, 56, 0.16);
+}
+
+.diag-cat-icon {
+  font-size: 1.45rem;
+  line-height: 1;
+}
+
+.diag-cat-card strong {
+  font-size: 0.98rem;
+  color: var(--ink);
+}
+
+.diag-cat-card > span:last-child {
+  font-size: 0.84rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.diag-status-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.diag-cases-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.diag-card {
+  background: var(--card);
+  border: 1px solid var(--rule-strong);
+  border-left: 4px solid var(--forest);
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.diag-card.kind-maladie {
+  border-left-color: #b44a2f;
+}
+
+.diag-card.kind-ravageur {
+  border-left-color: #9e5b1e;
+}
+
+.diag-card.kind-physiologique {
+  border-left-color: #9a7420;
+}
+
+.diag-card.kind-allie {
+  border-left-color: var(--forest);
+  background: #ecf5eb;
+}
+
+.diag-card[hidden],
+.crop-card[hidden] {
+  display: none;
+}
+
+.diag-card.is-highlighted {
+  box-shadow: 0 0 0 3px rgba(47, 89, 56, 0.28);
+}
+
+.diag-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.diag-badge {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+}
+
+.diag-badge.kind-maladie {
+  background: #f9e8e3;
+  color: #8f341d;
+}
+
+.diag-badge.kind-ravageur {
+  background: #faefe2;
+  color: #844812;
+}
+
+.diag-badge.kind-physiologique {
+  background: #f8f1dc;
+  color: #775612;
+}
+
+.diag-ch-link {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--forest-deep);
+  text-decoration: none;
+}
+
+.diag-ch-link:hover {
+  text-decoration: underline;
+}
+
+.diag-symptom {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.diag-card h3 {
+  margin: 0;
+  font-size: 1.12rem;
+  color: var(--ink);
+}
+
+.diag-dl {
+  margin: 0.15rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.diag-dl dt {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+.diag-dl dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.48;
+  color: var(--ink);
+}
+
+.diag-action-row {
+  background: var(--paper-warm);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.75rem;
+}
+
+.diag-action-row dt {
+  color: var(--forest-deep);
+}
+
+.diag-footer-callout {
+  margin-top: 1.5rem;
+  padding: 1.1rem 1.25rem;
+  background: var(--forest-tint);
+  border: 1px solid rgba(47, 89, 56, 0.22);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.diag-footer-callout p {
+  margin: 0;
+  flex: 1 1 360px;
+  font-size: 0.92rem;
+}
+
+.search-kind-badge.kind-diagnostic {
+  background: #faebe5;
+  color: #963a22;
+}
+
+/* ---------- Wave 2: Bed Calculator & JSON Backup in /carnet ---------- */
+
+.bed-calc-box {
+  margin-top: 1.15rem;
+  padding: 1.05rem 1.15rem;
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+}
+
+.bed-calc-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 0.85rem;
+}
+
+.bed-calc-head h3 {
+  margin: 0;
+  font-size: 1.04rem;
+}
+
+.bed-calc-sub {
+  margin: 0.2rem 0 0;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+
+.bed-calc-select-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 220px;
+}
+
+.bed-calc-select-wrap label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.bed-calc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.bed-calc-tile {
+  background: var(--card);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+}
+
+.bed-calc-tile.is-highlight {
+  border-color: var(--forest);
+  background: #f4f8f3;
+}
+
+.bed-calc-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+.bed-calc-val {
+  font-size: 1.18rem;
+  font-family: var(--font-serif);
+  color: var(--forest-deep);
+}
+
+.bed-calc-note {
+  font-size: 0.8rem;
+  line-height: 1.38;
+  color: var(--ink-soft);
+}
+
+.backup-bar {
+  background: var(--card);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.9rem 1.25rem;
+}
+
+.backup-bar h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+}
+
+.backup-bar .section-desc {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.backup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.backup-import-label {
+  cursor: pointer;
+}
+
+/* ---------- Wave 2: Quiz Completion CTA & Floating Back-to-Top ---------- */
+
+.quiz-next-row {
+  margin-top: 0.85rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.sheet-crop-link {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px dotted var(--rule-strong);
+}
+
+.sheet-crop-link:hover {
+  color: var(--forest-deep);
+  border-bottom-color: var(--forest);
+}
+
+.back-to-top-btn {
+  position: fixed;
+  right: 1.15rem;
+  bottom: 1.25rem;
+  z-index: 40;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--forest);
+  background: var(--card);
+  color: var(--forest-deep);
+  font-weight: 700;
+  font-size: 0.84rem;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(28, 36, 29, 0.14);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.back-to-top-btn:hover,
+.back-to-top-btn:focus-visible {
+  background: var(--forest);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 960px) {
+  .crops-grid,
+  .diag-cases-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .toolbox-grid,
+  .diag-step-grid,
+  .bed-calc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .garden-form-grid,
+  .crop-specs,
+  .plan-bed-row,
+  .toolbox-grid,
+  .diag-step-grid,
+  .bed-calc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-search-btn kbd {
+    display: none;
+  }
+
+  .main-nav {
+    gap: 0.55rem 0.85rem;
+    font-size: 0.9rem;
+  }
+
+  .back-to-top-btn {
+    right: 0.85rem;
+    bottom: 0.9rem;
+  }
+}
+
+

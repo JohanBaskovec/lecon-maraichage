@@ -1,8 +1,8 @@
 use crate::assets::asset_url;
 use crate::auth::current_user;
 use crate::content::{
-    escape_json_for_script, ChapterPage, ClimateZone, CropEntry, GlossaryEntry, ModuleView,
-    QuizQuestion,
+    escape_json_for_script, ChapterPage, ClimateZone, CropEntry, DiagnosticCase,
+    DiagnosticCategory, GlossaryEntry, ModuleView, QuizQuestion,
 };
 use crate::db::{GardenProfile, User, UserProgress};
 use crate::AppState;
@@ -146,6 +146,8 @@ struct DashboardTemplate<'a> {
     revision_bank_json: &'a str,
     garden_profile_json: String,
     climates: &'a [ClimateZone],
+    crops: &'a [CropEntry],
+    crops_json: &'a str,
 }
 
 #[derive(Template)]
@@ -193,6 +195,21 @@ struct CropsTemplate<'a> {
 }
 
 #[derive(Template)]
+#[template(path = "diagnostic.html")]
+struct DiagnosticTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
+    categories: &'a [DiagnosticCategory],
+    cases: &'a [DiagnosticCase],
+}
+
+#[derive(Template)]
 #[template(path = "sheets.html")]
 struct SheetsTemplate<'a> {
     page_title: &'a str,
@@ -205,6 +222,7 @@ struct SheetsTemplate<'a> {
     user: Option<User>,
     climates: &'a [ClimateZone],
     climates_json: &'a str,
+    crops: &'a [CropEntry],
 }
 
 #[derive(Template)]
@@ -433,6 +451,23 @@ pub async fn crops(State(state): State<AppState>, jar: CookieJar) -> Response {
     })
 }
 
+pub async fn diagnostic(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let canonical_url = abs_url(&state.config.site_origin, "/diagnostic");
+    render_template(DiagnosticTemplate {
+        page_title: "SOS Potager : Diagnostic terrain — L'Atelier du Sol Vivant",
+        meta_description: "Identifiez rapidement maladies, ravageurs, troubles physiologiques et alliés du potager bio grâce à l'arbre de diagnostic interactif.",
+        canonical_url,
+        og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "diagnostic",
+        user,
+        categories: &state.catalog.diagnostics_categories,
+        cases: &state.catalog.diagnostics_cases,
+    })
+}
+
 pub async fn sheets(State(state): State<AppState>, jar: CookieJar) -> Response {
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     let canonical_url = abs_url(&state.config.site_origin, "/fiches");
@@ -447,6 +482,7 @@ pub async fn sheets(State(state): State<AppState>, jar: CookieJar) -> Response {
         user,
         climates: &state.catalog.climates,
         climates_json: &state.catalog.climates_json,
+        crops: &state.catalog.crops,
     })
 }
 
@@ -558,6 +594,8 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
         revision_bank_json: &state.catalog.revision_bank_json,
         garden_profile_json,
         climates: &state.catalog.climates,
+        crops: &state.catalog.crops,
+        crops_json: &state.catalog.crops_json,
     })
 }
 
@@ -603,6 +641,7 @@ pub async fn sitemap_xml(State(state): State<AppState>) -> Response {
     for (path, priority) in [
         ("/", "1.0"),
         ("/legumes", "0.9"),
+        ("/diagnostic", "0.9"),
         ("/glossaire", "0.8"),
         ("/fiches", "0.8"),
     ] {

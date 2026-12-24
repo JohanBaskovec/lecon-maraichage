@@ -1,0 +1,255 @@
+# Arbre de diagnostic interactif « SOS Potager » — L'Atelier du Sol Vivant
+# Chargé et validé strictement au démarrage par CourseCatalog (src/content.rs).
+
+[[categories]]
+id = "feuilles"
+label = "Feuilles tachées, trouées ou jaunies"
+icon = "🍃"
+summary = "Taches brunes ou rondes, poudre blanche, trous en criblure, feuilles qui s'enroulent ou jaunissent."
+
+[[categories]]
+id = "fruits"
+label = "Fruits abîmés, fendus ou tachés"
+icon = "🍅"
+summary = "Dessous noir sur tomate, peau fendue, fruits amers ou courges qui pourrissent au sol."
+
+[[categories]]
+id = "jeunes-plants"
+label = "Semis qui disparaissent ou plants fragiles"
+icon = "🌱"
+summary = "Tiges fines et pâles en godet, plantules couchées au ras du terreau, pousses grignotées la nuit ou légumes qui montent en fleur."
+
+[[categories]]
+id = "animaux"
+label = "Insecte ou petite bête observée"
+icon = "🐞"
+summary = "Identifier immédiatement s'il s'agit d'un allié précieux à ne surtout pas déranger ou d'un ravageur à réguler en bio."
+
+# ---------- FEUILLES ----------
+
+[[cases]]
+id = "mildiou-tomate"
+category = "feuilles"
+symptom = "Taches irrégulières brun-olive huileuses + fin duvet pâle au revers (tomate / pomme de terre)"
+kind = "maladie"
+kind_label = "Maladie (oomycète)"
+diagnosis = "Mildiou (Phytophthora infestans)"
+cause = "Eau liquide restée 6 à 12 h sur le feuillage par temps doux (15–22 °C) ou repousses de pommes de terre oubliées."
+action_now = "Coupez immédiatement les feuilles et tiges atteintes par temps sec (évacuez hors du compost froid). Ne mouillez plus jamais le feuillage."
+prevention = "Arrosage strictement au pied sous paillis, espacement 60–70 cm, épamprage des 30 cm bas, abri parapluie ouvert au vent et variétés tolérantes."
+chapter_slug = "maladies-et-diagnostics"
+chapter_number = "7.2"
+
+[[cases]]
+id = "alternariose-tomate"
+category = "feuilles"
+symptom = "Petites taches rondes en « cible » bordées de jaune sur les vieilles feuilles basses, SANS duvet blanc"
+kind = "maladie"
+kind_label = "Maladie bénigne (champignon)"
+diagnosis = "Alternariose (Alternaria solani)"
+cause = "Éclaboussures de terre sur les vieilles feuilles du bas par chaleur humide. Beaucoup moins grave que le mildiou !"
+action_now = "Inutile d'arracher le pied : retirez simplement les vieilles feuilles basses tachées et poursuivez vos récoltes."
+prevention = "Paillage épais anti-éclaboussures, épamprage du bas des tomates et rotation des cultures sur 4 ans."
+chapter_slug = "maladies-et-diagnostics"
+chapter_number = "7.2"
+
+[[cases]]
+id = "oidium-courge"
+category = "feuilles"
+symptom = "Poudre blanche farineuse posée sur le DESSUS des feuilles (courgette, courge, pois)"
+kind = "maladie"
+kind_label = "Maladie (champignon de surface)"
+diagnosis = "Oïdium"
+cause = "Alternance journées chaudes / nuits humides combinée à un stress hydrique aux racines (l'eau liquide bloque au contraire ses spores)."
+action_now = "Arrosez généreusement au pied sous paillis, coupez uniquement les plus vieilles feuilles très blanches pour aérer. Tant que le cœur reste vert, la plante produit !"
+prevention = "Paillage épais dès juin, arrosages réguliers au pied et espacement généreux."
+chapter_slug = "maladies-et-diagnostics"
+chapter_number = "7.2"
+
+[[cases]]
+id = "altises-choux"
+category = "feuilles"
+symptom = "Dizaines de petits trous ronds en « criblure » (tête d'épingle) sur radis, roquette, navets ou jeunes choux"
+kind = "ravageur"
+kind_label = "Ravageur (coléoptère)"
+diagnosis = "Altises (« puces de terre »)"
+cause = "Petits coléoptères sauteurs qui adorent les sols chauds et secs au printemps et en été."
+action_now = "Maintenez le sol et le feuillage frais par de fins arrosages réguliers (les altises détestent l'humidité) et posez un filet anti-insectes maille 0,8 mm."
+prevention = "Posez le filet anti-insectes dès le jour du semis ou du repiquage sur une planche rotée, et évitez de semer des radis en pleine canicule."
+chapter_slug = "auxiliaires-et-prevention"
+chapter_number = "7.1"
+
+[[cases]]
+id = "faim-azote-jaune"
+category = "feuilles"
+symptom = "Feuilles uniformément vert pâle ou jaunissantes et croissance bloquée après apport de copeaux ou paille"
+kind = "physiologique"
+kind_label = "Déséquilibre nutritif (0 microbe)"
+diagnosis = "Faim d'azote (ou manque d'azote assimilable)"
+cause = "Des matières très carbonées (paille, BRF, copeaux) ont été mélangées DANS la terre : les micro-organismes monopolisent tout l'azote pour les digérer."
+action_now = "Apportez en surface un voile de compost bien mûr ou de tontes séchées (2 cm) et arrosez pour relancer la nutrition azotée."
+prevention = "Ne jamais enfouir de paille ou de bois frais : tout paillis carboné se pose strictement en surface."
+chapter_slug = "pailler-et-arroser"
+chapter_number = "6.1"
+
+[[cases]]
+id = "enroulement-tomate"
+category = "feuilles"
+symptom = "Feuilles basses de tomate enroulées en cigare vers le haut, bien vertes et fermes, sans taches ni insectes"
+kind = "physiologique"
+kind_label = "Réflexe physiologique (normal)"
+diagnosis = "Enroulement thermique (parade anti-évaporation)"
+cause = "Coup de chaleur, fort soleil ou taille un peu trop sévère : la tomate réduit la surface exposée au soleil pour économiser son eau."
+action_now = "Ne traitez surtout pas ! Vérifiez l'humidité sous le paillis et gardez suffisamment de feuilles au-dessus des grappes."
+prevention = "Paillage épais (8–10 cm), arrosage profond régulier et taille modérée en climat chaud."
+chapter_slug = "maladies-et-diagnostics"
+chapter_number = "7.2"
+
+# ---------- FRUITS ----------
+
+[[cases]]
+id = "cul-noir-tomate"
+category = "fruits"
+symptom = "Plaque noire, sèche, ferme et enfoncée exactement au bas de la tomate ou du poivron"
+kind = "physiologique"
+kind_label = "Trouble physiologique (0 microbe)"
+diagnosis = "Nécrose apicale (« cul noir »)"
+cause = "Arrosage irrégulier (sec puis déluge) bloquant le transport du calcium (Ca²⁺) par la sève brute jusqu'au bout du fruit."
+action_now = "Aucun traitement ! Retirez la partie noire si le fruit est mûr, paillez épais et passez à des arrosages réguliers (ou oyas). Les bouquets suivants seront intacts."
+prevention = "Paillage permanent + arrosage constant au pied (goutte-à-goutte gravitaire ou oyas)."
+chapter_slug = "maladies-et-diagnostics"
+chapter_number = "7.2"
+
+[[cases]]
+id = "eclatement-fruits"
+category = "fruits"
+symptom = "Tomates, carottes ou radis fendus en étoile ou en cercles concentriques"
+kind = "physiologique"
+kind_label = "Trouble mécanique (0 microbe)"
+diagnosis = "Éclatement par à-coup hydrique"
+cause = "Grosse pluie ou arrosage massif après plusieurs jours secs : l'eau afflue trop vite dans la pulpe alors que la peau externe a durci."
+action_now = "Récoltez rapidement les fruits fendus (à consommer cuits ou frais avant qu'ils ne fermentent) et régularisez l'humidité du sol."
+prevention = "Paillage épais tamponnant l'humidité, et cueillette des tomates mûres juste avant un gros orage annoncé."
+chapter_slug = "maladies-et-diagnostics"
+chapter_number = "7.2"
+
+[[cases]]
+id = "courge-amere"
+category = "fruits"
+symptom = "Courgette ou courge issue de graines récoltées maison ayant un goût très amer"
+kind = "physiologique"
+kind_label = "Alerte sécurité alimentaire"
+diagnosis = "Présence de cucurbitacine (hybridation toxique)"
+cause = "Croisement involontaire par les abeilles avec une coloquinte ornementale ou une courge sauvage l'année précédente."
+action_now = "Ne consommez JAMAIS un fruit de Cucurbitacée au goût amer (risque d'intoxication digestive sérieuse). Jetez le fruit et arrachez le plant."
+prevention = "Achetez des graines certifiées pour les courges et courgettes ; réservez vos graines maison aux autogames (tomates, haricots, pois, laitues)."
+chapter_slug = "quatre-saisons-et-graines"
+chapter_number = "8.2"
+
+# ---------- JEUNES PLANTS & SEMIS ----------
+
+[[cases]]
+id = "filage-godets"
+category = "jeunes-plants"
+symptom = "Jeunes semis en godets à l'intérieur : tige très longue, fine, pâle et penchée vers la fenêtre"
+kind = "physiologique"
+kind_label = "Trouble lumineux (0 microbe)"
+diagnosis = "Filage (étiolement)"
+cause = "Trop de chaleur (20–24 °C) combinée à un manque de lumière dès la levée."
+action_now = "Placez immédiatement les godets à 15–18 °C en pleine lumière (véranda fraîche, châssis froid le jour). Pour les tomates, rempotez en enterrant la tige jusqu'aux cotylédons."
+prevention = "Dès que les crosses sortent, sortez les godets de la chaleur du salon vers un endroit très lumineux et frais."
+chapter_slug = "semis-en-godets"
+chapter_number = "4.2"
+
+[[cases]]
+id = "fonte-des-semis"
+category = "jeunes-plants"
+symptom = "Jeunes plantules en godets pincées, brunies et couchées net au ras du terreau"
+kind = "maladie"
+kind_label = "Maladie fongique des semis"
+diagnosis = "Fonte des semis (Pythium / Rhizoctonia)"
+cause = "Terreau trop détrempé, froid, mal aéré ou réutilisé d'une ancienne culture."
+action_now = "Isolez les godets sains, espacez les arrosages, aérez largement et laissez sécher légèrement la surface entre deux arrosages par le bas."
+prevention = "Terreau neuf de semis fin, arrosage par capillarité (soucoupe vidée après 20 min) et bonne ventilation."
+chapter_slug = "semis-en-godets"
+chapter_number = "4.2"
+
+[[cases]]
+id = "limaces-jeunes-plants"
+category = "jeunes-plants"
+symptom = "Jeunes laitues ou haricots sectionnés ou dévorés la nuit avec traces argentées brillantes"
+kind = "ravageur"
+kind_label = "Ravageur (mollusque)"
+diagnosis = "Attaque de limaces"
+cause = "Printemps humide, semis fragiles trop jeunes et paillis collé contre les tiges offrant un refuge humide."
+action_now = "Dégagez le paillis de 5 cm autour des jeunes plants, arrosez uniquement le matin, ramassez à la lampe frontale après la pluie (ou phosphate ferrique bio en dernier recours)."
+prevention = "Repiquez des plants déjà vigoureux en godets (4–5 feuilles) et favorisez les carabes, hérissons et orvets grâce aux bordures vivantes."
+chapter_slug = "plan-potager-associations-vivaces"
+chapter_number = "5.2"
+
+[[cases]]
+id = "montaison-laitue"
+category = "jeunes-plants"
+symptom = "Laitue, épinard ou radis qui forme soudain une haute tige florale et devient amer"
+kind = "physiologique"
+kind_label = "Cycle naturel (0 microbe)"
+diagnosis = "Montaison précoce"
+cause = "Jours longs (> 14 h), coup de chaud (> 25–28 °C) ou manque d'eau déclenchant la reproduction de survie."
+action_now = "Récoltez avant amertume ou laissez 2 beaux pieds fleurir pour nourrir les auxiliaires et récolter vos propres graines reproductibles."
+prevention = "Semez épinards et radis au frais (printemps/automne), choisissez des batavias d'été et gardez les racines fraîches sous paillis."
+chapter_slug = "maladies-et-diagnostics"
+chapter_number = "7.2"
+
+# ---------- ANIMAUX & INSECTES ----------
+
+[[cases]]
+id = "larve-coccinelle"
+category = "animaux"
+symptom = "Petite larve gris-bleu à 6 pattes avec points orange, en forme de « mini-alligator » près des pucerons"
+kind = "allie"
+kind_label = "Allié précieux — Ne pas toucher !"
+diagnosis = "Larve de coccinelle"
+cause = "Elle est venue pondre au cœur des pucerons : chaque larve dévore jusqu'à 100 pucerons par jour !"
+action_now = "Ne pulvérisez RIEN (même pas du savon noir, qui tue les larves). Laissez-la travailler 10 à 15 jours."
+prevention = "Gardez des bordures fleuries (bourrache, souci, phacélie) et tolérez les premiers pucerons au printemps pour nourrir les auxiliaires."
+chapter_slug = "auxiliaires-et-prevention"
+chapter_number = "7.1"
+
+[[cases]]
+id = "pucerons-jeunes-pousses"
+category = "animaux"
+symptom = "Petits insectes verts ou noirs agglutinés sur les jeunes pousses tendres (fèves, haricots, tomates), souvent visités par des fourmis"
+kind = "ravageur"
+kind_label = "Ravageur (à réguler doucement)"
+diagnosis = "Colonie de pucerons"
+cause = "Reproduction rapide par parthénogenèse au printemps, souvent favorisée par un excès d'azote tendre."
+action_now = "Attendez 10–15 jours l'arrivée des coccinelles et syrphes ! Si le plant souffre vraiment, délogez-les simplement au jet d'eau frais ou pincez l'extrémité des fèves."
+prevention = "Évitez les excès d'engrais azotés et plantez des fleurs ombellifères/soucis en bout de planche pour les syrphes et chrysopes."
+chapter_slug = "auxiliaires-et-prevention"
+chapter_number = "7.1"
+
+[[cases]]
+id = "carabe-syrphe"
+category = "animaux"
+symptom = "Gros scarabée vert-doré courant vite au sol, OU petite mouche rayée jaune/noir qui fait du vol stationnaire"
+kind = "allie"
+kind_label = "Alliés précieux — Ne pas toucher !"
+diagnosis = "Carabe doré (mangeur de limaces) ou Syrphe (pollinisateur & mangeur de pucerons)"
+cause = "Le carabe chasse limaces et chenilles dans le paillis ; la larve du syrphe dévore des centaines de pucerons."
+action_now = "Accueillez-les avec joie : zéro pesticide, même bio, et laissez-leur des abris (paillis, pierres plates, fleurs)."
+prevention = "Maintenez des planches paillées non retournées et des bandes fleuries toute la saison."
+chapter_slug = "auxiliaires-et-prevention"
+chapter_number = "7.1"
+
+[[cases]]
+id = "chenilles-choux"
+category = "animaux"
+symptom = "Feuilles de choux dévorées en dentelle avec chenilles vertes ou jaune-noir et petits œufs jaunes sous les feuilles"
+kind = "ravageur"
+kind_label = "Ravageur (lépidoptère)"
+diagnosis = "Chenilles de la piéride du chou"
+cause = "Le papillon blanc (piéride) pond sous les feuilles des Brassicacées non protégées."
+action_now = "Écrasez les grappes d'œufs jaunes sous les feuilles et retirez les chenilles à la main (gants si besoin)."
+prevention = "L'arme absolue en bio manuel : un filet anti-insectes sur arceaux posé dès le jour du repiquage des choux !"
+chapter_slug = "auxiliaires-et-prevention"
+chapter_number = "7.1"

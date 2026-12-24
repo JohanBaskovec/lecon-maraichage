@@ -195,6 +195,7 @@ pub fn build_router(state: AppState) -> Router {
         .route("/cours/{slug}", get(routes::pages::chapter))
         .route("/glossaire", get(routes::pages::glossary))
         .route("/legumes", get(routes::pages::crops))
+        .route("/diagnostic", get(routes::pages::diagnostic))
         .route("/fiches", get(routes::pages::sheets))
         .route("/carnet", get(routes::pages::dashboard))
         .route("/compte", get(routes::pages::auth_page))

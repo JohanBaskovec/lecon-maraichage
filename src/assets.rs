@@ -16,6 +16,46 @@ pub struct AssetQuery {
     pub v: Option<String>,
 }
 
+struct StyleBundle {
+    bytes: Vec<u8>,
+    sha256: [u8; 32],
+}
+
+/// Concatenates modular `static/css/parts/*.css` files in sorted order once into a single
+/// cached stylesheet served at `/static/css/style.css` (1 HTTP request, zero bundler needed).
+fn style_bundle() -> &'static StyleBundle {
+    static BUNDLE: OnceLock<StyleBundle> = OnceLock::new();
+    BUNDLE.get_or_init(|| {
+        let mut part_keys: Vec<String> = StaticAssets::iter()
+            .filter_map(|p| {
+                let s = p.as_ref();
+                if s.starts_with("css/parts/") && s.ends_with(".css") {
+                    Some(s.to_string())
+                } else {
+                    None
+                }
+            })
+            .collect();
+        part_keys.sort();
+
+        let mut bytes = Vec::new();
+        for key in part_keys {
+            if let Some(f) = StaticAssets::get(&key) {
+                bytes.extend_from_slice(&f.data);
+                if !bytes.ends_with(b"\n") {
+                    bytes.push(b'\n');
+                }
+            }
+        }
+        let mut hasher = Sha256::new();
+        hasher.update(&bytes);
+        let digest = hasher.finalize();
+        let mut sha256 = [0u8; 32];
+        sha256.copy_from_slice(&digest);
+        StyleBundle { bytes, sha256 }
+    })
+}
+
 fn short_hash(hash: &[u8; 32]) -> String {
     format!(
         "{:02x}{:02x}{:02x}{:02x}",
@@ -33,6 +73,10 @@ fn etag_from_hash(hash: &[u8; 32]) -> String {
 /// Returns `/static/<path>?v=<8hex>` for cache-busted immutable asset loading.
 pub fn asset_url(path: &str) -> String {
     let clean = path.trim_start_matches('/');
+    if clean == "css/style.css" {
+        let v = short_hash(&style_bundle().sha256);
+        return format!("/static/css/style.css?v={v}");
+    }
     match StaticAssets::get(clean) {
         Some(file) => {
             let v = short_hash(&file.metadata.sha256_hash());
@@ -43,7 +87,8 @@ pub fn asset_url(path: &str) -> String {
 }
 
 pub fn asset_exists(path: &str) -> bool {
-    StaticAssets::get(path.trim_start_matches('/')).is_some()
+    let clean = path.trim_start_matches('/');
+    clean == "css/style.css" || StaticAssets::get(clean).is_some()
 }
 
 pub fn all_img_webp_files() -> Vec<String> {
@@ -147,6 +192,43 @@ fn parse_webp_dimensions(data: &[u8]) -> Option<(u32, u32)> {
     }
 }
 
+fn build_asset_response(
+    bytes: Vec<u8>,
+    hash: &[u8; 32],
+    mime: &str,
+    cache_control: &'static str,
+    req_headers: &HeaderMap,
+) -> Response {
+    let etag = etag_from_hash(hash);
+    if if_none_match_matches(req_headers, &etag) {
+        let mut resp = Response::new(axum::body::Body::empty());
+        *resp.status_mut() = StatusCode::NOT_MODIFIED;
+        if let Ok(et) = HeaderValue::from_str(&etag) {
+            resp.headers_mut().insert(header::ETAG, et);
+        }
+        resp.headers_mut().insert(
+            header::CACHE_CONTROL,
+            HeaderValue::from_static(cache_control),
+        );
+        return resp;
+    }
+
+    let mut resp = Response::new(axum::body::Body::from(bytes));
+    *resp.status_mut() = StatusCode::OK;
+    let headers = resp.headers_mut();
+    if let Ok(ct) = HeaderValue::from_str(mime) {
+        headers.insert(header::CONTENT_TYPE, ct);
+    }
+    if let Ok(et) = HeaderValue::from_str(&etag) {
+        headers.insert(header::ETAG, et);
+    }
+    headers.insert(
+        header::CACHE_CONTROL,
+        HeaderValue::from_static(cache_control),
+    );
+    resp
+}
+
 /// Serves embedded static assets (CSS, JS, WebP illustrations, WOFF2 fonts) directly from the binary.
 pub async fn serve_static(
     Path(path): Path<String>,
@@ -154,10 +236,26 @@ pub async fn serve_static(
     req_headers: HeaderMap,
 ) -> Response {
     let clean = path.trim_start_matches('/');
+    if clean == "css/style.css" {
+        let bundle = style_bundle();
+        let fingerprint = short_hash(&bundle.sha256);
+        let cache_control = if query.v.as_deref() == Some(fingerprint.as_str()) {
+            "public, max-age=31536000, immutable"
+        } else {
+            "public, no-cache"
+        };
+        return build_asset_response(
+            bundle.bytes.clone(),
+            &bundle.sha256,
+            "text/css; charset=utf-8",
+            cache_control,
+            &req_headers,
+        );
+    }
+
     match StaticAssets::get(clean) {
         Some(content) => {
             let hash = content.metadata.sha256_hash();
-            let etag = etag_from_hash(&hash);
             let fingerprint = short_hash(&hash);
             let has_matching_version = query.v.as_deref() == Some(fingerprint.as_str());
 
@@ -169,34 +267,14 @@ pub async fn serve_static(
                 "public, no-cache"
             };
 
-            if if_none_match_matches(&req_headers, &etag) {
-                let mut resp = Response::new(axum::body::Body::empty());
-                *resp.status_mut() = StatusCode::NOT_MODIFIED;
-                if let Ok(et) = HeaderValue::from_str(&etag) {
-                    resp.headers_mut().insert(header::ETAG, et);
-                }
-                resp.headers_mut().insert(
-                    header::CACHE_CONTROL,
-                    HeaderValue::from_static(cache_control),
-                );
-                return resp;
-            }
-
             let mime = mime_guess::from_path(clean).first_or_octet_stream();
-            let mut resp = Response::new(axum::body::Body::from(content.data));
-            *resp.status_mut() = StatusCode::OK;
-            let headers = resp.headers_mut();
-            if let Ok(ct) = HeaderValue::from_str(mime.as_ref()) {
-                headers.insert(header::CONTENT_TYPE, ct);
-            }
-            if let Ok(et) = HeaderValue::from_str(&etag) {
-                headers.insert(header::ETAG, et);
-            }
-            headers.insert(
-                header::CACHE_CONTROL,
-                HeaderValue::from_static(cache_control),
-            );
-            resp
+            build_asset_response(
+                content.data.into_owned(),
+                &hash,
+                mime.as_ref(),
+                cache_control,
+                &req_headers,
+            )
         }
         None => (StatusCode::NOT_FOUND, "Ressource introuvable").into_response(),
     }
@@ -205,33 +283,14 @@ pub async fn serve_static(
 pub async fn serve_favicon(req_headers: HeaderMap) -> Response {
     match StaticAssets::get("favicon.svg") {
         Some(content) => {
-            let etag = etag_from_hash(&content.metadata.sha256_hash());
-            if if_none_match_matches(&req_headers, &etag) {
-                let mut resp = Response::new(axum::body::Body::empty());
-                *resp.status_mut() = StatusCode::NOT_MODIFIED;
-                if let Ok(et) = HeaderValue::from_str(&etag) {
-                    resp.headers_mut().insert(header::ETAG, et);
-                }
-                resp.headers_mut().insert(
-                    header::CACHE_CONTROL,
-                    HeaderValue::from_static("public, max-age=604800"),
-                );
-                return resp;
-            }
-            let mut resp = Response::new(axum::body::Body::from(content.data));
-            *resp.status_mut() = StatusCode::OK;
-            resp.headers_mut().insert(
-                header::CONTENT_TYPE,
-                HeaderValue::from_static("image/svg+xml"),
-            );
-            if let Ok(et) = HeaderValue::from_str(&etag) {
-                resp.headers_mut().insert(header::ETAG, et);
-            }
-            resp.headers_mut().insert(
-                header::CACHE_CONTROL,
-                HeaderValue::from_static("public, max-age=604800"),
-            );
-            resp
+            let hash = content.metadata.sha256_hash();
+            build_asset_response(
+                content.data.into_owned(),
+                &hash,
+                "image/svg+xml",
+                "public, max-age=604800",
+                &req_headers,
+            )
         }
         None => StatusCode::NO_CONTENT.into_response(),
     }
@@ -242,7 +301,7 @@ pub async fn serve_manifest() -> Response {
     let manifest = serde_json::json!({
         "name": "L'Atelier du Sol Vivant",
         "short_name": "Sol Vivant",
-        "description": "Cours complet de maraîchage biologique à la main, fiches mémo, répertoire de légumes et ateliers pratiques.",
+        "description": "Cours complet de maraîchage biologique à la main, fiches mémo, répertoire de légumes, diagnostic SOS et ateliers pratiques.",
         "start_url": "/",
         "scope": "/",
         "display": "standalone",
@@ -272,7 +331,7 @@ pub async fn serve_manifest() -> Response {
     resp
 }
 
-/// Lightweight Service Worker served from root `/` to cache memo sheets, glossary, crops, and visited chapters offline.
+/// Lightweight Service Worker served from root `/` to cache memo sheets, glossary, crops, diagnostic, and visited chapters offline.
 pub async fn serve_sw() -> Response {
     let version = assets_build_version();
     let precache = serde_json::to_string(&[
@@ -280,6 +339,7 @@ pub async fn serve_sw() -> Response {
         "/fiches",
         "/glossaire",
         "/legumes",
+        "/diagnostic",
         &asset_url("css/fonts.css"),
         &asset_url("css/style.css"),
         &asset_url("css/print.css"),

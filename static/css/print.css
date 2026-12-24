@@ -14,6 +14,8 @@
 .quiz-section,
 .chapter-completion-bar,
 .chapter-pager,
+.back-to-top-btn,
+.backup-bar,
 .zoom-hint,
 .search-backdrop,
 .glossary-popover,
@@ -41,10 +43,16 @@ body {
   width: 100%;
 }
 
+.sheet-crop-link {
+  color: inherit;
+  text-decoration: none;
+}
+
 .sheet-card,
 .crop-card,
 .garden-profile-card,
-.saved-plan-box {
+.saved-plan-box,
+.bed-calc-box {
   break-inside: avoid;
   page-break-inside: avoid;
   box-shadow: none;

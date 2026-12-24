@@ -1,4 +1,4 @@
-import { escapeHtml, recordQuizAttempt } from "./app.js";
+import { escapeHtml, recordQuizAttempt, setChapterRead } from "./app.js";
 
 function deterministicShuffle(steps) {
   // Reorder steps predictably so they never start already solved.
@@ -316,11 +316,60 @@ function mountQuiz() {
 
       if (summaryEl) {
         const perfect = score === total;
+        const readBtn = document.getElementById("toggle-read-btn");
+        const alreadyRead = readBtn?.dataset.completed === "true";
+        const nextLink = document.querySelector(".chapter-pager .pager-next");
+        const nextHref = nextLink?.getAttribute("href") || "";
+        const nextIsChapter = nextHref.startsWith("/cours/");
+        const nextTitle = nextLink?.querySelector("strong")?.textContent?.trim() || "";
+
+        let actionRowHtml = "";
+        if (!alreadyRead) {
+          const ctaLabel = nextIsChapter
+            ? "✓ Marquer comme lu & chapitre suivant →"
+            : "✓ Marquer ce chapitre comme lu";
+          actionRowHtml = `<div class="quiz-next-row"><button type="button" class="btn btn-primary btn-sm" id="quiz-mark-next-btn">${escapeHtml(
+            ctaLabel
+          )}</button></div>`;
+        } else if (nextHref) {
+          actionRowHtml = `<div class="quiz-next-row"><a class="btn btn-primary btn-sm" href="${escapeHtml(
+            nextHref
+          )}">${nextIsChapter ? `Chapitre suivant : ${escapeHtml(nextTitle)} →` : "Ouvrir mon carnet de bord →"}</a></div>`;
+        }
+
         summaryEl.hidden = false;
         summaryEl.className = `quiz-result-banner ${perfect ? "" : "needs-review"}`;
-        summaryEl.innerHTML = perfect
-          ? `<strong>Score parfait : ${score} / ${total} !</strong> Toutes les notions clés de ce chapitre sont acquises.`
-          : `<strong>Résultat : ${score} / ${total}.</strong> Relisez les explications ci-dessus — les questions à consolider sont enregistrées dans votre <a href="/carnet">Carnet de bord</a>.`;
+        summaryEl.innerHTML =
+          (perfect
+            ? `<strong>Score parfait : ${score} / ${total} !</strong> Toutes les notions clés de ce chapitre sont acquises.`
+            : `<strong>Résultat : ${score} / ${total}.</strong> Relisez les explications ci-dessus — les questions à consolider sont enregistrées dans votre <a href="/carnet">Carnet de bord</a>.`) +
+          actionRowHtml;
+
+        const markNextBtn = summaryEl.querySelector("#quiz-mark-next-btn");
+        markNextBtn?.addEventListener("click", async () => {
+          markNextBtn.disabled = true;
+          try {
+            await setChapterRead(chapterSlug, true);
+            if (readBtn) {
+              readBtn.dataset.completed = "true";
+              readBtn.textContent = "✓ Chapitre lu";
+              readBtn.classList.add("btn-completed");
+              readBtn.classList.remove("btn-primary");
+            }
+            const tocStatus = document.getElementById("toc-read-status");
+            if (tocStatus) tocStatus.textContent = "✓ Chapitre marqué comme lu";
+            const hint = document.getElementById("completion-hint");
+            if (hint) hint.textContent = "Bravo ! Ce chapitre est enregistré dans votre carnet de bord.";
+
+            if (nextIsChapter && nextHref) {
+              window.location.href = nextHref;
+            } else {
+              markNextBtn.textContent = "✓ Chapitre marqué comme lu";
+            }
+          } catch {
+            markNextBtn.disabled = false;
+          }
+        });
       }
 
       const tocScore = document.getElementById("toc-quiz-score");

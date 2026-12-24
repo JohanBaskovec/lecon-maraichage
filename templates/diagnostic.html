@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section diagnostic-page" id="diagnostic-root">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">SOS Potager • Arbre de diagnostic terrain</p>
+      <h1>Identifier un problème (ou un allié) au jardin</h1>
+      <p class="section-desc">
+        Choisissez ce que vous observez — feuille, fruit, jeune plant ou insecte — pour distinguer en quelques secondes une maladie, un ravageur, un trouble d'arrosage ou un auxiliaire précieux.
+      </p>
+    </header>
+
+    <div class="diag-step-grid" role="group" aria-label="Étape 1 : où observez-vous le symptôme ?">
+      {% for cat in categories %}
+      <button type="button" class="diag-cat-card" data-diag-cat="{{ cat.id }}" aria-pressed="false">
+        <span class="diag-cat-icon" aria-hidden="true">{{ cat.icon }}</span>
+        <strong>{{ cat.label }}</strong>
+        <span>{{ cat.summary }}</span>
+      </button>
+      {% endfor %}
+    </div>
+
+    <div class="glossary-toolbar diag-toolbar">
+      <label class="glossary-search-wrap">
+        <span class="sr-only">Rechercher un symptôme, un légume ou un ravageur</span>
+        <input id="diag-search" class="glossary-search" type="search" placeholder="Filtrer par symptôme ou légume (ex. mildiou, tache, cul noir, limace, puceron…)" autocomplete="off">
+      </label>
+      <div class="choice-pills" role="group" aria-label="Filtrer par nature">
+        <button type="button" class="pill-btn is-active" data-diag-kind="all" aria-pressed="true">Tous ({{ cases.len() }})</button>
+        <button type="button" class="pill-btn" data-diag-kind="maladie" aria-pressed="false">Maladies</button>
+        <button type="button" class="pill-btn" data-diag-kind="ravageur" aria-pressed="false">Ravageurs</button>
+        <button type="button" class="pill-btn" data-diag-kind="physiologique" aria-pressed="false">Physiologiques</button>
+        <button type="button" class="pill-btn" data-diag-kind="allie" aria-pressed="false">Alliés à protéger</button>
+      </div>
+    </div>
+
+    <div class="diag-status-row">
+      <p class="glossary-count" id="diag-count">{{ cases.len() }} fiches de diagnostic</p>
+      <button type="button" class="btn-link" id="diag-reset-btn" hidden>Réinitialiser les filtres</button>
+    </div>
+
+    <div class="diag-cases-grid" id="diag-cases-grid">
+      {% for c in cases %}
+      <article
+        class="diag-card kind-{{ c.kind }}"
+        id="cas-{{ c.id }}"
+        data-diag-cat="{{ c.category }}"
+        data-diag-kind="{{ c.kind }}"
+        data-diag-text="{{ c.symptom }} {{ c.diagnosis }} {{ c.cause }} {{ c.action_now }} {{ c.prevention }} {{ c.kind_label }}"
+      >
+        <div class="diag-card-top">
+          <span class="diag-badge kind-{{ c.kind }}">{{ c.kind_label }}</span>
+          <a class="diag-ch-link" href="/cours/{{ c.chapter_slug }}">Ch. {{ c.chapter_number }} →</a>
+        </div>
+        <p class="diag-symptom"><strong>Symptôme :</strong> {{ c.symptom }}</p>
+        <h3>{{ c.diagnosis }}</h3>
+        <dl class="diag-dl">
+          <div>
+            <dt>Cause probable</dt>
+            <dd>{{ c.cause }}</dd>
+          </div>
+          <div class="diag-action-row">
+            <dt>Geste immédiat en bio</dt>
+            <dd>{{ c.action_now }}</dd>
+          </div>
+          <div>
+            <dt>Prévention durable</dt>
+            <dd>{{ c.prevention }}</dd>
+          </div>
+        </dl>
+      </article>
+      {% endfor %}
+    </div>
+
+    <p class="empty-state" id="diag-empty" hidden>Aucune fiche ne correspond à cette combinaison. Essayez un mot plus simple ou réinitialisez les filtres.</p>
+
+    <aside class="diag-footer-callout">
+      <p><strong>Réflexe d'or en maraîchage biologique :</strong> avant d'intervenir, vérifiez toujours s'il n'y a pas d'auxiliaires sur place (larves de coccinelles, syrphes, chrysopes) et si un simple réglage d'arrosage, d'aération ou de paillage ne résout pas la cause racine.</p>
+      <a class="btn btn-secondary btn-sm" href="/fiches#fiche-5">Ouvrir la fiche imprimable « Diagnostic »</a>
+    </aside>
+  </div>
+</section>
+{% endblock %}

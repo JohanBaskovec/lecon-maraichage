@@ -77,6 +77,8 @@ pub struct RegisterRequest {
     pub password: String,
     #[serde(default)]
     pub local_progress: Option<SyncPayload>,
+    #[serde(default)]
+    pub garden_profile: Option<crate::db::GardenProfile>,
 }
 
 #[derive(Deserialize)]
@@ -85,6 +87,8 @@ pub struct LoginRequest {
     pub password: String,
     #[serde(default)]
     pub local_progress: Option<SyncPayload>,
+    #[serde(default)]
+    pub garden_profile: Option<crate::db::GardenProfile>,
 }
 
 pub async fn register(
@@ -160,6 +164,12 @@ pub async fn register(
             .await
         {
             tracing::error!("merge_local_progress error on register: {e}");
+            synced = false;
+        }
+    }
+    if let Some(gp) = req.garden_profile {
+        if let Err(e) = state.db.merge_garden_profile_async(user.id, gp).await {
+            tracing::error!("merge_garden_profile error on register: {e}");
             synced = false;
         }
     }
@@ -264,6 +274,12 @@ pub async fn login(
             .await
         {
             tracing::error!("merge_local_progress error on login: {e}");
+            synced = false;
+        }
+    }
+    if let Some(gp) = req.garden_profile {
+        if let Err(e) = state.db.merge_garden_profile_async(user.id, gp).await {
+            tracing::error!("merge_garden_profile error on login: {e}");
             synced = false;
         }
     }

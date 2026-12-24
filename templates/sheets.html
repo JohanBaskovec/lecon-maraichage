@@ -62,17 +62,16 @@
               </tr>
             </thead>
             <tbody>
-              <tr><td><strong>Laitue</strong></td><td>Direct ou godets (lumière !)</td><td>1–2 mm</td><td>6 °C / 15–18 °C (stop &gt; 24 °C)</td><td>5–8 j</td><td>25–30 cm</td></tr>
-              <tr><td><strong>Carotte</strong></td><td>Direct (+ faux-semis)</td><td>5 mm</td><td>7 °C / 18–22 °C</td><td>14–21 j</td><td>3–5 cm (éclaircir le soir)</td></tr>
-              <tr><td><strong>Radis</strong></td><td>Direct (hors canicule)</td><td>10 mm</td><td>5 °C / 15–18 °C</td><td>3–5 j</td><td>3–4 cm</td></tr>
-              <tr><td><strong>Épinard</strong></td><td>Direct (printemps / automne)</td><td>10–15 mm</td><td>5 °C / 15–18 °C</td><td>7–12 j</td><td>8–12 cm</td></tr>
-              <tr><td><strong>Mâche</strong></td><td>Direct (fin août – sept.)</td><td>5–10 mm</td><td>5 °C / 12–18 °C</td><td>8–14 j</td><td>5–8 cm</td></tr>
-              <tr><td><strong>Betterave</strong></td><td>Direct (glomérule)</td><td>15–20 mm</td><td>8 °C / 18–22 °C</td><td>8–12 j</td><td>10–12 cm (éclaircir !)</td></tr>
-              <tr><td><strong>Petit pois</strong></td><td>Direct dès mars</td><td>25–30 mm</td><td>4–5 °C / 15–18 °C</td><td>8–12 j</td><td>4–5 cm sur le rang</td></tr>
-              <tr><td><strong>Haricot nain</strong></td><td>Direct après gelées</td><td>25–30 mm</td><td>12–15 °C / 22–25 °C</td><td>7–10 j</td><td>6–8 cm sur le rang</td></tr>
-              <tr><td><strong>Courgette</strong></td><td>Godet individuel ou direct</td><td>20–30 mm</td><td>15 °C / 22–26 °C</td><td>6–10 j</td><td>90–100 cm</td></tr>
-              <tr><td><strong>Courge coureuse</strong></td><td>Godet individuel ou direct</td><td>20–30 mm</td><td>15 °C / 22–26 °C</td><td>6–10 j</td><td>120–150 cm</td></tr>
-              <tr><td><strong>Tomate</strong></td><td>Godet au chaud (mars–avr.)</td><td>5 mm</td><td>12 °C / 20–24 °C</td><td>6–10 j</td><td>60–70 cm au jardin</td></tr>
+              {% for c in crops %}
+              <tr>
+                <td><strong><a href="/legumes#legume-{{ c.slug }}" class="sheet-crop-link">{{ c.name }}</a></strong></td>
+                <td>{{ c.mode }}</td>
+                <td>{{ c.depth_mm }}</td>
+                <td>{{ c.temp_soil }}</td>
+                <td>{{ c.germination_days }}</td>
+                <td>{{ c.spacing }}</td>
+              </tr>
+              {% endfor %}
             </tbody>
           </table>
         </div>

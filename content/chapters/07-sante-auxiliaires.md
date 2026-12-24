@@ -68,7 +68,7 @@ Plutôt que de pulvériser quoi que ce soit, les maraîchers bio professionnels 
 :::terrain Prévenir le mildiou sans produit miracle
 Les grandes maladies cryptogamiques — dont le **mildiou** (*Phytophthora infestans*, un **oomycète** et non un vrai champignon, redoutable sur tomate et pomme de terre), l'**alternariose** ou l'**oïdium** sur courgette — ne se guérissent presque jamais une fois installées : **elles se préviennent**. Votre bouclier de base en 4 points :
 1. **Espacez bien vos plants** (60–70 cm entre tomates) pour que le vent sèche les feuilles en quelques minutes après la rosée.
-2. **Arrosez toujours au pied**, jamais sur le feuillage (chapitre 6.1).
+2. **Arrosez toujours au pied**, jamais sur le feuillage ([chapitre 6.1](/cours/pailler-et-arroser)).
 3. **Paillez le sol** pour éviter que la pluie ne projette des éclaboussures de terre chargées de spores sur les feuilles basses.
 4. **Respectez les rotations sur 4 ans**, éliminez les repousses de pommes de terre oubliées et retirez dès l'apparition toute feuille basse jaunie qui touche le sol.
 :::
@@ -79,4 +79,4 @@ Saurez-vous garder votre sang-froid au jardin ? Six situations concrètes d'obse
 
 {{widget:ami-ou-ravageur|Atelier interactif : reconnaître ses alliés et adopter le bon réflexe bio}}
 
-Maintenant que les insectes auxiliaires et ravageurs n'ont plus de secrets pour vous, passons dans le **chapitre 7.2** à l'autre grand pilier de la santé au potager : **savoir diagnostiquer les maladies cryptogamiques (mildiou, oïdium, alternariose) et les troubles physiologiques** (comme le « cul noir » de la tomate), et appliquer une vraie prophylaxie biologique !
+Maintenant que les insectes auxiliaires et ravageurs n'ont plus de secrets pour vous, passons dans le **[chapitre 7.2](/cours/maladies-et-diagnostics)** à l'autre grand pilier de la santé au potager : **savoir diagnostiquer les maladies cryptogamiques (mildiou, oïdium, alternariose) et les troubles physiologiques** (comme le « cul noir » de la tomate), et appliquer une vraie prophylaxie biologique !

@@ -4,7 +4,7 @@ Quand un premier semis échoue, ce n'est presque jamais « la faute des graines 
 
 ## Toutes les graines ne se ressemblent pas
 
-Avant d'ouvrir votre sillon, regardez attentivement la taille et la forme de vos graines. Comme vous l'avez découvert au chapitre 1.2, la taille d'une graine vous indique immédiatement **la quantité de carburant contenue dans ses réserves (cotylédons ou albumen)** — et donc la profondeur maximale qu'elle peut traverser !
+Avant d'ouvrir votre sillon, regardez attentivement la taille et la forme de vos graines. Comme vous l'avez découvert au [chapitre 1.2](/cours/comment-pousse-une-plante), la taille d'une graine vous indique immédiatement **la quantité de carburant contenue dans ses réserves (cotylédons ou albumen)** — et donc la profondeur maximale qu'elle peut traverser !
 
 {{figure:graines-comparaison-taille.webp|Planche 1 — Six graines potagères classées par taille réelle relative, de gauche à droite : laitue (très fine), carotte (striée), radis (ronde), betterave (glomérule contenant en réalité 2 à 4 graines soudées !), haricot nain (réniforme) et courge (plate et large).|Planche naturaliste montrant six variétés de graines potagères alignées de la plus petite à la plus grosse}}
 

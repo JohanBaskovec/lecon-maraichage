@@ -979,4 +979,69 @@ impl Db {
         self.run(move |db| db.upsert_garden_profile(user_id, &profile))
             .await
     }
+
+    /// Merges anonymous local garden profile into an account on register/login without overwriting
+    /// existing non-empty server fields.
+    pub fn merge_garden_profile(
+        &self,
+        user_id: i64,
+        incoming: &GardenProfile,
+    ) -> Result<GardenProfile, String> {
+        let existing = self.get_garden_profile(user_id)?;
+        let merged = GardenProfile {
+            soil_type: if !existing.soil_type.is_empty() {
+                existing.soil_type
+            } else {
+                incoming.soil_type.clone()
+            },
+            climate_zone: if existing.updated_at.is_empty() && !incoming.climate_zone.is_empty() {
+                incoming.climate_zone.clone()
+            } else if !existing.climate_zone.is_empty() {
+                existing.climate_zone
+            } else {
+                incoming.climate_zone.clone()
+            },
+            bed_count: if existing.updated_at.is_empty() && incoming.bed_count > 0 {
+                incoming.bed_count
+            } else {
+                existing.bed_count
+            },
+            bed_length_m: if existing.updated_at.is_empty() && incoming.bed_length_m > 0.0 {
+                incoming.bed_length_m
+            } else {
+                existing.bed_length_m
+            },
+            rotation_grid_json: if !existing.rotation_grid_json.is_empty() {
+                existing.rotation_grid_json
+            } else {
+                incoming.rotation_grid_json.clone()
+            },
+            season_plan_json: if !existing.season_plan_json.is_empty() {
+                existing.season_plan_json
+            } else {
+                incoming.season_plan_json.clone()
+            },
+            garden_plan_json: if !existing.garden_plan_json.is_empty() {
+                existing.garden_plan_json
+            } else {
+                incoming.garden_plan_json.clone()
+            },
+            notes: if !existing.notes.is_empty() {
+                existing.notes
+            } else {
+                incoming.notes.clone()
+            },
+            updated_at: existing.updated_at,
+        };
+        self.upsert_garden_profile(user_id, &merged)
+    }
+
+    pub async fn merge_garden_profile_async(
+        &self,
+        user_id: i64,
+        incoming: GardenProfile,
+    ) -> Result<GardenProfile, String> {
+        self.run(move |db| db.merge_garden_profile(user_id, &incoming))
+            .await
+    }
 }

@@ -14,7 +14,7 @@ Regardez une forêt en plein mois d'août : personne ne l'arrose jamais, et pour
 
 ## Les 4 grands paillis du maraîcher bio (et leur rapport C/N)
 
-Tous les paillis ne se comportent pas pareil ! Exactement comme au tas de compost (chapitre 3.1), leur **rapport Carbone / Azote (`C/N`)** détermine leur vitesse de décomposition et les légumes qu'ils préfèrent :
+Tous les paillis ne se comportent pas pareil ! Exactement comme au tas de compost ([chapitre 3.1](/cours/tracer-une-planche)), leur **rapport Carbone / Azote (C/N)** détermine leur vitesse de décomposition et les légumes qu'ils préfèrent :
 
 {{figure:quatre-paillis-planche.webp|Planche 1 — Les quatre grands paillis structurants du maraîcher bio, de gauche à droite : paille de céréales dorée, foin de prairie équilibré, feuilles mortes d'automne et broyat de bois raméal fragmenté (BRF).|Planche aquarelle naturaliste présentant quatre paillis organiques : paille, foin, feuilles mortes et broyat de bois BRF}}
 
@@ -63,4 +63,4 @@ La canicule arrive (32 °C pendant une semaine) ! Choisissez votre **couverture 
 
 {{widget:simulateur-arrosage|Simulateur interactif : paillage et arrosage en plein été}}
 
-Maintenant que vous savez garder vos planches fraîches et vos racines profondes, découvrons dans le **chapitre 6.2** les grands gestes d'entretien qui démultiplient vos récoltes tout en économisant encore de l'eau : **tuteurage, taille raisonnée, buttage et irrigation gravitaire** (oyas et goutte-à-goutte basse pression).
+Maintenant que vous savez garder vos planches fraîches et vos racines profondes, découvrons dans le **[chapitre 6.2](/cours/tuteurage-taille-irrigation)** les grands gestes d'entretien qui démultiplient vos récoltes tout en économisant encore de l'eau : **tuteurage, taille raisonnée, buttage et irrigation gravitaire** (oyas et goutte-à-goutte basse pression).
