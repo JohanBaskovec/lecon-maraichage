@@ -31,6 +31,8 @@ Lorsque vous cultivez 15 m² pour le plaisir, le test du bocal et l'observation 
 
 Prélevez **10 à 15 carottes de terre** sur les 20 premiers centimètres en zigzag sur la parcelle, mélangez-les dans un seau propre et envoyez 500 g au laboratoire. À réception du rapport, concentrez-vous sur **quatre chiffres essentiels** :
 
+{{figure:analyse-sol-prelevement-tariere.webp|Planche 2 — Prélèvement d'un échantillon représentatif pour analyse de sol en laboratoire : tarière en inox extrayant une carotte sur 20 cm, seau galvanisé réunissant 10 à 15 prélèvements en zigzag, sachet kraft et carnet de parcelle.|Illustration naturaliste aquarelle d'une tarière à sol prélevant une carotte de terre sur une planche potagère, avec seau galvanisé, transplantoir, sachet kraft et carnet}}
+
 {{schema:analyse-sol-labo}}
 
 ### 1) Le pH eau (acidité / alcalinité)

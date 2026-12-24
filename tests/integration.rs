@@ -906,9 +906,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (235 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (236 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 235, "expected 235 botanical WebP plates");
+    assert_eq!(all_webps.len(), 236, "expected 236 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

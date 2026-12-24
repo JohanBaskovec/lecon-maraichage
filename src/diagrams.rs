@@ -28,9 +28,9 @@ const DIAGRAMS: &[DiagramPlate] = &[
     DiagramPlate {
         id: "complexe-argilo-humique",
         file: "schema-complexe-argilo-humique.webp",
-        title: "Le complexe argilo-humique : le garde-manger magnétique du sol vivant",
-        caption: "Schéma 1.2 — Le complexe argilo-humique retient les éléments minéraux nutritifs à la portée des racines tout en formant des grumeaux aérés.",
-        alt: "Planche didactique aquarelle du complexe argilo-humique : feuillets d'argile chargés négativement reliés à l'humus par des ponts calcium (Ca²⁺), retenant potassium (K⁺), ammonium (NH₄⁺) et magnésium (Mg²⁺) à portée des poils absorbants des racines, tandis que les nitrates (NO₃⁻) sont lessivés sur sol nu.",
+        title: "Le garde-manger du sol : l'effet aimant du complexe argilo-humique",
+        caption: "Schéma 1.2 — En 3 étapes simples : règle de l'aimant (−/+ s'attirent, −/− se repoussent), éponge argile + humus retenue par le pont calcium (Ca²⁺), et lessivage des nitrates (−) sur sol nu.",
+        alt: "Planche didactique aquarelle en 3 zones : 1. Règle de l'aimant montrant que charges négatives (−) et positives (+) s'attirent tandis que deux charges négatives (−) se repoussent ; 2. L'éponge fertile où l'argile (−) et l'humus (−) reliés par des ponts calcium (Ca²⁺) retiennent les nutriments positifs (K⁺, Mg²⁺, NH₄⁺) à portée des racines d'un jeune plant ; 3. Lessivage sur sol nu où les nitrates négatifs (NO₃⁻) sont repoussés et emportés par la pluie, d'où l'intérêt de couvrir le sol de racines.",
     },
     DiagramPlate {
         id: "photosynthese-seve",

@@ -2,7 +2,7 @@
 
 Cours encyclopédique de maraîchage biologique à la main, pensé pour accompagner un lecteur **de débutant absolu jusqu'au maraîcher bio-intensif autonome**, sans aucune machine lourde.
 
-Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **57 chapitres Markdown (20 modules)**, les **57 contrôles de connaissances TOML (285 questions)**, les **60 planches didactiques aquarelles annotées**, les **57 ateliers/calculateurs JavaScript interactifs** (dont le simulateur `/defi`, le plan parcellaire rotatif sur 4 ans et le **Grand Examen Final `/examen`** avec diplôme A4 imprimable) et les **235 planches illustrées WebP** (`rust-embed`), avec base SQLite intégrée (`rusqlite`).
+Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **57 chapitres Markdown (20 modules)**, les **57 contrôles de connaissances TOML (285 questions)**, les **60 planches didactiques aquarelles annotées**, les **57 ateliers/calculateurs JavaScript interactifs** (dont le simulateur `/defi`, le plan parcellaire rotatif sur 4 ans et le **Grand Examen Final `/examen`** avec diplôme A4 imprimable) et les **236 planches illustrées WebP** (`rust-embed`), avec base SQLite intégrée (`rusqlite`).
 
 ## Lancer en local
 
