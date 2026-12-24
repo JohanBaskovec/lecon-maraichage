@@ -49,7 +49,7 @@ Savoir à quoi sert chaque minéral aide à comprendre ce que vos plantes essaie
 | **Calcium (Ca)** | Solidifie les parois des cellules végétales (le « ciment » cellulaire) | Extrémités jeunes déformées ; « cul noir » sur les tomates en cas d'arrosage irrégulier |
 | **Magnésium (Mg)** | Atome central de la molécule de **chlorophylle** | Jaunissement entre les nervures vertes sur les feuilles âgées |
 
-{{figure:carences-feuilles-comparaison.webp|Planche 3 — Lire un feuillage comme un livre ouvert (de gauche à droite) : feuille saine bien verte ; jaunissement uniforme par manque d'azote (N) ; reflets violacés par manque de phosphore (P) ; chlorose internervaire (nervures vertes sur fond jaune) typique d'un blocage de magnésium ou de fer.|Planche botanique diagnostique comparant quatre feuilles de tomate : saine, carence azote, carence phosphore et chlorose internervaire}}
+{{figure:carences-feuilles-comparaison.webp|Planche 3 — Lire un feuillage comme un livre ouvert (de gauche à droite) : feuille saine bien verte ; jaunissement uniforme par manque d'azote (N) ; reflets violacés par manque de phosphore (P) ; chlorose internervaire (nervures vertes sur fond jaune), signe d'un manque de magnésium lorsqu'elle touche les feuilles âgées du bas, ou d'un blocage de fer lorsqu'elle apparaît sur les jeunes feuilles du sommet.|Planche botanique diagnostique comparant quatre feuilles de tomate : saine, carence azote, carence phosphore et chlorose internervaire}}
 
 :::attention Attention à la fausse carence !
 Si une feuille jaunit, cela ne signifie pas forcément que le sol manque de minéraux ! Très souvent, les minéraux sont bien là, mais les racines **ne peuvent pas les absorber** parce que la terre est trop sèche, trop froide, ou au contraire noyée d'eau (asphyxie). Vérifiez toujours l'humidité et l'aération du sol avant d'ajouter quoi que ce soit.
@@ -57,7 +57,7 @@ Si une feuille jaunit, cela ne signifie pas forcément que le sol manque de min�
 
 ## De quoi est faite une graine (et comment elle germe)
 
-Une graine sèche dans son sachet semble complètement endormie — et c'est exactement le cas : elle est en **vie ralentie** (dormance), avec moins de 10 % d'eau, capable d'attendre plusieurs années le retour de conditions favorables.
+Une graine sèche dans son sachet semble complètement endormie : elle est en **quiescence** (une vie ralentie réversible, avec moins de 10 % d'eau), prête à repartir dès qu'elle retrouve eau, air et chaleur. Ce repos simple se distingue de la véritable **dormance physiologique** (que nous verrons au chapitre 3.2 sur les graines d'adventices du sol), où des verrous internes empêchent la germination même en présence d'eau tant qu'un signal précis (lumière, froid hivernal…) n'a pas levé le blocage.
 
 Pourtant, si vous ouvrez un haricot préalablement trempé une nuit dans l'eau, vous verrez à l'œil nu que la graine contient déjà **une plante miniature complète accompagnée de son sac à dos de nourriture** :
 
@@ -65,7 +65,7 @@ Pourtant, si vous ouvrez un haricot préalablement trempé une nuit dans l'eau, 
 
 1. **Le tégument** : l'enveloppe extérieure coriace qui protège l'embryon contre les chocs, la sécheresse et les champignons.
 2. **L'embryon** : la future plante déjà dessinée en trois pièces — la **radicule** (future racine), la **tigelle** (future tige) et la **gemmule** (deux minuscules premières vraies feuilles repliées).
-3. **Les cotylédons (réserves nutritives)** : gorgés d'amidon, de protéines et de lipides, ils nourrissent le bébé plant dans l'obscurité totale du sol jusqu'à ce qu'il perce la surface et déploie ses premières feuilles vertes au soleil.
+3. **Les réserves nutritives (cotylédons ou albumen)** : gorgées d'amidon, de protéines et de lipides, elles sont stockées soit dans deux gros **cotylédons** charnus (haricot, pois, courge, radis), soit dans un tissu voisin appelé **albumen** qui entoure l'embryon (carotte, tomate, poireau, oignon). Elles nourrissent le bébé plant dans l'obscurité totale du sol jusqu'à ce qu'il perce la surface et déploie ses premières feuilles vertes au soleil.
 
 {{figure:germination-graine-haricot.webp|Planche 4 — De la graine ouverte à la jeune plantule : (1) coupe montrant tégument, cotylédons et embryon ; (2) sortie de la radicule vers le bas ; (3) levée de la tigelle en crosse à travers la terre ; (4) ouverture des deux cotylédons et déploiement des premières vraies feuilles nervurées.|Planche naturaliste montrant en quatre étapes la coupe d'une graine de haricot et sa germination progressive}}
 
@@ -75,10 +75,15 @@ Pour réveiller une graine, il faut réunir **trois facteurs simultanément** �
 
 - **De l'eau** : elle entre par le minuscule *micropyle*, fait gonfler la graine (imbibition) et active les enzymes qui transforment l'amidon en sucres utilisables.
 - **De l'oxygène** : la graine respire très intensément pour germer ! Dans une terre compactée ou noyée d'eau, elle s'asphyxie et pourrit.
-- **Une température minimale** : chaque espèce a son seuil thermique (environ 4–5 °C pour les petits pois et radis, 8–10 °C pour les carottes, 15–18 °C pour les haricots et courges, 20–24 °C pour les tomates et aubergines).
+- **Une température de sol adaptée** : il faut distinguer le **seuil minimal** (en dessous duquel la graine ne démarre pas ou pourrit) de la **température optimale** (où la levée est rapide et homogène) :
+  - **Pois, radis, épinard** : min. **4–5 °C** / opt. **15–18 °C**
+  - **Carotte, laitue** : min. **7–8 °C** / opt. **18–22 °C**
+  - **Haricot, courge** : min. **12–15 °C** / opt. **22–25 °C**
+  - **Tomate** : min. **12–15 °C** / opt. **20–24 °C**
+  - **Aubergine, poivron** : min. **15–16 °C** / opt. **24–28 °C**
 
 :::retenir Pourquoi ne faut-il jamais enterrer trop profond une petite graine ?
-La taille des **cotylédons** (le « sac à dos » de carburant) est proportionnelle à la taille de la graine ! Une grosse graine de haricot ou de courge a assez d'énergie pour traverser 3 à 4 cm de terre. Une minuscule graine de laitue ou de carotte n'a qu'une infime réserve : enterrée à 4 cm, elle épuise tout son stock dans le noir et meurt avant d'atteindre la lumière. D'où la règle d'or du maraîcher : **semer à une profondeur de 2 à 3 fois l'épaisseur de la graine**.
+Le volume des **réserves nutritives** (stockées dans les cotylédons chez le haricot ou la courge, et dans l'albumen chez la carotte ou la tomate) est proportionnel à la taille de la graine ! Une grosse graine de haricot ou de courge a assez d'énergie pour traverser 3 à 4 cm de terre. Une minuscule graine de laitue ou de carotte n'a qu'une infime réserve : enterrée à 4 cm, elle épuise tout son stock dans le noir et meurt avant d'atteindre la lumière. D'où la règle d'or du maraîcher : **semer à une profondeur de 2 à 3 fois l'épaisseur de la graine**.
 :::
 
 ## Atelier interactif : faites germer et grandir un plant

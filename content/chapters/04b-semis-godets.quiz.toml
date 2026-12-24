@@ -1,15 +1,15 @@
 title = "Contrôle de connaissances — Semis en godets & endurcissage"
-intro = "Vérifiez que vous maîtrisez le choix des espèces en godets, la prévention du filage, l'arrosage par le bas et l'endurcissage avant plantation."
+intro = "Vérifiez que vous maîtrisez le choix des espèces en godets, la prévention du filage, l'endurcissage et la réussite du repiquage."
 
 [[questions]]
 kind = "choice"
 id = "god-q1"
-prompt = "Pourquoi un jeune plant de tomate semé dans un salon chaud à 22 °C loin de la fenêtre « file-t-il » en une tige longue, pâle et molle ?"
+prompt = "Pourquoi un jeune plant de tomate semé dans un salon chaud à 22 °C loin de la fenêtre « file-t-il » en une tige longue et pâle ?"
 options = [
-  "Parce qu'il a trop froid et manque d'engrais chimique",
-  "Parce que la chaleur accélère sa croissance pendant que le manque de lumière l'oblige à s'étirer désespérément vers la fenêtre",
-  "Parce que le terreau de semis contient trop de cailloux",
-  "Parce que la tomate ne peut jamais pousser en godet"
+  "Le terreau spécial semis manque d'azote dès les cinq premiers jours",
+  "La chaleur accélère sa pousse tandis que le manque de lumière l'étire",
+  "L'arrosage par le bas gorge la tige d'eau et ramollit ses cellules",
+  "Les graines de tomates germent mal au-dessus de dix-huit degrés"
 ]
 correct_index = 1
 explanation = "Le filage est causé par le déséquilibre chaleur élevée + lumière insuffisante. Dès la levée, il faut baisser la température (15–18 °C) et offrir un maximum de lumière !"
@@ -17,44 +17,44 @@ explanation = "Le filage est causé par le déséquilibre chaleur élevée + lum
 [[questions]]
 kind = "choice"
 id = "god-q2"
-prompt = "Parmi ces légumes, lequel préfère nettement le semis direct en pleine terre plutôt que le repiquage en godets ?"
+prompt = "Parmi ces légumes, lesquels préfèrent nettement le semis direct en pleine terre plutôt que l'élevage en godets ?"
 options = [
-  "La tomate",
-  "La carotte (sa racine pivotante fourche facilement si on la déplace)",
-  "La laitue",
-  "Le chou"
+  "Les tomates et les aubergines",
+  "Les laitues et les choux",
+  "Les carottes et les panais",
+  "Les poivrons et le basilic"
 ]
-correct_index = 1
-explanation = "Les légumes à longue racine pivotante (carotte, panais, radis, navet) supportent très mal le repiquage : la moindre pliure de leur radicule produit des racines fourchues."
+correct_index = 2
+explanation = "Les légumes à longue racine pivotante (carotte, panais, radis, navet) supportent très mal le repiquage : la moindre pliure ou casse de leur pointe racinaire produit des racines fourchues."
 
 [[questions]]
 kind = "boolean"
 id = "god-q3"
-prompt = "Vrai ou faux : au moment de planter une tomate au jardin, il est bénéfique d'enterrer une partie de sa tige (après avoir retiré les feuilles basses)."
+prompt = "Vrai ou faux : au moment de planter une tomate au jardin, il est bénéfique d'enterrer une partie de sa tige après avoir retiré les feuilles basses."
 answer = true
-explanation = "Vrai ! La tige de la tomate produit de vigoureuses racines adventives tout le long de la partie enterrée, ce qui la rend bien plus résistante à la sécheresse. (En revanche, pour une laitue, on laisse toujours le collet affleurer !)"
+explanation = "Vrai ! La tige de la tomate produit de vigoureuses racines adventives tout le long de la partie enterrée, ce qui la rend bien plus résistante à la sécheresse. À l'inverse, pour une laitue ou une courge, on laisse strictement le collet affleurer !"
 
 [[questions]]
 kind = "choice"
 id = "god-q4"
-prompt = "À quoi sert la semaine d'« endurcissage » avant de planter ses godets en pleine terre ?"
+prompt = "À quoi sert la semaine d'endurcissage progressif avant de repiquer ses plants de godets en pleine terre ?"
 options = [
-  "À assécher complètement les racines jusqu'à ce que les feuilles tombent",
-  "À habituer progressivement les feuilles aux rayons UV, au vent et aux écarts de température pour éviter les coups de soleil et fortifier les tiges",
-  "À faire monter la laitue en graines plus rapidement",
-  "À geler volontairement les plants de tomates"
+  "À provoquer un léger stress hydrique pour accélérer la floraison",
+  "À épuiser le terreau de semis avant d'apporter du compost mûr",
+  "À exposer les jeunes plants au gel nocturne pour les immuniser",
+  "À épaissir la cuticule face aux UV et muscler les tiges au vent"
 ]
-correct_index = 1
-explanation = "Derrière une vitre, les feuilles n'ont ni UV ni vent. Sortir les godets progressivement sur 7 jours épaissit leur cuticule protectrice et muscle les tiges."
+correct_index = 3
+explanation = "Derrière une vitre, les feuilles ne reçoivent presque pas d'UV ni de vent. Sortir les godets progressivement sur 7 jours (avec des nuits douces ≥ 10–12 °C) épaissit leur cuticule protectrice et muscle les tiges."
 
 [[questions]]
 kind = "order"
 id = "god-q5"
-prompt = "Remettez dans l'ordre les 4 grandes phases de l'élevage d'un plant de tomate en godet :"
+prompt = "Remettez dans l'ordre les 4 grandes phases de l'élevage d'un plant potager en godet jusqu'au jardin :"
 steps = [
-  "Semer dans un terreau fin pré-humidifié au chaud (20–24 °C) jusqu'à la levée",
-  "Dès la sortie des cotylédons, placer en pleine lumière fraîche (15–18 °C) et arroser par le bas",
-  "Endurcir progressivement dehors sur 7 jours (d'abord 2 h à mi-ombre, puis soleil doux et nuit)",
-  "Planter profondément la motte humide en pleine terre après les dernières gelées"
+  "Semer dans un terreau fin pré-humidifié à la bonne chaleur jusqu'à la levée",
+  "Placer en pleine lumière fraîche dès la sortie des cotylédons et arroser par le bas",
+  "Endurcir progressivement dehors sur une semaine, d'abord à mi-ombre puis au soleil doux",
+  "Planter la motte humide à la bonne profondeur selon l'espèce, borner et arroser"
 ]
-explanation = "Chaud pour germer → Frais et très lumineux pour rester trapu → Endurcissage progressif 7 jours → Plantation profonde hors gel !"
+explanation = "Chaud pour germer → Frais et très lumineux pour rester trapu (avec rempotage si plus de 4 semaines) → Endurcissage progressif 7 jours → Plantation à la profondeur adaptée à chaque espèce (profonde pour tomate/chou, collet affleurant pour laitue/courge) !"

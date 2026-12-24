@@ -1,51 +1,51 @@
 title = "Contrôle de connaissances — Planches permanentes & compost"
-intro = "Vérifiez que vous maîtrisez l'ergonomie des planches permanentes, le principe de l'occultation et la science du rapport Carbone / Azote au compost."
+intro = "Vérifiez que vous maîtrisez l'ergonomie des planches permanentes, les vrais délais de l'occultation et la science du compostage."
 
 [[questions]]
 kind = "choice"
 id = "planche-q1"
 prompt = "Pourquoi recommande-t-on une largeur de 75 à 80 cm pour une planche permanente en maraîchage manuel ?"
 options = [
-  "Parce que c'est la largeur d'un tracteur agricole",
-  "Parce qu'elle permet d'atteindre le centre des deux côtés sans jamais marcher sur la terre ni se casser le dos",
-  "Parce que les légumes refusent de pousser sur des planches plus étroites",
-  "Uniquement pour économiser le bois des bordures"
+  "Pour correspondre à l'écartement standard des roues de motoculteur",
+  "Pour réduire la quantité de bois nécessaire aux bordures rigides",
+  "Pour empêcher les racines des légumes de dépasser la surface paillée",
+  "Pour atteindre le centre des deux côtés sans jamais piétiner le sol"
 ]
-correct_index = 1
-explanation = "À 75–80 cm de large, chaque moitié mesure 40 cm : on atteint toute la planche depuis les passe-pieds sans jamais piétiner le sol cultivé."
+correct_index = 3
+explanation = "À 75–80 cm de large, chaque moitié mesure 40 cm : on atteint toute la planche depuis les passe-pieds sans jamais marcher sur la terre cultivée ni forcer sur le dos."
 
 [[questions]]
 kind = "choice"
 id = "planche-q2"
-prompt = "Comment l'occultation (carton + paillage ou bâche opaque) supprime-t-elle une pelouse sans retourner la terre ?"
+prompt = "Pourquoi trois mois d'occultation en plein hiver ne suffisent-ils pas à éliminer des vivaces traçantes comme le chiendent ?"
 options = [
-  "En empoisonnant chimiquement les racines de l'herbe",
-  "En privant l'herbe de lumière : sans photosynthèse, elle épuise ses réserves et se décompose sur place en nourrissant la vie du sol",
-  "En brûlant complètement les vers de terre sous la bâche",
-  "En asséchant totalement le terrain pendant un an"
+  "Parce que le gel empêche la bâche noire de rester plaquée sur la terre",
+  "Parce que leurs rhizomes dorment l'hiver et n'épuisent pas leurs réserves",
+  "Parce que les vers de terre dévorent uniquement le carton en été chaud",
+  "Parce que les pluies hivernales lessivent l'oxygène sous la couverture"
 ]
 correct_index = 1
-explanation = "L'occultation bloque la photosynthèse tout en préservant l'humidité et la chaleur : l'herbe dépérit et les vers de terre digèrent la matière organique directement en place."
+explanation = "En hiver, les vivaces sont naturellement en dormance : elles ne tentent pas de pousser sous la bâche et conservent leurs réserves intactes. Pour épuiser chiendent ou liseron, il faut occulter 3 à 6 mois (ou plus) en saison de croissance active."
 
 [[questions]]
 kind = "boolean"
 id = "planche-q3"
-prompt = "Vrai ou faux : un tas de compost composé uniquement de tontes de gazon fraîches (très riche en azote) se transforme vite en un compost inodore et aéré."
+prompt = "Vrai ou faux : un tas de compost composé uniquement de tontes de gazon fraîches se transforme vite en un compost inodore et aéré."
 answer = false
-explanation = "Faux ! Trop d'azote et d'humidité sans matières brunes carbonées (C/N trop bas) tasse le tas, chasse l'oxygène et déclenche une fermentation anaérobie malodorante (ammoniaque / putréfaction)."
+explanation = "Faux ! Trop d'azote et d'humidité sans matières brunes carbonées (C/N trop bas) tasse le tas, chasse l'oxygène et déclenche une fermentation anaérobie malodorante. On suit toujours la règle pratique des seaux : 1 vert pour 1 à 2 bruns."
 
 [[questions]]
 kind = "choice"
 id = "planche-q4"
-prompt = "Quel est le rapport Carbone / Azote (C/N) idéal pour déclencher une belle montée en température aérobie (55–65 °C) dans un composteur ?"
+prompt = "Quelles conditions faut-il réunir pour déclencher une phase thermophile (55–65 °C) dans un composteur ?"
 options = [
-  "Autour de 5 à 10 (presque uniquement de l'azote)",
-  "Entre 25 et 35 (équilibre matières vertes et matières brunes)",
-  "Au-dessus de 120 (uniquement de la sciure ou du bois sec)",
-  "Le rapport C/N n'a aucun effet sur la température"
+  "Un ratio C/N de 25 à 35, de l'air, de l'eau et un volume d'environ 1 m³",
+  "Un petit bac rempli peu à peu d'épluchures fraîches sans retournement",
+  "Un tas très sec composé surtout de broyat de bois au ratio C/N de 100",
+  "Un mélange tassé au maximum dans un récipient fermé pour couper l'air"
 ]
-correct_index = 1
-explanation = "Un ratio C/N entre 25 et 35 donne aux bactéries aérobies exactement le bon équilibre entre énergie (carbone), protéines (azote) et porosité à l'air pour chauffer à 55–65 °C."
+correct_index = 0
+explanation = "La montée en température (55–65 °C) exige un équilibre C/N entre 25 et 35, une humidité d'éponge essorée, de l'oxygène et un volume critique (~0,8 à 1 m³ monté d'un coup), suivi d'un retournement pour hygiéniser aussi les bords."
 
 [[questions]]
 kind = "order"
@@ -53,8 +53,8 @@ id = "planche-q5"
 prompt = "Remettez dans l'ordre les 4 étapes pour créer une planche permanente sur une pelouse sans motoculteur :"
 steps = [
   "Tondre l'herbe très ras puis arroser copieusement la zone",
-  "Couvrir de cartons bruns sans scotch + paillage (ou bâche opaque) pendant 6 à 12 semaines",
-  "Étaler 3 à 5 cm de compost mûr en surface et passer un coup de grelinette",
+  "Poser cartons sans scotch et paillage (ou bâche opaque) jusqu'à décomposition de l'herbe",
+  "Étaler 3 à 5 cm de compost mûr en surface et aérer sans retourner à la grelinette",
   "Délimiter la planche de 80 cm au cordeau et pailler les passe-pieds autour"
 ]
-explanation = "Tonte & eau → occultation opaque → compost & aération verticale → mise en culture sur planche jamais piétinée !"
+explanation = "Tonte et humidification → occultation opaque → compost mûr et aération verticale → délimitation des planches et paillage des passe-pieds : la terre reste souple et jamais piétinée !"

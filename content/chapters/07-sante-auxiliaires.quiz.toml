@@ -1,60 +1,60 @@
 title = "Contrôle de connaissances — Santé des cultures & auxiliaires"
-intro = "Vérifiez que vous reconnaissez les principaux auxiliaires, la dynamique proies/prédateurs, l'usage des filets anti-insectes et la prévention du mildiou."
+intro = "Vérifiez que vous reconnaissez les principaux auxiliaires, la dynamique proies/prédateurs, les règles d'usage des filets anti-insectes et la régulation biologique des ravageurs."
 
 [[questions]]
 kind = "choice"
 id = "sante-q1"
-prompt = "Vous repérez sur une tige couverte de pucerons une petite larve gris-noir tachetée d'orange qui ressemble à un minuscule crocodile. Que devez-vous faire ?"
+prompt = "Sur une jeune tige couverte de pucerons, vous observez une larve allongée gris-ardoise tachée d'orange qui ressemble à un minuscule crocodile. Quel est le bon réflexe ?"
 options = [
-  "L'écraser immédiatement, c'est un dangereux parasite des tomates",
-  "La protéger absolument : c'est une larve de coccinelle qui dévore jusqu'à 100 pucerons par jour !",
-  "Arracher toute la plante pour éviter la contagion",
-  "Pulvériser de l'eau de Javel diluée sur la tige"
+  "L'écraser rapidement à la main, car c'est une larve de doryphore qui dévore le feuillage",
+  "Pulvériser aussitôt du savon noir sur toute la tige pour éliminer pucerons et larves ensemble",
+  "Couper et jeter la pousse entière afin d'empêcher cette chenille de migrer vers les voisins",
+  "La laisser tranquille et la protéger, car c'est une larve de coccinelle vorace de pucerons"
 ]
-correct_index = 1
-explanation = "La larve de coccinelle ne ressemble pas du tout à l'adulte ! Allongée, gris-ardoise avec des taches orange, c'est la plus grande dévoreuse de pucerons de votre potager."
+correct_index = 3
+explanation = "La larve de coccinelle ne ressemble pas du tout à l'adulte ! Allongée, gris-noir à taches orange, elle dévore 100 à 150 pucerons par jour — et le savon noir, non sélectif sur les larves à corps mou, la tuerait aussi."
 
 [[questions]]
 kind = "choice"
 id = "sante-q2"
-prompt = "Pourquoi un traitement insecticide dès l'apparition des premiers pucerons provoque-t-il souvent un « effet rebond » deux semaines plus tard ?"
+prompt = "Pourquoi pulvériser un insecticide dès les premiers pucerons provoque-t-il souvent un « effet rebond » deux semaines plus tard ?"
 options = [
-  "Parce que l'insecticide nourrit directement les pucerons",
-  "Parce qu'il élimine aussi les œufs et larves d'auxiliaires, laissant les pucerons (qui se reproduisent bien plus vite) revenir sans aucun prédateur",
-  "Parce que les pucerons adorent l'odeur du savon noir",
-  "Parce qu'il empêche les racines d'absorber le calcium"
+  "Parce que le produit ramollit la cuticule des feuilles et rend la sève plus sucrée pour les pucerons",
+  "Parce que les pucerons survivants développent en 48 heures une résistance génétique au traitement",
+  "Parce qu'il élimine aussi les auxiliaires plus lents à revenir, laissant le champ libre aux pucerons",
+  "Parce que son odeur attire les fourmis voisines qui rapportent aussitôt de nouvelles colonies ailées"
 ]
-correct_index = 1
-explanation = "Les auxiliaires (coccinelles, syrphes, chrysopes) arrivent naturellement 10 à 15 jours après les pucerons. Les détruire supprime la régulation naturelle et offre un boulevard aux pucerons."
+correct_index = 2
+explanation = "Les prédateurs (coccinelles, syrphes, chrysopes) arrivent naturellement 10 à 15 jours après leurs proies et se reproduisent bien plus lentement que les pucerons. Éliminer leurs œufs et larves supprime la régulation naturelle et offre un boulevard aux pucerons."
 
 [[questions]]
 kind = "boolean"
 id = "sante-q3"
-prompt = "Vrai ou faux : on peut laisser un filet anti-insectes hermétique tout l'été sur des courgettes et des courges en fleurs."
+prompt = "Vrai ou faux : un filet anti-insectes dispense de la rotation des cultures, car il suffit de le tendre sur la planche où poussaient déjà des carottes ou des choux l'an dernier."
 answer = false
-explanation = "Faux ! Les Cucurbitacées (courgettes, courges, concombres) ont des fleurs mâles et femelles séparées qui ont impérativement besoin des abeilles et bourdons pour être pollinisées et former des fruits. Le filet est en revanche parfait sur choux, radis, navets, carottes et poireaux !"
+explanation = "Faux ! Si vous posez un filet sur une planche ayant porté la même famille l'année précédente, les pupes hivernantes (mouche de la carotte, mouche du chou) émergeront à l'intérieur du filet, enfermées avec votre récolte sans prédateurs. Filet et rotation vont toujours ensemble !"
 
 [[questions]]
 kind = "choice"
 id = "sante-q4"
-prompt = "Vos jeunes radis ont les feuilles criblées de tout petits trous ronds par temps chaud et sec, et de minuscules points noirs sautent quand vous passez la main. De qui s'agit-il et comment agir ?"
+prompt = "Par temps chaud et sec, vos feuilles de radis sont criblées de minuscules trous ronds et de petits points noirs sautent au passage de la main. Comment réagir ?"
 options = [
-  "Des carabes dorés : il faut retourner tout le sol à la bêche",
-  "Des altises : maintenir le sol frais et humide (elles détestent l'humidité) et poser un filet anti-insectes fin",
-  "Des syrphes : arracher toutes les fleurs autour du potager",
-  "Du mildiou : arroser les feuilles tous les soirs"
+  "Ce sont des jeunes limaces : épandre aussitôt du phosphate ferrique et arrêter tout arrosage",
+  "Ce sont des altises : garder le sol frais et humide, brumiser légèrement et poser un filet fin",
+  "Ce sont des taupins : biner profondément autour des radis pour exposer leurs galeries au soleil",
+  "C'est la piéride du chou : écraser les œufs sous les feuilles et retirer complètement le paillis"
 ]
 correct_index = 1
-explanation = "Les altises adorent la chaleur sèche et les Brassicacées (radis, navets, choux, roquette). Des arrosages fins qui gardent la fraîcheur et un filet anti-insectes stoppent immédiatement leurs dégâts."
+explanation = "Les altises sont de minuscules coléoptères sauteurs qui adorent la chaleur sèche et les Brassicacées (radis, navets, roquette, choux). Maintenir de la fraîcheur humide et poser un filet anti-insectes fin stoppent nettement leurs dégâts."
 
 [[questions]]
 kind = "order"
 id = "sante-q5"
-prompt = "Remettez dans l'ordre l'approche graduée du maraîcher bio face à un problème sanitaire :"
+prompt = "Remettez dans l'ordre l'approche graduée du maraîcher bio face aux ravageurs du potager :"
 steps = [
-  "Prévenir par un sol vivant, des rotations sur 4 ans, des fleurs à auxiliaires et un arrosage au pied",
-  "Installer une barrière mécanique préventive (filet anti-insectes sur arceaux) sur les cultures très ciblées comme les choux ou carottes",
-  "Observer et identifier calmement l'insecte, puis patienter 10 à 15 jours pour laisser les prédateurs naturels agir",
-  "N'intervenir ponctuellement (ramassage manuel, jet d'eau ou savon noir localisé) qu'en dernier recours si la survie du jeune plant est menacée"
+  "Construire la prévention de fond : sol vivant, rotations sur 4 ans et bande fleurie pour auxiliaires",
+  "Poser une barrière mécanique (filet anti-insectes sur arceaux) sur les cultures ciblées en rotation",
+  "Observer l'insecte sans paniquer et patienter 10 à 15 jours pour laisser les prédateurs intervenir",
+  "Agir localement (jet d'eau, ramassage manuel ou savon noir ciblé le soir) si le jeune plant est menacé"
 ]
-explanation = "Prévention écologique → barrière physique → observation & patience → intervention douce ciblée uniquement si nécessaire."
+explanation = "Prévention écologique → barrière physique (en respectant la rotation) → observation et patience → intervention douce localisée uniquement en dernier recours."

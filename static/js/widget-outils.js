@@ -1,4 +1,5 @@
 import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { restoreFocus, shuffleArray } from "./widget-common.js";
 
 const TOOLS = [
   { id: "grelinette", name: "Grelinette", hint: "Aération profonde" },
@@ -47,6 +48,8 @@ const SCENARIOS = [
   },
 ];
 
+const MIN_PASS_SCORE = 4;
+
 function mountOutilsWidget() {
   const host = document.querySelector('[data-widget="outils-gestes"]');
   if (!host) return;
@@ -56,38 +59,41 @@ function mountOutilsWidget() {
   let answered = false;
   let completed = isExerciseCompletedLocal("outils-gestes");
 
-  function render() {
+  function render(focusSelector = null) {
     if (index >= SCENARIOS.length) {
-      renderFinish();
+      renderFinish(focusSelector);
       return;
     }
 
     const sc = SCENARIOS[index];
+    const shuffledTools = shuffleArray(TOOLS);
     host.innerHTML = `
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Atelier interactif • Mises en situation terrain</p>
           <h3>Quel outil choisissez-vous ?</h3>
         </div>
-        <span class="lab-badge ${completed ? "is-done" : ""}">
+        <span class="lab-badge ${completed ? "is-done" : ""}" aria-live="polite">
           ${completed ? "✓ Atelier validé" : `Situation ${index + 1} / ${SCENARIOS.length}`}
         </span>
       </div>
 
-      <p class="scenario-progress">Score actuel : ${score} / ${SCENARIOS.length}</p>
+      <p class="scenario-progress">Score actuel : ${score} / ${SCENARIOS.length} (minimum ${MIN_PASS_SCORE} / ${SCENARIOS.length} pour valider)</p>
       <blockquote class="scenario-prompt">${escapeHtml(sc.prompt)}</blockquote>
 
       <div class="tool-choices">
-        ${TOOLS.map(
-          (t) => `
+        ${shuffledTools
+          .map(
+            (t) => `
           <button type="button" class="tool-choice-btn" data-tool="${t.id}">
             <strong>${escapeHtml(t.name)}</strong>
             <small>${escapeHtml(t.hint)}</small>
           </button>`
-        ).join("")}
+          )
+          .join("")}
       </div>
 
-      <div class="scenario-feedback" id="outils-feedback" hidden></div>
+      <div class="scenario-feedback" id="outils-feedback" aria-live="polite" hidden></div>
       <div id="outils-next-wrap" hidden>
         <button type="button" class="btn btn-primary btn-sm" id="outils-next-btn">
           ${index + 1 < SCENARIOS.length ? "Situation suivante →" : "Voir mon bilan →"}
@@ -123,14 +129,18 @@ function mountOutilsWidget() {
         nextWrap.hidden = false;
         host.querySelector("#outils-next-btn").addEventListener("click", () => {
           index += 1;
-          render();
+          render(index < SCENARIOS.length ? ".tool-choice-btn" : "#outils-replay-btn");
         });
+        restoreFocus(host, "#outils-next-btn");
       });
     });
+
+    restoreFocus(host, focusSelector);
   }
 
-  function renderFinish() {
-    if (!completed) {
+  function renderFinish(focusSelector = null) {
+    const passed = score >= MIN_PASS_SCORE;
+    if (passed && !completed) {
       completed = true;
       recordExerciseComplete("outils-gestes", { score, total: SCENARIOS.length });
     }
@@ -140,13 +150,17 @@ function mountOutilsWidget() {
           <p class="lab-kicker">Atelier interactif • Bilan</p>
           <h3>Réflexes d'outillage : ${score} / ${SCENARIOS.length}</h3>
         </div>
-        <span class="lab-badge is-done">✓ Atelier validé</span>
+        <span class="lab-badge ${completed ? "is-done" : ""}" aria-live="polite">
+          ${completed ? "✓ Atelier validé" : `${MIN_PASS_SCORE} / ${SCENARIOS.length} requis`}
+        </span>
       </div>
-      <p style="margin:0 0 1.2rem;color:var(--ink-soft);">
+      <p style="margin:0 0 1.2rem;color:var(--ink-soft);" aria-live="polite">
         ${
           score === SCENARIOS.length
             ? "Sans faute ! Vous savez déjà choisir le bon outil traditionnel pour chaque geste clé au potager."
-            : "Bien joué ! Cet atelier est validé dans votre carnet de bord. Vous pouvez le rejouer à tout moment pour viser le sans-faute."
+            : passed
+              ? "Bien joué ! Cet atelier est validé dans votre carnet de bord. Vous pouvez le rejouer à tout moment pour viser le sans-faute."
+              : `Il faut obtenir au moins ${MIN_PASS_SCORE} / ${SCENARIOS.length} pour valider cet atelier. Relisez le rôle de chaque outil et retentez votre chance !`
         }
       </p>
       <button type="button" class="btn btn-secondary btn-sm" id="outils-replay-btn">Rejouer les 5 situations</button>
@@ -154,8 +168,10 @@ function mountOutilsWidget() {
     host.querySelector("#outils-replay-btn").addEventListener("click", () => {
       index = 0;
       score = 0;
-      render();
+      render(".tool-choice-btn");
     });
+
+    restoreFocus(host, focusSelector);
   }
 
   render();

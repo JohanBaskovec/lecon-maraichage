@@ -5,9 +5,40 @@ use argon2::Argon2;
 use axum_extra::extract::cookie::{Cookie, CookieJar, SameSite};
 use rand::RngCore;
 use sha2::{Digest, Sha256};
+use std::sync::OnceLock;
 use time::Duration;
+use tokio::sync::Semaphore;
 
 pub const SESSION_COOKIE_NAME: &str = "maraichage_session";
+pub const HOST_SESSION_COOKIE_NAME: &str = "__Host-maraichage_session";
+
+/// Caps concurrent Argon2id allocations (~19 MiB each) so MemoryMax=256M is never breached.
+static ARGON2_SEMAPHORE: Semaphore = Semaphore::const_new(3);
+
+/// Lazily initialized valid Argon2id hash used for constant-time login when a username does not exist.
+static DUMMY_PASSWORD_HASH: OnceLock<String> = OnceLock::new();
+
+fn dummy_hash() -> &'static str {
+    DUMMY_PASSWORD_HASH
+        .get_or_init(|| {
+            let salt = SaltString::generate(&mut OsRng);
+            Argon2::default()
+                .hash_password(b"dummy-timing-equalizer-password", &salt)
+                .map(|h| h.to_string())
+                .unwrap_or_else(|_| {
+                    "$argon2id$v=19$m=19456,t=2,p=1$AAAAAAAAAAAAAAAAAAAAAA$AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA".into()
+                })
+        })
+        .as_str()
+}
+
+pub fn session_cookie_name(secure: bool) -> &'static str {
+    if secure {
+        HOST_SESSION_COOKIE_NAME
+    } else {
+        SESSION_COOKIE_NAME
+    }
+}
 
 pub fn validate_username(raw: &str) -> Result<String, String> {
     let trimmed = raw.trim();
@@ -19,7 +50,7 @@ pub fn validate_username(raw: &str) -> Result<String, String> {
         .all(|c| c.is_ascii_alphanumeric() || c == '_' || c == '-')
     {
         return Err(
-            "Utilise uniquement des lettres sans accent, chiffres, tirets (-) ou underscores (_)."
+            "Utilisez uniquement des lettres sans accent, chiffres, tirets (-) ou underscores (_)."
                 .into(),
         );
     }
@@ -37,6 +68,10 @@ pub fn validate_password(password: &str) -> Result<(), String> {
 }
 
 pub async fn hash_password(password: String) -> Result<String, String> {
+    let _permit = ARGON2_SEMAPHORE
+        .acquire()
+        .await
+        .map_err(|e| format!("Erreur de concurrence Argon2: {e}"))?;
     tokio::task::spawn_blocking(move || {
         let salt = SaltString::generate(&mut OsRng);
         Argon2::default()
@@ -49,6 +84,9 @@ pub async fn hash_password(password: String) -> Result<String, String> {
 }
 
 pub async fn verify_password(password: String, password_hash: String) -> bool {
+    let Ok(_permit) = ARGON2_SEMAPHORE.acquire().await else {
+        return false;
+    };
     tokio::task::spawn_blocking(move || {
         let Ok(parsed) = PasswordHash::new(&password_hash) else {
             return false;
@@ -59,6 +97,12 @@ pub async fn verify_password(password: String, password_hash: String) -> bool {
     })
     .await
     .unwrap_or(false)
+}
+
+/// Runs a dummy Argon2 verification to prevent username-enumeration timing oracles.
+pub async fn verify_dummy_password(password: String) {
+    let hash = dummy_hash().to_string();
+    let _ = verify_password(password, hash).await;
 }
 
 pub fn generate_session_token() -> String {
@@ -74,7 +118,7 @@ pub fn hash_session_token(token: &str) -> String {
 }
 
 pub fn build_session_cookie(token: String, secure: bool) -> Cookie<'static> {
-    Cookie::build((SESSION_COOKIE_NAME, token))
+    Cookie::build((session_cookie_name(secure), token))
         .path("/")
         .http_only(true)
         .same_site(SameSite::Lax)
@@ -84,7 +128,7 @@ pub fn build_session_cookie(token: String, secure: bool) -> Cookie<'static> {
 }
 
 pub fn build_logout_cookie(secure: bool) -> Cookie<'static> {
-    Cookie::build((SESSION_COOKIE_NAME, ""))
+    Cookie::build((session_cookie_name(secure), ""))
         .path("/")
         .http_only(true)
         .same_site(SameSite::Lax)
@@ -93,11 +137,28 @@ pub fn build_logout_cookie(secure: bool) -> Cookie<'static> {
         .build()
 }
 
-pub fn current_user(jar: &CookieJar, db: &Db) -> Option<User> {
-    let token = jar.get(SESSION_COOKIE_NAME)?.value();
-    if token.len() < 32 {
-        return None;
-    }
+pub fn extract_session_token(jar: &CookieJar, secure: bool) -> Option<&str> {
+    let name = session_cookie_name(secure);
+    jar.get(name)
+        .or_else(|| {
+            if secure {
+                jar.get(SESSION_COOKIE_NAME)
+            } else {
+                None
+            }
+        })
+        .map(|c| c.value())
+        .filter(|v| v.len() >= 32)
+}
+
+pub async fn current_user(jar: &CookieJar, db: &Db, secure: bool) -> Option<User> {
+    let token = extract_session_token(jar, secure)?;
     let token_hash = hash_session_token(token);
-    db.find_user_by_session(&token_hash).ok().flatten()
+    match db.find_user_by_session_async(token_hash).await {
+        Ok(u) => u,
+        Err(e) => {
+            tracing::error!("Erreur lecture session SQLite: {e}");
+            None
+        }
+    }
 }

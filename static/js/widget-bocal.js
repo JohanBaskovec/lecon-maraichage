@@ -50,6 +50,20 @@ function classifySoil(sand, silt, clay) {
       ],
     };
   }
+  if (sand >= 60 && clay >= 15 && clay < 40) {
+    return {
+      key: "sablo-argileux",
+      name: "Sol sablo-argileux (filtrant mais cohérent)",
+      desc: "Dominé par le sable mais structuré par une part notable d'argile : il se réchauffe vite et draine bien, tout en gardant un peu mieux les nutriments qu'un sable pur — attention toutefois au durcissement en période sèche.",
+      water: 52,
+      drainage: 76,
+      advice: [
+        "Apportez régulièrement du compost mûr en surface pour nourrir le complexe argilo-humique.",
+        "Maintenez un paillage continu dès le printemps pour éviter qu'il ne prenne en masse au soleil.",
+        "Aérez doucement à la grelinette sur terre fraîche (ni sèche comme du béton, ni détrempée).",
+      ],
+    };
+  }
   if (clay >= 27 && clay < 40) {
     return {
       key: "limono-argileux",
@@ -78,6 +92,28 @@ function classifySoil(sand, silt, clay) {
   };
 }
 
+function normalizePercentages(sand, silt, clay) {
+  const sum = sand + silt + clay;
+  if (sum === 0) return { sandPct: 34, siltPct: 33, clayPct: 33 };
+  const parts = [
+    { key: "sandPct", exact: (sand / sum) * 100 },
+    { key: "siltPct", exact: (silt / sum) * 100 },
+    { key: "clayPct", exact: (clay / sum) * 100 },
+  ].map((item) => ({
+    key: item.key,
+    val: Math.floor(item.exact),
+    rem: item.exact - Math.floor(item.exact),
+  }));
+  let left = 100 - parts.reduce((acc, p) => acc + p.val, 0);
+  parts.sort((a, b) => b.rem - a.rem);
+  for (let i = 0; i < left; i++) {
+    parts[i].val += 1;
+  }
+  const out = {};
+  for (const p of parts) out[p.key] = p.val;
+  return out;
+}
+
 function mountBocalWidget() {
   const host = document.querySelector('[data-widget="test-bocal"]');
   if (!host) return;
@@ -96,7 +132,7 @@ function mountBocalWidget() {
         <p class="lab-kicker">Atelier interactif • Simulateur de sol</p>
         <h3>Interpréter votre « test du bocal »</h3>
       </div>
-      <span class="lab-badge ${challengeDone ? "is-done" : ""}" id="bocal-status-badge">
+      <span class="lab-badge ${challengeDone ? "is-done" : ""}" id="bocal-status-badge" aria-live="polite">
         ${challengeDone ? "✓ Atelier validé" : "Défi en cours"}
       </span>
     </div>
@@ -104,7 +140,7 @@ function mountBocalWidget() {
     <div class="bocal-presets" role="group" aria-label="Exemples de sols types">
       ${PRESETS.map(
         (p, i) =>
-          `<button type="button" class="preset-btn ${i === 0 ? "is-active" : ""}" data-preset="${p.id}">${p.label}</button>`
+          `<button type="button" class="preset-btn ${i === 0 ? "is-active" : ""}" aria-pressed="${i === 0 ? "true" : "false"}" data-preset="${p.id}">${p.label}</button>`
       ).join("")}
     </div>
 
@@ -174,18 +210,18 @@ function mountBocalWidget() {
       </div>
     </div>
 
-    <div class="bocal-diagnosis">
+    <div class="bocal-diagnosis" aria-live="polite">
       <div>
         <h4 class="diag-title" id="diag-name"></h4>
         <p class="diag-desc" id="diag-desc"></p>
         <div class="gauges">
           <div class="gauge-item">
             <span>Rétention d'eau</span>
-            <div class="gauge-bar"><div class="gauge-fill" id="gauge-water"></div></div>
+            <div class="gauge-bar" id="bar-water" role="progressbar" aria-label="Rétention d'eau" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="gauge-fill" id="gauge-water"></div></div>
           </div>
           <div class="gauge-item">
             <span>Drainage &amp; aération</span>
-            <div class="gauge-bar"><div class="gauge-fill" id="gauge-drain"></div></div>
+            <div class="gauge-bar" id="bar-drain" role="progressbar" aria-label="Drainage et aération" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="gauge-fill" id="gauge-drain"></div></div>
           </div>
         </div>
         <ul class="diag-advice" id="diag-advice"></ul>
@@ -196,9 +232,9 @@ function mountBocalWidget() {
           <!-- Equilateral texture triangle: Top=100% Clay (105,18), BottomLeft=100% Sand (22,162), BottomRight=100% Silt (188,162) -->
           <polygon points="105,18 22,162 188,162" fill="#FBF8F1" stroke="#5A4E41" stroke-width="1.8"/>
           <!-- Ideal loam zone highlight -->
-          <polygon points="105,100 68,144 138,144" fill="#DCEBD7" opacity="0.85"/>
-          <!-- Clay top zone line -->
-          <line x1="72" y1="76" x2="138" y2="76" stroke="#C9BAA2" stroke-dasharray="3 3"/>
+          <polygon points="105,112 68,144 138,144" fill="#DCEBD7" opacity="0.85"/>
+          <!-- Exact 40% clay threshold line: y = 162 - 0.40 * (162 - 18) = 104.4 -->
+          <line x1="55.2" y1="104.4" x2="154.8" y2="104.4" stroke="#C9BAA2" stroke-dasharray="3 3"/>
           <!-- Labels -->
           <text x="105" y="13" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9A5438">100 % Argile</text>
           <text x="24" y="178" text-anchor="start" font-size="10.5" font-weight="700" fill="#8C6D34">Sable</text>
@@ -211,7 +247,7 @@ function mountBocalWidget() {
       </div>
     </div>
 
-    <div class="bocal-challenge ${challengeDone ? "is-solved" : ""}" id="bocal-challenge-box">
+    <div class="bocal-challenge ${challengeDone ? "is-solved" : ""}" id="bocal-challenge-box" aria-live="polite">
       <span id="bocal-challenge-text"></span>
     </div>
   `;
@@ -220,11 +256,8 @@ function mountBocalWidget() {
   const sSilt = host.querySelector("#slider-silt");
   const sClay = host.querySelector("#slider-clay");
 
-  function update() {
-    const sum = rawSand + rawSilt + rawClay;
-    const sandPct = sum === 0 ? 34 : Math.round((rawSand / sum) * 100);
-    const siltPct = sum === 0 ? 33 : Math.round((rawSilt / sum) * 100);
-    const clayPct = Math.max(0, 100 - sandPct - siltPct);
+  function update(fromInteraction = false) {
+    const { sandPct, siltPct, clayPct } = normalizePercentages(rawSand, rawSilt, rawClay);
 
     host.querySelector("#val-sand").textContent = `${sandPct} %`;
     host.querySelector("#val-silt").textContent = `${siltPct} %`;
@@ -263,13 +296,17 @@ function mountBocalWidget() {
     host.querySelector("#diag-desc").textContent = diag.desc;
     host.querySelector("#gauge-water").style.width = `${diag.water}%`;
     host.querySelector("#gauge-drain").style.width = `${diag.drainage}%`;
+    host.querySelector("#bar-water").setAttribute("aria-valuenow", String(diag.water));
+    host.querySelector("#bar-drain").setAttribute("aria-valuenow", String(diag.drainage));
     host.querySelector("#diag-advice").innerHTML = diag.advice
       .map((a) => `<li>${a}</li>`)
       .join("");
 
-    // Track challenge progress (explore both argileux and franc)
-    if (diag.key === "franc") visitedFranc = true;
-    if (diag.key === "argileux") visitedArgile = true;
+    // Track challenge progress only after user interaction (explore both argileux and franc)
+    if (fromInteraction) {
+      if (diag.key === "franc") visitedFranc = true;
+      if (diag.key === "argileux") visitedArgile = true;
+    }
 
     const box = host.querySelector("#bocal-challenge-box");
     const txt = host.querySelector("#bocal-challenge-text");
@@ -308,8 +345,11 @@ function mountBocalWidget() {
   ].forEach(([el, setter]) => {
     el.addEventListener("input", () => {
       setter(Number(el.value));
-      host.querySelectorAll(".preset-btn").forEach((b) => b.classList.remove("is-active"));
-      update();
+      host.querySelectorAll(".preset-btn").forEach((b) => {
+        b.classList.remove("is-active");
+        b.setAttribute("aria-pressed", "false");
+      });
+      update(true);
     });
   });
 
@@ -322,13 +362,15 @@ function mountBocalWidget() {
       rawClay = p.clay;
       syncSliders();
       host.querySelectorAll(".preset-btn").forEach((b) => {
-        b.classList.toggle("is-active", b === btn);
+        const active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
       });
-      update();
+      update(true);
     });
   });
 
-  update();
+  update(false);
 }
 
 document.addEventListener("DOMContentLoaded", mountBocalWidget);

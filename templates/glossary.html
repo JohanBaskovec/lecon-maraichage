@@ -14,21 +14,21 @@
     <div class="glossary-toolbar">
       <label class="glossary-search-wrap">
         <span class="sr-only">Rechercher une notion</span>
-        <input type="search" id="glossary-search" class="glossary-search" placeholder="Filtrer une notion (ex. mycorhize, BRF, filage, C/N, plombage…)" autocomplete="off">
+        <input type="search" id="glossary-search" class="glossary-search" placeholder="Filtrer une notion (ex. mycorhize, faim d'azote, cul noir, P17, BRF…)" autocomplete="off">
       </label>
       <div class="choice-pills" role="group" aria-label="Filtrer par thématique">
-        <button type="button" class="pill-btn is-active" data-glossary-cat="all">Tout ({{ entries.len() }})</button>
-        <button type="button" class="pill-btn" data-glossary-cat="sol">Sol &amp; Chimie</button>
-        <button type="button" class="pill-btn" data-glossary-cat="botanique">Botanique &amp; Graines</button>
-        <button type="button" class="pill-btn" data-glossary-cat="gestes">Outils &amp; Gestes</button>
-        <button type="button" class="pill-btn" data-glossary-cat="ecologie">Écologie &amp; Eau</button>
+        <button type="button" class="pill-btn is-active" aria-pressed="true" data-glossary-cat="all">Tout ({{ entries.len() }})</button>
+        <button type="button" class="pill-btn" aria-pressed="false" data-glossary-cat="sol">Sol &amp; Chimie</button>
+        <button type="button" class="pill-btn" aria-pressed="false" data-glossary-cat="botanique">Botanique &amp; Graines</button>
+        <button type="button" class="pill-btn" aria-pressed="false" data-glossary-cat="gestes">Outils &amp; Gestes</button>
+        <button type="button" class="pill-btn" aria-pressed="false" data-glossary-cat="ecologie">Écologie, Eau &amp; Santé</button>
       </div>
-      <p class="glossary-count" id="glossary-count">{{ entries.len() }} notions affichées</p>
+      <p class="glossary-count" id="glossary-count" aria-live="polite">{{ entries.len() }} notions affichées</p>
     </div>
 
     <div class="glossary-grid" id="glossary-grid">
       {% for item in entries %}
-      <article class="glossary-card" data-category="{{ item.category_key }}" data-search="{{ item.term }} {{ item.definition }} {{ item.category_label }}">
+      <article class="glossary-card" id="terme-{{ item.slug }}" data-category="{{ item.category_key }}" data-search="{{ item.term }} {{ item.definition }} {{ item.category_label }}">
         <div class="glossary-card-head">
           <h2>{{ item.term }}</h2>
           <span class="glossary-cat-pill">{{ item.category_label }}</span>

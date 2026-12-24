@@ -1,4 +1,5 @@
 import { isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { restoreFocus } from "./widget-common.js";
 
 const SPRING_CROPS = [
   {
@@ -47,12 +48,12 @@ const SUMMER_CROPS = [
   },
   {
     id: "courgette",
-    name: "Courgette non coureuse (2 pieds)",
+    name: "Courgette précoce non coureuse (2 pieds)",
     family: "Cucurbitacées",
     heatSafe: true,
     nitrogenBonus: false,
-    kg: 11.0,
-    note: "Très généreuse de juillet à septembre si on récolte jeune (18–20 cm).",
+    kg: 9.5,
+    note: "Plantée en godet dès mi-mai, elle produit généreusement de fin juin à fin août puis cède la place au semis d'automne (ou s'arrache dès les premiers signes d'oïdium).",
   },
   {
     id: "laitue-ete",
@@ -149,7 +150,7 @@ function mountSaisonWidget() {
   let done = isExerciseCompletedLocal("planificateur-saison");
   let checkedOnce = false;
 
-  function render() {
+  function render(focusSelector = null) {
     const res = evaluatePlan(springId, summerId, autumnId);
 
     host.innerHTML = `
@@ -158,7 +159,7 @@ function mountSaisonWidget() {
           <p class="lab-kicker">Atelier pratique • Planche permanente 80 cm × 4 m (3,2 m²)</p>
           <h3>Composez 3 cultures successives sur une année</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" id="saison-badge">
+        <span class="lab-badge ${done ? "is-done" : ""}" id="saison-badge" aria-live="polite">
           ${done ? "✓ Plan de saison validé" : "À planifier"}
         </span>
       </div>
@@ -180,7 +181,7 @@ function mountSaisonWidget() {
         </div>
 
         <div class="season-slot">
-          <p class="season-slot-head">2. Été <span>Mi-Mai → Août</span></p>
+          <p class="season-slot-head">2. Été <span>Mi-Mai → Fin Août</span></p>
           <select id="sel-summer" class="season-select" aria-label="Culture d'été">
             ${SUMMER_CROPS.map(
               (c) => `<option value="${c.id}" ${c.id === summerId ? "selected" : ""}>${c.name} (${c.family})</option>`
@@ -190,7 +191,7 @@ function mountSaisonWidget() {
         </div>
 
         <div class="season-slot">
-          <p class="season-slot-head">3. Automne-Hiver <span>Fin Août → Hiver</span></p>
+          <p class="season-slot-head">3. Automne-Hiver <span>Fin Août–Sept. → Hiver</span></p>
           <select id="sel-autumn" class="season-select" aria-label="Culture d'automne-hiver">
             ${AUTUMN_CROPS.map(
               (c) => `<option value="${c.id}" ${c.id === autumnId ? "selected" : ""}>${c.name} (${c.family})</option>`
@@ -209,7 +210,7 @@ function mountSaisonWidget() {
           <span>3 familles distinctes</span>
           <strong>${res.noOverlap ? "✓ Respecté" : "✗ Doublon"}</strong>
         </div>
-        <div class="kpi-card is-good">
+        <div class="kpi-card ${res.climateOk ? "is-good" : "is-bad"}">
           <span>Récolte estimée (3,2 m²)</span>
           <strong>${res.climateOk ? `~${res.totalKg} kg` : "Compromise"}</strong>
         </div>
@@ -219,39 +220,41 @@ function mountSaisonWidget() {
         <button type="button" class="btn btn-primary" id="saison-validate">Valider mon plan de saison</button>
       </div>
 
-      ${
-        checkedOnce
-          ? `<div class="lab-diagnosis ${res.valid ? "is-ok" : "is-warn"}">
-               ${
-                 res.valid
-                   ? `<p><strong>Magnifique succession annuelle !</strong> Sur une seule petite planche de 3,2 m², vous enchaînez
-                      <strong>${res.s.name}</strong> → <strong>${res.u.name}</strong> → <strong>${res.a.name}</strong>
-                      pour environ <strong>${res.totalKg} kg</strong> de récoltes bio${
-                        res.a.id === "phacelie" ? " tout en régénérant votre sol l'hiver avec la phacélie" : ""
-                      }${
-                        res.u.nitrogenBonus || res.s.id === "pois"
-                          ? " — avec en bonus de l'azote naturel fixé par les Fabacées !"
-                          : " !"
-                      }</p>`
-                   : `<p><strong>Votre plan demande quelques ajustements :</strong></p>
-                      <ul class="rot-error-list">${res.issues.map((i) => `<li>${i}</li>`).join("")}</ul>`
-               }
-             </div>`
-          : ""
-      }
+      <div aria-live="polite">
+        ${
+          checkedOnce
+            ? `<div class="lab-diagnosis ${res.valid ? "is-ok" : "is-warn"}">
+                 ${
+                   res.valid
+                     ? `<p><strong>Magnifique succession annuelle !</strong> Sur une seule petite planche de 3,2 m², vous enchaînez
+                        <strong>${res.s.name}</strong> → <strong>${res.u.name}</strong> → <strong>${res.a.name}</strong>
+                        pour environ <strong>${res.totalKg} kg</strong> de récoltes bio${
+                          res.a.id === "phacelie" ? " tout en régénérant votre sol l'hiver avec la phacélie" : ""
+                        }${
+                          res.u.nitrogenBonus || res.s.id === "pois"
+                            ? " — avec en bonus de l'azote naturel fixé par les Fabacées !"
+                            : " !"
+                        }</p>`
+                     : `<p><strong>Votre plan demande quelques ajustements :</strong></p>
+                        <ul class="rot-error-list">${res.issues.map((i) => `<li>${i}</li>`).join("")}</ul>`
+                 }
+               </div>`
+            : ""
+        }
+      </div>
     `;
 
     host.querySelector("#sel-spring")?.addEventListener("change", (e) => {
       springId = e.target.value;
-      render();
+      render("#sel-spring");
     });
     host.querySelector("#sel-summer")?.addEventListener("change", (e) => {
       summerId = e.target.value;
-      render();
+      render("#sel-summer");
     });
     host.querySelector("#sel-autumn")?.addEventListener("change", (e) => {
       autumnId = e.target.value;
-      render();
+      render("#sel-autumn");
     });
 
     host.querySelector("#saison-validate")?.addEventListener("click", () => {
@@ -266,8 +269,10 @@ function mountSaisonWidget() {
           kg: latest.totalKg,
         });
       }
-      render();
+      render("#saison-validate");
     });
+
+    restoreFocus(host, focusSelector);
   }
 
   render();

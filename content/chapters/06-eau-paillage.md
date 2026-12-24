@@ -18,15 +18,22 @@ Tous les paillis ne se comportent pas pareil ! Exactement comme au tas de compos
 
 {{figure:quatre-paillis-planche.webp|Planche 1 — Les quatre grands paillis structurants du maraîcher bio, de gauche à droite : paille de céréales dorée, foin de prairie équilibré, feuilles mortes d'automne et broyat de bois raméal fragmenté (BRF).|Planche aquarelle naturaliste présentant quatre paillis organiques : paille, foin, feuilles mortes et broyat de bois BRF}}
 
-- **La paille (blé, orge, avoine — `C/N ≈ 80–100`)** : très riche en carbone, lumineuse et aérée, elle tient toute la saison sans pourrir. Parfaite autour des **fraises, courges, tomates et pommes de terre**. *Attention* : ne l'enfouissez jamais dans la terre (elle provoquerait une « faim d'azote » temporaire) — laissez-la toujours **en surface**.
-- **Le foin de prairie (`C/N ≈ 20–30`)** : c'est le paillis « roi » du potager nourricier ! Fait d'herbes fauchées vertes puis séchées, il est équilibré, nourrit intensément les vers de terre et enrichit directement la terre en azote et potasse. Évitez simplement le foin récolté trop tard et rempli de graines de graminées mûres.
+- **La paille (blé, orge, avoine — `C/N ≈ 80–100`)** : très riche en carbone, lumineuse et aérée, elle tient toute la saison sans pourrir. Parfaite autour des **fraises, courges, tomates et pommes de terre**. *Attention* : ne l'enfouissez jamais dans la terre — laissez-la toujours **en surface** pour éviter la « faim d'azote ».
+- **Le foin de prairie sec (`C/N ≈ 25–35`, voire `≈ 20` s'il est riche en légumineuses comme le trèfle ou la luzerne)** : c'est le paillis « roi » du potager nourricier ! Fait d'herbes fauchées vertes puis séchées, il est équilibré, nourrit intensément les vers de terre et enrichit directement la terre en azote et potasse. Évitez simplement le foin récolté trop tard et rempli de graines de graminées mûres.
 - **Les feuilles mortes d'automne (`C/N ≈ 40–60`)** : gratuites, parfaites pour couvrir les planches vides tout l'hiver et stimuler les champignons du sol. Mélangez feuilles fines (tilleul, noisetier, fruitiers) et feuilles coriaces (chêne) pour éviter qu'elles ne forment une croûte collée.
-- **Le BRF (Bois Raméal Fragmenté — `C/N ≈ 70–100`)** : copeaux de jeunes rameaux feuillus broyés en automne-hiver. C'est le carburant favori des **champignons mycorhiziens** qui construisent un humus forestier durable ! Réservez-le aux **allées**, aux cultures pérennes (fraisiers, petits fruits, artichauts) ou en voile fin d'automne (2–3 cm) pour éviter toute faim d'azote au printemps.
+- **Le BRF (Bois Raméal Fragmenté — `C/N ≈ 50–70`)** : copeaux de **jeunes rameaux feuillus de moins de 7 cm de diamètre** broyés en automne-hiver (riches en écorce vivante, contrairement aux copeaux de vieux bois qui grimpent à `C/N ≈ 70–100`). C'est le carburant favori des **champignons mycorhiziens** qui construisent un humus forestier durable ! Réservez-le aux **allées**, aux cultures pérennes (fraisiers, petits fruits, artichauts) ou en voile fin posé **en surface** à l'automne (2–3 cm).
 - **Et les tontes de gazon pré-séchées (`C/N ≈ 15–20`)** : un vrai coup de fouet azoté ! Mais **ne posez jamais un gros tas de tonte fraîche humide** : privé d'oxygène, il chauffe, fermente en purée malodorante et étouffe les plants. Faites-le faner 24 à 48 h au soleil et posez-le en **couches fines de 2 à 3 cm** renouvelées régulièrement.
 
-:::terrain Quand NE PAS pailler ? (Les deux exceptions vitales)
+:::attention Qu'est-ce que la « faim d'azote » ?
+Si vous enfouissez dans la terre un matériau très riche en carbone (paille, copeaux de bois ou BRF), les bactéries et champignons du sol se multiplient pour digérer tout ce carbone — et ils ont besoin d'azote pour fabriquer leurs propres protéines. Comme le bois en contient très peu, ils **immobilisent temporairement l'azote minéral (`NH₄⁺`, `NO₃⁻`) déjà présent dans le sol** ! Vos légumes voisins jaunissent et cessent de grandir pendant quelques semaines, le temps que les micro-organismes rendent cet azote en mourant. La parade est enfantine : **laissez toujours la paille et le BRF posés en surface**, où leur décomposition lente ne touche pas la zone racinaire.
+:::
+
+:::terrain Quand NE PAS pailler ? (Les trois exceptions vitales)
 1. **Au tout début du printemps (mars–avril)** : un paillis épais isole tellement bien qu'il empêche le soleil printanier de réchauffer la terre ! Écartez le paillis d'hiver quelques jours avant de semer, puis reposez-le **une fois le sol réchauffé (fin mai)** et les plants bien levés.
 2. **Sur un semis tout frais** : une graine minuscule (carotte, radis, laitue) ne traversera jamais 8 cm de paille. Attendez que les plantules atteignent **8 à 10 cm de haut** avant de glisser délicatement le paillis entre les rangs.
+3. **Par printemps humide face aux limaces (et aux campagnols)** : sous un temps frais et pluvieux, un tapis de 8 à 10 cm de foin ou de paille humide offre un abri parfait aux **limaces** — et parfois aux **campagnols** qui y creusent leurs galeries à l'abri des prédateurs. Sur les planches sujettes aux limaces, attendez une période plus sèche avant d'épaissir le paillis, et **dégagez toujours le paillis sur 3 à 5 cm autour du collet des jeunes plants tendres** !
+
+**Règle d'or avant toute pose** : **arrosez toujours généreusement la terre nue AVANT d'étaler le paillis** sur un sol sec ! Poser 8 cm de paille sur une terre déjà sèche enferme la sécheresse dessous et empêche même les petites pluies d'atteindre les racines.
 :::
 
 ## La science de l'arrosage : profond et espacé plutôt que quotidien
@@ -40,7 +47,7 @@ L'eau descend dans le sol par gravité et capillarité : un petit arrosage de 2 
 ## Les 4 règles d'or de l'arrosage raisonné
 
 1. **Testez au doigt avant d'arroser** : écartez le paillis et enfoncez votre index de 5 cm dans la terre. Si la terre est fraîche et laisse un peu de terre collée au doigt, **n'arrosez pas**, même si la surface du paillis paraît sèche !
-2. **Arrosez au pied, jamais sur le feuillage** (surtout tomates, courges, pommes de terre et haricots). Des feuilles mouillées le soir restent humides toute la nuit : c'est la condition exacte dont ont besoin les spores de **mildiou** et d'**oïdium** pour germer et infecter la plante.
+2. **Arrosez au pied, jamais sur le feuillage** (surtout tomates, pommes de terre et haricots). Des feuilles mouillées le soir restent humides toute la nuit : c'est la condition exacte dont ont besoin les spores de **mildiou** et d'**alternariose** pour germer et infecter la plante. *(À ne pas confondre avec l'**oïdium**, le feutrage blanc sur courgettes et courges : l'eau liquide inhibe en fait la germination de ses spores ! L'oïdium prospère surtout par forte humidité nocturne de l'air, écarts de température jour/nuit et **stress hydrique aux racines** — d'où l'intérêt d'un arrosage régulier au pied sous paillis.)*
 3. **Choisissez le matin tôt (idéal) ou le soir après la chaleur** : en arrosant en plein soleil à 14 h, jusqu'à 40 % de l'eau s'évapore avant même d'atteindre les racines. Le **matin tôt** est idéal pour les tomates et courges (le soleil sèche vite toute goutte accidentelle et limite les limaces nocturnes).
 4. **Arrosez en deux temps sur terre très sèche** : un sol sec devient temporairement hydrophobe (l'eau roule dessus sans rentrer). Versez un premier tiers d'arrosoir lentement, laissez 5 minutes le temps que la capillarité s'amorce, puis versez le reste : toute l'eau pénètre sans ruisseler !
 
@@ -55,3 +62,5 @@ Une toiture d'abri de jardin de seulement **15 m²** reçoit environ **10 000 li
 La canicule arrive (32 °C pendant une semaine) ! Choisissez votre **couverture de sol**, votre **rythme d'arrosage** et votre **moment de la journée**, puis observez en direct l'évolution de la réserve d'eau, de la température du sol, de la profondeur des racines et du risque de mildiou sur vos tomates.
 
 {{widget:simulateur-arrosage|Simulateur interactif : paillage et arrosage en plein été}}
+
+Maintenant que vous savez garder vos planches fraîches et vos racines profondes, découvrons dans le **chapitre 6.2** les grands gestes d'entretien qui démultiplient vos récoltes tout en économisant encore de l'eau : **tuteurage, taille raisonnée, buttage et irrigation gravitaire** (oyas et goutte-à-goutte basse pression).

@@ -1,4 +1,4 @@
-import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { mountCaseQuizWidget } from "./widget-common.js";
 
 const CASES = [
   {
@@ -159,129 +159,20 @@ const CASES = [
   },
 ];
 
-function mountAuxiliairesWidget() {
-  const host = document.querySelector('[data-widget="ami-ou-ravageur"]');
-  if (!host) return;
-
-  let current = 0;
-  let answers = new Map();
-  let done = isExerciseCompletedLocal("ami-ou-ravageur");
-
-  function render() {
-    const c = CASES[current];
-    const pickedIdx = answers.get(c.id);
-    const totalAnswered = answers.size;
-    let correctCount = 0;
-    for (const item of CASES) {
-      const idx = answers.get(item.id);
-      if (idx !== undefined && item.options[idx].ok) correctCount += 1;
-    }
-
-    if (totalAnswered === CASES.length && correctCount >= 5 && !done) {
-      done = true;
-      recordExerciseComplete("ami-ou-ravageur", { score: correctCount, total: CASES.length });
-    }
-
-    host.innerHTML = `
-      <div class="lab-header">
-        <div>
-          <p class="lab-kicker">Atelier diagnostic • Écologie du potager</p>
-          <h3>Allié précieux ou ravageur à réguler ?</h3>
-        </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" id="aux-badge">
-          ${done ? "✓ Diagnostic validé" : `${correctCount} / ${CASES.length} justes`}
-        </span>
-      </div>
-
-      <div class="case-tabs" role="tablist" aria-label="Cas d'observation">
-        ${CASES.map((item, idx) => {
-          const ans = answers.get(item.id);
-          const cls =
-            ans === undefined ? "" : item.options[ans].ok ? "is-solved" : "is-wrong";
-          return `
-            <button type="button" class="case-tab ${idx === current ? "is-active" : ""} ${cls}" data-case="${idx}">
-              Cas ${idx + 1}
-            </button>`;
-        }).join("")}
-      </div>
-
-      <div class="aux-card">
-        <h4>${escapeHtml(c.title)}</h4>
-        <p class="aux-scene">${escapeHtml(c.scene)}</p>
-
-        <div class="aux-options">
-          ${c.options
-            .map((opt, idx) => {
-              let stateCls = "";
-              if (pickedIdx !== undefined) {
-                if (idx === pickedIdx) stateCls = opt.ok ? "is-correct" : "is-wrong";
-                else if (opt.ok) stateCls = "is-reveal";
-              }
-              return `
-                <button type="button" class="aux-opt-btn ${stateCls}" data-opt="${idx}" ${
-                  pickedIdx !== undefined ? "disabled" : ""
-                }>
-                  ${escapeHtml(opt.label)}
-                </button>`;
-            })
-            .join("")}
-        </div>
-
-        ${
-          pickedIdx !== undefined
-            ? `<div class="lab-diagnosis ${c.options[pickedIdx].ok ? "is-ok" : "is-warn"}">
-                 <p>${escapeHtml(c.options[pickedIdx].feedback)}</p>
-               </div>`
-            : ""
-        }
-      </div>
-
-      <div class="lab-actions-row">
-        ${
-          current < CASES.length - 1
-            ? `<button type="button" class="btn btn-primary" id="aux-next">Cas suivant →</button>`
-            : `<button type="button" class="btn btn-secondary" id="aux-reset">Recommencer les 6 cas</button>`
-        }
-        ${
-          totalAnswered === CASES.length
-            ? `<span class="aux-score-note">${
-                correctCount >= 5
-                  ? `Excellent œil de naturaliste : ${correctCount} / ${CASES.length} !`
-                  : `Score : ${correctCount} / ${CASES.length} — visez au moins 5 / 6 pour valider l'atelier !`
-              }</span>`
-            : ""
-        }
-      </div>
-    `;
-
-    host.querySelectorAll("[data-case]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        current = Number(btn.dataset.case);
-        render();
-      });
-    });
-
-    host.querySelectorAll("[data-opt]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        if (answers.has(c.id)) return;
-        answers.set(c.id, Number(btn.dataset.opt));
-        render();
-      });
-    });
-
-    host.querySelector("#aux-next")?.addEventListener("click", () => {
-      current = Math.min(CASES.length - 1, current + 1);
-      render();
-    });
-
-    host.querySelector("#aux-reset")?.addEventListener("click", () => {
-      answers = new Map();
-      current = 0;
-      render();
-    });
-  }
-
-  render();
-}
-
-document.addEventListener("DOMContentLoaded", mountAuxiliairesWidget);
+document.addEventListener("DOMContentLoaded", () => {
+  mountCaseQuizWidget({
+    widgetId: "ami-ou-ravageur",
+    exerciseId: "ami-ou-ravageur",
+    kicker: "Atelier diagnostic • Écologie du potager",
+    heading: "Allié précieux ou ravageur à réguler ?",
+    tablistLabel: "Cas d'observation",
+    tabPrefix: "Cas",
+    nextLabel: "Cas suivant →",
+    resetLabel: "Recommencer les 6 cas",
+    minPassScore: 5,
+    passMessage: (s, t) => `Excellent œil de naturaliste : ${s} / ${t} !`,
+    failMessage: (s, t, m) =>
+      `Score : ${s} / ${t} — visez au moins ${m} / ${t} pour valider l'atelier !`,
+    cases: CASES,
+  });
+});

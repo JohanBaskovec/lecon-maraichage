@@ -140,8 +140,8 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
   [[modules.chapters]]
   slug = "semis-en-godets"
   number = "4.2"
-  title = "Élever ses plants en godets, éclaircir et endurcir"
-  subtitle = "Terreau de semis, prévention du filage, arrosage par le bas, endurcissage sur 7 jours et simulateur pépinière."
+  title = "Élever ses plants en godets, rempoter, endurcir et repiquer"
+  subtitle = "Terreau de semis, prévention du filage, rempotage, endurcissage sur 7 jours, protocole de repiquage et simulateur pépinière."
   published = true
   file = "chapters/04b-semis-godets.md"
   quiz = "chapters/04b-semis-godets.quiz.toml"
@@ -175,13 +175,13 @@ summary = "Éviter d'épuiser la terre et limiter naturellement les maladies gr�
 id = "eau-et-paillage"
 number = 6
 title = "L'eau, le paillage et l'entretien quotidien"
-summary = "Garder l'humidité dans le sol, protéger la terre du soleil brûlant et arroser moins souvent mais beaucoup plus efficacement."
+summary = "Garder l'humidité dans le sol, protéger la terre du soleil brûlant, conduire ses plantes en été et irriguer sans y passer ses soirées."
 
   [[modules.chapters]]
   slug = "pailler-et-arroser"
   number = "6.1"
   title = "Paillage vivant et arrosage raisonné"
-  subtitle = "Physique du paillis, rapport C/N des 4 paillis, racines profondes, arrosage au pied et simulateur d'été sur 7 jours."
+  subtitle = "Physique du paillis, rapport C/N des 4 paillis, faim d'azote, racines profondes, arrosage au pied et simulateur d'été."
   published = true
   file = "chapters/06-eau-paillage.md"
   quiz = "chapters/06-eau-paillage.quiz.toml"
@@ -191,11 +191,25 @@ summary = "Garder l'humidité dans le sol, protéger la terre du soleil brûlant
     id = "simulateur-arrosage"
     title = "Simulateur d'été : paillage et arrosage sur 7 jours"
 
+  [[modules.chapters]]
+  slug = "tuteurage-taille-irrigation"
+  number = "6.2"
+  title = "Tuteurer, tailler, butter et irriguer sans y passer ses soirées"
+  subtitle = "Port déterminé vs indéterminé, gourmands des tomates, ramage des grimpants, buttage, goutte-à-goutte gravitaire et oyas."
+  published = true
+  file = "chapters/06b-tuteurage-taille-irrigation.md"
+  quiz = "chapters/06b-tuteurage-taille-irrigation.quiz.toml"
+  cover_image = "tuteurage-taille-tomate.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-taille"
+    title = "Atelier : 5 gestes d'entretien d'été au potager"
+
 [[modules]]
 id = "sante-cultures"
 number = 7
-title = "Santé des cultures : prévention & alliés naturels"
-summary = "Inviter les auxiliaires au potager, poser un filet anti-insectes au bon moment et diagnostiquer sereinement les petits soucis."
+title = "Santé des cultures : prévention, alliés & diagnostics"
+summary = "Inviter les auxiliaires au potager, poser un filet anti-insectes au bon moment et diagnostiquer sereinement maladies et troubles physiologiques."
 
   [[modules.chapters]]
   slug = "auxiliaires-et-prevention"
@@ -211,11 +225,25 @@ summary = "Inviter les auxiliaires au potager, poser un filet anti-insectes au b
     id = "ami-ou-ravageur"
     title = "Atelier diagnostic : allié précieux ou ravageur ?"
 
+  [[modules.chapters]]
+  slug = "maladies-et-diagnostics"
+  number = "7.2"
+  title = "Maladies cryptogamiques, troubles physiologiques et prophylaxie bio"
+  subtitle = "Mildiou, alternariose, oïdium, « cul noir » de la tomate, triangle de la maladie, limites du cuivre et atelier diagnostic."
+  published = true
+  file = "chapters/07b-maladies-diagnostics.md"
+  quiz = "chapters/07b-maladies-diagnostics.quiz.toml"
+  cover_image = "maladies-feuilles-diagnostic.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-maladies"
+    title = "Atelier diagnostic : quelle maladie ou quel trouble physiologique ?"
+
 [[modules]]
 id = "premiere-saison"
 number = 8
-title = "Planifier sa première année et récolter"
-summary = "Enchaîner des cultures simples du printemps à l'hiver, récolter au meilleur goût et conserver ses légumes."
+title = "Planifier sa saison, cultiver 4 saisons et récolter"
+summary = "Enchaîner des cultures simples du printemps à l'hiver, prolonger la saison sans chauffage, produire ses graines et organiser un potager durable."
 
   [[modules.chapters]]
   slug = "calendrier-premiere-saison"
@@ -230,4 +258,19 @@ summary = "Enchaîner des cultures simples du printemps à l'hiver, récolter au
     [[modules.chapters.exercises]]
     id = "planificateur-saison"
     title = "Planificateur de 3 cultures successives sur l'année"
+
+  [[modules.chapters]]
+  slug = "quatre-saisons-et-graines"
+  number = "8.2"
+  title = "Prolonger la saison (P17, châssis), produire ses graines et passer à l'échelle"
+  subtitle = "Physique des abris froids, aération anti-surchauffe, F1 vs reproductibles, sécurité des courges, planches standardisées et simulateur thermique."
+  published = true
+  file = "chapters/08b-quatre-saisons-graines.md"
+  quiz = "chapters/08b-quatre-saisons-graines.quiz.toml"
+  cover_image = "abris-saison-froide.webp"
+
+    [[modules.chapters.exercises]]
+    id = "simulateur-abris"
+    title = "Simulateur d'abris froids : protéger sans surchauffer"
+
 

@@ -6,7 +6,7 @@ Une poignée de terre saine contient plus d'êtres vivants que d'humains sur la 
 
 ## Qu'y a-t-il vraiment dans une poignée de terre ?
 
-Un sol fertile est un équilibre subtil entre quatre éléments. Si l'on pouvait peser un volume de terre de jardin en bonne santé, on y trouverait environ :
+Un sol fertile est un équilibre subtil entre quatre éléments. Si l'on observait la composition **en volume** d'une terre de jardin en bonne santé, on y trouverait environ :
 
 - **45 % de matière minérale** : de minuscules morceaux de roche réduits au fil des millénaires en trois tailles différentes — le **sable** (grossier), le **limon** (fin) et l'**argile** (microscopique).
 - **25 % d'air** : indispensable ! Les racines et la majorité des micro-organismes utiles ont besoin de respirer. Un sol tassé ou noyé s'asphyxie vite.
@@ -52,15 +52,26 @@ Essayez l'atelier interactif ci-dessous pour apprendre à interpréter n'importe
 
 {{widget:test-bocal|Simulateur interactif du test du bocal}}
 
+### Plan d'action concret selon votre résultat
+
+Dès que votre bocal révèle une texture marquée, adaptez vos gestes dès la première saison :
+
+- **Si votre sol est très argileux (lourd, collant)** : aérer à la grelinette à l'**automne avant les gelées** afin que le gel fragmente naturellement les mottes durant l'hiver ; former des **planches légèrement surélevées** (10 à 15 cm) pour faciliter le drainage ; **ne jamais poser un pied ni un outil sur terre mouillée** ; recouvrir vos sillons de semis fins (carottes, laitues) d'un léger voile de **compost tamisé** pour éviter la croûte dure.
+- **Si votre sol est très sableux (léger, filtrant)** : **fractionner les apports de compost** en plusieurs petites doses dans l'année (car la matière organique s'y minéralise vite) ; faire d'un **paillage épais et permanent** votre priorité absolue ; arroser **plus fréquemment par quantités plus modestes** pour ne pas lessiver l'eau sous les racines.
+
 ## Les minéraux de la Terre et le « garde-manger » du sol
 
 D'où viennent les éléments minéraux qui nourrissent nos légumes ? De la lente dégradation de la **roche-mère** (granite, calcaire, schiste…) sous l'effet de la pluie, du gel, des racines et des acides sécrétés par les micro-organismes, complétée par le recyclage permanent des plantes mortes.
 
 Mais un sable pur, même riche en grains de quartz (silice), laisse tout filer dès la première averse. Pour que les nutriments restent disponibles pour les racines au lieu d'être lessivés dans la nappe phréatique, le sol a inventé une merveille de chimie naturelle : le **complexe argilo-humique (CAH)**.
 
-Les feuillets microscopiques d'**argile** et les molécules d'**humus** portent tous deux une charge électrique **négative (−)**. Reliés entre eux par des ions **calcium (Ca²⁺)** chargés positivement qui servent de « ponts », ils forment des grumeaux stables capables d'aimanter et de stocker les principaux minéraux nutritifs :
+Les feuillets microscopiques d'**argile** et les molécules d'**humus** portent tous deux une charge électrique **négative (−)**. Reliés entre eux par des ions **calcium (Ca²⁺)** chargés positivement qui servent de « ponts », ils forment des grumeaux stables capables d'aimanter et de stocker les ions nutritifs chargés **positivement (cations)** : l'**ammonium (NH₄⁺)**, le **potassium (K⁺)**, le **calcium (Ca²⁺)** et le **magnésium (Mg²⁺)**.
 
-- **Macro-éléments majeurs** : l'**azote** (NH₄⁺ / NO₃⁻), le **phosphore** (P) et le **potassium** (K⁺) — le fameux trio **N-P-K**.
+En revanche, les **nitrates (NO₃⁻)** portent une charge **négative (−)** : repoussés par le complexe argilo-humique comme deux pôles identiques d'aimants, ils restent libres dans l'eau du sol et sont très facilement **lessivés** par les pluies d'hiver sur une terre laissée nue — voilà pourquoi nous couvrirons toujours les planches d'engrais verts au module 5 ! Quant aux **phosphates**, également chargés négativement, ils sont retenus de façon indirecte grâce à des ponts de calcium ou d'oxydes de fer.
+
+Les plantes puisent ainsi trois grandes familles de minéraux :
+
+- **Macro-éléments majeurs** : l'**azote** (absorbé sous forme d'ammonium NH₄⁺ ou de nitrates NO₃⁻), le **phosphore** (P) et le **potassium** (K⁺) — le fameux trio **N-P-K**.
 - **Éléments secondaires** : le **calcium** (Ca²⁺), le **magnésium** (Mg²⁺, au cœur de la molécule de chlorophylle) et le **soufre** (S).
 - **Oligo-éléments** : **fer** (Fe), **bore** (B), **zinc** (Zn), **manganèse** (Mn)… nécessaires en quantités minuscules mais indispensables au bon fonctionnement des enzymes végétales.
 
@@ -69,6 +80,12 @@ Les feuillets microscopiques d'**argile** et les molécules d'**humus** portent 
 :::retenir Le rôle du pH du sol
 Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 à 14 (7 étant neutre). La grande majorité des légumes potagers s'épanouissent entre **pH 6,2 et 7,2** : dans cette zone, presque tous les minéraux restent solubles et faciles à absorber. Un sol trop acide (pH < 5,5, terre de bruyère) bloque le phosphore et le calcium ; un sol très calcaire (pH > 8) bloque souvent le fer, provoquant le jaunissement des jeunes feuilles (chlorose). Là encore, **l'humus du compost joue un rôle de tampon** qui ramène doucement les deux extrêmes vers l'équilibre.
 :::
+
+### Estimer son pH à la maison (et quand faire analyser en laboratoire)
+
+- **Le test du vinaigre blanc** : versez une cuillère à soupe de vinaigre blanc sur une petite poignée de terre humide. Si cela mousse nettement (effervescence de CO₂), votre sol est riche en **calcaire actif** (pH souvent supérieur à 7,5).
+- **Les bandelettes ou kits colorimétriques (~5 €)** : disponibles en jardinerie ou pharmacie, ils permettent de mesurer un mélange de terre et d'eau de pluie (ou déminéralisée) à 0,5 unité près.
+- **L'analyse en laboratoire (indispensable en ville)** : si vous jardinez en zone urbaine, périurbaine ou sur un ancien terrain remblayé, une analyse dédiée vaut largement son coût pour vérifier l'absence de **métaux lourds** (plomb, cadmium, arsenic) avant de consommer vos légumes-racines et légumes-feuilles.
 
 ## Les ingénieurs souterrains : vers de terre et mycorhizes
 
@@ -86,7 +103,7 @@ Contrairement aux idées reçues, tous les vers de terre ne font pas le même m�
 
 ### Le réseau des mycorhizes : l'« Internet » des racines
 
-Les racines d'un jeune légume n'explorent directement qu'une petite fraction du volume de terre. Heureusement, **plus de 85 % des plantes potagères** (tomates, carottes, poireaux, courges, haricots… à l'exception notable des choux et des épinards) concluent un pacte avec des champignons microscopiques bénéfiques appelés **mycorhizes**.
+Les racines d'un jeune légume n'explorent directement qu'une petite fraction du volume de terre. Heureusement, **plus de 85 % des plantes potagères** (tomates, carottes, poireaux, courges, haricots…) concluent un pacte avec des champignons microscopiques bénéfiques appelés **mycorhizes** — à l'exception notable de deux familles entières : les **Brassicacées** (choux, radis, navets, roquette) et les **Amaranthacées** (épinards, betteraves, blettes).
 
 Leurs filaments d'une finesse extrême (les *hyphes*) se branchent sur les racines et multiplient par **10 à 100** la surface d'exploration du sol ! Le marché est gagnant-gagnant :
 - Le champignon va chercher dans les minuscules pores de la terre de l'**eau** et du **phosphore** inaccessibles aux racines seules.

@@ -4,57 +4,57 @@ intro = "Vérifiez que vous comprenez le fonctionnement de la banque de graines 
 [[questions]]
 kind = "choice"
 id = "faux-q1"
-prompt = "Dans quelle couche du sol se trouvent les graines d'adventices qui germent réellement sur une planche préparée ?"
+prompt = "Dans quelle couche du sol se trouvent les graines d'adventices qui germent activement sur une planche préparée ?"
 options = [
-  "Uniquement entre 20 et 40 cm de profondeur",
-  "Dans les 2 premiers centimètres de surface, là où arrivent la lumière, la chaleur et l'oxygène",
-  "Seulement dans les graviers sous le sol",
-  "Uniquement sur les feuilles des légumes"
+  "Entre 10 et 25 cm de profondeur, près de l'humidité permanente",
+  "Uniquement dans la couche de compost mûr étalée sur la planche",
+  "Dans les 2 premiers centimètres recevant air, chaleur et lumière",
+  "De façon uniforme sur toute la profondeur travaillée par la bêche"
 ]
-correct_index = 1
-explanation = "La majorité des graines enfouies sous 3 à 4 cm restent en dormance faute de lumière. Seule la fine tranche superficielle (0–2 cm) lève activement."
+correct_index = 2
+explanation = "La majorité des graines enfouies sous 4 cm restent en dormance faute de lumière et d'oxygène. Seule la fine tranche superficielle (0–2 cm) lève activement."
 
 [[questions]]
 kind = "choice"
 id = "faux-q2"
-prompt = "Pourquoi un passage profond de 15 cm à la fin d'un faux-semis ruine-t-il tout le bénéfice de la technique ?"
+prompt = "Pourquoi un passage profond de 15 cm à la fin d'un faux-semis annule-t-il tout le bénéfice de la méthode ?"
 options = [
-  "Parce que le sarcloir ne peut pas pénétrer la terre",
-  "Parce qu'il remonte en pleine lumière des milliers de graines dormantes des couches profondes, qui vont germer en même temps que vos légumes",
-  "Parce qu'il fait disparaître définitivement l'eau du sol",
-  "Parce qu'il empêche les carottes de devenir orange"
+  "Il tasse excessivement la terre fine et bloque la levée des légumes",
+  "Il assèche la nappe phréatique et coupe définitivement la capillarité",
+  "Il détruit toutes les bactéries utiles situées dans les deux centimètres",
+  "Il remonte en surface des milliers de graines dormantes qui vont germer"
 ]
-correct_index = 1
-explanation = "Tout l'intérêt du faux-semis est de vider la couche 0–2 cm sans jamais la mélanger avec la banque de graines qui dort dessous !"
+correct_index = 3
+explanation = "Tout l'intérêt du faux-semis est de vider la couche 0–2 cm sans jamais la mélanger avec la banque de graines qui dort dessous : travailler profondément relance aussitôt une nouvelle vague d'adventices !"
 
 [[questions]]
 kind = "boolean"
 id = "faux-q3"
-prompt = "Vrai ou faux : le meilleur moment pour passer le sarcloir sur les adventices levées est juste avant une bonne pluie d'orage."
-answer = false
-explanation = "Faux ! Sur terre humide avant la pluie, les minuscules racines coupées ou déchaussées se repiquent immédiatement. Il faut toujours sarcler par temps sec, chaud et ensoleillé pour que les plantules dessèchent en 2 heures."
+prompt = "Vrai ou faux : pour qu'un sarclage au stade « fil blanc » soit efficace, il vaut mieux intervenir par un après-midi sec et ensoleillé plutôt qu'avant une averse."
+answer = true
+explanation = "Vrai ! Par temps sec et ensoleillé, les minuscules pousses coupées ou déchaussées à 1–2 cm dessèchent et meurent en deux heures. Juste avant la pluie, leurs petites racines risquent au contraire de se repiquer aussitôt."
 
 [[questions]]
 kind = "choice"
 id = "faux-q4"
 prompt = "Pourquoi ne faut-il jamais passer un motoculteur ou hacher à la bêche une parcelle envahie de chiendent ou de liseron ?"
 options = [
-  "Parce que ces plantes sont toxiques pour l'acier",
-  "Parce que leurs rhizomes et racines souterraines bouturent : chaque petit morceau coupé redonne une nouvelle plante",
-  "Parce qu'elles meurent immédiatement dès qu'on les arrose",
-  "Parce que ce sont des engrais verts qui disparaissent seuls au premier gel"
+  "Leur sève très acide corrode rapidement les dents et lames en acier",
+  "Chaque fragment de rhizome ou racine coupé bouture une nouvelle plante",
+  "Le travail mécanique les enfouit si profond qu'ils étouffent les vers",
+  "Ils libèrent des spores fongiques qui contaminent les semis suivants"
 ]
 correct_index = 1
-explanation = "Chiendent et liseron sont des vivaces à organes souterrains traçants : les fragmenter multiplie les plants par dix ! On extrait les rhizomes entiers à la grelinette ou on les épuise par occultation."
+explanation = "Chiendent et liseron sont des vivaces à organes souterrains traçants : les fragmenter multiplie les plants par dix ! On extrait les rhizomes entiers à la grelinette ou on les épuise par occultation longue et arrachages répétés."
 
 [[questions]]
 kind = "order"
 id = "faux-q5"
-prompt = "Remettez dans l'ordre les 4 étapes d'un faux-semis réussi avant de semer des carottes :"
+prompt = "Remettez dans l'ordre les 4 gestes qui encadrent un faux-semis réussi avant de semer des carottes :"
 steps = [
   "Affiner la planche au râteau et arroser copieusement sans déposer de graines",
-  "Attendre 10 à 14 jours que la première vague d'adventices de surface germe",
+  "Attendre que la première vague d'adventices lève au stade fil blanc ou cotylédons",
   "Passer le sarcloir oscillant à 2 cm maximum par un après-midi sec et ensoleillé",
-  "Semer les carottes le lendemain dans cette couche superficielle vidée de ses adventices"
+  "Semer les carottes dans cette fine couche superficielle vidée de ses concurrentes"
 ]
-explanation = "Arrosage à vide → levée des adventices → scalpage ultra-superficiel à 2 cm au soleil → vrai semis : jusqu'à 80 % de désherbage en moins !"
+explanation = "Arrosage à vide → levée des adventices de surface → scalpage ultra-superficiel à 2 cm au soleil → vrai semis : jusqu'à cinq fois moins de désherbage !"

@@ -40,12 +40,17 @@ export function hasLocalProgress() {
 
 export function buildSyncPayload() {
   const p = loadLocalProgress();
-  const quizzes = Object.entries(p.quizzes).map(([slug, q]) => ({
-    chapter_slug: slug,
-    score: Number(q.last_score ?? q.best_score ?? 0),
-    total: Number(q.total ?? 0),
-    missed_ids: Array.isArray(q.last_missed_ids) ? q.last_missed_ids : [],
-  }));
+  const quizzes = Object.entries(p.quizzes).map(([slug, q]) => {
+    const lastScore = Number(q.last_score ?? q.best_score ?? 0);
+    const bestScore = Number(q.best_score ?? lastScore);
+    return {
+      chapter_slug: slug,
+      score: lastScore,
+      best_score: Math.max(bestScore, lastScore),
+      total: Number(q.total ?? 0),
+      missed_ids: Array.isArray(q.last_missed_ids) ? q.last_missed_ids : [],
+    };
+  });
   return {
     read_chapters: p.read_chapters,
     completed_exercises: p.completed_exercises,
@@ -57,6 +62,31 @@ export function clearLocalProgress() {
   try {
     localStorage.removeItem(STORAGE_KEY);
   } catch {}
+}
+
+function saveLocalExercise(exerciseId) {
+  const local = loadLocalProgress();
+  if (!local.completed_exercises.includes(exerciseId)) {
+    local.completed_exercises.push(exerciseId);
+    saveLocalProgress(local);
+  }
+  return local;
+}
+
+function saveLocalQuiz(slug, score, total, missedIds) {
+  const local = loadLocalProgress();
+  const prev = local.quizzes[slug];
+  local.quizzes[slug] = {
+    chapter_slug: slug,
+    best_score: prev ? Math.max(Number(prev.best_score) || 0, score) : score,
+    total,
+    attempts: prev ? (Number(prev.attempts) || 0) + 1 : 1,
+    last_score: score,
+    last_missed_ids: missedIds,
+    last_attempt_at: new Date().toISOString(),
+  };
+  saveLocalProgress(local);
+  return local;
 }
 
 export async function setChapterRead(slug, completed) {
@@ -81,57 +111,58 @@ export async function setChapterRead(slug, completed) {
 
 export async function recordQuizAttempt(slug, score, total, missedIds) {
   if (isAuthenticated()) {
-    const res = await fetch(`/api/v1/quizzes/${encodeURIComponent(slug)}/attempt`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ score, total, missed_ids: missedIds }),
-    });
-    if (!res.ok) throw new Error("Impossible d'enregistrer le contrôle.");
-    return (await res.json()).progress;
+    try {
+      const res = await fetch(`/api/v1/quizzes/${encodeURIComponent(slug)}/attempt`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ score, total, missed_ids: missedIds }),
+      });
+      if (res.ok) {
+        return (await res.json()).progress;
+      }
+      // Fallback to localStorage if session expired (401) or transient server error so progress is not lost.
+      saveLocalQuiz(slug, score, total, missedIds);
+      return null;
+    } catch {
+      saveLocalQuiz(slug, score, total, missedIds);
+      return null;
+    }
   } else {
-    const local = loadLocalProgress();
-    const prev = local.quizzes[slug];
-    local.quizzes[slug] = {
-      chapter_slug: slug,
-      best_score: prev ? Math.max(prev.best_score, score) : score,
-      total,
-      attempts: prev ? prev.attempts + 1 : 1,
-      last_score: score,
-      last_missed_ids: missedIds,
-      last_attempt_at: new Date().toISOString(),
-    };
-    saveLocalProgress(local);
-    return local;
+    return saveLocalQuiz(slug, score, total, missedIds);
   }
 }
 
 export async function recordExerciseComplete(exerciseId, details = {}) {
   if (isAuthenticated()) {
-    // Also update the in-DOM server list so same-page re-renders stay accurate.
-    const shell = document.querySelector("[data-completed-exercises]");
-    if (shell) {
-      try {
-        const list = JSON.parse(shell.dataset.completedExercises || "[]");
-        if (Array.isArray(list) && !list.includes(exerciseId)) {
-          list.push(exerciseId);
-          shell.dataset.completedExercises = JSON.stringify(list);
-        }
-      } catch {}
+    try {
+      const res = await fetch(`/api/v1/exercises/${encodeURIComponent(exerciseId)}/complete`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ details }),
+      });
+      if (!res.ok) {
+        // Fallback locally so work isn't lost if session expired.
+        saveLocalExercise(exerciseId);
+        return null;
+      }
+      // Update in-DOM server list ONLY after server confirmation.
+      const shell = document.querySelector("[data-completed-exercises]");
+      if (shell) {
+        try {
+          const list = JSON.parse(shell.dataset.completedExercises || "[]");
+          if (Array.isArray(list) && !list.includes(exerciseId)) {
+            list.push(exerciseId);
+            shell.dataset.completedExercises = JSON.stringify(list);
+          }
+        } catch {}
+      }
+      return (await res.json()).progress;
+    } catch {
+      saveLocalExercise(exerciseId);
+      return null;
     }
-    const res = await fetch(`/api/v1/exercises/${encodeURIComponent(exerciseId)}/complete`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ details }),
-    });
-    if (!res.ok) return null;
-    return (await res.json()).progress;
   } else {
-    const local = loadLocalProgress();
-    if (!local.completed_exercises.includes(exerciseId)) {
-      local.completed_exercises.push(exerciseId);
-      saveLocalProgress(local);
-    }
-    return local;
+    return saveLocalExercise(exerciseId);
   }
 }
 
@@ -142,12 +173,11 @@ export async function recordExerciseComplete(exerciseId, details = {}) {
 export function isExerciseCompletedLocal(exerciseId) {
   if (isAuthenticated()) {
     const shell = document.querySelector("[data-completed-exercises]");
-    if (!shell) return false;
-    try {
-      const list = JSON.parse(shell.dataset.completedExercises || "[]");
-      return Array.isArray(list) && list.includes(exerciseId);
-    } catch {
-      return false;
+    if (shell) {
+      try {
+        const list = JSON.parse(shell.dataset.completedExercises || "[]");
+        if (Array.isArray(list) && list.includes(exerciseId)) return true;
+      } catch {}
     }
   }
   return loadLocalProgress().completed_exercises.includes(exerciseId);
@@ -155,13 +185,24 @@ export function isExerciseCompletedLocal(exerciseId) {
 
 /* ---------- Page Initializers ---------- */
 
+function initPrintButton() {
+  const btn = document.getElementById("print-sheets-btn");
+  if (!btn) return;
+  btn.addEventListener("click", () => window.print());
+}
+
 function initLogoutButtons() {
   const ids = ["logout-btn", "auth-page-logout-btn"];
   for (const id of ids) {
     const btn = document.getElementById(id);
     if (!btn) continue;
     btn.addEventListener("click", async () => {
-      await fetch("/api/v1/auth/logout", { method: "POST" });
+      btn.disabled = true;
+      try {
+        await fetch("/api/v1/auth/logout", { method: "POST" });
+      } catch {
+        // Redirect anyway so UI refreshes session state cleanly.
+      }
       window.location.href = "/";
     });
   }
@@ -169,53 +210,43 @@ function initLogoutButtons() {
 
 function initHomeProgress() {
   const summaryBox = document.getElementById("home-progress-summary");
-  if (!summaryBox) return;
+  if (!summaryBox || isAuthenticated()) return;
 
   const publishedCount = Number(summaryBox.dataset.publishedCount || 0);
   const progressText = document.getElementById("home-progress-text");
   const progressBar = document.getElementById("home-progress-bar");
   const heroCta = document.getElementById("hero-start-cta");
 
-  if (!isAuthenticated()) {
-    const local = loadLocalProgress();
-    const readSet = new Set(local.read_chapters);
-    let readCount = 0;
-    let firstUnread = null;
+  const local = loadLocalProgress();
+  const readSet = new Set(local.read_chapters);
+  let readCount = 0;
+  let firstUnread = null;
 
-    document.querySelectorAll(".chapter-card.is-published").forEach((card) => {
-      const slug = card.dataset.chapterSlug;
-      const num = card.dataset.chapterNumber;
-      const badge = card.querySelector("[data-status-badge]");
-      if (readSet.has(slug)) {
-        if (badge) badge.textContent = "✓ Lu";
-        readCount += 1;
-      } else if (!firstUnread) {
-        firstUnread = { slug, num };
-      }
-    });
+  document.querySelectorAll(".chapter-card.is-published").forEach((card) => {
+    const slug = card.dataset.chapterSlug;
+    const num = card.dataset.chapterNumber;
+    const badge = card.querySelector("[data-status-badge]");
+    if (readSet.has(slug)) {
+      if (badge) badge.textContent = "✓ Lu";
+      readCount += 1;
+    } else if (!firstUnread) {
+      firstUnread = { slug, num };
+    }
+  });
 
-    if (progressText) {
-      progressText.textContent = `${readCount} / ${publishedCount} chapitres lus`;
-    }
-    if (progressBar && publishedCount > 0) {
-      progressBar.style.width = `${Math.round((readCount / publishedCount) * 100)}%`;
-    }
-    if (heroCta && readCount > 0) {
-      if (firstUnread) {
-        heroCta.href = `/cours/${encodeURIComponent(firstUnread.slug)}`;
-        heroCta.textContent = `Reprendre : Chapitre ${firstUnread.num}`;
-      } else {
-        heroCta.href = "/carnet";
-        heroCta.textContent = "Voir mon carnet (100 % lu)";
-      }
-    }
-  } else {
-    const text = progressText?.textContent || "0 / 1";
-    const m = text.match(/(\d+)\s*\/\s*(\d+)/);
-    if (m && progressBar) {
-      const done = Number(m[1]);
-      const tot = Number(m[2]);
-      progressBar.style.width = tot > 0 ? `${Math.round((done / tot) * 100)}%` : "0%";
+  if (progressText) {
+    progressText.textContent = `${readCount} / ${publishedCount} chapitres lus`;
+  }
+  if (progressBar && publishedCount > 0) {
+    progressBar.style.width = `${Math.round((readCount / publishedCount) * 100)}%`;
+  }
+  if (heroCta && readCount > 0) {
+    if (firstUnread) {
+      heroCta.href = `/cours/${encodeURIComponent(firstUnread.slug)}`;
+      heroCta.textContent = `Reprendre : Chapitre ${firstUnread.num}`;
+    } else {
+      heroCta.href = "/carnet";
+      heroCta.textContent = "Voir mon carnet (100 % lu)";
     }
   }
 }
@@ -253,7 +284,7 @@ function initChapterReadToggle() {
     }
     if (local.quizzes[slug] && tocQuizScore) {
       const q = local.quizzes[slug];
-      tocQuizScore.textContent = `Meilleur score : ${q.best_score} / ${q.total}`;
+      tocQuizScore.textContent = `Meilleur score : ${Number(q.best_score) || 0} / ${Number(q.total) || 0}`;
     }
   }
 
@@ -264,7 +295,9 @@ function initChapterReadToggle() {
       await setChapterRead(slug, next);
       applyState(next);
     } catch (err) {
-      alert(err.message || "Erreur lors de l'enregistrement.");
+      if (hint) {
+        hint.textContent = err.message || "Erreur lors de l'enregistrement. Réessayez.";
+      }
     } finally {
       btn.disabled = false;
     }
@@ -275,15 +308,23 @@ function initChapterReadingUX() {
   const bar = document.getElementById("reading-progress-bar");
   const article = document.querySelector(".chapter-article");
   if (bar && article) {
+    let rafPending = false;
     const updateBar = () => {
+      rafPending = false;
       const rect = article.getBoundingClientRect();
       const total = Math.max(1, article.offsetHeight - window.innerHeight * 0.75);
       const passed = Math.max(0, -rect.top);
       const pct = Math.min(100, Math.round((passed / total) * 100));
       bar.style.width = `${pct}%`;
     };
-    window.addEventListener("scroll", updateBar, { passive: true });
-    window.addEventListener("resize", updateBar, { passive: true });
+    const schedule = () => {
+      if (!rafPending) {
+        rafPending = true;
+        window.requestAnimationFrame(updateBar);
+      }
+    };
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule, { passive: true });
     updateBar();
   }
 
@@ -297,7 +338,10 @@ function initChapterReadingUX() {
     if (targets.length > 0) {
       const setActive = (id) => {
         for (const item of targets) {
-          item.link.classList.toggle("is-active", item.el.id === id);
+          const active = item.el.id === id;
+          item.link.classList.toggle("is-active", active);
+          if (active) item.link.setAttribute("aria-current", "location");
+          else item.link.removeAttribute("aria-current");
         }
       };
 
@@ -339,14 +383,20 @@ function initLightbox() {
   const stage = modal.querySelector(".lightbox-stage");
   const capEl = modal.querySelector(".lightbox-caption");
   const closeBtn = modal.querySelector(".lightbox-close");
+  let lastFocused = null;
 
   function close() {
     modal.hidden = true;
     stage.innerHTML = "";
     document.body.classList.remove("lightbox-open");
+    if (lastFocused && typeof lastFocused.focus === "function") {
+      lastFocused.focus({ preventScroll: true });
+    }
+    lastFocused = null;
   }
 
   function openWith(el) {
+    lastFocused = document.activeElement;
     const figure = el.closest("figure");
     const captionText = figure?.querySelector("figcaption")?.textContent?.trim() || "";
     stage.innerHTML = "";
@@ -360,6 +410,11 @@ function initLightbox() {
     } else {
       const clone = el.cloneNode(true);
       clone.classList.add("lightbox-svg");
+      // Avoid duplicating SVG title/desc IDs already in the document.
+      clone.removeAttribute("aria-labelledby");
+      clone.querySelectorAll("[id]").forEach((node) => {
+        node.setAttribute("id", `lb-${node.getAttribute("id")}`);
+      });
       stage.appendChild(clone);
     }
     capEl.textContent = captionText;
@@ -372,7 +427,18 @@ function initLightbox() {
   figures.forEach((el) => {
     el.classList.add("is-zoomable");
     el.setAttribute("tabindex", "0");
+    el.setAttribute("role", "button");
+    el.setAttribute("aria-haspopup", "dialog");
     el.setAttribute("title", "Cliquer pour agrandir");
+    const fig = el.closest("figure");
+    if (fig && !fig.querySelector(".zoom-hint")) {
+      const badge = document.createElement("span");
+      badge.className = "zoom-hint no-print";
+      badge.setAttribute("aria-hidden", "true");
+      badge.textContent = "Agrandir";
+      fig.classList.add("has-zoom-hint");
+      fig.appendChild(badge);
+    }
     el.addEventListener("click", () => openWith(el));
     el.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
@@ -387,7 +453,15 @@ function initLightbox() {
     if (e.target === modal) close();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && !modal.hidden) close();
+    if (modal.hidden) return;
+    if (e.key === "Escape") {
+      e.preventDefault();
+      close();
+    } else if (e.key === "Tab") {
+      // Focus trap: keep keyboard focus inside the modal dialog.
+      e.preventDefault();
+      closeBtn.focus();
+    }
   });
 }
 
@@ -397,7 +471,14 @@ function initAnonymousDashboard() {
 
   const catalogEl = document.getElementById("dashboard-catalog");
   if (!catalogEl) return;
-  const catalog = JSON.parse(catalogEl.textContent || "[]");
+  let catalog = [];
+  try {
+    catalog = JSON.parse(catalogEl.textContent || "[]");
+  } catch {
+    return;
+  }
+  if (!Array.isArray(catalog)) return;
+
   const local = loadLocalProgress();
   const readSet = new Set(local.read_chapters);
   const exSet = new Set(local.completed_exercises);
@@ -408,7 +489,7 @@ function initAnonymousDashboard() {
   const missedCards = [];
 
   for (const ch of catalog) {
-    const tr = document.querySelector(`tr[data-dash-slug="${ch.slug}"]`);
+    const tr = document.querySelector(`tr[data-dash-slug="${CSS.escape(ch.slug)}"]`);
     const isRead = readSet.has(ch.slug);
     if (isRead) readCount++;
 
@@ -434,9 +515,12 @@ function initAnonymousDashboard() {
       const quizCell = tr.querySelector("[data-dash-quiz]");
       const q = local.quizzes[ch.slug];
       if (quizCell && q) {
-        const cls = q.best_score === q.total ? "tag-ok" : "tag-warn";
-        const plural = q.attempts > 1 ? "s" : "";
-        quizCell.innerHTML = `<span class="tag ${cls}">${q.best_score} / ${q.total} (${q.attempts} essai${plural})</span>`;
+        const best = Number(q.best_score) || 0;
+        const total = Number(q.total) || Number(ch.quiz_total) || 0;
+        const attempts = Number(q.attempts) || 1;
+        const cls = best >= total && total > 0 ? "tag-ok" : "tag-warn";
+        const plural = attempts > 1 ? "s" : "";
+        quizCell.innerHTML = `<span class="tag ${cls}">${best} / ${total} (${attempts} essai${plural})</span>`;
       }
     }
 
@@ -500,17 +584,28 @@ function initAuthForms() {
       errorBox.textContent = msg || "";
     }
 
-    document.querySelectorAll("[data-auth-tab]").forEach((tab) => {
-      tab.addEventListener("click", () => {
-        const target = tab.dataset.authTab;
-        document.querySelectorAll("[data-auth-tab]").forEach((t) => {
-          const active = t.dataset.authTab === target;
-          t.classList.toggle("is-active", active);
-          t.setAttribute("aria-selected", active ? "true" : "false");
-        });
-        regForm.hidden = target !== "register";
-        loginForm.hidden = target !== "login";
-        showError("");
+    const tabs = Array.from(document.querySelectorAll("[data-auth-tab]"));
+    function activateTab(target) {
+      tabs.forEach((t) => {
+        const active = t.dataset.authTab === target;
+        t.classList.toggle("is-active", active);
+        t.setAttribute("aria-selected", active ? "true" : "false");
+        t.setAttribute("tabindex", active ? "0" : "-1");
+      });
+      regForm.hidden = target !== "register";
+      loginForm.hidden = target !== "login";
+      showError("");
+    }
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener("click", () => activateTab(tab.dataset.authTab));
+      tab.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+          e.preventDefault();
+          const nextIdx = (idx + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+          activateTab(tabs[nextIdx].dataset.authTab);
+          tabs[nextIdx].focus();
+        }
       });
     });
 
@@ -539,7 +634,9 @@ function initAuthForms() {
           showError(body.error || "Impossible de créer le compte.");
           return;
         }
-        clearLocalProgress();
+        if (body.synced !== false) {
+          clearLocalProgress();
+        }
         window.location.href = "/carnet";
       } catch {
         showError("Erreur réseau. Réessayez dans un instant.");
@@ -571,7 +668,9 @@ function initAuthForms() {
           showError(body.error || "Connexion impossible.");
           return;
         }
-        clearLocalProgress();
+        if (body.synced !== false) {
+          clearLocalProgress();
+        }
         window.location.href = "/carnet";
       } catch {
         showError("Erreur réseau. Réessayez dans un instant.");
@@ -603,21 +702,32 @@ function initAuthForms() {
     e.preventDefault();
     setAccountMsg("", "");
     const display_name = profileForm.display_name.value.trim();
-    const res = await fetch("/api/v1/account/profile", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ display_name }),
-    });
-    const body = await res.json().catch(() => ({}));
-    if (!res.ok) {
-      setAccountMsg("", body.error || "Impossible de mettre à jour le nom.");
-      return;
+    const submitBtn = profileForm.querySelector("button[type='submit']");
+    if (submitBtn) submitBtn.disabled = true;
+    try {
+      const res = await fetch("/api/v1/account/profile", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ display_name }),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setAccountMsg("", body.error || "Impossible de mettre à jour le nom.");
+        return;
+      }
+      const newName = body.user.display_name;
+      const heading = document.getElementById("account-display-heading");
+      const navName = document.getElementById("nav-display-name");
+      const navInitial = document.querySelector(".user-initial");
+      if (heading) heading.textContent = newName;
+      if (navName) navName.textContent = newName;
+      if (navInitial && newName) navInitial.textContent = Array.from(newName)[0];
+      setAccountMsg("Nom affiché mis à jour !", "");
+    } catch {
+      setAccountMsg("", "Erreur réseau. Réessayez dans un instant.");
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
     }
-    const heading = document.getElementById("account-display-heading");
-    const navName = document.getElementById("nav-display-name");
-    if (heading) heading.textContent = body.user.display_name;
-    if (navName) navName.textContent = body.user.display_name;
-    setAccountMsg("Nom affiché mis à jour !", "");
   });
 
   passwordForm?.addEventListener("submit", async (e) => {
@@ -625,35 +735,52 @@ function initAuthForms() {
     setAccountMsg("", "");
     const current_password = passwordForm.current_password.value;
     const new_password = passwordForm.new_password.value;
-    const res = await fetch("/api/v1/account/password", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ current_password, new_password }),
-    });
-    const body = await res.json().catch(() => ({}));
-    if (!res.ok) {
-      setAccountMsg("", body.error || "Impossible de modifier le mot de passe.");
-      return;
+    const submitBtn = passwordForm.querySelector("button[type='submit']");
+    if (submitBtn) submitBtn.disabled = true;
+    try {
+      const res = await fetch("/api/v1/account/password", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ current_password, new_password }),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setAccountMsg("", body.error || "Impossible de modifier le mot de passe.");
+        return;
+      }
+      passwordForm.reset();
+      setAccountMsg("Mot de passe modifié ! Toutes les autres sessions ont été déconnectées.", "");
+    } catch {
+      setAccountMsg("", "Erreur réseau. Réessayez dans un instant.");
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
     }
-    passwordForm.reset();
-    setAccountMsg("Mot de passe modifié avec succès !", "");
   });
 
   deleteForm?.addEventListener("submit", async (e) => {
     e.preventDefault();
     setAccountMsg("", "");
     const password = deleteForm.password.value;
-    const res = await fetch("/api/v1/account", {
-      method: "DELETE",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ password }),
-    });
-    const body = await res.json().catch(() => ({}));
-    if (!res.ok) {
-      setAccountMsg("", body.error || "Suppression impossible.");
-      return;
+    const submitBtn = deleteForm.querySelector("button[type='submit']");
+    if (submitBtn) submitBtn.disabled = true;
+    try {
+      const res = await fetch("/api/v1/account", {
+        method: "DELETE",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password }),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setAccountMsg("", body.error || "Suppression impossible.");
+        return;
+      }
+      clearLocalProgress();
+      window.location.href = "/";
+    } catch {
+      setAccountMsg("", "Erreur réseau. Réessayez dans un instant.");
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
     }
-    window.location.href = "/";
   });
 }
 
@@ -696,7 +823,11 @@ function initGlossarySearch() {
   catBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       activeCat = btn.dataset.glossaryCat;
-      catBtns.forEach((b) => b.classList.toggle("is-active", b === btn));
+      catBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
       applyFilter();
     });
   });
@@ -707,10 +838,12 @@ export function escapeHtml(str) {
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;");
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+  initPrintButton();
   initLogoutButtons();
   initHomeProgress();
   initChapterReadToggle();

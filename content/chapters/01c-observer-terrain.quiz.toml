@@ -1,61 +1,60 @@
 title = "Contrôle de connaissances — Observer son terrain & microclimats"
-intro = "Vérifiez vos réflexes d'observation du soleil, du vent, du relief et de l'eau avant de dessiner vos premières planches."
+intro = "Vérifiez vos réflexes d'observation du soleil, du vent, du relief et de l'eau avant de choisir vos outils et vos premières planches."
 
 [[questions]]
 kind = "choice"
 id = "terrain-q1"
 prompt = "Combien d'heures de soleil direct par jour faut-il au minimum pour que des légumes-fruits (tomates, courgettes, haricots) produisent bien ?"
 options = [
-  "1 à 2 heures suffisent largement",
-  "6 à 8 heures et plus",
-  "Ils préfèrent l'ombre complète toute la journée",
-  "La lumière n'influence pas la production des fruits"
+  "Environ 2 à 3 heures de soleil le matin",
+  "Entre 3 et 5 heures à mi-ombre légère",
+  "Au moins 6 à 8 heures de plein soleil",
+  "Exactement 4 heures à l'abri de midi"
 ]
-correct_index = 1
-explanation = "Les légumes-fruits fabriquent beaucoup de sucres pour nourrir leurs fleurs et leurs fruits : ils ont besoin d'au moins 6 à 8 heures de plein soleil direct par jour."
+correct_index = 2
+explanation = "Les légumes-fruits fabriquent beaucoup de sucres pour nourrir leurs fleurs et leurs fruits : ils ont besoin d'au moins 6 à 8 heures de plein soleil direct par jour. Les zones de 3 à 5 heures conviennent mieux aux légumes-feuilles."
 
 [[questions]]
 kind = "choice"
 id = "terrain-q2"
-prompt = "Pourquoi un potager placé au tout fond d'une cuvette ou d'un vallon gèle-t-il plus souvent qu'à mi-pente ?"
+prompt = "Pourquoi un potager installé au fond d'un vallon gèle-t-il plus souvent au printemps qu'une parcelle située à mi-pente ?"
 options = [
-  "Parce que le soleil ne brille jamais dans les vallées",
-  "Parce que l'air froid, plus dense et plus lourd, coule le long des pentes et s'accumule dans les points bas",
-  "Parce que la terre est toujours sableuse en bas de pente",
-  "Parce que les vers de terre refroidissent le sol"
+  "L'air froid, plus dense, glisse le long des pentes et stagne en bas",
+  "Le vent souffle toujours beaucoup plus fort au fond d'une cuvette",
+  "Le soleil de midi ne réchauffe jamais suffisamment le bas d'un vallon",
+  "La terre y est systématiquement trop sableuse pour garder la chaleur"
 ]
-correct_index = 1
-explanation = "Par nuit claire sans vent, l'air refroidi au contact du sol descend par gravité vers les points bas et forme une « poche de gel ». Une mi-pente exposée au sud reste naturellement plus douce."
+correct_index = 0
+explanation = "Par nuit claire sans vent, l'air refroidi au contact du sol descend par gravité vers les points bas et forme une « poche de gel ». Une mi-pente exposée au sud ou sud-est reste naturellement plus douce."
 
 [[questions]]
 kind = "boolean"
 id = "terrain-q3"
-prompt = "Vrai ou faux : un mur plein totalement étanche protège les cultures du vent beaucoup plus loin qu'une haie arbustive perméable."
-answer = false
-explanation = "Faux ! Un mur plein crée de violents tourbillons rabattants et ne protège guère au-delà de 3 fois sa hauteur. Une haie perméable à ~50 % freine doucement l'air et abrite le jardin sur 10 à 12 fois sa hauteur."
+prompt = "Vrai ou faux : une haie arbustive perméable à environ 50 % protège le potager du vent beaucoup plus loin qu'un mur plein de même hauteur."
+answer = true
+explanation = "Vrai ! Un mur plein accélère l'air au sommet et crée des tourbillons violents au-delà d'environ 3 fois sa hauteur. Une haie perméable filtre doucement le flux et abrite les cultures sur 10 à 15 fois sa hauteur (10 à 12× en pratique)."
 
 [[questions]]
 kind = "choice"
 id = "terrain-q4"
-prompt = "Quel type de légumes tire le meilleur parti d'une zone ne recevant que 3 à 5 heures de soleil (mi-ombre légère l'après-midi) ?"
+prompt = "Quel point de vigilance faut-il anticiper lorsqu'on cultive juste au pied d'un mur en pierre exposé plein sud ?"
 options = [
-  "Les aubergines et les melons",
-  "Les tomates cerises",
-  "Les laitues, épinards, mâche et persil",
-  "Les courges butternut"
-]
-correct_index = 2
-explanation = "Les légumes-feuilles se contentent de 3 à 5 heures de soleil direct ; une ombre fraîche en plein après-midi d'été limite même leur montée en graine précoce."
-
-[[questions]]
-kind = "choice"
-id = "terrain-q5"
-prompt = "Quel est l'effet d'un mur en pierre exposé plein sud juste derrière une planche de tomates ?"
-options = [
-  "Il refroidit le sol en bloquant la pluie",
-  "Il stocke la chaleur solaire la journée et la restitue la nuit par inertie thermique (+2 à +4 °C)",
-  "Il empêche la photosynthèse des tomates",
-  "Il attire systématiquement les gelées tardives"
+  "Un sol constamment gorgé d'eau qui provoque l'asphyxie racinaire",
+  "Un sol très sec par effet parapluie et des coups de chaud en été",
+  "Un manque chronique de chaleur qui retarde les semis printaniers",
+  "Des poches de gel printanier plus fréquentes qu'en plein champ"
 ]
 correct_index = 1
-explanation = "La masse minérale du mur accumule l'énergie solaire diurne et la rayonne lentement la nuit, créant un microclimat plus chaud et précoce."
+explanation = "Si l'inertie thermique du mur réchauffe les nuits de printemps (+2 à +4 °C), son effet parapluie assèche fortement le sol à sa base et la réverbération estivale dépasse facilement 35 °C : il faut bien pailler, arroser et décaler légèrement la planche."
+
+[[questions]]
+kind = "order"
+id = "terrain-q5"
+prompt = "Remettez dans un ordre logique ces 4 étapes d'observation et d'implantation avant de tracer vos premières planches :"
+steps = [
+  "Observer la course du soleil et les ombres à trois moments d'une journée claire",
+  "Repérer les vents dominants, les zones humides et les poches de gel en bas de pente",
+  "Installer le récupérateur d'eau de pluie et les planches prioritaires près du chemin quotidien",
+  "Réserver le plein soleil aux légumes-fruits et la mi-ombre fraîche aux légumes-feuilles"
+]
+explanation = "On observe d'abord lumière, vent et relief, puis on organise la praticité (eau et proximité de la maison) avant d'affecter chaque famille de légumes au microclimat qui lui correspond."

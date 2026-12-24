@@ -9,7 +9,7 @@
   --card: #fffdfa;
   --ink: #25201a;
   --ink-soft: #594f44;
-  --ink-muted: #7a6f62;
+  --ink-muted: #635a4f;
 
   --forest: #2f5938;
   --forest-deep: #214128;
@@ -52,6 +52,28 @@ html {
   font-size: 17px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--forest);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.5rem;
+  z-index: 200;
+  padding: 0.65rem 1.1rem;
+  background: var(--forest);
+  color: #fff;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
 }
 
 body {
@@ -1458,18 +1480,21 @@ code {
 
 .order-btns {
   display: flex;
-  gap: 0.3rem;
+  gap: 0.4rem;
 }
 
 .order-move-btn {
-  width: 30px;
-  height: 30px;
-  border-radius: 5px;
+  min-width: 40px;
+  min-height: 40px;
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
   border: 1px solid var(--rule-strong);
   background: var(--card);
   color: var(--ink);
   cursor: pointer;
   font-weight: 700;
+  font-size: 1rem;
 }
 
 .order-move-btn:hover:not(:disabled) {
@@ -1941,19 +1966,6 @@ code {
 
 .footer-links a:hover {
   color: var(--forest);
-}
-
-.error-body {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 100vh;
-}
-
-.error-box {
-  text-align: center;
-  padding: 2.5rem;
-  max-width: 460px;
 }
 
 /* ---------- Modules 5–8 Interactive Workshops ---------- */
@@ -2876,25 +2888,164 @@ body.lightbox-open {
     align-items: flex-start;
     padding: 0.75rem 1.25rem;
   }
+
+  .rot-grid-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .rot-grid {
+    min-width: 460px;
+  }
+}
+
+/* ---------- Chapter glossary chips, quiz fieldsets & lightbox zoom hint ---------- */
+
+.chapter-glossary-bar {
+  margin: 2.2rem 0 0;
+  padding: 1.15rem 1.35rem;
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+}
+
+.chapter-glossary-title {
+  margin: 0 0 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.chapter-glossary-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.glossary-chip {
+  display: inline-block;
+  padding: 0.32rem 0.72rem;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--rule-strong);
+  color: var(--forest-deep);
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.glossary-chip:hover {
+  background: var(--forest-tint);
+  border-color: var(--forest);
+}
+
+.glossary-card:target {
+  border-color: var(--forest);
+  box-shadow: 0 0 0 3px rgba(47, 89, 56, 0.2);
+  scroll-margin-top: 5rem;
+}
+
+.quiz-fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.quiz-fieldset legend {
+  width: 100%;
+  padding: 0;
+}
+
+.quiz-expected-order {
+  margin: 0.6rem 0 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+.quiz-expected-order li + li {
+  margin-top: 0.25rem;
+}
+
+figure.has-zoom-hint {
+  position: relative;
+}
+
+.zoom-hint {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(37, 32, 26, 0.76);
+  color: #faf7f0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 @media print {
+  @page {
+    margin: 12mm;
+  }
+
   .site-header,
   .site-footer,
   .no-print,
-  .reading-progress-track {
+  .skip-link,
+  .reading-progress-track,
+  .chapter-toc,
+  .breadcrumb,
+  .interactive-lab,
+  .quiz-section,
+  .chapter-completion-bar,
+  .chapter-pager,
+  .zoom-hint {
     display: none !important;
   }
 
   body {
     background: #fff;
     color: #000;
+    font-size: 11pt;
+  }
+
+  .chapter-layout {
+    display: block;
+  }
+
+  .dash-table-wrap {
+    overflow: visible !important;
+  }
+
+  .sheet-table {
+    font-size: 9.5pt;
+    width: 100%;
   }
 
   .sheet-card {
     break-inside: avoid;
+    page-break-inside: avoid;
     box-shadow: none;
     border-color: #bbb;
     margin-bottom: 1rem;
   }
 }
+

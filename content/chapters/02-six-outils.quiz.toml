@@ -1,51 +1,51 @@
 title = "Contrôle de connaissances — Les outils manuels"
-intro = "Vérifiez que vous associez le bon outil à chaque geste et que vous connaissez les règles d'ergonomie qui protègent votre dos."
+intro = "Vérifiez que vous associez le bon outil à chaque geste et que vous maîtrisez les règles d'ergonomie qui protègent votre dos."
 
 [[questions]]
 kind = "choice"
 id = "outils-q1"
 prompt = "Pourquoi un maraîcher bio tend-il un cordeau avant de tracer ses rangs de semis ?"
 options = [
-  "Uniquement pour que le jardin soit plus joli sur les photos",
-  "Parce que des rangs droits permettent ensuite de sarcler très vite entre les lignes sans couper les légumes",
-  "Pour éloigner les oiseaux grâce à la ficelle en jute",
-  "Pour retenir l'eau d'arrosage le long du fil"
+  "Pour mesurer la profondeur exacte de chaque sillon sur la planche",
+  "Pour retenir l'eau d'arrosage en pluie fine le long de la ficelle",
+  "Pour empêcher les oiseaux de picorer les graines fraîchement semées",
+  "Pour sarcler vite entre des rangs droits sans couper les légumes"
 ]
-correct_index = 1
-explanation = "Un rang parfaitement rectiligne permet de faire glisser le sarcloir oscillant au ras des jeunes plants en toute confiance, ce qui divise considérablement le temps de désherbage."
+correct_index = 3
+explanation = "Un rang parfaitement rectiligne permet de faire glisser le sarcloir oscillant au ras des jeunes plants en toute confiance, ce qui divise par trois le temps de désherbage."
 
 [[questions]]
 kind = "choice"
 id = "outils-q2"
-prompt = "Comment doit-on orienter la pomme d'un arrosoir lorsqu'on arrose un semis tout juste fait ?"
+prompt = "Comment doit-on orienter la pomme d'un arrosoir lorsqu'on arrose un semis tout juste réalisé ?"
 options = [
-  "Retirer la pomme pour verser l'eau plus rapidement directement au goulot",
-  "Diriger les trous verticalement vers le bas au plus près du sol",
-  "Orienter les trous vers le haut pour que l'eau retombe en pluie fine par gravité",
-  "Arroser uniquement avec un tuyau à forte pression"
+  "Trous vers le haut pour que l'eau retombe en pluie très fine",
+  "Trous vers le bas au ras du sol pour limiter l'évaporation",
+  "Sans la pomme, au goulot, pour imbiber vite tout le sillon",
+  "Inclinée sur le côté afin de ramener la terre sur les graines"
 ]
-correct_index = 2
-explanation = "Trous vers le haut, l'eau décrit un petit arc et retombe doucement en fines gouttelettes : les graines légères restent bien à leur place et la terre ne se tasse pas."
+correct_index = 0
+explanation = "Trous vers le haut, l'eau décrit un petit arc et retombe doucement en fines gouttelettes par gravité : les graines légères restent bien à leur place et la terre ne se tasse pas en croûte."
 
 [[questions]]
 kind = "boolean"
 id = "outils-q3"
 prompt = "Vrai ou faux : le sarcloir oscillant est conçu pour arracher de grandes mauvaises herbes déjà hautes de 30 cm et bien enracinées."
 answer = false
-explanation = "Faux ! Le sarcloir oscillant brille en prévention, au stade « fil blanc » ou sur de toutes jeunes plantules de 1 à 3 cm qu'il tranche en surface en quelques secondes."
+explanation = "Faux ! Le sarcloir oscillant brille en prévention, dès le stade « fil blanc » (minuscule germe blanc sous ou au ras de la croûte) ou au stade cotylédons, qu'il tranche à 1–2 cm de profondeur en quelques secondes."
 
 [[questions]]
 kind = "choice"
 id = "outils-q4"
 prompt = "Quelle est la bonne longueur de manche pour un râteau ou un sarcloir utilisé debout ?"
 options = [
-  "Jusqu'au genou, pour avoir plus de précision près du sol",
-  "Jusqu'à la taille, comme une canne de marche",
-  "Entre l'épaule et le menton, afin de travailler le dos droit",
-  "La longueur n'a aucune importance si l'outil est léger"
+  "À hauteur du genou pour garder plus de précision au sol",
+  "À hauteur de la taille afin de mieux appuyer sur la lame",
+  "Entre l'épaule et le menton afin de travailler dos droit",
+  "Trente centimètres au-dessus de la tête pour plus de levier"
 ]
 correct_index = 2
-explanation = "Un manche arrivant entre l'épaule et le menton évite de vous courber en avant et protège durablement vos lombaires."
+explanation = "Un manche arrivant entre l'épaule et le menton évite de vous courber en avant et protège durablement vos lombaires pendant les séances de ratissage ou de sarclage."
 
 [[questions]]
 kind = "order"

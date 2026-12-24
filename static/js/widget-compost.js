@@ -1,13 +1,17 @@
 import { isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { restoreFocus } from "./widget-common.js";
 
+// Weights reflect realistic dry-matter mass per 10 L bucket (wet greens are ~80% water)
 const INGREDIENTS = [
-  { id: "gazon", name: "Tontes de gazon", kind: "vert", cn: 15, weight: 1.0 },
-  { id: "epluchures", name: "Épluchures de cuisine", kind: "vert", cn: 20, weight: 1.0 },
-  { id: "cafe", name: "Marc de café", kind: "vert", cn: 20, weight: 0.6 },
-  { id: "feuilles", name: "Feuilles mortes sèches", kind: "brun", cn: 60, weight: 0.5 },
-  { id: "paille", name: "Paille sèche", kind: "brun", cn: 80, weight: 0.45 },
-  { id: "brf", name: "Broyat de branches (BRF)", kind: "brun", cn: 100, weight: 0.55 },
+  { id: "gazon", name: "Tontes de gazon", kind: "vert", cn: 15, weight: 0.5 },
+  { id: "epluchures", name: "Épluchures de cuisine", kind: "vert", cn: 20, weight: 0.5 },
+  { id: "cafe", name: "Marc de café", kind: "vert", cn: 20, weight: 0.35 },
+  { id: "feuilles", name: "Feuilles mortes sèches", kind: "brun", cn: 60, weight: 0.85 },
+  { id: "paille", name: "Paille sèche", kind: "brun", cn: 80, weight: 0.75 },
+  { id: "brf", name: "Broyat de branches (BRF)", kind: "brun", cn: 100, weight: 0.9 },
 ];
+
+const MAX_BUCKETS = 8;
 
 function computeCompost(counts) {
   let totalBuckets = 0;
@@ -22,7 +26,7 @@ function computeCompost(counts) {
     totalBuckets += qty;
     if (ing.kind === "vert") greens += qty;
     else browns += qty;
-    // Approximate nitrogen mass proportional to weight / (cn + 1), carbon = cn * N
+    // Approximate nitrogen mass proportional to dry-matter weight / (cn + 1), carbon = cn * N
     const mass = qty * ing.weight;
     const nUnit = mass / (ing.cn + 1);
     totalN += nUnit;
@@ -161,7 +165,7 @@ function mountCompostWidget() {
         <p class="lab-kicker">Atelier interactif • Chimie du compostage</p>
         <h3>Mélangeur Carbone / Azote (C/N)</h3>
       </div>
-      <span class="lab-badge ${done ? "is-done" : ""}" id="compost-badge">
+      <span class="lab-badge ${done ? "is-done" : ""}" id="compost-badge" aria-live="polite">
         ${done ? "✓ Atelier validé" : "Défi en cours"}
       </span>
     </div>
@@ -171,13 +175,13 @@ function mountCompostWidget() {
 
       <div class="compost-ingredients">
         <p style="margin:0 0 0.65rem;font-size:0.92rem;color:var(--ink-soft);">
-          Ajoutez ou retirez des seaux (vert = azote, brun = carbone) pour amener le tas dans la zone idéale <strong>C/N 25 à 35</strong> :
+          Ajoutez ou retirez des seaux (max ${MAX_BUCKETS} par matière ; vert = azote, brun = carbone) pour amener le tas dans la zone idéale <strong>C/N 25 à 35</strong> :
         </p>
         <div class="ing-list" id="compost-ing-list"></div>
       </div>
     </div>
 
-    <div class="bocal-diagnosis" style="grid-template-columns:1fr;">
+    <div class="bocal-diagnosis" style="grid-template-columns:1fr;" aria-live="polite">
       <div>
         <h4 class="diag-title" id="compost-title"></h4>
         <p class="diag-desc" id="compost-desc"></p>
@@ -185,15 +189,16 @@ function mountCompostWidget() {
       </div>
     </div>
 
-    <div class="bocal-challenge ${done ? "is-solved" : ""}" id="compost-challenge">
+    <div class="bocal-challenge ${done ? "is-solved" : ""}" id="compost-challenge" aria-live="polite">
       <span id="compost-challenge-txt"></span>
     </div>
   `;
 
   function renderControls() {
     const list = host.querySelector("#compost-ing-list");
-    list.innerHTML = INGREDIENTS.map(
-      (ing) => `
+    list.innerHTML = INGREDIENTS.map((ing) => {
+      const qty = counts[ing.id] || 0;
+      return `
       <div class="ing-row">
         <div class="ing-meta">
           <span class="ing-pill ${ing.kind === "vert" ? "is-green" : "is-brown"}">${
@@ -203,15 +208,15 @@ function mountCompostWidget() {
           <small>C/N ~${ing.cn}</small>
         </div>
         <div class="ing-qty">
-          <button type="button" class="order-move-btn" data-dec="${ing.id}" aria-label="Retirer ${ing.name}">−</button>
-          <span class="ing-num">${counts[ing.id]}</span>
-          <button type="button" class="order-move-btn" data-inc="${ing.id}" aria-label="Ajouter ${ing.name}">+</button>
+          <button type="button" class="order-move-btn" data-dec="${ing.id}" aria-label="Retirer ${ing.name}" ${qty <= 0 ? "disabled" : ""}>−</button>
+          <span class="ing-num" aria-live="polite">${qty}</span>
+          <button type="button" class="order-move-btn" data-inc="${ing.id}" aria-label="Ajouter ${ing.name}" ${qty >= MAX_BUCKETS ? "disabled" : ""}>+</button>
         </div>
-      </div>`
-    ).join("");
+      </div>`;
+    }).join("");
   }
 
-  function update() {
+  function update(focusSelector = null) {
     renderControls();
     const res = computeCompost(counts);
     host.querySelector("#compost-svg").innerHTML = renderCompostSvg(res);
@@ -238,19 +243,23 @@ function mountCompostWidget() {
       txt.innerHTML =
         "<strong>Mini-défi pratique :</strong> corrigez ce tas trop riche en gazon en ajoutant des matières brunes jusqu'à atteindre la <em>phase thermophile à 60 °C</em> (C/N entre 25 et 35).";
     }
+
+    restoreFocus(host, focusSelector);
   }
 
   host.addEventListener("click", (e) => {
     const inc = e.target.closest("[data-inc]");
     const dec = e.target.closest("[data-dec]");
-    if (inc) {
+    if (inc && !inc.disabled) {
       const id = inc.dataset.inc;
-      counts[id] = Math.min(8, (counts[id] || 0) + 1);
-      update();
-    } else if (dec) {
+      counts[id] = Math.min(MAX_BUCKETS, (counts[id] || 0) + 1);
+      const nextFocus = counts[id] >= MAX_BUCKETS ? `[data-dec="${id}"]` : `[data-inc="${id}"]`;
+      update(nextFocus);
+    } else if (dec && !dec.disabled) {
       const id = dec.dataset.dec;
       counts[id] = Math.max(0, (counts[id] || 0) - 1);
-      update();
+      const nextFocus = counts[id] <= 0 ? `[data-inc="${id}"]` : `[data-dec="${id}"]`;
+      update(nextFocus);
     }
   });
 

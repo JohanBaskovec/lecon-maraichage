@@ -1,0 +1,74 @@
+Réussir ses premiers radis, haricots et tomates d'été donne rapidement envie d'aller plus loin : manger ses propres salades fraîches en janvier sans chauffage, récolter ses propres semences d'une année sur l'autre, ou passer sereinement de deux planches d'essai à un potager nourricier de 100 à 300 m². Voici les trois leviers low-tech qui font basculer un potager de loisir vers une véritable autonomie sur quatre saisons.
+
+## 1. Étendre la saison sans chauffage : la physique des petits abris
+
+Sous climat tempéré, les légumes d'hiver (mâche, épinards, poireaux, laitues d'hiver, radis d'hiver, choux) ne meurent pas du manque de chaleur en janvier : ils ralentissent surtout faute de **lumière** (jours courts) et souffrent des **vents glacés** qui dessèchent leurs feuilles quand le sol est gelé. Des abris très simples, non chauffés, suffisent à gagner **3 à 6 semaines** au printemps et à récolter tout l'hiver.
+
+### Trois outils low-tech complémentaires
+
+1. **Le voile d'hivernage / forçage P17** (intissé polypropylène de 17 g/m²) : posé directement sur des arceaux bas ou même flottant sur des salades, il laisse passer **~85 % de la lumière et la pluie**, coupe le vent et retient une partie du rayonnement infrarouge nocturne du sol. Gain thermique : **+2 à +3 °C** (souvent décisif lors d'une gelée blanche à −2 °C en avril !). On peut le doubler (`P30` ou double `P17`) lors d'une vague de froid à −6 °C.
+2. **Le châssis froid (coffre bois + vitre inclinée vers le sud)** : sa masse d'air close se réchauffe par **effet de serre** (la vitre laisse entrer la lumière solaire à ondes courtes et piège la chaleur infrarouge réémise par la terre sombre). Gain : **+4 à +6 °C** le jour, idéal dès février-mars pour des semis précoces de radis, carottes primeurs, laitues et pour **endurcir** les plants en godets (Chapitre 4.2).
+3. **Le mini-tunnel nantais** (arceaux souples + film plastique transparent de 1 m de large) : protège une planche entière de 80 cm dès mars et réchauffe la terre de 3 à 5 °C avant les semis.
+
+:::attention Le piège mortel des abris fermés : la surchauffe !
+Dès que le soleil brille en mars-avril, même par 10 °C dehors, la température à l'intérieur d'un châssis froid ou d'un tunnel fermé dépasse **35 à 42 °C en trente minutes**, cuisant littéralement vos jeunes plants ! **Règle absolue** : entrebâillez le châssis ou relevez les côtés du tunnel dès que le soleil sort (et refermez vers 16–17 h pour emprisonner la chaleur de la journée avant la nuit).
+:::
+
+{{figure:abris-saison-froide.webp|Planche 1 — Trois abris passifs sans chauffage : à gauche, voile P17 sur arceaux lesté de pierres (+2–3 °C, perméable à la pluie) ; au centre, châssis froid en bois entrebâillé à la cale crantée pour éviter la surchauffe ; à droite, mini-tunnel nantais relevé sur un côté.|Illustration naturaliste montrant un voile P17, un châssis froid entrebâillé et un mini-tunnel nantais}}
+
+### Pourquoi un arrosage la veille d'un gel protège les plantes
+
+Un sol légèrement humide stocke **beaucoup plus de chaleur** le jour qu'un sol sec (forte *capacité thermique* de l'eau) et la restitue lentement pendant la nuit. De plus, lors du gel, la transformation de l'eau en glace libère de la *chaleur latente*. Sous abri froid en hiver, arrosez toujours **le matin d'une belle journée** (jamais le soir avant un gel) pour que le feuillage sèche avant la nuit.
+
+{{svg:abris-thermiques}}
+
+## 2. Produire ses propres graines : reproductibles, F1 et règle de sécurité
+
+Acheter ses sachets chaque printemps est très pratique la première année. Mais récolter ses propres graines sur ses plants les plus sains adapte peu à peu vos variétés à **votre** sol et **votre** microclimat — gratuitement.
+
+### Hybrides F1 vs variétés population (reproductibles)
+
+- **Hybride F1** : croisement contrôlé entre deux lignées parentales très différentes. **Un hybride F1 n'est PAS un OGM** (aucune manipulation génétique en laboratoire !). Il combine souvent vigueur et résistance aux maladies, mais les graines récoltées sur ses fruits donneront en génération F2 des plantes hétérogènes, souvent moins productives.
+- **Variété population / paysanne (reproductible)** : ses graines reproduisent fidèlement les qualités de la plante mère, à condition d'éviter les croisements indésirables avec une autre variété de la même espèce.
+
+### Les 3 espèces les plus faciles pour débuter (autogames)
+
+Les plantes **autogames** s'autofécondent généralement avant même que les insectes ne visitent la fleur : le risque de croisement involontaire est quasi nul !
+
+1. **Haricots et pois (Fabacées)** : laissez quelques gousses sécher complètement sur le pied jusqu'à ce qu'elles deviennent couleur paille et crissent sous les doigts. Écossez, séchez 2 semaines à l'ombre, puis passez les grains secs **48 heures au congélateur (−18 °C)** dans un bocal hermétique pour éliminer les œufs microscopiques de bruche du haricot.
+2. **Tomates (Solanacées)** : choisissez un fruit bien mûr sur un pied sain et productif. Pressez pulpe et graines dans un petit verre d'eau pendant **2 à 4 jours à température ambiante** : une légère fermentation naturelle (voile blanc en surface) dissout le gel inhibiteur qui entoure chaque graine et élimine certains pathogènes de surface. Rincez au tamis fin et séchez sur papier sulfurisé (pas sur essuie-tout où les graines collent !).
+3. **Laitues (Astéracées)** : laissez monter 2 ou 3 belles laitues en fleurs. Quand les capitules forment de petits plumeaux blancs secs, secouez la tige dans un grand sac en papier.
+
+:::attention Alerte sécurité sur les courges et courgettes maison !
+Les Cucurbitacées (courgettes, potimarrons, courges) sont **allogames** : les abeilles croisent facilement une courgette avec une **coloquinte ornementale** du jardin voisin (même espèce *Cucurbita pepo*). Les graines issues d'un tel croisement peuvent produire l'année suivante des fruits chargés en **cucurbitacine** — une toxine très amère et dangereuse (intoxications digestives graves). **Règle d'or** : si vous débutez, achetez des graines certifiées pour les Cucurbitacées, et **ne consommez jamais une courge ou courgette au goût amer**.
+:::
+
+### Conserver ses graines plusieurs années
+
+Les ennemis de la faculté germinative sont la **chaleur**, l'**humidité** et la **lumière**. Rangez vos sachets kraft bien étiquetés (espèce, variété, année) dans une boîte métallique ou un bocal en verre hermétique, au frais et au sec (**10–15 °C**, jamais dans un cabanon en plein soleil d'été). Testez un vieux sachet douteux en plaçant 10 graines sur un essuie-tout humide dans une assiette couverte à 20 °C : si 7 germent en une semaine, votre taux de germination est de 70 %.
+
+{{figure:recolte-graines-maison.webp|Planche 2 — Produire ses semences reproductibles : fermentation et rinçage au tamis des graines de tomate, séchage sur pied des gousses de haricots, plumeaux de laitue et conservation au sec en bocal hermétique.|Illustration botanique d'un établi de récolte et conservation de graines de tomate, haricot et laitue}}
+
+## 3. Passer de 20 m² à 150–300 m² sans s'épuiser
+
+La promesse du maraîchage manuel sur sol vivant tient en un mot : **standardisation**. Un jardinier sur 20 m² peut bricoler au cas par cas ; à partir de 100 à 300 m² (de quoi nourrir abondamment une famille toute l'année), quelques règles d'organisation économisent des centaines d'heures :
+
+1. **Des planches toutes identiques** : fixez une seule largeur (**80 cm**) et une seule longueur de module (ex. **5 m** ou **10 m**, soit 4 m² ou 8 m² par planche). Chaque filet anti-insectes, chaque voile P17, chaque tuyau goutte-à-goutte et chaque bâche d'occultation devient **interchangeable** sur tout le jardin !
+2. **Un coin compost à 3 bacs et de l'eau à portée** : un bac qu'on remplit, un bac en chauffe/maturation, un bac de compost mûr prêt à l'emploi — situés à l'entrée des planches pour limiter les trajets en brouette.
+3. **Une analyse de sol en laboratoire (optionnelle mais précieuse)** : avant d'investir sur une grande surface — et **indispensable en zone urbaine ou péri-urbaine** pour vérifier l'absence de plomb/métaux lourds —, une analyse agronomique (~60–90 €) mesure votre pH exact, votre taux de matière organique, votre calcaire actif et vos réserves en phosphore/potassium/magnésium.
+4. **Un carnet de culture minimaliste** : notez simplement sur une page par planche la date de semis/plantation, la variété, l'apport de compost et une ligne d'observation. C'est votre meilleure boussole pour les rotations sur 4 ans.
+5. **Grandir progressivement** : commencez par **4 planches (16–25 m²)** la première année, doublez l'année suivante seulement quand vos gestes (faux-semis, paillage, irrigation) deviennent fluides.
+
+{{figure:plan-microferme-planches.webp|Planche 3 — Exemple d'un potager maraîcher manuel standardisé d'environ 150 m² : deux blocs de planches permanentes de 80 cm séparées de passe-pieds en broyat, bordures fleuries pour les auxiliaires, station de compostage 3 bacs, cuves d'eau, châssis froid et haie brise-vent.|Illustration en vue cavalière d'un potager manuel standardisé de 150 m² en planches permanentes}}
+
+:::retenir L'essentiel pour cultiver toute l'année
+- Un **voile P17** (+2–3 °C), un **châssis froid** (+4–6 °C) et un **mini-tunnel** prolongent les récoltes sans une goutte d'énergie fossile — à condition d'**aérer dès le moindre rayon de soleil**.
+- Commencez vos graines maison par les **autogames** (haricots, pois, tomates, laitues) ; restez prudent avec les Cucurbitacées (risque d'hybridation amère toxique).
+- Pour changer d'échelle sans fatigue, **standardisez** la taille de vos planches et de vos bâches/filets, et agrandissez par paliers.
+:::
+
+## 4. Atelier pratique : choisissez le bon abri selon la météo
+
+Testez la physique des abris froids sur quatre scénarios de fin d'hiver et début de printemps :
+
+{{widget:simulateur-abris|Simulateur d'abris froids : protéger sans surchauffer}}

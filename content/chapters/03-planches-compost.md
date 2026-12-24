@@ -30,10 +30,10 @@ Le principe scientifique est imparable : **privée de lumière, la pelouse ne pe
 
 {{svg:occultation-chronologie}}
 
-### Deux façons simples d'occulter chez soi
+### Deux façons simples d'occulter chez soi (et les vrais délais)
 
-- **La méthode carton + paillage (100 % biodégradable)** : après avoir tondu très ras et bien arrosé la pelouse, posez des **cartons bruns non imprimés** (sans scotch ni agrafes, en les faisant se chevaucher de 15 cm), mouillez-les abondamment puis recouvrez-les de **5 cm de compost mûr ou de 15 cm de paille/foin**. En 2 à 3 mois (ou tout l'hiver), les vers digèrent le carton et l'herbe en dessous : au printemps, la terre est noire et grumeleuse !
-- **La méthode bâche opaque réutilisable** (type bâche d'ensilage noire/blanche lestée de sacs de terre) : idéale si vous avez beaucoup d'herbes coriaces (chiendent, liseron, renoncule). En 6 semaines au printemps/été (ou 3 mois en hiver), la planche est propre, humide et prête pour un simple passage de grelinette.
+- **La méthode carton + paillage (100 % biodégradable)** : après avoir tondu très ras et bien arrosé la pelouse, posez des **cartons bruns non imprimés** (sans scotch ni agrafes, en les faisant se chevaucher de 15 cm), mouillez-les abondamment puis recouvrez-les de **5 cm de compost mûr ou de 15 cm de paille/foin**. Sur une **pelouse classique ou des annuelles**, comptez **6 à 8 semaines en belle saison chaude** (ou **4 à 5 mois de l'automne au printemps**) pour que les vers digèrent le carton et l'herbe en dessous. *Point de vigilance* : l'humidité sous carton et paille offre un abri rêvé aux **limaces** — découvrez ou surveillez bien la planche avant vos premiers semis fragiles de printemps !
+- **La méthode bâche opaque réutilisable** (type bâche d'ensilage noire/blanche lestée de sacs de terre) : indispensable face aux **vivaces traçantes coriaces** (chiendent, liseron, renoncule). Attention au calendrier biologique : **3 mois d'hiver ne suffisent jamais à épuiser une vivace !** En hiver, les rhizomes sont naturellement au repos (dormance) et ne consomment presque aucune réserve ; c'est uniquement **en période de croissance active (printemps-été)** que la plante tente de repousser dans le noir et finit par s'épuiser. Comptez **6 à 8 semaines** au chaud pour une pelouse, **3 à 6 mois (ou plus) en saison active** pour du chiendent, et combinez l'occultation longue avec des arrachages répétés pour venir à bout du liseron (chapitre 3.2).
 
 {{figure:occultation-carton-paille.webp|Planche 2 — Vue en couches de l'occultation biodégradable (de droite à gauche) : herbe tondue ras, cartons bruns bien mouillés qui se chevauchent sans jour, couche sombre de compost mûr puis épaisse couverture de paille dorée.|Illustration aquarelle en couches étagées d'une occultation sur pelouse avec carton brun, compost et paille}}
 
@@ -47,15 +47,22 @@ Les bactéries et champignons qui fabriquent le compost ont besoin d'un régime 
 
 {{figure:tas-compost-couches.webp|Planche 3 — Anatomie d'un composteur vivant en bois : en haut, l'alternance de couches brunes (feuilles, paille) et vertes (épluchures, fanes) déclenche une montée en température (vapeur) ; au milieu, vers du fumier et cloportes affinent la matière ; en bas s'accumule un humus noir grumeleux.|Illustration aquarelle en coupe d'un composteur en bois montrant couches carbone/azote, vapeur douce, vers rouges et compost mûr en bas}}
 
-### La magie de la phase thermophile (55–65 °C)
+### Compostage à chaud (55–65 °C) vs compostage à froid
 
-Lorsque le mélange atteint le ratio idéal **C/N entre 25 et 35** avec une humidité d'éponge essorée et assez d'air, des milliards de bactéries aérobies se multiplient si vite que le cœur du tas grimpe naturellement à **55–65 °C** pendant plusieurs jours ! Cette chaleur gratuite accomplit deux miracles :
-1. Elle accélère considérablement la transformation en humus stable.
-2. Elle **détruit la majorité des graines de mauvaises herbes** et des champignons pathogènes éventuellement présents dans les déchets.
+Lorsque le mélange atteint le ratio idéal **C/N entre 25 et 35** avec une humidité d'éponge essorée, assez d'air **et un volume critique d'environ 0,8 à 1 m³ monté en une seule fois**, des milliards de bactéries aérobies se multiplient si vite que le cœur du tas grimpe naturellement à **55–65 °C** pendant plusieurs jours ! Cette **phase thermophile** accélère la décomposition et **détruit la majorité des graines d'adventices** et pathogènes — à condition de **retourner le tas** au moins une ou deux fois afin que les bords plus frais passent eux aussi au cœur chaud.
 
-:::retenir La règle pratique du 50 / 50 en volume
+Rassurez-vous si vous alimentez un petit bac domestique au fil des semaines : **le compostage à froid (ou lent, entre 25 et 40 °C)**, animé par les vers du fumier (*Eisenia*), cloportes et champignons, produit un **humus tout aussi magnifique** ! La seule règle à respecter dans un composteur froid : évitez d'y mettre des **mauvaises herbes déjà montées en graines** et des **plantes fortement malades**, car la température n'y suffit pas à les neutraliser.
+
+:::retenir La règle pratique des seaux (1 vert pour 1 à 2 bruns)
 Pas besoin de calculatrice au jardin : pour **1 seau d'épluchures ou de tontes fraîches (vert)**, ajoutez toujours environ **1 à 2 seaux de feuilles mortes, paille ou broyat sec (brun)**, et brassez légèrement à la fourche une fois par mois pour ramener de l'oxygène. Un bon compost sent toujours la forêt après la pluie — jamais l'œuf pourri !
 :::
+
+### Trouver son compost en année 1 et reconnaître un compost mûr
+
+Comme il faut **6 à 12 mois** pour obtenir son premier compost maison, comment démarrer dès cette saison ?
+- **Où s'approvisionner en année 1** : en **plateforme de compostage locale / déchèterie** (souvent à très petit prix en vrac), auprès d'un centre équestre ou éleveur bio (**fumier très décomposé**, jamais frais !), ou en sacs du commerce portant la norme **NF U 44-051** et la mention **« utilisable en agriculture biologique »**.
+- **Reconnaître un compost mûr** : texture sombre, grumeleuse et homogène où l'on ne reconnaît plus les déchets d'origine, **odeur de sous-bois frais**, et **température revenue à l'ambiante** (un compost encore chaud ou qui sent l'ammoniaque brûlerait vos jeunes semis).
+- **Quelle dose étaler ?** Comptez **3 à 5 cm** en surface lors de la création d'une nouvelle planche, puis **2 à 3 cm par an** en entretien (juste posés dessus ou très légèrement griffés en surface).
 
 ## Atelier interactif : équilibrez votre propre tas de compost
 

@@ -6,7 +6,7 @@ Cette technique 100 % manuelle et écologique permet de **diviser le temps de d�
 
 Dans un mètre carré de terre de jardin (même parfaitement propre en apparence !), dorment entre **5 000 et 50 000 graines d'herbes sauvages** (on les appelle des **adventices**). Certaines restent vivantes et endormies pendant 10, 20 ou même 50 ans !
 
-Mais rassurez-vous : **les graines enfouies entre 4 et 20 cm de profondeur ne peuvent pas germer**. Privées du flash de lumière et des variations de température de la surface, elles restent en **dormance**. Seules les graines situées dans **les 2 premiers centimètres de la surface** reçoivent le signal de réveil (lumière + oxygène + eau).
+Mais rassurez-vous : **les graines enfouies entre 4 et 20 cm de profondeur ne peuvent pas germer**. Privées des variations de température, d'oxygène et du bref flash de lumière de la surface, la majorité restent en **dormance**. Seules les graines situées dans **les 2 premiers centimètres de la surface** reçoivent le signal de réveil (lumière ou brassage superficiel + oxygène + eau).
 
 {{figure:banque-graines-sol-coupe.webp|Planche 1 — Coupe d'une planche vivante : en profondeur (5 à 20 cm), des centaines de graines d'adventices dorment sans germer. Seules celles situées dans les 2 premiers centimètres de surface reçoivent la lumière et sortent leurs fragiles filaments blancs.|Coupe aquarelle du sol illustrant la banque de graines dormantes en profondeur et la zone active de germination dans les 2 premiers centimètres}}
 
@@ -16,17 +16,18 @@ Vous comprenez maintenant le piège mortel du bêchage et du motoculteur : **cha
 
 Le principe est d'une malice géniale : **vous faites croire aux herbes sauvages que le printemps est arrivé, vous les laissez germer toutes ensemble, puis vous les fauchez en 2 minutes avant de semer votre vrai légume !**
 
-1. **Jour 0 — Préparer et arroser… sans rien semer !** Affinez votre planche au râteau exactement comme si vous alliez semer vos carottes, puis arrosez copieusement (s'il ne pleut pas).
-2. **Jours 8 à 14 — Laisser lever la première vague** : sous l'effet de l'eau, de la lumière et de la chaleur, la majorité des graines des 2 premiers centimètres germent en un fin duvet vert de jeunes cotylédons.
-3. **Jour 14 — Scalper à 2 cm au sarcloir oscillant** : choisissez un **après-midi sec et ensoleillé** et passez le sarcloir (ou le râteau) sur **1 à 2 cm de profondeur maximum**. Les jeunes pousses au stade « fil blanc » sèchent et meurent en 2 heures au soleil — et comme vous n'avez pas creusé profond, **aucune nouvelle graine n'est remontée** !
-4. **Jour 15 — Semer votre vrai légume** sur une surface propre : vos carottes ou radis lèvent tranquillement presque sans concurrence !
+1. **Préparer et arroser… sans rien semer (J0)** : affinez votre planche au râteau exactement comme si vous alliez semer vos carottes, puis arrosez copieusement (s'il ne pleut pas).
+2. **Laisser lever la première vague (J8 à J14 en belle saison, jusqu'à 21 jours en début de printemps frais)** : sous l'effet de l'eau, de l'oxygène et de la chaleur, la majorité des graines des 2 premiers centimètres sortent d'abord au **stade « fil blanc »** (un minuscule germe blanc filiforme juste sous ou au ras de la croûte, avant même l'ouverture des feuilles), puis au **stade cotylédons** (deux minuscules premières feuilles vertes).
+3. **Scalper à 2 cm au sarcloir oscillant (J14)** : choisissez un **après-midi sec et ensoleillé** et passez le sarcloir (ou le râteau) sur **1 à 2 cm de profondeur maximum**. Les jeunes pousses au stade « fil blanc » ou cotylédons sèchent et meurent en 2 heures au soleil — et comme vous n'avez pas creusé profond, **aucune nouvelle graine n'est remontée** !
 
-{{figure:faux-semis-trois-etapes.webp|Planche 2 — Le faux-semis en 3 temps sur la même planche : lit de semence fin arrosé à vide (J0), levée dense des cotylédons d'adventices (J10–12), puis passage ultra-superficiel du sarcloir à 2 cm par temps sec qui laisse une terre propre prête pour le vrai semis.|Illustration aquarelle en trois étapes du faux-semis : arrosage à vide, levée des adventices, puis sarclage superficiel}}
+**Le lendemain (J15), place au vrai semis** : vous semez enfin vos carottes, radis ou oignons dans cette fine couche superficielle vidée de ses concurrentes, qui lèveront tranquillement avec jusqu'à cinq fois moins de désherbage !
+
+{{figure:faux-semis-trois-etapes.webp|Planche 2 — Le faux-semis en 3 temps sur la même planche : lit de semence fin arrosé à vide (J0), levée dense des adventices de surface (J10–14), puis passage ultra-superficiel du sarcloir à 2 cm par temps sec qui laisse une terre propre prête pour le vrai semis.|Illustration aquarelle en trois étapes du faux-semis : arrosage à vide, levée des adventices, puis sarclage superficiel}}
 
 {{svg:calendrier-faux-semis}}
 
 :::terrain Faux-semis express sous bâche noire (l'occultation chaude)
-Vous pouvez encore accélérer le faux-semis au printemps : après avoir arrosé votre planche nue, posez simplement une **bâche opaque sombre** pendant 10 jours. La chaleur sous la bâche fait germer les adventices 2 fois plus vite, puis l'obscurité totale les épuise et les tue sur place sans même passer le sarcloir !
+Vous pouvez aussi réaliser un faux-semis sans sarcler : après avoir ratissé et arrosé votre planche nue, posez une **bâche opaque sombre** pendant **14 à 21 jours au début du printemps frais** (ou **10 jours en été chaud**). Comment les herbes germent-elles sous une bâche noire si elles ont besoin de lumière ? D'abord, le passage du râteau en plein jour a déjà donné le bref flash lumineux déclencheur aux graines de surface ; ensuite, de nombreuses adventices germent à la seule faveur de la chaleur et de l'humidité sous la bâche, puis s'étiolent et meurent faute de lumière avant de pouvoir verdir !
 :::
 
 ## Lire son sol grâce aux adventices : 4 plantes « bio-indicatrices »
@@ -37,15 +38,15 @@ Les herbes sauvages ne poussent jamais par hasard : chaque espèce possède des 
 
 - **Le mouron blanc (*Stellaria media*)** : excellente nouvelle ! Ce petit tapis vert tendre aux minuscules fleurs blanches en étoile pousse dans une terre **équilibrée, humifère et très fertile**. Il s'arrache sans effort et se mange même en salade !
 - **Le pissenlit (*Taraxacum officinale*)** : sa grosse racine pivotante révèle souvent un sol **légèrement tassé** mais riche — il travaille en fait pour vous en perçant des canaux profonds ! Coupez son collet assez bas au couteau désherbeur avant qu'il ne forme ses boules à graines.
-- **Le chiendent (*Elymus repens*)** : attention, cette graminée possède des **rhizomes blancs articulés** sous terre. Si vous la coupez en petits morceaux à la bêche ou au motoculteur, **chaque tronçon de 3 cm donne une nouvelle plante** ! Retirez les rhizomes entiers à la grelinette sur terre fraîche, ou étouffez-les par occultation longue (chapitre 3.1).
-- **Le liseron (*Convolvulus arvensis*)** : lui aussi se multiplie par fragments de racines très profondes (jusqu'à 1 m). Ne creusez jamais pour tenter de tout sortir : contentez-vous d'arracher régulièrement ses tiges vertes dès qu'elles sortent pour épuiser peu à peu ses réserves souterraines.
+- **Le chiendent (*Elymus repens*)** : cette graminée colonise souvent les sols **tassés, mis à nu ou récemment travaillés** (qu'elle tente de couvrir et rééquilibrer). Attention à ses **rhizomes blancs articulés** sous terre : si vous la coupez en petits morceaux à la bêche ou au motoculteur, **chaque tronçon de 3 cm donne une nouvelle plante** ! Retirez les rhizomes entiers à la grelinette sur terre fraîche, ou étouffez-les par occultation longue en belle saison (chapitre 3.1).
+- **Le liseron (*Convolvulus arvensis*)** : sa présence signale généralement un sol **riche en azote** ou **compacté en profondeur** (souvent à la suite d'un excès de travail du sol). Lui aussi se multiplie par fragments de racines très profondes (jusqu'à 1 m) : ne creusez jamais pour tenter de tout sortir ; contentez-vous d'arracher régulièrement ses tiges vertes dès qu'elles sortent (ou de combiner avec une occultation longue) pour épuiser peu à peu ses réserves souterraines.
 
 :::retenir La règle d'or du sarclage : « Un binage vaut deux arrosages »… et 2 cm suffisent !
-Qu'il s'agisse d'un faux-semis ou d'un entretien entre vos rangs de légumes, ne grattez **jamais plus profond que 2 cm**, et agissez toujours **par temps sec et ensoleillé** (si vous sarclez juste avant la pluie, les jeunes pousses se repiquent toutes seules !).
+Pourquoi dit-on qu'un binage économise l'eau ? D'une part, vous **supprimez les herbes concurrentes** qui transpiraient activement l'eau de votre planche ; d'autre part, en **brisant la croûte superficielle**, vous facilitez la pénétration de la pluie ou de l'arrosage suivant et limitez l'évaporation par remontée capillaire. Qu'il s'agisse d'un faux-semis ou d'un entretien entre vos rangs, ne grattez **jamais plus profond que 2 cm**, et agissez toujours **par temps sec et ensoleillé** (si vous sarclez juste avant la pluie, les jeunes pousses se repiquent toutes seules !).
 :::
 
 ## Atelier interactif : simulez un faux-semis sur votre planche de carottes
 
-Comparez ce qui se passe sur une planche de carottes selon que vous faites un **faux-semis** ou non, selon la **profondeur de votre sarcloir** (`2 cm` vs `15 cm`) et la **météo du jour du sarclage** !
+Comparez ce qui se passe sur une planche de carottes selon que vous faites un **faux-semis** ou non, selon la **profondeur de votre sarcloir** (2 cm vs 15 cm) et la **météo du jour du sarclage** !
 
 {{widget:simulateur-faux-semis|Simulateur interactif : testez l'effet du faux-semis et de la profondeur de travail}}

@@ -16,6 +16,9 @@ pub fn render_svg(id: &str) -> Option<&'static str> {
         "angle-affutage-biseau" => Some(ANGLE_AFFUTAGE_BISEAU),
         "calendrier-faux-semis" => Some(CALENDRIER_FAUX_SEMIS),
         "etapes-godet-endurcissage" => Some(ETAPES_GODET_ENDURCISSAGE),
+        "taille-et-irrigation" => Some(TAILLE_ET_IRRIGATION),
+        "triangle-maladie" => Some(TRIANGLE_MALADIE),
+        "abris-thermiques" => Some(ABRIS_THERMIQUES),
         _ => None,
     }
 }
@@ -256,8 +259,8 @@ const COMPLEXE_ARGILO_HUMIQUE: &str = r##"<figure class="diagram-figure" aria-la
 
     <!-- Legend strip at bottom -->
     <rect x="26" y="274" width="768" height="52" rx="8" fill="#F2ECE0"/>
-    <text x="410" y="296" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#25201A">NH₄⁺ : Azote (feuilles)  •  K⁺ : Potassium (fruits &amp; résistance)  •  Mg²⁺ : Magnésium (chlorophylle)  •  Fe²⁺ : Fer (oligo-élément)</text>
-    <text x="410" y="315" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#594F44">Sans humus, la pluie lessive ces minéraux en profondeur ; avec du compost, le sol les stocke et les libère à la demande.</text>
+    <text x="410" y="295" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.4" font-weight="700" fill="#25201A">Cations stockés par le CAH : NH₄⁺ (azote) • K⁺ (fruits) • Ca²⁺ (pont) • Mg²⁺ (chlorophylle) • Fe²⁺ (oligo-élément)</text>
+    <text x="410" y="314" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.4" fill="#594F44">Les nitrates (NO₃⁻), chargés négativement, ne sont pas retenus : d'où l'intérêt des engrais verts l'hiver.</text>
   </svg>
   <figcaption>Schéma 1.2 — Le complexe argilo-humique retient les éléments minéraux nutritifs à la portée des racines tout en formant des grumeaux aérés.</figcaption>
 </figure>"##;
@@ -437,7 +440,7 @@ const HAIE_BRISE_VENT: &str = r##"<figure class="diagram-figure" aria-labelledby
       <path d="M 195 106 C 215 62, 245 58, 290 88 C 312 104, 286 122, 268 112 C 254 104, 266 90, 282 96" stroke="#B54A35" stroke-dasharray="4 3"/>
     </g>
     <text x="120" y="74" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2B5E6E">Vent dominant →</text>
-    <text x="295" y="124" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#8C3B2B">Tourbillons rabattants</text>
+    <text x="348" y="122" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#8C3B2B">Tourbillons rabattants</text>
     <text x="610" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#6E5D4F">Protection courte (~3 × hauteur du mur)</text>
 
     <!-- Bottom panel: Permeable living hedge -->
@@ -648,16 +651,16 @@ const ROTATION_QUATRE_ANS: &str = r##"<figure class="diagram-figure" aria-labell
     <!-- Year 2: Top-Right -->
     <rect x="468" y="60" width="318" height="106" rx="9" fill="#FBF5E6" stroke="#C9A45C" stroke-width="1.6"/>
     <text x="484" y="85" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#8B6318">Année 2 — Légumes-racines &amp; bulbes</text>
-    <text x="484" y="107" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#3D2D20">Apiacées, Alliacées, Chénopodiacées</text>
-    <text x="484" y="125" font-family="system-ui, sans-serif" font-size="11" fill="#5E4D3E">Carotte, oignon, ail, échalote, betterave</text>
+    <text x="484" y="107" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#3D2D20">Apiacées, Alliacées, racines</text>
+    <text x="484" y="125" font-family="system-ui, sans-serif" font-size="11" fill="#5E4D3E">Carotte, oignon, ail, betterave, radis, navet</text>
     <text x="484" y="149" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#8B6318">Sol : zéro fumure fraîche (racines droites)</text>
 
     <!-- Year 3: Bottom-Right -->
     <rect x="468" y="224" width="318" height="106" rx="9" fill="#F1F7EC" stroke="#7DA174" stroke-width="1.6"/>
     <text x="484" y="249" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#2F5938">Année 3 — Légumes-feuilles</text>
-    <text x="484" y="271" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2D3D2E">Brassicacées &amp; Astéracées</text>
-    <text x="484" y="289" font-family="system-ui, sans-serif" font-size="11" fill="#465947">Chou, laitue, épinard, blette, radis, navet</text>
-    <text x="484" y="313" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">Sol : 2 cm de compost fin + paillis léger</text>
+    <text x="484" y="271" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2D3D2E">Astéracées, Amaranthacées, choux</text>
+    <text x="484" y="289" font-family="system-ui, sans-serif" font-size="11" fill="#465947">Laitue, épinard, blette, chou (compost renforcé)</text>
+    <text x="484" y="313" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">Sol : 2 cm de compost fin (3–4 cm pour choux)</text>
 
     <!-- Year 4: Bottom-Left -->
     <rect x="34" y="224" width="318" height="106" rx="9" fill="#EDF4F4" stroke="#5A8C89" stroke-width="1.6"/>
@@ -909,9 +912,11 @@ const CALENDRIER_PREMIERE_ANNEE: &str = r##"<figure class="diagram-figure" aria-
     </g>
 
     <!-- Bars: top half (#C8963E) = Semis / Plantation, bottom half (#2F5938) = Récolte -->
-    <!-- 1. Radis: Semis Mars->mi-Sept (160..615), Récolte Avril->mi-Oct (225..685) -->
-    <rect x="164" y="80" width="450" height="9" rx="4" fill="#C8963E"/>
-    <rect x="225" y="92" width="460" height="9" rx="4" fill="#2F5938"/>
+    <!-- 1. Radis: 2 fenêtres fraîches (Printemps Mars->mi-Juin + Fin août->Sept) pour éviter la canicule -->
+    <rect x="164" y="80" width="234" height="9" rx="4" fill="#C8963E"/>
+    <rect x="214" y="92" width="210" height="9" rx="4" fill="#2F5938"/>
+    <rect x="540" y="80" width="96" height="9" rx="4" fill="#C8963E"/>
+    <rect x="576" y="92" width="110" height="9" rx="4" fill="#2F5938"/>
 
     <!-- 2. Laitue: Semis/Plant Mars->Août (164..576), Récolte Mai->Oct (290..715) -->
     <rect x="164" y="110" width="412" height="9" rx="4" fill="#C8963E"/>
@@ -921,21 +926,21 @@ const CALENDRIER_PREMIERE_ANNEE: &str = r##"<figure class="diagram-figure" aria-
     <rect x="164" y="140" width="134" height="9" rx="4" fill="#C8963E"/>
     <rect x="335" y="152" width="145" height="9" rx="4" fill="#2F5938"/>
 
-    <!-- 4. Carotte: Semis Avril->Juil (234..506), Récolte Juil->Nov (442..784) -->
-    <rect x="234" y="170" width="272" height="9" rx="4" fill="#C8963E"/>
+    <!-- 4. Carotte: Semis fin Mars->Juil (196..506), Récolte Juil->Nov (442..784) -->
+    <rect x="196" y="170" width="310" height="9" rx="4" fill="#C8963E"/>
     <rect x="442" y="182" width="342" height="9" rx="4" fill="#2F5938"/>
 
     <!-- 5. Haricot nain: Semis mi-Mai->Juil (335..508), Récolte Juil->Sept (455..646) -->
     <rect x="335" y="200" width="173" height="9" rx="4" fill="#C8963E"/>
     <rect x="455" y="212" width="191" height="9" rx="4" fill="#2F5938"/>
 
-    <!-- 6. Courgette: Plant/Semis mi-Mai->Juin (335..438), Récolte Juil->Sept (445..646) -->
+    <!-- 6. Courgette: Plant/Semis mi-Mai->Juin (335..438), Récolte Juil->Oct (445..688) -->
     <rect x="335" y="230" width="103" height="9" rx="4" fill="#C8963E"/>
-    <rect x="445" y="242" width="201" height="9" rx="4" fill="#2F5938"/>
+    <rect x="445" y="242" width="243" height="9" rx="4" fill="#2F5938"/>
 
-    <!-- 7. Épinard: 2 windows (Printemps + Automne) -->
-    <rect x="164" y="260" width="132" height="9" rx="4" fill="#C8963E"/>
-    <rect x="284" y="272" width="146" height="9" rx="4" fill="#2F5938"/>
+    <!-- 7. Épinard: 2 windows (Printemps avant montaison de juin + Automne) -->
+    <rect x="164" y="260" width="110" height="9" rx="4" fill="#C8963E"/>
+    <rect x="260" y="272" width="116" height="9" rx="4" fill="#2F5938"/>
     <rect x="514" y="260" width="132" height="9" rx="4" fill="#C8963E"/>
     <rect x="640" y="272" width="144" height="9" rx="4" fill="#2F5938"/>
 
@@ -1117,4 +1122,151 @@ const ETAPES_GODET_ENDURCISSAGE: &str = r##"<figure class="diagram-figure" aria-
     <text x="410" y="308" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#2F5938">Règle biologique : trop de chaleur + pas assez de lumière = plant qui « file » en 48 h vers la fenêtre.</text>
   </svg>
   <figcaption>Schéma 4.2 — Réussir ses plants en godets repose sur deux transitions : baisser la température dès la levée (pour garder un plant trapu) et habituer progressivement aux UV avant de planter.</figcaption>
+</figure>"##;
+
+const TAILLE_ET_IRRIGATION: &str = r##"<figure class="diagram-figure">
+  <svg viewBox="0 0 820 340" role="img" aria-labelledby="svg-taille-title svg-taille-desc" class="edu-svg">
+    <title id="svg-taille-title">Dimensionner l'irrigation économe au potager : arrosoir, goutte-à-goutte gravitaire et oya</title>
+    <desc id="svg-taille-desc">Comparaison pratique des trois modes d'irrigation manuelle selon la surface cultivée, la consommation d'eau hebdomadaire sur sol paillé et le temps passé.</desc>
+
+    <rect x="10" y="10" width="800" height="320" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#25201A">Choisir son irrigation selon la surface cultivée (sur sol paillé)</text>
+
+    <!-- Card 1: Arrosoir -->
+    <rect x="28" y="60" width="242" height="206" rx="9" fill="#FBF5E6" stroke="#C9A45C" stroke-width="1.6"/>
+    <text x="149" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#8B6318">1. Arrosoir (6–10 L)</text>
+    <text x="149" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#8B6318">Surface idéale : 10 à 30 m²</text>
+    <text x="44" y="134" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Indispensable pour les semis fins</text>
+    <text x="44" y="156" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Permet d'observer chaque plant</text>
+    <text x="44" y="178" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Besoin été : ~15 à 20 L / m² / sem.</text>
+    <text x="44" y="200" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Limite : lourd au-delà de 30–40 m²</text>
+    <rect x="44" y="220" width="210" height="30" rx="6" fill="#F2E6C9"/>
+    <text x="149" y="239" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#6E4E10">30 m² = ~45 à 60 arrosoirs / sem.</text>
+
+    <!-- Card 2: Oyas -->
+    <rect x="289" y="60" width="242" height="206" rx="9" fill="#FDF3EE" stroke="#C97E63" stroke-width="1.6"/>
+    <text x="410" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#8C3B2B">2. Oyas en terre cuite</text>
+    <text x="410" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#8C3B2B">Idéal : tomates, courges, salades</text>
+    <text x="305" y="134" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Succion matricielle à la demande</text>
+    <text x="305" y="156" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Surface sèche = peu d'adventices</text>
+    <text x="305" y="178" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Remplissage tous les 3 à 7 jours</text>
+    <text x="305" y="200" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Rayon utile : 25–40 cm par jarre</text>
+    <rect x="305" y="220" width="210" height="30" rx="6" fill="#F6E2D9"/>
+    <text x="410" y="239" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#7A3122">Économie : −50 à −70 % d'eau</text>
+
+    <!-- Card 3: Goutte-à-goutte gravitaire -->
+    <rect x="550" y="60" width="242" height="206" rx="9" fill="#F1F7EC" stroke="#7DA174" stroke-width="1.6"/>
+    <text x="671" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#2F5938">3. Goutte-à-goutte gravitaire</text>
+    <text x="671" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#2F5938">Surface idéale : 40 à 300 m²</text>
+    <text x="566" y="134" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">• Cuve surélevée 60–100 cm (0,1 bar)</text>
+    <text x="566" y="156" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">• Goutteurs basse pression + filtre</text>
+    <text x="566" y="178" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">• Tuyaux glissés sous le paillis</text>
+    <text x="566" y="200" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">• Zéro eau sur le feuillage (anti-mildiou)</text>
+    <rect x="566" y="220" width="210" height="30" rx="6" fill="#E1EFE0"/>
+    <text x="671" y="239" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#22462B">50 m² paillés ≈ 750–1 000 L / sem.</text>
+
+    <text x="410" y="302" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#3D2D20">Astuce : un paillis épais de 8 cm réduit déjà les besoins en eau de moitié quel que soit le système choisi.</text>
+  </svg>
+  <figcaption>Schéma 6.2 — Comparatif des trois méthodes d'irrigation manuelle sur sol vivant selon la surface et l'autonomie recherchée.</figcaption>
+</figure>"##;
+
+const TRIANGLE_MALADIE: &str = r##"<figure class="diagram-figure">
+  <svg viewBox="0 0 820 355" role="img" aria-labelledby="svg-tri-title svg-tri-desc" class="edu-svg">
+    <title id="svg-tri-title">Le triangle de la maladie en agronomie et comment briser un de ses côtés</title>
+    <desc id="svg-tri-desc">Une maladie infectieuse exige trois facteurs réunis : un pathogène, un hôte sensible et un microclimat favorable. La prophylaxie bio brise un ou plusieurs côtés sans recourir aux pesticides.</desc>
+
+    <rect x="10" y="10" width="800" height="335" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#25201A">Le triangle de la maladie : brisez UN côté pour stopper l'épidémie</text>
+
+    <!-- Central Triangle -->
+    <polygon points="410,94 252,258 568,258" fill="#FDF3EE" stroke="#B54A35" stroke-width="2.6"/>
+    <text x="410" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#8C3B2B">MALADIE</text>
+    <text x="410" y="218" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#8C3B2B">(si les 3 côtés</text>
+    <text x="410" y="233" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#8C3B2B">sont réunis)</text>
+
+    <!-- Top Vertex: Microclimat -->
+    <rect x="285" y="54" width="250" height="54" rx="8" fill="#EDF4F4" stroke="#5A8C89" stroke-width="1.8"/>
+    <text x="410" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#2B5E5B">1. Microclimat favorable</text>
+    <text x="410" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#243D3B">Feuilles mouillées, air confiné, éclaboussures</text>
+
+    <!-- Bottom-Left Vertex: Pathogène -->
+    <rect x="28" y="232" width="248" height="62" rx="8" fill="#FBF5E6" stroke="#C9A45C" stroke-width="1.8"/>
+    <text x="152" y="254" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#8B6318">2. Agent pathogène présent</text>
+    <text x="152" y="272" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.6" fill="#4E3B16">Spores au sol, débris malades,</text>
+    <text x="152" y="286" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.6" fill="#4E3B16">repousses de pommes de terre</text>
+
+    <!-- Bottom-Right Vertex: Hôte sensible -->
+    <rect x="544" y="232" width="248" height="62" rx="8" fill="#F1F7EC" stroke="#7DA174" stroke-width="1.8"/>
+    <text x="668" y="254" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#2F5938">3. Plante hôte sensible</text>
+    <text x="668" y="272" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.6" fill="#2D3D2E">Variété fragile, plantation serrée,</text>
+    <text x="668" y="286" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.6" fill="#2D3D2E">excès d'azote (tissus mous)</text>
+
+    <!-- Levers left & right -->
+    <rect x="28" y="122" width="214" height="86" rx="8" fill="#F7FAF4" stroke="#7DA174" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <text x="135" y="144" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" font-weight="700" fill="#2F5938">Couper l'eau &amp; les foyers</text>
+    <text x="40" y="164" font-family="system-ui, sans-serif" font-size="10.5" fill="#2D3D2E">• Arrosage au pied + paillis épais</text>
+    <text x="40" y="180" font-family="system-ui, sans-serif" font-size="10.5" fill="#2D3D2E">• Abri parapluie ouvert au vent</text>
+    <text x="40" y="196" font-family="system-ui, sans-serif" font-size="10.5" fill="#2D3D2E">• Rotation 4 ans + évacuer débris</text>
+
+    <rect x="578" y="122" width="214" height="86" rx="8" fill="#F7FAF4" stroke="#7DA174" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <text x="685" y="144" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" font-weight="700" fill="#2F5938">Renforcer la plante</text>
+    <text x="590" y="164" font-family="system-ui, sans-serif" font-size="10.5" fill="#2D3D2E">• Variétés rustiques tolérantes</text>
+    <text x="590" y="180" font-family="system-ui, sans-serif" font-size="10.5" fill="#2D3D2E">• Espacer (60–70 cm) &amp; épamprer</text>
+    <text x="590" y="196" font-family="system-ui, sans-serif" font-size="10.5" fill="#2D3D2E">• Compost mûr (pas d'excès d'N)</text>
+
+    <text x="410" y="324" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#594F44">Rappel : le « cul noir », l'éclatement et la montaison sont hors de ce triangle (0 microbe, 100 % physiologiques).</text>
+  </svg>
+  <figcaption>Schéma 7.2 — Le triangle de la maladie : la prophylaxie agit sur le microclimat, les foyers et la vigueur plutôt que de traiter au cuivre.</figcaption>
+</figure>"##;
+
+const ABRIS_THERMIQUES: &str = r##"<figure class="diagram-figure">
+  <svg viewBox="0 0 820 330" role="img" aria-labelledby="svg-abri-title svg-abri-desc" class="edu-svg">
+    <title id="svg-abri-title">Gains thermiques comparés du voile P17, du mini-tunnel nantais et du châssis froid</title>
+    <desc id="svg-abri-desc">Comparaison des gains de température la nuit contre le gel et du risque de surchauffe au soleil de mars pour trois abris non chauffés.</desc>
+
+    <rect x="10" y="10" width="800" height="310" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#25201A">Physique des petits abris froids : protection nocturne vs surchauffe au soleil</text>
+
+    <!-- Column Headers -->
+    <rect x="28" y="56" width="764" height="32" rx="6" fill="#EFE8DA"/>
+    <text x="132" y="76" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#25201A">Abri non chauffé</text>
+    <text x="335" y="76" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2B5E5B">Gain la nuit (gel)</text>
+    <text x="530" y="76" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#8C3B2B">Risque au soleil (fermé)</text>
+    <text x="704" y="76" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2F5938">Usage principal</text>
+
+    <!-- Row 1: Voile P17 -->
+    <rect x="28" y="96" width="764" height="58" rx="7" fill="#F7FAF4" stroke="#C7D7BE" stroke-width="1.2"/>
+    <text x="42" y="120" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#2F5938">Voile P17 (17 g/m²)</text>
+    <text x="42" y="139" font-family="system-ui, sans-serif" font-size="10.5" fill="#465947">Perméable à la pluie &amp; à l'air</text>
+    <rect x="262" y="112" width="74" height="22" rx="5" fill="#4C7394"/>
+    <text x="350" y="127" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2B5E5B">+2 à +3 °C</text>
+    <text x="530" y="128" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">Faible (respirant)</text>
+    <text x="704" y="121" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#2D3D2E">Gelées blanches d'avril,</text>
+    <text x="704" y="137" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#2D3D2E">salades &amp; semis précoces</text>
+
+    <!-- Row 2: Mini-tunnel -->
+    <rect x="28" y="162" width="764" height="58" rx="7" fill="#FBF5E6" stroke="#DFD5C3" stroke-width="1.2"/>
+    <text x="42" y="186" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#8B6318">Mini-tunnel nantais</text>
+    <text x="42" y="205" font-family="system-ui, sans-serif" font-size="10.5" fill="#5E4D3E">Arceaux + film transparent 80 cm</text>
+    <rect x="262" y="178" width="106" height="22" rx="5" fill="#3B6E8C"/>
+    <text x="380" y="193" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2B5E5B">+3 à +4 °C</text>
+    <text x="530" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#B54A35">Élevé (+20–25 °C)</text>
+    <text x="530" y="203" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.2" fill="#8C3B2B">Relever 1 côté dès le soleil</text>
+    <text x="704" y="187" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#3D2D20">Réchauffer la terre en mars,</text>
+    <text x="704" y="203" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#3D2D20">carottes &amp; radis primeurs</text>
+
+    <!-- Row 3: Châssis froid -->
+    <rect x="28" y="228" width="764" height="58" rx="7" fill="#FDF3EE" stroke="#DFC7BC" stroke-width="1.2"/>
+    <text x="42" y="252" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#8C3B2B">Châssis froid vitré</text>
+    <text x="42" y="271" font-family="system-ui, sans-serif" font-size="10.5" fill="#5E4D3E">Coffre bois + vitre inclinée sud</text>
+    <rect x="262" y="244" width="128" height="22" rx="5" fill="#2B5E5B"/>
+    <text x="400" y="259" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2B5E5B">+4 à +6 °C</text>
+    <text x="530" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#8C3B2B">Très élevé (&gt; 40 °C !)</text>
+    <text x="530" y="269" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.2" fill="#8C3B2B">Cale d'aération indispensable</text>
+    <text x="704" y="253" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#3D2D20">Pépinière godets, endurcissage,</text>
+    <text x="704" y="269" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#3D2D20">récoltes d'épinards en hiver</text>
+
+    <text x="410" y="308" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">Règle d'or : ouvrir dès 9–10 h quand le soleil sort, refermer vers 16–17 h pour garder la chaleur de la nuit.</text>
+  </svg>
+  <figcaption>Schéma 8.2 — Trois abris passifs sans chauffage : plus l'effet de serre est puissant la nuit, plus l'aération matinale est cruciale au soleil.</figcaption>
 </figure>"##;

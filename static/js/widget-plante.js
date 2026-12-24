@@ -111,7 +111,8 @@ function evaluatePlant(temp, water, light, minerals) {
 function renderPlantSvg(evalRes, temp, water, light) {
   const skyOpacity = (0.25 + (light / 100) * 0.75).toFixed(2);
   const soilColor =
-    water < 25 ? "#A98B67" : water > 85 ? "#3E2C1E" : "#6B4E35";
+    water < 25 ? "#C9AE8B" : water > 85 ? "#3E2C1E" : "#6B4E35";
+  const soilTextColor = water < 25 ? "#2E2013" : "#FFFDF8";
   const puddle =
     water > 85
       ? `<rect x="16" y="164" width="188" height="10" rx="4" fill="#5D92A8" opacity="0.72"/>`
@@ -121,7 +122,7 @@ function renderPlantSvg(evalRes, temp, water, light) {
   if (evalRes.state === "sec" || evalRes.state === "froid") {
     plantGraphic = `
       <ellipse cx="110" cy="196" rx="11" ry="7" fill="#B67749" stroke="#5A341C" stroke-width="1.8"/>
-      <text x="110" y="226" text-anchor="middle" font-size="10.5" fill="#EFE2CE">Graine endormie</text>
+      <text x="110" y="226" text-anchor="middle" font-size="11" font-weight="700" fill="${soilTextColor}">Graine endormie</text>
     `;
   } else if (evalRes.state === "noye") {
     plantGraphic = `
@@ -129,7 +130,7 @@ function renderPlantSvg(evalRes, temp, water, light) {
       <path d="M 110 204 C 108 214, 114 220, 108 228" stroke="#9B8C78" stroke-width="2" fill="none"/>
       <circle cx="94" cy="186" r="3" fill="#7AB3C7" opacity="0.8"/>
       <circle cx="128" cy="192" r="2.5" fill="#7AB3C7" opacity="0.8"/>
-      <text x="110" y="242" text-anchor="middle" font-size="10.5" fill="#F2D7C9">Manque d'O₂</text>
+      <text x="110" y="242" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFDF8">Manque d'O₂</text>
     `;
   } else if (evalRes.state === "file") {
     plantGraphic = `
@@ -213,7 +214,7 @@ function mountPlanteWidget() {
         <p class="lab-kicker">Atelier interactif • Biologie végétale</p>
         <h3>Simulateur de germination &amp; croissance</h3>
       </div>
-      <span class="lab-badge ${challengeDone ? "is-done" : ""}" id="plante-status-badge">
+      <span class="lab-badge ${challengeDone ? "is-done" : ""}" id="plante-status-badge" aria-live="polite">
         ${challengeDone ? "✓ Atelier validé" : "Défi en cours"}
       </span>
     </div>
@@ -221,7 +222,7 @@ function mountPlanteWidget() {
     <div class="bocal-presets" role="group" aria-label="Scénarios de culture">
       ${PRESETS.map(
         (p, i) =>
-          `<button type="button" class="preset-btn ${i === 0 ? "is-active" : ""}" data-plant-preset="${p.id}">${p.label}</button>`
+          `<button type="button" class="preset-btn ${i === 0 ? "is-active" : ""}" aria-pressed="${i === 0 ? "true" : "false"}" data-plant-preset="${p.id}">${p.label}</button>`
       ).join("")}
     </div>
 
@@ -248,29 +249,29 @@ function mountPlanteWidget() {
       </div>
     </div>
 
-    <div class="bocal-diagnosis" style="grid-template-columns: 1fr;">
+    <div class="bocal-diagnosis" style="grid-template-columns: 1fr;" aria-live="polite">
       <div>
         <h4 class="diag-title" id="pl-stage"></h4>
         <p class="diag-desc" id="pl-desc"></p>
         <div class="gauges" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
           <div class="gauge-item">
             <span>Photosynthèse</span>
-            <div class="gauge-bar"><div class="gauge-fill" id="pl-g-photo"></div></div>
+            <div class="gauge-bar" id="pl-bar-photo" role="progressbar" aria-label="Photosynthèse" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="gauge-fill" id="pl-g-photo"></div></div>
           </div>
           <div class="gauge-item">
             <span>Respiration racinaire</span>
-            <div class="gauge-bar"><div class="gauge-fill" id="pl-g-resp"></div></div>
+            <div class="gauge-bar" id="pl-bar-resp" role="progressbar" aria-label="Respiration racinaire" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="gauge-fill" id="pl-g-resp"></div></div>
           </div>
           <div class="gauge-item">
             <span>Flux de sève</span>
-            <div class="gauge-bar"><div class="gauge-fill" id="pl-g-sap"></div></div>
+            <div class="gauge-bar" id="pl-bar-sap" role="progressbar" aria-label="Flux de sève" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="gauge-fill" id="pl-g-sap"></div></div>
           </div>
         </div>
         <p style="margin:0.65rem 0 0;font-size:0.92rem;"><strong>Conseil maraîcher :</strong> <span id="pl-tip"></span></p>
       </div>
     </div>
 
-    <div class="bocal-challenge ${challengeDone ? "is-solved" : ""}" id="pl-challenge-box">
+    <div class="bocal-challenge ${challengeDone ? "is-solved" : ""}" id="pl-challenge-box" aria-live="polite">
       <span id="pl-challenge-text"></span>
     </div>
   `;
@@ -280,7 +281,7 @@ function mountPlanteWidget() {
   const elLight = host.querySelector("#pl-light");
   const elMinerals = host.querySelector("#pl-minerals");
 
-  function update() {
+  function update(fromInteraction = false) {
     host.querySelector("#pl-temp-val").textContent = `${temp} °C`;
     host.querySelector("#pl-water-val").textContent = `${water} %`;
     host.querySelector("#pl-light-val").textContent = `${light} %`;
@@ -294,9 +295,14 @@ function mountPlanteWidget() {
     host.querySelector("#pl-g-photo").style.width = `${res.photo}%`;
     host.querySelector("#pl-g-resp").style.width = `${res.resp}%`;
     host.querySelector("#pl-g-sap").style.width = `${res.sap}%`;
+    host.querySelector("#pl-bar-photo").setAttribute("aria-valuenow", String(res.photo));
+    host.querySelector("#pl-bar-resp").setAttribute("aria-valuenow", String(res.resp));
+    host.querySelector("#pl-bar-sap").setAttribute("aria-valuenow", String(res.sap));
 
-    if (res.stress) sawStress = true;
-    if (res.optimal) sawOptimal = true;
+    if (fromInteraction) {
+      if (res.stress) sawStress = true;
+      if (sawStress && res.optimal) sawOptimal = true;
+    }
 
     const box = host.querySelector("#pl-challenge-box");
     const txt = host.querySelector("#pl-challenge-text");
@@ -330,8 +336,11 @@ function mountPlanteWidget() {
   ].forEach(([el, set]) => {
     el.addEventListener("input", () => {
       set(Number(el.value));
-      host.querySelectorAll("[data-plant-preset]").forEach((b) => b.classList.remove("is-active"));
-      update();
+      host.querySelectorAll("[data-plant-preset]").forEach((b) => {
+        b.classList.remove("is-active");
+        b.setAttribute("aria-pressed", "false");
+      });
+      update(true);
     });
   });
 
@@ -348,13 +357,15 @@ function mountPlanteWidget() {
       elLight.value = String(light);
       elMinerals.value = String(minerals);
       host.querySelectorAll("[data-plant-preset]").forEach((b) => {
-        b.classList.toggle("is-active", b === btn);
+        const active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
       });
-      update();
+      update(true);
     });
   });
 
-  update();
+  update(false);
 }
 
 document.addEventListener("DOMContentLoaded", mountPlanteWidget);

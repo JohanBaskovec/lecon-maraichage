@@ -29,7 +29,7 @@
 
     <div class="hero-visual">
       <figure class="hero-plate">
-        <img src="/static/img/hero-potager.webp" alt="Aquarelle d'un potager maraîcher biologique cultivé à la main avec planches paillées, légumes et outils traditionnels" width="1344" height="756">
+        <img src="/static/img/hero-potager.webp" alt="Aquarelle d'un potager maraîcher biologique cultivé à la main avec planches paillées, légumes et outils traditionnels" width="1344" height="756" fetchpriority="high">
       </figure>
     </div>
   </div>
@@ -64,14 +64,14 @@
         <p class="eyebrow">Le parcours complet</p>
         <h2>Programme en 8 modules</h2>
         <p class="section-desc">
-          {{ published_count }} chapitres complets publiés sur {{ total_chapters_count }} — avec planches naturalistes, schémas scientifiques, ateliers interactifs et contrôles de connaissances.
+          {% if published_count == total_chapters_count %}{{ published_count }} chapitres complets{% else %}{{ published_count }} chapitres complets publiés sur {{ total_chapters_count }}{% endif %} — avec planches naturalistes, schémas scientifiques, ateliers interactifs et contrôles de connaissances.
         </p>
       </div>
       <div class="progress-pill-box" id="home-progress-summary" data-published-count="{{ published_count }}">
         <span class="progress-label">Votre avancée</span>
         <strong id="home-progress-text">{{ read_set.len() }} / {{ published_count }} chapitres lus</strong>
         <div class="progress-track" aria-hidden="true">
-          <div class="progress-fill" id="home-progress-bar" style="width: 0%"></div>
+          <div class="progress-fill" id="home-progress-bar" style="width: {{ read_pct }}%"></div>
         </div>
       </div>
     </header>
@@ -95,7 +95,7 @@
               {% match ch.cover_image %}
                 {% when Some with (img) %}
                 <div class="chapter-thumb" aria-hidden="true">
-                  <img src="/static/img/{{ img }}" alt="" loading="lazy">
+                  <img src="/static/img/{{ img }}" alt="" loading="lazy" decoding="async">
                 </div>
                 {% when None %}
               {% endmatch %}

@@ -6,6 +6,10 @@ pub mod db;
 pub mod diagrams;
 pub mod routes;
 
+use axum::extract::Request;
+use axum::http::{header, HeaderValue, Method, StatusCode};
+use axum::middleware::{self, Next};
+use axum::response::{IntoResponse, Response};
 use axum::routing::{delete, get, post};
 use axum::Router;
 use config::Config;
@@ -14,10 +18,13 @@ use db::Db;
 use std::collections::{HashMap, VecDeque};
 use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant};
+use tower_http::compression::predicate::{NotForContentType, Predicate, SizeAbove};
 use tower_http::compression::CompressionLayer;
 use tower_http::trace::TraceLayer;
 
-/// Simple in-memory sliding-window rate limiter for auth endpoints.
+const MAX_RATE_BUCKETS: usize = 4096;
+
+/// Bounded in-memory sliding-window rate limiter for sensitive auth/account endpoints.
 #[derive(Clone)]
 pub struct AuthRateLimiter {
     max_requests: usize,
@@ -42,17 +49,27 @@ impl AuthRateLimiter {
 
     pub fn check(&self, key: &str) -> bool {
         let now = Instant::now();
+        // Fail-closed if the mutex is ever poisoned.
         let Ok(mut map) = self.buckets.lock() else {
-            return true;
+            return false;
         };
-        // Periodically prune stale IP keys so memory stays bounded.
-        if map.len() > 4096 {
+        if map.len() >= MAX_RATE_BUCKETS && !map.contains_key(key) {
             let window = self.window;
             map.retain(|_, q| {
                 q.back()
                     .map(|t| now.duration_since(*t) < window)
                     .unwrap_or(false)
             });
+            // If still at capacity under an IP flood, evict the oldest active key to stay strictly bounded.
+            if map.len() >= MAX_RATE_BUCKETS {
+                if let Some(oldest_key) = map
+                    .iter()
+                    .min_by_key(|(_, q)| q.back().copied())
+                    .map(|(k, _)| k.clone())
+                {
+                    map.remove(&oldest_key);
+                }
+            }
         }
         let queue = map.entry(key.to_string()).or_default();
         while let Some(&front) = queue.front() {
@@ -78,7 +95,100 @@ pub struct AppState {
     pub auth_limiter: AuthRateLimiter,
 }
 
+/// Rejects cross-site and cross-subdomain state-changing browser requests (`Sec-Fetch-Site` / `Origin`).
+async fn csrf_guard(req: Request, next: Next) -> Response {
+    if !matches!(*req.method(), Method::GET | Method::HEAD | Method::OPTIONS) {
+        let headers = req.headers();
+        if let Some(sfs) = headers
+            .get("sec-fetch-site")
+            .and_then(|v| v.to_str().ok())
+            .map(str::trim)
+        {
+            if !sfs.eq_ignore_ascii_case("same-origin") && !sfs.eq_ignore_ascii_case("none") {
+                return (
+                    StatusCode::FORBIDDEN,
+                    axum::Json(serde_json::json!({
+                        "error": "Requête bloquée par la protection CSRF (origine non autorisée)."
+                    })),
+                )
+                    .into_response();
+            }
+        }
+        if let Some(origin) = headers
+            .get(header::ORIGIN)
+            .and_then(|v| v.to_str().ok())
+            .map(str::trim)
+        {
+            let host = headers
+                .get(header::HOST)
+                .and_then(|v| v.to_str().ok())
+                .map(str::trim)
+                .unwrap_or("");
+            let expected_https = format!("https://{host}");
+            let expected_http = format!("http://{host}");
+            if host.is_empty()
+                || (!origin.eq_ignore_ascii_case(&expected_https)
+                    && !origin.eq_ignore_ascii_case(&expected_http))
+            {
+                return (
+                    StatusCode::FORBIDDEN,
+                    axum::Json(serde_json::json!({
+                        "error": "Origine HTTP non autorisée."
+                    })),
+                )
+                    .into_response();
+            }
+        }
+    }
+    next.run(req).await
+}
+
+/// Attaches defense-in-depth security headers and safe Cache-Control/Vary defaults.
+async fn security_headers(req: Request, next: Next) -> Response {
+    let is_api = req.uri().path().starts_with("/api/");
+    let mut resp = next.run(req).await;
+    let headers = resp.headers_mut();
+
+    headers.insert(
+        header::X_CONTENT_TYPE_OPTIONS,
+        HeaderValue::from_static("nosniff"),
+    );
+    headers.insert(header::X_FRAME_OPTIONS, HeaderValue::from_static("DENY"));
+    headers.insert(
+        header::REFERRER_POLICY,
+        HeaderValue::from_static("strict-origin-when-cross-origin"),
+    );
+    headers.insert(
+        header::CONTENT_SECURITY_POLICY,
+        HeaderValue::from_static(
+            "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
+        ),
+    );
+
+    if is_api {
+        headers.insert(header::CACHE_CONTROL, HeaderValue::from_static("no-store"));
+    } else if !headers.contains_key(header::CACHE_CONTROL) {
+        let is_html = headers
+            .get(header::CONTENT_TYPE)
+            .and_then(|v| v.to_str().ok())
+            .is_some_and(|ct| ct.starts_with("text/html"));
+        if is_html {
+            headers.insert(
+                header::CACHE_CONTROL,
+                HeaderValue::from_static("private, no-cache"),
+            );
+            headers.append(header::VARY, HeaderValue::from_static("Cookie"));
+        }
+    }
+
+    resp
+}
+
 pub fn build_router(state: AppState) -> Router {
+    let compression_predicate = SizeAbove::new(256)
+        .and(NotForContentType::IMAGES)
+        .and(NotForContentType::const_new("font/woff2"));
+
     Router::new()
         // HTML pages
         .route("/", get(routes::pages::index))
@@ -117,7 +227,9 @@ pub fn build_router(state: AppState) -> Router {
         .route("/favicon.ico", get(assets::serve_favicon))
         .route("/static/{*path}", get(assets::serve_static))
         .fallback(routes::pages::not_found)
-        .layer(CompressionLayer::new())
+        .layer(middleware::from_fn(csrf_guard))
+        .layer(middleware::from_fn(security_headers))
+        .layer(CompressionLayer::new().compress_when(compression_predicate))
         .layer(TraceLayer::new_for_http())
         .with_state(state)
 }

@@ -1,0 +1,60 @@
+title = "Contrôle du chapitre 8.2 — Quatre saisons, graines et passage à l'échelle"
+intro = "Cinq questions pour vérifier que vous savez protéger vos cultures du froid (et de la surchauffe !), récolter vos graines en sécurité et organiser un potager durable."
+
+[[questions]]
+id = "abri-q1"
+kind = "choice"
+prompt = "Quel est le principal risque d'un châssis froid ou d'un mini-tunnel laissé totalement fermé lors d'une journée ensoleillée de mars (10 °C dehors) ?"
+options = [
+  "La condensation bloque complètement le passage de la lumière et empêche la photosynthèse.",
+  "La température intérieure grimpe très vite au-delà de 35–40 °C et brûle les jeunes plants.",
+  "Le manque de dioxyde de carbone asphyxie les racines en moins de trente minutes.",
+  "L'effet de serre inverse refroidit la terre plus vite que l'air extérieur sous la vitre."
+]
+correct_index = 1
+explanation = "Sous verre ou plastique transparent au soleil, l'effet de serre fait grimper la température au-dessus de 35–40 °C même par temps frais dehors. Il faut toujours entrebâiller dès que le soleil sort et refermer en fin d'après-midi."
+
+[[questions]]
+id = "abri-q2"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une variété potagère hybride F1 est un OGM issu d'une modification génétique en laboratoire."
+answer = false
+explanation = "Faux ! Un hybride F1 est obtenu par croisement classique (pollinisation contrôlée) entre deux lignées parentales. Il n'est pas un OGM, mais ses graines récoltées ne reproduiront pas fidèlement la variété l'année suivante."
+
+[[questions]]
+id = "abri-q3"
+kind = "choice"
+prompt = "Pourquoi déconseille-t-on aux débutants de ressemer des graines récoltées sur leurs propres courges ou courgettes ?"
+options = [
+  "Parce que les graines de courges perdent toute faculté germinative dès la fin de l'automne.",
+  "Parce qu'elles doivent subir une fermentation de trois semaines dans du vinaigre avant de germer.",
+  "Parce qu'un croisement par les abeilles avec une coloquinte peut produire des fruits amers toxiques.",
+  "Parce que les courges ne produisent des graines fertiles qu'au bout de leur deuxième année de culture."
+]
+correct_index = 2
+explanation = "Les Cucurbitacées sont allogames : une abeille peut croiser une courgette avec une coloquinte ornementale voisine, produisant l'an suivant des fruits chargés en cucurbitacine (très amers et toxiques)."
+
+[[questions]]
+id = "abri-q4"
+kind = "choice"
+prompt = "Quel est le principal avantage de standardiser toutes ses planches permanentes à la même largeur (80 cm) et à la même longueur ?"
+options = [
+  "Tous les filets, voiles P17, bâches d'occultation et tuyaux d'arrosage deviennent interchangeables.",
+  "Les légumes poussent deux fois plus vite lorsque les planches mesurent exactement dix mètres.",
+  "La standardisation supprime totalement le besoin de pratiquer des rotations de familles sur 4 ans.",
+  "Les limaces et les altises refusent de traverser des passe-pieds de largeur identique."
+]
+correct_index = 0
+explanation = "Avoir des planches toutes identiques fait gagner un temps considérable dès qu'on dépasse 50 m² : chaque filet anti-insectes, voile P17, arceau ou ligne de goutte-à-goutte passe d'une planche à l'autre sans recouper ni bricoler."
+
+[[questions]]
+id = "abri-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre les étapes pour récolter et conserver proprement des graines de tomates reproductibles :"
+steps = [
+  "Choisir un fruit bien mûr sur un pied vigoureux et sain d'une variété population (non F1)",
+  "Presser pulpe et graines dans un peu d'eau 2 à 4 jours pour dissoudre le gel par fermentation douce",
+  "Rincer soigneusement les graines au tamis fin puis les faire sécher complètement sur papier sulfurisé",
+  "Stocker les graines sèches en sachet kraft étiqueté dans un bocal hermétique au frais et au noir"
+]
+explanation = "La courte fermentation (2–4 jours) imite la décomposition naturelle du fruit : elle élimine le gel inhibiteur de germination et assainit l'enveloppe, avant un rinçage soigneux, un séchage complet et un stockage frais et sec."

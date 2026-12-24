@@ -1,60 +1,60 @@
 title = "Contrôle de connaissances — Le sol vivant"
-intro = "Vérifiez que vous maîtrisez les bases du sol vivant avant de découvrir les outils manuels. Pas de piège : chaque réponse est expliquée immédiatement."
+intro = "Vérifiez que vous maîtrisez les bases du sol vivant avant de découvrir comment pousse une plante. Pas de piège : chaque réponse est expliquée immédiatement."
 
 [[questions]]
 kind = "choice"
 id = "sol-q1"
 prompt = "En maraîchage biologique manuel, quel est le rôle principal du maraîcher vis-à-vis du sol ?"
 options = [
-  "Stériliser la terre avant chaque semis pour éliminer tout organisme vivant",
-  "Nourrir et protéger la vie du sol (humus, micro-organismes, vers) qui nourrira ensuite les plantes",
-  "Retourner la terre sur 30 cm chaque automne pour aérer le sous-sol",
-  "Ajouter des engrais minéraux liquides à chaque arrosage"
+  "Nourrir et protéger la vie du sol, qui alimente ensuite les légumes",
+  "Apporter des engrais solubles à chaque arrosage pour les racines",
+  "Retourner profondément la terre à l'automne pour aérer le sous-sol",
+  "Maintenir la surface totalement nue et ratissée entre les cultures"
 ]
-correct_index = 1
+correct_index = 0
 explanation = "Un sol vivant fonctionne comme un écosystème : bactéries, champignons et vers de terre transforment la matière organique (compost, paillis) en nutriments assimilables par les racines."
 
 [[questions]]
 kind = "choice"
 id = "sol-q2"
-prompt = "Lors du test du bocal, quelle fraction minérale se dépose en premier, tout au fond, en moins d'une minute ?"
+prompt = "Lors du test du bocal, quelle fraction minérale se dépose en premier tout au fond, en moins d'une minute ?"
 options = [
-  "L'argile, car ses particules sont très collantes",
-  "L'humus, car il est riche en carbone",
+  "L'argile, car ses particules fines s'agglutinent très vite",
+  "Le limon, car ses grains soyeux s'alourdissent dans l'eau",
   "Le sable, car ses grains sont les plus gros et les plus lourds",
-  "Le limon, car il se dissout immédiatement dans l'eau"
+  "L'humus, car la matière organique sombre coule immédiatement"
 ]
 correct_index = 2
-explanation = "La sédimentation classe les particules par masse : le sable (0,05 à 2 mm) tombe en 1 minute, le limon en ~2 heures, et la très fine argile met 24 à 48 heures à se déposer."
+explanation = "La sédimentation classe les particules par masse : le sable (0,05 à 2 mm) tombe en 1 minute, le limon en ~2 heures, et la très fine argile met 24 à 48 heures à se déposer, tandis que les débris organiques flottent."
 
 [[questions]]
 kind = "boolean"
 id = "sol-q3"
-prompt = "Vrai ou faux : travailler une terre argileuse juste après une grosse pluie est plus facile et meilleur pour sa structure."
+prompt = "Vrai ou faux : travailler une terre argileuse juste après une grosse pluie facilite l'aération et améliore sa structure."
 answer = false
 explanation = "Faux ! Travailler une terre gorgée d'eau (surtout argileuse) lisse et compacte les agrégats, formant des mottes dures comme de la brique en séchant. On attend toujours que le sol soit « ressuyé » (la boule s'effrite sous le pouce)."
 
 [[questions]]
 kind = "choice"
 id = "sol-q4"
-prompt = "Que provoque le retournement complet du sol à la bêche par rapport à l'aération à la grelinette ?"
+prompt = "Comment se comporte le complexe argilo-humique (chargé négativement) face aux différents ions minéraux du sol ?"
 options = [
-  "Il réduit durablement le nombre de mauvaises herbes en les détruisant toutes",
-  "Il enfouit la vie aérobie de surface et remonte à la lumière des graines d'adventices dormantes",
-  "Il accélère la croissance des filaments de mycélium",
-  "Il empêche la formation d'une croûte de battance"
+  "Il fixe uniquement les nitrates et laisse filer le potassium en hiver",
+  "Il retient tous les minéraux à l'identique, quelle que soit leur charge",
+  "Il repousse le calcium et le magnésium vers les couches plus profondes",
+  "Il retient les cations positifs mais repousse les nitrates négatifs"
 ]
-correct_index = 1
-explanation = "Le retournement inverse les horizons : les micro-organismes de surface qui ont besoin d'air sont étouffés en profondeur, tandis que les graines d'adventices enfouies retrouvent la lumière et germent massivement."
+correct_index = 3
+explanation = "Chargé négativement, le complexe argilo-humique attire et stocke les cations positifs (NH₄⁺, K⁺, Ca²⁺, Mg²⁺). En revanche, les nitrates (NO₃⁻), eux aussi négatifs, sont repoussés et facilement lessivés par les pluies d'hiver sur un sol nu."
 
 [[questions]]
 kind = "order"
 id = "sol-q5"
 prompt = "Remettez dans le bon ordre les 4 étapes pour réaliser le test du bocal chez vous :"
 steps = [
-  "Prélever une poignée de terre sous les 3 premiers centimètres, sans cailloux ni herbes",
-  "Remplir le bocal au tiers de terre puis compléter avec de l'eau claire",
-  "Secouer vigoureusement pendant 2 minutes pour bien séparer toutes les particules",
-  "Laisser reposer sans bouger et marquer les dépôts à 1 min (sable), 2 h (limon) puis 24–48 h (argile)"
+  "Prélever une poignée de terre sous les premiers centimètres, sans cailloux ni herbes",
+  "Remplir le bocal au tiers avec la terre émiettée puis compléter avec de l'eau claire",
+  "Fermer le bocal et secouer vigoureusement pendant deux minutes pour séparer les grains",
+  "Poser le bocal à plat et marquer successivement les couches de sable, limon puis argile"
 ]
-explanation = "Un prélèvement propre sous la croûte de surface, un bon brassage puis trois lectures espacées dans le temps donnent une mesure fiable de votre texture minérale."
+explanation = "Un prélèvement propre sous la croûte de surface, un bon brassage puis trois lectures espacées dans le temps (1 min, 2 h, 24–48 h) donnent une mesure fiable de votre texture minérale."

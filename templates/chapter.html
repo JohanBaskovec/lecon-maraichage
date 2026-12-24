@@ -59,6 +59,17 @@
           {{ chapter.html_body|safe }}
         </div>
 
+        {% if !chapter_glossary.is_empty() %}
+        <aside class="chapter-glossary-bar" aria-label="Notions du glossaire dans ce chapitre">
+          <p class="chapter-glossary-title">Notions clés du glossaire abordées ici :</p>
+          <div class="chapter-glossary-pills">
+            {% for g in chapter_glossary %}
+            <a class="glossary-chip" href="/glossaire#terme-{{ g.slug }}">{{ g.term }}</a>
+            {% endfor %}
+          </div>
+        </aside>
+        {% endif %}
+
         {% if chapter.summary.has_quiz %}
         <section class="quiz-section" id="controle-connaissances" aria-labelledby="quiz-heading">
           <div id="quiz-mount" data-chapter-slug="{{ chapter.summary.slug }}"></div>

@@ -1,0 +1,251 @@
+import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { restoreFocus } from "./widget-common.js";
+
+const SCENARIOS = [
+  {
+    id: "gel-avril",
+    label: "Nuit claire d'avril (−2 °C dehors, jeunes laitues)",
+    weather: "Ciel dégagé sans vent, gelée blanche prévue à l'aube (−2 °C dehors).",
+    outsideTemp: -2,
+    sunny: false,
+    crop: "Jeunes laitues et radis en pleine terre (tolèrent jusqu'à −1 °C)",
+    goal: "Maintenir la température sous abri au-dessus de 0 °C sans gaspiller d'effort.",
+    bestTip: "Un simple voile P17 (ou châssis/tunnel fermé pour la nuit) gagne +2 à +5 °C et sauve la planche.",
+    check: (shelter, vent) => {
+      const t = computeTemp(-2, false, shelter, vent);
+      return t >= 0;
+    },
+  },
+  {
+    id: "mars-soleil",
+    label: "Midi ensoleillé de mars (+11 °C dehors, semis sous châssis)",
+    weather: "Grand soleil de printemps à midi (+11 °C à l'ombre), vent faible.",
+    outsideTemp: 11,
+    sunny: true,
+    crop: "Plants de laitues et choux en godets (stress thermique dès 28 °C, brûlure > 34 °C)",
+    goal: "Rester dans la zone confortable (15 à 26 °C) sans cuire les jeunes plants !",
+    bestTip: "Sous châssis froid ou mini-tunnel au soleil, il faut ouvrir/entrebâiller dès le matin !",
+    check: (shelter, vent) => {
+      const t = computeTemp(11, true, shelter, vent);
+      return t >= 13 && t <= 26;
+    },
+  },
+  {
+    id: "vague-froid",
+    label: "Vague de froid de janvier (−5 °C, épinards & mâche)",
+    weather: "Matinée glaciale d'hiver (−5 °C) avec vent du nord desséchant, ciel couvert.",
+    outsideTemp: -5,
+    sunny: false,
+    crop: "Épinards et mâche d'hiver (survivent au froid mais souffrent sous −2 °C avec vent)",
+    goal: "Couper le vent glacé et remonter la température au-dessus de −1 °C.",
+    bestTip: "Châssis froid fermé ou mini-tunnel fermé (+4 à +5 °C) — un simple P17 seul reste trop juste à −5 °C.",
+    check: (shelter, vent) => {
+      const t = computeTemp(-5, false, shelter, vent);
+      return t >= -1;
+    },
+  },
+];
+
+const SHELTERS = [
+  { id: "aucun", label: "Plein air (aucun abri)" },
+  { id: "p17", label: "Voile P17 (+2,5 °C)" },
+  { id: "chassis", label: "Châssis froid (+5 °C / fort effet de serre)" },
+  { id: "tunnel", label: "Mini-tunnel nantais (+4 °C / effet de serre)" },
+];
+
+const VENTS = [
+  { id: "ferme", label: "Fermé hermétiquement" },
+  { id: "ouvert", label: "Entrebâillé / aéré" },
+];
+
+function computeTemp(outside, sunny, shelter, vent) {
+  if (shelter === "aucun") return outside;
+  if (shelter === "p17") {
+    // Breathable fleece: modest greenhouse rise even in sun, steady frost buffer.
+    return Math.round((outside + (sunny ? 4 : 2.5)) * 10) / 10;
+  }
+  if (shelter === "chassis") {
+    if (sunny) {
+      return vent === "ferme" ? outside + 28 : outside + 10;
+    }
+    return vent === "ferme" ? outside + 5 : outside + 1.5;
+  }
+  // tunnel
+  if (sunny) {
+    return vent === "ferme" ? outside + 24 : outside + 9;
+  }
+  return vent === "ferme" ? outside + 4 : outside + 1;
+}
+
+function mountAbrisWidget() {
+  const host = document.querySelector('[data-widget="simulateur-abris"]');
+  if (!host) return;
+
+  let scenarioIdx = 0;
+  let shelter = "aucun";
+  let vent = "ferme";
+  const solved = new Set();
+  let done = isExerciseCompletedLocal("simulateur-abris");
+  let interacted = false;
+
+  function render(focusSelector = null) {
+    const sc = SCENARIOS[scenarioIdx];
+    const insideTemp = computeTemp(sc.outsideTemp, sc.sunny, shelter, vent);
+    const ok = sc.check(shelter, vent);
+    if (interacted && ok) {
+      solved.add(sc.id);
+      if (solved.size === SCENARIOS.length && !done) {
+        done = true;
+        recordExerciseComplete("simulateur-abris", { solved: solved.size });
+      }
+    }
+
+    let statusText = "Zone idéale pour la culture";
+    let statusCls = "is-ok";
+    if (insideTemp >= 30) {
+      statusText = "Surchauffe létale ! Ouvrez immédiatement l'abri.";
+      statusCls = "is-warn";
+    } else if (!ok && insideTemp < 0) {
+      statusText = "Risque de gel : protection insuffisante pour cette nuit.";
+      statusCls = "is-warn";
+    } else if (!ok) {
+      statusText = "Température hors zone optimale pour ce scénario.";
+      statusCls = "is-warn";
+    }
+
+    // Map temperature -8..45°C to thermometer bar height 8..110
+    const clamped = Math.max(-8, Math.min(45, insideTemp));
+    const barH = Math.round(((clamped + 8) / 53) * 104) + 6;
+    const barY = 122 - barH;
+    const mercuryColor = insideTemp >= 30 ? "#B54A35" : insideTemp < 0 ? "#4C7394" : "#2F5938";
+
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Simulateur thermique • Quatre saisons sans chauffage</p>
+          <h3>Protéger du gel sans cuire vos plants</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
+          ${done ? "✓ Atelier validé" : `${solved.size} / ${SCENARIOS.length} scénarios réussis`}
+        </span>
+      </div>
+
+      <p class="lab-intro">
+        Choisissez un scénario météo puis réglez le type d'abri et son aération.
+        <strong>Défi :</strong> validez les 3 scénarios météo (gel d'avril, soleil de mars et froid de janvier).
+      </p>
+
+      <div class="case-tabs" role="tablist" aria-label="Scénarios météo">
+        ${SCENARIOS.map((item, idx) => {
+          const isSel = idx === scenarioIdx;
+          const isSol = solved.has(item.id);
+          return `
+            <button
+              type="button"
+              id="abris-tab-${idx}"
+              role="tab"
+              aria-selected="${isSel ? "true" : "false"}"
+              tabindex="${isSel ? "0" : "-1"}"
+              class="case-tab ${isSel ? "is-active" : ""} ${isSol ? "is-solved" : ""}"
+              data-scenario="${idx}"
+            >
+              Scénario ${idx + 1} ${isSol ? "✓" : ""}
+            </button>`;
+        }).join("")}
+      </div>
+
+      <div class="aux-card">
+        <h4>${escapeHtml(sc.label)}</h4>
+        <p class="aux-scene">${escapeHtml(sc.weather)} — <strong>Culture :</strong> ${escapeHtml(sc.crop)}.</p>
+
+        <div class="water-controls" style="margin-top:0.8rem">
+          <div class="water-group">
+            <span class="water-group-label">1. Type d'abri</span>
+            <div class="water-pills">
+              ${SHELTERS.map(
+                (s) => `
+                  <button
+                    type="button"
+                    class="water-pill ${shelter === s.id ? "is-active" : ""}"
+                    aria-pressed="${shelter === s.id ? "true" : "false"}"
+                    data-shelter="${s.id}"
+                  >${escapeHtml(s.label)}</button>`
+              ).join("")}
+            </div>
+          </div>
+
+          <div class="water-group">
+            <span class="water-group-label">2. Aération (châssis / tunnel)</span>
+            <div class="water-pills">
+              ${VENTS.map(
+                (v) => `
+                  <button
+                    type="button"
+                    class="water-pill ${vent === v.id ? "is-active" : ""}"
+                    aria-pressed="${vent === v.id ? "true" : "false"}"
+                    data-vent="${v.id}"
+                    ${shelter === "aucun" || shelter === "p17" ? "disabled" : ""}
+                  >${escapeHtml(v.label)}</button>`
+              ).join("")}
+            </div>
+          </div>
+        </div>
+
+        <div class="water-kpis" style="margin-top:0.9rem">
+          <div class="water-kpi">
+            <span>Extérieur</span>
+            <strong>${sc.outsideTemp > 0 ? "+" : ""}${sc.outsideTemp} °C</strong>
+          </div>
+          <div class="water-kpi ${ok ? "is-good" : "is-bad"}">
+            <span>Sous l'abri</span>
+            <strong>${insideTemp > 0 ? "+" : ""}${insideTemp} °C</strong>
+          </div>
+          <div class="water-kpi">
+            <span>Thermomètre</span>
+            <svg viewBox="0 0 60 135" width="38" height="72" role="img" aria-label="Température sous abri ${insideTemp} degrés Celsius" style="display:block;margin:0.15rem auto 0">
+              <rect x="22" y="10" width="16" height="114" rx="8" fill="#F2ECE0" stroke="#A69B8D" stroke-width="1.5"/>
+              <rect x="25" y="${barY}" width="10" height="${barH}" rx="5" fill="${mercuryColor}"/>
+              <circle cx="30" cy="122" r="10" fill="${mercuryColor}"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="lab-diagnosis ${statusCls}" aria-live="polite" style="margin-top:0.85rem">
+          <p><strong>${escapeHtml(statusText)}</strong> ${ok ? escapeHtml(sc.bestTip) : escapeHtml(sc.goal)}</p>
+        </div>
+      </div>
+    `;
+
+    host.querySelectorAll("[data-scenario]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        scenarioIdx = Number(btn.dataset.scenario);
+        shelter = "aucun";
+        vent = "ferme";
+        interacted = false;
+        render(`#abris-tab-${scenarioIdx}`);
+      });
+    });
+
+    host.querySelectorAll("[data-shelter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        shelter = btn.dataset.shelter;
+        interacted = true;
+        render(`[data-shelter="${shelter}"]`);
+      });
+    });
+
+    host.querySelectorAll("[data-vent]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        vent = btn.dataset.vent;
+        interacted = true;
+        render(`[data-vent="${vent}"]`);
+      });
+    });
+
+    restoreFocus(host, focusSelector);
+  }
+
+  render();
+}
+
+document.addEventListener("DOMContentLoaded", mountAbrisWidget);

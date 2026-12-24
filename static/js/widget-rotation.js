@@ -1,4 +1,5 @@
 import { isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { restoreFocus } from "./widget-common.js";
 
 const GROUPS = [
   {
@@ -113,8 +114,9 @@ function mountRotationWidget() {
   let grid = createInitialGrid();
   let done = isExerciseCompletedLocal("simulateur-rotation");
 
-  function render() {
+  function render(focusSelector = null) {
     const res = evaluateGrid(grid);
+    const conflicts = [...res.rowErrors, ...res.colErrors];
     if (res.valid && !done) {
       done = true;
       recordExerciseComplete("simulateur-rotation", { classicBeds: res.classicBeds });
@@ -126,7 +128,7 @@ function mountRotationWidget() {
           <p class="lab-kicker">Atelier interactif • Plan de rotation 4 × 4</p>
           <h3>Organisez 4 planches sur 4 années sans conflit</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" id="rot-badge">
+        <span class="lab-badge ${done ? "is-done" : ""}" id="rot-badge" aria-live="polite">
           ${done ? "✓ Rotation validée" : "Défi en cours"}
         </span>
       </div>
@@ -186,7 +188,7 @@ function mountRotationWidget() {
         </table>
       </div>
 
-      <div class="lab-diagnosis ${res.valid ? "is-ok" : "is-warn"}" id="rot-diagnosis">
+      <div class="lab-diagnosis ${res.valid ? "is-ok" : "is-warn"}" id="rot-diagnosis" aria-live="polite">
         ${
           res.valid
             ? `<p><strong>Bravo ! Votre rotation sur 4 ans est parfaitement équilibrée.</strong></p>
@@ -195,9 +197,14 @@ function mountRotationWidget() {
                    ? " Bonus agronome : vos 4 planches suivent en plus l'enchaînement classique optimal (Fruits → Racines → Feuilles → Légumineuses) !"
                    : " Astuce bonus : l'enchaînement Fruits → Racines → Feuilles → Légumineuses optimise encore mieux le compost et l'azote fixé !"
                }</p>`
-            : `<p><strong>Conflits détectés (${res.rowErrors.length + res.colErrors.length}) :</strong></p>
+            : `<p><strong>Conflits détectés (${conflicts.length}) :</strong></p>
                <ul class="rot-error-list">
-                 ${[...res.rowErrors, ...res.colErrors].slice(0, 4).map((e) => `<li>${e}</li>`).join("")}
+                 ${conflicts.slice(0, 4).map((e) => `<li>${e}</li>`).join("")}
+                 ${
+                   conflicts.length > 4
+                     ? `<li>… et ${conflicts.length - 4} autre${conflicts.length - 4 > 1 ? "s" : ""} conflit${conflicts.length - 4 > 1 ? "s" : ""}</li>`
+                     : ""
+                 }
                </ul>`
         }
       </div>
@@ -213,14 +220,16 @@ function mountRotationWidget() {
         const c = Number(btn.dataset.c);
         const idx = GROUP_IDS.indexOf(grid[r][c]);
         grid[r][c] = GROUP_IDS[(idx + 1) % GROUP_IDS.length];
-        render();
+        render(`.rot-cell[data-r="${r}"][data-c="${c}"]`);
       });
     });
 
     host.querySelector("#rot-reset")?.addEventListener("click", () => {
       grid = createInitialGrid();
-      render();
+      render("#rot-reset");
     });
+
+    restoreFocus(host, focusSelector);
   }
 
   render();

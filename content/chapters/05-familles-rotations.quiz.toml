@@ -1,60 +1,60 @@
 title = "Contrôle de connaissances — Familles botaniques & rotations"
-intro = "Vérifiez que vous reconnaissez les grandes familles potagères, le fonctionnement de la rotation sur 4 ans, la fixation d'azote des légumineuses et le rôle des engrais verts."
+intro = "Vérifiez que vous reconnaissez les grandes familles potagères, le fonctionnement de la rotation sur 4 ans, la fixation d'azote des légumineuses et la conduite des engrais verts."
 
 [[questions]]
 kind = "choice"
 id = "rot-q1"
-prompt = "Pourquoi ne faut-il pas planter des tomates juste après des pommes de terre sur la même planche ?"
+prompt = "Pourquoi évite-t-on de planter des tomates juste après des pommes de terre sur la même planche ?"
 options = [
-  "Parce que la pomme de terre refroidit définitivement le sol",
-  "Parce qu'elles appartiennent toutes deux aux Solanacées, consomment les mêmes minéraux et partagent les mêmes maladies (comme le mildiou)",
-  "Parce que les racines de pommes de terre empêchent toute autre plante de germer",
-  "Parce que la tomate est une légumineuse qui n'aime pas l'azote"
+  "Parce que les pommes de terre acidifient durablement le pH du sol pour toute la saison suivante",
+  "Parce que le buttage des pommes de terre détruit définitivement les bactéries fixatrices d'azote",
+  "Parce que ces deux Solanacées partagent maladies du sol, besoins minéraux et repousses à mildiou",
+  "Parce que les racines de pommes de terre sécrètent une toxine qui bloque la floraison des tomates"
 ]
-correct_index = 1
-explanation = "Tomates, pommes de terre, aubergines et poivrons sont des Solanacées : les faire se succéder maintient les spores de mildiou sur place et épuise les mêmes réserves minérales."
+correct_index = 2
+explanation = "Tomates et pommes de terre sont des Solanacées : les faire se succéder favorise les pathogènes du sol (alternariose, verticilliose), épuise les mêmes minéraux (potasse, calcium) et laisse des repousses de tubercules oubliés où hiverne l'oomycète du mildiou."
 
 [[questions]]
 kind = "choice"
 id = "rot-q2"
-prompt = "Que faut-il faire des racines de vos haricots ou petits pois une fois la récolte terminée ?"
+prompt = "Que faire des pieds de haricots verts ou de petits pois une fois la récolte achevée ?"
 options = [
-  "Les arracher intégralement et les brûler loin du potager",
-  "Couper les tiges au ras du sol et laisser les racines dans la terre avec leurs nodosités riches en azote",
-  "Les retourner profondément à la bêche dès le soir même",
-  "Les arroser d'eau salée pour accélérer leur décomposition"
+  "Couper les tiges au ras du sol et laisser les racines en terre pour nourrir la vie du sol",
+  "Arracher tout le plant avec ses racines afin d'éviter la pourriture des nodosités en hiver",
+  "Bêcher profondément pour enfouir tiges et racines à 25 cm et libérer tout l'azote en une fois",
+  "Tasser fortement la terre au pied des tiges sèches pour bloquer la repousse des adventices"
 ]
-correct_index = 1
-explanation = "Les petites billes (nodosités) sur les racines des Fabacées abritent les bactéries Rhizobium ayant fixé l'azote de l'air : en laissant les racines en place, cet azote organique nourrira directement la culture suivante !"
+correct_index = 0
+explanation = "Même si la récolte des gousses de haricot exporte 70 à 85 % de l'azote fixé, couper les tiges au ras du sol sans arracher les racines est un excellent réflexe en non-travail du sol : les racines aèrent la terre, nourrissent les micro-organismes et laissent un précieux reliquat d'azote."
 
 [[questions]]
 kind = "boolean"
 id = "rot-q3"
 prompt = "Vrai ou faux : il est conseillé d'apporter une épaisse couche de fumier frais juste avant de semer des carottes."
 answer = false
-explanation = "Faux ! Le fumier ou le compost frais fait fourcher les racines de carottes et attire la mouche de la carotte. Les légumes-racines se placent en Année 2, après les légumes gourmands, sur un sol déjà digéré."
+explanation = "Faux ! Le fumier ou le compost frais fait fourcher les racines de carottes et attire la mouche de la carotte. Les légumes-racines se placent en Année 2, après les cultures très gourmandes, sur un sol dont la matière organique est déjà bien digérée."
 
 [[questions]]
 kind = "choice"
 id = "rot-q4"
 prompt = "Pourquoi la phacélie est-elle un engrais vert particulièrement pratique pour un débutant ?"
 options = [
-  "Parce qu'elle n'appartient à aucune grande famille potagère, couvre vite le sol et gèle naturellement en hiver",
-  "Parce que ses racines se mangent comme des carottes en hiver",
-  "Parce qu'elle remplace complètement le besoin d'eau tout l'été",
-  "Parce qu'elle empêche les abeilles de venir au jardin"
+  "Parce qu'elle fixe directement l'azote de l'air grâce à des nodosités rosées sur ses racines",
+  "Parce qu'elle appartient aux Brassicacées et nettoie le sol avant une culture de choux pommés",
+  "Parce qu'elle reste vivace plusieurs hivers sans jamais demander de semis ni de fauchage manuel",
+  "Parce qu'elle n'est cousine d'aucun légume courant, structure le sol et se détruit facilement"
 ]
-correct_index = 0
-explanation = "La phacélie (Boraginacées) n'a aucun cousin parmi les légumes classiques (zéro souci de rotation), structure magnifiquement la terre, nourrit les pollinisateurs et s'affaisse en paillis naturel au premier vrai gel."
+correct_index = 3
+explanation = "La phacélie n'appartient à aucune grande famille potagère (zéro souci de rotation), crée un fin couscous de grumeaux, nourrit les pollinisateurs et gèle généralement vers −6 °C (ou se fauche/s'occulte simplement à la main avant montée en graines lors d'un hiver doux)."
 
 [[questions]]
 kind = "order"
 id = "rot-q5"
-prompt = "Remettez dans l'ordre classique les 4 années d'une rotation sur une même planche permanente :"
+prompt = "En partant d'une planche fraîchement enrichie de 4 à 5 cm de compost mûr, remettez dans l'ordre les 4 étapes d'une rotation classique sur 4 ans :"
 steps = [
-  "Année 1 : Légumes-fruits gourmands (tomates, courges) sur compost mûr",
-  "Année 2 : Légumes-racines et bulbes (carottes, oignons) sans fumure fraîche",
-  "Année 3 : Légumes-feuilles (choux, salades, épinards) sur compost léger",
-  "Année 4 : Légumineuses (haricots, pois, fèves) qui rechargent le sol en azote"
+  "Légumes très gourmands (tomates, courges, grands choux pommés) sur compost mûr",
+  "Légumes-racines et bulbes (carottes, betteraves, oignons, radis) sans apport frais",
+  "Légumes-feuilles (salades, épinards, blettes, roquette) sur un léger voile de compost fin",
+  "Légumineuses (haricots, pois, fèves) suivies d'un engrais vert pour régénérer la planche"
 ]
-explanation = "Gourmands → Racines → Feuilles → Légumineuses : chaque groupe prépare idéalement le terrain pour le suivant tout en brisant les cycles de parasites."
+explanation = "Gourmands → Racines & bulbes → Feuilles → Légumineuses (+ engrais vert) : chaque groupe profite idéalement des restes du précédent tout en coupant le cycle des parasites du sol."

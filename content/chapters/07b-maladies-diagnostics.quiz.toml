@@ -1,0 +1,60 @@
+title = "Contrôle du chapitre 7.2 — Maladies, troubles physiologiques et prophylaxie"
+intro = "Cinq questions pour poser un diagnostic fiable au potager et éviter les traitements inutiles ou nocifs pour le sol vivant."
+
+[[questions]]
+id = "mal-q1"
+kind = "choice"
+prompt = "Comment distinguer visuellement l'alternariose du mildiou sur une feuille de tomate ?"
+options = [
+  "L'alternariose recouvre toute la face supérieure de la feuille d'une poudre blanche farineuse très facile à essuyer.",
+  "L'alternariose forme des taches rondes à anneaux concentriques entourées d'un halo jaune, sans duvet blanc au revers.",
+  "L'alternariose attaque uniquement le dessous des fruits allongés en laissant toutes les feuilles parfaitement vertes.",
+  "L'alternariose détruit un pied entier en quarante-huit heures dès la première rosée fraîche du mois de juin."
+]
+correct_index = 1
+explanation = "Les taches en « cible » (anneaux concentriques + halo jaune) sur les feuilles basses caractérisent l'alternariose, beaucoup moins fulgurante que le mildiou (taches irrégulières brun-olive + duvet pâle au revers)."
+
+[[questions]]
+id = "mal-q2"
+kind = "choice"
+prompt = "Quelle est la cause la plus fréquente de la nécrose apicale (« cul noir ») sur les tomates ?"
+options = [
+  "Une bactérie transportée par les coccinelles lorsque les températures dépassent 25 °C en plein été.",
+  "Une attaque d'oïdium qui descend depuis les fleurs fanées jusqu'au bas du fruit pendant la nuit.",
+  "Un arrosage irrégulier qui bloque le transport du calcium par la sève brute vers le bout du jeune fruit.",
+  "Un excès d'ombre sous le paillis qui empêche la peau du fruit de fabriquer assez de chlorophylle."
+]
+correct_index = 2
+explanation = "Le « cul noir » est un trouble physiologique, pas une maladie ! Le calcium voyage uniquement dans l'eau absorbée par les racines : pailler épais et arroser régulièrement résout le problème pour les bouquets suivants."
+
+[[questions]]
+id = "mal-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : Même autorisée en agriculture biologique, la bouillie bordelaise (cuivre) s'accumule durablement dans le sol et peut nuire aux vers de terre et aux mycorhizes."
+answer = true
+explanation = "Vrai ! Le cuivre est un métal lourd qui ne se dégrade pas. Il ne guérit jamais une tache existante (action purement préventive) : mieux vaut miser d'abord sur l'aération, le paillage, un abri parapluie et des variétés tolérantes."
+
+[[questions]]
+id = "mal-q4"
+kind = "choice"
+prompt = "Pourquoi un simple toit transparent ouvert sur les quatre côtés protège-t-il si efficacement les tomates du mildiou ?"
+options = [
+  "Parce que le toit élève la température au-dessus de 45 °C chaque après-midi pour stériliser le feuillage.",
+  "Parce qu'il empêche les insectes piqueurs de venir déposer les spores du mildiou sur les tiges vertes.",
+  "Parce qu'il bloque les rayons ultraviolets qui déclenchent la germination des spores dans les feuilles.",
+  "Parce qu'il garde le feuillage au sec tout en laissant circuler le vent, privant l'oomycète d'eau liquide."
+]
+correct_index = 3
+explanation = "Les spores de Phytophthora infestans ont besoin d'eau liquide persistante sur la feuille pour germer. Un abri parapluie ouvert coupe la pluie tout en évitant la condensation d'une serre fermée."
+
+[[questions]]
+id = "mal-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre la démarche raisonnée d'un maraîcher bio face à des taches inhabituelles sur ses tomates :"
+steps = [
+  "Observer précisément la localisation (feuilles basses, revers, bout du fruit) pour identifier maladie ou trouble physiologique",
+  "Corriger d'abord la cause de fond (régularité de l'arrosage, aération du feuillage, suppression d'un excès d'humidité)",
+  "Retirer délicatement les feuilles basses atteintes par temps sec et les évacuer hors de la planche",
+  "Adapter la prévention de la saison suivante (abri parapluie, rotation, variétés tolérantes, ramassage des repousses)"
+]
+explanation = "Toujours diagnostiquer avant d'agir, corriger le milieu (eau/air), assainir proprement sans contaminer le sol, puis ajuster le système pour les saisons suivantes."

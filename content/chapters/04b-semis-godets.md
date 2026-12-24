@@ -5,7 +5,10 @@ Pourquoi ne sème-t-on pas les tomates, aubergines, poivrons ou choux d'été di
 ## Quels légumes semer en godets (et lesquels laisser en pleine terre) ?
 
 Toutes les racines n'aiment pas être déplacées ! La règle botanique est très simple :
-- **Champions des godets (supportent et adorent le repiquage)** : **tomates, poivrons, aubergines, laitues, choux, courgettes, courges, concombres, basilic, blettes, poireaux**.
+- **Champions des godets (supportent très bien le repiquage)** : **tomates, poivrons, aubergines, laitues, choux, basilic, blettes**.
+- **Cas particuliers à connaître** :
+  - **Cucurbitacées (courgettes, courges, concombres, melons)** : elles tolèrent mal qu'on dérange leurs racines ! Semez-les en **godet individuel** (8–9 cm) pour les garder **3 à 4 semaines maximum**, et plantez-les avec leur **motte parfaitement intacte** sans jamais briser les racines.
+  - **Poireaux et oignons** : on les élève plutôt **serrés en caissette ou en rang de pépinière** avant de les repiquer à racines nues au plantoir en T (chapitre 2.1), plutôt qu'en godets individuels.
 - **À semer directement en pleine terre (racine pivotante sensible)** : **carottes, radis, navets, panais**. Si vous tordez ou cassez la pointe de leur jeune racine pivotante en repiquant, la carotte fourche en trois branches !
 
 ## Le secret d'un bon semis en godet : terreau fin & arrosage par le bas
@@ -17,7 +20,7 @@ N'utilisez jamais de terre de jardin lourde seule dans un petit godet : enfermé
 Trois réflexes qui changent tout dès le premier jour :
 1. **Humidifiez le terreau AVANT de remplir les godets** (il doit avoir la consistance d'une éponge essorée) : un terreau sec en sac est hydrophobe et laisse les graines flotter.
 2. **Semez 2 graines par godet** (à 2–3× leur épaisseur), puis **éclaircissez** dès l'apparition des 2 cotylédons en coupant aux ciseaux la plus faible pour n'en garder qu'une seule !
-3. **Arrosez par capillarité (par le bas)** : posez vos godets 10 minutes dans un plateau contenant 2 cm d'eau, puis égouttez. L'eau monte en douceur sans jamais coucher les jeunes tiges ni favoriser la **fonte des semis** (champignon qui fait plier la tige au ras du terreau humide).
+3. **Arrosez par capillarité (par le bas) et testez au poids** : posez vos godets 10 minutes dans un plateau contenant 2 cm d'eau, puis **égouttez-les soigneusement** (ne laissez jamais un godet tremper dans l'eau stagnante toute la nuit, sous peine d'asphyxier les racines !). Entre deux arrosages, utilisez le **test du poids** : soulevez un godet dans votre main — s'il est encore lourd, n'arrosez pas ; s'il devient très léger, c'est le moment. L'arrosage par le bas évite de coucher les jeunes tiges et limite la **fonte des semis** (champignon qui fait plier la tige au ras du terreau humide).
 
 ## Le piège numéro 1 du débutant : le « filage » (et sa physique lumineuse)
 
@@ -30,9 +33,20 @@ Pourquoi la plante fait-elle cela ? Parce qu'elle combine deux capteurs biologiq
 {{figure:plant-trapu-vs-file.webp|Planche 2 — À gauche, un plant de tomate trapu idéal (élevé en pleine lumière fraîche à 15–18 °C) : tige épaisse et velue, feuilles vert foncé très rapprochées. À droite, un plant « filé » (trop chaud et pas assez de lumière) : tige longue, pâle, fragile et penchée.|Comparaison aquarelle d'un jeune plant de tomate trapu et vigoureux face à un plant étiolé qui a filé}}
 
 :::retenir La règle d'or anti-filage : Chaud pour germer, Frais & Lumineux dès que ça sort !
-- **Avant la levée (J1 à J7)** : **20–24 °C** (pour tomates, courges, basilic) — la lumière n'a pas encore d'importance.
+- **Avant la levée** : **20–24 °C** (5–8 jours) pour tomates, courges et basilic ; **24–28 °C** (et **10 à 21 jours** de patience !) pour les poivrons et aubergines. La plupart des graines germent dans le noir, mais **le basilic et la laitue** apprécient une légère lumière en surface (recouvrez-les à peine d'1 à 2 mm ; rappelez-vous aussi que la laitue se bloque en **thermodormance au-dessus de 22–25 °C**).
 - **Dès la minute où la petite boucle verte perce le terreau** : déplacez immédiatement les godets dans l'endroit **le plus lumineux possible** (plein sud, ou dehors la journée sous châssis dès qu'il fait ≥ 12 °C) et **baissez la température à 15–18 °C** !
 :::
+
+:::attention Châssis froid ou mini-serre au soleil : aérez tous les matins !
+Sous une vitre ou un couvercle transparent en plein soleil de printemps, la température peut bondir au-delà de **35 à 40 °C en moins de 30 minutes** — de quoi cuire toute une caissette de semis en une seule matinée ! Dès qu'un rayon de soleil apparaît, entrouvrez toujours le châssis ou retirez le couvercle de votre mini-serre.
+:::
+
+## Le rempotage (*potting up*) — ou l'option maline des plants bio en année 1
+
+Le terreau spécial semis est volontairement **pauvre en nutriments** pour ne pas brûler les toutes jeunes radicelles. Si vos plants (tomates, aubergines, poivrons, choux) doivent attendre **plus de 4 semaines** avant d'aller au jardin, ils finissent par épuiser ce petit garde-manger et jaunissent.
+
+- **Quand rempoter ?** Dès que le plant porte **2 à 4 vraies feuilles** (ou que des racines blanches apparaissent sous le pot), transférez-le délicatement dans un **godet plus grand (9 à 10 cm)** rempli d'un **terreau bio de rempotage ou de plantation** plus riche en compost. Pour les tomates, profitez-en pour enterrer la tige jusqu'aux cotylédons !
+- **Pas de fenêtre plein sud ?** Rassurez-vous : en première année, **acheter 6 à 10 plants bio robustes** (tomates, courgettes, aubergines) chez un maraîcher local ou en pépinière bio est un choix parfaitement malin et économique ! Vous réservez vos propres semis en godets aux cultures faciles (laitues, courges, basilic) en attendant d'installer un châssis dehors.
 
 ## L'endurcissage : 7 jours d'entraînement avant le grand saut
 
@@ -41,14 +55,34 @@ Un jeune plant élevé derrière une vitre a une **cuticule** (la peau cireuse p
 Prenez **7 jours d'endurcissage progressif** :
 - **Jours 1–2** : sortez la caissette **2 heures à mi-ombre**, à l'abri du vent fort.
 - **Jours 3–5** : passez à une **demi-journée**, avec 2 heures de doux soleil du matin.
-- **Jours 6–7** : laissez les plants **toute la journée et la nuit dehors** (s'il ne gèle pas). Leurs tiges se renforcent au souffle du vent (phénomène de **thigmomorphogenèse**) et leurs feuilles s'épaississent !
+- **Jours 6–7** : laissez les plants **toute la journée et la nuit dehors**, à condition que les nuits soient vraiment douces ! Attention : même sans gel, une nuit à **3–5 °C** suffit à stresser et bloquer durablement les légumes frileux — attendez des nuits d'au moins **10 °C** pour les tomates et courges, et **12 °C** pour les poivrons, aubergines et le basilic. Leurs tiges se renforcent au souffle du vent (phénomène de **thigmomorphogenèse**) et leurs feuilles s'épaississent !
 
 {{figure:endurcissage-repiquage-motte.webp|Planche 3 — De la pépinière à la planche : endurcissage progressif de la caissette en mi-ombre extérieure, démoulage délicat d'une motte saine garnie de racines blanches, puis plantation profonde d'un plant de tomate jusqu'aux premières feuilles.|Illustration aquarelle en trois étapes : endurcissage dehors, démoulage de la motte racinaire et plantation profonde}}
 
 {{svg:etapes-godet-endurcissage}}
 
+## Réussir le repiquage en pleine terre (pas à pas)
+
+Le jour de la mise en terre arrive enfin ! Un plant bien repiqué reprend en 48 heures sans même flétrir. Suivez ces **6 gestes simples** :
+
+1. **Choisissez le bon créneau météo** : plantez toujours **en fin d'après-midi** ou par **temps couvert**, jamais en plein cagnard de midi (le plant profite de toute la nuit fraîche pour reconnecter ses racines).
+2. **Baignez les mottes avant de démouler** : plongez les godets 2 à 3 minutes dans un seau d'eau jusqu'à ce qu'il n'y ait plus de bulles d'air. Une motte sèche plantée dans une terre sèche a énormément de mal à se réhydrater.
+3. **Démoulez sans tirer sur la tige** : renversez le godet entre vos doigts et tapotez le fond. Si les racines tournent en spirale serrée au fond du pot (*chignon*), **griffez très délicatement** le bas de la motte pour les libérer (sauf chez les courges/courgettes, qu'on manipule le moins possible).
+4. **Creusez au transplantoir et ajustez la profondeur** : en terre argileuse humide, évitez de lisser les parois du trou (cela créerait un « pot » étanche autour des racines).
+5. **Bornez et formez une cuvette** : ramenez la terre meuble autour de la motte et **pressez fermement avec le bout des doigts** (*borner*) pour chasser les poches d'air sans écraser la motte, puis façonnez une petite **cuvette d'arrosage** autour du pied.
+6. **Arrosez copieusement au goulot** : versez 1 à 2 litres d'eau doucement dans la cuvette (même si la terre semble humide !). Cet « arrosage de reprise » plaque intimement la terre contre les radicelles.
+
+### Quelle profondeur selon le légume ?
+
+| Légume | Profondeur de plantation | Pourquoi ? |
+| :--- | :--- | :--- |
+| **Tomate** | **Profonde** (retirer les 2 feuilles basses et enterrer la tige sur 10–15 cm, ou couchée) | Sa tige produit de vigoureuses **racines adventives** qui doublent son ancrage et sa résistance au sec |
+| **Chou** | **Jusqu'aux premières vraies feuilles** | Stabilise ce légume lourd contre le vent et stimule l'enracinement du collet |
+| **Laitue, courgette, courge, basilic** | **Collet strictement affleurant** (au ras du sol, voire 5 mm au-dessus pour la laitue) | Si le cœur ou le collet est enterré, l'humidité fait **pourrir** le plant en quelques jours |
+| **Poireau** | **Profond (10 à 12 cm)** au plantoir en T, après avoir **habillé** racines et extrémités des feuilles | Permet d'obtenir un long « fût » blanc tendre protégé de la lumière |
+
 :::terrain Le super-pouvoir de la tomate au repiquage
-Contrairement à la laitue (dont le collet ne doit **jamais** être enterré sous peine de pourrir), la **tomate** sait fabriquer de nouvelles racines (dites **racines adventives**) tout le long de sa tige poilue ! Au moment de la planter au jardin, retirez les deux feuilles du bas et **enterrez sa tige profondément** (ou même légèrement couchée) : elle développera un système racinaire deux fois plus puissant !
+Contrairement à la laitue (dont le collet ne doit **jamais** être enterré sous peine de pourrir), la **tomate** sait fabriquer de nouvelles racines (dites **racines adventives**) tout le long de sa tige poilue ! Même si un de vos premiers plants a un peu filé derrière la fenêtre, vous pouvez le sauver au moment de la plantation en couchant sa tige à l'horizontale dans un sillon et en ne laissant dépasser que le bouquet de feuilles du haut !
 :::
 
 ## Atelier interactif : réussissez vos plants de tomates en godets

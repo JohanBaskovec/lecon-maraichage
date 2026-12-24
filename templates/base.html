@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="/static/css/style.css">
 </head>
 <body data-authenticated="{% if user.is_some() %}true{% else %}false{% endif %}">
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
@@ -55,7 +56,7 @@
     </div>
   </header>
 
-  <main class="site-main">
+  <main class="site-main" id="main-content" tabindex="-1">
     {% block content %}{% endblock %}
   </main>
 

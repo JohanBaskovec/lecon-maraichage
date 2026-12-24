@@ -1,4 +1,5 @@
 import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { restoreFocus } from "./widget-common.js";
 
 const PACKETS = [
   {
@@ -85,7 +86,7 @@ function mountSachetWidget() {
   const solved = new Set();
   let done = isExerciseCompletedLocal("sachet-graines");
 
-  function render() {
+  function render(focusSelector = null) {
     const p = PACKETS[activeIdx];
     host.innerHTML = `
       <div class="lab-header">
@@ -93,15 +94,15 @@ function mountSachetWidget() {
           <p class="lab-kicker">Atelier interactif • Lecture de sachet &amp; semis</p>
           <h3>Réglez votre semis d'après le sachet</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" id="sachet-badge">
-          ${done ? "✓ Atelier validé" : `${solved.size} / ${PACKETS.length} réussis`}
+        <span class="lab-badge ${done ? "is-done" : ""}" id="sachet-badge" aria-live="polite">
+          ${done ? "✓ Atelier validé" : `${solved.size} / ${PACKETS.length} réussis (3 pour valider)`}
         </span>
       </div>
 
       <div class="bocal-presets" role="group" aria-label="Choisir un sachet de graines">
         ${PACKETS.map(
           (item, i) =>
-            `<button type="button" class="preset-btn ${i === activeIdx ? "is-active" : ""}" data-packet-idx="${i}">
+            `<button type="button" class="preset-btn ${i === activeIdx ? "is-active" : ""}" aria-pressed="${i === activeIdx ? "true" : "false"}" data-packet-idx="${i}">
               ${solved.has(item.id) ? "✓ " : ""}${escapeHtml(item.name)}
             </button>`
         ).join("")}
@@ -146,7 +147,7 @@ function mountSachetWidget() {
               <span>3. Espacement final sur le rang</span>
               <strong id="sachet-space-val">${spacing} cm</strong>
             </label>
-            <input id="sachet-space" type="range" min="2" max="110" value="${spacing}">
+            <input id="sachet-space" type="range" min="2" max="120" value="${spacing}">
           </div>
 
           <button type="button" class="btn btn-primary btn-sm" id="sachet-check-btn">
@@ -155,7 +156,7 @@ function mountSachetWidget() {
         </div>
       </div>
 
-      <div class="scenario-feedback" id="sachet-feedback" hidden></div>
+      <div class="scenario-feedback" id="sachet-feedback" aria-live="polite" hidden></div>
     `;
 
     const selMonth = host.querySelector("#sachet-month");
@@ -180,7 +181,7 @@ function mountSachetWidget() {
         month = "mars";
         depth = 15;
         spacing = 10;
-        render();
+        render(`[data-packet-idx="${activeIdx}"]`);
       });
     });
 
@@ -239,6 +240,8 @@ function mountSachetWidget() {
           .join("")}</ul>`;
       }
     });
+
+    restoreFocus(host, focusSelector);
   }
 
   render();

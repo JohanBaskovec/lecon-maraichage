@@ -4,57 +4,57 @@ intro = "Vérifiez que vous maîtrisez les dates de semis selon le climat, les s
 [[questions]]
 kind = "choice"
 id = "saison-q1"
-prompt = "Pourquoi attend-on généralement la mi-mai (fin des gelées) pour semer les haricots verts ou planter les courgettes en pleine terre sous climat tempéré ?"
+prompt = "Pourquoi attend-on généralement la mi-mai pour semer les haricots verts ou planter les courgettes en pleine terre sous climat tempéré ?"
 options = [
-  "Parce qu'ils ne poussent que si les nuits durent 14 heures",
-  "Parce que ce sont des légumes frileux qui gèlent à 0 °C et ont besoin d'un sol réchauffé (≥ 15 °C) pour germer et pousser",
-  "Parce que les vers de terre dorment encore jusqu'en juin",
-  "Parce qu'il est interdit de semer quoi que ce soit avant mai"
+  "Parce que ces légumes frileux gèlent à 0 °C et exigent un sol réchauffé à au moins 15 °C",
+  "Parce que les abeilles pollinisatrices ne sortent de leur ruche qu'après la mi-mai en France",
+  "Parce que leurs graines ont besoin de journées d'au moins 15 heures de lumière pour germer",
+  "Parce que le compost de printemps reste trop acide avant que les pluies de mai ne le lessivent"
 ]
-correct_index = 1
-explanation = "Haricots, courgettes, courges et tomates sont originaires de climats chauds : une seule gelée blanche les détruit, et les graines de haricot pourrissent dans une terre froide et détrempée."
+correct_index = 0
+explanation = "Haricots, courgettes, courges et tomates sont originaires de climats chauds : une seule gelée tardive les détruit, et les graines de haricot pourrissent vite dans une terre froide (< 15 °C) et humide."
 
 [[questions]]
 kind = "choice"
 id = "saison-q2"
-prompt = "Pourquoi est-il recommandé de cueillir ses courgettes jeunes (18–20 cm) et régulièrement plutôt que d'attendre qu'elles deviennent géantes ?"
+prompt = "Pourquoi recommande-t-on de cueillir les courgettes jeunes (18–20 cm) et régulièrement plutôt que de les laisser grossir au maximum ?"
 options = [
-  "Parce que les grosses courgettes sont toxiques",
-  "Parce que laisser mûrir des graines dans un fruit géant signale à la plante de stopper sa floraison et ralentit toute la récolte",
-  "Parce que la courgette est une racine qui durcit sous terre",
-  "Parce qu'elle ne pousse que le matin"
+  "Parce qu'au-delà de 25 cm la peau devient amère et concentre des alcaloïdes indigestes",
+  "Parce qu'un gros fruit bloque la circulation de la sève et fait pourrir la tige sous le paillis",
+  "Parce que laisser mûrir des graines dans un fruit géant signale à la plante de stopper sa floraison",
+  "Parce que les grosses courgettes consomment tout le calcium du sol et empêchent la nouaison"
 ]
-correct_index = 1
-explanation = "Biologiquement, la plante produit des fleurs pour faire des graines. Tant que vous récoltez les fruits jeunes (courgettes, haricots, pois), la plante continue de produire généreusement !"
+correct_index = 2
+explanation = "Biologiquement, la plante produit des fleurs dans le but de former des graines mûres. Tant que vous récoltez les fruits jeunes (courgettes, haricots verts, petits pois), la plante continue de produire généreusement !"
 
 [[questions]]
 kind = "boolean"
 id = "saison-q3"
 prompt = "Vrai ou faux : pour récolter de la mâche et des épinards en hiver, il faut les semer dès la fin août ou septembre, alors que l'été n'est pas encore fini."
 answer = true
-explanation = "Vrai ! C'est le grand secret des récoltes d'hiver : les légumes d'hiver doivent profiter de la douceur et de la lumière d'août-septembre pour s'installer avant que les jours ne raccourcissent et que le froid arrive."
+explanation = "Vrai ! C'est le grand secret des récoltes hivernales : mâche (Caprifoliacées) et épinards (Amaranthacées) profitent de la douceur et de la lumière de fin d'été pour s'enraciner avant le raccourcissement des jours et les premiers froids."
 
 [[questions]]
 kind = "choice"
 id = "saison-q4"
-prompt = "Quelle condition est indispensable pour conserver des courges et potimarrons pendant 4 à 6 mois sans qu'ils pourrissent ?"
+prompt = "Quelle méthode permet de conserver des courges et potimarrons pendant 4 à 8 mois sans qu'ils pourrissent ?"
 options = [
-  "Les laver au savon et couper leur queue à ras du fruit",
-  "Les cueillir à pleine maturité en gardant 3 à 5 cm de pédoncule sec intact, et les stocker au sec entre 12 et 16 °C",
-  "Les enterrer dans du sable trempé dans un congélateur",
-  "Les laisser dehors sous la pluie d'hiver jusqu'en février"
+  "Les récolter après la première gelée pour concentrer les sucres, puis les placer au frais à 2–4 °C",
+  "Les cueillir avant le gel avec pédoncule intact, les affiner au chaud puis les stocker à 12–16 °C",
+  "Couper le pédoncule à ras, bien laver l'écorce et les ranger en caisse de sable humide à la cave",
+  "Les laisser sécher une semaine en plein soleil d'automne puis les stocker au sec entre 5 et 8 °C"
 ]
 correct_index = 1
-explanation = "Le pédoncule liégeux ferme hermétiquement le fruit contre les moisissures : un potimarron dont la queue est cassée à ras doit être consommé rapidement."
+explanation = "Récoltées avant la première gelée avec 3 à 5 cm de pédoncule liégeux intact, les courges passent par un affinage (curing) de 10–15 jours à 20–25 °C qui durcit leur peau, puis se conservent 4 à 8 mois au sec entre 12 et 16 °C."
 
 [[questions]]
 kind = "order"
 id = "saison-q5"
-prompt = "Remettez dans l'ordre chronologique une succession réussie de 3 cultures sur une même planche permanente au cours d'une année :"
+prompt = "En démarrant au début du printemps, remettez dans l'ordre chronologique les 4 étapes d'une succession annuelle réussie sur une même planche permanente :"
 steps = [
-  "Mars–avril : semis de radis (Brassicacées, cycle rapide au frais de 25–30 jours)",
-  "Mi-mai–août : semis de haricots verts nains (Fabacées, sol chaud, fixation d'azote)",
-  "Fin août : coupe des tiges de haricots au ras du sol en laissant les racines en place",
-  "Fin août–hiver : semis de mâche et d'épinards qui profitent de l'azote laissé au sol et couvrent la terre tout l'hiver"
+  "Semis de radis (Brassicacées rustiques au cycle express de 25 à 30 jours sur sol frais)",
+  "Semis de haricots verts nains (Fabacées frileuses exigeant un sol réchauffé à ≥ 15 °C)",
+  "Coupe des tiges de haricots au ras du sol après récolte en laissant les racines en place",
+  "Semis de mâche et d'épinards qui s'enracinent avant les froids et couvrent la planche tout l'hiver"
 ]
-explanation = "Radis de printemps → Haricots d'été (racines laissées en terre) → Mâche et épinards d'automne-hiver : 3 familles différentes, 3 récoltes, zéro sol nu !"
+explanation = "Radis rustiques de printemps → Haricots frileux d'été → Coupe des tiges en laissant les racines en terre → Mâche et épinards d'automne-hiver : 3 familles différentes, 3 récoltes et zéro sol nu !"

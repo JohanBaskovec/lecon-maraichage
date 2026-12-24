@@ -48,7 +48,9 @@ async fn main() {
         interval.tick().await;
         loop {
             interval.tick().await;
-            let _ = cleanup_db.cleanup_expired_sessions();
+            if let Err(e) = cleanup_db.cleanup_expired_sessions_async().await {
+                tracing::error!("Erreur lors du nettoyage des sessions expirées: {e}");
+            }
         }
     });
 

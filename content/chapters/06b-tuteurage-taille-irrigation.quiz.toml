@@ -1,0 +1,60 @@
+title = "Contrôle du chapitre 6.2 — Tuteurage, taille, buttage et irrigation"
+intro = "Cinq questions pour vérifier que vous maîtrisez les gestes d'entretien d'été sans blesser vos cultures ni gaspiller d'eau."
+
+[[questions]]
+id = "taille-q1"
+kind = "choice"
+prompt = "Pourquoi ne faut-il PAS supprimer les gourmands d'une variété de tomate à port déterminé (type Roma) ?"
+options = [
+  "Parce que sa tige principale s'arrête naturellement et que les gourmands portent l'essentiel de la récolte.",
+  "Parce que la coupe d'un gourmand empêche définitivement les fleurs déjà ouvertes d'être fécondées.",
+  "Parce que les variétés à port déterminé possèdent une sève acide qui attaque les racines voisines.",
+  "Parce que les gourmands remplacent les racines en absorbant l'eau de pluie directement dans l'air."
+]
+correct_index = 0
+explanation = "Une tomate à port déterminé (buissonnante) cesse de croître après 3 ou 4 bouquets sur la tige principale : supprimer ses pousses latérales revient à amputer la plus grande partie de sa production."
+
+[[questions]]
+id = "taille-q2"
+kind = "choice"
+prompt = "Au-delà du rendement, quelle raison sanitaire impose de butter les pommes de terre pendant leur croissance ?"
+options = [
+  "Le buttage maintient les tubercules dans le noir afin d'éviter leur verdissement et la formation de solanine toxique.",
+  "Le buttage réchauffe la surface au-dessus de 35 °C pour détruire immédiatement les larves de doryphores.",
+  "Le buttage empêche les fleurs blanches de tomber au sol et de transmettre l'oïdium aux stolons souterrains.",
+  "Le buttage bloque toute infiltration d'eau de pluie pour forcer les tubercules à grossir sans humidité."
+]
+correct_index = 0
+explanation = "Exposé à la lumière, un tubercule de pomme de terre produit de la chlorophylle (il verdit) et de la solanine, un composé amer et toxique qui ne disparaît pas à la cuisson. La butte le garde dans l'obscurité."
+
+[[questions]]
+id = "taille-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : Sur une tomate indéterminée, il faut retirer toutes les feuilles autour des grappes de fruits dès juillet pour que le soleil tape directement sur les tomates."
+answer = false
+explanation = "Faux ! On retire uniquement les feuilles basses proches du sol (25–30 cm) pour éviter les éclaboussures de mildiou. Les feuilles situées près des grappes produisent les sucres qui donnent du goût aux tomates et les protègent des coups de soleil."
+
+[[questions]]
+id = "taille-q4"
+kind = "choice"
+prompt = "Quel principe physique permet à une oya en terre cuite enterrée d'économiser 50 à 70 % d'eau par rapport à un arrosage de surface ?"
+options = [
+  "La condensation nocturne qui remplit automatiquement la jarre grâce à l'air frais du matin.",
+  "La gravité qui vide toute la jarre d'un coup en vingt minutes dès que l'on remet le couvercle.",
+  "La succion matricielle : la terre sèche aspire l'eau à travers l'argile poreuse uniquement à la demande des racines.",
+  "La pression osmotique du sel contenu dans la terre cuite qui bloque l'évaporation des feuilles."
+]
+correct_index = 2
+explanation = "Par succion matricielle, l'eau ne traverse la paroi microporeuse de l'oya que lorsque le sol voisin s'assèche. La surface reste sèche (moins d'évaporation et moins d'adventices) et les racines boivent en continu."
+
+[[questions]]
+id = "taille-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre chronologique les étapes pour installer et conduire correctement un pied de tomate à port indéterminé :"
+steps = [
+  "Enfoncer solidement le tuteur en châtaignier avant de planter la motte pour ne pas blesser les racines",
+  "Planter la motte et attacher la tige avec une ficelle de jute croisée en « 8 » souple",
+  "Pincer les jeunes gourmands de 3 à 5 cm à l'aisselle des feuilles par matinée sèche",
+  "Supprimer les feuilles basses proches du paillis en juillet puis étêter en fin d'été en climat frais"
+]
+explanation = "Planter d'abord le tuteur évite de transpercer les racines. Viennent ensuite l'attache lâche en « 8 », le pincement régulier des jeunes gourmands par temps sec, puis l'épamprage du bas et l'étêtage de fin de saison."

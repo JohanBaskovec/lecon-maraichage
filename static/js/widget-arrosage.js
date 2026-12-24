@@ -1,4 +1,5 @@
 import { isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { restoreFocus } from "./widget-common.js";
 
 const MULCH_OPTS = [
   { id: "nu", label: "Sol nu (0 cm)", cm: 0 },
@@ -7,9 +8,9 @@ const MULCH_OPTS = [
 ];
 
 const WATER_OPTS = [
-  { id: "quotidien", label: "Petit filet chaque jour (2,5 L/m²)" },
-  { id: "profond", label: "Copieux tous les 4 j au pied (12 L/m²)" },
-  { id: "aspersion", label: "Aspersion sur les feuilles (6 L/m² tous les 2 j)" },
+  { id: "quotidien", label: "Petit filet chaque jour (3,5 L/m²)" },
+  { id: "profond", label: "Copieux tous les 4 j au pied (8 L/m²)" },
+  { id: "aspersion", label: "Aspersion sur les feuilles (7 L/m² tous les 2 j)" },
 ];
 
 const TIME_OPTS = [
@@ -22,8 +23,8 @@ function simulateWeek(mulch, water, time) {
   // Soil temperature at 5 cm depth under 32°C summer sun
   const soilTemp = mulch === "epais" ? 22 : mulch === "fin" ? 31 : 44;
 
-  // Water applied over 7 days (L/m²)
-  const waterUsed = water === "quotidien" ? 18 : water === "profond" ? 24 : 21;
+  // Water applied over 7 days (L/m²): deep mulched watering saves substantial water
+  const waterUsed = water === "profond" ? 16 : water === "quotidien" ? 24.5 : 28;
 
   // Effective retention factor
   const evapPenalty = time === "midi" ? 0.58 : time === "matin" ? 0.94 : 0.92;
@@ -45,7 +46,7 @@ function simulateWeek(mulch, water, time) {
     rootDepth = mulch === "epais" ? 9 : 6;
   }
 
-  // Mildew risk
+  // Mildew & nocturnal humidity / slugs risk
   let mildew = "Faible";
   let mildewLevel = "ok";
   if (water === "aspersion" && time === "soir") {
@@ -57,6 +58,9 @@ function simulateWeek(mulch, water, time) {
   } else if (time === "soir" && mulch === "nu") {
     mildew = "Modéré (éclaboussures)";
     mildewLevel = "warn";
+  } else if (time === "soir") {
+    mildew = "Modéré (nuit humide)";
+    mildewLevel = "warn";
   }
 
   const success =
@@ -64,15 +68,19 @@ function simulateWeek(mulch, water, time) {
     soilTemp <= 25 &&
     rootDepth >= 18 &&
     mildewLevel === "ok" &&
-    waterUsed <= 25;
+    waterUsed <= 20 &&
+    time === "matin";
 
   let summary = "";
   if (success) {
     summary =
-      "Combinaison championne ! Sous 8 cm de paillis, l'arrosage copieux au pied le matin garde la terre fraîche (22 °C), pousse les racines en profondeur et laisse le feuillage parfaitement sec contre le mildiou.";
+      "Combinaison championne ! Sous 8 cm de paillis, l'arrosage copieux au pied le matin garde la terre fraîche (22 °C), pousse les racines en profondeur, économise l'eau (16 L/m² seulement) et laisse le feuillage parfaitement sec contre le mildiou.";
+  } else if (time === "soir" && water === "profond" && mulch === "epais") {
+    summary =
+      "Presque parfait ! Le paillis de 8 cm et l'arrosage copieux au pied sont idéaux, mais arroser à 21 h laisse une humidité nocturne qui favorise les limaces et les spores de mildiou. Passez au matin tôt (7 h) !";
   } else if (mildewLevel !== "ok") {
     summary =
-      "Alerte maladies : mouiller les feuilles ou arroser tard le soir crée un film d'eau nocturne idéal pour le mildiou. Préférez le matin tôt, directement au pied !";
+      "Alerte maladies & limaces : mouiller les feuilles ou arroser tard le soir crée une humidité nocturne idéale pour le mildiou et les limaces. Préférez le matin tôt, directement au pied !";
   } else if (mulch !== "epais") {
     summary =
       "Votre sol chauffe trop et s'évapore vite ! Posez un vrai tapis de 8 cm de foin ou de paille pour protéger la réserve d'eau et les racines.";
@@ -81,7 +89,7 @@ function simulateWeek(mulch, water, time) {
       "Arroser à 14 h en plein soleil évapore près de 40 % de votre arrosoir avant même qu'il n'atteigne les racines. Essayez le matin tôt !";
   } else {
     summary =
-      "Les petits arrosages quotidiens gardent les racines prisonnières des premiers centimètres. Espacez et versez copieusement au pied pour les faire plonger !";
+      "Les petits arrosages quotidiens consomment davantage d'eau tout en gardant les racines prisonnières des premiers centimètres. Espacez et versez copieusement au pied pour les faire plonger !";
   }
 
   return { soilTemp, waterUsed, moisture, rootDepth, mildew, mildewLevel, success, summary };
@@ -92,9 +100,10 @@ function renderSoilSvg(mulch, res) {
   const soilY = 76;
   const moistH = Math.round((res.moisture / 100) * 110);
   const rootPx = Math.round(res.rootDepth * 4.2);
+  const depthLabelY = soilY + Math.max(18, Math.round(rootPx / 2));
 
   return `
-    <svg viewBox="0 0 360 215" class="water-sim-svg" role="img" aria-label="Coupe du sol et des racines selon vos réglages d'arrosage">
+    <svg viewBox="0 0 360 215" class="water-sim-svg" role="img" aria-label="Coupe du sol et des racines : racines à ${res.rootDepth} cm, sol à ${res.soilTemp} degrés">
       <rect x="0" y="0" width="360" height="76" fill="#F4F1E8"/>
       <!-- Tomato stem & leaves -->
       <path d="M 180 76 L 180 18" stroke="#2F5938" stroke-width="5" stroke-linecap="round"/>
@@ -116,7 +125,7 @@ function renderSoilSvg(mulch, res) {
       }
 
       <!-- Roots scaled to rootDepth -->
-      <g stroke="#E9D8B4" stroke-width="2.2" fill="none" stroke-linecap="round">
+      <g stroke="#F7ECD6" stroke-width="2.2" fill="none" stroke-linecap="round">
         <path d="M 180 ${soilY} Q 176 ${soilY + rootPx * 0.5} 180 ${soilY + rootPx}"/>
         <path d="M 180 ${soilY + 10} Q 154 ${soilY + rootPx * 0.5} ${130 - rootPx * 0.25} ${soilY + rootPx * 0.85}"/>
         <path d="M 180 ${soilY + 10} Q 206 ${soilY + rootPx * 0.5} ${230 + rootPx * 0.25} ${soilY + rootPx * 0.85}"/>
@@ -124,10 +133,15 @@ function renderSoilSvg(mulch, res) {
         <path d="M 180 ${soilY + 18} Q 196 ${soilY + rootPx * 0.7} 210 ${soilY + rootPx * 0.95}"/>
       </g>
 
-      <!-- Depth indicator -->
-      <line x1="316" y1="${soilY}" x2="316" y2="${soilY + rootPx}" stroke="#FAF5EB" stroke-width="1.6" stroke-dasharray="3 3"/>
-      <text x="322" y="${soilY + Math.max(18, rootPx / 2)}" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FAF5EB">${res.rootDepth} cm</text>
-      <text x="12" y="204" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FAF5EB">Sol à 5 cm : ${res.soilTemp} °C</text>
+      <!-- Depth indicator with high-contrast pill -->
+      <line x1="296" y1="${soilY}" x2="296" y2="${soilY + rootPx}" stroke="#2A1E14" stroke-width="2.6" stroke-dasharray="3 3" opacity="0.5"/>
+      <line x1="296" y1="${soilY}" x2="296" y2="${soilY + rootPx}" stroke="#FFFDF8" stroke-width="1.6" stroke-dasharray="3 3"/>
+      <rect x="302" y="${depthLabelY - 12}" width="50" height="18" rx="4" fill="rgba(42, 30, 20, 0.86)"/>
+      <text x="327" y="${depthLabelY + 1}" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFDF8">${res.rootDepth} cm</text>
+
+      <!-- Soil temp pill with high WCAG contrast even over dry soil -->
+      <rect x="8" y="189" width="128" height="20" rx="4" fill="rgba(42, 30, 20, 0.86)"/>
+      <text x="15" y="203" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFFDF8">Sol à 5 cm : ${res.soilTemp} °C</text>
     </svg>
   `;
 }
@@ -141,27 +155,31 @@ function mountArrosageWidget() {
   let time = "soir";
   let done = isExerciseCompletedLocal("simulateur-arrosage");
 
-  function render() {
+  function render(focusSelector = null) {
     const res = simulateWeek(mulch, water, time);
     if (res.success && !done) {
       done = true;
       recordExerciseComplete("simulateur-arrosage", { mulch, water, time });
     }
 
+    const waterText = String(res.waterUsed).replace(".", ",");
+    const cansText = (res.waterUsed / 10).toFixed(1).replace(".", ",");
+    const cansPlural = res.waterUsed >= 20 ? "s" : "";
+
     host.innerHTML = `
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Simulateur d'été • 7 jours à 32 °C sur tomates</p>
-          <h3>Gardez vos plants frais avec moins de 25 L/m²</h3>
+          <h3>Gardez vos plants frais avec moins de 20 L/m²</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" id="arrosage-badge">
+        <span class="lab-badge ${done ? "is-done" : ""}" id="arrosage-badge" aria-live="polite">
           ${done ? "✓ Défi réussi" : "Défi en cours"}
         </span>
       </div>
 
       <p class="lab-intro">
         <strong>Objectif :</strong> après 7 jours de soleil d'été, obtenez une humidité du sol <strong>≥ 65 %</strong>,
-        une température <strong>≤ 25 °C</strong>, des racines profondes (<strong>≥ 18 cm</strong>) et un risque mildiou <strong>faible</strong>.
+        une température <strong>≤ 25 °C</strong>, des racines profondes (<strong>≥ 18 cm</strong>), un risque mildiou <strong>faible</strong> et une consommation <strong>≤ 20 L/m²</strong>.
       </p>
 
       <div class="water-sim-grid">
@@ -171,7 +189,7 @@ function mountArrosageWidget() {
             <div class="choice-pills">
               ${MULCH_OPTS.map(
                 (o) => `
-                <button type="button" class="pill-btn ${mulch === o.id ? "is-active" : ""}" data-mulch="${o.id}">
+                <button type="button" class="pill-btn ${mulch === o.id ? "is-active" : ""}" aria-pressed="${mulch === o.id ? "true" : "false"}" data-mulch="${o.id}">
                   ${o.label}
                 </button>`
               ).join("")}
@@ -183,7 +201,7 @@ function mountArrosageWidget() {
             <div class="choice-pills">
               ${WATER_OPTS.map(
                 (o) => `
-                <button type="button" class="pill-btn ${water === o.id ? "is-active" : ""}" data-water="${o.id}">
+                <button type="button" class="pill-btn ${water === o.id ? "is-active" : ""}" aria-pressed="${water === o.id ? "true" : "false"}" data-water="${o.id}">
                   ${o.label}
                 </button>`
               ).join("")}
@@ -195,7 +213,7 @@ function mountArrosageWidget() {
             <div class="choice-pills">
               ${TIME_OPTS.map(
                 (o) => `
-                <button type="button" class="pill-btn ${time === o.id ? "is-active" : ""}" data-time="${o.id}">
+                <button type="button" class="pill-btn ${time === o.id ? "is-active" : ""}" aria-pressed="${time === o.id ? "true" : "false"}" data-time="${o.id}">
                   ${o.label}
                 </button>`
               ).join("")}
@@ -227,30 +245,32 @@ function mountArrosageWidget() {
         </div>
       </div>
 
-      <div class="lab-diagnosis ${res.success ? "is-ok" : "is-warn"}">
+      <div class="lab-diagnosis ${res.success ? "is-ok" : "is-warn"}" aria-live="polite">
         <p>${res.summary}</p>
-        <p class="lab-meta">Eau totale utilisée sur 7 jours : <strong>${res.waterUsed} L/m²</strong> (soit ~2 arrosoirs par m²).</p>
+        <p class="lab-meta">Eau totale utilisée sur 7 jours : <strong>${waterText} L/m²</strong> (soit ~${cansText} arrosoir${cansPlural} de 10 L par m²).</p>
       </div>
     `;
 
     host.querySelectorAll("[data-mulch]").forEach((btn) => {
       btn.addEventListener("click", () => {
         mulch = btn.dataset.mulch;
-        render();
+        render(`[data-mulch="${mulch}"]`);
       });
     });
     host.querySelectorAll("[data-water]").forEach((btn) => {
       btn.addEventListener("click", () => {
         water = btn.dataset.water;
-        render();
+        render(`[data-water="${water}"]`);
       });
     });
     host.querySelectorAll("[data-time]").forEach((btn) => {
       btn.addEventListener("click", () => {
         time = btn.dataset.time;
-        render();
+        render(`[data-time="${time}"]`);
       });
     });
+
+    restoreFocus(host, focusSelector);
   }
 
   render();

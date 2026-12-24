@@ -64,14 +64,14 @@
         <p class="auth-intro">Créez un compte en 10 secondes (aucun e-mail requis) pour conserver vos chapitres lus, vos ateliers validés et vos scores aux contrôles sur tous vos appareils.</p>
 
         <div class="auth-tabs" role="tablist" aria-label="Connexion ou inscription">
-          <button type="button" role="tab" id="tab-register" aria-selected="true" class="auth-tab is-active" data-auth-tab="register">Créer un compte</button>
-          <button type="button" role="tab" id="tab-login" aria-selected="false" class="auth-tab" data-auth-tab="login">Se connecter</button>
+          <button type="button" role="tab" id="tab-register" aria-selected="true" aria-controls="register-form" tabindex="0" class="auth-tab is-active" data-auth-tab="register">Créer un compte</button>
+          <button type="button" role="tab" id="tab-login" aria-selected="false" aria-controls="login-form" tabindex="-1" class="auth-tab" data-auth-tab="login">Se connecter</button>
         </div>
 
         <div class="form-alert" id="auth-error" role="alert" hidden></div>
-        <div class="form-notice" id="local-sync-notice" hidden></div>
+        <div class="form-notice" id="local-sync-notice" role="status" hidden></div>
 
-        <form id="register-form" class="auth-form" novalidate>
+        <form id="register-form" class="auth-form" role="tabpanel" aria-labelledby="tab-register" novalidate>
           <div class="field">
             <label for="reg-username">Nom d'utilisateur</label>
             <input id="reg-username" name="username" type="text" autocomplete="username" required minlength="3" maxlength="32" placeholder="ex. camille_potager">
@@ -88,7 +88,7 @@
           <button type="submit" class="btn btn-primary btn-full">Créer mon compte</button>
         </form>
 
-        <form id="login-form" class="auth-form" hidden novalidate>
+        <form id="login-form" class="auth-form" role="tabpanel" aria-labelledby="tab-login" hidden novalidate>
           <div class="field">
             <label for="login-username">Nom d'utilisateur</label>
             <input id="login-username" name="username" type="text" autocomplete="username" required placeholder="Votre nom d'utilisateur">

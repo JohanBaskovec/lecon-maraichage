@@ -1,6 +1,6 @@
 Quand on entre dans une jardinerie pour la première fois, on se retrouve face à des rayons entiers d'outils étranges aux noms intimidants. Bonne nouvelle : **pour cultiver un potager bio productif de 20 à 500 m² entièrement à la main, six outils traditionnels suffisent largement**.
 
-Pas besoin de motoculteur bruyant, pas besoin d'essence, pas besoin de dizaines de gadgets. Mieux vaut investir dans **peu d'outils, mais solides, bien équilibrés et adaptés à votre taille** : ils vous accompagneront pendant vingt ans et rendront chaque séance au jardin fluide et silencieuse.
+Pas besoin de motoculteur bruyant, pas besoin d'essence, pas besoin de dizaines de gadgets. Mieux vaut investir dans **peu d'outils, mais solides, bien équilibrés et adaptés à votre taille** : ils vous accompagneront pendant plusieurs décennies et rendront chaque séance au jardin fluide et silencieuse.
 
 {{figure:six-outils-planche.webp|Planche 1 — La panoplie complète du maraîcher à la main : de gauche à droite, la grelinette (5 dents), le râteau droit, le sarcloir oscillant, le plantoir en T, le cordeau en jute et l'arrosoir en zinc muni de sa pomme fine.|Planche naturaliste montrant six outils manuels de maraîchage alignés : grelinette, râteau, sarcloir oscillant, plantoir, cordeau et arrosoir}}
 
@@ -28,9 +28,9 @@ Ne le confondez pas avec le balai à gazon (souple, en éventail). Le râteau ma
 Si vous ne connaissez pas encore cet outil, il va transformer votre rapport au désherbage. C'est une fine lame d'acier en forme d'étrier qui oscille légèrement d'avant en arrière au bout d'un long manche.
 
 - **Son rôle** : trancher les très jeunes herbes indésirables **juste sous la surface** (1 à 2 cm de profondeur) en un simple va-et-vient, **sans se pencher**.
-- **Le secret** : il ne sert pas à arracher de gros chardons de 30 cm, mais à passer très vite quand les herbes ont à peine deux minuscules feuilles (le stade « fil blanc »).
+- **Le secret** : il ne sert pas à arracher de gros chardons de 30 cm, mais à passer très vite dès le stade **« fil blanc »** (minuscule germe blanc filiforme juste sous ou au ras de la croûte, avant même l'ouverture des feuilles vertes) ou au stade **cotylédons**.
 
-{{figure:sarcloir-fil-blanc.webp|Planche 3 — Le geste exact du sarcloir oscillant : la lame étrier glisse horizontalement à 1 ou 2 cm sous la surface pour trancher les jeunes adventices au stade « fil blanc », sans jamais déranger le rang de légumes voisins.|Illustration aquarelle d'un sarcloir oscillant tranchant de jeunes pousses d'adventices au ras d'un rang de légumes}}
+{{figure:sarcloir-fil-blanc.webp|Planche 3 — Le geste exact du sarcloir oscillant : la lame étrier glisse horizontalement à 1 ou 2 cm sous la surface pour trancher les jeunes adventices dès le stade « fil blanc » ou cotylédons, sans jamais déranger le rang de légumes voisins.|Illustration aquarelle d'un sarcloir oscillant tranchant de jeunes pousses d'adventices au ras d'un rang de légumes}}
 
 ### 4. Le plantoir en bois (en T) — *Repiquer à la bonne profondeur*
 
@@ -38,7 +38,7 @@ Un simple bâton de bois dur (frêne ou buis) taillé en pointe, avec une poign�
 
 - **Son rôle** : ouvrir un trou propre et calibré dans la terre meuble pour y glisser des plants à racines nues (poireaux, oignons, salades) ou de petites mottes, puis refermer délicatement la terre autour des racines.
 
-{{figure:plantoir-repiquage-poireau.webp|Planche 4 — Repiquage d'un poireau au plantoir en T : le bois dur ouvre un puits conique propre de 10 cm dans la terre meuble où les racines habillées descendent droites sans se plier.|Coupe aquarelle montrant un plantoir en T creusant un trou à côté d'un jeune poireau repiqué}}
+{{figure:plantoir-repiquage-poireau.webp|Planche 4 — Repiquage d'un poireau au plantoir en T : le bois dur ouvre un puits conique propre de 10 cm dans la terre meuble où les racines « habillées » (raccourcies de moitié au couteau pour stimuler la reprise) descendent droites sans se plier.|Coupe aquarelle montrant un plantoir en T creusant un trou à côté d'un jeune poireau repiqué}}
 
 ### 5. Le cordeau — *Semer droit pour mieux entretenir*
 
@@ -48,7 +48,7 @@ Une bobine de ficelle en jute ou en lin tendue entre deux piquets de bois pointu
 
 ### 6. L'arrosoir à pomme fine — *Arroser sans bousculer les graines*
 
-Choisissez un arrosoir de 10 à 12 litres (en zinc durable ou en plastique épais recyclé) équipé d'une **pomme à trous très fins**.
+Choisissez un arrosoir solide (en zinc durable ou en plastique épais recyclé) équipé d'une **pomme à trous très fins**. Attention au poids : un arrosoir en zinc de 12 litres pèse environ **14 kg une fois plein** ! Pour les petits gabarits ou les dos sensibles, un modèle de **6 à 8 litres** (ou deux arrosoirs de 6 L portés en équilibre dans chaque main) est nettement plus confortable.
 
 - **Son rôle** : mouiller en pluie douce. Un jet d'eau brutal déplace les graines de laitue ou de carotte et tasse la surface de la terre en croûte dure.
 - **Astuce de pro** : orientez les trous de la pomme **vers le haut** pour que l'eau retombe en gouttelettes légères par gravité, comme une pluie de printemps !
@@ -67,16 +67,23 @@ Retenez ces trois règles simples avant chaque geste :
 2. **Le poids du corps, pas les lombaires** : pour enfoncer une grelinette, montez tranquillement sur la barre d'appui avec votre pied et laissez la gravité faire le travail. Pour tirer les manches vers vous, **reculez d'un pas en gardant le dos droit**.
 3. **Ne marchez jamais sur vos planches** : travaillez toujours depuis l'allée (ou en reculant derrière la grelinette). Une terre jamais piétinée reste souple et demande trois fois moins de force à travailler la saison suivante !
 
-## Entretenir ses outils pour qu'ils durent vingt ans
+## Budget de démarrage, priorités et trois petits alliés utiles
 
-Un bon outil en acier forgé et bois de frêne ne s'use presque pas — il s'abîme surtout par négligence : l'humidité de la terre collée provoque l'**oxydation (rouille)** du fer, tandis que le soleil et la pluie dessèchent les fibres du bois jusqu'à le fendre.
+Inutile de tout acheter le premier week-end — ni de viser d'emblée 200 m² ! Pour débuter sereinement, commencez petit avec **2 à 4 planches permanentes** (soit **15 à 30 m²** cultivés) : c'est largement suffisant pour récolter des salades, radis, haricots, carottes et courgettes toute la saison sans jamais être débordé.
 
-{{figure:entretien-outils-huile.webp|Planche 6 — Le coin entretien du maraîcher : brosse dure pour ôter la terre, lime plate pour raviver le tranchant du sarcloir, et chiffon imbibé d'huile de lin qui polymérise au contact de l'air pour imperméabiliser naturellement les manches en frêne.|Illustration aquarelle d'un établi d'entretien d'outils avec huile de lin, chiffon en lin, lime plate, brosse et tête de sarcloir propre}}
+- **Budget indicatif pour les 6 outils neufs de qualité** : comptez environ **150 à 300 €** au total (la grelinette en acier forgé représente à elle seule 90 à 150 €).
+- **Alternatives économiques** : râteau, arrosoir et fourche se trouvent très facilement en **brocante, recyclerie ou sur les petites annonces**, et le cordeau comme le plantoir peuvent se fabriquer maison en dix minutes. En année 1, priorisez **grelinette (ou fourche-bêche utilisée sans retourner), râteau, sarcloir oscillant et arrosoir à pomme fine**.
 
-:::retenir L'entretien en 30 secondes chrono
-- **Après chaque séance** : brossez la terre collée sur l'acier avant de ranger l'outil au sec. Une lame propre et affûtée pénètre deux fois plus facilement dans le sol.
-- **Une fois par an (en hiver)** : passez un chiffon imbibé d'**huile de lin** sur les manches en bois (pour éviter les échardes et les fissures) et donnez trois coups de lime plate sur le biseau du sarcloir.
-:::
+Au fil des chapitres suivants, trois petits outils complémentaires viendront naturellement compléter votre boîte à outils :
+- **Le transplantoir** (petite pelle à main courbée) : indispensable pour creuser les trous de plantation des godets de tomates, courges ou choux.
+- **Le croc ou la griffe** (3 ou 4 dents recourbées) : pratique pour incorporer superficiellement le compost en surface ou décompacter une croûte fine.
+- **Le sécateur** : utile pour tailler les feuilles malades, récolter proprement les courgettes et couper les tiges d'engrais verts.
+
+## Préserver vos outils pour plusieurs décennies
+
+Un bon outil en acier forgé et bois de frêne peut traverser **plusieurs décennies** à condition de ne jamais le ranger couvert de terre humide. Le prochain chapitre (**2.2 — Affûter & entretenir ses outils**) vous montre en détail la chimie de la rouille, la bonne méthode d'affûtage à la lime et le soin annuel des manches en frêne.
+
+{{figure:entretien-outils-huile.webp|Planche 6 — Le coin entretien du maraîcher : brosse dure pour ôter la terre, lime plate pour raviver le tranchant du sarcloir, et chiffon d'huile de lin réservé à la protection annuelle des manches en frêne (détails au chapitre 2.2).|Illustration aquarelle d'un établi d'entretien d'outils avec huile de lin, chiffon en lin, lime plate, brosse et tête de sarcloir propre}}
 
 ## À vous de jouer : quel outil pour quelle situation ?
 

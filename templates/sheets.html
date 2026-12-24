@@ -8,10 +8,10 @@
         <p class="eyebrow">Antisèches de terrain • Format imprimable</p>
         <h1>Fiches mémo du potager manuel</h1>
         <p class="section-desc">
-          Quatre fiches synthétiques conçues pour être imprimées (ou enregistrées en PDF) et affichées dans votre cabane à outils.
+          Six fiches synthétiques conçues pour être imprimées (ou enregistrées en PDF) et affichées dans votre cabane à outils.
         </p>
       </div>
-      <button type="button" class="btn btn-primary no-print" onclick="window.print()">Imprimer / Enregistrer en PDF</button>
+      <button type="button" class="btn btn-primary no-print" id="print-sheets-btn">Imprimer / Enregistrer en PDF</button>
     </header>
 
     <div class="sheets-stack">
@@ -34,14 +34,14 @@
               <tr><td><strong>Solanacées</strong></td><td>Tomate, pomme de terre, aubergine, poivron</td><td>Année 1 (Fruits)</td><td>Généreux (4–5 cm compost mûr)</td></tr>
               <tr><td><strong>Cucurbitacées</strong></td><td>Courgette, courge, potimarron, concombre</td><td>Année 1 (Fruits)</td><td>Généreux (4–5 cm compost mûr)</td></tr>
               <tr><td><strong>Apiacées</strong></td><td>Carotte, panais, persil, céleri, fenouil</td><td>Année 2 (Racines)</td><td>Aucun fumier frais (racines droites)</td></tr>
-              <tr><td><strong>Alliacées</strong></td><td>Oignon, ail, échalote, poireau</td><td>Année 2 (Bulbes)</td><td>Aucun compost frais (évite pourriture)</td></tr>
-              <tr><td><strong>Chénopodiacées</strong></td><td>Betterave, blette, épinard</td><td>Année 2–3</td><td>Modéré (sol déjà digéré)</td></tr>
-              <tr><td><strong>Brassicacées</strong></td><td>Choux, radis, navet, roquette</td><td>Année 3 (Feuilles)</td><td>Léger (2 cm compost fin)</td></tr>
-              <tr><td><strong>Fabacées</strong></td><td>Haricot, petit pois, fève, trèfle</td><td>Année 4 (Régénération)</td><td>Nul — fixent le N₂ de l'air !</td></tr>
+              <tr><td><strong>Alliacées</strong> (Amaryllidacées)</td><td>Oignon, ail, échalote, poireau</td><td>Année 2 (Bulbes)</td><td>Aucun compost frais (évite pourriture)</td></tr>
+              <tr><td><strong>Amaranthacées</strong> (ex-Chénopodiacées)</td><td>Betterave (An 2), blette &amp; épinard (An 3)</td><td>Année 2–3</td><td>Modéré (sol déjà digéré)</td></tr>
+              <tr><td><strong>Brassicacées</strong></td><td>Radis &amp; navet (An 2) ; choux &amp; roquette (An 3)</td><td>Année 2–3</td><td>2 cm (3–4 cm pour choux pommés gourmands)</td></tr>
+              <tr><td><strong>Fabacées</strong></td><td>Haricot, petit pois, fève, trèfle incarnat</td><td>Année 4 (Régénération)</td><td>Nul — nodosités fixatrices de N₂</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="sheet-tip"><strong>Réflexe clé :</strong> coupez les haricots et pois au ras du sol en fin de culture en laissant les racines (et leurs nodosités azotées) dans la terre.</p>
+        <p class="sheet-tip"><strong>Réflexe clé :</strong> coupez les haricots, pois et fèves au ras du sol en fin de culture en laissant les racines en place, et ramassez chaque tubercule de pomme de terre oublié (foyer hivernal du mildiou).</p>
       </article>
 
       <article class="sheet-card">
@@ -56,25 +56,27 @@
                 <th>Légume</th>
                 <th>Mode conseillé</th>
                 <th>Profondeur</th>
-                <th>Sol min.</th>
+                <th>T° sol (min / opt.)</th>
                 <th>Levée</th>
                 <th>Espacement final</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td><strong>Laitue</strong></td><td>Direct ou godets</td><td>2–3 mm</td><td>8 °C</td><td>5–8 j</td><td>25–30 cm</td></tr>
-              <tr><td><strong>Carotte</strong></td><td>Direct (+ faux-semis)</td><td>5 mm</td><td>8 °C</td><td>14–21 j</td><td>3–5 cm</td></tr>
-              <tr><td><strong>Radis</strong></td><td>Direct</td><td>10 mm</td><td>5 °C</td><td>3–5 j</td><td>3–4 cm</td></tr>
-              <tr><td><strong>Épinard / Mâche</strong></td><td>Direct</td><td>10–15 mm</td><td>5 °C</td><td>7–12 j</td><td>8–12 cm</td></tr>
-              <tr><td><strong>Betterave</strong></td><td>Direct (glomérule)</td><td>15–20 mm</td><td>10 °C</td><td>8–12 j</td><td>10–12 cm (éclaircir !)</td></tr>
-              <tr><td><strong>Petit pois</strong></td><td>Direct dès mars</td><td>25–30 mm</td><td>5 °C</td><td>8–12 j</td><td>4–5 cm sur le rang</td></tr>
-              <tr><td><strong>Haricot nain</strong></td><td>Direct après 15 mai</td><td>25–30 mm</td><td>15 °C</td><td>7–10 j</td><td>6–8 cm sur le rang</td></tr>
-              <tr><td><strong>Courgette / Courge</strong></td><td>Godet ou direct (mai)</td><td>30–40 mm</td><td>16 °C</td><td>6–10 j</td><td>90–100 cm</td></tr>
-              <tr><td><strong>Tomate</strong></td><td>Godet (mars-avril)</td><td>5 mm</td><td>20 °C</td><td>6–10 j</td><td>60–70 cm au jardin</td></tr>
+              <tr><td><strong>Laitue</strong></td><td>Direct ou godets (lumière !)</td><td>1–2 mm</td><td>6 °C / 15–18 °C (stop &gt; 24 °C)</td><td>5–8 j</td><td>25–30 cm</td></tr>
+              <tr><td><strong>Carotte</strong></td><td>Direct (+ faux-semis)</td><td>5 mm</td><td>7 °C / 18–22 °C</td><td>14–21 j</td><td>3–5 cm (éclaircir le soir)</td></tr>
+              <tr><td><strong>Radis</strong></td><td>Direct (hors canicule)</td><td>10 mm</td><td>5 °C / 15–18 °C</td><td>3–5 j</td><td>3–4 cm</td></tr>
+              <tr><td><strong>Épinard</strong></td><td>Direct (printemps / automne)</td><td>10–15 mm</td><td>5 °C / 15–18 °C</td><td>7–12 j</td><td>8–12 cm</td></tr>
+              <tr><td><strong>Mâche</strong></td><td>Direct (fin août – sept.)</td><td>5–10 mm</td><td>5 °C / 12–18 °C</td><td>8–14 j</td><td>5–8 cm</td></tr>
+              <tr><td><strong>Betterave</strong></td><td>Direct (glomérule)</td><td>15–20 mm</td><td>8 °C / 18–22 °C</td><td>8–12 j</td><td>10–12 cm (éclaircir !)</td></tr>
+              <tr><td><strong>Petit pois</strong></td><td>Direct dès mars</td><td>25–30 mm</td><td>4–5 °C / 15–18 °C</td><td>8–12 j</td><td>4–5 cm sur le rang</td></tr>
+              <tr><td><strong>Haricot nain</strong></td><td>Direct après gelées</td><td>25–30 mm</td><td>12–15 °C / 22–25 °C</td><td>7–10 j</td><td>6–8 cm sur le rang</td></tr>
+              <tr><td><strong>Courgette</strong></td><td>Godet individuel ou direct</td><td>20–30 mm</td><td>15 °C / 22–26 °C</td><td>6–10 j</td><td>90–100 cm</td></tr>
+              <tr><td><strong>Courge coureuse</strong></td><td>Godet individuel ou direct</td><td>20–30 mm</td><td>15 °C / 22–26 °C</td><td>6–10 j</td><td>120–150 cm</td></tr>
+              <tr><td><strong>Tomate</strong></td><td>Godet au chaud (mars–avr.)</td><td>5 mm</td><td>12 °C / 20–24 °C</td><td>6–10 j</td><td>60–70 cm au jardin</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="sheet-tip"><strong>Règle universelle :</strong> semez à 2–3× l'épaisseur de la graine, plombez au dos du râteau (capillarité), et ne laissez jamais sécher la surface pendant la levée.</p>
+        <p class="sheet-tip"><strong>Règle universelle :</strong> semez à 2–3× l'épaisseur de la graine, plombez légèrement (ou voile de compost tamisé en sol argileux battant), et gardez humide sans noyer jusqu'à la levée.</p>
       </article>
 
       <article class="sheet-card">
@@ -95,14 +97,14 @@
             </thead>
             <tbody>
               <tr><td><strong>Paille</strong></td><td>80–100 (très carboné)</td><td>8–10 cm</td><td>Fraises, tomates, courges</td><td>Toujours en surface, jamais enfouie</td></tr>
-              <tr><td><strong>Foin de prairie</strong></td><td>20–30 (équilibré)</td><td>8–10 cm</td><td>Tous légumes déjà levés</td><td>Éviter le foin rempli de graines mûres</td></tr>
+              <tr><td><strong>Foin de prairie</strong></td><td>25–35 (équilibré)</td><td>8–10 cm</td><td>Tous légumes déjà levés</td><td>Dégager 3–5 cm autour des collets (limaces)</td></tr>
               <tr><td><strong>Feuilles mortes</strong></td><td>40–60 (humus fongique)</td><td>6–10 cm</td><td>Couverture d'hiver</td><td>Mélanger feuilles fines &amp; coriaces</td></tr>
-              <tr><td><strong>BRF</strong></td><td>70–100 (ligneux)</td><td>2–3 cm / allées</td><td>Allées, petits fruits, automne</td><td>Risque de faim d'azote si posé au printemps</td></tr>
+              <tr><td><strong>BRF (rameaux &lt; 7 cm)</strong></td><td>50–70 (ligneux)</td><td>2–3 cm / allées</td><td>Allées, petits fruits, automne</td><td>Faim d'azote temporaire si enfoui au printemps</td></tr>
               <tr><td><strong>Tontes séchées</strong></td><td>15–20 (azoté)</td><td>2–3 cm max</td><td>Coup de fouet feuilles &amp; courges</td><td>Toujours faire faner 24–48 h avant pose</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="sheet-tip"><strong>Arrosage :</strong> copieux (10–15 L/m²) tous les 3 à 5 jours au pied le matin tôt — jamais un petit filet quotidien sur le feuillage le soir.</p>
+        <p class="sheet-tip"><strong>Arrosage :</strong> toujours arroser généreusement <em>avant</em> de poser le paillis sur sol sec, puis arroser copieux (10–15 L/m²) tous les 3 à 5 jours au pied le matin tôt (ou goutte-à-goutte gravitaire / oyas au-delà de 30–40 m²).</p>
       </article>
 
       <article class="sheet-card">
@@ -114,25 +116,87 @@
           <div class="sheet-season">
             <h3>Printemps (Mars – Mai)</h3>
             <ul>
-              <li><strong>Mars :</strong> écarter le paillis d'hiver, aérer à la grelinette sur sol ressuyé, semer radis, pois, épinards, laitues ; semis de tomates en godets au chaud.</li>
-              <li><strong>Avril :</strong> faux-semis puis semis de carottes et betteraves ; sortir les godets en lumière fraîche (15–18 °C).</li>
+              <li><strong>Mars :</strong> écarter le paillis d'hiver, aérer à la grelinette sur sol ressuyé ; semer radis, pois, épinards, laitues (voile P17 si gel) ; semis de tomates en godets au chaud.</li>
+              <li><strong>Avril :</strong> faux-semis puis carottes et betteraves ; poser les <strong>filets anti-insectes dès le semis/plantation</strong> (sur planche rotée !) ; rempoter et aérer les châssis dès que le soleil sort.</li>
               <li><strong>Mi-mai :</strong> après les dernières gelées, planter tomates/courgettes (endurcies 7 j) et semer haricots verts.</li>
             </ul>
           </div>
           <div class="sheet-season">
             <h3>Été (Juin – Août)</h3>
             <ul>
-              <li><strong>Juin :</strong> pailler généreusement (8 cm) sur sol bien arrosé ; poser les filets anti-insectes sur choux et carottes.</li>
-              <li><strong>Juillet :</strong> récolter courgettes jeunes (20 cm) et haricots souvent ; arroser au pied le matin tôt.</li>
-              <li><strong>Mi-août :</strong> semer déjà mâche, épinards d'hiver, navets d'automne et engrais vert (phacélie) sur les planches libérées.</li>
+              <li><strong>Juin :</strong> arroser à fond puis pailler (8 cm) en dégageant les collets ; tuteurer les tomates (nœud en « 8 »), butter pommes de terre et poireaux.</li>
+              <li><strong>Juillet :</strong> récolter courgettes jeunes (20 cm) et haricots souvent ; arroser au pied le matin tôt ; épamprer les 30 cm bas des tomates.</li>
+              <li><strong>Mi-août :</strong> semer mâche, épinards d'hiver, radis d'automne et engrais vert (phacélie) sur les planches libérées.</li>
             </ul>
           </div>
           <div class="sheet-season">
             <h3>Automne – Hiver (Sept. – Fév.)</h3>
             <ul>
-              <li><strong>Sept. – Oct. :</strong> récolter potimarrons (pédoncule sec intact), tresser les oignons, ensiler les carottes dans le sable humide.</li>
-              <li><strong>Novembre :</strong> couvrir toute planche libre de feuilles mortes ou compost ; affûter les lames et huiler les manches en frêne.</li>
-              <li><strong>Hiver :</strong> cueillir mâche, poireaux et épinards ; préparer son plan de rotation dans son carnet de bord.</li>
+              <li><strong>Sept. – Oct. :</strong> récolter courges avant gel (+ 10–15 j d'affinage au chaud), sécher oignons 10–15 j à l'ombre ventilée, stocker carottes au sable (0–4 °C).</li>
+              <li><strong>Novembre :</strong> couvrir toute planche libre de feuilles mortes ou compost ; décrasser les lames au sable sec + huile non siccative, huiler les manches en frêne.</li>
+              <li><strong>Hiver :</strong> récolter mâche, poireaux et panais sous paillis ou voile P17 ; préparer le plan de rotation dans le carnet.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sheet-card">
+        <header class="sheet-card-head">
+          <span class="sheet-num">Fiche 5</span>
+          <h2>Diagnostic rapide : auxiliaires, ravageurs &amp; maladies</h2>
+        </header>
+        <div class="dash-table-wrap">
+          <table class="sheet-table">
+            <thead>
+              <tr>
+                <th>Symptôme ou organisme observé</th>
+                <th>Nature</th>
+                <th>Cause principale</th>
+                <th>Geste juste en bio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Larve gris-bleu à points orange (alligator)</strong></td><td>Allié (larve de coccinelle)</td><td>Mange 100 pucerons/jour</td><td>Ne rien pulvériser (même pas savon noir !)</td></tr>
+              <tr><td><strong>Taches brun-olive + duvet pâle au revers</strong></td><td>Mildiou (oomycète)</td><td>Eau liquide sur feuilles (6–12 h)</td><td>Retirer feuilles par temps sec, abri parapluie, arrosage au pied</td></tr>
+              <tr><td><strong>Taches rondes en « cible » + halo jaune</strong></td><td>Alternariose (champignon)</td><td>Vieilles feuilles basses / éclaboussures</td><td>Épamprer le bas, pailler épais, poursuivre la récolte</td></tr>
+              <tr><td><strong>Poudre blanche farineuse sur courgette</strong></td><td>Oïdium (champignon)</td><td>Nuits humides + stress hydrique racines</td><td>Arroser régulier au pied sous paillis, retirer vieilles feuilles</td></tr>
+              <tr><td><strong>Dessous noir, sec et enfoncé (tomate)</strong></td><td>Cul noir (physiologique)</td><td>Arrosage irrégulier bloquant Ca²⁺</td><td>0 traitement ! Pailler et régulariser les arrosages</td></tr>
+              <tr><td><strong>Petits trous en « criblure » sur choux/radis</strong></td><td>Altises (coléoptères)</td><td>Sol sec et chaud</td><td>Arrosages frais + filet maille fine (0,8 mm) dès le semis</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="sheet-tip"><strong>Règle sanitaire :</strong> la bouillie bordelaise (cuivre) s'accumule durablement dans le sol et nuit aux vers de terre et mycorhizes — privilégiez toujours aération, paillage, filets et variétés tolérantes.</p>
+      </article>
+
+      <article class="sheet-card">
+        <header class="sheet-card-head">
+          <span class="sheet-num">Fiche 6</span>
+          <h2>Repiquage, abris froids &amp; conservation d'hiver</h2>
+        </header>
+        <div class="sheet-seasons-grid">
+          <div class="sheet-season">
+            <h3>Profondeur de repiquage</h3>
+            <ul>
+              <li><strong>Enterrer profond :</strong> tomates (jusqu'aux premières vraies feuilles → racines adventives), poireaux (au fond d'un sillon de 12–15 cm), choux (jusqu'aux cotylédons).</li>
+              <li><strong>Collet strictement affleurant :</strong> laitues (le cœur pourrit si enterré), courges, courgettes, concombres (motte intacte !), céleris.</li>
+              <li><strong>Geste clé :</strong> planter le soir, <em>borner</em> la terre sans lisser l'argile, former une cuvette et arroser généreusement.</li>
+            </ul>
+          </div>
+          <div class="sheet-season">
+            <h3>Abris froids sans chauffage</h3>
+            <ul>
+              <li><strong>Voile P17 :</strong> +2 à +3 °C, laisse passer pluie et air, peu de risque de surchauffe.</li>
+              <li><strong>Mini-tunnel nantais :</strong> +3 à +4 °C la nuit ; relever un côté dès le soleil de mars.</li>
+              <li><strong>Châssis froid vitré :</strong> +4 à +6 °C la nuit, mais dépasse 40 °C en 30 min fermé au soleil → cale d'aération obligatoire le matin !</li>
+            </ul>
+          </div>
+          <div class="sheet-season">
+            <h3>Conservation naturelle</h3>
+            <ul>
+              <li><strong>Courges :</strong> récolter avant gel, affiner 10–15 j à 20–25 °C, puis stocker à 12–16 °C au sec (4–8 mois).</li>
+              <li><strong>Oignons &amp; ail :</strong> sécher 10–15 j à l'ombre ventilée, stocker au sec à 12–15 °C (éviter 5–10 °C qui fait germer).</li>
+              <li><strong>Pommes de terre :</strong> obscurité totale (anti-solanine), 6–8 °C, loin des oignons et pommes.</li>
+              <li><strong>Carottes / panais :</strong> sable humide 0–4 °C (panais &amp; poireaux se gardent aussi en terre sous paillis).</li>
             </ul>
           </div>
         </div>

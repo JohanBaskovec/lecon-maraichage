@@ -1,60 +1,60 @@
 title = "Contrôle de connaissances — Affûter & entretenir ses outils"
-intro = "Vérifiez que vous connaissez les bons gestes d'affûtage, de protection contre la rouille et d'entretien des manches en bois."
+intro = "Vérifiez que vous connaissez les bons gestes d'affûtage, de protection contre la rouille et d'entretien sécurisé des manches en bois."
 
 [[questions]]
 kind = "choice"
 id = "ent-q1"
-prompt = "Quel angle de biseau faut-il viser quand on affûte un sarcloir ou une binette à la lime plate ?"
+prompt = "Quel angle de biseau et quel outil privilégier pour affûter la lame fine d'un sarcloir oscillant ?"
 options = [
-  "Un angle ultra-fin de 10° comme un rasoir",
-  "Un biseau franc de 25 à 30°, tranchant mais assez robuste pour résister aux petits cailloux",
-  "Un bord complètement plat à 90° sans biseau",
-  "Un angle variable en frottant d'avant en arrière très vite"
+  "Un angle très fin de 10° réalisé rapidement à la meuleuse électrique",
+  "Un bord droit à 90° entretenu en va-et-vient avec une lime bâtarde",
+  "Un biseau de 25 à 30° sur les deux faces avec une lime demi-douce",
+  "Un biseau de 45° sur la face avant seulement au papier abrasif fin"
 ]
-correct_index = 1
-explanation = "Un biseau de 25 à 30° offre le meilleur compromis : il tranche net les racines d'adventices sans s'ébrécher sur les graviers du sol."
+correct_index = 2
+explanation = "Un sarcloir oscillant coupe en poussant et en tirant : on affûte ses deux biseaux à 25–30° avec une lime demi-douce (moins agressive sur l'acier trempé fin qu'une bâtarde, et sans jamais chauffer la trempe comme une meuleuse)."
 
 [[questions]]
 kind = "boolean"
 id = "ent-q2"
-prompt = "Vrai ou faux : une lime plate bâtarde coupe dans les deux sens (en poussant et en tirant vers soi)."
-answer = false
-explanation = "Faux ! Les dents d'une lime sont taillées pour couper uniquement en poussant. Tirer en appuyant au retour émousse rapidement la lime : il faut toujours la soulever légèrement au retour."
+prompt = "Vrai ou faux : pour affûter correctement un outil à la lime plate, on n'appuie qu'en poussant vers l'avant et on soulève la lime au retour."
+answer = true
+explanation = "Vrai ! Les dents d'une lime sont taillées pour couper uniquement à la poussée. Frotter en appuyant au retour émousse rapidement la lime sans mieux affûter la lame."
 
 [[questions]]
 kind = "choice"
 id = "ent-q3"
-prompt = "Quel est le double rôle d'un seau rempli de sable sec légèrement huilé à l'huile de lin ?"
+prompt = "Quelle est la méthode la plus sûre et durable pour nettoyer et protéger l'acier des petits outils contre la rouille en fin de séance ?"
 options = [
-  "Affûter automatiquement les dents de la grelinette à 10°",
-  "Nettoyer le métal par frottement doux et déposer un film protecteur qui bloque l'eau et la rouille",
-  "Transformer les outils en acier en outils en bois",
-  "Remplacer complètement le besoin de ranger les outils à l'abri"
+  "Décaper dans un seau de sable sec puis essuyer avec une huile non siccative",
+  "Mélanger de l'huile de lin dans du sable fin pour nettoyer et huiler d'un coup",
+  "Rincer longuement les lames à l'eau froide puis les ranger encore humides",
+  "Enduire généreusement l'acier d'huile de tournesol de cuisine avant rangement"
 ]
-correct_index = 1
-explanation = "Deux allers-retours dans le sable huilé décrochent les restes de terre fine et laissent une fine pellicule lipidique hydrophobe qui empêche l'oxydation du fer."
+correct_index = 0
+explanation = "Le sable sec seul décape la terre sans durcir, puis un chiffon imprégné d'huile non siccative (camélia, huile minérale ou baume cire/huile) bloque l'humidité. L'huile de lin versée dans le sable polymérise en bloc dur, et les huiles de cuisine rancissent."
 
 [[questions]]
 kind = "choice"
 id = "ent-q4"
-prompt = "Pourquoi évite-t-on de vernir les manches en frêne et préfère-t-on l'huile de lin ?"
+prompt = "Pourquoi privilégie-t-on l'huile de lin plutôt qu'un vernis brillant pour entretenir les manches en frêne ?"
 options = [
-  "Parce que le vernis rend le manche trop lourd",
-  "Parce que le vernis s'écaille, glisse avec la transpiration et crée des ampoules, tandis que l'huile de lin nourrit le bois en profondeur sans pellicule plastique",
-  "Parce que l'huile de lin rend le bois ininflammable",
-  "Parce que le frêne ne supporte aucune goutte d'huile"
+  "Elle alourdit le bois pour mieux enfoncer la lame dans les sols argileux",
+  "Elle nourrit et protège le bois en profondeur sans former de film glissant",
+  "Elle empêche totalement les chiffons huilés de chauffer dans un bac fermé",
+  "Elle évite d'avoir à poncer les échardes ou à vérifier le serrage des cales"
 ]
 correct_index = 1
-explanation = "L'huile de lin pénètre les fibres du frêne, bloque l'humidité et garde un toucher doux, souple et antidérapant."
+explanation = "Le vernis s'écaille, glisse avec la transpiration et crée des ampoules. L'huile de lin pénètre les fibres du frêne et les imperméabilise tout en gardant un toucher doux — en pensant toujours à étendre le chiffon à plat dehors pour éviter tout risque d'auto-échauffement."
 
 [[questions]]
 kind = "order"
 id = "ent-q5"
-prompt = "Remettez dans l'ordre le rituel d'entretien annuel d'un outil à manche en bois avant l'hiver :"
+prompt = "Remettez dans l'ordre le rituel d'entretien complet d'un outil à manche en bois avant l'hiver :"
 steps = [
-  "Brosser toute la terre sèche collée sur la partie métallique",
-  "Affûter le biseau à 25–30° à la lime plate (en poussant) puis huiler l'acier",
+  "Brosser toute la terre collée puis nettoyer l'acier dans un seau de sable sec",
+  "Affûter le biseau à 25–30° à la lime en poussant puis essuyer l'acier avec une huile non siccative",
   "Poncer légèrement les échardes du manche en frêne au papier de verre fin",
-  "Passer un chiffon imbibé d'huile de lin sur le manche puis étendre le chiffon à plat dehors pour le faire sécher en sécurité"
+  "Nourrir le bois à l'huile de lin puis étendre le chiffon à plat dehors en sécurité"
 ]
-explanation = "Nettoyage → affûtage et protection acier → ponçage léger du manche → huile de lin (et séchage à plat du chiffon) : vos outils seront prêts pour 40 saisons !"
+explanation = "Nettoyage à sec → affûtage et film d'huile non siccative sur l'acier → ponçage léger du manche → huile de lin et séchage à plat du chiffon : vos outils dureront plusieurs décennies !"

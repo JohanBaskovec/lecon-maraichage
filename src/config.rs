@@ -8,6 +8,7 @@ pub struct Config {
     pub bind_addr: SocketAddr,
     pub db_path: PathBuf,
     pub secure_cookie: bool,
+    pub site_origin: String,
 }
 
 impl Config {
@@ -25,16 +26,22 @@ impl Config {
         let db_clean = db_raw.strip_prefix("sqlite://").unwrap_or(&db_raw);
         let db_path = PathBuf::from(db_clean);
 
-        // Secure cookies default to false for local HTTP dev; set true in production systemd unit.
+        // Fail-closed: Secure cookies default to true; set MARAICHAGE_SECURE_COOKIE=false for local HTTP dev.
         let secure_cookie = match env::var("MARAICHAGE_SECURE_COOKIE") {
             Ok(v) => !matches!(v.to_ascii_lowercase().as_str(), "0" | "false" | "no"),
-            Err(_) => false,
+            Err(_) => true,
         };
+
+        let site_origin = env::var("MARAICHAGE_ORIGIN")
+            .unwrap_or_else(|_| "https://maraichage.johanbaskovec.fr".into())
+            .trim_end_matches('/')
+            .to_string();
 
         Ok(Self {
             bind_addr,
             db_path,
             secure_cookie,
+            site_origin,
         })
     }
 }

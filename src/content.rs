@@ -157,6 +157,11 @@ pub struct CourseCatalog {
     pub published_order: Vec<String>,
     pub valid_chapters: HashSet<String>,
     pub valid_exercises: HashSet<String>,
+    pub dashboard_catalog_json: String,
+}
+
+pub fn escape_json_for_script(raw: &str) -> String {
+    raw.replace('<', "\\u003c")
 }
 
 impl CourseCatalog {
@@ -203,10 +208,12 @@ impl CourseCatalog {
                     };
 
                     let quiz_question_count = quiz.as_ref().map(|q| q.questions.len()).unwrap_or(0);
-                    let quiz_json = quiz
-                        .as_ref()
-                        .and_then(|q| serde_json::to_string(q).ok())
-                        .unwrap_or_else(|| "null".into());
+                    let quiz_json = escape_json_for_script(
+                        &quiz
+                            .as_ref()
+                            .and_then(|q| serde_json::to_string(q).ok())
+                            .unwrap_or_else(|| "null".into()),
+                    );
 
                     for ex in &ch.exercises {
                         valid_exercises.insert(ex.id.clone());
@@ -302,6 +309,40 @@ impl CourseCatalog {
             }
         }
 
+        let dashboard_chapters: Vec<serde_json::Value> = published_order
+            .iter()
+            .filter_map(|slug| chapters_by_slug.get(slug))
+            .map(|ch| {
+                let questions: Vec<serde_json::Value> = ch
+                    .quiz
+                    .as_ref()
+                    .map(|q| {
+                        q.questions
+                            .iter()
+                            .map(|item| {
+                                serde_json::json!({
+                                    "id": item.id(),
+                                    "prompt": item.prompt(),
+                                    "explanation": item.explanation(),
+                                })
+                            })
+                            .collect()
+                    })
+                    .unwrap_or_default();
+                serde_json::json!({
+                    "slug": ch.summary.slug,
+                    "number": ch.summary.number,
+                    "title": ch.summary.title,
+                    "quiz_total": ch.summary.quiz_question_count,
+                    "exercises": ch.summary.exercises.iter().map(|e| &e.id).collect::<Vec<_>>(),
+                    "questions": questions,
+                })
+            })
+            .collect();
+        let dashboard_catalog_json = escape_json_for_script(
+            &serde_json::to_string(&dashboard_chapters).unwrap_or_else(|_| "[]".into()),
+        );
+
         Ok(Self {
             title: manifest.title,
             subtitle: manifest.subtitle,
@@ -310,6 +351,7 @@ impl CourseCatalog {
             published_order,
             valid_chapters,
             valid_exercises,
+            dashboard_catalog_json,
         })
     }
 
@@ -327,6 +369,7 @@ fn escape_html(input: &str) -> String {
         .replace('<', "&lt;")
         .replace('>', "&gt;")
         .replace('"', "&quot;")
+        .replace('\'', "&#x27;")
 }
 
 fn slugify(text: &str) -> String {
@@ -374,9 +417,24 @@ fn render_chapter_markdown(raw: &str) -> (String, Vec<TocItem>, usize) {
     let mut post_replacements: Vec<(String, String)> = Vec::new();
     let mut lines = raw.lines().peekable();
     let mut toc = Vec::new();
+    let mut seen_ids: HashMap<String, usize> = HashMap::new();
+    let mut in_code_fence = false;
 
     while let Some(line) = lines.next() {
         let trimmed = line.trim();
+
+        if trimmed.starts_with("```") {
+            in_code_fence = !in_code_fence;
+            preprocessed.push_str(line);
+            preprocessed.push('\n');
+            continue;
+        }
+
+        if in_code_fence {
+            preprocessed.push_str(line);
+            preprocessed.push('\n');
+            continue;
+        }
 
         // Callout block: :::retenir Titre ... :::
         if let Some(rest) = trimmed.strip_prefix(":::") {
@@ -427,11 +485,14 @@ fn render_chapter_markdown(raw: &str) -> (String, Vec<TocItem>, usize) {
             let file = parts.first().copied().unwrap_or("").trim();
             let caption = parts.get(1).copied().unwrap_or("").trim();
             let alt = parts.get(2).copied().unwrap_or(caption).trim();
+            let dims_attr = crate::assets::webp_dimensions(file)
+                .map(|(w, h)| format!(" width=\"{w}\" height=\"{h}\""))
+                .unwrap_or_default();
             let token = format!("MARAICHAGEBLOCK{}END", post_replacements.len());
             post_replacements.push((
                 format!("<p>{token}</p>"),
                 format!(
-                    "<figure class=\"plate-figure\"><img src=\"/static/img/{}\" alt=\"{}\" loading=\"lazy\" decoding=\"async\"><figcaption>{}</figcaption></figure>",
+                    "<figure class=\"plate-figure\"><img src=\"/static/img/{}\" alt=\"{}\"{dims_attr} loading=\"lazy\" decoding=\"async\"><figcaption>{}</figcaption></figure>",
                     escape_html(file),
                     escape_html(alt),
                     escape_html(caption)
@@ -475,10 +536,17 @@ fn render_chapter_markdown(raw: &str) -> (String, Vec<TocItem>, usize) {
             continue;
         }
 
-        // Track H2 headings for automatic table of contents + anchor IDs.
+        // Track H2 headings for automatic table of contents + unique anchor IDs.
         if let Some(h2_text) = trimmed.strip_prefix("## ") {
             let clean_title = h2_text.trim();
-            let id = slugify(clean_title);
+            let base_id = slugify(clean_title);
+            let count = seen_ids.entry(base_id.clone()).or_insert(0);
+            *count += 1;
+            let id = if *count == 1 {
+                base_id
+            } else {
+                format!("{base_id}-{count}")
+            };
             toc.push(TocItem {
                 id: id.clone(),
                 text: clean_title.to_string(),

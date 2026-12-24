@@ -18,6 +18,12 @@ Vous l'avez vu au chapitre précédent : grâce à la photosynthèse, la lumièr
 
 Un **mur en pierre ou en brique exposé au sud** absorbe la chaleur du soleil toute la journée et la restitue doucement par rayonnement infrarouge toute la nuit. Au pied de ce mur, il fait souvent **2 à 4 °C plus chaud** qu'au milieu d'une pelouse dégagée — assez pour avancer vos semis de printemps de deux semaines et mûrir vos tomates plus tôt !
 
+:::attention Les deux revers d'un mur plein sud
+Cette chaleur gratuite s'accompagne de deux points de vigilance :
+- **L'effet parapluie (*ombre pluviométrique*)** : le mur intercepte une grande partie des pluies poussées par le vent. La terre juste au pied d'un mur reste souvent **très sèche** et réclame un paillage épais ainsi que des arrosages plus attentifs.
+- **Les coups de chaud estivaux** : lors des canicules, la température contre la pierre en plein après-midi dépasse facilement **35 °C**, ce qui fait avorter les fleurs de tomates (coulure) et brûle les jeunes feuilles. Décaler la planche de 40 à 50 cm du mur ou poser un voile d'ombrage en juillet-août résout le problème.
+:::
+
 Essayez l'atelier ci-dessous pour visualiser comment la course du soleil et un obstacle (arbre, haie ou mur) créent des zones chaudes et des zones fraîches tout au long de la journée :
 
 {{widget:boussole-terrain|Simulateur d'ensoleillement et d'ombres au jardin}}
@@ -35,11 +41,11 @@ Voici un phénomène physique que presque tous les débutants ignorent : **l'air
 
 Un vent régulier n'abîme pas seulement les tiges : il **assèche le sol et les feuilles** en permanence (en chassant la fine couche d'air humide qui protège les stomates, ce qui force la plante à transpirer beaucoup plus ou à fermer ses stomates et arrêter sa photosynthèse !).
 
-Pourtant, bloquer le vent avec un mur plein ou une palissade étanche est une fausse bonne idée : l'air bloqué franchit l'obstacle en accélérant puis retombe en **tourbillons violents** qui cassent les plants quelques mètres plus loin.
+Pourtant, bloquer le vent avec un mur plein ou une palissade étanche est une fausse bonne idée : l'air bloqué franchit l'obstacle en accélérant puis retombe en **tourbillons violents** au-delà d'environ **3 fois la hauteur du mur**, cassant les plants juste derrière la zone d'abri.
 
 {{svg:haie-brise-vent}}
 
-Une **haie vive champêtre** (noisetier, aubépine, sureau, charme, petits fruits…) perméable à environ 50 % laisse filtrer une partie de l'air tout en brisant son énergie. Résultat : une zone calme protégée sur **10 à 12 fois la hauteur de la haie**, moins d'arrosage en été, et un refuge précieux pour les oiseaux, coccinelles et pollinisateurs.
+Une **haie vive champêtre** (noisetier, aubépine, sureau, charme, petits fruits…) perméable à environ 50 % laisse filtrer une partie de l'air tout en brisant son énergie sans créer de remous. Résultat : une zone calme protégée sur **10 à 15 fois la hauteur de la haie** (environ 10 à 12× en pratique selon sa densité), moins d'arrosage en été, et un refuge précieux pour les oiseaux, coccinelles et pollinisateurs.
 
 ## L'eau et la praticité : la règle des « zones »
 

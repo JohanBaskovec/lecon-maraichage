@@ -1,60 +1,60 @@
 title = "Contrôle de connaissances — Paillage vivant & arrosage raisonné"
-intro = "Vérifiez que vous maîtrisez les effets thermiques et hydriques du paillage, le choix des matériaux et les règles d'un arrosage vraiment efficace."
+intro = "Vérifiez que vous maîtrisez les effets thermiques et hydriques du paillage, le mécanisme de la faim d'azote et les règles d'un arrosage vraiment efficace."
 
 [[questions]]
 kind = "choice"
 id = "eau-q1"
-prompt = "En plein été (air à 32 °C), quel écart de température observe-t-on couramment en surface entre un sol nu et un sol couvert de 8 cm de paillis ?"
+prompt = "En plein été (air à 32 °C), quel écart de température observe-t-on couramment en surface entre un sol nu et un sol couvert de 8 cm de paillis clair ?"
 options = [
-  "Aucune différence, les deux restent exactement à 32 °C",
-  "Le sol nu peut grimper à 42–50 °C alors que le sol paillé reste frais autour de 20–23 °C",
-  "Le paillis chauffe le sol jusqu'à 60 °C et cuit les racines",
-  "Le sol nu est toujours plus froid que le sol paillé"
+  "Les deux sols restent proches de 32 °C car la terre suit directement la température de l'air",
+  "Le sol nu peut grimper à 45–50 °C alors que le sol paillé reste frais autour de 20–23 °C",
+  "Le paillis fermente au soleil et réchauffe la surface à 38–42 °C, contre 30 °C sur sol nu",
+  "Le sol nu refroidit plus vite grâce au vent et reste environ 8 °C plus frais que sous paillis"
 ]
 correct_index = 1
-explanation = "La couche d'air piégée dans un paillis végétal agit comme un isolant thermique puissant : elle protège les racines, les vers de terre et les micro-organismes des brûlures estivales."
+explanation = "Un sol nu en plein soleil absorbe le rayonnement et peut atteindre 45–50 °C (stress dès 28–30 °C pour les racines). La couche d'air piégée dans 8 cm de paillis végétal clair sert de bouclier thermique et maintient la terre autour de 20–23 °C."
 
 [[questions]]
 kind = "choice"
 id = "eau-q2"
-prompt = "Pour des tomates ou des courgettes déjà bien installées en été, quelle stratégie d'arrosage forme les racines les plus profondes et résistantes ?"
+prompt = "Pour des tomates ou des courgettes bien installées en été, quelle stratégie d'arrosage forme les racines les plus profondes et résistantes ?"
 options = [
-  "Un petit filet de 2 minutes tous les soirs sur les feuilles",
-  "Des arrosages copieux (10–15 L/m²) et espacés (tous les 3 à 5 jours) versés lentement au pied, sous paillis",
-  "Arroser uniquement à midi en plein soleil pour réchauffer l'eau",
-  "Ne jamais pailler pour mieux voir si la terre craquelle"
+  "Un petit arrosage quotidien chaque soir pour maintenir les 3 premiers centimètres humides",
+  "Des arrosages légers en pluie fine à midi afin de rafraîchir le feuillage au pic de chaleur",
+  "Des arrosages fréquents sur terre nue afin de surveiller facilement la couleur de la surface",
+  "Des arrosages copieux et espacés tous les 3 à 5 jours, versés lentement au pied sous paillis"
 ]
-correct_index = 1
-explanation = "Un arrosage copieux humecte le sol en profondeur (15–20 cm), ce qui invite les racines à plonger loin de la surface chaude, tandis que le paillis conserve cette réserve plusieurs jours."
+correct_index = 3
+explanation = "Un arrosage copieux (10–15 L/m²) humecte le sol sur 15–20 cm de profondeur et incite les racines à plonger chercher cette réserve fraîche, tandis que le paillis divise l'évaporation par 2 à 3."
 
 [[questions]]
 kind = "boolean"
 id = "eau-q3"
-prompt = "Vrai ou faux : on peut étaler directement 15 cm de tontes de gazon fraîches et humides au pied des légumes sans les faire sécher."
-answer = false
-explanation = "Faux ! Une couche épaisse de tontes fraîches riches en azote s'agglomère, manque d'oxygène, chauffe et fermente en une croûte anaérobie qui étouffe les plants. Il faut toujours les faire faner 24–48 h et les poser en couches fines (2–3 cm)."
+prompt = "Vrai ou faux : pour éviter une « faim d'azote » sur vos légumes, un paillis très carboné comme la paille ou le BRF doit toujours rester posé en surface sans être enfoui."
+answer = true
+explanation = "Vrai ! Si on enfouit du bois ou de la paille dans la terre, les micro-organismes mobilisent temporairement l'azote minéral (NH₄⁺, NO₃⁻) du sol pour digérer ce carbone, ce qui prive les racines voisines. Posés en surface, paille et BRF se décomposent lentement sans provoquer de faim d'azote."
 
 [[questions]]
 kind = "choice"
 id = "eau-q4"
-prompt = "Pourquoi évite-t-on de mouiller le feuillage des tomates, courges et haricots lors de l'arrosage (surtout le soir) ?"
+prompt = "Pourquoi évite-t-on de mouiller le feuillage des tomates et pommes de terre lors de l'arrosage, surtout en fin de journée ?"
 options = [
-  "Parce que les feuilles ne supportent aucune goutte d'eau même de pluie",
-  "Parce que l'humidité prolongée sur les feuilles la nuit favorise la germination des champignons comme le mildiou et l'oïdium",
-  "Parce que les tomates absorbent l'eau uniquement par leurs fruits",
-  "Parce que cela attire les vers de terre sur les tiges"
+  "Parce qu'un film d'eau prolongé la nuit permet aux spores de mildiou et d'alternariose de germer",
+  "Parce que les gouttes d'eau sur les feuilles déclenchent directement l'apparition de l'oïdium",
+  "Parce que le feuillage mouillé absorbe trop d'eau par ses stomates et fait éclater les tiges",
+  "Parce que l'eau froide sur les feuilles bloque durablement la photosynthèse du lendemain matin"
 ]
-correct_index = 1
-explanation = "Les spores de mildiou ont besoin d'un film d'eau liquide pendant plusieurs heures sur les feuilles pour germer. Arroser au pied le matin garde le feuillage sec et sain !"
+correct_index = 0
+explanation = "Les spores de mildiou et d'alternariose ont besoin d'eau liquide sur le feuillage pendant plusieurs heures pour germer. À l'inverse, l'eau liquide inhibe les spores d'oïdium, qui prospère plutôt par humidité nocturne de l'air, écarts thermiques et stress hydrique aux racines."
 
 [[questions]]
 kind = "order"
 id = "eau-q5"
-prompt = "Remettez dans l'ordre le bon déroulement de la gestion du paillis du printemps à l'été :"
+prompt = "Remettez dans l'ordre le bon déroulement de la gestion du paillis du début du printemps jusqu'à l'été :"
 steps = [
-  "En mars-avril, écarter légèrement le paillis d'hiver pour laisser le soleil réchauffer la terre avant le semis",
-  "Semer ou repiquer et laisser les jeunes plants atteindre 8 à 10 cm de hauteur",
-  "Arroser généreusement une première fois le sol encore nu pour charger la réserve profonde",
-  "Poser 6 à 8 cm de paillis végétal entre les plants pour enfermer l'humidité et la fraîcheur"
+  "Écarter le paillis d'hiver quelques jours pour laisser le soleil printanier réchauffer la terre",
+  "Semer ou repiquer et attendre que les jeunes plants atteignent 8 à 10 cm de hauteur",
+  "Arroser généreusement la terre encore nue afin de bien charger la réserve profonde en eau",
+  "Poser 6 à 8 cm de paillis végétal en dégageant 3 à 5 cm autour du collet des jeunes plants"
 ]
-explanation = "On réchauffe d'abord la terre nue au printemps, on laisse lever les jeunes plants, puis on arrose bien AVANT de poser le paillis (sinon le paillis bloque la fraîcheur sur une terre sèche !)."
+explanation = "On réchauffe d'abord la terre au printemps, on laisse lever les jeunes plants, puis on arrose copieusement AVANT de poser le paillis (sans coller le paillis contre les tiges tendres pour limiter limaces et pourritures)."

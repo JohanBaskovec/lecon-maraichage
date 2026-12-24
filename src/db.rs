@@ -1,3 +1,4 @@
+use crate::content::CourseCatalog;
 use rusqlite::{params, Connection, OptionalExtension};
 use serde::{Deserialize, Serialize};
 use std::collections::{HashMap, HashSet};
@@ -9,6 +10,12 @@ use time::{Duration, OffsetDateTime};
 #[derive(Clone)]
 pub struct Db {
     conn: Arc<Mutex<Connection>>,
+}
+
+#[derive(Debug)]
+pub enum CreateUserError {
+    UsernameTaken,
+    Db(String),
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -41,6 +48,8 @@ pub struct UserProgress {
 pub struct SyncQuizEntry {
     pub chapter_slug: String,
     pub score: i64,
+    #[serde(default)]
+    pub best_score: Option<i64>,
     pub total: i64,
     #[serde(default)]
     pub missed_ids: Vec<String>,
@@ -58,9 +67,15 @@ pub struct SyncPayload {
 
 pub fn now_iso() -> String {
     OffsetDateTime::now_utc()
+        .replace_nanosecond(0)
+        .unwrap_or_else(|_| OffsetDateTime::now_utc())
         .format(&Rfc3339)
         .unwrap_or_else(|_| "2026-01-01T00:00:00Z".into())
 }
+
+const MAX_SYNC_ITEMS: usize = 128;
+const MAX_DETAILS_JSON_BYTES: usize = 512;
+const MAX_QUIZ_ATTEMPTS_PER_CHAPTER: i64 = 100;
 
 impl Db {
     pub fn open(path: &Path) -> Result<Self, String> {
@@ -94,6 +109,7 @@ impl Db {
         conn.execute_batch(
             "
             PRAGMA journal_mode = WAL;
+            PRAGMA synchronous = NORMAL;
             PRAGMA foreign_keys = ON;
             PRAGMA busy_timeout = 5000;
 
@@ -112,6 +128,7 @@ impl Db {
                 expires_at    TEXT NOT NULL
             );
             CREATE INDEX IF NOT EXISTS idx_sessions_user_id ON sessions(user_id);
+            CREATE INDEX IF NOT EXISTS idx_sessions_expires_at ON sessions(expires_at);
 
             CREATE TABLE IF NOT EXISTS chapter_progress (
                 user_id       INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
@@ -146,6 +163,17 @@ impl Db {
         Ok(())
     }
 
+    async fn run<T, F>(&self, f: F) -> Result<T, String>
+    where
+        T: Send + 'static,
+        F: FnOnce(&Self) -> Result<T, String> + Send + 'static,
+    {
+        let db = self.clone();
+        tokio::task::spawn_blocking(move || f(&db))
+            .await
+            .map_err(|e| format!("Erreur tâche SQLite: {e}"))?
+    }
+
     pub fn health_check(&self) -> Result<(), String> {
         let conn = self.conn.lock().map_err(|e| e.to_string())?;
         let ok: i64 = conn
@@ -158,13 +186,20 @@ impl Db {
         }
     }
 
+    pub async fn health_check_async(&self) -> Result<(), String> {
+        self.run(|db| db.health_check()).await
+    }
+
     pub fn create_user(
         &self,
         username: &str,
         display_name: &str,
         password_hash: &str,
-    ) -> Result<User, String> {
-        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+    ) -> Result<User, CreateUserError> {
+        let conn = self
+            .conn
+            .lock()
+            .map_err(|e| CreateUserError::Db(e.to_string()))?;
         let created_at = now_iso();
         conn.execute(
             "INSERT INTO users (username, display_name, password_hash, created_at)
@@ -174,10 +209,10 @@ impl Db {
         .map_err(|e| {
             if let rusqlite::Error::SqliteFailure(err, _) = &e {
                 if err.extended_code == rusqlite::ffi::SQLITE_CONSTRAINT_UNIQUE {
-                    return "Ce nom d'utilisateur est déjà pris.".to_string();
+                    return CreateUserError::UsernameTaken;
                 }
             }
-            format!("Erreur lors de la création du compte: {e}")
+            CreateUserError::Db(e.to_string())
         })?;
         let id = conn.last_insert_rowid();
         Ok(User {
@@ -186,6 +221,20 @@ impl Db {
             display_name: display_name.to_string(),
             created_at,
         })
+    }
+
+    pub async fn create_user_async(
+        &self,
+        username: String,
+        display_name: String,
+        password_hash: String,
+    ) -> Result<User, CreateUserError> {
+        let db = self.clone();
+        tokio::task::spawn_blocking(move || {
+            db.create_user(&username, &display_name, &password_hash)
+        })
+        .await
+        .map_err(|e| CreateUserError::Db(e.to_string()))?
     }
 
     pub fn find_user_for_login(&self, username: &str) -> Result<Option<(User, String)>, String> {
@@ -210,9 +259,18 @@ impl Db {
         .map_err(|e| e.to_string())
     }
 
+    pub async fn find_user_for_login_async(
+        &self,
+        username: String,
+    ) -> Result<Option<(User, String)>, String> {
+        self.run(move |db| db.find_user_for_login(&username)).await
+    }
+
     pub fn create_session(&self, token_hash: &str, user_id: i64) -> Result<(), String> {
         let conn = self.conn.lock().map_err(|e| e.to_string())?;
-        let now = OffsetDateTime::now_utc();
+        let now = OffsetDateTime::now_utc()
+            .replace_nanosecond(0)
+            .unwrap_or_else(|_| OffsetDateTime::now_utc());
         let created_at = now.format(&Rfc3339).map_err(|e| e.to_string())?;
         let expires_at = (now + Duration::days(30))
             .format(&Rfc3339)
@@ -224,6 +282,15 @@ impl Db {
         )
         .map_err(|e| e.to_string())?;
         Ok(())
+    }
+
+    pub async fn create_session_async(
+        &self,
+        token_hash: String,
+        user_id: i64,
+    ) -> Result<(), String> {
+        self.run(move |db| db.create_session(&token_hash, user_id))
+            .await
     }
 
     pub fn find_user_by_session(&self, token_hash: &str) -> Result<Option<User>, String> {
@@ -250,6 +317,14 @@ impl Db {
         Ok(user)
     }
 
+    pub async fn find_user_by_session_async(
+        &self,
+        token_hash: String,
+    ) -> Result<Option<User>, String> {
+        self.run(move |db| db.find_user_by_session(&token_hash))
+            .await
+    }
+
     pub fn delete_session(&self, token_hash: &str) -> Result<(), String> {
         let conn = self.conn.lock().map_err(|e| e.to_string())?;
         conn.execute(
@@ -260,11 +335,26 @@ impl Db {
         Ok(())
     }
 
+    pub async fn delete_session_async(&self, token_hash: String) -> Result<(), String> {
+        self.run(move |db| db.delete_session(&token_hash)).await
+    }
+
+    pub fn delete_all_user_sessions(&self, user_id: i64) -> Result<(), String> {
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        conn.execute("DELETE FROM sessions WHERE user_id = ?1", params![user_id])
+            .map_err(|e| e.to_string())?;
+        Ok(())
+    }
+
     pub fn cleanup_expired_sessions(&self) -> Result<usize, String> {
         let conn = self.conn.lock().map_err(|e| e.to_string())?;
         let now = now_iso();
         conn.execute("DELETE FROM sessions WHERE expires_at <= ?1", params![now])
             .map_err(|e| e.to_string())
+    }
+
+    pub async fn cleanup_expired_sessions_async(&self) -> Result<usize, String> {
+        self.run(|db| db.cleanup_expired_sessions()).await
     }
 
     pub fn get_password_hash(&self, user_id: i64) -> Result<Option<String>, String> {
@@ -276,6 +366,10 @@ impl Db {
         )
         .optional()
         .map_err(|e| e.to_string())
+    }
+
+    pub async fn get_password_hash_async(&self, user_id: i64) -> Result<Option<String>, String> {
+        self.run(move |db| db.get_password_hash(user_id)).await
     }
 
     pub fn update_display_name(&self, user_id: i64, display_name: &str) -> Result<User, String> {
@@ -300,14 +394,58 @@ impl Db {
         .map_err(|e| e.to_string())
     }
 
-    pub fn update_password_hash(&self, user_id: i64, password_hash: &str) -> Result<(), String> {
-        let conn = self.conn.lock().map_err(|e| e.to_string())?;
-        conn.execute(
+    pub async fn update_display_name_async(
+        &self,
+        user_id: i64,
+        display_name: String,
+    ) -> Result<User, String> {
+        self.run(move |db| db.update_display_name(user_id, &display_name))
+            .await
+    }
+
+    /// Updates password hash, revokes all prior sessions, and creates one fresh replacement session atomically.
+    pub fn rotate_password_and_sessions(
+        &self,
+        user_id: i64,
+        password_hash: &str,
+        new_token_hash: &str,
+    ) -> Result<(), String> {
+        let mut conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let tx = conn.transaction().map_err(|e| e.to_string())?;
+        tx.execute(
             "UPDATE users SET password_hash = ?1 WHERE id = ?2",
             params![password_hash, user_id],
         )
         .map_err(|e| e.to_string())?;
+        tx.execute("DELETE FROM sessions WHERE user_id = ?1", params![user_id])
+            .map_err(|e| e.to_string())?;
+        let now = OffsetDateTime::now_utc()
+            .replace_nanosecond(0)
+            .unwrap_or_else(|_| OffsetDateTime::now_utc());
+        let created_at = now.format(&Rfc3339).map_err(|e| e.to_string())?;
+        let expires_at = (now + Duration::days(30))
+            .format(&Rfc3339)
+            .map_err(|e| e.to_string())?;
+        tx.execute(
+            "INSERT INTO sessions (token_hash, user_id, created_at, expires_at)
+             VALUES (?1, ?2, ?3, ?4)",
+            params![new_token_hash, user_id, created_at, expires_at],
+        )
+        .map_err(|e| e.to_string())?;
+        tx.commit().map_err(|e| e.to_string())?;
         Ok(())
+    }
+
+    pub async fn rotate_password_and_sessions_async(
+        &self,
+        user_id: i64,
+        password_hash: String,
+        new_token_hash: String,
+    ) -> Result<(), String> {
+        self.run(move |db| {
+            db.rotate_password_and_sessions(user_id, &password_hash, &new_token_hash)
+        })
+        .await
     }
 
     pub fn delete_user(&self, user_id: i64) -> Result<(), String> {
@@ -315,6 +453,10 @@ impl Db {
         conn.execute("DELETE FROM users WHERE id = ?1", params![user_id])
             .map_err(|e| e.to_string())?;
         Ok(())
+    }
+
+    pub async fn delete_user_async(&self, user_id: i64) -> Result<(), String> {
+        self.run(move |db| db.delete_user(user_id)).await
     }
 
     pub fn set_chapter_read(
@@ -336,6 +478,16 @@ impl Db {
         Ok(())
     }
 
+    pub async fn set_chapter_read_async(
+        &self,
+        user_id: i64,
+        chapter_slug: String,
+        completed: bool,
+    ) -> Result<(), String> {
+        self.run(move |db| db.set_chapter_read(user_id, &chapter_slug, completed))
+            .await
+    }
+
     pub fn record_quiz_attempt(
         &self,
         user_id: i64,
@@ -344,16 +496,59 @@ impl Db {
         total: i64,
         missed_ids: &[String],
     ) -> Result<(), String> {
-        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let mut conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let tx = conn.transaction().map_err(|e| e.to_string())?;
         let now = now_iso();
         let missed_json = serde_json::to_string(missed_ids).unwrap_or_else(|_| "[]".into());
-        conn.execute(
+        tx.execute(
             "INSERT INTO quiz_attempts (user_id, chapter_slug, score, total, missed_ids_json, created_at)
              VALUES (?1, ?2, ?3, ?4, ?5, ?6)",
             params![user_id, chapter_slug, score, total, missed_json, now],
         )
         .map_err(|e| e.to_string())?;
+
+        // Keep storage bounded while preserving the best-scoring row and recent attempts.
+        let count: i64 = tx
+            .query_row(
+                "SELECT COUNT(*) FROM quiz_attempts WHERE user_id = ?1 AND chapter_slug = ?2",
+                params![user_id, chapter_slug],
+                |r| r.get(0),
+            )
+            .unwrap_or(0);
+        if count > MAX_QUIZ_ATTEMPTS_PER_CHAPTER {
+            tx.execute(
+                "DELETE FROM quiz_attempts
+                 WHERE user_id = ?1 AND chapter_slug = ?2
+                   AND id NOT IN (
+                     SELECT id FROM quiz_attempts
+                     WHERE user_id = ?1 AND chapter_slug = ?2
+                     ORDER BY id DESC LIMIT ?3
+                   )
+                   AND id != (
+                     SELECT id FROM quiz_attempts
+                     WHERE user_id = ?1 AND chapter_slug = ?2
+                     ORDER BY score DESC, id DESC LIMIT 1
+                   )",
+                params![user_id, chapter_slug, MAX_QUIZ_ATTEMPTS_PER_CHAPTER - 1],
+            )
+            .map_err(|e| e.to_string())?;
+        }
+        tx.commit().map_err(|e| e.to_string())?;
         Ok(())
+    }
+
+    pub async fn record_quiz_attempt_async(
+        &self,
+        user_id: i64,
+        chapter_slug: String,
+        score: i64,
+        total: i64,
+        missed_ids: Vec<String>,
+    ) -> Result<(), String> {
+        self.run(move |db| {
+            db.record_quiz_attempt(user_id, &chapter_slug, score, total, &missed_ids)
+        })
+        .await
     }
 
     pub fn record_exercise_completion(
@@ -364,7 +559,12 @@ impl Db {
     ) -> Result<(), String> {
         let conn = self.conn.lock().map_err(|e| e.to_string())?;
         let now = now_iso();
-        let details_json = serde_json::to_string(details).unwrap_or_else(|_| "{}".into());
+        let raw_json = serde_json::to_string(details).unwrap_or_else(|_| "{}".into());
+        let details_json = if raw_json.len() <= MAX_DETAILS_JSON_BYTES {
+            raw_json
+        } else {
+            "{}".into()
+        };
         conn.execute(
             "INSERT INTO exercise_completions (user_id, exercise_id, details_json, completed_at)
              VALUES (?1, ?2, ?3, ?4)
@@ -376,20 +576,30 @@ impl Db {
         Ok(())
     }
 
-    /// Merges anonymous localStorage progress into the authenticated user's database records.
+    pub async fn record_exercise_completion_async(
+        &self,
+        user_id: i64,
+        exercise_id: String,
+        details: serde_json::Value,
+    ) -> Result<(), String> {
+        self.run(move |db| db.record_exercise_completion(user_id, &exercise_id, &details))
+            .await
+    }
+
+    /// Atomically validates and merges anonymous localStorage progress into the authenticated user's database records.
     pub fn merge_local_progress(
         &self,
         user_id: i64,
         payload: &SyncPayload,
-        valid_chapters: &HashSet<String>,
-        valid_exercises: &HashSet<String>,
+        catalog: &CourseCatalog,
     ) -> Result<(), String> {
-        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let mut conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let tx = conn.transaction().map_err(|e| e.to_string())?;
         let now = now_iso();
 
-        for slug in &payload.read_chapters {
-            if valid_chapters.contains(slug) {
-                conn.execute(
+        for slug in payload.read_chapters.iter().take(MAX_SYNC_ITEMS) {
+            if catalog.valid_chapters.contains(slug) {
+                tx.execute(
                     "INSERT INTO chapter_progress (user_id, chapter_slug, completed, updated_at)
                      VALUES (?1, ?2, 1, ?3)
                      ON CONFLICT(user_id, chapter_slug)
@@ -400,9 +610,9 @@ impl Db {
             }
         }
 
-        for ex_id in &payload.completed_exercises {
-            if valid_exercises.contains(ex_id) {
-                conn.execute(
+        for ex_id in payload.completed_exercises.iter().take(MAX_SYNC_ITEMS) {
+            if catalog.valid_exercises.contains(ex_id) {
+                tx.execute(
                     "INSERT OR IGNORE INTO exercise_completions (user_id, exercise_id, details_json, completed_at)
                      VALUES (?1, ?2, '{}', ?3)",
                     params![user_id, ex_id, now],
@@ -411,31 +621,80 @@ impl Db {
             }
         }
 
-        for quiz in &payload.quizzes {
-            if !valid_chapters.contains(&quiz.chapter_slug) || quiz.total <= 0 {
+        for quiz in payload.quizzes.iter().take(MAX_SYNC_ITEMS) {
+            let Some(chapter) = catalog.chapters_by_slug.get(&quiz.chapter_slug) else {
+                continue;
+            };
+            let Some(quiz_def) = &chapter.quiz else {
+                continue;
+            };
+            let expected_total = quiz_def.questions.len() as i64;
+            if expected_total <= 0 {
                 continue;
             }
-            let existing: i64 = conn
+            let valid_ids: HashSet<&str> = quiz_def.questions.iter().map(|q| q.id()).collect();
+            let clean_missed: Vec<String> = quiz
+                .missed_ids
+                .iter()
+                .filter(|id| valid_ids.contains(id.as_str()))
+                .take(quiz_def.questions.len())
+                .cloned()
+                .collect();
+
+            let last_score = quiz.score.clamp(0, expected_total);
+            let best_score = quiz
+                .best_score
+                .unwrap_or(last_score)
+                .clamp(last_score, expected_total);
+
+            let (existing_count, existing_best): (i64, i64) = tx
                 .query_row(
-                    "SELECT COUNT(*) FROM quiz_attempts WHERE user_id = ?1 AND chapter_slug = ?2",
+                    "SELECT COUNT(*), COALESCE(MAX(score), -1) FROM quiz_attempts WHERE user_id = ?1 AND chapter_slug = ?2",
                     params![user_id, quiz.chapter_slug],
-                    |r| r.get(0),
+                    |r| Ok((r.get(0)?, r.get(1)?)),
                 )
-                .unwrap_or(0);
-            if existing == 0 {
-                let score = quiz.score.clamp(0, quiz.total);
+                .unwrap_or((0, -1));
+
+            // Insert if no prior attempt OR if local best_score strictly improves the server best_score.
+            if existing_count == 0 || best_score > existing_best {
+                if best_score > last_score {
+                    tx.execute(
+                        "INSERT INTO quiz_attempts (user_id, chapter_slug, score, total, missed_ids_json, created_at)
+                         VALUES (?1, ?2, ?3, ?4, '[]', ?5)",
+                        params![user_id, quiz.chapter_slug, best_score, expected_total, now],
+                    )
+                    .map_err(|e| e.to_string())?;
+                }
                 let missed_json =
-                    serde_json::to_string(&quiz.missed_ids).unwrap_or_else(|_| "[]".into());
-                conn.execute(
+                    serde_json::to_string(&clean_missed).unwrap_or_else(|_| "[]".into());
+                tx.execute(
                     "INSERT INTO quiz_attempts (user_id, chapter_slug, score, total, missed_ids_json, created_at)
                      VALUES (?1, ?2, ?3, ?4, ?5, ?6)",
-                    params![user_id, quiz.chapter_slug, score, quiz.total, missed_json, now],
+                    params![
+                        user_id,
+                        quiz.chapter_slug,
+                        last_score,
+                        expected_total,
+                        missed_json,
+                        now
+                    ],
                 )
                 .map_err(|e| e.to_string())?;
             }
         }
 
+        tx.commit().map_err(|e| e.to_string())?;
         Ok(())
+    }
+
+    pub async fn merge_local_progress_async(
+        &self,
+        user_id: i64,
+        payload: SyncPayload,
+        catalog: Arc<CourseCatalog>,
+    ) -> Result<(), String> {
+        self.run(move |db| db.merge_local_progress(user_id, &payload, &catalog))
+            .await
     }
 
     pub fn get_user_progress(&self, user_id: i64) -> Result<UserProgress, String> {
@@ -526,5 +785,9 @@ impl Db {
             completed_exercises,
             quizzes,
         })
+    }
+
+    pub async fn get_user_progress_async(&self, user_id: i64) -> Result<UserProgress, String> {
+        self.run(move |db| db.get_user_progress(user_id)).await
     }
 }
