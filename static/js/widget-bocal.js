@@ -1,4 +1,9 @@
-import { isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import {
+  isExerciseCompletedLocal,
+  loadGardenProfileLocal,
+  recordExerciseComplete,
+  saveGardenProfilePatch,
+} from "./app.js";
 
 const PRESETS = [
   { id: "franc", label: "Sol franc (idéal)", sand: 40, silt: 40, clay: 20 },
@@ -118,10 +123,19 @@ function mountBocalWidget() {
   const host = document.querySelector('[data-widget="test-bocal"]');
   if (!host) return;
 
+  const savedSoil = loadGardenProfileLocal().soil_type;
+  const presetBySoil = {
+    franc: PRESETS[0],
+    argileux: PRESETS[1],
+    sableux: PRESETS[2],
+    limoneux: PRESETS[3],
+  };
+  const initPreset = presetBySoil[savedSoil] || PRESETS[0];
+
   // Raw heights in arbitrary units (normalized to 100%)
-  let rawSand = 40;
-  let rawSilt = 40;
-  let rawClay = 20;
+  let rawSand = initPreset.sand;
+  let rawSilt = initPreset.silt;
+  let rawClay = initPreset.clay;
   let visitedFranc = false;
   let visitedArgile = false;
   let challengeDone = isExerciseCompletedLocal("test-bocal");
@@ -250,14 +264,36 @@ function mountBocalWidget() {
     <div class="bocal-challenge ${challengeDone ? "is-solved" : ""}" id="bocal-challenge-box" aria-live="polite">
       <span id="bocal-challenge-text"></span>
     </div>
+
+    <div class="lab-actions-row" style="margin-top:0.85rem">
+      <button type="button" class="btn btn-secondary btn-sm" id="bocal-save-soil-btn">Enregistrer cette texture dans Mon Potager</button>
+      <span class="plan-saved-note" id="bocal-save-status" role="status" aria-live="polite"></span>
+    </div>
   `;
 
   const sSand = host.querySelector("#slider-sand");
   const sSilt = host.querySelector("#slider-silt");
   const sClay = host.querySelector("#slider-clay");
+  if (sSand) sSand.value = String(rawSand);
+  if (sSilt) sSilt.value = String(rawSilt);
+  if (sClay) sClay.value = String(rawClay);
+
+  let lastSoilKey = initPreset.id === "argile" ? "argileux" : initPreset.id === "sable" ? "sableux" : initPreset.id === "limon" ? "limoneux" : "franc";
+  const saveSoilBtn = host.querySelector("#bocal-save-soil-btn");
+  const saveSoilStatus = host.querySelector("#bocal-save-status");
+  saveSoilBtn?.addEventListener("click", async () => {
+    saveSoilBtn.disabled = true;
+    await saveGardenProfilePatch({ soil_type: lastSoilKey });
+    saveSoilBtn.disabled = false;
+    if (saveSoilStatus) {
+      saveSoilStatus.textContent = "✓ Texture enregistrée dans votre profil Mon Potager !";
+    }
+  });
 
   function update(fromInteraction = false) {
     const { sandPct, siltPct, clayPct } = normalizePercentages(rawSand, rawSilt, rawClay);
+    const soilDiag = classifySoil(sandPct, siltPct, clayPct);
+    lastSoilKey = soilDiag.key;
 
     host.querySelector("#val-sand").textContent = `${sandPct} %`;
     host.querySelector("#val-silt").textContent = `${siltPct} %`;

@@ -22,14 +22,14 @@
         </div>
         <div>
           <dt>Accès libre</dt>
-          <dd>Suivi sans compte, ou synchronisé avec un compte</dd>
+          <dd>Suivi hors-ligne sans compte, ou synchronisé</dd>
         </div>
       </dl>
     </div>
 
     <div class="hero-visual">
       <figure class="hero-plate">
-        <img src="/static/img/hero-potager.webp" alt="Aquarelle d'un potager maraîcher biologique cultivé à la main avec planches paillées, légumes et outils traditionnels" width="1344" height="756" fetchpriority="high">
+        <img src="{{ assets.hero_img }}" alt="Aquarelle d'un potager maraîcher biologique cultivé à la main avec planches paillées, légumes et outils traditionnels" width="1344" height="756" fetchpriority="high">
       </figure>
     </div>
   </div>
@@ -63,16 +63,21 @@
       <p class="eyebrow">Boîte à outils du terrain</p>
       <p class="toolbox-sub">En complément des {{ published_count }} chapitres, accédez directement aux outils pratiques du potager.</p>
     </div>
-    <div class="toolbox-grid">
+    <div class="toolbox-grid toolbox-grid-5">
+      <a class="toolbox-card" href="/ce-mois">
+        <span class="toolbox-badge">Agenda</span>
+        <h3>Ce mois-ci au potager</h3>
+        <p>Semis, plantations, récoltes et gestes prioritaires du mois adaptés à votre région.</p>
+      </a>
       <a class="toolbox-card" href="/legumes">
-        <span class="toolbox-badge">16 fiches</span>
+        <span class="toolbox-badge">32 fiches</span>
         <h3>Répertoire des légumes</h3>
-        <p>Semis, espacements, associations et conservation filtrables par mois et zone climatique.</p>
+        <p>Légumes, petits fruits et vivaces illustrés, filtrables par mois, famille et climat.</p>
       </a>
       <a class="toolbox-card" href="/diagnostic">
         <span class="toolbox-badge badge-sos">SOS Terrain</span>
-        <h3>Arbre de diagnostic</h3>
-        <p>Feuille tachée, fruit noirci, plant rongé ou insecte inconnu ? Identifiez le bon geste en bio.</p>
+        <h3>Assistant diagnostic</h3>
+        <p>Guide pas à pas en 3 clics + 25 fiches illustrées (maladies, ravageurs, alliés).</p>
       </a>
       <a class="toolbox-card" href="/fiches">
         <span class="toolbox-badge">PDF / A4</span>
@@ -81,8 +86,8 @@
       </a>
       <a class="toolbox-card" href="/carnet">
         <span class="toolbox-badge">Mon Potager</span>
-        <h3>Carnet &amp; calculateur</h3>
-        <p>Profil de sol, calculateur de planche (compost, eau, plants), révision express et export JSON.</p>
+        <h3>Carnet &amp; journal</h3>
+        <p>Profil de sol, journal de terrain, calculateur, liste de courses et révision express.</p>
       </a>
     </div>
   </div>
@@ -93,7 +98,7 @@
     <header class="section-header">
       <div>
         <p class="eyebrow">Le parcours complet</p>
-        <h2>Programme en 8 modules</h2>
+        <h2>Programme en {{ modules.len() }} modules</h2>
         <p class="section-desc">
           {% if published_count == total_chapters_count %}{{ published_count }} chapitres complets{% else %}{{ published_count }} chapitres complets publiés sur {{ total_chapters_count }}{% endif %} — avec planches naturalistes, schémas scientifiques, ateliers interactifs et contrôles de connaissances.
         </p>

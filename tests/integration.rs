@@ -42,7 +42,7 @@ async fn body_text(res: axum::response::Response) -> String {
 async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     let app = test_app();
 
-    // Home page: self-hosted fonts, canonical, JSON-LD, PWA manifest, security headers, 17 chapters
+    // Home page: self-hosted fonts, canonical, JSON-LD, PWA manifest, security headers, 20 chapters
     let res = app
         .clone()
         .oneshot(Request::get("/").body(Body::empty()).unwrap())
@@ -78,9 +78,11 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("application/ld+json"));
     assert!(html.contains("/manifest.webmanifest"));
     assert!(html.contains("Aller au contenu principal"));
-    assert!(html.contains("17 chapitres complets"));
+    assert!(html.contains("20 chapitres complets"));
+    assert!(html.contains("<script type=\"importmap\">"));
+    assert!(html.contains("href=\"/ce-mois\""));
 
-    // All 17 published chapters with their unique widget, SVG, plate, script, inline glossary tooltips, and image dimensions
+    // All 20 published chapters with their unique widget, SVG, plate, script, inline glossary tooltips, and image dimensions
     let chapters: &[(&str, &str, &str, &str, &str)] = &[
         (
             "le-sol-vivant",
@@ -201,6 +203,27 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
             "abris-saison-froide.webp",
             "widget-abris.js",
         ),
+        (
+            "petits-fruits-et-vivaces",
+            "atelier-vivaces",
+            "svg-vivaces-title",
+            "petits-fruits-vivaces.webp",
+            "widget-vivaces.js",
+        ),
+        (
+            "mottes-pressees-et-pepiniere",
+            "simulateur-mottes",
+            "svg-mottes-title",
+            "presse-mottes-semis.webp",
+            "widget-mottes.js",
+        ),
+        (
+            "mythes-et-science-potager",
+            "atelier-mythes",
+            "svg-mythes-title",
+            "purins-plantes-jardin.webp",
+            "widget-mythes.js",
+        ),
     ];
 
     for (slug, widget_id, svg_id, plate, script_name) in chapters {
@@ -242,10 +265,13 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         assert!(html.contains("id=\"toc-details\""));
     }
 
-    // Glossary & crops integrity loaded from TOML
+    // Glossary, crops, diagnostics, calendar & sheets integrity loaded from TOML
     let catalog = CourseCatalog::load().expect("catalog");
-    assert!(catalog.glossary.len() >= 53);
-    assert_eq!(catalog.crops.len(), 16);
+    assert!(catalog.glossary.len() >= 68);
+    assert_eq!(catalog.crops.len(), 32);
+    assert_eq!(catalog.diagnostics_cases.len(), 25);
+    assert_eq!(catalog.calendar_months.len(), 12);
+    assert_eq!(catalog.sheets.len(), 6);
     assert_eq!(catalog.climates.len(), 4);
     let mut seen_slugs = HashSet::new();
     for entry in &catalog.glossary {
@@ -513,9 +539,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         .unwrap();
     assert_eq!(fav_304.status(), StatusCode::NOT_MODIFIED);
 
-    // Every embedded WebP illustration (60 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (68 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 60, "expected 60 botanical WebP plates");
+    assert_eq!(all_webps.len(), 68, "expected 68 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
@@ -537,15 +563,27 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Shared helpers, print CSS & new widget scripts served cleanly
+    // Shared helpers, print CSS, split page scripts, Module 9 widgets & PWA PNG icons served cleanly
     for path in [
         "css/print.css",
-        "js/features.js",
+        "js/search.js",
+        "js/agronomy-math.js",
+        "js/page-agenda.js",
+        "js/page-crops.js",
+        "js/page-diagnostic.js",
+        "js/page-sheets.js",
+        "js/page-carnet.js",
         "js/widget-common.js",
         "js/widget-plan-potager.js",
         "js/widget-taille.js",
         "js/widget-maladies.js",
         "js/widget-abris.js",
+        "js/widget-vivaces.js",
+        "js/widget-mottes.js",
+        "js/widget-mythes.js",
+        "icons/icon-192.png",
+        "icons/icon-512.png",
+        "icons/apple-touch-icon.png",
     ] {
         let res = app
             .clone()
@@ -837,7 +875,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let gp_get_json: serde_json::Value = serde_json::from_str(&body_text(gp_get).await).unwrap();
     assert_eq!(gp_get_json["profile"]["notes"], "4 planches Nord-Sud");
 
-    // Dashboard reflects updated name, 2 / 17 published chapters, Mon Potager, and Révision express
+    // Dashboard reflects updated name, 2 / 20 published chapters, Mon Potager, and Révision express
     let res = app
         .clone()
         .oneshot(
@@ -852,7 +890,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille Jardin"));
     assert!(dash.contains("Atelier pratique"));
-    assert!(dash.contains("2 / 17"));
+    assert!(dash.contains("2 / 20"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("Mon Potager"));
     assert!(dash.contains("id=\"revision-bank\""));
@@ -1092,4 +1130,211 @@ async fn auth_rate_limiter_blocks_burst_and_groups_ipv6_64() {
             assert_eq!(res.status(), StatusCode::TOO_MANY_REQUESTS);
         }
     }
+}
+
+#[tokio::test]
+async fn agenda_progress_server_quiz_srs_and_garden_logs_flow() {
+    let app = test_app();
+
+    // 1. /ce-mois agenda page renders with 12 months and climate controls
+    let ag = app
+        .clone()
+        .oneshot(Request::get("/ce-mois").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(ag.status(), StatusCode::OK);
+    let ag_html = body_text(ag).await;
+    assert!(ag_html.contains("id=\"agenda-root\""));
+    assert!(ag_html.contains("data-agenda-month=\"4\""));
+    assert!(ag_html.contains("id=\"agenda-calendar-data\""));
+
+    // 2. Unauthenticated /api/v1/progress returns 401
+    let unauth_prog = app
+        .clone()
+        .oneshot(
+            Request::get("/api/v1/progress")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(unauth_prog.status(), StatusCode::UNAUTHORIZED);
+
+    // 3. Register a user with initial local garden log
+    let reg = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/auth/register")
+                .header(header::CONTENT_TYPE, "application/json")
+                .body(Body::from(
+                    serde_json::json!({
+                        "username": "jardinier_v3",
+                        "display_name": "Camille",
+                        "password": "motdepasse-securise-123",
+                        "garden_logs": [{
+                            "log_date": "2026-04-10",
+                            "bed_number": 2,
+                            "crop_slug": "carotte",
+                            "action_kind": "semis",
+                            "note": "Semis Touchon après faux-semis"
+                        }]
+                    })
+                    .to_string(),
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(reg.status(), StatusCode::CREATED);
+    let cookie = reg
+        .headers()
+        .get(header::SET_COOKIE)
+        .expect("session cookie")
+        .to_str()
+        .unwrap()
+        .split(';')
+        .next()
+        .unwrap()
+        .to_string();
+
+    // 4. Authoritative server-side quiz grading (/api/v1/quizzes/petits-fruits-et-vivaces/submit)
+    // Intentionally miss viv-q2 to test SRS resolution afterward
+    let submit = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/quizzes/petits-fruits-et-vivaces/submit")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header(header::COOKIE, &cookie)
+                .body(Body::from(
+                    serde_json::json!({
+                        "answers": {
+                            "viv-q1": 0,
+                            "viv-q2": 0,
+                            "viv-q3": false,
+                            "viv-q4": 1,
+                            "viv-q5": [0, 1, 2, 3]
+                        }
+                    })
+                    .to_string(),
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(submit.status(), StatusCode::OK);
+    let sub_json: serde_json::Value = serde_json::from_str(&body_text(submit).await).unwrap();
+    assert_eq!(sub_json["score"], 4);
+    assert_eq!(sub_json["total"], 5);
+    assert_eq!(sub_json["missed_ids"], serde_json::json!(["viv-q2"]));
+
+    // 5. GET /api/v1/progress returns recorded progress (used by JSON backup)
+    let prog = app
+        .clone()
+        .oneshot(
+            Request::get("/api/v1/progress")
+                .header(header::COOKIE, &cookie)
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(prog.status(), StatusCode::OK);
+    let prog_json: serde_json::Value = serde_json::from_str(&body_text(prog).await).unwrap();
+    assert_eq!(
+        prog_json["progress"]["quizzes"]["petits-fruits-et-vivaces"]["best_score"],
+        4
+    );
+
+    // 6. SRS Express Review resolution marks viv-q2 mastered and clears it from /carnet missed review cards
+    let rev = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/revision/answer")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header(header::COOKIE, &cookie)
+                .body(Body::from(
+                    serde_json::json!({
+                        "chapter_slug": "petits-fruits-et-vivaces",
+                        "question_id": "viv-q2",
+                        "correct": true
+                    })
+                    .to_string(),
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(rev.status(), StatusCode::OK);
+    let rev_json: serde_json::Value = serde_json::from_str(&body_text(rev).await).unwrap();
+    assert_eq!(rev_json["item"]["status"], "mastered");
+    assert_eq!(rev_json["item"]["streak"], 1);
+
+    let dash = app
+        .clone()
+        .oneshot(
+            Request::get("/carnet")
+                .header(header::COOKIE, &cookie)
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(dash.status(), StatusCode::OK);
+    let dash_html = body_text(dash).await;
+    assert!(dash_html.contains("Aucune erreur en attente de révision"));
+
+    // 7. Garden Logs CRUD (list merged log, create new log, delete log)
+    let logs_res = app
+        .clone()
+        .oneshot(
+            Request::get("/api/v1/garden/logs")
+                .header(header::COOKIE, &cookie)
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(logs_res.status(), StatusCode::OK);
+    let logs_json: serde_json::Value = serde_json::from_str(&body_text(logs_res).await).unwrap();
+    assert_eq!(logs_json["logs"].as_array().unwrap().len(), 1);
+    assert_eq!(logs_json["logs"][0]["crop_slug"], "carotte");
+
+    let create_log = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/garden/logs")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header(header::COOKIE, &cookie)
+                .body(Body::from(
+                    serde_json::json!({
+                        "log_date": "2026-06-15",
+                        "bed_number": 1,
+                        "crop_slug": "fraise",
+                        "action_kind": "recolte",
+                        "note": "600 g de Gariguette bien sucrées"
+                    })
+                    .to_string(),
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(create_log.status(), StatusCode::CREATED);
+    let created_json: serde_json::Value =
+        serde_json::from_str(&body_text(create_log).await).unwrap();
+    let log_id = created_json["log"]["id"].as_i64().unwrap();
+
+    let del_log = app
+        .clone()
+        .oneshot(
+            Request::delete(format!("/api/v1/garden/logs/{log_id}"))
+                .header(header::COOKIE, &cookie)
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(del_log.status(), StatusCode::OK);
+    let del_json: serde_json::Value = serde_json::from_str(&body_text(del_log).await).unwrap();
+    assert_eq!(del_json["deleted"], true);
 }

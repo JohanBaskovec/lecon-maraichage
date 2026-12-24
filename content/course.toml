@@ -303,3 +303,54 @@ summary = "Enchaîner des cultures simples du printemps à l'hiver, prolonger la
     id = "simulateur-abris"
     title = "Simulateur d'abris froids : protéger sans surchauffer"
     script = "widget-abris.js"
+
+[[modules]]
+id = "aller-plus-loin"
+number = 9
+title = "Aller plus loin : vivaces, pépinière & esprit critique"
+summary = "Installer des petits fruits et légumes vivaces pour récolter chaque année, élever des plants sans plastique en mottes pressées et démêler science et mythes du jardin."
+
+  [[modules.chapters]]
+  slug = "petits-fruits-et-vivaces"
+  number = "9.1"
+  title = "Petits fruits, aromatiques et légumes vivaces : récolter sans ressemer"
+  subtitle = "Fraisiers et stolons gratuits, taille des framboisiers remontants/non remontants, rhubarbe, artichaut, aromatiques sèches vs fraîches et atelier pratique."
+  published = true
+  file = "chapters/09-petits-fruits-vivaces.md"
+  quiz = "chapters/09-petits-fruits-vivaces.quiz.toml"
+  cover_image = "petits-fruits-vivaces.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-vivaces"
+    title = "Atelier : 5 décisions sur les petits fruits et vivaces"
+    script = "widget-vivaces.js"
+
+  [[modules.chapters]]
+  slug = "mottes-pressees-et-pepiniere"
+  number = "9.2"
+  title = "Semis en mottes pressées, couche chaude et terreaux sans tourbe"
+  subtitle = "Auto-cernage racinaire (air-pruning), recette de substrat sans tourbe, fermentation aérobie d'une couche chaude et simulateur pépinière."
+  published = true
+  file = "chapters/09b-mottes-pepiniere.md"
+  quiz = "chapters/09b-mottes-pepiniere.quiz.toml"
+  cover_image = "presse-mottes-semis.webp"
+
+    [[modules.chapters.exercises]]
+    id = "simulateur-mottes"
+    title = "Simulateur pépinière : mottes pressées & couche chaude"
+    script = "widget-mottes.js"
+
+  [[modules.chapters]]
+  slug = "mythes-et-science-potager"
+  number = "9.3"
+  title = "Mythes du potager & esprit critique : lune, purins, marc de café et buttes"
+  subtitle = "Essais contrôlés sur la lune, chimie réelle des purins (ortie, consoude, prêle), marc de café, planches plates vs hautes buttes et méthode du témoin."
+  published = true
+  file = "chapters/09c-mythes-science.md"
+  quiz = "chapters/09c-mythes-science.quiz.toml"
+  cover_image = "purins-plantes-jardin.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-mythes"
+    title = "Atelier esprit critique : 6 affirmations — Science ou Mythe ?"
+    script = "widget-mythes.js"

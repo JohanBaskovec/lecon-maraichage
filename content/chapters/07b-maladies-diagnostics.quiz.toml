@@ -4,6 +4,7 @@ intro = "Cinq questions pour poser un diagnostic fiable au potager et éviter le
 [[questions]]
 id = "mal-q1"
 kind = "choice"
+image = "maladies-feuilles-diagnostic.webp"
 prompt = "Comment distinguer visuellement l'alternariose du mildiou sur une feuille de tomate ?"
 options = [
   "L'alternariose recouvre toute la face supérieure de la feuille d'une poudre blanche farineuse très facile à essuyer.",
@@ -17,6 +18,7 @@ explanation = "Les taches en « cible » (anneaux concentriques + halo jaune) su
 [[questions]]
 id = "mal-q2"
 kind = "choice"
+image = "troubles-physiologiques-tomate.webp"
 prompt = "Quelle est la cause la plus fréquente de la nécrose apicale (« cul noir ») sur les tomates ?"
 options = [
   "Une bactérie transportée par les coccinelles lorsque les températures dépassent 25 °C en plein été.",

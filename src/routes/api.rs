@@ -79,6 +79,8 @@ pub struct RegisterRequest {
     pub local_progress: Option<SyncPayload>,
     #[serde(default)]
     pub garden_profile: Option<crate::db::GardenProfile>,
+    #[serde(default)]
+    pub garden_logs: Option<Vec<crate::db::CreateGardenLog>>,
 }
 
 #[derive(Deserialize)]
@@ -89,6 +91,8 @@ pub struct LoginRequest {
     pub local_progress: Option<SyncPayload>,
     #[serde(default)]
     pub garden_profile: Option<crate::db::GardenProfile>,
+    #[serde(default)]
+    pub garden_logs: Option<Vec<crate::db::CreateGardenLog>>,
 }
 
 pub async fn register(
@@ -170,6 +174,12 @@ pub async fn register(
     if let Some(gp) = req.garden_profile {
         if let Err(e) = state.db.merge_garden_profile_async(user.id, gp).await {
             tracing::error!("merge_garden_profile error on register: {e}");
+            synced = false;
+        }
+    }
+    if let Some(logs) = req.garden_logs {
+        if let Err(e) = state.db.merge_garden_logs_async(user.id, logs).await {
+            tracing::error!("merge_garden_logs error on register: {e}");
             synced = false;
         }
     }
@@ -280,6 +290,12 @@ pub async fn login(
     if let Some(gp) = req.garden_profile {
         if let Err(e) = state.db.merge_garden_profile_async(user.id, gp).await {
             tracing::error!("merge_garden_profile error on login: {e}");
+            synced = false;
+        }
+    }
+    if let Some(logs) = req.garden_logs {
+        if let Err(e) = state.db.merge_garden_logs_async(user.id, logs).await {
+            tracing::error!("merge_garden_logs error on login: {e}");
             synced = false;
         }
     }
@@ -768,6 +784,228 @@ pub async fn save_garden_profile(
             json_error(
                 StatusCode::INTERNAL_SERVER_ERROR,
                 "Impossible d'enregistrer le profil potager.",
+            )
+        }
+    }
+}
+
+pub async fn get_progress(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    match state.db.get_user_progress_async(user.id).await {
+        Ok(progress) => (
+            StatusCode::OK,
+            Json(serde_json::json!({ "progress": progress })),
+        )
+            .into_response(),
+        Err(e) => {
+            tracing::error!("get_progress error: {e}");
+            json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible de charger la progression.",
+            )
+        }
+    }
+}
+
+#[derive(Deserialize)]
+pub struct QuizSubmitRequest {
+    pub answers: std::collections::HashMap<String, serde_json::Value>,
+}
+
+/// Authoritative server-side quiz grading endpoint: validates every answer against the embedded TOML quiz
+/// and records the resulting attempt for authenticated users (also works anonymously for grading).
+pub async fn grade_quiz_submission(
+    State(state): State<AppState>,
+    jar: CookieJar,
+    Path(slug): Path<String>,
+    Json(req): Json<QuizSubmitRequest>,
+) -> Response {
+    let Some(chapter) = state.catalog.chapters_by_slug.get(&slug) else {
+        return json_error(StatusCode::NOT_FOUND, "Chapitre introuvable.");
+    };
+    let Some(quiz) = &chapter.quiz else {
+        return json_error(StatusCode::NOT_FOUND, "Aucun contrôle pour ce chapitre.");
+    };
+
+    let total = quiz.questions.len() as i64;
+    if total <= 0 {
+        return json_error(StatusCode::BAD_REQUEST, "Contrôle vide.");
+    }
+
+    let mut score: i64 = 0;
+    let mut missed_ids: Vec<String> = Vec::new();
+    let mut results = serde_json::Map::new();
+
+    for q in &quiz.questions {
+        let ok = req
+            .answers
+            .get(q.id())
+            .map(|ans| q.grade(ans))
+            .unwrap_or(false);
+        if ok {
+            score += 1;
+        } else {
+            missed_ids.push(q.id().to_string());
+        }
+        results.insert(
+            q.id().to_string(),
+            serde_json::json!({
+                "ok": ok,
+                "explanation": q.explanation(),
+            }),
+        );
+    }
+
+    let progress =
+        if let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await {
+            if let Err(e) = state
+                .db
+                .record_quiz_attempt_async(user.id, slug.clone(), score, total, missed_ids.clone())
+                .await
+            {
+                tracing::error!("record_quiz_attempt error on grade_quiz_submission: {e}");
+                return json_error(
+                    StatusCode::INTERNAL_SERVER_ERROR,
+                    "Erreur d'enregistrement du contrôle.",
+                );
+            }
+            // Reset SRS status to 'review' for newly missed questions so they reappear in review list.
+            for mid in &missed_ids {
+                let _ = state
+                    .db
+                    .record_revision_result_async(user.id, slug.clone(), mid.clone(), false)
+                    .await;
+            }
+            state.db.get_user_progress_async(user.id).await.ok()
+        } else {
+            None
+        };
+
+    (
+        StatusCode::OK,
+        Json(serde_json::json!({
+            "score": score,
+            "total": total,
+            "missed_ids": missed_ids,
+            "results": results,
+            "progress": progress,
+        })),
+    )
+        .into_response()
+}
+
+#[derive(Deserialize)]
+pub struct RevisionAnswerRequest {
+    pub chapter_slug: String,
+    pub question_id: String,
+    pub correct: bool,
+}
+
+pub async fn record_revision_answer(
+    State(state): State<AppState>,
+    jar: CookieJar,
+    Json(req): Json<RevisionAnswerRequest>,
+) -> Response {
+    let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    let Some(chapter) = state.catalog.chapters_by_slug.get(&req.chapter_slug) else {
+        return json_error(StatusCode::NOT_FOUND, "Chapitre introuvable.");
+    };
+    let valid_q = chapter
+        .quiz
+        .as_ref()
+        .is_some_and(|q| q.questions.iter().any(|item| item.id() == req.question_id));
+    if !valid_q {
+        return json_error(StatusCode::NOT_FOUND, "Question introuvable.");
+    }
+
+    match state
+        .db
+        .record_revision_result_async(user.id, req.chapter_slug, req.question_id, req.correct)
+        .await
+    {
+        Ok(item) => {
+            let progress = state.db.get_user_progress_async(user.id).await.ok();
+            (
+                StatusCode::OK,
+                Json(serde_json::json!({ "item": item, "progress": progress })),
+            )
+                .into_response()
+        }
+        Err(e) => {
+            tracing::error!("record_revision_result error: {e}");
+            json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible d'enregistrer la révision.",
+            )
+        }
+    }
+}
+
+pub async fn list_garden_logs(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    match state.db.list_garden_logs_async(user.id).await {
+        Ok(logs) => (StatusCode::OK, Json(serde_json::json!({ "logs": logs }))).into_response(),
+        Err(e) => {
+            tracing::error!("list_garden_logs error: {e}");
+            json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible de charger le journal de terrain.",
+            )
+        }
+    }
+}
+
+pub async fn create_garden_log(
+    State(state): State<AppState>,
+    jar: CookieJar,
+    Json(req): Json<crate::db::CreateGardenLog>,
+) -> Response {
+    let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    if req.note.trim().is_empty() && req.crop_slug.trim().is_empty() {
+        return json_error(
+            StatusCode::BAD_REQUEST,
+            "Indiquez au moins un légume ou une note d'observation.",
+        );
+    }
+    match state.db.create_garden_log_async(user.id, req).await {
+        Ok(log) => (StatusCode::CREATED, Json(serde_json::json!({ "log": log }))).into_response(),
+        Err(e) => {
+            tracing::error!("create_garden_log error: {e}");
+            json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible d'enregistrer l'entrée du journal.",
+            )
+        }
+    }
+}
+
+pub async fn delete_garden_log(
+    State(state): State<AppState>,
+    jar: CookieJar,
+    Path(log_id): Path<i64>,
+) -> Response {
+    let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    match state.db.delete_garden_log_async(user.id, log_id).await {
+        Ok(deleted) => (
+            StatusCode::OK,
+            Json(serde_json::json!({ "deleted": deleted })),
+        )
+            .into_response(),
+        Err(e) => {
+            tracing::error!("delete_garden_log error: {e}");
+            json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible de supprimer l'entrée.",
             )
         }
     }

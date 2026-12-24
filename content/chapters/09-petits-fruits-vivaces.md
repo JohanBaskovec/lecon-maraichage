@@ -1,0 +1,64 @@
+Jusqu'ici, nous avons surtout cultivé des légumes **annuels** : on sème au printemps, on récolte quelques mois plus tard, puis la plante meurt et tout recommence l'année suivante. C'est le cœur du potager productif, mais cela demande du travail chaque saison.
+
+Les **petits fruits, aromatiques et légumes vivaces** suivent une toute autre logique : vous les plantez **une seule fois** dans une zone calme en bordure du potager (hors de la rotation annuelle), et ils reviennent fidèlement pendant **3 à 15 ans** ! Pour un débutant, c'est le meilleur investissement temps/plaisir du jardin : des récoltes dès le mois d'avril (rhubarbe, ciboulette, oseille), puis des fraises et framboises tout l'été jusqu'aux gelées.
+
+{{figure:petits-fruits-vivaces.webp|Planche 1 — Trois piliers vivaces du potager manuel : à gauche un fraisier émettant un stolon qui s'enracine en jeune plant ; au centre un framboisier associant une vieille canne fruitière boisée et une jeune pousse verte de l'année ; à droite une touffe de ciboulette en fleur à côté du thym ligneux.|Illustration aquarelle botanique d'un fraisier avec stolon, d'un framboisier avec canne fruitière et jeune pousse, et de ciboulette avec thym}}
+
+## Pourquoi réserver une « bande vivace » hors rotation ?
+
+Contrairement aux tomates ou carottes qui changent de planche chaque année (voir le [chapitre 5.1](/cours/grandes-familles-legumes)), les plantes vivaces installent un système racinaire profond et des symbioses mycorhiziennes durables qu'on **ne dérange plus jamais**.
+
+Le meilleur emplacement pour elles suit deux règles simples vues au [chapitre 5.2](/cours/plan-potager-associations-vivaces) :
+- **Au nord du potager** pour les petits fruits arbustifs (framboisiers, groseilliers, cassissiers) : hauts de 1,2 à 1,8 m, ils forment une mini-haie brise-vent sans faire d'ombre aux légumes annuels.
+- **En Zone 1 (au plus près de la cuisine)** pour les aromatiques (ciboulette, thym, romarin, sauge, oseille) et les fraisiers : on passe devant tous les jours, on cueille une poignée sans effort.
+
+:::retenir L'écosystème « lisière forestière » des petits fruits
+Dans la nature, framboisiers, groseilliers et fraisiers des bois poussent à la lisière des forêts, dans un sol frais riche en **champignons** (humus forestier). Ils adorent un paillage de **BRF** (bois raméal fragmenté) et de **feuilles mortes** posé chaque automne — exactement l'inverse des plantes méditerranéennes (thym, romarin) qui réclament soleil brûlant, cailloux et sol sec !
+:::
+
+## Fraisiers : collet affleurant, paillage sec et stolons gratuits
+
+Le fraisier (*Fragaria × ananassa*) produit généreusement pendant **3 à 4 ans** avant de s'essouffler. Deux grandes familles existent :
+- **Non remontants** (ex. *Gariguette*, *Ciflorette*) : une grosse vague sucrée en mai–juin, idéale pour se régaler ou faire des confitures.
+- **Remontants** (ex. *Charlotte*, *Mara des Bois*) : des récoltes étalées de juin jusqu'aux premières gelées d'automne.
+
+Trois gestes scientifiques font toute la différence :
+1. **Planter le collet strictement au ras du sol** : le « cœur » (bourgeon central) ne doit jamais être enterré sous terre (risque de pourriture immédiate) ni laisser les racines à l'air libre.
+2. **Pailler avec un matériau sec et propre** (paille sèche, paillette de lin ou aiguilles de pin) : les fruits ne touchent plus la terre humide, ce qui bloque la **pourriture grise (*Botrytis*)**.
+3. **Multiplier gratuitement par stolons** : en été, le pied mère lance de longues tiges rampantes (les **stolons**) portant des plantules. Glissez un petit godet rempli de terreau sous 2 ou 3 beaux stolons : dès qu'ils sont enracinés (3 semaines), coupez le cordon ombilical — vous avez de nouveaux plants gratuits pour renouveler votre planche tous les 3 ans !
+
+## Framboisiers & groseilliers : comprendre la taille en 30 secondes
+
+La taille des framboisiers intimide souvent les débutants, alors que sa biologie est limpide : la souche vit 10 à 15 ans, mais chaque tige (appelée **canne**) ne vit que **1 à 2 ans** puis sèche.
+
+{{svg:petits-fruits-taille}}
+
+- **Framboisiers non remontants** : ils fructifient une seule fois en juin–juillet sur les **cannes de l'année précédente** (bois brun). Après la récolte (ou en hiver), on coupe simplement au ras du sol toutes les vieilles cannes sèches qui ont donné, et on conserve les jeunes cannes vertes de l'année pour l'été suivant.
+- **Framboisiers remontants** : les jeunes cannes de l'année donnent une première récolte à leur sommet en **août–octobre**, puis fructifient plus bas en **juin** l'année d'après ! En hiver, raccourcissez simplement la pointe sèche du haut (qui a déjà donné en automne) et supprimez au ras du sol les vieilles cannes grises de 2 ans.
+
+:::terrain Planter ses arbustes à racines nues en hiver
+Entre **novembre et mars** (hors jours de gel), les pépiniéristes vendent framboisiers, groseilliers et cassissiers « à racines nues » : deux fois moins chers qu'en pot, zéro plastique, et une reprise racinaire spectaculaire au printemps grâce aux pluies d'hiver !
+:::
+
+## Grands légumes vivaces et aromatiques : deux ambiances opposées
+
+En plus des petits fruits, quelques légumes vivaces offrent un rendement surprenant avec presque zéro entretien :
+
+{{figure:legumes-vivaces-rhubarbe.webp|Planche 2 — Trois légumes vivaces fidèles : à gauche la rhubarbe aux pétioles rouges (seules les tiges se consomment, jamais les feuilles riches en acide oxalique) ; au centre l'artichaut au feuillage argenté découpé ; à droite l'oseille fraîche et l'oignon rocambole portant ses bulbilles aériennes.|Illustration aquarelle botanique d'une rhubarbe, d'un artichaut, d'une touffe d'oseille et d'oignons rocamboles}}
+
+| Plante vivace | Longévité | Sol & exposition | Geste d'entretien clé |
+| :--- | :--- | :--- | :--- |
+| **Rhubarbe** | 8–10 ans | Sol riche, profond, frais, mi-ombre acceptée | Ne pas récolter l'an 1 ; arracher les tiges en tordant (ne jamais manger les feuilles, toxiques) |
+| **Artichaut** | 4–5 ans | Sol riche et drainé, plein soleil | Pailler épais en hiver en climat froid (< −8 °C) ; multiplier par œilletons |
+| **Ciboulette & oseille** | 5–10 ans | Sol frais, mi-ombre ou soleil doux | Diviser la touffe à la bêche tous les 3 ans ; fleurs de ciboulette comestibles |
+| **Thym, romarin, sauge, origan** | 5–15 ans | Sol **sec, pauvre, très drainant**, plein sud | Ne jamais sur-arroser ni couper dans le vieux bois nu sans feuilles |
+
+:::attention Ne mélangez jamais deux climats dans la même jardinière !
+L'erreur la plus classique sur un balcon ou en bordure : planter ensemble **persil / ciboulette / menthe** (qui aiment la fraîcheur et l'humus) avec **thym / romarin / sarriette** (qui pourrissent dès que leurs racines baignent dans l'eau). Séparez toujours le coin « frais et humifère » du coin « sec et ensoleillé ».
+:::
+
+## Atelier pratique : 5 décisions d'expert sur les petits fruits et vivaces
+
+Testez vos réflexes de plantation, de paillage et de taille dans cet atelier interactif :
+
+{{widget:atelier-vivaces|Atelier : 5 décisions sur les petits fruits et vivaces}}

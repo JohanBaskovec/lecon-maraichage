@@ -1,0 +1,63 @@
+Dès qu'on ouvre un livre, une vidéo ou un forum de jardinage, on tombe sur des dizaines de « recettes miracles » souvent contradictoires : *« ne semez jamais en lune descendante ! »*, *« le marc de café fait des merveilles partout ! »*, *« le purin d'ortie guérit le mildiou ! »*, *« les buttes de permaculture remplacent tout arrosage ! »*.
+
+Ce dernier chapitre vous donne l'outil le plus précieux d'un maraîcher autonome — plus durable encore que la grelinette : **l'esprit critique et la méthode d'observation scientifique**. Savoir distinguer ce qui repose sur de la chimie et de la biologie mesurables de ce qui relève du folklore fait gagner un temps fou et évite bien des déceptions.
+
+## 1. Jardiner avec la lune : que disent les essais contrôlés ?
+
+Le calendrier lunaire repose sur l'idée que la position de la Lune (montante, descendante, constellations « feuilles/fruits/racines ») influencerait la montée de sève et le rendement des légumes.
+
+Qu'en dit la physique et l'agronomie ?
+- **Gravité** : l'attraction gravitationnelle de la Lune déplace des milliards de tonnes d'eau dans les océans, mais sur une graine de radis ou une tige de tomate, sa force est **plus faible que celle d'un moustique posé à un mètre** ! La montée de sève est pilotée par l'évapotranspiration des stomates et la capillarité (voir le [chapitre 1.2](/cours/comment-pousse-une-plante)).
+- **Essais comparatifs en double aveugle** : les méta-analyses menées par des instituts agronomiques (notamment la Société Nationale d'Horticulture de France et l'université de Göttingen sur plusieurs décennies) n'ont mesuré **aucune différence statistique reproductible** de germination ou de rendement entre jours « favorables » et « défavorables ».
+
+:::retenir La vraie horloge qui commande vos semis
+La réussite d'un semis dépend à 99 % de **quatre paramètres mesurables** : la température du sol, son état ressuyé, la qualité du contact graine-terre (plombage) et la météo des 7 jours suivants. Mieux vaut semer un « mauvais jour lunaire » dans une terre chaude et ressuyée avant une pluie douce que d'attendre une semaine sous un déluge !
+:::
+
+## 2. Purins d'ortie, consoude et prêle : ni magie, ni eau claire
+
+Les **extraits fermentés** (souvent appelés « purins ») suscitent deux excès inverses : certains les présentent comme des potions capables de tout guérir, d'autres affirment qu'ils ne servent à rien. La chimie remet les choses à leur juste place.
+
+{{figure:purins-plantes-jardin.webp|Planche 1 — Trois plantes sauvages classiques des extraits fermentés (ortie riche en azote, consoude riche en potassium, prêle riche en silice) à côté d'un seau de macération, d'un bâton de brassage, d'un tamis fin et d'un bocal d'extrait ambré filtré.|Illustration aquarelle botanique d'ortie, de consoude officinale et de prêle des champs avec un seau de macération, une passoire et un bocal d'infusion ambrée}}
+
+| Préparation | Composition chimique réelle | Usage prouvé & réaliste | Mythe à oublier |
+| :--- | :--- | :--- | :--- |
+| **Extrait fermenté d'ortie** (1 kg / 10 L, 7–14 j, dilué à 10 %) | Azote soluble doux, fer, oligo-éléments | Léger **coup de fouet nutritif** au pied de plants jeunes (choux, tomates, feuilles) | Ne « guérit » pas le mildiou ni une invasion massive de pucerons |
+| **Extrait fermenté de consoude** (dilué à 10 %) | Riche en **potassium (K⁺)** et allantoïne | Soutien à la floraison et fructification (tomates, courges, pommes de terre) | Ne remplace pas un sol riche en humus et compost mûr |
+| **Décoction de prêle** (bouillie 20 min, diluée à 10 %) | Riche en **silice soluble** | Effet **éliciteur** préventif léger (renforce la cuticule des feuilles) | Inefficace une fois le mildiou ou l'oïdium installé |
+
+:::attention Attention à la fermentation anaérobie (pourriture) !
+Un bon extrait fermenté doit être brassé chaque jour et filtré dès que les fines bulles de fermentation s'arrêtent (odeur herbacée forte, pas d'égout). S'il sent l'œuf pourri (putréfaction anaérobie), jetez-le au compost : il contient des composés toxiques qui brûlent les jeunes racines.
+:::
+
+## 3. Marc de café, coquilles d'œufs et bicarbonate : le tri rapide
+
+- **Marc de café** : contrairement au mythe, le marc frais n'est pas un engrais miracle ni un répulsif anti-limaces fiable (les limaces rampent très bien dessus dès qu'il pleut). Pire : en couche épaisse directement sur la terre, il contient de la **caféine allélopathique** qui freine la germination des semis ! **Le bon geste** : jetez-le dans le tas de compost (excellent apport azoté C/N ≈ 20 pour les vers de terre).
+- **Coquilles d'œufs broyées contre le « cul noir » ou les limaces** : le carbonate de calcium des coquilles met **des années** à se dissoudre dans le sol (aucun effet sur le cul noir de l'été, qui vient de l'arrosage irrégulier), et les limaces glissent sur leur mucus sans se couper dessus. Au compost broyées très finement, elles apportent simplement un peu de calcium à long terme.
+- **Bicarbonate de soude contre l'oïdium** : son pH alcalin perturbe temporairement les spores de surface de l'oïdium, mais à trop forte dose (ou sans rinçage) il peut brûler le feuillage et accumuler du **sodium (Na⁺)** nuisible à la structure argileuse du sol. Privilégiez toujours le paillage et l'arrosage régulier au pied.
+
+## 4. Buttes hautes & lasagnes vs planches permanentes plates
+
+Les grandes buttes en dôme (type *Hügelkultur* avec troncs enfouis) sont devenues très populaires. Sont-elles adaptées à tous les jardins ? La physique de l'évaporation répond clairement :
+
+{{figure:essai-comparatif-planches.webp|Planche 2 — Coupe comparée sous le soleil d'été : à gauche, une planche permanente plate de 80 cm sous paillis garde une humidité profonde et homogène pour les racines ; à droite, une haute butte pentue expose une grande surface au vent et au soleil, séchant rapidement sur ses flancs.|Illustration aquarelle en coupe comparant une planche plate paillée humide et une haute butte de terre sèche et craquelée}}
+
+- **Quand une petite butte (15–20 cm) est utile** : uniquement dans un **sol argileux gorgé d'eau en hiver** (fond de vallée humide, marais) où les racines risquent l'asphyxie.
+- **Pourquoi les hautes buttes (50–80 cm) déçoivent souvent** : elles augmentent la surface exposée au soleil et au vent, **assèchent la terre beaucoup plus vite en été**, compliquent l'arrosage (l'eau ruisselle sur les pentes) et demandent un travail colossal au montage. En climat sec ou méditerranéen, les planches plates — voire légèrement creusées — gagnent haut la main !
+
+{{svg:mythes-vs-science}}
+
+## 5. La méthode de la « demi-planche témoin »
+
+Vous voulez savoir si une technique (nouveau paillis, extrait de consoude, variété, voile d'ombrage) fonctionne vraiment **chez vous** ? Faites comme les agronomes :
+1. Appliquez le changement sur **la moitié d'une même planche** (même sol, même soleil, même date de semis, même variété).
+2. Laissez l'autre moitié **sans changement** (le *témoin*).
+3. Notez dans votre [carnet de bord](/carnet) la date de levée, la vigueur et le poids récolté sur les deux moitiés.
+
+En une seule saison, vos propres yeux et votre balance remplacent mille rumeurs !
+
+## Atelier pratique : 6 affirmations de jardinage — Science ou Mythe ?
+
+Passez six idées reçues célèbres au crible de la biologie et de la physique du sol :
+
+{{widget:atelier-mythes|Atelier esprit critique : 6 affirmations — Science ou Mythe ?}}

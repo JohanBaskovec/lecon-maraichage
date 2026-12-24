@@ -1,9 +1,51 @@
 const STORAGE_KEY = "maraichage_local_progress_v1";
 const GARDEN_PROFILE_KEY = "maraichage_garden_profile_v1";
 const GARDEN_DIRTY_KEY = "maraichage_garden_dirty_v1";
+const GARDEN_LOGS_KEY = "maraichage_garden_logs_v1";
+const SRS_KEY = "maraichage_srs_mastered_v1";
 
 export function isAuthenticated() {
   return document.body.dataset.authenticated === "true";
+}
+
+export function loadGardenLogsLocal() {
+  try {
+    const raw = localStorage.getItem(GARDEN_LOGS_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+export function saveGardenLogsLocal(logs) {
+  try {
+    localStorage.setItem(GARDEN_LOGS_KEY, JSON.stringify(Array.isArray(logs) ? logs : []));
+  } catch {}
+}
+
+export function loadMasteredQuestionsLocal() {
+  try {
+    const raw = localStorage.getItem(SRS_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+export function recordRevisionAnswerLocal(chapterSlug, questionId, correct) {
+  const key = `${chapterSlug}::${questionId}`;
+  const set = new Set(loadMasteredQuestionsLocal());
+  if (correct) set.add(key);
+  else set.delete(key);
+  const arr = Array.from(set);
+  try {
+    localStorage.setItem(SRS_KEY, JSON.stringify(arr));
+  } catch {}
+  return arr;
 }
 
 export function loadGardenProfileLocal() {
@@ -134,7 +176,8 @@ export function hasLocalProgress() {
   return (
     p.read_chapters.length > 0 ||
     p.completed_exercises.length > 0 ||
-    Object.keys(p.quizzes).length > 0
+    Object.keys(p.quizzes).length > 0 ||
+    loadMasteredQuestionsLocal().length > 0
   );
 }
 
@@ -155,12 +198,14 @@ export function buildSyncPayload() {
     read_chapters: p.read_chapters,
     completed_exercises: p.completed_exercises,
     quizzes,
+    mastered_questions: loadMasteredQuestionsLocal(),
   };
 }
 
 export function clearLocalProgress() {
   try {
     localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem(SRS_KEY);
   } catch {}
 }
 
@@ -467,7 +512,9 @@ function initChapterReadingUX() {
 }
 
 function initLightbox() {
-  const figures = document.querySelectorAll(".plate-figure img, .diagram-figure svg.edu-svg");
+  const figures = document.querySelectorAll(
+    ".plate-figure img, .diagram-figure svg.edu-svg, .crop-card-thumb img, .diag-card-thumb img"
+  );
   if (figures.length === 0) return;
 
   const modal = document.createElement("div");
@@ -587,6 +634,7 @@ function initAnonymousDashboard() {
   const local = loadLocalProgress();
   const readSet = new Set(local.read_chapters);
   const exSet = new Set(local.completed_exercises);
+  const masteredSet = new Set(loadMasteredQuestionsLocal());
 
   let readCount = 0;
   let exDoneTotal = 0;
@@ -633,6 +681,7 @@ function initAnonymousDashboard() {
     if (q && Array.isArray(q.last_missed_ids) && q.last_missed_ids.length > 0) {
       const qMap = new Map(ch.questions.map((item) => [item.id, item]));
       for (const missedId of q.last_missed_ids) {
+        if (masteredSet.has(`${ch.slug}::${missedId}`)) continue;
         const info = qMap.get(missedId);
         if (info) {
           missedCards.push({
@@ -730,6 +779,7 @@ function initAuthForms() {
       submitBtn.disabled = true;
 
       try {
+        const localLogs = loadGardenLogsLocal();
         const res = await fetch("/api/v1/auth/register", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -739,6 +789,7 @@ function initAuthForms() {
             password,
             local_progress: hasLocalProgress() ? buildSyncPayload() : null,
             garden_profile: hasLocalGardenProfile() ? loadGardenProfileLocal() : null,
+            garden_logs: localLogs.length > 0 ? localLogs : null,
           }),
         });
         const body = await res.json().catch(() => ({}));
@@ -748,6 +799,7 @@ function initAuthForms() {
         }
         if (body.synced !== false) {
           clearLocalProgress();
+          saveGardenLogsLocal([]);
           try {
             localStorage.removeItem(GARDEN_DIRTY_KEY);
           } catch {}
@@ -769,6 +821,7 @@ function initAuthForms() {
       submitBtn.disabled = true;
 
       try {
+        const localLogs = loadGardenLogsLocal();
         const res = await fetch("/api/v1/auth/login", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -777,6 +830,7 @@ function initAuthForms() {
             password,
             local_progress: hasLocalProgress() ? buildSyncPayload() : null,
             garden_profile: hasLocalGardenProfile() ? loadGardenProfileLocal() : null,
+            garden_logs: localLogs.length > 0 ? localLogs : null,
           }),
         });
         const body = await res.json().catch(() => ({}));
@@ -786,6 +840,7 @@ function initAuthForms() {
         }
         if (body.synced !== false) {
           clearLocalProgress();
+          saveGardenLogsLocal([]);
           try {
             localStorage.removeItem(GARDEN_DIRTY_KEY);
           } catch {}
@@ -1055,17 +1110,12 @@ document.addEventListener("DOMContentLoaded", () => {
   initAutoSync();
   initServiceWorker();
 
-  import("./features.js")
+  import("./search.js")
     .then((mod) => {
+      mod.initReadingPreferences();
       mod.initGlobalSearch();
       mod.initInlineGlossaryTooltips();
-      mod.initCropsDirectory();
-      mod.initSheetsClimate();
-      mod.initGardenProfileDashboard();
-      mod.initBedCalculator();
-      mod.initExpressReview();
-      mod.initDiagnosticTree();
-      mod.initCarnetBackup();
+      mod.initChapterGardenHint();
     })
     .catch(() => {});
 });

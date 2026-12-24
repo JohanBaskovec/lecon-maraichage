@@ -158,12 +158,18 @@ async fn security_headers(req: Request, next: Next) -> Response {
         header::REFERRER_POLICY,
         HeaderValue::from_static("strict-origin-when-cross-origin"),
     );
-    headers.insert(
-        header::CONTENT_SECURITY_POLICY,
-        HeaderValue::from_static(
-            "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
-        ),
-    );
+    let csp_val = {
+        static CSP: std::sync::OnceLock<HeaderValue> = std::sync::OnceLock::new();
+        CSP.get_or_init(|| {
+            let hash = crate::assets::import_map_csp_hash();
+            let policy = format!(
+                "default-src 'self'; script-src 'self' {hash}; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+            );
+            HeaderValue::from_str(&policy).expect("valid CSP header")
+        })
+        .clone()
+    };
+    headers.insert(header::CONTENT_SECURITY_POLICY, csp_val);
 
     if is_api {
         headers.insert(header::CACHE_CONTROL, HeaderValue::from_static("no-store"));
@@ -193,6 +199,7 @@ pub fn build_router(state: AppState) -> Router {
         // HTML pages
         .route("/", get(routes::pages::index))
         .route("/cours/{slug}", get(routes::pages::chapter))
+        .route("/ce-mois", get(routes::pages::agenda))
         .route("/glossaire", get(routes::pages::glossary))
         .route("/legumes", get(routes::pages::crops))
         .route("/diagnostic", get(routes::pages::diagnostic))
@@ -212,6 +219,7 @@ pub fn build_router(state: AppState) -> Router {
         .route("/api/v1/auth/login", post(routes::api::login))
         .route("/api/v1/auth/logout", post(routes::api::logout))
         .route("/api/v1/auth/me", get(routes::api::me))
+        .route("/api/v1/progress", get(routes::api::get_progress))
         .route("/api/v1/account/profile", post(routes::api::update_profile))
         .route(
             "/api/v1/account/password",
@@ -227,6 +235,14 @@ pub fn build_router(state: AppState) -> Router {
             post(routes::api::submit_quiz_attempt),
         )
         .route(
+            "/api/v1/quizzes/{slug}/submit",
+            post(routes::api::grade_quiz_submission),
+        )
+        .route(
+            "/api/v1/revision/answer",
+            post(routes::api::record_revision_answer),
+        )
+        .route(
             "/api/v1/exercises/{id}/complete",
             post(routes::api::complete_exercise),
         )
@@ -235,7 +251,15 @@ pub fn build_router(state: AppState) -> Router {
             "/api/v1/garden/profile",
             get(routes::api::get_garden_profile).post(routes::api::save_garden_profile),
         )
-        // Embedded static assets (CSS, JS, WebP illustrations, WOFF2 fonts)
+        .route(
+            "/api/v1/garden/logs",
+            get(routes::api::list_garden_logs).post(routes::api::create_garden_log),
+        )
+        .route(
+            "/api/v1/garden/logs/{id}",
+            delete(routes::api::delete_garden_log),
+        )
+        // Embedded static assets (CSS, JS, WebP illustrations, WOFF2 fonts, PNG icons)
         .route("/favicon.ico", get(assets::serve_favicon))
         .route("/static/{*path}", get(assets::serve_static))
         .fallback(routes::pages::not_found)

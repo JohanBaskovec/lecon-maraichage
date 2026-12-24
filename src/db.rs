@@ -1,8 +1,9 @@
 use crate::content::CourseCatalog;
-use rusqlite::{params, Connection, OptionalExtension};
+use rusqlite::{params, Connection, OpenFlags, OptionalExtension};
 use serde::{Deserialize, Serialize};
 use std::collections::{HashMap, HashSet};
 use std::path::Path;
+use std::sync::atomic::{AtomicUsize, Ordering};
 use std::sync::{Arc, Mutex};
 use time::format_description::well_known::Rfc3339;
 use time::{Duration, OffsetDateTime};
@@ -10,6 +11,8 @@ use time::{Duration, OffsetDateTime};
 #[derive(Clone)]
 pub struct Db {
     conn: Arc<Mutex<Connection>>,
+    read_conns: Arc<Vec<Arc<Mutex<Connection>>>>,
+    read_idx: Arc<AtomicUsize>,
 }
 
 #[derive(Debug)]
@@ -37,11 +40,22 @@ pub struct QuizSummary {
     pub last_attempt_at: String,
 }
 
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct SrsItem {
+    pub chapter_slug: String,
+    pub question_id: String,
+    pub status: String,
+    pub streak: i64,
+    pub next_review_at: String,
+}
+
 #[derive(Debug, Clone, Default, Serialize)]
 pub struct UserProgress {
     pub read_chapters: Vec<String>,
     pub completed_exercises: Vec<String>,
     pub quizzes: HashMap<String, QuizSummary>,
+    pub mastered_questions: Vec<String>,
+    pub srs_items: Vec<SrsItem>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -77,6 +91,31 @@ pub struct GardenProfile {
     pub updated_at: String,
 }
 
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct GardenLog {
+    pub id: i64,
+    pub log_date: String,
+    pub bed_number: i64,
+    pub crop_slug: String,
+    pub action_kind: String,
+    pub note: String,
+    pub created_at: String,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+pub struct CreateGardenLog {
+    #[serde(default)]
+    pub log_date: String,
+    #[serde(default)]
+    pub bed_number: i64,
+    #[serde(default)]
+    pub crop_slug: String,
+    #[serde(default)]
+    pub action_kind: String,
+    #[serde(default)]
+    pub note: String,
+}
+
 #[derive(Debug, Clone, Default, Deserialize)]
 pub struct SyncPayload {
     #[serde(default)]
@@ -85,6 +124,8 @@ pub struct SyncPayload {
     pub completed_exercises: Vec<String>,
     #[serde(default)]
     pub quizzes: Vec<SyncQuizEntry>,
+    #[serde(default)]
+    pub mastered_questions: Vec<String>,
 }
 
 pub fn now_iso() -> String {
@@ -100,6 +141,8 @@ const MAX_DETAILS_JSON_BYTES: usize = 512;
 const MAX_QUIZ_ATTEMPTS_PER_CHAPTER: i64 = 100;
 const MAX_PROFILE_JSON_BYTES: usize = 4096;
 const MAX_PROFILE_NOTES_BYTES: usize = 2048;
+const MAX_GARDEN_LOGS_PER_USER: i64 = 500;
+const READ_POOL_SIZE: usize = 3;
 
 impl Db {
     pub fn open(path: &Path) -> Result<Self, String> {
@@ -109,23 +152,49 @@ impl Db {
                     .map_err(|e| format!("Impossible de créer {}: {e}", parent.display()))?;
             }
         }
-        let conn = Connection::open(path)
+        let write_conn = Connection::open(path)
             .map_err(|e| format!("Impossible d'ouvrir SQLite {}: {e}", path.display()))?;
-        let db = Self {
-            conn: Arc::new(Mutex::new(conn)),
+        let conn = Arc::new(Mutex::new(write_conn));
+        let mut db = Self {
+            conn: conn.clone(),
+            read_conns: Arc::new(vec![conn]),
+            read_idx: Arc::new(AtomicUsize::new(0)),
         };
         db.init()?;
+
+        // In WAL mode, dedicate lightweight read-only connections so concurrent GETs never block on POST writes.
+        let mut readers = Vec::with_capacity(READ_POOL_SIZE);
+        for _ in 0..READ_POOL_SIZE {
+            if let Ok(rconn) = Connection::open_with_flags(
+                path,
+                OpenFlags::SQLITE_OPEN_READ_ONLY | OpenFlags::SQLITE_OPEN_NO_MUTEX,
+            ) {
+                let _ = rconn.execute_batch("PRAGMA busy_timeout = 5000; PRAGMA query_only = ON;");
+                readers.push(Arc::new(Mutex::new(rconn)));
+            }
+        }
+        if !readers.is_empty() {
+            db.read_conns = Arc::new(readers);
+        }
         Ok(db)
     }
 
     pub fn open_in_memory() -> Result<Self, String> {
         let conn = Connection::open_in_memory()
             .map_err(|e| format!("Impossible d'ouvrir SQLite en mémoire: {e}"))?;
+        let shared = Arc::new(Mutex::new(conn));
         let db = Self {
-            conn: Arc::new(Mutex::new(conn)),
+            conn: shared.clone(),
+            read_conns: Arc::new(vec![shared]),
+            read_idx: Arc::new(AtomicUsize::new(0)),
         };
         db.init()?;
         Ok(db)
+    }
+
+    fn read_conn(&self) -> &Arc<Mutex<Connection>> {
+        let idx = self.read_idx.fetch_add(1, Ordering::Relaxed) % self.read_conns.len();
+        &self.read_conns[idx]
     }
 
     fn init(&self) -> Result<(), String> {
@@ -224,6 +293,41 @@ impl Db {
             tx.commit().map_err(|e| e.to_string())?;
         }
 
+        if current_version < 3 {
+            let tx = conn.transaction().map_err(|e| e.to_string())?;
+            tx.execute_batch(
+                "
+                CREATE TABLE IF NOT EXISTS garden_logs (
+                    id          INTEGER PRIMARY KEY AUTOINCREMENT,
+                    user_id     INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                    log_date    TEXT NOT NULL,
+                    bed_number  INTEGER NOT NULL DEFAULT 1,
+                    crop_slug   TEXT NOT NULL DEFAULT '',
+                    action_kind TEXT NOT NULL DEFAULT 'observation',
+                    note        TEXT NOT NULL DEFAULT '',
+                    created_at  TEXT NOT NULL
+                );
+                CREATE INDEX IF NOT EXISTS idx_garden_logs_user_date
+                    ON garden_logs(user_id, log_date DESC, id DESC);
+
+                CREATE TABLE IF NOT EXISTS revision_mastery (
+                    user_id        INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                    chapter_slug   TEXT NOT NULL,
+                    question_id    TEXT NOT NULL,
+                    status         TEXT NOT NULL DEFAULT 'review',
+                    streak         INTEGER NOT NULL DEFAULT 0,
+                    next_review_at TEXT NOT NULL,
+                    updated_at     TEXT NOT NULL,
+                    PRIMARY KEY (user_id, chapter_slug, question_id)
+                );
+
+                PRAGMA user_version = 3;
+                ",
+            )
+            .map_err(|e| format!("Erreur migration SQLite v3: {e}"))?;
+            tx.commit().map_err(|e| e.to_string())?;
+        }
+
         Ok(())
     }
 
@@ -239,7 +343,7 @@ impl Db {
     }
 
     pub fn health_check(&self) -> Result<(), String> {
-        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let conn = self.read_conn().lock().map_err(|e| e.to_string())?;
         let ok: i64 = conn
             .query_row("SELECT 1", [], |row| row.get(0))
             .map_err(|e| e.to_string())?;
@@ -302,7 +406,7 @@ impl Db {
     }
 
     pub fn find_user_for_login(&self, username: &str) -> Result<Option<(User, String)>, String> {
-        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let conn = self.read_conn().lock().map_err(|e| e.to_string())?;
         conn.query_row(
             "SELECT id, username, display_name, created_at, password_hash
              FROM users WHERE username = ?1",
@@ -358,7 +462,7 @@ impl Db {
     }
 
     pub fn find_user_by_session(&self, token_hash: &str) -> Result<Option<User>, String> {
-        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let conn = self.read_conn().lock().map_err(|e| e.to_string())?;
         let now = now_iso();
         let user = conn
             .query_row(
@@ -747,6 +851,30 @@ impl Db {
             }
         }
 
+        for key in payload.mastered_questions.iter().take(MAX_SYNC_ITEMS) {
+            if let Some((slug, qid)) = key.split_once("::") {
+                if catalog.valid_chapters.contains(slug) && !qid.is_empty() && qid.len() <= 64 {
+                    let next_rev = (OffsetDateTime::now_utc() + Duration::days(7))
+                        .replace_nanosecond(0)
+                        .unwrap_or_else(|_| OffsetDateTime::now_utc())
+                        .format(&Rfc3339)
+                        .unwrap_or_else(|_| now.clone());
+                    tx.execute(
+                        "INSERT INTO revision_mastery
+                            (user_id, chapter_slug, question_id, status, streak, next_review_at, updated_at)
+                         VALUES (?1, ?2, ?3, 'mastered', 1, ?4, ?5)
+                         ON CONFLICT(user_id, chapter_slug, question_id) DO UPDATE SET
+                            status = 'mastered',
+                            streak = MAX(revision_mastery.streak, 1),
+                            next_review_at = excluded.next_review_at,
+                            updated_at = excluded.updated_at",
+                        params![user_id, slug, qid, next_rev, now],
+                    )
+                    .map_err(|e| e.to_string())?;
+                }
+            }
+        }
+
         tx.commit().map_err(|e| e.to_string())?;
         Ok(())
     }
@@ -762,7 +890,7 @@ impl Db {
     }
 
     pub fn get_user_progress(&self, user_id: i64) -> Result<UserProgress, String> {
-        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let conn = self.read_conn().lock().map_err(|e| e.to_string())?;
 
         let mut read_chapters = Vec::new();
         {
@@ -844,10 +972,43 @@ impl Db {
             }
         }
 
+        let mut mastered_questions = Vec::new();
+        let mut srs_items = Vec::new();
+        {
+            let mut stmt = conn
+                .prepare(
+                    "SELECT chapter_slug, question_id, status, streak, next_review_at
+                     FROM revision_mastery
+                     WHERE user_id = ?1
+                     ORDER BY next_review_at ASC",
+                )
+                .map_err(|e| e.to_string())?;
+            let rows = stmt
+                .query_map(params![user_id], |row| {
+                    Ok(SrsItem {
+                        chapter_slug: row.get(0)?,
+                        question_id: row.get(1)?,
+                        status: row.get(2)?,
+                        streak: row.get(3)?,
+                        next_review_at: row.get(4)?,
+                    })
+                })
+                .map_err(|e| e.to_string())?;
+            for r in rows {
+                let item = r.map_err(|e| e.to_string())?;
+                if item.status == "mastered" {
+                    mastered_questions.push(format!("{}::{}", item.chapter_slug, item.question_id));
+                }
+                srs_items.push(item);
+            }
+        }
+
         Ok(UserProgress {
             read_chapters,
             completed_exercises,
             quizzes,
+            mastered_questions,
+            srs_items,
         })
     }
 
@@ -856,7 +1017,7 @@ impl Db {
     }
 
     pub fn get_garden_profile(&self, user_id: i64) -> Result<GardenProfile, String> {
-        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let conn = self.read_conn().lock().map_err(|e| e.to_string())?;
         let found = conn
             .query_row(
                 "SELECT soil_type, climate_zone, bed_count, bed_length_m,
@@ -1042,6 +1203,287 @@ impl Db {
         incoming: GardenProfile,
     ) -> Result<GardenProfile, String> {
         self.run(move |db| db.merge_garden_profile(user_id, &incoming))
+            .await
+    }
+
+    /// Records a single Express Review / SRS answer and computes the next spaced-repetition interval (1d -> 3d -> 7d -> 21d).
+    pub fn record_revision_result(
+        &self,
+        user_id: i64,
+        chapter_slug: &str,
+        question_id: &str,
+        correct: bool,
+    ) -> Result<SrsItem, String> {
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let prev_streak: i64 = conn
+            .query_row(
+                "SELECT streak FROM revision_mastery
+                 WHERE user_id = ?1 AND chapter_slug = ?2 AND question_id = ?3",
+                params![user_id, chapter_slug, question_id],
+                |r| r.get(0),
+            )
+            .optional()
+            .map_err(|e| e.to_string())?
+            .unwrap_or(0);
+
+        let (status, streak, days_ahead) = if correct {
+            let next_streak = (prev_streak + 1).min(10);
+            let days = match next_streak {
+                1 => 3,
+                2 => 7,
+                3 => 14,
+                _ => 21,
+            };
+            ("mastered", next_streak, days)
+        } else {
+            ("review", 0, 1)
+        };
+
+        let now_dt = OffsetDateTime::now_utc()
+            .replace_nanosecond(0)
+            .unwrap_or_else(|_| OffsetDateTime::now_utc());
+        let updated_at = now_dt
+            .format(&Rfc3339)
+            .unwrap_or_else(|_| "2026-01-01T00:00:00Z".into());
+        let next_review_at = (now_dt + Duration::days(days_ahead))
+            .format(&Rfc3339)
+            .unwrap_or_else(|_| updated_at.clone());
+
+        conn.execute(
+            "INSERT INTO revision_mastery
+                (user_id, chapter_slug, question_id, status, streak, next_review_at, updated_at)
+             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)
+             ON CONFLICT(user_id, chapter_slug, question_id) DO UPDATE SET
+                status = excluded.status,
+                streak = excluded.streak,
+                next_review_at = excluded.next_review_at,
+                updated_at = excluded.updated_at",
+            params![
+                user_id,
+                chapter_slug,
+                question_id,
+                status,
+                streak,
+                next_review_at,
+                updated_at
+            ],
+        )
+        .map_err(|e| e.to_string())?;
+
+        Ok(SrsItem {
+            chapter_slug: chapter_slug.to_string(),
+            question_id: question_id.to_string(),
+            status: status.to_string(),
+            streak,
+            next_review_at,
+        })
+    }
+
+    pub async fn record_revision_result_async(
+        &self,
+        user_id: i64,
+        chapter_slug: String,
+        question_id: String,
+        correct: bool,
+    ) -> Result<SrsItem, String> {
+        self.run(move |db| db.record_revision_result(user_id, &chapter_slug, &question_id, correct))
+            .await
+    }
+
+    pub fn list_garden_logs(&self, user_id: i64) -> Result<Vec<GardenLog>, String> {
+        let conn = self.read_conn().lock().map_err(|e| e.to_string())?;
+        let mut stmt = conn
+            .prepare(
+                "SELECT id, log_date, bed_number, crop_slug, action_kind, note, created_at
+                 FROM garden_logs
+                 WHERE user_id = ?1
+                 ORDER BY log_date DESC, id DESC
+                 LIMIT ?2",
+            )
+            .map_err(|e| e.to_string())?;
+        let rows = stmt
+            .query_map(params![user_id, MAX_GARDEN_LOGS_PER_USER], |row| {
+                Ok(GardenLog {
+                    id: row.get(0)?,
+                    log_date: row.get(1)?,
+                    bed_number: row.get(2)?,
+                    crop_slug: row.get(3)?,
+                    action_kind: row.get(4)?,
+                    note: row.get(5)?,
+                    created_at: row.get(6)?,
+                })
+            })
+            .map_err(|e| e.to_string())?;
+        let mut out = Vec::new();
+        for r in rows {
+            out.push(r.map_err(|e| e.to_string())?);
+        }
+        Ok(out)
+    }
+
+    pub async fn list_garden_logs_async(&self, user_id: i64) -> Result<Vec<GardenLog>, String> {
+        self.run(move |db| db.list_garden_logs(user_id)).await
+    }
+
+    fn sanitize_garden_log(input: &CreateGardenLog) -> (String, i64, String, String, String) {
+        let raw_date = input.log_date.trim();
+        let valid_date = raw_date.len() == 10
+            && raw_date.as_bytes()[4] == b'-'
+            && raw_date.as_bytes()[7] == b'-'
+            && raw_date
+                .bytes()
+                .enumerate()
+                .all(|(i, b)| i == 4 || i == 7 || b.is_ascii_digit());
+        let log_date = if valid_date {
+            raw_date.to_string()
+        } else {
+            now_iso().chars().take(10).collect()
+        };
+        let bed_number = input.bed_number.clamp(0, 50);
+        let crop_slug: String = input
+            .crop_slug
+            .trim()
+            .chars()
+            .filter(|c| c.is_ascii_alphanumeric() || *c == '-' || *c == '_')
+            .take(64)
+            .collect();
+        let action_kind = match input.action_kind.trim() {
+            "semis" | "plantation" | "paillage" | "arrosage" | "recolte" | "soin"
+            | "observation" => input.action_kind.trim().to_string(),
+            _ => "observation".to_string(),
+        };
+        let note: String = input.note.trim().chars().take(400).collect();
+        (log_date, bed_number, crop_slug, action_kind, note)
+    }
+
+    pub fn create_garden_log(
+        &self,
+        user_id: i64,
+        input: &CreateGardenLog,
+    ) -> Result<GardenLog, String> {
+        let (log_date, bed_number, crop_slug, action_kind, note) = Self::sanitize_garden_log(input);
+        let created_at = now_iso();
+        let mut conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let tx = conn.transaction().map_err(|e| e.to_string())?;
+        tx.execute(
+            "INSERT INTO garden_logs
+                (user_id, log_date, bed_number, crop_slug, action_kind, note, created_at)
+             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)",
+            params![
+                user_id,
+                log_date,
+                bed_number,
+                crop_slug,
+                action_kind,
+                note,
+                created_at
+            ],
+        )
+        .map_err(|e| e.to_string())?;
+        let id = tx.last_insert_rowid();
+
+        // Keep log history bounded per user.
+        tx.execute(
+            "DELETE FROM garden_logs
+             WHERE user_id = ?1
+               AND id NOT IN (
+                 SELECT id FROM garden_logs
+                 WHERE user_id = ?1
+                 ORDER BY log_date DESC, id DESC
+                 LIMIT ?2
+               )",
+            params![user_id, MAX_GARDEN_LOGS_PER_USER],
+        )
+        .map_err(|e| e.to_string())?;
+        tx.commit().map_err(|e| e.to_string())?;
+
+        Ok(GardenLog {
+            id,
+            log_date,
+            bed_number,
+            crop_slug,
+            action_kind,
+            note,
+            created_at,
+        })
+    }
+
+    pub async fn create_garden_log_async(
+        &self,
+        user_id: i64,
+        input: CreateGardenLog,
+    ) -> Result<GardenLog, String> {
+        self.run(move |db| db.create_garden_log(user_id, &input))
+            .await
+    }
+
+    pub fn delete_garden_log(&self, user_id: i64, log_id: i64) -> Result<bool, String> {
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let changed = conn
+            .execute(
+                "DELETE FROM garden_logs WHERE id = ?1 AND user_id = ?2",
+                params![log_id, user_id],
+            )
+            .map_err(|e| e.to_string())?;
+        Ok(changed > 0)
+    }
+
+    pub async fn delete_garden_log_async(&self, user_id: i64, log_id: i64) -> Result<bool, String> {
+        self.run(move |db| db.delete_garden_log(user_id, log_id))
+            .await
+    }
+
+    pub fn merge_garden_logs(&self, user_id: i64, logs: &[CreateGardenLog]) -> Result<(), String> {
+        if logs.is_empty() {
+            return Ok(());
+        }
+        let mut conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let tx = conn.transaction().map_err(|e| e.to_string())?;
+        let created_at = now_iso();
+
+        for item in logs.iter().take(128) {
+            let (log_date, bed_number, crop_slug, action_kind, note) =
+                Self::sanitize_garden_log(item);
+            if note.is_empty() && crop_slug.is_empty() {
+                continue;
+            }
+            let exists: i64 = tx
+                .query_row(
+                    "SELECT COUNT(*) FROM garden_logs
+                     WHERE user_id = ?1 AND log_date = ?2 AND bed_number = ?3
+                       AND crop_slug = ?4 AND action_kind = ?5 AND note = ?6",
+                    params![user_id, log_date, bed_number, crop_slug, action_kind, note],
+                    |r| r.get(0),
+                )
+                .unwrap_or(0);
+            if exists == 0 {
+                tx.execute(
+                    "INSERT INTO garden_logs
+                        (user_id, log_date, bed_number, crop_slug, action_kind, note, created_at)
+                     VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)",
+                    params![
+                        user_id,
+                        log_date,
+                        bed_number,
+                        crop_slug,
+                        action_kind,
+                        note,
+                        created_at
+                    ],
+                )
+                .map_err(|e| e.to_string())?;
+            }
+        }
+        tx.commit().map_err(|e| e.to_string())?;
+        Ok(())
+    }
+
+    pub async fn merge_garden_logs_async(
+        &self,
+        user_id: i64,
+        logs: Vec<CreateGardenLog>,
+    ) -> Result<(), String> {
+        self.run(move |db| db.merge_garden_logs(user_id, &logs))
             .await
     }
 }

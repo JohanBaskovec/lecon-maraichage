@@ -1,4 +1,4 @@
-use crate::assets::{asset_exists, webp_dimensions};
+use crate::assets::{asset_exists, asset_url, webp_dimensions};
 use crate::diagrams::render_svg;
 use include_dir::{include_dir, Dir};
 use pulldown_cmark::{html, Options, Parser};
@@ -94,6 +94,8 @@ pub struct CropEntry {
     pub category: String,
     pub difficulty: String,
     pub mode: String,
+    #[serde(default)]
+    pub image: String,
     pub sow_months: Vec<u8>,
     pub plant_months: Vec<u8>,
     pub harvest_months: Vec<u8>,
@@ -137,6 +139,12 @@ pub struct DiagnosticCategory {
 pub struct DiagnosticCase {
     pub id: String,
     pub category: String,
+    #[serde(default)]
+    pub plants: Vec<String>,
+    #[serde(default)]
+    pub image: String,
+    #[serde(default)]
+    pub quick_check: String,
     pub symptom: String,
     pub kind: String,
     pub kind_label: String,
@@ -146,6 +154,43 @@ pub struct DiagnosticCase {
     pub prevention: String,
     pub chapter_slug: String,
     pub chapter_number: String,
+}
+
+#[derive(Debug, Clone, Deserialize)]
+struct CalendarManifest {
+    pub months: Vec<MonthGuide>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct MonthGuide {
+    pub number: u8,
+    pub name: String,
+    pub season: String,
+    pub headline: String,
+    pub summary: String,
+    pub tasks: Vec<String>,
+    pub chapter_slug: String,
+    pub chapter_number: String,
+}
+
+#[derive(Debug, Clone, Deserialize)]
+struct SheetsManifest {
+    pub sheets: Vec<MemoSheet>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct MemoSheet {
+    pub number: usize,
+    pub id: String,
+    pub title: String,
+    pub search_summary: String,
+    pub kind: String,
+    #[serde(default)]
+    pub columns: Vec<String>,
+    #[serde(default)]
+    pub rows: Vec<Vec<String>>,
+    pub tip_label: String,
+    pub tip: String,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -161,6 +206,8 @@ pub enum QuizQuestion {
     Choice {
         id: String,
         prompt: String,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        image: Option<String>,
         options: Vec<String>,
         correct_index: usize,
         explanation: String,
@@ -168,12 +215,16 @@ pub enum QuizQuestion {
     Boolean {
         id: String,
         prompt: String,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        image: Option<String>,
         answer: bool,
         explanation: String,
     },
     Order {
         id: String,
         prompt: String,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        image: Option<String>,
         /// Correct order of steps from first to last.
         steps: Vec<String>,
         explanation: String,
@@ -202,6 +253,37 @@ impl QuizQuestion {
             QuizQuestion::Choice { explanation, .. }
             | QuizQuestion::Boolean { explanation, .. }
             | QuizQuestion::Order { explanation, .. } => explanation,
+        }
+    }
+
+    pub fn image(&self) -> Option<&str> {
+        match self {
+            QuizQuestion::Choice { image, .. }
+            | QuizQuestion::Boolean { image, .. }
+            | QuizQuestion::Order { image, .. } => image.as_deref(),
+        }
+    }
+
+    /// Authoritative server-side grading for a single submitted answer JSON value.
+    pub fn grade(&self, answer: &serde_json::Value) -> bool {
+        match self {
+            QuizQuestion::Choice { correct_index, .. } => answer
+                .as_u64()
+                .map(|v| v as usize == *correct_index)
+                .unwrap_or(false),
+            QuizQuestion::Boolean {
+                answer: expected, ..
+            } => answer.as_bool().map(|v| v == *expected).unwrap_or(false),
+            QuizQuestion::Order { steps, .. } => answer
+                .as_array()
+                .map(|arr| {
+                    arr.len() == steps.len()
+                        && arr
+                            .iter()
+                            .enumerate()
+                            .all(|(i, v)| v.as_u64() == Some(i as u64))
+                })
+                .unwrap_or(false),
         }
     }
 }
@@ -267,11 +349,16 @@ pub struct CourseCatalog {
     pub climates: Vec<ClimateZone>,
     pub diagnostics_categories: Vec<DiagnosticCategory>,
     pub diagnostics_cases: Vec<DiagnosticCase>,
+    pub calendar_months: Vec<MonthGuide>,
+    pub sheets: Vec<MemoSheet>,
     pub dashboard_catalog_json: String,
     pub revision_bank_json: String,
     pub search_index_json: String,
     pub crops_json: String,
     pub climates_json: String,
+    pub calendar_json: String,
+    pub diagnostics_json: String,
+    pub offline_urls_json: String,
 }
 
 pub fn escape_json_for_script(raw: &str) -> String {
@@ -314,12 +401,29 @@ impl CourseCatalog {
         let diagnostics_categories = diagnostics_manifest.categories;
         let diagnostics_cases = diagnostics_manifest.cases;
 
+        let raw_calendar = CONTENT_DIR
+            .get_file("calendar.toml")
+            .and_then(|f| f.contents_utf8())
+            .ok_or("content/calendar.toml introuvable")?;
+        let calendar_manifest: CalendarManifest = toml::from_str(raw_calendar)
+            .map_err(|e| format!("Erreur de parsing dans content/calendar.toml: {e}"))?;
+        let calendar_months = calendar_manifest.months;
+
+        let raw_sheets = CONTENT_DIR
+            .get_file("sheets.toml")
+            .and_then(|f| f.contents_utf8())
+            .ok_or("content/sheets.toml introuvable")?;
+        let sheets_manifest: SheetsManifest = toml::from_str(raw_sheets)
+            .map_err(|e| format!("Erreur de parsing dans content/sheets.toml: {e}"))?;
+        let sheets = sheets_manifest.sheets;
+
         let mut modules = Vec::new();
         let mut chapters_by_slug = HashMap::new();
         let mut published_order = Vec::new();
         let mut valid_chapters = HashSet::new();
         let mut valid_exercises = HashSet::new();
         let mut referenced_images = HashSet::new();
+        let mut chapter_raw_markdowns: Vec<(String, String)> = Vec::new();
         referenced_images.insert("hero-potager.webp".to_string());
 
         for m in manifest.modules {
@@ -334,6 +438,7 @@ impl CourseCatalog {
                         .get_file(md_rel)
                         .and_then(|f| f.contents_utf8())
                         .ok_or_else(|| format!("Fichier {md_rel} introuvable"))?;
+                    chapter_raw_markdowns.push((ch.slug.clone(), md_raw.to_string()));
 
                     // Validate declared exercises and scripts
                     let mut declared_widgets = HashSet::new();
@@ -382,6 +487,17 @@ impl CourseCatalog {
                             .ok_or_else(|| format!("Fichier quiz {quiz_rel} introuvable"))?;
                         let parsed: QuizManifest = toml::from_str(quiz_raw)
                             .map_err(|e| format!("Erreur TOML dans {quiz_rel}: {e}"))?;
+                        for q in &parsed.questions {
+                            if let Some(img) = q.image() {
+                                if !asset_exists(&format!("img/{img}")) {
+                                    return Err(format!(
+                                        "Image de quiz introuvable dans {quiz_rel} ({}): static/img/{img}",
+                                        q.id()
+                                    ));
+                                }
+                                referenced_images.insert(img.to_string());
+                            }
+                        }
                         Some(parsed)
                     } else {
                         None
@@ -487,6 +603,15 @@ impl CourseCatalog {
                     c.name, c.chapter_slug
                 ));
             }
+            if !c.image.is_empty() {
+                if !asset_exists(&format!("img/{}", c.image)) {
+                    return Err(format!(
+                        "Illustration introuvable pour le légume '{}' : static/img/{}",
+                        c.name, c.image
+                    ));
+                }
+                referenced_images.insert(c.image.clone());
+            }
         }
 
         let mut seen_diag_cats = HashSet::new();
@@ -512,6 +637,57 @@ impl CourseCatalog {
                     d.id, d.chapter_slug
                 ));
             }
+            if !d.image.is_empty() {
+                if !asset_exists(&format!("img/{}", d.image)) {
+                    return Err(format!(
+                        "Illustration introuvable pour le cas diagnostic '{}' : static/img/{}",
+                        d.id, d.image
+                    ));
+                }
+                referenced_images.insert(d.image.clone());
+            }
+        }
+
+        let mut seen_months = HashSet::new();
+        for mg in &calendar_months {
+            if !(1..=12).contains(&mg.number) || !seen_months.insert(mg.number) {
+                return Err(format!(
+                    "Mois invalide ou dupliqué dans calendar.toml : {}",
+                    mg.number
+                ));
+            }
+            if !valid_chapters.contains(&mg.chapter_slug) {
+                return Err(format!(
+                    "Mois '{}' pointe vers un chapitre invalide : {}",
+                    mg.name, mg.chapter_slug
+                ));
+            }
+        }
+        if calendar_months.len() != 12 {
+            return Err(format!(
+                "content/calendar.toml doit contenir 12 mois (trouvé {})",
+                calendar_months.len()
+            ));
+        }
+
+        let mut seen_sheet_ids = HashSet::new();
+        for s in &sheets {
+            if !seen_sheet_ids.insert(s.id.as_str()) {
+                return Err(format!("Identifiant de fiche dupliqué : {}", s.id));
+            }
+        }
+
+        // Strict validation of every internal Markdown link across all published chapters.
+        for (ch_slug, md_raw) in &chapter_raw_markdowns {
+            validate_internal_markdown_links(
+                md_raw,
+                ch_slug,
+                &valid_chapters,
+                &seen_glossary_slugs,
+                &seen_crop_slugs,
+                &seen_diag_cases,
+                &seen_sheet_ids,
+            )?;
         }
 
         // Link previous / next published chapters.
@@ -654,45 +830,24 @@ impl CourseCatalog {
                 "keywords": format!("{} {} {} {}", c.family, c.companions.join(" "), c.main_issue, c.storage_tip),
             }));
         }
-        for (idx, title, desc) in [
-            (
-                1,
-                "Fiche 1 : Les 7 grandes familles & rotation 4 ans",
-                "Solanacées, Cucurbitacées, Apiacées, Alliacées, Amaranthacées, Brassicacées, Fabacées",
-            ),
-            (
-                2,
-                "Fiche 2 : Repères de semis (profondeur, T°, levée)",
-                "Profondeur de semis, température du sol, durée de levée et espacement final",
-            ),
-            (
-                3,
-                "Fiche 3 : Paillis vivants & rapport C/N",
-                "Paille, foin, feuilles mortes, BRF, tontes séchées et arrosage",
-            ),
-            (
-                4,
-                "Fiche 4 : Calendrier mémo de première année par climat",
-                "Printemps, été, automne-hiver adaptés selon votre zone climatique",
-            ),
-            (
-                5,
-                "Fiche 5 : Diagnostic rapide auxiliaires, ravageurs & maladies",
-                "Coccinelle, mildiou, alternariose, oïdium, cul noir, altises",
-            ),
-            (
-                6,
-                "Fiche 6 : Repiquage, abris froids & conservation d'hiver",
-                "Profondeur de repiquage, P17, châssis froid, mini-tunnel, courges, pommes de terre",
-            ),
-        ] {
+        for s in &sheets {
             search_items.push(serde_json::json!({
                 "kind": "fiche",
                 "badge": "Fiche imprimable",
-                "title": title,
-                "snippet": desc,
-                "url": format!("/fiches#fiche-{idx}"),
-                "keywords": desc,
+                "title": format!("Fiche {} : {}", s.number, s.title),
+                "snippet": s.search_summary,
+                "url": format!("/fiches#{}", s.id),
+                "keywords": format!("{} {}", s.title, s.search_summary),
+            }));
+        }
+        for mg in &calendar_months {
+            search_items.push(serde_json::json!({
+                "kind": "agenda",
+                "badge": format!("Agenda · {}", mg.season),
+                "title": format!("{} au potager : {}", mg.name, mg.headline),
+                "snippet": mg.summary,
+                "url": format!("/ce-mois?mois={}", mg.number),
+                "keywords": format!("{} {} {}", mg.name, mg.season, mg.tasks.join(" ")),
             }));
         }
         for d in &diagnostics_cases {
@@ -705,12 +860,57 @@ impl CourseCatalog {
                 "keywords": format!("{} {} {}", d.symptom, d.cause, d.prevention),
             }));
         }
+
+        // Offline course manifest for the 1-click "Télécharger tout le cours hors-ligne" button in /carnet.
+        let mut offline_urls: Vec<String> = vec![
+            "/".into(),
+            "/ce-mois".into(),
+            "/legumes".into(),
+            "/diagnostic".into(),
+            "/glossaire".into(),
+            "/fiches".into(),
+            "/search-index.json".into(),
+            asset_url("css/fonts.css"),
+            asset_url("css/style.css"),
+            asset_url("css/print.css"),
+            asset_url("js/app.js"),
+            asset_url("js/search.js"),
+            asset_url("js/quiz.js"),
+            asset_url("js/agronomy-math.js"),
+            asset_url("js/widget-common.js"),
+            asset_url("js/page-crops.js"),
+            asset_url("js/page-diagnostic.js"),
+            asset_url("js/page-sheets.js"),
+            asset_url("js/page-agenda.js"),
+            asset_url("js/page-carnet.js"),
+        ];
+        for slug in &published_order {
+            offline_urls.push(format!("/cours/{slug}"));
+            if let Some(ch) = chapters_by_slug.get(slug) {
+                for ex in &ch.summary.exercises {
+                    let u = asset_url(&format!("js/{}", ex.script));
+                    if !offline_urls.contains(&u) {
+                        offline_urls.push(u);
+                    }
+                }
+            }
+        }
+        let offline_urls_json = escape_json_for_script(
+            &serde_json::to_string(&offline_urls).unwrap_or_else(|_| "[]".into()),
+        );
+
         let search_index_json =
             serde_json::to_string(&search_items).unwrap_or_else(|_| "[]".into());
         let crops_json =
             escape_json_for_script(&serde_json::to_string(&crops).unwrap_or_else(|_| "[]".into()));
         let climates_json = escape_json_for_script(
             &serde_json::to_string(&climates).unwrap_or_else(|_| "[]".into()),
+        );
+        let calendar_json = escape_json_for_script(
+            &serde_json::to_string(&calendar_months).unwrap_or_else(|_| "[]".into()),
+        );
+        let diagnostics_json = escape_json_for_script(
+            &serde_json::to_string(&diagnostics_cases).unwrap_or_else(|_| "[]".into()),
         );
 
         Ok(Self {
@@ -727,11 +927,16 @@ impl CourseCatalog {
             climates,
             diagnostics_categories,
             diagnostics_cases,
+            calendar_months,
+            sheets,
             dashboard_catalog_json,
             revision_bank_json,
             search_index_json,
             crops_json,
             climates_json,
+            calendar_json,
+            diagnostics_json,
+            offline_urls_json,
         })
     }
 
@@ -741,6 +946,84 @@ impl CourseCatalog {
             .filter_map(|slug| self.chapters_by_slug.get(slug))
             .collect()
     }
+}
+
+/// Validates every internal Markdown link `[...](/...)` inside chapter prose so dead links fail fast.
+fn validate_internal_markdown_links(
+    md: &str,
+    chapter_slug: &str,
+    valid_chapters: &HashSet<String>,
+    glossary_slugs: &HashSet<&str>,
+    crop_slugs: &HashSet<&str>,
+    diag_ids: &HashSet<&str>,
+    sheet_ids: &HashSet<&str>,
+) -> Result<(), String> {
+    let mut rest = md;
+    while let Some(pos) = rest.find("](/") {
+        let after = &rest[pos + 2..];
+        let Some(end) = after.find(')') else {
+            break;
+        };
+        let target = after[..end].trim();
+        let (path, frag) = match target.split_once('#') {
+            Some((p, f)) => (p, Some(f)),
+            None => (target, None),
+        };
+        let path_no_query = path.split('?').next().unwrap_or(path);
+
+        if let Some(slug) = path_no_query.strip_prefix("/cours/") {
+            if !valid_chapters.contains(slug) {
+                return Err(format!(
+                    "Lien interne cassé dans le chapitre {chapter_slug} : {target}"
+                ));
+            }
+        } else if path_no_query == "/glossaire" {
+            if let Some(f) = frag {
+                if let Some(slug) = f.strip_prefix("terme-") {
+                    if !glossary_slugs.contains(slug) {
+                        return Err(format!(
+                            "Lien glossaire cassé dans le chapitre {chapter_slug} : {target}"
+                        ));
+                    }
+                }
+            }
+        } else if path_no_query == "/legumes" {
+            if let Some(f) = frag {
+                if let Some(slug) = f.strip_prefix("legume-") {
+                    if !crop_slugs.contains(slug) {
+                        return Err(format!(
+                            "Lien légume cassé dans le chapitre {chapter_slug} : {target}"
+                        ));
+                    }
+                }
+            }
+        } else if path_no_query == "/diagnostic" {
+            if let Some(f) = frag {
+                if let Some(id) = f.strip_prefix("cas-") {
+                    if !diag_ids.contains(id) {
+                        return Err(format!(
+                            "Lien diagnostic cassé dans le chapitre {chapter_slug} : {target}"
+                        ));
+                    }
+                }
+            }
+        } else if path_no_query == "/fiches" {
+            if let Some(f) = frag {
+                if !sheet_ids.contains(f) {
+                    return Err(format!(
+                        "Lien fiche cassé dans le chapitre {chapter_slug} : {target}"
+                    ));
+                }
+            }
+        } else if !matches!(path_no_query, "/" | "/ce-mois" | "/carnet" | "/compte") {
+            return Err(format!(
+                "Route interne inconnue dans le chapitre {chapter_slug} : {target}"
+            ));
+        }
+
+        rest = &after[end + 1..];
+    }
+    Ok(())
 }
 
 fn escape_html(input: &str) -> String {
@@ -880,12 +1163,13 @@ fn render_chapter_markdown(
             let dims_attr = webp_dimensions(file)
                 .map(|(w, h)| format!(" width=\"{w}\" height=\"{h}\""))
                 .unwrap_or_default();
+            let img_src = asset_url(&format!("img/{file}"));
             let token = format!("MARAICHAGEBLOCK{}END", post_replacements.len());
             post_replacements.push((
                 format!("<p>{token}</p>"),
                 format!(
-                    "<figure class=\"plate-figure\"><img src=\"/static/img/{}\" alt=\"{}\"{dims_attr} loading=\"lazy\" decoding=\"async\"><figcaption>{}</figcaption></figure>",
-                    escape_html(file),
+                    "<figure class=\"plate-figure\"><img src=\"{}\" alt=\"{}\"{dims_attr} loading=\"lazy\" decoding=\"async\"><figcaption>{}</figcaption></figure>",
+                    escape_html(&img_src),
                     escape_html(alt),
                     escape_html(caption)
                 ),

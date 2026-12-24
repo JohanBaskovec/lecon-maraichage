@@ -532,3 +532,122 @@ definition = "Les deux réseaux de vaisseaux de la plante : le xylème fait mont
 chapter_number = "1.2"
 chapter_slug = "comment-pousse-une-plante"
 aliases = ["xylème", "phloème"]
+
+[[entries]]
+slug = "air-pruning"
+term = "Auto-cernage racinaire (air-pruning)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Phénomène naturel en motte pressée sans pot : lorsque l'extrémité d'une racine atteint la paroi à l'air libre, elle cesse de s'allonger et déclenche une ramification dense à l'intérieur du cube, évitant le chignon racinaire."
+chapter_number = "9.2"
+chapter_slug = "mottes-pressees-et-pepiniere"
+aliases = ["air-pruning", "auto-cernage"]
+
+[[entries]]
+slug = "botrytis"
+term = "Botrytis (pourriture grise)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Champignon opportuniste (Botrytis cinerea) formant un feutrage gris poussiéreux sur fraises, tomates ou laitues en atmosphère confinée et humide. Se prévient par l'aération et le paillage sec."
+chapter_number = "9.1"
+chapter_slug = "petits-fruits-et-vivaces"
+aliases = ["pourriture grise"]
+
+[[entries]]
+slug = "chlorose"
+term = "Chlorose ferrique"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Jaunissement caractéristique des jeunes feuilles (dont les nervures restent vert foncé) causé par le blocage du fer en sol très calcaire (pH > 7,8) ou asphyxié."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+aliases = ["chlorose"]
+
+[[entries]]
+slug = "couche-chaude"
+term = "Couche chaude"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Technique maraîchère traditionnelle consistant à placer 30–40 cm de fumier frais pailleux en fermentation aérobie sous 15 cm de terreau dans un châssis, fournissant une douce chaleur naturelle (18–25 °C) pendant 4 à 6 semaines sans électricité."
+chapter_number = "9.2"
+chapter_slug = "mottes-pressees-et-pepiniere"
+aliases = ["couches chaudes"]
+
+[[entries]]
+slug = "coulure"
+term = "Coulure des fleurs"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Chute prématurée des fleurs (tomates, poivrons, haricots) sans formation de fruit, le plus souvent due à un pic de chaleur (> 32–34 °C) rendant le pollen temporairement stérile."
+chapter_number = "1.3"
+chapter_slug = "observer-son-terrain"
+
+[[entries]]
+slug = "drageon"
+term = "Drageon"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Jeune pousse qui surgit directement depuis les racines traçantes d'une plante vivace (framboisier, artichaut, menthe), permettant une multiplication végétative gratuite."
+chapter_number = "9.1"
+chapter_slug = "petits-fruits-et-vivaces"
+aliases = ["drageons"]
+
+[[entries]]
+slug = "eliciteur"
+term = "Éliciteur (stimulateur de défenses)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Substance naturelle (comme la silice de la prêle ou certains extraits végétaux) qui ne tue pas directement un champignon mais signale à la plante de renforcer ses propres parois cellulaires et défenses."
+chapter_number = "9.3"
+chapter_slug = "mythes-et-science-potager"
+aliases = ["éliciteurs"]
+
+[[entries]]
+slug = "extrait-fermente"
+term = "Extrait fermenté (purin végétal)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Macération aérobie de plantes fraîches (ortie, consoude, prêle) dans l'eau de pluie pendant 7 à 15 jours, utilisée très diluée (5 à 10 %) comme coup de pouce azoté/potassique ou stimulant léger — jamais comme remède miracle."
+chapter_number = "9.3"
+chapter_slug = "mythes-et-science-potager"
+aliases = ["purin d'ortie", "purin de consoude", "purins"]
+
+[[entries]]
+slug = "presse-mottes"
+term = "Presse-mottes"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Outil manuel en acier formant des cubes autonomes de terreau humide compacté pour élever des plants sans aucun godet en plastique, avec un enracinement idéal et une reprise éclair au jardin."
+chapter_number = "9.2"
+chapter_slug = "mottes-pressees-et-pepiniere"
+aliases = ["mottes pressées", "motte pressée"]
+
+[[entries]]
+slug = "remontant"
+term = "Variété remontante"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Fraisier ou framboisier capable de fleurir et fructifier plusieurs fois dans la saison (printemps/été puis fin d'été jusqu'aux gelées), par opposition aux non-remontants donnant une seule grosse récolte groupée."
+chapter_number = "9.1"
+chapter_slug = "petits-fruits-et-vivaces"
+aliases = ["remontants", "remontante"]
+
+[[entries]]
+slug = "stolon"
+term = "Stolon"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Tige rampante aérienne (chez le fraisier notamment) qui s'enracine au contact du sol à distance du pied mère pour créer un nouveau plant génétiquement identique."
+chapter_number = "9.1"
+chapter_slug = "petits-fruits-et-vivaces"
+aliases = ["stolons"]
+
+[[entries]]
+slug = "tourbe"
+term = "Tourbe (et terreaux sans tourbe)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Matière végétale fossile issue de tourbières humides (puits de carbone millénaires et milieux rares). En maraîchage écologique, on la remplace par des terreaux à base de fibre de bois, compost d'écorces et fibre de coco."
+chapter_number = "9.2"
+chapter_slug = "mottes-pressees-et-pepiniere"
+aliases = ["sans tourbe"]

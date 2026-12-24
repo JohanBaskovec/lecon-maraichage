@@ -296,12 +296,83 @@ pub async fn serve_favicon(req_headers: HeaderMap) -> Response {
     }
 }
 
+/// Standard RFC 4648 base64 encoder for 32-byte SHA-256 digests (used for CSP script-src hashes).
+fn base64_encode(bytes: &[u8]) -> String {
+    const TABLE: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+    let mut out = String::with_capacity(bytes.len().div_ceil(3) * 4);
+    for chunk in bytes.chunks(3) {
+        let b0 = chunk[0] as u32;
+        let b1 = *chunk.get(1).unwrap_or(&0) as u32;
+        let b2 = *chunk.get(2).unwrap_or(&0) as u32;
+        let n = (b0 << 16) | (b1 << 8) | b2;
+        out.push(TABLE[((n >> 18) & 0x3F) as usize] as char);
+        out.push(TABLE[((n >> 12) & 0x3F) as usize] as char);
+        if chunk.len() > 1 {
+            out.push(TABLE[((n >> 6) & 0x3F) as usize] as char);
+        } else {
+            out.push('=');
+        }
+        if chunk.len() > 2 {
+            out.push(TABLE[(n & 0x3F) as usize] as char);
+        } else {
+            out.push('=');
+        }
+    }
+    out
+}
+
+struct ImportMapData {
+    json: String,
+    csp_hash: String,
+}
+
+fn import_map_data() -> &'static ImportMapData {
+    static MAP: OnceLock<ImportMapData> = OnceLock::new();
+    MAP.get_or_init(|| {
+        let mut js_keys: Vec<String> = StaticAssets::iter()
+            .filter_map(|p| {
+                let s = p.as_ref();
+                if s.starts_with("js/") && s.ends_with(".js") {
+                    Some(s.to_string())
+                } else {
+                    None
+                }
+            })
+            .collect();
+        js_keys.sort();
+
+        let mut imports = serde_json::Map::new();
+        for key in js_keys {
+            let unversioned = format!("/static/{key}");
+            let versioned = asset_url(&key);
+            imports.insert(unversioned, serde_json::Value::String(versioned));
+        }
+
+        let json = serde_json::json!({ "imports": imports }).to_string();
+        let mut hasher = Sha256::new();
+        hasher.update(json.as_bytes());
+        let digest = hasher.finalize();
+        let csp_hash = format!("'sha256-{}'", base64_encode(&digest));
+        ImportMapData { json, csp_hash }
+    })
+}
+
+/// JSON payload for `<script type="importmap">` so every ES module import gets immutable cache busting.
+pub fn import_map_json() -> &'static str {
+    import_map_data().json.as_str()
+}
+
+/// `'sha256-...'` CSP token matching the exact inline `<script type="importmap">` content.
+pub fn import_map_csp_hash() -> &'static str {
+    import_map_data().csp_hash.as_str()
+}
+
 /// Web App Manifest for lightweight offline PWA installation on mobile at the garden.
 pub async fn serve_manifest() -> Response {
     let manifest = serde_json::json!({
         "name": "L'Atelier du Sol Vivant",
         "short_name": "Sol Vivant",
-        "description": "Cours complet de maraîchage biologique à la main, fiches mémo, répertoire de légumes, diagnostic SOS et ateliers pratiques.",
+        "description": "Cours complet de maraîchage biologique à la main, agenda mensuel, fiches mémo, répertoire de légumes, diagnostic SOS et ateliers pratiques.",
         "start_url": "/",
         "scope": "/",
         "display": "standalone",
@@ -309,6 +380,18 @@ pub async fn serve_manifest() -> Response {
         "theme_color": "#2F5938",
         "lang": "fr",
         "icons": [
+            {
+                "src": "/static/icons/icon-192.png",
+                "sizes": "192x192",
+                "type": "image/png",
+                "purpose": "any maskable"
+            },
+            {
+                "src": "/static/icons/icon-512.png",
+                "sizes": "512x512",
+                "type": "image/png",
+                "purpose": "any maskable"
+            },
             {
                 "src": "/static/favicon.svg",
                 "sizes": "any",
@@ -331,23 +414,27 @@ pub async fn serve_manifest() -> Response {
     resp
 }
 
-/// Lightweight Service Worker served from root `/` to cache memo sheets, glossary, crops, diagnostic, and visited chapters offline.
+/// Lightweight Service Worker served from root `/` to cache memo sheets, glossary, crops, agenda, diagnostic, search index, and visited chapters offline.
 pub async fn serve_sw() -> Response {
     let version = assets_build_version();
-    let precache = serde_json::to_string(&[
-        "/",
-        "/fiches",
-        "/glossaire",
-        "/legumes",
-        "/diagnostic",
-        &asset_url("css/fonts.css"),
-        &asset_url("css/style.css"),
-        &asset_url("css/print.css"),
-        "/static/js/app.js",
-        "/static/js/features.js",
-        "/static/favicon.svg",
-    ])
-    .unwrap_or_else(|_| "[]".into());
+    let precache_urls: Vec<String> = vec![
+        "/".into(),
+        "/ce-mois".into(),
+        "/fiches".into(),
+        "/glossaire".into(),
+        "/legumes".into(),
+        "/diagnostic".into(),
+        "/search-index.json".into(),
+        asset_url("css/fonts.css"),
+        asset_url("css/style.css"),
+        asset_url("css/print.css"),
+        asset_url("js/app.js"),
+        asset_url("js/search.js"),
+        asset_url("js/agronomy-math.js"),
+        "/static/favicon.svg".into(),
+        "/static/icons/icon-192.png".into(),
+    ];
+    let precache = serde_json::to_string(&precache_urls).unwrap_or_else(|_| "[]".into());
 
     let sw_js = format!(
         r#"const CACHE_NAME = "maraichage-{version}";
@@ -368,7 +455,7 @@ self.addEventListener("activate", (event) => {{
           .filter((k) => k.startsWith("maraichage-") && k !== CACHE_NAME)
           .map((k) => caches.delete(k))
       )
-    )
+    ).then(() => self.clients.claim())
   );
 }});
 
@@ -381,7 +468,7 @@ self.addEventListener("fetch", (event) => {{
     return;
   }}
 
-  if (url.pathname.startsWith("/static/")) {{
+  if (url.pathname.startsWith("/static/") || url.pathname === "/search-index.json") {{
     event.respondWith(
       caches.match(req).then((cached) => {{
         if (cached) return cached;

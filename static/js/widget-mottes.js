@@ -1,0 +1,163 @@
+import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+
+function mountMottesLab() {
+  const host = document.querySelector('[data-widget="simulateur-mottes"]');
+  if (!host) return;
+
+  let fiberPct = 60;
+  let compostPct = 30;
+  let clayPct = 10;
+  let waterDrops = 4; // 0 (sec) .. 10 (soupe) ; idéal 3..5 gouttes au poing
+  let hotbedDay = 10; // jours après montage couche chaude (1..35)
+  let done = isExerciseCompletedLocal("simulateur-mottes");
+
+  function evalHotbedTemp(day) {
+    // Courbe réaliste : montée rapide jours 1-4 -> coup de feu 34°C jour 5 -> descente douce 24°C jour 10 -> 19°C jour 25
+    if (day <= 4) return Math.round(12 + day * 5.5);
+    if (day <= 7) return Math.round(34 - (day - 4) * 1.2);
+    if (day <= 14) return Math.round(30 - (day - 7) * 1.2);
+    return Math.max(15, Math.round(22 - (day - 14) * 0.3));
+  }
+
+  function evaluate() {
+    const sum = fiberPct + compostPct + clayPct;
+    const normClay = sum > 0 ? Math.round((clayPct / sum) * 100) : 0;
+    const normCompost = sum > 0 ? Math.round((compostPct / sum) * 100) : 0;
+    const normFiber = Math.max(0, 100 - normClay - normCompost);
+
+    const mixOk = normFiber >= 45 && normFiber <= 70 && normCompost >= 20 && normCompost <= 40 && normClay >= 5 && normClay <= 20;
+    const waterOk = waterDrops >= 3 && waterDrops <= 5;
+    const tempSoil = evalHotbedTemp(hotbedDay);
+    const hotbedOk = tempSoil >= 18 && tempSoil <= 25 && hotbedDay >= 8;
+
+    let mixMsg;
+    if (normClay < 5) {
+      mixMsg = "Trop peu de liant minéral (< 5 %) : sans une pincée d'argile/terre fine, la motte sans tourbe risque de s'effriter à l'arrosage.";
+    } else if (normClay > 20) {
+      mixMsg = "Trop de terre argileuse (> 20 %) : la motte devient lourde, asphyxiante et dure comme de la brique en séchant.";
+    } else if (normCompost < 20) {
+      mixMsg = "Trop pauvre en compost mûr : les jeunes plants manqueront vite d'azote et de vie microbienne.";
+    } else if (normCompost > 40) {
+      mixMsg = "Trop de compost (> 40 %) : excès de sels minéraux pouvant brûler les racines tendres des semis fins.";
+    } else {
+      mixMsg = "Équilibre sans tourbe optimal (≈ 60 % fibre / 30 % compost tamisé / 10 % terre fine) : aéré, nutritif et cohésif !";
+    }
+
+    let waterMsg;
+    if (waterDrops < 3) {
+      waterMsg = `Trop sec (${waterDrops} goutte${waterDrops > 1 ? "s" : ""}) : le cube s'effondre dès le démoulage ! Mouillez jusqu'à 3–5 gouttes en serrant fort le poing.`;
+    } else if (waterDrops > 5) {
+      waterMsg = `Trop mouillé (${waterDrops} gouttes / boue liquide) : la motte colle au presse-mottes et asphyxie la graine.`;
+    } else {
+      waterMsg = `Humidité parfaite (${waterDrops} gouttes au poing) : les ponts capillaires soudent nettement le cube de 5 cm !`;
+    }
+
+    let hotbedMsg;
+    if (tempSoil > 25 || hotbedDay < 8) {
+      hotbedMsg = `Danger « coup de feu » (${tempSoil} °C dans le terreau au jour ${hotbedDay}) : attendez encore quelques jours que la sonde redescende sous 25 °C avant de semer !`;
+    } else if (tempSoil < 18) {
+      hotbedMsg = `Fin de couche chaude (${tempSoil} °C au jour ${hotbedDay}) : parfait pour les laitues/radis, un peu juste pour faire germer tomates et poivrons.`;
+    } else {
+      hotbedMsg = `Fenêtre idéale (${tempSoil} °C au jour ${hotbedDay}) : le coup de feu est passé, la douce fermentation chauffe vos mottes sans électricité !`;
+    }
+
+    const allGood = mixOk && waterOk && hotbedOk;
+    if (allGood && !done) {
+      done = true;
+      recordExerciseComplete("simulateur-mottes", { normFiber, normCompost, normClay, waterDrops, hotbedDay });
+    }
+
+    return { normFiber, normCompost, normClay, tempSoil, mixOk, waterOk, hotbedOk, allGood, mixMsg, waterMsg, hotbedMsg };
+  }
+
+  function render() {
+    const r = evaluate();
+    const blockStateClass = r.mixOk && r.waterOk ? "is-ok" : "is-warn";
+
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Simulateur pépinière • Module 9</p>
+          <h3>Formuler ses mottes sans tourbe &amp; viser la fenêtre de couche chaude</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
+          ${done ? "✓ Atelier validé" : "Objectif : 3 voyants au vert"}
+        </span>
+      </div>
+
+      <p class="lab-intro">
+        Réglez la recette du substrat <strong>sans tourbe</strong>, l'humidité au pressage (test du poing) et le jour de semis sur <strong>couche chaude</strong>.
+      </p>
+
+      <div class="lab-grid">
+        <div class="lab-controls">
+          <label class="slider-field">
+            <span>Terreau fin sans tourbe (fibres bois/coco) : <strong>${r.normFiber} %</strong></span>
+            <input type="range" id="mot-fiber" min="20" max="85" step="5" value="${fiberPct}">
+          </label>
+          <label class="slider-field">
+            <span>Compost mûr tamisé (6 mm) : <strong>${r.normCompost} %</strong></span>
+            <input type="range" id="mot-compost" min="0" max="60" step="5" value="${compostPct}">
+          </label>
+          <label class="slider-field">
+            <span>Terre argilo-limoneuse fine (liant) : <strong>${r.normClay} %</strong></span>
+            <input type="range" id="mot-clay" min="0" max="35" step="5" value="${clayPct}">
+          </label>
+          <label class="slider-field">
+            <span>Humidité au test du poing : <strong>${waterDrops} goutte${waterDrops > 1 ? "s" : ""}</strong></span>
+            <input type="range" id="mot-water" min="0" max="9" step="1" value="${waterDrops}">
+          </label>
+          <label class="slider-field">
+            <span>Jour de semis sur couche chaude : <strong>Jour ${hotbedDay} (${r.tempSoil} °C dans le terreau)</strong></span>
+            <input type="range" id="mot-day" min="1" max="35" step="1" value="${hotbedDay}">
+          </label>
+        </div>
+
+        <div class="lab-output">
+          <div class="lab-diagnosis ${blockStateClass}" aria-live="polite">
+            <p><strong>1. Substrat sans tourbe :</strong> ${r.mixOk ? "✓" : "⚠"} ${escapeHtml(r.mixMsg)}</p>
+            <p><strong>2. Pressage :</strong> ${r.waterOk ? "✓" : "⚠"} ${escapeHtml(r.waterMsg)}</p>
+          </div>
+          <div class="lab-diagnosis ${r.hotbedOk ? "is-ok" : "is-warn"}" style="margin-top:0.75rem" aria-live="polite">
+            <p><strong>3. Couche chaude (sonde terreau : ${r.tempSoil} °C) :</strong> ${r.hotbedOk ? "✓" : "⚠"} ${escapeHtml(r.hotbedMsg)}</p>
+          </div>
+          ${
+            r.allGood
+              ? `<p class="lab-success-note">✓ Bravo ! Mottes pressées cohésives sans plastique et semis chauds sans électricité maîtrisés.</p>`
+              : `<p class="lab-hint-note">Astuce : visez ~60 % fibre / ~30 % compost / ~10 % terre fine, 3 à 5 gouttes au poing, et semez après le coup de feu (entre 18 et 25 °C).</p>`
+          }
+        </div>
+      </div>
+    `;
+
+    host.querySelector("#mot-fiber")?.addEventListener("input", (e) => {
+      fiberPct = Number(e.target.value);
+      render();
+      host.querySelector("#mot-fiber")?.focus({ preventScroll: true });
+    });
+    host.querySelector("#mot-compost")?.addEventListener("input", (e) => {
+      compostPct = Number(e.target.value);
+      render();
+      host.querySelector("#mot-compost")?.focus({ preventScroll: true });
+    });
+    host.querySelector("#mot-clay")?.addEventListener("input", (e) => {
+      clayPct = Number(e.target.value);
+      render();
+      host.querySelector("#mot-clay")?.focus({ preventScroll: true });
+    });
+    host.querySelector("#mot-water")?.addEventListener("input", (e) => {
+      waterDrops = Number(e.target.value);
+      render();
+      host.querySelector("#mot-water")?.focus({ preventScroll: true });
+    });
+    host.querySelector("#mot-day")?.addEventListener("input", (e) => {
+      hotbedDay = Number(e.target.value);
+      render();
+      host.querySelector("#mot-day")?.focus({ preventScroll: true });
+    });
+  }
+
+  render();
+}
+
+mountMottesLab();

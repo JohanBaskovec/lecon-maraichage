@@ -1,8 +1,8 @@
-use crate::assets::asset_url;
+use crate::assets::{asset_url, import_map_json};
 use crate::auth::current_user;
 use crate::content::{
     escape_json_for_script, ChapterPage, ClimateZone, CropEntry, DiagnosticCase,
-    DiagnosticCategory, GlossaryEntry, ModuleView, QuizQuestion,
+    DiagnosticCategory, GlossaryEntry, MemoSheet, ModuleView, MonthGuide, QuizQuestion,
 };
 use crate::db::{GardenProfile, User, UserProgress};
 use crate::AppState;
@@ -25,6 +25,13 @@ pub struct AssetLinks {
     pub print_css: String,
     pub app_js: String,
     pub quiz_js: String,
+    pub page_crops_js: String,
+    pub page_diagnostic_js: String,
+    pub page_sheets_js: String,
+    pub page_agenda_js: String,
+    pub page_carnet_js: String,
+    pub hero_img: String,
+    pub import_map_json: &'static str,
 }
 
 impl AssetLinks {
@@ -33,8 +40,15 @@ impl AssetLinks {
             fonts_css: asset_url("css/fonts.css"),
             style_css: asset_url("css/style.css"),
             print_css: asset_url("css/print.css"),
-            app_js: "/static/js/app.js".to_string(),
-            quiz_js: "/static/js/quiz.js".to_string(),
+            app_js: asset_url("js/app.js"),
+            quiz_js: asset_url("js/quiz.js"),
+            page_crops_js: asset_url("js/page-crops.js"),
+            page_diagnostic_js: asset_url("js/page-diagnostic.js"),
+            page_sheets_js: asset_url("js/page-sheets.js"),
+            page_agenda_js: asset_url("js/page-agenda.js"),
+            page_carnet_js: asset_url("js/page-carnet.js"),
+            hero_img: asset_url("img/hero-potager.webp"),
+            import_map_json: import_map_json(),
         }
     }
 }
@@ -145,6 +159,8 @@ struct DashboardTemplate<'a> {
     catalog_json: &'a str,
     revision_bank_json: &'a str,
     garden_profile_json: String,
+    garden_logs_json: String,
+    offline_urls_json: &'a str,
     climates: &'a [ClimateZone],
     crops: &'a [CropEntry],
     crops_json: &'a str,
@@ -195,6 +211,24 @@ struct CropsTemplate<'a> {
 }
 
 #[derive(Template)]
+#[template(path = "agenda.html")]
+struct AgendaTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
+    months: &'a [MonthGuide],
+    climates: &'a [ClimateZone],
+    crops_json: &'a str,
+    climates_json: &'a str,
+    calendar_json: &'a str,
+}
+
+#[derive(Template)]
 #[template(path = "diagnostic.html")]
 struct DiagnosticTemplate<'a> {
     page_title: &'a str,
@@ -207,6 +241,7 @@ struct DiagnosticTemplate<'a> {
     user: Option<User>,
     categories: &'a [DiagnosticCategory],
     cases: &'a [DiagnosticCase],
+    diagnostics_json: &'a str,
 }
 
 #[derive(Template)]
@@ -220,9 +255,11 @@ struct SheetsTemplate<'a> {
     assets: AssetLinks,
     active_nav: &'a str,
     user: Option<User>,
+    sheets: &'a [MemoSheet],
     climates: &'a [ClimateZone],
     climates_json: &'a str,
     crops: &'a [CropEntry],
+    diagnostics_cases: &'a [DiagnosticCase],
 }
 
 #[derive(Template)]
@@ -308,7 +345,7 @@ pub async fn index(State(state): State<AppState>, jar: CookieJar) -> Response {
 
     render_template(IndexTemplate {
         page_title: "L'Atelier du Sol Vivant — Cours complet de maraîchage bio manuel",
-        meta_description: "Apprenez le maraîchage biologique à la main depuis zéro : sol vivant, outils traditionnels, semis, planches permanentes, répertoire de légumes, simulateurs interactifs et contrôles de connaissances.",
+        meta_description: "Apprenez le maraîchage biologique à la main depuis zéro : sol vivant, outils traditionnels, semis, planches permanentes, répertoire de légumes, agenda mensuel, simulateurs interactifs et contrôles de connaissances.",
         canonical_url,
         og_image,
         json_ld,
@@ -416,6 +453,26 @@ pub async fn chapter(
     })
 }
 
+pub async fn agenda(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let canonical_url = abs_url(&state.config.site_origin, "/ce-mois");
+    render_template(AgendaTemplate {
+        page_title: "Ce mois-ci au potager — L'Atelier du Sol Vivant",
+        meta_description: "Que semer, planter, récolter et préparer au potager bio ce mois-ci selon votre zone climatique.",
+        canonical_url,
+        og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "agenda",
+        user,
+        months: &state.catalog.calendar_months,
+        climates: &state.catalog.climates,
+        crops_json: &state.catalog.crops_json,
+        climates_json: &state.catalog.climates_json,
+        calendar_json: &state.catalog.calendar_json,
+    })
+}
+
 pub async fn glossary(State(state): State<AppState>, jar: CookieJar) -> Response {
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     let canonical_url = abs_url(&state.config.site_origin, "/glossaire");
@@ -437,7 +494,7 @@ pub async fn crops(State(state): State<AppState>, jar: CookieJar) -> Response {
     let canonical_url = abs_url(&state.config.site_origin, "/legumes");
     render_template(CropsTemplate {
         page_title: "Répertoire des légumes — L'Atelier du Sol Vivant",
-        meta_description: "Seize fiches culturales complètes du semis à la conservation, filtrables par mois, famille botanique, difficulté et zone climatique.",
+        meta_description: "Trente-deux fiches culturales illustrées du semis à la conservation, filtrables par mois, famille botanique, difficulté et zone climatique.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -456,7 +513,7 @@ pub async fn diagnostic(State(state): State<AppState>, jar: CookieJar) -> Respon
     let canonical_url = abs_url(&state.config.site_origin, "/diagnostic");
     render_template(DiagnosticTemplate {
         page_title: "SOS Potager : Diagnostic terrain — L'Atelier du Sol Vivant",
-        meta_description: "Identifiez rapidement maladies, ravageurs, troubles physiologiques et alliés du potager bio grâce à l'arbre de diagnostic interactif.",
+        meta_description: "Identifiez rapidement maladies, ravageurs, troubles physiologiques et alliés du potager bio grâce à l'assistant guidé et aux planches illustrées.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -465,6 +522,7 @@ pub async fn diagnostic(State(state): State<AppState>, jar: CookieJar) -> Respon
         user,
         categories: &state.catalog.diagnostics_categories,
         cases: &state.catalog.diagnostics_cases,
+        diagnostics_json: &state.catalog.diagnostics_json,
     })
 }
 
@@ -480,9 +538,11 @@ pub async fn sheets(State(state): State<AppState>, jar: CookieJar) -> Response {
         assets: AssetLinks::current(),
         active_nav: "fiches",
         user,
+        sheets: &state.catalog.sheets,
         climates: &state.catalog.climates,
         climates_json: &state.catalog.climates_json,
         crops: &state.catalog.crops,
+        diagnostics_cases: &state.catalog.diagnostics_cases,
     })
 }
 
@@ -513,9 +573,26 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
         &serde_json::to_string(&garden_profile).unwrap_or_else(|_| "{}".into()),
     );
 
+    let garden_logs = match user.as_ref() {
+        Some(u) => state
+            .db
+            .list_garden_logs_async(u.id)
+            .await
+            .unwrap_or_default(),
+        None => Vec::new(),
+    };
+    let garden_logs_json = escape_json_for_script(
+        &serde_json::to_string(&garden_logs).unwrap_or_else(|_| "[]".into()),
+    );
+
     let read_set: HashSet<&str> = progress.read_chapters.iter().map(String::as_str).collect();
     let ex_set: HashSet<&str> = progress
         .completed_exercises
+        .iter()
+        .map(String::as_str)
+        .collect();
+    let mastered_set: HashSet<&str> = progress
+        .mastered_questions
         .iter()
         .map(String::as_str)
         .collect();
@@ -541,6 +618,10 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
             let q_map: HashMap<&str, &QuizQuestion> =
                 quiz.questions.iter().map(|q| (q.id(), q)).collect();
             for missed_id in &q_info.last_missed_ids {
+                let srs_key = format!("{}::{missed_id}", ch.summary.slug);
+                if mastered_set.contains(srs_key.as_str()) {
+                    continue;
+                }
                 if let Some(q) = q_map.get(missed_id.as_str()) {
                     missed_items.push(MissedReviewItem {
                         chapter_slug: ch.summary.slug.clone(),
@@ -577,7 +658,7 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
 
     render_template(DashboardTemplate {
         page_title: "Carnet de bord — L'Atelier du Sol Vivant",
-        meta_description: "Suivez vos chapitres lus, configurez votre profil potager, lancez une révision express et consolidez vos connaissances.",
+        meta_description: "Suivez vos chapitres lus, configurez votre profil potager, tenez votre journal de terrain, lancez une révision express et exportez vos données.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -593,6 +674,8 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
         catalog_json,
         revision_bank_json: &state.catalog.revision_bank_json,
         garden_profile_json,
+        garden_logs_json,
+        offline_urls_json: &state.catalog.offline_urls_json,
         climates: &state.catalog.climates,
         crops: &state.catalog.crops,
         crops_json: &state.catalog.crops_json,
@@ -640,6 +723,7 @@ pub async fn sitemap_xml(State(state): State<AppState>) -> Response {
     );
     for (path, priority) in [
         ("/", "1.0"),
+        ("/ce-mois", "0.9"),
         ("/legumes", "0.9"),
         ("/diagnostic", "0.9"),
         ("/glossaire", "0.8"),

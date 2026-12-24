@@ -5,9 +5,9 @@
   <div class="container">
     <header class="page-intro">
       <p class="eyebrow">Fiches culturales • Du semis à l'assiette</p>
-      <h1>Répertoire des 16 légumes essentiels</h1>
+      <h1>Répertoire des {{ crops.len() }} légumes, aromatiques &amp; petits fruits</h1>
       <p class="section-desc">
-        Tous les repères concrets (profondeur, espacement, voisins, gestes clés, prévention bio et conservation) adaptés à votre zone climatique.
+        Tous les repères concrets (profondeur, espacement, voisins, gestes clés, prévention bio et conservation) illustrés et adaptés à votre zone climatique.
       </p>
     </header>
 
@@ -31,7 +31,7 @@
     <div class="crops-toolbar">
       <label class="glossary-search-wrap">
         <span class="sr-only">Rechercher un légume ou une famille</span>
-        <input type="search" id="crops-search" class="glossary-search" placeholder="Chercher un légume, une famille ou un ravageur (ex. carotte, mildiou, Fabacées, poireau…)" autocomplete="off">
+        <input type="search" id="crops-search" class="glossary-search" placeholder="Chercher un légume, une famille ou un ravageur (ex. fraise, carotte, mildiou, Fabacées, poireau…)" autocomplete="off">
       </label>
 
       <div class="crops-filter-row">
@@ -41,6 +41,14 @@
           <button type="button" class="pill-btn" aria-pressed="false" data-crop-month="spring">Printemps (Mars–Mai)</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-crop-month="summer">Été (Juin–Août)</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-crop-month="autumn">Automne-Hiver</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par type">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-crop-cat="all">Tous types</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-cat="racine">Racines &amp; bulbes</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-cat="feuille">Feuilles</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-cat="fruit">Fruits &amp; graines</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-cat="vivace">Vivaces &amp; aromatiques</button>
         </div>
 
         <div class="choice-pills" role="group" aria-label="Filtrer par difficulté">
@@ -60,9 +68,15 @@
         id="legume-{{ c.slug }}"
         data-crop-slug="{{ c.slug }}"
         data-difficulty="{{ c.difficulty }}"
+        data-category="{{ c.category }}"
         data-family="{{ c.family_key }}"
         data-search="{{ c.name }} {{ c.family }} {{ c.mode }} {{ c.key_gesture }} {{ c.main_issue }} {{ c.storage_tip }}"
       >
+        {% if !c.image.is_empty() %}
+        <div class="crop-card-thumb">
+          <img src="/static/img/{{ c.image }}" alt="Planche botanique associée à {{ c.name }}" loading="lazy" decoding="async">
+        </div>
+        {% endif %}
         <header class="crop-card-head">
           <div>
             <span class="crop-family-pill">{{ c.family }}</span>
@@ -116,4 +130,8 @@
     <script type="application/json" id="climates-data">{{ climates_json|safe }}</script>
   </div>
 </section>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_crops_js }}"></script>
 {% endblock %}

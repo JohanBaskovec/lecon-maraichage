@@ -20,6 +20,9 @@ pub fn render_svg(id: &str) -> Option<&'static str> {
         "triangle-maladie" => Some(TRIANGLE_MALADIE),
         "abris-thermiques" => Some(ABRIS_THERMIQUES),
         "plan-orientation-strates" => Some(PLAN_ORIENTATION_STRATES),
+        "petits-fruits-taille" => Some(PETITS_FRUITS_TAILLE),
+        "motte-pressee-air-pruning" => Some(MOTTE_PRESSEE_AIR_PRUNING),
+        "mythes-vs-science" => Some(MYTHES_VS_SCIENCE),
         _ => None,
     }
 }
@@ -1330,4 +1333,129 @@ const PLAN_ORIENTATION_STRATES: &str = r##"<figure class="diagram-figure">
     <text x="410" y="327" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">En orientant les hautes au nord, chaque légume capte sa dose de lumière et explore un étage de sol différent.</text>
   </svg>
   <figcaption>Schéma 5.2 — Plan en strates aériennes et souterraines : associer des hauteurs et des profondeurs de racines différentes maximise la récolte par m².</figcaption>
+</figure>"##;
+
+const PETITS_FRUITS_TAILLE: &str = r##"<figure class="diagram-figure">
+  <svg viewBox="0 0 820 340" role="img" aria-labelledby="svg-vivaces-title svg-vivaces-desc" class="edu-svg">
+    <title id="svg-vivaces-title">Taille des framboisiers non remontants et remontants en deux gestes simples</title>
+    <desc id="svg-vivaces-desc">Comparaison entre la taille d'un framboisier non remontant (couper à ras les vieilles cannes sèches de 2 ans) et d'un remontant (raccourcir le sommet ayant fructifié en automne).</desc>
+
+    <rect x="10" y="10" width="388" height="320" rx="10" fill="#F7FAF4" stroke="#C7D7BE" stroke-width="1.5"/>
+    <rect x="422" y="10" width="388" height="320" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+
+    <text x="204" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#2F5938">Framboisier NON REMONTANT</text>
+    <text x="204" y="59" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#465947">1 grosse récolte groupée en juin–juillet</text>
+
+    <text x="616" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#8B6318">Framboisier REMONTANT</text>
+    <text x="616" y="59" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#5E4D3E">2 récoltes : automne (sommet) + juin suivant (bas)</text>
+
+    <!-- Left soil + canes -->
+    <rect x="34" y="254" width="340" height="22" rx="6" fill="#DDD0BC"/>
+    <!-- Old dry cane -->
+    <line x1="130" y1="254" x2="118" y2="98" stroke="#8C5A3C" stroke-width="5" stroke-linecap="round"/>
+    <line x1="104" y1="242" x2="152" y2="242" stroke="#B54A35" stroke-width="2.2" stroke-dasharray="5 3"/>
+    <text x="118" y="88" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#8C3B2B">Canne sèche (An 2)</text>
+    <text x="118" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.2" font-weight="700" fill="#B54A35">✂ Couper à ras</text>
+
+    <!-- Young green cane -->
+    <line x1="274" y1="254" x2="282" y2="108" stroke="#3D7A47" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="280" cy="144" r="5" fill="#5D9E63"/>
+    <circle cx="277" cy="186" r="5" fill="#5D9E63"/>
+    <text x="282" y="96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#2F5938">Jeune canne (An 1)</text>
+    <text x="282" y="218" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.2" font-weight="600" fill="#2F5938">✓ Conserver intacte</text>
+    <text x="204" y="302" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#2D3D2E">Donnera toutes les framboises de juin prochain</text>
+
+    <!-- Right soil + canes -->
+    <rect x="446" y="254" width="340" height="22" rx="6" fill="#DDD0BC"/>
+    <!-- Old 2-year cane -->
+    <line x1="532" y1="254" x2="522" y2="112" stroke="#8C5A3C" stroke-width="5" stroke-linecap="round"/>
+    <line x1="506" y1="242" x2="554" y2="242" stroke="#B54A35" stroke-width="2.2" stroke-dasharray="5 3"/>
+    <text x="524" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#8C3B2B">Vieille canne (2 ans)</text>
+    <text x="530" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.2" font-weight="700" fill="#B54A35">✂ Couper à ras</text>
+
+    <!-- Year 1 cane whose top fruited in autumn -->
+    <line x1="688" y1="254" x2="692" y2="164" stroke="#3D7A47" stroke-width="5.5" stroke-linecap="round"/>
+    <line x1="692" y1="164" x2="694" y2="104" stroke="#B88746" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="654" y1="164" x2="732" y2="164" stroke="#B54A35" stroke-width="2.2" stroke-dasharray="5 3"/>
+    <text x="692" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.2" font-weight="700" fill="#8B6318">Sommet déjà récolté (automne)</text>
+    <text x="692" y="155" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.2" font-weight="700" fill="#B54A35">✂ Raccourcir sous la zone sèche</text>
+    <text x="692" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.2" font-weight="600" fill="#2F5938">✓ Base verte → fruits en juin</text>
+    <text x="616" y="302" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#3D2D20">Astuce : associez les deux types pour récolter de juin à octobre</text>
+  </svg>
+  <figcaption>Schéma 9.1 — Reconnaître d'un coup d'œil quelle canne tailler en hiver selon le type de framboisier.</figcaption>
+</figure>"##;
+
+const MOTTE_PRESSEE_AIR_PRUNING: &str = r##"<figure class="diagram-figure">
+  <svg viewBox="0 0 820 330" role="img" aria-labelledby="svg-mottes-title svg-mottes-desc" class="edu-svg">
+    <title id="svg-mottes-title">Comparaison entre godet plastique (chignon racinaire) et motte pressée (auto-cernage à l'air)</title>
+    <desc id="svg-mottes-desc">À gauche, dans un godet plastique, les racines tournent en spirale contre la paroi. À droite, dans une motte pressée à l'air libre, les racines s'arrêtent net au bord et se ramifient en brosse dense.</desc>
+
+    <rect x="10" y="10" width="388" height="310" rx="10" fill="#FDF3EE" stroke="#DFC7BC" stroke-width="1.5"/>
+    <rect x="422" y="10" width="388" height="310" rx="10" fill="#F7FAF4" stroke="#C7D7BE" stroke-width="1.5"/>
+
+    <text x="204" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#8C3B2B">Godet plastique (paroi bloquante)</text>
+    <text x="616" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#2F5938">Motte pressée (auto-cernage / air-pruning)</text>
+
+    <!-- Left pot -->
+    <polygon points="144,126 264,126 248,238 160,238" fill="#7D5A3C" stroke="#4D4842" stroke-width="3"/>
+    <!-- Seedling left -->
+    <line x1="204" y1="126" x2="204" y2="86" stroke="#3D7A47" stroke-width="3.5"/>
+    <ellipse cx="188" cy="84" rx="18" ry="8" fill="#6AA168"/>
+    <ellipse cx="220" cy="84" rx="18" ry="8" fill="#6AA168"/>
+    <!-- Spiraling circling roots -->
+    <path d="M204 126 C204 166 250 176 248 206 C246 232 166 232 164 214 C162 198 240 202 240 226 C240 235 170 236 172 224" fill="none" stroke="#FAF3E0" stroke-width="2.6"/>
+    <text x="204" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#8C3B2B">Chignon racinaire au fond</text>
+    <text x="204" y="286" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#5E4D3E">Reprise plus lente (7–10 j) + déchet plastique</text>
+
+    <!-- Right freestanding cube -->
+    <rect x="556" y="126" width="120" height="112" rx="4" fill="#5D432E" stroke="#3B2B1E" stroke-width="1.5"/>
+    <!-- Air arrows -->
+    <text x="514" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#2B5E5B">AIR →</text>
+    <text x="718" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#2B5E5B">← AIR</text>
+    <!-- Seedling right -->
+    <line x1="616" y1="126" x2="616" y2="82" stroke="#2F5938" stroke-width="4"/>
+    <ellipse cx="596" cy="80" rx="21" ry="9" fill="#589457"/>
+    <ellipse cx="636" cy="80" rx="21" ry="9" fill="#589457"/>
+    <!-- Dense branching roots stopping neatly at edges -->
+    <path d="M616 126 L616 226 M616 146 L568 158 M616 146 L664 158 M616 170 L562 182 M616 170 L670 182 M616 196 L568 212 M616 196 L664 212 M592 152 L578 172 M640 152 L654 172 M588 184 L574 202 M644 184 L658 202" fill="none" stroke="#FAF3E0" stroke-width="2.1" stroke-linecap="round"/>
+    <text x="616" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#2F5938">Brosse de centaines de pointes actives</text>
+    <text x="616" y="286" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#2D3D2E">Reprise immédiate au jardin • 0 plastique • sans tourbe</text>
+  </svg>
+  <figcaption>Schéma 9.2 — Pourquoi l'auto-cernage à l'air supprime le chignon racinaire et accélère la reprise en pleine terre.</figcaption>
+</figure>"##;
+
+const MYTHES_VS_SCIENCE: &str = r##"<figure class="diagram-figure">
+  <svg viewBox="0 0 820 340" role="img" aria-labelledby="svg-mythes-title svg-mythes-desc" class="edu-svg">
+    <title id="svg-mythes-title">Méthode de la demi-planche témoin pour tester une pratique au jardin</title>
+    <desc id="svg-mythes-desc">Protocole simple sur une même planche de 80 cm : moitié A témoin inchangée et moitié B avec la pratique testée, pour comparer objectivement levée, santé et récolte.</desc>
+
+    <rect x="10" y="10" width="800" height="320" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="16.5" font-weight="700" fill="#25201A">La méthode de la « demi-planche témoin »</text>
+    <text x="410" y="60" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#594F44">Même sol • Même variété • Même date de semis • Même arrosage</text>
+
+    <!-- Single bed split in half -->
+    <rect x="44" y="88" width="356" height="148" rx="8" fill="#EFE8DA" stroke="#B8A98F" stroke-width="1.8"/>
+    <rect x="420" y="88" width="356" height="148" rx="8" fill="#E9F2E6" stroke="#2F5938" stroke-width="1.8"/>
+    <line x1="410" y1="82" x2="410" y2="244" stroke="#8C3B2B" stroke-width="2.2" stroke-dasharray="6 4"/>
+
+    <text x="222" y="116" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#3D2D20">Moitié A — TÉMOIN (inchangée)</text>
+    <text x="222" y="142" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#594F44">Pratique habituelle du jardin</text>
+    <text x="222" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#594F44">(ex. paillis paille classique,</text>
+    <text x="222" y="182" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#594F44">arrosage à l'eau de pluie seule)</text>
+    <rect x="116" y="198" width="212" height="24" rx="5" fill="#FAF7F0" stroke="#C9BCA5"/>
+    <text x="222" y="214" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#3D2D20">Mesure : date levée + kg récoltés</text>
+
+    <text x="598" y="116" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#2F5938">Moitié B — PRATIQUE TESTÉE</text>
+    <text x="598" y="142" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">UN SEUL changement à la fois</text>
+    <text x="598" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#2D3D2E">(ex. extrait de consoude à 10 %,</text>
+    <text x="598" y="182" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" fill="#2D3D2E">ou nouveau paillis de feuilles broyées)</text>
+    <rect x="492" y="198" width="212" height="24" rx="5" fill="#FAF7F0" stroke="#A7C4A0"/>
+    <text x="598" y="214" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#2F5938">Mesure : date levée + kg récoltés</text>
+
+    <!-- Bottom conclusion box -->
+    <rect x="44" y="258" width="732" height="52" rx="8" fill="#FBF5E6" stroke="#DFD5C3"/>
+    <text x="410" y="280" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#8B6318">Pourquoi ce protocole bat toutes les rumeurs :</text>
+    <text x="410" y="298" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">Même météo, même terre : si B ne dépasse pas A, vous économisez temps et effort dès la saison suivante !</text>
+  </svg>
+  <figcaption>Schéma 9.3 — Le réflexe scientifique au potager : ne tester qu'une seule variable à la fois face à un témoin simultané.</figcaption>
 </figure>"##;

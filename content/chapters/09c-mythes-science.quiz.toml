@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 9.3 — Mythes du potager et esprit critique"
+intro = "Cinq questions pour trier le vrai du faux en agronomie biologique et mener vos propres observations fiables."
+
+[[questions]]
+id = "myt-q1"
+kind = "choice"
+prompt = "Face au calendrier lunaire, quels critères déterminent réellement la réussite d'un semis selon les essais agronomiques ?"
+options = [
+  "Uniquement la phase exacte de la pleine lune, quelle que soit la température de la terre.",
+  "La température du sol, son état ressuyé, la qualité du semis (profondeur et plombage) et la météo réelle des jours suivants.",
+  "Le fait de semer obligatoirement après minuit pour éviter la lumière du jour.",
+  "La couleur de l'arrosoir utilisé pour humidifier le sillon."
+]
+correct_index = 1
+explanation = "Les essais comparatifs contrôlés ne montrent pas d'effet reproductible de la Lune sur les récoltes : température du sol, humidité ressuyée et météo locale gouvernent la germination."
+
+[[questions]]
+id = "myt-q2"
+kind = "choice"
+image = "purins-plantes-jardin.webp"
+prompt = "Quel est le rôle réel, chimiquement mesurable, d'un extrait fermenté de consoude (au centre de la planche) dilué à 10 % ?"
+options = [
+  "Éradiquer définitivement le mildiou installé sur les tomates en 24 heures.",
+  "Apporter un coup de pouce soluble riche en potassium (K⁺) pour soutenir floraison et fructification, en complément d'un sol vivant.",
+  "Remplacer totalement le compost, le paillage et l'arrosage pendant trois ans.",
+  "Tuer instantanément toutes les limaces et tous les doryphores du potager."
+]
+correct_index = 1
+explanation = "La consoude concentre beaucoup de potassium grâce à ses racines profondes : son extrait fermenté est un bon complément liquide doux, mais ne remplace ni l'humus ni la prophylaxie."
+
+[[questions]]
+id = "myt-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : Étaler une couche épaisse de marc de café frais directement sur un semis de carottes booste la germination et bloque à coup sûr toutes les limaces."
+answer = false
+explanation = "Faux ! Le marc de café frais contient de la caféine qui freine la germination de nombreuses graines (effet allélopathique) et n'arrête pas les limaces dès qu'il pleut. Sa vraie place idéale est dans le tas de compost."
+
+[[questions]]
+id = "myt-q4"
+kind = "choice"
+image = "essai-comparatif-planches.webp"
+prompt = "D'après cette coupe comparée, pourquoi une haute butte pentue (à droite) pose-t-elle souvent problème en été ?"
+options = [
+  "Parce qu'elle augmente la surface exposée au vent et au soleil, accélérant le dessèchement du sol et le ruissellement de l'eau.",
+  "Parce que les racines des légumes ne peuvent pas pousser au-dessus du niveau du sol.",
+  "Parce que la gravité empêche l'azote de monter dans une butte de plus de 30 cm.",
+  "Parce que les vers de terre ne supportent aucune pente supérieure à 5 degrés."
+]
+correct_index = 0
+explanation = "Sauf en terrain marécageux ou très argileux inondable (où une petite surélévation de 15 cm aide au drainage), une haute butte évapore beaucoup plus vite l'eau qu'une planche plate paillée."
+
+[[questions]]
+id = "myt-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre la méthode de la « demi-planche témoin » pour vérifier honnêtement si une nouvelle pratique marche dans votre jardin :"
+steps = [
+  "Choisir une seule planche homogène et y semer la même variété, le même jour, avec le même arrosage",
+  "Appliquer la nouvelle pratique uniquement sur une moitié et laisser l'autre moitié comme témoin inchangé",
+  "Noter régulièrement dans votre carnet de terrain les dates de levée, la santé des feuilles et les poids récoltés",
+  "Comparer objectivement les deux moitiés en fin de saison avant de généraliser ou d'abandonner la technique"
+]
+explanation = "Sans zone témoin côte à côte, impossible de savoir si une bonne récolte vient de la recette testée ou simplement d'une météo plus clémente cette année-là !"

@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 9.2 — Mottes pressées, substrat sans tourbe et couche chaude"
+intro = "Cinq questions pour maîtriser l'élevage de plants sans plastique et la thermique d'une couche chaude."
+
+[[questions]]
+id = "mot-q1"
+kind = "choice"
+image = "presse-mottes-semis.webp"
+prompt = "Quel phénomène biologique explique pourquoi les plants en mottes pressées (visibles ci-dessus) reprennent si vite au potager ?"
+options = [
+  "L'auto-cernage racinaire (air-pruning) : au contact de l'air extérieur, les pointes stoppent leur allongement et se ramifient en brosse dense sans former de chignon.",
+  "L'acier du presse-mottes magnétise les graines pour qu'elles germent deux fois plus vite.",
+  "L'absence de pot empêche totalement les racines de pousser avant le repiquage en pleine terre.",
+  "Le cube sèche complètement en 24 heures, ce qui met la plante en dormance protectrice."
+]
+correct_index = 0
+explanation = "Sans paroi en plastique, aucune racine ne tourne en rond : l'air cernant la pointe déclenche une ramification interne très dense, prête à coloniser le sol dès le repiquage."
+
+[[questions]]
+id = "mot-q2"
+kind = "choice"
+prompt = "Pourquoi ajoute-t-on environ 10 % de terre de jardin argilo-limoneuse fine dans un terreau à mottes sans tourbe ?"
+options = [
+  "Pour rendre le substrat acide (pH 4,5) comme de la tourbe pure.",
+  "Pour apporter un liant minéral naturel qui assure la cohésion mécanique du cube lors du démoulage et des arrosages.",
+  "Pour bloquer la germination des graines pendant les quinze premiers jours.",
+  "Pour empêcher l'eau de pénétrer à l'intérieur de la motte."
+]
+correct_index = 1
+explanation = "Les fibres végétales sans tourbe (bois, coco) manquent parfois de cohésion : une petite fraction d'argile/limon fin et un mouillage suffisant soudent parfaitement le cube."
+
+[[questions]]
+id = "mot-q3"
+kind = "boolean"
+image = "couche-chaude-chassis.webp"
+prompt = "Vrai ou Faux : Sur une couche chaude fraîchement montée, il faut semer immédiatement dès le jour 3 pendant le pic de chaleur (« coup de feu ») pour faire germer les graines plus vite."
+answer = false
+explanation = "Faux ! Pendant le « coup de feu » (jours 3 à 7), la fermentation peut dépasser 55 °C dans le fumier et 30–35 °C dans le terreau, ce qui tue les graines et les jeunes racines. On attend toujours que le terreau redescende sous 22–25 °C."
+
+[[questions]]
+id = "mot-q4"
+kind = "choice"
+prompt = "Comment reconnaître à la main que l'humidité de votre mélange est idéale pour former des mottes pressées qui se tiennent ?"
+options = [
+  "Le mélange doit être parfaitement sec et poussiéreux comme de la farine.",
+  "En serrant fermement une poignée dans le poing, 3 à 5 gouttes d'eau perlent entre les doigts et la motte garde l'empreinte des doigts.",
+  "Le terreau doit flotter dans une bassine d'eau liquide comme une soupe.",
+  "L'humidité n'a aucune importance : seule la force du ressort du presse-mottes compte."
+]
+correct_index = 1
+explanation = "Un substrat à mottes doit être nettement plus mouillé qu'un terreau de godet classique (test des 3–5 gouttes au poing) afin que l'eau crée des ponts capillaires maintenant le cube."
+
+[[questions]]
+id = "mot-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre les étapes pour installer et utiliser une couche chaude sous châssis sans brûler vos semis :"
+steps = [
+  "Déposer 35–40 cm de fumier frais pailleux humidifié dans le fond du coffre et tasser modérément",
+  "Recouvrir de 15 cm de terreau fin tamisé et fermer le châssis pour lancer la fermentation",
+  "Surveiller le thermomètre pendant le « coup de feu » et attendre que le terreau redescende sous 22–25 °C",
+  "Semer les cultures précoces et ouvrir la vitre avec une cale dès que le soleil réchauffe l'air intérieur"
+]
+explanation = "Monter la matière fermentescible, isoler sous 15 cm de terreau, laisser passer le coup de feu (thermomètre < 25 °C), puis semer et aérer au soleil !"

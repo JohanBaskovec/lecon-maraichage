@@ -8,47 +8,43 @@
         <p class="eyebrow">Antisèches de terrain • Format imprimable</p>
         <h1>Fiches mémo du potager manuel</h1>
         <p class="section-desc">
-          Six fiches synthétiques conçues pour être imprimées (ou enregistrées en PDF) et affichées dans votre cabane à outils.
+          {{ sheets.len() }} fiches synthétiques générées directement depuis le cours, prêtes à imprimer (ou enregistrer en PDF) pour votre cabane à outils.
         </p>
       </div>
       <button type="button" class="btn btn-primary no-print" id="print-sheets-btn">Imprimer / Enregistrer en PDF</button>
     </header>
 
     <div class="sheets-stack">
-      <article class="sheet-card" id="fiche-1">
+      {% for s in sheets %}
+      <article class="sheet-card" id="{{ s.id }}">
         <header class="sheet-card-head">
-          <span class="sheet-num">Fiche 1</span>
-          <h2>Les 7 grandes familles potagères &amp; la rotation sur 4 ans</h2>
+          <span class="sheet-num">Fiche {{ s.number }}</span>
+          <h2>{{ s.title }}</h2>
         </header>
+
+        {% if s.kind == "table" %}
         <div class="dash-table-wrap">
           <table class="sheet-table">
             <thead>
               <tr>
-                <th>Famille</th>
-                <th>Légumes phares</th>
-                <th>Année type</th>
-                <th>Besoin en compost</th>
+                {% for col in s.columns %}
+                <th>{{ col }}</th>
+                {% endfor %}
               </tr>
             </thead>
             <tbody>
-              <tr><td><strong>Solanacées</strong></td><td>Tomate, pomme de terre, aubergine, poivron</td><td>Année 1 (Fruits)</td><td>Généreux (4–5 cm compost mûr)</td></tr>
-              <tr><td><strong>Cucurbitacées</strong></td><td>Courgette, courge, potimarron, concombre</td><td>Année 1 (Fruits)</td><td>Généreux (4–5 cm compost mûr)</td></tr>
-              <tr><td><strong>Apiacées</strong></td><td>Carotte, panais, persil, céleri, fenouil</td><td>Année 2 (Racines)</td><td>Aucun fumier frais (racines droites)</td></tr>
-              <tr><td><strong>Alliacées</strong> (Amaryllidacées)</td><td>Oignon, ail, échalote, poireau</td><td>Année 2 (Bulbes)</td><td>Aucun compost frais (évite pourriture)</td></tr>
-              <tr><td><strong>Amaranthacées</strong> (ex-Chénopodiacées)</td><td>Betterave (An 2), blette &amp; épinard (An 3)</td><td>Année 2–3</td><td>Modéré (sol déjà digéré)</td></tr>
-              <tr><td><strong>Brassicacées</strong></td><td>Radis &amp; navet (An 2) ; choux &amp; roquette (An 3)</td><td>Année 2–3</td><td>2 cm (3–4 cm pour choux pommés gourmands)</td></tr>
-              <tr><td><strong>Fabacées</strong></td><td>Haricot, petit pois, fève, trèfle incarnat</td><td>Année 4 (Régénération)</td><td>Nul — nodosités fixatrices de N₂</td></tr>
+              {% for row in s.rows %}
+              <tr>
+                {% for cell in row %}
+                <td>{% if loop.first %}<strong>{{ cell }}</strong>{% else %}{{ cell }}{% endif %}</td>
+                {% endfor %}
+              </tr>
+              {% endfor %}
             </tbody>
           </table>
         </div>
-        <p class="sheet-tip"><strong>Réflexe clé :</strong> coupez les haricots, pois et fèves au ras du sol en fin de culture en laissant les racines en place, et ramassez chaque tubercule de pomme de terre oublié (foyer hivernal du mildiou).</p>
-      </article>
 
-      <article class="sheet-card" id="fiche-2">
-        <header class="sheet-card-head">
-          <span class="sheet-num">Fiche 2</span>
-          <h2>Repères de semis : profondeur, température et levée</h2>
-        </header>
+        {% else if s.kind == "crops_table" %}
         <div class="dash-table-wrap">
           <table class="sheet-table">
             <thead>
@@ -75,42 +71,8 @@
             </tbody>
           </table>
         </div>
-        <p class="sheet-tip"><strong>Règle universelle :</strong> semez à 2–3× l'épaisseur de la graine, plombez légèrement (ou voile de compost tamisé en sol argileux battant), et gardez humide sans noyer jusqu'à la levée.</p>
-      </article>
 
-      <article class="sheet-card" id="fiche-3">
-        <header class="sheet-card-head">
-          <span class="sheet-num">Fiche 3</span>
-          <h2>Les paillis vivants &amp; le rapport Carbone / Azote (C/N)</h2>
-        </header>
-        <div class="dash-table-wrap">
-          <table class="sheet-table">
-            <thead>
-              <tr>
-                <th>Matériau</th>
-                <th>Rapport C/N</th>
-                <th>Épaisseur</th>
-                <th>Usage idéal</th>
-                <th>Précaution</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Paille</strong></td><td>80–100 (très carboné)</td><td>8–10 cm</td><td>Fraises, tomates, courges</td><td>Toujours en surface, jamais enfouie</td></tr>
-              <tr><td><strong>Foin de prairie</strong></td><td>25–35 (équilibré)</td><td>8–10 cm</td><td>Tous légumes déjà levés</td><td>Dégager 3–5 cm autour des collets (limaces)</td></tr>
-              <tr><td><strong>Feuilles mortes</strong></td><td>40–60 (humus fongique)</td><td>6–10 cm</td><td>Couverture d'hiver</td><td>Mélanger feuilles fines &amp; coriaces</td></tr>
-              <tr><td><strong>BRF (rameaux &lt; 7 cm)</strong></td><td>50–70 (ligneux)</td><td>2–3 cm / allées</td><td>Allées, petits fruits, automne</td><td>Faim d'azote temporaire si enfoui au printemps</td></tr>
-              <tr><td><strong>Tontes séchées</strong></td><td>15–20 (azoté)</td><td>2–3 cm max</td><td>Coup de fouet feuilles &amp; courges</td><td>Toujours faire faner 24–48 h avant pose</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="sheet-tip"><strong>Arrosage :</strong> toujours arroser généreusement <em>avant</em> de poser le paillis sur sol sec, puis arroser copieux (10–15 L/m²) tous les 3 à 5 jours au pied le matin tôt (ou goutte-à-goutte gravitaire / oyas au-delà de 30–40 m²).</p>
-      </article>
-
-      <article class="sheet-card" id="fiche-4">
-        <header class="sheet-card-head">
-          <span class="sheet-num">Fiche 4</span>
-          <h2>Calendrier mémo de première année (adaptable par climat)</h2>
-        </header>
+        {% else if s.kind == "climate_calendar" %}
         <div class="sheet-climate-bar no-print" role="group" aria-label="Adapter le calendrier à votre climat">
           <span class="sheet-climate-label">Zone climatique :</span>
           {% for cl in climates %}
@@ -118,103 +80,70 @@
           {% endfor %}
         </div>
         <div class="sheet-climate-box" id="sheet-climate-box">
-          <strong>Climat tempéré de plaine (référence)</strong> — Fin habituelle des gelées : <em>Mi-mai (Saints de Glace)</em>.
-          <span id="sheet-climate-summary">Semis rustiques de mars à avril ; plantations frileuses (tomates, courgettes, haricots) après mi-mai.</span>
-        </div>
-        <div class="sheet-seasons-grid">
-          <div class="sheet-season">
-            <h3>Printemps (Mars – Mai)</h3>
-            <ul>
-              <li><strong>Mars :</strong> écarter le paillis d'hiver, aérer à la grelinette sur sol ressuyé ; semer radis, pois, épinards, laitues (voile P17 si gel) ; semis de tomates en godets au chaud.</li>
-              <li><strong>Avril :</strong> faux-semis puis carottes et betteraves ; poser les <strong>filets anti-insectes dès le semis/plantation</strong> (sur planche rotée !) ; rempoter et aérer les châssis dès que le soleil sort.</li>
-              <li><strong>Mi-mai :</strong> après les dernières gelées, planter tomates/courgettes (endurcies 7 j) et semer haricots verts.</li>
-            </ul>
-            <p class="sheet-season-climate" id="sheet-cl-spring"></p>
-          </div>
-          <div class="sheet-season">
-            <h3>Été (Juin – Août)</h3>
-            <ul>
-              <li><strong>Juin :</strong> arroser à fond puis pailler (8 cm) en dégageant les collets ; tuteurer les tomates (nœud en « 8 »), butter pommes de terre et poireaux.</li>
-              <li><strong>Juillet :</strong> récolter courgettes jeunes (20 cm) et haricots souvent ; arroser au pied le matin tôt ; épamprer les 30 cm bas des tomates.</li>
-              <li><strong>Mi-août :</strong> semer mâche, épinards d'hiver, radis d'automne et engrais vert (phacélie) sur les planches libérées.</li>
-            </ul>
-            <p class="sheet-season-climate" id="sheet-cl-summer"></p>
-          </div>
-          <div class="sheet-season">
-            <h3>Automne – Hiver (Sept. – Fév.)</h3>
-            <ul>
-              <li><strong>Sept. – Oct. :</strong> récolter courges avant gel (+ 10–15 j d'affinage au chaud), sécher oignons 10–15 j à l'ombre ventilée, stocker carottes au sable (0–4 °C).</li>
-              <li><strong>Novembre :</strong> couvrir toute planche libre de feuilles mortes ou compost ; décrasser les lames au sable sec + huile non siccative, huiler les manches en frêne.</li>
-              <li><strong>Hiver :</strong> récolter mâche, poireaux et panais sous paillis ou voile P17 ; préparer le plan de rotation dans le carnet.</li>
-            </ul>
-            <p class="sheet-season-climate" id="sheet-cl-autumn"></p>
+          <p class="sheet-climate-summary" id="sheet-climate-summary">
+            <strong>Climat tempéré de plaine (référence)</strong> — Fin habituelle des gelées : <strong>Mi-mai (Saints de Glace)</strong>.
+          </p>
+          <div class="sheet-seasons-grid">
+            <div class="sheet-season-col">
+              <h3>Printemps (Mars–Mai)</h3>
+              <p id="sheet-spring-note">Semis rustiques de mars à avril ; plantations frileuses (tomates, courgettes, haricots) après mi-mai.</p>
+              <ul>
+                <li><strong>Mars–Avril :</strong> radis, épinards, petits pois, fèves, laitues, carottes (faux-semis), pommes de terre.</li>
+                <li><strong>Après dernier gel :</strong> tomates, courgettes, courges, haricots verts, basilic.</li>
+              </ul>
+            </div>
+            <div class="sheet-season-col">
+              <h3>Été (Juin–Août)</h3>
+              <p id="sheet-summer-note">Paillage épais (8–10 cm) dès juin et arrosage copieux espacé au pied.</p>
+              <ul>
+                <li><strong>Juin–Juillet :</strong> tuteurage tomates, repiquage poireaux &amp; choux sous filet, semis fenouil/betterave.</li>
+                <li><strong>Fin août :</strong> semis d'automne-hiver (mâche, épinards, navets, radis, roquette).</li>
+              </ul>
+            </div>
+            <div class="sheet-season-col">
+              <h3>Automne &amp; Hiver (Sept–Fév)</h3>
+              <p id="sheet-autumn-note">Semez mâche, épinards d'hiver et engrais verts entre mi-août et fin septembre.</p>
+              <ul>
+                <li><strong>Sept–Oct :</strong> récolte courges avant gel, engrais verts, plantation ail/échalotes, feuilles mortes.</li>
+                <li><strong>Nov–Fév :</strong> plantation petits fruits racines nues, P17/châssis, entretien outils &amp; plan N+1.</li>
+              </ul>
+            </div>
           </div>
         </div>
-      </article>
 
-      <article class="sheet-card" id="fiche-5">
-        <header class="sheet-card-head">
-          <span class="sheet-num">Fiche 5</span>
-          <h2>Diagnostic rapide : auxiliaires, ravageurs &amp; maladies</h2>
-        </header>
+        {% else if s.kind == "diagnostics_table" %}
         <div class="dash-table-wrap">
           <table class="sheet-table">
             <thead>
               <tr>
-                <th>Symptôme ou organisme observé</th>
-                <th>Nature</th>
-                <th>Cause principale</th>
-                <th>Geste juste en bio</th>
+                <th>Observation</th>
+                <th>Diagnostic</th>
+                <th>Geste immédiat en bio</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td><strong>Larve gris-bleu à points orange (alligator)</strong></td><td>Allié (larve de coccinelle)</td><td>Mange 100 pucerons/jour</td><td>Ne rien pulvériser (même pas savon noir !)</td></tr>
-              <tr><td><strong>Taches brun-olive + duvet pâle au revers</strong></td><td>Mildiou (oomycète)</td><td>Eau liquide sur feuilles (6–12 h)</td><td>Retirer feuilles par temps sec, abri parapluie, arrosage au pied</td></tr>
-              <tr><td><strong>Taches rondes en « cible » + halo jaune</strong></td><td>Alternariose (champignon)</td><td>Vieilles feuilles basses / éclaboussures</td><td>Épamprer le bas, pailler épais, poursuivre la récolte</td></tr>
-              <tr><td><strong>Poudre blanche farineuse sur courgette</strong></td><td>Oïdium (champignon)</td><td>Nuits humides + stress hydrique racines</td><td>Arroser régulier au pied sous paillis, retirer vieilles feuilles</td></tr>
-              <tr><td><strong>Dessous noir, sec et enfoncé (tomate)</strong></td><td>Cul noir (physiologique)</td><td>Arrosage irrégulier bloquant Ca²⁺</td><td>0 traitement ! Pailler et régulariser les arrosages</td></tr>
-              <tr><td><strong>Petits trous en « criblure » sur choux/radis</strong></td><td>Altises (coléoptères)</td><td>Sol sec et chaud</td><td>Arrosages frais + filet maille fine (0,8 mm) dès le semis</td></tr>
+              {% for d in diagnostics_cases %}
+              <tr>
+                <td>{{ d.symptom }}</td>
+                <td><strong><a href="/diagnostic#cas-{{ d.id }}" class="sheet-crop-link">{{ d.diagnosis }}</a></strong></td>
+                <td>{{ d.action_now }}</td>
+              </tr>
+              {% endfor %}
             </tbody>
           </table>
         </div>
-        <p class="sheet-tip"><strong>Règle sanitaire :</strong> la bouillie bordelaise (cuivre) s'accumule durablement dans le sol et nuit aux vers de terre et mycorhizes — privilégiez toujours aération, paillage, filets et variétés tolérantes.</p>
-      </article>
+        {% endif %}
 
-      <article class="sheet-card" id="fiche-6">
-        <header class="sheet-card-head">
-          <span class="sheet-num">Fiche 6</span>
-          <h2>Repiquage, abris froids &amp; conservation d'hiver</h2>
-        </header>
-        <div class="sheet-seasons-grid">
-          <div class="sheet-season">
-            <h3>Profondeur de repiquage</h3>
-            <ul>
-              <li><strong>Enterrer profond :</strong> tomates (jusqu'aux premières vraies feuilles → racines adventives), poireaux (au fond d'un sillon de 12–15 cm), choux (jusqu'aux cotylédons).</li>
-              <li><strong>Collet strictement affleurant :</strong> laitues (le cœur pourrit si enterré), courges, courgettes, concombres (motte intacte !), céleris.</li>
-              <li><strong>Geste clé :</strong> planter le soir, <em>borner</em> la terre sans lisser l'argile, former une cuvette et arroser généreusement.</li>
-            </ul>
-          </div>
-          <div class="sheet-season">
-            <h3>Abris froids sans chauffage</h3>
-            <ul>
-              <li><strong>Voile P17 :</strong> +2 à +3 °C, laisse passer pluie et air, peu de risque de surchauffe.</li>
-              <li><strong>Mini-tunnel nantais :</strong> +3 à +4 °C la nuit ; relever un côté dès le soleil de mars.</li>
-              <li><strong>Châssis froid vitré :</strong> +4 à +6 °C la nuit, mais dépasse 40 °C en 30 min fermé au soleil → cale d'aération obligatoire le matin !</li>
-            </ul>
-          </div>
-          <div class="sheet-season">
-            <h3>Conservation naturelle</h3>
-            <ul>
-              <li><strong>Courges :</strong> récolter avant gel, affiner 10–15 j à 20–25 °C, puis stocker à 12–16 °C au sec (4–8 mois).</li>
-              <li><strong>Oignons &amp; ail :</strong> sécher 10–15 j à l'ombre ventilée, stocker au sec à 12–15 °C (éviter 5–10 °C qui fait germer).</li>
-              <li><strong>Pommes de terre :</strong> obscurité totale (anti-solanine), 6–8 °C, loin des oignons et pommes.</li>
-              <li><strong>Carottes / panais :</strong> sable humide 0–4 °C (panais &amp; poireaux se gardent aussi en terre sous paillis).</li>
-            </ul>
-          </div>
-        </div>
+        <p class="sheet-tip"><strong>{{ s.tip_label }} :</strong> {{ s.tip }}</p>
       </article>
+      {% endfor %}
     </div>
+
     <script type="application/json" id="sheets-climates-data">{{ climates_json|safe }}</script>
   </div>
 </section>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_sheets_js }}"></script>
 {% endblock %}

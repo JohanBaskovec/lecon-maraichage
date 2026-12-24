@@ -111,6 +111,11 @@ function mountQuiz() {
 
   function renderQuestion(q, idx) {
     const num = idx + 1;
+    const imgHtml = q.image
+      ? `<figure class="quiz-q-figure"><img src="/static/img/${escapeHtml(
+          q.image
+        )}" alt="Planche botanique d'observation" loading="lazy" decoding="async"></figure>`
+      : "";
 
     if (q.kind === "choice") {
       const shuffled = choiceOrder.get(q.id) || [];
@@ -127,6 +132,7 @@ function mountQuiz() {
         <div class="quiz-question" data-question-id="${escapeHtml(q.id)}">
           <fieldset class="quiz-fieldset">
             <legend class="quiz-q-title">${num}. ${escapeHtml(q.prompt)}</legend>
+            ${imgHtml}
             ${body}
           </fieldset>
           <div class="quiz-explanation" data-explanation="${escapeHtml(q.id)}" hidden></div>
@@ -150,6 +156,7 @@ function mountQuiz() {
         <div class="quiz-question" data-question-id="${escapeHtml(q.id)}">
           <fieldset class="quiz-fieldset">
             <legend class="quiz-q-title">${num}. ${escapeHtml(q.prompt)}</legend>
+            ${imgHtml}
             ${body}
           </fieldset>
           <div class="quiz-explanation" data-explanation="${escapeHtml(q.id)}" hidden></div>
@@ -165,6 +172,7 @@ function mountQuiz() {
     return `
       <div class="quiz-question" data-question-id="${escapeHtml(q.id)}">
         <p class="quiz-q-title">${num}. ${escapeHtml(q.prompt)}</p>
+        ${imgHtml}
         ${body}
         <div class="quiz-explanation" data-explanation="${escapeHtml(q.id)}" hidden></div>
       </div>
@@ -246,6 +254,7 @@ function mountQuiz() {
       let score = 0;
       const total = quiz.questions.length;
       const missedIds = [];
+      const submittedAnswers = {};
 
       for (const q of quiz.questions) {
         const container = mount.querySelector(`[data-question-id="${CSS.escape(q.id)}"]`);
@@ -258,6 +267,7 @@ function mountQuiz() {
         if (q.kind === "choice") {
           const checked = form.querySelector(`input[name="q_${CSS.escape(q.id)}"]:checked`);
           const selected = checked ? Number(checked.value) : -1;
+          submittedAnswers[q.id] = selected;
           isCorrect = selected === q.correct_index;
 
           container.querySelectorAll(".quiz-option").forEach((lbl) => {
@@ -269,6 +279,7 @@ function mountQuiz() {
         } else if (q.kind === "boolean") {
           const checked = form.querySelector(`input[name="q_${CSS.escape(q.id)}"]:checked`);
           const selected = checked ? checked.value === "true" : null;
+          submittedAnswers[q.id] = selected;
           isCorrect = selected === q.answer;
 
           container.querySelectorAll(".quiz-option").forEach((lbl) => {
@@ -279,6 +290,7 @@ function mountQuiz() {
           });
         } else if (q.kind === "order") {
           const list = orderState.get(q.id) || [];
+          submittedAnswers[q.id] = list.map((item) => item.origIdx);
           isCorrect = list.every((item, idx) => item.origIdx === idx);
           const ol = container.querySelector(".order-list");
           if (ol) {
@@ -313,6 +325,23 @@ function mountQuiz() {
       });
       if (submitBtn) submitBtn.hidden = true;
       if (resetBtn) resetBtn.hidden = false;
+
+      // Authoritative server-side grading & persistence (falls back cleanly to localStorage if offline)
+      let persistedByServer = false;
+      try {
+        const res = await fetch(`/api/v1/quizzes/${encodeURIComponent(chapterSlug)}/submit`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ answers: submittedAnswers }),
+        });
+        if (res.ok) {
+          const srv = await res.json();
+          if (typeof srv.score === "number") score = srv.score;
+          if (srv.progress) persistedByServer = true;
+        }
+      } catch {
+        // Offline fallback below
+      }
 
       if (summaryEl) {
         const perfect = score === total;
@@ -380,10 +409,12 @@ function mountQuiz() {
         tocScore.textContent = `Meilleur score : ${best} / ${total}`;
       }
 
-      try {
-        await recordQuizAttempt(chapterSlug, score, total, missedIds);
-      } catch {
-        // Handled with localStorage fallback inside recordQuizAttempt.
+      if (!persistedByServer) {
+        try {
+          await recordQuizAttempt(chapterSlug, score, total, missedIds);
+        } catch {
+          // Handled with localStorage fallback inside recordQuizAttempt.
+        }
       }
     });
   }

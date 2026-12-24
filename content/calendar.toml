@@ -1,0 +1,194 @@
+# Calendrier mensuel « Ce mois-ci au potager » — L'Atelier du Sol Vivant
+# Alimente la page /ce-mois en croisant les gestes mensuels avec content/crops.toml et la zone climatique.
+
+[[months]]
+number = 1
+name = "Janvier"
+season = "Hiver"
+headline = "Observer, dessiner son plan et laisser la vie du sol au repos"
+summary = "La terre dort mais le maraîcher prépare toute sa réussite de l'année au chaud : plan de rotation, commande de graines reproductibles et entretien des outils."
+tasks = [
+  "Dessinez votre plan de rotation sur 4 ans et la répartition des strates (plantes hautes au nord, basses au sud).",
+  "Vérifiez vos sachets de graines (test de germination sur essuie-tout humide pour les vieux sachets) et commandez vos variétés bio.",
+  "Affûtez votre sarcloir oscillant à la lime (25–30°) et passez de l'huile de lin sur vos manches en frêne.",
+  "Aérez vos châssis et tunnels aux heures ensoleillées dès que la température dépasse 12 °C à l'intérieur.",
+  "Surveillez vos légumes de garde en cave (retirez aussitôt une pomme de terre ou une courge qui s'abîme)."
+]
+chapter_slug = "plan-potager-associations-vivaces"
+chapter_number = "5.2"
+
+[[months]]
+number = 2
+name = "Février"
+season = "Fin d'hiver"
+headline = "Réveiller la pépinière au chaud et planter les premiers rustiques"
+summary = "Les jours rallongent nettement : c'est le moment des semis précoces au chaud (poivrons, aubergines, poireaux) et de l'installation de la couche chaude."
+tasks = [
+  "Lancez les semis au chaud (22–26 °C) des poivrons, piments et aubergines, ainsi que les premiers poireaux et laitues sous abri.",
+  "Montez une couche chaude sous châssis froid si vous souhaitez prendre 3 semaines d'avance sans électricité.",
+  "En sol ressuyé (jamais collant !), plantez ail rose, échalotes et framboisiers/groseilliers à racines nues.",
+  "Étalez 2 à 3 cm de compost mûr en surface des planches prévues pour les légumes gourmands.",
+  "Semez les premières fèves et petits pois en climat doux ou sous voile P17."
+]
+chapter_slug = "mottes-pressees-et-pepiniere"
+chapter_number = "9.2"
+
+[[months]]
+number = 3
+name = "Mars"
+season = "Début de printemps"
+headline = "Premiers semis en pleine terre et semis des tomates en godets"
+summary = "La terre se réchauffe doucement (6–10 °C) : on lance les légumes rustiques dehors et les tomates au chaud, tout en préparant les faux-semis."
+tasks = [
+  "Semez vos tomates en godets ou mottes pressées vers mi-mars (6 à 8 semaines avant la plantation de mi-mai) et mettez-les en pleine lumière dès la levée.",
+  "Faites le test de la boule en main : si la terre s'effrite, passez la grelinette sans retourner et préparez vos planches de 80 cm.",
+  "Lancez un faux-semis de 15 jours sur la future planche de carottes, puis scalpez au stade fil blanc.",
+  "Semez en pleine terre : radis, épinards, petits pois, fèves, laitues rustiques, navets primeurs et premières carottes.",
+  "Plantez les oignons en bulbilles sur sol bien drainé et les fraisiers de printemps."
+]
+chapter_slug = "faux-semis"
+chapter_number = "3.2"
+
+[[months]]
+number = 4
+name = "Avril"
+season = "Printemps"
+headline = "Accélération des semis, plantations de pommes de terre et vigilance gelées"
+summary = "La croissance explose, les mauvaises herbes aussi ! C'est le mois décisif du sarclage précoce au fil blanc et de la préparation des plants d'été."
+tasks = [
+  "Semez courgettes, concombres et potimarrons en godets individuels vers mi-avril (20–24 °C).",
+  "Plantez les pommes de terre germées quand le lilas fleurit (sol à 8–10 °C), et préparez le premier buttage.",
+  "Sarclez toutes les semaines au sarcloir oscillant par journée sèche : 10 minutes maintenant évitent 3 heures en mai.",
+  "Posez des filets anti-insectes dès le semis des carottes et le repiquage des premiers choux.",
+  "Gardez un voile P17 prêt près des jeunes plants pour contrer les gelées blanches nocturnes."
+]
+chapter_slug = "lire-un-sachet-et-semer"
+chapter_number = "4.1"
+
+[[months]]
+number = 5
+name = "Mai"
+season = "Plein printemps"
+headline = "Endurcissage, Saints de Glace et grande installation d'été"
+summary = "Dès que le risque de gel est passé dans votre région, le potager prend sa physionomie estivale : tomates, courges, haricots et paillages."
+tasks = [
+  "Endurcissez vos plants en godets/mottes sur 7 jours progressifs avant le repiquage définitif.",
+  "Après les dernières gelées locales, plantez tomates (tige enterrée), courgettes, courges, concombres, aubergines, poivrons et basilic.",
+  "Semez les premiers haricots verts en sol bien réchauffé (> 15 °C) et les betteraves/blettes.",
+  "Installez tuteurs, rames de pois/haricots et vérifiez sous les feuilles de pommes de terre l'arrivée des premiers doryphores.",
+  "Arrosez généreusement puis posez votre paillage (8–10 cm) une fois la terre bien réchauffée."
+]
+chapter_slug = "semis-en-godets"
+chapter_number = "4.2"
+
+[[months]]
+number = 6
+name = "Juin"
+season = "Début d'été"
+headline = "Paillage épais, tuteurage, repiquage des poireaux et premières belles récoltes"
+summary = "Le soleil est au plus haut : on protège le sol de la sécheresse, on conduit les tomates et on prépare déjà les légumes d'automne-hiver !"
+tasks = [
+  "Complétez le paillage (8–10 cm de paille ou foin) après un bon arrosage pour diviser les besoins en eau par deux.",
+  "Attachez les tomates (nœud en 8), épamprez les 30 cm du bas et retirez les gourmands sur les variétés indéterminées.",
+  "Repiquez les poireaux d'hiver au plantoir dans un sillon et les choux/brocolis d'automne sous filet anti-insectes.",
+  "Semez les derniers haricots verts, les carottes de garde, les fenouils (après le 21 juin) et des laitues d'été à mi-ombre.",
+  "Récoltez régulièrement fraises, pois, fèves, courgettes jeunes et pommes de terre primeurs."
+]
+chapter_slug = "tuteurage-taille-irrigation"
+chapter_number = "6.2"
+
+[[months]]
+number = 7
+name = "Juillet"
+season = "Plein été"
+headline = "Arrosage profond au pied, récoltes quotidiennes et semis d'automne"
+summary = "En plein cœur de l'été, la discipline sur l'arrosage (copieux, espacé, tôt le matin au pied) évite mildiou, oïdium et cul noir."
+tasks = [
+  "Arrosez copieusement (10–15 L/m²) tous les 3 à 5 jours tôt le matin, strictement au pied (ou réglez goutte-à-goutte / oyas).",
+  "Récoltez courgettes et haricots tous les 2–3 jours pour maintenir une floraison continue ; arrachez ail, oignons et échalotes par temps sec.",
+  "Semez les cultures d'automne dès qu'une planche se libère : haricots tardifs, fenouils, betteraves, carottes courtes, laitues.",
+  "Surveillez mildiou (après un orage doux) et doryphores, et vérifiez la présence d'auxiliaires avant d'intervenir.",
+  "Pincez les fleurs du basilic et marcottez les beaux stolons de fraisiers si vous voulez de nouveaux plants gratuits."
+]
+chapter_slug = "pailler-et-arroser"
+chapter_number = "6.1"
+
+[[months]]
+number = 8
+name = "Août"
+season = "Fin d'été"
+headline = "Semer le potager d'hiver et gérer les fortes chaleurs"
+summary = "C'est le mois secret des maraîchers 4 saisons : tout ce que vous semez maintenant remplira vos paniers d'octobre à mars !"
+tasks = [
+  "Semez mâche (sur sol ferme), épinards d'hiver, navets d'automne, radis d'automne, roquette et laitues d'hiver.",
+  "Plantez de nouveaux fraisiers dès fin août : ils s'enracinent à l'automne et donneront dès le printemps suivant.",
+  "Glissez une tuile ou de la paille sèche sous les potimarrons et courges pour éviter la pourriture au sol.",
+  "Récoltez vos graines reproductibles sur vos plus beaux pieds de tomates, haricots et laitues (jamais de courges non isolées).",
+  "Buttez progressivement les poireaux pour allonger leur blanc."
+]
+chapter_slug = "calendrier-premiere-saison"
+chapter_number = "8.1"
+
+[[months]]
+number = 9
+name = "Septembre"
+season = "Début d'automne"
+headline = "Derniers semis d'hiver, engrais verts et récoltes de garde"
+summary = "La rosée matinale revient et les nuits rafraîchissent : on sécurise la couverture hivernale du sol et on stocke les premières réserves."
+tasks = [
+  "Semez un engrais vert (moutarde + phacélie, ou seigle + vesce) sur chaque planche libérée pour piéger les nitrates avant les pluies.",
+  "Terminez les semis d'épinards d'hiver, mâche et laitues d'hivernage, et plantez des aromatiques vivaces (thym, ciboulette, oseille).",
+  "Arrachez les pommes de terre de garde par temps sec en ramassant absolument chaque tubercule oublié.",
+  "Coupez les haricots au ras du sol (laissez les racines azotées en terre) et récoltez les tomates mûres avant les pluies longues.",
+  "Préparez vos arceaux et voiles P17 pour prolonger salades et courgettes tardives."
+]
+chapter_slug = "quatre-saisons-et-graines"
+chapter_number = "8.2"
+
+[[months]]
+number = 10
+name = "Octobre"
+season = "Automne"
+headline = "Récolter les courges avant le gel, pailler et planter l'ail"
+summary = "Dernier grand virage avant le froid : on met les légumes sensibles à l'abri, on couvre la terre de feuilles mortes et on lance les cultures d'hiver."
+tasks = [
+  "Récoltez potimarrons et courges AVANT la première gelée, affinez-les 10–15 jours au chaud (20–24 °C) puis stockez à 12–16 °C.",
+  "Plantez l'ail blanc/violet et les échalotes grises sur sol bien drainé, ainsi que des fèves en climat doux.",
+  "Ramassez les feuilles mortes pour couvrir vos planches nues (6–10 cm) et protéger carottes/panais restés en terre.",
+  "Arrachez et mettez en jauge ou en sable les betteraves et carottes de garde si vos hivers sont rigoureux.",
+  "Faites le bilan de la saison dans votre journal de terrain tant que les observations sont fraîches."
+]
+chapter_slug = "quatre-saisons-et-graines"
+chapter_number = "8.2"
+
+[[months]]
+number = 11
+name = "Novembre"
+season = "Fin d'automne"
+headline = "Nourrir le sol pour l'hiver, planter les petits fruits et protéger"
+summary = "La nature ralentit : le travail se fait désormais sous la couverture de feuilles, compost et BRF grâce aux vers de terre et champignons."
+tasks = [
+  "Plantez framboisiers, groseilliers, cassissiers et rhubarbe en racines nues (hors gel).",
+  "En sol très argileux, passez une dernière fois la grelinette sur sol ressuyé avant les gelées hivernales.",
+  "Couvrez les allées de BRF ou copeaux et les planches libres de feuilles mortes + compost demi-mûr.",
+  "Posez voiles P17 ou châssis sur mâche, épinards et laitues d'hiver pour récolter même par temps froid.",
+  "Vidangez tuyaux, récupérateurs exposés au gel et nettoyez vos outils au sable huilé."
+]
+chapter_slug = "petits-fruits-et-vivaces"
+chapter_number = "9.1"
+
+[[months]]
+number = 12
+name = "Décembre"
+season = "Hiver"
+headline = "Récoltes d'hiver, repos du sol et soin du matériel"
+summary = "Un potager vivant produit encore en plein hiver : mâche, épinards, poireaux, choux kale et panais gagnent en douceur avec le froid."
+tasks = [
+  "Récoltez poireaux, choux kale, panais, carottes sous feuilles et mâche (attendez le dégel en milieu de journée pour couper les feuilles).",
+  "Aérez brièvement les châssis froids lors des belles journées ensoleillées pour éviter la condensation et le Botrytis.",
+  "Vérifiez que les paillis d'hiver tiennent bien face au vent (ajoutez quelques branches ou un léger filet si besoin).",
+  "Taillez au sec les vieilles cannes sèches des framboisiers ayant fructifié.",
+  "Relisez vos notes de saison, révisez vos notions clés dans le Carnet de bord et rêvez déjà au printemps !"
+]
+chapter_slug = "affuter-et-entretenir"
+chapter_number = "2.2"

@@ -4,14 +4,26 @@
 <section class="section diagnostic-page" id="diagnostic-root">
   <div class="container">
     <header class="page-intro">
-      <p class="eyebrow">SOS Potager • Arbre de diagnostic terrain</p>
+      <p class="eyebrow">SOS Potager • Assistant guidé &amp; planches illustrées</p>
       <h1>Identifier un problème (ou un allié) au jardin</h1>
       <p class="section-desc">
-        Choisissez ce que vous observez — feuille, fruit, jeune plant ou insecte — pour distinguer en quelques secondes une maladie, un ravageur, un trouble d'arrosage ou un auxiliaire précieux.
+        Suivez l'assistant en 3 clics ou filtrez directement les {{ cases.len() }} fiches illustrées pour distinguer maladie, ravageur, trouble d'arrosage ou auxiliaire précieux.
       </p>
     </header>
 
-    <div class="diag-step-grid" role="group" aria-label="Étape 1 : où observez-vous le symptôme ?">
+    <!-- Guided 3-step decision tree wizard -->
+    <section class="diag-wizard" id="diag-wizard" aria-labelledby="diag-wiz-heading">
+      <div class="diag-wizard-head">
+        <div>
+          <p class="climate-kicker">Assistant pas à pas (3 clics)</p>
+          <h2 id="diag-wiz-heading">Trouver le bon diagnostic en quelques secondes</h2>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" id="diag-wiz-reset" hidden>Recommencer l'assistant</button>
+      </div>
+      <div class="diag-wizard-steps" id="diag-wizard-steps" aria-live="polite"></div>
+    </section>
+
+    <div class="diag-step-grid" role="group" aria-label="Filtrer par zone observée">
       {% for cat in categories %}
       <button type="button" class="diag-cat-card" data-diag-cat="{{ cat.id }}" aria-pressed="false">
         <span class="diag-cat-icon" aria-hidden="true">{{ cat.icon }}</span>
@@ -24,7 +36,7 @@
     <div class="glossary-toolbar diag-toolbar">
       <label class="glossary-search-wrap">
         <span class="sr-only">Rechercher un symptôme, un légume ou un ravageur</span>
-        <input id="diag-search" class="glossary-search" type="search" placeholder="Filtrer par symptôme ou légume (ex. mildiou, tache, cul noir, limace, puceron…)" autocomplete="off">
+        <input id="diag-search" class="glossary-search" type="search" placeholder="Filtrer par symptôme ou légume (ex. mildiou, doryphore, cul noir, chlorose, campagnol, puceron…)" autocomplete="off">
       </label>
       <div class="choice-pills" role="group" aria-label="Filtrer par nature">
         <button type="button" class="pill-btn is-active" data-diag-kind="all" aria-pressed="true">Tous ({{ cases.len() }})</button>
@@ -45,16 +57,25 @@
       <article
         class="diag-card kind-{{ c.kind }}"
         id="cas-{{ c.id }}"
+        data-diag-id="{{ c.id }}"
         data-diag-cat="{{ c.category }}"
         data-diag-kind="{{ c.kind }}"
-        data-diag-text="{{ c.symptom }} {{ c.diagnosis }} {{ c.cause }} {{ c.action_now }} {{ c.prevention }} {{ c.kind_label }}"
+        data-diag-text="{{ c.symptom }} {{ c.diagnosis }} {{ c.cause }} {{ c.action_now }} {{ c.prevention }} {{ c.kind_label }} {{ c.quick_check }}"
       >
+        {% if !c.image.is_empty() %}
+        <div class="diag-card-thumb">
+          <img src="/static/img/{{ c.image }}" alt="Planche d'identification : {{ c.diagnosis }}" loading="lazy" decoding="async">
+        </div>
+        {% endif %}
         <div class="diag-card-top">
           <span class="diag-badge kind-{{ c.kind }}">{{ c.kind_label }}</span>
           <a class="diag-ch-link" href="/cours/{{ c.chapter_slug }}">Ch. {{ c.chapter_number }} →</a>
         </div>
         <p class="diag-symptom"><strong>Symptôme :</strong> {{ c.symptom }}</p>
         <h3>{{ c.diagnosis }}</h3>
+        {% if !c.quick_check.is_empty() %}
+        <p class="diag-quick-check"><strong>Test clé :</strong> {{ c.quick_check }}</p>
+        {% endif %}
         <dl class="diag-dl">
           <div>
             <dt>Cause probable</dt>
@@ -79,6 +100,12 @@
       <p><strong>Réflexe d'or en maraîchage biologique :</strong> avant d'intervenir, vérifiez toujours s'il n'y a pas d'auxiliaires sur place (larves de coccinelles, syrphes, chrysopes) et si un simple réglage d'arrosage, d'aération ou de paillage ne résout pas la cause racine.</p>
       <a class="btn btn-secondary btn-sm" href="/fiches#fiche-5">Ouvrir la fiche imprimable « Diagnostic »</a>
     </aside>
+
+    <script type="application/json" id="diagnostics-data">{{ diagnostics_json|safe }}</script>
   </div>
 </section>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_diagnostic_js }}"></script>
 {% endblock %}

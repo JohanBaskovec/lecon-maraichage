@@ -1,0 +1,83 @@
+# Fiches mémo imprimables (/fiches) — Source unique de vérité pour l'affichage et l'index de recherche.
+
+[[sheets]]
+number = 1
+id = "fiche-1"
+title = "Les 7 grandes familles potagères & la rotation sur 4 ans"
+search_summary = "Solanacées, Cucurbitacées, Apiacées, Alliacées, Amaranthacées, Brassicacées, Fabacées"
+kind = "table"
+columns = ["Famille", "Légumes phares", "Année type", "Besoin en compost"]
+rows = [
+  ["Solanacées", "Tomate, pomme de terre, aubergine, poivron", "Année 1 (Fruits)", "Généreux (4–5 cm compost mûr)"],
+  ["Cucurbitacées", "Courgette, courge, potimarron, concombre", "Année 1 (Fruits)", "Généreux (4–5 cm compost mûr)"],
+  ["Apiacées", "Carotte, panais, persil, céleri, fenouil", "Année 2 (Racines)", "Aucun fumier frais (racines droites)"],
+  ["Alliacées (Amaryllidacées)", "Oignon, ail, échalote, poireau", "Année 2 (Bulbes)", "Aucun compost frais (évite pourriture)"],
+  ["Amaranthacées (ex-Chénopodiacées)", "Betterave (An 2), blette & épinard (An 3)", "Année 2–3", "Modéré (sol déjà digéré)"],
+  ["Brassicacées", "Radis & navet (An 2) ; choux & roquette (An 3)", "Année 2–3", "2 cm (3–4 cm pour choux pommés gourmands)"],
+  ["Fabacées", "Haricot, petit pois, fève, trèfle incarnat", "Année 4 (Régénération)", "Nul — nodosités fixatrices de N₂"],
+]
+tip_label = "Réflexe clé"
+tip = "Coupez les haricots, pois et fèves au ras du sol en fin de culture en laissant les racines en place, et ramassez chaque tubercule de pomme de terre oublié (foyer hivernal du mildiou)."
+
+[[sheets]]
+number = 2
+id = "fiche-2"
+title = "Repères de semis : profondeur, température et levée"
+search_summary = "Profondeur de semis, température du sol, durée de levée et espacement final des 32 cultures"
+kind = "crops_table"
+tip_label = "Règle universelle"
+tip = "Semez à 2–3× l'épaisseur de la graine, plombez légèrement (ou voile de compost tamisé en sol argileux battant), et gardez humide sans noyer jusqu'à la levée."
+
+[[sheets]]
+number = 3
+id = "fiche-3"
+title = "Les paillis vivants & le rapport Carbone / Azote (C/N)"
+search_summary = "Paille, foin, feuilles mortes, BRF, tontes séchées et arrosage"
+kind = "table"
+columns = ["Matériau", "Rapport C/N", "Épaisseur", "Usage idéal", "Précaution"]
+rows = [
+  ["Paille", "80–100 (très carboné)", "8–10 cm", "Fraises, tomates, courges", "Toujours en surface, jamais enfouie"],
+  ["Foin de prairie", "25–35 (équilibré)", "8–10 cm", "Tous légumes déjà levés", "Dégager 3–5 cm autour des collets (limaces)"],
+  ["Feuilles mortes", "40–60 (humus fongique)", "6–10 cm", "Couverture d'hiver", "Mélanger feuilles fines & coriaces"],
+  ["BRF (rameaux < 7 cm)", "50–70 (ligneux)", "2–3 cm / allées", "Allées, petits fruits, automne", "Faim d'azote temporaire si enfoui au printemps"],
+  ["Tontes séchées", "15–20 (azoté)", "2–3 cm max", "Coup de fouet feuilles & courges", "Toujours faire faner 24–48 h avant pose"],
+]
+tip_label = "Arrosage"
+tip = "Toujours arroser généreusement avant de poser le paillis sur sol sec, puis arroser copieux (10–15 L/m²) tous les 3 à 5 jours au pied le matin tôt (ou goutte-à-goutte gravitaire / oyas au-delà de 30–40 m²)."
+
+[[sheets]]
+number = 4
+id = "fiche-4"
+title = "Calendrier mémo de première année (adaptable par climat)"
+search_summary = "Printemps, été, automne-hiver adaptés selon votre zone climatique"
+kind = "climate_calendar"
+tip_label = "Saints de Glace & climats"
+tip = "Adaptez toujours les dates au dernier gel local : la température de la terre (plutôt que le seul calendrier) commande la réussite des semis."
+
+[[sheets]]
+number = 5
+id = "fiche-5"
+title = "Diagnostic rapide : auxiliaires, ravageurs & maladies"
+search_summary = "Coccinelle, mildiou, alternariose, oïdium, cul noir, altises, doryphore, botrytis, chlorose"
+kind = "diagnostics_table"
+tip_label = "Réflexe bio"
+tip = "Avant toute action, vérifiez la présence d'auxiliaires (larves de coccinelles, syrphes, carabes) et écartez les causes physiologiques (arrosage, chaleur, pH)."
+
+[[sheets]]
+number = 6
+id = "fiche-6"
+title = "Repiquage, abris froids, mottes & conservation d'hiver"
+search_summary = "Profondeur de repiquage, presse-mottes, P17, châssis froid, mini-tunnel, courges, pommes de terre"
+kind = "table"
+columns = ["Domaine", "Repère technique précis", "Point de vigilance"]
+rows = [
+  ["Repiquage laitue & fraisier", "Collet strictement affleurant (jamais enterré)", "Si enterré → pourriture rapide du cœur"],
+  ["Repiquage tomate & choux", "Enterrer la tige (jusqu'aux vraies feuilles / cotylédons)", "Émet des racines adventives très vigoureuses"],
+  ["Mottes pressées (5 cm)", "Zéro pot plastique : l'air stoppe les racines au bord (air-pruning)", "Arrosage fin par le bas, terreau sans tourbe bien humide"],
+  ["Voile P17 sur arceaux", "+2 à +3 °C contre le gel, laisse passer pluie et lumière", "Idéal au printemps et sur mâche/épinards en hiver"],
+  ["Châssis froid & mini-tunnel", "+5 à +8 °C la nuit, mais jusqu'à +25 °C au soleil !", "Ouvrir impérativement dès que le soleil sort (> 22–25 °C)"],
+  ["Conservation courges & oignons", "Sec et ventilé (12–16 °C) après séchage / affinage", "Jamais en cave froide humide (< 10 °C)"],
+  ["Conservation pommes de terre", "Noir absolu, 6–8 °C aéré, loin des oignons & pommes", "Lumière → verdissement toxique (solanine)"],
+]
+tip_label = "Sécurité semences"
+tip = "Récoltez vos propres graines reproductibles sur tomates, haricots, pois et laitues ; achetez toujours des graines certifiées pour les courges et courgettes (risque de cucurbitacine toxique)."

@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section agenda-page" id="agenda-root">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">Agenda vivant • Adapté à votre climat</p>
+      <h1 id="agenda-title">Ce mois-ci au potager</h1>
+      <p class="section-desc">
+        Sélectionnez un mois et votre zone climatique pour voir immédiatement quoi semer, planter, récolter et préparer sur vos planches permanentes.
+      </p>
+    </header>
+
+    <div class="climate-banner" id="agenda-climate-bar">
+      <div class="climate-banner-head">
+        <div>
+          <p class="climate-kicker">Votre zone climatique</p>
+          <strong id="agenda-climate-title">Climat tempéré de plaine (référence)</strong>
+        </div>
+        <div class="choice-pills" role="group" aria-label="Choisir votre zone climatique">
+          {% for cl in climates %}
+          <button type="button" class="pill-btn {% if cl.id == "tempere" %}is-active{% endif %}" aria-pressed="{% if cl.id == "tempere" %}true{% else %}false{% endif %}" data-agenda-climate="{{ cl.id }}">{{ cl.short_label }}</button>
+          {% endfor %}
+        </div>
+      </div>
+      <p class="climate-banner-text" id="agenda-climate-desc">
+        Climat de référence du cours : gelées possibles jusqu'à mi-mai, étés chauds à orageux, automnes progressifs.
+      </p>
+    </div>
+
+    <nav class="agenda-months-bar" aria-label="Choisir un mois de l'année">
+      {% for m in months %}
+      <button type="button" class="pill-btn agenda-month-btn" data-agenda-month="{{ m.number }}" aria-pressed="false">{{ m.name }}</button>
+      {% endfor %}
+    </nav>
+
+    <article class="agenda-hero-card" id="agenda-month-summary" aria-live="polite">
+      <div class="agenda-hero-head">
+        <div>
+          <span class="agenda-season-pill" id="agenda-season-badge">Saison</span>
+          <h2 id="agenda-headline">Chargement du guide mensuel…</h2>
+        </div>
+        <a class="btn btn-secondary btn-sm" id="agenda-chapter-link" href="/cours/calendrier-premiere-saison">Chapitre recommandé →</a>
+      </div>
+      <p class="agenda-summary-text" id="agenda-summary-text"></p>
+      <h3 class="agenda-tasks-title">5 gestes prioritaires ce mois-ci</h3>
+      <ul class="agenda-tasks-list" id="agenda-tasks-list"></ul>
+    </article>
+
+    <div class="agenda-columns" id="agenda-crops-columns">
+      <section class="agenda-col-card" aria-labelledby="ag-sow-head">
+        <h3 id="ag-sow-head"><i class="cal-dot is-sow"></i> À semer <span class="agenda-col-count" id="ag-sow-count"></span></h3>
+        <div class="agenda-crop-list" id="ag-sow-list"></div>
+      </section>
+      <section class="agenda-col-card" aria-labelledby="ag-plant-head">
+        <h3 id="ag-plant-head"><i class="cal-dot is-plant"></i> À planter / repiquer <span class="agenda-col-count" id="ag-plant-count"></span></h3>
+        <div class="agenda-crop-list" id="ag-plant-list"></div>
+      </section>
+      <section class="agenda-col-card" aria-labelledby="ag-harvest-head">
+        <h3 id="ag-harvest-head"><i class="cal-dot is-harvest"></i> À récolter <span class="agenda-col-count" id="ag-harvest-count"></span></h3>
+        <div class="agenda-crop-list" id="ag-harvest-list"></div>
+      </section>
+    </div>
+
+    <script type="application/json" id="agenda-calendar-data">{{ calendar_json|safe }}</script>
+    <script type="application/json" id="agenda-crops-data">{{ crops_json|safe }}</script>
+    <script type="application/json" id="agenda-climates-data">{{ climates_json|safe }}</script>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_agenda_js }}"></script>
+{% endblock %}

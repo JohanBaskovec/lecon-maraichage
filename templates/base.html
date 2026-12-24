@@ -17,9 +17,11 @@
   <meta property="og:image" content="{{ og_image }}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
   <link rel="stylesheet" href="{{ assets.fonts_css }}">
   <link rel="stylesheet" href="{{ assets.style_css }}">
   <link rel="stylesheet" href="{{ assets.print_css }}" media="print">
+  <script type="importmap">{{ assets.import_map_json|safe }}</script>
   {% if !json_ld.is_empty() %}
   <script type="application/ld+json">{{ json_ld|safe }}</script>
   {% endif %}
@@ -45,6 +47,7 @@
 
       <nav class="main-nav" aria-label="Navigation principale">
         <a href="/" {% if active_nav == "accueil" %}aria-current="page"{% endif %}>Programme</a>
+        <a href="/ce-mois" {% if active_nav == "agenda" %}aria-current="page"{% endif %}>Ce mois</a>
         <a href="/legumes" {% if active_nav == "legumes" %}aria-current="page"{% endif %}>Légumes</a>
         <a href="/diagnostic" {% if active_nav == "diagnostic" %}aria-current="page"{% endif %}>Diagnostic</a>
         <a href="/glossaire" {% if active_nav == "glossaire" %}aria-current="page"{% endif %}>Glossaire</a>
@@ -55,6 +58,10 @@
           <span class="nav-search-label">Chercher</span>
           <kbd aria-hidden="true">⌘K</kbd>
         </button>
+        <div class="nav-prefs">
+          <button type="button" class="nav-icon-btn" id="font-size-btn" aria-label="Ajuster la taille du texte" title="Taille du texte (Normal / Grand)">A+</button>
+          <button type="button" class="nav-icon-btn" id="theme-toggle-btn" aria-label="Basculer le mode lecture du soir" aria-pressed="false" title="Mode lecture du soir">☾</button>
+        </div>
         {% match user %}
           {% when Some with (u) %}
             <div class="nav-user">
@@ -83,6 +90,7 @@
       </div>
       <div class="footer-links">
         <a href="/">Programme complet</a>
+        <a href="/ce-mois">Ce mois-ci au potager</a>
         <a href="/legumes">Répertoire des légumes</a>
         <a href="/diagnostic">SOS Diagnostic terrain</a>
         <a href="/glossaire">Glossaire scientifique</a>

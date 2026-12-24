@@ -9,17 +9,17 @@
         {% match user %}
           {% when Some with (u) %}
           <h1>Bonjour {{ u.display_name }}</h1>
-          <p class="section-desc">Votre progression et votre profil potager sont synchronisés sur votre compte (<code>@{{ u.username }}</code>).</p>
+          <p class="section-desc">Votre progression, votre profil potager et votre journal de terrain sont synchronisés sur votre compte (<code>@{{ u.username }}</code>).</p>
           {% when None %}
           <h1>Votre carnet de terrain</h1>
-          <p class="section-desc">Votre avancée et votre profil potager sont mémorisés sur cet appareil. Créez un compte gratuit pour les retrouver partout.</p>
+          <p class="section-desc">Votre avancée, votre profil potager et votre journal sont mémorisés sur cet appareil. Créez un compte gratuit pour les retrouver partout.</p>
         {% endmatch %}
       </div>
 
       {% if user.is_none() %}
       <div class="sync-callout">
         <p><strong>Sauvegarder ma progression ?</strong></p>
-        <p>Vos chapitres lus, scores et plans de potager seront importés automatiquement à la création du compte.</p>
+        <p>Vos chapitres lus, scores, journal et plans de potager seront importés automatiquement à la création du compte.</p>
         <a class="btn btn-primary" href="/compte">Créer un compte / Se connecter</a>
       </div>
       {% endif %}
@@ -40,12 +40,20 @@
       </div>
     </div>
 
-    <!-- Mon Potager: personal garden profile + saved plans -->
+    <!-- Completion certificate (revealed automatically once 100% of chapters are read) -->
+    <section class="certificate-card" id="course-certificate" hidden aria-labelledby="cert-heading">
+      <p class="eyebrow">Attestation de parcours • L'Atelier du Sol Vivant</p>
+      <h2 id="cert-heading">Parcours complet validé ({{ published_count }} / {{ published_count }} chapitres)</h2>
+      <p id="cert-recipient-line">Félicitations ! Vous avez parcouru l'intégralité du programme de maraîchage biologique manuel.</p>
+      <button type="button" class="btn btn-primary btn-sm no-print" id="print-certificate-btn">Imprimer mon attestation</button>
+    </section>
+
+    <!-- Mon Potager: personal garden profile + bed calculator + starter shopping list -->
     <section class="dash-section" aria-labelledby="dash-garden-heading">
       <div class="dash-section-head">
         <div>
-          <h2 id="dash-garden-heading">Mon Potager (profil &amp; plans enregistrés)</h2>
-          <p class="section-desc">Renseignez votre sol et votre climat pour adapter les conseils, le répertoire de légumes et imprimer vos plans.</p>
+          <h2 id="dash-garden-heading">Mon Potager (profil, calculateur &amp; plans)</h2>
+          <p class="section-desc">Renseignez votre sol et votre climat pour adapter les conseils, les ateliers, l'agenda mensuel et votre liste de démarrage.</p>
         </div>
         <button type="button" class="btn btn-secondary btn-sm no-print" id="print-garden-btn">Imprimer ma fiche potager</button>
       </div>
@@ -79,7 +87,7 @@
             <input id="gp-length" name="bed_length_m" type="number" min="1" max="50" step="0.5" value="4">
           </div>
           <div class="field garden-notes-field">
-            <label for="gp-notes">Notes de terrain (expositions, date du dernier gel, variétés aimées…)</label>
+            <label for="gp-notes">Notes permanentes (orientation, date du dernier gel, variétés favorites…)</label>
             <textarea id="gp-notes" name="notes" rows="2" maxlength="1000" placeholder="Ex. 4 planches orientées Nord-Sud derrière le muret en pierre, sol argileux au fond…"></textarea>
           </div>
           <div class="garden-form-actions no-print">
@@ -109,16 +117,91 @@
           <div class="bed-calc-grid" id="bed-calc-output" aria-live="polite"></div>
         </div>
 
+        <div class="starter-list-box" id="starter-list-box">
+          <div class="bed-calc-head">
+            <div>
+              <h3>Liste de courses de démarrage (auto-calculée)</h3>
+              <p class="bed-calc-sub">Compost, paillis, filets/voiles P17 et sachets de graines calculés pour votre surface.</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm no-print" id="copy-starter-list-btn">Copier la liste</button>
+          </div>
+          <ul class="starter-list-items" id="starter-list-output" aria-live="polite"></ul>
+        </div>
+
         <div class="garden-saved-plans" id="gp-saved-plans"></div>
       </div>
     </section>
 
-    <!-- Révision express: cross-chapter quiz -->
+    <!-- Journal de terrain (structured dated season log) -->
+    <section class="dash-section" aria-labelledby="dash-journal-heading">
+      <div class="dash-section-head">
+        <div>
+          <h2 id="dash-journal-heading">Journal de terrain (saison en cours)</h2>
+          <p class="section-desc">Notez vos semis, repiquages, récoltes et observations météo par planche pour comparer d'une année sur l'autre.</p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm no-print" id="export-logs-csv-btn">Exporter en CSV</button>
+      </div>
+
+      <div class="garden-profile-card">
+        <form id="garden-log-form" class="log-form-grid no-print">
+          <div class="field">
+            <label for="log-date">Date</label>
+            <input id="log-date" name="log_date" type="date" required>
+          </div>
+          <div class="field">
+            <label for="log-bed">Planche</label>
+            <input id="log-bed" name="bed_number" type="number" min="0" max="50" value="1" title="0 = tout le potager">
+          </div>
+          <div class="field">
+            <label for="log-action">Action</label>
+            <select id="log-action" name="action_kind" class="season-select">
+              <option value="semis">Semis</option>
+              <option value="plantation">Plantation / repiquage</option>
+              <option value="paillage">Paillage / compost</option>
+              <option value="arrosage">Arrosage / soin</option>
+              <option value="recolte">Récolte</option>
+              <option value="observation">Observation / météo</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="log-crop">Culture</label>
+            <select id="log-crop" name="crop_slug" class="season-select">
+              <option value="">— Général / sol —</option>
+              {% for c in crops %}
+              <option value="{{ c.slug }}">{{ c.name }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="field log-note-field">
+            <label for="log-note">Observation (variété, poids récolté, météo, levée…)</label>
+            <input id="log-note" name="note" type="text" maxlength="400" placeholder="Ex. Semis carottes Touchon après faux-semis + pose filet 0,8 mm">
+          </div>
+          <div class="log-submit-wrap">
+            <button type="submit" class="btn btn-primary" id="log-add-btn">Ajouter au journal</button>
+          </div>
+        </form>
+
+        <div class="log-filter-row no-print">
+          <div class="choice-pills" role="group" aria-label="Filtrer le journal par action">
+            <button type="button" class="pill-btn is-active" data-log-filter="all" aria-pressed="true">Toutes</button>
+            <button type="button" class="pill-btn" data-log-filter="semis" aria-pressed="false">Semis</button>
+            <button type="button" class="pill-btn" data-log-filter="plantation" aria-pressed="false">Plantations</button>
+            <button type="button" class="pill-btn" data-log-filter="recolte" aria-pressed="false">Récoltes</button>
+            <button type="button" class="pill-btn" data-log-filter="observation" aria-pressed="false">Observations</button>
+          </div>
+          <span class="plan-saved-note" id="log-status" role="status" aria-live="polite"></span>
+        </div>
+
+        <div id="garden-logs-list" class="garden-logs-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Révision express transversale (persisted SRS mastery) -->
     <section class="dash-section no-print" aria-labelledby="dash-express-heading">
       <div class="dash-section-head">
         <div>
-          <h2 id="dash-express-heading">Révision express transversale</h2>
-          <p class="section-desc">Testez votre mémoire sur 8 questions tirées de tout le cours (en priorisant vos erreurs passées et vos chapitres lus).</p>
+          <h2 id="dash-express-heading">Révision express transversale (mémorisation espacée)</h2>
+          <p class="section-desc">8 questions tirées de tout le cours en priorisant vos erreurs passées : chaque bonne réponse valide votre maîtrise et allège la liste « Réviser mes erreurs ».</p>
         </div>
         <button type="button" class="btn btn-primary" id="start-express-review-btn">Lancer une révision (8 questions)</button>
       </div>
@@ -186,7 +269,7 @@
       <h2 id="dash-review-heading">Réviser mes erreurs</h2>
       <div id="dash-missed-list">
         {% if missed_items.is_empty() %}
-        <p class="empty-state">Aucune erreur en attente de révision. Dès que vous manquerez une question dans un contrôle, son explication apparaîtra ici pour une révision rapide.</p>
+        <p class="empty-state">Aucune erreur en attente de révision. Dès que vous manquerez une question dans un contrôle, son explication apparaîtra ici jusqu'à ce que vous la maîtrisiez.</p>
         {% else %}
         <div class="review-cards">
           {% for item in missed_items %}
@@ -202,17 +285,20 @@
       </div>
     </section>
 
+    <!-- Offline PWA Course Download + JSON Backup -->
     <section class="dash-section no-print" aria-labelledby="dash-backup-heading">
       <div class="backup-bar" id="carnet-backup-bar">
         <div>
-          <h2 id="dash-backup-heading">Sauvegarde &amp; transfert JSON</h2>
-          <p class="section-desc">Exportez votre carnet (chapitres lus, quiz, ateliers, profil potager et plans) en fichier JSON, ou importez une sauvegarde sur cet appareil.</p>
+          <h2 id="dash-backup-heading">Mode hors-ligne &amp; Sauvegarde JSON</h2>
+          <p class="section-desc">Téléchargez les {{ published_count }} chapitres dans cet appareil pour consulter le cours sans réseau au jardin, ou exportez/importez votre carnet complet.</p>
         </div>
         <div class="backup-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="offline-download-btn">Mettre le cours hors-ligne</button>
           <button type="button" class="btn btn-secondary btn-sm" id="export-carnet-btn">Exporter mon carnet (.json)</button>
           <label class="btn btn-secondary btn-sm backup-import-label" for="import-carnet-input">Importer un fichier (.json)</label>
           <input type="file" id="import-carnet-input" accept="application/json,.json" hidden>
         </div>
+        <p class="plan-saved-note" id="offline-status" role="status" aria-live="polite"></p>
         <p class="plan-saved-note" id="backup-status" role="status" aria-live="polite"></p>
       </div>
     </section>
@@ -220,7 +306,13 @@
     <script type="application/json" id="dashboard-catalog">{{ catalog_json|safe }}</script>
     <script type="application/json" id="revision-bank">{{ revision_bank_json|safe }}</script>
     <script type="application/json" id="garden-profile-data">{{ garden_profile_json|safe }}</script>
+    <script type="application/json" id="garden-logs-data">{{ garden_logs_json|safe }}</script>
     <script type="application/json" id="dashboard-crops-data">{{ crops_json|safe }}</script>
+    <script type="application/json" id="offline-urls-data">{{ offline_urls_json|safe }}</script>
   </div>
 </section>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_carnet_js }}"></script>
 {% endblock %}
