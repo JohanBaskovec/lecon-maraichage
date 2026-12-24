@@ -1241,3 +1241,365 @@ summary = "Passer du grand potager passionné à la maîtrise professionnelle co
       "Classez vos cultures envisagées selon leur marge horaire réelle plutôt que leur seul poids au m².",
       "Si un projet professionnel vous anime, repérez dès cette semaine une micro-ferme bio locale ou un Espace-Test Agricole (RENETA) où aller observer et échanger sur le terrain !",
     ]
+
+[[modules]]
+id = "climats-extremes-perpetuels-mycoculture"
+number = 17
+title = "Climats extrêmes, légumes perpétuels & mycoculture"
+summary = "Implanter des légumes vivaces pour 15 ans, maîtriser le dry-farming méditerranéen, cultiver en montagne et transformer l'ombre en champignons comestibles."
+
+  [[modules.chapters]]
+  slug = "legumes-perpetuels-insolites"
+  number = "17.1"
+  title = "Légumes perpétuels & insolites : planter une fois, récolter 15 ans"
+  subtitle = "Bordures hors rotation, asperge verte (repos An 1–2), artichaut par œilletons, chou perpétuel Daubenton, poireau perpétuel, patate douce (curing), topinambour et yacon."
+  published = true
+  file = "chapters/17a-legumes-perpetuels-insolites.md"
+  quiz = "chapters/17a-legumes-perpetuels-insolites.quiz.toml"
+  cover_image = "legumes-perpetuels-insolites.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-perpetuels"
+    title = "Atelier vivaces & insolites : implanter et conduire ses légumes perpétuels"
+    script = "widget-perpetuels.js"
+
+    [modules.chapters.mission]
+    title = "Tracer votre bordure permanente de légumes perpétuels hors rotation"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = "asperge"
+    steps = [
+      "Repérez sur votre terrain une bordure bien drainée et ensoleillée (Est, Ouest ou pied de haie) située hors des planches de rotation 4 ans.",
+      "Listez 3 légumes perpétuels adaptés à votre sol (par ex. asperge verte, chou Daubenton, poireau perpétuel ou artichaut) et planifiez un désherbage soigné + 4 cm de compost avant plantation.",
+      "Notez dans votre carnet la règle d'or : zéro récolte sur les asperges l'année 1 pour sécuriser 15 ans de production.",
+    ]
+
+  [[modules.chapters]]
+  slug = "maraichage-climat-chaud-sec"
+  number = "17.2"
+  title = "Maraîchage en climat chaud et sec : dry-farming, noues, oyas & ombrières"
+  subtitle = "Stocker les pluies hivernales dans l'humus-éponge, sevrage racinaire profond, planches en cuvette, paillis clair (albédo), haie brise-vent, ombrière 35 % et calendrier inversé."
+  published = true
+  file = "chapters/17b-maraichage-climat-chaud-sec.md"
+  quiz = "chapters/17b-maraichage-climat-chaud-sec.quiz.toml"
+  cover_image = "jardin-sec-mediterraneen.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-xeric"
+    title = "Atelier climat chaud & sec : concevoir un potager anti-canicule"
+    script = "widget-xeric.js"
+
+    [modules.chapters.mission]
+    title = "Auditer votre résistance estivale (albédo, vent et réserve d'eau du sol)"
+    duration = "15 min"
+    log_action = "paillage"
+    log_crop = "tomate"
+    steps = [
+      "Vérifiez la couleur et l'épaisseur de votre paillage estival : bannissez tout plastique ou compost noir nu en plein soleil et prévoyez 12–15 cm de paille claire.",
+      "Mesurez au bâton ou à la bêche la profondeur réelle de votre sol meuble pour savoir si le dry-farming (≥ 60 cm) ou les oyas/goutte-à-goutte sous paillis sont les mieux adaptés.",
+      "Identifiez le côté exposé au vent chaud dominant afin de prévoir une haie brise-vent semi-perméable ou une ombrière 35 % pour juin–août.",
+    ]
+
+  [[modules.chapters]]
+  slug = "maraichage-montagne-froid"
+  number = "17.3"
+  title = "Potager de montagne, climat froid et pente : déjouer le gel et allonger la saison"
+  subtitle = "Gradient d'altitude, inversion thermique et adret, terrasses en courbes de niveau, murets masse thermique, couche chaude au fumier frais, double protection P30 et variétés 55–65 jours."
+  published = true
+  file = "chapters/17c-maraichage-montagne-froid.md"
+  quiz = "chapters/17c-maraichage-montagne-froid.quiz.toml"
+  cover_image = "potager-montagne-terrasses.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-montagne"
+    title = "Atelier montagne & climat froid : déjouer l'inversion thermique et le gel"
+    script = "widget-montagne.js"
+
+    [modules.chapters.mission]
+    title = "Cartographier les flux d'air froid et les zones chaudes de votre terrain"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Lors d'une matinée froide claire, repérez où le givre reste le plus longtemps (zones d'inversion thermique ou d'ombre) et où le soleil réchauffe la terre en premier (adret, pied de mur Sud).",
+      "Vérifiez qu'aucune haie trop dense ou muret plein en bas de pente ne bloque l'écoulement de l'air froid vers l'aval.",
+      "Sélectionnez 2 variétés ultra-précoces (55–65 jours) et notez de ne pailler qu'après réchauffement printanier du sol à 14 °C.",
+    ]
+
+  [[modules.chapters]]
+  slug = "mycoculture-potager-champignons"
+  number = "17.4"
+  title = "Mycoculture low-tech au potager : strophaires, pleurotes & shiitakés"
+  subtitle = "Transformer l'ombre et les copeaux de feuillus en champignons comestibles puis en humus noir : allées de strophaires, bûches de chêne cirées (bain froid) et paille pasteurisée à la chaux."
+  published = true
+  file = "chapters/17d-mycoculture-potager.md"
+  quiz = "chapters/17d-mycoculture-potager.quiz.toml"
+  cover_image = "mycoculture-potager-champignons.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-champignons"
+    title = "Atelier mycoculture : réussir strophaires, pleurotes et shiitakés"
+    script = "widget-champignons.js"
+
+    [modules.chapters.mission]
+    title = "Repérer votre premier emplacement ombragé de mycoculture potagère"
+    duration = "15 min"
+    log_action = "paillage"
+    log_crop = ""
+    steps = [
+      "Repérez une allée ombragée de 2 à 4 m² ou un coin frais côté Nord abrité du vent sec.",
+      "Identifiez une source locale de copeaux de feuillus frais (sans résineux ni noyer !) ou de paille bio non traitée.",
+      "Notez dans votre carnet la règle d'or d'hygiène : toujours vérifier l'identification botanique avant consommation et recycler les blocs épuisés en paillis nutritif sur vos planches.",
+    ]
+
+[[modules]]
+id = "pepiniere-greffage-biocontrole"
+number = 18
+title = "Pépinière professionnelle, atelier greffage & biocontrôle validé"
+summary = "Élever des plants trapus sous chaleur et DLI maîtrisés, greffer tomates/aubergines/melons à 90 % de reprise et maîtriser le biocontrôle prouvé (PNPP)."
+
+  [[modules.chapters]]
+  slug = "pepiniere-professionnelle-plants"
+  number = "18.1"
+  title = "Pépinière professionnelle : table chauffante, LED/DLI, mottes & sciarides"
+  subtitle = "Chaleur par le bas à la sonde, calculer PPFD et DLI (10–14 mol/m²/j), cernage aérien des mottes pressées vs godets, sub-irrigation, thigmomorphogenèse et lutte anti-sciarides."
+  published = true
+  file = "chapters/18a-pepiniere-pro.md"
+  quiz = "chapters/18a-pepiniere-pro.quiz.toml"
+  cover_image = "pepiniere-pro-led-plaques.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-pepiniere-pro"
+    title = "Calculateur de pépinière pro : terreau, plaques, températures & DLI"
+    script = "widget-pepiniere-pro.js"
+
+    [modules.chapters.mission]
+    title = "Calibrer votre poste de semis (température, distance lumière et sub-irrigation)"
+    duration = "15 min"
+    log_action = "semis"
+    log_crop = "tomate"
+    steps = [
+      "Utilisez le calculateur du chapitre pour dimensionner vos volumes de terreau et vérifier un DLI ≥ 12 mol/m²/j (distance LED 15–25 cm, 14–16 h/j).",
+      "Préparez un bac plat de sub-irrigation et un bol de vermiculite ou sable fin lavé sec pour couvrir vos semis et bloquer les sciarides.",
+      "Testez dès la levée le brossage doux quotidien des jeunes tomates (15 passages/matin) pour stimuler la thigmomorphogenèse.",
+    ]
+
+  [[modules.chapters]]
+  slug = "atelier-greffage-potager"
+  number = "18.2"
+  title = "Atelier greffage potager pas-à-pas & conduite de l'enceinte de cicatrisation"
+  subtitle = "Couples compatibles, décalage exact des semis pour diamètres égaux, greffage japonais en biseau à 45°, enceinte à 95 % HR pendant 7 jours, approche cucurbitacées et point de greffe hors sol."
+  published = true
+  file = "chapters/18b-atelier-greffage.md"
+  quiz = "chapters/18b-atelier-greffage.quiz.toml"
+  cover_image = "atelier-greffage-confinement.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-greffage"
+    title = "Atelier greffage : maîtriser la soudure et l'enceinte de cicatrisation"
+    script = "widget-greffage.js"
+
+    [modules.chapters.mission]
+    title = "Assembler votre mini-enceinte de cicatrisation low-tech pour 10 plants"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = "tomate"
+    steps = [
+      "Récupérez une caisse plastique translucide à couvercle (ou un petit cadre bois + film polyéthylène), tapissez le fond de 2 cm de sable ou serpillière humide et préparez un voile d'ombrage opaque.",
+      "Notez sur votre calendrier le décalage exact entre semis du porte-greffe et semis du greffon (ex. +12 jours d'avance pour l'aubergine).",
+      "Mémorisez la règle absolue à la plantation : laisser le bourrelet de greffe 3 à 5 cm au-dessus de la terre et du paillis.",
+    ]
+
+  [[modules.chapters]]
+  slug = "biocontrole-pnpp-preuves"
+  number = "18.3"
+  title = "Biocontrôle & PNPP fondés sur les preuves : ce qui marche vraiment (et ses limites)"
+  subtitle = "Filets anti-insectes calibrés (0,8 mm), argile kaolinite, décoction de prêle, bicarbonate de potassium, savon noir, Bacillus thuringiensis (Btk), nématodes et vérité sur cuivre & soufre."
+  published = true
+  file = "chapters/18c-biocontrole-pnpp.md"
+  quiz = "chapters/18c-biocontrole-pnpp.quiz.toml"
+  cover_image = "biocontrole-pnpp-jardin.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-pnpp"
+    title = "Atelier biocontrôle & PNPP : choisir le bon levier prouvé sans chimie"
+    script = "widget-pnpp.js"
+
+    [modules.chapters.mission]
+    title = "Constituer votre trousse sobre de biocontrôle validé (zéro cuivre, zéro mythe)"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = "chou-kale"
+    steps = [
+      "Faites l'inventaire de vos produits de jardin : écartez les vieux flacons chimiques, pyrèthres large spectre et bouillie bordelaise inutile.",
+      "Prévoyez les 3 indispensables validés : un filet anti-insectes maille 0,8 mm bien lesté, du bicarbonate de potassium (oïdium) et un pulvérisateur dédié réservé aux applications du soir (< 22 °C).",
+      "Lors de votre prochaine observation de pucerons, cherchez d'abord pendant 2 minutes les larves de coccinelles et de syrphes avant d'envisager la moindre intervention.",
+    ]
+
+[[modules]]
+id = "microbiologie-bio-indicatrices-vivaces"
+number = 19
+title = "Microbiologie de terrain, plantes bio-indicatrices & vivaces coriaces"
+summary = "Lire la flore spontanée avec rigueur scientifique, diagnostiquer la structure vivante au test bêche VESS et vaincre chiendent, liseron, chardon et rumex sans herbicide."
+
+  [[modules.chapters]]
+  slug = "plantes-bio-indicatrices-atlas"
+  number = "19.1"
+  title = "Plantes bio-indicatrices au tamis scientifique & Atlas visuel des 12 espèces clés"
+  subtitle = "Règle du cortège dominant (≥ 20–30 %), surface vs sous-sol, et atlas détaillé : mouron blanc, ortie, plantain, renoncule, prêle, rumex, pissenlit, chardon, liseron, chénopode, petite oseille, coquelicot."
+  published = true
+  file = "chapters/19a-plantes-bio-indicatrices.md"
+  quiz = "chapters/19a-plantes-bio-indicatrices.quiz.toml"
+  cover_image = "plantes-bio-indicatrices-atlas.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-bio-indicatrices"
+    title = "Atlas pratique : lire la flore bio-indicatrice avec rigueur scientifique"
+    script = "widget-bio-indicatrices.js"
+
+    [modules.chapters.mission]
+    title = "Réaliser votre premier relevé floristique de parcelle avant tonte"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Parcourez votre potager (ou future parcelle) en distinguant les zones hautes/sèches des zones basses/humides.",
+      "Notez dans votre journal les 3 à 5 plantes spontanées réellement DOMINANTES (jamais une plante isolée !) en vous aidant de l'Atlas du chapitre.",
+      "Formulez une hypothèse terrain (ex. tassement, hydromorphie, acidité ou bel équilibre) à confirmer au chapitre 19.2 avec votre bêche.",
+    ]
+
+  [[modules.chapters]]
+  slug = "microbiologie-sol-test-vess"
+  number = "19.2"
+  title = "Microbiologie de terrain, ratio F:B, test bêche VESS & test du slip"
+  subtitle = "Glomaline et stabilité des grumeaux, adapter ses paillis au ratio Champignons/Bactéries (F:B), protocole officiel du test bêche VESS (Sq1–Sq5), test du coton enterré 60 jours et infiltration."
+  published = true
+  file = "chapters/19b-microbiologie-test-vess.md"
+  quiz = "chapters/19b-microbiologie-test-vess.quiz.toml"
+  cover_image = "microbiologie-sol-vess.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-vess"
+    title = "Simulateur VESS & Ratio F:B : noter votre bloc de terre et choisir votre paillis"
+    script = "widget-vess.js"
+
+    [modules.chapters.mission]
+    title = "Réaliser votre premier test bêche VESS (et enterrer un carré de coton)"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Sur sol ressuyé, extrayez délicatement un pavé de terre intact de 25 cm de profondeur à la bêche plate, ouvrez-le à deux mains et notez son score VESS (Sq1 à Sq5) dans le simulateur.",
+      "Placez une motte sèche de votre planche paillée dans un verre d'eau claire pour vérifier la tenue des grumeaux grâce à la glomaline.",
+      "Au printemps (sol ≥ 12 °C), enterrez un petit carré de tissu 100 % coton à 12 cm près d'un piquet et programmez un rappel à J+60 dans votre journal !",
+    ]
+
+  [[modules.chapters]]
+  slug = "vaincre-adventices-vivaces"
+  number = "19.3"
+  title = "Vaincre les 7 adventices vivaces coriaces sans herbicide"
+  subtitle = "Pourquoi le motoculteur multiplie les rhizomes ×5, et fiches tactiques complètes : chiendent rampant, liseron, chardon des champs, rumex crépu, prêle, oxalis et souchet + hygiène anti-recontamination."
+  published = true
+  file = "chapters/19c-adventices-vivaces.md"
+  quiz = "chapters/19c-adventices-vivaces.quiz.toml"
+  cover_image = "adventices-vivaces-racines.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-vivaces-adventices"
+    title = "Atelier désherbage écologique : choisir la tactique par espèce vivace"
+    script = "widget-vivaces-adventices.js"
+
+    [modules.chapters.mission]
+    title = "Mettre en place votre protocole anti-vivaces et votre zone de séchage des rhizomes"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Identifiez la vivace la plus présente sur vos planches (chiendent, liseron, rumex, chardon ou prêle) et vérifiez la tactique adaptée dans le tableau du chapitre.",
+      "Installez un seau dédié (ou une dalle au soleil / bidon de noyade) pour ne JAMAIS jeter de rhizomes frais ni de hampes grainées dans votre compost domestique.",
+      "Si une zone est très envahie de chiendent ou liseron, planifiez une occultation opaque de 4–6 mois dès le printemps prochain.",
+    ]
+
+[[modules]]
+id = "infrastructures-autonomie-conserves"
+number = 20
+title = "Infrastructures low-tech, autonomie hors-réseau & transformation complète"
+summary = "Autoconstruire chenille maraîchère, table de lavage et chambre froide économe, irriguer au solaire par gravité avec phytoépuration, et sécuriser toutes vos conserves maison."
+
+  [[modules.chapters]]
+  slug = "autoconstruction-abris-chambre-froide"
+  number = "20.1"
+  title = "Autoconstruction low-tech : chenille maraîchère, table de lavage & chambre froide"
+  subtitle = "Tunnel mobile léger sur cordes, table à claire-voie à hauteur ergonomique, essoreuse de micro-ferme, chambre froide basse consommation type CoolBot (6 faces isolées + 2 sondes) et caveau enterré."
+  published = true
+  file = "chapters/20a-autoconstruction-lowtech.md"
+  quiz = "chapters/20a-autoconstruction-lowtech.quiz.toml"
+  cover_image = "autoconstruction-abris-froid.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-lowtech"
+    title = "Atelier low-tech : concevoir abris, lavage ergonomique et chambre froide"
+    script = "widget-lowtech.js"
+
+    [modules.chapters.mission]
+    title = "Optimiser votre poste de lavage et vos deux zones thermiques de conservation"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Mesurez votre hauteur de poignet bras ballant (souvent 88–95 cm) pour régler ou construire votre table de lavage à claire-voie à l'ombre sans jamais courber le dos.",
+      "Séparez clairement votre zone froide humide (3–4 °C pour feuilles, carottes, radis) de votre cellier tempéré (12–15 °C pour tomates, courges, patates douces et basilic).",
+      "Si vous prévoyez une chambre froide maison ou un caveau enterré, listez les 6 faces à isoler (y compris le sol !) et l'emplacement ombragé côté Nord.",
+    ]
+
+  [[modules.chapters]]
+  slug = "eau-hors-reseau-plastiques"
+  number = "20.2"
+  title = "Eau hors-réseau, pompage solaire, phytoépuration & réduction du plastique"
+  subtitle = "Pompage solaire 12 V au fil du soleil (zéro batterie !), château d'eau gravitaire à 0,2 bar, gaines basse pression, bassin filtrant à roseaux/iris et feuille de route sobre anti-microplastiques."
+  published = true
+  file = "chapters/20b-eau-hors-reseau-plastiques.md"
+  quiz = "chapters/20b-eau-hors-reseau-plastiques.quiz.toml"
+  cover_image = "pompage-solaire-phytopurification.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-hors-reseau"
+    title = "Atelier autonomie : pompage solaire, phytoépuration et sortie du plastique"
+    script = "widget-hors-reseau.js"
+
+    [modules.chapters.mission]
+    title = "Planifier votre premier geste d'autonomie hydrique et zéro plastique jetable"
+    duration = "15 min"
+    log_action = "arrosage"
+    log_crop = ""
+    steps = [
+      "Remplacez dès cette saison vos ficelles synthétiques par de la ficelle 100 % sisal ou chanvre compostable et rangez vos filets/bâches épaisses à l'abri des UV après chaque usage.",
+      "Vérifiez le dénivelé naturel de votre terrain : un réservoir surélevé de 2 m (sur structure solide calculée pour > 1 tonne !) donne 0,2 bar gratuit pour des gaines gravitaires.",
+      "Installez un bac de décantation sous votre point de lavage des légumes pour récupérer la terre au compost et diriger l'eau décantée vers un massif d'iris et roseaux.",
+    ]
+
+  [[modules.chapters]]
+  slug = "transformation-conservation-complete"
+  number = "20.3"
+  title = "Transformation & conservation complète : stérilisation sûre (botulisme), séchage, congélation & pickles"
+  subtitle = "La ligne rouge scientifique du pH 4,6 (bain-marie 100 °C vs autoclave 116–121 °C), acidifier les tomates, séchoir solaire indirect, blanchiment obligatoire avant congélation et pickles au vinaigre."
+  published = true
+  file = "chapters/20c-transformation-conserves.md"
+  quiz = "chapters/20c-transformation-conserves.quiz.toml"
+  cover_image = "conserves-sterilisation-sechage.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-conserves"
+    title = "Atelier conservation sûre : maîtriser le pH 4,6, le séchage et le blanchiment"
+    script = "widget-conserves.js"
+
+    [modules.chapters.mission]
+    title = "Mettre en sécurité votre garde-manger d'hiver selon le seuil pH 4,6"
+    duration = "15 min"
+    log_action = "recolte"
+    log_crop = "haricot-vert"
+    steps = [
+      "Imprimez ou notez sur la porte de votre cuisine la règle vitale : pH < 4,6 (tomates + citron, pickles, lacto) = bain-marie 100 °C ; pH > 4,6 (haricots, carottes, ratatouille) = autoclave 116–121 °C OU congélation blanchie !",
+      "Testez lors de votre prochaine récolte de haricots verts ou brocolis le protocole complet : blanchiment 3 min, bain d'eau glacée, séchage sur torchon puis congélation à plat.",
+      "Contrôlez toujours le « plop » du vide à l'ouverture de chaque bocal maison (et jetez immédiatement tout bocal suspect sans jamais goûter).",
+    ]

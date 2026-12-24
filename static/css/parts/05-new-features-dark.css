@@ -1204,3 +1204,636 @@ html[data-theme="dark"] .btn-primary:hover {
 [data-theme="dark"] .calc-kpi-val.is-danger {
   color: #f87171;
 }
+
+/* ===== Mobile Burger Drawer & Hide-on-Scroll Header ===== */
+.site-header {
+  transition: transform 0.24s ease;
+}
+
+.header-mobile-actions {
+  display: none;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.nav-burger-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--rule-strong, #d5cbb8);
+  background: var(--card, #fffdf8);
+  color: var(--ink, #231f1b);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.burger-lines {
+  width: 18px;
+  height: 13px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.burger-lines span {
+  display: block;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.site-header.is-nav-open .burger-lines span:nth-child(1) {
+  transform: translateY(5.5px) rotate(45deg);
+}
+
+.site-header.is-nav-open .burger-lines span:nth-child(2) {
+  opacity: 0;
+}
+
+.site-header.is-nav-open .burger-lines span:nth-child(3) {
+  transform: translateY(-5.5px) rotate(-45deg);
+}
+
+@media (max-width: 920px) {
+  .site-header.is-hidden-mobile {
+    transform: translateY(-105%);
+  }
+
+  .header-inner {
+    min-height: 56px;
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+    flex-wrap: wrap;
+  }
+
+  .brand-text small {
+    display: none;
+  }
+
+  .brand-text strong {
+    font-size: 1.02rem;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+  }
+
+  .header-mobile-actions {
+    display: inline-flex;
+  }
+
+  .main-nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    padding: 0.65rem 0 0.85rem;
+    border-top: 1px solid var(--rule, #e4dccb);
+    margin-top: 0.35rem;
+  }
+
+  .site-header.is-nav-open .main-nav {
+    display: flex;
+  }
+
+  .main-nav > a {
+    padding: 0.55rem 0.35rem;
+    border-bottom: 1px solid rgba(160, 140, 110, 0.12);
+    font-size: 0.98rem;
+  }
+
+  .main-nav .nav-search-btn {
+    display: none;
+  }
+
+  .main-nav .nav-prefs {
+    padding-top: 0.45rem;
+  }
+
+  .main-nav .nav-user,
+  .main-nav > a.nav-cta {
+    margin-top: 0.35rem;
+    align-self: flex-start;
+  }
+}
+
+[data-theme="dark"] .nav-burger-btn {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: var(--ink);
+}
+
+/* ===== Wave 2: Science Basics, Interactive Calculators, 4-Year Plot Planner & Grand Examen ===== */
+.science-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.science-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 2rem;
+}
+
+@media (max-width: 780px) {
+  .science-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.science-card {
+  position: relative;
+  padding: 1.35rem 1.4rem;
+  background: var(--paper-warm, #f4efe3);
+  border: 1px solid var(--rule, #dfd5c2);
+  border-radius: var(--radius-lg, 14px);
+  box-shadow: 0 2px 10px rgba(40, 32, 20, 0.04);
+}
+
+.science-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--forest, #2f5938);
+  color: #faf7f0;
+  font-weight: 700;
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
+}
+
+.science-card h2 {
+  font-size: 1.2rem;
+  margin: 0 0 0.7rem;
+}
+
+.science-card ul {
+  margin: 0.5rem 0 0.9rem;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.science-card code {
+  font-size: 0.92em;
+  padding: 0.08rem 0.35rem;
+  border-radius: 4px;
+  background: rgba(47, 89, 56, 0.09);
+}
+
+/* Interactive Calculators (Pepiniere Pro & VESS) */
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.9rem 1.15rem;
+  margin: 1rem 0 1.1rem;
+}
+
+.calc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.calc-field select,
+.calc-field input[type="range"] {
+  width: 100%;
+}
+
+.calc-field select {
+  padding: 0.5rem 0.65rem;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px solid var(--rule, #d8ccb8);
+  background: var(--paper, #faf7f0);
+  color: var(--ink);
+  font: inherit;
+}
+
+.calc-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.7rem;
+  margin: 1rem 0;
+}
+
+.calc-kpi {
+  padding: 0.75rem 0.85rem;
+  border-radius: var(--radius-md, 10px);
+  background: var(--paper, #faf7f0);
+  border: 1px solid var(--rule, #dfd5c2);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.calc-kpi span {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.calc-kpi strong {
+  font-size: 1.02rem;
+  color: var(--forest-deep, #1f3e26);
+}
+
+/* 4-Year Visual Plot Planner (/carnet) */
+.plot-planner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.plot-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.plot-score-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  background: var(--forest-tint, #e8f1e6);
+  color: var(--forest-deep, #1f3e26);
+}
+
+.plot-score-pill.is-warn {
+  background: var(--terracotta-tint, #f9e8e1);
+  color: var(--terracotta, #a64428);
+}
+
+.plot-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.75rem;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.plot-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.plot-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.plot-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 540px;
+}
+
+.plot-table th,
+.plot-table td {
+  padding: 0.5rem 0.45rem;
+  border-bottom: 1px solid var(--rule, #dfd5c2);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.plot-table th {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.plot-bed-label {
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.plot-cell-select {
+  width: 100%;
+  padding: 0.42rem 0.5rem;
+  border-radius: 8px;
+  border: 2px solid var(--cell-accent, var(--rule));
+  background: var(--paper, #faf7f0);
+  color: var(--ink);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.plot-cell-select.has-conflict {
+  box-shadow: 0 0 0 2px rgba(196, 69, 43, 0.32);
+}
+
+.plot-warnings {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.plot-warning-item {
+  margin: 0;
+  padding: 0.55rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+}
+
+.plot-warning-item.is-ok {
+  background: var(--forest-tint, #e8f1e6);
+  color: var(--forest-deep, #1f3e26);
+}
+
+.plot-warning-item.is-error,
+.plot-warning-item.is-warn {
+  background: var(--terracotta-tint, #f9e8e1);
+  color: #8f3218;
+}
+
+/* Grand Examen Final & Printable Diploma (/examen) */
+.exam-intro-card,
+.exam-q-card,
+.exam-results-card {
+  padding: 1.5rem 1.65rem;
+  background: var(--paper-warm, #f4efe3);
+  border: 1px solid var(--rule, #dfd5c2);
+  border-radius: var(--radius-lg, 14px);
+}
+
+.exam-rules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.2rem;
+}
+
+.exam-rule {
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  background: var(--paper, #faf7f0);
+  border: 1px solid var(--rule, #dfd5c2);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.exam-rule strong {
+  font-size: 1.05rem;
+  color: var(--forest-deep, #1f3e26);
+}
+
+.exam-rule span {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.exam-best-pill {
+  margin: 0 0 1.15rem;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  background: var(--forest-tint, #e8f1e6);
+  color: var(--forest-deep, #1f3e26);
+  font-size: 0.92rem;
+}
+
+.exam-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  align-items: center;
+}
+
+.exam-progress-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.65rem;
+}
+
+.exam-score-live {
+  margin-left: auto;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.exam-progress-track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--rule, #dfd5c2);
+  overflow: hidden;
+  margin-bottom: 1.2rem;
+}
+
+.exam-progress-fill {
+  height: 100%;
+  background: var(--forest, #2f5938);
+  transition: width 0.25s ease;
+}
+
+.exam-q-media {
+  margin: 0 0 1rem;
+  max-width: 440px;
+}
+
+.exam-q-media img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--rule, #dfd5c2);
+}
+
+.exam-q-prompt {
+  font-size: 1.2rem;
+  line-height: 1.45;
+  margin: 0 0 1rem;
+}
+
+.diploma-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: flex-end;
+  margin: 1.6rem 0 1rem;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  background: var(--paper-warm, #f4efe3);
+  border: 1px solid var(--rule, #dfd5c2);
+}
+
+.diploma-name-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1 1 240px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.diploma-name-field input {
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--rule, #d8ccb8);
+  background: var(--paper, #faf7f0);
+  color: var(--ink);
+  font: inherit;
+}
+
+.diploma-card {
+  margin: 1rem auto 2rem;
+  max-width: 820px;
+  padding: 1.25rem;
+  background: #faf6eb;
+  color: #241e16;
+  border: 4px double #2f5938;
+  border-radius: 8px;
+  box-shadow: 0 14px 36px rgba(35, 28, 16, 0.12);
+}
+
+.diploma-inner {
+  border: 1px solid #b89b6a;
+  padding: 2.2rem 2rem;
+  text-align: center;
+}
+
+.diploma-seal {
+  color: #2f5938;
+  margin-bottom: 0.5rem;
+}
+
+.diploma-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+  color: #6b5d47;
+  margin: 0 0 0.6rem;
+}
+
+.diploma-title {
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: 2.2rem;
+  color: #1f3e26;
+  margin: 0;
+}
+
+.diploma-subtitle {
+  font-family: var(--font-serif, Georgia, serif);
+  font-style: italic;
+  font-size: 1.35rem;
+  color: #9e4b2b;
+  margin: 0.25rem 0 1.2rem;
+}
+
+.diploma-lead {
+  font-size: 0.92rem;
+  color: #5b4f3d;
+  margin: 0;
+}
+
+.diploma-recipient {
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #241e16;
+  margin: 0.35rem 0 1.1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #ccb996;
+  display: inline-block;
+  min-width: 260px;
+}
+
+.diploma-body {
+  max-width: 600px;
+  margin: 0 auto 1.4rem;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #3a3125;
+}
+
+.diploma-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 1.2rem 0 1.4rem;
+  padding: 0.85rem;
+  background: rgba(47, 89, 56, 0.06);
+  border-radius: 8px;
+}
+
+@media (max-width: 620px) {
+  .diploma-meta {
+    grid-template-columns: 1fr;
+  }
+  .diploma-inner {
+    padding: 1.35rem 1rem;
+  }
+  .diploma-title {
+    font-size: 1.65rem;
+  }
+}
+
+.diploma-meta span {
+  display: block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b5d47;
+}
+
+.diploma-meta strong {
+  font-size: 0.96rem;
+  color: #1f3e26;
+}
+
+.diploma-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: #6b5d47;
+  padding-top: 0.75rem;
+  border-top: 1px dashed #ccb996;
+}
+
+[data-theme="dark"] .science-card,
+[data-theme="dark"] .exam-intro-card,
+[data-theme="dark"] .exam-q-card,
+[data-theme="dark"] .exam-results-card,
+[data-theme="dark"] .diploma-controls {
+  background: var(--paper-warm);
+  border-color: var(--rule);
+}
+
+[data-theme="dark"] .calc-kpi,
+[data-theme="dark"] .exam-rule,
+[data-theme="dark"] .plot-cell-select,
+[data-theme="dark"] .calc-field select,
+[data-theme="dark"] .diploma-name-field input {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--rule);
+}
+
+[data-theme="dark"] .calc-kpi strong,
+[data-theme="dark"] .exam-rule strong {
+  color: var(--forest-light, #8bc494);
+}

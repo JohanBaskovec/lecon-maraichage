@@ -100,3 +100,23 @@ body.printing-single-sheet .sheet-card.is-print-target {
   color: #000;
 }
 
+
+/* Clean full-page A4 Diploma printing from /examen */
+body.printing-diploma .site-header,
+body.printing-diploma .site-footer,
+body.printing-diploma .page-head,
+body.printing-diploma .exam-intro-card,
+body.printing-diploma .exam-results-card,
+body.printing-diploma .diploma-controls {
+  display: none !important;
+}
+
+.diploma-card {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  box-shadow: none !important;
+  margin: 0 auto !important;
+  max-width: 100% !important;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}

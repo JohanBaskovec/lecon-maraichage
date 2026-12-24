@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 18.1 — Pépinière professionnelle, lumière & mottes"
+intro = "Cinq questions pour produire des plants trapus, sans filage, sans chignon racinaire et sans sciarides."
+
+[[questions]]
+id = "pep-q1"
+kind = "choice"
+image = "pepiniere-pro-led-plaques.webp"
+prompt = "Que faut-il faire de la température du terreau aussitôt que les jeunes pousses (cotylédons) sortent de terre sur une table chauffante en mars ?"
+options = [
+  "Monter le thermostat à 32 °C pour accélérer la croissance.",
+  "Baisser la température (vers 15–19 °C selon l'espèce) et maximiser immédiatement la lumière : garder trop de chaleur sous faible lumière fait « filer » les plants en longues tiges fragiles.",
+  "Couper complètement la lumière pendant 5 jours.",
+  "Placer la plaque au congélateur 2 heures."
+]
+correct_index = 1
+explanation = "La chaleur élevée ne sert qu'à déclencher la germination ! Dès la levée, il faut de la lumière forte (DLI 10–14) et des températures plus fraîches pour obtenir des plants trapus."
+
+[[questions]]
+id = "pep-q2"
+kind = "choice"
+image = "schema-pepiniere-pro.webp"
+prompt = "Quel est le principal avantage racinaire d'une motte pressée (sans godet plastique) par rapport à un godet lisse classique ?"
+options = [
+  "Elle empêche complètement l'eau de rentrer.",
+  "Elle provoque un cernage aérien : dès qu'une racine atteint le bord au contact de l'air, elle stoppe son allongement et se ramifie en chevelu dense, évitant tout chignon racinaire.",
+  "Elle double le besoin en engrais chimiques.",
+  "Elle rend les graines fluorescentes."
+]
+correct_index = 1
+explanation = "Le cernage aérien (air-pruning) crée un système racinaire en brosse prêt à coloniser instantanément la planche dès la mise en terre, sans aucun stress de transplantation."
+
+[[questions]]
+id = "pep-q3"
+kind = "choice"
+prompt = "Vous suspendez une rampe LED horticole à 60 cm au-dessus de vos semis au lieu de 20 cm (distance multipliée par 3). Comment évolue l'intensité lumineuse reçue par les feuilles ?"
+options = [
+  "Elle reste identique.",
+  "Elle est divisée par 9 (loi du carré inverse) : les plants risquent fortement de filer !",
+  "Elle est multipliée par 3.",
+  "Elle n'est réduite que de 10 %."
+]
+correct_index = 1
+explanation = "La lumière décroît avec le carré de la distance : maintenir les barres LED blanches neutres à 15–25 cm de la cime des feuilles (et les remonter chaque semaine) est indispensable."
+
+[[questions]]
+id = "pep-q4"
+kind = "choice"
+prompt = "Comment stopper efficacement une attaque de larves de sciarides (moucherons noirs du terreau) en pépinière bio ?"
+options = [
+  "Maintenir la surface du terreau constamment noyée sous 2 cm d'eau.",
+  "Passer à la sub-irrigation, saupoudrer 3 mm de sable sec/vermiculite en surface, poser des pièges jaunes en intérieur et arroser si besoin aux nématodes Steinernema feltiae.",
+  "Pulvériser de l'huile moteur sur les cotylédons.",
+  "Fermer toutes les aérations et monter à 35 °C."
+]
+correct_index = 1
+explanation = "Les sciarides adorent la surface constamment détrempée : sécher la croûte de surface + sable fin + nématodes Steinernema feltiae éliminent 95 % des larves sans aucun pesticide."
+
+[[questions]]
+id = "pep-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Effleurer doucement la cime des jeunes plants de tomates chaque matin (ou les ventiler brièvement) active la thigmomorphogenèse et rend leurs tiges nettement plus épaisses et trapues."
+answer = true
+explanation = "Vrai ! Ce léger stress mécanique simule le vent naturel : la plante renforce immédiatement la lignine et l'épaisseur de sa tige au lieu de monter en hauteur."

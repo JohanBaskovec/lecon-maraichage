@@ -31,6 +31,7 @@ pub struct AssetLinks {
     pub page_agenda_js: String,
     pub page_carnet_js: String,
     pub page_challenge_js: String,
+    pub page_examen_js: String,
     pub hero_img: String,
     pub import_map_json: &'static str,
 }
@@ -49,6 +50,7 @@ impl AssetLinks {
             page_agenda_js: asset_url("js/page-agenda.js"),
             page_carnet_js: asset_url("js/page-carnet.js"),
             page_challenge_js: asset_url("js/page-challenge.js"),
+            page_examen_js: asset_url("js/page-examen.js"),
             hero_img: asset_url("img/hero-potager.webp"),
             import_map_json: import_map_json(),
         }
@@ -282,6 +284,36 @@ struct ChallengeTemplate<'a> {
     user: Option<User>,
     challenge_best_json: String,
     garden_profile_json: String,
+}
+
+#[derive(Template)]
+#[template(path = "bases_sciences.html")]
+struct BasesSciencesTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
+    chimie_img_url: String,
+    physique_img_url: String,
+}
+
+#[derive(Template)]
+#[template(path = "examen.html")]
+struct ExamTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
+    revision_bank_json: &'a str,
+    user_display_name_json: String,
 }
 
 #[derive(Template)]
@@ -786,6 +818,50 @@ pub async fn challenge(State(state): State<AppState>, jar: CookieJar) -> Respons
     })
 }
 
+pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let canonical_url = abs_url(&state.config.site_origin, "/bases-sciences");
+    render_template(BasesSciencesTemplate {
+        page_title: "Bases de physique-chimie du jardinier — L'Atelier du Sol Vivant",
+        meta_description: "Rappel illustré et accessible sans prérequis : atomes, ions, cations, anions, pH, humus, compost, silice, métaux lourds, glucose, amidon, cellulose, capillarité, osmose et pression en bars.",
+        canonical_url,
+        og_image: abs_url(
+            &state.config.site_origin,
+            "/static/img/schema-bases-chimie-ions.webp",
+        ),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "sciences",
+        user,
+        chimie_img_url: asset_url("img/schema-bases-chimie-ions.webp"),
+        physique_img_url: asset_url("img/schema-bases-physique-eau.webp"),
+    })
+}
+
+pub async fn exam(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let display_name = user
+        .as_ref()
+        .map(|u| u.display_name.clone())
+        .unwrap_or_default();
+    let user_display_name_json = escape_json_for_script(
+        &serde_json::to_string(&display_name).unwrap_or_else(|_| "\"\"".into()),
+    );
+    let canonical_url = abs_url(&state.config.site_origin, "/examen");
+    render_template(ExamTemplate {
+        page_title: "Grand Examen Final « Maître du Sol Vivant » — L'Atelier du Sol Vivant",
+        meta_description: "Évaluez votre maîtrise des 20 modules de maraîchage biologique sur 30 questions équilibrées et générez votre diplôme imprimable au format A4.",
+        canonical_url,
+        og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "examen",
+        user,
+        revision_bank_json: &state.catalog.revision_bank_json,
+        user_display_name_json,
+    })
+}
+
 pub async fn robots_txt(State(state): State<AppState>) -> Response {
     let body = format!(
         "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /compte\nSitemap: {}/sitemap.xml\n",
@@ -814,9 +890,11 @@ pub async fn sitemap_xml(State(state): State<AppState>) -> Response {
         ("/ce-mois", "0.9"),
         ("/legumes", "0.9"),
         ("/diagnostic", "0.9"),
+        ("/bases-sciences", "0.85"),
         ("/glossaire", "0.8"),
         ("/fiches", "0.8"),
         ("/defi", "0.8"),
+        ("/examen", "0.85"),
     ] {
         xml.push_str(&format!(
             "  <url><loc>{origin}{path}</loc><priority>{priority}</priority></url>\n"

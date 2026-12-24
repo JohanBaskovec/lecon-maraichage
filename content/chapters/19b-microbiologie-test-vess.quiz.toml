@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 19.2 — Microbiologie de terrain & test bêche VESS"
+intro = "Cinq questions pour évaluer votre sol à la bêche, comprendre le ratio F:B et mesurer la vie microbienne."
+
+[[questions]]
+id = "ves-q1"
+kind = "choice"
+image = "schema-test-vess-microbio.webp"
+prompt = "Lors d'un test bêche VESS, vous extrayez un bloc grisâtre compact (score Sq5) sentant la vase, avec des racines qui s'aplatissent à l'horizontale dès 8 cm de profondeur. Quel est le problème majeur ?"
+options = [
+  "Votre sol est trop riche en vers de terre.",
+  "Une compaction sévère et une asphyxie (anaérobiose / manque d'oxygène) qui empêchent l'eau et les racines de descendre.",
+  "Un excès de grumeaux poreux.",
+  "Un excès de mycorhizes forestières."
+]
+correct_index = 1
+explanation = "La teinte gris-bleutée, l'odeur soufrée/de vase et les racines bloquées à angle droit signent une asphyxie grave (Sq5) : drainage, arrêt du tassement et reconstruction organique s'imposent."
+
+[[questions]]
+id = "ves-q2"
+kind = "choice"
+image = "microbiologie-sol-vess.webp"
+prompt = "Quelle substance protéique sécrétée par les champignons mycorhiziens agit comme une « colle imperméable » empêchant les grumeaux du sol d'éclater en boue sous un gros orage ?"
+options = [
+  "La chlorophylle.",
+  "La glomaline.",
+  "Le bicarbonate de soude.",
+  "Le sulfate de cuivre."
+]
+correct_index = 1
+explanation = "La glomaline enrobe et cimente durablement argiles, limons et matières organiques en agrégats poreux stables à l'eau — c'est le meilleur rempart contre la croûte de battance !"
+
+[[questions]]
+id = "ves-q3"
+kind = "choice"
+prompt = "Pourquoi un passage annuel de motoculteur favorise-t-il une hyper-dominance bactérienne et l'explosion des adventices annuelles pionnières ?"
+options = [
+  "Parce que le motoculteur sème des bactéries venant du réservoir d'essence.",
+  "Parce que les fraises rotatives pulvérisent les longs filaments fragiles (hyphes) des champignons du sol tout en stimulant les bactéries à multiplication éclair.",
+  "Parce que les champignons ne poussent qu'en plein désert.",
+  "Parce que les fraises abaissent le pH à 2."
+]
+correct_index = 1
+explanation = "Les filaments fongiques sont physiquement broyés par les lames rotatives ; ne plus retourner le sol et pailler ramène le précieux équilibre F:B ≈ 1:1 des légumes potagers."
+
+[[questions]]
+id = "ves-q4"
+kind = "choice"
+prompt = "Que mesure exactement le « test du slip » (carré de tissu 100 % coton enterré 60 jours à 12 cm au printemps) ?"
+options = [
+  "La teneur exacte en potassium minéral.",
+  "L'activité biologique réelle des micro-organismes cellulolytiques (bactéries et champignons capables de digérer la cellulose végétale).",
+  "La présence de métaux lourds dans le sous-sol.",
+  "La profondeur de la nappe phréatique."
+]
+correct_index = 1
+explanation = "Le coton étant presque de la cellulose pure, sa vitesse de décomposition en 60 jours mesure directement la vigueur digestive de votre microbiote du sol !"
+
+[[questions]]
+id = "ves-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Les petits fruits et arbres fruitiers (framboisiers, cassis, pommiers) préfèrent un sol à dominance fongique nourri de BRF et de feuilles mortes, tandis que les choux prospèrent sur un sol plus bactérien."
+answer = true
+explanation = "Vrai ! Adapter vos paillis (compost jeune/engrais verts pour les choux vs BRF/feuilles mortes pour les petits fruits) aligne directement votre microbiote sur la physiologie de chaque culture."

@@ -1,0 +1,64 @@
+En climat méditerranéen, continental sec ou simplement lors des étés caniculaires qui se multiplient partout en France, la règle classique « arroser un peu chaque soir » mène tout droit à l'échec : la moitié de l'eau s'évapore dans les premiers centimètres, les racines restent collées en surface et la moindre restriction préfectorale grille tout le potager. Cultiver sous climat chaud et sec — une approche parfois appelée **maraîchage xérique** (du grec *xēros*, sec) ou ***dry-farming*** (culture en sec, qui fait vivre la plante sur la réserve d'eau stockée profondément dans le sol) — consiste à **stocker la pluie d'hiver dans le sol**, **forcer les racines en profondeur**, **ombrer la lumière brûlante** et **décaler le calendrier**.
+
+> **Rappel physique express** : l'**ETP** (évapotranspiration potentielle) mesure le nombre de millimètres d'eau qu'un sol couvert de plantes perd chaque jour par évaporation + transpiration des feuilles (voir [Bases de physique-chimie](/bases-sciences)). Par 35 °C et vent sec (Mistral, Tramontane, Autan), l'ETP atteint **7 à 9 mm/jour** (soit 7 à 9 L/m² !). Réduire le vent et le rayonnement de 30 % économise instantanément des milliers de litres d'eau.
+
+## 1. Capter la pluie dans le sol : noues, planches creuses et humus-éponge
+
+Avant même de parler d'arrosage, votre premier réservoir d'eau n'est pas une cuve en plastique : c'est **l'épaisseur de votre sol vivant**.
+
+- **L'humus-éponge** : chaque +1 % de matière organique (compost, feuilles mortes, fumier composté transformés en [humus](/bases-sciences)) stocke environ **15 à 20 litres d'eau utile supplémentaires par m²** sur les 30 premiers centimètres. En climat aride, l'objectif est d'atteindre 4 à 6 % de matière organique pour doubler la **réserve utile** (le volume d'eau retenu entre les grains de terre que les racines peuvent boire sans qu'il ne file en profondeur).
+- **La noue d'infiltration** (*swale* en anglais) : sur terrain légèrement en pente, un fossé peu profond (30 cm) creusé **strictement à l'horizontale le long d'une courbe de niveau** (même altitude partout) intercepte les pluies d'orage d'automne et d'hiver. Au lieu de ruisseler vers la route en emportant la terre fine, l'eau stagne 12 à 24 heures dans la noue, s'infiltre lentement et forme une lentille humide souterraine qui nourrit les arbres fruitiers et planches situés juste en aval.
+- **Planches creusées (en bassin) vs planches surélevées** : en région humide on surélève les planches pour évacuer l'eau ; en climat aride, on fait l'inverse ! On cultive **à plat ou en cuvette légèrement encaissée de 5 à 8 cm** (*waffle gardens* des peuples Zuñi du Nouveau-Mexique) bordée d'un bourrelet de terre : la moindre pluie de 10 mm reste intégralement piégée au pied des cultures.
+
+{{schema:maraichage-xeric}}
+
+## 2. Le *dry-farming* (culture sans arrosage d'été) : le mode d'emploi réel
+
+Le *dry-farming* n'a rien de magique : il ne fonctionne **que** si trois conditions physiques sont réunies :
+1. **Un sol profond et argilo-limoneux** (au moins 60 à 90 cm de terre meuble — un sable pur ou un sol caillouteux de 20 cm ne retient pas assez d'eau) ;
+2. **Une recharge hivernale complète** (au moins 400–500 mm de pluie entre octobre et avril) ;
+3. **Un sevrage progressif après plantation** pour obliger les racines à plonger verticalement à 80–120 cm au lieu de rester paresseuses dans les 15 premiers centimètres.
+
+### Protocole pour tomates, melons, courges et haricots secs en sec
+1. **Décompacter profondément sans retourner** à la grelinette en fin d'hiver, puis maintenir la surface protégée pour bloquer l'évaporation printanière.
+2. **Planter tôt et profondément** (mi-avril à mi-mai selon le gel) : enterrez la tige de tomate jusqu'aux premières vraies feuilles en la couchant légèrement (toute la tige enterrée émet de nouvelles racines !) et apportez un seul gros arrosage de reprise de **5 à 8 L par pied** dans une cuvette.
+3. **Sevrer progressivement en 3 semaines** : un second gros arrosage profond 10 jours plus tard, puis un troisième à J+21… **et plus rien !**
+4. **Couper la capillarité en surface** : dans un sol nu et tassé, l'eau remonte des profondeurs par **capillarité** (comme du café dans un morceau de sucre — voir [Bases de physique-chimie](/bases-sciences)) et s'évapore dans l'air brûlant. Deux outils stoppent net cette fuite :
+   - soit un **paillis organique épais et clair** de **12 à 15 cm** (paille de blé, foin pâle, broyat clair) qui renvoie le soleil (fort **albédo**, c'est-à-dire pouvoir réfléchissant) et garde le sol 8 à 12 °C plus frais ;
+   - soit, en *dry-farming* pur sans paillis (quand on manque de paille), un **binage superficiel très fin sur 3 cm** (*dust mulch*) qui casse les micro-tuyaux capillaires juste sous la croûte.
+5. **Accepter un rendement un peu moindre… pour un goût extraordinaire !** Une tomate conduite en sec donne 20 à 30 % de kilos en moins qu'une tomate irriguée, mais sa concentration en sucres (mesurée en **degrés Brix**) et en arômes explose, et le mildiou disparaît totalement.
+
+{{figure:jardin-sec-mediterraneen.webp|Planche 1 — Potager méditerranéen résilient : noue d'infiltration en amont, oyas en terre cuite enterrées entre tomates et courges paillées de paille claire, voile d'ombrage tendu sur arceaux et haie brise-vent d'aromatiques (romarin, lavande, figuier).|Illustration aquarelle d'un potager en climat chaud et sec avec noue, oyas, paillage clair et ombrière}}
+
+## 3. Oyas, goutte-à-goutte enterré et brise-vent : l'eau chirurgicale
+
+Lorsque votre sol est trop sableux ou superficiel pour le *dry-farming* pur, chaque litre d'eau disponible doit atteindre les racines avec **zéro évaporation** (voir aussi [Chapitre 15.2](/cours/irrigation-technique-reseau) et [Chapitre 20.2](/cours/eau-hors-reseau-plastiques)).
+
+| Dispositif | Principe physique | Économie d'eau | Idéal pour |
+| --- | --- | --- | --- |
+| **Oyas (ollas) en terre cuite microporeuse** | Pot non vernissé enterré jusqu'au col : l'eau suinte à travers les pores par **succion racinaire** uniquement quand le sol autour s'assèche ! | **50 à 70 %** par rapport à l'arrosoir | Tomates, courges, aubergines, bacs de balcon (1 oya de 3–5 L rayonne sur 60–80 cm de diamètre, remplie tous les 4–7 jours). |
+| **Goutte-à-goutte sous paillis** | Gaine posée directement sur le sol, recouverte de 10 cm de paille : 0 % d'eau perdue sur le feuillage ni au soleil. | **45 à 60 %** | Planches de 10 à 30 m en micro-ferme, arrosage programmé à **4 h–6 h du matin** (sol frais, vent nul). |
+| **Haie brise-vent semi-perméable** | Une haie filtrant 40–50 % du vent (romarin, laurier-tin, grenadier, olivier, arbousier) casse la vitesse du Mistral sur une distance égale à **10 fois sa hauteur** ! | **−25 à −35 %** d'ETP à l'abri | Tous les potagers exposés au vent chaud desséchant (un mur plein crée des tourbillons violents juste derrière lui, la haie non !). |
+| **Ombrière 30–40 % & argile kaolinite** | Filet tricoté clair tendu à 2 m de haut au-dessus des planches de mi-juin à fin août + pulvérisation fine d'**argile kaolinite** blanche (crème solaire minérale qui renvoie les infrarouges, voir [Chapitre 18.3](/cours/biocontrole-pnpp-preuves)). | **−30 %** de transpiration et −6 °C sur les feuilles | Laitues d'été, tomates (évite la coulure des fleurs au-dessus de 32 °C et les coups de soleil sur fruits !), poivrons, fraisiers. |
+
+## 4. Inverser le calendrier et choisir des variétés adaptées à la chaleur
+
+En Provence, Languedoc, Corse ou vallée du Rhône, vouloir copier le calendrier d'un potager breton ou normand est une torture : l'été est la « morte-saison » des légumes feuilles, tandis que **l'automne, l'hiver et le printemps sont les vraies saisons d'abondance** !
+
+1. **Exploiter l'automne-hiver-printemps à 100 %** : semez pois, fèves, épinards, mâche, radis, navets, oignons blancs, ail, choux et carottes précoces dès **septembre–octobre** (ou février). Vous récoltez des kilos de légumes frais entre mars et juin, **avec l'eau de pluie gratuite**, avant les premiers 35 °C !
+2. **Miser en été sur les championnes thermophiles** (plantes qui aiment la chaleur) :
+   - **Légumes fruits** : aubergine (adore 30–35 °C !), poivron et piment, melon, pastèque, **gombo / okra** (*Abelmoschus esculentus*, fleurit sous 40 °C sans broncher), **courge butternut** et **courge musquée de Provence**, tomates précoces ou adaptées au sec (*Stupice*, *Gregori Altaï*, *Principe Borghese*, *Early Girl*, *Marmande*).
+   - **Légumineuses de chaleur** : **niébé / haricot à œil noir** (*Vigna unguiculata*) et **pois chiche** (*Cicer arietinum*) qui produisent là où le haricot vert classique avorte ses fleurs dès 32 °C !
+   - **Verdures anti-canicule** : **tétragone cornue** (« épinard de Nouvelle-Zélande » qui ne monte pas en graine sous la chaleur), **pourpier doré** (plante succulente qui ferme ses stomates le jour !), **amarante-épinard** et **patate douce** dont les jeunes feuilles se consomment aussi en poêlée.
+3. **Éviter la coulure des fleurs** : au-dessus de **32–34 °C**, le pollen de la tomate et du haricot devient stérile (les fleurs tombent sans faire de fruits : c'est la **coulure**). Installez une ombrière de 30–40 % dès juin, arrosez tôt le matin et favorisez la circulation d'air sous les tunnels.
+
+> **L'erreur classique à éviter absolument** : utiliser un **paillis sombre (compost noir nu ou toile plastique noire)** en plein soleil du Midi ! Une surface noire absorbe le rayonnement solaire et monte à **55–65 °C**, cuisant littéralement le collet des jeunes plants et tuant les vers de terre de surface. Toujours coiffer d'une couche **claire** (paille dorée, foin blond, broyat clair).
+
+## 5. Résumé opérationnel en 5 gestes anti-sécheresse
+1. **Stocker l'hiver** : humus (4–6 % MO) + noue horizontale ou planches légèrement encaissées.
+2. **Ombrer et couper le vent** : haie brise-vent + filet d'ombrage 35 % sur les planches sensibles de juin à août.
+3. **Pailler clair et épais** (12–15 cm de paille blonde), jamais de paillis noir nu en plein été.
+4. **Arroser peu souvent mais profondément** à l'aube (ou via oyas / goutte-à-goutte sous paille) pour envoyer les racines à 80 cm.
+5. **Calendrier inversé** : récolter un maximum d'octobre à juin, puis basculer sur tétragone, pourpier, aubergine, niébé, patate douce et tomates en sec.
+
+{{widget:atelier-xeric|Atelier climat chaud & sec : 5 décisions anti-canicule et dry-farming}}

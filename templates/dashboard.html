@@ -57,7 +57,10 @@
           {% endmatch %}
         </p>
       </div>
-      <a class="btn btn-primary" href="/defi">Lancer le défi 12 mois →</a>
+      <div class="exam-intro-actions">
+        <a class="btn btn-primary" href="/defi">Lancer le défi 12 mois →</a>
+        <a class="btn btn-secondary" href="/examen">Grand Examen Final (Diplôme A4)</a>
+      </div>
     </section>
 
     <!-- Completion certificate (revealed automatically once 100% of chapters are read) -->
@@ -149,6 +152,43 @@
         </div>
 
         <div class="garden-saved-plans" id="gp-saved-plans"></div>
+      </div>
+    </section>
+
+    <!-- Plan parcellaire visuel sur 4 ans (rotation interactive) -->
+    <section class="dash-section" id="plot-planner-section" aria-labelledby="dash-plot-heading">
+      <div class="dash-section-head">
+        <div>
+          <h2 id="dash-plot-heading">Plan parcellaire visuel sur 4 ans (rotation interactive)</h2>
+          <p class="section-desc">Attribuez une famille botanique à chaque planche pour les 4 prochaines années : l'outil détecte automatiquement les répétitions de familles et conflits de rotation.</p>
+        </div>
+        <div class="plot-planner-actions no-print">
+          <button type="button" class="btn btn-secondary btn-sm" id="plot-autofill-btn">Auto-remplir rotation 4 ans</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="plot-add-bed-btn">+ Planche</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="plot-rem-bed-btn">− Planche</button>
+        </div>
+      </div>
+
+      <div class="garden-profile-card plot-planner-box">
+        <div class="plot-status-row">
+          <span class="plot-score-pill" id="plot-score-pill" aria-live="polite">Score de rotation : 100 %</span>
+          <div class="plot-legend" id="plot-legend"></div>
+        </div>
+        <div class="rot-table-wrap">
+          <table class="plot-table" id="plot-planner-table">
+            <thead>
+              <tr>
+                <th>Planche</th>
+                <th>Année 1</th>
+                <th>Année 2</th>
+                <th>Année 3</th>
+                <th>Année 4</th>
+              </tr>
+            </thead>
+            <tbody id="plot-planner-body"></tbody>
+          </table>
+        </div>
+        <div class="plot-warnings" id="plot-warnings" aria-live="polite"></div>
       </div>
     </section>
 

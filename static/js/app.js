@@ -702,7 +702,7 @@ function initLightbox() {
       const badge = document.createElement("span");
       badge.className = "zoom-hint no-print";
       badge.setAttribute("aria-hidden", "true");
-      badge.textContent = "Agrandir";
+      badge.innerHTML = `<svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="12 3 17 3 17 8"/><polyline points="8 17 3 17 3 12"/><line x1="17" y1="3" x2="11.5" y2="8.5"/><line x1="3" y1="17" x2="8.5" y2="11.5"/></svg>`;
       fig.classList.add("has-zoom-hint");
       fig.appendChild(badge);
     }
@@ -1327,10 +1327,95 @@ export function escapeHtml(str) {
     .replaceAll("'", "&#39;");
 }
 
+function initMobileHeader() {
+  const header = document.querySelector(".site-header");
+  const burger = document.getElementById("nav-burger-btn");
+  const nav = document.getElementById("main-nav");
+  const mobileSearchBtn = document.getElementById("mobile-search-btn");
+  if (!header) return;
+
+  const setOpen = (open) => {
+    header.classList.toggle("is-nav-open", open);
+    if (burger) {
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+      burger.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+    }
+    if (open) header.classList.remove("is-hidden-mobile");
+  };
+
+  burger?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    setOpen(!header.classList.contains("is-nav-open"));
+  });
+
+  nav?.querySelectorAll("a").forEach((a) => {
+    a.addEventListener("click", () => setOpen(false));
+  });
+
+  document.addEventListener("click", (e) => {
+    if (header.classList.contains("is-nav-open") && !header.contains(e.target)) {
+      setOpen(false);
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && header.classList.contains("is-nav-open")) {
+      setOpen(false);
+      burger?.focus();
+    }
+  });
+
+  mobileSearchBtn?.addEventListener("click", () => {
+    setOpen(false);
+    document.getElementById("open-search-btn")?.click();
+  });
+
+  // Auto-hide header on mobile when scrolling down, reveal smoothly on scroll up
+  let lastY = window.scrollY;
+  let ticking = false;
+  const onScroll = () => {
+    ticking = false;
+    const isMobile = window.innerWidth <= 920;
+    if (!isMobile || header.classList.contains("is-nav-open")) {
+      header.classList.remove("is-hidden-mobile");
+      lastY = window.scrollY;
+      return;
+    }
+    const y = Math.max(0, window.scrollY);
+    const delta = y - lastY;
+    if (y < 64) {
+      header.classList.remove("is-hidden-mobile");
+    } else if (delta > 10) {
+      header.classList.add("is-hidden-mobile");
+    } else if (delta < -6) {
+      header.classList.remove("is-hidden-mobile");
+    }
+    lastY = y;
+  };
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(onScroll);
+      }
+    },
+    { passive: true }
+  );
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 920) {
+      setOpen(false);
+      header.classList.remove("is-hidden-mobile");
+    }
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   if (window.__maraichageBooted) return;
   window.__maraichageBooted = true;
 
+  initMobileHeader();
   initPrintButton();
   initLogoutButtons();
   initHomeProgress();

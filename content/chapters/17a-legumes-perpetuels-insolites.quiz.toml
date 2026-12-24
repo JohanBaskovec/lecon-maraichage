@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 17.1 — Légumes perpétuels & insolites"
+intro = "Cinq questions pour implanter asperges, artichauts, choux Daubenton, patates douces et topinambours durablement."
+
+[[questions]]
+id = "per-q1"
+kind = "choice"
+image = "legumes-perpetuels-insolites.webp"
+prompt = "Pourquoi ne doit-on PAS récolter les jeunes turions d'asperge dès l'année 1 (et très peu l'année 2) après la plantation des griffes ?"
+options = [
+  "Parce que les asperges de première année sont toxiques.",
+  "Parce que la griffe doit d'abord développer tout son feuillage plumeux (« fougères ») pendant 2 étés pour emmagasiner assez d'énergie afin de produire 12 à 15 ans de suite.",
+  "Parce que les asperges ne poussent qu'en hiver.",
+  "Pour attirer les doryphores."
+]
+correct_index = 1
+explanation = "Récolter trop tôt épuise définitivement la griffe : deux saisons de patience garantissent ensuite 12 à 15 printemps de récoltes abondantes."
+
+[[questions]]
+id = "per-q2"
+kind = "choice"
+image = "legumes-perpetuels-insolites.webp"
+prompt = "Comment obtient-on des plants de patate douce productifs au printemps en France sans acheter de graines ?"
+options = [
+  "En coupant un tubercule en 10 morceaux enterrés dehors dès février.",
+  "En plaçant un tubercule bio au chaud humide lumineux (24–26 °C) dès février–mars, puis en bouturant les pousses de 15 cm dans l'eau/godet avant de planter en sol chaud (≥ 18 °C) fin mai.",
+  "En la semant à la volée en novembre.",
+  "En la greffant sur un chou kale."
+]
+correct_index = 1
+explanation = "Un seul tubercule bio placé au chaud fournit 15 à 25 boutures vigoureuses qui s'enracinent en 5 jours et échappent totalement au mildiou et aux doryphores !"
+
+[[questions]]
+id = "per-q3"
+kind = "choice"
+prompt = "Quel est le geste exact pour récolter le poireau perpétuel afin qu'il repousse aussitôt sans jamais le replanter ?"
+options = [
+  "L'arracher entièrement avec toutes ses racines à la fourche.",
+  "Couper les tiges au couteau 2 cm au-dessus du plateau racinaire (en laissant bulbes et racines en terre) : il régénère de nouveaux fûts tendres dès les pluies !",
+  "Arracher uniquement les fleurs.",
+  "L'arroser à l'eau bouillante en juillet."
+]
+correct_index = 1
+explanation = "La coupe haute au-dessus du plateau laisse intacte la souche qui se divise spontanément d'année en année tout en dormant sans eau en plein été."
+
+[[questions]]
+id = "per-q4"
+kind = "choice"
+prompt = "Où et comment faut-il installer des topinambours au potager ?"
+options = [
+  "En plein centre de la planche de carottes de la rotation 4 ans.",
+  "En bordure isolée hors rotation (car le moindre petit tubercule oublié repousse l'année suivante !), puis les laisser en terre tout l'hiver et arracher au besoin.",
+  "Dans une jardinière de 12 cm de profondeur.",
+  "Uniquement en serre chauffée à 25 °C."
+]
+correct_index = 1
+explanation = "Le topinambour résiste à −25 °C, adore la pleine terre hivernale (il ramollit vite une fois arraché) et se cantonne idéalement en bordure permanente dédiée."
+
+[[questions]]
+id = "per-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Le chou perpétuel Daubenton se multiplie très facilement par simple bouturage d'un rameau latéral en terre humide et produit des feuilles tendres même au cœur de l'hiver."
+answer = true
+explanation = "Vrai ! Contrairement aux choux annuels, le chou Daubenton ne fleurit presque jamais et se clone en 15 jours par simple bouture de tige."

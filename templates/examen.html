@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section exam-page" id="exam-page">
+  <div class="container">
+    <header class="page-head no-print">
+      <p class="eyebrow">Certification du cours • 20 Modules • 30 Questions</p>
+      <h1>Grand Examen Final — « Maître du Sol Vivant »</h1>
+      <p class="section-desc">
+        Trente questions équilibrées tirées des 20 modules du programme (du sol vivant jusqu'aux infrastructures low-tech et à la sécurité alimentaire). Dès <strong>24 / 30 (80 %)</strong>, débloquez votre diplôme imprimable personnalisé au format A4 !
+      </p>
+    </header>
+
+    <div id="exam-mount" class="exam-shell">
+      <noscript>
+        <p>Activez JavaScript pour passer le Grand Examen Final « Maître du Sol Vivant ».</p>
+      </noscript>
+    </div>
+
+    <script type="application/json" id="exam-bank-data">{{ revision_bank_json|safe }}</script>
+    <script type="application/json" id="exam-user-name">{{ user_display_name_json|safe }}</script>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_examen_js }}"></script>
+{% endblock %}

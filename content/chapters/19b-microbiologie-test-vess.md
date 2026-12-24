@@ -1,0 +1,66 @@
+Pas besoin d'un microscope électronique ni d'une analyse à 300 € pour savoir si votre sol respire et regorge de vie microbienne ! En agroécologie moderne, trois tests de terrain gratuits — le **test bêche VESS**, le **test du slip en coton** et le **test d'infiltration au cylindre** — combinés à la compréhension du **ratio Champignons / Bactéries (ratio F:B)** vous donnent une radiographie vivante de votre terre en moins d'une heure.
+
+## 1. Le ratio F:B (Champignons / Bactéries) : quel sol pour quelle culture ?
+
+Dans une poignée de sol vivant cohabitent deux grandes tribus microscopiques aux rôles complémentaires (voir [Chapitre 1.1](/cours/le-sol-vivant) et [Bases de physique-chimie](/bases-sciences)) :
+
+- **Les bactéries** : minuscules, elles se multiplient à vitesse éclair dès qu'il y a de l'azote frais, des matières vertes tendres (tontes, compost jeune) ou un travail mécanique du sol. Elles libèrent rapidement des **nitrates (NO₃⁻)** qui boostent la croissance foliaire.
+- **Les champignons du sol** (saprophytes + **mycorhizes** symbiotiques) : ils tissent de longs filaments microscopiques (**hyphes**) qui digèrent le bois et la lignine, forment des autoroutes d'eau et de phosphore pour les racines, et sécrètent une « super-colle » protéique extraordinaire appelée la **glomaline** — c'est cette colle fongique qui soude les grains de sable, de limon et d'argile en **grumeaux stables** qui résistent aux pluies d'orage !
+
+Or, toutes les plantes n'aiment pas le même équilibre **F:B** (masse de Champignons / masse de Bactéries) :
+
+| Groupe végétal | Ratio F:B optimal | Forme d'azote préférée | Comment orienter votre sol vers ce ratio |
+| --- | --- | --- | --- |
+| **Choux (Brassicacées), épinards, betteraves, radis** *(plantes pionnières)* | **Dominance bactérienne** (F:B ≈ **0,1 à 0,5**) | Nitrates (NO₃⁻) | Compost mûr criblé, engrais verts jeunes broyés (trèfle, vesce, moutarde), tontes préfanées. *(NB : les Brassicacées et Chénopodiacées ne forment pas de mycorhizes !)* |
+| **Tomates, courges, haricots, carottes, poireaux, laitues** *(cœur du potager)* | **Équilibre 1:1** (F:B ≈ **0,7 à 1,2**) | Mix équilibré nitrates + ammonium (NH₄⁺) | **Non-retournement du sol** (la charrue broie les filaments fongiques !), compost mûr de feuilles/broyat + paillis de foin ou paille. |
+| **Fraisiers, framboisiers, cassis, asperges, arbres fruitiers** *(vivaces & lisière)* | **Dominance fongique** (F:B ≈ **2 à 10**) | Ammonium (NH₄⁺) libéré lentement | **BRF** (bois raméal fragmenté), copeaux de feuillus, feuilles mortes d'automne, zéro travail mécanique ! |
+
+> **Le grand secret pratique** : un sol passé au motoculteur chaque année retombe automatiquement en **hyper-dominance bactérienne** (car les lames pulvérisent le réseau mycélien !), ce qui favorise… les **adventices pionnières annuelles** (chénopode, amarante, chiendent) ! Le simple fait d'arrêter de retourner la terre et de pailler avec des matériaux un peu carbonés ramène naturellement votre potager vers le précieux équilibre **1:1**.
+
+{{schema:test-vess-microbio}}
+
+## 2. Le test bêche VESS (*Visual Evaluation of Soil Structure*) pas à pas
+
+Mis au point par des agronomes écossais (Ball *et al.*) et utilisé aujourd'hui par les chercheurs et maraîchers du monde entier, le **test VESS** attribue une note objective de **Sq1 (parfait)** à **Sq5 (asphyxié)** à la structure de votre terre en **10 minutes** :
+
+1. **Choisir le bon moment** : au printemps ou à l'automne sur un **sol frais ressuyé** (ni sec comme de la brique, ni boueux).
+2. **Extraire un bloc intact** : enfoncez une bêche plate verticalement sur **25 cm de profondeur** sur 3 côtés, puis soulevez proprement un pavé de terre de `20 × 15 × 25 cm` sans le briser et posez-le sur une bâche ou un sac.
+3. **Ouvrir le bloc à deux mains** : séparez délicatement le pavé comme un livre ouvert (jamais en frappant à la bêche !) et observez **4 critères clés** :
+   - **Taille et forme des agrégats** : petits grumeaux ronds poreux (« semoule / couscous ») vs gros blocs anguleux lisses ;
+   - **Résistance sous les doigts** : s'effrite-t-il sans effort ou faut-il écraser de toutes ses forces ?
+   - **Trajet des racines** : descendent-elles droit partout à travers les grumeaux, ou font-elles un virage à 90° en tapis horizontal bloqué par une couche dure ?
+   - **Couleur, odeur et galeries** : brun chocolat à odeur fraîche de sous-bois (aérobiose = oxygène) vs gris-bleuté à odeur d'œuf pourri/vase (anaérobiose = asphyxie !).
+
+### L'échelle VESS officielle (Sq1 à Sq5)
+- **Sq1 — Friable (Idéal)** : grumeaux poreux de 1 à 10 mm qui s'effritent d'un effleurement, racines partout, nombreux vers et galeries. **Action** : ne touchez à rien, continuez paillis + compost de surface !
+- **Sq2 — Intact (Très bon)** : mélange de grumeaux poreux et de petites mottes friables de 1 à 4 cm qui cèdent facilement entre deux doigts. **Action** : entretien courant, zéro travail profond.
+- **Sq3 — Ferme (Moyen, à surveiller)** : mottes anguleuses de 3 à 8 cm demandant une pression franche des doigts pour casser, racines passant surtout dans les fissures entre mottes. **Action** : un passage doux de **grelinette** sur sol ressuyé + couvert végétal pivotant (radis fourrager, féverole) + compost.
+- **Sq4 — Compact (Problématique)** : gros blocs durs > 10 cm à faces lisses, très peu de pores visibles, racines aplaties et déviées à l'horizontale. **Action** : arrêt strict de tout piétinement/motoculteur, décompactage progressif à la grelinette + engrais vert racinaire puissant + 4 cm de compost mûr.
+- **Sq5 — Très compact / Asphyxié (Urgence)** : bloc massif grisâtre presque impossible à briser, odeur de vase/soufre, taches rouille (fer réduit par manque d'O₂), aucune racine en profondeur. **Action** : drainage indispensable (planches surélevées), couvert pionnier puis culture de surface en lasagne/compost pendant 1 à 2 ans le temps que les vers percent la semelle !
+
+{{figure:microbiologie-sol-vess.webp|Planche 1 — Les outils gratuits du diagnostic vivant du sol : bloc extrait à la bêche montrant grumeaux riches, vers de terre et filaments blancs de mycélium, en contraste avec une motte compactée grise, loupe de terrain et carré de coton à demi digéré (test du slip).|Illustration aquarelle du test bêche VESS, du mycélium fongique et du test du coton enterré}}
+
+## 3. Deux tests ludiques et ultra-parlants : le « test du slip » et l'infiltration
+
+### A. Le test du coton enterré (célèbre « test du slip » !)
+Inventé par des chercheurs en agroécologie pour rendre visible l'activité invisible des bactéries et champignons **cellulolytiques** (mangeurs de **cellulose** — voir [Bases de physique-chimie](/bases-sciences)) :
+1. Prenez un carré de **tissu 100 % coton blanc non synthétique** (ou un slip en coton blanc bon marché — l'élastique sert de repère !).
+2. Enterrez-le **à plat à 10–15 cm de profondeur** au printemps (avril–mai, quand le sol dépasse 12 °C) sur une planche paillée, en marquant l'endroit d'un piquet.
+3. Déterrez-le **exactement 60 jours plus tard** :
+   - **Tissu intact, juste sali** → activité biologique très faible (sol trop froid, trop sec, asphyxié ou stérilisé par excès de cuivre/chimie).
+   - **Tissu criblé de trous comme de la dentelle** → bonne activité microbienne !
+   - **Il ne reste que l'élastique et quelques fils !** → **sol d'une vitalité exceptionnelle** (haute activité enzymatique et faune abondante).
+
+### B. Le test d'infiltration au cylindre (capacité à boire un orage)
+Enfoncez de 5 cm dans le sol une boîte de conserve ouverte des deux côtés (diamètre ≈ 10 cm, section ≈ 78 cm²). Versez doucement **200 mL d'eau** (ce qui correspond à un gros orage de **25 mm** !) en protégeant la terre d'un petit morceau de feuille pour ne pas la battre, et chronométrez le temps de disparition complète de l'eau :
+- **< 2 minutes** : porosité de rêve (votre sol absorbe les plus violents orages sans jamais ruisseler !).
+- **2 à 10 minutes** : correct, à améliorer par du paillage permanent.
+- **> 20 minutes** (ou eau qui stagne) : **croûte de battance ou semelle compactée** — faites immédiatement un test VESS pour identifier la couche bloquée !
+
+## 4. Le test de stabilité structurale dans un verre d'eau (effet glomaline !)
+
+Déposez doucement une **motte sèche** de votre potager dans un verre d'eau claire, et dans un second verre une motte sèche d'un champ labouré voisin :
+- La motte pauvre en humus et en glomaline **éclate en nuage de boue trouble en 30 secondes** (l'eau chasse l'air brutalement et les grains s'effondrent : c'est exactement ce qui fabrique la croûte de battance sous la pluie !).
+- La motte riche en **glomaline** et humus vivant **reste entière comme une éponge** et laisse l'eau presque cristalline même après 24 heures ! C'est la plus belle démonstration visuelle de la puissance des champignons du sol.
+
+{{widget:atelier-vess|Simulateur VESS & Ratio F:B : noter votre bloc de terre et choisir votre paillis}}

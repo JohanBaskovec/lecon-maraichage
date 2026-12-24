@@ -204,7 +204,9 @@ pub fn build_router(state: AppState) -> Router {
         .route("/legumes", get(routes::pages::crops))
         .route("/diagnostic", get(routes::pages::diagnostic))
         .route("/fiches", get(routes::pages::sheets))
+        .route("/bases-sciences", get(routes::pages::bases_sciences))
         .route("/defi", get(routes::pages::challenge))
+        .route("/examen", get(routes::pages::exam))
         .route("/carnet", get(routes::pages::dashboard))
         .route("/compte", get(routes::pages::auth_page))
         // SEO, search index & PWA

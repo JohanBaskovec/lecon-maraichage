@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 17.4 — Mycoculture low-tech au potager"
+intro = "Cinq questions pour valoriser l'ombre et les copeaux en champignons comestibles puis en humus forestier."
+
+[[questions]]
+id = "myc-q1"
+kind = "choice"
+image = "mycoculture-potager-champignons.webp"
+prompt = "Pourquoi les copeaux de résineux (pin, sapin, thuya) sont-ils déconseillés pour cultiver le strophaire, le pleurote et le shiitaké ?"
+options = [
+  "Parce que les résineux ne contiennent pas de carbone.",
+  "Parce que les résines et composés aromatiques des résineux inhibent fortement la croissance de leur mycélium : ces trois espèces exigent des bois feuillus sains.",
+  "Parce qu'ils rendent les champignons bleus.",
+  "Parce que les résineux attirent les limaces géantes."
+]
+correct_index = 1
+explanation = "Strophaire, pleurote et shiitaké sont des champignons de bois feuillus (chêne, hêtre, charme, saule, peuplier) : les résines naturelles des conifères freinent ou bloquent leur colonisation."
+
+[[questions]]
+id = "myc-q2"
+kind = "choice"
+image = "mycoculture-potager-champignons.webp"
+prompt = "Quel est le meilleur emplacement au potager pour installer un lit de strophaire rouge-vin (Stropharia rugosoannulata) ?"
+options = [
+  "En plein soleil sur un sol sableux sec sans paillis.",
+  "Dans les allées ombragées entre planches (ou sous haie/framboisiers) sur un lit humide de carton + copeaux de feuillus frais.",
+  "Dans un bocal d'eau fermé hermétiquement.",
+  "Directement sur une dalle de béton en plein sud."
+]
+correct_index = 1
+explanation = "Le strophaire adore la fraîcheur ombragée des passe-pieds en copeaux de feuillus : il produit des champignons charnus tout en transformant vos allées en terreau noir pour les planches !"
+
+[[questions]]
+id = "myc-q3"
+kind = "choice"
+prompt = "Quel geste déclenche une fructification (« volée ») abondante sur une bûche de chêne déjà bien colonisée par le shiitaké ?"
+options = [
+  "La passer au four à 180 °C pendant 30 minutes.",
+  "L'immerger 24 heures dans un bac d'eau froide (choc hydrique et thermique) puis la remettre à l'ombre fraîche.",
+  "Retirer complètement son écorce au couteau.",
+  "La planter debout en plein soleil d'août."
+]
+correct_index = 1
+explanation = "L'immersion de 24 h en eau froide imite une forte pluie d'orage automnale et stimule une poussée synchronisée de shiitakés 7 à 10 jours plus tard."
+
+[[questions]]
+id = "myc-q4"
+kind = "choice"
+prompt = "Comment agit le bain de chaux hydratée froide (pH 12) utilisé pour pasteuriser la paille destinée aux pleurotes sans énergie ?"
+options = [
+  "Il fertilise la paille en nitrates synthétiques.",
+  "Le pH très alcalin élimine en 12–18 h la majorité des moisissures vertes concurrentes (Trichoderma) sans avoir besoin de faire bouillir l'eau.",
+  "Il transforme la paille en argile.",
+  "Il fait germer des graines de blé dans le seau."
+]
+correct_index = 1
+explanation = "La pasteurisation alcaline à la chaux hydratée CL90 (2 g/L pendant 16 h) est la technique low-tech la plus simple pour offrir au mycélium de pleurote un substrat propre."
+
+[[questions]]
+id = "myc-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une fois que des blocs de paille à pleurotes ou un lit de copeaux à strophaires ont fini de produire, le substrat épuisé doit être jeté à la déchetterie car il est toxique pour les légumes."
+answer = false
+explanation = "Faux ! Le substrat mycorhizé épuisé est au contraire un amendement organique fabuleux : prédigéré par les enzymes du champignon, il nourrit instantanément les vers de terre et enrichit vos planches."

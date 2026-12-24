@@ -78,13 +78,15 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("application/ld+json"));
     assert!(html.contains("/manifest.webmanifest"));
     assert!(html.contains("Aller au contenu principal"));
-    assert!(html.contains("44 chapitres complets"));
+    assert!(html.contains("57 chapitres complets"));
     assert!(html.contains("<script type=\"importmap\">"));
     assert!(html.contains("href=\"/ce-mois\""));
+    assert!(html.contains("href=\"/bases-sciences\""));
+    assert!(html.contains("href=\"/examen\""));
     assert!(html.contains("href=\"/defi\""));
     assert!(html.contains("/static/img/plan-culture-tableur-planches.webp?v="));
 
-    // All 44 published chapters with their unique widget, annotated watercolor diagram, plate, script, field mission, inline glossary tooltips, and image dimensions
+    // All 57 published chapters with their unique widget, annotated watercolor diagram, plate, script, field mission, inline glossary tooltips, and image dimensions
     let chapters: &[(&str, &str, &str, &str, &str)] = &[
         (
             "le-sol-vivant",
@@ -394,6 +396,97 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
             "microferme-marche-paniers.webp",
             "widget-economie.js",
         ),
+        (
+            "legumes-perpetuels-insolites",
+            "atelier-perpetuels",
+            "data-diagram-id=\"legumes-perpetuels\"",
+            "legumes-perpetuels-insolites.webp",
+            "widget-perpetuels.js",
+        ),
+        (
+            "maraichage-climat-chaud-sec",
+            "atelier-xeric",
+            "data-diagram-id=\"maraichage-xeric\"",
+            "jardin-sec-mediterraneen.webp",
+            "widget-xeric.js",
+        ),
+        (
+            "maraichage-montagne-froid",
+            "atelier-montagne",
+            "data-diagram-id=\"climat-froid-montagne\"",
+            "potager-montagne-terrasses.webp",
+            "widget-montagne.js",
+        ),
+        (
+            "mycoculture-potager-champignons",
+            "atelier-champignons",
+            "data-diagram-id=\"mycoculture-potager\"",
+            "mycoculture-potager-champignons.webp",
+            "widget-champignons.js",
+        ),
+        (
+            "pepiniere-professionnelle-plants",
+            "atelier-pepiniere-pro",
+            "data-diagram-id=\"pepiniere-pro\"",
+            "pepiniere-pro-led-plaques.webp",
+            "widget-pepiniere-pro.js",
+        ),
+        (
+            "atelier-greffage-potager",
+            "atelier-greffage",
+            "data-diagram-id=\"greffage-etapes\"",
+            "atelier-greffage-confinement.webp",
+            "widget-greffage.js",
+        ),
+        (
+            "biocontrole-pnpp-preuves",
+            "atelier-pnpp",
+            "data-diagram-id=\"pnpp-biocontrole\"",
+            "biocontrole-pnpp-jardin.webp",
+            "widget-pnpp.js",
+        ),
+        (
+            "plantes-bio-indicatrices-atlas",
+            "atelier-bio-indicatrices",
+            "data-diagram-id=\"bio-indicatrices\"",
+            "plantes-bio-indicatrices-atlas.webp",
+            "widget-bio-indicatrices.js",
+        ),
+        (
+            "microbiologie-sol-test-vess",
+            "atelier-vess",
+            "data-diagram-id=\"test-vess-microbio\"",
+            "microbiologie-sol-vess.webp",
+            "widget-vess.js",
+        ),
+        (
+            "vaincre-adventices-vivaces",
+            "atelier-vivaces-adventices",
+            "data-diagram-id=\"vivaces-coriaces\"",
+            "adventices-vivaces-racines.webp",
+            "widget-vivaces-adventices.js",
+        ),
+        (
+            "autoconstruction-abris-chambre-froide",
+            "atelier-lowtech",
+            "data-diagram-id=\"chambre-froide-lowtech\"",
+            "autoconstruction-abris-froid.webp",
+            "widget-lowtech.js",
+        ),
+        (
+            "eau-hors-reseau-plastiques",
+            "atelier-hors-reseau",
+            "data-diagram-id=\"eau-hors-reseau\"",
+            "pompage-solaire-phytopurification.webp",
+            "widget-hors-reseau.js",
+        ),
+        (
+            "transformation-conservation-complete",
+            "atelier-conserves",
+            "data-diagram-id=\"conserves-securite\"",
+            "conserves-sterilisation-sechage.webp",
+            "widget-conserves.js",
+        ),
     ];
 
     for (slug, widget_id, diagram_attr, plate, script_name) in chapters {
@@ -444,11 +537,11 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
 
     // Glossary, crops, diagnostics, calendar & sheets integrity loaded from TOML
     let catalog = CourseCatalog::load().expect("catalog");
-    assert!(catalog.glossary.len() >= 110);
-    assert_eq!(catalog.crops.len(), 32);
-    assert_eq!(catalog.diagnostics_cases.len(), 36);
+    assert!(catalog.glossary.len() >= 150);
+    assert_eq!(catalog.crops.len(), 48);
+    assert_eq!(catalog.diagnostics_cases.len(), 40);
     assert_eq!(catalog.calendar_months.len(), 12);
-    assert_eq!(catalog.sheets.len(), 10);
+    assert_eq!(catalog.sheets.len(), 12);
     assert_eq!(catalog.climates.len(), 4);
     let mut seen_slugs = HashSet::new();
     for entry in &catalog.glossary {
@@ -474,8 +567,10 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     let gloss = body_text(res).await;
     assert!(gloss.contains("id=\"terme-faim-d-azote\""));
     assert!(gloss.contains("id=\"terme-fenetre-persephone\""));
+    assert!(gloss.contains("id=\"terme-glomaline\""));
+    assert!(gloss.contains("id=\"terme-botulisme\""));
 
-    // Crops directory (/legumes) with fingerprinted thumbnails
+    // Crops directory (/legumes) with 48 crops & fingerprinted thumbnails
     let res = app
         .clone()
         .oneshot(Request::get("/legumes").body(Body::empty()).unwrap())
@@ -486,9 +581,11 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(crops_html.contains("id=\"legume-carotte\""));
     assert!(crops_html.contains("/static/img/legume-carotte.webp?v="));
     assert!(crops_html.contains("id=\"legume-pomme-de-terre\""));
+    assert!(crops_html.contains("id=\"legume-asperge\""));
+    assert!(crops_html.contains("/static/img/legume-patate-douce.webp?v="));
     assert!(crops_html.contains("data-climate-select=\"mediterraneen\""));
 
-    // SOS Potager diagnostic page (/diagnostic) with 36 cases & fingerprinted thumbnails
+    // SOS Potager diagnostic page (/diagnostic) with 40 cases & fingerprinted thumbnails
     let res = app
         .clone()
         .oneshot(Request::get("/diagnostic").body(Body::empty()).unwrap())
@@ -500,11 +597,12 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(diag_html.contains("data-diag-cat=\"feuilles\""));
     assert!(diag_html.contains("id=\"cas-mildiou-tomate\""));
     assert!(diag_html.contains("id=\"cas-cladosporiose-serre\""));
+    assert!(diag_html.contains("id=\"cas-sciarides-pepiniere\""));
     assert!(diag_html.contains("/static/img/serre-tunnel-aeration.webp?v="));
     assert!(diag_html.contains("id=\"cas-larve-coccinelle\""));
     assert!(!diag_html.contains("onclick="));
 
-    // Printable Sheets: 10 sheets + dynamic Fiche 2 + single-sheet print buttons, no inline onclick
+    // Printable Sheets: 12 sheets + dynamic Fiche 2 + single-sheet print buttons, no inline onclick
     let res = app
         .clone()
         .oneshot(Request::get("/fiches").body(Body::empty()).unwrap())
@@ -518,12 +616,12 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(sheets.contains("Oignon"));
     assert!(sheets.contains("id=\"fiche-4\""));
     assert!(sheets.contains("data-sheet-climate=\"continental\""));
-    assert!(sheets.contains("id=\"fiche-10\""));
-    assert!(sheets.contains("data-print-sheet=\"fiche-10\""));
+    assert!(sheets.contains("id=\"fiche-12\""));
+    assert!(sheets.contains("data-print-sheet=\"fiche-12\""));
     assert!(sheets.contains("id=\"print-sheets-btn\""));
     assert!(!sheets.contains("onclick="));
 
-    // Dashboard (/carnet): Bed Calculator + JSON Export/Import bar
+    // Dashboard (/carnet): Bed Calculator + 4-Year Plot Planner + JSON Export/Import bar
     let res = app
         .clone()
         .oneshot(Request::get("/carnet").body(Body::empty()).unwrap())
@@ -532,6 +630,8 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert_eq!(res.status(), StatusCode::OK);
     let carnet = body_text(res).await;
     assert!(carnet.contains("id=\"bed-calc-box\""));
+    assert!(carnet.contains("id=\"plot-planner-section\""));
+    assert!(carnet.contains("id=\"plot-planner-table\""));
     assert!(carnet.contains("id=\"calc-crop-select\""));
     assert!(carnet.contains("id=\"export-carnet-btn\""));
     assert!(carnet.contains("id=\"import-carnet-input\""));
@@ -556,6 +656,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert_eq!(sitemap.status(), StatusCode::OK);
     let sm_xml = body_text(sitemap).await;
     assert!(sm_xml.contains("/cours/plan-potager-associations-vivaces"));
+    assert!(sm_xml.contains("/cours/transformation-conservation-complete"));
+    assert!(sm_xml.contains("/bases-sciences"));
+    assert!(sm_xml.contains("/examen"));
     assert!(sm_xml.contains("/legumes"));
     assert!(sm_xml.contains("/diagnostic"));
 
@@ -731,9 +834,34 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(defi_html.contains("/static/js/page-challenge.js?v="));
     assert!(!defi_html.contains("onclick="));
 
-    // Every embedded WebP illustration (174 total) is served AND referenced by the course (zero orphans)
+    // Science basics page (/bases-sciences) & Grand Examen Final (/examen)
+    let sci_res = app
+        .clone()
+        .oneshot(Request::get("/bases-sciences").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(sci_res.status(), StatusCode::OK);
+    let sci_html = body_text(sci_res).await;
+    assert!(sci_html.contains("Bases de physique-chimie du jardinier"));
+    assert!(sci_html.contains("/static/img/schema-bases-chimie-ions.webp?v="));
+    assert!(sci_html.contains("/static/img/schema-bases-physique-eau.webp?v="));
+    assert!(!sci_html.contains("onclick="));
+
+    let exam_res = app
+        .clone()
+        .oneshot(Request::get("/examen").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(exam_res.status(), StatusCode::OK);
+    let exam_html = body_text(exam_res).await;
+    assert!(exam_html.contains("id=\"exam-mount\""));
+    assert!(exam_html.contains("id=\"exam-bank-data\""));
+    assert!(exam_html.contains("/static/js/page-examen.js?v="));
+    assert!(!exam_html.contains("onclick="));
+
+    // Every embedded WebP illustration (220 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 174, "expected 174 botanical WebP plates");
+    assert_eq!(all_webps.len(), 220, "expected 220 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
@@ -1107,7 +1235,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille Jardin"));
     assert!(dash.contains("Atelier pratique"));
-    assert!(dash.contains("2 / 44"));
+    assert!(dash.contains("2 / 57"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("Mon Potager"));
     assert!(dash.contains("id=\"revision-bank\""));
@@ -1756,6 +1884,6 @@ async fn recovery_code_missions_and_challenge_flow() {
         .unwrap(),
     )
     .await;
-    assert!(dash_html.contains("1 / 44"));
+    assert!(dash_html.contains("1 / 57"));
     assert!(dash_html.contains("89 / 100"));
 }

@@ -243,7 +243,7 @@ export function initGlobalSearch() {
 /* ---------- 3. Inline Glossary Tooltips inside Chapters ---------- */
 
 export function initInlineGlossaryTooltips() {
-  const prose = document.querySelector(".chapter-article .prose");
+  const prose = document.querySelector(".chapter-article .prose, .science-page");
   if (!prose) return;
 
   const popover = document.createElement("div");
@@ -260,6 +260,7 @@ export function initInlineGlossaryTooltips() {
     <p id="gp-pop-def"></p>
     <div class="glossary-popover-links">
       <a id="gp-pop-glossary-link" href="/glossaire">Voir dans le glossaire →</a>
+      <a id="gp-pop-chapter-link" href="/" hidden></a>
     </div>
   `;
   document.body.appendChild(popover);
@@ -267,8 +268,10 @@ export function initInlineGlossaryTooltips() {
   const termEl = popover.querySelector("#gp-pop-term");
   const defEl = popover.querySelector("#gp-pop-def");
   const linkEl = popover.querySelector("#gp-pop-glossary-link");
+  const chLinkEl = popover.querySelector("#gp-pop-chapter-link");
   const closeBtn = popover.querySelector(".glossary-popover-close");
   let activeTrigger = null;
+  let openScrollY = 0;
 
   function closePopover() {
     popover.hidden = true;
@@ -285,19 +288,41 @@ export function initInlineGlossaryTooltips() {
     }
     if (activeTrigger) activeTrigger.setAttribute("aria-expanded", "false");
     activeTrigger = btn;
+    openScrollY = window.scrollY;
     btn.setAttribute("aria-expanded", "true");
 
     termEl.textContent = btn.dataset.glossaryTerm || btn.textContent;
     defEl.textContent = btn.dataset.glossaryDef || "";
     linkEl.href = `/glossaire#terme-${encodeURIComponent(btn.dataset.glossarySlug || "")}`;
 
+    const targetSlug = btn.dataset.glossaryChapter || "";
+    const targetNum = btn.dataset.glossaryChNum || "";
+    const currentPath = window.location.pathname;
+    if (targetSlug && currentPath !== `/cours/${targetSlug}`) {
+      chLinkEl.href = `/cours/${encodeURIComponent(targetSlug)}`;
+      chLinkEl.textContent = targetNum ? `Expliqué au Ch. ${targetNum} →` : "Voir le chapitre →";
+      chLinkEl.hidden = false;
+    } else {
+      chLinkEl.hidden = true;
+    }
+
     popover.hidden = false;
+    const isMobileSheet = window.innerWidth <= 640;
+    if (isMobileSheet) {
+      popover.style.width = "";
+      popover.style.left = "";
+      popover.style.top = "";
+      return;
+    }
+
     const rect = btn.getBoundingClientRect();
-    const popW = Math.min(340, window.innerWidth - 24);
+    const popW = Math.min(360, window.innerWidth - 24);
+    popover.style.width = `${popW}px`;
+    const popH = popover.offsetHeight || 160;
     const left = Math.max(12, Math.min(window.innerWidth - popW - 12, rect.left + rect.width / 2 - popW / 2));
     const spaceBelow = window.innerHeight - rect.bottom;
-    const top = spaceBelow > 180 ? rect.bottom + 8 : Math.max(12, rect.top - popover.offsetHeight - 8);
-    popover.style.width = `${popW}px`;
+    const rawTop = spaceBelow > popH + 16 ? rect.bottom + 8 : rect.top - popH - 8;
+    const top = Math.max(12, Math.min(window.innerHeight - popH - 12, rawTop));
     popover.style.left = `${left}px`;
     popover.style.top = `${top}px`;
   }
@@ -328,9 +353,15 @@ export function initInlineGlossaryTooltips() {
       prev?.focus({ preventScroll: true });
     }
   });
-  window.addEventListener("scroll", () => {
-    if (!popover.hidden) closePopover();
-  }, { passive: true });
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!popover.hidden && Math.abs(window.scrollY - openScrollY) > 65) {
+        closePopover();
+      }
+    },
+    { passive: true }
+  );
 }
 
 /* ---------- 4. Personalized "Mon Potager" Context Banner inside Chapters ---------- */

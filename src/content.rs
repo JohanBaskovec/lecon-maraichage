@@ -446,6 +446,8 @@ impl CourseCatalog {
         let mut referenced_images = HashSet::new();
         let mut chapter_raw_markdowns: Vec<(String, String)> = Vec::new();
         referenced_images.insert("hero-potager.webp".to_string());
+        referenced_images.insert("schema-bases-chimie-ions.webp".to_string());
+        referenced_images.insert("schema-bases-physique-eau.webp".to_string());
 
         for m in manifest.modules {
             let mut ch_summaries = Vec::new();
@@ -1058,7 +1060,7 @@ fn validate_internal_markdown_links(
             }
         } else if !matches!(
             path_no_query,
-            "/" | "/ce-mois" | "/carnet" | "/compte" | "/defi"
+            "/" | "/ce-mois" | "/carnet" | "/compte" | "/defi" | "/bases-sciences" | "/examen"
         ) {
             return Err(format!(
                 "Route interne inconnue dans le chapitre {chapter_slug} : {target}"

@@ -1,0 +1,48 @@
+Quand un potager grandit (ou lorsqu'on lance une micro-ferme sur 1 000 à 5 000 m²), l'achat de matériel industriel neuf (serre pro à 10 000 €, station de lavage inox à 4 000 €, chambre froide frigoriste à 9 000 €) endette dangereusement le projet avant même la première vente. Pourtant, la quasi-totalité des infrastructures essentielles se construisent **en quelques week-ends avec des outils simples, pour 3 à 5 fois moins cher**, à condition de respecter des plans éprouvés sur le terrain. Ce chapitre détaille trois constructions phares du maraîchage **low-tech** (technologies simples, durables, réparables soi-même et sobres en énergie) : la **chenille maraîchère**, la **table de lavage ergonomique** et la **chambre froide basse consommation**.
+
+## 1. L'abri mobile low-tech : la « chenille maraîchère » (*caterpillar tunnel*)
+
+Popularisée par Eliot Coleman et les micro-fermes bio nord-américaines puis françaises, la **chenille maraîchère** est une serre légère démontable de **4 à 4,5 m de large** (couvrant 3 planches permanentes de 80 cm + allées) sur **15 à 30 m de long**, qui coûte **4 à 5 fois moins cher** qu'une serre tunnel lourde et se déplace en une matinée sur la planche suivante pour casser les cycles de maladies !
+
+### Anatomie & matériaux robustes
+- **Piquets d'ancrage** : fers à béton Ø 16 mm ou tubes acier galvanisé de 1 m enfoncés de 50 cm tous les **1,50 m** (ou 1 m en zone neigeuse/ventée).
+- **Arceaux** : tubes galvanisés cintrés Ø 25–32 mm (ou tuyaux PEHD rigides Ø 32–40 mm PN16 pour petits modèles 3 m de large).
+- **Faîtière anti-flambage** : une sangle tendue ou un tube faîtier reliant tous les sommets d'arceaux empêche l'effet domino au vent.
+- **Film thermique 200 µm** maintenu par **cordes croisées sur piquets latéraux** (et NON enterré !) : pour aérer l'été, il suffit de relever la bâche à hauteur de taille entre les cordes en 2 minutes — aucune manivelle chère à entretenir !
+- **Pignons amovibles** : deux simples triangles de filet brise-vent ou bâche pincée sur deux piquets. En cas de tempête annoncée (> 90 km/h), on replie la bâche au sol en 10 minutes.
+
+{{figure:autoconstruction-abris-froid.webp|Planche 1 — Trois infrastructures low-tech clés d'un grand potager ou d'une micro-ferme : chenille maraîchère légère sur planches permanentes, table de lavage à claire-voie à hauteur ergonomique et petite chambre froide autoconstruite en bois isolé.|Illustration aquarelle combinant chenille maraîchère, table de lavage et chambre froide artisanale}}
+
+## 2. La table de lavage ergonomique à claire-voie (et l'essoreuse à salades maison)
+
+Récolter et préparer 40 paniers ou 20 kg de légumes par semaine plié en deux au-dessus d'une bassine posée par terre brise les lombaires en deux mois (voir [Chapitre 16.2](/cours/ergonomie-recolte-lavage-stockage)).
+
+### Plans express d'une table de lavage qui dure 10 ans
+- **Dimensions idéales** : longueur **180–200 cm**, largeur **80 cm**, hauteur réglée exactement à la **hauteur de votre poignet bras ballant** (environ **88–95 cm** selon votre taille : zéro dos voûté !).
+- **Plateau à claire-voie** : cadre solide en **bois naturellement imputrescible** (mélèze, châtaignier, douglas ou robinier — jamais de bois traité chimiquement au contact alimentaire !) garni soit de **tasseaux espacés de 15 mm**, soit d'un **grillage inox/galvanisé maille 15 mm** bien tendu.
+- **Principe de fonctionnement** : vous posez vos bottes de radis, carottes, poireaux ou navets directement sur la grille, un coup de **douchette à gâchette** (pression modérée pour ne pas meurtrir les peaux !) fait tomber terre et eau **à travers la grille** vers une goulotte inclinée qui file vers un bac de décantation puis vers votre **bassin de phytoépuration** (voir [Chapitre 20.2](/cours/eau-hors-reseau-plastiques)) !
+- **Ombrage obligatoire** : installez toujours votre poste de lavage **sous un auvent ou une tonnelle à l'ombre** : laver des laitues en plein soleil les fait faner en 15 minutes !
+- **L'essoreuse à salades de micro-ferme** : une simple machine à laver d'occasion propre dédiée *exclusivement* à la fonction essorage (sans lessive ni branchement d'eau, tambour nettoyé + panier en filet alimentaire dedans) sèche 8 kg de mesclun en 45 secondes sans aucune meurtrissure — multipliant sa conservation par **3** !
+
+## 3. La chambre froide basse consommation (système type CoolBot)
+
+En maraîchage, garder ses légumes feuilles, radis, carottes et haricots verts à **3–4 °C** et **90–95 % d'humidité relative** dès l'heure suivant la récolte divise par 5 les pertes et permet de récolter calmement la veille du marché. Mais un groupe frigorifique professionnel neuf coûte 5 000 à 9 000 € et consomme énormément.
+
+### Le principe génial du régulateur à 2 sondes (type *CoolBot*)
+Un **climatiseur mural ou fenêtre standard neuf** (classe A++, ~350–500 €) est techniquement capable de descendre une petite pièce très bien isolée à 3–4 °C… mais son thermostat interne s'arrête volontairement à 16 °C (pour le confort humain) et ses ailettes givreraient s'il descendait plus bas sans contrôle. Un petit boîtier régulateur intelligent muni de **deux sondes** résout les deux problèmes élégamment :
+1. **Sonde n° 1 (ambiance)** : mesure la vraie température de la chambre froide (cible **4 °C**) et « trompe » gentiment la sonde du climatiseur tant que la pièce est au-dessus de 4 °C.
+2. **Sonde n° 2 (antigivre sur les ailettes)** : détecte immédiatement si les ailettes de l'évaporateur approchent de **0 °C**, coupe le compresseur quelques minutes pour laisser le ventilateur dégivrer sans jamais faire de glace, puis redémarre !
+
+{{schema:chambre-froide-lowtech}}
+
+### Les 4 conditions absolues pour qu'une chambre froide maison consomme presque rien
+| Élément | Exigence technique minimale | Pourquoi c'est capital |
+| --- | --- | --- |
+| **Isolation continue** | **10 à 12 cm** d'isolant performant (polyuréthane / PIR **R ≥ 4,5**, ou 16 cm de liège expansé écologique) sur **les 4 murs, le plafond ET le sol** ! | Le sol est souvent oublié : sans isolation au sol, la terre à 14 °C réchauffe la pièce par en dessous 24 h/24 ! |
+| **Étanchéité à l'air & porte** | Joint périphérique souple (type joint de porte frigorifique) + loquet de compression + **rideau à lanières souples** derrière la porte. | Une fuite d'air chaud de 3 mm laisse entrer de l'humidité extérieure qui se condense en givre et triple la facture électrique ! |
+| **Unité extérieure à l'ombre ventilée** | Côté Nord d'un hangar ou sous un auvent ventilé (jamais en plein soleil Sud ni enfermée dans un garage clos !). | Plus l'air autour du condenseur est frais, meilleur est le rendement thermodynamique (COP). |
+| **Deux zones de température** | **Ne jamais mettre tomates, courges, basilic, patates douces ni aubergines à 4 °C** (le froid les tue — voir [Chapitre 16.2](/cours/ergonomie-recolte-lavage-stockage)) ! Gardez-les dans un cellier frais ventilé à **12–14 °C** ! | La chambre froide à 4 °C est réservée aux **légumes feuilles, racines, choux, petits pois, haricots et petits fruits**. |
+
+> **Alternative ultra-low-tech sans électricité (pour jardin familial)** : la **cave enterrée / silo enterré** (ou grand fût alimentaire enterré à la verticale à l'ombre au nord, coiffé d'un couvercle isolé de 15 cm de liège/paille) maintient naturellement **8 à 11 °C** toute l'année grâce à l'inertie thermique du sol — parfait pour pommes de terre, betteraves, carottes, céleris-raves, poires et bocaux sans 1 watt d'électricité !
+
+{{widget:atelier-lowtech|Atelier low-tech : abris mobiles, table de lavage et chambre froide}}

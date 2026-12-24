@@ -1,0 +1,70 @@
+Récolter 40 kg de tomates, 15 kg de haricots verts et 20 courgettes en août est un bonheur… à condition de ne rien gaspiller et de savoir **nourrir votre foyer tout l'hiver en toute sécurité sanitaire** ! Après avoir découvert la lacto-fermentation et le silo frais au [Chapitre 9.3](/cours/conservation-lactofermentation) et la chaîne post-récolte au [Chapitre 16.2](/cours/ergonomie-recolte-lavage-stockage), ce dernier chapitre complète votre maîtrise des **quatre grandes techniques de conservation longue durée** : **stérilisation sûre (et règle vitale anti-botulisme)**, **déshydratation solaire**, **congélation blanchie** et **pickles au vinaigre**.
+
+## 1. Stérilisation en bocaux : la règle de sécurité VITALE du pH 4,6 (botulisme)
+
+C'est la notion de microbiologie alimentaire la plus importante de tout ce cours — ne faites jamais de conserves maison sans la connaître par cœur !
+
+### Qu'est-ce que *Clostridium botulinum* ?
+C'est une bactérie très courante dans la **terre du potager** (donc potentiellement présente sous forme de **spores** microscopiques dormantes sur n'importe quel légume récolté au jardin !). À l'air libre, elle est totalement inoffensive. Mais lorsqu'on l'enferme dans un **bocal hermétique sans oxygène (anaérobiose)** contenant un **aliment peu acide (pH > 4,6)**, ses spores peuvent germer et fabriquer la **toxine botulique**, un poison neurologique grave — souvent **sans aucune odeur, sans goût suspect et sans bulles** !
+
+### La ligne rouge scientifique : pH 4,6 (voir [Bases de physique-chimie](/bases-sciences))
+
+| Catégorie d'aliments | Exemples du potager | Traitement thermique SÛR obligatoire | Pourquoi ça marche |
+| --- | --- | --- | --- |
+| **Aliments ACIDES (`pH < 4,6`)** | **Pickles au vinaigre**, confitures de fruits acides, **choucroute / légumes lacto-fermentés** (pH 3,6–4,0), **coulis de tomates acidifié** *(ajouter 1 c. à soupe de jus de citron par bocal de 500 mL par sécurité, car certaines tomates anciennes douces montent à pH 4,7 !)* | **Bain-marie bouillant à 100 °C** (stérilisateur classique ou grand faitout couvert d'eau : 35 à 45 min pour coulis/tomates pelées). | À **pH < 4,6**, les spores de *Clostridium botulinum* sont **chimiquement incapables de germer** ; la chaleur de 100 °C tue levures, moisissures et bactéries végétatives ! |
+| **Légumes PEU ACIDES (`pH > 4,6`)** | **Haricots verts (pH 5,6), petits pois, carottes, courgettes, betteraves, ratatouille, soupes de légumes, maïs, aubergines, asperges, sauces avec oignons/huile !** | **Autoclave sous pression à 116–121 °C** (*pressure canner* avec manomètre fiable — 10 à 15 PSI / ~0,7 à 1 bar — pendant 20 à 40 min selon volume). | Les spores résistent plusieurs heures à 100 °C ! **Seule une température ≥ 116–121 °C sous pression les détruit à 100 %.** |
+
+> **Le double réflexe sécurité absolu** :
+> 1. **Sans autoclave (si vous n'avez qu'un stérilisateur bain-marie à 100 °C)** : réservez les bocaux maison aux **tomates acidifiées**, **pickles au vinaigre** et **confitures**, et conservez haricots verts, pois, carottes et ratatouilles par **congélation blanchie**, **lacto-fermentation** ou **déshydratation** !
+> 2. **À l'ouverture de tout bocal maison** : vérifiez le **« plop » du vide d'air** (si le couvercle est bombé, se dévisse sans effort, mousse ou sent mauvais → **jetez immédiatement sans même goûter !**). Et pour tout légume peu acide en conserve maison dont vous auriez le moindre doute, une **ébullition franche de 10 minutes dans la casserole avant dégustation** détruit la toxine botulique (thermolabile à 85–100 °C) !
+
+{{schema:conserves-securite}}
+
+## 2. La déshydratation solaire & électrique : concentrer les saveurs sans frigo
+
+Retirer l'eau d'un légume jusqu'à **moins de 8–10 % d'humidité résiduelle** stoppe net bactéries, levures et moisissures : un kilo de tomates se transforme en 100 g de pétales concentrés qui se gardent **1 à 2 ans dans un simple bocal sec à l'abri de la lumière** !
+
+- **Les 3 paramètres qui font réussir le séchage** :
+  1. **Température modérée contrôlée** : **35–40 °C** pour les aromatiques (thym, origan, menthe, verveine, basilic — au-delà, les huiles essentielles s'évaporent !), **50–55 °C** pour les tomates, courgettes, oignons, champignons (shiitakés, cèpes) et pommes/poires.
+  2. **Circulation d'air constante (tirage)** : un **séchoir solaire indirect** (un capteur solaire incliné peint en noir qui chauffe l'air avant qu'il ne traverse par convection naturelle des claies grillagées **à l'ombre** à l'intérieur d'un caisson bois ventilé) préserve les couleurs et les vitamines **beaucoup mieux** que le séchage direct en plein soleil (qui oxyde et brunit les légumes) !
+  3. **Épaisseur uniforme** : tranchez vos légumes à la mandoline à **4–5 mm** (tomates cerises coupées en deux, face coupée vers le haut, légèrement salées pour accélérer l'exsudation).
+- **Test de fin de séchage (zéro moisissure en bocal !)** : laissez refroidir 15 minutes un échantillon, pliez-le : les légumes doivent être **cassants** (haricots, courgettes, champignons) ou **souples comme du cuir sec sans aucune trace humide à la coupe** (tomates). Conditionnez en bocal hermétique et secouez chaque jour pendant 5 jours : si la moindre buée apparaît sur le verre, repassez 2 heures au séchoir !
+
+{{figure:conserves-sterilisation-sechage.webp|Planche 1 — Garde-manger artisanal du maraîcher : bocaux à joint de coulis de tomates, haricots verts et pickles au vinaigre, stérilisateur autoclave à manomètre, claie bois de séchoir solaire garnie de tomates, courgettes et herbes, et panier de récolte fraîche.|Illustration aquarelle de conserves en bocaux, autoclave, claie de séchage solaire et légumes frais}}
+
+## 3. La congélation réussie : pourquoi le blanchiment est INDISPENSABLE !
+
+Vous avez peut-être déjà congelé directement des haricots verts ou des courgettes crus… pour les retrouver 3 mois plus tard grisâtres, caoutchouteux et au goût fade de foin ? Le coupable n'est pas le congélateur, ce sont les **enzymes naturelles** (polyphénoloxydases, peroxydases) présentes dans les cellules du légume, qui **continuent de travailler au ralenti même à −18 °C** !
+
+### Le protocole pro en 4 étapes : blanchir, glacer, sécher, congeler vite
+1. **Blanchir à l'eau bouillante salée (ou à la vapeur vive)** juste quelques minutes pour désactiver les enzymes tout en fixant la chlorophylle vert émeraude :
+   - **Petits pois, fèves, épinards, blettes** : **1 min 30 à 2 min** ;
+   - **Haricots verts, fleurettes de brocoli/chou-fleur, rondelles de carottes** : **3 à 4 min** ;
+   - **Courges en cubes, maïs doux en grains** : **3 min**.
+   *(Exceptions qui n'ont PAS besoin de blanchiment : poivrons/piments en lanières, tomates pelées/concassées, oignons émincés, petits fruits rouges !)*
+2. **Refroidir immédiatement dans un grand saladier d'eau glacée** exactement la même durée que le blanchiment : cela stoppe instantanément la cuisson à cœur et garde le légume croquant !
+3. **Égoutter et sécher parfaitement sur un torchon propre** (l'eau en surface crée de gros cristaux de givre qui brûlent le légume).
+4. **Congeler à plat en couche fine** sur un plateau puis ensacher en chassant l'air (date + nom inscrits dessus) : vos légumes se conservent **10 à 12 mois à −18 °C** avec un goût quasi frais !
+
+## 4. Pickles au vinaigre (aigre-doux) : croquants, express et 100 % sûrs
+
+Contrairement à la lacto-fermentation (qui repose sur le sel et les bactéries vivantes), les **pickles** assurent leur conservation instantanée grâce à l'**acide acétique du vinaigre** qui fait chuter le pH vers **3,2–3,8** (très loin sous le seuil de 4,6 !).
+
+- **La saumure vinaigrée universelle sûre** : **50 % de vinaigre blanc ou de cidre à au moins 5 % d'acidité** + **50 % d'eau** + **15 à 20 g de sel fin/L** + **20 à 40 g de sucre/L** (facultatif pour l'équilibre aigre-doux) + aromates (graines de moutarde, coriandre, aneth, ail, poivre, estragon).
+- **Légumes champions en pickles** : cornichons/concombres, radis roses, oignons rouges/grelots, haricots verts croquants, fleurettes de chou-fleur, betteraves, piments, courgettes fermes et jeunes carottes.
+- **Deux options de conservation** :
+  - **Pickles rapides au frigo** : versez la saumure bouillante sur les légumes crus bien tassés en bocal propre, fermez, laissez refroidir → prêt en **24–48 h**, croquant extrême, garde **2 à 3 mois au frigo**.
+  - **Pickles longue garde (1 an au placard)** : pasteurisez les bocaux fermés **10 à 15 min à 85–90 °C** au bain-marie (assez chaud pour faire le vide sans ramollir le croquant !).
+
+## 5. Tableau de décision : quelle méthode pour chaque récolte d'abondance ?
+
+| Légume en surplus | Méthode n° 1 recommandée | Alternative excellente |
+| --- | --- | --- |
+| **Tomates** | Coulis / tomates pelées **acidifiées (citron) au bain-marie** | **Déshydratation solaire** en pétales (puis huile ou sec) |
+| **Haricots verts & petits pois** | **Congélation blanchie (3 min)** *(ou autoclave 121 °C !)* | **Lacto-fermentation** en saumure 2 % |
+| **Choux, carottes, radis, navets** | **Lacto-fermentation** (choucroute, kimchi, pickles lactiques) | **Silo / cave fraîche** (8–10 °C) ou pickles vinaigre |
+| **Courgettes & aubergines** | **Déshydratation en tranches fines** ou ratatouille **congelée** | Pickles aigre-doux (courgettes) ou autoclave 121 °C |
+| **Aromatiques & champignons** | **Séchage doux (35–50 °C)** à l'ombre ventilée | Beurre/huile congelés en glaçons (basilic, persil, coriandre) |
+| **Courges, patates douces, oignons, ail** | **Curing** puis garde à sec à **12–15 °C** (6 à 9 mois sans énergie !) | Soupe de courge congelée |
+
+{{widget:atelier-conserves|Atelier conservation sûre : seuil du pH 4,6, séchage solaire et blanchiment}}

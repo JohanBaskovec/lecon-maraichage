@@ -1,0 +1,60 @@
+Entre les pesticides chimiques de synthèse (qui détruisent la vie du sol et les pollinisateurs) et les recettes miraculeuses d'Internet qui ne reposent sur aucun essai sérieux (comme le fil de cuivre planté dans une tige de tomate, totalement inefficace — voir [Chapitre 10.1](/cours/mythes-et-science-potager)), il existe un domaine rigoureux, réglementé et scientifiquement prouvé : le **biocontrôle** et les **PNPP** (**Préparations Naturelles Peu Préoccupantes**, regroupant les **substances de base** validées au niveau européen et les **biostimulants** autorisés). Voici ce qui **marche vraiment**, comment cela agit biologiquement, et surtout quelles précautions respecter — car « naturel » ne veut jamais dire « anodin » !
+
+## 1. Les quatre piliers du biocontrôle fondé sur les preuves
+
+La protection intégrée n'intervient qu'après la **prophylaxie** (sol vivant, aération, variétés résistantes, rotations — voir [Chapitre 7.1](/cours/auxiliaires-et-prevention)). Quand une pression maladie ou ravageur menace réellement une récolte, quatre familles d'outils validés prennent le relais :
+
+1. **Barrières physiques et minérales** : filets anti-insectes à maille calibrée et argile **kaolinite** blanche.
+2. **Substances de base & PNPP** : décoction de prêle, bicarbonate de potassium/sodium, lécithine, petit-lait/lait écrémé, savon noir potassique.
+3. **Micro-organismes ciblés** : bactéries ou champignons vivants qui n'attaquent qu'une seule famille de ravageurs (comme *Bacillus thuringiensis*).
+4. **Macro-organismes auxiliaires** : larves de coccinelles, chrysopes, nématodes *Steinernema* ou guêpes parasitoïdes *Encarsia* (en serre).
+
+{{schema:pnpp-biocontrole}}
+
+## 2. Les substances de base & PNPP : dosages réels, modes d'action et limites
+
+Contrairement aux mythes qui prêtent à une seule plante le pouvoir de tout guérir, chaque préparation a un **mécanisme biochimique précis** (et ne fonctionne que si l'on respecte le bon moment d'application !) :
+
+| Préparation (PNPP / Substance de base) | Mode d'action démontré | Cibles efficaces | Préparation & dosage précis | Précautions & limites |
+| --- | --- | --- | --- | --- |
+| **Décoction de prêle des champs** (*Equisetum arvense*) | Très riche en **silice soluble** (acide orthosilicique — voir [Bases de physique-chimie](/bases-sciences)) : renforce la paroi cellulaire (cuticule) des feuilles et rend la pénétration des spores fongiques plus difficile. | **Préventif uniquement** contre oïdium, mildiou, cloque, tavelure. | Faire tremper **100 g de prêle sèche** (ou 1 kg fraîche) dans 10 L d'eau de pluie 24 h, faire **bouillir 20–30 min** (une simple infusion ne libère pas la silice !), filtrer, diluer à **10–20 %** (1–2 L dans 10 L). | **0 effet curatif** une fois la maladie installée ! Appliquer tôt le matin en préventif avant épisode humide. |
+| **Bicarbonate de potassium** (ou alimentaire de sodium à défaut) | Relève brutalement le **pH de surface** de la feuille vers 8,5–9 et déshydrate par choc osmotique les spores et filaments superficiels du champignon. | **Oïdium** (courgettes, melons, pois, rosiers), tavelure légère. | **3 à 5 g/L** d'eau tiède + **2 mL/L de savon noir liquide** comme mouillant (pour étaler les gouttes). | Préférez le **bicarbonate de potassium** (le sodium finit par saliniser le sol à forte dose !). Jamais en plein soleil (> 25 °C) : risque de brûlure ! |
+| **Argile kaolinite blanche** (argile calcinée fine) | Forme une pellicule minérale blanche micro-poreuse : **perturbe la reconnaissance visuelle et tactile** des insectes piqueurs/pondeurs et **réfléchit les infrarouges** (−5 °C sur feuilles et fruits !). | Coups de soleil (tomates, courges, verger), mouche de l'olive/carotte, pucerons, altises. | **30 à 50 g/L** d'eau en remuant constamment (buse large pour ne pas boucher). | Lessivée par les gros orages (à renouveler après 20 mm de pluie). Totalement inoffensive, se rince à l'eau avant cuisine ! |
+| **Savon noir potassique** (sans parfum ni additif) | Dissout la fine couche cireuse (cuticule) des insectes à corps mou et obstrue leurs stigmates respiratoires par **contact direct**. | **Pucerons, aleurodes (mouches blanches), cochenilles jeunes, acariens**. | **15 à 30 mL/L** (1,5 à 3 %) en eau douce/pluie (l'eau calcaire précipite le savon !), pulvérisé **sous les feuilles** le soir à la fraîche. | **Non sélectif au contact** : touche aussi les larves de coccinelles si on pulvérise dessus ! N'intervenir que sur foyers localisés sans auxiliaires visibles. |
+| **Purin d'ortie** (*Urtica dioica*) | Extrait fermenté riche en **azote soluble, fer et bactéries** (biostimulant de croissance + effet répulsif/insecticide modéré en macération courte de 24–48 h avant fermentation). | Coup de fouet printanier pour légumes feuilles et choux (dilué à **10 %** à l'arrosoir). | 1 kg d'orties fraîches hachées (avant graines) dans 10 L d'eau de pluie, brassé chaque jour 7–12 jours jusqu'à arrêt des fines bulles, filtré, stocké au frais à l'abri de la lumière. | **Ne jamais pulvériser pur ni en excès sur tomates/oignons** : un excès d'azote rend les tissus aqueux et **attire pucerons et mildiou** ! |
+
+{{figure:biocontrole-pnpp-jardin.webp|Planche 1 — Les quatre leviers du biocontrôle validé au potager : prêle et ortie en pot de grès, pulvérisateur en cuivre déposant une pellicule d'argile kaolinite sur tomates, filet anti-insectes sur arceaux de choux, et larve de coccinelle dévorant des pucerons sur fève.|Illustration aquarelle combinant prêle, ortie, argile kaolinite, filet anti-insectes et larve de coccinelle}}
+
+## 3. Les filets anti-insectes : 99 % d'efficacité, zéro résidu !
+
+C'est l'arme la plus sous-estimée des jardiniers amateurs et la plus rentable des maraîchers bio. Choisir la **bonne taille de maille** évite d'acheter inutilement un filet trop fin (qui chauffe trop) ou trop large (qui laisse passer le ravageur) :
+
+- **Maille 0,8 × 0,8 mm (ou *Climabio* / *Filbio*)** : stoppe **altises** (puces des choux et radis), **mouche de la carotte** (*Psila rosae*), **mouche du poireau / teigne**, **aleurodes** et **piéride du chou**.
+- **Maille 1,3 × 1,3 mm** : stoppe **mouche de la carotte**, **piéride du chou**, **noctuelles** et **punaises**, tout en laissant beaucoup mieux circuler l'air en été !
+- **Règle d'or de pose** : poser le filet **dès le jour du semis ou de la plantation** (avant la première ponte !) et **lester intégralement les bords** au sol (sacs de sable, terre, briques) — un seul interstice de 3 cm suffit aux mouches pour entrer et se retrouver enfermées avec vos légumes sans prédateurs ! *(Pour les cultures qui ont besoin des abeilles — courgettes, melons, concombres — retirez le filet dès la première fleur ouverte !)*
+
+## 4. Les micro-organismes ciblés et la vérité honnête sur cuivre & soufre
+
+### A. *Bacillus thuringiensis* (Bt) — le sniper biologique des chenilles
+*Bacillus thuringiensis* var. *kurstaki* (**Btk**) est une bactérie naturelle du sol qui produit un cristal protéique inoffensif pour humains, abeilles, coccinelles et oiseaux, mais **mortel uniquement dans l'intestin alcalin des chenilles de papillons** (piéride du chou, noctuelle, pyrale du buis, teigne du poireau).
+- **Mode d'emploi critique** : la chenille doit **manger** la feuille traitée ; les **UV du soleil détruisent la bactérie en 24–48 h** ! Pulvérisez donc impérativement **le soir au coucher du soleil**, en mouillant bien le revers des feuilles sur jeunes chenilles (les grosses chenilles âgées sont 10 fois moins sensibles).
+
+### B. Nématodes auxiliaires (*Steinernema* et *Heterorhabditis*)
+Des vers microscopiques invisibles livrés en poudre réfrigérée à diluer dans l'arrosoir :
+- ***Steinernema feltiae*** : sciarides (pépinière), mouche des semis, thrips du sol ;
+- ***Steinernema carpocapsae*** : carpocapse des pommes/poires, courtilières, vers gris ;
+- ***Phasmarhabditis hermaphrodita*** : limaces souterraines (en dernier recours sur grosses attaques, sol ≥ 10 °C et humide).
+
+### C. Ce qu'il faut savoir sur les « classiques bio » (cuivre, soufre, pyrèthre, huile de neem)
+En agriculture biologique certifiée, certains produits d'origine naturelle restent **lourds d'impacts** et ne doivent **jamais** être banalisés :
+- **Bouillie bordelaise (sulfate de cuivre)** : le cuivre est un **métal lourd non biodégradable** (voir [Chapitre 1.1](/cours/le-sol-vivant) et [Bases de physique-chimie](/bases-sciences)) qui s'accumule définitivement dans les premiers centimètres du sol et intoxique vers de terre et mycorhizes au-delà de quelques kilos par hectare ! Au jardin familial, **passez-vous-en** : abri parapluie sur tomates + aération + variétés tolérantes + décoction de prêle évitent 95 % du mildiou sans polluer votre terre pour 100 ans.
+- **Pyrèthre naturel & spinosad** : bien qu'issus de fleurs ou bactéries, ce sont des **insecticides neurotoxiques à large spectre** qui tuent aussi abeilles, syrphes et coccinelles ! À éviter au jardin vivant.
+- **Soufre mouillable** : efficace contre l'oïdium, mais provoque de graves **brûlures foliaires** au-dessus de 25–28 °C et ne s'utilise jamais sur cucurbitacées sensibles ni à moins de 15 jours d'une huile. Préférez le **bicarbonate de potassium + savon noir**.
+
+## 5. Résumé : la pyramide de décision avant de sortir le pulvérisateur
+1. **D'abord observer** : y a-t-il déjà des coccinelles, syrphes ou momies dorées de pucerons ? Si oui, **rangez le pulvérisateur** et laissez-les travailler 7 jours !
+2. **Privilégier le physique** : filet anti-insectes posé au semis, ramassage manuel des premiers doryphores/chenilles, jet d'eau frais sous les pucerons, ombrière + kaolinite.
+3. **Agir au bon créneau** : toujours le **soir à la fraîche (< 22 °C)** (hors butinage des abeilles, zéro évaporation éclair, protection des UV pour le Bt).
+4. **Ne jamais traiter « par habitude »** : chaque passage inutile coûte du temps et perturbe l'équilibre vivant de votre parcelle.
+
+{{widget:atelier-pnpp|Atelier biocontrôle & PNPP : choisir le bon levier prouvé sans chimie}}

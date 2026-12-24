@@ -1060,3 +1060,438 @@ category_label = "Outils & Gestes"
 definition = "Revenu dégagé par une culture divisé par l'ensemble des heures de travail qu'elle exige (implantation, soin, récolte, lavage et vente). En maraîchage manuel, c'est l'indicateur économique prioritaire devant le rendement au m²."
 chapter_number = "16.5"
 chapter_slug = "installer-microferme-economie"
+
+[[entries]]
+slug = "compost"
+term = "Compost (mûr)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Amendement organique noir, grumeleux et odorant le sous-bois obtenu par la décomposition aérobie de matières vertes (azotées) et brunes (carbonées) grâce aux bactéries, champignons et vers. Il nourrit la vie du sol et construit l'humus."
+chapter_number = "3.1"
+chapter_slug = "tracer-une-planche"
+aliases = ["compost mûr"]
+
+[[entries]]
+slug = "compost-tamise"
+term = "Compost tamisé"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Compost bien mûr passé à travers un tamis (maille 6 à 10 mm) afin d'en retirer brindilles et cailloux. Sa finesse est idéale pour couvrir les sillons de petites graines (carottes, laitues) en sol argileux ou composer un terreau de semis."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+
+[[entries]]
+slug = "roche-mere"
+term = "Roche-mère"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Couche de roche solide profonde présente sous le sol (granite, calcaire, grès, schiste). Son altération millénaire par l'eau, le gel et les racines libère les grains de sable, limon et argile ainsi que les minéraux originels du terroir."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+
+[[entries]]
+slug = "silice"
+term = "Silice (SiO₂)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Minéral dur qui compose l'essentiel des grains de quartz du sable. Chimiquement inerte dans le sol (il ne retient ni eau ni minéraux), la silice dissoute assimilée par certaines plantes (prêle) renforce en revanche la solidité des parois cellulaires."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+
+[[entries]]
+slug = "charge-electrique"
+term = "Charge électrique (des ions et de l'argile)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Propriété positive (+) ou négative (−) portée par les particules microscopiques du sol : comme des aimants, argile et humus (−) retiennent les cations nutritifs (+) et repoussent les anions (−) tels que les nitrates."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+
+[[entries]]
+slug = "ion"
+term = "Ion"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Atome ou petit groupe d'atomes dissous dans l'eau du sol portant une charge électrique positive (cation) ou négative (anion). Les racines absorbent l'essentiel de leurs minéraux sous forme d'ions dissous."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+aliases = ["ions"]
+
+[[entries]]
+slug = "cation"
+term = "Cation (ion positif +)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Ion minéral chargé positivement (calcium Ca²⁺, potassium K⁺, magnésium Mg²⁺, ammonium NH₄⁺) qui s'aimante et reste stocké sur le complexe argilo-humique chargé négativement, à l'abri du lessivage."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+aliases = ["cations"]
+
+[[entries]]
+slug = "anion"
+term = "Anion (ion négatif −)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Ion minéral chargé négativement (notamment les nitrates NO₃⁻). Repoussé par les charges négatives de l'argile et de l'humus, il reste libre dans l'eau et se lessive facilement sur sol nu."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+aliases = ["anions"]
+
+[[entries]]
+slug = "metaux-lourds"
+term = "Métaux lourds (plomb, cadmium, arsenic)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Éléments métalliques toxiques persistants pouvant contaminer les sols urbains, industriels ou remblayés. Invisibles à l'œil nu, ils s'évaluent par analyse en laboratoire avant de cultiver des légumes en pleine terre en ville."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+
+[[entries]]
+slug = "cellulose"
+term = "Cellulose"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Longue chaîne fibreuse fabriquée par la plante à partir du glucose : elle forme la charpente souple et solide des parois de chaque cellule végétale (tiges, feuilles, fibres, paille, papier)."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+
+[[entries]]
+slug = "amidon"
+term = "Amidon"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Sucre complexe compacté servant de réserve d'énergie dans les graines (haricots, pois) et tubercules (pommes de terre, patates douces) pour nourrir l'embryon dans le noir avant la photosynthèse."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+
+[[entries]]
+slug = "lignine"
+term = "Lignine"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Polymère très rigide qui imprègne la cellulose pour former le bois des rameaux et troncs. Seuls les champignons basidiomycètes du sol (stimulés par le BRF) savent la dégrader lentement en humus durable."
+chapter_number = "12.2"
+chapter_slug = "compostage-avance-brf-bokashi"
+
+[[entries]]
+slug = "feuille-trifoliee"
+term = "Feuille trifoliée"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Feuille composée divisée en trois folioles distinctes portées par un seul pétiole commun, caractéristique du haricot, du trèfle et du fraisier (par opposition à une feuille simple d'un seul tenant comme la laitue)."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+aliases = ["feuilles trifoliées"]
+
+[[entries]]
+slug = "ph-du-sol"
+term = "pH du sol (acidité / alcalinité)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Échelle de 0 à 14 mesurant l'acidité de la terre (7 = neutre). Entre pH 6,2 et 7,2, presque tous les minéraux restent assimilables par les légumes ; l'humus tamponne naturellement les extrêmes."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+aliases = ["pH"]
+
+[[entries]]
+slug = "mineralisation"
+term = "Minéralisation"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Transformation progressive par les bactéries et champignons du sol de la matière organique (humus, compost, engrais verts) en ions minéraux directement assimilables par les racines."
+chapter_number = "16.4"
+chapter_slug = "bilan-fertilisation-organique-pro"
+
+[[entries]]
+slug = "osmose"
+term = "Osmose"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Passage naturel de l'eau à travers les membranes racinaires vers l'intérieur plus concentré de la plante. En cas d'excès de sels dans le sol (salinisation de serre ou surdose d'engrais), ce flux se bloque et brûle les radicelles."
+chapter_number = "14.2"
+chapter_slug = "conduite-serre-froide"
+
+[[entries]]
+slug = "oligo-elements"
+term = "Oligo-éléments (Fe, B, Zn, Mn)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Minéraux indispensables en quantités infimes (fer, bore, zinc, manganèse, cuivre) agissant comme clés des enzymes végétales. Un sol vivant riche en humus et à pH neutre en pourvoit naturellement les légumes."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+
+[[entries]]
+slug = "nitrates"
+term = "Nitrates (NO₃⁻)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Forme minérale oxydée de l'azote très vite absorbée par les plantes mais chargée négativement (anion) : non retenue par le sol, elle se lessive lors des pluies d'hiver sans engrais vert piège à nitrates (CIPAN)."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+
+[[entries]]
+slug = "chlorophylle"
+term = "Chlorophylle"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Pigment vert (centré autour d'un atome de magnésium) logé dans les feuilles qui capte l'énergie lumineuse du soleil pour alimenter la photosynthèse."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+
+[[entries]]
+slug = "glucose"
+term = "Glucose"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Sucre simple fabriqué dans les feuilles lors de la photosynthèse à partir d'eau, de CO₂ et de lumière : il sert de carburant immédiat puis de brique de base à l'amidon et la cellulose."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+
+[[entries]]
+slug = "mycelium"
+term = "Mycélium"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Réseau souterrain de filaments blancs microscopiques (les hyphes) constituant le véritable corps végétatif des champignons du sol ; il décompose le bois (BRF) et prolonge les racines via les mycorhizes."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+
+[[entries]]
+slug = "rhizosphere"
+term = "Rhizosphère"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Zone ultra-vivante de quelques millimètres qui entoure immédiatement les racines : la plante y exsude des sucres pour nourrir des milliards de bactéries et champignons qui solubilisent les minéraux en échange."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+
+[[entries]]
+slug = "quiescence"
+term = "Quiescence (graine)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "État de vie ralentie réversible d'une graine sèche dans son sachet (< 10 % d'eau) : il suffit d'eau, d'oxygène et de chaleur pour la réveiller, contrairement à la dormance physiologique verrouillée."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+
+[[entries]]
+slug = "aerobiose"
+term = "Aérobiose (vie avec oxygène)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Milieu bien oxygéné indispensable à la respiration des racines, des vers de terre, des champignons bénéfiques et d'un compostage sain sans odeur de putréfaction."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+aliases = ["aérobie", "aérobies"]
+
+[[entries]]
+slug = "dry-farming"
+term = "Dry-farming (culture en sec)"
+category_key = "eau"
+category_label = "Eau & Paillage"
+definition = "Technique de culture sans arrosage estival reposant sur un sol profond rechargé en pluies hivernales, un sevrage racinaire précoce (racines plongeant à 80–120 cm) et la coupure de l'évaporation capillaire par paillis clair ou binage fin."
+chapter_number = "17.2"
+chapter_slug = "maraichage-climat-chaud-sec"
+aliases = ["culture en sec", "maraîchage xérique"]
+
+[[entries]]
+slug = "noue-infiltration"
+term = "Noue d'infiltration (swale)"
+category_key = "eau"
+category_label = "Eau & Paillage"
+definition = "Fossé peu profond creusé strictement à l'horizontale le long d'une courbe de niveau sur un terrain en pente, conçu pour freiner les pluies d'orage et infiltrer lentement l'eau dans le sol."
+chapter_number = "17.2"
+chapter_slug = "maraichage-climat-chaud-sec"
+aliases = ["swale", "noue"]
+
+[[entries]]
+slug = "albedo"
+term = "Albédo (pouvoir réfléchissant)"
+category_key = "eau"
+category_label = "Eau & Paillage"
+definition = "Part du rayonnement solaire réfléchie par une surface : un paillis clair (paille dorée, fort albédo) garde le sol 8 à 12 °C plus frais qu'une toile plastique noire ou un sol nu sombre."
+chapter_number = "17.2"
+chapter_slug = "maraichage-climat-chaud-sec"
+
+[[entries]]
+slug = "inversion-thermique"
+term = "Inversion thermique (lac d'air froid)"
+category_key = "planification"
+category_label = "Planification & Climat"
+definition = "Phénomène nocturne par ciel clair où l'air froid, plus dense et plus lourd, coule le long des pentes et s'accumule au fond des vallées, créant des gelées plus sévères qu'à mi-pente en adret."
+chapter_number = "17.3"
+chapter_slug = "maraichage-montagne-froid"
+aliases = ["lac d'air froid", "adret", "ubac"]
+
+[[entries]]
+slug = "turion"
+term = "Turion & griffe (asperge)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Le turion est la jeune pousse tendre comestible qui émerge chaque printemps de la griffe (souche charnue vivace en étoile) de l'asperge ; on arrête la cueillette au 15 juin pour laisser les fougères recharger la griffe."
+chapter_number = "17.1"
+chapter_slug = "legumes-perpetuels-insolites"
+aliases = ["griffe d'asperge", "turions"]
+
+[[entries]]
+slug = "mycoculture"
+term = "Mycoculture (culture des champignons)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Culture raisonnée de champignons saprophytes comestibles (strophaire, pleurote, shiitaké) sur copeaux de feuillus, paille pasteurisée ou bûches dans les zones ombragées du jardin."
+chapter_number = "17.4"
+chapter_slug = "mycoculture-potager-champignons"
+
+[[entries]]
+slug = "carpophore"
+term = "Carpophore (et volée / flush)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Organe fructifère visible du champignon (pied et chapeau) produit périodiquement en vagues synchronisées appelées « volées » (flush) par le réseau souterrain du mycélium."
+chapter_number = "17.4"
+chapter_slug = "mycoculture-potager-champignons"
+aliases = ["volée", "flush"]
+
+[[entries]]
+slug = "dli"
+term = "DLI & PPFD (dose de lumière pépinière)"
+category_key = "semis"
+category_label = "Semis & Plants"
+definition = "Le PPFD (µmol/m²/s) mesure le débit instantané de photons utiles à la photosynthèse, et le DLI (mol/m²/j) la dose totale cumulée sur la journée : un plant vigoureux exige 10 à 14 mol/m²/j pour ne pas filer."
+chapter_number = "18.1"
+chapter_slug = "pepiniere-professionnelle-plants"
+aliases = ["PPFD"]
+
+[[entries]]
+slug = "sciarides"
+term = "Sciarides (mouches du terreau)"
+category_key = "sante"
+category_label = "Santé & Auxiliaires"
+definition = "Minuscules moucherons noirs de pépinière dont les larves translucides à tête noire grignotent les radicelles dans les terreaux détrempés ; combattues par sub-irrigation, sable sec en surface et nématodes Steinernema feltiae."
+chapter_number = "18.1"
+chapter_slug = "pepiniere-professionnelle-plants"
+aliases = ["mouche du terreau", "mouches du terreau"]
+
+[[entries]]
+slug = "thigmomorphogenese"
+term = "Thigmomorphogenèse"
+category_key = "semis"
+category_label = "Semis & Plants"
+definition = "Réaction mécanique d'une plante au vent ou au brossage doux quotidien de sa cime : elle renforce la lignine de sa tige (+30 % d'épaisseur) et reste courte et trapue."
+chapter_number = "18.1"
+chapter_slug = "pepiniere-professionnelle-plants"
+
+[[entries]]
+slug = "cambium"
+term = "Cambium (et cal cicatriciel)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Fine assise de cellules souches actives située sous l'écorce des tiges : son alignement exact entre porte-greffe et greffon permet la soudure (cal) et la reconnexion des vaisseaux en 5 à 7 jours."
+chapter_number = "18.2"
+chapter_slug = "atelier-greffage-potager"
+
+[[entries]]
+slug = "enceinte-cicatrisation"
+term = "Enceinte de cicatrisation (greffage)"
+category_key = "semis"
+category_label = "Semis & Plants"
+definition = "Mini-caisson humide (95 % d'humidité, 23–25 °C, pénombre 48 h puis acclimatation progressive sur 5 jours) indispensable pour empêcher un greffon privé de racines de flétrir pendant la soudure."
+chapter_number = "18.2"
+chapter_slug = "atelier-greffage-potager"
+
+[[entries]]
+slug = "pnpp"
+term = "PNPP (Préparations Naturelles Peu Préoccupantes)"
+category_key = "sante"
+category_label = "Santé & Auxiliaires"
+definition = "Catégorie réglementaire regroupant les substances de base validées (décoction de prêle, bicarbonate de potassium, lécithine) et biostimulants naturels (purin d'ortie, consoude) utilisés en agroécologie."
+chapter_number = "18.3"
+chapter_slug = "biocontrole-pnpp-preuves"
+aliases = ["substances de base", "biocontrôle"]
+
+[[entries]]
+slug = "kaolinite"
+term = "Argile kaolinite blanche"
+category_key = "sante"
+category_label = "Santé & Auxiliaires"
+definition = "Argile minérale fine pulvérisée en pellicule blanche protectrice : réfléchit les infrarouges contre les coups de soleil (−5 °C sur feuilles/fruits) et perturbe la ponte de nombreux insectes ravageurs."
+chapter_number = "18.3"
+chapter_slug = "biocontrole-pnpp-preuves"
+aliases = ["kaolin"]
+
+[[entries]]
+slug = "bacillus-thuringiensis"
+term = "Bacillus thuringiensis (Btk)"
+category_key = "sante"
+category_label = "Santé & Auxiliaires"
+definition = "Bactérie naturelle de biocontrôle ciblant exclusivement les chenilles de papillons (piéride, noctuelle, pyrale) par ingestion, sans nuire aux abeilles ni aux coccinelles ; s'applique le soir hors UV."
+chapter_number = "18.3"
+chapter_slug = "biocontrole-pnpp-preuves"
+aliases = ["Btk", "Bt"]
+
+[[entries]]
+slug = "bio-indicatrice"
+term = "Plante bio-indicatrice"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Espèce sauvage spontanée qui, lorsqu'elle forme une population dominante en cortège (≥ 20–30 %), fournit un indice terrain sur l'état physique ou chimique du sol (tassement, engorgement, pH, richesse en azote)."
+chapter_number = "19.1"
+chapter_slug = "plantes-bio-indicatrices-atlas"
+aliases = ["plantes bio-indicatrices", "bio-indicatrices"]
+
+[[entries]]
+slug = "ratio-f-b"
+term = "Ratio F:B (Champignons / Bactéries)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Rapport entre biomasse fongique et bactérienne du sol : les choux préfèrent une dominance bactérienne, la plupart des légumes un équilibre 1:1 (préservé par le non-travail), et les petits fruits/arbres une dominance fongique (BRF)."
+chapter_number = "19.2"
+chapter_slug = "microbiologie-sol-test-vess"
+
+[[entries]]
+slug = "glomaline"
+term = "Glomaline"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Glycoprotéine collante sécrétée par les champignons mycorhiziens qui soude durablement argiles, limons et humus en grumeaux poreux résistant à l'éclatement sous les pluies d'orage."
+chapter_number = "19.2"
+chapter_slug = "microbiologie-sol-test-vess"
+
+[[entries]]
+slug = "test-vess"
+term = "Test bêche VESS (Sq1 à Sq5)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Méthode standardisée internationale d'évaluation visuelle de la structure du sol sur un bloc de 25 cm prélevé à la bêche, notée de Sq1 (grumeleux idéal) à Sq5 (compact et asphyxié)."
+chapter_number = "19.2"
+chapter_slug = "microbiologie-sol-test-vess"
+aliases = ["VESS", "test bêche"]
+
+[[entries]]
+slug = "phytoepuration"
+term = "Phytoépuration (bassin planté)"
+category_key = "eau"
+category_label = "Eau & Paillage"
+definition = "Épuration biologique d'eaux claires chargées de matière organique (comme l'eau de lavage des légumes sans détergent) via un lit de graviers planté de roseaux et d'iris dont les racines oxygènent les bactéries épuratrices."
+chapter_number = "20.2"
+chapter_slug = "eau-hors-reseau-plastiques"
+aliases = ["phytopurification", "hélophytes"]
+
+[[entries]]
+slug = "botulisme"
+term = "Botulisme & seuil critique du pH 4,6"
+category_key = "recolte"
+category_label = "Récolte & Conservation"
+definition = "Intoxication grave causée par la toxine de Clostridium botulinum en bocal sans air au-dessus de pH 4,6 : les légumes peu acides (haricots, carottes, ratatouille) exigent un autoclave à 116–121 °C (jamais un simple bain-marie à 100 °C !)."
+chapter_number = "20.3"
+chapter_slug = "transformation-conservation-complete"
+aliases = ["Clostridium botulinum", "autoclave"]
+
+[[entries]]
+slug = "blanchiment"
+term = "Blanchiment (avant congélation)"
+category_key = "recolte"
+category_label = "Récolte & Conservation"
+definition = "Immersion courte (2 à 4 min) des légumes dans l'eau bouillante ou à la vapeur suivie d'un refroidissement immédiat dans l'eau glacée afin de désactiver les enzymes qui dégradent couleur et saveur à −18 °C."
+chapter_number = "20.3"
+chapter_slug = "transformation-conservation-complete"

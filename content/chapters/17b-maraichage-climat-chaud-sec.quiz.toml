@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 17.2 — Maraîchage en climat chaud et sec"
+intro = "Cinq questions pour stocker l'eau dans le sol, maîtriser le dry-farming et récolter malgré la canicule."
+
+[[questions]]
+id = "xer-q1"
+kind = "choice"
+image = "jardin-sec-mediterraneen.webp"
+prompt = "Pourquoi un paillis clair (paille dorée, foin blond) sur 12–15 cm surpasse-t-il largement une toile plastique noire ou un compost noir nu en plein été caniculaire ?"
+options = [
+  "Parce que le plastique noir attire les limaces.",
+  "Parce qu'une surface claire réfléchit le soleil (albédo élevé) et maintient le sol 8 à 12 °C plus frais, tandis qu'une surface noire absorbe la chaleur et monte à 55–65 °C en cuisant collets et racines.",
+  "Parce que la paille produit de l'eau par photosynthèse.",
+  "Parce que les vers de terre ont peur du noir."
+]
+correct_index = 1
+explanation = "En climat chaud, l'albédo du paillis est capital : une couche claire et épaisse bloque à la fois l'évaporation capillaire et la surchauffe mortelle du sol."
+
+[[questions]]
+id = "xer-q2"
+kind = "choice"
+image = "jardin-sec-mediterraneen.webp"
+prompt = "Comment fonctionne une oya (olla) en terre cuite microporeuse enterrée au pied des tomates ?"
+options = [
+  "Elle pulvérise de l'eau sous pression toutes les heures.",
+  "L'eau traverse lentement ses parois poreuses uniquement lorsque le sol autour s'assèche (succion racinaire), réduisant la consommation de 50 à 70 % avec zéro évaporation de surface.",
+  "Elle chauffe l'eau pour stériliser le sol.",
+  "Elle stocke uniquement l'eau de rosée aérienne."
+]
+correct_index = 1
+explanation = "L'oya fonctionne par capillarité et succion : tant que le sol est humide, l'eau ne sort pas ; dès que les racines boivent, l'oya libère exactement la dose nécessaire au cœur du sol."
+
+[[questions]]
+id = "xer-q3"
+kind = "choice"
+prompt = "Quelle est la condition indispensable pour réussir des tomates ou des courges en dry-farming (culture sans arrosage d'été) ?"
+options = [
+  "Un sol très sableux de 15 cm de profondeur au-dessus de la roche.",
+  "Arroser 1 L tous les soirs sur les feuilles.",
+  "Un sol profond (≥ 60 cm) bien rechargé en pluies hivernales, un sevrage progressif après 2–3 gros arrosages initiaux pour envoyer les racines en profondeur, et une rupture de la capillarité en surface.",
+  "Semer les tomates directement au mois d'août."
+]
+correct_index = 2
+explanation = "Le dry-farming repose sur la réserve profonde du sol : il faut forcer les racines à descendre à 80–120 cm puis couper l'évaporation en surface (paillis clair épais ou binage fin)."
+
+[[questions]]
+id = "xer-q4"
+kind = "choice"
+prompt = "Pourquoi les fleurs de tomates et de haricots verts tombent-elles souvent sans former de fruits (« coulure ») lors d'une vague de chaleur à 35–38 °C ?"
+options = [
+  "Parce que le pollen devient stérile au-dessus de 32–34 °C — une ombrière 30–40 % et une ventilation naturelle limitent fortement le phénomène.",
+  "Parce que les plantes manquent de gel nocturne.",
+  "Parce que les abeilles mangent les pétales.",
+  "Parce que la tomate a besoin de moins de 15 °C pour mûrir."
+]
+correct_index = 0
+explanation = "Au-delà de 32–34 °C, la viabilité du pollen chute brutalement : tendre une ombrière 35 % et arroser tôt le matin suffit souvent à relancer la nouaison."
+
+[[questions]]
+id = "xer-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : En région méditerranéenne, il est préférable de cultiver à plat ou en planches légèrement encaissées (plutôt que sur hautes buttes bombées) afin de retenir chaque millimètre de pluie au pied des légumes."
+answer = true
+explanation = "Vrai ! Les buttes hautes augmentent la surface exposée au vent chaud et s'assèchent très vite ; les planches plates ou en légère cuvette retiennent précieusement les pluies d'orage."

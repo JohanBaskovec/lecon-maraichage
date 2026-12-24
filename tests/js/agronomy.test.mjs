@@ -205,3 +205,29 @@ test("buildCalendarIcs generates valid RFC 5545 VCALENDAR with climate-adapted m
   assert.ok(ics.includes("Semer radis\\, carottes"));
   assert.ok(ics.trimEnd().endsWith("END:VCALENDAR"));
 });
+
+import {
+  analyzeRotationPlan,
+  buildDefaultRotationGrid,
+} from "../../static/js/agronomy-math.js";
+
+test("buildDefaultRotationGrid and analyzeRotationPlan validate clean 4-year rotations and detect conflicts", () => {
+  const clean = buildDefaultRotationGrid(4);
+  assert.equal(clean.length, 4);
+  const resClean = analyzeRotationPlan(clean);
+  assert.equal(resClean.ok, true);
+  assert.equal(resClean.scorePct, 100);
+  assert.equal(resClean.warnings.length, 0);
+
+  // Repeat Solanacées/gourmands back-to-back -> must flag error and lower score
+  const bad = [
+    ["gourmands", "gourmands", "racines", "legumineuses"],
+    ["vivaces", "vivaces", "vivaces", "vivaces"], // permanent perennial bed -> OK!
+  ];
+  const resBad = analyzeRotationPlan(bad);
+  assert.equal(resBad.ok, false);
+  assert.ok(resBad.warnings.some((w) => w.severity === "error" && w.bed === 1));
+  assert.equal(resBad.warnings.some((w) => w.bed === 2), false);
+  assert.ok(resBad.scorePct < 100);
+});
+

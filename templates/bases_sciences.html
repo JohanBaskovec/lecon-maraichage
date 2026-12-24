@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section science-page">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">Rappel de base • Zéro prérequis scientifique</p>
+      <h1>Bases de physique-chimie du jardinier</h1>
+      <p class="section-desc">
+        Ions, cations, anions, pH, humus, silice, glucose, amidon, cellulose, capillarité, osmose et pression en bars : tout ce qu'il faut comprendre en 10 minutes avec des images simples, sans aucun cours magistral.
+      </p>
+    </header>
+
+    <nav class="science-toc" aria-label="Accès rapide aux notions">
+      <a class="pill-btn" href="#ions-charges">1. Ions, cations &amp; anions</a>
+      <a class="pill-btn" href="#ph-sol">2. Le pH (acide / neutre / basique)</a>
+      <a class="pill-btn" href="#humus-compost">3. Matière organique, humus &amp; compost</a>
+      <a class="pill-btn" href="#roche-silice">4. Roche-mère, silice &amp; métaux lourds</a>
+      <a class="pill-btn" href="#molecules-plante">5. Glucose, amidon, cellulose &amp; lignine</a>
+      <a class="pill-btn" href="#physique-eau">6. Eau, capillarité, osmose &amp; pression</a>
+    </nav>
+
+    <figure class="diagram-plate">
+      <img src="{{ chimie_img_url }}" alt="Planche didactique aquarelle résumant les ions (cations positifs retenus par l'argile et l'humus, anions nitrates lessivés), l'échelle de pH de 0 à 14 et la transformation de la matière organique en humus stable" width="1344" height="756" loading="eager" decoding="async">
+      <figcaption>Planche A — L'essentiel de la chimie du sol en un coup d'œil : charges électriques, échelle de pH et formation de l'humus.</figcaption>
+    </figure>
+
+    <div class="science-grid">
+      <article class="science-card" id="ions-charges">
+        <span class="science-num">01</span>
+        <h2>Atomes, ions, charges électriques, cations &amp; anions</h2>
+        <p>
+          Toute matière (eau, roche, plante, air) est faite de minuscules briques appelées <strong>atomes</strong> (carbone <code>C</code>, oxygène <code>O</code>, hydrogène <code>H</code>, azote <code>N</code>, potassium <code>K</code>, calcium <code>Ca</code>…). Quand plusieurs atomes s'assemblent, ils forment une <strong>molécule</strong> (par exemple l'eau <code>H₂O</code> ou le gaz carbonique <code>CO₂</code>).
+        </p>
+        <p>
+          Dans l'eau du sol, les minéraux se dissolvent sous forme d'<strong>ions</strong> : ce sont des atomes (ou petits groupes d'atomes) qui portent une minuscule <strong>charge électrique</strong>, exactement comme les deux pôles d'un aimant :
+        </p>
+        <ul>
+          <li><strong>Cation (charge positive <code>+</code>)</strong> : comme le calcium (<code>Ca²⁺</code>), le potassium (<code>K⁺</code>), le magnésium (<code>Mg²⁺</code>) ou l'ammonium (<code>NH₄⁺</code>). Comme les feuillets d'argile et l'humus sont chargés <strong>négativement (−)</strong>, ils attirent et retiennent ces cations comme un aimant !</li>
+          <li><strong>Anion (charge négative <code>−</code>)</strong> : comme les <strong>nitrates (<code>NO₃⁻</code>)</strong>. Deux charges négatives se repoussent : les nitrates ne collent donc pas au sol et sont vite entraînés par la pluie vers les nappes (<strong>lessivage</strong>) si aucune racine ne les capte.</li>
+        </ul>
+        <a class="glossary-link" href="/cours/le-sol-vivant">Voir l'application dans le Chapitre 1.1 (Le sol vivant) →</a>
+      </article>
+
+      <article class="science-card" id="ph-sol">
+        <span class="science-num">02</span>
+        <h2>Le pH : acide, neutre ou basique (calcaire)</h2>
+        <p>
+          Le <strong>pH</strong> (potentiel Hydrogène) est simplement une note de <strong>0 à 14</strong> qui mesure l'acidité de l'eau du sol :
+        </p>
+        <ul>
+          <li><strong>pH &lt; 6 (acide)</strong> : comme le vinaigre ou la terre de bruyère. Trop acide, la vie bactérienne ralentit, le calcium et le phosphore deviennent difficiles à absorber, et certaines maladies (hernie du chou) prospèrent.</li>
+          <li><strong>pH 6,2 à 7,2 (neutre — zone idéale)</strong> : presque tous les minéraux (N, P, K, Ca, Mg, fer, bore…) restent dissous et directement disponibles pour les racines de vos légumes.</li>
+          <li><strong>pH &gt; 7,6 (basique / calcaire)</strong> : l'excès de <strong>calcaire actif</strong> bloque chimiquement le fer (feuilles jeunes qui jaunissent : <em>chlorose ferrique</em>) et le bore.</li>
+        </ul>
+        <p><strong>Le réflexe magique :</strong> l'humus du compost mûr agit comme une éponge tampon qui adoucit les deux extrêmes !</p>
+        <a class="glossary-link" href="/cours/rehabiliter-sols-difficiles">Approfondir sur les sols acides et calcaires (Ch. 12.3) →</a>
+      </article>
+
+      <article class="science-card" id="humus-compost">
+        <span class="science-num">03</span>
+        <h2>Matière organique, compost, compost tamisé &amp; humus</h2>
+        <p>On confond souvent ces quatre mots pourtant très simples :</p>
+        <ul>
+          <li><strong>Matière organique fraîche</strong> : tout ce qui a vécu et vient de mourir (épluchures, tontes, feuilles mortes, paille, racines mortes).</li>
+          <li><strong>Compost</strong> : matière organique transformée par les microbes, champignons et vers en un terreau noir, stable et parfumé au sous-bois (voir la recette complète aux <a href="/cours/tracer-une-planche">Ch. 3.1</a> et <a href="/cours/compostage-avance-brf-bokashi">Ch. 12.2</a>).</li>
+          <li><strong>Compost tamisé</strong> : compost mûr passé à travers une grille (maille 6 à 10 mm) pour retirer bâtons et cailloux ; très fin, il sert de couverture légère sur les semis délicats (carottes, laitues) ou de base de terreau.</li>
+          <li><strong>Humus</strong> : stade ultime et très stable de la décomposition dans le sol — de grosses molécules sombres qui ne pourrissent plus vite, retiennent 4 à 5 fois leur poids en eau, portent des charges négatives (aimant à minéraux) et se libèrent très lentement en nutriments (<strong>minéralisation</strong>).</li>
+        </ul>
+      </article>
+
+      <article class="science-card" id="roche-silice">
+        <span class="science-num">04</span>
+        <h2>Roche-mère, silice &amp; métaux lourds</h2>
+        <ul>
+          <li><strong>Roche-mère</strong> : la roche solide profonde (granite, calcaire, grès, schiste…) sur laquelle repose votre région. Au fil de milliers d'années, le gel, la pluie et les racines la fissurent et la réduisent en grains de <strong>sable, limon et argile</strong>.</li>
+          <li><strong>Silice (<code>SiO₂</code>)</strong> : le minéral principal du sable et du quartz. Chimiquement très stable (inerte), un grain de silice ne retient presque ni eau ni nutriments — d'où le besoin d'humus dans un sol sableux. À l'état dissous dans certaines plantes (prêle), la silice renforce en revanche la rigidité des parois cellulaires.</li>
+          <li><strong>Métaux lourds</strong> : éléments métalliques toxiques lorsqu'ils s'accumulent dans un sol contaminé par d'anciennes activités humaines (plomb des vieilles peintures/essence, cadmium, arsenic, mercure). Inodores et invisibles, ils imposent une analyse de sol en zone urbaine ou sur ancien remblai (voir <a href="/cours/rehabiliter-sols-difficiles">Ch. 12.3</a>).</li>
+        </ul>
+      </article>
+    </div>
+
+    <figure class="diagram-plate">
+      <img src="{{ physique_img_url }}" alt="Planche didactique aquarelle présentant la capillarité et l'osmose dans les racines, les molécules végétales (glucose, amidon, cellulose et lignine), et les repères physiques d'arrosage (1 mm = 1 L/m², 10 m = 1 bar, ETP d'été)" width="1344" height="756" loading="lazy" decoding="async">
+      <figcaption>Planche B — Physique de l'eau, molécules de la plante et repères chiffrés d'arrosage (1 mm = 1 L/m²).</figcaption>
+    </figure>
+
+    <div class="science-grid">
+      <article class="science-card" id="molecules-plante">
+        <span class="science-num">05</span>
+        <h2>Glucose, amidon, cellulose &amp; lignine : les 4 matériaux de la plante</h2>
+        <p>
+          Grâce au soleil, à l'eau et au <code>CO₂</code> de l'air (<strong>photosynthèse</strong>), la plante fabrique une seule brique de base : un sucre simple appelé <strong>glucose</strong>. Ensuite, comme avec des Lego, elle l'assemble de trois façons différentes :
+        </p>
+        <ul>
+          <li><strong>Glucose</strong> : le carburant immédiat qui circule dans la sève élaborée (et donne leur goût sucré aux tomates, pois et carottes d'hiver !).</li>
+          <li><strong>Amidon</strong> : des centaines de molécules de glucose rangées en « garde-manger » compact dans les <strong>graines</strong> (haricot, pois) et les <strong>tubercules</strong> (pomme de terre, patate douce) pour nourrir la future pousse dans le noir.</li>
+          <li><strong>Cellulose</strong> : des fils microscopiques très résistants (les « fibres » des légumes, du coton et du papier !) qui forment la charpente souple de chaque cellule végétale.</li>
+          <li><strong>Lignine</strong> : la « résine » encore plus dure qui rigidifie le bois des branches et des troncs (très longue à digérer, spécialité des champignons du sol sur le BRF).</li>
+        </ul>
+        <a class="glossary-link" href="/cours/comment-pousse-une-plante">Voir le Chapitre 1.2 (Comment pousse une plante) →</a>
+      </article>
+
+      <article class="science-card" id="physique-eau">
+        <span class="science-num">06</span>
+        <h2>Eau, capillarité, osmose, pression (bars) &amp; aérobiose</h2>
+        <ul>
+          <li><strong>Capillarité</strong> : capacité de l'eau à grimper ou se répartir toute seule dans les minuscules pores d'un sol grumeleux (comme le café qui monte dans un morceau de sucre).</li>
+          <li><strong>Osmose</strong> : l'eau traverse naturellement la membrane des racines depuis le milieu le moins salé (sol humide) vers le plus concentré (intérieur de la racine). Si le sol est sur-salé (excès d'engrais ou serre jamais lessivée), l'osmose s'inverse et la racine « brûle » !</li>
+          <li><strong>Pression et pluviométrie</strong> : retenez deux conversions qui servent toute la vie au potager : <strong>1 mm de pluie = 1 litre d'eau par m²</strong>, et <strong>10 mètres de hauteur d'eau = 1 bar</strong> de pression (une gaine T-Tape fonctionne à 0,8–1 bar ; un robinet domestique est autour de 3–4 bars).</li>
+          <li><strong>Aérobiose vs anaérobiose</strong> : <em>aérobie</em> = avec oxygène (indispensable aux racines, aux vers de terre et à un compost qui sent bon) ; <em>anaérobie</em> = sans oxygène (asphyxie dans un sol noyé, mais utile et recherché dans un bocal de lactofermentation ou de bokashi !).</li>
+        </ul>
+        <a class="glossary-link" href="/glossaire">Explorer les 140+ définitions du Glossaire →</a>
+      </article>
+    </div>
+  </div>
+</section>
+{% endblock %}

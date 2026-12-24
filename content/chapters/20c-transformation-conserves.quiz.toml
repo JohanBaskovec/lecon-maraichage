@@ -1,0 +1,64 @@
+title = "Contrôle du chapitre 20.3 — Transformation & conservation complète"
+intro = "Cinq questions vitales sur la règle du pH 4,6 anti-botulisme, le séchage solaire, le blanchiment et les pickles."
+
+[[questions]]
+id = "con-q1"
+kind = "choice"
+image = "schema-conserves-securite.webp"
+prompt = "Pourquoi ne doit-on PAS stériliser uniquement au bain-marie (100 °C) des bocaux de haricots verts, petits pois, carottes ou ratatouille maison ?"
+options = [
+  "Parce que les bocaux en verre fondent à 100 °C.",
+  "Parce que ces légumes sont peu acides (pH > 4,6) : les spores de Clostridium botulinum résistent à 100 °C et peuvent fabriquer la toxine botulique en bocal sans air ! Seul un autoclave sous pression à 116–121 °C détruit ces spores.",
+  "Parce que le bain-marie rend les haricots fluos.",
+  "Parce que les haricots verts ont un pH de 2,0."
+]
+correct_index = 1
+explanation = "La ligne rouge du pH 4,6 est absolue : au-dessus de 4,6, seul l'autoclave sous pression (116–121 °C) est sûr en conserve appertisée — sinon on choisit la congélation blanchie, le séchage ou la lacto-fermentation !"
+
+[[questions]]
+id = "con-q2"
+kind = "choice"
+image = "schema-conserves-securite.webp"
+prompt = "Pourquoi les tomates en coulis maison (surtout des variétés anciennes douces) bénéficient-elles d'un ajout de jus de citron (1 c. à soupe par bocal de 500 mL) avant un bain-marie à 100 °C ?"
+options = [
+  "Pour épaissir la sauce en gelée.",
+  "Parce que certaines tomates anciennes très mûres montent autour de pH 4,6–4,8 : le citron abaisse sûrement le pH sous 4,3, garantissant l'inactivation totale du risque botulique au bain-marie.",
+  "Pour augmenter le pH vers 8.",
+  "Pour accélérer la fermentation alcoolique."
+]
+correct_index = 1
+explanation = "Acidifier légèrement le coulis de tomates maison avec 1 c. à soupe de jus de citron (ou 1/4 c. à café d'acide citrique) par pot de 500 mL le place dans la zone 100 % sûre du bain-marie !"
+
+[[questions]]
+id = "con-q3"
+kind = "choice"
+image = "conserves-sterilisation-sechage.webp"
+prompt = "Pourquoi faut-il impérativement blanchir 2 à 4 minutes puis glacer les haricots verts, petits pois et brocolis avant de les congeler ?"
+options = [
+  "Pour faire fondre la cellulose.",
+  "Pour désactiver les enzymes naturelles qui continueraient sinon à dégrader couleur, texture et saveur même à −18 °C.",
+  "Pour les rendre plus salés.",
+  "Pour tuer les spores de botulisme."
+]
+correct_index = 1
+explanation = "Le blanchiment rapide suivi du bain d'eau glacée désactive les enzymes responsables du goût de foin et fixe le vert vif pour 10 à 12 mois au congélateur."
+
+[[questions]]
+id = "con-q4"
+kind = "choice"
+prompt = "Quel est l'avantage d'un séchoir solaire indirect (capteur d'air chaud + claies à l'ombre ventilée à 45–55 °C) par rapport au séchage direct posé en plein soleil ?"
+options = [
+  "Il cuit les légumes à 150 °C.",
+  "Il protège les légumes et aromatiques des UV directs (préservant vitamines, huiles essentielles et couleurs) tout en créant un flux d'air chaud régulier sans insectes.",
+  "Il rajoute de l'humidité dans les tomates.",
+  "Il fonctionne uniquement la nuit."
+]
+correct_index = 1
+explanation = "Sécher à l'ombre dans un courant d'air réchauffé par un capteur solaire donne des herbes parfumées et des légumes colorés bien mieux conservés qu'en plein UV !"
+
+[[questions]]
+id = "con-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Si un bocal de conserve maison présente un couvercle bombé ou ne fait pas « plop » à l'ouverture, on peut quand même goûter une petite cuillère pour vérifier s'il est bon."
+answer = false
+explanation = "Faux, JAMAIS ! La toxine botulique n'a parfois ni odeur ni goût et une infime quantité est dangereuse : tout bocal au vide rompu, bombé ou suspect se jette immédiatement sans jamais goûter !"

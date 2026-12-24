@@ -1,0 +1,57 @@
+Un maraîcher professionnel passe à peine 10 % de son temps en pépinière… mais **50 % de la réussite de toute sa saison** s'y joue ! Un plant trapu, à racines blanches non enroulées et parfaitement endurci reprend en 48 heures au champ et devance maladies et adventices. À l'inverse, un plant étiolé (« filé ») par manque de lumière ou étouffé dans un godet trop petit végète trois semaines avant même de démarrer. Ce chapitre détaille les techniques des pépiniéristes bio : **chaleur par le bas**, **lumière mesurée (DLI)**, **plaques alvéolées vs mottes pressées**, **fertigation douce** et **lutte contre les moucherons du terreau (sciarides)**.
+
+## 1. Température de germination : la table chauffante à sonde (et l'erreur du radiateur)
+
+Les graines ne germent pas grâce à la température de l'air du salon : elles germent grâce à la **température du terreau** au contact direct de leur enveloppe ! Or, sur un rebord de fenêtre en mars, l'air peut être à 20 °C tandis que le terreau humide reste glacé à 13 °C par évaporation.
+
+- **La règle d'or** : chauffer **par le bas uniquement pendant la phase de germination**, puis **couper ou baisser aussitôt dès la levée** ! Garder 24 °C après la sortie des cotylédons alors que la lumière de mars est encore faible fait littéralement exploser la tige en longueur (le plant « file » et se couche).
+- **L'installation pro accessible (table de multiplication)** : un cadre bois isolé dessous par 4 cm de polystyrène ou liège, un lit de **4 cm de sable fin** renfermant un **câble chauffant horticole** (ou une nappe chauffante étanche) piloté par un **thermostat à sonde plantée dans le terreau**. Le sable répartit uniformément la chaleur sans points brûlants.
+
+| Famille / Espèce | Température idéale de germination (terreau) | Température optimale **après levée** (jour / nuit) | Durée en pépinière avant plantation |
+| --- | --- | --- | --- |
+| **Aubergine, poivron, piment, basilic** | **26–28 °C** (en dessous de 20 °C : 3 semaines ou pourriture !) | 20–22 °C / 16 °C | 7 à 9 semaines |
+| **Tomate, melon, concombre, courge** | **22–25 °C** | 18–20 °C / 14 °C | Tomate : 6–7 sem. ; Cucurbitacées : **3–4 sem. max** ! |
+| **Laitue, chicorée, oignon, poireau, persil, céleri** | **16–20 °C** *(attention : la laitue bloque au-dessus de 25 °C !)* | 14–18 °C / 8–10 °C | Salade : 4 sem. ; Poireau/oignon : 8–10 sem. |
+| **Choux, betterave, blette, fenouil** | **18–22 °C** | 15–18 °C / 8–10 °C | 4 à 6 semaines |
+
+{{schema:pepiniere-pro}}
+
+## 2. Comprendre la lumière en pépinière : spectre, PPFD et DLI (sans prise de tête !)
+
+Pourquoi tant de semis réussis sur une table de cuisine en février deviennent-ils de longs fils blancs fragiles ? À cause de la **dose quotidienne de lumière photosynthétique**.
+
+Deux unités simples permettent de ne plus jamais rater son éclairage artificiel (utile en février–mars si vous n'avez pas de serre lumineuse) :
+1. **Le PPFD** (*Photosynthetic Photon Flux Density*, exprimé en **µmol/m²/s**) : c'est la « puissance utile » de la lumière qui tombe sur vos feuilles à chaque seconde — autrement dit, le **débit du robinet de photons** que la chlorophylle sait absorber (longueurs d'onde 400–700 nm, soit la lumière visible blanche). Attention : les **lux** mesurent ce que l'œil humain voit, pas ce que la plante mange, même si pour une **LED blanche neutre 4 000–5 000 K** on peut estimer grossièrement `1 000 lux ≈ 15 µmol/m²/s`.
+2. **Le DLI** (*Daily Light Integral*, exprimé en **mol/m²/jour**) : c'est la **quantité totale de lumière reçue sur toute la journée** (= le débit PPFD × le nombre d'heures d'éclairage). Imaginez un seau d'eau à remplir chaque jour :
+   - Des jeunes plants vigoureux (tomates, choux, salades) ont besoin d'un **DLI minimal de 10 à 14 mol/m²/jour**.
+   - **Calcul express** : avec une barre LED horticole blanche neutre placée à **20–25 cm au-dessus des feuilles** délivrant **220 µmol/m²/s**, un éclairage de **14 à 16 heures/jour** fournit `220 × 15 × 3 600 / 1 000 000 = 11,9 mol/m²/j` → des plants trapus, vert foncé, tiges épaisses !
+   - **Jamais 24 h/24 !** Les tomates et solanacées ont impérativement besoin d'au moins **6 à 8 heures de nuit noire** pour transporter leurs sucres vers les racines (un éclairage continu provoque des taches jaunes foliaires).
+   - **La loi du carré inverse (l'erreur classique)** : si vous éloignez votre lampe LED de 20 cm à 60 cm (×3), la lumière reçue par le plant n'est pas divisée par 3… elle est divisée par **9** ! Gardez toujours vos barres LED suspendues par chaînette à **15–25 cm** de la cime des feuilles et remontez-les chaque semaine.
+
+{{figure:pepiniere-pro-led-plaques.webp|Planche 1 — Banc de pépinière maraîchère : mottes pressées de laitues et plaques alvéolées de poireaux et tomates posées sur table chauffante garnie de sable fin, sous rampe LED blanc neutre suspendue à bonne distance.|Illustration aquarelle d'un banc de pépinière professionnel avec mottes pressées, plaques alvéolées et rampe LED}}
+
+## 3. Plaques alvéolées, mottes pressées ou godets : quel contenant choisir ?
+
+Chaque contenant possède un rôle précis en pépinière (voir aussi [Chapitre 4.2](/cours/semis-en-godets)) :
+
+| Contenant | Avantages clés | Limites & vigilance | Cultures idéales |
+| --- | --- | --- | --- |
+| **Mottes pressées (mini-mottes 4 × 4 cm ou 5 × 5 cm)** | **Zéro plastique**, **cernage aérien** parfait (les racines s'arrêtent net au contact de l'air entre deux mottes et se ramifient en chevelu dense — zéro chignon !), reprise fulgurante au champ. | Exige un **terreau spécifique fibreux riche en fibres longues** (tourbe ou fibre de coco/bois bien mouillée à 80 %) et un arrosage en pluie fine fréquent car les bords sèchent vite. | Salades, betteraves, blettes, choux, oignons/poireaux en touffes, fenouil, épinards. |
+| **Plaques alvéolées rigides (77, 104 ou 150 trous, rainurées)** | Gain de place énorme (150 plants sur 30 × 50 cm !), manutention éclair, alvéoles à parois striées verticalement guidant les racines vers le bas. | Volume de terreau réduit : ne jamais laisser traîner le plant plus de 4–5 semaines sinon il jaunit (faim d'azote) et s'enroule. | Séries rapides de salades, choux, oignons en mini-mottes, semis de tomates avant repiquage. |
+| **Godets carrés profonds (7 × 7 ou 9 × 9 cm, anti-chignon)** | Grand volume de réserve (400–600 mL) permettant d'élever un plant robuste pendant 6–8 semaines jusqu'aux saints de glace. | Évitez les godets ronds à parois lisses trop petits où la racine tourne en spirale (**chignon racinaire** qui étrangle le plant même après plantation !). | Tomates, aubergines, poivrons, courges, melons, concombres, plants greffés. |
+
+## 4. Substrat, arrosage par sub-irrigation et fertigation douce
+
+- **Deux terreaux distincts** : utilisez un **terreau de semis fin et pauvre** (faible conductivité électrique — peu de sels minéraux — pour ne pas brûler les toutes premières radicelles par [osmose](/bases-sciences)) pour la germination, puis un **terreau de rempotage plus riche** (avec 20–30 % de compost mûr tamisé ou lombricompost) dès le passage en godet.
+- **L'arrosage par le bas (sub-irrigation)** : plonger le fond de la plaque 10 minutes dans un bac contenant 2 cm d'eau tiède (18 °C) puis laisser bien égoutter mouille tout le bloc par capillarité sans coucher les jeunes pousses ni détremper la surface (ce qui stoppe net la **fonte des semis** — champignon *Pythium* qui pince le collet !).
+- **Fertigation bio si les cotylédons jaunissent** : au bout de 4 semaines en petite alvéole, les réserves s'épuisent. Un arrosage hebdomadaire au **purin d'ortie filtré dilué à 5 %** (ou engrais organique liquide autorisé en AB type vinasse/algues à 2 mL/L) redonne immédiatement un vert soutenu.
+- **Le brossage mécanique (thigmomorphogenèse)** : passer doucement la main ou un tube léger sur la cime des jeunes tomates 15 fois chaque matin (ou faire souffler un petit ventilateur oscillant 15 min/heure) simule le vent ! En réaction à ce contact mécanique (**thigmomorphogenèse**), la plante fabrique de la lignine et de l'éthylène qui épaississent sa tige de **+30 %** et la rendent trapue !
+
+## 5. Éradiquer les sciarides (mouches du terreau) sans chimie
+
+Ces minuscules moucherons noirs de 2–3 mm qui volettent autour des semis ne sont pas anodins : leurs **larves blanches translucides à tête noire** vivent dans le terreau détrempé et grignotent les fines radicelles des jeunes plants jusqu'à les tuer !
+1. **Assécher la surface entre deux arrosages** : les sciarides ne pondent que dans un terreau constamment humide en surface — privilégiez la **sub-irrigation** et saupoudrez **3 mm de vermiculite, perlite ou sable de rivière lavé sec** sur le dessus des pots (barrière sèche impossible à traverser pour les femelles !).
+2. **Pièges englués jaunes** au ras des plaques pour capturer les adultes dès le premier jour (uniquement en pépinière intérieure/serre fermée — jamais dehors où ils piègeraient les auxiliaires !).
+3. **Arme biologique imparable en cas d'invasion** : un arrosage aux **nématodes auxiliaires *Steinernema feltiae*** (vers microscopiques totalement inoffensifs pour plantes, humains et vers de terre, qui parasitent 95 % des larves de sciarides en 48 h dans un terreau à 15–22 °C) ou au ***Bacillus thuringiensis* var. *israelensis* (Bti)** !
+
+{{widget:atelier-pepiniere-pro|Calculateur de pépinière pro : volume de terreau, températures et DLI LED}}

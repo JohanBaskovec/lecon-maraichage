@@ -2,6 +2,10 @@ Si vous n'avez jamais touché de terre ni semé une seule graine, vous partez av
 
 Une poignée de terre saine contient plus d'êtres vivants que d'humains sur la planète : bactéries, champignons microscopiques, petits insectes décomposeurs et vers de terre. En maraîchage bio manuel, votre métier n'est pas de « nourrir la plante » avec des granulés chimiques — votre métier est de **nourrir et protéger la vie du sol**, qui se charge ensuite de nourrir vos légumes.
 
+:::retenir Repères de sciences & lexique interactif
+Dans tout le cours, chaque mot scientifique souligné en pointillés s'ouvre d'un simple clic (ou d'une tape sur mobile) avec sa définition claire. Si certains mots de chimie ou de physique (ion, cation, pH, silice, cellulose…) vous paraissent lointains, consultez à tout moment notre guide illustré [Bases de physique-chimie du jardinier](/bases-sciences) !
+:::
+
 {{figure:sol-vivant-coupe.webp|Planche 1 — Coupe d'un sol vivant paillé : sous le paillis de paille dorée, racines fibreuses de laitue, racine pivotante de carotte, galeries de vers de terre et filaments de mycélium coopèrent en permanence.|Illustration aquarelle en coupe d'un sol vivant avec une laitue, une carotte orange, du paillis de paille, des vers de terre et du mycélium}}
 
 ## Qu'y a-t-il vraiment dans une poignée de terre ?
@@ -11,7 +15,7 @@ Un sol fertile est un équilibre subtil entre quatre éléments. Si l'on observa
 - **45 % de matière minérale** : de minuscules morceaux de roche réduits au fil des millénaires en trois tailles différentes — le **sable** (grossier), le **limon** (fin) et l'**argile** (microscopique).
 - **25 % d'air** : indispensable ! Les racines et la majorité des micro-organismes utiles ont besoin de respirer. Un sol tassé ou noyé s'asphyxie vite.
 - **25 % d'eau** : retenue comme dans une éponge à l'intérieur des petits grumeaux de terre.
-- **5 % de matière organique et d'humus** : feuilles mortes, racines décomposées, compost… C'est un petit pourcentage en volume, mais c'est le véritable moteur de la fertilité.
+- **5 % de matière organique et d'humus** : des débris végétaux (feuilles mortes, racines mortes, **compost** — c'est-à-dire des déchets végétaux décomposés en terreau noir et stable, dont nous verrons la fabrication complète aux [chapitres 3.1](/cours/tracer-une-planche) et [12.2](/cours/compostage-avance-brf-bokashi)) lentement transformés par la vie du sol en **humus** (une matière sombre, stable et souple capable de retenir 4 à 5 fois son poids en eau et de stocker les minéraux). C'est un petit pourcentage en volume, mais c'est le véritable moteur de la fertilité.
 
 :::retenir L'image de l'éponge
 Un bon sol maraîcher ressemble à du **couscous sombre et humide**, ou à une éponge souple. Quand il pleut fort, l'eau pénètre sans former de flaques ; quand le soleil tape, l'éponge garde la fraîcheur plusieurs jours pour les racines.
@@ -27,7 +31,7 @@ Avant d'acheter du compost ou de décider comment arroser, il faut connaître la
 | **Limon** | 0,002 à 0,05 mm | Doux, soyeux comme de la farine humide | Très fertile et agréable à travailler | Forme une croûte dure en surface (« battance ») s'il reste nu sous la pluie |
 | **Argile** | < 0,002 mm | Collant, plastique, forme un boudin qu'on peut plier en anneau | Retient remarquablement bien l'eau et les éléments nutritifs | Lourd, collant quand il est mouillé, dur comme du béton quand il sèche |
 
-Le sol idéal pour le maraîchage s'appelle un **sol limono-sableux** ou **franc** : un mélange équilibré des trois, enrichi en humus. Mais rassurez-vous : **aucun sol n'est perdu**. Qu'il soit trop sableux ou très argileux, des apports réguliers de matière organique (compost mûr et paillage) corrigent les deux extrêmes en liant le sable et en allégeant l'argile.
+Le sol idéal pour le maraîchage s'appelle un **sol limono-sableux** ou **franc** : un mélange équilibré des trois, enrichi en humus. Mais rassurez-vous : **aucun sol n'est perdu**. Qu'il soit trop sableux ou très argileux, des apports réguliers de matière organique (compost mûr et paillage) corrigent les deux extrêmes en liant le sable et en allégeant l'argile (nous approfondirons la réhabilitation des terrains extrêmes au [chapitre 12.3](/cours/rehabiliter-sols-difficiles)).
 
 {{figure:croute-vs-grumeaux.webp|Planche 2 — Effet de la pluie sur deux structures opposées : à gauche, un sol limoneux nu tassé forme une croûte de battance imperméable où l'eau stagne ; à droite, une terre riche en humus protégée par un paillis boit instantanément la pluie jusqu'aux racines.|Comparaison aquarelle en coupe d'une croûte de battance fissurée avec flaques et d'un sol vivant grumeleux paillé}}
 
@@ -56,24 +60,31 @@ Essayez l'atelier interactif ci-dessous pour apprendre à interpréter n'importe
 
 Dès que votre bocal révèle une texture marquée, adaptez vos gestes dès la première saison :
 
-- **Si votre sol est très argileux (lourd, collant)** : aérer à la grelinette à l'**automne avant les gelées** afin que le gel fragmente naturellement les mottes durant l'hiver ; former des **planches légèrement surélevées** (10 à 15 cm) pour faciliter le drainage ; **ne jamais poser un pied ni un outil sur terre mouillée** ; recouvrir vos sillons de semis fins (carottes, laitues) d'un léger voile de **compost tamisé** pour éviter la croûte dure.
+- **Si votre sol est très argileux (lourd, collant)** : aérer à la grelinette à l'**automne avant les gelées** afin que le gel fragmente naturellement les mottes durant l'hiver ; former des **planches légèrement surélevées** (10 à 15 cm) pour faciliter le drainage ; **ne jamais poser un pied ni un outil sur terre mouillée** ; recouvrir vos sillons de semis fins (carottes, laitues) d'un léger voile de **compost tamisé** (un compost bien mûr passé à travers une grille fine pour retirer bâtons et cailloux, afin que la croûte ne durcisse pas sur les jeunes pousses).
 - **Si votre sol est très sableux (léger, filtrant)** : **fractionner les apports de compost** en plusieurs petites doses dans l'année (car la matière organique s'y minéralise vite) ; faire d'un **paillage épais et permanent** votre priorité absolue ; arroser **plus fréquemment par quantités plus modestes** pour ne pas lessiver l'eau sous les racines.
 
 ## Les minéraux de la Terre et le « garde-manger » du sol
 
-D'où viennent les éléments minéraux qui nourrissent nos légumes ? De la lente dégradation de la **roche-mère** (granite, calcaire, schiste…) sous l'effet de la pluie, du gel, des racines et des acides sécrétés par les micro-organismes, complétée par le recyclage permanent des plantes mortes.
+D'où viennent les éléments minéraux qui nourrissent nos légumes ? De la lente dégradation de la **roche-mère** — c'est-à-dire la couche de roche solide profonde présente sous votre terrain (granite, calcaire, schiste, grès…) — qui s'effrite au fil des millénaires sous l'effet de la pluie, du gel, des racines et des acides sécrétés par les micro-organismes, complétée par le recyclage permanent des plantes mortes.
 
-Mais un sable pur, même riche en grains de quartz (silice), laisse tout filer dès la première averse. Pour que les nutriments restent disponibles pour les racines au lieu d'être lessivés dans la nappe phréatique, le sol a inventé une merveille de chimie naturelle : le **complexe argilo-humique (CAH)**.
+{{figure:roche-mere-formation-sol.webp|Planche 4 — Naissance d'un sol vivant : au fond, la roche-mère solide se fracture peu à peu en cailloux, sable, limon et argile ; en surface, les feuilles mortes, la paille et les vers de terre bâtissent au fil du temps l'horizon sombre d'humus fertile où plongent les racines.|Illustration aquarelle en coupe géologique montrant la transition de la roche-mère fracturée au sol vivant riche en humus et légumes}}
 
-Les feuillets microscopiques d'**argile** et les molécules d'**humus** portent tous deux une charge électrique **négative (−)**. Reliés entre eux par des ions **calcium (Ca²⁺)** chargés positivement qui servent de « ponts », ils forment des grumeaux stables capables d'aimanter et de stocker les ions nutritifs chargés **positivement (cations)** : l'**ammonium (NH₄⁺)**, le **potassium (K⁺)**, le **calcium (Ca²⁺)** et le **magnésium (Mg²⁺)**.
+Mais un sable pur, fait presque uniquement de grains de quartz (de la **silice**, un minéral dur et chimiquement inerte, le même qui sert à fabriquer le verre), laisse filer l'eau et les nutriments dès la première averse. Pour que les nutriments restent à portée des racines au lieu d'être entraînés en profondeur, le sol a inventé une merveille de chimie naturelle : le **complexe argilo-humique (CAH)** *(pour un rappel très visuel sur les atomes et charges électriques, voir [Bases de physique-chimie](/bases-sciences))*.
 
-En revanche, les **nitrates (NO₃⁻)** portent une charge **négative (−)** : repoussés par le complexe argilo-humique comme deux pôles identiques d'aimants, ils restent libres dans l'eau du sol et sont très facilement **lessivés** par les pluies d'hiver sur une terre laissée nue — voilà pourquoi nous couvrirons toujours les planches d'engrais verts au [chapitre 5.1](/cours/grandes-familles-legumes) ! Quant aux **phosphates**, également chargés négativement, ils sont retenus de façon indirecte grâce à des ponts de calcium ou d'oxydes de fer.
+Dans l'eau du sol, les nutriments minéraux sont dissous sous forme d'**ions** : ce sont des atomes qui portent une minuscule **charge électrique** positive (`+`) ou négative (`−`), exactement comme les deux pôles d'un aimant (deux charges opposées s'attirent ; deux charges identiques se repoussent) :
+
+- On appelle **cation** un ion chargé **positivement (`+`)** : c'est le cas du **calcium (`Ca²⁺`)**, du **potassium (`K⁺`)**, du **magnésium (`Mg²⁺`)** et de l'**ammonium (`NH₄⁺`)**.
+- On appelle **anion** un ion chargé **négativement (`−`)** : c'est le cas des **nitrates (`NO₃⁻`)** et des **phosphates**.
+
+Or, les feuillets microscopiques d'**argile** et les molécules d'**humus** portent tous deux une charge électrique **négative (`−`)**. Reliés entre eux par des ions **calcium (`Ca²⁺`)** qui servent de « ponts », ils forment des grumeaux stables capables d'aimanter et de retenir les **cations (`+`)** à portée des poils absorbants des racines !
+
+En revanche, les **nitrates (`NO₃⁻`)** étant des **anions (`−`)**, ils sont repoussés par le complexe argilo-humique comme deux pôles identiques d'aimants : ils restent libres dans l'eau du sol et sont très facilement **lessivés** (entraînés hors de portée des racines) par les pluies d'hiver sur une terre laissée nue — voilà pourquoi nous couvrirons toujours les planches d'engrais verts aux [chapitres 5.1](/cours/grandes-familles-legumes) et [12.1](/cours/engrais-verts-couverts-vegetaux) ! Quant aux **phosphates**, également négatifs, ils sont retenus de façon indirecte grâce à des ponts de calcium ou d'oxydes de fer.
 
 Les plantes puisent ainsi trois grandes familles de minéraux :
 
-- **Macro-éléments majeurs** : l'**azote** (absorbé sous forme d'ammonium NH₄⁺ ou de nitrates NO₃⁻), le **phosphore** (P) et le **potassium** (K⁺) — le fameux trio **N-P-K**.
-- **Éléments secondaires** : le **calcium** (Ca²⁺), le **magnésium** (Mg²⁺, au cœur de la molécule de chlorophylle) et le **soufre** (S).
-- **Oligo-éléments** : **fer** (Fe), **bore** (B), **zinc** (Zn), **manganèse** (Mn)… nécessaires en quantités minuscules mais indispensables au bon fonctionnement des enzymes végétales.
+- **Macro-éléments majeurs** : l'**azote** (absorbé sous forme d'ammonium `NH₄⁺` ou de nitrates `NO₃⁻`), le **phosphore** (`P`) et le **potassium** (`K⁺`) — le fameux trio **N-P-K**.
+- **Éléments secondaires** : le **calcium** (`Ca²⁺`), le **magnésium** (`Mg²⁺`, au cœur de la molécule de chlorophylle) et le **soufre** (`S`).
+- **Oligo-éléments** : **fer** (`Fe`), **bore** (`B`), **zinc** (`Zn`), **manganèse** (`Mn`)… nécessaires en quantités minuscules mais indispensables au bon fonctionnement des enzymes végétales.
 
 {{svg:complexe-argilo-humique}}
 
@@ -83,9 +94,9 @@ Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 �
 
 ### Estimer son pH à la maison (et quand faire analyser en laboratoire)
 
-- **Le test du vinaigre blanc** : versez une cuillère à soupe de vinaigre blanc sur une petite poignée de terre humide. Si cela mousse nettement (effervescence de CO₂), votre sol est riche en **calcaire actif** (pH souvent supérieur à 7,5).
+- **Le test du vinaigre blanc** : versez une cuillère à soupe de vinaigre blanc sur une petite poignée de terre humide. Si cela mousse nettement (effervescence de `CO₂`), votre sol est riche en **calcaire actif** (pH souvent supérieur à 7,5).
 - **Les bandelettes ou kits colorimétriques (~5 €)** : disponibles en jardinerie ou pharmacie, ils permettent de mesurer un mélange de terre et d'eau de pluie (ou déminéralisée) à 0,5 unité près.
-- **L'analyse en laboratoire (indispensable en ville)** : si vous jardinez en zone urbaine, périurbaine ou sur un ancien terrain remblayé, une analyse dédiée vaut largement son coût pour vérifier l'absence de **métaux lourds** (plomb, cadmium, arsenic) avant de consommer vos légumes-racines et légumes-feuilles.
+- **L'analyse en laboratoire (indispensable en ville)** : si vous jardinez en zone urbaine, périurbaine ou sur un ancien terrain remblayé, une analyse dédiée vaut largement son coût pour vérifier l'absence de **métaux lourds** — des éléments métalliques toxiques issus d'anciennes pollutions humaines (plomb d'anciennes peintures ou essences, cadmium, arsenic, mercure) qui peuvent s'accumuler dans le sol et passer dans les légumes-racines et légumes-feuilles (voir le protocole complet de précaution au [chapitre 12.3](/cours/rehabiliter-sols-difficiles)).
 
 ## Les ingénieurs souterrains : vers de terre et mycorhizes
 

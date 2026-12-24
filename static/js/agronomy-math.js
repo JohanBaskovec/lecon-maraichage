@@ -436,3 +436,114 @@ export function buildCalendarIcs(months, crops, climate, year = new Date().getFu
   lines.push("END:VCALENDAR", "");
   return lines.join("\r\n");
 }
+
+/**
+ * Pure 4-year crop rotation analyzer used by the interactive visual plot planner in `/carnet`.
+ * Families follow the classic 4-year market-garden rotation:
+ * - "solanacees" / "cucurbitacees" (gourmands / fruits)
+ * - "brassicacees" / "feuilles" (feuilles & choux)
+ * - "racines" / "alliacees" (racines & bulbes)
+ * - "legumineuses" (engrais verts & fixateurs d'azote)
+ * - "vivaces" (bordure permanente hors rotation)
+ */
+export const ROTATION_GROUPS = [
+  { id: "gourmands", label: "Fruits gourmands (Solanacées / Cucurbitacées)", short: "Fruits / Solanacées", color: "#c95d3c", examples: "Tomate, courgette, courge, aubergine, poivron, melon" },
+  { id: "feuilles", label: "Feuilles & Choux (Brassicacées / Astéracées)", short: "Feuilles & Choux", color: "#3d7a4a", examples: "Choux, laitues, épinards, blettes, chicorées, mâche" },
+  { id: "racines", label: "Racines & Bulbes (Apiacées / Alliacées)", short: "Racines & Bulbes", color: "#c58b2a", examples: "Carotte, betterave, poireau, oignon, ail, panais, radis" },
+  { id: "legumineuses", label: "Légumineuses & Engrais verts (Fabacées)", short: "Légumineuses", color: "#4e6fa8", examples: "Haricot, petit pois, fève, pois chiche, trèfle, vesce" },
+  { id: "vivaces", label: "Vivaces permanentes (hors rotation)", short: "Vivaces fixes", color: "#7a5b8d", examples: "Asperge, artichaut, fraisier, rhubarbe, aromatiques" },
+];
+
+export function buildDefaultRotationGrid(bedCount = 4) {
+  const n = Math.max(1, Math.min(20, Number(bedCount) || 4));
+  const cycle = ["gourmands", "feuilles", "racines", "legumineuses"];
+  const grid = [];
+  for (let b = 0; b < n; b++) {
+    const row = [];
+    for (let y = 0; y < 4; y++) {
+      row.push(cycle[(b + y) % 4]);
+    }
+    grid.push(row);
+  }
+  return grid;
+}
+
+export function analyzeRotationPlan(grid) {
+  const warnings = [];
+  let totalChecks = 0;
+  let cleanTransitions = 0;
+  const rows = Array.isArray(grid) ? grid : [];
+
+  rows.forEach((years, bedIdx) => {
+    if (!Array.isArray(years)) return;
+    const bedNum = bedIdx + 1;
+
+    // If bed is designated permanent perennials all 4 years, no rotation conflict
+    const isAllVivaces = years.length === 4 && years.every((g) => g === "vivaces");
+    if (isAllVivaces) return;
+
+    for (let y = 0; y < years.length; y++) {
+      const cur = years[y];
+      if (!cur) continue;
+
+      if (cur === "vivaces" && !isAllVivaces) {
+        warnings.push({
+          bed: bedNum,
+          year: y + 1,
+          severity: "warn",
+          message: `Planche ${bedNum} (An ${y + 1}) : les vivaces s'installent sur une planche permanente dédiée sur les 4 ans, hors rotation annuelle.`,
+        });
+      }
+
+      if (y > 0 && years[y - 1]) {
+        totalChecks += 1;
+        const prev = years[y - 1];
+        if (prev === cur && cur !== "vivaces") {
+          warnings.push({
+            bed: bedNum,
+            year: y + 1,
+            severity: "error",
+            message: `Planche ${bedNum} (An ${y} → An ${y + 1}) : répétition immédiate du même groupe (${cur}) — risque accru de maladies telluriques et d'épuisement ciblé.`,
+          });
+        } else {
+          cleanTransitions += 1;
+        }
+      }
+    }
+
+    // Check if heavy feeders ("gourmands") appear more than once in 4 years on the same bed
+    const gourmandYears = years
+      .map((g, i) => (g === "gourmands" ? i + 1 : null))
+      .filter((v) => v !== null);
+    if (gourmandYears.length > 1) {
+      for (let i = 1; i < gourmandYears.length; i++) {
+        if (gourmandYears[i] - gourmandYears[i - 1] < 3) {
+          warnings.push({
+            bed: bedNum,
+            year: gourmandYears[i],
+            severity: "warn",
+            message: `Planche ${bedNum} (An ${gourmandYears[i - 1]} & An ${gourmandYears[i]}) : retour des Solanacées/Cucurbitacées en moins de 3 ans (visez 3 à 4 ans d'écart).`,
+          });
+        }
+      }
+    }
+  });
+
+  const scorePct =
+    totalChecks === 0
+      ? 100
+      : Math.max(
+          0,
+          Math.round(
+            (cleanTransitions / totalChecks) * 100 -
+              warnings.filter((w) => w.severity === "warn").length * 8
+          )
+        );
+
+  return {
+    ok: warnings.length === 0,
+    scorePct,
+    warnings,
+  };
+}
+

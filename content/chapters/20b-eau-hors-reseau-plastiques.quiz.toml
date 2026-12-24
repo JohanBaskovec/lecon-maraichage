@@ -1,0 +1,64 @@
+title = "Contrôle du chapitre 20.2 — Eau hors-réseau, phytoépuration & plastique"
+intro = "Cinq questions sur le pompage solaire gravitaire, la phytoépuration et la réduction lucide des plastiques."
+
+[[questions]]
+id = "hor-q1"
+kind = "choice"
+image = "schema-eau-hors-reseau.webp"
+prompt = "Pourquoi les maraîchers hors-réseau préfèrent-ils souvent stocker l'énergie solaire en pompant l'eau au fil du soleil vers une cuve surélevée, plutôt que d'acheter un gros parc de batteries ?"
+options = [
+  "Parce que l'eau stockée en hauteur ne gèle jamais.",
+  "Parce qu'une cuve surélevée (avec flotteur d'arrêt) joue le rôle d'une « batterie gravitaire » fiable pendant 20 ans, sans batteries coûteuses à remplacer tous les 5 ans ni perte de rendement !",
+  "Parce que les panneaux solaires ne marchent pas avec des batteries.",
+  "Parce que la gravité produit 10 bars dès 50 cm de hauteur."
+]
+correct_index = 1
+explanation = "Remplir une cuve haute dès qu'il y a du soleil supprime l'élément le plus cher et le plus fragile d'une installation autonome : la batterie chimique !"
+
+[[questions]]
+id = "hor-q2"
+kind = "choice"
+image = "schema-eau-hors-reseau.webp"
+prompt = "Quelle pression gravitaire obtient-on en bas d'une cuve pleine placée à 2 mètres au-dessus des planches, et quel système d'irrigation faut-il y raccorder ?"
+options = [
+  "2 bars — parfait pour des arroseurs rotatifs haute pression.",
+  "0,2 bar — il faut impérativement des tuyaux de gros diamètre (Ø 25–32 mm) et des gaines/goutteurs basse pression gravitaires (pas des goutteurs autorégulants 1–2 bars !).",
+  "10 bars — il faut un réducteur de pression.",
+  "0 bar — l'eau ne peut pas couler du tout."
+]
+correct_index = 1
+explanation = "10 m de colonne d'eau = 1 bar, donc 2 m = 0,2 bar : la gravité fonctionne très bien à condition de choisir des gaines gravitaires basse pression et de gros tuyaux d'amenée."
+
+[[questions]]
+id = "hor-q3"
+kind = "choice"
+image = "pompage-solaire-phytopurification.webp"
+prompt = "Dans un mini-bassin de phytoépuration filtrant l'eau terreuse de lavage des légumes, quel est le rôle exact des roseaux et des iris d'eau plantés dans les graviers ?"
+options = [
+  "Ils aspirent toute la terre à travers leurs feuilles.",
+  "Leurs racines oxygènent le lit de graviers et hébergent des milliards de bactéries aérobies qui digèrent la matière organique et purifient l'eau.",
+  "Ils stérilisent l'eau avec du chlore naturel.",
+  "Ils servent uniquement à faire joli."
+]
+correct_index = 1
+explanation = "Ce sont surtout les bactéries fixées sur les graviers et nourries en oxygène par les racines des hélophytes (roseaux, iris, menthe aquatique) qui réalisent l'épuration biologique !"
+
+[[questions]]
+id = "hor-q4"
+kind = "choice"
+prompt = "Quels plastiques faut-il éliminer EN PRIORITÉ au potager pour réduire drastiquement les microplastiques dans le sol sans pénaliser vos récoltes ?"
+options = [
+  "Les tuyaux PEHD rigides enterrés qui durent 25 ans.",
+  "Les plastiques jetables à usage unique : films de paillage fins, ficelles synthétiques (remplacées par du sisal/chanvre compostable) et godets jetables (remplacés par des mottes pressées).",
+  "Les bottes en caoutchouc du jardinier.",
+  "Les caisses de récolte rigides réutilisables 15 ans."
+]
+correct_index = 1
+explanation = "Remplacer les ficelles synthétiques, paillages plastiques fins et godets jetables élimine 80 % de la pollution plastique tout en réduisant vos achats chaque printemps !"
+
+[[questions]]
+id = "hor-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Avant d'envoyer l'eau de lavage des légumes dans un bassin de phytoépuration planté de graviers, il est indispensable d'installer un premier bac de décantation pour retenir la terre lourde et le sable."
+answer = true
+explanation = "Vrai ! Sans décantation préalable, la boue colmate rapidement les pores entre les graviers et bloque la circulation de l'eau — la terre décantée retourne en plus gratuitement au compost !"

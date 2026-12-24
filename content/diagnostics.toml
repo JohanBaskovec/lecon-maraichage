@@ -611,3 +611,67 @@ action_now = "Retirez proprement les feuilles noircies une fois la plante totale
 prevention = "Règle absolue en hiver : ne jamais toucher, marcher sur ni récolter un feuillage tant qu'il est gelé — toujours attendre le dégel complet naturel (11 h–14 h) !"
 chapter_slug = "maraichage-hiver-persephone"
 chapter_number = "14.1"
+
+[[cases]]
+id = "sciarides-pepiniere"
+category = "jeunes-plants"
+plants = ["toutes"]
+image = "pepiniere-pro-led-plaques.webp"
+quick_check = "Minuscules moucherons noirs (2–3 mm) qui volettent au ras de vos plaques de semis et jeunes plants qui jaunissent ou s'effondrent sans tache sur les feuilles ?"
+symptom = "Nuées de petits moucherons noirs autour des godets/mottes, croissance bloquée et petites larves blanches translucides à tête noire grignotant les radicelles"
+kind = "ravageur"
+kind_label = "Ravageur de pépinière"
+diagnosis = "Sciarides (mouches du terreau)"
+cause = "Surface du terreau maintenue constamment détrempée par des arrosages par le dessus trop fréquents, offrant un terrain de ponte idéal aux femelles."
+action_now = "Laissez sécher la croûte de surface, passez à la sub-irrigation (arrosage par le bas), saupoudrez 3 mm de sable fin sec ou vermiculite sur les godets, posez un piège jaune en intérieur et arrosez aux nématodes auxiliaires Steinernema feltiae en cas de forte attaque."
+prevention = "Sub-irrigation systématique, substrat bien drainé sans excès d'eau stagnante et couverture minérale sèche (vermiculite/sable) dès le semis."
+chapter_slug = "pepiniere-professionnelle-plants"
+chapter_number = "18.1"
+
+[[cases]]
+id = "coup-de-soleil-tomates"
+category = "fruits"
+plants = ["tomate-solanacees"]
+image = "jardin-sec-mediterraneen.webp"
+quick_check = "Large plaque plate blanc-crème, lisse et parcheminée sur l'épaule des tomates ou poivrons directement exposés au soleil d'après-midi ?"
+symptom = "Zone décolorée blanche puis parcheminée sur la face exposée au sud-ouest des fruits de tomates ou poivrons (souvent confondue avec la nécrose apicale qui touche le dessous du fruit)"
+kind = "physiologique"
+kind_label = "Accident caniculaire"
+diagnosis = "Échaudure solaire (coup de soleil sur fruits)"
+cause = "Effeuillage excessif exposant brutalement des fruits verts au rayonnement direct lors d'une vague de chaleur (> 34 °C)."
+action_now = "Tendez une ombrière claire 30–40 % au-dessus de la planche, gardez le feuillage sain au-dessus des grappes et appliquez le matin une fine pellicule d'argile kaolinite blanche (40 g/L) sur les fruits exposés."
+prevention = "Ne jamais effeuiller au-dessus des grappes en période chaude, installer une ombrière dès juin dans le Sud et pailler épais avec un paillis clair."
+chapter_slug = "maraichage-climat-chaud-sec"
+chapter_number = "17.2"
+
+[[cases]]
+id = "adventices-vivaces-rhizomes"
+category = "feuilles"
+plants = ["toutes"]
+image = "adventices-vivaces-racines.webp"
+quick_check = "Liseron, chiendent ou chardon qui repartent deux fois plus nombreux chaque fois que vous passez la motobineuse ou un simple binage rapide ?"
+symptom = "Envahissement rapide de la planche par des tiges volubiles (liseron), des touffes traçantes pointues (chiendent) ou des drageons épineux (chardon) issus de cordons blancs souterrains"
+kind = "physiologique"
+kind_label = "Concurrence adventice"
+diagnosis = "Multiplication involontaire de rhizomes vivaces"
+cause = "Les fraises rotatives (motobineuse) découpent les rhizomes en dizaines de tronçons, chacun doté d'un bourgeon dormant qui donne une nouvelle plante !"
+action_now = "Rangez définitivement la motobineuse ! Sur sol ressuyé, extrayez les rhizomes entiers à la fourche-bêche (séchage à mort sur dalle ou noyade 3 semaines, jamais au compost froid !), arrachez chaque repousse avant 4 feuilles ou posez une bâche opaque 4–6 mois en été."
+prevention = "Non-travail mécanique, couverts étouffants denses (sarrasin, courges), coupe du chardon au stade bouton floral fermé et hygiène stricte du compost."
+chapter_slug = "vaincre-adventices-vivaces"
+chapter_number = "19.3"
+
+[[cases]]
+id = "asphyxie-sol-vess"
+category = "feuilles"
+plants = ["toutes"]
+image = "microbiologie-sol-vess.webp"
+quick_check = "Plantes chétives partout sur une planche où l'eau stagne après la pluie, avec une terre grise en blocs durs (VESS Sq4–Sq5) et des racines coudées à angle droit ?"
+symptom = "Croissance bloquée sur toutes les cultures de la planche, flétrissement paradoxal après la pluie, blocs de terre lisses compacts grisâtres à odeur de vase au test bêche"
+kind = "physiologique"
+kind_label = "Diagnostic de structure du sol"
+diagnosis = "Compaction sévère et asphyxie racinaire (VESS Sq4–Sq5)"
+cause = "Piétinement sur terre humide, passages de motoculteur répétés créant une semelle imperméable, ou sol argileux pauvre en humus/glomaline."
+action_now = "Arrêtez tout piétinement en traçant des planches permanentes légèrement surélevées (15 cm), décompactez doucement à la grelinette sur sol ressuyé et semez un engrais vert pivotant (radis fourrager + féverole) recouvert de 4 cm de compost mûr."
+prevention = "Ne jamais travailler un sol boueux, pailler en continu pour nourrir vers anéciques et champignons producteurs de glomaline, et contrôler chaque printemps par un test bêche VESS."
+chapter_slug = "microbiologie-sol-test-vess"
+chapter_number = "19.2"

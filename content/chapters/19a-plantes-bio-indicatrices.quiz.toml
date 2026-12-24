@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 19.1 — Plantes bio-indicatrices au tamis scientifique"
+intro = "Cinq questions pour interpréter rigoureusement la flore spontanée de votre terrain sans tomber dans les raccourcis."
+
+[[questions]]
+id = "ind-q1"
+kind = "choice"
+image = "schema-bio-indicatrices.webp"
+prompt = "Quelle est la condition méthodologique indispensable pour utiliser une plante spontanée comme bio-indicatrice fiable de l'état de votre sol ?"
+options = [
+  "Trouver un seul petit pied isolé suffit pour diagnostiquer 1 hectare.",
+  "Observer une population dominante et vigoureuse (≥ 20–30 % de recouvrement) en croisant un cortège d'au moins 3 espèces, puis confirmer par un test bêche ou pH.",
+  "Arracher toutes les plantes puis demander à son voisin.",
+  "N'observer que les plantes poussant dans les pots en plastique."
+]
+correct_index = 1
+explanation = "Une graine isolée peut germer n'importe où par hasard : c'est la dominance répétée d'un cortège d'espèces, croisée avec l'observation physique du sol, qui donne un diagnostic rigoureux."
+
+[[questions]]
+id = "ind-q2"
+kind = "choice"
+image = "plantes-bio-indicatrices-atlas.webp"
+prompt = "Un tapis dense de grand plantain (Plantago major) et de renoncule rampante (bouton d'or) domine le bas de votre futur potager. Que vous signalent-ils ensemble ?"
+options = [
+  "Un sol très sableux, sec et désertique.",
+  "Un sol tassé en surface et argileux engorgé d'eau (hydromorphie / manque d'oxygène) : il faudra stopper le piétinement et créer des planches légèrement surélevées bien drainées.",
+  "Un manque critique d'azote en plein désert.",
+  "La présence obligatoire de métaux lourds radioactifs."
+]
+correct_index = 1
+explanation = "Le grand plantain signe la compaction mécanique de surface, et la renoncule rampante l'engorgement en eau sur sol argileux : ensemble, ils dictent planches permanentes surélevées + apport d'humus structurant."
+
+[[questions]]
+id = "ind-q3"
+kind = "choice"
+prompt = "Quelle petite plante spontanée à fleurs blanches en étoile est considérée par les maraîchers comme l'un des meilleurs signes d'un sol meuble, équilibré et vivant ?"
+options = [
+  "Le mouron blanc / stellaire (Stellaria media).",
+  "La fougère aigle géante.",
+  "Le jonc des marais.",
+  "Le chardon épineux en tapis dense."
+]
+correct_index = 0
+explanation = "Le mouron blanc (Stellaria media) ne prospère abondamment que sur une terre fraîche, meuble, riche en humus équilibré et bien oxygénée — la signature d'un sol maraîcher en pleine santé !"
+
+[[questions]]
+id = "ind-q4"
+kind = "choice"
+prompt = "Pourquoi la prêle des champs (Equisetum arvense) peut-elle parfois pousser sur une terre dont la surface semble sèche en été ?"
+options = [
+  "Parce qu'elle n'a pas de racines du tout.",
+  "Parce que ses rhizomes noirs descendent très profondément (jusqu'à 1–1,5 m) et captent une couche d'eau stagnante ou une nappe en sous-sol profond.",
+  "Parce qu'elle pousse uniquement sur le béton.",
+  "Parce qu'elle ne pousse que la nuit."
+]
+correct_index = 1
+explanation = "Ne jamais confondre l'indicateur de surface (plantain, mouron) et l'indicateur profond (prêle, chardon, liseron) : la prêle lit ce qui se passe à 50–150 cm sous vos pieds !"
+
+[[questions]]
+id = "ind-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : La petite oseille (Rumex acetosella) et la fougère aigle en peuplement dense orientent vers un sol nettement acide (pH < 5,5), souvent pauvre en calcium."
+answer = true
+explanation = "Vrai ! Ce cortège acidophile signale un pH bas (à confirmer par mesure) qui pourra être relevé en douceur avec du lithothamne ou de la dolomie (150 g/m²/an) + compost mûr."

@@ -13,6 +13,9 @@ import {
   saveLocalProgress,
 } from "./app.js";
 import {
+  ROTATION_GROUPS,
+  analyzeRotationPlan,
+  buildDefaultRotationGrid,
   computeBedStats,
   computeStarterShoppingList,
   formatGardenLogsCsv,
@@ -1048,9 +1051,140 @@ function initCompletionCertificate() {
   check();
 }
 
+/* ---------- 8. Interactive 4-Year Visual Plot Planner ---------- */
+
+function initPlotPlanner() {
+  const tbody = document.getElementById("plot-planner-body");
+  const scoreEl = document.getElementById("plot-score-pill");
+  const warnEl = document.getElementById("plot-warnings");
+  const legendEl = document.getElementById("plot-legend");
+  const autoBtn = document.getElementById("plot-autofill-btn");
+  const addBtn = document.getElementById("plot-add-bed-btn");
+  const remBtn = document.getElementById("plot-rem-bed-btn");
+  const profileBedsInput = document.getElementById("gp-beds");
+  if (!tbody || !scoreEl || !warnEl) return;
+
+  const STORAGE_KEY = "maraichage_plot_plan_v1";
+  const groupMap = Object.fromEntries(ROTATION_GROUPS.map((g) => [g.id, g]));
+
+  if (legendEl) {
+    legendEl.innerHTML = ROTATION_GROUPS.map(
+      (g) => `<span class="plot-legend-item" title="${escapeHtml(g.examples)}"><span class="plot-dot" style="background:${g.color}"></span>${escapeHtml(g.short)}</span>`
+    ).join("");
+  }
+
+  function loadGrid() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+      if (Array.isArray(parsed) && parsed.length > 0 && Array.isArray(parsed[0])) {
+        return parsed;
+      }
+    } catch {}
+    const initialBeds = Math.max(2, Math.min(12, Number(profileBedsInput?.value) || 4));
+    return buildDefaultRotationGrid(initialBeds);
+  }
+
+  function saveGrid(grid) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(grid));
+    } catch {}
+  }
+
+  let grid = loadGrid();
+
+  function render() {
+    const analysis = analyzeRotationPlan(grid);
+    const conflictSet = new Set(analysis.warnings.map((w) => `${w.bed}-${w.year}`));
+
+    scoreEl.textContent = analysis.ok
+      ? `✓ Rotation optimale (${analysis.scorePct} %)`
+      : `⚠ ${analysis.warnings.length} point${analysis.warnings.length > 1 ? "s" : ""} à ajuster (${analysis.scorePct} %)`;
+    scoreEl.classList.toggle("is-warn", !analysis.ok);
+
+    tbody.innerHTML = grid
+      .map((years, bedIdx) => {
+        const bedNum = bedIdx + 1;
+        const cells = years
+          .map((groupId, yIdx) => {
+            const grp = groupMap[groupId] || ROTATION_GROUPS[0];
+            const hasConflict = conflictSet.has(`${bedNum}-${yIdx + 1}`);
+            return `
+              <td>
+                <select
+                  class="plot-cell-select ${hasConflict ? "has-conflict" : ""}"
+                  style="--cell-accent:${grp.color}"
+                  data-plot-bed="${bedIdx}"
+                  data-plot-year="${yIdx}"
+                  aria-label="Planche ${bedNum}, Année ${yIdx + 1}"
+                >
+                  ${ROTATION_GROUPS.map(
+                    (g) =>
+                      `<option value="${g.id}" ${g.id === groupId ? "selected" : ""}>${escapeHtml(g.short)}</option>`
+                  ).join("")}
+                </select>
+              </td>`;
+          })
+          .join("");
+        return `<tr><td class="plot-bed-label">Planche ${bedNum}</td>${cells}</tr>`;
+      })
+      .join("");
+
+    if (analysis.warnings.length === 0) {
+      warnEl.innerHTML = `<p class="plot-warning-item is-ok">✓ Aucune répétition de famille ni retour trop rapide de Solanacées/Cucurbitacées : votre assolement sur 4 ans est équilibré !</p>`;
+    } else {
+      warnEl.innerHTML = analysis.warnings
+        .map(
+          (w) =>
+            `<p class="plot-warning-item is-${w.severity}">⚠ ${escapeHtml(w.message)}</p>`
+        )
+        .join("");
+    }
+
+    tbody.querySelectorAll(".plot-cell-select").forEach((sel) => {
+      sel.addEventListener("change", () => {
+        const b = Number(sel.dataset.plotBed);
+        const y = Number(sel.dataset.plotYear);
+        if (grid[b]) {
+          grid[b][y] = sel.value;
+          saveGrid(grid);
+          render();
+        }
+      });
+    });
+
+    if (remBtn) remBtn.disabled = grid.length <= 1;
+    if (addBtn) addBtn.disabled = grid.length >= 20;
+  }
+
+  autoBtn?.addEventListener("click", () => {
+    grid = buildDefaultRotationGrid(grid.length);
+    saveGrid(grid);
+    render();
+  });
+
+  addBtn?.addEventListener("click", () => {
+    if (grid.length >= 20) return;
+    const cycle = ["gourmands", "feuilles", "racines", "legumineuses"];
+    const b = grid.length;
+    grid.push([0, 1, 2, 3].map((y) => cycle[(b + y) % 4]));
+    saveGrid(grid);
+    render();
+  });
+
+  remBtn?.addEventListener("click", () => {
+    if (grid.length <= 1) return;
+    grid.pop();
+    saveGrid(grid);
+    render();
+  });
+
+  render();
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initGardenProfileDashboard();
   initBedCalculatorAndShoppingList();
+  initPlotPlanner();
   initGardenJournal();
   initExpressReview();
   initOfflineDownload();

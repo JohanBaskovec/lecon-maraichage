@@ -1,0 +1,59 @@
+Dans un potager classique, les coins ombragés (pied de haie, côté nord d'un cabanon, sous-bois, allées entre planches) sont souvent considérés comme « perdus ». En **mycoculture** (la culture raisonnée des champignons comestibles), ces zones fraîches et ombragées deviennent au contraire **les mètres carrés les plus productifs en protéines et minéraux du jardin**, capables en prime de transformer votre bois de taille et votre paille en un **humus forestier noir d'une richesse exceptionnelle** !
+
+> **Biologie express (zéro jargon !)** : un champignon n'est **pas une plante** — il n'a pas de chlorophylle et ne fait pas de photosynthèse. Le véritable organisme vivant, c'est le **mycélium**, un immense filet souterrain de fins filaments blancs (voir [Chapitre 1.1](/cours/le-sol-vivant) et [Bases de physique-chimie](/bases-sciences)) qui sécrète des enzymes pour digérer la **cellulose** et la **lignine** du bois mort ou de la paille (on parle de champignons **saprophytes**, mangeurs de matière végétale morte). Ce que nous cueillons dans notre panier, le « champignon », n'est que son fruit reproducteur — appelé **carpophore** — qui pousse en quelques jours pour lâcher ses **spores** (microscopiques « graines »).
+
+## 1. Les trois espèces reines de la mycoculture potagère low-tech
+
+Pas besoin de salle blanche ni d'autoclave de laboratoire pour débuter ! Trois espèces saprophytes vigoureuses se cultivent **en plein air, sans électricité**, sur des matériaux gratuits du jardin :
+
+| Espèce | Substrat idéal | Où l'installer ? | Délai avant 1ʳᵉ récolte & durée | Goût & intérêt au potager |
+| --- | --- | --- | --- | --- |
+| **Strophaire rouge-vin** (*Stropharia rugosoannulata*, « Wine Cap ») | **Copeaux de feuillus frais** (hêtre, chêne, saule, peuplier, peu de résineux) + paille humide | **Allées ombragées du potager** ou bordure sous arbres/framboisiers ! | **3 à 6 mois** ; produit 2 à 3 ans (puis on recharge en copeaux !) | Chair ferme au goût fin d'artichaut/noisette. **Le plus facile du monde** et fabrique un terreau noir prodigieux pour les planches voisines ! |
+| **Pleurote en huître** (*Pleurotus ostreatus* ou *pulmonarius*) | **Paille hachée pasteurisée** (en sacs ou seaux percés) OU **bûches fraîchement coupées** de feuillus tendres (peuplier, saule, hêtre, bouleau) | Côté nord d'un abri, garage frais ventilé ou sous-bois humide | **4 à 6 semaines** sur paille (3 à 4 volées) ; **8 à 12 mois** sur bûches (3–4 ans) | Croissance fulgurante qui prend de vitesse les moisissures concurrentes. Très productif (15–20 % du poids humide de la paille). |
+| **Shiitaké** (*Lentinula edodes*) | **Bûches fraîchement abattues** (1 à 4 semaines max) de **chêne, châtaignier, charme ou hêtre** (diamètre 10–15 cm, longueur 1 m) | Sous-bois frais, haie dense côté nord, à l'abri du vent sec | **9 à 14 mois** d'incubation, puis **4 à 6 ans** de récoltes (printemps + automne) | Parfum boisé incomparable, se sèche merveilleusement bien, valeur gastronomique élevée en micro-ferme ! |
+
+> **Attention aux essences toxiques ou antifongiques** : n'utilisez **jamais** de bois de **résineux** (pin, sapin, épicéa, thuya, cèdre — leurs résines bloquent le mycélium !), de **noyer** (juglone) ni de **robinier faux-acacia** (bois trop imputrescible) pour ces trois espèces. Utilisez exclusivement des **feuillus sains**, jamais de bois traité, peint ou déjà moisi !
+
+{{schema:mycoculture-potager}}
+
+## 2. Méthode n° 1 — Cultiver le strophaire dans les allées du potager (le niveau débutant inratable)
+
+C'est la symbiose parfaite entre **jardin maraîcher** et **mycoculture** : vos passe-pieds de 40 cm entre les planches permanentes (qui restent souvent ombragés par les légumes) deviennent des fermes à champignons !
+
+1. **Choisir la période** : avril–mai ou septembre–octobre (sol frais entre 12 et 22 °C).
+2. **Préparer le lit (en lasagne)** :
+   - Désherbez sommairement l'allée, arrosez bien la terre, puis étalez une couche de **carton brun non imprimé trempé** (pour stopper l'herbe).
+   - Étalez **8 cm de copeaux de bois feuillus frais** (type BRF ou plaquettes forestières non résineuses) bien humidifiés.
+   - Émiettez votre **mycélium sur sciure** (*spawn*, acheté en sac stérile chez un mycoculteur sérieux : environ 1 kg pour 3 à 4 m²).
+   - Recouvrez de **8 à 10 cm de copeaux humides** + une fine couverture de paille (3 cm) pour garder l'humidité constante.
+3. **Entretenir sans effort** : gardez la couche humide comme une éponge essorée (sans flaques). En 6 à 8 semaines, soulevez un copeau : vous verrez des **cordons blancs épais** (rhizomorphes) qui relient tout le lit !
+4. **Récolter jeune** : dès que les chapeaux bordeaux bombés sortent (printemps et automne), cueillez-les **avant que le voile sous le chapeau ne se déchire complètement** (ils sont alors fermes, sucrés et exempts de vers).
+5. **Perpétuer à l'infini** : chaque automne, ajoutez simplement 5 cm de copeaux frais par-dessus — ou prélevez une pelletée de copeaux blancs colonisés pour ensemencer une nouvelle allée gratuitement ! Et le vieux lit digéré au bout de 3 ans se pelle directement sur vos planches de légumes comme un compost forestier de luxe.
+
+{{figure:mycoculture-potager-champignons.webp|Planche 1 — Mycoculture low-tech intégrée au potager : bûches de chêne percées et cirées produisant des shiitakés à l'ombre d'un sous-bois, seau percé garni de paille donnant une grappe de pleurotes gris, et allée de copeaux de feuillus colonisée par le strophaire rouge-vin.|Illustration aquarelle combinant bûches de shiitaké, pleurotes sur paille et allée de strophaires sur copeaux}}
+
+## 3. Méthode n° 2 — Bûches inoculées (shiitaké & pleurote sur bois)
+
+La culture sur bûches demande une demi-journée de bricolage en fin d'hiver, puis produit sans effort pendant **4 à 6 ans**.
+
+1. **Abattre le bois en repos végétatif** (décembre à mars, hors sève) : des rondins de chêne ou charme de **10–15 cm de diamètre** et **1 m de long**, avec leur **écorce 100 % intacte** (l'écorce est l'armure qui empêche les champignons sauvages d'entrer et garde l'humidité interne). Laissez reposer 2 semaines (pour que les défenses naturelles de l'arbre s'éteignent) mais **pas plus de 6 semaines** (sinon d'autres champignons sauvages colonisent le bois !).
+2. **Percer en quinconce** : avec un foret à bois de 8,5 mm (pour chevilles en bois inoculées) ou 12 mm (pour mycélium sur sciure + inoculateur), percez tous les **12–15 cm** en quinconce sur toute la circonférence (environ 35 à 45 trous par bûche d'1 m, profondeur 3 cm).
+3. **Inoculer et sceller à la cire** : enfoncez les chevilles (ou le mycélium) au marteau, puis **badigeonnez immédiatement chaque trou avec de la cire d'abeille chaude fondue** (ou cire de fromage alimentaire) afin de bloquer le dessèchement et les moisissures concurrentes.
+4. **Incubation (9 à 14 mois)** : empilez les bûches en « cabane » ou en grille à 10 cm du sol dans un endroit **très ombragé, frais et abrité du vent**. Arrosez-les 15 minutes par semaine en cas de sécheresse estivale prolongée.
+5. **Le choc thermique pour déclencher la récolte du shiitaké** : une fois les extrémités des bûches blanchies par le mycélium, immergez-les **24 heures dans un bac d'eau froide** (10–14 °C) puis tapez doucement chaque bout sur le sol : ce « choc pluie d'orage » déclenche une **volée** (*flush*) explosive de shiitakés **7 à 10 jours plus tard** ! Laissez ensuite la bûche reposer 8 semaines avant le prochain bain.
+
+## 4. Méthode n° 3 — Pleurotes rapides sur paille pasteurisée à la chaux froide
+
+Pour récolter en **4 à 5 semaines** sans faire bouillir 100 litres d'eau, les petits producteurs utilisent la **pasteurisation alcaline à froid** (simple, économe en énergie et redoutablement efficace) :
+- Dans une grande poubelle propre, dissolvez **2 g de chaux hydratée** (hydroxyde de calcium, *Ca(OH)₂*, sans magnésium — utilisée en maçonnerie chaux aérienne CL90) **par litre d'eau froide** : le pH monte à **12–12,5** (très basique — voir [Bases de physique-chimie](/bases-sciences)), ce qui élimine en **12 à 18 heures** la majorité des spores de moisissures vertes (*Trichoderma*) sans détruire les bactéries bénéfiques.
+- Plongez-y votre paille de blé bio hachée (5–8 cm) lestée sous l'eau pendant **16 heures**, puis égouttez 1 heure sur un grillage propre jusqu'à ce qu'une poignée pressée fort ne lâche plus que 2 ou 3 gouttes.
+- Mélangez proprement (mains lavées) avec **10 % du poids humide de mycélium de pleurote sur grains**, tassez dans un **seau alimentaire percé de trous de 10 mm** tous les 15 cm (ou sac micro-perforé), et placez à **18–22 °C dans la pénombre**.
+- En 2 à 3 semaines, le bloc devient **100 % blanc neigeux** : placez-le alors à la **lumière diffuse fraîche (12–18 °C) et humide (80–85 %)** (les champignons ont besoin de lumière douce et d'air frais riche en O₂ pour former des chapeaux charnus, jamais de CO₂ confiné !). Des grappes magnifiques sortent par chaque trou !
+
+## 5. Hygiène, sécurité absolue et valorisation du substrat épuisé
+
+- **Règle absolue d'identification** : même en cultivant votre propre mycélium en plein air, **vérifiez toujours les critères botaniques** de l'espèce attendue (couleur des lames, anneau strié caractéristique du strophaire, odeur agréable) avant de consommer un champignon récolté dehors — d'autres espèces sauvages peuvent pousser spontanément à côté ! En cas de moindre doute, **ne consommez pas**.
+- **Allergie aux spores en intérieur** : ne cultivez jamais de grandes quantités de pleurotes dans une chambre ou pièce de vie non ventilée (leurs spores abondantes peuvent irriter les bronches) ; privilégiez toujours un **abri aéré, un appentis ou le plein air**.
+- **Le cadeau final — le substrat mycorhizé épuisé** : une fois vos seaux de pleurotes épuisés après 3 volées, émiettez le bloc blanc comme **paillis nutritif sur vos planches de tomates, courges ou fraisiers** : les vers de terre en raffolent (le mycélium a déjà prédigéré la lignine en humus riche !) et il fait parfois encore une 4ᵉ volée bonus entre vos légumes !
+
+{{widget:atelier-champignons|Atelier mycoculture : réussir strophaires, pleurotes et shiitakés}}

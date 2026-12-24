@@ -4,11 +4,16 @@ Comprendre de quoi sont faites une plante et une graine — et comment circulent
 
 ## De quoi est faite une plante ?
 
-Si l'on analyse chimiquement un légume frais tout juste récolté (une laitue, un haricot ou une courgette), on découvre trois grands compartiments :
+Si l'on analyse chimiquement un légume frais tout juste récolté (une laitue, un haricot ou une courgette), on découvre trois grands compartiments *(voir aussi notre rappel visuel [Bases de physique-chimie du jardinier](/bases-sciences))* :
 
-1. **80 à 95 % d'eau (H₂O)** : l'eau ne sert pas seulement à « désaltérer » la plante. Elle maintient la pression interne des cellules (la *turgescence*, qui garde les feuilles bien droites et croquantes), transporte les nutriments et rafraîchit le feuillage en s'évaporant.
-2. **Dans la matière sèche restante, plus de 90 % provient de l'air et de l'eau** : du **carbone (C)** capté dans le dioxyde de carbone de l'air (CO₂), combiné à de l'**oxygène (O)** et de l'**hydrogène (H)**. Assemblés ensemble, ils forment les sucres, l'amidon et la **cellulose**, la charpente fibreuse qui donne sa solidité aux tiges et aux feuilles.
+1. **80 à 95 % d'eau (`H₂O`)** : l'eau ne sert pas seulement à « désaltérer » la plante. Elle maintient la pression interne des cellules (la *turgescence*, qui garde les feuilles bien droites et croquantes), transporte les nutriments et rafraîchit le feuillage en s'évaporant.
+2. **Dans la matière sèche restante, plus de 90 % provient de l'air et de l'eau** : du **carbone (`C`)** capté dans le dioxyde de carbone de l'air (`CO₂`), combiné à de l'**oxygène (`O`)** et de l'**hydrogène (`H`)**. Assemblés en chaînes comme des briques de Lego, ils forment trois grandes familles de molécules :
+   - le **glucose**, un sucre simple qui sert de carburant immédiat à la plante ;
+   - l'**amidon**, une forme de sucre compacté qui sert de **réserve d'énergie** dans les graines (haricots, pois) et les tubercules (pommes de terre) ;
+   - la **cellulose**, de longs fils microscopiques très solides (les « fibres » végétales) qui bâtissent la **charpente rigide des parois cellulaires** des tiges et des feuilles (renforcée plus tard par la **lignine** dans le bois des arbustes).
 3. **Seulement 5 à 10 % de la matière sèche provient des minéraux du sol** (azote, phosphore, potassium, calcium, magnésium, oligo-éléments). Leur masse est faible, mais ils sont absolument vitaux : ce sont les « outils chimiques » sans lesquels aucune cellule ne peut fonctionner.
+
+{{schema:feuille-molecules}}
 
 :::terrain L'expérience célèbre du saule en pot (1648)
 Au XVIIᵉ siècle, le savant flamand Jean-Baptiste Van Helmont planta un jeune saule de 2,2 kg dans exactement 90 kg de terre sèche, en ne lui donnant que de l'eau de pluie. Cinq ans plus tard, l'arbre pesait **76 kg**… mais la terre du pot n'avait perdu que **57 grammes** ! Ce sont bien l'eau et le carbone invisible de l'air qui avaient bâti presque tout le bois de l'arbre — et les 57 grammes de minéraux disparus de la terre avaient joué le rôle de catalyseurs indispensables.
@@ -18,11 +23,11 @@ Au XVIIᵉ siècle, le savant flamand Jean-Baptiste Van Helmont planta un jeune 
 
 Chaque organe de la plante remplit une fonction précise et coordonnée. Observons un jeune pied de haricot nain de la pointe de ses racines jusqu'à ses gousses :
 
-{{figure:anatomie-plante-haricot.webp|Planche 1 — Anatomie d'un plant de haricot (Phaseolus vulgaris) : racines ramifiées garnies de poils absorbants et de petites nodosités beiges abritant des bactéries fixatrices d'azote, tige conductrice, feuilles trifoliées, fleurs blanches et jeunes gousses.|Planche botanique aquarelle d'un pied de haricot entier montrant racines à nodosités, tige, feuilles, fleurs blanches et gousses}}
+{{figure:anatomie-plante-haricot.webp|Planche 1 — Anatomie d'un plant de haricot (Phaseolus vulgaris) : racines ramifiées garnies de poils absorbants et de petites nodosités beiges abritant des bactéries fixatrices d'azote, tige conductrice, feuilles trifoliées (composées de 3 folioles sur un même pétiole), fleurs blanches et jeunes gousses.|Planche botanique aquarelle d'un pied de haricot entier montrant racines à nodosités, tige, feuilles, fleurs blanches et gousses}}
 
 - **Les racines et les poils absorbants** : les grosses racines ancrent solidement la plante dans la terre, mais ce sont les millions de minuscules **poils absorbants** situés près de leurs extrémités (souvent prolongés par les mycorhizes) qui boivent l'eau et les ions minéraux dissous. Chez les légumineuses (haricots, pois, fèves), de petites boules beiges appelées **nodosités** hébergent des bactéries (*Rhizobium*) capables de capter directement l'azote de l'air !
 - **La tige** : c'est à la fois la charpente et le réseau d'autoroutes de la plante, parcouru par deux types de tubes microscopiques — le **xylème** (qui monte) et le **phloème** (qui descend et redistribue).
-- **Les feuilles et leurs stomates** : ce sont les panneaux solaires de la plante. Leur couleur verte vient de la **chlorophylle**, un pigment qui capte l'énergie lumineuse. Sous chaque feuille, des milliers de minuscules bouches réglables appelées **stomates** s'ouvrent pour laisser entrer le CO₂ et relâcher l'oxygène (O₂) ainsi que la vapeur d'eau.
+- **Les feuilles et leurs stomates** : ce sont les panneaux solaires de la plante. Certaines espèces portent des **feuilles simples** (un seul plateau vert, ou *limbe*, comme la laitue ou l'épinard), tandis que d'autres comme le haricot, le trèfle ou le fraisier portent des **feuilles trifoliées** (une seule feuille découpée en **trois petites folioles** réunies sur la même queue appelée *pétiole*). Leur couleur verte vient de la **chlorophylle**, un pigment qui capte l'énergie lumineuse. Sous chaque feuille, des milliers de minuscules bouches réglables appelées **stomates** s'ouvrent pour laisser entrer le `CO₂` et relâcher l'oxygène (`O₂`) ainsi que la vapeur d'eau.
 - **Les fleurs, puis les fruits et les graines** : une fois pollinisée (par le vent ou les insectes), la fleur se transforme en fruit (gousse, tomate, courgette) chargé de protéger les graines qui assureront la génération suivante.
 
 {{figure:feuille-stomates-micro.webp|Planche 2 — Face inférieure d'une feuille nervurée et agrandissement naturaliste de l'épiderme : les petits orifices ovales bordés de deux cellules en forme de haricot sont les stomates, par lesquels la plante respire et capte le CO₂.|Planche botanique d'une feuille verte avec médaillon microscopique montrant les stomates ouverts}}

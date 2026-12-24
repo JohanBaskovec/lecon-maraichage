@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 18.2 — Atelier greffage potager pas-à-pas"
+intro = "Cinq questions pour synchroniser vos semis, réussir la cicatrisation et éviter les deux erreurs fatales à la plantation."
+
+[[questions]]
+id = "gre-q1"
+kind = "choice"
+image = "schema-greffage-etapes.webp"
+prompt = "Pourquoi place-t-on les jeunes plants fraîchement greffés en pénombre à 95 % d'humidité pendant les 48 premières heures dans l'enceinte de cicatrisation ?"
+options = [
+  "Pour faire jaunir définitivement les feuilles.",
+  "Parce que le greffon est coupé de ses racines : l'humidité saturée et la pénombre ferment ses stomates et bloquent la transpiration le temps que les vaisseaux se reconnectent.",
+  "Pour favoriser l'apparition de moisissures grises.",
+  "Parce que le silicone fond à la lumière."
+]
+correct_index = 1
+explanation = "Sans racines, le greffon se dessècherait en 20 minutes au soleil ou à l'air sec : le confinement humide et sombre le maintient turgescent pendant la formation du cal cicatriciel."
+
+[[questions]]
+id = "gre-q2"
+kind = "choice"
+image = "atelier-greffage-confinement.webp"
+prompt = "Au moment de planter en pleine terre une tomate greffée, quelle règle absolue diffère d'une tomate classique non greffée ?"
+options = [
+  "Il faut enterrer le point de greffe à 20 cm de profondeur.",
+  "Il faut maintenir impérativement le point de greffe 3 à 5 cm AU-DESSUS du sol et du paillis, afin que le greffon ne fasse pas ses propres racines (qui annuleraient l'effet du porte-greffe !).",
+  "Il ne faut jamais l'arroser.",
+  "Il faut couper toutes les feuilles du haut."
+]
+correct_index = 1
+explanation = "Si le greffon s'affranchit en émettant des racines dans la terre, les maladies telluriques (fusariose, verticilliose) entrent par ces nouvelles racines et contournent le porte-greffe !"
+
+[[questions]]
+id = "gre-q3"
+kind = "choice"
+prompt = "Vous souhaitez greffer une aubergine sur un porte-greffe de tomate vigoureux (type Arnold/Maxifort). Comment décaler vos semis pour obtenir des tiges de même diamètre ?"
+options = [
+  "Semer la tomate porte-greffe 3 semaines avant l'aubergine.",
+  "Semer l'aubergine 10 à 14 jours AVANT le porte-greffe tomate, car l'aubergine germe et démarre bien plus lentement.",
+  "Semer les deux le même jour dans le même godet.",
+  "Attendre que l'aubergine fasse des fruits avant de semer le porte-greffe."
+]
+correct_index = 1
+explanation = "Synchroniser les diamètres de tiges (1,5–2 mm) est la clé du contact parfait des cambiums : l'aubergine, lente au démarrage, demande 10 à 14 jours d'avance."
+
+[[questions]]
+id = "gre-q4"
+kind = "choice"
+prompt = "Au jour 5 dans l'enceinte de cicatrisation, vous ouvrez largement le couvercle et au bout de 30 minutes les feuilles de deux plants greffés commencent à flétrir. Quel réflexe sauve ces plants ?"
+options = [
+  "Les sortir immédiatement en plein soleil pour les « endurcir ».",
+  "Brumiser légèrement les parois de l'enceinte, refermer le couvercle à l'ombre quelques heures, puis reprendre l'ouverture beaucoup plus progressivement.",
+  "Couper les feuilles qui pendent.",
+  "Arracher la pince silicone immédiatement."
+]
+correct_index = 1
+explanation = "Un léger flétrissement à J+5 indique que les vaisseaux sont presque soudés mais pas encore capables d'encaisser un air sec brutal : 4 à 6 h de confinement doux suffisent à les redresser !"
+
+[[questions]]
+id = "gre-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : On peut greffer un poivron ou un piment sur un porte-greffe de tomate classique avec un excellent taux de réussite."
+answer = false
+explanation = "Faux ! Même si tomate et poivron sont tous deux des Solanacées, ils présentent une incompatibilité de greffe : le poivron ne se greffe que sur un porte-greffe de poivron/piment (genre Capsicum)."
