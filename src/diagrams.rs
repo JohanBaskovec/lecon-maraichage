@@ -19,6 +19,7 @@ pub fn render_svg(id: &str) -> Option<&'static str> {
         "taille-et-irrigation" => Some(TAILLE_ET_IRRIGATION),
         "triangle-maladie" => Some(TRIANGLE_MALADIE),
         "abris-thermiques" => Some(ABRIS_THERMIQUES),
+        "plan-orientation-strates" => Some(PLAN_ORIENTATION_STRATES),
         _ => None,
     }
 }
@@ -1269,4 +1270,64 @@ const ABRIS_THERMIQUES: &str = r##"<figure class="diagram-figure">
     <text x="410" y="308" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">Règle d'or : ouvrir dès 9–10 h quand le soleil sort, refermer vers 16–17 h pour garder la chaleur de la nuit.</text>
   </svg>
   <figcaption>Schéma 8.2 — Trois abris passifs sans chauffage : plus l'effet de serre est puissant la nuit, plus l'aération matinale est cruciale au soleil.</figcaption>
+</figure>"##;
+
+const PLAN_ORIENTATION_STRATES: &str = r##"<figure class="diagram-figure">
+  <svg viewBox="0 0 820 350" role="img" aria-labelledby="svg-strates-title svg-strates-desc" class="edu-svg">
+    <title id="svg-strates-title">Étagement Nord-Sud des strates végétales et racines complémentaires</title>
+    <desc id="svg-strates-desc">Coupe Nord-Sud d'une planche potagère : plantes hautes au nord, moyennes au centre et basses + fleurs auxiliaires au sud pour capter le soleil sans ombre portée.</desc>
+
+    <rect x="10" y="10" width="800" height="330" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#25201A">Orientation Nord → Sud : étager les hauteurs et les racines</text>
+
+    <!-- Sun at South (top-right) -->
+    <circle cx="752" cy="76" r="22" fill="#E8B84B" stroke="#B5842C" stroke-width="1.8"/>
+    <text x="752" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#8B6318">SUD (Soleil)</text>
+
+    <!-- North indicator -->
+    <text x="68" y="76" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2B5E5B">NORD</text>
+    <text x="68" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.8" fill="#594F44">(zéro ombre portée</text>
+    <text x="68" y="105" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.8" fill="#594F44">sur les voisines)</text>
+
+    <!-- Sun rays routed cleanly above/left of SUD label -->
+    <line x1="726" y1="72" x2="294" y2="96" stroke="#D9A73E" stroke-width="1.4" stroke-dasharray="6 4"/>
+    <line x1="728" y1="80" x2="430" y2="128" stroke="#D9A73E" stroke-width="1.4" stroke-dasharray="6 4"/>
+    <line x1="732" y1="88" x2="625" y2="148" stroke="#D9A73E" stroke-width="1.4" stroke-dasharray="6 4"/>
+
+    <!-- Soil band -->
+    <rect x="34" y="218" width="752" height="86" rx="8" fill="#EFE4D2" stroke="#CBB79B" stroke-width="1.3"/>
+    <line x1="34" y1="218" x2="786" y2="218" stroke="#7A5A3A" stroke-width="2.2"/>
+
+    <!-- Tier 1: North (Tall) -->
+    <rect x="122" y="96" width="172" height="122" rx="8" fill="#E9F2E6" stroke="#2F5938" stroke-width="1.5"/>
+    <text x="208" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#2F5938">Strate haute (Nord)</text>
+    <text x="208" y="139" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.6" fill="#2D3D2E">1,5 à 2 m de haut</text>
+    <text x="208" y="160" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="600" fill="#25201A">Tomates tuteurées,</text>
+    <text x="208" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="600" fill="#25201A">haricots à rames, pois</text>
+    <text x="208" y="200" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#594F44">Plein soleil 7–8 h</text>
+    <!-- Deep roots -->
+    <path d="M208 218 L208 286 M208 240 L182 272 M208 248 L236 276" stroke="#7A5A3A" stroke-width="2" fill="none"/>
+    <text x="208" y="296" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#5E442A">Racines profondes (40–80 cm)</text>
+
+    <!-- Tier 2: Middle (Medium) -->
+    <rect x="318" y="130" width="184" height="88" rx="8" fill="#F7FAF4" stroke="#7DA174" stroke-width="1.5"/>
+    <text x="410" y="154" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#2F5938">Strate moyenne</text>
+    <text x="410" y="174" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="600" fill="#25201A">Carottes, poireaux,</text>
+    <text x="410" y="191" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="600" fill="#25201A">choux, betteraves</text>
+    <!-- Taproot -->
+    <path d="M410 218 L402 266 L418 266 Z" fill="#C96B33" opacity="0.85"/>
+    <text x="410" y="288" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#5E442A">Pivotantes moyennes (20–30 cm)</text>
+
+    <!-- Tier 3: South (Low + Flowers) -->
+    <rect x="526" y="150" width="234" height="68" rx="8" fill="#FBF5E6" stroke="#B5842C" stroke-width="1.5"/>
+    <text x="643" y="171" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#8B6318">Strate basse &amp; bordure (Sud)</text>
+    <text x="643" y="190" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.4" font-weight="600" fill="#3D2D20">Laitues, radis, aromatiques</text>
+    <text x="643" y="205" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.4" font-weight="600" fill="#3D2D20">&amp; œillets d'Inde / bourrache</text>
+    <!-- Shallow roots -->
+    <path d="M594 218 Q614 240 634 236 M644 218 Q664 242 690 234" stroke="#7A5A3A" stroke-width="1.8" fill="none"/>
+    <text x="643" y="264" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#5E442A">Racines superficielles (5–15 cm)</text>
+
+    <text x="410" y="327" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">En orientant les hautes au nord, chaque légume capte sa dose de lumière et explore un étage de sol différent.</text>
+  </svg>
+  <figcaption>Schéma 5.2 — Plan en strates aériennes et souterraines : associer des hauteurs et des profondeurs de racines différentes maximise la récolte par m².</figcaption>
 </figure>"##;

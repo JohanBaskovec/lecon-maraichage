@@ -1,4 +1,9 @@
-import { isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import {
+  isExerciseCompletedLocal,
+  loadGardenProfileLocal,
+  recordExerciseComplete,
+  saveGardenProfilePatch,
+} from "./app.js";
 import { restoreFocus } from "./widget-common.js";
 
 const SPRING_CROPS = [
@@ -13,7 +18,7 @@ const SPRING_CROPS = [
   {
     id: "epinard-p",
     name: "Épinard de printemps",
-    family: "Chénopodiacées",
+    family: "Amaranthacées (ex-Chénopodiacées)",
     frostSafe: true,
     kg: 2.8,
     note: "Aime la fraîcheur de mars-avril, récolte rapide avant les chaleurs.",
@@ -79,7 +84,7 @@ const AUTUMN_CROPS = [
   {
     id: "mache",
     name: "Mâche & épinard d'hiver",
-    family: "Valérianacées / Chénopodiacées",
+    family: "Caprifoliacées / Amaranthacées",
     winterSafe: true,
     kg: 2.6,
     note: "Semés fin août–septembre : résistent au gel et nourrissent vos saladiers tout l'hiver !",
@@ -117,12 +122,12 @@ function evaluatePlan(sId, uId, aId) {
 
   const climateOk = s.frostSafe && u.heatSafe && a.winterSafe;
   const fams = [s.family, u.family, a.family];
-  // Check no exact family match and no overlapping Chénopodiacées
+  // Check no exact family match and no overlapping Amaranthacées
   const noOverlap =
     s.family !== u.family &&
     u.family !== a.family &&
     s.family !== a.family &&
-    !(s.family.includes("Chénopodiacées") && a.family.includes("Chénopodiacées"));
+    !(s.family.includes("Amaranthacées") && a.family.includes("Amaranthacées"));
 
   const totalKg = Math.round((s.kg + u.kg + a.kg) * 10) / 10;
   const valid = climateOk && noOverlap;
@@ -147,8 +152,19 @@ function mountSaisonWidget() {
   let springId = "tomate-mars";
   let summerId = "radis-ete";
   let autumnId = "haricot-oct";
+  const saved = loadGardenProfileLocal();
+  if (saved.season_plan_json) {
+    try {
+      const parsed = JSON.parse(saved.season_plan_json);
+      if (SPRING_CROPS.some((c) => c.id === parsed.spring)) springId = parsed.spring;
+      if (SUMMER_CROPS.some((c) => c.id === parsed.summer)) summerId = parsed.summer;
+      if (AUTUMN_CROPS.some((c) => c.id === parsed.autumn)) autumnId = parsed.autumn;
+    } catch {}
+  }
+
   let done = isExerciseCompletedLocal("planificateur-saison");
   let checkedOnce = false;
+  let savedNote = "";
 
   function render(focusSelector = null) {
     const res = evaluatePlan(springId, summerId, autumnId);
@@ -216,9 +232,12 @@ function mountSaisonWidget() {
         </div>
       </div>
 
-      <div class="lab-actions-row">
+      <div class="lab-actions-row no-print">
         <button type="button" class="btn btn-primary" id="saison-validate">Valider mon plan de saison</button>
+        <button type="button" class="btn btn-secondary" id="saison-save">Enregistrer dans Mon Potager</button>
+        <button type="button" class="btn btn-secondary" id="saison-print">Imprimer ce plan</button>
       </div>
+      ${savedNote ? `<p class="plan-saved-note" role="status">${savedNote}</p>` : ""}
 
       <div aria-live="polite">
         ${
@@ -246,14 +265,17 @@ function mountSaisonWidget() {
 
     host.querySelector("#sel-spring")?.addEventListener("change", (e) => {
       springId = e.target.value;
+      savedNote = "";
       render("#sel-spring");
     });
     host.querySelector("#sel-summer")?.addEventListener("change", (e) => {
       summerId = e.target.value;
+      savedNote = "";
       render("#sel-summer");
     });
     host.querySelector("#sel-autumn")?.addEventListener("change", (e) => {
       autumnId = e.target.value;
+      savedNote = "";
       render("#sel-autumn");
     });
 
@@ -271,6 +293,24 @@ function mountSaisonWidget() {
       }
       render("#saison-validate");
     });
+
+    host.querySelector("#saison-save")?.addEventListener("click", async () => {
+      const latest = evaluatePlan(springId, summerId, autumnId);
+      await saveGardenProfilePatch({
+        season_plan_json: JSON.stringify({
+          spring: springId,
+          summer: summerId,
+          autumn: autumnId,
+          springName: latest.s.name,
+          summerName: latest.u.name,
+          autumnName: latest.a.name,
+        }),
+      });
+      savedNote = "✓ Succession enregistrée dans votre Carnet (« Mon Potager »).";
+      render("#saison-save");
+    });
+
+    host.querySelector("#saison-print")?.addEventListener("click", () => window.print());
 
     restoreFocus(host, focusSelector);
   }

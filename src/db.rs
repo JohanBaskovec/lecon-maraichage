@@ -55,6 +55,28 @@ pub struct SyncQuizEntry {
     pub missed_ids: Vec<String>,
 }
 
+#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+pub struct GardenProfile {
+    #[serde(default)]
+    pub soil_type: String,
+    #[serde(default)]
+    pub climate_zone: String,
+    #[serde(default)]
+    pub bed_count: i64,
+    #[serde(default)]
+    pub bed_length_m: f64,
+    #[serde(default)]
+    pub rotation_grid_json: String,
+    #[serde(default)]
+    pub season_plan_json: String,
+    #[serde(default)]
+    pub garden_plan_json: String,
+    #[serde(default)]
+    pub notes: String,
+    #[serde(default)]
+    pub updated_at: String,
+}
+
 #[derive(Debug, Clone, Default, Deserialize)]
 pub struct SyncPayload {
     #[serde(default)]
@@ -76,6 +98,8 @@ pub fn now_iso() -> String {
 const MAX_SYNC_ITEMS: usize = 128;
 const MAX_DETAILS_JSON_BYTES: usize = 512;
 const MAX_QUIZ_ATTEMPTS_PER_CHAPTER: i64 = 100;
+const MAX_PROFILE_JSON_BYTES: usize = 4096;
+const MAX_PROFILE_NOTES_BYTES: usize = 2048;
 
 impl Db {
     pub fn open(path: &Path) -> Result<Self, String> {
@@ -105,61 +129,101 @@ impl Db {
     }
 
     fn init(&self) -> Result<(), String> {
-        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let mut conn = self.conn.lock().map_err(|e| e.to_string())?;
         conn.execute_batch(
             "
             PRAGMA journal_mode = WAL;
             PRAGMA synchronous = NORMAL;
             PRAGMA foreign_keys = ON;
             PRAGMA busy_timeout = 5000;
-
-            CREATE TABLE IF NOT EXISTS users (
-                id            INTEGER PRIMARY KEY AUTOINCREMENT,
-                username      TEXT NOT NULL UNIQUE COLLATE NOCASE,
-                display_name  TEXT NOT NULL,
-                password_hash TEXT NOT NULL,
-                created_at    TEXT NOT NULL
-            );
-
-            CREATE TABLE IF NOT EXISTS sessions (
-                token_hash    TEXT PRIMARY KEY,
-                user_id       INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-                created_at    TEXT NOT NULL,
-                expires_at    TEXT NOT NULL
-            );
-            CREATE INDEX IF NOT EXISTS idx_sessions_user_id ON sessions(user_id);
-            CREATE INDEX IF NOT EXISTS idx_sessions_expires_at ON sessions(expires_at);
-
-            CREATE TABLE IF NOT EXISTS chapter_progress (
-                user_id       INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-                chapter_slug  TEXT NOT NULL,
-                completed     INTEGER NOT NULL DEFAULT 0,
-                updated_at    TEXT NOT NULL,
-                PRIMARY KEY (user_id, chapter_slug)
-            );
-
-            CREATE TABLE IF NOT EXISTS quiz_attempts (
-                id              INTEGER PRIMARY KEY AUTOINCREMENT,
-                user_id         INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-                chapter_slug    TEXT NOT NULL,
-                score           INTEGER NOT NULL,
-                total           INTEGER NOT NULL,
-                missed_ids_json TEXT NOT NULL,
-                created_at      TEXT NOT NULL
-            );
-            CREATE INDEX IF NOT EXISTS idx_quiz_attempts_user_chapter
-                ON quiz_attempts(user_id, chapter_slug);
-
-            CREATE TABLE IF NOT EXISTS exercise_completions (
-                user_id       INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-                exercise_id   TEXT NOT NULL,
-                details_json  TEXT NOT NULL DEFAULT '{}',
-                completed_at  TEXT NOT NULL,
-                PRIMARY KEY (user_id, exercise_id)
-            );
             ",
         )
-        .map_err(|e| format!("Erreur d'initialisation SQLite: {e}"))?;
+        .map_err(|e| format!("Erreur de configuration SQLite: {e}"))?;
+
+        let current_version: i64 = conn
+            .query_row("PRAGMA user_version", [], |row| row.get(0))
+            .map_err(|e| format!("Erreur lecture user_version SQLite: {e}"))?;
+
+        if current_version < 1 {
+            let tx = conn.transaction().map_err(|e| e.to_string())?;
+            tx.execute_batch(
+                "
+                CREATE TABLE IF NOT EXISTS users (
+                    id            INTEGER PRIMARY KEY AUTOINCREMENT,
+                    username      TEXT NOT NULL UNIQUE COLLATE NOCASE,
+                    display_name  TEXT NOT NULL,
+                    password_hash TEXT NOT NULL,
+                    created_at    TEXT NOT NULL
+                );
+
+                CREATE TABLE IF NOT EXISTS sessions (
+                    token_hash    TEXT PRIMARY KEY,
+                    user_id       INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                    created_at    TEXT NOT NULL,
+                    expires_at    TEXT NOT NULL
+                );
+                CREATE INDEX IF NOT EXISTS idx_sessions_user_id ON sessions(user_id);
+                CREATE INDEX IF NOT EXISTS idx_sessions_expires_at ON sessions(expires_at);
+
+                CREATE TABLE IF NOT EXISTS chapter_progress (
+                    user_id       INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                    chapter_slug  TEXT NOT NULL,
+                    completed     INTEGER NOT NULL DEFAULT 0,
+                    updated_at    TEXT NOT NULL,
+                    PRIMARY KEY (user_id, chapter_slug)
+                );
+
+                CREATE TABLE IF NOT EXISTS quiz_attempts (
+                    id              INTEGER PRIMARY KEY AUTOINCREMENT,
+                    user_id         INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                    chapter_slug    TEXT NOT NULL,
+                    score           INTEGER NOT NULL,
+                    total           INTEGER NOT NULL,
+                    missed_ids_json TEXT NOT NULL,
+                    created_at      TEXT NOT NULL
+                );
+                CREATE INDEX IF NOT EXISTS idx_quiz_attempts_user_chapter
+                    ON quiz_attempts(user_id, chapter_slug);
+
+                CREATE TABLE IF NOT EXISTS exercise_completions (
+                    user_id       INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                    exercise_id   TEXT NOT NULL,
+                    details_json  TEXT NOT NULL DEFAULT '{}',
+                    completed_at  TEXT NOT NULL,
+                    PRIMARY KEY (user_id, exercise_id)
+                );
+
+                PRAGMA user_version = 1;
+                ",
+            )
+            .map_err(|e| format!("Erreur migration SQLite v1: {e}"))?;
+            tx.commit().map_err(|e| e.to_string())?;
+        }
+
+        if current_version < 2 {
+            let tx = conn.transaction().map_err(|e| e.to_string())?;
+            tx.execute_batch(
+                "
+                CREATE TABLE IF NOT EXISTS user_garden_profiles (
+                    user_id            INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+                    soil_type          TEXT NOT NULL DEFAULT '',
+                    climate_zone       TEXT NOT NULL DEFAULT 'tempere',
+                    bed_count          INTEGER NOT NULL DEFAULT 4,
+                    bed_length_m       REAL NOT NULL DEFAULT 4.0,
+                    rotation_grid_json TEXT NOT NULL DEFAULT '',
+                    season_plan_json   TEXT NOT NULL DEFAULT '',
+                    garden_plan_json   TEXT NOT NULL DEFAULT '',
+                    notes              TEXT NOT NULL DEFAULT '',
+                    updated_at         TEXT NOT NULL
+                );
+
+                PRAGMA user_version = 2;
+                ",
+            )
+            .map_err(|e| format!("Erreur migration SQLite v2: {e}"))?;
+            tx.commit().map_err(|e| e.to_string())?;
+        }
+
         Ok(())
     }
 
@@ -789,5 +853,130 @@ impl Db {
 
     pub async fn get_user_progress_async(&self, user_id: i64) -> Result<UserProgress, String> {
         self.run(move |db| db.get_user_progress(user_id)).await
+    }
+
+    pub fn get_garden_profile(&self, user_id: i64) -> Result<GardenProfile, String> {
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let found = conn
+            .query_row(
+                "SELECT soil_type, climate_zone, bed_count, bed_length_m,
+                        rotation_grid_json, season_plan_json, garden_plan_json, notes, updated_at
+                 FROM user_garden_profiles
+                 WHERE user_id = ?1",
+                params![user_id],
+                |row| {
+                    Ok(GardenProfile {
+                        soil_type: row.get(0)?,
+                        climate_zone: row.get(1)?,
+                        bed_count: row.get(2)?,
+                        bed_length_m: row.get(3)?,
+                        rotation_grid_json: row.get(4)?,
+                        season_plan_json: row.get(5)?,
+                        garden_plan_json: row.get(6)?,
+                        notes: row.get(7)?,
+                        updated_at: row.get(8)?,
+                    })
+                },
+            )
+            .optional()
+            .map_err(|e| e.to_string())?;
+
+        Ok(found.unwrap_or_else(|| GardenProfile {
+            soil_type: String::new(),
+            climate_zone: "tempere".into(),
+            bed_count: 4,
+            bed_length_m: 4.0,
+            rotation_grid_json: String::new(),
+            season_plan_json: String::new(),
+            garden_plan_json: String::new(),
+            notes: String::new(),
+            updated_at: String::new(),
+        }))
+    }
+
+    pub async fn get_garden_profile_async(&self, user_id: i64) -> Result<GardenProfile, String> {
+        self.run(move |db| db.get_garden_profile(user_id)).await
+    }
+
+    pub fn upsert_garden_profile(
+        &self,
+        user_id: i64,
+        profile: &GardenProfile,
+    ) -> Result<GardenProfile, String> {
+        let soil = match profile.soil_type.as_str() {
+            "franc" | "argileux" | "sableux" | "limoneux" => profile.soil_type.as_str(),
+            _ => "",
+        };
+        let climate = match profile.climate_zone.as_str() {
+            "oceanique" | "tempere" | "continental" | "mediterraneen" => {
+                profile.climate_zone.as_str()
+            }
+            _ => "tempere",
+        };
+        let bed_count = profile.bed_count.clamp(1, 50);
+        let bed_length_m = if profile.bed_length_m.is_finite() {
+            (profile.bed_length_m.clamp(1.0, 50.0) * 10.0).round() / 10.0
+        } else {
+            4.0
+        };
+        let clamp_str = |s: &str, max_bytes: usize| -> String {
+            if s.len() <= max_bytes {
+                s.to_string()
+            } else {
+                String::new()
+            }
+        };
+        let rotation_grid_json = clamp_str(&profile.rotation_grid_json, MAX_PROFILE_JSON_BYTES);
+        let season_plan_json = clamp_str(&profile.season_plan_json, MAX_PROFILE_JSON_BYTES);
+        let garden_plan_json = clamp_str(&profile.garden_plan_json, MAX_PROFILE_JSON_BYTES);
+        let notes: String = profile
+            .notes
+            .trim()
+            .chars()
+            .take(MAX_PROFILE_NOTES_BYTES / 2)
+            .collect();
+        let now = now_iso();
+
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        conn.execute(
+            "INSERT INTO user_garden_profiles
+                (user_id, soil_type, climate_zone, bed_count, bed_length_m,
+                 rotation_grid_json, season_plan_json, garden_plan_json, notes, updated_at)
+             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)
+             ON CONFLICT(user_id) DO UPDATE SET
+                soil_type = excluded.soil_type,
+                climate_zone = excluded.climate_zone,
+                bed_count = excluded.bed_count,
+                bed_length_m = excluded.bed_length_m,
+                rotation_grid_json = CASE WHEN excluded.rotation_grid_json != '' THEN excluded.rotation_grid_json ELSE user_garden_profiles.rotation_grid_json END,
+                season_plan_json = CASE WHEN excluded.season_plan_json != '' THEN excluded.season_plan_json ELSE user_garden_profiles.season_plan_json END,
+                garden_plan_json = CASE WHEN excluded.garden_plan_json != '' THEN excluded.garden_plan_json ELSE user_garden_profiles.garden_plan_json END,
+                notes = excluded.notes,
+                updated_at = excluded.updated_at",
+            params![
+                user_id,
+                soil,
+                climate,
+                bed_count,
+                bed_length_m,
+                rotation_grid_json,
+                season_plan_json,
+                garden_plan_json,
+                notes,
+                now
+            ],
+        )
+        .map_err(|e| e.to_string())?;
+        drop(conn);
+        self.get_garden_profile(user_id)
+    }
+
+    pub async fn upsert_garden_profile_async(
+        &self,
+        user_id: i64,
+        profile: GardenProfile,
+    ) -> Result<GardenProfile, String> {
+        self.run(move |db| db.upsert_garden_profile(user_id, &profile))
+            .await
     }
 }

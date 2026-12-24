@@ -712,3 +712,47 @@ pub async fn sync_progress(
         }
     }
 }
+
+pub async fn get_garden_profile(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    match state.db.get_garden_profile_async(user.id).await {
+        Ok(profile) => (
+            StatusCode::OK,
+            Json(serde_json::json!({ "profile": profile })),
+        )
+            .into_response(),
+        Err(e) => {
+            tracing::error!("get_garden_profile error: {e}");
+            json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible de charger le profil potager.",
+            )
+        }
+    }
+}
+
+pub async fn save_garden_profile(
+    State(state): State<AppState>,
+    jar: CookieJar,
+    Json(req): Json<crate::db::GardenProfile>,
+) -> Response {
+    let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    match state.db.upsert_garden_profile_async(user.id, req).await {
+        Ok(profile) => (
+            StatusCode::OK,
+            Json(serde_json::json!({ "profile": profile })),
+        )
+            .into_response(),
+        Err(e) => {
+            tracing::error!("upsert_garden_profile error: {e}");
+            json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible d'enregistrer le profil potager.",
+            )
+        }
+    }
+}

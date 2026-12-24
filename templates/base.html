@@ -5,16 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page_title }}</title>
   <meta name="description" content="{{ meta_description }}">
+  <meta name="theme-color" content="#2F5938">
+  <link rel="canonical" href="{{ canonical_url }}">
+  <link rel="manifest" href="/manifest.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="L'Atelier du Sol Vivant">
   <meta property="og:title" content="{{ page_title }}">
   <meta property="og:description" content="{{ meta_description }}">
+  <meta property="og:url" content="{{ canonical_url }}">
   <meta property="og:image" content="{{ og_image }}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
-  <link rel="stylesheet" href="/static/css/fonts.css">
-  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" href="{{ assets.fonts_css }}">
+  <link rel="stylesheet" href="{{ assets.style_css }}">
+  <link rel="stylesheet" href="{{ assets.print_css }}" media="print">
+  {% if !json_ld.is_empty() %}
+  <script type="application/ld+json">{{ json_ld|safe }}</script>
+  {% endif %}
 </head>
 <body data-authenticated="{% if user.is_some() %}true{% else %}false{% endif %}">
   <a class="skip-link" href="#main-content">Aller au contenu principal</a>
@@ -37,9 +45,15 @@
 
       <nav class="main-nav" aria-label="Navigation principale">
         <a href="/" {% if active_nav == "accueil" %}aria-current="page"{% endif %}>Programme</a>
+        <a href="/legumes" {% if active_nav == "legumes" %}aria-current="page"{% endif %}>Légumes</a>
         <a href="/glossaire" {% if active_nav == "glossaire" %}aria-current="page"{% endif %}>Glossaire</a>
         <a href="/fiches" {% if active_nav == "fiches" %}aria-current="page"{% endif %}>Fiches</a>
         <a href="/carnet" {% if active_nav == "carnet" %}aria-current="page"{% endif %}>Carnet</a>
+        <button type="button" class="nav-search-btn" id="open-search-btn" aria-label="Rechercher dans tout le cours (Ctrl+K)" title="Rechercher (Ctrl+K)">
+          <span aria-hidden="true">⌕</span>
+          <span class="nav-search-label">Chercher</span>
+          <kbd aria-hidden="true">⌘K</kbd>
+        </button>
         {% match user %}
           {% when Some with (u) %}
             <div class="nav-user">
@@ -68,6 +82,7 @@
       </div>
       <div class="footer-links">
         <a href="/">Programme complet</a>
+        <a href="/legumes">Répertoire des légumes</a>
         <a href="/glossaire">Glossaire scientifique</a>
         <a href="/fiches">Fiches imprimables</a>
         <a href="/carnet">Carnet de bord</a>
@@ -76,7 +91,7 @@
     </div>
   </footer>
 
-  <script type="module" src="/static/js/app.js"></script>
+  <script type="module" src="{{ assets.app_js }}"></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>

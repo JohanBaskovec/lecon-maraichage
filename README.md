@@ -7,7 +7,7 @@ Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur H
 ## Lancer en local
 
 ```bash
-cargo run
+MARAICHAGE_SECURE_COOKIE=false cargo run
 ```
 
 Par défaut, le serveur écoute sur `http://127.0.0.1:3006` et crée la base SQLite dans `data/maraichage.db`.
@@ -18,7 +18,7 @@ Variables d'environnement disponibles :
 | :--- | :--- | :--- |
 | `BIND` (ou `MARAICHAGE_BIND`) | `127.0.0.1:3006` | Adresse et port d'écoute |
 | `DATABASE_URL` (ou `MARAICHAGE_DB`) | `data/maraichage.db` | Chemin SQLite (accepte le préfixe `sqlite://`) |
-| `MARAICHAGE_SECURE_COOKIE` | `false` | Mettre `true` en production derrière HTTPS/nginx |
+| `MARAICHAGE_SECURE_COOKIE` | `true` | Fail-closed (`__Host-` + `Secure`) en production ; mettre `false` en dev HTTP local |
 
 ## Tests
 
@@ -28,8 +28,10 @@ cargo test
 
 ## Structure du contenu
 
-- `content/course.toml` : plan complet des modules et chapitres (`published = true/false`).
-- `content/chapters/*.md` : chapitres en Markdown enrichi de directives :
+- `content/course.toml` : plan complet des modules, chapitres (`published = true/false`) et ateliers (`script`).
+- `content/glossary.toml` : glossaire scientifique (alimente `/glossaire` et les infobulles en ligne dans les chapitres).
+- `content/crops.toml` : répertoire des 16 légumes essentiels (`/legumes`) et des 4 zones climatiques.
+- `content/chapters/*.md` : chapitres en Markdown enrichi de directives (validées strictement au démarrage) :
   - `{{figure:fichier.webp|Légende|Texte alternatif}}`
   - `{{svg:identifiant}}` (définis dans `src/diagrams.rs`)
   - `{{widget:identifiant|Titre}}` (modules ES dans `static/js/`)

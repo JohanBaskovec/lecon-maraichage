@@ -1,13 +1,13 @@
 Réussir ses premiers radis, haricots et tomates d'été donne rapidement envie d'aller plus loin : manger ses propres salades fraîches en janvier sans chauffage, récolter ses propres semences d'une année sur l'autre, ou passer sereinement de deux planches d'essai à un potager nourricier de 100 à 300 m². Voici les trois leviers low-tech qui font basculer un potager de loisir vers une véritable autonomie sur quatre saisons.
 
-## 1. Étendre la saison sans chauffage : la physique des petits abris
+## Étendre la saison sans chauffage : la physique des petits abris
 
 Sous climat tempéré, les légumes d'hiver (mâche, épinards, poireaux, laitues d'hiver, radis d'hiver, choux) ne meurent pas du manque de chaleur en janvier : ils ralentissent surtout faute de **lumière** (jours courts) et souffrent des **vents glacés** qui dessèchent leurs feuilles quand le sol est gelé. Des abris très simples, non chauffés, suffisent à gagner **3 à 6 semaines** au printemps et à récolter tout l'hiver.
 
 ### Trois outils low-tech complémentaires
 
 1. **Le voile d'hivernage / forçage P17** (intissé polypropylène de 17 g/m²) : posé directement sur des arceaux bas ou même flottant sur des salades, il laisse passer **~85 % de la lumière et la pluie**, coupe le vent et retient une partie du rayonnement infrarouge nocturne du sol. Gain thermique : **+2 à +3 °C** (souvent décisif lors d'une gelée blanche à −2 °C en avril !). On peut le doubler (`P30` ou double `P17`) lors d'une vague de froid à −6 °C.
-2. **Le châssis froid (coffre bois + vitre inclinée vers le sud)** : sa masse d'air close se réchauffe par **effet de serre** (la vitre laisse entrer la lumière solaire à ondes courtes et piège la chaleur infrarouge réémise par la terre sombre). Gain : **+4 à +6 °C** le jour, idéal dès février-mars pour des semis précoces de radis, carottes primeurs, laitues et pour **endurcir** les plants en godets (Chapitre 4.2).
+2. **Le châssis froid (coffre bois + vitre inclinée vers le sud)** : sa masse d'air close se réchauffe par **effet de serre** (la vitre laisse entrer la lumière solaire à ondes courtes et piège la chaleur infrarouge réémise par la terre sombre). Gain : **+4 à +6 °C** le jour, idéal dès février-mars pour des semis précoces de radis, carottes primeurs, laitues et pour **endurcir** les plants en godets ([Chapitre 4.2](/cours/semis-en-godets)).
 3. **Le mini-tunnel nantais** (arceaux souples + film plastique transparent de 1 m de large) : protège une planche entière de 80 cm dès mars et réchauffe la terre de 3 à 5 °C avant les semis.
 
 :::attention Le piège mortel des abris fermés : la surchauffe !
@@ -22,7 +22,7 @@ Un sol légèrement humide stocke **beaucoup plus de chaleur** le jour qu'un sol
 
 {{svg:abris-thermiques}}
 
-## 2. Produire ses propres graines : reproductibles, F1 et règle de sécurité
+## Produire ses propres graines : reproductibles, F1 et règle de sécurité
 
 Acheter ses sachets chaque printemps est très pratique la première année. Mais récolter ses propres graines sur ses plants les plus sains adapte peu à peu vos variétés à **votre** sol et **votre** microclimat — gratuitement.
 
@@ -49,7 +49,7 @@ Les ennemis de la faculté germinative sont la **chaleur**, l'**humidité** et l
 
 {{figure:recolte-graines-maison.webp|Planche 2 — Produire ses semences reproductibles : fermentation et rinçage au tamis des graines de tomate, séchage sur pied des gousses de haricots, plumeaux de laitue et conservation au sec en bocal hermétique.|Illustration botanique d'un établi de récolte et conservation de graines de tomate, haricot et laitue}}
 
-## 3. Passer de 20 m² à 150–300 m² sans s'épuiser
+## Passer de 20 m² à 150–300 m² sans s'épuiser
 
 La promesse du maraîchage manuel sur sol vivant tient en un mot : **standardisation**. Un jardinier sur 20 m² peut bricoler au cas par cas ; à partir de 100 à 300 m² (de quoi nourrir abondamment une famille toute l'année), quelques règles d'organisation économisent des centaines d'heures :
 
@@ -67,7 +67,7 @@ La promesse du maraîchage manuel sur sol vivant tient en un mot : **standardisa
 - Pour changer d'échelle sans fatigue, **standardisez** la taille de vos planches et de vos bâches/filets, et agrandissez par paliers.
 :::
 
-## 4. Atelier pratique : choisissez le bon abri selon la météo
+## Atelier pratique : choisissez le bon abri selon la météo
 
 Testez la physique des abris froids sur quatre scénarios de fin d'hiver et début de printemps :
 

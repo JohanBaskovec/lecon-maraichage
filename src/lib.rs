@@ -194,9 +194,16 @@ pub fn build_router(state: AppState) -> Router {
         .route("/", get(routes::pages::index))
         .route("/cours/{slug}", get(routes::pages::chapter))
         .route("/glossaire", get(routes::pages::glossary))
+        .route("/legumes", get(routes::pages::crops))
         .route("/fiches", get(routes::pages::sheets))
         .route("/carnet", get(routes::pages::dashboard))
         .route("/compte", get(routes::pages::auth_page))
+        // SEO, search index & PWA
+        .route("/robots.txt", get(routes::pages::robots_txt))
+        .route("/sitemap.xml", get(routes::pages::sitemap_xml))
+        .route("/search-index.json", get(routes::pages::search_index))
+        .route("/manifest.webmanifest", get(assets::serve_manifest))
+        .route("/sw.js", get(assets::serve_sw))
         // Health check
         .route("/healthz", get(routes::api::healthz))
         // JSON API
@@ -223,10 +230,15 @@ pub fn build_router(state: AppState) -> Router {
             post(routes::api::complete_exercise),
         )
         .route("/api/v1/sync", post(routes::api::sync_progress))
+        .route(
+            "/api/v1/garden/profile",
+            get(routes::api::get_garden_profile).post(routes::api::save_garden_profile),
+        )
         // Embedded static assets (CSS, JS, WebP illustrations, WOFF2 fonts)
         .route("/favicon.ico", get(assets::serve_favicon))
         .route("/static/{*path}", get(assets::serve_static))
         .fallback(routes::pages::not_found)
+        .layer(axum::extract::DefaultBodyLimit::max(64 * 1024))
         .layer(middleware::from_fn(csrf_guard))
         .layer(middleware::from_fn(security_headers))
         .layer(CompressionLayer::new().compress_when(compression_predicate))

@@ -1,4 +1,9 @@
-import { isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import {
+  isExerciseCompletedLocal,
+  loadGardenProfileLocal,
+  recordExerciseComplete,
+  saveGardenProfilePatch,
+} from "./app.js";
 import { restoreFocus } from "./widget-common.js";
 
 const GROUPS = [
@@ -88,7 +93,7 @@ function evaluateGrid(grid) {
     }
   }
 
-  // Check if at least 2 beds follow the ideal classic order (fruits->racines->feuilles->legum cyclic)
+  // Check if beds follow the ideal classic order (fruits->racines->feuilles->legum cyclic)
   let classicBeds = 0;
   for (let r = 0; r < 4; r++) {
     let isClassic = true;
@@ -112,7 +117,22 @@ function mountRotationWidget() {
   if (!host) return;
 
   let grid = createInitialGrid();
+  const saved = loadGardenProfileLocal();
+  if (saved.rotation_grid_json) {
+    try {
+      const parsed = JSON.parse(saved.rotation_grid_json);
+      if (
+        Array.isArray(parsed) &&
+        parsed.length === 4 &&
+        parsed.every((row) => Array.isArray(row) && row.length === 4 && row.every((cell) => GROUP_MAP[cell]))
+      ) {
+        grid = parsed;
+      }
+    } catch {}
+  }
+
   let done = isExerciseCompletedLocal("simulateur-rotation");
+  let savedNote = "";
 
   function render(focusSelector = null) {
     const res = evaluateGrid(grid);
@@ -209,9 +229,12 @@ function mountRotationWidget() {
         }
       </div>
 
-      <div class="lab-actions-row">
+      <div class="lab-actions-row no-print">
         <button type="button" class="btn btn-secondary" id="rot-reset">Réinitialiser la grille</button>
+        <button type="button" class="btn btn-primary" id="rot-save">Enregistrer dans Mon Potager</button>
+        <button type="button" class="btn btn-secondary" id="rot-print">Imprimer ce plan</button>
       </div>
+      ${savedNote ? `<p class="plan-saved-note" role="status">${savedNote}</p>` : ""}
     `;
 
     host.querySelectorAll(".rot-cell").forEach((btn) => {
@@ -220,14 +243,24 @@ function mountRotationWidget() {
         const c = Number(btn.dataset.c);
         const idx = GROUP_IDS.indexOf(grid[r][c]);
         grid[r][c] = GROUP_IDS[(idx + 1) % GROUP_IDS.length];
+        savedNote = "";
         render(`.rot-cell[data-r="${r}"][data-c="${c}"]`);
       });
     });
 
     host.querySelector("#rot-reset")?.addEventListener("click", () => {
       grid = createInitialGrid();
+      savedNote = "";
       render("#rot-reset");
     });
+
+    host.querySelector("#rot-save")?.addEventListener("click", async () => {
+      await saveGardenProfilePatch({ rotation_grid_json: JSON.stringify(grid) });
+      savedNote = "✓ Rotation enregistrée dans votre Carnet (« Mon Potager »).";
+      render("#rot-save");
+    });
+
+    host.querySelector("#rot-print")?.addEventListener("click", () => window.print());
 
     restoreFocus(host, focusSelector);
   }

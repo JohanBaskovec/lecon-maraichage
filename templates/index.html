@@ -95,7 +95,7 @@
               {% match ch.cover_image %}
                 {% when Some with (img) %}
                 <div class="chapter-thumb" aria-hidden="true">
-                  <img src="/static/img/{{ img }}" alt="" loading="lazy" decoding="async">
+                  <img src="/static/img/{{ img }}" alt=""{% if let Some(w) = ch.cover_width %} width="{{ w }}"{% endif %}{% if let Some(h) = ch.cover_height %} height="{{ h }}"{% endif %} loading="lazy" decoding="async">
                 </div>
                 {% when None %}
               {% endmatch %}

@@ -15,7 +15,7 @@
     </header>
 
     <div class="sheets-stack">
-      <article class="sheet-card">
+      <article class="sheet-card" id="fiche-1">
         <header class="sheet-card-head">
           <span class="sheet-num">Fiche 1</span>
           <h2>Les 7 grandes familles potagères &amp; la rotation sur 4 ans</h2>
@@ -44,7 +44,7 @@
         <p class="sheet-tip"><strong>Réflexe clé :</strong> coupez les haricots, pois et fèves au ras du sol en fin de culture en laissant les racines en place, et ramassez chaque tubercule de pomme de terre oublié (foyer hivernal du mildiou).</p>
       </article>
 
-      <article class="sheet-card">
+      <article class="sheet-card" id="fiche-2">
         <header class="sheet-card-head">
           <span class="sheet-num">Fiche 2</span>
           <h2>Repères de semis : profondeur, température et levée</h2>
@@ -79,7 +79,7 @@
         <p class="sheet-tip"><strong>Règle universelle :</strong> semez à 2–3× l'épaisseur de la graine, plombez légèrement (ou voile de compost tamisé en sol argileux battant), et gardez humide sans noyer jusqu'à la levée.</p>
       </article>
 
-      <article class="sheet-card">
+      <article class="sheet-card" id="fiche-3">
         <header class="sheet-card-head">
           <span class="sheet-num">Fiche 3</span>
           <h2>Les paillis vivants &amp; le rapport Carbone / Azote (C/N)</h2>
@@ -107,11 +107,21 @@
         <p class="sheet-tip"><strong>Arrosage :</strong> toujours arroser généreusement <em>avant</em> de poser le paillis sur sol sec, puis arroser copieux (10–15 L/m²) tous les 3 à 5 jours au pied le matin tôt (ou goutte-à-goutte gravitaire / oyas au-delà de 30–40 m²).</p>
       </article>
 
-      <article class="sheet-card">
+      <article class="sheet-card" id="fiche-4">
         <header class="sheet-card-head">
           <span class="sheet-num">Fiche 4</span>
-          <h2>Calendrier mémo de première année (climat tempéré)</h2>
+          <h2>Calendrier mémo de première année (adaptable par climat)</h2>
         </header>
+        <div class="sheet-climate-bar no-print" role="group" aria-label="Adapter le calendrier à votre climat">
+          <span class="sheet-climate-label">Zone climatique :</span>
+          {% for cl in climates %}
+          <button type="button" class="pill-btn {% if cl.id == "tempere" %}is-active{% endif %}" aria-pressed="{% if cl.id == "tempere" %}true{% else %}false{% endif %}" data-sheet-climate="{{ cl.id }}">{{ cl.short_label }}</button>
+          {% endfor %}
+        </div>
+        <div class="sheet-climate-box" id="sheet-climate-box">
+          <strong>Climat tempéré de plaine (référence)</strong> — Fin habituelle des gelées : <em>Mi-mai (Saints de Glace)</em>.
+          <span id="sheet-climate-summary">Semis rustiques de mars à avril ; plantations frileuses (tomates, courgettes, haricots) après mi-mai.</span>
+        </div>
         <div class="sheet-seasons-grid">
           <div class="sheet-season">
             <h3>Printemps (Mars – Mai)</h3>
@@ -120,6 +130,7 @@
               <li><strong>Avril :</strong> faux-semis puis carottes et betteraves ; poser les <strong>filets anti-insectes dès le semis/plantation</strong> (sur planche rotée !) ; rempoter et aérer les châssis dès que le soleil sort.</li>
               <li><strong>Mi-mai :</strong> après les dernières gelées, planter tomates/courgettes (endurcies 7 j) et semer haricots verts.</li>
             </ul>
+            <p class="sheet-season-climate" id="sheet-cl-spring"></p>
           </div>
           <div class="sheet-season">
             <h3>Été (Juin – Août)</h3>
@@ -128,6 +139,7 @@
               <li><strong>Juillet :</strong> récolter courgettes jeunes (20 cm) et haricots souvent ; arroser au pied le matin tôt ; épamprer les 30 cm bas des tomates.</li>
               <li><strong>Mi-août :</strong> semer mâche, épinards d'hiver, radis d'automne et engrais vert (phacélie) sur les planches libérées.</li>
             </ul>
+            <p class="sheet-season-climate" id="sheet-cl-summer"></p>
           </div>
           <div class="sheet-season">
             <h3>Automne – Hiver (Sept. – Fév.)</h3>
@@ -136,11 +148,12 @@
               <li><strong>Novembre :</strong> couvrir toute planche libre de feuilles mortes ou compost ; décrasser les lames au sable sec + huile non siccative, huiler les manches en frêne.</li>
               <li><strong>Hiver :</strong> récolter mâche, poireaux et panais sous paillis ou voile P17 ; préparer le plan de rotation dans le carnet.</li>
             </ul>
+            <p class="sheet-season-climate" id="sheet-cl-autumn"></p>
           </div>
         </div>
       </article>
 
-      <article class="sheet-card">
+      <article class="sheet-card" id="fiche-5">
         <header class="sheet-card-head">
           <span class="sheet-num">Fiche 5</span>
           <h2>Diagnostic rapide : auxiliaires, ravageurs &amp; maladies</h2>
@@ -168,7 +181,7 @@
         <p class="sheet-tip"><strong>Règle sanitaire :</strong> la bouillie bordelaise (cuivre) s'accumule durablement dans le sol et nuit aux vers de terre et mycorhizes — privilégiez toujours aération, paillage, filets et variétés tolérantes.</p>
       </article>
 
-      <article class="sheet-card">
+      <article class="sheet-card" id="fiche-6">
         <header class="sheet-card-head">
           <span class="sheet-num">Fiche 6</span>
           <h2>Repiquage, abris froids &amp; conservation d'hiver</h2>
@@ -202,6 +215,7 @@
         </div>
       </article>
     </div>
+    <script type="application/json" id="sheets-climates-data">{{ climates_json|safe }}</script>
   </div>
 </section>
 {% endblock %}

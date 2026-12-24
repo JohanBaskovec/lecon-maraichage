@@ -20,6 +20,7 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     [[modules.chapters.exercises]]
     id = "test-bocal"
     title = "Simulateur du test du bocal"
+    script = "widget-bocal.js"
 
   [[modules.chapters]]
   slug = "comment-pousse-une-plante"
@@ -34,6 +35,7 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     [[modules.chapters.exercises]]
     id = "croissance-plante"
     title = "Simulateur de germination et croissance"
+    script = "widget-plante.js"
 
   [[modules.chapters]]
   slug = "observer-son-terrain"
@@ -48,6 +50,7 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     [[modules.chapters.exercises]]
     id = "boussole-terrain"
     title = "Simulateur d'ensoleillement et d'ombres"
+    script = "widget-boussole.js"
 
 [[modules]]
 id = "outils-manuels"
@@ -68,6 +71,7 @@ summary = "Un petit jeu d'outils bien choisis suffit pour cultiver plusieurs cen
     [[modules.chapters.exercises]]
     id = "outils-gestes"
     title = "Atelier : quel outil pour ce geste ?"
+    script = "widget-outils.js"
 
   [[modules.chapters]]
   slug = "affuter-et-entretenir"
@@ -82,6 +86,7 @@ summary = "Un petit jeu d'outils bien choisis suffit pour cultiver plusieurs cen
     [[modules.chapters.exercises]]
     id = "atelier-entretien"
     title = "Atelier : 5 diagnostics d'entretien d'outils"
+    script = "widget-entretien.js"
 
 [[modules]]
 id = "planches-permanentes"
@@ -102,6 +107,7 @@ summary = "Dessiner des planches de 75 à 80 cm de large qu'on ne piétine plus 
     [[modules.chapters.exercises]]
     id = "atelier-compost"
     title = "Mélangeur scientifique de compost (C/N)"
+    script = "widget-compost.js"
 
   [[modules.chapters]]
   slug = "faux-semis"
@@ -116,6 +122,7 @@ summary = "Dessiner des planches de 75 à 80 cm de large qu'on ne piétine plus 
     [[modules.chapters.exercises]]
     id = "simulateur-faux-semis"
     title = "Simulateur de faux-semis et profondeur de sarclage"
+    script = "widget-faux-semis.js"
 
 [[modules]]
 id = "semis-et-plants"
@@ -136,6 +143,7 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
     [[modules.chapters.exercises]]
     id = "sachet-graines"
     title = "Atelier : décrypter un sachet et semer juste"
+    script = "widget-sachet.js"
 
   [[modules.chapters]]
   slug = "semis-en-godets"
@@ -150,12 +158,13 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
     [[modules.chapters.exercises]]
     id = "atelier-godets"
     title = "Simulateur pépinière : élever un plant trapu en godets"
+    script = "widget-godets.js"
 
 [[modules]]
 id = "rotations-associations"
 number = 5
-title = "Familles botaniques, rotations et associations"
-summary = "Éviter d'épuiser la terre et limiter naturellement les maladies grâce aux grandes familles de légumes et aux engrais verts."
+title = "Familles botaniques, rotations et plan de potager"
+summary = "Éviter d'épuiser la terre grâce aux grandes familles et aux engrais verts, dessiner un plan cohérent (même sur petite surface) et gérer les vivaces."
 
   [[modules.chapters]]
   slug = "grandes-familles-legumes"
@@ -170,6 +179,22 @@ summary = "Éviter d'épuiser la terre et limiter naturellement les maladies gr�
     [[modules.chapters.exercises]]
     id = "simulateur-rotation"
     title = "Simulateur de rotation sur 4 planches et 4 ans"
+    script = "widget-rotation.js"
+
+  [[modules.chapters]]
+  slug = "plan-potager-associations-vivaces"
+  number = "5.2"
+  title = "Dessiner son plan de potager, associer les légumes et dompter les vivaces"
+  subtitle = "Orientation et strates végétales, vraie science des associations, bacs et petits espaces, chiendent/liseron/rumex, limaces et atelier planificateur."
+  published = true
+  file = "chapters/05b-plan-associations-vivaces.md"
+  quiz = "chapters/05b-plan-associations-vivaces.quiz.toml"
+  cover_image = "plan-potager-strates.webp"
+
+    [[modules.chapters.exercises]]
+    id = "plan-potager"
+    title = "Atelier : dessiner son plan de potager par strates"
+    script = "widget-plan-potager.js"
 
 [[modules]]
 id = "eau-et-paillage"
@@ -190,6 +215,7 @@ summary = "Garder l'humidité dans le sol, protéger la terre du soleil brûlant
     [[modules.chapters.exercises]]
     id = "simulateur-arrosage"
     title = "Simulateur d'été : paillage et arrosage sur 7 jours"
+    script = "widget-arrosage.js"
 
   [[modules.chapters]]
   slug = "tuteurage-taille-irrigation"
@@ -204,6 +230,7 @@ summary = "Garder l'humidité dans le sol, protéger la terre du soleil brûlant
     [[modules.chapters.exercises]]
     id = "atelier-taille"
     title = "Atelier : 5 gestes d'entretien d'été au potager"
+    script = "widget-taille.js"
 
 [[modules]]
 id = "sante-cultures"
@@ -224,6 +251,7 @@ summary = "Inviter les auxiliaires au potager, poser un filet anti-insectes au b
     [[modules.chapters.exercises]]
     id = "ami-ou-ravageur"
     title = "Atelier diagnostic : allié précieux ou ravageur ?"
+    script = "widget-auxiliaires.js"
 
   [[modules.chapters]]
   slug = "maladies-et-diagnostics"
@@ -238,6 +266,7 @@ summary = "Inviter les auxiliaires au potager, poser un filet anti-insectes au b
     [[modules.chapters.exercises]]
     id = "atelier-maladies"
     title = "Atelier diagnostic : quelle maladie ou quel trouble physiologique ?"
+    script = "widget-maladies.js"
 
 [[modules]]
 id = "premiere-saison"
@@ -249,7 +278,7 @@ summary = "Enchaîner des cultures simples du printemps à l'hiver, prolonger la
   slug = "calendrier-premiere-saison"
   number = "8.1"
   title = "Votre premier calendrier de culture mois par mois"
-  subtitle = "8 légumes faciles, successions sur une même planche, récolte au meilleur goût, conservation naturelle et planificateur annuel."
+  subtitle = "8 légumes faciles, zones climatiques de France, successions sur une même planche, récolte au meilleur goût, conservation naturelle et planificateur annuel."
   published = true
   file = "chapters/08-premiere-saison.md"
   quiz = "chapters/08-premiere-saison.quiz.toml"
@@ -258,6 +287,7 @@ summary = "Enchaîner des cultures simples du printemps à l'hiver, prolonger la
     [[modules.chapters.exercises]]
     id = "planificateur-saison"
     title = "Planificateur de 3 cultures successives sur l'année"
+    script = "widget-saison.js"
 
   [[modules.chapters]]
   slug = "quatre-saisons-et-graines"
@@ -272,5 +302,4 @@ summary = "Enchaîner des cultures simples du printemps à l'hiver, prolonger la
     [[modules.chapters.exercises]]
     id = "simulateur-abris"
     title = "Simulateur d'abris froids : protéger sans surchauffer"
-
-
+    script = "widget-abris.js"

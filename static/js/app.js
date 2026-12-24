@@ -1,7 +1,77 @@
 const STORAGE_KEY = "maraichage_local_progress_v1";
+const GARDEN_PROFILE_KEY = "maraichage_garden_profile_v1";
 
 export function isAuthenticated() {
   return document.body.dataset.authenticated === "true";
+}
+
+export function loadGardenProfileLocal() {
+  try {
+    const raw = localStorage.getItem(GARDEN_PROFILE_KEY);
+    if (!raw) {
+      return {
+        soil_type: "",
+        climate_zone: "tempere",
+        bed_count: 4,
+        bed_length_m: 4,
+        rotation_grid_json: "",
+        season_plan_json: "",
+        garden_plan_json: "",
+        notes: "",
+      };
+    }
+    const parsed = JSON.parse(raw);
+    return {
+      soil_type: typeof parsed.soil_type === "string" ? parsed.soil_type : "",
+      climate_zone: typeof parsed.climate_zone === "string" ? parsed.climate_zone : "tempere",
+      bed_count: Number(parsed.bed_count) || 4,
+      bed_length_m: Number(parsed.bed_length_m) || 4,
+      rotation_grid_json: typeof parsed.rotation_grid_json === "string" ? parsed.rotation_grid_json : "",
+      season_plan_json: typeof parsed.season_plan_json === "string" ? parsed.season_plan_json : "",
+      garden_plan_json: typeof parsed.garden_plan_json === "string" ? parsed.garden_plan_json : "",
+      notes: typeof parsed.notes === "string" ? parsed.notes : "",
+    };
+  } catch {
+    return {
+      soil_type: "",
+      climate_zone: "tempere",
+      bed_count: 4,
+      bed_length_m: 4,
+      rotation_grid_json: "",
+      season_plan_json: "",
+      garden_plan_json: "",
+      notes: "",
+    };
+  }
+}
+
+export async function saveGardenProfilePatch(patch) {
+  const merged = { ...loadGardenProfileLocal(), ...patch };
+  try {
+    localStorage.setItem(GARDEN_PROFILE_KEY, JSON.stringify(merged));
+  } catch {}
+
+  if (isAuthenticated()) {
+    try {
+      const res = await fetch("/api/v1/garden/profile", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(merged),
+      });
+      if (res.ok) {
+        const data = await res.json();
+        if (data.profile) {
+          try {
+            localStorage.setItem(GARDEN_PROFILE_KEY, JSON.stringify(data.profile));
+          } catch {}
+          return data.profile;
+        }
+      }
+    } catch {
+      // Keep local fallback when offline.
+    }
+  }
+  return merged;
 }
 
 export function loadLocalProgress() {
@@ -305,6 +375,11 @@ function initChapterReadToggle() {
 }
 
 function initChapterReadingUX() {
+  const tocDetails = document.getElementById("toc-details");
+  if (tocDetails && window.matchMedia && window.matchMedia("(max-width: 960px)").matches) {
+    tocDetails.open = false;
+  }
+
   const bar = document.getElementById("reading-progress-bar");
   const article = document.querySelector(".chapter-article");
   if (bar && article) {
@@ -833,6 +908,35 @@ function initGlossarySearch() {
   });
 }
 
+async function initAutoSync() {
+  if (!isAuthenticated() || !hasLocalProgress()) return;
+  try {
+    const res = await fetch("/api/v1/sync", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(buildSyncPayload()),
+    });
+    if (res.ok) {
+      const body = await res.json().catch(() => ({}));
+      if (body.synced !== false) {
+        clearLocalProgress();
+      }
+    }
+  } catch {
+    // Retry on next online page load.
+  }
+}
+
+function initServiceWorker() {
+  if (!("serviceWorker" in navigator)) return;
+  if (window.location.protocol !== "https:") return;
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {
+      // Ignore registration failures in restricted/private environments.
+    });
+  });
+}
+
 export function escapeHtml(str) {
   return String(str)
     .replaceAll("&", "&amp;")
@@ -843,6 +947,9 @@ export function escapeHtml(str) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+  if (window.__maraichageBooted) return;
+  window.__maraichageBooted = true;
+
   initPrintButton();
   initLogoutButtons();
   initHomeProgress();
@@ -852,4 +959,17 @@ document.addEventListener("DOMContentLoaded", () => {
   initAnonymousDashboard();
   initAuthForms();
   initGlossarySearch();
+  initAutoSync();
+  initServiceWorker();
+
+  import("./features.js")
+    .then((mod) => {
+      mod.initGlobalSearch();
+      mod.initInlineGlossaryTooltips();
+      mod.initCropsDirectory();
+      mod.initSheetsClimate();
+      mod.initGardenProfileDashboard();
+      mod.initExpressReview();
+    })
+    .catch(() => {});
 });

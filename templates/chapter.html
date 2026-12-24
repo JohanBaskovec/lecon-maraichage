@@ -30,15 +30,17 @@
     <div class="chapter-layout">
       <aside class="chapter-toc" aria-label="Sommaire du chapitre">
         <div class="toc-sticky">
-          <p class="toc-heading">Dans ce chapitre</p>
-          <ol class="toc-list">
-            {% for item in chapter.toc %}
-            <li><a href="#{{ item.id }}">{{ item.text }}</a></li>
-            {% endfor %}
-            {% if chapter.summary.has_quiz %}
-            <li><a href="#controle-connaissances">Contrôle de connaissances</a></li>
-            {% endif %}
-          </ol>
+          <details class="toc-details" id="toc-details" open>
+            <summary class="toc-heading">Dans ce chapitre</summary>
+            <ol class="toc-list">
+              {% for item in chapter.toc %}
+              <li><a href="#{{ item.id }}">{{ item.text }}</a></li>
+              {% endfor %}
+              {% if chapter.summary.has_quiz %}
+              <li><a href="#controle-connaissances">Contrôle de connaissances</a></li>
+              {% endif %}
+            </ol>
+          </details>
 
           <div class="toc-progress-card">
             <p class="toc-status-line" id="toc-read-status">
@@ -133,10 +135,10 @@
 {% endblock %}
 
 {% block scripts %}
-{% for script in widget_scripts %}
-<script type="module" src="/static/js/{{ script }}"></script>
+{% for script_url in widget_script_urls %}
+<script type="module" src="{{ script_url }}"></script>
 {% endfor %}
 {% if chapter.summary.has_quiz %}
-<script type="module" src="/static/js/quiz.js"></script>
+<script type="module" src="{{ assets.quiz_js }}"></script>
 {% endif %}
 {% endblock %}

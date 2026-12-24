@@ -1,3 +1,4 @@
+use crate::assets::{asset_exists, webp_dimensions};
 use crate::diagrams::render_svg;
 use include_dir::{include_dir, Dir};
 use pulldown_cmark::{html, Options, Parser};
@@ -44,6 +45,74 @@ struct ChapterManifest {
 pub struct ExerciseMeta {
     pub id: String,
     pub title: String,
+    pub script: String,
+}
+
+#[derive(Debug, Clone, Deserialize)]
+struct GlossaryManifest {
+    pub entries: Vec<GlossaryEntry>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct GlossaryEntry {
+    pub slug: String,
+    pub term: String,
+    pub category_key: String,
+    pub category_label: String,
+    pub definition: String,
+    pub chapter_number: String,
+    pub chapter_slug: String,
+    #[serde(default)]
+    pub aliases: Vec<String>,
+}
+
+#[derive(Debug, Clone, Deserialize)]
+struct CropsManifest {
+    pub climates: Vec<ClimateZone>,
+    pub crops: Vec<CropEntry>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct ClimateZone {
+    pub id: String,
+    pub label: String,
+    pub short_label: String,
+    pub spring_shift_months: i32,
+    pub frost_end: String,
+    pub summary: String,
+    pub spring_note: String,
+    pub summer_note: String,
+    pub autumn_note: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct CropEntry {
+    pub slug: String,
+    pub name: String,
+    pub family: String,
+    pub family_key: String,
+    pub category: String,
+    pub difficulty: String,
+    pub mode: String,
+    pub sow_months: Vec<u8>,
+    pub plant_months: Vec<u8>,
+    pub harvest_months: Vec<u8>,
+    pub depth_mm: String,
+    pub temp_soil: String,
+    pub germination_days: String,
+    pub spacing: String,
+    pub rows_per_bed: String,
+    pub sun_hours: String,
+    pub compost_need: String,
+    pub water_need: String,
+    pub companions: Vec<String>,
+    pub avoid: Vec<String>,
+    pub key_gesture: String,
+    pub main_issue: String,
+    pub harvest_tip: String,
+    pub storage_tip: String,
+    pub chapter_slug: String,
+    pub chapter_number: String,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -121,6 +190,8 @@ pub struct ChapterSummary {
     pub published: bool,
     pub reading_minutes: usize,
     pub cover_image: Option<String>,
+    pub cover_width: Option<u32>,
+    pub cover_height: Option<u32>,
     pub has_quiz: bool,
     pub quiz_question_count: usize,
     pub exercises: Vec<ExerciseMeta>,
@@ -157,7 +228,15 @@ pub struct CourseCatalog {
     pub published_order: Vec<String>,
     pub valid_chapters: HashSet<String>,
     pub valid_exercises: HashSet<String>,
+    pub referenced_images: HashSet<String>,
+    pub glossary: Vec<GlossaryEntry>,
+    pub crops: Vec<CropEntry>,
+    pub climates: Vec<ClimateZone>,
     pub dashboard_catalog_json: String,
+    pub revision_bank_json: String,
+    pub search_index_json: String,
+    pub crops_json: String,
+    pub climates_json: String,
 }
 
 pub fn escape_json_for_script(raw: &str) -> String {
@@ -174,11 +253,30 @@ impl CourseCatalog {
         let manifest: CourseManifest = toml::from_str(raw_manifest)
             .map_err(|e| format!("Erreur de parsing dans content/course.toml: {e}"))?;
 
+        let raw_glossary = CONTENT_DIR
+            .get_file("glossary.toml")
+            .and_then(|f| f.contents_utf8())
+            .ok_or("content/glossary.toml introuvable")?;
+        let glossary_manifest: GlossaryManifest = toml::from_str(raw_glossary)
+            .map_err(|e| format!("Erreur de parsing dans content/glossary.toml: {e}"))?;
+        let glossary = glossary_manifest.entries;
+
+        let raw_crops = CONTENT_DIR
+            .get_file("crops.toml")
+            .and_then(|f| f.contents_utf8())
+            .ok_or("content/crops.toml introuvable")?;
+        let crops_manifest: CropsManifest = toml::from_str(raw_crops)
+            .map_err(|e| format!("Erreur de parsing dans content/crops.toml: {e}"))?;
+        let climates = crops_manifest.climates;
+        let crops = crops_manifest.crops;
+
         let mut modules = Vec::new();
         let mut chapters_by_slug = HashMap::new();
         let mut published_order = Vec::new();
         let mut valid_chapters = HashSet::new();
         let mut valid_exercises = HashSet::new();
+        let mut referenced_images = HashSet::new();
+        referenced_images.insert("hero-potager.webp".to_string());
 
         for m in manifest.modules {
             let mut ch_summaries = Vec::new();
@@ -193,7 +291,45 @@ impl CourseCatalog {
                         .and_then(|f| f.contents_utf8())
                         .ok_or_else(|| format!("Fichier {md_rel} introuvable"))?;
 
-                    let (html_body, toc, reading_minutes) = render_chapter_markdown(md_raw);
+                    // Validate declared exercises and scripts
+                    let mut declared_widgets = HashSet::new();
+                    for ex in &ch.exercises {
+                        let js_path = format!("js/{}", ex.script);
+                        if !asset_exists(&js_path) {
+                            return Err(format!(
+                                "Script d'atelier introuvable pour {} ({}): static/{js_path}",
+                                ch.slug, ex.id
+                            ));
+                        }
+                        declared_widgets.insert(ex.id.as_str());
+                    }
+
+                    // Validate cover image
+                    let (cover_width, cover_height) = if let Some(cov) = ch.cover_image.as_deref() {
+                        let img_path = format!("img/{cov}");
+                        if !asset_exists(&img_path) {
+                            return Err(format!(
+                                "Image de couverture introuvable pour {}: static/{img_path}",
+                                ch.slug
+                            ));
+                        }
+                        referenced_images.insert(cov.to_string());
+                        match webp_dimensions(cov) {
+                            Some((w, h)) => (Some(w), Some(h)),
+                            None => (None, None),
+                        }
+                    } else {
+                        (None, None)
+                    };
+
+                    let (raw_html, toc, reading_minutes, chapter_imgs) =
+                        render_chapter_markdown(md_raw, &ch.slug, &declared_widgets)?;
+                    for img in chapter_imgs {
+                        referenced_images.insert(img);
+                    }
+
+                    // Enhance first prose occurrences of glossary terms with inline interactive definitions.
+                    let html_body = annotate_inline_glossary(&raw_html, &ch.slug, &glossary);
 
                     let quiz = if let Some(quiz_rel) = ch.quiz.as_deref() {
                         let quiz_raw = CONTENT_DIR
@@ -231,6 +367,8 @@ impl CourseCatalog {
                         published: true,
                         reading_minutes,
                         cover_image: ch.cover_image.clone(),
+                        cover_width,
+                        cover_height,
                         has_quiz: quiz.is_some(),
                         quiz_question_count,
                         exercises: ch.exercises.clone(),
@@ -262,6 +400,8 @@ impl CourseCatalog {
                         published: false,
                         reading_minutes: 0,
                         cover_image: ch.cover_image,
+                        cover_width: None,
+                        cover_height: None,
                         has_quiz: false,
                         quiz_question_count: 0,
                         exercises: Vec::new(),
@@ -276,6 +416,33 @@ impl CourseCatalog {
                 summary: m.summary,
                 chapters: ch_summaries,
             });
+        }
+
+        // Strict integrity validation of glossary & crops against published chapters
+        let mut seen_glossary_slugs = HashSet::new();
+        for g in &glossary {
+            if !seen_glossary_slugs.insert(g.slug.as_str()) {
+                return Err(format!("Slug de glossaire dupliqué : {}", g.slug));
+            }
+            if !valid_chapters.contains(&g.chapter_slug) {
+                return Err(format!(
+                    "Entrée glossaire '{}' pointe vers un chapitre invalide : {}",
+                    g.term, g.chapter_slug
+                ));
+            }
+        }
+
+        let mut seen_crop_slugs = HashSet::new();
+        for c in &crops {
+            if !seen_crop_slugs.insert(c.slug.as_str()) {
+                return Err(format!("Slug de légume dupliqué : {}", c.slug));
+            }
+            if !valid_chapters.contains(&c.chapter_slug) {
+                return Err(format!(
+                    "Fiche légume '{}' pointe vers un chapitre invalide : {}",
+                    c.name, c.chapter_slug
+                ));
+            }
         }
 
         // Link previous / next published chapters.
@@ -343,6 +510,130 @@ impl CourseCatalog {
             &serde_json::to_string(&dashboard_chapters).unwrap_or_else(|_| "[]".into()),
         );
 
+        // Full cross-chapter revision question bank for /carnet "Révision express"
+        let mut revision_bank: Vec<serde_json::Value> = Vec::new();
+        for slug in &published_order {
+            if let Some(ch) = chapters_by_slug.get(slug) {
+                if let Some(quiz) = &ch.quiz {
+                    for q in &quiz.questions {
+                        if let Ok(mut val) = serde_json::to_value(q) {
+                            if let Some(obj) = val.as_object_mut() {
+                                obj.insert(
+                                    "chapter_slug".into(),
+                                    serde_json::json!(ch.summary.slug),
+                                );
+                                obj.insert(
+                                    "chapter_number".into(),
+                                    serde_json::json!(ch.summary.number),
+                                );
+                                obj.insert(
+                                    "chapter_title".into(),
+                                    serde_json::json!(ch.summary.title),
+                                );
+                            }
+                            revision_bank.push(val);
+                        }
+                    }
+                }
+            }
+        }
+        let revision_bank_json = escape_json_for_script(
+            &serde_json::to_string(&revision_bank).unwrap_or_else(|_| "[]".into()),
+        );
+
+        // Global instant search index (chapters, H2 sections, glossary terms, crops, memo sheets)
+        let mut search_items: Vec<serde_json::Value> = Vec::new();
+        for slug in &published_order {
+            if let Some(ch) = chapters_by_slug.get(slug) {
+                search_items.push(serde_json::json!({
+                    "kind": "chapitre",
+                    "badge": format!("Chapitre {}", ch.summary.number),
+                    "title": ch.summary.title,
+                    "snippet": ch.summary.subtitle,
+                    "url": format!("/cours/{}", ch.summary.slug),
+                    "keywords": format!("{} {}", ch.summary.module_title, ch.summary.subtitle),
+                }));
+                for item in &ch.toc {
+                    search_items.push(serde_json::json!({
+                        "kind": "section",
+                        "badge": format!("Ch. {} · Section", ch.summary.number),
+                        "title": item.text,
+                        "snippet": ch.summary.title,
+                        "url": format!("/cours/{}#{}", ch.summary.slug, item.id),
+                        "keywords": ch.summary.title,
+                    }));
+                }
+            }
+        }
+        for g in &glossary {
+            search_items.push(serde_json::json!({
+                "kind": "glossaire",
+                "badge": format!("Glossaire · {}", g.category_label),
+                "title": g.term,
+                "snippet": g.definition,
+                "url": format!("/glossaire#terme-{}", g.slug),
+                "keywords": g.aliases.join(" "),
+            }));
+        }
+        for c in &crops {
+            search_items.push(serde_json::json!({
+                "kind": "legume",
+                "badge": format!("Légume · {}", c.family),
+                "title": c.name,
+                "snippet": format!("{} — {} · {}", c.mode, c.spacing, c.key_gesture),
+                "url": format!("/legumes#legume-{}", c.slug),
+                "keywords": format!("{} {} {} {}", c.family, c.companions.join(" "), c.main_issue, c.storage_tip),
+            }));
+        }
+        for (idx, title, desc) in [
+            (
+                1,
+                "Fiche 1 : Les 7 grandes familles & rotation 4 ans",
+                "Solanacées, Cucurbitacées, Apiacées, Alliacées, Amaranthacées, Brassicacées, Fabacées",
+            ),
+            (
+                2,
+                "Fiche 2 : Repères de semis (profondeur, T°, levée)",
+                "Profondeur de semis, température du sol, durée de levée et espacement final",
+            ),
+            (
+                3,
+                "Fiche 3 : Paillis vivants & rapport C/N",
+                "Paille, foin, feuilles mortes, BRF, tontes séchées et arrosage",
+            ),
+            (
+                4,
+                "Fiche 4 : Calendrier mémo de première année par climat",
+                "Printemps, été, automne-hiver adaptés selon votre zone climatique",
+            ),
+            (
+                5,
+                "Fiche 5 : Diagnostic rapide auxiliaires, ravageurs & maladies",
+                "Coccinelle, mildiou, alternariose, oïdium, cul noir, altises",
+            ),
+            (
+                6,
+                "Fiche 6 : Repiquage, abris froids & conservation d'hiver",
+                "Profondeur de repiquage, P17, châssis froid, mini-tunnel, courges, pommes de terre",
+            ),
+        ] {
+            search_items.push(serde_json::json!({
+                "kind": "fiche",
+                "badge": "Fiche imprimable",
+                "title": title,
+                "snippet": desc,
+                "url": format!("/fiches#fiche-{idx}"),
+                "keywords": desc,
+            }));
+        }
+        let search_index_json =
+            serde_json::to_string(&search_items).unwrap_or_else(|_| "[]".into());
+        let crops_json =
+            escape_json_for_script(&serde_json::to_string(&crops).unwrap_or_else(|_| "[]".into()));
+        let climates_json = escape_json_for_script(
+            &serde_json::to_string(&climates).unwrap_or_else(|_| "[]".into()),
+        );
+
         Ok(Self {
             title: manifest.title,
             subtitle: manifest.subtitle,
@@ -351,7 +642,15 @@ impl CourseCatalog {
             published_order,
             valid_chapters,
             valid_exercises,
+            referenced_images,
+            glossary,
+            crops,
+            climates,
             dashboard_catalog_json,
+            revision_bank_json,
+            search_index_json,
+            crops_json,
+            climates_json,
         })
     }
 
@@ -408,13 +707,19 @@ fn markdown_to_html(md: &str) -> String {
     html_out
 }
 
-/// Converts chapter Markdown with custom callouts, figures, SVGs and interactive JS widgets.
-fn render_chapter_markdown(raw: &str) -> (String, Vec<TocItem>, usize) {
+/// Converts chapter Markdown with custom callouts, figures, SVGs and interactive JS widgets,
+/// strictly validating that every referenced image, SVG, and widget actually exists.
+fn render_chapter_markdown(
+    raw: &str,
+    chapter_slug: &str,
+    declared_widgets: &HashSet<&str>,
+) -> Result<(String, Vec<TocItem>, usize, Vec<String>), String> {
     let words = raw.split_whitespace().count();
     let reading_minutes = ((words as f64) / 190.0).ceil().max(1.0) as usize;
 
     let mut preprocessed = String::with_capacity(raw.len() + 1024);
     let mut post_replacements: Vec<(String, String)> = Vec::new();
+    let mut chapter_images: Vec<String> = Vec::new();
     let mut lines = raw.lines().peekable();
     let mut toc = Vec::new();
     let mut seen_ids: HashMap<String, usize> = HashMap::new();
@@ -483,9 +788,15 @@ fn render_chapter_markdown(raw: &str) -> (String, Vec<TocItem>, usize) {
         {
             let parts: Vec<&str> = inner.split('|').collect();
             let file = parts.first().copied().unwrap_or("").trim();
+            if file.is_empty() || !asset_exists(&format!("img/{file}")) {
+                return Err(format!(
+                    "Illustration introuvable dans le chapitre {chapter_slug} : static/img/{file}"
+                ));
+            }
+            chapter_images.push(file.to_string());
             let caption = parts.get(1).copied().unwrap_or("").trim();
             let alt = parts.get(2).copied().unwrap_or(caption).trim();
-            let dims_attr = crate::assets::webp_dimensions(file)
+            let dims_attr = webp_dimensions(file)
                 .map(|(w, h)| format!(" width=\"{w}\" height=\"{h}\""))
                 .unwrap_or_default();
             let token = format!("MARAICHAGEBLOCK{}END", post_replacements.len());
@@ -507,12 +818,16 @@ fn render_chapter_markdown(raw: &str) -> (String, Vec<TocItem>, usize) {
             .strip_prefix("{{svg:")
             .and_then(|s| s.strip_suffix("}}"))
         {
-            if let Some(svg_html) = render_svg(id.trim()) {
-                let token = format!("MARAICHAGEBLOCK{}END", post_replacements.len());
-                post_replacements.push((format!("<p>{token}</p>"), svg_html.to_string()));
-                preprocessed.push_str(&format!("\n{token}\n\n"));
-                continue;
-            }
+            let id_clean = id.trim();
+            let Some(svg_html) = render_svg(id_clean) else {
+                return Err(format!(
+                    "Schéma SVG inconnu dans le chapitre {chapter_slug} : {id_clean}"
+                ));
+            };
+            let token = format!("MARAICHAGEBLOCK{}END", post_replacements.len());
+            post_replacements.push((format!("<p>{token}</p>"), svg_html.to_string()));
+            preprocessed.push_str(&format!("\n{token}\n\n"));
+            continue;
         }
 
         // Interactive JS widget directive: {{widget:id|Title}}
@@ -522,6 +837,11 @@ fn render_chapter_markdown(raw: &str) -> (String, Vec<TocItem>, usize) {
         {
             let parts: Vec<&str> = inner.split('|').collect();
             let id = parts.first().copied().unwrap_or("").trim();
+            if !declared_widgets.contains(id) {
+                return Err(format!(
+                    "Widget '{id}' utilisé dans le chapitre {chapter_slug} mais non déclaré dans content/course.toml"
+                ));
+            }
             let title = parts.get(1).copied().unwrap_or("Atelier interactif").trim();
             let token = format!("MARAICHAGEBLOCK{}END", post_replacements.len());
             post_replacements.push((
@@ -572,7 +892,182 @@ fn render_chapter_markdown(raw: &str) -> (String, Vec<TocItem>, usize) {
     for (needle, replacement) in post_replacements {
         html_body = html_body.replace(&needle, &replacement);
     }
-    (html_body, toc, reading_minutes)
+    Ok((html_body, toc, reading_minutes, chapter_images))
+}
+
+/// Enhances the first prose occurrence of glossary terms in a chapter with accessible inline
+/// definition buttons, strictly skipping tags, links, headings, SVGs, figures, and code blocks.
+fn annotate_inline_glossary(html: &str, chapter_slug: &str, glossary: &[GlossaryEntry]) -> String {
+    // Build candidate (pattern, entry) pairs prioritizing terms belonging to this chapter.
+    let mut ordered_entries: Vec<&GlossaryEntry> = glossary.iter().collect();
+    ordered_entries.sort_by_key(|g| if g.chapter_slug == chapter_slug { 0 } else { 1 });
+
+    let mut candidates: Vec<(String, &GlossaryEntry)> = Vec::new();
+    for entry in ordered_entries {
+        let base = entry
+            .term
+            .split('(')
+            .next()
+            .unwrap_or(&entry.term)
+            .trim()
+            .to_string();
+        if base.chars().count() >= 4 {
+            candidates.push((base, entry));
+        }
+        for alias in &entry.aliases {
+            let a = alias.trim();
+            if a.chars().count() >= 3 {
+                candidates.push((a.to_string(), entry));
+            }
+        }
+    }
+
+    let mut annotated_slugs: HashSet<&str> = HashSet::new();
+    let max_terms_per_chapter = 14usize;
+
+    // Walk HTML segments: only rewrite text nodes when outside forbidden parent tags.
+    let mut out = String::with_capacity(html.len() + 1024);
+    let mut skip_depth: usize = 0;
+    let mut i = 0;
+    let bytes = html.as_bytes();
+
+    while i < bytes.len() {
+        if bytes[i] == b'<' {
+            let start = i;
+            while i < bytes.len() && bytes[i] != b'>' {
+                i += 1;
+            }
+            if i < bytes.len() {
+                i += 1;
+            }
+            let tag = &html[start..i];
+            let lower = tag.to_ascii_lowercase();
+            let is_closing = lower.starts_with("</");
+            let tag_name = lower
+                .trim_start_matches("</")
+                .trim_start_matches('<')
+                .split(|c: char| c.is_whitespace() || c == '>' || c == '/')
+                .next()
+                .unwrap_or("");
+            let is_skip_tag = matches!(
+                tag_name,
+                "a" | "h1"
+                    | "h2"
+                    | "h3"
+                    | "h4"
+                    | "code"
+                    | "pre"
+                    | "svg"
+                    | "figure"
+                    | "button"
+                    | "script"
+            );
+            let self_closing = lower.ends_with("/>");
+            if is_skip_tag && !self_closing {
+                if is_closing {
+                    skip_depth = skip_depth.saturating_sub(1);
+                } else {
+                    skip_depth += 1;
+                }
+            }
+            out.push_str(tag);
+        } else {
+            let start = i;
+            while i < bytes.len() && bytes[i] != b'<' {
+                i += 1;
+            }
+            let text = &html[start..i];
+            if skip_depth > 0 || annotated_slugs.len() >= max_terms_per_chapter {
+                out.push_str(text);
+            } else {
+                out.push_str(&replace_glossary_in_text(
+                    text,
+                    &candidates,
+                    &mut annotated_slugs,
+                    max_terms_per_chapter,
+                ));
+            }
+        }
+    }
+    out
+}
+
+fn is_word_char(c: char) -> bool {
+    c.is_alphanumeric() || c == '-'
+}
+
+fn replace_glossary_in_text<'a>(
+    text: &str,
+    candidates: &[(String, &'a GlossaryEntry)],
+    annotated_slugs: &mut HashSet<&'a str>,
+    limit: usize,
+) -> String {
+    if text.trim().is_empty() {
+        return text.to_string();
+    }
+    let lower_text = text.to_lowercase();
+    // Guard: ensure char-length alignment between lower_text and text (true for standard French).
+    if lower_text.len() != text.len() {
+        return text.to_string();
+    }
+
+    for (pattern, entry) in candidates {
+        if annotated_slugs.len() >= limit {
+            break;
+        }
+        if annotated_slugs.contains(entry.slug.as_str()) {
+            continue;
+        }
+        let lower_pat = pattern.to_lowercase();
+        if lower_pat.len() != pattern.len() || lower_pat.is_empty() {
+            continue;
+        }
+        let mut search_from = 0;
+        while let Some(rel_idx) = lower_text[search_from..].find(&lower_pat) {
+            let start = search_from + rel_idx;
+            let end = start + lower_pat.len();
+            if !text.is_char_boundary(start) || !text.is_char_boundary(end) {
+                break;
+            }
+            let before_ok = text[..start]
+                .chars()
+                .next_back()
+                .map(|c| !is_word_char(c))
+                .unwrap_or(true);
+            let after_ok = text[end..]
+                .chars()
+                .next()
+                .map(|c| !is_word_char(c))
+                .unwrap_or(true);
+            if before_ok && after_ok {
+                annotated_slugs.insert(entry.slug.as_str());
+                let matched = &text[start..end];
+                let btn = format!(
+                    "<button type=\"button\" class=\"glossary-inline-term\" data-glossary-slug=\"{}\" data-glossary-term=\"{}\" data-glossary-def=\"{}\" data-glossary-chapter=\"{}\" data-glossary-ch-num=\"{}\">{}</button>",
+                    escape_html(&entry.slug),
+                    escape_html(&entry.term),
+                    escape_html(&entry.definition),
+                    escape_html(&entry.chapter_slug),
+                    escape_html(&entry.chapter_number),
+                    matched
+                );
+                let mut result = String::with_capacity(text.len() + btn.len());
+                result.push_str(&text[..start]);
+                result.push_str(&btn);
+                // Recursively scan the remainder of the text node for other terms
+                result.push_str(&replace_glossary_in_text(
+                    &text[end..],
+                    candidates,
+                    annotated_slugs,
+                    limit,
+                ));
+                return result;
+            }
+            search_from = end;
+        }
+    }
+
+    text.to_string()
 }
 
 #[cfg(test)]

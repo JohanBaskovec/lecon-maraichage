@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section crops-page" id="crops-root">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">Fiches culturales • Du semis à l'assiette</p>
+      <h1>Répertoire des 16 légumes essentiels</h1>
+      <p class="section-desc">
+        Tous les repères concrets (profondeur, espacement, voisins, gestes clés, prévention bio et conservation) adaptés à votre zone climatique.
+      </p>
+    </header>
+
+    <div class="climate-banner" id="crops-climate-bar">
+      <div class="climate-banner-head">
+        <div>
+          <p class="climate-kicker">Adapter à votre région</p>
+          <strong id="crops-climate-title">Climat tempéré de plaine (référence)</strong>
+        </div>
+        <div class="choice-pills" role="group" aria-label="Choisir votre zone climatique">
+          {% for cl in climates %}
+          <button type="button" class="pill-btn {% if cl.id == "tempere" %}is-active{% endif %}" aria-pressed="{% if cl.id == "tempere" %}true{% else %}false{% endif %}" data-climate-select="{{ cl.id }}">{{ cl.short_label }}</button>
+          {% endfor %}
+        </div>
+      </div>
+      <p class="climate-banner-text" id="crops-climate-desc">
+        Climat de référence du cours : gelées possibles jusqu'à mi-mai, étés chauds à orageux, automnes progressifs.
+      </p>
+    </div>
+
+    <div class="crops-toolbar">
+      <label class="glossary-search-wrap">
+        <span class="sr-only">Rechercher un légume ou une famille</span>
+        <input type="search" id="crops-search" class="glossary-search" placeholder="Chercher un légume, une famille ou un ravageur (ex. carotte, mildiou, Fabacées, poireau…)" autocomplete="off">
+      </label>
+
+      <div class="crops-filter-row">
+        <div class="choice-pills" role="group" aria-label="Filtrer par période">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-crop-month="all">Toute l'année</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-month="now" id="crop-month-now-btn">À faire ce mois-ci</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-month="spring">Printemps (Mars–Mai)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-month="summer">Été (Juin–Août)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-month="autumn">Automne-Hiver</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par difficulté">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-crop-diff="all">Tous niveaux</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-diff="facile">Débutant (facile)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-diff="intermediaire">Intermédiaire</button>
+        </div>
+      </div>
+
+      <p class="glossary-count" id="crops-count" aria-live="polite">{{ crops.len() }} fiches affichées</p>
+    </div>
+
+    <div class="crops-grid" id="crops-grid">
+      {% for c in crops %}
+      <article
+        class="crop-card"
+        id="legume-{{ c.slug }}"
+        data-crop-slug="{{ c.slug }}"
+        data-difficulty="{{ c.difficulty }}"
+        data-family="{{ c.family_key }}"
+        data-search="{{ c.name }} {{ c.family }} {{ c.mode }} {{ c.key_gesture }} {{ c.main_issue }} {{ c.storage_tip }}"
+      >
+        <header class="crop-card-head">
+          <div>
+            <span class="crop-family-pill">{{ c.family }}</span>
+            <h2>{{ c.name }}</h2>
+          </div>
+          <span class="crop-diff-badge {% if c.difficulty == "facile" %}is-easy{% else %}is-mid{% endif %}">
+            {% if c.difficulty == "facile" %}Facile{% else %}Intermédiaire{% endif %}
+          </span>
+        </header>
+
+        <p class="crop-mode"><strong>Installation :</strong> {{ c.mode }}</p>
+
+        <div class="crop-calendar-strip" data-crop-cal="{{ c.slug }}" aria-label="Calendrier semis, plantation et récolte">
+          <div class="crop-cal-legend">
+            <span><i class="cal-dot is-sow"></i> Semis</span>
+            <span><i class="cal-dot is-plant"></i> Plantation</span>
+            <span><i class="cal-dot is-harvest"></i> Récolte</span>
+          </div>
+          <div class="crop-months-bar" data-months-bar="{{ c.slug }}"></div>
+        </div>
+
+        <dl class="crop-specs">
+          <div><dt>Profondeur</dt><dd>{{ c.depth_mm }}</dd></div>
+          <div><dt>T° sol &amp; levée</dt><dd>{{ c.temp_soil }} ({{ c.germination_days }})</dd></div>
+          <div><dt>Espacement</dt><dd>{{ c.spacing }} · {{ c.rows_per_bed }}</dd></div>
+          <div><dt>Soleil &amp; eau</dt><dd>{{ c.sun_hours }} · {{ c.water_need }}</dd></div>
+          <div><dt>Compost</dt><dd>{{ c.compost_need }}</dd></div>
+        </dl>
+
+        <div class="crop-notes">
+          <p><strong>Geste clé :</strong> {{ c.key_gesture }}</p>
+          <p><strong>Vigilance bio :</strong> {{ c.main_issue }}</p>
+          <p><strong>Récolte &amp; garde :</strong> {{ c.harvest_tip }} <em>({{ c.storage_tip }})</em></p>
+        </div>
+
+        <div class="crop-companions">
+          <span class="comp-ok"><strong>Alliés :</strong> {% for comp in c.companions %}{% if !loop.first %}, {% endif %}{{ comp }}{% endfor %}</span>
+          <span class="comp-no"><strong>À éloigner :</strong> {% for av in c.avoid %}{% if !loop.first %}, {% endif %}{{ av }}{% endfor %}</span>
+        </div>
+
+        <a class="glossary-link" href="/cours/{{ c.chapter_slug }}">Approfondir au Chapitre {{ c.chapter_number }} →</a>
+      </article>
+      {% endfor %}
+    </div>
+
+    <p class="empty-state" id="crops-empty" hidden>
+      Aucun légume ne correspond à ces filtres. Essayez « Toute l'année » ou un terme plus court.
+    </p>
+
+    <script type="application/json" id="crops-data">{{ crops_json|safe }}</script>
+    <script type="application/json" id="climates-data">{{ climates_json|safe }}</script>
+  </div>
+</section>
+{% endblock %}

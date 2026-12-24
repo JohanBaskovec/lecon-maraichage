@@ -1,0 +1,534 @@
+# Glossaire scientifique & technique — L'Atelier du Sol Vivant
+# Source unique de vérité chargée au démarrage par CourseCatalog (src/content.rs).
+
+[[entries]]
+slug = "adventice"
+term = "Adventice"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Plante sauvage qui pousse spontanément sur une planche cultivée (souvent appelée « mauvaise herbe »). Certaines sont d'excellentes bio-indicatrices de l'état du sol."
+chapter_number = "3.2"
+chapter_slug = "faux-semis"
+aliases = ["adventices"]
+
+[[entries]]
+slug = "albumen"
+term = "Albumen"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Tissu nutritif de réserve présent dans certaines graines (carotte, tomate, poireau) qui nourrit l'embryon pendant la germination avant la sortie des feuilles vertes."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+
+[[entries]]
+slug = "allelopathie"
+term = "Allélopathie"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Interaction biochimique entre plantes par l'émission de substances volatiles ou racinaires (par exemple les composés soufrés des œillets d'Inde contre certains nématodes, ou l'odeur du poireau qui perturbe la mouche de la carotte)."
+chapter_number = "5.2"
+chapter_slug = "plan-potager-associations-vivaces"
+
+[[entries]]
+slug = "alternariose"
+term = "Alternariose"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie fongique courante des Solanacées formant de petites taches rondes à anneaux concentriques en « cible » bordées de jaune sur les feuilles basses, sans duvet blanc au revers."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+
+[[entries]]
+slug = "auxiliaire"
+term = "Auxiliaire"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Animal (coccinelle et sa larve, syrphe, chrysope, carabe doré, staphylin, hérisson, mésange) qui régule naturellement les ravageurs du potager ou pollinise les fleurs."
+chapter_number = "7.1"
+chapter_slug = "auxiliaires-et-prevention"
+aliases = ["auxiliaires"]
+
+[[entries]]
+slug = "banque-de-graines"
+term = "Banque de graines"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Stock de milliers de graines d'adventices endormies dans le sol. Celles situées sous 3–4 cm restent dormantes tant qu'on ne retourne pas la terre."
+chapter_number = "3.2"
+chapter_slug = "faux-semis"
+
+[[entries]]
+slug = "battance"
+term = "Battance (croûte de)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Fine croûte dure et imperméable qui se forme sur un sol nu (surtout limoneux) après une pluie battante, empêchant l'eau et les germes de passer. Un paillis l'évite totalement."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+aliases = ["croûte de battance", "battance"]
+
+[[entries]]
+slug = "borner"
+term = "Borner (un plant)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Geste de repiquage consistant à ramener et presser doucement la terre au contact de la motte pour chasser les poches d'air sans lisser ni écraser la terre argileuse humide."
+chapter_number = "4.2"
+chapter_slug = "semis-en-godets"
+aliases = ["borner"]
+
+[[entries]]
+slug = "brf"
+term = "BRF (Bois Raméal Fragmenté)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Copeaux de jeunes rameaux feuillus (< 7 cm de diamètre) broyés en automne-hiver (C/N ≈ 50–70). Utilisé en surface, il nourrit intensément les champignons constructeurs d'humus."
+chapter_number = "6.1"
+chapter_slug = "pailler-et-arroser"
+aliases = ["BRF", "Bois Raméal Fragmenté"]
+
+[[entries]]
+slug = "buttage"
+term = "Buttage"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Geste consistant à ramener de la terre meuble en butte au pied des pommes de terre (pour éviter le verdissement et la solanine) ou des poireaux (pour obtenir un long fût blanc tendre)."
+chapter_number = "6.2"
+chapter_slug = "tuteurage-taille-irrigation"
+
+[[entries]]
+slug = "capillarite"
+term = "Capillarité"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Remontée naturelle de l'eau dans les fins pores du sol, comme le café dans un morceau de sucre. Le plombage au dos du râteau réactive ce lien entre la terre humide et la graine."
+chapter_number = "4.1"
+chapter_slug = "lire-un-sachet-et-semer"
+
+[[entries]]
+slug = "carre-potager"
+term = "Carré potager (bac surélevé)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Cadre en bois non traité (souvent 120 × 120 cm, hauteur 25 à 40 cm) rempli de terre franche et de compost mûr : idéal pour démarrer sur petite surface, balcon, terrasse ou sol très caillouteux."
+chapter_number = "5.2"
+chapter_slug = "plan-potager-associations-vivaces"
+aliases = ["carré potager", "carrés potagers", "bacs surélevés"]
+
+[[entries]]
+slug = "cah"
+term = "Complexe argilo-humique (CAH)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Association microscopique entre l'argile et l'humus (chargés négativement), soudés par le calcium (Ca²⁺). Il retient les cations nutritifs (NH₄⁺, K⁺, Mg²⁺) mais pas les nitrates (NO₃⁻)."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+aliases = ["complexe argilo-humique"]
+
+[[entries]]
+slug = "cotyledons"
+term = "Cotylédons"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "La (monocotylédones : poireau, oignon) ou les deux (dicotylédones : tomate, haricot) premières feuilles embryonnaires qui sortent de la graine avant les vraies feuilles."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+
+[[entries]]
+slug = "cucurbitacine"
+term = "Cucurbitacine"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Substance très amère et toxique pouvant apparaître dans des courges ou courgettes issues de graines maison croisées par les abeilles avec une coloquinte ornementale."
+chapter_number = "8.2"
+chapter_slug = "quatre-saisons-et-graines"
+
+[[entries]]
+slug = "cuticule"
+term = "Cuticule"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Fine couche cireuse imperméable qui recouvre l'épiderme des feuilles et limite la perte d'eau. L'endurcissage dehors l'épaissit contre les UV et le vent."
+chapter_number = "4.2"
+chapter_slug = "semis-en-godets"
+
+[[entries]]
+slug = "eclaircissage"
+term = "Éclaircissage"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Suppression des jeunes pousses en trop sur un rang semé serré (radis, carottes, betteraves) afin de laisser à chaque légume conservé l'espace nécessaire pour grossir."
+chapter_number = "4.1"
+chapter_slug = "lire-un-sachet-et-semer"
+
+[[entries]]
+slug = "effet-rebond"
+term = "Effet rebond"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Pullulation encore plus forte d'un ravageur (ex. pucerons) après un traitement insecticide non sélectif qui a détruit ses prédateurs naturels plus lents à se reproduire."
+chapter_number = "7.1"
+chapter_slug = "auxiliaires-et-prevention"
+
+[[entries]]
+slug = "endurcissage"
+term = "Endurcissage"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Acclimatation progressive sur 7 jours des plants élevés en godets avant leur mise en terre : exposition graduelle aux UV, au vent et aux nuits fraîches pour épaissir leur cuticule."
+chapter_number = "4.2"
+chapter_slug = "semis-en-godets"
+
+[[entries]]
+slug = "engrais-vert"
+term = "Engrais vert"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Plante cultivée non pour être mangée mais pour couvrir, décompacter, piéger les nitrates hivernaux et enrichir la terre entre deux légumes (ex. phacélie, trèfle incarnat, moutarde)."
+chapter_number = "5.1"
+chapter_slug = "grandes-familles-legumes"
+aliases = ["engrais verts"]
+
+[[entries]]
+slug = "faim-d-azote"
+term = "Faim d'azote"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Blocage temporaire de l'azote minéral du sol par les micro-organismes lorsqu'on enfouit une matière très riche en carbone (paille, copeaux, BRF) : les légumes jaunissent. Toujours pailler en surface !"
+chapter_number = "6.1"
+chapter_slug = "pailler-et-arroser"
+
+[[entries]]
+slug = "faux-semis"
+term = "Faux-semis"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Préparation et arrosage d'une planche 15 jours avant le vrai semis afin de faire germer puis scalper à 2 cm la première vague d'adventices, divisant le désherbage par cinq."
+chapter_number = "3.2"
+chapter_slug = "faux-semis"
+
+[[entries]]
+slug = "fil-blanc"
+term = "Fil blanc (stade)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Tout premier stade de germination d'une adventice, quand le germe blanc filiforme vient tout juste de percer la graine sous la croûte avant l'ouverture des cotylédons verts."
+chapter_number = "3.2"
+chapter_slug = "faux-semis"
+aliases = ["fil blanc"]
+
+[[entries]]
+slug = "filage"
+term = "Filage (étiolement)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Allongement excessif et fragile d'un jeune plant en godet provoqué par un excès de chaleur combiné à un manque de lumière. Prévenu en baissant la température à 15–18 °C dès la levée."
+chapter_number = "4.2"
+chapter_slug = "semis-en-godets"
+aliases = ["filage", "étiolement"]
+
+[[entries]]
+slug = "fonte-des-semis"
+term = "Fonte des semis"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie des jeunes plantules en godets (champignons/oomycètes du sol) qui fait pincer et plier la tige au ras d'un terreau trop détrempé, froid et mal aéré."
+chapter_number = "4.2"
+chapter_slug = "semis-en-godets"
+
+[[entries]]
+slug = "glomerule"
+term = "Glomérule"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Fruit sec liégeux de la betterave et de la blette qui renferme en réalité 2 à 4 vraies graines soudées ensemble, donnant naturellement plusieurs pousses au même point."
+chapter_number = "4.1"
+chapter_slug = "lire-un-sachet-et-semer"
+aliases = ["glomérules"]
+
+[[entries]]
+slug = "gourmand"
+term = "Gourmand (bourgeon axillaire)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Pousse latérale naissant à l'angle de 45° entre la tige principale et une feuille de tomate. On la pince tôt sur les tomates à port indéterminé, mais on la laisse sur les variétés déterminées."
+chapter_number = "6.2"
+chapter_slug = "tuteurage-taille-irrigation"
+aliases = ["gourmand", "gourmands"]
+
+[[entries]]
+slug = "grelinette"
+term = "Grelinette (biofourche / aérofourche)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Outil manuel emblématique du maraîchage bio à deux longs manches droits : ses dents aèrent et fissurent la terre en profondeur par simple levier, sans jamais retourner les couches vivantes."
+chapter_number = "2.1"
+chapter_slug = "les-six-outils-manuels"
+aliases = ["grelinette"]
+
+[[entries]]
+slug = "humus"
+term = "Humus"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Matière organique sombre et stable issue de la transformation lente des végétaux par les champignons, bactéries et vers de terre. C'est une véritable éponge à eau et à minéraux."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+
+[[entries]]
+slug = "hybride-f1"
+term = "Hybride F1"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Variété issue du croisement classique de deux lignées parentales (ce n'est PAS un OGM). Vigoureuse en première génération, mais ses graines récoltées ne reproduisent pas fidèlement la plante."
+chapter_number = "8.2"
+chapter_slug = "quatre-saisons-et-graines"
+aliases = ["hybrides F1"]
+
+[[entries]]
+slug = "inertie-thermique"
+term = "Inertie thermique"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Capacité d'un mur en pierre, d'une mare ou d'un sol humide à accumuler la chaleur le jour et à la restituer doucement la nuit, créant un microclimat précieux contre les gelées."
+chapter_number = "1.3"
+chapter_slug = "observer-son-terrain"
+
+[[entries]]
+slug = "lacto-fermentation"
+term = "Lacto-fermentation"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Conservation naturelle sans cuisson ni énergie (choux, carottes, radis râpés avec 2 % de sel) où des bactéries lactiques acidifient le bocal en anaérobie et préservent les vitamines."
+chapter_number = "8.1"
+chapter_slug = "calendrier-premiere-saison"
+
+[[entries]]
+slug = "lessivage"
+term = "Lessivage (des nitrates)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Entraînement en profondeur des nitrates (NO₃⁻), non retenus par le CAH, par les pluies d'automne et d'hiver sur un sol laissé nu. Les engrais verts piègent cet azote en surface."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+aliases = ["lessivage", "lessivés"]
+
+[[entries]]
+slug = "mildiou"
+term = "Mildiou (Phytophthora infestans)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Oomycète (pseudo-champignon) redoutable des tomates et pommes de terre exigeant de l'eau liquide sur les feuilles (6–12 h) pour germer. Hiverne surtout dans les tubercules oubliés."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+aliases = ["mildiou"]
+
+[[entries]]
+slug = "mycorhizes"
+term = "Mycorhizes"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Symbiose souterraine entre les racines des plantes et les fins filaments (mycélium) de champignons bénéfiques qui multiplient par 100 la surface d'exploration de l'eau et du phosphore."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+
+[[entries]]
+slug = "necrose-apicale"
+term = "Nécrose apicale (« cul noir »)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Trouble physiologique (non infectieux !) formant une plaque noire sèche au bas des tomates : un arrosage irrégulier bloque le transport du calcium (Ca²⁺) par la sève brute."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+aliases = ["nécrose apicale", "cul noir"]
+
+[[entries]]
+slug = "nodosites"
+term = "Nodosités (Rhizobium)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Petites billes rosées sur les racines des légumineuses (haricots, pois, fèves, trèfle) abritant des bactéries capables de transformer le diazote (N₂) de l'air en azote assimilable."
+chapter_number = "5.1"
+chapter_slug = "grandes-familles-legumes"
+aliases = ["nodosités"]
+
+[[entries]]
+slug = "occultation"
+term = "Occultation"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Technique sans moteur consistant à priver une pelouse de lumière pendant plusieurs semaines (carton brun + paille ou bâche opaque) afin que l'herbe meure doucement et nourrisse la vie du sol."
+chapter_number = "3.1"
+chapter_slug = "tracer-une-planche"
+
+[[entries]]
+slug = "oidium"
+term = "Oïdium"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Champignon formant une poudre blanche farineuse sur les feuilles de courges et pois. Contrairement au mildiou, l'eau liquide inhibe ses spores ; il profite des nuits humides et du stress hydrique aux racines."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+
+[[entries]]
+slug = "oya"
+term = "Oya (olla)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Jarre en terre cuite microporeuse enterrée jusqu'au col entre les légumes : par succion matricielle, elle diffuse l'eau directement aux racines à la demande (−50 à −70 % d'eau)."
+chapter_number = "6.2"
+chapter_slug = "tuteurage-taille-irrigation"
+aliases = ["oya", "oyas"]
+
+[[entries]]
+slug = "paillage"
+term = "Paillage (paillis vivant)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Couverture organique posée en surface du sol (foin, paille, feuilles mortes, tontes fanées) qui coupe l'évaporation, amortit la pluie, garde la terre fraîche et nourrit vers et micro-organismes."
+chapter_number = "6.1"
+chapter_slug = "pailler-et-arroser"
+aliases = ["paillage", "paillis"]
+
+[[entries]]
+slug = "parthenogenese"
+term = "Parthénogenèse"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Mode de reproduction sans fécondation (notamment chez les femelles pucerons au printemps), permettant une multiplication fulgurante — mais qui attire vite coccinelles et syrphes."
+chapter_number = "7.1"
+chapter_slug = "auxiliaires-et-prevention"
+
+[[entries]]
+slug = "photosynthese"
+term = "Photosynthèse"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Réaction chimique réalisée par les feuilles grâce à la lumière solaire : la plante combine le CO₂ de l'air et l'eau (H₂O) pour fabriquer ses sucres (carbone de sa biomasse) et libère de l'O₂."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+
+[[entries]]
+slug = "planche-permanente"
+term = "Planche permanente"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Bande cultivée fixe de 75 à 80 cm de large, bordée de passe-pieds dédiés à la marche : on n'y pose plus jamais le pied, ce qui garde la terre meuble et vivante année après année."
+chapter_number = "3.1"
+chapter_slug = "tracer-une-planche"
+aliases = ["planches permanentes"]
+
+[[entries]]
+slug = "plombage"
+term = "Plombage"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Léger tassement au dos du râteau juste après avoir recouvert un semis : il supprime les poches d'air autour de la graine et assure la remontée d'eau par capillarité."
+chapter_number = "4.1"
+chapter_slug = "lire-un-sachet-et-semer"
+
+[[entries]]
+slug = "rapport-cn"
+term = "Rapport C/N (Carbone / Azote)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Équilibre entre matières brunes carbonées (feuilles, paille, bois) et vertes azotées (épluchures, tontes). L'idéal au compost se situe autour de C/N = 25 à 35 pour se décomposer sans mauvaise odeur."
+chapter_number = "3.1"
+chapter_slug = "tracer-une-planche"
+aliases = ["rapport C/N"]
+
+[[entries]]
+slug = "rhizome"
+term = "Rhizome"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Tige souterraine horizontale pourvue de bourgeons (comme chez le chiendent ou le liseron). Chaque tronçon coupé par un motoculteur ou une bêche redonne une plante complète : on l'extrait entier à la fourche."
+chapter_number = "5.2"
+chapter_slug = "plan-potager-associations-vivaces"
+aliases = ["rhizomes"]
+
+[[entries]]
+slug = "rotation"
+term = "Rotation des cultures"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Organisation consistant à ne pas cultiver deux années de suite la même famille botanique sur la même planche (cycle idéal de 4 ans) afin de casser les maladies telluriques et équilibrer les minéraux."
+chapter_number = "5.1"
+chapter_slug = "grandes-familles-legumes"
+
+[[entries]]
+slug = "saints-de-glace"
+term = "Saints de Glace (~15 mai)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Repère climatique traditionnel marquant la fin habituelle des gelées tardives en plaine tempérée (à nuancer selon votre région) avant de planter tomates, haricots et courgettes."
+chapter_number = "8.1"
+chapter_slug = "calendrier-premiere-saison"
+aliases = ["Saints de Glace"]
+
+[[entries]]
+slug = "sol-ressuye"
+term = "Sol ressuyé"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Terre qui s'est égouttée après la pluie : fraîche mais non collante aux bottes ni aux dents de la grelinette. C'est le seul état où l'on peut travailler un sol argileux sans le compacter."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+aliases = ["ressuyé"]
+
+[[entries]]
+slug = "stomates"
+term = "Stomates"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Microscopiques pores situés surtout sous les feuilles qui s'ouvrent pour capter le CO₂ et transpirent de la vapeur d'eau, créant l'aspiration qui fait monter la sève brute depuis les racines."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+
+[[entries]]
+slug = "strates-vegetales"
+term = "Strates végétales"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Étagement volontaire des cultures selon leur hauteur (plantes hautes au nord, moyennes au centre, basses au sud) et la profondeur de leurs racines afin de capter un maximum de lumière sans auto-ombrage."
+chapter_number = "5.2"
+chapter_slug = "plan-potager-associations-vivaces"
+
+[[entries]]
+slug = "turgescence"
+term = "Turgescence"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Pression interne de l'eau dans les cellules végétales qui rend les feuilles croquantes et fermes, maximale tôt le matin avant la transpiration de midi."
+chapter_number = "8.1"
+chapter_slug = "calendrier-premiere-saison"
+
+[[entries]]
+slug = "vivace-adventice"
+term = "Vivace (adventice)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Herbe sauvage survivant plusieurs années grâce à des réserves souterraines puissantes (chiendent, liseron, rumex, chardon). Elle demande une extraction douce ou un épuisement patient plutôt qu'un simple sarclage."
+chapter_number = "5.2"
+chapter_slug = "plan-potager-associations-vivaces"
+aliases = ["vivaces traçantes", "adventices vivaces"]
+
+[[entries]]
+slug = "voile-p17"
+term = "Voile P17 (forçage / hivernage)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Voile intissé léger (17 g/m²) perméable à la pluie et à 85 % de la lumière : posé sur arceaux, il protège les cultures de +2 à +3 °C contre les gelées blanches sans risque de surchauffe."
+chapter_number = "8.2"
+chapter_slug = "quatre-saisons-et-graines"
+aliases = ["voile P17", "P17"]
+
+[[entries]]
+slug = "xyleme-phloeme"
+term = "Xylème & Phloème"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Les deux réseaux de vaisseaux de la plante : le xylème fait monter l'eau et les minéraux des racines aux feuilles (sève brute) ; le phloème redistribue les sucres fabriqués partout (sève élaborée)."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+aliases = ["xylème", "phloème"]

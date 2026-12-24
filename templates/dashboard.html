@@ -9,17 +9,17 @@
         {% match user %}
           {% when Some with (u) %}
           <h1>Bonjour {{ u.display_name }}</h1>
-          <p class="section-desc">Votre progression est synchronisée sur votre compte (<code>@{{ u.username }}</code>).</p>
+          <p class="section-desc">Votre progression et votre profil potager sont synchronisés sur votre compte (<code>@{{ u.username }}</code>).</p>
           {% when None %}
           <h1>Votre carnet de terrain</h1>
-          <p class="section-desc">Votre avancée est mémorisée automatiquement sur cet appareil. Créez un compte gratuit pour la retrouver partout.</p>
+          <p class="section-desc">Votre avancée et votre profil potager sont mémorisés sur cet appareil. Créez un compte gratuit pour les retrouver partout.</p>
         {% endmatch %}
       </div>
 
       {% if user.is_none() %}
       <div class="sync-callout">
         <p><strong>Sauvegarder ma progression ?</strong></p>
-        <p>Vos chapitres lus et scores locaux seront importés automatiquement à la création du compte.</p>
+        <p>Vos chapitres lus, scores et plans de potager seront importés automatiquement à la création du compte.</p>
         <a class="btn btn-primary" href="/compte">Créer un compte / Se connecter</a>
       </div>
       {% endif %}
@@ -40,6 +40,72 @@
       </div>
     </div>
 
+    <!-- Mon Potager: personal garden profile + saved plans -->
+    <section class="dash-section" aria-labelledby="dash-garden-heading">
+      <div class="dash-section-head">
+        <div>
+          <h2 id="dash-garden-heading">Mon Potager (profil &amp; plans enregistrés)</h2>
+          <p class="section-desc">Renseignez votre sol et votre climat pour adapter les conseils, le répertoire de légumes et imprimer vos plans.</p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm no-print" id="print-garden-btn">Imprimer ma fiche potager</button>
+      </div>
+
+      <div class="garden-profile-card">
+        <form id="garden-profile-form" class="garden-form-grid">
+          <div class="field">
+            <label for="gp-soil">Texture de votre sol (test du bocal)</label>
+            <select id="gp-soil" name="soil_type" class="season-select">
+              <option value="">Pas encore testé</option>
+              <option value="franc">Sol franc / équilibré</option>
+              <option value="argileux">Sol argileux (lourd, collant)</option>
+              <option value="sableux">Sol sableux (léger, filtrant)</option>
+              <option value="limoneux">Sol limoneux (sensible à la battance)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="gp-climate">Zone climatique</label>
+            <select id="gp-climate" name="climate_zone" class="season-select">
+              {% for cl in climates %}
+              <option value="{{ cl.id }}">{{ cl.label }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="field">
+            <label for="gp-beds">Nombre de planches (80 cm)</label>
+            <input id="gp-beds" name="bed_count" type="number" min="1" max="50" value="4">
+          </div>
+          <div class="field">
+            <label for="gp-length">Longueur d'une planche (m)</label>
+            <input id="gp-length" name="bed_length_m" type="number" min="1" max="50" step="0.5" value="4">
+          </div>
+          <div class="field garden-notes-field">
+            <label for="gp-notes">Notes de terrain (expositions, date du dernier gel, variétés aimées…)</label>
+            <textarea id="gp-notes" name="notes" rows="2" maxlength="1000" placeholder="Ex. 4 planches orientées Nord-Sud derrière le muret en pierre, sol argileux au fond…"></textarea>
+          </div>
+          <div class="garden-form-actions no-print">
+            <button type="submit" class="btn btn-primary" id="gp-save-btn">Enregistrer mon profil</button>
+            <span class="gp-surface-pill" id="gp-surface-readout">Surface cultivée : 12,8 m²</span>
+            <span class="plan-saved-note" id="gp-status" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+
+        <div class="garden-advice-box" id="gp-advice-box" aria-live="polite"></div>
+        <div class="garden-saved-plans" id="gp-saved-plans"></div>
+      </div>
+    </section>
+
+    <!-- Révision express: cross-chapter quiz -->
+    <section class="dash-section no-print" aria-labelledby="dash-express-heading">
+      <div class="dash-section-head">
+        <div>
+          <h2 id="dash-express-heading">Révision express transversale</h2>
+          <p class="section-desc">Testez votre mémoire sur 8 questions tirées de tout le cours (en priorisant vos erreurs passées et vos chapitres lus).</p>
+        </div>
+        <button type="button" class="btn btn-primary" id="start-express-review-btn">Lancer une révision (8 questions)</button>
+      </div>
+      <div id="express-review-mount" hidden></div>
+    </section>
+
     <section class="dash-section" aria-labelledby="dash-chapters-heading">
       <h2 id="dash-chapters-heading">Suivi par chapitre</h2>
       <div class="dash-table-wrap">
@@ -50,7 +116,7 @@
               <th>Lecture</th>
               <th>Atelier pratique</th>
               <th>Contrôle</th>
-              <th></th>
+              <th class="no-print"></th>
             </tr>
           </thead>
           <tbody id="dash-chapters-body">
@@ -87,7 +153,7 @@
                     <span class="tag tag-muted">Non passé</span>
                 {% endmatch %}
               </td>
-              <td class="dash-action">
+              <td class="dash-action no-print">
                 <a class="btn btn-secondary btn-sm" href="/cours/{{ row.slug }}">Ouvrir</a>
               </td>
             </tr>
@@ -118,6 +184,8 @@
     </section>
 
     <script type="application/json" id="dashboard-catalog">{{ catalog_json|safe }}</script>
+    <script type="application/json" id="revision-bank">{{ revision_bank_json|safe }}</script>
+    <script type="application/json" id="garden-profile-data">{{ garden_profile_json|safe }}</script>
   </div>
 </section>
 {% endblock %}

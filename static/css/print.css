@@ -1,0 +1,66 @@
+/* Print stylesheet for L'Atelier du Sol Vivant (loaded with media="print") */
+
+@page {
+  margin: 12mm;
+}
+
+.site-header,
+.site-footer,
+.no-print,
+.skip-link,
+.reading-progress-track,
+.chapter-toc,
+.breadcrumb,
+.quiz-section,
+.chapter-completion-bar,
+.chapter-pager,
+.zoom-hint,
+.search-backdrop,
+.glossary-popover,
+.sync-callout {
+  display: none !important;
+}
+
+body {
+  background: #fff;
+  color: #000;
+  font-size: 10.5pt;
+}
+
+.chapter-layout {
+  display: block;
+}
+
+.dash-table-wrap,
+.rot-table-wrap {
+  overflow: visible !important;
+}
+
+.sheet-table {
+  font-size: 9.5pt;
+  width: 100%;
+}
+
+.sheet-card,
+.crop-card,
+.garden-profile-card,
+.saved-plan-box {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  box-shadow: none;
+  border-color: #bbb;
+  margin-bottom: 1rem;
+}
+
+.interactive-lab {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  box-shadow: none;
+  border: 1px solid #bbb;
+}
+
+.glossary-inline-term {
+  border-bottom: none;
+  color: inherit;
+  padding: 0;
+}

@@ -1,10 +1,10 @@
 use axum::body::Body;
 use axum::http::{header, Request, StatusCode};
 use http_body_util::BodyExt;
+use maraichage::assets::{all_img_webp_files, asset_url};
 use maraichage::config::Config;
 use maraichage::content::CourseCatalog;
 use maraichage::db::Db;
-use maraichage::routes::pages::glossary_entries;
 use maraichage::{build_router, AppState, AuthRateLimiter};
 use std::collections::HashSet;
 use std::path::PathBuf;
@@ -39,10 +39,10 @@ async fn body_text(res: axum::response::Response) -> String {
 }
 
 #[tokio::test]
-async fn pages_assets_glossary_and_security_headers() {
+async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     let app = test_app();
 
-    // Home page: self-hosted fonts, absolute OG URL, security headers, 16 chapters
+    // Home page: self-hosted fonts, canonical, JSON-LD, PWA manifest, security headers, 17 chapters
     let res = app
         .clone()
         .oneshot(Request::get("/").body(Body::empty()).unwrap())
@@ -70,13 +70,17 @@ async fn pages_assets_glossary_and_security_headers() {
         .contains("private, no-cache"));
     let html = body_text(res).await;
     assert!(html.contains("L'Atelier du Sol Vivant"));
-    assert!(html.contains("/static/css/fonts.css"));
+    assert!(html.contains("/static/css/fonts.css?v="));
+    assert!(html.contains("/static/css/print.css?v="));
     assert!(!html.contains("fonts.googleapis.com"));
     assert!(html.contains("https://maraichage.johanbaskovec.fr/static/img/hero-potager.webp"));
+    assert!(html.contains("<link rel=\"canonical\" href=\"https://maraichage.johanbaskovec.fr/\">"));
+    assert!(html.contains("application/ld+json"));
+    assert!(html.contains("/manifest.webmanifest"));
     assert!(html.contains("Aller au contenu principal"));
-    assert!(html.contains("16 chapitres complets"));
+    assert!(html.contains("17 chapitres complets"));
 
-    // All 16 published chapters with their unique widget, SVG, plate, script, and image dimensions
+    // All 17 published chapters with their unique widget, SVG, plate, script, inline glossary tooltips, and image dimensions
     let chapters: &[(&str, &str, &str, &str, &str)] = &[
         (
             "le-sol-vivant",
@@ -149,6 +153,13 @@ async fn pages_assets_glossary_and_security_headers() {
             "widget-rotation.js",
         ),
         (
+            "plan-potager-associations-vivaces",
+            "plan-potager",
+            "svg-strates-title",
+            "plan-potager-strates.webp",
+            "widget-plan-potager.js",
+        ),
+        (
             "pailler-et-arroser",
             "simulateur-arrosage",
             "svg-paillis-title",
@@ -215,8 +226,12 @@ async fn pages_assets_glossary_and_security_headers() {
             "chapter {slug} plates missing explicit width/height for CLS"
         );
         assert!(
-            html.contains(&format!("/static/js/{script_name}")),
-            "chapter {slug} missing script {script_name}"
+            html.contains(&format!("/static/js/{script_name}?v=")),
+            "chapter {slug} missing fingerprinted script {script_name}"
+        );
+        assert!(
+            html.contains("glossary-inline-term"),
+            "chapter {slug} missing inline glossary tooltips"
         );
         assert!(
             !html.contains("<pre><code>"),
@@ -224,21 +239,23 @@ async fn pages_assets_glossary_and_security_headers() {
         );
         assert!(html.contains("id=\"quiz-data\""));
         assert!(html.contains("reading-progress-bar"));
+        assert!(html.contains("id=\"toc-details\""));
     }
 
-    // Glossary integrity: every entry links to a real published chapter & has unique anchor slug
+    // Glossary & crops integrity loaded from TOML
     let catalog = CourseCatalog::load().expect("catalog");
-    let entries = glossary_entries();
-    assert!(entries.len() >= 48);
+    assert!(catalog.glossary.len() >= 53);
+    assert_eq!(catalog.crops.len(), 16);
+    assert_eq!(catalog.climates.len(), 4);
     let mut seen_slugs = HashSet::new();
-    for entry in entries {
+    for entry in &catalog.glossary {
         assert!(
-            seen_slugs.insert(entry.slug),
+            seen_slugs.insert(entry.slug.as_str()),
             "duplicate glossary slug {}",
             entry.slug
         );
         assert!(
-            catalog.valid_chapters.contains(entry.chapter_slug),
+            catalog.valid_chapters.contains(&entry.chapter_slug),
             "glossary term {} points to invalid chapter {}",
             entry.term,
             entry.chapter_slug
@@ -253,9 +270,21 @@ async fn pages_assets_glossary_and_security_headers() {
     assert_eq!(res.status(), StatusCode::OK);
     let gloss = body_text(res).await;
     assert!(gloss.contains("id=\"terme-faim-d-azote\""));
-    assert!(gloss.contains("id=\"terme-necrose-apicale\""));
+    assert!(gloss.contains("id=\"terme-rhizome\""));
 
-    // Printable Sheets: 6 sheets, no inline onclick for strict CSP
+    // Crops directory (/legumes)
+    let res = app
+        .clone()
+        .oneshot(Request::get("/legumes").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let crops_html = body_text(res).await;
+    assert!(crops_html.contains("id=\"legume-carotte\""));
+    assert!(crops_html.contains("id=\"legume-pomme-de-terre\""));
+    assert!(crops_html.contains("data-climate-select=\"mediterraneen\""));
+
+    // Printable Sheets: 6 sheets + climate switcher, no inline onclick for strict CSP
     let res = app
         .clone()
         .oneshot(Request::get("/fiches").body(Body::empty()).unwrap())
@@ -263,10 +292,67 @@ async fn pages_assets_glossary_and_security_headers() {
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
     let sheets = body_text(res).await;
-    assert!(sheets.contains("Fiche 5"));
-    assert!(sheets.contains("Fiche 6"));
+    assert!(sheets.contains("id=\"fiche-4\""));
+    assert!(sheets.contains("data-sheet-climate=\"continental\""));
+    assert!(sheets.contains("id=\"fiche-6\""));
     assert!(sheets.contains("id=\"print-sheets-btn\""));
     assert!(!sheets.contains("onclick="));
+
+    // SEO & search index & PWA endpoints
+    let robots = app
+        .clone()
+        .oneshot(Request::get("/robots.txt").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(robots.status(), StatusCode::OK);
+    assert!(body_text(robots)
+        .await
+        .contains("Sitemap: https://maraichage.johanbaskovec.fr/sitemap.xml"));
+
+    let sitemap = app
+        .clone()
+        .oneshot(Request::get("/sitemap.xml").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(sitemap.status(), StatusCode::OK);
+    let sm_xml = body_text(sitemap).await;
+    assert!(sm_xml.contains("/cours/plan-potager-associations-vivaces"));
+    assert!(sm_xml.contains("/legumes"));
+
+    let search = app
+        .clone()
+        .oneshot(
+            Request::get("/search-index.json")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(search.status(), StatusCode::OK);
+    let search_json: serde_json::Value = serde_json::from_str(&body_text(search).await).unwrap();
+    assert!(search_json.as_array().unwrap().len() >= 100);
+
+    let manifest = app
+        .clone()
+        .oneshot(
+            Request::get("/manifest.webmanifest")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(manifest.status(), StatusCode::OK);
+    assert!(body_text(manifest)
+        .await
+        .contains("L'Atelier du Sol Vivant"));
+
+    let sw = app
+        .clone()
+        .oneshot(Request::get("/sw.js").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(sw.status(), StatusCode::OK);
+    assert_eq!(sw.headers().get("service-worker-allowed").unwrap(), "/");
 
     // 404 page
     let res = app
@@ -278,7 +364,26 @@ async fn pages_assets_glossary_and_security_headers() {
     let nf = body_text(res).await;
     assert!(nf.contains("Cette planche est encore en jachère"));
 
-    // Strong + Weak ETag (`W/"..."`) 304 matching on CSS
+    // Fingerprinted CSS served immutable; unversioned CSS supports Strong + Weak ETag 304
+    let versioned_css_url = asset_url("css/style.css");
+    let v_css = app
+        .clone()
+        .oneshot(
+            Request::get(&versioned_css_url)
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(v_css.status(), StatusCode::OK);
+    assert!(v_css
+        .headers()
+        .get(header::CACHE_CONTROL)
+        .unwrap()
+        .to_str()
+        .unwrap()
+        .contains("immutable"));
+
     let css_res = app
         .clone()
         .oneshot(
@@ -362,66 +467,14 @@ async fn pages_assets_glossary_and_security_headers() {
         .unwrap();
     assert_eq!(fav_304.status(), StatusCode::NOT_MODIFIED);
 
-    // All 57 embedded WebP illustrations (48 existing + 9 new)
-    for img in [
-        "hero-potager.webp",
-        "sol-vivant-coupe.webp",
-        "test-bocal-sol.webp",
-        "grelinette-ergonomie.webp",
-        "six-outils-planche.webp",
-        "vers-de-terre-familles.webp",
-        "reseau-mycorhizes.webp",
-        "anatomie-plante-haricot.webp",
-        "germination-graine-haricot.webp",
-        "sarcloir-fil-blanc.webp",
-        "entretien-outils-huile.webp",
-        "course-soleil-potager.webp",
-        "poche-gel-pente.webp",
-        "planche-permanente-coupe.webp",
-        "tas-compost-couches.webp",
-        "graines-comparaison-taille.webp",
-        "semis-ligne-sillon.webp",
-        "test-boule-main.webp",
-        "croute-vs-grumeaux.webp",
-        "feuille-stomates-micro.webp",
-        "carences-feuilles-comparaison.webp",
-        "recuperateur-eau-pluie.webp",
-        "plantoir-repiquage-poireau.webp",
-        "arrosoir-pomme-haut.webp",
-        "occultation-carton-paille.webp",
-        "eclaircissage-carottes.webp",
-        "betterave-glomerule-levee.webp",
-        "familles-botaniques-planche.webp",
-        "engrais-verts-phacelie-trefle.webp",
-        "association-trois-soeurs.webp",
-        "quatre-paillis-planche.webp",
-        "arrosage-racines-profondes.webp",
-        "arrosage-pied-tomate.webp",
-        "auxiliaires-potager-planche.webp",
-        "ravageurs-potager-planche.webp",
-        "filet-anti-insectes-arceaux.webp",
-        "quatre-saisons-recoltes.webp",
-        "succession-planche-annee.webp",
-        "conservation-legumes-garde.webp",
-        "affutage-lime-sarcloir.webp",
-        "seau-sable-huile-outils.webp",
-        "manche-frene-huile-lin.webp",
-        "banque-graines-sol-coupe.webp",
-        "faux-semis-trois-etapes.webp",
-        "adventices-bioindicatrices.webp",
-        "semis-godets-terreau.webp",
-        "plant-trapu-vs-file.webp",
-        "endurcissage-repiquage-motte.webp",
-        "tuteurage-taille-tomate.webp",
-        "ramage-buttage-planche.webp",
-        "irrigation-gravitaire-oya.webp",
-        "maladies-feuilles-diagnostic.webp",
-        "troubles-physiologiques-tomate.webp",
-        "prophylaxie-aeration-tomate.webp",
-        "abris-saison-froide.webp",
-        "recolte-graines-maison.webp",
-        "plan-microferme-planches.webp",
-    ] {
+    // Every embedded WebP illustration (60 total) is served AND referenced by the course (zero orphans)
+    let all_webps = all_img_webp_files();
+    assert_eq!(all_webps.len(), 60, "expected 60 botanical WebP plates");
+    for img in &all_webps {
+        assert!(
+            catalog.referenced_images.contains(img),
+            "orphaned WebP illustration not referenced anywhere: {img}"
+        );
         let res = app
             .clone()
             .oneshot(
@@ -438,24 +491,41 @@ async fn pages_assets_glossary_and_security_headers() {
         );
     }
 
-    // Shared widget helper + new widget scripts served cleanly
-    for js in [
-        "widget-common.js",
-        "widget-taille.js",
-        "widget-maladies.js",
-        "widget-abris.js",
+    // Shared helpers, print CSS & new widget scripts served cleanly
+    for path in [
+        "css/print.css",
+        "js/features.js",
+        "js/widget-common.js",
+        "js/widget-plan-potager.js",
+        "js/widget-taille.js",
+        "js/widget-maladies.js",
+        "js/widget-abris.js",
     ] {
         let res = app
             .clone()
             .oneshot(
-                Request::get(format!("/static/js/{js}"))
+                Request::get(format!("/static/{path}"))
                     .body(Body::empty())
                     .unwrap(),
             )
             .await
             .unwrap();
-        assert_eq!(res.status(), StatusCode::OK, "script {js} missing");
+        assert_eq!(res.status(), StatusCode::OK, "asset {path} missing");
     }
+
+    // DefaultBodyLimit rejects payloads > 64 KiB
+    let huge = "x".repeat(70 * 1024);
+    let big_res = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/sync")
+                .header(header::CONTENT_TYPE, "application/json")
+                .body(Body::from(huge))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(big_res.status(), StatusCode::PAYLOAD_TOO_LARGE);
 
     // Health check
     let res = app
@@ -483,6 +553,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
             r#"{"details":{}}"#,
         ),
         ("POST", "/api/v1/sync", r#"{}"#),
+        ("POST", "/api/v1/garden/profile", r#"{}"#),
     ] {
         let res = app
             .clone()
@@ -659,7 +730,41 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
 
-    // Dashboard reflects updated name, 2 / 16 published chapters, and Atelier pratique header
+    // Save and reload personal garden profile ("Mon Potager")
+    let gp_res = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/garden/profile")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header(header::COOKIE, &cookie_pair)
+                .body(Body::from(
+                    r#"{"soil_type":"argileux","climate_zone":"oceanique","bed_count":6,"bed_length_m":5.0,"notes":"4 planches Nord-Sud"}"#,
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(gp_res.status(), StatusCode::OK);
+    let gp_json: serde_json::Value = serde_json::from_str(&body_text(gp_res).await).unwrap();
+    assert_eq!(gp_json["profile"]["soil_type"], "argileux");
+    assert_eq!(gp_json["profile"]["climate_zone"], "oceanique");
+    assert_eq!(gp_json["profile"]["bed_count"], 6);
+
+    let gp_get = app
+        .clone()
+        .oneshot(
+            Request::get("/api/v1/garden/profile")
+                .header(header::COOKIE, &cookie_pair)
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(gp_get.status(), StatusCode::OK);
+    let gp_get_json: serde_json::Value = serde_json::from_str(&body_text(gp_get).await).unwrap();
+    assert_eq!(gp_get_json["profile"]["notes"], "4 planches Nord-Sud");
+
+    // Dashboard reflects updated name, 2 / 17 published chapters, Mon Potager, and Révision express
     let res = app
         .clone()
         .oneshot(
@@ -674,8 +779,11 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille Jardin"));
     assert!(dash.contains("Atelier pratique"));
-    assert!(dash.contains("2 / 16"));
+    assert!(dash.contains("2 / 17"));
     assert!(dash.contains("5 / 5"));
+    assert!(dash.contains("Mon Potager"));
+    assert!(dash.contains("id=\"revision-bank\""));
+    assert!(dash.contains("oceanique"));
 
     // Change password revokes old session token AND issues a new working session cookie
     let res = app
