@@ -51,6 +51,8 @@ Ce protiste du sol provoque des **galles énormes et bosselées sur les racines*
 - **Le repiquage gagnant du chou** : enterrez la tige **jusqu'aux cotylédons** (comme la tomate !) et **bornez très fermement** au pied pour ancrer la plante contre le vent. Recouvrez aussitôt d'un **filet maille 0,8 mm** : vous éliminez simultanément piéride du chou, noctuelle, aleurode, altise et mouche du chou sans jamais rien pulvériser !
 - **Astuce brocoli à jets vs chou-fleur** : pour un débutant ou en été chaud, le **brocoli à jets** (*Calabrais*, *Purple Sprouting*) est trois fois plus facile et productif que le chou-fleur : une fois la tête centrale coupée, il produit des dizaines de bouquets latéraux pendant deux mois !
 
+{{figure:brassicacees-filet-protection.webp|Planche 2 — Protection physique sans pesticide des Brassicacées : planche permanente de choux, brocolis et kale abritée dès le repiquage sous arceaux tendus d'un filet anti-insectes maille 0,8 mm bloquant piérides, altises et mouches du chou.|Illustration naturaliste aquarelle d'une planche de choux et brocolis protégée sous arceaux par un filet fin anti-insectes}}
+
 :::retenir Rappel crucial pour les choux-fleurs : le blanchiment de la pomme
 Dès que la pomme blanche du chou-fleur atteint la taille d'une orange, **cassez ou repliez deux grandes feuilles extérieures par-dessus le cœur** : protégée des rayons UV, elle reste d'un blanc nacré, douce et tendre au lieu de jaunir et devenir amère.
 :::

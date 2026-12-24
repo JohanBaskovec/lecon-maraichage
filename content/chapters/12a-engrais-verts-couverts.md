@@ -14,11 +14,13 @@ Un engrais vert réussi remplit simultanément **six fonctions biologiques et ph
 5. **Étouffement des adventices & effet allélopathique** : un couvert dense prive de lumière les jeunes annuelles ; le **seigle** et le **sarrasin** sécrètent en outre des composés allélopathiques qui freinent la levée des petites graines adventices (attention : attendez 2 à 3 semaines après destruction avant de semer des carottes !).
 6. **Assainissement biologique** : certaines Brassicacées (moutarde blanche, radis anti-nématodes) libèrent des **glucosinolates** qui freinent certains nématodes et champignons telluriques (*biofumigation* douce).
 
+{{figure:engrais-verts-racines-sol.webp|Planche 1 — Architecture racinaire comparée d'un couvert vivant en coupe de sol : pivot puissant de radis fourrager qui fissure les horizons compacts, racines fibreuses du seigle qui grumèlent la surface, nodosités rosées de féverole et phacélie mellifère.|Coupe naturaliste aquarelle comparant les racines complémentaires d'un couvert vivant d'engrais verts dans un sol vivant}}
+
 ## 2. Les 4 grandes familles d'engrais verts et l'art des mélanges « biomax »
 
 Semer une seule espèce (par exemple uniquement de la moutarde) fonctionne, mais associer **2 à 4 familles complémentaires** — ce que les agronomes appellent un **mélange biomax** — multiplie la biomasse racinaire et évite les déséquilibres de C/N au printemps.
 
-{{figure:engrais-verts-biomax.webp|Planche 1 — Complémentarité aérienne et souterraine d'un mélange biomax : nodosités azotées du trèfle incarnat (Fabacées), chevelu grumeleux du seigle (Poacées), pivot décompactant du radis fourrager/moutarde (Brassicacées) et floraison mellifère neutre en rotation de la phacélie.|Illustration aquarelle en coupe de sol montrant trèfle incarnat, seigle, moutarde-radis fourrager et phacélie avec leurs racines complémentaires}}
+{{figure:engrais-verts-biomax.webp|Planche 2 — Complémentarité aérienne et souterraine d'un mélange biomax : nodosités azotées du trèfle incarnat (Fabacées), chevelu grumeleux du seigle (Poacées), pivot décompactant du radis fourrager/moutarde (Brassicacées) et floraison mellifère neutre en rotation de la phacélie.|Illustration aquarelle en coupe de sol montrant trèfle incarnat, seigle, moutarde-radis fourrager et phacélie avec leurs racines complémentaires}}
 
 | Famille | Espèces clés | Rôle majeur | Gélif ? | Attention rotation ! |
 | :--- | :--- | :--- | :--- | :--- |

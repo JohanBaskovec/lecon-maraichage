@@ -2,7 +2,7 @@
 
 Cours encyclopédique de maraîchage biologique à la main, pensé pour accompagner un lecteur **de débutant absolu jusqu'au maraîcher bio-intensif autonome**, sans aucune machine lourde.
 
-Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **57 chapitres Markdown (20 modules)**, les **57 contrôles de connaissances TOML (285 questions)**, les **60 planches didactiques aquarelles annotées**, les **57 ateliers/calculateurs JavaScript interactifs** (dont le simulateur `/defi`, le plan parcellaire rotatif sur 4 ans et le **Grand Examen Final `/examen`** avec diplôme A4 imprimable) et les **220 planches illustrées WebP** (`rust-embed`), avec base SQLite intégrée (`rusqlite`).
+Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **57 chapitres Markdown (20 modules)**, les **57 contrôles de connaissances TOML (285 questions)**, les **60 planches didactiques aquarelles annotées**, les **57 ateliers/calculateurs JavaScript interactifs** (dont le simulateur `/defi`, le plan parcellaire rotatif sur 4 ans et le **Grand Examen Final `/examen`** avec diplôme A4 imprimable) et les **235 planches illustrées WebP** (`rust-embed`), avec base SQLite intégrée (`rusqlite`).
 
 ## Lancer en local
 
@@ -31,13 +31,14 @@ node --test tests/js/agronomy.test.mjs
 
 ## Structure du contenu
 
-- `content/course.toml` : plan complet des **20 modules**, **57 chapitres** (`published = true`), **57 missions terrain (15 min)** et **57 ateliers/calculateurs** (`script`).
-- `content/glossary.toml` : glossaire scientifique de **156 termes** (alimente `/glossaire` et les infobulles en ligne dans les chapitres, optimisées mobile).
+- `content/course.toml` : plan complet des **20 modules**, **57 chapitres** (`published = true`), **57 missions terrain (15 min)** et **57 ateliers/calculateurs** (`script`), guidés depuis l'accueil par un **sélecteur d'itinéraire en 3 profils** (*Balcon & bacs*, *Premier jardin 15–50 m²*, *Autonomie & micro-ferme*).
+- `content/glossary.toml` : glossaire scientifique de **226 termes** filtrables sur 4 catégories canoniques (alimente `/glossaire` et les infobulles en ligne avec gestion des pluriels et acronymes scientifiques).
 - `content/crops.toml` : répertoire des **48 légumes, vivaces, aromatiques et petits fruits** avec portraits botaniques dédiés (`/legumes`) et des 4 zones climatiques (décalages printemps et automne séparés).
 - `content/diagnostics.toml` : assistant SOS Potager et **40 fiches illustrées** (`/diagnostic`).
 - `content/sheets.toml` : **12 fiches mémo A4 imprimables** (impression globale ou fiche individuelle) sur `/fiches`.
 - `content/calendar.toml` : guide mensuel vivant (`/ce-mois`) avec vignettes botaniques et **export `.ics` annuel** adapté au climat.
-- `/bases-sciences` : page illustrée de rappel sans prérequis (« Bases de physique-chimie du jardinier » : ions, cations, anions, pH, humus, silice, glucose/amidon/cellulose, capillarité, osmose, bars).
+- `/premiers-gestes` : **Les 10 gestes fondamentaux & Guide d'achat Jour 1** (planches didactiques des gestes de semis/repiquage/entretien, test du sol ressuyé, pièges de jardinerie et budgets Année 1 réalistes).
+- `/bases-sciences` : page illustrée de rappel sans prérequis (« Bases de physique-chimie du jardinier » : ions, cations, anions, pH, humus, silice, glucose/amidon/cellulose, capillarité, osmose, bars et **conversions concrètes du jardinier** : L/m², brouettes, NPK, kg/ha ↔ g/m², microns).
 - `/examen` : **Grand Examen Final « Maître du Sol Vivant »** (30 questions tirées des 20 modules + diplôme A4 nominatif imprimable).
 - `/carnet` : suivi de progression, profil de sol, **plan parcellaire interactif sur 4 ans** avec détection des conflits de rotation, journal de terrain et révision express SRS.
 - `content/chapters/*.md` : chapitres en Markdown enrichi de directives (validées strictement au démarrage) :

@@ -448,6 +448,9 @@ impl CourseCatalog {
         referenced_images.insert("hero-potager.webp".to_string());
         referenced_images.insert("schema-bases-chimie-ions.webp".to_string());
         referenced_images.insert("schema-bases-physique-eau.webp".to_string());
+        referenced_images.insert("schema-unites-jardinier.webp".to_string());
+        referenced_images.insert("schema-dix-gestes-semis.webp".to_string());
+        referenced_images.insert("schema-dix-gestes-entretien.webp".to_string());
 
         for m in manifest.modules {
             let mut ch_summaries = Vec::new();
@@ -895,22 +898,49 @@ impl CourseCatalog {
         }
         search_items.push(serde_json::json!({
             "kind": "atelier",
+            "badge": "Guide débutant • Jour 1",
+            "title": "Les 10 gestes fondamentaux & Guide d'achat Jour 1",
+            "snippet": "Semer, plomber, éclaircir, repiquer, tester un sol ressuyé, sarcler, butter, pincer, pièges de jardinerie et budgets Année 1.",
+            "url": "/premiers-gestes",
+            "keywords": "premiers gestes debutant semer plomber eclaircir repiquer ressuye sarcler biner butter pincer gourmand terreau jardinerie budget",
+        }));
+        search_items.push(serde_json::json!({
+            "kind": "atelier",
+            "badge": "Zéro prérequis • Sciences",
+            "title": "Bases de physique-chimie & unités du jardinier",
+            "snippet": "Ions, cations, anions, pH, humus, silice, glucose, cellulose, capillarité, osmose, bars, microns et conversions L/m² et kg/ha.",
+            "url": "/bases-sciences",
+            "keywords": "bases sciences physique chimie ion cation anion ph humus silice cellulose amidon osmose bar micron unites conversion npk brouette",
+        }));
+        search_items.push(serde_json::json!({
+            "kind": "atelier",
             "badge": "Simulateur de synthèse",
             "title": "Défi « 12 mois au potager »",
             "snippet": "Pilotez 4 planches permanentes de janvier à décembre : santé du sol, eau, biodiversité et récoltes.",
             "url": "/defi",
             "keywords": "defi simulateur 12 mois saison potager jeu synthese",
         }));
+        search_items.push(serde_json::json!({
+            "kind": "atelier",
+            "badge": "Certification A4",
+            "title": "Grand Examen Final « Maître du Sol Vivant »",
+            "snippet": "30 questions équilibrées sur les 20 modules pour obtenir votre diplôme imprimable A4.",
+            "url": "/examen",
+            "keywords": "examen diplome certificat evaluation 30 questions maitre sol vivant",
+        }));
 
         // Offline course manifest for the 1-click "Télécharger tout le cours hors-ligne" button in /carnet.
         let mut offline_urls: Vec<String> = vec![
             "/".into(),
+            "/premiers-gestes".into(),
+            "/bases-sciences".into(),
             "/ce-mois".into(),
             "/legumes".into(),
             "/diagnostic".into(),
             "/glossaire".into(),
             "/fiches".into(),
             "/defi".into(),
+            "/examen".into(),
             "/search-index.json".into(),
             asset_url("css/fonts.css"),
             asset_url("css/style.css"),
@@ -926,6 +956,7 @@ impl CourseCatalog {
             asset_url("js/page-agenda.js"),
             asset_url("js/page-carnet.js"),
             asset_url("js/page-challenge.js"),
+            asset_url("js/page-examen.js"),
         ];
         for slug in &published_order {
             offline_urls.push(format!("/cours/{slug}"));
@@ -1060,7 +1091,13 @@ fn validate_internal_markdown_links(
             }
         } else if !matches!(
             path_no_query,
-            "/" | "/ce-mois" | "/carnet" | "/compte" | "/defi" | "/bases-sciences" | "/examen"
+            "/" | "/ce-mois"
+                | "/carnet"
+                | "/compte"
+                | "/defi"
+                | "/bases-sciences"
+                | "/premiers-gestes"
+                | "/examen"
         ) {
             return Err(format!(
                 "Route interne inconnue dans le chapitre {chapter_slug} : {target}"
@@ -1330,11 +1367,11 @@ fn render_chapter_markdown(
 /// Enhances the first prose occurrence of glossary terms in a chapter with accessible inline
 /// definition buttons, strictly skipping tags, links, headings, SVGs, figures, and code blocks.
 fn annotate_inline_glossary(html: &str, chapter_slug: &str, glossary: &[GlossaryEntry]) -> String {
-    // Build candidate (pattern, entry) pairs prioritizing terms belonging to this chapter.
+    // Build candidate (pattern, case_sensitive, entry) tuples prioritizing terms belonging to this chapter.
     let mut ordered_entries: Vec<&GlossaryEntry> = glossary.iter().collect();
     ordered_entries.sort_by_key(|g| if g.chapter_slug == chapter_slug { 0 } else { 1 });
 
-    let mut candidates: Vec<(String, &GlossaryEntry)> = Vec::new();
+    let mut candidates: Vec<(String, bool, &GlossaryEntry)> = Vec::new();
     for entry in ordered_entries {
         let base = entry
             .term
@@ -1343,22 +1380,45 @@ fn annotate_inline_glossary(html: &str, chapter_slug: &str, glossary: &[Glossary
             .unwrap_or(&entry.term)
             .trim()
             .to_string();
-        if base.chars().count() >= 4 {
-            candidates.push((base, entry));
+        let base_len = base.chars().count();
+        if base_len >= 4 {
+            candidates.push((base, false, entry));
+        } else if base_len >= 2 {
+            // Short terms/acronyms (pH, F1, AB, EC, C/N, BRF, CAH, CEC, ETP, NPK, bar, µm) match case-sensitively
+            candidates.push((base, true, entry));
         }
         for alias in &entry.aliases {
             let a = alias.trim();
-            if a.chars().count() >= 3 {
-                candidates.push((a.to_string(), entry));
+            let a_len = a.chars().count();
+            if a_len >= 4 {
+                candidates.push((a.to_string(), false, entry));
+            } else if a_len >= 2 {
+                candidates.push((a.to_string(), true, entry));
             }
         }
     }
+    // Prefer longer patterns first within the same priority so multi-word phrases match before sub-words
+    candidates.sort_by(|a, b| {
+        let prio_a = if a.2.chapter_slug == chapter_slug {
+            0
+        } else {
+            1
+        };
+        let prio_b = if b.2.chapter_slug == chapter_slug {
+            0
+        } else {
+            1
+        };
+        prio_a
+            .cmp(&prio_b)
+            .then_with(|| b.0.chars().count().cmp(&a.0.chars().count()))
+    });
 
     let mut annotated_slugs: HashSet<&str> = HashSet::new();
-    let max_terms_per_chapter = 14usize;
+    let max_terms_per_chapter = 40usize;
 
     // Walk HTML segments: only rewrite text nodes when outside forbidden parent tags.
-    let mut out = String::with_capacity(html.len() + 1024);
+    let mut out = String::with_capacity(html.len() + 2048);
     let mut skip_depth: usize = 0;
     let mut i = 0;
     let bytes = html.as_bytes();
@@ -1425,12 +1485,12 @@ fn annotate_inline_glossary(html: &str, chapter_slug: &str, glossary: &[Glossary
 }
 
 fn is_word_char(c: char) -> bool {
-    c.is_alphanumeric() || c == '-'
+    c.is_alphanumeric() || c == '-' || c == '/'
 }
 
 fn replace_glossary_in_text<'a>(
     text: &str,
-    candidates: &[(String, &'a GlossaryEntry)],
+    candidates: &[(String, bool, &'a GlossaryEntry)],
     annotated_slugs: &mut HashSet<&'a str>,
     limit: usize,
 ) -> String {
@@ -1443,21 +1503,30 @@ fn replace_glossary_in_text<'a>(
         return text.to_string();
     }
 
-    for (pattern, entry) in candidates {
+    for (pattern, case_sensitive, entry) in candidates {
         if annotated_slugs.len() >= limit {
             break;
         }
         if annotated_slugs.contains(entry.slug.as_str()) {
             continue;
         }
-        let lower_pat = pattern.to_lowercase();
-        if lower_pat.len() != pattern.len() || lower_pat.is_empty() {
+        let haystack = if *case_sensitive {
+            text
+        } else {
+            lower_text.as_str()
+        };
+        let needle = if *case_sensitive {
+            pattern.clone()
+        } else {
+            pattern.to_lowercase()
+        };
+        if needle.len() != pattern.len() || needle.is_empty() {
             continue;
         }
         let mut search_from = 0;
-        while let Some(rel_idx) = lower_text[search_from..].find(&lower_pat) {
+        while let Some(rel_idx) = haystack[search_from..].find(&needle) {
             let start = search_from + rel_idx;
-            let end = start + lower_pat.len();
+            let mut end = start + needle.len();
             if !text.is_char_boundary(start) || !text.is_char_boundary(end) {
                 break;
             }
@@ -1466,11 +1535,30 @@ fn replace_glossary_in_text<'a>(
                 .next_back()
                 .map(|c| !is_word_char(c))
                 .unwrap_or(true);
+
+            // Allow optional French plural suffix ('s' or 'x') on words >= 4 chars
+            if !*case_sensitive && !needle.ends_with('s') && !needle.ends_with('x') {
+                if let Some(next_ch) = text[end..].chars().next() {
+                    if matches!(next_ch, 's' | 'S' | 'x' | 'X') {
+                        let after_plural_end = end + next_ch.len_utf8();
+                        let plural_boundary_ok = text[after_plural_end..]
+                            .chars()
+                            .next()
+                            .map(|c| !is_word_char(c))
+                            .unwrap_or(true);
+                        if plural_boundary_ok {
+                            end = after_plural_end;
+                        }
+                    }
+                }
+            }
+
             let after_ok = text[end..]
                 .chars()
                 .next()
                 .map(|c| !is_word_char(c))
                 .unwrap_or(true);
+
             if before_ok && after_ok {
                 annotated_slugs.insert(entry.slug.as_str());
                 let matched = &text[start..end];
@@ -1495,7 +1583,7 @@ fn replace_glossary_in_text<'a>(
                 ));
                 return result;
             }
-            search_from = end;
+            search_from = start + needle.len();
         }
     }
 
@@ -1516,5 +1604,36 @@ mod tests {
             slugify("L'aération à la grelinette"),
             "l-aeration-a-la-grelinette"
         );
+    }
+
+    #[test]
+    fn annotate_inline_glossary_matches_plurals_and_short_acronyms() {
+        let glossary = vec![
+            GlossaryEntry {
+                slug: "mycorhize".into(),
+                term: "Mycorhize".into(),
+                category_key: "sol".into(),
+                category_label: "Sol".into(),
+                definition: "Association symbiotique champignon-racine.".into(),
+                chapter_number: "1.1".into(),
+                chapter_slug: "le-sol-vivant".into(),
+                aliases: vec![],
+            },
+            GlossaryEntry {
+                slug: "ph-du-sol".into(),
+                term: "pH (potentiel Hydrogène)".into(),
+                category_key: "sol".into(),
+                category_label: "Sol".into(),
+                definition: "Mesure l'acidité du sol de 0 à 14.".into(),
+                chapter_number: "1.1".into(),
+                chapter_slug: "le-sol-vivant".into(),
+                aliases: vec!["pH".into()],
+            },
+        ];
+        let html = "<p>Les mycorhizes aident la plante quand le pH est neutre (pas le philo).</p>";
+        let out = annotate_inline_glossary(html, "le-sol-vivant", &glossary);
+        assert!(out.contains(">mycorhizes</button>"));
+        assert!(out.contains(">pH</button>"));
+        assert!(out.contains("(pas le philo)"));
     }
 }

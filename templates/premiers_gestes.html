@@ -1,0 +1,242 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section science-page">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">Guide de démarrage • Zéro prérequis pratique</p>
+      <h1>Les 10 gestes fondamentaux &amp; Guide d'achat Jour 1</h1>
+      <p class="section-desc">
+        Vous n'avez jamais semé une graine ni mis les pieds dans une jardinerie ? Voici les dix verbes que tout maraîcher répète chaque semaine, illustrés sans jargon, suivis des pièges à éviter et des budgets réalistes pour réussir dès votre première saison.
+      </p>
+    </header>
+
+    <nav class="science-toc" aria-label="Accès rapide au guide de démarrage">
+      <a class="pill-btn" href="#gestes-semis">1. Semis &amp; repiquage (gestes 1–5)</a>
+      <a class="pill-btn" href="#sol-ressuye">2. Test du sol ressuyé</a>
+      <a class="pill-btn" href="#gestes-entretien">3. Entretien &amp; taille (gestes 6–10)</a>
+      <a class="pill-btn" href="#guide-achat">4. Pièges en jardinerie</a>
+      <a class="pill-btn" href="#budgets-an1">5. Surfaces &amp; budgets Année 1</a>
+    </nav>
+
+    <figure class="diagram-plate" id="gestes-semis">
+      <img src="{{ gestes_semis_img_url }}" alt="Planche scolaire illustrant les cinq premiers gestes du jardinier : semer en sillon, en poquet ou à la volée, plomber au dos du râteau, éclaircir aux ciseaux, repiquer au collet ou profond selon le légume, et tester le sol ressuyé dans la paume" width="1344" height="756" loading="eager" decoding="async">
+      <figcaption>Planche A — Les 5 gestes fondateurs du semis et du repiquage (du sillon au plant bien ancré).</figcaption>
+    </figure>
+
+    <div class="science-grid">
+      <article class="science-card">
+        <span class="science-num">01</span>
+        <h2>Semer : en sillon, en poquet ou à la volée</h2>
+        <ul>
+          <li><strong>En sillon (en ligne)</strong> : on trace une rigole droite le long d'un cordeau pour les carottes, radis, laitues, épinards ou petits pois. Un rang droit se désherbe trois fois plus vite.</li>
+          <li><strong>En poquet</strong> : on creuse un petit trou peu profond pour y déposer 3 à 5 graines regroupées (haricots, courges, maïs).</li>
+          <li><strong>À la volée</strong> : on disperse les graines en pluie régulière sur toute la planche (engrais verts, mâche, radis d'automne), puis on griffe légèrement en surface.</li>
+        </ul>
+        <a class="glossary-link" href="/cours/lire-un-sachet-et-semer">Voir le pas-à-pas complet (Ch. 4.1) →</a>
+      </article>
+
+      <article class="science-card">
+        <span class="science-num">02</span>
+        <h2>Plomber : tasser légèrement sans écraser</h2>
+        <p>
+          Juste après avoir recouvert vos graines de terre fine, appuyez doucement avec le dos du râteau ou la paume de la main. Ce geste chasse les poches d'air autour de la graine et rétablit la <strong>capillarité</strong> : l'eau monte du sol vers la graine comme du café dans un sucre.
+        </p>
+        <p><strong>Précaution en sol argileux :</strong> tassez très délicatement et recouvrez plutôt d'un voile de compost tamisé pour éviter une croûte dure.</p>
+      </article>
+
+      <article class="science-card">
+        <span class="science-num">03</span>
+        <h2>Éclaircir : enlever le trop-plein pour récolter gros</h2>
+        <p>
+          Deux carottes qui poussent collées restent deux fils maigres. Dès que les jeunes pousses portent <strong>2 à 4 vraies feuilles</strong>, supprimez les plants en trop pour laisser l'espacement final (3–4 cm pour une carotte, 10–15 cm pour une betterave).
+        </p>
+        <p><strong>Astuce anti-stress :</strong> coupez les pousses excédentaires aux ciseaux au ras du sol pour ne jamais déraciner le voisin — et mangez les éclaircies de radis, laitues ou betteraves en salade !</p>
+      </article>
+
+      <article class="science-card">
+        <span class="science-num">04</span>
+        <h2>Repiquer : collet affleurant vs tige enterrée</h2>
+        <p>
+          <strong>Repiquer</strong>, c'est transférer en pleine terre un jeune plant déjà démarré en godet ou en caissette. Retenez la grande règle des profondeurs :
+        </p>
+        <ul>
+          <li><strong>Laitue, courgette, courge, basilic</strong> : laissez le <strong>collet</strong> (jonction entre racines et feuilles) strictement au ras du sol, sinon le cœur pourrit !</li>
+          <li><strong>Tomate et poireau</strong> : enterrez au contraire profondément (10–15 cm) pour stimuler des racines le long de la tige (tomate) ou blanchir un long fût tendre (poireau).</li>
+        </ul>
+        <a class="glossary-link" href="/cours/semis-en-godets">Réussir godets et repiquages (Ch. 4.2) →</a>
+      </article>
+    </div>
+
+    <figure class="diagram-plate" id="sol-ressuye">
+      <img src="{{ boule_img_url }}" alt="Planche naturaliste montrant trois mains réalisant le test de la boule : terre gorgée d'eau qui brille et colle, terre ressuyée idéale qui s'effrite en grumeaux sous le pouce, et terre trop sèche poussiéreuse" width="1344" height="756" loading="lazy" decoding="async">
+      <figcaption>Planche B — Geste n° 5 : le test de la boule dans la paume pour savoir en 5 secondes si votre terre est « ressuyée ».</figcaption>
+    </figure>
+
+    <div class="science-grid">
+      <article class="science-card science-card-wide">
+        <span class="science-num">05</span>
+        <h2>Tester si le sol est « ressuyé » avant de sortir le moindre outil</h2>
+        <p>
+          C'est la règle n° 1 qui sauve un sol pour toute la saison : prenez une poignée de terre à 5–10 cm de profondeur et serrez-la dans votre poing :
+        </p>
+        <ul>
+          <li><strong>Trop mouillée (à gauche)</strong> : la boule reste lisse, brillante, colle aux doigts et ne se casse pas sous le pouce. <strong>Interdit d'y entrer !</strong> Travailler un sol détrempé écrase les pores d'air et crée des mottes de béton au séchage.</li>
+          <li><strong>Ressuyée — idéale (au centre)</strong> : la terre est fraîche et souple, forme une boule qui <strong>s'effrite aussitôt en beaux grumeaux</strong> d'une simple pression du pouce. Feu vert pour la grelinette, le râteau et les semis !</li>
+          <li><strong>Trop sèche (à droite)</strong> : poussière ou mottes dures impossibles à lier. Arrosez abondamment la veille au soir, puis revenez le lendemain une fois l'eau ressuyée.</li>
+        </ul>
+        <a class="glossary-link" href="/cours/le-sol-vivant">Comprendre la structure du sol vivant (Ch. 1.1) →</a>
+      </article>
+    </div>
+
+    <figure class="diagram-plate" id="gestes-entretien">
+      <img src="{{ gestes_entretien_img_url }}" alt="Planche scolaire illustrant les cinq gestes d'entretien et de démarrage : sarcler à 2 cm vs biner la croûte, butter pommes de terre et poireaux, pincer un gourmand de tomate, distinguer terreau semis fin et terreau universel grossier, et démarrer petit sur 15 à 30 m²" width="1344" height="756" loading="lazy" decoding="async">
+      <figcaption>Planche C — Gestes 6 à 10 : désherber sans fatiguer, butter, pincer, choisir le bon terreau et dimensionner son premier potager.</figcaption>
+    </figure>
+
+    <div class="science-grid">
+      <article class="science-card">
+        <span class="science-num">06</span>
+        <h2>Sarcler vs biner (jamais plus de 2 cm !)</h2>
+        <ul>
+          <li><strong>Sarcler</strong> : faire glisser une lame fine (sarcloir oscillant) à 1–2 cm sous la terre par après-midi sec et ensoleillé pour trancher les jeunes herbes au stade « fil blanc » ou cotylédons.</li>
+          <li><strong>Biner</strong> : émietter une croûte superficielle durcie par la pluie afin que l'arrosage suivant pénètre au lieu de ruisseler.</li>
+        </ul>
+        <p>En restant sous 2 cm de profondeur, vous ne remontez jamais de nouvelles graines d'adventices endormies.</p>
+        <a class="glossary-link" href="/cours/faux-semis">Maîtriser le faux-semis et le sarclage (Ch. 3.2) →</a>
+      </article>
+
+      <article class="science-card">
+        <span class="science-num">07</span>
+        <h2>Butter : ramener la terre en butte au pied</h2>
+        <p>
+          <strong>Butter</strong> consiste à remonter 10 à 15 cm de terre meuble autour de la base des tiges :
+        </p>
+        <ul>
+          <li>Sur la <strong>pomme de terre</strong> : protège les tubercules de la lumière (sinon ils verdissent et produisent de la <strong>solanine</strong> toxique).</li>
+          <li>Sur le <strong>poireau</strong> : blanchit et attendrit le fût.</li>
+          <li>Sur le <strong>haricot ou le maïs</strong> : ancre solidement les tiges face au vent.</li>
+        </ul>
+      </article>
+
+      <article class="science-card">
+        <span class="science-num">08</span>
+        <h2>Pincer un gourmand (uniquement sur tomates indéterminées)</h2>
+        <p>
+          À l'angle entre la tige principale d'une tomate à port indéterminé (Cœur de Bœuf, Saint-Pierre, Noire de Crimée…) et une feuille, naît une pousse oblique appelée <strong>gourmand</strong>. Cassez-la net entre le pouce et l'index le matin d'un jour sec lorsqu'elle mesure 3 à 5 cm pour aérer le feuillage et obtenir de plus gros fruits.
+        </p>
+        <p><strong>Ne pincez jamais</strong> les tomates cerises buissonnantes ou les variétés « à port déterminé » !</p>
+        <a class="glossary-link" href="/cours/tuteurage-taille-irrigation">Tout sur la taille et le tuteurage (Ch. 6.2) →</a>
+      </article>
+
+      <article class="science-card">
+        <span class="science-num">09</span>
+        <h2>Distinguer terreau spécial semis et terreau universel</h2>
+        <p>
+          C'est la cause la plus fréquente de semis ratés en godets :
+        </p>
+        <ul>
+          <li><strong>Terreau spécial semis (bio)</strong> : tamisé très fin (0–5 mm), aéré, volontairement peu dosé en engrais pour ne pas brûler les toutes jeunes radicelles.</li>
+          <li><strong>Terreau de rempotage / plantation</strong> : plus fibreux et plus riche en compost ; parfait dès que le plant a 4 feuilles ou pour les bacs de balcon, mais trop grossier pour faire lever de petites graines.</li>
+        </ul>
+      </article>
+
+      <article class="science-card science-card-wide">
+        <span class="science-num">10</span>
+        <h2>Démarrer petit et propre : le secret pour aimer son potager</h2>
+        <p>
+          L'erreur psychologique n° 1 de la première année est de vouloir cultiver 100 m² dès avril. En juin, l'herbe et l'arrosage débordent et on se décourage. Avec <strong>2 à 4 planches permanentes de 80 cm × 4 m</strong> (soit <strong>15 à 30 m²</strong> cultivés), 20 minutes trois fois par semaine suffisent pour récolter des salades, radis, haricots, tomates, courgettes et aromatiques du printemps à l'automne !
+        </p>
+      </article>
+    </div>
+
+    <section class="guide-section" id="guide-achat">
+      <header class="guide-section-head">
+        <p class="eyebrow">Guide d'achat Jour 1</p>
+        <h2>Quoi éviter (et quoi vérifier) en jardinerie</h2>
+        <p class="section-desc">Quatre pièges classiques qui coûtent cher aux débutants — et le réflexe exact pour choisir juste du premier coup.</p>
+      </header>
+
+      <div class="trap-grid">
+        <article class="trap-card">
+          <h3>1. Le « terreau universel » premier prix à 3 €</h3>
+          <p class="trap-bad"><strong>Le piège :</strong> souvent bourré d'écorces grossières non compostées qui pompent l'azote (« faim d'azote ») ou de tourbe issue de tourbières détruites, qui devient impossible à réhumidifier une fois sèche.</p>
+          <p class="trap-good"><strong>Le bon choix :</strong> un <strong>terreau bio (utilisable en AB) sans tourbe</strong>, mentionnant « spécial semis » pour les godets, ou « rempotage / potager » pour les bacs, à la texture sombre, fine et souple.</p>
+        </article>
+
+        <article class="trap-card">
+          <h3>2. Le compost en sac non normé ou encore grossier</h3>
+          <p class="trap-bad"><strong>Le piège :</strong> un compost mal mûri, rempli de morceaux de bois ou qui sent l'ammoniaque brûle les jeunes racines et bloque la levée des graines.</p>
+          <p class="trap-good"><strong>Le bon choix :</strong> vérifiez la norme <strong>NF U 44-051</strong> + la mention <strong>Utilisable en Agriculture Biologique</strong> (ou mieux : achetez en vrac sur une plateforme de compostage locale à 20–40 €/m³ !).</p>
+        </article>
+
+        <article class="trap-card">
+          <h3>3. Les kits d'outils en tôle peinte fluo</h3>
+          <p class="trap-bad"><strong>Le piège :</strong> acier mince qui se plie dès le premier caillou, manches vernis trop courts qui donnent des ampoules et cassent le dos.</p>
+          <p class="trap-good"><strong>Le bon choix :</strong> 4 à 6 outils en <strong>acier forgé</strong> sur <strong>manche en frêne</strong> arrivant à l'épaule (neuves ou dénichées à petit prix en brocante / recyclerie — voir <a href="/cours/les-six-outils-manuels">Ch. 2.1</a>).</p>
+        </article>
+
+        <article class="trap-card">
+          <h3>4. Les dizaines de sachets de graines &amp; « engrais miracles »</h3>
+          <p class="trap-bad"><strong>Le piège :</strong> acheter 25 variétés exotiques dès mars ou des bidons d'engrais liquides inutiles si le sol reçoit déjà du compost.</p>
+          <p class="trap-good"><strong>Le bon choix :</strong> commencez avec <strong>6 à 8 valeurs sûres bio reproductibles</strong> (radis, laitue, haricot nain, courgette, carotte, épinard, basilic) + 4 à 6 plants bio locaux de tomates déjà démarrés en mai.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide-section" id="budgets-an1">
+      <header class="guide-section-head">
+        <p class="eyebrow">Repères chiffrés réalistes</p>
+        <h2>Quelle surface et quel budget réel en Année 1 ?</h2>
+        <p class="section-desc">Trois configurations honnêtes, du balcon urbain au grand potager familial, sans dépenses superflues.</p>
+      </header>
+
+      <div class="budget-grid">
+        <article class="budget-card">
+          <span class="toolbox-badge">Balcon &amp; terrasse</span>
+          <h3>3 à 6 grands bacs (≥ 30 cm)</h3>
+          <p class="budget-price">90 à 140 €</p>
+          <ul>
+            <li>3–6 bacs ou grands pots percés (40–60 € ou récup')</li>
+            <li>2 sacs de terreau potager bio + 1 sac compost mûr (30–40 €)</li>
+            <li>1 transplantoir + 1 petit arrosoir 5 L à pomme fine (20–30 €)</li>
+            <li>5 sachets graines bio + 3 plants (tomate cerise, basilic, fraisiers) (20–30 €)</li>
+          </ul>
+          <a class="glossary-link" href="/cours/potager-bacs-balcon-terrasse">Lire le guide complet balcon (Ch. 14.3) →</a>
+        </article>
+
+        <article class="budget-card is-recommended">
+          <span class="toolbox-badge">Idéal débutant</span>
+          <h3>Premier jardin : 15 à 30 m²</h3>
+          <p class="budget-price">150 à 260 €</p>
+          <ul>
+            <li>Outils de base : grelinette (ou fourche-bêche d'occasion), râteau, sarcloir oscillant, arrosoir 8 L, transplantoir (110–190 €, divisé par 2 en brocante)</li>
+            <li>Compost mûr en vrac (~100–200 L) + paille / feuilles gratuites (15–35 €)</li>
+            <li>6–8 sachets graines bio + 6 plants bio de tomates/courgettes (25–35 €)</li>
+            <li>Cordeau et plantoir fabriqués maison (0 € !)</li>
+          </ul>
+          <a class="glossary-link" href="/cours/le-sol-vivant">Démarrer le cours au Chapitre 1.1 →</a>
+        </article>
+
+        <article class="budget-card">
+          <span class="toolbox-badge">Autonomie familiale</span>
+          <h3>Grand potager : 60 à 120 m²</h3>
+          <p class="budget-price">300 à 480 €</p>
+          <ul>
+            <li>Les 6 outils forgés complets + brouette + sécateur + lime (220–340 €)</li>
+            <li>1 à 2 m³ de compost mûr en vrac + 1 botte de paille bio (50–90 €)</li>
+            <li>Voile P17 + arceaux + 1 filet anti-insectes maille 0,8 mm (40–70 €)</li>
+            <li>Graines bio + engrais verts d'automne (moutarde/phacélie) (40–60 €)</li>
+          </ul>
+          <a class="glossary-link" href="/carnet">Dimensionner vos planches dans le Carnet →</a>
+        </article>
+      </div>
+
+      <div class="guide-next-cta">
+        <a class="btn btn-primary" href="/cours/le-sol-vivant">Passer au Chapitre 1.1 : Le sol vivant →</a>
+        <a class="btn btn-secondary" href="/bases-sciences">Consulter les Bases de physique-chimie &amp; unités</a>
+      </div>
+    </section>
+  </div>
+</section>
+{% endblock %}

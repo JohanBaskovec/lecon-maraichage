@@ -36,7 +36,7 @@ Si vous ne connaissez pas encore cet outil, il va transformer votre rapport au d
 
 Un simple bâton de bois dur (frêne ou buis) taillé en pointe, avec une poignée transversale en T.
 
-- **Son rôle** : ouvrir un trou propre et calibré dans la terre meuble pour y glisser des plants à racines nues (poireaux, oignons, salades) ou de petites mottes, puis refermer délicatement la terre autour des racines.
+- **Son rôle** : **repiquer** — c'est-à-dire replanter en pleine terre un jeune plant déjà démarré en caissette ou en godet (voir [chapitre 4.2](/cours/semis-en-godets) et [Premiers gestes](/premiers-gestes)) — en ouvrant un trou propre et calibré dans la terre meuble pour y glisser des plants à racines nues (poireaux, oignons, salades) ou de petites mottes, puis refermer délicatement la terre autour des racines.
 
 {{figure:plantoir-repiquage-poireau.webp|Planche 4 — Repiquage d'un poireau au plantoir en T : le bois dur ouvre un puits conique propre de 10 cm dans la terre meuble où les racines « habillées » (raccourcies de moitié au couteau pour stimuler la reprise) descendent droites sans se plier.|Coupe aquarelle montrant un plantoir en T creusant un trou à côté d'un jeune poireau repiqué}}
 
@@ -69,7 +69,7 @@ Retenez ces trois règles simples avant chaque geste :
 
 ## Budget de démarrage, priorités et trois petits alliés utiles
 
-Inutile de tout acheter le premier week-end — ni de viser d'emblée 200 m² ! Pour débuter sereinement, commencez petit avec **2 à 4 planches permanentes** (soit **15 à 30 m²** cultivés) : c'est largement suffisant pour récolter des salades, radis, haricots, carottes et courgettes toute la saison sans jamais être débordé.
+Inutile de tout acheter le premier week-end — ni de viser d'emblée 200 m² ! Pour débuter sereinement, commencez petit avec **2 à 4 planches permanentes** (soit **15 à 30 m²** cultivés) : c'est largement suffisant pour récolter des salades, radis, haricots, carottes et courgettes toute la saison sans jamais être débordé *(retrouvez nos listes d'achat détaillées par budget et les pièges à éviter en jardinerie sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes))*.
 
 - **Budget indicatif pour les 6 outils neufs de qualité** : comptez environ **150 à 300 €** au total (la grelinette en acier forgé représente à elle seule 90 à 150 €).
 - **Alternatives économiques** : râteau, arrosoir et fourche se trouvent très facilement en **brocante, recyclerie ou sur les petites annonces**, et le cordeau comme le plantoir peuvent se fabriquer maison en dix minutes. En année 1, priorisez **grelinette (ou fourche-bêche utilisée sans retourner), râteau, sarcloir oscillant et arrosoir à pomme fine**.

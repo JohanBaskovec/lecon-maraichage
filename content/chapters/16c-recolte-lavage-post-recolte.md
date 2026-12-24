@@ -8,11 +8,13 @@ Un légume fraîchement cueilli est un **organisme toujours vivant** qui continu
 - **L'exception des légumes-fruits sensibles à l'humidité** : tomates, haricots verts, fraises et courgettes préfèrent être cueillis **juste après évaporation de la rosée** (vers 9 h–10 h) pour éviter de propager le mildiou ou le botrytis d'un pied à l'autre sur feuillage mouillé — mais toujours avant les grosses chaleurs de midi.
 - **L'exception des courges & oignons de garde** : on les récolte par après-midi sec et ensoleillé pour une cicatrisation rapide du pédoncule et de la tunique.
 
+{{figure:outils-recolte-bottelage-champ.webp|Planche 1 — Outils et bottelage direct au champ tôt le matin : couteau de récolte recourbé, sécateur propre, bottes de radis et de carottes primeurs liées au raphia directement sur la planche et rangées dans des caisses ajourées à l'ombre.|Illustration naturaliste aquarelle des outils de récolte au champ, couteau recourbé, sécateur et bottes de radis et carottes en caisse bois}}
+
 ## 2. Ergonomie de la station de lavage (*wash-pack*) : le flux sans retour arrière
 
 Rien n'épuise plus vite un maraîcher que de laver 50 bottes de carottes courbé au-dessus d'une bassine posée par terre ! Une bonne station de lavage — même rustique sous un simple auvent en bois — suit trois principes d'ergonomie industrielle douce :
 
-{{figure:station-lavage-recolte.webp|Planche 1 — Station de lavage ergonomique en flux continu : table grillagée à hauteur de hanches pour rincer carottes et radis en bottes sans se baisser, double bac d'hydrocooling à l'eau froide pour les feuilles, essoreuse manuelle, caisses perforées empilées sur chariot roulant et étagères ventilées pour oignons et courges.|Illustration aquarelle d'une station de lavage maraîchère ergonomique sous auvent en bois avec table grillagée, bacs d'eau froide et chariot roulant}}
+{{figure:station-lavage-recolte.webp|Planche 2 — Station de lavage ergonomique en flux continu : table grillagée à hauteur de hanches pour rincer carottes et radis en bottes sans se baisser, double bac d'hydrocooling à l'eau froide pour les feuilles, essoreuse manuelle, caisses perforées empilées sur chariot roulant et étagères ventilées pour oignons et courges.|Illustration aquarelle d'une station de lavage maraîchère ergonomique sous auvent en bois avec table grillagée, bacs d'eau froide et chariot roulant}}
 
 1. **Tout à hauteur de hanches (85–92 cm)** : tables grillagées (pour rincer au jet doux carottes, radis, navets et poireaux — la boue tombe directement dessous), bacs de trempage posés sur tréteaux stables, chariot roulant pour déplacer les caisses pleines (zéro portage de 20 kg à bout de bras !).
 2. **Flux en sens unique (Sale → Lavage → Essorage → Propre/Frais)** : les caisses de récolte pleines de terre entrent à gauche, passent par le bain ou la grille, puis rejoignent des **caisses propres empilables standardisées (60 × 40 cm)** à droite — jamais d'aller-retour croisé.

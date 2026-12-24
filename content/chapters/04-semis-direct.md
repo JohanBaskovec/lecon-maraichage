@@ -22,7 +22,7 @@ Le dos d'un sachet de graines bio est une véritable fiche technique concentrée
 2. **La profondeur de semis** : toujours environ **2 à 3 fois l'épaisseur de la graine**. Cas particulier important : la **laitue** a besoin d'un peu de lumière pour bien germer et se sème quasi en surface (**1 à 2 mm** à peine, pas à 5 mm !) — de plus, au-delà de **22–25 °C**, ses graines entrent en **thermodormance** et refusent de lever (en été, semez-les à la fraîche le soir ou à l'ombre légère).
 3. **L'espacement sur le rang et entre les rangs** : une carotte a besoin de 3–4 cm sur la ligne, une laitue de 25–30 cm, une courgette d'un mètre carré entier !
 4. **Le temps de levée** : 3 à 5 jours pour les radis (parfait pour les débutants impatients !), 8 à 10 jours pour les haricots, **14 à 21 jours pour les carottes et le persil** (il ne faut surtout pas abandonner l'arrosage trop tôt !).
-5. **La mention « reproductible » (population) vs « hybride F1 »** : un **hybride F1 n'est pas un OGM** ! C'est le fruit d'un croisement dirigé entre deux lignées qui donne une première génération vigoureuse et très homogène — mais si vous récoltez ses graines, la génération suivante perdra ces qualités. En maraîchage bio manuel, privilégiez les **semences paysannes / reproductibles (certifiées AB)** : elles gardent leurs traits d'une année sur l'autre et s'adaptent peu à peu à votre terroir.
+5. **La mention « reproductible » (population) vs « hybride F1 »** : un **hybride F1 n'est pas un OGM** ! C'est le fruit d'un croisement dirigé entre deux lignées qui donne une première génération vigoureuse et très homogène — mais si vous récoltez ses graines, la génération suivante perdra ces qualités. En maraîchage bio manuel, privilégiez les **semences paysannes / reproductibles certifiées AB** (*Agriculture Biologique*, garantissant des graines produites sans pesticides ni engrais de synthèse) : elles gardent leurs traits d'une année sur l'autre et s'adaptent peu à peu à votre terroir.
 
 :::terrain Conserver ses sachets entamés (et tester de vieilles graines)
 Un sachet ouvert se garde **au frais, au sec et à l'obscurité** (dans une boîte hermétique dans un placard de maison — jamais dans un cabanon de jardin surchauffé à 40 °C en été !). La **durée germinative** varie beaucoup selon les espèces : **panais et oignon** ne se gardent guère que **1 à 2 ans**, les **carottes et persil 2 à 3 ans**, alors que **tomates, choux, radis et courges** germent encore très bien après **5 ans ou plus**. En cas de doute sur un vieux sachet, faites un **test de germination** : posez 10 graines sur un essuie-tout humide dans une soucoupe couverte à 20 °C pendant une semaine et comptez combien germent !
@@ -74,8 +74,10 @@ Voici un aide-mémoire prêt à l'emploi pour organiser vos premiers semis direc
 | **Betterave** | 1,5 à 2 cm | 10 à 15 cm | **3 rangs** (tous les 25 cm) | 7 à 12 jours |
 | **Épinard / Mâche** | 1 cm | 5 à 8 cm | **4 rangs** (tous les 18–20 cm) | 6 à 12 jours |
 | **Petit pois** | 2 à 3 cm | 3 à 5 cm | **2 rangs** (espacés de 40 cm) | 8 à 12 jours |
-| **Haricot nain** | 2,5 à 3 cm | 5 à 8 cm (ou poquet de 4–5 graines tous les 35 cm) | **2 rangs** (espacés de 40 cm) | 8 à 10 jours |
+| **Haricot nain** | 2,5 à 3 cm | 5 à 8 cm (ou **poquet** — petit trou regroupant 4–5 graines — tous les 35 cm) | **2 rangs** (espacés de 40 cm) | 8 à 10 jours |
 | **Courgette / Courge** | 2 à 3 cm | 80 à 100 cm | **1 rang central** | 6 à 10 jours |
+
+*Besoin d'un mémo visuel des 3 façons de semer (en sillon, en poquet, à la volée), du plombage et de l'éclaircissage ? Retrouvez la planche complète sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes).*
 
 ## Atelier interactif : décryptez le sachet et semez sans erreur
 

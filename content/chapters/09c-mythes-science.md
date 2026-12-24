@@ -56,6 +56,8 @@ Vous voulez savoir si une technique (nouveau paillis, extrait de consoude, vari�
 
 En une seule saison, vos propres yeux et votre balance remplacent mille rumeurs !
 
+{{figure:temoin-comparatif-planche.webp|Planche 3 — La méthode de la demi-planche témoin au jardin : une seule planche permanente divisée en deux moitiés identiques (ici paillée vs sol nu), suivies avec un carnet de terrain et une balance pour mesurer objectivement levée, vigueur et rendement.|Illustration naturaliste aquarelle d'une planche potagère partagée en deux moitiés d'essai comparatif avec piquet séparateur, carnet et balance}}
+
 ## Atelier pratique : 6 affirmations de jardinage — Science ou Mythe ?
 
 Passez six idées reçues célèbres au crible de la biologie et de la physique du sol :

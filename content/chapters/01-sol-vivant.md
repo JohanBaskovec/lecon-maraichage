@@ -2,8 +2,8 @@ Si vous n'avez jamais touché de terre ni semé une seule graine, vous partez av
 
 Une poignée de terre saine contient plus d'êtres vivants que d'humains sur la planète : bactéries, champignons microscopiques, petits insectes décomposeurs et vers de terre. En maraîchage bio manuel, votre métier n'est pas de « nourrir la plante » avec des granulés chimiques — votre métier est de **nourrir et protéger la vie du sol**, qui se charge ensuite de nourrir vos légumes.
 
-:::retenir Repères de sciences & lexique interactif
-Dans tout le cours, chaque mot scientifique souligné en pointillés s'ouvre d'un simple clic (ou d'une tape sur mobile) avec sa définition claire. Si certains mots de chimie ou de physique (ion, cation, pH, silice, cellulose…) vous paraissent lointains, consultez à tout moment notre guide illustré [Bases de physique-chimie du jardinier](/bases-sciences) !
+:::retenir Repères de sciences, gestes de base & lexique interactif
+Dans tout le cours, chaque mot scientifique souligné en pointillés s'ouvre d'un simple clic (ou d'une tape sur mobile) avec sa définition claire. Si certains mots de chimie ou de physique (ion, cation, pH, silice, cellulose…) vous paraissent lointains, consultez à tout moment notre guide illustré [Bases de physique-chimie du jardinier](/bases-sciences), et si vous tenez vos premiers outils, découvrez les 10 gestes essentiels sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes) !
 :::
 
 {{figure:sol-vivant-coupe.webp|Planche 1 — Coupe d'un sol vivant paillé : sous le paillis de paille dorée, racines fibreuses de laitue, racine pivotante de carotte, galeries de vers de terre et filaments de mycélium coopèrent en permanence.|Illustration aquarelle en coupe d'un sol vivant avec une laitue, une carotte orange, du paillis de paille, des vers de terre et du mycélium}}
@@ -60,7 +60,7 @@ Essayez l'atelier interactif ci-dessous pour apprendre à interpréter n'importe
 
 Dès que votre bocal révèle une texture marquée, adaptez vos gestes dès la première saison :
 
-- **Si votre sol est très argileux (lourd, collant)** : aérer à la grelinette à l'**automne avant les gelées** afin que le gel fragmente naturellement les mottes durant l'hiver ; former des **planches légèrement surélevées** (10 à 15 cm) pour faciliter le drainage ; **ne jamais poser un pied ni un outil sur terre mouillée** ; recouvrir vos sillons de semis fins (carottes, laitues) d'un léger voile de **compost tamisé** (un compost bien mûr passé à travers une grille fine pour retirer bâtons et cailloux, afin que la croûte ne durcisse pas sur les jeunes pousses).
+- **Si votre sol est très argileux (lourd, collant)** : aérer à la **grelinette** (grande fourche à deux manches qui soulève et fissure la terre sans la retourner, présentée au [chapitre 2.1](/cours/les-six-outils-manuels)) à l'**automne avant les gelées** afin que le gel fragmente naturellement les mottes durant l'hiver ; former des **planches légèrement surélevées** (10 à 15 cm) pour faciliter le drainage ; **ne jamais poser un pied ni un outil sur terre mouillée** ; recouvrir vos sillons de semis fins (carottes, laitues) d'un léger voile de **compost tamisé** (un compost bien mûr passé à travers une grille fine pour retirer bâtons et cailloux, afin que la croûte ne durcisse pas sur les jeunes pousses).
 - **Si votre sol est très sableux (léger, filtrant)** : **fractionner les apports de compost** en plusieurs petites doses dans l'année (car la matière organique s'y minéralise vite) ; faire d'un **paillage épais et permanent** votre priorité absolue ; arroser **plus fréquemment par quantités plus modestes** pour ne pas lessiver l'eau sous les racines.
 
 ## Les minéraux de la Terre et le « garde-manger » du sol
@@ -78,7 +78,7 @@ Dans l'eau du sol, les nutriments minéraux sont dissous sous forme d'**ions** :
 
 Or, les feuillets microscopiques d'**argile** et les molécules d'**humus** portent tous deux une charge électrique **négative (`−`)**. Reliés entre eux par des ions **calcium (`Ca²⁺`)** qui servent de « ponts », ils forment des grumeaux stables capables d'aimanter et de retenir les **cations (`+`)** à portée des poils absorbants des racines !
 
-En revanche, les **nitrates (`NO₃⁻`)** étant des **anions (`−`)**, ils sont repoussés par le complexe argilo-humique comme deux pôles identiques d'aimants : ils restent libres dans l'eau du sol et sont très facilement **lessivés** (entraînés hors de portée des racines) par les pluies d'hiver sur une terre laissée nue — voilà pourquoi nous couvrirons toujours les planches d'engrais verts aux [chapitres 5.1](/cours/grandes-familles-legumes) et [12.1](/cours/engrais-verts-couverts-vegetaux) ! Quant aux **phosphates**, également négatifs, ils sont retenus de façon indirecte grâce à des ponts de calcium ou d'oxydes de fer.
+En revanche, les **nitrates (`NO₃⁻`)** étant des **anions (`−`)**, ils sont repoussés par le complexe argilo-humique comme deux pôles identiques d'aimants : ils restent libres dans l'eau du sol et sont très facilement **lessivés** (entraînés hors de portée des racines) par les pluies d'hiver sur une terre laissée nue — voilà pourquoi nous couvrirons toujours les planches d'**engrais verts** (des plantes semées non pour être récoltées, mais pour protéger le sol, piéger les nitrates et nourrir la vie souterraine, voir [chapitres 5.1](/cours/grandes-familles-legumes) et [12.1](/cours/engrais-verts-couverts-vegetaux)) ! Quant aux **phosphates**, également négatifs, ils sont retenus de façon indirecte grâce à des ponts de calcium ou d'oxydes de fer.
 
 Les plantes puisent ainsi trois grandes familles de minéraux :
 
@@ -94,7 +94,7 @@ Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 �
 
 ### Estimer son pH à la maison (et quand faire analyser en laboratoire)
 
-- **Le test du vinaigre blanc** : versez une cuillère à soupe de vinaigre blanc sur une petite poignée de terre humide. Si cela mousse nettement (effervescence de `CO₂`), votre sol est riche en **calcaire actif** (pH souvent supérieur à 7,5).
+- **Le test du vinaigre blanc** : versez une cuillère à soupe de vinaigre blanc sur une petite poignée de terre humide. Si cela mousse nettement (effervescence de `CO₂`), votre sol est riche en **calcaire actif** (la fraction fine et très réactive du calcaire qui peut bloquer l'absorption du fer, voir [chapitre 12.3](/cours/rehabiliter-sols-difficiles) — pH souvent supérieur à 7,5).
 - **Les bandelettes ou kits colorimétriques (~5 €)** : disponibles en jardinerie ou pharmacie, ils permettent de mesurer un mélange de terre et d'eau de pluie (ou déminéralisée) à 0,5 unité près.
 - **L'analyse en laboratoire (indispensable en ville)** : si vous jardinez en zone urbaine, périurbaine ou sur un ancien terrain remblayé, une analyse dédiée vaut largement son coût pour vérifier l'absence de **métaux lourds** — des éléments métalliques toxiques issus d'anciennes pollutions humaines (plomb d'anciennes peintures ou essences, cadmium, arsenic, mercure) qui peuvent s'accumuler dans le sol et passer dans les légumes-racines et légumes-feuilles (voir le protocole complet de précaution au [chapitre 12.3](/cours/rehabiliter-sols-difficiles)).
 
@@ -106,11 +106,11 @@ Comment la matière organique posée en surface (paille, feuilles mortes, compos
 
 Contrairement aux idées reçues, tous les vers de terre ne font pas le même métier. Un sol sain héberge trois groupes complémentaires :
 
-1. **Les épigés** (petits, rouge foncé) : ils vivent tout en haut, directement dans la litière et le paillis, qu'ils grignotent et fragmentent en fin terreau.
+1. **Les épigés** (petits, rouge foncé) : ils vivent tout en haut, directement dans la **litière** (la couche de feuilles mortes et de débris végétaux posée en surface) et le paillis, qu'ils grignotent et fragmentent en fin terreau.
 2. **Les endogés** (pâles, rosés ou grisâtres) : ils creusent des galeries horizontales entre 5 et 30 cm, avalant de la terre qu'ils mélangent intimement avec l'humus.
 3. **Les anéciques** (les gros « lombrics » à tête sombre) : ce sont les véritables laboureurs gratuits du maraîcher ! Chaque nuit, ils montent chercher des débris végétaux en surface pour les entraîner dans leurs galeries verticales profondes (jusqu'à 1 ou 2 mètres), en laissant de petits tortillons fertiles (*turricules*) riches en bactéries et minéraux assimilables.
 
-{{figure:vers-de-terre-familles.webp|Planche 4 — Les trois étages des vers de terre : épigés dans la litière de feuilles en surface, endogés creusant à l'horizontale dans la terre meuble, et grand ver anécique tirant une feuille de chêne dans sa galerie verticale bordée de turricules.|Illustration aquarelle en coupe montrant les trois familles de vers de terre dans leurs horizons respectifs du sol}}
+{{figure:vers-de-terre-familles.webp|Planche 5 — Les trois étages des vers de terre : épigés dans la litière de feuilles en surface, endogés creusant à l'horizontale dans la terre meuble, et grand ver anécique tirant une feuille de chêne dans sa galerie verticale bordée de turricules.|Illustration aquarelle en coupe montrant les trois familles de vers de terre dans leurs horizons respectifs du sol}}
 
 ### Le réseau des mycorhizes : l'« Internet » des racines
 
@@ -120,7 +120,7 @@ Leurs filaments d'une finesse extrême (les *hyphes*) se branchent sur les racin
 - Le champignon va chercher dans les minuscules pores de la terre de l'**eau** et du **phosphore** inaccessibles aux racines seules.
 - En échange, la plante lui livre une partie des **sucres** qu'elle fabrique grâce au soleil.
 
-{{figure:reseau-mycorhizes.webp|Planche 5 — Symbiose mycorhizienne : autour des racines d'un jeune plant, un fin réseau de filaments fongiques blancs explore chaque recoin entre les grains minéraux et les grumeaux d'humus.|Illustration aquarelle rapprochée des racines d'une jeune plante reliées à un réseau de mycélium blanc dans la terre}}
+{{figure:reseau-mycorhizes.webp|Planche 6 — Symbiose mycorhizienne : autour des racines d'un jeune plant, un fin réseau de filaments fongiques blancs explore chaque recoin entre les grains minéraux et les grumeaux d'humus.|Illustration aquarelle rapprochée des racines d'une jeune plante reliées à un réseau de mycélium blanc dans la terre}}
 
 ## Pourquoi ne retourne-t-on pas la terre en maraîchage bio ?
 
@@ -146,7 +146,7 @@ Un réflexe essentiel du débutant : **ne travaillez jamais un sol détrempé**,
 - Si la boule s'effrite facilement d'une simple pression du pouce, le sol est **ressuyé** : c'est le moment idéal pour intervenir !
 :::
 
-{{figure:test-boule-main.webp|Planche 6 — Le test de la boule dans la paume : à gauche, une terre gorgée d'eau qui colle et brille (interdit d'y toucher) ; à droite, une terre « ressuyée » qui s'effrite en beaux grumeaux sous le pouce (prête à être aérée).|Illustration aquarelle de deux mains comparant une boule de terre trop mouillée et collante avec une terre ressuyée grumeleuse}}
+{{figure:test-boule-main.webp|Planche 7 — Le test de la boule dans la paume : à gauche, une terre gorgée d'eau qui colle et brille (interdit d'y toucher) ; à droite, une terre « ressuyée » qui s'effrite en beaux grumeaux sous le pouce (prête à être aérée).|Illustration aquarelle de deux mains comparant une boule de terre trop mouillée et collante avec une terre ressuyée grumeleuse}}
 
 :::terrain Votre premier exercice concret dès cette semaine
 Avant même de passer au chapitre suivant, allez dehors avec un bocal, une petite pelle ou même une vieille cuillère. Prenez une poignée de terre, sentez son odeur (un sol vivant sent le sous-bois frais, jamais l'œuf pourri), faites le test de la boule dans votre main, puis lancez votre premier test du bocal sur le rebord d'une fenêtre !

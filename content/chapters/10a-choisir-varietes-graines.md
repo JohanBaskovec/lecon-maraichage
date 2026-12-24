@@ -18,6 +18,8 @@ Sur un sachet de graines, la mention la plus structurante est rarement la photo 
 Au potager familial sur sol vivant, privilégiez **80 à 100 % de variétés reproductibles bio** (populations libres de droits) : elles coûtent moins cher, s'échelonnent mieux en cuisine et vous rendent autonome. Un hybride F1 tolérant peut rester pertinent dans un cas précis — par exemple une tomate tolérante au mildiou en climat océanique très humide si vous n'avez pas d'abri parapluie.
 :::
 
+{{figure:graines-reproductibles-sachets.webp|Planche 1 — Semences paysannes reproductibles et paniers de variétés : haricots marbrés, pois ronds et ridés, graines plates de courges et fines semences de laitues triées auprès de sachets en papier kraft et d'une boîte hermétique de conservation.|Illustration botanique aquarelle de sachets de semences en papier kraft ouverts avec haricots marbrés, pois, graines de courges et carottes}}
+
 ## 2. Les quatre critères qui font vraiment réussir une variété
 
 Plutôt que de choisir au nom poétique, lisez quatre paramètres concrets sur la fiche variétale :
@@ -27,7 +29,7 @@ Plutôt que de choisir au nom poétique, lisez quatre paramètres concrets sur l
 3. **Le port de la plante** : en petit espace ou sur balcon, les variétés **naines** ou **déterminées** (haricot nain *Contender*, courgette non coureuse *Diamant* ou *Verte non coureuse d'Italie*) évitent d'envahir les passe-pieds. À l'inverse, sur un treillis au nord de la planche, un haricot à rames ou un concombre palissé double le rendement au mètre carré.
 4. **La tolérance naturelle aux maladies locales** : en région pluvieuse, une pomme de terre tolérante au mildiou (*Sarpo Mira*, *Allians*) ou un pois résistant à l'oïdium sécurise la récolte sans aucun traitement.
 
-{{figure:varietes-catalogue-graines.webp|Planche 1 — Sachets de semences rustiques, diversité morphologique des graines potagères (courge, haricot, petit pois, panais, laitue) et test de germination maison sur linge humide.|Illustration aquarelle de sachets de graines en papier kraft ficelés, petits tas de graines potagères variées et coupelle contenant un test de germination de graines de radis}}
+{{figure:varietes-catalogue-graines.webp|Planche 2 — Sachets de semences rustiques, diversité morphologique des graines potagères (courge, haricot, petit pois, panais, laitue) et test de germination maison sur linge humide.|Illustration aquarelle de sachets de graines en papier kraft ficelés, petits tas de graines potagères variées et coupelle contenant un test de germination de graines de radis}}
 
 ## 3. Composer un panier de graines sobre et rentable
 
@@ -38,7 +40,7 @@ L'erreur classique de première année consiste à acheter 30 sachets à 4 € (
 - **2 racines de fond** : carotte de type *Nantaise* (demi-longue, tolère mieux les sols moyennement profonds), betterave *Détroit* ou *Chioggia*.
 - **3 cultures de saison fraîche et d'hiver** : petit pois nain précoce (*Petit Provençal*), épinard d'hiver (*Géant d'Hiver*), mâche à grosse graine (*Coquille de Louviers*).
 
-Pour les espèces exigeantes en chaleur dès février-mars (**tomate, poivron, aubergine, basilic**), acheter **4 à 8 plants bio chez un maraîcher local** la première année reste souvent plus économique et plus sûr que d'investir dans des lampes horticoles et des sachets entiers. Consultez le [répertoire complet des 32 légumes](/legumes) pour ajuster les variétés à votre zone climatique.
+Pour les espèces exigeantes en chaleur dès février-mars (**tomate, poivron, aubergine, basilic**), acheter **4 à 8 plants bio chez un maraîcher local** la première année reste souvent plus économique et plus sûr que d'investir dans des lampes horticoles et des sachets entiers. Consultez le [répertoire complet des 48 légumes](/legumes) pour ajuster les variétés à votre zone climatique.
 
 ## 4. Durée germinative, stockage et test sur essuie-tout
 

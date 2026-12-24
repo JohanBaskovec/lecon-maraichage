@@ -52,6 +52,8 @@ Les graines de tomate sont entourées d'un **gel mucilagineux** qui contient des
 2. Laissez fermenter **2 à 4 jours à 20–24 °C** (jusqu'à apparition d'un voile blanc de levures en surface — pas plus, sinon les graines germent !).
 3. Ajoutez de l'eau, remuez : les **bonnes graines denses coulent au fond**, la pulpe et les graines vides flottent ! Décantez 3 fois, rincez au tamis fin et séchez sur assiette en céramique ou filtre à café (jamais sur essuie-tout où elles collent !).
 
+{{figure:extraction-graines-tomates-fermentation.webp|Planche 2 — Extraction de graines de tomates par voie humide : fruits anciens coupés en deux, fermentation douce en bocal de verre pour dissoudre le gel mucilagineux, rinçage au tamis fin en inox puis séchage à l'ombre sur céramique.|Illustration botanique aquarelle de l'extraction de graines de tomates par fermentation en bocal, rinçage au tamis et séchage sur assiette}}
+
 ### Voie sèche (haricots, pois, laitues, choux, oignons, carottes) : battage & vannage
 1. Laissez mûrir au maximum sur pied (gousses sèches parcheminées, ombelles brunes) puis suspendez tête en bas dans un local sec et aéré (avec un drap dessous pour récupérer les graines qui tombent).
 2. **Battage** : frottez les gousses ou ombelles dans un grand sac en toile ou entre vos mains gantées.

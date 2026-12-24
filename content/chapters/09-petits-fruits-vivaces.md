@@ -36,6 +36,8 @@ La taille des framboisiers intimide souvent les débutants, alors que sa biologi
 - **Framboisiers non remontants** : ils fructifient une seule fois en juin–juillet sur les **cannes de l'année précédente** (bois brun). Après la récolte (ou en hiver), on coupe simplement au ras du sol toutes les vieilles cannes sèches qui ont donné, et on conserve les jeunes cannes vertes de l'année pour l'été suivant.
 - **Framboisiers remontants** : les jeunes cannes de l'année donnent une première récolte à leur sommet en **août–octobre**, puis fructifient plus bas en **juin** l'année d'après ! En hiver, raccourcissez simplement la pointe sèche du haut (qui a déjà donné en automne) et supprimez au ras du sol les vieilles cannes grises de 2 ans.
 
+{{figure:fruits-rouges-palissage-taille.webp|Planche 2 — Conduite des petits fruits sur leur bande vivace : framboisiers palissés entre deux fils tendus sur piquets de châtaignier, groseilliers rouges et cassis taillés en gobelet aéré au-dessus d'un paillage forestier de BRF et de feuilles mortes.|Illustration botanique aquarelle de framboisiers palissés entre fils tendus et de groseilliers rouges paillés au BRF}}
+
 :::terrain Planter ses arbustes à racines nues en hiver
 Entre **novembre et mars** (hors jours de gel), les pépiniéristes vendent framboisiers, groseilliers et cassissiers « à racines nues » : deux fois moins chers qu'en pot, zéro plastique, et une reprise racinaire spectaculaire au printemps grâce aux pluies d'hiver !
 :::
@@ -44,7 +46,7 @@ Entre **novembre et mars** (hors jours de gel), les pépiniéristes vendent fram
 
 En plus des petits fruits, quelques légumes vivaces offrent un rendement surprenant avec presque zéro entretien :
 
-{{figure:legumes-vivaces-rhubarbe.webp|Planche 2 — Trois légumes vivaces fidèles : à gauche la rhubarbe aux pétioles rouges (seules les tiges se consomment, jamais les feuilles riches en acide oxalique) ; au centre l'artichaut au feuillage argenté découpé ; à droite l'oseille fraîche et l'oignon rocambole portant ses bulbilles aériennes.|Illustration aquarelle botanique d'une rhubarbe, d'un artichaut, d'une touffe d'oseille et d'oignons rocamboles}}
+{{figure:legumes-vivaces-rhubarbe.webp|Planche 3 — Trois légumes vivaces fidèles : à gauche la rhubarbe aux pétioles rouges (seules les tiges se consomment, jamais les feuilles riches en acide oxalique) ; au centre l'artichaut au feuillage argenté découpé ; à droite l'oseille fraîche et l'oignon rocambole portant ses bulbilles aériennes.|Illustration aquarelle botanique d'une rhubarbe, d'un artichaut, d'une touffe d'oseille et d'oignons rocamboles}}
 
 | Plante vivace | Longévité | Sol & exposition | Geste d'entretien clé |
 | :--- | :--- | :--- | :--- |

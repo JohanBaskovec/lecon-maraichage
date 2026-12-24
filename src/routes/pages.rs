@@ -299,6 +299,23 @@ struct BasesSciencesTemplate<'a> {
     user: Option<User>,
     chimie_img_url: String,
     physique_img_url: String,
+    unites_img_url: String,
+}
+
+#[derive(Template)]
+#[template(path = "premiers_gestes.html")]
+struct PremiersGestesTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
+    gestes_semis_img_url: String,
+    gestes_entretien_img_url: String,
+    boule_img_url: String,
 }
 
 #[derive(Template)]
@@ -823,7 +840,7 @@ pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Re
     let canonical_url = abs_url(&state.config.site_origin, "/bases-sciences");
     render_template(BasesSciencesTemplate {
         page_title: "Bases de physique-chimie du jardinier — L'Atelier du Sol Vivant",
-        meta_description: "Rappel illustré et accessible sans prérequis : atomes, ions, cations, anions, pH, humus, compost, silice, métaux lourds, glucose, amidon, cellulose, capillarité, osmose et pression en bars.",
+        meta_description: "Rappel illustré et accessible sans prérequis : atomes, ions, cations, anions, pH, humus, compost, silice, métaux lourds, glucose, amidon, cellulose, capillarité, osmose, pression en bars et conversions concrètes du jardinier.",
         canonical_url,
         og_image: abs_url(
             &state.config.site_origin,
@@ -835,6 +852,28 @@ pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Re
         user,
         chimie_img_url: asset_url("img/schema-bases-chimie-ions.webp"),
         physique_img_url: asset_url("img/schema-bases-physique-eau.webp"),
+        unites_img_url: asset_url("img/schema-unites-jardinier.webp"),
+    })
+}
+
+pub async fn premiers_gestes(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let canonical_url = abs_url(&state.config.site_origin, "/premiers-gestes");
+    render_template(PremiersGestesTemplate {
+        page_title: "Les 10 gestes fondamentaux & Guide d'achat Jour 1 — L'Atelier du Sol Vivant",
+        meta_description: "Guide illustré sans prérequis pour débuter son potager bio : semer, plomber, éclaircir, repiquer, tester un sol ressuyé, sarcler, butter, pincer, éviter les pièges en jardinerie et choisir un budget réaliste.",
+        canonical_url,
+        og_image: abs_url(
+            &state.config.site_origin,
+            "/static/img/schema-dix-gestes-semis.webp",
+        ),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "gestes",
+        user,
+        gestes_semis_img_url: asset_url("img/schema-dix-gestes-semis.webp"),
+        gestes_entretien_img_url: asset_url("img/schema-dix-gestes-entretien.webp"),
+        boule_img_url: asset_url("img/test-boule-sol-ressuye.webp"),
     })
 }
 
@@ -887,6 +926,7 @@ pub async fn sitemap_xml(State(state): State<AppState>) -> Response {
     );
     for (path, priority) in [
         ("/", "1.0"),
+        ("/premiers-gestes", "0.9"),
         ("/ce-mois", "0.9"),
         ("/legumes", "0.9"),
         ("/diagnostic", "0.9"),

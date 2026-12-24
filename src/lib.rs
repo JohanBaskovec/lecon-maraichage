@@ -205,6 +205,7 @@ pub fn build_router(state: AppState) -> Router {
         .route("/diagnostic", get(routes::pages::diagnostic))
         .route("/fiches", get(routes::pages::sheets))
         .route("/bases-sciences", get(routes::pages::bases_sciences))
+        .route("/premiers-gestes", get(routes::pages::premiers_gestes))
         .route("/defi", get(routes::pages::challenge))
         .route("/examen", get(routes::pages::exam))
         .route("/carnet", get(routes::pages::dashboard))

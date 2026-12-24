@@ -20,11 +20,13 @@ En maraîchage bio-intensif, on ne sème **jamais** un grand carré de 50 salade
 - **Cycle estival (juin → août)** : cycle ultra-court de **45 à 55 jours** (2,5 semaines en motte + 3,5 semaines au jardin) → d'où l'intérêt de toujours avoir une petite plaque de 12 mottes prêtes en avance pour remplacer immédiatement chaque salade coupée !
 - **Cycle d'automne (semis août → récolte octobre–novembre)** : les nuits fraîches redonnent une douceur sucrée exceptionnelle aux batavias, feuilles de chêne rouges et chicorées.
 
+{{figure:semis-salades-etages-saisons.webp|Planche 1 — L'échelonnement continu des salades sur une même planche permanente : jeunes plants fraîchement repiqués à gauche, rosettes en pleine croissance au centre et belles laitues pommées prêtes à récolter à droite.|Illustration botanique aquarelle d'une planche de salades échelonnées à trois stades successifs de croissance}}
+
 ## 3. Mesclun à coupe répétée (*cut-and-come-again*) & chicorées blanchies
 
 Pour maximiser la production au mètre carré (notamment sur petite surface, balcon ou pour un panier varié), deux techniques complètent merveilleusement la laitue pommée :
 
-{{figure:mesclun-chicoree-nodosites.webp|Planche 1 — Maîtrise des feuilles et légumineuses : à gauche, coupe aux ciseaux d'un ruban de mesclun à 3 cm au-dessus du cœur pour 3 à 4 repousses ; au centre, blanchiment d'une chicorée scarole liée et coiffée d'un pot en terre cuite ; à droite, nodosités rosées actives (léghémoglobine) sur racines de haricot fixant l'azote de l'air.|Illustration aquarelle montrant coupe de mesclun aux ciseaux, blanchiment de chicorée scarole sous cloche et nodosités rosées sur racines de haricot}}
+{{figure:mesclun-chicoree-nodosites.webp|Planche 2 — Maîtrise des feuilles et légumineuses : à gauche, coupe aux ciseaux d'un ruban de mesclun à 3 cm au-dessus du cœur pour 3 à 4 repousses ; au centre, blanchiment d'une chicorée scarole liée et coiffée d'un pot en terre cuite ; à droite, nodosités rosées actives (léghémoglobine) sur racines de haricot fixant l'azote de l'air.|Illustration aquarelle montrant coupe de mesclun aux ciseaux, blanchiment de chicorée scarole sous cloche et nodosités rosées sur racines de haricot}}
 
 ### Le mesclun haute densité
 - Semez en **bandes denses (4 à 5 rangs par planche de 80 cm)** un mélange équilibré : laitues à couper (*Salad Bowl* verte et rouge), roquette, jeunes pousses de moutarde asiatique (*mizuna*, *moutarde rouge*), épinard jeune et cerfeuil.

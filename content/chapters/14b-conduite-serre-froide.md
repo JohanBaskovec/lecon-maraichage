@@ -23,6 +23,8 @@ Pour gagner un véritable coussin antigel sans un watt d'électricité, combinez
 - À l'intérieur, de petits arceaux recouverts d'un **voile d'hivernage P17 ou P30** posé le soir (et relevé le matin au soleil) créent une seconde poche d'air immobile au ras des plantes.
 - **Gain cumulé mesuré :** **+5 à +8 °C** lors des gelées matinales ! Quand il fait −7 °C dehors, vos épinards, laitues, radis et jeunes navets restent autour de 0 °C et repartent dès le premier rayon de soleil.
 
+{{figure:chauffage-serre-voile-double.webp|Planche 1 — La double couverture passive sous serre froide par matinée givrée : de petits arceaux habillés d'un voile d'hivernage P17/P30 à l'intérieur du tunnel créent une seconde lame d'air immobile qui protège salades, épinards et radis sans aucun chauffage électrique.|Illustration aquarelle en coupe d'une serre froide hivernale avec tunnel bas de voile d'hivernage P17 protégeant des salades et épinards}}
+
 ### Vaincre l'humidité stagnante : le réflexe de 8 h 30
 Sous serre, l'ennemi n°1 n'est pas le froid, mais **la condensation (> 85 % d'humidité relative)** :
 - En hiver et au printemps, les gouttes d'eau qui retombent du plafond froid sur des laitues déclenchent le **botrytis** (pourriture grise du collet).
@@ -32,7 +34,7 @@ Sous serre, l'ennemi n°1 n'est pas le froid, mais **la condensation (> 85 % d'h
   2. **Arrosez exclusivement le matin au pied** (goutte-à-goutte ou arrosoir sans pomme), jamais le soir : la surface du sol doit être sèche avant la tombée de la nuit.
   3. **Refermez 1 heure avant le coucher du soleil** au printemps et en automne pour emprisonner les dernières calories dans le sol.
 
-{{figure:serre-tunnel-aeration.webp|Planche 1 — Pilotage d'une serre froide : côtés relevés par manivelle pour une ventilation douce, tomates palissées en hauteur sur ficelles, goutte-à-goutte au pied sur paillis clair, et petits arceaux prêts pour la double couverture hivernale P17.|Illustration aquarelle d'un intérieur de serre tunnel maraîchère aérée avec côtés relevés et culture de tomates sur ficelles}}
+{{figure:serre-tunnel-aeration.webp|Planche 2 — Pilotage d'une serre froide : côtés relevés par manivelle pour une ventilation douce, tomates palissées en hauteur sur ficelles, goutte-à-goutte au pied sur paillis clair, et petits arceaux prêts pour la double couverture hivernale P17.|Illustration aquarelle d'un intérieur de serre tunnel maraîchère aérée avec côtés relevés et culture de tomates sur ficelles}}
 
 ## 3. Survivre aux canicules (> 35 °C) : sauver la pollinisation
 

@@ -29,11 +29,13 @@ Au [chapitre 6.2](/cours/tuteurage-taille-irrigation), nous avons vu la différe
 En climat tempéré ou continental, toute fleur de tomate ouverte après le **15–20 août** n'aura plus assez de degrés-jours pour mûrir avant les gelées d'octobre. **Pincez la tête de la tige principale deux feuilles au-dessus du dernier bouquet déjà noué** fin août : toute la sève élaborée se concentre sur le grossissement et la teneur en sucre des derniers fruits !
 :::
 
+{{figure:solanacees-diversite-varietes.webp|Planche 1 — Diversité botanique et culinaire des Solanacées du potager bio : tomates anciennes côtelées et cerises en grappe, aubergine violette brillante, poivrons carrés rouge et jaune et piment doux allongé.|Planche botanique aquarelle présentant la diversité des Solanacées : tomates anciennes, aubergine, poivrons et piment}}
+
 ## 3. Le greffage des tomates et aubergines : pourquoi les pros le pratiquent
 
 Pourquoi un plant d'aubergine ou de tomate greffé coûte-t-il trois fois plus cher en pépinière bio — et produit-il souvent **le double** ? Le greffage consiste à souder la partie aérienne d'une variété délicieuse mais fragile (le **greffon** : *Cœur de Bœuf*, *Noire de Crimée*, *Aubergine Barbentane*) sur le système racinaire surpuissant d'une lignée sauvage/hybride sélectionnée (le **porte-greffe**, comme *Arnold*, *Maxifort* ou *Estamino*).
 
-{{figure:greffage-solanacees-clayettes.webp|Planche 1 — Deux techniques phares des Solanacées : à gauche, pré-germination des pommes de terre en clayette lumineuse pour obtenir des germes courts et trapus ; à droite, jeune plant de tomate greffé en biseau maintenu par un clip silicone au-dessus du porte-greffe.|Illustration aquarelle de pommes de terre germées en clayette bois et d'un jeune plant de tomate greffé maintenu par clip silicone}}
+{{figure:greffage-solanacees-clayettes.webp|Planche 2 — Deux techniques phares des Solanacées : à gauche, pré-germination des pommes de terre en clayette lumineuse pour obtenir des germes courts et trapus ; à droite, jeune plant de tomate greffé en biseau maintenu par un clip silicone au-dessus du porte-greffe.|Illustration aquarelle de pommes de terre germées en clayette bois et d'un jeune plant de tomate greffé maintenu par clip silicone}}
 
 ### Les quatre bénéfices agronomiques mesurés
 1. **Résistance aux maladies telluriques** (verticilliose, fusariose, nématodes à galles, racines liégeuses) — décisif sous **serre tunnel** où les Solanacées reviennent tous les 2–3 ans.

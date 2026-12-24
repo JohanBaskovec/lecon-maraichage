@@ -1,6 +1,6 @@
 Pourquoi ne sème-t-on pas les tomates, aubergines, poivrons ou choux d'été directement en pleine terre en mars ? Tout simplement parce qu'en mars, **la terre dehors est encore à 7 °C et risque de geler**, alors qu'une graine de tomate a besoin de **20 à 24 °C** pour germer et de 2 mois de croissance avant d'être assez forte pour affronter le jardin !
 
-Élever ses propres plants en **godets** à l'abri (rebord de fenêtre lumineux, véranda ou petit châssis froid) vous offre **4 à 6 semaines d'avance** sur la saison, un choix infini de variétés paysannes goûteuses, et des plants parfaitement acclimatés à votre jardin.
+Élever ses propres plants en **godets** à l'abri (rebord de fenêtre lumineux, véranda ou petit **châssis froid** — un coffre vitré ou translucide non chauffé qui protège les plants du vent et gagne quelques degrés au soleil) vous offre **4 à 6 semaines d'avance** sur la saison, un choix infini de variétés paysannes goûteuses, et des plants parfaitement acclimatés à votre jardin.
 
 ## Quels légumes semer en godets (et lesquels laisser en pleine terre) ?
 
@@ -8,12 +8,12 @@ Toutes les racines n'aiment pas être déplacées ! La règle botanique est trè
 - **Champions des godets (supportent très bien le repiquage)** : **tomates, poivrons, aubergines, laitues, choux, basilic, blettes**.
 - **Cas particuliers à connaître** :
   - **Cucurbitacées (courgettes, courges, concombres, melons)** : elles tolèrent mal qu'on dérange leurs racines ! Semez-les en **godet individuel** (8–9 cm) pour les garder **3 à 4 semaines maximum**, et plantez-les avec leur **motte parfaitement intacte** sans jamais briser les racines.
-  - **Poireaux et oignons** : on les élève plutôt **serrés en caissette ou en rang de pépinière** avant de les repiquer à racines nues au plantoir en T ([chapitre 2.1](/cours/les-six-outils-manuels)), plutôt qu'en godets individuels.
+  - **Poireaux et oignons** : on les élève plutôt **serrés en caissette ou en rang de pépinière** (un coin dédié où l'on fait grandir des plants serrés avant de les replanter à leur place définitive) avant de les repiquer à racines nues au plantoir en T ([chapitre 2.1](/cours/les-six-outils-manuels)), plutôt qu'en godets individuels.
 - **À semer directement en pleine terre (racine pivotante sensible)** : **carottes, radis, navets, panais**. Si vous tordez ou cassez la pointe de leur jeune racine pivotante en repiquant, la carotte fourche en trois branches !
 
 ## Le secret d'un bon semis en godet : terreau fin & arrosage par le bas
 
-N'utilisez jamais de terre de jardin lourde seule dans un petit godet : enfermée dans 8 cm de pot, elle durcit en brique, s'asphyxie et fait pourrir les graines. Choisissez un **terreau bio spécial semis**, fin, léger et peu chargé en engrais (un excès de sels minéraux brûle les jeunes radicelles !).
+N'utilisez jamais de terre de jardin lourde seule dans un petit godet : enfermée dans 8 cm de pot, elle durcit en brique, s'asphyxie et fait pourrir les graines. Choisissez un **terreau bio spécial semis**, fin, léger et peu chargé en engrais (un excès de sels minéraux brûle les jeunes **radicelles**, c'est-à-dire les toutes fines ramifications blanches des racines !).
 
 {{figure:semis-godets-terreau.webp|Planche 1 — Une caissette de semis en godets réussie : terreau de semis fin et aéré, plants de tomates et de laitues bien espacés portant leurs premières vraies feuilles, petit plantoir de repiquage et arrosoir à pomme fine.|Illustration aquarelle d'une caissette en bois de godets en terre cuite avec jeunes plants de tomates et laitues, plantoir et arrosoir}}
 
@@ -28,7 +28,7 @@ C'est la mésaventure universelle du mois de mars : vous semez vos tomates près
 
 Pourquoi la plante fait-elle cela ? Parce qu'elle combine deux capteurs biologiques :
 - **La chaleur (22 °C)** accélère son métabolisme et lui dit : *« C'est l'été, pousse vite ! »*
-- **Le manque de lumière derrière une vitre** (une fenêtre divise par 4 à 10 l'intensité lumineuse par rapport au plein air !) lui fait croire qu'elle est cachée sous d'autres herbes : ses hormones (auxines) étirent désespérément la tige pour chercher le soleil !
+- **Le manque de lumière derrière une vitre** (une fenêtre divise par 4 à 10 l'intensité lumineuse par rapport au plein air !) lui fait croire qu'elle est cachée sous d'autres herbes : ses **auxines** (des hormones végétales de croissance qui commandent l'allongement des cellules) étirent désespérément la tige pour chercher le soleil !
 
 {{figure:plant-trapu-vs-file.webp|Planche 2 — À gauche, un plant de tomate trapu idéal (élevé en pleine lumière fraîche à 15–18 °C) : tige épaisse et velue, feuilles vert foncé très rapprochées. À droite, un plant « filé » (trop chaud et pas assez de lumière) : tige longue, pâle, fragile et penchée.|Comparaison aquarelle d'un jeune plant de tomate trapu et vigoureux face à un plant étiolé qui a filé}}
 
@@ -78,7 +78,7 @@ Le jour de la mise en terre arrive enfin ! Un plant bien repiqué reprend en 48 
 | :--- | :--- | :--- |
 | **Tomate** | **Profonde** (retirer les 2 feuilles basses et enterrer la tige sur 10–15 cm, ou couchée) | Sa tige produit de vigoureuses **racines adventives** qui doublent son ancrage et sa résistance au sec |
 | **Chou** | **Jusqu'aux premières vraies feuilles** | Stabilise ce légume lourd contre le vent et stimule l'enracinement du collet |
-| **Laitue, courgette, courge, basilic** | **Collet strictement affleurant** (au ras du sol, voire 5 mm au-dessus pour la laitue) | Si le cœur ou le collet est enterré, l'humidité fait **pourrir** le plant en quelques jours |
+| **Laitue, courgette, courge, basilic** | **Collet** (jonction racines/base des feuilles) **strictement affleurant** (au ras du sol, voire 5 mm au-dessus pour la laitue) | Si le cœur ou le collet est enterré, l'humidité fait **pourrir** le plant en quelques jours |
 | **Poireau** | **Profond (10 à 12 cm)** au plantoir en T, après avoir **habillé** racines et extrémités des feuilles | Permet d'obtenir un long « fût » blanc tendre protégé de la lumière |
 
 :::terrain Le super-pouvoir de la tomate au repiquage

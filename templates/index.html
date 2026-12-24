@@ -57,6 +57,56 @@
   </div>
 </section>
 
+<section class="section starter-paths" aria-labelledby="starter-paths-title">
+  <div class="container">
+    <header class="starter-paths-head">
+      <div>
+        <p class="eyebrow">Votre itinéraire sur mesure</p>
+        <h2 id="starter-paths-title">Par où commencer selon votre situation ?</h2>
+        <p class="section-desc">20 modules et {{ published_count }} chapitres, c'est une vraie encyclopédie : choisissez votre point de départ pour savoir exactement quoi lire dès cette semaine.</p>
+      </div>
+      <div class="starter-tabs" role="tablist" aria-label="Choisir votre profil de départ">
+        <button type="button" class="pill-btn" role="tab" id="tab-balcon" aria-selected="false" aria-controls="panel-balcon" data-starter-tab="balcon">Balcon &amp; bacs</button>
+        <button type="button" class="pill-btn is-active" role="tab" id="tab-jardin" aria-selected="true" aria-controls="panel-jardin" data-starter-tab="jardin">Premier jardin (15–50 m²)</button>
+        <button type="button" class="pill-btn" role="tab" id="tab-microferme" aria-selected="false" aria-controls="panel-microferme" data-starter-tab="microferme">Autonomie &amp; micro-ferme</button>
+      </div>
+    </header>
+
+    <div class="starter-panel" id="panel-balcon" role="tabpanel" aria-labelledby="tab-balcon" data-starter-panel="balcon" hidden>
+      <p class="starter-panel-lead"><strong>Objectif :</strong> réussir tomates cerises, salades, radis et aromatiques en 3 à 6 grands bacs sans gaspiller d'argent en terreau bas de gamme (budget ~90–140 €).</p>
+      <ol class="starter-steps">
+        <li><a href="/premiers-gestes"><strong>1. Premiers gestes &amp; Jour 1</strong><span>Les 10 gestes visuels + pièges des terreaux en jardinerie</span></a></li>
+        <li><a href="/cours/comment-pousse-une-plante"><strong>2. Ch. 1.2 — Biologie de la plante</strong><span>Comprendre lumière, racines, eau et besoins d'un légume</span></a></li>
+        <li><a href="/cours/semis-en-godets"><strong>3. Ch. 4.2 — Semis en godets</strong><span>Éviter le filage derrière une fenêtre et réussir le repiquage</span></a></li>
+        <li><a href="/cours/potager-bacs-balcon-terrasse"><strong>4. Ch. 14.3 — Potager en bacs &amp; balcon</strong><span>Profondeurs de pots, mélange terreau/compost et arrosage estival</span></a></li>
+        <li><a href="/legumes"><strong>5. Répertoire des 48 légumes</strong><span>Filtrer les cultures faciles adaptées aux petits espaces</span></a></li>
+      </ol>
+    </div>
+
+    <div class="starter-panel" id="panel-jardin" role="tabpanel" aria-labelledby="tab-jardin" data-starter-panel="jardin">
+      <p class="starter-panel-lead"><strong>Objectif :</strong> transformer 15 à 30 m² de pelouse en 2 à 4 planches permanentes fertiles dès cette saison, sans motoculteur et sans être débordé (budget ~150–260 €).</p>
+      <ol class="starter-steps">
+        <li><a href="/premiers-gestes"><strong>1. Premiers gestes &amp; Jour 1</strong><span>Test de la boule, 10 gestes en images et liste d'achat réaliste</span></a></li>
+        <li><a href="/bases-sciences"><strong>2. Bases de physique-chimie</strong><span>10 min pour comprendre pH, humus, ions et doses en brouettes</span></a></li>
+        <li><a href="/cours/le-sol-vivant"><strong>3. Ch. 1.1 &amp; 2.1 — Sol &amp; 6 outils</strong><span>Faire le test du bocal et choisir 4 outils solides pour la vie</span></a></li>
+        <li><a href="/cours/tracer-une-planche"><strong>4. Ch. 3.1 &amp; 3.2 — Planches &amp; faux-semis</strong><span>Occulter la pelouse sans bêcher et diviser le désherbage par 5</span></a></li>
+        <li><a href="/cours/lire-un-sachet-et-semer"><strong>5. Ch. 4.1 &amp; 5.1 — Premiers semis &amp; rotation</strong><span>Lire un sachet bio et planifier 4 familles de légumes faciles</span></a></li>
+      </ol>
+    </div>
+
+    <div class="starter-panel" id="panel-microferme" role="tabpanel" aria-labelledby="tab-microferme" data-starter-panel="microferme" hidden>
+      <p class="starter-panel-lead"><strong>Objectif :</strong> structurer 100 à 2 000 m² sur planches permanentes standardisées de 80 cm, sécuriser les rendements 12 mois sur 12 et piloter fertilisation, eau et rentabilité.</p>
+      <ol class="starter-steps">
+        <li><a href="/cours/passer-au-micro-maraichage"><strong>1. Ch. 11.2 — Passer au micro-maraîchage</strong><span>Outils ergonomiques de série (houe maraîchère, semoir, tunnels)</span></a></li>
+        <li><a href="/cours/engrais-verts-couverts-vegetaux"><strong>2. Module 12 — Sol vivant pro</strong><span>Engrais verts biomax, compost Berkeley, BRF et sols difficiles</span></a></li>
+        <li><a href="/cours/plan-culture-annuel-series"><strong>3. Module 16 — Planification &amp; économie</strong><span>Plan de culture, irrigation T-Tape, post-récolte et bilan NPK</span></a></li>
+        <li><a href="/cours/pepiniere-professionnelle-plants"><strong>4. Module 18 &amp; 19 — Pépinière &amp; VESS</strong><span>Plants LED/DLI, greffage, biocontrôle PNPP et diagnostic terrain</span></a></li>
+        <li><a href="/examen"><strong>5. Carnet 4 ans &amp; Grand Examen</strong><span>Construire son plan parcellaire et valider le diplôme A4</span></a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
 <section class="section toolbox-strip" aria-label="Boîte à outils du terrain">
   <div class="container">
     <div class="toolbox-head">
@@ -64,10 +114,15 @@
       <p class="toolbox-sub">En complément des {{ published_count }} chapitres, accédez directement aux outils pratiques du potager.</p>
     </div>
     <div class="toolbox-grid toolbox-grid-6">
+      <a class="toolbox-card" href="/premiers-gestes">
+        <span class="toolbox-badge">Jour 1</span>
+        <h3>10 premiers gestes</h3>
+        <p>Semer, plomber, éclaircir, repiquer, test de la boule, pièges de jardinerie et budgets An 1.</p>
+      </a>
       <a class="toolbox-card" href="/bases-sciences">
         <span class="toolbox-badge">Zéro prérequis</span>
-        <h3>Bases de physique-chimie</h3>
-        <p>Ions, cations, pH, humus, silice, cellulose, capillarité et bars expliqués simplement en images.</p>
+        <h3>Bases physique-chimie</h3>
+        <p>Ions, cations, pH, humus, silice, cellulose, capillarité, bars et conversions L/m² en images.</p>
       </a>
       <a class="toolbox-card" href="/ce-mois">
         <span class="toolbox-badge">Agenda &amp; .ics</span>

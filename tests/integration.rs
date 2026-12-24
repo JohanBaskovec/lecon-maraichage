@@ -81,6 +81,10 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("57 chapitres complets"));
     assert!(html.contains("<script type=\"importmap\">"));
     assert!(html.contains("href=\"/ce-mois\""));
+    assert!(html.contains("href=\"/premiers-gestes\""));
+    assert!(html.contains("data-starter-tab=\"balcon\""));
+    assert!(html.contains("data-starter-tab=\"jardin\""));
+    assert!(html.contains("data-starter-tab=\"microferme\""));
     assert!(html.contains("href=\"/bases-sciences\""));
     assert!(html.contains("href=\"/examen\""));
     assert!(html.contains("href=\"/defi\""));
@@ -569,6 +573,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(gloss.contains("id=\"terme-fenetre-persephone\""));
     assert!(gloss.contains("id=\"terme-glomaline\""));
     assert!(gloss.contains("id=\"terme-botulisme\""));
+    assert!(gloss.contains("id=\"terme-azote\""));
+    assert!(gloss.contains("id=\"terme-limace\""));
+    assert!(gloss.contains("id=\"terme-repiquage\""));
 
     // Crops directory (/legumes) with 48 crops & fingerprinted thumbnails
     let res = app
@@ -657,6 +664,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     let sm_xml = body_text(sitemap).await;
     assert!(sm_xml.contains("/cours/plan-potager-associations-vivaces"));
     assert!(sm_xml.contains("/cours/transformation-conservation-complete"));
+    assert!(sm_xml.contains("/premiers-gestes"));
     assert!(sm_xml.contains("/bases-sciences"));
     assert!(sm_xml.contains("/examen"));
     assert!(sm_xml.contains("/legumes"));
@@ -701,7 +709,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         .unwrap();
     assert_eq!(sw.status(), StatusCode::OK);
     assert_eq!(sw.headers().get("service-worker-allowed").unwrap(), "/");
-    assert!(body_text(sw).await.contains("\"/diagnostic\""));
+    let sw_body = body_text(sw).await;
+    assert!(sw_body.contains("\"/diagnostic\""));
+    assert!(sw_body.contains("\"/premiers-gestes\""));
 
     // 404 page
     let res = app
@@ -834,7 +844,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(defi_html.contains("/static/js/page-challenge.js?v="));
     assert!(!defi_html.contains("onclick="));
 
-    // Science basics page (/bases-sciences) & Grand Examen Final (/examen)
+    // Science basics page (/bases-sciences), Premiers Gestes (/premiers-gestes) & Grand Examen Final (/examen)
     let sci_res = app
         .clone()
         .oneshot(Request::get("/bases-sciences").body(Body::empty()).unwrap())
@@ -845,7 +855,26 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(sci_html.contains("Bases de physique-chimie du jardinier"));
     assert!(sci_html.contains("/static/img/schema-bases-chimie-ions.webp?v="));
     assert!(sci_html.contains("/static/img/schema-bases-physique-eau.webp?v="));
+    assert!(sci_html.contains("/static/img/schema-unites-jardinier.webp?v="));
+    assert!(sci_html.contains("id=\"unites-conversions\""));
     assert!(!sci_html.contains("onclick="));
+
+    let pg_res = app
+        .clone()
+        .oneshot(
+            Request::get("/premiers-gestes")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(pg_res.status(), StatusCode::OK);
+    let pg_html = body_text(pg_res).await;
+    assert!(pg_html.contains("Les 10 gestes fondamentaux"));
+    assert!(pg_html.contains("/static/img/schema-dix-gestes-semis.webp?v="));
+    assert!(pg_html.contains("/static/img/schema-dix-gestes-entretien.webp?v="));
+    assert!(pg_html.contains("/static/img/test-boule-sol-ressuye.webp?v="));
+    assert!(!pg_html.contains("onclick="));
 
     let exam_res = app
         .clone()
@@ -859,9 +888,27 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(exam_html.contains("/static/js/page-examen.js?v="));
     assert!(!exam_html.contains("onclick="));
 
-    // Every embedded WebP illustration (220 total) is served AND referenced by the course (zero orphans)
+    // Every glossary entry (226+) uses one of the 4 canonical filter categories on /glossaire
+    assert!(
+        catalog.glossary.len() >= 220,
+        "expected >= 220 glossary entries, found {}",
+        catalog.glossary.len()
+    );
+    for entry in &catalog.glossary {
+        assert!(
+            matches!(
+                entry.category_key.as_str(),
+                "sol" | "botanique" | "gestes" | "ecologie"
+            ),
+            "non-canonical glossary category '{}' on '{}'",
+            entry.category_key,
+            entry.slug
+        );
+    }
+
+    // Every embedded WebP illustration (235 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 220, "expected 220 botanical WebP plates");
+    assert_eq!(all_webps.len(), 235, "expected 235 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

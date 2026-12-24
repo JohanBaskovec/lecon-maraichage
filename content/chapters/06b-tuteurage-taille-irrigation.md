@@ -26,7 +26,7 @@ Retirer les gourmands sur une tomate indéterminée poursuit trois objectifs con
 
 - **Pincez tôt, par temps sec et ensoleillé** : un gourmand de 3 à 5 cm se casse net entre le pouce et l'index le matin d'une journée sèche. La micro-plaie sèche en deux heures. Évitez le sécateur (qui peut transporter un virus ou une bactérie d'un plant à l'autre) et ne taillez jamais juste avant une pluie.
 - **Épamprez le bas du pied, pas le sommet** : à partir de juillet, supprimez progressivement les feuilles les plus basses (sur les 25–30 premiers centimètres) qui touchent le paillis ou jaunissent. En revanche, **laissez les feuilles autour et au-dessus des grappes** : ce sont elles qui nourrissent les fruits en sucres et les protègent des coups de soleil (*échaudure*).
-- **Étêtez fin août (en climat frais)** : couper l'apex deux feuilles au-dessus du dernier bouquet fleuri vers le 20–31 août stoppe la croissance verticale et redirige toute l'énergie vers le mûrissement des derniers fruits verts avant les gelées d'automne.
+- **Étêtez fin août (en climat frais)** : couper l'**apex** (le bourgeon terminal tout en haut de la tige) deux feuilles au-dessus du dernier bouquet fleuri vers le 20–31 août stoppe la croissance verticale et redirige toute l'énergie vers le mûrissement des derniers fruits verts avant les gelées d'automne.
 
 :::attention Le nœud en « 8 » qui sauve la tige
 N'attachez jamais une tomate en serrant la ficelle directement contre le tuteur : la tige triple de diamètre en deux mois et s'étrangle. Croisez la ficelle de jute entre la tige et le piquet pour former un **« 8 » souple** (le tuteur d'un côté, la tige de l'autre, avec deux doigts de jeu).
@@ -61,7 +61,7 @@ Deux systèmes manuels, sobres et sans pompe électrique prennent le relais avec
 
 ### Le goutte-à-goutte basse pression (gravitaire)
 
-Une simple cuve de récupération d'eau de pluie (300 à 1 000 L) **surélevée de 60 à 100 cm** sur des parpaings ou des pierres génère une pression douce de **0,06 à 0,1 bar** — suffisante pour alimenter des tuyaux percés spéciaux « basse pression » ou des goutteurs gravitaires (attention : les goutteurs autorégulants du commerce exigent souvent 1 bar et ne coulent pas sur une cuve !).
+Une simple cuve de récupération d'eau de pluie (300 à 1 000 L) **surélevée de 60 à 100 cm** sur des parpaings ou des pierres génère une pression douce de **0,06 à 0,1 bar** *(rappel : 10 m de hauteur d'eau = 1 bar, voir [Bases de physique-chimie](/bases-sciences#unites-conversions))* — suffisante pour alimenter des tuyaux percés spéciaux « basse pression » ou des goutteurs gravitaires (attention : les goutteurs autorégulants du commerce exigent souvent 1 bar et ne coulent pas sur une cuve !).
 
 - Placez les tuyaux **sous le paillis** : zéro évaporation au soleil, zéro éclaboussure sur les feuilles de tomates.
 - Ajoutez un **filtre à tamis** en sortie de cuve pour éviter que les poussières de gouttière ne bouchent les goutteurs.
