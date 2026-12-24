@@ -1,0 +1,60 @@
+title = "Contrôle de connaissances — La technique du faux-semis"
+intro = "Vérifiez que vous comprenez le fonctionnement de la banque de graines du sol, la profondeur du sarclage et la lecture des adventices."
+
+[[questions]]
+kind = "choice"
+id = "faux-q1"
+prompt = "Dans quelle couche du sol se trouvent les graines d'adventices qui germent réellement sur une planche préparée ?"
+options = [
+  "Uniquement entre 20 et 40 cm de profondeur",
+  "Dans les 2 premiers centimètres de surface, là où arrivent la lumière, la chaleur et l'oxygène",
+  "Seulement dans les graviers sous le sol",
+  "Uniquement sur les feuilles des légumes"
+]
+correct_index = 1
+explanation = "La majorité des graines enfouies sous 3 à 4 cm restent en dormance faute de lumière. Seule la fine tranche superficielle (0–2 cm) lève activement."
+
+[[questions]]
+kind = "choice"
+id = "faux-q2"
+prompt = "Pourquoi un passage profond de 15 cm à la fin d'un faux-semis ruine-t-il tout le bénéfice de la technique ?"
+options = [
+  "Parce que le sarcloir ne peut pas pénétrer la terre",
+  "Parce qu'il remonte en pleine lumière des milliers de graines dormantes des couches profondes, qui vont germer en même temps que vos légumes",
+  "Parce qu'il fait disparaître définitivement l'eau du sol",
+  "Parce qu'il empêche les carottes de devenir orange"
+]
+correct_index = 1
+explanation = "Tout l'intérêt du faux-semis est de vider la couche 0–2 cm sans jamais la mélanger avec la banque de graines qui dort dessous !"
+
+[[questions]]
+kind = "boolean"
+id = "faux-q3"
+prompt = "Vrai ou faux : le meilleur moment pour passer le sarcloir sur les adventices levées est juste avant une bonne pluie d'orage."
+answer = false
+explanation = "Faux ! Sur terre humide avant la pluie, les minuscules racines coupées ou déchaussées se repiquent immédiatement. Il faut toujours sarcler par temps sec, chaud et ensoleillé pour que les plantules dessèchent en 2 heures."
+
+[[questions]]
+kind = "choice"
+id = "faux-q4"
+prompt = "Pourquoi ne faut-il jamais passer un motoculteur ou hacher à la bêche une parcelle envahie de chiendent ou de liseron ?"
+options = [
+  "Parce que ces plantes sont toxiques pour l'acier",
+  "Parce que leurs rhizomes et racines souterraines bouturent : chaque petit morceau coupé redonne une nouvelle plante",
+  "Parce qu'elles meurent immédiatement dès qu'on les arrose",
+  "Parce que ce sont des engrais verts qui disparaissent seuls au premier gel"
+]
+correct_index = 1
+explanation = "Chiendent et liseron sont des vivaces à organes souterrains traçants : les fragmenter multiplie les plants par dix ! On extrait les rhizomes entiers à la grelinette ou on les épuise par occultation."
+
+[[questions]]
+kind = "order"
+id = "faux-q5"
+prompt = "Remettez dans l'ordre les 4 étapes d'un faux-semis réussi avant de semer des carottes :"
+steps = [
+  "Affiner la planche au râteau et arroser copieusement sans déposer de graines",
+  "Attendre 10 à 14 jours que la première vague d'adventices de surface germe",
+  "Passer le sarcloir oscillant à 2 cm maximum par un après-midi sec et ensoleillé",
+  "Semer les carottes le lendemain dans cette couche superficielle vidée de ses adventices"
+]
+explanation = "Arrosage à vide → levée des adventices → scalpage ultra-superficiel à 2 cm au soleil → vrai semis : jusqu'à 80 % de désherbage en moins !"

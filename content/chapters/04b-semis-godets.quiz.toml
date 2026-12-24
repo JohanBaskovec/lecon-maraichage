@@ -1,0 +1,60 @@
+title = "Contrôle de connaissances — Semis en godets & endurcissage"
+intro = "Vérifiez que vous maîtrisez le choix des espèces en godets, la prévention du filage, l'arrosage par le bas et l'endurcissage avant plantation."
+
+[[questions]]
+kind = "choice"
+id = "god-q1"
+prompt = "Pourquoi un jeune plant de tomate semé dans un salon chaud à 22 °C loin de la fenêtre « file-t-il » en une tige longue, pâle et molle ?"
+options = [
+  "Parce qu'il a trop froid et manque d'engrais chimique",
+  "Parce que la chaleur accélère sa croissance pendant que le manque de lumière l'oblige à s'étirer désespérément vers la fenêtre",
+  "Parce que le terreau de semis contient trop de cailloux",
+  "Parce que la tomate ne peut jamais pousser en godet"
+]
+correct_index = 1
+explanation = "Le filage est causé par le déséquilibre chaleur élevée + lumière insuffisante. Dès la levée, il faut baisser la température (15–18 °C) et offrir un maximum de lumière !"
+
+[[questions]]
+kind = "choice"
+id = "god-q2"
+prompt = "Parmi ces légumes, lequel préfère nettement le semis direct en pleine terre plutôt que le repiquage en godets ?"
+options = [
+  "La tomate",
+  "La carotte (sa racine pivotante fourche facilement si on la déplace)",
+  "La laitue",
+  "Le chou"
+]
+correct_index = 1
+explanation = "Les légumes à longue racine pivotante (carotte, panais, radis, navet) supportent très mal le repiquage : la moindre pliure de leur radicule produit des racines fourchues."
+
+[[questions]]
+kind = "boolean"
+id = "god-q3"
+prompt = "Vrai ou faux : au moment de planter une tomate au jardin, il est bénéfique d'enterrer une partie de sa tige (après avoir retiré les feuilles basses)."
+answer = true
+explanation = "Vrai ! La tige de la tomate produit de vigoureuses racines adventives tout le long de la partie enterrée, ce qui la rend bien plus résistante à la sécheresse. (En revanche, pour une laitue, on laisse toujours le collet affleurer !)"
+
+[[questions]]
+kind = "choice"
+id = "god-q4"
+prompt = "À quoi sert la semaine d'« endurcissage » avant de planter ses godets en pleine terre ?"
+options = [
+  "À assécher complètement les racines jusqu'à ce que les feuilles tombent",
+  "À habituer progressivement les feuilles aux rayons UV, au vent et aux écarts de température pour éviter les coups de soleil et fortifier les tiges",
+  "À faire monter la laitue en graines plus rapidement",
+  "À geler volontairement les plants de tomates"
+]
+correct_index = 1
+explanation = "Derrière une vitre, les feuilles n'ont ni UV ni vent. Sortir les godets progressivement sur 7 jours épaissit leur cuticule protectrice et muscle les tiges."
+
+[[questions]]
+kind = "order"
+id = "god-q5"
+prompt = "Remettez dans l'ordre les 4 grandes phases de l'élevage d'un plant de tomate en godet :"
+steps = [
+  "Semer dans un terreau fin pré-humidifié au chaud (20–24 °C) jusqu'à la levée",
+  "Dès la sortie des cotylédons, placer en pleine lumière fraîche (15–18 °C) et arroser par le bas",
+  "Endurcir progressivement dehors sur 7 jours (d'abord 2 h à mi-ombre, puis soleil doux et nuit)",
+  "Planter profondément la motte humide en pleine terre après les dernières gelées"
+]
+explanation = "Chaud pour germer → Frais et très lumineux pour rester trapu → Endurcissage progressif 7 jours → Plantation profonde hors gel !"

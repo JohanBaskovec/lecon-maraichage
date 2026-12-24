@@ -5,7 +5,7 @@ use crate::auth::{
 use crate::db::SyncPayload;
 use crate::AppState;
 use axum::extract::{Path, State};
-use axum::http::StatusCode;
+use axum::http::{HeaderMap, StatusCode};
 use axum::response::{IntoResponse, Response};
 use axum::Json;
 use axum_extra::extract::CookieJar;
@@ -19,6 +19,27 @@ struct ApiError {
 
 fn json_error(status: StatusCode, msg: impl Into<String>) -> Response {
     (status, Json(ApiError { error: msg.into() })).into_response()
+}
+
+fn client_rate_key(headers: &HeaderMap) -> String {
+    if let Some(ip) = headers
+        .get("x-real-ip")
+        .and_then(|v| v.to_str().ok())
+        .map(str::trim)
+        .filter(|s| !s.is_empty())
+    {
+        return ip.to_string();
+    }
+    if let Some(xff) = headers
+        .get("x-forwarded-for")
+        .and_then(|v| v.to_str().ok())
+        .and_then(|s| s.split(',').next())
+        .map(str::trim)
+        .filter(|s| !s.is_empty())
+    {
+        return xff.to_string();
+    }
+    "local".to_string()
 }
 
 pub async fn healthz(State(state): State<AppState>) -> Response {
@@ -51,9 +72,18 @@ pub struct LoginRequest {
 
 pub async fn register(
     State(state): State<AppState>,
+    headers: HeaderMap,
     jar: CookieJar,
     Json(req): Json<RegisterRequest>,
 ) -> Response {
+    let ip_key = client_rate_key(&headers);
+    if !state.auth_limiter.check(&ip_key) {
+        return json_error(
+            StatusCode::TOO_MANY_REQUESTS,
+            "Trop de tentatives récentes. Patientez quelques minutes avant de réessayer.",
+        );
+    }
+
     let username = match validate_username(&req.username) {
         Ok(u) => u,
         Err(e) => return json_error(StatusCode::BAD_REQUEST, e),
@@ -130,14 +160,23 @@ pub async fn register(
 
 pub async fn login(
     State(state): State<AppState>,
+    headers: HeaderMap,
     jar: CookieJar,
     Json(req): Json<LoginRequest>,
 ) -> Response {
+    let ip_key = client_rate_key(&headers);
+    if !state.auth_limiter.check(&ip_key) {
+        return json_error(
+            StatusCode::TOO_MANY_REQUESTS,
+            "Trop de tentatives récentes. Patientez quelques minutes avant de réessayer.",
+        );
+    }
+
     let username = req.username.trim().to_ascii_lowercase();
     if username.is_empty() || req.password.is_empty() {
         return json_error(
             StatusCode::BAD_REQUEST,
-            "Indique ton nom d'utilisateur et ton mot de passe.",
+            "Indiquez votre nom d'utilisateur et votre mot de passe.",
         );
     }
 
@@ -229,6 +268,119 @@ pub async fn me(State(state): State<AppState>, jar: CookieJar) -> Response {
         )
             .into_response(),
     }
+}
+
+#[derive(Deserialize)]
+pub struct UpdateProfileRequest {
+    pub display_name: String,
+}
+
+pub async fn update_profile(
+    State(state): State<AppState>,
+    jar: CookieJar,
+    Json(req): Json<UpdateProfileRequest>,
+) -> Response {
+    let Some(user) = current_user(&jar, &state.db) else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    let trimmed = req.display_name.trim();
+    if trimmed.is_empty() || trimmed.chars().count() > 48 {
+        return json_error(
+            StatusCode::BAD_REQUEST,
+            "Le nom affiché doit contenir entre 1 et 48 caractères.",
+        );
+    }
+    match state.db.update_display_name(user.id, trimmed) {
+        Ok(updated) => {
+            (StatusCode::OK, Json(serde_json::json!({ "user": updated }))).into_response()
+        }
+        Err(e) => {
+            tracing::error!("update_display_name error: {e}");
+            json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Impossible de mettre à jour le profil.",
+            )
+        }
+    }
+}
+
+#[derive(Deserialize)]
+pub struct ChangePasswordRequest {
+    pub current_password: String,
+    pub new_password: String,
+}
+
+pub async fn change_password(
+    State(state): State<AppState>,
+    jar: CookieJar,
+    Json(req): Json<ChangePasswordRequest>,
+) -> Response {
+    let Some(user) = current_user(&jar, &state.db) else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    if let Err(e) = validate_password(&req.new_password) {
+        return json_error(StatusCode::BAD_REQUEST, e);
+    }
+    let Some(existing_hash) = state.db.get_password_hash(user.id).ok().flatten() else {
+        return json_error(StatusCode::INTERNAL_SERVER_ERROR, "Compte introuvable.");
+    };
+    if !verify_password(req.current_password, existing_hash).await {
+        return json_error(
+            StatusCode::UNAUTHORIZED,
+            "Le mot de passe actuel est incorrect.",
+        );
+    }
+    let new_hash = match hash_password(req.new_password).await {
+        Ok(h) => h,
+        Err(e) => {
+            tracing::error!("Argon2 error: {e}");
+            return json_error(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Erreur lors de la sécurisation du nouveau mot de passe.",
+            );
+        }
+    };
+    if let Err(e) = state.db.update_password_hash(user.id, &new_hash) {
+        tracing::error!("update_password_hash error: {e}");
+        return json_error(
+            StatusCode::INTERNAL_SERVER_ERROR,
+            "Impossible de modifier le mot de passe.",
+        );
+    }
+    (StatusCode::OK, Json(serde_json::json!({ "ok": true }))).into_response()
+}
+
+#[derive(Deserialize)]
+pub struct DeleteAccountRequest {
+    pub password: String,
+}
+
+pub async fn delete_account(
+    State(state): State<AppState>,
+    jar: CookieJar,
+    Json(req): Json<DeleteAccountRequest>,
+) -> Response {
+    let Some(user) = current_user(&jar, &state.db) else {
+        return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
+    };
+    let Some(existing_hash) = state.db.get_password_hash(user.id).ok().flatten() else {
+        return json_error(StatusCode::INTERNAL_SERVER_ERROR, "Compte introuvable.");
+    };
+    if !verify_password(req.password, existing_hash).await {
+        return json_error(
+            StatusCode::UNAUTHORIZED,
+            "Mot de passe incorrect : suppression annulée.",
+        );
+    }
+    if let Err(e) = state.db.delete_user(user.id) {
+        tracing::error!("delete_user error: {e}");
+        return json_error(
+            StatusCode::INTERNAL_SERVER_ERROR,
+            "Impossible de supprimer le compte.",
+        );
+    }
+    let jar = jar.add(build_logout_cookie(state.config.secure_cookie));
+    (StatusCode::OK, jar, Json(serde_json::json!({ "ok": true }))).into_response()
 }
 
 #[derive(Deserialize)]

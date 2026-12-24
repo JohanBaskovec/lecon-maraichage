@@ -30,6 +30,11 @@ async fn main() {
         eprintln!("Erreur SQLite: {e}");
         std::process::exit(1);
     });
+    if let Ok(purged) = db.cleanup_expired_sessions() {
+        if purged > 0 {
+            tracing::info!("Sessions expirées nettoyées au démarrage : {purged}");
+        }
+    }
 
     tracing::info!(
         "Cours chargé : {} chapitres publiés sur {} modules",
@@ -37,11 +42,22 @@ async fn main() {
         catalog.modules.len()
     );
 
+    let cleanup_db = db.clone();
+    tokio::spawn(async move {
+        let mut interval = tokio::time::interval(std::time::Duration::from_secs(6 * 3600));
+        interval.tick().await;
+        loop {
+            interval.tick().await;
+            let _ = cleanup_db.cleanup_expired_sessions();
+        }
+    });
+
     let bind_addr = config.bind_addr;
     let state = AppState {
         config: Arc::new(config),
         db,
         catalog: Arc::new(catalog),
+        auth_limiter: maraichage::AuthRateLimiter::default(),
     };
 
     let app = build_router(state);

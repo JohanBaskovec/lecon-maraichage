@@ -8,7 +8,7 @@
       <h1>Apprendre le maraîchage bio à la main, <em>depuis la toute première graine.</em></h1>
       <p class="hero-lead">{{ course_subtitle }}</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="/cours/{{ first_chapter_slug }}" id="hero-start-cta">Commencer le chapitre 1.1</a>
+        <a class="btn btn-primary" href="/cours/{{ resume_chapter_slug }}" id="hero-start-cta">{{ resume_cta_label }}</a>
         <a class="btn btn-secondary" href="#programme">Découvrir le programme</a>
       </div>
       <dl class="hero-facts">
@@ -64,7 +64,7 @@
         <p class="eyebrow">Le parcours complet</p>
         <h2>Programme en 8 modules</h2>
         <p class="section-desc">
-          {{ published_count }} chapitres complets déjà publiés sur les {{ total_chapters_count }} prévus — avec planches naturalistes, schémas scientifiques, ateliers interactifs et contrôles de connaissances.
+          {{ published_count }} chapitres complets publiés sur {{ total_chapters_count }} — avec planches naturalistes, schémas scientifiques, ateliers interactifs et contrôles de connaissances.
         </p>
       </div>
       <div class="progress-pill-box" id="home-progress-summary" data-published-count="{{ published_count }}">
@@ -89,24 +89,33 @@
 
         <ol class="chapter-cards">
           {% for ch in module.chapters %}
-          <li class="chapter-card {% if ch.published %}is-published{% else %}is-upcoming{% endif %}" data-chapter-slug="{{ ch.slug }}">
+          <li class="chapter-card {% if ch.published %}is-published{% else %}is-upcoming{% endif %}" data-chapter-slug="{{ ch.slug }}" data-chapter-number="{{ ch.number }}">
             {% if ch.published %}
-            <a class="chapter-link" href="/cours/{{ ch.slug }}">
-              <div class="chapter-meta-row">
-                <span class="chapter-num">Chapitre {{ ch.number }}</span>
-                <span class="chapter-status" data-status-badge="{{ ch.slug }}">
-                  {% if self.is_read(ch.slug.as_str()) %}✓ Lu{% else %}{{ ch.reading_minutes }} min de lecture{% endif %}
-                </span>
-              </div>
-              <h4>{{ ch.title }}</h4>
-              <p>{{ ch.subtitle }}</p>
-              <div class="chapter-footer">
-                <span class="chapter-tags">
-                  {% if !ch.exercises.is_empty() %}Atelier interactif{% endif %}
-                  {% if !ch.exercises.is_empty() && ch.has_quiz %} • {% endif %}
-                  {% if ch.has_quiz %}Contrôle ({{ ch.quiz_question_count }} questions){% endif %}
-                </span>
-                <span class="chapter-arrow" aria-hidden="true">Lire →</span>
+            <a class="chapter-link chapter-link-with-thumb" href="/cours/{{ ch.slug }}">
+              {% match ch.cover_image %}
+                {% when Some with (img) %}
+                <div class="chapter-thumb" aria-hidden="true">
+                  <img src="/static/img/{{ img }}" alt="" loading="lazy">
+                </div>
+                {% when None %}
+              {% endmatch %}
+              <div class="chapter-card-body">
+                <div class="chapter-meta-row">
+                  <span class="chapter-num">Chapitre {{ ch.number }}</span>
+                  <span class="chapter-status" data-status-badge="{{ ch.slug }}">
+                    {% if self.is_read(ch.slug.as_str()) %}✓ Lu{% else %}{{ ch.reading_minutes }} min de lecture{% endif %}
+                  </span>
+                </div>
+                <h4>{{ ch.title }}</h4>
+                <p>{{ ch.subtitle }}</p>
+                <div class="chapter-footer">
+                  <span class="chapter-tags">
+                    {% if !ch.exercises.is_empty() %}Atelier interactif{% endif %}
+                    {% if !ch.exercises.is_empty() && ch.has_quiz %} • {% endif %}
+                    {% if ch.has_quiz %}Contrôle ({{ ch.quiz_question_count }} questions){% endif %}
+                  </span>
+                  <span class="chapter-arrow" aria-hidden="true">Lire →</span>
+                </div>
               </div>
             </a>
             {% else %}

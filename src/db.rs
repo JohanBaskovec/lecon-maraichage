@@ -260,6 +260,63 @@ impl Db {
         Ok(())
     }
 
+    pub fn cleanup_expired_sessions(&self) -> Result<usize, String> {
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        let now = now_iso();
+        conn.execute("DELETE FROM sessions WHERE expires_at <= ?1", params![now])
+            .map_err(|e| e.to_string())
+    }
+
+    pub fn get_password_hash(&self, user_id: i64) -> Result<Option<String>, String> {
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        conn.query_row(
+            "SELECT password_hash FROM users WHERE id = ?1",
+            params![user_id],
+            |row| row.get(0),
+        )
+        .optional()
+        .map_err(|e| e.to_string())
+    }
+
+    pub fn update_display_name(&self, user_id: i64, display_name: &str) -> Result<User, String> {
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        conn.execute(
+            "UPDATE users SET display_name = ?1 WHERE id = ?2",
+            params![display_name, user_id],
+        )
+        .map_err(|e| e.to_string())?;
+        conn.query_row(
+            "SELECT id, username, display_name, created_at FROM users WHERE id = ?1",
+            params![user_id],
+            |row| {
+                Ok(User {
+                    id: row.get(0)?,
+                    username: row.get(1)?,
+                    display_name: row.get(2)?,
+                    created_at: row.get(3)?,
+                })
+            },
+        )
+        .map_err(|e| e.to_string())
+    }
+
+    pub fn update_password_hash(&self, user_id: i64, password_hash: &str) -> Result<(), String> {
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        conn.execute(
+            "UPDATE users SET password_hash = ?1 WHERE id = ?2",
+            params![password_hash, user_id],
+        )
+        .map_err(|e| e.to_string())?;
+        Ok(())
+    }
+
+    pub fn delete_user(&self, user_id: i64) -> Result<(), String> {
+        let conn = self.conn.lock().map_err(|e| e.to_string())?;
+        conn.execute("DELETE FROM users WHERE id = ?1", params![user_id])
+            .map_err(|e| e.to_string())?;
+        Ok(())
+    }
+
     pub fn set_chapter_read(
         &self,
         user_id: i64,

@@ -73,8 +73,15 @@ summary = "Un petit jeu d'outils bien choisis suffit pour cultiver plusieurs cen
   slug = "affuter-et-entretenir"
   number = "2.2"
   title = "Affûter, nettoyer et faire durer ses outils toute une vie"
-  subtitle = "Lime plate, huile de lin sur les manches en frêne et réflexes de fin de séance."
-  published = false
+  subtitle = "Seau de sable huilé, biseau à 25–30° à la lime plate, huile de lin sur le frêne et atelier de diagnostic."
+  published = true
+  file = "chapters/02b-affuter-entretenir.md"
+  quiz = "chapters/02b-affuter-entretenir.quiz.toml"
+  cover_image = "affutage-lime-sarcloir.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-entretien"
+    title = "Atelier : 5 diagnostics d'entretien d'outils"
 
 [[modules]]
 id = "planches-permanentes"
@@ -100,8 +107,15 @@ summary = "Dessiner des planches de 75 à 80 cm de large qu'on ne piétine plus 
   slug = "faux-semis"
   number = "3.2"
   title = "La technique du faux-semis pour diviser le désherbage par cinq"
-  subtitle = "Faire germer les graines d'adventices avant la culture, puis passer le sarcloir au stade fil blanc."
-  published = false
+  subtitle = "Banque de graines dormantes, scalpage à 2 cm au stade fil blanc, 4 adventices bio-indicatrices et simulateur."
+  published = true
+  file = "chapters/03b-faux-semis.md"
+  quiz = "chapters/03b-faux-semis.quiz.toml"
+  cover_image = "faux-semis-trois-etapes.webp"
+
+    [[modules.chapters.exercises]]
+    id = "simulateur-faux-semis"
+    title = "Simulateur de faux-semis et profondeur de sarclage"
 
 [[modules]]
 id = "semis-et-plants"
@@ -127,8 +141,15 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
   slug = "semis-en-godets"
   number = "4.2"
   title = "Élever ses plants en godets, éclaircir et endurcir"
-  subtitle = "Terreau de semis, lumière, repiquage en mottes et acclimatation avant la mise en terre."
-  published = false
+  subtitle = "Terreau de semis, prévention du filage, arrosage par le bas, endurcissage sur 7 jours et simulateur pépinière."
+  published = true
+  file = "chapters/04b-semis-godets.md"
+  quiz = "chapters/04b-semis-godets.quiz.toml"
+  cover_image = "semis-godets-terreau.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-godets"
+    title = "Simulateur pépinière : élever un plant trapu en godets"
 
 [[modules]]
 id = "rotations-associations"

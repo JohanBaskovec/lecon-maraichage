@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section sheets-page">
+  <div class="container">
+    <header class="sheets-header">
+      <div>
+        <p class="eyebrow">Antisèches de terrain • Format imprimable</p>
+        <h1>Fiches mémo du potager manuel</h1>
+        <p class="section-desc">
+          Quatre fiches synthétiques conçues pour être imprimées (ou enregistrées en PDF) et affichées dans votre cabane à outils.
+        </p>
+      </div>
+      <button type="button" class="btn btn-primary no-print" onclick="window.print()">Imprimer / Enregistrer en PDF</button>
+    </header>
+
+    <div class="sheets-stack">
+      <article class="sheet-card">
+        <header class="sheet-card-head">
+          <span class="sheet-num">Fiche 1</span>
+          <h2>Les 7 grandes familles potagères &amp; la rotation sur 4 ans</h2>
+        </header>
+        <div class="dash-table-wrap">
+          <table class="sheet-table">
+            <thead>
+              <tr>
+                <th>Famille</th>
+                <th>Légumes phares</th>
+                <th>Année type</th>
+                <th>Besoin en compost</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Solanacées</strong></td><td>Tomate, pomme de terre, aubergine, poivron</td><td>Année 1 (Fruits)</td><td>Généreux (4–5 cm compost mûr)</td></tr>
+              <tr><td><strong>Cucurbitacées</strong></td><td>Courgette, courge, potimarron, concombre</td><td>Année 1 (Fruits)</td><td>Généreux (4–5 cm compost mûr)</td></tr>
+              <tr><td><strong>Apiacées</strong></td><td>Carotte, panais, persil, céleri, fenouil</td><td>Année 2 (Racines)</td><td>Aucun fumier frais (racines droites)</td></tr>
+              <tr><td><strong>Alliacées</strong></td><td>Oignon, ail, échalote, poireau</td><td>Année 2 (Bulbes)</td><td>Aucun compost frais (évite pourriture)</td></tr>
+              <tr><td><strong>Chénopodiacées</strong></td><td>Betterave, blette, épinard</td><td>Année 2–3</td><td>Modéré (sol déjà digéré)</td></tr>
+              <tr><td><strong>Brassicacées</strong></td><td>Choux, radis, navet, roquette</td><td>Année 3 (Feuilles)</td><td>Léger (2 cm compost fin)</td></tr>
+              <tr><td><strong>Fabacées</strong></td><td>Haricot, petit pois, fève, trèfle</td><td>Année 4 (Régénération)</td><td>Nul — fixent le N₂ de l'air !</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="sheet-tip"><strong>Réflexe clé :</strong> coupez les haricots et pois au ras du sol en fin de culture en laissant les racines (et leurs nodosités azotées) dans la terre.</p>
+      </article>
+
+      <article class="sheet-card">
+        <header class="sheet-card-head">
+          <span class="sheet-num">Fiche 2</span>
+          <h2>Repères de semis : profondeur, température et levée</h2>
+        </header>
+        <div class="dash-table-wrap">
+          <table class="sheet-table">
+            <thead>
+              <tr>
+                <th>Légume</th>
+                <th>Mode conseillé</th>
+                <th>Profondeur</th>
+                <th>Sol min.</th>
+                <th>Levée</th>
+                <th>Espacement final</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Laitue</strong></td><td>Direct ou godets</td><td>2–3 mm</td><td>8 °C</td><td>5–8 j</td><td>25–30 cm</td></tr>
+              <tr><td><strong>Carotte</strong></td><td>Direct (+ faux-semis)</td><td>5 mm</td><td>8 °C</td><td>14–21 j</td><td>3–5 cm</td></tr>
+              <tr><td><strong>Radis</strong></td><td>Direct</td><td>10 mm</td><td>5 °C</td><td>3–5 j</td><td>3–4 cm</td></tr>
+              <tr><td><strong>Épinard / Mâche</strong></td><td>Direct</td><td>10–15 mm</td><td>5 °C</td><td>7–12 j</td><td>8–12 cm</td></tr>
+              <tr><td><strong>Betterave</strong></td><td>Direct (glomérule)</td><td>15–20 mm</td><td>10 °C</td><td>8–12 j</td><td>10–12 cm (éclaircir !)</td></tr>
+              <tr><td><strong>Petit pois</strong></td><td>Direct dès mars</td><td>25–30 mm</td><td>5 °C</td><td>8–12 j</td><td>4–5 cm sur le rang</td></tr>
+              <tr><td><strong>Haricot nain</strong></td><td>Direct après 15 mai</td><td>25–30 mm</td><td>15 °C</td><td>7–10 j</td><td>6–8 cm sur le rang</td></tr>
+              <tr><td><strong>Courgette / Courge</strong></td><td>Godet ou direct (mai)</td><td>30–40 mm</td><td>16 °C</td><td>6–10 j</td><td>90–100 cm</td></tr>
+              <tr><td><strong>Tomate</strong></td><td>Godet (mars-avril)</td><td>5 mm</td><td>20 °C</td><td>6–10 j</td><td>60–70 cm au jardin</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="sheet-tip"><strong>Règle universelle :</strong> semez à 2–3× l'épaisseur de la graine, plombez au dos du râteau (capillarité), et ne laissez jamais sécher la surface pendant la levée.</p>
+      </article>
+
+      <article class="sheet-card">
+        <header class="sheet-card-head">
+          <span class="sheet-num">Fiche 3</span>
+          <h2>Les paillis vivants &amp; le rapport Carbone / Azote (C/N)</h2>
+        </header>
+        <div class="dash-table-wrap">
+          <table class="sheet-table">
+            <thead>
+              <tr>
+                <th>Matériau</th>
+                <th>Rapport C/N</th>
+                <th>Épaisseur</th>
+                <th>Usage idéal</th>
+                <th>Précaution</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Paille</strong></td><td>80–100 (très carboné)</td><td>8–10 cm</td><td>Fraises, tomates, courges</td><td>Toujours en surface, jamais enfouie</td></tr>
+              <tr><td><strong>Foin de prairie</strong></td><td>20–30 (équilibré)</td><td>8–10 cm</td><td>Tous légumes déjà levés</td><td>Éviter le foin rempli de graines mûres</td></tr>
+              <tr><td><strong>Feuilles mortes</strong></td><td>40–60 (humus fongique)</td><td>6–10 cm</td><td>Couverture d'hiver</td><td>Mélanger feuilles fines &amp; coriaces</td></tr>
+              <tr><td><strong>BRF</strong></td><td>70–100 (ligneux)</td><td>2–3 cm / allées</td><td>Allées, petits fruits, automne</td><td>Risque de faim d'azote si posé au printemps</td></tr>
+              <tr><td><strong>Tontes séchées</strong></td><td>15–20 (azoté)</td><td>2–3 cm max</td><td>Coup de fouet feuilles &amp; courges</td><td>Toujours faire faner 24–48 h avant pose</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="sheet-tip"><strong>Arrosage :</strong> copieux (10–15 L/m²) tous les 3 à 5 jours au pied le matin tôt — jamais un petit filet quotidien sur le feuillage le soir.</p>
+      </article>
+
+      <article class="sheet-card">
+        <header class="sheet-card-head">
+          <span class="sheet-num">Fiche 4</span>
+          <h2>Calendrier mémo de première année (climat tempéré)</h2>
+        </header>
+        <div class="sheet-seasons-grid">
+          <div class="sheet-season">
+            <h3>Printemps (Mars – Mai)</h3>
+            <ul>
+              <li><strong>Mars :</strong> écarter le paillis d'hiver, aérer à la grelinette sur sol ressuyé, semer radis, pois, épinards, laitues ; semis de tomates en godets au chaud.</li>
+              <li><strong>Avril :</strong> faux-semis puis semis de carottes et betteraves ; sortir les godets en lumière fraîche (15–18 °C).</li>
+              <li><strong>Mi-mai :</strong> après les dernières gelées, planter tomates/courgettes (endurcies 7 j) et semer haricots verts.</li>
+            </ul>
+          </div>
+          <div class="sheet-season">
+            <h3>Été (Juin – Août)</h3>
+            <ul>
+              <li><strong>Juin :</strong> pailler généreusement (8 cm) sur sol bien arrosé ; poser les filets anti-insectes sur choux et carottes.</li>
+              <li><strong>Juillet :</strong> récolter courgettes jeunes (20 cm) et haricots souvent ; arroser au pied le matin tôt.</li>
+              <li><strong>Mi-août :</strong> semer déjà mâche, épinards d'hiver, navets d'automne et engrais vert (phacélie) sur les planches libérées.</li>
+            </ul>
+          </div>
+          <div class="sheet-season">
+            <h3>Automne – Hiver (Sept. – Fév.)</h3>
+            <ul>
+              <li><strong>Sept. – Oct. :</strong> récolter potimarrons (pédoncule sec intact), tresser les oignons, ensiler les carottes dans le sable humide.</li>
+              <li><strong>Novembre :</strong> couvrir toute planche libre de feuilles mortes ou compost ; affûter les lames et huiler les manches en frêne.</li>
+              <li><strong>Hiver :</strong> cueillir mâche, poireaux et épinards ; préparer son plan de rotation dans son carnet de bord.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+{% endblock %}

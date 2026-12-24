@@ -9,6 +9,15 @@ function deterministicShuffle(steps) {
   return indexed.slice().reverse();
 }
 
+function shuffleChoices(options) {
+  const indexed = options.map((text, origIdx) => ({ text, origIdx }));
+  for (let i = indexed.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+  }
+  return indexed;
+}
+
 function mountQuiz() {
   const mount = document.getElementById("quiz-mount");
   const dataEl = document.getElementById("quiz-data");
@@ -24,18 +33,46 @@ function mountQuiz() {
 
   const chapterSlug = mount.dataset.chapterSlug;
   const orderState = new Map();
+  const choiceOrder = new Map();
+  let submitted = false;
 
-  function resetOrderState() {
+  // Bind delegated click handler ONCE on mount so resetting the quiz never duplicates listeners.
+  mount.addEventListener("click", (e) => {
+    if (submitted) return;
+    const upBtn = e.target.closest("[data-move-up]");
+    const downBtn = e.target.closest("[data-move-down]");
+    if (!upBtn && !downBtn) return;
+
+    const qid = upBtn ? upBtn.dataset.moveUp : downBtn.dataset.moveDown;
+    const pos = Number((upBtn || downBtn).dataset.pos);
+    const list = orderState.get(qid);
+    if (!list) return;
+
+    const swapWith = upBtn ? pos - 1 : pos + 1;
+    if (swapWith < 0 || swapWith >= list.length) return;
+    [list[pos], list[swapWith]] = [list[swapWith], list[pos]];
+
+    const ol = mount.querySelector(`[data-order-list="${qid}"]`);
+    if (ol) {
+      ol.innerHTML = renderOrderItems(qid, list);
+    }
+  });
+
+  function resetQuestionState() {
+    submitted = false;
     orderState.clear();
+    choiceOrder.clear();
     for (const q of quiz.questions) {
       if (q.kind === "order") {
         orderState.set(q.id, deterministicShuffle(q.steps));
+      } else if (q.kind === "choice") {
+        choiceOrder.set(q.id, shuffleChoices(q.options));
       }
     }
   }
 
   function render() {
-    resetOrderState();
+    resetQuestionState();
     const questionsHtml = quiz.questions
       .map((q, idx) => renderQuestion(q, idx))
       .join("");
@@ -47,6 +84,7 @@ function mountQuiz() {
         <p class="quiz-intro">${escapeHtml(quiz.intro)}</p>
         <form id="quiz-form" novalidate>
           ${questionsHtml}
+          <div id="quiz-validation-warn" class="form-alert" role="alert" hidden></div>
           <div class="quiz-actions">
             <button type="submit" class="btn btn-primary" id="quiz-submit-btn">Vérifier mes réponses</button>
             <button type="button" class="btn btn-secondary" id="quiz-reset-btn" hidden>Refaire le contrôle</button>
@@ -56,7 +94,6 @@ function mountQuiz() {
       </div>
     `;
 
-    attachOrderListeners();
     attachFormListeners();
   }
 
@@ -65,12 +102,13 @@ function mountQuiz() {
     let body = "";
 
     if (q.kind === "choice") {
-      body = `<div class="quiz-options">${q.options
+      const shuffled = choiceOrder.get(q.id) || [];
+      body = `<div class="quiz-options">${shuffled
         .map(
-          (opt, i) => `
-          <label class="quiz-option" data-opt-index="${i}">
-            <input type="radio" name="q_${escapeHtml(q.id)}" value="${i}">
-            <span>${escapeHtml(opt)}</span>
+          (item) => `
+          <label class="quiz-option" data-orig-index="${item.origIdx}">
+            <input type="radio" name="q_${escapeHtml(q.id)}" value="${item.origIdx}">
+            <span>${escapeHtml(item.text)}</span>
           </label>`
         )
         .join("")}</div>`;
@@ -119,42 +157,58 @@ function mountQuiz() {
       .join("");
   }
 
-  function attachOrderListeners() {
-    mount.addEventListener("click", (e) => {
-      const upBtn = e.target.closest("[data-move-up]");
-      const downBtn = e.target.closest("[data-move-down]");
-      if (!upBtn && !downBtn) return;
-
-      const qid = upBtn ? upBtn.dataset.moveUp : downBtn.dataset.moveDown;
-      const pos = Number((upBtn || downBtn).dataset.pos);
-      const list = orderState.get(qid);
-      if (!list) return;
-
-      const swapWith = upBtn ? pos - 1 : pos + 1;
-      if (swapWith < 0 || swapWith >= list.length) return;
-      [list[pos], list[swapWith]] = [list[swapWith], list[pos]];
-
-      const ol = mount.querySelector(`[data-order-list="${qid}"]`);
-      if (ol) {
-        ol.innerHTML = renderOrderItems(qid, list);
-      }
-    });
-  }
-
   function attachFormListeners() {
     const form = document.getElementById("quiz-form");
     const submitBtn = document.getElementById("quiz-submit-btn");
     const resetBtn = document.getElementById("quiz-reset-btn");
     const summaryEl = document.getElementById("quiz-summary");
+    const warnEl = document.getElementById("quiz-validation-warn");
     if (!form) return;
 
     resetBtn?.addEventListener("click", () => {
       render();
-      mount.scrollIntoView({ behavior: "smooth", block: "start" });
+      mount.scrollIntoView({ behavior: "auto", block: "start" });
+    });
+
+    form.addEventListener("change", (e) => {
+      const qBox = e.target.closest(".quiz-question");
+      if (qBox) qBox.classList.remove("is-unanswered");
+      if (warnEl) warnEl.hidden = true;
     });
 
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
+
+      // Check for unanswered choice / boolean questions before grading
+      const missingBoxes = [];
+      for (const q of quiz.questions) {
+        const container = mount.querySelector(`[data-question-id="${q.id}"]`);
+        if (!container) continue;
+        container.classList.remove("is-unanswered");
+        if (q.kind === "choice" || q.kind === "boolean") {
+          const checked = form.querySelector(`input[name="q_${q.id}"]:checked`);
+          if (!checked) {
+            container.classList.add("is-unanswered");
+            missingBoxes.push(container);
+          }
+        }
+      }
+
+      if (missingBoxes.length > 0) {
+        if (warnEl) {
+          const n = missingBoxes.length;
+          warnEl.textContent =
+            n === 1
+              ? "Il reste 1 question sans réponse : complétez-la avant de vérifier."
+              : `Il reste ${n} questions sans réponse : complétez-les avant de vérifier.`;
+          warnEl.hidden = false;
+        }
+        missingBoxes[0].scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
+
+      if (warnEl) warnEl.hidden = true;
+      submitted = true;
 
       let score = 0;
       const total = quiz.questions.length;
@@ -173,10 +227,10 @@ function mountQuiz() {
           isCorrect = selected === q.correct_index;
 
           container.querySelectorAll(".quiz-option").forEach((lbl) => {
-            const i = Number(lbl.dataset.optIndex);
+            const origIdx = Number(lbl.dataset.origIndex);
             lbl.classList.remove("is-correct", "is-wrong");
-            if (i === q.correct_index) lbl.classList.add("is-correct");
-            else if (i === selected) lbl.classList.add("is-wrong");
+            if (origIdx === q.correct_index) lbl.classList.add("is-correct");
+            else if (origIdx === selected) lbl.classList.add("is-wrong");
           });
         } else if (q.kind === "boolean") {
           const checked = form.querySelector(`input[name="q_${q.id}"]:checked`);

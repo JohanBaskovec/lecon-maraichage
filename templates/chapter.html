@@ -1,7 +1,11 @@
 {% extends "base.html" %}
 
 {% block content %}
-<div class="chapter-shell" data-chapter-page="{{ chapter.summary.slug }}">
+<div class="reading-progress-track" aria-hidden="true">
+  <div class="reading-progress-bar" id="reading-progress-bar"></div>
+</div>
+
+<div class="chapter-shell" data-chapter-page="{{ chapter.summary.slug }}" data-completed-exercises="{{ completed_exercises_json }}">
   <div class="container">
     <nav class="breadcrumb" aria-label="Fil d'Ariane">
       <a href="/">Programme</a>
@@ -118,15 +122,10 @@
 {% endblock %}
 
 {% block scripts %}
-<script type="module" src="/static/js/widget-bocal.js"></script>
-<script type="module" src="/static/js/widget-plante.js"></script>
-<script type="module" src="/static/js/widget-boussole.js"></script>
-<script type="module" src="/static/js/widget-outils.js"></script>
-<script type="module" src="/static/js/widget-compost.js"></script>
-<script type="module" src="/static/js/widget-sachet.js"></script>
-<script type="module" src="/static/js/widget-rotation.js"></script>
-<script type="module" src="/static/js/widget-arrosage.js"></script>
-<script type="module" src="/static/js/widget-auxiliaires.js"></script>
-<script type="module" src="/static/js/widget-saison.js"></script>
+{% for script in widget_scripts %}
+<script type="module" src="/static/js/{{ script }}"></script>
+{% endfor %}
+{% if chapter.summary.has_quiz %}
 <script type="module" src="/static/js/quiz.js"></script>
+{% endif %}
 {% endblock %}

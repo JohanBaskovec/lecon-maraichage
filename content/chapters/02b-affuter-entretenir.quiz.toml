@@ -1,0 +1,60 @@
+title = "Contrôle de connaissances — Affûter & entretenir ses outils"
+intro = "Vérifiez que vous connaissez les bons gestes d'affûtage, de protection contre la rouille et d'entretien des manches en bois."
+
+[[questions]]
+kind = "choice"
+id = "ent-q1"
+prompt = "Quel angle de biseau faut-il viser quand on affûte un sarcloir ou une binette à la lime plate ?"
+options = [
+  "Un angle ultra-fin de 10° comme un rasoir",
+  "Un biseau franc de 25 à 30°, tranchant mais assez robuste pour résister aux petits cailloux",
+  "Un bord complètement plat à 90° sans biseau",
+  "Un angle variable en frottant d'avant en arrière très vite"
+]
+correct_index = 1
+explanation = "Un biseau de 25 à 30° offre le meilleur compromis : il tranche net les racines d'adventices sans s'ébrécher sur les graviers du sol."
+
+[[questions]]
+kind = "boolean"
+id = "ent-q2"
+prompt = "Vrai ou faux : une lime plate bâtarde coupe dans les deux sens (en poussant et en tirant vers soi)."
+answer = false
+explanation = "Faux ! Les dents d'une lime sont taillées pour couper uniquement en poussant. Tirer en appuyant au retour émousse rapidement la lime : il faut toujours la soulever légèrement au retour."
+
+[[questions]]
+kind = "choice"
+id = "ent-q3"
+prompt = "Quel est le double rôle d'un seau rempli de sable sec légèrement huilé à l'huile de lin ?"
+options = [
+  "Affûter automatiquement les dents de la grelinette à 10°",
+  "Nettoyer le métal par frottement doux et déposer un film protecteur qui bloque l'eau et la rouille",
+  "Transformer les outils en acier en outils en bois",
+  "Remplacer complètement le besoin de ranger les outils à l'abri"
+]
+correct_index = 1
+explanation = "Deux allers-retours dans le sable huilé décrochent les restes de terre fine et laissent une fine pellicule lipidique hydrophobe qui empêche l'oxydation du fer."
+
+[[questions]]
+kind = "choice"
+id = "ent-q4"
+prompt = "Pourquoi évite-t-on de vernir les manches en frêne et préfère-t-on l'huile de lin ?"
+options = [
+  "Parce que le vernis rend le manche trop lourd",
+  "Parce que le vernis s'écaille, glisse avec la transpiration et crée des ampoules, tandis que l'huile de lin nourrit le bois en profondeur sans pellicule plastique",
+  "Parce que l'huile de lin rend le bois ininflammable",
+  "Parce que le frêne ne supporte aucune goutte d'huile"
+]
+correct_index = 1
+explanation = "L'huile de lin pénètre les fibres du frêne, bloque l'humidité et garde un toucher doux, souple et antidérapant."
+
+[[questions]]
+kind = "order"
+id = "ent-q5"
+prompt = "Remettez dans l'ordre le rituel d'entretien annuel d'un outil à manche en bois avant l'hiver :"
+steps = [
+  "Brosser toute la terre sèche collée sur la partie métallique",
+  "Affûter le biseau à 25–30° à la lime plate (en poussant) puis huiler l'acier",
+  "Poncer légèrement les échardes du manche en frêne au papier de verre fin",
+  "Passer un chiffon imbibé d'huile de lin sur le manche puis étendre le chiffon à plat dehors pour le faire sécher en sécurité"
+]
+explanation = "Nettoyage → affûtage et protection acier → ponçage léger du manche → huile de lin (et séchage à plat du chiffon) : vos outils seront prêts pour 40 saisons !"

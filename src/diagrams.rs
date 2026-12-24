@@ -13,6 +13,9 @@ pub fn render_svg(id: &str) -> Option<&'static str> {
         "paillage-thermique-eau" => Some(PAILLAGE_THERMIQUE_EAU),
         "equilibre-proie-predateur" => Some(EQUILIBRE_PROIE_PREDATEUR),
         "calendrier-premiere-annee" => Some(CALENDRIER_PREMIERE_ANNEE),
+        "angle-affutage-biseau" => Some(ANGLE_AFFUTAGE_BISEAU),
+        "calendrier-faux-semis" => Some(CALENDRIER_FAUX_SEMIS),
+        "etapes-godet-endurcissage" => Some(ETAPES_GODET_ENDURCISSAGE),
         _ => None,
     }
 }
@@ -108,7 +111,7 @@ const BECHE_VS_GRELINETTE: &str = r##"<figure class="diagram-figure" aria-labell
     <text x="617" y="346" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#2F5938">Sol structuré • Moins d'adventices • Dos préservé</text>
     <text x="617" y="365" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#4C634E">Chaque saison, la terre devient plus meuble naturellement</text>
   </svg>
-  <figcaption>Schéma 1 — Pourquoi l'aération à la grelinette respecte les étages biologiques du sol vivant, contrairement au retournement classique.</figcaption>
+  <figcaption>Schéma 1.1 — Pourquoi l'aération à la grelinette respecte les étages biologiques du sol vivant, contrairement au retournement classique.</figcaption>
 </figure>"##;
 
 const POSTURE_DOS: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-posture-title">
@@ -182,7 +185,7 @@ const POSTURE_DOS: &str = r##"<figure class="diagram-figure" aria-labelledby="sv
     <text x="617" y="298" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#2F5938">Manche à hauteur d'épaule / menton</text>
     <text x="617" y="316" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#4C634E">On travaille en reculant sans jamais piétiner la planche</text>
   </svg>
-  <figcaption>Schéma 2 — Règle d'or de l'ergonomie manuelle : adapter la longueur du manche à sa taille et utiliser le poids du corps plutôt que les lombaires.</figcaption>
+  <figcaption>Schéma 2.1 — Règle d'or de l'ergonomie manuelle : adapter la longueur du manche à sa taille et utiliser le poids du corps plutôt que les lombaires.</figcaption>
 </figure>"##;
 
 const COMPLEXE_ARGILO_HUMIQUE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-cah-title">
@@ -256,7 +259,7 @@ const COMPLEXE_ARGILO_HUMIQUE: &str = r##"<figure class="diagram-figure" aria-la
     <text x="410" y="296" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#25201A">NH₄⁺ : Azote (feuilles)  •  K⁺ : Potassium (fruits &amp; résistance)  •  Mg²⁺ : Magnésium (chlorophylle)  •  Fe²⁺ : Fer (oligo-élément)</text>
     <text x="410" y="315" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#594F44">Sans humus, la pluie lessive ces minéraux en profondeur ; avec du compost, le sol les stocke et les libère à la demande.</text>
   </svg>
-  <figcaption>Schéma 2 — Le complexe argilo-humique retient les éléments minéraux nutritifs à la portée des racines tout en formant des grumeaux aérés.</figcaption>
+  <figcaption>Schéma 1.2 — Le complexe argilo-humique retient les éléments minéraux nutritifs à la portée des racines tout en formant des grumeaux aérés.</figcaption>
 </figure>"##;
 
 const PHOTOSYNTHESE_SEVE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-photo-title">
@@ -337,7 +340,7 @@ const PHOTOSYNTHESE_SEVE: &str = r##"<figure class="diagram-figure" aria-labelle
     <text x="666" y="344" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#E9DCC8">La plante cède jusqu'à 20 % de ses</text>
     <text x="666" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#E9DCC8">sucres aux champignons et bactéries</text>
   </svg>
-  <figcaption>Schéma 3 — La plante construit l'essentiel de son corps avec le carbone du CO₂ de l'air et l'eau du sol, en utilisant les minéraux comme outils chimiques indispensables.</figcaption>
+  <figcaption>Schéma 1.3 — La plante construit l'essentiel de son corps avec le carbone du CO₂ de l'air et l'eau du sol, en utilisant les minéraux comme outils chimiques indispensables.</figcaption>
 </figure>"##;
 
 const GRAINE_COUPE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-graine-title">
@@ -411,7 +414,7 @@ const GRAINE_COUPE: &str = r##"<figure class="diagram-figure" aria-labelledby="s
       <text x="564" y="276" text-anchor="start" font-size="11.2" fill="#5C4E42">nourrissent le plant avant le soleil</text>
     </g>
   </svg>
-  <figcaption>Schéma 4 — Une graine n'est pas inerte : c'est un embryon en vie ralentie accompagné de son propre stock de nourriture. C'est pourquoi une petite graine (laitue) ne peut jamais être enfouie profondément.</figcaption>
+  <figcaption>Schéma 1.4 — Une graine n'est pas inerte : c'est un embryon en vie ralentie accompagné de son propre stock de nourriture. C'est pourquoi une petite graine (laitue) ne peut jamais être enfouie profondément.</figcaption>
 </figure>"##;
 
 const HAIE_BRISE_VENT: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-vent-title">
@@ -459,7 +462,7 @@ const HAIE_BRISE_VENT: &str = r##"<figure class="diagram-figure" aria-labelledby
     <text x="120" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2B5E6E">Vent dominant →</text>
     <text x="229" y="330" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">Hauteur H</text>
   </svg>
-  <figcaption>Schéma 5 — Pourquoi une haie arbustive mélangée protège beaucoup mieux et plus loin qu'un mur plein, tout en hébergeant oiseaux et insectes auxiliaires.</figcaption>
+  <figcaption>Schéma 1.5 — Pourquoi une haie arbustive mélangée protège beaucoup mieux et plus loin qu'un mur plein, tout en hébergeant oiseaux et insectes auxiliaires.</figcaption>
 </figure>"##;
 
 const OCCULTATION_CHRONOLOGIE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-occ-title">
@@ -539,7 +542,7 @@ const OCCULTATION_CHRONOLOGIE: &str = r##"<figure class="diagram-figure" aria-la
       <text x="86" y="154" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" fill="#4C634E">jamais piétinée !</text>
     </g>
   </svg>
-  <figcaption>Schéma 6 — L'occultation supprime l'herbe par privation de lumière tout en conservant la chaleur, l'humidité et les vers de terre actifs sous la couverture.</figcaption>
+  <figcaption>Schéma 3.1 — L'occultation supprime l'herbe par privation de lumière tout en conservant la chaleur, l'humidité et les vers de terre actifs sous la couverture.</figcaption>
 </figure>"##;
 
 const PROFONDEUR_SEMIS_ECHELLE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-semis-title">
@@ -624,7 +627,7 @@ const PROFONDEUR_SEMIS_ECHELLE: &str = r##"<figure class="diagram-figure" aria-l
     <!-- Footer tip -->
     <text x="410" y="312" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="600" fill="#2F5938">Après recouvrement, on « plombe » au dos du râteau : le contact terre-graine fait remonter l'eau par capillarité.</text>
   </svg>
-  <figcaption>Schéma 7 — Plus la graine est petite, plus elle doit rester proche de la lumière ; plus elle est grosse, plus elle profite de l'humidité stable en profondeur.</figcaption>
+  <figcaption>Schéma 4.1 — Plus la graine est petite, plus elle doit rester proche de la lumière ; plus elle est grosse, plus elle profite de l'humidité stable en profondeur.</figcaption>
 </figure>"##;
 
 const ROTATION_QUATRE_ANS: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-rot-title">
@@ -692,7 +695,7 @@ const ROTATION_QUATRE_ANS: &str = r##"<figure class="diagram-figure" aria-labell
     <!-- Bottom summary -->
     <text x="410" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#2F5938">Chaque famille explore une profondeur et des minéraux différents : les parasites spécialisés ne trouvent plus leur hôte.</text>
   </svg>
-  <figcaption>Schéma 8 — En faisant tourner 4 grands groupes sur 4 ans, on répartit l'usage des minéraux, on profite de l'azote fixé par les légumineuses et on casse le cycle des maladies du sol.</figcaption>
+  <figcaption>Schéma 5.1 — En faisant tourner 4 grands groupes sur 4 ans, on répartit l'usage des minéraux, on profite de l'azote fixé par les légumineuses et on casse le cycle des maladies du sol.</figcaption>
 </figure>"##;
 
 const PAILLAGE_THERMIQUE_EAU: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-paillis-title">
@@ -777,7 +780,7 @@ const PAILLAGE_THERMIQUE_EAU: &str = r##"<figure class="diagram-figure" aria-lab
     <text x="616" y="332" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#2F5938">Réserve d'eau protégée • Sol vivant</text>
     <text x="616" y="352" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4D5F4F">Un bon arrosage tient 4 à 7 jours</text>
   </svg>
-  <figcaption>Schéma 9 — Le paillage agit exactement comme la litière d'une forêt : il coupe l'évaporation, amortit les chocs thermiques et nourrit la vie du sol par le dessus.</figcaption>
+  <figcaption>Schéma 6.1 — Le paillage agit exactement comme la litière d'une forêt : il coupe l'évaporation, amortit les chocs thermiques et nourrit la vie du sol par le dessus.</figcaption>
 </figure>"##;
 
 const EQUILIBRE_PROIE_PREDATEUR: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-eq-title">
@@ -846,7 +849,7 @@ const EQUILIBRE_PROIE_PREDATEUR: &str = r##"<figure class="diagram-figure" aria-
 
     <text x="410" y="342" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2F5938">Tolérer quelques pucerons au printemps, c'est offrir le repas qui fixe les coccinelles au jardin tout l'été.</text>
   </svg>
-  <figcaption>Schéma 10 — Les prédateurs arrivent toujours après leurs proies. Agir trop vite avec un insecticide casse cet équilibre et déclenche souvent une pullulation encore plus forte.</figcaption>
+  <figcaption>Schéma 7.1 — Les prédateurs arrivent toujours après leurs proies. Agir trop vite avec un insecticide casse cet équilibre et déclenche souvent une pullulation encore plus forte.</figcaption>
 </figure>"##;
 
 const CALENDRIER_PREMIERE_ANNEE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-cal-title">
@@ -953,5 +956,165 @@ const CALENDRIER_PREMIERE_ANNEE: &str = r##"<figure class="diagram-figure" aria-
     <line x1="406" y1="346" x2="432" y2="346" stroke="#B54A35" stroke-width="2" stroke-dasharray="5 3"/>
     <text x="440" y="350" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#8C3B2B">Fin des gelées (~15 mai : cultures frileuses après)</text>
   </svg>
-  <figcaption>Schéma 11 — Dès le mois de mars on sème les cultures résistantes au frais (radis, pois, épinard), puis après les dernières gelées on installe haricots et courgettes, et dès août on prépare déjà l'hiver.</figcaption>
+  <figcaption>Schéma 8.1 — Dès le mois de mars on sème les cultures résistantes au frais (radis, pois, épinard), puis après les dernières gelées on installe haricots et courgettes, et dès août on prépare déjà l'hiver.</figcaption>
+</figure>"##;
+
+const ANGLE_AFFUTAGE_BISEAU: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-aff-title">
+  <svg viewBox="0 0 820 340" role="img" aria-labelledby="svg-aff-title svg-aff-desc" class="edu-svg">
+    <title id="svg-aff-title">Angle d'affûtage d'une lame de sarcloir ou de binette (25 à 30 degrés)</title>
+    <desc id="svg-aff-desc">Comparaison de trois profils de lame : lame émoussée arrondie qui demande trop d'effort, biseau idéal à 25–30 degrés robuste et tranchant, et biseau trop fin à 10 degrés qui s'ébrèche sur le premier caillou.</desc>
+
+    <rect x="10" y="10" width="800" height="320" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#25201A">Géométrie du tranchant : pourquoi viser un biseau à 25–30°</text>
+
+    <!-- Card 1: Lame émoussée -->
+    <rect x="28" y="60" width="240" height="218" rx="9" fill="#FDF3EE" stroke="#D69881" stroke-width="1.5"/>
+    <text x="148" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#8C3B2B">Lame émoussée</text>
+    <!-- Blunt cross-section -->
+    <path d="M 66 138 L 194 138 Q 214 148 194 158 L 66 158 Z" fill="#8C9398" stroke="#4D5459" stroke-width="1.8"/>
+    <text x="148" y="188" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#8C3B2B">Bord arrondi (0° tranchant)</text>
+    <text x="148" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">• Repousse les racines sans couper</text>
+    <text x="148" y="228" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">• 3× plus d'effort pour les bras</text>
+    <text x="148" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">• L'herbe repousse dès le lendemain</text>
+
+    <!-- Card 2: Biseau idéal 25–30° -->
+    <rect x="290" y="60" width="240" height="218" rx="9" fill="#F1F7EC" stroke="#6E9969" stroke-width="2"/>
+    <text x="410" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#2F5938">Biseau idéal (25–30°)</text>
+    <!-- Ideal bevel cross-section -->
+    <polygon points="326,138 432,138 486,158 326,158" fill="#78848C" stroke="#2F5938" stroke-width="1.8"/>
+    <!-- Bright freshly filed bevel highlight -->
+    <line x1="432" y1="138" x2="486" y2="158" stroke="#F8FAF8" stroke-width="3"/>
+    <!-- File stroke direction arrow -->
+    <line x1="434" y1="120" x2="478" y2="136" stroke="#2F5938" stroke-width="2.2"/>
+    <polygon points="484,138 472,139 476,130" fill="#2F5938"/>
+    <text x="410" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.2" font-weight="700" fill="#2F5938">Limer en poussant (1 seul sens)</text>
+    <text x="410" y="188" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2F5938">Coupe nette + résiste aux graviers</text>
+    <text x="410" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">• Tranche net au stade fil blanc</text>
+    <text x="410" y="228" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">• Glisse sans forcer sur le dos</text>
+    <text x="410" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">• 2 min de lime par mois suffisent</text>
+
+    <!-- Card 3: Trop fin (<15°) -->
+    <rect x="552" y="60" width="240" height="218" rx="9" fill="#FBF5E6" stroke="#CFA95C" stroke-width="1.5"/>
+    <text x="672" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#8B6318">Biseau trop fin (&lt; 15°)</text>
+    <!-- Over-thin brittle edge -->
+    <polygon points="586,143 656,143 754,158 586,158" fill="#8C9398" stroke="#8B6318" stroke-width="1.6"/>
+    <text x="672" y="188" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#8B6318">Fil de rasoir trop fragile</text>
+    <text x="672" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">• S'ébrèche au premier caillou</text>
+    <text x="672" y="228" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">• S'use très vite dans le sable</text>
+    <text x="672" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">• Risque de coupure inutile</text>
+
+    <text x="410" y="306" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#2F5938">Une lime plate bâtarde ne coupe qu'en poussant : soulevez-la toujours au retour pour ne pas l'émousser.</text>
+  </svg>
+  <figcaption>Schéma 2.2 — Un outil de terre n'a pas besoin d'un fil de rasoir : un biseau franc à 25–30° reste tranchant longtemps même en sol caillouteux.</figcaption>
+</figure>"##;
+
+const CALENDRIER_FAUX_SEMIS: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-faux-title">
+  <svg viewBox="0 0 820 340" role="img" aria-labelledby="svg-faux-title svg-faux-desc" class="edu-svg">
+    <title id="svg-faux-title">Chronologie du faux-semis sur 15 jours pour diviser le désherbage par cinq</title>
+    <desc id="svg-faux-desc">Jour 0 : préparer un lit fin et arroser sans semer. Jour 8 à 12 : les graines d'adventices des 2 premiers centimètres germent. Jour 14 : passage ultra-superficiel du sarcloir à 2 cm sans remonter de terre profonde. Jour 15 : semis réel du légume sur une surface vidée de 80 pour cent de ses adventices.</desc>
+
+    <rect x="10" y="10" width="800" height="320" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#25201A">La chronologie du faux-semis (15 jours d'avance = 5× moins de désherbage)</text>
+
+    <!-- Horizontal progress line -->
+    <line x1="76" y1="90" x2="744" y2="90" stroke="#C7B9A2" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Step 1 -->
+    <circle cx="110" cy="90" r="18" fill="#2F5938"/>
+    <text x="110" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFF">J 0</text>
+    <rect x="30" y="122" width="176" height="148" rx="8" fill="#FFFFFF" stroke="#DFD5C3" stroke-width="1.4"/>
+    <text x="118" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#25201A">1. Piéger</text>
+    <text x="118" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">Râteler finement la</text>
+    <text x="118" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">planche comme pour</text>
+    <text x="118" y="202" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">semer, puis arroser</text>
+    <text x="118" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#8C3B2B">Sans mettre de graines !</text>
+
+    <!-- Step 2 -->
+    <circle cx="310" cy="90" r="18" fill="#C8963E"/>
+    <text x="310" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#FFF">J 10</text>
+    <rect x="224" y="122" width="176" height="148" rx="8" fill="#FFFFFF" stroke="#DFD5C3" stroke-width="1.4"/>
+    <text x="312" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#8B6318">2. Laisser lever</text>
+    <text x="312" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">Chaleur + lumière +</text>
+    <text x="312" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">eau réveillent les</text>
+    <text x="312" y="202" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#4A3F35">adventices des 2 cm</text>
+    <text x="312" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#8B6318">Tapis de fils blancs</text>
+
+    <!-- Step 3 -->
+    <circle cx="510" cy="90" r="18" fill="#B54A35"/>
+    <text x="510" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#FFF">J 14</text>
+    <rect x="418" y="122" width="176" height="148" rx="8" fill="#FDF3EE" stroke="#D69881" stroke-width="1.5"/>
+    <text x="506" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#8C3B2B">3. Scalper à 2 cm</text>
+    <text x="506" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">Un passage léger du</text>
+    <text x="506" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">sarcloir oscillant par</text>
+    <text x="506" y="202" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">temps sec et ensoleillé</text>
+    <text x="506" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#8C3B2B">Ne JAMAIS creuser !</text>
+
+    <!-- Step 4 -->
+    <circle cx="702" cy="90" r="18" fill="#2F5938"/>
+    <text x="702" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#FFF">J 15</text>
+    <rect x="612" y="122" width="176" height="148" rx="8" fill="#F1F7EC" stroke="#7DA174" stroke-width="1.6"/>
+    <text x="700" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#2F5938">4. Semer propre</text>
+    <text x="700" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">Vous semez carottes</text>
+    <text x="700" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">ou radis sur un lit</text>
+    <text x="700" y="202" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">vidé de sa vague</text>
+    <text x="700" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#2F5938">-80 % de désherbage !</text>
+
+    <text x="410" y="304" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#2F5938">Si vous creusez à plus de 3 cm à l'étape 3, vous remontez des milliers de graines dormantes et annulez l'effet !</text>
+  </svg>
+  <figcaption>Schéma 3.2 — Indispensable avant les semis lents comme la carotte ou le panais : les adventices lèvent avant le légume, puis disparaissent en 2 minutes au sarcloir.</figcaption>
+</figure>"##;
+
+const ETAPES_GODET_ENDURCISSAGE: &str = r##"<figure class="diagram-figure" aria-labelledby="svg-godet-title">
+  <svg viewBox="0 0 820 350" role="img" aria-labelledby="svg-godet-title svg-godet-desc" class="edu-svg">
+    <title id="svg-godet-title">Les 4 phases de réussite d'un plant en godet jusqu'à la plantation</title>
+    <desc id="svg-godet-desc">Phase 1 : germination chaude à 20–24 degrés. Phase 2 : dès la sortie des cotylédons, lumière maximale et fraîcheur à 15–18 degrés pour éviter le filage. Phase 3 : endurcissage progressif 7 jours dehors au vent et soleil doux. Phase 4 : plantation de la motte après les dernières gelées.</desc>
+
+    <rect x="10" y="10" width="800" height="330" rx="10" fill="#FBF8F1" stroke="#DFD5C3" stroke-width="1.5"/>
+    <text x="410" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#25201A">Du semis en godet à la pleine terre : la clé chaleur puis lumière fraîche</text>
+
+    <!-- 4 phase cards -->
+    <rect x="28" y="62" width="180" height="206" rx="9" fill="#FDF3EE" stroke="#D69881" stroke-width="1.5"/>
+    <text x="118" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#8C3B2B">1. Germination</text>
+    <text x="118" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#8C3B2B">Semaine 1</text>
+    <text x="118" y="136" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Chaleur : 20–24 °C</text>
+    <text x="118" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Terreau fin humide</text>
+    <text x="118" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Lumière secondaire</text>
+    <text x="118" y="218" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#8C3B2B">Objectif : lever vite</text>
+    <text x="118" y="234" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#8C3B2B">sans pourrir</text>
+
+    <rect x="224" y="62" width="180" height="206" rx="9" fill="#FBF5E6" stroke="#CFA95C" stroke-width="1.5"/>
+    <text x="314" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#8B6318">2. Croissance trapue</text>
+    <text x="314" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#8B6318">Semaines 2 à 5</text>
+    <text x="314" y="136" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Baisser à 15–18 °C !</text>
+    <text x="314" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Pleine lumière</text>
+    <text x="314" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#3D2D20">• Arrosage par le bas</text>
+    <text x="314" y="218" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#8B6318">Évite le « filage »</text>
+    <text x="314" y="234" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#8B6318">(tiges fines et pâles)</text>
+
+    <rect x="420" y="62" width="180" height="206" rx="9" fill="#EDF4F4" stroke="#6B9B98" stroke-width="1.5"/>
+    <text x="510" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#2B5E5B">3. Endurcissage</text>
+    <text x="510" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#2B5E5B">Semaine 6 (7 jours)</text>
+    <text x="510" y="136" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#243D3B">• J1–2 : 2 h mi-ombre</text>
+    <text x="510" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#243D3B">• J3–5 : demi-journée</text>
+    <text x="510" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#243D3B">• J6–7 : dehors + nuit</text>
+    <text x="510" y="218" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#2B5E5B">Épaissit la cuticule</text>
+    <text x="510" y="234" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#2B5E5B">contre UV et vent</text>
+
+    <rect x="616" y="62" width="176" height="206" rx="9" fill="#F1F7EC" stroke="#6E9969" stroke-width="1.8"/>
+    <text x="704" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#2F5938">4. Mise en terre</text>
+    <text x="704" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#2F5938">Après gelées</text>
+    <text x="704" y="136" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">• Motte bien humide</text>
+    <text x="704" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">• Par temps couvert</text>
+    <text x="704" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2D3D2E">• Arrosage de reprise</text>
+    <text x="704" y="218" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#2F5938">Reprise sans choc</text>
+    <text x="704" y="234" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#2F5938">et 4 sem. d'avance !</text>
+
+    <!-- Arrows between cards -->
+    <polygon points="222,165 211,158 211,172" fill="#6E5D4F"/>
+    <polygon points="418,165 407,158 407,172" fill="#6E5D4F"/>
+    <polygon points="614,165 603,158 603,172" fill="#2F5938"/>
+
+    <text x="410" y="308" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#2F5938">Règle biologique : trop de chaleur + pas assez de lumière = plant qui « file » en 48 h vers la fenêtre.</text>
+  </svg>
+  <figcaption>Schéma 4.2 — Réussir ses plants en godets repose sur deux transitions : baisser la température dès la levée (pour garder un plant trapu) et habituer progressivement aux UV avant de planter.</figcaption>
 </figure>"##;

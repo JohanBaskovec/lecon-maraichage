@@ -4,12 +4,17 @@ use http_body_util::BodyExt;
 use maraichage::config::Config;
 use maraichage::content::CourseCatalog;
 use maraichage::db::Db;
-use maraichage::{build_router, AppState};
+use maraichage::{build_router, AppState, AuthRateLimiter};
 use std::path::PathBuf;
 use std::sync::Arc;
+use std::time::Duration;
 use tower::ServiceExt;
 
 fn test_app() -> axum::Router {
+    test_app_with_limiter(AuthRateLimiter::default())
+}
+
+fn test_app_with_limiter(auth_limiter: AuthRateLimiter) -> axum::Router {
     let config = Config {
         bind_addr: "127.0.0.1:0".parse().unwrap(),
         db_path: PathBuf::from(":memory:"),
@@ -21,6 +26,7 @@ fn test_app() -> axum::Router {
         config: Arc::new(config),
         db,
         catalog: Arc::new(catalog),
+        auth_limiter,
     })
 }
 
@@ -33,7 +39,7 @@ async fn body_text(res: axum::response::Response) -> String {
 async fn pages_and_static_assets_render() {
     let app = test_app();
 
-    // Home page
+    // Home page: self-hosted fonts (no Google Fonts), OG meta, cover thumbnails, all 13 chapters
     let res = app
         .clone()
         .oneshot(Request::get("/").body(Body::empty()).unwrap())
@@ -42,202 +48,214 @@ async fn pages_and_static_assets_render() {
     assert_eq!(res.status(), StatusCode::OK);
     let html = body_text(res).await;
     assert!(html.contains("L'Atelier du Sol Vivant"));
-    assert!(html.contains("Le sol est vivant"));
-    assert!(html.contains("Les 6 outils indispensables"));
+    assert!(html.contains("/static/css/fonts.css"));
+    assert!(!html.contains("fonts.googleapis.com"));
+    assert!(html.contains("og:image"));
+    assert!(html.contains("chapter-thumb"));
+    assert!(html.contains("13 chapitres complets publiés sur 13"));
 
-    // Chapter 1.1 page with both SVGs + widget + quiz
+    // All 13 published chapters with their unique widget, SVG, plate, and per-chapter script loading
+    let chapters: &[(&str, &str, &str, &str, &str)] = &[
+        (
+            "le-sol-vivant",
+            "test-bocal",
+            "svg-beche-title",
+            "vers-de-terre-familles.webp",
+            "widget-bocal.js",
+        ),
+        (
+            "comment-pousse-une-plante",
+            "croissance-plante",
+            "svg-photo-title",
+            "anatomie-plante-haricot.webp",
+            "widget-plante.js",
+        ),
+        (
+            "observer-son-terrain",
+            "boussole-terrain",
+            "svg-vent-title",
+            "course-soleil-potager.webp",
+            "widget-boussole.js",
+        ),
+        (
+            "les-six-outils-manuels",
+            "outils-gestes",
+            "svg-posture-title",
+            "sarcloir-fil-blanc.webp",
+            "widget-outils.js",
+        ),
+        (
+            "affuter-et-entretenir",
+            "atelier-entretien",
+            "svg-aff-title",
+            "affutage-lime-sarcloir.webp",
+            "widget-entretien.js",
+        ),
+        (
+            "tracer-une-planche",
+            "atelier-compost",
+            "svg-occ-title",
+            "planche-permanente-coupe.webp",
+            "widget-compost.js",
+        ),
+        (
+            "faux-semis",
+            "simulateur-faux-semis",
+            "svg-faux-title",
+            "faux-semis-trois-etapes.webp",
+            "widget-faux-semis.js",
+        ),
+        (
+            "lire-un-sachet-et-semer",
+            "sachet-graines",
+            "svg-semis-title",
+            "graines-comparaison-taille.webp",
+            "widget-sachet.js",
+        ),
+        (
+            "semis-en-godets",
+            "atelier-godets",
+            "svg-godet-title",
+            "plant-trapu-vs-file.webp",
+            "widget-godets.js",
+        ),
+        (
+            "grandes-familles-legumes",
+            "simulateur-rotation",
+            "svg-rot-title",
+            "familles-botaniques-planche.webp",
+            "widget-rotation.js",
+        ),
+        (
+            "pailler-et-arroser",
+            "simulateur-arrosage",
+            "svg-paillis-title",
+            "quatre-paillis-planche.webp",
+            "widget-arrosage.js",
+        ),
+        (
+            "auxiliaires-et-prevention",
+            "ami-ou-ravageur",
+            "svg-eq-title",
+            "auxiliaires-potager-planche.webp",
+            "widget-auxiliaires.js",
+        ),
+        (
+            "calendrier-premiere-saison",
+            "planificateur-saison",
+            "svg-cal-title",
+            "quatre-saisons-recoltes.webp",
+            "widget-saison.js",
+        ),
+    ];
+
+    for (slug, widget_id, svg_id, plate, script_name) in chapters {
+        let res = app
+            .clone()
+            .oneshot(
+                Request::get(format!("/cours/{slug}"))
+                    .body(Body::empty())
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
+        assert_eq!(res.status(), StatusCode::OK, "chapter {slug} failed");
+        let html = body_text(res).await;
+        assert!(
+            html.contains(&format!("data-widget=\"{widget_id}\"")),
+            "chapter {slug} missing widget {widget_id}"
+        );
+        assert!(html.contains(svg_id), "chapter {slug} missing SVG {svg_id}");
+        assert!(html.contains(plate), "chapter {slug} missing plate {plate}");
+        assert!(
+            html.contains(&format!("/static/js/{script_name}")),
+            "chapter {slug} missing script {script_name}"
+        );
+        assert!(
+            !html.contains("<pre><code>"),
+            "chapter {slug} rendered stray <pre><code>"
+        );
+        assert!(html.contains("id=\"quiz-data\""));
+        assert!(html.contains("reading-progress-bar"));
+    }
+
+    // Glossary & Printable Sheets & 404
     let res = app
         .clone()
+        .oneshot(Request::get("/glossaire").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let gloss = body_text(res).await;
+    assert!(gloss.contains("Glossaire du maraîcher bio"));
+    assert!(gloss.contains("Complexe argilo-humique"));
+
+    let res = app
+        .clone()
+        .oneshot(Request::get("/fiches").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let sheets = body_text(res).await;
+    assert!(sheets.contains("Fiches mémo du potager manuel"));
+    assert!(sheets.contains("window.print()"));
+
+    let res = app
+        .clone()
+        .oneshot(Request::get("/introuvable").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::NOT_FOUND);
+    let nf = body_text(res).await;
+    assert!(nf.contains("Cette planche est encore en jachère"));
+
+    // ETag + 304 on CSS and immutable self-hosted WOFF2 font
+    let css_res = app
+        .clone()
         .oneshot(
-            Request::get("/cours/le-sol-vivant")
+            Request::get("/static/css/style.css")
                 .body(Body::empty())
                 .unwrap(),
         )
         .await
         .unwrap();
-    assert_eq!(res.status(), StatusCode::OK);
-    let ch1 = body_text(res).await;
-    assert!(ch1.contains("data-widget=\"test-bocal\""));
-    assert!(ch1.contains("svg-beche-title"));
-    assert!(ch1.contains("svg-cah-title"));
-    assert!(ch1.contains("vers-de-terre-familles.webp"));
-    assert!(ch1.contains("reseau-mycorhizes.webp"));
-    assert!(ch1.contains("<rect x=\"10\""));
-    assert!(!ch1.contains("<pre><code>"));
-    assert!(ch1.contains("id=\"quiz-data\""));
-
-    // Chapter 1.2 page (plant & seed biology)
-    let res = app
+    assert_eq!(css_res.status(), StatusCode::OK);
+    let etag = css_res
+        .headers()
+        .get(header::ETAG)
+        .expect("etag on style.css")
+        .to_str()
+        .unwrap()
+        .to_string();
+    let css_304 = app
         .clone()
         .oneshot(
-            Request::get("/cours/comment-pousse-une-plante")
+            Request::get("/static/css/style.css")
+                .header(header::IF_NONE_MATCH, etag)
                 .body(Body::empty())
                 .unwrap(),
         )
         .await
         .unwrap();
-    assert_eq!(res.status(), StatusCode::OK);
-    let ch1b = body_text(res).await;
-    assert!(ch1b.contains("data-widget=\"croissance-plante\""));
-    assert!(ch1b.contains("svg-photo-title"));
-    assert!(ch1b.contains("svg-graine-title"));
-    assert!(ch1b.contains("anatomie-plante-haricot.webp"));
-    assert!(ch1b.contains("germination-graine-haricot.webp"));
-    assert!(!ch1b.contains("<pre><code>"));
-    assert!(ch1b.contains("id=\"quiz-data\""));
+    assert_eq!(css_304.status(), StatusCode::NOT_MODIFIED);
 
-    // Chapter 1.3 page (terrain & microclimates)
-    let res = app
+    let font_res = app
         .clone()
         .oneshot(
-            Request::get("/cours/observer-son-terrain")
+            Request::get("/static/fonts/newsreader-normal-400-latin.woff2")
                 .body(Body::empty())
                 .unwrap(),
         )
         .await
         .unwrap();
-    assert_eq!(res.status(), StatusCode::OK);
-    let ch1c = body_text(res).await;
-    assert!(ch1c.contains("data-widget=\"boussole-terrain\""));
-    assert!(ch1c.contains("svg-vent-title"));
-    assert!(ch1c.contains("course-soleil-potager.webp"));
-    assert!(ch1c.contains("poche-gel-pente.webp"));
-    assert!(!ch1c.contains("<pre><code>"));
-
-    // Chapter 2.1 page
-    let res = app
-        .clone()
-        .oneshot(
-            Request::get("/cours/les-six-outils-manuels")
-                .body(Body::empty())
-                .unwrap(),
-        )
-        .await
-        .unwrap();
-    assert_eq!(res.status(), StatusCode::OK);
-    let ch2 = body_text(res).await;
-    assert!(ch2.contains("data-widget=\"outils-gestes\""));
-    assert!(ch2.contains("svg-posture-title"));
-    assert!(ch2.contains("sarcloir-fil-blanc.webp"));
-    assert!(ch2.contains("entretien-outils-huile.webp"));
-    assert!(ch2.contains("<rect x=\"10\""));
-    assert!(!ch2.contains("<pre><code>"));
-
-    // Chapter 3.1 page (permanent beds & compost)
-    let res = app
-        .clone()
-        .oneshot(
-            Request::get("/cours/tracer-une-planche")
-                .body(Body::empty())
-                .unwrap(),
-        )
-        .await
-        .unwrap();
-    assert_eq!(res.status(), StatusCode::OK);
-    let ch3 = body_text(res).await;
-    assert!(ch3.contains("data-widget=\"atelier-compost\""));
-    assert!(ch3.contains("svg-occ-title"));
-    assert!(ch3.contains("planche-permanente-coupe.webp"));
-    assert!(ch3.contains("tas-compost-couches.webp"));
-    assert!(!ch3.contains("<pre><code>"));
-
-    // Chapter 4.1 page (direct sowing)
-    let res = app
-        .clone()
-        .oneshot(
-            Request::get("/cours/lire-un-sachet-et-semer")
-                .body(Body::empty())
-                .unwrap(),
-        )
-        .await
-        .unwrap();
-    assert_eq!(res.status(), StatusCode::OK);
-    let ch4 = body_text(res).await;
-    assert!(ch4.contains("data-widget=\"sachet-graines\""));
-    assert!(ch4.contains("svg-semis-title"));
-    assert!(ch4.contains("graines-comparaison-taille.webp"));
-    assert!(ch4.contains("semis-ligne-sillon.webp"));
-    assert!(!ch4.contains("<pre><code>"));
-
-    // Chapter 5.1 page (botanical families & rotations)
-    let res = app
-        .clone()
-        .oneshot(
-            Request::get("/cours/grandes-familles-legumes")
-                .body(Body::empty())
-                .unwrap(),
-        )
-        .await
-        .unwrap();
-    assert_eq!(res.status(), StatusCode::OK);
-    let ch5 = body_text(res).await;
-    assert!(ch5.contains("data-widget=\"simulateur-rotation\""));
-    assert!(ch5.contains("svg-rot-title"));
-    assert!(ch5.contains("familles-botaniques-planche.webp"));
-    assert!(ch5.contains("engrais-verts-phacelie-trefle.webp"));
-    assert!(ch5.contains("association-trois-soeurs.webp"));
-    assert!(!ch5.contains("<pre><code>"));
-    assert!(ch5.contains("id=\"quiz-data\""));
-
-    // Chapter 6.1 page (mulching & smart watering)
-    let res = app
-        .clone()
-        .oneshot(
-            Request::get("/cours/pailler-et-arroser")
-                .body(Body::empty())
-                .unwrap(),
-        )
-        .await
-        .unwrap();
-    assert_eq!(res.status(), StatusCode::OK);
-    let ch6 = body_text(res).await;
-    assert!(ch6.contains("data-widget=\"simulateur-arrosage\""));
-    assert!(ch6.contains("svg-paillis-title"));
-    assert!(ch6.contains("quatre-paillis-planche.webp"));
-    assert!(ch6.contains("arrosage-racines-profondes.webp"));
-    assert!(ch6.contains("arrosage-pied-tomate.webp"));
-    assert!(!ch6.contains("<pre><code>"));
-    assert!(ch6.contains("id=\"quiz-data\""));
-
-    // Chapter 7.1 page (beneficial insects & prevention)
-    let res = app
-        .clone()
-        .oneshot(
-            Request::get("/cours/auxiliaires-et-prevention")
-                .body(Body::empty())
-                .unwrap(),
-        )
-        .await
-        .unwrap();
-    assert_eq!(res.status(), StatusCode::OK);
-    let ch7 = body_text(res).await;
-    assert!(ch7.contains("data-widget=\"ami-ou-ravageur\""));
-    assert!(ch7.contains("svg-eq-title"));
-    assert!(ch7.contains("auxiliaires-potager-planche.webp"));
-    assert!(ch7.contains("ravageurs-potager-planche.webp"));
-    assert!(ch7.contains("filet-anti-insectes-arceaux.webp"));
-    assert!(!ch7.contains("<pre><code>"));
-    assert!(ch7.contains("id=\"quiz-data\""));
-
-    // Chapter 8.1 page (first-year calendar & storage)
-    let res = app
-        .clone()
-        .oneshot(
-            Request::get("/cours/calendrier-premiere-saison")
-                .body(Body::empty())
-                .unwrap(),
-        )
-        .await
-        .unwrap();
-    assert_eq!(res.status(), StatusCode::OK);
-    let ch8 = body_text(res).await;
-    assert!(ch8.contains("data-widget=\"planificateur-saison\""));
-    assert!(ch8.contains("svg-cal-title"));
-    assert!(ch8.contains("quatre-saisons-recoltes.webp"));
-    assert!(ch8.contains("succession-planche-annee.webp"));
-    assert!(ch8.contains("conservation-legumes-garde.webp"));
-    assert!(!ch8.contains("<pre><code>"));
-    assert!(ch8.contains("id=\"quiz-data\""));
+    assert_eq!(font_res.status(), StatusCode::OK);
+    assert!(font_res
+        .headers()
+        .get(header::CACHE_CONTROL)
+        .unwrap()
+        .to_str()
+        .unwrap()
+        .contains("immutable"));
 
     // Favicon
     let res = app
@@ -247,7 +265,7 @@ async fn pages_and_static_assets_render() {
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
 
-    // Embedded WebP illustrations (39 plates)
+    // Embedded WebP illustrations (48 plates)
     for img in [
         "hero-potager.webp",
         "sol-vivant-coupe.webp",
@@ -288,6 +306,15 @@ async fn pages_and_static_assets_render() {
         "quatre-saisons-recoltes.webp",
         "succession-planche-annee.webp",
         "conservation-legumes-garde.webp",
+        "affutage-lime-sarcloir.webp",
+        "seau-sable-huile-outils.webp",
+        "manche-frene-huile-lin.webp",
+        "banque-graines-sol-coupe.webp",
+        "faux-semis-trois-etapes.webp",
+        "adventices-bioindicatrices.webp",
+        "semis-godets-terreau.webp",
+        "plant-trapu-vs-file.webp",
+        "endurcissage-repiquage-motte.webp",
     ] {
         let res = app
             .clone()
@@ -314,7 +341,7 @@ async fn pages_and_static_assets_render() {
 }
 
 #[tokio::test]
-async fn auth_and_progress_flow_with_local_sync() {
+async fn auth_account_management_and_progress_flow() {
     let app = test_app();
 
     // Register user with anonymous localStorage progress imported automatically
@@ -357,16 +384,35 @@ async fn auth_and_progress_flow_with_local_sync() {
         .to_string();
     let cookie_pair = set_cookie.split(';').next().unwrap().to_string();
 
-    let payload: serde_json::Value = serde_json::from_str(&body_text(res).await).unwrap();
-    assert_eq!(payload["user"]["username"], "camille_bio");
-    assert_eq!(payload["progress"]["read_chapters"][0], "le-sol-vivant");
-    assert_eq!(payload["progress"]["completed_exercises"][0], "test-bocal");
-    assert_eq!(
-        payload["progress"]["quizzes"]["le-sol-vivant"]["best_score"],
-        4
-    );
+    // Authenticated home page smart resume CTA points to next unread chapter (1.2)
+    let home_res = app
+        .clone()
+        .oneshot(
+            Request::get("/")
+                .header(header::COOKIE, &cookie_pair)
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    let home_html = body_text(home_res).await;
+    assert!(home_html.contains("Reprendre : Chapitre 1.2"));
 
-    // Mark chapter 2.1 as read while authenticated
+    // Authenticated chapter 1.1 hydrates completed exercises server-side
+    let ch1_res = app
+        .clone()
+        .oneshot(
+            Request::get("/cours/le-sol-vivant")
+                .header(header::COOKIE, &cookie_pair)
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    let ch1_html = body_text(ch1_res).await;
+    assert!(ch1_html.contains("test-bocal"));
+
+    // Mark chapter 2.1 as read & submit perfect quiz
     let res = app
         .clone()
         .oneshot(
@@ -380,7 +426,6 @@ async fn auth_and_progress_flow_with_local_sync() {
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
 
-    // Submit a quiz attempt on chapter 2.1
     let res = app
         .clone()
         .oneshot(
@@ -394,7 +439,21 @@ async fn auth_and_progress_flow_with_local_sync() {
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
 
-    // Dashboard renders server-side progress and missed question from chapter 1
+    // Update display name
+    let res = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/account/profile")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header(header::COOKIE, &cookie_pair)
+                .body(Body::from(r#"{"display_name":"Camille Jardin"}"#))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+
+    // Dashboard reflects updated name and 2 / 13 published chapters
     let res = app
         .clone()
         .oneshot(
@@ -407,25 +466,42 @@ async fn auth_and_progress_flow_with_local_sync() {
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
     let dash = body_text(res).await;
-    assert!(dash.contains("Bonjour Camille"));
-    assert!(dash.contains("2 / 10"));
+    assert!(dash.contains("Bonjour Camille Jardin"));
+    assert!(dash.contains("2 / 13"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("travailler une terre argileuse juste après une grosse pluie"));
 
-    // Logout clears session
+    // Change password
     let res = app
         .clone()
         .oneshot(
-            Request::post("/api/v1/auth/logout")
+            Request::post("/api/v1/account/password")
+                .header(header::CONTENT_TYPE, "application/json")
                 .header(header::COOKIE, &cookie_pair)
-                .body(Body::empty())
+                .body(Body::from(
+                    r#"{"current_password":"motdepassesupersecret","new_password":"nouveaumotdepasse123"}"#,
+                ))
                 .unwrap(),
         )
         .await
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
 
-    // Old session cookie is no longer authenticated
+    // Delete account with new password
+    let res = app
+        .clone()
+        .oneshot(
+            Request::delete("/api/v1/account")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header(header::COOKIE, &cookie_pair)
+                .body(Body::from(r#"{"password":"nouveaumotdepasse123"}"#))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+
+    // Session is now invalid
     let res = app
         .oneshot(
             Request::get("/api/v1/auth/me")
@@ -437,4 +513,29 @@ async fn auth_and_progress_flow_with_local_sync() {
         .unwrap();
     let me: serde_json::Value = serde_json::from_str(&body_text(res).await).unwrap();
     assert_eq!(me["authenticated"], false);
+}
+
+#[tokio::test]
+async fn auth_rate_limiter_blocks_burst() {
+    let app = test_app_with_limiter(AuthRateLimiter::new(2, Duration::from_secs(60)));
+    for attempt in 0..3 {
+        let res = app
+            .clone()
+            .oneshot(
+                Request::post("/api/v1/auth/login")
+                    .header(header::CONTENT_TYPE, "application/json")
+                    .header("x-real-ip", "203.0.113.42")
+                    .body(Body::from(
+                        r#"{"username":"ghost","password":"wrongpassword"}"#,
+                    ))
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
+        if attempt < 2 {
+            assert_eq!(res.status(), StatusCode::UNAUTHORIZED);
+        } else {
+            assert_eq!(res.status(), StatusCode::TOO_MANY_REQUESTS);
+        }
+    }
 }

@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section glossary-page">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">Manuel de référence • Science &amp; terrain</p>
+      <h1>Glossaire du maraîcher bio</h1>
+      <p class="section-desc">
+        Tous les termes scientifiques, botaniques et gestes manuels rencontrés dans le cours, expliqués simplement avec un lien direct vers le chapitre correspondant.
+      </p>
+    </header>
+
+    <div class="glossary-toolbar">
+      <label class="glossary-search-wrap">
+        <span class="sr-only">Rechercher une notion</span>
+        <input type="search" id="glossary-search" class="glossary-search" placeholder="Filtrer une notion (ex. mycorhize, BRF, filage, C/N, plombage…)" autocomplete="off">
+      </label>
+      <div class="choice-pills" role="group" aria-label="Filtrer par thématique">
+        <button type="button" class="pill-btn is-active" data-glossary-cat="all">Tout ({{ entries.len() }})</button>
+        <button type="button" class="pill-btn" data-glossary-cat="sol">Sol &amp; Chimie</button>
+        <button type="button" class="pill-btn" data-glossary-cat="botanique">Botanique &amp; Graines</button>
+        <button type="button" class="pill-btn" data-glossary-cat="gestes">Outils &amp; Gestes</button>
+        <button type="button" class="pill-btn" data-glossary-cat="ecologie">Écologie &amp; Eau</button>
+      </div>
+      <p class="glossary-count" id="glossary-count">{{ entries.len() }} notions affichées</p>
+    </div>
+
+    <div class="glossary-grid" id="glossary-grid">
+      {% for item in entries %}
+      <article class="glossary-card" data-category="{{ item.category_key }}" data-search="{{ item.term }} {{ item.definition }} {{ item.category_label }}">
+        <div class="glossary-card-head">
+          <h2>{{ item.term }}</h2>
+          <span class="glossary-cat-pill">{{ item.category_label }}</span>
+        </div>
+        <p>{{ item.definition }}</p>
+        <a class="glossary-link" href="/cours/{{ item.chapter_slug }}">Voir dans le chapitre {{ item.chapter_number }} →</a>
+      </article>
+      {% endfor %}
+    </div>
+
+    <p class="empty-state" id="glossary-empty" hidden>
+      Aucune notion ne correspond à cette recherche. Essayez un mot plus court ou réinitialisez le filtre.
+    </p>
+  </div>
+</section>
+{% endblock %}

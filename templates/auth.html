@@ -7,12 +7,55 @@
       {% when Some with (u) %}
       <div class="auth-card">
         <p class="eyebrow">Session active</p>
-        <h1>Connecté en tant que {{ u.display_name }}</h1>
+        <h1>Connecté en tant que <span id="account-display-heading">{{ u.display_name }}</span></h1>
         <p class="section-desc">Identifiant : <code>@{{ u.username }}</code></p>
         <div class="auth-actions-row">
           <a class="btn btn-primary" href="/carnet">Voir mon carnet de bord</a>
           <button type="button" class="btn btn-secondary" id="auth-page-logout-btn">Se déconnecter</button>
         </div>
+
+        <hr class="account-divider">
+
+        <div class="form-alert" id="account-error" role="alert" hidden></div>
+        <div class="form-notice" id="account-success" role="status" hidden></div>
+
+        <form id="profile-form" class="auth-form" novalidate>
+          <h2>Nom affiché</h2>
+          <div class="field">
+            <label for="profile-display-name">Prénom ou nom affiché</label>
+            <input id="profile-display-name" name="display_name" type="text" required maxlength="48" value="{{ u.display_name }}">
+          </div>
+          <button type="submit" class="btn btn-secondary">Enregistrer le nom</button>
+        </form>
+
+        <hr class="account-divider">
+
+        <form id="password-form" class="auth-form" novalidate>
+          <h2>Modifier le mot de passe</h2>
+          <div class="field">
+            <label for="pwd-current">Mot de passe actuel</label>
+            <input id="pwd-current" name="current_password" type="password" autocomplete="current-password" required>
+          </div>
+          <div class="field">
+            <label for="pwd-new">Nouveau mot de passe</label>
+            <input id="pwd-new" name="new_password" type="password" autocomplete="new-password" required minlength="8" placeholder="8 caractères minimum">
+          </div>
+          <button type="submit" class="btn btn-secondary">Changer le mot de passe</button>
+        </form>
+
+        <hr class="account-divider">
+
+        <details class="danger-zone">
+          <summary>Supprimer définitivement mon compte</summary>
+          <p class="danger-text">Cette action supprime immédiatement votre compte et tout votre historique de progression sur le serveur. Elle est irréversible.</p>
+          <form id="delete-account-form" class="auth-form" novalidate>
+            <div class="field">
+              <label for="del-password">Confirmez avec votre mot de passe</label>
+              <input id="del-password" name="password" type="password" autocomplete="current-password" required>
+            </div>
+            <button type="submit" class="btn btn-danger">Supprimer mon compte</button>
+          </form>
+        </details>
       </div>
       {% when None %}
       <div class="auth-card">

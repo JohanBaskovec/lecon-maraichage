@@ -17,7 +17,7 @@ pub async fn serve_static(Path(path): Path<String>, req_headers: HeaderMap) -> R
                 "\"{:02x}{:02x}{:02x}{:02x}{:02x}{:02x}{:02x}{:02x}\"",
                 hash[0], hash[1], hash[2], hash[3], hash[4], hash[5], hash[6], hash[7]
             );
-            let cache_control = if clean.ends_with(".webp") {
+            let cache_control = if clean.ends_with(".webp") || clean.ends_with(".woff2") {
                 "public, max-age=2592000, immutable"
             } else {
                 "public, no-cache"
