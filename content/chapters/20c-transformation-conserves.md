@@ -46,6 +46,8 @@ Vous avez peut-être déjà congelé directement des haricots verts ou des courg
 3. **Égoutter et sécher parfaitement sur un torchon propre** (l'eau en surface crée de gros cristaux de givre qui brûlent le légume).
 4. **Congeler à plat en couche fine** sur un plateau puis ensacher en chassant l'air (date + nom inscrits dessus) : vos légumes se conservent **10 à 12 mois à −18 °C** avec un goût quasi frais !
 
+{{figure:bocaux-sterilisateur-sechoir-solaire.webp|Planche 2 — Complémentarité des méthodes de conservation sans gaspillage : bocaux à joint stérilisés (coulis acide, ratatouille, haricots), stérilisateur émaillé, claie de séchoir solaire garnie de tomates, pommes et herbes, et tresse d'ail sec.|Illustration naturaliste aquarelle de bocaux de conserves, stérilisateur, claie de séchage solaire et tresse d'ail}}
+
 ## 4. Pickles au vinaigre (aigre-doux) : croquants, express et 100 % sûrs
 
 Contrairement à la lacto-fermentation (qui repose sur le sel et les bactéries vivantes), les **pickles** assurent leur conservation instantanée grâce à l'**acide acétique du vinaigre** qui fait chuter le pH vers **3,2–3,8** (très loin sous le seuil de 4,6 !).

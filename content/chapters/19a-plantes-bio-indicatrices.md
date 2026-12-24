@@ -34,6 +34,8 @@ Apprenez à reconnaître ces 12 espèces communes, ce qu'elles vous chuchotent s
 
 {{figure:plantes-bio-indicatrices-atlas.webp|Planche 1 — Étude botanique comparée de six grandes plantes bio-indicatrices avec leurs systèmes racinaires : ortie dioïque (stolons jaunes), prêle des champs (rhizome noir profond), pissenlit (pivot), grand plantain (rosette de sol tassé), renoncule rampante (stolons d'humidité) et rumex crépu (gros pivot).|Illustration aquarelle de six plantes bio-indicatrices avec leurs racines}}
 
+{{figure:ortie-rumex-prele-mouron-sol.webp|Planche 2 — Quatre bio-indicatrices majeures avec leurs systèmes racinaires : ortie dioïque (excès d'azote/fer), rumex crépu au gros pivot (sol compacté hydromorphe), prêle des champs (sol humide siliceux) et mouron blanc (terre fertile équilibrée).|Planche botanique aquarelle de quatre plantes bio-indicatrices avec leurs racines : ortie, rumex, prêle et mouron blanc}}
+
 ## 3. Protocole de relevé botanique de votre parcelle (en 15 minutes)
 
 Avant de créer un nouveau potager (ou chaque printemps pour suivre l'évolution de vos planches sur 3 ans) :

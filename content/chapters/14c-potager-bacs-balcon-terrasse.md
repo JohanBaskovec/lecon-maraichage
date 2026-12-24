@@ -52,6 +52,8 @@ En plein été, un pot de tomates en plein soleil réclame parfois un arrosage *
 1. **L'oya (olla) enterrée en terre cuite microporeuse** : enterrez une jarre d'argile non vernissée au cœur du bac (seul le col avec couvercle dépasse). L'eau transpire par succion capillaire **uniquement quand les racines en demandent** : zéro excès, zéro stress hydrique, **4 à 7 jours d'autonomie** et −60 % d'eau consommée !
 2. **Le bac à réserve d'eau par mèche capillaire (*wicking bed*)** : un réservoir d'eau de 8–10 cm au fond avec trop-plein latéral relié au substrat par une colonne centrale de terreau humide (ou des mèches géotextiles). La plante boit par le bas en autonomie pendant **7 à 12 jours**, tout en gardant la surface sèche contre les maladies.
 
+{{figure:balcon-arrosage-substrat-leger.webp|Planche 2 — Balcon gourmand bien conçu : bacs profonds en bois et terre cuite garnis d'un substrat vivant allégé à la perlite, tomates cerises tuteurées, salades à couper, basilic, fraisiers et oya d'arrosage économe.|Illustration naturaliste aquarelle d'un potager productif en bacs profonds sur balcon ensoleillé}}
+
 ## 5. Adapter son top 12 à l'ensoleillement réel du balcon
 
 - **Plein Sud / Sud-Ouest (> 6 h de soleil direct)** : tomates cerises (*Sweet Million*, *Dwarf Artic Rose*), poivrons/piments, aubergine mini, courgette non coureuse, haricots nains ou à rames sur treillis, basilic, thym, romarin. *Attention : prévoir un voile d'ombrage léger lors des canicules > 35 °C.*

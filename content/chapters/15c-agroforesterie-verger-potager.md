@@ -31,6 +31,8 @@ En bordure Ouest et Nord-Ouest (face aux vents dominants) ou Nord-Est (vents gla
 
 {{figure:verger-potager-bande-fleurie.webp|Planche 1 — Le verger-potager agroforestier : planches permanentes de laitues, carottes, choux kale et blettes protégées par une ligne de pommiers et poiriers nanisants conduits sur fils, soulignée par une bande fleurie continue (souci, bourrache, cosmos, achillée) et adossée à une haie fruitière brise-vent.|Illustration aquarelle d'un verger-potager agroforestier associant planches de légumes, fruitiers en espalier, bande fleurie et haie comestible}}
 
+{{figure:haie-fruitiere-nichoir-pollinisateurs.webp|Planche 2 — Bordure agroforestière vivante en fin de printemps : haie fruitière diversifiée (pommier, sureau, noisetier, groseilliers), bande mellifère de phacélie, bourrache et soucis butinée par les auxiliaires, et nichoir à mésanges.|Illustration naturaliste aquarelle d'une haie fruitière bordée d'une bande fleurie et de planches potagères}}
+
 ## 3. La bande fleurie continue (mars → novembre) : nourrir ses auxiliaires 9 mois sur 9
 
 Un piège fréquent consiste à semer un joli sachet de fleurs en mai qui fleurit en juillet… puis plus rien en mars ni en octobre ! Or, les auxiliaires (**syrphes, chrysopes, coccinelles, hyménoptères parasitoïdes, abeilles solitaires**) ont besoin de **nectar et de pollen en continu de la sortie d'hiver jusqu'aux premières gelées** — notamment les **ombellifères à petites fleurs plates** (corolles peu profondes accessibles aux minuscules guêpes parasitoïdes !).

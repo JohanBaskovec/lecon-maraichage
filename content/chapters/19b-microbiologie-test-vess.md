@@ -40,6 +40,8 @@ Mis au point par des agronomes écossais (Ball *et al.*) et utilisé aujourd'hui
 
 {{figure:microbiologie-sol-vess.webp|Planche 1 — Les outils gratuits du diagnostic vivant du sol : bloc extrait à la bêche montrant grumeaux riches, vers de terre et filaments blancs de mycélium, en contraste avec une motte compactée grise, loupe de terrain et carré de coton à demi digéré (test du slip).|Illustration aquarelle du test bêche VESS, du mycélium fongique et du test du coton enterré}}
 
+{{figure:test-beche-vess-motte-grumeaux.webp|Planche 2 — Le test bêche VESS sur le terrain : prélèvement d'un bloc de 25 cm posé sur un linge propre, puis ouverture délicate à la main pour observer les grumeaux friables, les racines blanches et les galeries de vers.|Illustration naturaliste aquarelle du test bêche VESS montrant des mains examinant un bloc de sol grumeleux}}
+
 ## 3. Deux tests ludiques et ultra-parlants : le « test du slip » et l'infiltration
 
 ### A. Le test du coton enterré (célèbre « test du slip » !)

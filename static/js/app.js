@@ -628,7 +628,7 @@ function initChapterReadingUX() {
 
 function initLightbox() {
   const figures = document.querySelectorAll(
-    ".plate-figure img, .diagram-figure svg.edu-svg, .crop-card-thumb img, .diag-card-thumb img"
+    ".plate-figure img, .concept-plate img, .diagram-figure svg.edu-svg, .crop-card-thumb img, .diag-card-thumb img"
   );
   if (figures.length === 0) return;
 

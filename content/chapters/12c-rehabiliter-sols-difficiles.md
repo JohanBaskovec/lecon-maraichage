@@ -56,6 +56,8 @@ En Bretagne granitique, Massif central, Landes sableuses ou Vosges, un sol acide
 - **Terrain très caillouteux** :
   - N'essayez pas de tamiser votre jardin (les pierres remontent sans cesse avec le gel et drainent très bien !). Choisissez des variétés à racines courtes/rondes (**carotte *Marché de Paris* ou *Oxheart***, **radis ronds**, **betteraves rondes**, **navets ronds**) et montez progressivement l'horizon de surface par apports de compost en surface (5 cm la 1re année).
 
+{{figure:sols-difficiles-amendements-comparaison.webp|Planche 2 — Trois terrains contrastés et leurs alliés biologiques : à gauche l'argile lourde allégée par compost mûr et paille, au centre le sable sec lié par humus et broyat, à droite la terre calcaire caillouteuse adoucie par compost de feuilles et légumineuses.|Étude comparative aquarelle de trois sols difficiles avec leurs amendements organiques adaptés}}
+
 ## 5. Le potager à mi-ombre (3 à 4 heures de soleil direct)
 
 Beaucoup de jardins de ville ou de lisières boisées ne disposent pas des 6–8 heures de soleil recommandées pour les tomates. Pourtant, **un potager à mi-ombre produit remarquablement bien — à condition d'accepter ce que la physique lumineuse autorise** !

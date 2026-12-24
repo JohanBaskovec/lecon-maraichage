@@ -2020,3 +2020,98 @@ html[data-theme="dark"] .btn-primary:hover {
 [data-theme="dark"] .budget-price {
   color: var(--forest-deep);
 }
+
+/* ---------- Dedicated 1-concept = 1-plate layout (/bases-sciences & /premiers-gestes) ---------- */
+.concept-category {
+  margin-top: 2.5rem;
+}
+
+.concept-category-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.95rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid var(--forest-border, #c8d9c4);
+}
+
+.concept-cat-roman {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--forest, #2f5938);
+  color: #faf7f0;
+  font-family: var(--font-serif, Georgia, serif);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.concept-category-head h2 {
+  margin: 0 0 0.2rem;
+  font-size: 1.5rem;
+}
+
+.concept-category-head p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.96rem;
+}
+
+.concept-stack {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.concept-card {
+  max-width: 920px;
+  margin-inline: auto;
+  width: 100%;
+}
+
+.concept-card-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+  margin-bottom: 0.9rem;
+}
+
+.concept-card-head .science-num {
+  margin: 0;
+}
+
+.concept-card-head h3 {
+  margin: 0;
+  font-size: 1.32rem;
+  line-height: 1.25;
+}
+
+.concept-plate {
+  position: relative;
+  margin: 0 0 1.1rem;
+  border-radius: var(--radius-md, 12px);
+  overflow: hidden;
+  background: #faf7f0;
+  border: 1px solid var(--rule, #dfd5c2);
+}
+
+.concept-plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+html[data-theme="dark"] .concept-plate {
+  background: #f3eee2;
+  border-color: var(--rule);
+}
+
+html[data-theme="dark"] .concept-plate img {
+  mix-blend-mode: normal;
+  filter: brightness(0.95) contrast(1.02);
+}

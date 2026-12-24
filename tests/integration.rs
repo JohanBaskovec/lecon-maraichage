@@ -853,8 +853,13 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert_eq!(sci_res.status(), StatusCode::OK);
     let sci_html = body_text(sci_res).await;
     assert!(sci_html.contains("Bases de physique-chimie du jardinier"));
-    assert!(sci_html.contains("/static/img/schema-bases-chimie-ions.webp?v="));
-    assert!(sci_html.contains("/static/img/schema-bases-physique-eau.webp?v="));
+    assert!(sci_html.contains("Bases de chimie du sol"));
+    assert!(sci_html.contains("/static/img/science-ions-charges.webp?v="));
+    assert!(sci_html.contains("/static/img/science-echelle-ph.webp?v="));
+    assert!(sci_html.contains("/static/img/science-humus-compost.webp?v="));
+    assert!(sci_html.contains("/static/img/science-roche-silice.webp?v="));
+    assert!(sci_html.contains("/static/img/science-molecules-plante.webp?v="));
+    assert!(sci_html.contains("/static/img/science-capillarite-osmose.webp?v="));
     assert!(sci_html.contains("/static/img/schema-unites-jardinier.webp?v="));
     assert!(sci_html.contains("id=\"unites-conversions\""));
     assert!(!sci_html.contains("onclick="));
@@ -871,9 +876,17 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert_eq!(pg_res.status(), StatusCode::OK);
     let pg_html = body_text(pg_res).await;
     assert!(pg_html.contains("Les 10 gestes fondamentaux"));
-    assert!(pg_html.contains("/static/img/schema-dix-gestes-semis.webp?v="));
-    assert!(pg_html.contains("/static/img/schema-dix-gestes-entretien.webp?v="));
+    assert!(pg_html.contains("Gestes du semis et du repiquage"));
+    assert!(pg_html.contains("/static/img/geste-semer-trois-modes.webp?v="));
+    assert!(pg_html.contains("/static/img/geste-plomber-capillarite.webp?v="));
+    assert!(pg_html.contains("/static/img/geste-eclaircir-ciseaux.webp?v="));
+    assert!(pg_html.contains("/static/img/geste-repiquer-profondeur.webp?v="));
     assert!(pg_html.contains("/static/img/test-boule-sol-ressuye.webp?v="));
+    assert!(pg_html.contains("/static/img/geste-sarcler-vs-biner.webp?v="));
+    assert!(pg_html.contains("/static/img/geste-butter-butte.webp?v="));
+    assert!(pg_html.contains("/static/img/geste-pincer-gourmand.webp?v="));
+    assert!(pg_html.contains("/static/img/geste-terreau-semis-vs-universel.webp?v="));
+    assert!(pg_html.contains("/static/img/geste-demarrer-petit-planches.webp?v="));
     assert!(!pg_html.contains("onclick="));
 
     let exam_res = app
@@ -906,9 +919,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (236 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (271 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 236, "expected 236 botanical WebP plates");
+    assert_eq!(all_webps.len(), 271, "expected 271 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

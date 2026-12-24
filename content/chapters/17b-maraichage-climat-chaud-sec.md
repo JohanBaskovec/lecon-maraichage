@@ -41,6 +41,8 @@ Lorsque votre sol est trop sableux ou superficiel pour le *dry-farming* pur, cha
 | **Haie brise-vent semi-perméable** | Une haie filtrant 40–50 % du vent (romarin, laurier-tin, grenadier, olivier, arbousier) casse la vitesse du Mistral sur une distance égale à **10 fois sa hauteur** ! | **−25 à −35 %** d'ETP à l'abri | Tous les potagers exposés au vent chaud desséchant (un mur plein crée des tourbillons violents juste derrière lui, la haie non !). |
 | **Ombrière 30–40 % & argile kaolinite** | Filet tricoté clair tendu à 2 m de haut au-dessus des planches de mi-juin à fin août + pulvérisation fine d'**argile kaolinite** blanche (crème solaire minérale qui renvoie les infrarouges, voir [Chapitre 18.3](/cours/biocontrole-pnpp-preuves)). | **−30 %** de transpiration et −6 °C sur les feuilles | Laitues d'été, tomates (évite la coulure des fleurs au-dessus de 32 °C et les coups de soleil sur fruits !), poivrons, fraisiers. |
 
+{{figure:oyas-enterres-paillage-ombriere.webp|Planche 2 — Potager sobre en climat chaud et sec : deux oyas en terre cuite microporeuse enterrées sous paillis épais avec racines enlaçant la paroi humide, sous le filtre doux d'une ombrière légère.|Coupe aquarelle d'une planche méditerranéenne avec oyas enterrées, paillage épais et ombrière sur tomates et poivrons}}
+
 ## 4. Inverser le calendrier et choisir des variétés adaptées à la chaleur
 
 En Provence, Languedoc, Corse ou vallée du Rhône, vouloir copier le calendrier d'un potager breton ou normand est une torture : l'été est la « morte-saison » des légumes feuilles, tandis que **l'automne, l'hiver et le printemps sont les vraies saisons d'abondance** !

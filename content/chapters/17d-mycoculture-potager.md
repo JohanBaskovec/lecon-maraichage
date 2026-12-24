@@ -42,6 +42,8 @@ La culture sur bûches demande une demi-journée de bricolage en fin d'hiver, pu
 4. **Incubation (9 à 14 mois)** : empilez les bûches en « cabane » ou en grille à 10 cm du sol dans un endroit **très ombragé, frais et abrité du vent**. Arrosez-les 15 minutes par semaine en cas de sécheresse estivale prolongée.
 5. **Le choc thermique pour déclencher la récolte du shiitaké** : une fois les extrémités des bûches blanchies par le mycélium, immergez-les **24 heures dans un bac d'eau froide** (10–14 °C) puis tapez doucement chaque bout sur le sol : ce « choc pluie d'orage » déclenche une **volée** (*flush*) explosive de shiitakés **7 à 10 jours plus tard** ! Laissez ensuite la bûche reposer 8 semaines avant le prochain bain.
 
+{{figure:strophaires-broyat-buches-shiitake.webp|Planche 2 — Deux filières complémentaires de mycoculture potagère : à gauche, strophaires rouge-vin (*Stropharia rugosoannulata*) fructifiant sur broyat humide des allées ; à droite, bûches de chêne ombragées garnies de shiitakés.|Planche mycologique aquarelle comparant strophaires sur broyat de bois et shiitakés sur bûches de chêne}}
+
 ## 4. Méthode n° 3 — Pleurotes rapides sur paille pasteurisée à la chaux froide
 
 Pour récolter en **4 à 5 semaines** sans faire bouillir 100 litres d'eau, les petits producteurs utilisent la **pasteurisation alcaline à froid** (simple, économe en énergie et redoutablement efficace) :

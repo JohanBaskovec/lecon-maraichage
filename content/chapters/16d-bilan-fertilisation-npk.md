@@ -43,6 +43,8 @@ Quand le bilan montre un déficit ciblé (par exemple **−60 kg N/ha** sur des 
 | **Consoude fraîche (paillis/purin) ou Patentkali** | **0–0–30 + 10 MgO** *(Patentkali)* | Rapide (K soluble naturel) | Fruits charnus et sucrés (tomates, melons, courges) et racines (carottes, pommes de terre) **sans monter le pH** (contrairement à la cendre !). |
 | **Lithothamne / chaux magnésienne** | CaO + MgO + oligo-éléments | Progressive | **Uniquement sur sol acide (pH < 6,0)** confirmé par analyse de sol ! Jamais en sol calcaire. |
 
+{{figure:amendements-plumes-compost-cendres.webp|Planche 2 — Panorama des amendements organiques et minéraux autorisés en bio : compost mûr en pelle bois, plumes/corne broyée riches en azote, cendre tamisée, poudre de basalte et coquilles calcaires broyées.|Planche naturaliste aquarelle de cinq amendements organiques et minéraux disposés dans des bols en bois et céramique}}
+
 ## 3. Lire et utiliser son analyse de sol tous les 4 ans
 
 Faites réaliser une **analyse de sol agronomique complète** (pH eau, matière organique %, rapport C/N, CEC, `P₂O₅` Olsen, `K₂O`, `MgO`, `CaO` et calcaire actif — ~70 à 120 € en laboratoire agricole, voir [Chapitre 11.2](/cours/passer-au-micro-maraichage)) tous les **4 à 5 ans** :

@@ -45,6 +45,8 @@ En maraîchage pro, **un seul système ne peut pas tout faire** : on combine tou
 | **Cultures idéales** | **Toutes les Solanacées, Cucurbitacées, serres, cultures paillées** (garde le feuillage 100 % sec → zéro mildiou !) | **Levée des semis directs fins** (carotte, radis, mesclun, navet, mâche), faux-semis, lessivage hivernal sous serre |
 | **Point de vigilance** | Ne mouille pas uniformément toute la surface pour un semis de carottes en sol sableux | À couper dès que possible sur tomates/courgettes pour ne pas mouiller les feuilles ! |
 
+{{figure:filtre-tamis-regulateur-goutte.webp|Planche 2 — Détail d'un collecteur goutte-à-goutte basse pression en bord de planche : filtre à tamis 130 µm, régulateur de pression, vanne individuelle par ligne et gaines plates filant sous le paillage de paille.|Illustration technique aquarelle d'une tête d'irrigation goutte-à-goutte avec filtre à tamis et gaines sous paillis}}
+
 ## 4. Calculer sa durée exacte d'arrosage (ETP & tensiomètre)
 
 Fini le « je laisse tourner un peu au pif » ! Voici la formule pro exacte qui calcule votre **temps d'arrosage en minutes** :

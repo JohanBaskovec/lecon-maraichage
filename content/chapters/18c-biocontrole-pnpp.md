@@ -33,6 +33,8 @@ C'est l'arme la plus sous-estimée des jardiniers amateurs et la plus rentable d
 - **Maille 1,3 × 1,3 mm** : stoppe **mouche de la carotte**, **piéride du chou**, **noctuelles** et **punaises**, tout en laissant beaucoup mieux circuler l'air en été !
 - **Règle d'or de pose** : poser le filet **dès le jour du semis ou de la plantation** (avant la première ponte !) et **lester intégralement les bords** au sol (sacs de sable, terre, briques) — un seul interstice de 3 cm suffit aux mouches pour entrer et se retrouver enfermées avec vos légumes sans prédateurs ! *(Pour les cultures qui ont besoin des abeilles — courgettes, melons, concombres — retirez le filet dès la première fleur ouverte !)*
 
+{{figure:argile-kaolinite-pulverisateur-filet.webp|Planche 2 — Boîte à outils du biocontrôle physique et naturel : bol d'argile kaolinite blanche fine, pulvérisateur à main déposant un léger film protecteur sur jeunes courges, filet anti-insectes sur arceaux et coccinelle auxiliaire.|Illustration aquarelle des outils de biocontrôle : argile kaolinite, pulvérisateur en laiton, filet fin et coccinelle}}
+
 ## 4. Les micro-organismes ciblés et la vérité honnête sur cuivre & soufre
 
 ### A. *Bacillus thuringiensis* (Bt) — le sniper biologique des chenilles

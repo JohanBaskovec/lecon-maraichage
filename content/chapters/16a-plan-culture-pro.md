@@ -59,6 +59,8 @@ Voici les valeurs de terrain réalistes en maraîchage manuel bio-intensif (incl
 | **Tomates palissées (serre/dehors)** | 1 à 2 rangs | 2 à 3 plants/m | 120–150 j | 7 à 12 kg / m (jusqu'à 18 kg sous serre) |
 | **Poireaux d'hiver** | 3 rangs | 20–24 plants/m | 150–200 j | 2,5 à 3,5 kg / m |
 
+{{figure:rotation-planches-series-ete.webp|Planche 2 — Quatre planches permanentes standardisées de 80 cm en plein été : cultures hautes palissées au nord (tomates, haricots à rames), séries échelonnées de légumes-feuilles au centre et racines paillées au sud.|Vue aérienne naturaliste aquarelle de quatre planches permanentes standardisées en rotation estivale}}
+
 ## 5. Équilibrer un panier hebdomadaire (AMAP ou autonomie familiale)
 
 Que vous nourrissiez votre famille (1 panier/semaine) ou 40 adhérents d'AMAP, un panier réussi obéit à la **règle des 5 familles culinaires** chaque semaine :

@@ -57,6 +57,8 @@ Voici les dix cultures les plus fiables pour récolter de novembre à mars en Fr
 
 > **Le truc du paillage « anti-pioche » pour racines d'hiver :** une carotte ou un panais résiste très bien au gel dans le sol, mais si la terre gèle sur 10 cm en surface, impossible de les arracher sans casser la fourche ! Dès fin novembre, couvrez vos rangs de carottes, betteraves et panais d'un **matelas de 20 cm de feuilles mortes ou de paille sèche** maintenu par un filet : dessous, la terre reste meuble à +1 °C même quand il fait −8 °C dehors !
 
+{{figure:legumes-hiver-mache-epinard-tunnel.webp|Planche 2 — Planche d'hiver sous tunnel bas de voile d'hivernage entrouvert par matin givré : rosettes de mâche, épinards d'hiver, poireaux rustiques et claytone protégés du vent glacial sans chauffage.|Illustration aquarelle d'une planche potagère d'hiver avec mâche, épinards et poireaux sous tunnel bas givré}}
+
 ## 5. Conduite pratique d'août à février : l'enchaînement sans faute
 
 1. **Libérer les planches en juillet–août** : dès que les pommes de terre primeurs, l'ail, les oignons, les petits pois ou la première série de haricots sont récoltés, passez un coup léger de grelinette, apportez 1 à 2 cm de compost mûr et semez immédiatement vos séries d'hiver.

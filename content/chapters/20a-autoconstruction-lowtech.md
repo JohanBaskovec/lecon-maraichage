@@ -24,6 +24,8 @@ Récolter et préparer 40 paniers ou 20 kg de légumes par semaine plié en deux
 - **Ombrage obligatoire** : installez toujours votre poste de lavage **sous un auvent ou une tonnelle à l'ombre** : laver des laitues en plein soleil les fait faner en 15 minutes !
 - **L'essoreuse à salades de micro-ferme** : une simple machine à laver d'occasion propre dédiée *exclusivement* à la fonction essorage (sans lessive ni branchement d'eau, tambour nettoyé + panier en filet alimentaire dedans) sèche 8 kg de mesclun en 45 secondes sans aucune meurtrissure — multipliant sa conservation par **3** !
 
+{{figure:tunnel-chenille-arceaux-table-lavage.webp|Planche 2 — Deux chantiers d'autoconstruction low-tech accessibles en un week-end : chenille maraîchère en arceaux souples haubanés sur planches permanentes et table de lavage ergonomique en bois à plateau grillagé.|Illustration aquarelle d'un tunnel chenille autoconstruit et d'une table de lavage maraîchère grillagée}}
+
 ## 3. La chambre froide basse consommation (système type CoolBot)
 
 En maraîchage, garder ses légumes feuilles, radis, carottes et haricots verts à **3–4 °C** et **90–95 % d'humidité relative** dès l'heure suivant la récolte divise par 5 les pertes et permet de récolter calmement la veille du marché. Mais un groupe frigorifique professionnel neuf coûte 5 000 à 9 000 € et consomme énormément.

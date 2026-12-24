@@ -36,6 +36,8 @@ Un buisson de chou qui pousse **tout seul toute l'année**, ne fait presque jama
 
 {{figure:legumes-perpetuels-insolites.webp|Planche 1 — Panorama des légumes perpétuels et insolites à haut rendement : asperges vertes en touffe, artichaut sculptural, patate douce à tubercules orangés, topinambour rustique, chou perpétuel Daubenton, poireaux perpétuels en gerbe et chayotte (christophine).|Illustration aquarelle rassemblant asperge, artichaut, patate douce, topinambour, chou Daubenton, poireau perpétuel et chayotte}}
 
+{{figure:poireau-perpetuel-chou-daubenton-crosne.webp|Planche 2 — Quatre légumes perpétuels fiables pour 5 à 15 ans de récoltes sans ressemer : poireau perpétuel en touffe, chou perpétuel Daubenton ramifié, tubercules nacrés de crosnes du Japon et rhubarbe.|Planche botanique aquarelle de quatre légumes perpétuels : poireau perpétuel, chou Daubenton, crosnes et rhubarbe}}
+
 ## 3. Les champions caloriques & insolites (patate douce, topinambour, yacon, chayotte)
 
 | Culture | Multiplication & implantation | Rendement / m² | Atout majeur & garde |

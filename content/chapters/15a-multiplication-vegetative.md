@@ -34,11 +34,13 @@ Chaque famille végétale a sa fenêtre biologique optimale :
 
 > **L'hormone de bouturage naturelle maison — l'eau de saule :** les jeunes rameaux de saule (*Salix*) contiennent naturellement de l'acide indole-butyrique (auxine d'enracinement) et de l'acide salicylique (défense contre les pourritures). Hachez quelques jeunes rameaux verts de saule, laissez-les macérer 48 h dans de l'eau de pluie, et trempez la base de vos boutures 2 heures dans cette infusion avant plantation !
 
+{{figure:boutures-romarin-cassis-sable.webp|Planche 1 — Atelier de bouturage et division sur l'établi : boutures semi-aoûtées de romarin et de cassis en pot de sable-compost humide, cloche en verre à l'étouffée, sécateur propre et touffe de ciboulette divisée.|Illustration aquarelle d'un établi de bouturage avec romarin, cassis, cloche en verre, sécateur et ciboulette divisée}}
+
 ## 3. Le marcottage : 100 % de réussite sans jamais couper le cordon
 
 Lorsque vous voulez multiplier un arbuste capricieux (noisetier, myrtillier, figuier, groseillier, mûre, vigne, romarin rampant ou fraisiers via leurs stolons), le **marcottage** est la méthode la plus sûre qui existe :
 
-{{figure:bouturage-marcottage-division.webp|Planche 1 — Les trois grandes voies de multiplication végétative : à gauche, bouturage de romarin et cassis sous cloche en verre ; au centre, marcottage par couchage d'un rameau de cassissier maintenu en terre par un crochet en bois jusqu'à enracinement ; à droite, division nette d'une touffe de ciboulette et de rhubarbe.|Illustration aquarelle montrant bouturage sous cloche, marcottage en coupe de sol et division de touffes de ciboulette et rhubarbe}}
+{{figure:bouturage-marcottage-division.webp|Planche 2 — Les trois grandes voies de multiplication végétative : à gauche, bouturage de romarin et cassis sous cloche en verre ; au centre, marcottage par couchage d'un rameau de cassissier maintenu en terre par un crochet en bois jusqu'à enracinement ; à droite, division nette d'une touffe de ciboulette et de rhubarbe.|Illustration aquarelle montrant bouturage sous cloche, marcottage en coupe de sol et division de touffes de ciboulette et rhubarbe}}
 
 1. Choisissez une branche basse et souple de l'année sur le pied mère (au printemps ou en fin d'été).
 2. Effeuillez la partie centrale qui touchera le sol et pratiquez une **légère blessure (grattage d'écorce ou petite encoche en biais sur un tiers du diamètre)** sur la face inférieure pour bloquer la descente d'auxine.

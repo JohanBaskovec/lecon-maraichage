@@ -40,6 +40,8 @@ Chaque contenant possède un rôle précis en pépinière (voir aussi [Chapitre 
 | **Plaques alvéolées rigides (77, 104 ou 150 trous, rainurées)** | Gain de place énorme (150 plants sur 30 × 50 cm !), manutention éclair, alvéoles à parois striées verticalement guidant les racines vers le bas. | Volume de terreau réduit : ne jamais laisser traîner le plant plus de 4–5 semaines sinon il jaunit (faim d'azote) et s'enroule. | Séries rapides de salades, choux, oignons en mini-mottes, semis de tomates avant repiquage. |
 | **Godets carrés profonds (7 × 7 ou 9 × 9 cm, anti-chignon)** | Grand volume de réserve (400–600 mL) permettant d'élever un plant robuste pendant 6–8 semaines jusqu'aux saints de glace. | Évitez les godets ronds à parois lisses trop petits où la racine tourne en spirale (**chignon racinaire** qui étrangle le plant même après plantation !). | Tomates, aubergines, poivrons, courges, melons, concombres, plants greffés. |
 
+{{figure:table-chauffante-plaques-alveolees.webp|Planche 2 — Banc de pépinière sur lit de sable chauffé par câble thermostaté : plaques alvéolées homogènes de jeunes plants trapus sous rampe LED horticole suspendue et thermomètre de contrôle.|Illustration aquarelle d'une table de pépinière chauffante garnie de plaques alvéolées sous rampe LED}}
+
 ## 4. Substrat, arrosage par sub-irrigation et fertigation douce
 
 - **Deux terreaux distincts** : utilisez un **terreau de semis fin et pauvre** (faible conductivité électrique — peu de sels minéraux — pour ne pas brûler les toutes premières radicelles par [osmose](/bases-sciences)) pour la germination, puis un **terreau de rempotage plus riche** (avec 20–30 % de compost mûr tamisé ou lombricompost) dès le passage en godet.

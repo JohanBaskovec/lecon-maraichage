@@ -26,6 +26,8 @@ Laver 30 kg de légumes racines et de salades consomme 80 à 150 litres d'eau pa
 
 {{figure:pompage-solaire-phytopurification.webp|Planche 1 — Boucle d'eau autonome au jardin : citerne enterrée, panneau solaire alimentant une pompe 12 V vers un réservoir bois surélevé, table de lavage s'écoulant vers un bassin filtrant planté d'iris jaunes, roseaux et menthe aquatique avant de rejoindre la mare.|Illustration aquarelle d'une boucle d'eau hors-réseau avec pompage solaire, château d'eau et bassin de phytoépuration}}
 
+{{figure:cuve-pluie-filtre-phytoepuration.webp|Planche 2 — Cycle autonome de l'eau à la ferme : récupérateur d'eau de toiture filtré sur cuve surélevée, panneau solaire alimentant une petite pompe, et bassin planté de phytoépuration à iris et roseaux filtrant les eaux de lavage.|Illustration aquarelle d'un système autonome de récupération d'eau de pluie, pompage solaire et bassin de phytoépuration}}
+
 ## 3. Réduire le plastique au maraîchage : une feuille de route lucide (sans dogmatisme)
 
 Le maraîchage bio moderne utilise souvent beaucoup de plastiques : bâches de serre, toiles tissées, paillages plastiques jetables, plaques alvéolées fines, gaines goutte-à-goutte, ficelles polypropylène. Comment réduire de **70 à 85 %** son empreinte plastique **sans s'épuiser ni perdre sa rentabilité** ? En classant les plastiques en trois catégories rationnelles :

@@ -25,6 +25,8 @@ Au-delà de 68–70 °C, même les bactéries thermophiles bénéfiques meurent,
 
 {{figure:bokashi-lombricompost-brf.webp|Planche 1 — Trois filières complémentaires au tas classique : le lombricomposteur à étages habité par les vers rouges Eisenia, le seau hermétique bokashi à robinet pour la lactofermentation des restes de cuisine, et le BRF de feuillus colonisé en surface par le mycélium blanc des champignons forestiers.|Illustration aquarelle comparant un lombricomposteur en coupe, un seau bokashi et une coupe de sol sous BRF mycorhizé}}
 
+{{figure:compost-berkeley-retournement-fourche.webp|Planche 2 — Trois bacs en bois de compostage à chaud méthode Berkeley : tas actif fumant avec thermomètre à sonde et fourche à gauche, compost en maturation au centre, et compost mûr noir prêt à tamiser à droite.|Illustration naturaliste aquarelle de trois bacs en bois de compostage Berkeley avec thermomètre, fourche, tamis et compost mûr}}
+
 ## 2. Le lombricompostage : l'or noir en appartement ou au garage
 
 Contrairement aux vers de terre *anéciques* du jardin (qui creusent des galeries verticales profondes et meurent dans un bac fermé), le lombricompostage utilise des **vers épigés de litière** — principalement *Eisenia fetida* ou *Eisenia andrei* — capables de consommer chaque jour **la moitié de leur poids en matière organique pré-digérée** !

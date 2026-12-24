@@ -34,6 +34,8 @@ C'est la méthode professionnelle la plus rapide, la plus propre et la plus fiab
 
 {{figure:atelier-greffage-confinement.webp|Planche 1 — Poste de greffage maraîcher : deux plants de tomates de même diamètre prêts à greffer, lame de rasoir neuve, coupelle de pinces en silicone, brumisateur en verre et mini-enceinte de cicatrisation garnie de buée douce sur lit de sable humide.|Illustration aquarelle d'un établi de greffage potager avec pinces silicone et enceinte de cicatrisation}}
 
+{{figure:greffe-biseau-clip-silicone-main.webp|Planche 2 — Les trois temps du greffage en biseau japonais (*tube grafting*) : coupe nette à 45° à la lame de rasoir sur tige de même diamètre, assemblage bord à bord du greffon sur le porte-greffe, et maintien par clip silicone avant mise en confinement.|Planche botanique aquarelle en trois gestes du greffage de tomate en biseau au clip silicone}}
+
 ## 4. L'enceinte de cicatrisation : les 7 jours qui décident de tout
 
 La réussite du greffage ne se joue pas tant au couteau que dans **la gestion millimétrée de l'humidité, de la lumière et de la température pendant 7 jours** ! Une simple caisse plastique translucide (ou châssis en bois garni d'un film polyéthylène posé sur un lit de 2 cm de sable/serviette humide) suffit.

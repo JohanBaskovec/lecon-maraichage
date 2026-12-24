@@ -17,6 +17,8 @@ Une graine de carotte pèse à peine 1 milligramme, met **14 à 21 jours** à le
 Pour le panais, achetez impérativement des semences de l'année (la faculté germinative s'effondre dès 12–18 mois) et semez 1 graine de radis tous les 15 cm dans le même sillon : les radis sortent en 4 jours, cassent la croûte de surface, matérialisent le rang pour sarcler entre les lignes, et sont mangés avant que le panais ne prenne sa place !
 :::
 
+{{figure:carottes-panais-recolte-terre-meuble.webp|Planche 1 — L'importance d'une terre profonde et meuble pour les légumes-racines : carottes nantaises bien droites, panais coniques et oignons dorés et rouges en surface, contrastant avec une carotte fourchue bloquée par un caillou.|Coupe naturaliste aquarelle de carottes, panais et oignons en terre meuble avec une carotte fourchue sur caillou}}
+
 ## 2. Le poireau : faut-il vraiment « habiller » les plants ? Que disent les essais ?
 
 La tradition jardinière enseigne depuis un siècle « d'habiller » les plants de poireaux avant repiquage — c'est-à-dire de couper un tiers des feuilles et de raccourcir les racines à 1–2 cm. Qu'en disent les **essais agronomiques comparatifs (ITAB, GRAB, stations maraîchères)** ?
@@ -25,7 +27,7 @@ La tradition jardinière enseigne depuis un siècle « d'habiller » les plants 
 - **Le vrai geste pro** : contentez-vous de **rafraîchir uniquement les pointes de racines trop longues (> 6–8 cm)** juste pour éviter qu'elles ne se replient vers le haut dans le trou du plantoir (gardez **80 % du chevelu racinaire intact**), et ne coupez que le bout des feuilles qui traîneraient par terre !
 - **L'astuce anti-ver du poireau (teigne / mineuse) au repiquage** : faites tremper vos plants 15 minutes dans de l'eau fraîche avant repiquage, plantez-les au fond d'un **sillon profond de 12 à 15 cm** sans tasser de terre dans le cœur, bornez au pied par un arrosage au goulot (qui colle la terre aux racines), et **posez immédiatement un filet maille 0,8 mm sur arceaux** jusqu'en novembre.
 
-{{figure:poireau-oignon-curing.webp|Planche 1 — Maîtrise des Alliacées : à gauche, coupe d'un rang de poireaux repiqués au fond d'un sillon de 15 cm puis buttés progressivement pour blanchir un long fût ; à droite, séchage ventilé (curing) d'oignons jaunes et d'échalotes sur claie en bois à l'ombre.|Illustration aquarelle de poireaux buttés en sillon profond et d'oignons et échalotes séchant sur une claie à l'ombre}}
+{{figure:poireau-oignon-curing.webp|Planche 2 — Maîtrise des Alliacées : à gauche, coupe d'un rang de poireaux repiqués au fond d'un sillon de 15 cm puis buttés progressivement pour blanchir un long fût ; à droite, séchage ventilé (curing) d'oignons jaunes et d'échalotes sur claie en bois à l'ombre.|Illustration aquarelle de poireaux buttés en sillon profond et d'oignons et échalotes séchant sur une claie à l'ombre}}
 
 ## 3. Oignon, échalote et ail : photopériode, vernalisation et « curing »
 

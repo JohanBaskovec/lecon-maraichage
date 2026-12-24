@@ -46,6 +46,8 @@ En saison courte, la **précocité génétique** (nombre de jours entre plantati
 | **Haricot** | *Contender*, *Oxinel*, *Roi des Beurres* (55–60 j) | Semer en godet de 3–4 graines fin mai puis repiquer en sol ≥ 14 °C pour éviter la pourriture en terre froide. |
 | **Légumes d'hiver et mi-saison** | **Chou kale**, **panais**, **poireau bleu de Solaise**, **épinard Géant d'Hiver**, **mâche**, **claytone de Cuba**, **navet boule d'or**, **poireau perpétuel**, **topinambour**, **chou de Bruxelles** | Adorent l'altitude ! Le gel transforme une partie de leur **amidon en sucres solubles** (antigel naturel — voir [Chapitre 13.2](/cours/maraichage-hiver-persephone)), les rendant encore plus doux après les premières gelées ! |
 
+{{figure:muret-pierre-chassis-montagne.webp|Planche 2 — Microclimat d'altitude en terrasse : murets de pierre sèche emmagasinant la chaleur solaire du jour pour la restituer la nuit, et châssis vitré en bois entrouvert protégeant les primeurs de printemps.|Illustration aquarelle d'un potager de montagne en terrasses de pierre sèche avec châssis froid vitré}}
+
 ## 4. Aménager la pente sans se casser le dos ni perdre la terre
 
 Si votre terrain dépasse **8 à 10 % de pente** :

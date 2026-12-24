@@ -446,11 +446,26 @@ impl CourseCatalog {
         let mut referenced_images = HashSet::new();
         let mut chapter_raw_markdowns: Vec<(String, String)> = Vec::new();
         referenced_images.insert("hero-potager.webp".to_string());
-        referenced_images.insert("schema-bases-chimie-ions.webp".to_string());
-        referenced_images.insert("schema-bases-physique-eau.webp".to_string());
-        referenced_images.insert("schema-unites-jardinier.webp".to_string());
-        referenced_images.insert("schema-dix-gestes-semis.webp".to_string());
-        referenced_images.insert("schema-dix-gestes-entretien.webp".to_string());
+        for img in [
+            "science-ions-charges.webp",
+            "science-echelle-ph.webp",
+            "science-humus-compost.webp",
+            "science-roche-silice.webp",
+            "science-molecules-plante.webp",
+            "science-capillarite-osmose.webp",
+            "schema-unites-jardinier.webp",
+            "geste-semer-trois-modes.webp",
+            "geste-plomber-capillarite.webp",
+            "geste-eclaircir-ciseaux.webp",
+            "geste-repiquer-profondeur.webp",
+            "geste-sarcler-vs-biner.webp",
+            "geste-butter-butte.webp",
+            "geste-pincer-gourmand.webp",
+            "geste-terreau-semis-vs-universel.webp",
+            "geste-demarrer-petit-planches.webp",
+        ] {
+            referenced_images.insert(img.to_string());
+        }
 
         for m in manifest.modules {
             let mut ch_summaries = Vec::new();

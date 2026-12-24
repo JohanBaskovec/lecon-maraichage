@@ -41,6 +41,8 @@ La force immense du maraîchage manuel bio-intensif est son **très faible endet
 4. **Restaurants locaux / épiceries bio indépendantes** : commandes groupées rapides sur quelques produits phares (mesclun, tomates anciennes, herbes, légumes primeurs) — idéal en complément pour écouler les pics d'été !
 - **Le duo gagnant de la majorité des micro-fermes** : **60 % paniers/vente à la ferme** (socle stable prévisible) + **40 % marché ou restaurants** (souplesse et trésorerie haute marge).
 
+{{figure:etal-marche-paniers-saison.webp|Planche 2 — Valorisation directe en circuit court : étal coloré de micro-ferme garni de bottes de carottes et radis lavés, laitues croquantes, aubergines, tomates anciennes, tresses d'ail et paniers d'osier.|Illustration naturaliste aquarelle d'un étal de marché paysan bio garni de caisses et paniers de légumes frais}}
+
 ## 5. Parcours d'installation en France & les 5 pièges du burn-out
 
 ### Sécuriser son installation étape par étape

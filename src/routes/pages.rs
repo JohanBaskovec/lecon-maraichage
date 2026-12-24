@@ -297,8 +297,12 @@ struct BasesSciencesTemplate<'a> {
     assets: AssetLinks,
     active_nav: &'a str,
     user: Option<User>,
-    chimie_img_url: String,
-    physique_img_url: String,
+    ions_img_url: String,
+    ph_img_url: String,
+    humus_img_url: String,
+    roche_img_url: String,
+    molecules_img_url: String,
+    capillarite_img_url: String,
     unites_img_url: String,
 }
 
@@ -313,9 +317,16 @@ struct PremiersGestesTemplate<'a> {
     assets: AssetLinks,
     active_nav: &'a str,
     user: Option<User>,
-    gestes_semis_img_url: String,
-    gestes_entretien_img_url: String,
+    semer_img_url: String,
+    plomber_img_url: String,
+    eclaircir_img_url: String,
+    repiquer_img_url: String,
     boule_img_url: String,
+    sarcler_img_url: String,
+    butter_img_url: String,
+    pincer_img_url: String,
+    terreau_img_url: String,
+    demarrer_img_url: String,
 }
 
 #[derive(Template)]
@@ -840,18 +851,22 @@ pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Re
     let canonical_url = abs_url(&state.config.site_origin, "/bases-sciences");
     render_template(BasesSciencesTemplate {
         page_title: "Bases de physique-chimie du jardinier — L'Atelier du Sol Vivant",
-        meta_description: "Rappel illustré et accessible sans prérequis : atomes, ions, cations, anions, pH, humus, compost, silice, métaux lourds, glucose, amidon, cellulose, capillarité, osmose, pression en bars et conversions concrètes du jardinier.",
+        meta_description: "Rappel illustré et accessible sans prérequis : une planche dédiée par concept (ions, pH, humus, roche-mère, molécules végétales, capillarité/osmose et conversions concrètes du jardinier).",
         canonical_url,
         og_image: abs_url(
             &state.config.site_origin,
-            "/static/img/schema-bases-chimie-ions.webp",
+            "/static/img/science-ions-charges.webp",
         ),
         json_ld: String::new(),
         assets: AssetLinks::current(),
         active_nav: "sciences",
         user,
-        chimie_img_url: asset_url("img/schema-bases-chimie-ions.webp"),
-        physique_img_url: asset_url("img/schema-bases-physique-eau.webp"),
+        ions_img_url: asset_url("img/science-ions-charges.webp"),
+        ph_img_url: asset_url("img/science-echelle-ph.webp"),
+        humus_img_url: asset_url("img/science-humus-compost.webp"),
+        roche_img_url: asset_url("img/science-roche-silice.webp"),
+        molecules_img_url: asset_url("img/science-molecules-plante.webp"),
+        capillarite_img_url: asset_url("img/science-capillarite-osmose.webp"),
         unites_img_url: asset_url("img/schema-unites-jardinier.webp"),
     })
 }
@@ -861,19 +876,26 @@ pub async fn premiers_gestes(State(state): State<AppState>, jar: CookieJar) -> R
     let canonical_url = abs_url(&state.config.site_origin, "/premiers-gestes");
     render_template(PremiersGestesTemplate {
         page_title: "Les 10 gestes fondamentaux & Guide d'achat Jour 1 — L'Atelier du Sol Vivant",
-        meta_description: "Guide illustré sans prérequis pour débuter son potager bio : semer, plomber, éclaircir, repiquer, tester un sol ressuyé, sarcler, butter, pincer, éviter les pièges en jardinerie et choisir un budget réaliste.",
+        meta_description: "Guide illustré sans prérequis pour débuter son potager bio : 10 planches dédiées (semer, plomber, éclaircir, repiquer, sol ressuyé, sarcler, butter, pincer, terreau, démarrer petit), pièges de jardinerie et budgets Année 1.",
         canonical_url,
         og_image: abs_url(
             &state.config.site_origin,
-            "/static/img/schema-dix-gestes-semis.webp",
+            "/static/img/geste-semer-trois-modes.webp",
         ),
         json_ld: String::new(),
         assets: AssetLinks::current(),
         active_nav: "gestes",
         user,
-        gestes_semis_img_url: asset_url("img/schema-dix-gestes-semis.webp"),
-        gestes_entretien_img_url: asset_url("img/schema-dix-gestes-entretien.webp"),
+        semer_img_url: asset_url("img/geste-semer-trois-modes.webp"),
+        plomber_img_url: asset_url("img/geste-plomber-capillarite.webp"),
+        eclaircir_img_url: asset_url("img/geste-eclaircir-ciseaux.webp"),
+        repiquer_img_url: asset_url("img/geste-repiquer-profondeur.webp"),
         boule_img_url: asset_url("img/test-boule-sol-ressuye.webp"),
+        sarcler_img_url: asset_url("img/geste-sarcler-vs-biner.webp"),
+        butter_img_url: asset_url("img/geste-butter-butte.webp"),
+        pincer_img_url: asset_url("img/geste-pincer-gourmand.webp"),
+        terreau_img_url: asset_url("img/geste-terreau-semis-vs-universel.webp"),
+        demarrer_img_url: asset_url("img/geste-demarrer-petit-planches.webp"),
     })
 }
 
