@@ -628,7 +628,7 @@ function initChapterReadingUX() {
 
 function initLightbox() {
   const figures = document.querySelectorAll(
-    ".plate-figure img, .concept-plate img, .diagram-figure svg.edu-svg, .crop-card-thumb img, .diag-card-thumb img"
+    ".plate-figure img, .concept-plate img, .diagram-figure svg.edu-svg, .crop-card-thumb img, .diag-card-thumb img, .glossary-card-thumb img"
   );
   if (figures.length === 0) return;
 
@@ -665,7 +665,9 @@ function initLightbox() {
   function openWith(el) {
     lastFocused = document.activeElement;
     const figure = el.closest("figure");
-    const captionText = figure?.querySelector("figcaption")?.textContent?.trim() || "";
+    const captionText =
+      figure?.querySelector("figcaption")?.textContent?.trim() ||
+      (el.tagName.toLowerCase() === "img" ? (el.alt || "").trim() : "");
     stage.innerHTML = "";
 
     if (el.tagName.toLowerCase() === "img") {

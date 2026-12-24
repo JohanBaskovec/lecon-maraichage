@@ -576,6 +576,19 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(gloss.contains("id=\"terme-azote\""));
     assert!(gloss.contains("id=\"terme-limace\""));
     assert!(gloss.contains("id=\"terme-repiquage\""));
+    assert!(gloss.contains("class=\"glossary-card-thumb\""));
+    assert!(gloss.contains("/static/img/glossaire-limace.webp?v="));
+    assert!(gloss.contains("/static/img/glossaire-tensiometre.webp?v="));
+    assert!(gloss.contains("/static/img/glossaire-stolon-drageon.webp?v="));
+    let illustrated_glossary_count = catalog
+        .glossary
+        .iter()
+        .filter(|g| !g.image_url.is_empty())
+        .count();
+    assert!(
+        illustrated_glossary_count >= 150,
+        "expected >= 150 illustrated glossary terms, found {illustrated_glossary_count}"
+    );
 
     // Crops directory (/legumes) with 48 crops & fingerprinted thumbnails
     let res = app
@@ -919,9 +932,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (271 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (295 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 271, "expected 271 botanical WebP plates");
+    assert_eq!(all_webps.len(), 295, "expected 295 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

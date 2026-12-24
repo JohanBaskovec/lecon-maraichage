@@ -257,6 +257,7 @@ export function initInlineGlossaryTooltips() {
       <strong id="gp-pop-term"></strong>
       <button type="button" class="glossary-popover-close" aria-label="Fermer la définition">✕</button>
     </div>
+    <img id="gp-pop-img" class="glossary-popover-thumb" alt="" loading="lazy" decoding="async" hidden>
     <p id="gp-pop-def"></p>
     <div class="glossary-popover-links">
       <a id="gp-pop-glossary-link" href="/glossaire">Voir dans le glossaire →</a>
@@ -266,6 +267,7 @@ export function initInlineGlossaryTooltips() {
   document.body.appendChild(popover);
 
   const termEl = popover.querySelector("#gp-pop-term");
+  const imgEl = popover.querySelector("#gp-pop-img");
   const defEl = popover.querySelector("#gp-pop-def");
   const linkEl = popover.querySelector("#gp-pop-glossary-link");
   const chLinkEl = popover.querySelector("#gp-pop-chapter-link");
@@ -291,7 +293,18 @@ export function initInlineGlossaryTooltips() {
     openScrollY = window.scrollY;
     btn.setAttribute("aria-expanded", "true");
 
-    termEl.textContent = btn.dataset.glossaryTerm || btn.textContent;
+    const termLabel = btn.dataset.glossaryTerm || btn.textContent;
+    termEl.textContent = termLabel;
+    const imgSrc = btn.dataset.glossaryImg || "";
+    if (imgSrc) {
+      imgEl.src = imgSrc;
+      imgEl.alt = termLabel;
+      imgEl.hidden = false;
+    } else {
+      imgEl.hidden = true;
+      imgEl.removeAttribute("src");
+      imgEl.alt = "";
+    }
     defEl.textContent = btn.dataset.glossaryDef || "";
     linkEl.href = `/glossaire#terme-${encodeURIComponent(btn.dataset.glossarySlug || "")}`;
 

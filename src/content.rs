@@ -76,6 +76,10 @@ pub struct GlossaryEntry {
     pub chapter_number: String,
     pub chapter_slug: String,
     #[serde(default)]
+    pub image: String,
+    #[serde(default)]
+    pub image_url: String,
+    #[serde(default)]
     pub aliases: Vec<String>,
 }
 
@@ -402,7 +406,7 @@ impl CourseCatalog {
             .ok_or("content/glossary.toml introuvable")?;
         let glossary_manifest: GlossaryManifest = toml::from_str(raw_glossary)
             .map_err(|e| format!("Erreur de parsing dans content/glossary.toml: {e}"))?;
-        let glossary = glossary_manifest.entries;
+        let mut glossary = glossary_manifest.entries;
 
         let raw_crops = CONTENT_DIR
             .get_file("crops.toml")
@@ -465,6 +469,21 @@ impl CourseCatalog {
             "geste-demarrer-petit-planches.webp",
         ] {
             referenced_images.insert(img.to_string());
+        }
+
+        // Resolve and validate glossary images before chapter rendering so inline tooltips inherit fingerprinted URLs.
+        for g in &mut glossary {
+            if !g.image.is_empty() {
+                let img_path = format!("img/{}", g.image);
+                if !asset_exists(&img_path) {
+                    return Err(format!(
+                        "Illustration introuvable pour le terme glossaire '{}' : static/{img_path}",
+                        g.term
+                    ));
+                }
+                g.image_url = asset_url(&img_path);
+                referenced_images.insert(g.image.clone());
+            }
         }
 
         for m in manifest.modules {
@@ -1577,13 +1596,19 @@ fn replace_glossary_in_text<'a>(
             if before_ok && after_ok {
                 annotated_slugs.insert(entry.slug.as_str());
                 let matched = &text[start..end];
+                let img_attr = if entry.image_url.is_empty() {
+                    String::new()
+                } else {
+                    format!(" data-glossary-img=\"{}\"", escape_html(&entry.image_url))
+                };
                 let btn = format!(
-                    "<button type=\"button\" class=\"glossary-inline-term\" data-glossary-slug=\"{}\" data-glossary-term=\"{}\" data-glossary-def=\"{}\" data-glossary-chapter=\"{}\" data-glossary-ch-num=\"{}\">{}</button>",
+                    "<button type=\"button\" class=\"glossary-inline-term\" data-glossary-slug=\"{}\" data-glossary-term=\"{}\" data-glossary-def=\"{}\" data-glossary-chapter=\"{}\" data-glossary-ch-num=\"{}\"{}>{}</button>",
                     escape_html(&entry.slug),
                     escape_html(&entry.term),
                     escape_html(&entry.definition),
                     escape_html(&entry.chapter_slug),
                     escape_html(&entry.chapter_number),
+                    img_attr,
                     matched
                 );
                 let mut result = String::with_capacity(text.len() + btn.len());
@@ -1632,6 +1657,8 @@ mod tests {
                 definition: "Association symbiotique champignon-racine.".into(),
                 chapter_number: "1.1".into(),
                 chapter_slug: "le-sol-vivant".into(),
+                image: "reseau-mycorhizes.webp".into(),
+                image_url: "/static/img/reseau-mycorhizes.webp?v=test".into(),
                 aliases: vec![],
             },
             GlossaryEntry {
@@ -1642,11 +1669,14 @@ mod tests {
                 definition: "Mesure l'acidité du sol de 0 à 14.".into(),
                 chapter_number: "1.1".into(),
                 chapter_slug: "le-sol-vivant".into(),
+                image: String::new(),
+                image_url: String::new(),
                 aliases: vec!["pH".into()],
             },
         ];
         let html = "<p>Les mycorhizes aident la plante quand le pH est neutre (pas le philo).</p>";
         let out = annotate_inline_glossary(html, "le-sol-vivant", &glossary);
+        assert!(out.contains("data-glossary-img=\"/static/img/reseau-mycorhizes.webp?v=test\""));
         assert!(out.contains(">mycorhizes</button>"));
         assert!(out.contains(">pH</button>"));
         assert!(out.contains("(pas le philo)"));

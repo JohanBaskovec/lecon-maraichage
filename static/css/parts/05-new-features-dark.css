@@ -192,9 +192,10 @@ html[data-font-scale="large"] {
   margin: 0;
 }
 
-/* ---------- Crop & Diagnostic Botanical Thumbnails ---------- */
+/* ---------- Crop, Diagnostic & Glossary Botanical Thumbnails ---------- */
 .crop-card-thumb,
-.diag-card-thumb {
+.diag-card-thumb,
+.glossary-card-thumb {
   margin: -0.25rem -0.25rem 0.85rem;
   border-radius: var(--radius-sm);
   overflow: hidden;
@@ -203,12 +204,43 @@ html[data-font-scale="large"] {
   aspect-ratio: 16 / 9;
 }
 
+.glossary-card-thumb {
+  margin: -0.15rem -0.15rem 0.45rem;
+}
+
 .crop-card-thumb img,
-.diag-card-thumb img {
+.diag-card-thumb img,
+.glossary-card-thumb img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+.glossary-popover-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 150px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin: 0.45rem 0 0.55rem;
+  background: #faf7f0;
+  border: 1px solid var(--rule);
+}
+
+.glossary-popover-thumb[hidden] {
+  display: none;
+}
+
+html[data-theme="dark"] .glossary-card-thumb,
+html[data-theme="dark"] .glossary-popover-thumb {
+  background: #f3eee2;
+}
+
+html[data-theme="dark"] .glossary-card-thumb img,
+html[data-theme="dark"] .glossary-popover-thumb {
+  filter: brightness(0.95) contrast(1.02);
 }
 
 .diag-quick-check {

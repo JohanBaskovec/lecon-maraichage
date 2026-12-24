@@ -2,7 +2,7 @@
 
 Cours encyclopédique de maraîchage biologique à la main, pensé pour accompagner un lecteur **de débutant absolu jusqu'au maraîcher bio-intensif autonome**, sans aucune machine lourde.
 
-Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **57 chapitres Markdown (20 modules)**, les **57 contrôles de connaissances TOML (285 questions)**, les **60 planches didactiques aquarelles annotées**, les **57 ateliers/calculateurs JavaScript interactifs** (dont le simulateur `/defi`, le plan parcellaire rotatif sur 4 ans et le **Grand Examen Final `/examen`** avec diplôme A4 imprimable) et les **271 planches illustrées WebP** (`rust-embed`, au moins 3 illustrations par chapitre sur l'ensemble des 57 chapitres), avec base SQLite intégrée (`rusqlite`).
+Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **57 chapitres Markdown (20 modules)**, les **57 contrôles de connaissances TOML (285 questions)**, les **60 planches didactiques aquarelles annotées**, les **57 ateliers/calculateurs JavaScript interactifs** (dont le simulateur `/defi`, le plan parcellaire rotatif sur 4 ans et le **Grand Examen Final `/examen`** avec diplôme A4 imprimable) et les **295 planches illustrées WebP** (`rust-embed`, au moins 3 illustrations par chapitre sur l'ensemble des 57 chapitres + 24 planches dédiées au glossaire), avec base SQLite intégrée (`rusqlite`).
 
 ## Lancer en local
 
@@ -32,7 +32,7 @@ node --test tests/js/agronomy.test.mjs
 ## Structure du contenu
 
 - `content/course.toml` : plan complet des **20 modules**, **57 chapitres** (`published = true`), **57 missions terrain (15 min)** et **57 ateliers/calculateurs** (`script`), guidés depuis l'accueil par un **sélecteur d'itinéraire en 3 profils** (*Balcon & bacs*, *Premier jardin 15–50 m²*, *Autonomie & micro-ferme*).
-- `content/glossary.toml` : glossaire scientifique de **226 termes** filtrables sur 4 catégories canoniques (alimente `/glossaire` et les infobulles en ligne avec gestion des pluriels et acronymes scientifiques).
+- `content/glossary.toml` : glossaire scientifique de **226 termes** (**179 illustrés** d'aquarelles botaniques avec zoom plein écran, filtrables sur 4 catégories canoniques ; alimente `/glossaire` et les infobulles illustrées en ligne avec gestion des pluriels et acronymes scientifiques).
 - `content/crops.toml` : répertoire des **48 légumes, vivaces, aromatiques et petits fruits** avec portraits botaniques dédiés (`/legumes`) et des 4 zones climatiques (décalages printemps et automne séparés).
 - `content/diagnostics.toml` : assistant SOS Potager et **40 fiches illustrées** (`/diagnostic`).
 - `content/sheets.toml` : **12 fiches mémo A4 imprimables** (impression globale ou fiche individuelle) sur `/fiches`.
