@@ -81,3 +81,77 @@ rows = [
 ]
 tip_label = "Sécurité semences"
 tip = "Récoltez vos propres graines reproductibles sur tomates, haricots, pois et laitues ; achetez toujours des graines certifiées pour les courges et courgettes (risque de cucurbitacine toxique)."
+
+[[sheets]]
+number = 7
+id = "fiche-7"
+title = "Aléas météo, cuve d'eau de pluie & longévité des graines"
+search_summary = "Canicule, gelée tardive, grêle, récupération d'eau de pluie, durée germinative, test essuie-tout"
+kind = "table"
+columns = ["Situation / Repère", "Geste ou formule clé", "À retenir absolument"]
+rows = [
+  ["Canicule (> 34 °C)", "Voile d'ombrage 30–50 % sur arceaux + paillis 10 cm", "Au-delà de 35 °C, le pollen de tomate devient stérile"],
+  ["Gelée tardive annoncée", "Double P17 sur arceaux dès 18 h, bords bien lestés", "Ne jamais toucher ni récolter un feuillage encore gelé !"],
+  ["Après un orage de grêle", "Attendre 24–48 h au soleil, couper tiges nettes, zéro azote", "Conserver les feuilles trouées encore vertes (photosynthèse)"],
+  ["Cuve d'eau de pluie", "Volume (L) = Toiture (m²) × Pluie (mm) × 0,85", "Cuve opaque, filtre crapaudine et moustiquaire anti-moustiques"],
+  ["Graines courtes (1–2 ans)", "Panais, oignon, poireau, persil, ciboulette, cerfeuil", "Faire un test sur essuie-tout humide (10 graines) si doute"],
+  ["Graines moyennes (3–4 ans)", "Carotte, haricot, pois, laitue, épinard, radis, betterave", "Stocker au sec, frais (4–12 °C) et noir en bocal hermétique"],
+  ["Graines longues (5–8 ans)", "Tomate, courge, courgette, concombre, melon, choux", "Test de craquement avant stockage ; 48 h congélateur anti-bruches"],
+]
+tip_label = "Kit d'urgence météo"
+tip = "Gardez toujours au même endroit accessible 6 arceaux, un voile P17 et un filet d'ombrage 40 % : 5 minutes d'anticipation la veille sauvent 3 mois de cultures."
+
+[[sheets]]
+number = 8
+id = "fiche-8"
+title = "Lactofermentation, conservation & lecture d'une analyse de sol"
+search_summary = "Saumure 3 %, salage à sec 2 %, pH eau, matière organique MO %, rapport C/N, CEC, analyse laboratoire"
+kind = "table"
+columns = ["Indicateur / Technique", "Zone cible optimale", "Action corrective si hors norme"]
+rows = [
+  ["Lactofermentation à sec (chou, carotte râpée)", "2 % de sel non iodé (20 g/kg de légume)", "Tasser fort jusqu'à immersion dans le jus, anaérobiose 18–22 °C"],
+  ["Lactofermentation en saumure (entiers)", "3 % de sel non iodé (30 g/L d'eau non chlorée)", "Toujours garder les légumes sous le niveau du liquide (poids)"],
+  ["pH eau (analyse de sol)", "6,2 à 7,2 (idéal potager universel)", "< 5,8 : lithothamne doux · > 7,8 : zéro cendre, humus fongique"],
+  ["Matière organique (MO %)", "3,5 % à 6 % en maraîchage sol vivant", "< 2,5 % : compost mûr + BRF automnal + engrais verts graminées"],
+  ["Rapport C/N du sol", "9 à 11 (minéralisation équilibrée)", "< 8 : manque de carbone · > 13 : sol lent (oxygéner, compost mûr)"],
+  ["CEC (réservoir minéral)", "12 à 25 meq/100 g selon argile/humus", "< 10 (sableux) : fractionner les apports organiques en 2–3 fois"],
+]
+tip_label = "Sécurité lactofermentation"
+tip = "Un bocal qui pétille, sent agréablement l'acidulé (pH < 4,5) et n'a pas de moisissure colorée est sain et vivant ; une odeur putride impose de jeter sans goûter."
+
+[[sheets]]
+number = 9
+id = "fiche-9"
+title = "Engrais verts biomax, composts avancés, hiver Perséphone & bacs"
+search_summary = "Biomax, phacélie, seigle, vesce, méthode Berkeley, BRF, bokashi, Perséphone, serre froide, balcon 350 kg/m²"
+kind = "table"
+columns = ["Technique avancée", "Repère chiffré exact", "Piège à éviter"]
+rows = [
+  ["Engrais vert biomax d'automne", "Seigle + vesce + féverole (semis sept.–oct.)", "Détruire avant montée en graine par occultation 3–4 sem. ou fauchage"],
+  ["Engrais vert gélif express", "Moutarde + phacélie + avoine (août–sept.)", "Le gel (−5 °C) détruit tout seul : zéro travail au printemps !"],
+  ["Compost chaud Berkeley (18 j)", "1 m³ mini, C/N ~30, 55–65 °C, 5 retournements", "Si < 50 % d'humidité ou tas trop petit, la chauffe ne démarre pas"],
+  ["BRF (rameaux feuillus < 7 cm)", "2–3 cm en surface à l'automne uniquement", "Ne jamais enfouir au printemps avant semis (faim d'azote 3–6 mois)"],
+  ["Période de Perséphone (< 10 h/j)", "~10 nov. → 1er fév. : croissance stoppée", "Semer mâche/épinards en août–sept. pour récolter tout l'hiver"],
+  ["Serre froide (tunnel non chauffé)", "Aérer dès 8 h 30 ; double couverture +5 à +8 °C", "Lessiver 40–60 L/m² l'hiver pour éviter la salinisation au bout de 3 ans"],
+  ["Potager en bacs sur balcon", "Max 350 kg/m² mouillé ; 50 % terreau / 30 % compost / 20 % perlite", "40 cm mini pour tomates/poivrons ; toujours cales + trous Ø 15 mm"],
+]
+tip_label = "Loi du gel hivernal"
+tip = "En hiver, ne touchez et ne récoltez JAMAIS un feuillage gelé le matin : attendez le dégel naturel vers 11 h–14 h pour préserver les membranes cellulaires intactes."
+
+[[sheets]]
+number = 10
+id = "fiche-10"
+title = "Plan de culture bio-intensif, irrigation pro, post-récolte & bilan NPK"
+search_summary = "Planche 80 cm, pépinière +15 %, T-Tape 1 bar, filtre 130 µm, hydrocooling, éthylène, bilan NPK phosphore, micro-ferme"
+kind = "table"
+columns = ["Pilier pro", "Repère chiffré / Formule", "Geste décisif sur le terrain"]
+rows = [
+  ["Planche standard & pépinière", "80 cm × 15 m (12 m²) · 2 à 3 rotations/an · +15 % mottes", "Tout le matériel (P17, filets, T-Tape) devient 100 % interchangeable"],
+  ["Goutte-à-goutte T-Tape", "Filtre 130 µm + régulateur 1 bar · 3,3–5 L/h/m", "1 mm = 1 L/m² ; ne jamais dépasser 80 % du débit de la source par vanne"],
+  ["Micro-asperseurs semis", "2 à 2,5 bars (en amont du réducteur 1 bar)", "Réservé aux levées fines (carotte, radis, mesclun) et faux-semis"],
+  ["Hydrocooling & stockage", "Zone 1 (0–4 °C) · Zone 2 (10–14 °C) · Zone 3 (12–16 °C sec)", "Tomates/basilic JAMAIS à 4 °C ; séparer pommes/tomates (éthylène) des salades"],
+  ["Bilan organique N · P · K", "100 kg/ha = 10 g/m² · Compost sobre : 1–2 cm/an max", "Compléter N par engrais verts / corne sans surcharger le sol en phosphore P"],
+  ["Micro-ferme 1 UTH (croisière)", "1 500–3 000 m² (+300–500 m² serres) · 35–55 k€ CA", "Prioriser la marge horaire (mesclun, radis, tomates) et 6 sem. de coupure l'hiver"],
+]
+tip_label = "Ergonomie & durabilité"
+tip = "Récolte, lavage et vente représentent ~60 % des heures d'une micro-ferme : tables à hauteur de hanches, bottelage au champ et vraie pause hivernale font durer 20 ans."

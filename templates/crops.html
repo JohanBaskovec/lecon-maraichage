@@ -72,9 +72,9 @@
         data-family="{{ c.family_key }}"
         data-search="{{ c.name }} {{ c.family }} {{ c.mode }} {{ c.key_gesture }} {{ c.main_issue }} {{ c.storage_tip }}"
       >
-        {% if !c.image.is_empty() %}
+        {% if !c.image_url.is_empty() %}
         <div class="crop-card-thumb">
-          <img src="/static/img/{{ c.image }}" alt="Planche botanique associée à {{ c.name }}" loading="lazy" decoding="async">
+          <img src="{{ c.image_url }}" alt="Planche botanique associée à {{ c.name }}" loading="lazy" decoding="async">
         </div>
         {% endif %}
         <header class="crop-card-head">

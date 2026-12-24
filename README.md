@@ -1,8 +1,8 @@
 # L'Atelier du Sol Vivant (`maraichage.johanbaskovec.fr`)
 
-Cours complet de maraîchage biologique à la main, pensé pour des débutants absolus, sans aucune machine lourde.
+Cours encyclopédique de maraîchage biologique à la main, pensé pour accompagner un lecteur **de débutant absolu jusqu'au maraîcher bio-intensif autonome**, sans aucune machine lourde.
 
-Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les 26 chapitres Markdown (11 modules), les contrôles de connaissances TOML, les planches didactiques aquarelles annotées, les modules JavaScript interactifs (dont le simulateur `/defi`) et les 138 planches illustrées WebP (`rust-embed`), avec base SQLite intégrée (`rusqlite`).
+Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **44 chapitres Markdown (16 modules)**, les **44 contrôles de connaissances TOML (220 questions)**, les **46 planches didactiques aquarelles annotées**, les **44 ateliers/calculateurs JavaScript interactifs** (dont le simulateur `/defi`) et les **174 planches illustrées WebP** (`rust-embed`), avec base SQLite intégrée (`rusqlite`).
 
 ## Lancer en local
 
@@ -31,17 +31,18 @@ node --test tests/js/agronomy.test.mjs
 
 ## Structure du contenu
 
-- `content/course.toml` : plan complet des 11 modules, 26 chapitres (`published = true/false`), 26 missions terrain (15 min) et ateliers (`script`).
-- `content/glossary.toml` : glossaire scientifique de 80 termes (alimente `/glossaire` et les infobulles en ligne dans les chapitres).
-- `content/crops.toml` : répertoire des 32 légumes, aromatiques et petits fruits avec portraits botaniques dédiés (`/legumes`) et des 4 zones climatiques (décalages printemps et automne séparés).
-- `content/diagnostics.toml` : assistant SOS Potager et 28 fiches illustrées (`/diagnostic`).
-- `content/calendar.toml` : guide mensuel vivant (`/ce-mois`).
+- `content/course.toml` : plan complet des **16 modules**, **44 chapitres** (`published = true`), **44 missions terrain (15 min)** et **44 ateliers/calculateurs** (`script`).
+- `content/glossary.toml` : glossaire scientifique de **110 termes** (alimente `/glossaire` et les infobulles en ligne dans les chapitres).
+- `content/crops.toml` : répertoire des **32 légumes, aromatiques et petits fruits** avec portraits botaniques dédiés (`/legumes`) et des 4 zones climatiques (décalages printemps et automne séparés).
+- `content/diagnostics.toml` : assistant SOS Potager et **36 fiches illustrées** (`/diagnostic`).
+- `content/sheets.toml` : **10 fiches mémo A4 imprimables** (impression globale ou fiche individuelle) sur `/fiches`.
+- `content/calendar.toml` : guide mensuel vivant (`/ce-mois`) avec vignettes botaniques et **export `.ics` annuel** adapté au climat.
 - `content/chapters/*.md` : chapitres en Markdown enrichi de directives (validées strictement au démarrage) :
   - `{{figure:fichier.webp|Légende|Texte alternatif}}`
-  - `{{svg:identifiant}}` / `{{schema:identifiant}}` (28 planches didactiques aquarelles annotées enregistrées dans `src/diagrams.rs`)
+  - `{{svg:identifiant}}` / `{{schema:identifiant}}` (**46 planches didactiques aquarelles annotées** enregistrées dans `src/diagrams.rs`)
   - `{{widget:identifiant|Titre}}` (modules ES dans `static/js/`)
   - `:::retenir Titre` / `:::terrain Titre` / `:::attention Titre` ... `:::`
-- `content/chapters/*.quiz.toml` : contrôles de connaissances (`choice`, `boolean`, `order`) avec 55 questions illustrées sur 130.
+- `content/chapters/*.quiz.toml` : contrôles de connaissances (`choice`, `boolean`, `order`) avec **220 questions** dont **95 illustrées**.
 - `/defi` : simulateur de synthèse interactif « 12 mois au potager » (`templates/challenge.html`, `static/js/page-challenge.js`).
 
 ## Direction artistique & conventions

@@ -1,0 +1,64 @@
+title = "Contrôle du chapitre 12.3 — Réhabiliter un terrain difficile"
+intro = "Cinq questions pour redonner vie à un sol de remblai, calcaire, acide ou mi-ombragé."
+
+[[questions]]
+id = "sdiff-q1"
+kind = "choice"
+image = "sol-remblai-renaissance.webp"
+prompt = "Vous héritez d'une terre de remblai grisâtre, compactée par les engins de chantier (MO < 1 %). Quelle stratégie la régénère le plus sûrement sur 24 mois sans labour destructeur ?"
+options = [
+  "Semer immédiatement des carottes longues sur sol nu la première année.",
+  "Tracer des planches permanentes (zéro piétinement), passer la grelinette en douceur sur sol ressuyé, apporter 4–5 cm de compost mûr + paillis, planter des pionnières (courges, pommes de terre, haricots) puis un couvert biomax à l'automne.",
+  "Passer la fraise rotative chaque mois et laisser la terre nue tout l'hiver.",
+  "Verser de l'engrais chimique liquide chaque semaine sans matière organique."
+]
+correct_index = 1
+explanation = "Arrêter le piétinement, relancer la biologie par le compost de surface + paillis et faire travailler les racines de pionnières et d'engrais verts transforme un remblai en sol vivant en deux ans."
+
+[[questions]]
+id = "sdiff-q2"
+kind = "choice"
+image = "carences-feuilles-comparaison.webp"
+prompt = "En sol très calcaire (pH = 8,1), les jeunes feuilles de vos haricots et fraisiers jaunissent entre des nervures restées vert foncé. Quelle est la solution durable en sol vivant ?"
+options = [
+  "Épandre 500 g/m² de cendre de bois chaque hiver.",
+  "Verser du vinaigre pur sur toute la planche pour descendre durablement à pH 6,0.",
+  "Entretenir un riche matelas d'humus de surface (compost de feuilles mortes / broyat), éviter tout compactage et arroser à l'eau de pluie afin de rendre le fer assimilable par chélation organique.",
+  "Retourner la terre lorsqu'elle est détrempée."
+]
+correct_index = 2
+explanation = "Le pouvoir tampon du calcaire annule toute tentative d'acidification chimique durable : seuls l'humus (acides humiques chélateurs), l'aération et l'eau douce résolvent la chlorose ferrique."
+
+[[questions]]
+id = "sdiff-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : Dans un sol très acide (pH 5,1), il vaut mieux apporter 1 kg/m² de chaux vive d'un seul coup pour grimper immédiatement à pH 7,0."
+answer = false
+explanation = "Faux ! La chaux vive brûle l'humus et décime la vie microbienne. On corrige en douceur sur 2 à 3 ans avec du lithothamne ou de la dolomie (100–200 g/m²/an max) + compost mûr."
+
+[[questions]]
+id = "sdiff-q4"
+kind = "choice"
+image = "legume-epinard.webp"
+prompt = "Votre potager urbain ne reçoit que 3 h 30 de soleil direct par jour (mi-ombre fraîche). Quelles cultures donneront pourtant d'excellentes récoltes ?"
+options = [
+  "Aubergines, melons, poivrons et tomates Cœur de Bœuf.",
+  "Laitues, épinards, mâche, roquette, blettes, chou kale, radis, persil, ciboulette, rhubarbe et groseilliers.",
+  "Aucune plante comestible ne pousse avec moins de 8 h de soleil direct.",
+  "Uniquement des pastèques et du basilic."
+]
+correct_index = 1
+explanation = "Les légumes-feuilles, radis, aromatiques fraîches et petits fruits de sous-bois produisent très bien à 3–4 h de soleil direct (et montent même moins vite en graine en été !)."
+
+[[questions]]
+id = "sdiff-q5"
+kind = "choice"
+prompt = "Sur un sol argileux gorgé d'eau chaque hiver en fond de vallon, quel aménagement protège le mieux les racines de l'asphyxie sans dessécher en été ?"
+options = [
+  "Des buttes très hautes de 80 cm à flancs raides.",
+  "Des planches légèrement bombées de 15–20 cm bordées de passe-pieds légèrement creusés servant de drains doux vers un point bas planté.",
+  "Recouvrir tout le jardin d'une dalle de béton percée.",
+  "Arroser deux fois par jour en hiver pour chasser l'eau froide."
+]
+correct_index = 1
+explanation = "Une légère surélévation de 15–20 cm suffit à garder le collet et les 20 premiers centimètres hors d'eau en hiver, sans provoquer le dessèchement estival des hautes buttes."

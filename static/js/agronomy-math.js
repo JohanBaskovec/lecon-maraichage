@@ -250,3 +250,189 @@ export function computeBrineSalt(mode, amount) {
   return { saltG, pct: 2, unitLabel: `${val} g de légumes`, note: "2 % du poids des légumes râpés (20 g / kg)" };
 }
 
+
+/**
+ * Balcony / terrace planter box volume, wet load (kg/m²), and 50/30/20 living substrate calculator (Ch. 14.3).
+ */
+export function computeBalconyBox({
+  lengthCm = 100,
+  widthCm = 45,
+  depthCm = 40,
+  wetKgPerL = 0.72,
+} = {}) {
+  const l = Math.max(20, Math.min(300, Number(lengthCm) || 100));
+  const w = Math.max(15, Math.min(150, Number(widthCm) || 45));
+  const d = Math.max(12, Math.min(80, Number(depthCm) || 40));
+  const density = Math.max(0.4, Math.min(1.6, Number(wetKgPerL) || 0.72));
+
+  const areaM2 = Number(((l / 100) * (w / 100)).toFixed(2));
+  const drainageCm = Math.min(5, Math.max(3, Math.round(d * 0.1)));
+  const soilDepthCm = Math.max(8, d - drainageCm - 3);
+  const soilLiters = Math.round((l * w * soilDepthCm) / 1000);
+  const drainageLiters = Math.max(2, Math.round((l * w * drainageCm) / 1000));
+  const boxTareKg = Math.round(areaM2 * 18 + (d / 40) * 6);
+  const wetWeightKg = Math.round(boxTareKg + drainageLiters * 0.55 + soilLiters * density);
+  const loadKgM2 = Math.round(wetWeightKg / Math.max(0.08, areaM2));
+
+  const terreauL = Math.round(soilLiters * 0.5);
+  const compostL = Math.round(soilLiters * 0.3);
+  const perliteL = Math.max(1, soilLiters - terreauL - compostL);
+
+  return {
+    areaM2,
+    soilLiters,
+    drainageLiters,
+    wetWeightKg,
+    loadKgM2,
+    overBalconyLimit: loadKgM2 > 350,
+    terreauL,
+    compostL,
+    perliteL,
+  };
+}
+
+/**
+ * Technical drip (T-Tape) & micro-sprinkler hydraulic runtime calculator (Ch. 16.2).
+ */
+export function computeIrrigationMinutes({
+  isSprinkler = false,
+  lhPerM = 5.0,
+  sprinklerMmPerH = 12.0,
+  linesPerBed = 3,
+  bedLengthM = 15,
+  bedsOnZone = 4,
+  etpMmDay = 5,
+  daysBetween = 2,
+  mulched = true,
+  sourceFlowLh = 1800,
+} = {}) {
+  const len = Math.max(2, Number(bedLengthM) || 15);
+  const beds = Math.max(1, Number(bedsOnZone) || 1);
+  const totalAreaM2 = Number((len * 0.8 * beds).toFixed(1));
+  const mulchFactor = mulched && !isSprinkler ? 0.68 : 1.0;
+  const targetMm = Number((etpMmDay * daysBetween * mulchFactor).toFixed(1));
+
+  let mmPerHour;
+  let zoneFlowLh;
+  if (isSprinkler) {
+    mmPerHour = Number(sprinklerMmPerH) || 12;
+    zoneFlowLh = Math.round(totalAreaM2 * mmPerHour);
+  } else {
+    const lhPerLinearM = (Number(lhPerM) || 5) * Math.max(1, Number(linesPerBed) || 2);
+    mmPerHour = Number((lhPerLinearM / 0.8).toFixed(1));
+    zoneFlowLh = Math.round(lhPerLinearM * len * beds);
+  }
+
+  const minutes = Math.max(1, Math.round((targetMm / Math.max(0.5, mmPerHour)) * 60));
+  const usableFlowLh = Math.round((Number(sourceFlowLh) || 1500) * 0.85);
+  const flowOk = zoneFlowLh <= usableFlowLh;
+
+  return {
+    totalAreaM2,
+    targetMm,
+    mmPerHour,
+    zoneFlowLh,
+    usableFlowLh,
+    flowOk,
+    minutes,
+    totalLiters: Math.round(totalAreaM2 * targetMm),
+  };
+}
+
+/**
+ * Organic NPK balance helper (g/m², where 10 g/m² = 100 kg/ha) (Ch. 16.4).
+ */
+export function computeOrganicNpkBalance({
+  targetN = 18,
+  targetP = 6.5,
+  targetK = 26,
+  moPct = 4,
+  coverCrop = true,
+  compostKgM2 = 6,
+  hornGM2 = 30,
+  kaliGM2 = 20,
+} = {}) {
+  const totalN = Number((moPct * 1.9 + (coverCrop ? 5.5 : 0) + compostKgM2 * 1.1 + hornGM2 * 0.105).toFixed(1));
+  const totalP = Number((moPct * 0.4 + compostKgM2 * 1.2).toFixed(1));
+  const totalK = Number((moPct * 1.1 + (coverCrop ? 4.0 : 0) + compostKgM2 * 2.5 + kaliGM2 * 0.3).toFixed(1));
+
+  const pctN = Math.round((totalN / Math.max(1, targetN)) * 100);
+  const pctP = Math.round((totalP / Math.max(1, targetP)) * 100);
+  const pctK = Math.round((totalK / Math.max(1, targetK)) * 100);
+
+  return {
+    totalN,
+    totalP,
+    totalK,
+    pctN,
+    pctP,
+    pctK,
+    pOverload: pctP > 165,
+  };
+}
+
+function icsEscape(str) {
+  return String(str || "")
+    .replaceAll("\\", "\\\\")
+    .replaceAll(";", "\\;")
+    .replaceAll(",", "\\,")
+    .replace(/\r?\n/g, "\\n");
+}
+
+/**
+ * Generates a RFC 5545 .ics calendar file containing 12 monthly climate-adapted
+ * garden reminders (1st of each month) for the selected climate zone.
+ */
+export function buildCalendarIcs(months, crops, climate, year = new Date().getFullYear()) {
+  const cl = climate || { id: "tempere", label: "Climat tempéré", spring_shift_months: 0, autumn_shift_months: 0 };
+  const springShift = Number(cl.spring_shift_months) || 0;
+  const autumnShift = Number(cl.autumn_shift_months) || 0;
+  const stamp = `${year}0101T080000Z`;
+  const lines = [
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    "PRODID:-//Atelier du Sol Vivant//Agenda Potager//FR",
+    "CALSCALE:GREGORIAN",
+    `X-WR-CALNAME:${icsEscape(`Potager bio — ${cl.label}`)}`,
+  ];
+
+  for (const m of Array.isArray(months) ? months : []) {
+    const num = Number(m.number) || 1;
+    const mm = String(num).padStart(2, "0");
+    const dtStart = `${year}${mm}01`;
+    const dtEnd = `${year}${mm}02`;
+
+    const toSow = [];
+    const toPlant = [];
+    const toHarvest = [];
+    for (const c of Array.isArray(crops) ? crops : []) {
+      if (shiftCropMonths(c.sow_months || [], springShift, autumnShift).includes(num)) toSow.push(c.name);
+      if (shiftCropMonths(c.plant_months || [], springShift, autumnShift).includes(num)) toPlant.push(c.name);
+      if (shiftCropMonths(c.harvest_months || [], springShift, autumnShift).includes(num)) toHarvest.push(c.name);
+    }
+
+    const descParts = [
+      m.summary || "",
+      "",
+      "Gestes prioritaires :",
+      ...(Array.isArray(m.tasks) ? m.tasks.map((t) => `- ${t}`) : []),
+    ];
+    if (toSow.length) descParts.push("", `À semer : ${toSow.join(", ")}`);
+    if (toPlant.length) descParts.push(`À planter : ${toPlant.join(", ")}`);
+    if (toHarvest.length) descParts.push(`À récolter : ${toHarvest.join(", ")}`);
+
+    lines.push(
+      "BEGIN:VEVENT",
+      `UID:atelier-sol-vivant-${cl.id}-${year}-${mm}@maraichage.johanbaskovec.fr`,
+      `DTSTAMP:${stamp}`,
+      `DTSTART;VALUE=DATE:${dtStart}`,
+      `DTEND;VALUE=DATE:${dtEnd}`,
+      `SUMMARY:${icsEscape(`Potager (${m.name}) : ${m.headline || "Gestes du mois"}`)}`,
+      `DESCRIPTION:${icsEscape(descParts.join("\n"))}`,
+      "END:VEVENT"
+    );
+  }
+
+  lines.push("END:VCALENDAR", "");
+  return lines.join("\r\n");
+}

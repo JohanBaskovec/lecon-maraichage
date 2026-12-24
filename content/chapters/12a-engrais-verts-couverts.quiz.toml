@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 12.1 — Engrais verts & couverts végétaux"
+intro = "Cinq questions pour formuler un mélange biomax efficace et détruire un engrais vert sans motoculteur."
+
+[[questions]]
+id = "ev-q1"
+kind = "choice"
+image = "engrais-verts-biomax.webp"
+prompt = "Pourquoi l'association d'une Poacée (seigle ou avoine) et d'une Fabacée (vesce ou trèfle incarnat) est-elle la combinaison reine des engrais verts d'hiver ?"
+options = [
+  "Parce que le seigle tue chimiquement toutes les bactéries du sol.",
+  "Parce que la céréale sert de tuteur et produit un chevelu structurant carboné, tandis que la légumineuse fixe gratuitement l'azote de l'air (N₂) et équilibre le rapport C/N final (20–25).",
+  "Parce que ce mélange pousse sans jamais avoir besoin de lumière ni d'eau.",
+  "Parce que les deux appartiennent à la famille des tomates et choux."
+]
+correct_index = 1
+explanation = "La synergie céréale + légumineuse associe structuration grumeleuse, fixation d'azote atmosphérique et rapport C/N équilibré évitant toute faim d'azote au printemps."
+
+[[questions]]
+id = "ev-q2"
+kind = "choice"
+image = "legume-chou-pomme-kale.webp"
+prompt = "Vous préparez une planche qui accueillera des choux pommés et des brocolis au printemps prochain. Quel engrais vert devez-vous absolument ÉVITER cet automne sur cette planche ?"
+options = [
+  "La phacélie (Hydrophyllacées).",
+  "L'avoine de printemps ou le seigle (Poacées).",
+  "La moutarde blanche et le radis fourrager (Brassicacées), qui appartiennent à la même famille que les choux et favorisent la hernie du chou et les altises.",
+  "Le trèfle incarnat (Fabacées)."
+]
+correct_index = 2
+explanation = "Un engrais vert compte dans la rotation ! Semer une Brassicacée (moutarde, radis, colza) juste avant des choux brise la rotation sanitaire."
+
+[[questions]]
+id = "ev-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour détruire un couvert annuel (seigle, vesce, phacélie) par fauchage manuel sans qu'il ne repousse, il faut attendre le stade exact de la pleine floraison / épiaison plutôt que de couper des tiges très jeunes."
+answer = true
+explanation = "Vrai ! Au stade végétatif jeune, la plante a encore ses réserves dans les racines et rejette aussitôt ; à la floraison (avant la formation des graines), le fauchage au ras tue la plante définitivement."
+
+[[questions]]
+id = "ev-q4"
+kind = "choice"
+prompt = "Quelle méthode manuelle garantit une destruction à 100 % d'un couvert rustique au printemps (seigle + vesce) tout en laissant la planche propre, sombre et prête à planter sans motoculteur ?"
+options = [
+  "Faucher ou coucher le couvert au ras du sol puis dérouler une bâche opaque d'occultation bien lestée pendant 3 à 4 semaines.",
+  "Passer un motoculteur à fraises rotatives quatre fois de suite.",
+  "Arracher chaque brin d'herbe un par un avec toutes ses racines et les jeter à la déchetterie.",
+  "Laisser le seigle mûrir ses graines jusqu'en juillet."
+]
+correct_index = 0
+explanation = "Fauchage/couchage + bâche opaque 3–4 semaines est la technique phare des micro-fermes manuelles : les vers et bactéries digèrent tout sous la bâche, sans aucun travail mécanique agressif."
+
+[[questions]]
+id = "ev-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre les étapes pour implanter et réussir un couvert végétal d'automne sur une planche libérée fin août :"
+steps = [
+  "Retirer le paillis épais sec éventuel et griffer finement les 2 premiers centimètres de terre",
+  "Semer le mélange biomax à la volée en deux passages croisés à bonne densité (12–15 g/m²)",
+  "Recouvrir légèrement au râteau, plomber fermement au sol et arroser (ou semer juste avant une pluie)",
+  "Détruire par le gel, par fauchage à floraison ou par occultation avant toute montée à graines"
+]
+explanation = "Le contact graine-terre et l'humidité initiale gouvernent la levée ; la destruction avant grenaison évite que le couvert ne devienne une adventice."

@@ -743,3 +743,501 @@ summary = "Vivre une première année complète sur 4 planches (ratés réels et
       "Si vous envisagez un agrandissement (> 200 m²), notez les 10 points en zigzag où prélever vos carottes de terre (0–20 cm) pour une analyse labo pH / MO / C/N / CEC.",
       "Passez enfin au simulateur « 12 mois au potager » (/defi) pour tester l'ensemble de vos réflexes sur une saison complète !",
     ]
+
+[[modules]]
+id = "sol-vivant-niveau-2"
+number = 12
+title = "Sol vivant niveau 2 : engrais verts, composts avancés & terrains difficiles"
+summary = "Couvrir et nourrir le sol par des engrais verts biomax détruits à la main, maîtriser compostage chaud Berkeley, lombricompost, bokashi et BRF, et réhabiliter les terrains ingrats sans motoculteur."
+
+  [[modules.chapters]]
+  slug = "engrais-verts-couverts-vegetaux"
+  number = "12.1"
+  title = "Engrais verts, CIPAN et couverts biomax sans motoculteur"
+  subtitle = "Associer graminées, légumineuses et crucifères, piéger les nitrates avant l'hiver et détruire un couvert à la main (gel, occultation, fauchage)."
+  published = true
+  file = "chapters/12a-engrais-verts-couverts.md"
+  quiz = "chapters/12a-engrais-verts-couverts.quiz.toml"
+  cover_image = "engrais-verts-biomax.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-engrais-verts"
+    title = "Formulateur de couvert biomax & destruction manuelle"
+    script = "widget-engrais-verts.js"
+
+    [modules.chapters.mission]
+    title = "Semer un premier couvert biomax sur une planche libérée"
+    duration = "15 min"
+    log_action = "semis"
+    log_crop = ""
+    steps = [
+      "Choisissez une planche qui restera libre au moins 6 à 8 semaines (fin d'été ou automne) et ratissez grossièrement les résidus secs.",
+      "Semez à la volée un mélange adapté à votre fenêtre (ex. moutarde + phacélie gélive en fin août, ou seigle + vesce en octobre) puis griffez légèrement sur 1–2 cm.",
+      "Notez dès aujourd'hui dans votre journal la date limite de destruction avant la floraison/montée en graine.",
+    ]
+
+  [[modules.chapters]]
+  slug = "compostage-avance-brf-bokashi"
+  number = "12.2"
+  title = "Compostage à chaud Berkeley, lombricompost, bokashi & maîtrise du BRF"
+  subtitle = "Monter un tas à 60 °C en 18 jours, valoriser ses biodéchets en appartement (Eisenia & bokashi), réussir un BRF fongique sans faim d'azote et doser son C/N."
+  published = true
+  file = "chapters/12b-compostage-avance-brf-bokashi.md"
+  quiz = "chapters/12b-compostage-avance-brf-bokashi.quiz.toml"
+  cover_image = "bokashi-lombricompost-brf.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-compost-pro"
+    title = "Calculateur de compost chaud Berkeley (rapport C/N & humidité)"
+    script = "widget-compost-pro.js"
+
+    [modules.chapters.mission]
+    title = "Auditer votre tas de compost (humidité, C/N, température)"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Plongez la main (gantée) ou un thermomètre au cœur de votre compost : sent-il le sous-bois frais ou l'ammoniaque/œuf pourri ?",
+      "Faites le test de l'éponge pressée sur une poignée : trop sec → arrosez en retournant ; trop humide/collant → incorporez carton brun déchiré, feuilles sèches ou paille.",
+      "Réservez un petit stock permanent de matières brunes sèches (feuilles mortes, broyat) juste à côté du composteur pour équilibrer chaque seau de cuisine.",
+    ]
+
+  [[modules.chapters]]
+  slug = "rehabiliter-sols-difficiles"
+  number = "12.3"
+  title = "Réhabiliter les sols difficiles : argile lourde, sable sec, calcaire actif & remblai"
+  subtitle = "Diagnostic de terrain extrême, drainage par planches bombées, humification fractionnée en sable, chlorose ferrique en sol calcaire et renaissance d'un remblai de chantier."
+  published = true
+  file = "chapters/12c-rehabiliter-sols-difficiles.md"
+  quiz = "chapters/12c-rehabiliter-sols-difficiles.quiz.toml"
+  cover_image = "sol-remblai-renaissance.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-sols-difficiles"
+    title = "Atelier terrain : 4 chantiers de réhabilitation de sols extrêmes"
+    script = "widget-sols-difficiles.js"
+
+    [modules.chapters.mission]
+    title = "Tester le drainage et le calcaire actif de votre parcelle"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Creusez un petit trou de 25 × 25 cm, remplissez-le d'eau une fois pour saturer les parois, puis remplissez-le à nouveau et notez le temps d'infiltration (test de percolation).",
+      "Versez une cuillère à soupe de vinaigre blanc sur une motte de terre sèche dans une soucoupe : forte effervescence immédiate = sol riche en calcaire actif (bannissez la cendre !).",
+      "Consignez votre diagnostic dans votre Carnet de bord pour adapter durablement vos apports.",
+    ]
+
+[[modules]]
+id = "maitrise-familles-potageres"
+number = 13
+title = "Maîtrise technique par grande famille potagère"
+summary = "Passer des généralités à la conduite agronomique fine de chaque famille : Solanacées greffées, racines et Alliacées, Cucurbitacées et Brassicacées, salades en séries et Fabacées."
+
+  [[modules.chapters]]
+  slug = "maitrise-solanacees"
+  number = "13.1"
+  title = "Maîtrise des Solanacées : tomates greffées, poivrons, aubergines & pommes de terre"
+  subtitle = "Germination à 26–28 °C, greffage et conduite en Y, étêtage d'août, pré-germination en clayettes, buttage vs paillis et stratégies anti-mildiou."
+  published = true
+  file = "chapters/13a-maitrise-solanacees.md"
+  quiz = "chapters/13a-maitrise-solanacees.quiz.toml"
+  cover_image = "greffage-solanacees-clayettes.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-solanacees"
+    title = "Atelier Solanacées : 5 décisions pros sur tomates, poivrons & pommes de terre"
+    script = "widget-solanacees.js"
+
+    [modules.chapters.mission]
+    title = "Mettre des pommes de terre en pré-germination ou conduire une tomate en Y"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = "tomate"
+    steps = [
+      "Au début du printemps : disposez vos plants de pommes de terre en une couche dans une caissette lumineuse fraîche (10–14 °C), yeux vers le haut.",
+      "En été sur une tomate vigoureuse : repérez le premier gourmand sous le premier bouquet floral (conduite en 2 tiges) ou pratiquez l'étêtage fin août deux feuilles au-dessus du dernier bouquet noué.",
+      "Vérifiez que les 30 cm bas des tiges sont bien dégagés et paillés contre les éclaboussures.",
+    ]
+
+  [[modules.chapters]]
+  slug = "maitrise-racines-alliacees"
+  number = "13.2"
+  title = "Maîtrise des Racines & Alliacées : carottes, panais, poireaux, oignons & ail"
+  subtitle = "Lever 100 % de carottes et panais sur planche fine, habillage et buttage du poireau, photopériode des oignons, curing au sec et prévention des mouches."
+  published = true
+  file = "chapters/13b-maitrise-racines-alliacees.md"
+  quiz = "chapters/13b-maitrise-racines-alliacees.quiz.toml"
+  cover_image = "poireau-oignon-curing.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-racines-alliacees"
+    title = "Atelier Racines & Alliacées : 5 gestes techniques de précision"
+    script = "widget-racines-alliacees.js"
+
+    [modules.chapters.mission]
+    title = "Préparer un lit de semis ultra-fin ou ressuyer une récolte d'Alliacées"
+    duration = "15 min"
+    log_action = "semis"
+    log_crop = "carotte"
+    steps = [
+      "Avant un semis de carotte ou panais : tamisez 1 cm de terreau fin sur la ligne, plombez au dos du râteau et posez une toile de jute humide (à retirer dès le premier germe !).",
+      "Lors d'un repiquage de poireaux : habillez 1/3 du feuillage et des racines, plantez dans un sillon de 15 cm sans tasser la terre (arrosage au goulot pour borner).",
+      "À la récolte d'oignons ou d'ail : laissez ressuyer 10 jours au sec ventilé à l'ombre avant de tresser ou ranger en cagette ajourée.",
+    ]
+
+  [[modules.chapters]]
+  slug = "maitrise-cucurbitacees-brassicacees"
+  number = "13.3"
+  title = "Maîtrise des Cucurbitacées & Brassicacées : pollinisation, taille & choux sans drame"
+  subtitle = "Fleurs mâles/femelles et pollinisation manuelle, taille raisonnée du melon et concombre, filets anti-altises/piérides, hernie du chou et carence en bore."
+  published = true
+  file = "chapters/13c-maitrise-cucurbitacees-brassicacees.md"
+  quiz = "chapters/13c-maitrise-cucurbitacees-brassicacees.quiz.toml"
+  cover_image = "fleurs-cucurbitacees-choux.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-cucurb-brass"
+    title = "Atelier Cucurbitacées & Brassicacées : 5 diagnostics de terrain"
+    script = "widget-cucurb-brass.js"
+
+    [modules.chapters.mission]
+    title = "Identifier fleurs mâles/femelles ou sécuriser un semis de choux sous filet"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = "courgette"
+    steps = [
+      "Tôt le matin (7 h–9 h) sur vos courgettes ou courges : observez la différence entre fleur mâle (tige fine) et fleur femelle (mini-fruit sous la corolle) et pollinisez-en une à la main si les abeilles manquent.",
+      "Sur vos semis ou repiquages de radis, navets et choux : tendez immédiatement un filet anti-insectes 0,8 mm bien plaqué au sol sur tout le pourtour.",
+      "Vérifiez que votre planche de Brassicacées n'a porté ni chou, ni radis, ni moutarde depuis au moins 4 ans.",
+    ]
+
+  [[modules.chapters]]
+  slug = "maitrise-feuilles-legumineuses"
+  number = "13.4"
+  title = "Maîtrise des Salades, Mesclun, Chicorées & Légumineuses"
+  subtitle = "Vaincre la thermodormance estivale, enchaîner des séries courtes sans trou, coupe haute du mesclun, blanchiment des scaroles et vérification des nodosités rosées."
+  published = true
+  file = "chapters/13d-maitrise-feuilles-legumineuses.md"
+  quiz = "chapters/13d-maitrise-feuilles-legumineuses.quiz.toml"
+  cover_image = "mesclun-chicoree-nodosites.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-series-salades"
+    title = "Générateur de séries successives : salades & haricots sans trou"
+    script = "widget-series-salades.js"
+
+    [modules.chapters.mission]
+    title = "Planifier vos prochaines mini-séries de salades et observer une nodosité"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = "laitue"
+    steps = [
+      "Calibrez dans le générateur la taille idéale d'une série pour votre foyer (ex. 8–12 plants toutes les 3 semaines) au lieu d'un grand semis unique.",
+      "En été (> 24 °C), lancez vos prochains semis de laitue 72 h à l'ombre fraîche (< 20 °C) pour lever 100 % sans thermodormance.",
+      "Sur un haricot ou une fève en fleur, coupez délicatement une petite nodosité racinaire : rose vif = fixation gratuite d'azote 100 % active !",
+    ]
+
+[[modules]]
+id = "hiver-serre-balcon"
+number = 14
+title = "Maraîchage d'hiver, serre froide & potager en bacs"
+summary = "Récolter frais en plein janvier sans chauffage grâce à la période de Perséphone, piloter un tunnel froid sans botrytis ni salinisation, et réussir un potager productif en bacs sur balcon."
+
+  [[modules.chapters]]
+  slug = "maraichage-hiver-persephone"
+  number = "14.1"
+  title = "Maraîchage d'hiver sans chauffage : période de Perséphone & physiologie du gel"
+  subtitle = "Jours courts (< 10 h), antigel sucré naturel des racines, règle absolue du feuillage gelé, top 10 des champions d'hiver et calculateur Perséphone."
+  published = true
+  file = "chapters/14a-maraichage-hiver-persephone.md"
+  quiz = "chapters/14a-maraichage-hiver-persephone.quiz.toml"
+  cover_image = "cultures-hiver-givre.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-hiver"
+    title = "Calculateur Perséphone : dates butoirs de semis d'hiver selon votre climat"
+    script = "widget-hiver.js"
+
+    [modules.chapters.mission]
+    title = "Bloquer vos dates de semis d'août et pailler vos racines d'hiver"
+    duration = "15 min"
+    log_action = "paillage"
+    log_crop = "mache"
+    steps = [
+      "Utilisez le calculateur Perséphone pour relever dans votre journal les 3 dates butoirs d'août–septembre adaptées à votre climat (épinard, mâche, laitue d'hiver).",
+      "Si vous avez des carottes, betteraves ou panais en terre à l'automne : posez un matelas de 20 cm de feuilles mortes sèches dès fin novembre pour pouvoir les arracher même par −6 °C.",
+      "En matinée givrée, attendez toujours 11 h–14 h (dégel complet) avant de cueillir la moindre feuille.",
+    ]
+
+  [[modules.chapters]]
+  slug = "conduite-serre-froide"
+  number = "14.2"
+  title = "Conduite de la serre froide (tunnel maraîcher) : aération, double couverture & salinisation"
+  subtitle = "Orientation et ouvrants latéraux, physique de la condensation (botrytis/cladosporiose), gain +5 à +8 °C sous double P17, ombrage extérieur et lessivage hivernal."
+  published = true
+  file = "chapters/14b-conduite-serre-froide.md"
+  quiz = "chapters/14b-conduite-serre-froide.quiz.toml"
+  cover_image = "serre-tunnel-aeration.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-serre"
+    title = "Simulateur de microclimat & pilotage d'aération sous serre froide"
+    script = "widget-serre.js"
+
+    [modules.chapters.mission]
+    title = "Installer un thermomètre min/max et vérifier la ventilation de votre abri"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = "tomate"
+    steps = [
+      "Suspendez un thermomètre-hygromètre min/max à l'ombre (jamais en plein soleil direct !) à hauteur des cultures sous votre serre, tunnel ou châssis.",
+      "Relevez pendant 3 jours le pic de chaleur à 14 h et l'hygrométrie à 8 h 30 : passé 85 % HR le matin ou 34 °C l'après-midi, ajustez immédiatement l'ouverture ou l'ombrage extérieur.",
+      "Si votre tunnel a plus de 3 ans, programmez un grand lessivage hivernal à l'eau de pluie (40–60 L/m²) entre deux cultures.",
+    ]
+
+  [[modules.chapters]]
+  slug = "potager-bacs-balcon-terrasse"
+  number = "14.3"
+  title = "Potager en bacs, balcon & terrasse : charge, profondeurs & substrat vivant léger"
+  subtitle = "Physique du volume fermé, règle de sécurité 350 kg/m² mouillé, paliers 15/25/40 cm, recette 50/30/20 allégée, oyas autonomes et top 12 par exposition."
+  published = true
+  file = "chapters/14c-potager-bacs-balcon-terrasse.md"
+  quiz = "chapters/14c-potager-bacs-balcon-terrasse.quiz.toml"
+  cover_image = "balcon-bacs-profondeurs.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-balcon"
+    title = "Calculateur de bac vivant : volume, poids mouillé (kg/m²), substrat & cultures compatibles"
+    script = "widget-balcon.js"
+
+    [modules.chapters.mission]
+    title = "Contrôler le drainage, le poids mouillé et l'exposition de vos bacs"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Mesurez vos bacs (L × l × profondeur) et vérifiez dans le calculateur que leur charge mouillée reste bien sous 350 kg/m², adossés au mur porteur.",
+      "Vérifiez que chaque bac repose sur des cales (2–3 cm), dispose de trous Ø 15 mm non bouchés et ne baigne dans aucune soucoupe pleine.",
+      "Ajoutez 3 cm de paillage fin (chanvre, lin ou cosses) et une petite oya enterrée sur votre bac le plus exposé au soleil.",
+    ]
+
+[[modules]]
+id = "semences-multiplication-agroforesterie"
+number = 15
+title = "Multiplication végétative, semences paysannes & agroforesterie potagère"
+summary = "Cloner gratuitement vivaces, aromatiques et petits fruits, produire des semences paysannes pures et vigoureuses, et marier arbres fruitiers, haies comestibles et bandes fleuries aux planches maraîchères."
+
+  [[modules.chapters]]
+  slug = "multiplication-vegetative-bouturage"
+  number = "15.1"
+  title = "Multiplication végétative : bouturage, marcottage & division de touffe"
+  subtitle = "Physiologie de l'auxine et du cambium, boutures herbacées, semi-aoûtées et bois sec d'hiver, eau de saule, marcottage 100 % sûr et consoude Bocking 14."
+  published = true
+  file = "chapters/15a-multiplication-vegetative.md"
+  quiz = "chapters/15a-multiplication-vegetative.quiz.toml"
+  cover_image = "bouturage-marcottage-division.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-bouturage"
+    title = "Atelier terrain : 5 cas de bouturage, marcottage & division de touffe"
+    script = "widget-bouturage.js"
+
+    [modules.chapters.mission]
+    title = "Lancer vos 3 premières boutures gratuites (ou une marcotte)"
+    duration = "15 min"
+    log_action = "plantation"
+    log_crop = ""
+    steps = [
+      "Selon la saison : prélevez 3 boutures herbacées (menthe, basilic, gourmand de tomate), semi-aoûtées à l'étouffée (romarin, sauge, thym en août) OU bois sec (cassis, groseillier, figuier en novembre–février).",
+      "Coupez proprement juste sous un nœud, réduisez les grandes feuilles de moitié et plantez dans un substrat léger pauvre (50 % terreau / 50 % sable-perlite) à la lumière tamisée.",
+      "Étiquetez avec la date et notez la reprise dans votre journal 3 semaines plus tard.",
+    ]
+
+  [[modules.chapters]]
+  slug = "produire-semences-paysannes"
+  number = "15.2"
+  title = "Produire ses propres semences paysannes : isolement, sélection massale & vannage"
+  subtitle = "Autogames vs allogames, pollinisation manuelle des courges au ruban, bisannuelles et dépression de consanguinité, fermentation des tomates, vannage et règle de Harrington."
+  published = true
+  file = "chapters/15b-semences-paysannes-pro.md"
+  quiz = "chapters/15b-semences-paysannes-pro.quiz.toml"
+  cover_image = "porte-graines-vannage.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-semences-pro"
+    title = "Configurateur de production de semences paysannes : isolement, population & extraction"
+    script = "widget-semences-pro.js"
+
+    [modules.chapters.mission]
+    title = "Marquer vos premiers porte-graines par sélection massale"
+    duration = "15 min"
+    log_action = "recolte"
+    log_crop = "tomate"
+    steps = [
+      "Repérez dans votre potager une variété population (non F1) autogame facile : tomate, haricot, petit pois ou laitue la plus tardive à monter.",
+      "Nouez un ruban rouge visible autour des 3 à 5 plants les plus sains, vigoureux et savoureux pour les réserver à la semence (interdiction de récolter pour la cuisine !).",
+      "À pleine maturité, extrayez (fermentation 3 j pour tomate / séchage sur pied pour haricot), séchez à l'ombre < 30 °C et conservez en bocal hermétique étiqueté au frais.",
+    ]
+
+  [[modules.chapters]]
+  slug = "agroforesterie-verger-potager"
+  number = "15.3"
+  title = "Agroforesterie potagère : verger-potager, haie fruitière & bande fleurie 9 mois"
+  subtitle = "Porte-greffes nanisants, axe Nord–Sud (−3 à −5 °C en canicule), zone tampon racinaire, arbres à éviter (noyer), haie comestible à 3 étages et floraison mars–novembre."
+  published = true
+  file = "chapters/15c-agroforesterie-verger-potager.md"
+  quiz = "chapters/15c-agroforesterie-verger-potager.quiz.toml"
+  cover_image = "verger-potager-bande-fleurie.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-agroforesterie"
+    title = "Atelier agroforesterie : 5 décisions pour réussir son verger-potager"
+    script = "widget-agroforesterie.js"
+
+    [modules.chapters.mission]
+    title = "Tracer une bande fleurie continue (mars → novembre) sur votre plan"
+    duration = "15 min"
+    log_action = "semis"
+    log_crop = ""
+    steps = [
+      "Réservez une bande de 60 à 100 cm de large en bordure de vos planches (ou au pied d'un fruitier) dédiée à la flore auxiliaire permanente.",
+      "Vérifiez que votre palette couvre bien les 4 périodes : printemps (ciboulette, phacélie), été (achillée, aneth, bourrache, souci), fin d'été (cosmos, sarrasin) et automne (asters, lierre).",
+      "Notez la règle d'or dans votre carnet : ne jamais faucher les tiges sèches avant le 15 mars !",
+    ]
+
+[[modules]]
+id = "devenir-maraicher-pro"
+number = 16
+title = "Devenir maraîcher bio-intensif : planification, irrigation, récolte, NPK & économie"
+summary = "Passer du grand potager passionné à la maîtrise professionnelle complète : plan de culture annuel en mètres linéaires, réseau hydraulique calibré, chaîne post-récolte, bilan NPK organique et viabilité d'une micro-ferme."
+
+  [[modules.chapters]]
+  slug = "plan-culture-annuel-series"
+  number = "16.1"
+  title = "Plan de culture annuel professionnel : mètres linéaires, Gantt & pépinière (+15 %)"
+  subtitle = "Standardisation des planches de 80 cm, rétro-planning depuis le panier, enchaînement de 2 à 3 rotations par an, rendements réalistes et dimensionneur de planches."
+  published = true
+  file = "chapters/16a-plan-culture-pro.md"
+  quiz = "chapters/16a-plan-culture-pro.quiz.toml"
+  cover_image = "plan-culture-tableur-planches.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-plan-culture"
+    title = "Dimensionneur de plan de culture annuel : planches, séries & pépinière"
+    script = "widget-plan-culture.js"
+
+    [modules.chapters.mission]
+    title = "Chiffrer vos planches et séries annuelles sur un plan standardisé"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Calibrez dans le dimensionneur votre objectif réel (de 1 panier familial à 40 paniers hebdomadaires) et choisissez une longueur unique de planche.",
+      "Sélectionnez 12 à 18 espèces socles maximum pour la saison à venir et notez le nombre total de mottes à semer en incluant systématiquement +15 % de sécurité.",
+      "Vérifiez qu'au moins 2 planches enchaînent 2 à 3 cultures successives sans rester nues entre mai et septembre.",
+    ]
+
+  [[modules.chapters]]
+  slug = "irrigation-technique-reseau"
+  number = "16.2"
+  title = "Irrigation technique : pression, filtration 130 µm, T-Tape, micro-asperseurs & ETP"
+  subtitle = "Mesurer son débit réel, zoner par vannes, régulateur 1 bar pour goutte-à-goutte vs 2,5 bars pour micro-asperseurs, 1 mm = 1 L/m² et calculateur de durée exacte."
+  published = true
+  file = "chapters/16b-irrigation-technique.md"
+  quiz = "chapters/16b-irrigation-technique.quiz.toml"
+  cover_image = "reseau-irrigation-collecteur.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-irrigation-pro"
+    title = "Calculateur hydraulique : débit de secteur & durée d'arrosage exacte (min)"
+    script = "widget-irrigation-pro.js"
+
+    [modules.chapters.mission]
+    title = "Mesurer le débit exact de votre robinet ou pompe au chronomètre"
+    duration = "15 min"
+    log_action = "arrosage"
+    log_crop = ""
+    steps = [
+      "Ouvrez votre robinet ou pompe de jardin à plein débit et chronométrez le remplissage exact d'un seau gradué de 10 litres (ex. 20 s = 1 800 L/h).",
+      "Entrez ce débit réel dans le calculateur hydraulique du chapitre pour savoir combien de planches vous pouvez irriguer simultanément sur une même vanne.",
+      "Notez sur une étiquette près du robinet votre durée standard en minutes pour apporter 10 mm en plein été.",
+    ]
+
+  [[modules.chapters]]
+  slug = "ergonomie-recolte-lavage-stockage"
+  number = "16.3"
+  title = "Ergonomie de récolte, station de lavage, hydrocooling & conservation 3 zones"
+  subtitle = "Réalité des 60 % du temps de travail, cueillette à l'aube, flux continu à hauteur de hanches, bain d'hydrocooling sans eau libre, 3 zones thermiques et piège de l'éthylène."
+  published = true
+  file = "chapters/16c-recolte-lavage-post-recolte.md"
+  quiz = "chapters/16c-recolte-lavage-post-recolte.quiz.toml"
+  cover_image = "station-lavage-recolte.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-post-recolte"
+    title = "Atelier post-récolte : 5 cas de cueillette, lavage & conservation"
+    script = "widget-post-recolte.js"
+
+    [modules.chapters.mission]
+    title = "Organiser votre poste de lavage à hauteur de hanches et vos 3 zones de garde"
+    duration = "15 min"
+    log_action = "recolte"
+    log_crop = ""
+    steps = [
+      "Rehaussez votre bac ou grille de rinçage sur des tréteaux à hauteur de hanches (~90 cm) pour ne plus jamais laver vos légumes dos courbé.",
+      "Vérifiez vos rangements à la maison ou au local : tomates, courgettes et basilic hors du frigo (10–14 °C), courges/oignons au sec ventilé (12–16 °C), et pommes/tomates éloignées des salades et carottes (éthylène) !",
+      "Testez lors de votre prochaine cueillette de feuilles un bain d'eau fraîche de 3 minutes suivi d'un essorage doux : comparez la fraîcheur à J+5.",
+    ]
+
+  [[modules.chapters]]
+  slug = "bilan-fertilisation-organique-pro"
+  number = "16.4"
+  title = "Piloter un bilan de fertilisation organique (N · P · K) sans excès de phosphore"
+  subtitle = "Le piège du tout-compost après 5 ans, exportations par famille (kg/ha et g/m²), fournitures de l'humus et des engrais verts, cinétiques (corne, plume, Patentkali, consoude)."
+  published = true
+  file = "chapters/16d-bilan-fertilisation-npk.md"
+  quiz = "chapters/16d-bilan-fertilisation-npk.quiz.toml"
+  cover_image = "amendements-organiques-equilibre.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-bilan-npk"
+    title = "Calculateur pro : équilibrer un bilan organique N · P · K sans excès de phosphore"
+    script = "widget-bilan-npk.js"
+
+    [modules.chapters.mission]
+    title = "Établir votre premier bilan organique sobre sur une planche exigeante"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = "tomate"
+    steps = [
+      "Choisissez votre planche la plus gourmande de l'année (tomates, choux ou poireaux) et simulez son équilibre N–P–K dans le calculateur du chapitre.",
+      "Plafonnez votre compost mûr à une dose d'entretien raisonnable (1–2 cm/an = 6–12 kg/m²) et compensez l'azote par un précédent engrais vert ou un léger apport ciblé sans phosphore.",
+      "Si votre potager reçoit du compost depuis plus de 4 ans, planifiez une analyse de sol labo (pH, MO, P₂O₅ Olsen, K₂O, MgO) pour piloter à vue claire.",
+    ]
+
+  [[modules.chapters]]
+  slug = "installer-microferme-economie"
+  number = "16.5"
+  title = "Installer une micro-ferme bio-intensive : repères économiques, marge horaire & durabilité"
+  subtitle = "Ordres de grandeur INRAE / Bec Hellouin sur 1 500–3 000 m², marge horaire par culture, budget de démarrage sobre, circuits courts, BPREA/couveuse AB et prévention du burn-out."
+  published = true
+  file = "chapters/16e-economie-microferme.md"
+  quiz = "chapters/16e-economie-microferme.quiz.toml"
+  cover_image = "microferme-marche-paniers.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-economie"
+    title = "Simulateur économique : viabilité, CA, revenu net & charge horaire d'une micro-ferme"
+    script = "widget-economie.js"
+
+    [modules.chapters.mission]
+    title = "Bâtir votre feuille de route réaliste (et vos 6 semaines de pause hivernale)"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Testez dans le simulateur économique deux scénarios (Année 1 prudent et Croisière An 3–5) en vérifiant que votre charge de pic d'été reste soutenable (< 55 h/sem.).",
+      "Classez vos cultures envisagées selon leur marge horaire réelle plutôt que leur seul poids au m².",
+      "Si un projet professionnel vous anime, repérez dès cette semaine une micro-ferme bio locale ou un Espace-Test Agricole (RENETA) où aller observer et échanger sur le terrain !",
+    ]

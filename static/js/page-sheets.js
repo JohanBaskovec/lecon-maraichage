@@ -46,4 +46,30 @@ function initSheetsClimate() {
   apply(loadGardenProfileLocal().climate_zone || "tempere");
 }
 
-document.addEventListener("DOMContentLoaded", initSheetsClimate);
+function initSingleSheetPrint() {
+  const clearSinglePrint = () => {
+    document.body.classList.remove("printing-single-sheet");
+    document.querySelectorAll(".sheet-card.is-print-target").forEach((el) => {
+      el.classList.remove("is-print-target");
+    });
+  };
+
+  window.addEventListener("afterprint", clearSinglePrint);
+
+  document.querySelectorAll("[data-print-sheet]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      clearSinglePrint();
+      const target = document.getElementById(btn.dataset.printSheet);
+      if (!target) return;
+      target.classList.add("is-print-target");
+      document.body.classList.add("printing-single-sheet");
+      window.print();
+      setTimeout(clearSinglePrint, 500);
+    });
+  });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  initSheetsClimate();
+  initSingleSheetPrint();
+});

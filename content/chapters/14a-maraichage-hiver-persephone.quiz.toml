@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 14.1 — Maraîchage d'hiver & fenêtre de Perséphone"
+intro = "Cinq questions pour maîtriser la physiologie du gel, la période de Perséphone et les récoltes hivernales sans chauffage."
+
+[[questions]]
+id = "hiv-q1"
+kind = "choice"
+prompt = "Qu'est-ce qui caractérise scientifiquement la « période de Perséphone » au potager d'hiver ?"
+options = [
+  "La période où les nuits descendent sous −10 °C.",
+  "La période où la durée du jour passe sous 10 heures de lumière quotidienne (environ mi-novembre à début février en France), bloquant la croissance nette des cultures.",
+  "La période de taille des arbres fruitiers en mars.",
+  "Les trois semaines les plus chaudes de juillet."
+]
+correct_index = 1
+explanation = "Sous 10 h de lumière par jour, la photosynthèse nette est trop faible pour faire grossir les légumes : un potager d'hiver doit donc être semé en été pour atteindre 80 % de sa taille avant Perséphone."
+
+[[questions]]
+id = "hiv-q2"
+kind = "choice"
+image = "cultures-hiver-givre.webp"
+prompt = "À 8 h du matin en janvier, vos mâches, choux kale et poireaux sont couverts de givre par −3 °C (comme sur la planche). Quel est le bon réflexe ?"
+options = [
+  "Récolter immédiatement avant que le soleil ne fasse fondre le givre.",
+  "Ne jamais toucher, récolter ni marcher sur le feuillage gelé : attendre le dégel complet vers 11 h–14 h avant de cueillir.",
+  "Arroser immédiatement à l'eau chaude pour dégivrer les feuilles.",
+  "Arracher les plantes car le givre les a déjà tuées."
+]
+correct_index = 1
+explanation = "Manipuler des feuilles gelées brise les membranes cellulaires avec les cristaux de glace : la feuille devient noire et pourrit au dégel. Si on attend le dégel naturel, les cellules restent intactes."
+
+[[questions]]
+id = "hiv-q3"
+kind = "choice"
+image = "legume-poireau.webp"
+prompt = "Pourquoi les panais, poireaux, carottes et choux de Bruxelles deviennent-ils nettement plus sucrés après les premières gelées d'automne ?"
+options = [
+  "Parce que le gel fait tomber du sucre avec la rosée.",
+  "Parce que la plante transforme son amidon en sucres solubles (saccharose, glucose) qui servent d'antigel naturel pour abaisser le point de congélation de la sève.",
+  "Parce que les vers de terre injectent du nectar dans les racines.",
+  "C'est une simple illusion due au froid qui anesthésie le palais."
+]
+correct_index = 1
+explanation = "Cette cryoprotection naturelle augmente la concentration en sucres solubles de +30 à +60 %, abaissant le point de congélation cellulaire tout en sublimant la saveur."
+
+[[questions]]
+id = "hiv-q4"
+kind = "choice"
+prompt = "Pour pouvoir arracher vos carottes et panais laissés en pleine terre même lors d'une semaine à −6 °C en janvier, quel geste simple devez-vous faire fin novembre ?"
+options = [
+  "Bêcher profondément entre les rangs chaque matin.",
+  "Couvrir les rangs d'un matelas de 20 cm de feuilles mortes ou de paille sèche maintenu par un filet, afin que le sol dessous reste meuble et non gelé.",
+  "Répandre du sel de déneigement dans les allées.",
+  "Mettre une couche d'azote minéral sur le sol."
+]
+correct_index = 1
+explanation = "Le matelas isolant de 20 cm de feuilles mortes empêche la croûte de surface de geler en bloc : il suffit de soulever le paillis pour récolter des racines fraîches et sucrées toute la saison."
+
+[[questions]]
+id = "hiv-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un apport généreux d'engrais azoté en octobre renforce la résistance au gel des épinards et laitues d'hiver."
+answer = false
+explanation = "Faux ! L'excès d'azote tardif produit des tissus gorgés d'eau et tendres, beaucoup plus vulnérables au gel et au botrytis. Pour l'hiver, on vise une croissance ferme et riche en matière sèche."

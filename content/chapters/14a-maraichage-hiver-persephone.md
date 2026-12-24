@@ -1,0 +1,71 @@
+Pour la grande majorité des jardiniers débutants, le potager s'arrête fin octobre et ne reprend qu'en avril : cinq mois durant lesquels les planches restent nues ou dormantes. Pourtant, en maraîchage bio-intensif tempéré, **on récolte des légumes frais, croquants et gorgés de sucres même par −5 °C au cœur de janvier — sans aucun chauffage électrique ni fossile**. Tout repose sur une loi physique simple popularisée par le maraîcher Eliot Coleman : **la période de Perséphone**.
+
+## 1. La période de Perséphone : la vraie horloge de l'hiver
+
+En hiver, ce n'est pas d'abord le froid qui empêche une laitue ou un épinard de pousser : c'est le **manque de lumière**.
+
+- Dès que la durée du jour passe sous la barre des **10 heures de lumière quotidienne**, la photosynthèse nette devient trop faible pour fabriquer de nouveaux tissus végétaux. La plante entre en **dormance lumineuse** : elle survit, elle garde ses feuilles vertes, mais elle **ne grossit presque plus**.
+- En France métropolitaine (latitudes 43°N à 50°N), cette **période de Perséphone** s'étend grossièrement du **10 novembre au 1er février** (environ 11 à 12 semaines dans la moitié Nord, 7 à 8 semaines sur le pourtour méditerranéen).
+- **Conséquence stratégique fondamentale** : un potager d'hiver n'est **pas** un jardin de croissance hivernale — c'est un **garde-manger vivant sur pied** ! Vos légumes d'hiver doivent atteindre **75 à 90 % de leur taille adulte AVANT le 10 novembre**, afin que vous puissiez simplement venir les cueillir au fur et à mesure de novembre à mars.
+
+{{schema:fenetre-persephone}}
+
+> **Le décalage mental qui change tout :** les récoltes de janvier se sèment en **juillet, août et début septembre** — au moment précis où le jardin d'été déborde de tomates et de courgettes ! Un maraîcher qui attend octobre pour penser à l'hiver a déjà raté la fenêtre solaire.
+
+## 2. Biologie du gel : pourquoi les légumes d'hiver sont plus sucrés
+
+Comment un chou kale, une mâche ou un panais survivent-ils à **−12 °C ou −15 °C** alors qu'une tomate noircit dès **0 °C** ?
+
+### L'antigel cellulaire naturel (cryoprotection)
+À l'approche des premières nuits fraîches de l'automne (< 5 °C), les plantes rustiques déclenchent une cascade biochimique spectaculaire :
+1. Elles hydrolysent leurs réserves d'**amidon** en **sucres solubles** (saccharose, glucose, fructose, fructanes) et accumulent des acides aminés protecteurs (proline).
+2. Cette concentration en sucres abaisse le point de congélation de la sève vacuolaire (comme du sel sur une route, mais en version gastronomique !) et stabilise les membranes cellulaires.
+3. Si la température descend tout de même sous −3 °C, la plante laisse l'eau geler **dans les espaces intercellulaires** (entre les cellules, pas à l'intérieur), ce qui protège le cytoplasme vivant.
+
+**Résultat culinaire exceptionnel :** après deux ou trois vraies gelées blanches, la teneur en sucres solubles des **panais, carottes, poireaux, épinards, mâches et choux de Bruxelles** bondit de **+30 à +60 %** ! C'est le meilleur moment de l'année pour les goûter.
+
+### Gel blanc radiatif vs gel noir advectif
+- **Gel blanc (radiatif)** : nuit calme, ciel parfaitement dégagé, air humide → le sol perd sa chaleur par rayonnement infrarouge vers le ciel et une fine gelée blanche recouvre les feuilles. Un simple **voile P17 ou un châssis** bloque le rayonnement et fait gagner +2 à +4 °C immédiatement.
+- **Gel noir (advectif)** : vent sec et glacial venu du Nord-Est (type Moscou-Paris) avec des températures négatives jour et nuit. Le vent arrache l'eau des feuilles alors que le sol gelé empêche les racines de boire : c'est la **sécheresse hivernale**. Seule une **double protection coupe-vent** (tunnel + P30 ou haie brise-vent + cloche) sauve les cultures tendres.
+
+## 3. La règle d'or absolue : ne JAMAIS toucher un feuillage gelé !
+
+C'est l'erreur n°1 qui détruit les plus belles récoltes d'épinards, de mâche ou de laitues d'hiver :
+
+{{figure:cultures-hiver-givre.webp|Planche 1 — Le garde-manger d'hiver sur pied : poireaux bleutés, choux kale frisés et rosettes de mâche couverts de givre matinal au milieu de leurs allées paillées. En hiver, on admire le givre à l'aube, mais on attend toujours le dégel complet de midi avant de cueillir ou de frôler le feuillage.|Illustration aquarelle de poireaux, choux kale et mâche givrés sur une planche paillée d'hiver}}
+
+- Tant que le givre ou la glace occupe les espaces entre les cellules de la feuille, les tissus sont **rigides comme du verre**.
+- Si vous cueillez, piétinez ou même frottez les feuilles à 8 h du matin par −2 °C, les micro-cristaux de glace **perforent les membranes cellulaires**. Au dégel de midi, toute la zone touchée devient noire, molle et pourrit en 48 heures !
+- **Le geste juste** : laissez la plante dégeler **lentement et naturellement** au soleil de fin de matinée (11 h–14 h). L'eau retourne doucement dans les cellules intactes, la feuille retrouve toute sa turgescence, et vous pouvez cueillir proprement.
+
+## 4. Les 10 champions du potager d'hiver (sans chauffage)
+
+Voici les dix cultures les plus fiables pour récolter de novembre à mars en France métropolitaine, classées avec leur **date butoir de semis** (pour atteindre 80 % de taille avant Perséphone en climat tempéré) et leur rusticité réelle :
+
+| Culture & variétés phares | Date butoir de semis (climat tempéré) | Seuil plein champ | Seuil sous P17 / tunnel froid | Récolte principale |
+| --- | --- | --- | --- | --- |
+| **Panais** (*Demi-long de Guernesey*) | Fin mai – mi-juin | −20 °C (sous paillis) | −25 °C | Nov. → Mars |
+| **Poireau d'hiver** (*Bleu de Solaize*, *Saint-Victor*) | Mars – avril (repiquage juin–juil.) | −15 °C | −20 °C | Nov. → Avril |
+| **Chou kale & choux de Bruxelles** (*Nero di Toscana*, *Westland Winter*) | Mai – mi-juin (repiquage juil.) | −15 °C | −18 °C | Nov. → Mars |
+| **Mâche** (*Coquille de Louviers*, *Verte de Cambrai*) | 15 août – 25 sept. | −15 °C | −20 °C | Nov. → Mars |
+| **Épinard d'hiver** (*Géant d'Hiver*, *Monstrueux de Viroflay*) | 20 août – 20 sept. | −12 °C | −16 °C | Nov. → Avril |
+| **Claytone de Cuba** (*Pourpier d'hiver*) | 1er – 25 sept. | −10 °C | −15 °C | Déc. → Mars |
+| **Carotte de garde** (*Colmar à cœur rouge*, *Flakkee*) | 15 juin – 10 juil. | −8 °C (sous 20 cm feuilles) | −14 °C | Nov. → Mars |
+| **Roquette sauvage & moutardes** (*Mizuna*, *Moutarde rouge*) | 15 août – 15 sept. | −8 °C | −14 °C | Oct. → Mars |
+| **Chicorée pain de sucre & scarole** (*Cornet d'Anjou*) | 1er – 25 juil. | −6 °C | −12 °C | Oct. → Janv. |
+| **Laitue d'hiver** (*Brune d'Hiver*, *Merveille d'Hiver*, *Val d'Orge*) | 25 août – 20 sept. | −6 °C (au stade rosette) | −12 °C | Mars → Avril (reprise) |
+
+> **Le truc du paillage « anti-pioche » pour racines d'hiver :** une carotte ou un panais résiste très bien au gel dans le sol, mais si la terre gèle sur 10 cm en surface, impossible de les arracher sans casser la fourche ! Dès fin novembre, couvrez vos rangs de carottes, betteraves et panais d'un **matelas de 20 cm de feuilles mortes ou de paille sèche** maintenu par un filet : dessous, la terre reste meuble à +1 °C même quand il fait −8 °C dehors !
+
+## 5. Conduite pratique d'août à février : l'enchaînement sans faute
+
+1. **Libérer les planches en juillet–août** : dès que les pommes de terre primeurs, l'ail, les oignons, les petits pois ou la première série de haricots sont récoltés, passez un coup léger de grelinette, apportez 1 à 2 cm de compost mûr et semez immédiatement vos séries d'hiver.
+2. **Réussir la levée dans un sol encore brûlant (août)** : en août, la terre peut dépasser 28 °C (thermodormance des épinards, mâches et laitues !). Semez en fin de journée, plombez bien le sillon, arrosez à l'eau fraîche et posez **une toile de jute humide ou un voile d'ombrage** pendant 5 à 7 jours jusqu'à la levée. Retirez-le aussitôt dès les premières pousses !
+3. **Aérer impérativement sous voile P17/P30** : ne laissez jamais un voile posé directement sur des feuilles mouillées pendant trois semaines de pluie douce (10 °C) : c'est le paradis des limaces et du botrytis. Utilisez de petits **arceaux métalliques** (hauteur 50 cm) et ne rabattez le voile que lors des coups de froid annoncés (< −2 °C) ou des nuits gélives.
+4. **Ne jamais fertiliser à l'azote en automne** : un excès d'azote tardif fabrique des tissus gorgés d'eau, tendres et **extrêmement sensibles au gel**. En hiver, on veut une croissance lente, compacte et riche en matière sèche.
+
+## Atelier interactif : calculateur Perséphone & dates butoirs d'hiver
+
+Choisissez votre climat et votre niveau de protection pour calculer votre fenêtre de Perséphone exacte ainsi que la dernière date de semis viable pour chacun des 8 grands légumes d'hiver :
+
+{{widget:atelier-hiver|Calculateur Perséphone : dates butoirs de semis d'hiver selon votre climat}}

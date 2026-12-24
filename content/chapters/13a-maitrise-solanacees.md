@@ -1,0 +1,76 @@
+Les **Solanacées** — tomate, aubergine, poivron, piment et pomme de terre — forment le cœur gourmand du potager d'été. Toutes originaires des Andes ou d'Amérique centrale, elles partagent des exigences communes (sol riche en humus et potassium, rotation stricte de 4 ans, sensibilité au mildiou ou au doryphore), mais **chaque espèce possède sa physiologie propre**. Traiter une aubergine comme une tomate, ou une pomme de terre primeur comme une variété de garde, conduit directement aux déceptions.
+
+Ce dossier technique approfondit les gestes qui font passer vos Solanacées du niveau amateur au niveau maraîcher : **pilotage thermique précis dès février**, **conduite sur 1 ou 2 tiges**, **greffage des tomates et aubergines**, **pré-germination en clayettes** et **culture de la pomme de terre sous paillis épais vs buttage**.
+
+## 1. Physiologie thermique : pourquoi poivrons et aubergines échouent souvent chez les débutants
+
+Le premier piège des Solanacées est de les mettre toutes dans le même sac thermique dès le semis :
+
+| Espèce | T° optimale germination | Délai de levée | Seuil de blocage végétatif (nuit) | Date de semis au chaud (climat tempéré) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Tomate** (*Solanum lycopersicum*) | **20–24 °C** | 6–9 jours | < 10 °C | **Mi-mars** (8 semaines avant plantation) |
+| **Poivron / Piment** (*Capsicum annuum*) | **25–28 °C** | 10–18 jours | **< 12–13 °C** | **Mi-février à début mars** (10–11 semaines avant) |
+| **Aubergine** (*Solanum melongena*) | **25–28 °C** | 10–16 jours | **< 14 °C** | **Mi-février à début mars** (10–11 semaines avant) |
+| **Pomme de terre** (*Solanum tuberosum*) | Sol à **8–10 °C** | 15–25 jours | Gel < −1 °C sur fanes | Plantation **fin mars–avril** (floraison du lilas) |
+
+### Les trois règles de pépinière qui changent tout
+1. **Thermopériode jour/nuit** : une fois levées, tomates, poivrons et aubergines ont besoin d'une **baisse nocturne de 4 à 6 °C** (ex. 20 °C le jour / 14–15 °C la nuit pour la tomate ; 22 °C / 16 °C pour l'aubergine) associée à une lumière maximale. Sans cet écart thermique, la respiration nocturne consomme les sucres produits le jour et les plants filent !
+2. **Ne jamais planter poivrons et aubergines en sol froid** : repiquer une aubergine le 1er mai dans un sol à 12 °C ne fait pas gagner trois semaines — au contraire, la plante se lignifie et bloque sa croissance jusqu'en juillet ! Attendez un sol réchauffé (**≥ 16 °C**, souvent fin mai en climat tempéré).
+3. **La fleur royale du poivron** : la toute première fleur formée exactement dans la fourche basse du poivron (à 15 cm du sol) détourne l'énergie du jeune plant. La supprimer délicatement au doigt favorise une ramification vigoureuse et double souvent la récolte estivale !
+
+## 2. Conduite de la tomate : 1 tige, 2 tiges ou taille minimale ?
+
+Au [chapitre 6.2](/cours/tuteurage-taille-irrigation), nous avons vu la différence entre port **déterminé** (buissonnant, ne jamais tailler) et port **indéterminé** (liane à tuteurer). Chez les tomates indéterminées, trois conduites coexistent en maraîchage professionnel :
+- **Conduite sur 1 tige (classique sur ficelle ou tuteur)** : on supprime tous les gourmands axillaires dès qu'ils font 3–5 cm (le matin, ils cassent net). **Avantages :** précocité maximale (+10 j sur les premiers fruits), calibre plus gros, aération optimale anti-mildiou. Idéale en **climat frais/océanique** ou sous tunnel à forte densité (45–50 cm sur le rang).
+- **Conduite sur 2 tiges (en Y)** : on conserve uniquement le gourmand très vigoureux situé **juste sous le premier bouquet floral** et on le palisse sur une seconde ficelle en V. **Avantages :** rendement total par pied augmenté de **+30 à +40 %**, feuillage légèrement plus protecteur contre les coups de soleil en climat chaud, et **deux fois moins de plants à acheter/greffer** (espacement porté à 65–70 cm).
+- **Taille minimale sur tomates cerises** : les tomates cerises (*Miel du Mexique*, *Sungold*, *Black Cherry*) supportent très bien 3 à 4 tiges montées en cage grillagée si elles disposent d'un mètre carré aéré et ensoleillé.
+
+:::retenir L'étêtage de fin d'été : un geste méconnu qui fait gagner des kilos de fruits mûrs
+En climat tempéré ou continental, toute fleur de tomate ouverte après le **15–20 août** n'aura plus assez de degrés-jours pour mûrir avant les gelées d'octobre. **Pincez la tête de la tige principale deux feuilles au-dessus du dernier bouquet déjà noué** fin août : toute la sève élaborée se concentre sur le grossissement et la teneur en sucre des derniers fruits !
+:::
+
+## 3. Le greffage des tomates et aubergines : pourquoi les pros le pratiquent
+
+Pourquoi un plant d'aubergine ou de tomate greffé coûte-t-il trois fois plus cher en pépinière bio — et produit-il souvent **le double** ? Le greffage consiste à souder la partie aérienne d'une variété délicieuse mais fragile (le **greffon** : *Cœur de Bœuf*, *Noire de Crimée*, *Aubergine Barbentane*) sur le système racinaire surpuissant d'une lignée sauvage/hybride sélectionnée (le **porte-greffe**, comme *Arnold*, *Maxifort* ou *Estamino*).
+
+{{figure:greffage-solanacees-clayettes.webp|Planche 1 — Deux techniques phares des Solanacées : à gauche, pré-germination des pommes de terre en clayette lumineuse pour obtenir des germes courts et trapus ; à droite, jeune plant de tomate greffé en biseau maintenu par un clip silicone au-dessus du porte-greffe.|Illustration aquarelle de pommes de terre germées en clayette bois et d'un jeune plant de tomate greffé maintenu par clip silicone}}
+
+### Les quatre bénéfices agronomiques mesurés
+1. **Résistance aux maladies telluriques** (verticilliose, fusariose, nématodes à galles, racines liégeuses) — décisif sous **serre tunnel** où les Solanacées reviennent tous les 2–3 ans.
+2. **Tolérance au froid printanier** : les racines du porte-greffe fonctionnent déjà à 10–12 °C là où une aubergine franche de pied stagne !
+3. **Vigueur & rendement** : un système racinaire deux fois plus profond absorbe mieux eau et minéraux — conduisez impérativement vos plants greffés **sur 2 tiges** pour équilibrer cette vigueur !
+4. **Attention au repiquage d'un plant greffé** : contrairement à un plant franc de pied qu'on enterre profondément, **le point de greffe doit impérativement rester à 3–5 cm AU-DESSUS du sol !** Si le greffon touche la terre humide, il émet ses propres racines et perd toute protection contre les maladies du sol.
+
+{{schema:greffage-tomate}}
+
+### Réussir ses propres greffes en biseau (à clip silicone)
+1. Semez porte-greffe et greffon pour obtenir des tiges du **même diamètre (1,8 à 2,5 mm)** — souvent en semant le porte-greffe 3 à 5 jours avant.
+2. À l'aide d'une lame de rasoir neuve désinfectée, tranchez les deux tiges **en biseau net à 45°** (sous les cotylédons ou juste au-dessus pour le porte-greffe — retirez alors les bourgeons axillaires du porte-greffe pour éviter qu'il ne rejette).
+3. Glissez le greffon et le porte-greffe dans un **clip de greffage en silicone** (Ø 2 mm) pour mettre les tissus conducteurs (xylème/phloème) en contact parfait.
+4. Placez immédiatement les plants en **chambre de confinement** (boîte transparente brumisée : **95 % d'humidité, 22 °C, obscurité les 48 premières heures puis ombre douce**) pendant **7 jours**, puis ré-acclimatez progressivement à l'air sec et à la lumière sur 3 jours : les vaisseaux se sont soudés !
+
+## 4. Pomme de terre : pré-germination, culture sous paillis épais vs buttage
+
+La pomme de terre est l'une des cultures les plus productives en calories au mètre carré (**3 à 5 kg/m²** en sol vivant !), à condition de soigner la semence et la protection contre la lumière.
+
+### Pré-germination en clayette (gagner 2 à 3 semaines)
+Cinq semaines avant plantation (dès fin février–mars), disposez vos tubercules certifiés bio **en une seule couche**, yeux (couronne) vers le haut, dans une clayette placée dans une pièce **fraîche (10–14 °C) et très lumineuse** (hors gel). En 4 semaines, ils développent des **germes courts (1–2 cm), trapus, colorés de vert-violet** — jamais les longs fils blancs cassants des caves obscures ! Vous gagnez deux semaines sur la tubérisation, ce qui permet souvent de récolter avant les attaques estivales de mildiou.
+
+### Buttage traditionnel vs culture sous paillis épais (paille/foin)
+| Critère | Culture classique buttée (sillon 10 cm + 2 buttages) | Culture sur sol sous paillis épais (25–30 cm paille/foin) |
+| :--- | :--- | :--- |
+| **Installation** | Sillon de 10 cm, recouvert puis butté 2 fois à 15 et 25 cm | Tubercules simplement posés sur 3 cm de compost humide puis couverts de **25–30 cm de paille/foin** |
+| **Effort de récolte** | Soulever à la fourche (risque de blesser quelques tubercules) | On soulève simplement la paille à la main : tubercules propres en surface ! |
+| **Risque solanine (verdissement)** | Très faible si buttage soigné | **Vigilance !** Le paillis se tasse : rechargez 10 cm de paille à la floraison pour garder l'obscurité totale |
+| **Risque campagnols & limaces** | Modéré | **Élevé en année humide ou parcelle à campagnols** (ils adorent la litière épaisse) |
+| **Climat idéal** | Tous sols (surtout si campagnols présents) | Sols lourds/caillouteux et étés chauds secs (économie d'eau spectaculaire) |
+
+:::attention Tubercules oubliés = bombe à mildiou l'année suivante !
+*Phytophthora infestans* (le mildiou) ne survit à l'hiver que dans les **tubercules vivants restés en terre**. Qu'elle soit buttée ou paillée, passez minutieusement la main dans la planche à la récolte et arrachez dès avril toute repousse spontanée de pomme de terre sur l'ancienne planche !
+:::
+
+## Atelier interactif : pilotage thermique, conduite & greffage des Solanacées
+
+Testez vos réflexes de niveau maraîcher face aux cinq situations critiques des tomates, aubergines, poivrons et pommes de terre :
+
+{{widget:atelier-solanacees|Atelier maîtrise Solanacées : thermique, greffage & pommes de terre}}

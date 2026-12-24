@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 16.5 — Installer sa micro-ferme & viabilité économique"
+intro = "Cinq questions pour évaluer la marge horaire, les circuits de vente, la surface réaliste et prévenir le burn-out."
+
+[[questions]]
+id = "eco-q1"
+kind = "choice"
+prompt = "En maraîchage manuel sur petite surface, quel est l'indicateur économique le plus décisif pour choisir ses cultures principales ?"
+options = [
+  "Uniquement le nombre de kilos récoltés par mètre carré.",
+  "La marge horaire (€ dégagés par heure de travail incluant plantation, désherbage, récolte et lavage), car le facteur limitant absolu est le temps humain.",
+  "Le nombre total de variétés différentes sur la parcelle.",
+  "Le prix du sachet de graines."
+]
+correct_index = 1
+explanation = "Une culture productive au m² mais très longue à cueillir (ex. haricots verts fins) dégage souvent une marge horaire bien inférieure au mesclun, aux radis bottes ou aux tomates sous serre."
+
+[[questions]]
+id = "eco-q2"
+kind = "choice"
+image = "microferme-marche-paniers.webp"
+prompt = "Sur une micro-ferme de 2 000 m² cultivés (comme sur l'illustration avec son tunnel froid), quelle part du chiffre d'affaires annuel représentent souvent les 300 à 500 m² de serres froides ?"
+options = [
+  "Moins de 5 %.",
+  "40 à 50 % du chiffre d'affaires annuel sur seulement 15 à 20 % de la surface, grâce aux tomates/concombres protégés et aux récoltes primeurs/hivernales !",
+  "100 % : le plein champ ne rapporte rien.",
+  "0 % : une serre froide coûte plus qu'elle ne rapporte."
+]
+correct_index = 1
+explanation = "La serre froide sécurise les cultures à plus forte valeur ajoutée (tomates, concombres, primeurs de printemps, feuilles d'hiver) à l'abri de la pluie et du mildiou."
+
+[[questions]]
+id = "eco-q3"
+kind = "choice"
+image = "microferme-marche-paniers.webp"
+prompt = "Pourquoi la majorité des micro-fermes durables combinent-elles deux circuits de vente (ex. AMAP/paniers + marché ou vente à la ferme) ?"
+options = [
+  "Parce que la loi interdit de n'avoir qu'un seul circuit.",
+  "Parce que les paniers sécurisent la trésorerie et suppriment les invendus, tandis que le marché ou la vente à la ferme offrent une meilleure marge au détail et écoulent librement les pics de récolte.",
+  "Pour multiplier par trois les kilomètres en camionnette.",
+  "Uniquement pour payer deux balances."
+]
+correct_index = 1
+explanation = "Mixer paniers prépayés (stabilité, zéro perte) et étal libre (marge, souplesse sur les pics d'été) rend la ferme bien plus résiliente aux aléas climatiques."
+
+[[questions]]
+id = "eco-q4"
+kind = "choice"
+prompt = "Quelle précaution organisationnelle est l'une des meilleures assurances anti-burn-out sur 10 ans en maraîchage ?"
+options = [
+  "Livrer des paniers 52 semaines sur 52 sans jamais prendre de congés.",
+  "Planifier une vraie coupure hivernale sans vente (4 à 8 semaines entre décembre et février), limiter l'an 1 à 15–20 espèces et installer irrigation + station de lavage dès le démarrage.",
+  "Cultiver 50 espèces rares dès la première année pour se démarquer.",
+  "Arroser toutes les planches à l'arrosoir pour économiser 1 500 € de réseau."
+]
+correct_index = 1
+explanation = "S'accorder une vraie coupure hivernale (qui coïncide avec la période de Perséphone !), rester sobre sur le nombre d'espèces et soigner l'ergonomie garantissent de durer avec joie."
+
+[[questions]]
+id = "eco-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un « Espace-Test Agricole » (couveuse maraîchère) permet de tester grandeur nature son projet pendant 1 à 3 ans sur un terrain déjà équipé en serres et irrigation, sans risquer son patrimoine personnel."
+answer = true
+explanation = "Vrai ! Le réseau RENETA en France accompagne chaque année des centaines de porteurs de projets en couveuse agricole avant leur installation définitive."

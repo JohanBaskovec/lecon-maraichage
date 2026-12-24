@@ -1,0 +1,192 @@
+import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+
+const host = document.querySelector('[data-widget="atelier-engrais-verts"]');
+
+if (host) {
+  let state = {
+    season: "automne_tot",
+    nextFamily: "fruits",
+    soilIssue: "compacte",
+    climate: "tempere",
+    surfaceM2: 12.8,
+  };
+  let done = isExerciseCompletedLocal("atelier-engrais-verts");
+
+  function recommend(s) {
+    const avoidBrassica = s.nextFamily === "choux";
+    const avoidLegume = s.nextFamily === "legumineuses";
+    const mildWinter = s.climate === "oceanique" || s.climate === "mediterraneen";
+
+    let mixName = "";
+    let species = [];
+    let doseGPerM2 = 14;
+    let destruction = "";
+    let waitNote = "Attendez 2 à 3 semaines avant un semis fin (carotte/radis), ou 7–10 jours avant un repiquage en motte.";
+
+    if (s.season === "ete") {
+      mixName = "Mélange express d'interculture (6–8 semaines)";
+      species = [
+        { name: "Sarrasin (blé noir)", pct: 60, role: "Couverture éclair en 10 j, bloque adventices" },
+        { name: "Phacélie", pct: 40, role: "Chevelu fin, mellifère, 100 % neutre en rotation" },
+      ];
+      doseGPerM2 = 10;
+      destruction =
+        "Fauchage manuel au ras dès le début de floraison (6–7 semaines, avant toute graine !), puis laisser en paillis sur place.";
+    } else if (s.season === "automne_tardif") {
+      mixName = "Biomax rustique d'hiver (seigle + légumineuse)";
+      if (avoidLegume) {
+        species = [
+          { name: "Seigle d'hiver", pct: 70, role: "Chevelu racinaire dense, résiste à −20 °C" },
+          { name: "Phacélie (ou avoine rude)", pct: 30, role: "Couverture rapide neutre sans légumineuse" },
+        ];
+      } else {
+        species = [
+          { name: "Seigle d'hiver", pct: 50, role: "Tuteur vertical & carbone structurant (humus)" },
+          { name: "Vesce velue (ou trèfle incarnat)", pct: 50, role: "Fixe N₂ atmosphérique (+80 à 120 uN/ha)" },
+        ];
+      }
+      doseGPerM2 = 16;
+      destruction =
+        "Espèces non gélives : en avril-mai à la floraison/épiaison, fauchez au ras ou couchez à la planche, puis posez une bâche d'occultation opaque 3 semaines (zéro repousse) !";
+    } else {
+      // automne_tot (fin août - sept)
+      if (s.soilIssue === "compacte" && !avoidBrassica && !avoidLegume) {
+        mixName = "Biomax décompactant profond (pivots + chevelu)";
+        species = [
+          { name: "Féverole (ou pois fourrager)", pct: 50, role: "Pivot puissant + fixation d'azote N₂" },
+          { name: "Radis fourrager (daïkon)", pct: 25, role: "Fissure la semelle compactée jusqu'à 45 cm" },
+          { name: "Phacélie", pct: 25, role: "Agrégation grumeleuse de surface" },
+        ];
+        doseGPerM2 = 15;
+      } else if (avoidBrassica) {
+        mixName = "Biomax hivernal sans Brassicacées (spécial avant Choux)";
+        species = [
+          { name: "Avoine de printemps", pct: 50, role: "Chevelu dense, gélif sous −6 °C" },
+          { name: "Phacélie", pct: 30, role: "Neutre vis-à-vis des choux (zéro risque hernie)" },
+          { name: "Trèfle incarnat ou pois", pct: 20, role: "Apport d'azote pour les futurs choux gourmands" },
+        ];
+        doseGPerM2 = 14;
+      } else if (avoidLegume) {
+        mixName = "Couvert piège à nitrates sans Fabacées (avant Haricots/Pois)";
+        species = [
+          { name: "Avoine de printemps", pct: 55, role: "Structure les grumeaux et capte les nitrates" },
+          { name: "Moutarde blanche", pct: 25, role: "Levée éclair 4 j + biofumigation douce" },
+          { name: "Phacélie", pct: 20, role: "Neutre et mellifère" },
+        ];
+        doseGPerM2 = 13;
+      } else {
+        mixName = "Biomax gélif « zéro effort » pour printemps précoce";
+        species = [
+          { name: "Avoine de printemps", pct: 50, role: "Chevelu dense anti-battance" },
+          { name: "Phacélie", pct: 25, role: "Humus fin et fleurs d'automne" },
+          { name: "Moutarde blanche (ou radis)", pct: 25, role: "Pompe à nitrates d'automne" },
+        ];
+        doseGPerM2 = 14;
+      }
+      destruction = mildWinter
+        ? "Attention climat doux (océanique/méditerranéen) : le gel risque de ne pas tout tuer ! Prévoyez un fauchage à la floraison suivi d'une bâche opaque 3 semaines si le couvert repart en mars."
+        : "Destruction naturelle par le gel hivernal (−5 à −7 °C) : au printemps, écartez simplement le paillis sec couché pour semer ou planter.";
+    }
+
+    const totalGrams = Math.round(s.surfaceM2 * doseGPerM2);
+    return { mixName, species, doseGPerM2, totalGrams, destruction, waitNote };
+  }
+
+  function render() {
+    const rec = recommend(state);
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Formulateur biomax • Chapitre 12.1</p>
+          <h3>Concevoir votre couvert végétal & sa destruction manuelle</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
+          ${done ? "✓ Formule validée" : "Simulateur biomax"}
+        </span>
+      </div>
+
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Fenêtre de semis</span>
+          <select class="season-select" data-f="season">
+            <option value="ete" ${state.season === "ete" ? "selected" : ""}>Interculture d'été (juin–août, 6–8 sem.)</option>
+            <option value="automne_tot" ${state.season === "automne_tot" ? "selected" : ""}>Fin d'été / début automne (fin août–sept.)</option>
+            <option value="automne_tardif" ${state.season === "automne_tardif" ? "selected" : ""}>Automne tardif (oct. → plantation mai)</option>
+          </select>
+        </label>
+
+        <label class="lab-field">
+          <span>Culture suivante prévue</span>
+          <select class="season-select" data-f="nextFamily">
+            <option value="fruits" ${state.nextFamily === "fruits" ? "selected" : ""}>Fruits gourmands (tomate, courgette, courge)</option>
+            <option value="racines" ${state.nextFamily === "racines" ? "selected" : ""}>Racines / feuilles (carotte, laitue, poireau)</option>
+            <option value="choux" ${state.nextFamily === "choux" ? "selected" : ""}>Brassicacées (choux, brocolis, radis)</option>
+            <option value="legumineuses" ${state.nextFamily === "legumineuses" ? "selected" : ""}>Fabacées (haricots, petits pois)</option>
+          </select>
+        </label>
+
+        <label class="lab-field">
+          <span>État prioritaire de la planche</span>
+          <select class="season-select" data-f="soilIssue">
+            <option value="equilibre" ${state.soilIssue === "equilibre" ? "selected" : ""}>Sol déjà vivant (entretien)</option>
+            <option value="compacte" ${state.soilIssue === "compacte" ? "selected" : ""}>Sol lourd / compacté à décompacter</option>
+          </select>
+        </label>
+
+        <label class="lab-field">
+          <span>Climat hivernal</span>
+          <select class="season-select" data-f="climate">
+            <option value="tempere" ${state.climate === "tempere" ? "selected" : ""}>Tempéré (gels −6 à −10 °C)</option>
+            <option value="continental" ${state.climate === "continental" ? "selected" : ""}>Continental / Montagne (gels forts)</option>
+            <option value="oceanique" ${state.climate === "oceanique" ? "selected" : ""}>Océanique (hivers doux)</option>
+            <option value="mediterraneen" ${state.climate === "mediterraneen" ? "selected" : ""}>Méditerranéen (hivers très doux)</option>
+          </select>
+        </label>
+
+        <label class="lab-field">
+          <span>Surface à couvrir : <strong>${state.surfaceM2} m²</strong></span>
+          <input type="range" min="3.2" max="100" step="3.2" value="${state.surfaceM2}" data-f="surfaceM2" />
+        </label>
+      </div>
+
+      <div class="lab-diagnosis is-ok" aria-live="polite">
+        <p><strong>${escapeHtml(rec.mixName)}</strong> — Dose totale : <strong>${rec.totalGrams} g de graines</strong> (${rec.doseGPerM2} g/m²)</p>
+        <ul>
+          ${rec.species
+            .map(
+              (sp) =>
+                `<li><strong>${escapeHtml(sp.name)} (${sp.pct} % · ${Math.round(
+                  (rec.totalGrams * sp.pct) / 100
+                )} g)</strong> — ${escapeHtml(sp.role)}</li>`
+            )
+            .join("")}
+        </ul>
+        <p><strong>Destruction manuelle recommandée :</strong> ${escapeHtml(rec.destruction)}</p>
+        <p><small>${escapeHtml(rec.waitNote)}</small></p>
+      </div>
+
+      <div class="lab-actions-row">
+        <button type="button" class="btn btn-primary" data-action="save">
+          ${done ? "✓ Enregistrer cette formule biomax" : "Valider ma formule d'engrais vert"}
+        </button>
+      </div>
+    `;
+
+    host.querySelectorAll("[data-f]").forEach((el) => {
+      const ev = el.tagName === "SELECT" ? "change" : "input";
+      el.addEventListener(ev, () => {
+        const key = el.dataset.f;
+        state[key] = key === "surfaceM2" ? Number(el.value) : el.value;
+        render();
+      });
+    });
+
+    host.querySelector('[data-action="save"]')?.addEventListener("click", () => {
+      done = true;
+      recordExerciseComplete("atelier-engrais-verts", { ...state, mixName: rec.mixName });
+      render();
+    });
+  }
+
+  render();
+}

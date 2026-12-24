@@ -1,0 +1,65 @@
+Vous n'avez ni hectare ni jardin de pleine terre, mais un **balcon de 4 m²**, une **terrasse urbaine** ou une cour dallée ? On peut y produire des dizaines de kilos de radis, mesclun, haricots, aromates, fraises et même tomates cerises ou poivrons — **à condition de respecter la physique propre au volume fermé**. Un bac n'est pas un morceau de jardin posé sur du béton : sa température, son drainage, son poids et sa fertilité obéissent à des règles précises.
+
+## 1. La physique du volume fermé & la règle de sécurité des 350 kg/m²
+
+En pleine terre, les racines peuvent descendre chercher la fraîcheur et l'eau capillaire à 60 cm de profondeur. En bac, tout l'écosystème tient dans **20 à 120 litres isolés dans l'air** :
+
+- **Choc thermique** : un pot en plastique noir en plein soleil peut atteindre **45 °C dans le substrat** en juillet, cuisant littéralement les radicelles blanches ! Préférez le **bois épais non traité (mélèze, douglas, châtaignier)**, la **terre cuite épaisse** ou le **géotextile clair respirant** (*Smart Pot* — qui pratique l'auto-cernage racinaire naturel !).
+- **Sécurité structurelle — la charge maximale (Eurocode)** : en France, un balcon résidentiel standard est conçu pour une **charge d'exploitation maximale de 350 kg/m²** (400 à 500 kg/m² pour une terrasse sur dalle portée).
+  - Or, **un substrat terreux gorgé d'eau pèse ~1,0 à 1,2 kg par litre** ! Un grand bac de 100 × 50 × 50 cm (250 L) rempli de terre de jardin mouillée pèse près de **350 kg à lui seul sur 0,5 m² (= 700 kg/m² — dangereux !)**.
+  - **Règles de sécurité non négociables** :
+    1. Utilisez un **substrat vivant allégé** (densité mouillée ~0,65–0,75 kg/L au lieu de 1,3 kg/L pour de la terre franche).
+    2. Positionnez toujours les bacs profonds **le long du mur porteur de l'immeuble**, jamais en bout de porte-à-faux près du garde-corps.
+    3. Vérifiez toujours le poids **arrosé** (bac + drainage + substrat saturé + plante adulte) avant d'installer un grand bac.
+
+## 2. Anatomie d'un bac potager vivant & profondeurs minimales
+
+La profondeur du bac fixe mathématiquement ce qui va prospérer ou végéter :
+
+{{schema:substrat-bac}}
+
+### Les 3 paliers de profondeur réelle
+1. **15 à 20 cm (jardinières & bacs bas)** : parfait pour **radis, mesclun, roquette, mâche, ciboulette, persil, coriandre, thym, fraisiers remontants**.
+2. **25 à 30 cm (bacs moyens, 30–60 L)** : idéal pour **laitues pommées, épinards, haricots nains, betteraves rondes, carottes courtes (*Marché de Paris*, *Grelot*), oignons nouveaux, basilic, blettes**.
+3. **40 à 50 cm minimum (grands bacs, 60–120 L)** : indispensable pour **tomates cerises ou déterminées (*Dwarf*, *Roma*, *Sweet Million*), poivrons, piments, aubergines compactes, courgettes non coureuses, concombres palissés et petits fruitiers (framboisier nain, groseillier)**.
+
+### Les 4 couches d'un montage inratable
+1. **Surélévation par cales (2–3 cm)** : laisse circuler l'air sous le bac, évite la pourriture du bois et permet à l'eau en excès de s'évacuer librement.
+2. **Trous de drainage généreux (Ø 15 mm tous les 20 cm)** : **zéro drainage = asphyxie racinaire garantie** dès le premier orage ! Ne bouchez jamais un bac avec une soucoupe pleine d'eau stagnante.
+3. **Lit de drainage (4 cm de billes d'argile expansée ou pouzzolane légère) + feutre géotextile perméable** : le géotextile empêche les fines particules de substrat de colmater le drainage au fil des mois.
+4. **Paillage fin de surface (3 cm)** : paillettes de chanvre, lin, cosses de sarrasin ou feuilles broyées — indispensable pour diviser l'évaporation estivale par deux et empêcher la croûte de battance.
+
+## 3. La recette du substrat vivant allégé & la nutrition en bac
+
+Les deux pires erreurs en bac sont **100 % terre de jardin** (bétonne, asphyxie et pèse trop lourd) et **100 % terreau bas de gamme** (tourbe qui devient hydrophobe dès qu'elle sèche et ne contient plus aucun nutriment après 4 semaines).
+
+### La formule d'or légère et vivante (~0,70 kg/L mouillé)
+- **50 % terreau horticole fibreux bio** (idéalement sans tourbe, à base de fibres de bois/coco compostées et d'écorces fines) → rétention en eau + légèreté.
+- **30 % compost mûr criblé ou lombricompost** (voir [Chapitre 12.2](/cours/compostage-avance-brf-bokashi)) → vie microbienne, humus stable et nutriments progressifs.
+- **20 % allégeant minéral poreux** (perlite horticole, pouzzolane fine 3–7 mm ou vermiculite) → aération permanente des racines et poids réduit !
+
+### Entretenir la fertilité sans jamais vider son bac
+- **Au démarrage des légumes-fruits** : incorporez 1 petite poignée (~40 g) d'engrais organique complet (corne broyée + guano ou farine de plume + potasse organique) pour 40 L de substrat.
+- **En cours de saison (mai → septembre)** : chaque arrosage en bac lessive une partie de l'azote et du potassium. Faites un **surfaçage de 2 cm de lombricompost** une fois par mois + un arrosage au **purin de consoude ou thé de compost dilué à 10 %** tous les 15 jours dès la floraison.
+- **D'une année sur l'autre** : ne jetez pas votre substrat ! Retirez les grosses racines, retirez les 10 cm supérieurs, rechargez avec un tiers de compost neuf + un peu de perlite, et pratiquez une **mini-rotation entre vos bacs** (ne replantez pas la tomate dans le même bac deux ans de suite).
+
+{{figure:balcon-bacs-profondeurs.webp|Planche 1 — Trois profondeurs de bacs sur un balcon ensoleillé : à gauche, jardinière basse (15 cm) de radis, laitues à couper et persil ; au centre, bac intermédiaire (25 cm) de haricots nains et basilic ; à droite, bac profond (40 cm+) avec tomates cerises tuteurées, paillis fin et oya enterrée.|Illustration aquarelle de trois bacs potagers de profondeurs croissantes sur un balcon avec oya enterrée}}
+
+## 4. Irrigation autonome : oyas & bacs à réserve capillaire
+
+En plein été, un pot de tomates en plein soleil réclame parfois un arrosage **tous les jours** — un week-end d'absence suffit à tout perdre. Deux solutions autonomes sans électricité changent la vie sur balcon :
+
+1. **L'oya (olla) enterrée en terre cuite microporeuse** : enterrez une jarre d'argile non vernissée au cœur du bac (seul le col avec couvercle dépasse). L'eau transpire par succion capillaire **uniquement quand les racines en demandent** : zéro excès, zéro stress hydrique, **4 à 7 jours d'autonomie** et −60 % d'eau consommée !
+2. **Le bac à réserve d'eau par mèche capillaire (*wicking bed*)** : un réservoir d'eau de 8–10 cm au fond avec trop-plein latéral relié au substrat par une colonne centrale de terreau humide (ou des mèches géotextiles). La plante boit par le bas en autonomie pendant **7 à 12 jours**, tout en gardant la surface sèche contre les maladies.
+
+## 5. Adapter son top 12 à l'ensoleillement réel du balcon
+
+- **Plein Sud / Sud-Ouest (> 6 h de soleil direct)** : tomates cerises (*Sweet Million*, *Dwarf Artic Rose*), poivrons/piments, aubergine mini, courgette non coureuse, haricots nains ou à rames sur treillis, basilic, thym, romarin. *Attention : prévoir un voile d'ombrage léger lors des canicules > 35 °C.*
+- **Est ou Ouest (3 à 5 h de soleil/jour)** : radis 18 jours, laitues à couper & mesclun, épinards, betteraves rondes, carottes courtes, petits pois nains, fraisiers remontants, persil, ciboulette, haricots nains.
+- **Nord / cour ombragée (< 3 h de soleil direct)** : oubliez les tomates, mais récoltez abondamment **menthe (seule en pot !), ciboulette, persil, coriandre, cerfeuil, oseille, mâche, claytone de Cuba, roquette et jeune mesclun** !
+
+## Atelier interactif : calculateur de bac vivant (volume, poids kg/m² & substrat)
+
+Dimensionnez votre bac de balcon ou terrasse pour vérifier instantanément son volume en litres, sa **charge réelle mouillée en kg/m²** par rapport à la norme de sécurité (350 kg/m²), la recette exacte de substrat à mélanger et les cultures compatibles :
+
+{{widget:atelier-balcon|Calculateur de bac vivant : volume, poids mouillé (kg/m²), substrat & cultures compatibles}}

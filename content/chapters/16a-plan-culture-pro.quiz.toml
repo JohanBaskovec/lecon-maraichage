@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 16.1 — Plan de culture annuel, séries & mètres linéaires"
+intro = "Cinq questions pour concevoir un plan de culture bio-intensif sans temps mort, sans rupture et sans gaspillage."
+
+[[questions]]
+id = "pla-q1"
+kind = "choice"
+prompt = "Pourquoi les maraîchers bio-intensifs standardisent-ils toutes leurs planches permanentes à la même largeur (80 cm) et à la même longueur (ex. 15 m ou 30 m) ?"
+options = [
+  "Uniquement pour que la parcelle soit jolie vue du ciel.",
+  "Parce que tous les équipements (voiles P17, filets anti-insectes, bâches d'occultation, gaines goutte-à-goutte, calculs de plants) deviennent interchangeables sans rien recouper.",
+  "Parce que les légumes refusent de pousser sur une largeur de 1 m.",
+  "Pour pouvoir faire passer un gros tracteur dessus."
+]
+correct_index = 1
+explanation = "La standardisation est le premier levier de productivité en maraîchage manuel : elle divise le temps logistique et les erreurs de calcul par trois."
+
+[[questions]]
+id = "pla-q2"
+kind = "choice"
+image = "plan-culture-tableur-planches.webp"
+prompt = "Lorsqu'on calcule ses semis en plaques alvéolées / mini-mottes pour un créneau de plantation (comme sur la table d'atelier), quelle marge de sécurité applique un maraîcher pro ?"
+options = [
+  "0 % : exactement le nombre de trous sur la planche.",
+  "+15 à +20 % de plants supplémentaires pour absorber les graines non levées, accidents de manipulation ou limaces sans laisser de trous vides sur la planche.",
+  "+200 % systématiquement.",
+  "−15 % pour économiser le terreau."
+]
+correct_index = 1
+explanation = "Ces 15 à 20 % de marge pépinière coûtent quelques centimes de terreau et évitent de perdre 15 % de chiffre d'affaires ou de récolte sur une planche entière."
+
+[[questions]]
+id = "pla-q3"
+kind = "choice"
+prompt = "Par quoi commence-t-on toujours la rédaction d'un plan de culture annuel professionnel en janvier ?"
+options = [
+  "Par acheter au hasard tous les sachets de graines en promotion.",
+  "Par l'objectif de récolte hebdomadaire (paniers ou foyer), puis on remonte le temps à rebours jusqu'aux mètres linéaires, dates de plantation et dates de semis en pépinière.",
+  "Par planter les tomates dès le 15 février.",
+  "Par semer toute la surface en une seule journée d'avril."
+]
+correct_index = 1
+explanation = "Le rétro-planning depuis le panier vers le semis garantit que chaque mètre carré travaille au bon moment et supprime les surproductions suivies de pénuries."
+
+[[questions]]
+id = "pla-q4"
+kind = "choice"
+image = "plan-culture-tableur-planches.webp"
+prompt = "Quel est le rôle majeur de l'élevage de plants en plaques/mottes (visible à gauche sur la planche) pour réussir 2 à 3 rotations par an sur la même planche ?"
+options = [
+  "Ralentir la croissance des légumes.",
+  "Faire gagner 3 à 5 semaines d'occupation en pleine terre à chaque série : la culture suivante grandit déjà en pépinière pendant que la précédente finit sa récolte !",
+  "Supprimer totalement le besoin d'arrosage.",
+  "Éviter d'avoir besoin de soleil."
+]
+correct_index = 1
+explanation = "La pépinière démultiplie virtuellement votre surface cultivable : dès qu'une planche se libère, des plants déjà avancés de 4 semaines prennent le relais le lendemain."
+
+[[questions]]
+id = "pla-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Lors d'une première année d'installation (ou de jardin nourricier), il vaut mieux maîtriser parfaitement 15 à 20 espèces de base en séries régulières plutôt que d'éparpiller son énergie sur 45 espèces rares."
+answer = true
+explanation = "Vrai ! La simplicité du plan de culture est la première condition de la qualité, de la régularité des paniers et de la santé mentale du maraîcher."

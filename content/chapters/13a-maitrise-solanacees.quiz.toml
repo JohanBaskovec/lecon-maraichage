@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 13.1 — Maîtrise des Solanacées"
+intro = "Cinq questions de niveau maraîcher sur le pilotage thermique, le greffage et la conduite des tomates, aubergines, poivrons et pommes de terre."
+
+[[questions]]
+id = "sola-q1"
+kind = "choice"
+image = "legume-poivron-piment.webp"
+prompt = "Pourquoi les graines d'aubergine et de poivron lèvent-elles souvent mal ou mettent-elles plus de 3 semaines lorsqu'on les sème à 18 °C à côté des laitues ?"
+options = [
+  "Parce qu'elles ont besoin d'une obscurité glaciale pour germer.",
+  "Parce que leur température optimale de germination se situe entre 25 et 28 °C (et elles bloquent ensuite si les nuits descendent sous 12–14 °C).",
+  "Parce qu'elles ne germent que dans du sable pur sans eau.",
+  "Parce que les graines de poivron doivent être plantées à 10 cm de profondeur."
+]
+correct_index = 1
+explanation = "Contrairement à la tomate (20–24 °C), poivron et aubergine réclament 25–28 °C constants pour lever vite, puis un repiquage uniquement en sol bien réchauffé (≥ 16 °C)."
+
+[[questions]]
+id = "sola-q2"
+kind = "choice"
+image = "greffage-solanacees-clayettes.webp"
+prompt = "Au moment de planter en pleine terre un plant de tomate ou d'aubergine GREFFÉ, quelle erreur annule immédiatement toute la protection contre les maladies du sol ?"
+options = [
+  "Laisser le point de greffe 4 cm au-dessus de la terre.",
+  "Conduire le pied sur deux tiges pour équilibrer sa vigueur.",
+  "Enterrer le point de greffe sous la terre humide : le greffon émet alors ses propres racines sensibles au-dessus du porte-greffe.",
+  "Pailler le pied après plantation."
+]
+correct_index = 2
+explanation = "Contrairement à un plant franc de pied qu'on enterre volontiers, le point de greffe d'un plant greffé doit impérativement rester à 3–5 cm au-dessus du sol."
+
+[[questions]]
+id = "sola-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour obtenir des pommes de terre primeurs 2 à 3 semaines plus tôt, il faut les faire pré-germer en clayette dans un placard totalement noir et chaud afin d'obtenir de longs germes blancs de 15 cm."
+answer = false
+explanation = "Faux ! Les germes blancs d'obscurité sont fragiles et cassent à la plantation. On pré-germe à 10–14 °C en pleine lumière pour obtenir des germes courts (1–2 cm), trapus et colorés vert-violet."
+
+[[questions]]
+id = "sola-q4"
+kind = "choice"
+prompt = "En climat tempéré, pourquoi recommande-t-on de pincer la tête (étêter) des tomates indéterminées deux feuilles au-dessus du dernier bouquet noué vers la fin août ?"
+options = [
+  "Pour obliger la plante à concentrer toute sa sève élaborée sur le grossissement et la maturation sucrée des bouquets existants au lieu de nourrir des fleurs tardives qui n'auront plus le temps de mûrir.",
+  "Pour provoquer le mildiou volontairement.",
+  "Pour faire tomber toutes les feuilles en une semaine.",
+  "Parce que les tomates ne produisent jamais au-dessus de 1 m de hauteur."
+]
+correct_index = 0
+explanation = "Toute fleur formée après le 20 août manque de chaleur automnale : étêter la tête redirige les sucres vers les grappes déjà formées."
+
+[[questions]]
+id = "sola-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre les 4 étapes du greffage en biseau de la tomate (à clip silicone) :"
+steps = [
+  "Élever un porte-greffe vigoureux et un greffon gustatif pour obtenir deux tiges de même diamètre (~2 mm)",
+  "Trancher nettement les deux tiges en biseau à 45° avec une lame propre désinfectée",
+  "Assembler exactement les deux coupes dans un clip silicone pour mettre xylème et phloème en contact",
+  "Confiner 7 jours à 95 % d'humidité et 22 °C à l'ombre puis ré-acclimater progressivement à l'air sec"
+]
+explanation = "Même diamètre, coupe nette à 45°, contact parfait sous clip et confinement humide à l'abri du soleil direct assurent plus de 90 % de soudure réussie !"

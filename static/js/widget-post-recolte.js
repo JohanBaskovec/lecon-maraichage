@@ -1,0 +1,115 @@
+import { mountCaseQuizWidget } from "./widget-common.js";
+
+const CASES = [
+  {
+    id: "pos-1",
+    title: "Vendredi de juillet : préparer 40 bottes de radis et 12 kg de mesclun pour le marché du samedi",
+    scene:
+      "Il fait 15 °C à 6 h 30 et 31 °C annoncés à 15 h. Quand et comment cueillir et refroidir vos feuilles ?",
+    options: [
+      {
+        label: "Cueillir dès 6 h 30 au maximum de turgescence, faire un bain rapide d'hydrocooling (eau fraîche 10 °C), essorer doucement sans eau libre et stocker en Zone 1 (2–4 °C)",
+        ok: true,
+        feedback:
+          "Protocole d'orfèvre ! Vos mescluns et radis arriveront sur l'étal aussi croquants qu'au champ et tiendront encore 7 jours chez vos clients.",
+      },
+      {
+        label: "Cueillir à 15 h en plein soleil pour qu'ils soient bien secs, puis les tasser mouillés en sacs fermés à 15 °C",
+        ok: false,
+        feedback:
+          "Récolte à chaud + eau libre stagnante = feuilles flétries et gluantes dès le samedi matin !",
+      },
+    ],
+  },
+  {
+    id: "pos-2",
+    title: "Où ranger vos tomates Cœur de Bœuf, courgettes et bouquets de basilic avant la distribution ?",
+    scene:
+      "Votre chambre froide (ou réfrigérateur) est réglée à 3 °C pour les salades et carottes.",
+    options: [
+      {
+        label: "Dans un local frais à 11–14 °C (Zone 2), hors du frigo à 3 °C qui casse irréversiblement les arômes des tomates et noircit le basilic !",
+        ok: true,
+        feedback:
+          "Exact ! Le froid vif (< 10 °C) détruit les composés volatils de la tomate et provoque des piqûres de froid (chilling injury) sur courgettes, concombres et haricots.",
+      },
+      {
+        label: "Tout mettre à 3 °C avec les carottes pour que ça tienne trois semaines",
+        ok: false,
+        feedback:
+          "Vos tomates perdront leur goût pour toujours et votre basilic sera noirci en une nuit !",
+      },
+    ],
+  },
+  {
+    id: "pos-3",
+    title: "Vos carottes stockées au frais deviennent étrangement amères en 10 jours",
+    scene:
+      "Elles partagent la même petite réserve fermée que quatre caisses de pommes mûres et des tomates cueillies la veille.",
+    options: [
+      {
+        label: "Séparer immédiatement pommes et tomates (émetteurs d'éthylène C₂H₄) des carottes, salades et choux, et ventiler la pièce",
+        ok: true,
+        feedback:
+          "Diagnostic biochimique parfait ! L'éthylène déclenche chez la carotte la synthèse d'isocoumarine (goût très amer) et fait roussir les laitues.",
+      },
+      {
+        label: "Laver les carottes à l'eau chaude pour retirer l'amertume",
+        ok: false,
+        feedback:
+          "L'amertume provient d'un composé synthétisé dans les tissus sous l'effet du gaz éthylène : seule la séparation physique l'empêche.",
+      },
+    ],
+  },
+  {
+    id: "pos-4",
+    title: "Conserver vos potimarrons, butternuts et oignons jaunes jusqu'en mars",
+    scene:
+      "Vous hésitez entre une cave humide à 6 °C (90 % HR) et un cellier sec et ventilé à 13–15 °C (60 % HR).",
+    options: [
+      {
+        label: "Le cellier tempéré sec et ventilé (12–16 °C, 55–65 % HR — Zone 3), après un bon ressuyage/curing en plein air au sec",
+        ok: true,
+        feedback:
+          "Impeccable ! Courges d'hiver, ail et oignons craignent par-dessus tout le froid humide qui déclenche pourritures et reprise de germination.",
+      },
+      {
+        label: "La cave humide à 6 °C, empilés en tas les uns sur les autres sans aération",
+        ok: false,
+        feedback:
+          "Dans une cave froide à 90 % d'humidité, potimarrons et oignons pourrissent en quelques semaines.",
+      },
+    ],
+  },
+  {
+    id: "pos-5",
+    title: "Réduire la fatigue et gagner 1 h 30 chaque jour de récolte",
+    scene:
+      "Vous récoltez vos radis en vrac dans des seaux au sol, portez les caisses à bout de bras, puis les lavez dans une bassine posée sur l'herbe.",
+    options: [
+      {
+        label: "Botteler directement au champ (principe de la touche unique), rouler les caisses sur chariot, et installer une table de lavage grillagée à hauteur de hanches (90 cm)",
+        ok: true,
+        feedback:
+          "C'est le secret de longévité des maraîchers pros : supprimer les gestes doublons et travailler dos droit à hauteur de hanches préserve votre dos ET votre rentabilité !",
+      },
+      {
+        label: "Travailler deux heures de plus chaque soir pour compenser",
+        ok: false,
+        feedback:
+          "Allonger les journées au lieu d'améliorer l'ergonomie mène tout droit à l'épuisement dès la deuxième saison.",
+      },
+    ],
+  },
+];
+
+mountCaseQuizWidget({
+  widgetId: "atelier-post-recolte",
+  kicker: "Atelier post-récolte • Chapitre 16.3",
+  title: "Maîtriser cueillette, hydrocooling, stockage et éthylène",
+  cases: CASES,
+  passMessage: (score, total) =>
+    `${score}/${total} : votre chaîne post-récolte garantit fraîcheur gastronomique, conservation longue et dos préservé !`,
+  failMessage: (score, total) =>
+    `${score}/${total} — revoyez les 3 zones thermiques, l'hydrocooling sans eau libre et l'incompatibilité à l'éthylène.`,
+});

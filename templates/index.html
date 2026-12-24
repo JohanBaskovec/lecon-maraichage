@@ -4,7 +4,7 @@
 <section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">Manuel interactif • Débutant absolu • 100 % manuel</p>
+      <p class="eyebrow">Manuel complet • De débutant absolu à maraîcher bio-intensif</p>
       <h1>Apprendre le maraîchage bio à la main, <em>depuis la toute première graine.</em></h1>
       <p class="hero-lead">{{ course_subtitle }}</p>
       <div class="hero-actions">
@@ -14,7 +14,7 @@
       <dl class="hero-facts">
         <div>
           <dt>Zéro prérequis</dt>
-          <dd>Pensé pour qui n'a jamais touché de terre</dd>
+          <dd>Du premier carré jusqu'à la micro-ferme</dd>
         </div>
         <div>
           <dt>Ateliers pratiques</dt>
@@ -65,9 +65,9 @@
     </div>
     <div class="toolbox-grid toolbox-grid-6">
       <a class="toolbox-card" href="/ce-mois">
-        <span class="toolbox-badge">Agenda</span>
+        <span class="toolbox-badge">Agenda &amp; .ics</span>
         <h3>Ce mois-ci au potager</h3>
-        <p>Semis, plantations, récoltes et gestes prioritaires du mois adaptés à votre région.</p>
+        <p>Semis, plantations, récoltes illustrés par climat + export calendrier .ics annuel.</p>
       </a>
       <a class="toolbox-card" href="/legumes">
         <span class="toolbox-badge">32 fiches</span>
@@ -77,12 +77,12 @@
       <a class="toolbox-card" href="/diagnostic">
         <span class="toolbox-badge badge-sos">SOS Terrain</span>
         <h3>Assistant diagnostic</h3>
-        <p>Guide pas à pas en 3 clics + 28 fiches illustrées (maladies, aléas, ravageurs, alliés).</p>
+        <p>Guide pas à pas en 3 clics + 36 fiches illustrées (maladies, serres, aléas, alliés).</p>
       </a>
       <a class="toolbox-card" href="/fiches">
         <span class="toolbox-badge">PDF / A4</span>
-        <h3>6 fiches imprimables</h3>
-        <p>Rotation 4 ans, repères de semis, paillis C/N et calendrier climatique pour la cabane.</p>
+        <h3>10 fiches imprimables</h3>
+        <p>Rotation 4 ans, semis, paillis, Perséphone, irrigation et bilan NPK pour la cabane.</p>
       </a>
       <a class="toolbox-card" href="/defi">
         <span class="toolbox-badge">Simulateur</span>
@@ -133,10 +133,10 @@
           <li class="chapter-card {% if ch.published %}is-published{% else %}is-upcoming{% endif %}" data-chapter-slug="{{ ch.slug }}" data-chapter-number="{{ ch.number }}">
             {% if ch.published %}
             <a class="chapter-link chapter-link-with-thumb" href="/cours/{{ ch.slug }}">
-              {% match ch.cover_image %}
-                {% when Some with (img) %}
+              {% match ch.cover_image_url %}
+                {% when Some with (img_url) %}
                 <div class="chapter-thumb" aria-hidden="true">
-                  <img src="/static/img/{{ img }}" alt=""{% if let Some(w) = ch.cover_width %} width="{{ w }}"{% endif %}{% if let Some(h) = ch.cover_height %} height="{{ h }}"{% endif %} loading="lazy" decoding="async">
+                  <img src="{{ img_url }}" alt=""{% if let Some(w) = ch.cover_width %} width="{{ w }}"{% endif %}{% if let Some(h) = ch.cover_height %} height="{{ h }}"{% endif %} loading="lazy" decoding="async">
                 </div>
                 {% when None %}
               {% endmatch %}

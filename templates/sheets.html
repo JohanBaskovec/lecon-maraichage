@@ -18,8 +18,15 @@
       {% for s in sheets %}
       <article class="sheet-card" id="{{ s.id }}">
         <header class="sheet-card-head">
-          <span class="sheet-num">Fiche {{ s.number }}</span>
-          <h2>{{ s.title }}</h2>
+          <div class="sheet-card-head-row">
+            <div>
+              <span class="sheet-num">Fiche {{ s.number }}</span>
+              <h2>{{ s.title }}</h2>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm no-print" data-print-sheet="{{ s.id }}">
+              Imprimer cette fiche
+            </button>
+          </div>
         </header>
 
         {% if s.kind == "table" %}

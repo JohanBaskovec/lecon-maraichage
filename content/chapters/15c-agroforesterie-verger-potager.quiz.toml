@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 15.3 — Agroforesterie, verger-potager & bandes fleuries"
+intro = "Cinq questions pour intégrer fruitiers, haies comestibles et fleurs auxiliaires au cœur des planches maraîchères."
+
+[[questions]]
+id = "agr-q1"
+kind = "choice"
+image = "verger-potager-bande-fleurie.webp"
+prompt = "Pour associer des pommiers ou poiriers au bord de vos planches maraîchères sans plonger les légumes dans une ombre épaisse, quel choix technique est le plus pertinent ?"
+options = [
+  "Planter des fruitiers de plein vent sur franc tous les 3 mètres au Sud du potager.",
+  "Utiliser des porte-greffes nanisants/semi-nanisants (ex. M9, M26, Cognassier Adams) conduits en espalier/axe Nord–Sud, séparés des planches par une bande fleurie de ≥ 1,5 m.",
+  "Planter une rangée de thuyas au Sud du potager.",
+  "Couper toutes les racines des arbres chaque automne à la bêche."
+]
+correct_index = 1
+explanation = "Les porte-greffes nanisants en axe Nord–Sud procurent une ombre mobile tamisée bienvenue en canicule (−3 à −5 °C) tout en préservant l'ensoleillement et sans concurrencer les légumes."
+
+[[questions]]
+id = "agr-q2"
+kind = "choice"
+prompt = "Quel arbre fruitier ou champêtre faut-il éviter à proximité directe des planches de tomates, poivrons et pommes de terre en raison de sa sécrétion allélopathique (juglone) ?"
+options = [
+  "Le noisetier commun.",
+  "Le noyer (Juglans regia / nigra).",
+  "Le pommier nain.",
+  "Le sureau noir."
+]
+correct_index = 1
+explanation = "Le noyer libère de la juglone par ses racines et ses feuilles mortes, une substance fortement toxique pour les Solanacées (tomate, pomme de terre, aubergine, poivron)."
+
+[[questions]]
+id = "agr-q3"
+kind = "choice"
+image = "verger-potager-bande-fleurie.webp"
+prompt = "Pourquoi intègre-t-on impérativement des ombellifères à petites fleurs plates (aneth, fenouil, coriandre en fleurs, achillée) dans la bande fleurie du potager ?"
+options = [
+  "Uniquement pour parfumer les allées.",
+  "Parce que leurs minuscules fleurs ouvertes rendent le nectar accessible aux tout petits auxiliaires à trompe courte (guêpes parasitoïdes des pucerons et chenilles, syrphes, chrysopes).",
+  "Parce qu'elles font fuir toutes les abeilles.",
+  "Parce qu'elles fleurissent uniquement en janvier."
+]
+correct_index = 1
+explanation = "Les micro-hyménoptères parasitoïdes ne peuvent pas atteindre le nectar au fond des fleurs tubulaires profondes : les ombelles plates (aneth, achillée, coriandre) sont leur carburant vital."
+
+[[questions]]
+id = "agr-q4"
+kind = "choice"
+prompt = "À quel moment doit-on faucher les tiges sèches de la bande fleurie vivace pour préserver le maximum d'insectes auxiliaires ?"
+options = [
+  "Dès le 15 octobre pour avoir un jardin parfaitement « propre » en hiver.",
+  "En fin d'hiver seulement (vers la mi-mars), car les tiges creuses sèches abritent coccinelles, larves de chrysopes et abeilles solitaires durant tout l'hiver.",
+  "Chaque semaine à la tondeuse rase.",
+  "En brûlant les tiges sur place en novembre."
+]
+correct_index = 1
+explanation = "Faucher en automne détruit l'abri hivernal des auxiliaires qui protégeront vos cultures dès avril : la « propreté » automnale coûte très cher en pucerons au printemps !"
+
+[[questions]]
+id = "agr-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une ligne d'arbres fruitiers orientée Nord–Sud répartit son ombre tour à tour à l'Ouest le matin et à l'Est l'après-midi, offrant une fraîcheur tamisée sans jamais condamner une planche à l'ombre permanente."
+answer = true
+explanation = "Vrai ! L'axe Nord–Sud suit le balayage du soleil et transforme la haie fruitière en parasol dynamique parfaitement compatible avec le maraîchage."

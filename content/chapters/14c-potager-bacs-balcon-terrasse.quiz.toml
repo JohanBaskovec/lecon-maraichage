@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 14.3 — Potager en bacs, balcon & terrasse"
+intro = "Cinq questions pour dimensionner vos bacs en sécurité, composer un substrat vivant léger et récolter sur petite surface."
+
+[[questions]]
+id = "bal-q1"
+kind = "choice"
+prompt = "Quelle est la charge d'exploitation réglementaire standard d'un balcon résidentiel en France, et où placer vos bacs les plus profonds ?"
+options = [
+  "1 000 kg/m² : on peut poser n'importe quel bac n'importe où.",
+  "350 kg/m² (poids MOUILLÉ compris) : il faut utiliser un substrat allégé (~0,7 kg/L) et placer les bacs lourds contre le mur porteur, jamais en bout de porte-à-faux.",
+  "100 kg/m² : seul un pot de basilic est autorisé.",
+  "Le poids de l'eau d'arrosage est négligeable devant celui du bois."
+]
+correct_index = 1
+explanation = "La norme Eurocode standard d'un balcon est de 350 kg/m². Un substrat allégé à la perlite/pouzzolane divise presque le poids mouillé par deux par rapport à la terre franche."
+
+[[questions]]
+id = "bal-q2"
+kind = "choice"
+image = "balcon-bacs-profondeurs.webp"
+prompt = "Sur la planche du balcon, quelle profondeur minimale de substrat exige le bac de droite pour cultiver des tomates cerises, poivrons ou courgettes productifs ?"
+options = [
+  "12 à 15 cm suffisent amplement.",
+  "Au moins 40 cm de profondeur (60 L+ par grand bac) avec drainage, paillage fin et arrosage régulier (ex. oya enterrée).",
+  "20 cm à condition de ne jamais percer le fond.",
+  "10 cm de billes d'argile et 10 cm de terreau."
+]
+correct_index = 1
+explanation = "Les légumes-fruits (tomates, poivrons, courgettes) exigent au moins 40 cm de profondeur pour éviter l'échauffement racinaire et les à-coups hydriques générateurs de cul noir."
+
+[[questions]]
+id = "bal-q3"
+kind = "choice"
+prompt = "Quelle composition de substrat offre le meilleur équilibre entre légèreté, rétention d'eau, drainage et vie biologique en bac ?"
+options = [
+  "100 % terre argileuse de jardin récupérée sur un chantier.",
+  "50 % terreau fibreux bio + 30 % compost mûr ou lombricompost + 20 % perlite ou pouzzolane fine.",
+  "100 % sable fin de rivière.",
+  "90 % terreau premier prix sec + 10 % fumier frais de cheval."
+]
+correct_index = 1
+explanation = "Ce mélange reste léger (~0,70 kg/L mouillé), aéré (20 % minéral poreux), vivant et nourricier (30 % compost mûr/lombricompost) sans jamais bétonner."
+
+[[questions]]
+id = "bal-q4"
+kind = "choice"
+image = "balcon-bacs-profondeurs.webp"
+prompt = "Dans le grand bac à tomates sur la droite de la planche, quel est le rôle de la petite jarre en terre cuite enterrée jusqu'au col ?"
+options = [
+  "Un piège à limaces rempli de bière.",
+  "Une oya (olla) microporeuse : elle diffuse l'eau par capillarité directement aux racines selon leur besoin réel, offrant 4 à 7 jours d'autonomie.",
+  "Une décoration pour empêcher les oiseaux d'approcher.",
+  "Un thermomètre en céramique."
+]
+correct_index = 1
+explanation = "L'oya diffuse l'eau doucement au cœur du système racinaire uniquement par succion, évitant à la fois la sécheresse et le lessivage des nutriments."
+
+[[questions]]
+id = "bal-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un balcon orienté au Nord avec moins de 3 heures de soleil direct par jour permet tout de même de cultiver abondamment du persil, de la ciboulette, de la menthe, de la mâche et du mesclun."
+answer = true
+explanation = "Vrai ! Si les légumes-fruits exigent > 6 h de soleil, les légumes-feuilles tendres et les aromatiques vivaces prospèrent parfaitement à mi-ombre fraîche."

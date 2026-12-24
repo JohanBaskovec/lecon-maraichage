@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 12.2 — Compostage à chaud, lombricompost, bokashi & BRF"
+intro = "Cinq questions pour piloter chaque voie de valorisation de la matière organique sans odeur ni faim d'azote."
+
+[[questions]]
+id = "cpro-q1"
+kind = "choice"
+prompt = "Lors d'un compostage à chaud express (méthode Berkeley), pourquoi doit-on retourner le tas dès que la température dépasse 65–68 °C ?"
+options = [
+  "Parce que la chaleur fait fondre le bois du composteur.",
+  "Parce qu'au-delà de 70 °C, même les bactéries thermophiles bénéfiques meurent, l'azote se volatilise en ammoniac (NH₃) et la matière se calcine.",
+  "Parce que le compost doit rester strictement sous 15 °C pour mûrir.",
+  "Uniquement pour évacuer les vers de terre."
+]
+correct_index = 1
+explanation = "La fenêtre d'or thermophile est 55–65 °C : assez chaude pour détruire graines et pathogènes, mais pas trop pour préserver la flore thermophile et éviter la volatilisation d'azote."
+
+[[questions]]
+id = "cpro-q2"
+kind = "choice"
+image = "bokashi-lombricompost-brf.webp"
+prompt = "Après 14 jours de fermentation anaérobie dans un seau bokashi, quelle est l'étape obligatoire avant d'y planter des légumes ?"
+options = [
+  "Étaler immédiatement les restes fermentés contre les tiges des jeunes laitues.",
+  "Enfouir le bokashi dans une tranchée de 15–20 cm pendant 2 à 3 semaines (ou dans un composteur) pour que la vie du sol neutralise son pH acide (~4) et digère les morceaux.",
+  "Faire bouillir le contenu du seau pendant deux heures.",
+  "Ajouter 2 kg de sel pour bloquer la décomposition."
+]
+correct_index = 1
+explanation = "Le bokashi est une lactofermentation très acide (pH ≈ 4) : deux à trois semaines en tranchée suffisent aux vers et bactéries du sol pour le transformer en humus neutre ultra-fertile."
+
+[[questions]]
+id = "cpro-q3"
+kind = "choice"
+image = "bokashi-lombricompost-brf.webp"
+prompt = "Pourquoi le véritable BRF (jeunes rameaux de feuillus < 7 cm) doit-il être posé en fine couche (2–3 cm) en surface à l'automne plutôt qu'enfoui profondément en avril ?"
+options = [
+  "Parce que les champignons basidiomycètes qui digèrent la lignine ont besoin d'oxygène en surface et mobilisent temporairement l'azote : posé en automne, la faim d'azote est passée avant le printemps.",
+  "Parce que le BRF ne contient aucun carbone.",
+  "Parce que les rameaux de feuillus sont toxiques pour les vers de terre.",
+  "Parce que le BRF doit toujours contenir 100 % de résineux et de thuya."
+]
+correct_index = 0
+explanation = "En surface à l'automne, les basidiomycètes de pourriture blanche colonisent le BRF aérobie et fabriquent un humus forestier durable sans affamer vos semis printaniers."
+
+[[questions]]
+id = "cpro-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Dans un lombricomposteur, ajouter environ 30 % de carton brun déchiré à chaque apport d'épluchures régule l'humidité, équilibre le C/N et empêche les odeurs et les moucherons."
+answer = true
+explanation = "Vrai ! Les épluchures de cuisine sont trop riches en eau et en azote ; la cellulose du carton brun non blanchi nourrit les vers Eisenia et maintient une litière aérée et inodore."
+
+[[questions]]
+id = "cpro-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre le pilotage d'un compostage à chaud express (méthode Berkeley) :"
+steps = [
+  "Monter d'un seul coup un tas d'au moins 1 m³ bien humidifié (50–60 %) avec un C/N de 25 à 30",
+  "Laisser monter en température 4 jours jusqu'à atteindre 55–65 °C au cœur",
+  "Retourner le tas tous les 2 jours (J4 à J16) en mettant systématiquement l'extérieur froid au centre",
+  "Laisser maturer 2 à 4 semaines une fois la température redescendue sous 40 °C avant l'usage fin"
+]
+explanation = "Monter le volume d'un coup, contrôler l'humidité, puis brasser en inversant cœur et périphérie hygiénise tout le tas en trois semaines."

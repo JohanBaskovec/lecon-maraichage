@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 15.1 — Multiplication végétative (bouturage, marcottage, division)"
+intro = "Cinq questions pour maîtriser la physiologie de l'auxine, les boutures en toutes saisons, le marcottage et la division de vivaces."
+
+[[questions]]
+id = "bou-q1"
+kind = "choice"
+prompt = "Pourquoi coupe-t-on toujours la base d'une bouture de tige juste SOUS un nœud (point d'attache d'une feuille) ?"
+options = [
+  "Uniquement pour l'esthétique dans le pot.",
+  "Parce que le nœud concentre les cellules méristématiques totipotentes et les réserves où s'accumule le flux descendant d'auxine pour former le cal cicatriciel et les racines.",
+  "Parce que le bois est plus sec au niveau des nœuds.",
+  "Pour empêcher la plante de produire de nouvelles feuilles."
+]
+correct_index = 1
+explanation = "L'auxine produite au sommet descend le long de la tige et s'accumule à la coupure : la richesse en cellules indifférenciées autour du nœud maximise la naissance des racines adventives."
+
+[[questions]]
+id = "bou-q2"
+kind = "choice"
+image = "bouturage-marcottage-division.webp"
+prompt = "Sur la gauche de la planche, pourquoi place-t-on une cloche en verre sur la bouture feuillée après avoir réduit ses feuilles de moitié ?"
+options = [
+  "Pour la chauffer à 50 °C en plein soleil.",
+  "Pour maintenir une hygrométrie saturée (~85 % à l'étouffée) et limiter la transpiration le temps que la bouture fabrique ses premières racines.",
+  "Pour priver totalement la bouture de lumière.",
+  "Pour empêcher les racines de pousser trop vite."
+]
+correct_index = 1
+explanation = "Sans racines, la bouture transpire sans pouvoir absorber d'eau : réduire la surface foliaire et cultiver à l'étouffée à la lumière tamisée évite le flétrissement fatal."
+
+[[questions]]
+id = "bou-q3"
+kind = "choice"
+image = "bouturage-marcottage-division.webp"
+prompt = "Au centre de la planche, quel est le principal avantage du marcottage (rameau arqué en terre) par rapport au bouturage détaché ?"
+options = [
+  "Il ne nécessite jamais d'arrosage ni de terre.",
+  "Le rameau reste nourri en eau et en sève par le pied mère pendant tout son enracinement : zéro risque de dessèchement et réussite proche de 100 %.",
+  "Il permet de croiser deux espèces différentes.",
+  "Il se réalise uniquement sur les tomates et laitues."
+]
+correct_index = 1
+explanation = "Tant qu'elle n'est pas sevrée, la marcotte bénéficie de toute la sève du pied mère : c'est la méthode royale pour les cassissiers, figuiers, noisetiers, vignes et romarins."
+
+[[questions]]
+id = "bou-q4"
+kind = "choice"
+prompt = "À quelle saison et comment réalise-t-on une bouture de bois sec (cassis, groseillier, vigne, figuier) presque sans aucun matériel ?"
+options = [
+  "En juillet en plein soleil dans du compost pur.",
+  "En plein repos hivernal (novembre à février, hors gel), en enfonçant les deux tiers d'un rameau d'un an (20–25 cm) directement en terre meuble à mi-ombre.",
+  "Au mois d'août avec toutes ses feuilles dans un sac hermétique.",
+  "Uniquement en laboratoire stérile."
+]
+correct_index = 1
+explanation = "Sans feuilles en hiver, le rameau ligneux ne transpire pas : il cicatrise lentement dans le sol frais et émet racines et bourgeons dès le réveil printanier."
+
+[[questions]]
+id = "bou-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour réussir une bouture herbacée ou semi-aoûtée, le substrat idéal est un mélange léger et pauvre (50 % terreau fin + 50 % sable grossier ou perlite) plutôt que du compost riche pur."
+answer = true
+explanation = "Vrai ! Les jeunes cals racinaires exigent avant tout de l'oxygène et de l'humidité régulière : un substrat trop riche et compact provoque la pourriture de la base avant même l'enracinement."

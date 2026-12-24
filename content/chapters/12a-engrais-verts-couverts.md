@@ -1,0 +1,79 @@
+Au [chapitre 5.1](/cours/grandes-familles-legumes), nous avons découvert un principe cardinal du sol vivant : **ne jamais laisser une planche nue entre deux cultures**. En agriculture conventionnelle, un engrais vert est détruit d'un coup de gyrobroyeur suivi d'un labour profond. En maraîchage biologique manuel — sans moteur ni retournement — la question devient tout autre : **quelles espèces associer selon la saison, comment les implanter entre deux légumes et surtout comment les détruire proprement à la main sans qu'elles n'envahissent la culture suivante ?**
+
+Ce chapitre vous donne la maîtrise agronomique complète des **couverts végétaux** : architecture racinaire, biologie de l'azote, formulation des mélanges *biomax*, fenêtres de semis selon les climats et quatre méthodes manuelles de destruction sans motoculteur.
+
+## 1. Ce que fait réellement un couvert vivant (au-delà du paillage mort)
+
+Un paillis de paille ou de feuilles mortes protège remarquablement le sol de la battance et de l'évaporation, mais il ne possède pas de **racines vivantes**. Or, la majorité du carbone stable qui bâtit l'humus et structure les agrégats ne vient pas des feuilles posées dessus : elle provient des **exsudats racinaires** (sucres liquides injectés par la photosynthèse directement dans la rhizosphère) et de la décomposition in situ des fines radicelles.
+
+Un engrais vert réussi remplit simultanément **six fonctions biologiques et physiques** :
+1. **Pompe à nitrates (CIPAN — Culture Intermédiaire Piège à Nitrates)** : à l'automne, les bactéries continuent de minéraliser l'azote organique en nitrates (`NO₃⁻`) très mobiles. Sans racines actives, les pluies d'hiver lessivent 30 à 80 kg d'azote par hectare vers la nappe phréatique. Une moutarde ou un seigle capture ces nitrates dans sa biomasse et vous les restitue au printemps suivant.
+2. **Fixation gratuite d'azote atmosphérique** : les Fabacées (vesce, trèfle incarnat, féverole, pois fourrager) hébergent dans leurs nodosités des bactéries *Rhizobium* qui transforment le diazote de l'air (`N₂`) en ammonium assimilable (`NH₄⁺`) — jusqu'à **80 à 150 unités d'azote par hectare** sur un cycle complet (soit 8 à 15 g d'azote pur par m², l'équivalent d'une belle brouette de compost pour 10 m²).
+3. **Décompactage biologique (la « grelinette vivante »)** : un radis fourrager ou une féverole descend son pivot jusqu'à 40–60 cm de profondeur ; une fois mort, sa racine laisse un conduit vertical tapissé de matière organique que colonisent aussitôt vers de terre et racines de tomates.
+4. **Agrégation grumeleuse de surface** : le chevelu dense des Poacées (seigle, avoine) enserre les particules d'argile et de limon dans un filet de glomaline (colle fongique des mycorhizes), transformant une terre battante en véritable semoule aérée.
+5. **Étouffement des adventices & effet allélopathique** : un couvert dense prive de lumière les jeunes annuelles ; le **seigle** et le **sarrasin** sécrètent en outre des composés allélopathiques qui freinent la levée des petites graines adventices (attention : attendez 2 à 3 semaines après destruction avant de semer des carottes !).
+6. **Assainissement biologique** : certaines Brassicacées (moutarde blanche, radis anti-nématodes) libèrent des **glucosinolates** qui freinent certains nématodes et champignons telluriques (*biofumigation* douce).
+
+## 2. Les 4 grandes familles d'engrais verts et l'art des mélanges « biomax »
+
+Semer une seule espèce (par exemple uniquement de la moutarde) fonctionne, mais associer **2 à 4 familles complémentaires** — ce que les agronomes appellent un **mélange biomax** — multiplie la biomasse racinaire et évite les déséquilibres de C/N au printemps.
+
+{{figure:engrais-verts-biomax.webp|Planche 1 — Complémentarité aérienne et souterraine d'un mélange biomax : nodosités azotées du trèfle incarnat (Fabacées), chevelu grumeleux du seigle (Poacées), pivot décompactant du radis fourrager/moutarde (Brassicacées) et floraison mellifère neutre en rotation de la phacélie.|Illustration aquarelle en coupe de sol montrant trèfle incarnat, seigle, moutarde-radis fourrager et phacélie avec leurs racines complémentaires}}
+
+| Famille | Espèces clés | Rôle majeur | Gélif ? | Attention rotation ! |
+| :--- | :--- | :--- | :--- | :--- |
+| **Fabacées** (Légumineuses) | Trèfle incarnat, vesce commune / velue, féverole, pois fourrager | Fixe `N₂` atmosphérique, C/N bas (12–15) → minéralisation rapide | Féverole de printemps gélive ; vesce d'hiver et trèfle incarnat **rustiques** | Éviter juste avant haricots ou petits pois (même famille) |
+| **Poacées** (Graminées) | Seigle d'hiver, avoine de printemps, avoine rude (*Avena strigosa*), sorgho | Chevelu racinaire ultra-dense, beaucoup de carbone stable (C/N 40–60), humus durable | Avoine de printemps gélive (~−6 °C) ; **seigle très rustique** (−20 °C) | Neutre vis-à-vis de tous nos légumes ! |
+| **Brassicacées** (Crucifères) | Moutarde blanche, radis fourrager (*daïkon* / chinois), colza | Levée éclair (4–5 j), pompe à `NO₃⁻`, pivot décompactant | Moutarde & radis fourrager **gélifs** dès −4 à −7 °C | **Ne jamais semer avant choux, radis, navets ou roquette** (hernie du chou, altises) |
+| **Hydrophyllacées / Polygonacées** | Phacélie, sarrasin (blé noir) | Couverture ultra-rapide (sarrasin en 6 semaines l'été !), fleurs mellifères, **100 % neutre** | **Très gélifs** (dès −2 à −5 °C) | **Aucune famille légumière commune** — passe partout ! |
+
+:::retenir L'équation d'or des mélanges : Céréale + Légumineuse
+Associer une Poacée (tuteur vertical + carbone structurant) à une Fabacée (liane ou rosette + azote gratuit) crée une synergie mesurable : le seigle ou l'avoine porte la vesce vers la lumière, les racines de céréale consomment l'azote libre et stimulent les nodosités de la légumineuse, et le mélange final présente un **rapport C/N idéal de 20 à 25** au printemps — zéro faim d'azote et humus durable !
+:::
+
+### Quatre mélanges prêts à l'emploi selon la fenêtre calendaire
+
+1. **Interculture d'été express (6 à 8 semaines, juin–août)** : **Sarrasin (60 %) + Phacélie (40 %)** (dose : 8–10 g/m²). Couvre le sol en 10 jours entre les pois/pommes de terre primeurs et les légumes d'automne (mâche, épinards, choux).
+2. **Hiver « zéro effort » pour débutants (semis fin août–septembre, planche libre tôt au printemps)** : **Avoine de printemps (50 %) + Phacélie (25 %) + Moutarde blanche ou Radis fourrager (25 %)** (dose : 12–15 g/m²). Tout gèle proprement entre décembre et janvier en climat tempéré/continental et laisse un tapis prêt à planter en mars !
+3. **Hiver « super-fertilité » avant tomates/courges (semis septembre–mi-octobre, plantation mi-mai)** : **Seigle d'hiver (50 %) + Vesce velue ou Trèfle incarnat (50 %)** (dose : 15–18 g/m²). Traverse l'hiver sans broncher, explose en biomasse en avril et nourrit généreusement vos Solanacées/Cucurbitacées de mi-mai.
+4. **Décompactage profond d'une terre lourde (semis fin août)** : **Féverole d'hiver (60 %) + Radis fourrager (20 %) + Phacélie (20 %)**. Deux pivots puissants + un chevelu de surface.
+
+## 3. Réussir le semis d'un engrais vert (les 3 erreurs qui font rater la levée)
+
+Un engrais vert mal semé donne trois tiges clairsemées au milieu du chiendent. Respectez trois gestes simples :
+- **Densité généreuse** : on sème volontairement serré (10 à 20 g/m² selon la taille des graines) pour fermer le couvert en moins de trois semaines et étouffer les adventices.
+- **Contact terre-graine impératif** : griffez les 2 premiers centimètres (jamais à travers 10 cm de paille sèche !), semez à la volée en deux passages croisés, recouvrez au râteau puis **plombez fermement** (en posant une planche et en marchant dessus, ou au dos du râteau).
+- **Humidité de départ** : semez impérativement **juste avant une pluie annoncée** (ou arrosez copieusement le soir même). En août-septembre sec, une graine qui germe puis sèche meurt en 48 heures.
+
+## 4. Comment détruire un engrais vert à la main (sans motoculteur ni chimie)
+
+C'est LE point qui effraie les maraîchers manuels : que faire en avril d'un mur de seigle et de vesce d'1,20 m de haut sans fraise rotative ? Voici les **quatre techniques manuelles éprouvées**, du plus simple au plus technique :
+
+{{schema:destruction-engrais-verts}}
+
+### 1) La destruction par le gel (la plus facile)
+Choisissez des espèces gélives (moutarde, phacélie, sarrasin, avoine de printemps, radis fourrager). Dès −5 à −7 °C prolongé, l'eau gèle dans leurs cellules et le couvert s'affaisse en un paillis doré facile à écarter au printemps. **Limite :** en climat océanique très doux ou méditerranéen littoral, l'hiver ne gèle parfois pas assez — prévoyez la méthode 2 ou 3 en secours !
+
+### 2) Le fauchage au stade « pleine floraison / début épiaison »
+C'est le secret physiologique majeur : **une plante annuelle coupée alors qu'elle est encore jeune (stade végétatif) repousse immédiatement**, car ses réserves sont encore dans les racines ! À l'inverse, **au moment précis de la floraison** (ou de l'épiaison chez le seigle), elle a mobilisé toute son énergie pour fleurir : un simple fauchage à ras du sol (cisaille à haie, faucille ou faux manuelle) la tue définitivement dans 90 % des cas, **avant la formation de graines viables** !
+- Laissez la biomasse fauchée **en paillis sur place** (elle fond en 3–4 semaines) ou transférez l'excédent sur une planche voisine.
+- **Attention délai semis direct** : après destruction d'une forte biomasse fraîche, attendez **2 à 3 semaines** avant de faire un semis fin (carottes, radis) pour éviter toute allélopathie ou fonte liée à la décomposition active — en revanche, vous pouvez **repiquer des plants en mottes/godets** (tomates, courgettes, choux) beaucoup plus tôt (dès 7–10 jours) en écartant légèrement les résidus !
+
+### 3) L'occultation par bâche opaque (3 à 4 semaines)
+C'est la méthode **100 % garantie zéro repousse** utilisée par presque toutes les micro-fermes manuelles sans travail du sol (Jean-Martin Fortier, Jesse Frost) :
+1. Fauchez ou couchez le couvert au ras du sol.
+2. Déroulez une **bâche d'ensilage noire/blanche** (face noire au soleil pour chauffer vite en avril) soigneusement lestée sur tous les bords.
+3. En **3 semaines par temps doux** (4–5 semaines en mars frais), les vers de terre et bactéries digèrent intégralement les tiges tendres et les repousses étiolées : quand vous retirez la bâche, la planche est **propre, sombre, humide et prête à planter** !
+
+### 4) Le roulage à la planche (*crimping* manuel)
+Sur un mélange haut **seigle + vesce** au stade floraison complète (mai), il suffit de fabriquer un « rouleau-faca du pauvre » : une simple planche de bois solide de 80 cm de large percée de deux trous reliés par une corde tenue à la main. On avance pas à pas en posant le pied sur la planche tous les 15 cm : les tiges creuses se plient, se brisent net au nœud et forment un **paillis couché dense et orienté** dans lequel on plante directement tomates, courges ou choux en écartant les tiges au transplantoir !
+
+:::attention L'erreur fatale : laisser monter à graines un couvert rustique
+Si vous attendez deux semaines de trop après la floraison du seigle, de la moutarde ou du trèfle incarnat, des milliers de graines tombent au sol et votre engrais vert devient une adventice tenace pendant deux ans. Notez systématiquement la **date prévisionnelle de destruction** dans votre [carnet de bord](/carnet) dès le jour du semis !
+:::
+
+## Atelier interactif : composer votre mélange biomax & plan de destruction
+
+Sélectionnez votre saison, l'état de votre sol, la famille du légume suivant et votre climat pour obtenir la formule exacte d'engrais vert et la méthode de destruction manuelle adaptée :
+
+{{widget:atelier-engrais-verts|Formulateur d'engrais verts biomax & destruction manuelle}}

@@ -111,6 +111,8 @@ pub struct CropEntry {
     pub mode: String,
     #[serde(default)]
     pub image: String,
+    #[serde(default)]
+    pub image_url: String,
     pub sow_months: Vec<u8>,
     pub plant_months: Vec<u8>,
     pub harvest_months: Vec<u8>,
@@ -158,6 +160,8 @@ pub struct DiagnosticCase {
     pub plants: Vec<String>,
     #[serde(default)]
     pub image: String,
+    #[serde(default)]
+    pub image_url: String,
     #[serde(default)]
     pub quick_check: String,
     pub symptom: String,
@@ -320,6 +324,7 @@ pub struct ChapterSummary {
     pub published: bool,
     pub reading_minutes: usize,
     pub cover_image: Option<String>,
+    pub cover_image_url: Option<String>,
     pub cover_width: Option<u32>,
     pub cover_height: Option<u32>,
     pub has_quiz: bool,
@@ -406,7 +411,7 @@ impl CourseCatalog {
         let crops_manifest: CropsManifest = toml::from_str(raw_crops)
             .map_err(|e| format!("Erreur de parsing dans content/crops.toml: {e}"))?;
         let climates = crops_manifest.climates;
-        let crops = crops_manifest.crops;
+        let mut crops = crops_manifest.crops;
 
         let raw_diagnostics = CONTENT_DIR
             .get_file("diagnostics.toml")
@@ -415,7 +420,7 @@ impl CourseCatalog {
         let diagnostics_manifest: DiagnosticsManifest = toml::from_str(raw_diagnostics)
             .map_err(|e| format!("Erreur de parsing dans content/diagnostics.toml: {e}"))?;
         let diagnostics_categories = diagnostics_manifest.categories;
-        let diagnostics_cases = diagnostics_manifest.cases;
+        let mut diagnostics_cases = diagnostics_manifest.cases;
 
         let raw_calendar = CONTENT_DIR
             .get_file("calendar.toml")
@@ -470,22 +475,24 @@ impl CourseCatalog {
                     }
 
                     // Validate cover image
-                    let (cover_width, cover_height) = if let Some(cov) = ch.cover_image.as_deref() {
-                        let img_path = format!("img/{cov}");
-                        if !asset_exists(&img_path) {
-                            return Err(format!(
-                                "Image de couverture introuvable pour {}: static/{img_path}",
-                                ch.slug
-                            ));
-                        }
-                        referenced_images.insert(cov.to_string());
-                        match webp_dimensions(cov) {
-                            Some((w, h)) => (Some(w), Some(h)),
-                            None => (None, None),
-                        }
-                    } else {
-                        (None, None)
-                    };
+                    let (cover_image_url, cover_width, cover_height) =
+                        if let Some(cov) = ch.cover_image.as_deref() {
+                            let img_path = format!("img/{cov}");
+                            if !asset_exists(&img_path) {
+                                return Err(format!(
+                                    "Image de couverture introuvable pour {}: static/{img_path}",
+                                    ch.slug
+                                ));
+                            }
+                            referenced_images.insert(cov.to_string());
+                            let url = asset_url(&img_path);
+                            match webp_dimensions(cov) {
+                                Some((w, h)) => (Some(url), Some(w), Some(h)),
+                                None => (Some(url), None, None),
+                            }
+                        } else {
+                            (None, None, None)
+                        };
 
                     let (raw_html, toc, reading_minutes, chapter_imgs) =
                         render_chapter_markdown(md_raw, &ch.slug, &declared_widgets)?;
@@ -543,6 +550,7 @@ impl CourseCatalog {
                         published: true,
                         reading_minutes,
                         cover_image: ch.cover_image.clone(),
+                        cover_image_url,
                         cover_width,
                         cover_height,
                         has_quiz: quiz.is_some(),
@@ -577,6 +585,7 @@ impl CourseCatalog {
                         published: false,
                         reading_minutes: 0,
                         cover_image: ch.cover_image,
+                        cover_image_url: None,
                         cover_width: None,
                         cover_height: None,
                         has_quiz: false,
@@ -611,8 +620,8 @@ impl CourseCatalog {
         }
 
         let mut seen_crop_slugs = HashSet::new();
-        for c in &crops {
-            if !seen_crop_slugs.insert(c.slug.as_str()) {
+        for c in &mut crops {
+            if !seen_crop_slugs.insert(c.slug.clone()) {
                 return Err(format!("Slug de légume dupliqué : {}", c.slug));
             }
             if !valid_chapters.contains(&c.chapter_slug) {
@@ -622,12 +631,14 @@ impl CourseCatalog {
                 ));
             }
             if !c.image.is_empty() {
-                if !asset_exists(&format!("img/{}", c.image)) {
+                let img_path = format!("img/{}", c.image);
+                if !asset_exists(&img_path) {
                     return Err(format!(
-                        "Illustration introuvable pour le légume '{}' : static/img/{}",
-                        c.name, c.image
+                        "Illustration introuvable pour le légume '{}' : static/{img_path}",
+                        c.name
                     ));
                 }
+                c.image_url = asset_url(&img_path);
                 referenced_images.insert(c.image.clone());
             }
         }
@@ -639,8 +650,8 @@ impl CourseCatalog {
             }
         }
         let mut seen_diag_cases = HashSet::new();
-        for d in &diagnostics_cases {
-            if !seen_diag_cases.insert(d.id.as_str()) {
+        for d in &mut diagnostics_cases {
+            if !seen_diag_cases.insert(d.id.clone()) {
                 return Err(format!("Cas de diagnostic dupliqué : {}", d.id));
             }
             if !seen_diag_cats.contains(d.category.as_str()) {
@@ -656,12 +667,14 @@ impl CourseCatalog {
                 ));
             }
             if !d.image.is_empty() {
-                if !asset_exists(&format!("img/{}", d.image)) {
+                let img_path = format!("img/{}", d.image);
+                if !asset_exists(&img_path) {
                     return Err(format!(
-                        "Illustration introuvable pour le cas diagnostic '{}' : static/img/{}",
-                        d.id, d.image
+                        "Illustration introuvable pour le cas diagnostic '{}' : static/{img_path}",
+                        d.id
                     ));
                 }
+                d.image_url = asset_url(&img_path);
                 referenced_images.insert(d.image.clone());
             }
         }
@@ -982,8 +995,8 @@ fn validate_internal_markdown_links(
     chapter_slug: &str,
     valid_chapters: &HashSet<String>,
     glossary_slugs: &HashSet<&str>,
-    crop_slugs: &HashSet<&str>,
-    diag_ids: &HashSet<&str>,
+    crop_slugs: &HashSet<String>,
+    diag_ids: &HashSet<String>,
     sheet_ids: &HashSet<&str>,
 ) -> Result<(), String> {
     let mut rest = md;

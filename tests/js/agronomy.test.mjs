@@ -113,3 +113,95 @@ test("computeBrineSalt computes 2% dry-salting and 3% brine salt mass", () => {
   assert.equal(computeBrineSalt("brine", 2).saltG, 60);
 });
 
+
+import {
+  buildCalendarIcs,
+  computeBalconyBox,
+  computeIrrigationMinutes,
+  computeOrganicNpkBalance,
+} from "../../static/js/agronomy-math.js";
+
+test("computeBalconyBox calculates volume, 50/30/20 mix, and 350 kg/m² safety limit", () => {
+  const light = computeBalconyBox({ lengthCm: 100, widthCm: 45, depthCm: 40, wetKgPerL: 0.72 });
+  assert.equal(light.areaM2, 0.45);
+  assert.equal(light.overBalconyLimit, false);
+  assert.equal(light.terreauL + light.compostL + light.perliteL, light.soilLiters);
+
+  const heavySoil = computeBalconyBox({ lengthCm: 100, widthCm: 50, depthCm: 50, wetKgPerL: 1.35 });
+  assert.equal(heavySoil.overBalconyLimit, true);
+  assert.ok(heavySoil.loadKgM2 > 350);
+});
+
+test("computeIrrigationMinutes computes exact T-Tape runtime and checks source flow capacity", () => {
+  // 3 lines * 5 L/h/m = 15 L/h per linear m -> 18.75 mm/h on 0.8 m bed.
+  // 4 beds of 15 m -> 4 * 15 * 15 = 900 L/h <= 1530 L/h (85% of 1800).
+  const ok = computeIrrigationMinutes({
+    isSprinkler: false,
+    lhPerM: 5.0,
+    linesPerBed: 3,
+    bedLengthM: 15,
+    bedsOnZone: 4,
+    etpMmDay: 5,
+    daysBetween: 2,
+    mulched: false,
+    sourceFlowLh: 1800,
+  });
+  assert.equal(ok.targetMm, 10);
+  assert.equal(ok.mmPerHour, 18.8);
+  assert.equal(ok.zoneFlowLh, 900);
+  assert.equal(ok.flowOk, true);
+  assert.equal(ok.minutes, 32);
+
+  const overloaded = computeIrrigationMinutes({
+    isSprinkler: false,
+    lhPerM: 5.0,
+    linesPerBed: 3,
+    bedLengthM: 15,
+    bedsOnZone: 10,
+    sourceFlowLh: 1200,
+  });
+  assert.equal(overloaded.flowOk, false);
+});
+
+test("computeOrganicNpkBalance flags phosphorus overload when relying solely on heavy compost", () => {
+  const balanced = computeOrganicNpkBalance({
+    targetN: 18,
+    targetP: 6.5,
+    targetK: 26,
+    moPct: 4,
+    coverCrop: true,
+    compostKgM2: 6,
+    hornGM2: 30,
+    kaliGM2: 20,
+  });
+  assert.equal(balanced.pOverload, false);
+  assert.ok(balanced.pctN >= 95 && balanced.pctN <= 130);
+
+  const compostOnly = computeOrganicNpkBalance({
+    targetN: 18,
+    targetP: 6.5,
+    targetK: 26,
+    moPct: 4,
+    coverCrop: false,
+    compostKgM2: 20,
+    hornGM2: 0,
+    kaliGM2: 0,
+  });
+  assert.equal(compostOnly.pOverload, true);
+  assert.ok(compostOnly.pctP > 200);
+});
+
+test("buildCalendarIcs generates valid RFC 5545 VCALENDAR with climate-adapted monthly VEVENTs", () => {
+  const ics = buildCalendarIcs(
+    [{ number: 3, name: "Mars", headline: "Semis de printemps", summary: "La terre se réchauffe.", tasks: ["Semer radis, carottes"] }],
+    [{ name: "Carotte", sow_months: [3], plant_months: [], harvest_months: [7] }],
+    { id: "tempere", label: "Climat tempéré", spring_shift_months: 0, autumn_shift_months: 0 },
+    2026
+  );
+  assert.ok(ics.startsWith("BEGIN:VCALENDAR\r\n"));
+  assert.ok(ics.includes("BEGIN:VEVENT\r\n"));
+  assert.ok(ics.includes("DTSTART;VALUE=DATE:20260301\r\n"));
+  assert.ok(ics.includes("À semer : Carotte"));
+  assert.ok(ics.includes("Semer radis\\, carottes"));
+  assert.ok(ics.trimEnd().endsWith("END:VCALENDAR"));
+});

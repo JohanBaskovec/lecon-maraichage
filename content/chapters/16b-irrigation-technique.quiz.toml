@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 16.2 — Irrigation technique, pression & zonage"
+intro = "Cinq questions pour concevoir un réseau basse pression fiable, protéger vos goutteurs et calculer vos temps d'arrosage."
+
+[[questions]]
+id = "irr-q1"
+kind = "choice"
+image = "reseau-irrigation-collecteur.webp"
+prompt = "Sur la tête de réseau illustrée sur la planche, quel est le rôle indispensable du cylindre à tamis (130 µm) placé en tout début de ligne avant le régulateur et les gaines ?"
+options = [
+  "Augmenter la pression d'eau à 6 bars.",
+  "Retenir le sable, le limon et les algues fines afin d'empêcher le colmatage définitif des minuscules labyrinthes des gaines goutte-à-goutte.",
+  "Injecter du chlore dans l'eau de pluie.",
+  "Mesurer la température de la serre."
+]
+correct_index = 1
+explanation = "Sans filtration 130 µm (120 mesh) en tête de réseau, une eau de cuve, de puits ou même de réseau finit immanquablement par boucher les goutteurs."
+
+[[questions]]
+id = "irr-q2"
+kind = "choice"
+prompt = "Pourquoi installe-t-on un régulateur de pression taré à ~1 bar sur la branche goutte-à-goutte (T-Tape) alors que la pression domestique arrive à 3,5 bars ?"
+options = [
+  "Parce que l'eau coule plus froid à 1 bar.",
+  "Parce que les gaines T-Tape à paroi mince travaillent à 0,6–1 bar maximum et risquent d'éclater ou de débit irrégulier au-delà de 1,5 bar.",
+  "Parce que 3,5 bars est insuffisant pour faire couler un goutteur.",
+  "Pour empêcher le compteur d'eau de tourner."
+]
+correct_index = 1
+explanation = "La T-Tape est conçue pour la basse pression (0,6–1 bar). En revanche, la branche micro-asperseurs doit être branchée EN AMONT de ce régulateur 1 bar pour disposer de 2–2,5 bars."
+
+[[questions]]
+id = "irr-q3"
+kind = "choice"
+image = "reseau-irrigation-collecteur.webp"
+prompt = "Pourquoi un maraîcher associe-t-il des gaines goutte-à-goutte (planche de droite) ET des micro-asperseurs (planche de gauche) sur des vannes séparées ?"
+options = [
+  "Uniquement pour dépenser deux fois plus en raccords.",
+  "Parce que le goutte-à-goutte garde le feuillage sec sur tomates/serre (zéro mildiou), tandis que la micro-aspersion humidifie uniformément toute la surface pour la levée des semis directs fins (carottes, radis, mesclun).",
+  "Parce que les carottes ne peuvent jamais être arrosées au goutte-à-goutte.",
+  "Parce que les tomates adorent avoir les feuilles mouillées chaque soir."
+]
+correct_index = 1
+explanation = "Chaque émetteur a sa spécialité : micro-aspersion fine pour la germination des semis denses et le faux-semis, goutte-à-goutte pour les légumes-fruits, les serres et les planches paillées."
+
+[[questions]]
+id = "irr-q4"
+kind = "choice"
+prompt = "Un robinet délivre 1 500 L/h. Vous posez 3 gaines T-Tape (5 L/h/m chacune) sur des planches de 15 m. Combien de planches pouvez-vous arroser SIMULTANÉMENT sur une même vanne en gardant 20 % de marge ?"
+options = [
+  "1 planche seulement.",
+  "5 planches maximum (1 planche consomme 3 × 5 × 15 = 225 L/h ; 5 planches = 1 125 L/h ≤ 1 200 L/h utiles).",
+  "20 planches en même temps.",
+  "Le débit du robinet n'a aucune importance."
+]
+correct_index = 1
+explanation = "1 planche de 15 m avec 3 lignes à 5 L/h/m demande 225 L/h. Avec 1 500 L/h disponibles (1 200 L/h utiles), on ouvre au maximum 5 planches par secteur pour garantir une pression égale partout !"
+
+[[questions]]
+id = "irr-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : En agronomie, 1 millimètre (1 mm) de pluie ou d'arrosage correspond exactement à 1 litre d'eau par mètre carré de surface cultivée."
+answer = true
+explanation = "Vrai ! C'est la conversion magique de l'irrigation : un besoin de 10 mm sur une planche de 12 m² équivaut exactement à 120 litres d'eau."

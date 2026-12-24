@@ -1,0 +1,64 @@
+title = "Contrôle du chapitre 16.3 — Ergonomie de récolte, lavage & post-récolte"
+intro = "Cinq questions pour préserver la turgescence, organiser votre station de lavage et maîtriser températures et éthylène."
+
+[[questions]]
+id = "pos-q1"
+kind = "choice"
+image = "station-lavage-recolte.webp"
+prompt = "En maraîchage diversifié manuel, quelle part approximative du temps de travail annuel représentent la récolte, le lavage, le conditionnement et la vente ?"
+options = [
+  "Environ 10 % seulement.",
+  "55 à 65 % du temps de travail total : c'est donc le premier poste à organiser ergonomiquement (tables à hauteur de hanches, flux continu, chariot).",
+  "Moins de 5 %.",
+  "95 % du temps."
+]
+correct_index = 1
+explanation = "La récolte et le post-récolte forment plus de la moitié des heures annuelles d'une micro-ferme : gagner 20 % d'efficacité à la station de lavage transforme votre semaine !"
+
+[[questions]]
+id = "pos-q2"
+kind = "choice"
+image = "station-lavage-recolte.webp"
+prompt = "Sur la station de lavage illustrée, quel est l'intérêt précis des deux bacs d'eau froide suivis d'une essoreuse pour le mesclun et les épinards ?"
+options = [
+  "Faire gonfler les feuilles pour augmenter le poids d'eau vendu.",
+  "Réaliser un hydrocooling rapide (évacuer la chaleur de champ 15× plus vite que l'air) puis éliminer toute eau libre en surface afin que les feuilles restent croquantes 7 à 10 jours sans pourrir.",
+  "Cuire légèrement les feuilles avant stockage.",
+  "Retirer le goût amer des tomates."
+]
+correct_index = 1
+explanation = "L'hydrocooling chute instantanément la respiration des feuilles, et l'essorage doux supprime l'eau libre responsable des pourritures bactériennes en caisse."
+
+[[questions]]
+id = "pos-q3"
+kind = "choice"
+image = "legume-tomate.webp"
+prompt = "Pourquoi ne doit-on JAMAIS stocker tomates, courgettes, concombres, haricots verts ni basilic au réfrigérateur à 2–4 °C ?"
+options = [
+  "Parce qu'ils dégagent trop de chaleur et font fondre le frigo.",
+  "Parce que ces cultures d'origine chaude subissent des dommages par le froid (chilling injury) : perte définitive des arômes de la tomate, noircissement du basilic et piqûres sur courgettes/haricots. Ils se gardent à 10–14 °C !",
+  "Parce qu'ils gèlent dès +6 °C.",
+  "Uniquement par manque de place."
+]
+correct_index = 1
+explanation = "Sous 10 °C, les membranes cellulaires et enzymes aromatiques des tomates et du basilic sont altérées de manière irréversible : la Zone 2 (10–14 °C) préserve toute leur qualité gastronomique."
+
+[[questions]]
+id = "pos-q4"
+kind = "choice"
+prompt = "Que se passe-t-il si vous stockez dans la même pièce fermée vos caisses de pommes et tomates mûres juste à côté de vos carottes, salades et brocolis ?"
+options = [
+  "Les carottes deviennent plus sucrées.",
+  "L'éthylène (C₂H₄) émis par les pommes et tomates fait rougir/flétrir les salades, jaunir les brocolis et rend les carottes amères !",
+  "Rien du tout : les légumes ne communiquent pas entre eux.",
+  "Les tomates deviennent vertes."
+]
+correct_index = 1
+explanation = "L'éthylène est une puissante hormone gazeuse de maturation/sénescence : les producteurs forts (pommes, poires, tomates, melons) doivent toujours être séparés des légumes sensibles."
+
+[[questions]]
+id = "pos-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Cueillir ses salades, radis et épinards à l'aube (6 h–8 h) lorsqu'ils sont au maximum de turgescence et de fraîcheur triple souvent leur durée de conservation par rapport à une récolte à 15 h en plein soleil."
+answer = true
+explanation = "Vrai ! La fraîcheur nocturne maximise la pression d'eau cellulaire et évite d'emporter une chaleur de champ élevée qui accélère la dégradation."

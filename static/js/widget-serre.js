@@ -1,0 +1,205 @@
+import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+
+const host = document.querySelector('[data-widget="atelier-serre"]');
+
+if (host) {
+  const SCENARIOS = [
+    {
+      id: "gel",
+      title: "Nuit claire de janvier (−6 °C dehors)",
+      summary: "Vos laitues d'hiver et épinards sont en place. Le ciel est dégagé et sans vent : forte perte radiative attendue avant l'aube.",
+      extTemp: -6,
+      extHr: 75,
+      target: "Maintenir les cultures au-dessus de −1 °C sans aucune dépense d'énergie.",
+      check: (cfg) => cfg.vents === "closed" && cfg.p17 === true && cfg.watering !== "evening",
+      evalText: (cfg) => {
+        const tempIn = -6 + (cfg.vents === "closed" ? 2 : 0) + (cfg.p17 ? 5.5 : 0);
+        const hr = cfg.vents === "closed" ? (cfg.watering === "evening" ? 95 : 82) : 76;
+        const ok = tempIn >= -0.5 && hr < 90;
+        return {
+          tempIn: Number(tempIn.toFixed(1)),
+          hr,
+          ok,
+          msg: ok
+            ? "Bravo ! Tunnel fermé + double couverture interne P17 maintiennent environ +1,5 °C au ras des feuilles : vos laitues passent −6 °C sans une brûlure."
+            : tempIn < -0.5
+              ? "Trop froid au ras des cultures ! Fermez les portes pour la nuit ET ajoutez des arceaux + voile P17 pour obtenir le gain de +5 à +8 °C."
+              : "Attention : arroser le soir en hiver fait grimper l'humidité à 95 % et déclenche le botrytis sous le voile !",
+        };
+      },
+    },
+    {
+      id: "printemps",
+      title: "Matinée fraîche et humide de mars (+8 °C dehors, 92 % HR dedans)",
+      summary: "De grosses gouttes de condensation tombent du plafond sur vos jeunes laitues et fraisiers. Le soleil perce à 9 h.",
+      extTemp: 8,
+      extHr: 70,
+      target: "Faire descendre l'hygrométrie sous 75 % et éviter le botrytis tout en gardant de la douceur le soir.",
+      check: (cfg) => cfg.vents === "day" && cfg.watering === "morning" && !cfg.shade,
+      evalText: (cfg) => {
+        const tempIn = cfg.vents === "closed" ? 24 : cfg.vents === "day" ? 17 : 11;
+        const hr = cfg.vents === "closed" ? 94 : cfg.watering === "evening" ? 86 : 66;
+        const ok = cfg.vents === "day" && cfg.watering === "morning" && !cfg.shade;
+        return {
+          tempIn,
+          hr,
+          ok,
+          msg: ok
+            ? "Pilotage idéal ! Aérer dès le matin chasse la condensation (66 % HR), l'arrosage matinal au pied laisse le sol sec avant la nuit, et refermer 1 h avant le coucher du soleil garde la chaleur."
+            : cfg.vents === "closed"
+              ? "Serre confinée à 94 % HR : le botrytis va ravager vos laitues en 48 h ! Ouvrez les pignons dès le matin."
+              : cfg.watering === "evening"
+                ? "Jamais d'arrosage le soir sous tunnel : la vapeur d'eau se condense toute la nuit sur les feuilles."
+                : cfg.shade
+                  ? "Pas besoin d'ombrage en mars : vos plants ont besoin de chaque photon printanier !"
+                  : "En mars, laisser ouvert toute la nuit refroidit inutilement le sol : préférez l'aération de journée (fermeture 1 h avant la nuit).",
+        };
+      },
+    },
+    {
+      id: "canicule",
+      title: "Canicule de juillet (+33 °C dehors, tomates en pleine floraison)",
+      summary: "Sans intervention, la serre grimpe à 44 °C : les fleurs de tomates coulent (pollen stérile dès 35 °C) et les fruits brûlent.",
+      extTemp: 33,
+      extHr: 42,
+      target: "Maintenir la serre sous 33 °C pour préserver la fertilité du pollen et éviter le cul noir.",
+      check: (cfg) => cfg.vents === "24h" && cfg.shade === true && cfg.watering === "morning" && !cfg.p17,
+      evalText: (cfg) => {
+        let tempIn = 44;
+        if (cfg.vents === "day") tempIn -= 4;
+        if (cfg.vents === "24h") tempIn -= 7;
+        if (cfg.shade) tempIn -= 6;
+        if (cfg.p17) tempIn += 4;
+        const hr = cfg.vents === "24h" ? 52 : 70;
+        const ok = tempIn <= 33 && cfg.watering === "morning" && !cfg.p17;
+        return {
+          tempIn,
+          hr,
+          ok,
+          msg: ok
+            ? "Impeccable ! Ouverture intégrale 24 h/24 (pignons + côtés relevés) + filet d'ombrage/blanc horticole extérieur ramènent la serre à ~31 °C : le pollen reste 100 % fertile !"
+            : tempIn > 33
+              ? `Il fait encore ${tempIn} °C sous la bâche (> 35 °C = stérilité pollinique !). Ouvrez 24 h/24 ET posez l'ombrage par l'extérieur (sans voile P17).`
+              : "Pensez à arroser généreusement le matin au pied pour que les tomates affrontent la transpiration de midi sans stress hydrique.",
+        };
+      },
+    },
+  ];
+
+  let idx = 0;
+  let cfg = { vents: "closed", p17: false, shade: false, watering: "evening" };
+  let solved = new Set();
+  let done = isExerciseCompletedLocal("atelier-serre");
+
+  function render() {
+    const sc = SCENARIOS[idx];
+    const res = sc.evalText(cfg);
+    if (res.ok) {
+      solved.add(sc.id);
+      if (solved.size === SCENARIOS.length && !done) {
+        done = true;
+        recordExerciseComplete("atelier-serre");
+      }
+    }
+
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Simulateur serre froide • Chapitre 14.2</p>
+          <h3>Pilotez l'aération, l'ombrage et la double couverture (${solved.size}/${SCENARIOS.length} validés)</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
+          ${done ? "✓ Pilote de serre validé" : `Scénario ${idx + 1}/${SCENARIOS.length}`}
+        </span>
+      </div>
+
+      <div class="lab-tabs" role="tablist">
+        ${SCENARIOS.map(
+          (s, i) => `
+          <button type="button" class="btn ${i === idx ? "btn-primary" : "btn-ghost"}" data-tab="${i}">
+            ${solved.has(s.id) ? "✓ " : ""}${i + 1}. ${escapeHtml(s.title.split("(")[0].trim())}
+          </button>`
+        ).join("")}
+      </div>
+
+      <div class="lab-scenario-box">
+        <h4>${escapeHtml(sc.title)}</h4>
+        <p>${escapeHtml(sc.summary)}</p>
+        <p class="muted"><strong>Objectif :</strong> ${escapeHtml(sc.target)}</p>
+      </div>
+
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Ouverture portes &amp; latéraux</span>
+          <select class="season-select" data-c="vents">
+            <option value="closed" ${cfg.vents === "closed" ? "selected" : ""}>Fermé 24 h/24</option>
+            <option value="day" ${cfg.vents === "day" ? "selected" : ""}>Ouvert le matin (8 h 30), fermé 1 h avant la nuit</option>
+            <option value="24h" ${cfg.vents === "24h" ? "selected" : ""}>Ouvert intégralement 24 h/24 (pignons + côtés)</option>
+          </select>
+        </label>
+
+        <label class="lab-field">
+          <span>Horaire d'arrosage</span>
+          <select class="season-select" data-c="watering">
+            <option value="morning" ${cfg.watering === "morning" ? "selected" : ""}>Le matin au pied (sol sec avant la nuit)</option>
+            <option value="evening" ${cfg.watering === "evening" ? "selected" : ""}>Le soir par aspersion</option>
+            <option value="none" ${cfg.watering === "none" ? "selected" : ""}>Pas d'arrosage (repos / gel)</option>
+          </select>
+        </label>
+
+        <label class="lab-field lab-checkbox-field">
+          <input type="checkbox" ${cfg.p17 ? "checked" : ""} data-b="p17" />
+          <span>Arceaux internes + voile P17/P30 (double couverture)</span>
+        </label>
+
+        <label class="lab-field lab-checkbox-field">
+          <input type="checkbox" ${cfg.shade ? "checked" : ""} data-b="shade" />
+          <span>Filet d'ombrage 40 % ou blanc horticole (EXTÉRIEUR)</span>
+        </label>
+      </div>
+
+      <div class="calc-kpi-grid">
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Température aux plantes</span>
+          <strong class="calc-kpi-val">${res.tempIn > 0 ? "+" : ""}${res.tempIn} °C</strong>
+          <small>Extérieur : ${sc.extTemp > 0 ? "+" : ""}${sc.extTemp} °C</small>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Hygrométrie interne</span>
+          <strong class="calc-kpi-val">${res.hr} % HR</strong>
+          <small>${res.hr > 85 ? "⚠ Risque botrytis / clado" : "Air sain & équilibré"}</small>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Verdict agronomique</span>
+          <strong class="calc-kpi-val">${res.ok ? "✓ Optimal" : "À ajuster"}</strong>
+          <small>${solved.size}/${SCENARIOS.length} scénarios maîtrisés</small>
+        </div>
+      </div>
+
+      <div class="lab-feedback ${res.ok ? "is-ok" : "is-warn"}" role="status">
+        ${escapeHtml(res.msg)}
+      </div>
+    `;
+
+    host.querySelectorAll("[data-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        idx = Number(btn.dataset.tab);
+        render();
+      });
+    });
+    host.querySelectorAll("[data-c]").forEach((sel) => {
+      sel.addEventListener("change", () => {
+        cfg[sel.dataset.c] = sel.value;
+        render();
+      });
+    });
+    host.querySelectorAll("[data-b]").forEach((cb) => {
+      cb.addEventListener("change", () => {
+        cfg[cb.dataset.b] = cb.checked;
+        render();
+      });
+    });
+  }
+
+  render();
+}

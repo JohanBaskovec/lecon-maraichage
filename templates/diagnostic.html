@@ -62,9 +62,9 @@
         data-diag-kind="{{ c.kind }}"
         data-diag-text="{{ c.symptom }} {{ c.diagnosis }} {{ c.cause }} {{ c.action_now }} {{ c.prevention }} {{ c.kind_label }} {{ c.quick_check }}"
       >
-        {% if !c.image.is_empty() %}
+        {% if !c.image_url.is_empty() %}
         <div class="diag-card-thumb">
-          <img src="/static/img/{{ c.image }}" alt="Planche d'identification : {{ c.diagnosis }}" loading="lazy" decoding="async">
+          <img src="{{ c.image_url }}" alt="Planche d'identification : {{ c.diagnosis }}" loading="lazy" decoding="async">
         </div>
         {% endif %}
         <div class="diag-card-top">

@@ -1,0 +1,62 @@
+D'un côté, les **Cucurbitacées** (courgette, concombre, potimarron, butternut, melon) : championnes absolues de la biomasse estivale, capables de produire 15 à 25 kg de fruits sur trois mètres carrés si l'on respecte leur biologie florale. De l'autre, les **Brassicacées** (chou pommé, brocoli, chou-fleur, chou kale, radis d'hiver, navet) : piliers nutritionnels de l'automne et de l'hiver, mais cible préférée des altises, piérides et de la redoutable hernie du chou.
+
+Ce dossier lève le voile sur **les vrais mécanismes physiologiques de ces deux familles** : pourquoi les premières fleurs de courgette ne donnent pas de fruits, **la vérité agronomique sur la taille des courges et melons**, la conduite verticale du concombre, et la prévention intégrale de la **hernie du chou** et des carences en bore.
+
+## 1. Biologie florale des Cucurbitacées : mâles, femelles et sex-ratio
+
+Toutes nos Cucurbitacées potagères sont **monoïques** : un même pied porte séparément des **fleurs mâles** (sur tige longue et fine, riches en pollen) et des **fleurs femelles** (reconnaissables immédiatement à l'ovaire renflé — un minuscule fruit déjà visible juste derrière les pétales).
+
+{{figure:fleurs-cucurbitacees-choux.webp|Planche 1 — Deux diagnostics clés en un coup d'œil : à gauche, fleur mâle (tige fine) et fleur femelle (mini-fruit sous les pétales) de courgette pollinisées par un bourdon ; à droite, comparaison entre un chou sain au chevelu blanc et un chou atteint de hernie (galles racinaires renflées en sol acide humide).|Illustration aquarelle montrant fleurs mâle et femelle de courgette avec bourdon, puis racines saines de chou face à une hernie du chou}}
+
+### Pourquoi n'y a-t-il que des fleurs mâles en juin (ou par canicule) ?
+Le **sex-ratio** (proportion de fleurs mâles vs femelles) est régulé par l'éthylène et les gibbérellines de la plante, directement influencés par la lumière et la température :
+- **En tout début de floraison**, la plante émet d'abord 10 à 15 fleurs mâles pendant une à deux semaines pour « recruter » bourdons et abeilles sur la zone avant d'ouvrir ses premières fleurs femelles : c'est **100 % normal !**
+- **Par jours très longs + très fortes chaleurs (> 32–34 °C)** ou stress hydrique, le pied bascule à nouveau vers les fleurs mâles. Un paillage épais (10 cm), des arrosages réguliers et des fleurs mellifères (bourrache, phacélie) ramènent vite l'équilibre.
+- **Fleurs éphémères** : chaque fleur de courgette ou de courge ne s'ouvre qu'**une seule matinée** (entre 6 h et 11 h). Par temps frais ou pluvieux où les bourdons volent peu, une pollinisation manuelle au pinceau (ou en frottant l'étamine d'une fleur mâle au cœur de la fleur femelle avant 10 h) sauve immédiatement la récolte !
+
+## 2. La vérité agronomique sur la taille des courges, concombres et melons
+
+Peu de sujets suscitent autant de conseils contradictoires que la taille des Cucurbitacées. Voici ce que montre la physiologie végétale :
+
+{{schema:taille-melon-concombre}}
+
+### 1) Courges de garde (potimarron, butternut, musquée) & courgettes : NE PAS TAILLER !
+- Contrairement au vieux mythe qui conseille de « couper au-dessus de la 2e feuille après chaque fruit pour concentrer la sève », **les essais maraîchers montrent que tailler une courge réduit à la fois le rendement total et le taux de sucre (°Brix) des fruits !**
+- Pourquoi ? Parce que chaque grande feuille est un panneau solaire qui fabrique les sucres nécessaires au remplissage des fruits, et les tiges rampantes émettent aux nœuds des **racines adventives** qui augmentent l'autonomie en eau.
+- **Le seul cas où l'on pince une courge** : fin août (30 à 40 jours avant les gelées), on peut couper l'extrémité des tiges pour stopper les nouveaux petits fruits tardifs qui n'auront pas le temps de mûrir, tout en conservant **tout le feuillage existant**.
+
+### 2) Concombre : la conduite verticale (inspirée des maraîchers hollandais)
+Laisser courir un concombre au sol expose les fruits aux limaces, les courbe en croissant et occupe 1,5 m². **Palissez-le à la verticale** (treillis, grillage ou simple ficelle enroulée en spirale sur 1,80 m au bord Nord de la planche) :
+- Supprimez les **3 à 4 premiers petits fruits et gourmands** des 40 premiers centimètres de tige : le plant bâtit ainsi un système racinaire et foliaire puissant avant de produire !
+- Au-dessus, laissez filer la tige principale (ou 2 tiges) et pincez les rameaux latéraux courts à 1–2 feuilles après un fruit si la végétation devient trop dense. Résultat : des concombres longs, droits, propres, aérés (beaucoup moins d'oïdium) et une récolte multipliée par deux au m² !
+
+### 3) Melon : une taille ciblée (uniquement en climat frais/tempéré)
+Chez les variétés classiques non sélectionnées « sans taille » (*Charentais* traditionnel), les fleurs femelles apparaissent surtout sur les **rameaux secondaires et tertiaires**, rarement sur la tige principale :
+- **En climat frais ou tempéré** (saison courte), **pincez la tige principale au-dessus de la 2e vraie feuille** (quand le plant a 4 feuilles) pour déclencher aussitôt deux belles branches latérales, puis raccourcissez ces branches après 3–4 feuilles pour faire surgir les rameaux fructifères plus tôt ! Conservez 4 à 6 fruits maximum par pied (posez chaque melon sur une tuile ou ardoise chaude qui restitue la chaleur la nuit).
+- **En climat méditerranéen chaud** (ou avec des variétés modernes dites *sans taille* comme *Ancien Vieille France* / *Petit Gris de Rennes* vigoureux), laissez pousser naturellement : les plaies de taille sous chaleur favorisent la pourriture bactérienne.
+
+## 3. Brassicacées (Choux, Brocolis, Chou-fleur, Kale, Navets) : exigences, hernie et bore
+
+Les choux sont des athlètes gourmands, exigeants en **azote doux**, en **calcium**, en **soufre** et en **bore**, qui détestent les à-coups d'eau et les sols acides.
+
+### 1) La hernie du chou (*Plasmodiophora brassicae*) : l'ennemi invisible à prévenir absolument
+Ce protiste du sol provoque des **galles énormes et bosselées sur les racines** (voir Planche 1) : les choux flétrissent au soleil dès midi malgré un sol humide, jaunissent et ne forment jamais de pomme. **Ses spores survivent jusqu'à 10 à 15 ans dans le sol !**
+- **Les 3 armes 100 % préventives** :
+  1. **Un pH neutre à légèrement basique (6,8 à 7,2)** : les spores de hernie germent surtout en **sol acide (pH < 6,2) et mal drainé**. En sol acide, corrigez doucement au lithothamne/dolomie avant l'année des choux !
+  2. **Rotation stricte de 4 ans minimum** sans aucune Brassicacée (y compris moutarde blanche et radis fourrager en engrais vert !).
+  3. **Plants sains maison ou bio certifiés** : inspectez toujours les racines des plants achetés avant de les introduire chez vous. En cas de plant atteint, arrachez-le et **évacuez-le hors du compost**.
+
+### 2) Carence en bore (tige creuse du brocoli/chou-fleur) & repiquage profond
+- Si la tige centrale de vos brocolis ou choux-fleurs devient **creuse et brunie à l'intérieur** (ou la pomme de chou-fleur brunit), c'est souvent une **carence en bore** — aggravée en sol très sec ou très calcaire fraîchement chaulé. La parade : compost mûr régulier (riche en oligo-éléments), paillage frais et humidité constante.
+- **Le repiquage gagnant du chou** : enterrez la tige **jusqu'aux cotylédons** (comme la tomate !) et **bornez très fermement** au pied pour ancrer la plante contre le vent. Recouvrez aussitôt d'un **filet maille 0,8 mm** : vous éliminez simultanément piéride du chou, noctuelle, aleurode, altise et mouche du chou sans jamais rien pulvériser !
+- **Astuce brocoli à jets vs chou-fleur** : pour un débutant ou en été chaud, le **brocoli à jets** (*Calabrais*, *Purple Sprouting*) est trois fois plus facile et productif que le chou-fleur : une fois la tête centrale coupée, il produit des dizaines de bouquets latéraux pendant deux mois !
+
+:::retenir Rappel crucial pour les choux-fleurs : le blanchiment de la pomme
+Dès que la pomme blanche du chou-fleur atteint la taille d'une orange, **cassez ou repliez deux grandes feuilles extérieures par-dessus le cœur** : protégée des rayons UV, elle reste d'un blanc nacré, douce et tendre au lieu de jaunir et devenir amère.
+:::
+
+## Atelier interactif : pollinisation, taille & prophylaxie des Cucurbitacées et Brassicacées
+
+Mettez en pratique vos réflexes de terrain sur cinq cas concrets de courges, concombres, melons et choux :
+
+{{widget:atelier-cucurb-brass|Atelier maîtrise Cucurbitacées & Brassicacées}}

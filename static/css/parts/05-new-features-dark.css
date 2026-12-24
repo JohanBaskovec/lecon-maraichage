@@ -988,3 +988,219 @@ html[data-theme="dark"] .btn-primary:hover {
   color: var(--ink-soft);
 }
 
+
+/* ===== Advanced Modules 12–16 Interactive Calculators, Agenda Thumbs & Single-Sheet Print ===== */
+.lab-controls-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.9rem 1.1rem;
+  margin: 1rem 0 1.15rem;
+}
+
+.lab-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.92rem;
+}
+
+.lab-field input[type="range"] {
+  width: 100%;
+  accent-color: var(--forest, #2d5a3d);
+}
+
+.lab-checkbox-field {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 10px;
+  background: var(--surface-alt, #f4efe4);
+  border: 1px solid var(--border, #dfd7c7);
+  cursor: pointer;
+}
+
+.lab-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.85rem 0 1rem;
+}
+
+.lab-scenario-box {
+  background: var(--surface-alt, #f6f1e6);
+  border: 1px solid var(--border, #dfd7c7);
+  border-radius: 12px;
+  padding: 1rem 1.15rem;
+  margin-bottom: 1rem;
+}
+
+.lab-scenario-box h4 {
+  margin: 0 0 0.4rem;
+}
+
+.lab-feedback {
+  margin: 0.95rem 0;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  border-left: 4px solid var(--forest, #2d5a3d);
+  background: rgba(45, 90, 61, 0.08);
+}
+
+.lab-feedback.is-warn {
+  border-left-color: #b45309;
+  background: rgba(180, 83, 9, 0.1);
+}
+
+.lab-chips-wrap {
+  margin: 0.85rem 0;
+}
+
+.lab-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}
+
+.badge-pill {
+  display: inline-block;
+  padding: 0.22rem 0.62rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: rgba(45, 90, 61, 0.12);
+  color: var(--forest, #244b32);
+}
+
+.badge-pill.badge-warn {
+  background: rgba(180, 83, 9, 0.14);
+  color: #92400e;
+}
+
+.lab-actions-row {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.calc-kpi-val.is-danger {
+  color: #b91c1c;
+}
+
+/* NPK Balance Bars (Ch. 16.4) */
+.npk-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.npk-bar-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.npk-track {
+  position: relative;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--border, #dfd7c7);
+  overflow: hidden;
+}
+
+.npk-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.2s ease;
+  background: var(--forest, #2d5a3d);
+}
+
+.npk-fill.is-warn {
+  background: #d97706;
+}
+
+.npk-fill.is-danger {
+  background: #dc2626;
+}
+
+.npk-target-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--ink, #231f1b);
+  opacity: 0.55;
+}
+
+/* Agenda crop watercolor thumbnails & .ics footer */
+.climate-banner-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin-top: 0.35rem;
+}
+
+.climate-banner-foot .climate-banner-text {
+  margin: 0;
+  flex: 1 1 280px;
+}
+
+.agenda-crop-item-with-thumb {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.agenda-crop-thumb {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+  border: 1px solid var(--border, #dfd7c7);
+  background: #faf7f0;
+}
+
+.agenda-crop-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.sheet-card-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem 1rem;
+}
+
+[data-theme="dark"] .lab-checkbox-field,
+[data-theme="dark"] .lab-scenario-box {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] .badge-pill {
+  background: rgba(110, 200, 140, 0.16);
+  color: #a7f3d0;
+}
+
+[data-theme="dark"] .badge-pill.badge-warn {
+  background: rgba(251, 191, 36, 0.16);
+  color: #fde68a;
+}
+
+[data-theme="dark"] .calc-kpi-val.is-danger {
+  color: #f87171;
+}

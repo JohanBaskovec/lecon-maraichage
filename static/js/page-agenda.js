@@ -1,5 +1,5 @@
 import { escapeHtml, loadGardenProfileLocal, saveGardenProfilePatch } from "./app.js";
-import { shiftCropMonths } from "./agronomy-math.js";
+import { buildCalendarIcs, shiftCropMonths } from "./agronomy-math.js";
 
 function initAgendaPage() {
   const root = document.getElementById("agenda-root");
@@ -38,6 +38,7 @@ function initAgendaPage() {
   const summaryEl = document.getElementById("agenda-summary-text");
   const tasksEl = document.getElementById("agenda-tasks-list");
   const chapterLinkEl = document.getElementById("agenda-chapter-link");
+  const exportIcsBtn = document.getElementById("agenda-export-ics-btn");
 
   const sowList = document.getElementById("ag-sow-list");
   const plantList = document.getElementById("ag-plant-list");
@@ -54,13 +55,20 @@ function initAgendaPage() {
       return;
     }
     listEl.innerHTML = items
-      .map(
-        (c) => `
-      <a class="agenda-crop-item" href="/legumes#legume-${encodeURIComponent(c.slug)}">
-        <strong>${escapeHtml(c.name)}</strong>
-        <span>${escapeHtml(c.family)} · ${escapeHtml(c.mode)}</span>
-      </a>`
-      )
+      .map((c) => {
+        const imgSrc = c.image_url || (c.image ? `/static/img/${encodeURIComponent(c.image)}` : "");
+        const thumbHtml = imgSrc
+          ? `<img class="agenda-crop-thumb" src="${escapeHtml(imgSrc)}" alt="" loading="lazy" decoding="async" />`
+          : "";
+        return `
+      <a class="agenda-crop-item agenda-crop-item-with-thumb" href="/legumes#legume-${encodeURIComponent(c.slug)}">
+        ${thumbHtml}
+        <div class="agenda-crop-meta">
+          <strong>${escapeHtml(c.name)}</strong>
+          <span>${escapeHtml(c.family)} · ${escapeHtml(c.mode)}</span>
+        </div>
+      </a>`;
+      })
       .join("");
   }
 
@@ -146,6 +154,23 @@ function initAgendaPage() {
       render();
     });
   });
+
+  if (exportIcsBtn) {
+    exportIcsBtn.addEventListener("click", () => {
+      const cl = climateMap[activeClimate] || climates[0];
+      const year = new Date().getFullYear();
+      const ics = buildCalendarIcs(months, crops, cl, year);
+      const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `agenda-potager-${cl ? cl.id : "tempere"}-${year}.ics`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+  }
 
   render();
 }

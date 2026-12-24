@@ -1,0 +1,69 @@
+Récolter ses propres graines est l'acte le plus émancipateur du maraîchage : vous cessez d'être dépendant d'un catalogue commercial, vous adaptez année après année vos variétés à **votre sol, votre climat et votre manque d'eau**, et vous transmettez un patrimoine vivant inestimable. Mais produire une semence **pure, vigoureuse et sans dégénérescence** ne s'improvise pas : il faut comprendre la biologie florale, les distances d'isolement, la génétique des populations et la conservation.
+
+## 1. Préalable absolu : variétés populations (reproductibles) vs hybrides F1
+
+- **Variété population (ou fixée / paysanne)** : issue d'une pollinisation libre stable depuis des générations. Si elle est protégée des croisements indésirables avec une autre variété de la même espèce, **ses graines redonnent des plantes fidèles** (et évolutives sur votre terroir).
+- **Hybride F1** : issu du croisement forcé de deux lignées pures consanguines. Si vous ressemez les graines d'une tomate ou d'une courge F1, la deuxième génération (F2) **éclate dans tous les sens** selon les lois de Mendel (fruits difformes, tardifs ou insipides). On ne fait donc ses semences **que** sur des variétés populations non hybrides !
+
+## 2. Les 3 niveaux de biologie florale : autogames, allogames & bisannuelles
+
+Toutes les plantes potagères ne se fécondent pas de la même façon. C'est leur **mode de pollinisation** qui dicte la difficulté réelle :
+
+{{schema:semences-isolement}}
+
+### Niveau 1 — Les autogames strictes (idéales pour débuter !)
+**Tomate, haricot, petit pois, laitue, fève (en partie), piment/poivron (attention : légère allogamie possible par les insectes sur certaines variétés !).**
+- La fleur se féconde **elle-même avant même de s'ouvrir** (ou avec un stigmate enfoui dans le cône d'étamines).
+- **Isolement nécessaire** : très faible (**1 à 5 mètres** entre deux variétés de haricots ou de tomates modernes ; 10–15 m pour les tomates anciennes à feuilles de pomme de terre ou fleurs très ouvertes comme *Cœur de Bœuf* ; 30–50 m ou sachet d'organza pour les poivrons/piments).
+- **Population minimale** : **5 à 20 plants sains** suffisent pour maintenir une bonne vigueur génétique (pour la tomate ou le haricot, même 3 à 5 plants donnent déjà une semence viable, mais plus le mélange de pieds est large, mieux la lignée résiste).
+
+### Niveau 2 — Les allogames entomophiles (pollinisées par les insectes)
+**Courges & courgettes (*Cucurbita pepo*, *maxima*, *moschata*), concombres, melons, choux, radis, navets, roquette, oignons, poireaux, carottes.**
+- Les abeilles et bourdons transportent le pollen d'une fleur à l'autre sur **500 m à 1 km** !
+- **Le piège célèbre des Cucurbitacées toxiques** : si une courgette (*Cucurbita pepo*) se croise avec une **coloquinte ornementale** du jardin voisin (même espèce *C. pepo* !), les fruits de l'année suivante peuvent contenir de la **cucurbitacine**, une toxine amère provoquant de graves intoxications digestives ! **Règle d'or absolue : ne mangez JAMAIS une courge ou courgette issue de graines maison qui a un goût amer !**
+- **L'astuce pro sur petite surface (pollinisation manuelle contrôlée sur courges)** :
+  1. Le soir, repérez une **fleur femelle** (avec mini-fruit sous les pétales) et 2–3 **fleurs mâles** (sur tige fine) prêtes à s'ouvrir le lendemain matin (pétales jaune orangé encore fermés en pointe).
+  2. Fermez leurs pétales avec un petit bout de **ruban de masquage papier** (ou pince à linge légère) pour bloquer les abeilles à l'aube.
+  3. Le lendemain entre **7 h et 9 h**, ouvrez les fleurs, retirez les pétales des fleurs mâles et frottez doucement les étamines chargées de pollen sur le pistil de la fleur femelle.
+  4. Refermez la fleur femelle avec le ruban, attachez un **ruban rouge bien visible au pédoncule** pour ne pas la cueillir par erreur, et laissez le fruit atteindre sa maturité complète (écorce dure, pédoncule sec) !
+- **Astuce bonus des 3 espèces de courges** : *Cucurbita maxima* (potimarron, potiron), *Cucurbita moschata* (butternut, musquée) et *Cucurbita pepo* (courgette, pâtisson, spaghetti) **ne se croisent quasiment pas entre elles** ! Vous pouvez donc cultiver 1 variété de chaque espèce côte à côte sans croisement !
+
+### Niveau 3 — Les bisannuelles & allogames par le vent (niveau expert)
+**Carotte, betterave, blette, céleri, panais, poireau, oignon, chou pommé.**
+- Ces plantes font leurs feuilles et racines l'année 1, subissent le froid hivernal (**vernalisation** : 6 à 12 semaines entre 0 et 8 °C), puis montent en fleurs et graines l'**année 2** !
+- **Danger de la consanguinité (*dépression de consanguinité*)** : chez les plantes très allogames (maïs, betterave, chou, carotte, oignon), ne garder les graines que d'un ou deux porte-graines entraîne en 2 générations des plantes chétives et stériles ! Il faut conserver **au minimum 20 à 50 porte-graines (voire 80–100 pour le maïs ou la betterave)**, ou organiser des **échanges collectifs de semences** entre voisins / associations locales.
+- **Attention aux plantes sauvages cousines** : la **carotte sauvage** (*Daucus carota*, omniprésente sur les bords de route !) croise allègrement avec votre carotte cultivée et donne des racines blanches, fourchues et ligneuses ! Seul un **voile anti-insectes (cage d'isolement avec mouches pollinisatrices)** ou un décalage de floraison garantit la pureté.
+
+## 3. Sélection massale : comment améliorer sa variété chaque année
+
+Ne récoltez **jamais** les graines des plants qui montent en graine les premiers (ex. laitues, épinards, radis, coriandre) — vous sélectionneriez précisément le caractère **« montée rapide à graines »** !
+Au contraire, pratiquez la **sélection massale positive** :
+- Repérez dès juin–juillet les **plants les plus sains, les plus tardifs à monter (pour feuilles/racines), les plus productifs, les plus savoureux et les plus résistants à la sécheresse**.
+- Marquez-les d'un ruban de couleur vive et interdisez leur récolte alimentaire.
+- Éliminez (ou consommez avant floraison) tout plant malade, chétif ou hors-type (**épuration**).
+
+## 4. Extraction, fermentation, vannage et stockage 5 à 10 ans
+
+{{figure:porte-graines-vannage.webp|Planche 1 — L'atelier de récolte de semences paysannes : ombelles sèches de carottes en bouquet, gousses de haricots ouvertes à maturité sèche, bocal de fermentation des graines de tomates dans leur pulpe, vannage au vent dans un panier plat pour séparer les balles légères, et sachets kraft datés.|Illustration aquarelle d'un atelier de semences paysannes avec ombelles sèches, vannage en panier d'osier, bocal de fermentation et sachets kraft}}
+
+### Voie humide (tomate, concombre, melon) : la fermentation purificatrice
+Les graines de tomate sont entourées d'un **gel mucilagineux** qui contient des inhibiteurs de germination ET peut porter des bactéries pathogènes (chancre bactérien).
+1. Pressez pulpe + graines de tomates bien mûres dans un bocal propre avec 2 cm d'eau non chlorée.
+2. Laissez fermenter **2 à 4 jours à 20–24 °C** (jusqu'à apparition d'un voile blanc de levures en surface — pas plus, sinon les graines germent !).
+3. Ajoutez de l'eau, remuez : les **bonnes graines denses coulent au fond**, la pulpe et les graines vides flottent ! Décantez 3 fois, rincez au tamis fin et séchez sur assiette en céramique ou filtre à café (jamais sur essuie-tout où elles collent !).
+
+### Voie sèche (haricots, pois, laitues, choux, oignons, carottes) : battage & vannage
+1. Laissez mûrir au maximum sur pied (gousses sèches parcheminées, ombelles brunes) puis suspendez tête en bas dans un local sec et aéré (avec un drap dessous pour récupérer les graines qui tombent).
+2. **Battage** : frottez les gousses ou ombelles dans un grand sac en toile ou entre vos mains gantées.
+3. **Tamisage & vannage** : passez dans deux tamis (un gros pour retenir les tiges, un fin pour laisser passer la poussière), puis faites tomber lentement les graines d'un saladier à un autre devant un **souffle d'air léger** : les graines pleines tombent droit, les balles légères s'envolent !
+
+### Séchage, test de craquement & règle de Harrington
+- **Séchage** : toujours **à l'ombre dans un lieu ventilé à < 30 °C** (au-delà de 35–40 °C, vous tuez l'embryon !).
+- **Test de craquement** : une graine sèche (haricot, pois, courge) doit **casser net sous la dent ou un petit marteau** plutôt que de s'écraser mollement.
+- **Stockage longue durée** : selon la **loi de Harrington**, chaque baisse de 5 °C de température ou de 1 % d'humidité interne **double la durée de vie de la graine** ! Enfermez vos sachets papier kraft soigneusement étiquetés (*Espèce · Variété · Année · Lieu*) dans un **bocal hermétique en verre** avec un sachet de riz sec ou de gel de silice, conservé au frais (**4 à 12 °C**), au sec et dans le noir absolu. Bonus anti-bruches pour haricots et pois secs : passez les graines *parfaitement sèches* **48 h au congélateur (−18 °C)** dans un bocal hermétique pour détruire les œufs invisibles de bruches !
+
+## Atelier interactif : configurateur d'isolement & protocole semencier
+
+Sélectionnez n'importe quelle espèce potagère pour obtenir instantanément son mode de pollinisation, sa distance d'isolement, le nombre minimum de porte-graines, l'astuce petit jardin et le protocole exact d'extraction :
+
+{{widget:atelier-semences-pro|Configurateur de production de semences paysannes : isolement, population & extraction}}

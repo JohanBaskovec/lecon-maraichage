@@ -1,0 +1,73 @@
+Au [chapitre 3.1](/cours/tracer-une-planche), nous avons appris les bases du tas de compost équilibré (C/N ≈ 25–30) qui mûrit tranquillement en 6 à 12 mois. C'est la fondation — mais dès qu'on veut **produire un compost sain en 3 semaines**, **recycler 100 % de ses restes de cuisine y compris les plats cuits**, **cultiver en appartement**, ou **bâtir un sol forestier ultra-résilient grâce au bois raméal fragmenté (BRF)**, d'autres voies biologiques deviennent des leviers extraordinaires.
+
+Ce chapitre ouvre le capot microbiologique des **quatre grandes filières de transformation de la matière organique** : le compostage thermophile express (*méthode Berkeley*), le lombricompostage, la fermentation lactique *bokashi* et l'écologie fongique du BRF.
+
+{{schema:voies-compostage}}
+
+## 1. Le compostage à chaud express (méthode Berkeley en 18–21 jours)
+
+Développée à l'université de Californie à Berkeley, cette méthode produit un compost sombre, hygiénisé (graines d'adventices et spores de mildiou ou de hernie du chou détruites) en **moins de trois semaines**, grâce au pilotage rigoureux de quatre paramètres physiques :
+
+1. **Un volume critique minimal de 1 m³** (environ 1 m × 1 m × 1 m monté **d'un seul coup**, jamais au compte-gouttes !). En dessous de 0,8 m³, les déperditions thermiques par les parois empêchent le cœur de dépasser 45 °C.
+2. **Un rapport C/N précis de 25 à 30** : comptez environ **2/3 de matières brunes carbonées** (paille hachée, feuilles mortes broyées, broyat fin, carton non imprimé) pour **1/3 de matières vertes azotées** (fumier pailleux, tontes fraîches, fanes vertes, marc de café) — en masse sèche, environ 50/50 si vous utilisez du fumier déjà pailleux.
+3. **Une granulométrie fine (1 à 5 cm)** et une **humidité d'éponge essorée (50–60 %)** : une poignée pressée fort forme un bloc humide et laisse perler une seule goutte d'eau.
+4. **Le calendrier de retournement** :
+   - **Jours 1 à 4** : ne touchez à rien — les bactéries mésophiles puis **thermophiles** font grimper le cœur entre **55 et 65 °C**.
+   - **Jours 4, 6, 8, 10, 12, 14, 16** (tous les 2 jours !) : retournez intégralement le tas en plaçant systématiquement l'**extérieur froid au centre** et l'**intérieur chaud à l'extérieur**, afin que chaque gramme de matière passe par le cœur brûlant (> 55 °C pendant au moins 3 jours cumulés).
+   - **Jour 18–21** : la température retombe sous 40 °C, l'odeur est celle du sous-bois frais — laissez reposer 2 à 4 semaines de maturation fongique avant de l'utiliser en semis, ou étalez-le aussitôt en surface sur vos planches gourmandes.
+
+:::attention Jamais au-dessus de 70 °C !
+Au-delà de 68–70 °C, même les bactéries thermophiles bénéfiques meurent, la matière se calcine en gris cendreux (perte massive de carbone et d'azote ammoniacal en gaz `NH₃`) et l'activité microbienne s'effondre. Si votre thermomètre dépasse 65 °C, retournez immédiatement le tas pour l'aérer et le refroidir !
+:::
+
+### Et le compostage de surface ?
+À l'opposé total du tas chaud, le **compostage de surface** consiste à déposer directement de fines couches d'épluchures ou de fanes saines sur la planche, immédiatement recouvertes de 5–8 cm de paille ou feuilles mortes. **Avantage :** zéro manipulation, toute l'énergie nourrit directement vers de terre et bactéries en place. **Limites :** ne monte pas en température (donc **zéro graine d'adventice et zéro feuillage malade** !), et attire parfois campagnols ou limaces si les couches sont trop épaisses. Réservez-le aux planches vides d'automne-hiver.
+
+{{figure:bokashi-lombricompost-brf.webp|Planche 1 — Trois filières complémentaires au tas classique : le lombricomposteur à étages habité par les vers rouges Eisenia, le seau hermétique bokashi à robinet pour la lactofermentation des restes de cuisine, et le BRF de feuillus colonisé en surface par le mycélium blanc des champignons forestiers.|Illustration aquarelle comparant un lombricomposteur en coupe, un seau bokashi et une coupe de sol sous BRF mycorhizé}}
+
+## 2. Le lombricompostage : l'or noir en appartement ou au garage
+
+Contrairement aux vers de terre *anéciques* du jardin (qui creusent des galeries verticales profondes et meurent dans un bac fermé), le lombricompostage utilise des **vers épigés de litière** — principalement *Eisenia fetida* ou *Eisenia andrei* — capables de consommer chaque jour **la moitié de leur poids en matière organique pré-digérée** !
+
+- **Ce qu'on obtient** : un **lombricompost** (turricules purs) d'une finesse exceptionnelle, de pH neutre (~7,0), extrêmement riche en acides humiques, enzymes et micro-organismes — l'amendement roi pour enrichir un **terreau de semis sans tourbe** (15 à 20 % maximum, jamais pur car trop riche en sels !) ou booster des **légumes en bacs sur balcon** (voir le [chapitre 14.3](/cours/potager-bacs-balcon-terrasse)).
+- **Les 4 règles d'un lombricomposteur sans odeur ni moucherons** :
+  1. **Température entre 15 et 25 °C** (sous 5 °C ils gèlent, au-dessus de 30 °C ils meurent : placez le bac à l'abri, garage, cellier ou cuisine).
+  2. **Règle des 30 % de carton brun déchiré** (rouleaux de papier toilette, boîtes à œufs) à chaque apport d'épluchures : absorbe l'excès d'humidité et équilibre le C/N.
+  3. **Éviter les excès d'agrumes, ail/oignon crus, viandes, laitages et plats salés**.
+  4. **Récupérer le « lombrithé »** (jus au robinet inférieur) uniquement comme léger complément liquide **dilué à 1 pour 10** dans l'eau d'arrosage, et jamais stocké fermé (il tourne en anaérobie).
+
+## 3. Le bokashi : valoriser 100 % des restes de cuisine (y compris cuits !)
+
+Mot japonais signifiant *« matière organique fermentée »*, le **bokashi** n'est **pas** un compostage aérobie : c'est exactement la même **lactofermentation anaérobie** que nos bocaux de légumes du [chapitre 10.4](/cours/conservation-lactofermentation), appliquée aux déchets de cuisine !
+
+### Pourquoi le bokashi change la donne ?
+- On place dans un seau parfaitement hermétique **tous les déchets alimentaires coupés en petits morceaux** — y compris restes cuits, pain, agrumes, petites quantités de fromage ou de viande/poisson (impossibles en composteur classique sans attirer les rats !).
+- À chaque couche, on tasse fort pour chasser l'air et on saupoudre une poignée de **son de blé inoculé de bactéries lactiques et levures** (son bokashi).
+- On soutire le jus acide tous les 2–3 jours au robinet (dilué à **1 pour 100** pour arroser le sol des plantes adultes, jamais sur jeunes semis car pH ≈ 3,5–4 !).
+- Une fois le seau plein, on le laisse **fermer 14 jours à température ambiante** : les déchets ne pourrissent pas, ils se « confisent » avec une odeur aigre-douce de cidre ou de cornichon, et **conservent presque 100 % de leur carbone et de leur azote** (aucune évaporation de `CO₂` ni d'ammoniac !).
+
+:::retenir L'étape obligatoire du bokashi : la « tranchée d'enterrement »
+À la sortie du seau après 14 jours, le bokashi est encore **très acide (pH ≈ 4)** et les morceaux sont intacts : **ne le mettez jamais directement au contact des racines !** Enfouissez-le dans une petite tranchée de 15–20 cm dans une planche libre (ou dans un bac de terreau/compost) : en **2 à 3 semaines**, vers de terre et bactéries du sol le neutralisent et le digèrent intégralement — vous pouvez alors semer ou planter au-dessus sur un lit d'une richesse extraordinaire.
+:::
+
+## 4. L'écologie du BRF (Bois Raméal Fragmenté) : bâtir un humus forestier
+
+Mis au point au Québec par le professeur Gilles Lemieux et l'université Laval, le **BRF** n'est pas de simples « copeaux de bois décoratifs » : c'est le broyat frais de **jeunes rameaux de feuillus de moins de 7 cm de diamètre** (branches vivantes riches en cambium, sucres, acides aminés et lignine jeune, pas de vieux troncs morts !).
+
+### Pourquoi les champignons du BRF sont uniques
+Alors que le compost classique est dominé par les **bactéries** (humus rapide), le BRF active les **champignons basidiomycètes de pourriture blanche** — les seuls organismes terrestres capables de dépolymériser la lignine en **humus stable à très longue durée de vie**, capable de retenir l'eau comme une éponge forestière et d'abriter un réseau mycorhizien exceptionnel.
+
+### Les 5 règles strictes pour éviter la « faim d'azote » avec le BRF
+| Paramètre | Règle agronomique exacte | Erreur fréquente à éviter |
+| :--- | :--- | :--- |
+| **Essences** | **80 à 100 % feuillus** (noisetier, charme, érable, saule, hêtre, fruitiers, chêne) | Résineux purs (> 20 %) ou thuya/laurier-cerise/noyer frais qui freinent la biologie |
+| **Fraîcheur** | Utilisé **frais** (< 48 h après broyage) ou pré-composté 4–6 mois en tas | Confondre BRF frais et paillage de vieux bois mort sec (copeaux de scierie) |
+| **Saison d'apport** | **Automne / début d'hiver** (octobre–janvier) pour laisser la faim d'azote passer avant le printemps | Épandre ou incorporer du BRF frais en avril juste avant un semis de laitues ! |
+| **Épaisseur & pose** | **2 à 3 cm maximum en surface** sur planche cultivée (ou 8–10 cm dans les passe-pieds) | Enfouir profondément 10 cm de broyat dans la terre → blocage total de l'azote |
+| **Cultures compagnes de l'An 1** | **Fabacées** (haricots, pois, fèves), petits fruits, tomates/courges avec 2 cm de compost dessous | Semis directs fins (carottes, radis, épinards) dans un BRF encore brut non digéré |
+
+## Atelier interactif : calculateur de compost C/N & choix de filière
+
+Composez votre mélange de compost (chaud Berkeley ou classique) à partir de vos matières réelles et vérifiez immédiatement votre rapport C/N, votre humidité et la meilleure filière organique :
+
+{{widget:atelier-compost-pro|Formulateur C/N avancé & choix de filière organique}}

@@ -1,0 +1,79 @@
+Dans les manuels idéaux, le potager s'installe toujours dans une « terre franche, profonde, noire, neutre à pH 6,5 et baignée de 8 heures de soleil ». Dans la vraie vie, un jardinier sur deux hérite d'une **terre de remblai grisâtre tassée par les pelleteuses** d'un lotissement, d'un **plateau très calcaire blanc de cailloux (pH 8,2)**, d'une **lande acide à fougères (pH 5,1)**, ou d'une **cour urbaine qui ne reçoit que 3 h 30 de soleil direct**.
+
+Faut-il renoncer ou faire livrer 20 tonnes de terre végétale (souvent pillée ailleurs et bourrée de graines de vivaces) ? **Presque jamais !** Ce chapitre vous donne des protocoles agronomiques réalistes sur 24 mois pour transformer un terrain ingrat en potager productif.
+
+{{schema:sols-difficiles}}
+
+## 1. Réhabiliter une terre de remblai compactée en 24 mois
+
+Lors de la construction d'une maison, les engins décapent souvent la couche humifère superficielle (les 20 premiers centimètres vivants) et étalent par-dessus le **sous-sol minéral inerte** (argile grise, cailloux, gravats calcaires), compacté sous 15 tonnes d'essieux. Résultat : matière organique < 1 %, zéro galerie de vers, flaques stagnantes après chaque pluie et béton fissuré en juillet.
+
+{{figure:sol-remblai-renaissance.webp|Planche 1 — Métamorphose d'une terre de remblai en 24 mois sans labour : de l'horizon gris compacté à flaques stagnantes (à gauche) vers un sol brun grumeleux percé de galeries d'anéciques et colonisé par le trèfle incarnat et des racines profondes (à droite).|Illustration aquarelle avant-après montrant une coupe de terre de remblai compactée à gauche évoluant vers un sol vivant sombre et grumeleux à droite}}
+
+### Le plan de renaissance en 4 semestres (sans faire venir de terre)
+
+- **Semestre 1 (Automne An 1) — Briser l'asphyxie & amorcer la vie** :
+  1. Ramassez uniquement les gros cailloux (> 5 cm) et gravats de ciment (gardez les petits cailloux : ils drainent et restituent la chaleur !).
+  2. Tracez aussitôt vos **planches permanentes (80 cm)** pour ne plus JAMAIS marcher dessus.
+  3. Sur sol ressuyé, passez la **grelinette en soulevant légèrement sans retourner** tous les 15 cm.
+  4. Apportez **4 à 5 cm de compost mûr de déchets verts ou fumier composté** en surface (pour réintroduire immédiatement humus + micro-organismes), puis couvrez de **10 cm de feuilles mortes ou paille** (ou semez un couvert décompactant **radis fourrager + féverole**).
+- **Semestre 2 (Printemps–Été An 1) — Des cultures pionnières tolérantes** :
+  - Évitez carottes et panais en année 1 (ils fourcheraient sur les cailloux !). Plantez des **pionnières vigoureuses** qui s'accommodent d'un sol en construction : **pommes de terre sous paillis épais**, **courgettes et courges** (dans un poquet généreux de compost), **haricots verts, pois, fèves** (qui percent et enrichissent en azote), et **tomates** bien paillées.
+- **Semestre 3 (Automne An 2) — L'année des engrais verts biomax** :
+  - La biologie s'est réveillée : semez un mélange **seigle + vesce** (ou avoine + phacélie + radis) pour injecter des kilomètres de radicelles dans l'horizon 0–30 cm, suivi de 3 cm de compost.
+- **Semestre 4 (Printemps An 3) — Le sol est transformé** :
+  - L'horizon de surface a foncé, s'effrite en grumeaux, absorbe les orages sans flaques et accueille désormais sans difficulté vos carottes, poireaux et salades !
+
+:::retenir L'alternative express si le sol contient des gravats ou soupçon de pollution
+En ancien terrain industriel, bord de route très passante ou remblai truffé de plâtre/béton : ne prenez aucun risque sanitaire (métaux lourds, plomb). Installez des **planches surélevées en bois non traité (35–40 cm de haut)** isolées du fond par un géotextile perméable et remplies d'un mélange **50 % terre végétale saine / 35 % compost mûr / 15 % sable ou fibre végétale**.
+:::
+
+## 2. Sol très calcaire (pH > 7,8) : déjouer le blocage du fer
+
+En Champagne, Provence, Jura, Charentes ou sur remblai calcaire, le **carbonate de calcium actif (`CaCO₃`)** bloque le fer (`Fe`), le manganèse (`Mn`) et parfois le phosphore (`P`) sous forme insoluble. Les jeunes feuilles de fraisiers, framboisiers, haricots et tomates jaunissent entre des nervures restées vert foncé : c'est la **chlorose ferrique**.
+
+- **Ce qui NE marche PAS** : essayer d'acidifier durablement un sol calcaire avec du soufre, du vinaigre ou de la terre de bruyère. Le calcaire possède un **pouvoir tampon colossal** : quelques mois plus tard, le pH remonte à 8,0.
+- **Ce qui fonctionne vraiment en sol vivant** :
+  1. **Construire un matelas d'humus de surface** (compost de feuilles mortes, broyat de feuillus pré-composté, paillis de foin/feuilles) : les acides humiques et fulviques forment des **chélates organiques naturels** qui rendent le fer assimilable même à pH 8,0 !
+  2. **Zéro compactage et zéro excès d'eau froide** : en sol calcaire asphyxié, l'ion bicarbonate (`HCO₃⁻`) s'accumule et aggrave brutalement la chlorose. Aération douce + arrosage raisonné à l'eau de pluie (non calcaire !) divisent les symptômes par trois.
+  3. **Miser sur les légumes qui adorent le calcaire** : **choux (zéro hernie du chou !)**, **betteraves, épinards, blettes, oignons, ail, poireaux, pois, fèves, asperges, thym, romarin, sauge**. Cultivez les myrtilles (strictement acidophiles, pH 4,5–5,2) uniquement en grand pot de terre de bruyère sans tourbe.
+
+## 3. Sol très acide (pH < 5,5) : réveiller la vie bactérienne sans choc
+
+En Bretagne granitique, Massif central, Landes sableuses ou Vosges, un sol acide riche en fougères et oseille sauvage souffre du problème inverse : les vers de terre anéciques et les bactéries fixatrices d'azote travaillent au ralenti, le calcium (`Ca²⁺`) manque pour souder le complexe argilo-humique, et le risque de **hernie du chou** explose.
+
+- **La correction raisonnée sur 2–3 ans** :
+  - Jamais de chaux vive (qui brûle l'humus et tue la vie microbienne !).
+  - Apportez en automne un **amendement calco-magnésien doux** : **lithothamne** (algue calcaire fossile), **dolomie broyée** ou **carbonate de calcium fin**, à petite dose fractionnée (**100 à 200 g/m² par an maximum** — jamais plus de +0,5 unité de pH par an !), toujours associé à du compost mûr.
+  - La **cendre de bois non traité** (riche en calcium et potasse) aide légèrement en sol acide, mais à dose homéopathique (**50 à 80 g/m²/an**, soit une fine poignée par m² — au-delà, elle croûte le sol et bloque les oligo-éléments).
+  - **Cultures championnes en sol acide (pH 5,5–6,0)** : pommes de terre (zéro gale commune !), fraisiers, framboisiers, myrtilles, rhubarbe, carottes, radis, courges.
+
+## 4. Sol hydromorphe (gorgé d'eau l'hiver) ou très caillouteux
+
+- **Terrain très humide / argile lourde en fond de vallon** :
+  - Aménagez des **planches légèrement bombées (15 à 20 cm de haut)** — jamais des buttes pentues de 70 cm qui sèchent l'été — avec des **passe-pieds creusés sur 10 cm** servant de noues de drainage doux vers une mare ou une haie assoiffée (saule, aulne, sureau) en point bas.
+  - Plantez ail, échalotes et oignons sur de petits **ados** (crêtes de 10 cm) pour traverser l'hiver au sec.
+- **Terrain très caillouteux** :
+  - N'essayez pas de tamiser votre jardin (les pierres remontent sans cesse avec le gel et drainent très bien !). Choisissez des variétés à racines courtes/rondes (**carotte *Marché de Paris* ou *Oxheart***, **radis ronds**, **betteraves rondes**, **navets ronds**) et montez progressivement l'horizon de surface par apports de compost en surface (5 cm la 1re année).
+
+## 5. Le potager à mi-ombre (3 à 4 heures de soleil direct)
+
+Beaucoup de jardins de ville ou de lisières boisées ne disposent pas des 6–8 heures de soleil recommandées pour les tomates. Pourtant, **un potager à mi-ombre produit remarquablement bien — à condition d'accepter ce que la physique lumineuse autorise** !
+
+La différence est simple : fabriquer un **fruit sucré** (tomate, aubergine, poivron, melon, courge) coûte énormément de photons (6 à 8 h de soleil direct) ; fabriquer des **feuilles tendres** demande deux fois moins d'énergie lumineuse, et l'ombre fraîche d'après-midi empêche même la montaison en été !
+
+| Niveau de soleil direct / jour | Cultures qui réussissent remarquablement bien | Cultures à éviter (ou limiter) |
+| :--- | :--- | :--- |
+| **3 à 4 h (mi-ombre fraîche)** | **Laitues, roquette, mesclun, épinards, mâche, claytone de Cuba, blettes, chou kale, radis, persil, ciboulette, coriandre, menthe, oseille, rhubarbe, fraisiers des bois, groseilliers** | Tomates gros fruits, aubergines, poivrons, melons, pastèques, basilic |
+| **4 à 5 h (mi-ombre lumineuse)** | Toutes les précédentes + **petits pois, fèves, haricots nains, betteraves, carottes courtes, navets, poireaux, brocolis, framboisiers** | Aubergines, poivrons, melons |
+| **Astuces pour gagner +30 % de lumière** | Murs clairs réfléchissants (chaux blanche), taille douce des branches basses (élagage en transparence), **paillis clair** (paille dorée qui renvoie la lumière sous les feuilles), densités légèrement plus espacées | Haie opaque au Sud, plantation trop serrée |
+
+:::attention L'ombre d'un mur n'est pas l'ombre d'un arbre !
+Sous un grand arbre (tilleul, bouleau, noyer, platane), le principal obstacle n'est pas seulement l'ombre : ce sont ses **racines de surface qui aspirent l'eau et les nutriments**. Si vous cultivez à moins de 4 mètres d'un grand arbre, installez des bacs ou surélevez légèrement vos planches et surveillez l'humidité du sol au doigt deux fois plus souvent.
+:::
+
+## Atelier interactif : diagnostiquer et réhabiliter un terrain difficile
+
+Soumettez quatre profils de terrains réputés « impossibles » au diagnostic agronomique et bâtissez votre plan de réhabilitation sur 24 mois :
+
+{{widget:atelier-sols-difficiles|Diagnostiqueur de terrains difficiles & plan de réhabilitation 24 mois}}

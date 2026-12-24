@@ -14,8 +14,8 @@ tasks = [
   "Aérez vos châssis et tunnels aux heures ensoleillées dès que la température dépasse 12 °C à l'intérieur.",
   "Surveillez vos légumes de garde en cave (retirez aussitôt une pomme de terre ou une courge qui s'abîme)."
 ]
-chapter_slug = "plan-potager-associations-vivaces"
-chapter_number = "5.2"
+chapter_slug = "plan-culture-annuel-series"
+chapter_number = "16.1"
 
 [[months]]
 number = 2
@@ -126,8 +126,8 @@ tasks = [
   "Récoltez vos graines reproductibles sur vos plus beaux pieds de tomates, haricots et laitues (jamais de courges non isolées).",
   "Buttez progressivement les poireaux pour allonger leur blanc."
 ]
-chapter_slug = "calendrier-premiere-saison"
-chapter_number = "8.1"
+chapter_slug = "maraichage-hiver-persephone"
+chapter_number = "14.1"
 
 [[months]]
 number = 9
@@ -142,8 +142,8 @@ tasks = [
   "Coupez les haricots au ras du sol (laissez les racines azotées en terre) et récoltez les tomates mûres avant les pluies longues.",
   "Préparez vos arceaux et voiles P17 pour prolonger salades et courgettes tardives."
 ]
-chapter_slug = "quatre-saisons-et-graines"
-chapter_number = "8.2"
+chapter_slug = "engrais-verts-couverts-vegetaux"
+chapter_number = "12.1"
 
 [[months]]
 number = 10
@@ -165,30 +165,30 @@ chapter_number = "8.2"
 number = 11
 name = "Novembre"
 season = "Fin d'automne"
-headline = "Nourrir le sol pour l'hiver, planter les petits fruits et protéger"
+headline = "Nourrir le sol pour l'hiver, bouturer et planter les petits fruits"
 summary = "La nature ralentit : le travail se fait désormais sous la couverture de feuilles, compost et BRF grâce aux vers de terre et champignons."
 tasks = [
-  "Plantez framboisiers, groseilliers, cassissiers et rhubarbe en racines nues (hors gel).",
+  "Plantez framboisiers, groseilliers, cassissiers et rhubarbe en racines nues (hors gel) et réalisez vos boutures de bois sec gratuites.",
   "En sol très argileux, passez une dernière fois la grelinette sur sol ressuyé avant les gelées hivernales.",
   "Couvrez les allées de BRF ou copeaux et les planches libres de feuilles mortes + compost demi-mûr.",
   "Posez voiles P17 ou châssis sur mâche, épinards et laitues d'hiver pour récolter même par temps froid.",
   "Vidangez tuyaux, récupérateurs exposés au gel et nettoyez vos outils au sable huilé."
 ]
-chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_slug = "multiplication-vegetative-bouturage"
+chapter_number = "15.1"
 
 [[months]]
 number = 12
 name = "Décembre"
 season = "Hiver"
-headline = "Récoltes d'hiver, repos du sol et soin du matériel"
+headline = "Récoltes d'hiver, pilotage de serre froide et soin du matériel"
 summary = "Un potager vivant produit encore en plein hiver : mâche, épinards, poireaux, choux kale et panais gagnent en douceur avec le froid."
 tasks = [
   "Récoltez poireaux, choux kale, panais, carottes sous feuilles et mâche (attendez le dégel en milieu de journée pour couper les feuilles).",
-  "Aérez brièvement les châssis froids lors des belles journées ensoleillées pour éviter la condensation et le Botrytis.",
+  "Aérez brièvement les châssis et tunnels froids dès le matin pour éviter condensation et Botrytis, et pratiquez le lessivage hivernal si besoin.",
   "Vérifiez que les paillis d'hiver tiennent bien face au vent (ajoutez quelques branches ou un léger filet si besoin).",
   "Taillez au sec les vieilles cannes sèches des framboisiers ayant fructifié.",
   "Relisez vos notes de saison, révisez vos notions clés dans le Carnet de bord et rêvez déjà au printemps !"
 ]
-chapter_slug = "affuter-et-entretenir"
-chapter_number = "2.2"
+chapter_slug = "conduite-serre-froide"
+chapter_number = "14.2"

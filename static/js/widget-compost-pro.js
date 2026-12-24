@@ -1,0 +1,119 @@
+import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+
+const host = document.querySelector('[data-widget="atelier-compost-pro"]');
+
+if (host) {
+  // Approximate dry-weighted C/N ratios of real garden inputs
+  const MATERIALS = [
+    { key: "tontes", label: "Tontes / fanes vertes", cn: 17, max: 10 },
+    { key: "epluchures", label: "Épluchures & marc de café", cn: 20, max: 10 },
+    { key: "fumier", label: "Fumier pailleux (cheval/bovin)", cn: 25, max: 10 },
+    { key: "feuilles", label: "Feuilles mortes sèches", cn: 50, max: 10 },
+    { key: "paille", label: "Paille / carton brun déchiré", cn: 85, max: 10 },
+    { key: "brf", label: "Broyat fin de feuillus (BRF)", cn: 65, max: 10 },
+  ];
+
+  let buckets = { tontes: 3, epluchures: 2, fumier: 2, feuilles: 4, paille: 1, brf: 0 };
+  let done = isExerciseCompletedLocal("atelier-compost-pro");
+
+  function computeCN() {
+    let totalVol = 0;
+    let weighted = 0;
+    for (const m of MATERIALS) {
+      const v = Number(buckets[m.key]) || 0;
+      totalVol += v;
+      weighted += v * m.cn;
+    }
+    if (totalVol === 0) return { totalVol: 0, cn: 0 };
+    return { totalVol, cn: Number((weighted / totalVol).toFixed(1)) };
+  }
+
+  function render() {
+    const { totalVol, cn } = computeCN();
+    const isIdeal = cn >= 25 && cn <= 35 && totalVol >= 6;
+    let tone = "is-warn";
+    let diag = "";
+
+    if (totalVol < 4) {
+      diag =
+        "Ajoutez au moins 6 seaux/brouettes pour atteindre un volume critique (≥ 1 m³ réel en méthode Berkeley).";
+    } else if (cn < 22) {
+      diag = `C/N = ${cn} (trop azoté !) : risque d'odeur d'ammoniac, de tassement visqueux et de perte d'azote. Ajoutez des feuilles mortes, de la paille ou du carton brun.`;
+    } else if (cn > 38) {
+      diag = `C/N = ${cn} (trop carboné) : la montée thermique sera lente (processus fongique de 12 mois). Pour chauffer à 55–65 °C en 18 jours, ajoutez des tontes, fanes vertes ou fumier frais.`;
+    } else {
+      tone = "is-ok";
+      diag = `Équilibre idéal (C/N = ${cn}) ! Avec 50–60 % d'humidité et un retournement tous les 2 jours dès J+4, ce mélange monte à 55–65 °C et donne un compost hygiénisé en 18 à 21 jours (Berkeley).`;
+    }
+
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Formulateur C/N • Chapitre 12.2</p>
+          <h3>Composer un tas thermophile (méthode Berkeley)</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
+          ${done ? "✓ Recette validée" : `C/N actuel : ${cn}`}
+        </span>
+      </div>
+
+      <p class="lab-intro">
+        Dosage en nombre de seaux (ou brouettes) : visez un <strong>rapport C/N entre 25 et 35</strong> pour déclencher une fermentation aérobie propre à 55–65 °C.
+      </p>
+
+      <div class="lab-controls-grid">
+        ${MATERIALS.map(
+          (m) => `
+          <label class="lab-field">
+            <span>${escapeHtml(m.label)} (C/N ≈ ${m.cn}) : <strong>${buckets[m.key]}</strong></span>
+            <input type="range" min="0" max="${m.max}" step="1" value="${buckets[m.key]}" data-mat="${m.key}" />
+          </label>`
+        ).join("")}
+      </div>
+
+      <div class="calc-kpi-grid">
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Rapport C/N estimé</span>
+          <strong class="calc-kpi-val">${cn}</strong>
+          <small>Cible thermophile : 25 – 35</small>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Parts totales</span>
+          <strong class="calc-kpi-val">${totalVol}</strong>
+          <small>Monter d'un coup (≥ 1 m³ réel)</small>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Temps de maturation</span>
+          <strong class="calc-kpi-val">${isIdeal ? "18–21 j" : cn > 38 ? "8–12 mois" : "Instable"}</strong>
+          <small>${isIdeal ? "Retournement tous les 2 j" : "Ajustez bruns / verts"}</small>
+        </div>
+      </div>
+
+      <div class="lab-diagnosis ${tone}" aria-live="polite">
+        <p>${escapeHtml(diag)}</p>
+      </div>
+
+      <div class="lab-actions-row">
+        <button type="button" class="btn btn-primary" data-action="validate" ${isIdeal ? "" : "disabled"}>
+          ${done ? "✓ Mélange Berkeley validé" : "Valider mon mélange thermophile (C/N 25–35)"}
+        </button>
+      </div>
+    `;
+
+    host.querySelectorAll("[data-mat]").forEach((inp) => {
+      inp.addEventListener("input", () => {
+        buckets[inp.dataset.mat] = Number(inp.value);
+        render();
+      });
+    });
+
+    host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
+      if (!isIdeal) return;
+      done = true;
+      recordExerciseComplete("atelier-compost-pro", { cn, buckets: { ...buckets } });
+      render();
+    });
+  }
+
+  render();
+}

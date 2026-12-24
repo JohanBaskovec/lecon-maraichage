@@ -1,0 +1,60 @@
+Semer des graines n'est qu'une moitié du métier de jardinier autonome. L'autre moitié, magique et gratuite, consiste à **cloner à l'identique** vos meilleurs aromatiques, petits fruits, légumes vivaces et même vos tomates les plus vigoureuses grâce à la **multiplication végétative** : bouturage, marcottage et division de touffe. En une saison, un seul pied de cassis, de romarin ou de consoude peut en engendrer vingt — avec 100 % des qualités génétiques de la plante mère et une mise à fruit deux fois plus rapide !
+
+## 1. Physiologie du bouturage : totipotence, cambium & flux d'auxine
+
+Comment un simple morceau de tige coupé au sécateur peut-il soudain fabriquer des racines ?
+
+- **La totipotence cellulaire** : contrairement aux cellules animales adultes, les cellules végétales indifférenciées situées dans le **cambium** (fine couche verte vivante juste sous l'écorce) et autour des **nœuds** (points d'attache des feuilles) conservent la capacité de redevenir n'importe quel organe !
+- **Le rôle clé de l'auxine (AIA)** : cette hormone végétale est produite par les jeunes bourgeons du sommet et circule **du haut vers le bas** (flux polaire). Lorsque vous coupez une tige, l'auxine s'accumule brutalement juste au-dessus de la plaie de coupe. Cette concentration locale déclenche la formation d'un **cal cicatriciel**, puis l'apparition d'ébauches de **racines adventives**.
+- **Pourquoi couper toujours juste SOUS un nœud ?** Parce que c'est au niveau des nœuds que se concentrent les cellules méristématiques et les réserves d'amidon nécessaires pour alimenter la naissance des racines !
+
+{{schema:bouturage-physiologie}}
+
+### Le défi hydraulique des 15 premiers jours
+Tant qu'elle n'a pas encore de racines, une bouture feuillée **continue de transpirer par ses feuilles sans pouvoir boire**. Si elle se déshydrate, elle meurt avant d'avoir pu former le moindre cal racinaire ! D'où les **trois règles physiques universelles** :
+1. **Réduire la surface foliaire** : retirez toutes les feuilles du tiers inférieur (qui seront enterrées et pourriraient) et coupez de moitié les grandes feuilles restantes.
+2. **Maintenir une hygrométrie saturée (~85–90 % HR) « à l'étouffée »** : couvrez le pot d'une cloche en verre, d'une demi-bouteille transparente ou d'une mini-serre fermée — **jamais en plein soleil direct** (effet four !), mais à la lumière vive tamisée. Aérez 5 minutes tous les deux jours pour éviter les moisissures.
+3. **Substrat ultra-aéré et pauvre** : **50 % terreau fin tamisé + 50 % sable grossier ou perlite** ! Les nouvelles radicelles ont besoin d'oxygène avant tout ; un substrat riche en compost frais les fait pourrir.
+
+## 2. Les 3 saisons du bouturage : herbacé, semi-aoûté et bois sec
+
+Chaque famille végétale a sa fenêtre biologique optimale :
+
+### A. Bouturage herbacé (printemps : avril → juin)
+- **Plantes phares** : basilic, menthe, mélisse, verveine citronnelle, patate douce, gourmands de tomates (pour obtenir gratuitement une deuxième vague tardive !), stévia, chrysanthème comestible.
+- **Technique** : prélevez des tiges jeunes, tendres et non fleuries de 8–10 cm tôt le matin (tissus turgescents), retirez les feuilles basses, piquez dans un substrat humide léger ou un verre d'eau (à repiquer dès que les racines atteignent 2–3 cm, avant qu'elles ne deviennent cassantes). Enracinement éclair en **7 à 15 jours**.
+
+### B. Bouturage semi-aoûté / à talon (fin d'été : août → septembre)
+- **Plantes phares** : romarin, thym, sauge officinale, lavande, sarriette, laurier-sauce, verveine arbustive, figuier en vert.
+- **Technique** : la tige de l'année est encore verte en pointe mais commence à devenir ligneuse (marron clair) à la base. Prélevez un rameau de 12–15 cm **à l'étouffée**, idéalement « **à talon** » (arraché d'un coup sec vers le bas en emportant un minuscule éclat d'écorce du rameau porteur, bourré de cambium !). Enracinement en **4 à 8 semaines**.
+
+### C. Bouturage de bois sec (hiver : novembre → février)
+- **Plantes phares** : **cassis, groseilliers, casseille, vigne, figuier, sureau noir, saule osier, mûrier sans épines**.
+- **Technique zéro matériel (la plus simple de toutes !)** : en plein repos hivernal (hors gel), coupez des rameaux droits de l'année de la taille d'un crayon (20–25 cm, 4 à 5 bourgeons). Coupez droit sous le bourgeon du bas, en biseau au-dessus du bourgeon du haut (pour reconnaître le sens et faire glisser la pluie !). Enfoncez les **deux tiers de la tige directement en pleine terre meuble à mi-ombre** (ou en jauge de sable) en ne laissant dépasser que 2 bourgeons. Au printemps, 80 à 95 % repartent en plein champ sans cloche !
+
+> **L'hormone de bouturage naturelle maison — l'eau de saule :** les jeunes rameaux de saule (*Salix*) contiennent naturellement de l'acide indole-butyrique (auxine d'enracinement) et de l'acide salicylique (défense contre les pourritures). Hachez quelques jeunes rameaux verts de saule, laissez-les macérer 48 h dans de l'eau de pluie, et trempez la base de vos boutures 2 heures dans cette infusion avant plantation !
+
+## 3. Le marcottage : 100 % de réussite sans jamais couper le cordon
+
+Lorsque vous voulez multiplier un arbuste capricieux (noisetier, myrtillier, figuier, groseillier, mûre, vigne, romarin rampant ou fraisiers via leurs stolons), le **marcottage** est la méthode la plus sûre qui existe :
+
+{{figure:bouturage-marcottage-division.webp|Planche 1 — Les trois grandes voies de multiplication végétative : à gauche, bouturage de romarin et cassis sous cloche en verre ; au centre, marcottage par couchage d'un rameau de cassissier maintenu en terre par un crochet en bois jusqu'à enracinement ; à droite, division nette d'une touffe de ciboulette et de rhubarbe.|Illustration aquarelle montrant bouturage sous cloche, marcottage en coupe de sol et division de touffes de ciboulette et rhubarbe}}
+
+1. Choisissez une branche basse et souple de l'année sur le pied mère (au printemps ou en fin d'été).
+2. Effeuillez la partie centrale qui touchera le sol et pratiquez une **légère blessure (grattage d'écorce ou petite encoche en biais sur un tiers du diamètre)** sur la face inférieure pour bloquer la descente d'auxine.
+3. Arquez la branche au sol dans une petite rigole de terreau léger, fixez-la solidement avec une **sardine en bois ou un caillou**, et redressez l'extrémité contre un petit tuteur.
+4. Maintenez frais tout l'été : nourrie en permanence par le pied mère, la marcotte ne risque **aucun dessèchement** !
+5. **Sevrage** : à l'automne ou au printemps suivant (après 6 à 12 mois), vérifiez la belle boule de racines, coupez le cordon au sécateur et replantez votre nouvel arbuste autonome !
+
+## 4. La division de touffe & bouturage de racine : rajeunir ses vivaces
+
+Toutes les plantes vivaces finissent par s'épuiser au centre au bout de 4 à 6 ans. Les diviser (tôt au printemps ou en automne, hors gel et hors sécheresse) accomplit **deux miracles à la fois** : rajeunir le pied mère et obtenir 3 à 6 nouveaux plants gratuits !
+
+- **Division de touffe (à la fourche-bêche ou au couteau solide)** : ciboulette, ciboule, ail rocambole, estragon, origan, menthe, mélisse, thym, oseille, **rhubarbe** (toujours conserver au moins un gros bourgeon rouge + un tronçon de racine charnue par éclat !), **artichaut** (prélèvement des œilletons latéraux au printemps), fraisiers.
+- **Bouturage de racine (le super-pouvoir de la consoude Bocking 14 !)** : la consoude *Bocking 14* est stérile (elle ne se ressème jamais de manière envahissante) et ne se multiplie que par tronçons de racines de 5 cm enterrés à plat à 3 cm de profondeur au printemps. Un seul pied acheté une fois vous offre **50 pieds en deux ans** pour fabriquer tout votre paillage et purin riche en potassium ! Idem pour le **raifort** et les drageons de **framboisiers**.
+
+## Atelier interactif : choisir la bonne technique de multiplication
+
+Cinq situations de terrain pour diagnostiquer immédiatement la méthode, la saison et le geste exacts qui garantissent près de 100 % de reprise :
+
+{{widget:atelier-bouturage|Atelier terrain : 5 cas de bouturage, marcottage & division de touffe}}

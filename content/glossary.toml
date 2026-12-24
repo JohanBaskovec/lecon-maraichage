@@ -772,3 +772,291 @@ chapter_number = "11.2"
 chapter_slug = "passer-au-micro-maraichage"
 aliases = ["tunnel froid"]
 
+
+[[entries]]
+slug = "biomax"
+term = "Engrais vert biomax"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Mélange multi-espèces d'engrais verts combinant au moins trois familles complémentaires (graminée pour le carbone/racines, légumineuse pour l'azote N₂, crucifère ou phacélie pour la structure et les pollinisateurs)."
+chapter_number = "12.1"
+chapter_slug = "engrais-verts-couverts-vegetaux"
+aliases = ["biomax", "couverts multi-espèces"]
+
+[[entries]]
+slug = "cipan"
+term = "CIPAN (Culture Intermédiaire Piège à Nitrates)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Engrais vert semé entre deux cultures alimentaires (souvent fin d'été/automne) dont le système racinaire rapide capte les nitrates libres du sol avant les pluies hivernales pour éviter leur lessivage vers les nappes."
+chapter_number = "12.1"
+chapter_slug = "engrais-verts-couverts-vegetaux"
+aliases = ["piège à nitrates"]
+
+[[entries]]
+slug = "methode-berkeley"
+term = "Compostage à chaud (méthode Berkeley)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Protocole de compostage rapide en 18 jours (volume ≥ 1 m³, rapport C/N ~30, humidité 50–60 %, retournements réguliers) maintenant 55–65 °C au cœur du tas pour détruire graines d'adventices et pathogènes."
+chapter_number = "12.2"
+chapter_slug = "compostage-avance-brf-bokashi"
+aliases = ["méthode Berkeley", "compostage à chaud"]
+
+[[entries]]
+slug = "lombricompost"
+term = "Lombricompost (vermicompost)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Amendement humique très concentré en micro-organismes, enzymes et nutriments assimilables, produit par la digestion de déchets organiques par des vers épigés de litière (Eisenia fetida / andrei)."
+chapter_number = "12.2"
+chapter_slug = "compostage-avance-brf-bokashi"
+aliases = ["vermicompost", "lombricompostage"]
+
+[[entries]]
+slug = "bokashi"
+term = "Bokashi"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Méthode japonaise de pré-compostage par fermentation lactique anaérobie en seau hermétique (avec son ensemencé de micro-organismes efficaces), permettant de valoriser tous les restes de cuisine avant enfouissement ou ajout au compost."
+chapter_number = "12.2"
+chapter_slug = "compostage-avance-brf-bokashi"
+
+[[entries]]
+slug = "calcaire-actif"
+term = "Calcaire actif"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Fraction très fine et chimiquement réactive du carbonate de calcium du sol. Au-delà de 7–10 %, il bloque l'absorption du fer (chlorose ferrique) et du phosphore ; on le tempère par l'humus stable sans jamais ajouter de cendre."
+chapter_number = "12.3"
+chapter_slug = "rehabiliter-sols-difficiles"
+
+[[entries]]
+slug = "greffage"
+term = "Greffage potager"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Technique consistant à souder la tige d'une variété goûteuse mais sensible (greffon) sur les racines d'un porte-greffe vigoureux et résistant aux maladies du sol (tomate, aubergine, concombre, melon). Le point de greffe reste toujours hors sol."
+chapter_number = "13.1"
+chapter_slug = "maitrise-solanacees"
+aliases = ["greffer"]
+
+[[entries]]
+slug = "porte-greffe"
+term = "Porte-greffe"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Plante choisie pour la vigueur, la nanisation (ex. pommier M9) ou la résistance racinaire aux maladies telluriques (ex. Solanum habrochaites pour la tomate), sur laquelle on greffe la variété fruitière ou légumière."
+chapter_number = "13.1"
+chapter_slug = "maitrise-solanacees"
+aliases = ["porte-greffes"]
+
+[[entries]]
+slug = "pre-germination"
+term = "Pré-germination (clayettes)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Exposition des tubercules de pommes de terre en une seule couche, à la lumière vive et au frais (10–14 °C) pendant 4 à 6 semaines avant plantation, pour former des germes courts, solides et gagner 2 à 3 semaines de précocité face au mildiou."
+chapter_number = "13.1"
+chapter_slug = "maitrise-solanacees"
+aliases = ["pré-germer"]
+
+[[entries]]
+slug = "habillage"
+term = "Habillage des plants"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Taille rapide d'un tiers du feuillage et des pointes de racines lors du repiquage à racines nues (notamment du poireau) afin d'équilibrer transpiration et absorption et d'éviter le recourbement des racines dans le trou."
+chapter_number = "13.2"
+chapter_slug = "maitrise-racines-alliacees"
+aliases = ["habiller"]
+
+[[entries]]
+slug = "curing"
+term = "Ressuyage / Curing (affinage)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Phase de séchage contrôlé de 10 à 15 jours après récolte (oignons, ail, échalotes, courges d'hiver) permettant de durcir l'écorce, de sécher le collet et de cicatriser les micro-blessures pour assurer 6 à 9 mois de conservation."
+chapter_number = "13.2"
+chapter_slug = "maitrise-racines-alliacees"
+aliases = ["ressuyage", "affinage"]
+
+[[entries]]
+slug = "vernalisation"
+term = "Vernalisation"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Exposition prolongée au froid hivernal (généralement 0 à 8 °C pendant plusieurs semaines) nécessaire aux plantes bisannuelles (carotte, betterave, poireau, oignon, chou) pour déclencher leur floraison l'année suivante."
+chapter_number = "13.2"
+chapter_slug = "maitrise-racines-alliacees"
+
+[[entries]]
+slug = "photoperiode"
+term = "Photopériode"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Durée quotidienne d'éclairement naturel qui pilote des étapes physiologiques majeures comme la bulbaison de l'oignon, la montaison des épinards ou l'entrée en période de Perséphone sous 10 h de jour."
+chapter_number = "13.2"
+chapter_slug = "maitrise-racines-alliacees"
+
+[[entries]]
+slug = "monoique"
+term = "Plante monoïque"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Espèce portant sur un même pied des fleurs mâles séparées (à pollen, sur tige fine) et des fleurs femelles (portant un ovaire / mini-fruit sous la corolle), comme les courgettes, courges, melons et concombres."
+chapter_number = "13.3"
+chapter_slug = "maitrise-cucurbitacees-brassicacees"
+aliases = ["monoïque"]
+
+[[entries]]
+slug = "hernie-du-chou"
+term = "Hernie du chou"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie tellurique grave des Brassicacées (Plasmodiophora brassicae) provoquant d'énormes galles déformées sur les racines en sol acide (pH < 6,2) et humide. Se prévient par rotation longue (5–6 ans), drainage et pH neutre (~7,0)."
+chapter_number = "13.3"
+chapter_slug = "maitrise-cucurbitacees-brassicacees"
+
+[[entries]]
+slug = "thermodormance"
+term = "Thermodormance"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Blocage temporaire de la germination déclenché par une température de sol trop élevée (dès 24–25 °C chez la laitue et l'épinard). Se lève en faisant démarrer les graines 48–72 h à l'ombre fraîche (< 20 °C) ou 24 h au réfrigérateur humide."
+chapter_number = "13.4"
+chapter_slug = "maitrise-feuilles-legumineuses"
+
+[[entries]]
+slug = "leghemoglobine"
+term = "Léghémoglobine"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Protéine rosée/rouge présente au cœur des nodosités actives des légumineuses (haricots, pois, fèves, trèfles), qui protège de l'oxygène l'enzyme nitrogénase fixant le diazote N₂ de l'air."
+chapter_number = "13.4"
+chapter_slug = "maitrise-feuilles-legumineuses"
+
+[[entries]]
+slug = "fenetre-persephone"
+term = "Période de Perséphone"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Période hivernale où la durée du jour passe sous 10 heures de lumière quotidienne (environ mi-novembre à début février en France) : la croissance nette s'arrête même sous abri ; on récolte donc des cultures déjà développées avant novembre."
+chapter_number = "14.1"
+chapter_slug = "maraichage-hiver-persephone"
+aliases = ["Perséphone", "fenêtre de Perséphone"]
+
+[[entries]]
+slug = "salinisation-serre"
+term = "Salinisation des sols de serre"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Accumulation progressive de sels solubles (nitrates, sulfates, chlorures) en croûte blanchâtre à la surface des sols sous abri privés de pluie hivernale. Se corrige par lessivage hivernal (40–60 L/m²), engrais verts et compostage sobre."
+chapter_number = "14.2"
+chapter_slug = "conduite-serre-froide"
+aliases = ["salinisation"]
+
+[[entries]]
+slug = "double-couverture"
+term = "Double couverture (tunnel + P17)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Superposition d'un tunnel froid fermé et d'un voile P17/P30 tendu sur petits arceaux internes, créant deux lames d'air immobiles pour gagner +5 à +8 °C sans chauffage lors des nuits de gel."
+chapter_number = "14.2"
+chapter_slug = "conduite-serre-froide"
+
+[[entries]]
+slug = "auxine"
+term = "Auxine (AIA)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Hormone végétale produite par les bourgeons terminaux qui circule vers le bas et s'accumule au niveau d'un nœud coupé lors du bouturage pour déclencher la formation du cal cicatriciel et des racines adventives."
+chapter_number = "15.1"
+chapter_slug = "multiplication-vegetative-bouturage"
+aliases = ["auxines"]
+
+[[entries]]
+slug = "bouturage"
+term = "Bouturage (herbacé, semi-aoûté, bois sec)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Multiplication végétative consistant à faire émettre des racines à un fragment de tige ou de racine prélevé sur un pied mère, pour cloner à l'identique aromatiques, petits fruits et vivaces."
+chapter_number = "15.1"
+chapter_slug = "multiplication-vegetative-bouturage"
+aliases = ["bouture", "bouturer"]
+
+[[entries]]
+slug = "marcottage"
+term = "Marcottage"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Technique de multiplication à très haute réussite qui consiste à arquer et enterrer partiellement un rameau encore relié au pied mère jusqu'à l'apparition de racines autonomes avant sevrage."
+chapter_number = "15.1"
+chapter_slug = "multiplication-vegetative-bouturage"
+aliases = ["marcotter", "marcotte"]
+
+[[entries]]
+slug = "selection-massale"
+term = "Sélection massale"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Méthode paysanne d'amélioration variétale consistant à choisir chaque année comme porte-graines un ensemble d'individus sains, savoureux, résistants et tardifs à monter afin d'adapter la variété à son terroir."
+chapter_number = "15.2"
+chapter_slug = "produire-semences-paysannes"
+
+[[entries]]
+slug = "bisannuelle"
+term = "Plante bisannuelle"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Espèce potagère qui forme ses feuilles et organes de réserve l'année 1 (carotte, betterave, poireau, oignon, panais, chou pommé), subit le froid hivernal (vernalisation), puis fleurit et produit ses graines l'année 2."
+chapter_number = "15.2"
+chapter_slug = "produire-semences-paysannes"
+aliases = ["bisannuelles"]
+
+[[entries]]
+slug = "t-tape"
+term = "Gaine goutte-à-goutte (T-Tape)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Gaine plate maraîchère basse pression (0,6 à 1 bar) à goutteurs intégrés tous les 20–30 cm, alimentée obligatoirement derrière un filtre 130 µm et un régulateur 1 bar pour irriguer au pied sans mouiller le feuillage."
+chapter_number = "16.2"
+chapter_slug = "irrigation-technique-reseau"
+aliases = ["gaine goutte-à-goutte"]
+
+[[entries]]
+slug = "etp"
+term = "ETP (Évapotranspiration Potentielle)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Quantité d'eau (en mm/jour, soit L/m²/jour) perdue cumulativement par évaporation du sol et transpiration d'un couvert végétal bien alimenté : 2–3 mm/j au printemps, 4–6 mm/j en été, jusqu'à 7 mm/j en canicule."
+chapter_number = "16.2"
+chapter_slug = "irrigation-technique-reseau"
+aliases = ["évapotranspiration"]
+
+[[entries]]
+slug = "hydrocooling"
+term = "Hydrocooling (pré-refroidissement)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Immersion rapide (3 à 5 min) des légumes-feuilles et racines dès la cueillette dans un bain d'eau froide propre (8–12 °C) pour évacuer la chaleur de champ 15× plus vite que l'air avant essorage doux et stockage frais."
+chapter_number = "16.3"
+chapter_slug = "ergonomie-recolte-lavage-stockage"
+
+[[entries]]
+slug = "ethylene"
+term = "Éthylène (C₂H₄)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Hormone végétale gazeuse émise par les fruits climactériques (tomates, pommes, poires, melons) qui accélère le vieillissement, le jaunissement ou l'amertume des légumes sensibles stockés à proximité (salades, carottes, brocolis)."
+chapter_number = "16.3"
+chapter_slug = "ergonomie-recolte-lavage-stockage"
+
+[[entries]]
+slug = "marge-horaire"
+term = "Marge horaire (micro-ferme)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Revenu dégagé par une culture divisé par l'ensemble des heures de travail qu'elle exige (implantation, soin, récolte, lavage et vente). En maraîchage manuel, c'est l'indicateur économique prioritaire devant le rendement au m²."
+chapter_number = "16.5"
+chapter_slug = "installer-microferme-economie"

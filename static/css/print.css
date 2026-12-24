@@ -72,3 +72,31 @@ body {
   color: inherit;
   padding: 0;
 }
+
+/* Single-sheet printing triggered from /fiches */
+body.printing-single-sheet .sheets-header,
+body.printing-single-sheet .sheet-card:not(.is-print-target) {
+  display: none !important;
+}
+
+body.printing-single-sheet .sheet-card.is-print-target {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Clean recovery code printing & field mission cards */
+.recovery-code-box,
+.mission-card {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  border: 1px solid #888;
+  box-shadow: none;
+}
+
+.recovery-code-value {
+  font-size: 16pt;
+  letter-spacing: 0.14em;
+  color: #000;
+}
+

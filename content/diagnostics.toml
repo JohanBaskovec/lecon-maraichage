@@ -481,3 +481,133 @@ prevention = "Protégez systématiquement les semis de pois dès le jour du semi
 chapter_slug = "autonomie-eau-biodiversite"
 chapter_number = "10.3"
 
+
+# ---------- CAS AVANCÉS (SOLS, SERRES, FAMILLES, HIVER, BACS) ----------
+
+[[cases]]
+id = "hernie-du-chou"
+category = "jeunes-plants"
+plants = ["choux-radis"]
+image = "fleurs-cucurbitacees-choux.webp"
+quick_check = "Choux qui fanent brutalement au soleil malgré un sol humide, avec d'énormes galles boursouflées sur les racines ?"
+symptom = "Choux, brocolis ou navets qui flétrissent au soleil dès midi alors que la terre est humide ; à l'arrachage, racines déformées en grosses tumeurs"
+kind = "maladie"
+kind_label = "Maladie tellurique grave"
+diagnosis = "Hernie du chou (Plasmodiophora brassicae)"
+cause = "Protiste du sol favorisé par un sol acide (pH < 6,2), mal drainé et des retours trop rapprochés de Brassicacées (y compris moutarde en engrais vert !)."
+action_now = "Arrachez et évacuez les plants malades hors du compost (ne jamais composter à froid !), puis nettoyez vos outils à l'eau chaude."
+prevention = "Rotation stricte de 5 à 6 ans sans aucune Brassicacée (ni radis ni moutarde), amendement calcaire doux (lithothamne) pour maintenir pH 6,8–7,2 et planches surélevées bien drainées."
+chapter_slug = "maitrise-cucurbitacees-brassicacees"
+chapter_number = "13.3"
+
+[[cases]]
+id = "carence-bore-brocoli"
+category = "fruits"
+plants = ["choux-radis", "racines-bulbes"]
+image = "legume-brocoli.webp"
+quick_check = "Tige centrale du brocoli ou chou-fleur creuse et brunie à l'intérieur, ou cœur liégeux brun dans les betteraves et céleris ?"
+symptom = "Tige de brocoli/chou-fleur creuse et brunâtre à la coupe, ou taches brunes liégeuses au cœur des betteraves et navets"
+kind = "physiologique"
+kind_label = "Trouble physiologique (oligo-élément)"
+diagnosis = "Carence induite en bore (B)"
+cause = "Manque de disponibilité du bore lors d'à-coups de sécheresse, ou blocage en sol très calcaire (pH > 7,6) / surdosé en cendre ou azote."
+action_now = "Régularisez immédiatement l'arrosage sous paillis (le bore circule avec l'eau du sol) et récoltez les têtes déjà formées."
+prevention = "Maintenez un sol frais riche en humus stable (compost mûr + algues/lithothamne uniquement si pH acide) et évitez tout sur-chaulage ou excès de cendre."
+chapter_slug = "maitrise-cucurbitacees-brassicacees"
+chapter_number = "13.3"
+
+[[cases]]
+id = "cladosporiose-serre"
+category = "feuilles"
+plants = ["tomate-solanacees"]
+image = "serre-tunnel-aeration.webp"
+quick_check = "Taches jaune pâle sur le dessus des feuilles de tomates sous serre, avec un feutrage velouté brun-olive au revers ?"
+symptom = "Taches jaunes diffuses sur le dessus des feuilles de tomates sous tunnel, associées à un velours brun-olive/grisâtre au revers (sans tige noire)"
+kind = "maladie"
+kind_label = "Maladie de serre (champignon)"
+diagnosis = "Cladosporiose de la tomate (Fulvia fulva)"
+cause = "Hygrométrie confinée supérieure à 85 % sous tunnel mal ventilé ou arrosé le soir (très fréquent en serre fermée, rare en plein air)."
+action_now = "Ouvrez immédiatement portes et ouvrants latéraux 24 h/24 dès que les nuits dépassent 13 °C, retirez doucement les feuilles basses très touchées et arrosez uniquement le matin au pied."
+prevention = "Ventilation matinale rigoureuse dès 8 h 30, espacement aéré (60 cm), paillage sec et choix de variétés tolérantes sous serre."
+chapter_slug = "conduite-serre-froide"
+chapter_number = "14.2"
+
+[[cases]]
+id = "salinisation-sol-serre"
+category = "jeunes-plants"
+plants = ["toutes"]
+image = "serre-tunnel-aeration.webp"
+quick_check = "Croûte poudreuse blanchâtre en surface de la terre sous serre après 3+ saisons, avec jeunes semis qui jaunissent et brûlent ?"
+symptom = "Efflorescences blanchâtres en surface du sol sous tunnel et blocage/brûlure des jeunes semis ou radicelles malgré un sol humide"
+kind = "physiologique"
+kind_label = "Trouble du sol sous abri"
+diagnosis = "Salinisation de surface du sol de serre"
+cause = "En l'absence de pluie hivernale sous tunnel, l'évaporation fait remonter et concentrer les sels solubles (nitrates, sulfates, chlorures issus du compost et de l'eau calcaire)."
+action_now = "Pratiquez un grand lessivage hivernal lent à l'eau de pluie (40 à 60 L/m² en plusieurs passages) entre deux cultures et stoppez tout apport d'engrais concentré."
+prevention = "Dosez sobrement le compost sous serre (1–2 cm/an max), semez un engrais vert pompe-à-sels en automne-hiver et découvrez ou lessivez le tunnel périodiquement."
+chapter_slug = "conduite-serre-froide"
+chapter_number = "14.2"
+
+[[cases]]
+id = "rouille-poireau"
+category = "feuilles"
+plants = ["racines-bulbes"]
+image = "poireau-oignon-curing.webp"
+quick_check = "Petites pustules orange vif poudreuses alignées le long des feuilles de poireau, ail ou ciboulette à l'automne ?"
+symptom = "Nombreuses petites pustules poudreuses couleur rouille / orange vif sur les feuilles de poireaux, d'ail ou de ciboulette par temps frais humide"
+kind = "maladie"
+kind_label = "Maladie foliaire (champignon)"
+diagnosis = "Rouille du poireau et des Alliacées (Puccinia allii)"
+cause = "Humidité prolongée sur le feuillage (rosées d'automne, densité trop forte ou excès d'azote), surtout sur variétés sensibles."
+action_now = "Pas de panique : le fût blanc reste parfaitement comestible ! Coupez les feuilles extérieures les plus atteintes au sec et consommez les pieds touchés en priorité."
+prevention = "Respectez l'espacement (12–15 cm entre pieds), évitez tout excès d'azote, arrosez uniquement au pied le matin et privilégiez les variétés d'hiver rustiques (ex. Bleu de Solaize)."
+chapter_slug = "maitrise-racines-alliacees"
+chapter_number = "13.2"
+
+[[cases]]
+id = "thermodormance-laitue"
+category = "jeunes-plants"
+plants = ["feuilles-salades"]
+image = "legume-laitue.webp"
+quick_check = "Sachet de graines de laitues neuf semé en juillet/août en plein soleil qui ne lève absolument pas malgré des arrosages quotidiens ?"
+symptom = "Zéro germination sur un semis de laitues ou d'épinards réalisé en plein été alors que les graines sont récentes et arrosées"
+kind = "physiologique"
+kind_label = "Trouble physiologique (chaleur)"
+diagnosis = "Thermodormance estivale des graines"
+cause = "Au-delà de 24–25 °C dans le sol, la graine de laitue entre volontairement en dormance de survie pour ne pas germer en pleine canicule."
+action_now = "Relancez votre semis en mini-mottes/godets à l'ombre fraîche (16–20 °C, garage lumineux ou côté Nord) pendant 72 h, ou placez les graines 24 h sur essuie-tout humide au réfrigérateur avant le semis du soir."
+prevention = "Utilisez des batavias et romaines d'été résistantes à la montaison (Reine des Glaces, Grenobloise) et posez un voile d'ombrage temporaire jusqu'à la levée."
+chapter_slug = "maitrise-feuilles-legumineuses"
+chapter_number = "13.4"
+
+[[cases]]
+id = "asphyxie-bac-balcon"
+category = "feuilles"
+plants = ["toutes"]
+image = "balcon-bacs-profondeurs.webp"
+quick_check = "Plantes en bac de balcon qui jaunissent et flétrissent alors que le terreau est détrempé, lourd et dégage une odeur aigre ?"
+symptom = "Feuillage qui jaunit et pend mollement dans un bac de balcon ou terrasse, tandis que le substrat reste gorgé d'eau froide au fond"
+kind = "physiologique"
+kind_label = "Trouble de culture en bac"
+diagnosis = "Asphyxie racinaire par défaut de drainage"
+cause = "Trous de drainage bouchés ou absents, soucoupe laissée pleine d'eau stagnante, ou bac rempli de terre de jardin argileuse pure qui bétonne en volume fermé."
+action_now = "Videz immédiatement la soucoupe, surélevez le bac sur des cales (2–3 cm), débouchez ou percez des trous Ø 15 mm et laissez ressuyer avant de reprendre des arrosages modérés."
+prevention = "Montez chaque bac avec cales, trous Ø 15 mm, 4 cm de billes d'argile + géotextile et un substrat vivant allégé (50 % terreau fibreux, 30 % compost mûr, 20 % perlite/pouzzolane)."
+chapter_slug = "potager-bacs-balcon-terrasse"
+chapter_number = "14.3"
+
+[[cases]]
+id = "gel-feuillage-recolte"
+category = "feuilles"
+plants = ["feuilles-salades", "choux-radis"]
+image = "cultures-hiver-givre.webp"
+quick_check = "Feuilles de mâche, d'épinards ou de salades d'hiver devenues noires, molles et pourries juste aux endroits cueillis ou piétinés tôt le matin ?"
+symptom = "Taches noires vitreuses puis pourriture localisée sur des légumes d'hiver rustiques qui venaient d'être touchés ou cueillis par matinée givrée"
+kind = "physiologique"
+kind_label = "Erreur de récolte hivernale"
+diagnosis = "Écrasement cellulaire sur feuillage gelé"
+cause = "Lorsque les feuilles sont rigides de givre, la moindre flexion ou coupe brise les membranes cellulaires avec les cristaux de glace internes."
+action_now = "Retirez proprement les feuilles noircies une fois la plante totalement dégelée en milieu de journée ; le cœur sain repartira."
+prevention = "Règle absolue en hiver : ne jamais toucher, marcher sur ni récolter un feuillage tant qu'il est gelé — toujours attendre le dégel complet naturel (11 h–14 h) !"
+chapter_slug = "maraichage-hiver-persephone"
+chapter_number = "14.1"
