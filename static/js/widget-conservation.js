@@ -1,5 +1,6 @@
 import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
 import { computeBrineSalt } from "./agronomy-math.js";
+import { shuffleArray } from "./widget-common.js";
 
 const host = document.querySelector('[data-widget="atelier-conservation"]');
 
@@ -48,13 +49,29 @@ if (host) {
   ];
 
   const picked = new Map();
+  let matchOptions = Object.fromEntries(MATCHES.map((m) => [m.id, shuffleArray(m.options)]));
+
+  function updateSaltDisplay() {
+    const calc = computeBrineSalt(mode, amount);
+    const labelEl = host.querySelector("[data-amount-label]");
+    if (labelEl) {
+      labelEl.innerHTML =
+        mode === "dry"
+          ? `Masse de légumes râpés : <strong>${amount} g</strong>`
+          : `Volume d'eau non chlorée : <strong>${String(amount).replace(".", ",")} L</strong>`;
+    }
+    const saltVal = host.querySelector("[data-salt-val]");
+    if (saltVal) saltVal.textContent = `${calc.saltG} g`;
+    const saltNote = host.querySelector("[data-salt-note]");
+    if (saltNote) saltNote.textContent = calc.note;
+  }
 
   function render() {
     const calc = computeBrineSalt(mode, amount);
     let score = 0;
     for (const m of MATCHES) {
       const idx = picked.get(m.id);
-      if (idx !== undefined && m.options[idx]?.ok) score += 1;
+      if (idx !== undefined && matchOptions[m.id][idx]?.ok) score += 1;
     }
 
     if (picked.size === MATCHES.length && score >= 3 && !done) {
@@ -86,10 +103,10 @@ if (host) {
 
         <div class="lab-controls-grid">
           <label class="lab-field">
-            <span>${
+            <span data-amount-label>${
               mode === "dry"
                 ? `Masse de légumes râpés : <strong>${amount} g</strong>`
-                : `Volume d'eau non chlorée : <strong>${amount} L</strong>`
+                : `Volume d'eau non chlorée : <strong>${String(amount).replace(".", ",")} L</strong>`
             }</span>
             <input
               type="range"
@@ -102,8 +119,8 @@ if (host) {
           </label>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Sel gris / de mer non iodé à peser</span>
-            <strong class="calc-kpi-val">${calc.saltG} g</strong>
-            <small>${escapeHtml(calc.note)}</small>
+            <strong class="calc-kpi-val" data-salt-val>${calc.saltG} g</strong>
+            <small data-salt-note>${escapeHtml(calc.note)}</small>
           </div>
         </div>
       </div>
@@ -117,7 +134,7 @@ if (host) {
               <div class="aux-card">
                 <p><strong>${escapeHtml(m.crop)}</strong></p>
                 <div class="aux-options">
-                  ${m.options
+                  ${matchOptions[m.id]
                     .map((opt, idx) => {
                       let cls = "";
                       if (ans !== undefined) {
@@ -135,7 +152,7 @@ if (host) {
                 </div>
                 ${
                   ans !== undefined
-                    ? `<div class="lab-diagnosis ${m.options[ans]?.ok ? "is-ok" : "is-warn"}"><p>${escapeHtml(
+                    ? `<div class="lab-diagnosis ${matchOptions[m.id][ans]?.ok ? "is-ok" : "is-warn"}"><p>${escapeHtml(
                         m.explanation
                       )}</p></div>`
                     : ""
@@ -169,7 +186,7 @@ if (host) {
 
     host.querySelector("[data-amount]")?.addEventListener("input", (e) => {
       amount = Number(e.target.value);
-      render();
+      updateSaltDisplay();
     });
 
     host.querySelectorAll("[data-mid]").forEach((btn) => {
@@ -183,6 +200,7 @@ if (host) {
 
     host.querySelector('[data-action="reset"]')?.addEventListener("click", () => {
       picked.clear();
+      matchOptions = Object.fromEntries(MATCHES.map((m) => [m.id, shuffleArray(m.options)]));
       render();
     });
   }

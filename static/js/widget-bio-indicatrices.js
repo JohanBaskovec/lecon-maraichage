@@ -37,7 +37,7 @@ const CASES = [
         label: "Creuser des cuvettes encaissées pour retenir encore plus d'eau de pluie tout l'hiver",
         ok: false,
         feedback:
-          "Les planches encaissées sont faites pour le climat aride méditerranéen — sur sol hydromorphe, elles noyeraient toutes vos cultures !",
+          "Les planches encaissées sont faites pour le climat aride méditerranéen — sur sol hydromorphe, elles noieraient toutes vos cultures !",
       },
     ],
   },

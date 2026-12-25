@@ -474,14 +474,17 @@ html[data-theme="dark"] {
 
   --forest: #6fb279;
   --forest-deep: #94cfa0;
+  --forest-solid: #366b41;
   --forest-tint: #233326;
   --forest-border: #3a5640;
 
   --terracotta: #df8267;
+  --terracotta-deep: #f2b3a0;
   --terracotta-tint: #35231e;
   --terracotta-border: #663d33;
 
   --ochre: #ddb057;
+  --ochre-deep: #f0cd80;
   --ochre-tint: #322a1c;
   --ochre-border: #665433;
 
@@ -528,6 +531,88 @@ html[data-theme="dark"] .btn-primary {
 
 html[data-theme="dark"] .btn-primary:hover {
   background: #4b8c58;
+}
+
+html[data-theme="dark"] .site-header {
+  background: rgba(25, 29, 25, 0.93);
+}
+
+html[data-theme="dark"] .btn-completed:hover {
+  background: #2e4432;
+}
+
+html[data-theme="dark"] .chapter-card.is-upcoming {
+  background: rgba(33, 38, 33, 0.55);
+}
+
+html[data-theme="dark"] .seed-packet-card {
+  background: linear-gradient(180deg, #2b271e 0%, #242018 100%);
+  border-color: #5c4f36;
+  box-shadow: inset 0 0 0 4px rgba(255, 255, 255, 0.04);
+}
+
+html[data-theme="dark"] .chapter-thumb {
+  background: #f3eee2;
+}
+
+html[data-theme="dark"] .chapter-thumb img,
+html[data-theme="dark"] .lightbox-img {
+  mix-blend-mode: normal;
+}
+
+html[data-theme="dark"] .lightbox-stage {
+  background: #f4efe3;
+  border-radius: var(--radius-sm);
+  padding: 0.5rem;
+}
+
+html[data-theme="dark"] .search-kind-badge.kind-legume {
+  color: #e8c26b;
+}
+
+html[data-theme="dark"] .search-kind-badge.kind-glossaire {
+  color: #7fd1cb;
+}
+
+html[data-theme="dark"] .pill-btn.is-active,
+html[data-theme="dark"] .alpha-btn.is-active,
+html[data-theme="dark"] .preset-btn.is-active,
+html[data-theme="dark"] .cycle-tag,
+html[data-theme="dark"] .challenge-month-pill,
+html[data-theme="dark"] .challenge-score-circle,
+html[data-theme="dark"] .mission-status-pill.is-done,
+html[data-theme="dark"] .science-num,
+html[data-theme="dark"] .concept-cat-roman,
+html[data-theme="dark"] .user-initial,
+html[data-theme="dark"] .skip-link,
+html[data-theme="dark"] .back-to-top-btn:hover,
+html[data-theme="dark"] .bac-depth-pill {
+  background: var(--forest-solid);
+  border-color: var(--forest-solid);
+  color: #faf7f0;
+}
+
+html[data-theme="dark"] .micro-hud-pill.is-danger {
+  background: #9f3322;
+  border-color: #9f3322;
+  color: #faf7f0;
+}
+
+html[data-theme="dark"] .auth-tabs {
+  background: #161a16;
+  border: 1px solid var(--rule);
+}
+
+html[data-theme="dark"] .auth-tab.is-active {
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+  box-shadow: inset 0 0 0 1px var(--forest-border);
+}
+
+@media (max-width: 960px) {
+  .stats-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* ---------- 6-Card Toolbox Grid & Annotated Diagram Plates ---------- */
@@ -1047,8 +1132,8 @@ html[data-theme="dark"] .btn-primary:hover {
   gap: 0.55rem;
   padding: 0.55rem 0.75rem;
   border-radius: 10px;
-  background: var(--surface-alt, #f4efe4);
-  border: 1px solid var(--border, #dfd7c7);
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
   cursor: pointer;
 }
 
@@ -1060,8 +1145,8 @@ html[data-theme="dark"] .btn-primary:hover {
 }
 
 .lab-scenario-box {
-  background: var(--surface-alt, #f6f1e6);
-  border: 1px solid var(--border, #dfd7c7);
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
   border-radius: 12px;
   padding: 1rem 1.15rem;
   margin-bottom: 1rem;
@@ -1144,7 +1229,7 @@ html[data-theme="dark"] .btn-primary:hover {
   position: relative;
   height: 12px;
   border-radius: 999px;
-  background: var(--border, #dfd7c7);
+  background: var(--rule);
   overflow: hidden;
 }
 
@@ -1199,7 +1284,7 @@ html[data-theme="dark"] .btn-primary:hover {
   object-fit: cover;
   border-radius: 8px;
   flex-shrink: 0;
-  border: 1px solid var(--border, #dfd7c7);
+  border: 1px solid var(--rule);
   background: #faf7f0;
 }
 
@@ -1599,7 +1684,7 @@ html[data-theme="dark"] .btn-primary:hover {
 .plot-warning-item.is-error,
 .plot-warning-item.is-warn {
   background: var(--terracotta-tint, #f9e8e1);
-  color: #8f3218;
+  color: var(--terracotta-deep);
 }
 
 /* Grand Examen Final & Printable Diploma (/examen) */
@@ -1867,7 +1952,7 @@ html[data-theme="dark"] .btn-primary:hover {
 
 [data-theme="dark"] .calc-kpi strong,
 [data-theme="dark"] .exam-rule strong {
-  color: var(--forest-light, #8bc494);
+  color: var(--forest-deep);
 }
 
 /* ---------- Starter Path Selector (Homepage) & Premiers Gestes (/premiers-gestes) ---------- */
@@ -2234,7 +2319,7 @@ html[data-theme="dark"] .nav-dropdown-menu a[aria-current="page"] {
   color: var(--forest);
 }
 
-@media (max-width: 900px) {
+@media (max-width: 920px) {
   .nav-dropdown {
     width: 100%;
     border-bottom: 1px solid rgba(160, 140, 110, 0.12);

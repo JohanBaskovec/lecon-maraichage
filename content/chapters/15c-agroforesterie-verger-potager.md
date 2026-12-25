@@ -41,7 +41,7 @@ Un piège fréquent consiste à semer un joli sachet de fleurs en mai qui fleuri
 
 | Saison | Espèces clés à associer | Auxiliaires principalement nourris |
 | --- | --- | --- |
-| **Fin hiver / Printemps (fév.–mai)** | Cornouiller mâle, saule marsault, romarin, **phacélie** (semis d'automne), moutarde, **ciboulette**, pâquerette | Abeilles solitaires (*Osmies*), premiers bourdons, syrphes précoces |
+| **Fin hiver / Printemps (fév.–mai)** | Cornouiller mâle, saule marsault, romarin, **phacélie** (semis d'automne), moutarde, **ciboulette**, pâquerette | Abeilles solitaires (*Osmia*), premiers bourdons, syrphes précoces |
 | **Plein été (juin–août)** | **Achillée millefeuille**, **aneth**, **coriandre en fleurs**, **fenouil**, **bourrache**, **souci officinal**, origan, sarriette, lavande | Guêpes parasitoïdes (pucerons/chenilles), chrysopes, coccinelles, bourdons |
 | **Fin d'été (août–sept.)** | **Sarrasin** (nectar ultra-rapide en 5 sem. !), **cosmos**, **tagètes (œillets d'Inde)**, zinnias, menthe en fleurs, verveine de Buenos Aires | Syrphes, papillons, punaises prédatrices (*Orius*), abeilles |
 | **Automne (oct.–nov.)** | **Asters vivaces**, **lierre grimpant** (sur un vieux poteau/mur — dernière source majeure de pollen de l'année !), souci tardif, phacélie de septembre | Reines de bourdons avant hibernation, syrphes tardifs, abeilles d'hiver |

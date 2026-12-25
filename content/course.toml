@@ -732,7 +732,7 @@ summary = "Choisir des variétés adaptées à son climat, absorber les aléas m
     log_crop = "carotte"
     steps = [
       "Lavez un bocal à joint caoutchouc à l'eau chaude savonneuse et préparez 500 mL de saumure à 3 % (15 g de sel gris non iodé dissous dans 500 mL d'eau non chlorée).",
-      "Tassez des bâtonnets de carottes, radis ou haricots frais jusqu'à 2 cm du bord, couvrez totalement de saumure (avec une feuille de chou ou un poids) et fermez.",
+      "Tassez des bâtonnets de carottes, radis ou haricots verts (blanchis 3–5 min puis inoculés avec une gousse d'ail crue ou une feuille de chou crue) jusqu'à 2 cm du bord, couvrez totalement de saumure (avec une feuille de chou crue ou un poids) et fermez.",
       "Posez le bocal sur une assiette à 18–22 °C sans l'ouvrir pendant 10 jours, puis goûtez votre première conserve vivante !",
     ]
 [[modules]]

@@ -145,6 +145,7 @@ function mountAbrisWidget() {
               id="abris-tab-${idx}"
               role="tab"
               aria-selected="${isSel ? "true" : "false"}"
+              aria-controls="abris-panel"
               tabindex="${isSel ? "0" : "-1"}"
               class="case-tab ${isSel ? "is-active" : ""} ${isSol ? "is-solved" : ""}"
               data-scenario="${idx}"
@@ -154,7 +155,7 @@ function mountAbrisWidget() {
         }).join("")}
       </div>
 
-      <div class="aux-card">
+      <div class="aux-card" id="abris-panel" role="tabpanel" aria-labelledby="abris-tab-${scenarioIdx}">
         <h4>${escapeHtml(sc.label)}</h4>
         <p class="aux-scene">${escapeHtml(sc.weather)} — <strong>Culture :</strong> ${escapeHtml(sc.crop)}.</p>
 
@@ -219,6 +220,16 @@ function mountAbrisWidget() {
     host.querySelectorAll("[data-scenario]").forEach((btn) => {
       btn.addEventListener("click", () => {
         scenarioIdx = Number(btn.dataset.scenario);
+        shelter = "aucun";
+        vent = "ferme";
+        interacted = false;
+        render(`#abris-tab-${scenarioIdx}`);
+      });
+      btn.addEventListener("keydown", (ev) => {
+        if (ev.key !== "ArrowRight" && ev.key !== "ArrowLeft") return;
+        ev.preventDefault();
+        const dir = ev.key === "ArrowRight" ? 1 : -1;
+        scenarioIdx = (scenarioIdx + dir + SCENARIOS.length) % SCENARIOS.length;
         shelter = "aucun";
         vent = "ferme";
         interacted = false;

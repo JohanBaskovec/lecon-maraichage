@@ -24,7 +24,7 @@ function initAgendaPage() {
 
   const urlParams = new URLSearchParams(window.location.search);
   const urlMonth = Number(urlParams.get("mois"));
-  let activeMonth = urlMonth >= 1 && urlMonth <= 12 ? urlMonth : new Date().getMonth() + 1;
+  let activeMonth = Number.isInteger(urlMonth) && urlMonth >= 1 && urlMonth <= 12 ? urlMonth : new Date().getMonth() + 1;
   let activeClimate = loadGardenProfileLocal().climate_zone || "tempere";
   if (!climateMap[activeClimate]) activeClimate = "tempere";
 

@@ -10,7 +10,7 @@ Inutile d'être ingénieur hydraulicien : quatre notions suffisent pour ne jamai
    - Des **micro-asperseurs** exigent **2,0 à 2,5 bars** pour pulvériser finement et uniformément.
    - Une simple cuve posée à 1 m de haut (gravitaire) ne donne que **0,1 bar** (10 m de dénivelé = 1 bar) : suffisant pour des oyas ou du goutte-à-goutte gravitaire très basse pression sur courtes longueurs, insuffisant pour des asperseurs !
 2. **Débit (en L/h ou m³/h)** : la quantité d'eau disponible par heure à votre robinet ou pompe.
-   - **Mesurez toujours votre débit réel avant d'acheter un seul tuyau !** Chronométrez le remplissage d'un seau de 10 L robinet ouvert à fond : s'il se remplit en **20 secondes**, votre débit est de `10 ÷ 20 × 3600 = 1 800 L/h` (`1,8 m³/h`).
+   - **Mesurez toujours votre débit réel avant d'acheter un seul tuyau !** Chronométrez le remplissage d'un seau de 10 L robinet ouvert à fond : s'il se remplit en **20 secondes**, votre débit est de `10 ÷ 20 × 3 600 = 1 800 L/h` (`1,8 m³/h`).
 3. **Pertes de charge** : plus un tuyau est fin et long, plus le frottement interne fait chuter la pression au bout de la parcelle. Règle simple : amenez l'eau jusqu'au collecteur de parcelle en **PEHD Ø 25 mm ou 32 mm** (jamais un tuyau d'arrosage Ø 13 mm sur 50 m !).
 4. **Règle d'or des unités : `1 mm de pluie = 1 litre par m²` !**
    - Un arrosage estival de **10 mm** sur une planche de 12 m² (`0,8 m × 15 m`) représente exactement **120 litres d'eau**.

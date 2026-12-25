@@ -19,7 +19,7 @@ explanation = "Une courgette ou un haricot qui monte en graines envoie un signal
 id = "chr-q2"
 kind = "choice"
 image = "chronique-quatre-planches.webp"
-prompt = "Sur un potager de 4 planches permanentes (4 m × 0,80 m = 12,8 m² cultivés), pourquoi recommande-t-on de commencer à cette échelle la première année ?"
+prompt = "Sur un potager de 4 planches permanentes de 4 m × 0,80 m (soit 12,8 m² cultivés), pourquoi recommande-t-on de commencer à cette échelle la première année ?"
 options = [
   "Parce qu'un composteur domestique standard ne produit pas assez d'humus pour fertiliser plus de 10 m².",
   "Parce qu'elles permettent une rotation sur 4 ans et de belles récoltes en 2–3 h par semaine.",
@@ -52,11 +52,11 @@ explanation = "Les limaces détruisent facilement des plantules à deux cotyléd
 [[questions]]
 id = "chr-q5"
 kind = "order"
-prompt = "Remettez dans l'ordre la check-list des 48 heures avant un départ en vacances d'été :"
+prompt = "Remettez dans l'ordre chronologique la préparation avant un départ en vacances d'été :"
 steps = [
-  "Récolter à blanc courgettes, haricots, concombres et tomates mûrissantes",
-  "Désherber légèrement puis renforcer le paillis à 10–12 cm autour des pieds",
-  "Arroser profondément la veille au soir et remplir oyas ou cuve du goutte-à-goutte",
-  "Poser un voile d'ombrage sur les salades et inviter un voisin à cueillir les fruits d'été"
+  "Quelques jours avant : organiser les visites d'un voisin qui récoltera tomates, courgettes et haricots en échange d'un coup d'œil",
+  "La veille au matin : désherber finement puis arroser profondément avant de renforcer le paillis à 10–12 cm",
+  "La veille au soir : remplir oyas et cuve du goutte-à-goutte, et poser un voile d'ombrage (30–50 %) sur les salades",
+  "Juste avant de fermer le portail : récolter à blanc courgettes, haricots, concombres et tomates qui commencent à tourner"
 ]
-explanation = "Avec cette préparation de 90 minutes, un potager sur sol vivant traverse deux semaines d'été sans stress et vous attend encore productif au retour !"
+explanation = "Avec cette préparation logique (organisation en amont, arrosage profond avant paillage, autonomie hydrique et ombrage, puis récolte à blanc au dernier moment), un potager sur sol vivant traverse deux semaines d'été sans stress !"

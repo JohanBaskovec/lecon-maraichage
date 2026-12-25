@@ -21,10 +21,10 @@ Bien avant le réfrigérateur et la stérilisation à 115 °C, l'humanité a con
 | Technique | Légumes idéaux | Dosage exact du sel | Mode opératoire clé |
 | :--- | :--- | :--- | :--- |
 | **Salage à sec** (choucroute, carottes râpées, betteraves râpées) | Légumes râpés ou finement émincés | **2 % du poids des légumes** (20 g de sel / kg de légumes) | Malaxer 5 min jusqu'à ce que les légumes rendent leur jus (osmose), tasser fort au pilon pour chasser toute bulle d'air. |
-| **En saumure** (radis, carottes en bâtonnets, cornichons, tomates vertes, haricots verts *préalablement blanchis 3 min*) | Légumes entiers, en rondelles ou bâtonnets | **Saumure à 3 %** (30 g de sel dissous dans 1 L d'eau non chlorée) | Remplir le bocal à 2 cm du bord, couvrir de saumure jusqu'à immersion totale (utiliser un poids ou une feuille de chou repliée). |
+| **En saumure** (radis, carottes en bâtonnets, cornichons, tomates vertes, haricots verts *blanchis 3–5 min pour détruire les lectines, puis impérativement inoculés avec un élément cru — ail, aneth, feuille de chou crue — ou 1 c. à s. de jus actif*) | Légumes entiers, en rondelles ou bâtonnets | **Saumure à 3 %** (30 g de sel dissous dans 1 L d'eau non chlorée) | Remplir le bocal à 2 cm du bord, couvrir de saumure jusqu'à immersion totale (utiliser un poids ou une feuille de chou crue repliée). |
 
-:::retenir Sécurité alimentaire : le nez ne ment jamais
-Une lactofermentation réussie dégage une **odeur acidulée, fraîche et agréable** (proche du cornichon ou de la choucroute) et le liquide peut devenir légèrement trouble : c'est normal ! Si le bocal sent la pourriture ou présente de la moisissure noire/verte en surface (parce que des morceaux dépassaient à l'air), jetez simplement le contenu au compost sans hésiter.
+:::retenir Sécurité alimentaire : protocole strict, contrôle sensoriel et pH < 4,5
+La sécurité repose d'abord sur le **trio sel (2–3 %) + immersion totale + acidification sous pH 4,5** (vérifiable à la bandelette pH en cas de doute, car la toxine botulique est inodore). En complément, une lactofermentation réussie dégage une **odeur acidulée, fraîche et agréable** (proche du cornichon ou de la choucroute) et le liquide peut devenir légèrement trouble : c'est normal ! Si le bocal sent la pourriture, reste sans bulles ni acidité, ou présente de la moisissure noire/verte en surface (morceaux dépassant à l'air), jetez le contenu au compost sans hésiter.
 :::
 
 ### La courbe de température : le détail qui change tout
@@ -41,7 +41,7 @@ Tous les légumes ne demandent pas le même local : mettre des courges dans une 
 | Famille de garde | Température & humidité idéales | Méthode pratique | Durée moyenne |
 | :--- | :--- | :--- | :--- |
 | **Carotte, betterave, navet, céleri-rave** | **1 à 5 °C**, humide (85–95 %) | En caisse de **sable légèrement humide** (racines non lavées, brossées, ne se touchant pas) ou laissés en terre sous 15 cm de feuilles mortes. | 3 à 6 mois |
-| **Pomme de terre** | **6 à 8 °C**, obscurité totale, ventilé | En cagettes bois ou sacs de jute loin de toute lumière (évite la solanine verte) et loin des pommes (gaz éthylène qui fait germer). | 4 à 7 mois |
+| **Pomme de terre** | **6 à 8 °C**, obscurité totale, ventilé | En cagettes bois ou sacs de jute loin de toute lumière (évite le verdissement et l'accumulation de solanine toxique) et à l'écart des oignons (humidité et pourrissement) comme des pommes (l'éthylène altère la qualité et favorise le sucrage). | 4 à 7 mois |
 | **Ail, oignon, échalote** | **12 à 15 °C**, **très sec** et ventilé | Séchage 10–15 jours après récolte puis tresses suspendues ou clayettes. Évitez 5–10 °C (déclenche la germination). | 6 à 12 mois |
 | **Courge, potimarron, butternut** | **12 à 18 °C**, sec et lumineux | Affinage 15 jours au chaud (22 °C) pour durcir l'écorce, pédoncule intact de 5 cm, posés sans se toucher sur étagère de cuisine ou salon ! | 4 à 8 mois |
 | **Aromatiques, piments, haricots grains** | **Air chaud sec** (35–45 °C à l'ombre) | Claies de séchage à l'ombre ventilée (jamais en plein soleil direct qui détruit les huiles essentielles), puis bocaux hermétiques à l'abri de la lumière. | 12 mois |

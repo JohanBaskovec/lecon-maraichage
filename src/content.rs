@@ -1631,12 +1631,16 @@ fn annotate_inline_glossary(html: &str, chapter_slug: &str, glossary: &[Glossary
                     | "h2"
                     | "h3"
                     | "h4"
+                    | "h5"
+                    | "h6"
                     | "code"
                     | "pre"
                     | "svg"
                     | "figure"
                     | "button"
                     | "script"
+                    | "noscript"
+                    | "style"
             );
             let self_closing = lower.ends_with("/>");
             if is_skip_tag && !self_closing {

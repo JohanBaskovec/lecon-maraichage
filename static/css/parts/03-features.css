@@ -30,7 +30,7 @@
 .lab-diagnosis.is-warn {
   background: var(--ochre-tint);
   border: 1px solid var(--ochre-border);
-  color: #5c4212;
+  color: var(--ochre-deep);
 }
 
 .lab-meta {
@@ -255,7 +255,7 @@
 }
 
 .kpi-card.is-bad strong {
-  color: #8c3b2b;
+  color: var(--terracotta-deep);
 }
 
 .case-tabs {
@@ -280,7 +280,7 @@
 .case-tab.is-active {
   background: var(--ink);
   border-color: var(--ink);
-  color: #fff;
+  color: var(--paper);
 }
 
 .case-tab.is-solved {
@@ -297,7 +297,7 @@
 .case-tab.is-wrong {
   border-color: var(--terracotta);
   background: var(--terracotta-tint);
-  color: #8c3b2b;
+  color: var(--terracotta-deep);
 }
 
 .aux-card {
@@ -354,7 +354,7 @@
 .aux-opt-btn.is-wrong {
   background: var(--terracotta-tint);
   border-color: var(--terracotta);
-  color: #7c2e19;
+  color: var(--terracotta-deep);
 }
 
 .aux-score-note {
@@ -400,7 +400,7 @@
   padding: 0.55rem 0.65rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--rule-strong);
-  background: #fff;
+  background: var(--card);
   color: var(--ink);
   font-family: inherit;
   font-size: 0.88rem;
@@ -604,7 +604,7 @@ body.lightbox-open {
 .danger-zone summary {
   cursor: pointer;
   font-weight: 600;
-  color: #8c3b2b;
+  color: var(--terracotta-deep);
   font-size: 0.94rem;
 }
 

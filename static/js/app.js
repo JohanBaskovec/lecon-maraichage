@@ -1284,6 +1284,14 @@ function initGlossarySearch() {
         b.classList.toggle("is-active", active);
         b.setAttribute("aria-pressed", active ? "true" : "false");
       });
+      if (activeLetter !== "all") {
+        activeLetter = "all";
+        alphaBtns.forEach((b) => {
+          const active = b.dataset.glossaryLetter === "all";
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+      }
       applyFilter();
     });
   });

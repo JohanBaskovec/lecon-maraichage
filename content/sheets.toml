@@ -75,7 +75,7 @@ rows = [
   ["Repiquage tomate & choux", "Enterrer la tige (jusqu'aux vraies feuilles / cotylédons)", "Émet des racines adventives très vigoureuses"],
   ["Mottes pressées (5 cm)", "Zéro pot plastique : l'air stoppe les racines au bord (air-pruning)", "Arrosage fin par le bas, terreau sans tourbe bien humide"],
   ["Voile P17 sur arceaux", "+2 à +3 °C contre le gel, laisse passer pluie et lumière", "Idéal au printemps et sur mâche/épinards en hiver"],
-  ["Châssis froid & mini-tunnel", "+5 à +8 °C la nuit, mais jusqu'à +25 °C au soleil !", "Ouvrir impérativement dès que le soleil sort (> 22–25 °C)"],
+  ["Châssis froid & mini-tunnel", "+3 à +6 °C (jusqu'à +8 °C avec P17 intérieur), mais +25–40 °C au soleil !", "Ouvrir impérativement dès que le soleil sort (> 22–25 °C)"],
   ["Conservation courges & oignons", "Sec et ventilé (12–16 °C) après séchage / affinage", "Jamais en cave froide humide (< 10 °C)"],
   ["Conservation pommes de terre", "Noir absolu, 6–8 °C aéré, loin des oignons & pommes", "Lumière → verdissement toxique (solanine)"],
 ]
@@ -129,9 +129,9 @@ columns = ["Technique avancée", "Repère chiffré exact", "Piège à éviter"]
 rows = [
   ["Engrais vert biomax d'automne", "Seigle + vesce + féverole (semis sept.–oct.)", "Détruire avant montée en graine par occultation 3–4 sem. ou fauchage"],
   ["Engrais vert gélif express", "Moutarde + phacélie + avoine (août–sept.)", "Le gel (−5 °C) détruit tout seul : zéro travail au printemps !"],
-  ["Compost chaud Berkeley (18 j)", "1 m³ mini, C/N ~30, 55–65 °C, 5 retournements", "Si < 50 % d'humidité ou tas trop petit, la chauffe ne démarre pas"],
+  ["Compost chaud Berkeley (18 j)", "1 m³ mini, C/N ~30, 55–65 °C, 7 retournements (J4 à J16)", "Si < 50 % d'humidité ou tas trop petit, la chauffe ne démarre pas"],
   ["BRF (rameaux feuillus < 7 cm)", "2–3 cm en surface à l'automne uniquement", "Ne jamais enfouir au printemps avant semis (faim d'azote 3–6 mois)"],
-  ["Période de Perséphone (< 10 h/j)", "~10 nov. → 1er fév. : croissance stoppée", "Semer mâche/épinards en août–sept. pour récolter tout l'hiver"],
+  ["Période de Perséphone (< 10 h/j)", "~10 nov. → 1ᵉʳ fév. : croissance stoppée", "Semer mâche/épinards en août–sept. pour récolter tout l'hiver"],
   ["Serre froide (tunnel non chauffé)", "Aérer dès 8 h 30 ; double couverture +5 à +8 °C", "Lessiver 40–60 L/m² l'hiver pour éviter la salinisation au bout de 3 ans"],
   ["Potager en bacs sur balcon", "Max 350 kg/m² mouillé ; 50 % terreau / 30 % compost / 20 % perlite", "40 cm mini pour tomates/poivrons ; toujours cales + trous Ø 15 mm"],
 ]
@@ -188,7 +188,7 @@ rows = [
   ["Greffage solanacées (45°)", "J1–2 : 95 % HR, pénombre, 24 °C · J5–7 : aération", "Laisser le point de greffe 3–5 cm AU-DESSUS du sol et du paillis !"],
   ["Décoction de prêle & Bicarbonate K", "Prêle bouillie 25 min (diluée 10–20 %) · Bicarb. K 4 g/L", "Prêle = préventif pur ; Bicarbonate K + savon noir le soir < 22 °C (oïdium)."],
   ["Filets anti-insectes & Btk", "Maille 0,8 mm (altises/mouches) · Btk le soir", "Poser le filet dès le semis bords lestés ; Btk sensible aux UV (soir)."],
-  ["Conserves : seuil pH 4,6", "pH < 4,6 : bain-marie 100 °C · pH > 4,6 : autoclave 116–121 °C", "Tomates + 1 c. à s. citron/pot ; haricots/ratatouille = autoclave OU congélation blanchie !"],
+  ["Conserves : seuil pH 4,6", "pH < 4,6 : bain-marie 100 °C · pH > 4,6 : autoclave 116–121 °C", "Tomates + 1 c. à s. citron / 500 mL ; haricots/ratatouille = autoclave OU congélation blanchie !"],
   ["Congélation & séchage solaire", "Blanchiment 2–4 min + eau glacée · Séchage 35–55 °C", "Le blanchiment stoppe les enzymes ; jeter tout bocal sans « plop » sans goûter !"],
 ]
 tip_label = "Sécurité alimentaire absolue"

@@ -33,7 +33,7 @@ if (host) {
   function computeBox(s) {
     const areaM2 = (s.lengthCm / 100) * (s.widthCm / 100);
     const drainageCm = Math.min(5, Math.max(3, Math.round(s.depthCm * 0.1)));
-    const soilDepthCm = Math.max(10, s.depthCm - drainageCm - 3); // 3 cm rim margin
+    const soilDepthCm = Math.max(8, s.depthCm - drainageCm - 3); // 3 cm rim margin
     const totalLiters = Math.round((s.lengthCm * s.widthCm * (s.depthCm - 3)) / 1000);
     const soilLiters = Math.round((s.lengthCm * s.widthCm * soilDepthCm) / 1000);
     const drainageLiters = Math.max(2, Math.round((s.lengthCm * s.widthCm * drainageCm) / 1000));
@@ -93,30 +93,86 @@ if (host) {
     };
   }
 
-  function render() {
+  function update() {
     const r = computeBox(state);
+    const vLen = host.querySelector("[data-v-lengthCm]");
+    if (vLen) vLen.textContent = `${state.lengthCm} cm`;
+    const vWid = host.querySelector("[data-v-widthCm]");
+    if (vWid) vWid.textContent = `${state.widthCm} cm`;
+    const vDep = host.querySelector("[data-v-depthCm]");
+    if (vDep) vDep.textContent = `${state.depthCm} cm`;
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Bac calibré" : `${r.loadKgM2} kg/m²`;
+    }
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="calc-kpi-grid">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Volume utile de substrat</span>
+            <strong class="calc-kpi-val">${r.soilLiters} L</strong>
+            <small>+ ${r.drainageLiters} L de billes d'argile</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Poids total arrosé</span>
+            <strong class="calc-kpi-val">${r.wetWeightKg} kg</strong>
+            <small>Surface au sol : ${r.areaM2.toFixed(2).replace(".", ",")} m²</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Charge au m² (max 350)</span>
+            <strong class="calc-kpi-val ${r.status === "danger" ? "is-danger" : ""}">${r.loadKgM2} kg/m²</strong>
+            <small>${r.status === "ok" ? "Sécurité balcon OK" : r.status === "warn" ? "Contre mur porteur" : "Surcharge !"}</small>
+          </div>
+        </div>
+
+        <div class="lab-feedback ${r.status === "ok" ? "is-ok" : "is-warn"}" role="status">
+          <strong>Sécurité &amp; drainage :</strong> ${escapeHtml(r.statusMsg)}<br />
+          <strong>Recette allégée 50/30/20 pour ce bac :</strong> ${r.terreauL} L terreau fibreux bio + ${r.compostL} L compost mûr/lombricompost + ${r.perliteL} L perlite/pouzzolane.<br />
+          <strong>Irrigation autonome conseillée :</strong> ${escapeHtml(r.ollaSize)} + 3 cm de paillage fin.
+        </div>
+
+        <div class="lab-chips-wrap">
+          <p class="muted"><strong>Cultures compatibles (${state.depthCm} cm de profondeur) :</strong></p>
+          <div class="lab-chips">
+            ${r.crops.map((c) => `<span class="badge-pill badge-ok">${escapeHtml(c)}</span>`).join("")}
+          </div>
+        </div>
+      `;
+    }
+    const btn = host.querySelector("[data-validate]");
+    if (btn) {
+      btn.disabled = r.status === "danger";
+      btn.textContent = done
+        ? "✓ Bac vivant validé"
+        : r.status === "danger"
+          ? "Corrigez la surcharge avant de valider"
+          : "Valider la configuration de ce bac";
+    }
+  }
+
+  function init() {
     host.innerHTML = `
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Calculateur de bac vivant • Chapitre 14.3</p>
           <h3>Dimensionnez volume, charge mouillée (kg/m²) &amp; recette de substrat</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Bac calibré" : `${r.loadKgM2} kg/m²`}
-        </span>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>Longueur : <strong>${state.lengthCm} cm</strong></span>
+          <span>Longueur : <strong data-v-lengthCm>${state.lengthCm} cm</strong></span>
           <input type="range" min="40" max="160" step="10" value="${state.lengthCm}" data-r="lengthCm" />
         </label>
         <label class="lab-field">
-          <span>Largeur : <strong>${state.widthCm} cm</strong></span>
+          <span>Largeur : <strong data-v-widthCm>${state.widthCm} cm</strong></span>
           <input type="range" min="25" max="70" step="5" value="${state.widthCm}" data-r="widthCm" />
         </label>
         <label class="lab-field">
-          <span>Profondeur : <strong>${state.depthCm} cm</strong></span>
+          <span>Profondeur : <strong data-v-depthCm>${state.depthCm} cm</strong></span>
           <input type="range" min="15" max="55" step="5" value="${state.depthCm}" data-r="depthCm" />
         </label>
         <label class="lab-field">
@@ -137,63 +193,37 @@ if (host) {
         </label>
       </div>
 
-      <div class="calc-kpi-grid">
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Volume utile de substrat</span>
-          <strong class="calc-kpi-val">${r.soilLiters} L</strong>
-          <small>+ ${r.drainageLiters} L de billes d'argile</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Poids total arrosé</span>
-          <strong class="calc-kpi-val">${r.wetWeightKg} kg</strong>
-          <small>Surface au sol : ${r.areaM2} m²</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Charge au m² (max 350)</span>
-          <strong class="calc-kpi-val ${r.status === "danger" ? "is-danger" : ""}">${r.loadKgM2} kg/m²</strong>
-          <small>${r.status === "ok" ? "Sécurité balcon OK" : r.status === "warn" ? "Contre mur porteur" : "Surcharge !"}</small>
-        </div>
-      </div>
-
-      <div class="lab-feedback ${r.status === "ok" ? "is-ok" : "is-warn"}" role="status">
-        <strong>Sécurité &amp; drainage :</strong> ${escapeHtml(r.statusMsg)}<br />
-        <strong>Recette allégée 50/30/20 pour ce bac :</strong> ${r.terreauL} L terreau fibreux bio + ${r.compostL} L compost mûr/lombricompost + ${r.perliteL} L perlite/pouzzolane.<br />
-        <strong>Irrigation autonome conseillée :</strong> ${escapeHtml(r.ollaSize)} + 3 cm de paillage fin.
-      </div>
-
-      <div class="lab-chips-wrap">
-        <p class="muted"><strong>Cultures compatibles (${state.depthCm} cm de profondeur) :</strong></p>
-        <div class="lab-chips">
-          ${r.crops.map((c) => `<span class="badge-pill badge-ok">${escapeHtml(c)}</span>`).join("")}
-        </div>
-      </div>
+      <div data-output></div>
 
       <div class="lab-actions-row">
-        <button type="button" class="btn btn-primary" data-validate ${r.status === "danger" ? "disabled" : ""}>
-          ${done ? "✓ Bac vivant validé" : r.status === "danger" ? "Corrigez la surcharge avant de valider" : "Valider la configuration de ce bac"}
-        </button>
+        <button type="button" class="btn btn-primary" data-validate></button>
       </div>
     `;
+
+    update();
 
     host.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
-        render();
+        update();
       });
     });
     host.querySelector("[data-validate]")?.addEventListener("click", async () => {
+      const r = computeBox(state);
       if (r.status === "danger") return;
-      done = true;
-      await recordExerciseComplete("atelier-balcon");
-      render();
+      if (!done) {
+        done = true;
+        await recordExerciseComplete("atelier-balcon");
+        update();
+      }
     });
   }
 
-  render();
+  init();
 }

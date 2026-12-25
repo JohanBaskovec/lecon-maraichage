@@ -99,22 +99,51 @@ if (host) {
       </div>`;
   }
 
-  function render() {
+  function update() {
     const r = compute(state);
     if (interacted && r.balanced && !done) {
       done = true;
       recordExerciseComplete("atelier-bilan-npk");
     }
 
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Bilan équilibré validé" : r.pOverload ? "⚠ Excès de P" : "Ajustez les curseurs";
+    }
+    const vMo = host.querySelector("[data-v-moPct]");
+    if (vMo) vMo.textContent = `${state.moPct} % MO`;
+    const vComp = host.querySelector("[data-v-compostKgM2]");
+    if (vComp) vComp.textContent = `${state.compostKgM2} kg/m² (~${(state.compostKgM2 / 6).toFixed(1).replace(".", ",")} cm)`;
+    const vHorn = host.querySelector("[data-v-hornGM2]");
+    if (vHorn) vHorn.textContent = `${state.hornGM2} g/m²`;
+    const vKali = host.querySelector("[data-v-kaliGM2]");
+    if (vKali) vKali.textContent = `${state.kaliGM2} g/m²`;
+
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="npk-bars">
+          ${bar("Azote disponible (N)", r.totalN, r.c.n, r.pctN, state.crop === "haricot" ? 800 : 135)}
+          ${bar("Phosphore (P₂O₅)", r.totalP, r.c.p, r.pctP, 165)}
+          ${bar("Potassium (K₂O)", r.totalK, r.c.k, r.pctK, 150)}
+        </div>
+
+        <div class="lab-feedback ${r.balanced ? "is-ok" : "is-warn"}" role="status">
+          ${escapeHtml(r.advice)}
+        </div>
+      `;
+    }
+  }
+
+  function init() {
     host.innerHTML = `
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Calculateur de bilan N · P · K • Chapitre 16.4</p>
           <h3>Équilibrez vos apports organiques sans surcharger en phosphore</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Bilan équilibré validé" : r.pOverload ? "⚠ Excès de P" : "Ajustez les curseurs"}
-        </span>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <div class="lab-controls-grid">
@@ -128,22 +157,22 @@ if (host) {
         </label>
 
         <label class="lab-field">
-          <span>Matière organique du sol : <strong>${state.moPct} % MO</strong></span>
+          <span>Matière organique du sol : <strong data-v-moPct>${state.moPct} % MO</strong></span>
           <input type="range" min="2" max="6" step="1" value="${state.moPct}" data-r="moPct" />
         </label>
 
         <label class="lab-field">
-          <span>Compost mûr : <strong>${state.compostKgM2} kg/m²</strong> (~${(state.compostKgM2 / 6).toFixed(1).replace(".", ",")} cm)</span>
+          <span>Compost mûr : <strong data-v-compostKgM2>${state.compostKgM2} kg/m² (~${(state.compostKgM2 / 6).toFixed(1).replace(".", ",")} cm)</strong></span>
           <input type="range" min="0" max="24" step="2" value="${state.compostKgM2}" data-r="compostKgM2" />
         </label>
 
         <label class="lab-field">
-          <span>Corne / farine de plume (N sans P) : <strong>${state.hornGM2} g/m²</strong></span>
+          <span>Corne / farine de plume (N sans P) : <strong data-v-hornGM2>${state.hornGM2} g/m²</strong></span>
           <input type="range" min="0" max="100" step="10" value="${state.hornGM2}" data-r="hornGM2" />
         </label>
 
         <label class="lab-field">
-          <span>Patentkali / équiv. consoude (K + Mg) : <strong>${state.kaliGM2} g/m²</strong></span>
+          <span>Patentkali / équiv. consoude (K + Mg) : <strong data-v-kaliGM2>${state.kaliGM2} g/m²</strong></span>
           <input type="range" min="0" max="60" step="5" value="${state.kaliGM2}" data-r="kaliGM2" />
         </label>
 
@@ -153,39 +182,33 @@ if (host) {
         </label>
       </div>
 
-      <div class="npk-bars">
-        ${bar("Azote disponible (N)", r.totalN, r.c.n, r.pctN, state.crop === "haricot" ? 800 : 135)}
-        ${bar("Phosphore (P₂O₅)", r.totalP, r.c.p, r.pctP, 165)}
-        ${bar("Potassium (K₂O)", r.totalK, r.c.k, r.pctK, 150)}
-      </div>
-
-      <div class="lab-feedback ${r.balanced ? "is-ok" : "is-warn"}" role="status">
-        ${escapeHtml(r.advice)}
-      </div>
+      <div data-output></div>
     `;
+
+    update();
 
     host.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         interacted = true;
         state[inp.dataset.r] = Number(inp.value);
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         interacted = true;
         state[sel.dataset.s] = sel.value;
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-b]").forEach((cb) => {
       cb.addEventListener("change", () => {
         interacted = true;
         state[cb.dataset.b] = cb.checked;
-        render();
+        update();
       });
     });
   }
 
-  render();
+  init();
 }

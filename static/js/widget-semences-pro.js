@@ -107,10 +107,10 @@ if (host) {
         </span>
       </div>
 
-      <div class="lab-tabs" role="tablist">
+      <div class="lab-tabs" role="tablist" aria-label="Choisir une espèce potagère">
         ${SPECIES.map(
           (s) => `
-          <button type="button" class="btn ${s.id === selectedId ? "btn-primary" : "btn-ghost"}" data-sp="${s.id}">
+          <button type="button" role="tab" aria-selected="${s.id === selectedId ? "true" : "false"}" class="btn ${s.id === selectedId ? "btn-primary" : "btn-secondary"}" data-sp="${s.id}">
             ${visited.has(s.id) ? "✓ " : ""}${escapeHtml(s.name.split("(")[0].trim())}
           </button>`
         ).join("")}
@@ -140,7 +140,7 @@ if (host) {
       </div>
 
       <div class="lab-actions-row">
-        <button type="button" class="btn btn-primary" data-validate>
+        <button type="button" class="btn btn-primary" data-validate ${visited.size < 3 && !done ? "disabled" : ""}>
           ${done ? "✓ Compétence semencière validée" : visited.size >= 3 ? "Valider ma maîtrise des protocoles semenciers" : `Consultez au moins 3 espèces (${visited.size}/3)`}
         </button>
       </div>
@@ -155,7 +155,7 @@ if (host) {
     });
 
     host.querySelector("[data-validate]")?.addEventListener("click", async () => {
-      if (visited.size < 3 && !done) return;
+      if (visited.size < 3 || done) return;
       done = true;
       await recordExerciseComplete("atelier-semences-pro");
       render();

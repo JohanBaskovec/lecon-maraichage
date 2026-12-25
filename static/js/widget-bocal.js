@@ -58,6 +58,7 @@ function classifySoil(sand, silt, clay) {
   if (sand >= 60 && clay >= 15 && clay < 40) {
     return {
       key: "sablo-argileux",
+      profileKey: "sableux",
       name: "Sol sablo-argileux (filtrant mais cohérent)",
       desc: "Dominé par le sable mais structuré par une part notable d'argile : il se réchauffe vite et draine bien, tout en gardant un peu mieux les nutriments qu'un sable pur — attention toutefois au durcissement en période sèche.",
       water: 52,
@@ -72,6 +73,7 @@ function classifySoil(sand, silt, clay) {
   if (clay >= 27 && clay < 40) {
     return {
       key: "limono-argileux",
+      profileKey: "argileux",
       name: "Sol argilo-limoneux (fertile et soutenu)",
       desc: "Excellente réserve d'eau et belle fertilité naturelle ; demande simplement un peu de vigilance sur l'humidité avant de passer la grelinette.",
       water: 82,
@@ -293,7 +295,7 @@ function mountBocalWidget() {
   function update(fromInteraction = false) {
     const { sandPct, siltPct, clayPct } = normalizePercentages(rawSand, rawSilt, rawClay);
     const soilDiag = classifySoil(sandPct, siltPct, clayPct);
-    lastSoilKey = soilDiag.key;
+    lastSoilKey = soilDiag.profileKey || soilDiag.key;
 
     host.querySelector("#val-sand").textContent = `${sandPct} %`;
     host.querySelector("#val-silt").textContent = `${siltPct} %`;

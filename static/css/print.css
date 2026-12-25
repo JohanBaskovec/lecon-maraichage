@@ -87,7 +87,7 @@ body.printing-single-sheet .sheet-card.is-print-target {
 
 /* Clean recovery code printing & field mission cards */
 .recovery-code-box,
-.mission-card {
+.field-mission-card {
   break-inside: avoid;
   page-break-inside: avoid;
   border: 1px solid #888;

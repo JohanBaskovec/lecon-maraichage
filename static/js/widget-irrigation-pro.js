@@ -43,22 +43,89 @@ if (host) {
     const totalLiters = Math.round(totalAreaM2 * targetMm);
     const usableFlow = Math.round(s.sourceFlowLh * 0.85);
     const flowOk = zoneFlowLh <= usableFlow;
-    const maxBedsSafe = Math.max(1, Math.floor((usableFlow * s.bedsOnZone) / Math.max(1, zoneFlowLh)));
+    const maxBedsSafe = Math.floor((usableFlow * s.bedsOnZone) / Math.max(1, zoneFlowLh));
+    const valvesNeeded = maxBedsSafe > 0 ? Math.ceil(s.bedsOnZone / maxBedsSafe) : 0;
 
-    return { m, totalAreaM2: Number(totalAreaM2.toFixed(1)), targetMm, mmPerHour, zoneFlowLh, minutes, totalLiters, usableFlow, flowOk, maxBedsSafe };
+    return { m, totalAreaM2: Number(totalAreaM2.toFixed(1)), targetMm, mmPerHour, zoneFlowLh, minutes, totalLiters, usableFlow, flowOk, maxBedsSafe, valvesNeeded };
   }
 
-  function render() {
+  function update() {
     const r = compute(state);
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Réseau calibré" : `${r.minutes} min / cycle`;
+    }
+    const setV = (k, t) => {
+      const el = host.querySelector(`[data-v-${k}]`);
+      if (el) el.textContent = t;
+    };
+    setV("linesPerBed", `${state.linesPerBed} ligne${state.linesPerBed > 1 ? "s" : ""}`);
+    setV("bedLengthM", `${state.bedLengthM} m`);
+    setV("bedsOnZone", `${state.bedsOnZone} planche${state.bedsOnZone > 1 ? "s" : ""}`);
+    setV("sourceFlowLh", `${state.sourceFlowLh.toLocaleString("fr-FR")} L/h`);
+    setV("etpMmDay", `${state.etpMmDay} mm/jour`);
+    setV("daysBetween", state.daysBetween === 1 ? "tous les jours" : `tous les ${state.daysBetween} jours`);
+
+    host.querySelectorAll("[data-drip-only]").forEach((el) => {
+      el.hidden = Boolean(r.m.isSprinkler);
+    });
+
+    const overloadAdvice =
+      r.maxBedsSafe < 1
+        ? "Même 1 seule planche dépasse votre débit utile : réduisez le nombre de lignes ou la longueur de planche, ou passez en gaine 30 cm (3,3 L/h/m)."
+        : `Divisez en ${r.valvesNeeded} vannes (maximum ${r.maxBedsSafe} planche${r.maxBedsSafe > 1 ? "s" : ""} simultanée${r.maxBedsSafe > 1 ? "s" : ""}).`;
+
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="calc-kpi-grid">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Durée d'ouverture de la vanne</span>
+            <strong class="calc-kpi-val">${r.minutes} min</strong>
+            <small>Pour apporter ${String(r.targetMm).replace(".", ",")} mm (${r.totalLiters.toLocaleString("fr-FR")} L au total)</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Pluviométrie du réseau</span>
+            <strong class="calc-kpi-val">${String(r.mmPerHour).replace(".", ",")} mm/h</strong>
+            <small>Sur ${String(r.totalAreaM2).replace(".", ",")} m² cultivés</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Débit instantané appelé</span>
+            <strong class="calc-kpi-val ${r.flowOk ? "" : "is-danger"}">${r.zoneFlowLh.toLocaleString("fr-FR")} L/h</strong>
+            <small>Capacité utile : ${r.usableFlow.toLocaleString("fr-FR")} L/h (${r.flowOk ? "OK" : "Surcharge !"})</small>
+          </div>
+        </div>
+
+        <div class="lab-feedback ${r.flowOk ? "is-ok" : "is-warn"}" role="status">
+          <strong>Pression conseillée :</strong> ${escapeHtml(r.m.pressure)} + filtre à disques/tamis 130 µm.<br />
+          ${
+            r.flowOk
+              ? `<strong>Hydraulique conforme :</strong> votre source (${state.sourceFlowLh.toLocaleString("fr-FR")} L/h) alimente aisément ${state.bedsOnZone > 1 ? `ces ${state.bedsOnZone} planches simultanément` : "cette planche"} avec une pression uniforme.`
+              : `<strong>Alerte zonage :</strong> ce secteur appelle ${r.zoneFlowLh.toLocaleString("fr-FR")} L/h alors que votre source n'assure que ${r.usableFlow.toLocaleString("fr-FR")} L/h utiles ! ${overloadAdvice}`
+          }
+        </div>
+      `;
+    }
+    const btn = host.querySelector("[data-validate]");
+    if (btn) {
+      btn.disabled = !r.flowOk;
+      btn.textContent = done
+        ? "✓ Calcul hydraulique validé"
+        : r.flowOk
+          ? "Valider ce dimensionnement hydraulique"
+          : "Corrigez le zonage avant de valider";
+    }
+  }
+
+  function init() {
     host.innerHTML = `
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Calculateur hydraulique • Chapitre 16.2</p>
           <h3>Calibrez votre secteur d'irrigation &amp; sa durée exacte en minutes</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Réseau calibré" : `${r.minutes} min / cycle`}
-        </span>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <div class="lab-controls-grid">
@@ -71,111 +138,79 @@ if (host) {
           </select>
         </label>
 
-        ${
-          !r.m.isSprinkler
-            ? `
-          <label class="lab-field">
-            <span>Lignes par planche de 80 cm : <strong>${state.linesPerBed} ligne${state.linesPerBed > 1 ? "s" : ""}</strong></span>
-            <input type="range" min="1" max="4" step="1" value="${state.linesPerBed}" data-r="linesPerBed" />
-          </label>`
-            : ""
-        }
+        <label class="lab-field" data-drip-only>
+          <span>Lignes par planche de 80 cm : <strong data-v-linesPerBed>${state.linesPerBed} lignes</strong></span>
+          <input type="range" min="1" max="4" step="1" value="${state.linesPerBed}" data-r="linesPerBed" />
+        </label>
 
         <label class="lab-field">
-          <span>Longueur d'une planche : <strong>${state.bedLengthM} m</strong></span>
+          <span>Longueur d'une planche : <strong data-v-bedLengthM>${state.bedLengthM} m</strong></span>
           <input type="range" min="5" max="30" step="5" value="${state.bedLengthM}" data-r="bedLengthM" />
         </label>
 
         <label class="lab-field">
-          <span>Planches ouvertes sur cette vanne : <strong>${state.bedsOnZone} planche${state.bedsOnZone > 1 ? "s" : ""}</strong></span>
+          <span>Planches ouvertes sur cette vanne : <strong data-v-bedsOnZone>${state.bedsOnZone} planches</strong></span>
           <input type="range" min="1" max="12" step="1" value="${state.bedsOnZone}" data-r="bedsOnZone" />
         </label>
 
         <label class="lab-field">
-          <span>Débit mesuré à votre source : <strong>${state.sourceFlowLh} L/h</strong></span>
+          <span>Débit mesuré à votre source : <strong data-v-sourceFlowLh>${state.sourceFlowLh.toLocaleString("fr-FR")} L/h</strong></span>
           <input type="range" min="600" max="4000" step="200" value="${state.sourceFlowLh}" data-r="sourceFlowLh" />
         </label>
 
         <label class="lab-field">
-          <span>Climat / ETP du moment : <strong>${state.etpMmDay} mm/jour</strong></span>
+          <span>Climat / ETP du moment : <strong data-v-etpMmDay>${state.etpMmDay} mm/jour</strong></span>
           <input type="range" min="2" max="7" step="1" value="${state.etpMmDay}" data-r="etpMmDay" />
         </label>
 
         <label class="lab-field">
-          <span>Intervalle entre 2 arrosages : <strong>${state.daysBetween === 1 ? "tous les jours" : `tous les ${state.daysBetween} jours`}</strong></span>
+          <span>Intervalle entre 2 arrosages : <strong data-v-daysBetween>tous les ${state.daysBetween} jours</strong></span>
           <input type="range" min="1" max="4" step="1" value="${state.daysBetween}" data-r="daysBetween" />
         </label>
 
-        ${
-          !r.m.isSprinkler
-            ? `
-          <label class="lab-field lab-checkbox-field">
-            <input type="checkbox" ${state.mulched ? "checked" : ""} data-b="mulched" />
-            <span>Planches paillées (8–10 cm : −32 % d'évaporation)</span>
-          </label>`
-            : ""
-        }
+        <label class="lab-field lab-checkbox-field" data-drip-only>
+          <input type="checkbox" ${state.mulched ? "checked" : ""} data-b="mulched" />
+          <span>Planches paillées (8–10 cm : −32 % d'évaporation)</span>
+        </label>
       </div>
 
-      <div class="calc-kpi-grid">
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Durée d'ouverture de la vanne</span>
-          <strong class="calc-kpi-val">${r.minutes} min</strong>
-          <small>Pour apporter ${String(r.targetMm).replace(".", ",")} mm (${r.totalLiters} L au total)</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Pluviométrie du réseau</span>
-          <strong class="calc-kpi-val">${String(r.mmPerHour).replace(".", ",")} mm/h</strong>
-          <small>Sur ${String(r.totalAreaM2).replace(".", ",")} m² cultivés</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Débit instantané appelé</span>
-          <strong class="calc-kpi-val ${r.flowOk ? "" : "is-danger"}">${r.zoneFlowLh} L/h</strong>
-          <small>Capacité utile : ${r.usableFlow} L/h (${r.flowOk ? "OK" : "Surcharge !"})</small>
-        </div>
-      </div>
-
-      <div class="lab-feedback ${r.flowOk ? "is-ok" : "is-warn"}" role="status">
-        <strong>Pression conseillée :</strong> ${escapeHtml(r.m.pressure)} + filtre à disques/tamis 130 µm.<br />
-        ${
-          r.flowOk
-            ? `<strong>Hydraulique conforme :</strong> votre source (${state.sourceFlowLh} L/h) alimente aisément ${state.bedsOnZone > 1 ? `ces ${state.bedsOnZone} planches simultanément` : "cette planche"} avec une pression uniforme.`
-            : `<strong>Alerte zonage :</strong> ce secteur appelle ${r.zoneFlowLh} L/h alors que votre source n'assure que ${r.usableFlow} L/h utiles ! Divisez en deux vannes (maximum ${r.maxBedsSafe} planche${r.maxBedsSafe > 1 ? "s" : ""} simultanée${r.maxBedsSafe > 1 ? "s" : ""}).`
-        }
-      </div>
+      <div data-output></div>
 
       <div class="lab-actions-row">
-        <button type="button" class="btn btn-primary" data-validate ${r.flowOk ? "" : "disabled"}>
-          ${done ? "✓ Calcul hydraulique validé" : r.flowOk ? "Valider ce dimensionnement hydraulique" : "Corrigez le zonage avant de valider"}
-        </button>
+        <button type="button" class="btn btn-primary" data-validate></button>
       </div>
     `;
+
+    update();
 
     host.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-b]").forEach((cb) => {
       cb.addEventListener("change", () => {
         state[cb.dataset.b] = cb.checked;
-        render();
+        update();
       });
     });
     host.querySelector("[data-validate]")?.addEventListener("click", async () => {
+      const r = compute(state);
       if (!r.flowOk) return;
-      done = true;
-      await recordExerciseComplete("atelier-irrigation-pro");
-      render();
+      if (!done) {
+        done = true;
+        await recordExerciseComplete("atelier-irrigation-pro");
+        update();
+      }
     });
   }
 
-  render();
+  init();
 }

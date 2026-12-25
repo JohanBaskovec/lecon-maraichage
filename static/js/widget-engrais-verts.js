@@ -92,17 +92,49 @@ if (host) {
     return { mixName, species, doseGPerM2, totalGrams, destruction, waitNote };
   }
 
-  function render() {
+  function update() {
     const rec = recommend(state);
+    const vSurf = host.querySelector("[data-v-surfaceM2]");
+    if (vSurf) vSurf.textContent = `${state.surfaceM2.toFixed(1).replace(".", ",")} m²`;
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Formule validée" : "Simulateur biomax";
+    }
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="lab-diagnosis is-ok" aria-live="polite">
+          <p><strong>${escapeHtml(rec.mixName)}</strong> — Dose totale : <strong>${rec.totalGrams} g de graines</strong> (${rec.doseGPerM2} g/m²)</p>
+          <ul>
+            ${rec.species
+              .map(
+                (sp) =>
+                  `<li><strong>${escapeHtml(sp.name)} (${sp.pct} % · ${Math.round(
+                    (rec.totalGrams * sp.pct) / 100
+                  )} g)</strong> — ${escapeHtml(sp.role)}</li>`
+              )
+              .join("")}
+          </ul>
+          <p><strong>Destruction manuelle recommandée :</strong> ${escapeHtml(rec.destruction)}</p>
+          <p><small>${escapeHtml(rec.waitNote)}</small></p>
+        </div>
+      `;
+    }
+    const btn = host.querySelector('[data-action="save"]');
+    if (btn) {
+      btn.textContent = done ? "✓ Formule d'engrais vert validée" : "Valider ma formule d'engrais vert";
+    }
+  }
+
+  function init() {
     host.innerHTML = `
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Formulateur biomax • Chapitre 12.1</p>
-          <h3>Concevoir votre couvert végétal & sa destruction manuelle</h3>
+          <h3>Concevoir votre couvert végétal &amp; sa destruction manuelle</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Formule validée" : "Simulateur biomax"}
-        </span>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <div class="lab-controls-grid">
@@ -144,49 +176,38 @@ if (host) {
         </label>
 
         <label class="lab-field">
-          <span>Surface à couvrir : <strong>${state.surfaceM2} m²</strong></span>
+          <span>Surface à couvrir : <strong data-v-surfaceM2>${state.surfaceM2.toFixed(1).replace(".", ",")} m²</strong></span>
           <input type="range" min="3.2" max="100" step="3.2" value="${state.surfaceM2}" data-f="surfaceM2" />
         </label>
       </div>
 
-      <div class="lab-diagnosis is-ok" aria-live="polite">
-        <p><strong>${escapeHtml(rec.mixName)}</strong> — Dose totale : <strong>${rec.totalGrams} g de graines</strong> (${rec.doseGPerM2} g/m²)</p>
-        <ul>
-          ${rec.species
-            .map(
-              (sp) =>
-                `<li><strong>${escapeHtml(sp.name)} (${sp.pct} % · ${Math.round(
-                  (rec.totalGrams * sp.pct) / 100
-                )} g)</strong> — ${escapeHtml(sp.role)}</li>`
-            )
-            .join("")}
-        </ul>
-        <p><strong>Destruction manuelle recommandée :</strong> ${escapeHtml(rec.destruction)}</p>
-        <p><small>${escapeHtml(rec.waitNote)}</small></p>
-      </div>
+      <div data-output></div>
 
       <div class="lab-actions-row">
-        <button type="button" class="btn btn-primary" data-action="save">
-          ${done ? "✓ Enregistrer cette formule biomax" : "Valider ma formule d'engrais vert"}
-        </button>
+        <button type="button" class="btn btn-primary" data-action="save"></button>
       </div>
     `;
+
+    update();
 
     host.querySelectorAll("[data-f]").forEach((el) => {
       const ev = el.tagName === "SELECT" ? "change" : "input";
       el.addEventListener(ev, () => {
         const key = el.dataset.f;
         state[key] = key === "surfaceM2" ? Number(el.value) : el.value;
-        render();
+        update();
       });
     });
 
     host.querySelector('[data-action="save"]')?.addEventListener("click", () => {
-      done = true;
-      recordExerciseComplete("atelier-engrais-verts", { ...state, mixName: rec.mixName });
-      render();
+      if (!done) {
+        done = true;
+        const rec = recommend(state);
+        recordExerciseComplete("atelier-engrais-verts", { ...state, mixName: rec.mixName });
+        update();
+      }
     });
   }
 
-  render();
+  init();
 }

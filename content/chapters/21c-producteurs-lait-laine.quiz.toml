@@ -52,10 +52,10 @@ explanation = "Vrai ! La tonte n'est pas seulement destinée à récolter la lai
 [[questions]]
 id = "rum-q5"
 kind = "order"
-prompt = "Classez ces trois ruminants laitiers du moins exigeant en surface de prairie jusqu'au plus exigeant (en autonomie fourragère) :"
+prompt = "Classez ces trois ruminants du moins exigeant au plus exigeant en surface de prairie et contraintes d'enclos (par animal, selon les repères du chapitre) :"
 steps = [
   "Brebis laitière ou à laine (environ 1 000–1 500 m² par bête, toujours en groupe de 2–3 minimum)",
-  "Chèvre laitière (environ 1 000–2 000 m² + ligneux et clôtures renforcées, minimum 2)",
+  "Chèvre laitière (environ 1 000–2 000 m² par bête + ligneux et clôtures renforcées, minimum 2)",
   "Vache laitière rustique (1 à 1,5 hectare par bête + 3 à 4 tonnes de foin par hiver)"
 ]
 explanation = "Une vache représente 1 UGB (1 à 1,5 ha), soit l'équivalent d'environ 6 à 7 brebis ou chèvres (0,15 UGB chacune) : la vache est rarement réaliste sous 2 hectares."

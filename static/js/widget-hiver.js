@@ -123,12 +123,12 @@ if (host) {
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Froid typique ressenti sous abri</span>
-          <strong class="calc-kpi-val">${effectiveMin >= 0 ? "+" : ""}${effectiveMin} °C</strong>
-          <small>Min. ext. ${z.minWinter} °C + abri (+${sh.gainC} °C)</small>
+          <strong class="calc-kpi-val">${effectiveMin > 0 ? "+" : effectiveMin < 0 ? "−" : ""}${Math.abs(effectiveMin)} °C</strong>
+          <small>Min. ext. ${z.minWinter < 0 ? "−" : ""}${Math.abs(z.minWinter)} °C + abri (+${sh.gainC} °C)</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Marge de semis gagnée</span>
-          <strong class="calc-kpi-val">${z.shiftDays + sh.extraDays >= 0 ? "+" : ""}${z.shiftDays + sh.extraDays} jours</strong>
+          <strong class="calc-kpi-val">${z.shiftDays + sh.extraDays > 0 ? "+" : z.shiftDays + sh.extraDays < 0 ? "−" : ""}${Math.abs(z.shiftDays + sh.extraDays)} jour${Math.abs(z.shiftDays + sh.extraDays) >= 2 ? "s" : ""}</strong>
           <small>Par rapport au plein champ tempéré</small>
         </div>
       </div>

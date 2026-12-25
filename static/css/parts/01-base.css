@@ -13,14 +13,17 @@
 
   --forest: #2f5938;
   --forest-deep: #214128;
+  --forest-solid: #2f5938;
   --forest-tint: #ebf2e9;
   --forest-border: #c1d4bc;
 
   --terracotta: #a6492e;
+  --terracotta-deep: #7c2e19;
   --terracotta-tint: #fbf0ec;
   --terracotta-border: #e5bfb3;
 
   --ochre: #b5842c;
+  --ochre-deep: #7a5410;
   --ochre-tint: #fbf5e6;
   --ochre-border: #e5d2a4;
 
@@ -42,6 +45,10 @@
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 html {
@@ -912,8 +919,8 @@ code {
 }
 
 .callout-retenir .callout-title { color: var(--forest-deep); }
-.callout-terrain .callout-title { color: #7a5410; }
-.callout-attention .callout-title { color: #88351f; }
+.callout-terrain .callout-title { color: var(--ochre-deep); }
+.callout-attention .callout-title { color: var(--terracotta-deep); }
 
 .callout-body p:last-child,
 .callout-body ul:last-child {

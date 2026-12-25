@@ -109,15 +109,57 @@ if (host) {
     return { src, totalKg, wheelbarrows, nG, pG, kG, delay, alerts, verdict };
   }
 
-  function render() {
+  function update() {
     const r = compute(state);
-    host.innerHTML = `
-      <div class="widget-head">
-        <div>
-          <h4>Calculateur & vérificateur de fumiers et amendements animaux</h4>
-          <p class="muted">Comparez doses, apports N-P-K, délais sanitaires et alertes chimiques avant d'épandre.</p>
+    const vArea = host.querySelector("[data-v-areaM2]");
+    if (vArea) vArea.textContent = `${state.areaM2} m²`;
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Simulateur interactif";
+    }
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="calc-kpi-grid">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Dose conseillée</span>
+            <strong class="calc-kpi-val">${r.totalKg.toLocaleString("fr-FR")} kg</strong>
+            <small>≈ ${r.wheelbarrows.toLocaleString("fr-FR")} ${r.wheelbarrows >= 2 ? "brouettes" : "brouette"} de 45 kg</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Apports estimés (total)</span>
+            <strong class="calc-kpi-val">${r.nG.toLocaleString("fr-FR")} g N · ${r.pG.toLocaleString("fr-FR")} g P · ${r.kG.toLocaleString("fr-FR")} g K</strong>
+            <small>Libération progressive dans le sol</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Délai avant récolte</span>
+            <strong class="calc-kpi-val" style="font-size:0.95rem;">${escapeHtml(r.delay)}</strong>
+            <small>Sécurité sanitaire potagère</small>
+          </div>
         </div>
-        <span class="widget-status ${done ? "is-done" : ""}">${done ? "✓ Atelier validé" : "Simulateur interactif"}</span>
+
+        <div class="lab-diagnosis ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
+          <p style="margin:0 0 0.45rem;"><strong>Profil agronomique :</strong> ${escapeHtml(r.src.note)}</p>
+          ${r.alerts.length ? `<ul style="margin:0.35rem 0 0;padding-left:1.2rem;">${r.alerts.map((a) => `<li><strong>Vigilance :</strong> ${escapeHtml(a)}</li>`).join("")}</ul>` : `<p style="margin:0;"><strong>Feu vert :</strong> dosage, maturité et filière compatibles avec cette culture.</p>`}
+        </div>
+      `;
+    }
+    const btn = host.querySelector('[data-action="validate"]');
+    if (btn) {
+      btn.className = `btn ${done ? "btn-completed" : "btn-primary"}`;
+      btn.textContent = done ? "✓ Bilan fumiers validé" : "Valider mon bilan fumiers";
+    }
+  }
+
+  function init() {
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Calculateur fumiers • Chapitre 21.1</p>
+          <h3>Calculateur &amp; vérificateur de fumiers et amendements animaux</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <div class="lab-controls-grid">
@@ -141,12 +183,12 @@ if (host) {
           <select class="season-select" data-s="cropType">
             <option value="gourmand" ${state.cropType === "gourmand" ? "selected" : ""}>Légumes gourmands (courges, tomates, choux, pommes de terre)</option>
             <option value="cru" ${state.cropType === "cru" ? "selected" : ""}>Légumes feuilles crus (laitues, épinards, mâche, fraises)</option>
-            <option value="racine" ${state.cropType === "racine" ? "selected" : ""}>Racines & Alliacées (carottes, radis, oignons, ail)</option>
+            <option value="racine" ${state.cropType === "racine" ? "selected" : ""}>Racines &amp; Alliacées (carottes, radis, oignons, ail)</option>
           </select>
         </label>
 
         <label class="lab-field">
-          <span>Surface à amender : <strong>${state.areaM2} m²</strong></span>
+          <span>Surface à amender : <strong data-v-areaM2>${state.areaM2} m²</strong></span>
           <input type="range" min="4" max="200" step="2" value="${state.areaM2}" data-r="areaM2" />
         </label>
       </div>
@@ -158,66 +200,45 @@ if (host) {
         </label>
       </div>
 
-      <div class="calc-kpi-grid">
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Dose conseillée</span>
-          <strong class="calc-kpi-val">${r.totalKg.toLocaleString("fr-FR")} kg</strong>
-          <small>≈ ${r.wheelbarrows.toLocaleString("fr-FR")} ${r.wheelbarrows >= 2 ? "brouettes" : "brouette"} de 45 kg</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Apports estimés (total)</span>
-          <strong class="calc-kpi-val">${r.nG.toLocaleString("fr-FR")} g N · ${r.pG.toLocaleString("fr-FR")} g P · ${r.kG.toLocaleString("fr-FR")} g K</strong>
-          <small>Libération progressive dans le sol</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Délai avant récolte</span>
-          <strong class="calc-kpi-val" style="font-size:0.95rem;">${escapeHtml(r.delay)}</strong>
-          <small>Sécurité sanitaire potagère</small>
-        </div>
-      </div>
+      <div data-output></div>
 
-      <div class="lab-result ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;">
-        <p style="margin:0 0 0.45rem;"><strong>Profil agronomique :</strong> ${escapeHtml(r.src.note)}</p>
-        ${r.alerts.length ? `<ul style="margin:0.35rem 0 0;padding-left:1.2rem;">${r.alerts.map((a) => `<li><strong>Vigilance :</strong> ${escapeHtml(a)}</li>`).join("")}</ul>` : `<p style="margin:0;"><strong>Feu vert :</strong> dosage, maturité et filière compatibles avec cette culture.</p>`}
-      </div>
-
-      <div class="lab-footer-actions" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
-        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate">
-          ${done ? "✓ Bilan fumiers validé" : "Valider mon bilan fumiers"}
-        </button>
+      <div class="lab-actions-row">
+        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate"></button>
         <span class="muted" style="font-size:0.88rem;">Essayez « Fientes de volailles » à l'état frais ou « Carottes » pour voir les garde-fous.</span>
       </div>
     `;
+
+    update();
 
     host.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
         interactions += 1;
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
         interactions += 1;
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-c]").forEach((chk) => {
       chk.addEventListener("change", () => {
         state[chk.dataset.c] = chk.checked;
         interactions += 1;
-        render();
+        update();
       });
     });
     host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
       if (!done) {
         done = true;
         recordExerciseComplete("atelier-fumiers", { source: state.source, interactions });
-        render();
+        update();
       }
     });
   }
 
-  render();
+  init();
 }

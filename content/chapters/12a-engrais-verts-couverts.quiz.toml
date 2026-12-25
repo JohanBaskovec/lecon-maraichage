@@ -32,7 +32,7 @@ explanation = "Un engrais vert compte dans la rotation ! Semer une Brassicacée 
 [[questions]]
 id = "ev-q3"
 kind = "boolean"
-prompt = "Vrai ou Faux : Pour détruire un couvert annuel (seigle, vesce, phacélie) par fauchage manuel sans qu'il ne repousse, il faut attendre le stade exact de la pleine floraison / épiaison plutôt que de couper des tiges très jeunes."
+prompt = "Vrai ou Faux : Pour détruire un couvert annuel (seigle, vesce, phacélie) par fauchage manuel sans qu'il repousse, il faut attendre le stade exact de la pleine floraison / épiaison plutôt que de couper des tiges très jeunes."
 answer = true
 explanation = "Vrai ! Au stade végétatif jeune, la plante a encore ses réserves dans les racines et rejette aussitôt ; à la floraison (avant la formation des graines), le fauchage au ras tue la plante définitivement."
 

@@ -31,7 +31,7 @@ node --test tests/js/agronomy.test.mjs
 
 ## Structure du contenu
 
-- `content/course.toml` : plan complet des **21 modules**, **64 chapitres** (`published = true`), **64 missions terrain (15 min)** et **74 ateliers/calculateurs** (`script`), guidés depuis l'accueil par un **sélecteur d'itinéraire en 3 profils** (*Balcon & bacs*, *Premier jardin 15–50 m²*, *Autonomie & micro-ferme*).
+- `content/course.toml` : plan complet des **21 modules**, **64 chapitres** (`published = true`), **64 missions terrain (15–30 min)** et **74 ateliers/calculateurs** (`script`), guidés depuis l'accueil par un **sélecteur d'itinéraire en 3 profils** (*Balcon & bacs*, *Premier jardin 15–50 m²*, *Autonomie & micro-ferme*).
 - `content/glossary.toml` : glossaire scientifique de **305 termes** (**100 % illustrés** d'aquarelles botaniques avec zoom plein écran, filtrables sur 4 catégories canoniques ; alimente `/glossaire` et les infobulles illustrées en ligne avec gestion des pluriels et acronymes scientifiques).
 - `content/crops.toml` : répertoire des **48 légumes, vivaces, aromatiques et petits fruits** avec portraits botaniques dédiés (`/legumes`) et des 4 zones climatiques (décalages printemps et automne séparés).
 - `content/diagnostics.toml` : assistant SOS Potager et **40 fiches illustrées** (`/diagnostic`).
@@ -46,7 +46,7 @@ node --test tests/js/agronomy.test.mjs
   - `{{svg:identifiant}}` / `{{schema:identifiant}}` (**61 planches didactiques aquarelles annotées** enregistrées dans `src/diagrams.rs`)
   - `{{widget:identifiant|Titre}}` (modules ES dans `static/js/`)
   - `:::retenir Titre` / `:::terrain Titre` / `:::attention Titre` ... `:::`
-- `content/chapters/*.quiz.toml` : contrôles de connaissances (`choice`, `boolean`, `order`) avec **290 questions** illustrées.
+- `content/chapters/*.quiz.toml` : contrôles de connaissances (`choice`, `boolean`, `order`) avec **320 questions** illustrées.
 - `/defi` : simulateur de synthèse interactif « 12 mois au potager » (`templates/challenge.html`, `static/js/page-challenge.js`).
 
 ## Direction artistique & conventions

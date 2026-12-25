@@ -31,11 +31,10 @@ C'est la question numéro un des jardiniers salariés ! Un potager paillé trave
 
 {{figure:vacances-ete-potager.webp|Planche 2 — Préparation de départ en vacances : paillis de paille renforcé à 10–12 cm, oyas en terre cuite remplies à ras bord, goutte-à-goutte gravitaire branché sur cuve et récolte intégrale de tous les fruits formés avant de fermer le portail.|Illustration aquarelle d'une planche de tomates et courgettes fortement paillée avec oyas enterrées, tuyau goutte-à-goutte et panier de récolte prêt avant départ}}
 
-1. **Récolter à blanc** toutes les courgettes (même petites de 12 cm !), haricots verts, concombres et tomates qui commencent à tourner : une courgette laissée 15 jours devient une massue de 3 kg qui épuise le pied et bloque les nouvelles fleurs.
-2. **Désherber finement puis monter le paillis à 10–12 cm** autour de chaque pied (surtout tomates, courgettes, haricots, poireaux).
-3. **Arroser très profondément la veille au soir** (20 à 25 L/m² en deux passages lents) pour recharger la réserve hydrique profonde, puis **remplir toutes les oyas** (ou programmer un goutte-à-goutte gravitaire sur minuteur mécanique simple).
-4. **Poser un voile d'ombrage 30–50 %** sur la planche de laitues et jeunes semis pour réduire l'évapotranspiration de moitié.
-5. **Le meilleur « système d'arrosage » gratuit** : confiez les clés du jardin à un voisin ou ami en échange de **toutes les tomates, courgettes et haricots qu'il récoltera pendant votre absence** ! Deux visites par semaine suffisent largement.
+1. **Quelques jours avant — le meilleur « système d'arrosage » gratuit** : confiez les clés du jardin à un voisin ou ami en échange de **toutes les tomates, courgettes et haricots qu'il récoltera pendant votre absence** ! Deux visites par semaine suffisent largement.
+2. **La veille au matin** : désherbez finement, **arrosez très profondément** (20 à 25 L/m² en deux passages lents) pour recharger la réserve hydrique profonde, puis **montez le paillis à 10–12 cm** autour de chaque pied (surtout tomates, courgettes, haricots, poireaux) pour enfermer cette fraîcheur.
+3. **La veille au soir** : **remplissez toutes les oyas** (ou programmez un goutte-à-goutte gravitaire sur minuteur mécanique simple) et **posez un voile d'ombrage 30–50 %** sur la planche de laitues et jeunes semis pour réduire l'évapotranspiration de moitié.
+4. **Juste avant de partir — récolter à blanc** toutes les courgettes (même petites de 12 cm !), haricots verts, concombres et tomates qui commencent à tourner : une courgette laissée 15 jours devient une massue de 3 kg qui épuise le pied et bloque les nouvelles fleurs.
 
 :::retenir Ne semez jamais de carottes ni de radis trois jours avant de partir !
 Un semis en cours de germination demande une surface humide chaque jour. Planifiez vos semis délicats **au retour des vacances** (par exemple mi-août pour la mâche, les radis d'automne et les épinards d'hiver).

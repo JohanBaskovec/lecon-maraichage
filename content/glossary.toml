@@ -887,7 +887,7 @@ slug = "methode-berkeley"
 term = "Compostage à chaud (méthode Berkeley)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
-definition = "Protocole de compostage rapide en 18 jours (volume ≥ 1 m³, rapport C/N ~30, humidité 50–60 %, retournements réguliers) maintenant 55–65 °C au cœur du tas pour détruire graines d'adventices et pathogènes."
+definition = "Protocole de compostage rapide en 18 jours (volume ≥ 1 m³, rapport C/N ≈ 30, humidité 50–60 %, retournements réguliers) maintenant 55–65 °C au cœur du tas pour détruire graines d'adventices et pathogènes."
 chapter_number = "12.2"
 chapter_slug = "compostage-avance-brf-bokashi"
 image = "compost-berkeley-retournement-fourche.webp"
@@ -977,7 +977,7 @@ definition = "Phase de séchage contrôlé de 10 à 15 jours après récolte (oi
 chapter_number = "13.2"
 chapter_slug = "maitrise-racines-alliacees"
 image = "poireau-oignon-curing.webp"
-aliases = ["ressuyage", "affinage"]
+aliases = ["curing", "ressuyage", "affinage"]
 
 [[entries]]
 slug = "vernalisation"
@@ -1015,7 +1015,7 @@ slug = "hernie-du-chou"
 term = "Hernie du chou"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
-definition = "Maladie tellurique grave des Brassicacées (Plasmodiophora brassicae) provoquant d'énormes galles déformées sur les racines en sol acide (pH < 6,2) et humide. Se prévient par rotation longue (5–6 ans), drainage et pH neutre (~7,0)."
+definition = "Maladie tellurique grave des Brassicacées (Plasmodiophora brassicae) provoquant d'énormes galles déformées sur les racines en sol acide (pH < 6,2) et humide. Se prévient par rotation longue (5–6 ans), drainage et pH neutre (≈ 7,0)."
 chapter_number = "13.3"
 chapter_slug = "maitrise-cucurbitacees-brassicacees"
 image = "brassicacees-filet-protection.webp"
@@ -1238,7 +1238,7 @@ definition = "Atome ou petit groupe d'atomes dissous dans l'eau du sol portant u
 chapter_number = "1.1"
 chapter_slug = "le-sol-vivant"
 image = "science-ions-charges.webp"
-aliases = ["ions"]
+aliases = ["ion", "ions"]
 
 [[entries]]
 slug = "cation"
@@ -1477,7 +1477,7 @@ definition = "Le turion est la jeune pousse tendre comestible qui émerge chaque
 chapter_number = "17.1"
 chapter_slug = "legumes-perpetuels-insolites"
 image = "legume-asperge.webp"
-aliases = ["griffe d'asperge", "turions"]
+aliases = ["turion", "turions", "griffe d'asperge"]
 
 [[entries]]
 slug = "mycoculture"
@@ -1686,7 +1686,7 @@ slug = "potassium"
 term = "Potassium (K / potasse)"
 category_key = "sol"
 category_label = "Sol & Chimie"
-definition = "Nutriment majeur qui régule l'ouverture des stomates (résistance à la sécheresse et au froid), la qualité des fruits et l'accumulation des sucres dans les légumes fruits et racines."
+definition = "Nutriment majeur qui régule l'ouverture des stomates (résistance à la sécheresse et au froid), la qualité des fruits et l'accumulation des sucres dans les légumes-fruits et racines."
 chapter_number = "1.1"
 chapter_slug = "le-sol-vivant"
 image = "amendements-plumes-compost-cendres.webp"
@@ -1729,7 +1729,7 @@ slug = "sable-limon-argile"
 term = "Sable, limon & argile (texture du sol)"
 category_key = "sol"
 category_label = "Sol & Chimie"
-definition = "Les trois tailles de grains minéraux issus de la roche-mère : le sable (gros grains, filtrant et léger), le limon (grains moyens, fertile mais sensible à la croûte de battance) et l'argile (micro-feuillets microscopiques qui retiennent eau et nutriments)."
+definition = "Les trois tailles de grains minéraux issus de la roche-mère : le sable (gros grains, filtrant et léger), le limon (grains moyens, fertile mais sensible à la croûte de battance) et l'argile (feuillets microscopiques qui retiennent eau et nutriments)."
 chapter_number = "1.1"
 chapter_slug = "le-sol-vivant"
 image = "test-bocal-sol.webp"
@@ -1985,7 +1985,7 @@ definition = "Transport du pollen (poussière fertile mâle) sur le pistil (orga
 chapter_number = "5.1"
 chapter_slug = "grandes-familles-legumes"
 image = "glossaire-pollinisation.webp"
-aliases = ["pollen", "pistil", "entomophile"]
+aliases = ["pollinisation", "pollen", "pistil", "entomophile"]
 
 [[entries]]
 slug = "nouaison"
@@ -2108,6 +2108,7 @@ aliases = ["tuteurage", "palissage", "palisser"]
 [[entries]]
 slug = "passe-pieds"
 term = "Passe-pieds (allée permanente)"
+aliases = ["passe-pied"]
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Allée étroite fixe (30 à 40 cm de large, paillée de copeaux ou enherbée) séparant deux planches permanentes : on marche exclusivement dans les passe-pieds pour ne jamais tasser la terre des légumes."
@@ -2157,7 +2158,7 @@ definition = "Deux unités techniques du jardin : 1 bar correspond à 10 m de ha
 chapter_number = "16.2"
 chapter_slug = "irrigation-technique-reseau"
 image = "schema-unites-jardinier.webp"
-aliases = ["bar", "µm"]
+aliases = ["bar", "bars", "micron", "µm"]
 
 [[entries]]
 slug = "limace"
@@ -2499,7 +2500,7 @@ definition = "Deux outils complémentaires de travail très superficiel (2 à 5 
 chapter_number = "2.1"
 chapter_slug = "les-six-outils-manuels"
 image = "glossaire-griffe-croc.webp"
-aliases = ["griffe", "croc"]
+aliases = ["griffe de jardin", "croc de jardin", "croc"]
 
 [[entries]]
 slug = "motoculteur"
@@ -2565,7 +2566,7 @@ definition = "Lors de l'affûtage à la lime, le biseau est la pente du tranchan
 chapter_number = "2.2"
 chapter_slug = "affuter-et-entretenir"
 image = "affutage-lime-sarcloir.webp"
-aliases = ["biseau", "morfil"]
+aliases = ["morfil", "trempe", "angle d'origine du biseau"]
 
 [[entries]]
 slug = "clavette-virole"
@@ -2583,7 +2584,7 @@ slug = "fumier"
 term = "Fumier (frais vs composté)"
 category_key = "sol"
 category_label = "Sol & Chimie"
-definition = "Mélange de déjections animales (cheval, bovin, mouton, volaille) et de litière végétale (paille). Le fumier frais est trop riche en ammoniaque et en graines d'adventices : il brûle les racines et favorise les ravageurs. On l'utilise toujours bien composté (6 à 12 mois, odeur de sous-bois) comme amendement humifère."
+definition = "Mélange de déjections animales (cheval, bovin, mouton, volaille) et de litière végétale (paille). Le fumier frais est trop riche en ammoniac et en graines d'adventices : il brûle les racines et favorise les ravageurs. On l'utilise toujours bien composté (6 à 12 mois, odeur de sous-bois) comme amendement humifère."
 chapter_number = "3.1"
 chapter_slug = "tracer-une-planche"
 image = "tas-compost-couches.webp"
@@ -2708,7 +2709,7 @@ definition = "Partie cylindrique inférieure du poireau formée par l'emboîteme
 chapter_number = "13.2"
 chapter_slug = "maitrise-racines-alliacees"
 image = "geste-butter-butte.webp"
-aliases = ["fût"]
+aliases = ["fût blanc", "fûts"]
 
 [[entries]]
 slug = "asphyxie-drainage"
@@ -2924,7 +2925,7 @@ slug = "chassis-froid"
 term = "Châssis froid"
 category_key = "gestes"
 category_label = "Outils & Gestes"
-definition = "Coffre bas en bois surmonté d'un couvercle vitré ou en polycarbonate incliné vers le sud, sans chauffage artificiel. Il fait gagner +3 à +5 °C dès février-mars pour avancer radis, laitues et semis en godets — penser impérativement à entrebâiller le couvercle dès que le soleil chauffe."
+definition = "Coffre bas en bois surmonté d'un couvercle vitré ou en polycarbonate incliné vers le sud, sans chauffage artificiel. Il fait gagner +4 à +6 °C dès février-mars pour avancer radis, laitues et semis en godets — penser impérativement à entrebâiller le couvercle dès que le soleil chauffe."
 chapter_number = "8.2"
 chapter_slug = "quatre-saisons-et-graines"
 image = "glossaire-chassis-froid.webp"
@@ -3071,7 +3072,7 @@ definition = "Sel minéral basique (à préférer au bicarbonate de sodium qui a
 chapter_number = "18.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "glossaire-savon-noir-bicarbonate.webp"
-aliases = ["bicarbonate de potassium", "bicarbonate"]
+aliases = ["bicarbonate de potassium"]
 
 [[entries]]
 slug = "tracteur-a-poules"
@@ -3100,7 +3101,7 @@ slug = "fientes"
 term = "Fientes (de volailles)"
 category_key = "sol"
 category_label = "Sol & Chimie"
-definition = "Déjections de poules, canards ou pigeons, très concentrées en azote ammoniacal et en phosphore (C/N ~7–10). Brûlantes si utilisées fraîches : toujours les composter 6 mois avec 2 volumes de paille ou feuilles mortes."
+definition = "Déjections de poules, canards ou pigeons, très concentrées en azote ammoniacal et en phosphore (C/N ≈ 7–10). Brûlantes si utilisées fraîches : toujours les composter 6 mois avec 2 volumes de paille ou feuilles mortes."
 chapter_number = "21.1"
 chapter_slug = "fumiers-et-amendements-animaux"
 image = "fumiers-comparaison-six-especes.webp"
@@ -3144,7 +3145,7 @@ slug = "ugb"
 term = "UGB (Unité Gros Bétail)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
-definition = "Unité agronomique mesurant la charge animale sur une prairie afin d'éviter le surpâturage : 1 vache laitière = 1 UGB (~1 à 1,5 ha), 1 brebis ou chèvre = 0,15 UGB, 1 cheval de trait = 0,8 à 1 UGB."
+definition = "Unité agronomique mesurant la charge animale sur une prairie afin d'éviter le surpâturage : 1 vache laitière = 1 UGB (≈ 1 à 1,5 ha), 1 brebis ou chèvre = 0,15 UGB, 1 cheval de trait = 0,8 à 1 UGB."
 chapter_number = "21.3"
 chapter_slug = "producteurs-lait-et-laine"
 image = "ruminants-lait-laine-ecopaturage.webp"
@@ -3236,7 +3237,7 @@ definition = "Utilisation raisonnée d'un âne ou d'un cheval de trait léger at
 chapter_number = "21.5"
 chapter_slug = "traction-animale-microferme"
 image = "traction-animale-outils-maraichage.webp"
-aliases = ["traction animale", "Kassine", "porte-outils"]
+aliases = ["traction animale", "Kassine", "porte-outils maraîcher"]
 
 [[entries]]
 slug = "napi"
@@ -3254,7 +3255,7 @@ slug = "ede-sire-ddpp"
 term = "EDE, SIRE, DDPP & EANA (déclarations élevage)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
-definition = "Quatre repères clés en France : l'EDE identifie ovins, caprins, bovins et porcs dès le 1ᵉʳ animal ; le SIRE (IFCE) gère puce et livret des équidés ; la DDPP encadre l'hygiène sanitaire des ventes de produits animaux (œufs, lait, viande) ; une EANA est une salle d'abattage à la ferme déclarée (Établissement d'Abattage Non Agréé) pour producteurs de volailles et lapins (< 25 000 équivalents-poulets/an)."
+definition = "Quatre repères clés en France : l'EDE identifie ovins, caprins, bovins et porcs dès le 1ᵉʳ animal ; le SIRE (IFCE) gère puce et livret des équidés ; la DDPP encadre l'hygiène sanitaire des ventes de produits animaux (œufs, lait, viande) ; un EANA est une salle d'abattage à la ferme déclarée (Établissement d'Abattage Non Agréé) pour producteurs de volailles et lapins (< 25 000 équivalents-poulets/an)."
 chapter_number = "21.6"
 chapter_slug = "reglementation-elevage-sanitaire"
 image = "reglementation-elevage-declarations.webp"

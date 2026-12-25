@@ -1,4 +1,5 @@
 import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { restoreFocus } from "./widget-common.js";
 
 const VESS_PROFILES = {
   1: {
@@ -69,7 +70,7 @@ const FB_TARGETS = {
   };
   let done = isExerciseCompletedLocal("atelier-vess");
 
-  function render() {
+  function render(focusSelector = null) {
     const rawScore = Math.round((state.aggregates * 2 + state.roots * 2 + state.smell) / 5);
     const sq = Math.max(1, Math.min(5, rawScore));
     const prof = VESS_PROFILES[sq];
@@ -164,7 +165,7 @@ const FB_TARGETS = {
       el.addEventListener("change", () => {
         const key = el.dataset.field;
         state[key] = key === "cotton" || key === "target" ? el.value : Number(el.value);
-        render();
+        render(`[data-field="${key}"]`);
       });
     });
 
@@ -172,9 +173,10 @@ const FB_TARGETS = {
       if (!done) {
         done = true;
         recordExerciseComplete("atelier-vess", { sq, target: state.target });
-        render();
+        render('[data-action="save"]');
       }
     });
+    restoreFocus(host, focusSelector);
   }
 
   render();

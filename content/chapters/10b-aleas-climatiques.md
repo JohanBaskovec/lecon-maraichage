@@ -39,8 +39,8 @@ Dix minutes de grêle en juin laissent un spectacle démoralisant : feuilles de 
 
 1. **Attendre 24 à 48 h que le soleil sèche les plaies** avant de manipuler les plantes (travailler sur feuillage détrempé propage champignons et bactéries dans chaque blessure).
 2. **Tailler proprement au sécateur désinfecté** uniquement les tiges nettement brisées et les fruits fendus. **Laissez toutes les feuilles même trouées** : tant qu'elles restent vertes, elles continuent à photosynthétiser et nourrir la cicatrisation ! Sur une tomate dont la tête est cassée, laissez simplement repartir le gourmand sain le plus vigoureux juste en dessous.
-3. **Zéro apport d'engrais azoté ou de purin d'ortie immédiat** : forcer une pousse tendre et gorgée d'eau juste après des blessures ouvre un boulevard aux maladies cryptogamiques. Laissez la plante cicatriser sur ses réserves et sur le compost déjà en place.
-4. **Activer le plan de secours « cycle court »** : pour les semis rasés (laitues, haricots, jeunes courgettes), ressemez immédiatement des espèces rapides (radis, laitues à couper, haricots nains, courgettes jusqu'au 15 juin) — vous récolterez à peine trois semaines plus tard.
+3. **Activer le plan de secours « cycle court »** : pour les semis rasés (laitues, haricots, jeunes courgettes), ressemez immédiatement des espèces rapides (radis, laitues à couper, haricots nains, courgettes jusqu'au 15 juin) — vous récolterez à peine trois semaines plus tard.
+4. **Accompagner la cicatrisation sans engrais azoté rapide** : sur les jours suivants, n'apportez aucun purin d'ortie ni engrais coup de fouet (forcer une pousse tendre et gorgée d'eau juste après des blessures ouvre un boulevard aux maladies cryptogamiques). Laissez les plantes cicatriser sur leurs réserves et sur le compost déjà en place.
 
 :::attention Bonus inattendu du filet anti-insectes
 Un simple filet maille 0,8 mm tendu sur des arceaux (voir [chapitre 7.1](/cours/auxiliaires-et-prevention)) amortit remarquablement les petits et moyens grêlons : il fait rebondir la glace et sauve les jeunes planches sensibles en un seul équipement deux-en-un.

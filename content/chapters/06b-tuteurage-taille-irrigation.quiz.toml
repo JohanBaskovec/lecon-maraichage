@@ -32,7 +32,7 @@ explanation = "Exposé à la lumière, un tubercule de pomme de terre produit de
 [[questions]]
 id = "taille-q3"
 kind = "boolean"
-prompt = "Vrai ou Faux : Sur une tomate indéterminée, il faut retirer toutes les feuilles autour des grappes de fruits dès juillet pour que le soleil tape directement sur les tomates."
+prompt = "Vrai ou faux : sur une tomate indéterminée, il faut retirer toutes les feuilles autour des grappes de fruits dès juillet pour que le soleil tape directement sur les tomates."
 answer = false
 explanation = "Faux ! On retire uniquement les feuilles basses proches du sol (25–30 cm) pour éviter les éclaboussures de mildiou. Les feuilles situées près des grappes produisent les sucres qui donnent du goût aux tomates et les protègent des coups de soleil."
 

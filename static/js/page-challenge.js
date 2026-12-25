@@ -1,4 +1,5 @@
 import { escapeHtml, isAuthenticated, loadGardenProfileLocal } from "./app.js";
+import { shuffleArray } from "./widget-common.js";
 
 const LOCAL_CHALLENGE_KEY = "maraichage_challenge_best_v1";
 
@@ -517,7 +518,7 @@ function initChallenge() {
     const seedRoll = Math.floor(Math.random() * 1000);
     turns = buildTurns(selectedClimate, selectedSoil, seedRoll).map((t) => ({
       ...t,
-      choices: t.choices.map((c, idx) => ({ ...c, good: idx === 0 })),
+      choices: shuffleArray(t.choices.map((c, idx) => ({ ...c, good: idx === 0 }))),
     }));
     turnIndex = 0;
     state = {

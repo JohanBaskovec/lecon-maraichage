@@ -38,7 +38,7 @@ L'erreur classique de première année consiste à acheter 30 sachets à 4 € (
 - **3 cultures express anti-découragement** : radis de 18 jours (ou *Flamboyant*), laitue à couper ou batavia 4 saisons, roquette cultivée.
 - **2 piliers d'été productifs** : haricot vert nain sans fil (*Talisman*, *Contender*), courgette non coureuse (ou 2 plants bio achetés localement si vous ne voulez pas acheter un sachet entier pour 2 graines).
 - **2 racines de fond** : carotte de type *Nantaise* (demi-longue, tolère mieux les sols moyennement profonds), betterave *Détroit* ou *Chioggia*.
-- **3 cultures de saison fraîche et d'hiver** : petit pois nain précoce (*Petit Provençal*), épinard d'hiver (*Géant d'Hiver*), mâche à grosse graine (*Coquille de Louviers*).
+- **3 cultures de saison fraîche et d'hiver** : petit pois nain précoce (*Petit Provençal*), épinard d'hiver (*Géant d'Hiver*), mâche rustique d'hiver (*Coquille de Louviers*, à petite graine — ou *Grosse Graine* pour une récolte plus rapide en automne).
 
 Pour les espèces exigeantes en chaleur dès février-mars (**tomate, poivron, aubergine, basilic**), acheter **4 à 8 plants bio chez un maraîcher local** la première année reste souvent plus économique et plus sûr que d'investir dans des lampes horticoles et des sachets entiers. Consultez le [répertoire complet des 48 légumes](/legumes) pour ajuster les variétés à votre zone climatique.
 

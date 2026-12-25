@@ -228,7 +228,7 @@ function mountSaisonWidget() {
         </div>
         <div class="kpi-card ${res.climateOk ? "is-good" : "is-bad"}">
           <span>Récolte estimée (3,2 m²)</span>
-          <strong>${res.climateOk ? `~${res.totalKg} kg` : "Compromise"}</strong>
+          <strong>${res.climateOk ? `~${res.totalKg.toLocaleString("fr-FR")} kg` : "Compromise"}</strong>
         </div>
       </div>
 
@@ -247,7 +247,7 @@ function mountSaisonWidget() {
                    res.valid
                      ? `<p><strong>Magnifique succession annuelle !</strong> Sur une seule petite planche de 3,2 m², vous enchaînez
                         <strong>${res.s.name}</strong> → <strong>${res.u.name}</strong> → <strong>${res.a.name}</strong>
-                        pour environ <strong>${res.totalKg} kg</strong> de récoltes bio${
+                        pour environ <strong>${res.totalKg.toLocaleString("fr-FR")} kg</strong> de récoltes bio${
                           res.a.id === "phacelie" ? " tout en régénérant votre sol l'hiver avec la phacélie" : ""
                         }${
                           res.u.nitrogenBonus || res.s.id === "pois"

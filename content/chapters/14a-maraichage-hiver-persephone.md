@@ -46,7 +46,7 @@ Voici les dix cultures les plus fiables pour récolter de novembre à mars en Fr
 | --- | --- | --- | --- | --- |
 | **Panais** (*Demi-long de Guernesey*) | Fin mai – mi-juin | −20 °C (sous paillis) | −25 °C | Nov. → mars |
 | **Poireau d'hiver** (*Bleu de Solaize*, *Saint-Victor*) | Mars – avril (repiquage juin–juil.) | −15 °C | −20 °C | Nov. → avril |
-| **Chou kale & choux de Bruxelles** (*Nero di Toscana*, *Westland Winter*) | Mai – mi-juin (repiquage juil.) | −15 °C | −18 °C | Nov. → mars |
+| **Chou kale & choux de Bruxelles** (*Westland Winter*, *Groninger* / *Sanda*) | Mai – mi-juin (repiquage juil.) | −15 °C | −18 °C | Nov. → mars |
 | **Mâche** (*Coquille de Louviers*, *Verte de Cambrai*) | 15 août – 25 sept. | −15 °C | −20 °C | Nov. → mars |
 | **Épinard d'hiver** (*Géant d'Hiver*, *Monstrueux de Viroflay*) | 20 août – 20 sept. | −12 °C | −16 °C | Nov. → avril |
 | **Claytone de Cuba** (*Pourpier d'hiver*) | 1er – 25 sept. | −10 °C | −15 °C | Déc. → mars |

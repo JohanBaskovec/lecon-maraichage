@@ -50,7 +50,7 @@ Voici les valeurs de terrain réalistes en maraîchage manuel bio-intensif (incl
 
 | Culture | Rangs / planche (80 cm) | Densité par mètre linéaire | Durée au champ | Rendement réaliste / mètre linéaire |
 | --- | --- | --- | --- | --- |
-| **Radis 18 j / de printemps** | 5–6 rangs | 150–180 graines/m | 25–35 j | 1,5 à 2 bottes / m |
+| **Radis 18 j / de printemps** | 5–6 rangs | 150–180 graines/m | 25–35 j | 6 à 8 bottes / m (1,5 à 2 kg / m) |
 | **Mesclun / Jeunes pousses** | 5–6 rangs | Semis dense | 30–60 j (3 coupes) | 1,5 à 2,2 kg / m |
 | **Laitues pommées** | 3 rangs | 9 à 10 plants/m | 35–50 j (après motte) | 8 à 9 salades / m |
 | **Carottes botte / garde** | 4 rangs | 120–160 graines/m | 75–110 j | 2,5 à 3,5 kg / m |

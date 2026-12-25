@@ -970,10 +970,11 @@ impl Db {
                 continue;
             }
             let valid_ids: HashSet<&str> = quiz_def.questions.iter().map(|q| q.id()).collect();
+            let mut seen_missed: HashSet<&str> = HashSet::new();
             let clean_missed: Vec<String> = quiz
                 .missed_ids
                 .iter()
-                .filter(|id| valid_ids.contains(id.as_str()))
+                .filter(|id| valid_ids.contains(id.as_str()) && seen_missed.insert(id.as_str()))
                 .take(quiz_def.questions.len())
                 .cloned()
                 .collect();
@@ -1037,7 +1038,14 @@ impl Db {
             .take(MAX_SYNC_MASTERED_QUESTIONS)
         {
             if let Some((slug, qid)) = key.split_once("::") {
-                if catalog.valid_chapters.contains(slug) && !qid.is_empty() && qid.len() <= 64 {
+                let valid_qid = !qid.is_empty()
+                    && qid.len() <= 64
+                    && catalog
+                        .chapters_by_slug
+                        .get(slug)
+                        .and_then(|ch| ch.quiz.as_ref())
+                        .is_some_and(|q| q.questions.iter().any(|item| item.id() == qid));
+                if valid_qid {
                     let next_rev = (OffsetDateTime::now_utc() + Duration::days(7))
                         .replace_nanosecond(0)
                         .unwrap_or_else(|_| OffsetDateTime::now_utc())
@@ -1787,6 +1795,18 @@ impl Db {
                 .map_err(|e| e.to_string())?;
             }
         }
+        tx.execute(
+            "DELETE FROM garden_logs
+             WHERE user_id = ?1
+               AND id NOT IN (
+                 SELECT id FROM garden_logs
+                 WHERE user_id = ?1
+                 ORDER BY log_date DESC, id DESC
+                 LIMIT ?2
+               )",
+            params![user_id, MAX_GARDEN_LOGS_PER_USER],
+        )
+        .map_err(|e| e.to_string())?;
         tx.commit().map_err(|e| e.to_string())?;
         Ok(())
     }

@@ -47,20 +47,63 @@ if (host) {
     return { honeyKg, waxG, capex, alerts, verdict };
   }
 
-  function render() {
+  function update() {
     const r = compute(state);
-    host.innerHTML = `
-      <div class="widget-head">
-        <div>
-          <h4>Évaluateur d'implantation apicole & équilibre pollinisateurs</h4>
-          <p class="muted">Vérifiez flore, voisinage, concurrence abeilles sauvages, budget de démarrage et récolte douce.</p>
+    const vHives = host.querySelector("[data-v-hives]");
+    if (vHives) vHives.textContent = `${state.hives}`;
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Simulateur interactif";
+    }
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="calc-kpi-grid">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Récolte douce estimée (hausse)</span>
+            <strong class="calc-kpi-val">~${r.honeyKg.toLocaleString("fr-FR")} kg miel / an</strong>
+            <small>En laissant les réserves hivernales dans le corps</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Cire d'opercules</span>
+            <strong class="calc-kpi-val">~${r.waxG.toLocaleString("fr-FR")} g / an</strong>
+            <small>Baume outils bois/acier &amp; mastic de greffage</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Budget matériel départ</span>
+            <strong class="calc-kpi-val">~${r.capex.toLocaleString("fr-FR")} €</strong>
+            <small>Ruches, essaims, combinaison, enfumoir (hors extracteur)</small>
+          </div>
         </div>
-        <span class="widget-status ${done ? "is-done" : ""}">${done ? "✓ Atelier validé" : "Simulateur interactif"}</span>
+
+        <div class="lab-diagnosis ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
+          <ul style="margin:0;padding-left:1.2rem;">
+            ${r.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}
+          </ul>
+        </div>
+      `;
+    }
+    const btn = host.querySelector('[data-action="validate"]');
+    if (btn) {
+      btn.className = `btn ${done ? "btn-completed" : "btn-primary"}`;
+      btn.textContent = done ? "✓ Projet apicole évalué" : "Valider mon évaluation apicole";
+    }
+  }
+
+  function init() {
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Simulateur apicole • Chapitre 21.4</p>
+          <h3>Évaluateur d'implantation apicole &amp; équilibre pollinisateurs</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>Nombre de ruches envisagées : <strong>${state.hives}</strong></span>
+          <span>Nombre de ruches envisagées : <strong data-v-hives>${state.hives}</strong></span>
           <input type="range" min="1" max="8" step="1" value="${state.hives}" data-r="hives" />
         </label>
         <label class="lab-field">
@@ -92,66 +135,44 @@ if (host) {
         </label>
       </div>
 
-      <div class="calc-kpi-grid">
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Récolte douce estimée (hausse)</span>
-          <strong class="calc-kpi-val">~${r.honeyKg.toLocaleString("fr-FR")} kg miel / an</strong>
-          <small>En laissant les réserves hivernales dans le corps</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Cire d'opercules</span>
-          <strong class="calc-kpi-val">~${r.waxG.toLocaleString("fr-FR")} g / an</strong>
-          <small>Baume outils bois/acier & mastic de greffage</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Budget matériel départ</span>
-          <strong class="calc-kpi-val">~${r.capex.toLocaleString("fr-FR")} €</strong>
-          <small>Ruches, essaims, combinaison, enfumoir (hors extracteur)</small>
-        </div>
-      </div>
+      <div data-output></div>
 
-      <div class="lab-result ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;">
-        <ul style="margin:0;padding-left:1.2rem;">
-          ${r.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}
-        </ul>
-      </div>
-
-      <div class="lab-footer-actions" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
-        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate">
-          ${done ? "✓ Projet apicole évalué" : "Valider mon évaluation apicole"}
-        </button>
+      <div class="lab-actions-row">
+        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate"></button>
       </div>
     `;
+
+    update();
 
     host.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
         interactions += 1;
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
         interactions += 1;
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-c]").forEach((chk) => {
       chk.addEventListener("change", () => {
         state[chk.dataset.c] = chk.checked;
         interactions += 1;
-        render();
+        update();
       });
     });
     host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
       if (!done) {
         done = true;
         recordExerciseComplete("atelier-apiculture", { hives: state.hives, zone: state.zone, interactions });
-        render();
+        update();
       }
     });
   }
 
-  render();
+  init();
 }

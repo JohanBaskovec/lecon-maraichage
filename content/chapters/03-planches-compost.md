@@ -9,7 +9,7 @@ Dans un jardin traditionnel, on marche partout entre les légumes, ce qui tasse 
 - **Les planches de culture (75 à 80 cm de large)** : c'est le royaume exclusif des racines, des vers de terre et du compost. **On ne pose jamais un seul pied dessus.**
 - **Les passe-pieds / allées (30 à 40 cm de large)** : recouverts de copeaux de bois, de paille ou d'herbe tondue, ils servent uniquement à marcher, poser son arrosoir et passer la brouette.
 
-{{figure:planche-permanente-coupe.webp|Planche 1 — Coupe de deux planches permanentes sans bordures rigides : 80 cm de terre sombre jamais piétinée où les racines plongent librement, encadrée de cordeaux et séparée par une allée paillée aux copeaux de bois.|Illustration aquarelle en coupe de deux planches permanentes bombées séparées par un passe-pied paillé aux copeaux}}
+{{figure:planche-permanente-coupe.webp|Planche 1 — Coupe de deux planches permanentes sans bordures rigides (80 cm de terre sombre jamais piétinée où les racines plongent librement), encadrées de cordeaux et séparées par une allée paillée aux copeaux de bois.|Illustration aquarelle en coupe de deux planches permanentes bombées séparées par un passe-pied paillé aux copeaux}}
 
 ### Pourquoi exactement 75 à 80 cm de largeur ?
 

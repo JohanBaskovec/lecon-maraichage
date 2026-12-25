@@ -57,7 +57,7 @@ function computeCompost(counts) {
       temp: 34,
       status: "too-green",
       title: `Trop d'azote (C/N ≈ ${cn}) — risque de putréfaction !`,
-      desc: "Le tas est trop humide et compact. Sans matière brune structurante pour laisser passer l'air, les bactéries anaérobies prennent le dessus et dégagent une odeur d'ammoniaque.",
+      desc: "Le tas est trop humide et compact. Sans matière brune structurante pour laisser passer l'air, les bactéries anaérobies prennent le dessus et dégagent une odeur d'ammoniac.",
       tip: "Ajoutez immédiatement des feuilles mortes, de la paille ou du broyat de branches (matières brunes) et brassez !",
       ideal: false,
     };

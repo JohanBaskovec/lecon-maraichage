@@ -52,7 +52,7 @@ explanation = "Faux ! Les épluchures sont un complément utile (en évitant pom
 [[questions]]
 id = "bc-q5"
 kind = "order"
-prompt = "Classez ces quatre espèces de basse-cour de la plus destructive pour un paillage de potager en culture active jusqu'à la plus herbivore / douce :"
+prompt = "Classez ces quatre espèces de basse-cour de la plus destructive pour un potager en culture active jusqu'à la plus facile à intégrer sans abîmer les planches :"
 steps = [
   "Poules pondeuses en liberté (grattent profondément paillis et semis)",
   "Oies sur petite planche (tassent et broutent massivement)",

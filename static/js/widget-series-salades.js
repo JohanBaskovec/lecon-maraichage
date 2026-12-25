@@ -98,7 +98,7 @@ if (host) {
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Longueur de planche / série</span>
-          <strong class="calc-kpi-val">${p.bedMetersPerSeries} m</strong>
+          <strong class="calc-kpi-val">${p.bedMetersPerSeries.toLocaleString("fr-FR")} m</strong>
           <small>Sur planche 80 cm (3 rangs)</small>
         </div>
         <div class="calc-kpi">
@@ -152,7 +152,7 @@ if (host) {
     const btn = host.querySelector('[data-action="validate"]');
     if (btn) {
       btn.textContent = done
-        ? "✓ Enregistrer ce calendrier de séries"
+        ? "✓ Calendrier de séries validé"
         : "Valider mon calendrier de séries";
     }
   }
@@ -201,7 +201,7 @@ if (host) {
 
       <div class="lab-actions-row">
         <button type="button" class="btn btn-primary" data-action="validate">
-          ${done ? "✓ Enregistrer ce calendrier de séries" : "Valider mon calendrier de séries"}
+          ${done ? "✓ Calendrier de séries validé" : "Valider mon calendrier de séries"}
         </button>
       </div>
     `;
@@ -218,13 +218,15 @@ if (host) {
     });
 
     host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
-      done = true;
-      const plan = buildPlan(state);
-      recordExerciseComplete("atelier-series-salades", {
-        ...state,
-        plantsPerSeries: plan.plantsPerSeries,
-      });
-      renderResults(plan);
+      if (!done) {
+        done = true;
+        const plan = buildPlan(state);
+        recordExerciseComplete("atelier-series-salades", {
+          ...state,
+          plantsPerSeries: plan.plantsPerSeries,
+        });
+        renderResults(plan);
+      }
     });
   }
 

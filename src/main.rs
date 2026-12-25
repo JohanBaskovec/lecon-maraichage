@@ -68,7 +68,7 @@ async fn main() {
         std::process::exit(1);
     });
 
-    tracing::info!("Serveur maraichage prêt sur http://{bind_addr}");
+    tracing::info!("Serveur maraîchage prêt sur http://{bind_addr}");
 
     axum::serve(listener, app)
         .with_graceful_shutdown(shutdown_signal())

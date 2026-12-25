@@ -57,7 +57,9 @@ function mountMottesLab() {
     }
 
     let hotbedMsg;
-    if (tempSoil > 25 || hotbedDay < 8) {
+    if (hotbedDay <= 2 && tempSoil <= 25) {
+      hotbedMsg = `Montée en température (${tempSoil} °C au jour ${hotbedDay}) : le « coup de feu » (30–35 °C vers J+4) n'est pas encore passé — attendez qu'il culmine puis redescende sous 25 °C (jour 8+) avant de semer !`;
+    } else if (tempSoil > 25 || hotbedDay < 8) {
       hotbedMsg = `Danger « coup de feu » (${tempSoil} °C dans le terreau au jour ${hotbedDay}) : attendez encore quelques jours que la sonde redescende sous 25 °C avant de semer !`;
     } else if (tempSoil < 18) {
       hotbedMsg = `Fin de couche chaude (${tempSoil} °C au jour ${hotbedDay}) : parfait pour les laitues/radis, un peu juste pour faire germer tomates et poivrons.`;
@@ -74,94 +76,111 @@ function mountMottesLab() {
     return { normFiber, normCompost, normClay, tempSoil, mixOk, waterOk, hotbedOk, allGood, mixMsg, waterMsg, hotbedMsg };
   }
 
-  function render() {
+  function update() {
     const r = evaluate();
     const blockStateClass = r.mixOk && r.waterOk ? "is-ok" : "is-warn";
 
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Objectif : 3 voyants au vert";
+    }
+    const setV = (id, text) => {
+      const el = host.querySelector(`[data-v-${id}]`);
+      if (el) el.textContent = text;
+    };
+    setV("fiber", `${r.normFiber} %`);
+    setV("compost", `${r.normCompost} %`);
+    setV("clay", `${r.normClay} %`);
+    setV("water", `${waterDrops} goutte${waterDrops > 1 ? "s" : ""}`);
+    setV("day", `Jour ${hotbedDay} (${r.tempSoil} °C dans le terreau)`);
+
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="lab-diagnosis ${blockStateClass}" aria-live="polite">
+          <p><strong>1. Substrat sans tourbe :</strong> ${r.mixOk ? "✓" : "⚠"} ${escapeHtml(r.mixMsg)}</p>
+          <p><strong>2. Pressage :</strong> ${r.waterOk ? "✓" : "⚠"} ${escapeHtml(r.waterMsg)}</p>
+        </div>
+        <div class="lab-diagnosis ${r.hotbedOk ? "is-ok" : "is-warn"}" style="margin-top:0.75rem" aria-live="polite">
+          <p><strong>3. Couche chaude (sonde terreau : ${r.tempSoil} °C) :</strong> ${r.hotbedOk ? "✓" : "⚠"} ${escapeHtml(r.hotbedMsg)}</p>
+        </div>
+        <div class="lab-feedback ${r.allGood ? "is-ok" : "is-warn"}" style="margin-top:0.75rem" role="status">
+          ${
+            r.allGood
+              ? "✓ Bravo ! Mottes pressées cohésives sans plastique et semis chauds sans électricité maîtrisés."
+              : "Astuce : visez ~60 % fibre / ~30 % compost / ~10 % terre fine, 3 à 5 gouttes au poing, et semez après le coup de feu (entre 18 et 25 °C)."
+          }
+        </div>
+      `;
+    }
+  }
+
+  function init() {
     host.innerHTML = `
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Simulateur pépinière • Module 9</p>
           <h3>Formuler ses mottes sans tourbe &amp; viser la fenêtre de couche chaude</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Atelier validé" : "Objectif : 3 voyants au vert"}
-        </span>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <p class="lab-intro">
         Réglez la recette du substrat <strong>sans tourbe</strong>, l'humidité au pressage (test du poing) et le jour de semis sur <strong>couche chaude</strong>.
       </p>
 
-      <div class="lab-grid">
-        <div class="lab-controls">
-          <label class="slider-field">
-            <span>Terreau fin sans tourbe (fibres bois/coco) : <strong>${r.normFiber} %</strong></span>
-            <input type="range" id="mot-fiber" min="20" max="85" step="5" value="${fiberPct}">
-          </label>
-          <label class="slider-field">
-            <span>Compost mûr tamisé (6 mm) : <strong>${r.normCompost} %</strong></span>
-            <input type="range" id="mot-compost" min="0" max="60" step="5" value="${compostPct}">
-          </label>
-          <label class="slider-field">
-            <span>Terre argilo-limoneuse fine (liant) : <strong>${r.normClay} %</strong></span>
-            <input type="range" id="mot-clay" min="0" max="35" step="5" value="${clayPct}">
-          </label>
-          <label class="slider-field">
-            <span>Humidité au test du poing : <strong>${waterDrops} goutte${waterDrops > 1 ? "s" : ""}</strong></span>
-            <input type="range" id="mot-water" min="0" max="9" step="1" value="${waterDrops}">
-          </label>
-          <label class="slider-field">
-            <span>Jour de semis sur couche chaude : <strong>Jour ${hotbedDay} (${r.tempSoil} °C dans le terreau)</strong></span>
-            <input type="range" id="mot-day" min="1" max="35" step="1" value="${hotbedDay}">
-          </label>
-        </div>
-
-        <div class="lab-output">
-          <div class="lab-diagnosis ${blockStateClass}" aria-live="polite">
-            <p><strong>1. Substrat sans tourbe :</strong> ${r.mixOk ? "✓" : "⚠"} ${escapeHtml(r.mixMsg)}</p>
-            <p><strong>2. Pressage :</strong> ${r.waterOk ? "✓" : "⚠"} ${escapeHtml(r.waterMsg)}</p>
-          </div>
-          <div class="lab-diagnosis ${r.hotbedOk ? "is-ok" : "is-warn"}" style="margin-top:0.75rem" aria-live="polite">
-            <p><strong>3. Couche chaude (sonde terreau : ${r.tempSoil} °C) :</strong> ${r.hotbedOk ? "✓" : "⚠"} ${escapeHtml(r.hotbedMsg)}</p>
-          </div>
-          ${
-            r.allGood
-              ? `<p class="lab-success-note">✓ Bravo ! Mottes pressées cohésives sans plastique et semis chauds sans électricité maîtrisés.</p>`
-              : `<p class="lab-hint-note">Astuce : visez ~60 % fibre / ~30 % compost / ~10 % terre fine, 3 à 5 gouttes au poing, et semez après le coup de feu (entre 18 et 25 °C).</p>`
-          }
-        </div>
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Terreau fin sans tourbe (fibres bois/coco) : <strong data-v-fiber></strong></span>
+          <input type="range" id="mot-fiber" min="20" max="85" step="5" value="${fiberPct}">
+        </label>
+        <label class="lab-field">
+          <span>Compost mûr tamisé (6 mm) : <strong data-v-compost></strong></span>
+          <input type="range" id="mot-compost" min="0" max="60" step="5" value="${compostPct}">
+        </label>
+        <label class="lab-field">
+          <span>Terre argilo-limoneuse fine (liant) : <strong data-v-clay></strong></span>
+          <input type="range" id="mot-clay" min="0" max="35" step="5" value="${clayPct}">
+        </label>
+        <label class="lab-field">
+          <span>Humidité au test du poing : <strong data-v-water></strong></span>
+          <input type="range" id="mot-water" min="0" max="9" step="1" value="${waterDrops}">
+        </label>
+        <label class="lab-field">
+          <span>Jour de semis sur couche chaude : <strong data-v-day></strong></span>
+          <input type="range" id="mot-day" min="1" max="35" step="1" value="${hotbedDay}">
+        </label>
       </div>
+
+      <div data-output style="margin-top:0.85rem"></div>
     `;
+
+    update();
 
     host.querySelector("#mot-fiber")?.addEventListener("input", (e) => {
       fiberPct = Number(e.target.value);
-      render();
-      host.querySelector("#mot-fiber")?.focus({ preventScroll: true });
+      update();
     });
     host.querySelector("#mot-compost")?.addEventListener("input", (e) => {
       compostPct = Number(e.target.value);
-      render();
-      host.querySelector("#mot-compost")?.focus({ preventScroll: true });
+      update();
     });
     host.querySelector("#mot-clay")?.addEventListener("input", (e) => {
       clayPct = Number(e.target.value);
-      render();
-      host.querySelector("#mot-clay")?.focus({ preventScroll: true });
+      update();
     });
     host.querySelector("#mot-water")?.addEventListener("input", (e) => {
       waterDrops = Number(e.target.value);
-      render();
-      host.querySelector("#mot-water")?.focus({ preventScroll: true });
+      update();
     });
     host.querySelector("#mot-day")?.addEventListener("input", (e) => {
       hotbedDay = Number(e.target.value);
-      render();
-      host.querySelector("#mot-day")?.focus({ preventScroll: true });
+      update();
     });
   }
 
-  render();
+  init();
 }
 
 mountMottesLab();

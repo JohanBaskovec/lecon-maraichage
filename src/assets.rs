@@ -478,7 +478,7 @@ self.addEventListener("fetch", (event) => {{
     return;
   }}
 
-  if (url.pathname.startsWith("/static/") || url.pathname === "/search-index.json") {{
+  if (url.pathname.startsWith("/static/")) {{
     event.respondWith(
       caches.match(req).then((cached) => {{
         if (cached) return cached;
@@ -490,6 +490,21 @@ self.addEventListener("fetch", (event) => {{
           return resp;
         }});
       }})
+    );
+    return;
+  }}
+
+  if (url.pathname === "/search-index.json") {{
+    event.respondWith(
+      fetch(req)
+        .then((resp) => {{
+          if (resp.ok) {{
+            const clone = resp.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, clone)).catch(() => {{}});
+          }}
+          return resp;
+        }})
+        .catch(() => caches.match(req))
     );
     return;
   }}

@@ -62,7 +62,7 @@ Alors que le compost classique est dominé par les **bactéries** (humus rapide)
 ### Les 5 règles strictes pour éviter la « faim d'azote » avec le BRF
 | Paramètre | Règle agronomique exacte | Erreur fréquente à éviter |
 | :--- | :--- | :--- |
-| **Essences** | **80 à 100 % feuillus** (noisetier, charme, érable, saule, hêtre, fruitiers, chêne) | Résineux purs (> 20 %) ou thuya/laurier-cerise/noyer frais qui freinent la biologie |
+| **Essences** | **80 à 100 % feuillus** (noisetier, charme, érable, saule, hêtre, fruitiers, chêne) | Excès de résineux (> 20 %) ou thuya/laurier-cerise/noyer frais qui freinent la biologie |
 | **Fraîcheur** | Utilisé **frais** (< 48 h après broyage) ou pré-composté 4–6 mois en tas | Confondre BRF frais et paillage de vieux bois mort sec (copeaux de scierie) |
 | **Saison d'apport** | **Automne / début d'hiver** (octobre–janvier) pour laisser la faim d'azote passer avant le printemps | Épandre ou incorporer du BRF frais en avril juste avant un semis de laitues ! |
 | **Épaisseur & pose** | **2 à 3 cm maximum en surface** sur planche cultivée (ou 8–10 cm dans les passe-pieds) | Enfouir profondément 10 cm de broyat dans la terre → blocage total de l'azote |

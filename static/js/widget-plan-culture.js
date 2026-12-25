@@ -56,7 +56,7 @@ if (host) {
     const vMargin = host.querySelector("[data-v-marginPct]");
     if (vMargin) vMargin.textContent = `+${state.marginPct} %`;
     const vRot = host.querySelector("[data-v-rotations]");
-    if (vRot) vRot.textContent = `${state.rotations}`;
+    if (vRot) vRot.textContent = `${state.rotations.toLocaleString("fr-FR")}`;
 
     const out = host.querySelector("[data-pc-output]");
     if (!out) return;
@@ -65,7 +65,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Planches physiques (80 cm)</span>
           <strong class="calc-kpi-val">${r.bedsNeeded} planche${r.bedsNeeded > 1 ? "s" : ""}</strong>
-          <small>${r.cultivatedAreaM2} m² cultivés (${r.grossAreaM2} m² avec allées)</small>
+          <small>${r.cultivatedAreaM2.toLocaleString("fr-FR")} m² cultivés (${r.grossAreaM2.toLocaleString("fr-FR")} m² avec allées)</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Mètres linéaires cultivés / an</span>
@@ -98,7 +98,7 @@ if (host) {
               <tr>
                 <td><strong>${escapeHtml(row.name)}</strong></td>
                 <td>${row.series}</td>
-                <td>${row.mlPerSeries} m</td>
+                <td>${row.mlPerSeries.toLocaleString("fr-FR")} m</td>
                 <td>${row.mlYear} ml</td>
                 <td>${row.plugs > 0 ? `${row.plugs.toLocaleString("fr-FR")} plants` : "Semis direct"}</td>
                 <td>~${row.kg.toLocaleString("fr-FR")} kg</td>
@@ -148,7 +148,7 @@ if (host) {
           <input type="range" min="10" max="25" step="5" value="${state.marginPct}" data-r="marginPct" />
         </label>
         <label class="lab-field">
-          <span>Rotations moyennes / planche / an : <strong data-v-rotations>${state.rotations}</strong></span>
+          <span>Rotations moyennes / planche / an : <strong data-v-rotations>${state.rotations.toLocaleString("fr-FR")}</strong></span>
           <input type="range" min="1.5" max="2.8" step="0.1" value="${state.rotations}" data-r="rotations" />
         </label>
       </div>

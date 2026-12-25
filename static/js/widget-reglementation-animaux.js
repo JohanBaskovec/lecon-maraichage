@@ -1,4 +1,5 @@
 import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { restoreFocus } from "./widget-common.js";
 
 const host = document.querySelector('[data-widget="atelier-reglementation-animaux"]');
 
@@ -63,15 +64,16 @@ if (host) {
     return { steps, warnings, verdict: warnings.length > 0 ? "warn" : "ok" };
   }
 
-  function render() {
+  function render(focusSelector = null) {
     const r = compute(state);
+    const hasSpecies = state.poules || state.abeilles || state.ruminants || state.equides;
     host.innerHTML = `
-      <div class="widget-head">
+      <div class="lab-header">
         <div>
-          <h4>Assistant réglementaire & sanitaire (France)</h4>
-          <p class="muted">Générez la checklist exacte des déclarations et règles sanitaires selon vos espèces et votre projet.</p>
+          <p class="lab-kicker">Assistant réglementaire • Chapitre 21.6</p>
+          <h3>Assistant réglementaire &amp; sanitaire (France)</h3>
         </div>
-        <span class="widget-status ${done ? "is-done" : ""}">${done ? "✓ Atelier validé" : "Checklist interactive"}</span>
+        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : "Checklist interactive"}</span>
       </div>
 
       <div class="lab-checks-row" style="display:flex;flex-wrap:wrap;gap:0.75rem 1.25rem;margin:0.5rem 0 0.9rem;">
@@ -110,13 +112,13 @@ if (host) {
         </label>
       </div>
 
-      <div class="lab-result ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;">
+      <div class="lab-diagnosis ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
         ${r.warnings.length ? `<p style="margin:0 0 0.5rem;"><strong>Points de vigilance :</strong> ${r.warnings.map((w) => escapeHtml(w)).join(" · ")}</p>` : ""}
         ${r.steps.length ? `<p style="margin:0 0 0.35rem;"><strong>Démarches & règles obligatoires (${r.steps.length}) :</strong></p><ul style="margin:0;padding-left:1.2rem;">${r.steps.map((st) => `<li>${escapeHtml(st)}</li>`).join("")}</ul>` : ""}
       </div>
 
       <div class="lab-footer-actions" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
-        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate">
+        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate" ${!hasSpecies && !done ? "disabled" : ""}>
           ${done ? "✓ Checklist réglementaire validée" : "Valider ma checklist réglementaire"}
         </button>
       </div>
@@ -124,25 +126,29 @@ if (host) {
 
     host.querySelectorAll("[data-c]").forEach((chk) => {
       chk.addEventListener("change", () => {
-        state[chk.dataset.c] = chk.checked;
+        const key = chk.dataset.c;
+        state[key] = chk.checked;
         interactions += 1;
-        render();
+        render(`[data-c="${key}"]`);
       });
     });
     host.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
-        state[sel.dataset.s] = sel.value;
+        const key = sel.dataset.s;
+        state[key] = sel.value;
         interactions += 1;
-        render();
+        render(`[data-s="${key}"]`);
       });
     });
     host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
+      if (!hasSpecies) return;
       if (!done) {
         done = true;
         recordExerciseComplete("atelier-reglementation-animaux", { mode: state.mode, interactions });
-        render();
+        render('[data-action="validate"]');
       }
     });
+    restoreFocus(host, focusSelector);
   }
 
   render();

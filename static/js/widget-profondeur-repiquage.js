@@ -148,8 +148,8 @@ if (host) {
   let activeIdx = 0;
   const levels = Object.fromEntries(CROPS.map((c) => [c.id, c.startLevel]));
   const feedbackByCrop = {}; // { [id]: { ok: boolean, msg: string } }
-  const solved = new Set();
   let completed = isExerciseCompletedLocal(EXERCISE_ID);
+  const solved = new Set(completed ? CROPS.map((c) => c.id) : []);
 
   const CROP_SOIL_HEIGHTS = {
     tomate: { 1: 12, 2: 24, 3: 38, 4: 60, 5: 76 },
@@ -203,8 +203,9 @@ if (host) {
         <button
           type="button"
           class="preset-btn ${isActive ? "is-active" : ""}"
+          role="tab"
           data-tab="${i}"
-          aria-pressed="${isActive ? "true" : "false"}"
+          aria-selected="${isActive ? "true" : "false"}"
         >
           ${isSolved ? "✓ " : ""}${escapeHtml(c.name)}
         </button>

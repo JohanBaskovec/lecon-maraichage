@@ -52,11 +52,11 @@ explanation = "Si l'inertie thermique du mur réchauffe les nuits de printemps (
 [[questions]]
 kind = "order"
 id = "terrain-q5"
-prompt = "Remettez dans un ordre logique ces 4 étapes d'observation et d'implantation avant de tracer vos premières planches :"
+prompt = "Remettez dans l'ordre chronologique ces 4 étapes pour implanter votre potager selon les microclimats du terrain :"
 steps = [
-  "Observer la course du soleil et les ombres à trois moments d'une journée claire",
-  "Repérer les vents dominants, les zones humides et les poches de gel en bas de pente",
-  "Installer le récupérateur d'eau de pluie et les planches prioritaires près du chemin quotidien",
-  "Réserver le plein soleil aux légumes-fruits et la mi-ombre fraîche aux légumes-feuilles"
+  "Observer sur une journée la course du soleil, les ombres, le vent dominant et le relief (poches de gel)",
+  "Choisir l'emplacement du potager (hors cuvette froide) et placer le récupérateur d'eau près du chemin quotidien",
+  "Tracer vos premières planches en réservant le plein soleil aux légumes-fruits et la mi-ombre aux légumes-feuilles",
+  "Décaler légèrement les planches au pied d'un mur sud et pailler pour limiter l'effet parapluie et les coups de chaud"
 ]
-explanation = "On observe d'abord lumière, vent et relief, puis on organise la praticité (eau et proximité de la maison) avant d'affecter chaque famille de légumes au microclimat qui lui correspond."
+explanation = "On observe d'abord lumière, vent et relief, puis on choisit l'emplacement et l'accès à l'eau, on trace les planches selon les microclimats, et enfin on ajuste la bordure d'un mur sud et le paillage."

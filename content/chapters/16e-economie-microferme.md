@@ -25,7 +25,7 @@ L'erreur économique la plus fréquente en micro-ferme est de choisir ses cultur
 
 La force immense du maraîchage manuel bio-intensif est son **très faible endettement initial**, qui permet de rester libre et rentable sans rembourser 1 500 € de tracteur chaque mois :
 
-- **Tunnels froids (300 à 400 m² neufs ou d'occasion re-bâchés)** : 4 500 à 9 000 €.
+- **Tunnels froids (300 à 400 m² neufs ou d'occasion rebâchés)** : 4 500 à 9 000 €.
 - **Réseau d'irrigation complet** (pompe/forage ou raccord réseau, filtre 130 µm, PEHD, collecteurs, T-Tape, micro-asperseurs) : 1 500 à 3 500 €.
 - **Outillage manuel pro ergonomique** (grelinettes, houes maraîchères, semoir manuel de précision type *Jang*, presse-mottes, plaques, voiles P17 & filets anti-insectes, bâches d'occultation) : 2 500 à 4 500 €.
 - **Station de lavage, caisses standardisées & chambre froide** (auto-construite avec climatiseur + régulateur *CoolBot* ou panneau sandwich d'occasion) : 3 000 à 6 500 €.

@@ -23,7 +23,7 @@ Ne le confondez pas avec le balai à gazon (souple, en éventail). Le râteau ma
 
 - **Son rôle** : casser les petites mottes en surface après la grelinette, ramasser les gros cailloux, **niveler** parfaitement la planche avant de semer, et refermer délicatement un sillon de semis avec le dos du râteau.
 
-### 3. Le sarcloir oscillant (ou houe maraîchère à étrier) — *Désherber debout en quelques minutes*
+### 3. Le sarcloir oscillant (ou sarcloir à étrier / binette oscillante) — *Désherber debout en quelques minutes*
 
 Si vous ne connaissez pas encore cet outil, il va transformer votre rapport au désherbage. C'est une fine lame d'acier en forme d'étrier qui oscille légèrement d'avant en arrière au bout d'un long manche.
 

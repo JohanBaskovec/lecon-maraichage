@@ -296,7 +296,7 @@
 .scenario-feedback.is-err {
   background: var(--terracotta-tint);
   border: 1px solid var(--terracotta-border);
-  color: #7c2e19;
+  color: var(--terracotta-deep);
 }
 
 /* Compost C/N mixer */
@@ -347,7 +347,7 @@
 
 .ing-pill.is-brown {
   background: var(--ochre-tint);
-  color: #7a5410;
+  color: var(--ochre-deep);
 }
 
 .ing-qty {
@@ -601,7 +601,7 @@
 .quiz-explanation.is-err {
   background: var(--terracotta-tint);
   border-left: 3px solid var(--terracotta);
-  color: #7c2e19;
+  color: var(--terracotta-deep);
 }
 
 .quiz-actions {
@@ -627,7 +627,7 @@
 .quiz-result-banner.needs-review {
   background: var(--ochre-tint);
   border-color: var(--ochre-border);
-  color: #6b470c;
+  color: var(--ochre-deep);
 }
 
 /* ---------- Completion Bar & Pager ---------- */
@@ -727,7 +727,7 @@
 
 .stats-row {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem;
   margin-bottom: 2.4rem;
 }
@@ -829,7 +829,7 @@
 
 .tag-warn {
   background: var(--ochre-tint);
-  color: #7c5411;
+  color: var(--ochre-deep);
 }
 
 .tag-muted {
@@ -905,7 +905,7 @@
 
 .auth-tabs {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.4rem;
   padding: 0.3rem;
   border-radius: var(--radius-sm);
@@ -963,7 +963,7 @@
 .field input:focus {
   outline: 2px solid var(--forest);
   outline-offset: 1px;
-  background: #fff;
+  background: var(--card);
 }
 
 .field small {
@@ -978,7 +978,7 @@
   border-radius: var(--radius-sm);
   background: var(--terracotta-tint);
   border: 1px solid var(--terracotta-border);
-  color: #7c2e19;
+  color: var(--terracotta-deep);
   font-size: 0.92rem;
   margin-bottom: 1rem;
 }

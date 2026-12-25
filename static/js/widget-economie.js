@@ -73,24 +73,22 @@ if (host) {
           <p class="lab-kicker">Simulateur économique • Chapitre 16.5</p>
           <h3>Évaluez la viabilité financière et humaine d'une micro-ferme (1 UTH)</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Scénario validé" : `${r.netMonthly.toLocaleString("fr-FR")} € nets / mois`}
-        </span>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>Surface plein champ cultivée : <strong>${state.openFieldM2} m²</strong></span>
+          <span>Surface plein champ cultivée : <strong data-v-openFieldM2>${state.openFieldM2.toLocaleString("fr-FR")} m²</strong></span>
           <input type="range" min="400" max="3500" step="100" value="${state.openFieldM2}" data-r="openFieldM2" />
         </label>
 
         <label class="lab-field">
-          <span>Surface sous tunnels froids : <strong>${state.tunnelM2} m²</strong></span>
+          <span>Surface sous tunnels froids : <strong data-v-tunnelM2>${state.tunnelM2} m²</strong></span>
           <input type="range" min="0" max="700" step="50" value="${state.tunnelM2}" data-r="tunnelM2" />
         </label>
 
         <label class="lab-field">
-          <span>Semaines travaillées / an : <strong>${state.weeksWorked} sem.</strong> (${52 - state.weeksWorked} sem. pause)</span>
+          <span>Semaines travaillées / an : <strong data-v-weeksWorked>${state.weeksWorked} sem.</strong> <span data-v-pause>(${52 - state.weeksWorked} sem. pause)</span></span>
           <input type="range" min="38" max="51" step="1" value="${state.weeksWorked}" data-r="weeksWorked" />
         </label>
 
@@ -121,52 +119,82 @@ if (host) {
         </label>
       </div>
 
-      <div class="calc-kpi-grid">
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Chiffre d'affaires estimé</span>
-          <strong class="calc-kpi-val">${r.ca.toLocaleString("fr-FR")} €</strong>
-          <small>~${r.basketsEq} paniers/sem. (${r.totalM2} m² utiles)</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Revenu net mensuel (après charges)</span>
-          <strong class="calc-kpi-val">${r.netMonthly.toLocaleString("fr-FR")} € / mois</strong>
-          <small>Charges est. : ${r.totalCharges.toLocaleString("fr-FR")} € / an (${String(r.hourlyNet).replace(".", ",")} €/h net)</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Temps de travail moyen / pic été</span>
-          <strong class="calc-kpi-val ${r.peakSummerHours > 58 ? "is-danger" : ""}">${r.avgWeeklyHours} h / ${r.peakSummerHours} h</strong>
-          <small>${52 - state.weeksWorked} semaine${52 - state.weeksWorked > 1 ? "s" : ""} de coupure hivernale</small>
-        </div>
-      </div>
-
-      <div class="lab-feedback ${r.verdict === "ok" ? "is-ok" : "is-warn"}" role="status">
-        ${escapeHtml(r.msg)}
-      </div>
+      <div data-output></div>
 
       <div class="lab-actions-row">
-        <button type="button" class="btn btn-primary" data-validate>
-          ${done ? "✓ Modèle économique validé" : "Valider ce modèle de micro-ferme"}
-        </button>
+        <button type="button" class="btn btn-primary" data-validate></button>
       </div>
     `;
+
+    update();
 
     host.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
-        render();
+        update();
       });
     });
     host.querySelector("[data-validate]")?.addEventListener("click", async () => {
-      done = true;
-      await recordExerciseComplete("atelier-economie");
-      render();
+      if (!done) {
+        done = true;
+        await recordExerciseComplete("atelier-economie");
+        update();
+      }
     });
+  }
+
+  function update() {
+    const r = compute(state);
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Scénario validé" : `${r.netMonthly.toLocaleString("fr-FR")} € nets / mois`;
+    }
+    const vOpen = host.querySelector("[data-v-openFieldM2]");
+    if (vOpen) vOpen.textContent = `${state.openFieldM2.toLocaleString("fr-FR")} m²`;
+    const vTun = host.querySelector("[data-v-tunnelM2]");
+    if (vTun) vTun.textContent = `${state.tunnelM2} m²`;
+    const vWk = host.querySelector("[data-v-weeksWorked]");
+    if (vWk) vWk.textContent = `${state.weeksWorked} sem.`;
+    const vPause = host.querySelector("[data-v-pause]");
+    if (vPause) vPause.textContent = `(${52 - state.weeksWorked} sem. pause)`;
+
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="calc-kpi-grid">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Chiffre d'affaires estimé</span>
+            <strong class="calc-kpi-val">${r.ca.toLocaleString("fr-FR")} €</strong>
+            <small>~${r.basketsEq} paniers/sem. (${r.totalM2.toLocaleString("fr-FR")} m² utiles)</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Revenu net mensuel (après charges)</span>
+            <strong class="calc-kpi-val">${r.netMonthly.toLocaleString("fr-FR")} € / mois</strong>
+            <small>Charges est. : ${r.totalCharges.toLocaleString("fr-FR")} € / an (${String(r.hourlyNet).replace(".", ",")} €/h net)</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Temps de travail moyen / pic été</span>
+            <strong class="calc-kpi-val ${r.peakSummerHours > 58 ? "is-danger" : ""}">${r.avgWeeklyHours} h / ${r.peakSummerHours} h</strong>
+            <small>${52 - state.weeksWorked} semaine${52 - state.weeksWorked > 1 ? "s" : ""} de coupure hivernale</small>
+          </div>
+        </div>
+
+        <div class="lab-feedback ${r.verdict === "ok" ? "is-ok" : "is-warn"}" role="status">
+          ${escapeHtml(r.msg)}
+        </div>
+      `;
+    }
+    const btn = host.querySelector("[data-validate]");
+    if (btn) {
+      btn.textContent = done ? "✓ Modèle économique validé" : "Valider ce modèle de micro-ferme";
+    }
   }
 
   render();

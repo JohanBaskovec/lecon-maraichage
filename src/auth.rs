@@ -58,10 +58,11 @@ pub fn validate_username(raw: &str) -> Result<String, String> {
 }
 
 pub fn validate_password(password: &str) -> Result<(), String> {
-    if password.len() < 8 {
+    let char_count = password.chars().count();
+    if char_count < 8 {
         return Err("Le mot de passe doit contenir au moins 8 caractères.".into());
     }
-    if password.len() > 128 {
+    if char_count > 128 || password.len() > 256 {
         return Err("Le mot de passe est trop long (128 caractères maximum).".into());
     }
     Ok(())

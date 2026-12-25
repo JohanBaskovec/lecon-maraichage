@@ -518,7 +518,7 @@ if (host) {
         <button type="button" class="btn btn-primary" data-micro-check ${placedCount === 0 ? "disabled" : ""}>
           Vérifier mon aménagement (${placedCount}/5 placés)
         </button>
-        <button type="button" class="btn ${done ? "btn-completed" : "btn-secondary"}" data-micro-reset>
+        <button type="button" class="btn btn-secondary" data-micro-reset>
           ↺ Réinitialiser le terrain
         </button>
       </div>

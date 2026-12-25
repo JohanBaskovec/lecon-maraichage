@@ -639,10 +639,11 @@ pub async fn submit_quiz_attempt(
     }
 
     let valid_ids: HashSet<&str> = quiz.questions.iter().map(|q| q.id()).collect();
+    let mut seen_missed: HashSet<String> = HashSet::new();
     let clean_missed: Vec<String> = req
         .missed_ids
         .into_iter()
-        .filter(|id| valid_ids.contains(id.as_str()))
+        .filter(|id| valid_ids.contains(id.as_str()) && seen_missed.insert(id.clone()))
         .collect();
     let clean_score = req.score.clamp(0, expected_total);
     let clean_total = if req.total == expected_total {
@@ -1086,7 +1087,7 @@ pub async fn recover_account(
         verify_dummy_password(norm_code).await;
         return json_error(
             StatusCode::UNAUTHORIZED,
-            "Aucun code de secours actif n'est configuré sur ce compte.",
+            "Nom d'utilisateur ou code de secours invalide.",
         );
     }
     if !verify_password(norm_code, stored_recovery_hash).await {
@@ -1171,6 +1172,13 @@ pub async fn regenerate_recovery_code(
     let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
         return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
     };
+    let acct_key = format!("acct:{}", user.username);
+    if !state.auth_limiter.check(&acct_key) {
+        return json_error(
+            StatusCode::TOO_MANY_REQUESTS,
+            "Trop de tentatives pour ce compte. Patientez quelques minutes avant de réessayer.",
+        );
+    }
     let Some(existing_hash) = state
         .db
         .get_password_hash_async(user.id)

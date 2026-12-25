@@ -47,15 +47,56 @@ if (host) {
       diag = `Équilibre idéal (C/N = ${cnFr}) ! Avec 50–60 % d'humidité et un retournement tous les 2 jours dès J+4, ce mélange monte à 55–65 °C et donne un compost hygiénisé en 18 à 21 jours (Berkeley).`;
     }
 
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Recette validée" : `C/N actuel : ${cnFr}`;
+    }
+    for (const m of MATERIALS) {
+      const el = host.querySelector(`[data-v-mat="${m.key}"]`);
+      if (el) el.textContent = `${buckets[m.key]}`;
+    }
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="calc-kpi-grid">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Rapport C/N estimé</span>
+            <strong class="calc-kpi-val">${cnFr}</strong>
+            <small>Cible thermophile : 25 – 35</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Parts totales</span>
+            <strong class="calc-kpi-val">${totalVol}</strong>
+            <small>Monter d'un coup (≥ 1 m³ réel)</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Temps de maturation</span>
+            <strong class="calc-kpi-val">${isIdeal ? "18–21 j" : cn > 35 ? "8–12 mois" : "Instable"}</strong>
+            <small>${isIdeal ? "Retournement tous les 2 j" : "Ajustez bruns / verts"}</small>
+          </div>
+        </div>
+
+        <div class="lab-diagnosis ${tone}" aria-live="polite">
+          <p>${escapeHtml(diag)}</p>
+        </div>
+      `;
+    }
+    const btn = host.querySelector('[data-action="validate"]');
+    if (btn) {
+      btn.disabled = !isIdeal;
+      btn.textContent = done ? "✓ Mélange Berkeley validé" : "Valider mon mélange thermophile (C/N 25–35)";
+    }
+  }
+
+  function init() {
     host.innerHTML = `
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Formulateur C/N • Chapitre 12.2</p>
           <h3>Composer un tas thermophile (méthode Berkeley)</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Recette validée" : `C/N actuel : ${cnFr}`}
-        </span>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <p class="lab-intro">
@@ -66,40 +107,20 @@ if (host) {
         ${MATERIALS.map(
           (m) => `
           <label class="lab-field">
-            <span>${escapeHtml(m.label)} (C/N ≈ ${m.cn}) : <strong>${buckets[m.key]}</strong></span>
+            <span>${escapeHtml(m.label)} (C/N ≈ ${m.cn}) : <strong data-v-mat="${m.key}">${buckets[m.key]}</strong></span>
             <input type="range" min="0" max="${m.max}" step="1" value="${buckets[m.key]}" data-mat="${m.key}" />
           </label>`
         ).join("")}
       </div>
 
-      <div class="calc-kpi-grid">
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Rapport C/N estimé</span>
-          <strong class="calc-kpi-val">${cnFr}</strong>
-          <small>Cible thermophile : 25 – 35</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Parts totales</span>
-          <strong class="calc-kpi-val">${totalVol}</strong>
-          <small>Monter d'un coup (≥ 1 m³ réel)</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Temps de maturation</span>
-          <strong class="calc-kpi-val">${isIdeal ? "18–21 j" : cn > 38 ? "8–12 mois" : "Instable"}</strong>
-          <small>${isIdeal ? "Retournement tous les 2 j" : "Ajustez bruns / verts"}</small>
-        </div>
-      </div>
-
-      <div class="lab-diagnosis ${tone}" aria-live="polite">
-        <p>${escapeHtml(diag)}</p>
-      </div>
+      <div data-output></div>
 
       <div class="lab-actions-row">
-        <button type="button" class="btn btn-primary" data-action="validate" ${isIdeal ? "" : "disabled"}>
-          ${done ? "✓ Mélange Berkeley validé" : "Valider mon mélange thermophile (C/N 25–35)"}
-        </button>
+        <button type="button" class="btn btn-primary" data-action="validate"></button>
       </div>
     `;
+
+    render();
 
     host.querySelectorAll("[data-mat]").forEach((inp) => {
       inp.addEventListener("input", () => {
@@ -109,12 +130,15 @@ if (host) {
     });
 
     host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
-      if (!isIdeal) return;
-      done = true;
-      recordExerciseComplete("atelier-compost-pro", { cn, buckets: { ...buckets } });
-      render();
+      const { cn, totalVol } = computeCn();
+      if (!(cn >= 25 && cn <= 35 && totalVol >= 6)) return;
+      if (!done) {
+        done = true;
+        recordExerciseComplete("atelier-compost-pro", { cn, buckets: { ...buckets } });
+        render();
+      }
     });
   }
 
-  render();
+  init();
 }

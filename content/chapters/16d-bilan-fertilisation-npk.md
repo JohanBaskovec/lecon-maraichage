@@ -26,7 +26,7 @@ En agronomie biologique, un bilan de fertilisation repose sur une soustraction t
 
 ### Étage 2 — Les deux fournitures GRATUITES du sol vivant
 Avant d'acheter le moindre sac d'engrais organique, comptabilisez toujours ce que votre sol vivant produit gratuitement chaque année :
-1. **Minéralisation naturelle de l'humus** : chaque pourcent de matière organique (MO) dans un sol vivant tempéré libère environ **15 à 22 kg d'azote/ha/an** (`1,5 à 2,2 g N/m²`). Un sol vivant à **4 % de MO** fournit donc déjà gratuitement **70 à 90 kg N/ha/an** (et jusqu'à **120–150 kg N/ha** sous serre chaude où les microbes tournent à plein régime !).
+1. **Minéralisation naturelle de l'humus** : chaque pour-cent de matière organique (MO) dans un sol vivant tempéré libère environ **15 à 22 kg d'azote/ha/an** (`1,5 à 2,2 g N/m²`). Un sol vivant à **4 % de MO** fournit donc déjà gratuitement **70 à 90 kg N/ha/an** (et jusqu'à **120–150 kg N/ha** sous serre chaude où les microbes tournent à plein régime !).
 2. **Restitution d'un engrais vert biomax avec légumineuses** (vesce, trèfle incarnat, féverole — voir [Chapitre 12.1](/cours/engrais-verts-couverts-vegetaux)) : une belle biomasse restituée en surface fournit **+40 à +80 kg N/ha** disponibles dès le printemps, ainsi que du potassium recyclé des couches profondes !
 
 ### Étage 3 — Les compléments organiques ciblés & leurs cinétiques de libération

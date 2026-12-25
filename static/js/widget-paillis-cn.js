@@ -196,8 +196,8 @@ if (host) {
 
   let activeIdx = 0;
   const selections = {}; // { [scenarioId]: mulchId }
-  const solved = new Set();
   let completed = isExerciseCompletedLocal(EXERCISE_ID);
+  const solved = new Set(completed ? SCENARIOS.map((s) => s.id) : []);
 
   function render() {
     const sc = SCENARIOS[activeIdx];
@@ -215,8 +215,9 @@ if (host) {
         <button
           type="button"
           class="preset-btn ${isActive ? "is-active" : ""}"
+          role="tab"
           data-sc-tab="${i}"
-          aria-pressed="${isActive ? "true" : "false"}"
+          aria-selected="${isActive ? "true" : "false"}"
         >
           ${prefix}${escapeHtml(s.tab)}
         </button>
@@ -358,7 +359,7 @@ if (host) {
               <div class="calc-kpi">
                 <span class="calc-kpi-label">Effet température sol</span>
                 <strong class="calc-kpi-val">${escapeHtml(pickedMulch.tempDelta)}</strong>
-                <small>Par rapport à un sol nu</small>
+                <small>${pickedMulch.id === "sol-nu" ? "Par rapport à un sol paillé au printemps" : "Par rapport à un sol nu"}</small>
               </div>
               <div class="calc-kpi">
                 <span class="calc-kpi-label">Eau économisée</span>
@@ -398,9 +399,9 @@ if (host) {
         selections[sc.id] = mulchId;
         if (sc.answers.includes(mulchId)) {
           solved.add(sc.id);
-          if (solved.size >= MIN_PASS) {
+          if (solved.size >= MIN_PASS && !completed) {
             completed = true;
-            await recordExerciseComplete(EXERCISE_ID, { score: solved.size, total: SCENARIOS.length });
+            recordExerciseComplete(EXERCISE_ID, { score: solved.size, total: SCENARIOS.length });
           }
         }
         render();

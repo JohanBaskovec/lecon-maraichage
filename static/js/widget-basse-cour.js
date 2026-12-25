@@ -69,30 +69,77 @@ if (host) {
         : state.rabbits > 0
           ? "Fientes à composter 6 mois (fumier de lapin froid utilisable direct)"
           : "Fientes à composter 6 mois avec paille/feuilles";
-    host.innerHTML = `
-      <div class="widget-head">
-        <div>
-          <h4>Dimensionneur de basse-cour au potager</h4>
-          <p class="muted">Estimez production d'œufs, fumier, surface anti-boue, budget grain bio et charge quotidienne.</p>
+    const vHens = host.querySelector("[data-v-hens]");
+    if (vHens) vHens.textContent = `${state.hens}`;
+    const vDucks = host.querySelector("[data-v-ducks]");
+    if (vDucks) vDucks.textContent = `${state.ducks}`;
+    const vRabbits = host.querySelector("[data-v-rabbits]");
+    if (vRabbits) vRabbits.textContent = `${state.rabbits}`;
+    const vYard = host.querySelector("[data-v-yardM2]");
+    if (vYard) vYard.textContent = `${state.yardM2} m²`;
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Simulateur interactif";
+    }
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="calc-kpi-grid">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Production d'œufs estimée</span>
+            <strong class="calc-kpi-val">~${r.eggsYear.toLocaleString("fr-FR")} / an</strong>
+            <small>≈ ${weeklyEggs.toLocaleString("fr-FR")} ${weeklyEggs >= 2 ? "œufs" : "œuf"} par semaine (races rustiques)</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Fumier &amp; fientes produits</span>
+            <strong class="calc-kpi-val">~${r.manureKgYear.toLocaleString("fr-FR")} kg / an</strong>
+            <small>${escapeHtml(manureNote)}</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Budget grain bio &amp; temps</span>
+            <strong class="calc-kpi-val">~${r.grainCostYear.toLocaleString("fr-FR")} € / an</strong>
+            <small>~${r.dailyMin} min/jour · surface min. ${r.minYardM2.toLocaleString("fr-FR")} m²</small>
+          </div>
         </div>
-        <span class="widget-status ${done ? "is-done" : ""}">${done ? "✓ Atelier validé" : "Simulateur interactif"}</span>
+
+        <div class="lab-diagnosis ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
+          ${r.alerts.length ? `<ul style="margin:0;padding-left:1.2rem;">${r.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>` : `<p style="margin:0;"><strong>Équilibre cohérent :</strong> parcours suffisant, potager protégé et charge réaliste pour un foyer.</p>`}
+        </div>
+      `;
+    }
+    const btn = host.querySelector('[data-action="validate"]');
+    if (btn) {
+      btn.className = `btn ${done ? "btn-completed" : "btn-primary"}`;
+      btn.textContent = done ? "✓ Projet basse-cour validé" : "Valider mon dimensionnement basse-cour";
+    }
+  }
+
+  function init() {
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Simulateur basse-cour • Chapitre 21.2</p>
+          <h3>Dimensionneur de basse-cour au potager</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>Poules pondeuses (races rustiques) : <strong>${state.hens}</strong></span>
+          <span>Poules pondeuses (races rustiques) : <strong data-v-hens>${state.hens}</strong></span>
           <input type="range" min="0" max="15" step="1" value="${state.hens}" data-r="hens" />
         </label>
         <label class="lab-field">
-          <span>Canards coureurs indiens (anti-limaces) : <strong>${state.ducks}</strong></span>
+          <span>Canards coureurs indiens (anti-limaces) : <strong data-v-ducks>${state.ducks}</strong></span>
           <input type="range" min="0" max="8" step="1" value="${state.ducks}" data-r="ducks" />
         </label>
         <label class="lab-field">
-          <span>Lapins fermiers (clapier mobile) : <strong>${state.rabbits}</strong></span>
+          <span>Lapins fermiers (clapier mobile) : <strong data-v-rabbits>${state.rabbits}</strong></span>
           <input type="range" min="0" max="10" step="1" value="${state.rabbits}" data-r="rabbits" />
         </label>
         <label class="lab-field">
-          <span>Surface de parcours herbeux : <strong>${state.yardM2} m²</strong></span>
+          <span>Surface de parcours herbeux : <strong data-v-yardM2>${state.yardM2} m²</strong></span>
           <input type="range" min="20" max="500" step="10" value="${state.yardM2}" data-r="yardM2" />
         </label>
       </div>
@@ -104,38 +151,18 @@ if (host) {
         </label>
         <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.94rem;cursor:pointer;">
           <input type="checkbox" data-c="hasHolidayRelay" ${state.hasHolidayRelay ? "checked" : ""} />
-          <span>Relais voisinage prévu pour les week-ends & vacances</span>
+          <span>Relais voisinage prévu pour les week-ends &amp; vacances</span>
         </label>
       </div>
 
-      <div class="calc-kpi-grid">
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Production d'œufs estimée</span>
-          <strong class="calc-kpi-val">~${r.eggsYear.toLocaleString("fr-FR")} / an</strong>
-          <small>≈ ${weeklyEggs.toLocaleString("fr-FR")} ${weeklyEggs >= 2 ? "œufs" : "œuf"} par semaine (races rustiques)</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Fumier & fientes produits</span>
-          <strong class="calc-kpi-val">~${r.manureKgYear.toLocaleString("fr-FR")} kg / an</strong>
-          <small>${escapeHtml(manureNote)}</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Budget grain bio & temps</span>
-          <strong class="calc-kpi-val">~${r.grainCostYear.toLocaleString("fr-FR")} € / an</strong>
-          <small>~${r.dailyMin} min/jour · surface min. ${r.minYardM2.toLocaleString("fr-FR")} m²</small>
-        </div>
-      </div>
+      <div data-output></div>
 
-      <div class="lab-result ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;">
-        ${r.alerts.length ? `<ul style="margin:0;padding-left:1.2rem;">${r.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>` : `<p style="margin:0;"><strong>Équilibre cohérent :</strong> parcours suffisant, potager protégé et charge réaliste pour un foyer.</p>`}
-      </div>
-
-      <div class="lab-footer-actions" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
-        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate">
-          ${done ? "✓ Projet basse-cour validé" : "Valider mon dimensionnement basse-cour"}
-        </button>
+      <div class="lab-actions-row">
+        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate"></button>
       </div>
     `;
+
+    render();
 
     host.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
@@ -160,5 +187,5 @@ if (host) {
     });
   }
 
-  render();
+  init();
 }

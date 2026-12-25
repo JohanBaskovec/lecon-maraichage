@@ -55,8 +55,8 @@ kind = "order"
 prompt = "Remettez dans l'ordre les gestes de récupération après un violent orage de grêle en juin :"
 steps = [
   "Patienter 24 à 48 heures que le soleil sèche les plaies avant de toucher aux feuillages",
-  "Tailler proprement au sécateur les tiges cassées et fruits fendus en gardant les feuilles trouées encore vertes",
-  "S'abstenir d'apporter de l'azote rapide afin de laisser les plantes cicatriser sans pousses fragiles",
-  "Ressemer des cultures rapides (haricots nains, radis, laitues) dans les espaces laissés vides"
+  "Tailler proprement au sécateur désinfecté les tiges cassées et fruits fendus en gardant les feuilles trouées encore vertes",
+  "Ressemer des cultures rapides (haricots nains, radis, laitues) dans les espaces totalement rasés",
+  "Accompagner la cicatrisation sur les jours suivants sans aucun apport d'azote rapide et guider un gourmand sain sur les tomates étêtées"
 ]
-explanation = "Sécher d'abord, nettoyer sobrement sans défolier, ne pas forcer à l'azote, puis combler les trous avec des cycles courts : c'est la recette d'un rebond rapide et sain."
+explanation = "Sécher les plaies d'abord, nettoyer sobrement sans défolier, ressemer les espaces vides en cycle court, puis laisser les plantes cicatriser calmement sans coup de fouet azoté : c'est la recette d'un rebond rapide et sain."

@@ -102,13 +102,14 @@ if (host) {
     const totalHoursSaved = hoursSaved + autoHours;
     const costPerHourSaved = totalHoursSaved > 0 ? Number((annualFullCost / totalHoursSaved).toFixed(1)) : 0;
 
+    const costFmt = costPerHourSaved.toLocaleString("fr-FR");
     let verdict = "ok";
-    let msg = `Dimensionnement cohérent : ~${costPerHourSaved} € de coût complet par heure économisée (bien en dessous d'une heure de travail maraîcher valorisée à 20–35 €/h).`;
+    let msg = `Dimensionnement cohérent : ~${costFmt} € de coût complet par heure économisée (bien en dessous d'une heure de travail maraîcher valorisée à 20–35 €/h).`;
     if (costPerHourSaved > 18) {
       verdict = "warn";
-      msg = `Investissement lourd pour cette surface (${costPerHourSaved} € par heure économisée) : privilégiez la location ponctuelle, l'occasion révisée ou la mutualisation en CUMA avant d'acheter neuf.`;
+      msg = `Investissement lourd pour cette surface (${costFmt} € par heure économisée) : privilégiez la location ponctuelle, l'occasion révisée ou la mutualisation en CUMA avant d'acheter neuf.`;
     } else if (tierKey === "tracteur") {
-      msg = `Sur ${(s.areaM2 / 10000).toFixed(2).replace(".", ",")} ha, le tracteur en voies fixes est cohérent (~${costPerHourSaved} €/h gagnée) à condition stricte de ne jamais rouler sur les planches ni sur sol humide.`;
+      msg = `Sur ${(s.areaM2 / 10000).toFixed(2).replace(".", ",")} ha, le tracteur en voies fixes est cohérent (~${costFmt} €/h gagnée) à condition stricte de ne jamais rouler sur les planches ni sur sol humide.`;
     }
 
     return {
@@ -118,6 +119,7 @@ if (host) {
       amortYears,
       totalHoursSaved,
       costPerHourSaved,
+      costFmt,
       soilScore,
       soilLabel,
       equipment,
@@ -127,32 +129,85 @@ if (host) {
     };
   }
 
-  function render() {
+  function update() {
     const r = compute(state);
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : `${r.costFmt} € / h économisée`;
+    }
+    const vArea = host.querySelector("[data-v-areaM2]");
+    if (vArea) {
+      vArea.textContent =
+        state.areaM2 >= 10000
+          ? `${(state.areaM2 / 10000).toFixed(2).replace(".", ",")} ha`
+          : `${state.areaM2.toLocaleString("fr-FR")} m²`;
+    }
+    const vTun = host.querySelector("[data-v-tunnelCount]");
+    if (vTun) vTun.textContent = `${state.tunnelCount}`;
+
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="calc-kpi-grid">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Palier recommandé</span>
+            <strong class="calc-kpi-val" style="font-size:1.05rem;">${escapeHtml(r.tierName)}</strong>
+            <small>Préservation sol : ${r.soilScore}/100</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Investissement / Coût annuel complet</span>
+            <strong class="calc-kpi-val">${r.totalCapex.toLocaleString("fr-FR")} €</strong>
+            <small>~${r.annualFullCost.toLocaleString("fr-FR")} € / an (amort. ${r.amortYears} ans + entretien)</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Temps économisé / Ratio</span>
+            <strong class="calc-kpi-val">~${r.totalHoursSaved} h / an</strong>
+            <small>${r.costFmt} € par heure gagnée</small>
+          </div>
+        </div>
+
+        <div class="lab-diagnosis ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
+          <p style="margin:0 0 0.5rem;"><strong>Diagnostic :</strong> ${escapeHtml(r.msg)}</p>
+          <p style="margin:0 0 0.4rem;"><strong>Impact sur le sol vivant :</strong> ${escapeHtml(r.soilLabel)}</p>
+          <ul style="margin:0.35rem 0 0;padding-left:1.2rem;">
+            ${r.equipment.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
+            ${r.autoList.map((item) => `<li><strong>Automatisation :</strong> ${escapeHtml(item)}</li>`).join("")}
+          </ul>
+        </div>
+      `;
+    }
+
+    const btn = host.querySelector('[data-action="validate"]');
+    if (btn) {
+      btn.className = `btn ${done ? "btn-completed" : "btn-primary"}`;
+      btn.textContent = done ? "✓ Scénario d'équipement validé" : "Valider mon scénario d'équipement";
+    }
+  }
+
+  function init() {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur d'équipement & ROI • Chapitre 16.6</p>
+          <p class="lab-kicker">Simulateur d'équipement &amp; ROI • Chapitre 16.6</p>
           <h3>Calibrez votre niveau de mécanisation et d'automatisation</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Atelier validé" : `${r.costPerHourSaved} € / h économisée`}
-        </span>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>Surface cultivée : <strong>${state.areaM2 >= 10000 ? `${(state.areaM2 / 10000).toFixed(2).replace(".", ",")} ha` : `${state.areaM2.toLocaleString("fr-FR")} m²`}</strong></span>
+          <span>Surface cultivée : <strong data-v-areaM2>${state.areaM2.toLocaleString("fr-FR")} m²</strong></span>
           <input type="range" min="200" max="20000" step="200" value="${state.areaM2}" data-r="areaM2" />
         </label>
 
         <label class="lab-field">
-          <span>Nombre de tunnels / serres froides : <strong>${state.tunnelCount}</strong></span>
+          <span>Nombre de tunnels / serres froides : <strong data-v-tunnelCount>${state.tunnelCount}</strong></span>
           <input type="range" min="0" max="6" step="1" value="${state.tunnelCount}" data-r="tunnelCount" />
         </label>
 
         <label class="lab-field">
-          <span>Relief & portage</span>
+          <span>Relief &amp; portage</span>
           <select class="season-select" data-s="slope">
             <option value="plat" ${state.slope === "plat" ? "selected" : ""}>Terrain plat, accès compost proche</option>
             <option value="pente" ${state.slope === "pente" ? "selected" : ""}>Terrain en pente ou longues distances de brouette</option>
@@ -185,46 +240,21 @@ if (host) {
         </label>
       </div>
 
-      <div class="calc-kpi-grid">
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Palier recommandé</span>
-          <strong class="calc-kpi-val" style="font-size:1.05rem;">${escapeHtml(r.tierName)}</strong>
-          <small>Préservation sol : ${r.soilScore}/100</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Investissement / Coût annuel complet</span>
-          <strong class="calc-kpi-val">${r.totalCapex.toLocaleString("fr-FR")} €</strong>
-          <small>~${r.annualFullCost.toLocaleString("fr-FR")} € / an (amort. ${r.amortYears} ans + entretien)</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Temps économisé / Ratio</span>
-          <strong class="calc-kpi-val">~${r.totalHoursSaved} h / an</strong>
-          <small>${r.costPerHourSaved} € par heure gagnée</small>
-        </div>
-      </div>
+      <div data-output></div>
 
-      <div class="lab-result ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;">
-        <p style="margin:0 0 0.5rem;"><strong>Diagnostic :</strong> ${escapeHtml(r.msg)}</p>
-        <p style="margin:0 0 0.4rem;"><strong>Impact sur le sol vivant :</strong> ${escapeHtml(r.soilLabel)}</p>
-        <ul style="margin:0.35rem 0 0;padding-left:1.2rem;">
-          ${r.equipment.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
-          ${r.autoList.map((item) => `<li><strong>Automatisation :</strong> ${escapeHtml(item)}</li>`).join("")}
-        </ul>
-      </div>
-
-      <div class="lab-footer-actions" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
-        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate">
-          ${done ? "✓ Scénario d'équipement validé" : "Valider mon scénario d'équipement"}
-        </button>
+      <div class="lab-actions-row">
+        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate"></button>
         <span class="muted" style="font-size:0.9rem;">Testez au moins deux surfaces (ex. 1 500 m² puis 1,2 ha) pour observer le saut d'amortissement.</span>
       </div>
     `;
+
+    update();
 
     host.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
         interactions += 1;
-        render();
+        update();
       });
     });
 
@@ -232,7 +262,7 @@ if (host) {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
         interactions += 1;
-        render();
+        update();
       });
     });
 
@@ -240,25 +270,23 @@ if (host) {
       chk.addEventListener("change", () => {
         state[chk.dataset.c] = chk.checked;
         interactions += 1;
-        render();
+        update();
       });
     });
 
-    const btn = host.querySelector('[data-action="validate"]');
-    if (btn) {
-      btn.addEventListener("click", () => {
-        if (!done) {
-          done = true;
-          recordExerciseComplete("atelier-mecanisation", {
-            areaM2: state.areaM2,
-            tier: r.tierName,
-            interactions,
-          });
-          render();
-        }
-      });
-    }
+    host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
+      if (!done) {
+        done = true;
+        const r = compute(state);
+        recordExerciseComplete("atelier-mecanisation", {
+          areaM2: state.areaM2,
+          tier: r.tierName,
+          interactions,
+        });
+        update();
+      }
+    });
   }
 
-  render();
+  init();
 }

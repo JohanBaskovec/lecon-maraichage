@@ -40,7 +40,7 @@ options = [
   "L'étourdissement préalable n'est obligatoire que dans les grands abattoirs industriels."
 ]
 correct_index = 1
-explanation = "L'abattage familial (avec étourdissement obligatoire) est strictement réservé à la consommation du foyer et interdit pour les bovins (Code rural, art. R654-30). Toute vente de viande impose un abattoir agréé (ou une salle d'abattage à la ferme déclarée EANA pour volailles et lapins)."
+explanation = "L'abattage familial (avec étourdissement obligatoire, art. R.214-70 du Code rural) est strictement réservé à la consommation du foyer et interdit hors abattoir pour les bovins. Toute vente de viande impose un abattoir agréé (ou une salle d'abattage à la ferme déclarée EANA pour volailles et lapins)."
 
 [[questions]]
 id = "reg-q4"

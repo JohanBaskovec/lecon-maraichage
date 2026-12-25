@@ -44,15 +44,73 @@ if (host) {
                 : `Envisagez de coupler une cuve supplémentaire pour approcher ${r.recommendedTankL.toLocaleString("fr-FR")} L.`
             }`;
 
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Calculateur validé" : "Simulation interactive";
+    }
+    host.querySelectorAll("[data-rain]").forEach((btn) => {
+      btn.classList.toggle("is-active", state.annualRainMm === Number(btn.dataset.rain));
+    });
+    const setV = (k, t) => {
+      const el = host.querySelector(`[data-v-${k}]`);
+      if (el) el.textContent = t;
+    };
+    setV("roofAreaM2", `${state.roofAreaM2} m²`);
+    setV("annualRainMm", `${state.annualRainMm} mm/an`);
+    setV("beds", `${state.beds}`);
+    setV("bedLengthM", `${state.bedLengthM} m`);
+    setV("tankLiters", `${state.tankLiters.toLocaleString("fr-FR")} L`);
+    const rainInput = host.querySelector('[data-field="annualRainMm"]');
+    if (rainInput && Number(rainInput.value) !== state.annualRainMm) {
+      rainInput.value = String(state.annualRainMm);
+    }
+
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="calc-kpi-grid">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Eau récupérable / an</span>
+            <strong class="calc-kpi-val">${r.annualCollectL.toLocaleString("fr-FR")} L</strong>
+            <small>dont ~${r.summerCollectL.toLocaleString("fr-FR")} L en été</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Besoin d'été (${areaFr} m²)</span>
+            <strong class="calc-kpi-val">${r.weeklyNeedL.toLocaleString("fr-FR")} L / sem.</strong>
+            <small>${r.summerNeed12WeeksL.toLocaleString("fr-FR")} L sur 12 semaines</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Autonomie sèche (cuve pleine)</span>
+            <strong class="calc-kpi-val">${weeksFr} sem.</strong>
+            <small>Couverture estivale estimée : ${r.coveragePct} %</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Cuve conseillée (5 sem. sans pluie)</span>
+            <strong class="calc-kpi-val">${r.recommendedTankL.toLocaleString("fr-FR")} L</strong>
+            <small>Cuve opaque + filtre crapaudine</small>
+          </div>
+        </div>
+
+        <div class="lab-diagnosis ${toneClass}" aria-live="polite">
+          <p>${escapeHtml(verdict)}</p>
+        </div>
+      `;
+    }
+    const btn = host.querySelector('[data-action="validate"]');
+    if (btn) {
+      btn.textContent = done ? "✓ Dimensionnement d'eau validé" : "Valider mon dimensionnement d'eau";
+    }
+  }
+
+  function init() {
     host.innerHTML = `
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Calculateur hydrique • Chapitre 10.3</p>
           <h3>Dimensionner votre cuve d'eau de pluie</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Calculateur validé" : "Simulation interactive"}
-        </span>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <p class="lab-intro">
@@ -70,27 +128,27 @@ if (host) {
 
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>Surface de toiture captée : <strong>${state.roofAreaM2} m²</strong></span>
+          <span>Surface de toiture captée : <strong data-v-roofAreaM2>${state.roofAreaM2} m²</strong></span>
           <input type="range" min="6" max="150" step="2" value="${state.roofAreaM2}" data-field="roofAreaM2" />
         </label>
 
         <label class="lab-field">
-          <span>Pluviométrie annuelle : <strong>${state.annualRainMm} mm/an</strong></span>
+          <span>Pluviométrie annuelle : <strong data-v-annualRainMm>${state.annualRainMm} mm/an</strong></span>
           <input type="range" min="350" max="1400" step="25" value="${state.annualRainMm}" data-field="annualRainMm" />
         </label>
 
         <label class="lab-field">
-          <span>Nombre de planches (largeur 80 cm) : <strong>${state.beds}</strong></span>
+          <span>Nombre de planches (largeur 80 cm) : <strong data-v-beds>${state.beds}</strong></span>
           <input type="range" min="1" max="20" step="1" value="${state.beds}" data-field="beds" />
         </label>
 
         <label class="lab-field">
-          <span>Longueur de chaque planche : <strong>${state.bedLengthM} m</strong></span>
+          <span>Longueur de chaque planche : <strong data-v-bedLengthM>${state.bedLengthM} m</strong></span>
           <input type="range" min="2" max="15" step="1" value="${state.bedLengthM}" data-field="bedLengthM" />
         </label>
 
         <label class="lab-field">
-          <span>Capacité de cuve envisagée : <strong>${state.tankLiters.toLocaleString("fr-FR")} L</strong></span>
+          <span>Capacité de cuve envisagée : <strong data-v-tankLiters>${state.tankLiters.toLocaleString("fr-FR")} L</strong></span>
           <input type="range" min="300" max="5000" step="100" value="${state.tankLiters}" data-field="tankLiters" />
         </label>
 
@@ -100,39 +158,14 @@ if (host) {
         </label>
       </div>
 
-      <div class="calc-kpi-grid">
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Eau récupérable / an</span>
-          <strong class="calc-kpi-val">${r.annualCollectL.toLocaleString("fr-FR")} L</strong>
-          <small>dont ~${r.summerCollectL.toLocaleString("fr-FR")} L en été</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Besoin d'été (${areaFr} m²)</span>
-          <strong class="calc-kpi-val">${r.weeklyNeedL.toLocaleString("fr-FR")} L / sem.</strong>
-          <small>${r.summerNeed12WeeksL.toLocaleString("fr-FR")} L sur 12 semaines</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Autonomie sèche (cuve pleine)</span>
-          <strong class="calc-kpi-val">${weeksFr} sem.</strong>
-          <small>Couverture estivale estimée : ${r.coveragePct} %</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Cuve conseillée (5 sem. sans pluie)</span>
-          <strong class="calc-kpi-val">${r.recommendedTankL.toLocaleString("fr-FR")} L</strong>
-          <small>Cuve opaque + filtre crapaudine</small>
-        </div>
-      </div>
-
-      <div class="lab-diagnosis ${toneClass}" aria-live="polite">
-        <p>${escapeHtml(verdict)}</p>
-      </div>
+      <div data-output></div>
 
       <div class="lab-actions-row">
-        <button type="button" class="btn btn-primary" data-action="validate">
-          ${done ? "✓ Enregistrer ce nouveau dimensionnement" : "Valider mon dimensionnement d'eau"}
-        </button>
+        <button type="button" class="btn btn-primary" data-action="validate"></button>
       </div>
     `;
+
+    render();
 
     host.querySelectorAll("[data-rain]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -151,19 +184,22 @@ if (host) {
     });
 
     host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
-      done = true;
-      state.checked = true;
-      recordExerciseComplete("calculateur-cuve", {
-        roofAreaM2: state.roofAreaM2,
-        annualRainMm: state.annualRainMm,
-        gardenAreaM2: r.gardenAreaM2,
-        tankLiters: state.tankLiters,
-        autonomyWeeks: r.autonomyWeeks,
-        mulched: state.mulched,
-      });
-      render();
+      if (!done) {
+        done = true;
+        state.checked = true;
+        const r = computeRainwaterTank(state);
+        recordExerciseComplete("calculateur-cuve", {
+          roofAreaM2: state.roofAreaM2,
+          annualRainMm: state.annualRainMm,
+          gardenAreaM2: r.gardenAreaM2,
+          tankLiters: state.tankLiters,
+          autonomyWeeks: r.autonomyWeeks,
+          mulched: state.mulched,
+        });
+        render();
+      }
     });
   }
 
-  render();
+  init();
 }

@@ -33,7 +33,7 @@ function pickBalancedExamQuestions(bank) {
   const usedKeys = new Set();
   const modules = Array.from(byModule.keys()).sort((a, b) => a - b);
 
-  // Round 1: pick 1 question from every module so all 20 modules are covered
+  // Round 1: pick 1 question from every module so all 21 modules are covered
   for (const mod of modules) {
     const list = shuffle(byModule.get(mod));
     if (list.length > 0 && chosen.length < EXAM_LENGTH) {
@@ -138,6 +138,7 @@ function formatTodayFr(isoDate) {
 
   function startExam() {
     questions = pickBalancedExamQuestions(bank);
+    if (questions.length === 0) return;
     index = 0;
     answers = [];
     currentPicked = null;
@@ -206,8 +207,12 @@ function formatTodayFr(isoDate) {
     });
     printBtn?.addEventListener("click", () => {
       document.body.classList.add("printing-diploma");
+      window.addEventListener(
+        "afterprint",
+        () => document.body.classList.remove("printing-diploma"),
+        { once: true }
+      );
       window.print();
-      setTimeout(() => document.body.classList.remove("printing-diploma"), 500);
     });
   }
 

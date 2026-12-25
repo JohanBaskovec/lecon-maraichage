@@ -101,15 +101,73 @@ if (host) {
     return { sp, totalUgb, neededM2, milkYear, cheeseKg, woolKg, woolMulchM2, hayKg, dailyMin, alerts, verdict };
   }
 
-  function render() {
+  function update() {
     const r = compute(state);
-    host.innerHTML = `
-      <div class="widget-head">
-        <div>
-          <h4>Simulateur ruminants : lait, laine & autonomie en herbe (UGB)</h4>
-          <p class="muted">Testez la charge animale réelle, le foin d'hiver, la production et l'astreinte quotidienne.</p>
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Simulateur interactif";
+    }
+    const vCount = host.querySelector("[data-v-count]");
+    if (vCount) vCount.textContent = `${state.count}`;
+    const vPast = host.querySelector("[data-v-pastureM2]");
+    if (vPast) {
+      vPast.textContent =
+        state.pastureM2 >= 10000
+          ? `${(state.pastureM2 / 10000).toFixed(2).replace(".", ",")} ha`
+          : `${state.pastureM2.toLocaleString("fr-FR")} m²`;
+    }
+    const vPad = host.querySelector("[data-v-rotationalPaddocks]");
+    if (vPad) vPad.textContent = `${state.rotationalPaddocks}`;
+
+    const prodSmall =
+      r.milkYear > 0
+        ? `≈ ${r.cheeseKg.toLocaleString("fr-FR")} kg de fromage fermier${r.woolKg > 0 ? ` + ${r.woolKg.toLocaleString("fr-FR")} kg de laine` : ""}`
+        : `Couvre ~${r.woolMulchM2.toLocaleString("fr-FR")} m² en paillage`;
+
+    const out = host.querySelector("[data-output]");
+    if (out) {
+      out.innerHTML = `
+        <div class="calc-kpi-grid">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Charge (UGB) &amp; foin d'hiver</span>
+            <strong class="calc-kpi-val">${r.totalUgb.toLocaleString("fr-FR")} UGB</strong>
+            <small>Foin d'hiver : ~${r.hayKg.toLocaleString("fr-FR")} kg/an</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">${r.milkYear > 0 ? "Lait &amp; potentiel fromage" : "Laine brute tondue"}</span>
+            <strong class="calc-kpi-val">${r.milkYear > 0 ? `${r.milkYear.toLocaleString("fr-FR")} L / an` : `${r.woolKg.toLocaleString("fr-FR")} kg / an`}</strong>
+            <small>${prodSmall}</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Astreinte quotidienne</span>
+            <strong class="calc-kpi-val">~${r.dailyMin} min / j</strong>
+            <small>365 jours par an (eau, clôtures${r.milkYear > 0 ? ", traite" : ""})</small>
+          </div>
         </div>
-        <span class="widget-status ${done ? "is-done" : ""}">${done ? "✓ Atelier validé" : "Simulateur interactif"}</span>
+
+        <div class="lab-diagnosis ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
+          <ul style="margin:0;padding-left:1.2rem;">
+            ${r.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}
+          </ul>
+        </div>
+      `;
+    }
+    const btn = host.querySelector('[data-action="validate"]');
+    if (btn) {
+      btn.className = `btn ${done ? "btn-completed" : "btn-primary"}`;
+      btn.textContent = done ? "✓ Bilan ruminants validé" : "Valider mon bilan ruminants";
+    }
+  }
+
+  function init() {
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Simulateur ruminants • Chapitre 21.3</p>
+          <h3>Simulateur ruminants : lait, laine &amp; autonomie en herbe (UGB)</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <div class="lab-controls-grid">
@@ -120,15 +178,15 @@ if (host) {
           </select>
         </label>
         <label class="lab-field">
-          <span>Nombre d'animaux : <strong>${state.count}</strong></span>
+          <span>Nombre d'animaux : <strong data-v-count>${state.count}</strong></span>
           <input type="range" min="1" max="10" step="1" value="${state.count}" data-r="count" />
         </label>
         <label class="lab-field">
-          <span>Surface de prairie : <strong>${state.pastureM2 >= 10000 ? `${(state.pastureM2 / 10000).toFixed(2).replace(".", ",")} ha` : `${state.pastureM2.toLocaleString("fr-FR")} m²`}</strong></span>
+          <span>Surface de prairie : <strong data-v-pastureM2>${state.pastureM2.toLocaleString("fr-FR")} m²</strong></span>
           <input type="range" min="1000" max="30000" step="500" value="${state.pastureM2}" data-r="pastureM2" />
         </label>
         <label class="lab-field">
-          <span>Nombre de paddocks tournants : <strong>${state.rotationalPaddocks}</strong></span>
+          <span>Nombre de paddocks tournants : <strong data-v-rotationalPaddocks>${state.rotationalPaddocks}</strong></span>
           <input type="range" min="1" max="8" step="1" value="${state.rotationalPaddocks}" data-r="rotationalPaddocks" />
         </label>
       </div>
@@ -140,66 +198,44 @@ if (host) {
         </label>
       </div>
 
-      <div class="calc-kpi-grid">
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Charge (UGB) & foin d'hiver</span>
-          <strong class="calc-kpi-val">${r.totalUgb.toLocaleString("fr-FR")} UGB</strong>
-          <small>Foin d'hiver : ~${r.hayKg.toLocaleString("fr-FR")} kg/an</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">${r.milkYear > 0 ? "Lait & potentiel fromage" : "Laine brute tondue"}</span>
-          <strong class="calc-kpi-val">${r.milkYear > 0 ? `${r.milkYear.toLocaleString("fr-FR")} L / an` : `${r.woolKg.toLocaleString("fr-FR")} kg / an`}</strong>
-          <small>${r.milkYear > 0 ? `≈ ${r.cheeseKg.toLocaleString("fr-FR")} kg de fromage fermier` : `Paille ~${r.woolMulchM2.toLocaleString("fr-FR")} m² au potager`}</small>
-        </div>
-        <div class="calc-kpi">
-          <span class="calc-kpi-label">Astreinte quotidienne</span>
-          <strong class="calc-kpi-val">~${r.dailyMin} min / j</strong>
-          <small>365 jours par an (eau, clôtures${r.milkYear > 0 ? ", traite" : ""})</small>
-        </div>
-      </div>
+      <div data-output></div>
 
-      <div class="lab-result ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;">
-        <ul style="margin:0;padding-left:1.2rem;">
-          ${r.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}
-        </ul>
-      </div>
-
-      <div class="lab-footer-actions" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
-        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate">
-          ${done ? "✓ Bilan ruminants validé" : "Valider mon bilan ruminants"}
-        </button>
+      <div class="lab-actions-row">
+        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate"></button>
       </div>
     `;
+
+    update();
 
     host.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
         interactions += 1;
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
         interactions += 1;
-        render();
+        update();
       });
     });
     host.querySelectorAll("[data-c]").forEach((chk) => {
       chk.addEventListener("change", () => {
         state[chk.dataset.c] = chk.checked;
         interactions += 1;
-        render();
+        update();
       });
     });
     host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
       if (!done) {
         done = true;
         recordExerciseComplete("atelier-ruminants", { species: state.species, count: state.count, interactions });
-        render();
+        update();
       }
     });
   }
 
-  render();
+  init();
 }

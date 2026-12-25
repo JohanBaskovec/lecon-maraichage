@@ -27,7 +27,7 @@ Les études ergonomiques en micro-fermes montrent que **la récolte, le lavage e
 
 ## 3. Lire une analyse de sol de laboratoire sans diplôme de chimie
 
-Lorsque vous cultivez 15 m² pour le plaisir, le test du bocal et l'observation des plantes bio-indicatrices ([chapitre 1.1](/cours/le-sol-vivant)) suffisent largement. Mais dès que vous investissez sur **300 à 1 500 m²** (ou reprenez une ancienne prairie/friche agricole), une **analyse physico-chimique de sol en laboratoire** (~60 à 100 €) est le meilleur investissement de départ.
+Lorsque vous cultivez 15 m² pour le plaisir, le test du bocal ([chapitre 1.1](/cours/le-sol-vivant)) et l'observation des plantes bio-indicatrices ([chapitre 3.2](/cours/faux-semis)) suffisent largement. Mais dès que vous investissez sur **300 à 1 500 m²** (ou reprenez une ancienne prairie/friche agricole), une **analyse physico-chimique de sol en laboratoire** (~60 à 100 €) est le meilleur investissement de départ.
 
 Prélevez **10 à 15 carottes de terre** sur les 20 premiers centimètres en zigzag sur la parcelle, mélangez-les dans un seau propre et envoyez 500 g au laboratoire. À réception du rapport, concentrez-vous sur **quatre chiffres essentiels** :
 

@@ -1,4 +1,5 @@
 import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { restoreFocus } from "./widget-common.js";
 
 const host = document.querySelector('[data-widget="atelier-serre"]');
 
@@ -90,10 +91,12 @@ if (host) {
 
   let idx = 0;
   let cfg = { vents: "closed", p17: false, shade: false, watering: "evening" };
-  let solved = new Set();
   let done = isExerciseCompletedLocal("atelier-serre");
+  let solved = new Set(done ? SCENARIOS.map((s) => s.id) : []);
 
-  function render() {
+  const fmtTemp = (v) => `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toLocaleString("fr-FR")} °C`;
+
+  function render(focusSelector = null) {
     const sc = SCENARIOS[idx];
     const res = sc.evalText(cfg);
     if (res.ok) {
@@ -115,10 +118,10 @@ if (host) {
         </span>
       </div>
 
-      <div class="lab-tabs" role="tablist">
+      <div class="lab-tabs" role="tablist" aria-label="Scénarios de serre froide">
         ${SCENARIOS.map(
           (s, i) => `
-          <button type="button" class="btn ${i === idx ? "btn-primary" : "btn-ghost"}" data-tab="${i}">
+          <button type="button" role="tab" aria-selected="${i === idx ? "true" : "false"}" class="btn ${i === idx ? "btn-primary" : "btn-secondary"}" data-tab="${i}">
             ${solved.has(s.id) ? "✓ " : ""}${i + 1}. ${escapeHtml(s.title.split("(")[0].trim())}
           </button>`
         ).join("")}
@@ -163,8 +166,8 @@ if (host) {
       <div class="calc-kpi-grid">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Température aux plantes</span>
-          <strong class="calc-kpi-val">${res.tempIn > 0 ? "+" : ""}${res.tempIn} °C</strong>
-          <small>Extérieur : ${sc.extTemp > 0 ? "+" : ""}${sc.extTemp} °C</small>
+          <strong class="calc-kpi-val">${fmtTemp(res.tempIn)}</strong>
+          <small>Extérieur : ${fmtTemp(sc.extTemp)}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Hygrométrie interne</span>
@@ -186,21 +189,24 @@ if (host) {
     host.querySelectorAll("[data-tab]").forEach((btn) => {
       btn.addEventListener("click", () => {
         idx = Number(btn.dataset.tab);
-        render();
+        render(`[data-tab="${idx}"]`);
       });
     });
     host.querySelectorAll("[data-c]").forEach((sel) => {
       sel.addEventListener("change", () => {
-        cfg[sel.dataset.c] = sel.value;
-        render();
+        const key = sel.dataset.c;
+        cfg[key] = sel.value;
+        render(`[data-c="${key}"]`);
       });
     });
     host.querySelectorAll("[data-b]").forEach((cb) => {
       cb.addEventListener("change", () => {
-        cfg[cb.dataset.b] = cb.checked;
-        render();
+        const key = cb.dataset.b;
+        cfg[key] = cb.checked;
+        render(`[data-b="${key}"]`);
       });
     });
+    restoreFocus(host, focusSelector);
   }
 
   render();

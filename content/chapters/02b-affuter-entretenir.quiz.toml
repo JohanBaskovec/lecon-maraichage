@@ -51,11 +51,11 @@ explanation = "Le vernis s'écaille, glisse avec la transpiration et crée des a
 [[questions]]
 kind = "order"
 id = "ent-q5"
-prompt = "Remettez dans l'ordre le rituel d'entretien complet d'un outil à manche en bois avant l'hiver :"
+prompt = "Remettez dans l'ordre ces 4 étapes d'entretien d'un sarcloir oscillant avant de le ranger pour l'hiver :"
 steps = [
-  "Brosser toute la terre collée puis nettoyer l'acier dans un seau de sable sec",
-  "Affûter le biseau à 25–30° à la lime en poussant puis essuyer l'acier avec une huile non siccative",
-  "Poncer légèrement les échardes du manche en frêne au papier de verre fin",
-  "Nourrir le bois à l'huile de lin puis étendre le chiffon à plat dehors en sécurité"
+  "Brosser toute la terre sèche collée puis décaper l'acier dans un seau de sable sec",
+  "Affûter les deux biseaux à 25–30° à la lime plate demi-douce en poussant vers l'avant",
+  "Essuyer la lame propre avec un chiffon imbibé d'huile non siccative (camélia ou huile minérale)",
+  "Poncer les échardes du manche en frêne, le nourrir à l'huile de lin puis étendre le chiffon à plat dehors"
 ]
-explanation = "Nettoyage à sec → affûtage et film d'huile non siccative sur l'acier → ponçage léger du manche → huile de lin et séchage à plat du chiffon : vos outils dureront plusieurs décennies !"
+explanation = "Nettoyage à sec → affûtage à la lime → film d'huile non siccative sur l'acier → soin du manche à l'huile de lin avec séchage à plat du chiffon : vos outils dureront plusieurs décennies !"

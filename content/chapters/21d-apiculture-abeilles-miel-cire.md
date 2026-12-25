@@ -15,7 +15,7 @@ Mais attention à une idée reçue très répandue :
 
 Une apiculture paysanne douce (sans nourrissement intensif au sucre ni surexploitation) permet de récolter :
 - **Le miel (10 à 25 kg/ruche/an en conduite raisonnée)** : récolté uniquement dans la **hausse supérieure** (jamais dans le corps de ruche qui contient les réserves hivernales de la colonie !), lorsque les alvéoles sont operculées à au moins 75–80 % (taux d'humidité < 18 %, sinon le miel fermente en pot).
-- **La cire d'abeille** : issue des opercules de récolte ; au potager et à l'atelier, fondue au bain-marie avec de l'huile de camélia ou de lin, elle fabrique un **excellent baume imperméabilisant pour les manches en frêne et les lames d'outils** ([Ch. 2.2](/cours/affuter-et-entretenir)) ainsi qu'un **mastic de greffage 100 % naturel** ([Ch. 18.2](/cours/atelier-greffage-potager)).
+- **La cire d'abeille** : issue des opercules de récolte ; au potager et à l'atelier, fondue au bain-marie avec de l'huile de camélia ou de lin, elle fabrique un **excellent baume imperméabilisant pour les manches en frêne et les lames d'outils** ([Ch. 2.2](/cours/affuter-et-entretenir)) ainsi qu'un **mastic de greffage 100 % naturel** pour les arbres fruitiers (greffage ligneux ; le greffage potager herbacé du [Ch. 18.2](/cours/atelier-greffage-potager) emploie des pinces silicone).
 - **La propolis** : résine végétale récoltée par les abeilles sur les bourgeons (peuplier, bouleau, conifères) pour colmater et désinfecter la ruche — antiseptique naturel puissant.
 - **Le pollen** : source de protéines indispensable aux larves d'abeilles (en petit rucher familial, on évite généralement de poser des trappes à pollen pour ne pas affaiblir le couvain).
 

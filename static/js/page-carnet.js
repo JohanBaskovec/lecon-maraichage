@@ -297,12 +297,12 @@ function initBedCalculatorAndShoppingList() {
       <div class="bed-calc-tile">
         <span class="bed-calc-label">Compost d'entretien (2 cm)</span>
         <strong class="bed-calc-val">${fmtFr(stats.compost2L, 0)} L</strong>
-        <span class="bed-calc-note">≈ ${fmtFr(stats.compost2B)} brouettes de 60 L (feuilles, racines, entretien annuel)</span>
+        <span class="bed-calc-note">≈ ${fmtFr(stats.compost2B)} brouette${stats.compost2B >= 2 ? "s" : ""} de 60 L (feuilles, racines, entretien annuel)</span>
       </div>
       <div class="bed-calc-tile">
         <span class="bed-calc-label">Compost gourmands (4 cm)</span>
         <strong class="bed-calc-val">${fmtFr(stats.compost4L, 0)} L</strong>
-        <span class="bed-calc-note">≈ ${fmtFr(stats.compost4B)} brouettes de 60 L (tomates, courges, choux, pommes de terre)</span>
+        <span class="bed-calc-note">≈ ${fmtFr(stats.compost4B)} brouette${stats.compost4B >= 2 ? "s" : ""} de 60 L (tomates, courges, choux, pommes de terre)</span>
       </div>
       <div class="bed-calc-tile">
         <span class="bed-calc-label">Eau en été (paillé)</span>
@@ -478,6 +478,7 @@ function initGardenJournal() {
     const addBtn = document.getElementById("log-add-btn");
     if (addBtn) addBtn.disabled = true;
     try {
+      let saved = false;
       if (isAuthenticated()) {
         const res = await fetch("/api/v1/garden/logs", {
           method: "POST",
@@ -487,6 +488,7 @@ function initGardenJournal() {
         if (res.ok) {
           const data = await res.json();
           if (data.log) logs = [data.log, ...logs];
+          saved = true;
           if (statusEl) statusEl.textContent = "✓ Entrée ajoutée et synchronisée.";
         } else {
           if (statusEl) statusEl.textContent = "Erreur lors de l'enregistrement.";
@@ -499,10 +501,15 @@ function initGardenJournal() {
         };
         logs = [entry, ...logs].slice(0, 500);
         saveGardenLogsLocal(logs);
+        saved = true;
         if (statusEl) statusEl.textContent = "✓ Entrée ajoutée au journal local.";
       }
-      if (noteInput) noteInput.value = "";
-      renderLogs();
+      if (saved) {
+        if (noteInput) noteInput.value = "";
+        renderLogs();
+      }
+    } catch {
+      if (statusEl) statusEl.textContent = "Erreur réseau lors de l'enregistrement.";
     } finally {
       if (addBtn) addBtn.disabled = false;
     }

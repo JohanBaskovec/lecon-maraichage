@@ -1,4 +1,5 @@
 import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { shuffleArray } from "./widget-common.js";
 
 const host = document.querySelector('[data-widget="atelier-carences-feuilles"]');
 
@@ -584,8 +585,22 @@ if (host) {
     }
   }
 
+  function buildShuffledOptions() {
+    const map = {};
+    for (const item of CASES) {
+      map[item.id] = {
+        step1: shuffleArray(item.step1Options),
+        step2: shuffleArray(item.step2Options),
+      };
+    }
+    return map;
+  }
+
+  let shuffledOptions = buildShuffledOptions();
+
   function render() {
     const c = CASES[currentIdx];
+    const opts = shuffledOptions[c.id];
     const st = progress[c.id];
     const solvedCount = countSolved();
     const cleanCount = countClean();
@@ -598,7 +613,7 @@ if (host) {
           <h3>Clinique des feuilles : diagnostiquez 5 carences minérales</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? `✓ Clinique validée (${solvedCount}/5)` : `Cas résolus : ${solvedCount} / 5`}
+          ${done ? (solvedCount > 0 ? `✓ Clinique validée (${solvedCount}/5)` : "✓ Clinique validée") : `Cas résolus : ${solvedCount} / 5`}
         </span>
       </div>
 
@@ -646,7 +661,7 @@ if (host) {
               <span>Étape 1 — Quel élément manque (ou est bloqué) ?</span>
             </p>
             <div class="clin-options">
-              ${c.step1Options
+              ${opts.step1
                 .map((opt) => {
                   const isCorrectShown = st.step1Solved && opt.ok;
                   const isWrongShown = st.step1Wrong.includes(opt.id);
@@ -677,7 +692,7 @@ if (host) {
                 <span>Étape 2 — Quel bon geste bio appliquer ?</span>
               </p>
               <div class="clin-options is-stack">
-                ${c.step2Options
+                ${opts.step2
                   .map((opt) => {
                     const isCorrectShown = st.step2Solved && opt.ok;
                     const isWrongShown = st.step2Wrong.includes(opt.id);
@@ -776,6 +791,7 @@ if (host) {
 
     host.querySelector("[data-clin-reset]")?.addEventListener("click", () => {
       progress = makeInitialProgress();
+      shuffledOptions = buildShuffledOptions();
       currentIdx = 0;
       render();
     });

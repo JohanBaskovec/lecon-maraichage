@@ -34,7 +34,7 @@
 
     <div class="glossary-grid" id="glossary-grid">
       {% for item in entries %}
-      <article class="glossary-card{% if !item.image_url.is_empty() %} has-thumb{% endif %}" id="terme-{{ item.slug }}" data-category="{{ item.category_key }}" data-letter="{{ item.initial_letter }}" data-search="{{ item.term }} {{ item.definition }} {{ item.category_label }}">
+      <article class="glossary-card{% if !item.image_url.is_empty() %} has-thumb{% endif %}" id="terme-{{ item.slug }}" data-category="{{ item.category_key }}" data-letter="{{ item.initial_letter }}" data-search="{{ item.term }} {{ item.definition }} {{ item.category_label }}{% for a in item.aliases %} {{ a }}{% endfor %}">
         {% if !item.image_url.is_empty() %}
         <div class="glossary-card-thumb">
           <img src="{{ item.image_url }}" alt="{{ item.term }}" loading="lazy" decoding="async">
