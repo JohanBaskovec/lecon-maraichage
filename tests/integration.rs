@@ -657,15 +657,17 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(gloss.contains("class=\"glossary-card-thumb\""));
     assert!(gloss.contains("/static/img/glossaire-limace.webp?v="));
     assert!(gloss.contains("/static/img/glossaire-tensiometre.webp?v="));
-    assert!(gloss.contains("/static/img/glossaire-stolon-drageon.webp?v="));
+    assert!(gloss.contains("/static/img/glossaire-stolon.webp?v="));
+    assert!(gloss.contains("/static/img/glossaire-montaison.webp?v="));
+    assert!(gloss.contains("/static/img/glossaire-frelon-asiatique.webp?v="));
     let illustrated_glossary_count = catalog
         .glossary
         .iter()
         .filter(|g| !g.image_url.is_empty())
         .count();
     assert!(
-        illustrated_glossary_count >= 150,
-        "expected >= 150 illustrated glossary terms, found {illustrated_glossary_count}"
+        illustrated_glossary_count >= 230,
+        "expected >= 230 accurately illustrated glossary terms, found {illustrated_glossary_count}"
     );
 
     // Crops directory (/legumes) with 48 crops & fingerprinted thumbnails
@@ -1017,7 +1019,8 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(exam_html.contains("/static/js/page-examen.js?v="));
     assert!(!exam_html.contains("onclick="));
 
-    // Every glossary entry (287+) uses one of the 4 canonical filter categories and has an illustration
+    // Every glossary entry (300+) uses one of the 4 canonical filter categories and has an initial letter
+    // (abstract/administrative entries may intentionally omit an illustration rather than forcing an off-topic plate)
     assert!(
         catalog.glossary.len() >= 300,
         "expected >= 300 glossary entries, found {}",
@@ -1031,11 +1034,6 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
             ),
             "non-canonical glossary category '{}' on '{}'",
             entry.category_key,
-            entry.slug
-        );
-        assert!(
-            !entry.image_url.is_empty(),
-            "glossary entry '{}' is missing an illustration",
             entry.slug
         );
         assert!(
@@ -1089,9 +1087,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (390 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (429 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 390, "expected 390 botanical WebP plates");
+    assert_eq!(all_webps.len(), 429, "expected 429 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
