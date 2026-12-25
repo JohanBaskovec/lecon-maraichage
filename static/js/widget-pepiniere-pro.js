@@ -68,7 +68,7 @@ const CONTAINERS = {
     const cont = CONTAINERS[state.container];
     const safetyQty = Math.ceil(state.qty * 1.15);
     const trays = Math.ceil(safetyQty / cont.perTray);
-    const mixLiters = ((safetyQty * cont.ml) / 1000).toFixed(1);
+    const mixLiters = ((safetyQty * cont.ml) / 1000).toFixed(1).replace(".", ",");
     const dli = Number(((state.ppfd * state.hours * 3600) / 1_000_000).toFixed(1));
 
     let dliStatus = "is-ok";

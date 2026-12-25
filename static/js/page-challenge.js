@@ -571,7 +571,7 @@ function initChallenge() {
         <div class="gauge-card">
           <div class="gauge-top">
             <span>Récoltes cumulées</span>
-            <strong>${state.harvest.toFixed(1)} kg ${lastDelta ? deltaBadge(lastDelta.harvest, " kg") : ""}</strong>
+            <strong>${state.harvest.toFixed(1).replace(".", ",")} kg ${lastDelta ? deltaBadge(lastDelta.harvest, " kg") : ""}</strong>
           </div>
           <div class="gauge-track"><div class="gauge-fill fill-harvest" style="width:${harvestPct}%"></div></div>
         </div>

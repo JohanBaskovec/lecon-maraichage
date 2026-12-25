@@ -61,21 +61,21 @@
 }
 
 .rot-fruits {
-  background: #fdf3ee;
-  border-color: #d69881;
-  color: #7e3122;
+  background: var(--terracotta-tint);
+  border-color: var(--terracotta-border);
+  color: var(--terracotta-deep);
 }
 
 .rot-racines {
-  background: #fbf5e6;
-  border-color: #d3b26c;
-  color: #775414;
+  background: var(--ochre-tint);
+  border-color: var(--ochre-border);
+  color: var(--ochre-deep);
 }
 
 .rot-feuilles {
-  background: #f1f7ec;
-  border-color: #8eb286;
-  color: #254b2d;
+  background: var(--forest-tint);
+  border-color: var(--forest-border);
+  color: var(--forest-deep);
 }
 
 .rot-legum {

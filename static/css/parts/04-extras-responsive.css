@@ -595,8 +595,8 @@ figure.has-zoom-hint:hover .zoom-hint {
 }
 
 .crop-diff-badge.is-mid {
-  background: #fbf2de;
-  color: #8b6318;
+  background: var(--ochre-tint);
+  color: var(--ochre-deep);
 }
 
 .crop-mode {
@@ -1138,8 +1138,8 @@ figure.has-zoom-hint:hover .zoom-hint {
 }
 
 .toolbox-badge.badge-sos {
-  background: #faebe5;
-  color: #963a22;
+  background: var(--terracotta-tint);
+  color: var(--terracotta-deep);
 }
 
 /* ---------- Wave 2: SOS Potager Diagnostic Page ---------- */
@@ -1265,18 +1265,18 @@ figure.has-zoom-hint:hover .zoom-hint {
 }
 
 .diag-badge.kind-maladie {
-  background: #f9e8e3;
-  color: #8f341d;
+  background: var(--terracotta-tint);
+  color: var(--terracotta-deep);
 }
 
 .diag-badge.kind-ravageur {
-  background: #faefe2;
-  color: #844812;
+  background: var(--terracotta-tint);
+  color: var(--ochre-deep);
 }
 
 .diag-badge.kind-physiologique {
-  background: #f8f1dc;
-  color: #775612;
+  background: var(--ochre-tint);
+  color: var(--ochre-deep);
 }
 
 .diag-ch-link {
@@ -1354,8 +1354,8 @@ figure.has-zoom-hint:hover .zoom-hint {
 }
 
 .search-kind-badge.kind-diagnostic {
-  background: #faebe5;
-  color: #963a22;
+  background: var(--terracotta-tint);
+  color: var(--terracotta-deep);
 }
 
 /* ---------- Wave 2: Bed Calculator & JSON Backup in /carnet ---------- */

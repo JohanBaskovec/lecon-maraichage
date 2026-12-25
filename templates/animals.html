@@ -1,0 +1,188 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section crops-page animals-page" id="animals-root">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">Faune du potager &amp; élevage paysan • De l'auxiliaire à la micro-ferme</p>
+      <h1>Répertoire des {{ animals.len() }} animaux du potager &amp; de la micro-ferme</h1>
+      <p class="section-desc">
+        Basse-cour, ruminants, traction animale, pollinisateurs et faune sauvage alliée : tous les repères concrets (espace, habitat, alimentation, fumier ou service écologique, réglementation française) illustrés à l'aquarelle.
+      </p>
+    </header>
+
+    <section class="companion-matrix-card" id="animal-guide-card" aria-labelledby="animal-guide-title">
+      <div class="companion-matrix-head">
+        <div>
+          <p class="climate-kicker">Aide au choix • Adapter le vivant à son espace</p>
+          <h2 id="animal-guide-title">Quels animaux accueillir selon mon terrain ?</h2>
+          <p class="companion-matrix-sub">
+            Sélectionnez votre surface et votre objectif pour identifier les espèces adaptées, leurs synergies au potager et le cadre réglementaire correspondant.
+          </p>
+        </div>
+        <div class="choice-pills companion-presets" role="group" aria-label="Exemples de configurations de terrain">
+          <button type="button" class="pill-btn" data-animal-preset="balcon-petit,all">Balcon / petit jardin</button>
+          <button type="button" class="pill-btn" data-animal-preset="jardin,anti-limaces">Escouade anti-limaces</button>
+          <button type="button" class="pill-btn" data-animal-preset="balcon-petit,pollinisation">Pollinisation maximale</button>
+          <button type="button" class="pill-btn" data-animal-preset="jardin,production">Basse-cour &amp; œufs</button>
+          <button type="button" class="pill-btn" data-animal-preset="verger-terrain,fertilite">Verger &amp; fertilité</button>
+          <button type="button" class="pill-btn" data-animal-preset="microferme,all">Micro-ferme polyculture</button>
+        </div>
+      </div>
+
+      <div class="companion-selects animal-guide-selects">
+        <label class="lab-field">
+          <span>Mon terrain disponible</span>
+          <select id="animal-guide-scale" class="season-select">
+            <option value="balcon-petit">Balcon, terrasse ou petite cour (&lt; 50 m²)</option>
+            <option value="jardin" selected>Potager familial (80 à 500 m²)</option>
+            <option value="verger-terrain">Grand jardin ou verger (500 à 3 000 m²)</option>
+            <option value="microferme">Micro-ferme avec prairie (&gt; 0,8 ha)</option>
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Mon objectif prioritaire</span>
+          <select id="animal-guide-goal" class="season-select">
+            <option value="all" selected>Tous les rôles (vue globale)</option>
+            <option value="anti-limaces">Anti-limaces &amp; régulation des ravageurs</option>
+            <option value="pollinisation">Pollinisation des légumes &amp; fruitiers</option>
+            <option value="production">Œufs, lait, miel &amp; laine</option>
+            <option value="fertilite">Fumier, laine &amp; fertilité du sol</option>
+            <option value="tonte-traction">Tonte écologique &amp; traction animale</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="companion-output" id="animal-guide-output" aria-live="polite"></div>
+    </section>
+
+    <div class="crops-toolbar">
+      <label class="glossary-search-wrap">
+        <span class="sr-only">Rechercher un animal, un rôle ou une règle</span>
+        <input type="search" id="animals-search" class="glossary-search" placeholder="Chercher un animal, un ravageur, un fumier ou une règle (ex. limaces, poule, pucerons, EDE, laine, hérisson…)" autocomplete="off">
+      </label>
+
+      <div class="crops-filter-row">
+        <div class="choice-pills" role="group" aria-label="Filtrer par catégorie">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-animal-cat="all">Toutes catégories</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-cat="basse-cour">Basse-cour</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-cat="ferme">Ruminants &amp; traction</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-cat="pollinisateurs">Pollinisateurs</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-cat="auxiliaires">Auxiliaires du sol &amp; insectes</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-cat="faune-alliee">Faune sauvage alliée</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par mode d'accueil">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-animal-origin="all">Élevage &amp; sauvage</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-origin="sauvage">Faune sauvage (à accueillir)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-origin="elevage">Élevage domestique</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par terrain minimum">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-animal-scale="all">Tous terrains</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-scale="balcon-petit">Balcon / petit jardin</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-scale="jardin">Jardin ≥ 80 m²</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-scale="verger-terrain">Verger / terrain</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-scale="microferme">Micro-ferme</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par niveau d'engagement">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-animal-diff="all">Tous niveaux</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-diff="facile">Facile / Débutant</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-diff="intermediaire">Intermédiaire</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-diff="avance">Avancé (engagement)</button>
+        </div>
+      </div>
+
+      <p class="glossary-count" id="animals-count" aria-live="polite">{{ animals.len() }} fiches affichées</p>
+    </div>
+
+    <div class="crops-grid" id="animals-grid">
+      {% for a in animals %}
+      <article
+        class="crop-card animal-card"
+        id="animal-{{ a.slug }}"
+        data-animal-slug="{{ a.slug }}"
+        data-category="{{ a.category }}"
+        data-origin="{{ a.origin }}"
+        data-scale="{{ a.scale }}"
+        data-difficulty="{{ a.difficulty }}"
+        data-search="{{ a.name }} {{ a.latin_name }} {{ a.category_label }} {{ a.role_summary }} {{ a.diet }} {{ a.housing }} {{ a.manure_or_service }} {{ a.production }} {{ a.regulation }} {{ a.key_gesture }} {{ a.vigilance }} {{ a.garden_synergy }}"
+      >
+        {% if !a.image_url.is_empty() %}
+        <div class="crop-card-thumb">
+          <img src="{{ a.image_url }}" alt="Planche naturaliste : {{ a.name }}" loading="lazy" decoding="async">
+        </div>
+        {% endif %}
+        <header class="crop-card-head">
+          <div>
+            <div class="animal-pill-row">
+              <span class="crop-family-pill">{{ a.category_label }}</span>
+              <span class="animal-origin-pill {% if a.origin == "sauvage" %}is-wild{% else %}is-farm{% endif %}">
+                {% if a.origin == "sauvage" %}Faune sauvage{% else %}Élevage{% endif %}
+              </span>
+            </div>
+            <h2>{{ a.name }}</h2>
+            <p class="animal-latin"><em>{{ a.latin_name }}</em></p>
+          </div>
+          <span class="crop-diff-badge {% if a.difficulty == "facile" %}is-easy{% else if a.difficulty == "intermediaire" %}is-mid{% else %}is-adv{% endif %}">
+            {% if a.difficulty == "facile" %}Facile{% else if a.difficulty == "intermediaire" %}Intermédiaire{% else %}Avancé{% endif %}
+          </span>
+        </header>
+
+        <p class="crop-mode"><strong>Rôle au potager :</strong> {{ a.role_summary }}</p>
+
+        <div class="crop-calendar-strip" data-animal-cal="{{ a.slug }}" aria-label="Calendrier annuel d'activité, de pic et de repos">
+          <div class="crop-cal-legend">
+            <span><i class="cal-dot is-sow"></i> Présence / activité</span>
+            <span><i class="cal-dot is-harvest"></i> Pic (ponte, chasse, floraison)</span>
+            <span><i class="cal-dot is-rest"></i> Repos / hivernage</span>
+          </div>
+          <div class="crop-months-bar" data-animal-months-bar="{{ a.slug }}"></div>
+        </div>
+
+        <dl class="crop-specs">
+          <div><dt>Terrain min.</dt><dd>{{ a.scale_label }}</dd></div>
+          <div><dt>Vie sociale</dt><dd>{{ a.social_need }}</dd></div>
+          <div><dt>Espace requis</dt><dd>{{ a.space_need }}</dd></div>
+          <div><dt>Alimentation</dt><dd>{{ a.diet }}</dd></div>
+          <div><dt>Abri / habitat</dt><dd>{{ a.housing }}</dd></div>
+          <div><dt>Production</dt><dd>{{ a.production }}</dd></div>
+          <div class="spec-wide"><dt>Fumier ou service écologique</dt><dd>{{ a.manure_or_service }}</dd></div>
+        </dl>
+
+        <div class="crop-notes">
+          <p><strong>Geste clé :</strong> {{ a.key_gesture_html|safe }}</p>
+          <p><strong>Synergie potager :</strong> {{ a.garden_synergy_html|safe }}</p>
+          <p><strong>Vigilance &amp; santé :</strong> {{ a.vigilance_html|safe }}</p>
+          <p><strong>Réglementation :</strong> {{ a.regulation_html|safe }}</p>
+        </div>
+
+        <div class="crop-companions">
+          <div class="comp-ok">
+            <strong>Complémentaires :</strong> {% for item in a.companion_links %}{% if !loop.first %}, {% endif %}{% if !item.slug.is_empty() %}<a class="comp-link" href="#animal-{{ item.slug }}">{{ item.label }}</a>{% else %}{{ item.label }}{% endif %}{% endfor %}
+            {% if !a.companions_reason_html.is_empty() %}<span class="comp-why">{{ a.companions_reason_html|safe }}</span>{% endif %}
+          </div>
+          <div class="comp-no">
+            <strong>À éviter / dangers :</strong> {% for item in a.avoid %}{% if !loop.first %}, {% endif %}{{ item }}{% endfor %}
+            {% if !a.avoid_reason_html.is_empty() %}<span class="comp-why">{{ a.avoid_reason_html|safe }}</span>{% endif %}
+          </div>
+        </div>
+
+        <a class="glossary-link" href="/cours/{{ a.chapter_slug }}">Approfondir au Chapitre {{ a.chapter_number }} →</a>
+      </article>
+      {% endfor %}
+    </div>
+
+    <p class="empty-state" id="animals-empty" hidden>
+      Aucun animal ne correspond à ces filtres. Essayez « Toutes catégories » ou un terme plus court.
+    </p>
+
+    <script type="application/json" id="animals-data">{{ animals_json|safe }}</script>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_animals_js }}"></script>
+{% endblock %}

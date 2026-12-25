@@ -617,6 +617,12 @@ html[data-theme="dark"] .auth-tab.is-active {
   box-shadow: inset 0 0 0 1px var(--forest-border);
 }
 
+html[data-theme="dark"] .rot-legum {
+  background: #1f3334;
+  border-color: #3f6e6b;
+  color: #96deda;
+}
+
 @media (max-width: 960px) {
   .stats-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2809,17 +2815,17 @@ html[data-theme="dark"] .nav-dropdown-menu a[aria-current="page"] {
 
 .micro-pin.is-placed {
   border-color: var(--forest);
-  background: rgba(244, 250, 244, 0.96);
+  background: var(--forest-tint);
 }
 
 .micro-pin.is-correct {
   border-color: var(--forest);
-  background: #e4f2e6;
+  background: var(--forest-tint);
 }
 
 .micro-pin.is-wrong {
   border-color: var(--terracotta);
-  background: #fdeae5;
+  background: var(--terracotta-tint);
 }
 
 .micro-pin-badge {
@@ -3418,6 +3424,138 @@ html[data-theme="dark"] .atelier-plate-stage img,
 html[data-theme="dark"] .bac-crop-art img {
   mix-blend-mode: normal;
 }
+
+/* ---------- Animals Directory (/animaux) ---------- */
+
+.animal-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 0.25rem;
+}
+
+.animal-origin-pill {
+  display: inline-block;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.animal-origin-pill.is-wild {
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+  border: 1px solid var(--forest-border);
+}
+
+.animal-origin-pill.is-farm {
+  background: var(--ochre-tint);
+  color: var(--ochre-deep);
+  border: 1px solid var(--ochre-border);
+}
+
+.animal-latin {
+  margin: 0.1rem 0 0;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+.crop-diff-badge.is-adv {
+  background: var(--terracotta-tint);
+  color: var(--terracotta-deep);
+}
+
+.cal-dot.is-rest {
+  background: var(--ink-muted);
+  opacity: 0.65;
+}
+
+.animal-guide-selects {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 720px) {
+  .animal-guide-selects {
+    grid-template-columns: 1fr;
+  }
+}
+
+.animal-guide-result {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.animal-guide-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.animal-guide-advice {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--ink-soft);
+}
+
+.animal-guide-note {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--forest-deep);
+  font-weight: 600;
+}
+
+.animal-rec-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.animal-rec-label {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.animal-rec-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.animal-rec-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  background: var(--card);
+  color: var(--forest-deep);
+  border: 1px solid var(--forest-border);
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.animal-rec-chip:hover {
+  background: var(--forest-tint);
+  border-color: var(--forest);
+}
+
+.animal-card.is-hash-highlight {
+  box-shadow: 0 0 0 3px var(--forest-border), var(--shadow-hover);
+  border-color: var(--forest);
+}
+
+.search-kind-badge.kind-animal {
+  background: var(--ochre-tint);
+  color: var(--ochre-deep);
+}
+
 
 
 

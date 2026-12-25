@@ -172,6 +172,66 @@ pub struct CropEntry {
 }
 
 #[derive(Debug, Clone, Deserialize)]
+struct AnimalsManifest {
+    pub animals: Vec<AnimalEntry>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct AnimalEntry {
+    pub slug: String,
+    pub name: String,
+    pub latin_name: String,
+    pub category: String,
+    pub category_label: String,
+    pub origin: String,
+    pub difficulty: String,
+    pub scale: String,
+    pub scale_label: String,
+    #[serde(default)]
+    pub image: String,
+    #[serde(default)]
+    pub image_url: String,
+    pub active_months: Vec<u8>,
+    #[serde(default)]
+    pub peak_months: Vec<u8>,
+    #[serde(default)]
+    pub rest_months: Vec<u8>,
+    pub role_summary: String,
+    pub space_need: String,
+    pub social_need: String,
+    pub diet: String,
+    pub housing: String,
+    pub manure_or_service: String,
+    pub production: String,
+    pub regulation: String,
+    pub key_gesture: String,
+    pub vigilance: String,
+    pub garden_synergy: String,
+    pub companions: Vec<String>,
+    #[serde(default)]
+    pub companions_reason: String,
+    pub avoid: Vec<String>,
+    #[serde(default)]
+    pub avoid_reason: String,
+    pub chapter_slug: String,
+    pub chapter_number: String,
+    #[serde(skip)]
+    pub companion_links: Vec<CropLink>,
+    #[serde(skip)]
+    pub key_gesture_html: String,
+    #[serde(skip)]
+    pub vigilance_html: String,
+    #[serde(skip)]
+    pub garden_synergy_html: String,
+    #[serde(skip)]
+    pub regulation_html: String,
+    #[serde(skip)]
+    pub companions_reason_html: String,
+    #[serde(skip)]
+    pub avoid_reason_html: String,
+}
+
+#[derive(Debug, Clone, Deserialize)]
 struct DiagnosticsManifest {
     pub categories: Vec<DiagnosticCategory>,
     pub cases: Vec<DiagnosticCase>,
@@ -410,6 +470,7 @@ pub struct CourseCatalog {
     pub referenced_images: HashSet<String>,
     pub glossary: Vec<GlossaryEntry>,
     pub crops: Vec<CropEntry>,
+    pub animals: Vec<AnimalEntry>,
     pub climates: Vec<ClimateZone>,
     pub diagnostics_categories: Vec<DiagnosticCategory>,
     pub diagnostics_cases: Vec<DiagnosticCase>,
@@ -419,6 +480,7 @@ pub struct CourseCatalog {
     pub revision_bank_json: String,
     pub search_index_json: String,
     pub crops_json: String,
+    pub animals_json: String,
     pub climates_json: String,
     pub calendar_json: String,
     pub diagnostics_json: String,
@@ -455,6 +517,14 @@ impl CourseCatalog {
             .map_err(|e| format!("Erreur de parsing dans content/crops.toml: {e}"))?;
         let climates = crops_manifest.climates;
         let mut crops = crops_manifest.crops;
+
+        let raw_animals = CONTENT_DIR
+            .get_file("animals.toml")
+            .and_then(|f| f.contents_utf8())
+            .ok_or("content/animals.toml introuvable")?;
+        let animals_manifest: AnimalsManifest = toml::from_str(raw_animals)
+            .map_err(|e| format!("Erreur de parsing dans content/animals.toml: {e}"))?;
+        let mut animals = animals_manifest.animals;
 
         let raw_diagnostics = CONTENT_DIR
             .get_file("diagnostics.toml")
@@ -791,6 +861,61 @@ impl CourseCatalog {
                 annotate_inline_glossary(&escape_html(&c.avoid_reason), &c.chapter_slug, &glossary);
         }
 
+        let mut seen_animal_slugs = HashSet::new();
+        for a in &mut animals {
+            if !seen_animal_slugs.insert(a.slug.clone()) {
+                return Err(format!("Slug d'animal dupliqué : {}", a.slug));
+            }
+            if !valid_chapters.contains(&a.chapter_slug) {
+                return Err(format!(
+                    "Fiche animal '{}' pointe vers un chapitre invalide : {}",
+                    a.name, a.chapter_slug
+                ));
+            }
+            if !a.image.is_empty() {
+                let img_path = format!("img/{}", a.image);
+                if !asset_exists(&img_path) {
+                    return Err(format!(
+                        "Illustration introuvable pour l'animal '{}' : static/{img_path}",
+                        a.name
+                    ));
+                }
+                a.image_url = asset_url(&img_path);
+                referenced_images.insert(a.image.clone());
+            }
+        }
+
+        for a in &mut animals {
+            a.companion_links = a
+                .companions
+                .iter()
+                .map(|label| CropLink {
+                    label: label.clone(),
+                    slug: resolve_animal_slug(label, &seen_animal_slugs)
+                        .filter(|s| s != &a.slug)
+                        .unwrap_or_default(),
+                })
+                .collect();
+            a.key_gesture_html =
+                annotate_inline_glossary(&escape_html(&a.key_gesture), &a.chapter_slug, &glossary);
+            a.vigilance_html =
+                annotate_inline_glossary(&escape_html(&a.vigilance), &a.chapter_slug, &glossary);
+            a.garden_synergy_html = annotate_inline_glossary(
+                &escape_html(&a.garden_synergy),
+                &a.chapter_slug,
+                &glossary,
+            );
+            a.regulation_html =
+                annotate_inline_glossary(&escape_html(&a.regulation), &a.chapter_slug, &glossary);
+            a.companions_reason_html = annotate_inline_glossary(
+                &escape_html(&a.companions_reason),
+                &a.chapter_slug,
+                &glossary,
+            );
+            a.avoid_reason_html =
+                annotate_inline_glossary(&escape_html(&a.avoid_reason), &a.chapter_slug, &glossary);
+        }
+
         let mut seen_diag_cats = HashSet::new();
         for cat in &diagnostics_categories {
             if !seen_diag_cats.insert(cat.id.as_str()) {
@@ -1019,6 +1144,16 @@ impl CourseCatalog {
                 "keywords": format!("{} {} {} {} {} {}", c.family, c.companions.join(" "), c.companions_reason, c.avoid_reason, c.main_issue, c.storage_tip),
             }));
         }
+        for a in &animals {
+            search_items.push(serde_json::json!({
+                "kind": "animal",
+                "badge": format!("Animal · {}", a.category_label),
+                "title": a.name,
+                "snippet": format!("{} — {}", a.scale_label, a.role_summary),
+                "url": format!("/animaux#animal-{}", a.slug),
+                "keywords": format!("{} {} {} {} {} {} {}", a.latin_name, a.category_label, a.origin, a.manure_or_service, a.production, a.regulation, a.vigilance),
+            }));
+        }
         for s in &sheets {
             search_items.push(serde_json::json!({
                 "kind": "fiche",
@@ -1106,6 +1241,7 @@ impl CourseCatalog {
             "/ce-mois".into(),
             "/ateliers".into(),
             "/legumes".into(),
+            "/animaux".into(),
             "/diagnostic".into(),
             "/glossaire".into(),
             "/fiches".into(),
@@ -1123,6 +1259,7 @@ impl CourseCatalog {
             asset_url("js/widget-common.js"),
             asset_url("js/page-ateliers.js"),
             asset_url("js/page-crops.js"),
+            asset_url("js/page-animals.js"),
             asset_url("js/page-diagnostic.js"),
             asset_url("js/page-sheets.js"),
             asset_url("js/page-agenda.js"),
@@ -1149,6 +1286,9 @@ impl CourseCatalog {
             serde_json::to_string(&search_items).unwrap_or_else(|_| "[]".into());
         let crops_json =
             escape_json_for_script(&serde_json::to_string(&crops).unwrap_or_else(|_| "[]".into()));
+        let animals_json = escape_json_for_script(
+            &serde_json::to_string(&animals).unwrap_or_else(|_| "[]".into()),
+        );
         let climates_json = escape_json_for_script(
             &serde_json::to_string(&climates).unwrap_or_else(|_| "[]".into()),
         );
@@ -1170,6 +1310,7 @@ impl CourseCatalog {
             referenced_images,
             glossary,
             crops,
+            animals,
             climates,
             diagnostics_categories,
             diagnostics_cases,
@@ -1179,6 +1320,7 @@ impl CourseCatalog {
             revision_bank_json,
             search_index_json,
             crops_json,
+            animals_json,
             climates_json,
             calendar_json,
             diagnostics_json,
@@ -1824,6 +1966,46 @@ fn resolve_crop_slug(label: &str, valid_slugs: &HashSet<String>) -> Option<Strin
         "courgettes" => "courgette",
         "concombres" => "concombre",
         "aubergines" => "aubergine",
+        _ => "",
+    };
+    if !mapped.is_empty() && valid_slugs.contains(mapped) {
+        return Some(mapped.to_string());
+    }
+    None
+}
+
+fn resolve_animal_slug(label: &str, valid_slugs: &HashSet<String>) -> Option<String> {
+    let key = slugify(label);
+    if valid_slugs.contains(&key) {
+        return Some(key);
+    }
+    let mapped = match key.as_str() {
+        "poule-pondeuse-rustique" | "poule" | "poules" => "poule-pondeuse",
+        "canard-coureur" | "canards-coureurs" => "canard-coureur-indien",
+        "oie" | "oies" | "oie-fermiere-desherbeuse" => "oie-fermiere",
+        "caille" | "cailles" | "caille-du-japon" => "caille-japon",
+        "lapin" | "lapins" => "lapin-fermier",
+        "pigeon" | "pigeons" | "pigeon-de-colombier" => "pigeon-fermier",
+        "chevre" | "chevres" => "chevre-laitiere",
+        "brebis" | "mouton" | "brebis-mouton-rustique" => "brebis-mouton",
+        "vache" | "vache-laitiere-rustique" => "vache-laitiere",
+        "ane" | "anes" => "ane-maraicher",
+        "cheval" | "chevaux" => "cheval-de-trait",
+        "abeille" | "abeilles" => "abeille-domestique",
+        "osmie" | "osmies" => "osmie-rousse",
+        "bourdon" | "bourdons" => "bourdon-terrestre",
+        "ver-de-terre" | "vers-de-terre" | "lombric" | "ver-de-terre-anecique" => {
+            "ver-de-terre-anecique"
+        }
+        "coccinelle-a-sept-points" | "coccinelles" => "coccinelle",
+        "syrphe-ceinture" | "syrphes" => "syrphe",
+        "chrysope-verte" | "chrysopes" => "chrysope",
+        "carabe" | "carabes" => "carabe-dore",
+        "perce-oreilles" | "forficule" => "perce-oreille",
+        "herisson-d-europe" | "herissons" => "herisson",
+        "crapaud" | "crapauds" | "grenouille" => "crapaud-commun",
+        "mesange-charbonniere" | "mesanges" => "mesange",
+        "chauve-souris-pipistrelle" | "chauve-souris" | "pipistrelle-commune" => "pipistrelle",
         _ => "",
     };
     if !mapped.is_empty() && valid_slugs.contains(mapped) {

@@ -683,6 +683,26 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(crops_html.contains("/static/img/legume-patate-douce.webp?v="));
     assert!(crops_html.contains("data-climate-select=\"mediterraneen\""));
 
+    // Animals directory (/animaux) with 24 species, Delachaux watercolor portraits & cohabitation links
+    let res = app
+        .clone()
+        .oneshot(Request::get("/animaux").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let animals_html = body_text(res).await;
+    assert!(animals_html.contains("id=\"animals-root\""));
+    assert!(animals_html.contains("id=\"animal-poule-pondeuse\""));
+    assert!(animals_html.contains("/static/img/animal-poule-pondeuse.webp?v="));
+    assert!(animals_html.contains("id=\"animal-canard-coureur-indien\""));
+    assert!(animals_html.contains("id=\"animal-herisson\""));
+    assert!(animals_html.contains("/static/img/animal-herisson.webp?v="));
+    assert!(animals_html.contains("id=\"animal-abeille-domestique\""));
+    assert!(animals_html.contains("id=\"animal-cheval-de-trait\""));
+    assert!(animals_html.contains("href=\"#animal-canard-coureur-indien\""));
+    assert!(animals_html.contains("id=\"animals-data\""));
+    assert!(!animals_html.contains("onclick="));
+
     // SOS Potager diagnostic page (/diagnostic) with 40 cases & fingerprinted thumbnails
     let res = app
         .clone()
@@ -759,6 +779,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(sm_xml.contains("/bases-sciences"));
     assert!(sm_xml.contains("/examen"));
     assert!(sm_xml.contains("/legumes"));
+    assert!(sm_xml.contains("/animaux"));
     assert!(sm_xml.contains("/diagnostic"));
 
     let search = app
@@ -777,6 +798,10 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(
         search_arr.iter().any(|x| x["kind"] == "diagnostic"),
         "search index should contain diagnostic entries"
+    );
+    assert!(
+        search_arr.iter().any(|x| x["kind"] == "animal"),
+        "search index should contain animal entries"
     );
 
     let manifest = app
@@ -1034,9 +1059,39 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (370 total) is served AND referenced by the course (zero orphans)
+    // Every animal entry (24 total) has valid portrait, active months, regulation, and resolved cohabitation links
+    assert_eq!(catalog.animals.len(), 24, "expected 24 animals in catalog");
+    for animal in &catalog.animals {
+        assert!(
+            !animal.image_url.is_empty(),
+            "missing portrait on animal '{}'",
+            animal.slug
+        );
+        assert!(
+            !animal.active_months.is_empty(),
+            "missing active_months on animal '{}'",
+            animal.slug
+        );
+        assert!(
+            !animal.regulation.trim().is_empty(),
+            "missing regulation on animal '{}'",
+            animal.slug
+        );
+        assert!(
+            !animal.companions_reason.trim().is_empty(),
+            "missing companions_reason on animal '{}'",
+            animal.slug
+        );
+        assert!(
+            !animal.avoid_reason.trim().is_empty(),
+            "missing avoid_reason on animal '{}'",
+            animal.slug
+        );
+    }
+
+    // Every embedded WebP illustration (390 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 370, "expected 370 botanical WebP plates");
+    assert_eq!(all_webps.len(), 390, "expected 390 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
