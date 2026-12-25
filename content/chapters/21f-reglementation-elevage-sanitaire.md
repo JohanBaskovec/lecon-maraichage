@@ -1,0 +1,52 @@
+Autant cultiver des radis et des tomates chez soi ne demande aucune autorisation administrative, autant **accueillir des animaux — et plus encore vendre des œufs, du lait, du fromage, de la viande ou du miel — obéit en France à une réglementation sanitaire, d'identification et de bien-être animal très précise**. La méconnaître expose à des amendes, des conflits de voisinage ou des risques d'intoxication alimentaire graves (*Salmonella*, *Listeria*, *E. coli*). Voici le guide clair, concret et honnête pour être 100 % en règle.
+
+{{figure:reglementation-elevage-declarations.webp|Planche 1 — Les quatre grandes démarches d'identification et de déclaration obligatoires en France dès le premier animal : NAPI pour les abeilles, biosécurité/mairie pour les volailles, EDE pour ruminants et porcs, SIRE pour les équidés.|Planche de référence présentant en quatre colonnes les obligations françaises pour abeilles, volailles, ruminants/porcs et équidés}}
+
+## 1. Déclarations & identification obligatoires (même pour 1 seul animal !)
+
+Contrairement à une croyance très répandue, plusieurs obligations légales s'appliquent **dès le tout premier animal, même en pur loisir familial sans aucune vente** :
+
+| Espèce | Obligation dès le 1ᵉʳ animal | Organisme & démarche | Points de vigilance légaux |
+| --- | --- | --- | --- |
+| **Abeilles** | **Oui, dès la 1ʳᵉ ruche** | Déclaration annuelle obligatoire en ligne entre le **1ᵉʳ septembre et le 31 décembre** (attribution d'un **numéro NAPI**). | Respecter les **distances préfectorales** aux propriétés voisines et voies publiques — sauf si un **mur, palissade ou haie continue ≥ 2 m** entoure les ruches (Art. L211-7 Code rural). |
+| **Volailles (poules, canards, oies)** | **Recensement & biosécurité** | Basse-cour familiale (**≤ 50 volailles** pour autoconsommation) : déclaration en mairie en cas d'épizootie et respect strict des arrêtés **influenza aviaire (grippe aviaire)** : mise à l'abri / filets en période de risque élevé ! | Au-delà de **50 volailles** ou en cas de vente : statut d'élevage commercial (enregistrement **DDPP**, registre d'élevage, prophylaxie *Salmonella*). |
+| **Ovins, caprins, bovins, porcs** | **Oui, dès le 1ᵉʳ animal** | Déclaration de détenteur auprès de l'**EDE** (Établissement Départemental de l'Élevage, Chambre d'agriculture) → numéro de cheptel, **boucles auriculaires d'identification** obligatoires et **registre d'élevage**. | Désignation obligatoire d'un **vétérinaire sanitaire**, prophylaxies obligatoires (brucellose, tuberculose, etc.) et suivi des mouvements d'animaux. |
+| **Équidés (âne, cheval, poney)** | **Oui, dès le 1ᵉʳ animal** | **Puce électronique + livret SIRE** (IFCE) + **déclaration de lieu de détention** auprès de l'IFCE + registre d'élevage et vétérinaire sanitaire (dès 3 équidés). | Assurance responsabilité civile spécifique couvrant les dommages en cas de divagation sur la voie publique. |
+
+## 2. Autoconsommation vs vente directe : les règles strictes par produit
+
+C'est ici que se concentrent les plus grosses erreurs : **ce qui est toléré pour votre propre table familiale est souvent strictement interdit à la vente (ou même au don à des tiers dans un cadre commercial)** !
+
+{{figure:circuits-sanitaires-oeufs-lait-viande-miel.webp|Planche 2 — Synthèse sanitaire des quatre grandes filières animales en France : œufs, lait cru et fromages, viande et abattage, miel et miellerie, en distinguant autoconsommation familiale et vente directe.|Planche didactique comparant les exigences sanitaires pour les œufs, le lait cru, la viande et le miel entre autoconsommation et vente directe}}
+
+### Œufs
+- **Autoconsommation** : libre. **Ne lavez jamais les œufs à l'eau !** Le lavage détruit la cuticule naturelle invisible qui bouche les pores de la coquille et permet aux bactéries (*Salmonella*) de pénétrer à l'intérieur. Essuyez simplement à sec si besoin.
+- **Vente directe** : jusqu'à **250 poules pondeuses**, un producteur déclaré peut vendre directement ses œufs à la ferme ou sur un marché local (sans passer par un centre d'emballage agréé) avec mentions obligatoires (nom/adresse, date de ponte ou DCR à 28 jours, conservation au frais après achat). Au-delà de 250 poules ou pour vendre à un magasin/restaurant, un **centre d'emballage d'œufs agréé** et un marquage du code producteur sur chaque coquille sont obligatoires.
+
+### Viande & abattage
+- **Volailles et lapins** : l'abattage à la maison est autorisé **uniquement pour votre consommation familiale stricte** (avec **étourdissement préalable obligatoire** pour respecter le bien-être animal ; toute souffrance inutile est un délit). Pour **vendre** ne serait-ce qu'un seul poulet ou lapin, il faut passer par un **abattoir agréé** ou une **salle d'abattage agréée à la ferme (EANA)** réservée aux producteurs (< 25 000 équivalents-poulets/an).
+- **Ruminants (agneaux, chevreaux, veaux, bovins) et porcs** : **passage obligatoire en abattoir agréé** pour toute commercialisation (et l'abattage familial hors abattoir est strictement interdit pour les bovins et fortement encadré/interdit sans respect des règles sanitaires pour les autres espèces — en pratique, l'abattoir agréé garantit la sécurité sanitaire, la traçabilité et l'inspection vétérinaire ante et post-mortem).
+
+### Lait cru & fromages fermiers
+- **Autoconsommation** : libre (hygiène rigoureuse et refroidissement rapide sous 4 °C indispensables, prudence pour femmes enceintes, jeunes enfants et personnes fragiles face à *Listeria* et *E. coli* STEC).
+- **Vente directe** : exige une **déclaration DDPP** (voire agrément sanitaire selon les débouchés), une **fromagerie / laiterie dédiée** répondant au **Paquet Hygiène européen (CE 852/2004 & 853/2004)** (sols/murs lessivables, marche en avant, eau potable, maîtrise du froid), un **Plan de Maîtrise Sanitaire (PMS)** et des **autocontrôles microbiologiques réguliers en laboratoire** (*Listeria monocytogenes*, *Salmonella*, *Staphylococcus aureus*, *E. coli*).
+
+### Miel & produits de la ruche
+- **Autoconsommation** : libre (avec déclaration NAPI annuelle).
+- **Vente (même quelques pots)** : demande un **numéro SIRET** (immatriculation agricole / micro-BA), un local d'extraction propre (miellerie conforme hygiène), un **étiquetage légal complet** (dénomination « Miel », poids net, DDM, numéro de lot, nom et adresse du producteur, pays d'origine « France ») et un cahier de miellerie.
+
+## 3. Fumiers, voisinage, PLU et bien-être animal
+
+- **Fumiers & cours d'eau (RSD — Règlement Sanitaire Départemental)** : ne stockez jamais un tas de fumier frais sur un terrain en pente vers un ruisseau ou un puits ! Les règles départementales imposent généralement une **distance minimale de 35 m des cours d'eau, sources et puits** (et des distances aux habitations voisines, souvent 15 à 50 m selon la taille de l'élevage) ainsi qu'un stockage sur aire étanche ou bâché en cas de pluie prolongée pour éviter le lessivage des nitrates.
+- **Urbanisme & voisinage** : avant d'acheter un coq ou deux chèvres en zone pavillonnaire, consultez toujours le **PLU (Plan Local d'Urbanisme)** de votre commune et votre **règlement de lotissement ou de copropriété**. Le chant matinal d'un coq ou des odeurs de fumier mal gérées peuvent constituer un trouble anormal de voisinage (même si la loi française protège mieux le « patrimoine sensoriel des campagnes » en zone rurale agricole).
+- **Bien-être animal (obligation légale et morale)** : le Code rural reconnaît l'animal comme un **être vivant doué de sensibilité**. Tout détenteur a l'obligation légale de fournir : eau propre permanente, nourriture adaptée en quantité suffisante, abri sec contre pluie/vent/canicule, soins vétérinaires en cas de maladie ou blessure, espace suffisant et **vie en groupe pour les espèces grégaires** (poules, canards, brebis, chèvres, chevaux, ânes).
+
+:::attention Important : vérifiez toujours les arrêtés locaux !
+La réglementation évolue régulièrement (arrêtés préfectoraux sur les distances de ruches, zones de risque grippe aviaire, dérogations locales, fiscalité micro-BA). Avant tout projet impliquant de la vente ou des ruminants/équidés, contactez votre **Chambre d'agriculture (EDE)**, la **DDPP** de votre département ou le **GDS** (Groupement de Défense Sanitaire) : ils accompagnent gratuitement ou à faible coût les petits porteurs de projet.
+:::
+
+## Atelier pratique : assistant réglementaire & projet animalier
+
+Cochez les espèces que vous envisagez, votre cadre (autoconsommation vs vente directe) et votre environnement (bourg/lotissement vs campagne) pour générer votre checklist réglementaire et sanitaire personnalisée :
+
+{{widget:atelier-reglementation-animaux|Assistant réglementaire & sanitaire : démarches obligatoires par espèce et produit}}

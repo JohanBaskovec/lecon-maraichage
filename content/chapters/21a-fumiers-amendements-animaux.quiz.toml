@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 21.1 — Fumiers, laine & amendements animaux"
+intro = "Cinq questions pour distinguer les six fumiers, valoriser la laine brute et déjouer les pièges sanitaires et chimiques."
+
+[[questions]]
+id = "fum-q1"
+kind = "choice"
+image = "fumiers-comparaison-six-especes.webp"
+prompt = "Quel fumier est considéré comme un « fumier froid » pouvant être déposé directement en surface autour des cultures sans risque de brûler les racines ?"
+options = [
+  "Les fientes de poules fraîches",
+  "Le fumier de lapin (granulés secs)",
+  "Le lisier de porc frais",
+  "Le fumier de mouton non composté"
+]
+correct_index = 1
+explanation = "Le fumier de lapin est un fumier froid, sec et équilibré qui ne brûle pas les racines. À l'inverse, les fientes de volailles sont ultra-concentrées en ammoniaque et doivent impérativement être compostées avec du carbone pendant au moins 6 mois."
+
+[[questions]]
+id = "fum-q2"
+kind = "choice"
+image = "compostage-fumier-securite-sanitaire.webp"
+prompt = "Quel bio-essai rapide de 10 jours permet de détecter la présence d'herbicides persistants (aminopyralide, clopyralide) dans un fumier ou un foin d'origine inconnue ?"
+options = [
+  "Tremper du papier pH dans un verre d'eau contenant le fumier",
+  "Semer des graines de haricot ou de petit pois dans un mélange 50/50 terre + fumier et comparer à un godet témoin",
+  "Vérifier si le tas fume encore au bout de 48 heures",
+  "Semer du gazon (ray-grass) qui est la plante la plus sensible aux désherbants sélectifs"
+]
+correct_index = 1
+explanation = "Les Fabacées (haricot, petit pois) et Solanacées sont ultra-sensibles à l'aminopyralide (feuilles tordues en griffe), tandis que les graminées (gazon) y sont insensibles !"
+
+[[questions]]
+id = "fum-q3"
+kind = "choice"
+prompt = "Quel est le principal risque lié à un fumier issu d'animaux récemment vermifugés chimiquement (ex. ivermectine) ?"
+options = [
+  "Il devient trop acide et bloque uniquement le fer dans le sol.",
+  "Les molécules antiparasitaires excrétées tuent les bousiers, collemboles et vers de terre utiles du sol.",
+  "Il empêche les graines de carottes de lever pendant dix ans.",
+  "Il provoque une montée en graines immédiate des tomates."
+]
+correct_index = 1
+explanation = "Les lactones macrocycliques comme l'ivermectine persistent 2 à 4 semaines dans les crottins et déciment les insectes coprophages et la faune du sol : demandez toujours la date du dernier vermifuge à l'éleveur."
+
+[[questions]]
+id = "fum-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : La laine de mouton brute (non lavée) posée en paillage retient jusqu'à 3 fois son poids en eau, gêne les limaces et libère lentement 10 à 12 % d'azote en se décomposant."
+answer = true
+explanation = "Vrai ! La laine brute est un paillage multifonction remarquable au pied des tomates, courges et jeunes fruitiers, tout en valorisant une ressource locale souvent sous-utilisée."
+
+[[questions]]
+id = "fum-q5"
+kind = "order"
+prompt = "Classez ces quatre matières animales de la moins concentrée en azote rapide (la plus douce) vers la plus concentrée / brûlante si utilisée fraîche :"
+steps = [
+  "Laine de mouton brute en paillage (libération lente sur 1–2 ans)",
+  "Fumier bovin composté (humifère et doux)",
+  "Fumier de mouton ou de cheval frais (chaud)",
+  "Fientes de volailles fraîches (très concentrées en ammoniaque et phosphore)"
+]
+explanation = "La laine libère son azote très progressivement ; le fumier bovin composté est doux et humifère ; cheval et mouton frais fermentent fort ; les fientes fraîches de volailles brûlent immédiatement les racines si elles ne sont pas compostées."

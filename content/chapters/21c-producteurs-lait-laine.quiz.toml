@@ -1,0 +1,61 @@
+title = "Contrôle du chapitre 21.3 — Producteurs de lait, laine & éco-pâturage"
+intro = "Cinq questions sur les besoins réels des chèvres, brebis et vaches rustiques, le pâturage tournant et la valorisation du lait et de la laine."
+
+[[questions]]
+id = "rum-q1"
+kind = "choice"
+image = "ruminants-lait-laine-ecopaturage.webp"
+prompt = "Pourquoi est-il indispensable d'installer des corsets grillagés rigides autour des jeunes arbres fruitiers si l'on accueille des chèvres en verger-potager ?"
+options = [
+  "Parce que les chèvres adorent les écorces, bourgeons et jeunes rameaux et peuvent écorcer et tuer un fruitier en quelques minutes",
+  "Parce que les chèvres creusent des terriers sous les racines des pommiers",
+  "Uniquement pour les empêcher de manger les pommes tombées au sol",
+  "Uniquement parce que le fumier de chèvre brûle les troncs"
+]
+correct_index = 0
+explanation = "La chèvre est une brouteuse de ligneux très agile qui se dresse sur ses pattes arrière pour ronger écorces et branches : sans protection rigide solidement tuteurée, aucun jeune arbre ne survit."
+
+[[questions]]
+id = "rum-q2"
+kind = "choice"
+image = "paturage-tournant-laine-lait.webp"
+prompt = "Quel est le double bénéfice agronomique et sanitaire du pâturage tournant dynamique (4 à 8 paddocks avec 25–40 jours de repos) ?"
+options = [
+  "Il supprime totalement le besoin de foin en hiver et de clôtures électriques.",
+  "Il laisse l'herbe reconstituer ses réserves racinaires tout en brisant le cycle des parasites internes (strongles) entre deux passages.",
+  "Il permet de garder une seule brebis isolée sans stress sur 200 m².",
+  "Il dispense de la tonte annuelle des moutons au printemps."
+]
+correct_index = 1
+explanation = "En faisant pâturer brièvement (3–5 jours) puis en laissant reposer la parcelle 25–40 jours, on évite le surpâturage et on réduit fortement la réinfestation par les larves de strongles."
+
+[[questions]]
+id = "rum-q3"
+kind = "choice"
+prompt = "Concernant la production de lait à la ferme (chèvre, brebis ou vache), quelle réalité biologique faut-il impérativement anticiper ?"
+options = [
+  "Une chèvre adulte produit spontanément du lait toute sa vie sans jamais mettre bas.",
+  "La lactation est déclenchée par une mise bas : il faut donc gérer la reproduction et le devenir des jeunes (chevreaux, agneaux, veaux), ainsi que l'astreinte de la traite quotidienne.",
+  "On peut arrêter de traire une semaine pendant les vacances puis reprendre normalement.",
+  "Le lait de brebis est deux fois plus pauvre en matière grasse que le lait de vache."
+]
+correct_index = 1
+explanation = "Pas de mise bas, pas de lait ! Et une fois la lactation lancée, la traite est une astreinte quotidienne incontournable (interrompre brutalement provoque des mammites douloureuses)."
+
+[[questions]]
+id = "rum-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : La tonte annuelle des moutons au printemps (mai-juin) est indispensable à leur bien-être pour éviter les coups de chaleur et les myiases (larves de mouches sous une toison souillée)."
+answer = true
+explanation = "Vrai ! La tonte n'est pas seulement destinée à récolter la laine : elle protège vitalement les brebis des fortes chaleurs estivales et des infections cutanées par les myiases."
+
+[[questions]]
+id = "rum-q5"
+kind = "order"
+prompt = "Classez ces trois ruminants laitiers du moins exigeant en surface de prairie jusqu'au plus exigeant (en autonomie fourragère) :"
+steps = [
+  "Brebis laitière ou à laine (environ 1 000–1 500 m² par bête, toujours en groupe de 2–3 minimum)",
+  "Chèvre laitière (environ 1 000–2 000 m² + ligneux et clôtures renforcées, minimum 2)",
+  "Vache laitière rustique (1 à 1,5 hectare par bête + 3 à 4 tonnes de foin par hiver)"
+]
+explanation = "Une vache représente 1 UGB (1 à 1,5 ha), soit l'équivalent d'environ 6 à 7 brebis ou chèvres (0,15 UGB chacune) : la vache est rarement réaliste sous 2 hectares."

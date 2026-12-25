@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 21.2 — Basse-cour au potager : poules, canards & lapins"
+intro = "Cinq questions pour intégrer poules, canards coureurs et lapins sans ruiner vos planches ni sous-estimer leurs besoins."
+
+[[questions]]
+id = "bc-q1"
+kind = "choice"
+image = "basse-cour-tracteur-poules-canards.webp"
+prompt = "À quel moment faut-il placer un tracteur à poules mobile sur une planche potagère ?"
+options = [
+  "Juste après avoir semé des carottes pour plomber le sillon",
+  "En fin de culture (après la récolte) pour nettoyer résidus, larves et graines avant la suite",
+  "Au milieu de l'été directement sur les laitues et radis pour désherber entre les rangs",
+  "Uniquement en plein gel quand le sol est complètement figé"
+]
+correct_index = 1
+explanation = "Les poules grattent vigoureusement et détruisent semis, paillis et jeunes plants : le tracteur à poules s'utilise exclusivement sur une planche en fin de cycle, avant occultation ou repos."
+
+[[questions]]
+id = "bc-q2"
+kind = "choice"
+prompt = "Quel besoin vital spécifique faut-il impérativement assurer aux canards coureurs indiens qui chassent les limaces au jardin ?"
+options = [
+  "Un perchoir à 1,50 m de hauteur dans un arbre",
+  "Un point d'eau suffisamment profond (15–20 cm) renouvelé chaque jour pour qu'ils puissent immerger toute leur tête et rincer leurs narines",
+  "Un bain de cendre sèche quotidien à la place de l'eau",
+  "Une alimentation exclusivement composée de pain trempé"
+]
+correct_index = 1
+explanation = "Les canards doivent plonger la tête entière dans l'eau pour évacuer le mucus épais des limaces qui sinon obstrue leurs narines. Posez le bac sur caillebotis drainant pour limiter la boue."
+
+[[questions]]
+id = "bc-q3"
+kind = "choice"
+image = "poulailler-bioclimatique-hygiene.webp"
+prompt = "Quelle combinaison protège réellement un poulailler des maladies respiratoires ET des renards ?"
+options = [
+  "Un poulailler totalement hermétique sans aération + un simple grillage hexagonal souple posé au sol",
+  "Une ventilation haute sans courant d'air sur les perchoirs + du grillage soudé rigide enterré sur 40 cm (ou jupe au sol) + fermeture nocturne",
+  "Un chauffage électrique permanent à 20 °C et une trappe laissée ouverte la nuit",
+  "Un poulailler en tôle nue sans litière afin d'empêcher les poux rouges"
+]
+correct_index = 1
+explanation = "Les poules résistent très bien au froid sec mais souffrent vite de l'humidité/ammoniac (d'où la ventilation haute). Face aux renards, seul un grillage soudé enterré (ou en jupe au sol) et la fermeture de nuit assurent la sécurité."
+
+[[questions]]
+id = "bc-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Les épluchures de cuisine et fanes du potager suffisent à elles seules à nourrir équilibrément des poules pondeuses toute l'année sans aucun achat de grain."
+answer = false
+explanation = "Faux ! Les épluchures sont un complément utile (en évitant pomme de terre verte/crue, avocat, sel), mais une pondeuse a besoin chaque jour de 110–130 g d'aliment équilibré riche en céréales, protéines et calcium (coquilles d'huîtres)."
+
+[[questions]]
+id = "bc-q5"
+kind = "order"
+prompt = "Classez ces quatre espèces de basse-cour de la plus destructive pour un paillage de potager en culture active jusqu'à la plus herbivore / douce :"
+steps = [
+  "Poules pondeuses en liberté (grattent profondément paillis et semis)",
+  "Oies sur petite planche (tassent et broutent massivement)",
+  "Canards coureurs indiens (ne grattent pas les paillis, mais grignotent les très jeunes pousses)",
+  "Lapin en clapier mobile sur l'allée enherbée (100 % herbivore, fumier froid direct)"
+]
+explanation = "Les poules grattent intensément ; les canards respectent le paillage grâce à leurs pattes palmées (tout en ciblant les limaces) ; le lapin en clapier mobile reste confiné sur l'herbe sans toucher aux légumes."

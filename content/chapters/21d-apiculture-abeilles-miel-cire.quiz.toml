@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 21.4 — Abeilles, miel, cire & pollinisateurs"
+intro = "Cinq questions sur l'équilibre entre abeilles domestiques et sauvages, les produits de la ruche et la santé des colonies."
+
+[[questions]]
+id = "api-q1"
+kind = "choice"
+image = "apiculture-ruche-produits-potager.webp"
+prompt = "Pourquoi installer de nombreuses ruches d'abeilles domestiques en ville ou en zone déjà dense n'aide-t-il pas forcément à « sauver les abeilles » ?"
+options = [
+  "Parce que les abeilles domestiques ne pollinisent aucune plante potagère.",
+  "Parce qu'une surdensité de colonies domestiques entre en compétition alimentaire directe avec les ~1 000 espèces d'abeilles sauvages solitaires et bourdons locaux.",
+  "Parce que le miel urbain est systématiquement toxique pour les humains.",
+  "Parce que les abeilles domestiques refusent de butiner les fleurs de courgettes et de fraisiers."
+]
+correct_index = 1
+explanation = "La priorité écologique pour tous les pollinisateurs est de planter des fleurs mellifères 9 mois sur 12 et de préserver les habitats des abeilles sauvages solitaires — en limitant la densité de ruches domestiques."
+
+[[questions]]
+id = "api-q2"
+kind = "choice"
+prompt = "Quel usage pratique direct la cire d'abeille récoltée sur les opercules offre-t-elle dans l'atelier du maraîcher ?"
+options = [
+  "Remplacer totalement le compost sur les planches de carottes",
+  "Fabriquer un baume naturel imperméabilisant (avec huile) pour les manches et lames d'outils, ainsi qu'un mastic de greffage",
+  "Acidifier un sol calcaire en la diluant dans l'arrosoir",
+  "Éliminer définitivement les limaces autour des laitues"
+]
+correct_index = 1
+explanation = "Fondue doucement avec une huile végétale, la cire d'abeille forme un baume hydrofuge excellent pour protéger l'acier contre la rouille, nourrir le bois de frêne et protéger les greffes."
+
+[[questions]]
+id = "api-q3"
+kind = "choice"
+image = "sante-ruche-varroa-implantation.webp"
+prompt = "Quel parasite est présent dans la quasi-totalité des ruches en France et impose un suivi ainsi qu'un traitement bio adapté (thymol / acide oxalique) pour éviter la mort de la colonie ?"
+options = [
+  "L'altise du chou",
+  "L'acarien Varroa destructor",
+  "La piéride du chou",
+  "Le doryphore"
+]
+correct_index = 1
+explanation = "Varroa destructor affaiblit les abeilles et transmet des virus mortels : sans comptage ni traitement bio raisonné en fin d'été et en hiver, une colonie finit presque toujours par s'effondrer."
+
+[[questions]]
+id = "api-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Placer une haie ou une palissade continue d'au moins 2 m de hauteur devant une ruche oblige les abeilles à prendre immédiatement de la hauteur, limitant les nuisances pour le voisinage."
+answer = true
+explanation = "Vrai ! Une barrière continue ≥ 2 m relève la trajectoire de vol au-dessus des passants et lève d'ailleurs les contraintes de distance préfectorales dans le cadre de l'article L211-7 du Code rural."
+
+[[questions]]
+id = "api-q5"
+kind = "order"
+prompt = "Ordonnez ces quatre étapes indispensables pour démarrer sereinement l'apiculture familiale :"
+steps = [
+  "Suivre une formation pratique en rucher-école ou auprès d'un apiculteur parrain",
+  "Aménager la flore mellifère 9 mois, la haie de 2 m et l'abreuvoir à galets",
+  "Installer 1 à 2 ruches et effectuer sa déclaration annuelle NAPI obligatoire",
+  "Suivre la pression Varroa et récolter uniquement le surplus operculé dans la hausse"
+]
+explanation = "On se forme d'abord, on prépare l'environnement et le voisinage, on déclare obligatoirement son rucher (NAPI), puis on assure le suivi sanitaire Varroa avant toute récolte mesurée dans la hausse."

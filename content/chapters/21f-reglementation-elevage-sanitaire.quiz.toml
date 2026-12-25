@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 21.6 — Réglementation, sanitaire & bien-être animal"
+intro = "Cinq questions essentielles sur les déclarations obligatoires en France, les règles de vente (œufs, lait, viande, miel) et le bien-être animal."
+
+[[questions]]
+id = "reg-q1"
+kind = "choice"
+image = "reglementation-elevage-declarations.webp"
+prompt = "En France, pour quelles espèces une déclaration officielle est-elle obligatoire dès le tout premier animal, même en pur loisir familial sans aucune vente ?"
+options = [
+  "Uniquement si vous possédez plus de 100 bêtes à vocation commerciale",
+  "Dès la 1ʳᵉ ruche (NAPI), dès le 1ᵉʳ ovin/caprin/bovin/porcin (EDE + boucles), et dès le 1ᵉʳ équidé (puce + SIRE + lieu de détention)",
+  "Uniquement pour les canards coureurs indiens",
+  "Aucune déclaration n'existe pour les particuliers en France"
+]
+correct_index = 1
+explanation = "Abeilles (NAPI annuel), ruminants et porcs (EDE + identification auriculaire) et équidés (SIRE/IFCE) doivent être déclarés dès le 1ᵉʳ animal, y compris hors activité commerciale."
+
+[[questions]]
+id = "reg-q2"
+kind = "choice"
+image = "circuits-sanitaires-oeufs-lait-viande-miel.webp"
+prompt = "Pourquoi ne doit-on jamais laver à l'eau les œufs fraîchement ramassés au poulailler avant de les stocker ou de les vendre ?"
+options = [
+  "Parce que l'eau fait disparaître la couleur brune de la coquille.",
+  "Parce que le lavage détruit la fine cuticule naturelle protectrice qui bouche les pores de la coquille, laissant entrer les bactéries (ex. Salmonella).",
+  "Parce que cela empêche le blanc d'œuf de monter en neige.",
+  "Uniquement pour économiser l'eau de pluie."
+]
+correct_index = 1
+explanation = "La coquille est poreuse mais protégée par une cuticule antimicrobienne naturelle : laver l'œuf la dissout et ouvre la porte aux bactéries. On essuie uniquement à sec si nécessaire."
+
+[[questions]]
+id = "reg-q3"
+kind = "choice"
+prompt = "Quelle est la règle légale en France concernant l'abattage des animaux destinés à la vente directe de viande ?"
+options = [
+  "On peut abattre soi-même des agneaux ou poulets dans son jardin puis les vendre au marché du village.",
+  "Toute commercialisation de viande impose un passage en abattoir agréé (ou salle d'abattage agréée à la ferme EANA pour volailles/lapins) ; l'abattage familial de volailles/lapins est strictement limité à sa propre table.",
+  "L'abattage familial est autorisé à la vente jusqu'à 10 brebis par an.",
+  "L'étourdissement préalable n'est obligatoire que dans les grands abattoirs industriels."
+]
+correct_index = 1
+explanation = "L'abattage familial (avec étourdissement obligatoire) ne concerne que volailles et lapins pour la seule consommation du foyer. Toute vente de viande — et tout abattage de ruminants/porcs — passe par une structure agréée."
+
+[[questions]]
+id = "reg-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Même pour vendre quelques pots de miel de ses ruches ou des fromages de chèvre fermiers, il faut respecter des règles sanitaires précises (étiquetage légal & SIRET pour le miel ; local aux normes Paquet Hygiène, déclaration DDPP et autocontrôles pour le lait cru)."
+answer = true
+explanation = "Vrai ! La vente de denrées d'origine animale engage directement la responsabilité sanitaire du producteur : mieux vaut se rapprocher dès le départ de sa Chambre d'agriculture et de la DDPP."
+
+[[questions]]
+id = "reg-q5"
+kind = "order"
+prompt = "Ordonnez ces quatre vérifications dans l'ordre logique avant d'installer des animaux chez soi :"
+steps = [
+  "Consulter le PLU de la commune et le règlement de lotissement/voisinage",
+  "Dimensionner l'abri, les clôtures, le point d'eau, le stock de foin et la vie en groupe (espèces grégaires)",
+  "Effectuer les déclarations obligatoires (NAPI, EDE, SIRE ou mairie/biosécurité)",
+  "Mettre en place les démarches DDPP/hygiène/SIRET avant toute première vente de produit animal"
+]
+explanation = "On vérifie d'abord la faisabilité locale (PLU/voisinage), on prépare des installations respectueuses du bien-être animal, on déclare la détention dès l'arrivée, et on sécurise le cadre sanitaire avant toute vente."

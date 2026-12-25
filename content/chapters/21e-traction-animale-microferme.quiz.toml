@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 21.5 — Traction animale maraîchère"
+intro = "Cinq questions sur les outils modernes, les surfaces cohérentes et les contraintes réelles 365 jours par an d'un âne ou d'un cheval de trait."
+
+[[questions]]
+id = "trac-q1"
+kind = "choice"
+image = "traction-animale-outils-maraichage.webp"
+prompt = "À quoi sert un porte-outils maraîcher sur roues (type Kassine ou Neo-Bucher) attelé à un cheval de trait léger ?"
+options = [
+  "Uniquement à labourer profondément à 35 cm en retournant la terre",
+  "À clipser rapidement des outils superficiels (bineuse, buttoir, herse étrille, arracheuse) guidés précisément entre les rangs sans retourner le sol",
+  "À remplacer totalement le besoin de prairie et de foin pour le cheval",
+  "À travailler sur des micro-balcons de 20 m²"
+]
+correct_index = 1
+explanation = "La traction animale moderne s'appuie sur des porte-outils polyvalents qui binent, buttent et sarclent vite et proprement dans les passe-pieds, en préservant la structure du sol vivant."
+
+[[questions]]
+id = "trac-q2"
+kind = "choice"
+image = "traction-animale-bilan-annuel.webp"
+prompt = "Quelle surface de prairie (en plus du potager !) faut-il généralement prévoir pour entretenir un cheval de trait léger ?"
+options = [
+  "200 m² de gazon suffisent largement toute l'année",
+  "Environ 1 à 1,5 hectare de prairie par cheval (plus 2 à 3 tonnes de foin d'hiver et un compagnon)",
+  "Aucune prairie si on lui donne uniquement des fanes de carottes",
+  "Exactement 50 m² autour de la serre"
+]
+correct_index = 1
+explanation = "Un cheval de trait a besoin d'environ 1 à 1,5 ha de prairie, de foin de qualité en hiver, d'un compagnon (espèce grégaire) et de soins 365 jours par an : c'est une emprise foncière majeure à anticiper."
+
+[[questions]]
+id = "trac-q3"
+kind = "choice"
+prompt = "Quelle alternative pragmatique convient le mieux à une petite ferme de 3 000 m² qui souhaite profiter de la traction animale sans en porter les 365 jours d'astreinte ?"
+options = [
+  "Acheter deux chevaux de trait lourds et les laisser dans un box sans prairie",
+  "Faire appel à un prestataire local en traction animale 2 ou 3 fois par an pour les gros chantiers (buttage, préparation) et garder l'outillage manuel/batterie au quotidien",
+  "Atteler une chèvre laitière à une charrue",
+  "Abandonner totalement le paillage et les planches permanentes"
+]
+correct_index = 1
+explanation = "Sous 0,5 ha sans prairie dédiée, faire intervenir un prestataire en traction animale pour les chantiers ponctuels offre les bénéfices sur le sol sans le coût annuel (1 800–3 500 €) ni les soins quotidiens."
+
+[[questions]]
+id = "trac-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un collier ou un harnais mal ajusté aux épaules d'un cheval ou d'un âne peut provoquer des blessures douloureuses en quelques heures et rendre l'animal rétif au travail."
+answer = true
+explanation = "Vrai ! Le réglage sur mesure du harnais par un bourrelier ou un formateur est indispensable au confort, à la sécurité et à la coopération durable de l'équidé."
+
+[[questions]]
+id = "trac-q5"
+kind = "order"
+prompt = "Classez ces quatre tâches d'entretien d'un cheval maraîcher de la fréquence la plus élevée (quotidienne) à la moins fréquente (annuelle) :"
+steps = [
+  "Eau propre, surveillance, foin/pâture et curage des pieds avant travail (quotidien)",
+  "Parage ou passage du maréchal-ferrant (toutes les 6 à 8 semaines)",
+  "Coproscopie parasitaire raisonnée (2 à 4 fois par an)",
+  "Passage du dentiste équin et contrôle des vaccins (annuel)"
+]
+explanation = "Un équidé demande une vigilance quotidienne, un parage toutes les 6–8 semaines, un suivi parasitaire par coproscopie (évitant les vermifuges aveugles nocifs au sol) et un bilan dentaire annuel."

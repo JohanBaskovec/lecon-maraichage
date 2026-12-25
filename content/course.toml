@@ -1679,3 +1679,201 @@ summary = "Autoconstruire chenille maraîchère, table de lavage et chambre froi
       "Testez lors de votre prochaine récolte de haricots verts ou brocolis le protocole complet : blanchiment 3 min, bain d'eau glacée, séchage sur torchon puis congélation à plat.",
       "Contrôlez toujours le « plop » du vide à l'ouverture de chaque bocal maison (et jetez immédiatement tout bocal suspect sans jamais goûter).",
     ]
+
+[[modules]]
+id = "animaux-et-produits"
+number = 21
+title = "Animaux au potager, élevage paysan & produits animaux"
+summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de lait et de laine, abeilles et miel/cire, traction animale et réglementation française."
+
+  [[modules.chapters]]
+  slug = "fumiers-et-amendements-animaux"
+  number = "21.1"
+  title = "Fumiers, fientes, laine & amendements animaux : nourrir le sol sans risque"
+  subtitle = "Comparer les 6 fumiers, valoriser la laine brute en paillage, respecter les délais sanitaires (90–120 j) et déjouer ivermectine et herbicides persistants."
+  published = true
+  file = "chapters/21a-fumiers-amendements-animaux.md"
+  quiz = "chapters/21a-fumiers-amendements-animaux.quiz.toml"
+  cover_image = "fumiers-comparaison-six-especes.webp"
+  summary_points = [
+    "Chaque fumier a son profil : cheval chaud/pailleux, bovin humifère, mouton riche en K, volailles brûlantes si fraîches, lapin seul fumier froid direct.",
+    "La laine de mouton brute retient 3× son poids en eau, gêne les limaces et libère 10–12 % d'azote lent sur 1 à 2 ans.",
+    "Compostage thermophile (55–65 °C) ou 6–12 mois + délai 90–120 jours avant récolte des légumes crus pour la sécurité sanitaire.",
+    "Vérifiez toujours vermifuges (ivermectine) et herbicides persistants (aminopyralide) via le bio-essai du haricot en godet (10 j).",
+  ]
+
+    [[modules.chapters.exercises]]
+    id = "atelier-fumiers"
+    title = "Calculateur & vérificateur de fumiers et amendements animaux"
+    script = "widget-fumiers.js"
+
+    [modules.chapters.mission]
+    title = "Réaliser un bio-essai haricot avant d'étaler un fumier extérieur"
+    duration = "15 min + 10 j d'observation"
+    log_action = "Amendement"
+    log_crop = "Fumier / laine"
+    steps = [
+      "Identifiez une ferme bio ou écurie locale et demandez la date du dernier vermifuge et l'origine du foin.",
+      "Préparez 2 godets témoins (terre seule) et 2 godets 50/50 (terre + fumier récupéré) et semez 2 haricots dans chaque.",
+      "Observez les premières feuilles au bout de 10 jours : feuilles normales = feu vert ; feuilles recroquevillées = aminopyralide, ne pas épandre au potager.",
+    ]
+
+  [[modules.chapters]]
+  slug = "basse-cour-oeufs-et-viande"
+  number = "21.2"
+  title = "Basse-cour au potager : poules, canards coureurs & lapins — œufs, viande & synergies"
+  subtitle = "Tracteur à poules post-récolte, canards anti-limaces, clapiers mobiles, poulailler sain anti-renard et bilan honnête coûts vs bénéfices."
+  published = true
+  file = "chapters/21b-basse-cour-oeufs-viande.md"
+  quiz = "chapters/21b-basse-cour-oeufs-viande.quiz.toml"
+  cover_image = "basse-cour-tracteur-poules-canards.webp"
+  summary_points = [
+    "Le tracteur à poules s'utilise uniquement sur planche en fin de culture : lâchées librement, les poules détruisent semis et paillis.",
+    "Les canards coureurs indiens régulent les limaces sans gratter le paillis, mais exigent un point d'eau profond renouvelé chaque jour.",
+    "Le lapin en clapier mobile valorise foin et fanes (100 % herbivore) et produit un fumier froid directement utilisable.",
+    "Anticipez le coût réel du grain bio (40–60 €/poule/an), la protection anti-renard (grillage soudé enterré 40 cm) et l'astreinte 365 j/an.",
+  ]
+
+    [[modules.chapters.exercises]]
+    id = "atelier-basse-cour"
+    title = "Dimensionneur de basse-cour : œufs, fumier, surface & budget réel"
+    script = "widget-basse-cour.js"
+
+    [modules.chapters.mission]
+    title = "Auditer l'emplacement et la sécurité d'une future basse-cour"
+    duration = "25 min"
+    log_action = "Observation"
+    log_crop = "Basse-cour"
+    steps = [
+      "Mesurez la surface herbeuse disponible (visez ≥ 15 m²/poule ou ≥ 25 m²/canard) et vérifiez la séparation physique avec vos planches.",
+      "Repérez un emplacement ombragé l'été et hors courant d'air pour le poulailler, avec possibilité d'enterrer un grillage soudé sur 40 cm.",
+      "Identifiez un voisin ou proche capable de prendre le relais pendant vos absences (eau, grain, trappe du soir).",
+    ]
+
+  [[modules.chapters]]
+  slug = "producteurs-lait-et-laine"
+  number = "21.3"
+  title = "Producteurs de lait et de laine : chèvres, brebis, vaches rustiques & éco-pâturage"
+  subtitle = "Surfaces UGB, lien mise bas/lactation, traite quotidienne, fromage et lactosérum, tonte de la laine et pâturage tournant anti-parasites."
+  published = true
+  file = "chapters/21c-producteurs-lait-laine.md"
+  quiz = "chapters/21c-producteurs-lait-laine.quiz.toml"
+  cover_image = "ruminants-lait-laine-ecopaturage.webp"
+  summary_points = [
+    "Pas de mise bas, pas de lait : produire du lait implique reproduction annuelle, devenir des jeunes et traite biquotidienne 6 à 10 mois/an.",
+    "Chèvres, brebis et vaches sont strictement grégaires (jamais seules : min. 2–3) et demandent du foin sec l'hiver + des clôtures irréprochables.",
+    "La tonte annuelle des moutons est vitale contre la chaleur et les myiases ; la laine brute est un paillage horticole de premier ordre.",
+    "Le pâturage tournant en 4 à 8 paddocks (repos 25–40 j) évite le surpâturage et casse le cycle des parasites internes (strongles).",
+  ]
+
+    [[modules.chapters.exercises]]
+    id = "atelier-ruminants"
+    title = "Simulateur ruminants : surface en herbe (UGB), lait, laine & charge de travail"
+    script = "widget-ruminants.js"
+
+    [modules.chapters.mission]
+    title = "Tracer un schéma de 4 paddocks tournants et protéger les fruitiers"
+    duration = "30 min"
+    log_action = "Planification"
+    log_crop = "Verger-pâture"
+    steps = [
+      "Mesurez votre prairie réelle et calculez la charge animale soutenable (0,15 UGB par brebis/chèvre, 1 UGB par vache).",
+      "Dessinez 4 à 6 paddocks permettant 3–5 jours de pâture et 25–35 jours de repos, avec accès à l'eau propre et à un abri sec.",
+      "Vérifiez que chaque jeune arbre fruitier possède un corset grillagé rigide solidement tuteuré avant toute entrée d'animaux.",
+    ]
+
+  [[modules.chapters]]
+  slug = "apiculture-abeilles-miel-cire"
+  number = "21.4"
+  title = "Abeilles, miel, cire & pollinisateurs : apiculture paysanne et équilibre écologique"
+  subtitle = "Complémentarité avec les abeilles sauvages solitaires, récolte douce (miel, cire pour outils & greffage, propolis), haie 2 m et suivi Varroa."
+  published = true
+  file = "chapters/21d-apiculture-abeilles-miel-cire.md"
+  quiz = "chapters/21d-apiculture-abeilles-miel-cire.quiz.toml"
+  cover_image = "apiculture-ruche-produits-potager.webp"
+  summary_points = [
+    "Évitez la surdensité de ruches domestiques qui concurrence les ~1 000 espèces d'abeilles sauvages locales : plantez d'abord des fleurs 9 mois/12.",
+    "La cire d'opercules permet de fabriquer baumes d'entretien pour outils bois/acier et mastic de greffage naturel.",
+    "Suivez une formation en rucher-école avant la 1ʳᵉ ruche, installez une haie ≥ 2 m + abreuvoir à galets et déclarez votre rucher (NAPI).",
+    "Le suivi et le traitement bio contre Varroa destructor (thymol / acide oxalique) sont indispensables à la survie de chaque colonie.",
+  ]
+
+    [[modules.chapters.exercises]]
+    id = "atelier-apiculture"
+    title = "Évaluateur d'implantation apicole : miel, cire, pollinisateurs & voisinage"
+    script = "widget-apiculture.js"
+
+    [modules.chapters.mission]
+    title = "Préparer un coin pollinisateurs (flore 9 mois + abreuvoir à galets)"
+    duration = "30 min"
+    log_action = "Biodiversité"
+    log_crop = "Pollinisateurs"
+    steps = [
+      "Installez une coupelle d'eau peu profonde garnie de galets ou de mousse près de votre potager dès le début du printemps.",
+      "Recensez les floraisons disponibles mois par mois de février à novembre et comblez les creux (saule, phacélie, bourrache, thym, lierre).",
+      "Si vous envisagez une ruche, contactez le rucher-école de votre département pour suivre une première saison pratique encadrée.",
+    ]
+
+  [[modules.chapters]]
+  slug = "traction-animale-microferme"
+  number = "21.5"
+  title = "Traction animale maraîchère : âne, cheval de trait, outils & limites réelles"
+  subtitle = "Porte-outils modernes (Kassine), faible compaction des planches, emprise foncière cachée (1–1,5 ha/cheval), coûts et soins 365 j/an."
+  published = true
+  file = "chapters/21e-traction-animale-microferme.md"
+  quiz = "chapters/21e-traction-animale-microferme.quiz.toml"
+  cover_image = "traction-animale-outils-maraichage.webp"
+  summary_points = [
+    "En maraîchage bio moderne, l'équidé travaille en surface dans les passe-pieds avec des porte-outils sur roues (Kassine, bineuse, buttoir).",
+    "Cohérent sur 0,3–1 ha pour un âne et 0,8–2,5 ha pour un cheval léger — à condition de disposer aussi de 1 à 1,5 ha de prairie par cheval.",
+    "Un équidé impose soins 365 j/an, parage toutes les 6–8 semaines, compagnon obligatoire, 1–2 ans de formation et 1 500–3 500 €/an.",
+    "Sous 0,5 ha sans prairie dédiée, faites appel à un prestataire local en traction animale 2–3 fois/an plutôt que d'acheter un équidé.",
+  ]
+
+    [[modules.chapters.exercises]]
+    id = "atelier-traction-animale"
+    title = "Comparateur Traction animale vs Manuel / Batterie / Tracteur"
+    script = "widget-traction-animale.js"
+
+    [modules.chapters.mission]
+    title = "Comparer prestataire traction animale vs achat sur votre terrain"
+    duration = "20 min"
+    log_action = "Planification"
+    log_crop = "Traction animale"
+    steps = [
+      "Calculez la surface de prairie réellement disponible en dehors de vos planches cultivées.",
+      "Repérez les prestataires ou associations de traction animale (Prommata, France Trait) dans votre département.",
+      "Listez les 2 ou 3 chantiers annuels (buttage, préparation de saison) où un passage ponctuel serait pertinent.",
+    ]
+
+  [[modules.chapters]]
+  slug = "reglementation-elevage-sanitaire"
+  number = "21.6"
+  title = "Réglementation, bien-être animal & vente de produits animaux en France"
+  subtitle = "Déclarations obligatoires dès le 1ᵉʳ animal (NAPI, EDE, SIRE, biosécurité), règles sanitaires œufs/lait/viande/miel, PLU et bien-être."
+  published = true
+  file = "chapters/21f-reglementation-elevage-sanitaire.md"
+  quiz = "chapters/21f-reglementation-elevage-sanitaire.quiz.toml"
+  cover_image = "reglementation-elevage-declarations.webp"
+  summary_points = [
+    "Déclaration obligatoire dès le 1ᵉʳ animal même sans vente : NAPI (abeilles), EDE + boucles (ruminants/porcs), SIRE (équidés) et biosécurité grippe aviaire (volailles).",
+    "Ne jamais laver les œufs à l'eau ; vente directe locale encadrée (< 250 poules) ; vente de lait cru/fromages = DDPP, Paquet Hygiène et autocontrôles.",
+    "Abattage familial (avec étourdissement) réservé aux volailles/lapins pour le seul foyer ; toute vente de viande et tout ruminant/porc = abattoir agréé.",
+    "Vérifiez PLU/lotissement, distances fumier (≥ 35 m cours d'eau) et obligations légales de bien-être (abri, eau, soins, vie en groupe).",
+  ]
+
+    [[modules.chapters.exercises]]
+    id = "atelier-reglementation-animaux"
+    title = "Assistant réglementaire & sanitaire : démarches obligatoires par espèce et produit"
+    script = "widget-reglementation-animaux.js"
+
+    [modules.chapters.mission]
+    title = "Constituer son classeur sanitaire et vérifier son PLU communal"
+    duration = "25 min"
+    log_action = "Réglementation"
+    log_crop = "Élevage"
+    steps = [
+      "Consultez le PLU de votre commune (en ligne ou en mairie) et, le cas échéant, votre règlement de lotissement.",
+      "Notez les contacts utiles de votre département : Chambre d'agriculture (EDE), DDPP et GDS (Groupement de Défense Sanitaire).",
+      "Si vous détenez déjà ruches, volailles, ruminants ou équidés, vérifiez que vos déclarations annuelles (NAPI/EDE/SIRE) et votre registre d'élevage sont à jour.",
+    ]

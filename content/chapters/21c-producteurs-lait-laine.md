@@ -1,0 +1,51 @@
+Produire son propre lait, ses yaourts, ses fromages fermiers ou sa laine tout en entretenant un verger-potager sans tondeuse thermique : l'idée séduit de nombreux jardiniers en quête d'autonomie. Mais accueillir une chèvre, des brebis ou une vache change complètement d'échelle par rapport à une basse-cour : **ce sont des ruminants grégaires qui exigent de la surface en herbe, des clôtures irréprochables, du foin d'hiver, une reproduction annuelle pour la lactation et une présence biquotidienne sans faille**.
+
+{{figure:ruminants-lait-laine-ecopaturage.webp|Planche 1 — Comparatif des trois grands producteurs de lait et de laine : chèvre laitière agile mais friande d'écorces, brebis rustique (lait riche ou laine), et vache laitière rustique exigeant de grandes prairies.|Planche naturaliste présentant une chèvre laitière, une brebis laineuse et une vache rustique avec leurs surfaces minimales, productions et protections d'arbres}}
+
+## 1. Les producteurs de lait : chèvre, brebis ou vache rustique ?
+
+Un principe biologique souvent oublié par les néophytes : **aucun mammifère ne produit de lait sans avoir mis bas** ! Produire du lait implique donc chaque année (ou tous les 18–24 mois en lactation longue chez certaines chèvres) une **saillie**, une **gestation**, une **mise bas**, puis la gestion honnête des jeunes nés (chevreaux, agneaux, veaux : garde, vente, ou filière viande en abattoir agréé — [Ch. 21.6](/cours/reglementation-elevage-sanitaire)).
+
+| Espèce | Races rustiques adaptées | Production laitière | Surface minimale (par bête) | Bénéfices majeurs | Inconvénients majeurs |
+| --- | --- | --- | --- | --- | --- |
+| **Chèvre laitière** | Alpine, Saanen, Poitevine, Rove | **2 à 4 L/jour** (500–850 L/an sur 8–10 mois) | 1 000 à 2 000 m² + foin d'hiver | Lait facile à transformer (fromages lactiques frais/affinés), débroussaille ronces et ligneux | **Très fugueuse** ; adore écorcer les arbres fruitiers et dévorer le potager ; craint la pluie ; jamais seule (min. 2 !) |
+| **Brebis laitière** | Lacaune, Manech, Basco-Béarnaise | **0,8 à 1,8 L/jour** (150–300 L/an sur 6–7 mois) | 1 000 à 1 500 m² + foin | Lait **2 fois plus riche** en matière grasse et protéines (1 kg de fromage avec seulement 4–5 L de lait !), calme, plus respectueuse des arbres que la chèvre | Saisonnalité marquée ; sensibilité aux parasites internes (strongles, douve) et au piétin en sol humide ; tonte annuelle obligatoire |
+| **Vache rustique** | Jersiaise, Bretonne Pie Noir, Froment du Léon | **10 à 18 L/jour** (2 500–4 500 L/an) | **1 à 1,5 hectare** (1 UGB) + 3–4 t de foin/an | Lait riche en crème (beurre, crème, tomme), fumier bovin abondant et idéal pour le potager | Volume énorme à transformer chaque jour ; infrastructures lourdes (étable, manutention du foin, contention) ; inadaptée sous 2 ha |
+
+### La réalité de la traite et de la transformation laitière maison
+
+- **L'astreinte de la traite** : traire à la main (15–25 min pour 2 chèvres ou 3 brebis) se fait **matin et soir à heure régulière** pendant 6 à 10 mois (une seule traite/jour est parfois possible en fin de lactation, avec baisse de volume). Impossible de partir un week-end sans remplaçant formé !
+- **Hygiène du lait cru** : mains et mamelle propres et sèches, premiers jets écartés, seau en inox parfaitement désinfecté, filtration immédiate sur étamine propre et **refroidissement rapide sous 4 °C** (ou emprésurage immédiat au lait chaud tout juste trait).
+- **Du lait au fromage (zéro déchet)** : une goutte de **présure** + des ferments lactiques (ou un peu de petit-lait de la veille) font coaguler le lait en caillé (24 h à 20–22 °C pour un fromage lactique de chèvre). Après égouttage, on récupère un sous-produit très précieux : le **lactosérum (petit-lait)**, riche en protéines et minéraux, que l'on donne aux poules, aux porcs ou que l'on dilue à 10 % en arrosage/compost.
+
+## 2. Les producteurs de laine et l'éco-pâturage en verger-potager
+
+Si vous ne voulez pas l'astreinte quotidienne de la traite, les **moutons rustiques à laine** (Ouessant, Solognot, Landes de Bretagne, **Shropshire** — réputé pour ne presque pas abîmer les écorces d'arbres en verger) ou les **alpagas** assurent un entretien silencieux de vos prairies et vergers-potagers ([Ch. 15.3](/cours/agroforesterie-verger-potager)).
+
+- **La tonte annuelle (mai-juin)** : elle est **indispensable pour le bien-être animal** (coups de chaleur estivaux et risque mortel de myiases — larves de mouches sous une toison souillée). Faites appel à un tondeur professionnel (5 à 10 €/brebis, ou formation) : une brebis produit **1,5 à 4 kg de laine brute par an**.
+- **Trois débouchés concrets pour la laine brute** :
+  1. **Paillage horticole au potager** (le plus simple !) : posée brute en collerette autour des jeunes fruitiers, tomates ou courges, elle retient l'eau, bloque les adventices, décourage les limaces et libère 10–12 % d'azote lent ([Ch. 21.1](/cours/fumiers-et-amendements-animaux)).
+  2. **Feutrage artisanal ou isolation low-tech** (après lavage à l'eau chaude + savon doux sans agiter brutalement pour éviter le feutrage prématuré).
+  3. **Filage et tricot** (races à fibre fine : Mérinos, Île-de-France, ou alpaga / lapin angora — travail long de triage, lavage, cardage et filage).
+
+## 3. Le pâturage tournant dynamique : la clé contre les parasites
+
+{{figure:paturage-tournant-laine-lait.webp|Planche 2 — À gauche : rotation de 4 paddocks courts (3–5 jours de pâture, 25–35 jours de repos) pour laisser repousser l'herbe et briser le cycle des parasites internes. À droite : double valorisation du lait cru et de la laine brute au potager.|Schéma naturaliste combinant un pâturage tournant en 4 parcelles et les filières fermières lait/fromage/lactosérum et laine brute en paillage}}
+
+Laisser deux brebis ou deux chèvres toute l'année sur le même petit enclos fixe provoque deux catastrophes rapides : **le surpâturage** (l'herbe rase laisse place aux chardons et rumex) et **l'infestation par les strongles digestifs** (les animaux broutent au ras de leurs propres crottes où éclosent les larves parasites).
+
+La solution biologique s'appelle le **pâturage tournant dynamique** :
+1. Divisez votre prairie en **4 à 8 petits paddocks** (clôture électrique adaptée ou filets électrifiés tendus — attention aux filets détendus où les chèvres à cornes s'emmêlent !).
+2. Faites pâturer chaque paddock **courtement (3 à 5 jours)** puis déplacez les animaux avant qu'ils ne rasent l'herbe sous 5–6 cm.
+3. Laissez chaque paddock **au repos 25 à 40 jours** : l'herbe refait ses réserves racinaires et la majorité des larves parasites meurent au soleil avant le retour du troupeau.
+4. **Protégez impérativement chaque jeune arbre fruitier** avec un corset grillagé rigide solidement tuteuré à 3 piquets (surtout avec des chèvres !).
+
+:::attention Jamais seul, jamais sans clôture ni foin d'hiver !
+Chèvres, brebis et vaches sont des **espèces strictement grégaires** : garder un animal isolé génère stress chronique, bêlements incessants et baisse d'immunité (comptez toujours **au minimum 2 à 3 individus**). Par ailleurs, même sur un grand terrain, l'herbe ne pousse presque plus de novembre à mars : prévoyez un **stock de foin sec à l'abri** (environ 1,5 à 2 kg/jour/chèvre ou brebis, soit ~300–400 kg de foin par hiver et par bête) ainsi qu'une **pierre à sel minérale** et de l'eau propre hors gel.
+:::
+
+## Atelier pratique : simulateur ruminants, lait, laine & autonomie en herbe (UGB)
+
+Dimensionnez votre projet laitier ou laineux (espèce, nombre de bêtes, surface de prairie) pour vérifier la charge en UGB, l'autonomie en foin d'hiver, la production estimée de lait/fromage/laine et la charge quotidienne réelle :
+
+{{widget:atelier-ruminants|Simulateur ruminants : surface en herbe (UGB), lait, laine & charge de travail}}

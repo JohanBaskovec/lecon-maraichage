@@ -63,7 +63,7 @@
       <div>
         <p class="eyebrow">Votre itinéraire sur mesure</p>
         <h2 id="starter-paths-title">Par où commencer selon votre situation ?</h2>
-        <p class="section-desc">20 modules et {{ published_count }} chapitres, c'est une vraie encyclopédie : choisissez votre point de départ pour savoir exactement quoi lire dès cette semaine.</p>
+        <p class="section-desc">21 modules et {{ published_count }} chapitres, c'est une vraie encyclopédie : choisissez votre point de départ pour savoir exactement quoi lire dès cette semaine.</p>
       </div>
       <div class="starter-tabs" role="tablist" aria-label="Choisir votre profil de départ">
         <button type="button" class="pill-btn" role="tab" id="tab-balcon" aria-selected="false" aria-controls="panel-balcon" data-starter-tab="balcon">Balcon &amp; bacs</button>
@@ -100,7 +100,7 @@
         <li><a href="/cours/passer-au-micro-maraichage"><strong>1. Ch. 11.2 — Passer au micro-maraîchage</strong><span>Outils ergonomiques de série (houe maraîchère, semoir, tunnels)</span></a></li>
         <li><a href="/cours/engrais-verts-couverts-vegetaux"><strong>2. Module 12 — Sol vivant pro</strong><span>Engrais verts biomax, compost Berkeley, BRF et sols difficiles</span></a></li>
         <li><a href="/cours/plan-culture-annuel-series"><strong>3. Module 16 — Planification &amp; économie</strong><span>Plan de culture, irrigation T-Tape, post-récolte et bilan NPK</span></a></li>
-        <li><a href="/cours/pepiniere-professionnelle-plants"><strong>4. Module 18 &amp; 19 — Pépinière &amp; VESS</strong><span>Plants LED/DLI, greffage, biocontrôle PNPP et diagnostic terrain</span></a></li>
+        <li><a href="/cours/pepiniere-professionnelle-plants"><strong>4. Modules 18–21 — Pépinière, VESS &amp; animaux</strong><span>Greffage, biocontrôle, fumiers, basse-cour, abeilles et réglementation</span></a></li>
         <li><a href="/examen"><strong>5. Carnet 4 ans &amp; Grand Examen</strong><span>Construire son plan parcellaire et valider le diplôme A4</span></a></li>
       </ol>
     </div>
@@ -147,7 +147,7 @@
       <a class="toolbox-card" href="/examen">
         <span class="toolbox-badge">Diplôme A4</span>
         <h3>Grand Examen Final</h3>
-        <p>30 questions sur les 20 modules pour décrocher votre certificat imprimable « Maître du Sol Vivant ».</p>
+        <p>30 questions sur les 21 modules pour décrocher votre certificat imprimable « Maître du Sol Vivant ».</p>
       </a>
       <a class="toolbox-card" href="/defi">
         <span class="toolbox-badge">Simulateur</span>
@@ -155,7 +155,7 @@
         <p>Pilotez 4 planches de janvier à décembre : sol, eau, biodiversité et récoltes face aux aléas.</p>
       </a>
       <a class="toolbox-card" href="/ateliers">
-        <span class="toolbox-badge">68 outils</span>
+        <span class="toolbox-badge">74 outils</span>
         <h3>Ateliers &amp; calculateurs</h3>
         <p>Index filtrable de tous les simulateurs, laboratoires visuels et calculateurs du cours.</p>
       </a>
@@ -188,10 +188,10 @@
     </header>
 
     <div class="cycle-filter-bar" role="group" aria-label="Filtrer le programme par cycle">
-      <button type="button" class="pill-btn is-active" aria-pressed="true" data-cycle-filter="all">Tout le parcours (20 modules)</button>
+      <button type="button" class="pill-btn is-active" aria-pressed="true" data-cycle-filter="all">Tout le parcours (21 modules)</button>
       <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="1">Cycle 1 · Premiers pas (M1–M8)</button>
       <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="2">Cycle 2 · Vers l'autonomie (M9–M11)</button>
-      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="3">Cycle 3 · Maîtrise &amp; micro-ferme (M12–M20)</button>
+      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="3">Cycle 3 · Maîtrise, micro-ferme &amp; animaux (M12–M21)</button>
     </div>
 
     <div class="modules-list">
@@ -214,10 +214,10 @@
       </div>
       {% else if module.number == 12 %}
       <div class="cycle-banner" data-cycle-banner="3">
-        <span class="cycle-tag">Cycle 3 • Modules 12 à 20</span>
+        <span class="cycle-tag">Cycle 3 • Modules 12 à 21</span>
         <div>
-          <h3>Maîtrise technique, climats extrêmes &amp; micro-ferme</h3>
-          <p>Spécialisation par famille, hiver et serre froide, semences, irrigation technique, économie, mécanisation raisonnée, greffage, microbiologie et low-tech.</p>
+          <h3>Maîtrise technique, micro-ferme &amp; animaux au jardin</h3>
+          <p>Spécialisation par famille, hiver et serre froide, semences, irrigation technique, économie, mécanisation raisonnée, greffage, microbiologie, low-tech et élevage paysan (fumiers, basse-cour, lait, laine, abeilles, traction animale &amp; réglementation).</p>
         </div>
       </div>
       {% endif %}

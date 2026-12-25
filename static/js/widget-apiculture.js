@@ -1,0 +1,157 @@
+import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+
+const host = document.querySelector('[data-widget="atelier-apiculture"]');
+
+if (host) {
+  let state = {
+    hives: 2,
+    zone: "rural", // urbain | periurbain | rural
+    hasHedge2m: true,
+    hasWater: true,
+    hasTraining: true,
+    hasFlora9m: true,
+  };
+  let done = isExerciseCompletedLocal("atelier-apiculture");
+  let interactions = 0;
+
+  function compute(s) {
+    const honeyPerHive = s.hasFlora9m ? 18 : 11;
+    const honeyKg = s.hives * honeyPerHive;
+    const waxG = s.hives * 320;
+    const capex = 320 + s.hives * 240;
+
+    const alerts = [];
+    let verdict = "ok";
+
+    if (!s.hasTraining) {
+      verdict = "warn";
+      alerts.push("Formation indispensable : suivez d'abord 1 saison en rucher-école ou avec un parrain avant d'installer vos premières colonies.");
+    }
+    if (s.zone === "urbain" && s.hives > 2) {
+      verdict = "warn";
+      alerts.push("Zone urbaine dense : limiter à 1–2 ruches maximum pour éviter la compétition alimentaire avec les abeilles sauvages solitaires.");
+    }
+    if (!s.hasHedge2m) {
+      verdict = "warn";
+      alerts.push("Sans haie ou palissade continue ≥ 2 m devant la planche d'envol, vous devez respecter les distances préfectorales aux voisins/routes (souvent 10 à 20 m).");
+    }
+    if (!s.hasWater) {
+      verdict = "warn";
+      alerts.push("Ajoutez un abreuvoir à galets proche de la ruche dès mars, sinon les abeilles iront boire dans la piscine ou les arrosoirs des voisins.");
+    }
+    if (!s.hasFlora9m) {
+      alerts.push("Plantez une trame mellifère 9 mois (saule, phacélie, bourrache, trèfle, thym, lierre) pour éviter les disettes d'août et soutenir tous les pollinisateurs.");
+    }
+    alerts.push("Obligatoire dès la 1ʳᵉ ruche : déclaration annuelle NAPI (sept.–déc.) et protocole sanitaire bio contre Varroa destructor.");
+
+    return { honeyKg, waxG, capex, alerts, verdict };
+  }
+
+  function render() {
+    const r = compute(state);
+    host.innerHTML = `
+      <div class="widget-head">
+        <div>
+          <h4>Évaluateur d'implantation apicole & équilibre pollinisateurs</h4>
+          <p class="muted">Vérifiez flore, voisinage, concurrence abeilles sauvages, budget de démarrage et récolte douce.</p>
+        </div>
+        <span class="widget-status ${done ? "is-done" : ""}">${done ? "✓ Atelier validé" : "Simulateur interactif"}</span>
+      </div>
+
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Nombre de ruches envisagées : <strong>${state.hives}</strong></span>
+          <input type="range" min="1" max="8" step="1" value="${state.hives}" data-r="hives" />
+        </label>
+        <label class="lab-field">
+          <span>Environnement du terrain</span>
+          <select class="season-select" data-s="zone">
+            <option value="rural" ${state.zone === "rural" ? "selected" : ""}>Campagne / bocage / verger-potager</option>
+            <option value="periurbain" ${state.zone === "periurbain" ? "selected" : ""}>Bourg / jardin périurbain</option>
+            <option value="urbain" ${state.zone === "urbain" ? "selected" : ""}>Centre urbain dense</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="lab-checks-row" style="display:flex;flex-wrap:wrap;gap:0.7rem 1.2rem;margin:0.8rem 0 1rem;">
+        <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.93rem;cursor:pointer;">
+          <input type="checkbox" data-c="hasTraining" ${state.hasTraining ? "checked" : ""} />
+          <span>Formation en rucher-école ou parrainage</span>
+        </label>
+        <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.93rem;cursor:pointer;">
+          <input type="checkbox" data-c="hasHedge2m" ${state.hasHedge2m ? "checked" : ""} />
+          <span>Haie ou palissade continue ≥ 2 m</span>
+        </label>
+        <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.93rem;cursor:pointer;">
+          <input type="checkbox" data-c="hasWater" ${state.hasWater ? "checked" : ""} />
+          <span>Abreuvoir permanent à galets</span>
+        </label>
+        <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.93rem;cursor:pointer;">
+          <input type="checkbox" data-c="hasFlora9m" ${state.hasFlora9m ? "checked" : ""} />
+          <span>Bande fleurie mellifère 9 mois</span>
+        </label>
+      </div>
+
+      <div class="calc-kpi-grid">
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Récolte douce estimée (hausse)</span>
+          <strong class="calc-kpi-val">~${r.honeyKg} kg miel / an</strong>
+          <small>En laissant les réserves hivernales dans le corps</small>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Cire d'opercules</span>
+          <strong class="calc-kpi-val">~${r.waxG} g / an</strong>
+          <small>Baume outils bois/acier & mastic de greffage</small>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Budget matériel départ</span>
+          <strong class="calc-kpi-val">~${r.capex} €</strong>
+          <small>Ruches, essaims, combinaison, enfumoir (hors extracteur)</small>
+        </div>
+      </div>
+
+      <div class="lab-result ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;">
+        <ul style="margin:0;padding-left:1.2rem;">
+          ${r.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}
+        </ul>
+      </div>
+
+      <div class="lab-footer-actions" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate">
+          ${done ? "✓ Projet apicole évalué" : "Valider mon évaluation apicole"}
+        </button>
+      </div>
+    `;
+
+    host.querySelectorAll("[data-r]").forEach((inp) => {
+      inp.addEventListener("input", () => {
+        state[inp.dataset.r] = Number(inp.value);
+        interactions += 1;
+        render();
+      });
+    });
+    host.querySelectorAll("[data-s]").forEach((sel) => {
+      sel.addEventListener("change", () => {
+        state[sel.dataset.s] = sel.value;
+        interactions += 1;
+        render();
+      });
+    });
+    host.querySelectorAll("[data-c]").forEach((chk) => {
+      chk.addEventListener("change", () => {
+        state[chk.dataset.c] = chk.checked;
+        interactions += 1;
+        render();
+      });
+    });
+    host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
+      if (!done) {
+        done = true;
+        recordExerciseComplete("atelier-apiculture", { hives: state.hives, zone: state.zone, interactions });
+        render();
+      }
+    });
+  }
+
+  render();
+}

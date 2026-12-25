@@ -956,7 +956,7 @@ pub async fn exam(State(state): State<AppState>, jar: CookieJar) -> Response {
     let canonical_url = abs_url(&state.config.site_origin, "/examen");
     render_template(ExamTemplate {
         page_title: "Grand Examen Final « Maître du Sol Vivant » — L'Atelier du Sol Vivant",
-        meta_description: "Évaluez votre maîtrise des 20 modules de maraîchage biologique sur 30 questions équilibrées et générez votre diplôme imprimable au format A4.",
+        meta_description: "Évaluez votre maîtrise des 21 modules de maraîchage biologique sur 30 questions équilibrées et générez votre diplôme imprimable au format A4.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -974,6 +974,7 @@ fn atelier_theme_for_module(module_number: usize) -> (&'static str, &'static str
         4 | 9 | 15 | 18 => ("semis", "Semis, Plants & Greffage"),
         6 | 10 | 14 | 17 => ("eau", "Eau, Climat & Abris"),
         2 | 5 | 7 | 8 => ("plan", "Outils, Plan & Santé"),
+        21 => ("animaux", "Animaux & Produits"),
         _ => ("pro", "Micro-ferme & Conserves"),
     }
 }
@@ -1030,7 +1031,7 @@ pub async fn ateliers(State(state): State<AppState>, jar: CookieJar) -> Response
 
     render_template(AteliersTemplate {
         page_title: "Tous les ateliers & calculateurs interactifs — L'Atelier du Sol Vivant",
-        meta_description: "Index complet et filtrable des 68 ateliers pratiques, simulateurs et calculateurs agronomiques du cours de maraîchage biologique manuel.",
+        meta_description: "Index complet et filtrable des 74 ateliers pratiques, simulateurs et calculateurs agronomiques du cours de maraîchage biologique manuel.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),

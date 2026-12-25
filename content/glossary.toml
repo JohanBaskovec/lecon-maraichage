@@ -3071,3 +3071,201 @@ chapter_number = "18.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "glossaire-savon-noir-bicarbonate.webp"
 aliases = ["bicarbonate de potassium", "bicarbonate"]
+
+[[entries]]
+slug = "tracteur-a-poules"
+term = "Tracteur à poules (chicken tractor)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Enclos mobile léger sans fond déplacé de planche en planche uniquement après récolte : les poules y grattent les résidus, dévorent larves et limaces et fertilisent sans jamais saccager les cultures actives."
+chapter_number = "21.2"
+chapter_slug = "basse-cour-oeufs-et-viande"
+image = "basse-cour-tracteur-poules-canards.webp"
+aliases = ["tracteur à poules", "chicken tractor"]
+
+[[entries]]
+slug = "canard-coureur-indien"
+term = "Canard coureur indien"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Race de canard au port très dressé prisée au potager bio : ses pattes palmées ne grattent pas les paillis et il régule efficacement limaces et escargots (exige un point d'eau profond quotidien pour rincer ses narines)."
+chapter_number = "21.2"
+chapter_slug = "basse-cour-oeufs-et-viande"
+image = "basse-cour-tracteur-poules-canards.webp"
+aliases = ["canard coureur", "canards coureurs", "coureur indien"]
+
+[[entries]]
+slug = "fientes"
+term = "Fientes (de volailles)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Déjections de poules, canards ou pigeons, très concentrées en azote ammoniacal et en phosphore (C/N ~7–10). Brûlantes si utilisées fraîches : toujours les composter 6 mois avec 2 volumes de paille ou feuilles mortes."
+chapter_number = "21.1"
+chapter_slug = "fumiers-et-amendements-animaux"
+image = "fumiers-comparaison-six-especes.webp"
+aliases = ["fiente", "fientes"]
+
+[[entries]]
+slug = "laine-mouton-paillage"
+term = "Laine de mouton (en paillage)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Toison brute non lavée utilisée comme paillage horticole : retient jusqu'à 3 fois son poids en eau, isole le sol, freine les limaces et libère très lentement 10 à 12 % d'azote sur 1 à 2 ans."
+chapter_number = "21.1"
+chapter_slug = "fumiers-et-amendements-animaux"
+image = "fumiers-comparaison-six-especes.webp"
+aliases = ["laine de mouton", "laine brute"]
+
+[[entries]]
+slug = "aminopyralide"
+term = "Aminopyralide (herbicide persistant)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Désherbant sélectif utilisé sur prairies ou céréales conventionnelles qui résiste à la digestion des herbivores ET au compostage. Quelques traces dans un fumier ou foin tordent les feuilles et stérilisent tomates, haricots et pommes de terre (détectable par le test du haricot en 10 jours)."
+chapter_number = "21.1"
+chapter_slug = "fumiers-et-amendements-animaux"
+image = "compostage-fumier-securite-sanitaire.webp"
+aliases = ["aminopyralide", "clopyralide"]
+
+[[entries]]
+slug = "ivermectine"
+term = "Ivermectine (vermifuge)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Antiparasitaire chimique (lactone macrocyclique) fréquemment administré aux chevaux, bovins ou moutons : excrété pendant 2 à 4 semaines dans les crottins, il décime les bousiers, collemboles et vers de terre du sol."
+chapter_number = "21.1"
+chapter_slug = "fumiers-et-amendements-animaux"
+image = "compostage-fumier-securite-sanitaire.webp"
+aliases = ["ivermectine", "vermifuge", "vermifuges"]
+
+[[entries]]
+slug = "ugb"
+term = "UGB (Unité Gros Bétail)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Unité agronomique mesurant la charge animale sur une prairie afin d'éviter le surpâturage : 1 vache laitière = 1 UGB (~1 à 1,5 ha), 1 brebis ou chèvre = 0,15 UGB, 1 cheval de trait = 0,8 à 1 UGB."
+chapter_number = "21.3"
+chapter_slug = "producteurs-lait-et-laine"
+image = "ruminants-lait-laine-ecopaturage.webp"
+aliases = ["UGB"]
+
+[[entries]]
+slug = "paturage-tournant"
+term = "Pâturage tournant dynamique"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Gestion de prairie divisée en 4 à 8 paddocks pâturés brièvement (3–5 jours) puis mis au repos 25 à 40 jours : maximise la repousse de l'herbe et casse le cycle des parasites internes (strongles)."
+chapter_number = "21.3"
+chapter_slug = "producteurs-lait-et-laine"
+image = "paturage-tournant-laine-lait.webp"
+aliases = ["pâturage tournant", "paddock", "paddocks", "strongles"]
+
+[[entries]]
+slug = "lactoserum"
+term = "Lactosérum (petit-lait)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Liquide jaune-vert riche en protéines solubles et minéraux obtenu lors de l'égouttage du caillé fromager. Au lieu d'être jeté, il se valorise dans l'alimentation des poules/porcs ou dilué au compost."
+chapter_number = "21.3"
+chapter_slug = "producteurs-lait-et-laine"
+image = "paturage-tournant-laine-lait.webp"
+aliases = ["lactosérum", "petit-lait"]
+
+[[entries]]
+slug = "presure"
+term = "Présure (coagulation du lait)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Enzyme coagulante (traditionnellement extraite de la caillette ou d'origine microbienne/végétale) ajoutée au lait tiède avec des ferments lactiques pour obtenir le caillé fromager."
+chapter_number = "21.3"
+chapter_slug = "producteurs-lait-et-laine"
+image = "paturage-tournant-laine-lait.webp"
+aliases = ["présure", "caillé"]
+
+[[entries]]
+slug = "varroa"
+term = "Varroa destructor"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Acarien parasite présent dans la quasi-totalité des ruches en France qui affaiblit les abeilles et transmet des virus mortels. Impose un comptage régulier et des traitements bio adaptés (thymol, acide oxalique)."
+chapter_number = "21.4"
+chapter_slug = "apiculture-abeilles-miel-cire"
+image = "sante-ruche-varroa-implantation.webp"
+aliases = ["Varroa", "Varroa destructor"]
+
+[[entries]]
+slug = "frelon-asiatique"
+term = "Frelon asiatique (Vespa velutina)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Prédateur invasif des abeilles chassant en vol stationnaire devant les ruches de fin d'été à l'automne. On protège les entrées avec des grilles/muselières sélectives plutôt qu'avec des pièges non sélectifs."
+chapter_number = "21.4"
+chapter_slug = "apiculture-abeilles-miel-cire"
+image = "sante-ruche-varroa-implantation.webp"
+aliases = ["frelon asiatique", "Vespa velutina"]
+
+[[entries]]
+slug = "propolis"
+term = "Propolis"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Résine végétale récoltée par les abeilles sur les bourgeons d'arbres (peuplier, bouleau, conifères) pour colmater les fissures et assainir la ruche grâce à ses propriétés antiseptiques et antifongiques."
+chapter_number = "21.4"
+chapter_slug = "apiculture-abeilles-miel-cire"
+image = "apiculture-ruche-produits-potager.webp"
+aliases = ["propolis"]
+
+[[entries]]
+slug = "cire-abeille"
+term = "Cire d'abeille"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Cire naturelle sécrétée par les abeilles pour bâtir les rayons et operculer le miel. Fondue avec une huile végétale, elle permet de fabriquer un baume hydrofuge pour outils et un mastic de greffage naturel."
+chapter_number = "21.4"
+chapter_slug = "apiculture-abeilles-miel-cire"
+image = "apiculture-ruche-produits-potager.webp"
+aliases = ["cire d'abeille", "opercules"]
+
+[[entries]]
+slug = "traction-animale"
+term = "Traction animale maraîchère"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Utilisation raisonnée d'un âne ou d'un cheval de trait léger attelé à des porte-outils sur roues (Kassine, bineuse, buttoir) pour biner, butter et transporter sur 0,4 à 2,5 ha avec un très faible tassement du sol."
+chapter_number = "21.5"
+chapter_slug = "traction-animale-microferme"
+image = "traction-animale-outils-maraichage.webp"
+aliases = ["traction animale", "Kassine", "porte-outils"]
+
+[[entries]]
+slug = "napi"
+term = "NAPI (déclaration de ruches)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Numéro d'Apiculteur attribué lors de la déclaration annuelle obligatoire des ruches en France (du 1ᵉʳ septembre au 31 décembre), exigée dès la toute première ruche même sans vente de miel."
+chapter_number = "21.6"
+chapter_slug = "reglementation-elevage-sanitaire"
+image = "reglementation-elevage-declarations.webp"
+aliases = ["NAPI"]
+
+[[entries]]
+slug = "ede-sire-ddpp"
+term = "EDE, SIRE & DDPP (déclarations élevage)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Trois organismes clés en France : l'EDE identifie ovins, caprins, bovins et porcs dès le 1ᵉʳ animal ; le SIRE (IFCE) gère puce et livret des équidés ; la DDPP encadre l'hygiène sanitaire des ventes de produits animaux (œufs, lait, viande)."
+chapter_number = "21.6"
+chapter_slug = "reglementation-elevage-sanitaire"
+image = "reglementation-elevage-declarations.webp"
+aliases = ["EDE", "SIRE", "DDPP", "EANA"]
+
+[[entries]]
+slug = "espece-gregaire"
+term = "Espèce grégaire & bien-être animal"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Qualifie un animal qui a besoin de vivre en groupe pour son équilibre psychologique et physiologique (poules, canards, brebis, chèvres, chevaux, ânes). En élevage familial, on n'isole jamais un animal grégaire seul."
+chapter_number = "21.6"
+chapter_slug = "reglementation-elevage-sanitaire"
+image = "ruminants-lait-laine-ecopaturage.webp"
+aliases = ["grégaire", "grégaires", "myiases"]

@@ -78,7 +78,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("application/ld+json"));
     assert!(html.contains("/manifest.webmanifest"));
     assert!(html.contains("Aller au contenu principal"));
-    assert!(html.contains("58 chapitres complets"));
+    assert!(html.contains("64 chapitres complets"));
     assert!(html.contains("<script type=\"importmap\">"));
     assert!(html.contains("href=\"/ce-mois\""));
     assert!(html.contains("href=\"/premiers-gestes\""));
@@ -546,6 +546,77 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         assert!(html.contains("id=\"toc-details\""));
     }
 
+    // All 6 Module 21 (Animaux & produits animaux) chapters with their plates, interactive workshops & field missions
+    let m21_chapters = [
+        (
+            "fumiers-et-amendements-animaux",
+            "atelier-fumiers",
+            "fumiers-comparaison-six-especes.webp",
+            "widget-fumiers.js",
+        ),
+        (
+            "basse-cour-oeufs-et-viande",
+            "atelier-basse-cour",
+            "basse-cour-tracteur-poules-canards.webp",
+            "widget-basse-cour.js",
+        ),
+        (
+            "producteurs-lait-et-laine",
+            "atelier-ruminants",
+            "ruminants-lait-laine-ecopaturage.webp",
+            "widget-ruminants.js",
+        ),
+        (
+            "apiculture-abeilles-miel-cire",
+            "atelier-apiculture",
+            "apiculture-ruche-produits-potager.webp",
+            "widget-apiculture.js",
+        ),
+        (
+            "traction-animale-microferme",
+            "atelier-traction-animale",
+            "traction-animale-outils-maraichage.webp",
+            "widget-traction-animale.js",
+        ),
+        (
+            "reglementation-elevage-sanitaire",
+            "atelier-reglementation-animaux",
+            "reglementation-elevage-declarations.webp",
+            "widget-reglementation-animaux.js",
+        ),
+    ];
+    for (slug, widget_id, plate, script_name) in m21_chapters {
+        let res = app
+            .clone()
+            .oneshot(
+                Request::get(format!("/cours/{slug}"))
+                    .body(Body::empty())
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
+        assert_eq!(res.status(), StatusCode::OK, "chapter {slug} failed");
+        let html = body_text(res).await;
+        assert!(
+            html.contains(&format!("data-widget=\"{widget_id}\"")),
+            "chapter {slug} missing widget {widget_id}"
+        );
+        assert!(html.contains(plate), "chapter {slug} missing plate {plate}");
+        assert!(
+            html.contains("id=\"mission-terrain\""),
+            "chapter {slug} missing field mission"
+        );
+        assert!(
+            html.contains("glossary-inline-term"),
+            "chapter {slug} missing inline glossary tooltips"
+        );
+        assert!(
+            html.contains(&format!("/static/js/{script_name}?v=")),
+            "chapter {slug} missing script {script_name}"
+        );
+        assert!(html.contains("id=\"quiz-data\""));
+    }
+
     // Glossary, crops, diagnostics, calendar & sheets integrity loaded from TOML
     let catalog = CourseCatalog::load().expect("catalog");
     assert!(catalog.glossary.len() >= 150);
@@ -923,8 +994,8 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
 
     // Every glossary entry (287+) uses one of the 4 canonical filter categories and has an illustration
     assert!(
-        catalog.glossary.len() >= 285,
-        "expected >= 285 glossary entries, found {}",
+        catalog.glossary.len() >= 300,
+        "expected >= 300 glossary entries, found {}",
         catalog.glossary.len()
     );
     for entry in &catalog.glossary {
@@ -963,9 +1034,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (358 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (370 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 358, "expected 358 botanical WebP plates");
+    assert_eq!(all_webps.len(), 370, "expected 370 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
@@ -1339,7 +1410,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille Jardin"));
     assert!(dash.contains("Atelier pratique"));
-    assert!(dash.contains("2 / 58"));
+    assert!(dash.contains("2 / 64"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("Mon Potager"));
     assert!(dash.contains("id=\"revision-bank\""));
@@ -1988,7 +2059,7 @@ async fn recovery_code_missions_and_challenge_flow() {
         .unwrap(),
     )
     .await;
-    assert!(dash_html.contains("1 / 58"));
+    assert!(dash_html.contains("1 / 64"));
     assert!(dash_html.contains("89 / 100"));
 }
 
@@ -2210,7 +2281,7 @@ async fn new_directory_pages_cycles_nav_and_companion_matrix() {
         .unwrap();
     assert_eq!(ateliers_res.status(), StatusCode::OK);
     let ateliers_html = body_text(ateliers_res).await;
-    assert!(ateliers_html.contains("Les 68 ateliers"));
+    assert!(ateliers_html.contains("Les 74 ateliers"));
     assert!(ateliers_html.contains("data-exercise-id=\"test-bocal\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-cah-ph\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-mecanisation\""));

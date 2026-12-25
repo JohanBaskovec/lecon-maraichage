@@ -1,0 +1,149 @@
+import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+
+const host = document.querySelector('[data-widget="atelier-basse-cour"]');
+
+if (host) {
+  let state = {
+    hens: 4,
+    ducks: 0,
+    rabbits: 0,
+    yardM2: 120,
+    hasFence: true,
+    hasHolidayRelay: true,
+  };
+  let done = isExerciseCompletedLocal("atelier-basse-cour");
+  let interactions = 0;
+
+  function compute(s) {
+    const totalBirds = s.hens + s.ducks;
+    const eggsYear = s.hens * 185 + s.ducks * 140;
+    const manureKgYear = Math.round(s.hens * 38 + s.ducks * 42 + s.rabbits * 22);
+    const grainCostYear = Math.round(s.hens * 52 + s.ducks * 58 + s.rabbits * 32);
+    const minYardM2 = s.hens * 15 + s.ducks * 25 + s.rabbits * 6;
+    const dailyMin = Math.round(8 + (totalBirds > 0 ? 7 : 0) + (s.ducks > 0 ? 8 : 0) + (s.rabbits > 0 ? 10 : 0));
+
+    const alerts = [];
+    let verdict = "ok";
+
+    if (s.hens === 1 || s.ducks === 1) {
+      verdict = "warn";
+      alerts.push("Poules et canards sont grégaires : accueillez toujours au minimum 2 à 3 individus de la même espèce.");
+    }
+    if (s.yardM2 < minYardM2 && minYardM2 > 0) {
+      verdict = "warn";
+      alerts.push(`Parcours trop petit (${s.yardM2} m² vs ~${minYardM2} m² conseillés) : l'herbe disparaîtra vite, créant boue, odeurs et parasitisme.`);
+    }
+    if (!s.hasFence && totalBirds > 0) {
+      verdict = "warn";
+      alerts.push("Sans séparation physique (ou tracteur mobile post-récolte), les poules détruiront vos semis et paillis en quelques minutes !");
+    }
+    if (!s.hasHolidayRelay) {
+      verdict = "warn";
+      alerts.push("Astreinte 365 j/an : identifiez un voisin ou proche fiable avant l'arrivée des animaux pour l'eau, la nourriture et la fermeture nocturne.");
+    }
+    if (totalBirds > 50) {
+      verdict = "warn";
+      alerts.push("Seuil > 50 volailles : vous quittez le cadre basse-cour familiale (enregistrement DDPP et prophylaxie obligatoires — voir Ch. 21.6).");
+    }
+    if (s.ducks > 0) {
+      alerts.push("Canards coureurs : prévoyez un bassin profond de 15–20 cm renouvelé chaque jour sur caillebotis drainant.");
+    }
+
+    return { eggsYear, manureKgYear, grainCostYear, minYardM2, dailyMin, alerts, verdict };
+  }
+
+  function render() {
+    const r = compute(state);
+    host.innerHTML = `
+      <div class="widget-head">
+        <div>
+          <h4>Dimensionneur de basse-cour au potager</h4>
+          <p class="muted">Estimez production d'œufs, fumier, surface anti-boue, budget grain bio et charge quotidienne.</p>
+        </div>
+        <span class="widget-status ${done ? "is-done" : ""}">${done ? "✓ Atelier validé" : "Simulateur interactif"}</span>
+      </div>
+
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Poules pondeuses (races rustiques) : <strong>${state.hens}</strong></span>
+          <input type="range" min="0" max="15" step="1" value="${state.hens}" data-r="hens" />
+        </label>
+        <label class="lab-field">
+          <span>Canards coureurs indiens (anti-limaces) : <strong>${state.ducks}</strong></span>
+          <input type="range" min="0" max="8" step="1" value="${state.ducks}" data-r="ducks" />
+        </label>
+        <label class="lab-field">
+          <span>Lapins fermiers (clapier mobile) : <strong>${state.rabbits}</strong></span>
+          <input type="range" min="0" max="10" step="1" value="${state.rabbits}" data-r="rabbits" />
+        </label>
+        <label class="lab-field">
+          <span>Surface de parcours herbeux : <strong>${state.yardM2} m²</strong></span>
+          <input type="range" min="20" max="500" step="10" value="${state.yardM2}" data-r="yardM2" />
+        </label>
+      </div>
+
+      <div class="lab-checks-row" style="display:flex;flex-wrap:wrap;gap:0.75rem 1.25rem;margin:0.8rem 0 1rem;">
+        <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.94rem;cursor:pointer;">
+          <input type="checkbox" data-c="hasFence" ${state.hasFence ? "checked" : ""} />
+          <span>Potager clôturé (ou tracteur mobile uniquement post-récolte)</span>
+        </label>
+        <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.94rem;cursor:pointer;">
+          <input type="checkbox" data-c="hasHolidayRelay" ${state.hasHolidayRelay ? "checked" : ""} />
+          <span>Relais voisinage prévu pour les week-ends & vacances</span>
+        </label>
+      </div>
+
+      <div class="calc-kpi-grid">
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Production d'œufs estimée</span>
+          <strong class="calc-kpi-val">~${r.eggsYear.toLocaleString("fr-FR")} / an</strong>
+          <small>≈ ${Math.round(r.eggsYear / 52)} œufs par semaine (races rustiques)</small>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Fumier & fientes produits</span>
+          <strong class="calc-kpi-val">~${r.manureKgYear} kg / an</strong>
+          <small>Fientes à composter 6 mois avec paille/feuilles</small>
+        </div>
+        <div class="calc-kpi">
+          <span class="calc-kpi-label">Budget grain bio & temps</span>
+          <strong class="calc-kpi-val">~${r.grainCostYear} € / an</strong>
+          <small>~${r.dailyMin} min/jour · surface min. ${r.minYardM2} m²</small>
+        </div>
+      </div>
+
+      <div class="lab-result ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;">
+        ${r.alerts.length ? `<ul style="margin:0;padding-left:1.2rem;">${r.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>` : `<p style="margin:0;"><strong>Équilibre cohérent :</strong> parcours suffisant, potager protégé et charge réaliste pour un foyer.</p>`}
+      </div>
+
+      <div class="lab-footer-actions" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate">
+          ${done ? "✓ Projet basse-cour validé" : "Valider mon dimensionnement basse-cour"}
+        </button>
+      </div>
+    `;
+
+    host.querySelectorAll("[data-r]").forEach((inp) => {
+      inp.addEventListener("input", () => {
+        state[inp.dataset.r] = Number(inp.value);
+        interactions += 1;
+        render();
+      });
+    });
+    host.querySelectorAll("[data-c]").forEach((chk) => {
+      chk.addEventListener("change", () => {
+        state[chk.dataset.c] = chk.checked;
+        interactions += 1;
+        render();
+      });
+    });
+    host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
+      if (!done) {
+        done = true;
+        recordExerciseComplete("atelier-basse-cour", { hens: state.hens, ducks: state.ducks, rabbits: state.rabbits, interactions });
+        render();
+      }
+    });
+  }
+
+  render();
+}
