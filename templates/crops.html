@@ -100,21 +100,30 @@
 
         <dl class="crop-specs">
           <div><dt>Profondeur</dt><dd>{{ c.depth_mm }}</dd></div>
-          <div><dt>T° sol &amp; levée</dt><dd>{{ c.temp_soil }} ({{ c.germination_days }})</dd></div>
           <div><dt>Espacement</dt><dd>{{ c.spacing }} · {{ c.rows_per_bed }}</dd></div>
-          <div><dt>Soleil &amp; eau</dt><dd>{{ c.sun_hours }} · {{ c.water_need }}</dd></div>
-          <div><dt>Compost</dt><dd>{{ c.compost_need }}</dd></div>
+          <div><dt>Température du sol</dt><dd>{{ c.temp_soil }}</dd></div>
+          <div><dt>Levée</dt><dd>{{ c.germination_days }}</dd></div>
+          <div><dt>Soleil</dt><dd>{{ c.sun_hours }}</dd></div>
+          <div><dt>Eau</dt><dd>{{ c.water_need }}</dd></div>
+          <div class="spec-wide"><dt>Compost</dt><dd>{{ c.compost_need }}</dd></div>
         </dl>
 
         <div class="crop-notes">
           <p><strong>Geste clé :</strong> {{ c.key_gesture }}</p>
           <p><strong>Vigilance bio :</strong> {{ c.main_issue }}</p>
-          <p><strong>Récolte &amp; garde :</strong> {{ c.harvest_tip }} <em>({{ c.storage_tip }})</em></p>
+          <p><strong>Récolte :</strong> {{ c.harvest_tip }}</p>
+          <p><strong>Garde :</strong> {{ c.storage_tip }}</p>
         </div>
 
         <div class="crop-companions">
-          <span class="comp-ok"><strong>Alliés :</strong> {% for comp in c.companions %}{% if !loop.first %}, {% endif %}{{ comp }}{% endfor %}</span>
-          <span class="comp-no"><strong>À éloigner :</strong> {% for av in c.avoid %}{% if !loop.first %}, {% endif %}{{ av }}{% endfor %}</span>
+          <div class="comp-ok">
+            <strong>Alliés :</strong> {% for comp in c.companions %}{% if !loop.first %}, {% endif %}{{ comp }}{% endfor %}
+            {% if !c.companions_reason.is_empty() %}<span class="comp-why">{{ c.companions_reason }}</span>{% endif %}
+          </div>
+          <div class="comp-no">
+            <strong>À éloigner :</strong> {% for av in c.avoid %}{% if !loop.first %}, {% endif %}{{ av }}{% endfor %}
+            {% if !c.avoid_reason.is_empty() %}<span class="comp-why">{{ c.avoid_reason }}</span>{% endif %}
+          </div>
         </div>
 
         <a class="glossary-link" href="/cours/{{ c.chapter_slug }}">Approfondir au Chapitre {{ c.chapter_number }} →</a>

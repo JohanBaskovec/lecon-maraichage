@@ -133,7 +133,11 @@ pub struct CropEntry {
     pub compost_need: String,
     pub water_need: String,
     pub companions: Vec<String>,
+    #[serde(default)]
+    pub companions_reason: String,
     pub avoid: Vec<String>,
+    #[serde(default)]
+    pub avoid_reason: String,
     pub key_gesture: String,
     pub main_issue: String,
     pub harvest_tip: String,
@@ -897,7 +901,7 @@ impl CourseCatalog {
                 "title": c.name,
                 "snippet": format!("{} — {} · {}", c.mode, c.spacing, c.key_gesture),
                 "url": format!("/legumes#legume-{}", c.slug),
-                "keywords": format!("{} {} {} {}", c.family, c.companions.join(" "), c.main_issue, c.storage_tip),
+                "keywords": format!("{} {} {} {} {} {}", c.family, c.companions.join(" "), c.companions_reason, c.avoid_reason, c.main_issue, c.storage_tip),
             }));
         }
         for s in &sheets {

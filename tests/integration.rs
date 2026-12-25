@@ -921,10 +921,10 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(exam_html.contains("/static/js/page-examen.js?v="));
     assert!(!exam_html.contains("onclick="));
 
-    // Every glossary entry (226+) uses one of the 4 canonical filter categories on /glossaire
+    // Every glossary entry (270+) uses one of the 4 canonical filter categories on /glossaire
     assert!(
-        catalog.glossary.len() >= 220,
-        "expected >= 220 glossary entries, found {}",
+        catalog.glossary.len() >= 270,
+        "expected >= 270 glossary entries, found {}",
         catalog.glossary.len()
     );
     for entry in &catalog.glossary {
@@ -939,9 +939,23 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (298 total) is served AND referenced by the course (zero orphans)
+    // Every crop explains why allies work and why certain neighbors should be avoided
+    for crop in &catalog.crops {
+        assert!(
+            !crop.companions_reason.trim().is_empty(),
+            "missing companions_reason on crop '{}'",
+            crop.slug
+        );
+        assert!(
+            !crop.avoid_reason.trim().is_empty(),
+            "missing avoid_reason on crop '{}'",
+            crop.slug
+        );
+    }
+
+    // Every embedded WebP illustration (307 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 298, "expected 298 botanical WebP plates");
+    assert_eq!(all_webps.len(), 307, "expected 307 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

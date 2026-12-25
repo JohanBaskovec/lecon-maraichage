@@ -2094,17 +2094,6 @@ image = "legumes-hiver-mache-epinard-tunnel.webp"
 aliases = ["P30"]
 
 [[entries]]
-slug = "outils-manuels-base"
-term = "Plantoir, cordeau & sarcloir oscillant"
-category_key = "gestes"
-category_label = "Outils & Gestes"
-definition = "Trois des six outils manuels clés : le cordeau (ficelle tendue entre 2 piquets) trace des rangs droits, le plantoir (en T) ouvre un trou propre à la bonne profondeur pour repiquer, et le sarcloir oscillant coupe les jeunes herbes debout sans mal de dos."
-chapter_number = "2.1"
-chapter_slug = "les-six-outils-manuels"
-image = "six-outils-planche.webp"
-aliases = ["plantoir", "cordeau", "sarcloir oscillant"]
-
-[[entries]]
 slug = "fermentation-thermophile"
 term = "Fermentation & bactéries thermophiles"
 category_key = "sol"
@@ -2407,3 +2396,497 @@ chapter_number = "16.6"
 chapter_slug = "mecanisation-automatisation-couts"
 aliases = ["hors-sol"]
 
+[[entries]]
+slug = "plantoir"
+term = "Plantoir (en T)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Bâton de bois dur (frêne ou buis) taillé en pointe conique avec une poignée transversale en T. Il ouvre en un geste un trou calibré dans la terre meuble pour repiquer à la bonne profondeur des plants à racines nues (poireaux, oignons, salades) ou de petites mottes, puis refermer (borner) la terre autour des racines."
+chapter_number = "2.1"
+chapter_slug = "les-six-outils-manuels"
+image = "plantoir-repiquage-poireau.webp"
+aliases = ["plantoir", "plantoir en bois", "plantoir en T"]
+
+[[entries]]
+slug = "cordeau"
+term = "Cordeau de jardin"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Ficelle en jute ou en lin tendue bien droite entre deux piquets de bois pointus au ras du sol. Il sert à délimiter les planches permanentes et à tracer des sillons rectilignes : un rang parfaitement droit se désherbe trois fois plus vite au sarcloir oscillant sans risquer de couper les jeunes légumes."
+chapter_number = "2.1"
+chapter_slug = "les-six-outils-manuels"
+image = "glossaire-cordeau.webp"
+aliases = ["cordeau", "cordeaux"]
+
+[[entries]]
+slug = "sarcloir-oscillant"
+term = "Sarcloir oscillant"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Outil de désherbage manuel muni d'une fine lame en acier en forme d'étrier qui pivote légèrement d'avant en arrière au bout d'un long manche. Il glisse horizontalement à 1–2 cm sous la surface pour trancher les toutes jeunes adventices dès le stade « fil blanc » ou cotylédons, debout et sans mal de dos."
+chapter_number = "2.1"
+chapter_slug = "les-six-outils-manuels"
+image = "sarcloir-fil-blanc.webp"
+aliases = ["sarcloir oscillant", "sarcloir"]
+
+[[entries]]
+slug = "rateau-droit"
+term = "Râteau droit maraîcher"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Râteau à tête droite en acier forgé rigide muni de 12 à 16 dents courtes sur un manche arrivant à l'épaule (à ne pas confondre avec un balai à gazon souple). Il émiette les petites mottes, nivelle finement le lit de semence avant le semis, puis sert — retourné dents vers le haut — à plomber doucement les sillons avec son dos plat."
+chapter_number = "2.1"
+chapter_slug = "les-six-outils-manuels"
+image = "glossaire-rateau-droit.webp"
+aliases = ["râteau", "râteau droit", "râteau maraîcher"]
+
+[[entries]]
+slug = "arrosoir-pomme-fine"
+term = "Arrosoir à pomme fine"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Arrosoir (en zinc durable ou plastique épais, idéalement 6 à 8 L pour ménager le dos) équipé d'une pomme à trous très fins. En orientant les trous vers le haut, l'eau retombe en pluie douce par gravité sans déplacer les petites graines ni former de croûte de battance."
+chapter_number = "2.1"
+chapter_slug = "les-six-outils-manuels"
+image = "arrosoir-pomme-haut.webp"
+aliases = ["arrosoir", "arrosoir à pomme", "arrosoir à pomme fine"]
+
+[[entries]]
+slug = "binette"
+term = "Binette"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Outil manuel traditionnel composé d'une lame plate trapézoïdale en acier inclinée au bout d'un long manche. Elle sert à casser la croûte superficielle de battance (sur 2 cm maximum), désherber entre les rangs et ramener un peu de terre au pied des légumes (petit buttage)."
+chapter_number = "2.2"
+chapter_slug = "affuter-et-entretenir"
+image = "glossaire-binette.webp"
+aliases = ["binette", "binettes"]
+
+[[entries]]
+slug = "beche"
+term = "Bêche & fourche-bêche"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "La bêche plate possède un fer plein tranchant utile pour découper une bordure nette ou prélever une motte intacte (test bêche VESS), mais retourner la terre à la bêche bouleverse la vie du sol et crée une semelle de labour. La fourche-bêche (4 dents plates) permet d'ameublir ponctuellement ou d'extraire des vivaces sans sectionner les vers de terre."
+chapter_number = "2.1"
+chapter_slug = "les-six-outils-manuels"
+image = "glossaire-beche.webp"
+aliases = ["bêche", "fourche-bêche"]
+
+[[entries]]
+slug = "lime-plate"
+term = "Lime plate à main"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Outil d'affûtage manuel en acier strié qui ravive le tranchant des lames sans chauffer ni détremper l'acier (contrairement à une meuleuse). On utilise une lime demi-douce pour les lames fines (sarcloir oscillant, sécateur) et une lime bâtarde pour les fers épais ou ébréchés (binette, bêche), toujours en poussant dans un seul sens à 25–30°."
+chapter_number = "2.2"
+chapter_slug = "affuter-et-entretenir"
+image = "glossaire-lime-plate.webp"
+aliases = ["lime plate", "lime plate à main", "lime demi-douce", "lime bâtarde"]
+
+[[entries]]
+slug = "secateur"
+term = "Sécateur"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Ciseaux de taille robustes à une main (préférer un modèle à lame franche / by-pass qui coupe net sans écraser les tissus). Indispensable pour tailler les feuilles malades, récolter proprement courges et courgettes, prélever des boutures et rabattre les engrais verts."
+chapter_number = "2.1"
+chapter_slug = "les-six-outils-manuels"
+image = "glossaire-secateur.webp"
+aliases = ["sécateur", "sécateurs"]
+
+[[entries]]
+slug = "transplantoir"
+term = "Transplantoir"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Petite pelle à main étroite et incurvée en acier forgé (souvent graduée en centimètres sur la lame). Il sert à creuser un trou précis et calibré pour planter des jeunes légumes élevés en godets (tomates, courgettes, choux, aromatiques) ou pour rempoter proprement."
+chapter_number = "2.1"
+chapter_slug = "les-six-outils-manuels"
+image = "glossaire-transplantoir.webp"
+aliases = ["transplantoir", "transplantoirs"]
+
+[[entries]]
+slug = "griffe-croc"
+term = "Griffe & croc de jardin"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Deux outils complémentaires de travail très superficiel (2 à 5 cm) : la griffe à 3 dents brise la croûte superficielle et aère entre les plants, tandis que le croc à 4 dents recourbées émiette les mottes et incorpore légèrement le compost en surface sans jamais retourner le sol."
+chapter_number = "2.1"
+chapter_slug = "les-six-outils-manuels"
+image = "glossaire-griffe-croc.webp"
+aliases = ["griffe", "croc"]
+
+[[entries]]
+slug = "motoculteur"
+term = "Motoculteur"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Machine motorisée équipée de fraises rotatives qui tournent vite dans la terre. En maraîchage sur sol vivant, on évite absolument le motoculteur : il pulvérise les agrégats (provoquant une croûte de battance), tue les vers de terre, bouture les rhizomes de chiendent ou liseron en centaines de nouveaux plants et crée une semelle de labour compacte juste sous les fraises."
+chapter_number = "3.1"
+chapter_slug = "tracer-une-planche"
+image = "glossaire-motoculteur.webp"
+aliases = ["motoculteur", "motoculteurs"]
+
+[[entries]]
+slug = "seve"
+term = "Sève (brute & élaborée)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Liquide vital qui circule dans les vaisseaux de la plante. La sève brute (eau + sels minéraux puisés par les racines) monte vers les feuilles par le xylème ; la sève élaborée (eau + sucres produits par photosynthèse) redescend par le phloème pour nourrir fruits, tiges, racines et graines."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+image = "schema-photosynthese-seve.webp"
+aliases = ["sève", "sève brute", "sève élaborée"]
+
+[[entries]]
+slug = "huile-siccative"
+term = "Huile siccative (vs non siccative)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Une huile siccative (comme l'huile de lin) durcit et polymérise au contact de l'oxygène par une réaction exothermique : idéale pour nourrir et imperméabiliser un manche en bois (attention : étendre le chiffon à plat pour éviter tout risque d'auto-inflammation !). À l'inverse, une huile non siccative (camélia, huile minérale) reste fluide sans coller et protège efficacement les lames en acier contre la rouille."
+chapter_number = "2.2"
+chapter_slug = "affuter-et-entretenir"
+image = "entretien-outils-huile.webp"
+aliases = ["siccative", "non siccative", "huile non siccative", "exothermique", "polymérisation", "polymérise"]
+
+[[entries]]
+slug = "hygroscopique"
+term = "Hygroscopique"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Se dit d'une matière (comme le bois de frêne d'un manche d'outil, le sel ou certains terreaux) capable d'absorber puis de relâcher l'humidité de l'air ambiant. Sans protection à l'huile de lin, un manche en bois hygroscopique gonfle sous la pluie, se rétracte au soleil, finit par fendre et forme des échardes."
+chapter_number = "2.2"
+chapter_slug = "affuter-et-entretenir"
+image = "manche-frene-huile-lin.webp"
+aliases = ["hygroscopique"]
+
+[[entries]]
+slug = "hydrophobe"
+term = "Hydrophobe"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Qui repousse l'eau (« peur de l'eau »). C'est une qualité recherchée lorsqu'un mince film d'huile protège un outil en acier contre la rouille, mais un piège classique sur un terreau riche en tourbe complètement desséché : devenu hydrophobe, l'eau d'arrosage ruisselle dessus sans pénétrer et impose un trempage prolongé par le bas."
+chapter_number = "2.2"
+chapter_slug = "affuter-et-entretenir"
+image = "seau-sable-huile-outils.webp"
+aliases = ["hydrophobe"]
+
+[[entries]]
+slug = "biseau-morfil"
+term = "Biseau, morfil & trempe (affûtage)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Lors de l'affûtage à la lime, le biseau est la pente du tranchant (25 à 30° pour un outil de sol afin de rester solide face aux graviers), le morfil est la minuscule bavure de métal retournée au dos de la lame qu'on casse d'un coup léger à plat, et la trempe est le traitement thermique qui donne sa dureté à l'acier (qu'une meuleuse détruit en le faisant chauffer)."
+chapter_number = "2.2"
+chapter_slug = "affuter-et-entretenir"
+image = "affutage-lime-sarcloir.webp"
+aliases = ["biseau", "morfil"]
+
+[[entries]]
+slug = "clavette-virole"
+term = "Virole & clavette (manche d'outil)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Pièces de jonction entre la tête métallique d'un outil et son manche en bois : la virole (ou douille) est le manchon en métal qui enserre le bois, et la clavette (ou coin/vis) bloque l'emmanchement sans jeu pour éviter que le manche ne se fende ou ne se détache pendant le travail."
+chapter_number = "2.2"
+chapter_slug = "affuter-et-entretenir"
+image = "manche-frene-huile-lin.webp"
+aliases = ["clavette", "virole"]
+
+[[entries]]
+slug = "fumier"
+term = "Fumier (frais vs composté)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Mélange de déjections animales (cheval, bovin, mouton, volaille) et de litière végétale (paille). Le fumier frais est trop riche en ammoniaque et en graines d'adventices : il brûle les racines et favorise les ravageurs. On l'utilise toujours bien composté (6 à 12 mois, odeur de sous-bois) comme amendement humifère."
+chapter_number = "3.1"
+chapter_slug = "tracer-une-planche"
+image = "tas-compost-couches.webp"
+aliases = ["fumier", "fumiers"]
+
+[[entries]]
+slug = "filet-anti-insectes"
+term = "Filet anti-insectes"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Barrière physique réutilisable à maille très fine (0,8 mm contre altises, mouche de la carotte et mineuse du poireau ; 1,3 à 2 mm contre la piéride du chou), posée sur arceaux dès le semis ou le repiquage. Elle laisse passer la pluie, l'air et la lumière tout en bloquant les pontes sans aucun traitement."
+chapter_number = "7.1"
+chapter_slug = "auxiliaires-et-prevention"
+image = "filet-anti-insectes-arceaux.webp"
+aliases = ["filet anti-insectes", "filet maille fine"]
+
+[[entries]]
+slug = "godet-caissette"
+term = "Godet, caissette & plaque alvéolée"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Contenants de pépinière pour démarrer ses plants à l'abri avant le repiquage : la caissette accueille les semis denses avant repiquage, la plaque alvéolée élève des dizaines de mini-mottes individuelles (salades, poireaux, choux), et le godet (7×7 à 9×9 cm) permet aux plants vigoureux (tomates, courges) de développer une belle motte racinaire."
+chapter_number = "4.2"
+chapter_slug = "semis-en-godets"
+image = "semis-godets-terreau.webp"
+aliases = ["godet", "godets", "caissette", "plaque alvéolée"]
+
+[[entries]]
+slug = "sillon-poquet-volee"
+term = "Sillon, poquet & semis à la volée"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Les trois modes de semis en pleine terre : en sillon (rigole droite tracée au cordeau pour radis, carottes, laitues), en poquet (petit trou regroupant 3 à 5 grosses graines de haricots, courges ou maïs) et à la volée (dispersion régulière en pluie sur toute la planche pour mâche ou engrais verts)."
+chapter_number = "4.1"
+chapter_slug = "lire-un-sachet-et-semer"
+image = "geste-semer-trois-modes.webp"
+aliases = ["sillon", "poquet", "semis en poquet", "à la volée"]
+
+[[entries]]
+slug = "lit-de-semence"
+term = "Lit de semence"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Les 3 à 5 premiers centimètres de terre finement émiettée, nivelée au râteau et débarrassée des gros cailloux avant un semis direct. Un bon lit de semence assure un contact intime entre la graine et la terre humide et une levée régulière."
+chapter_number = "4.1"
+chapter_slug = "lire-un-sachet-et-semer"
+image = "geste-plomber-capillarite.webp"
+aliases = ["lit de semence"]
+
+[[entries]]
+slug = "tamis"
+term = "Tamis de jardin"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Crible à grille métallique (maille de 4 à 10 mm) utilisé pour séparer les éléments grossiers (brindilles, cailloux) du compost mûr ou du terreau maison. Il fournit un substrat fin idéal pour recouvrir les petites graines et fabriquer des mottes pressées."
+chapter_number = "9.2"
+chapter_slug = "mottes-pressees-et-pepiniere"
+image = "compost-tamise-terreau-semis.webp"
+aliases = ["tamis"]
+
+[[entries]]
+slug = "substrat"
+term = "Substrat de culture"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Mélange préparé dans lequel poussent les racines hors pleine terre (godets, mottes, bacs de balcon) : généralement composé de compost tamisé, fibre de bois ou de coco, terre végétale et parfois perlite/pouzzolane pour garantir à la fois rétention d'eau et aération."
+chapter_number = "4.2"
+chapter_slug = "semis-en-godets"
+image = "geste-terreau-semis-vs-universel.webp"
+aliases = ["substrat", "substrats"]
+
+[[entries]]
+slug = "amendement"
+term = "Amendement (vs engrais organique)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Un amendement (compost mûr, fumier composté, BRF, calcaire doux) nourrit et améliore durablement la structure physique, biologique et l'humus du sol. Un engrais organique (corne broyée, sang séché, guano, cendre) apporte plus rapidement des éléments minéraux précis (N, P, K) directement ciblés sur la culture en cours."
+chapter_number = "16.4"
+chapter_slug = "bilan-fertilisation-organique-pro"
+image = "amendements-organiques-equilibre.webp"
+aliases = ["amendement", "amendements", "engrais organique"]
+
+[[entries]]
+slug = "fane"
+term = "Fanes"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Ensemble des tiges et feuilles vertes d'un légume-racine ou tubercule (radis, carotte, navet, betterave, pomme de terre). On coupe les fanes juste après la récolte des radis ou carottes pour stopper la transpiration qui ramollit vite la racine — les fanes de radis, carottes et navets sont délicieuses en soupe ou pesto (jamais celles de pomme de terre, toxiques !)."
+chapter_number = "4.1"
+chapter_slug = "lire-un-sachet-et-semer"
+image = "legume-radis.webp"
+aliases = ["fane", "fanes"]
+
+[[entries]]
+slug = "montaison"
+term = "Montaison (monter en graines)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Allongement brusque de la tige florale d'un légume-feuille ou racine (laitue, épinard, radis, coriandre, oignon) qui passe du stade végétatif à la reproduction. Déclenchée par la chaleur, les jours longs ou un stress hydrique, elle rend les feuilles amères et les racines fibreuses."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+image = "legume-laitue.webp"
+aliases = ["montaison"]
+
+[[entries]]
+slug = "radicule-tigelle"
+term = "Radicule & tigelle"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Premiers organes qui émergent de la graine lors de la germination : la radicule sort en premier et plonge vers le bas (géotropisme) pour ancrer la plantule et puiser l'eau, puis la tigelle se redresse vers la lumière en soulevant les cotylédons hors de terre."
+chapter_number = "1.2"
+chapter_slug = "comment-pousse-une-plante"
+image = "germination-graine-haricot.webp"
+aliases = ["radicule", "tigelle"]
+
+[[entries]]
+slug = "fut-poireau"
+term = "Fût (du poireau)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Partie cylindrique inférieure du poireau formée par l'emboîtement serré des gaines foliaires. Plus on repique le poireau profondément puis qu'on le butte à l'abri de la lumière, plus le fût reste long, blanc et tendre."
+chapter_number = "13.2"
+chapter_slug = "maitrise-racines-alliacees"
+image = "geste-butter-butte.webp"
+aliases = ["fût"]
+
+[[entries]]
+slug = "asphyxie-drainage"
+term = "Asphyxie racinaire & drainage"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Les racines ont besoin d'oxygène autant que d'eau pour respirer. Quand un sol compacté ou un bac sans trous retient l'eau stagnante, l'air est chassé des pores : c'est l'asphyxie racinaire, qui fait pourrir les radicelles. Le drainage désigne la capacité du sol ou du contenant à évacuer l'eau en excès."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+image = "sol-vivant-coupe.webp"
+aliases = ["asphyxie", "drainage"]
+
+[[entries]]
+slug = "turricule"
+term = "Turricule"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Petit tortillon de terre fine déposé en surface par les vers de terre anéciques après digestion d'argile et de matière organique. Ultra-stable et riche en humus, bactéries bénéfiques et minéraux assimilables, c'est le signe visible d'un sol vivant en pleine santé."
+chapter_number = "1.1"
+chapter_slug = "le-sol-vivant"
+image = "vers-de-terre-familles.webp"
+aliases = ["turricule", "turricules"]
+
+[[entries]]
+slug = "port-determine-indetermine"
+term = "Port déterminé vs indéterminé"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Deux modes de croissance (notamment chez la tomate) : une variété à port indéterminé pousse sans arrêt en hauteur, se tuteure et peut voir ses gourmands pincés ; une variété à port déterminé (buissonnante, tomates cerises naines) arrête naturellement sa croissance après quelques bouquets et ne doit jamais être pincée."
+chapter_number = "6.2"
+chapter_slug = "tuteurage-taille-irrigation"
+image = "tuteurage-taille-tomate.webp"
+aliases = ["port déterminé", "port indéterminé"]
+
+[[entries]]
+slug = "hygrometrie"
+term = "Hygrométrie (humidité relative)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Taux de vapeur d'eau présent dans l'air, exprimé en pourcentage (%). Sous serre ou tunnel, une hygrométrie dépassant 85–90 % favorise la condensation sur les feuilles et déclenche mildiou et botrytis (d'où l'aération précoce), tandis qu'en enceinte de greffage ou bouturage, on maintient volontairement 90–95 % pour éviter le flétrissement."
+chapter_number = "14.2"
+chapter_slug = "conduite-serre-froide"
+image = "serre-tunnel-aeration.webp"
+aliases = ["hygrométrie", "humidité relative"]
+
+[[entries]]
+slug = "bulbille-caieu"
+term = "Bulbille & caïeu"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Petits organes de réserve et de multiplication végétative chez les Alliacées : le caïeu est une gousse d'ail détachée du bulbe mère que l'on plante pointe vers le haut ; la bulbille est un minuscule bulbe formé sur la tige ou en périphérie du bulbe (oignon rocambole, ail sauvage, oignon à repiquer)."
+chapter_number = "13.2"
+chapter_slug = "maitrise-racines-alliacees"
+image = "glossaire-tubercule-bulbe.webp"
+aliases = ["bulbille", "bulbilles", "caïeu", "caïeux"]
+
+[[entries]]
+slug = "aleurode-noctuelle"
+term = "Aleurode (mouche blanche) & noctuelle"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Deux ravageurs fréquents au potager : l'aleurode est un minuscule insecte piqueur blanc qui s'envole en nuage sous les feuilles de choux ou tomates (surtout sous serre chaude) ; la noctuelle est un papillon nocturne dont la chenille grise ronge le collet des jeunes plants la nuit ou perfore les tomates et salades."
+chapter_number = "18.3"
+chapter_slug = "biocontrole-pnpp-preuves"
+image = "biocontrole-pnpp-jardin.webp"
+aliases = ["aleurode", "aleurodes", "mouche blanche", "noctuelle", "noctuelles"]
+
+[[entries]]
+slug = "bouillie-bordelaise"
+term = "Bouillie bordelaise (cuivre)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Fongicide minéral à base de sulfate de cuivre et de chaux, autorisé en bio à doses strictement encadrées contre le mildiou. Comme le cuivre est un métal lourd qui s'accumule durablement dans le sol et nuit aux vers de terre et champignons mycorhiziens, on privilégie d'abord la prophylaxie (aération, abri, variétés tolérantes) et on n'y recourt qu'en dernier ressort."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+image = "maladies-feuilles-diagnostic.webp"
+aliases = ["bouillie bordelaise"]
+
+[[entries]]
+slug = "solanacees"
+term = "Solanacées"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Grande famille potagère gourmande en soleil et en humus regroupant tomate, pomme de terre, aubergine, poivron et piment. Elles partagent des maladies (mildiou, verticilliose) et des ravageurs (doryphore) : on évite de les cultiver côte à côte ou deux années de suite sur la même planche (rotation de 4 ans)."
+chapter_number = "5.1"
+chapter_slug = "grandes-familles-legumes"
+image = "legume-tomate.webp"
+aliases = ["Solanacée", "Solanacées"]
+
+[[entries]]
+slug = "brassicacees"
+term = "Brassicacées (Crucifères)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Famille des choux (pommé, kale, brocoli, chou-fleur, Bruxelles), radis, navet, roquette et moutarde, reconnaissable à ses fleurs à 4 pétales en croix. Sensibles aux altises, à la piéride et à la hernie du chou : rotation de 4 ans indispensable et protection facile sous filet maille fine."
+chapter_number = "5.1"
+chapter_slug = "grandes-familles-legumes"
+image = "legume-chou-pomme-kale.webp"
+aliases = ["Brassicacée", "Brassicacées", "Crucifères"]
+
+[[entries]]
+slug = "fabacees"
+term = "Fabacées (Légumineuses)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Famille des haricots, petits pois, fèves, lentilles, pois chiches, trèfles et vesces. Grâce à leur symbiose racinaire avec les bactéries Rhizobium (nodosités), elles fixent l'azote de l'air et enrichissent le sol : ce sont les alliées clés de toute rotation avant les légumes gourmands."
+chapter_number = "5.1"
+chapter_slug = "grandes-familles-legumes"
+image = "legume-haricot-vert.webp"
+aliases = ["Fabacée", "Fabacées", "Légumineuses"]
+
+[[entries]]
+slug = "cucurbitacees"
+term = "Cucurbitacées"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Famille frileuse et très gourmande en compost et en eau regroupant courgette, concombre, potimarron, butternut, melon et pastèque. Plantes monoïques (fleurs mâles et femelles séparées) dépendantes des abeilles et bourdons pour la pollinisation, sensibles à l'oïdium en fin d'été."
+chapter_number = "5.1"
+chapter_slug = "grandes-familles-legumes"
+image = "legume-courgette.webp"
+aliases = ["Cucurbitacée", "Cucurbitacées"]
+
+[[entries]]
+slug = "alliacees"
+term = "Alliacées (Amaryllidacées)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Famille des légumes bulbeux et aromatiques soufrés : oignon, ail, échalote, poireau et ciboulette. Peu gourmands en compost frais, ils redoutent l'excès d'eau stagnante, masquent l'odeur des carottes face à leur mouche, mais sont incompatibles avec les Fabacées."
+chapter_number = "5.1"
+chapter_slug = "grandes-familles-legumes"
+image = "legume-poireau.webp"
+aliases = ["Alliacée", "Alliacées"]
+
+[[entries]]
+slug = "apiacees"
+term = "Apiacées (Ombellifères)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Famille reconnaissable à ses fleurs en ombelles très prisées des auxiliaires (syrphes, coccinelles) : carotte, panais, céleri, fenouil, persil, aneth et coriandre. Leurs graines lèvent lentement (10–21 jours) et demandent un lit de semence fin et maintenu humide sans croûte."
+chapter_number = "5.1"
+chapter_slug = "grandes-familles-legumes"
+image = "legume-carotte.webp"
+aliases = ["Apiacée", "Apiacées", "Ombellifères"]
+
+[[entries]]
+slug = "asteracees"
+term = "Astéracées"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Famille des laitues, chicorées (scarole, frisée), artichauts, topinambours et fleurs compagnes (œillet d'Inde, souci, tournesol). Les graines de laitue germent à la lumière en surface et entrent en dormance au-delà de 24–25 °C."
+chapter_number = "5.1"
+chapter_slug = "grandes-familles-legumes"
+image = "legume-laitue.webp"
+aliases = ["Astéracée", "Astéracées"]
+
+[[entries]]
+slug = "amaranthacees"
+term = "Amaranthacées (Chénopodiacées)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Famille regroupant betterave, blette (poirée), épinard et arroche. Betterave et blette se sèment sous forme de glomérules (plusieurs graines soudées demandant un éclaircissage) ; on évite de les faire se succéder pour limiter pégomyies et cercosporiose."
+chapter_number = "5.1"
+chapter_slug = "grandes-familles-legumes"
+image = "legume-betterave.webp"
+aliases = ["Amaranthacée", "Amaranthacées", "Chénopodiacée", "Chénopodiacées"]
