@@ -48,15 +48,25 @@ export function shiftMonths(months, shift) {
 export function shiftCropMonths(months, springShift = 0, autumnShift = 0) {
   if (!Array.isArray(months)) return [];
   if (!springShift && !autumnShift) return months.slice();
+  const mapMonth = (m) => {
+    if (m >= 2 && m <= 6) return Math.max(1, Math.min(7, m + springShift));
+    if (m >= 8 && m <= 11) return Math.max(7, Math.min(12, m + autumnShift));
+    return m;
+  };
+  const orig = new Set(months.map(Number).filter((m) => m >= 1 && m <= 12));
   const out = new Set();
-  for (const raw of months) {
-    const m = Number(raw);
-    if (m >= 2 && m <= 6) {
-      out.add(Math.max(1, Math.min(7, m + springShift)));
-    } else if (m >= 8 && m <= 11) {
-      out.add(Math.max(7, Math.min(12, m + autumnShift)));
-    } else if (m >= 1 && m <= 12) {
-      out.add(m);
+  for (const m of orig) {
+    const a = mapMonth(m);
+    out.add(a);
+    const next = (m % 12) + 1;
+    if (orig.has(next)) {
+      const b = mapMonth(next);
+      const dist = (b - a + 12) % 12;
+      if (dist > 1 && dist <= 3) {
+        for (let k = 1; k < dist; k++) {
+          out.add(((a - 1 + k) % 12) + 1);
+        }
+      }
     }
   }
   return Array.from(out).sort((a, b) => a - b);
@@ -109,9 +119,10 @@ export function computeStarterShoppingList(bedsRaw, lengthRaw, soilType = "", cl
   const compostL = Math.round(totalArea * (soilType === "sableux" ? 35 : 30));
   const compostWheelbarrows = Math.max(1, Math.round(compostL / 60));
   const mulchBales = Math.max(1, Math.ceil(totalArea / 6)); // ~1 petite botte de paille/foin (15 kg) couvre ~6 m² à 10 cm
-  const p17Meters = Math.ceil(len * Math.min(beds, 2) + 1);
+  const p17Beds = Math.min(beds, 2);
+  const p17Meters = Math.ceil((len + 1) * p17Beds);
   const netMeters = Math.ceil(len + 1);
-  const hoopsCount = Math.max(4, Math.ceil(len / 1.2) + 1);
+  const hoopsCount = Math.max(4, (Math.ceil(len / 1.2) + 1) * p17Beds);
 
   const items = [
     {
@@ -136,7 +147,7 @@ export function computeStarterShoppingList(bedsRaw, lengthRaw, soilType = "", cl
       note:
         climateZone === "continental"
           ? "Indispensable en climat continental pour sécuriser printemps et automne"
-          : "Protège semis précoces et mâche d'hiver (+2 à +3 °C)",
+          : "Protège semis précoces et mâche d'hiver (+1 à +2 °C ; +2 à +4 °C en double épaisseur)",
     },
     {
       label: "Filet anti-insectes maille 0,8 mm (largeur 2 m)",
@@ -206,19 +217,22 @@ export function computeRainwaterTank({
   const gardenAreaM2 = Number((bedCount * bedLen * 0.8).toFixed(1));
   const annualCollectL = Math.round(roof * rain * runoffCoeff);
   const summerCollectL = Math.round(annualCollectL * share);
+  const offSeasonCollectL = Math.max(0, annualCollectL - summerCollectL);
+  const effectiveTankL = Math.min(tank, offSeasonCollectL);
+  const tankOversized = tank > offSeasonCollectL;
 
   // Mulched living soil ~12 L/m²/wk vs bare soil ~25 L/m²/wk in peak summer
   const weeklyNeedL = Math.round(gardenAreaM2 * (mulched ? 12 : 25));
   const summerNeed12WeeksL = weeklyNeedL * 12;
 
-  const autonomyWeeks = weeklyNeedL > 0 ? Number((tank / weeklyNeedL).toFixed(1)) : 0;
+  const autonomyWeeks = weeklyNeedL > 0 ? Number((effectiveTankL / weeklyNeedL).toFixed(1)) : 0;
   const recommendedTankL = Math.max(
     300,
     Math.ceil((weeklyNeedL * 5) / 250) * 250 // 5 weeks of dry-spell buffer rounded up to 250 L steps
   );
   const coveragePct =
     summerNeed12WeeksL > 0
-      ? Math.min(100, Math.round(((tank + summerCollectL) / summerNeed12WeeksL) * 100))
+      ? Math.min(100, Math.round(((effectiveTankL + summerCollectL) / summerNeed12WeeksL) * 100))
       : 100;
 
   return {
@@ -227,6 +241,9 @@ export function computeRainwaterTank({
     gardenAreaM2,
     annualCollectL,
     summerCollectL,
+    offSeasonCollectL,
+    effectiveTankL,
+    tankOversized,
     weeklyNeedL,
     summerNeed12WeeksL,
     tank,
@@ -335,7 +352,7 @@ export function computeIrrigationMinutes({
   }
 
   const minutes = Math.max(1, Math.round((targetMm / Math.max(0.5, mmPerHour)) * 60));
-  const usableFlowLh = Math.round((Number(sourceFlowLh) || 1500) * 0.85);
+  const usableFlowLh = Math.round((Number(sourceFlowLh) || 1500) * 0.80);
   const flowOk = zoneFlowLh <= usableFlowLh;
 
   return {
@@ -461,22 +478,22 @@ export function buildCalendarIcs(months, crops, climate, year = new Date().getFu
  * Pure 4-year crop rotation analyzer used by the interactive visual plot planner in `/carnet`.
  * Families follow the classic 4-year market-garden rotation:
  * - "solanacees" / "cucurbitacees" (gourmands / fruits)
- * - "brassicacees" / "feuilles" (feuilles & choux)
- * - "racines" / "alliacees" (racines & bulbes)
+ * - "racines" / "alliacees" (racines & bulbes : Apiacées / Amaryllidacées)
+ * - "brassicacees" / "feuilles" (feuilles & choux : Brassicacées / Astéracées / Amaranthacées)
  * - "legumineuses" (engrais verts & fixateurs d'azote)
  * - "vivaces" (bordure permanente hors rotation)
  */
 export const ROTATION_GROUPS = [
   { id: "gourmands", label: "Fruits gourmands (Solanacées / Cucurbitacées)", short: "Fruits / Solanacées", color: "#c95d3c", examples: "Tomate, courgette, courge, aubergine, poivron, melon" },
-  { id: "feuilles", label: "Feuilles & Choux (Brassicacées / Astéracées)", short: "Feuilles & Choux", color: "#3d7a4a", examples: "Choux, laitues, épinards, blettes, chicorées, mâche" },
-  { id: "racines", label: "Racines & Bulbes (Apiacées / Alliacées)", short: "Racines & Bulbes", color: "#c58b2a", examples: "Carotte, betterave, poireau, oignon, ail, panais, radis" },
+  { id: "racines", label: "Racines & Bulbes (Apiacées / Amaryllidacées (Allioidées))", short: "Racines & Bulbes", color: "#c58b2a", examples: "Carotte, panais, céleri-rave, fenouil, poireau, oignon, ail, échalote" },
+  { id: "feuilles", label: "Feuilles & Choux (Brassicacées / Astéracées / Amaranthacées)", short: "Feuilles & Choux", color: "#3d7a4a", examples: "Choux, radis, navet, laitues, épinards, blettes, betterave, chicorées, mâche" },
   { id: "legumineuses", label: "Légumineuses & Engrais verts (Fabacées)", short: "Légumineuses", color: "#4e6fa8", examples: "Haricot, petit pois, fève, pois chiche, trèfle, vesce" },
   { id: "vivaces", label: "Vivaces permanentes (hors rotation)", short: "Vivaces fixes", color: "#7a5b8d", examples: "Asperge, artichaut, fraisier, rhubarbe, aromatiques" },
 ];
 
 export function buildDefaultRotationGrid(bedCount = 4) {
   const n = Math.max(1, Math.min(20, Number(bedCount) || 4));
-  const cycle = ["gourmands", "feuilles", "racines", "legumineuses"];
+  const cycle = ["gourmands", "racines", "feuilles", "legumineuses"];
   const grid = [];
   for (let b = 0; b < n; b++) {
     const row = [];

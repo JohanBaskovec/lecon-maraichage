@@ -229,7 +229,8 @@ function initCropsDirectory() {
   initCompanionMatrix(crops, cropMap);
 }
 
-const TOKEN_STOPWORDS = new Set(["les", "des", "une", "aux", "par", "sur", "pour", "avec", "sans", "dans", "vert", "doux", "rouge", "blanc", "noir", "jaune", "nain", "petit", "gros", "garde", "hiver", "printemps", "ete", "automne", "feuille", "feuilles", "fleur", "jets", "pomme", "terre", "douce", "annuelles", "vivaces"]);
+const TOKEN_STOPWORDS = new Set(["les", "des", "une", "aux", "par", "sur", "pour", "avec", "sans", "dans", "vert", "doux", "rouge", "blanc", "noir", "jaune", "nain", "petit", "gros", "garde", "hiver", "printemps", "ete", "automne", "feuille", "feuilles", "fleur", "jets", "pomme", "terre", "douce", "annuelles", "vivaces", "non", "coureuse", "coureur", "tous", "mois", "cuba"]);
+const INVARIANT_S = new Set(["mais", "radis", "pois", "cassis", "panais"]);
 
 function cropTokens(crop) {
   const base = norm(crop.name.split("(")[0]).trim();
@@ -237,11 +238,11 @@ function cropTokens(crop) {
   for (const part of base.split(/[,/&]+|\bet\b/)) {
     const t = part.trim();
     if (t.length >= 3) tokens.push(t);
-    if (t.endsWith("s") && t.length >= 4) tokens.push(t.slice(0, -1));
+    if (t.endsWith("s") && t.length >= 4 && !INVARIANT_S.has(t)) tokens.push(t.slice(0, -1));
     for (const w of t.split(/\s+/)) {
       if (w.length >= 3 && !TOKEN_STOPWORDS.has(w)) {
         tokens.push(w);
-        if (w.endsWith("s") && w.length >= 4) tokens.push(w.slice(0, -1));
+        if (w.endsWith("s") && w.length >= 4 && !INVARIANT_S.has(w)) tokens.push(w.slice(0, -1));
       }
     }
   }

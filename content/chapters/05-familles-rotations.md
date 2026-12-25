@@ -9,24 +9,24 @@ Deux plantes de la même famille sont de vraies cousines génétiques, même qua
 En maraîchage biologique, connaître les familles sert à trois choses concrètes :
 1. **Briser le cycle des maladies et ravageurs du sol** : la rotation affame les **pathogènes qui survivent directement dans la terre** (alternariose, verticilliose, hernie du chou, pourriture blanche de l'ail, nématodes) ainsi que les larves et pupes hivernantes qui attendent le retour de leur plante hôte. Pour la pomme de terre, changer de planche permet aussi de repérer et d'éliminer les **repousses** qui serviraient de foyer précoce au mildiou.
 2. **Équilibrer l'extraction des minéraux** : un chou pommé ou une courge consomment énormément d'azote (`N`) et de potassium (`K`) en surface ; une carotte puise plus profondément ; les légumineuses (pois, fèves, trèfle…) **captent l'azote de l'air** grâce aux bactéries de leurs racines !
-3. **Structurer le sol à tous les étages** : alterner racines pivotantes profondes (carotte, betterave) et racines fasciculées denses en surface (salade, poireau, céréale) aère la planche naturellement.
+3. **Structurer le sol à tous les étages** : alterner racines pivotantes profondes (carotte, betterave), **racines fasciculées** de monocotylédones (poireau, oignon, maïs, céréales) et **chevelu racinaire superficiel** de dicotylédones (salade) aère la planche naturellement.
 
-{{figure:familles-botaniques-planche.webp|Planche 1 — Six grandes familles potagères phares, de gauche à droite : Solanacées (tomate), Brassicacées (chou), Fabacées (haricot), Cucurbitacées (courge), Apiacées (carotte) et Alliacées (oignon) — complétées ci-dessous par la 7ᵉ famille incontournable, les Amaranthacées (betterave, blette, épinard).|Planche aquarelle naturaliste présentant six grandes familles de légumes du potager}}
+{{figure:familles-botaniques-planche.webp|Planche 1 — Six grandes familles potagères phares, de gauche à droite : Solanacées (tomate), Brassicacées (chou), Fabacées (haricot), Cucurbitacées (courge), Apiacées (carotte) et Amaryllidacées (sous-famille des Allioidées, ex-Alliacées : oignon) — complétées ci-dessous par la 7ᵉ famille incontournable, les Amaranthacées (betterave, blette, épinard).|Planche aquarelle naturaliste présentant six grandes familles de légumes du potager}}
 
 ## Les 7 grandes familles potagères à connaître
 
 | Famille | Légumes phares | Appétit en compost | Particularité scientifique clé |
 | --- | --- | --- | --- |
 | **Solanacées** | Tomate, pomme de terre, aubergine, poivron | **Très gourmandes** | Aiment chaleur, potasse (`K`) et calcium (`Ca`) ; sensibles au mildiou et à l'alternariose. |
-| **Cucurbitacées** | Courgette, courge, potimarron, concombre, melon | **Très gourmandes** | Feuillage immense qui ombrage le sol ; fleurs mâles et femelles séparées (pollinisation par les abeilles). |
+| **Cucurbitacées** | Courgette, courge, potimarron, concombre, melon | **Très gourmandes** | Feuillage immense qui ombrage le sol ; fleurs mâles et femelles séparées chez courges, courgettes et concombres, tandis que la plupart des **melons** cultivés sont **andromonoïques** (fleurs mâles et hermaphrodites) — pollinisation par les abeilles. |
 | **Brassicacées** | Choux (cabus, brocoli, kale), radis, navet, roquette | **Variable** (très gourmandes pour les choux pommés, sobres pour radis/navets) | Contiennent des molécules soufrées (glucosinolates) au goût piquant ; attirent altises et piérides. |
 | **Apiacées** *(Ombellifères)* | Carotte, panais, persil, céleri, fenouil | **Peu gourmandes** | Fleurs en ombrelles adorées des insectes auxiliaires ; détestent le fumier frais (racines fourchues !). |
-| **Alliacées** *(Amaryllidacées)* | Oignon, ail, échalote, poireau, ciboulette | **Peu gourmandes** | Composés soufrés antifongiques ; n'aiment ni le compost frais ni l'eau stagnante. |
+| **Amaryllidacées** *(sous-famille des Allioidées, ex-Alliacées)* | Oignon, ail, échalote, poireau, ciboulette | **Peu gourmandes** | Composés soufrés antifongiques ; n'aiment ni le compost frais ni l'eau stagnante. |
 | **Amaranthacées** *(ex-Chénopodiacées)* | Betterave, blette (poirée), épinard | **Moyennes** | Graines souvent en glomérules ; riches en minéraux, poussent bien au frais. |
 | **Fabacées** *(Légumineuses)* | Haricot, petit pois, fève, lentille, trèfle | **Sobres (régénératrices !)** | Symbiose racinaire avec les bactéries *Rhizobium* qui captent le diazote (`N₂`) de l'air. |
 
 :::terrain Et la laitue, la mâche et le maïs ?
-Vous rencontrerez aussi deux petites familles très faciles à glisser partout en bouche-trou : les **Astéracées** (laitue, chicorée, scarole, artichaut — cycle très court, peu sensibles aux rotations) et les **Caprifoliacées** *(ex-Valérianacées)* pour la mâche d'hiver. Quant au maïs doux, c'est une **Poacée** (graminée), précieuse pour apporter du carbone au sol.
+Vous rencontrerez aussi d'autres familles incontournables au potager : l'immense famille des **Astéracées** (~32 000 espèces dans le monde !), qui fournit des salades à cycle court faciles à glisser partout en bouche-trou (laitue, chicorée, scarole) ainsi que des cultures pérennes hors rotation comme l'**artichaut** ; et les **Caprifoliacées** *(ex-Valérianacées)* pour la mâche d'hiver, elle aussi très souple à intercaler. Quant au maïs doux, c'est une **Poacée** (graminée), précieuse pour apporter du carbone au sol.
 :::
 
 {{widget:atelier-tri-familles|Jeu de tri express : classez 12 légumes dans leur famille botanique}}
@@ -35,15 +35,15 @@ Vous rencontrerez aussi deux petites familles très faciles à glisser partout e
 
 Comment organiser concrètement ses planches sans devenir comptable ? La méthode la plus simple — éprouvée depuis des siècles par les maraîchers — consiste à regrouper vos légumes en **4 grands groupes** qui tournent chaque année d'une planche à la suivante :
 
-1. **Année 1 — Légumes très gourmands** (Solanacées, Cucurbitacées, mais aussi les **grands choux pommés et brocolis** côté Brassicacées) : on leur offre **4 à 5 cm de compost mûr** en surface au printemps.
-2. **Année 2 — Légumes-racines et bulbes** (Apiacées, Alliacées, **radis et navets** côté Brassicacées, **betteraves** côté Amaranthacées) : ils profitent des minéraux déjà digérés de l'année 1 **sans aucun compost frais** — la carotte reste parfaitement droite et l'oignon ne pourrit pas.
+1. **Année 1 — Légumes très gourmands** (Solanacées, Cucurbitacées, mais aussi les **grands choux pommés et brocolis** côté Brassicacées) : on leur offre **3 à 4 cm de compost mûr** en surface au printemps *(une seule fois sur le cycle de 4 ans, soit environ 1 cm/an en moyenne afin d'éviter la surcharge progressive en phosphore — voir [chapitre 16.4](/cours/bilan-fertilisation-organique-pro))*.
+2. **Année 2 — Légumes-racines et bulbes** (Apiacées, **Amaryllidacées** *(sous-famille des Allioidées, ex-Alliacées)*, **radis et navets** côté Brassicacées, **betteraves** côté Amaranthacées) : ils profitent des minéraux déjà digérés de l'année 1 **sans aucun compost frais** — la carotte reste parfaitement droite et l'oignon ne pourrit pas.
 3. **Année 3 — Légumes-feuilles** (**salades/Astéracées, épinards et blettes/Amaranthacées, roquette et choux-feuilles**) : un léger voile de compost fin (2 cm) suffit pour soutenir leur belle masse foliaire riche en chlorophylle. *(Si vous placez des choux pommés ou brocolis ici plutôt qu'en Année 1, donnez-leur un vrai renfort de compost mûr — ou installez-les juste après les légumineuses !)*
 4. **Année 4 — Légumineuses (Fabacées)** : haricots, pois ou fèves (suivis d'un engrais vert) viennent recharger la terre en matière organique et en azote avant de repartir pour un nouveau cycle !
 
 {{svg:rotation-quatre-ans}}
 
 :::retenir La magie biochimique des Fabacées (fixation du N₂ — avec nuance !)
-L'air que vous respirez contient **78 % de diazote (`N₂`)**, mais presque aucune plante ne sait briser la triple liaison ultra-solide de cette molécule. Les légumineuses ont conclu une alliance avec des bactéries du sol appelées ***Rhizobium*** : la plante héberge les bactéries dans de petites billes rosées sur ses racines (les **nodosités**) et leur fournit des sucres de photosynthèse ; en échange, les bactéries transforment le `N₂` de l'air en ammonium (`NH₄⁺`) directement assimilable !
+L'air que vous respirez contient **78 % de diazote (`N₂`)**, mais presque aucune plante ne sait briser la triple liaison ultra-solide de cette molécule. Les légumineuses ont conclu une alliance avec des bactéries du sol appelées ***Rhizobium*** : la plante héberge les bactéries dans de petites billes sur ses racines (les **nodosités**), **beiges à l'extérieur et rosées à l'intérieur** (grâce à la *léghémoglobine*) lorsqu'elles fixent activement l'azote, et leur fournit des sucres de photosynthèse ; en échange, les bactéries transforment le `N₂` de l'air en ammonium (`NH₄⁺`) directement assimilable !
 
 **Une nuance agronomique importante** : toutes les légumineuses ne se valent pas. Les **fèves, petits pois, trèfles et vesces** fixent abondamment l'azote ; le **haricot vert (*Phaseolus vulgaris*)**, lui, fixe plus modestement — et surtout, quand vous récoltez les gousses ou les grains, vous exportez **70 à 85 % de l'azote fixé** dans votre assiette (contrairement à un engrais vert de trèfle fauché à la floraison, qui restitue toute sa biomasse au sol). Malgré cela, **couper les tiges au ras du sol sans arracher les racines** reste un geste en or en non-travail du sol : les racines nourrissent la vie souterraine, aèrent la planche en se décomposant et laissent un précieux reliquat d'azote pour la culture suivante.
 :::
@@ -57,7 +57,7 @@ Dès qu'une planche se libère en août, septembre ou octobre, semez un **engrai
 - **Le trèfle incarnat ou la vesce** (Fabacées) : fixent l'azote de l'air tout l'automne et l'hiver. Sans motoculteur, la terminaison manuelle est très simple : intervenez à la **pleine floraison** (pic d'azote, reprise quasi nulle), **fauchez au ras du sol** et laissez sécher en paillis — ou **occultez 2 à 3 semaines** sous bâche opaque ou carton avant de semer la culture suivante.
 - **La moutarde blanche** : pousse en 6 semaines à l'automne et gèle l'hiver, mais attention : c'est une **Brassicacée** — évitez-la juste avant des choux ou des radis !
 
-{{figure:engrais-verts-phacelie-trefle.webp|Planche 2 — Trois engrais verts champions du maraîchage manuel : à gauche la phacélie (fleurs mauve-lavande mellifères et chevelu racinaire ultra-fin qui crée un couscous de grumeaux) ; au centre le trèfle incarnat (épis cramoisis et nodosités rosées fixatrices d'azote sur ses racines) ; à droite la moutarde blanche (fleurs jaunes à 4 pétales de Brassicacée et racine pivotante).|Planche botanique aquarelle comparant la phacélie, le trèfle incarnat et la moutarde blanche avec leurs systèmes racinaires}}
+{{figure:engrais-verts-phacelie-trefle.webp|Planche 2 — Trois engrais verts champions du maraîchage manuel : à gauche la phacélie (fleurs mauve-lavande mellifères et chevelu racinaire ultra-fin qui crée un couscous de grumeaux) ; au centre le trèfle incarnat (épis cramoisis et nodosités fixatrices d'azote sur ses racines, beiges à l'extérieur et rosées à l'intérieur lorsqu'elles sont actives) ; à droite la moutarde blanche (fleurs jaunes à 4 pétales de Brassicacée et racine pivotante).|Planche botanique aquarelle comparant la phacélie, le trèfle incarnat et la moutarde blanche avec leurs systèmes racinaires}}
 
 ## Les associations bénéfiques : entraide entre voisines
 

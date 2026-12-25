@@ -9,7 +9,7 @@ Vous l'avez vu au chapitre précédent : grâce à la photosynthèse, la lumièr
 | Catégorie | Heures de soleil direct / jour | Exemples | Ce qui arrive s'ils manquent de soleil |
 | :--- | :--- | :--- | :--- |
 | **Légumes-fruits** (soleil maximum) | **6 à 8 h et plus** | Tomates, courgettes, courges, aubergines, poivrons, haricots, concombres | Beaucoup de feuilles, très peu de fleurs, fruits fades ou jamais mûrs |
-| **Légumes-racines** (bon soleil) | **5 à 6 h** | Carottes, betteraves, radis, oignons, pommes de terre, navets | Racines fines et fibreuses au profit des fanes |
+| **Légumes-racines, bulbes & tubercules** (bon soleil) | **5 à 6 h** | Carottes, betteraves, radis, oignons, pommes de terre, navets | Racines, bulbes ou tubercules chétifs et petits au profit des fanes |
 | **Légumes-feuilles** (mi-ombre tolérée) | **3 à 5 h** | Laitues, épinards, mâche, blettes, persil, ciboulette, roquette | Tolèrent très bien l'ombre légère l'après-midi — cela les empêche même de monter en graine trop vite en été ! |
 
 {{figure:course-soleil-potager.webp|Planche 1 — Lire les microclimats d'un jardin : les tomates profitent de la chaleur stockée par le mur en pierre exposé au sud, tandis que les laitues et radis apprécient la fraîcheur tamisée à proximité d'un arbre fruitier.|Illustration aquarelle d'un potager exposé au sud avec mur en pierre chaude derrière des tomates et ombre douce d'un arbre près des laitues}}

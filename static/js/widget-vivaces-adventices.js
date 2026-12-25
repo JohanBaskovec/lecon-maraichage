@@ -57,7 +57,7 @@ const CASES = [
         label: "Attendre fin juillet que les fleurs s'ouvrent et fassent du duvet blanc avant de tondre",
         ok: false,
         feedback:
-          "Trop tard ! Les graines volantes auront colonisé tout le voisinage et les racines auront eu le temps de recharger leur stock d'amidon.",
+          "Trop tard ! Les graines volantes auront colonisé tout le voisinage et les racines auront eu le temps de recharger leurs réserves glucidiques (fructanes/inuline).",
       },
     ],
   },

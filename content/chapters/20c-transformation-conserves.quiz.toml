@@ -5,7 +5,7 @@ intro = "Cinq questions vitales sur la règle du pH 4,6 anti-botulisme, le séch
 id = "tra-q1"
 kind = "choice"
 image = "conserves-sterilisation-sechage.webp"
-prompt = "Pourquoi ne doit-on PAS stériliser uniquement au bain-marie (100 °C) des bocaux de haricots verts, petits pois, carottes ou ratatouille maison ?"
+prompt = "Pourquoi ne doit-on PAS stériliser uniquement au bain-marie (100 °C) des bocaux de haricots verts, petits pois, carottes ou betteraves maison ?"
 options = [
   "Parce que les légumes peu acides perdent toutes leurs vitamines dès une heure d'ébullition à 100 °C.",
   "À pH > 4,6, les spores de Clostridium botulinum résistent à 100 °C et exigent un autoclave (116–121 °C).",
@@ -13,13 +13,13 @@ options = [
   "Parce que les bactéries lactiques survivent au bain-marie et rendent ces conserves aussitôt acides."
 ]
 correct_index = 1
-explanation = "La ligne rouge du pH 4,6 est absolue : au-dessus de 4,6, seul l'autoclave sous pression (116–121 °C) détruit les spores botuliques en bocal sans air — sinon on choisit la congélation blanchie, le séchage ou la lacto-fermentation !"
+explanation = "La ligne rouge du pH 4,6 est absolue : au-dessus de 4,6, seul l'autoclave sous pression (barème 12D validé à 116–121 °C) détruit les spores botuliques en bocal sans air — sinon on choisit la congélation blanchie, le séchage ou la lacto-fermentation !"
 
 [[questions]]
 id = "tra-q2"
 kind = "choice"
 image = "conserves-sterilisation-sechage.webp"
-prompt = "Pourquoi les tomates en coulis maison (surtout des variétés anciennes douces) bénéficient-elles d'un ajout de jus de citron (1 c. à soupe par bocal de 500 mL) avant un bain-marie à 100 °C ?"
+prompt = "Pourquoi les tomates en coulis maison (surtout des variétés anciennes douces) exigent-elles un ajout de jus de citron en bouteille standardisé à 5 % (1 c. à soupe par bocal de 500 mL) avant un bain-marie à 100 °C ?"
 options = [
   "Pour activer la pectine naturelle de la tomate et épaissir le coulis sans devoir le réduire longtemps.",
   "Pour abaisser le pH sous 4,3, car certaines tomates mûres approchent la limite de 4,6.",
@@ -27,7 +27,7 @@ options = [
   "Pour élever le point d'ébullition du coulis au-dessus de 105 °C au bain-marie."
 ]
 correct_index = 1
-explanation = "Certaines tomates anciennes très mûres montent vers pH 4,6–4,8 : ajouter 1 c. à soupe de jus de citron (ou 1/4 c. à café d'acide citrique) par pot de 500 mL abaisse le pH sous 4,3 et élimine tout risque botulique au bain-marie !"
+explanation = "Certaines tomates anciennes très mûres montent vers pH 4,6–4,8 : ajouter 1 c. à soupe de jus de citron en bouteille standardisé à 5 % (jamais de citron frais à acidité variable ! — ou 1/4 c. à café d'acide citrique) par pot de 500 mL abaisse le pH sous 4,3 et élimine tout risque botulique au bain-marie !"
 
 [[questions]]
 id = "tra-q3"

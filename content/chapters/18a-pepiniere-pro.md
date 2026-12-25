@@ -9,8 +9,8 @@ Les graines ne germent pas grâce à la température de l'air du salon : elles g
 
 | Famille / Espèce | Température idéale de germination (terreau) | Température optimale **après levée** (jour / nuit) | Durée en pépinière avant plantation |
 | --- | --- | --- | --- |
-| **Aubergine, poivron, piment, basilic** | **26–28 °C** (en dessous de 20 °C : 3 semaines ou pourriture !) | 20–22 °C / 16 °C | Aubergine/poivron/piment : 7–9 sem. ; Basilic : 4–5 sem. |
-| **Tomate, melon, concombre, courge** | **22–25 °C** | 18–20 °C / 14 °C | Tomate : 6–7 sem. ; Cucurbitacées : **3–4 sem. max** ! |
+| **Aubergine, poivron, piment** | **25–28 °C** (en dessous de 20 °C : 3 semaines ou pourriture !) | 20–22 °C / 16 °C | **8–10 sem.** |
+| **Tomate, melon, concombre, courge, basilic** | **22–25 °C** *(le basilic germe facilement dès 20–25 °C)* | 18–20 °C / 14 °C *(basilic : nuit ≥ 15 °C)* | Tomate : 6–7 sem. ; Basilic : 4–5 sem. ; Cucurbitacées : **3–4 sem. max** ! |
 | **Laitue, chicorée, oignon, poireau, persil, céleri** | **16–20 °C** *(attention : la laitue bloque au-dessus de 25 °C !)* | 14–18 °C / 8–10 °C | Salade : 4 sem. ; Poireau/oignon : 8–10 sem. |
 | **Choux, betterave, blette, fenouil** | **18–22 °C** | 15–18 °C / 8–10 °C | 4 à 6 semaines |
 
@@ -38,7 +38,7 @@ Chaque contenant possède un rôle précis en pépinière (voir aussi [Chapitre 
 | --- | --- | --- | --- |
 | **Mottes pressées (mini-mottes 4 × 4 cm ou 5 × 5 cm)** | **Zéro plastique**, **cernage aérien** parfait (les racines s'arrêtent net au contact de l'air entre deux mottes et se ramifient en chevelu dense — zéro chignon !), reprise fulgurante au champ. | Exige un **terreau spécifique fibreux riche en fibres longues** (tourbe ou fibre de coco/bois bien mouillée à 80 %) et un arrosage en pluie fine fréquent car les bords sèchent vite. | Salades, betteraves, blettes, choux, oignons/poireaux en touffes, fenouil, épinards. |
 | **Plaques alvéolées rigides (77, 104 ou 150 trous, rainurées)** | Gain de place énorme (150 plants sur 30 × 50 cm !), manutention éclair, alvéoles à parois striées verticalement guidant les racines vers le bas. | Volume de terreau réduit : ne jamais laisser traîner le plant plus de 4–5 semaines sinon il jaunit (faim d'azote) et s'enroule. | Séries rapides de salades, choux, oignons en touffes (alvéoles), semis de tomates avant repiquage. |
-| **Godets carrés profonds (7 × 7 ou 9 × 9 cm, anti-chignon)** | Grand volume de réserve (400–600 mL) permettant d'élever un plant robuste pendant 6–8 semaines jusqu'aux saints de glace. | Évitez les godets ronds à parois lisses trop petits où la racine tourne en spirale (**chignon racinaire** qui étrangle le plant même après plantation !). | Tomates, aubergines, poivrons, courges, melons, concombres, plants greffés. |
+| **Godets carrés profonds (7 × 7 ou 9 × 9 cm, anti-chignon)** | Bon volume de réserve (**~280 mL en 7 × 7 cm**, **500–600 mL en 9 × 9 cm**) permettant d'élever un plant robuste pendant 6–8 semaines jusqu'aux saints de glace. | Évitez les godets ronds à parois lisses trop petits où la racine tourne en spirale (**chignon racinaire** qui étrangle le plant même après plantation !). | Tomates, aubergines, poivrons, courges, melons, concombres, plants greffés. |
 
 {{figure:table-chauffante-plaques-alveolees.webp|Planche 2 — Banc de pépinière sur lit de sable chauffé par câble thermostaté : plaques alvéolées homogènes de jeunes plants trapus sous rampe LED horticole suspendue et thermomètre de contrôle.|Illustration aquarelle d'une table de pépinière chauffante garnie de plaques alvéolées sous rampe LED}}
 

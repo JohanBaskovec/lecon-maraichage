@@ -8,12 +8,12 @@ image = "adventices-vivaces-racines.webp"
 prompt = "Pourquoi passer le motoculteur ou la motobineuse sur une parcelle envahie de chiendent ou de liseron aggrave-t-il dramatiquement le problème ?"
 options = [
   "Parce que le sol affiné retient mieux la chaleur nocturne et lève la dormance des graines enfouies.",
-  "Parce que les fraises tronçonnent les rhizomes, dont chaque fragment à bourgeon redonne un pied.",
+  "Parce que les fraises tronçonnent rhizomes et racines drageonnantes, dont chaque fragment à bourgeon redonne un pied.",
   "Parce que le tassement sous les fraises crée une semelle humide qui élimine les plantes concurrentes.",
   "Parce que l'oxygénation minéralise l'azote au profit exclusif des racines de surface."
 ]
 correct_index = 1
-explanation = "La fragmentation mécanique est une bouture industrielle involontaire : face aux vivaces à rhizomes, seuls la fourche-bêche (extraction entière), l'occultation longue et l'épuisement fonctionnent."
+explanation = "La fragmentation mécanique est une bouture industrielle involontaire : face aux vivaces à rhizomes (chiendent Elymus repens, liseron des haies) ou à racines drageonnantes (liseron des champs Convolvulus arvensis), seuls la fourche-bêche (extraction entière), l'occultation longue et l'épuisement fonctionnent."
 
 [[questions]]
 id = "adv-q2"
@@ -35,17 +35,17 @@ kind = "choice"
 prompt = "Quelle durée d'occultation sous bâche d'ensilage noire 100 % opaque faut-il prévoir pour épuiser sérieusement du chiendent ou du liseron ?"
 options = [
   "Trois à quatre semaines au printemps, le temps de priver les pousses vertes de photosynthèse.",
-  "Quatre à six mois en saison chaude, afin que les rhizomes germent dans le noir et s'épuisent.",
+  "Quatre à six mois en saison chaude, afin que rhizomes et racines drageonnantes germent dans le noir et s'épuisent.",
   "Deux mois en plein hiver, lorsque le gel sous la bâche fragilise les bourgeons souterrains.",
   "Six semaines sous paillis de carton seul, qui étouffe définitivement tous les organes de réserve."
 ]
 correct_index = 1
-explanation = "En hiver, les rhizomes dorment sans dépenser d'énergie : c'est l'occultation opaque en période chaude (4–6 mois, par ex. avril à septembre) qui force les bourgeons à se vider jusqu'à épuisement."
+explanation = "En hiver, rhizomes et racines drageonnantes dorment sans dépenser d'énergie : c'est l'occultation opaque en période chaude (4–6 mois, par ex. avril à septembre) qui force les bourgeons à se vider jusqu'à épuisement."
 
 [[questions]]
 id = "adv-q4"
 kind = "choice"
-prompt = "Que faut-il faire des rhizomes frais de chiendent et de liseron que vous venez d'extraire à la fourche-bêche pour ne JAMAIS recontaminer votre jardin ?"
+prompt = "Que faut-il faire des rhizomes (chiendent) et racines drageonnantes (liseron) frais que vous venez d'extraire à la fourche-bêche pour ne JAMAIS recontaminer votre jardin ?"
 options = [
   "Les enfouir au cœur du compost domestique froid afin que l'humidité accélère leur décomposition.",
   "Les noyer 3 semaines dans un bidon d'eau ou les sécher à mort en plein soleil sur une dalle.",
@@ -53,7 +53,7 @@ options = [
   "Les hacher finement à la tondeuse puis les incorporer légèrement en surface comme engrais vert."
 ]
 correct_index = 1
-explanation = "Dans un compost froid, un rhizome frais de chiendent ou de liseron survit tranquillement et revient partout à l'épandage ! Noyade prolongée ou dessiccation totale sur dalle assurent zéro reprise."
+explanation = "Dans un compost froid, un rhizome frais de chiendent (Elymus repens) ou une racine drageonnante de liseron des champs (Convolvulus arvensis) survit tranquillement et revient partout à l'épandage ! Noyade prolongée ou dessiccation totale sur dalle assurent zéro reprise."
 
 [[questions]]
 id = "adv-q5"

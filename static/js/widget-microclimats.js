@@ -366,7 +366,7 @@ if (host) {
 
   function renderMapSvg() {
     const hasHedgeAtE = placements.E === "haie";
-    const windSpeed = hasHedgeAtE ? "11 km/h (freiné 10× H)" : "32 km/h (non abrité)";
+    const windSpeed = hasHedgeAtE ? "13 km/h (freiné 10× H)" : "32 km/h (non abrité)";
     const frostWarnInC = placements.C === "frileux" || placements.C === "planches";
 
     const pinsHtml = SLOTS.map((s) => {

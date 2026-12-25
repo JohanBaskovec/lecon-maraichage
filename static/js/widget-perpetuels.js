@@ -8,7 +8,7 @@ const CASES = [
       "Votre terrain possède un bas-fond argileux humide tout l'hiver et une bordure haute, sableuse et ensoleillée.",
     options: [
       {
-        label: "Installer les asperges sur la bordure haute bien drainée hors rotation, ne rien récolter en An 1, puis stopper chaque année vers le 15 juin pour recharger les griffes",
+        label: "Installer les asperges sur la bordure haute bien drainée hors rotation, ne rien récolter en An 1 (et quasi rien en An 2), puis dès l'An 3 stopper chaque année vers le 15 juin pour recharger les griffes",
         ok: true,
         feedback:
           "Parfait ! L'asperge redoute par-dessus tout l'eau stagnante hivernale, et le repos estival des « fougères » garantit 15 ans de gros turions.",
@@ -28,7 +28,7 @@ const CASES = [
       "Vous venez de déterrer de superbes patates douces orangées avant la première gelée. Comment les garder jusqu'en avril ?",
     options: [
       {
-        label: "Pratiquer un curing de 7–10 jours au chaud humide (25–28 °C) pour cicatriser la peau et sucrer la chair, puis stocker au sec à 13–15 °C (jamais au frigo !)",
+        label: "Pratiquer un curing de 7–10 jours au chaud humide (25–28 °C) pour cicatriser la peau et sucrer la chair, puis stocker à 13–15 °C dans un local tempéré pas trop sec (80–90 % HR, jamais au frigo !)",
         ok: true,
         feedback:
           "Geste d'expert ! Sans curing et sous 10 °C, la patate douce pourrit et durcit au cœur ; bien affinée à 14 °C, elle se conserve 6 à 8 mois et devient confite !",

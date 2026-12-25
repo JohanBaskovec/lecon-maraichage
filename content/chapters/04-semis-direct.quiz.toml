@@ -32,7 +32,7 @@ kind = "boolean"
 id = "semis-q3"
 prompt = "Vrai ou faux : pour un glomérule de betterave ou de blette, il est tout à fait normal que 2 à 4 jeunes pousses sortent au même endroit."
 answer = true
-explanation = "Vrai ! Le glomérule de betterave (et de blette) est un fruit sec qui contient naturellement 2 à 4 graines soudées ensemble. On éclaircit ensuite au stade 2–4 feuilles pour ne garder que le plus beau plant."
+explanation = "Vrai ! Le glomérule de betterave (et de blette) est une infrutescence : un agrégat de 2 à 4 petits fruits secs soudés ensemble, contenant chacun une vraie graine. On éclaircit ensuite au stade 2–4 feuilles pour ne garder que le plus beau plant."
 
 [[questions]]
 kind = "choice"

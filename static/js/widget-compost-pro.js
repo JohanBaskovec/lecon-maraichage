@@ -8,8 +8,8 @@ if (host) {
     { key: "tontes", label: "Tontes / fanes vertes", cn: 17, dmKg: 0.7, cPct: 0.45, max: 10 },
     { key: "epluchures", label: "Épluchures & marc de café", cn: 20, dmKg: 1.3, cPct: 0.45, max: 10 },
     { key: "fumier", label: "Fumier pailleux (cheval/bovin)", cn: 25, dmKg: 1.2, cPct: 0.45, max: 10 },
-    { key: "feuilles", label: "Feuilles mortes sèches", cn: 50, dmKg: 0.8, cPct: 0.48, max: 10 },
-    { key: "paille", label: "Paille / carton brun déchiré", cn: 85, dmKg: 0.75, cPct: 0.48, max: 10 },
+    { key: "feuilles", label: "Feuilles mortes sèches", cn: 55, dmKg: 0.8, cPct: 0.48, max: 10 },
+    { key: "paille", label: "Paille / carton brun déchiré", cn: 80, dmKg: 0.75, cPct: 0.48, max: 10 },
     { key: "brf", label: "Broyat fin de feuillus (BRF)", cn: 65, dmKg: 1.9, cPct: 0.50, max: 10 },
   ];
 

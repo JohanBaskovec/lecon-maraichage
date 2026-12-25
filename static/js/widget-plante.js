@@ -76,7 +76,7 @@ function evaluatePlant(temp, water, light, minerals) {
       resp: 80,
       sap: 48,
       leafColor: "#C9BA58",
-      desc: "La plante capte bien la lumière et le CO₂, mais sans assez d'azote (N) ni de magnésium (Mg) disponibles sur le complexe argilo-humique, elle peine à fabriquer sa chlorophylle.",
+      desc: "La plante capte bien la lumière et le CO₂, mais sans assez de nitrates (NO₃⁻) dans la solution du sol ni de cations retenus sur le complexe argilo-humique (NH₄⁺, Mg²⁺), elle peine à fabriquer sa chlorophylle.",
       tip: "Apportez 2 à 3 cm de compost mûr en surface et paillez pour relancer la vie microbienne et le garde-manger minéral.",
     };
   }

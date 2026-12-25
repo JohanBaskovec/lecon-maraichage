@@ -56,7 +56,7 @@ prompt = "Remettez dans l'ordre les étapes d'un test de germination fiable sur 
 steps = [
   "Humidifier sans excès une feuille d'essuie-tout pliée et la poser dans une soucoupe",
   "Disposer 10 graines bien espacées, replier et couvrir pour garder l'humidité à 18–22 °C",
-  "Observer l'apparition des radicules sur 4 à 10 jours selon l'espèce",
+  "Observer l'apparition des radicules sur 4 à 10 jours (espèces rapides) ou 14 à 21 jours (espèces lentes : panais, carotte, persil, poivron)",
   "Compter les graines germées sur 10 pour décider : semis normal (≥ 8), plus dense (5–7) ou renouvellement (< 5)"
 ]
 explanation = "Simple, gratuit et rigoureux : compter sur 10 graines donne immédiatement le pourcentage germinatif réel avant d'engager une planche entière."

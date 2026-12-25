@@ -31,6 +31,32 @@ test("shiftCropMonths shifts spring and autumn independently for continental and
   assert.deepEqual(shiftCropMonths([3, 4, 8, 9], 0, 0), [3, 4, 8, 9]);
 });
 
+test("shiftCropMonths preserves circular connectedness on Z12 without mid-season holes", () => {
+  const climates = [
+    ["oceanic", 0, 1],
+    ["mediterranean", -1, 1],
+    ["continental", 1, -1],
+  ];
+  const allYear = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
+
+  // Exact regression expectations across all 3 shifted climates
+  assert.deepEqual(shiftCropMonths([7, 8, 9, 10], 0, 1), [7, 8, 9, 10, 11]);
+  assert.deepEqual(shiftCropMonths([7, 8, 9, 10], -1, 1), [7, 8, 9, 10, 11]);
+  assert.deepEqual(shiftCropMonths([7, 8, 9, 10], 1, -1), [7, 8, 9]);
+
+  assert.deepEqual(shiftCropMonths([6, 7, 8, 9, 10], 0, 1), [6, 7, 8, 9, 10, 11]);
+  assert.deepEqual(shiftCropMonths([6, 7, 8, 9, 10], -1, 1), [5, 6, 7, 8, 9, 10, 11]);
+  assert.deepEqual(shiftCropMonths([6, 7, 8, 9, 10], 1, -1), [7, 8, 9]);
+
+  assert.deepEqual(shiftCropMonths([11, 12, 1, 2, 3], 0, 1), [1, 2, 3, 12]);
+  assert.deepEqual(shiftCropMonths([11, 12, 1, 2, 3], -1, 1), [1, 2, 12]);
+  assert.deepEqual(shiftCropMonths([11, 12, 1, 2, 3], 1, -1), [1, 2, 3, 4, 10, 11, 12]);
+
+  for (const [, sp, au] of climates) {
+    assert.deepEqual(shiftCropMonths(allYear, sp, au), allYear);
+  }
+});
+
 test("computeBedStats computes accurate bed area, compost, water savings, and plant counts", () => {
   const stats = computeBedStats(4, 4, { plants_per_m2: 2 });
   assert.equal(stats.beds, 4);
@@ -53,6 +79,9 @@ test("computeStarterShoppingList adapts quantities to soil type and climate", ()
   assert.ok(sandy.items[0].note.includes("Fractionné"));
   assert.ok(sandy.items[1].note.includes("10–12 cm"));
   assert.notEqual(sandy.items[0].qty, franc.items[0].qty);
+  // 2 beds of P17 for 5 m beds: (5 + 1) * 2 = 12 m cloth and (ceil(5/1.2) + 1) * 2 = 12 hoops
+  assert.equal(franc.items[2].qty, "12 m de voile · 12 arceaux");
+  assert.ok(franc.items[2].note.includes("+1 à +2 °C"));
 });
 
 test("computeNextSrsInterval increases interval on streak and resets on failure", () => {
@@ -82,7 +111,7 @@ test("formatGardenLogsCsv generates semicolon CSV with proper quoting", () => {
   assert.equal(lines[1], '2026-04-12;Planche 2;semis;Carotte;"Semis ""Touchon""; faux-semis OK"');
 });
 
-test("computeRainwaterTank calculates harvestable roof volume and mulched autonomy accurately", () => {
+test("computeRainwaterTank calculates harvestable roof volume, mass conservation, and mulched autonomy accurately", () => {
   const res = computeRainwaterTank({
     roofAreaM2: 30,
     annualRainMm: 600,
@@ -92,6 +121,9 @@ test("computeRainwaterTank calculates harvestable roof volume and mulched autono
     tankLiters: 1000,
   });
   assert.equal(res.annualCollectL, 15300);
+  assert.equal(res.offSeasonCollectL, 12240);
+  assert.equal(res.effectiveTankL, 1000);
+  assert.equal(res.tankOversized, false);
   assert.equal(res.gardenAreaM2, 12.8);
   assert.equal(res.weeklyNeedL, 154);
   assert.equal(res.autonomyWeeks, 6.5);
@@ -106,6 +138,24 @@ test("computeRainwaterTank calculates harvestable roof volume and mulched autono
   });
   assert.equal(bare.weeklyNeedL, 320);
   assert.ok(res.autonomyWeeks > bare.autonomyWeeks * 1.9);
+
+  // Oversized tank on small roof: enforce water mass conservation (effectiveTankL <= offSeasonCollectL)
+  const oversized = computeRainwaterTank({
+    roofAreaM2: 6,
+    annualRainMm: 400,
+    summerShare: 0.2,
+    beds: 4,
+    bedLengthM: 4,
+    mulched: true,
+    tankLiters: 5000,
+  });
+  assert.equal(oversized.annualCollectL, 2040);
+  assert.equal(oversized.summerCollectL, 408);
+  assert.equal(oversized.offSeasonCollectL, 1632);
+  assert.equal(oversized.effectiveTankL, 1632);
+  assert.equal(oversized.tankOversized, true);
+  assert.equal(oversized.autonomyWeeks, Number((1632 / 154).toFixed(1)));
+  assert.equal(oversized.coveragePct, 100);
 });
 
 test("computeBrineSalt computes 2% dry-salting and 4% brine salt mass", () => {
@@ -135,7 +185,7 @@ test("computeBalconyBox calculates volume, 50/30/20 mix, and 350 kg/m² safety l
 test("computeIrrigationMinutes computes exact T-Tape and micro-sprinkler runtimes with efficiency and wetted width", () => {
   // 3 lines * 5 L/h/m = 15 L/h per linear m -> 18.75 mm/h (18.8) on 0.8 m bed.
   // Net 10 mm / 0.90 drip efficiency = 11.1 mm gross -> ~35 min.
-  // 4 beds of 15 m -> 4 * 15 * 15 = 900 L/h <= 1530 L/h (85% of 1800).
+  // 4 beds of 15 m -> 4 * 15 * 15 = 900 L/h <= 1440 L/h (80% of 1800).
   const ok = computeIrrigationMinutes({
     isSprinkler: false,
     lhPerM: 5.0,
@@ -152,6 +202,7 @@ test("computeIrrigationMinutes computes exact T-Tape and micro-sprinkler runtime
   assert.equal(ok.mmPerHour, 18.8);
   assert.equal(ok.wettedAreaM2, 48);
   assert.equal(ok.zoneFlowLh, 900);
+  assert.equal(ok.usableFlowLh, 1440);
   assert.equal(ok.flowOk, true);
   assert.equal(ok.minutes, 35);
 
@@ -242,6 +293,7 @@ test("buildCalendarIcs generates valid RFC 5545 VCALENDAR with climate-adapted m
 });
 
 import {
+  ROTATION_GROUPS,
   analyzeRotationPlan,
   buildDefaultRotationGrid,
 } from "../../static/js/agronomy-math.js";
@@ -249,6 +301,11 @@ import {
 test("buildDefaultRotationGrid and analyzeRotationPlan validate clean 4-year rotations and detect conflicts", () => {
   const clean = buildDefaultRotationGrid(4);
   assert.equal(clean.length, 4);
+  assert.deepEqual(clean[0], ["gourmands", "racines", "feuilles", "legumineuses"]);
+  assert.deepEqual(
+    ROTATION_GROUPS.slice(0, 4).map((g) => g.id),
+    ["gourmands", "racines", "feuilles", "legumineuses"]
+  );
   const resClean = analyzeRotationPlan(clean);
   assert.equal(resClean.ok, true);
   assert.equal(resClean.scorePct, 100);

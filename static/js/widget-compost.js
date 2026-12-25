@@ -3,10 +3,10 @@ import { restoreFocus } from "./widget-common.js";
 
 // Realistic dry-matter mass per 10 L bucket (dmKg) and carbon fraction (cPct)
 const INGREDIENTS = [
-  { id: "gazon", name: "Tontes de gazon", kind: "vert", cn: 15, dmKg: 0.7, cPct: 0.45 },
+  { id: "gazon", name: "Tontes de gazon", kind: "vert", cn: 17, dmKg: 0.7, cPct: 0.45 },
   { id: "epluchures", name: "Épluchures de cuisine", kind: "vert", cn: 20, dmKg: 1.1, cPct: 0.45 },
   { id: "cafe", name: "Marc de café", kind: "vert", cn: 20, dmKg: 2.8, cPct: 0.48 },
-  { id: "feuilles", name: "Feuilles mortes sèches", kind: "brun", cn: 60, dmKg: 0.8, cPct: 0.48 },
+  { id: "feuilles", name: "Feuilles mortes sèches", kind: "brun", cn: 55, dmKg: 0.8, cPct: 0.48 },
   { id: "paille", name: "Paille sèche", kind: "brun", cn: 80, dmKg: 0.75, cPct: 0.48 },
   { id: "brf", name: "Broyat de branches (BRF)", kind: "brun", cn: 65, dmKg: 1.9, cPct: 0.50 },
 ];

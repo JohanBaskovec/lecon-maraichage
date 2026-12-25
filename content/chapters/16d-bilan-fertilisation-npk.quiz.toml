@@ -12,7 +12,7 @@ options = [
   "Parce que les nitrates libérés en masse lessivent toute l'argile et détruisent la structure grumeleuse."
 ]
 correct_index = 1
-explanation = "Le compost ne libère que 15–25 % de son azote la première année mais apporte beaucoup de P₂O₅ non lessivable : mieux vaut une dose sobre (1–2 cm/an) complétée par des engrais verts et un apport azoté sans P si besoin."
+explanation = "Le compost ne libère que 15–25 % de son azote la première année mais apporte beaucoup de P₂O₅ non lessivable : mieux vaut une dose d'entretien sobre (0,4 à 0,7 cm/an, soit 2 à 4 kg/m²/an à densité ~0,6 ; jusqu'à 1 cm / 6 kg/m² en année 1 exigeante) complétée par des engrais verts et un apport azoté sans P si besoin."
 
 [[questions]]
 id = "npk-q2"

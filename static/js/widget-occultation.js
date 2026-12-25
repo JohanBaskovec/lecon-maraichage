@@ -505,7 +505,7 @@ if (host) {
         ${renderSoilSvg(state, r)}
         <div class="occ-stage-caption">
           <span>${r.ready ? "Couverture retirée : humus noir grumeleux prêt à recevoir vos plants !" : `Observation en coupe à la semaine ${state.weeks}`}</span>
-          <span>${sc.hasRhizomes ? "Présence initiale : chiendent & liseron (rhizomes profonds)" : "Présence initiale : pelouse annuelle/vivace classique"}</span>
+          <span>${sc.hasRhizomes ? "Présence initiale : chiendent (rhizomes superficiels) & liseron (racines traçantes profondes)" : "Présence initiale : pelouse annuelle/vivace classique"}</span>
         </div>
       `;
     }
@@ -516,7 +516,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">État de l'herbe</span>
           <strong class="calc-kpi-val ${r.grassTone === "danger" ? "is-danger" : ""}" style="font-size:1.02rem;">${escapeHtml(r.grassState)}</strong>
-          <small>${sc.hasRhizomes ? "Cible : épuisement total des rhizomes" : "Cible : digestion complète du gazon"}</small>
+          <small>${sc.hasRhizomes ? "Cible : épuisement du chiendent & affaiblissement fort du liseron" : "Cible : digestion complète du gazon"}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Activité des vers de terre</span>

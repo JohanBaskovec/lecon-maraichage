@@ -340,7 +340,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Entasser courges, oignons et carottes ensemble dans une cave froide et très humide à 3 °C",
           effects: { soil: 0, water: 0, bio: 0, harvest: 3 },
           lesson:
-            "Courges et oignons pourrissent au froid humide ! Séparez toujours le local sec tempéré (12–16 °C) de la cave fraîche humide des racines (Ch. 10.4).",
+            "Courges et oignons pourrissent à l'humidité ! Séparez toujours les courges (12–16 °C sec), les oignons (0–4 °C / hors gel très sec) et les racines (cave fraîche humide 1–5 °C) (Ch. 10.4).",
         },
         {
           label: "Laisser les potimarrons dehors jusqu'aux premières gelées de novembre pour qu'ils grossissent encore",

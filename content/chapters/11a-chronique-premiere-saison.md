@@ -11,7 +11,7 @@ Pour suivre exactement la rotation sur 4 ans du [chapitre 5.1](/cours/grandes-fa
 {{schema:chronique-annee}}
 
 - **Planche 1 (Gourmands / Fruits)** : 4 cm de compost mûr en surface → radis express en mars-avril, puis **5 tomates + basilic** (et 1 courgette en bout de planche) après mi-mai.
-- **Planche 2 (Légumineuses / Graines)** : zéro compost → **petits pois ramés** dès mars, puis **haricots verts nains** en relais de fin mai à août, puis engrais vert (moutarde) en septembre.
+- **Planche 2 (Légumineuses / Graines)** : zéro compost → **petits pois nains hâtifs** dès mars (récoltés fin mai–début juin), puis **haricots verts nains** en relais de mi-juin à fin août, puis engrais vert (moutarde) en septembre.
 - **Planche 3 (Racines & Bulbes)** : zéro fumier frais → faux-semis fin mars, puis **carottes + radis marqueurs** en avril, et **poireaux** repiqués en juin sur la seconde moitié, le tout sous **filet anti-insectes 0,8 mm**.
 - **Planche 4 (Feuilles)** : 2 cm de compost mûr → **laitues & épinards** de mars à juin, **laitues d'été sous voile d'ombrage** en juillet-août, puis **mâche & épinards d'hiver** semés en septembre sous voile P17 dès novembre.
 

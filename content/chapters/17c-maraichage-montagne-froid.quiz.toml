@@ -36,11 +36,11 @@ prompt = "Lorsqu'on monte une couche chaude au fumier frais de cheval sous châs
 options = [
   "Le jour même du montage, pour profiter dès le départ de la chaleur fermentaire.",
   "Au pic thermique autour de 55–60 °C, qui accélère la germination des graines de légumes chauds.",
-  "Après environ 7 jours, passé le « coup de feu », quand le terreau redescend vers 25–28 °C.",
+  "Après environ 7 jours, passé le « coup de feu », quand le terreau redescend sous 25 °C (22–25 °C).",
   "Trois à quatre semaines plus tard, lorsque le fumier est froid et totalement transformé en humus."
 ]
 correct_index = 2
-explanation = "Le coup de feu initial à 55–65 °C cuit les graines ; dès que la courbe redescend à 25–28 °C, la couche chaude fournit ensuite 6 à 8 semaines de chaleur douce idéale."
+explanation = "Le coup de feu initial à 55–65 °C cuit les graines ; dès que la courbe redescend sous 25 °C (22–25 °C), la couche chaude fournit ensuite 4 à 6 semaines de chaleur douce idéale (jusqu'à 8 semaines en coffre isolé)."
 
 [[questions]]
 id = "mon-q4"

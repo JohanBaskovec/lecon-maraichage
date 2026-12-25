@@ -8,7 +8,7 @@ Pourquoi le compost seul finit-il par déséquilibrer le sol si l'on tente de co
 - En revanche, **le phosphore (P₂O₅) et le potassium (K₂O)** du compost sont, eux, disponibles presque intégralement dès les premières saisons — et le phosphore **ne se lessive quasiment pas** !
 - Résultat mathématique implacable : si vous apportez 5 cm de compost chaque année pour fournir assez d'azote à vos tomates ou choux, vous apportez **3 à 5 fois trop de phosphore** ! Or, un sol saturé en phosphore **inhibe directement la symbiose mycorhizienne** (les plantes ne font plus l'effort de nourrir les champignons qui leur apportaient normalement le P et les oligo-éléments) et peut bloquer l'assimilation du zinc (Zn) et du fer (Fe) !
 
-> **La règle d'or professionnelle :** le compost mûr est d'abord un **amendement humique** (dose d'entretien sobre : **1 à 2 cm/an**, soit **6 à 12 kg/m²** sur les planches exigeantes, moins sur sol déjà riche > 5 % MO). Pour ajuster finement l'azote ou le potassium d'une culture exigeante, on complète par **les engrais verts légumineux** et des **fertilisants organiques ciblés** !
+> **La règle d'or professionnelle :** le compost mûr est d'abord un **amendement humique** (dose d'entretien sobre : **0,4 à 0,7 cm/an**, soit **2 à 4 kg/m²/an** ou **20–40 t/ha** à une densité d'environ **0,6** — jusqu'à **6 kg/m²**, soit **1 cm**, en année 1 sur planches exigeantes, et moins encore sur sol déjà riche > 5 % MO ; apporter 6–12 kg/m²/an apporterait 240 à 480 kg de P₂O₅/ha !). Pour ajuster finement l'azote ou le potassium d'une culture exigeante, on complète par **les engrais verts légumineux** et des **fertilisants organiques ciblés** !
 
 ## 2. Les 3 étages du bilan N–P–K : Exportations − Fournitures = Complément
 
@@ -37,7 +37,7 @@ Quand le bilan montre un déficit ciblé (par exemple **−60 kg N/ha** sur des 
 
 | Fertilisant ou amendement autorisé en AB | Composition N–P–K typique | Vitesse de libération | Usage maraîcher optimal |
 | --- | --- | --- | --- |
-| **Compost mûr criblé** | ~0,7 – 0,4 – 0,7 sur brut *(15–20 % N dispo An 1)* | Très lente (amendement humique) | Entretien du taux d'humus : **2 à 4 kg/m²/an** (0,5 à 1 cm, soit 20–40 t/ha — jusqu'à 6 kg/m² en année 1 gourmande ; réduire ou supprimer si le sol est déjà riche en P !). |
+| **Compost mûr criblé** | ~0,7 – 0,4 – 0,7 sur brut *(15–20 % N dispo An 1)* | Très lente (amendement humique) | Entretien du taux d'humus : **2 à 4 kg/m²/an** (**0,4 à 0,7 cm/an**, soit **20–40 t/ha** à densité ~0,6 — jusqu'à **6 kg/m²**, soit 1 cm, en année 1 gourmande ; réduire ou supprimer si le sol est déjà riche en P !). |
 | **Farine de plumes / sang desséché** | **12–0–0** *(à 14–0–0)* | **Rapide à moyenne** (2–8 sem.) | Coup de fouet azoté de printemps (salades, épinards, choux précoces) **strictement sans phosphore !** |
 | **Tourteau de ricin / granulés de luzerne** | **~5,5–2–1,5** *(ricin)* / **~2,5–0,5–2,5** *(luzerne)* | **Moyenne** (4–10 sem.) | Alternative 100 % végétale, mais **attention : contient du phosphore** (à éviter si le sol est déjà saturé en P₂O₅). |
 | **Corne torréfiée / broyée** | **13–0–0** | **Lente & progressive** (3–6 mois) | Plantation des cultures longues exigeantes (tomates, poireaux, choux d'hiver, courges) **sans phosphore** : zéro brûlure, zéro lessivage ! |
@@ -49,7 +49,7 @@ Quand le bilan montre un déficit ciblé (par exemple **−60 kg N/ha** sur des 
 ## 3. Lire et utiliser son analyse de sol tous les 4 ans
 
 Faites réaliser une **analyse de sol agronomique complète** (pH eau, matière organique %, rapport C/N, CEC, P₂O₅ Olsen, K₂O, MgO, CaO et calcaire actif — ~70 à 120 € en laboratoire agricole, voir [Chapitre 11.2](/cours/passer-au-micro-maraichage)) tous les **4 à 5 ans** :
-- **Si P₂O₅ est déjà « élevé » ou « très élevé »** : réduisez le compost à **0,5–1 cm/an** (voire zéro sur un an), passez aux **paillis végétaux + engrais verts légumineux**, et utilisez uniquement des compléments azotés **réellement sans phosphore** (**farine de plumes, corne broyée ou sang desséché** — évitez les tourteaux végétaux comme le ricin ou la luzerne, qui apportent aussi du P₂O₅).
+- **Si P₂O₅ est déjà « élevé » ou « très élevé »** : réduisez le compost à **≤ 0,4 cm/an** (voire zéro sur un an), passez aux **paillis végétaux + engrais verts légumineux**, et utilisez uniquement des compléments azotés **réellement sans phosphore** (**farine de plumes, corne broyée ou sang desséché** — évitez les tourteaux végétaux comme le ricin ou la luzerne, qui apportent aussi du P₂O₅).
 - **Si le rapport K₂O / MgO dépasse 2,5** : attention au blocage du magnésium par excès de potassium (jaunissement internervaire des vieilles feuilles de tomates !) → corrigez avec une source de magnésium **sans potassium** autorisée en AB : **kiésérite** (25–27 % MgO) ou **sel d'Epsom** (16 % MgO). Attention : le **Patentkali** (0–0–30 + **10 % MgO**, soit 6 % de Mg élémentaire) affiche lui-même un rapport K₂O/MgO de **3,0** — il n'abaisse donc pas un rapport K/Mg > 2,5 et ne s'utilise que lorsqu'un apport de potassium est **aussi** nécessaire !
 - **Si la MO est < 2,5 %** : priorité absolue au carbone stable (compost mûr + BRF automnal + engrais verts riches en graminées).
 

@@ -51,7 +51,7 @@ if (host) {
       cnLabel: "C/N 50 • Humus doux",
       cnPct: 50,
       cnColor: "#c28b2c",
-      tempDelta: "−4 °C (tampon gel)",
+      tempDelta: "−4 °C été / +2 à +4 °C gel",
       waterSaved: "45 %",
       profile: "Bouclier hivernal anti-battance qui nourrit les vers de terre de novembre à mars.",
     },
@@ -70,10 +70,10 @@ if (host) {
     {
       id: "brf",
       name: "BRF de feuillus en surface (5–8 cm)",
-      short: "BRF C/N 100",
-      cn: 100,
-      cnLabel: "C/N 100 • Très carboné",
-      cnPct: 100,
+      short: "BRF C/N 65",
+      cn: 65,
+      cnLabel: "C/N 50–70 • Ligneux fongique",
+      cnPct: 65,
       cnColor: "#9c5230",
       tempDelta: "−6 °C",
       waterSaved: "55 %",
@@ -99,7 +99,7 @@ if (host) {
         foin:
           "Un matelas épais de foin bloque le réchauffement printanier et étouffe la levée très fine des carottes.",
         brf:
-          "Le BRF (C/N 100) refroidit le sol au printemps et peut induire une faim d'azote en surface sur un semis annuel délicat.",
+          "Le BRF (C/N ≈ 65) refroidit le sol au printemps et peut induire une faim d'azote en surface sur un semis annuel délicat.",
         feuilles:
           "Les feuilles mortes forment une couverture opaque qui empêche la lumière et la chaleur d'atteindre le semis de carottes.",
         tonte:
@@ -114,7 +114,7 @@ if (host) {
         "Mi-juillet, le thermomètre grimpe à 35 °C au pied de vos tomates et courges bien installées. Quel manteau épais protège au mieux le sol et l'eau ?",
       answers: ["paille", "foin"],
       okMsg:
-        "Parfait ! Un épais matelas clair de paille de blé ou de foin sec (12–15 cm) réfléchit le rayonnement solaire, abaisse la température du sol de 8 à 10 °C, divise les besoins en eau par 2 à 3 et limite les éclaboussures de terre porteuses de spores telluriques (alternariose, septoriose) sur les feuilles basses.",
+        "Parfait ! Un épais matelas clair de paille de blé ou de foin sec (12–15 cm) réfléchit le rayonnement solaire, abaisse la température du sol de 8 à 10 °C, assure une évaporation du sol réduite de 60–70 %, soit 30 à 50 % d'économie globale d'arrosage, et limite les éclaboussures de terre porteuses de spores telluriques (alternariose, septoriose) sur les feuilles basses.",
       wrongHints: {
         "sol-nu":
           "Laisser le sol nu sous 35 °C fait grimper la terre de surface au-delà de 45 °C : la vie du sol souffre et l'eau s'évapore en quelques heures !",
@@ -145,7 +145,7 @@ if (host) {
         feuilles:
           "On peut mélanger un peu de tonte aux feuilles à l'automne, mais la règle d'or pour valoriser la tonte elle-même est de la pré-sécher puis de l'étaler finement.",
         brf:
-          "Le BRF est du broyat de rameaux ligneux (C/N 100), tout l'opposé de la tonte d'herbe (C/N 15) !",
+          "Le BRF est du broyat de rameaux ligneux (C/N ≈ 65), tout l'opposé de la tonte d'herbe (C/N 15) !",
       },
     },
     {
@@ -156,7 +156,7 @@ if (host) {
         "En octobre, vous voulez pailler durablement vos rangs de framboisiers et groseilliers pour recréer leur sol forestier d'origine. Que choisir ?",
       answers: ["brf"],
       okMsg:
-        "Exact ! Framboisiers, groseilliers et cassissiers sont des plantes de lisière forestière qui s'épanouissent dans un humus riche en champignons. Le BRF de feuillus (C/N ≈ 100) posé en surface sur 5–8 cm — et jamais enfoui ! — nourrit les champignons saprotrophes lignivores (basidiomycètes), qui bâtissent un humus forestier très favorable aux mycorhizes sans créer de faim d'azote.",
+        "Exact ! Framboisiers, groseilliers et cassissiers sont des plantes de lisière forestière qui s'épanouissent dans un humus riche en champignons. Le BRF de feuillus (C/N ≈ 65) posé en surface sur 5–8 cm — et jamais enfoui ! — nourrit les champignons saprotrophes lignivores (basidiomycètes), qui bâtissent un humus forestier très favorable aux mycorhizes sans créer de faim d'azote.",
       wrongHints: {
         "sol-nu":
           "Les petits fruits ont des racines superficielles qui détestent le sol nu : ils ont besoin d'un humus forestier permanent.",
@@ -189,7 +189,7 @@ if (host) {
         foin:
           "Un gros tas de foin de 15 cm en plein hiver met longtemps à se réchauffer au printemps et peut abriter beaucoup de limaces et campagnols.",
         brf:
-          "Le BRF (C/N 100) est surtout précieux sur vivaces/petits fruits ou appliqué finement bien avant les cultures exigeantes ; sur une planche annuelle d'hiver, les feuilles mortes (+ azote / engrais vert) s'incorporent idéalement avant mars.",
+          "Le BRF (C/N ≈ 65) est surtout précieux sur vivaces/petits fruits ou appliqué finement bien avant les cultures exigeantes ; sur une planche annuelle d'hiver, les feuilles mortes (+ azote / engrais vert) s'incorporent idéalement avant mars.",
       },
     },
   ];

@@ -104,7 +104,7 @@ if (host) {
       verdict = "warn";
       alerts.push("Carottes, radis, oignons et ail redoutent le fumier (fourchage des racines et pourriture des bulbes) : apportez-le sur la culture précédente dans la rotation !");
     }
-    if (!s.bioCertified && (s.source === "cheval" || s.source === "bovin" || s.source === "mouton")) {
+    if (!s.bioCertified && (s.source === "cheval" || s.source === "bovin" || s.source === "mouton" || s.source === "lapin")) {
       verdict = "warn";
       alerts.push("Origine non bio : faites impérativement le bio-essai du haricot en godet (14–21 j, jusqu'aux premières feuilles trifoliées) pour exclure l'aminopyralide, et vérifiez la date du dernier vermifuge (ivermectine).");
     }

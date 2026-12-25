@@ -13,7 +13,7 @@ if (host) {
       minPlants: "5 à 15 plants sains",
       cycle: "Annuelle",
       method: "Voie humide : fermentation 2–4 jours dans l'eau à 22 °C, rinçage par décantation, séchage sur céramique.",
-      longevity: "6 à 10 ans",
+      longevity: "5 à 8 ans (jusqu'à 10 ans en bocal hermétique au froid sec 4–10 °C)",
       trap: "Ne pas laisser fermenter > 5 jours sinon les graines commencent à germer dans le bocal !",
     },
     {

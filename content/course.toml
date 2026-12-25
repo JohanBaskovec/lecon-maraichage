@@ -292,7 +292,7 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
     steps = [
       "Humidifiez votre terreau de semis dans un seau avant de remplir les godets (il doit rester souple sans goutter quand on le presse).",
       "Tassez légèrement les coins, déposez 2 graines par godet à 2 mm de profondeur et recouvrez d'une fine pincée de terreau tamisé.",
-      "Placez le plateau en pleine lumière près d'une fenêtre fraîche (ou châssis) et prévoyez d'arroser par capillarité dans la soucoupe.",
+      "Placez la laitue en pleine lumière près d'une fenêtre fraîche ou sous châssis (12–18 °C), et séparément le basilic (plante tropicale) au chaud et en pleine lumière (20–24 °C), puis arrosez par capillarité dans la soucoupe.",
     ]
 [[modules]]
 id = "rotations-associations"
@@ -1043,7 +1043,7 @@ summary = "Récolter frais en plein janvier sans chauffage grâce à la période
     steps = [
       "Suspendez un thermomètre-hygromètre min/max à l'ombre (jamais en plein soleil direct !) à hauteur des cultures sous votre serre, tunnel ou châssis.",
       "Relevez pendant 3 jours le pic de chaleur à 14 h et l'hygrométrie à 8 h 30 : passé 85 % HR le matin ou 34 °C l'après-midi, ajustez immédiatement l'ouverture ou l'ombrage extérieur.",
-      "Si votre tunnel a plus de 3 ans, programmez un grand lessivage hivernal à l'eau de pluie (40–60 L/m²) entre deux cultures.",
+      "Si votre tunnel a plus de 3 ans, programmez un grand lessivage hivernal à l'eau de pluie (100–150 L/m² en 4 à 6 passages lents) entre deux cultures.",
     ]
 
   [[modules.chapters]]
@@ -1262,7 +1262,7 @@ summary = "Passer du grand potager passionné à la maîtrise professionnelle co
     log_crop = "tomate"
     steps = [
       "Choisissez votre planche la plus gourmande de l'année (tomates, choux ou poireaux) et simulez son équilibre N–P–K dans le calculateur du chapitre.",
-      "Plafonnez votre compost mûr à une dose d'entretien raisonnable (1–2 cm/an = 6–12 kg/m²) et compensez l'azote par un précédent engrais vert ou un léger apport ciblé sans phosphore.",
+      "Plafonnez votre compost mûr à une dose d'entretien sobre (0,4–0,7 cm/an = 2–4 kg/m²) et compensez l'azote par un précédent engrais vert ou un léger apport ciblé sans phosphore.",
       "Si votre potager reçoit du compost depuis plus de 4 ans, planifiez une analyse de sol labo (pH, MO, P₂O₅ Olsen, K₂O, MgO) pour piloter à vue claire.",
     ]
 
@@ -1754,13 +1754,13 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
     script = "widget-ruminants.js"
 
     [modules.chapters.mission]
-    title = "Tracer un schéma de 4 paddocks tournants et protéger les fruitiers"
+    title = "Tracer un schéma de paddocks tournants et protéger les fruitiers"
     duration = "30 min"
     log_action = "observation"
     log_crop = ""
     steps = [
       "Mesurez votre prairie réelle et calculez la charge animale soutenable (0,15 UGB par brebis/chèvre, 1 UGB par vache).",
-      "Dessinez 4 à 6 paddocks permettant 3–5 jours de pâture et 25–35 jours de repos, avec accès à l'eau propre et à un abri sec.",
+      "Dessinez 7 à 10 paddocks (ou 4 à 6 complétés par une fauche) permettant 3–4 jours de pâture en laissant 6–8 cm d'herbe pour 25–35 jours de repos, avec accès à l'eau propre et abri sec — et prévoyez ≥ 60–90 jours de repos en été sec, une fauche ou une alternance avec bovins/équidés contre les strongles.",
       "Vérifiez que chaque jeune arbre fruitier possède un corset grillagé rigide solidement tuteuré avant toute entrée d'animaux.",
     ]
 

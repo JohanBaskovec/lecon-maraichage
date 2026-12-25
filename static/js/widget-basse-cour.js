@@ -18,9 +18,9 @@ if (host) {
     const totalBirds = s.hens + s.ducks;
     const totalAnimals = totalBirds + s.rabbits;
     const eggsYear = s.hens * 185 + s.ducks * 140;
-    const manureKgYear = Math.round(s.hens * 38 + s.ducks * 42 + s.rabbits * 22);
+    const manureKgYear = Math.round(s.hens * 38 + s.ducks * 42 + s.rabbits * 45);
     const grainCostYear = Math.round(s.hens * 52 + s.ducks * 58 + s.rabbits * 32);
-    const minYardM2 = s.hens * 15 + s.ducks * 25 + s.rabbits * 6;
+    const minYardM2 = s.hens * 15 + s.ducks * 35 + s.rabbits * 6;
     const dailyMin = totalAnimals === 0
       ? 0
       : Math.round(8 + (totalBirds > 0 ? 7 : 0) + (s.ducks > 0 ? 8 : 0) + (s.rabbits > 0 ? 10 : 0));

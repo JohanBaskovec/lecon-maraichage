@@ -78,7 +78,7 @@ Le jour de la mise en terre arrive enfin ! Un plant bien repiqué reprend en 48 
 | :--- | :--- | :--- |
 | **Tomate** | **Profonde** (retirer les 2 feuilles basses et enterrer la tige sur 10–15 cm, ou couchée) | Sa tige produit de vigoureuses **racines adventives** qui doublent son ancrage et sa résistance au sec |
 | **Chou** | **Jusqu'aux premières vraies feuilles** | Stabilise ce légume lourd contre le vent et stimule l'enracinement du collet |
-| **Laitue, courgette, courge, basilic** | **Collet** (jonction racines/base des feuilles) **strictement affleurant** (au ras du sol, voire 5 mm au-dessus pour la laitue) | Si le cœur ou le collet est enterré, l'humidité fait **pourrir** le plant en quelques jours |
+| **Laitue, courgette, courge, basilic** | **Collet** (jonction entre racines et tige, ou base de la rosette chez la laitue) **strictement affleurant** (au ras du sol, voire 5 mm au-dessus pour la laitue) | Si le cœur ou le collet est enterré, l'humidité fait **pourrir** le plant en quelques jours |
 | **Poireau** | **Profond (10 à 12 cm)** au plantoir en T, après avoir **habillé** racines et extrémités des feuilles | Permet d'obtenir un long « fût » blanc tendre protégé de la lumière |
 
 :::terrain Le super-pouvoir de la tomate au repiquage

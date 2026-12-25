@@ -5,10 +5,10 @@ Vous n'avez ni hectare ni jardin de pleine terre, mais un **balcon de 4 m²**, u
 En pleine terre, les racines peuvent descendre chercher la fraîcheur et l'eau capillaire à 60 cm de profondeur. En bac, tout l'écosystème tient dans **20 à 120 litres isolés dans l'air** :
 
 - **Choc thermique** : un pot en plastique noir en plein soleil peut atteindre **45 °C dans le substrat** en juillet, cuisant littéralement les radicelles blanches ! Préférez le **bois épais non traité (mélèze, douglas, châtaignier)**, la **terre cuite épaisse** ou le **géotextile clair respirant** (*Smart Pot* — qui pratique l'auto-cernage racinaire naturel !).
-- **Sécurité structurelle — la charge maximale (Eurocode)** : en France, un balcon résidentiel standard est conçu pour une **charge d'exploitation maximale de 350 kg/m²** (400 à 500 kg/m² pour une terrasse sur dalle portée).
-  - Or, **un substrat terreux gorgé d'eau pèse ~1,0 à 1,2 kg par litre** ! Un grand bac de 100 × 50 × 50 cm (250 L) rempli de terre de jardin mouillée pèse près de **350 kg à lui seul sur 0,5 m² (= 700 kg/m² — dangereux !)**.
+- **Sécurité structurelle — la charge maximale (Eurocode)** : en France (Eurocode NF EN 1991-1-1/NA), un balcon résidentiel standard est conçu pour une **charge d'exploitation maximale de 350 kg/m²** (3,5 kN/m²). En revanche, **attention aux toitures-terrasses privées sur dalle portée** (catégorie A) : elles sont souvent dimensionnées à seulement **150 kg/m² (1,5 kN/m²)** — les 400 à 500 kg/m² ne s'appliquent qu'aux terrasses publiques ou aux *terrasses-jardins* spécifiquement calculées ! Vérifiez **toujours les plans de structure ou le règlement de copropriété** avant de charger une terrasse.
+  - Or, **une terre de jardin franche pèse déjà ~1,3 kg/L sèche et 1,5 à 1,7 kg/L une fois saturée d'eau** ! Un grand bac de 100 × 50 × 50 cm (250 L) rempli de terre de jardin mouillée atteint (contenant compris) **400 à 430 kg sur 0,5 m² (= 800 à 860 kg/m² — dangereux !)**.
   - **Règles de sécurité non négociables** :
-    1. Utilisez un **substrat vivant allégé** (densité mouillée ~0,65–0,75 kg/L au lieu de 1,3 kg/L pour de la terre franche).
+    1. Utilisez un **substrat vivant allégé** (densité mouillée ~0,65–0,75 kg/L au lieu de 1,5 à 1,7 kg/L pour de la terre franche saturée d'eau).
     2. Positionnez toujours les bacs profonds **le long du mur porteur de l'immeuble**, jamais en bout de porte-à-faux près du garde-corps.
     3. Vérifiez toujours le poids **arrosé** (bac + drainage + substrat saturé + plante adulte) avant d'installer un grand bac.
 
@@ -35,7 +35,7 @@ Les deux pires erreurs en bac sont **100 % terre de jardin** (bétonne, asphyxie
 
 ### La formule d'or légère et vivante (~0,70 kg/L mouillé)
 - **50 % terreau horticole fibreux bio** (idéalement sans tourbe, à base de fibres de bois/coco compostées et d'écorces fines) → rétention en eau + légèreté.
-- **30 % compost mûr criblé ou lombricompost** (voir [Chapitre 12.2](/cours/compostage-avance-brf-bokashi)) → vie microbienne, humus stable et nutriments progressifs.
+- **30 % compost mûr de déchets verts criblé** (ou **15 à 20 % maximum de lombricompost**, plus concentré en sels, complété en terreau — voir [Chapitre 12.2](/cours/compostage-avance-brf-bokashi)) → vie microbienne, humus stable et nutriments progressifs.
 - **20 % allégeant minéral poreux** (perlite horticole, pouzzolane fine 3–7 mm ou vermiculite) → aération permanente des racines et poids réduit !
 
 ### Entretenir la fertilité sans jamais vider son bac

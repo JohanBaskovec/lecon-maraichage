@@ -26,7 +26,7 @@ Non ! Les planches entourées de bordures en bois sont jolies sur les photos, ma
 
 ## Passer d'une pelouse à une planche sans moteur : l'occultation
 
-Arracher l'herbe à la pioche est épuisant, et passer le motoculteur hache les racines de chiendent ou de pissenlit en centaines de **boutures** (des morceaux de racine ou de tige capables de régénérer chacun une plante entière — une propriété que nous utiliserons au contraire à notre avantage pour multiplier nos aromatiques au [chapitre 15.1](/cours/multiplication-vegetative-bouturage) !) qui repartent encore plus vigoureusement ! La méthode biologique la plus douce s'appelle **l'occultation**.
+Arracher l'herbe à la pioche est épuisant, et passer le motoculteur hache les rhizomes de chiendent ou les racines de pissenlit en centaines de **boutures** (des morceaux de racine ou de tige capables de régénérer chacun une plante entière — une propriété que nous utiliserons au contraire à notre avantage pour multiplier nos aromatiques au [chapitre 15.1](/cours/multiplication-vegetative-bouturage) !) qui repartent encore plus vigoureusement ! La méthode biologique la plus douce s'appelle **l'occultation**.
 
 Le principe scientifique est imparable : **privée de lumière, la pelouse ne peut plus faire de photosynthèse**. Elle épuise ses réserves racinaires puis se décompose sur place, nourrissant directement les vers de terre et les bactéries sous la couverture !
 

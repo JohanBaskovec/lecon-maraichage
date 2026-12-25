@@ -45,7 +45,7 @@ explanation = "Tant qu'elle n'est pas sevrée, la marcotte bénéficie de toute 
 [[questions]]
 id = "bou-q4"
 kind = "choice"
-prompt = "À quelle saison et comment réalise-t-on une bouture de bois sec (cassis, groseillier, vigne, figuier) presque sans aucun matériel ?"
+prompt = "À quelle saison et comment réalise-t-on une bouture de bois sec (cassis, groseillier, vigne, sureau) presque sans aucun matériel ?"
 options = [
   "En juillet, en prélevant un rameau herbacé tendre repiqué en plein soleil dans du compost mûr pur.",
   "De novembre à février hors gel, en fichant aux deux tiers un rameau d'un an en sol meuble.",

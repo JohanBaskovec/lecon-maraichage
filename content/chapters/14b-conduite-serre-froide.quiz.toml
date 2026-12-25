@@ -35,12 +35,12 @@ image = "legume-tomate.webp"
 prompt = "En juillet, la température sous votre tunnel atteint 39 °C tous les après-midi et vos fleurs de tomates sèchent puis tombent sans faire de fruits. Pourquoi ?"
 options = [
   "Un excès de ventilation assèche les stigmates et empêche les grains de pollen d'y adhérer.",
-  "Passé 35 °C, le pollen devient stérile : il faut ombrer par l'extérieur et ventiler jour et nuit.",
+  "Entre 32 et 35 °C, le pollen perd sa viabilité : il faut ombrer par l'extérieur et ventiler jour et nuit.",
   "L'absence de bourdons sous tunnel empêche la vibration nécessaire à la fécondation florale.",
   "L'arrosage matinal abaisse la température du sol et déclenche la coulure des fleurs."
 ]
 correct_index = 1
-explanation = "La stérilité pollinique démarre dès 35 °C : poser un filet d'ombrage à l'extérieur ou blanchir la bâche au blanc de Meudon abaisse la température de 5 à 7 °C."
+explanation = "La viabilité du pollen de tomate chute fortement au-delà de 32–34 °C, jusqu'à une stérilité quasi totale dès 35 °C : poser un filet d'ombrage à l'extérieur ou blanchir la bâche au blanc de Meudon abaisse la température de 5 à 7 °C."
 
 [[questions]]
 id = "ser-q4"
@@ -48,7 +48,7 @@ kind = "choice"
 prompt = "Après 4 années de culture intensive sous votre serre, une croûte blanchâtre apparaît en surface du sol et les jeunes semis jaunissent. De quoi s'agit-il et comment y remédier ?"
 options = [
   "D'une prolifération d'oïdium du sol : il faut suspendre tout arrosage et griffer sur 5 cm.",
-  "D'une salinisation faute de pluie : lessiver à l'eau de pluie (40–60 L/m²) et modérer le compost.",
+  "D'une salinisation faute de pluie : lessiver à l'eau de pluie (100–150 L/m²) et modérer le compost.",
   "D'une carence en calcium assimilable : il faut chauler en surface et doubler la dose annuelle de compost.",
   "D'un développement de mycélium saprophyte dû à un excès d'humidité hivernale sous la bâche."
 ]

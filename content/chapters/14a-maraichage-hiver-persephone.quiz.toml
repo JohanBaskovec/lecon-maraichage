@@ -12,7 +12,7 @@ options = [
   "La fenêtre automnale où la baisse d'hygrométrie bloque la germination des engrais verts d'hiver."
 ]
 correct_index = 1
-explanation = "En France, la durée du jour passe sous 10 h d'environ mi-novembre à début février : la photosynthèse nette est trop faible pour faire grossir les légumes, qui doivent atteindre 80 % de leur taille avant Perséphone."
+explanation = "En France, la durée du jour passe sous 10 h de fin octobre à mi-février (moitié Nord) et de début novembre à début février (Sud) : la photosynthèse nette est trop faible pour faire grossir les légumes, qui doivent atteindre 80 % de leur taille avant Perséphone."
 
 [[questions]]
 id = "hiv-q2"

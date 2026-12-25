@@ -26,8 +26,8 @@ Contrairement au climat méditerranéen (où l'on redoute la surchauffe), en mon
 ### C. La couche chaude au fumier frais (chauffage 100 % biologique !)
 Avant même que la neige n'ait fondu, les maraîchers d'altitude lancent leurs semis précoces dès février–mars sur une **couche chaude** :
 - Creusez une fosse de 40 cm (ou montez un coffre isolé de bottes de paille) et tassez un lit de **35 à 40 cm de fumier de cheval pailleux frais** arrosé uniformément.
-- Les bactéries thermophiles (qui aiment la chaleur) démarrent une fermentation rapide qui monte à 55–65 °C en 4 jours (le « coup de feu ») : **ne semez pas pendant ce pic** !
-- Dès que la température redescend vers **25–28 °C** (vers J+7), ajoutez 15 cm de terreau tamisé au-dessus, posez le châssis vitré… et profitez d'un chauffage gratuit à **18–22 °C pendant 6 à 8 semaines** !
+- Les bactéries thermophiles (qui aiment la chaleur) démarrent une décomposition aérobie thermophile rapide qui monte à 55–65 °C en 4 jours (le « coup de feu ») : **ne semez pas pendant ce pic** !
+- Dès que la température redescend **sous 25 °C (22–25 °C)** (vers J+7), ajoutez 15 cm de terreau tamisé au-dessus, posez le châssis vitré… et profitez d'un chauffage gratuit à **18–22 °C pendant 4 à 6 semaines (jusqu'à 8 semaines en coffre isolé)** !
 
 ### D. La double protection : serre froide + mini-tunnel P30 interne
 En montagne, une serre tunnel simple protège du vent et de la pluie mais ne gagne que **+1 à +2 °C** lors d'une nuit claire glaciale (voire zéro sans masse thermique !). En ajoutant un **mini-tunnel interne couvert d'un voile d'hivernage P30** (voile non tissé de 30 g/m² qui laisse passer 75 % de la lumière et piège une seconde couche d'air immobile — voir [Chapitre 8.2](/cours/quatre-saisons-et-graines) et [Chapitre 14.2](/cours/conduite-serre-froide)), vous gagnez en pratique **+3 à +5 °C** la nuit (et jusqu'à **+5/+6 °C** après une journée ensoleillée sur sol sombre non paillé à forte masse thermique). Protégés du vent glacé sous cette double enveloppe, les légumes-feuilles très rustiques (épinards, mâche, claytone de Cuba, mizuna, laitues d'hiver) supportent facilement **−10 à −15 °C dehors**.

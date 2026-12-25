@@ -46,7 +46,7 @@ Pourquoi un plant d'aubergine ou de tomate greffé coûte-t-il trois fois plus c
 {{schema:greffage-tomate}}
 
 ### Réussir ses propres greffes en biseau (à clip silicone)
-1. Semez porte-greffe et greffon pour obtenir des tiges du **même diamètre (1,8 à 2,5 mm)** — souvent en semant le porte-greffe 3 à 5 jours avant.
+1. Semez porte-greffe et greffon de façon à obtenir des tiges du **même diamètre (1,8 à 2,5 mm)** le jour J : pour la **tomate** sur porte-greffe hybride (*Maxifort*, *Arnold*), semez le porte-greffe **3 à 5 jours avant** le greffon ; pour l'**aubergine** greffée sur porte-greffe tomate (croissance plus lente au départ), faites l'**inverse** en semant l'aubergine **7 à 14 jours avant** le porte-greffe !
 2. À l'aide d'une lame de rasoir neuve désinfectée, tranchez les deux tiges **en biseau net à 45°** (sous les cotylédons ou juste au-dessus pour le porte-greffe — retirez alors les bourgeons axillaires du porte-greffe pour éviter qu'il ne rejette).
 3. Glissez le greffon et le porte-greffe dans un **clip de greffage en silicone** (Ø 2 mm) pour mettre les tissus conducteurs (xylème/phloème) en contact parfait.
 4. Placez immédiatement les plants en **chambre de confinement** (boîte transparente brumisée : **95 % d'humidité, 22 °C, obscurité les 48 premières heures puis ombre douce**) pendant **7 jours**, puis réacclimatez progressivement à l'air sec et à la lumière sur 3 jours : les vaisseaux se sont soudés !

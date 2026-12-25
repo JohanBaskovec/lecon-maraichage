@@ -34,7 +34,7 @@ kind = "boolean"
 image = "couche-chaude-chassis.webp"
 prompt = "Vrai ou Faux : Sur une couche chaude fraîchement montée, il faut semer immédiatement dès le jour 3 pendant le pic de chaleur (« coup de feu ») pour faire germer les graines plus vite."
 answer = false
-explanation = "Faux ! Pendant le « coup de feu » (jours 3 à 7), la décomposition thermophile aérobie peut dépasser 55 °C dans le fumier et 30–35 °C dans le terreau, ce qui tue les graines et les jeunes racines. On attend toujours que le terreau redescende sous 22–25 °C."
+explanation = "Faux ! Pendant le « coup de feu » (jours 3 à 7), la décomposition thermophile aérobie peut dépasser 55 °C dans le fumier et 35–45 °C dans le terreau, tout en dégageant de l'ammoniac (NH₃) gazeux qui bloque la germination et brûle les radicules. On attend toujours que le terreau redescende sous 22–25 °C."
 
 [[questions]]
 id = "mot-q4"

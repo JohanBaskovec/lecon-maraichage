@@ -43,7 +43,7 @@ Dès le mois de février, comment faire germer des tomates, poivrons ou premiers
 Le principe repose sur la **décomposition (respiration) thermophile aérobie** — souvent appelée par abus de langage « fermentation » au jardin, bien qu'une vraie fermentation soit strictement anaérobie (c'est exactement la même microbiologie que le tas de compost du [chapitre 3.1](/cours/tracer-une-planche)) :
 1. On monte dans un coffre en bois (ou directement sous un châssis) un lit de **35 à 40 cm de fumier de cheval frais pailleux** (ou un mélange tontes fraîches + feuilles mortes + paille au rapport C/N ≈ 25–30), bien arrosé et légèrement tassé pour chasser les grosses poches d'air sans asphyxier.
 2. On recouvre de **15 cm de bon terreau ou compost mûr tamisé**, puis on ferme la vitre.
-3. **Le « coup de feu » (jours 3 à 7)** : la température monte brutalement à **50–65 °C** dans le fumier (et 30–35 °C dans le terreau) — **il est interdit de semer à ce stade**, les graines cuiraient !
+3. **Le « coup de feu » (jours 3 à 7)** : la température monte brutalement à **50–65 °C** dans le fumier (et **35–45 °C** dans le terreau), tandis que le fumier frais dégage de l'**ammoniac (NH₃)** gazeux — **il est interdit de semer à ce stade**, car cette chaleur excessive associée aux émanations d'ammoniac bloque la germination et brûle les jeunes radicules !
 4. **La phase utile (semaines 2 à 6)** : dès que le thermomètre planté dans les 15 cm de terreau redescend sous **22–25 °C**, on sème ! La décomposition aérobie lente maintient le sol tiède pendant 4 à 6 semaines, même quand il gèle dehors.
 
 :::terrain Sécurité thermique : le thermomètre de sol est votre copilote

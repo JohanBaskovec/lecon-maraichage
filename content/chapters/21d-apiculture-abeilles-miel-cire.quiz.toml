@@ -47,7 +47,7 @@ id = "api-q4"
 kind = "boolean"
 prompt = "Vrai ou Faux : Placer une haie ou une palissade continue d'au moins 2 m de hauteur devant une ruche oblige les abeilles à prendre immédiatement de la hauteur, limitant les nuisances pour le voisinage."
 answer = true
-explanation = "Vrai ! Une barrière continue ≥ 2 m relève la trajectoire de vol au-dessus des passants et lève d'ailleurs les contraintes de distance préfectorales dans le cadre de l'article L211-7 du Code rural."
+explanation = "Vrai ! Une barrière continue ≥ 2 m de haut séparant les ruches des propriétés voisines ou de la voie publique, et dépassant d'au moins 2 m de chaque côté de la ruche, relève la trajectoire de vol au-dessus des passants et lève les contraintes de distance préfectorales (art. L. 211-7 du Code rural)."
 
 [[questions]]
 id = "api-q5"

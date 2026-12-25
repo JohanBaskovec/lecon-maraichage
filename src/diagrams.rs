@@ -44,7 +44,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-graine-coupe.webp",
         title: "Anatomie interne d'une graine de haricot",
         caption: "Schéma 1.5 — Une graine n'est pas inerte : c'est un embryon en vie ralentie accompagné de son propre stock de nourriture. C'est pourquoi une petite graine (laitue) ne peut jamais être enfouie profondément.",
-        alt: "Coupe aquarelle annotée d'une graine de haricot : tégument protecteur, cotylédon rempli de réserves nutritives, micropyle d'entrée d'eau, et embryon composé de la gemmule (futures feuilles), la tigelle (future tige) et la radicule (future racine).",
+        alt: "Coupe aquarelle annotée d'une graine de haricot : tégument protecteur, micropyle d'entrée d'eau, et embryon composé des cotylédons (remplis de réserves nutritives) et de l'axe embryonnaire comprenant la gemmule (futures feuilles), la tigelle (future tige) et la radicule (future racine).",
     },
     DiagramPlate {
         id: "haie-brise-vent",
@@ -100,7 +100,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-rotation-quatre-ans.webp",
         title: "Cycle de rotation des cultures sur 4 ans sur une même planche",
         caption: "Schéma 5.1 — En faisant tourner 4 grands groupes sur 4 ans, on répartit l'usage des minéraux, on profite de l'azote fixé par les légumineuses et on casse le cycle des maladies du sol.",
-        alt: "Cycle circulaire aquarelle sur 4 ans : Année 1 légumes-fruits gourmands sur 3–4 cm de compost mûr, Année 2 racines et bulbes sans compost frais, Année 3 légumes-feuilles sur compost léger, Année 4 légumineuses fixatrices d'azote (+N₂).",
+        alt: "Cycle circulaire aquarelle sur 4 ans : Année 1 légumes-fruits gourmands sur 3–4 cm de compost mûr, Année 2 racines et bulbes sans compost frais, Année 3 légumes-feuilles sur compost léger, Année 4 légumineuses fixatrices d'azote (N₂ transformé en azote assimilable +N).",
     },
     DiagramPlate {
         id: "plan-orientation-strates",
@@ -156,7 +156,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-petits-fruits-taille.webp",
         title: "Taille des framboisiers non remontants et remontants en deux gestes simples",
         caption: "Schéma 9.1 — Reconnaître d'un coup d'œil quelle canne tailler en hiver selon le type de framboisier.",
-        alt: "Planche botanique aquarelle comparant la taille hivernale du framboisier non remontant (couper à ras les vieilles cannes sèches de 2 ans, conserver les jeunes cannes vertes) et du framboisier remontant (raccourcir le sommet ayant fructifié en automne pour récolter dès juin sur les bourgeons du bas).",
+        alt: "Planche botanique aquarelle comparant la taille hivernale du framboisier non remontant (couper à ras les vieilles cannes sèches de 2 ans, conserver les jeunes cannes d'un an brun clair souples et vivantes) et du framboisier remontant (raccourcir le sommet ayant fructifié en automne pour récolter dès juin sur les bourgeons du bas).",
     },
     DiagramPlate {
         id: "motte-pressee-air-pruning",
@@ -177,7 +177,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-duree-germinative.webp",
         title: "Durée germinative moyenne des graines potagères et test de germination sur essuie-tout",
         caption: "Schéma 10.1 — Toutes les graines ne vieillissent pas au même rythme : avant de semer un vieux sachet, 10 graines sur essuie-tout humide donnent la vérité en 5 jours.",
-        alt: "Graphique aquarelle gradué de 0 à 6 ans comparant la longévité germinative (panais et oignon 1 à 2 ans ; carotte, poireau, persil 3 ans ; haricot, pois, radis, laitue 4 ans ; tomate, courge, chou 5 à 6 ans) accompagné d'un test pratique sur essuie-tout humide montrant 8 graines germées sur 10 (80 %).",
+        alt: "Graphique aquarelle gradué de 0 à 6 ans comparant la longévité germinative (panais, oignon et poireau 1 à 2 ans ; carotte et persil 2 à 3 ans ; haricot, pois, radis, laitue 4 ans ; tomate, courge, chou 5 à 6 ans) accompagné d'un test pratique sur essuie-tout humide montrant 8 graines germées sur 10 (80 %).",
     },
     DiagramPlate {
         id: "reflexes-aleas",
@@ -198,7 +198,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-lactofermentation.webp",
         title: "Principe microbiologique de la lactofermentation en bocal",
         caption: "Schéma 10.4 — Zéro cuisson, zéro électricité : le sel sélectionne les bactéries lactiques qui abaissent le pH sous 4,5 et stabilisent les légumes pour des mois.",
-        alt: "Coupe aquarelle d'un bocal à joint caoutchouc laissant échapper le CO₂, contenant des légumes immergés sous un poids dans une saumure à 2–3 % de sel (anaérobiose), avec zoom sur les bactéries lactiques Lactobacillus transformant les sucres en acide lactique jusqu'à pH < 4,5 en 7 à 14 jours à 18–22 °C.",
+        alt: "Coupe aquarelle d'un bocal à joint caoutchouc laissant échapper le CO₂, contenant des légumes immergés sous un poids dans une saumure à 4–5 % dans l'eau ou 2–3 % du poids total légumes + eau (~2–2,5 % à l'équilibre, anaérobiose), avec zoom sur les bactéries lactiques (Leuconostoc, Lactiplantibacillus) transformant les sucres en acide lactique jusqu'à pH < 4,5 en 7 à 14 jours à 18–22 °C.",
     },
     DiagramPlate {
         id: "chronique-annee",
@@ -253,8 +253,8 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "taille-melon-concombre",
         file: "schema-taille-melon-concombre.webp",
         title: "Fleurs mâles et femelles des Cucurbitacées et taille raisonnée du melon et du concombre",
-        caption: "Schéma 13.3 — Reconnaître les fleurs femelles (mini-fruit sous la corolle) et maîtriser le pincement du melon et la conduite verticale du concombre.",
-        alt: "Planche botanique aquarelle comparant fleur mâle (tige fine) et fleur femelle (ovaire renflé) des Cucurbitacées, ainsi que les schémas de taille du melon (rameaux primaires/secondaires) et du concombre palissé sur ficelle.",
+        caption: "Schéma 13.3 — Reconnaître les fleurs femelles ou hermaphrodites fructifères (mini-fruit sous la corolle, andromonoécie du melon) et maîtriser le pincement du melon et la conduite verticale du concombre.",
+        alt: "Planche botanique aquarelle comparant fleur mâle (pédoncule fin) et fleur femelle ou hermaphrodite fructifère (ovaire renflé chez le melon andromonoïque et les autres Cucurbitacées), ainsi que les schémas de taille du melon (rameaux primaires/secondaires) et du concombre palissé sur ficelle.",
     },
     DiagramPlate {
         id: "series-salades",
@@ -282,7 +282,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-substrat-bac.webp",
         title: "Anatomie d'un bac potager vivant de balcon et profondeurs minimales par culture",
         caption: "Schéma 14.3 — Cales de surélévation, trous de drainage protégés (sans couche épaisse de billes d'argile), substrat léger 50/30/20, oya enterrée et respect strict de la charge balcon (350 kg/m²).",
-        alt: "Coupe aquarelle d'un bac potager de balcon avec paillage fin, oya enterrée, substrat allégé (50 % terreau, 30 % compost, 20 % perlite), géotextile, billes d'argile, trous de drainage et cales, accompagnée de l'échelle des profondeurs (15, 25 et 40 cm+) et de la charge maximale de 350 kg/m².",
+        alt: "Coupe aquarelle d'un bac potager de balcon avec paillage fin, oya enterrée, substrat allégé (50 % terreau, 30 % compost, 20 % perlite), simple voile géotextile ou grille protégeant les trous de drainage (sans couche épaisse de billes d'argile afin d'éviter une nappe perchée) et cales de surélévation, accompagnée de l'échelle des profondeurs (15, 25 et 40 cm+) et de la charge maximale de 350 kg/m².",
     },
     DiagramPlate {
         id: "bouturage-physiologie",
@@ -296,7 +296,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-semences-isolement.webp",
         title: "Reproduire ses semences paysannes : autogames, allogames, bisannuelles et isolement",
         caption: "Schéma 15.2 — Adapter la distance d'isolement et le nombre minimal de porte-graines au mode de pollinisation pour préserver pureté et vigueur génétique.",
-        alt: "Tableau naturaliste aquarelle en 3 colonnes comparant les autogames strictes (tomate, haricot, pois, laitue : 1–5 m, 5–20 plants), allogames à insectes (courge, chou : 500 m–1 km ou ensachage, 20–50 plants) et bisannuelles à insectes ou vent (carotte et poireau [insectes], betterave [vent] : cycle sur 2 ans avec vernalisation hivernale, 800 m–2 km, 40–100 plants), plus séchage < 30 °C et stockage 4–10 °C.",
+        alt: "Tableau naturaliste aquarelle en 3 colonnes comparant les autogames majoritaires (haricot/pois 2–5 m et 10–20 plants, laitue 3–6 m et 6–12 plants, tomate 3–15 m et 5–15 plants), allogames à insectes (courge/courgette : 500 m–1 km ou pollinisation manuelle, 6–12 plants ; choux Brassica oleracea bisannuels : 800 m–1,5 km, 20–40 plants) et bisannuelles à insectes ou vent (poireau/oignon [insectes] : 500 m–1 km, 20–40 plants ; carotte [insectes] : 800 m–1,5 km, 30–50 racines ; betterave [vent] : 800 m–2 km, 40–100 plants, avec vernalisation hivernale), plus séchage < 30 °C et stockage 4–12 °C.",
     },
     DiagramPlate {
         id: "verger-potager",
@@ -436,7 +436,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-conserves-securite.webp",
         title: "Sécurité sanitaire des conserves maison : la ligne rouge du pH 4,6 anti-botulisme",
         caption: "Schéma 20.3 — Aliments acides (pH < 4,6 : bain-marie 100 °C suffisant) vs légumes peu acides (pH > 4,6 : autoclave 116–121 °C obligatoire), séchage < 10 % d'eau et blanchiment avant congélation.",
-        alt: "Planche aquarelle de sécurité alimentaire centrée sur une échelle de pH graduée marquée au seuil critique pH 4,6 : à gauche aliments acides (tomates acidifiées, choucroute lactofermentée, cornichons au vinaigre) stérilisés au bain-marie 100 °C ; à droite légumes peu acides (haricots verts, petits pois, carottes, ratatouille) exigeant un autoclave à 116–121 °C ; en bas déshydratation < 10 % eau et blanchiment avant congélation.",
+        alt: "Planche aquarelle de sécurité alimentaire centrée sur une échelle de pH graduée marquée au seuil critique pH 4,6 : à gauche aliments acides (tomates acidifiées, choucroute lactofermentée, cornichons au vinaigre) pasteurisés au bain-marie 100 °C (les spores bactériennes restant inhibées par l'acidité pH < 4,6) ; à droite légumes peu acides (haricots verts, petits pois, carottes, ratatouille) stérilisés à l'autoclave à 116–121 °C ; en bas déshydratation < 10 % eau et blanchiment avant congélation.",
     },
     DiagramPlate {
         id: "mecanisation-echelles",

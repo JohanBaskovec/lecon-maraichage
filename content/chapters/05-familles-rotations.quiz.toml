@@ -41,7 +41,7 @@ id = "rot-q4"
 image = "engrais-verts-phacelie-trefle.webp"
 prompt = "Pourquoi la phacélie est-elle un engrais vert particulièrement pratique pour un débutant ?"
 options = [
-  "Parce qu'elle fixe directement l'azote de l'air grâce à des nodosités rosées sur ses racines",
+  "Parce qu'elle fixe directement l'azote de l'air grâce à des nodosités (beiges dehors, rosées dedans) sur ses racines",
   "Parce qu'elle appartient aux Brassicacées et nettoie le sol avant une culture de choux pommés",
   "Parce qu'elle reste vivace plusieurs hivers et repousse chaque printemps sans nouveau semis",
   "Parce qu'elle n'est cousine d'aucun légume courant, structure le sol et se détruit facilement"
@@ -52,7 +52,7 @@ explanation = "La phacélie n'appartient à aucune grande famille potagère (zé
 [[questions]]
 kind = "order"
 id = "rot-q5"
-prompt = "En partant d'une planche fraîchement enrichie de 4 à 5 cm de compost mûr, remettez dans l'ordre les 4 étapes d'une rotation classique sur 4 ans :"
+prompt = "En partant d'une planche fraîchement enrichie de 3 à 4 cm de compost mûr, remettez dans l'ordre les 4 étapes d'une rotation classique sur 4 ans :"
 steps = [
   "Légumes très gourmands (tomates, courges, grands choux pommés) sur compost mûr",
   "Légumes-racines et bulbes (carottes, betteraves, oignons, radis) sans apport frais",

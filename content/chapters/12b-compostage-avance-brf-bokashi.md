@@ -17,13 +17,13 @@ Développée à l'université de Californie à Berkeley, cette méthode produit 
    - **Jour 18–21** : la température retombe sous 40 °C, l'odeur est celle du sous-bois frais — laissez reposer 2 à 4 semaines de maturation fongique avant de l'utiliser en semis, ou étalez-le aussitôt en surface sur vos planches gourmandes.
 
 :::attention Jamais au-dessus de 70 °C !
-Au-delà de 68–70 °C, même les bactéries thermophiles bénéfiques meurent, la matière se calcine en gris cendreux (perte massive de carbone et d'azote ammoniacal en gaz NH₃) et l'activité microbienne s'effondre. Si votre thermomètre dépasse 65 °C, retournez immédiatement le tas pour l'aérer et le refroidir !
+Au-delà de 68–70 °C, la diversité des bactéries thermophiles bénéfiques chute brutalement et le tas s'assèche : l'aspect gris-blanc cendreux qui apparaît (appelé « blanc de fumier ») n'est pas une calcination, mais la combinaison d'une forte **dessiccation** et d'une prolifération d'**actinobactéries** thermophiles accompagnée d'une **volatilisation massive de l'azote ammoniacal en gaz NH₃**. Si votre thermomètre dépasse 65 °C, retournez immédiatement le tas (en réhumidifiant si besoin) pour l'aérer et le refroidir !
 :::
 
 ### Et le compostage de surface ?
 À l'opposé total du tas chaud, le **compostage de surface** consiste à déposer directement de fines couches d'épluchures ou de fanes saines sur la planche, immédiatement recouvertes de 5–8 cm de paille ou feuilles mortes. **Avantage :** zéro manipulation, toute l'énergie nourrit directement vers de terre et bactéries en place. **Limites :** ne monte pas en température (donc **zéro graine d'adventice et zéro feuillage malade** !), et attire parfois campagnols ou limaces si les couches sont trop épaisses. Réservez-le aux planches vides d'automne-hiver.
 
-{{figure:bokashi-lombricompost-brf.webp|Planche 1 — Trois filières complémentaires au tas classique : le lombricomposteur à étages habité par les vers rouges Eisenia, le seau hermétique bokashi à robinet pour la lactofermentation des restes de cuisine, et le BRF de feuillus colonisé en surface par le mycélium blanc des champignons forestiers.|Illustration aquarelle comparant un lombricomposteur en coupe, un seau bokashi et une coupe de sol sous BRF mycorhizé}}
+{{figure:bokashi-lombricompost-brf.webp|Planche 1 — Trois filières complémentaires au tas classique : le lombricomposteur à étages habité par les vers rouges Eisenia, le seau hermétique bokashi à robinet pour la lactofermentation des restes de cuisine, et le BRF de feuillus colonisé en surface par le mycélium blanc des champignons forestiers.|Illustration aquarelle comparant un lombricomposteur en coupe, un seau bokashi et une coupe de sol sous BRF colonisé par du mycélium blanc saprotrophe}}
 
 {{figure:compost-berkeley-retournement-fourche.webp|Planche 2 — Trois bacs en bois de compostage à chaud méthode Berkeley : tas actif fumant avec thermomètre à sonde et fourche à gauche, compost en maturation au centre, et compost mûr noir prêt à tamiser à droite.|Illustration naturaliste aquarelle de trois bacs en bois de compostage Berkeley avec thermomètre, fourche, tamis et compost mûr}}
 
@@ -33,7 +33,7 @@ Contrairement aux vers de terre *anéciques* du jardin (qui creusent des galerie
 
 - **Ce qu'on obtient** : un **lombricompost** (turricules purs) d'une finesse exceptionnelle, de pH neutre (~7,0), extrêmement riche en acides humiques, enzymes et micro-organismes — l'amendement roi pour enrichir un **terreau de semis sans tourbe** (15 à 20 % maximum, jamais pur car trop riche en sels !) ou booster des **légumes en bacs sur balcon** (voir le [chapitre 14.3](/cours/potager-bacs-balcon-terrasse)).
 - **Les 4 règles d'un lombricomposteur sans odeur ni moucherons** :
-  1. **Température entre 15 et 25 °C** (sous 5 °C ils gèlent, au-dessus de 30 °C ils meurent : placez le bac à l'abri, garage, cellier ou cuisine).
+  1. **Température entre 15 et 25 °C** (sous 5 °C ils entrent en **dormance** et ne gèlent qu'à **≤ 0 °C** ; au-dessus de 30 °C ils fuient et meurent vers **35 °C** : placez le bac à l'abri, garage, cellier ou cuisine).
   2. **Règle des 30 % de carton brun déchiré** (rouleaux de papier toilette, boîtes à œufs) à chaque apport d'épluchures : absorbe l'excès d'humidité et équilibre le C/N.
   3. **Éviter les excès d'agrumes, ail/oignon crus, viandes, laitages et plats salés**.
   4. **Récupérer le « lombrithé »** (jus au robinet inférieur) uniquement comme léger complément liquide **dilué à 1 pour 10** dans l'eau d'arrosage, et jamais stocké fermé (il tourne en anaérobie).
@@ -62,7 +62,7 @@ Alors que le compost classique est dominé par les **bactéries** (humus rapide)
 ### Les 5 règles strictes pour éviter la « faim d'azote » avec le BRF
 | Paramètre | Règle agronomique exacte | Erreur fréquente à éviter |
 | :--- | :--- | :--- |
-| **Essences** | **80 à 100 % feuillus** (noisetier, charme, érable, saule, hêtre, fruitiers, chêne) | Excès de résineux (> 20 %) ou thuya/laurier-cerise/noyer frais qui freinent la biologie |
+| **Essences** | **80 à 100 % feuillus peu tanniques** (noisetier, charme, érable, saule, hêtre, frêne, fruitiers) | Excès de résineux ou de feuillus riches en tanins (**chêne, châtaignier**), à limiter à **≤ 15–20 %** ; éviter thuya/laurier-cerise/noyer frais qui freinent la biologie |
 | **Fraîcheur** | Utilisé **frais** (< 48 h après broyage) ou pré-composté 4–6 mois en tas | Confondre BRF frais et paillage de vieux bois mort sec (copeaux de scierie) |
 | **Saison d'apport** | **Début d'automne** (septembre–novembre) en surface, tant que le sol est encore tiède : la colonisation fongique s'amorce avant le froid (qui ralentit la biologie sous 5–8 °C) et limite/atténue la faim d'azote dans la zone racinaire lors du pic de réchauffement printanier | Incorporer du BRF frais en avril juste avant un semis de laitues ! |
 | **Épaisseur & pose** | **2 à 3 cm maximum en surface** sur planche cultivée (ou 8–10 cm dans les passe-pieds) | Enfouir profondément 10 cm de broyat dans la terre → blocage total de l'azote |

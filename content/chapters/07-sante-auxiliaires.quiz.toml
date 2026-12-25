@@ -13,7 +13,7 @@ options = [
   "La laisser tranquille et la protéger, car c'est une larve de coccinelle vorace de pucerons"
 ]
 correct_index = 3
-explanation = "La larve de coccinelle ne ressemble pas du tout à l'adulte ! Allongée, gris-noir à taches orange, elle dévore 100 à 150 pucerons par jour — et le savon noir, non sélectif sur les larves à corps mou, la tuerait aussi."
+explanation = "La larve de coccinelle ne ressemble pas du tout à l'adulte ! Allongée, gris-noir à taches orange, elle peut dévorer jusqu'à 100 à 150 pucerons par jour en fin de croissance — et le savon noir, non sélectif sur les larves à corps mou, la tuerait aussi."
 
 [[questions]]
 kind = "choice"

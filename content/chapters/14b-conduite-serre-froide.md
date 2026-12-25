@@ -36,10 +36,10 @@ Sous serre, l'ennemi n° 1 n'est pas le froid, mais **la condensation (> 85 % d'
 
 {{figure:serre-tunnel-aeration.webp|Planche 2 — Pilotage d'une serre froide : côtés relevés par manivelle pour une ventilation douce, tomates palissées en hauteur sur ficelles, goutte-à-goutte au pied sur paillis clair, et petits arceaux prêts pour la double couverture hivernale P17.|Illustration aquarelle d'un intérieur de serre tunnel maraîchère aérée avec côtés relevés et culture de tomates sur ficelles}}
 
-## 3. Survivre aux canicules (> 35 °C) : sauver la pollinisation
+## 3. Survivre aux canicules (> 32–35 °C) : sauver la pollinisation
 
-Dès que la température sous tunnel dépasse **35 °C** pendant plusieurs heures (ce qui arrive dès juin par 27 °C dehors si la serre est mal ventilée !), un phénomène physiologique critique survient chez la tomate, l'aubergine et le poivron :
-- Le pollen devient **non viable (stérilité thermique)** → les fleurs jaunissent, sèchent et tombent sans former de fruits (**coulure florale**).
+Dès que la température sous tunnel atteint **32 à 35 °C** pendant plusieurs heures (ce qui arrive dès juin par 27 °C dehors si la serre est mal ventilée !), un phénomène physiologique critique survient chez la tomate, l'aubergine et le poivron :
+- La viabilité du pollen chute fortement dès **32–34 °C**, jusqu'à une **stérilité thermique quasi totale à partir de 35 °C** → les fleurs jaunissent, sèchent et tombent sans former de fruits (**coulure florale**).
 - Les fruits exposés au soleil direct subissent des **brûlures solaires** (taches blanches parcheminées) et des désordres calciques (**nécrose apicale / cul noir**).
 
 **Les 3 parades estivales efficaces :**
@@ -53,10 +53,10 @@ Regardez attentivement la surface d'un sol de serre après trois ou quatre saiso
 
 ### Pourquoi le sol d'une serre se salinise-t-il ?
 - En plein champ, **600 à 900 mm de pluie hivernale** lessivent chaque année l'excès de sels solubles (nitrates, sulfates, chlorures, sodium) apportés par les composts, engrais organiques et eaux calcaires.
-- Sous serre, **il ne pleut jamais**. L'eau d'arrosage s'évapore par capillarité vers le haut et laisse derrière elle tous ses sels en surface. Quand la conductivité électrique (EC) dépasse **2,0 mS/cm**, les jeunes radicelles subissent une **sécheresse osmotique** : elles brûlent même dans un sol humide !
+- Sous serre, **il ne pleut jamais**. L'eau d'arrosage s'évapore par capillarité vers le haut et laisse derrière elle tous ses sels en surface. Quand la conductivité électrique (EC) dépasse **2,0 mS/cm en extrait de pâte saturée** — ce qui correspond à **0,4–0,5 mS/cm en extrait aqueux 1:5 (norme NF ISO 11265)** utilisée par les laboratoires français —, les jeunes radicelles subissent une **sécheresse osmotique** : elles brûlent même dans un sol humide !
 
 ### Les 4 gestes pour garder un sol de serre sain 20 ans
-1. **Le grand lessivage d'hiver** : entre deux cultures (décembre ou février), apportez **40 à 60 L/m² d'eau de pluie** en plusieurs passages lents (asperseurs suspendus) pour réhydrater le sous-sol en profondeur et entraîner l'excès de sels sous la zone racinaire.
+1. **Le grand lessivage d'hiver** : entre deux cultures (décembre ou février), apportez **100 à 150 L/m² d'eau de pluie** (jusqu'à **200 L/m²** en cas de croûte saline marquée), en **4 à 6 passages lents de 25 à 30 L/m²** (asperseurs suspendus) : 40–60 L/m² suffisent à peine à réhumecter un horizon de surface sec, alors que seul ce volume réhydrate le sous-sol en profondeur et entraîne l'excès de sels sous la zone racinaire.
 2. **Semer un engrais vert pompe à sels** (seigle, avoine ou moutarde) pendant 8–10 semaines en automne–hiver si la serre n'est pas occupée à 100 % : ses racines réorganisent les minéraux en matière organique vivante.
 3. **Dosez sobrement le compost sous tunnel** : la chaleur double la vitesse de minéralisation ! **1,5 à 2 cm de compost mûr par an** suffisent largement (au lieu de 3–4 cm), complétés par des paillis carbonés (foin, paille).
 4. **Appliquez une vraie rotation sous serre** : n'enchaînez pas 5 ans de tomates sur la même planche ! Alternez **planche A (Solanacées : tomates, poivrons ou aubergines)** → **planche B (Cucurbitacées : concombres, melons ou courgettes précoces)** → **planche C (autres familles : haricots à rames précoces, basilic, céleri ou salades d'été)** → puis une **culture hivernale de feuilles/racines** (épinards, mâche, radis, navets primeurs) partout entre octobre et avril !

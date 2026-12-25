@@ -6,7 +6,7 @@ Avant toute action, il faut identifier précisément l'adversaire : un remède c
 
 ### Le mildiou (*Phytophthora infestans*) — l'ennemi foudroyant des temps humides
 
-- **Qui est-ce ?** Non pas un vrai champignon, mais un **oomycète** (un micro-organisme proche des algues microscopiques, historiquement regroupé avec les maladies cryptogamiques). Ses spores mobiles ont besoin d'**eau liquide** sur la feuille pendant au moins 6 à 12 heures à température douce (15–25 °C) pour germer et pénétrer les tissus.
+- **Qui est-ce ?** Non pas un vrai champignon, mais un **oomycète** (un micro-organisme proche des algues microscopiques, historiquement regroupé avec les maladies cryptogamiques). Ses sporanges ont impérativement besoin d'**eau liquide** sur la feuille pour infecter la plante, selon deux modes dépendant de la température : par temps frais (**10–15 °C**), ils libèrent des **zoospores mobiles** qui pénètrent les tissus en seulement quelques heures d'humectation ; par temps plus doux (**18–24 °C**), ils germent **directement par tube germinatif** (nécessitant généralement 6 à 12 heures d'eau libre).
 - **Comment le reconnaître ?** Taches irrégulières vert-olive puis brun-noir d'aspect huileux sur les feuilles de tomate ou de pomme de terre, accompagnées par temps humide d'un **fin duvet blanc-gris au revers de la feuille** (les organes de sporulation). Les tiges présentent vite des plages brun foncé et les fruits marbrent de taches brunes bosselées et fermes.
 - **Évolution** : très rapide (en 3 à 5 jours de pluie douce, un feuillage serré et trempé peut s'effondrer).
 
@@ -25,7 +25,7 @@ Avant toute action, il faut identifier précisément l'adversaire : un remède c
 ### Deux autres maladies clés à connaître dès le départ
 
 - **La fonte des semis** (vue au [Chapitre 4.2](/cours/semis-en-godets)) : champignons/oomycètes du sol (*Pythium*, *Rhizoctonia*) qui étranglent la jeune tige au ras d'un terreau trop détrempé, froid et mal aéré. Prévention : terreau neuf de semis, arrosage par le bas sans eau stagnante, lumière et aération.
-- **La hernie du chou (*Plasmodiophora brassicae*)** : en sol acide (pH < 6,5) et lourd, ce parasite tellurique provoque d'énormes renflements difformes sur les racines des Brassicacées, empêchant la plante de boire (elle fane en plein soleil même sur sol humide). Ses spores survivent **plus de 7 ans dans le sol** : rotation longue, drainage, et maintien d'un pH proche de 6,8–7,0.
+- **La hernie du chou (*Plasmodiophora brassicae*)** : en sol acide (**pH < 6,2**) et lourd, ce parasite tellurique provoque d'énormes renflements difformes sur les racines des Brassicacées, empêchant la plante de boire (elle fane en plein soleil même sur sol humide). Ses spores de repos survivent **10 à 20 ans dans le sol** : la prévention sur planche exposée repose sur une **rotation longue (≥ 5–7 ans)**, un bon drainage, et un chaulage visant un **pH ≥ 7,2**.
 
 ## Les troubles physiologiques : quand il n'y a AUCUN microbe !
 

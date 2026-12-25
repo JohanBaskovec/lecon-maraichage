@@ -15,6 +15,7 @@ if (host) {
 
   function buildPlan(s) {
     const shiftSpring = s.climate === "mediterraneen" ? -1 : s.climate === "continental" ? 1 : 0;
+    const shiftAutumn = s.climate === "oceanique" || s.climate === "mediterraneen" ? 1 : s.climate === "continental" ? -1 : 0;
     const plantsPerSeries = Math.max(6, Math.round(s.household * s.intervalWeeks * 1.1));
     const bedMetersPerSeries = Number((plantsPerSeries / 9).toFixed(1)); // ~9 laitues / mètre linéaire (3 rangs)
 
@@ -36,38 +37,60 @@ if (host) {
       {
         num: 3,
         name: "Été 1 (Batavia Reine des Glaces + Mesclun)",
-        sowMonth: 5,
-        harvestMonth: 7,
+        sowMonth: s.climate === "continental" ? 6 : 5,
+        harvestMonth: s.climate === "continental" ? 8 : 7,
         tip: "Germination au frais (< 20 °C) puis voile d'ombrage",
       },
       {
         num: 4,
         name: "Été 2 (Romaine / Sucrine + Batavia blonde)",
-        sowMonth: 6,
-        harvestMonth: 8,
+        sowMonth: s.climate === "continental" ? 7 : 6,
+        harvestMonth: s.climate === "continental" ? 9 : 8,
         tip: "Astuce frigo 24 h si > 25 °C + paillis 8 cm",
       },
       {
         num: 5,
         name: "Automne (Feuille de chêne rouge + Scarole)",
-        sowMonth: 8,
-        harvestMonth: 10,
+        sowMonth: Math.min(9, 8 + Math.max(0, shiftAutumn)),
+        harvestMonth: Math.min(11, 10 + Math.max(0, shiftAutumn)),
         tip: "Blanchir la scarole au sec 12 j avant récolte",
       },
       {
         num: 6,
         name: "Hiver (Mâche + Épinard Géant d'Hiver)",
-        sowMonth: s.climate === "continental" ? 8 : 9,
+        sowMonth: Math.max(8, Math.min(10, 9 + shiftAutumn)),
         harvestMonth: 12,
-        tip: "Sol ferme plombé + voile P17 dès novembre",
+        directSow: true,
+        tip:
+          s.climate === "continental"
+            ? "Sol ferme plombé + voile P17 dès octobre"
+            : s.climate === "oceanique"
+              ? "Sol ferme plombé — automne doux océanique, récolte déc.–fév."
+              : "Sol ferme plombé + voile P17 dès novembre",
       },
     ];
 
     const beanSeries = s.includeBeans
       ? [
-          { label: "Série Haricot 1 (Nain précoce)", window: s.climate === "continental" ? "Fin mai → Récolte fin juil." : "Mi-mai (sol ≥ 15 °C) → Récolte juil." },
+          {
+            label: "Série Haricot 1 (Nain précoce)",
+            window:
+              s.climate === "continental"
+                ? "Fin mai → Récolte fin juil."
+                : s.climate === "mediterraneen"
+                  ? "Début mai (sol ≥ 15 °C) → Récolte fin juin"
+                  : "Mi-mai (sol ≥ 15 °C) → Récolte juil.",
+          },
           { label: "Série Haricot 2 (À rames sur tipi)", window: "Début juin → Récolte continue août–oct." },
-          { label: "Série Haricot 3 (Nain tardif)", window: "Mi-juillet → Récolte sept.–oct." },
+          {
+            label: "Série Haricot 3 (Nain tardif)",
+            window:
+              s.climate === "continental"
+                ? "Début juillet → Récolte sept."
+                : s.climate === "oceanique" || s.climate === "mediterraneen"
+                  ? "Fin juillet → Récolte sept.–nov."
+                  : "Mi-juillet → Récolte sept.–oct.",
+          },
         ]
       : [];
 
@@ -104,7 +127,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Récolte annuelle estimée</span>
           <strong class="calc-kpi-val">~${p.totalSaladsYear} salades</strong>
-          <small>${p.seriesPerYear} séries étagées / an sans gaspi</small>
+          <small>${p.seriesPerYear} séries sur 36 semaines de semis pour ~40 semaines de récoltes (6 créneaux types)</small>
         </div>
       </div>
 
@@ -125,7 +148,11 @@ if (host) {
                 (sr) => `
               <tr>
                 <td><strong>S${sr.num}</strong></td>
-                <td>${escapeHtml(sr.name)} (${p.plantsPerSeries} plants)</td>
+                <td>${escapeHtml(sr.name)} (${
+                  sr.directSow
+                    ? `${p.bedMetersPerSeries.toLocaleString("fr-FR")} m de semis direct dense`
+                    : `${p.plantsPerSeries} plants`
+                })</td>
                 <td>${MONTHS[sr.sowMonth - 1]}</td>
                 <td>${MONTHS[sr.harvestMonth - 1]}</td>
                 <td>${escapeHtml(sr.tip)}</td>
@@ -163,7 +190,7 @@ if (host) {
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Planificateur de séries • Chapitre 13.4</p>
-          <h3>Produire des salades &amp; haricots sans trou pendant 40 semaines</h3>
+          <h3>Produire des salades &amp; haricots sans trou : 36 semaines de semis pour ~40 semaines de récoltes</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-sal-badge aria-live="polite">
           ${done ? "✓ Calendrier validé" : `${p.totalSaladsYear} salades / an`}

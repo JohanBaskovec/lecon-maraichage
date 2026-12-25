@@ -45,7 +45,7 @@ explanation = "Les lactones macrocycliques comme l'ivermectine persistent 2 à 4
 [[questions]]
 id = "fum-q4"
 kind = "boolean"
-prompt = "Vrai ou Faux : La laine de mouton brute (non lavée) posée en paillage retient jusqu'à 3 fois son poids en eau, gêne les limaces et libère lentement 10 à 12 % d'azote en se décomposant."
+prompt = "Vrai ou Faux : La laine de mouton brute (non lavée) posée en paillage retient jusqu'à 3 fois son poids en eau, gêne les limaces et contient 9 à 12 % d'azote (selon le suint) qu'elle libère lentement sur 1 à 2 ans en se décomposant."
 answer = true
 explanation = "Vrai ! La laine brute est un paillage multifonction remarquable au pied des tomates, courges et jeunes fruitiers, tout en valorisant une ressource locale souvent sous-utilisée."
 

@@ -302,7 +302,7 @@ function initBedCalculatorAndShoppingList() {
       <div class="bed-calc-tile">
         <span class="bed-calc-label">Compost gourmands (4 cm)</span>
         <strong class="bed-calc-val">${fmtFr(stats.compost4L, 0)} L</strong>
-        <span class="bed-calc-note">≈ ${fmtFr(stats.compost4B)} brouette${stats.compost4B >= 2 ? "s" : ""} de 60 L (tomates, courges, choux, pommes de terre)</span>
+        <span class="bed-calc-note">≈ ${fmtFr(stats.compost4B)} brouette${stats.compost4B >= 2 ? "s" : ""} de 60 L — 3–4 cm (création de planche ou 1 fois tous les 4 ans ; 2 cm max en entretien courant)</span>
       </div>
       <div class="bed-calc-tile">
         <span class="bed-calc-label">Eau en été (paillé)</span>

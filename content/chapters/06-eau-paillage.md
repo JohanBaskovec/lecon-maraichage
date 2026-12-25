@@ -56,7 +56,7 @@ L'eau descend dans le sol par gravité et capillarité : un petit arrosage de 2 
 {{figure:arrosage-pied-tomate.webp|Planche 3 — Le geste juste sur une tomate : arrosoir sans pomme (au goulot) versé lentement directement à la base de la tige, sous le paillis de paille, en gardant tout le feuillage parfaitement sec.|Illustration aquarelle d'un arrosage au pied d'un plant de tomate paillé sans mouiller les feuilles}}
 
 :::retenir L'eau de pluie : un trésor gratuit (et meilleur pour les plantes !)
-Une toiture d'abri de jardin de seulement **15 m²** reçoit environ **10 000 litres d'eau de pluie par an** sous climat tempéré ! Contrairement à l'eau du robinet (souvent froide, chlorée et calcaire), l'eau de pluie est à **température ambiante**, douce (sans excès de calcaire qui bloque le fer) et légèrement oxygénée. Un simple récupérateur de 300 à 500 L placé près des planches économise des centaines de mètres de marche à l'arrosoir.
+Une toiture d'abri de jardin de seulement **15 m²** reçoit environ **10 000 litres d'eau de pluie par an** sous climat tempéré ! Contrairement à l'eau du robinet (souvent froide, chlorée et calcaire), l'eau de pluie est à **température ambiante**, **sans chlore**, **douce** (pauvre en bicarbonates qui bloquent le fer) et **naturellement légèrement acide (pH ~5,6)**. Un simple récupérateur de 300 à 500 L placé près des planches économise des centaines de mètres de marche à l'arrosoir.
 :::
 
 ## Atelier interactif : simulateur d'été sur 7 jours

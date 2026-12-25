@@ -26,7 +26,7 @@ options = [
   "Des arrosages copieux tous les 3 à 5 jours, versés lentement au pied sous le paillis"
 ]
 correct_index = 3
-explanation = "Un arrosage copieux (10–15 L/m²) humecte le sol sur 15–20 cm de profondeur et incite les racines à plonger chercher cette réserve fraîche, tandis que le paillis divise l'évaporation par 2 à 3."
+explanation = "Un arrosage copieux (10–15 L/m²) humecte le sol sur 15–20 cm de profondeur et incite les racines à plonger chercher cette réserve fraîche, tandis que le paillis réduit de 60 à 70 % l'évaporation du sol nu, soit environ 30 à 50 % d'économie d'arrosage globale."
 
 [[questions]]
 kind = "boolean"

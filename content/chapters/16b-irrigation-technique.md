@@ -6,7 +6,7 @@ Inutile d'être ingénieur hydraulicien : quatre notions suffisent pour ne jamai
 
 1. **Pression (en bars)** : la force qui pousse l'eau dans le tuyau.
    - Le réseau d'eau domestique arrive généralement à **3 à 4 bars**.
-   - Une **gaine goutte-à-goutte maraîchère (T-Tape)** travaille à **0,6 – 1,0 bar** maximum (au-delà de 1,5 bar, elle éclate !).
+   - Une **gaine goutte-à-goutte maraîchère (T-Tape)** travaille à une pression nominale de **0,6 à 0,8 bar (max 1,0 bar)** — au-delà de 1,5 bar, elle éclate !
    - Des **micro-asperseurs** exigent **2,0 à 2,5 bars** pour pulvériser finement et uniformément.
    - Une simple cuve posée à 1 m de haut (gravitaire) ne donne que **0,1 bar** (10 m de dénivelé = 1 bar) : suffisant pour des oyas ou du goutte-à-goutte gravitaire très basse pression sur courtes longueurs, insuffisant pour des asperseurs !
 2. **Débit (en L/h ou m³/h)** : la quantité d'eau disponible par heure à votre robinet ou pompe.
@@ -27,7 +27,7 @@ Un réseau professionnel durable tient en quatre organes montés dans un ordre p
    - Ne mélangez **jamais** sur la même vanne des légumes-fruits (goutte-à-goutte lent), des semis de carottes (micro-aspersion courte) et des cultures sous serre !
    - De même, si votre robinet délivre **1 500 L/h**, chaque secteur ouvert simultanément ne doit jamais dépasser **80 % de ce débit (~1 200 L/h)** afin de garantir une pression homogène du premier au dernier mètre.
 3. **La régulation de pression ciblée (1 bar)** :
-   - Installez un **régulateur de pression taré à 1 bar (ou 0,8 bar)** **en tête de chaque branche alimentant des gaines T-Tape** (en revanche, la branche **micro-asperseurs** reste directement alimentée à 2–2,5 bars en amont du régulateur 1 bar !). Un petit manomètre glycériné permet de contrôler la pression en un coup d'œil.
+   - Installez un **régulateur de pression taré à 0,8 bar (ou 1 bar max)** **en tête de chaque branche alimentant des gaines T-Tape**. En revanche, la branche **micro-asperseurs**, piquée en amont du régulateur 1 bar, doit recevoir **son propre régulateur 2 à 2,5 bars** dès que la pression du réseau domestique dépasse 3 bars (sinon, à 3–4 bars, l'eau se pulvérise en brouillard fin emporté par le vent !). Un petit manomètre glycériné permet de contrôler la pression en un coup d'œil.
 4. **Les vannes individuelles en tête de chaque planche** :
    - Une petite vanne quart-de-tour (coût ~1 €) au départ de chaque gaine permet de couper l'eau sur une planche récoltée, en attente ou semée en haricots/oignons en cours de séchage, sans toucher au reste du secteur !
 
@@ -39,7 +39,7 @@ En maraîchage pro, **un seul système ne peut pas tout faire** : on combine tou
 
 | Critère | Gaine goutte-à-goutte (T-Tape / tuyau intégré) | Micro-asperseurs (sur piquets ou rampes suspendues) |
 | --- | --- | --- |
-| **Pression de service** | **0,6 à 1,0 bar** (régulateur obligatoire) | **2,0 à 2,5 bars** |
+| **Pression de service** | **0,6 à 0,8 bar** *(max 1,0 bar ; régulateur obligatoire)* | **2,0 à 2,5 bars** |
 | **Débit typique** | **3,3 à 5 L/h par mètre linéaire** (goutteurs tous les 20–30 cm) | **8 à 15 mm/h** sur toute la largeur de la planche |
 | **Nombre de lignes / planche 80 cm** | **2 lignes** (tomates, courges, choux) ou **3 lignes** (laitues, carottes après levée, poireaux) | **1 ligne centrale** de micro-asperseurs espacés tous les 1,5 à 2 m |
 | **Cultures idéales** | **Toutes les Solanacées, Cucurbitacées, serres, cultures paillées** (garde le feuillage 100 % sec → zéro mildiou !) | **Levée des semis directs fins** (carotte, radis, mesclun, navet, mâche), faux-semis, lessivage hivernal sous serre |

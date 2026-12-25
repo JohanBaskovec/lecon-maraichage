@@ -68,10 +68,10 @@ const CASES = [
       "Chaque printemps, des centaines de minuscules coléoptères noirs criblent vos jeunes feuilles de petits trous ronds dès la levée.",
     options: [
       {
-        label: "Poser un filet anti-insectes maille fine 0,8 mm sur arceaux dès le jour du semis (bords lestés tout autour) et garder le sol frais par bassinage léger",
+        label: "Poser un filet anti-insectes maille très fine 0,4–0,6 mm sur arceaux dès le jour du semis (bords lestés tout autour) et garder le sol frais par bassinage léger",
         ok: true,
         feedback:
-          "Efficacité proche de 100 % ! La maille 0,8 mm bloque physiquement l'altise et la fraîcheur du sol la fait fuir naturellement.",
+          "Efficacité proche de 100 % ! La maille très fine 0,4–0,6 mm bloque physiquement l'altise (une maille 0,8 mm laisse passer les petites altises !) et la fraîcheur du sol la fait fuir naturellement.",
       },
       {
         label: "Attendre que les feuilles soient criblées puis planter un fil de cuivre dans les tiges",

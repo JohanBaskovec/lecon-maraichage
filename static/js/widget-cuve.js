@@ -25,12 +25,12 @@ if (host) {
 
   function render() {
     const r = computeRainwaterTank(state);
-    const toneClass = r.autonomyWeeks >= 4 ? "is-ok" : "is-warn";
+    const toneClass = r.tankOversized ? "is-warn" : r.autonomyWeeks >= 4 ? "is-ok" : "is-warn";
     const weeksFr = String(r.autonomyWeeks).replace(".", ",");
     const areaFr = String(r.gardenAreaM2).replace(".", ",");
     const verdict =
       r.autonomyWeeks >= 6
-        ? `Excellente autonomie ! Avec ${r.tank.toLocaleString("fr-FR")} L stockés sur sol ${
+        ? `Excellente autonomie ! Avec ${r.effectiveTankL.toLocaleString("fr-FR")} L stockés sur sol ${
             state.mulched ? "paillé" : "nu"
           }, vous tenez ${weeksFr} semaines sèches complètes sans ouvrir le robinet du réseau.`
         : r.autonomyWeeks >= 3
@@ -82,7 +82,7 @@ if (host) {
             <small>${r.summerNeed12WeeksL.toLocaleString("fr-FR")} L sur 12 semaines</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Autonomie sèche (cuve pleine)</span>
+            <span class="calc-kpi-label">Autonomie sèche (${r.tankOversized ? "stock réel" : "cuve pleine"})</span>
             <strong class="calc-kpi-val">${weeksFr} sem.</strong>
             <small>Couverture estivale estimée : ${r.coveragePct} %</small>
           </div>
@@ -92,6 +92,14 @@ if (host) {
             <small>Cuve opaque + filtre crapaudine</small>
           </div>
         </div>
+
+        ${
+          r.tankOversized
+            ? `<div class="lab-diagnosis is-warn" aria-live="polite">
+                 <p><strong>⚠ Cuve surdimensionnée par rapport à votre toiture :</strong> votre toit ne capte que ${r.offSeasonCollectL.toLocaleString("fr-FR")} L hors été (pour ${r.tank.toLocaleString("fr-FR")} L de cuve). La cuve ne se remplira jamais entièrement : l'autonomie et la couverture sont calculées sur ${r.effectiveTankL.toLocaleString("fr-FR")} L réellement stockables.</p>
+               </div>`
+            : ""
+        }
 
         <div class="lab-diagnosis ${toneClass}" aria-live="polite">
           <p>${escapeHtml(verdict)}</p>

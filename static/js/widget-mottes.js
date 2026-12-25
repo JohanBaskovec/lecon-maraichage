@@ -65,7 +65,7 @@ function mountMottesLab() {
     } else if (tempSoil < 18) {
       hotbedMsg = `Fin de couche chaude (${tempSoil} °C au jour ${hotbedDay}) : parfait pour les laitues/radis, un peu juste pour faire germer tomates et poivrons.`;
     } else {
-      hotbedMsg = `Fenêtre idéale (${tempSoil} °C au jour ${hotbedDay}) : le coup de feu est passé, la douce fermentation chauffe vos mottes sans électricité !`;
+      hotbedMsg = `Fenêtre idéale (${tempSoil} °C au jour ${hotbedDay}) : le coup de feu est passé, la douce décomposition aérobie chauffe vos mottes sans électricité !`;
     }
 
     const allGood = mixOk && waterOk && hotbedOk;

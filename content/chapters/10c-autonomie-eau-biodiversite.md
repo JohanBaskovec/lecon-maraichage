@@ -4,7 +4,7 @@ Ce chapitre rassemble les trois piliers d'un potager véritablement autonome et 
 
 ## 1. Récupérer l'eau de pluie : calculs réels et pièges à éviter
 
-L'eau de pluie possède trois avantages décisifs sur l'eau du réseau : elle est **gratuite**, **dépourvue de chlore** (qui perturbe les micro-organismes de surface), et **à température ambiante** (pas de choc thermique sur les racines de tomates ou courgettes).
+L'eau de pluie possède trois avantages décisifs sur l'eau du réseau : elle est **gratuite**, **douce (non calcaire et sans chlore)** — contrairement à une idée reçue, les très faibles doses de chlore libre de l'eau du robinet (0,1–0,3 mg/L) n'affectent pas de façon mesurable les micro-organismes d'un sol vivant, mais l'absence de calcaire évite l'entartrage des goutteurs et l'alcalinisation des terreaux en godets, tout en restant idéale pour la lactofermentation —, et **à température ambiante** (pas de choc thermique sur les racines de tomates ou courgettes).
 
 {{schema:cuve-pluie}}
 

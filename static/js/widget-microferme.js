@@ -3,7 +3,7 @@ import { mountCaseQuizWidget } from "./widget-common.js";
 const CASES = [
   {
     id: "mic-1",
-    title: "Bulletin labo A : pH = 6,6 · MO = 1,5 % · C/N = 10 · CEC = 7",
+    title: "Bulletin labo A : pH = 6,6 · MO = 1,5 % · C/N = 10 · CEC = 7 cmol⁺/kg",
     scene:
       "Vous reprenez 400 m² d'une ancienne parcelle céréalière sableuse. Le pH et le C/N sont bons, mais la matière organique et la CEC sont très basses.",
     options: [
@@ -11,7 +11,7 @@ const CASES = [
         label: "Priorité humus : apports fractionnés de compost mûr (2–3 cm deux fois par an) + engrais verts denses pendant 2–3 ans, sans chauler",
         ok: true,
         feedback:
-          "Diagnostic exact ! En sol sableux (CEC = 7), un gros apport unique serait lessivé : construire la MO % progressivement augmente la CEC et la réserve en eau.",
+          "Diagnostic exact ! En sol sableux (CEC = 7 cmol⁺/kg), un gros apport unique serait lessivé : construire la MO % progressivement augmente la CEC et la réserve en eau.",
       },
       {
         label: "Apporter une forte dose de chaux pour monter le pH à 8,0",
@@ -23,7 +23,7 @@ const CASES = [
   },
   {
     id: "mic-2",
-    title: "Bulletin labo B : pH = 8,1 · MO = 4,8 % · C/N = 10 · CEC = 22",
+    title: "Bulletin labo B : pH = 8,1 · MO = 4,8 % · C/N = 10 · CEC = 22 cmol⁺/kg",
     scene:
       "Sol argilo-calcaire profond. Vos jeunes haricots et fraisiers présentent des feuilles jaunissantes aux nervures restées bien vertes.",
     options: [
@@ -31,7 +31,7 @@ const CASES = [
         label: "Chlorose ferrique liée au pH calcaire : j'entretiens un bon humus de surface (compost de feuilles/broyat) et j'évite tout compactage, sans choquer le sol à l'acide",
         ok: true,
         feedback:
-          "Parfait ! Sur un sol très tamponné (CEC = 22), on ne lutte pas contre la roche mère au soufre : l'activité microbienne et les acides humiques rendent le fer assimilable.",
+          "Parfait ! Sur un sol fortement tamponné par le calcaire (CaCO₃) et une CEC élevée (22 cmol⁺/kg), on ne lutte pas contre la roche mère au soufre : l'activité microbienne et les acides humiques chélatent le fer pour le rendre assimilable.",
       },
       {
         label: "Je répands de la cendre de bois en épaisseur chaque hiver",

@@ -8,7 +8,7 @@ Sur un sachet de graines, la mention la plus structurante est rarement la photo 
 
 | Critère | Variété population (reproductible) | Hybride F1 (première génération) |
 | :--- | :--- | :--- |
-| **Principe** | Lignée stabilisée par sélection sur plusieurs générations. | Croisement contrôlé de deux lignées pures parentales. |
+| **Principe** | **Population diversifiée** (chez les allogames) ou **lignée fixée** (chez les autogames), sélectionnée sur plusieurs générations. | Croisement contrôlé de deux lignées pures parentales. |
 | **Récolte de graines** | **Fidèle** (surtout sur autogames : tomate, haricot, pois, laitue). | **Non fidèle** : la génération F2 éclate en plantes hétérogènes. |
 | **Homogénéité** | Récolte légèrement étalée (un atout au potager familial !). | Maturité très groupée, calibrage uniforme (utile en vente). |
 | **Résistances & vigueur** | Grande diversité génétique, adaptation locale progressive. | Vigueur hybride (*hétérosis*) et résistances ciblées (oïdium, mildiou). |
@@ -61,7 +61,7 @@ Un sachet de panais ou d'oignon vieux de deux ans germe souvent à moins de 10 %
 Avant de semer un sachet entamé depuis plus de deux ans :
 1. Pliez une feuille d'essuie-tout (ou un filtre à café) humidifiée mais non dégoulinante dans une soucoupe.
 2. Disposez **10 graines** bien espacées, repliez par-dessus et couvrez d'une seconde soucoupe (ou glissez dans un bocal entrouvert) à **18–22 °C**.
-3. Comptez les graines ayant sorti une radicule blanche après le délai normal de levée (4 à 10 jours selon l'espèce) :
+3. Comptez les graines ayant sorti une radicule blanche après le délai normal de levée (**4 à 10 jours** pour les espèces rapides comme radis, laitue, chou ou tomate, mais **14 à 21 jours** pour les espèces lentes comme panais, carotte, persil ou poivron — ne jetez jamais un test d'espèce lente au jour 10 !) :
    - **8 à 10 graines germées (80–100 %)** : semis normal, vigueur excellente.
    - **5 à 7 graines germées (50–70 %)** : sachet encore utilisable, mais **semez un peu plus serré** pour compenser.
    - **Moins de 5 graines (< 50 %)** : la vigueur embryonnaire chute vite — renouvelez le sachet avant de mobiliser une planche !

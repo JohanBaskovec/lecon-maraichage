@@ -22,7 +22,7 @@ number = 2
 name = "Février"
 season = "Fin d'hiver"
 headline = "Réveiller la pépinière au chaud et planter les premiers rustiques"
-summary = "Les jours rallongent nettement : c'est le moment des semis précoces au chaud (poivrons, aubergines, poireaux) et de l'installation de la couche chaude."
+summary = "Les jours rallongent nettement : c'est le moment des semis précoces au chaud (poivrons, aubergines), des semis au frais sous abri (poireaux, laitues) et de l'installation de la couche chaude."
 tasks = [
   "Lancez les semis au chaud (22–26 °C) des poivrons, piments et aubergines, et séparément au frais sous abri (15–18 °C) les premiers poireaux et laitues (la laitue entre en thermodormance au-delà de 24 °C).",
   "Montez une couche chaude sous châssis froid si vous souhaitez prendre 3 semaines d'avance sans électricité.",

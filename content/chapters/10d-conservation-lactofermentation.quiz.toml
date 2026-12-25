@@ -32,15 +32,15 @@ explanation = "2 % de 1 500 g = 30 g de sel (20 g/kg). Le sel non iodé fait dé
 id = "con-q3"
 kind = "choice"
 image = "silo-sable-sechage.webp"
-prompt = "Vous venez de récolter de superbes potimarrons et oignons jaunes en fin d'été. Où se conserveront-ils le mieux tout l'hiver ?"
+prompt = "Vous venez de récolter de superbes potimarrons et tresses d'ail en fin d'été. Où se conserveront-ils le mieux tout l'hiver ?"
 options = [
   "En cave froide (2–4 °C) et humide dans une caisse de sable frais, à côté des carottes.",
-  "Dans un local sec, aéré et tempéré (12–16 °C), bien distinct de la cave humide des racines.",
+  "Dans un local sec, aéré et tempéré (12–16 °C pour les courges, 15–18 °C pour l'ail), distinct de la cave humide.",
   "Dans un cellier frais (4–6 °C) enfermés en sacs micro-perforés contre le dessèchement.",
   "En silo enterré sous 30 cm de paille sèche au jardin pour garder une fraîcheur stable."
 ]
 correct_index = 1
-explanation = "Courges et alliacées (ail, oignon, échalote) pourrissent au froid humide : elles réclament un air sec à 12–16 °C, alors que carottes et betteraves demandent du froid humide (1–5 °C) en sable."
+explanation = "Potimarrons (12–16 °C) et tresses d'ail (15–18 °C) pourrissent au froid humide et réclament un local sec, aéré et tempéré (l'ail lève sa dormance entre 4 et 10 °C). En revanche, oignons et échalotes préfèrent le froid sec (0–4 °C) car ils germent vite entre 10 et 15 °C, tandis que carottes et betteraves demandent du froid humide (1–5 °C) en sable."
 
 [[questions]]
 id = "con-q4"
@@ -54,10 +54,10 @@ id = "con-q5"
 kind = "choice"
 prompt = "Dans une démarche zéro-gaspi au potager, quelles feuilles sont parfaitement comestibles et lesquelles sont toxiques ?"
 options = [
-  "Fanes de radis, carottes et betteraves se mangent ; feuilles de rhubarbe et tomate sont toxiques.",
-  "Fanes de carottes et feuilles de rhubarbe se mangent cuites ; seule la tomate reste toxique.",
+  "Fanes de radis, carottes et betteraves se mangent ; limbes verts des feuilles de rhubarbe et feuilles de tomate sont toxiques.",
+  "Fanes de carottes et limbes verts des feuilles de rhubarbe se mangent cuits ; seule la tomate reste toxique.",
   "Feuilles de betterave et navet se cuisinent ; les fanes de carotte et radis sont indigestes.",
   "Toutes les feuilles des légumes-racines et de la pomme de terre se mangent après cuisson prolongée."
 ]
 correct_index = 0
-explanation = "Fanes de radis, carottes jeunes, navets et feuilles de betterave/brocoli enrichissent soupes et pestos ; en revanche, les feuilles de rhubarbe (acide oxalique) et des Solanacées (tomate, pomme de terre, riches en alcaloïdes) vont uniquement au compost."
+explanation = "Fanes de radis, carottes jeunes, navets et feuilles de betterave/brocoli enrichissent soupes et pestos ; en revanche, les limbes verts des feuilles de rhubarbe (acide oxalique) et les feuilles des Solanum (tomate, pomme de terre, aubergine — riches en glycoalcaloïdes stéroïdiens toxiques, contrairement aux feuilles de poivron Capsicum) vont uniquement au compost."

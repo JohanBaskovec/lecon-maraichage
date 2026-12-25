@@ -11,9 +11,9 @@ Toutes les plantes potagères ne se fécondent pas de la même façon. C'est leu
 
 {{schema:semences-isolement}}
 
-### Niveau 1 — Les autogames strictes (idéales pour débuter !)
-**Tomate, haricot, petit pois, laitue, fève (en partie), piment/poivron (attention : légère allogamie possible par les insectes sur certaines variétés !).**
-- La fleur se féconde **elle-même avant même de s'ouvrir** (ou avec un stigmate enfoui dans le cône d'étamines).
+### Niveau 1 — Les autogames strictes (et les espèces à allogamie partielle)
+- **Autogames strictes (idéales pour débuter !)** : **tomate moderne**, **haricot commun** (*Phaseolus vulgaris*), **petit pois**, **laitue**. La fleur se féconde **elle-même avant même de s'ouvrir** (ou avec un stigmate enfoui dans le cône d'étamines).
+- **Attention à l'allogamie partielle par les insectes** : la **fève** (*Vicia faba*, **20 à 50 %** de croisements), les **piments et poivrons** (*Capsicum*, **10 à 50 % et plus**), le **haricot d'Espagne** (*Phaseolus coccineus*) et les **tomates anciennes à fleurs ouvertes** (stigmate saillant) sont fréquemment fécondés par les bourdons et abeilles et exigent un isolement nettement plus strict !
 - **Isolement nécessaire** : très faible (**1 à 5 mètres** entre deux variétés de haricots ou de tomates modernes ; 10–15 m pour les tomates anciennes à feuilles de pomme de terre ou fleurs très ouvertes comme *Cœur de Bœuf* ; 100–300 m — ou plus simplement un sachet d'organza sur les fleurs — pour les poivrons/piments et les fèves, souvent visités par les bourdons et abeilles).
 - **Population minimale** : **5 à 20 plants sains** suffisent pour maintenir une bonne vigueur génétique (pour la tomate ou le haricot, même 3 à 5 plants donnent déjà une semence viable, mais plus le mélange de pieds est large, mieux la lignée résiste).
 
@@ -28,9 +28,10 @@ Toutes les plantes potagères ne se fécondent pas de la même façon. C'est leu
   4. Refermez la fleur femelle avec le ruban, attachez un **ruban rouge bien visible au pédoncule** pour ne pas la cueillir par erreur, et laissez le fruit atteindre sa maturité complète (écorce dure, pédoncule sec) !
 - **Astuce bonus des espèces de courges** : *Cucurbita pepo* (courgette, pâtisson, spaghetti) et *Cucurbita maxima* (potimarron, potiron) **ne se croisent pas entre elles**, ce qui permet de cultiver 1 variété de chacune côte à côte sans hybridation. En revanche, nuance importante : *Cucurbita moschata* (butternut, musquée) **peut occasionnellement se croiser avec *C. maxima*** ; pour garantir une pureté semencière stricte entre *moschata* et *maxima*, préférez la pollinisation manuelle contrôlée !
 
-### Niveau 3 — Les bisannuelles & allogames par le vent (niveau expert)
-**Carotte, betterave, blette, céleri, panais, poireau, oignon, chou pommé.**
-- Ces plantes font leurs feuilles et racines l'année 1, subissent le froid hivernal (**vernalisation** : 6 à 12 semaines entre 0 et 8 °C), puis montent en fleurs et graines l'**année 2** !
+### Niveau 3 — Les bisannuelles & les allogames par le vent (niveau expert)
+- **Bisannuelles entomophiles (pollinisées par les insectes)** : **carotte, céleri, panais, poireau, oignon, chou pommé**.
+- **Allogames anémophiles (pollinisées par le vent sur 1,5 à 3 km)** : **betterave et blette** (bisannuelles appartenant à la **même espèce *Beta vulgaris*** : elles se croisent librement entre elles !), ainsi que les annuelles **épinard** et **maïs doux**.
+- Les **bisannuelles** font leurs feuilles et racines l'année 1, subissent le froid hivernal (**vernalisation** : 6 à 12 semaines entre 0 et 8 °C), puis montent en fleurs et graines l'**année 2** !
 - **Danger de la consanguinité (*dépression de consanguinité*)** : chez les plantes très allogames (maïs, betterave, chou, carotte, oignon), ne garder les graines que d'un ou deux porte-graines entraîne en 2 générations des plantes chétives et stériles ! Il faut conserver **au minimum 20 à 50 porte-graines (voire 80–100 pour le maïs ou la betterave)**, ou organiser des **échanges collectifs de semences** entre voisins / associations locales.
 - **Attention aux plantes sauvages cousines** : la **carotte sauvage** (*Daucus carota*, omniprésente sur les bords de route !) se croise allègrement avec votre carotte cultivée et donne des racines blanches, fourchues et ligneuses ! Seul un **voile anti-insectes (cage d'isolement avec mouches pollinisatrices)** ou un décalage de floraison garantit la pureté.
 
@@ -63,8 +64,8 @@ Attention à ne pas appliquer la fermentation à tous les fruits charnus !
 
 ### Séchage, test de craquement & règle de Harrington
 - **Séchage** : toujours **à l'ombre dans un lieu ventilé à < 30 °C** (au-delà de 35–40 °C, vous tuez l'embryon !).
-- **Test de craquement** : une graine sèche (haricot, pois, courge) doit **casser net sous la dent ou un petit marteau** plutôt que de s'écraser mollement.
-- **Stockage longue durée** : selon la **loi de Harrington**, chaque baisse de 5 °C de température ou de 1 % d'humidité interne **double la durée de vie de la graine** ! Enfermez vos sachets papier kraft soigneusement étiquetés (*Espèce · Variété · Année · Lieu*) dans un **bocal hermétique en verre** avec un sachet de riz sec ou de gel de silice, conservé au frais (**4 à 12 °C**), au sec et dans le noir absolu. Bonus anti-bruches pour haricots et pois secs : passez les graines *parfaitement sèches* **48 h au congélateur (−18 °C)** dans un bocal hermétique pour détruire les œufs invisibles de bruches !
+- **Test de séchage** : les **graines amidonneuses** (haricot, pois, maïs) ne doivent plus se laisser marquer à l'ongle et doivent **éclater net sous un petit coup de marteau** plutôt que de s'écraser ; les **graines plates oléagineuses** (courge, melon, concombre) doivent **casser net lorsqu'on les plie entre les doigts** au lieu de fléchir souplement.
+- **Stockage longue durée** : selon la **loi de Harrington**, chaque baisse de 5 °C de température ou de 1 % d'humidité interne **double la durée de vie de la graine** ! Enfermez vos sachets papier kraft soigneusement étiquetés (*Espèce · Variété · Année · Lieu*) dans un **bocal hermétique en verre** avec un sachet de **gel de silice** (ou de riz **torréfié au four** pour le déshydrater — évitez le riz cru ordinaire, dont les 12–14 % d'humidité interne équilibrent le bocal à ~60–65 % HR et finissent par *réhumidifier* des graines bien sèches !), conservé au frais (**4 à 12 °C**), au sec et dans le noir absolu. Bonus anti-bruches pour haricots et pois secs : passez les graines *parfaitement sèches* **48 h au congélateur (−18 °C)** dans un bocal hermétique pour détruire les œufs invisibles de bruches !
 
 ## Atelier interactif : configurateur d'isolement & protocole semencier
 

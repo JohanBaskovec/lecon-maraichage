@@ -53,7 +53,7 @@ options = [
   "Deux fois par été juste après chaque pic de floraison, pour forcer la repousse de tiges tendres."
 ]
 correct_index = 1
-explanation = "Faucher en automne détruit l'abri hivernal des auxiliaires (coccinelles, larves de chrysopes, abeilles solitaires) qui protégeront vos cultures dès avril : la « propreté » automnale coûte très cher en pucerons au printemps !"
+explanation = "Faucher en automne détruit l'abri hivernal des auxiliaires (coccinelles adultes, chrysopes adultes, larves et cocons d'abeilles solitaires) qui protégeront vos cultures dès avril : la « propreté » automnale coûte très cher en pucerons au printemps !"
 
 [[questions]]
 id = "agr-q5"

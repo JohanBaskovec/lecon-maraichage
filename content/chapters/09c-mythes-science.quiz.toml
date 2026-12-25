@@ -21,12 +21,12 @@ image = "purins-plantes-jardin.webp"
 prompt = "Quel est le rôle réel, chimiquement mesurable, d'un extrait fermenté de consoude (au centre de la planche) dilué à 10 % ?"
 options = [
   "Bloquer le développement du mildiou sur le feuillage des tomates grâce à ses tanins antifongiques.",
-  "Apporter un complément soluble riche en potassium (K⁺) qui soutient floraison et fructification.",
+  "Apporter un complément liquide doux à ratio K/N élevé (~0,05–0,10 g K⁺/L) soutenant la floraison.",
   "Corriger durablement un sol pauvre en humus en remplaçant les apports annuels de compost mûr.",
-  "Fournir un fort coup de fouet azoté comparable au purin d'ortie pour relancer les légumes-feuilles."
+  "Fournir un fort coup de fouet azoté comparable à un engrais organique riche en sang séché ou farine de plumes."
 ]
 correct_index = 1
-explanation = "La consoude concentre beaucoup de potassium grâce à ses racines profondes : son extrait fermenté est un bon complément liquide doux, mais ne remplace ni l'humus ni la prophylaxie."
+explanation = "Dilué à 10 %, l'extrait de consoude ne délivre que ~0,05–0,10 g K⁺/L (le même ordre de grandeur trace que l'azote de l'extrait d'ortie à 10 %) : son intérêt tient à son ratio K/N élevé en complément liquide doux, tandis qu'un paillis de feuilles fraîches de consoude apporte nettement plus de potassium !"
 
 [[questions]]
 id = "myt-q3"

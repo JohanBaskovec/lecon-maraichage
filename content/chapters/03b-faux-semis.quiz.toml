@@ -8,11 +8,11 @@ prompt = "Dans quelle couche du sol se trouvent les graines d'adventices qui ger
 options = [
   "Entre 10 et 25 cm de profondeur, près de l'humidité permanente",
   "Uniquement dans la couche de compost mûr étalée sur la planche",
-  "Dans les 2 premiers centimètres recevant air, chaleur et lumière",
+  "Dans les 2 premiers centimètres stimulés par ratissage, eau et écarts thermiques",
   "De façon uniforme sur toute la profondeur travaillée par la bêche"
 ]
 correct_index = 2
-explanation = "La majorité des graines enfouies sous 4 cm restent en dormance faute de lumière et d'oxygène. Seule la fine tranche superficielle (0–2 cm) lève activement."
+explanation = "Si quelques adventices à grosses graines peuvent lever de 4 à 10 cm, la grande majorité des petites graines annuelles enfouies sous 4 cm restent dormantes faute de flash lumineux (la lumière ne pénètre que 1 à 2 mm) et d'amplitudes thermiques jour/nuit (sur planche aérée, l'oxygène n'y fait pas défaut). C'est la fine tranche 0–2 cm qui lève massivement."
 
 [[questions]]
 kind = "choice"
@@ -43,7 +43,7 @@ options = [
   "Leur enracinement profond bloque les fraises et compacte le sous-sol",
   "Chaque fragment de rhizome ou racine coupé bouture une nouvelle plante",
   "Le travail mécanique enfouit leurs graines et prolonge leur dormance",
-  "Ils libèrent des substances allélopathiques qui bloquent les légumes"
+  "Leurs rhizomes hachés acidifient brutalement le sol en dessous de pH 5"
 ]
 correct_index = 1
 explanation = "Chiendent et liseron sont des vivaces à organes souterrains traçants : les fragmenter multiplie les plants par dix ! On extrait les rhizomes entiers à la grelinette ou on les épuise par occultation longue et arrachages répétés."

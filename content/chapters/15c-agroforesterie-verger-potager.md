@@ -7,7 +7,7 @@ Planter un grand cerisier ou un noyer au milieu d'un petit potager de 100 m² se
 {{schema:verger-potager}}
 
 ### Règle 1 — Choisir des porte-greffes nanisants ou semi-nanisants
-Un pommier greffé sur franc (semis) atteint 8 à 10 m de haut et 8 m d'envergure ; le même pommier greffé sur **M9, M26 ou MM106** (ou un poirier sur **Cognassier Adams / BA29**, un cerisier sur **Gisela 5**) reste compact (2 à 3,5 m), fructifie dès la 2ᵉ ou 3ᵉ année, se cueille sans échelle et diffuse une **ombre tamisée mobile** idéale pour les légumes !
+Un pommier greffé sur franc (semis) atteint 8 à 10 m de haut et 8 m d'envergure ; le même pommier greffé sur porte-greffe vraiment compact (**M9** ou **M26**), un poirier sur **Cognassier C ou Adams** ou un cerisier sur **Gisela 5** reste dans un gabarit contenu (**2 à 3,5 m**), fructifie dès la 2ᵉ ou 3ᵉ année, se cueille sans échelle et diffuse une **ombre tamisée mobile** idéale pour les légumes ! *(Les porte-greffes semi-vigoureux comme **MM106** ou **Cognassier BA29** atteignent déjà **4 à 5 m** en forme libre : ils ne restent compacts près des planches qu'en conduite stricte en espalier.)*
 - **Conduite en espalier, palmette ou cordon vertical** (alignée le long d'une allée sur fils tendus) : épaisseur de seulement 40 cm au sol, zéro encombrement des planches, rendement fruitier exceptionnel au mètre linéaire !
 
 ### Règle 2 — Orienter les lignes d'arbres Nord–Sud
@@ -16,7 +16,7 @@ Un pommier greffé sur franc (semis) atteint 8 à 10 m de haut et 8 m d'envergur
 
 ### Règle 3 — Respecter la zone tampon racinaire (≥ 1,5 m) et les strates
 - Laissez toujours une **bande permanente non travaillée d'au moins 1 m à 1,50 m de large** au pied de la ligne d'arbres (et plantez-y vos vivaces fleuries ou petits fruits !) avant la première planche de légumes annuels.
-- Sous cette bande paillée en BRF ou feuilles mortes, les arbres développent un **réseau mycorhizien forestier profond** (sous 40 cm) tandis que vos légumes explorent l'horizon 0–30 cm des planches : les deux strates coopèrent au lieu de se concurrencer.
+- Sous cette bande paillée en BRF ou feuilles mortes, les racines nourricières et le réseau mycorhizien des fruitiers nanisants se concentrent principalement dans l'**horizon 0–35 cm directement sous la bande arborée** (**confinement horizontal** dans ce milieu forestier frais et riche, et non sous 40 cm), tandis que vos légumes exploitent les planches voisines : les deux zones coopèrent au lieu de se concurrencer.
 - **Arbres à bannir près des planches maraîchères** : le **noyer** (sécrète de la *juglone* allélopathique qui inhibe tomates, pommes de terre et poivrons !), les grands **saules, peupliers, bouleaux et frênes** (racines traçantes ultra-gourmandes en eau sur 10–15 m) et les conifères persistants denses (thuya, cyprès) qui stérilisent et acidifient le sol.
 
 ### Règle 4 — Ne pas dépasser 15 à 20 % de couvert arboré sur la parcelle
@@ -41,12 +41,12 @@ Un piège fréquent consiste à semer un joli sachet de fleurs en mai qui fleuri
 
 | Saison | Espèces clés à associer | Auxiliaires principalement nourris |
 | --- | --- | --- |
-| **Fin hiver / Printemps (fév.–mai)** | Cornouiller mâle, saule marsault, romarin, **phacélie** (semis d'automne), moutarde, **ciboulette**, pâquerette | Abeilles solitaires (*Osmia*), premiers bourdons, syrphes précoces |
+| **Fin hiver / Printemps (fév.–mai)** | Cornouiller mâle, saule marsault, romarin, **lamier pourpre**, **colza**, **consoude**, **ciboulette**, pâquerette *(ainsi que phacélie ou moutarde semées en automne uniquement en hiver doux)* | Abeilles solitaires (*Osmia*), premiers bourdons, syrphes précoces |
 | **Plein été (juin–août)** | **Achillée millefeuille**, **aneth**, **coriandre en fleurs**, **fenouil**, **bourrache**, **souci officinal**, origan, sarriette, lavande | Guêpes parasitoïdes (pucerons/chenilles), chrysopes, coccinelles, bourdons |
 | **Fin d'été (août–sept.)** | **Sarrasin** (nectar ultra-rapide en 5 sem. !), **cosmos**, **tagètes (œillets d'Inde)**, zinnias, menthe en fleurs, verveine de Buenos Aires | Syrphes, papillons, punaises prédatrices (*Orius*), abeilles |
-| **Automne (oct.–nov.)** | **Asters vivaces**, **lierre grimpant** (sur un vieux poteau/mur — dernière source majeure de pollen de l'année !), souci tardif, phacélie de septembre | Reines de bourdons avant hibernation, syrphes tardifs, abeilles d'hiver |
+| **Automne (oct.–nov.)** | **Asters vivaces**, **lierre grimpant** (sur un vieux poteau/mur — dernière source majeure de pollen de l'année !), souci tardif, **phacélie semée fin juillet–mi-août** | Reines de bourdons avant hibernation, syrphes tardifs, abeilles d'hiver |
 
-> **La règle d'or d'entretien hivernal :** ne **fauchez jamais** votre bande fleurie en octobre ! Laissez les tiges creuses sèches debout jusqu'au **15 mars** : des centaines de larves de chrysopes, de coccinelles adultes et d'abeilles solitaires y passent l'hiver à l'abri du gel. Coupez-les en fin d'hiver et laissez-les au sol en paillis !
+> **La règle d'or d'entretien hivernal :** ne **fauchez jamais** votre bande fleurie en octobre ! Laissez les tiges creuses sèches debout jusqu'au **15 mars** : des centaines de **chrysopes adultes** (*Chrysoperla carnea*), de **coccinelles adultes** et de **larves ou cocons d'abeilles solitaires** y passent l'hiver à l'abri du gel. Coupez-les en fin d'hiver et laissez-les au sol en paillis !
 
 ## Atelier interactif : concevoir son verger-potager agroforestier
 

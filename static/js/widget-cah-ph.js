@@ -702,13 +702,13 @@ if (host) {
     // pH specific warning (especially Iron chlorosis > 7.6 or Phosphorus lock < 5.6)
     const alertBox = host.querySelector("[data-cah-ph-alert]");
     if (state.ph > 7.6) {
-      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Alerte chlorose ferrique (pH &gt; 7,6) :</strong> le fer (Fe) précipite et devient inaccessible aux racines. Montez l'humus tampon (≥ 5 %) et ramenez le pH vers 6,5–7,2.</div>`;
+      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Alerte chlorose ferrique (pH &gt; 7,6) :</strong> le fer (Fe) précipite et devient inaccessible aux racines. Montez l'humus tampon (≥ 5 %) et ramenez le pH vers 6,2–7,0 (toléré jusqu'à 7,2).</div>`;
     } else if (state.ph < 5.6) {
       alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Blocage du phosphore (pH &lt; 5,6) :</strong> en sol trop acide, le phosphore (P) est piégé et les jeunes plants stagnent.</div>`;
     } else if (state.ph >= 6.2 && state.ph <= 7.2) {
-      alertBox.innerHTML = `<div class="cah-alert is-ok"><strong>✓ Fenêtre optimale (pH 6,2–7,2) :</strong> tous les éléments majeurs et le fer sont disponibles simultanément.</div>`;
+      alertBox.innerHTML = `<div class="cah-alert is-ok"><strong>✓ Fenêtre optimale (pH 6,2–7,0, toléré jusqu'à 7,2) :</strong> tous les éléments majeurs et le fer sont disponibles simultanément.</div>`;
     } else {
-      alertBox.innerHTML = `<div class="cah-alert is-mid"><strong>Zone intermédiaire :</strong> la disponibilité reste correcte, mais se rapprocher de 6,2–7,2 sécurise le fer et le phosphore.</div>`;
+      alertBox.innerHTML = `<div class="cah-alert is-mid"><strong>Zone intermédiaire :</strong> la disponibilité reste correcte, mais se rapprocher de 6,2–7,0 (toléré jusqu'à 7,2) sécurise le fer et le phosphore.</div>`;
     }
 
     // Missions list
@@ -727,7 +727,7 @@ if (host) {
       {
         done: state.missions.fertilePantry,
         title: "3. Construire un garde-manger fertile",
-        hint: "Atteignez ≥ 5 % d'humus et un pH dans la zone idéale (6,2 à 7,2).",
+        hint: "Atteignez ≥ 5 % d'humus et un pH dans la zone idéale (6,2–7,0, toléré jusqu'à 7,2).",
       },
     ];
     host.querySelector("[data-cah-missions]").innerHTML = missionDefs

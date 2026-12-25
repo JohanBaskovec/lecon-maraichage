@@ -68,7 +68,7 @@ const CASES = [
       "Votre parcelle est acide (pH = 5,6) et vous aviez semé de la moutarde blanche cet hiver avant vos choux pommés.",
     options: [
       {
-        label: "Hernie du chou : j'arrache les pieds atteints (hors compost !), j'observe 4+ ans sans aucune Brassicacée (ni moutarde !) et je remonte doucement le pH vers 6,8–7,0",
+        label: "Hernie du chou : j'arrache les pieds atteints (hors compost !), j'observe 5–6 ans sans aucune Brassicacée ni moutarde (4 ans en préventif sain) et je remonte doucement le pH vers 6,8–7,0",
         ok: true,
         feedback:
           "Réponse exemplaire ! La moutarde fait partie des Brassicacées et multiplie les spores en sol acide ; pH neutre + drainage + longue rotation sont les seules parades.",
@@ -88,10 +88,10 @@ const CASES = [
       "Vos plants en mottes ont 4 vraies feuilles. Comment assurer leur ancrage et les protéger des piérides et mouches du chou ?",
     options: [
       {
-        label: "Enterrer la tige jusqu'aux cotylédons, borner fermement au pied, pailler frais et poser immédiatement un filet anti-insectes maille 0,8 mm bien fermé",
+        label: "Enterrer la tige jusqu'aux cotylédons, borner fermement au pied, pailler frais et poser immédiatement un filet anti-insectes bien fermé (maille 0,8 mm contre piérides et mouche du chou, ou maille très fine 0,4–0,6 mm contre les altises)",
         ok: true,
         feedback:
-          "Zéro chenille, zéro altise, zéro mouche du chou — et des pieds ancrés solidement contre le vent d'automne !",
+          "Zéro chenille, zéro mouche du chou — et zéro altise avec une maille très fine 0,4–0,6 mm — plus des pieds ancrés solidement contre le vent d'automne !",
       },
       {
         label: "Laisser la tige haute hors de terre et attendre les premières chenilles avant de poser un filet",

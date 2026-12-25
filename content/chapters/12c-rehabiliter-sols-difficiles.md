@@ -25,7 +25,7 @@ Lors de la construction d'une maison, les engins décapent souvent la couche hum
   - L'horizon de surface a foncé, s'effrite en grumeaux, absorbe les orages sans flaques et accueille désormais sans difficulté vos carottes, poireaux et salades !
 
 :::retenir L'alternative express si le sol contient des gravats ou en cas de soupçon de pollution
-En ancien terrain industriel, bord de route très passante ou remblai truffé de plâtre/béton : ne prenez aucun risque sanitaire (métaux lourds, plomb). Installez des **planches surélevées en bois non traité (35–40 cm de haut)** isolées du fond par un géotextile perméable et remplies d'un mélange **50 % terre végétale saine / 35 % compost mûr / 15 % sable ou fibre végétale**.
+En ancien terrain industriel, bord de route très passante ou remblai truffé de plâtre/béton : ne prenez aucun risque sanitaire (métaux lourds, plomb, qui s'accumulent surtout dans les **légumes-racines et légumes-feuilles**, et beaucoup moins dans les **légumes-fruits**). Faites analyser le sol en cas de doute et installez des **planches surélevées en bois non traité (45 à 50 cm de haut)** isolées du fond par une **coupure capillaire de 8 à 10 cm de gravier propre prise entre deux géotextiles** (ou une **bâche imperméable munie d'un drain latéral** en cas de pollution avérée). Remplissez d'un mélange **50 % terre végétale saine / 35 % compost mûr / 15 % allégeant poreux (perlite, pouzzolane fine ou fibre végétale)** — évitez le sable fin dans une terre végétale argileuse, qui risque de bétonner le substrat.
 :::
 
 ## 2. Sol très calcaire (pH > 7,8) : déjouer le blocage du fer
@@ -46,7 +46,7 @@ En Bretagne granitique, Massif central, Landes sableuses ou Vosges, un sol acide
   - Jamais de chaux vive (qui brûle l'humus et tue la vie microbienne !).
   - Apportez en automne un **amendement calcaire doux** (**carbonate de calcium fin**, CaCO₃) ou **calco-magnésien** (**dolomie broyée**, **lithothamne** — algue calcaire fossile), à petite dose fractionnée (**100 à 200 g/m² par an maximum** — jamais plus de +0,5 unité de pH par an !), toujours associé à du compost mûr.
   - La **cendre de bois non traité** (riche en calcium et potasse) aide légèrement en sol acide, mais à dose homéopathique (**50 à 80 g/m²/an**, soit une fine poignée par m² — au-delà, elle croûte le sol et bloque les oligo-éléments).
-  - **Cultures championnes en sol acide (pH 5,5–6,0)** : pommes de terre (gale commune fortement réduite sous pH 5,5), fraisiers, framboisiers, rhubarbe, carottes, courges — et, pour les **sols très acides (pH 4,5–5,2)**, les **myrtilles** (évitez en revanche les Brassicacées comme les choux et les radis en sol acide, où la hernie du chou prospère).
+  - **Cultures championnes en sol acide (pH 5,5–6,0)** : pommes de terre (gale commune fortement réduite sous pH 5,5), fraisiers, framboisiers, rhubarbe, oseille, patates douces, haricots, courges — et, pour les **sols très acides (pH 4,5–5,2)**, les **myrtilles** (évitez en revanche les Brassicacées comme les choux et les radis en sol acide, où la hernie du chou prospère, ainsi que les carottes, qui peinent nettement sous pH 5,8).
 
 ## 4. Sol hydromorphe (gorgé d'eau l'hiver) ou très caillouteux
 

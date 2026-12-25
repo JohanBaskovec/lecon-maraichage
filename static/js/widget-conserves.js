@@ -68,10 +68,10 @@ const CASES = [
       "Vous voulez des pickles 100 % sûrs et bien croquants à offrir ou déguster cet hiver.",
     options: [
       {
-        label: "Utiliser au moins 50 % de vinaigre à ≥ 5 % d'acidité + 50 % d'eau + sel/épices (pH final ≈ 3,5), puis conserver au frigo ou pasteuriser 10–15 min à 85–90 °C",
+        label: "Utiliser au moins 50 % de vinaigre à ≥ 5 % d'acidité + 50 % d'eau + sel/épices (pH final ≈ 3,5), puis conserver au frigo ou traiter 10–15 min au bain-marie à 100 °C (ou pasteurisation douce 30 min strictement à 82–85 °C pour les cornichons/concombres)",
         ok: true,
         feedback:
-          "Recette infaillible ! Le pH acide (< 4,0) verrouille toute sécurité sanitaire et la pasteurisation douce à 85–90 °C préserve le croquant.",
+          "Recette infaillible ! Le pH acide (< 4,0) verrouille toute sécurité sanitaire ; traiter 10–15 min au bain-marie à 100 °C (ou pasteurisation douce 30 min strictement à 82–85 °C pour les cornichons/concombres) garantit la conservation et préserve le croquant.",
       },
       {
         label: "Mettre 10 % de vinaigre seulement dans 90 % d'eau froide et stocker 1 an au placard chaud",

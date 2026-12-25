@@ -44,7 +44,7 @@ Tous les légumes ne demandent pas le même local : mettre des courges dans une 
 | **Pomme de terre** | **6 à 8 °C**, obscurité totale, ventilé | En cagettes bois ou sacs de jute loin de toute lumière (évite le verdissement et l'accumulation de solanine toxique) et à l'écart des oignons (humidité et pourrissement) comme des pommes (l'éthylène altère la qualité et favorise le sucrage). | 4 à 7 mois |
 | **Ail, oignon, échalote** | **Très sec et ventilé** : **oignons & échalotes** au frais hors gel (**0–4 °C** en froid sec ou local frais sec, en évitant 10–15 °C) ; **ail** vers **15–18 °C** (ou −1/0 °C pro, en évitant 4–10 °C) | Séchage 10–15 jours à l'ombre après récolte puis tresses suspendues ou clayettes. Évitez 10–15 °C pour les oignons/échalotes (favorise la germination) et 4–10 °C pour l'ail (lève sa dormance). | 6 à 12 mois |
 | **Courge, potimarron, butternut** | **12 à 16 °C**, sec et aéré (à l'abri du soleil direct) | Affinage 15 jours au chaud (20–25 °C) pour durcir l'écorce, pédoncule intact de 5 cm, posés sans se toucher sur étagère dans une pièce sèche et ventilée. | 4 à 8 mois |
-| **Aromatiques, piments, haricots grains** | **20–35 °C max** à l'ombre pour les aromatiques (40–45 °C réservés aux piments) | Claies de séchage à l'ombre ventilée (au-delà de 35 °C ou en plein soleil, les huiles essentielles des herbes se volatilisent), puis bocaux hermétiques à l'abri de la lumière. | 12 mois |
+| **Aromatiques, piments, haricots grains** | **20–35 °C (38 °C max)** à l'ombre pour les aromatiques (40–45 °C réservés aux piments) | Claies de séchage à l'ombre ventilée (au-delà de 35–38 °C ou en plein soleil, les huiles essentielles des herbes se volatilisent), puis bocaux hermétiques à l'abri de la lumière. | 12 mois |
 
 ## 3. Zéro-gaspi au potager : valoriser 100 % de la plante
 
@@ -55,7 +55,7 @@ Un maraîcher attentif récolte presque le double sur la même surface simplemen
 - **Tiges et épluchures saines** : bouillons de légumes maison, puis retour direct au **tas de compost** (boucle complète du sol vivant).
 
 :::attention Les seules parties réellement toxiques à ne jamais manger
-Ne consommez jamais les **feuilles et tiges de Solanacées** (tomate, pomme de terre, aubergine, poivron — riches en alcaloïdes toxiques), les **feuilles de rhubarbe** (acide oxalique), ni une **courge/courgette au goût amer** (cucurbitacine, voir [chapitre 8.2](/cours/quatre-saisons-et-graines)).
+Ne consommez jamais les **feuilles et tiges des *Solanum*** (tomate, pomme de terre, aubergine — riches en glycoalcaloïdes stéroïdiens toxiques ; les feuilles de poivron *Capsicum annuum* n'en contiennent pas), les **limbes verts des feuilles de rhubarbe** (acide oxalique, seuls les pétioles se consomment), ni une **courge/courgette au goût amer** (cucurbitacine, voir [chapitre 8.2](/cours/quatre-saisons-et-graines)).
 :::
 
 ## Atelier pratique : calculateur de saumure & association de méthodes

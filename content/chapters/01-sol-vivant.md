@@ -6,7 +6,7 @@ Une poignée de terre saine contient plus d'êtres vivants que d'humains sur la 
 Dans tout le cours, chaque mot scientifique souligné en pointillés s'ouvre d'un simple clic (ou d'une tape sur mobile) avec sa définition claire. Si certains mots de chimie ou de physique (ion, cation, pH, silice, cellulose…) vous paraissent lointains, consultez à tout moment notre guide illustré [Bases de physique-chimie du jardinier](/bases-sciences), et si vous tenez vos premiers outils, découvrez les 10 gestes essentiels sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes) !
 :::
 
-{{figure:sol-vivant-coupe.webp|Planche 1 — Coupe d'un sol vivant paillé : sous le paillis de paille dorée, racines fibreuses de laitue, racine pivotante de carotte, galeries de vers de terre et filaments de mycélium coopèrent en permanence.|Illustration aquarelle en coupe d'un sol vivant avec une laitue, une carotte orange, du paillis de paille, des vers de terre et du mycélium}}
+{{figure:sol-vivant-coupe.webp|Planche 1 — Coupe d'un sol vivant paillé : sous le paillis de paille dorée, chevelu racinaire superficiel de laitue, racine pivotante de carotte, galeries de vers de terre et filaments de mycélium coopèrent en permanence.|Illustration aquarelle en coupe d'un sol vivant avec une laitue, une carotte orange, du paillis de paille, des vers de terre et du mycélium}}
 
 ## Qu'y a-t-il vraiment dans une poignée de terre ?
 
@@ -39,7 +39,7 @@ Le sol idéal pour le maraîchage s'appelle un **sol limono-sableux** ou **franc
 
 Vous n'avez besoin d'aucun laboratoire pour connaître la texture de votre terre. Un simple bocal en verre transparent (type pot de confiture ou bocal à conserves) et un peu d'eau suffisent.
 
-{{figure:test-bocal-sol.webp|Planche 3 — Après 24 à 48 heures de repos, les particules minérales se déposent par ordre de poids : le sable grossier au fond, le limon au milieu, puis la fine argile au sommet. Les petits débris végétaux flottent à la surface.|Illustration aquarelle d'un bocal en verre contenant un test de sédimentation de sol montrant trois couches distinctes sable, limon et argile}}
+{{figure:test-bocal-sol.webp|Planche 3 — Après 24 à 48 heures de repos, les particules minérales se déposent selon leur taille et leur densité (loi de Stokes) : le sable grossier au fond, le limon au milieu, puis la fine argile au sommet. Les petits débris végétaux, moins denses, flottent à la surface.|Illustration aquarelle d'un bocal en verre contenant un test de sédimentation de sol montrant trois couches distinctes sable, limon et argile}}
 
 ### Comment réaliser le test en 5 minutes
 
@@ -78,7 +78,7 @@ Dans l'eau du sol, les nutriments minéraux sont dissous sous forme d'**ions** :
 
 Or, les feuillets microscopiques d'**argile** et les molécules d'**humus** portent tous deux une charge électrique **négative (`−`)**. Reliés entre eux par des ions **calcium (`Ca²⁺`)** qui servent de « ponts », ils forment des grumeaux stables capables d'aimanter et de retenir les **cations (`+`)** à portée des poils absorbants des racines !
 
-En revanche, les **nitrates (`NO₃⁻`)** étant des **anions (`−`)**, ils sont repoussés par le complexe argilo-humique comme deux pôles identiques d'aimants : ils restent libres dans l'eau du sol et sont très facilement **lessivés** (entraînés hors de portée des racines) par les pluies d'hiver sur une terre laissée nue — voilà pourquoi nous couvrirons toujours les planches d'**engrais verts** (des plantes semées non pour être récoltées, mais pour protéger le sol, piéger les nitrates et nourrir la vie souterraine, voir [chapitres 5.1](/cours/grandes-familles-legumes) et [12.1](/cours/engrais-verts-couverts-vegetaux)) ! Quant aux **phosphates**, également négatifs, ils sont retenus de façon indirecte grâce à des ponts de calcium ou d'oxydes de fer.
+En revanche, les **nitrates (`NO₃⁻`)** étant des **anions (`−`)**, ils sont repoussés par le complexe argilo-humique comme deux pôles identiques d'aimants : ils restent libres dans l'eau du sol et sont très facilement **lessivés** (entraînés hors de portée des racines) par les pluies d'hiver sur une terre laissée nue — voilà pourquoi nous couvrirons toujours les planches d'**engrais verts** (des plantes semées non pour être récoltées, mais pour protéger le sol, piéger les nitrates et nourrir la vie souterraine, voir [chapitres 5.1](/cours/grandes-familles-legumes) et [12.1](/cours/engrais-verts-couverts-vegetaux)) ! Quant aux **phosphates**, également négatifs, ils sont retenus de façon indirecte grâce à des **ponts de calcium (`Ca²⁺`)** sur le complexe argilo-humique, ou directement par **adsorption sur les oxydes et hydroxydes de fer et d'aluminium** (qui portent des charges de surface positives en sol acide à neutre).
 
 Les plantes puisent ainsi trois grandes familles de minéraux :
 
@@ -89,7 +89,7 @@ Les plantes puisent ainsi trois grandes familles de minéraux :
 {{svg:complexe-argilo-humique}}
 
 :::retenir Le rôle du pH du sol
-Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 à 14 (7 étant neutre). La grande majorité des légumes potagers s'épanouissent entre **pH 6,2 et 7,2** : dans cette zone, presque tous les minéraux restent solubles et faciles à absorber. Un sol trop acide (pH < 5,5, terre de bruyère) bloque le phosphore et le calcium ; un sol très calcaire (pH > 8) bloque souvent le fer, provoquant le jaunissement des jeunes feuilles (chlorose). Là encore, **l'humus du compost joue un rôle de tampon** qui ramène doucement les deux extrêmes vers l'équilibre.
+Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 à 14 (7 étant neutre). La grande majorité des légumes potagers s'épanouissent entre **pH 6,2 et 7,0** *(toléré jusqu'à 7,2)* : dans cette zone, presque tous les minéraux restent solubles et faciles à absorber. Un sol trop acide (**pH < 5,5**, terre de bruyère) bloque le phosphore et se trouve **appauvri en calcium** (lessivé et remplacé par de l'aluminium `Al³⁺` toxique pour les racines) ; à l'inverse, en sol calcaire, le fer devient peu assimilable dès **pH > 7,5–7,8**, provoquant le jaunissement des jeunes feuilles (**chlorose ferrique**). Là encore, **l'humus du compost est précieux** : il **tamponne** les variations brutales de pH, relève modestement les sols acides tout en complexant l'aluminium toxique (`Al³⁺`), et en sol calcaire il maintient le fer disponible par **chélation** (sans pour autant ramener le pH global d'un sol calcaire jusqu'à 7).
 :::
 
 ### Estimer son pH à la maison (et quand faire analyser en laboratoire)
@@ -116,7 +116,7 @@ Contrairement aux idées reçues, tous les vers de terre ne font pas le même m�
 
 ### Le réseau des mycorhizes : l'« Internet » des racines
 
-Les racines d'un jeune légume n'explorent directement qu'une petite fraction du volume de terre. Heureusement, **plus de 85 % des plantes potagères** (tomates, carottes, poireaux, courges, haricots…) concluent un pacte avec des champignons microscopiques bénéfiques appelés **mycorhizes** — à l'exception notable de deux familles entières : les **Brassicacées** (choux, radis, navets, roquette) et les **Amaranthacées** (épinards, betteraves, blettes).
+Les racines d'un jeune légume n'explorent directement qu'une petite fraction du volume de terre. Heureusement, **plus de 85 % des plantes potagères** (tomates, carottes, poireaux, courges, haricots…) concluent un pacte avec des **champignons mycorhiziens** microscopiques bénéfiques — l'organe symbiotique formé par l'association de la racine et du champignon s'appelant une **mycorhize** — à l'exception notable de deux familles entières : les **Brassicacées** (choux, radis, navets, roquette) et les **Amaranthacées** (épinards, betteraves, blettes).
 
 Leurs filaments d'une finesse extrême (les *hyphes*) se branchent sur les racines et multiplient par **10 à 100** la surface d'exploration du sol ! Le marché est gagnant-gagnant :
 - Le champignon va chercher dans les minuscules pores de la terre de l'**eau** et du **phosphore** inaccessibles aux racines seules.
@@ -134,7 +134,7 @@ Dans un sol non retourné :
 - **Entre les deux**, les vers de terre anéciques creusent des galeries verticales qui servent à la fois de tuyaux d'arrosage naturel et d'autoroutes pour les racines de vos carottes ou tomates.
 
 Si vous retournez la motte avec une bêche :
-1. Vous **enfouissez la vie de surface** au fond, où elle s'asphyxie.
+1. Vous **enfouissez la vie de surface** loin de sa litière et de la rhizosphère, dans un horizon plus froid et moins oxygéné (avec un risque de fermentation anaérobie surtout en sol lourd ou humide si de la matière organique fraîche est enfouie).
 2. Vous **ramenez à la lumière** des milliers de graines de mauvaises herbes qui dormaient tranquillement en profondeur — elles germent toutes d'un coup !
 3. Vous **brisez les galeries** des vers de terre et le réseau de mycélium qui alimentait vos plants.
 

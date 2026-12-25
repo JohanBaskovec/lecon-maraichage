@@ -52,7 +52,7 @@ if (host) {
       if (s.soilIssue === "compacte" && !avoidBrassica && !avoidLegume) {
         mixName = "Biomax décompactant profond (pivots + chevelu)";
         species = [
-          { name: "Féverole (ou pois fourrager)", gPerM2: 9.0, role: "Pivot puissant + fixation d'azote N₂" },
+          { name: "Féverole de printemps (ou pois fourrager de printemps)", gPerM2: 9.0, role: "Pivot puissant + fixation d'azote N₂ (gélif sous −7/−8 °C ; la féverole d'hiver tient jusqu'à −12/−15 °C)" },
           { name: "Radis fourrager (daïkon)", gPerM2: 0.5, role: "Fissure la semelle compactée jusqu'à 45 cm" },
           { name: "Phacélie", gPerM2: 0.3, role: "Agrégation grumeleuse de surface" },
         ];
@@ -60,7 +60,7 @@ if (host) {
         mixName = "Biomax hivernal sans Brassicacées (spécial avant Choux)";
         species = [
           { name: "Avoine de printemps", gPerM2: 6.0, role: "Chevelu dense, gélif sous −6 °C" },
-          { name: "Pois fourrager de printemps (ou vesce de printemps)", gPerM2: 8.0, role: "Apport d'azote pour les futurs choux gourmands, gélif sous −6 °C" },
+          { name: "Pois fourrager de printemps (ou vesce de printemps : ~3,5 g/m²)", gPerM2: 8.0, role: "Apport d'azote pour les futurs choux gourmands, gélif sous −6 °C" },
           { name: "Phacélie", gPerM2: 0.4, role: "Neutre vis-à-vis des choux (zéro risque hernie)" },
         ];
       } else if (avoidLegume) {
@@ -80,7 +80,7 @@ if (host) {
       }
       destruction = mildWinter
         ? "Attention climat doux (océanique/méditerranéen) : le gel risque de ne pas tout tuer ! Prévoyez un fauchage à la floraison suivi d'une bâche opaque 3 semaines si le couvert repart en mars."
-        : "Destruction naturelle par le gel hivernal (−5 à −7 °C) : au printemps, écartez simplement le paillis sec couché pour semer ou planter.";
+        : "Destruction naturelle par le gel hivernal (−5 à −7 °C) : au printemps, écartez simplement le paillis sec couché pour semer ou planter. En hiver doux (> −7/−8 °C, surtout avec la féverole), fauchez à la floraison ou occultez 3 semaines au printemps.";
     }
 
     const speciesWithGrams = species.map((sp) => ({

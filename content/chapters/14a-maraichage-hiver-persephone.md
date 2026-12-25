@@ -42,11 +42,11 @@ C'est l'erreur n° 1 qui détruit les plus belles récoltes d'épinards, de mâc
 
 Voici les dix cultures les plus fiables pour récolter de novembre à mars en France métropolitaine, classées avec leur **date butoir de semis** (pour atteindre 80 % de taille avant Perséphone en climat tempéré) et leur rusticité réelle :
 
-| Culture & variétés phares | Date butoir de semis (climat tempéré) | Seuil plein champ | Seuil sous P17 / tunnel froid | Récolte principale |
+| Culture & variétés phares | Date butoir de semis (climat tempéré) | Seuil plein champ | Seuil sous double couverture (tunnel froid + P17/P30) | Récolte principale |
 | --- | --- | --- | --- | --- |
 | **Panais** (*Demi-long de Guernesey*) | Fin mai – mi-juin | −20 °C (sous paillis) | −25 °C | Nov. → mars |
 | **Poireau d'hiver** (*Bleu de Solaize*, *Saint-Victor*) | Mars – avril (repiquage juin–juil.) | −15 °C | −20 °C | Nov. → avril |
-| **Chou kale & choux de Bruxelles** (*Westland Winter*, *Groninger* / *Sanda*) | Mai – mi-juin (repiquage juil.) | −15 °C | −18 °C | Nov. → mars |
+| **Chou kale** (*Westland Winter*) & **choux de Bruxelles** (*Groninger*, *Sanda*) | **Kale** : mai–mi-juin (rep. juil.) · **Bruxelles** (cycle 150–180 j) : **mars–avril (rep. mai–juin)** | −15 °C | −18 °C | Nov. → mars |
 | **Mâche** (*Coquille de Louviers*, *Verte de Cambrai*) | 15 août – 25 sept. | −15 °C | −20 °C | Nov. → mars |
 | **Épinard d'hiver** (*Géant d'Hiver*, *Monstrueux de Viroflay*) | 20 août – 20 sept. | −12 °C | −16 °C | Nov. → avril |
 | **Claytone de Cuba** (*Pourpier d'hiver*) | 1ᵉʳ – 25 sept. | −10 °C | −15 °C | Déc. → mars |

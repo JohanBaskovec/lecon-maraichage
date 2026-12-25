@@ -11,7 +11,7 @@ Or, en écologie des sols, les cultures s'échelonnent le long d'un **gradient q
 
 | Groupe végétal | Gradient F:B recherché | Forme d'azote utilisée | Comment orienter votre sol vers cet équilibre |
 | --- | --- | --- | --- |
-| **Choux (Brassicacées), épinards, betteraves, radis** *(plantes pionnières)* | **Tendance plutôt bactérienne** *(sol jeune/minéralisant)* | Surtout nitrates (NO₃⁻) | Compost mûr criblé, engrais verts jeunes broyés (trèfle, vesce, moutarde), tontes préfanées. *(NB : les Brassicacées et Chénopodiacées ne forment pas de mycorhizes !)* |
+| **Choux (Brassicacées), épinards, betteraves, radis** *(plantes pionnières)* | **Tendance plutôt bactérienne** *(sol jeune/minéralisant)* | Surtout nitrates (NO₃⁻) | Compost mûr criblé, engrais verts jeunes broyés (trèfle, vesce, moutarde), tontes préfanées. *(NB : les Brassicacées et les Amaranthacées — ex-Chénopodiacées : épinard, betterave, blette, classification APG IV — ne forment pas de mycorhizes !)* |
 | **Tomates, courges, haricots, carottes, poireaux, laitues** *(cœur du potager)* | **Équilibre mixte bactéries / champignons** | Mix nitrates (NO₃⁻) + ammonium (NH₄⁺) | **Non-retournement du sol** (la charrue broie les filaments fongiques !), compost mûr de feuilles/broyat + paillis de foin ou paille. |
 | **Fraisiers, framboisiers, cassis, asperges, arbres fruitiers** *(vivaces & lisière)* | **Tendance nettement plus fongique** *(litière ligneuse)* | **Nitrates (NO₃⁻) et ammonium (NH₄⁺)** *(un excès d'NH₄⁺ seul est même toxique pour les fraisiers ! Seules les Éricacées très acidophiles comme la myrtille, à pH 4,5–5, préfèrent nettement l'NH₄⁺)* | **BRF** (bois raméal fragmenté), copeaux de feuillus, feuilles mortes d'automne, zéro travail mécanique ! |
 
@@ -55,10 +55,10 @@ Inventé par des chercheurs en agroécologie pour rendre visible l'activité inv
 
 ### B. Le test d'infiltration au cylindre (capacité à boire un orage)
 Enfoncez de 5 cm dans le sol une boîte de conserve ouverte des deux côtés (diamètre ≈ 10 cm, section ≈ 78 cm²). Versez doucement **200 mL d'eau** (ce qui correspond à un gros orage de **25 mm** !) en protégeant la terre d'un petit morceau de feuille pour ne pas la battre, et chronométrez le temps de disparition complète de l'eau :
-- **< 2 minutes** : porosité de rêve (votre sol absorbe les plus violents orages sans jamais ruisseler !).
-- **2 à 10 minutes** : correct, à améliorer par du paillage permanent.
-- **10 à 20 minutes** : infiltration lente — sol en cours de tassement à décompacter en douceur à la grelinette et pailler.
-- **> 20 minutes** (ou eau qui stagne) : **croûte de battance ou semelle compactée** — faites immédiatement un test VESS pour identifier la couche bloquée !
+- **< 5 minutes** *(> 300 mm/h)* : **porosité exceptionnelle** (sol sableux ou très macroporeux qui absorbe les plus violents orages sans jamais ruisseler).
+- **5 à 20 minutes** *(75–300 mm/h)* : **très bonne infiltration** (sol maraîcher vivant bien structuré).
+- **20 à 45 minutes** *(33–75 mm/h)* : **infiltration modérée** (normale en sol argilo-limoneux frais, à entretenir par paillage permanent et apports humiques).
+- **> 60 minutes** *(< 25 mm/h ou eau stagnante)* : **infiltration lente** — risque de **croûte de battance ou de semelle compactée** → faites immédiatement un test VESS pour identifier la couche bloquée !
 
 ## 4. Le test de stabilité structurale dans un verre d'eau (effet glomaline !)
 

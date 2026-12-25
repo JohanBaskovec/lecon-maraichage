@@ -5,7 +5,7 @@ Comment cultiver un grand potager nourricier ou une parcelle isolée **sans comp
 Beaucoup de jardiniers hors-réseau commettent une erreur coûteuse : acheter de lourdes batteries lithium ou plomb pour alimenter une grosse pompe 230 V dès qu'ils ouvrent le robinet. Les batteries coûtent cher, craignent le gel hivernal et doivent être remplacées tous les 4 à 7 ans !
 
 ### La solution géniale sans batterie : stocker l'énergie sous forme d'eau en hauteur !
-1. **Un petit panneau photovoltaïque (50 à 150 Wc)** relié via un simple module régulateur/MPPT à une **pompe solaire 12 V ou 24 V à membrane** (auto-amorçante, faible intensité) munie d'un **interrupteur à flotteur** dans la cuve haute et d'une sécurité manque d'eau dans la citerne basse.
+1. **Un petit panneau photovoltaïque (50 à 150 Wc)** relié via un **contrôleur de pompage solaire dédié (*MPPT pompe* ou *Linear Current Booster / LCB*)** — et **non** un régulateur de charge de batterie classique, inutilisable sans batterie ! — à une **pompe solaire 12 V ou 24 V à membrane** (auto-amorçante, faible intensité) munie d'un **interrupteur à flotteur** dans la cuve haute et d'une sécurité manque d'eau dans la citerne basse.
 2. **Dès que le soleil brille**, la pompe monte gratuitement l'eau de pluie de votre citerne enterrée (ou mare/forage déclaré) vers une **cuve tampon surélevée** (un « mini château d'eau » d'1 m³ posé sur une solide charpente bois ou en haut de la pente du terrain). **Une fois pleine, le flotteur coupe la pompe tout seul !**
 3. **L'irrigation par gravité pure (0 watt !)** : rappel de physique essentiel (voir [Bases de physique-chimie](/bases-sciences)) — **10 mètres de hauteur d'eau = 1 bar de pression**, donc une cuve surélevée à seulement **2 mètres** au-dessus des planches délivre **0,2 bar** (et à 3 m : **0,3 bar**).
    - **Attention au choix du tuyau !** Un goutte-à-goutte classique autorégulant demande 1 bar minimum (il ne coule presque pas à 0,2 bar !). Utilisez impérativement des **gaines basse pression / gravitaires** (type *T-Tape* basse pression fonctionnant dès 0,2–0,4 bar, ou goutteurs gravitaires à gros passage + tuyau principal de **gros diamètre Ø 25–32 mm** pour éviter les pertes de charge par frottement) !
@@ -22,7 +22,7 @@ Laver 30 kg de légumes racines et de salades consomme 80 à 150 litres d'eau pa
    - **Roseau commun** (*Phragmites australis*) ou **massette** (*Typha*),
    - **Iris des marais jaune** (*Iris pseudacorus*),
    - **Menthe aquatique** (*Mentha aquatica*) et **salicaire** (*Lythrum salicaria*).
-3. **Sortie vers une mare de biodiversité ou une noue fruitière** : l'eau ressort limpide, oxygénée et riche en nutriments doux — idéale pour arroser haies, verger ou alimenter une mare à grenouilles ! *(Note réglementaire : pour les eaux usées domestiques de maison — cuisine/douche/WC — une filière agréée SPANC est obligatoire ; la mini-phytoépuration décrite ici concerne uniquement l'eau claire de rinçage de légumes sans savon ni produit chimique !)*
+3. **Sortie vers une noue fruitière ou des haies** : en sortie d'un filtre horizontal sous-gravier, l'eau ressort **clarifiée** (peu oxygénée, sauf si on l'aère via une cascade) et **riche en nutriments** — idéale pour irriguer **une noue fruitière ou des haies**, mais **à ne pas rejeter directement dans une mare stagnante à grenouilles** (risque d'eutrophisation et de prolifération d'algues !). *(Note réglementaire : pour les eaux usées domestiques de maison — cuisine/douche/WC — une filière agréée SPANC est obligatoire ; la mini-phytoépuration décrite ici concerne uniquement l'eau claire de rinçage de légumes sans savon ni produit chimique !)*
 
 {{figure:pompage-solaire-phytopurification.webp|Planche 1 — Boucle d'eau autonome au jardin : citerne enterrée, panneau solaire alimentant une pompe 12 V vers un réservoir bois surélevé, table de lavage s'écoulant vers un bassin filtrant planté d'iris jaunes, roseaux et menthe aquatique avant de rejoindre la mare.|Illustration aquarelle d'une boucle d'eau hors-réseau avec pompage solaire, château d'eau et bassin de phytoépuration}}
 
@@ -40,7 +40,7 @@ Le maraîchage bio moderne utilise souvent beaucoup de plastiques : bâches de s
 
 ## 4. Résumé opérationnel : l'autonomie pas à pas
 1. **Stocker l'eau en hauteur**, pas dans des batteries : panneau solaire + pompe 12 V + cuve tampon à ≥ 2 m + goutte-à-goutte basse pression.
-2. **Boucler le cycle de l'eau de lavage** : décantation de la terre → bassin de graviers planté d'iris & roseaux → arrosage des arbres/mare.
+2. **Boucler le cycle de l'eau de lavage** : décantation de la terre → bassin de graviers planté d'iris & roseaux → arrosage des haies et d'une noue fruitière (pas directement dans une mare stagnante).
 3. **Zéro plastique jetable au contact du sol** : sisal/chanvre + mottes pressées + paillis vivants ; faire durer 10 ans ses filets et bâches épaisses en les protégeant des UV !
 
 {{widget:atelier-hors-reseau|Atelier autonomie : pompage solaire, phytoépuration et sortie du plastique}}

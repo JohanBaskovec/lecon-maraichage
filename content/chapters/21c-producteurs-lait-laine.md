@@ -24,7 +24,7 @@ Si vous ne voulez pas l'astreinte quotidienne de la traite, les **moutons rustiq
 
 - **La tonte annuelle (mai-juin)** : elle est **indispensable pour le bien-être animal** (coups de chaleur estivaux et risque mortel de myiases — larves de mouches sous une toison souillée). Faites appel à un tondeur professionnel (5 à 10 €/brebis, ou formation) : une brebis produit **1,5 à 4 kg de laine brute par an**.
 - **Trois débouchés concrets pour la laine brute** :
-  1. **Paillage horticole au potager** (le plus simple !) : posée brute en collerette autour des jeunes fruitiers, tomates ou courges, elle retient l'eau, bloque les adventices, décourage les limaces et libère 10–12 % d'azote lent ([Ch. 21.1](/cours/fumiers-et-amendements-animaux)).
+  1. **Paillage horticole au potager** (le plus simple !) : posée brute en collerette autour des jeunes fruitiers, tomates ou courges, elle retient l'eau, bloque les adventices, décourage les limaces et contient 9–12 % d'azote libéré lentement ([Ch. 21.1](/cours/fumiers-et-amendements-animaux)).
   2. **Feutrage artisanal ou isolation low-tech** (après lavage à l'eau chaude + savon doux sans agiter brutalement pour éviter le feutrage prématuré).
   3. **Filage et tricot** (races à fibre fine : Mérinos, Île-de-France, ou alpaga / lapin angora — travail long de triage, lavage, cardage et filage).
 
@@ -41,7 +41,7 @@ La solution biologique s'appelle le **pâturage tournant dynamique** :
 4. **Protégez impérativement chaque jeune arbre fruitier** avec un corset grillagé rigide solidement tuteuré à 3 piquets (surtout avec des chèvres !).
 
 :::attention Jamais seul, jamais sans clôture ni foin d'hiver !
-Chèvres, brebis et vaches sont des **espèces strictement grégaires** : garder un animal isolé génère stress chronique, bêlements incessants et baisse d'immunité (comptez toujours **au minimum 2 à 3 individus**). Par ailleurs, même sur un grand terrain, l'herbe ne pousse presque plus de novembre à mars : prévoyez un **stock de foin sec à l'abri** (environ 1,5 à 2 kg/jour/chèvre ou brebis, soit ~300–400 kg de foin par hiver et par bête) ainsi qu'une **pierre à sel minérale** et de l'eau propre hors gel.
+Chèvres, brebis et vaches sont des **espèces strictement grégaires** : garder un animal isolé génère stress chronique, bêlements incessants et baisse d'immunité (comptez toujours **au minimum 2 à 3 individus**). Par ailleurs, même sur un grand terrain, l'herbe ne pousse presque plus de novembre à mars : prévoyez un **stock de foin sec à l'abri** (environ 1,5 à 2 kg/jour/chèvre ou brebis, soit ~300–400 kg de foin par hiver et par bête), de l'eau propre hors gel et une **pierre à sel minérale adaptée**. **⚠️ Toxicité mortelle du cuivre chez le mouton :** les ovins sont extrêmement sensibles à l'intoxication au cuivre — les moutons (ainsi que tout troupeau mixte moutons + chèvres) doivent recevoir **exclusivement un bloc minéral « spécial ovins » sans cuivre**, **JAMAIS** de pierre à lécher pour bovins, chèvres ou chevaux !
 :::
 
 ## Atelier pratique : simulateur ruminants, lait, laine & autonomie en herbe (UGB)
