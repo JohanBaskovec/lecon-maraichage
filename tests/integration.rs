@@ -685,6 +685,27 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(crops_html.contains("/static/img/legume-patate-douce.webp?v="));
     assert!(crops_html.contains("data-climate-select=\"mediterraneen\""));
 
+    // Fruits directory (/fruits) with 40 species, Delachaux watercolor portraits & guild links
+    let res = app
+        .clone()
+        .oneshot(Request::get("/fruits").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let fruits_html = body_text(res).await;
+    assert!(fruits_html.contains("id=\"fruits-root\""));
+    assert!(fruits_html.contains("id=\"fruit-pommier\""));
+    assert!(fruits_html.contains("/static/img/fruit-pommier.webp?v="));
+    assert!(fruits_html.contains("id=\"fruit-figuier\""));
+    assert!(fruits_html.contains("/static/img/fruit-figuier.webp?v="));
+    assert!(fruits_html.contains("id=\"fruit-citronnier\""));
+    assert!(fruits_html.contains("id=\"fruit-asiminier\""));
+    assert!(fruits_html.contains("id=\"fruit-chataignier\""));
+    assert!(fruits_html.contains("href=\"#fruit-poirier\""));
+    assert!(fruits_html.contains("id=\"fruits-data\""));
+    assert!(fruits_html.contains("data-fruit-climate=\"mediterraneen\""));
+    assert!(!fruits_html.contains("onclick="));
+
     // Animals directory (/animaux) with 24 species, Delachaux watercolor portraits & cohabitation links
     let res = app
         .clone()
@@ -781,6 +802,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(sm_xml.contains("/bases-sciences"));
     assert!(sm_xml.contains("/examen"));
     assert!(sm_xml.contains("/legumes"));
+    assert!(sm_xml.contains("/fruits"));
     assert!(sm_xml.contains("/animaux"));
     assert!(sm_xml.contains("/diagnostic"));
 
@@ -800,6 +822,10 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(
         search_arr.iter().any(|x| x["kind"] == "diagnostic"),
         "search index should contain diagnostic entries"
+    );
+    assert!(
+        search_arr.iter().any(|x| x["kind"] == "fruit"),
+        "search index should contain fruit entries"
     );
     assert!(
         search_arr.iter().any(|x| x["kind"] == "animal"),
@@ -1057,6 +1083,46 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
+    // Every fruit entry (40 total) has valid portrait, plant/harvest months, rootstock, soil, and guild reasons
+    assert_eq!(catalog.fruits.len(), 40, "expected 40 fruits in catalog");
+    for fruit in &catalog.fruits {
+        assert!(
+            !fruit.image_url.is_empty(),
+            "missing portrait on fruit '{}'",
+            fruit.slug
+        );
+        assert!(
+            !fruit.plant_months.is_empty(),
+            "missing plant_months on fruit '{}'",
+            fruit.slug
+        );
+        assert!(
+            !fruit.harvest_months.is_empty(),
+            "missing harvest_months on fruit '{}'",
+            fruit.slug
+        );
+        assert!(
+            !fruit.rootstock_form.trim().is_empty(),
+            "missing rootstock_form on fruit '{}'",
+            fruit.slug
+        );
+        assert!(
+            !fruit.soil_need.trim().is_empty(),
+            "missing soil_need on fruit '{}'",
+            fruit.slug
+        );
+        assert!(
+            !fruit.companions_reason.trim().is_empty(),
+            "missing companions_reason on fruit '{}'",
+            fruit.slug
+        );
+        assert!(
+            !fruit.avoid_reason.trim().is_empty(),
+            "missing avoid_reason on fruit '{}'",
+            fruit.slug
+        );
+    }
+
     // Every animal entry (24 total) has valid portrait, active months, regulation, and resolved cohabitation links
     assert_eq!(catalog.animals.len(), 24, "expected 24 animals in catalog");
     for animal in &catalog.animals {
@@ -1087,9 +1153,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (429 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (466 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 429, "expected 429 botanical WebP plates");
+    assert_eq!(all_webps.len(), 466, "expected 466 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

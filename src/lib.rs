@@ -202,6 +202,7 @@ pub fn build_router(state: AppState) -> Router {
         .route("/ce-mois", get(routes::pages::agenda))
         .route("/glossaire", get(routes::pages::glossary))
         .route("/legumes", get(routes::pages::crops))
+        .route("/fruits", get(routes::pages::fruits))
         .route("/animaux", get(routes::pages::animals))
         .route("/diagnostic", get(routes::pages::diagnostic))
         .route("/fiches", get(routes::pages::sheets))

@@ -172,6 +172,71 @@ pub struct CropEntry {
 }
 
 #[derive(Debug, Clone, Deserialize)]
+struct FruitsManifest {
+    pub fruits: Vec<FruitEntry>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct FruitEntry {
+    pub slug: String,
+    pub name: String,
+    pub latin_name: String,
+    pub family: String,
+    pub category: String,
+    pub category_label: String,
+    pub pollination: String,
+    pub pollination_label: String,
+    pub difficulty: String,
+    pub scale: String,
+    pub scale_label: String,
+    pub hardiness_min: i32,
+    pub hardiness_label: String,
+    pub soil_ph: String,
+    pub soil_need: String,
+    #[serde(default)]
+    pub image: String,
+    #[serde(default)]
+    pub image_url: String,
+    pub plant_months: Vec<u8>,
+    #[serde(default)]
+    pub prune_months: Vec<u8>,
+    pub harvest_months: Vec<u8>,
+    pub summary: String,
+    pub rootstock_form: String,
+    pub spacing: String,
+    pub sun_hours: String,
+    pub water_need: String,
+    pub fruiting_delay: String,
+    pub yield_estimate: String,
+    pub key_gesture: String,
+    pub main_issue: String,
+    pub harvest_tip: String,
+    pub storage_tip: String,
+    pub companions: Vec<String>,
+    #[serde(default)]
+    pub companions_reason: String,
+    pub avoid: Vec<String>,
+    #[serde(default)]
+    pub avoid_reason: String,
+    pub chapter_slug: String,
+    pub chapter_number: String,
+    #[serde(skip)]
+    pub companion_links: Vec<CropLink>,
+    #[serde(skip)]
+    pub key_gesture_html: String,
+    #[serde(skip)]
+    pub main_issue_html: String,
+    #[serde(skip)]
+    pub harvest_tip_html: String,
+    #[serde(skip)]
+    pub storage_tip_html: String,
+    #[serde(skip)]
+    pub companions_reason_html: String,
+    #[serde(skip)]
+    pub avoid_reason_html: String,
+}
+
+#[derive(Debug, Clone, Deserialize)]
 struct AnimalsManifest {
     pub animals: Vec<AnimalEntry>,
 }
@@ -470,6 +535,7 @@ pub struct CourseCatalog {
     pub referenced_images: HashSet<String>,
     pub glossary: Vec<GlossaryEntry>,
     pub crops: Vec<CropEntry>,
+    pub fruits: Vec<FruitEntry>,
     pub animals: Vec<AnimalEntry>,
     pub climates: Vec<ClimateZone>,
     pub diagnostics_categories: Vec<DiagnosticCategory>,
@@ -480,6 +546,7 @@ pub struct CourseCatalog {
     pub revision_bank_json: String,
     pub search_index_json: String,
     pub crops_json: String,
+    pub fruits_json: String,
     pub animals_json: String,
     pub climates_json: String,
     pub calendar_json: String,
@@ -517,6 +584,14 @@ impl CourseCatalog {
             .map_err(|e| format!("Erreur de parsing dans content/crops.toml: {e}"))?;
         let climates = crops_manifest.climates;
         let mut crops = crops_manifest.crops;
+
+        let raw_fruits = CONTENT_DIR
+            .get_file("fruits.toml")
+            .and_then(|f| f.contents_utf8())
+            .ok_or("content/fruits.toml introuvable")?;
+        let fruits_manifest: FruitsManifest = toml::from_str(raw_fruits)
+            .map_err(|e| format!("Erreur de parsing dans content/fruits.toml: {e}"))?;
+        let mut fruits = fruits_manifest.fruits;
 
         let raw_animals = CONTENT_DIR
             .get_file("animals.toml")
@@ -861,6 +936,58 @@ impl CourseCatalog {
                 annotate_inline_glossary(&escape_html(&c.avoid_reason), &c.chapter_slug, &glossary);
         }
 
+        let mut seen_fruit_slugs = HashSet::new();
+        for f in &mut fruits {
+            if !seen_fruit_slugs.insert(f.slug.clone()) {
+                return Err(format!("Slug de fruit dupliqué : {}", f.slug));
+            }
+            if !valid_chapters.contains(&f.chapter_slug) {
+                return Err(format!(
+                    "Fiche fruit '{}' pointe vers un chapitre invalide : {}",
+                    f.name, f.chapter_slug
+                ));
+            }
+            if !f.image.is_empty() {
+                let img_path = format!("img/{}", f.image);
+                if !asset_exists(&img_path) {
+                    return Err(format!(
+                        "Illustration introuvable pour le fruit '{}' : static/{img_path}",
+                        f.name
+                    ));
+                }
+                f.image_url = asset_url(&img_path);
+                referenced_images.insert(f.image.clone());
+            }
+        }
+
+        for f in &mut fruits {
+            f.companion_links = f
+                .companions
+                .iter()
+                .map(|label| CropLink {
+                    label: label.clone(),
+                    slug: resolve_fruit_slug(label, &seen_fruit_slugs)
+                        .filter(|s| s != &f.slug)
+                        .unwrap_or_default(),
+                })
+                .collect();
+            f.key_gesture_html =
+                annotate_inline_glossary(&escape_html(&f.key_gesture), &f.chapter_slug, &glossary);
+            f.main_issue_html =
+                annotate_inline_glossary(&escape_html(&f.main_issue), &f.chapter_slug, &glossary);
+            f.harvest_tip_html =
+                annotate_inline_glossary(&escape_html(&f.harvest_tip), &f.chapter_slug, &glossary);
+            f.storage_tip_html =
+                annotate_inline_glossary(&escape_html(&f.storage_tip), &f.chapter_slug, &glossary);
+            f.companions_reason_html = annotate_inline_glossary(
+                &escape_html(&f.companions_reason),
+                &f.chapter_slug,
+                &glossary,
+            );
+            f.avoid_reason_html =
+                annotate_inline_glossary(&escape_html(&f.avoid_reason), &f.chapter_slug, &glossary);
+        }
+
         let mut seen_animal_slugs = HashSet::new();
         for a in &mut animals {
             if !seen_animal_slugs.insert(a.slug.clone()) {
@@ -1144,6 +1271,16 @@ impl CourseCatalog {
                 "keywords": format!("{} {} {} {} {} {}", c.family, c.companions.join(" "), c.companions_reason, c.avoid_reason, c.main_issue, c.storage_tip),
             }));
         }
+        for f in &fruits {
+            search_items.push(serde_json::json!({
+                "kind": "fruit",
+                "badge": format!("Fruit · {}", f.category_label),
+                "title": f.name,
+                "snippet": format!("{} — {}", f.scale_label, f.summary),
+                "url": format!("/fruits#fruit-{}", f.slug),
+                "keywords": format!("{} {} {} {} {} {} {} {}", f.latin_name, f.family, f.category_label, f.pollination_label, f.hardiness_label, f.rootstock_form, f.main_issue, f.storage_tip),
+            }));
+        }
         for a in &animals {
             search_items.push(serde_json::json!({
                 "kind": "animal",
@@ -1241,6 +1378,7 @@ impl CourseCatalog {
             "/ce-mois".into(),
             "/ateliers".into(),
             "/legumes".into(),
+            "/fruits".into(),
             "/animaux".into(),
             "/diagnostic".into(),
             "/glossaire".into(),
@@ -1259,6 +1397,7 @@ impl CourseCatalog {
             asset_url("js/widget-common.js"),
             asset_url("js/page-ateliers.js"),
             asset_url("js/page-crops.js"),
+            asset_url("js/page-fruits.js"),
             asset_url("js/page-animals.js"),
             asset_url("js/page-diagnostic.js"),
             asset_url("js/page-sheets.js"),
@@ -1286,6 +1425,8 @@ impl CourseCatalog {
             serde_json::to_string(&search_items).unwrap_or_else(|_| "[]".into());
         let crops_json =
             escape_json_for_script(&serde_json::to_string(&crops).unwrap_or_else(|_| "[]".into()));
+        let fruits_json =
+            escape_json_for_script(&serde_json::to_string(&fruits).unwrap_or_else(|_| "[]".into()));
         let animals_json = escape_json_for_script(
             &serde_json::to_string(&animals).unwrap_or_else(|_| "[]".into()),
         );
@@ -1310,6 +1451,7 @@ impl CourseCatalog {
             referenced_images,
             glossary,
             crops,
+            fruits,
             animals,
             climates,
             diagnostics_categories,
@@ -1320,6 +1462,7 @@ impl CourseCatalog {
             revision_bank_json,
             search_index_json,
             crops_json,
+            fruits_json,
             animals_json,
             climates_json,
             calendar_json,
@@ -1966,6 +2109,60 @@ fn resolve_crop_slug(label: &str, valid_slugs: &HashSet<String>) -> Option<Strin
         "courgettes" => "courgette",
         "concombres" => "concombre",
         "aubergines" => "aubergine",
+        _ => "",
+    };
+    if !mapped.is_empty() && valid_slugs.contains(mapped) {
+        return Some(mapped.to_string());
+    }
+    None
+}
+
+fn resolve_fruit_slug(label: &str, valid_slugs: &HashSet<String>) -> Option<String> {
+    let key = slugify(label);
+    if valid_slugs.contains(&key) {
+        return Some(key);
+    }
+    let mapped = match key.as_str() {
+        "fraise" | "fraises" | "fraisier" => "fraisier",
+        "framboise" | "framboises" | "framboisier" => "framboisier",
+        "cassis" | "groseillier" | "cassis-groseillier-a-grappes" => "cassis-groseillier",
+        "groseillier-a-maquereau" => "groseillier-maquereau",
+        "casseille-josta" | "josta" => "casseille",
+        "murier-sans-epines" | "mure-sans-epines" => "mure-sans-epines",
+        "myrtillier-arbustif-corymbe" | "myrtillier-arbustif" | "myrtille" => "myrtillier",
+        "baie-de-mai-camerisier" | "camerisier" | "haskap" => "baie-de-mai",
+        "amelanchier" => "amelanchier",
+        "sureau-noir-fruitier" | "sureau" => "sureau-noir",
+        "argousier" => "argousier",
+        "aronia-noir" | "aronia" => "aronia",
+        "baie-de-goji" | "goji" => "goji",
+        "vigne-raisin-de-table" | "raisin" | "vigne" => "vigne",
+        "kiwi" | "kiwai" | "kiwi-kiwai" => "kiwi-kiwai",
+        "passiflore-comestible-fruit-de-la-passion" | "fruit-de-la-passion" => "passiflore",
+        "pommier" | "pomme" => "pommier",
+        "poirier" | "poire" => "poirier",
+        "cognassier" | "coing" => "cognassier",
+        "neflier-commun" | "neflier" => "neflier",
+        "nashi-poire-asiatique" | "nashi" => "nashi",
+        "cerisier-bigarreau-griottier" | "cerisier" => "cerisier",
+        "prunier-mirabelle-quetsche-reine-claude" | "prunier" => "prunier",
+        "pecher-brugnonier" | "pecher" => "pecher",
+        "abricotier" => "abricotier",
+        "figuier" => "figuier",
+        "plaqueminier-kaki" | "kaki" => "plaqueminier-kaki",
+        "grenadier" => "grenadier",
+        "asiminier-paw-paw" | "asiminier" | "paw-paw" => "asiminier",
+        "feijoa-goyavier-du-bresil" | "feijoa" => "feijoa",
+        "olivier" => "olivier",
+        "murier-noir-murier-blanc-arbre" | "murier-arbre" => "murier-arbre",
+        "jujubier" | "jujubier-datte-chinoise" => "jujubier",
+        "citronnier-4-saisons-meyer" | "citronnier" => "citronnier",
+        "yuzu-mandarinier-satsuma" | "yuzu" | "mandarinier" => "yuzu-mandarinier",
+        "kumquat" => "kumquat",
+        "noisetier" => "noisetier",
+        "noyer-commun" | "noyer" => "noyer",
+        "chataignier" => "chataignier",
+        "amandier" => "amandier",
         _ => "",
     };
     if !mapped.is_empty() && valid_slugs.contains(mapped) {

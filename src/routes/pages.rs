@@ -2,7 +2,7 @@ use crate::assets::{asset_url, import_map_json};
 use crate::auth::current_user;
 use crate::content::{
     escape_json_for_script, AnimalEntry, ChapterPage, ClimateZone, CropEntry, DiagnosticCase,
-    DiagnosticCategory, GlossaryEntry, MemoSheet, ModuleView, MonthGuide, QuizQuestion,
+    DiagnosticCategory, FruitEntry, GlossaryEntry, MemoSheet, ModuleView, MonthGuide, QuizQuestion,
 };
 use crate::db::{ChallengeSummary, GardenProfile, User, UserProgress};
 use crate::AppState;
@@ -26,6 +26,7 @@ pub struct AssetLinks {
     pub app_js: String,
     pub quiz_js: String,
     pub page_crops_js: String,
+    pub page_fruits_js: String,
     pub page_animals_js: String,
     pub page_diagnostic_js: String,
     pub page_sheets_js: String,
@@ -47,6 +48,7 @@ impl AssetLinks {
             app_js: asset_url("js/app.js"),
             quiz_js: asset_url("js/quiz.js"),
             page_crops_js: asset_url("js/page-crops.js"),
+            page_fruits_js: asset_url("js/page-fruits.js"),
             page_animals_js: asset_url("js/page-animals.js"),
             page_diagnostic_js: asset_url("js/page-diagnostic.js"),
             page_sheets_js: asset_url("js/page-sheets.js"),
@@ -220,6 +222,23 @@ struct CropsTemplate<'a> {
     crops: &'a [CropEntry],
     climates: &'a [ClimateZone],
     crops_json: &'a str,
+    climates_json: &'a str,
+}
+
+#[derive(Template)]
+#[template(path = "fruits.html")]
+struct FruitsTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
+    fruits: &'a [FruitEntry],
+    climates: &'a [ClimateZone],
+    fruits_json: &'a str,
     climates_json: &'a str,
 }
 
@@ -650,6 +669,25 @@ pub async fn crops(State(state): State<AppState>, jar: CookieJar) -> Response {
         crops: &state.catalog.crops,
         climates: &state.catalog.climates,
         crops_json: &state.catalog.crops_json,
+        climates_json: &state.catalog.climates_json,
+    })
+}
+
+pub async fn fruits(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let canonical_url = abs_url(&state.config.site_origin, "/fruits");
+    render_template(FruitsTemplate {
+        page_title: "Répertoire des fruits & du verger — L'Atelier du Sol Vivant",
+        meta_description: "Quarante fiches arboricoles et fruitières illustrées : petits fruits, lianes, arbres à pépins, noyaux, méditerranéens, agrumes et fruits à coque.",
+        canonical_url,
+        og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "fruits",
+        user,
+        fruits: &state.catalog.fruits,
+        climates: &state.catalog.climates,
+        fruits_json: &state.catalog.fruits_json,
         climates_json: &state.catalog.climates_json,
     })
 }
@@ -1123,6 +1161,7 @@ pub async fn sitemap_xml(State(state): State<AppState>) -> Response {
         ("/ateliers", "0.9"),
         ("/ce-mois", "0.9"),
         ("/legumes", "0.9"),
+        ("/fruits", "0.9"),
         ("/animaux", "0.9"),
         ("/diagnostic", "0.9"),
         ("/bases-sciences", "0.85"),

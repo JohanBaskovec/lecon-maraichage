@@ -57,11 +57,12 @@
       <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
         <a href="/" {% if active_nav == "accueil" %}aria-current="page"{% endif %}>Programme</a>
 
-        <details class="nav-dropdown {% if active_nav == "agenda" || active_nav == "legumes" || active_nav == "animaux" || active_nav == "diagnostic" || active_nav == "gestes" %}is-active-group{% endif %}">
+        <details class="nav-dropdown {% if active_nav == "agenda" || active_nav == "legumes" || active_nav == "fruits" || active_nav == "animaux" || active_nav == "diagnostic" || active_nav == "gestes" %}is-active-group{% endif %}">
           <summary>Terrain</summary>
           <div class="nav-dropdown-menu">
             <a href="/ce-mois" {% if active_nav == "agenda" %}aria-current="page"{% endif %}>Ce mois-ci au potager</a>
             <a href="/legumes" {% if active_nav == "legumes" %}aria-current="page"{% endif %}>Répertoire des 48 légumes</a>
+            <a href="/fruits" {% if active_nav == "fruits" %}aria-current="page"{% endif %}>Répertoire des 40 fruits</a>
             <a href="/animaux" {% if active_nav == "animaux" %}aria-current="page"{% endif %}>Répertoire des 24 animaux</a>
             <a href="/diagnostic" {% if active_nav == "diagnostic" %}aria-current="page"{% endif %}>SOS Diagnostic terrain</a>
             <a href="/premiers-gestes" {% if active_nav == "gestes" %}aria-current="page"{% endif %}>Premiers gestes &amp; Jour 1</a>
@@ -130,6 +131,7 @@
         <a href="/bases-sciences">Bases physique-chimie</a>
         <a href="/ce-mois">Ce mois-ci au potager</a>
         <a href="/legumes">Répertoire des légumes</a>
+        <a href="/fruits">Répertoire des fruits</a>
         <a href="/animaux">Répertoire des animaux</a>
         <a href="/diagnostic">SOS Diagnostic terrain</a>
         <a href="/glossaire">Glossaire scientifique</a>

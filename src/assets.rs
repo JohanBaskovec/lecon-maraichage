@@ -427,6 +427,7 @@ pub async fn serve_sw() -> Response {
         "/fiches".into(),
         "/glossaire".into(),
         "/legumes".into(),
+        "/fruits".into(),
         "/animaux".into(),
         "/diagnostic".into(),
         "/bases-sciences".into(),

@@ -77,7 +77,7 @@ export function initGlobalSearch() {
     <div class="search-dialog">
       <div class="search-input-row">
         <span class="search-icon" aria-hidden="true">⌕</span>
-        <input type="search" id="global-search-input" class="global-search-input" placeholder="Rechercher un chapitre, un légume, un animal, un diagnostic (ex. fraise, poule, mildiou, pH…)" autocomplete="off">
+        <input type="search" id="global-search-input" class="global-search-input" placeholder="Rechercher un chapitre, un légume, un fruit, un animal, un diagnostic (ex. figuier, poule, mildiou, pH…)" autocomplete="off">
         <button type="button" class="search-close-btn" id="close-search-btn" aria-label="Fermer la recherche">Échap</button>
       </div>
       <div class="search-results" id="global-search-results" role="listbox" aria-label="Résultats de recherche"></div>
@@ -243,7 +243,7 @@ export function initGlobalSearch() {
 /* ---------- 3. Inline Glossary Tooltips inside Chapters ---------- */
 
 export function initInlineGlossaryTooltips() {
-  const prose = document.querySelector(".chapter-article .prose, .science-page, .crops-page, .animals-page, .diagnostic-page");
+  const prose = document.querySelector(".chapter-article .prose, .science-page, .crops-page, .fruits-page, .animals-page, .diagnostic-page");
   if (!prose) return;
 
   const popover = document.createElement("div");

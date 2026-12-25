@@ -3566,6 +3566,110 @@ html[data-theme="dark"] .bac-crop-art img {
   color: var(--ochre-deep);
 }
 
+/* ---------- Fruits Directory (/fruits) ---------- */
+
+.fruit-poll-pill {
+  display: inline-block;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.fruit-poll-pill.is-autofertile {
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+  border: 1px solid var(--forest-border);
+}
+
+.fruit-poll-pill.is-partiel {
+  background: var(--ochre-tint);
+  color: var(--ochre-deep);
+  border: 1px solid var(--ochre-border);
+}
+
+.fruit-poll-pill.is-croisee {
+  background: var(--terracotta-tint);
+  color: var(--terracotta-deep);
+  border: 1px solid var(--terracotta-border);
+}
+
+.cal-dot.is-prune {
+  background: var(--ochre);
+}
+
+.fruit-guide-selects {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 820px) {
+  .fruit-guide-selects {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fruit-coverage-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+}
+
+.fruit-cov-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.fruit-cov-months {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 0.25rem;
+}
+
+.fruit-cov-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.12rem;
+  padding: 0.28rem 0.15rem;
+  border-radius: 6px;
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+.fruit-cov-cell em {
+  font-style: normal;
+  font-weight: 600;
+}
+
+.fruit-cov-cell strong {
+  font-size: 0.78rem;
+}
+
+.fruit-cov-cell.is-covered {
+  background: var(--forest-tint);
+  border-color: var(--forest-border);
+  color: var(--forest-deep);
+}
+
+.fruit-card.is-hash-highlight {
+  box-shadow: 0 0 0 3px var(--forest-border), var(--shadow-hover);
+  border-color: var(--forest);
+}
+
+.search-kind-badge.kind-fruit {
+  background: var(--terracotta-tint);
+  color: var(--terracotta-deep);
+}
+
+
 
 
 

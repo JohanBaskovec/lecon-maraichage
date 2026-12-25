@@ -1,0 +1,224 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section crops-page fruits-page" id="fruits-root">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">Fiches arboricoles &amp; petits fruits • Du balcon au verger-potager</p>
+      <h1>Répertoire des {{ fruits.len() }} fruits &amp; arbres fruitiers</h1>
+      <p class="section-desc">
+        Petits fruits, lianes, arbres à pépins, noyaux, méditerranéens, agrumes et fruits à coque : porte-greffes, pollinisation, rusticité, pH du sol, calendrier de plantation, taille et récolte adaptés à votre climat, illustrés à l'aquarelle.
+      </p>
+    </header>
+
+    <div class="climate-banner" id="fruits-climate-bar">
+      <div class="climate-banner-head">
+        <div>
+          <p class="climate-kicker">Adapter à votre région</p>
+          <strong id="fruits-climate-title">Climat tempéré de plaine (référence)</strong>
+        </div>
+        <div class="choice-pills" role="group" aria-label="Choisir votre zone climatique">
+          {% for cl in climates %}
+          <button type="button" class="pill-btn {% if cl.id == "tempere" %}is-active{% endif %}" aria-pressed="{% if cl.id == "tempere" %}true{% else %}false{% endif %}" data-fruit-climate="{{ cl.id }}">{{ cl.short_label }}</button>
+          {% endfor %}
+        </div>
+      </div>
+      <p class="climate-banner-text" id="fruits-climate-desc">
+        Climat de référence du cours : gelées possibles jusqu'à mi-mai, étés chauds à orageux, automnes progressifs.
+      </p>
+    </div>
+
+    <section class="companion-matrix-card" id="fruit-guide-card" aria-labelledby="fruit-guide-title">
+      <div class="companion-matrix-head">
+        <div>
+          <p class="climate-kicker">Aide au choix • Récolter des fruits presque toute l'année</p>
+          <h2 id="fruit-guide-title">Quels fruitiers choisir selon mon espace, mon sol et mon climat ?</h2>
+          <p class="companion-matrix-sub">
+            Croisez votre surface, la nature de votre sol et votre besoin d'autofertilité pour composer un verger cohérent et visualiser l'étalement de vos récoltes sur 12 mois.
+          </p>
+        </div>
+        <div class="choice-pills companion-presets" role="group" aria-label="Exemples de configurations de verger">
+          <button type="button" class="pill-btn" data-fruit-preset="balcon-pot,all,autofertile">Balcon / terrasse en pots</button>
+          <button type="button" class="pill-btn" data-fruit-preset="petit-jardin,all,autofertile">Petit jardin 100 % autofertile</button>
+          <button type="button" class="pill-btn" data-fruit-preset="verger,calcaire,all">Verger sec &amp; sol calcaire</button>
+          <button type="button" class="pill-btn" data-fruit-preset="verger,acide,all">Sol acide / terre de bruyère</button>
+          <button type="button" class="pill-btn" data-fruit-preset="grand-verger,all,all">Grand verger nourricier</button>
+        </div>
+      </div>
+
+      <div class="companion-selects fruit-guide-selects">
+        <label class="lab-field">
+          <span>Mon espace disponible</span>
+          <select id="fruit-guide-scale" class="season-select">
+            <option value="balcon-pot">Balcon, terrasse ou cour en pots</option>
+            <option value="petit-jardin" selected>Petit jardin (forme naine, palissée ou haie)</option>
+            <option value="verger">Jardin-verger (200 à 1 000 m²)</option>
+            <option value="grand-verger">Grand verger / prairie (&gt; 1 000 m²)</option>
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Nature de mon sol / pH</span>
+          <select id="fruit-guide-soil" class="season-select">
+            <option value="all" selected>Tous sols / pas encore testé</option>
+            <option value="neutre">Sol neutre, frais et humifère (pH 6–7,2)</option>
+            <option value="calcaire">Sol calcaire, caillouteux ou sec (pH &gt; 7,2)</option>
+            <option value="acide">Sol acide / siliceux / terre de bruyère (pH &lt; 6)</option>
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Pollinisation souhaitée</span>
+          <select id="fruit-guide-poll" class="season-select">
+            <option value="all" selected>Indifférent (je peux planter des duos)</option>
+            <option value="autofertile">Autofertile uniquement (1 seul sujet suffit)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="companion-output" id="fruit-guide-output" aria-live="polite"></div>
+    </section>
+
+    <div class="crops-toolbar">
+      <label class="glossary-search-wrap">
+        <span class="sr-only">Rechercher un fruit, une famille, un porte-greffe ou une maladie</span>
+        <input type="search" id="fruits-search" class="glossary-search" placeholder="Chercher un fruit, un porte-greffe, une maladie ou un sol (ex. figuier, Poncirus, cloque, calcaire, myrtille, kaki…)" autocomplete="off">
+      </label>
+
+      <div class="crops-filter-row">
+        <div class="choice-pills" role="group" aria-label="Filtrer par catégorie de fruitier">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-fruit-cat="all">Toutes catégories</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-cat="petits-fruits">Petits fruits &amp; baies</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-cat="lianes">Lianes &amp; grimpants</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-cat="pepins">Arbres à pépins</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-cat="noyaux">Arbres à noyaux</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-cat="mediterraneens">Méditerranéens &amp; insolites</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-cat="agrumes">Agrumes</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-cat="coques">Fruits à coque</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par période">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-fruit-period="all">Toute l'année</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-period="now" id="fruit-period-now-btn">À faire ce mois-ci</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-period="harvest-early">Récolte mai–juil.</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-period="harvest-summer">Récolte août–sept.</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-period="harvest-late">Récolte oct.–hiver</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par espace minimum">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-fruit-scale="all">Tous espaces</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-scale="balcon-pot">Balcon / pot</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-scale="petit-jardin">Petit jardin</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-scale="verger">Jardin-verger</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-scale="grand-verger">Grand verger</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par pollinisation et sol">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-fruit-trait="all">Pollinisation &amp; sol : tous</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="autofertile">Autofertile (seul)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="croisee">Pollinisation croisée</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="calcaire">Tolère calcaire / sec</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="acide">Aime sol acide</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="rustique">Très rustique (≤ −20 °C)</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par difficulté">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-fruit-diff="all">Tous niveaux</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-diff="facile">Débutant (facile)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-diff="intermediaire">Intermédiaire</button>
+        </div>
+      </div>
+
+      <p class="glossary-count" id="fruits-count" aria-live="polite">{{ fruits.len() }} fiches affichées</p>
+    </div>
+
+    <div class="crops-grid" id="fruits-grid">
+      {% for f in fruits %}
+      <article
+        class="crop-card fruit-card"
+        id="fruit-{{ f.slug }}"
+        data-fruit-slug="{{ f.slug }}"
+        data-category="{{ f.category }}"
+        data-pollination="{{ f.pollination }}"
+        data-scale="{{ f.scale }}"
+        data-soil="{{ f.soil_ph }}"
+        data-hardiness="{{ f.hardiness_min }}"
+        data-difficulty="{{ f.difficulty }}"
+        data-search="{{ f.name }} {{ f.latin_name }} {{ f.family }} {{ f.category_label }} {{ f.pollination_label }} {{ f.hardiness_label }} {{ f.soil_need }} {{ f.rootstock_form }} {{ f.summary }} {{ f.key_gesture }} {{ f.main_issue }} {{ f.harvest_tip }} {{ f.storage_tip }} {{ f.companions_reason }} {{ f.avoid_reason }}"
+      >
+        {% if !f.image_url.is_empty() %}
+        <div class="crop-card-thumb">
+          <img src="{{ f.image_url }}" alt="Planche botanique aquarelle : {{ f.name }}" loading="lazy" decoding="async">
+        </div>
+        {% endif %}
+        <header class="crop-card-head">
+          <div>
+            <div class="animal-pill-row">
+              <span class="crop-family-pill">{{ f.category_label }}</span>
+              <span class="fruit-poll-pill is-{{ f.pollination }}">{{ f.pollination_label }}</span>
+            </div>
+            <h2>{{ f.name }}</h2>
+            <p class="animal-latin"><em>{{ f.latin_name }}</em> · {{ f.family }}</p>
+          </div>
+          <span class="crop-diff-badge {% if f.difficulty == "facile" %}is-easy{% else if f.difficulty == "intermediaire" %}is-mid{% else %}is-adv{% endif %}">
+            {% if f.difficulty == "facile" %}Facile{% else if f.difficulty == "intermediaire" %}Intermédiaire{% else %}Avancé{% endif %}
+          </span>
+        </header>
+
+        <p class="crop-mode"><strong>Atout au verger :</strong> {{ f.summary }}</p>
+
+        <div class="crop-calendar-strip" data-fruit-cal="{{ f.slug }}" aria-label="Calendrier de plantation, taille et récolte">
+          <div class="crop-cal-legend">
+            <span><i class="cal-dot is-plant"></i> Plantation</span>
+            <span><i class="cal-dot is-prune"></i> Taille</span>
+            <span><i class="cal-dot is-harvest"></i> Récolte</span>
+          </div>
+          <div class="crop-months-bar" data-fruit-months-bar="{{ f.slug }}"></div>
+        </div>
+
+        <dl class="crop-specs">
+          <div><dt>Espace min.</dt><dd>{{ f.scale_label }}</dd></div>
+          <div><dt>Rusticité</dt><dd>{{ f.hardiness_label }}</dd></div>
+          <div><dt>Porte-greffe &amp; forme</dt><dd>{{ f.rootstock_form }}</dd></div>
+          <div><dt>Espacement</dt><dd>{{ f.spacing }}</dd></div>
+          <div><dt>Sol &amp; pH</dt><dd>{{ f.soil_need }}</dd></div>
+          <div><dt>Soleil</dt><dd>{{ f.sun_hours }}</dd></div>
+          <div><dt>Eau</dt><dd>{{ f.water_need }}</dd></div>
+          <div><dt>Mise à fruit</dt><dd>{{ f.fruiting_delay }}</dd></div>
+          <div class="spec-wide"><dt>Rendement adulte estimé</dt><dd>{{ f.yield_estimate }}</dd></div>
+        </dl>
+
+        <div class="crop-notes">
+          <p><strong>Geste clé :</strong> {{ f.key_gesture_html|safe }}</p>
+          <p><strong>Santé &amp; prévention bio :</strong> {{ f.main_issue_html|safe }}</p>
+          <p><strong>Récolte &amp; maturité :</strong> {{ f.harvest_tip_html|safe }}</p>
+          <p><strong>Conservation &amp; cuisine :</strong> {{ f.storage_tip_html|safe }}</p>
+        </div>
+
+        <div class="crop-companions">
+          <div class="comp-ok">
+            <strong>Guilde &amp; voisins :</strong> {% for item in f.companion_links %}{% if !loop.first %}, {% endif %}{% if !item.slug.is_empty() %}<a class="comp-link" href="#fruit-{{ item.slug }}">{{ item.label }}</a>{% else %}{{ item.label }}{% endif %}{% endfor %}
+            {% if !f.companions_reason_html.is_empty() %}<span class="comp-why">{{ f.companions_reason_html|safe }}</span>{% endif %}
+          </div>
+          <div class="comp-no">
+            <strong>À éviter / pièges :</strong> {% for item in f.avoid %}{% if !loop.first %}, {% endif %}{{ item }}{% endfor %}
+            {% if !f.avoid_reason_html.is_empty() %}<span class="comp-why">{{ f.avoid_reason_html|safe }}</span>{% endif %}
+          </div>
+        </div>
+
+        <a class="glossary-link" href="/cours/{{ f.chapter_slug }}">Approfondir au Chapitre {{ f.chapter_number }} →</a>
+      </article>
+      {% endfor %}
+    </div>
+
+    <p class="empty-state" id="fruits-empty" hidden>
+      Aucun fruitier ne correspond à ces filtres. Essayez « Toutes catégories » ou un terme plus court.
+    </p>
+
+    <script type="application/json" id="fruits-data">{{ fruits_json|safe }}</script>
+    <script type="application/json" id="fruits-climates-data">{{ climates_json|safe }}</script>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_fruits_js }}"></script>
+{% endblock %}
