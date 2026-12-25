@@ -34,7 +34,7 @@ kind = "boolean"
 image = "couche-chaude-chassis.webp"
 prompt = "Vrai ou Faux : Sur une couche chaude fraîchement montée, il faut semer immédiatement dès le jour 3 pendant le pic de chaleur (« coup de feu ») pour faire germer les graines plus vite."
 answer = false
-explanation = "Faux ! Pendant le « coup de feu » (jours 3 à 7), la fermentation peut dépasser 55 °C dans le fumier et 30–35 °C dans le terreau, ce qui tue les graines et les jeunes racines. On attend toujours que le terreau redescende sous 22–25 °C."
+explanation = "Faux ! Pendant le « coup de feu » (jours 3 à 7), la décomposition thermophile aérobie peut dépasser 55 °C dans le fumier et 30–35 °C dans le terreau, ce qui tue les graines et les jeunes racines. On attend toujours que le terreau redescende sous 22–25 °C."
 
 [[questions]]
 id = "mot-q4"
@@ -55,8 +55,8 @@ kind = "order"
 prompt = "Remettez dans l'ordre les étapes pour installer et utiliser une couche chaude sous châssis sans brûler vos semis :"
 steps = [
   "Déposer 35–40 cm de fumier frais pailleux humidifié dans le fond du coffre et tasser modérément",
-  "Recouvrir de 15 cm de terreau fin tamisé et fermer le châssis pour lancer la fermentation",
+  "Recouvrir de 15 cm de terreau fin tamisé et fermer le châssis pour lancer la décomposition thermophile aérobie",
   "Surveiller le thermomètre pendant le « coup de feu » et attendre que le terreau redescende sous 22–25 °C",
   "Semer les cultures précoces et ouvrir la vitre avec une cale dès que le soleil réchauffe l'air intérieur"
 ]
-explanation = "Monter la matière fermentescible, isoler sous 15 cm de terreau, laisser passer le coup de feu (thermomètre < 25 °C), puis semer et aérer au soleil !"
+explanation = "Monter la matière organique fraîche, isoler sous 15 cm de terreau, laisser passer le coup de feu (thermomètre < 25 °C), puis semer et aérer au soleil !"

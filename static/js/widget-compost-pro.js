@@ -3,29 +3,33 @@ import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./
 const host = document.querySelector('[data-widget="atelier-compost-pro"]');
 
 if (host) {
-  // Approximate dry-weighted C/N ratios of real garden inputs
+  // Realistic dry-matter mass per 10 L bucket (dmKg), carbon fraction (cPct), and C/N ratio
   const MATERIALS = [
-    { key: "tontes", label: "Tontes / fanes vertes", cn: 17, max: 10 },
-    { key: "epluchures", label: "Épluchures & marc de café", cn: 20, max: 10 },
-    { key: "fumier", label: "Fumier pailleux (cheval/bovin)", cn: 25, max: 10 },
-    { key: "feuilles", label: "Feuilles mortes sèches", cn: 50, max: 10 },
-    { key: "paille", label: "Paille / carton brun déchiré", cn: 85, max: 10 },
-    { key: "brf", label: "Broyat fin de feuillus (BRF)", cn: 65, max: 10 },
+    { key: "tontes", label: "Tontes / fanes vertes", cn: 17, dmKg: 0.7, cPct: 0.45, max: 10 },
+    { key: "epluchures", label: "Épluchures & marc de café", cn: 20, dmKg: 1.3, cPct: 0.45, max: 10 },
+    { key: "fumier", label: "Fumier pailleux (cheval/bovin)", cn: 25, dmKg: 1.2, cPct: 0.45, max: 10 },
+    { key: "feuilles", label: "Feuilles mortes sèches", cn: 50, dmKg: 0.8, cPct: 0.48, max: 10 },
+    { key: "paille", label: "Paille / carton brun déchiré", cn: 85, dmKg: 0.75, cPct: 0.48, max: 10 },
+    { key: "brf", label: "Broyat fin de feuillus (BRF)", cn: 65, dmKg: 1.9, cPct: 0.50, max: 10 },
   ];
 
-  let buckets = { tontes: 3, epluchures: 2, fumier: 2, feuilles: 4, paille: 1, brf: 0 };
+  let buckets = { tontes: 3, epluchures: 2, fumier: 2, feuilles: 3, paille: 0, brf: 0 };
   let done = isExerciseCompletedLocal("atelier-compost-pro");
 
   function computeCN() {
     let totalVol = 0;
-    let weighted = 0;
+    let totalC = 0;
+    let totalN = 0;
     for (const m of MATERIALS) {
       const v = Number(buckets[m.key]) || 0;
+      if (v <= 0) continue;
       totalVol += v;
-      weighted += v * m.cn;
+      const cMass = v * m.dmKg * m.cPct;
+      totalC += cMass;
+      totalN += cMass / m.cn;
     }
-    if (totalVol === 0) return { totalVol: 0, cn: 0 };
-    return { totalVol, cn: Number((weighted / totalVol).toFixed(1)) };
+    if (totalVol === 0 || totalN === 0) return { totalVol: 0, cn: 0 };
+    return { totalVol, cn: Number((totalC / totalN).toFixed(1)) };
   }
 
   function render() {
@@ -100,7 +104,7 @@ if (host) {
       </div>
 
       <p class="lab-intro">
-        Dosage en nombre de seaux (ou brouettes) : visez un <strong>rapport C/N entre 25 et 35</strong> pour déclencher une fermentation aérobie propre à 55–65 °C.
+        Dosage en nombre de seaux (ou brouettes) : visez un <strong>rapport C/N entre 25 et 35</strong> pour déclencher une décomposition aérobie thermophile propre à 55–65 °C.
       </p>
 
       <div class="lab-controls-grid">

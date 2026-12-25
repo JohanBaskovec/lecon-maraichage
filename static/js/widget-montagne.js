@@ -71,7 +71,7 @@ const CASES = [
         label: "Poser des arceaux internes + un voile P30 à l'intérieur de la serre (double couche d'air) et ouvrir pour aérer dès que le soleil fait monter la serre au-dessus de 10 °C",
         ok: true,
         feedback:
-          "Parfait ! La double peau gagne +5 à +7 °C la nuit, et l'aération de midi évacue l'humidité responsable de la pourriture grise (Botrytis).",
+          "Parfait ! La double peau gagne +3 à +5 °C la nuit (et coupe le vent glacial), ce qui protège largement mâche et épinards rustiques jusqu'à −10 °C, tandis que l'aération de midi évacue l'humidité responsable de la pourriture grise (Botrytis).",
       },
       {
         label: "Arroser abondamment les feuilles le soir pour faire un « glaçon protecteur » et garder la serre hermétiquement fermée tout l'hiver",

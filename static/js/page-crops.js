@@ -273,9 +273,9 @@ function evaluatePair(a, b) {
 
   if (a.slug === "fenouil" || b.slug === "fenouil") {
     status = "warn";
-    badge = "À éloigner (allélopathie)";
+    badge = "À éloigner (forte concurrence)";
     reasons.push(
-      "Le fenouil bulbeux libère des composés racinaires allélopathiques qui freinent la plupart des légumes voisins : cultivez-le en bordure isolée."
+      "Le fenouil bulbeux exerce une forte concurrence racinaire, hydrique et spatiale qui freine de nombreux légumes voisins : cultivez-le de préférence en bordure isolée."
     );
   } else if (avoidAB || sameStrictFamily) {
     status = "warn";
@@ -304,7 +304,7 @@ function evaluatePair(a, b) {
   const fams = new Set([a.family_key, b.family_key]);
   const cats = new Set([a.category, b.category]);
   if (status !== "warn") {
-    if (fams.has("fabacees") && !fams.has("alliacees")) {
+    if (fams.has("fabacees")) {
       if (status === "neutral") {
         status = "good";
         badge = "Complémentarité azote";
@@ -312,6 +312,11 @@ function evaluatePair(a, b) {
       reasons.push(
         "Les Fabacées fixent le diazote (N₂) grâce à leurs nodosités racinaires et laissent le sol enrichi pour le voisin ou la culture suivante."
       );
+      if (fams.has("alliacees")) {
+        reasons.push(
+          "Nuance pratique avec les Alliacées : veillez simplement à ne pas ombrer ni arroser excessivement les bulbes en fin de maturation estivale."
+        );
+      }
     }
     if (
       (cats.has("racine") || cats.has("bulbe")) &&

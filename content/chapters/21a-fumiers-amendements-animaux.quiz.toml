@@ -13,13 +13,13 @@ options = [
   "Le fumier de mouton non composté"
 ]
 correct_index = 1
-explanation = "Le fumier de lapin est un fumier froid, sec et équilibré qui ne brûle pas les racines. À l'inverse, les fientes de volailles sont ultra-concentrées en ammoniac et doivent impérativement être compostées avec du carbone pendant au moins 6 mois."
+explanation = "Le fumier de lapin est un fumier froid, sec et équilibré qui ne brûle pas les racines (en respectant toutefois le délai sanitaire de 90–120 jours ou le compostage avant légumes consommés crus). À l'inverse, les fientes de volailles sont ultra-concentrées en ammoniac et doivent impérativement être compostées avec du carbone pendant au moins 6 mois."
 
 [[questions]]
 id = "fum-q2"
 kind = "choice"
 image = "compostage-fumier-securite-sanitaire.webp"
-prompt = "Quel bio-essai rapide de 10 jours permet de détecter la présence d'herbicides persistants (aminopyralide, clopyralide) dans un fumier ou un foin d'origine inconnue ?"
+prompt = "Quel bio-essai de 14 à 21 jours permet de détecter de façon fiable la présence d'herbicides persistants (aminopyralide, clopyralide) dans un fumier ou un foin d'origine inconnue ?"
 options = [
   "Tremper du papier pH dans un verre d'eau contenant le fumier",
   "Semer des graines de haricot ou de petit pois dans un mélange 50/50 terre + fumier et comparer à un godet témoin",
@@ -35,7 +35,7 @@ kind = "choice"
 prompt = "Quel est le principal risque lié à un fumier issu d'animaux récemment vermifugés chimiquement (ex. ivermectine) ?"
 options = [
   "Il devient trop acide et bloque uniquement le fer dans le sol.",
-  "Les molécules antiparasitaires excrétées tuent les bousiers, collemboles et vers de terre utiles du sol.",
+  "Les molécules antiparasitaires excrétées déciment les bousiers, insectes coprophages, collemboles et nématodes utiles du sol.",
   "Il empêche les graines de carottes de lever pendant dix ans.",
   "Il provoque une montée en graines immédiate des tomates."
 ]

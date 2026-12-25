@@ -34,13 +34,13 @@ kind = "choice"
 image = "bokashi-lombricompost-brf.webp"
 prompt = "Pourquoi le véritable BRF (jeunes rameaux de feuillus < 7 cm) doit-il être posé en fine couche (2–3 cm) en surface à l'automne plutôt qu'enfoui profondément en avril ?"
 options = [
-  "Les basidiomycètes digèrent la lignine en surface aérobie et la faim d'azote passe durant l'hiver.",
+  "Les basidiomycètes démarrent la colonisation aérobie dès l'automne tiède et limitent la faim d'azote printanière en zone racinaire.",
   "Les bactéries anaérobies exigent le froid hivernal pour décomposer le bois sans acidifier.",
   "Enfoui au printemps, le bois libère trop vite son azote et brûle les racines des jeunes semis.",
   "Le gel hivernal fragmente la lignine en surface et évite aux champignons de coloniser le sol."
 ]
 correct_index = 0
-explanation = "En surface à l'automne, les basidiomycètes de pourriture blanche colonisent le BRF aérobie et fabriquent un humus forestier durable sans affamer vos semis printaniers."
+explanation = "Posé en surface en début d'automne (septembre–novembre), quand le sol est encore tiède, le BRF est colonisé en milieu aérobie par les basidiomycètes de pourriture blanche : cela atténue l'immobilisation d'azote en zone racinaire qui culmine au réchauffement printanier (l'activité microbienne étant ralentie par le froid hivernal)."
 
 [[questions]]
 id = "cpro-q4"

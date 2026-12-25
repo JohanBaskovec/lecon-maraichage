@@ -21,7 +21,7 @@ if (host) {
       tabLabel: "Défi 2 : Friche chiendent & liseron en été",
       title: "Friche envahie de chiendent & liseron en été",
       context:
-        "Parcelle colonisée par des vivaces à rhizomes traçants profonds (chiendent rampant, liseron). Attention : ces rhizomes percent le carton ramolli et se bouturent ×5 sous les fraises d'un motoculteur !",
+        "Parcelle colonisée par des vivaces traçantes : chiendent rampant (rhizomes superficiels à 5–15 cm) et liseron des champs (Convolvulus arvensis, racines traçantes profondes). Attention : leurs pousses percent le carton ramolli et chaque fragment se bouture ×5 sous les fraises d'un motoculteur !",
       minWeeksCarton: 99,
       minWeeksBache: 14,
       hasRhizomes: true,
@@ -184,7 +184,7 @@ if (host) {
         wormCount: 1,
         verdictTone: "is-danger",
         msg: sc.hasRhizomes
-          ? "Catastrophe agronomique ! Les fraises du motoculteur découpent chaque rhizome de chiendent et de liseron en dizaines de boutures qui repartent ×5 dès la semaine 3, tout en créant une semelle de labour compacte et en détruisant les vers de terre."
+          ? "Catastrophe agronomique ! Les fraises du motoculteur découpent chaque rhizome de chiendent et chaque racine traçante de liseron en dizaines de boutures qui repartent ×5 dès la semaine 3, tout en créant une semelle de labour compacte et en détruisant les vers de terre."
           : "Piège classique : la pelouse paraît disparue la première semaine, mais le motoculteur pulvérise les agrégats, tue la majorité des vers de terre et remonte des milliers de graines dormantes qui germent dès la première pluie !",
       };
     }
@@ -209,18 +209,18 @@ if (host) {
     if (s.method === "carton_paille" && sc.hasRhizomes) {
       const pierced = w >= 6;
       return {
-        grassState: pierced ? "Liseron & chiendent percent le carton !" : "En sursis (rhizomes intacts)",
+        grassState: pierced ? "Liseron & chiendent percent le carton !" : "En sursis (vivaces intactes)",
         grassTone: "danger",
         wormsState: s.prep ? "Élevée (mais vivaces présentes)" : "Moyenne (manque d'eau)",
         wormsTone: s.prep ? "ok" : "warn",
         ready: false,
-        readyLabel: "✗ Non — rhizomes actifs",
+        readyLabel: "✗ Non — vivaces actives",
         readyTone: "danger",
         progress: Math.min(0.55, w / 16),
         humusLevel: s.prep ? 0.55 : 0.3,
         wormCount: s.prep ? 6 : 3,
         verdictTone: "is-warn",
-        msg: "Sur une friche à chiendent et liseron, le carton ramollit au bout de 5 à 7 semaines : les pointes acérées des rhizomes le transpercent ! Utilisez plutôt une bâche d'ensilage noire opaque lestée pendant au moins 14 semaines.",
+        msg: "Sur une friche à chiendent et liseron, le carton ramollit au bout de 5 à 7 semaines : les pointes acérées des pousses le transpercent ! Utilisez plutôt une bâche d'ensilage noire opaque lestée pendant 14 à 16 semaines en saison chaude (efficace sur les rhizomes superficiels du chiendent rampant ; pour le liseron des champs aux racines traçantes profondes, comptez 12–24 mois ou un arrachage suivi des repousses).",
       };
     }
 
@@ -242,7 +242,7 @@ if (host) {
         wormCount: 3,
         verdictTone: "is-warn",
         msg: sc.hasRhizomes
-          ? "Activez « Tondre ras + arroser généreusement avant pose » ! L'humidité chaude sous la bâche noire pousse les rhizomes de chiendent et liseron à germer dans le noir jusqu'à épuisement complet de leurs réserves."
+          ? "Activez « Tondre ras + arroser généreusement avant pose » ! L'humidité chaude sous la bâche noire pousse les rhizomes de chiendent (et affaiblit les pousses de liseron) à germer dans le noir pour épuiser leurs réserves."
           : "Activez « Tondre ras + arroser généreusement avant pose » ! Tondre évite les poches d'air sous la couverture et arroser lance immédiatement le festin des vers de terre et micro-organismes.",
       };
     }
@@ -254,7 +254,7 @@ if (host) {
           ratio < 0.45
             ? "Jaunie / étiolée (repartira vite)"
             : sc.hasRhizomes
-              ? "Feuillage mort, rhizomes encore vifs"
+              ? "Feuillage mort, organes souterrains encore vifs"
               : "En cours de décomposition",
         grassTone: "warn",
         wormsState: ratio < 0.4 ? "En hausse (remontée)" : "Forte (travail en cours)",
@@ -267,13 +267,13 @@ if (host) {
         wormCount: Math.max(3, Math.round(3 + ratio * 5)),
         verdictTone: "is-warn",
         msg: sc.hasRhizomes
-          ? `À ${w} semaines, le feuillage a disparu mais les rhizomes profonds de chiendent et liseron ont encore des réserves d'amidon : patientez au moins ${targetWeeks} semaines sous bâche noire opaque.`
+          ? `À ${w} semaines, le feuillage a disparu mais les rhizomes de chiendent (5–15 cm) et les racines traçantes du liseron ont encore des réserves : patientez au moins ${targetWeeks}–16 semaines en saison chaude sous bâche noire opaque.`
           : `À ${w} semaines, la pelouse commence à se décomposer mais les racines repartiraient dès le retour de la lumière. Laissez couvert au moins ${targetWeeks} semaines pour une planche impeccablement propre !`,
       };
     }
 
     return {
-      grassState: sc.hasRhizomes ? "Rhizomes épuisés & digérés !" : "Pelouse transformée en humus !",
+      grassState: sc.hasRhizomes ? "Chiendent épuisé (liseron très affaibli)" : "Pelouse transformée en humus !",
       grassTone: "ok",
       wormsState: "Très élevée (turricules & galeries)",
       wormsTone: "ok",
@@ -285,7 +285,7 @@ if (host) {
       wormCount: 9,
       verdictTone: "is-ok",
       msg: sc.hasRhizomes
-        ? `Défi 2 réussi ! Après ${w} semaines sous bâche ensilage opaque sur sol humide et ras, les rhizomes de chiendent et liseron ont épuisé leurs réserves. Retirez la bâche, apportez 2 cm de compost mûr : la terre est grumeleuse et prête à planter !`
+        ? `Défi 2 réussi ! Après ${w} semaines sous bâche ensilage opaque en saison chaude sur sol humide et ras, les rhizomes superficiels du chiendent rampant (5–15 cm) ont épuisé leurs réserves. Pour le liseron des champs (racines traçantes très profondes), tirez régulièrement les rares repousses à la main (ou prolongez 12–24 mois sur foyer très dense). Retirez la bâche, apportez 2 cm de compost mûr : la terre est grumeleuse et prête à planter !`
         : `Défi 1 réussi ! En ${w} semaines (${s.method === "carton_paille" ? "carton mouillé + paille/compost" : "bâche ensilage opaque"} sur pelouse tondue et arrosée), les vers de terre ont aéré et digéré le gazon en un lit sombre et grumeleux, sans un seul coup de motoculteur !`,
     };
   }

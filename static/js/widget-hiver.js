@@ -46,8 +46,8 @@ if (host) {
 
   const SHELTERS = {
     plein: { label: "Plein champ (paillis au sol)", gainC: 0, extraDays: 0 },
-    p17: { label: "Arceaux + voile P17/P30", gainC: 3, extraDays: 7 },
-    tunnel: { label: "Tunnel froid + voile interne P17", gainC: 7, extraDays: 15 },
+    p17: { label: "Arceaux + voile P17/P30", gainC: 2, extraDays: 7 },
+    tunnel: { label: "Tunnel froid + voile interne P17", gainC: 4, extraDays: 15 },
   };
 
   // Base cutoff dates in days from July 1 (day 1 = 1 juil, 32 = 1 août, 63 = 1 sept, 93 = 1 oct)

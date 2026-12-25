@@ -42,10 +42,10 @@ if (host) {
       badge: "Solanacée",
       startLevel: 2,
       ideal: 4,
-      hint: "Observez les petits poils sur sa tige : un indice précieux sur son super-pouvoir racinaire.",
+      hint: "Observez sa tige (souvent marquée de petites bosses basales) : elle cache un précieux super-pouvoir racinaire.",
       idealLabel: "Jusqu'aux premières vraies feuilles (+6–8 cm)",
       okMsg:
-        "Parfait ! La tige poilue de la tomate porte des ébauches racinaires : enterrée profondément jusqu'aux premières vraies feuilles (en retirant les cotylédons), elle fabrique un deuxième étage de racines adventives qui double son ancrage et sa résistance à la sécheresse.",
+        "Parfait ! Enterrée profondément jusqu'aux premières vraies feuilles (en retirant les cotylédons), la tige de la tomate émet un deuxième étage de racines adventives depuis ses tissus internes et petites bosses basales (les poils de surface sont des trichomes épidermiques, pas des ébauches racinaires), ce qui double son ancrage et sa résistance à la sécheresse.",
       shallowMsg:
         "Pas assez profond ! Plantée trop haut, la tomate reste dépendante de sa petite motte initiale : vous perdez son atout n° 1 — les racines adventives qui poussent le long de la tige enterrée.",
       deepMsg:

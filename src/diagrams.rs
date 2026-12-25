@@ -37,7 +37,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-photosynthese-seve.webp",
         title: "Comment pousse une plante : photosynthèse, sève brute et sève élaborée",
         caption: "Schéma 1.4 — La plante construit l'essentiel de son corps avec le carbone du CO₂ de l'air et l'eau du sol, en utilisant les minéraux comme outils chimiques indispensables.",
-        alt: "Planche didactique aquarelle d'un pied de tomate montrant l'énergie solaire, l'entrée du CO₂ par les stomates, la photosynthèse fabriquant des sucres et libérant O₂ et vapeur d'eau, la montée de la sève brute par le xylème et la descente de la sève élaborée par le phloème vers les fruits et la vie du sol.",
+        alt: "Planche didactique aquarelle d'un pied de tomate montrant l'énergie solaire, l'entrée du CO₂ par les stomates, la photosynthèse fabriquant des sucres et libérant O₂ et vapeur d'eau, la montée de la sève brute par le xylème et la circulation de la sève élaborée par le phloème (dans les deux sens, des feuilles sources vers bourgeons, fruits et racines).",
     },
     DiagramPlate {
         id: "graine-coupe",
@@ -149,7 +149,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-abris-thermiques.webp",
         title: "Gains thermiques comparés du voile P17, du mini-tunnel nantais et du châssis froid",
         caption: "Schéma 8.2 — Trois abris passifs sans chauffage : plus l'effet de serre est puissant la nuit, plus l'aération matinale est cruciale au soleil.",
-        alt: "Planche aquarelle comparant 3 abris froids : 1. Voile P17 sur arceaux (+2 à +3 °C, perméable, faible risque de surchauffe), 2. Mini-tunnel nantais (+3 à +5 °C, ouvrir dès 15 °C au soleil), 3. Châssis froid vitré (+4 à +6 °C, idéal pépinière et hiver, aération matinale indispensable).",
+        alt: "Planche aquarelle comparant 3 abris froids : 1. Voile P17 sur arceaux (+1 à +3 °C selon simple/double épaisseur, perméable, faible risque de surchauffe), 2. Mini-tunnel nantais (+1 à +3 °C la nuit / effet de serre le jour, ouvrir dès 15 °C au soleil), 3. Châssis froid vitré (+2 à +3 °C la nuit, +4 à +6 °C au soleil, idéal pépinière et hiver, aération matinale indispensable).",
     },
     DiagramPlate {
         id: "petits-fruits-taille",
@@ -274,14 +274,14 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "microclimat-serre",
         file: "schema-microclimat-serre.webp",
         title: "Pilotage du microclimat d'une serre froide : aération, double couverture et ombrage extérieur",
-        caption: "Schéma 14.2 — Ouvrir tôt contre la condensation, doubler par un voile P17 interne contre le gel (+5 à +8 °C) et ombrer par l'extérieur en canicule.",
+        caption: "Schéma 14.2 — Ouvrir tôt contre la condensation, doubler par un voile P17 interne contre le gel (+3 à +5 °C, jusqu'à +6 °C en P30) et ombrer par l'extérieur en canicule.",
         alt: "Coupe didactique aquarelle d'un tunnel maraîcher froid montrant l'effet cheminée des ouvrants latéraux et portes, les arceaux internes P17 de double couverture hivernale, le filet d'ombrage posé à l'extérieur en été et le lessivage hivernal anti-salinisation.",
     },
     DiagramPlate {
         id: "substrat-bac",
         file: "schema-substrat-bac.webp",
         title: "Anatomie d'un bac potager vivant de balcon et profondeurs minimales par culture",
-        caption: "Schéma 14.3 — Cales de surélévation, lit drainant + géotextile, substrat léger 50/30/20, oya enterrée et respect strict de la charge balcon (350 kg/m²).",
+        caption: "Schéma 14.3 — Cales de surélévation, trous de drainage protégés (sans couche épaisse de billes d'argile), substrat léger 50/30/20, oya enterrée et respect strict de la charge balcon (350 kg/m²).",
         alt: "Coupe aquarelle d'un bac potager de balcon avec paillage fin, oya enterrée, substrat allégé (50 % terreau, 30 % compost, 20 % perlite), géotextile, billes d'argile, trous de drainage et cales, accompagnée de l'échelle des profondeurs (15, 25 et 40 cm+) et de la charge maximale de 350 kg/m².",
     },
     DiagramPlate {
@@ -296,7 +296,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-semences-isolement.webp",
         title: "Reproduire ses semences paysannes : autogames, allogames, bisannuelles et isolement",
         caption: "Schéma 15.2 — Adapter la distance d'isolement et le nombre minimal de porte-graines au mode de pollinisation pour préserver pureté et vigueur génétique.",
-        alt: "Tableau naturaliste aquarelle en 3 colonnes comparant les autogames strictes (tomate, haricot, pois, laitue : 1–5 m, 5–20 plants), allogames à insectes (courge, chou : 500 m–1 km ou ensachage, 20–50 plants) et bisannuelles/vent (carotte, betterave, poireau : vernalisation 2 ans, 800 m–2 km, 40–100 plants), plus séchage < 30 °C et stockage 4–10 °C.",
+        alt: "Tableau naturaliste aquarelle en 3 colonnes comparant les autogames strictes (tomate, haricot, pois, laitue : 1–5 m, 5–20 plants), allogames à insectes (courge, chou : 500 m–1 km ou ensachage, 20–50 plants) et bisannuelles à insectes ou vent (carotte et poireau [insectes], betterave [vent] : cycle sur 2 ans avec vernalisation hivernale, 800 m–2 km, 40–100 plants), plus séchage < 30 °C et stockage 4–10 °C.",
     },
     DiagramPlate {
         id: "verger-potager",
@@ -400,7 +400,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "bio-indicatrices",
         file: "schema-bio-indicatrices.webp",
         title: "Atlas visuel des grandes plantes bio-indicatrices du sol",
-        caption: "Schéma 19.1 — Ortie (azote/fer), grand plantain (tassement), renoncule rampante (eau stagnante), prêle (sous-sol humide), rumex (compaction) et mouron blanc (sol meuble équilibré).",
+        caption: "Schéma 19.1 — Ortie (azote/phosphore), grand plantain (tassement), renoncule rampante (eau stagnante), prêle (sous-sol humide), rumex (compaction) et mouron blanc (sol meuble équilibré).",
         alt: "Planche Deyrolle aquarelle présentant 6 plantes bio-indicatrices clés avec leur diagnostic terrain : ortie dioïque, grand plantain, renoncule rampante, prêle des champs, rumex crépu et mouron blanc.",
     },
     DiagramPlate {

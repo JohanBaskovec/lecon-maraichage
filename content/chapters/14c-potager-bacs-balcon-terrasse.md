@@ -23,10 +23,10 @@ La profondeur du bac fixe mathématiquement ce qui va prospérer ou végéter :
 2. **25 à 30 cm (bacs moyens, 30–60 L)** : idéal pour **laitues pommées, épinards, haricots nains, betteraves rondes, carottes courtes (*Marché de Paris*, *Grelot*), oignons nouveaux, basilic, blettes**.
 3. **40 à 50 cm minimum (grands bacs, 60–120 L)** : indispensable pour **tomates cerises ou déterminées (*Dwarf*, *Roma*, *Sweet Million*), poivrons, piments, aubergines compactes, courgettes non coureuses, concombres palissés et petits fruitiers (framboisier nain, groseillier)**.
 
-### Les 4 couches d'un montage inratable
+### Les 4 clés d'un montage inratable
 1. **Surélévation par cales (2–3 cm)** : laisse circuler l'air sous le bac, évite la pourriture du bois et permet à l'eau en excès de s'évacuer librement.
 2. **Trous de drainage généreux (Ø 15 mm tous les 20 cm)** : **zéro drainage = asphyxie racinaire garantie** dès le premier orage ! Ne bouchez jamais un bac avec une soucoupe pleine d'eau stagnante.
-3. **Lit de drainage (4 cm de billes d'argile expansée ou pouzzolane légère) + feutre géotextile perméable** : le géotextile empêche les fines particules de substrat de colmater le drainage au fil des mois.
+3. **Simple grille fine ou carré de géotextile sur les trous (et NON un lit de billes d'argile !)** : contrairement à une idée reçue tenace, placer 4 cm de billes d'argile ou de graviers au fond d'un bac **n'améliore pas le drainage — c'est l'inverse** ! La discontinuité texturale entre un substrat fin et une couche grossière crée une **nappe perchée** (*perched water table*) : l'eau ne descend dans les billes que lorsque la base du terreau est totalement saturée, ce qui **remonte la zone saturée plus près des racines** et réduit la profondeur utile du bac. Couvrez simplement les trous d'une grille fine ou d'un morceau de géotextile perméable pour retenir le substrat, et assurez le drainage grâce à un **substrat homogène et poreux sur toute la hauteur** (incluant 20 % de perlite ou pouzzolane fine bien mélangée).
 4. **Paillage fin de surface (3 cm)** : paillettes de chanvre, lin, cosses de sarrasin ou feuilles broyées — indispensable pour diviser l'évaporation estivale par deux et empêcher la croûte de battance.
 
 ## 3. La recette du substrat vivant allégé & la nutrition en bac

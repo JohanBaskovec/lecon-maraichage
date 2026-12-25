@@ -49,7 +49,7 @@ prompt = "Sur un sol calcaire (pH 7,6) où vos tomates manquent de potassium et 
 options = [
   "Du lithothamne marin en poudre fine, qui corrige rapidement les carences en magnésium.",
   "De la consoude ou du Patentkali (sulfate naturel de K et Mg), qui nourrissent sans monter le pH.",
-  "Un apport automnal de chaux magnésienne qui libère progressivement du magnésium assimilable.",
+  "Un apport automnal de dolomie naturelle (carbonate CaMg(CO₃)₂), qui libère progressivement du magnésium.",
   "Un épandage fractionné de cendre de bois tamisée incorporée sur les cinq premiers centimètres."
 ]
 correct_index = 1

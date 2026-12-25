@@ -71,13 +71,13 @@ Brisez **un seul côté de ce triangle** et la maladie reste anecdotique :
 
 Même en agriculture biologique, **« autorisé en bio » ne signifie pas « sans impact sur le sol vivant »**.
 
-### La bouillie bordelaise (sulfate de cuivre) : dernier recours très encadré
+### La bouillie bordelaise (sulfate de cuivre neutralisé à la chaux) : dernier recours très encadré
 
 La bouillie bordelaise agit **uniquement en préventif** (le cuivre forme un film qui empêche les spores de mildiou de germer, il ne guérit jamais une tache existante). Son grand défaut écologique est simple : le **cuivre (Cu²⁺) est un métal lourd qui ne se biodégrade jamais**. Lessivé par la pluie, il s'accumule durablement dans les premiers centimètres du sol, où il devient toxique pour les **vers de terre**, les **champignons mycorhiziens** et la vie microbienne que nous chérissons depuis le [Chapitre 1.1](/cours/le-sol-vivant) ! En jardin manuel, un abri parapluie, l'espacement et des variétés tolérantes évitent dans la grande majorité des cas d'y recourir.
 
 ### Les soutiens doux (préventifs, sans métaux lourds)
 
-- **Décoction de prêle des champs** : riche en **silice naturelle**, pulvérisée en préventif (diluée à 10–20 %), elle renforce mécaniquement la cuticule des feuilles.
+- **Décoction de prêle des champs** : pulvérisée en préventif (diluée à 10–20 %), elle agit surtout comme un léger **stimulateur des défenses naturelles (éliciteur)** de la plante, plutôt qu'en renforçant mécaniquement la cuticule cireuse par pénétration foliaire de silice.
 - **Bicarbonate de potassium** (préférable au bicarbonate de soude, car le sodium Na⁺ dégrade la structure du sol et brûle vite les feuilles) : en solution très légère (~3–5 g/L avec une goutte de savon noir, jamais au soleil), il modifie temporairement le pH en surface des feuilles de courges pour freiner un début d'oïdium.
 
 :::attention Jamais de traitement en plein soleil ni sur plante assoiffée

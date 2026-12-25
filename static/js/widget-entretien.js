@@ -92,19 +92,19 @@ const CASES = [
           "Nettoyer la lame à l'eau savonneuse puis bien la sécher (ou la passer brièvement à la flamme) avant de continuer",
         ok: true,
         feedback:
-          "Bravo ! Face aux spores résistantes du mildiou, le lavage minutieux au savon suivi d'un séchage complet (ou d'un bref passage à la flamme) limite la contamination — pensez aussi à vous laver les mains !",
+          "Bravo ! Le lavage minutieux au savon suivi d'un séchage complet (ou d'un bref passage à la flamme) élimine les sporanges de mildiou et autres agents pathogènes sur la lame — pensez aussi à vous laver les mains !",
       },
       {
         label: "Essuyer simplement la lame sur son pantalon",
         ok: false,
         feedback:
-          "Les spores microscopiques de mildiou restent sur la lame et s'inoculent dans la plaie fraîche du plant suivant !",
+          "Les agents pathogènes (sporanges de mildiou, spores d'alternariose) restent sur la lame et s'inoculent dans la plaie fraîche du plant suivant !",
       },
       {
         label: "Tremper le sécateur dans de la terre humide",
         ok: false,
         feedback:
-          "La terre contient elle-même des spores et abîme le pivot du sécateur : nettoyez toujours soigneusement la lame (eau savonneuse + séchage ou flamme).",
+          "La terre contient des agents pathogènes telluriques (alternariose, fusariose, bactéries) et abîme le pivot du sécateur : nettoyez toujours soigneusement la lame (eau savonneuse + séchage ou flamme).",
       },
     ],
   },

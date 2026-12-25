@@ -13,7 +13,7 @@ options = [
   "Pour déclencher une fermentation lactique rapide capable de stabiliser la préparation plusieurs mois."
 ]
 correct_index = 1
-explanation = "La décoction (ébullition 20–30 min) extrait la silice qui consolide les parois cellulaires végétales : c'est un très bon renfort préventif, jamais un curatif miracle."
+explanation = "La décoction (ébullition 20–30 min) solubilise une fraction de la silice et des composés éliciteurs qui renforcent préventivement les défenses et l'épiderme foliaire : c'est un renfort préventif doux, jamais un curatif miracle."
 
 [[questions]]
 id = "bio-q2"
@@ -32,7 +32,7 @@ explanation = "Le Btk est sensible aux rayons UV et agit par ingestion : appliqu
 [[questions]]
 id = "bio-q3"
 kind = "choice"
-prompt = "Pourquoi les maraîchers en sol vivant évitent-ils au maximum la bouillie bordelaise (sulfate de cuivre), pourtant autorisée en agriculture biologique ?"
+prompt = "Pourquoi les maraîchers en sol vivant évitent-ils au maximum la bouillie bordelaise (sulfate de cuivre neutralisé à la chaux), pourtant autorisée en agriculture biologique ?"
 options = [
   "Parce que le cuivre se lessive vite en profondeur et perd toute efficacité après deux saisons.",
   "Parce que ce métal lourd non biodégradable s'accumule dans le sol et intoxique sa vie biologique.",

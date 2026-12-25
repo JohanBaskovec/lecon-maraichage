@@ -19,7 +19,7 @@ explanation = "La teinte gris-bleuté, l'odeur soufrée/de vase et les racines b
 id = "ves-q2"
 kind = "choice"
 image = "microbiologie-sol-vess.webp"
-prompt = "Quelle substance protéique sécrétée par les champignons mycorhiziens agit comme une « colle imperméable » empêchant les grumeaux du sol d'éclater en boue sous un gros orage ?"
+prompt = "Quelle glycoprotéine présente dans la paroi des champignons mycorhiziens à arbuscules (et libérée lors du renouvellement des hyphes) aide à cimenter les grumeaux du sol contre l'éclatement sous l'orage ?"
 options = [
   "La lignine, polymère fibreux qui renforce mécaniquement les particules argileuses.",
   "La glomaline, glycoprotéine qui cimente argiles, limons et humus en agrégats stables à l'eau.",
@@ -40,7 +40,7 @@ options = [
   "Parce que l'aération excessive oxyde les spores bactériennes et libère l'azote des engrais verts."
 ]
 correct_index = 1
-explanation = "Les filaments fongiques sont physiquement broyés par les lames rotatives ; ne plus retourner le sol et pailler ramène le précieux équilibre F:B ≈ 1:1 des légumes potagers."
+explanation = "Les filaments fongiques sont physiquement broyés par les lames rotatives ; ne plus retourner le sol et pailler ramène le précieux équilibre mixte bactéries/champignons favorable aux légumes potagers."
 
 [[questions]]
 id = "ves-q4"

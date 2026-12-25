@@ -7,6 +7,7 @@ if (host) {
   let state = {
     roofAreaM2: 30,
     annualRainMm: 650,
+    summerShare: 0.22,
     beds: 4,
     bedLengthM: 4,
     mulched: true,
@@ -16,10 +17,10 @@ if (host) {
   let done = isExerciseCompletedLocal("calculateur-cuve");
 
   const PRESETS = [
-    { label: "Océanique (850 mm)", rain: 850 },
-    { label: "Tempéré (650 mm)", rain: 650 },
-    { label: "Continental (750 mm)", rain: 750 },
-    { label: "Méditerranéen (500 mm)", rain: 500 },
+    { label: "Océanique (850 mm)", rain: 850, summerShare: 0.18 },
+    { label: "Tempéré (650 mm)", rain: 650, summerShare: 0.22 },
+    { label: "Continental (750 mm)", rain: 750, summerShare: 0.30 },
+    { label: "Méditerranéen (500 mm)", rain: 500, summerShare: 0.08 },
   ];
 
   function render() {
@@ -73,7 +74,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Eau récupérable / an</span>
             <strong class="calc-kpi-val">${r.annualCollectL.toLocaleString("fr-FR")} L</strong>
-            <small>dont ~${r.summerCollectL.toLocaleString("fr-FR")} L en été</small>
+            <small>dont ~${r.summerCollectL.toLocaleString("fr-FR")} L en été (${Math.round(state.summerShare * 100)} %)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Besoin d'été (${areaFr} m²)</span>
@@ -169,7 +170,10 @@ if (host) {
 
     host.querySelectorAll("[data-rain]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.annualRainMm = Number(btn.dataset.rain);
+        const rain = Number(btn.dataset.rain);
+        const preset = PRESETS.find((p) => p.rain === rain);
+        state.annualRainMm = rain;
+        if (preset) state.summerShare = preset.summerShare;
         render();
       });
     });

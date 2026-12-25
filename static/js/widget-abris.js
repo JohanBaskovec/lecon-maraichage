@@ -4,15 +4,15 @@ import { restoreFocus } from "./widget-common.js";
 const SCENARIOS = [
   {
     id: "gel-avril",
-    label: "Nuit claire d'avril (−2 °C dehors, jeunes laitues)",
-    weather: "Ciel dégagé sans vent, gelée blanche prévue à l'aube (−2 °C dehors).",
-    outsideTemp: -2,
+    label: "Nuit claire d'avril (−1,5 °C dehors, jeunes laitues)",
+    weather: "Ciel dégagé sans vent, gelée blanche prévue à l'aube (−1,5 °C dehors).",
+    outsideTemp: -1.5,
     sunny: false,
     crop: "Jeunes laitues et radis en pleine terre (tolèrent jusqu'à −1 °C)",
     goal: "Maintenir la température sous abri au-dessus de 0 °C sans gaspiller d'effort.",
-    bestTip: "Un simple voile P17 (ou châssis/tunnel fermé pour la nuit) gagne +2 à +5 °C et sauve la planche.",
+    bestTip: "Un simple voile P17 (+1,5 °C), un mini-tunnel ou un châssis fermé pour la nuit (+1,5 à +2,5 °C) maintient la planche hors gel.",
     check: (shelter, vent) => {
-      const t = computeTemp(-2, false, shelter, vent);
+      const t = computeTemp(-1.5, false, shelter, vent);
       return t >= 0;
     },
   },
@@ -32,25 +32,26 @@ const SCENARIOS = [
   },
   {
     id: "vague-froid",
-    label: "Vague de froid de janvier (−5 °C, épinards & mâche)",
-    weather: "Matinée glaciale d'hiver (−5 °C) avec vent du nord desséchant, ciel couvert.",
-    outsideTemp: -5,
+    label: "Vague de froid de janvier (−4,5 °C, scaroles tendres & pois primeurs)",
+    weather: "Matinée glaciale d'hiver (−4,5 °C) avec vent du nord desséchant, ciel couvert.",
+    outsideTemp: -4.5,
     sunny: false,
-    crop: "Épinards et mâche d'hiver (survivent au froid mais souffrent sous −2 °C avec vent)",
-    goal: "Couper le vent glacé et remonter la température au-dessus de −1 °C.",
-    bestTip: "Châssis froid fermé ou mini-tunnel fermé (+4 à +5 °C) — un simple P17 seul reste trop juste à −5 °C.",
+    crop: "Jeunes scaroles tendres et pois primeurs d'hiver (feuillage abîmé sous −2 °C)",
+    goal: "Couper le vent glacé et remonter la température au-dessus de −2 °C.",
+    bestTip: "Châssis froid fermé (+2,5 °C) ou double couverture mini-tunnel + voile interne P17 (+3,5 °C) — un simple P17 seul (+1,5 °C) reste trop juste à −4,5 °C.",
     check: (shelter, vent) => {
-      const t = computeTemp(-5, false, shelter, vent);
-      return t >= -1;
+      const t = computeTemp(-4.5, false, shelter, vent);
+      return t >= -2;
     },
   },
 ];
 
 const SHELTERS = [
   { id: "aucun", label: "Plein air (aucun abri)" },
-  { id: "p17", label: "Voile P17 (+2,5 °C)" },
-  { id: "chassis", label: "Châssis froid (+5 °C / fort effet de serre)" },
-  { id: "tunnel", label: "Mini-tunnel nantais (+4 °C / effet de serre)" },
+  { id: "p17", label: "Voile P17 (+1,5 °C)" },
+  { id: "tunnel", label: "Mini-tunnel nantais (+1,5 °C / effet de serre)" },
+  { id: "chassis", label: "Châssis froid (+2,5 °C / fort effet de serre)" },
+  { id: "double", label: "Mini-tunnel + voile interne P17 (+3,5 °C)" },
 ];
 
 const VENTS = [
@@ -61,20 +62,26 @@ const VENTS = [
 function computeTemp(outside, sunny, shelter, vent) {
   if (shelter === "aucun") return outside;
   if (shelter === "p17") {
-    // Breathable fleece: modest greenhouse rise even in sun, steady frost buffer.
-    return Math.round((outside + (sunny ? 4 : 2.5)) * 10) / 10;
+    // Breathable fleece: modest greenhouse rise in sun, realistic +1.5 °C frost buffer at night.
+    return Math.round((outside + (sunny ? 3.5 : 1.5)) * 10) / 10;
   }
   if (shelter === "chassis") {
     if (sunny) {
-      return vent === "ferme" ? outside + 28 : outside + 10;
+      return vent === "ferme" ? outside + 26 : outside + 9;
     }
-    return vent === "ferme" ? outside + 5 : outside + 1.5;
+    return Math.round((outside + (vent === "ferme" ? 2.5 : 1)) * 10) / 10;
+  }
+  if (shelter === "double") {
+    if (sunny) {
+      return vent === "ferme" ? outside + 28 : outside + 11;
+    }
+    return Math.round((outside + (vent === "ferme" ? 3.5 : 1.5)) * 10) / 10;
   }
   // tunnel
   if (sunny) {
-    return vent === "ferme" ? outside + 24 : outside + 9;
+    return vent === "ferme" ? outside + 22 : outside + 8;
   }
-  return vent === "ferme" ? outside + 4 : outside + 1;
+  return Math.round((outside + (vent === "ferme" ? 1.5 : 0.5)) * 10) / 10;
 }
 
 function mountAbrisWidget() {

@@ -46,14 +46,14 @@ Entre **novembre et mars** (hors jours de gel), les pépiniéristes vendent fram
 
 En plus des petits fruits, quelques légumes vivaces offrent un rendement surprenant avec presque zéro entretien :
 
-{{figure:legumes-vivaces-rhubarbe.webp|Planche 3 — Trois légumes vivaces fidèles : à gauche la rhubarbe aux pétioles rouges (seules les tiges se consomment, jamais les feuilles riches en acide oxalique) ; au centre l'artichaut au feuillage argenté découpé ; à droite l'oseille fraîche et l'oignon rocambole portant ses bulbilles aériennes.|Illustration aquarelle botanique d'une rhubarbe, d'un artichaut, d'une touffe d'oseille et d'oignons rocamboles}}
+{{figure:legumes-vivaces-rhubarbe.webp|Planche 3 — Trois légumes vivaces fidèles : à gauche la rhubarbe aux pétioles rouges (seuls les pétioles se consomment — partie de la feuille, la vraie tige étant un rhizome souterrain — jamais les limbes verts riches en acide oxalique) ; au centre l'artichaut au feuillage argenté découpé ; à droite l'oseille fraîche et l'oignon rocambole portant ses bulbilles aériennes.|Illustration aquarelle botanique d'une rhubarbe, d'un artichaut, d'une touffe d'oseille et d'oignons rocamboles}}
 
 | Plante vivace | Longévité | Sol & exposition | Geste d'entretien clé |
 | :--- | :--- | :--- | :--- |
-| **Rhubarbe** | 8–10 ans | Sol riche, profond, frais, mi-ombre acceptée | Ne pas récolter l'an 1 ; arracher les tiges en tordant (ne jamais manger les feuilles, toxiques) |
-| **Artichaut** | 4–5 ans | Sol riche et drainé, plein soleil | Pailler épais en hiver en climat froid (< −8 °C) ; multiplier par œilletons |
+| **Rhubarbe** | 8–10 ans | Sol riche, profond, frais, mi-ombre acceptée | Ne pas récolter l'an 1 ; détacher les **pétioles** en tordant (ne jamais manger les **limbes verts**, toxiques) |
+| **Artichaut** | 4–5 ans | Sol riche et drainé, plein soleil | Butter et pailler épais en hiver dès que les gelées descendent sous **−5 °C** (les souches peuvent geler entre −5 et −8 °C en sol humide) ; multiplier par œilletons |
 | **Ciboulette & oseille** | 5–10 ans | Sol frais, mi-ombre ou soleil doux | Diviser la touffe à la bêche tous les 3 ans ; fleurs de ciboulette comestibles |
-| **Thym, romarin, sauge, origan** | 5–15 ans | Sol **sec, pauvre, très drainant**, plein sud | Ne jamais sur-arroser ni couper dans le vieux bois nu sans feuilles |
+| **Thym, romarin, sauge, origan** | 5–15 ans | Sol **sec, pauvre, très drainant**, plein sud | Ne jamais sur-arroser ; sur les aromatiques ligneuses (**thym, romarin, sauge**), ne pas couper dans le vieux bois nu sans feuilles (l'origan, herbacé, repart en revanche de la souche au ras du sol) |
 
 :::attention Ne mélangez jamais deux climats dans la même jardinière !
 L'erreur la plus classique sur un balcon ou en bordure : planter ensemble **persil / ciboulette / menthe** (qui aiment la fraîcheur et l'humus) avec **thym / romarin / sarriette** (qui pourrissent dès que leurs racines baignent dans l'eau). Séparez toujours le coin « frais et humifère » du coin « sec et ensoleillé ».

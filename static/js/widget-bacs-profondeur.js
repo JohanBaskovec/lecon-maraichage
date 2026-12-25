@@ -138,7 +138,7 @@ if (host) {
           <div class="bac-wood-wrap">
             <div class="bac-crops-row">${cropsHtml}</div>
             <div class="bac-wood-footer">
-              ${state.lengthCm} × ${state.widthCm} cm • Profondeur utile : <strong>${state.depthCm} cm</strong> (drainage inclus)
+              ${state.lengthCm} × ${state.widthCm} cm • Profondeur de terre utile : <strong>${state.depthCm} cm</strong>
             </div>
           </div>
         </div>

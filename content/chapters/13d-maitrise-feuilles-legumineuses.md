@@ -39,7 +39,7 @@ Trop souvent boudées car jugées amères, les **chicorées** (semées en juin�
 
 ## 4. Physiologie des Légumineuses (Fabacées) : optimiser la fixation gratuite d'azote
 
-Haricots verts, haricots à rames, petits pois, pois gourmands (mangetout), fèves — et même lentilles ou pois chiches en climat sec — sont les **seules cultures légumières qui enrichissent votre sol en azote** tout en vous nourrissant.
+Haricots verts, haricots à rames, petits pois, pois gourmands (mangetout), fèves — et même lentilles ou pois chiches en climat sec — sont les **seules cultures légumières quasi autonomes en azote** grâce à leur symbiose bactérienne. Attention toutefois au bilan réel : récoltées **en vert** (haricots verts, pois mangetout, fèves fraîches) avec restitution sur place des fanes et racines, elles laissent un **modeste bonus d'azote** à la culture suivante ; en revanche, récoltées **en grains secs** (haricots secs, lentilles, pois chiches), **70 à 85 % de l'azote fixé est exporté dans les graines** riches en protéines, laissant un bilan azoté net proche de zéro. Pour un véritable enrichissement massif du sol (+40 à +80 kg N/ha), c'est un **engrais vert de légumineuses détruit à la floraison** qui joue ce rôle !
 
 ### Comment vérifier que la symbiose fonctionne réellement chez vous ?
 Arrachez une racine d'un pied de haricot ou de fève au moment de la floraison et coupez au couteau l'une des petites boules (**nodosités**) fixées sur les radicelles :
@@ -50,7 +50,7 @@ Arrachez une racine d'un pied de haricot ou de fève au moment de la floraison e
 1. **Zéro compost sur la planche de Fabacées** (Année 4 de rotation) : force la plante à activer ses nodosités et évite un feuillage mou qui attire les pucerons.
 2. **Température de sol stricte pour le haricot** : **≥ 15 °C** dans le sol (20 °C idéal). En sol froid et humide (10–12 °C), les graines pourrissent ou se font dévorer par la **mouche des semis** (*Delia platura*) avant même de sortir ! Privilégiez **2 à 3 séries décalées** (mi-mai, mi-juin, mi-juillet) de 2 m de rang plutôt qu'un semis géant impossible à cueillir d'un coup.
 3. **Haricots à rames vs nains** : sur la même surface au sol, un haricot à rames palissé sur tipi ou filet à 2 m de haut produit **2 à 3 fois plus longtemps et deux fois plus de kilos au m²** que le nain, et se cueille debout sans mal de dos ! En revanche, le nain produit plus tôt (55 j vs 70 j) : combinez **1 série de nains en mai + 1 rang à rames en juin** pour une abondance continue jusqu'en octobre !
-4. **Règle de fin de cycle** : coupez toujours les tiges au ras du sol en laissant les racines en terre — et semez ensuite des cultures gourmandes (choux d'automne, épinards, ou tomates au printemps suivant) qui capteront l'azote libéré !
+4. **Règle de fin de cycle (indispensable pour le bonus azoté !)** : coupez les tiges au ras du sol en laissant les racines en terre **ET laissez les fanes coupées en paillis sur la planche** (environ **70 % de l'azote résiduel** se trouve dans les parties aériennes, et non uniquement dans les racines !). Après une récolte en vert dont les fanes restent sur place, enchaînez avec une culture exigeante (choux d'automne, épinards ou tomates au printemps suivant) qui valorisera cet apport.
 
 ## Atelier interactif : générateur de séries successives (salades & haricots)
 

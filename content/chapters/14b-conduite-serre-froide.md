@@ -21,7 +21,7 @@ Beaucoup de débutants achètent une serre en pensant qu'elle « chauffe » la n
 Pour gagner un véritable coussin antigel sans un watt d'électricité, combinez deux lames d'air immobiles :
 - Le **tunnel fermé** bloque 100 % du vent et stocke la chaleur solaire de la journée dans la masse du sol.
 - À l'intérieur, de petits arceaux recouverts d'un **voile d'hivernage P17 ou P30** posé le soir (et relevé le matin au soleil) créent une seconde poche d'air immobile au ras des plantes.
-- **Gain cumulé mesuré :** **+5 à +8 °C** lors des gelées matinales ! Quand il fait −7 °C dehors, vos épinards, laitues, radis et jeunes navets restent autour de 0 °C et repartent dès le premier rayon de soleil.
+- **Gain cumulé réaliste :** **+3 à +5 °C** avec un tunnel fermé + voile P17 lors d'une nuit calme de gel radiatif (jusqu'à **+5 à +6 °C** avec un P30 ou une double épaisseur après une journée ensoleillée ayant bien rechargé l'inertie thermique du sol — et seulement **+2 à +3 °C** lors d'une vague de froid advective prolongée sous ciel couvert). Quand il fait **−5 °C** dehors par nuit claire, vos épinards, laitues, radis et jeunes navets restent autour de **0 °C** et repartent dès le premier rayon de soleil.
 
 {{figure:chauffage-serre-voile-double.webp|Planche 1 — La double couverture passive sous serre froide par matinée givrée : de petits arceaux habillés d'un voile d'hivernage P17/P30 à l'intérieur du tunnel créent une seconde lame d'air immobile qui protège salades, épinards et radis sans aucun chauffage électrique.|Illustration aquarelle en coupe d'une serre froide hivernale avec tunnel bas de voile d'hivernage P17 protégeant des salades et épinards}}
 

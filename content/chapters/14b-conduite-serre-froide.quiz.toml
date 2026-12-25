@@ -20,13 +20,13 @@ id = "ser-q2"
 kind = "choice"
 prompt = "Quel gain thermique réel permet la « double couverture » (tunnel froid fermé + petits arceaux internes recouverts d'un voile P17/P30) lors d'une nuit de gel radiatif ?"
 options = [
-  "À peine +1 à +2 °C, car un voile non tissé laisse passer l'essentiel du rayonnement infrarouge.",
-  "+5 à +8 °C grâce aux deux lames d'air immobiles, sans aucune consommation électrique.",
-  "Environ +12 à +15 °C par effet de serre cumulé, ce qui permet de cultiver des tomates en janvier.",
-  "+2 à +3 °C au mieux, l'intérêt principal du voile interne étant surtout de bloquer les courants d'air."
+  "À peine +0,5 à +1 °C, car un voile non tissé laisse s'échapper toute la chaleur stockée dans le sol.",
+  "+3 à +5 °C avec un P17 (jusqu'à +5 à +6 °C avec P30 après une journée ensoleillée), sans électricité.",
+  "Environ +12 à +15 °C par effet de serre cumulé, permettant de cultiver des tomates en janvier.",
+  "Aucun gain thermique la nuit : le voile interne sert uniquement à empêcher la condensation de tomber."
 ]
 correct_index = 1
-explanation = "Un tunnel simple gagne à peine +1 à +2 °C en nuit claire, mais l'ajout d'une seconde lame d'air sous voile P17/P30 porte le gain réel à +5 à +8 °C."
+explanation = "Un tunnel simple gagne à peine +1 à +2 °C par nuit claire ; l'ajout d'une seconde lame d'air sous P17 porte le gain passif à +3 à +5 °C lors d'un gel radiatif (jusqu'à +5 à +6 °C avec P30 ou double épaisseur après une belle journée ensoleillée, mais seulement +2 à +3 °C lors d'une vague de froid advective nuageuse)."
 
 [[questions]]
 id = "ser-q3"

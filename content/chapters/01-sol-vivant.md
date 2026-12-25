@@ -50,7 +50,7 @@ Vous n'avez besoin d'aucun laboratoire pour connaître la texture de votre terre
 5. Posez le bocal à plat sans plus le bouger :
    - Au bout de **1 minute**, tout le **sable** est déjà tombé au fond. Faites une marque au feutre.
    - Au bout de **2 heures**, le **limon** s'est déposé au-dessus du sable. Seconde marque.
-   - Au bout de **24 à 48 heures**, l'**argile** finit de se déposer en haut. Troisième marque.
+   - Au bout de **24 à 48 heures**, l'essentiel de l'**argile** s'est déposé en haut (les plus fines particules d'argile colloïdale peuvent toutefois garder l'eau légèrement trouble pendant plusieurs jours). Troisième marque.
 
 Essayez l'atelier interactif ci-dessous pour apprendre à interpréter n'importe quel résultat de bocal et savoir quoi faire sur votre terrain :
 
@@ -94,9 +94,9 @@ Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 �
 
 ### Estimer son pH à la maison (et quand faire analyser en laboratoire)
 
-- **Le test du vinaigre blanc** : versez une cuillère à soupe de vinaigre blanc sur une petite poignée de terre humide. Si cela mousse nettement (effervescence de `CO₂`), votre sol est riche en **calcaire actif** (la fraction fine et très réactive du calcaire qui peut bloquer l'absorption du fer, voir [chapitre 12.3](/cours/rehabiliter-sols-difficiles) — pH souvent supérieur à 7,5).
+- **Le test du vinaigre blanc** : versez une cuillère à soupe de vinaigre blanc sur une petite poignée de terre humide. Si cela mousse nettement (effervescence de `CO₂`), votre sol contient du **calcaire libre (calcaire total)**, c'est-à-dire des carbonates de calcium (pH souvent supérieur à 7,5). Attention : ce test domestique ne distingue pas le **calcaire actif** — la fraction fine et très réactive qui bloque l'absorption du fer — que seule une analyse en laboratoire peut quantifier (voir [chapitre 12.3](/cours/rehabiliter-sols-difficiles)).
 - **Les bandelettes ou kits colorimétriques (~5 €)** : disponibles en jardinerie ou pharmacie, ils permettent de mesurer un mélange de terre et d'eau de pluie (ou déminéralisée) à 0,5 unité près.
-- **L'analyse en laboratoire (indispensable en ville)** : si vous jardinez en zone urbaine, périurbaine ou sur un ancien terrain remblayé, une analyse dédiée vaut largement son coût pour vérifier l'absence de **métaux lourds** — des éléments métalliques toxiques issus d'anciennes pollutions humaines (plomb d'anciennes peintures ou essences, cadmium, arsenic, mercure) qui peuvent s'accumuler dans le sol et passer dans les légumes-racines et légumes-feuilles (voir le protocole complet de précaution au [chapitre 12.3](/cours/rehabiliter-sols-difficiles)).
+- **L'analyse en laboratoire (indispensable en ville)** : si vous jardinez en zone urbaine, périurbaine ou sur un ancien terrain remblayé, une analyse dédiée vaut largement son coût pour vérifier l'absence de **métaux lourds et métalloïdes assimilés** (éléments traces toxiques) issus d'anciennes pollutions humaines — plomb d'anciennes peintures ou essences, cadmium, mercure, ainsi que le **métalloïde arsenic** — qui peuvent s'accumuler dans le sol et passer dans les légumes-racines et légumes-feuilles (voir le protocole complet de précaution au [chapitre 12.3](/cours/rehabiliter-sols-difficiles)).
 
 {{widget:atelier-cah-ph|Laboratoire du Complexe Argilo-Humique (CAH) & du pH}}
 
@@ -130,7 +130,7 @@ Pendant des générations, on a appris qu'un « jardin propre » devait être b�
 
 Dans un sol non retourné :
 - **De 0 à 10 cm** vivent des milliards de micro-organismes **aérobies** (qui ont besoin d'oxygène) et des champignons qui décomposent les feuilles mortes et le compost.
-- **Plus bas** vivent d'autres espèces adaptées à la pénombre et au manque d'air.
+- **Plus bas** (au-delà de 10 cm, alors que la lumière ne dépasse déjà pas 1 à 2 mm de profondeur) vivent d'autres communautés microbiennes adaptées à moins de matière organique fraîche et à une disponibilité en oxygène progressivement plus faible (voire à des zones anoxiques dans les horizons profonds ou tassés).
 - **Entre les deux**, les vers de terre anéciques creusent des galeries verticales qui servent à la fois de tuyaux d'arrosage naturel et d'autoroutes pour les racines de vos carottes ou tomates.
 
 Si vous retournez la motte avec une bêche :

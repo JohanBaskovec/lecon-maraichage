@@ -24,7 +24,7 @@ season = "Fin d'hiver"
 headline = "Réveiller la pépinière au chaud et planter les premiers rustiques"
 summary = "Les jours rallongent nettement : c'est le moment des semis précoces au chaud (poivrons, aubergines, poireaux) et de l'installation de la couche chaude."
 tasks = [
-  "Lancez les semis au chaud (22–26 °C) des poivrons, piments et aubergines, ainsi que les premiers poireaux et laitues sous abri.",
+  "Lancez les semis au chaud (22–26 °C) des poivrons, piments et aubergines, et séparément au frais sous abri (15–18 °C) les premiers poireaux et laitues (la laitue entre en thermodormance au-delà de 24 °C).",
   "Montez une couche chaude sous châssis froid si vous souhaitez prendre 3 semaines d'avance sans électricité.",
   "En sol ressuyé (jamais collant !), plantez ail rose, échalotes et framboisiers/groseilliers à racines nues.",
   "Étalez 2 à 3 cm de compost mûr en surface des planches prévues pour les légumes gourmands.",
@@ -136,7 +136,7 @@ season = "Début d'automne"
 headline = "Derniers semis d'hiver, engrais verts et récoltes de garde"
 summary = "La rosée matinale revient et les nuits rafraîchissent : on sécurise la couverture hivernale du sol et on stocke les premières réserves."
 tasks = [
-  "Semez un engrais vert (moutarde + phacélie, ou seigle + vesce) sur chaque planche libérée pour piéger les nitrates avant les pluies.",
+  "Semez un engrais vert (moutarde blanche hors planches de Brassicacées + phacélie, ou seigle + vesce) sur chaque planche libérée pour piéger les nitrates avant les pluies.",
   "Terminez les semis d'épinards d'hiver, mâche et laitues d'hivernage, et plantez des aromatiques vivaces (thym, ciboulette, oseille).",
   "Arrachez les pommes de terre de garde par temps sec en ramassant absolument chaque tubercule oublié.",
   "Coupez les haricots au ras du sol (laissez les racines azotées en terre) et récoltez les tomates mûres avant les pluies longues.",

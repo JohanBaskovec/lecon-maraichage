@@ -28,14 +28,14 @@ Un plan de culture professionnel ne part **jamais** de la graine : il part toujo
 
 Sur une planche permanente bien nourrie et libérée proprement (grâce à la culture sur mottes qui fait gagner 3 à 5 semaines d'occupation au champ !), le sol ne reste jamais vide d'avril à octobre :
 
-- **Planche ultra-rapide (3 rotations / an)** :
-  - *Mars → fin avril* (45 j) : **Radis & navets primeurs** (ou épinards de printemps).
-  - *Début mai → fin juillet* (80 j) : **Haricots verts** (ou 2 séries de laitues / mesclun).
-  - *Fin août → décembre* (110 j) : **Mâche, épinards d'hiver ou radis noirs**.
+- **Planche ultra-rapide (3 rotations / an, 3 familles distinctes)** :
+  - *Mars → fin avril* (45 j) : **Radis & navets primeurs** *(Brassicacées)*.
+  - *Début mai → fin juillet* (80 j) : **Haricots verts** *(Fabacées)* — ou 2 séries de laitues / mesclun *(Astéracées)*.
+  - *Fin août → décembre* (110 j) : **Mâche** *(Caprifoliacées)* ou **épinards d'hiver** *(Amaranthacées)* — **sans jamais répéter la famille du printemps** (pas de radis noir après radis/navet, ni d'épinard d'hiver après épinard de printemps !).
 - **Planche d'été gourmande (2 rotations + engrais vert)** :
   - *Mars → mi-mai* (55 j) : **Laitues primeurs ou radis** (récoltés juste avant la plantation des légumes d'été !).
   - *Mi-mai → début octobre* (140 j) : **Tomates, poivrons ou aubergines** (avec basilic au pied).
-  - *Octobre → mars* : **Engrais vert hivernal** (seigle + vesce ou phacélie) ou compost + paillage.
+  - *Octobre → mars* : **Engrais vert hivernal rustique** (**seigle + vesce d'hiver**, ou avoine/féverole d'hiver) ou compost + paillage — *la phacélie, gélive, se sème plus tôt (fin août–septembre) en interculture d'automne.*
 - **Planche longue (1 culture principale + interculture)** :
   - *Mars → fin mai* (75 j) : **Petits pois / pois gourmands** (qui fixent de l'azote gratuit !).
   - *Juin → février* (210 j) : **Poireaux d'hiver ou choux de Bruxelles / kale** qui profitent directement de l'azote laissé par les pois !

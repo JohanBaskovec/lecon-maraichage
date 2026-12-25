@@ -23,7 +23,7 @@ const SCENARIOS = [
       "Dix jours après un semis de carottes, des centaines de minuscules herbes de 1 cm pointent entre vos rangs. Vous voulez les couper en 3 minutes sans vous baisser.",
     answer: "sarcloir",
     explain:
-      "Le sarcloir oscillant tranche ces plantules au stade « fil blanc » juste sous la surface, en travaillant debout d'un léger mouvement de va-et-vient.",
+      "Le sarcloir oscillant tranche ces plantules au stade cotylédons (juste après le stade « fil blanc ») juste sous la surface, en travaillant debout d'un léger mouvement de va-et-vient.",
   },
   {
     prompt:

@@ -38,13 +38,13 @@ Un terreau juste humide comme pour des godets s'effondre dès qu'on démoule la 
 
 Dès le mois de février, comment faire germer des tomates, poivrons ou premiers radis dans un jardin sans serre chauffée ni câble électrique ? Les maraîchers parisiens du XIXᵉ siècle ont perfectionné une méthode d'une efficacité redoutable : la **couche chaude**.
 
-{{figure:couche-chaude-chassis.webp|Planche 3 — Coupe d'une couche chaude sous châssis vitré en fin d'hiver : au fond, 35 cm de fumier frais pailleux en fermentation aérobie dégagent une douce chaleur continue ; au-dessus, 15 cm de terreau fin accueillent laitues, radis et jeunes tomates, tandis qu'une cale entrouvre la vitre pour évacuer l'excès de vapeur.|Illustration aquarelle en coupe d'une couche chaude dans un châssis en bois montrant la couche de fumier pailleux fumant, le terreau et les jeunes plants}}
+{{figure:couche-chaude-chassis.webp|Planche 3 — Coupe d'une couche chaude sous châssis vitré en fin d'hiver : au fond, 35 cm de fumier frais pailleux en décomposition thermophile aérobie dégagent une douce chaleur continue ; au-dessus, 15 cm de terreau fin accueillent laitues, radis et jeunes tomates, tandis qu'une cale entrouvre la vitre pour évacuer l'excès de vapeur.|Illustration aquarelle en coupe d'une couche chaude dans un châssis en bois montrant la couche de fumier pailleux fumant, le terreau et les jeunes plants}}
 
-Le principe repose sur la **fermentation thermophile aérobie** (exactement la même microbiologie que le tas de compost du [chapitre 3.1](/cours/tracer-une-planche)) :
+Le principe repose sur la **décomposition (respiration) thermophile aérobie** — souvent appelée par abus de langage « fermentation » au jardin, bien qu'une vraie fermentation soit strictement anaérobie (c'est exactement la même microbiologie que le tas de compost du [chapitre 3.1](/cours/tracer-une-planche)) :
 1. On monte dans un coffre en bois (ou directement sous un châssis) un lit de **35 à 40 cm de fumier de cheval frais pailleux** (ou un mélange tontes fraîches + feuilles mortes + paille au rapport C/N ≈ 25–30), bien arrosé et légèrement tassé pour chasser les grosses poches d'air sans asphyxier.
 2. On recouvre de **15 cm de bon terreau ou compost mûr tamisé**, puis on ferme la vitre.
 3. **Le « coup de feu » (jours 3 à 7)** : la température monte brutalement à **50–65 °C** dans le fumier (et 30–35 °C dans le terreau) — **il est interdit de semer à ce stade**, les graines cuiraient !
-4. **La phase utile (semaines 2 à 6)** : dès que le thermomètre planté dans les 15 cm de terreau redescend sous **22–25 °C**, on sème ! La fermentation lente maintient le sol tiède pendant 4 à 6 semaines, même quand il gèle dehors.
+4. **La phase utile (semaines 2 à 6)** : dès que le thermomètre planté dans les 15 cm de terreau redescend sous **22–25 °C**, on sème ! La décomposition aérobie lente maintient le sol tiède pendant 4 à 6 semaines, même quand il gèle dehors.
 
 :::terrain Sécurité thermique : le thermomètre de sol est votre copilote
 Un simple thermomètre à sonde à 10 € évite 100 % des ratés sur couche chaude : il vous dit exactement le jour où le coup de feu retombe sous 25 °C, et vous rappelle d'aérer dès que le soleil de midi fait grimper l'air sous vitre au-delà de 24 °C.

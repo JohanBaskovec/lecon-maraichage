@@ -63,21 +63,21 @@ const CASES = [
   },
   {
     id: "pos-4",
-    title: "Conserver vos potimarrons, butternuts et oignons jaunes jusqu'en mars",
+    title: "Conserver vos potimarrons, butternuts et tresses d'ail jusqu'en mars",
     scene:
       "Vous hésitez entre une cave humide à 6 °C (90 % HR) et un cellier sec et ventilé à 13–15 °C (60 % HR).",
     options: [
       {
-        label: "Le cellier tempéré sec et ventilé (12–16 °C, 55–65 % HR — Zone 3), après un bon ressuyage/curing en plein air au sec",
+        label: "Le cellier tempéré sec et ventilé (12–16 °C, 55–65 % HR — Zone 3), après un bon ressuyage/curing en plein air au sec (les oignons de garde se conservent plutôt au sec à 0–4 °C, 65–70 % HR)",
         ok: true,
         feedback:
-          "Impeccable ! Courges d'hiver, ail et oignons craignent par-dessus tout le froid humide qui déclenche pourritures et reprise de germination.",
+          "Impeccable ! Courges d'hiver et ail craignent le froid humide (l'ail évite la plage 4–10 °C qui lève sa dormance), alors que les oignons de garde se conservent 9 mois au froid sec (0–4 °C, 65–70 % HR) car 10–15 °C accélère leur germination.",
       },
       {
         label: "La cave humide à 6 °C, empilés en tas les uns sur les autres sans aération",
         ok: false,
         feedback:
-          "Dans une cave froide à 90 % d'humidité, potimarrons et oignons pourrissent en quelques semaines.",
+          "Dans une cave froide à 90 % d'humidité, potimarrons et ail pourrissent ou germent en quelques semaines.",
       },
     ],
   },

@@ -19,35 +19,32 @@ if (host) {
 
     let mixName = "";
     let species = [];
-    let doseGPerM2 = 14;
     let destruction = "";
     let waitNote = "Attendez 2 à 3 semaines avant un semis fin (carotte/radis), ou 7–10 jours avant un repiquage en motte.";
 
     if (s.season === "ete") {
       mixName = "Mélange express d'interculture (6–8 semaines)";
       species = [
-        { name: "Sarrasin (blé noir)", pct: 60, role: "Couverture éclair en 10 j, bloque adventices" },
-        { name: "Phacélie", pct: 40, role: "Chevelu fin, mellifère, 100 % neutre en rotation" },
+        { name: "Sarrasin (blé noir)", gPerM2: 4.5, role: "Couverture éclair en 10 j, bloque adventices" },
+        { name: "Phacélie", gPerM2: 0.4, role: "Chevelu fin, mellifère, 100 % neutre en rotation" },
       ];
-      doseGPerM2 = 10;
       destruction =
         "Fauchage manuel au ras dès le début de floraison (6–7 semaines, avant toute graine !), puis laisser en paillis sur place.";
     } else if (s.season === "automne_tardif") {
       mixName = avoidLegume
-        ? "Couvert rustique d'hiver sans Fabacées (seigle + phacélie/avoine)"
+        ? "Couvert rustique d'hiver sans Fabacées (seigle + céréale d'hiver)"
         : "Biomax rustique d'hiver (seigle + légumineuse)";
       if (avoidLegume) {
         species = [
-          { name: "Seigle d'hiver", pct: 70, role: "Chevelu racinaire dense, résiste à −20 °C" },
-          { name: "Phacélie (ou avoine rude)", pct: 30, role: "Couverture rapide neutre sans légumineuse" },
+          { name: "Seigle d'hiver", gPerM2: 10.0, role: "Chevelu racinaire dense, résiste à −20 °C" },
+          { name: "Avoine d'hiver (ou orge d'hiver)", gPerM2: 6.0, role: "Couverture hivernale rustique sans légumineuse (résiste à −10/−12 °C)" },
         ];
       } else {
         species = [
-          { name: "Seigle d'hiver", pct: 50, role: "Tuteur vertical & carbone structurant (humus)" },
-          { name: "Vesce velue (ou trèfle incarnat)", pct: 50, role: "Fixe N₂ atmosphérique (+80 à 120 uN/ha)" },
+          { name: "Seigle d'hiver", gPerM2: 9.0, role: "Tuteur vertical & carbone structurant (humus)" },
+          { name: "Vesce velue (ou trèfle incarnat : ~1,2 g/m²)", gPerM2: 3.0, role: "Fixe N₂ atmosphérique (+80 à 120 uN/ha)" },
         ];
       }
-      doseGPerM2 = 16;
       destruction =
         "Espèces non gélives : en avril-mai à la floraison/épiaison, fauchez au ras ou couchez à la planche, puis posez une bâche d'occultation opaque 3 semaines (zéro repousse) !";
     } else {
@@ -55,43 +52,44 @@ if (host) {
       if (s.soilIssue === "compacte" && !avoidBrassica && !avoidLegume) {
         mixName = "Biomax décompactant profond (pivots + chevelu)";
         species = [
-          { name: "Féverole (ou pois fourrager)", pct: 50, role: "Pivot puissant + fixation d'azote N₂" },
-          { name: "Radis fourrager (daïkon)", pct: 25, role: "Fissure la semelle compactée jusqu'à 45 cm" },
-          { name: "Phacélie", pct: 25, role: "Agrégation grumeleuse de surface" },
+          { name: "Féverole (ou pois fourrager)", gPerM2: 9.0, role: "Pivot puissant + fixation d'azote N₂" },
+          { name: "Radis fourrager (daïkon)", gPerM2: 0.5, role: "Fissure la semelle compactée jusqu'à 45 cm" },
+          { name: "Phacélie", gPerM2: 0.3, role: "Agrégation grumeleuse de surface" },
         ];
-        doseGPerM2 = 15;
       } else if (avoidBrassica) {
         mixName = "Biomax hivernal sans Brassicacées (spécial avant Choux)";
         species = [
-          { name: "Avoine de printemps", pct: 50, role: "Chevelu dense, gélif sous −6 °C" },
-          { name: "Phacélie", pct: 30, role: "Neutre vis-à-vis des choux (zéro risque hernie)" },
-          { name: "Pois fourrager de printemps (ou vesce de printemps)", pct: 20, role: "Apport d'azote pour les futurs choux gourmands, gélif sous −6 °C" },
+          { name: "Avoine de printemps", gPerM2: 6.0, role: "Chevelu dense, gélif sous −6 °C" },
+          { name: "Pois fourrager de printemps (ou vesce de printemps)", gPerM2: 8.0, role: "Apport d'azote pour les futurs choux gourmands, gélif sous −6 °C" },
+          { name: "Phacélie", gPerM2: 0.4, role: "Neutre vis-à-vis des choux (zéro risque hernie)" },
         ];
-        doseGPerM2 = 14;
       } else if (avoidLegume) {
         mixName = "Couvert piège à nitrates sans Fabacées (avant Haricots/Pois)";
         species = [
-          { name: "Avoine de printemps", pct: 55, role: "Structure les grumeaux et capte les nitrates" },
-          { name: "Moutarde blanche", pct: 25, role: "Levée éclair 4 j + biofumigation douce" },
-          { name: "Phacélie", pct: 20, role: "Neutre et mellifère" },
+          { name: "Avoine de printemps", gPerM2: 7.0, role: "Structure les grumeaux et capte les nitrates" },
+          { name: "Moutarde blanche", gPerM2: 0.6, role: "Levée éclair 4 j + biofumigation douce" },
+          { name: "Phacélie", gPerM2: 0.4, role: "Neutre et mellifère" },
         ];
-        doseGPerM2 = 13;
       } else {
         mixName = "Biomax gélif « zéro effort » pour printemps précoce";
         species = [
-          { name: "Avoine de printemps", pct: 50, role: "Chevelu dense anti-battance" },
-          { name: "Phacélie", pct: 25, role: "Humus fin et fleurs d'automne" },
-          { name: "Moutarde blanche (ou radis)", pct: 25, role: "Pompe à nitrates d'automne" },
+          { name: "Avoine de printemps", gPerM2: 7.0, role: "Chevelu dense anti-battance" },
+          { name: "Moutarde blanche (ou radis fourrager)", gPerM2: 0.5, role: "Pompe à nitrates d'automne" },
+          { name: "Phacélie", gPerM2: 0.4, role: "Humus fin et fleurs d'automne" },
         ];
-        doseGPerM2 = 14;
       }
       destruction = mildWinter
         ? "Attention climat doux (océanique/méditerranéen) : le gel risque de ne pas tout tuer ! Prévoyez un fauchage à la floraison suivi d'une bâche opaque 3 semaines si le couvert repart en mars."
         : "Destruction naturelle par le gel hivernal (−5 à −7 °C) : au printemps, écartez simplement le paillis sec couché pour semer ou planter.";
     }
 
-    const totalGrams = Math.round(s.surfaceM2 * doseGPerM2);
-    return { mixName, species, doseGPerM2, totalGrams, destruction, waitNote };
+    const speciesWithGrams = species.map((sp) => ({
+      ...sp,
+      grams: Math.max(1, Math.round(s.surfaceM2 * sp.gPerM2)),
+    }));
+    const doseGPerM2 = Number(species.reduce((acc, sp) => acc + sp.gPerM2, 0).toFixed(1));
+    const totalGrams = speciesWithGrams.reduce((acc, sp) => acc + sp.grams, 0);
+    return { mixName, species: speciesWithGrams, doseGPerM2, totalGrams, destruction, waitNote };
   }
 
   function update() {
@@ -107,14 +105,12 @@ if (host) {
     if (out) {
       out.innerHTML = `
         <div class="lab-diagnosis is-ok" aria-live="polite">
-          <p><strong>${escapeHtml(rec.mixName)}</strong> — Dose totale : <strong>${rec.totalGrams} g de graines</strong> (${rec.doseGPerM2} g/m²)</p>
+          <p><strong>${escapeHtml(rec.mixName)}</strong> — Dose totale : <strong>${rec.totalGrams} g de graines</strong> (${String(rec.doseGPerM2).replace(".", ",")} g/m²)</p>
           <ul>
             ${rec.species
               .map(
                 (sp) =>
-                  `<li><strong>${escapeHtml(sp.name)} (${sp.pct} % · ${Math.round(
-                    (rec.totalGrams * sp.pct) / 100
-                  )} g)</strong> — ${escapeHtml(sp.role)}</li>`
+                  `<li><strong>${escapeHtml(sp.name)} (${String(sp.gPerM2).replace(".", ",")} g/m² · ${sp.grams} g)</strong> — ${escapeHtml(sp.role)}</li>`
               )
               .join("")}
           </ul>

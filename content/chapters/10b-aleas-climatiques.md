@@ -6,7 +6,7 @@ La résilience d'un maraîcher sur sol vivant ne consiste pas à « contrôler �
 
 ## 1. Canicule (> 35 °C) : protéger la photosynthèse et le pollen
 
-Passé **32–34 °C**, la plupart des légumes tempérés ferment leurs stomates pour éviter la déshydratation : la photosynthèse ralentit brutalement et le pollen des tomates, poivrons ou haricots devient temporairement stérile — c'est la **coulure thermique** (les fleurs tombent sans former de fruits). Quant aux laitues, épinards et radis, la chaleur du sol bloque leur germination (dormance thermique au-dessus de 24–26 °C) et déclenche une montaison immédiate.
+Passé **32–34 °C**, la plupart des légumes tempérés ferment leurs stomates pour éviter la déshydratation : la photosynthèse ralentit brutalement et le pollen des tomates, poivrons ou haricots devient temporairement stérile — c'est la **coulure thermique** (les fleurs tombent sans former de fruits). Quant aux **laitues, épinards et mâches**, la chaleur du sol bloque leur germination (**dormance thermique** au-dessus de 24–26 °C) ; quant à la chaleur associée aux jours longs, elle déclenche une montaison rapide des laitues, des épinards et des **radis** (qui germent très bien entre 20 et 30 °C, mais deviennent alors creux et piquants).
 
 {{figure:voile-ombrage-canicule.webp|Planche 1 — Voile d'ombrage léger (30–50 %) tendu sur arceaux au-dessus d'une planche paillée de laitues et de tomates avec oya enterrée : la température sous voile chute de 4 à 6 °C aux heures les plus brûlantes.|Illustration aquarelle d'une planche de tomates et laitues protégée par un voile d'ombrage beige sur arceaux, paillis de paille épais et oya en terre cuite}}
 
@@ -27,7 +27,7 @@ Une nuit claire, sans vent, après un passage pluvieux de fin avril ou mi-mai su
 
 - **Le réflexe préventif de la veille à 18 h** : posez un **voile P17 en double épaisseur** sur arceaux (gain de +3 à +5 °C) en le lestant parfaitement jusqu'au sol pour emprisonner la chaleur rayonnée par la terre. Évitez que le voile ne touche directement le feuillage humide : la condensation qui gèle sur le tissu brûle les feuilles au point de contact.
 - **L'astuce physique du sol humide** : un sol légèrement humide (arrosé en début d'après-midi la veille) emmagasine bien plus de chaleur solaire et la restitue la nuit qu'un sol sec ou fraîchement paillé de paille claire isolante !
-- **Si un jeune plant a pris le gel** : n'arrachez rien dans la précipitation ! Arrosez très légèrement à l'eau froide avant le lever du soleil pour ralentir le dégel cellulaire, ombrez la plante pendant la matinée et attendez 5 à 7 jours : beaucoup de pommes de terre ou de haricots repartent vigoureusement depuis les bourgeons bas.
+- **Si un jeune plant a pris le gel** : n'arrachez rien dans la précipitation ! **Ombrez la plante dès l'aube** avant l'arrivée du soleil direct (pour éviter un dégel brutal des tissus gelés) et attendez 5 à 7 jours : les **pommes de terre** repartent souvent vigoureusement depuis les yeux souterrains du tubercule et une **tomate** dont seule l'extrémité a été touchée peut émettre un bourgeon axillaire sain, tandis que les **haricots** (à germination épigée, sans bourgeon souterrain) et les **courgettes** noircis par le gel doivent être ressemés ou replantés.
 
 ## 3. Orage de grêle : calme, tri et rebond rapide
 

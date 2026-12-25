@@ -108,9 +108,9 @@ test("computeRainwaterTank calculates harvestable roof volume and mulched autono
   assert.ok(res.autonomyWeeks > bare.autonomyWeeks * 1.9);
 });
 
-test("computeBrineSalt computes 2% dry-salting and 3% brine salt mass", () => {
+test("computeBrineSalt computes 2% dry-salting and 4% brine salt mass", () => {
   assert.equal(computeBrineSalt("dry", 1500).saltG, 30);
-  assert.equal(computeBrineSalt("brine", 2).saltG, 60);
+  assert.equal(computeBrineSalt("brine", 2).saltG, 80);
 });
 
 
@@ -132,8 +132,9 @@ test("computeBalconyBox calculates volume, 50/30/20 mix, and 350 kg/m² safety l
   assert.ok(heavySoil.loadKgM2 > 350);
 });
 
-test("computeIrrigationMinutes computes exact T-Tape runtime and checks source flow capacity", () => {
-  // 3 lines * 5 L/h/m = 15 L/h per linear m -> 18.75 mm/h on 0.8 m bed.
+test("computeIrrigationMinutes computes exact T-Tape and micro-sprinkler runtimes with efficiency and wetted width", () => {
+  // 3 lines * 5 L/h/m = 15 L/h per linear m -> 18.75 mm/h (18.8) on 0.8 m bed.
+  // Net 10 mm / 0.90 drip efficiency = 11.1 mm gross -> ~35 min.
   // 4 beds of 15 m -> 4 * 15 * 15 = 900 L/h <= 1530 L/h (85% of 1800).
   const ok = computeIrrigationMinutes({
     isSprinkler: false,
@@ -146,11 +147,30 @@ test("computeIrrigationMinutes computes exact T-Tape runtime and checks source f
     mulched: false,
     sourceFlowLh: 1800,
   });
-  assert.equal(ok.targetMm, 10);
+  assert.equal(ok.netTargetMm, 10);
+  assert.equal(ok.targetMm, 11.1);
   assert.equal(ok.mmPerHour, 18.8);
+  assert.equal(ok.wettedAreaM2, 48);
   assert.equal(ok.zoneFlowLh, 900);
   assert.equal(ok.flowOk, true);
-  assert.equal(ok.minutes, 32);
+  assert.equal(ok.minutes, 35);
+
+  // Micro-sprinkler wets bed + 0.4 m path (1.2 m pitch -> 72 m² vs 48 m² beds), efficiency 0.80
+  const sprinkler = computeIrrigationMinutes({
+    isSprinkler: true,
+    sprinklerMmPerH: 12.0,
+    bedLengthM: 15,
+    bedsOnZone: 4,
+    etpMmDay: 5,
+    daysBetween: 2,
+    sourceFlowLh: 1800,
+  });
+  assert.equal(sprinkler.totalAreaM2, 48);
+  assert.equal(sprinkler.wettedAreaM2, 72);
+  assert.equal(sprinkler.targetMm, 12.5);
+  assert.equal(sprinkler.zoneFlowLh, 864);
+  assert.equal(sprinkler.totalLiters, 900);
+  assert.equal(sprinkler.minutes, 63);
 
   const overloaded = computeIrrigationMinutes({
     isSprinkler: false,
@@ -163,32 +183,47 @@ test("computeIrrigationMinutes computes exact T-Tape runtime and checks source f
   assert.equal(overloaded.flowOk, false);
 });
 
-test("computeOrganicNpkBalance flags phosphorus overload when relying solely on heavy compost", () => {
+test("computeOrganicNpkBalance uses ITAB P2O5/K2O values, no coverK creation, and flags P overload", () => {
   const balanced = computeOrganicNpkBalance({
     targetN: 18,
     targetP: 6.5,
     targetK: 26,
     moPct: 4,
     coverCrop: true,
-    compostKgM2: 6,
-    hornGM2: 30,
-    kaliGM2: 20,
+    compostKgM2: 3,
+    hornGM2: 20,
+    kaliGM2: 15,
   });
   assert.equal(balanced.pOverload, false);
-  assert.ok(balanced.pctN >= 95 && balanced.pctN <= 130);
+  assert.ok(balanced.pctN >= 95 && balanced.pctN <= 115);
+  assert.ok(balanced.pctP >= 100 && balanced.pctP <= 150);
+  assert.ok(balanced.pctK >= 90 && balanced.pctK <= 115);
 
-  const compostOnly = computeOrganicNpkBalance({
+  // Cover crops recycle K rather than creating net K
+  const noCover = computeOrganicNpkBalance({
     targetN: 18,
     targetP: 6.5,
     targetK: 26,
     moPct: 4,
     coverCrop: false,
-    compostKgM2: 20,
+    compostKgM2: 3,
+    hornGM2: 20,
+    kaliGM2: 15,
+  });
+  assert.equal(noCover.totalK, balanced.totalK);
+
+  const compostHeavy = computeOrganicNpkBalance({
+    targetN: 18,
+    targetP: 6.5,
+    targetK: 26,
+    moPct: 4,
+    coverCrop: false,
+    compostKgM2: 6,
     hornGM2: 0,
     kaliGM2: 0,
   });
-  assert.equal(compostOnly.pOverload, true);
-  assert.ok(compostOnly.pctP > 200);
+  assert.equal(compostHeavy.pOverload, true);
+  assert.ok(compostHeavy.pctP > 200);
 });
 
 test("buildCalendarIcs generates valid RFC 5545 VCALENDAR with climate-adapted monthly VEVENTs", () => {

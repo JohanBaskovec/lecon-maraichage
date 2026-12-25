@@ -183,7 +183,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Attendre le passage du coup de froid (ou poser un double voile P17 sur arceaux sans toucher les feuilles), puis planter à 60 cm d'écart avec tige de tomate enterrée",
           effects: { soil: 4, water: 2, bio: 4, harvest: 7 },
           lesson:
-            "Gestion impeccable ! Le double P17 sur arceaux gagne +3 à +5 °C, et espacer les tomates à 60 cm prévient le mildiou tout l'été (Ch. 6.2 & 10.2).",
+            "Gestion impeccable ! Le double P17 sur arceaux gagne +2 à +4 °C, et espacer les tomates à 60 cm prévient le mildiou tout l'été (Ch. 6.2 & 10.2).",
         },
         {
           label: "Planter dès le 2 mai très serré (12 tomates sur 4 m) sans protection pour gagner deux semaines",
@@ -396,7 +396,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Replanter tomates et pommes de terre exactement sur la même planche l'an prochain puisque les tuteurs y sont déjà",
           effects: { soil: -6, water: 0, bio: -4, harvest: 0.5 },
           lesson:
-            "Répéter les Solanacées au même emplacement accumule spores de mildiou et fatigue du sol : décalez toujours vos tuteurs sur la planche suivante (Ch. 5.1) !",
+            "Répéter les Solanacées au même emplacement accumule les maladies telluriques (alternariose, fusariose, verticilliose, nématodes) et laisse les repousses de pommes de terre relancer le mildiou : décalez toujours vos tuteurs sur la planche suivante (Ch. 5.1) !",
         },
         {
           label: "Passer directement de 12 m² à 400 m² en mars prochain sans standardiser ni outils adaptés",

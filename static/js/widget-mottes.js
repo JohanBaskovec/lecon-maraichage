@@ -12,11 +12,12 @@ function mountMottesLab() {
   let done = isExerciseCompletedLocal("simulateur-mottes");
 
   function evalHotbedTemp(day) {
-    // Courbe réaliste : montée rapide jours 1-4 -> coup de feu 34°C jour 5 -> descente douce 24°C jour 10 -> 19°C jour 25
+    // Courbe réaliste : montée rapide jours 1-4 -> pic coup de feu 34°C jours 4-5 -> ≤25°C dès jour 8 -> 24°C jour 10 -> ~19°C jour 25
     if (day <= 4) return Math.round(12 + day * 5.5);
-    if (day <= 7) return Math.round(34 - (day - 4) * 1.2);
-    if (day <= 14) return Math.round(30 - (day - 7) * 1.2);
-    return Math.max(15, Math.round(22 - (day - 14) * 0.3));
+    if (day === 5) return 34;
+    if (day <= 8) return Math.round(34 - (day - 5) * 3);
+    if (day <= 10) return Math.round(25 - (day - 8) * 0.5);
+    return Math.max(15, Math.round(24 - (day - 10) * 0.33));
   }
 
   function evaluate() {

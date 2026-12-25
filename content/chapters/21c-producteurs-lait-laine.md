@@ -30,14 +30,14 @@ Si vous ne voulez pas l'astreinte quotidienne de la traite, les **moutons rustiq
 
 ## 3. Le pâturage tournant dynamique : la clé contre les parasites
 
-{{figure:paturage-tournant-laine-lait.webp|Planche 2 — À gauche : rotation de 4 paddocks courts (3–5 jours de pâture, 25–35 jours de repos) pour laisser repousser l'herbe et briser le cycle des parasites internes. À droite : double valorisation du lait cru et de la laine brute au potager.|Schéma naturaliste combinant un pâturage tournant en 4 parcelles et les filières fermières lait/fromage/lactosérum et laine brute en paillage}}
+{{figure:paturage-tournant-laine-lait.webp|Planche 2 — À gauche : rotation en paddocks courts (3–4 jours de pâture sans raser sous 6–8 cm, puis 25–40 jours de repos pour la repousse de l'herbe) à combiner avec fauche ou repos long pour assainir la parcelle. À droite : double valorisation du lait cru et de la laine brute au potager.|Schéma naturaliste combinant un pâturage tournant en 4 parcelles et les filières fermières lait/fromage/lactosérum et laine brute en paillage}}
 
 Laisser deux brebis ou deux chèvres toute l'année sur le même petit enclos fixe provoque deux catastrophes rapides : **le surpâturage** (l'herbe rase laisse place aux chardons et rumex) et **l'infestation par les strongles digestifs** (les animaux broutent au ras de leurs propres crottes où éclosent les larves parasites).
 
 La solution biologique s'appelle le **pâturage tournant dynamique** :
 1. Divisez votre prairie en **4 à 8 petits paddocks** (clôture électrique adaptée ou filets électrifiés tendus — attention aux filets détendus où les chèvres à cornes s'emmêlent !).
-2. Faites pâturer chaque paddock **courtement (3 à 5 jours)** puis déplacez les animaux avant qu'ils ne rasent l'herbe sous 5–6 cm.
-3. Laissez chaque paddock **au repos 25 à 40 jours** : l'herbe refait ses réserves racinaires et la pression parasitaire diminue fortement avant le retour du troupeau (surtout par temps ensoleillé).
+2. Faites pâturer chaque paddock **courtement (3 à 4 jours)** et **sortez les animaux avant que l'herbe ne descende sous 6–8 cm de hauteur résiduelle** : c'est le véritable geste protecteur quotidien, car **environ 80 % des larves infestantes (L3) de strongles restent concentrées dans les 5 premiers centimètres au ras du sol** !
+3. Laissez chaque paddock **au repos 25 à 40 jours** pour que l'herbe reconstitue ses réserves racinaires — mais attention au mythe : **25 à 40 jours de repos ne suffisent PAS à briser le cycle des strongles** (en climat tempéré, les larves L3 survivent 2 à 6 mois et le pic de disponibilité survient souvent entre 20 et 40 jours !). Pour réellement assainir une parcelle, il faut **60 à 90+ jours de repos par été sec**, une **fauche en foin**, ou une **alternance de pâturage avec des bovins ou équidés**, le tout piloté par **coproscopie** et examen des muqueuses (**méthode FAMACHA**).
 4. **Protégez impérativement chaque jeune arbre fruitier** avec un corset grillagé rigide solidement tuteuré à 3 piquets (surtout avec des chèvres !).
 
 :::attention Jamais seul, jamais sans clôture ni foin d'hiver !

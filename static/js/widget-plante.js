@@ -38,7 +38,7 @@ function evaluatePlant(temp, water, light, minerals) {
       tip: "Un sol vivant a besoin de 25 % d'air ! Aérez à la grelinette, ajoutez du compost structurant et espacez les arrosages.",
     };
   }
-  if (temp < 13) {
+  if (temp < 15) {
     return {
       state: "froid",
       stage: "Germination bloquée (sol trop froid)",

@@ -26,7 +26,7 @@ Toutes les plantes potagères ne se fécondent pas de la même façon. C'est leu
   2. Fermez leurs pétales avec un petit bout de **ruban de masquage papier** (ou pince à linge légère) pour bloquer les abeilles à l'aube.
   3. Le lendemain entre **7 h et 9 h**, ouvrez les fleurs, retirez les pétales des fleurs mâles et frottez doucement les étamines chargées de pollen sur le pistil de la fleur femelle.
   4. Refermez la fleur femelle avec le ruban, attachez un **ruban rouge bien visible au pédoncule** pour ne pas la cueillir par erreur, et laissez le fruit atteindre sa maturité complète (écorce dure, pédoncule sec) !
-- **Astuce bonus des 3 espèces de courges** : *Cucurbita maxima* (potimarron, potiron), *Cucurbita moschata* (butternut, musquée) et *Cucurbita pepo* (courgette, pâtisson, spaghetti) **ne se croisent quasiment pas entre elles** ! Vous pouvez donc cultiver 1 variété de chaque espèce côte à côte sans croisement !
+- **Astuce bonus des espèces de courges** : *Cucurbita pepo* (courgette, pâtisson, spaghetti) et *Cucurbita maxima* (potimarron, potiron) **ne se croisent pas entre elles**, ce qui permet de cultiver 1 variété de chacune côte à côte sans hybridation. En revanche, nuance importante : *Cucurbita moschata* (butternut, musquée) **peut occasionnellement se croiser avec *C. maxima*** ; pour garantir une pureté semencière stricte entre *moschata* et *maxima*, préférez la pollinisation manuelle contrôlée !
 
 ### Niveau 3 — Les bisannuelles & allogames par le vent (niveau expert)
 **Carotte, betterave, blette, céleri, panais, poireau, oignon, chou pommé.**
@@ -46,11 +46,13 @@ Au contraire, pratiquez la **sélection massale positive** :
 
 {{figure:porte-graines-vannage.webp|Planche 1 — L'atelier de récolte de semences paysannes : ombelles sèches de carottes en bouquet, gousses de haricots ouvertes à maturité sèche, bocal de fermentation des graines de tomates dans leur pulpe, vannage au vent dans un panier plat pour séparer les balles légères, et sachets kraft datés.|Illustration aquarelle d'un atelier de semences paysannes avec ombelles sèches, vannage en panier d'osier, bocal de fermentation et sachets kraft}}
 
-### Voie humide (tomate, concombre, melon) : la fermentation purificatrice
-Les graines de tomate sont entourées d'un **gel mucilagineux** qui contient des inhibiteurs de germination ET peut porter des bactéries pathogènes (chancre bactérien).
-1. Pressez pulpe + graines de tomates bien mûres dans un bocal propre avec 2 cm d'eau non chlorée.
-2. Laissez fermenter **2 à 4 jours à 20–24 °C** (jusqu'à apparition d'un voile blanc de levures en surface — pas plus, sinon les graines germent !).
-3. Ajoutez de l'eau, remuez : les **bonnes graines denses coulent au fond**, la pulpe et les graines vides flottent ! Décantez 3 fois, rincez au tamis fin et séchez sur assiette en céramique ou filtre à café (jamais sur essuie-tout où elles collent !).
+### Voie humide : fermentation (tomate, concombre) vs simple lavage (melon, courges)
+Attention à ne pas appliquer la fermentation à tous les fruits charnus !
+- **Avec fermentation (tomate et, brièvement, concombre)** : les graines de tomate sont entourées d'un **gel mucilagineux** qui contient des inhibiteurs de germination ET peut porter des bactéries pathogènes (chancre bactérien).
+  1. Pressez pulpe + graines de fruits bien mûrs dans un bocal propre avec 2 cm d'eau non chlorée.
+  2. Laissez fermenter **2 à 4 jours à 20–24 °C pour la tomate** (jusqu'à apparition d'un voile blanc de levures en surface — pas plus, sinon les graines germent !), et **24 à 48 h maximum pour le concombre**.
+  3. Ajoutez de l'eau, remuez : les **bonnes graines denses coulent au fond**, la pulpe et les graines vides flottent ! Décantez 3 fois, rincez au tamis fin et séchez sur assiette en céramique ou filtre à café (jamais sur essuie-tout où elles collent !).
+- **SANS fermentation (melon et courges)** : les graines de **melon** (*Cucumis melo*) et de **courges** ne possèdent **pas de gel inhibiteur** — les laisser fermenter 2 à 4 jours déclenche une **germination prématurée** et ruine définitivement le lot ! Extrayez-les par **simple lavage et décantation à l'eau claire** (frottage au tamis pour détacher les fibres de pulpe), puis **séchez immédiatement** à l'ombre ventilée.
 
 {{figure:extraction-graines-tomates-fermentation.webp|Planche 2 — Extraction de graines de tomates par voie humide : fruits anciens coupés en deux, fermentation douce en bocal de verre pour dissoudre le gel mucilagineux, rinçage au tamis fin en inox puis séchage à l'ombre sur céramique.|Illustration botanique aquarelle de l'extraction de graines de tomates par fermentation en bocal, rinçage au tamis et séchage sur assiette}}
 

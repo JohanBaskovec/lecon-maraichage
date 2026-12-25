@@ -72,7 +72,8 @@ const FB_TARGETS = {
 
   function render(focusSelector = null) {
     const rawScore = Math.round((state.aggregates * 2 + state.roots * 2 + state.smell) / 5);
-    const sq = Math.max(1, Math.min(5, rawScore));
+    const hasSevereAnaerobiosis = state.smell === 5;
+    const sq = Math.max(hasSevereAnaerobiosis ? 4 : 1, Math.min(5, rawScore));
     const prof = VESS_PROFILES[sq];
     const fb = FB_TARGETS[state.target];
     const cottonHint =
@@ -149,6 +150,11 @@ const FB_TARGETS = {
 
       <div class="lab-diagnosis ${prof.tone}" aria-live="polite">
         <p><strong>Score estimé : ${escapeHtml(prof.code)}</strong> — ${escapeHtml(prof.summary)}</p>
+        ${
+          hasSevereAnaerobiosis
+            ? `<p><strong>⚠ Alerte hydromorphie / asphyxie :</strong> la couleur gris-bleuté et l'odeur de vase signalent une anaérobiose sévère (note plancher Sq4 appliquée) — ne travaillez jamais ce sol saturé et traitez en priorité le drainage (planches surélevées, matière organique structurante, zéro piétinement).</p>`
+            : ""
+        }
         <p><strong>Plan d'action structure :</strong> ${escapeHtml(prof.plan)}</p>
         <p><strong>Microbiote visé (${escapeHtml(fb.ratio)}) :</strong> ${escapeHtml(fb.mulch)}</p>
         <p><strong>Activité biologique :</strong> ${escapeHtml(cottonHint)}</p>

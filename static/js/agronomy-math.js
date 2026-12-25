@@ -202,9 +202,10 @@ export function computeRainwaterTank({
   const bedLen = Math.max(1, Math.min(30, Number(bedLengthM) || 4));
   const tank = Math.max(200, Math.min(15000, Number(tankLiters) || 1000));
 
+  const share = Math.max(0.05, Math.min(0.6, Number(summerShare) || 0.2));
   const gardenAreaM2 = Number((bedCount * bedLen * 0.8).toFixed(1));
   const annualCollectL = Math.round(roof * rain * runoffCoeff);
-  const summerCollectL = Math.round(annualCollectL * summerShare);
+  const summerCollectL = Math.round(annualCollectL * share);
 
   // Mulched living soil ~12 L/m²/wk vs bare soil ~25 L/m²/wk in peak summer
   const weeklyNeedL = Math.round(gardenAreaM2 * (mulched ? 12 : 25));
@@ -238,13 +239,18 @@ export function computeRainwaterTank({
 /**
  * Lactofermentation salt calculator (Ch. 10.4).
  * - mode "dry": 2% of vegetable weight in grams (20 g / kg)
- * - mode "brine": 3% of water volume in grams (30 g / L)
+ * - mode "brine": 4% of water volume in grams (40 g / L, yielding ~2% at equilibrium with vegetables)
  */
 export function computeBrineSalt(mode, amount) {
   const val = Math.max(0, Number(amount) || 0);
   if (mode === "brine") {
-    const saltG = Math.round(val * 30);
-    return { saltG, pct: 3, unitLabel: `${val} L d'eau`, note: "30 g de sel non iodé par litre d'eau (saumure à 3 %)" };
+    const saltG = Math.round(val * 40);
+    return {
+      saltG,
+      pct: 4,
+      unitLabel: `${val} L d'eau`,
+      note: "40 g de sel non iodé par litre d'eau (saumure à 4 % pour ~2 % à l'équilibre avec les légumes)",
+    };
   }
   const saltG = Math.round((val * 2) / 100);
   return { saltG, pct: 2, unitLabel: `${val} g de légumes`, note: "2 % du poids des légumes râpés (20 g / kg)" };
@@ -293,6 +299,7 @@ export function computeBalconyBox({
 
 /**
  * Technical drip (T-Tape) & micro-sprinkler hydraulic runtime calculator (Ch. 16.2).
+ * Reference crop coefficient Kc = 1.0 (full canopy; seedbeds under micro-sprinklers typically need Kc ≈ 0.5).
  */
 export function computeIrrigationMinutes({
   isSprinkler = false,
@@ -309,14 +316,18 @@ export function computeIrrigationMinutes({
   const len = Math.max(2, Number(bedLengthM) || 15);
   const beds = Math.max(1, Number(bedsOnZone) || 1);
   const totalAreaM2 = Number((len * 0.8 * beds).toFixed(1));
+  // Overhead micro-sprinklers wet both the 0.8 m cultivated bed and the 0.4 m path (1.2 m total pitch)
+  const wettedAreaM2 = isSprinkler ? Number((len * 1.2 * beds).toFixed(1)) : totalAreaM2;
+  const efficiency = isSprinkler ? 0.8 : 0.9;
   const mulchFactor = mulched && !isSprinkler ? 0.68 : 1.0;
-  const targetMm = Number((etpMmDay * daysBetween * mulchFactor).toFixed(1));
+  const netTargetMm = Number((etpMmDay * daysBetween * mulchFactor).toFixed(1));
+  const targetMm = Number((netTargetMm / efficiency).toFixed(1));
 
   let mmPerHour;
   let zoneFlowLh;
   if (isSprinkler) {
     mmPerHour = Number(sprinklerMmPerH) || 12;
-    zoneFlowLh = Math.round(totalAreaM2 * mmPerHour);
+    zoneFlowLh = Math.round(wettedAreaM2 * mmPerHour);
   } else {
     const lhPerLinearM = (Number(lhPerM) || 5) * Math.max(1, Number(linesPerBed) || 2);
     mmPerHour = Number((lhPerLinearM / 0.8).toFixed(1));
@@ -329,18 +340,23 @@ export function computeIrrigationMinutes({
 
   return {
     totalAreaM2,
+    wettedAreaM2,
+    efficiency,
+    netTargetMm,
     targetMm,
     mmPerHour,
     zoneFlowLh,
     usableFlowLh,
     flowOk,
     minutes,
-    totalLiters: Math.round(totalAreaM2 * targetMm),
+    totalLiters: Math.round(wettedAreaM2 * targetMm),
   };
 }
 
 /**
  * Organic NPK balance helper (g/m², where 10 g/m² = 100 kg/ha) (Ch. 16.4).
+ * Compost ITAB year-1 available estimates: 1.1 g N/kg, 2.5 g P₂O₅/kg available, 6.0 g K₂O/kg.
+ * Cover crops fix N₂ but only recycle existing soil K (no net K creation).
  */
 export function computeOrganicNpkBalance({
   targetN = 18,
@@ -348,13 +364,17 @@ export function computeOrganicNpkBalance({
   targetK = 26,
   moPct = 4,
   coverCrop = true,
-  compostKgM2 = 6,
-  hornGM2 = 30,
-  kaliGM2 = 20,
+  compostKgM2 = 3,
+  hornGM2 = 20,
+  kaliGM2 = 15,
 } = {}) {
-  const totalN = Number((moPct * 1.9 + (coverCrop ? 5.5 : 0) + compostKgM2 * 1.1 + hornGM2 * 0.105).toFixed(1));
-  const totalP = Number((moPct * 0.4 + compostKgM2 * 1.2).toFixed(1));
-  const totalK = Number((moPct * 1.1 + (coverCrop ? 4.0 : 0) + compostKgM2 * 2.5 + kaliGM2 * 0.3).toFixed(1));
+  const soilN = moPct * 1.9; // N mineralization from soil organic matter
+  const soilP = 1.5; // base mineral soil P₂O₅ supply (g/m²)
+  const soilK = 4.0; // base mineral soil K₂O supply (g/m²)
+
+  const totalN = Number((soilN + (coverCrop ? 5.5 : 0) + compostKgM2 * 1.1 + hornGM2 * 0.105).toFixed(1));
+  const totalP = Number((soilP + compostKgM2 * 2.5).toFixed(1));
+  const totalK = Number((soilK + compostKgM2 * 6.0 + kaliGM2 * 0.3).toFixed(1));
 
   const pctN = Math.round((totalN / Math.max(1, targetN)) * 100);
   const pctP = Math.round((totalP / Math.max(1, targetP)) * 100);

@@ -19,15 +19,15 @@ explanation = "La chèvre est une brouteuse de ligneux très agile qui se dresse
 id = "rum-q2"
 kind = "choice"
 image = "paturage-tournant-laine-lait.webp"
-prompt = "Quel est le double bénéfice agronomique et sanitaire du pâturage tournant dynamique (4 à 8 paddocks avec 25–40 jours de repos) ?"
+prompt = "En pâturage tournant dynamique (séjours courts de 3–4 jours), quel est le mécanisme réel qui limite l'ingestion de larves de strongles et comment assainit-on vraiment une parcelle ?"
 options = [
-  "Il supprime totalement le besoin de foin en hiver et de clôtures électriques.",
-  "Il laisse l'herbe reconstituer ses réserves racinaires tout en brisant le cycle des parasites internes (strongles) entre deux passages.",
-  "Il permet de garder une seule brebis isolée sans stress sur 200 m².",
-  "Il dispense de la tonte annuelle des moutons au printemps."
+  "Un repos de 25 à 40 jours tue systématiquement toutes les larves de strongles dans l'herbe.",
+  "Sortir le troupeau en laissant 6–8 cm d'herbe (80 % des larves L3 restent sous 5 cm), et assainir par repos long estival (60–90+ j), fauche en foin ou alternance bovins/équidés.",
+  "Faire raser l'herbe à 1 cm pour que le soleil stérilise immédiatement le sol nu.",
+  "Garder une seule brebis sur un enclos fixe afin de diviser le nombre d'œufs par parcelle."
 ]
 correct_index = 1
-explanation = "En faisant pâturer brièvement (3–5 jours) puis en laissant reposer la parcelle 25–40 jours, on évite le surpâturage et on réduit fortement la réinfestation par les larves de strongles."
+explanation = "25 à 40 jours de repos servent à la repousse de l'herbe, mais ne cassent pas le cycle des strongles (les larves L3 survivent 2 à 6 mois !). La protection au quotidien vient de la hauteur résiduelle de 6–8 cm, complétée par une fauche, un repos estival de 60–90+ jours ou une alternance d'espèces (+ coproscopie/FAMACHA)."
 
 [[questions]]
 id = "rum-q3"

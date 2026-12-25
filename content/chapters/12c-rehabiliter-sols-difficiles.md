@@ -36,7 +36,7 @@ En Champagne, Provence, Jura, Charentes ou sur remblai calcaire, le **carbonate 
 - **Ce qui fonctionne vraiment en sol vivant** :
   1. **Construire un matelas d'humus de surface** (compost de feuilles mortes, broyat de feuillus pré-composté, paillis de foin/feuilles) : les acides humiques et fulviques forment des **chélates organiques naturels** qui rendent le fer assimilable même à pH 8,0 !
   2. **Zéro compactage et zéro excès d'eau froide** : en sol calcaire asphyxié, l'ion bicarbonate (HCO₃⁻) s'accumule et aggrave brutalement la chlorose. Aération douce + arrosage raisonné à l'eau de pluie (non calcaire !) divisent les symptômes par trois.
-  3. **Miser sur les légumes qui adorent le calcaire** : **choux (zéro hernie du chou !)**, **betteraves, épinards, blettes, oignons, ail, poireaux, pois, fèves, asperges, thym, romarin, sauge**. Cultivez les myrtilles (strictement acidophiles, pH 4,5–5,2) uniquement en grand pot de terre de bruyère sans tourbe.
+  3. **Miser sur les légumes qui tolèrent bien le calcaire** : **choux (hernie du chou fortement freinée)**, **betteraves, épinards, blettes, oignons, ail, poireaux, fèves, asperges, thym, romarin, sauge** (évitez en revanche les **pois** en sol très calcaire pH > 7,8, sensibles à la chlorose ferrique et à la carence en manganèse). Cultivez les myrtilles (strictement acidophiles, pH 4,5–5,2) uniquement en grand pot de terre de bruyère sans tourbe.
 
 ## 3. Sol très acide (pH < 5,5) : réveiller la vie bactérienne sans choc
 
@@ -44,9 +44,9 @@ En Bretagne granitique, Massif central, Landes sableuses ou Vosges, un sol acide
 
 - **La correction raisonnée sur 2–3 ans** :
   - Jamais de chaux vive (qui brûle l'humus et tue la vie microbienne !).
-  - Apportez en automne un **amendement calco-magnésien doux** : **lithothamne** (algue calcaire fossile), **dolomie broyée** ou **carbonate de calcium fin**, à petite dose fractionnée (**100 à 200 g/m² par an maximum** — jamais plus de +0,5 unité de pH par an !), toujours associé à du compost mûr.
+  - Apportez en automne un **amendement calcaire doux** (**carbonate de calcium fin**, CaCO₃) ou **calco-magnésien** (**dolomie broyée**, **lithothamne** — algue calcaire fossile), à petite dose fractionnée (**100 à 200 g/m² par an maximum** — jamais plus de +0,5 unité de pH par an !), toujours associé à du compost mûr.
   - La **cendre de bois non traité** (riche en calcium et potasse) aide légèrement en sol acide, mais à dose homéopathique (**50 à 80 g/m²/an**, soit une fine poignée par m² — au-delà, elle croûte le sol et bloque les oligo-éléments).
-  - **Cultures championnes en sol acide (pH 5,5–6,0)** : pommes de terre (zéro gale commune !), fraisiers, framboisiers, myrtilles, rhubarbe, carottes, radis, courges.
+  - **Cultures championnes en sol acide (pH 5,5–6,0)** : pommes de terre (gale commune fortement réduite sous pH 5,5), fraisiers, framboisiers, rhubarbe, carottes, courges — et, pour les **sols très acides (pH 4,5–5,2)**, les **myrtilles** (évitez en revanche les Brassicacées comme les choux et les radis en sol acide, où la hernie du chou prospère).
 
 ## 4. Sol hydromorphe (gorgé d'eau l'hiver) ou très caillouteux
 

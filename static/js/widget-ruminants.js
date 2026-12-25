@@ -83,7 +83,7 @@ if (host) {
     }
     if (s.rotationalPaddocks < 4) {
       verdict = "warn";
-      alerts.push("Divisez en au moins 4 paddocks tournants (repos 25–40 j) pour laisser l'herbe repousser et couper le cycle des strongles.");
+      alerts.push("Divisez en au moins 4 paddocks tournants (repos 25–40 j pour la repousse de l'herbe) ; pour vraiment couper le cycle des strongles, laissez au moins 6–8 cm d'herbe au départ et combinez avec ≥ 60–90 j de repos sec en été, une fauche à foin ou une alternance bovins/équidés.");
     }
     if (!s.treeGuards) {
       verdict = "warn";

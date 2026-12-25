@@ -26,7 +26,7 @@ options = [
   "L'humus, car la matière organique sombre coule immédiatement"
 ]
 correct_index = 2
-explanation = "La sédimentation classe les particules par masse : le sable (0,05 à 2 mm) tombe en 1 minute, le limon en ~2 heures, et la très fine argile met 24 à 48 heures à se déposer, tandis que les débris organiques flottent."
+explanation = "La sédimentation classe les particules par masse : le sable (0,05 à 2 mm) tombe en 1 minute, le limon en ~2 heures, et l'essentiel de la très fine argile se dépose en 24 à 48 heures (les particules colloïdales les plus fines pouvant garder l'eau légèrement trouble plusieurs jours), tandis que les débris organiques flottent."
 
 [[questions]]
 kind = "boolean"

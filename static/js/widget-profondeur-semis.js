@@ -44,14 +44,14 @@ if (host) {
       name: "Laitue",
       diamLabel: "2 mm",
       diamMm: 2,
-      minDepth: 0.5,
-      maxDepth: 1.0,
+      minDepth: 0.2,
+      maxDepth: 0.5,
       minRows: 3,
       maxRows: 3,
       needsFineRain: true,
       seedColor: "#d9cfa8",
       canopyRadius: 14,
-      tip: "Graine fine et photosensible (2 mm) : à peine couverte (0,5–1 cm) et arrosée en pluie fine. Sur 80 cm, 3 rangs (~27 cm d'entre-rang) laissent chaque pomme s'épanouir sans pourriture.",
+      tip: "Graine fine et photosensible (2 mm) : à peine couverte (0,2–0,5 cm, au-delà la terre bloque la lumière nécessaire à sa germination) et arrosée en pluie fine. Sur 80 cm, 3 rangs (~27 cm d'entre-rang) laissent chaque pomme s'épanouir sans pourriture.",
       initDepth: 3.0,
       initRows: 5,
     },
@@ -469,7 +469,7 @@ if (host) {
       <div class="lab-controls-grid">
         <label class="lab-field">
           <span>Profondeur du sillon : <strong data-ps-depth-val></strong></span>
-          <input type="range" min="0.5" max="7.0" step="0.5" value="${state.depth}" data-range="depth" />
+          <input type="range" min="0.25" max="7.0" step="0.25" value="${state.depth}" data-range="depth" />
         </label>
 
         <label class="lab-field">

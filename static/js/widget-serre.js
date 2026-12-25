@@ -11,10 +11,10 @@ if (host) {
       summary: "Vos laitues d'hiver et épinards sont en place. Le ciel est dégagé et sans vent : forte perte radiative attendue avant l'aube.",
       extTemp: -6,
       extHr: 75,
-      target: "Maintenir les cultures au-dessus de −1 °C sans aucune dépense d'énergie.",
+      target: "Limiter la chute nocturne (+3 à +5 °C en double couverture passive) pour protéger vos cultures d'hiver sans chauffage ni humidité excessive.",
       check: (cfg) => cfg.vents === "closed" && cfg.p17 === true && cfg.watering !== "evening",
       evalText: (cfg) => {
-        const tempIn = -6 + (cfg.vents === "closed" ? 2 : 0) + (cfg.p17 ? 5.5 : 0);
+        const tempIn = -6 + (cfg.vents === "closed" ? 1 : 0) + (cfg.p17 ? 2.5 : 0);
         const hr = cfg.vents === "closed" ? (cfg.watering === "evening" ? 95 : 82) : 76;
         const ok = cfg.vents === "closed" && cfg.p17 && cfg.watering !== "evening";
         return {
@@ -22,9 +22,9 @@ if (host) {
           hr,
           ok,
           msg: ok
-            ? "Bravo ! Tunnel fermé + double couverture interne P17 maintiennent environ +1,5 °C au ras des feuilles : vos laitues passent −6 °C sans une brûlure."
+            ? "Bravo ! Tunnel fermé (+1 °C) + double couverture interne P17 (+2,5 °C) offrent un gain passif réaliste de +3,5 °C (≈ −2,5 °C au ras des feuilles en air calme) : vos laitues d'hiver et épinards passent −6 °C sans brûlure ni botrytis."
             : cfg.vents !== "closed" || !cfg.p17
-              ? "Trop froid au ras des cultures ! Fermez les portes pour la nuit ET ajoutez des arceaux + voile P17 pour obtenir le gain de +5 à +8 °C."
+              ? "Trop froid au ras des cultures ! Fermez les portes pour la nuit ET ajoutez des arceaux + voile P17 pour obtenir un gain passif de +3 à +5 °C."
               : "Attention : arroser le soir en hiver fait grimper l'humidité à 95 % et déclenche le botrytis sous le voile !",
         };
       },
@@ -61,11 +61,11 @@ if (host) {
     },
     {
       id: "canicule",
-      title: "Canicule de juillet (+33 °C dehors, tomates en pleine floraison)",
-      summary: "Sans intervention, la serre grimpe à 44 °C : les fleurs de tomates coulent (pollen stérile dès 35 °C) et les fruits brûlent.",
-      extTemp: 33,
+      title: "Forte chaleur de juillet (+30 °C dehors, tomates en pleine floraison)",
+      summary: "Sans intervention, la serre fermée grimpe à 44 °C : les fleurs de tomates coulent (pollen stérile dès 35 °C) et les fruits brûlent.",
+      extTemp: 30,
       extHr: 42,
-      target: "Maintenir la serre sous 33 °C pour préserver la fertilité du pollen et éviter le cul noir.",
+      target: "Ramener la serre au plus près de l'air extérieur (≤ 33 °C) pour préserver la fertilité du pollen et éviter le cul noir.",
       check: (cfg) => cfg.vents === "24h" && cfg.shade === true && cfg.watering === "morning" && !cfg.p17,
       evalText: (cfg) => {
         let tempIn = 44;
@@ -80,7 +80,7 @@ if (host) {
           hr,
           ok,
           msg: ok
-            ? "Impeccable ! Ouverture intégrale 24 h/24 (pignons + côtés relevés) + filet d'ombrage/blanc horticole extérieur ramènent la serre à ~31 °C : le pollen reste 100 % fertile !"
+            ? "Impeccable ! Ouverture intégrale 24 h/24 (pignons + côtés relevés) + filet d'ombrage/blanc horticole extérieur ramènent la serre à ~31 °C (à peine +1 °C au-dessus de l'extérieur) : cela préserve l'essentiel de la fertilité du pollen (seuil critique > 35 °C) !"
             : tempIn > 33
               ? `Il fait encore ${tempIn} °C sous la bâche (> 35 °C = stérilité pollinique !). Ouvrez 24 h/24 ET posez l'ombrage par l'extérieur (sans voile P17).`
               : "Pensez à arroser généreusement le matin au pied pour que les tomates affrontent la transpiration de midi sans stress hydrique.",

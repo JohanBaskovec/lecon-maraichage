@@ -22,12 +22,12 @@ image = "jardin-sec-mediterraneen.webp"
 prompt = "Comment fonctionne une oya (olla) en terre cuite microporeuse enterrée au pied des tomates ?"
 options = [
   "Elle diffuse l'eau à débit constant par gravité tant que le réservoir reste rempli.",
-  "L'eau traverse ses parois par succion racinaire quand le sol sèche, économisant 50 à 70 % d'eau.",
+  "L'eau diffuse par capillarité et succion matricielle du sol (entretenue par les racines), économisant 50 à 70 % d'eau.",
   "Elle condense la vapeur d'eau souterraine la nuit grâce à la fraîcheur de l'argile microporeuse.",
   "Elle libère son eau par surpression thermique dès que le sol dépasse 25 °C au cours de la journée."
 ]
 correct_index = 1
-explanation = "L'oya fonctionne par capillarité et succion : tant que le sol est humide, l'eau ne sort pas ; dès que les racines boivent, l'oya libère exactement la dose nécessaire au cœur du sol sans évaporation de surface."
+explanation = "L'oya fonctionne par capillarité et succion matricielle du sol : tant que la terre est humide, l'eau reste dans le pot ; à mesure que les racines absorbent l'eau et assèchent le sol, l'oya libère exactement la dose nécessaire sans évaporation de surface."
 
 [[questions]]
 id = "xer-q3"

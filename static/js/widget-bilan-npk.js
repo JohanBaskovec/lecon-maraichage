@@ -1,4 +1,5 @@
 import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { computeOrganicNpkBalance } from "./agronomy-math.js";
 
 const host = document.querySelector('[data-widget="atelier-bilan-npk"]');
 
@@ -7,9 +8,9 @@ if (host) {
     crop: "tomate",
     moPct: 4,
     coverCrop: true,
-    compostKgM2: 18, // 3 cm de compost seul -> surcharge en phosphore à corriger !
+    compostKgM2: 12, // ~2 cm de compost seul -> surcharge en phosphore à corriger !
     hornGM2: 0, // corne/plume ~12-0-0
-    kaliGM2: 0, // patentkali ~0-0-30
+    kaliGM2: 0, // patentkali ~0-0-30 (0,30 g K₂O par g)
   };
   let interacted = false;
   let done = isExerciseCompletedLocal("atelier-bilan-npk");
@@ -24,38 +25,22 @@ if (host) {
 
   function compute(s) {
     const c = CROPS[s.crop];
-    // Free soil supplies (g/m²)
-    const soilN = s.moPct * 1.9; // 4% MO -> 7.6 g/m² (76 kg/ha)
-    const coverN = s.coverCrop ? 5.5 : 0; // +55 kg N/ha
-    const coverK = s.coverCrop ? 4.0 : 0;
+    // Delegates to shared ITAB-calibrated helper:
+    // - Compost: 1.1 g N/kg, 2.5 g P₂O₅/kg available, 6.0 g K₂O/kg
+    // - Cover crop fixes N₂ (+5.5 g/m²) but only recycles soil K (no net K creation)
+    // - Horn/feather meal: 0.105 g N per g; Patentkali: 0.30 g K₂O per g
+    // - Fixed moderate base mineral soil supply (1.5 g P₂O₅/m², 4.0 g K₂O/m²)
+    const { totalN, totalP, totalK, pctN, pctP, pctK, pOverload } = computeOrganicNpkBalance({
+      targetN: c.n,
+      targetP: c.p,
+      targetK: c.k,
+      moPct: s.moPct,
+      coverCrop: s.coverCrop,
+      compostKgM2: s.compostKgM2,
+      hornGM2: s.hornGM2,
+      kaliGM2: s.kaliGM2,
+    });
 
-    // Compost: 1 kg/m² -> ~1.6 g N available yr 1 (16% of 1% N), ~5.5 g P2O5, ~9.5 g K2O? Wait realistic fresh wet compost:
-    // Dry matter 55%, N total 1.0% -> 10 g N/kg, 20% yr1 = 2.0 g N/kg? Actually fresh compost (~55% MS) has ~0.8% N (8g/kg) -> 20% = 1.6 g N/kg; P2O5 ~0.4% (4g/kg) * 50% = 2.0 g/kg (total 4g/kg); K2O ~0.8% (8g/kg) -> 70% = 5.6 g/kg!
-    // Wait: let's check numbers with 6 kg/m² (60 t/ha, ~1 cm):
-    // 6 kg/m² compost -> N_dispo = 6 * 1.1 = 6.6 g/m² (66 kg/ha); P_total = 6 * 1.2 = 7.2 g/m² (72 kg/ha); K_dispo = 6 * 2.5 = 15 g/m² (150 kg/ha).
-    // If someone puts 20 kg/m² (~3.5 cm) compost alone: N = 22 g/m², P = 24 g/m² (370% of tomato need -> huge P alert!!). That matches real ITAB numbers!
-    const nFromCompost = s.compostKgM2 * 1.1;
-    const pFromCompost = s.compostKgM2 * 1.2;
-    const kFromCompost = s.compostKgM2 * 2.5;
-
-    // Horn/feather meal (~12% N, 85% available in season -> 0.102 g N per g)
-    const nFromHorn = s.hornGM2 * 0.105;
-    // Patentkali (30% K2O -> 0.30 g K per g)
-    const kFromKali = s.kaliGM2 * 0.3;
-
-    // Soil base P & K release from humus
-    const soilP = s.moPct * 0.4;
-    const soilK = s.moPct * 1.1;
-
-    const totalN = Number((soilN + coverN + nFromCompost + nFromHorn).toFixed(1));
-    const totalP = Number((soilP + pFromCompost).toFixed(1));
-    const totalK = Number((soilK + coverK + kFromCompost + kFromKali).toFixed(1));
-
-    const pctN = Math.round((totalN / Math.max(1, c.n)) * 100);
-    const pctP = Math.round((totalP / Math.max(1, c.p)) * 100);
-    const pctK = Math.round((totalK / Math.max(1, c.k)) * 100);
-
-    const pOverload = pctP > 165;
     const nOk = s.crop === "haricot" ? totalN <= 16 : pctN >= 85 && pctN <= 135;
     const kOk = pctK >= 80 && pctK <= 150;
     const pOk = pctP >= 65 && !pOverload;
@@ -63,9 +48,12 @@ if (host) {
 
     let advice = "Bilan parfaitement équilibré : vos cultures sont nourries à 100 % sans accumuler de phosphore ni gaspiller d'azote !";
     if (pOverload) {
-      advice = `ALERTE SURCHARGE EN PHOSPHORE (${pctP} % du besoin) ! Réduisez la dose de compost (1–2 cm max = 6–12 kg/m²) et complétez l'azote avec l'engrais vert ou un peu de corne/plume sans P.`;
+      advice = `ALERTE SURCHARGE EN PHOSPHORE (${pctP} % du besoin) ! Réduisez la dose de compost d'entretien (2–3 kg/m², soit ~0,5 cm/an) et complétez l'azote avec l'engrais vert ou un peu de corne/plume sans P.`;
     } else if (s.crop === "haricot" && totalN > 16) {
-      advice = "Trop d'azote sur des légumineuses ! Réduisez compost et corne à zéro pour laisser leurs nodosités fixer gratuitement l'azote de l'air.";
+      advice =
+        s.compostKgM2 > 0 || s.hornGM2 > 0
+          ? "Trop d'azote sur des légumineuses ! Réduisez compost et corne à zéro pour laisser leurs nodosités fixer gratuitement l'azote de l'air."
+          : "Le sol seul (taux élevé de matière organique et/ou précédent légumineux) fournit déjà beaucoup d'azote : décochez le précédent engrais vert légumineux avant haricots/pois ou placez une culture gourmande sur cette planche.";
     } else if (!nOk) {
       advice = pctN < 85
         ? `Déficit en azote (${pctN} %) : activez un engrais vert légumineux ou complétez avec de la corne/farine de plume.`
@@ -75,7 +63,7 @@ if (host) {
         ? `Déficit en potassium K₂O (${pctK} %) : ajoutez un paillis de consoude ou un léger complément de Patentkali pour des fruits sucrés.`
         : `Excès de potassium (${pctK} %) : allégez le Patentkali ou le compost.`;
     } else if (!pOk) {
-      advice = `Léger déficit en phosphore (${pctP} %) : un petit apport de compost mûr (3–6 kg/m²) rééquilibrera la planche.`;
+      advice = `Léger déficit en phosphore (${pctP} %) : un petit apport de compost mûr (1–3 kg/m²) rééquilibrera la planche.`;
     }
 
     return { c, totalN, totalP, totalK, pctN, pctP, pctK, pOverload, balanced, advice };
@@ -163,7 +151,7 @@ if (host) {
 
         <label class="lab-field">
           <span>Compost mûr : <strong data-v-compostKgM2>${state.compostKgM2} kg/m² (~${(state.compostKgM2 / 6).toFixed(1).replace(".", ",")} cm)</strong></span>
-          <input type="range" min="0" max="24" step="2" value="${state.compostKgM2}" data-r="compostKgM2" />
+          <input type="range" min="0" max="20" step="1" value="${state.compostKgM2}" data-r="compostKgM2" />
         </label>
 
         <label class="lab-field">

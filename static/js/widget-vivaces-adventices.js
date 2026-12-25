@@ -37,7 +37,7 @@ const CASES = [
         label: "Laisser le liseron grimper et fleurir sur les tomates tout l'été en se disant qu'on l'arrachera en novembre",
         ok: false,
         feedback:
-          "Tout l'été de feuilles vertes au soleil recharge massivement les rhizomes profonds — l'année suivante, il sera deux fois plus dense !",
+          "Tout l'été de feuilles vertes au soleil recharge massivement les racines traçantes drageonnantes très profondes du liseron des champs (Convolvulus arvensis ; c'est le liseron des haies, Calystegia sepium, qui forme des rhizomes) — l'année suivante, il sera deux fois plus dense !",
       },
     ],
   },

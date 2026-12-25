@@ -54,7 +54,7 @@ L'oignon est une **bisannuelle** : si une jeune bulbille dépasse **18–20 mm d
 1. **Arrêtez totalement l'arrosage** dès que le feuillage commence à jaunir (3 semaines avant récolte).
 2. Ne « couchez » pas brutalement les tiges vertes en plein été (cela crée des micro-blessures où entre *Botrytis* du collet) : attendez que **60 à 75 % des fanes se plient naturellement** d'elles-mêmes.
 3. Arrachez par **journée sèche et ensoleillée**, laissez ressuyer 24 h au sol puis terminez le **curing pendant 10 à 15 jours** sur une claie aérée **à l'abri de la pluie et du plein soleil brûlant** jusqu'à ce que le collet soit totalement sec, mince et parcheminé comme du papier.
-4. Stockez au **sec absolu entre 12 et 15 °C** (jamais entre 5 et 10 °C : c'est la plage exacte qui déclenche la germination des oignons !).
+4. **Adaptez la température de stockage à l'espèce (ne confondez pas oignon et ail !)** : pour les **oignons et échalotes**, le pic de germination se situe autour de **10–15 °C** ; stockez-les donc **au sec et ventilés, le plus frais possible hors gel (idéalement 0–4 °C, 65–70 % HR)**. À l'inverse, **l'ail** fait exception : sa dormance se lève entre **4 et 10 °C** ; sans chambre froide professionnelle à **−1 / 0 °C**, l'ail se conserve le mieux **au sec et ventilé à 15–18 °C**.
 
 ## Atelier interactif : maîtriser levées lentes, alliacées & garde
 

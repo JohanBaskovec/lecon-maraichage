@@ -97,7 +97,7 @@ const CASES = [
         label: "Arroser les tomates au purin d'ortie pur chaque semaine jusqu'en septembre",
         ok: false,
         feedback:
-          "Le purin d'ortie pur brûle les racines et l'excès d'azote fragilise gravement les tomates face aux maladies et pucerons !",
+          "Le purin d'ortie pur brûle tissus et racines par sa forte concentration en acides organiques et sels minéraux, et des apports azotés répétés fragilisent les tomates face aux maladies et pucerons !",
       },
     ],
   },

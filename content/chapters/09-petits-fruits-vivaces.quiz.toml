@@ -32,9 +32,9 @@ explanation = "Si le cœur du fraisier est enterré, il pourrit très vite au pr
 id = "viv-q3"
 kind = "boolean"
 image = "legumes-vivaces-rhubarbe.webp"
-prompt = "Vrai ou Faux : Sur la rhubarbe (à gauche de la planche), les grandes feuilles vertes sont aussi comestibles que les pétioles rouges une fois cuites."
+prompt = "Vrai ou Faux : Sur la rhubarbe (à gauche de la planche), les grands limbes verts des feuilles sont aussi comestibles que les pétioles rouges une fois cuits."
 answer = false
-explanation = "Faux ! Les feuilles vertes de la rhubarbe contiennent de fortes concentrations d'acide oxalique, toxique même après cuisson. On consomme uniquement les pétioles (tiges) ; les feuilles vont directement au compost ou en paillis."
+explanation = "Faux ! Les limbes verts de la rhubarbe contiennent de fortes concentrations d'acide oxalique, toxique même après cuisson. On consomme uniquement les pétioles rouges (qui font partie de la feuille, la vraie tige étant un rhizome souterrain) ; les limbes vont directement au compost ou en paillis."
 
 [[questions]]
 id = "viv-q4"

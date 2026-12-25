@@ -114,7 +114,7 @@ if (host) {
         "Mi-juillet, le thermomètre grimpe à 35 °C au pied de vos tomates et courges bien installées. Quel manteau épais protège au mieux le sol et l'eau ?",
       answers: ["paille", "foin"],
       okMsg:
-        "Parfait ! Un épais matelas clair de paille de blé ou de foin sec (12–15 cm) réfléchit le rayonnement solaire, abaisse la température du sol de 8 à 10 °C, divise les besoins en eau par 2 à 3 et limite les éclaboussures de spores de mildiou sur les feuilles basses.",
+        "Parfait ! Un épais matelas clair de paille de blé ou de foin sec (12–15 cm) réfléchit le rayonnement solaire, abaisse la température du sol de 8 à 10 °C, divise les besoins en eau par 2 à 3 et limite les éclaboussures de terre porteuses de spores telluriques (alternariose, septoriose) sur les feuilles basses.",
       wrongHints: {
         "sol-nu":
           "Laisser le sol nu sous 35 °C fait grimper la terre de surface au-delà de 45 °C : la vie du sol souffre et l'eau s'évapore en quelques heures !",
@@ -156,7 +156,7 @@ if (host) {
         "En octobre, vous voulez pailler durablement vos rangs de framboisiers et groseilliers pour recréer leur sol forestier d'origine. Que choisir ?",
       answers: ["brf"],
       okMsg:
-        "Exact ! Framboisiers, groseilliers et cassissiers sont des plantes de lisière forestière qui s'épanouissent dans un humus riche en champignons. Le BRF de feuillus (C/N ≈ 100) posé en surface sur 5–8 cm — et jamais enfoui ! — nourrit les mycorhizes sans créer de faim d'azote.",
+        "Exact ! Framboisiers, groseilliers et cassissiers sont des plantes de lisière forestière qui s'épanouissent dans un humus riche en champignons. Le BRF de feuillus (C/N ≈ 100) posé en surface sur 5–8 cm — et jamais enfoui ! — nourrit les champignons saprotrophes lignivores (basidiomycètes), qui bâtissent un humus forestier très favorable aux mycorhizes sans créer de faim d'azote.",
       wrongHints: {
         "sol-nu":
           "Les petits fruits ont des racines superficielles qui détestent le sol nu : ils ont besoin d'un humus forestier permanent.",

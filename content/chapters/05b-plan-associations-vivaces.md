@@ -31,7 +31,7 @@ On trouve sur Internet des tableaux géants affirmant qu'un légume « aime » o
 
 À l'inverse, **deux associations sont réellement à éviter** :
 - **Tomate contre pomme de terre** : même famille (Solanacées) et même pathogène redoutable — le mildiou (*Phytophthora infestans*) passe de l'une à l'autre en une nuit humide.
-- **Alliacées (ail, oignon, échalote) collées aux Fabacées (haricots, pois)** : certaines substances soufrées émises par les bulbes freinent légèrement la croissance des légumineuses et leurs bactéries *Rhizobium*.
+- **Alliacées (ail, oignon, échalote) collées aux Fabacées (haricots, pois)** : la vraie incompatibilité est pratique plutôt que chimique — leurs **besoins en eau d'été s'opposent** (oignons et ails exigent un sol sec pour mûrir sans pourrir, alors que les haricots verts réclament des arrosages réguliers à la floraison) et les haricots hauts **font de l'ombre** aux bulbes.
 
 {{figure:plan-potager-strates.webp|Planche 1 — Une planche maraîchère pensée par strates et associations : tomates tuteurées et haricots grimpants à l'arrière (nord), carottes et choux au centre, laitues, radis, œillets d'Inde et bourrache en bordure sud.|Illustration aquarelle en coupe d'une planche potagère étagée avec tomates, haricots, carottes, choux, laitues, radis, œillets d'Inde et bourrache}}
 
@@ -66,7 +66,7 @@ L'occultation au carton et à la paille ([Chapitre 3.1](/cours/tracer-une-planch
 
 Pourquoi ? Parce qu'une fraise rotative découpe chaque **rhizome** de chiendent ou chaque racine de liseron en vingt morceaux, et **chaque fragment muni d'un bourgeon redonne une nouvelle plante** : on multiplie le problème par dix.
 
-{{figure:vivaces-racines-potager.webp|Planche 3 — L'architecture souterraine des trois vivaces les plus tenaces du potager : à gauche, les rhizomes blancs articulés du chiendent courant à l'horizontale ; au centre, les racines blanches cassantes et très profondes du liseron ; à droite, le long pivot charnu vertical du rumex (oseille sauvage).|Illustration aquarelle en coupe des racines de chiendent, liseron et rumex}}
+{{figure:vivaces-racines-potager.webp|Planche 3 — L'architecture souterraine des trois vivaces les plus tenaces du potager : à gauche, les rhizomes blancs articulés du chiendent courant à l'horizontale ; au centre, les racines blanches cassantes et très profondes du liseron ; à droite, le long pivot charnu vertical du rumex (patience crépue, Rumex crispus — à ne pas confondre avec l'oseille sauvage, Rumex acetosa ou R. acetosella).|Illustration aquarelle en coupe des racines de chiendent, liseron et rumex}}
 
 ### La stratégie manuelle adaptée à chaque vivace
 

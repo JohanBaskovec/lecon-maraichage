@@ -1,14 +1,14 @@
 import { isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
 import { restoreFocus } from "./widget-common.js";
 
-// Weights reflect realistic dry-matter mass per 10 L bucket (wet greens are ~80% water)
+// Realistic dry-matter mass per 10 L bucket (dmKg) and carbon fraction (cPct)
 const INGREDIENTS = [
-  { id: "gazon", name: "Tontes de gazon", kind: "vert", cn: 15, weight: 0.5 },
-  { id: "epluchures", name: "Épluchures de cuisine", kind: "vert", cn: 20, weight: 0.5 },
-  { id: "cafe", name: "Marc de café", kind: "vert", cn: 20, weight: 0.35 },
-  { id: "feuilles", name: "Feuilles mortes sèches", kind: "brun", cn: 60, weight: 0.85 },
-  { id: "paille", name: "Paille sèche", kind: "brun", cn: 80, weight: 0.75 },
-  { id: "brf", name: "Broyat de branches (BRF)", kind: "brun", cn: 100, weight: 0.9 },
+  { id: "gazon", name: "Tontes de gazon", kind: "vert", cn: 15, dmKg: 0.7, cPct: 0.45 },
+  { id: "epluchures", name: "Épluchures de cuisine", kind: "vert", cn: 20, dmKg: 1.1, cPct: 0.45 },
+  { id: "cafe", name: "Marc de café", kind: "vert", cn: 20, dmKg: 2.8, cPct: 0.48 },
+  { id: "feuilles", name: "Feuilles mortes sèches", kind: "brun", cn: 60, dmKg: 0.8, cPct: 0.48 },
+  { id: "paille", name: "Paille sèche", kind: "brun", cn: 80, dmKg: 0.75, cPct: 0.48 },
+  { id: "brf", name: "Broyat de branches (BRF)", kind: "brun", cn: 65, dmKg: 1.9, cPct: 0.50 },
 ];
 
 const MAX_BUCKETS = 8;
@@ -26,11 +26,11 @@ function computeCompost(counts) {
     totalBuckets += qty;
     if (ing.kind === "vert") greens += qty;
     else browns += qty;
-    // Approximate nitrogen mass proportional to dry-matter weight / (cn + 1), carbon = cn * N
-    const mass = qty * ing.weight;
-    const nUnit = mass / (ing.cn + 1);
-    totalN += nUnit;
-    totalC += nUnit * ing.cn;
+    // Exact carbon & nitrogen mass from dry-matter bucket weight and carbon fraction
+    const c = qty * ing.dmKg * ing.cPct;
+    const n = c / ing.cn;
+    totalC += c;
+    totalN += n;
   }
 
   if (totalBuckets === 0) {

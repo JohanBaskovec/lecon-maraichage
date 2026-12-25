@@ -23,7 +23,7 @@ import {
 
 const SOIL_ADVICE = {
   franc:
-    "Sol franc équilibré : texture idéale ! Entretenez-le avec 2 cm de compost mûr par an et un paillage vivant d'été.",
+    "Sol franc équilibré : texture idéale ! Entretenez-le avec 1 à 2 cm de compost mûr par an selon la rotation et un paillage vivant d'été.",
   argileux:
     "Sol argileux (lourd, collant) : grelinez à l'automne avant le gel, ne marchez jamais sur terre mouillée, formez des planches légèrement surélevées (10–15 cm) et recouvrez vos semis fins de compost tamisé.",
   sableux:
@@ -297,7 +297,7 @@ function initBedCalculatorAndShoppingList() {
       <div class="bed-calc-tile">
         <span class="bed-calc-label">Compost d'entretien (2 cm)</span>
         <strong class="bed-calc-val">${fmtFr(stats.compost2L, 0)} L</strong>
-        <span class="bed-calc-note">≈ ${fmtFr(stats.compost2B)} brouette${stats.compost2B >= 2 ? "s" : ""} de 60 L (feuilles, racines, entretien annuel)</span>
+        <span class="bed-calc-note">≈ ${fmtFr(stats.compost2B)} brouette${stats.compost2B >= 2 ? "s" : ""} de 60 L (feuilles, entretien annuel)</span>
       </div>
       <div class="bed-calc-tile">
         <span class="bed-calc-label">Compost gourmands (4 cm)</span>

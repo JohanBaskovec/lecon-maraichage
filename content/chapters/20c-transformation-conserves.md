@@ -67,6 +67,7 @@ Contrairement à la lacto-fermentation (qui repose sur le sel et les bactéries 
 | **Choux, carottes, radis, navets** | **Lacto-fermentation** (choucroute, kimchi, pickles lactiques) | **Silo / cave fraîche** (8–10 °C) ou pickles vinaigre |
 | **Courgettes & aubergines** | **Déshydratation en tranches fines** ou ratatouille **congelée** | Pickles aigre-doux (courgettes) ou autoclave 121 °C |
 | **Aromatiques & champignons** | **Séchage doux (35–50 °C)** à l'ombre ventilée | Beurre/huile congelés en glaçons (basilic, persil, coriandre) |
-| **Courges, patates douces, oignons, ail** | **Curing** puis garde à sec à **12–15 °C** (6 à 9 mois sans énergie !) | Soupe de courge congelée |
+| **Courges, patates douces & ail** | **Curing** puis garde à **12–15 °C** (au sec pour courges/ail ; **85–90 % HR** pour la patate douce ; 6 à 9 mois sans frigo !) | Soupe de courge congelée |
+| **Oignons de garde** | **Séchage/curing** puis stockage très sec et ventilé au frais (**0–4 °C** en chambre froide sèche ou local frais ventilé, en évitant la zone 10–15 °C qui accélère la germination) | Oignons émincés congelés crus ou pickles |
 
 {{widget:atelier-conserves|Atelier conservation sûre : seuil du pH 4,6, séchage solaire et blanchiment}}

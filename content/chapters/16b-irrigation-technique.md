@@ -47,14 +47,16 @@ En maraîchage pro, **un seul système ne peut pas tout faire** : on combine tou
 
 {{figure:filtre-tamis-regulateur-goutte.webp|Planche 2 — Détail d'un collecteur goutte-à-goutte basse pression en bord de planche : filtre à tamis 130 µm, régulateur de pression, vanne individuelle par ligne et gaines plates filant sous le paillage de paille.|Illustration technique aquarelle d'une tête d'irrigation goutte-à-goutte avec filtre à tamis et gaines sous paillis}}
 
-## 4. Calculer sa durée exacte d'arrosage (ETP & tensiomètre)
+## 4. Calculer sa durée exacte d'arrosage (ETP, Kc & tensiomètre)
 
 Fini le « je laisse tourner un peu au pif » ! Voici la formule pro exacte qui calcule votre **temps d'arrosage en minutes** :
 
-- **Étape 1 — Connaître le besoin en mm (ETP — Évapotranspiration Potentielle)** :
-  - Printemps doux / automne : **2 à 3 mm/jour**.
-  - Été normal (25–28 °C) : **4 à 5 mm/jour**.
-  - Canicule / vent sec (> 33 °C) : **6 à 7 mm/jour**.
+- **Étape 1 — Calculer le besoin réel de la culture (`ETc = ETP × Kc`)** :
+  - L'**ETP** (Évapotranspiration Potentielle, donnée par la météo locale) indique la demande climatique de référence : **2 à 3 mm/jour** au printemps doux / automne, **4 à 5 mm/jour** en été normal (25–28 °C), et **6 à 7 mm/jour** en canicule / vent sec (> 33 °C).
+  - Pour connaître le **besoin réel de la culture (`ETc`)**, multipliez l'ETP par le **coefficient cultural FAO (`Kc`)** selon le stade et la biomasse : **`ETc = ETP × Kc`** :
+    - Semis et jeunes plants (< 30 % de couverture) : **`Kc = 0,4 à 0,5`** ;
+    - Légumes-feuilles et racines en pleine croissance : **`Kc = 0,9 à 1,0`** ;
+    - Légumes-fruits en pleine production estivale (tomates, concombres, courges) : **`Kc = 1,1 à 1,2`**.
   - **Bonus sol vivant paillé (8–10 cm)** : un bon paillis réduit l'évaporation directe du sol de **30 à 40 %** !
 - **Étape 2 — Connaître la pluviométrie horaire réelle de votre planche (en mm/h)** :
   - Exemple : sur une planche de **0,80 m de large**, vous posez **3 gaines T-Tape** débitant chacune **5 L/h/m** → vous apportez `3 × 5 = 15 L/h` par mètre linéaire de planche.

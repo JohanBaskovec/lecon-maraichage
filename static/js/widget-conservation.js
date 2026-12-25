@@ -5,7 +5,7 @@ import { shuffleArray } from "./widget-common.js";
 const host = document.querySelector('[data-widget="atelier-conservation"]');
 
 if (host) {
-  let mode = "dry"; // "dry" (2% poids légumes) ou "brine" (3% volume eau)
+  let mode = "dry"; // "dry" (2% poids légumes) ou "brine" (4% volume eau)
   let amount = 1000;
   let done = isExerciseCompletedLocal("atelier-conservation");
 
@@ -39,7 +39,7 @@ if (host) {
     },
     {
       id: "m4",
-      crop: "Bocal de haricots verts & rondelles de radis en saumure à 3 %",
+      crop: "Bocal de haricots verts (cuits 10 min + inoculant cru) & rondelles de radis en saumure à 4 %",
       options: [
         { label: "Immergés sous un poids, 7–14 j à 18–22 °C sans ouvrir, puis stockage au frais", ok: true },
         { label: "Bocal ouvert tous les matins pour remuer à la cuillère", ok: false },
@@ -97,7 +97,7 @@ if (host) {
             Salage à sec (légumes râpés — 2 %)
           </button>
           <button type="button" class="pill-btn ${mode === "brine" ? "is-active" : ""}" data-mode="brine">
-            En saumure (légumes entiers — 3 %)
+            En saumure (légumes entiers — 4 %)
           </button>
         </div>
 

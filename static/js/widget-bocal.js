@@ -27,50 +27,22 @@ function classifySoil(sand, silt, clay) {
       ],
     };
   }
-  if (sand >= 70 && clay < 15) {
+  if (clay >= 27 && sand > silt) {
     return {
-      key: "sableux",
-      name: "Sol sableux (léger)",
-      desc: "Très facile à travailler et rapide à réchauffer au printemps, mais il laisse filer l'eau et les nutriments comme une passoire.",
-      water: 26,
-      drainage: 95,
-      advice: [
-        "L'humus est votre meilleur allié : apportez du compost bien décomposé chaque saison.",
-        "Paillez généreusement (foin, paille, feuilles mortes) pour freiner l'évaporation estivale.",
-        "Arrosez un peu plus souvent mais sans excès, pour éviter de lessiver les éléments nutritifs.",
-      ],
-    };
-  }
-  if (silt >= 60 && clay < 28) {
-    return {
-      key: "limoneux",
-      name: "Sol limoneux (soyeux mais battant)",
-      desc: "Fertile et très agréable à travailler à la main, mais exposé à la « battance » : la pluie forme une croûte dure s'il reste nu.",
-      water: 70,
-      drainage: 56,
-      advice: [
-        "Gardez la surface couverte en permanence (paillage ou engrais vert) pour amortir les gouttes de pluie.",
-        "Évitez d'affiner la terre en poudre trop fine au râteau avant un orage.",
-        "Un apport régulier de compost renforce la stabilité des petits grumeaux.",
-      ],
-    };
-  }
-  if (sand >= 60 && clay >= 15 && clay < 40) {
-    return {
-      key: "sablo-argileux",
-      profileKey: "sableux",
-      name: "Sol sablo-argileux (filtrant mais cohérent)",
-      desc: "Dominé par le sable mais structuré par une part notable d'argile : il se réchauffe vite et draine bien, tout en gardant un peu mieux les nutriments qu'un sable pur — attention toutefois au durcissement en période sèche.",
-      water: 52,
-      drainage: 76,
+      key: "argilo-sableux",
+      profileKey: "argileux",
+      name: "Sol argilo-sableux (cohérent et drainant)",
+      desc: "Association de sable grossier et d'une forte part d'argile : bonne réserve nutritive et drainage meilleur qu'une argile pure, mais durcit fortement en séchant.",
+      water: 68,
+      drainage: 62,
       advice: [
         "Apportez régulièrement du compost mûr en surface pour nourrir le complexe argilo-humique.",
         "Maintenez un paillage continu dès le printemps pour éviter qu'il ne prenne en masse au soleil.",
-        "Aérez doucement à la grelinette sur terre fraîche (ni sèche comme du béton, ni détrempée).",
+        "Passez la grelinette sur terre fraîche bien ressuyée (jamais détrempée ni sèche comme du béton).",
       ],
     };
   }
-  if (clay >= 27 && clay < 40) {
+  if (clay >= 27) {
     return {
       key: "limono-argileux",
       profileKey: "argileux",
@@ -85,6 +57,65 @@ function classifySoil(sand, silt, clay) {
       ],
     };
   }
+  if (sand >= 70 && clay < 15) {
+    return {
+      key: "sableux",
+      name: "Sol sableux (léger)",
+      desc: "Très facile à travailler et rapide à réchauffer au printemps, mais il laisse filer l'eau et les nutriments comme une passoire.",
+      water: 26,
+      drainage: 95,
+      advice: [
+        "L'humus est votre meilleur allié : apportez du compost bien décomposé chaque saison.",
+        "Paillez généreusement (foin, paille, feuilles mortes) pour freiner l'évaporation estivale.",
+        "Arrosez un peu plus souvent mais sans excès, pour éviter de lessiver les éléments nutritifs.",
+      ],
+    };
+  }
+  if ((sand > 52 && clay < 15) || (clay < 12 && sand > silt)) {
+    return {
+      key: "sablo-limoneux",
+      profileKey: "sableux",
+      name: "Sol sablo-limoneux (léger et filtrant)",
+      desc: "Souple, précoce et très facile à travailler au printemps, mais pauvre en argile : il se dessèche vite et retient modérément les éléments nutritifs.",
+      water: 44,
+      drainage: 86,
+      advice: [
+        "Fractionnez vos apports de compost mûr pour enrichir progressivement la réserve en humus.",
+        "Couvrez le sol d'un paillage organique épais dès la fin du printemps pour limiter le dessèchement.",
+        "Idéal pour carottes, radis et pommes de terre primeurs, à condition d'arroser régulièrement.",
+      ],
+    };
+  }
+  if (sand > 52 && clay >= 15) {
+    return {
+      key: "sablo-argileux",
+      profileKey: "sableux",
+      name: "Sol sablo-argileux (filtrant mais cohérent)",
+      desc: "Dominé par le sable mais structuré par une part notable d'argile : il se réchauffe vite et draine bien, tout en gardant un peu mieux les nutriments qu'un sable pur — attention toutefois au durcissement en période sèche.",
+      water: 52,
+      drainage: 76,
+      advice: [
+        "Apportez régulièrement du compost mûr en surface pour nourrir le complexe argilo-humique.",
+        "Maintenez un paillage continu dès le printemps pour éviter qu'il ne prenne en masse au soleil.",
+        "Aérez doucement à la grelinette sur terre fraîche (ni sèche comme du béton, ni détrempée).",
+      ],
+    };
+  }
+  if (silt > 52 || clay < 12) {
+    return {
+      key: "limoneux",
+      name: "Sol limoneux (soyeux mais battant)",
+      desc: "Fertile et très agréable à travailler à la main, mais pauvre en argile structurante et exposé à la « battance » : la pluie forme une croûte dure s'il reste nu.",
+      water: 70,
+      drainage: 56,
+      advice: [
+        "Gardez la surface couverte en permanence (paillage ou engrais vert) pour amortir les gouttes de pluie.",
+        "Évitez d'affiner la terre en poudre trop fine au râteau avant un orage.",
+        "Un apport régulier de compost renforce la stabilité des petits grumeaux.",
+      ],
+    };
+  }
+  // True loam ("sol franc"): 12 <= clay < 27, sand <= 52, silt <= 52
   return {
     key: "franc",
     name: "Sol franc / équilibré (idéal pour le maraîchage)",
@@ -93,7 +124,7 @@ function classifySoil(sand, silt, clay) {
     drainage: 74,
     advice: [
       "Idéal pour la quasi-totalité des légumes, des carottes droites aux laitues tendres.",
-      "Entretenez cet équilibre avec 2 à 3 cm de compost mûr par an en surface.",
+      "Entretenez cet équilibre avec 1 à 2 cm de compost mûr par an en surface.",
       "Une grelinette à 5 dents permet d'aérer vos planches très rapidement sans effort.",
     ],
   };
@@ -247,15 +278,15 @@ function mountBocalWidget() {
         <svg viewBox="0 0 210 190" width="200" height="180" role="img" aria-label="Triangle simplifié des textures du sol">
           <!-- Equilateral texture triangle: Top=100% Clay (105,18), BottomLeft=100% Sand (22,162), BottomRight=100% Silt (188,162) -->
           <polygon points="105,18 22,162 188,162" fill="#FBF8F1" stroke="#5A4E41" stroke-width="1.8"/>
-          <!-- Ideal loam zone highlight -->
-          <polygon points="105,112 68,144 138,144" fill="#DCEBD7" opacity="0.85"/>
+          <!-- Ideal loam zone highlight: exact barycentric polygon for clay 12–27%, sand ≤52%, silt ≤52% -->
+          <polygon points="79.3,123.1 130.7,123.1 118.3,144.7 91.7,144.7" fill="#DCEBD7" opacity="0.85"/>
           <!-- Exact 40% clay threshold line: y = 162 - 0.40 * (162 - 18) = 104.4 -->
           <line x1="55.2" y1="104.4" x2="154.8" y2="104.4" stroke="#C9BAA2" stroke-dasharray="3 3"/>
           <!-- Labels -->
           <text x="105" y="13" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--terracotta)">100 % Argile</text>
           <text x="24" y="178" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--ochre)">Sable</text>
           <text x="186" y="178" text-anchor="end" font-size="10.5" font-weight="700" fill="var(--ink-soft)">Limon</text>
-          <text x="105" y="136" text-anchor="middle" font-size="9.5" font-weight="600" fill="#2F5938">Zone idéale</text>
+          <text x="105" y="137" text-anchor="middle" font-size="9" font-weight="600" fill="#2F5938">Zone idéale</text>
           <!-- Crosshair marker -->
           <circle id="tri-point" cx="105" cy="126" r="6" fill="#A6492E" stroke="#fff" stroke-width="2"/>
         </svg>

@@ -16,20 +16,20 @@ const GROUPS = [
     cls: "rot-fruits",
   },
   {
-    id: "racines",
-    label: "Racines",
-    short: "Racines",
-    family: "Apiacées / Alliacées",
-    example: "Carotte, oignon",
-    cls: "rot-racines",
-  },
-  {
     id: "feuilles",
     label: "Feuilles",
     short: "Feuilles",
     family: "Brassicacées / Astéracées",
     example: "Chou, laitue",
     cls: "rot-feuilles",
+  },
+  {
+    id: "racines",
+    label: "Racines",
+    short: "Racines",
+    family: "Apiacées / Alliacées",
+    example: "Carotte, oignon",
+    cls: "rot-racines",
   },
   {
     id: "legum",
@@ -93,7 +93,7 @@ function evaluateGrid(grid) {
     }
   }
 
-  // Check if beds follow the ideal classic order (fruits->racines->feuilles->legum cyclic)
+  // Check if beds follow the ideal classic order (fruits->feuilles->racines->legum cyclic)
   let classicBeds = 0;
   for (let r = 0; r < 4; r++) {
     let isClassic = true;
@@ -212,10 +212,10 @@ function mountRotationWidget() {
         ${
           res.valid
             ? `<p><strong>Bravo ! Votre rotation sur 4 ans est parfaitement équilibrée.</strong></p>
-               <p>Aucune famille ne revient avant 4 ans sur la même planche et vous récoltez fruits, racines, feuilles et légumineuses chaque année.${
+               <p>Aucune famille ne revient avant 4 ans sur la même planche et vous récoltez fruits, feuilles, racines et légumineuses chaque année.${
                  res.classicBeds === 4
-                   ? " Bonus agronome : vos 4 planches suivent en plus l'enchaînement classique optimal (Fruits → Racines → Feuilles → Légumineuses) !"
-                   : " Astuce bonus : l'enchaînement Fruits → Racines → Feuilles → Légumineuses optimise encore mieux le compost et l'azote fixé !"
+                   ? " Bonus agronome : vos 4 planches suivent en plus l'enchaînement classique optimal (Fruits → Feuilles → Racines → Légumineuses) !"
+                   : " Astuce bonus : l'enchaînement Fruits → Feuilles → Racines → Légumineuses optimise encore mieux le compost et l'azote fixé !"
                }</p>`
             : `<p><strong>Conflits détectés (${conflicts.length}) :</strong></p>
                <ul class="rot-error-list">

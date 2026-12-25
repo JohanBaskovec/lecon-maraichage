@@ -45,7 +45,7 @@ if (host) {
       name: "Courge / Courgette (Cucurbita)",
       level: "Intermédiaire • Allogame insectes",
       pollination: "Allogame stricte par abeilles & bourdons",
-      isolation: "500 m à 1 km entre variétés de la MÊME espèce (pepo / maxima / moschata ne se croisent pas entre elles) OU pollinisation manuelle au ruban",
+      isolation: "500 m à 1 km entre variétés de la MÊME espèce (C. pepo et C. maxima ne se croisent pas entre elles, mais C. moschata peut occasionnellement se croiser avec C. maxima) OU pollinisation manuelle au ruban",
       minPlants: "6 à 12 plants (ou 1 à 3 pieds en pollinisation manuelle soignée)",
       cycle: "Annuelle",
       method: "Laisser le fruit mûrir à fond + 1 mois de post-maturation après récolte, laver les graines à l'eau claire (sans fermentation) et sécher à l'ombre.",

@@ -81,7 +81,7 @@ const CASES = [
   },
   {
     id: "carabe",
-    title: "Cas 4 — Un gros scarabée vert métallisé sous le paillis",
+    title: "Cas 4 — Un gros coléoptère vert métallisé sous le paillis",
     scene:
       "En soulevant une planche en bois au bord de votre potager, un beau coléoptère rapide de 2,5 cm aux reflets vert doré détale sous le paillis.",
     options: [
@@ -89,13 +89,13 @@ const CASES = [
         label: "Ravageur souterrain : je retourne la planche à la bêche",
         ok: false,
         feedback:
-          "Surtout pas ! Le carabe doré est un prédateur nocturne précieux qui mange limaces et larves d'insectes nuisibles.",
+          "Surtout pas ! Le carabe doré est un prédateur précieux (actif surtout de jour et au crépuscule) qui mange limaces et larves d'insectes nuisibles.",
       },
       {
         label: "Auxiliaire (carabe doré) : je repose son abri intact !",
         ok: true,
         feedback:
-          "Exact ! Le carabe doré patrouille vos planches chaque nuit et régule naturellement les limaces. Il a besoin de paillis et d'abris tranquilles.",
+          "Exact ! Le carabe doré patrouille vos planches surtout de jour et au crépuscule et régule naturellement les limaces. Il a besoin de paillis et d'abris tranquilles.",
       },
       {
         label: "Doryphore : je le retire tout de suite",

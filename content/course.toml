@@ -67,7 +67,7 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     steps = [
       "Faites tremper 2 graines sèches de haricot ou de fève dans un verre d'eau tiède pendant quelques heures.",
       "Retirez délicatement le tégument (la peau) et ouvrez les deux cotylédons comme un petit livre sans les casser.",
-      "Repérez à l'intérieur l'embryon miniature (radicule et premières feuilles) et imaginez ses réserves face à une graine minuscule de laitue.",
+      "Repérez à l'intérieur l'axe embryonnaire miniature (radicule et gemmule) — qui forme l'embryon avec les cotylédons — et imaginez ses réserves face à une graine minuscule de laitue.",
     ]
   [[modules.chapters]]
   slug = "observer-son-terrain"
@@ -577,7 +577,7 @@ summary = "Installer des petits fruits et légumes vivaces pour récolter chaque
   slug = "mottes-pressees-et-pepiniere"
   number = "9.2"
   title = "Semis en mottes pressées, couche chaude et terreaux sans tourbe"
-  subtitle = "Auto-cernage racinaire (air-pruning), recette de substrat sans tourbe, fermentation aérobie d'une couche chaude et simulateur pépinière."
+  subtitle = "Auto-cernage racinaire (air-pruning), recette de substrat sans tourbe, décomposition aérobie thermophile d'une couche chaude et simulateur pépinière."
   published = true
   file = "chapters/09b-mottes-pepiniere.md"
   quiz = "chapters/09b-mottes-pepiniere.quiz.toml"
@@ -731,8 +731,8 @@ summary = "Choisir des variétés adaptées à son climat, absorber les aléas m
     log_action = "recolte"
     log_crop = "carotte"
     steps = [
-      "Lavez un bocal à joint caoutchouc à l'eau chaude savonneuse et préparez 500 mL de saumure à 3 % (15 g de sel gris non iodé dissous dans 500 mL d'eau non chlorée).",
-      "Tassez des bâtonnets de carottes, radis ou haricots verts (blanchis 3–5 min puis inoculés avec une gousse d'ail crue ou une feuille de chou crue) jusqu'à 2 cm du bord, couvrez totalement de saumure (avec une feuille de chou crue ou un poids) et fermez.",
+      "Lavez un bocal à joint caoutchouc à l'eau chaude savonneuse et préparez 500 mL de saumure à 4–5 % (20 à 25 g de sel gris non iodé dissous dans 500 mL d'eau non chlorée, pour obtenir ~2–2,5 % à l'équilibre — ou pesez 2 à 3 % du poids total légumes + eau).",
+      "Tassez des bâtonnets de carottes, radis ou haricots verts (cuits 10 min à l'eau bouillante pour détruire la phasine, puis réensemencés avec une gousse d'ail crue ou une feuille de chou crue) jusqu'à 2 cm du bord, couvrez totalement de saumure (avec une feuille de chou crue ou un poids) et fermez.",
       "Posez le bocal sur une assiette à 18–22 °C sans l'ouvrir pendant 10 jours, puis goûtez votre première conserve vivante !",
     ]
 [[modules]]
@@ -868,13 +868,13 @@ summary = "Couvrir et nourrir le sol par des engrais verts biomax détruits à l
     script = "widget-sols-difficiles.js"
 
     [modules.chapters.mission]
-    title = "Tester le drainage et le calcaire actif de votre parcelle"
+    title = "Tester le drainage et la présence de calcaire sur votre parcelle"
     duration = "15 min"
     log_action = "observation"
     log_crop = ""
     steps = [
       "Creusez un petit trou de 25 × 25 cm, remplissez-le d'eau une fois pour saturer les parois, puis remplissez-le à nouveau et notez le temps d'infiltration (test de percolation).",
-      "Versez une cuillère à soupe de vinaigre blanc sur une motte de terre sèche dans une soucoupe : forte effervescence immédiate = sol riche en calcaire actif (bannissez la cendre !).",
+      "Versez une cuillère à soupe de vinaigre blanc sur une motte de terre sèche dans une soucoupe : forte effervescence immédiate = sol calcaire riche en carbonates (bannissez la cendre ; seule une analyse de laboratoire dose le calcaire actif).",
       "Consignez votre diagnostic dans votre Carnet de bord pour adapter durablement vos apports.",
     ]
 
@@ -1024,7 +1024,7 @@ summary = "Récolter frais en plein janvier sans chauffage grâce à la période
   slug = "conduite-serre-froide"
   number = "14.2"
   title = "Conduite de la serre froide (tunnel maraîcher) : aération, double couverture & salinisation"
-  subtitle = "Orientation et ouvrants latéraux, physique de la condensation (botrytis/cladosporiose), gain +5 à +8 °C sous double P17, ombrage extérieur et lessivage hivernal."
+  subtitle = "Orientation et ouvrants latéraux, physique de la condensation (botrytis/cladosporiose), gain +3 à +5 °C sous double P17 (jusqu'à +6 °C en P30), ombrage extérieur et lessivage hivernal."
   published = true
   file = "chapters/14b-conduite-serre-froide.md"
   quiz = "chapters/14b-conduite-serre-froide.quiz.toml"
@@ -1425,7 +1425,7 @@ summary = "Implanter des légumes vivaces pour 15 ans, maîtriser le dry-farming
     steps = [
       "Repérez une allée ombragée de 2 à 4 m² ou un coin frais côté Nord abrité du vent sec.",
       "Identifiez une source locale de copeaux de feuillus frais (sans résineux ni noyer !) ou de paille bio non traitée.",
-      "Notez dans votre carnet la règle d'or d'hygiène : toujours vérifier l'identification botanique avant consommation et recycler les blocs épuisés en paillis nutritif sur vos planches.",
+      "Notez dans votre carnet la règle d'or d'hygiène : toujours vérifier l'identification mycologique avant consommation et recycler les blocs épuisés en paillis nutritif sur vos planches.",
     ]
 
 [[modules]]
@@ -1703,13 +1703,13 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
 
     [modules.chapters.mission]
     title = "Réaliser un bio-essai haricot avant d'étaler un fumier extérieur"
-    duration = "15 min + 10 j d'observation"
+    duration = "15 min + 14 à 21 j d'observation"
     log_action = "semis"
     log_crop = "haricot-vert"
     steps = [
       "Identifiez une ferme bio ou écurie locale et demandez la date du dernier vermifuge et l'origine du foin.",
       "Préparez 2 godets témoins (terre seule) et 2 godets 50/50 (terre + fumier récupéré) et semez 2 haricots dans chaque.",
-      "Observez les premières feuilles au bout de 10 jours : feuilles normales = feu vert ; feuilles recroquevillées = aminopyralide, ne pas épandre au potager.",
+      "Observez les premières feuilles trifoliées au bout de 14 à 21 jours : feuilles normales = feu vert ; feuilles recroquevillées = aminopyralide, ne pas épandre au potager.",
     ]
 
   [[modules.chapters]]

@@ -41,13 +41,13 @@ id = "rac-q4"
 kind = "choice"
 prompt = "Quelle précaution pendant les 15 jours de séchage (curing) et de stockage permet de garder ses oignons jaunes 8 à 10 mois sans pourriture ni germination précoce ?"
 options = [
-  "Maintenir l'arrosage jusqu'à la récolte, puis stocker en cave fraîche à 6–8 °C.",
-  "Arrêter l'eau 3 semaines avant récolte, sécher à collet sec, puis stocker au sec à 12–15 °C.",
+  "Maintenir l'arrosage jusqu'à la récolte, puis stocker en cave humide autour de 12–15 °C.",
+  "Arrêter l'eau 3 semaines avant récolte, sécher à collet parcheminé, puis stocker au sec et au frais (0–4 °C, 65–70 % HR).",
   "Coucher les tiges encore vertes dès la mi-juin, laver les bulbes à l'eau claire et les mettre au frais.",
   "Récolter dès le jaunissement des pointes, sécher en plein soleil brûlant et conserver en bac fermé."
 ]
 correct_index = 1
-explanation = "Stopper l'arrosage 3 semaines avant récolte puis sécher 10–15 jours à l'ombre ventilée jusqu'à collet parcheminé bloque la pourriture grise (Botrytis) ; stocker au sec à 12–15 °C évite la plage 5–10 °C qui lève la dormance germinative."
+explanation = "Stopper l'arrosage 3 semaines avant récolte puis sécher 10–15 jours à l'ombre ventilée jusqu'à collet parcheminé bloque la pourriture grise (Botrytis) ; pour les oignons et échalotes, un stockage sec et très frais hors gel (0–4 °C, 65–70 % HR) évite la plage 10–15 °C où la germination culmine (à l'inverse de l'ail, dont la dormance se lève entre 4 et 10 °C et qui se garde au sec à 15–18 °C hors chambre froide à −1/0 °C)."
 
 [[questions]]
 id = "rac-q5"

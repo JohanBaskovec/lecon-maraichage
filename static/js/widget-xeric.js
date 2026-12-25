@@ -17,7 +17,7 @@ const CASES = [
         label: "Effeuiller totalement les pieds de tomates pour les « aérer » et arroser les feuilles à 15 h en plein soleil",
         ok: false,
         feedback:
-          "Effeuiller expose directement les fruits aux coups de soleil, et arroser à 15 h évapore 70 % de l'eau tout en créant un choc thermique !",
+          "Effeuiller expose directement les fruits aux coups de soleil, et arroser à 15 h évapore 30 à 50 % de l'eau tout en créant un choc thermique !",
       },
     ],
   },

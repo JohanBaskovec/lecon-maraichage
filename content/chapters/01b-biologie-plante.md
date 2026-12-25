@@ -26,7 +26,7 @@ Chaque organe de la plante remplit une fonction précise et coordonnée. Observo
 {{figure:anatomie-plante-haricot.webp|Planche 1 — Anatomie d'un plant de haricot (Phaseolus vulgaris) : racines ramifiées garnies de poils absorbants et de petites nodosités beiges abritant des bactéries fixatrices d'azote, tige conductrice, feuilles trifoliées (composées de 3 folioles sur un même pétiole), fleurs blanches et jeunes gousses.|Planche botanique aquarelle d'un pied de haricot entier montrant racines à nodosités, tige, feuilles, fleurs blanches et gousses}}
 
 - **Les racines et les poils absorbants** : les grosses racines ancrent solidement la plante dans la terre, mais ce sont les millions de minuscules **poils absorbants** situés près de leurs extrémités (souvent prolongés par les mycorhizes) qui boivent l'eau et les ions minéraux dissous. Chez les légumineuses (haricots, pois, fèves), de petites boules beiges appelées **nodosités** hébergent des bactéries (*Rhizobium*) capables de capter directement l'azote de l'air !
-- **La tige** : c'est à la fois la charpente et le réseau d'autoroutes de la plante, parcouru par deux types de tubes microscopiques — le **xylème** (qui monte) et le **phloème** (qui descend et redistribue).
+- **La tige** : c'est à la fois la charpente et le réseau d'autoroutes de la plante, parcouru par deux types de tubes microscopiques — le **xylème** (qui fait monter l'eau et les minéraux) et le **phloème** (qui assure un transport **bidirectionnel**, des feuilles productrices vers tous les organes demandeurs, aussi bien vers le haut que vers le bas).
 - **Les feuilles et leurs stomates** : ce sont les panneaux solaires de la plante. Certaines espèces portent des **feuilles simples** (un seul plateau vert, ou *limbe*, comme la laitue ou l'épinard), tandis que d'autres comme le haricot, le trèfle ou le fraisier portent des **feuilles trifoliées** (une seule feuille découpée en **trois petites folioles** réunies sur la même queue appelée *pétiole*). Leur couleur verte vient de la **chlorophylle**, un pigment qui capte l'énergie lumineuse. Sous chaque feuille, des milliers de minuscules bouches réglables appelées **stomates** s'ouvrent pour laisser entrer le `CO₂` et relâcher l'oxygène (`O₂`) ainsi que la vapeur d'eau.
 - **Les fleurs, puis les fruits et les graines** : une fois pollinisée (par le vent ou les insectes), la fleur se transforme en fruit (gousse, tomate, courgette) chargé de protéger les graines qui assureront la génération suivante.
 
@@ -34,11 +34,11 @@ Chaque organe de la plante remplit une fonction précise et coordonnée. Observo
 
 ## Comment poussent les plantes : photosynthèse et double sève
 
-Pour grandir, une plante combine deux flux permanents qui circulent en sens inverse dans sa tige :
+Pour grandir, une plante combine deux flux permanents complémentaires dans sa tige :
 
 1. **La sève brute monte** par le **xylème** : portée par l'évaporation douce au niveau des feuilles (comme une paille qui aspire l'eau en continu), elle achemine l'eau et les minéraux du sol jusqu'au feuillage.
 2. **La photosynthèse tourne dans les feuilles** : grâce à l'énergie du soleil captée par la chlorophylle, les cellules assemblent le **CO₂ de l'air** et l'**eau** en sucres riches en énergie (**glucose**), tout en libérant de l'**oxygène (O₂)**.
-3. **La sève élaborée redescend** par le **phloème** : ce sirop nourricier distribue les sucres partout où la plante construit de nouvelles cellules — les jeunes pousses, les fleurs, les fruits, les racines… et jusqu'à 20 % est même offert aux champignons et bactéries du sol !
+3. **La sève élaborée circule dans les deux sens** par le **phloème** : riche surtout en **saccharose** (le principal sucre transporté, issu du glucose), ce sirop nourricier part des organes « sources » (les feuilles matures) vers tous les organes « puits » qui construisent de nouvelles cellules — aussi bien **vers le haut** (jeunes pousses, bourgeons, fleurs, fruits) que **vers le bas** (racines, réserves… et jusqu'à 20 % en exsudats offerts aux champignons et bactéries du sol !).
 
 {{svg:photosynthese-seve}}
 
@@ -84,7 +84,8 @@ Pour réveiller une graine, il faut réunir **trois facteurs simultanément** �
 - **De l'oxygène** : la graine respire très intensément pour germer ! Dans une terre compactée ou noyée d'eau, elle s'asphyxie et pourrit.
 - **Une température de sol adaptée** : il faut distinguer le **seuil minimal** (en dessous duquel la graine ne démarre pas ou pourrit) de la **température optimale** (où la levée est rapide et homogène) :
   - **Pois, radis, épinard** : min. **4–5 °C** / opt. **15–18 °C**
-  - **Carotte, laitue** : min. **7–8 °C** / opt. **18–22 °C**
+  - **Laitue** : min. **2–4 °C** / opt. **15–20 °C** *(risque de thermodormance au-dessus de 22–25 °C)*
+  - **Carotte** : min. **4–5 °C** *(pratique 7–8 °C)* / opt. **20–25 °C**
   - **Haricot, courge** : min. **12–15 °C** / opt. **22–25 °C**
   - **Tomate** : min. **12–15 °C** / opt. **20–24 °C**
   - **Aubergine, poivron** : min. **15–16 °C** / opt. **24–28 °C**

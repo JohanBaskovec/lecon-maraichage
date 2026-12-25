@@ -117,7 +117,7 @@ const CASES = [
         label: "Je replante les tomates exactement au même endroit l'an prochain puisque les tuteurs sont déjà là",
         ok: false,
         feedback:
-          "Replacer les Solanacées au même endroit concentre spores de mildiou et maladies telluriques : déplacez les tuteurs sur la planche suivante !",
+          "Replacer les Solanacées au même endroit concentre les maladies telluriques (alternariose, fusariose, verticilliose, nématodes) et les repousses de tubercules porteurs de mildiou : déplacez les tuteurs sur la planche suivante !",
       },
     ],
   },

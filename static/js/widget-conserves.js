@@ -8,7 +8,7 @@ const CASES = [
       "Vous ne possédez qu'un grand faitout bain-marie (100 °C) et un congélateur. Quelle est la méthode 100 % sûre et savoureuse ?",
     options: [
       {
-        label: "Blanchir les haricots 3 min à l'eau bouillante, les plonger aussitôt dans l'eau glacée, bien sécher sur torchon et congeler à plat (ou les lactofermenter en saumure à 3 % avec un inoculant cru)",
+        label: "Blanchir les haricots 3 min à l'eau bouillante, les plonger aussitôt dans l'eau glacée, bien sécher sur torchon et congeler à plat (ou les cuire 10 min contre la phasine puis les lactofermenter en saumure à 4–5 % avec un inoculant cru)",
         ok: true,
         feedback:
           "Sécurité 100 % et croquant vert émeraude garanti toute l'année ! Jamais de haricots verts (pH 5,6) au simple bain-marie à 100 °C.",

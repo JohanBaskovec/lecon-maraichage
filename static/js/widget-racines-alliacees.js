@@ -68,16 +68,16 @@ const CASES = [
       "Fin juillet, les deux tiers des fanes de vos oignons jaunissent et se couchent naturellement. Comment optimiser la conservation jusqu'en avril ?",
     options: [
       {
-        label: "Arrosage stoppé 3 semaines avant, arrachage par jour sec, curing 10–15 j à l'ombre ventilée jusqu'à collet papier, puis stockage au sec à 12–15 °C",
+        label: "Arrosage stoppé 3 semaines avant, arrachage par jour sec, curing 10–15 j à l'ombre ventilée jusqu'à collet papier, puis stockage au froid sec (0–4 °C, 65–70 % HR)",
         ok: true,
         feedback:
-          "Zéro perte ! Le curing scelle le collet contre Botrytis, et la température de 12–15 °C évite la plage 5–10 °C qui déclenche la germination.",
+          "Zéro perte ! Le curing scelle le collet contre Botrytis, et le froid sec (0–4 °C, 65–70 % HR) assure 9 mois de garde : l'oignon germe au contraire le plus vite entre 10 et 15 °C (à la différence de l'ail et des courges d'hiver, stockés au sec à 12–16 °C car l'ail évite 4–10 °C).",
       },
       {
         label: "Arroser abondamment avant d'arracher, laver les bulbes au jet et les ranger dans du sable humide à 6 °C",
         ok: false,
         feedback:
-          "Eau + 6 °C est le climat des carottes, mais pour l'oignon c'est pourriture et germination garanties en un mois !",
+          "Eau + sable humide à 6 °C est le climat des carottes, mais pour l'oignon l'humidité déclenche pourriture et reprise racinaire en quelques semaines !",
       },
     ],
   },

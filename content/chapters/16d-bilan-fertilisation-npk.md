@@ -18,11 +18,11 @@ En agronomie biologique, un bilan de fertilisation repose sur une soustraction t
 
 ### Étage 1 — Ce que vos cultures prélèvent réellement (Exportations)
 
-| Niveau d'exigence | Exemples de cultures | Azote N | Phosphore P₂O₅ | Potassium K₂O |
+| Niveau d'exigence | Exemples de cultures | Besoin en azote N *(apport extérieur)* | Phosphore P₂O₅ | Potassium K₂O |
 | --- | --- | --- | --- | --- |
 | **Très exigeantes** | Tomate (serre/plein champ), chou pommé/brocoli, poireau, courge, céleri-rave, aubergine | **150–210 kg/ha** (*15–21 g/m²*) | **50–75 kg/ha** (*5–7,5 g/m²*) | **200–320 kg/ha** (*20–32 g/m²*) |
 | **Exigence moyenne** | Carotte, betterave, laitue (2 séries), épinard, oignon, courgette, pomme de terre primeur | **80–120 kg/ha** (*8–12 g/m²*) | **35–55 kg/ha** (*3,5–5,5 g/m²*) | **130–200 kg/ha** (*13–20 g/m²*) |
-| **Faibles / Autonomes** | Haricot, pois, fève (Fabacées), radis, mâche, aromatiques méditerranéennes | **0–40 kg/ha** *(N₂ fixé !)* | **20–35 kg/ha** (*2–3,5 g/m²*) | **60–100 kg/ha** (*6–10 g/m²*) |
+| **Faibles / Autonomes** | Haricot, pois, fève (Fabacées), radis, mâche, aromatiques méditerranéennes | **0–40 kg/ha** *(besoin en apport extérieur hors N₂ fixé ; prélèvement total des Fabacées : 100–200 kg N/ha)* | **20–35 kg/ha** (*2–3,5 g/m²*) | **60–100 kg/ha** (*6–10 g/m²*) |
 
 ### Étage 2 — Les deux fournitures GRATUITES du sol vivant
 Avant d'acheter le moindre sac d'engrais organique, comptabilisez toujours ce que votre sol vivant produit gratuitement chaque année :
@@ -35,21 +35,22 @@ Quand le bilan montre un déficit ciblé (par exemple **−60 kg N/ha** sur des 
 
 {{figure:amendements-organiques-equilibre.webp|Planche 1 — La boîte à outils de la fertilisation organique équilibrée : compost mûr (humus de fond), farine de plume et corne broyée (azote pur à libération moyenne et lente sans surcharge en phosphore), consoude fraîche et sulfate de potassium naturel / Patentkali (potassium pour fruits et racines), poudre de roche/lithothamne et sonde de prélèvement pour analyse de sol.|Illustration aquarelle d'amendements organiques naturels en bols et sacs avec tige de consoude et tarière d'analyse de sol}}
 
-| Produit organique (AB) | Composition N–P–K typique | Vitesse de libération | Usage maraîcher optimal |
+| Fertilisant ou amendement autorisé en AB | Composition N–P–K typique | Vitesse de libération | Usage maraîcher optimal |
 | --- | --- | --- | --- |
-| **Compost mûr criblé** | ~1 – 0,6 – 1,0 *(15–20 % N dispo An 1)* | Très lente (amendement humique) | Entretien du taux d'humus : **6 à 12 kg/m²** (1 à 2 cm), jamais plus sur sol déjà riche en P ! |
-| **Farine de plumes / tourteau de ricin ou luzerne** | **12–0–0** *(ou 5–2–2 végétal)* | **Rapide à moyenne** (3–8 sem.) | Coup de fouet azoté de printemps (salades, épinards, choux précoces) **sans ajouter de phosphore !** |
-| **Corne torréfiée / broyée** | **13–0–0** | **Lente & progressive** (3–6 mois) | Plantation des cultures longues exigeantes (tomates, poireaux, choux d'hiver, courges) : zéro brûlure, zéro lessivage ! |
-| **Consoude fraîche (paillis/purin) ou Patentkali** | **0–0–30 + 10 MgO** *(Patentkali)* | Rapide (K soluble naturel) | Fruits charnus et sucrés (tomates, melons, courges) et racines (carottes, pommes de terre) **sans monter le pH** (contrairement à la cendre !). |
-| **Lithothamne / chaux magnésienne** | CaO + MgO + oligo-éléments | Progressive | **Uniquement sur sol acide (pH < 6,0)** confirmé par analyse de sol ! Jamais en sol calcaire. |
+| **Compost mûr criblé** | ~0,7 – 0,4 – 0,7 sur brut *(15–20 % N dispo An 1)* | Très lente (amendement humique) | Entretien du taux d'humus : **2 à 4 kg/m²/an** (0,5 à 1 cm, soit 20–40 t/ha — jusqu'à 6 kg/m² en année 1 gourmande ; réduire ou supprimer si le sol est déjà riche en P !). |
+| **Farine de plumes / sang desséché** | **12–0–0** *(à 14–0–0)* | **Rapide à moyenne** (2–8 sem.) | Coup de fouet azoté de printemps (salades, épinards, choux précoces) **strictement sans phosphore !** |
+| **Tourteau de ricin / granulés de luzerne** | **~5,5–2–1,5** *(ricin)* / **~2,5–0,5–2,5** *(luzerne)* | **Moyenne** (4–10 sem.) | Alternative 100 % végétale, mais **attention : contient du phosphore** (à éviter si le sol est déjà saturé en P₂O₅). |
+| **Corne torréfiée / broyée** | **13–0–0** | **Lente & progressive** (3–6 mois) | Plantation des cultures longues exigeantes (tomates, poireaux, choux d'hiver, courges) **sans phosphore** : zéro brûlure, zéro lessivage ! |
+| **Consoude fraîche (paillis/purin) ou Patentkali** | **0–0–30 + 10 % MgO** *(Patentkali, soit 6 % Mg)* | Rapide (K soluble naturel) | Fruits charnus et sucrés (tomates, melons, courges) et racines (carottes, pommes de terre) **sans monter le pH** (contrairement à la cendre !). |
+| **Lithothamne / dolomie naturelle** *(CaMg(CO₃)₂)* | CaO + MgO + oligo-éléments | Progressive | **Uniquement sur sol acide (pH < 6,0)** confirmé par analyse de sol ! Jamais en sol calcaire *(et jamais de chaux caustique, interdite en AB)*. |
 
 {{figure:amendements-plumes-compost-cendres.webp|Planche 2 — Panorama des amendements organiques et minéraux autorisés en bio : compost mûr en pelle bois, plumes/corne broyée riches en azote, cendre tamisée, poudre de basalte et coquilles calcaires broyées.|Planche naturaliste aquarelle de cinq amendements organiques et minéraux disposés dans des bols en bois et céramique}}
 
 ## 3. Lire et utiliser son analyse de sol tous les 4 ans
 
 Faites réaliser une **analyse de sol agronomique complète** (pH eau, matière organique %, rapport C/N, CEC, P₂O₅ Olsen, K₂O, MgO, CaO et calcaire actif — ~70 à 120 € en laboratoire agricole, voir [Chapitre 11.2](/cours/passer-au-micro-maraichage)) tous les **4 à 5 ans** :
-- **Si P₂O₅ est déjà « élevé » ou « très élevé »** : réduisez le compost à **0,5–1 cm/an** (voire zéro sur un an), passez aux **paillis végétaux + engrais verts**, et utilisez uniquement des compléments azotés sans P (tourteaux végétaux, corne/plume) si nécessaire.
-- **Si le rapport K₂O / MgO dépasse 2,5** : attention au blocage du magnésium (jaunissement internervaire des vieilles feuilles de tomates !) → préférez le **Patentkali** (qui contient 10 % de magnésium) plutôt que la cendre de bois pure !
+- **Si P₂O₅ est déjà « élevé » ou « très élevé »** : réduisez le compost à **0,5–1 cm/an** (voire zéro sur un an), passez aux **paillis végétaux + engrais verts légumineux**, et utilisez uniquement des compléments azotés **réellement sans phosphore** (**farine de plumes, corne broyée ou sang desséché** — évitez les tourteaux végétaux comme le ricin ou la luzerne, qui apportent aussi du P₂O₅).
+- **Si le rapport K₂O / MgO dépasse 2,5** : attention au blocage du magnésium par excès de potassium (jaunissement internervaire des vieilles feuilles de tomates !) → corrigez avec une source de magnésium **sans potassium** autorisée en AB : **kiésérite** (25–27 % MgO) ou **sel d'Epsom** (16 % MgO). Attention : le **Patentkali** (0–0–30 + **10 % MgO**, soit 6 % de Mg élémentaire) affiche lui-même un rapport K₂O/MgO de **3,0** — il n'abaisse donc pas un rapport K/Mg > 2,5 et ne s'utilise que lorsqu'un apport de potassium est **aussi** nécessaire !
 - **Si la MO est < 2,5 %** : priorité absolue au carbone stable (compost mûr + BRF automnal + engrais verts riches en graminées).
 
 ## Atelier interactif : calculateur de bilan organique N · P · K

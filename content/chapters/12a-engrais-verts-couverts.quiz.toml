@@ -21,7 +21,7 @@ kind = "choice"
 image = "legume-chou-pomme-kale.webp"
 prompt = "Vous préparez une planche qui accueillera des choux pommés et des brocolis au printemps prochain. Quel engrais vert devez-vous absolument ÉVITER cet automne sur cette planche ?"
 options = [
-  "La phacélie (Hydrophyllacées), dont les racines profondes concurrencent fortement les jeunes choux.",
+  "La phacélie (Boraginacées, ex-Hydrophyllacées), dont les racines profondes concurrencent fortement les jeunes choux.",
   "L'avoine ou le seigle (Poacées), qui créent un terrain trop acide pour les Brassicacées de printemps.",
   "La moutarde blanche et le radis fourrager (Brassicacées), qui partagent hernie du chou et altises.",
   "Le trèfle incarnat (Fabacées), dont l'azote fixé favorise la pourriture des pommes de chou en été."
@@ -34,7 +34,7 @@ id = "ev-q3"
 kind = "boolean"
 prompt = "Vrai ou faux : pour détruire un couvert annuel (seigle, vesce, phacélie) par fauchage manuel sans qu'il repousse, il faut attendre le stade exact de la pleine floraison (anthèse chez les céréales) plutôt que de couper des tiges très jeunes."
 answer = true
-explanation = "Vrai ! Au stade végétatif jeune, la plante a encore ses réserves dans les racines et rejette aussitôt ; à la floraison (avant la formation des graines), le fauchage au ras tue la plante définitivement."
+explanation = "Vrai ! Au stade végétatif jeune, les méristèmes apicaux et bourgeons de tallage des céréales sont encore au ras ou sous la surface du sol, d'où une repousse immédiate ; à l'anthèse / pleine floraison (avant la formation des graines), le fauchage au ras tue la plante définitivement."
 
 [[questions]]
 id = "ev-q4"

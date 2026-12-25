@@ -31,7 +31,7 @@ const CASES = [
         label: "À 18 h, je pose un double voile P17 sur arceaux (sans toucher les feuilles), bien lesté jusqu'au sol",
         ok: true,
         feedback:
-          "Réflexe parfait ! La double couche d'air + P17 piège la chaleur rayonnée par le sol (+3 à +5 °C) et protège les tissus sans contact gelé.",
+          "Réflexe parfait ! La double couche d'air + P17 piège la chaleur rayonnée par le sol (+2 à +4 °C) et protège les tissus sans contact gelé.",
       },
       {
         label: "Je pose une fine bâche plastique collée directement sur les feuilles humides",

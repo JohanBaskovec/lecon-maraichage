@@ -9,7 +9,7 @@ Ce chapitre ouvre le capot microbiologique des **quatre grandes filières de tra
 Développée à l'université de Californie à Berkeley, cette méthode produit un compost sombre, hygiénisé (graines d'adventices et majorité des pathogènes courants comme le mildiou détruits — mais jamais les racines atteintes de hernie du chou, dont les spores résistent souvent au compostage domestique) en **moins de trois semaines**, grâce au pilotage rigoureux de quatre paramètres physiques :
 
 1. **Un volume critique minimal de 1 m³** (environ 1 m × 1 m × 1 m monté **d'un seul coup**, jamais au compte-gouttes !). En dessous de 0,8 m³, les déperditions thermiques par les parois empêchent le cœur de dépasser 45 °C.
-2. **Un rapport C/N précis de 25 à 30** : comptez environ **2/3 de matières brunes carbonées** (paille hachée, feuilles mortes broyées, broyat fin, carton non imprimé) pour **1/3 de matières vertes azotées** (fumier pailleux, tontes fraîches, fanes vertes, marc de café) — en masse sèche, environ 50/50 si vous utilisez du fumier déjà pailleux.
+2. **Un rapport C/N précis de 25 à 30** : comptez environ **2/3 de matières brunes carbonées** (paille hachée, feuilles mortes broyées, broyat fin, carton non imprimé) pour **1/3 de matières vertes azotées en volume** (fumier pailleux, tontes fraîches, fanes vertes, marc de café) — en masse sèche, environ 50/50 si vous utilisez du fumier déjà pailleux.
 3. **Une granulométrie fine (1 à 5 cm)** et une **humidité d'éponge essorée (50–60 %)** : une poignée pressée fort forme un bloc humide et laisse perler une seule goutte d'eau.
 4. **Le calendrier de retournement** :
    - **Jours 1 à 4** : ne touchez à rien — les bactéries mésophiles puis **thermophiles** font grimper le cœur entre **55 et 65 °C**.
@@ -57,14 +57,14 @@ Mot japonais signifiant *« matière organique fermentée »*, le **bokashi** n'
 Mis au point au Québec par le professeur Gilles Lemieux et l'Université Laval, le **BRF** ne se résume pas à de simples « copeaux de bois décoratifs » : c'est le broyat frais de **jeunes rameaux de feuillus de moins de 7 cm de diamètre** (branches vivantes riches en cambium, sucres, acides aminés et lignine jeune, pas de vieux troncs morts !).
 
 ### Pourquoi les champignons du BRF sont uniques
-Alors que le compost classique est dominé par les **bactéries** (humus rapide), le BRF active les **champignons basidiomycètes de pourriture blanche** — les seuls organismes terrestres capables de dépolymériser la lignine en **humus stable à très longue durée de vie**, capable de retenir l'eau comme une éponge forestière et d'abriter un réseau mycorhizien exceptionnel.
+Alors que le compost classique est dominé par les **bactéries** (humus rapide), le BRF active les **champignons basidiomycètes de pourriture blanche** — les **principaux** organismes terrestres capables de dépolymériser efficacement la lignine en **humus stable à très longue durée de vie**, capable de retenir l'eau comme une éponge forestière et d'abriter un réseau mycorhizien exceptionnel.
 
 ### Les 5 règles strictes pour éviter la « faim d'azote » avec le BRF
 | Paramètre | Règle agronomique exacte | Erreur fréquente à éviter |
 | :--- | :--- | :--- |
 | **Essences** | **80 à 100 % feuillus** (noisetier, charme, érable, saule, hêtre, fruitiers, chêne) | Excès de résineux (> 20 %) ou thuya/laurier-cerise/noyer frais qui freinent la biologie |
 | **Fraîcheur** | Utilisé **frais** (< 48 h après broyage) ou pré-composté 4–6 mois en tas | Confondre BRF frais et paillage de vieux bois mort sec (copeaux de scierie) |
-| **Saison d'apport** | **Automne / début d'hiver** (octobre–janvier) pour laisser la faim d'azote passer avant le printemps | Épandre ou incorporer du BRF frais en avril juste avant un semis de laitues ! |
+| **Saison d'apport** | **Début d'automne** (septembre–novembre) en surface, tant que le sol est encore tiède : la colonisation fongique s'amorce avant le froid (qui ralentit la biologie sous 5–8 °C) et limite/atténue la faim d'azote dans la zone racinaire lors du pic de réchauffement printanier | Incorporer du BRF frais en avril juste avant un semis de laitues ! |
 | **Épaisseur & pose** | **2 à 3 cm maximum en surface** sur planche cultivée (ou 8–10 cm dans les passe-pieds) | Enfouir profondément 10 cm de broyat dans la terre → blocage total de l'azote |
 | **Cultures compagnes de l'An 1** | **Fabacées** (haricots, pois, fèves), petits fruits, tomates/courges avec 2 cm de compost dessous | Semis directs fins (carottes, radis, épinards) dans un BRF encore brut non digéré |
 

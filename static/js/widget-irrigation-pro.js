@@ -1,4 +1,5 @@
 import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { computeIrrigationMinutes } from "./agronomy-math.js";
 
 const host = document.querySelector('[data-widget="atelier-irrigation-pro"]');
 
@@ -16,37 +17,31 @@ if (host) {
   let done = isExerciseCompletedLocal("atelier-irrigation-pro");
 
   const MODES = {
-    ttape20: { label: "Gaine T-Tape 20 cm (5 L/h/m · 0,8–1 bar)", lhPerM: 5.0, isSprinkler: false, pressure: "0,8 à 1,0 bar (régulateur obligatoire)" },
-    ttape30: { label: "Gaine T-Tape 30 cm (3,3 L/h/m · 0,8–1 bar)", lhPerM: 3.3, isSprinkler: false, pressure: "0,8 à 1,0 bar (régulateur obligatoire)" },
+    ttape20: { label: "Gaine T-Tape 20 cm (5 L/h/m · 0,55–0,8 bar)", lhPerM: 5.0, isSprinkler: false, pressure: "0,55 à 0,8 bar (max 1,0 bar, régulateur obligatoire)" },
+    ttape30: { label: "Gaine T-Tape 30 cm (3,3 L/h/m · 0,55–0,8 bar)", lhPerM: 3.3, isSprinkler: false, pressure: "0,55 à 0,8 bar (max 1,0 bar, régulateur obligatoire)" },
     microasp: { label: "Micro-asperseurs semis (12 mm/h · 2–2,5 bars)", mmPerH: 12.0, isSprinkler: true, pressure: "2,0 à 2,5 bars (sans réducteur 1 bar)" },
   };
 
   function compute(s) {
     const m = MODES[s.mode];
-    const bedAreaM2 = s.bedLengthM * 0.8;
-    const totalAreaM2 = bedAreaM2 * s.bedsOnZone;
-    const mulchFactor = s.mulched && !m.isSprinkler ? 0.68 : 1.0;
-    const targetMm = Number((s.etpMmDay * s.daysBetween * mulchFactor).toFixed(1));
+    const calc = computeIrrigationMinutes({
+      isSprinkler: m.isSprinkler,
+      lhPerM: m.lhPerM || 5.0,
+      sprinklerMmPerH: m.mmPerH || 12.0,
+      linesPerBed: s.linesPerBed,
+      bedLengthM: s.bedLengthM,
+      bedsOnZone: s.bedsOnZone,
+      etpMmDay: s.etpMmDay,
+      daysBetween: s.daysBetween,
+      mulched: s.mulched,
+      sourceFlowLh: s.sourceFlowLh,
+    });
 
-    let mmPerHour;
-    let zoneFlowLh;
-    if (m.isSprinkler) {
-      mmPerHour = m.mmPerH;
-      zoneFlowLh = Math.round(totalAreaM2 * mmPerHour);
-    } else {
-      const lhPerLinearM = m.lhPerM * s.linesPerBed;
-      mmPerHour = Number((lhPerLinearM / 0.8).toFixed(1));
-      zoneFlowLh = Math.round(lhPerLinearM * s.bedLengthM * s.bedsOnZone);
-    }
-
-    const minutes = Math.max(1, Math.round((targetMm / mmPerHour) * 60));
-    const totalLiters = Math.round(totalAreaM2 * targetMm);
-    const usableFlow = Math.round(s.sourceFlowLh * 0.85);
-    const flowOk = zoneFlowLh <= usableFlow;
-    const maxBedsSafe = Math.floor((usableFlow * s.bedsOnZone) / Math.max(1, zoneFlowLh));
+    const usableFlow = calc.usableFlowLh;
+    const maxBedsSafe = Math.floor((usableFlow * s.bedsOnZone) / Math.max(1, calc.zoneFlowLh));
     const valvesNeeded = maxBedsSafe > 0 ? Math.ceil(s.bedsOnZone / maxBedsSafe) : 0;
 
-    return { m, totalAreaM2: Number(totalAreaM2.toFixed(1)), targetMm, mmPerHour, zoneFlowLh, minutes, totalLiters, usableFlow, flowOk, maxBedsSafe, valvesNeeded };
+    return { m, ...calc, usableFlow, maxBedsSafe, valvesNeeded };
   }
 
   function update() {
@@ -78,17 +73,22 @@ if (host) {
 
     const out = host.querySelector("[data-output]");
     if (out) {
+      const effPct = Math.round(r.efficiency * 100);
       out.innerHTML = `
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Durée d'ouverture de la vanne</span>
             <strong class="calc-kpi-val">${r.minutes} min</strong>
-            <small>Pour apporter ${String(r.targetMm).replace(".", ",")} mm (${r.totalLiters.toLocaleString("fr-FR")} L au total)</small>
+            <small>Dose brute ${String(r.targetMm).replace(".", ",")} mm (eff. ${effPct} % · ${r.totalLiters.toLocaleString("fr-FR")} L)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Pluviométrie du réseau</span>
             <strong class="calc-kpi-val">${String(r.mmPerHour).replace(".", ",")} mm/h</strong>
-            <small>Sur ${String(r.totalAreaM2).replace(".", ",")} m² cultivés</small>
+            <small>${
+              r.m.isSprinkler
+                ? `Sur ${String(r.wettedAreaM2).replace(".", ",")} m² mouillés (planches + passe-pieds 0,4 m · ${String(r.totalAreaM2).replace(".", ",")} m² cultivés)`
+                : `Sur ${String(r.totalAreaM2).replace(".", ",")} m² cultivés`
+            }</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Débit instantané appelé</span>
@@ -103,7 +103,8 @@ if (host) {
             r.flowOk
               ? `<strong>Hydraulique conforme :</strong> votre source (${state.sourceFlowLh.toLocaleString("fr-FR")} L/h) alimente aisément ${state.bedsOnZone > 1 ? `ces ${state.bedsOnZone} planches simultanément` : "cette planche"} avec une pression uniforme.`
               : `<strong>Alerte zonage :</strong> ce secteur appelle ${r.zoneFlowLh.toLocaleString("fr-FR")} L/h alors que votre source n'assure que ${r.usableFlow.toLocaleString("fr-FR")} L/h utiles ! ${overloadAdvice}`
-          }
+          }<br />
+          <small>Calcul basé sur un couvert développé (Kc = 1,0) et une efficience d'apport de ${effPct} %${r.m.isSprinkler ? " ; pour des semis en levée sous micro-aspersion, retenez plutôt Kc ≈ 0,5 (durée réduite de moitié, apports plus fréquents)" : ""}.</small>
         </div>
       `;
     }
