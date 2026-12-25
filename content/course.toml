@@ -1242,6 +1242,32 @@ summary = "Passer du grand potager passionné à la maîtrise professionnelle co
       "Si un projet professionnel vous anime, repérez dès cette semaine une micro-ferme bio locale ou un Espace-Test Agricole (RENETA) où aller observer et échanger sur le terrain !",
     ]
 
+  [[modules.chapters]]
+  slug = "mecanisation-automatisation-couts"
+  number = "16.6"
+  title = "Mécanisation légère, outils sur batterie, tracteurs & automatisation : coûts, seuils et impact sur le sol"
+  subtitle = "Paliers de surface (< 1 500 m² à > 1 ha), match batterie vs thermique, herse rotative 3 cm vs motobineuse, tracteur en voies fixes (CTF), vérins à cire, électrovannes, robots et regard lucide sur l'hydroponie."
+  published = true
+  file = "chapters/16f-mecanisation-automatisation.md"
+  quiz = "chapters/16f-mecanisation-automatisation.quiz.toml"
+  cover_image = "outils-batterie-porte-outils.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-mecanisation"
+    title = "Simulateur de mécanisation & automatisation : coûts, seuils de surface et impact sol"
+    script = "widget-mecanisation.js"
+
+    [modules.chapters.mission]
+    title = "Évaluer objectivement votre prochain achat d'équipement (coût/heure & impact sol)"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Listez les deux tâches les plus pénibles ou chronophages de votre jardin/parcelle (ex. transport de compost en pente, ouverture de châssis, arrosage d'été ou broyage de branches).",
+      "Calculez le coût annuel complet (prix ÷ durée de vie + entretien) rapporté aux heures réellement gagnées, et vérifiez si une location ponctuelle ou un partage en CUMA/voisinage revient moins cher.",
+      "Avant tout achat motorisé, vérifiez qu'il préserve la structure de vos planches (zéro fraise profonde, pneus basse pression hors planches ou outils sur batterie en serre).",
+    ]
+
 [[modules]]
 id = "climats-extremes-perpetuels-mycoculture"
 number = 17

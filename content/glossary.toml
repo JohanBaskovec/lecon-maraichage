@@ -2353,3 +2353,57 @@ definition = "Lésion cellulaire irréversible subie sous 10–12 °C par les l�
 chapter_number = "16.3"
 chapter_slug = "ergonomie-recolte-lavage-stockage"
 image = "conservation-legumes-garde.webp"
+
+[[entries]]
+slug = "herse-rotative"
+term = "Herse rotative superficielle"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Outil animé (sur motoculteur porte-outils ou tracteur) muni de dents verticales travaillant uniquement les 2 à 5 premiers centimètres pour affiner un lit de semence sans retourner le sol ni créer de semelle lissée."
+chapter_number = "16.6"
+chapter_slug = "mecanisation-automatisation-couts"
+image = "outils-batterie-porte-outils.webp"
+aliases = ["herse rotative"]
+
+[[entries]]
+slug = "voies-fixes-ctf"
+term = "Voies fixes / Controlled Traffic Farming (CTF)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Organisation parcellaire mécanisée où les roues du tracteur (équipées de pneus basse pression < 1 bar) roulent toute l'année exactement dans les mêmes passe-pieds, sans jamais tasser la zone cultivée des planches permanentes."
+chapter_number = "16.6"
+chapter_slug = "mecanisation-automatisation-couts"
+image = "schema-mecanisation-echelles.webp"
+aliases = ["Controlled Traffic Farming", "voies fixes", "CTF"]
+
+[[entries]]
+slug = "verin-thermique-cire"
+term = "Vérin thermique à cire"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Piston autonome sans électricité rempli d'une cire qui se dilate dès 18–22 °C pour ouvrir automatiquement un châssis ou une lucarne de serre, puis se referme à la fraîche pour éviter coups de chaud et gel nocturne."
+chapter_number = "16.6"
+chapter_slug = "mecanisation-automatisation-couts"
+image = "automatisation-serre-irrigation.webp"
+aliases = ["vérin à cire", "vérins à cire"]
+
+[[entries]]
+slug = "cuma"
+term = "CUMA (Coopérative d'Utilisation de Matériel Agricole)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Coopérative locale d'agriculteurs permettant d'acheter et de partager ensemble des machines coûteuses ou ponctuelles (broyeur de branches, décompacteur, arracheuse, remorque), divisant fortement l'endettement individuel."
+chapter_number = "16.6"
+chapter_slug = "mecanisation-automatisation-couts"
+aliases = ["CUMA"]
+
+[[entries]]
+slug = "hydroponie"
+term = "Hydroponie (culture hors-sol)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Culture de plantes sans terre dont les racines baignent dans un substrat inerte irrigué par une solution minérale nutritive pilotée (pH/EC) : forts rendements et économie d'eau, mais non éligible au label Agriculture Biologique européen."
+chapter_number = "16.6"
+chapter_slug = "mecanisation-automatisation-couts"
+aliases = ["hors-sol"]
+

@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 16.6 — Mécanisation légère, outils sur batterie, tracteurs & automatisation"
+intro = "Cinq questions pour évaluer les seuils de surface, distinguer les outils respectueux du sol vivant, calculer les coûts réels et choisir les automatisations rentables."
+
+[[questions]]
+id = "meca-q1"
+kind = "choice"
+image = "outils-batterie-porte-outils.webp"
+prompt = "Pourquoi une herse rotative superficielle sur motoculteur porte-outils préserve-t-elle bien mieux un sol vivant qu'une motobineuse classique à fraises ?"
+options = [
+  "Ses dents verticales affinent uniquement les 2 à 5 premiers centimètres sans retourner ni lisser le fond.",
+  "Ses lames horizontales tournent plus vite afin d'enfouir profondément la matière organique fraîche sous la terre.",
+  "Son poids supérieur tasse davantage la surface pour bloquer définitivement la germination des graines d'adventices.",
+  "Son moteur consomme moins de carburant et chauffe le sol en profondeur pour accélérer la minéralisation printanière."
+]
+correct_index = 0
+explanation = "La herse rotative travaille à la verticale sur 2 à 5 cm seulement : elle prépare un lit de semence fin sans inverser les horizons, sans créer de semelle lissée et sans fragmenter les rhizomes profonds comme le fait une fraise horizontale."
+
+[[questions]]
+id = "meca-q2"
+kind = "choice"
+prompt = "En maraîchage bio sur 1 à 3 hectares avec tracteur, quel principe permet d'éviter la compaction des planches cultivées ?"
+options = [
+  "Labourer systématiquement à 30 cm chaque automne pour casser la croûte créée par les roues.",
+  "Gonfler les pneus au maximum au-dessus de 2,5 bar afin de réduire la surface de contact avec la terre.",
+  "Standardiser des planches en voies fixes (CTF) où les pneus basse pression roulent uniquement dans les passe-pieds.",
+  "Réserver le passage du tracteur aux lendemains de forte pluie pour que le sol souple absorbe mieux la charge."
+]
+correct_index = 2
+explanation = "En voies fixes (Controlled Traffic Farming), les roues restent toujours dans les mêmes passe-pieds, avec des pneus larges basse pression (< 1 bar) et zéro passage sur sol mouillé : la zone racinaire des planches n'est jamais tassée."
+
+[[questions]]
+id = "meca-q3"
+kind = "choice"
+image = "automatisation-serre-irrigation.webp"
+prompt = "Quelle automatisation peu coûteuse et sans électricité protège efficacement les plants d'une surchauffe en châssis ou petite serre ?"
+options = [
+  "Une pompe solaire 24 V reliée à des brumisateurs continus fonctionnant toute la journée.",
+  "Un vérin thermique à cire qui se dilate dès 18–22 °C et ouvre automatiquement l'ouvrant.",
+  "Un programmateur numérique relié à une sonde de pH qui déclenche un ventilateur sur batterie.",
+  "Un thermostat électrique de radiateur domestique branché directement sur un voile d'hivernage P30."
+]
+correct_index = 1
+explanation = "Le vérin thermique à cire (35 à 75 €) utilise la dilatation physique de la cire avec la chaleur : sans pile ni câble, il ouvre progressivement la fenêtre dès 18–22 °C et la referme quand la température retombe."
+
+[[questions]]
+id = "meca-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Sur une micro-ferme de 2 000 m², acheter un tracteur équipé à 30 000 € représente un coût complet (amortissement, entretien, carburant, assurance) d'environ 5 000 à 5 500 € par an, généralement disproportionné par rapport à la surface."
+answer = true
+explanation = "Vrai ! Amorti sur 10 ans (3 000 €/an) plus 2 000 à 2 500 €/an de frais courants, un tracteur pèse ~450 €/mois : sous 0,5 à 1 hectare, des outils manuels de précision, une assistance sur batterie ou un porte-outils sont bien plus rentables."
+
+[[questions]]
+id = "meca-q5"
+kind = "order"
+prompt = "Classez ces quatre équipements maraîchers du plus adapté aux petites surfaces (< 1 500 m²) jusqu'au plus pertinent pour les grandes surfaces (> 1,5 ha) :"
+steps = [
+  "Outillage manuel de précision (grelinette, houe maraîchère, semoir manuel)",
+  "Assistance sur batterie (brouette électrique, pulvérisateur, petit broyeur)",
+  "Motoculteur porte-outils avec herse rotative superficielle et broyeur à fléaux",
+  "Tracteur maraîcher en voies fixes (CTF) avec chargeur frontal et outils portés"
+]
+explanation = "On suit une montée en puissance progressive calée sur la surface et la trésorerie : manuel (< 1 500 m²), électrique léger (0,1–0,35 ha), porte-outils (0,3–1 ha), puis tracteur en voies fixes au-delà de 1 à 1,5 ha."

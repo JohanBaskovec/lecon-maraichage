@@ -78,7 +78,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("application/ld+json"));
     assert!(html.contains("/manifest.webmanifest"));
     assert!(html.contains("Aller au contenu principal"));
-    assert!(html.contains("57 chapitres complets"));
+    assert!(html.contains("58 chapitres complets"));
     assert!(html.contains("<script type=\"importmap\">"));
     assert!(html.contains("href=\"/ce-mois\""));
     assert!(html.contains("href=\"/premiers-gestes\""));
@@ -90,7 +90,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("href=\"/defi\""));
     assert!(html.contains("/static/img/plan-culture-tableur-planches.webp?v="));
 
-    // All 57 published chapters with their unique widget, annotated watercolor diagram, plate, script, field mission, inline glossary tooltips, and image dimensions
+    // All 58 published chapters with their unique widget, annotated watercolor diagram, plate, script, field mission, inline glossary tooltips, and image dimensions
     let chapters: &[(&str, &str, &str, &str, &str)] = &[
         (
             "le-sol-vivant",
@@ -399,6 +399,13 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
             "data-diagram-id=\"economie-microferme\"",
             "microferme-marche-paniers.webp",
             "widget-economie.js",
+        ),
+        (
+            "mecanisation-automatisation-couts",
+            "atelier-mecanisation",
+            "data-diagram-id=\"mecanisation-echelles\"",
+            "outils-batterie-porte-outils.webp",
+            "widget-mecanisation.js",
         ),
         (
             "legumes-perpetuels-insolites",
@@ -932,9 +939,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (295 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (298 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 295, "expected 295 botanical WebP plates");
+    assert_eq!(all_webps.len(), 298, "expected 298 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
@@ -1308,7 +1315,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille Jardin"));
     assert!(dash.contains("Atelier pratique"));
-    assert!(dash.contains("2 / 57"));
+    assert!(dash.contains("2 / 58"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("Mon Potager"));
     assert!(dash.contains("id=\"revision-bank\""));
@@ -1957,7 +1964,7 @@ async fn recovery_code_missions_and_challenge_flow() {
         .unwrap(),
     )
     .await;
-    assert!(dash_html.contains("1 / 57"));
+    assert!(dash_html.contains("1 / 58"));
     assert!(dash_html.contains("89 / 100"));
 }
 

@@ -438,4 +438,11 @@ const DIAGRAMS: &[DiagramPlate] = &[
         caption: "Schéma 20.3 — Aliments acides (< pH 4,6 : bain-marie 100 °C suffisant) vs légumes peu acides (> pH 4,6 : autoclave 116–121 °C obligatoire), séchage < 10 % d'eau et blanchiment avant congélation.",
         alt: "Planche aquarelle de sécurité alimentaire centrée sur une échelle de pH graduée marquée au seuil critique pH 4,6 : à gauche aliments acides (tomates, choucroute lacto-fermentée, cornichons au vinaigre) stérilisés au bain-marie 100 °C ; à droite légumes peu acides (haricots verts, petits pois, carottes, ratatouille) exigeant un autoclave à 116–121 °C ; en bas déshydratation < 10 % eau et blanchiment avant congélation.",
     },
+    DiagramPlate {
+        id: "mecanisation-echelles",
+        file: "schema-mecanisation-echelles.webp",
+        title: "Les quatre paliers de mécanisation maraîchère selon la surface et l'impact sur le sol vivant",
+        caption: "Schéma 16.6 — Du manuel pur (< 1 500 m²) aux outils sur batterie (0,1–0,35 ha), au porte-outils à herse rotative superficielle 3 cm (0,3–1 ha) jusqu'au tracteur en voies fixes (> 1 ha, roues uniquement dans les passe-pieds).",
+        alt: "Planche didactique Deyrolle aquarelle comparant quatre niveaux de mécanisation maraîchère : 1. Manuel (< 1 500 m²) avec grelinette et houe maraîchère, 2. Batterie (0,1–0,35 ha) avec brouette électrique et broyeur, 3. Porte-outils (0,3–1 ha) avec herse rotative superficielle 3 cm, 4. Tracteur voies fixes (> 1 ha) roulant uniquement dans les passe-pieds enherbés sans tasser la planche.",
+    },
 ];
