@@ -7,7 +7,7 @@ Planter un grand cerisier ou un noyer au milieu d'un petit potager de 100 m² se
 {{schema:verger-potager}}
 
 ### Règle 1 — Choisir des porte-greffes nanisants ou semi-nanisants
-Un pommier greffé sur franc (semis) atteint 8 à 10 m de haut et 8 m d'envergure ; le même pommier greffé sur **M9, M26 ou MM106** (ou un poirier sur **Cognassier Adams / BA29**, un cerisier sur **Gisela 5**) reste compact (2 à 3,5 m), fructifie dès la 2e ou 3e année, se cueille sans échelle et diffuse une **ombre tamisée mobile** idéale pour les légumes !
+Un pommier greffé sur franc (semis) atteint 8 à 10 m de haut et 8 m d'envergure ; le même pommier greffé sur **M9, M26 ou MM106** (ou un poirier sur **Cognassier Adams / BA29**, un cerisier sur **Gisela 5**) reste compact (2 à 3,5 m), fructifie dès la 2ᵉ ou 3ᵉ année, se cueille sans échelle et diffuse une **ombre tamisée mobile** idéale pour les légumes !
 - **Conduite en espalier, palmette ou cordon vertical** (alignée le long d'une allée sur fils tendus) : épaisseur de seulement 40 cm au sol, zéro encombrement des planches, rendement fruitier exceptionnel au mètre linéaire !
 
 ### Règle 2 — Orienter les lignes d'arbres Nord–Sud

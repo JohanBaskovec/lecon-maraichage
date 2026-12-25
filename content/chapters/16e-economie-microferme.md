@@ -28,14 +28,14 @@ La force immense du maraîchage manuel bio-intensif est son **très faible endet
 - **Tunnels froids (300 à 400 m² neufs ou d'occasion rebâchés)** : 4 500 à 9 000 €.
 - **Réseau d'irrigation complet** (pompe/forage ou raccord réseau, filtre 130 µm, PEHD, collecteurs, T-Tape, micro-asperseurs) : 1 500 à 3 500 €.
 - **Outillage manuel pro ergonomique** (grelinettes, houes maraîchères, semoir manuel de précision type *Jang*, presse-mottes, plaques, voiles P17 & filets anti-insectes, bâches d'occultation) : 2 500 à 4 500 €.
-- **Station de lavage, caisses standardisées & chambre froide** (auto-construite avec climatiseur + régulateur *CoolBot* ou panneau sandwich d'occasion) : 3 000 à 6 500 €.
+- **Station de lavage, caisses standardisées & chambre froide** (autoconstruite avec climatiseur + régulateur *CoolBot* ou panneau sandwich d'occasion) : 3 000 à 6 500 €.
 - **Fonds de roulement Année 1 (compost initial, semences, utilitaire d'occasion, balance homologuée, barnum de marché)** : 4 000 à 12 000 €.
 
 ## 4. Choisir son mix de commercialisation : trésorerie vs marge
 
 {{figure:microferme-marche-paniers.webp|Planche 1 — L'aboutissement du parcours : un étal de micro-ferme lumineux au bord des planches permanentes et du tunnel froid, présentant paniers garnis et cagettes colorées de blettes, carottes en bottes, aubergines, tomates, laitues et haricots fraîchement récoltés à l'aube.|Illustration aquarelle d'un étal de vente de micro-ferme maraîchère avec paniers de légumes bio devant les planches et la serre tunnel}}
 
-1. **AMAP / Paniers par abonnement** : les familles paient en avance (trésorerie sécurisée dès mars !), **0 % d'invendus**, mais exige une grande régularité de 6–7 légumes différents chaque semaine pendant 35 à 45 semaines.
+1. **AMAP / Paniers par abonnement** : les familles paient en avance (trésorerie sécurisée dès mars !), **0 % d'invendus**, mais ce modèle exige une grande régularité de 6–7 légumes différents chaque semaine pendant 35 à 45 semaines.
 2. **Marché de plein vent** : meilleure valorisation au détail, liberté totale d'amener exactement ce qui est prêt cette semaine, mais demande 6 à 8 h de présence/installation et reste sensible à la pluie.
 3. **Vente directe à la ferme (2 créneaux fixes par semaine)** : zéro camion à charger, zéro transport, lien humain magnifique avec le voisinage, mais exige une bonne accessibilité locale.
 4. **Restaurants locaux / épiceries bio indépendantes** : commandes groupées rapides sur quelques produits phares (mesclun, tomates anciennes, herbes, légumes primeurs) — idéal en complément pour écouler les pics d'été !
@@ -52,7 +52,7 @@ La force immense du maraîchage manuel bio-intensif est son **très faible endet
 4. **Certification Agriculture Biologique (AB)** : contrôle annuel par organisme agréé (Ecocert, Certipaq, Bureau Veritas…), période de conversion de **2 ans** sur cultures annuelles (souvent réduite si la prairie n'a jamais été traitée depuis 3 ans avec preuves).
 
 ### Les 5 pièges classiques qui usent en 2 ans (et leurs antidotes)
-1. **Le syndrome du catalogue infini** : vouloir cultiver 45 espèces dès l'An 1 → **Antidote : 15 à 20 espèces solides** bien planifiées.
+1. **Le syndrome du catalogue infini** : vouloir cultiver 45 espèces dès l'an 1 → **Antidote : 15 à 20 espèces solides** bien planifiées.
 2. **L'oubli de la coupure hivernale** : vouloir livrer des paniers 52 semaines sur 52 sans pause → **Antidote : bloquer 6 à 8 semaines sans vente (mi-décembre → mi-février)** pour souffler, réparer les outils et concevoir sereinement le plan de culture suivant !
 3. **Sous-investir dans l'irrigation et la station de lavage** : « j'arroserai au tuyau cette année » = +15 h/semaine perdues en juillet → **Antidote : irrigation + table de lavage ergonomique dès le Jour 1**.
 4. **Brader ses prix par syndrome de l'imposteur** : vendre des légumes bio cueillis à l'aube au prix de la grande distribution détruit votre santé et vos collègues → **Antidote : tarif juste cohérent avec le marché bio local**.

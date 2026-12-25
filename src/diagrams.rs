@@ -387,7 +387,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-greffage-etapes.webp",
         title: "Greffage potager en biseau à 45° et conduite de l'enceinte de cicatrisation (4 étapes)",
         caption: "Schéma 18.2 — Synchroniser les diamètres, couper à 45°, aligner les cambiums dans une pince silicone, puis confiner 4 jours à 95 % d'humidité (pénombre 48 h puis lumière douce diffuse Jours 3–4) avant acclimatation.",
-        alt: "Planche botanique aquarelle des 4 étapes du greffage potager : 1. Coupe à 45° du porte-greffe et du greffon, 2. Contact cambium maintenu par pince silicone, 3. Enceinte de cicatrisation Jours 1 à 4 (95 % humidité, pénombre, 24 °C), 4. Acclimatation progressive Jours 5 à 7.",
+        alt: "Planche botanique aquarelle des 4 étapes du greffage potager : 1. Coupe à 45° du porte-greffe et du greffon, 2. Contact cambium maintenu par pince silicone, 3. Enceinte de cicatrisation Jours 1 à 4 (95 % humidité, 24 °C : pénombre J1–2 puis lumière douce diffuse J3–4), 4. Acclimatation progressive Jours 5 à 7.",
     },
     DiagramPlate {
         id: "pnpp-biocontrole",

@@ -64,7 +64,6 @@ function initSingleSheetPrint() {
       target.classList.add("is-print-target");
       document.body.classList.add("printing-single-sheet");
       window.print();
-      setTimeout(clearSinglePrint, 500);
     });
   });
 }

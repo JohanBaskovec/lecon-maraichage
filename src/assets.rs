@@ -159,7 +159,7 @@ pub fn webp_dimensions(filename: &str) -> Option<(u32, u32)> {
 }
 
 fn parse_webp_dimensions(data: &[u8]) -> Option<(u32, u32)> {
-    if data.len() < 30 || &data[0..4] != b"RIFF" || &data[8..12] != b"WEBP" {
+    if data.len() < 20 || &data[0..4] != b"RIFF" || &data[8..12] != b"WEBP" {
         return None;
     }
     match &data[12..16] {

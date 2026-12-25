@@ -50,7 +50,7 @@ C'est la nuance technique la plus importante — et la plus méconnue — du mar
 ### La révolution du tracteur en sol vivant : les « voies fixes » (*Controlled Traffic Farming*)
 Sur 1 à 5 hectares, les maraîchers bio modernes qui utilisent un tracteur sans détruire leur sol adoptent le principe des **planches permanentes à voies fixes** (*Controlled Traffic Farming*, **CTF**) :
 1. **Largeur de voie standardisée** (souvent 1,50 m ou 1,80 m d'axe de roue à axe de roue) : les roues du tracteur roulent **toute l'année exactement dans les mêmes passe-pieds** et ne posent **jamais** un pneu sur la zone cultivée !
-2. **Pneus larges basse pression** (`0,6 à 0,9 bar` au lieu de 2 bar) pour diviser la pression au sol et éviter de tasser les côtés des planches.
+2. **Pneus larges basse pression** (0,6 à 0,9 bar au lieu de 2 bars) pour diviser la pression au sol et éviter de tasser les côtés des planches.
 3. **Zéro passage sur sol mouillé** : 80 % de la compaction agricole se produit lors d'un seul passage imprudent après une pluie !
 
 ## 4. Automatisation utile vs gadgets coûteux
@@ -67,7 +67,7 @@ L'automatisation en maraîchage est brillante lorsqu'elle **sécurise un risque 
 
 ### B. Robots agricoles, serres chauffées & hydroponie : regard lucide
 - **Robots de désherbage et de semis électriques** (type *Oz* / *Naïo*, *FarmDroid* solaire) : coûtent **15 000 à 75 000 €**. Ils fonctionnent bien sur **grandes parcelles planes, sans cailloux, à rangs rigoureusement droits et espacements uniformes** (2 à 15 ha de carottes, oignons, betteraves). Sur une micro-ferme diversifiée à 25 cultures en planches paillées, ils sont inadaptés et financièrement hors de portée.
-- **Serres verre chauffées & hydroponie / hors-sol** : pilotées par ordinateur climatique (chauffage, enrichissement en `CO₂`, solution minérale nutritive en circuit fermé), elles atteignent des rendements spectaculaires en plein hiver (30 à 60 kg/m² de tomates) en économisant l'eau par recyclage. En revanche, elles exigent un **investissement massif** (150 à 350 €/m²), une **consommation énergétique importante** pour chauffer l'hiver, un suivi physico-chimique permanent (pH/EC), et **ne bénéficient pas du cahier des charges Agriculture Biologique européen** (qui impose la culture en pleine terre vivante, pilier de la complexité aromatique et de la biodiversité microbienne).
+- **Serres verre chauffées & hydroponie / hors-sol** : pilotées par ordinateur climatique (chauffage, enrichissement en CO₂, solution minérale nutritive en circuit fermé), elles atteignent des rendements spectaculaires en plein hiver (30 à 60 kg/m² de tomates) en économisant l'eau par recyclage. En revanche, elles exigent un **investissement massif** (150 à 350 €/m²), une **consommation énergétique importante** pour chauffer l'hiver, un suivi physico-chimique permanent (pH/EC), et **ne bénéficient pas du cahier des charges Agriculture Biologique européen** (qui impose la culture en pleine terre vivante, pilier de la complexité aromatique et de la biodiversité microbienne).
 
 :::attention La règle d'or avant tout achat de machine
 Avant d'acheter un outil motorisé ou un automate, posez-vous trois questions dans l'ordre :

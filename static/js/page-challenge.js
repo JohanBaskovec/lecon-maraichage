@@ -33,6 +33,7 @@ const CLIMATES = {
 const SOILS = {
   franc: { label: "Sol franc équilibré", soilBonus: 5, waterBonus: 0 },
   argileux: { label: "Sol argileux (riche mais lourd)", soilBonus: 0, waterBonus: 6 },
+  limoneux: { label: "Sol limoneux (fertile mais battant)", soilBonus: 2, waterBonus: 1 },
   sableux: { label: "Sol sableux (filtrant & rapide)", soilBonus: -4, waterBonus: -6 },
 };
 

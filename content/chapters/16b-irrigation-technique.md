@@ -1,4 +1,4 @@
-À l'arrosoir, on s'en sort très bien sur 40 m². Passé **150 à 2 000 m²**, arroser à la main en juillet représente **2 heures par jour de corvée pure** — et un arrosage imprécis coûte immédiatement 30 % de rendement et déclenche mildiou ou cul noir. Concevoir un **vrai réseau d'irrigation maraîcher basse pression** (pour moins de quelques centaines d'euros en auto-construction !) libère vos soirées, divise la consommation d'eau par deux et permet de piloter chaque millimètre au chronomètre.
+À l'arrosoir, on s'en sort très bien sur 40 m². Passé **150 à 2 000 m²**, arroser à la main en juillet représente **2 heures par jour de corvée pure** — et un arrosage imprécis coûte immédiatement 30 % de rendement et déclenche mildiou ou cul noir. Concevoir un **vrai réseau d'irrigation maraîcher basse pression** (pour moins de quelques centaines d'euros en autoconstruction !) libère vos soirées, divise la consommation d'eau par deux et permet de piloter chaque millimètre au chronomètre.
 
 ## 1. Les 4 fondamentaux hydrauliques (sans mal de tête)
 

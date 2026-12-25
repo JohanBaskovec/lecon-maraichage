@@ -164,6 +164,7 @@ if (host) {
     const hPct = heights[level] ?? 38;
     const fb = feedbackByCrop[crop.id];
     const lineColor = fb ? (fb.ok ? "var(--forest)" : "var(--terracotta)") : "var(--ochre)";
+    const tagBg = fb ? (fb.ok ? "var(--forest-solid)" : "#9f3322") : "#7a5410";
     const showAdvRoots = crop.id === "tomate" && level >= 4;
 
     return `
@@ -178,7 +179,7 @@ if (host) {
           decoding="async"
         />
         <div class="rep-soil-curtain" style="height:${hPct}%;border-top-color:${lineColor};">
-          <span class="rep-soil-tag" style="background:${lineColor};">Niveau du sol · ${level}/5</span>
+          <span class="rep-soil-tag" style="background:${tagBg};">Niveau du sol · ${level}/5</span>
           ${
             showAdvRoots
               ? `<span class="rep-adv-badge">+ Racines adventives sur la tige enterrée</span>`

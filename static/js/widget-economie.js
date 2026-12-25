@@ -59,7 +59,7 @@ if (host) {
       msg = `Attention : seulement ${52 - s.weeksWorked} semaine${52 - s.weeksWorked > 1 ? "s" : ""} de pause par an ! Bloquez au moins 4 à 6 semaines sans vente en hiver (Perséphone) pour tenir sur 10 ans.`;
     } else if (netMonthly < 1100 && s.yearPhase === "croisiere") {
       verdict = "warn";
-      msg = `Revenu modeste (${netMonthly} €/mois en croisière) : augmentez la part de tunnels froids (très haute valeur au m²) ou orientez la gamme vers les cultures à forte marge horaire (mesclun, primeurs, herbes).`;
+      msg = `Revenu modeste (${netMonthly.toLocaleString("fr-FR")} €/mois en croisière) : augmentez la part de tunnels froids (très haute valeur au m²) ou orientez la gamme vers les cultures à forte marge horaire (mesclun, primeurs, herbes).`;
     }
 
     return { totalM2, ca, totalCharges, netAnnual, netMonthly, avgWeeklyHours, peakSummerHours, hourlyNet, basketsEq, verdict, msg };

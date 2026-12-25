@@ -4,7 +4,7 @@ intro = "Vérifiez que vous maîtrisez les bases du sol vivant avant de découvr
 [[questions]]
 kind = "choice"
 id = "sol-q1"
-image = "test-boule-main.webp"
+image = "croute-vs-grumeaux.webp"
 prompt = "En maraîchage biologique manuel, quel est le rôle principal du maraîcher vis-à-vis du sol ?"
 options = [
   "Nourrir et protéger la vie du sol, qui alimente les légumes",
@@ -31,7 +31,7 @@ explanation = "La sédimentation classe les particules par masse : le sable (0,0
 [[questions]]
 kind = "boolean"
 id = "sol-q3"
-image = "croute-vs-grumeaux.webp"
+image = "test-boule-main.webp"
 prompt = "Vrai ou faux : travailler une terre argileuse juste après une grosse pluie facilite l'aération et améliore sa structure."
 answer = false
 explanation = "Faux ! Travailler une terre gorgée d'eau (surtout argileuse) lisse et compacte les agrégats, formant des mottes dures comme de la brique en séchant. On attend toujours que le sol soit « ressuyé » (la boule s'effrite sous le pouce)."

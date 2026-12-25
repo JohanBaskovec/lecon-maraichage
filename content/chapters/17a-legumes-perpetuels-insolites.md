@@ -32,7 +32,7 @@ Un buisson de chou qui pousse **tout seul toute l'année**, ne fait presque jama
 
 ### D. Poireau perpétuel & céleri perpétuel (livèche)
 - **Poireau perpétuel (*Allium ampeloprasum*)** : se multiplie tout seul en touffes de 10–15 fûts fins ; coupez-le **2 cm au-dessus du plateau racinaire** (sans l'arracher !), il repousse immédiatement ! Il entre en dormance l'été (zéro arrosage en juillet–août !) et repart dès septembre.
-- **Livèche (*céleri perpétuel*)** : rustique à −20 °C, repart chaque mars avec des feuilles au parfum puissant de céleri pour bouillons et poêlées.
+- **Livèche ou céleri perpétuel** (*Levisticum officinale*) : rustique à −20 °C, repart chaque mars avec des feuilles au parfum puissant de céleri pour bouillons et poêlées.
 
 {{figure:legumes-perpetuels-insolites.webp|Planche 1 — Panorama des légumes perpétuels et insolites à haut rendement : asperges vertes en touffe, artichaut sculptural, patate douce à tubercules orangés, topinambour rustique, chou perpétuel Daubenton, poireaux perpétuels en gerbe et chayotte (christophine).|Illustration aquarelle rassemblant asperge, artichaut, patate douce, topinambour, chou Daubenton, poireau perpétuel et chayotte}}
 
@@ -44,7 +44,7 @@ Un buisson de chou qui pousse **tout seul toute l'année**, ne fait presque jama
 | --- | --- | --- | --- |
 | **Patate douce** (*Ipomoea batatas*) | **Boutures en godet** (prélevées en mars–avril sur un tubercule bio mis au chaud humide à 24 °C), plantées fin mai (**sol ≥ 18 °C**) sur butte paillée | **3 à 5 kg/m²** | Zéro mildiou, zéro doryphore ! Récolte avant 1ᵉʳ gel, **curing 10 j à 26–28 °C**, puis garde **6 mois à 14 °C** (jamais au frigo !). |
 | **Topinambour** (*Helianthus tuberosus*) | **Tubercules plantés en mars** (10 cm de prof.), en bordure isolée (très colonisateur !) | **4 à 7 kg/m²** | Indestructible (−25 °C), zéro arrosage, zéro maladie. Laisser en terre tout l'hiver et arracher au fur et à mesure (se ramollit vite hors sol). |
-| **Poire de terre (Yacon)** (*Smallanthus sonchifolius*) | **Éclats de souche** plantés en mai après les gelées (1 m d'espacement) | **4 à 8 kg/pied !** | Tubercules croquants au goût de poire sucrée (riches en inuline prébiotique, faible index glycémique !). Arracher avant gel, hiverner la souche mère en sable hors gel. |
+| **Poire de terre (Yacon)** (*Smallanthus sonchifolius*) | **Éclats de souche** plantés en mai après les gelées (1 m d'espacement) | **4 à 8 kg/pied !** | Tubercules croquants au goût de poire sucrée (riches en fructanes prébiotiques — FOS / inuline — à faible index glycémique !). Arracher avant gel, hiverner la souche mère en sable hors gel. |
 | **Chayotte (Christophine)** (*Sechium edule*) | **Fruit entier germé** planté au chaud en mars, puis palissé sur solide pergola en mai (soleil + eau) | **30 à 80 fruits/pied !** | Liane spectaculaire produisant d'énormes récoltes en octobre–novembre ; la souche survit sous paillis épais jusqu'à −6 °C. |
 | **Oca du Pérou** (*Oxalis tuberosa*) | **Petits tubercules** plantés en avril–mai, buttage estival | **1,5 à 3 kg/m²** | Tubérise aux jours courts d'automne (récolte novembre après 1ᵉʳ gel du feuillage) ; saveur douce-acidulée de pomme de terre citronnée ! |
 

@@ -32,7 +32,7 @@ explanation = "Le cernage aérien (air-pruning) crée un système racinaire en b
 [[questions]]
 id = "pep-q3"
 kind = "choice"
-prompt = "Vous suspendez une rampe LED horticole à 60 cm au-dessus de vos semis au lieu de 20 cm (distance multipliée par 3). Comment évolue l'intensité lumineuse reçue par les feuilles ?"
+prompt = "Vous suspendez une ampoule (spot) LED horticole à 60 cm au-dessus de vos semis au lieu de 20 cm (distance multipliée par 3). Comment évolue l'intensité lumineuse reçue par les feuilles ?"
 options = [
   "Elle est divisée par 3, proportionnellement à l'augmentation de la distance entre LED et feuilles.",
   "Elle est divisée par 9 selon la loi du carré inverse, ce qui expose vite les semis au filage.",

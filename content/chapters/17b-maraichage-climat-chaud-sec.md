@@ -45,11 +45,11 @@ Lorsque votre sol est trop sableux ou superficiel pour le *dry-farming* pur, cha
 
 ## 4. Inverser le calendrier et choisir des variétés adaptées à la chaleur
 
-En Provence, Languedoc, Corse ou vallée du Rhône, vouloir copier le calendrier d'un potager breton ou normand est une torture : l'été est la « morte-saison » des légumes feuilles, tandis que **l'automne, l'hiver et le printemps sont les vraies saisons d'abondance** !
+En Provence, Languedoc, Corse ou vallée du Rhône, vouloir copier le calendrier d'un potager breton ou normand est une torture : l'été est la « morte-saison » des légumes-feuilles, tandis que **l'automne, l'hiver et le printemps sont les vraies saisons d'abondance** !
 
 1. **Exploiter l'automne-hiver-printemps à 100 %** : semez pois, fèves, épinards, mâche, radis, navets, oignons blancs, ail, choux et carottes précoces dès **septembre–octobre** (ou février). Vous récoltez des kilos de légumes frais entre mars et juin, **avec l'eau de pluie gratuite**, avant les premiers 35 °C !
 2. **Miser en été sur les championnes thermophiles** (plantes qui aiment la chaleur) :
-   - **Légumes fruits** : aubergine (adore 30–35 °C !), poivron et piment, melon, pastèque, **gombo / okra** (*Abelmoschus esculentus*, fleurit sous 40 °C sans broncher), **courge butternut** et **courge musquée de Provence**, tomates précoces ou adaptées au sec (*Stupice*, *Gregori Altaï*, *Principe Borghese*, *Early Girl*, *Marmande*).
+   - **Légumes-fruits** : aubergine (adore 30–35 °C !), poivron et piment, melon, pastèque, **gombo / okra** (*Abelmoschus esculentus*, fleurit sous 40 °C sans broncher), **courge butternut** et **courge musquée de Provence**, tomates précoces ou adaptées au sec (*Stupice*, *Gregori Altaï*, *Principe Borghese*, *Early Girl*, *Marmande*).
    - **Légumineuses de chaleur** : **niébé / haricot à œil noir** (*Vigna unguiculata*) et **pois chiche** (*Cicer arietinum*) qui produisent là où le haricot vert classique avorte ses fleurs dès 32 °C !
    - **Verdures anti-canicule** : **tétragone cornue** (« épinard de Nouvelle-Zélande » qui ne monte pas en graine sous la chaleur), **pourpier doré** (plante succulente qui ferme ses stomates le jour !), **amarante-épinard** et **patate douce** dont les jeunes feuilles se consomment aussi en poêlée.
 3. **Éviter la coulure des fleurs** : au-dessus de **32–34 °C**, le pollen de la tomate et du haricot devient stérile (les fleurs tombent sans faire de fruits : c'est la **coulure**). Installez une ombrière de 30–40 % dès juin, arrosez tôt le matin et favorisez la circulation d'air sous les tunnels.

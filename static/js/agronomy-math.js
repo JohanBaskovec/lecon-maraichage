@@ -262,7 +262,7 @@ export function computeBalconyBox({
 } = {}) {
   const l = Math.max(20, Math.min(300, Number(lengthCm) || 100));
   const w = Math.max(15, Math.min(150, Number(widthCm) || 45));
-  const d = Math.max(12, Math.min(80, Number(depthCm) || 40));
+  const d = Math.max(14, Math.min(80, Number(depthCm) || 40));
   const density = Math.max(0.4, Math.min(1.6, Number(wetKgPerL) || 0.72));
 
   const areaM2 = Number(((l / 100) * (w / 100)).toFixed(2));

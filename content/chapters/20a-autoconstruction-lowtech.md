@@ -28,7 +28,7 @@ Récolter et préparer 40 paniers ou 20 kg de légumes par semaine plié en deux
 
 ## 3. La chambre froide basse consommation (système type CoolBot)
 
-En maraîchage, garder ses légumes feuilles, radis, carottes et haricots verts à **3–4 °C** et **90–95 % d'humidité relative** dès l'heure suivant la récolte divise par 5 les pertes et permet de récolter calmement la veille du marché. Mais un groupe frigorifique professionnel neuf coûte 5 000 à 9 000 € et consomme énormément.
+En maraîchage, garder ses légumes-feuilles, radis, carottes et brocolis à **3–4 °C** et **90–95 % d'humidité relative** dès l'heure suivant la récolte divise par 5 les pertes et permet de récolter calmement la veille du marché. Mais un groupe frigorifique professionnel neuf coûte 5 000 à 9 000 € et consomme énormément.
 
 ### Le principe génial du régulateur à 2 sondes (type *CoolBot*)
 Un **climatiseur mural ou fenêtre standard neuf** (classe A++, ~350–500 €) est techniquement capable de descendre une petite pièce très bien isolée à 3–4 °C… mais son thermostat interne s'arrête volontairement à 16 °C (pour le confort humain) et ses ailettes givreraient s'il descendait plus bas sans contrôle. Un petit boîtier régulateur intelligent muni de **deux sondes** résout les deux problèmes élégamment :
@@ -40,10 +40,10 @@ Un **climatiseur mural ou fenêtre standard neuf** (classe A++, ~350–500 €) 
 ### Les 4 conditions absolues pour qu'une chambre froide maison ne consomme presque rien
 | Élément | Exigence technique minimale | Pourquoi c'est capital |
 | --- | --- | --- |
-| **Isolation continue** | **10 à 12 cm** d'isolant performant (polyuréthane / PIR **R ≥ 4,5**, ou 16 cm de liège expansé écologique) sur **les 4 murs, le plafond ET le sol** ! | Le sol est souvent oublié : sans isolation au sol, la terre à 14 °C réchauffe la pièce par en dessous 24 h/24 ! |
+| **Isolation continue** | **10 à 12 cm** d'isolant performant (polyuréthane / PIR **R ≥ 4,5**, ou 18 cm de liège expansé écologique) sur **les 4 murs, le plafond ET le sol** ! | Le sol est souvent oublié : sans isolation au sol, la terre à 14 °C réchauffe la pièce par en dessous 24 h/24 ! |
 | **Étanchéité à l'air & porte** | Joint périphérique souple (type joint de porte frigorifique) + loquet de compression + **rideau à lanières souples** derrière la porte. | Une fuite d'air chaud de 3 mm laisse entrer de l'humidité extérieure qui se condense en givre et triple la facture électrique ! |
 | **Unité extérieure à l'ombre ventilée** | Côté Nord d'un hangar ou sous un auvent ventilé (jamais en plein soleil Sud ni enfermée dans un garage clos !). | Plus l'air autour du condenseur est frais, meilleur est le rendement thermodynamique (COP). |
-| **Deux zones de température** | **Ne jamais mettre tomates, courges, basilic, patates douces ni aubergines à 4 °C** (le froid les tue — voir [Chapitre 16.3](/cours/ergonomie-recolte-lavage-stockage)) ! Gardez-les dans un cellier frais ventilé à **12–14 °C** ! | La chambre froide à 4 °C est réservée aux **légumes feuilles, racines, choux, petits pois, haricots et petits fruits**. |
+| **Deux zones de température** | **Ne jamais mettre tomates, courges, basilic, patates douces, haricots verts ni aubergines à 4 °C** (le froid les abîme — voir [Chapitre 16.3](/cours/ergonomie-recolte-lavage-stockage)) ! Gardez-les dans un cellier frais ventilé à **10–14 °C** ! | La chambre froide à 4 °C est réservée aux **légumes-feuilles, racines, choux, poireaux, petits pois et petits fruits**. |
 
 > **Alternative ultra-low-tech sans électricité (pour jardin familial)** : la **cave enterrée / silo enterré** (ou grand fût alimentaire enterré à la verticale à l'ombre au nord, coiffé d'un couvercle isolé de 15 cm de liège/paille) maintient naturellement **8 à 11 °C** toute l'année grâce à l'inertie thermique du sol — parfait pour pommes de terre, betteraves, carottes, céleris-raves, poires et bocaux sans 1 watt d'électricité !
 

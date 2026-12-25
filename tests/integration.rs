@@ -2332,3 +2332,145 @@ async fn new_directory_pages_cycles_nav_and_companion_matrix() {
     assert!(sw.contains("\"/ateliers\""));
     assert!(sw.contains("\"/ressources\""));
 }
+
+#[tokio::test]
+async fn audit_regression_patch_profile_rate_limit_logout_and_tables() {
+    // 1. Chapter Markdown tables are wrapped in scrollable .dash-table-wrap containers
+    let app = test_app();
+    let ch_html = body_text(
+        app.clone()
+            .oneshot(
+                Request::get("/cours/calendrier-premiere-saison")
+                    .body(Body::empty())
+                    .unwrap(),
+            )
+            .await
+            .unwrap(),
+    )
+    .await;
+    assert!(
+        ch_html.contains("<div class=\"dash-table-wrap\"><table>"),
+        "Chapter Markdown tables should be wrapped in .dash-table-wrap"
+    );
+
+    // 2. Partial POST /api/v1/garden/profile preserves omitted server-stored fields
+    let reg = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/auth/register")
+                .header(header::CONTENT_TYPE, "application/json")
+                .body(Body::from(
+                    r#"{"username":"patch_tester","display_name":"Patch","password":"Password123!"}"#,
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(reg.status(), StatusCode::CREATED);
+    let cookie = reg
+        .headers()
+        .get(header::SET_COOKIE)
+        .unwrap()
+        .to_str()
+        .unwrap()
+        .split(';')
+        .next()
+        .unwrap()
+        .to_string();
+
+    let save_full = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/garden/profile")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header(header::COOKIE, &cookie)
+                .body(Body::from(
+                    r#"{"soil_type":"argileux","climate_zone":"continental","bed_count":6,"bed_length_m":8.5,"notes":"Terrain en pente"}"#,
+                ))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(save_full.status(), StatusCode::OK);
+
+    // Now send a 1-field patch (simulating an unhydrated device changing only climate_zone)
+    let save_patch = app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/garden/profile")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header(header::COOKIE, &cookie)
+                .body(Body::from(r#"{"climate_zone":"mediterraneen"}"#))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(save_patch.status(), StatusCode::OK);
+    let patched_json: serde_json::Value =
+        serde_json::from_str(&body_text(save_patch).await).unwrap();
+    assert_eq!(patched_json["profile"]["climate_zone"], "mediterraneen");
+    assert_eq!(patched_json["profile"]["soil_type"], "argileux");
+    assert_eq!(patched_json["profile"]["bed_count"], 6);
+    assert_eq!(patched_json["profile"]["bed_length_m"], 8.5);
+    assert_eq!(patched_json["profile"]["notes"], "Terrain en pente");
+
+    // 3. Rate limiter uses rightmost X-Forwarded-For IP (spoofing leftmost IP cannot bypass)
+    let strict_app = test_app_with_options(AuthRateLimiter::new(2, Duration::from_secs(60)), true);
+    for i in 0..2 {
+        let res = strict_app
+            .clone()
+            .oneshot(
+                Request::post("/api/v1/auth/login")
+                    .header(header::CONTENT_TYPE, "application/json")
+                    .header("x-forwarded-for", format!("198.51.100.{i}, 203.0.113.42"))
+                    .body(Body::from(r#"{"username":"nobody","password":"wrong"}"#))
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
+        assert_eq!(res.status(), StatusCode::UNAUTHORIZED);
+    }
+    let blocked = strict_app
+        .clone()
+        .oneshot(
+            Request::post("/api/v1/auth/login")
+                .header(header::CONTENT_TYPE, "application/json")
+                .header("x-forwarded-for", "198.51.100.99, 203.0.113.42")
+                .body(Body::from(r#"{"username":"nobody","password":"wrong"}"#))
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(blocked.status(), StatusCode::TOO_MANY_REQUESTS);
+
+    // 4. Logout with secure_cookie=true expires both __Host- and legacy maraichage_session cookies
+    let logout_res = strict_app
+        .oneshot(
+            Request::post("/api/v1/auth/logout")
+                .header(header::HOST, "maraichage.johanbaskovec.fr")
+                .header(header::ORIGIN, "https://maraichage.johanbaskovec.fr")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(logout_res.status(), StatusCode::OK);
+    let set_cookies: Vec<String> = logout_res
+        .headers()
+        .get_all(header::SET_COOKIE)
+        .iter()
+        .map(|v| v.to_str().unwrap_or("").to_string())
+        .collect();
+    assert!(
+        set_cookies
+            .iter()
+            .any(|c| c.starts_with("__Host-maraichage_session=;")),
+        "missing __Host- logout cookie: {set_cookies:?}"
+    );
+    assert!(
+        set_cookies
+            .iter()
+            .any(|c| c.starts_with("maraichage_session=;")),
+        "missing legacy logout cookie: {set_cookies:?}"
+    );
+}

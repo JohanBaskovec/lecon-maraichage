@@ -54,9 +54,9 @@ id = "bc-q5"
 kind = "order"
 prompt = "Classez ces quatre espèces de basse-cour de la plus destructive pour un potager en culture active jusqu'à la plus facile à intégrer sans abîmer les planches :"
 steps = [
-  "Poules pondeuses en liberté (grattent profondément paillis et semis)",
-  "Oies sur petite planche (tassent et broutent massivement)",
+  "Poules pondeuses en liberté dans le potager (grattent profondément paillis, semis et racines)",
+  "Oies en bordure des planches (tassent et broutent le feuillage, sans gratter le sol en profondeur)",
   "Canards coureurs indiens (ne grattent pas les paillis, mais grignotent les très jeunes pousses)",
   "Lapin en clapier mobile sur l'allée enherbée (100 % herbivore, fumier froid direct)"
 ]
-explanation = "Les poules grattent intensément ; les canards respectent le paillage grâce à leurs pattes palmées (tout en ciblant les limaces) ; le lapin en clapier mobile reste confiné sur l'herbe sans toucher aux légumes."
+explanation = "Les poules en liberté retournent paillis et semis en quelques minutes ; les oies broutent et tassent sans toutefois gratter aussi profondément ; les canards respectent le paillage grâce à leurs pattes palmées (tout en ciblant les limaces) ; le lapin en clapier mobile reste confiné sur l'herbe sans toucher aux légumes."

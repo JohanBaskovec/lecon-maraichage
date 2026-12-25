@@ -116,6 +116,28 @@ pub struct GardenProfile {
     pub updated_at: String,
 }
 
+/// Partial patch payload for `POST /api/v1/garden/profile` so omitted fields
+/// never overwrite existing server-stored values on unhydrated devices.
+#[derive(Debug, Clone, Default, Deserialize)]
+pub struct GardenProfilePatch {
+    #[serde(default)]
+    pub soil_type: Option<String>,
+    #[serde(default)]
+    pub climate_zone: Option<String>,
+    #[serde(default)]
+    pub bed_count: Option<i64>,
+    #[serde(default)]
+    pub bed_length_m: Option<f64>,
+    #[serde(default)]
+    pub rotation_grid_json: Option<String>,
+    #[serde(default)]
+    pub season_plan_json: Option<String>,
+    #[serde(default)]
+    pub garden_plan_json: Option<String>,
+    #[serde(default)]
+    pub notes: Option<String>,
+}
+
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct GardenLog {
     pub id: i64,
@@ -1459,6 +1481,59 @@ impl Db {
         profile: GardenProfile,
     ) -> Result<GardenProfile, String> {
         self.run(move |db| db.upsert_garden_profile(user_id, &profile))
+            .await
+    }
+
+    pub fn patch_garden_profile(
+        &self,
+        user_id: i64,
+        patch: &GardenProfilePatch,
+    ) -> Result<GardenProfile, String> {
+        let mut merged = self.get_garden_profile(user_id)?;
+        if let Some(soil) = &patch.soil_type {
+            merged.soil_type = soil.clone();
+        }
+        if let Some(climate) = &patch.climate_zone {
+            if matches!(
+                climate.as_str(),
+                "oceanique" | "tempere" | "continental" | "mediterraneen"
+            ) {
+                merged.climate_zone = climate.clone();
+            }
+        }
+        if let Some(bc) = patch.bed_count {
+            merged.bed_count = bc;
+        }
+        if let Some(bl) = patch.bed_length_m {
+            merged.bed_length_m = bl;
+        }
+        if let Some(rg) = &patch.rotation_grid_json {
+            if !rg.is_empty() {
+                merged.rotation_grid_json = rg.clone();
+            }
+        }
+        if let Some(sp) = &patch.season_plan_json {
+            if !sp.is_empty() {
+                merged.season_plan_json = sp.clone();
+            }
+        }
+        if let Some(gp) = &patch.garden_plan_json {
+            if !gp.is_empty() {
+                merged.garden_plan_json = gp.clone();
+            }
+        }
+        if let Some(notes) = &patch.notes {
+            merged.notes = notes.clone();
+        }
+        self.upsert_garden_profile(user_id, &merged)
+    }
+
+    pub async fn patch_garden_profile_async(
+        &self,
+        user_id: i64,
+        patch: GardenProfilePatch,
+    ) -> Result<GardenProfile, String> {
+        self.run(move |db| db.patch_garden_profile(user_id, &patch))
             .await
     }
 

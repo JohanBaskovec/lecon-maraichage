@@ -5,7 +5,7 @@ Pour la grande majorité des jardiniers débutants, le potager s'arrête fin oct
 En hiver, ce n'est pas d'abord le froid qui empêche une laitue ou un épinard de pousser : c'est le **manque de lumière**.
 
 - Dès que la durée du jour passe sous la barre des **10 heures de lumière quotidienne**, la photosynthèse nette devient trop faible pour fabriquer de nouveaux tissus végétaux. La plante entre en **dormance lumineuse** : elle survit, elle garde ses feuilles vertes, mais elle **ne grossit presque plus**.
-- En France métropolitaine (latitudes 43°N à 50°N), cette **période de Perséphone** s'étend grossièrement du **10 novembre au 1er février** (environ 11 à 12 semaines dans la moitié Nord, 7 à 8 semaines sur le pourtour méditerranéen).
+- En France métropolitaine (latitudes 43°N à 50°N), cette **période de Perséphone** s'étend grossièrement de **début novembre à début ou mi-février** (environ **14 à 15 semaines** dans la moitié Nord, de fin octobre à mi-février, et **12 semaines** sur le pourtour méditerranéen, vers le 10 novembre au 3 février).
 - **Conséquence stratégique fondamentale** : un potager d'hiver n'est **pas** un jardin de croissance hivernale — c'est un **garde-manger vivant sur pied** ! Vos légumes d'hiver doivent atteindre **75 à 90 % de leur taille adulte AVANT le 10 novembre**, afin que vous puissiez simplement venir les cueillir au fur et à mesure de novembre à mars.
 
 {{schema:fenetre-persephone}}
@@ -35,7 +35,7 @@ C'est l'erreur n° 1 qui détruit les plus belles récoltes d'épinards, de mâc
 {{figure:cultures-hiver-givre.webp|Planche 1 — Le garde-manger d'hiver sur pied : poireaux bleutés, choux kale frisés et rosettes de mâche couverts de givre matinal au milieu de leurs allées paillées. En hiver, on admire le givre à l'aube, mais on attend toujours le dégel complet de midi avant de cueillir ou de frôler le feuillage.|Illustration aquarelle de poireaux, choux kale et mâche givrés sur une planche paillée d'hiver}}
 
 - Tant que le givre ou la glace occupe les espaces entre les cellules de la feuille, les tissus sont **rigides comme du verre**.
-- Si vous cueillez, piétinez ou même frottez les feuilles à 8 h du matin par −2 °C, les micro-cristaux de glace **perforent les membranes cellulaires**. Au dégel de midi, toute la zone touchée devient noire, molle et pourrit en 48 heures !
+- Si vous cueillez, piétinez ou même frottez les feuilles à 8 h du matin par −2 °C, les microcristaux de glace **perforent les membranes cellulaires**. Au dégel de midi, toute la zone touchée devient noire, molle et pourrit en 48 heures !
 - **Le geste juste** : laissez la plante dégeler **lentement et naturellement** au soleil de fin de matinée (11 h–14 h). L'eau retourne doucement dans les cellules intactes, la feuille retrouve toute sa turgescence, et vous pouvez cueillir proprement.
 
 ## 4. Les 10 champions du potager d'hiver (sans chauffage)
@@ -49,10 +49,10 @@ Voici les dix cultures les plus fiables pour récolter de novembre à mars en Fr
 | **Chou kale & choux de Bruxelles** (*Westland Winter*, *Groninger* / *Sanda*) | Mai – mi-juin (repiquage juil.) | −15 °C | −18 °C | Nov. → mars |
 | **Mâche** (*Coquille de Louviers*, *Verte de Cambrai*) | 15 août – 25 sept. | −15 °C | −20 °C | Nov. → mars |
 | **Épinard d'hiver** (*Géant d'Hiver*, *Monstrueux de Viroflay*) | 20 août – 20 sept. | −12 °C | −16 °C | Nov. → avril |
-| **Claytone de Cuba** (*Pourpier d'hiver*) | 1er – 25 sept. | −10 °C | −15 °C | Déc. → mars |
+| **Claytone de Cuba** (*Pourpier d'hiver*) | 1ᵉʳ – 25 sept. | −10 °C | −15 °C | Déc. → mars |
 | **Carotte de garde** (*Colmar à cœur rouge*, *Flakkee*) | 15 juin – 10 juil. | −8 °C (sous 20 cm feuilles) | −14 °C | Nov. → mars |
 | **Roquette sauvage & moutardes** (*Mizuna*, *Moutarde rouge*) | 15 août – 15 sept. | −8 °C | −14 °C | Oct. → mars |
-| **Chicorée pain de sucre & scarole** (*Cornet d'Anjou*) | 1er – 25 juil. | −6 °C | −12 °C | Oct. → janv. |
+| **Chicorée pain de sucre & scarole** (*Cornet d'Anjou*) | 1ᵉʳ – 25 juil. | −6 °C | −12 °C | Oct. → janv. |
 | **Laitue d'hiver** (*Brune d'Hiver*, *Merveille d'Hiver*, *Val d'Orge*) | 25 août – 20 sept. | −6 °C (au stade rosette) | −12 °C | Mars → avril (reprise) |
 
 > **Le truc du paillage « anti-pioche » pour racines d'hiver :** une carotte ou un panais résiste très bien au gel dans le sol, mais si la terre gèle sur 10 cm en surface, impossible de les arracher sans casser la fourche ! Dès fin novembre, couvrez vos rangs de carottes, betteraves et panais d'un **matelas de 20 cm de feuilles mortes ou de paille sèche** maintenu par un filet : dessous, la terre reste meuble à +1 °C même quand il fait −8 °C dehors !

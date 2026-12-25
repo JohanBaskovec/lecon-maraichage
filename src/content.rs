@@ -1334,6 +1334,11 @@ fn markdown_to_html(md: &str) -> String {
     let parser = Parser::new_ext(md, opts);
     let mut html_out = String::new();
     html::push_html(&mut html_out, parser);
+    if html_out.contains("<table>") {
+        html_out = html_out
+            .replace("<table>", "<div class=\"dash-table-wrap\"><table>")
+            .replace("</table>", "</table></div>");
+    }
     html_out
 }
 

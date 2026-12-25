@@ -65,7 +65,7 @@ Voici les valeurs de terrain réalistes en maraîchage manuel bio-intensif (incl
 
 Que vous nourrissiez votre famille (1 panier/semaine) ou 40 adhérents d'AMAP, un panier réussi obéit à la **règle des 4 familles culinaires** chaque semaine :
 1. **1 légume-feuille frais** (salade, mesclun, épinard, mâche ou blette).
-2. **1 légume racine ou bulbe** (carotte, radis, navet, betterave, oignon nouveau, poireau, pomme de terre).
+2. **1 légume-racine ou bulbe** (carotte, radis, navet, betterave, oignon nouveau, poireau, pomme de terre).
 3. **1 légume-fruit de saison** en été–automne (tomate, courgette, concombre, poivron, haricot vert, courge) ou **1 chou / courge de garde** en hiver.
 4. **1 touche aromatique ou bonus** (persil, basilic, coriandre, ciboulette, fraises).
 > **Simplicité vitale en année 1** : limitez-vous à **15 à 20 espèces maîtrisées à fond** plutôt que 45 curiosités ingérables ! Mieux vaut d'excellentes carottes, laitues, tomates, haricots, épinards et courges sans trou de production que 40 micro-planches à moitié réussies.

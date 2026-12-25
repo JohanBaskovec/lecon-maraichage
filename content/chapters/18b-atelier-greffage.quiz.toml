@@ -13,7 +13,7 @@ options = [
   "Pour déclencher l'émission de racines adventives le long du greffon juste au-dessus du point de coupe."
 ]
 correct_index = 1
-explanation = "Sans racines, le greffon se dessècherait en 20 minutes au soleil ou à l'air sec : le confinement humide et sombre ferme ses stomates et le maintient turgescent pendant la formation du cal cicatriciel."
+explanation = "Sans racines, le greffon se dessécherait en 20 minutes au soleil ou à l'air sec : le confinement humide et sombre ferme ses stomates et le maintient turgescent pendant la formation du cal cicatriciel."
 
 [[questions]]
 id = "gre-q2"

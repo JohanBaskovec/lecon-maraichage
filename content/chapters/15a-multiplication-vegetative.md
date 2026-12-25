@@ -1,4 +1,4 @@
-Semer des graines n'est qu'une moitié du métier de jardinier autonome. L'autre moitié, magique et gratuite, consiste à **cloner à l'identique** vos meilleurs aromatiques, petits fruits, légumes vivaces et même vos tomates les plus vigoureuses grâce à la **multiplication végétative** : bouturage, marcottage et division de touffe. En une saison, un seul pied de cassis, de romarin ou de consoude peut en engendrer vingt — avec 100 % des qualités génétiques de la plante mère et une mise à fruit deux fois plus rapide !
+Semer des graines n'est qu'une moitié du métier de jardinier autonome. L'autre moitié, magique et gratuite, consiste à **cloner à l'identique** vos meilleurs aromatiques, petits fruits, légumes vivaces et même vos tomates les plus vigoureuses grâce à la **multiplication végétative** : bouturage, marcottage et division de touffe. En une saison, un seul pied de cassis, de romarin ou de consoude peut en engendrer vingt — avec 100 % des qualités génétiques de la plante-mère et une mise à fruit deux fois plus rapide !
 
 ## 1. Physiologie du bouturage : totipotence, cambium & flux d'auxine
 
@@ -42,15 +42,15 @@ Lorsque vous voulez multiplier un arbuste capricieux (noisetier, myrtillier, fig
 
 {{figure:bouturage-marcottage-division.webp|Planche 2 — Les trois grandes voies de multiplication végétative : à gauche, bouturage de romarin et cassis sous cloche en verre ; au centre, marcottage par couchage d'un rameau de cassissier maintenu en terre par un crochet en bois jusqu'à enracinement ; à droite, division nette d'une touffe de ciboulette et de rhubarbe.|Illustration aquarelle montrant bouturage sous cloche, marcottage en coupe de sol et division de touffes de ciboulette et rhubarbe}}
 
-1. Choisissez une branche basse et souple de l'année sur le pied mère (au printemps ou en fin d'été).
+1. Choisissez une branche basse et souple de l'année sur le pied-mère (au printemps ou en fin d'été).
 2. Effeuillez la partie centrale qui touchera le sol et pratiquez une **légère blessure (grattage d'écorce ou petite encoche en biais sur un tiers du diamètre)** sur la face inférieure pour bloquer la descente d'auxine.
 3. Arquez la branche au sol dans une petite rigole de terreau léger, fixez-la solidement avec une **sardine en bois ou un caillou**, et redressez l'extrémité contre un petit tuteur.
-4. Maintenez frais tout l'été : nourrie en permanence par le pied mère, la marcotte ne risque **aucun dessèchement** !
+4. Maintenez frais tout l'été : nourrie en permanence par le pied-mère, la marcotte ne risque **aucun dessèchement** !
 5. **Sevrage** : à l'automne ou au printemps suivant (après 6 à 12 mois), vérifiez la belle boule de racines, coupez le cordon au sécateur et replantez votre nouvel arbuste autonome !
 
 ## 4. La division de touffe & bouturage de racine : rajeunir ses vivaces
 
-Toutes les plantes vivaces finissent par s'épuiser au centre au bout de 4 à 6 ans. Les diviser (tôt au printemps ou en automne, hors gel et hors sécheresse) accomplit **deux miracles à la fois** : rajeunir le pied mère et obtenir 3 à 6 nouveaux plants gratuits !
+Toutes les plantes vivaces finissent par s'épuiser au centre au bout de 4 à 6 ans. Les diviser (tôt au printemps ou en automne, hors gel et hors sécheresse) accomplit **deux miracles à la fois** : rajeunir le pied-mère et obtenir 3 à 6 nouveaux plants gratuits !
 
 - **Division de touffe (à la fourche-bêche ou au couteau solide)** : ciboulette, ciboule, ail rocambole, estragon, origan, menthe, mélisse, thym, oseille, **rhubarbe** (toujours conserver au moins un gros bourgeon rouge + un tronçon de racine charnue par éclat !), **artichaut** (prélèvement des œilletons latéraux au printemps), fraisiers.
 - **Bouturage de racine (le super-pouvoir de la consoude Bocking 14 !)** : la consoude *Bocking 14* est stérile (elle ne se ressème jamais de manière envahissante) et ne se multiplie que par tronçons de racines de 5 cm enterrés à plat à 3 cm de profondeur au printemps. Un seul pied acheté une fois vous offre **50 pieds en deux ans** pour fabriquer tout votre paillage et purin riche en potassium ! Idem pour le **raifort** et les drageons de **framboisiers**.

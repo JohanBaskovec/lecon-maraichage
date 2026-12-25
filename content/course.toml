@@ -161,7 +161,7 @@ summary = "Un petit jeu d'outils bien choisis suffit pour cultiver plusieurs cen
     steps = [
       "Brossez la terre sèche d'une lame (binette, sarcloir ou sécateur) puis essuyez-la au chiffon sec.",
       "Passez une lime plate ou pierre à affûter en respectant l'angle d'origine (25–30° côté biseau uniquement) en poussant toujours vers l'extérieur.",
-      "Passez un chiffon légèrement imbibé d'huile de lin (ou végétale) sur l'acier et le manche en bois pour le protéger de la rouille.",
+      "Passez un chiffon imprégné d'huile non siccative (camélia ou huile minérale) sur l'acier contre la rouille, et d'huile de lin sur le manche en bois (étendez ensuite le chiffon à plat dehors pour éviter tout risque d'auto-inflammation).",
     ]
 [[modules]]
 id = "planches-permanentes"
@@ -196,7 +196,7 @@ summary = "Dessiner des planches de 75 à 80 cm de large qu'on ne piétine plus 
     log_action = "paillage"
     log_crop = ""
     steps = [
-      "Plantez 4 piquets reliés au cordeau pour délimiter une planche de 80 cm de large (longueur 2 à 4 m) bordée d'un passe-pied de 30–40 cm.",
+      "Plantez 4 piquets reliés au cordeau pour délimiter une planche de 80 cm de large (longueur 2 à 4 m) bordée d'un passe-pieds de 30–40 cm.",
       "Vérifiez que vous atteignez confortablement le centre de la planche des deux côtés sans jamais poser le pied sur la zone cultivée.",
       "Si vous démarrez sur pelouse, tondez ras, arrosez et posez une première couche de cartons bruns sans ruban adhésif lestés de feuilles ou paille.",
     ]
@@ -328,7 +328,7 @@ summary = "Éviter d'épuiser la terre grâce aux grandes familles et aux engrai
     log_crop = ""
     steps = [
       "Listez les 8 à 10 légumes que vous mangez vraiment chaque semaine en cuisine.",
-      "Regroupez-les en 4 familles de rotation : Fruits gourmands, Racines/Bulbes, Feuilles et Légumineuses fixatrices d'azote.",
+      "Regroupez-les en 4 groupes de rotation : Fruits gourmands, Racines/Bulbes, Feuilles et Légumineuses fixatrices d'azote.",
       "Associez chaque groupe à une planche numérotée (1 à 4) et enregistrez votre schéma de rotation dans votre carnet.",
     ]
   [[modules.chapters]]
@@ -1675,7 +1675,7 @@ summary = "Autoconstruire chenille maraîchère, table de lavage et chambre froi
     log_action = "recolte"
     log_crop = "haricot-vert"
     steps = [
-      "Imprimez ou notez sur la porte de votre cuisine la règle vitale : pH < 4,6 (tomates + citron, pickles, lacto) = bain-marie 100 °C ; pH > 4,6 (haricots, carottes, ratatouille) = autoclave 116–121 °C OU congélation blanchie !",
+      "Imprimez ou notez sur la porte de votre cuisine la règle vitale : pH < 4,6 (tomates + citron en bouteille, pickles ; lactofermentation crue déjà sécurisée par pH < 4,5) = bain-marie 100 °C ; pH > 4,6 (haricots, carottes, ratatouille) = autoclave 116–121 °C OU congélation blanchie !",
       "Testez lors de votre prochaine récolte de haricots verts ou brocolis le protocole complet : blanchiment 3 min, bain d'eau glacée, séchage sur torchon puis congélation à plat.",
       "Contrôlez toujours le « plop » du vide à l'ouverture de chaque bocal maison (et jetez immédiatement tout bocal suspect sans jamais goûter).",
     ]
@@ -1695,12 +1695,6 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
   file = "chapters/21a-fumiers-amendements-animaux.md"
   quiz = "chapters/21a-fumiers-amendements-animaux.quiz.toml"
   cover_image = "fumiers-comparaison-six-especes.webp"
-  summary_points = [
-    "Chaque fumier a son profil : cheval chaud/pailleux, bovin humifère, mouton riche en K, volailles brûlantes si fraîches, lapin seul fumier froid direct.",
-    "La laine de mouton brute retient 3× son poids en eau, gêne les limaces et libère 10–12 % d'azote lent sur 1 à 2 ans.",
-    "Compostage thermophile (55–65 °C) ou 6–12 mois + délai 90–120 jours avant récolte des légumes crus pour la sécurité sanitaire.",
-    "Vérifiez toujours vermifuges (ivermectine) et herbicides persistants (aminopyralide) via le bio-essai du haricot en godet (10 j).",
-  ]
 
     [[modules.chapters.exercises]]
     id = "atelier-fumiers"
@@ -1727,12 +1721,6 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
   file = "chapters/21b-basse-cour-oeufs-viande.md"
   quiz = "chapters/21b-basse-cour-oeufs-viande.quiz.toml"
   cover_image = "basse-cour-tracteur-poules-canards.webp"
-  summary_points = [
-    "Le tracteur à poules s'utilise uniquement sur planche en fin de culture : lâchées librement, les poules détruisent semis et paillis.",
-    "Les canards coureurs indiens régulent les limaces sans gratter le paillis, mais exigent un point d'eau profond renouvelé chaque jour.",
-    "Le lapin en clapier mobile valorise foin et fanes (100 % herbivore) et produit un fumier froid directement utilisable.",
-    "Anticipez le coût réel du grain bio (40–60 €/poule/an), la protection anti-renard (grillage soudé enterré 40 cm) et l'astreinte 365 j/an.",
-  ]
 
     [[modules.chapters.exercises]]
     id = "atelier-basse-cour"
@@ -1759,12 +1747,6 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
   file = "chapters/21c-producteurs-lait-laine.md"
   quiz = "chapters/21c-producteurs-lait-laine.quiz.toml"
   cover_image = "ruminants-lait-laine-ecopaturage.webp"
-  summary_points = [
-    "Pas de mise bas, pas de lait : produire du lait implique reproduction annuelle, devenir des jeunes et traite biquotidienne 6 à 10 mois/an.",
-    "Chèvres, brebis et vaches sont strictement grégaires (jamais seules : min. 2–3) et demandent du foin sec l'hiver + des clôtures irréprochables.",
-    "La tonte annuelle des moutons est vitale contre la chaleur et les myiases ; la laine brute est un paillage horticole de premier ordre.",
-    "Le pâturage tournant en 4 à 8 paddocks (repos 25–40 j) évite le surpâturage et casse le cycle des parasites internes (strongles).",
-  ]
 
     [[modules.chapters.exercises]]
     id = "atelier-ruminants"
@@ -1791,12 +1773,6 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
   file = "chapters/21d-apiculture-abeilles-miel-cire.md"
   quiz = "chapters/21d-apiculture-abeilles-miel-cire.quiz.toml"
   cover_image = "apiculture-ruche-produits-potager.webp"
-  summary_points = [
-    "Évitez la surdensité de ruches domestiques qui concurrence les ~1 000 espèces d'abeilles sauvages locales : plantez d'abord des fleurs 9 mois/12.",
-    "La cire d'opercules permet de fabriquer baumes d'entretien pour outils bois/acier et mastic de greffage naturel.",
-    "Suivez une formation en rucher-école avant la 1ʳᵉ ruche, installez une haie ≥ 2 m + abreuvoir à galets et déclarez votre rucher (NAPI).",
-    "Le suivi et le traitement bio contre Varroa destructor (thymol / acide oxalique) sont indispensables à la survie de chaque colonie.",
-  ]
 
     [[modules.chapters.exercises]]
     id = "atelier-apiculture"
@@ -1823,12 +1799,6 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
   file = "chapters/21e-traction-animale-microferme.md"
   quiz = "chapters/21e-traction-animale-microferme.quiz.toml"
   cover_image = "traction-animale-outils-maraichage.webp"
-  summary_points = [
-    "En maraîchage bio moderne, l'équidé travaille en surface dans les passe-pieds avec des porte-outils sur roues (Kassine, bineuse, buttoir).",
-    "Cohérent sur 0,3–1 ha pour un âne et 0,8–2,5 ha pour un cheval léger — à condition de disposer aussi de 1 à 1,5 ha de prairie par cheval.",
-    "Un équidé impose soins 365 j/an, parage toutes les 6–8 semaines, compagnon obligatoire, 1–2 ans de formation et 1 500–3 500 €/an.",
-    "Sous 0,5 ha sans prairie dédiée, faites appel à un prestataire local en traction animale 2–3 fois/an plutôt que d'acheter un équidé.",
-  ]
 
     [[modules.chapters.exercises]]
     id = "atelier-traction-animale"
@@ -1855,12 +1825,6 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
   file = "chapters/21f-reglementation-elevage-sanitaire.md"
   quiz = "chapters/21f-reglementation-elevage-sanitaire.quiz.toml"
   cover_image = "reglementation-elevage-declarations.webp"
-  summary_points = [
-    "Déclaration obligatoire dès le 1ᵉʳ animal même sans vente : NAPI (abeilles), EDE + boucles (ruminants/porcs), SIRE (équidés) et biosécurité grippe aviaire (volailles).",
-    "Ne jamais laver les œufs à l'eau ; vente directe locale encadrée (≤ 250 poules) ; vente de lait cru/fromages = DDPP, Paquet Hygiène et autocontrôles.",
-    "Abattage familial (avec étourdissement) réservé au foyer strict et interdit pour les bovins ; toute vente de viande = abattoir agréé (ou EANA volailles/lapins).",
-    "Vérifiez PLU/lotissement, distances fumier (≥ 35 m cours d'eau) et obligations légales de bien-être (abri, eau, soins, vie en groupe).",
-  ]
 
     [[modules.chapters.exercises]]
     id = "atelier-reglementation-animaux"

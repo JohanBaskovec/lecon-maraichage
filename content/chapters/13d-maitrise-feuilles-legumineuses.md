@@ -8,7 +8,7 @@ Vous semez un sachet de laitues flambant neuf le 15 juillet, vous arrosez tous l
 - **Les 3 parades de maraîcher pour lever à 100 % en juillet–août** :
   1. **Semis en mini-mottes ou godets à l'ombre fraîche** (garage frais, cave lumineuse ou côté nord de la maison à **16–20 °C**) pendant les 72 premières heures : dès que la radicule pointe (stade « point blanc »), la dormance est levée et le plant supporte très bien la chaleur au soleil tamisé !
   2. **Astuce du « coup de froid » (*priming*)** : en pleine canicule, placez les graines sur un essuie-tout humide **24 heures dans le bac à légumes du réfrigérateur (5–6 °C)** juste avant le semis du soir — la germination démarre en 48 heures !
-  3. **Choix variétal impératif** : abandonnez les laitues de printemps (*Appia*, *Reine de Mai*) dès mai et basculez sur des **batavias et romaines d'été** (*Reine des Glaces*, *Blonde de Paris*, *Grenobloise*, *Sucrine*, *Feuille de chêne blonde*) associées à un **voile d'ombrage 30–50 %** en juillet–août.
+  3. **Choix variétal impératif** : abandonnez les laitues de printemps (*Appia*, *Reine de Mai*) dès mai et basculez sur des **batavias, romaines et laitues d'été** (*Reine des Glaces*, *Blonde de Paris*, *Grenobloise*, *Sucrine*, *Feuille de chêne blonde*) associées à un **voile d'ombrage 30–50 %** en juillet–août.
 
 ## 2. L'art des séries successives : 12 salades toutes les 3 semaines
 
@@ -43,7 +43,7 @@ Haricots verts, haricots à rames, petits pois, pois gourmands (mangetout), fèv
 
 ### Comment vérifier que la symbiose fonctionne réellement chez vous ?
 Arrachez une racine d'un pied de haricot ou de fève au moment de la floraison et coupez au couteau l'une des petites boules (**nodosités**) fixées sur les radicelles :
-- **Intérieur rose vif ou rouge sang** : la symbiose est **100 % active** ! Cette couleur vient de la **léghémoglobine**, une protéine cousine de notre hémoglobine sanguine qui protège l'enzyme *nitrogénase* contre l'oxygène pour casser la triple liaison du diazote `N₂` de l'air !
+- **Intérieur rose vif ou rouge sang** : la symbiose est **100 % active** ! Cette couleur vient de la **léghémoglobine**, une protéine cousine de notre hémoglobine sanguine qui protège l'enzyme *nitrogénase* contre l'oxygène pour casser la triple liaison du diazote N₂ de l'air !
 - **Intérieur blanc terne, gris ou vert** : nodosités inactives ou sénescentes (souvent à cause d'un **excès d'azote/compost frais** sur la planche : si le sol est déjà gavé de nitrates, la plante refuse de « payer » les bactéries en sucres !).
 
 ### Les 4 règles de conduite pro des haricots et pois

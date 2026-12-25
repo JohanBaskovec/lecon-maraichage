@@ -6,7 +6,7 @@ Ce chapitre ouvre le capot microbiologique des **quatre grandes filières de tra
 
 ## 1. Le compostage à chaud express (méthode Berkeley en 18–21 jours)
 
-Développée à l'université de Californie à Berkeley, cette méthode produit un compost sombre, hygiénisé (graines d'adventices et spores de mildiou ou de hernie du chou détruites) en **moins de trois semaines**, grâce au pilotage rigoureux de quatre paramètres physiques :
+Développée à l'université de Californie à Berkeley, cette méthode produit un compost sombre, hygiénisé (graines d'adventices et majorité des pathogènes courants comme le mildiou détruits — mais jamais les racines atteintes de hernie du chou, dont les spores résistent souvent au compostage domestique) en **moins de trois semaines**, grâce au pilotage rigoureux de quatre paramètres physiques :
 
 1. **Un volume critique minimal de 1 m³** (environ 1 m × 1 m × 1 m monté **d'un seul coup**, jamais au compte-gouttes !). En dessous de 0,8 m³, les déperditions thermiques par les parois empêchent le cœur de dépasser 45 °C.
 2. **Un rapport C/N précis de 25 à 30** : comptez environ **2/3 de matières brunes carbonées** (paille hachée, feuilles mortes broyées, broyat fin, carton non imprimé) pour **1/3 de matières vertes azotées** (fumier pailleux, tontes fraîches, fanes vertes, marc de café) — en masse sèche, environ 50/50 si vous utilisez du fumier déjà pailleux.
@@ -17,7 +17,7 @@ Développée à l'université de Californie à Berkeley, cette méthode produit 
    - **Jour 18–21** : la température retombe sous 40 °C, l'odeur est celle du sous-bois frais — laissez reposer 2 à 4 semaines de maturation fongique avant de l'utiliser en semis, ou étalez-le aussitôt en surface sur vos planches gourmandes.
 
 :::attention Jamais au-dessus de 70 °C !
-Au-delà de 68–70 °C, même les bactéries thermophiles bénéfiques meurent, la matière se calcine en gris cendreux (perte massive de carbone et d'azote ammoniacal en gaz `NH₃`) et l'activité microbienne s'effondre. Si votre thermomètre dépasse 65 °C, retournez immédiatement le tas pour l'aérer et le refroidir !
+Au-delà de 68–70 °C, même les bactéries thermophiles bénéfiques meurent, la matière se calcine en gris cendreux (perte massive de carbone et d'azote ammoniacal en gaz NH₃) et l'activité microbienne s'effondre. Si votre thermomètre dépasse 65 °C, retournez immédiatement le tas pour l'aérer et le refroidir !
 :::
 
 ### Et le compostage de surface ?
@@ -46,7 +46,7 @@ Mot japonais signifiant *« matière organique fermentée »*, le **bokashi** n'
 - On place dans un seau parfaitement hermétique **tous les déchets alimentaires coupés en petits morceaux** — y compris restes cuits, pain, agrumes, petites quantités de fromage ou de viande/poisson (impossibles en composteur classique sans attirer les rats !).
 - À chaque couche, on tasse fort pour chasser l'air et on saupoudre une poignée de **son de blé inoculé de bactéries lactiques et levures** (son bokashi).
 - On soutire le jus acide tous les 2–3 jours au robinet (dilué à **1 pour 100** pour arroser le sol des plantes adultes, jamais sur jeunes semis car pH ≈ 3,5–4 !).
-- Une fois le seau plein, on le laisse **fermé 14 jours à température ambiante** : les déchets ne pourrissent pas, ils se « confisent » avec une odeur aigre-douce de cidre ou de cornichon, et **conservent presque 100 % de leur carbone et de leur azote** (quasi aucune perte gazeuse en `CO₂` ni volatilisation d'ammoniac !).
+- Une fois le seau plein, on le laisse **fermé 14 jours à température ambiante** : les déchets ne pourrissent pas, ils se « confisent » avec une odeur aigre-douce de cidre ou de cornichon, et **conservent presque 100 % de leur carbone et de leur azote** (quasi aucune perte gazeuse en CO₂ ni volatilisation d'ammoniac !).
 
 :::retenir L'étape obligatoire du bokashi : la « tranchée d'enterrement »
 À la sortie du seau après 14 jours, le bokashi est encore **très acide (pH ≈ 4)** et les morceaux sont intacts : **ne le mettez jamais directement au contact des racines !** Enfouissez-le dans une petite tranchée de 15–20 cm dans une planche libre (ou dans un bac de terreau/compost) : en **2 à 3 semaines**, vers de terre et bactéries du sol le neutralisent et le digèrent intégralement — vous pouvez alors semer ou planter au-dessus sur un lit d'une richesse extraordinaire.
@@ -54,7 +54,7 @@ Mot japonais signifiant *« matière organique fermentée »*, le **bokashi** n'
 
 ## 4. L'écologie du BRF (Bois Raméal Fragmenté) : bâtir un humus forestier
 
-Mis au point au Québec par le professeur Gilles Lemieux et l'université Laval, le **BRF** ne se résume pas à de simples « copeaux de bois décoratifs » : c'est le broyat frais de **jeunes rameaux de feuillus de moins de 7 cm de diamètre** (branches vivantes riches en cambium, sucres, acides aminés et lignine jeune, pas de vieux troncs morts !).
+Mis au point au Québec par le professeur Gilles Lemieux et l'Université Laval, le **BRF** ne se résume pas à de simples « copeaux de bois décoratifs » : c'est le broyat frais de **jeunes rameaux de feuillus de moins de 7 cm de diamètre** (branches vivantes riches en cambium, sucres, acides aminés et lignine jeune, pas de vieux troncs morts !).
 
 ### Pourquoi les champignons du BRF sont uniques
 Alors que le compost classique est dominé par les **bactéries** (humus rapide), le BRF active les **champignons basidiomycètes de pourriture blanche** — les seuls organismes terrestres capables de dépolymériser la lignine en **humus stable à très longue durée de vie**, capable de retenir l'eau comme une éponge forestière et d'abriter un réseau mycorhizien exceptionnel.

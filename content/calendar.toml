@@ -172,7 +172,7 @@ tasks = [
   "En sol très argileux, passez une dernière fois la grelinette sur sol ressuyé avant les gelées hivernales.",
   "Couvrez les allées de BRF ou copeaux et les planches libres de feuilles mortes + compost demi-mûr.",
   "Posez voiles P17 ou châssis sur mâche, épinards et laitues d'hiver pour récolter même par temps froid.",
-  "Vidangez tuyaux, récupérateurs exposés au gel et nettoyez vos outils au sable huilé."
+  "Vidangez tuyaux, récupérateurs exposés au gel et nettoyez vos outils au sable sec puis essuyez l'acier au chiffon huilé (huile non siccative)."
 ]
 chapter_slug = "multiplication-vegetative-bouturage"
 chapter_number = "15.1"

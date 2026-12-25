@@ -26,7 +26,7 @@ Or, quatre planches permanentes de 4 m × 0,8 m (**12,8 m² cultivés**) bien pa
 4. **Vidange ou mise hors gel en hiver** : l'eau qui gèle dans un robinet ou une cuve pleine fend le plastique et les vannes.
 
 :::retenir La meilleure cuve du jardin reste votre sol vivant
-Avant même d'acheter une seconde cuve de 1 000 L, n'oubliez pas que **chaque point de matière organique supplémentaire dans les 20 à 30 premiers centimètres de terre augmente la réserve utile de plusieurs litres par m² (environ 4 à 10 L/m², soit 40 à 100 m³/ha !)** ! Sol humifère + paillis 10 cm + cuve de toiture forment un trio imbattable.
+Avant même d'acheter une seconde cuve de 1 000 L, n'oubliez pas que **chaque point de matière organique supplémentaire dans les 20 à 30 premiers centimètres de terre augmente la réserve utile de plusieurs litres par m² (environ 4 à 10 L/m², soit 40 à 100 m³/ha)** ! Sol humifère + paillis 10 cm + cuve de toiture forment un trio imbattable.
 :::
 
 ## 2. Biodiversité fonctionnelle : construire le « gîte et le couvert »

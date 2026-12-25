@@ -32,7 +32,7 @@ explanation = "Le « cul noir » est un trouble physiologique, pas une maladie !
 [[questions]]
 id = "mal-q3"
 kind = "boolean"
-prompt = "Vrai ou Faux : Même autorisée en agriculture biologique, la bouillie bordelaise (cuivre) s'accumule durablement dans le sol et peut nuire aux vers de terre et aux mycorhizes."
+prompt = "Vrai ou faux : même autorisée en agriculture biologique, la bouillie bordelaise (cuivre) s'accumule durablement dans le sol et peut nuire aux vers de terre et aux mycorhizes."
 answer = true
 explanation = "Vrai ! Le cuivre est un métal lourd qui ne se dégrade pas. Il ne guérit jamais une tache existante (action purement préventive) : mieux vaut miser d'abord sur l'aération, le paillage, un abri parapluie et des variétés tolérantes."
 

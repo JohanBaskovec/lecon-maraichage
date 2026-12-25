@@ -162,6 +162,24 @@ pub fn build_logout_cookie(secure: bool) -> Cookie<'static> {
         .build()
 }
 
+/// Clears the active session cookie and, when `secure` is enabled, also expires
+/// the legacy non-prefixed `maraichage_session` cookie read as fallback.
+pub fn add_logout_cookies(jar: CookieJar, secure: bool) -> CookieJar {
+    let jar = jar.add(build_logout_cookie(secure));
+    if secure {
+        let legacy = Cookie::build((SESSION_COOKIE_NAME, ""))
+            .path("/")
+            .http_only(true)
+            .same_site(SameSite::Lax)
+            .secure(true)
+            .max_age(Duration::ZERO)
+            .build();
+        jar.add(legacy)
+    } else {
+        jar
+    }
+}
+
 pub fn extract_session_token(jar: &CookieJar, secure: bool) -> Option<&str> {
     let name = session_cookie_name(secure);
     jar.get(name)

@@ -7,7 +7,7 @@ kind = "choice"
 image = "pompage-solaire-phytopurification.webp"
 prompt = "Pourquoi les maraîchers hors-réseau préfèrent-ils souvent stocker l'énergie solaire en pompant l'eau au fil du soleil vers une cuve surélevée, plutôt que d'acheter un gros parc de batteries ?"
 options = [
-  "Parce que les panneaux solaires perdent la moitié de leur puissance avec un parc.",
+  "Parce que les panneaux solaires perdent la moitié de leur puissance avec un parc de batteries.",
   "Parce que la cuve haute forme une « batterie gravitaire » durable sans accus coûteux à remplacer.",
   "Parce que l'eau stockée en hauteur fournit aussitôt 2 à 3 bars suffisants pour l'aspersion rotative.",
   "Parce que la réglementation agricole interdit les batteries au lithium à proximité des réserves d'eau."

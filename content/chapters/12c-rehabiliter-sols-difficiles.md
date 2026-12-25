@@ -30,17 +30,17 @@ En ancien terrain industriel, bord de route très passante ou remblai truffé de
 
 ## 2. Sol très calcaire (pH > 7,8) : déjouer le blocage du fer
 
-En Champagne, Provence, Jura, Charentes ou sur remblai calcaire, le **carbonate de calcium actif (`CaCO₃`)** bloque le fer (`Fe`), le manganèse (`Mn`) et parfois le phosphore (`P`) sous forme insoluble. Les jeunes feuilles de fraisiers, framboisiers, haricots et tomates jaunissent entre des nervures restées vert foncé : c'est la **chlorose ferrique**.
+En Champagne, Provence, Jura, Charentes ou sur remblai calcaire, le **carbonate de calcium actif (CaCO₃)** bloque le fer (Fe), le manganèse (Mn) et parfois le phosphore (P) sous forme insoluble. Les jeunes feuilles de fraisiers, framboisiers, haricots et tomates jaunissent entre des nervures restées vert foncé : c'est la **chlorose ferrique**.
 
 - **Ce qui NE marche PAS** : essayer d'acidifier durablement un sol calcaire avec du soufre, du vinaigre ou de la terre de bruyère. Le calcaire possède un **pouvoir tampon colossal** : quelques mois plus tard, le pH remonte à 8,0.
 - **Ce qui fonctionne vraiment en sol vivant** :
   1. **Construire un matelas d'humus de surface** (compost de feuilles mortes, broyat de feuillus pré-composté, paillis de foin/feuilles) : les acides humiques et fulviques forment des **chélates organiques naturels** qui rendent le fer assimilable même à pH 8,0 !
-  2. **Zéro compactage et zéro excès d'eau froide** : en sol calcaire asphyxié, l'ion bicarbonate (`HCO₃⁻`) s'accumule et aggrave brutalement la chlorose. Aération douce + arrosage raisonné à l'eau de pluie (non calcaire !) divisent les symptômes par trois.
+  2. **Zéro compactage et zéro excès d'eau froide** : en sol calcaire asphyxié, l'ion bicarbonate (HCO₃⁻) s'accumule et aggrave brutalement la chlorose. Aération douce + arrosage raisonné à l'eau de pluie (non calcaire !) divisent les symptômes par trois.
   3. **Miser sur les légumes qui adorent le calcaire** : **choux (zéro hernie du chou !)**, **betteraves, épinards, blettes, oignons, ail, poireaux, pois, fèves, asperges, thym, romarin, sauge**. Cultivez les myrtilles (strictement acidophiles, pH 4,5–5,2) uniquement en grand pot de terre de bruyère sans tourbe.
 
 ## 3. Sol très acide (pH < 5,5) : réveiller la vie bactérienne sans choc
 
-En Bretagne granitique, Massif central, Landes sableuses ou Vosges, un sol acide riche en fougères et oseille sauvage souffre du problème inverse : les vers de terre anéciques et les bactéries fixatrices d'azote travaillent au ralenti, le calcium (`Ca²⁺`) manque pour souder le complexe argilo-humique, et le risque de **hernie du chou** explose.
+En Bretagne granitique, Massif central, Landes sableuses ou Vosges, un sol acide riche en fougères et oseille sauvage souffre du problème inverse : les vers de terre anéciques et les bactéries fixatrices d'azote travaillent au ralenti, le calcium (Ca²⁺) manque pour souder le complexe argilo-humique, et le risque de **hernie du chou** explose.
 
 - **La correction raisonnée sur 2–3 ans** :
   - Jamais de chaux vive (qui brûle l'humus et tue la vie microbienne !).
@@ -54,7 +54,7 @@ En Bretagne granitique, Massif central, Landes sableuses ou Vosges, un sol acide
   - Aménagez des **planches légèrement bombées (15 à 20 cm de haut)** — jamais des buttes pentues de 70 cm qui sèchent l'été — avec des **passe-pieds creusés sur 10 cm** servant de noues de drainage doux vers une mare ou une haie assoiffée (saule, aulne, sureau) en point bas.
   - Plantez ail, échalotes et oignons sur de petits **ados** (crêtes de 10 cm) pour traverser l'hiver au sec.
 - **Terrain très caillouteux** :
-  - N'essayez pas de tamiser votre jardin (les pierres remontent sans cesse avec le gel et drainent très bien !). Choisissez des variétés à racines courtes/rondes (**carotte *Marché de Paris* ou *Oxheart***, **radis ronds**, **betteraves rondes**, **navets ronds**) et montez progressivement l'horizon de surface par apports de compost en surface (5 cm la 1re année).
+  - N'essayez pas de tamiser votre jardin (les pierres remontent sans cesse avec le gel et drainent très bien !). Choisissez des variétés à racines courtes/rondes (**carotte *Marché de Paris* ou *Oxheart***, **radis ronds**, **betteraves rondes**, **navets ronds**) et montez progressivement l'horizon de surface par apports de compost en surface (5 cm la 1ʳᵉ année).
 
 {{figure:sols-difficiles-amendements-comparaison.webp|Planche 2 — Trois terrains contrastés et leurs alliés biologiques : à gauche l'argile lourde allégée par compost mûr et paille, au centre le sable sec lié par humus et broyat, à droite la terre calcaire caillouteuse adoucie par compost de feuilles et légumineuses.|Étude comparative aquarelle de trois sols difficiles avec leurs amendements organiques adaptés}}
 

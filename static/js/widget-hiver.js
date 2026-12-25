@@ -12,33 +12,33 @@ if (host) {
   const ZONES = {
     nord: {
       label: "Nord / Belgique / Est (49–51°N)",
-      persephoneStart: "5 nov.",
-      persephoneEnd: "6 fév.",
-      darkWeeks: 13,
+      persephoneStart: "29 oct.",
+      persephoneEnd: "13 févr.",
+      darkWeeks: 15,
       shiftDays: -12,
       minWinter: -10,
     },
     tempere: {
       label: "Tempéré plaine / Ouest / Centre (46–48°N)",
-      persephoneStart: "10 nov.",
-      persephoneEnd: "1er fév.",
-      darkWeeks: 11,
+      persephoneStart: "1ᵉʳ nov.",
+      persephoneEnd: "10 févr.",
+      darkWeeks: 14,
       shiftDays: 0,
       minWinter: -7,
     },
     sud: {
       label: "Sud-Ouest / Vallée du Rhône (44–45°N)",
-      persephoneStart: "18 nov.",
-      persephoneEnd: "22 janv.",
-      darkWeeks: 9,
+      persephoneStart: "6 nov.",
+      persephoneEnd: "6 févr.",
+      darkWeeks: 13,
       shiftDays: 10,
       minWinter: -5,
     },
     med: {
       label: "Méditerranéen littoral (43°N)",
-      persephoneStart: "26 nov.",
-      persephoneEnd: "15 janv.",
-      darkWeeks: 7,
+      persephoneStart: "9 nov.",
+      persephoneEnd: "3 févr.",
+      darkWeeks: 12,
       shiftDays: 18,
       minWinter: -2,
     },
@@ -54,12 +54,12 @@ if (host) {
   const CROPS = [
     { name: "Carotte de garde (Colmar)", baseDay: 10, hardyC: -8, harvest: "Nov. → Mars", note: "Couvrir de 20 cm de feuilles dès nov." },
     { name: "Chicorée scarole / Pain de sucre", baseDay: 22, hardyC: -6, harvest: "Oct. → Janv.", note: "Blanchir au sec ou sous cloche" },
-    { name: "Navet boule d'or / Radis noir", baseDay: 42, hardyC: -6, harvest: "Oct. → Fév.", note: "Filet anti-altise indispensable à la levée" },
+    { name: "Navet boule d'or / Radis noir", baseDay: 42, hardyC: -6, harvest: "Oct. → Févr.", note: "Filet anti-altise indispensable à la levée" },
     { name: "Épinard Géant d'Hiver", baseDay: 72, hardyC: -12, harvest: "Nov. → Avril", note: "Semer au frais en fin de journée" },
     { name: "Mâche Coquille de Louviers", baseDay: 78, hardyC: -15, harvest: "Nov. → Mars", note: "Sol très ferme, graine juste plombée" },
     { name: "Claytone de Cuba (Pourpier)", baseDay: 80, hardyC: -10, harvest: "Déc. → Mars", note: "Repousse 3 à 4 fois même en janvier" },
     { name: "Roquette sauvage / Mizuna", baseDay: 70, hardyC: -8, harvest: "Oct. → Mars", note: "Coupe haute à 3 cm, hors gel" },
-    { name: "Laitue d'hiver (Brune / Val d'Orge)", baseDay: 75, hardyC: -6, harvest: "Fév. → Avril", note: "Hiverne en rosette, explose dès 10 h de jour" },
+    { name: "Laitue d'hiver (Brune / Val d'Orge)", baseDay: 75, hardyC: -6, harvest: "Févr. → Avril", note: "Hiverne en rosette, explose dès 10 h de jour" },
   ];
 
   function formatDayFromJuly1(d) {
@@ -73,7 +73,7 @@ if (host) {
     for (const m of months) {
       if (d >= m.start && d < m.start + m.days) {
         const dayNum = d - m.start + 1;
-        return `${dayNum === 1 ? "1er" : dayNum} ${m.name}`;
+        return `${dayNum === 1 ? "1ᵉʳ" : dayNum} ${m.name}`;
       }
     }
     return d < -29 ? "Fin mai" : "Fin oct.";
@@ -152,7 +152,7 @@ if (host) {
                 <tr>
                   <td><strong>${escapeHtml(c.name)}</strong></td>
                   <td><strong>${escapeHtml(cutoff)}</strong></td>
-                  <td><span class="badge-pill ${safe ? "badge-ok" : "badge-warn"}">${safe ? "Sûr" : "Voile P30 si vague"} (${c.hardyC} °C)</span></td>
+                  <td><span class="badge-pill ${safe ? "badge-ok" : "badge-warn"}">${safe ? "Sûr" : "Voile P30 si vague"} (−${Math.abs(c.hardyC)} °C)</span></td>
                   <td>${escapeHtml(c.harvest)}</td>
                   <td>${escapeHtml(c.note)}</td>
                 </tr>`;

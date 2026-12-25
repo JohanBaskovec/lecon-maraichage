@@ -252,9 +252,9 @@ function mountBocalWidget() {
           <!-- Exact 40% clay threshold line: y = 162 - 0.40 * (162 - 18) = 104.4 -->
           <line x1="55.2" y1="104.4" x2="154.8" y2="104.4" stroke="#C9BAA2" stroke-dasharray="3 3"/>
           <!-- Labels -->
-          <text x="105" y="13" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9A5438">100 % Argile</text>
-          <text x="24" y="178" text-anchor="start" font-size="10.5" font-weight="700" fill="#8C6D34">Sable</text>
-          <text x="186" y="178" text-anchor="end" font-size="10.5" font-weight="700" fill="#6E573E">Limon</text>
+          <text x="105" y="13" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--terracotta)">100 % Argile</text>
+          <text x="24" y="178" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--ochre)">Sable</text>
+          <text x="186" y="178" text-anchor="end" font-size="10.5" font-weight="700" fill="var(--ink-soft)">Limon</text>
           <text x="105" y="136" text-anchor="middle" font-size="9.5" font-weight="600" fill="#2F5938">Zone idéale</text>
           <!-- Crosshair marker -->
           <circle id="tri-point" cx="105" cy="126" r="6" fill="#A6492E" stroke="#fff" stroke-width="2"/>

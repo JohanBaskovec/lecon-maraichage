@@ -27,7 +27,7 @@ const SCENARIOS = [
     bestTip: "Sous châssis froid ou mini-tunnel au soleil, il faut ouvrir/entrebâiller dès le matin !",
     check: (shelter, vent) => {
       const t = computeTemp(11, true, shelter, vent);
-      return t >= 13 && t <= 26;
+      return t >= 15 && t <= 26;
     },
   },
   {
@@ -195,11 +195,11 @@ function mountAbrisWidget() {
         <div class="water-kpis" style="margin-top:0.9rem">
           <div class="water-kpi">
             <span>Extérieur</span>
-            <strong>${sc.outsideTemp > 0 ? "+" : ""}${sc.outsideTemp} °C</strong>
+            <strong>${sc.outsideTemp > 0 ? "+" : sc.outsideTemp < 0 ? "−" : ""}${Math.abs(sc.outsideTemp).toLocaleString("fr-FR")} °C</strong>
           </div>
           <div class="water-kpi ${ok ? "is-good" : "is-bad"}">
             <span>Sous l'abri</span>
-            <strong>${insideTemp > 0 ? "+" : ""}${insideTemp} °C</strong>
+            <strong>${insideTemp > 0 ? "+" : insideTemp < 0 ? "−" : ""}${Math.abs(insideTemp).toLocaleString("fr-FR")} °C</strong>
           </div>
           <div class="water-kpi">
             <span>Thermomètre</span>

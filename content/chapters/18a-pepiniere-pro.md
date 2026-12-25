@@ -26,7 +26,7 @@ Deux unités simples permettent de ne plus jamais rater son éclairage artificie
    - Des jeunes plants vigoureux (tomates, choux, salades) ont besoin d'un **DLI minimal de 10 à 14 mol/m²/jour**.
    - **Calcul express** : avec une barre LED horticole blanche neutre placée à **20–25 cm au-dessus des feuilles** délivrant **220 µmol/m²/s**, un éclairage de **14 à 16 heures/jour** fournit `220 × 15 × 3 600 / 1 000 000 = 11,9 mol/m²/j` → des plants trapus, vert foncé, tiges épaisses !
    - **Jamais 24 h/24 !** Les tomates et solanacées ont impérativement besoin d'au moins **6 à 8 heures de nuit noire** pour transporter leurs sucres vers les racines (un éclairage continu provoque des taches jaunes foliaires).
-   - **La loi du carré inverse (l'erreur classique)** : si vous éloignez votre lampe LED de 20 cm à 60 cm (×3), la lumière reçue par le plant n'est pas divisée par 3… elle est divisée par **9** ! Gardez toujours vos barres LED suspendues par chaînette à **15–25 cm** de la cime des feuilles et remontez-les chaque semaine.
+   - **La loi du carré inverse (l'erreur classique)** : pour une source lumineuse ponctuelle (ampoule ou spot LED), si vous l'éloignez de 20 cm à 60 cm (×3), la lumière reçue par le plant n'est pas divisée par 3… elle est divisée par **9** (et chute encore d'un facteur 3 à 5 avec une longue rampe linéaire) ! Gardez toujours vos barres LED suspendues par chaînette à **15–25 cm** de la cime des feuilles et remontez-les chaque semaine.
 
 {{figure:pepiniere-pro-led-plaques.webp|Planche 1 — Banc de pépinière maraîchère : mottes pressées de laitues et plaques alvéolées de poireaux et tomates posées sur table chauffante garnie de sable fin, sous rampe LED blanc neutre suspendue à bonne distance.|Illustration aquarelle d'un banc de pépinière professionnel avec mottes pressées, plaques alvéolées et rampe LED}}
 
@@ -53,7 +53,7 @@ Chaque contenant possède un rôle précis en pépinière (voir aussi [Chapitre 
 
 Ces minuscules moucherons noirs de 2–3 mm qui volettent autour des semis ne sont pas anodins : leurs **larves blanches translucides à tête noire** vivent dans le terreau détrempé et grignotent les fines radicelles des jeunes plants jusqu'à les tuer !
 1. **Assécher la surface entre deux arrosages** : les sciarides ne pondent que dans un terreau constamment humide en surface — privilégiez la **sub-irrigation** et saupoudrez **3 mm de vermiculite, perlite ou sable de rivière lavé sec** sur le dessus des pots (barrière sèche impossible à traverser pour les femelles !).
-2. **Pièges englués jaunes** au ras des plaques pour capturer les adultes dès le premier jour (uniquement en pépinière intérieure/serre fermée — jamais dehors où ils piègeraient les auxiliaires !).
+2. **Pièges englués jaunes** au ras des plaques pour capturer les adultes dès le premier jour (uniquement en pépinière intérieure/serre fermée — jamais dehors où ils piégeraient les auxiliaires !).
 3. **Arme biologique imparable en cas d'invasion** : un arrosage aux **nématodes auxiliaires *Steinernema feltiae*** (vers microscopiques totalement inoffensifs pour plantes, humains et vers de terre, qui parasitent 95 % des larves de sciarides en 48 h dans un terreau à 15–22 °C) ou au ***Bacillus thuringiensis* var. *israelensis* (Bti)** !
 
 {{widget:atelier-pepiniere-pro|Calculateur de pépinière pro : volume de terreau, températures et DLI LED}}

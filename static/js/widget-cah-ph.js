@@ -173,8 +173,8 @@ if (host) {
         background: var(--paper);
       }
       .cah-mission.is-done .cah-mission-icon {
-        background: var(--forest);
-        border-color: var(--forest);
+        background: var(--forest-solid);
+        border-color: var(--forest-solid);
         color: #fff;
       }
       .cah-mission-body strong {
@@ -316,7 +316,7 @@ if (host) {
     let fe = 92;
     if (ph > 7.0) {
       const mild = Math.min(0.6, ph - 7.0) * 24;
-      const sharp = ph > 7.6 ? (ph - 7.6) * 72 : 0;
+      const sharp = ph > 7.6 ? (ph - 7.6) * 110 : 0;
       fe -= mild + sharp;
     }
     const chelation = humus >= 5 ? (humus - 4) * 3.8 : 0;
@@ -507,9 +507,9 @@ if (host) {
           <rect x="132" y="206" width="76" height="12" rx="4" fill="#B6774E" stroke="#7A4929" stroke-width="1.5"/>
           <text x="170" y="170" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--ink)">Argile⁻</text>
 
-          <!-- Pont calcique Ca2+ -->
+          <!-- Pont calcique Ca²⁺ -->
           <line x1="208" y1="196" x2="262" y2="196" stroke="var(--forest)" stroke-width="2.6"/>
-          <circle cx="235" cy="196" r="17" fill="var(--forest)" stroke="var(--paper)" stroke-width="2"/>
+          <circle cx="235" cy="196" r="17" fill="var(--forest-solid)" stroke="var(--paper)" stroke-width="2"/>
           <text x="235" y="200" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">Ca²⁺</text>
 
           <!-- Colloïde Humus(-) dont la taille croît avec le % d'humus -->
@@ -522,7 +522,7 @@ if (host) {
           <text x="235" y="104" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">Argile⁻ — Ca²⁺ — Humus⁻</text>
         </g>
 
-        <!-- Anions NO3- repoussés -->
+        <!-- Anions NO₃⁻ repoussés -->
         ${nitratesSvg}
 
         <!-- Nappe phréatique en bas -->

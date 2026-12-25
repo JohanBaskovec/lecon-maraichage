@@ -225,7 +225,7 @@ chapter_number = "1.3"
 id = "pollinisation-courgette"
 category = "fruits"
 plants = ["courges"]
-image = "ravageurs-doryphore-mouche.webp"
+image = "fleurs-cucurbitacees-choux.webp"
 quick_check = "Petites courgettes de 5–8 cm qui jaunissent et ramollissent par le bout côté fleur ?"
 symptom = "Jeunes courgettes ou courges qui jaunissent, flétrissent et pourrissent par l'extrémité juste après la fleur"
 kind = "physiologique"
@@ -284,8 +284,8 @@ diagnosis = "Fonte des semis (Pythium / Rhizoctonia)"
 cause = "Terreau trop détrempé, froid, mal aéré ou réutilisé d'une ancienne culture."
 action_now = "Isolez les godets sains, espacez les arrosages, aérez largement et laissez sécher légèrement la surface entre deux arrosages par le bas."
 prevention = "Terreau neuf de semis fin (ou mottes pressées bien aérées), arrosage par capillarité et bonne ventilation."
-chapter_slug = "mottes-pressees-et-pepiniere"
-chapter_number = "9.2"
+chapter_slug = "semis-en-godets"
+chapter_number = "4.2"
 
 [[cases]]
 id = "limaces-jeunes-plants"
@@ -348,8 +348,8 @@ diagnosis = "Campagnol (rat taupier / campagnol des champs)"
 cause = "Contrairement à la taupe (insectivore utile !), le campagnol est herbivore : il creuse des galeries superficielles horizontales pour grignoter racines, bulbes et tubercules."
 action_now = "Repérez les galeries actives (trous ronds sans monticule ou petits tumulus aplatis avec herbes) et utilisez un piégeage mécanique ciblé (type Topcat/pince) sans aucun poison."
 prevention = "Installez des perchoirs à rapaces (buse, crécerelle), favorisez chats/renards/belettes, et plantez des bordures d'ail/narcisses autour des cultures sensibles."
-chapter_slug = "auxiliaires-et-prevention"
-chapter_number = "7.1"
+chapter_slug = "autonomie-eau-biodiversite"
+chapter_number = "10.3"
 
 # ---------- ANIMAUX & INSECTES ----------
 

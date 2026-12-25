@@ -35,7 +35,7 @@
         <strong class="stat-value" id="dash-ex-count">{{ exercises_done }} / {{ exercises_total }}</strong>
       </div>
       <div class="stat-box">
-        <span class="stat-label">Missions terrain (15 min)</span>
+        <span class="stat-label">Missions terrain (15–30 min)</span>
         <strong class="stat-value" id="dash-mission-count">{{ missions_done }} / {{ missions_total }}</strong>
       </div>
       <div class="stat-box">
@@ -278,7 +278,7 @@
               <th>Lecture</th>
               <th>Atelier pratique</th>
               <th>Contrôle</th>
-              <th class="no-print"></th>
+              <th class="no-print"><span class="sr-only">Action</span></th>
             </tr>
           </thead>
           <tbody id="dash-chapters-body">
@@ -349,14 +349,13 @@
     <section class="dash-section no-print" aria-labelledby="dash-backup-heading">
       <div class="backup-bar" id="carnet-backup-bar">
         <div>
-          <h2 id="dash-backup-heading">Mode hors-ligne &amp; Sauvegarde JSON</h2>
+          <h2 id="dash-backup-heading">Mode hors ligne &amp; Sauvegarde JSON</h2>
           <p class="section-desc">Téléchargez les {{ published_count }} chapitres dans cet appareil pour consulter le cours sans réseau au jardin, ou exportez/importez votre carnet complet.</p>
         </div>
         <div class="backup-actions">
-          <button type="button" class="btn btn-primary btn-sm" id="offline-download-btn">Mettre le cours hors-ligne</button>
+          <button type="button" class="btn btn-primary btn-sm" id="offline-download-btn">Mettre le cours hors ligne</button>
           <button type="button" class="btn btn-secondary btn-sm" id="export-carnet-btn">Exporter mon carnet (.json)</button>
-          <label class="btn btn-secondary btn-sm backup-import-label" for="import-carnet-input">Importer un fichier (.json)</label>
-          <input type="file" id="import-carnet-input" accept="application/json,.json" hidden>
+          <label class="btn btn-secondary btn-sm backup-import-label" for="import-carnet-input">Importer un fichier (.json)<input type="file" id="import-carnet-input" accept="application/json,.json" class="sr-only"></label>
         </div>
         <p class="plan-saved-note" id="offline-status" role="status" aria-live="polite"></p>
         <p class="plan-saved-note" id="backup-status" role="status" aria-live="polite"></p>

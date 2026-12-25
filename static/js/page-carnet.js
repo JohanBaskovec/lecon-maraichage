@@ -1034,7 +1034,33 @@ function initCarnetBackup() {
           }
         } else {
           const curLogs = loadGardenLogsLocal();
-          saveGardenLogsLocal([...data.garden_logs, ...curLogs].slice(0, 500));
+          const seen = new Set(
+            curLogs.map(
+              (l) =>
+                `${l.log_date || ""}|${l.bed_number || 0}|${l.crop_slug || ""}|${l.action_kind || ""}|${l.note || ""}`
+            )
+          );
+          const cleanIncoming = [];
+          for (const item of data.garden_logs.slice(0, 500)) {
+            if (!item || typeof item !== "object") continue;
+            const entry = {
+              id:
+                typeof item.id === "number" || typeof item.id === "string"
+                  ? item.id
+                  : `imp-${Date.now()}-${cleanIncoming.length}`,
+              log_date: typeof item.log_date === "string" ? item.log_date.slice(0, 32) : "",
+              bed_number: Math.max(0, Math.min(50, Math.round(Number(item.bed_number) || 0))),
+              crop_slug: typeof item.crop_slug === "string" ? item.crop_slug.slice(0, 64) : "",
+              action_kind: typeof item.action_kind === "string" ? item.action_kind.slice(0, 32) : "observation",
+              note: typeof item.note === "string" ? item.note.slice(0, 500) : "",
+            };
+            const sig = `${entry.log_date}|${entry.bed_number}|${entry.crop_slug}|${entry.action_kind}|${entry.note}`;
+            if (!seen.has(sig)) {
+              seen.add(sig);
+              cleanIncoming.push(entry);
+            }
+          }
+          saveGardenLogsLocal([...cleanIncoming, ...curLogs].slice(0, 500));
         }
       }
 

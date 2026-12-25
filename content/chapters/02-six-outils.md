@@ -83,7 +83,7 @@ Au fil des chapitres suivants, trois petits outils complémentaires viendront na
 
 ## Préserver vos outils pour plusieurs décennies
 
-Un bon outil en acier forgé et bois de frêne peut traverser **plusieurs décennies** à condition de ne jamais le ranger couvert de terre humide. Le prochain chapitre (**2.2 — Affûter & entretenir ses outils**) vous montre en détail la chimie de la rouille, la bonne méthode d'affûtage à la lime et le soin annuel des manches en frêne.
+Un bon outil en acier forgé et bois de frêne peut traverser **plusieurs décennies** à condition de ne jamais le ranger couvert de terre humide. Le prochain chapitre ([**2.2 — Affûter & entretenir ses outils**](/cours/affuter-et-entretenir)) vous montre en détail la chimie de la rouille, la bonne méthode d'affûtage à la lime et le soin annuel des manches en frêne.
 
 {{figure:entretien-outils-huile.webp|Planche 6 — Le coin entretien du maraîcher : brosse dure pour ôter la terre, lime plate pour raviver le tranchant du sarcloir, et chiffon d'huile de lin réservé à la protection annuelle des manches en frêne (détails au chapitre 2.2).|Illustration aquarelle d'un établi d'entretien d'outils avec huile de lin, chiffon en lin, lime plate, brosse et tête de sarcloir propre}}
 

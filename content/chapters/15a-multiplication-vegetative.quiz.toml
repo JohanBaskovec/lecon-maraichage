@@ -35,12 +35,12 @@ image = "bouturage-marcottage-division.webp"
 prompt = "Au centre de la planche, quel est le principal avantage du marcottage (rameau arqué en terre) par rapport au bouturage détaché ?"
 options = [
   "Il permet d'obtenir des plants génétiquement diversifiés plus résistants aux maladies.",
-  "Le rameau reste nourri en eau et en sève par le pied mère pendant tout son enracinement.",
+  "Le rameau reste nourri en eau et en sève par le pied-mère pendant tout son enracinement.",
   "Il accélère l'apparition des racines en trois semaines sans nécessiter d'arrosage.",
   "Il s'applique aux légumes annuels vigoureux comme les tomates, aubergines et poivrons."
 ]
 correct_index = 1
-explanation = "Tant qu'elle n'est pas sevrée, la marcotte bénéficie de toute la sève du pied mère (taux de réussite proche de 100 %) : c'est la méthode royale pour les cassissiers, figuiers, noisetiers, vignes et romarins."
+explanation = "Tant qu'elle n'est pas sevrée, la marcotte bénéficie de toute la sève du pied-mère (taux de réussite proche de 100 %) : c'est la méthode royale pour les cassissiers, figuiers, noisetiers, vignes et romarins."
 
 [[questions]]
 id = "bou-q4"

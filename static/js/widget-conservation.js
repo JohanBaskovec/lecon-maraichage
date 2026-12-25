@@ -83,7 +83,7 @@ if (host) {
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Atelier conservation • Chapitre 10.4</p>
-          <h3>Calculateur de sel (lactofermentation) & réflexes de garde</h3>
+          <h3>Calculateur de sel (lactofermentation) &amp; réflexes de garde</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
           ${done ? "✓ Atelier validé" : `${score} / ${MATCHES.length} associations`}

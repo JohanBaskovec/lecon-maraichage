@@ -18,7 +18,7 @@ explanation = "Les Cucurbitacées sont monoïques : elles produisent d'abord des
 [[questions]]
 id = "cuc-q2"
 kind = "boolean"
-prompt = "Vrai ou Faux : Tailler sévèrement les tiges d'un potimarron ou d'une courge butternut au-dessus de la 2e feuille après chaque fruit augmente systématiquement son rendement et son taux de sucre."
+prompt = "Vrai ou Faux : Tailler sévèrement les tiges d'un potimarron ou d'une courge butternut au-dessus de la 2ᵉ feuille après chaque fruit augmente systématiquement son rendement et son taux de sucre."
 answer = false
 explanation = "Faux ! Les essais montrent que chaque feuille intacte nourrit les fruits par photosynthèse et que l'enracinement adventif aux nœuds renforce l'autonomie hydrique. On ne pince éventuellement l'extrémité que fin août."
 

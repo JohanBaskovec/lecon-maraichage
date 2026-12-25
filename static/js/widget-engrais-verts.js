@@ -33,7 +33,9 @@ if (host) {
       destruction =
         "Fauchage manuel au ras dès le début de floraison (6–7 semaines, avant toute graine !), puis laisser en paillis sur place.";
     } else if (s.season === "automne_tardif") {
-      mixName = "Biomax rustique d'hiver (seigle + légumineuse)";
+      mixName = avoidLegume
+        ? "Couvert rustique d'hiver sans Fabacées (seigle + phacélie/avoine)"
+        : "Biomax rustique d'hiver (seigle + légumineuse)";
       if (avoidLegume) {
         species = [
           { name: "Seigle d'hiver", pct: 70, role: "Chevelu racinaire dense, résiste à −20 °C" },

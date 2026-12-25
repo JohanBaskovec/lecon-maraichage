@@ -128,7 +128,7 @@ html[data-font-scale="large"] {
 
 .agenda-columns {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: 1.25rem;
 }
 
@@ -525,12 +525,14 @@ html[data-theme="dark"] .diagram-figure .edu-svg {
 }
 
 html[data-theme="dark"] .btn-primary {
-  background: #3d7548;
+  background: #366b41;
+  border-color: #366b41;
   color: #faf7f0;
 }
 
 html[data-theme="dark"] .btn-primary:hover {
-  background: #4b8c58;
+  background: #2c5835;
+  border-color: #2c5835;
 }
 
 html[data-theme="dark"] .site-header {
@@ -577,6 +579,10 @@ html[data-theme="dark"] .search-kind-badge.kind-glossaire {
 html[data-theme="dark"] .pill-btn.is-active,
 html[data-theme="dark"] .alpha-btn.is-active,
 html[data-theme="dark"] .preset-btn.is-active,
+html[data-theme="dark"] .preset-btn:hover,
+html[data-theme="dark"] .main-nav > a.nav-cta:hover,
+html[data-theme="dark"] .order-move-btn:hover:not(:disabled),
+html[data-theme="dark"] .case-tab.is-solved.is-active,
 html[data-theme="dark"] .cycle-tag,
 html[data-theme="dark"] .challenge-month-pill,
 html[data-theme="dark"] .challenge-score-circle,
@@ -586,13 +592,15 @@ html[data-theme="dark"] .concept-cat-roman,
 html[data-theme="dark"] .user-initial,
 html[data-theme="dark"] .skip-link,
 html[data-theme="dark"] .back-to-top-btn:hover,
-html[data-theme="dark"] .bac-depth-pill {
+html[data-theme="dark"] .back-to-top-btn:focus-visible,
+html[data-theme="dark"] .bac-depth-pill:not(.is-blocked) {
   background: var(--forest-solid);
   border-color: var(--forest-solid);
   color: #faf7f0;
 }
 
-html[data-theme="dark"] .micro-hud-pill.is-danger {
+html[data-theme="dark"] .micro-hud-pill.is-danger,
+html[data-theme="dark"] .bac-depth-pill.is-blocked {
   background: #9f3322;
   border-color: #9f3322;
   color: #faf7f0;
@@ -1300,6 +1308,12 @@ html[data-theme="dark"] .auth-tab.is-active {
   justify-content: space-between;
   align-items: flex-start;
   gap: 0.75rem 1rem;
+  width: 100%;
+}
+
+.backup-import-label:has(:focus-visible) {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
 }
 
 [data-theme="dark"] .lab-checkbox-field,
@@ -1876,7 +1890,7 @@ html[data-theme="dark"] .auth-tab.is-active {
   padding-bottom: 0.4rem;
   border-bottom: 1px solid #ccb996;
   display: inline-block;
-  min-width: 260px;
+  min-width: min(260px, 100%);
 }
 
 .diploma-body {
@@ -2422,7 +2436,7 @@ html[data-theme="dark"] .nav-dropdown-menu a[aria-current="page"] {
 
 .ateliers-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
   gap: 1.05rem;
   margin-top: 1.1rem;
 }
@@ -2649,7 +2663,7 @@ html[data-theme="dark"] .nav-dropdown-menu a[aria-current="page"] {
 
 .ressources-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
   gap: 1.1rem;
 }
 
@@ -2816,7 +2830,7 @@ html[data-theme="dark"] .nav-dropdown-menu a[aria-current="page"] {
   height: 22px;
   padding: 0 0.3rem;
   border-radius: 999px;
-  background: var(--ochre);
+  background: #7a5410;
   color: #fff;
   font-size: 0.74rem;
   font-weight: 800;
@@ -2824,11 +2838,11 @@ html[data-theme="dark"] .nav-dropdown-menu a[aria-current="page"] {
 
 .micro-pin.is-placed .micro-pin-badge,
 .micro-pin.is-correct .micro-pin-badge {
-  background: var(--forest);
+  background: var(--forest-solid);
 }
 
 .micro-pin.is-wrong .micro-pin-badge {
-  background: var(--terracotta);
+  background: #9f3322;
 }
 
 .micro-pin-label {

@@ -4,7 +4,7 @@ Ce dossier lève le voile sur **les vrais mécanismes physiologiques de ces deux
 
 ## 1. Biologie florale des Cucurbitacées : mâles, femelles et sex-ratio
 
-Toutes nos Cucurbitacées potagères sont **monoïques** : un même pied porte séparément des **fleurs mâles** (sur tige longue et fine, riches en pollen) et des **fleurs femelles** (reconnaissables immédiatement à l'ovaire renflé — un minuscule fruit déjà visible juste derrière les pétales).
+La grande majorité de nos Cucurbitacées potagères sont **monoïques** (ou **andromonoïques** chez la plupart des melons, qui portent des fleurs mâles et des fleurs hermaphrodites à ovaire renflé) : un même pied porte séparément des **fleurs mâles** (sur tige longue et fine, riches en pollen) et des **fleurs femelles** (ou hermaphrodites, reconnaissables immédiatement à l'ovaire renflé — un minuscule fruit déjà visible juste derrière les pétales).
 
 {{figure:fleurs-cucurbitacees-choux.webp|Planche 1 — Deux diagnostics clés en un coup d'œil : à gauche, fleur mâle (tige fine) et fleur femelle (mini-fruit sous les pétales) de courgette pollinisées par un bourdon ; à droite, comparaison entre un chou sain au chevelu blanc et un chou atteint de hernie (galles racinaires renflées en sol acide humide).|Illustration aquarelle montrant fleurs mâle et femelle de courgette avec bourdon, puis racines saines de chou face à une hernie du chou}}
 
@@ -21,7 +21,7 @@ Peu de sujets suscitent autant de conseils contradictoires que la taille des Cuc
 {{schema:taille-melon-concombre}}
 
 ### 1) Courges de garde (potimarron, butternut, musquée) & courgettes : NE PAS TAILLER !
-- Contrairement au vieux mythe qui conseille de « couper au-dessus de la 2e feuille après chaque fruit pour concentrer la sève », **les essais maraîchers montrent que tailler une courge réduit à la fois le rendement total et le taux de sucre (°Brix) des fruits !**
+- Contrairement au vieux mythe qui conseille de « couper au-dessus de la 2ᵉ feuille après chaque fruit pour concentrer la sève », **les essais maraîchers montrent que tailler une courge réduit à la fois le rendement total et le taux de sucre (°Brix) des fruits !**
 - Pourquoi ? Parce que chaque grande feuille est un panneau solaire qui fabrique les sucres nécessaires au remplissage des fruits, et les tiges rampantes émettent aux nœuds des **racines adventives** qui augmentent l'autonomie en eau.
 - **Le seul cas où l'on pince une courge** : fin août (30 à 40 jours avant les gelées), on peut couper l'extrémité des tiges pour stopper les nouveaux petits fruits tardifs qui n'auront pas le temps de mûrir, tout en conservant **tout le feuillage existant**.
 
@@ -32,7 +32,7 @@ Laisser courir un concombre au sol expose les fruits aux limaces, les courbe en 
 
 ### 3) Melon : une taille ciblée (uniquement en climat frais/tempéré)
 Chez les variétés classiques non sélectionnées « sans taille » (*Charentais* traditionnel), les fleurs femelles apparaissent surtout sur les **rameaux secondaires et tertiaires**, rarement sur la tige principale :
-- **En climat frais ou tempéré** (saison courte), **pincez la tige principale au-dessus de la 2e vraie feuille** (quand le plant a 4 feuilles) pour déclencher aussitôt deux belles branches latérales, puis raccourcissez ces branches après 3–4 feuilles pour faire surgir les rameaux fructifères plus tôt ! Conservez 4 à 6 fruits maximum par pied (posez chaque melon sur une tuile ou ardoise chaude qui restitue la chaleur la nuit).
+- **En climat frais ou tempéré** (saison courte), **pincez la tige principale au-dessus de la 2ᵉ vraie feuille** (quand le plant a 4 feuilles) pour déclencher aussitôt deux belles branches latérales, puis raccourcissez ces branches après 3–4 feuilles pour faire surgir les rameaux fructifères plus tôt ! Conservez 4 à 6 fruits maximum par pied (posez chaque melon sur une tuile ou ardoise chaude qui restitue la chaleur la nuit).
 - **En climat méditerranéen chaud** (ou avec des variétés modernes dites *sans taille*, ou des variétés anciennes vigoureuses tolérant bien l'absence de taille comme *Petit Gris de Rennes* et *Ancien Vieille France*), laissez pousser naturellement : les plaies de taille sous chaleur favorisent la pourriture bactérienne.
 
 ## 3. Brassicacées (Choux, Brocolis, Chou-fleur, Kale, Navets) : exigences, hernie et bore
@@ -48,7 +48,7 @@ Ce protiste du sol provoque des **galles énormes et bosselées sur les racines*
 
 ### 2) Carence en bore (tige creuse du brocoli/chou-fleur) & repiquage profond
 - Si la tige centrale de vos brocolis ou choux-fleurs devient **creuse et brunie à l'intérieur** (ou la pomme de chou-fleur brunit), c'est souvent une **carence en bore** — aggravée en sol très sec ou très calcaire fraîchement chaulé. La parade : compost mûr régulier (riche en oligo-éléments), paillage frais et humidité constante.
-- **Le repiquage gagnant du chou** : enterrez la tige **jusqu'aux cotylédons** (comme la tomate !) et **bornez très fermement** au pied pour ancrer la plante contre le vent. Recouvrez aussitôt d'un **filet maille 0,8 mm** : vous éliminez simultanément piéride du chou, noctuelle, aleurode, altise et mouche du chou sans jamais rien pulvériser !
+- **Le repiquage gagnant du chou** : enterrez la tige **jusqu'aux cotylédons** (comme la tomate !) et **bornez très fermement** au pied pour ancrer la plante contre le vent. Recouvrez aussitôt d'un **filet maille 0,8 mm** : vous éliminez simultanément piéride du chou, noctuelle, altise et mouche du chou sans jamais rien pulvériser (seuls les minuscules aleurodes exigent une maille encore plus fine, ≤ 0,4 mm) !
 - **Astuce brocoli à jets vs chou-fleur** : pour un débutant ou en été chaud, le **brocoli à jets** (*Calabrais*, *Purple Sprouting*) est trois fois plus facile et productif que le chou-fleur : une fois la tête centrale coupée, il produit des dizaines de bouquets latéraux pendant deux mois !
 
 {{figure:brassicacees-filet-protection.webp|Planche 2 — Protection physique sans pesticide des Brassicacées : planche permanente de choux, brocolis et kale abritée dès le repiquage sous arceaux tendus d'un filet anti-insectes maille 0,8 mm bloquant piérides, altises et mouches du chou.|Illustration naturaliste aquarelle d'une planche de choux et brocolis protégée sous arceaux par un filet fin anti-insectes}}

@@ -114,7 +114,7 @@ if (host) {
 
       <div class="lab-diagnosis ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
         ${r.warnings.length ? `<p style="margin:0 0 0.5rem;"><strong>Points de vigilance :</strong> ${r.warnings.map((w) => escapeHtml(w)).join(" · ")}</p>` : ""}
-        ${r.steps.length ? `<p style="margin:0 0 0.35rem;"><strong>Démarches & règles obligatoires (${r.steps.length}) :</strong></p><ul style="margin:0;padding-left:1.2rem;">${r.steps.map((st) => `<li>${escapeHtml(st)}</li>`).join("")}</ul>` : ""}
+        ${r.steps.length ? `<p style="margin:0 0 0.35rem;"><strong>Démarches &amp; règles obligatoires (${r.steps.length}) :</strong></p><ul style="margin:0;padding-left:1.2rem;">${r.steps.map((st) => `<li>${escapeHtml(st)}</li>`).join("")}</ul>` : ""}
       </div>
 
       <div class="lab-footer-actions" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">

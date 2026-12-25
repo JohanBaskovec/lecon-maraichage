@@ -130,7 +130,7 @@ if (host) {
     });
 
     host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
-      const { cn, totalVol } = computeCn();
+      const { cn, totalVol } = computeCN();
       if (!(cn >= 25 && cn <= 35 && totalVol >= 6)) return;
       if (!done) {
         done = true;

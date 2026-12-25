@@ -215,7 +215,10 @@ const CONTAINERS = {
         const diag = host.querySelector("[data-pep-diag]");
         if (diag) {
           diag.className = "lab-diagnosis is-warn";
-          diag.innerHTML = `<p>Ajustez d'abord le PPFD (≥ 200 µmol/m²/s) et la durée (14–16 h/j) pour atteindre un DLI sain d'au moins ${crop.dliMin} mol/m²/j avant de valider !</p>`;
+          diag.innerHTML =
+        state.hours > 18
+          ? `<p>Réduisez la photopériode à 18 h/j maximum (idéalement 14–16 h/j) : au-delà, les plants manquent de nuit réparatrice et risquent une chlorose photo-oxydative.</p>`
+          : `<p>Ajustez d'abord le PPFD (≥ 200 µmol/m²/s) et la durée (14–16 h/j) pour atteindre un DLI sain d'au moins ${crop.dliMin} mol/m²/j avant de valider !</p>`;
         }
       }
     });

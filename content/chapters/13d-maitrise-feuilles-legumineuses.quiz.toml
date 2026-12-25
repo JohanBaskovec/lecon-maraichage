@@ -13,7 +13,7 @@ options = [
   "Doubler l'apport de compost mûr en surface et arroser abondamment deux fois par jour au soleil."
 ]
 correct_index = 1
-explanation = "Passé 24–25 °C, les graines de laitue se mettent en dormance de survie : 72 h au frais (< 20 °C) suffisent à faire sortir la radicule avant de remettre au lumineux."
+explanation = "Passé 24–25 °C, les graines de laitue se mettent en dormance de survie : 72 h au frais (< 20 °C) suffisent à faire sortir la radicule avant de remettre à la lumière."
 
 [[questions]]
 id = "feu-q2"

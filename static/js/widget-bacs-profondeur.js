@@ -189,7 +189,7 @@ if (host) {
           font-size:0.86rem;
           color:var(--ink);
         ">
-          <strong>${challenge1Done ? "✓ Défi 1 réussi" : "🎯 Défi 1"}</strong> — Configurer un bac de balcon sûr (&lt; 350 kg/m²) accueillant au moins 3 légumes sans racines bloquées.
+          <strong>${challenge1Done ? "✓ Défi 1 réussi" : "🎯 Défi 1"}</strong> — Configurer un bac de balcon sûr (≤ 350 kg/m²) accueillant au moins 3 légumes sans racines bloquées.
         </div>
         <div style="
           padding:0.65rem 0.8rem;

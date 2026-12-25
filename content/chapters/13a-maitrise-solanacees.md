@@ -1,4 +1,4 @@
-Les **Solanacées** — tomate, aubergine, poivron, piment et pomme de terre — forment le cœur gourmand du potager d'été. Toutes originaires des Andes ou d'Amérique centrale, elles partagent des exigences communes (sol riche en humus et potassium, rotation stricte de 4 ans, sensibilité au mildiou ou au doryphore), mais **chaque espèce possède sa physiologie propre**. Traiter une aubergine comme une tomate, ou une pomme de terre primeur comme une variété de garde, conduit directement aux déceptions.
+Les **Solanacées** — tomate, aubergine, poivron, piment et pomme de terre — forment le cœur gourmand du potager d'été. Pour la plupart originaires des Andes ou d'Amérique centrale (et d'Asie du Sud pour l'aubergine), elles partagent des exigences communes (sol riche en humus et potassium, rotation stricte de 4 ans, sensibilité au mildiou ou au doryphore), mais **chaque espèce possède sa physiologie propre**. Traiter une aubergine comme une tomate, ou une pomme de terre primeur comme une variété de garde, conduit directement aux déceptions.
 
 Ce dossier technique approfondit les gestes qui font passer vos Solanacées du niveau amateur au niveau maraîcher : **pilotage thermique précis dès février**, **conduite sur 1 ou 2 tiges**, **greffage des tomates et aubergines**, **pré-germination en clayettes** et **culture de la pomme de terre sous paillis épais vs buttage**.
 
@@ -15,7 +15,7 @@ Le premier piège des Solanacées est de les mettre toutes dans le même sac the
 
 ### Les trois règles de pépinière qui changent tout
 1. **Thermopériode jour/nuit** : une fois levées, tomates, poivrons et aubergines ont besoin d'une **baisse nocturne de 4 à 6 °C** (ex. 20 °C le jour / 14–15 °C la nuit pour la tomate ; 22 °C / 16 °C pour l'aubergine) associée à une lumière maximale. Sans cet écart thermique, la respiration nocturne consomme les sucres produits le jour et les plants filent !
-2. **Ne jamais planter poivrons et aubergines en sol froid** : repiquer une aubergine le 1er mai dans un sol à 12 °C ne fait pas gagner trois semaines — au contraire, la plante se lignifie et bloque sa croissance jusqu'en juillet ! Attendez un sol réchauffé (**≥ 16 °C**, souvent fin mai en climat tempéré).
+2. **Ne jamais planter poivrons et aubergines en sol froid** : repiquer une aubergine le 1ᵉʳ mai dans un sol à 12 °C ne fait pas gagner trois semaines — au contraire, la plante se lignifie et bloque sa croissance jusqu'en juillet ! Attendez un sol réchauffé (**≥ 16 °C**, souvent fin mai en climat tempéré).
 3. **La fleur royale du poivron** : la toute première fleur formée exactement dans la fourche basse du poivron (à 15 cm du sol) détourne l'énergie du jeune plant. La supprimer délicatement au doigt favorise une ramification vigoureuse et double souvent la récolte estivale !
 
 ## 2. Conduite de la tomate : 1 tige, 2 tiges ou taille minimale ?

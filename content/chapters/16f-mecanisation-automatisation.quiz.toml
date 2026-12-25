@@ -21,7 +21,7 @@ kind = "choice"
 prompt = "En maraîchage bio sur 1 à 3 hectares avec tracteur, quel principe permet d'éviter la compaction des planches cultivées ?"
 options = [
   "Labourer systématiquement à 30 cm chaque automne pour casser la croûte créée par les roues.",
-  "Gonfler les pneus au maximum au-dessus de 2,5 bar afin de réduire la surface de contact avec la terre.",
+  "Gonfler les pneus au maximum au-dessus de 2,5 bars afin de réduire la surface de contact avec la terre.",
   "Standardiser des planches en voies fixes (CTF) où les pneus basse pression roulent uniquement dans les passe-pieds.",
   "Réserver le passage du tracteur aux lendemains de forte pluie pour que le sol souple absorbe mieux la charge."
 ]

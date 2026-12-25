@@ -111,10 +111,10 @@ columns = ["Indicateur / Technique", "Zone cible optimale", "Action corrective s
 rows = [
   ["Lactofermentation à sec (chou, carotte râpée)", "2 % de sel non iodé (20 g/kg de légume)", "Tasser fort jusqu'à immersion dans le jus, anaérobiose 18–22 °C"],
   ["Lactofermentation en saumure (entiers)", "3 % de sel non iodé (30 g/L d'eau non chlorée)", "Toujours garder les légumes sous le niveau du liquide (poids)"],
-  ["pH eau (analyse de sol)", "6,2 à 7,2 (idéal potager universel)", "< 5,8 : lithothamne doux · > 7,8 : zéro cendre, humus fongique"],
-  ["Matière organique (MO %)", "3,5 % à 6 % en maraîchage sol vivant", "< 2,5 % : compost mûr + BRF automnal + engrais verts graminées"],
-  ["Rapport C/N du sol", "9 à 11 (minéralisation équilibrée)", "< 8 : manque de carbone · > 13 : sol lent (oxygéner, compost mûr)"],
-  ["CEC (réservoir minéral)", "12 à 25 meq/100 g selon argile/humus", "< 10 (sableux) : fractionner les apports organiques en 2–3 fois"],
+  ["pH eau (analyse de sol)", "6,2 à 7,0 (idéal potager universel)", "< 5,8 : lithothamne doux · > 7,8 : zéro cendre, humus fongique"],
+  ["Matière organique (MO %)", "4 % à 8 % en maraîchage sol vivant", "< 2,5 % : compost mûr + BRF automnal + engrais verts graminées"],
+  ["Rapport C/N du sol", "9 à 12 (minéralisation équilibrée)", "< 9 : dégradation trop rapide · > 14 : faim d'azote (oxygéner, compost mûr)"],
+  ["CEC (réservoir minéral)", "10 à 20 moyenne · > 20 élevée (meq/100 g)", "< 10 (sableux) : fractionner les apports organiques en 2–3 fois"],
 ]
 tip_label = "Sécurité lactofermentation"
 tip = "Un bocal qui pétille, sent agréablement l'acidulé (pH < 4,5) et n'a pas de moisissure colorée est sain et vivant ; une odeur putride impose de jeter sans goûter."
@@ -131,7 +131,7 @@ rows = [
   ["Engrais vert gélif express", "Moutarde + phacélie + avoine (août–sept.)", "Le gel (−5 °C) détruit tout seul : zéro travail au printemps !"],
   ["Compost chaud Berkeley (18 j)", "1 m³ mini, C/N ~30, 55–65 °C, 7 retournements (J4 à J16)", "Si < 50 % d'humidité ou tas trop petit, la chauffe ne démarre pas"],
   ["BRF (rameaux feuillus < 7 cm)", "2–3 cm en surface à l'automne uniquement", "Ne jamais enfouir au printemps avant semis (faim d'azote 3–6 mois)"],
-  ["Période de Perséphone (< 10 h/j)", "~10 nov. → 1ᵉʳ fév. : croissance stoppée", "Semer mâche/épinards en août–sept. pour récolter tout l'hiver"],
+  ["Période de Perséphone (< 10 h/j)", "~1ᵉʳ nov. → 10 févr. (Nord) · ~10 nov. → 3 févr. (Sud)", "Semer mâche/épinards en août–sept. pour récolter tout l'hiver"],
   ["Serre froide (tunnel non chauffé)", "Aérer dès 8 h 30 ; double couverture +5 à +8 °C", "Lessiver 40–60 L/m² l'hiver pour éviter la salinisation au bout de 3 ans"],
   ["Potager en bacs sur balcon", "Max 350 kg/m² mouillé ; 50 % terreau / 30 % compost / 20 % perlite", "40 cm mini pour tomates/poivrons ; toujours cales + trous Ø 15 mm"],
 ]
@@ -185,10 +185,10 @@ columns = ["Domaine pro", "Seuil / Dosage exact", "Règle d'or de réussite ou s
 rows = [
   ["Pépinière LED & chaleur", "DLI 10–14 mol/m²/j · LED à 15–25 cm · 14–16 h", "Baisser la température dès la levée (sinon filage) ; 6–8 h de nuit noire."],
   ["Sciarides (mouches terreau)", "Sub-irrigation + 3 mm sable sec + Steinernema", "Assécher la surface coupe la ponte ; nématodes éliminent 95 % des larves."],
-  ["Greffage solanacées (45°)", "J1–2 : 95 % HR, pénombre, 24 °C · J5–7 : aération", "Laisser le point de greffe 3–5 cm AU-DESSUS du sol et du paillis !"],
-  ["Décoction de prêle & Bicarbonate K", "Prêle bouillie 25 min (diluée 10–20 %) · Bicarb. K 4 g/L", "Prêle = préventif pur ; Bicarbonate K + savon noir le soir < 22 °C (oïdium)."],
+  ["Greffage solanacées (45°)", "J1–2 : 95 % HR, pénombre, 24 °C · J3–4 : lumière douce (95 % HR) · J5–7 : aération", "Laisser le point de greffe 3–5 cm AU-DESSUS du sol et du paillis !"],
+  ["Décoction de prêle & bicarbonate de potassium", "Prêle bouillie 25 min (diluée 10–20 %) · Bicarbonate de potassium 4 g/L", "Prêle = préventif pur ; bicarbonate de potassium + savon noir le soir < 22 °C (oïdium)."],
   ["Filets anti-insectes & Btk", "Maille 0,8 mm (altises/mouches) · Btk le soir", "Poser le filet dès le semis bords lestés ; Btk sensible aux UV (soir)."],
-  ["Conserves : seuil pH 4,6", "pH < 4,6 : bain-marie 100 °C · pH > 4,6 : autoclave 116–121 °C", "Tomates + 1 c. à s. citron / 500 mL ; haricots/ratatouille = autoclave OU congélation blanchie !"],
+  ["Conserves : seuil pH 4,6", "pH < 4,6 : bain-marie 100 °C · pH > 4,6 : autoclave 116–121 °C", "Tomates + 1 c. à s. citron en bouteille / 500 mL ; haricots/ratatouille = autoclave OU congélation blanchie !"],
   ["Congélation & séchage solaire", "Blanchiment 2–4 min + eau glacée · Séchage 35–55 °C", "Le blanchiment stoppe les enzymes ; jeter tout bocal sans « plop » sans goûter !"],
 ]
 tip_label = "Sécurité alimentaire absolue"

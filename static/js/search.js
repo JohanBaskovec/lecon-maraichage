@@ -401,14 +401,16 @@ export function initChapterGardenHint() {
   const hasClimate = Boolean(gp.climate_zone && CLIMATE_HINTS[gp.climate_zone]);
   if (!hasSoil && !hasClimate) return;
 
-  const surface = (0.8 * (Number(gp.bed_count) || 4) * (Number(gp.bed_length_m) || 4)).toFixed(1).replace(".", ",");
+  const bedCount = Math.max(1, Math.min(50, Math.round(Number(gp.bed_count) || 4)));
+  const bedLen = Math.max(1, Math.min(50, Number(gp.bed_length_m) || 4));
+  const surface = (0.8 * bedCount * bedLen).toFixed(1).replace(".", ",");
   const lines = [];
   if (hasSoil) lines.push(SOIL_HINTS[gp.soil_type]);
   if (hasClimate) lines.push(CLIMATE_HINTS[gp.climate_zone]);
 
   banner.innerHTML = `
     <div class="cgh-head">
-      <strong>Repère pour votre potager (${gp.bed_count} planche${gp.bed_count > 1 ? "s" : ""} · ${surface} m²)</strong>
+      <strong>Repère pour votre potager (${bedCount} planche${bedCount > 1 ? "s" : ""} · ${surface} m²)</strong>
       <a href="/carnet#dash-garden-heading">Modifier mon profil →</a>
     </div>
     <p>${escapeHtml(lines.join(" "))}</p>

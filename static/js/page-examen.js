@@ -58,7 +58,12 @@ function pickBalancedExamQuestions(bank) {
 
 function loadBestExam() {
   try {
-    return JSON.parse(localStorage.getItem(EXAM_BEST_KEY) || "null");
+    const raw = JSON.parse(localStorage.getItem(EXAM_BEST_KEY) || "null");
+    if (!raw || typeof raw !== "object") return null;
+    const score = Number(raw.score);
+    const total = Number(raw.total);
+    if (!Number.isFinite(score) || !Number.isFinite(total) || total <= 0) return null;
+    return { score, total, date: typeof raw.date === "string" ? raw.date : "" };
   } catch {
     return null;
   }

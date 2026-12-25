@@ -8,7 +8,7 @@ Un principe biologique souvent oublié par les néophytes : **aucun mammifère n
 
 | Espèce | Races rustiques adaptées | Production laitière | Surface minimale (par bête) | Bénéfices majeurs | Inconvénients majeurs |
 | --- | --- | --- | --- | --- | --- |
-| **Chèvre laitière** | Alpine, Saanen, Poitevine, Rove | **2 à 4 L/jour** (500–850 L/an sur 8–10 mois) | 1 000 à 2 000 m² + foin d'hiver | Lait facile à transformer (fromages lactiques frais/affinés), débroussaille ronces et ligneux | **Très fugueuse** ; adore écorcer les arbres fruitiers et dévorer le potager ; craint la pluie ; jamais seule (min. 2 !) |
+| **Chèvre laitière** | Alpine, Saanen, Poitevine (et Rove en conduite rustique, ~1–1,5 L/j) | **2 à 4 L/jour** (500–850 L/an sur 8–10 mois) | 1 000 à 2 000 m² + foin d'hiver | Lait facile à transformer (fromages lactiques frais/affinés), débroussaille ronces et ligneux | **Très fugueuse** ; adore écorcer les arbres fruitiers et dévorer le potager ; craint la pluie ; jamais seule (min. 2 !) |
 | **Brebis laitière** | Lacaune, Manech, Basco-Béarnaise | **0,8 à 1,8 L/jour** (150–300 L/an sur 6–7 mois) | 1 000 à 1 500 m² + foin | Lait **2 fois plus riche** en matière grasse et protéines (1 kg de fromage avec seulement 4–5 L de lait !), calme, plus respectueuse des arbres que la chèvre | Saisonnalité marquée ; sensibilité aux parasites internes (strongles, douve) et au piétin en sol humide ; tonte annuelle obligatoire |
 | **Vache rustique** | Jersiaise, Bretonne Pie Noir, Froment du Léon | **10 à 18 L/jour** (2 500–4 500 L/an) | **1 à 1,5 hectare** (1 UGB) + 3–4 t de foin/an | Lait riche en crème (beurre, crème, tomme), fumier bovin abondant et idéal pour le potager | Volume énorme à transformer chaque jour ; infrastructures lourdes (étable, manutention du foin, contention) ; inadaptée sous 2 ha |
 
@@ -37,7 +37,7 @@ Laisser deux brebis ou deux chèvres toute l'année sur le même petit enclos fi
 La solution biologique s'appelle le **pâturage tournant dynamique** :
 1. Divisez votre prairie en **4 à 8 petits paddocks** (clôture électrique adaptée ou filets électrifiés tendus — attention aux filets détendus où les chèvres à cornes s'emmêlent !).
 2. Faites pâturer chaque paddock **courtement (3 à 5 jours)** puis déplacez les animaux avant qu'ils ne rasent l'herbe sous 5–6 cm.
-3. Laissez chaque paddock **au repos 25 à 40 jours** : l'herbe refait ses réserves racinaires et la majorité des larves parasites meurent au soleil avant le retour du troupeau.
+3. Laissez chaque paddock **au repos 25 à 40 jours** : l'herbe refait ses réserves racinaires et la pression parasitaire diminue fortement avant le retour du troupeau (surtout par temps ensoleillé).
 4. **Protégez impérativement chaque jeune arbre fruitier** avec un corset grillagé rigide solidement tuteuré à 3 piquets (surtout avec des chèvres !).
 
 :::attention Jamais seul, jamais sans clôture ni foin d'hiver !

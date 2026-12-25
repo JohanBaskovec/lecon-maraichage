@@ -1,5 +1,5 @@
 use crate::auth::{
-    build_logout_cookie, build_session_cookie, current_user, extract_session_token,
+    add_logout_cookies, build_session_cookie, current_user, extract_session_token,
     generate_recovery_code, generate_session_token, hash_password, hash_session_token,
     normalize_recovery_code, validate_password, validate_username, verify_dummy_password,
     verify_password,
@@ -51,7 +51,7 @@ fn client_rate_key(headers: &HeaderMap) -> String {
     if let Some(xff) = headers
         .get("x-forwarded-for")
         .and_then(|v| v.to_str().ok())
-        .and_then(|s| s.split(',').next())
+        .and_then(|s| s.split(',').next_back())
         .map(str::trim)
         .filter(|s| !s.is_empty())
     {
@@ -359,7 +359,7 @@ pub async fn logout(State(state): State<AppState>, jar: CookieJar) -> Response {
             tracing::error!("delete_session error on logout: {e}");
         }
     }
-    let jar = jar.add(build_logout_cookie(state.config.secure_cookie));
+    let jar = add_logout_cookies(jar, state.config.secure_cookie);
     (StatusCode::OK, jar, Json(serde_json::json!({ "ok": true }))).into_response()
 }
 
@@ -561,7 +561,7 @@ pub async fn delete_account(
             "Impossible de supprimer le compte.",
         );
     }
-    let jar = jar.add(build_logout_cookie(state.config.secure_cookie));
+    let jar = add_logout_cookies(jar, state.config.secure_cookie);
     (StatusCode::OK, jar, Json(serde_json::json!({ "ok": true }))).into_response()
 }
 
@@ -646,15 +646,17 @@ pub async fn submit_quiz_attempt(
         .filter(|id| valid_ids.contains(id.as_str()) && seen_missed.insert(id.clone()))
         .collect();
     let clean_score = req.score.clamp(0, expected_total);
-    let clean_total = if req.total == expected_total {
-        req.total
-    } else {
-        expected_total
-    };
+    let clean_total = expected_total;
 
     if let Err(e) = state
         .db
-        .record_quiz_attempt_async(user.id, slug, clean_score, clean_total, clean_missed)
+        .record_quiz_attempt_async(
+            user.id,
+            slug.clone(),
+            clean_score,
+            clean_total,
+            clean_missed.clone(),
+        )
         .await
     {
         tracing::error!("record_quiz_attempt error: {e}");
@@ -662,6 +664,13 @@ pub async fn submit_quiz_attempt(
             StatusCode::INTERNAL_SERVER_ERROR,
             "Erreur d'enregistrement.",
         );
+    }
+
+    for mid in &clean_missed {
+        let _ = state
+            .db
+            .record_revision_result_async(user.id, slug.clone(), mid.clone(), false)
+            .await;
     }
 
     match state.db.get_user_progress_async(user.id).await {
@@ -783,19 +792,19 @@ pub async fn get_garden_profile(State(state): State<AppState>, jar: CookieJar) -
 pub async fn save_garden_profile(
     State(state): State<AppState>,
     jar: CookieJar,
-    Json(req): Json<crate::db::GardenProfile>,
+    Json(req): Json<crate::db::GardenProfilePatch>,
 ) -> Response {
     let Some(user) = current_user(&jar, &state.db, state.config.secure_cookie).await else {
         return json_error(StatusCode::UNAUTHORIZED, "Connexion requise.");
     };
-    match state.db.upsert_garden_profile_async(user.id, req).await {
+    match state.db.patch_garden_profile_async(user.id, req).await {
         Ok(profile) => (
             StatusCode::OK,
             Json(serde_json::json!({ "profile": profile })),
         )
             .into_response(),
         Err(e) => {
-            tracing::error!("upsert_garden_profile error: {e}");
+            tracing::error!("patch_garden_profile error: {e}");
             json_error(
                 StatusCode::INTERNAL_SERVER_ERROR,
                 "Impossible d'enregistrer le profil potager.",

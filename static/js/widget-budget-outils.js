@@ -289,18 +289,18 @@ if (host) {
         white-space: nowrap;
       }
       .bo-tool-card.is-selected .bo-tool-price {
-        background: var(--forest);
-        border-color: var(--forest);
+        background: var(--forest-solid);
+        border-color: var(--forest-solid);
         color: #fff;
       }
       .bo-tool-card.is-selected.is-trap .bo-tool-price {
-        background: var(--terracotta);
-        border-color: var(--terracotta);
+        background: #9f3322;
+        border-color: #9f3322;
         color: #fff;
       }
       .bo-tool-card.is-selected.is-clay-warn .bo-tool-price {
-        background: var(--ochre);
-        border-color: var(--ochre);
+        background: #7a5410;
+        border-color: #7a5410;
         color: #fff;
       }
       .bo-tool-name { font-weight: 700; font-size: 0.94rem; line-height: 1.28; color: var(--ink); }

@@ -13,7 +13,7 @@ options = [
   "Une salinisation de surface due à des arrosages répétés à l'eau calcaire en été."
 ]
 correct_index = 1
-explanation = "La teinte gris-bleutée, l'odeur soufrée/de vase et les racines bloquées à angle droit signent une asphyxie grave (Sq5) : drainage, arrêt du tassement et reconstruction organique s'imposent."
+explanation = "La teinte gris-bleuté, l'odeur soufrée/de vase et les racines bloquées à angle droit signent une asphyxie grave (Sq5) : drainage, arrêt du tassement et reconstruction organique s'imposent."
 
 [[questions]]
 id = "ves-q2"

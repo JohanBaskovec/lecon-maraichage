@@ -44,8 +44,8 @@ if (host) {
         color: var(--ink);
       }
       .clin-dot-btn.is-current {
-        background: var(--forest);
-        border-color: var(--forest);
+        background: var(--forest-solid);
+        border-color: var(--forest-solid);
         color: #fff;
       }
       .clin-dot-btn.is-solved:not(.is-current) {
@@ -93,6 +93,9 @@ if (host) {
         color: var(--ink-soft);
         padding: 0.25rem 0.2rem 0;
       }
+      html[data-theme="dark"] .clin-plate-caption {
+        color: #4a453b;
+      }
       .clin-zone-tag {
         display: inline-block;
         padding: 0.16rem 0.52rem;
@@ -102,6 +105,11 @@ if (host) {
         background: var(--ochre-tint);
         color: var(--ink);
         border: 1px solid var(--ochre);
+      }
+      html[data-theme="dark"] .clin-plate .clin-zone-tag {
+        background: #f5ecd6;
+        color: #3a2e1a;
+        border-color: #9e7426;
       }
       .clin-chart {
         padding: 0.9rem 1.05rem;
@@ -142,7 +150,7 @@ if (host) {
         height: 1.35rem;
         border-radius: 50%;
         font-size: 0.78rem;
-        background: var(--forest);
+        background: var(--forest-solid);
         color: #fff;
       }
       .clin-options {

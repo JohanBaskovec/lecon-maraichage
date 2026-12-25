@@ -14,7 +14,7 @@ Toutes les plantes potagères ne se fécondent pas de la même façon. C'est leu
 ### Niveau 1 — Les autogames strictes (idéales pour débuter !)
 **Tomate, haricot, petit pois, laitue, fève (en partie), piment/poivron (attention : légère allogamie possible par les insectes sur certaines variétés !).**
 - La fleur se féconde **elle-même avant même de s'ouvrir** (ou avec un stigmate enfoui dans le cône d'étamines).
-- **Isolement nécessaire** : très faible (**1 à 5 mètres** entre deux variétés de haricots ou de tomates modernes ; 10–15 m pour les tomates anciennes à feuilles de pomme de terre ou fleurs très ouvertes comme *Cœur de Bœuf* ; 30–50 m ou sachet d'organza pour les poivrons/piments).
+- **Isolement nécessaire** : très faible (**1 à 5 mètres** entre deux variétés de haricots ou de tomates modernes ; 10–15 m pour les tomates anciennes à feuilles de pomme de terre ou fleurs très ouvertes comme *Cœur de Bœuf* ; 100–300 m — ou plus simplement un sachet d'organza sur les fleurs — pour les poivrons/piments et les fèves, souvent visités par les bourdons et abeilles).
 - **Population minimale** : **5 à 20 plants sains** suffisent pour maintenir une bonne vigueur génétique (pour la tomate ou le haricot, même 3 à 5 plants donnent déjà une semence viable, mais plus le mélange de pieds est large, mieux la lignée résiste).
 
 ### Niveau 2 — Les allogames entomophiles (pollinisées par les insectes)
@@ -32,7 +32,7 @@ Toutes les plantes potagères ne se fécondent pas de la même façon. C'est leu
 **Carotte, betterave, blette, céleri, panais, poireau, oignon, chou pommé.**
 - Ces plantes font leurs feuilles et racines l'année 1, subissent le froid hivernal (**vernalisation** : 6 à 12 semaines entre 0 et 8 °C), puis montent en fleurs et graines l'**année 2** !
 - **Danger de la consanguinité (*dépression de consanguinité*)** : chez les plantes très allogames (maïs, betterave, chou, carotte, oignon), ne garder les graines que d'un ou deux porte-graines entraîne en 2 générations des plantes chétives et stériles ! Il faut conserver **au minimum 20 à 50 porte-graines (voire 80–100 pour le maïs ou la betterave)**, ou organiser des **échanges collectifs de semences** entre voisins / associations locales.
-- **Attention aux plantes sauvages cousines** : la **carotte sauvage** (*Daucus carota*, omniprésente sur les bords de route !) croise allègrement avec votre carotte cultivée et donne des racines blanches, fourchues et ligneuses ! Seul un **voile anti-insectes (cage d'isolement avec mouches pollinisatrices)** ou un décalage de floraison garantit la pureté.
+- **Attention aux plantes sauvages cousines** : la **carotte sauvage** (*Daucus carota*, omniprésente sur les bords de route !) se croise allègrement avec votre carotte cultivée et donne des racines blanches, fourchues et ligneuses ! Seul un **voile anti-insectes (cage d'isolement avec mouches pollinisatrices)** ou un décalage de floraison garantit la pureté.
 
 ## 3. Sélection massale : comment améliorer sa variété chaque année
 

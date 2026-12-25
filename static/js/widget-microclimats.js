@@ -65,7 +65,7 @@ if (host) {
         font-weight: 800;
         padding: 0.1rem 0.42rem;
         border-radius: 999px;
-        background: var(--forest);
+        background: var(--forest-solid);
         color: #fff;
       }
       .micro-map-wrap {

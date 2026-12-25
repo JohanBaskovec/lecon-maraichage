@@ -40,6 +40,6 @@ Toute plante vivace, même équipée d'un rhizome de 2 m de profondeur, obéit �
 ## 4. L'hygiène du compost : la règle anti-recontamination
 
 Une seule négligence suffit à réinfester tout votre potager propre : **ne mettez jamais de rhizomes frais (chiendent, liseron, prêle), de bulbilles d'oxalis, de tubercules de souchet ni de hampes montées en graines (rumex, chardon) dans un compost domestique froid !**
-- **Solution zéro déchet qui marche à 100 %** : faites-les d'abord **noyer 3 semaines dans un bidon d'eau fermé** (en purin/macération anaérobie : les rhizomes pourrissent intégralement et perdent 100 % de leur pouvoir germinatif, puis l'eau sert d'engrais liquide filtré !) **OU** laissez-les **sécher complètement jusqu'à devenir cassants comme de la paille** étalés sur une tôle ou une dalle en plein soleil pendant 10 jours avant de les jeter au compost chaud !
+- **Solution zéro déchet qui marche à 100 %** : **noyez-les d'abord 3 semaines dans un bidon d'eau fermé** (en purin/macération anaérobie : les rhizomes pourrissent intégralement et perdent 100 % de leur pouvoir germinatif, puis l'eau sert d'engrais liquide filtré !) **OU** laissez-les **sécher complètement jusqu'à devenir cassants comme de la paille** étalés sur une tôle ou une dalle en plein soleil pendant 10 jours avant de les jeter au compost chaud !
 
 {{widget:atelier-vivaces-adventices|Atelier désherbage écologique : choisir la tactique par adventice vivace}}
