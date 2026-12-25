@@ -344,14 +344,14 @@ if (host) {
         },
       ],
       explanation:
-        "Le fer (Fe) est un élément immobile : la plante ne peut pas le transférer des vieilles feuilles vers les jeunes pousses. Dès pH 7,6–7,8, le fer précipite en oxydes insolubles. L'humus (compost de feuilles, BRF) forme des chélates naturels qui rendent le fer de nouveau assimilable — sans jamais chauler !",
+        "Le fer (Fe) est un élément immobile : la plante ne peut pas le transférer des vieilles feuilles vers les jeunes pousses. Dès pH 7,6–7,8, le fer précipite en oxydes et hydroxydes ferriques insolubles. L'humus (compost de feuilles, BRF) forme des chélates naturels qui rendent le fer de nouveau assimilable — sans jamais chauler !",
     },
     {
       id: "phosphore",
       shortLabel: "Cas 3",
       title: "Cas 3 — Teinte pourpre au revers sur jeune plant de printemps",
       zoneTag: "Revers & pétioles",
-      mobility: "Blocage par le froid",
+      mobility: "Élément mobile (bloqué par le froid)",
       symptomText:
         "Jeune plant repiqué tôt en avril sur sol encore froid (9 °C). Le revers des feuilles et les pétioles virent au pourpre/violet, et le plant reste bloqué sans pousser.",
       step1Options: [
@@ -461,7 +461,7 @@ if (host) {
       shortLabel: "Cas 5",
       title: "Cas 5 — Tache noire enfoncée au bas de la tomate (« cul noir »)",
       zoneTag: "Bas du fruit (apex)",
-      mobility: "Flux de sève bloqué",
+      mobility: "Élément immobile (flux hydrique perturbé)",
       symptomText:
         "En juillet chaud, le feuillage est bien vert mais plusieurs tomates allongées présentent une large tache noire, coriace et enfoncée à l'extrémité opposée au pédoncule.",
       step1Options: [
@@ -753,7 +753,7 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Règle d'or à retenir</span>
-            <strong class="calc-kpi-val" style="font-size:1.05rem;">Bas = N, K · Haut = Fe · Fruit = Ca</strong>
+            <strong class="calc-kpi-val" style="font-size:1.05rem;">Bas = N, K, Mg · Haut = Fe · Fruit = Ca</strong>
             <small>Avant d'ajouter, vérifiez pH, froid et eau</small>
           </div>
         </div>

@@ -240,7 +240,7 @@ if (host) {
       svgX: 398,
       svgY: 194,
       okFeedback:
-        "Parfait ! Le mur en pierre plein Sud agit comme un accumulateur de chaleur (+2 à +4 °C la nuit) : idéal pour avancer les tomates, poivrons et aubergines de 2 à 3 semaines.",
+        "Parfait ! Le mur en pierre plein Sud agit comme un accumulateur de chaleur (+2 à +4 °C la nuit) : idéal pour avancer les tomates, poivrons et aubergines de 2 à 3 semaines (pensez simplement à décaler la planche de 40–50 cm et bien pailler/arroser contre l'effet parapluie et les coups de chaud estivaux).",
       errFeedback:
         "Ce mur en pierre exposé plein Sud est le point le plus chaud du terrain (+2 à +4 °C la nuit) : réservez-le aux cultures frileuses (tomates & poivrons) !",
     },

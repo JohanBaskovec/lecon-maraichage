@@ -27,7 +27,7 @@ options = [
   "Parce que les pluies hivernales rincent les substances nutritives du paillis"
 ]
 correct_index = 1
-explanation = "En hiver, les vivaces sont naturellement en dormance : elles ne tentent pas de pousser sous la bâche et conservent leurs réserves intactes. Pour épuiser chiendent ou liseron, il faut occulter 3 à 6 mois (ou plus) en saison de croissance active."
+explanation = "En hiver, les vivaces sont naturellement en dormance : elles ne tentent pas de pousser sous la bâche et conservent leurs réserves intactes. Pour épuiser le chiendent, il faut occulter 3 à 6 mois en saison de croissance active — et combiner occultation longue et arrachages répétés des repousses pour venir à bout du liseron des champs."
 
 [[questions]]
 kind = "boolean"

@@ -176,7 +176,7 @@ function mountBoussoleWidget() {
       <div class="bocal-controls">
         <div class="slider-row">
           <label for="boussole-hour">
-            <span>Heure de la journée (printemps / été)</span>
+            <span>Heure de la journée (équinoxe / printemps)</span>
             <strong id="boussole-hour-val">13 h 00</strong>
           </label>
           <input id="boussole-hour" type="range" min="7" max="19" step="1" value="13">

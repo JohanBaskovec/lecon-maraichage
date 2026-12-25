@@ -1,6 +1,6 @@
 Si vous n'avez jamais touché de terre ni semé une seule graine, vous partez avec un avantage précieux : vous n'avez pas encore pris de mauvaises habitudes. La toute première idée à changer quand on débute le maraîchage biologique est la plus simple et la plus puissante de toutes : **la terre n'est pas un simple support inerte dans lequel on plante des légumes**.
 
-Une poignée de terre saine contient plus d'êtres vivants que d'humains sur la planète : bactéries, champignons microscopiques, petits insectes décomposeurs et vers de terre. En maraîchage bio manuel, votre métier n'est pas de « nourrir la plante » avec des granulés chimiques — votre métier est de **nourrir et protéger la vie du sol**, qui se charge ensuite de nourrir vos légumes.
+Une poignée de terre saine contient plus d'êtres vivants que d'humains sur la planète : bactéries, champignons microscopiques, petite faune décomposeuse (collemboles, cloportes, acariens) et vers de terre. En maraîchage bio manuel, votre métier n'est pas de « nourrir la plante » avec des granulés chimiques — votre métier est de **nourrir et protéger la vie du sol**, qui se charge ensuite de nourrir vos légumes.
 
 :::retenir Repères de sciences, gestes de base & lexique interactif
 Dans tout le cours, chaque mot scientifique souligné en pointillés s'ouvre d'un simple clic (ou d'une tape sur mobile) avec sa définition claire. Si certains mots de chimie ou de physique (ion, cation, pH, silice, cellulose…) vous paraissent lointains, consultez à tout moment notre guide illustré [Bases de physique-chimie du jardinier](/bases-sciences), et si vous tenez vos premiers outils, découvrez les 10 gestes essentiels sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes) !
@@ -65,7 +65,7 @@ Dès que votre bocal révèle une texture marquée, adaptez vos gestes dès la p
 
 ## Les minéraux de la Terre et le « garde-manger » du sol
 
-D'où viennent les éléments minéraux qui nourrissent nos légumes ? L'essentiel (potassium, calcium, magnésium, phosphore, fer, oligo-éléments…) provient de la lente dégradation de la **roche-mère** — la couche de roche solide profonde présente sous votre terrain (granite, calcaire, schiste, grès…) — qui s'effrite au fil des millénaires sous l'effet de la pluie, du gel, des racines et des acides sécrétés par les micro-organismes, complétée par le recyclage permanent des plantes mortes. **Une exception majeure : l'azote (`N`)**, absent des roches silicatées, provient de l'atmosphère (diazote `N₂` fixé par les bactéries du sol et des légumineuses) puis est stocké et recyclé dans l'humus.
+D'où viennent les éléments minéraux qui nourrissent nos légumes ? L'essentiel (potassium, calcium, magnésium, phosphore, fer, oligo-éléments…) provient de la lente dégradation de la **roche-mère** — la couche de roche solide profonde présente sous votre terrain (granite, calcaire, schiste, grès…) — qui s'effrite au fil des millénaires sous l'effet de la pluie, du gel, des racines et des acides sécrétés par les micro-organismes, complétée par le recyclage permanent des plantes mortes. **Une exception majeure : l'azote (`N`)**, quasi absent de la plupart des roches-mères (hormis certaines roches sédimentaires), provient pour l'essentiel de l'atmosphère (diazote `N₂` fixé par les bactéries libres du sol et celles des légumineuses) puis est stocké et recyclé dans l'humus.
 
 {{figure:roche-mere-formation-sol.webp|Planche 4 — Naissance d'un sol vivant : au fond, la roche-mère solide se fracture peu à peu en cailloux, sable, limon et argile ; en surface, les feuilles mortes, la paille et les vers de terre bâtissent au fil du temps l'horizon sombre d'humus fertile où plongent les racines.|Illustration aquarelle en coupe géologique montrant la transition de la roche-mère fracturée au sol vivant riche en humus et légumes}}
 
@@ -76,7 +76,7 @@ Dans l'eau du sol, les nutriments minéraux sont dissous sous forme d'**ions** :
 - On appelle **cation** un ion chargé **positivement (`+`)** : c'est le cas du **calcium (`Ca²⁺`)**, du **potassium (`K⁺`)**, du **magnésium (`Mg²⁺`)** et de l'**ammonium (`NH₄⁺`)**.
 - On appelle **anion** un ion chargé **négativement (`−`)** : c'est le cas des **nitrates (`NO₃⁻`)** et des **phosphates**.
 
-Or, les feuillets microscopiques d'**argile** et les molécules d'**humus** portent tous deux une charge électrique **négative (`−`)**. Reliés entre eux par des ions **calcium (`Ca²⁺`)** qui servent de « ponts », ils forment des grumeaux stables capables de retenir par attraction électrostatique les **cations (`+`)** à portée des poils absorbants des racines !
+Or, les feuillets microscopiques d'**argile** et les molécules d'**humus** portent tous deux une charge électrique **négative (`−`)**. Reliés entre eux notamment par des ions **calcium (`Ca²⁺`)** (ou, en sol acide, par des oxydes de fer et d'aluminium) qui servent de « ponts », ils forment des grumeaux stables capables de retenir par attraction électrostatique les **cations (`+`)** à portée des poils absorbants des racines !
 
 En revanche, les **nitrates (`NO₃⁻`)** étant des **anions (`−`)**, ils sont repoussés par les charges négatives du complexe argilo-humique : ils restent libres dans l'eau du sol et sont très facilement **lessivés** (entraînés hors de portée des racines) par les pluies d'hiver sur une terre laissée nue — voilà pourquoi nous couvrirons toujours les planches d'**engrais verts** (des plantes semées non pour être récoltées, mais pour protéger le sol, piéger les nitrates et nourrir la vie souterraine, voir [chapitres 5.1](/cours/grandes-familles-legumes) et [12.1](/cours/engrais-verts-couverts-vegetaux)) ! Quant aux **phosphates**, également négatifs, ils sont retenus de façon indirecte grâce à des **ponts de calcium (`Ca²⁺`)** sur le complexe argilo-humique, ou directement par **adsorption sur les oxydes et hydroxydes de fer et d'aluminium** (qui portent des charges de surface positives en sol acide à neutre).
 
@@ -104,15 +104,15 @@ Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 �
 
 Comment la matière organique posée en surface (paille, feuilles mortes, compost) descend-elle nourrir le complexe argilo-humique ? Grâce à deux équipes d'alliés infatigables :
 
-### Les trois familles de vers de terre
+### Les trois groupes écologiques de vers de terre
 
-Contrairement aux idées reçues, tous les vers de terre ne font pas le même métier. Un sol sain héberge trois groupes complémentaires :
+Contrairement aux idées reçues, tous les vers de terre ne font pas le même métier. S'ils appartiennent presque tous chez nous à la même famille (*Lumbricidae*), un sol sain héberge trois groupes écologiques complémentaires :
 
 1. **Les épigés** (petits, rouge foncé) : ils vivent tout en haut, directement dans la **litière** (la couche de feuilles mortes et de débris végétaux posée en surface) et le paillis, qu'ils grignotent et fragmentent en fin terreau.
 2. **Les endogés** (pâles, rosés ou grisâtres) : ils creusent des galeries horizontales entre 5 et 30 cm, avalant de la terre qu'ils mélangent intimement avec l'humus.
 3. **Les anéciques** (les gros « lombrics » à tête sombre) : ce sont les véritables laboureurs gratuits du maraîcher ! Chaque nuit, ils montent chercher des débris végétaux en surface pour les entraîner dans leurs galeries verticales profondes (jusqu'à 1 ou 2 mètres), en laissant de petits tortillons fertiles (*turricules*) riches en bactéries et minéraux assimilables.
 
-{{figure:vers-de-terre-familles.webp|Planche 5 — Les trois étages des vers de terre : épigés dans la litière de feuilles en surface, endogés creusant à l'horizontale dans la terre meuble, et grand ver anécique tirant une feuille de chêne dans sa galerie verticale bordée de turricules.|Illustration aquarelle en coupe montrant les trois familles de vers de terre dans leurs horizons respectifs du sol}}
+{{figure:vers-de-terre-familles.webp|Planche 5 — Les trois étages des vers de terre : épigés dans la litière de feuilles en surface, endogés creusant à l'horizontale dans la terre meuble, et grand ver anécique tirant une feuille de chêne dans sa galerie verticale bordée de turricules.|Illustration aquarelle en coupe montrant les trois groupes écologiques de vers de terre dans leurs horizons respectifs du sol}}
 
 ### Le réseau des mycorhizes : l'« Internet » des racines
 

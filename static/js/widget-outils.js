@@ -27,7 +27,7 @@ const SCENARIOS = [
   },
   {
     prompt:
-      "Vous venez de semer de toutes petites graines de laitue à 5 mm de profondeur. Il faut mouiller la terre sans déplacer les graines ni former de croûte.",
+      "Vous venez de semer de toutes petites graines de laitue à 2–3 mm de profondeur. Il faut mouiller la terre sans déplacer les graines ni former de croûte.",
     answer: "arrosoir",
     explain:
       "L'arrosoir équipé de sa pomme fine (trous orientés vers le haut !) dépose une pluie douce qui respecte les graines les plus légères.",

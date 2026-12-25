@@ -89,22 +89,22 @@ const CASES = [
     options: [
       {
         label:
-          "Nettoyer la lame à l'eau savonneuse puis bien la sécher (ou la passer brièvement à la flamme) avant de continuer",
+          "Nettoyer la lame à l'eau savonneuse puis bien la sécher (ou eau de Javel diluée aussitôt rincée et huilée — jamais à la flamme !) avant de continuer",
         ok: true,
         feedback:
-          "Bravo ! Le lavage minutieux au savon suivi d'un séchage complet (ou d'un bref passage à la flamme) élimine les sporanges de mildiou et autres agents pathogènes sur la lame — pensez aussi à vous laver les mains !",
+          "Bravo ! Le lavage minutieux au savon suivi d'un séchage complet (ou d'un trempage à l'eau de Javel diluée immédiatement rincée puis huilée) élimine les sporanges de mildiou et autres pathogènes sans détremper l'acier comme le ferait une flamme — pensez aussi à vous laver les mains !",
       },
       {
-        label: "Essuyer simplement la lame sur son pantalon",
+        label: "Passer la lame à la flamme d'un briquet puis l'essuyer sur son pantalon",
         ok: false,
         feedback:
-          "Les agents pathogènes (sporanges de mildiou, spores d'alternariose) restent sur la lame et s'inoculent dans la plaie fraîche du plant suivant !",
+          "Double erreur ! La flamme chauffe le fil fin de la lame et fait perdre sa trempe à l'acier (sans inactiver fiablement les spores résistantes en un bref passage), et l'essuyage à sec laisse des agents pathogènes sur le métal !",
       },
       {
         label: "Tremper le sécateur dans de la terre humide",
         ok: false,
         feedback:
-          "La terre contient des agents pathogènes telluriques (alternariose, fusariose, bactéries) et abîme le pivot du sécateur : nettoyez toujours soigneusement la lame (eau savonneuse + séchage ou flamme).",
+          "La terre contient des agents pathogènes telluriques (alternariose, fusariose, bactéries) et abîme le pivot du sécateur : nettoyez toujours soigneusement la lame à l'eau savonneuse suivie d'un séchage complet (sans jamais la passer à la flamme).",
       },
     ],
   },

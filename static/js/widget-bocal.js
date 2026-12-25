@@ -27,7 +27,7 @@ function classifySoil(sand, silt, clay) {
       ],
     };
   }
-  if (clay >= 27 && sand > silt) {
+  if (clay >= 27 && sand >= 45) {
     return {
       key: "argilo-sableux",
       profileKey: "argileux",
@@ -57,7 +57,7 @@ function classifySoil(sand, silt, clay) {
       ],
     };
   }
-  if (sand >= 70 && clay < 15) {
+  if (sand >= 70 && silt + 2 * clay <= 30) {
     return {
       key: "sableux",
       name: "Sol sableux (léger)",
@@ -86,7 +86,7 @@ function classifySoil(sand, silt, clay) {
       ],
     };
   }
-  if (sand > 52 || (clay < 7 && sand >= silt)) {
+  if (sand > 52 || (clay < 7 && silt < 50)) {
     return {
       key: "sablo-limoneux",
       profileKey: "sableux",
@@ -101,7 +101,7 @@ function classifySoil(sand, silt, clay) {
       ],
     };
   }
-  if (silt > 50 || clay < 7) {
+  if (silt > 50 || (clay < 7 && silt >= 50)) {
     return {
       key: "limoneux",
       name: "Sol limoneux (soyeux mais battant)",
@@ -124,7 +124,7 @@ function classifySoil(sand, silt, clay) {
     drainage: 74,
     advice: [
       "Idéal pour la quasi-totalité des légumes, des carottes droites aux laitues tendres.",
-      "Entretenez cet équilibre avec 0,5 à 1 cm de compost mûr par an (2 à 4 kg/m²) en surface.",
+      "Entretenez cet équilibre avec 0,5 à 1 cm de compost mûr par an (2,5 à 6 kg/m²) en surface.",
       "Une grelinette à 5 dents permet d'aérer vos planches très rapidement sans effort.",
     ],
   };
@@ -208,7 +208,7 @@ function mountBocalWidget() {
           <g clip-path="url(#jar-clip)">
             <!-- Water -->
             <rect x="30" y="54" width="120" height="166" fill="#E8E1CC"/>
-            <!-- Floating humus flecks -->
+            <!-- Floating light plant debris -->
             <ellipse cx="62" cy="59" rx="7" ry="2.2" fill="#4A3726"/>
             <ellipse cx="96" cy="58" rx="9" ry="2.3" fill="#3E2E1F"/>
             <ellipse cx="122" cy="60" rx="5" ry="2" fill="#4A3726"/>

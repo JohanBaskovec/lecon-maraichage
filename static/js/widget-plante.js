@@ -13,14 +13,14 @@ function evaluatePlant(temp, water, light, minerals) {
   if (water < 22) {
     return {
       state: "sec",
-      stage: "Graine en dormance (manque d'eau)",
+      stage: "Graine en quiescence (manque d'eau)",
       stress: true,
       optimal: false,
       photo: 0,
       resp: 3,
       sap: 0,
       leafColor: "#639A58",
-      desc: "Sans eau pour franchir le micropyle et réhydrater les tissus, les enzymes de la graine restent quasi inactives (vie ralentie). Le tégument protège l'embryon en attendant l'humidité.",
+      desc: "Sans eau pour traverser le tégument et le micropyle et réhydrater les tissus, les enzymes de la graine restent quasi inactives (quiescence, ou vie ralentie réversible). Le tégument protège l'embryon en attendant l'humidité.",
       tip: "Arrosez en pluie fine (pomme vers le haut) et maintenez la terre fraîche comme une éponge essorée jusqu'à la levée.",
     };
   }
@@ -34,7 +34,7 @@ function evaluatePlant(temp, water, light, minerals) {
       resp: water > 85 ? 5 : 14,
       sap: 0,
       leafColor: "#639A58",
-      desc: `À ${temp} °C, le haricot est sous son seuil thermique (~15 °C). La graine s'imbibe d'eau mais sa germination reste bloquée, ce qui l'expose aux champignons du sol (fonte des semis).`,
+      desc: `À ${temp} °C, le haricot est sous son seuil thermique (~15 °C). La graine s'imbibe d'eau mais sa germination reste bloquée, ce qui l'expose aux pathogènes du sol (fonte des semis : oomycètes comme Pythium et champignons).`,
       tip: "Patientez jusqu'en mai (ou semez des légumes de climat frais comme les petits pois, radis ou épinards qui lèvent dès 5 °C).",
     };
   }
@@ -94,6 +94,7 @@ function evaluatePlant(temp, water, light, minerals) {
       : temp < 18
       ? 0.72 + ((temp - 15) / 3) * 0.28
       : Math.max(0.62, 1.0 - (temp - 26) * 0.06);
+  const tempRespFactor = temp < 18 ? 0.72 + ((temp - 15) / 3) * 0.28 : 1.0;
   const waterFactor =
     water >= 45 && water <= 75
       ? 1.0
@@ -103,7 +104,7 @@ function evaluatePlant(temp, water, light, minerals) {
   const mineralFactor = 0.42 + (minerals / 100) * 0.58;
 
   const photo = Math.round(Math.min(100, light * tempFactor * waterFactor * mineralFactor));
-  const resp = Math.round(Math.max(25, Math.min(100, (100 - Math.abs(water - 58) * 1.2) * (0.75 + 0.25 * tempFactor))));
+  const resp = Math.round(Math.max(25, Math.min(100, (100 - Math.abs(water - 58) * 1.2) * (0.75 + 0.25 * tempRespFactor))));
   const sap = Math.round(Math.min(100, waterFactor * (0.35 + 0.65 * (minerals / 100)) * (0.55 + 0.45 * (light / 100)) * 100));
   const optimal = photo >= 72 && resp >= 72 && sap >= 65 && temp >= 18 && temp <= 26 && water >= 45 && water <= 75;
 
@@ -130,7 +131,7 @@ function evaluatePlant(temp, water, light, minerals) {
 const PLANT_PLATES = {
   sec: {
     file: "atelier-plante-graine.webp",
-    alt: "Coupe aquarelle d'une graine de haricot en dormance dans un sol sec",
+    alt: "Coupe aquarelle d'une graine de haricot en quiescence (vie ralentie) dans un sol sec",
   },
   froid: {
     file: "atelier-plante-graine.webp",

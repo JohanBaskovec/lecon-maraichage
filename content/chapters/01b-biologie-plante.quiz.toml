@@ -54,7 +54,7 @@ kind = "order"
 id = "plante-q5"
 prompt = "Remettez dans l'ordre chronologique les 4 étapes de la germination d'une graine de haricot :"
 steps = [
-  "L'eau pénètre par le micropyle et fait gonfler la graine sèche",
+  "L'eau pénètre (notamment par le micropyle) et fait gonfler la graine sèche",
   "La radicule perce le tégument et plonge vers le bas pour s'ancrer",
   "La tigelle se redresse en crosse en soulevant les cotylédons hors du sol",
   "Les premières vraies feuilles vertes se déploient et lancent la photosynthèse"

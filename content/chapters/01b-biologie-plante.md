@@ -70,17 +70,17 @@ Pourtant, si vous ouvrez un haricot préalablement trempé une nuit dans l'eau, 
 
 {{svg:graine-coupe}}
 
-1. **Le tégument** : l'enveloppe extérieure coriace qui protège l'embryon contre les chocs, la sécheresse et les champignons.
+1. **Le tégument** : l'enveloppe extérieure coriace qui protège l'embryon contre les chocs, la dessiccation et les micro-organismes (champignons, bactéries).
 2. **L'embryon** : la future plante miniature, qui comprend quatre pièces — la **radicule** (future racine), la **tigelle** (future tige), la **gemmule** (le bourgeon terminal portant l'ébauche des premières vraies feuilles) et les **cotylédons** (qui font bien partie intégrante de l'embryon).
 3. **Les réserves nutritives (cotylédons ou albumen)** : gorgées d'amidon, de protéines et de lipides, elles sont stockées soit directement dans les **cotylédons** de l'embryon — deux gros cotylédons charnus chez le haricot, le pois ou la courge, ou de petits cotylédons riches en huiles chez le radis et les choux —, soit dans un tissu nutritif distinct entourant l'embryon appelé **albumen** (carotte, tomate, poireau, oignon). Elles nourrissent le bébé plant dans l'obscurité totale du sol jusqu'à ce qu'il perce la surface et déploie ses premières feuilles vertes au soleil.
 
-{{figure:germination-graine-haricot.webp|Planche 4 — De la graine ouverte à la jeune plantule : (1) coupe montrant tégument et embryon (radicule, tigelle, gemmule et cotylédons) ; (2) sortie de la radicule vers le bas ; (3) levée de la tigelle en crosse à travers la terre ; (4) ouverture des deux cotylédons et déploiement des premières vraies feuilles nervurées.|Planche naturaliste montrant en quatre étapes la coupe d'une graine de haricot et sa germination progressive}}
+{{figure:germination-graine-haricot.webp|Planche 4 — De la graine ouverte à la jeune plantule : (1) coupe montrant tégument, cotylédons et axe embryonnaire (radicule, tigelle, gemmule) ; (2) sortie de la radicule vers le bas ; (3) levée de la tigelle en crosse à travers la terre ; (4) ouverture des deux cotylédons et déploiement des premières vraies feuilles nervurées.|Planche naturaliste montrant en quatre étapes la coupe d'une graine de haricot et sa germination progressive}}
 
 ### Les 3 clés scientifiques de la germination
 
 Pour réveiller une graine, il faut réunir **trois facteurs simultanément** — pas un de moins :
 
-- **De l'eau** : elle entre par le minuscule *micropyle*, fait gonfler la graine (imbibition) et active les enzymes qui transforment l'amidon en sucres utilisables.
+- **De l'eau** : elle pénètre dans la graine (notamment par le minuscule *micropyle* et à travers le tégument), la fait gonfler (imbibition) et active les enzymes qui transforment l'amidon en sucres utilisables.
 - **De l'oxygène** : la graine respire très intensément pour germer ! Dans une terre compactée ou noyée d'eau, elle s'asphyxie et pourrit.
 - **Une température de sol adaptée** : il faut distinguer le **seuil minimal** (en dessous duquel la graine ne démarre pas ou pourrit) de la **température optimale** (où la levée est rapide et homogène) :
   - **Pois, radis, épinard** : min. **4–5 °C** / opt. **15–18 °C**

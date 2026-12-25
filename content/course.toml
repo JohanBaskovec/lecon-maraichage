@@ -35,8 +35,8 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     log_crop = ""
     steps = [
       "Prélevez deux poignées de terre à 5–15 cm de profondeur (hors cailloux et racines) dans votre jardin ou bac.",
-      "Faites le test tactile (boudin humide entre les paumes) puis versez 1/3 de terre et 2/3 d'eau dans un bocal transparent et secouez 1 minute.",
-      "Observez le sable au fond après 1 min, puis le limon et l'argile 24 h plus tard, et notez votre texture dans votre Profil Potager.",
+      "Faites le test tactile (boudin humide entre les paumes) puis versez 1/3 de terre et 2/3 d'eau dans un bocal transparent et secouez 2 minutes.",
+      "Marquez au feutre le sable au fond après 1 min, le limon après 2 à 6 h, puis l'argile après 24 à 48 h, et notez votre texture dans votre Profil Potager.",
     ]
   [[modules.chapters]]
   slug = "comment-pousse-une-plante"
@@ -133,7 +133,7 @@ summary = "Un petit jeu d'outils bien choisis suffit pour cultiver plusieurs cen
     log_action = "soin"
     log_crop = ""
     steps = [
-      "Rassemblez les outils déjà présents chez vous et vérifiez la longueur de chaque manche (un manche de râteau ou sarcloir doit arriver entre votre épaule et votre oreille).",
+      "Rassemblez les outils déjà présents chez vous et vérifiez la longueur de chaque manche (un manche de râteau ou sarcloir doit arriver entre votre épaule et votre menton).",
       "Repérez les outils réellement utiles sur sol vivant (fourche/grelinette, sarcloir, râteau, transplantoir, cordeau, arrosoir à pomme fine).",
       "Notez l'unique outil prioritaire à acquérir ou emprunter avant le printemps au lieu d'acheter un lot complet inutile.",
     ]

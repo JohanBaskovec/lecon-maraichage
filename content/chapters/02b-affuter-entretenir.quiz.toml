@@ -8,7 +8,7 @@ prompt = "Quel angle de biseau et quel outil privilégier pour affûter la lame 
 options = [
   "Un angle très fin de 10° réalisé rapidement à la meuleuse électrique",
   "Un bord droit à 90° entretenu en va-et-vient avec une lime bâtarde",
-  "Un biseau de 25 à 30° sur les deux faces avec une lime demi-douce",
+  "Un biseau de 25 à 30° sur les deux bords (avant et arrière) avec une lime demi-douce",
   "Un biseau de 45° sur la face avant seulement au papier abrasif fin"
 ]
 correct_index = 2

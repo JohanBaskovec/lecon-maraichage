@@ -90,8 +90,8 @@ function computeCompost(counts) {
       ? `Équilibre parfait (C/N ≈ ${cn}) — recette thermophile (55–65 °C) !`
       : `Bon ratio (C/N ≈ ${cn}) — ajoutez encore un peu de volume`,
     desc: ideal
-      ? "Votre recette atteint l'équilibre Carbone/Azote et la porosité idéaux : assemblée en un vrai tas d'au moins 0,5 à 1 m³ au jardin (ici représenté en miniature par vos seaux), l'activité bactérienne aérobie monte le cœur à 55–65 °C sans mauvaise odeur."
-      : "Le ratio est déjà dans la bonne zone (25–35), mais un compost a besoin de masse critique (au moins 4 seaux dans ce simulateur, et 0,5 à 1 m³ en réel) pour conserver sa chaleur.",
+      ? "Votre recette atteint l'équilibre Carbone/Azote et la porosité idéaux : assemblée en un vrai tas d'au moins 0,8 à 1 m³ au jardin (ici représenté en miniature par vos seaux), l'activité bactérienne aérobie monte le cœur à 55–65 °C sans mauvaise odeur."
+      : "Le ratio est déjà dans la bonne zone (25–35), mais un compost a besoin de masse critique (au moins 4 seaux dans ce simulateur, et 0,8 à 1 m³ en réel) pour conserver sa chaleur.",
     tip: hasBrf
       ? "Gardez une humidité d'éponge essorée et retournez dans 3 semaines : grâce au BRF riche en lignine, prévoyez 6 à 10 mois (ou tamisez les morceaux ligneux) pour un humus forestier très stable."
       : "Gardez une humidité d'éponge essorée et retournez le tas dans 3 semaines : vous obtiendrez un compost mûr en 4 à 6 mois !",
@@ -117,7 +117,7 @@ const COMPOST_PLATES = {
   },
   ideal: {
     file: "atelier-compost-ideal.webp",
-    alt: "Aquarelle d'un composteur équilibré en couches vertes et brunes avec vers de terre et vapeur chaude",
+    alt: "Aquarelle d'un composteur équilibré avec vapeur chaude dans la zone active haute et vers épigés dans la couche mûre refroidie au fond",
     badge: "Phase thermophile active",
   },
 };

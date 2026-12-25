@@ -79,7 +79,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-calendrier-faux-semis.webp",
         title: "Chronologie du faux-semis sur 15 jours pour diviser le désherbage par cinq",
         caption: "Schéma 3.2 — Indispensable avant les semis lents comme la carotte ou le panais : les adventices lèvent avant le légume, puis disparaissent en 2 minutes au sarcloir.",
-        alt: "Planche en 4 étapes aquarelle du faux-semis : Jour 0 lit fin et arrosage, Jours 8 à 12 levée des adventices de surface (0–2 cm), Jour 14 scalpage au sarcloir à 2 cm au stade fil blanc en laissant les graines profondes endormies, Jour 15 semis de carottes avec 80 % d'adventices en moins.",
+        alt: "Planche en 4 étapes aquarelle du faux-semis : Jour 0 lit fin et arrosage, Jours 8 à 12 levée des adventices de surface (0–2 cm), Jour 14 scalpage au sarcloir à 2 cm au stade fil blanc ou cotylédons en laissant les graines profondes endormies, Jour 15 semis de carottes dans un sillon fin de 5 mm avec 80 % d'adventices en moins.",
     },
     DiagramPlate {
         id: "profondeur-semis-echelle",
