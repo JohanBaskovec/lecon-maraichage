@@ -60,6 +60,8 @@ Savoir à quoi sert chaque minéral aide à comprendre ce que vos plantes essaie
 Si une feuille jaunit, cela ne signifie pas forcément que le sol manque de minéraux ! Très souvent, les minéraux sont bien là, mais les racines **ne peuvent pas les absorber** parce que la terre est trop sèche, trop froide, ou au contraire noyée d'eau (asphyxie). Vérifiez toujours l'humidité et l'aération du sol avant d'ajouter quoi que ce soit.
 :::
 
+{{widget:atelier-carences-feuilles|Clinique des feuilles : diagnostiquez 5 carences minérales}}
+
 ## De quoi est faite une graine (et comment elle germe)
 
 Une graine sèche dans son sachet semble complètement endormie : elle est en **quiescence** (une vie ralentie réversible, avec moins de 10 % d'eau), prête à repartir dès qu'elle retrouve eau, air et chaleur. Ce repos simple se distingue de la véritable **dormance physiologique** (que nous verrons au [chapitre 3.2](/cours/faux-semis) sur les graines d'adventices du sol), où des verrous internes empêchent la germination même en présence d'eau tant qu'un signal précis (lumière, froid hivernal…) n'a pas levé le blocage.

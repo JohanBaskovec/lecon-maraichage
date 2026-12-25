@@ -36,6 +36,8 @@ Si vous enfouissez dans la terre un matériau très riche en carbone (paille, co
 **Règle d'or avant toute pose** : **arrosez toujours généreusement la terre nue AVANT d'étaler le paillis** sur un sol sec ! Poser 8 cm de paille sur une terre déjà sèche enferme la sécheresse dessous et empêche même les petites pluies d'atteindre les racines.
 :::
 
+{{widget:atelier-paillis-cn|Bar à paillis : choisissez le bon manteau selon la saison & la culture}}
+
 ## La science de l'arrosage : profond et espacé plutôt que quotidien
 
 Beaucoup de débutants arrosent « un petit coup de 2 minutes tous les soirs ». C'est paradoxalement le meilleur moyen d'obtenir des plantes fragiles et assoiffées ! Pourquoi ?

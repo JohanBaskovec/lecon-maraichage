@@ -2073,3 +2073,88 @@ fn sync_preserves_all_mastered_questions_without_truncation() {
         "All mastered questions must sync without being truncated at 128"
     );
 }
+
+#[tokio::test]
+async fn early_chapters_load_multiple_interactive_workshops() {
+    let app = test_app();
+
+    let home = body_text(
+        app.clone()
+            .oneshot(Request::get("/").body(Body::empty()).unwrap())
+            .await
+            .unwrap(),
+    )
+    .await;
+    assert!(home.contains("2 ateliers interactifs"));
+
+    let extra_widgets: &[(&str, &str, &str)] = &[
+        ("le-sol-vivant", "atelier-cah-ph", "widget-cah-ph.js"),
+        (
+            "comment-pousse-une-plante",
+            "atelier-carences-feuilles",
+            "widget-carences-feuilles.js",
+        ),
+        (
+            "observer-son-terrain",
+            "atelier-microclimats",
+            "widget-microclimats.js",
+        ),
+        (
+            "les-six-outils-manuels",
+            "atelier-budget-outils",
+            "widget-budget-outils.js",
+        ),
+        (
+            "tracer-une-planche",
+            "atelier-occultation",
+            "widget-occultation.js",
+        ),
+        (
+            "lire-un-sachet-et-semer",
+            "atelier-profondeur-semis",
+            "widget-profondeur-semis.js",
+        ),
+        (
+            "semis-en-godets",
+            "atelier-profondeur-repiquage",
+            "widget-profondeur-repiquage.js",
+        ),
+        (
+            "grandes-familles-legumes",
+            "atelier-tri-familles",
+            "widget-tri-familles.js",
+        ),
+        (
+            "plan-potager-associations-vivaces",
+            "atelier-bacs-profondeur",
+            "widget-bacs-profondeur.js",
+        ),
+        (
+            "pailler-et-arroser",
+            "atelier-paillis-cn",
+            "widget-paillis-cn.js",
+        ),
+    ];
+
+    for (slug, widget_id, script_file) in extra_widgets {
+        let res = app
+            .clone()
+            .oneshot(
+                Request::get(format!("/cours/{slug}"))
+                    .body(Body::empty())
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
+        assert_eq!(res.status(), StatusCode::OK);
+        let html = body_text(res).await;
+        assert!(
+            html.contains(&format!("data-widget=\"{widget_id}\"")),
+            "Missing widget {widget_id} in /cours/{slug}"
+        );
+        assert!(
+            html.contains(&format!("/static/js/{script_file}?v=")),
+            "Missing script {script_file} in /cours/{slug}"
+        );
+    }
+}

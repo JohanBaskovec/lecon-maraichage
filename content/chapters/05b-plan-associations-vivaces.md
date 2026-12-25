@@ -58,6 +58,8 @@ Un bac ou un pot chauffe par les parois et n'a pas accès aux réserves profonde
 
 {{figure:potager-bacs-petit-espace.webp|Planche 2 — Maraîchage sur petite surface : à gauche, un carré potager en bois non traité associant tomates cerises, laitues, blettes colorées et radis ; à droite, quatre pots en terre cuite dédiés aux aromatiques (persil, ciboulette, basilic et thym).|Illustration aquarelle d'un carré potager en bois et de pots en terre cuite d'aromatiques}}
 
+{{widget:atelier-bacs-profondeur|Architecte de bac & carré potager : profondeur, volume & poids}}
+
 ## Dompter les vivaces coriaces (chiendent, liseron, rumex)
 
 L'occultation au carton et à la paille ([Chapitre 3.1](/cours/tracer-une-planche)) vient facilement à bout d'une pelouse classique et des herbes annuelles. En revanche, si vous reprenez une friche envahie d'**adventices vivaces** dotées d'organes de réserve souterrains, un simple carton de 6 semaines ne suffit pas — et passer un motoculteur serait une catastrophe !

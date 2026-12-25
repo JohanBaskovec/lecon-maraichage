@@ -216,7 +216,7 @@
                 <p>{{ ch.subtitle }}</p>
                 <div class="chapter-footer">
                   <span class="chapter-tags">
-                    {% if !ch.exercises.is_empty() %}Atelier interactif{% endif %}
+                    {% if ch.exercises.len() == 1 %}Atelier interactif{% else if ch.exercises.len() > 1 %}{{ ch.exercises.len() }} ateliers interactifs{% endif %}
                     {% if !ch.exercises.is_empty() && ch.has_quiz %} • {% endif %}
                     {% if ch.has_quiz %}Contrôle ({{ ch.quiz_question_count }} questions){% endif %}
                   </span>

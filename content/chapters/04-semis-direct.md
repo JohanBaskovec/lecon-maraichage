@@ -79,6 +79,8 @@ Voici un aide-mémoire prêt à l'emploi pour organiser vos premiers semis direc
 
 *Besoin d'un mémo visuel des 3 façons de semer (en sillon, en poquet, à la volée), du plombage et de l'éclaircissage ? Retrouvez la planche complète sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes).*
 
+{{widget:atelier-profondeur-semis|Calibreur tactile de semis : profondeur, plombage & rangs sur 80 cm}}
+
 ## Atelier interactif : décryptez le sachet et semez sans erreur
 
 Mettez vos connaissances en pratique sur 4 sachets de légumes incontournables (Radis, Carotte, Haricot nain et Courge) : choisissez le bon mois, la bonne profondeur et le bon espacement pour réussir les 4 missions !

@@ -79,6 +79,8 @@ Au fil des chapitres suivants, trois petits outils complémentaires viendront na
 - **Le croc ou la griffe** (3 ou 4 dents recourbées) : pratique pour incorporer superficiellement le compost en surface ou décompacter une croûte fine.
 - **Le sécateur** : utile pour tailler les feuilles malades, récolter proprement les courgettes et couper les tiges d'engrais verts.
 
+{{widget:atelier-budget-outils|Composez votre panoplie d'outils Jour 1 (budget 180 €)}}
+
 ## Préserver vos outils pour plusieurs décennies
 
 Un bon outil en acier forgé et bois de frêne peut traverser **plusieurs décennies** à condition de ne jamais le ranger couvert de terre humide. Le prochain chapitre (**2.2 — Affûter & entretenir ses outils**) vous montre en détail la chimie de la rouille, la bonne méthode d'affûtage à la lime et le soin annuel des manches en frêne.

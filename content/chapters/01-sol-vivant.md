@@ -98,6 +98,8 @@ Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 �
 - **Les bandelettes ou kits colorimétriques (~5 €)** : disponibles en jardinerie ou pharmacie, ils permettent de mesurer un mélange de terre et d'eau de pluie (ou déminéralisée) à 0,5 unité près.
 - **L'analyse en laboratoire (indispensable en ville)** : si vous jardinez en zone urbaine, périurbaine ou sur un ancien terrain remblayé, une analyse dédiée vaut largement son coût pour vérifier l'absence de **métaux lourds** — des éléments métalliques toxiques issus d'anciennes pollutions humaines (plomb d'anciennes peintures ou essences, cadmium, arsenic, mercure) qui peuvent s'accumuler dans le sol et passer dans les légumes-racines et légumes-feuilles (voir le protocole complet de précaution au [chapitre 12.3](/cours/rehabiliter-sols-difficiles)).
 
+{{widget:atelier-cah-ph|Laboratoire du Complexe Argilo-Humique (CAH) & du pH}}
+
 ## Les ingénieurs souterrains : vers de terre et mycorhizes
 
 Comment la matière organique posée en surface (paille, feuilles mortes, compost) descend-elle nourrir le complexe argilo-humique ? Grâce à deux équipes d'alliés infatigables :

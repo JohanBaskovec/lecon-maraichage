@@ -85,6 +85,8 @@ Le jour de la mise en terre arrive enfin ! Un plant bien repiqué reprend en 48 
 Contrairement à la laitue (dont le collet ne doit **jamais** être enterré sous peine de pourrir), la **tomate** sait fabriquer de nouvelles racines (dites **racines adventives**) tout le long de sa tige poilue ! Même si un de vos premiers plants a un peu filé derrière la fenêtre, vous pouvez le sauver au moment de la plantation en couchant sa tige à l'horizontale dans un sillon et en ne laissant dépasser que le bouquet de feuilles du haut !
 :::
 
+{{widget:atelier-profondeur-repiquage|Atelier repiquage : à quelle hauteur enterrer la tige ?}}
+
 ## Atelier interactif : réussissez vos plants de tomates en godets
 
 Prenez les commandes de votre mini-pépinière sur **6 semaines** : réglez la **température après levée**, la **lumière**, la **méthode d'arrosage** et l'**endurcissage** pour obtenir un plant trapu, vert profond et prêt pour le jardin — sans filage, sans fonte des semis et sans coup de soleil !

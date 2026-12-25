@@ -163,7 +163,7 @@ pub fn now_iso() -> String {
         .unwrap_or_else(|_| "2026-01-01T00:00:00Z".into())
 }
 
-const MAX_SYNC_ITEMS: usize = 128;
+const MAX_SYNC_ITEMS: usize = 256;
 const MAX_SYNC_MASTERED_QUESTIONS: usize = 512;
 const MAX_DETAILS_JSON_BYTES: usize = 512;
 const MAX_QUIZ_ATTEMPTS_PER_CHAPTER: i64 = 100;

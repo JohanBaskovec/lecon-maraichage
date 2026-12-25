@@ -22,6 +22,11 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     title = "Simulateur du test du bocal"
     script = "widget-bocal.js"
 
+    [[modules.chapters.exercises]]
+    id = "atelier-cah-ph"
+    title = "Laboratoire du Complexe Argilo-Humique (CAH) & du pH"
+    script = "widget-cah-ph.js"
+
 
     [modules.chapters.mission]
     title = "Réaliser le test du bocal et du boudin sur votre terre"
@@ -48,6 +53,11 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     title = "Simulateur de germination et croissance"
     script = "widget-plante.js"
 
+    [[modules.chapters.exercises]]
+    id = "atelier-carences-feuilles"
+    title = "Clinique des feuilles : diagnostiquez 5 carences minérales"
+    script = "widget-carences-feuilles.js"
+
 
     [modules.chapters.mission]
     title = "Disséquer une graine de haricot trempée à l'œil nu"
@@ -73,6 +83,11 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     id = "boussole-terrain"
     title = "Simulateur d'ensoleillement et d'ombres"
     script = "widget-boussole.js"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-microclimats"
+    title = "Placement tactique : gel, vent, chaleur et zones sur votre terrain"
+    script = "widget-microclimats.js"
 
 
     [modules.chapters.mission]
@@ -105,6 +120,11 @@ summary = "Un petit jeu d'outils bien choisis suffit pour cultiver plusieurs cen
     id = "outils-gestes"
     title = "Atelier : quel outil pour ce geste ?"
     script = "widget-outils.js"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-budget-outils"
+    title = "Composez votre panoplie d'outils Jour 1 (budget 180 €)"
+    script = "widget-budget-outils.js"
 
 
     [modules.chapters.mission]
@@ -164,6 +184,11 @@ summary = "Dessiner des planches de 75 à 80 cm de large qu'on ne piétine plus 
     title = "Mélangeur scientifique de compost (C/N)"
     script = "widget-compost.js"
 
+    [[modules.chapters.exercises]]
+    id = "atelier-occultation"
+    title = "Simulateur d'occultation : transformer une pelouse sans motoculteur"
+    script = "widget-occultation.js"
+
 
     [modules.chapters.mission]
     title = "Piqueter votre première planche permanente de 80 cm"
@@ -222,6 +247,11 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
     title = "Atelier : décrypter un sachet et semer juste"
     script = "widget-sachet.js"
 
+    [[modules.chapters.exercises]]
+    id = "atelier-profondeur-semis"
+    title = "Calibreur tactile de semis : profondeur, plombage & rangs sur 80 cm"
+    script = "widget-profondeur-semis.js"
+
 
     [modules.chapters.mission]
     title = "Décrypter un sachet et réussir une ligne de radis calibrée"
@@ -247,6 +277,11 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
     id = "atelier-godets"
     title = "Simulateur pépinière : élever un plant trapu en godets"
     script = "widget-godets.js"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-profondeur-repiquage"
+    title = "Atelier repiquage : à quelle hauteur enterrer la tige ?"
+    script = "widget-profondeur-repiquage.js"
 
 
     [modules.chapters.mission]
@@ -280,6 +315,11 @@ summary = "Éviter d'épuiser la terre grâce aux grandes familles et aux engrai
     title = "Simulateur de rotation sur 4 planches et 4 ans"
     script = "widget-rotation.js"
 
+    [[modules.chapters.exercises]]
+    id = "atelier-tri-familles"
+    title = "Jeu de tri express : classez 12 légumes dans leur famille botanique"
+    script = "widget-tri-familles.js"
+
 
     [modules.chapters.mission]
     title = "Classer vos légumes préférés en 4 groupes de rotation"
@@ -305,6 +345,11 @@ summary = "Éviter d'épuiser la terre grâce aux grandes familles et aux engrai
     id = "plan-potager"
     title = "Atelier : dessiner son plan de potager par strates"
     script = "widget-plan-potager.js"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-bacs-profondeur"
+    title = "Architecte de bac & carré potager : profondeur, volume & poids"
+    script = "widget-bacs-profondeur.js"
 
 
     [modules.chapters.mission]
@@ -337,6 +382,11 @@ summary = "Garder l'humidité dans le sol, protéger la terre du soleil brûlant
     id = "simulateur-arrosage"
     title = "Simulateur d'été : paillage et arrosage sur 7 jours"
     script = "widget-arrosage.js"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-paillis-cn"
+    title = "Bar à paillis : choisissez le bon manteau selon la saison & la culture"
+    script = "widget-paillis-cn.js"
 
 
     [modules.chapters.mission]

@@ -29,6 +29,8 @@ En maraîchage biologique, connaître les familles sert à trois choses concrèt
 Vous rencontrerez aussi deux petites familles très faciles à glisser partout en bouche-trou : les **Astéracées** (laitue, chicorée, scarole, artichaut — cycle très court, peu sensibles aux rotations) et les **Caprifoliacées** *(ex-Valérianacées)* pour la mâche d'hiver. Quant au maïs doux, c'est une **Poacée** (graminée), précieuse pour apporter du carbone au sol.
 :::
 
+{{widget:atelier-tri-familles|Jeu de tri express : classez 12 légumes dans leur famille botanique}}
+
 ## La règle d'or de la rotation sur 4 ans
 
 Comment organiser concrètement ses planches sans devenir comptable ? La méthode la plus simple — éprouvée depuis des siècles par les maraîchers — consiste à regrouper vos légumes en **4 grands groupes** qui tournent chaque année d'une planche à la suivante :

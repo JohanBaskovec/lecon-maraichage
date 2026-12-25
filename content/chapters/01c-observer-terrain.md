@@ -62,3 +62,5 @@ Choisissez une journée ensoleillée cette semaine et jetez un œil à votre ter
 - Quelles zones ont 3 à 5 h de soleil ? → Idéal pour les salades, épinards et herbes aromatiques.
 - D'où vient le vent principal et où l'eau de pluie forme-t-elle des flaques après une grosse averse ?
 :::
+
+{{widget:atelier-microclimats|Placement tactique : gel, vent, chaleur et zones sur votre terrain}}

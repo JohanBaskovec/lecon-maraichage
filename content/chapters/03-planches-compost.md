@@ -39,6 +39,8 @@ Le principe scientifique est imparable : **privée de lumière, la pelouse ne pe
 
 {{figure:occultation-carton-paille.webp|Planche 3 — Vue en couches de l'occultation biodégradable (de droite à gauche) : herbe tondue ras, cartons bruns bien mouillés qui se chevauchent sans jour, couche sombre de compost mûr puis épaisse couverture de paille dorée.|Illustration aquarelle en couches étagées d'une occultation sur pelouse avec carton brun, compost et paille}}
 
+{{widget:atelier-occultation|Simulateur d'occultation : transformer une pelouse sans motoculteur}}
+
 ## La science du compost : l'équilibre Carbone / Azote (C/N)
 
 Pour nourrir vos planches permanentes sans engrais industriels, le **compost mûr** est votre or noir. Mais pourquoi certains tas de compost sentent-ils mauvais alors que d'autres restent secs et intacts pendant deux ans ? Tout se résume à un chiffre biologique simple : le **rapport Carbone / Azote (C/N)**.
