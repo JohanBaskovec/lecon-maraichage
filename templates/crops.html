@@ -28,6 +28,55 @@
       </p>
     </div>
 
+    <section class="companion-matrix-card" id="companion-matrix" aria-labelledby="companion-matrix-title">
+      <div class="companion-matrix-head">
+        <div>
+          <p class="climate-kicker">Associations raisonnées • Science vs folklore</p>
+          <h2 id="companion-matrix-title">Matrice interactive d'associations de cultures</h2>
+          <p class="companion-matrix-sub">
+            Choisissez 2 ou 3 légumes parmi les {{ crops.len() }} fiches pour vérifier leurs synergies réelles (strates, cycle, azote, odeurs) et éviter les incompatibilités de famille ou de compétition.
+          </p>
+        </div>
+        <div class="choice-pills companion-presets" role="group" aria-label="Exemples d'associations célèbres">
+          <button type="button" class="pill-btn" data-comp-preset="carotte,poireau,radis">Carotte + Poireau + Radis</button>
+          <button type="button" class="pill-btn" data-comp-preset="mais-doux,haricot-vert,courge-potimarron">Trois Sœurs (Maïs · Haricot · Courge)</button>
+          <button type="button" class="pill-btn" data-comp-preset="tomate,basilic-annuelles,laitue">Tomate + Basilic + Laitue</button>
+          <button type="button" class="pill-btn" data-comp-preset="tomate,pomme-de-terre,">Piège : Tomate + Pomme de terre</button>
+          <button type="button" class="pill-btn" data-comp-preset="haricot-vert,oignon,fenouil">Piège : Haricot + Oignon + Fenouil</button>
+        </div>
+      </div>
+
+      <div class="companion-selects">
+        <label class="lab-field">
+          <span>Légume 1</span>
+          <select id="comp-select-1" class="season-select">
+            {% for c in crops %}
+            <option value="{{ c.slug }}" {% if c.slug == "carotte" %}selected{% endif %}>{{ c.name }} ({{ c.family }})</option>
+            {% endfor %}
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Légume 2</span>
+          <select id="comp-select-2" class="season-select">
+            {% for c in crops %}
+            <option value="{{ c.slug }}" {% if c.slug == "poireau" %}selected{% endif %}>{{ c.name }} ({{ c.family }})</option>
+            {% endfor %}
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Légume 3 (optionnel)</span>
+          <select id="comp-select-3" class="season-select">
+            <option value="">— Aucun (comparer 2 légumes) —</option>
+            {% for c in crops %}
+            <option value="{{ c.slug }}" {% if c.slug == "radis" %}selected{% endif %}>{{ c.name }} ({{ c.family }})</option>
+            {% endfor %}
+          </select>
+        </label>
+      </div>
+
+      <div class="companion-output" id="companion-output" aria-live="polite"></div>
+    </section>
+
     <div class="crops-toolbar">
       <label class="glossary-search-wrap">
         <span class="sr-only">Rechercher un légume ou une famille</span>

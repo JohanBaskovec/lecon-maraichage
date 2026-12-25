@@ -1457,12 +1457,70 @@ function initStarterPaths() {
   } catch {}
 }
 
+function initNavDropdowns() {
+  const dropdowns = Array.from(document.querySelectorAll(".nav-dropdown"));
+  if (!dropdowns.length) return;
+
+  dropdowns.forEach((dd) => {
+    dd.addEventListener("toggle", () => {
+      if (dd.open) {
+        dropdowns.forEach((other) => {
+          if (other !== dd && other.open) other.open = false;
+        });
+      }
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    dropdowns.forEach((dd) => {
+      if (dd.open && !dd.contains(e.target)) {
+        dd.open = false;
+      }
+    });
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      dropdowns.forEach((dd) => {
+        if (dd.open) dd.open = false;
+      });
+    }
+  });
+}
+
+function initHomeCycleFilter() {
+  const btns = Array.from(document.querySelectorAll("[data-cycle-filter]"));
+  const blocks = Array.from(document.querySelectorAll(".module-block[data-cycle]"));
+  const banners = Array.from(document.querySelectorAll("[data-cycle-banner]"));
+  if (!btns.length || !blocks.length) return;
+
+  const apply = (cycle) => {
+    btns.forEach((b) => {
+      const active = b.dataset.cycleFilter === cycle;
+      b.classList.toggle("is-active", active);
+      b.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+    blocks.forEach((el) => {
+      el.hidden = cycle !== "all" && el.dataset.cycle !== cycle;
+    });
+    banners.forEach((el) => {
+      el.hidden = cycle !== "all" && el.dataset.cycleBanner !== cycle;
+    });
+  };
+
+  btns.forEach((btn) => {
+    btn.addEventListener("click", () => apply(btn.dataset.cycleFilter || "all"));
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   if (window.__maraichageBooted) return;
   window.__maraichageBooted = true;
 
   initMobileHeader();
+  initNavDropdowns();
   initStarterPaths();
+  initHomeCycleFilter();
   initPrintButton();
   initLogoutButtons();
   initHomeProgress();

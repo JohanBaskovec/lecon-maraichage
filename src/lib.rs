@@ -208,6 +208,8 @@ pub fn build_router(state: AppState) -> Router {
         .route("/premiers-gestes", get(routes::pages::premiers_gestes))
         .route("/defi", get(routes::pages::challenge))
         .route("/examen", get(routes::pages::exam))
+        .route("/ateliers", get(routes::pages::ateliers))
+        .route("/ressources", get(routes::pages::ressources))
         .route("/carnet", get(routes::pages::dashboard))
         .route("/compte", get(routes::pages::auth_page))
         // SEO, search index & PWA

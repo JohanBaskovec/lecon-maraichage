@@ -56,12 +56,36 @@
 
       <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
         <a href="/" {% if active_nav == "accueil" %}aria-current="page"{% endif %}>Programme</a>
-        <a href="/ce-mois" {% if active_nav == "agenda" %}aria-current="page"{% endif %}>Ce mois</a>
-        <a href="/legumes" {% if active_nav == "legumes" %}aria-current="page"{% endif %}>Légumes</a>
-        <a href="/diagnostic" {% if active_nav == "diagnostic" %}aria-current="page"{% endif %}>Diagnostic</a>
-        <a href="/bases-sciences" {% if active_nav == "sciences" %}aria-current="page"{% endif %}>Sciences</a>
-        <a href="/glossaire" {% if active_nav == "glossaire" %}aria-current="page"{% endif %}>Glossaire</a>
-        <a href="/fiches" {% if active_nav == "fiches" %}aria-current="page"{% endif %}>Fiches</a>
+
+        <details class="nav-dropdown {% if active_nav == "agenda" || active_nav == "legumes" || active_nav == "diagnostic" || active_nav == "gestes" %}is-active-group{% endif %}">
+          <summary>Terrain</summary>
+          <div class="nav-dropdown-menu">
+            <a href="/ce-mois" {% if active_nav == "agenda" %}aria-current="page"{% endif %}>Ce mois-ci au potager</a>
+            <a href="/legumes" {% if active_nav == "legumes" %}aria-current="page"{% endif %}>Répertoire des 48 légumes</a>
+            <a href="/diagnostic" {% if active_nav == "diagnostic" %}aria-current="page"{% endif %}>SOS Diagnostic terrain</a>
+            <a href="/premiers-gestes" {% if active_nav == "gestes" %}aria-current="page"{% endif %}>Premiers gestes &amp; Jour 1</a>
+          </div>
+        </details>
+
+        <details class="nav-dropdown {% if active_nav == "ateliers" || active_nav == "defi" || active_nav == "examen" || active_nav == "fiches" %}is-active-group{% endif %}">
+          <summary>Pratique</summary>
+          <div class="nav-dropdown-menu">
+            <a href="/ateliers" {% if active_nav == "ateliers" %}aria-current="page"{% endif %}>68 ateliers &amp; calculateurs</a>
+            <a href="/defi" {% if active_nav == "defi" %}aria-current="page"{% endif %}>Simulateur « Défi 12 mois »</a>
+            <a href="/examen" {% if active_nav == "examen" %}aria-current="page"{% endif %}>Grand Examen Final</a>
+            <a href="/fiches" {% if active_nav == "fiches" %}aria-current="page"{% endif %}>12 fiches mémo A4</a>
+          </div>
+        </details>
+
+        <details class="nav-dropdown {% if active_nav == "sciences" || active_nav == "glossaire" || active_nav == "ressources" %}is-active-group{% endif %}">
+          <summary>Savoirs</summary>
+          <div class="nav-dropdown-menu">
+            <a href="/bases-sciences" {% if active_nav == "sciences" %}aria-current="page"{% endif %}>Bases de physique-chimie</a>
+            <a href="/glossaire" {% if active_nav == "glossaire" %}aria-current="page"{% endif %}>Glossaire scientifique</a>
+            <a href="/ressources" {% if active_nav == "ressources" %}aria-current="page"{% endif %}>Bibliographie &amp; ressources</a>
+          </div>
+        </details>
+
         <a href="/carnet" {% if active_nav == "carnet" %}aria-current="page"{% endif %}>Carnet</a>
         <button type="button" class="nav-search-btn" id="open-search-btn" aria-label="Rechercher dans tout le cours (Ctrl+K)" title="Rechercher (Ctrl+K)">
           <span aria-hidden="true">⌕</span>
@@ -101,12 +125,14 @@
       <div class="footer-links">
         <a href="/">Programme complet</a>
         <a href="/premiers-gestes">Premiers gestes &amp; Jour 1</a>
+        <a href="/ateliers">68 ateliers &amp; calculateurs</a>
         <a href="/bases-sciences">Bases physique-chimie</a>
         <a href="/ce-mois">Ce mois-ci au potager</a>
         <a href="/legumes">Répertoire des légumes</a>
         <a href="/diagnostic">SOS Diagnostic terrain</a>
         <a href="/glossaire">Glossaire scientifique</a>
         <a href="/fiches">Fiches imprimables</a>
+        <a href="/ressources">Bibliographie &amp; sources</a>
         <a href="/defi">Défi 12 mois</a>
         <a href="/examen">Examen final</a>
         <a href="/carnet">Carnet de bord</a>

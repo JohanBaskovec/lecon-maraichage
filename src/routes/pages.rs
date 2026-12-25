@@ -32,6 +32,7 @@ pub struct AssetLinks {
     pub page_carnet_js: String,
     pub page_challenge_js: String,
     pub page_examen_js: String,
+    pub page_ateliers_js: String,
     pub hero_img: String,
     pub import_map_json: &'static str,
 }
@@ -51,6 +52,7 @@ impl AssetLinks {
             page_carnet_js: asset_url("js/page-carnet.js"),
             page_challenge_js: asset_url("js/page-challenge.js"),
             page_examen_js: asset_url("js/page-examen.js"),
+            page_ateliers_js: asset_url("js/page-ateliers.js"),
             hero_img: asset_url("img/hero-potager.webp"),
             import_map_json: import_map_json(),
         }
@@ -342,6 +344,49 @@ struct ExamTemplate<'a> {
     user: Option<User>,
     revision_bank_json: &'a str,
     user_display_name_json: String,
+}
+
+struct AtelierDirItem {
+    id: String,
+    title: String,
+    chapter_slug: String,
+    chapter_number: String,
+    chapter_title: String,
+    module_number: usize,
+    module_title: String,
+    theme_key: &'static str,
+    theme_label: &'static str,
+    is_done: bool,
+}
+
+#[derive(Template)]
+#[template(path = "ateliers.html")]
+struct AteliersTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
+    items: Vec<AtelierDirItem>,
+    done_count: usize,
+    done_pct: usize,
+    completed_exercises_json: String,
+}
+
+#[derive(Template)]
+#[template(path = "ressources.html")]
+struct RessourcesTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
 }
 
 #[derive(Template)]
@@ -923,6 +968,97 @@ pub async fn exam(State(state): State<AppState>, jar: CookieJar) -> Response {
     })
 }
 
+fn atelier_theme_for_module(module_number: usize) -> (&'static str, &'static str) {
+    match module_number {
+        1 | 3 | 12 | 19 => ("sol", "Sol, Compost & Chimie"),
+        4 | 9 | 15 | 18 => ("semis", "Semis, Plants & Greffage"),
+        6 | 10 | 14 | 17 => ("eau", "Eau, Climat & Abris"),
+        2 | 5 | 7 | 8 => ("plan", "Outils, Plan & Santé"),
+        _ => ("pro", "Micro-ferme & Conserves"),
+    }
+}
+
+pub async fn ateliers(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let progress = match &user {
+        Some(u) => state
+            .db
+            .get_user_progress_async(u.id)
+            .await
+            .unwrap_or_default(),
+        None => UserProgress::default(),
+    };
+    let done_set: HashSet<&str> = progress
+        .completed_exercises
+        .iter()
+        .map(String::as_str)
+        .collect();
+
+    let mut items = Vec::new();
+    for m in &state.catalog.modules {
+        let (theme_key, theme_label) = atelier_theme_for_module(m.number);
+        for ch in &m.chapters {
+            if !ch.published {
+                continue;
+            }
+            for ex in &ch.exercises {
+                items.push(AtelierDirItem {
+                    id: ex.id.clone(),
+                    title: ex.title.clone(),
+                    chapter_slug: ch.slug.clone(),
+                    chapter_number: ch.number.clone(),
+                    chapter_title: ch.title.clone(),
+                    module_number: m.number,
+                    module_title: m.title.clone(),
+                    theme_key,
+                    theme_label,
+                    is_done: done_set.contains(ex.id.as_str()),
+                });
+            }
+        }
+    }
+
+    let done_count = items.iter().filter(|i| i.is_done).count();
+    let done_pct = if items.is_empty() {
+        0
+    } else {
+        (done_count * 100) / items.len()
+    };
+    let completed_exercises_json =
+        serde_json::to_string(&progress.completed_exercises).unwrap_or_else(|_| "[]".into());
+    let canonical_url = abs_url(&state.config.site_origin, "/ateliers");
+
+    render_template(AteliersTemplate {
+        page_title: "Tous les ateliers & calculateurs interactifs — L'Atelier du Sol Vivant",
+        meta_description: "Index complet et filtrable des 68 ateliers pratiques, simulateurs et calculateurs agronomiques du cours de maraîchage biologique manuel.",
+        canonical_url,
+        og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "ateliers",
+        user,
+        items,
+        done_count,
+        done_pct,
+        completed_exercises_json,
+    })
+}
+
+pub async fn ressources(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let canonical_url = abs_url(&state.config.site_origin, "/ressources");
+    render_template(RessourcesTemplate {
+        page_title: "Bibliographie, sources scientifiques & réseaux terrain — L'Atelier du Sol Vivant",
+        meta_description: "Ouvrages fondateurs (Coleman, Fortier, Dowding, Leclerc, Soltner), instituts de recherche (INRAE, ITAB, FiBL, GRAB) et réseaux terrain (RENETA, MSV, Atelier Paysan).",
+        canonical_url,
+        og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "ressources",
+        user,
+    })
+}
+
 pub async fn robots_txt(State(state): State<AppState>) -> Response {
     let body = format!(
         "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /compte\nSitemap: {}/sitemap.xml\n",
@@ -949,12 +1085,14 @@ pub async fn sitemap_xml(State(state): State<AppState>) -> Response {
     for (path, priority) in [
         ("/", "1.0"),
         ("/premiers-gestes", "0.9"),
+        ("/ateliers", "0.9"),
         ("/ce-mois", "0.9"),
         ("/legumes", "0.9"),
         ("/diagnostic", "0.9"),
         ("/bases-sciences", "0.85"),
         ("/glossaire", "0.8"),
         ("/fiches", "0.8"),
+        ("/ressources", "0.75"),
         ("/defi", "0.8"),
         ("/examen", "0.85"),
     ] {

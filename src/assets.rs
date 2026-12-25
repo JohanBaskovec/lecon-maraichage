@@ -432,6 +432,8 @@ pub async fn serve_sw() -> Response {
         "/premiers-gestes".into(),
         "/defi".into(),
         "/examen".into(),
+        "/ateliers".into(),
+        "/ressources".into(),
         "/search-index.json".into(),
         asset_url("css/fonts.css"),
         asset_url("css/style.css"),

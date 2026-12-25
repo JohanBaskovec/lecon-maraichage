@@ -2172,3 +2172,82 @@ async fn early_chapters_load_multiple_interactive_workshops() {
         );
     }
 }
+
+#[tokio::test]
+async fn new_directory_pages_cycles_nav_and_companion_matrix() {
+    let app = test_app();
+
+    // Home page: 3-cycle structure + grouped dropdown nav links
+    let home = body_text(
+        app.clone()
+            .oneshot(Request::get("/").body(Body::empty()).unwrap())
+            .await
+            .unwrap(),
+    )
+    .await;
+    assert!(home.contains("data-cycle-filter=\"1\""));
+    assert!(home.contains("data-cycle-filter=\"2\""));
+    assert!(home.contains("data-cycle-filter=\"3\""));
+    assert!(home.contains("class=\"nav-dropdown"));
+    assert!(home.contains("href=\"/ateliers\""));
+    assert!(home.contains("href=\"/ressources\""));
+
+    // /ateliers directory lists all 68 interactive workshops with jump links
+    let ateliers_res = app
+        .clone()
+        .oneshot(Request::get("/ateliers").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(ateliers_res.status(), StatusCode::OK);
+    let ateliers_html = body_text(ateliers_res).await;
+    assert!(ateliers_html.contains("Les 68 ateliers"));
+    assert!(ateliers_html.contains("data-exercise-id=\"test-bocal\""));
+    assert!(ateliers_html.contains("data-exercise-id=\"atelier-cah-ph\""));
+    assert!(ateliers_html.contains("data-exercise-id=\"atelier-mecanisation\""));
+    assert!(ateliers_html.contains("/static/js/page-ateliers.js?v="));
+
+    // /ressources bibliography & field networks page
+    let res_page = app
+        .clone()
+        .oneshot(Request::get("/ressources").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res_page.status(), StatusCode::OK);
+    let res_html = body_text(res_page).await;
+    assert!(res_html.contains("Bibliographie &amp; ressources de référence"));
+    assert!(res_html.contains("Eliot Coleman"));
+    assert!(res_html.contains("INRAE"));
+    assert!(res_html.contains("RENETA"));
+
+    // /legumes includes the interactive companion planting matrix
+    let crops_html = body_text(
+        app.clone()
+            .oneshot(Request::get("/legumes").body(Body::empty()).unwrap())
+            .await
+            .unwrap(),
+    )
+    .await;
+    assert!(crops_html.contains("id=\"companion-matrix\""));
+    assert!(crops_html.contains("id=\"comp-select-1\""));
+    assert!(crops_html.contains("data-comp-preset=\"mais-doux,haricot-vert,courge-potimarron\""));
+
+    // Sitemap & Service Worker include /ateliers and /ressources
+    let sitemap = body_text(
+        app.clone()
+            .oneshot(Request::get("/sitemap.xml").body(Body::empty()).unwrap())
+            .await
+            .unwrap(),
+    )
+    .await;
+    assert!(sitemap.contains("/ateliers</loc>"));
+    assert!(sitemap.contains("/ressources</loc>"));
+
+    let sw = body_text(
+        app.oneshot(Request::get("/sw.js").body(Body::empty()).unwrap())
+            .await
+            .unwrap(),
+    )
+    .await;
+    assert!(sw.contains("\"/ateliers\""));
+    assert!(sw.contains("\"/ressources\""));
+}

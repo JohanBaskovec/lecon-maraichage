@@ -154,6 +154,11 @@
         <h3>Défi « 12 mois »</h3>
         <p>Pilotez 4 planches de janvier à décembre : sol, eau, biodiversité et récoltes face aux aléas.</p>
       </a>
+      <a class="toolbox-card" href="/ateliers">
+        <span class="toolbox-badge">68 outils</span>
+        <h3>Ateliers &amp; calculateurs</h3>
+        <p>Index filtrable de tous les simulateurs, laboratoires visuels et calculateurs du cours.</p>
+      </a>
       <a class="toolbox-card" href="/carnet">
         <span class="toolbox-badge">Plan 4 ans</span>
         <h3>Carnet &amp; journal</h3>
@@ -170,7 +175,7 @@
         <p class="eyebrow">Le parcours complet</p>
         <h2>Programme en {{ modules.len() }} modules</h2>
         <p class="section-desc">
-          {% if published_count == total_chapters_count %}{{ published_count }} chapitres complets{% else %}{{ published_count }} chapitres complets publiés sur {{ total_chapters_count }}{% endif %} — avec planches naturalistes, schémas scientifiques, ateliers interactifs et contrôles de connaissances.
+          {% if published_count == total_chapters_count %}{{ published_count }} chapitres complets{% else %}{{ published_count }} chapitres complets publiés sur {{ total_chapters_count }}{% endif %} — organisés en 3 cycles progressifs avec planches naturalistes, schémas scientifiques, ateliers interactifs et contrôles de connaissances.
         </p>
       </div>
       <div class="progress-pill-box" id="home-progress-summary" data-published-count="{{ published_count }}">
@@ -182,9 +187,41 @@
       </div>
     </header>
 
+    <div class="cycle-filter-bar" role="group" aria-label="Filtrer le programme par cycle">
+      <button type="button" class="pill-btn is-active" aria-pressed="true" data-cycle-filter="all">Tout le parcours (20 modules)</button>
+      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="1">Cycle 1 · Premiers pas (M1–M8)</button>
+      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="2">Cycle 2 · Vers l'autonomie (M9–M11)</button>
+      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="3">Cycle 3 · Maîtrise &amp; micro-ferme (M12–M20)</button>
+    </div>
+
     <div class="modules-list">
       {% for module in modules %}
-      <section class="module-block" aria-labelledby="mod-{{ module.id }}">
+      {% if module.number == 1 %}
+      <div class="cycle-banner" data-cycle-banner="1">
+        <span class="cycle-tag">Cycle 1 • Modules 1 à 8</span>
+        <div>
+          <h3>Les fondamentaux du potager vivant</h3>
+          <p>Du premier grain de terre jusqu'à une première saison complète : sol, outils, planches, semis, rotations, eau et santé des cultures.</p>
+        </div>
+      </div>
+      {% else if module.number == 9 %}
+      <div class="cycle-banner" data-cycle-banner="2">
+        <span class="cycle-tag">Cycle 2 • Modules 9 à 11</span>
+        <div>
+          <h3>Vers l'autonomie, l'esprit critique et la résilience</h3>
+          <p>Vivaces, mottes pressées, mythes passés au tamis scientifique, aléas climatiques, lactofermentation et chronique d'une première saison réelle.</p>
+        </div>
+      </div>
+      {% else if module.number == 12 %}
+      <div class="cycle-banner" data-cycle-banner="3">
+        <span class="cycle-tag">Cycle 3 • Modules 12 à 20</span>
+        <div>
+          <h3>Maîtrise technique, climats extrêmes &amp; micro-ferme</h3>
+          <p>Spécialisation par famille, hiver et serre froide, semences, irrigation technique, économie, mécanisation raisonnée, greffage, microbiologie et low-tech.</p>
+        </div>
+      </div>
+      {% endif %}
+      <section class="module-block" data-cycle="{% if module.number <= 8 %}1{% else if module.number <= 11 %}2{% else %}3{% endif %}" aria-labelledby="mod-{{ module.id }}">
         <div class="module-head">
           <span class="module-number">Module {{ module.number }}</span>
           <div>

@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section ateliers-page" id="ateliers-root" data-completed-exercises="{{ completed_exercises_json }}">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">Apprendre en manipulant • Boîte à outils interactive</p>
+      <h1>Les {{ items.len() }} ateliers &amp; calculateurs interactifs</h1>
+      <p class="section-desc">
+        Retrouvez en un clic tous les simulateurs, laboratoires visuels, calculateurs agronomiques et jeux pratiques du cours — classés par thème et synchronisés avec votre progression.
+      </p>
+    </header>
+
+    <div class="ateliers-hero-strip">
+      <div class="progress-pill-box ateliers-progress-box">
+        <span class="progress-label">Ateliers validés</span>
+        <strong id="ateliers-progress-text">{{ done_count }} / {{ items.len() }} ateliers validés</strong>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="ateliers-progress-bar" style="width: {{ done_pct }}%"></div>
+        </div>
+      </div>
+
+      <div class="ateliers-featured-links">
+        <a class="btn btn-secondary btn-sm" href="/defi">Simulateur « Défi 12 mois » →</a>
+        <a class="btn btn-secondary btn-sm" href="/examen">Grand Examen Final (30 Q) →</a>
+        <a class="btn btn-secondary btn-sm" href="/carnet#plot-planner-section">Plan parcellaire 4 ans →</a>
+      </div>
+    </div>
+
+    <div class="crops-toolbar ateliers-toolbar">
+      <label class="glossary-search-wrap">
+        <span class="sr-only">Rechercher un atelier ou calculateur</span>
+        <input type="search" id="ateliers-search" class="glossary-search" placeholder="Chercher un outil ou thème (ex. bocal, pH, compost, semis, balcon, NPK, irrigation, mécanisation…)" autocomplete="off">
+      </label>
+
+      <div class="crops-filter-row">
+        <div class="choice-pills" role="group" aria-label="Filtrer par thème">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-atelier-theme="all">Tous ({{ items.len() }})</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-atelier-theme="sol">Sol, Compost &amp; Chimie</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-atelier-theme="semis">Semis, Plants &amp; Greffage</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-atelier-theme="plan">Outils, Plan &amp; Santé</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-atelier-theme="eau">Eau, Climat &amp; Abris</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-atelier-theme="pro">Micro-ferme &amp; Conserves</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par statut">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-atelier-status="all">Tous statuts</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-atelier-status="todo">À pratiquer</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-atelier-status="done">✓ Validés</button>
+        </div>
+      </div>
+
+      <p class="glossary-count" id="ateliers-count" aria-live="polite">{{ items.len() }} ateliers affichés</p>
+    </div>
+
+    <div class="ateliers-grid" id="ateliers-grid">
+      {% for item in items %}
+      <article
+        class="atelier-dir-card {% if item.is_done %}is-done{% endif %}"
+        data-exercise-id="{{ item.id }}"
+        data-theme="{{ item.theme_key }}"
+        data-done="{% if item.is_done %}true{% else %}false{% endif %}"
+        data-search="{{ item.title }} {{ item.chapter_title }} {{ item.module_title }} {{ item.theme_label }} chapitre {{ item.chapter_number }}"
+      >
+        <div class="atelier-dir-top">
+          <span class="atelier-dir-ch">Ch. {{ item.chapter_number }} · {{ item.theme_label }}</span>
+          <span class="atelier-dir-status {% if item.is_done %}is-done{% endif %}" data-status-pill>
+            {% if item.is_done %}✓ Validé{% else %}À pratiquer{% endif %}
+          </span>
+        </div>
+        <h2>{{ item.title }}</h2>
+        <p class="atelier-dir-meta">Module {{ item.module_number }} — {{ item.chapter_title }}</p>
+        <div class="atelier-dir-foot">
+          <a class="btn btn-secondary btn-sm" href="/cours/{{ item.chapter_slug }}#lab-{{ item.id }}">Ouvrir l'atelier →</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+
+    <p class="empty-state" id="ateliers-empty" hidden>
+      Aucun atelier ne correspond à ces filtres. Essayez « Tous » ou un autre mot-clé.
+    </p>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_ateliers_js }}"></script>
+{% endblock %}

@@ -1,4 +1,4 @@
-import { loadGardenProfileLocal, saveGardenProfilePatch } from "./app.js";
+import { escapeHtml, loadGardenProfileLocal, saveGardenProfilePatch } from "./app.js";
 import { MONTHS_FULL, MONTHS_SHORT, norm, shiftCropMonths } from "./agronomy-math.js";
 
 function initCropsDirectory() {
@@ -204,6 +204,182 @@ function initCropsDirectory() {
   };
   window.addEventListener("hashchange", highlightHash);
   highlightHash();
+
+  initCompanionMatrix(crops, cropMap);
+}
+
+function cropTokens(crop) {
+  const base = norm(crop.name.split("(")[0]);
+  const tokens = [base, norm(crop.slug.replace(/-/g, " "))];
+  for (const part of base.split(/[,/&]+|\bet\b/)) {
+    const t = part.trim();
+    if (t.length >= 4) tokens.push(t);
+    if (t.endsWith("s") && t.length >= 5) tokens.push(t.slice(0, -1));
+  }
+  return Array.from(new Set(tokens.filter(Boolean)));
+}
+
+function listMentionsCrop(list, crop) {
+  if (!Array.isArray(list) || !list.length) return false;
+  const hay = norm(list.join(" | "));
+  const fam = norm(crop.family || "");
+  if (fam.length >= 6 && hay.includes(fam)) return true;
+  return cropTokens(crop).some((tok) => hay.includes(tok));
+}
+
+function evaluatePair(a, b) {
+  const avoidAB = listMentionsCrop(a.avoid, b) || listMentionsCrop(b.avoid, a);
+  const compAB = listMentionsCrop(a.companions, b) || listMentionsCrop(b.companions, a);
+  const sameStrictFamily =
+    a.family_key === b.family_key &&
+    !["autres", "vivaces", "asteracees"].includes(a.family_key);
+
+  const reasons = [];
+  let status = "neutral"; // good | neutral | warn
+  let badge = "Association neutre / compatible";
+
+  if (a.slug === "fenouil" || b.slug === "fenouil") {
+    status = "warn";
+    badge = "À éloigner (allélopathie)";
+    reasons.push(
+      "Le fenouil bulbeux libère des composés racinaires allélopathiques qui freinent la plupart des légumes voisins : cultivez-le en bordure isolée."
+    );
+  } else if (avoidAB || sameStrictFamily) {
+    status = "warn";
+    badge = sameStrictFamily
+      ? `À éviter (même famille : ${a.family})`
+      : "À éloigner (incompatibilité)";
+    if (sameStrictFamily) {
+      reasons.push(
+        `Même famille botanique (${a.family}) : partage des maladies/ravageurs spécialisés et même profil de prélèvement minéral.`
+      );
+    }
+    if (a.avoid_reason && listMentionsCrop(a.avoid, b)) reasons.push(a.avoid_reason);
+    if (b.avoid_reason && listMentionsCrop(b.avoid, a) && b.avoid_reason !== a.avoid_reason) {
+      reasons.push(b.avoid_reason);
+    }
+  } else if (compAB) {
+    status = "good";
+    badge = "Synergie recommandée";
+    if (a.companions_reason && listMentionsCrop(a.companions, b)) reasons.push(a.companions_reason);
+    if (b.companions_reason && listMentionsCrop(b.companions, a) && b.companions_reason !== a.companions_reason) {
+      reasons.push(b.companions_reason);
+    }
+  }
+
+  // Add concrete agronomic synergies (strata, nitrogen fixation, catch-crop)
+  const fams = new Set([a.family_key, b.family_key]);
+  const cats = new Set([a.category, b.category]);
+  if (status !== "warn") {
+    if (fams.has("fabacees") && !fams.has("alliacees")) {
+      if (status === "neutral") {
+        status = "good";
+        badge = "Complémentarité azote";
+      }
+      reasons.push(
+        "Les Fabacées fixent le diazote (N₂) grâce à leurs nodosités racinaires et laissent le sol enrichi pour le voisin ou la culture suivante."
+      );
+    }
+    if (
+      (cats.has("racine") || cats.has("bulbe")) &&
+      (cats.has("feuille") || cats.has("fruit")) &&
+      reasons.length === 0
+    ) {
+      reasons.push(
+        "Exploration complémentaire du sol et de la lumière (racines profondes ou bulbe vs feuillage de surface) : faible concurrence directe."
+      );
+    }
+    if (reasons.length === 0) {
+      reasons.push(
+        "Familles botaniques distinctes sans incompatibilité démontrée : vérifiez simplement que le légume le plus haut (placé au Nord) n'ombre pas son voisin."
+      );
+    }
+  }
+
+  return { a, b, status, badge, reasons: Array.from(new Set(reasons)) };
+}
+
+function initCompanionMatrix(crops, cropMap) {
+  const s1 = document.getElementById("comp-select-1");
+  const s2 = document.getElementById("comp-select-2");
+  const s3 = document.getElementById("comp-select-3");
+  const out = document.getElementById("companion-output");
+  if (!s1 || !s2 || !s3 || !out) return;
+
+  const presetBtns = Array.from(document.querySelectorAll("[data-comp-preset]"));
+
+  function render() {
+    const selectedSlugs = [s1.value, s2.value, s3.value].filter(Boolean);
+    const unique = [];
+    for (const sl of selectedSlugs) {
+      if (cropMap[sl] && !unique.includes(sl)) unique.push(sl);
+    }
+
+    if (unique.length < 2) {
+      out.innerHTML =
+        '<p class="companion-hint">Sélectionnez au moins <strong>deux légumes différents</strong> pour analyser leur compatibilité agronomique.</p>';
+      return;
+    }
+
+    const chosen = unique.map((sl) => cropMap[sl]);
+    const pairs = [];
+    for (let i = 0; i < chosen.length; i++) {
+      for (let j = i + 1; j < chosen.length; j++) {
+        pairs.push(evaluatePair(chosen[i], chosen[j]));
+      }
+    }
+
+    const hasWarn = pairs.some((p) => p.status === "warn");
+    const allGood = pairs.every((p) => p.status === "good");
+    const overallClass = hasWarn ? "is-warn" : allGood ? "is-good" : "is-neutral";
+    const overallTitle = hasWarn
+      ? "Attention : incompatibilité détectée dans cette combinaison"
+      : allGood
+        ? "Excellente association complémentaire !"
+        : "Combinaison compatible (sans conflit majeur)";
+
+    out.innerHTML = `
+      <div class="companion-verdict ${overallClass}">
+        <strong>${escapeHtml(overallTitle)}</strong>
+        <div class="companion-jump-links">
+          ${chosen
+            .map(
+              (c) =>
+                `<a href="#legume-${encodeURIComponent(c.slug)}" class="companion-jump">Fiche ${escapeHtml(c.name.split("(")[0].trim())} ↓</a>`
+            )
+            .join("")}
+        </div>
+      </div>
+      <div class="companion-pairs-grid">
+        ${pairs
+          .map(
+            (p) => `
+          <div class="companion-pair is-${p.status}">
+            <div class="companion-pair-head">
+              <strong>${escapeHtml(p.a.name.split("(")[0].trim())} + ${escapeHtml(p.b.name.split("(")[0].trim())}</strong>
+              <span class="companion-badge is-${p.status}">${escapeHtml(p.badge)}</span>
+            </div>
+            <p>${escapeHtml(p.reasons.join(" "))}</p>
+          </div>`
+          )
+          .join("")}
+      </div>
+    `;
+  }
+
+  [s1, s2, s3].forEach((sel) => sel.addEventListener("change", render));
+  presetBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const parts = (btn.dataset.compPreset || "").split(",");
+      s1.value = parts[0] || "";
+      s2.value = parts[1] || "";
+      s3.value = parts[2] || "";
+      presetBtns.forEach((b) => b.classList.toggle("is-active", b === btn));
+      render();
+    });
+  });
+
+  render();
 }
 
 document.addEventListener("DOMContentLoaded", initCropsDirectory);
