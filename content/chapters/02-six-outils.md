@@ -69,7 +69,7 @@ Retenez ces trois règles simples avant chaque geste :
 
 ## Budget de démarrage, priorités et trois petits alliés utiles
 
-Inutile de tout acheter le premier week-end — ni de viser d'emblée 200 m² ! Pour débuter sereinement, commencez petit avec **2 à 4 planches permanentes** (soit **15 à 30 m²** cultivés) : c'est largement suffisant pour récolter des salades, radis, haricots, carottes et courgettes toute la saison sans jamais être débordé *(retrouvez nos listes d'achat détaillées par budget et les pièges à éviter en jardinerie sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes))*.
+Inutile de tout acheter le premier week-end — ni de viser d'emblée 200 m² ! Pour débuter sereinement, commencez petit avec **2 à 4 planches permanentes** de 80 cm × 4 m (soit **6,4 à 12,8 m²** cultivés, environ **15 à 25 m²** allées comprises) : c'est largement suffisant pour récolter des salades, radis, haricots, carottes et courgettes toute la saison sans jamais être débordé *(retrouvez nos listes d'achat détaillées par budget et les pièges à éviter en jardinerie sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes))*.
 
 - **Budget indicatif pour les 6 outils neufs de qualité** : comptez environ **150 à 300 €** au total (la grelinette en acier forgé représente à elle seule 90 à 150 €).
 - **Alternatives économiques** : râteau, arrosoir et fourche se trouvent très facilement en **brocante, recyclerie ou sur les petites annonces**, et le cordeau comme le plantoir peuvent se fabriquer maison en dix minutes. En année 1, priorisez **grelinette (ou fourche-bêche utilisée sans retourner), râteau, sarcloir oscillant et arrosoir à pomme fine**.
