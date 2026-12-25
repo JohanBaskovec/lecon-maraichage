@@ -106,9 +106,9 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-racines-alliacees",
   exerciseId: "atelier-racines-alliacees",
-  kicker: "Atelier Racines & Alliacées • Chapitre 13.2",
+  kicker: "Atelier Racines & Allioïdées • Chapitre 13.2",
   heading: "5 cas techniques : carottes, poireaux, oignons & ail",
-  tablistLabel: "Choisir un cas Racines et Alliacées",
+  tablistLabel: "Choisir un cas Racines et Allioïdées",
   tabPrefix: "Cas",
   nextLabel: "Cas suivant →",
   resetLabel: "Recommencer les 5 cas",

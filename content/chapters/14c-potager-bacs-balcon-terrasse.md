@@ -5,12 +5,12 @@ Vous n'avez ni hectare ni jardin de pleine terre, mais un **balcon de 4 m²**, u
 En pleine terre, les racines peuvent descendre chercher la fraîcheur et l'eau capillaire à 60 cm de profondeur. En bac, tout l'écosystème tient dans **20 à 120 litres isolés dans l'air** :
 
 - **Choc thermique** : un pot en plastique noir en plein soleil peut atteindre **45 °C dans le substrat** en juillet, cuisant littéralement les radicelles blanches ! Préférez le **bois épais non traité (mélèze, douglas, châtaignier)**, la **terre cuite épaisse** ou le **géotextile clair respirant** (*Smart Pot* — qui pratique l'auto-cernage racinaire naturel !).
-- **Sécurité structurelle — la charge maximale (Eurocode)** : en France (Eurocode NF EN 1991-1-1/NA), un balcon résidentiel standard est conçu pour une **charge d'exploitation maximale de 350 kg/m²** (3,5 kN/m²). En revanche, **attention aux toitures-terrasses privées sur dalle portée** (catégorie A) : elles sont souvent dimensionnées à seulement **150 kg/m² (1,5 kN/m²)** — les 400 à 500 kg/m² ne s'appliquent qu'aux terrasses publiques ou aux *terrasses-jardins* spécifiquement calculées ! Vérifiez **toujours les plans de structure ou le règlement de copropriété** avant de charger une terrasse.
+- **Sécurité structurelle — la charge maximale (Eurocode)** : en France (Eurocode NF EN 1991-1-1/NA), un balcon résidentiel standard est conçu pour une **charge d'exploitation totale maximale de 350 kg/m²** (3,5 kN/m², **incluant bacs mouillés, personnes et mobilier**). En revanche, **attention aux toitures-terrasses privées sur dalle portée** (catégorie A) : elles sont souvent dimensionnées à seulement **150 kg/m² (1,5 kN/m²)** — les 400 à 500 kg/m² ne s'appliquent qu'aux terrasses publiques ou aux *terrasses-jardins* spécifiquement calculées ! Vérifiez **toujours les plans de structure ou le règlement de copropriété** avant de charger une terrasse.
   - Or, **une terre de jardin franche pèse déjà ~1,3 kg/L sèche et 1,5 à 1,7 kg/L une fois saturée d'eau** ! Un grand bac de 100 × 50 × 50 cm (250 L) rempli de terre de jardin mouillée atteint (contenant compris) **400 à 430 kg sur 0,5 m² (= 800 à 860 kg/m² — dangereux !)**.
   - **Règles de sécurité non négociables** :
     1. Utilisez un **substrat vivant allégé** (densité mouillée ~0,65–0,75 kg/L au lieu de 1,5 à 1,7 kg/L pour de la terre franche saturée d'eau).
     2. Positionnez toujours les bacs profonds **le long du mur porteur de l'immeuble**, jamais en bout de porte-à-faux près du garde-corps.
-    3. Vérifiez toujours le poids **arrosé** (bac + drainage + substrat saturé + plante adulte) avant d'installer un grand bac.
+    3. Vérifiez toujours le poids **arrosé** (bac + substrat saturé + plante adulte) avant d'installer un grand bac.
 
 ## 2. Anatomie d'un bac potager vivant & profondeurs minimales
 
@@ -20,13 +20,13 @@ La profondeur du bac fixe mathématiquement ce qui va prospérer ou végéter :
 
 ### Les 3 paliers de profondeur réelle
 1. **15 à 20 cm (jardinières & bacs bas)** : parfait pour **radis, mesclun, roquette, mâche, ciboulette, persil, coriandre, thym, fraisiers remontants**.
-2. **25 à 30 cm (bacs moyens, 30–60 L)** : idéal pour **laitues pommées, épinards, haricots nains, betteraves rondes, carottes courtes (*Marché de Paris*, *Grelot*), oignons nouveaux, basilic, blettes**.
+2. **25 à 30 cm (bacs moyens, 30–60 L)** : idéal pour **laitues pommées, épinards, haricots nains, betteraves rondes, carottes courtes (*Marché de Paris*, *Parmex*, *Rondo*, *Guérande*), oignons nouveaux, basilic, blettes**.
 3. **40 à 50 cm minimum (grands bacs, 60–120 L)** : indispensable pour **tomates cerises ou déterminées (*Dwarf*, *Roma*, *Sweet Million*), poivrons, piments, aubergines compactes, courgettes non coureuses, concombres palissés et petits fruitiers (framboisier nain, groseillier)**.
 
 ### Les 4 clés d'un montage inratable
 1. **Surélévation par cales (2–3 cm)** : laisse circuler l'air sous le bac, évite la pourriture du bois et permet à l'eau en excès de s'évacuer librement.
 2. **Trous de drainage généreux (Ø 15 mm tous les 20 cm)** : **zéro drainage = asphyxie racinaire garantie** dès le premier orage ! Ne bouchez jamais un bac avec une soucoupe pleine d'eau stagnante.
-3. **Simple grille fine ou carré de géotextile sur les trous (et NON un lit de billes d'argile !)** : contrairement à une idée reçue tenace, placer 4 cm de billes d'argile ou de graviers au fond d'un bac **n'améliore pas le drainage — c'est l'inverse** ! La discontinuité texturale entre un substrat fin et une couche grossière crée une **nappe perchée** (*perched water table*) : l'eau ne descend dans les billes que lorsque la base du terreau est totalement saturée, ce qui **remonte la zone saturée plus près des racines** et réduit la profondeur utile du bac. Couvrez simplement les trous d'une grille fine ou d'un morceau de géotextile perméable pour retenir le substrat, et assurez le drainage grâce à un **substrat homogène et poreux sur toute la hauteur** (incluant 20 % de perlite ou pouzzolane fine bien mélangée).
+3. **Simple grille fine ou carré de géotextile sur les trous (et NON un lit de billes d'argile !)** : contrairement à une idée reçue tenace, placer 4 cm de billes d'argile ou de graviers au fond d'un bac **n'améliore pas le drainage — c'est l'inverse** ! La discontinuité texturale entre un substrat fin et une couche grossière crée une **nappe perchée** (*perched water table*) : l'eau ne descend dans les billes que lorsque la base du terreau est totalement saturée, ce qui **remonte la zone saturée plus près des racines** et réduit la profondeur utile du bac. Couvrez simplement les trous d'une grille fine ou d'un morceau de géotextile perméable pour retenir le substrat, et assurez le drainage grâce à un **substrat homogène et poreux sur toute la hauteur** (incluant 20 % de perlite ou vermiculite bien mélangée).
 4. **Paillage fin de surface (3 cm)** : paillettes de chanvre, lin, cosses de sarrasin ou feuilles broyées — indispensable pour diviser l'évaporation estivale par deux et empêcher la croûte de battance.
 
 ## 3. La recette du substrat vivant allégé & la nutrition en bac
@@ -36,7 +36,7 @@ Les deux pires erreurs en bac sont **100 % terre de jardin** (bétonne, asphyxie
 ### La formule d'or légère et vivante (~0,70 kg/L mouillé)
 - **50 % terreau horticole fibreux bio** (idéalement sans tourbe, à base de fibres de bois/coco compostées et d'écorces fines) → rétention en eau + légèreté.
 - **30 % compost mûr de déchets verts criblé** (ou **15 à 20 % maximum de lombricompost**, plus concentré en sels, complété en terreau — voir [Chapitre 12.2](/cours/compostage-avance-brf-bokashi)) → vie microbienne, humus stable et nutriments progressifs.
-- **20 % allégeant minéral poreux** (perlite horticole, pouzzolane fine 3–7 mm ou vermiculite) → aération permanente des racines et poids réduit !
+- **20 % allégeant minéral poreux** (**perlite horticole ou vermiculite**, ultra-légères sur balcon ; ou pouzzolane fine 3–7 mm en rez-de-jardin, plus lourde : ~1,0 kg/L mouillée) → aération permanente des racines !
 
 ### Entretenir la fertilité sans jamais vider son bac
 - **Au démarrage des légumes-fruits** : incorporez 1 petite poignée (~40 g) d'engrais organique complet (corne broyée + guano ou farine de plume + potasse organique) pour 40 L de substrat.

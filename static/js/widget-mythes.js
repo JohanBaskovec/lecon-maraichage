@@ -11,7 +11,7 @@ const CASES = [
         label: "Mythe : je sème aujourd'hui ! Température du sol, terre ressuyée et pluie douce écrasent tout effet lunaire non démontré",
         ok: true,
         feedback:
-          "Exact ! Les essais en double aveugle ne montrent aucune différence statistique liée à la Lune ; rater une fenêtre météo idéale coûte bien plus cher.",
+          "Exact ! Les essais comparatifs contrôlés ne montrent aucune différence statistique reproductible liée à la Lune ; rater une fenêtre météo idéale coûte bien plus cher.",
       },
       {
         label: "Science prouvée : j'attends 10 jours même si une semaine d'orages détrempe la planche entre-temps",
@@ -43,21 +43,21 @@ const CASES = [
   },
   {
     id: "myt-3",
-    title: "« Le purin de consoude dilué à 10 % apporte du potassium utile à la fructification »",
+    title: "« Le purin de consoude dilué à 10 % est un engrais potassique concentré qui suffit aux tomates »",
     scene:
-      "Un voisin vous propose un arrosoir d'extrait fermenté de consoude bien brassé (sans odeur d'égout), dilué à 1 L pour 10 L d'eau de pluie, pour vos tomates en fleur.",
+      "Un voisin vous propose un arrosoir d'extrait fermenté de consoude bien brassé (sans odeur d'égout), dilué à 10 % (1 L complété à 10 L d'eau), pour remplacer tout apport au pied de vos tomates.",
     options: [
       {
-        label: "Vrai (nuancé) : la consoude est réellement riche en potassium soluble — bon coup de pouce doux en complément d'un sol vivant",
+        label: "Vrai très nuancé : les feuilles en paillis sont riches en potassium, mais dilué à 10 % l'extrait n'apporte que des traces (~0,05–0,10 g K⁺/L) — coup de pouce doux au ratio K/N élevé, pas un vrai engrais",
         ok: true,
         feedback:
-          "Juste ! Ce n'est ni de la magie ni du vent : un extrait aérobie bien filtré apporte des nutriments solubles rapides, sans jamais remplacer le compost.",
+          "Juste ! Ce n'est ni de la magie ni du vent : à 10 %, l'extrait apporte des traces de K⁺ et un effet biostimulant doux, tandis que le vrai apport potassique vient du sol vivant, du compost mûr ou d'un paillis de feuilles de consoude.",
       },
       {
-        label: "Mythe total : les plantes ne contiennent aucun potassium et l'extrait tue les tomates",
+        label: "Mythe total : les feuilles de consoude ne contiennent aucun potassium et l'extrait bien fermenté tue les tomates",
         ok: false,
         feedback:
-          "Au contraire, les feuilles de consoude ont une teneur mesurée en potassium très élevée ; seule une fermentation anaérobie putride (odeur d'œuf pourri) est toxique.",
+          "Au contraire, les feuilles de consoude sont naturellement riches en potassium (~5–6 % de la matière sèche en paillis), même si l'extrait liquide dilué à 10 % reste très faiblement dosé ; seule une fermentation anaérobie putride (odeur d'œuf pourri) est phytotoxique.",
       },
     ],
   },

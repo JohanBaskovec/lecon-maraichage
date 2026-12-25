@@ -537,7 +537,7 @@ summary = "Enchaîner des cultures simples du printemps à l'hiver, prolonger la
     log_action = "recolte"
     log_crop = ""
     steps = [
-      "En saison fraîche : montez 3 arceaux souples sur une planche et fixez un voile P17 bien lesté aux bords pour gagner +2 à +3 °C.",
+      "En saison fraîche : montez 3 arceaux souples sur une planche et fixez un voile P17 bien lesté aux bords pour gagner +1 à +2 °C (+2 à +3 °C en double épaisseur).",
       "En été-automne : choisissez une belle tomate (ou gousse sèche de haricot/pois) d'une variété reproductible pour extraire et sécher 20 graines sur papier cuisson.",
       "Étiquetez aussitôt votre sachet maison avec le nom de la variété et l'année.",
     ]
@@ -731,7 +731,7 @@ summary = "Choisir des variétés adaptées à son climat, absorber les aléas m
     log_action = "recolte"
     log_crop = "carotte"
     steps = [
-      "Lavez un bocal à joint caoutchouc à l'eau chaude savonneuse et préparez 500 mL de saumure à 4–5 % (20 à 25 g de sel gris non iodé dissous dans 500 mL d'eau non chlorée, pour obtenir ~2–2,5 % à l'équilibre — ou pesez 2 à 3 % du poids total légumes + eau).",
+      "Lavez un bocal à joint caoutchouc à l'eau chaude savonneuse et préparez 500 mL de saumure à 4–5 % (20 à 25 g de sel fin sans additifs, non iodé de préférence, dissous dans 500 mL d'eau potable filtrée/reposée — jamais d'eau de pluie — pour obtenir ~2–2,5 % à l'équilibre, ou pesez 2 à 2,5 % du poids total légumes + eau).",
       "Tassez des bâtonnets de carottes, radis ou haricots verts (cuits 10 min à l'eau bouillante pour détruire la phasine, puis réensemencés avec une gousse d'ail crue ou une feuille de chou crue) jusqu'à 2 cm du bord, couvrez totalement de saumure (avec une feuille de chou crue ou un poids) et fermez.",
       "Posez le bocal sur une assiette à 18–22 °C sans l'ouvrir pendant 10 jours, puis goûtez votre première conserve vivante !",
     ]
@@ -882,7 +882,7 @@ summary = "Couvrir et nourrir le sol par des engrais verts biomax détruits à l
 id = "maitrise-familles-potageres"
 number = 13
 title = "Maîtrise technique par grande famille potagère"
-summary = "Passer des généralités à la conduite agronomique fine de chaque famille : Solanacées greffées, racines et Alliacées, Cucurbitacées et Brassicacées, salades en séries et Fabacées."
+summary = "Passer des généralités à la conduite agronomique fine de chaque famille : Solanacées greffées, racines et Amaryllidacées (Allioïdées / ex-Alliacées), Cucurbitacées et Brassicacées, salades en séries et Fabacées."
 
   [[modules.chapters]]
   slug = "maitrise-solanacees"
@@ -913,7 +913,7 @@ summary = "Passer des généralités à la conduite agronomique fine de chaque f
   [[modules.chapters]]
   slug = "maitrise-racines-alliacees"
   number = "13.2"
-  title = "Maîtrise des Racines & Alliacées : carottes, panais, poireaux, oignons & ail"
+  title = "Maîtrise des Racines & Alliacées (Amaryllidacées) : carottes, panais, poireaux, oignons & ail"
   subtitle = "Lever 100 % de carottes et panais sur planche fine, habillage et buttage du poireau, photopériode des oignons, curing au sec et prévention des mouches."
   published = true
   file = "chapters/13b-maitrise-racines-alliacees.md"
@@ -958,7 +958,7 @@ summary = "Passer des généralités à la conduite agronomique fine de chaque f
     log_crop = "courgette"
     steps = [
       "Tôt le matin (7 h–9 h) sur vos courgettes ou courges : observez la différence entre fleur mâle (tige fine) et fleur femelle (mini-fruit sous la corolle) et pollinisez-en une à la main si les abeilles manquent.",
-      "Sur vos semis ou repiquages de radis, navets et choux : tendez immédiatement un filet anti-insectes 0,8 mm bien plaqué au sol sur tout le pourtour.",
+      "Sur vos semis ou repiquages de radis, navets et choux : tendez immédiatement un filet anti-insectes bien plaqué au sol sur tout le pourtour (maille 0,4–0,6 mm en barrière stricte contre les altises ; 0,8 mm contre piérides et mouches).",
       "Vérifiez que votre planche de Brassicacées n'a porté ni chou, ni radis, ni moutarde depuis au moins 4 ans.",
     ]
 
@@ -1024,7 +1024,7 @@ summary = "Récolter frais en plein janvier sans chauffage grâce à la période
   slug = "conduite-serre-froide"
   number = "14.2"
   title = "Conduite de la serre froide (tunnel maraîcher) : aération, double couverture & salinisation"
-  subtitle = "Orientation et ouvrants latéraux, physique de la condensation (botrytis/cladosporiose), gain +3 à +5 °C sous double P17 (jusqu'à +6 °C en P30), ombrage extérieur et lessivage hivernal."
+  subtitle = "Orientation et ouvrants latéraux, bilan radiatif nocturne du PE et condensation (botrytis/cladosporiose), gain +3 à +5 °C sous double couverture (tunnel + P17/P30), ombrage extérieur et lessivage hivernal."
   published = true
   file = "chapters/14b-conduite-serre-froide.md"
   quiz = "chapters/14b-conduite-serre-froide.quiz.toml"
@@ -1042,7 +1042,7 @@ summary = "Récolter frais en plein janvier sans chauffage grâce à la période
     log_crop = "tomate"
     steps = [
       "Suspendez un thermomètre-hygromètre min/max à l'ombre (jamais en plein soleil direct !) à hauteur des cultures sous votre serre, tunnel ou châssis.",
-      "Relevez pendant 3 jours le pic de chaleur à 14 h et l'hygrométrie à 8 h 30 : passé 85 % HR le matin ou 34 °C l'après-midi, ajustez immédiatement l'ouverture ou l'ombrage extérieur.",
+      "Relevez pendant 3 jours le pic de chaleur à 14 h et l'hygrométrie matinale : hors période de gel, dès que l'air se réchauffe (ou passé 85 % HR / 30–34 °C l'après-midi), ajustez immédiatement l'ouverture ou l'ombrage extérieur.",
       "Si votre tunnel a plus de 3 ans, programmez un grand lessivage hivernal à l'eau de pluie (100–150 L/m² en 4 à 6 passages lents) entre deux cultures.",
     ]
 
@@ -1050,7 +1050,7 @@ summary = "Récolter frais en plein janvier sans chauffage grâce à la période
   slug = "potager-bacs-balcon-terrasse"
   number = "14.3"
   title = "Potager en bacs, balcon & terrasse : charge, profondeurs & substrat vivant léger"
-  subtitle = "Physique du volume fermé, règle de sécurité 350 kg/m² mouillé, paliers 15/25/40 cm, recette 50/30/20 allégée, oyas autonomes et top 12 par exposition."
+  subtitle = "Physique du volume fermé, repère Eurocode 1 (350 kg/m² de surcharge totale sur balcon, 150 kg/m² en toiture-terrasse), paliers 15/25/40 cm, recette 50/30/20 allégée, oyas autonomes et top 12 par exposition."
   published = true
   file = "chapters/14c-potager-bacs-balcon-terrasse.md"
   quiz = "chapters/14c-potager-bacs-balcon-terrasse.quiz.toml"
@@ -1067,7 +1067,7 @@ summary = "Récolter frais en plein janvier sans chauffage grâce à la période
     log_action = "soin"
     log_crop = ""
     steps = [
-      "Mesurez vos bacs (L × l × profondeur) et vérifiez dans le calculateur que leur charge mouillée reste bien sous 350 kg/m², adossés au mur porteur.",
+      "Mesurez vos bacs (L × l × profondeur), vérifiez le règlement de copropriété et contrôlez dans le calculateur que leur charge mouillée reste largement sous la surcharge totale admissible (350 kg/m² sur balcon récent incluant personnes et mobilier, 150 kg/m² en toiture-terrasse), adossés au mur porteur.",
       "Vérifiez que chaque bac repose sur des cales (2–3 cm), dispose de trous Ø 15 mm non bouchés et ne baigne dans aucune soucoupe pleine.",
       "Ajoutez 3 cm de paillage fin (chanvre, lin ou cosses) et une petite oya enterrée sur votre bac le plus exposé au soleil.",
     ]
@@ -1153,7 +1153,7 @@ summary = "Cloner gratuitement vivaces, aromatiques et petits fruits, produire d
     steps = [
       "Réservez une bande de 60 à 100 cm de large en bordure de vos planches (ou au pied d'un fruitier) dédiée à la flore auxiliaire permanente.",
       "Vérifiez que votre palette couvre bien les 4 périodes : printemps (ciboulette, phacélie), été (achillée, aneth, bourrache, souci), fin d'été (cosmos, sarrasin) et automne (asters, lierre).",
-      "Notez la règle d'or dans votre carnet : ne jamais faucher les tiges sèches avant le 15 mars !",
+      "Notez la règle d'or dans votre carnet : ne pas faucher avant fin mars–avril (après le réveil des auxiliaires), et laisser 30 à 40 cm de tiges creuses debout pour les abeilles solitaires !",
     ]
 
 [[modules]]
@@ -1209,7 +1209,7 @@ summary = "Passer du grand potager passionné à la maîtrise professionnelle co
     log_action = "arrosage"
     log_crop = ""
     steps = [
-      "Ouvrez votre robinet ou pompe de jardin à plein débit et chronométrez le remplissage exact d'un seau gradué de 10 litres (ex. 20 s = 1 800 L/h).",
+      "Ouvrez votre robinet ou pompe à plein débit et chronométrez le remplissage d'un seau gradué de 10 L (ex. 20 s = 1 800 L/h à gueule bée, 0 bar) : sachez qu'en service sous pression, le débit disponible tombe vers 70–80 % en goutte-à-goutte (1 bar) et 50–60 % en micro-aspersion (2,5 bars).",
       "Entrez ce débit réel dans le calculateur hydraulique du chapitre pour savoir combien de planches vous pouvez irriguer simultanément sur une même vanne.",
       "Notez sur une étiquette près du robinet votre durée standard en minutes pour apporter 10 mm en plein été.",
     ]
@@ -1236,7 +1236,7 @@ summary = "Passer du grand potager passionné à la maîtrise professionnelle co
     log_crop = ""
     steps = [
       "Rehaussez votre bac ou grille de rinçage sur des tréteaux à hauteur de hanches (~90 cm) pour ne plus jamais laver vos légumes dos courbé.",
-      "Vérifiez vos rangements à la maison ou au local : tomates, courgettes et basilic hors du frigo (10–14 °C), courges/oignons au sec ventilé (12–16 °C), et pommes/tomates éloignées des salades et carottes (éthylène) !",
+      "Vérifiez vos rangements à la maison ou au local : tomates, courgettes et basilic hors du frigo (10–14 °C), courges et ail au sec tempéré (12–16 °C / 15–18 °C), oignons et échalotes au sec frais (0–4 °C ou cellier sec < 8 °C), et fruits climactériques (pommes, tomates) éloignés des salades et carottes (éthylène) !",
       "Testez lors de votre prochaine cueillette de feuilles un bain d'eau fraîche de 3 minutes suivi d'un essorage doux : comparez la fraîcheur à J+5.",
     ]
 
@@ -1346,7 +1346,7 @@ summary = "Implanter des légumes vivaces pour 15 ans, maîtriser le dry-farming
     log_crop = "asperge"
     steps = [
       "Repérez sur votre terrain une bordure bien drainée et ensoleillée (Est, Ouest ou pied de haie) située hors des planches de rotation 4 ans.",
-      "Listez 3 légumes perpétuels adaptés à votre sol (par ex. asperge verte, chou Daubenton, poireau perpétuel ou artichaut) et planifiez un désherbage soigné + 4 cm de compost avant plantation.",
+      "Listez 3 légumes perpétuels adaptés à votre sol (par ex. asperge verte, chou Daubenton, poireau perpétuel ou artichaut) et planifiez un désherbage soigné + 2 à 3 cm de compost mûr avant plantation (à la création uniquement).",
       "Notez dans votre carnet la règle d'or : zéro récolte sur les asperges l'année 1 pour sécuriser 15 ans de production.",
     ]
 
@@ -1508,7 +1508,7 @@ summary = "Élever des plants trapus sous chaleur et DLI maîtrisés, greffer to
     log_crop = "chou-pomme-kale"
     steps = [
       "Faites l'inventaire de vos produits de jardin : écartez les vieux flacons chimiques, pyrèthres large spectre et bouillie bordelaise inutile.",
-      "Prévoyez les 3 indispensables validés : un filet anti-insectes maille 0,8 mm bien lesté, du bicarbonate de potassium (oïdium) et un pulvérisateur dédié réservé aux applications du soir (< 22 °C).",
+      "Prévoyez les 3 indispensables validés : un filet anti-insectes bien lesté (0,8 mm anti-mouches/piérides ; 0,4–0,6 mm anti-altises), une spécialité de biocontrôle au bicarbonate de potassium (AMM/EAJ, déjà formulée sans ajouter de savon noir) contre l'oïdium, et un pulvérisateur dédié réservé aux applications du soir (< 22 °C).",
       "Lors de votre prochaine observation de pucerons, cherchez d'abord pendant 2 minutes les larves de coccinelles et de syrphes avant d'envisager la moindre intervention.",
     ]
 
@@ -1548,7 +1548,7 @@ summary = "Lire la flore spontanée avec rigueur scientifique, diagnostiquer la 
   slug = "microbiologie-sol-test-vess"
   number = "19.2"
   title = "Microbiologie de terrain, ratio F:B, test bêche VESS & test du slip"
-  subtitle = "Glomaline et stabilité des grumeaux, adapter ses paillis au ratio Champignons/Bactéries (F:B), protocole officiel du test bêche VESS (Sq1–Sq5), test du coton enterré 60 jours et infiltration."
+  subtitle = "Agrégation biologique (humus, mucilages, hyphes, glomaline/GRSP), gradient Champignons/Bactéries (F:B), protocole officiel du test bêche VESS (Sq1–Sq5), test du coton enterré 60 jours et infiltration."
   published = true
   file = "chapters/19b-microbiologie-test-vess.md"
   quiz = "chapters/19b-microbiologie-test-vess.quiz.toml"
@@ -1566,7 +1566,7 @@ summary = "Lire la flore spontanée avec rigueur scientifique, diagnostiquer la 
     log_crop = ""
     steps = [
       "Sur sol ressuyé, extrayez délicatement un pavé de terre intact de 25 cm de profondeur à la bêche plate, ouvrez-le à deux mains et notez son score VESS (Sq1 à Sq5) dans le simulateur.",
-      "Placez une motte sèche de votre planche paillée dans un verre d'eau claire pour vérifier la tenue des grumeaux grâce à la glomaline.",
+      "Placez une motte sèche de votre planche paillée dans un verre d'eau claire (slake test) pour vérifier la stabilité des grumeaux assurée par l'humus, les mucilages microbiens, les hyphes et la glomaline (GRSP).",
       "Au printemps (sol ≥ 12 °C), enterrez un petit carré de tissu 100 % coton à 12 cm près d'un piquet et programmez un rappel à J+60 dans votre journal !",
     ]
 
@@ -1592,7 +1592,7 @@ summary = "Lire la flore spontanée avec rigueur scientifique, diagnostiquer la 
     log_crop = ""
     steps = [
       "Identifiez la vivace la plus présente sur vos planches (chiendent, liseron, rumex, chardon ou prêle) et vérifiez la tactique adaptée dans le tableau du chapitre.",
-      "Installez un seau dédié (ou une dalle au soleil / bidon de noyade) pour ne JAMAIS jeter de rhizomes frais ni de hampes grainées dans votre compost domestique.",
+      "Installez un seau dédié pour ne JAMAIS jeter de rhizomes frais ni de hampes grainées dans votre compost domestique : faites dessécher ou noyer uniquement les rhizomes (dalle au soleil / bidon d'eau), et évacuez les hampes déjà grainées en sac fermé vers la déchetterie (elles mûriraient et se ressèmeraient au soleil !).",
       "Si une zone est très envahie de chiendent ou liseron, planifiez une occultation opaque de 4–6 mois dès le printemps prochain.",
     ]
 
@@ -1675,7 +1675,7 @@ summary = "Autoconstruire chenille maraîchère, table de lavage et chambre froi
     log_action = "recolte"
     log_crop = "haricot-vert"
     steps = [
-      "Imprimez ou notez sur la porte de votre cuisine la règle vitale : pH < 4,6 (tomates + citron en bouteille, pickles ; lactofermentation crue déjà sécurisée par pH < 4,5) = bain-marie 100 °C ; pH > 4,6 (haricots, carottes, ratatouille) = autoclave 116–121 °C OU congélation blanchie !",
+      "Imprimez ou notez sur la porte de votre cuisine la règle vitale : pH < 4,6 (tomates + citron en bouteille, pickles ; lactofermentation crue déjà sécurisée par pH < 4,5) = bain-marie 100 °C ; pH > 4,6 (haricots, carottes, ratatouille) = autoclave certifié / pressure canner à 116–121 °C (jamais une simple Cocotte-Minute !) OU congélation blanchie !",
       "Testez lors de votre prochaine récolte de haricots verts ou brocolis le protocole complet : blanchiment 3 min, bain d'eau glacée, séchage sur torchon puis congélation à plat.",
       "Contrôlez toujours le « plop » du vide à l'ouverture de chaque bocal maison (et jetez immédiatement tout bocal suspect sans jamais goûter).",
     ]

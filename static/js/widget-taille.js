@@ -37,13 +37,13 @@ const CASES = [
         label: "Les recouvrir aussitôt d'une bonne butte de terre meuble et de paillis opaque (et écarter tout tubercule déjà vert)",
         ok: true,
         feedback:
-          "Parfait ! La lumière déclenche la synthèse de chlorophylle et de solanine toxique. Le buttage protège tous les tubercules suivants.",
+          "Parfait ! La lumière déclenche parallèlement le verdissement (chlorophylle) et l'accumulation de glycoalcaloïdes toxiques (α-solanine, α-chaconine), thermostables à la cuisson. Le buttage protège tous les tubercules suivants.",
       },
       {
         label: "Les laisser au soleil pour qu'ils mûrissent plus vite et prennent une peau plus épaisse",
         ok: false,
         feedback:
-          "Surtout pas : une pomme de terre qui verdit au soleil devient impropre à la consommation (la solanine résiste à la cuisson).",
+          "Surtout pas : une pomme de terre qui verdit au soleil devient impropre à la consommation (les glycoalcaloïdes résistent à la cuisson).",
       },
       {
         label: "Arracher immédiatement tout le rang même si les plants sont encore en pleine floraison",
@@ -115,7 +115,7 @@ const CASES = [
         label: "Retirer uniquement les feuilles basses (25–30 cm) par matinée sèche et conserver celles autour des grappes",
         ok: true,
         feedback:
-          "Bravo ! Dégager le bas coupe les éclaboussures de sol, tandis que les feuilles autour des grappes fabriquent les sucres et protègent du soleil.",
+          "Bravo ! Dégager le bas coupe les éclaboussures de sol (alternariose, septoriose) et améliore la ventilation contre le mildiou, tandis que les feuilles autour des grappes fabriquent les sucres et protègent du soleil.",
       },
       {
         label: "Effeuiller entièrement les trois quarts du pied pour exposer tous les fruits en plein soleil",

@@ -10,7 +10,8 @@ const SCENARIOS = [
     sunny: false,
     crop: "Jeunes laitues et radis en pleine terre (tolèrent jusqu'à −1 °C)",
     goal: "Maintenir la température sous abri au-dessus de 0 °C sans gaspiller d'effort.",
-    bestTip: "Un simple voile P17 (+1,5 °C), un mini-tunnel ou un châssis fermé pour la nuit (+1,5 à +2,5 °C) maintient la planche hors gel.",
+    bestTip:
+      "Un voile P17 (+1,5 °C), un châssis vitré (+2,5 °C) ou un mini-tunnel à film thermique IR (+1,5 °C, ou doublé d'un P17 — attention : un film polyéthylène basique non thermique laisse fuir les infrarouges par nuit claire et peut subir une inversion thermique !) maintient la planche hors gel.",
     check: (shelter, vent) => {
       const t = computeTemp(-1.5, false, shelter, vent);
       return t >= 0;
@@ -32,11 +33,11 @@ const SCENARIOS = [
   },
   {
     id: "vague-froid",
-    label: "Vague de froid de janvier (−4,5 °C, scaroles tendres & pois primeurs)",
+    label: "Vague de froid de janvier (−4,5 °C, scaroles & laitues d'hiver tendres)",
     weather: "Matinée glaciale d'hiver (−4,5 °C) avec vent du nord desséchant, ciel couvert.",
     outsideTemp: -4.5,
     sunny: false,
-    crop: "Jeunes scaroles tendres et pois primeurs d'hiver (feuillage abîmé sous −2 °C)",
+    crop: "Jeunes scaroles et laitues tendres d'hiver (feuillage abîmé sous −2 °C ; contrairement aux pois d'hiver rustiques jusqu'à −8 °C)",
     goal: "Couper le vent glacé et remonter la température au-dessus de −2 °C.",
     bestTip: "Châssis froid fermé (+2,5 °C) ou double couverture mini-tunnel + voile interne P17 (+3,5 °C) — un simple P17 seul (+1,5 °C) reste trop juste à −4,5 °C.",
     check: (shelter, vent) => {
@@ -49,8 +50,8 @@ const SCENARIOS = [
 const SHELTERS = [
   { id: "aucun", label: "Plein air (aucun abri)" },
   { id: "p17", label: "Voile P17 (+1,5 °C)" },
-  { id: "tunnel", label: "Mini-tunnel nantais (+1,5 °C / effet de serre)" },
-  { id: "chassis", label: "Châssis froid (+2,5 °C / fort effet de serre)" },
+  { id: "tunnel", label: "Mini-tunnel nantais film IR (+1,5 °C / effet de serre)" },
+  { id: "chassis", label: "Châssis froid vitré (+2,5 °C / fort effet de serre)" },
   { id: "double", label: "Mini-tunnel + voile interne P17 (+3,5 °C)" },
 ];
 

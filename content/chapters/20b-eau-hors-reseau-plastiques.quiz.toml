@@ -36,12 +36,12 @@ image = "pompage-solaire-phytopurification.webp"
 prompt = "Dans un mini-bassin de phytoépuration filtrant l'eau terreuse de lavage des légumes, quel est le rôle exact des roseaux et des iris d'eau plantés dans les graviers ?"
 options = [
   "Leurs feuilles transpirent la majorité de l'eau grise afin d'éviter tout rejet en sortie de bassin.",
-  "Leurs racines oxygènent les graviers et abritent des bactéries aérobies épurant la matière organique.",
+  "Leurs racines créent des micro-zones oxygénées qui, avec le biofilm du gravier, épurent la matière organique.",
   "Leurs rhizomes filtrent mécaniquement l'argile fine et neutralisent l'eau en libérant des tanins.",
   "Leurs tiges creuses captent directement les métaux lourds sans intervention de la flore microbienne."
 ]
 correct_index = 1
-explanation = "Ce sont surtout les bactéries fixées sur les graviers et nourries en oxygène par les racines des hélophytes (roseaux, iris, menthe aquatique) qui réalisent l'épuration biologique !"
+explanation = "Dans un filtre horizontal saturé (majoritairement anoxique), ce sont les biofilms bactériens fixés sur les graviers et autour des micro-zones oxygénées par les racines des hélophytes (roseaux, iris, menthe aquatique) qui réalisent l'épuration biologique !"
 
 [[questions]]
 id = "hor-q4"

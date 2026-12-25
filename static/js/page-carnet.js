@@ -13,6 +13,7 @@ import {
   saveLocalProgress,
 } from "./app.js";
 import {
+  DEFAULT_ROTATION_CYCLE,
   ROTATION_GROUPS,
   analyzeRotationPlan,
   buildDefaultRotationGrid,
@@ -23,7 +24,7 @@ import {
 
 const SOIL_ADVICE = {
   franc:
-    "Sol franc équilibré : texture idéale ! Entretenez-le avec 1 à 2 cm de compost mûr par an selon la rotation et un paillage vivant d'été.",
+    "Sol franc équilibré : texture idéale ! Entretenez-le avec 0,5 à 1 cm de compost mûr par an (jusqu'à 2 cm en création / année 1 sur planches gourmandes) et un paillage vivant d'été.",
   argileux:
     "Sol argileux (lourd, collant) : grelinez à l'automne avant le gel, ne marchez jamais sur terre mouillée, formez des planches légèrement surélevées (10–15 cm) et recouvrez vos semis fins de compost tamisé.",
   sableux:
@@ -129,8 +130,8 @@ function initGardenProfileDashboard() {
             fruits: "Fruits (gourmands)",
             racines: "Racines / Bulbes",
             feuilles: "Feuilles",
-            legum: "Légumineuses (+N₂)",
-            fabacees: "Légumineuses (+N₂)",
+            legum: "Légumineuses (+N)",
+            fabacees: "Légumineuses (+N)",
           };
           const rows = grid
             .map(
@@ -295,14 +296,14 @@ function initBedCalculatorAndShoppingList() {
     const unit = crop?.unit_label || "plants";
     outEl.innerHTML = `
       <div class="bed-calc-tile">
-        <span class="bed-calc-label">Compost d'entretien (2 cm)</span>
-        <strong class="bed-calc-val">${fmtFr(stats.compost2L, 0)} L</strong>
-        <span class="bed-calc-note">≈ ${fmtFr(stats.compost2B)} brouette${stats.compost2B >= 2 ? "s" : ""} de 60 L (feuilles, entretien annuel)</span>
+        <span class="bed-calc-label">Compost d'entretien (~0,7 cm / 4 kg/m²)</span>
+        <strong class="bed-calc-val">${fmtFr(stats.compostMaintL, 0)} L</strong>
+        <span class="bed-calc-note">≈ ${fmtFr(stats.compostMaintB)} brouette${stats.compostMaintB >= 2 ? "s" : ""} de 60 L (dose annuelle sobre sans surcharge en P₂O₅)</span>
       </div>
       <div class="bed-calc-tile">
-        <span class="bed-calc-label">Compost gourmands (4 cm)</span>
-        <strong class="bed-calc-val">${fmtFr(stats.compost4L, 0)} L</strong>
-        <span class="bed-calc-note">≈ ${fmtFr(stats.compost4B)} brouette${stats.compost4B >= 2 ? "s" : ""} de 60 L — 3–4 cm (création de planche ou 1 fois tous les 4 ans ; 2 cm max en entretien courant)</span>
+        <span class="bed-calc-label">Compost création / An 1 (2 cm)</span>
+        <strong class="bed-calc-val">${fmtFr(stats.compostCreateL, 0)} L</strong>
+        <span class="bed-calc-note">≈ ${fmtFr(stats.compostCreateB)} brouette${stats.compostCreateB >= 2 ? "s" : ""} de 60 L — création de planche ou 1 fois tous les 4 ans sur sol pauvre</span>
       </div>
       <div class="bed-calc-tile">
         <span class="bed-calc-label">Eau en été (paillé)</span>
@@ -1207,9 +1208,8 @@ function initPlotPlanner() {
 
   addBtn?.addEventListener("click", () => {
     if (grid.length >= 20) return;
-    const cycle = ["gourmands", "feuilles", "racines", "legumineuses"];
     const b = grid.length;
-    grid.push([0, 1, 2, 3].map((y) => cycle[(b + y) % 4]));
+    grid.push([0, 1, 2, 3].map((y) => DEFAULT_ROTATION_CYCLE[(b + y) % 4]));
     saveGrid(grid);
     render();
   });

@@ -13,7 +13,7 @@ options = [
   "Le fumier de mouton non composté"
 ]
 correct_index = 1
-explanation = "Le fumier de lapin est un fumier froid, sec et équilibré qui ne brûle pas les racines (en respectant toutefois le délai sanitaire de 90–120 jours ou le compostage avant légumes consommés crus). À l'inverse, les fientes de volailles sont ultra-concentrées en ammoniac et doivent impérativement être compostées avec du carbone pendant au moins 6 mois."
+explanation = "Les crottes sèches pures de lapin forment un fumier froid et doux qui ne brûle pas les racines à dose modérée (en respectant 90–120 jours ou le compostage avant légumes crus ; une litière fraîche imbibée d'urine fermente en revanche et doit être compostée). À l'inverse, les fientes de volailles sont ultra-concentrées en ammoniac et doivent impérativement être compostées à chaud avec du carbone."
 
 [[questions]]
 id = "fum-q2"

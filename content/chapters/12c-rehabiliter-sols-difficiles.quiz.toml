@@ -34,7 +34,7 @@ id = "sdiff-q3"
 kind = "boolean"
 prompt = "Vrai ou Faux : Dans un sol très acide (pH 5,1), il vaut mieux apporter 1 kg/m² de chaux vive d'un seul coup pour grimper immédiatement à pH 7,0."
 answer = false
-explanation = "Faux ! La chaux vive brûle l'humus et décime la vie microbienne. On corrige en douceur sur 2 à 3 ans avec du lithothamne ou de la dolomie (100–200 g/m²/an max) + compost mûr."
+explanation = "Faux ! La chaux vive brûle l'humus et décime la vie microbienne. On corrige en douceur sur 2 à 3 ans avec du calcaire broyé (CaCO₃) ou de la dolomie (100–200 g/m²/an max) + compost mûr."
 
 [[questions]]
 id = "sdiff-q4"

@@ -57,6 +57,6 @@ steps = [
   "Tondre l'herbe très ras puis arroser copieusement la zone",
   "Poser cartons sans scotch et paillage (ou bâche opaque) jusqu'à décomposition de l'herbe",
   "Délimiter la planche de 80 cm au cordeau et pailler les passe-pieds autour",
-  "Étaler 3 à 5 cm de compost mûr sur la planche et aérer sans retourner à la grelinette"
+  "Étaler 3 à 5 cm de compost mûr sur la planche (à la création) et aérer sans retourner à la grelinette"
 ]
-explanation = "Tonte et humidification → occultation opaque → délimitation des planches et paillage des passe-pieds → compost mûr et aération verticale sur la planche : on ne gaspille pas de compost dans les allées et on ne piétine plus la terre une fois aérée !"
+explanation = "Tonte et humidification → occultation opaque → délimitation des planches et paillage des passe-pieds → compost mûr (3–5 cm à la création, puis 0,5–1 cm/an en entretien moyen) et aération verticale sur la planche : on ne gaspille pas de compost dans les allées et on ne piétine plus la terre une fois aérée !"

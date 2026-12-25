@@ -25,11 +25,11 @@ if (host) {
 
   function compute(s) {
     const c = CROPS[s.crop];
-    // Delegates to shared ITAB-calibrated helper:
-    // - Compost: 1.1 g N/kg, 2.5 g P₂O₅/kg available, 6.0 g K₂O/kg
+    // Delegates to shared ITAB/COMIFER-calibrated helper:
+    // - Compost: 0.8 g N/kg (~10-12% Year-1 N mineralization), 2.5 g P₂O₅/kg available, 6.0 g K₂O/kg
     // - Cover crop fixes N₂ (+5.5 g/m²) but only recycles soil K (no net K creation)
-    // - Horn/feather meal: 0.105 g N per g; Patentkali: 0.30 g K₂O per g
-    // - Fixed moderate base mineral soil supply (1.5 g P₂O₅/m², 4.0 g K₂O/m²)
+    // - Horn/feather meal: 0.10 g N per g; Patentkali: 0.30 g K₂O per g
+    // - Base living-soil mineral supply (2.0 g P₂O₅/m², 6.5 g K₂O/m²)
     const { totalN, totalP, totalK, pctN, pctP, pctK, pOverload } = computeOrganicNpkBalance({
       targetN: c.n,
       targetP: c.p,
@@ -41,7 +41,7 @@ if (host) {
       kaliGM2: s.kaliGM2,
     });
 
-    const nOk = s.crop === "haricot" ? totalN <= 16 : pctN >= 85 && pctN <= 135;
+    const nOk = s.crop === "haricot" ? s.hornGM2 === 0 && totalN <= 13 : pctN >= 85 && pctN <= 135;
     const kOk = pctK >= 80 && pctK <= 150;
     const pOk = pctP >= 65 && !pOverload;
     const balanced = nOk && pOk && kOk;
@@ -49,18 +49,20 @@ if (host) {
     let advice = "Bilan parfaitement équilibré : vos cultures sont nourries à 100 % sans accumuler de phosphore ni gaspiller d'azote !";
     if (pOverload) {
       advice = `ALERTE SURCHARGE EN PHOSPHORE (${pctP} % du besoin) ! Réduisez la dose de compost d'entretien (2–3 kg/m², soit ~0,5 cm/an) et complétez l'azote avec l'engrais vert ou un peu de corne/plume sans P.`;
-    } else if (s.crop === "haricot" && totalN > 16) {
+    } else if (s.crop === "haricot" && !nOk) {
       advice =
-        s.compostKgM2 > 0 || s.hornGM2 > 0
-          ? "Trop d'azote sur des légumineuses ! Réduisez compost et corne à zéro pour laisser leurs nodosités fixer gratuitement l'azote de l'air."
-          : "Le sol seul (taux élevé de matière organique et/ou précédent légumineux) fournit déjà beaucoup d'azote : décochez le précédent engrais vert légumineux avant haricots/pois ou placez une culture gourmande sur cette planche.";
+        s.hornGM2 > 0
+          ? "Jamais d'engrais azoté (corne/farine de plumes) sur des Fabacées ! Mettez la corne à 0 g/m² pour laisser leurs nodosités fixer gratuitement le diazote de l'air."
+          : s.compostKgM2 > 0
+            ? "Trop d'azote sur des légumineuses ! Réduisez le compost à zéro pour stimuler leurs nodosités fixatrices d'azote."
+            : "Le sol seul (MO élevée et/ou précédent légumineux) fournit déjà beaucoup d'azote : décochez le précédent engrais vert légumineux avant haricots/pois ou placez une culture gourmande sur cette planche.";
     } else if (!nOk) {
       advice = pctN < 85
         ? `Déficit en azote (${pctN} %) : activez un engrais vert légumineux ou complétez avec de la corne/farine de plume.`
         : `Excès d'azote (${pctN} %) : risque de feuillage mou, pucerons et lessivage — réduisez la corne/plume ou le compost.`;
     } else if (!kOk) {
       advice = pctK < 80
-        ? `Déficit en potassium K₂O (${pctK} %) : ajoutez un paillis de consoude ou un léger complément de Patentkali pour des fruits sucrés.`
+        ? `Déficit en potassium K₂O (${pctK} %) : ajoutez un paillis de consoude (K seul) ou un léger complément de Patentkali (K + Mg) pour des fruits sucrés.`
         : `Excès de potassium (${pctK} %) : allégez le Patentkali ou le compost.`;
     } else if (!pOk) {
       advice = `Léger déficit en phosphore (${pctP} %) : un petit apport de compost mûr (1–3 kg/m²) rééquilibrera la planche.`;
@@ -112,7 +114,7 @@ if (host) {
     if (out) {
       out.innerHTML = `
         <div class="npk-bars">
-          ${bar("Azote disponible (N)", r.totalN, r.c.n, r.pctN, state.crop === "haricot" ? 800 : 135)}
+          ${bar("Azote disponible (N)", r.totalN, r.c.n, r.pctN, state.crop === "haricot" ? 650 : 135)}
           ${bar("Phosphore (P₂O₅)", r.totalP, r.c.p, r.pctP, 165)}
           ${bar("Potassium (K₂O)", r.totalK, r.c.k, r.pctK, 150)}
         </div>
@@ -160,7 +162,7 @@ if (host) {
         </label>
 
         <label class="lab-field">
-          <span>Patentkali / équiv. consoude (K + Mg) : <strong data-v-kaliGM2>${state.kaliGM2} g/m²</strong></span>
+          <span>Patentkali (K + Mg) ou équiv. consoude (K seul) : <strong data-v-kaliGM2>${state.kaliGM2} g/m²</strong></span>
           <input type="range" min="0" max="60" step="5" value="${state.kaliGM2}" data-r="kaliGM2" />
         </label>
 

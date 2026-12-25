@@ -28,16 +28,16 @@ const CASES = [
       "Vos tomates Cœur de Bœuf et Ananas sont ultra-mûres et très douces. Vous stérilisez au bain-marie bouillant à 100 °C.",
     options: [
       {
-        label: "Ajouter 1 c. à soupe de jus de citron (ou 1/4 c. à café d'acide citrique) par bocal de 500 mL pour abaisser sûrement le pH sous 4,3, puis stériliser 40 min à 100 °C",
+        label: "Ajouter 1 c. à soupe de jus de citron du commerce (acidité standardisée 5 %) ou 1/4 c. à café d'acide citrique par bocal de 500 mL pour garantir pH < 4,3, puis stériliser 40 min à 100 °C",
         ok: true,
         feedback:
-          "Réflexe de pro ! Certaines tomates anciennes très mûres frôlent pH 4,7 : le filet de citron garantit la zone acide sûre (< 4,6) sans changer le goût !",
+          "Réflexe de pro ! Certaines tomates anciennes très mûres frôlent pH 4,7 : le jus de citron du commerce standardisé à 5 % (ou l'acide citrique) garantit la zone acide sûre (< 4,6), contrairement au citron frais d'acidité variable !",
       },
       {
         label: "Mélanger 50 % d'oignons, d'aubergines et d'huile d'olive sans acidifier et ne chauffer qu'à 75 °C",
         ok: false,
         feedback:
-          "Ajouter des légumes peu acides (aubergines, oignons) remonte fortement le pH au-dessus de 4,6 : ce mélange exige un autoclave sous pression (ou le congélateur) !",
+          "Ajouter des légumes peu acides (aubergines, oignons) remonte fortement le pH au-dessus de 4,6 : ce mélange exige un autoclave certifié (pressure canner, jamais une simple cocotte-minute) ou le congélateur !",
       },
     ],
   },
@@ -48,10 +48,10 @@ const CASES = [
       "Vous réglez votre déshydrateur (ou séchoir solaire) pour garder un parfum intense tout l'hiver.",
     options: [
       {
-        label: "Sécher à l'ombre très ventilée entre 35 et 40 °C jusqu'à ce que les feuilles s'effritent, puis conserver entières en bocal sombre hermétique",
+        label: "Sécher à l'ombre très ventilée entre 32 et 38 °C jusqu'à ce que les feuilles s'effritent, puis conserver entières en bocal sombre hermétique",
         ok: true,
         feedback:
-          "Parfait ! Sous 40 °C à l'abri des UV, les huiles essentielles restent intactes et les feuilles gardent leur belle couleur verte.",
+          "Parfait ! Sous 38 °C à l'abri des UV, les huiles essentielles volatiles restent intactes et les feuilles gardent leur belle couleur verte.",
       },
       {
         label: "Les passer 2 heures au four à 95 °C en plein soleil derrière une vitre",
@@ -88,10 +88,10 @@ const CASES = [
       "Le caoutchouc se détache sans résistance et de fines bulles perlent sur le bord, mais l'odeur semble presque normale.",
     options: [
       {
-        label: "Ne PAS goûter une seule goutte ! Jeter immédiatement le contenu (et bien laver/ébouillanter le verre) : un vide rompu sur conserve peu acide est un signal d'alerte absolu",
+        label: "Ne PAS goûter ni vider à l'évier ! Avec des gants, refermer le bocal et le jeter entier en double sac fermé aux ordures ménagères (hors de portée des animaux/enfants), puis désinfecter la surface à l'eau de Javel diluée",
         ok: true,
         feedback:
-          "Sécurité irréprochable ! En cas de vide rompu ou de couvercle bombé, on ne goûte JAMAIS — même si l'odeur paraît normale.",
+          "Sécurité irréprochable ! En cas de vide rompu ou de couvercle bombé sur conserve peu acide, on ne goûte JAMAIS et on ne rince jamais le contenu cru dans l'évier (risque d'éclaboussure de toxine botulique : on jette le bocal entier fermé en double sac, ou on le détoxifie 30 min en immersion bouillante avant de le manipuler).",
       },
       {
         label: "Goûter une petite cuillère froide pour voir si c'est aigre avant de décider",

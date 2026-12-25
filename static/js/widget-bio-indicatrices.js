@@ -48,10 +48,10 @@ const CASES = [
       "Après 2 ans de non-travail du sol et de compost de surface, un fin tapis vert pomme à minuscules fleurs blanches en étoile couvre vos planches libres.",
     options: [
       {
-        label: "Se réjouir : le mouron blanc est le marqueur d'un sol vivant, meuble et équilibré ! Un simple coup de sarcloir superficiel avant graines suffit (ou on le mange en salade)",
+        label: "Se réjouir : le mouron blanc est le marqueur d'un sol vivant, meuble et équilibré ! Un simple coup de sarcloir superficiel avant graines suffit (ou on le mange en salade, sans jamais le confondre avec le mouron rouge/bleu toxique)",
         ok: true,
         feedback:
-          "Bravo ! Le mouron blanc est l'indicateur n° 1 de réussite du maraîchage sur sol vivant — très facile à désherber et délicieux cru !",
+          "Bravo ! Le mouron blanc (Stellaria media, fleurs blanches) est l'indicateur n° 1 de réussite du maraîchage sur sol vivant — très facile à désherber et comestible cru (attention : ne jamais confondre avec le mouron rouge ou bleu, Lysimachia arvensis, qui est toxique !).",
       },
       {
         label: "Paniquer et labourer à 35 cm de profondeur en épandant de la chaux vive",
@@ -88,10 +88,10 @@ const CASES = [
       "Vous créez un potager en lisière d'une parcelle granitique envahie de petite oseille (Rumex acetosella) et de fougères.",
     options: [
       {
-        label: "Suspecter un sol très acide (pH < 5,5) pauvre en calcium, mesurer le pH puis corriger progressivement (lithothamne/dolomie 150 g/m²/an + compost mûr)",
+        label: "Suspecter un sol très acide (pH < 5,5) pauvre en calcium, mesurer le pH puis corriger progressivement (calcaire broyé CaCO₃ ou dolomie 150 g/m²/an + compost mûr)",
         ok: true,
         feedback:
-          "Juste ! Ce duo acidophile invite à mesurer le pH avant de planter des choux (sensibles à la hernie sous pH 6) et à amender tout en douceur.",
+          "Juste ! Ce duo acidophile invite à mesurer le pH avant de planter des choux (sensibles à la hernie sous pH 6) et à amender tout en douceur avec du calcaire broyé terrestre ou de la dolomie (en évitant le lithothamne marin protégé).",
       },
       {
         label: "Ajouter du soufre acidifiant et du terreau de bruyère pour faire encore baisser le pH",

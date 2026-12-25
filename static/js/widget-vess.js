@@ -21,20 +21,20 @@ const VESS_PROFILES = {
     tone: "is-warn",
     summary:
       "Mottes anguleuses de 3–8 cm nécessitant une pression franche ; racines surtout dans les fissures.",
-    plan: "Un passage doux de grelinette sur sol ressuyé + couvert pivotant (radis fourrager/féverole) + 3 cm de compost mûr.",
+    plan: "Un passage doux de grelinette sur sol ressuyé + couvert pivotant (radis fourrager/féverole) + 1 à 2 cm de compost mûr.",
   },
   4: {
     code: "Sq4 — Compact (Problématique)",
     tone: "is-warn",
     summary:
       "Gros blocs durs > 10 cm à faces lisses, racines déviées à l'horizontale, faible porosité.",
-    plan: "Arrêt total du motoculteur/piétinement, décompactage progressif à la grelinette, engrais vert racinaire profond et 4–5 cm de compost.",
+    plan: "Arrêt total du motoculteur/piétinement, décompactage progressif à la grelinette sur sol ressuyé, engrais vert racinaire profond et 2 à 3 cm de compost mûr.",
   },
   5: {
     code: "Sq5 — Très compact / Asphyxié (Urgence)",
     tone: "is-warn",
     summary:
-      "Bloc massif gris-bleuté difficile à casser, odeur de vase/anaérobiose, quasi aucune racine profonde.",
+      "Bloc massif très dur difficile à casser (ou gris-bleuté anaérobie), quasi aucune racine profonde.",
     plan: "Drainez via planches légèrement surélevées (15 cm), semez un couvert pionnier ou démarrez en lasagne organique le temps que les vers percent la semelle.",
   },
 };
@@ -42,17 +42,17 @@ const VESS_PROFILES = {
 const FB_TARGETS = {
   choux: {
     label: "Choux, radis, épinards, betteraves",
-    ratio: "Dominance bactérienne (F:B ≈ 0,1 à 0,5)",
+    ratio: "Tendance bactérienne (F:B indicatif ≈ 0,1 à 0,5)",
     mulch: "Compost mûr criblé, engrais verts jeunes fauchés (trèfle, vesce, moutarde), tontes préfanées.",
   },
   equilibre: {
     label: "Tomates, courges, carottes, poireaux, laitues",
-    ratio: "Équilibre 1:1 (F:B ≈ 0,7 à 1,2)",
+    ratio: "Équilibre mixte (F:B indicatif ≈ 0,7 à 1,2)",
     mulch: "Zéro retournement + paillis de foin/paille + compost mûr équilibré feuilles/déchets verts.",
   },
   fongique: {
-    label: "Fraisiers, framboisiers, cassis, asperges, verger",
-    ratio: "Dominance fongique (F:B ≈ 2 à 10)",
+    label: "Fraisiers, framboisiers, cassis, groseilliers, verger",
+    ratio: "Dominance fongique (F:B indicatif ≈ 2 à 10)",
     mulch: "BRF (bois raméal fragmenté), copeaux de feuillus, feuilles mortes d'automne et zéro travail mécanique.",
   },
 };
@@ -71,9 +71,13 @@ const FB_TARGETS = {
   let done = isExerciseCompletedLocal("atelier-vess");
 
   function render(focusSelector = null) {
-    const rawScore = Math.round((state.aggregates * 2 + state.roots * 2 + state.smell) / 5);
+    // Protocole VESS (Ball et al.) : la note de structure dépend des agrégats et racines ; l'odeur d'anaérobiose aggrave la note mais une odeur saine ne minore jamais un blocage mécanique sévère (Sq5).
+    const structScore = Math.round((state.aggregates + state.roots) / 2);
     const hasSevereAnaerobiosis = state.smell === 5;
-    const sq = Math.max(hasSevereAnaerobiosis ? 4 : 1, Math.min(5, rawScore));
+    const sq = Math.max(
+      hasSevereAnaerobiosis ? Math.max(4, Math.min(5, structScore + 1)) : 1,
+      Math.min(5, structScore)
+    );
     const prof = VESS_PROFILES[sq];
     const fb = FB_TARGETS[state.target];
     const cottonHint =

@@ -24,9 +24,9 @@ if (host) {
       isolation: "2 à 5 m entre variétés (250 à 500 m pour le haricot d'Espagne Phaseolus coccineus, très allogame !)",
       minPlants: "10 à 20 plants sains",
       cycle: "Annuelle",
-      method: "Voie sèche : laisser les gousses sécher complètement sur pied, écosser, test de craquement + 48 h congélateur (−18 °C) anti-bruches.",
+      method: "Voie sèche : laisser les gousses sécher complètement sur pied, écosser, test de craquement (< 12 % d'humidité), puis 48–72 h au congélateur (−18 °C) en bocal hermétique anti-bruches (laisser revenir à température ambiante bocal FERMÉ 12–24 h avant ouverture pour éviter toute condensation !).",
       longevity: "3 à 5 ans",
-      trap: "Récolter des gousses encore vertes ou molles détruit la faculté germinative : attendez le stade « parchemin craquant ».",
+      trap: "Récolter des gousses encore vertes/molles OU ouvrir le bocal encore glacé (condensation fatale) détruit la faculté germinative : attendez le stade « parchemin craquant » et réchauffez bocal fermé.",
     },
     {
       id: "laitue",

@@ -45,7 +45,7 @@ explanation = "Chaque émetteur a sa spécialité : micro-aspersion fine pour la
 [[questions]]
 id = "irr-q4"
 kind = "choice"
-prompt = "Un robinet délivre 1 500 L/h. Vous posez 3 gaines T-Tape (5 L/h/m chacune) sur des planches de 15 m. Combien de planches pouvez-vous arroser SIMULTANÉMENT sur une même vanne en gardant 20 % de marge ?"
+prompt = "Une source délivre 1 500 L/h à pression de service (1 bar). Vous posez 3 gaines T-Tape (5 L/h/m chacune) sur des planches de 15 m. Combien de planches pouvez-vous arroser SIMULTANÉMENT sur une même vanne en gardant 20 % de marge ?"
 options = [
   "2 planches maximum, car chaque gaine consomme 225 L/h, soit 675 L/h pour une planche de 15 m.",
   "5 planches maximum : 1 planche consomme 225 L/h, soit 1 125 L/h pour 1 200 L/h utiles.",
@@ -53,7 +53,7 @@ options = [
   "8 planches maximum, à condition d'ouvrir la vanne principale en grand pour compenser les pertes."
 ]
 correct_index = 1
-explanation = "1 planche de 15 m avec 3 lignes à 5 L/h/m demande 225 L/h. Avec 1 500 L/h disponibles (1 200 L/h utiles), on ouvre au maximum 5 planches par secteur pour garantir une pression égale partout !"
+explanation = "1 planche de 15 m avec 3 lignes à 5 L/h/m demande 225 L/h. Avec 1 500 L/h disponibles à 1 bar (1 200 L/h utiles avec 20 % de marge), on ouvre au maximum 5 planches par secteur pour garantir une pression égale partout !"
 
 [[questions]]
 id = "irr-q5"

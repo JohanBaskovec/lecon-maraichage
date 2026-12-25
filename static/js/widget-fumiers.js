@@ -42,17 +42,17 @@ if (host) {
       pPct: 1.4,
       kPct: 0.9,
       freshSafe: false,
-      note: "Très concentré en azote ammoniacal et phosphore : à diluer avec 2 volumes de paille/feuilles et composter 6 mois minimum.",
+      note: "Très concentré en azote ammoniacal et phosphore : manipulez avec masque FFP2 (poussières/pathogènes), ne préparez jamais de « thé/purin de fientes crues », diluez avec 2 volumes de paille/feuilles et compostez à chaud (≥ 55 °C) ou 6–12 mois.",
     },
     lapin: {
-      label: "Fumier de lapin (granulés secs)",
-      doseKgM2: 1.5,
+      label: "Fumier de lapin (crottes sèches pures)",
+      doseKgM2: 0.9,
       kgPerWheelbarrow: 35,
       nPct: 1.4,
       pPct: 0.8,
       kPct: 0.9,
       freshSafe: true,
-      note: "Seul fumier froid directement utilisable en surface sans brûler les racines (en respectant tout de même le délai sanitaire sur légumes crus).",
+      note: "Les crottes sèches pures (0,5–1 kg/m²) sont froides et utilisables en surface sans brûler (en respectant le délai sanitaire sur légumes crus). Attention : une litière de clapier saturée d'urine est chaude (ammoniac) et doit être compostée avant épandage !",
     },
     laine: {
       label: "Laine de mouton brute (paillage)",
@@ -62,7 +62,7 @@ if (host) {
       pPct: 0.2,
       kPct: 4.5,
       freshSafe: true,
-      note: "Paillage anti-limaces retenant 3× son poids en eau avec libération très lente d'azote et de potasse (suint) sur 1 à 2 ans.",
+      note: "Paillage retenant 3× son poids en eau avec libération très lente d'azote et de potasse (suint) sur 1 à 2 ans. Vérifiez toujours l'absence de traitements antiparasitaires externes récents (ectoparasiticides) avant usage potager.",
     },
   };
 
@@ -89,7 +89,7 @@ if (host) {
 
     const alerts = [];
     let verdict = "ok";
-    let delay = "Aucun délai sanitaire (matière compostée ou laine brute)";
+    let delay = "Aucun délai sanitaire (matière compostée ou laine brute propre)";
 
     if (s.maturity === "frais" && !src.freshSafe) {
       verdict = "warn";
@@ -104,12 +104,15 @@ if (host) {
       verdict = "warn";
       alerts.push("Carottes, radis, oignons et ail redoutent le fumier (fourchage des racines et pourriture des bulbes) : apportez-le sur la culture précédente dans la rotation !");
     }
-    if (!s.bioCertified && (s.source === "cheval" || s.source === "bovin" || s.source === "mouton" || s.source === "lapin")) {
+    if (!s.bioCertified && s.source === "laine") {
+      verdict = "warn";
+      alerts.push("Laine issue d'élevage non bio : vérifiez auprès de l'éleveur l'absence de bains ou pour-on antiparasitaires externes (pyréthrinoïdes, organophosphorés) persistants dans le suint avant de pailler des légumes !");
+    } else if (!s.bioCertified && (s.source === "cheval" || s.source === "bovin" || s.source === "mouton" || s.source === "lapin")) {
       verdict = "warn";
       alerts.push("Origine non bio : faites impérativement le bio-essai du haricot en godet (14–21 j, jusqu'aux premières feuilles trifoliées) pour exclure l'aminopyralide, et vérifiez la date du dernier vermifuge (ivermectine).");
     }
     if (s.source === "volaille" && s.areaM2 > 0) {
-      alerts.push("Fientes très riches en phosphore : ne pas répéter chaque année au même endroit (risque de blocage mycorhizien).");
+      alerts.push("Fientes très riches en phosphore : ne pas répéter chaque année au même endroit (risque de blocage mycorhizien) et portez un masque FFP2 au curage.");
     }
 
     return { src, totalKg, wheelbarrows, nG, pG, kG, delay, alerts, verdict };
@@ -189,7 +192,7 @@ if (host) {
           <select class="season-select" data-s="cropType">
             <option value="gourmand" ${state.cropType === "gourmand" ? "selected" : ""}>Légumes gourmands (courges, tomates, choux, pommes de terre)</option>
             <option value="cru" ${state.cropType === "cru" ? "selected" : ""}>Légumes feuilles crus (laitues, épinards, mâche, fraises)</option>
-            <option value="racine" ${state.cropType === "racine" ? "selected" : ""}>Racines &amp; Alliacées (carottes, radis, oignons, ail)</option>
+            <option value="racine" ${state.cropType === "racine" ? "selected" : ""}>Racines &amp; Allioïdées (ex-Alliacées : carottes, radis, oignons, ail)</option>
           </select>
         </label>
 

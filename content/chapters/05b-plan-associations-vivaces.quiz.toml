@@ -55,7 +55,7 @@ id = "plan-q5"
 prompt = "Remettez dans le bon ordre les 4 étapes pour aménager un carré potager productif sur petite surface :"
 steps = [
   "Choisir un emplacement recevant au moins 5 à 6 h de soleil et monter un cadre en bois non traité (largeur max 120 cm)",
-  "Remplir sur 30–35 cm d'un mélange terre végétale franche + compost mûr plutôt que du terreau pur",
+  "Remplir sur 30–35 cm d'un mélange terre végétale franche + compost mûr au sol (ou substrat allégé sans terre sur balcon)",
   "Planter les légumes hauts (tomates cerises) côté Nord et les légumes bas + aromatiques côté Sud",
   "Poser un paillis de 5–6 cm et installer un arrosage régulier (ou une oya) pour éviter le dessèchement rapide du bac"
 ]

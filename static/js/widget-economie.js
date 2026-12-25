@@ -34,35 +34,45 @@ if (host) {
     const rawCa = (s.openFieldM2 * st.caPerM2Open + s.tunnelM2 * st.caPerM2Tunnel) * ch.priceMult * phaseFactor;
     const ca = Math.round(rawCa / 100) * 100;
 
-    // Charges: fixed base (assurance, compta, amort. mini) + variable 32%
+    // Charges d'exploitation + amortissements (~28 % variables + fixes), puis cotisations MSA (~35 % du résultat avant MSA, cotisation minimale ~2 800 €/an)
     const fixedCharges = 4200 + Math.round(s.tunnelM2 * 3.5);
-    const variableCharges = Math.round(ca * 0.30);
-    const totalCharges = fixedCharges + variableCharges;
-    const netAnnual = Math.max(0, ca - totalCharges);
+    const variableCharges = Math.round(ca * 0.28);
+    const opCharges = fixedCharges + variableCharges;
+    const grossProfit = ca - opCharges;
+    const msa = grossProfit > 0 ? Math.max(2800, Math.round(grossProfit * 0.35)) : 2800;
+    const totalCharges = opCharges + msa;
+    const netAnnual = ca - totalCharges;
     const netMonthly = Math.round(netAnnual / 12);
 
-    // Weekly hours averaged across active weeks (peak summer is ~1.22x average)
+    // Le pic estival dépend de la surface et de la gamme (indépendant de la pause hivernale) ; les semaines d'hiver ajoutent une charge légère d'entretien/vente.
     const baseWeeklyHours = ((s.openFieldM2 / 100) * st.hPer100M2 + (s.tunnelM2 / 100) * (st.hPer100M2 * 1.6)) * ch.hoursMult + 8;
-    const avgWeeklyHours = Math.round(baseWeeklyHours * (44 / s.weeksWorked));
-    const peakSummerHours = Math.round(avgWeeklyHours * 1.22);
-    const hourlyNet = avgWeeklyHours > 0 ? Number((netAnnual / (avgWeeklyHours * s.weeksWorked)).toFixed(1)) : 0;
+    const peakSummerHours = Math.round(baseWeeklyHours * 1.24);
+    const annualHours = Math.round(baseWeeklyHours * 44 + Math.max(0, s.weeksWorked - 44) * 18);
+    const avgWeeklyHours = Math.round(annualHours / s.weeksWorked);
+    const hourlyNet = annualHours > 0 ? Number((netAnnual / annualHours).toFixed(1)) : 0;
 
     const basketsEq = Math.round(ca / (22 * Math.min(42, s.weeksWorked - 2)));
 
     let verdict = "ok";
-    let msg = `Modèle équilibré et durable : ~${basketsEq} paniers/sem. équivalents, ${netMonthly.toLocaleString("fr-FR")} € nets/mois et ${52 - s.weeksWorked} semaines de coupure hivernale !`;
-    if (peakSummerHours > 58) {
+    let msg = `Modèle équilibré et durable : ~${basketsEq} paniers/sem. équivalents, ${netMonthly.toLocaleString("fr-FR")} € nets/mois (après charges, amortissements et MSA) et ${52 - s.weeksWorked} semaines de coupure hivernale !`;
+    if (netAnnual <= 0) {
+      verdict = "warn";
+      msg = `DÉFICIT D'EXPLOITATION (${netMonthly.toLocaleString("fr-FR")} €/mois, soit ${netAnnual.toLocaleString("fr-FR")} €/an après charges et MSA ~${msa.toLocaleString("fr-FR")} €) ! Augmentez la surface sous tunnels, passez sur une gamme à forte marge horaire ou sécurisez une trésorerie/aide au démarrage (ARE, DJA).`;
+    } else if (peakSummerHours > 58) {
       verdict = "warn";
       msg = `RISQUE DE BURN-OUT (${peakSummerHours} h/sem. en pic d'été pour 1 personne) ! Réduisez la surface cultivée, embauchez un saisonnier d'été ou basculez vers une gamme à plus haute marge horaire.`;
     } else if (s.weeksWorked >= 50) {
       verdict = "warn";
       msg = `Attention : seulement ${52 - s.weeksWorked} semaine${52 - s.weeksWorked > 1 ? "s" : ""} de pause par an ! Bloquez au moins 4 à 6 semaines sans vente en hiver (Perséphone) pour tenir sur 10 ans.`;
-    } else if (netMonthly < 1100 && s.yearPhase === "croisiere") {
+    } else if (netMonthly < 1100) {
       verdict = "warn";
-      msg = `Revenu modeste (${netMonthly.toLocaleString("fr-FR")} €/mois en croisière) : augmentez la part de tunnels froids (très haute valeur au m²) ou orientez la gamme vers les cultures à forte marge horaire (mesclun, primeurs, herbes).`;
+      msg =
+        s.yearPhase === "an1"
+          ? `Démarrage prudent en Année 1 (${netMonthly.toLocaleString("fr-FR")} € nets/mois après MSA) : prévoyez une trésorerie de sécurité ou un complément de revenu le temps d'atteindre le régime de croisière.`
+          : `Revenu modeste (${netMonthly.toLocaleString("fr-FR")} € nets/mois en croisière après MSA) : augmentez la part de tunnels froids (très haute valeur au m²) ou orientez la gamme vers les cultures à forte marge horaire (mesclun, primeurs, herbes).`;
     }
 
-    return { totalM2, ca, totalCharges, netAnnual, netMonthly, avgWeeklyHours, peakSummerHours, hourlyNet, basketsEq, verdict, msg };
+    return { totalM2, ca, opCharges, msa, totalCharges, netAnnual, netMonthly, avgWeeklyHours, peakSummerHours, hourlyNet, basketsEq, verdict, msg };
   }
 
   function render() {
@@ -175,9 +185,9 @@ if (host) {
             <small>~${r.basketsEq} paniers/sem. (${r.totalM2.toLocaleString("fr-FR")} m² utiles)</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Revenu net mensuel (après charges)</span>
-            <strong class="calc-kpi-val">${r.netMonthly.toLocaleString("fr-FR")} € / mois</strong>
-            <small>Charges est. : ${r.totalCharges.toLocaleString("fr-FR")} € / an (${String(r.hourlyNet).replace(".", ",")} €/h net)</small>
+            <span class="calc-kpi-label">Revenu net mensuel (après charges &amp; MSA)</span>
+            <strong class="calc-kpi-val ${r.netAnnual <= 0 ? "is-danger" : ""}">${r.netMonthly.toLocaleString("fr-FR")} € / mois</strong>
+            <small>Charges ${r.opCharges.toLocaleString("fr-FR")} € + MSA ${r.msa.toLocaleString("fr-FR")} €/an (${String(r.hourlyNet).replace(".", ",")} €/h net)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Temps de travail moyen / pic été</span>

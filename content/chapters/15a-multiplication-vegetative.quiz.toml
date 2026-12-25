@@ -60,4 +60,4 @@ id = "bou-q5"
 kind = "boolean"
 prompt = "Vrai ou Faux : Pour réussir une bouture herbacée ou semi-aoûtée, le substrat idéal est un mélange léger et pauvre (50 % terreau fin + 50 % sable grossier ou perlite) plutôt que du compost riche pur."
 answer = true
-explanation = "Vrai ! Les jeunes cals racinaires exigent avant tout de l'oxygène et de l'humidité régulière : un substrat trop riche et compact provoque la pourriture de la base avant même l'enracinement."
+explanation = "Vrai ! Le cal cicatriciel et les jeunes racines adventives exigent avant tout de l'oxygène et une humidité régulière : un substrat trop riche et compact provoque la pourriture de la base avant même l'enracinement."

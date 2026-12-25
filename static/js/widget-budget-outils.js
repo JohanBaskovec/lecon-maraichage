@@ -117,7 +117,7 @@ if (host) {
       tone: "trap",
       trap: true,
       trapMsg:
-        "Bêche plate : utilisée pour bêcher les planches, elle retourne les horizons (bactéries aérobies étouffées en profondeur, anaérobies exposées à l'air) et sectionne les vers de terre !",
+        "Bêche plate : utilisée pour bêcher les planches, elle inverse les horizons vivants, bouleverse la vie aérobie de surface, fragmente les réseaux mycorhiziens et sectionne les galeries des vers de terre !",
       desc: "Outil de terrassement : utile pour planter un arbre, mais à éviter pour préparer les planches potagères.",
       icon: toolThumb("glossaire-beche.webp", "Bêche plate"),
     },

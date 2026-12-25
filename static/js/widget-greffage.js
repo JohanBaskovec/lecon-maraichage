@@ -83,15 +83,15 @@ const CASES = [
   },
   {
     id: "gre-5",
-    title: "Débuter le greffage des melons/concombres sur courge avec un taux maximal de succès",
+    title: "Débuter le greffage des concombres sur courge de Siam avec un taux maximal de succès",
     scene:
-      "Vous voulez greffer 6 concombres sur courge à feuilles de figuier (courge de Siam) sans enceinte climatique sophistiquée.",
+      "Vous voulez greffer 6 concombres sur courge à feuilles de figuier (Cucurbita ficifolia, courge de Siam) sans enceinte climatique sophistiquée.",
     options: [
       {
         label: "Utiliser le greffage par approche en languette : les deux plantes gardent leurs propres racines côte à côte pendant les 7 jours de soudure avant sevrage",
         ok: true,
         feedback:
-          "Excellente technique ! Comme le greffon continue à boire par ses propres racines pendant toute la cicatrisation, le risque de flétrissement est quasi nul.",
+          "Excellente technique ! Comme le greffon continue à boire par ses propres racines pendant toute la cicatrisation, le risque de flétrissement est quasi nul. Note : la courge de Siam (C. ficifolia) est dédiée au concombre — pour le melon, utilisez un porte-greffe hybride C. maxima × C. moschata !",
       },
       {
         label: "Greffer le concombre sur une tige de tomate Arnold",

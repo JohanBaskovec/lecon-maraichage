@@ -49,7 +49,7 @@ Le **savon noir liquide** (savon potassique) agit par contact principalement en 
 ### Trois autres ravageurs à savoir repérer rapidement
 
 Au fil de votre première saison, vous croiserez probablement trois autres classiques du potager :
-- **La mouche de la carotte** (*Psila rosae*) : sa petite larve blanche creuse des galeries couleur rouille dans les racines, surtout attirée par l'odeur du feuillage froissé lors de l'éclaircissage. Parade fiable : **filet anti-insectes à maille fine** sur une planche en rotation, et éclaircissage le soir en évacuant les fanes arrachées.
+- **La mouche de la carotte** (*Chamaepsila rosae*, ex-*Psila rosae*) : sa petite larve blanche creuse des galeries couleur rouille dans les racines, surtout attirée par l'odeur du feuillage froissé lors de l'éclaircissage. Parade fiable : **filet anti-insectes à maille fine (0,8 mm)** sur une planche en rotation, et éclaircissage **tôt le matin ou par temps frais et légèrement venteux** (jamais en soirée calme : son pic de vol est 16 h–20 h !), en évacuant aussitôt les fanes et en arrosant légèrement le rang.
 - **Le doryphore** (*Leptinotarsa decemlineata*) : coléoptère jaune rayé de noir et larves rouge-orangé très voraces sur **pommes de terre et aubergines** (Solanacées). En petit potager manuel, un **ramassage régulier à la main** (adultes, pontes jaunes sous les feuilles et larves) suffit à sauver la récolte.
 - **Les taupins (« vers fil de fer », *Agriotes* spp.)** : larves fines, rigides et jaune-cuivré vivant **3 à 5 ans dans le sol** — leurs dégâts persistent donc souvent **3 à 4 ans après l'occultation d'une ancienne pelouse ou prairie** (avec fréquemment un pic en années 2 et 3, une fois les racines de graminées en décomposition disparues) ! Ils percent pommes de terre, carottes et collets de jeunes laitues. Vous pouvez en piéger une bonne partie en enterrant des demi-pommes de terre piquées sur un bâtonnet (relevées chaque semaine) et en maintenant de bonnes rotations.
 
@@ -61,15 +61,15 @@ Plutôt que de pulvériser quoi que ce soit, les maraîchers bio professionnels 
 
 - Il laisse passer **l'air, la pluie et le soleil**, sans surchauffer les plants en été (contrairement aux plastiques).
 - Il dure **8 à 10 ans** s'il est rangé à l'abri du soleil l'hiver.
-- Une maille standard de **0,8 × 0,8 mm** protège efficacement les choux (piéride), les carottes (mouche de la carotte) et les poireaux (teigne) ; en revanche, face aux minuscules **altises** (radis, navets, roquette), elle n'est pas étanche à 100 % — il faut une maille très fine de **0,4 à 0,6 mm** pour une barrière vraiment efficace.
+- Une maille standard de **0,8 × 0,8 mm** protège efficacement les choux (piéride), les carottes (mouche de la carotte) et les poireaux (teigne et mouche mineuse, **à condition que le filet tendu sur arceaux ne touche jamais le feuillage**, sinon la mineuse pond à travers la maille !) ; en revanche, face aux minuscules **altises** (radis, navets, roquette), elle n'est pas étanche à 100 % — il faut une maille très fine de **0,4 à 0,6 mm** pour une barrière vraiment efficace.
 - **Règle de terrain vitale (filet + rotation)** : **ne posez jamais un filet anti-insectes sur une planche qui portait la même famille botanique l'année précédente !** Les pupes hivernantes de la mouche de la carotte ou de la mouche du chou émergeraient *à l'intérieur* du filet, piégées avec votre nouvelle culture et protégées de leurs propres prédateurs.
 - **Attention à la pollinisation** : retirez impérativement le filet dès l'apparition des fleurs sur les **Cucurbitacées** de plein champ (courgettes, courges, concombres, melons), dont les fleurs mâles et femelles séparées (plantes **monoïques** ; la plupart des **melons** sont **andromonoïques**, portant des fleurs mâles et des fleurs hermaphrodites qui dépendent tout de même des insectes) ont **strictement besoin des abeilles et bourdons** pour féconder les fruits ! *(Exception notable : les **concombres parthénocarpiques** de serre fructifient sans pollinisation. À l'inverse, la **tomate** — comme le haricot et le pois — est **autogame** : ses fleurs s'autopollinisent par simple vibration du vent, même si les bourdons améliorent légèrement la nouaison.)*
 
 :::terrain Prévenir le mildiou sans produit miracle
 Les grandes maladies cryptogamiques — dont le **mildiou** (*Phytophthora infestans*, un **oomycète** et non un vrai champignon, redoutable sur tomate et pomme de terre), l'**alternariose** ou l'**oïdium** sur courgette — ne se guérissent presque jamais une fois installées : **elles se préviennent**. Votre bouclier de base en 4 points :
-1. **Espacez bien vos plants** (60–70 cm entre tomates) pour que le vent sèche les feuilles en quelques minutes après la rosée.
+1. **Espacez bien vos plants** (60–70 cm entre tomates) pour que le vent sèche les feuilles en quelques minutes après la rosée (décisif face aux spores aéroportées du mildiou).
 2. **Arrosez toujours au pied**, jamais sur le feuillage ([chapitre 6.1](/cours/pailler-et-arroser)).
-3. **Paillez le sol** pour éviter que la pluie ne projette des éclaboussures de terre chargées de spores sur les feuilles basses.
+3. **Paillez le sol** pour éviter que la pluie ne projette des éclaboussures de terre chargées de spores sur les feuilles basses (notamment pour l'**alternariose** et la **septoriose**).
 4. **Respectez les rotations sur 4 ans**, éliminez les repousses de pommes de terre oubliées et retirez dès l'apparition toute feuille basse jaunie qui touche le sol.
 :::
 

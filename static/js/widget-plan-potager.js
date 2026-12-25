@@ -28,7 +28,7 @@ const ZONE_OPTIONS = [
     id: "carottes-poireaux",
     label: "Carottes & poireaux alternés",
     height: "moyenne",
-    family: "Apiacées / Alliacées",
+    family: "Apiacées / Amaryllidacées (Allioïdées)",
     heightLabel: "Moyenne (40 cm)",
     cls: "rot-racines",
   },
@@ -61,7 +61,7 @@ const WEED_STRATEGIES = [
     id: "grelinette-extraction",
     label: "Soulever à la grelinette sur sol ressuyé et extraire les rhizomes entiers à la main",
     ok: true,
-    note: "Exact ! En soulevant sans trancher puis en retirant les filaments blancs entiers (séchés au soleil), vous assainissez durablement la planche.",
+    note: "Exact ! En soulevant sans trancher puis en retirant les filaments blancs entiers (évacués hors planche et séchés à mort sur dalle/bâche, jamais laissés sur terre humide), vous assainissez durablement la planche.",
   },
   {
     id: "tonte-rase",

@@ -19,19 +19,21 @@ if (host) {
     let verdict = "ok";
     const notes = [];
 
+    const contractorCost = Math.round(450 + (s.vegAreaM2 / 10000) * 850);
+
     if (s.vegAreaM2 < 3000) {
       recommendation = "Outillage manuel + prestataire ponctuel si besoin";
       annualCost = 450;
       notes.push("Sous 3 000 m² cultivés, le temps d'attelage/dételage (40 min) dépasse souvent le temps de travail réel : privilégiez grelinette, houe maraîchère et éventuellement un prestataire 2 fois/an.");
     } else if (!s.wantsDailyCare) {
       recommendation = s.vegAreaM2 >= 10000 ? "Tracteur CTF / CUMA ou prestataire traction animale" : "Porte-outils + batterie (ou prestataire traction animale)";
-      annualCost = s.vegAreaM2 >= 10000 ? 4800 : 1400;
+      annualCost = s.vegAreaM2 >= 10000 ? 4800 : Math.max(1400, contractorCost);
       notes.push("Sans envie durable d'assurer les soins 365 j/an, ne prenez jamais d'équidé : recourez plutôt à un prestataire local en traction animale.");
     } else if (s.pastureM2 < 8000) {
       verdict = "warn";
       recommendation = "Prestataire traction animale (prairie insuffisante pour détenir un équidé)";
-      annualCost = 900;
-      notes.push(`Prairie disponible trop réduite (${(s.pastureM2 / 10000).toFixed(2).replace(".", ",")} ha) : un âne + compagnon demande au moins 0,8–1 ha, et un cheval + compagnon 1,5–2 ha.`);
+      annualCost = contractorCost;
+      notes.push(`Prairie disponible trop réduite (${(s.pastureM2 / 10000).toFixed(2).replace(".", ",")} ha) : un âne + compagnon demande au moins 0,8–1 ha, un cheval + âne 1,5–2 ha et une paire de chevaux de trait 2–3 ha.`);
     } else if (s.vegAreaM2 < 8000) {
       recommendation = "Âne maraîcher (+ compagnon) + porte-outils léger";
       annualCost = 1450;
@@ -42,14 +44,14 @@ if (host) {
       recommendation = s.vegAreaM2 <= 10000
         ? "Âne maraîcher (+ compagnon) — prairie trop juste pour un cheval"
         : "Prestataire traction animale ou prairie ≥ 1,5 ha (insuffisante pour un cheval)";
-      annualCost = s.vegAreaM2 <= 10000 ? 1450 : 1200;
+      annualCost = s.vegAreaM2 <= 10000 ? 1450 : contractorCost;
       manureTons = s.vegAreaM2 <= 10000 ? 4 : 0;
-      notes.push(`Prairie insuffisante (${(s.pastureM2 / 10000).toFixed(2).replace(".", ",")} ha) pour un cheval de trait + compagnon (1,5–2 ha requis) : orientez-vous vers un âne maraîcher (≤ 1 ha cultivé) ou un prestataire.`);
+      notes.push(`Prairie insuffisante (${(s.pastureM2 / 10000).toFixed(2).replace(".", ",")} ha) pour un cheval de trait + compagnon âne (1,5–2 ha ; 2–3 ha pour deux chevaux de trait) : orientez-vous vers un âne maraîcher (≤ 1 ha cultivé) ou un prestataire.`);
     } else {
-      recommendation = "Cheval de trait léger (+ compagnon) + Kassine / porte-outils";
+      recommendation = "Cheval de trait léger (+ compagnon âne ; 2–3 ha pour une paire) + Kassine / porte-outils";
       annualCost = 2900;
       manureTons = 9;
-      notes.push("Configuration adaptée à un cheval de trait léger (Comtois, Fjord, Breton léger) avec porte-outils sur roues travaillant uniquement dans les passe-pieds.");
+      notes.push("Configuration adaptée à un cheval de trait léger (Comtois, Fjord, Breton léger) avec porte-outils sur roues travaillant uniquement dans les passe-pieds (prévoyez 2–3 ha si vous détenez deux chevaux de trait).");
     }
 
     if (s.experience === "debutant" && (recommendation.includes("Cheval") || recommendation.includes("Âne"))) {

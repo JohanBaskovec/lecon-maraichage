@@ -10,7 +10,7 @@ if (host) {
     { id: "solanacees", name: "Solanacées", color: "#c44d34", icon: "🍅", clue: "Fleur en étoile • gourmandes" },
     { id: "brassicacees", name: "Brassicacées", color: "#2f7a4d", icon: "🥦", clue: "Fleur en croix • ex-Crucifères (choux)" },
     { id: "apiacees", name: "Apiacées", color: "#d4842a", icon: "🥕", clue: "Fleur en ombelle • aromatiques" },
-    { id: "alliacees", name: "Alliacées", color: "#7e57a8", icon: "🧅", clue: "Bulbe ou fût • odeur soufrée" },
+    { id: "alliacees", name: "Allioïdées (Amaryllidacées)", color: "#7e57a8", icon: "🧅", clue: "Ex-Alliacées • bulbe ou fût soufré" },
     { id: "fabacees", name: "Fabacées", color: "#2e856e", icon: "🫘", clue: "Gousses • fixent l'azote" },
     { id: "cucurbitacees", name: "Cucurbitacées", color: "#b59226", icon: "🎃", clue: "Coureuses à vrilles • compost" },
     { id: "amaranthacees", name: "Amaranthacées", color: "#a83c5e", icon: "🥬", clue: "Ex-Chénopodiacées • peu gourmandes" },
@@ -23,10 +23,10 @@ if (host) {
       id: "pomme-de-terre",
       name: "Pomme de terre",
       emoji: "🥔",
-      teaser: "Tubercule souterrain, feuillage riche en solanine.",
+      teaser: "Tubercule souterrain, feuillage riche en glycoalcaloïdes (solanine).",
       family: "solanacees",
       rotationClue:
-        "Même famille que la tomate et l'aubergine : elles partagent le mildiou et les doryphores, donc jamais l'une après l'autre !",
+        "Même famille que la tomate et l'aubergine : elles partagent doryphores, maladies du sol (verticilliose, alternariose) et repousses de tubercules porteuses de mildiou — jamais l'une après l'autre !",
     },
     {
       id: "radis",
@@ -41,7 +41,7 @@ if (host) {
       id: "fenouil",
       name: "Fenouil",
       emoji: "🌿",
-      teaser: "Bulbe croquant au goût anisé et feuillage plumeux.",
+      teaser: "Faux-bulbe croquant (gaines foliaires charnues) au goût anisé et feuillage plumeux.",
       family: "apiacees",
       rotationClue:
         "Même famille que la carotte, le céleri et le persil : plante à ombelle qui attire les insectes auxiliaires, à alterner avec d'autres familles.",
@@ -53,7 +53,7 @@ if (host) {
       teaser: "Long fût blanc surmonté de feuilles plates en éventail.",
       family: "alliacees",
       rotationClue:
-        "Cousin de l'oignon, de l'ail et de l'échalote : ne les faites jamais suivre sur la même planche pour couper le cycle de la mouche mineuse.",
+        "Cousin de l'oignon, de l'ail et de l'échalote : ne les faites jamais suivre sur la même planche pour couper le cycle de la pourriture blanche, des nématodes et de la mouche mineuse.",
     },
     {
       id: "betterave",

@@ -48,8 +48,8 @@ Sur une planche de 80 cm de large, cultiver à la verticale multiplie par deux o
 
 **Butter** consiste à ramener de la terre meuble (ou un mélange terre + compost/paillis) en butte au pied d'une culture à l'aide de la houe ou du râteau. Deux légumes en dépendent directement :
 
-1. **La pomme de terre (Solanacées)** : ses tubercules ne sont pas des racines, mais des **extrémités renflées de tiges souterraines** (*stolons*) qui naissent au-dessus du tubercule-mère. Butter en deux fois (quand les tiges atteignent 15–20 cm, puis 2 semaines plus tard sur 15–20 cm de hauteur) offre davantage d'étages de tubercules et surtout **bloque la lumière**. Une pomme de terre exposée au soleil verdit (production de chlorophylle) et synthétise de la **solanine**, un glycoalcaloïde toxique amer qui résiste à la cuisson.
-2. **Le poireau (Amaryllidacées — sous-famille des Allioidées, ex-Alliacées)** : privé de lumière, le bas des feuilles engainantes cesse de produire de la chlorophylle et reste **tendre, doux et blanc** (*blanchiment*). En plantant d'abord le poireau au fond d'un sillon de 12–15 cm (voir [Chapitre 4.2](/cours/semis-en-godets)) puis en comblant progressivement le sillon au fil de l'été sans jamais faire tomber de terre dans le cœur des feuilles, on obtient un long fût blanc sans effort.
+1. **La pomme de terre (Solanacées)** : ses tubercules ne sont pas des racines, mais des **extrémités renflées de tiges souterraines** (*stolons*) qui naissent au-dessus du tubercule-mère. Butter en deux fois (quand les tiges atteignent 15–20 cm, puis 2 semaines plus tard sur 15–20 cm de hauteur) offre davantage d'étages de tubercules et surtout **bloque la lumière**. Une pomme de terre exposée au soleil verdit (production de chlorophylle, signal d'alerte visuel) et synthétise en parallèle des **glycoalcaloïdes incolores toxiques** (**α-solanine** et **α-chaconine**), amers et résistants à la cuisson.
+2. **Le poireau (Amaryllidacées — sous-famille des Allioïdées, ex-Alliacées)** : privé de lumière, le bas des feuilles engainantes cesse de produire de la chlorophylle et reste **tendre, doux et blanc** (*blanchiment*). En plantant d'abord le poireau au fond d'un sillon de 12–15 cm (voir [Chapitre 4.2](/cours/semis-en-godets)) puis en comblant progressivement le sillon au fil de l'été sans jamais faire tomber de terre dans le cœur des feuilles, on obtient un long fût blanc sans effort.
 
 {{figure:ramage-buttage-planche.webp|Planche 2 — À gauche : tipis et rames en noisetier permettant aux pois et haricots de produire à la verticale. À droite : coupe du buttage des pommes de terre (tubercules protégés de la lumière) et du blanchiment des fûts de poireaux.|Illustration botanique comparant le ramage en noisetier des légumineuses grimpantes et le buttage des pommes de terre et poireaux}}
 
@@ -84,7 +84,7 @@ Avant d'installer un récupérateur d'eau, faites le calcul réel : en été, un
 :::retenir Les 4 règles d'or de l'entretien d'été
 1. **Connaître le port** avant de tailler une tomate : on pince les gourmands des *indéterminées*, on laisse tranquilles les *déterminées*.
 2. **Tuteurer et attacher tôt** (en « 8 » souple) : un piquet posé avant plantation ne blesse aucune racine.
-3. **Butter à l'abri de la lumière** : les pommes de terre restent saines (sans solanine verte) et les poireaux blanchissent.
+3. **Butter à l'abri de la lumière** : les pommes de terre restent saines (sans verdissement ni glycoalcaloïdes toxiques) et les poireaux blanchissent.
 4. **Déléguer l'arrosage aux racines** : goutte-à-goutte gravitaire sous paillis ou oyas dès que le potager dépasse 30–40 m².
 :::
 

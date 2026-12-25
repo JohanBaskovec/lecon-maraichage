@@ -272,21 +272,24 @@ if (host) {
       };
     }
 
+    const isSummerPlastic = sc.hasRhizomes && s.method === "bache_noire";
     return {
       grassState: sc.hasRhizomes ? "Chiendent épuisé (liseron très affaibli)" : "Pelouse transformée en humus !",
       grassTone: "ok",
-      wormsState: "Très élevée (turricules & galeries)",
+      wormsState: isSummerPlastic
+        ? "En profondeur l'été (recolonisation rapide après retrait)"
+        : "Très élevée (turricules & galeries)",
       wormsTone: "ok",
       ready: true,
       readyLabel: "✓ Prêt à planter !",
       readyTone: "ok",
       progress: 1,
-      humusLevel: 1,
-      wormCount: 9,
+      humusLevel: isSummerPlastic ? 0.78 : 1,
+      wormCount: isSummerPlastic ? 5 : 9,
       verdictTone: "is-ok",
       msg: sc.hasRhizomes
-        ? `Défi 2 réussi ! Après ${w} semaines sous bâche ensilage opaque en saison chaude sur sol humide et ras, les rhizomes superficiels du chiendent rampant (5–15 cm) ont épuisé leurs réserves. Pour le liseron des champs (racines traçantes très profondes), tirez régulièrement les rares repousses à la main (ou prolongez 12–24 mois sur foyer très dense). Retirez la bâche, apportez 2 cm de compost mûr : la terre est grumeleuse et prête à planter !`
-        : `Défi 1 réussi ! En ${w} semaines (${s.method === "carton_paille" ? "carton mouillé + paille/compost" : "bâche ensilage opaque"} sur pelouse tondue et arrosée), les vers de terre ont aéré et digéré le gazon en un lit sombre et grumeleux, sans un seul coup de motoculteur !`,
+        ? `Défi 2 réussi ! Après ${w} semaines sous bâche ensilage opaque en saison chaude sur sol humide et ras, les rhizomes superficiels du chiendent rampant (5–15 cm) ont épuisé leurs réserves. Sous plastique noir en plein été, les vers descendent au frais en profondeur ; dès la bâche retirée avec 1 à 2 cm de compost mûr et un paillis frais, ils remontent vite ! Pour le liseron des champs (racines traçantes très profondes), tirez régulièrement les rares repousses à la main (ou prolongez 12–24 mois sur foyer très dense).`
+        : `Défi 1 réussi ! En ${w} semaines (${s.method === "carton_paille" ? "carton mouillé digéré sur place + paille/compost" : "bâche ensilage opaque"} sur pelouse tondue et arrosée), les vers de terre ont aéré et digéré le gazon en un lit sombre et grumeleux, sans un seul coup de motoculteur !`,
     };
   }
 
@@ -504,7 +507,13 @@ if (host) {
       stage.innerHTML = `
         ${renderSoilSvg(state, r)}
         <div class="occ-stage-caption">
-          <span>${r.ready ? "Couverture retirée : humus noir grumeleux prêt à recevoir vos plants !" : `Observation en coupe à la semaine ${state.weeks}`}</span>
+          <span>${
+            r.ready
+              ? state.method === "bache_noire"
+                ? "Bâche retirée : sol sombre et grumeleux prêt à recevoir compost et plants !"
+                : "Carton digéré sur place : écartez légèrement le paillis restant pour planter !"
+              : `Observation en coupe à la semaine ${state.weeks}`
+          }</span>
           <span>${sc.hasRhizomes ? "Présence initiale : chiendent (rhizomes superficiels) & liseron (racines traçantes profondes)" : "Présence initiale : pelouse annuelle/vivace classique"}</span>
         </div>
       `;

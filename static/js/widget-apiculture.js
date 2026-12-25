@@ -15,9 +15,11 @@ if (host) {
   let interactions = 0;
 
   function compute(s) {
-    const honeyPerHive = s.hasFlora9m ? 18 : 11;
+    const zoneFactor = s.zone === "urbain" ? 0.85 : s.zone === "periurbain" ? 0.95 : 1.0;
+    const honeyPerHive = Math.round((s.hasFlora9m ? 18 : 11) * zoneFactor);
     const honeyKg = s.hives * honeyPerHive;
-    const waxG = s.hives * 320;
+    // La cire d'opercules représente environ 1,3–1,5 % du poids du miel extrait (~14 g/kg)
+    const waxG = Math.round(honeyKg * 14);
     const capex = 320 + s.hives * 240;
 
     const alerts = [];
@@ -43,6 +45,7 @@ if (host) {
       alerts.push("Plantez une trame mellifère 9 mois (saule, phacélie, bourrache, trèfle, thym, lierre) pour éviter les disettes d'août et soutenir tous les pollinisateurs.");
     }
     alerts.push("Obligatoire dès la 1ʳᵉ ruche : déclaration annuelle NAPI (sept.–déc.) et protocole sanitaire bio contre Varroa destructor.");
+    alerts.push("Sécurité alimentaire (ANSES / OMS) : ne JAMAIS donner de miel aux nourrissons de moins de 1 an (risque de botulisme infantile).");
 
     return { honeyKg, waxG, capex, alerts, verdict };
   }

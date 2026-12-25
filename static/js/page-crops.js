@@ -231,16 +231,30 @@ function initCropsDirectory() {
 
 const TOKEN_STOPWORDS = new Set(["les", "des", "une", "aux", "par", "sur", "pour", "avec", "sans", "dans", "vert", "doux", "rouge", "blanc", "noir", "jaune", "nain", "petit", "gros", "garde", "hiver", "printemps", "ete", "automne", "feuille", "feuilles", "fleur", "jets", "pomme", "terre", "douce", "annuelles", "vivaces", "non", "coureuse", "coureur", "tous", "mois", "cuba"]);
 const INVARIANT_S = new Set(["mais", "radis", "pois", "cassis", "panais"]);
+const XERIC_CROPS = new Set(["pois-chiche-lentille", "aromatiques-vivaces"]);
+const WATER_HUNGRY_CROPS = new Set(["celeri", "courgette", "courge", "concombre", "carotte", "laitue", "epinard", "poireau", "fraisier", "fraise", "chou-fleur", "chou-pomme-kale", "chou-bruxelles"]);
+
+function baseBotanicalFamilies(crop) {
+  const raw = norm(crop.family || "").split("(")[0];
+  return raw
+    .split("/")
+    .map((f) => f.replace(/[^a-z0-9]+/g, " ").trim())
+    .filter((f) => f.length >= 5);
+}
 
 function cropTokens(crop) {
   const base = norm(crop.name.split("(")[0]).trim();
-  const tokens = [base, norm(crop.slug.replace(/-/g, " ")).trim()];
+  const slugWords = norm(crop.slug.replace(/-/g, " ")).trim();
+  const tokens = [base, slugWords];
+  const isPoisChiche = crop.slug === "pois-chiche-lentille";
   for (const part of base.split(/[,/&]+|\bet\b/)) {
-    const t = part.trim();
+    const t = part.replace(/-/g, " ").trim();
     if (t.length >= 3) tokens.push(t);
     if (t.endsWith("s") && t.length >= 4 && !INVARIANT_S.has(t)) tokens.push(t.slice(0, -1));
     for (const w of t.split(/\s+/)) {
       if (w.length >= 3 && !TOKEN_STOPWORDS.has(w)) {
+        // Prevent "pois chiche" from matching bare "pois" (garden pea)
+        if (isPoisChiche && w === "pois") continue;
         tokens.push(w);
         if (w.endsWith("s") && w.length >= 4 && !INVARIANT_S.has(w)) tokens.push(w.slice(0, -1));
       }
@@ -252,8 +266,11 @@ function cropTokens(crop) {
 function listMentionsCrop(list, crop) {
   if (!Array.isArray(list) || !list.length) return false;
   const hay = ` ${norm(list.join(" | ")).replace(/[^a-z0-9]+/g, " ")} `;
-  const fam = norm(crop.family || "").split("(")[0].trim().replace(/[^a-z0-9]+/g, " ");
-  if (fam.length >= 6 && hay.includes(` ${fam} `)) return true;
+  const fams = baseBotanicalFamilies(crop);
+  if (crop.family_key === "alliacees") fams.push("alliacees", "allioidees");
+  for (const fam of fams) {
+    if (fam.length >= 6 && hay.includes(` ${fam} `)) return true;
+  }
   return cropTokens(crop).some((tok) => {
     const clean = tok.replace(/[^a-z0-9]+/g, " ").trim();
     if (!clean) return false;
@@ -264,9 +281,14 @@ function listMentionsCrop(list, crop) {
 function evaluatePair(a, b) {
   const avoidAB = listMentionsCrop(a.avoid, b) || listMentionsCrop(b.avoid, a);
   const compAB = listMentionsCrop(a.companions, b) || listMentionsCrop(b.companions, a);
-  const sameStrictFamily =
-    a.family_key === b.family_key &&
-    !["autres", "vivaces", "asteracees"].includes(a.family_key);
+  const famsA = baseBotanicalFamilies(a);
+  const famsB = baseBotanicalFamilies(b);
+  const sharedFamily = famsA.find((f) => famsB.includes(f)) || null;
+  // Don't flag mixed dual-family herb sheet ("persil-ciboulette") as strict conflict unless explicitly avoided
+  const sameStrictFamily = Boolean(sharedFamily) && famsA.length === 1 && famsB.length === 1;
+  const waterMismatch =
+    (XERIC_CROPS.has(a.slug) && WATER_HUNGRY_CROPS.has(b.slug)) ||
+    (XERIC_CROPS.has(b.slug) && WATER_HUNGRY_CROPS.has(a.slug));
 
   const reasons = [];
   let status = "neutral"; // good | neutral | warn
@@ -278,14 +300,21 @@ function evaluatePair(a, b) {
     reasons.push(
       "Le fenouil bulbeux exerce une forte concurrence racinaire, hydrique et spatiale qui freine de nombreux légumes voisins : cultivez-le de préférence en bordure isolée."
     );
-  } else if (avoidAB || sameStrictFamily) {
+  } else if (avoidAB || sameStrictFamily || waterMismatch) {
     status = "warn";
     badge = sameStrictFamily
       ? `À éviter (même famille : ${a.family})`
-      : "À éloigner (incompatibilité)";
+      : waterMismatch && !avoidAB
+        ? "À éloigner (besoins en eau opposés)"
+        : "À éloigner (incompatibilité)";
     if (sameStrictFamily) {
       reasons.push(
         `Même famille botanique (${a.family}) : partage des maladies/ravageurs spécialisés et même profil de prélèvement minéral.`
+      );
+    }
+    if (waterMismatch) {
+      reasons.push(
+        "Besoins hydriques incompatibles : une culture sobre de terrain sec (pois chiche/lentille ou aromatique méditerranéenne) souffre d'asphyxie et de pourriture à côté d'une culture exigeante en eau."
       );
     }
     if (a.avoid_reason && listMentionsCrop(a.avoid, b)) reasons.push(a.avoid_reason);
@@ -315,7 +344,7 @@ function evaluatePair(a, b) {
       );
       if (fams.has("alliacees")) {
         reasons.push(
-          "Nuance pratique avec les Alliacées : veillez simplement à ne pas ombrer ni arroser excessivement les bulbes en fin de maturation estivale."
+          "Nuance pratique avec les Amaryllidacées (Allioïdées) : veillez simplement à ne pas ombrer ni arroser excessivement les bulbes en fin de maturation estivale."
         );
       }
     }

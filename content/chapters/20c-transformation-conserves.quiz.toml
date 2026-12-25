@@ -46,7 +46,7 @@ explanation = "Le blanchiment rapide suivi du bain d'eau glacée désactive les 
 [[questions]]
 id = "tra-q4"
 kind = "choice"
-prompt = "Quel est l'avantage d'un séchoir solaire indirect (capteur d'air chaud + claies à l'ombre ventilée à 45–55 °C) par rapport au séchage direct posé en plein soleil ?"
+prompt = "Quel est l'avantage d'un séchoir solaire indirect (capteur d'air chaud + claies à l'ombre ventilée à 30–38 °C pour les herbes et 50–55 °C pour les fruits/légumes) par rapport au séchage direct posé en plein soleil ?"
 options = [
   "Il monte les aliments à 85–95 °C pour les pasteuriser entièrement avant la mise en bocal hermétique.",
   "Il protège des UV (arômes, vitamines, couleur) grâce à un flux d'air chaud ventilé sans insectes.",
@@ -54,7 +54,7 @@ options = [
   "Il garde une forte humidité autour des claies pour éviter que la peau des tomates ne croûte trop vite."
 ]
 correct_index = 1
-explanation = "Sécher à l'ombre dans un courant d'air réchauffé par un capteur solaire donne des herbes parfumées (huiles essentielles préservées) et des légumes colorés bien mieux conservés qu'en plein UV !"
+explanation = "Sécher à l'ombre dans un courant d'air réchauffé à température contrôlée (≤ 38 °C pour préserver les huiles essentielles des herbes, 50–55 °C pour tomates, courgettes et champignons) conserve bien mieux arômes, vitamines et couleurs qu'en plein UV !"
 
 [[questions]]
 id = "tra-q5"

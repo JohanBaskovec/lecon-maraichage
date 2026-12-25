@@ -82,7 +82,7 @@ if (host) {
     {
       id: "poireau",
       name: "Poireau",
-      badge: "Alliacée",
+      badge: "Amaryllidacée (Allioïdée)",
       startLevel: 2,
       ideal: 5,
       hint: "Que recherche-t-on dans un beau poireau ? Un long fût blanc, tendre et protégé de la lumière !",

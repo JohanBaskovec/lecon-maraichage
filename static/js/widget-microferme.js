@@ -8,10 +8,10 @@ const CASES = [
       "Vous reprenez 400 m² d'une ancienne parcelle céréalière sableuse. Le pH et le C/N sont bons, mais la matière organique et la CEC sont très basses.",
     options: [
       {
-        label: "Priorité humus : apports fractionnés de compost mûr (2–3 cm deux fois par an) + engrais verts denses pendant 2–3 ans, sans chauler",
+        label: "Priorité humus : apports fractionnés et raisonnés de compost mûr (0,5–1 cm deux fois par an, soit 1–2 cm/an max) + engrais verts denses et paillis carbonés pendant 2–3 ans, sans chauler",
         ok: true,
         feedback:
-          "Diagnostic exact ! En sol sableux (CEC = 7 cmol⁺/kg), un gros apport unique serait lessivé : construire la MO % progressivement augmente la CEC et la réserve en eau.",
+          "Diagnostic exact ! En sol sableux (CEC = 7 cmol⁺/kg), fractionner des doses modérées + engrais verts/paillis fait remonter la MO % et la CEC durablement sans lessiver ni saturer le sol en phosphore.",
       },
       {
         label: "Apporter une forte dose de chaux pour monter le pH à 8,0",

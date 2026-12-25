@@ -10,11 +10,11 @@ const SCALE_RANK = {
 
 const SCALE_ADVICE = {
   "balcon-petit":
-    "Sur un balcon ou une petite cour, privilégiez l'accueil gratuit des pollinisateurs et auxiliaires (fleurs en pots, fagots d'osmies, zéro insecticide) ; en petit jardin clos, seules les cailles du Japon restent vraiment silencieuses et compactes.",
+    "Sur un balcon ou une petite cour, privilégiez l'accueil gratuit des pollinisateurs et auxiliaires (fleurs en pots, fagots d'osmies, zéro insecticide) ; en petit jardin clos, seules des cailles du Japon femelles restent vraiment silencieuses et compactes (les mâles chantent fort !).",
   jardin:
-    "Sur un potager familial de 80 à 500 m², la combinaison la plus efficace associe faune sauvage gratuite (hérisson, crapaud, carabe, mésanges, vers de terre) et, si vous avez du temps chaque matin, 2 à 3 poules ou un duo de canards coureurs.",
+    "Sur un potager familial de 80 à 500 m², la combinaison la plus efficace associe faune sauvage gratuite (hérisson, crapaud, carabe, mésanges, vers de terre) et, si vous avez du temps chaque matin, 2 à 3 poules ou un trio de canards coureurs.",
   "verger-terrain":
-    "Avec 500 à 3 000 m² (verger ou grand terrain), vous pouvez intégrer un éco-pâturage tournant (oies ou 2–3 brebis sous verger haute-tige, voire 2 chèvres sur friche) en complément de la basse-cour et des auxiliaires.",
+    "Avec 500 à 3 000 m² (verger ou grand terrain), vous pouvez associer basse-cour et auxiliaires, et — à partir de 2 000 à 3 000 m² de prairie ou verger haute-tige — un éco-pâturage tournant (oies ou 2–3 brebis, voire 2 chèvres avec clôtures renforcées et corsets d'arbres).",
   microferme:
     "Sur une micro-ferme disposant d'au moins 0,8 à 1,5 ha de prairie attenante, la polyculture-élevage (fumier bovin/équin, traction douce à l'âne ou au cheval, rucher raisonné et verger pâturé) boucle le cycle de fertilité — tout en exigeant une vraie organisation quotidienne.",
 };
@@ -25,6 +25,8 @@ const GOAL_SLUGS = {
     "carabe-dore",
     "herisson",
     "crapaud-commun",
+  ]),
+  "anti-ravageurs": new Set([
     "coccinelle",
     "syrphe",
     "chrysope",
@@ -115,7 +117,7 @@ function initAnimalsDirectory() {
       const isNow = m === currentMonth;
       const marks = [];
       if (activeSet.has(m)) marks.push('<i class="cal-dot is-sow" title="Présence / activité"></i>');
-      if (peakSet.has(m)) marks.push('<i class="cal-dot is-harvest" title="Pic (ponte, chasse, floraison)"></i>');
+      if (peakSet.has(m)) marks.push('<i class="cal-dot is-harvest" title="Pic (ponte, chasse, butinage)"></i>');
       if (restSet.has(m)) marks.push('<i class="cal-dot is-rest" title="Repos / hivernage"></i>');
       return `<span class="crop-m-cell ${isNow ? "is-now" : ""}" title="${MONTHS_FULL[idx]}"><em>${letter}</em><span class="crop-m-dots">${marks.join("")}</span></span>`;
     }).join("");

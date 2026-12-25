@@ -12,7 +12,7 @@ options = [
   "Parce que les nitrates libérés en masse lessivent toute l'argile et détruisent la structure grumeleuse."
 ]
 correct_index = 1
-explanation = "Le compost ne libère que 15–25 % de son azote la première année mais apporte beaucoup de P₂O₅ non lessivable : mieux vaut une dose d'entretien sobre (0,4 à 0,7 cm/an, soit 2 à 4 kg/m²/an à densité ~0,6 ; jusqu'à 1 cm / 6 kg/m² en année 1 exigeante) complétée par des engrais verts et un apport azoté sans P si besoin."
+explanation = "Le compost mûr ne libère que 5 à 15 % de son azote la première année mais apporte beaucoup de P₂O₅ non lessivable : mieux vaut une dose d'entretien sobre (0,4 à 0,7 cm/an, soit 2 à 4 kg/m²/an à densité ~0,6 ; jusqu'à 1 cm / 6 kg/m² en année 1 exigeante) complétée par des engrais verts et un apport azoté sans P si besoin."
 
 [[questions]]
 id = "npk-q2"
@@ -23,7 +23,7 @@ options = [
   "Un épandage généreux de fumier de volaille composté, très concentré en azote rapidement assimilable.",
   "Un engrais vert légumineux avec corne broyée ou farine de plumes, riches en azote sans phosphore.",
   "De la cendre de bois tamisée associée à du compost vert mûr pour stimuler la minéralisation printanière.",
-  "Du phosphate naturel moulu complété par du lithothamne afin de débloquer l'azote humique du sol."
+  "Du phosphate naturel moulu complété par du calcaire broyé afin de débloquer l'azote humique du sol."
 ]
 correct_index = 1
 explanation = "Corne broyée (~13-0-0) et farine de plumes (~12-0-0) libèrent de l'azote organique progressif sans rajouter une seule unité de phosphore au sol déjà saturé."
@@ -47,13 +47,13 @@ kind = "choice"
 image = "amendements-organiques-equilibre.webp"
 prompt = "Sur un sol calcaire (pH 7,6) où vos tomates manquent de potassium et de magnésium, quel apport naturel (visible sur la planche) privilégier au lieu de la cendre de bois ?"
 options = [
-  "Du lithothamne marin en poudre fine, qui corrige rapidement les carences en magnésium.",
-  "De la consoude ou du Patentkali (sulfate naturel de K et Mg), qui nourrissent sans monter le pH.",
+  "Du calcaire broyé (CaCO₃) en poudre fine, qui corrige rapidement les carences en magnésium.",
+  "Du Patentkali (sulfate naturel de potassium et de magnésium), qui nourrit en K et Mg sans monter le pH.",
   "Un apport automnal de dolomie naturelle (carbonate CaMg(CO₃)₂), qui libère progressivement du magnésium.",
   "Un épandage fractionné de cendre de bois tamisée incorporée sur les cinq premiers centimètres."
 ]
 correct_index = 1
-explanation = "La cendre de bois est très alcalinisante (pH > 11) et aggrave les blocages en sol déjà calcaire : consoude et Patentkali apportent K et Mg à pH neutre."
+explanation = "La cendre de bois (pH > 11), le calcaire et la dolomie alcalinisent et aggravent les blocages en sol déjà calcaire : le Patentkali (0–0–30 + 10 % MgO) apporte à la fois K et Mg à pH neutre (la consoude apporte du potassium à pH neutre mais est très pauvre en magnésium)."
 
 [[questions]]
 id = "npk-q5"

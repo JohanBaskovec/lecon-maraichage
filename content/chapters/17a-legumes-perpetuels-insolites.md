@@ -4,7 +4,7 @@ Semer, repiquer et renouveler des légumes annuels chaque printemps est passionn
 
 Ne plantez **jamais** une asperge, un artichaut, un chou perpétuel ou un topinambour au milieu d'une planche de rotation 4 ans : vous ne pourriez plus passer la grelinette ni enchaîner vos séries sans détruire leurs racines vivaces !
 - Réservez-leur une **bande dédiée en bordure Est, Ouest ou pied de haie ensoleillé** (voir [Chapitre 9.1](/cours/petits-fruits-et-vivaces) et [Chapitre 15.3](/cours/agroforesterie-verger-potager)).
-- Préparez le sol **une seule fois très soigneusement** avant plantation (désherbage manuel intégral des vivaces comme le chiendent ou le liseron, apport généreux de 4 à 5 cm de compost mûr et bon drainage) : vos plantes vous remercieront pendant une décennie.
+- Préparez le sol **une seule fois très soigneusement** avant plantation (désherbage manuel intégral des vivaces comme le chiendent ou le liseron, apport de **2 à 3 cm** de compost mûr — jusqu'à 4 cm en sol très pauvre — et bon drainage) : vos plantes vous remercieront pendant une décennie.
 
 {{schema:legumes-perpetuels}}
 
@@ -34,7 +34,7 @@ Un buisson de chou qui pousse **tout seul toute l'année**, ne fait presque jama
 - **Poireau perpétuel (*Allium ampeloprasum*)** : se multiplie tout seul en touffes de 10–15 fûts fins ; coupez-le **2 cm au-dessus du plateau racinaire** (sans l'arracher !), il repousse immédiatement ! Il entre en dormance l'été (zéro arrosage en juillet–août !) et repart dès septembre.
 - **Livèche ou céleri perpétuel** (*Levisticum officinale*) : rustique à −20 °C, repart chaque mars avec des feuilles au parfum puissant de céleri pour bouillons et poêlées.
 
-{{figure:legumes-perpetuels-insolites.webp|Planche 1 — Panorama des légumes perpétuels et insolites à haut rendement : asperges vertes en touffe, artichaut sculptural, patate douce à tubercules orangés, topinambour rustique, chou perpétuel Daubenton, poireaux perpétuels en gerbe et chayotte (christophine).|Illustration aquarelle rassemblant asperge, artichaut, patate douce, topinambour, chou Daubenton, poireau perpétuel et chayotte}}
+{{figure:legumes-perpetuels-insolites.webp|Planche 1 — Panorama des légumes perpétuels et insolites à haut rendement : asperges vertes en touffe, artichaut sculptural, patate douce à racines tubérisées orangées, topinambour rustique, chou perpétuel Daubenton, poireaux perpétuels en gerbe et chayotte (christophine).|Illustration aquarelle rassemblant asperge, artichaut, patate douce, topinambour, chou Daubenton, poireau perpétuel et chayotte}}
 
 {{figure:poireau-perpetuel-chou-daubenton-crosne.webp|Planche 2 — Quatre légumes perpétuels fiables pour 5 à 15 ans de récoltes sans ressemer : poireau perpétuel en touffe, chou perpétuel Daubenton ramifié, tubercules nacrés de crosnes du Japon et rhubarbe.|Planche botanique aquarelle de quatre légumes perpétuels : poireau perpétuel, chou Daubenton, crosnes et rhubarbe}}
 
@@ -42,13 +42,13 @@ Un buisson de chou qui pousse **tout seul toute l'année**, ne fait presque jama
 
 | Culture | Multiplication & implantation | Rendement / m² | Atout majeur & garde |
 | --- | --- | --- | --- |
-| **Patate douce** (*Ipomoea batatas*) | **Boutures en godet** (prélevées en mars–avril sur un tubercule bio mis au chaud humide à 24 °C), plantées fin mai (**sol ≥ 18 °C**) sur butte paillée | **3 à 5 kg/m²** | Zéro mildiou, zéro doryphore ! Récolte avant 1ᵉʳ gel, **curing en chaleur humide obligatoire (7–10 j à 26–29 °C et 85–90 % HR)**, puis garde **6 mois à 13–15 °C · 85–90 % HR** (jamais au frigo, jamais au sec !). |
+| **Patate douce** (*Ipomoea batatas*) | **Boutures en godet** (prélevées en mars–avril sur une **racine tubérisée** bio mise au chaud humide à 24 °C), plantées fin mai (**sol ≥ 18 °C**) sur butte paillée | **3 à 5 kg/m²** | Zéro mildiou, zéro doryphore ! Récolte avant 1ᵉʳ gel, **curing en chaleur humide obligatoire (7–10 j à 26–29 °C et 85–90 % HR)**, puis garde **6 mois à 13–15 °C · 85–90 % HR** (jamais au frigo, jamais au sec !). |
 | **Topinambour** (*Helianthus tuberosus*) | **Tubercules plantés en mars** (10 cm de prof.), en bordure isolée (très colonisateur !) | **4 à 7 kg/m²** | Indestructible (−25 °C), zéro arrosage, zéro maladie. Laisser en terre tout l'hiver et arracher au fur et à mesure (se ramollit vite hors sol). |
 | **Poire de terre (Yacon)** (*Smallanthus sonchifolius*) | **Éclats de souche** plantés en mai après les gelées (1 m d'espacement) | **4 à 8 kg/pied !** | **Racines tubérisées** croquantes au goût de poire sucrée (riches en fructanes prébiotiques — FOS / inuline — à faible index glycémique !). Ces racines comestibles ne portent **aucun bourgeon** : arracher avant gel et hiverner impérativement la **souche mère** (couronne à bourgeons) en sable hors gel pour multiplier la culture ! |
 | **Chayotte (Christophine)** (*Sechium edule*) | **Fruit entier germé** planté au chaud en mars, puis palissé sur solide pergola en mai (soleil + eau) | **30 à 80 fruits/pied !** | Liane spectaculaire produisant d'énormes récoltes en octobre–novembre ; la souche survit sous paillis épais jusqu'à −6 °C. |
 | **Oca du Pérou** (*Oxalis tuberosa*) | **Petits tubercules** plantés en avril–mai, buttage estival | **1,5 à 3 kg/m²** | Tubérise aux jours courts d'automne (récolte novembre après 1ᵉʳ gel du feuillage) ; saveur douce-acidulée de pomme de terre citronnée ! |
 
-> **Le secret pour réussir la patate douce partout en France (même au Nord !) :** achetez 1 patate douce bio en février, posez-la à demi-enterrée horizontalement dans une barquette de terreau humide à **24–26 °C** en pleine lumière. Dès que les pousses atteignent 15 cm, détachez-les à la base et mettez-les dans un verre d'eau (racines en 5 jours !), puis en godet. Choisissez des variétés précoces adaptées à nos étés (*Erato Orange*, *Beauregard*, *Orleans*) et plantez-les sur **butte réchauffée** (ou sous paillis sombre temporaire en mai) : succès garanti !
+> **Le secret pour réussir la patate douce partout en France (même au Nord !) :** achetez 1 patate douce bio (racine tubérisée) en février, posez-la à demi-enterrée horizontalement dans une barquette de terreau humide à **24–26 °C** en pleine lumière. Dès que les pousses atteignent 15 cm, détachez-les à la base et mettez-les dans un verre d'eau (racines en 5 jours !), puis en godet. Choisissez des variétés précoces adaptées à nos étés (*Erato Orange*, *Beauregard*, *Orleans*) et plantez-les sur **butte réchauffée** (ou sous paillis sombre temporaire en mai) : succès garanti !
 
 ## Atelier interactif : choisir et conduire ses légumes perpétuels & insolites
 

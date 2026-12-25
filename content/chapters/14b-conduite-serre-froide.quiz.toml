@@ -60,4 +60,4 @@ id = "ser-q5"
 kind = "boolean"
 prompt = "Vrai ou Faux : Pour refroidir efficacement une serre en été, il est préférable de tendre le filet d'ombrage à l'INTÉRIEUR sous la bâche plutôt qu'à l'EXTÉRIEUR."
 answer = false
-explanation = "Faux ! Un filet tendu dedans absorbe les rayons solaires une fois qu'ils ont déjà traversé la bâche et réchauffe l'air intérieur par effet de serre. L'ombrage doit toujours arrêter le soleil à l'EXTÉRIEUR."
+explanation = "Faux ! Un filet tendu dedans absorbe les rayons solaires une fois qu'ils ont déjà traversé la bâche et réchauffe l'air intérieur confiné (convection bloquée). L'ombrage doit toujours arrêter le soleil à l'EXTÉRIEUR."

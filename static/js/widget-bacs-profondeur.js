@@ -7,14 +7,14 @@ if (host) {
   const BALCONY_LIMIT_KG_M2 = 350;
 
   const CROPS = [
-    { id: "radis", name: "Radis", minDepth: 15, emoji: "🔴", type: "bulb" },
-    { id: "laitue", name: "Laitue", minDepth: 20, emoji: "🥬", type: "rosette" },
-    { id: "basilic", name: "Basilic", minDepth: 20, emoji: "🌿", type: "herb" },
-    { id: "fraisier", name: "Fraisier", minDepth: 20, emoji: "🍓", type: "berry" },
-    { id: "haricot", name: "Haricot nain", minDepth: 25, emoji: "🫘", type: "bush" },
-    { id: "carotte", name: "Carotte longue", minDepth: 35, emoji: "🥕", type: "taproot" },
-    { id: "tomate", name: "Tomate cerise", minDepth: 35, emoji: "🍅", type: "tall" },
-    { id: "courgette", name: "Courgette", minDepth: 40, emoji: "🥒", type: "wide" },
+    { id: "radis", name: "Radis", minDepth: 15, minVolL: 4, emoji: "🔴", type: "bulb" },
+    { id: "laitue", name: "Laitue", minDepth: 20, minVolL: 8, emoji: "🥬", type: "rosette" },
+    { id: "basilic", name: "Basilic", minDepth: 20, minVolL: 6, emoji: "🌿", type: "herb" },
+    { id: "fraisier", name: "Fraisier", minDepth: 20, minVolL: 6, emoji: "🍓", type: "berry" },
+    { id: "haricot", name: "Haricot nain", minDepth: 25, minVolL: 10, emoji: "🫘", type: "bush" },
+    { id: "carotte", name: "Carotte longue", minDepth: 35, minVolL: 12, emoji: "🥕", type: "taproot" },
+    { id: "tomate", name: "Tomate cerise", minDepth: 35, minVolL: 25, emoji: "🍅", type: "tall" },
+    { id: "courgette", name: "Courgette", minDepth: 40, minVolL: 35, emoji: "🥒", type: "wide" },
   ];
 
   const state = {
@@ -33,7 +33,7 @@ if (host) {
   function computeMetrics() {
     const areaM2 = (state.lengthCm / 100) * (state.widthCm / 100);
     const volumeL = Math.round((state.lengthCm * state.widthCm * state.depthCm) / 1000);
-    // Wet enriched potting mix + compost ≈ 0.85 kg/L + wooden box & drainage layer ≈ 20 kg/m²
+    // Wet enriched potting mix + compost (sans billes d'argile au fond) ≈ 0.85 kg/L + wooden planter walls/floor tare ≈ 20 kg/m²
     const totalWeightKg = Math.round(volumeL * 0.85 + areaM2 * 20);
     const loadKgM2 = Math.round(totalWeightKg / areaM2);
     const balconyOverload = state.onBalcony && loadKgM2 > BALCONY_LIMIT_KG_M2;
@@ -42,19 +42,23 @@ if (host) {
     const selectedCrops = CROPS.filter((c) => state.selected.includes(c.id));
     const fitting = selectedCrops.filter((c) => c.minDepth <= state.depthCm);
     const blocked = selectedCrops.filter((c) => c.minDepth > state.depthCm);
+    const requiredVolL = selectedCrops.reduce((acc, c) => acc + c.minVolL, 0);
+    const overcrowded = selectedCrops.length > 0 && volumeL < requiredVolL;
 
-    // Track 2 live mini-challenges
-    if (state.onBalcony && !balconyOverload && selectedCrops.length >= 3 && blocked.length === 0) {
+    // Track 2 live mini-challenges (jamais validé si surcharge balcon ou volume insuffisant !)
+    if (state.onBalcony && !balconyOverload && !overcrowded && selectedCrops.length >= 3 && blocked.length === 0) {
       challenge1Done = true;
     }
     const hasDeepCropFitting = fitting.some((c) => c.id === "tomate" || c.id === "carotte");
-    if (hasDeepCropFitting && blocked.length === 0) {
+    if (hasDeepCropFitting && blocked.length === 0 && !balconyOverload && !overcrowded) {
       challenge2Done = true;
     }
 
     return {
       areaM2,
       volumeL,
+      requiredVolL,
+      overcrowded,
       totalWeightKg,
       loadKgM2,
       balconyOverload,
@@ -212,8 +216,8 @@ if (host) {
     if (m.balconyOverload) {
       return `
         <div class="lab-feedback is-warn" role="status">
-          <strong>Alerte charge balcon (${m.loadKgM2} kg/m² &gt; 350 kg/m²) :</strong>
-          un bac de ${state.depthCm} cm rempli de substrat gorgé d'eau dépasse la charge d'exploitation standard d'un balcon ! Réduisez la profondeur (≤ 35 cm), allégez le substrat (perlite / coco) ou placez le bac contre un mur porteur / en pleine terre.
+          <strong>Alerte charge balcon (${m.loadKgM2} kg/m² &gt; 350 kg/m², repère Eurocode 1) :</strong>
+          un bac de ${state.depthCm} cm rempli de substrat gorgé d'eau dépasse la charge d'exploitation standard d'un balcon moderne ! Réduisez la profondeur (≤ 35 cm), allégez le substrat (fibre de coco + perlite, sans billes d'argile inutiles) ou placez le bac en pleine terre.
         </div>
       `;
     }
@@ -222,6 +226,14 @@ if (host) {
       return `
         <div class="lab-feedback is-warn" role="status">
           <strong>Racines à l'étroit :</strong> ${escapeHtml(names)} touche${m.blocked.length > 1 ? "nt" : ""} le fond du bac (${state.depthCm} cm). Augmentez la profondeur de terre ou choisissez des cultures à enracinement plus superficiel.
+        </div>
+      `;
+    }
+    if (m.overcrowded) {
+      return `
+        <div class="lab-feedback is-warn" role="status">
+          <strong>Volume trop juste (${m.volumeL} L &lt; ${m.requiredVolL} L conseillés) :</strong>
+          vos cultures sélectionnées manqueront de volume de substrat. Agrandissez le bac ou réduisez le nombre de légumes gourmands (tomate ≥ 25 L, courgette ≥ 35 L).
         </div>
       `;
     }
@@ -422,10 +434,18 @@ if (host) {
         updateLiveSlots();
         return;
       }
+      if (current.overcrowded) {
+        validateMsg = {
+          ok: false,
+          text: `Volume trop juste (${current.volumeL} L pour ${current.requiredVolL} L conseillés) : agrandissez le bac ou retirez une culture très gourmande en volume.`,
+        };
+        updateLiveSlots();
+        return;
+      }
       if (current.balconyOverload) {
         validateMsg = {
           ok: false,
-          text: `Attention sécurité : à ${current.loadKgM2} kg/m², ce bac dépasse les 350 kg/m² tolérés sur un balcon standard. Ramenez la profondeur à 35 cm max ou décochez l'option balcon pour un jardin en pleine terre.`,
+          text: `Attention sécurité : à ${current.loadKgM2} kg/m², ce bac dépasse les 350 kg/m² (Eurocode 1) tolérés sur un balcon moderne standard. Ramenez la profondeur à 35 cm max ou décochez l'option balcon pour un jardin en pleine terre.`,
         };
         updateLiveSlots();
         return;

@@ -383,7 +383,7 @@ const SOIL_HINTS = {
   argileux: "Sol argileux : travaillez uniquement sur terre ressuyée, privilégiez les planches légèrement surélevées (10–15 cm) et recouvrez vos semis fins de compost tamisé.",
   sableux: "Sol sableux : fractionnez vos apports de compost dans la saison, maintenez un paillage épais permanent et arrosez plus régulièrement en doses modérées.",
   limoneux: "Sol limoneux : ne laissez jamais la terre nue sous la pluie (risque de croûte de battance) — un paillis léger ou engrais vert protège vos grumeaux.",
-  franc: "Sol franc équilibré : vous avez une base idéale — conservez-la avec 2 cm de compost mûr par an et un paillage estival.",
+  franc: "Sol franc équilibré : vous avez une base idéale — conservez-la avec 0,5 à 1 cm de compost mûr par an (2 à 4 kg/m²) et un paillage estival.",
 };
 
 const CLIMATE_HINTS = {

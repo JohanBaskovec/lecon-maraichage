@@ -13,7 +13,7 @@ Or, en écologie des sols, les cultures s'échelonnent le long d'un **gradient q
 | --- | --- | --- | --- |
 | **Choux (Brassicacées), épinards, betteraves, radis** *(plantes pionnières)* | **Tendance plutôt bactérienne** *(sol jeune/minéralisant)* | Surtout nitrates (NO₃⁻) | Compost mûr criblé, engrais verts jeunes broyés (trèfle, vesce, moutarde), tontes préfanées. *(NB : les Brassicacées et les Amaranthacées — ex-Chénopodiacées : épinard, betterave, blette, classification APG IV — ne forment pas de mycorhizes !)* |
 | **Tomates, courges, haricots, carottes, poireaux, laitues** *(cœur du potager)* | **Équilibre mixte bactéries / champignons** | Mix nitrates (NO₃⁻) + ammonium (NH₄⁺) | **Non-retournement du sol** (la charrue broie les filaments fongiques !), compost mûr de feuilles/broyat + paillis de foin ou paille. |
-| **Fraisiers, framboisiers, cassis, asperges, arbres fruitiers** *(vivaces & lisière)* | **Tendance nettement plus fongique** *(litière ligneuse)* | **Nitrates (NO₃⁻) et ammonium (NH₄⁺)** *(un excès d'NH₄⁺ seul est même toxique pour les fraisiers ! Seules les Éricacées très acidophiles comme la myrtille, à pH 4,5–5, préfèrent nettement l'NH₄⁺)* | **BRF** (bois raméal fragmenté), copeaux de feuillus, feuilles mortes d'automne, zéro travail mécanique ! |
+| **Fraisiers, framboisiers, cassis, groseilliers, arbres fruitiers** *(vivaces ligneuses & lisière)* | **Tendance nettement plus fongique** *(litière ligneuse)* | **Nitrates (NO₃⁻) et ammonium (NH₄⁺)** *(un excès d'NH₄⁺ seul est même toxique pour les fraisiers ! Seules les Éricacées très acidophiles comme la myrtille, à pH 4,5–5, préfèrent nettement l'NH₄⁺)* | **BRF** (bois raméal fragmenté), copeaux de feuillus, feuilles mortes d'automne, zéro travail mécanique ! |
 
 > **Le grand secret pratique** : un sol passé au motoculteur chaque année bascule vers une **forte dominance bactérienne** (car les lames pulvérisent le réseau mycélien !), ce qui favorise… les **adventices pionnières annuelles** (chénopode, amarante, morelle noire, séneçon) ! Le simple fait d'arrêter de retourner la terre et de pailler avec des matériaux un peu carbonés ramène naturellement votre potager vers un précieux équilibre mixte bactéries/champignons.
 
@@ -58,12 +58,13 @@ Enfoncez de 5 cm dans le sol une boîte de conserve ouverte des deux côtés (di
 - **< 5 minutes** *(> 300 mm/h)* : **porosité exceptionnelle** (sol sableux ou très macroporeux qui absorbe les plus violents orages sans jamais ruisseler).
 - **5 à 20 minutes** *(75–300 mm/h)* : **très bonne infiltration** (sol maraîcher vivant bien structuré).
 - **20 à 45 minutes** *(33–75 mm/h)* : **infiltration modérée** (normale en sol argilo-limoneux frais, à entretenir par paillage permanent et apports humiques).
-- **> 60 minutes** *(< 25 mm/h ou eau stagnante)* : **infiltration lente** — risque de **croûte de battance ou de semelle compactée** → faites immédiatement un test VESS pour identifier la couche bloquée !
+- **45 à 60 minutes** *(25–33 mm/h)* : **infiltration ralentie à surveiller** (début de tassement ou sol argileux déjà saturé : renforcer paillis et couverts racinaires).
+- **> 60 minutes** *(< 25 mm/h ou eau stagnante)* : **infiltration très lente** — risque fort de **croûte de battance ou de semelle compactée** → faites immédiatement un test VESS pour identifier la couche bloquée !
 
-## 4. Le test de stabilité structurale dans un verre d'eau (effet glomaline !)
+## 4. Le test de stabilité structurale dans un verre d'eau (*slake test*)
 
 Déposez doucement une **motte sèche** de votre potager dans un verre d'eau claire, et dans un second verre une motte sèche d'un champ labouré voisin :
-- La motte pauvre en humus et en glomaline **éclate en nuage de boue trouble en 30 secondes** (l'eau chasse l'air brutalement et les grains s'effondrent : c'est exactement ce qui fabrique la croûte de battance sous la pluie !).
-- La motte riche en **glomaline** et humus vivant **reste entière comme une éponge** et laisse l'eau presque cristalline même après 24 heures ! C'est la plus belle démonstration visuelle de la puissance des champignons du sol.
+- La motte pauvre en matière organique et en ciments biologiques **éclate en nuage de boue trouble en 30 secondes** (l'eau chasse l'air brutalement et les grains s'effondrent : c'est exactement ce qui fabrique la croûte de battance sous la pluie !).
+- La motte riche en **humus vivant, polysaccharides microbiens, réseau d'hyphes et fractions organiques associées à la glomaline (GRSP)** **reste entière comme une éponge** et laisse l'eau presque cristalline même après 24 heures ! C'est la plus belle démonstration visuelle de la synergie entre racines, bactéries et champignons du sol.
 
 {{widget:atelier-vess|Simulateur VESS & Ratio F:B : noter votre bloc de terre et choisir votre paillis}}

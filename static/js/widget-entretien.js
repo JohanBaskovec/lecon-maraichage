@@ -115,22 +115,23 @@ const CASES = [
       "Vous venez d'huiler tous vos manches en frêne : que faites-vous du chiffon en coton saturé d'huile de lin ?",
     options: [
       {
-        label: "L'étendre bien à plat dehors ou le tremper dans de l'eau savonneuse",
+        label:
+          "L'étendre bien à plat dehors sur un support incombustible jusqu'à séchage complet, ou l'immerger entièrement dans un bocal/bidon métallique hermétique rempli d'eau",
         ok: true,
         feedback:
-          "Réflexe sécurité parfait ! L'huile de lin s'oxyde en chauffant : si le chiffon est étendu à plat ou mouillé, la chaleur se dissipe sans aucun danger.",
+          "Réflexe sécurité incendie parfait ! L'huile de lin polymérise par oxydation exothermique : étendu en une seule épaisseur dehors la chaleur se dissipe sans risque, et immergé totalement en récipient fermé rempli d'eau il est privé d'oxygène. Attention : un simple rinçage ou chiffon humide mis en tas ne suffit pas (l'huile est hydrophobe et peut s'enflammer en séchant) !",
       },
       {
         label: "Le rouler en boule serrée au fond d'une poubelle fermée dans l'abri en bois",
         ok: false,
         feedback:
-          "Danger d'auto-échauffement ! Un chiffon d'huile de lin mis en boule peut chauffer en séchant. Étendez-le toujours à plat dehors !",
+          "Danger réel d'auto-inflammation ! En boule, la chaleur d'oxydation de l'huile de lin s'accumule jusqu'à embraser le coton. Étendez-le toujours à plat dehors ou immergez-le totalement dans un récipient métallique fermé rempli d'eau.",
       },
       {
         label: "Le jeter au tas de compost potager",
         ok: false,
         feedback:
-          "Un chiffon imbibé d'huile de lin ne va pas au compost : rincez-le à l'eau savonneuse et faites-le sécher à plat dehors.",
+          "Un chiffon imbibé d'huile de lin ne va jamais au compost (ni en tas humide) : faites-le polymériser bien à plat dehors sur une pierre ou du métal avant de le jeter, ou immergez-le en boîte métallique fermée remplie d'eau jusqu'à la déchèterie.",
       },
     ],
   },

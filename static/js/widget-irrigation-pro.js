@@ -155,7 +155,7 @@ if (host) {
         </label>
 
         <label class="lab-field">
-          <span>Débit mesuré à votre source : <strong data-v-sourceFlowLh>${state.sourceFlowLh.toLocaleString("fr-FR")} L/h</strong></span>
+          <span>Débit disponible à pression de service : <strong data-v-sourceFlowLh>${state.sourceFlowLh.toLocaleString("fr-FR")} L/h</strong></span>
           <input type="range" min="600" max="4000" step="200" value="${state.sourceFlowLh}" data-r="sourceFlowLh" />
         </label>
 
@@ -171,7 +171,7 @@ if (host) {
 
         <label class="lab-field lab-checkbox-field" data-drip-only>
           <input type="checkbox" ${state.mulched ? "checked" : ""} data-b="mulched" />
-          <span>Planches paillées (8–10 cm : −32 % d'évaporation)</span>
+          <span>Planches paillées (8–10 cm : −20 % d'ETc sous couvert développé)</span>
         </label>
       </div>
 

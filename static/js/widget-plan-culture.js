@@ -11,16 +11,16 @@ if (host) {
   };
   let done = isExerciseCompletedLocal("atelier-plan-culture");
 
-  // Per weekly basket (family of ~3) over a ~36-week harvest season
+  // Per weekly family CSA basket (~4.7 kg/week over a ~36-week harvest season ≈ 170 kg/year)
   const CROPS = [
-    { name: "Laitues pommées (en séries)", mlPerBasket: 1.8, series: 6, plugsPerMl: 9, yieldKgPerMl: 2.4 },
-    { name: "Radis & navets primeurs", mlPerBasket: 1.4, series: 5, plugsPerMl: 0, yieldKgPerMl: 2.0 },
-    { name: "Mesclun & épinards (coupes)", mlPerBasket: 1.6, series: 4, plugsPerMl: 0, yieldKgPerMl: 2.0 },
-    { name: "Carottes (botte + garde)", mlPerBasket: 3.2, series: 3, plugsPerMl: 0, yieldKgPerMl: 3.0 },
-    { name: "Tomates palissées (plein champ/serre)", mlPerBasket: 2.6, series: 2, plugsPerMl: 2.5, yieldKgPerMl: 9.5 },
-    { name: "Courgettes & concombres", mlPerBasket: 1.8, series: 2, plugsPerMl: 1.3, yieldKgPerMl: 5.5 },
-    { name: "Haricots verts (nains + rames)", mlPerBasket: 2.4, series: 3, plugsPerMl: 0, yieldKgPerMl: 1.1 },
-    { name: "Poireaux, choux & courges d'hiver", mlPerBasket: 4.0, series: 2, plugsPerMl: 12, yieldKgPerMl: 3.2 },
+    { name: "Laitues pommées (en séries)", mlPerBasket: 3.5, series: 8, plugsPerMl: 9, yieldKgPerMl: 2.5 },
+    { name: "Radis, navets & betteraves", mlPerBasket: 3.5, series: 5, plugsPerMl: 0, yieldKgPerMl: 2.8 },
+    { name: "Mesclun, épinards & blettes (coupes)", mlPerBasket: 3.2, series: 4, plugsPerMl: 0, yieldKgPerMl: 2.5 },
+    { name: "Carottes & racines de garde (panais, céleri)", mlPerBasket: 7.0, series: 3, plugsPerMl: 0, yieldKgPerMl: 3.2 },
+    { name: "Tomates palissées (serre + plein champ)", mlPerBasket: 4.0, series: 2, plugsPerMl: 2.5, yieldKgPerMl: 9.0 },
+    { name: "Courgettes, concombres & poivrons", mlPerBasket: 3.5, series: 2, plugsPerMl: 1.5, yieldKgPerMl: 5.5 },
+    { name: "Haricots verts, petits pois & fèves", mlPerBasket: 5.0, series: 3, plugsPerMl: 0, yieldKgPerMl: 1.3 },
+    { name: "Poireaux, choux, courges & pommes de terre", mlPerBasket: 15.0, series: 2, plugsPerMl: 5.5, yieldKgPerMl: 4.0 },
   ];
 
   function compute(s) {
@@ -37,8 +37,9 @@ if (host) {
     const cultivatedAreaM2 = Math.round(bedsNeeded * s.bedLength * 0.8);
     const grossAreaM2 = Math.round(bedsNeeded * s.bedLength * 1.15); // incl. 35 cm pathways
     const totalKg = rows.reduce((acc, r) => acc + r.kg, 0);
+    const kgPerBasketWeek = Number((totalKg / (s.baskets * 36)).toFixed(1));
     const totalPlugs = rows.reduce((acc, r) => acc + r.plugs, 0);
-    return { rows, totalMlCultivated, physicalMlNeeded, bedsNeeded, cultivatedAreaM2, grossAreaM2, totalKg, totalPlugs };
+    return { rows, totalMlCultivated, physicalMlNeeded, bedsNeeded, cultivatedAreaM2, grossAreaM2, totalKg, kgPerBasketWeek, totalPlugs };
   }
 
   function renderResults(r) {
@@ -75,7 +76,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Production annuelle estimée</span>
           <strong class="calc-kpi-val">~${r.totalKg.toLocaleString("fr-FR")} kg</strong>
-          <small>${r.totalPlugs.toLocaleString("fr-FR")} mottes à semer (+${state.marginPct} %)</small>
+          <small>≈ ${String(r.kgPerBasketWeek).replace(".", ",")} kg/panier/sem. (36 sem.) · ${r.totalPlugs.toLocaleString("fr-FR")} mottes (+${state.marginPct} %)</small>
         </div>
       </div>
 

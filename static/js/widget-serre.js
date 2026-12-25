@@ -14,7 +14,11 @@ if (host) {
       target: "Limiter la chute nocturne (+3 à +5 °C en double couverture passive) pour protéger vos cultures d'hiver sans chauffage ni humidité excessive.",
       check: (cfg) => cfg.vents === "closed" && cfg.p17 === true && !cfg.shade && cfg.watering !== "evening",
       evalText: (cfg) => {
-        const tempIn = -6 + (cfg.vents === "closed" ? 1 : 0) + (cfg.p17 ? 2.5 : 0) - (cfg.shade ? 1 : 0);
+        // Par nuit claire sans vent, un tunnel PE simple sans P17 perd sa chaleur par rayonnement IR (gain ~0 °C, voire légère inversion radiative −0,5 °C) ; la double couverture P17 interne coupe cette fuite (+3,5 °C).
+        const tempIn =
+          -6 +
+          (cfg.vents === "closed" ? (cfg.p17 ? 3.5 : -0.5) : cfg.p17 ? 1.5 : 0) -
+          (cfg.shade ? 1 : 0);
         const hr = cfg.vents === "closed" ? (cfg.watering === "evening" ? 95 : 82) : 76;
         const ok = cfg.vents === "closed" && cfg.p17 && !cfg.shade && cfg.watering !== "evening";
         return {
@@ -22,39 +26,39 @@ if (host) {
           hr,
           ok,
           msg: ok
-            ? "Bravo ! Tunnel fermé (+1 °C) + double couverture interne P17 (+2,5 °C) offrent un gain passif réaliste de +3,5 °C (≈ −2,5 °C au ras des feuilles en air calme) : vos laitues d'hiver et épinards passent −6 °C sans brûlure ni botrytis."
+            ? "Bravo ! Tunnel fermé + double couverture interne P17 offrent un gain passif réaliste de +3,5 °C (≈ −2,5 °C au ras des feuilles en air calme) : vos laitues d'hiver et épinards passent −6 °C sans brûlure ni botrytis."
             : cfg.shade
               ? "Retirez l'ombrage en janvier ! Il coupe le précieux gain solaire de la journée et empêche le sol de recharger sa chaleur pour la nuit."
               : cfg.vents !== "closed" || !cfg.p17
-                ? "Trop froid au ras des cultures ! Fermez les portes pour la nuit ET ajoutez des arceaux + voile P17 pour obtenir un gain passif de +3 à +5 °C."
+                ? "Trop froid au ras des cultures ! Par ciel clair sans vent, une simple bâche polyéthylène seule laisse fuir les infrarouges (risque d'inversion radiative ≈ −6,5 °C) : fermez les portes ET ajoutez des arceaux + voile P17 pour obtenir +3 à +5 °C."
                 : "Attention : arroser le soir en hiver fait grimper l'humidité à 95 % et déclenche le botrytis sous le voile !",
         };
       },
     },
     {
       id: "printemps",
-      title: "Matinée fraîche et humide de mars (+8 °C dehors, 92 % HR dedans)",
-      summary: "De grosses gouttes de condensation tombent du plafond sur vos jeunes laitues et fraisiers. Le soleil perce à 9 h.",
+      title: "Matinée fraîche et humide de mars (+8 °C dehors, 92 % HR à l'aube)",
+      summary: "À 9 h, de grosses gouttes de condensation tombent du plafond froid sur vos jeunes laitues et fraisiers alors que le soleil commence à percer.",
       extTemp: 8,
       extHr: 70,
       target: "Faire descendre l'hygrométrie sous 75 % et éviter le botrytis tout en gardant de la douceur le soir.",
       check: (cfg) => cfg.vents === "day" && cfg.watering === "morning" && !cfg.shade && !cfg.p17,
       evalText: (cfg) => {
-        const tempIn = cfg.vents === "closed" ? 24 : cfg.vents === "day" ? 17 : 11;
-        const hr = cfg.vents === "closed" ? 94 : cfg.watering === "evening" ? 86 : cfg.p17 ? 84 : 66;
+        const tempIn = cfg.vents === "closed" ? 18 : cfg.vents === "day" ? 15 : 10;
+        const hr = cfg.vents === "closed" ? 89 : cfg.watering === "evening" ? 84 : cfg.p17 ? 82 : 65;
         const ok = cfg.vents === "day" && cfg.watering === "morning" && !cfg.shade && !cfg.p17;
         return {
           tempIn,
           hr,
           ok,
           msg: ok
-            ? "Pilotage idéal ! Aérer dès le matin sans voile P17 chasse la condensation (66 % HR), l'arrosage matinal au pied laisse le sol sec avant la nuit, et refermer 1 h avant le coucher du soleil garde la chaleur."
+            ? "Pilotage idéal ! Aérer dès le matin sans voile P17 chasse l'air saturé (65 % HR), l'arrosage matinal au pied laisse le sol sec avant la nuit, et refermer 1 h avant le coucher du soleil garde la chaleur."
             : cfg.vents === "closed"
-              ? "Serre confinée à 94 % HR : le botrytis va ravager vos laitues en 48 h ! Ouvrez les pignons dès le matin."
+              ? "Serre confinée à 89 % HR avec parois froides qui ruissellent : le botrytis va ravager vos laitues en 48 h ! Ouvrez les pignons dès le matin."
               : cfg.watering === "evening"
                 ? "Jamais d'arrosage le soir sous tunnel : la vapeur d'eau se condense toute la nuit sur les feuilles."
                 : cfg.p17
-                  ? "Retirez le voile P17 pendant l'aération de journée ! Par 92 % HR, il piège l'humidité au ras des feuilles et augmente le risque de botrytis."
+                  ? "Retirez le voile P17 pendant l'aération de journée ! Par forte humidité matinale, il piège l'air humide au ras des feuilles et augmente le risque de botrytis."
                   : cfg.shade
                     ? "Pas besoin d'ombrage en mars : vos plants ont besoin de chaque photon printanier !"
                     : cfg.vents !== "day"
@@ -65,11 +69,11 @@ if (host) {
     },
     {
       id: "canicule",
-      title: "Forte chaleur de juillet (+30 °C dehors, tomates en pleine floraison)",
-      summary: "Sans intervention, la serre fermée grimpe à 44 °C : les fleurs de tomates coulent (pollen stérile dès > 32–35 °C) et les fruits brûlent.",
+      title: "Forte chaleur de juillet (+30 °C dehors, 42 % HR, tomates en floraison)",
+      summary: "Sans intervention, la serre fermée grimpe à 44 °C : l'air devient brûlant et sec (chute de HR par loi de Clausius–Clapeyron), les stomates se ferment et le pollen devient stérile (> 32–35 °C).",
       extTemp: 30,
       extHr: 42,
-      target: "Ramener la serre au plus près de l'air extérieur (≤ 33 °C) pour préserver la fertilité du pollen et éviter le cul noir.",
+      target: "Ramener la serre au plus près de l'air extérieur (≤ 33 °C) avec une hygrométrie modérée pour préserver la fertilité du pollen et éviter le cul noir.",
       check: (cfg) => cfg.vents === "24h" && cfg.shade === true && cfg.watering === "morning" && !cfg.p17,
       evalText: (cfg) => {
         let tempIn = 44;
@@ -77,16 +81,17 @@ if (host) {
         if (cfg.vents === "24h") tempIn -= 7;
         if (cfg.shade) tempIn -= 6;
         if (cfg.p17) tempIn += 4;
-        const hr = cfg.vents === "24h" ? 52 : 70;
+        // Loi de Clausius-Clapeyron : à pression de vapeur quasi comparable, quand T monte à 44 °C la HR chute (~30-34 %, VPD extrême) ; l'ombrage + aération abaissent T vers 31 °C et remontent HR vers ~48-52 %.
+        const hr = Math.max(24, Math.min(62, Math.round(52 - (tempIn - 31) * 1.6)));
         const ok = tempIn <= 33 && cfg.watering === "morning" && !cfg.p17;
         return {
           tempIn,
           hr,
           ok,
           msg: ok
-            ? "Impeccable ! Ouverture intégrale 24 h/24 (pignons + côtés relevés) + filet d'ombrage/blanc horticole extérieur ramènent la serre à ~31 °C (à peine +1 °C au-dessus de l'extérieur) : cela préserve l'essentiel de la fertilité du pollen (seuil critique > 32–35 °C) !"
+            ? "Impeccable ! Ouverture intégrale 24 h/24 (pignons + côtés relevés) + filet d'ombrage/blanc horticole extérieur ramènent la serre à ~31 °C et ~52 % HR : les stomates respirent, la fertilité du pollen est préservée et le risque de cul noir chute !"
             : tempIn > 33
-              ? `Il fait encore ${tempIn} °C sous la bâche (> 32–35 °C = stérilité pollinique !). Ouvrez 24 h/24 ET posez l'ombrage par l'extérieur (sans voile P17).`
+              ? `Il fait encore ${tempIn} °C pour seulement ${hr} % HR sous la bâche (déficit de pression de vapeur extrême + pollen stérile > 32–35 °C !). Ouvrez 24 h/24 ET posez l'ombrage par l'extérieur (sans voile P17).`
               : "Pensez à arroser généreusement le matin au pied pour que les tomates affrontent la transpiration de midi sans stress hydrique.",
         };
       },
@@ -176,7 +181,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Hygrométrie interne</span>
           <strong class="calc-kpi-val">${res.hr} % HR</strong>
-          <small>${res.hr > 85 ? "⚠ Risque botrytis / clado" : "Air sain & équilibré"}</small>
+          <small>${res.hr > 85 ? "⚠ Risque botrytis / clado" : res.hr < 38 ? "⚠ Air brûlant / VPD excessif" : "Air sain & équilibré"}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Verdict agronomique</span>

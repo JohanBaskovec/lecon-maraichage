@@ -71,7 +71,22 @@ function classifySoil(sand, silt, clay) {
       ],
     };
   }
-  if ((sand > 52 && clay < 15) || (clay < 12 && sand > silt)) {
+  if ((sand > 52 && clay >= 20) || (clay >= 20 && silt < 28)) {
+    return {
+      key: "sablo-argileux",
+      profileKey: "sableux",
+      name: "Sol sablo-argileux (filtrant mais cohérent)",
+      desc: "Dominé par le sable mais structuré par une part notable d'argile (≥ 20 %) : il se réchauffe vite et draine bien, tout en gardant un peu mieux les nutriments qu'un sable pur — attention toutefois au durcissement en période sèche.",
+      water: 52,
+      drainage: 76,
+      advice: [
+        "Apportez régulièrement du compost mûr en surface pour nourrir le complexe argilo-humique.",
+        "Maintenez un paillage continu dès le printemps pour éviter qu'il ne prenne en masse au soleil.",
+        "Aérez doucement à la grelinette sur terre fraîche (ni sèche comme du béton, ni détrempée).",
+      ],
+    };
+  }
+  if (sand > 52 || (clay < 7 && sand >= silt)) {
     return {
       key: "sablo-limoneux",
       profileKey: "sableux",
@@ -86,22 +101,7 @@ function classifySoil(sand, silt, clay) {
       ],
     };
   }
-  if (sand > 52 && clay >= 15) {
-    return {
-      key: "sablo-argileux",
-      profileKey: "sableux",
-      name: "Sol sablo-argileux (filtrant mais cohérent)",
-      desc: "Dominé par le sable mais structuré par une part notable d'argile : il se réchauffe vite et draine bien, tout en gardant un peu mieux les nutriments qu'un sable pur — attention toutefois au durcissement en période sèche.",
-      water: 52,
-      drainage: 76,
-      advice: [
-        "Apportez régulièrement du compost mûr en surface pour nourrir le complexe argilo-humique.",
-        "Maintenez un paillage continu dès le printemps pour éviter qu'il ne prenne en masse au soleil.",
-        "Aérez doucement à la grelinette sur terre fraîche (ni sèche comme du béton, ni détrempée).",
-      ],
-    };
-  }
-  if (silt > 52 || clay < 12) {
+  if (silt > 50 || clay < 7) {
     return {
       key: "limoneux",
       name: "Sol limoneux (soyeux mais battant)",
@@ -115,7 +115,7 @@ function classifySoil(sand, silt, clay) {
       ],
     };
   }
-  // True loam ("sol franc"): 12 <= clay < 27, sand <= 52, silt <= 52
+  // Exact USDA Loam ("sol franc"): 7 <= clay < 27, sand <= 52, 28 <= silt <= 50
   return {
     key: "franc",
     name: "Sol franc / équilibré (idéal pour le maraîchage)",
@@ -124,7 +124,7 @@ function classifySoil(sand, silt, clay) {
     drainage: 74,
     advice: [
       "Idéal pour la quasi-totalité des légumes, des carottes droites aux laitues tendres.",
-      "Entretenez cet équilibre avec 1 à 2 cm de compost mûr par an en surface.",
+      "Entretenez cet équilibre avec 0,5 à 1 cm de compost mûr par an (2 à 4 kg/m²) en surface.",
       "Une grelinette à 5 dents permet d'aérer vos planches très rapidement sans effort.",
     ],
   };
@@ -278,15 +278,15 @@ function mountBocalWidget() {
         <svg viewBox="0 0 210 190" width="200" height="180" role="img" aria-label="Triangle simplifié des textures du sol">
           <!-- Equilateral texture triangle: Top=100% Clay (105,18), BottomLeft=100% Sand (22,162), BottomRight=100% Silt (188,162) -->
           <polygon points="105,18 22,162 188,162" fill="#FBF8F1" stroke="#5A4E41" stroke-width="1.8"/>
-          <!-- Ideal loam zone highlight: exact barycentric polygon for clay 12–27%, sand ≤52%, silt ≤52% -->
-          <polygon points="79.3,123.1 130.7,123.1 118.3,144.7 91.7,144.7" fill="#DCEBD7" opacity="0.85"/>
+          <!-- Ideal loam zone highlight: exact barycentric USDA Loam pentagon (clay 7–27%, sand ≤52%, silt 28–50%) -->
+          <polygon points="90.9,123.1 127.4,123.1 110.8,151.9 95.9,151.9 85.1,133.2" fill="#DCEBD7" opacity="0.85"/>
           <!-- Exact 40% clay threshold line: y = 162 - 0.40 * (162 - 18) = 104.4 -->
           <line x1="55.2" y1="104.4" x2="154.8" y2="104.4" stroke="#C9BAA2" stroke-dasharray="3 3"/>
           <!-- Labels -->
           <text x="105" y="13" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--terracotta)">100 % Argile</text>
           <text x="24" y="178" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--ochre)">Sable</text>
           <text x="186" y="178" text-anchor="end" font-size="10.5" font-weight="700" fill="var(--ink-soft)">Limon</text>
-          <text x="105" y="137" text-anchor="middle" font-size="9" font-weight="600" fill="#2F5938">Zone idéale</text>
+          <text x="106" y="140" text-anchor="middle" font-size="8.8" font-weight="600" fill="#2F5938">Sol franc</text>
           <!-- Crosshair marker -->
           <circle id="tri-point" cx="105" cy="126" r="6" fill="#A6492E" stroke="#fff" stroke-width="2"/>
         </svg>

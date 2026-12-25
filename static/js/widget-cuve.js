@@ -137,7 +137,7 @@ if (host) {
 
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>Surface de toiture captée : <strong data-v-roofAreaM2>${state.roofAreaM2} m²</strong></span>
+          <span>Surface de toiture projetée au sol : <strong data-v-roofAreaM2>${state.roofAreaM2} m²</strong></span>
           <input type="range" min="6" max="150" step="2" value="${state.roofAreaM2}" data-field="roofAreaM2" />
         </label>
 
@@ -191,6 +191,10 @@ if (host) {
       input.addEventListener(eventName, () => {
         const key = input.dataset.field;
         state[key] = input.type === "checkbox" ? input.checked : Number(input.value);
+        if (key === "annualRainMm") {
+          const matchedPreset = PRESETS.find((p) => p.rain === state.annualRainMm);
+          state.summerShare = matchedPreset ? matchedPreset.summerShare : 0.2;
+        }
         render();
       });
     });

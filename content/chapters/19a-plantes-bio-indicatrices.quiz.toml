@@ -60,4 +60,4 @@ id = "ind-q5"
 kind = "boolean"
 prompt = "Vrai ou Faux : La petite oseille (Rumex acetosella) et la fougère aigle en peuplement dense orientent vers un sol nettement acide (pH < 5,5), souvent pauvre en calcium."
 answer = true
-explanation = "Vrai ! Ce cortège acidophile signale un pH bas (à confirmer par mesure) qui pourra être relevé en douceur avec du lithothamne ou de la dolomie (150 g/m²/an) + compost mûr."
+explanation = "Vrai ! Ce cortège acidophile signale un pH bas (à confirmer par mesure) qui pourra être relevé en douceur avec du calcaire broyé (CaCO₃) ou de la dolomie (150 g/m²/an) + compost mûr."

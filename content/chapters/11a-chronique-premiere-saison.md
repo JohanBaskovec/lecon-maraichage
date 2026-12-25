@@ -10,10 +10,10 @@ Pour suivre exactement la rotation sur 4 ans du [chapitre 5.1](/cours/grandes-fa
 
 {{schema:chronique-annee}}
 
-- **Planche 1 (Gourmands / Fruits)** : 4 cm de compost mûr en surface → radis express en mars-avril, puis **5 tomates + basilic** (et 1 courgette en bout de planche) après mi-mai.
-- **Planche 2 (Légumineuses / Graines)** : zéro compost → **petits pois nains hâtifs** dès mars (récoltés fin mai–début juin), puis **haricots verts nains** en relais de mi-juin à fin août, puis engrais vert (moutarde) en septembre.
-- **Planche 3 (Racines & Bulbes)** : zéro fumier frais → faux-semis fin mars, puis **carottes + radis marqueurs** en avril, et **poireaux** repiqués en juin sur la seconde moitié, le tout sous **filet anti-insectes 0,8 mm**.
-- **Planche 4 (Feuilles)** : 2 cm de compost mûr → **laitues & épinards** de mars à juin, **laitues d'été sous voile d'ombrage** en juillet-août, puis **mâche & épinards d'hiver** semés en septembre sous voile P17 dès novembre.
+- **Planche 1 (Gourmands / Fruits)** : **2 à 3 cm de compost mûr** à la création *(puis 1,5 à 2 cm en entretien annuel)* → radis express en mars-avril, puis **5 tomates + basilic** (et 1 courgette en bout de planche) après mi-mai.
+- **Planche 2 (Légumineuses / Graines)** : zéro compost → **petits pois nains hâtifs** dès mars (récoltés fin mai–début juin), puis **haricots verts nains** en relais de mi-juin à fin août, puis engrais vert (phacélie ou moutarde hors future planche de choux) en septembre.
+- **Planche 3 (Racines & Bulbes)** : zéro fumier frais → faux-semis fin mars, puis **carottes + radis marqueurs** en avril, et **poireaux** repiqués en juin sur la seconde moitié, le tout sous **filet anti-insectes 0,8 mm** (décollé du feuillage des poireaux).
+- **Planche 4 (Feuilles)** : **1 cm de compost mûr** → **laitues & épinards** de mars à juin, **laitues d'été sous voile d'ombrage** en juillet-août, puis **mâche & épinards d'hiver** semés en septembre sous voile P17 dès novembre.
 
 ## 2. Printemps (mars–mai) : l'impatience et les trois ratés classiques
 
@@ -37,14 +37,14 @@ C'est la question numéro un des jardiniers salariés ! Un potager paillé trave
 4. **Juste avant de partir — récolter à blanc** toutes les courgettes (même petites de 12 cm !), haricots verts, concombres et tomates qui commencent à tourner : une courgette laissée 15 jours devient une massue de 3 kg qui épuise le pied et bloque les nouvelles fleurs.
 
 :::retenir Ne semez jamais de carottes ni de radis trois jours avant de partir !
-Un semis en cours de germination demande une surface humide chaque jour. Planifiez vos semis délicats **au retour des vacances** (par exemple mi-août pour la mâche, les radis d'automne et les épinards d'hiver).
+Un semis en cours de germination demande une surface humide chaque jour. Planifiez vos semis délicats **au retour des vacances** (fin août–septembre pour la mâche, les radis d'automne et les épinards d'hiver, à l'ombre fraîche < 20 °C si la chaleur persiste).
 :::
 
 ## 4. Automne & hiver (septembre–février) : préparer l'année 2 sans fatigue
 
 Beaucoup de jardiniers « ferment » le potager fin septembre — c'est pourtant là que se gagne la moitié de la réussite de l'année suivante !
-- **Septembre** : on sème **mâche et épinards d'hiver** sur la planche 4 (sol simplement ratissé, ferme), et un **engrais vert gélif** (moutarde ou phacélie) sur la planche 2 libérée par les haricots.
-- **Octobre–novembre** : fin des tomates. On coupe les tiges au ras du sol (pour laisser les racines saines nourrir la vie du sol, sauf attaque sévère de mildiou où l'on évacue les tiges au compost chaud), on étale **3 cm de compost mûr** puis **10 cm de feuilles mortes** sur les planches vides.
+- **Septembre** : on sème **mâche et épinards d'hiver** sur la planche 4 (sol simplement ratissé, ferme), et un **engrais vert gélif** (phacélie, ou moutarde si elle ne précède pas des choux) sur la planche 2 libérée par les haricots.
+- **Octobre–novembre** : fin des tomates. On coupe les tiges au ras du sol (pour laisser les racines saines nourrir la vie du sol ; en cas d'attaque sévère de mildiou, évacuez les tiges hors du compost froid domestique), on couvre les planches vides de **10 cm de feuilles mortes**, et l'on réserve un apport sobre de **1,5–2 cm de compost mûr** uniquement à la future planche de gourmands (et **0,5–1 cm** aux feuilles, soit **~0,5–1 cm/an en moyenne** sur l'ensemble du potager pour éviter tout excès de phosphore).
 - **Décembre–février** : on récolte poireaux, carottes sous paillis, mâche et épinards sous voile P17 ; au chaud à la maison, on relit son [carnet de bord](/carnet) pour noter les 3 choses qui ont le mieux marché et faire tourner les 4 planches d'un cran au printemps !
 
 ## Atelier pratique : 6 imprévus réels d'une première saison

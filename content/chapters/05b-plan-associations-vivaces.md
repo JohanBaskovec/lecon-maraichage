@@ -9,8 +9,8 @@ Deux règles simples organisent tout le potager :
 1. **Orienter les planches Nord → Sud quand le terrain le permet** : le soleil balaie alors le côté est le matin, le dessus à midi et le côté ouest l'après-midi — chaque rang reçoit une lumière homogène. (Sur un terrain en pente, privilégiez toutefois des planches perpendiculaires à la pente pour retenir l'eau de pluie et éviter le ravinement.)
 2. **Étager les strates végétales du Nord au Sud** :
    - **Tout au Nord (strate haute, 1,20 à 2 m)** : tomates tuteurées, haricots à rames, petits pois grimpants, maïs doux. Leur ombre tombe dans l'allée ou hors du potager, jamais sur les voisins.
-   - **Au centre (strate moyenne, 30 à 70 cm)** : choux, betteraves, carottes, poireaux, haricots nains, pommes de terre.
-   - **Au Sud et en bordure (strate basse, 10 à 25 cm)** : laitues, radis, mâche, fraisiers, aromatiques (thym, ciboulette, persil) et fleurs compagnes (œillets d'Inde, bourrache, souci).
+   - **Au centre (strate moyenne, 30 à 80 cm)** : choux, betteraves, carottes, poireaux, haricots nains, pommes de terre, ainsi que les grandes fleurs mellifères comme la **bourrache** (60–90 cm, idéale en bout de planche plutôt qu'en bordure basse Sud).
+   - **Au Sud et en bordure (strate basse, 10 à 25 cm)** : laitues, radis, mâche, fraisiers, aromatiques basses (thym, ciboulette, persil) et fleurs compagnes basses (œillets d'Inde nains, soucis).
 
 {{svg:plan-orientation-strates}}
 
@@ -26,12 +26,12 @@ On trouve sur Internet des tableaux géants affirmant qu'un légume « aime » o
 | :--- | :--- | :--- |
 | **Complémentarité dans le temps** | **Radis + Carotte** (sur le même rang ou en alternance) | Le radis lève en 4 jours, brise la croûte et marque le rang ; il est récolté en 25 jours juste avant que la carotte lente ne grossisse. |
 | **Microclimat & strates** | **Tomate + Laitue d'été** (ou basilic au pied) | En juillet-août, l'ombre légère de la tomate garde la laitue fraîche et retarde sa montée en graines, tout en couvrant le sol nu. |
-| **Confusion olfactive & effet nématicide** | **Carotte + Poireau/Oignon** ; **Œillet d'Inde** (*Tagetes*) | Les composés soufrés volatils des **Amaryllidacées (Allioidées)** offrent un brouillage olfactif et visuel partiel face à la mouche de la carotte ; les racines d'œillet d'Inde sécrètent des thiophènes à effet **nématicide** (action sur certains nématodes du sol, surtout efficace en plantation dense ou en culture de rotation). |
+| **Confusion olfactive & effet nématicide** | **Carotte + Poireau/Oignon** ; **Œillet d'Inde** (*Tagetes*) | Les composés soufrés volatils des **Amaryllidacées (Allioïdées)** offrent un brouillage olfactif et visuel partiel face à la mouche de la carotte (en appoint du filet 0,8 mm) ; les racines d'œillet d'Inde sécrètent des thiophènes à effet **nématicide** (action sur certains nématodes du sol, surtout efficace en plantation dense ou en culture de rotation). |
 | **Gîte et couvert des auxiliaires** | **Bourrache, souci, phacélie, fenouil** en bordure | Le pollen et le nectar attirent syrphes, chrysopes et abeilles solitaires ([Chapitre 7.1](/cours/auxiliaires-et-prevention)) — une bande fleurie de 30 cm au bout des planches vaut tous les sprays ! |
 
 À l'inverse, **deux associations sont réellement à éviter** :
 - **Tomate contre pomme de terre** : même famille (Solanacées) et même pathogène redoutable — le mildiou (*Phytophthora infestans*) passe de l'une à l'autre en une nuit humide.
-- **Amaryllidacées / Allioidées (ail, oignon, échalote) collées aux Fabacées (haricots, pois)** : la vraie incompatibilité est pratique plutôt que chimique — leurs **besoins en eau d'été s'opposent** (oignons et ails exigent un sol sec pour mûrir sans pourrir, alors que les haricots verts réclament des arrosages réguliers à la floraison) et les haricots hauts **font de l'ombre** aux bulbes.
+- **Amaryllidacées / Allioïdées (ail, oignon, échalote) collées aux Fabacées (haricots, pois)** : la vraie incompatibilité est pratique plutôt que chimique — leurs **besoins en eau d'été s'opposent** (oignons et ails exigent un sol sec pour mûrir sans pourrir, alors que les haricots verts réclament des arrosages réguliers à la floraison) et les haricots hauts **font de l'ombre** aux bulbes.
 
 {{figure:plan-potager-strates.webp|Planche 1 — Une planche maraîchère pensée par strates et associations : tomates tuteurées et haricots grimpants à l'arrière (nord), carottes et choux au centre, laitues, radis, œillets d'Inde et bourrache en bordure sud.|Illustration aquarelle en coupe d'une planche potagère étagée avec tomates, haricots, carottes, choux, laitues, radis, œillets d'Inde et bourrache}}
 
@@ -41,10 +41,12 @@ Vous n'avez pas besoin de 150 m² pour pratiquer le maraîchage biologique manue
 
 ### Le carré potager (bac surélevé en bois non traité)
 
-Un cadre en bois brut non traité (mélèze, douglas, châtaignier — jamais de bois traité autoclave ni de traverses de chemin de fer !) posé directement sur le sol (ou sur un géotextile drainant sur terrasse) présente trois atouts majeurs :
+Un cadre en bois brut non traité (mélèze, douglas, châtaignier — jamais de bois traité autoclave ni de traverses de chemin de fer !) posé directement sur le sol (ou sur un géotextile drainant sur dalle au rez-de-chaussée) présente trois atouts majeurs :
 - La terre s'y réchauffe **plus vite au printemps** et se draine facilement si votre sol d'origine est argileux, caillouteux ou pollué en ville.
 - Les bordures délimitent physiquement la zone qu'on ne piétine jamais (largeur max **120 cm** si accessible des deux côtés, **60 cm** contre un mur).
-- **Substrat recommandé** : plutôt que du terreau pur en sac (qui sèche trop vite et s'affaisse), mélangez **50 % de vraie terre végétale franche**, **35 % de compost mûr** et **15 % de fibre structurante** (feuilles décomposées ou terreau grossier), puis paillez généreusement en surface.
+- **Substrat recommandé** :
+  - **En carré potager posé au sol (jardin)** : plutôt que du terreau pur en sac (qui sèche trop vite et s'affaisse), mélangez **50 % de vraie terre végétale franche**, **35 % de compost mûr** et **15 % de fibre structurante** (feuilles décomposées ou terreau grossier), puis paillez généreusement en surface.
+  - **Sur balcon ou toiture-terrasse (sécurité structurelle !)** : **ne mettez JAMAIS 50 % de terre de jardin franche** ! Saturée d'eau, elle atteint 600 à 750 kg/m² sur 40 cm et dépasse la surcharge totale admissible d'un balcon (350 kg/m² selon l'Eurocode 1, incluant personnes et mobilier — et souvent 150 kg/m² en toiture-terrasse). Utilisez impérativement un **substrat vivant allégé** (**50 % terreau sans tourbe + 30 % compost mûr + 20 % perlite/fibre de coco**, détaillé au [Chapitre 14.3](/cours/potager-bacs-balcon-terrasse)).
 
 ### Quelle profondeur de terre pour chaque légume en bac ?
 
@@ -82,7 +84,7 @@ Pourquoi ? Parce qu'une fraise rotative découpe chaque **rhizome** de chiendent
 :::retenir L'essentiel pour dessiner et tenir son potager
 - Placez les **plantes hautes au Nord** et les **basses + fleurs auxiliaires au Sud** pour éviter tout auto-ombrage.
 - Privilégiez les associations fondées sur des **strates** (hauteur + profondeur de racines), des **rythmes différents** (radis + carotte) et des **bordures fleuries**.
-- Sur balcon ou petite surface, visez de **grands volumes** (25–40 cm de profondeur), un mélange terre + compost et un paillage soigné.
+- Sur petite surface, visez de **grands volumes** (25–40 cm de profondeur), un mélange terre + compost **au sol** ou un **substrat allégé sans terre franche sur balcon**, et un paillage soigné.
 - Face aux **vivaces** (chiendent, liseron, rumex), n'utilisez jamais de fraise : **extrayez entier** (chiendent, rumex) ou **épuisez sans lumière** (liseron).
 :::
 

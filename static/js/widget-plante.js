@@ -17,25 +17,11 @@ function evaluatePlant(temp, water, light, minerals) {
       stress: true,
       optimal: false,
       photo: 0,
-      resp: 25,
-      sap: 5,
+      resp: 3,
+      sap: 0,
       leafColor: "#639A58",
-      desc: "Sans eau pour franchir le micropyle, les enzymes de la graine restent inactives. Le tégument protège l'embryon en attendant la prochaine pluie.",
+      desc: "Sans eau pour franchir le micropyle et réhydrater les tissus, les enzymes de la graine restent quasi inactives (vie ralentie). Le tégument protège l'embryon en attendant l'humidité.",
       tip: "Arrosez en pluie fine (pomme vers le haut) et maintenez la terre fraîche comme une éponge essorée jusqu'à la levée.",
-    };
-  }
-  if (water > 85) {
-    return {
-      state: "noye",
-      stage: "Asphyxie racinaire (excès d'eau)",
-      stress: true,
-      optimal: false,
-      photo: 15,
-      resp: 8,
-      sap: 18,
-      leafColor: "#A9A452",
-      desc: "L'eau chasse tout l'air des pores du sol. Privées d'oxygène, la graine ou les jeunes racines ne peuvent plus respirer : elles s'asphyxient et risquent de pourrir.",
-      tip: "Un sol vivant a besoin de 25 % d'air ! Aérez à la grelinette, ajoutez du compost structurant et espacez les arrosages.",
     };
   }
   if (temp < 15) {
@@ -45,11 +31,26 @@ function evaluatePlant(temp, water, light, minerals) {
       stress: true,
       optimal: false,
       photo: 0,
-      resp: 18,
-      sap: 10,
+      resp: water > 85 ? 5 : 14,
+      sap: 0,
       leafColor: "#639A58",
-      desc: `À ${temp} °C, le haricot est sous son seuil thermique (~15 °C). La graine gonfle d'eau mais ne démarre pas, ce qui l'expose aux champignons du sol.`,
+      desc: `À ${temp} °C, le haricot est sous son seuil thermique (~15 °C). La graine s'imbibe d'eau mais sa germination reste bloquée, ce qui l'expose aux champignons du sol (fonte des semis).`,
       tip: "Patientez jusqu'en mai (ou semez des légumes de climat frais comme les petits pois, radis ou épinards qui lèvent dès 5 °C).",
+    };
+  }
+  if (water > 85) {
+    const hypoxicPhoto = light === 0 ? 0 : Math.min(20, Math.round(light * 0.22));
+    return {
+      state: "noye",
+      stage: "Asphyxie racinaire (excès d'eau)",
+      stress: true,
+      optimal: false,
+      photo: hypoxicPhoto,
+      resp: 6,
+      sap: 12,
+      leafColor: "#A9A452",
+      desc: "L'eau chasse tout l'air des pores du sol. Privées d'oxygène, la graine ou les jeunes racines ne peuvent plus respirer : elles s'asphyxient, la fermeture stomatique bloque la photosynthèse et les tissus pourrissent.",
+      tip: "Un sol vivant a besoin d'environ 25 % d'air ! Aérez à la grelinette sur terre ressuyée, ajoutez du compost structurant et espacez les arrosages.",
     };
   }
   if (light < 30) {
@@ -58,35 +59,53 @@ function evaluatePlant(temp, water, light, minerals) {
       stage: "Étiolation : le plant « file » !",
       stress: true,
       optimal: false,
-      photo: 22,
-      resp: 78,
-      sap: 55,
+      photo: Math.round(light * 0.8),
+      resp: Math.round(Math.max(30, 82 - Math.abs(water - 55) * 0.8)),
+      sap: Math.round(25 + Math.min(35, light * 1.1)),
       leafColor: "#B7C97B",
-      desc: "La graine a bien germé grâce à ses cotylédons, mais sans assez de soleil la photosynthèse tourne au ralenti. La tige s'allonge démesurément, pâle et fragile, pour chercher la lumière.",
+      desc:
+        light === 0
+          ? "Dans l'obscurité totale, la photosynthèse est nulle (0 %). La plantule épuise rapidement les réserves de ses cotylédons en s'allongeant démesurément pour chercher le jour."
+          : "La graine a bien germé grâce à ses cotylédons, mais sans assez de soleil la photosynthèse tourne au ralenti. La tige s'allonge démesurément, pâle et fragile, pour chercher la lumière.",
       tip: "Placez toujours vos semis en pleine lumière dès la levée (ou en extérieur abrité) pour obtenir des tiges courtes et trapues.",
     };
   }
   if (minerals < 25) {
+    const lightFrac = light / 100;
+    const minFrac = 0.28 + (minerals / 25) * 0.28;
     return {
       state: "carence",
       stage: "Carence minérale (feuillage pâle)",
       stress: true,
       optimal: false,
-      photo: 45,
-      resp: 80,
-      sap: 48,
+      photo: Math.round(lightFrac * minFrac * 100),
+      resp: Math.round(Math.max(40, 86 - Math.abs(water - 55) * 0.9)),
+      sap: Math.round(28 + minerals * 0.8),
       leafColor: "#C9BA58",
       desc: "La plante capte bien la lumière et le CO₂, mais sans assez de nitrates (NO₃⁻) dans la solution du sol ni de cations retenus sur le complexe argilo-humique (NH₄⁺, Mg²⁺), elle peine à fabriquer sa chlorophylle.",
-      tip: "Apportez 2 à 3 cm de compost mûr en surface et paillez pour relancer la vie microbienne et le garde-manger minéral.",
+      tip: "Apportez 1 à 2 cm de compost mûr en surface sur ce sol appauvri (0,5 à 1 cm/an en entretien courant) et paillez pour relancer la vie microbienne.",
     };
   }
 
-  const tempScore = temp >= 16 && temp <= 27 ? 100 : 68;
-  const waterScore = water >= 45 && water <= 75 ? 100 : 72;
-  const photo = Math.round(Math.min(100, (light * 0.65 + minerals * 0.2 + tempScore * 0.15)));
-  const resp = Math.round(Math.min(100, 100 - Math.abs(water - 55) * 1.1));
-  const sap = Math.round((waterScore * 0.5 + minerals * 0.5));
-  const optimal = photo >= 72 && resp >= 72 && sap >= 65 && temp >= 16 && temp <= 27;
+  // Modèle multiplicatif (loi des facteurs limitants)
+  const tempFactor =
+    temp >= 18 && temp <= 26
+      ? 1.0
+      : temp < 18
+      ? 0.72 + ((temp - 15) / 3) * 0.28
+      : Math.max(0.62, 1.0 - (temp - 26) * 0.06);
+  const waterFactor =
+    water >= 45 && water <= 75
+      ? 1.0
+      : water < 45
+      ? Math.max(0.45, 0.45 + ((water - 22) / 23) * 0.55)
+      : Math.max(0.5, 1.0 - ((water - 75) / 10) * 0.45);
+  const mineralFactor = 0.42 + (minerals / 100) * 0.58;
+
+  const photo = Math.round(Math.min(100, light * tempFactor * waterFactor * mineralFactor));
+  const resp = Math.round(Math.max(25, Math.min(100, (100 - Math.abs(water - 58) * 1.2) * (0.75 + 0.25 * tempFactor))));
+  const sap = Math.round(Math.min(100, waterFactor * (0.35 + 0.65 * (minerals / 100)) * (0.55 + 0.45 * (light / 100)) * 100));
+  const optimal = photo >= 72 && resp >= 72 && sap >= 65 && temp >= 18 && temp <= 26 && water >= 45 && water <= 75;
 
   return {
     state: optimal ? "floraison" : "croissance",
@@ -101,10 +120,10 @@ function evaluatePlant(temp, water, light, minerals) {
     leafColor: optimal ? "#4D8B49" : "#6E9E58",
     desc: optimal
       ? "Tous les rouages biologiques tournent de concert : sève brute abondante, photosynthèse vigoureuse, racines oxygénées et nodosités actives. La plante fleurit et forme ses gousses !"
-      : "Le jeune plant pousse et fabrique ses sucres, mais un léger ajustement de température, d'arrosage ou de lumière lui permettrait de fleurir pleinement.",
+      : "Le jeune plant pousse et fabrique ses sucres, mais un léger ajustement de température, d'arrosage, de lumière ou de fertilité lui permettrait de fleurir pleinement.",
     tip: optimal
       ? "Maintenez un paillage au pied pour garder cette humidité régulière et nourrir le sol vivant toute la saison."
-      : "Visez 18–24 °C, 50–70 % d'humidité, plein soleil (> 70 %) et un sol riche en humus (> 55 %).",
+      : "Visez 18–26 °C, 50–70 % d'humidité, plein soleil (> 75 %) et un sol fertile bien pourvu en matière organique (curseur richesse > 60 % ; soit 4 à 6 % d'humus réel au jardin).",
   };
 }
 

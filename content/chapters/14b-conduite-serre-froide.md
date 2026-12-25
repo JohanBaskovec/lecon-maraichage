@@ -13,7 +13,7 @@ Avant même d'y planter la première laitue, quatre choix de conception déciden
 
 ## 2. Physique de l'aération, de la condensation & de la double couverture
 
-Beaucoup de débutants achètent une serre en pensant qu'elle « chauffe » la nuit. En réalité, par une nuit claire d'hiver sans vent, une serre froide simple ne garde que **+1 à +2 °C** par rapport à l'extérieur (et parfois 0 °C juste avant l'aube par inversion thermique !).
+Beaucoup de débutants achètent une serre en pensant qu'elle « chauffe » la nuit. En réalité, le film polyéthylène (PE) simple reste largement transparent aux infrarouges lointains rayonnés par le sol : par nuit claire d'hiver sans vent, une serre froide simple ne garde que **0 à +1 °C** (au mieux +1 à +2 °C avec film thermique chargé), voire légèrement moins que l'air extérieur juste avant l'aube par inversion thermique radiative !
 
 {{schema:microclimat-serre}}
 
@@ -30,7 +30,7 @@ Sous serre, l'ennemi n° 1 n'est pas le froid, mais **la condensation (> 85 % d'
 - En hiver et au printemps, les gouttes d'eau qui retombent du plafond froid sur des laitues déclenchent le **botrytis** (pourriture grise du collet).
 - En été, une atmosphère confinée et moite déclenche la **cladosporiose** (*Fulvia fulva* — taches jaune pâle dessus, duvet brun-olive dessous sur les feuilles de tomate).
 - **Les 3 règles d'hygrométrie pro** :
-  1. **Ouvrez les portes dès 8 h–9 h le matin** (même par 5 °C en mars !) pour chasser la buée nocturne par air sec.
+  1. **Ouvrez les portes dès 8 h–9 h le matin** (hors gel, dès que l'air extérieur se réchauffe) pour chasser la buée nocturne par air sec.
   2. **Arrosez exclusivement le matin au pied** (goutte-à-goutte ou arrosoir sans pomme), jamais le soir : la surface du sol doit être sèche avant la tombée de la nuit.
   3. **Refermez 1 heure avant le coucher du soleil** au printemps et en automne pour emprisonner les dernières calories dans le sol.
 
@@ -52,13 +52,13 @@ Dès que la température sous tunnel atteint **32 à 35 °C** pendant plusieurs 
 Regardez attentivement la surface d'un sol de serre après trois ou quatre saisons de culture intensive : une fine **croûte blanchâtre ou poudreuse** apparaît parfois dans les allées ou autour des goutteurs. Ce ne sont pas des champignons — ce sont des **sels minéraux accumulés** !
 
 ### Pourquoi le sol d'une serre se salinise-t-il ?
-- En plein champ, **600 à 900 mm de pluie hivernale** lessivent chaque année l'excès de sels solubles (nitrates, sulfates, chlorures, sodium) apportés par les composts, engrais organiques et eaux calcaires.
-- Sous serre, **il ne pleut jamais**. L'eau d'arrosage s'évapore par capillarité vers le haut et laisse derrière elle tous ses sels en surface. Quand la conductivité électrique (EC) dépasse **2,0 mS/cm en extrait de pâte saturée** — ce qui correspond à **0,4–0,5 mS/cm en extrait aqueux 1:5 (norme NF ISO 11265)** utilisée par les laboratoires français —, les jeunes radicelles subissent une **sécheresse osmotique** : elles brûlent même dans un sol humide !
+- En plein champ, la pluviométrie **annuelle** (**600 à 900 mm/an** en climat tempéré, dont **150 à 350 mm de drainage hivernal efficace**) lessive chaque hiver l'excès de sels solubles (nitrates, sulfates, chlorures, sodium) apportés par les composts, engrais organiques et eaux calcaires.
+- Sous serre, **il ne pleut jamais**. L'eau d'arrosage s'évapore par capillarité vers le haut et laisse derrière elle tous ses sels en surface. Quand la conductivité électrique (EC) dépasse **2,0 mS/cm en extrait de pâte saturée** — ce qui correspond en sol limoneux à **0,25–0,35 mS/cm en extrait aqueux 1:5 (norme NF ISO 11265)** utilisée par les laboratoires français —, les jeunes radicelles subissent une **sécheresse osmotique** : elles brûlent même dans un sol humide !
 
 ### Les 4 gestes pour garder un sol de serre sain 20 ans
 1. **Le grand lessivage d'hiver** : entre deux cultures (décembre ou février), apportez **100 à 150 L/m² d'eau de pluie** (jusqu'à **200 L/m²** en cas de croûte saline marquée), en **4 à 6 passages lents de 25 à 30 L/m²** (asperseurs suspendus) : 40–60 L/m² suffisent à peine à réhumecter un horizon de surface sec, alors que seul ce volume réhydrate le sous-sol en profondeur et entraîne l'excès de sels sous la zone racinaire.
 2. **Semer un engrais vert pompe à sels** (seigle, avoine ou moutarde) pendant 8–10 semaines en automne–hiver si la serre n'est pas occupée à 100 % : ses racines réorganisent les minéraux en matière organique vivante.
-3. **Dosez sobrement le compost sous tunnel** : la chaleur double la vitesse de minéralisation ! **1,5 à 2 cm de compost mûr par an** suffisent largement (au lieu de 3–4 cm), complétés par des paillis carbonés (foin, paille).
+3. **Dosez sobrement le compost sous tunnel** : la chaleur double la vitesse de minéralisation ! **0,5 à 1 cm de compost mûr par an** (jusqu'à 1,5 cm max en sol pauvre) suffisent largement (au lieu de 3–4 cm), complétés par des paillis carbonés (foin, paille).
 4. **Appliquez une vraie rotation sous serre** : n'enchaînez pas 5 ans de tomates sur la même planche ! Alternez **planche A (Solanacées : tomates, poivrons ou aubergines)** → **planche B (Cucurbitacées : concombres, melons ou courgettes précoces)** → **planche C (autres familles : haricots à rames précoces, basilic, céleri ou salades d'été)** → puis une **culture hivernale de feuilles/racines** (épinards, mâche, radis, navets primeurs) partout entre octobre et avril !
 
 ## Atelier interactif : pilotage du microclimat d'une serre froide

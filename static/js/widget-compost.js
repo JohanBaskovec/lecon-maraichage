@@ -56,8 +56,8 @@ function computeCompost(counts) {
       cn,
       temp: 34,
       status: "too-green",
-      title: `Trop d'azote (C/N ≈ ${cn}) — risque de putréfaction !`,
-      desc: "Le tas est trop humide et compact. Sans matière brune structurante pour laisser passer l'air, les bactéries anaérobies prennent le dessus et dégagent une odeur d'ammoniac.",
+      title: `Trop d'azote (C/N ≈ ${cn}) — perte d'ammoniac et risque d'anaérobie !`,
+      desc: "L'excès d'azote provoque une volatilisation d'ammoniac (NH₃), tandis que la masse humide et compacte manque de matière brune structurante pour laisser passer l'air : les bactéries anaérobies prennent le dessus et dégagent des odeurs putrides (H₂S, acides gras volatils).",
       tip: "Ajoutez immédiatement des feuilles mortes, de la paille ou du broyat de branches (matières brunes) et brassez !",
       ideal: false,
     };
@@ -78,6 +78,7 @@ function computeCompost(counts) {
   }
 
   const ideal = totalBuckets >= 4;
+  const hasBrf = (counts.brf || 0) > 0;
   return {
     totalBuckets,
     greens,
@@ -86,12 +87,14 @@ function computeCompost(counts) {
     temp: ideal ? 60 : 44,
     status: "ideal",
     title: ideal
-      ? `Équilibre parfait (C/N ≈ ${cn}) — phase thermophile à 60 °C !`
+      ? `Équilibre parfait (C/N ≈ ${cn}) — recette thermophile (55–65 °C) !`
       : `Bon ratio (C/N ≈ ${cn}) — ajoutez encore un peu de volume`,
     desc: ideal
-      ? "Votre mélange a exactement l'équilibre Carbone/Azote et la porosité idéaux : les bactéries aérobies font monter le cœur du tas à 55–65 °C, neutralisant les graines d'adventices sans aucune mauvaise odeur."
-      : "Le ratio est déjà dans la bonne zone (25–35), mais un compost a besoin d'un peu de masse (au moins 4 seaux ici) pour conserver sa chaleur.",
-    tip: "Gardez une humidité d'éponge essorée et retournez le tas dans 3 semaines : vous aurez un humus noir en 4 à 6 mois !",
+      ? "Votre recette atteint l'équilibre Carbone/Azote et la porosité idéaux : assemblée en un vrai tas d'au moins 0,5 à 1 m³ au jardin (ici représenté en miniature par vos seaux), l'activité bactérienne aérobie monte le cœur à 55–65 °C sans mauvaise odeur."
+      : "Le ratio est déjà dans la bonne zone (25–35), mais un compost a besoin de masse critique (au moins 4 seaux dans ce simulateur, et 0,5 à 1 m³ en réel) pour conserver sa chaleur.",
+    tip: hasBrf
+      ? "Gardez une humidité d'éponge essorée et retournez dans 3 semaines : grâce au BRF riche en lignine, prévoyez 6 à 10 mois (ou tamisez les morceaux ligneux) pour un humus forestier très stable."
+      : "Gardez une humidité d'éponge essorée et retournez le tas dans 3 semaines : vous obtiendrez un compost mûr en 4 à 6 mois !",
     ideal,
   };
 }

@@ -97,7 +97,7 @@ const CASES = [
         label: "Poser les tubercules à même le sol avec seulement 5 cm de paille légère",
         ok: false,
         feedback:
-          "5 cm de paille laissent passer la lumière : vos tubercules verdiront (solanine toxique) et seront dévorés par les rongeurs !",
+          "5 cm de paille laissent passer la lumière : vos tubercules verdiront (accumulation de glycoalcaloïdes toxiques : α-solanine, α-chaconine) et seront dévorés par les rongeurs !",
       },
     ],
   },

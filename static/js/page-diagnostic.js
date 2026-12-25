@@ -14,7 +14,7 @@ const PLANT_GROUPS = [
 
 const ZONE_LABELS = {
   feuilles: "Feuilles (taches, trous, jaunissement)",
-  fruits: "Fruits ou fleurs (taches, pourriture, chute)",
+  fruits: "Fruits, fleurs ou têtes/tiges (taches, pourriture, coulure, cœur creux)",
   "jeunes-plants": "Jeunes plants, semis ou racines",
   animaux: "Insecte ou petite bête observée",
 };

@@ -41,12 +41,12 @@ image = "eclaircissage-carottes.webp"
 prompt = "Quelle précaution limite l'attraction de la mouche de la carotte au moment d'éclaircir un rang de jeunes carottes ?"
 options = [
   "Éclaircir en plein soleil de midi puis laisser les fanes en paillis",
-  "Arracher les plants sur sol bien sec et attendre trois jours pour arroser",
-  "Éclaircir le soir sans vent, évacuer les fanes et arroser légèrement",
-  "Éclaircir le matin au soleil et enfouir les jeunes fanes le long du rang"
+  "Arracher les plants en soirée calme et laisser les fanes sécher au sol",
+  "Éclaircir le matin frais/venteux, évacuer les fanes et arroser le rang",
+  "Éclaircir en fin d'après-midi calme et enfouir les fanes le long du rang"
 ]
 correct_index = 2
-explanation = "L'odeur des fanes froissées attire la mouche de la carotte de très loin : on éclaircit le soir par temps calme, on évacue aussitôt les fanes arrachées loin de la planche et on arrose légèrement pour refermer la terre et masquer les odeurs."
+explanation = "La mouche de la carotte (Chamaepsila rosae, ex-Psila rosae) a son pic de vol et de ponte en fin d'après-midi / soirée calme (16 h–20 h) ! On éclaircit donc tôt le matin ou par temps couvert et légèrement venteux, on évacue aussitôt les fanes loin de la planche et on arrose légèrement pour refermer la terre et masquer les odeurs (idéalement sous filet 0,8 mm)."
 
 [[questions]]
 kind = "order"

@@ -12,7 +12,7 @@ options = [
   "600 kg/m² en béton armé : seul le poids du contenant bois ou terre cuite compte."
 ]
 correct_index = 1
-explanation = "La norme Eurocode standard d'un balcon est de 350 kg/m². Un substrat allégé à la perlite/pouzzolane divise presque le poids mouillé par deux par rapport à la terre franche."
+explanation = "La norme Eurocode 1 d'un balcon résidentiel est de 350 kg/m² de surcharge totale (incluant personnes, mobilier et bacs mouillés — et souvent 150 kg/m² en toiture-terrasse). Un substrat allégé à la perlite divise presque le poids mouillé par deux par rapport à la terre franche."
 
 [[questions]]
 id = "bal-q2"
@@ -34,12 +34,12 @@ kind = "choice"
 prompt = "Quelle composition de substrat offre le meilleur équilibre entre légèreté, rétention d'eau, drainage et vie biologique en bac ?"
 options = [
   "70 % terre argileuse de jardin tamisée + 20 % sable fin + 10 % fumier frais de cheval.",
-  "50 % terreau fibreux bio + 30 % compost mûr ou lombricompost + 20 % perlite ou pouzzolane fine.",
+  "50 % terreau fibreux bio + 30 % compost mûr (ou 15–20 % max lombricompost) + 20 % perlite.",
   "80 % terreau horticole pur + 20 % tourbe blonde pour maximiser la rétention en eau l'été.",
   "50 % sable de rivière lavé + 30 % terre végétale + 20 % billes d'argile expansée en mélange."
 ]
 correct_index = 1
-explanation = "Ce mélange reste léger (~0,70 kg/L mouillé), aéré (20 % minéral poreux), vivant et nourricier (30 % compost mûr/lombricompost) sans jamais bétonner."
+explanation = "Ce mélange reste léger (~0,70 kg/L mouillé), aéré (20 % perlite) et nourricier (30 % compost mûr — ou 15–20 % maximum de lombricompost, plus riche en sels, complété en terreau) sans jamais bétonner."
 
 [[questions]]
 id = "bal-q4"

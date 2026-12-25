@@ -53,7 +53,7 @@ options = [
   "Il abaisse la teneur en eau libre de la paille afin d'empêcher la germination des graines de blé."
 ]
 correct_index = 1
-explanation = "La pasteurisation alcaline à la chaux hydratée CL90 (2 g/L pendant 12–18 h) élimine la majorité des moisissures vertes concurrentes (Trichoderma) et offre au mycélium de pleurote un substrat propre."
+explanation = "La pasteurisation alcaline à la chaux hydratée CL90 (2 à 4 g/L pendant 12–18 h, manipulée impérativement avec lunettes de protection, masque anti-poussières et gants étanches face au pH 12–12,5 caustique) élimine la majorité des moisissures vertes concurrentes (Trichoderma) et offre au mycélium de pleurote un substrat propre."
 
 [[questions]]
 id = "myc-q5"

@@ -8,10 +8,10 @@ const CASES = [
       "Vous installez votre caisson isolé dans un appentis sur dalle béton. Comment éviter qu'elle ne consomme trop d'électricité ?",
     options: [
       {
-        label: "Isoler les 6 faces (y compris le sol !), poser un joint étanche + rideau à lanières, placer l'unité extérieure à l'ombre ventilée et réguler à 4 °C avec double sonde antigivre",
+        label: "Isoler les 6 faces (y compris le sol !), poser un pare-vapeur côté chaud/extérieur + joint étanche et rideau à lanières, placer l'unité extérieure à l'ombre ventilée et réguler à 4 °C avec double sonde antigivre",
         ok: true,
         feedback:
-          "Installation modèle ! Une chambre froide bien étanche de 8 m³ ainsi conçue ne consomme souvent que 1 à 2 kWh par jour en plein été.",
+          "Installation modèle ! Une chambre froide bien étanche (R ≥ 4,5 m²·K/W + pare-vapeur extérieur contre la condensation dans l'isolant) de 8 m³ ne consomme souvent que 1 à 2 kWh par jour en plein été.",
       },
       {
         label: "Poser 3 cm d'isolant seulement sur les murs, laisser le béton nu au sol et mettre l'unité extérieure en plein soleil au Sud",
@@ -28,10 +28,10 @@ const CASES = [
       "Vous rentrez des caisses de laitues, carottes en bottes, radis, tomates mûres, basilic frais et courges butternut.",
     options: [
       {
-        label: "Mettre laitues essorées, carottes et radis dans la chambre froide à 4 °C / 90 % HR, et garder tomates, basilic et courges au cellier frais ventilé à 13–15 °C",
+        label: "Mettre laitues essorées, carottes et radis en bacs fermés (90 % HR) dans la chambre froide à 4 °C, et garder tomates, basilic et courges au cellier frais ventilé à 13–15 °C",
         ok: true,
         feedback:
-          "Parfait ! Chaque légume garde son croquant et ses arômes : pas de basilic noirci ni de tomates farineuses !",
+          "Parfait ! Les bacs fermés/doublés compensent la déshumidification du climatiseur (65–80 % HR en salle) pour garder feuilles et racines croquantes, sans noircir le basilic ni casser les arômes des tomates !",
       },
       {
         label: "Tout ranger ensemble dans la chambre froide à 2 °C toute la nuit",

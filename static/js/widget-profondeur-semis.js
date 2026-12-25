@@ -235,17 +235,17 @@ if (host) {
     }
 
     const success = depthOk && rowsOk && plombageOk && rainOk;
-    const germinationRate = success
-      ? 96
-      : Math.max(
-          5,
-          Math.round(
-            (depthOk ? 45 : depthTooDeep ? 10 : 18) +
-              (plombageOk ? 25 : 0) +
-              (rainOk ? 20 : 0) +
-              (rowsOk ? 10 : 5)
-          )
-        );
+    // Modèle physiologique multiplicatif : l'espacement des rangs joue sur la croissance ultérieure, pas sur la germination à J+12.
+    let depthFactor = 1.0;
+    if (depthTooDeep) {
+      const excessRatio = (s.depth - seed.maxDepth) / Math.max(0.5, seed.maxDepth);
+      depthFactor = excessRatio >= 2.2 ? 0 : Math.max(0, 1 - excessRatio * 0.48);
+    } else if (depthTooShallow) {
+      depthFactor = Math.max(0.15, 0.3 + 0.55 * (s.depth / Math.max(0.2, seed.minDepth)));
+    }
+    const plombageFactor = plombageOk ? 1.0 : 0.52;
+    const rainFactor = rainOk ? 1.0 : 0.42;
+    const germinationRate = Math.round(96 * depthFactor * plombageFactor * rainFactor);
 
     return {
       interRow,

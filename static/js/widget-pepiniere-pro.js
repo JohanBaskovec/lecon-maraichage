@@ -44,10 +44,10 @@ const CROPS = {
 };
 
 const CONTAINERS = {
-  motte4: { label: "Mottes pressées 4 × 4 cm (0 plastique)", ml: 64, perTray: 60 },
+  motte4: { label: "Mottes pressées 4 × 4 × 4 cm (0 plastique)", ml: 64, perTray: 60 },
   plaque104: { label: "Plaque alvéolée 104 trous", ml: 35, perTray: 104 },
-  godet7: { label: "Godets carrés 7 × 7 × 8 cm", ml: 350, perTray: 24 },
-  godet9: { label: "Godets carrés 9 × 9 × 9 cm", ml: 620, perTray: 15 },
+  godet7: { label: "Godets carrés tronconiques 7 × 7 × 8 cm", ml: 270, perTray: 24 },
+  godet9: { label: "Godets carrés tronconiques 9 × 9 × 9 cm", ml: 520, perTray: 15 },
 };
 
 (function initPepiniereProWidget() {
@@ -214,11 +214,12 @@ const CONTAINERS = {
       } else {
         const diag = host.querySelector("[data-pep-diag]");
         if (diag) {
+          const minPpfd16 = Math.ceil((crop.dliMin * 1e6) / (16 * 3600) / 10) * 10;
           diag.className = "lab-diagnosis is-warn";
           diag.innerHTML =
-        state.hours > 18
-          ? `<p>Réduisez la photopériode à 18 h/j maximum (idéalement 14–16 h/j) : au-delà, les plants manquent de nuit réparatrice et risquent une chlorose photo-oxydative.</p>`
-          : `<p>Ajustez d'abord le PPFD (≥ 200 µmol/m²/s) et la durée (14–16 h/j) pour atteindre un DLI sain d'au moins ${crop.dliMin} mol/m²/j avant de valider !</p>`;
+            state.hours > 18
+              ? `<p>Réduisez la photopériode à 18 h/j maximum (idéalement 14–16 h/j) : au-delà, les plants manquent de nuit réparatrice et risquent une chlorose foliaire (désynchronisation circadienne et surcharge en amidon).</p>`
+              : `<p>Ajustez d'abord le PPFD (≥ ${minPpfd16} µmol/m²/s pour 16 h/j) afin d'atteindre un DLI sain d'au moins ${crop.dliMin} mol/m²/j avant de valider !</p>`;
         }
       }
     });

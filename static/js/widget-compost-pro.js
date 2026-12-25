@@ -9,17 +9,19 @@ if (host) {
     { key: "epluchures", label: "Épluchures & marc de café", cn: 20, dmKg: 1.3, cPct: 0.45, max: 10 },
     { key: "fumier", label: "Fumier pailleux (cheval/bovin)", cn: 25, dmKg: 1.2, cPct: 0.45, max: 10 },
     { key: "feuilles", label: "Feuilles mortes sèches", cn: 55, dmKg: 0.8, cPct: 0.48, max: 10 },
-    { key: "paille", label: "Paille / carton brun déchiré", cn: 80, dmKg: 0.75, cPct: 0.48, max: 10 },
+    { key: "paille", label: "Paille sèche", cn: 80, dmKg: 0.75, cPct: 0.48, max: 10 },
+    { key: "carton", label: "Carton brun déchiré (non imprimé)", cn: 400, dmKg: 0.9, cPct: 0.44, max: 4 },
     { key: "brf", label: "Broyat fin de feuillus (BRF)", cn: 65, dmKg: 1.9, cPct: 0.50, max: 10 },
   ];
 
-  let buckets = { tontes: 3, epluchures: 2, fumier: 2, feuilles: 3, paille: 0, brf: 0 };
+  let buckets = { tontes: 3, epluchures: 2, fumier: 2, feuilles: 3, paille: 0, carton: 0, brf: 0 };
   let done = isExerciseCompletedLocal("atelier-compost-pro");
 
   function computeCN() {
     let totalVol = 0;
     let totalC = 0;
     let totalN = 0;
+    let brfC = 0;
     for (const m of MATERIALS) {
       const v = Number(buckets[m.key]) || 0;
       if (v <= 0) continue;
@@ -27,14 +29,20 @@ if (host) {
       const cMass = v * m.dmKg * m.cPct;
       totalC += cMass;
       totalN += cMass / m.cn;
+      if (m.key === "brf") brfC += cMass;
     }
-    if (totalVol === 0 || totalN === 0) return { totalVol: 0, cn: 0 };
-    return { totalVol, cn: Number((totalC / totalN).toFixed(1)) };
+    if (totalVol === 0 || totalN === 0) return { totalVol: 0, cn: 0, woodyShare: 0 };
+    return {
+      totalVol,
+      cn: Number((totalC / totalN).toFixed(1)),
+      woodyShare: totalC > 0 ? brfC / totalC : 0,
+    };
   }
 
   function render() {
-    const { totalVol, cn } = computeCN();
+    const { totalVol, cn, woodyShare } = computeCN();
     const isIdeal = cn >= 25 && cn <= 35 && totalVol >= 6;
+    const isWoody = woodyShare >= 0.2;
     let tone = "is-warn";
     let diag = "";
 
@@ -43,12 +51,15 @@ if (host) {
       diag =
         "Ajoutez au moins 6 seaux/brouettes pour atteindre un volume critique (≥ 1 m³ réel en méthode Berkeley).";
     } else if (cn < 25) {
-      diag = `C/N = ${cnFr} (trop azoté !) : risque d'odeur d'ammoniac, de tassement visqueux et de perte d'azote. Ajoutez des feuilles mortes, de la paille ou du carton brun.`;
+      diag = `C/N = ${cnFr} (trop azoté !) : risque de volatilisation d'ammoniac (NH₃), de tassement anaérobie malodorant (H₂S) et de perte d'azote. Ajoutez des feuilles mortes, de la paille ou un peu de carton brun.`;
     } else if (cn > 35) {
-      diag = `C/N = ${cnFr} (trop carboné) : la montée thermique sera lente (processus fongique de 12 mois). Pour chauffer à 55–65 °C en 18 jours, ajoutez des tontes, fanes vertes ou fumier frais.`;
+      diag = `C/N = ${cnFr} (trop carboné) : la montée thermique sera lente (processus fongique de 8 à 12 mois). Pour chauffer à 55–65 °C en méthode Berkeley, ajoutez des tontes, fanes vertes ou fumier frais.`;
+    } else if (isWoody) {
+      tone = "is-ok";
+      diag = `Bon équilibre C/N (${cnFr}) ! Le tas monte bien à 55–65 °C (hygiénisation), mais avec cette forte part de BRF riche en lignine (${Math.round(woodyShare * 100)} % du carbone), les copeaux ne mûrissent pas en 18 jours : tamisez les morceaux ligneux à J+21 ou laissez maturer 4 à 8 mois par voie fongique.`;
     } else {
       tone = "is-ok";
-      diag = `Équilibre idéal (C/N = ${cnFr}) ! Avec 50–60 % d'humidité et un retournement tous les 2 jours dès J+4, ce mélange monte à 55–65 °C et donne un compost hygiénisé en 18 à 21 jours (Berkeley).`;
+      diag = `Équilibre idéal (C/N = ${cnFr}) ! Avec 50–60 % d'humidité, un volume ≥ 1 m³ monté d'un coup et un retournement tous les 2 jours dès J+4, ce mélange monte à 55–65 °C et donne un compost hygiénisé en 18 à 21 jours (Berkeley).`;
     }
 
     const badge = host.querySelector("[data-badge]");
@@ -76,8 +87,8 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Temps de maturation</span>
-            <strong class="calc-kpi-val">${isIdeal ? "18–21 j" : cn > 35 ? "8–12 mois" : "Instable"}</strong>
-            <small>${isIdeal ? "Retournement tous les 2 j" : "Ajustez bruns / verts"}</small>
+            <strong class="calc-kpi-val">${isIdeal ? (isWoody ? "4–8 mois" : "18–21 j") : cn > 35 ? "8–12 mois" : "Instable"}</strong>
+            <small>${isIdeal ? (isWoody ? "Lignine BRF : maturation lente ou tamisage" : "Retournement tous les 2 j") : "Ajustez bruns / verts"}</small>
           </div>
         </div>
 

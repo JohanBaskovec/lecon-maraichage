@@ -35,12 +35,12 @@ image = "legume-poireau.webp"
 prompt = "Pourquoi les panais, poireaux, carottes et choux de Bruxelles deviennent-ils nettement plus sucrés après les premières gelées d'automne ?"
 options = [
   "Parce que le froid arrête la montée en eau des racines, ce qui concentre passivement leur jus.",
-  "Parce que la plante convertit son amidon en sucres solubles servant d'antigel naturel dans la sève.",
+  "Parce que la plante convertit ses réserves (amidon ou fructanes) en sucres solubles antigel.",
   "Parce que la baisse de lumière bloque la fabrication d'acides organiques amers dans les feuilles.",
   "Parce que le gel détruit les fibres cellulosiques de la paroi, libérant des glucides de réserve."
 ]
 correct_index = 1
-explanation = "Cette cryoprotection naturelle augmente la concentration en sucres solubles de +30 à +60 %, abaissant le point de congélation cellulaire tout en sublimant la saveur."
+explanation = "Cette cryoprotection naturelle (hydrolyse de l'amidon chez panais/carotte/choux, dépolymérisation des fructanes chez le poireau et les chicorées) augmente les sucres solubles de +30 à +60 %, abaissant le point de congélation tout en sublimant la saveur."
 
 [[questions]]
 id = "hiv-q4"

@@ -26,7 +26,7 @@ options = [
   "L'humus, car la matière organique sombre coule immédiatement"
 ]
 correct_index = 2
-explanation = "Selon la loi de Stokes, la sédimentation classe les particules selon leur taille et leur densité : le sable (0,05 à 2 mm) tombe en 1 minute, le limon en ~2 heures, et l'essentiel de la très fine argile se dépose en 24 à 48 heures (les particules colloïdales les plus fines pouvant garder l'eau légèrement trouble plusieurs jours), tandis que les débris organiques, moins denses, flottent."
+explanation = "Selon la loi de Stokes, la sédimentation classe les particules selon leur taille et leur densité : le sable (0,05 à 2 mm) tombe en 1 minute, l'essentiel du limon en 2 à 6 heures, et la très fine argile se dépose en 24 à 48 heures (les particules colloïdales les plus fines pouvant garder l'eau légèrement trouble plusieurs jours), tandis que les débris organiques, moins denses, flottent."
 
 [[questions]]
 kind = "boolean"
@@ -59,4 +59,4 @@ steps = [
   "Fermer le bocal et secouer vigoureusement pendant deux minutes pour séparer les grains",
   "Poser le bocal à plat et marquer successivement les couches de sable, limon puis argile"
 ]
-explanation = "Un prélèvement propre sous la croûte de surface, un bon brassage puis trois lectures espacées dans le temps (1 min, 2 h, 24–48 h) donnent une mesure fiable de votre texture minérale."
+explanation = "Un prélèvement propre sous la croûte de surface, un bon brassage puis trois lectures espacées dans le temps (1 min, 2–6 h, 24–48 h) donnent un repère de terrain fiable de votre texture minérale."

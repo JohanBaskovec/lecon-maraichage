@@ -65,7 +65,7 @@ if (host) {
       cnColor: "#cc7a2b",
       tempDelta: "−9 °C",
       waterSaved: "60 %",
-      profile: "Très forte réflexion solaire, garde le sol frais l'été et divise l'arrosage par 2 à 3.",
+      profile: "Très forte réflexion solaire, garde le sol frais l'été et réduit l'évaporation de ~60 % (30 à 50 % d'arrosage économisé).",
     },
     {
       id: "brf",

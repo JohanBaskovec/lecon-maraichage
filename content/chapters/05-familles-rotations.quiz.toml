@@ -52,11 +52,11 @@ explanation = "La phacélie n'appartient à aucune grande famille potagère (zé
 [[questions]]
 kind = "order"
 id = "rot-q5"
-prompt = "En partant d'une planche fraîchement enrichie de 3 à 4 cm de compost mûr, remettez dans l'ordre les 4 étapes d'une rotation classique sur 4 ans :"
+prompt = "En partant d'une planche fraîchement enrichie de 1,5 à 2 cm de compost mûr, remettez dans l'ordre les 4 étapes d'une rotation classique sur 4 ans :"
 steps = [
-  "Légumes très gourmands (tomates, courges, grands choux pommés) sur compost mûr",
-  "Légumes-racines et bulbes (carottes, betteraves, oignons, radis) sans apport frais",
-  "Légumes-feuilles (salades, épinards, blettes, roquette) sur un léger voile de compost fin",
+  "Légumes-fruits très gourmands (tomates, courges, courgettes) sur 1,5–2 cm de compost mûr",
+  "Légumes-racines et bulbes (carottes, panais, oignons, ail) sans apport frais (0 cm)",
+  "Légumes-feuilles, Brassicacées et Amaranthacées (salades, épinards, choux) sur un voile de compost fin",
   "Légumineuses (haricots, pois, fèves) suivies d'un engrais vert pour régénérer la planche"
 ]
-explanation = "Gourmands → Racines & bulbes → Feuilles → Légumineuses (+ engrais vert) : chaque groupe profite idéalement des restes du précédent tout en coupant le cycle des parasites du sol."
+explanation = "Gourmands → Racines & bulbes → Feuilles/Choux → Légumineuses (+ engrais vert) : chaque famille ne revient qu'une fois tous les 4 ans tout en profitant idéalement de la fertilité du précédent."

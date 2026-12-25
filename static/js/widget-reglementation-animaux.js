@@ -25,19 +25,25 @@ if (host) {
     }
 
     if (s.abeilles) {
-      steps.push("Abeilles : déclaration annuelle NAPI obligatoire dès la 1ʳᵉ ruche (1ᵉʳ sept.–31 déc.) + distances préfectorales (ou haie continue ≥ 2 m).");
+      steps.push("Abeilles : déclaration annuelle NAPI obligatoire dès la 1ʳᵉ ruche (1ᵉʳ sept.–31 déc.), traitement Varroa autorisé et distances préfectorales (ou haie/palissade continue ≥ 2 m).");
       if (isSale) {
-        steps.push("Vente de miel : numéro SIRET, miellerie propre conforme hygiène, cahier de miellerie et étiquetage complet (poids net, DDM, lot, origine, adresse).");
+        steps.push("Vente de miel : numéro SIRET, miellerie propre conforme hygiène, cahier de miellerie et étiquetage complet (poids net, DDM, lot, origine, adresse) — rappel ANSES/OMS : jamais de miel aux nourrissons < 1 an (botulisme infantile).");
+      } else {
+        steps.push("Consommation familiale de miel (ANSES / OMS) : ne JAMAIS donner de miel aux nourrissons de moins de 1 an (risque de botulisme infantile).");
       }
     }
 
     if (s.poules) {
-      steps.push("Volailles : respect des arrêtés biosécurité grippe aviaire (mise à l'abri en période à risque) ; ≤ 50 volailles = basse-cour familiale.");
+      steps.push(
+        isSale
+          ? "Volailles (activité commerciale) : dès le 1ᵉʳ œuf ou animal vendu, ce n'est plus une basse-cour familiale — déclaration d'élevage (EDE/DDPP), registre et biosécurité grippe aviaire obligatoires."
+          : "Volailles (autoconsommation) : respect des arrêtés biosécurité grippe aviaire (mise à l'abri en période à risque) ; ≤ 50 volailles en basse-cour familiale stricte."
+      );
       if (isSale) {
-        steps.push("Vente d'œufs : déclaration DDPP, ne jamais laver les œufs à l'eau, vente directe locale possible sans centre d'emballage jusqu'à 250 poules (date de ponte/DCR).");
-        steps.push("Vente de viande (volailles/lapins) : abattoir agréé ou salle d'abattage à la ferme déclarée (EANA) obligatoire — jamais d'abattage familial pour la vente !");
+        steps.push("Vente directe d'œufs : déclaration DDPP, ne jamais laver les œufs à l'eau ; dispense de centre d'emballage jusqu'à 250 poules en vente directe au consommateur final ; dispense de marquage coquille jusqu'à 250 poules à la ferme et ≤ 50 poules sur marché public local (marquage obligatoire de 51 à 250 poules sur marché local).");
+        steps.push("Vente de viande (volailles/lapins) : abattoir agréé ou salle d'abattage à la ferme déclarée (EANA) obligatoire — jamais d'abattage familial pour la vente ou le don à des tiers !");
       } else {
-        steps.push("Autoconsommation œufs/volailles : ne pas laver les œufs à l'eau ; abattage familial réservé au foyer strict avec étourdissement préalable obligatoire.");
+        steps.push("Autoconsommation œufs/volailles/lapins : ne pas laver les œufs à l'eau ; abattage familial (Code rural art. R. 214-73) strictement réservé au foyer (zéro vente ni don gratuit à des tiers) avec étourdissement préalable + saignée immédiate obligatoires.");
       }
     }
 
@@ -47,18 +53,22 @@ if (host) {
         steps.push("Vente de lait cru / fromages : déclaration ou agrément DDPP, fromagerie conforme Paquet Hygiène (CE 852/853), PMS et autocontrôles Listeria / E. coli / Staphylococcus.");
         steps.push("Vente de viande (agneaux, chevreaux, veaux, porcs) : passage en abattoir agréé 100 % obligatoire.");
       } else {
+        steps.push("Abattage familial (Code rural art. R. 214-73) : strictement INTERDIT pour les bovins (abattoir agréé obligatoire même en autoconsommation !) ; autorisé uniquement pour ovins, caprins et porcins élevés sur place, pour la consommation stricte du foyer (zéro vente ni don à des tiers), avec étourdissement + saignée immédiate obligatoires (règl. CE 1099/2009).");
         warnings.push("Ruminants : même en autoconsommation, les obligations EDE, bouclage et prophylaxies s'appliquent dès le 1ᵉʳ animal ; gardez toujours au moins 2 animaux (espèce grégaire).");
       }
     }
 
     if (s.equides) {
-      steps.push("Équidés (âne / cheval) : puce électronique + livret SIRE (IFCE) + déclaration de lieu de détention obligatoire + assurance responsabilité civile spécifique.");
+      steps.push("Équidés (âne / cheval) : puce électronique + livret SIRE (IFCE) + déclaration de lieu de détention obligatoire + assurance responsabilité civile spécifique (et abattage familial strictement interdit).");
     }
 
+    const hasLivestockWithManure = s.poules || s.ruminants || s.equides;
     if (!s.poules && !s.abeilles && !s.ruminants && !s.equides) {
       warnings.push("Cochez au moins une espèce ci-dessus pour générer votre checklist réglementaire et sanitaire.");
+    } else if (hasLivestockWithManure) {
+      steps.push("Fumiers & bien-être : stockage des fumiers à ≥ 35 m des cours d'eau/puits (RSD), eau propre, abri sec et soins vétérinaires obligatoires.");
     } else {
-      steps.push("Fumiers & bien-être : stockage à ≥ 35 m des cours d'eau/puits (RSD), eau propre, abri sec et soins vétérinaires obligatoires.");
+      steps.push("Bien-être apicole : abreuvoir propre à galets proche du rucher, réserves hivernales suffisantes et suivi sanitaire Varroa obligatoire.");
     }
 
     return { steps, warnings, verdict: warnings.length > 0 ? "warn" : "ok" };

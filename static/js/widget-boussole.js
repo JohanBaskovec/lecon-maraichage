@@ -5,9 +5,9 @@ const CONFIGS = [
     id: "mur-nord",
     label: "Mur en pierre au Nord (idéal)",
     obstacle: "north",
-    sunHours: 9.5,
+    sunHours: 10.5,
     shadedRange: null,
-    title: "Plein soleil + microclimat chaud (~9 h 30 de soleil)",
+    title: "Plein soleil + microclimat chaud (~10 h 30 de soleil)",
     desc: "Placé au nord de la planche, le mur ne fait aucune ombre au potager : il coupe le vent froid du nord et renvoie sa chaleur stockée toute la nuit.",
     crops: "Idéal pour tomates, poivrons, aubergines, courges, haricots et tous les légumes précoces.",
     good: true,
@@ -27,10 +27,10 @@ const CONFIGS = [
     id: "haie-ouest",
     label: "Haie vive à l'Ouest",
     obstacle: "west",
-    sunHours: 6.5,
-    shadedRange: [16, 20],
-    title: "Soleil du matin + ombre fraîche en fin d'après-midi (~6 h 30)",
-    desc: "Excellent compromis : le soleil du matin sèche rapidement la rosée (ce qui freine le mildiou), tandis que la haie à l'Ouest coupe les vents pluvieux dominants et la chaleur brûlante de 17 h.",
+    sunHours: 7.0,
+    shadedRange: [16, 19],
+    title: "Soleil du matin + ombre fraîche en fin d'après-midi (~7 h)",
+    desc: "Excellent compromis : le soleil du matin sèche rapidement la rosée (ce qui freine le mildiou), tandis que la haie à l'Ouest projette son ombre vers l'Ouest le matin (hors de la planche) puis coupe les vents dominants et la chaleur de fin d'après-midi dès 16 h.",
     crops: "Convient à presque tous les légumes : carottes, betteraves, haricots, choux, radis, laitues, et même tomates.",
     good: true,
   },
@@ -58,12 +58,11 @@ function renderCompassSvg(cfg, hour) {
   const sunX = cx + Math.cos(angle) * rx;
   const sunY = cy + Math.sin(angle) * ry;
 
-  // Shadow direction goes opposite to sun
-  const dx = cx - sunX;
-  const dy = cy - sunY;
-  const len = Math.hypot(dx, dy) || 1;
-  const ux = dx / len;
-  const uy = dy / len;
+  // True opposite-of-sun horizontal direction vector (ux, uy) and solar elevation scaling
+  const ux = -Math.cos(angle);
+  const uy = -Math.sin(angle);
+  const elev = 0.35 + 0.65 * Math.sin(angle); // low at 7h/19h, peak at 13h solar noon
+  const shadowScale = Math.min(1.85, 0.72 / elev); // longer shadows morning/evening, shorter at noon
 
   const isShaded =
     cfg.shadedRange && hour >= cfg.shadedRange[0] && hour <= cfg.shadedRange[1];
@@ -72,9 +71,9 @@ function renderCompassSvg(cfg, hour) {
   let shadowSvg = "";
 
   if (cfg.obstacle === "north") {
-    // Keep a visible northward shadow band even at 7h/19h without overlapping NORD (y=22) or the wall label below
-    const shadowDx = ux * 14;
-    const shadowDy = Math.min(-10, uy * 20);
+    // Wall shadow is always cast northward/away from the bed (clamped above y=26 to avoid NORD label)
+    const shadowDx = Math.max(-28, Math.min(28, ux * 16 * shadowScale));
+    const shadowDy = Math.max(-20, Math.min(-7, uy * 15 * shadowScale));
     shadowSvg = `<polygon points="68,48 192,48 ${(192 + shadowDx).toFixed(1)},${(48 + shadowDy).toFixed(1)} ${(68 + shadowDx).toFixed(1)},${(48 + shadowDy).toFixed(1)}" fill="rgba(45,38,30,0.18)"/>`;
     obstacleSvg = `
       <rect x="68" y="48" width="124" height="12" rx="3" fill="#B5A68E" stroke="#5E5244" stroke-width="1.5"/>
@@ -83,19 +82,29 @@ function renderCompassSvg(cfg, hour) {
   } else if (cfg.obstacle === "south") {
     const ox = 130;
     const oy = 164;
-    const sx = ox + ux * 56;
-    const sy = oy + uy * 56;
-    shadowSvg = `<ellipse cx="${((ox + sx) / 2).toFixed(1)}" cy="${((oy + sy) / 2).toFixed(1)}" rx="38" ry="22" fill="rgba(35,38,32,0.28)"/>`;
+    const shadowLen = Math.min(72, 46 * shadowScale);
+    const sx = ox + ux * shadowLen;
+    const sy = oy + uy * shadowLen;
+    const midX = (ox + sx) / 2;
+    const midY = (oy + sy) / 2;
+    const rotDeg = (Math.atan2(uy, ux) * 180) / Math.PI;
+    const majorR = shadowLen / 2 + 10;
+    const minorR = 17;
+    shadowSvg = `<ellipse cx="${midX.toFixed(1)}" cy="${midY.toFixed(1)}" rx="${majorR.toFixed(1)}" ry="${minorR}" transform="rotate(${rotDeg.toFixed(1)} ${midX.toFixed(1)} ${midY.toFixed(1)})" fill="rgba(35,38,32,0.28)"/>`;
     obstacleSvg = `
       <circle cx="${ox}" cy="${oy}" r="16" fill="#5D8F52" stroke="#2F5938" stroke-width="1.8"/>
       <text x="${ox}" y="${oy + 3.5}" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">Arbre</text>
     `;
   } else if (cfg.obstacle === "west") {
     const ox = 60;
-    shadowSvg =
-      hour >= 15
-        ? `<rect x="74" y="82" width="${Math.min(104, Math.round((hour - 14.5) * 24))}" height="54" rx="6" fill="rgba(35,38,32,0.24)"/>`
-        : "";
+    const baseEdgeX = ux >= 0 ? ox + 16 : ox;
+    const sdx = Math.max(-44, Math.min(110, ux * 58 * shadowScale));
+    const sdy = Math.max(-28, Math.min(28, uy * 26 * shadowScale));
+    const x1 = baseEdgeX;
+    const x2 = Math.max(12, Math.min(244, baseEdgeX + sdx));
+    const yTop2 = Math.max(28, 82 + sdy);
+    const yBot2 = Math.min(214, 136 + sdy);
+    shadowSvg = `<polygon points="${x1},82 ${x2.toFixed(1)},${yTop2.toFixed(1)} ${x2.toFixed(1)},${yBot2.toFixed(1)} ${x1},136" fill="rgba(35,38,32,0.22)"/>`;
     obstacleSvg = `
       <rect x="${ox}" y="82" width="16" height="54" rx="8" fill="#639A58" stroke="#2F5938" stroke-width="1.6"/>
       <text x="${ox + 8}" y="75" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2F5938">Haie</text>

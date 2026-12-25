@@ -41,7 +41,7 @@ Une fois par an (à l'automne ou avant le printemps), offrez-leur un soin de 5 m
 {{figure:manche-frene-huile-lin.webp|Planche 3 — À gauche, un manche en frêne oublié dehors, grisé, fendu et source d'échardes. À droite, un manche nourri une fois par an à l'huile de lin : bois souple, doré, imperméable et doux dans la paume.|Comparaison aquarelle d'un manche en bois fissuré non entretenu et d'un manche en frêne nourri à l'huile de lin}}
 
 :::attention Sécurité incendie avec les chiffons d'huile de lin !
-L'huile de lin sèche par oxydation (réaction exothermique qui dégage de la chaleur). **Ne roulez jamais en boule un chiffon imbibé d'huile de lin dans une poubelle fermée** : il peut s'échauffer jusqu'à s'enflammer spontanément ! Étendez-le toujours bien à plat dehors pour le laisser sécher, ou trempez-le immédiatement dans un seau d'eau savonneuse après usage.
+L'huile de lin sèche par oxydation (réaction exothermique qui dégage de la chaleur). **Ne roulez jamais en boule un chiffon imbibé d'huile de lin dans une poubelle ou un tas** : il peut s'échauffer jusqu'à s'enflammer spontanément ! Étendez-le toujours bien à plat dehors (à l'écart de tout matériau combustible) jusqu'à ce qu'il soit parfaitement sec et durci, OU maintenez-le totalement immergé dans un récipient métallique ou en verre fermé rempli d'eau (un simple rinçage ne suffit pas : l'oxydation reprend dès que l'eau s'évapore !).
 :::
 
 ## Atelier pratique : 5 diagnostics d'entretien d'outils

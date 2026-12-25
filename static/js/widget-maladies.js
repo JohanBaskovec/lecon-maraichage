@@ -60,10 +60,10 @@ const CASES = [
       "Après des journées brûlantes et des nuits fraîches d'août, les vieilles feuilles de vos courgettes se couvrent d'une poudre blanche sur le dessus, tandis que le cœur émet de nouvelles feuilles vertes.",
     options: [
       {
-        label: "Oïdium : arroser régulièrement au pied sous paillis, supprimer les feuilles très atteintes (et bicarbonate de potassium très dilué le soir si besoin)",
+        label: "Oïdium : arroser régulièrement au pied sous paillis, supprimer les feuilles très atteintes (et spécialité AMM/EAJ à base de bicarbonate de potassium le soir si besoin, sans savon noir)",
         ok: true,
         feedback:
-          "Bravo ! L'oïdium profite du stress hydrique aux racines et de l'air humide nocturne. Garder la courgette bien hydratée au pied lui permet de poursuivre sa production.",
+          "Bravo ! L'oïdium profite du stress hydrique aux racines et de l'air humide nocturne. Garder la courgette bien hydratée au pied lui permet de poursuivre sa production (et le KHCO₃ autorisé en biocontrôle s'utilise toujours seul, sans savon noir).",
       },
       {
         label: "Mildiou de la courgette : arrêter totalement d'arroser pendant deux semaines pour assécher la plante",

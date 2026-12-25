@@ -78,11 +78,11 @@ export function computeBedStats(bedsRaw, lengthRaw, crop) {
   const bedArea = 0.8 * len;
   const totalArea = beds * bedArea;
 
-  // 2 cm = 20 L/m² (entretien courant), 4 cm = 40 L/m² (cultures gourmandes). 1 brouette ≈ 60 L.
-  const compost2L = Math.round(totalArea * 20);
-  const compost2B = compost2L / 60;
-  const compost4L = Math.round(totalArea * 40);
-  const compost4B = compost4L / 60;
+  // 0.7 cm ≈ 7 L/m² (~4 kg/m²/an : entretien sobre), 2 cm = 20 L/m² (~12 kg/m² : création / An 1 gourmands). 1 brouette ≈ 60 L.
+  const compostMaintL = Math.round(totalArea * 7);
+  const compostMaintB = compostMaintL / 60;
+  const compostCreateL = Math.round(totalArea * 20);
+  const compostCreateB = compostCreateL / 60;
 
   // Summer water: ~12 L/m²/week mulched vs ~25 L/m²/week bare soil.
   const waterMulch = Math.round(totalArea * 12);
@@ -91,17 +91,17 @@ export function computeBedStats(bedsRaw, lengthRaw, crop) {
 
   const density = Number(crop?.plants_per_m2) || 4;
   const perBed = Math.max(1, Math.round(bedArea * density));
-  const totalPlants = Math.max(1, Math.round(totalArea * density));
+  const totalPlants = perBed * beds;
 
   return {
     beds,
     len,
     bedArea,
     totalArea,
-    compost2L,
-    compost2B,
-    compost4L,
-    compost4B,
+    compostMaintL,
+    compostMaintB,
+    compostCreateL,
+    compostCreateB,
     waterMulch,
     waterBare,
     waterSaved,
@@ -116,7 +116,8 @@ export function computeStarterShoppingList(bedsRaw, lengthRaw, soilType = "", cl
   const bedArea = 0.8 * len;
   const totalArea = beds * bedArea;
 
-  const compostL = Math.round(totalArea * (soilType === "sableux" ? 35 : 30));
+  // 10 L/m² (~1 cm / ~6 kg/m²) en moyenne en année 1 (15 L/m² fractionnés en sol sableux pauvre)
+  const compostL = Math.round(totalArea * (soilType === "sableux" ? 15 : 10));
   const compostWheelbarrows = Math.max(1, Math.round(compostL / 60));
   const mulchBales = Math.max(1, Math.ceil(totalArea / 6)); // ~1 petite botte de paille/foin (15 kg) couvre ~6 m² à 10 cm
   const p17Beds = Math.min(beds, 2);
@@ -130,8 +131,8 @@ export function computeStarterShoppingList(bedsRaw, lengthRaw, soilType = "", cl
       qty: `${compostL} L (≈ ${compostWheelbarrows} brouette${compostWheelbarrows > 1 ? "s" : ""})`,
       note:
         soilType === "sableux"
-          ? "Fractionné en 2–3 apports dans la saison (sol sableux filtrant)"
-          : "2 cm en entretien courant, 4 cm sur les planches gourmandes",
+          ? "Fractionné en 2–3 petits apports dans la saison (sol sableux filtrant)"
+          : "0,5 à 1 cm en entretien annuel (jusqu'à 2 cm en création / année 1 sur planches gourmandes)",
     },
     {
       label: "Paillage vivant (paille bio ou foin)",
@@ -195,6 +196,7 @@ export function formatGardenLogsCsv(logs, cropMap = {}) {
 
 /**
  * Rainwater harvesting & summer autonomy sizing helper (Ch. 10.3).
+ * `roofAreaM2` is the projected horizontal roof footprint (surface projetée au sol).
  * Yield coefficient defaults to 0.85 for pitched tile/metal roofs.
  */
 export function computeRainwaterTank({
@@ -220,19 +222,24 @@ export function computeRainwaterTank({
   const offSeasonCollectL = Math.max(0, annualCollectL - summerCollectL);
   const effectiveTankL = Math.min(tank, offSeasonCollectL);
   const tankOversized = tank > offSeasonCollectL;
+  // Cap usable summer rain capture by tank buffer (~4 refill cycles over 12 summer weeks) to account for storm overflow
+  const usableSummerCollectL = Math.min(summerCollectL, tank * 4);
 
   // Mulched living soil ~12 L/m²/wk vs bare soil ~25 L/m²/wk in peak summer
   const weeklyNeedL = Math.round(gardenAreaM2 * (mulched ? 12 : 25));
   const summerNeed12WeeksL = weeklyNeedL * 12;
 
   const autonomyWeeks = weeklyNeedL > 0 ? Number((effectiveTankL / weeklyNeedL).toFixed(1)) : 0;
-  const recommendedTankL = Math.max(
+  const rawRecommendedTankL = Math.max(
     300,
     Math.ceil((weeklyNeedL * 5) / 250) * 250 // 5 weeks of dry-spell buffer rounded up to 250 L steps
   );
+  const maxFillableTankL =
+    offSeasonCollectL > 0 ? Math.max(200, Math.floor(offSeasonCollectL / 100) * 100) : 300;
+  const recommendedTankL = Math.min(rawRecommendedTankL, maxFillableTankL);
   const coveragePct =
     summerNeed12WeeksL > 0
-      ? Math.min(100, Math.round(((effectiveTankL + summerCollectL) / summerNeed12WeeksL) * 100))
+      ? Math.min(100, Math.round(((effectiveTankL + usableSummerCollectL) / summerNeed12WeeksL) * 100))
       : 100;
 
   return {
@@ -241,6 +248,7 @@ export function computeRainwaterTank({
     gardenAreaM2,
     annualCollectL,
     summerCollectL,
+    usableSummerCollectL,
     offSeasonCollectL,
     effectiveTankL,
     tankOversized,
@@ -256,7 +264,7 @@ export function computeRainwaterTank({
 /**
  * Lactofermentation salt calculator (Ch. 10.4).
  * - mode "dry": 2% of vegetable weight in grams (20 g / kg)
- * - mode "brine": 4% of water volume in grams (40 g / L, yielding ~2% at equilibrium with vegetables)
+ * - mode "brine": 4% of potable water volume in grams (40 g / L, yielding ~2% at equilibrium with vegetables; pro method: 2% of total vegetables + water mass)
  */
 export function computeBrineSalt(mode, amount) {
   const val = Math.max(0, Number(amount) || 0);
@@ -265,17 +273,22 @@ export function computeBrineSalt(mode, amount) {
     return {
       saltG,
       pct: 4,
-      unitLabel: `${val} L d'eau`,
-      note: "40 g de sel non iodé par litre d'eau (saumure à 4 % pour ~2 % à l'équilibre avec les légumes)",
+      unitLabel: `${val} L d'eau potable`,
+      note: "40 g de sel sans antiagglomérant par litre d'eau potable (saumure à 4 % ≈ 2 % à l'équilibre ; en pro : 2 % du poids total légumes + eau)",
     };
   }
   const saltG = Math.round((val * 2) / 100);
-  return { saltG, pct: 2, unitLabel: `${val} g de légumes`, note: "2 % du poids des légumes râpés (20 g / kg)" };
+  return {
+    saltG,
+    pct: 2,
+    unitLabel: `${val} g de légumes`,
+    note: "2 % du poids des légumes râpés (20 g / kg, sel fin ou gris sans antiagglomérant)",
+  };
 }
-
 
 /**
  * Balcony / terrace planter box volume, wet load (kg/m²), and 50/30/20 living substrate calculator (Ch. 14.3).
+ * No clay-ball drainage layer (perched water table physics — Ch. 9.3 & 14.3): perforated bottom + geotextile only.
  */
 export function computeBalconyBox({
   lengthCm = 100,
@@ -286,16 +299,19 @@ export function computeBalconyBox({
   const l = Math.max(20, Math.min(300, Number(lengthCm) || 100));
   const w = Math.max(15, Math.min(150, Number(widthCm) || 45));
   const d = Math.max(14, Math.min(80, Number(depthCm) || 40));
-  const density = Math.max(0.4, Math.min(1.6, Number(wetKgPerL) || 0.72));
+  const density = Math.max(0.35, Math.min(1.7, Number(wetKgPerL) || 0.72));
 
-  const areaM2 = Number(((l / 100) * (w / 100)).toFixed(2));
-  const drainageCm = Math.min(5, Math.max(3, Math.round(d * 0.1)));
-  const soilDepthCm = Math.max(8, d - drainageCm - 3);
+  const exactAreaM2 = (l * w) / 10000;
+  const areaM2 = Number(exactAreaM2.toFixed(2));
+  const drainageCm = 0; // No clay-ball layer: perforated bottom + geotextile only
+  const soilDepthCm = Math.max(10, d - 3); // 3 cm watering rim at top
   const soilLiters = Math.round((l * w * soilDepthCm) / 1000);
-  const drainageLiters = Math.max(2, Math.round((l * w * drainageCm) / 1000));
-  const boxTareKg = Math.round(areaM2 * 18 + (d / 40) * 6);
-  const wetWeightKg = Math.round(boxTareKg + drainageLiters * 0.55 + soilLiters * density);
-  const loadKgM2 = Math.round(wetWeightKg / Math.max(0.08, areaM2));
+  const drainageLiters = 0;
+  // Tare weight scales with both bottom + 4 side walls (~8 kg/m² for wood/composite planter panels)
+  const wallAreaM2 = (2 * (l + w) * d) / 10000;
+  const boxTareKg = Math.round((exactAreaM2 + wallAreaM2) * 8);
+  const wetWeightKg = Math.round(boxTareKg + soilLiters * density);
+  const loadKgM2 = Math.round(wetWeightKg / Math.max(0.02, exactAreaM2));
 
   const terreauL = Math.round(soilLiters * 0.5);
   const compostL = Math.round(soilLiters * 0.3);
@@ -304,7 +320,9 @@ export function computeBalconyBox({
   return {
     areaM2,
     soilLiters,
+    drainageCm,
     drainageLiters,
+    boxTareKg,
     wetWeightKg,
     loadKgM2,
     overBalconyLimit: loadKgM2 > 350,
@@ -317,6 +335,7 @@ export function computeBalconyBox({
 /**
  * Technical drip (T-Tape) & micro-sprinkler hydraulic runtime calculator (Ch. 16.2).
  * Reference crop coefficient Kc = 1.0 (full canopy; seedbeds under micro-sprinklers typically need Kc ≈ 0.5).
+ * Under full canopy, organic mulch reduces total ETc by ~20% (FAO-56 dual-Kc model).
  */
 export function computeIrrigationMinutes({
   isSprinkler = false,
@@ -332,28 +351,34 @@ export function computeIrrigationMinutes({
 } = {}) {
   const len = Math.max(2, Number(bedLengthM) || 15);
   const beds = Math.max(1, Number(bedsOnZone) || 1);
-  const totalAreaM2 = Number((len * 0.8 * beds).toFixed(1));
+  const rawTotalAreaM2 = len * 0.8 * beds;
+  const totalAreaM2 = Number(rawTotalAreaM2.toFixed(1));
   // Overhead micro-sprinklers wet both the 0.8 m cultivated bed and the 0.4 m path (1.2 m total pitch)
-  const wettedAreaM2 = isSprinkler ? Number((len * 1.2 * beds).toFixed(1)) : totalAreaM2;
+  const rawWettedAreaM2 = isSprinkler ? len * 1.2 * beds : rawTotalAreaM2;
+  const wettedAreaM2 = Number(rawWettedAreaM2.toFixed(1));
   const efficiency = isSprinkler ? 0.8 : 0.9;
-  const mulchFactor = mulched && !isSprinkler ? 0.68 : 1.0;
-  const netTargetMm = Number((etpMmDay * daysBetween * mulchFactor).toFixed(1));
-  const targetMm = Number((netTargetMm / efficiency).toFixed(1));
+  const mulchFactor = mulched && !isSprinkler ? 0.8 : 1.0;
+  const rawNetTargetMm = etpMmDay * daysBetween * mulchFactor;
+  const rawTargetMm = rawNetTargetMm / efficiency;
+  const netTargetMm = Number(rawNetTargetMm.toFixed(1));
+  const targetMm = Number(rawTargetMm.toFixed(1));
 
-  let mmPerHour;
+  let rawMmPerHour;
   let zoneFlowLh;
   if (isSprinkler) {
-    mmPerHour = Number(sprinklerMmPerH) || 12;
-    zoneFlowLh = Math.round(wettedAreaM2 * mmPerHour);
+    rawMmPerHour = Number(sprinklerMmPerH) || 12;
+    zoneFlowLh = Math.round(rawWettedAreaM2 * rawMmPerHour);
   } else {
     const lhPerLinearM = (Number(lhPerM) || 5) * Math.max(1, Number(linesPerBed) || 2);
-    mmPerHour = Number((lhPerLinearM / 0.8).toFixed(1));
+    rawMmPerHour = lhPerLinearM / 0.8;
     zoneFlowLh = Math.round(lhPerLinearM * len * beds);
   }
+  const mmPerHour = Number(rawMmPerHour.toFixed(1));
 
-  const minutes = Math.max(1, Math.round((targetMm / Math.max(0.5, mmPerHour)) * 60));
-  const usableFlowLh = Math.round((Number(sourceFlowLh) || 1500) * 0.80);
+  const minutes = Math.max(1, Math.round((rawTargetMm / Math.max(0.5, rawMmPerHour)) * 60));
+  const usableFlowLh = Math.round((Number(sourceFlowLh) || 1500) * 0.8);
   const flowOk = zoneFlowLh <= usableFlowLh;
+  const totalLiters = Math.round((zoneFlowLh * minutes) / 60);
 
   return {
     totalAreaM2,
@@ -366,13 +391,15 @@ export function computeIrrigationMinutes({
     usableFlowLh,
     flowOk,
     minutes,
-    totalLiters: Math.round(wettedAreaM2 * targetMm),
+    totalLiters,
   };
 }
 
 /**
  * Organic NPK balance helper (g/m², where 10 g/m² = 100 kg/ha) (Ch. 16.4).
- * Compost ITAB year-1 available estimates: 1.1 g N/kg, 2.5 g P₂O₅/kg available, 6.0 g K₂O/kg.
+ * Mature compost ITAB/COMIFER Year-1 available estimates (~10-12% N mineralization):
+ *   0.8 g N/kg, 2.5 g P₂O₅/kg available, 6.0 g K₂O/kg.
+ * Horn/feather meal (~13% N, ~75-80% Year-1 availability): 0.10 g N/g.
  * Cover crops fix N₂ but only recycle existing soil K (no net K creation).
  */
 export function computeOrganicNpkBalance({
@@ -385,11 +412,11 @@ export function computeOrganicNpkBalance({
   hornGM2 = 20,
   kaliGM2 = 15,
 } = {}) {
-  const soilN = moPct * 1.9; // N mineralization from soil organic matter
-  const soilP = 1.5; // base mineral soil P₂O₅ supply (g/m²)
-  const soilK = 4.0; // base mineral soil K₂O supply (g/m²)
+  const soilN = moPct * 1.9; // N mineralization from soil organic matter (~19 kg N/ha per % MO)
+  const soilP = 2.0; // base living-soil mineral P₂O₅ supply (g/m²)
+  const soilK = 6.5; // base living-soil mineral K₂O supply (g/m²)
 
-  const totalN = Number((soilN + (coverCrop ? 5.5 : 0) + compostKgM2 * 1.1 + hornGM2 * 0.105).toFixed(1));
+  const totalN = Number((soilN + (coverCrop ? 5.5 : 0) + compostKgM2 * 0.8 + hornGM2 * 0.1).toFixed(1));
   const totalP = Number((soilP + compostKgM2 * 2.5).toFixed(1));
   const totalK = Number((soilK + compostKgM2 * 6.0 + kaliGM2 * 0.3).toFixed(1));
 
@@ -477,15 +504,17 @@ export function buildCalendarIcs(months, crops, climate, year = new Date().getFu
 /**
  * Pure 4-year crop rotation analyzer used by the interactive visual plot planner in `/carnet`.
  * Families follow the classic 4-year market-garden rotation:
- * - "solanacees" / "cucurbitacees" (gourmands / fruits)
- * - "racines" / "alliacees" (racines & bulbes : Apiacées / Amaryllidacées)
- * - "brassicacees" / "feuilles" (feuilles & choux : Brassicacées / Astéracées / Amaranthacées)
- * - "legumineuses" (engrais verts & fixateurs d'azote)
+ * - "gourmands" (Solanacées / Cucurbitacées)
+ * - "racines" (Apiacées / Amaryllidacées (Allioïdées))
+ * - "feuilles" (Brassicacées / Astéracées / Amaranthacées)
+ * - "legumineuses" (Fabacées & engrais verts)
  * - "vivaces" (bordure permanente hors rotation)
  */
+export const DEFAULT_ROTATION_CYCLE = ["gourmands", "racines", "feuilles", "legumineuses"];
+
 export const ROTATION_GROUPS = [
   { id: "gourmands", label: "Fruits gourmands (Solanacées / Cucurbitacées)", short: "Fruits / Solanacées", color: "#c95d3c", examples: "Tomate, courgette, courge, aubergine, poivron, melon" },
-  { id: "racines", label: "Racines & Bulbes (Apiacées / Amaryllidacées (Allioidées))", short: "Racines & Bulbes", color: "#c58b2a", examples: "Carotte, panais, céleri-rave, fenouil, poireau, oignon, ail, échalote" },
+  { id: "racines", label: "Racines & Bulbes (Apiacées / Amaryllidacées — Allioïdées)", short: "Racines & Bulbes", color: "#c58b2a", examples: "Carotte, panais, céleri-rave, fenouil, poireau, oignon, ail, échalote" },
   { id: "feuilles", label: "Feuilles & Choux (Brassicacées / Astéracées / Amaranthacées)", short: "Feuilles & Choux", color: "#3d7a4a", examples: "Choux, radis, navet, laitues, épinards, blettes, betterave, chicorées, mâche" },
   { id: "legumineuses", label: "Légumineuses & Engrais verts (Fabacées)", short: "Légumineuses", color: "#4e6fa8", examples: "Haricot, petit pois, fève, pois chiche, trèfle, vesce" },
   { id: "vivaces", label: "Vivaces permanentes (hors rotation)", short: "Vivaces fixes", color: "#7a5b8d", examples: "Asperge, artichaut, fraisier, rhubarbe, aromatiques" },
@@ -493,12 +522,11 @@ export const ROTATION_GROUPS = [
 
 export function buildDefaultRotationGrid(bedCount = 4) {
   const n = Math.max(1, Math.min(20, Number(bedCount) || 4));
-  const cycle = ["gourmands", "racines", "feuilles", "legumineuses"];
   const grid = [];
   for (let b = 0; b < n; b++) {
     const row = [];
     for (let y = 0; y < 4; y++) {
-      row.push(cycle[(b + y) % 4]);
+      row.push(DEFAULT_ROTATION_CYCLE[(b + y) % 4]);
     }
     grid.push(row);
   }
@@ -511,6 +539,12 @@ export function analyzeRotationPlan(grid) {
   let cleanTransitions = 0;
   const rows = Array.isArray(grid) ? grid : [];
 
+  const SENSITIVE_GROUPS = [
+    { id: "gourmands", label: "Solanacées/Cucurbitacées" },
+    { id: "feuilles", label: "Brassicacées/Feuilles (hernie du chou)" },
+    { id: "racines", label: "Allioïdées/Apiacées (pourriture blanche/mouche)" },
+  ];
+
   rows.forEach((years, bedIdx) => {
     if (!Array.isArray(years)) return;
     const bedNum = bedIdx + 1;
@@ -518,6 +552,8 @@ export function analyzeRotationPlan(grid) {
     // If bed is designated permanent perennials all 4 years, no rotation conflict
     const isAllVivaces = years.length === 4 && years.every((g) => g === "vivaces");
     if (isAllVivaces) return;
+
+    const consecutiveErrorGroups = new Set();
 
     for (let y = 0; y < years.length; y++) {
       const cur = years[y];
@@ -536,6 +572,7 @@ export function analyzeRotationPlan(grid) {
         totalChecks += 1;
         const prev = years[y - 1];
         if (prev === cur && cur !== "vivaces") {
+          consecutiveErrorGroups.add(cur);
           const grpLabel = ROTATION_GROUPS.find((g) => g.id === cur)?.short || cur;
           warnings.push({
             bed: bedNum,
@@ -549,20 +586,36 @@ export function analyzeRotationPlan(grid) {
       }
     }
 
-    // Check if heavy feeders ("gourmands") appear more than once in 4 years on the same bed
-    const gourmandYears = years
-      .map((g, i) => (g === "gourmands" ? i + 1 : null))
-      .filter((v) => v !== null);
-    if (gourmandYears.length > 1) {
-      for (let i = 1; i < gourmandYears.length; i++) {
-        if (gourmandYears[i] - gourmandYears[i - 1] < 3) {
-          warnings.push({
-            bed: bedNum,
-            year: gourmandYears[i],
-            severity: "warn",
-            message: `Planche ${bedNum} (An ${gourmandYears[i - 1]} & An ${gourmandYears[i]}) : retour des Solanacées/Cucurbitacées en moins de 3 ans (visez 3 à 4 ans d'écart).`,
-          });
-        }
+    // Circular wrap-around check (An 4 → An 1 of next cycle)
+    if (years.length === 4 && years[0] && years[3]) {
+      totalChecks += 1;
+      if (years[0] === years[3] && years[0] !== "vivaces") {
+        consecutiveErrorGroups.add(years[0]);
+        const grpLabel = ROTATION_GROUPS.find((g) => g.id === years[0])?.short || years[0];
+        warnings.push({
+          bed: bedNum,
+          year: 4,
+          severity: "error",
+          message: `Planche ${bedNum} (An 4 → An 1 suivant) : bouclage immédiat du même groupe (${grpLabel}) entre la fin et le début du cycle.`,
+        });
+      } else {
+        cleanTransitions += 1;
+      }
+    }
+
+    // Check 3–4 year return interval for disease-sensitive families (Solanaceae/Cucurbits, Brassicaceae, Allioideae/Apiaceae)
+    for (const grp of SENSITIVE_GROUPS) {
+      if (consecutiveErrorGroups.has(grp.id)) continue;
+      const hitYears = years
+        .map((g, i) => (g === grp.id ? i + 1 : null))
+        .filter((v) => v !== null);
+      if (hitYears.length > 1) {
+        warnings.push({
+          bed: bedNum,
+          year: hitYears[1],
+          severity: "warn",
+          message: `Planche ${bedNum} (An ${hitYears.join(" & An ")}) : retour des ${grp.label} en moins de 3 ans sur un cycle de 4 ans (visez 3 à 4 ans d'écart).`,
+        });
       }
     }
   });

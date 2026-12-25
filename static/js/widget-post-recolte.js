@@ -8,10 +8,10 @@ const CASES = [
       "Il fait 15 °C à 6 h 30 et 31 °C annoncés à 15 h. Quand et comment cueillir et refroidir vos feuilles ?",
     options: [
       {
-        label: "Cueillir dès 6 h 30 au maximum de turgescence, faire un bain rapide d'hydrocooling (eau fraîche 10 °C), essorer doucement sans eau libre et stocker en Zone 1 (2–4 °C)",
+        label: "Cueillir dès 6 h 30 au maximum de turgescence, faire un bain rapide d'hydrocooling (eau potable fraîche 8–10 °C), essorer doucement sans eau libre et stocker en Zone 1 (2–4 °C)",
         ok: true,
         feedback:
-          "Protocole d'orfèvre ! Vos mescluns et radis arriveront sur l'étal aussi croquants qu'au champ et tiendront encore 7 jours chez vos clients.",
+          "Protocole d'orfèvre ! En eau potable renouvelée (réservé aux feuilles, radis et carottes — jamais sur tomates chaudes à cause de l'infiltration par le pédoncule, ni sur courges, oignons ou haricots), vos mescluns et radis arrivent croquants et tiennent 7 jours !",
       },
       {
         label: "Cueillir à 15 h en plein soleil pour qu'ils soient bien secs, puis les tasser mouillés en sacs fermés à 15 °C",

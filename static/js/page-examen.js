@@ -3,7 +3,7 @@ import { escapeHtml } from "./app.js";
 const EXAM_BEST_KEY = "maraichage_exam_best_v1";
 const EXAM_NAME_KEY = "maraichage_exam_name_v1";
 const EXAM_LENGTH = 30;
-const PASS_SCORE = 24;
+const passScoreFor = (total) => Math.ceil(Math.max(1, Number(total) || EXAM_LENGTH) * 0.8);
 
 function shuffle(arr) {
   const copy = arr.slice();
@@ -29,31 +29,39 @@ function pickBalancedExamQuestions(bank) {
     byModule.get(mod).push(q);
   }
 
+  // Shuffle questions inside each module once
+  const queues = new Map();
+  for (const [mod, list] of byModule.entries()) {
+    queues.set(mod, shuffle(list));
+  }
+
   const chosen = [];
-  const usedKeys = new Set();
-  const modules = Array.from(byModule.keys()).sort((a, b) => a - b);
+  const target = Math.min(EXAM_LENGTH, eligible.length);
+  const modules = Array.from(queues.keys()).sort((a, b) => a - b);
 
   // Round 1: pick 1 question from every module so all 21 modules are covered
   for (const mod of modules) {
-    const list = shuffle(byModule.get(mod));
-    if (list.length > 0 && chosen.length < EXAM_LENGTH) {
-      const pick = list[0];
-      const key = `${pick.chapter_slug}::${pick.id}`;
-      usedKeys.add(key);
-      chosen.push(pick);
+    const list = queues.get(mod);
+    if (list && list.length > 0 && chosen.length < target) {
+      chosen.push(list.shift());
     }
   }
 
-  // Round 2: fill remaining slots evenly across shuffled modules
-  const remainingPool = shuffle(
-    eligible.filter((q) => !usedKeys.has(`${q.chapter_slug}::${q.id}`))
-  );
-  for (const q of remainingPool) {
-    if (chosen.length >= EXAM_LENGTH) break;
-    chosen.push(q);
+  // Round 2+: fill remaining slots evenly via round-robin across shuffled modules
+  let added = true;
+  while (chosen.length < target && added) {
+    added = false;
+    for (const mod of shuffle(modules)) {
+      if (chosen.length >= target) break;
+      const list = queues.get(mod);
+      if (list && list.length > 0) {
+        chosen.push(list.shift());
+        added = true;
+      }
+    }
   }
 
-  return shuffle(chosen).slice(0, Math.min(EXAM_LENGTH, eligible.length));
+  return shuffle(chosen);
 }
 
 function loadBestExam() {
@@ -240,14 +248,14 @@ function formatTodayFr(isoDate) {
           <div class="exam-intro-actions">
             <button type="button" class="btn btn-primary" id="start-exam-btn">Commencer l'examen (30 questions)</button>
             ${
-              best && best.score >= PASS_SCORE
+              best && best.score >= passScoreFor(best.total)
                 ? `<button type="button" class="btn btn-secondary" id="view-saved-diploma-btn">Afficher / Imprimer mon diplôme</button>`
                 : ""
             }
           </div>
         </div>
         ${
-          showOnlySavedDiploma && best && best.score >= PASS_SCORE
+          showOnlySavedDiploma && best && best.score >= passScoreFor(best.total)
             ? renderDiplomaBlock(best.score, best.total, best.date)
             : ""
         }
@@ -371,7 +379,8 @@ function formatTodayFr(isoDate) {
     // Results screen
     const total = answers.length;
     const score = answers.filter((a) => a.ok).length;
-    const passed = score >= PASS_SCORE;
+    const passThreshold = passScoreFor(total);
+    const passed = score >= passThreshold;
     const missed = answers.filter((a) => !a.ok);
     const todayIso = new Date().toISOString();
 
@@ -388,7 +397,7 @@ function formatTodayFr(isoDate) {
             <p>${
               passed
                 ? "Bravo ! Vous maîtrisez l'ensemble du programme de maraîchage biologique manuel. Personnalisez votre nom ci-dessous et imprimez ou enregistrez votre diplôme A4."
-                : `Vous avez obtenu ${score} / ${total}. Le diplôme est débloqué à partir de ${PASS_SCORE} / ${total} (80 %). Révisez les chapitres signalés ci-dessous puis retentez votre chance !`
+                : `Vous avez obtenu ${score} / ${total}. Le diplôme est débloqué à partir de ${passThreshold} / ${total} (80 %). Révisez les chapitres signalés ci-dessous puis retentez votre chance !`
             }</p>
           </div>
         </div>

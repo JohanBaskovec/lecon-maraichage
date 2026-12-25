@@ -58,7 +58,7 @@ if (host) {
       labelEl.innerHTML =
         mode === "dry"
           ? `Masse de légumes râpés : <strong>${amount} g</strong>`
-          : `Volume d'eau non chlorée : <strong>${String(amount).replace(".", ",")} L</strong>`;
+          : `Volume d'eau potable (non chlorée) : <strong>${String(amount).replace(".", ",")} L</strong>`;
     }
     const saltVal = host.querySelector("[data-salt-val]");
     if (saltVal) saltVal.textContent = `${calc.saltG} g`;
@@ -91,7 +91,7 @@ if (host) {
       </div>
 
       <div class="lab-subpanel">
-        <h4>1. Doseur exact de sel non iodé</h4>
+        <h4>1. Doseur exact de sel (sans antiagglomérant)</h4>
         <div class="cuve-presets" role="group" aria-label="Méthode de salage">
           <button type="button" class="pill-btn ${mode === "dry" ? "is-active" : ""}" data-mode="dry">
             Salage à sec (légumes râpés — 2 %)
@@ -106,7 +106,7 @@ if (host) {
             <span data-amount-label>${
               mode === "dry"
                 ? `Masse de légumes râpés : <strong>${amount} g</strong>`
-                : `Volume d'eau non chlorée : <strong>${String(amount).replace(".", ",")} L</strong>`
+                : `Volume d'eau potable (non chlorée) : <strong>${String(amount).replace(".", ",")} L</strong>`
             }</span>
             <input
               type="range"
@@ -118,7 +118,7 @@ if (host) {
             />
           </label>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Sel gris / de mer non iodé à peser</span>
+            <span class="calc-kpi-label">Sel gris / de mer fin (sans additifs)</span>
             <strong class="calc-kpi-val" data-salt-val>${calc.saltG} g</strong>
             <small data-salt-note>${escapeHtml(calc.note)}</small>
           </div>

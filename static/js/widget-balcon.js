@@ -1,4 +1,5 @@
 import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./app.js";
+import { computeBalconyBox } from "./agronomy-math.js";
 
 const host = document.querySelector('[data-widget="atelier-balcon"]');
 
@@ -16,48 +17,41 @@ if (host) {
     allege: {
       label: "Substrat vivant allégé (50 % terreau · 30 % compost · 20 % perlite)",
       wetKgPerL: 0.72,
-      tip: "Idéal balcon : léger, respirant et vivant.",
+      tip: "Idéal balcon : léger, respirant et vivant (la perlite pèse ~2–3× moins lourd que la pouzzolane !).",
     },
     classique: {
-      label: "Terreau horticole + compost (sans perlite)",
-      wetKgPerL: 0.92,
-      tip: "Plus lourd et se tasse plus vite : préférez 20 % de perlite ou pouzzolane.",
+      label: "Terreau horticole + compost ou pouzzolane (plus dense)",
+      wetKgPerL: 0.98,
+      tip: "Plus lourd mouillé (~0,95–1,05 kg/L) : privilégiez 20 % de perlite sur balcon suspendu.",
     },
     terre: {
       label: "Terre de jardin majoritaire (déconseillé sur balcon !)",
-      wetKgPerL: 1.35,
-      tip: "Danger de surcharge et d'asphyxie racinaire en bac fermé !",
+      wetKgPerL: 1.55,
+      tip: "Danger de surcharge (1,5–1,6 kg/L mouillée) et d'asphyxie racinaire en bac fermé !",
     },
   };
 
   function computeBox(s) {
-    const areaM2 = (s.lengthCm / 100) * (s.widthCm / 100);
-    const drainageCm = Math.min(5, Math.max(3, Math.round(s.depthCm * 0.1)));
-    const soilDepthCm = Math.max(8, s.depthCm - drainageCm - 3); // 3 cm rim margin
-    const totalLiters = Math.round((s.lengthCm * s.widthCm * (s.depthCm - 3)) / 1000);
-    const soilLiters = Math.round((s.lengthCm * s.widthCm * soilDepthCm) / 1000);
-    const drainageLiters = Math.max(2, Math.round((s.lengthCm * s.widthCm * drainageCm) / 1000));
-
     const sub = SUBSTRATES[s.substrate];
-    const boxTareKg = Math.round(areaM2 * 18 + (s.depthCm / 40) * 6);
-    const wetWeightKg = Math.round(boxTareKg + drainageLiters * 0.55 + soilLiters * sub.wetKgPerL);
-    const loadKgM2 = Math.round(wetWeightKg / Math.max(0.08, areaM2));
-
-    const terreauL = Math.round(soilLiters * 0.5);
-    const compostL = Math.round(soilLiters * 0.3);
-    const perliteL = Math.max(1, soilLiters - terreauL - compostL);
+    const calc = computeBalconyBox({
+      lengthCm: s.lengthCm,
+      widthCm: s.widthCm,
+      depthCm: s.depthCm,
+      wetKgPerL: sub.wetKgPerL,
+    });
+    const { areaM2, soilLiters, wetWeightKg, loadKgM2, terreauL, compostL, perliteL } = calc;
 
     const ollaSize =
       soilLiters >= 90 ? "2 oyas de 1,5 L (ou 1 grande de 3 L)" : soilLiters >= 40 ? "1 oya moyenne de 1,5 L" : "1 petite oya de 0,5 L";
 
     let status = "ok";
-    let statusMsg = "Charge conforme à la norme balcon (≤ 350 kg/m²). Placez de préférence contre le mur porteur.";
+    let statusMsg = "Charge compatible avec un balcon standard (Eurocode 1 : 350 kg/m² de charge d'exploitation TOTALE incluant personnes, mobilier et bacs mouillés). Placez de préférence contre le mur porteur.";
     if (loadKgM2 > 350) {
       status = "danger";
-      statusMsg = "ALERTE SURCHARGE (> 350 kg/m²) ! Passez au substrat allégé ou réduisez la profondeur sur un balcon suspendu.";
-    } else if (loadKgM2 > 290) {
+      statusMsg = "ALERTE SURCHARGE (> 350 kg/m² Eurocode 1) ! Passez au substrat allégé à la perlite ou réduisez la profondeur sur un balcon suspendu.";
+    } else if (loadKgM2 > 260) {
       status = "warn";
-      statusMsg = "Proche de la limite (350 kg/m²) : placez impérativement ce bac collé au mur porteur et évitez d'accumuler d'autres charges devant.";
+      statusMsg = "Charge déjà élevée (> 260 kg/m² — pensez que les 350 kg/m² Eurocode 1 incluent aussi les personnes et le mobilier !) : collez le bac au mur porteur.";
     }
 
     const crops = [];
@@ -66,7 +60,7 @@ if (host) {
     } else {
       crops.push("Radis 18 jours", "Mesclun & laitues à couper", "Persil, ciboulette, fraisiers");
       if (s.depthCm >= 25) {
-        crops.push("Laitues pommées & épinards", "Haricots nains & basilic", "Betteraves rondes & carottes courtes");
+        crops.push("Laitues pommées & épinards", "Haricots nains & basilic", "Betteraves rondes & carottes courtes (Marché de Paris)");
       }
       if (s.depthCm >= 40 && s.exposure === "sud") {
         crops.push("Tomates cerises / Dwarf", "Poivrons & piments", "Courgette non coureuse / Concombre palissé");
@@ -76,10 +70,8 @@ if (host) {
     }
 
     return {
-      areaM2: Number(areaM2.toFixed(2)),
+      areaM2,
       soilLiters,
-      drainageLiters,
-      totalLiters,
       wetWeightKg,
       loadKgM2,
       terreauL,
@@ -113,7 +105,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Volume utile de substrat</span>
             <strong class="calc-kpi-val">${r.soilLiters} L</strong>
-            <small>+ ${r.drainageLiters} L de billes d'argile</small>
+            <small>Fond percé + géotextile seul (sans billes d'argile)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Poids total arrosé</span>
@@ -121,7 +113,7 @@ if (host) {
             <small>Surface au sol : ${r.areaM2.toFixed(2).replace(".", ",")} m²</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Charge au m² (max 350)</span>
+            <span class="calc-kpi-label">Charge au m² (Eurocode 1 : 350 max total)</span>
             <strong class="calc-kpi-val ${r.status === "danger" ? "is-danger" : ""}">${r.loadKgM2} kg/m²</strong>
             <small>${r.status === "ok" ? "Sécurité balcon OK" : r.status === "warn" ? "Contre mur porteur" : "Surcharge !"}</small>
           </div>
@@ -129,7 +121,7 @@ if (host) {
 
         <div class="lab-feedback ${r.status === "ok" ? "is-ok" : "is-warn"}" role="status">
           <strong>Sécurité &amp; drainage :</strong> ${escapeHtml(r.statusMsg)}<br />
-          <strong>Recette allégée 50/30/20 pour ce bac :</strong> ${r.terreauL} L terreau fibreux bio + ${r.compostL} L compost mûr/lombricompost + ${r.perliteL} L perlite/pouzzolane.<br />
+          <strong>Recette allégée 50/30/20 pour ce bac :</strong> ${r.terreauL} L terreau fibreux bio + ${r.compostL} L compost mûr <em>(ou max 15–20 % lombricompost)</em> + ${r.perliteL} L perlite légère.<br />
           <strong>Irrigation autonome conseillée :</strong> ${escapeHtml(r.ollaSize)} + 3 cm de paillage fin.
         </div>
 

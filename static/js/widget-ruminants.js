@@ -44,8 +44,8 @@ if (host) {
       milkLYear: 3200,
       cheeseRatio: 8.5,
       woolKg: 0,
-      hayKgWinter: 3500,
-      dailyMin: 75,
+      hayKgWinter: 2400,
+      dailyMin: 70,
       treeDanger: false,
     },
   };
@@ -69,7 +69,8 @@ if (host) {
     const woolKg = Number((sp.woolKg * s.count).toFixed(1));
     const woolMulchM2 = Math.round(woolKg * 2.5);
     const hayKg = sp.hayKgWinter * s.count;
-    const dailyMin = sp.dailyMin + Math.max(0, s.count - 2) * 5;
+    const perExtraMin = s.species === "vache" ? 28 : sp.milkLYear > 0 ? 12 : 4;
+    const dailyMin = sp.dailyMin + Math.max(0, s.count - 2) * perExtraMin;
 
     const alerts = [];
     let verdict = "ok";
@@ -83,7 +84,7 @@ if (host) {
     }
     if (s.rotationalPaddocks < 4) {
       verdict = "warn";
-      alerts.push("Divisez en au moins 4 paddocks tournants (repos 25–40 j pour la repousse de l'herbe) ; pour vraiment couper le cycle des strongles, laissez au moins 6–8 cm d'herbe au départ et combinez avec ≥ 60–90 j de repos sec en été, une fauche à foin ou une alternance bovins/équidés.");
+      alerts.push("Divisez en au moins 4 paddocks tournants (repos 25–40 j pour la repousse de l'herbe) ; pour vraiment couper le cycle des strongles, laissez au moins 6–8 cm d'herbe au départ et combinez avec ≥ 60–90 j de repos sec en été, une fauche à foin ou une alternance bovins/équidés (ovins et caprins partagent les mêmes strongles).");
     }
     if (!s.treeGuards) {
       verdict = "warn";
@@ -96,6 +97,10 @@ if (host) {
     if (sp.milkLYear > 0) {
       alerts.push("Production laitière = traite biquotidienne 6–10 mois/an + mise bas annuelle (gestion des chevreaux/agneaux/veaux à anticiper).");
     }
+    if (s.species === "brebis_lait" || s.species === "mouton_laine") {
+      alerts.push("Urgence ovins — CUIVRE LÉTAL : ne donnez jamais de pierre à lécher pour bovins/caprins ni d'herbe sous bouillie bordelaise aux moutons (intoxication mortelle au cuivre).");
+    }
+    alerts.push("Urgences létales au jardin : évitez trèfle/luzerne jeunes et mouillés (météorisation), pain/grains/fruits tombés en excès (acidose/entérotoxémie) et toute taille d'if, laurier-cerise, rhododendron ou thuya.");
     alerts.push("Déclaration obligatoire dès le 1ᵉʳ animal à l'EDE (bouclage auriculaire + registre d'élevage — voir Ch. 21.6).");
 
     return { sp, totalUgb, neededM2, milkYear, cheeseKg, woolKg, woolMulchM2, hayKg, dailyMin, alerts, verdict };

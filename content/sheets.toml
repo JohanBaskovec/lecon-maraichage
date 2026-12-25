@@ -4,16 +4,16 @@
 number = 1
 id = "fiche-1"
 title = "Les 7 grandes familles potagères & la rotation sur 4 ans"
-search_summary = "Solanacées, Cucurbitacées, Apiacées, Alliacées, Amaranthacées, Brassicacées, Fabacées"
+search_summary = "Solanacées, Cucurbitacées, Apiacées, Amaryllidacées, Alliacées, Amaranthacées, Brassicacées, Fabacées"
 kind = "table"
 columns = ["Famille", "Légumes phares", "Année type", "Besoin en compost"]
 rows = [
-  ["Solanacées", "Tomate, pomme de terre, aubergine, poivron", "Année 1 (Fruits)", "3–4 cm compost mûr (1 seule fois sur 4 ans = ~1 cm/an en moyenne, cf. Fiche 10)"],
-  ["Cucurbitacées", "Courgette, courge, potimarron, concombre", "Année 1 (Fruits)", "3–4 cm compost mûr (1 seule fois sur 4 ans = ~1 cm/an en moyenne, cf. Fiche 10)"],
-  ["Apiacées", "Carotte, panais, persil, fenouil (An 2) ; céleri (An 1/3)", "Année 2 (Racines) · An 1/3 (Céleri)", "Carotte/panais : aucun fumier/compost frais · Céleri : 4–5 cm compost mûr"],
-  ["Alliacées (Amaryllidacées)", "Oignon, ail, échalote (An 2) ; poireau (An 2–3)", "Année 2 (Bulbes) · An 2–3 (Poireau)", "Oignon/ail/échalote : aucun compost frais · Poireau : 2–3 cm compost mûr"],
+  ["Solanacées", "Tomate, pomme de terre, aubergine, poivron", "Année 1 (Fruits)", "1,5–2 cm compost mûr (3 cm uniquement à la création ; ~0,5–1 cm/an en moyenne sur 4 ans, cf. Fiche 10)"],
+  ["Cucurbitacées", "Courgette, courge, potimarron, concombre", "Année 1 (Fruits)", "1,5–2 cm compost mûr (3 cm uniquement à la création ; ~0,5–1 cm/an en moyenne sur 4 ans, cf. Fiche 10)"],
+  ["Apiacées", "Carotte, panais, persil, fenouil (An 2) ; céleri (An 1/3)", "Année 2 (Racines) · An 1/3 (Céleri)", "Carotte/panais : aucun fumier/compost frais · Céleri : 2 cm compost mûr (+ azote organique si besoin)"],
+  ["Amaryllidacées (Allioïdées / ex-Alliacées)", "Oignon, ail, échalote (An 2) ; poireau (An 2–3)", "Année 2 (Bulbes) · An 2–3 (Poireau)", "Oignon/ail/échalote : aucun compost frais · Poireau : 1–2 cm compost mûr"],
   ["Amaranthacées (ex-Chénopodiacées)", "Betterave (An 2), blette & épinard (An 3)", "Année 2–3", "Modéré (sol déjà digéré)"],
-  ["Brassicacées", "Radis & navet (An 2) ; choux & roquette (An 3)", "Année 2–3", "2 cm (3–4 cm pour choux pommés gourmands)"],
+  ["Brassicacées", "Radis & navet (An 2) ; choux & roquette (An 3)", "Année 2–3", "1–2 cm compost mûr (compléter en azote organique pour les choux pommés gourmands)"],
   ["Fabacées", "Haricot, petit pois, fève, trèfle incarnat", "Année 4 (Régénération)", "Nul — nodosités fixatrices de N₂"],
 ]
 tip_label = "Réflexe clé"
@@ -74,13 +74,13 @@ rows = [
   ["Repiquage laitue & fraisier", "Collet strictement affleurant (jamais enterré)", "Si enterré → pourriture rapide du cœur"],
   ["Repiquage tomate & choux", "Enterrer la tige (jusqu'aux vraies feuilles / cotylédons)", "Racines adventives vigoureuses chez la tomate ; ancrage mécanique anti-vent chez les choux"],
   ["Mottes pressées (5 cm)", "Zéro pot plastique : l'air stoppe les racines au bord (air-pruning)", "Arrosage fin par le bas, terreau sans tourbe bien humide"],
-  ["Voile P17 sur arceaux", "+1 à +2 °C en nuit claire (+2 à +3 °C en double épaisseur), laisse passer pluie et lumière", "Idéal au printemps et sur mâche/épinards en hiver"],
-  ["Châssis froid & mini-tunnel", "+1 à +3 °C en nuit claire (+3 à +5 °C avec P17 intérieur), mais +25–40 °C au soleil !", "Ouvrir impérativement dès que le soleil sort (> 22–25 °C)"],
-  ["Conservation courges vs oignons", "Courges : 12–16 °C au sec (jamais < 10 °C) · Oignons : 2–8 °C sec, ventilé hors gel", "L'humidité fait pourrir les oignons et > 12–15 °C accélère leur germination"],
-  ["Conservation pommes de terre", "Noir absolu, 6–8 °C aéré, loin des oignons & pommes", "Lumière → verdissement toxique (solanine)"],
+  ["Voile P17 sur arceaux", "+1 à +2 °C en nuit claire (+2 à +3 °C en double épaisseur ou P30), laisse passer pluie et lumière", "Idéal au printemps et sur mâche/épinards en hiver"],
+  ["Châssis froid & mini-tunnel", "Tunnel PE standard : 0 à +2 °C en nuit claire (inversion possible sans EVA/P17) ; châssis vitré : +2 à +3 °C ; +3 à +5 °C avec P17 interne — mais +15 à +30 °C au soleil !", "Ouvrir impérativement dès que le soleil sort (> 20–25 °C)"],
+  ["Conservation courges vs oignons", "Courges : 12–16 °C au sec (jamais < 10 °C) · Oignons/échalotes : 0–4 °C (ou local frais sec < 8 °C) · Ail : 15–18 °C sec", "L'humidité fait pourrir les oignons et 10–15 °C accélère leur germination"],
+  ["Conservation pommes de terre", "Noir absolu, 6–8 °C aéré, loin des oignons & pommes", "Lumière → verdissement et synthèse de glycoalcaloïdes toxiques (solanine/chaconine)"],
 ]
 tip_label = "Sécurité semences"
-tip = "Récoltez vos propres graines reproductibles sur tomates, haricots, pois et laitues ; achetez toujours des graines certifiées pour les courges et courgettes (risque de cucurbitacine toxique)."
+tip = "Récoltez vos propres graines reproductibles sur tomates, haricots, pois et laitues ; achetez toujours des graines certifiées pour les courges et courgettes (risque de cucurbitacine toxique, non détruite par la cuisson)."
 
 [[sheets]]
 number = 7
@@ -93,9 +93,9 @@ rows = [
   ["Canicule (> 34 °C)", "Voile d'ombrage 30–50 % sur arceaux + paillis 10 cm", "Au-delà de 32–35 °C, le pollen de tomate devient stérile"],
   ["Gelée tardive annoncée", "Double P17 sur arceaux dès 18 h, bords bien lestés", "Ne jamais toucher ni récolter un feuillage encore gelé !"],
   ["Après un orage de grêle", "Attendre 24–48 h au soleil, couper tiges nettes, zéro azote", "Conserver les feuilles trouées encore vertes (photosynthèse)"],
-  ["Cuve d'eau de pluie", "Volume (L) = Toiture (m²) × Pluie (mm) × 0,85", "Cuve opaque, filtre crapaudine et moustiquaire anti-moustiques"],
+  ["Cuve d'eau de pluie", "Volume (L) = Surface horizontale toiture (m²) × Pluie (mm) × 0,85", "Cuve opaque, filtre crapaudine et moustiquaire anti-moustiques"],
   ["Graines courtes (1–2 ans)", "Panais, oignon, poireau, persil, ciboulette, cerfeuil", "Faire un test sur essuie-tout humide (10 graines) si doute"],
-  ["Graines moyennes (3–4 ans)", "Carotte, haricot, pois, laitue, épinard, radis, betterave", "Stocker au sec, frais (4–12 °C) et noir en bocal hermétique ; 48 h congélateur anti-bruches (haricot, pois — uniquement sur graines parfaitement sèches)"],
+  ["Graines moyennes (3–4 ans)", "Carotte, haricot, pois, laitue, épinard, radis, betterave", "Stocker au sec, frais (4–12 °C) et noir en bocal hermétique ; 48–72 h à −18 °C anti-bruches (uniquement sur graines parfaitement sèches, puis laisser réchauffer le bocal fermé avant d'ouvrir)"],
   ["Graines longues (5–8 ans)", "Tomate, courge, courgette, concombre, melon, choux", "Test de craquement avant stockage en bocal hermétique au sec et à l'abri de la lumière"],
 ]
 tip_label = "Kit d'urgence météo"
@@ -105,19 +105,19 @@ tip = "Gardez toujours au même endroit accessible 6 arceaux, un voile P17 et un
 number = 8
 id = "fiche-8"
 title = "Lactofermentation, conservation & lecture d'une analyse de sol"
-search_summary = "Saumure 4–5 %, salage à sec 2 %, pH eau, matière organique MO %, rapport C/N, CEC, analyse laboratoire"
+search_summary = "Saumure 2 % poids total, salage à sec 2 %, pH eau, matière organique MO %, rapport C/N, CEC, analyse laboratoire"
 kind = "table"
 columns = ["Indicateur / Technique", "Zone cible optimale", "Action corrective si hors norme"]
 rows = [
-  ["Lactofermentation à sec (chou, carotte râpée)", "2 % de sel non iodé (20 g/kg de légume)", "Tasser fort jusqu'à immersion dans le jus, anaérobiose 18–22 °C"],
-  ["Lactofermentation en saumure (entiers)", "4–5 % de sel non iodé (40–50 g/L d'eau, pour ~2 % à l'équilibre)", "Toujours garder les légumes sous le niveau du liquide (poids)"],
-  ["pH eau (analyse de sol)", "6,2 à 7,0 (idéal potager universel)", "< 5,8 : lithothamne doux · > 7,8 : zéro cendre, humus fongique"],
+  ["Lactofermentation à sec (chou, carotte râpée)", "2 % de sel fin sans additifs (20 g/kg de légume)", "Tasser fort jusqu'à immersion dans le jus, bocal fermé à 18–22 °C"],
+  ["Lactofermentation en saumure (entiers)", "2–2,5 % du poids total légumes + eau (eau potable uniquement ; ou ~4 % dans l'eau seule pour légumes peu tassés)", "Toujours garder les légumes sous le niveau du liquide (poids) ; sel non iodé de préférence pour la limpidité"],
+  ["pH eau (analyse de sol)", "6,2 à 7,0 (idéal potager universel)", "< 5,8 : calcaire broyé ou dolomie douce · > 7,8 : zéro cendre, humus fongique"],
   ["Matière organique (MO %)", "4 % à 8 % en maraîchage sol vivant", "< 2,5 % : compost mûr + BRF automnal + engrais verts graminées"],
   ["Rapport C/N du sol", "9 à 12 (minéralisation équilibrée)", "< 9 : dégradation trop rapide · > 14 : faim d'azote (oxygéner, compost mûr)"],
   ["CEC (réservoir minéral)", "10 à 20 moyenne · > 20 élevée (meq/100 g)", "< 10 (sableux) : fractionner les apports organiques en 2–3 fois"],
 ]
 tip_label = "Sécurité lactofermentation"
-tip = "Un bocal qui pétille, sent agréablement l'acidulé (pH < 4,5, marge de sécurité sous le seuil botulique de 4,6) et n'a pas de moisissure colorée est sain et vivant ; une odeur putride impose de jeter sans goûter."
+tip = "Utilisez toujours de l'eau potable (jamais d'eau de pluie). Un bocal qui pétille, sent agréablement l'acidulé (pH < 4,5, marge de sécurité sous le seuil botulique de 4,6) et n'a pas de moisissure colorée est sain et vivant ; une odeur putride impose de jeter sans goûter."
 
 [[sheets]]
 number = 9
@@ -131,9 +131,9 @@ rows = [
   ["Engrais vert gélif express", "Moutarde (hors planches de choux) + phacélie + avoine rude (août–sept.)", "Le gel (−6 à −8 °C) détruit tout seul : zéro travail au printemps !"],
   ["Compost chaud Berkeley (18 j)", "1 m³ mini, C/N ~30, 55–65 °C, 7 retournements (J4 à J16)", "Si < 50 % d'humidité ou tas trop petit, la chauffe ne démarre pas"],
   ["BRF (rameaux feuillus < 7 cm)", "2–3 cm en surface à l'automne uniquement", "Ne jamais enfouir au printemps avant semis (faim d'azote 3–6 mois)"],
-  ["Période de Perséphone (< 10 h/j)", "~27 oct. → 15 févr. (Nord) · ~6 nov. → 4 févr. (Sud)", "Semer mâche/épinards en août–sept. pour récolter tout l'hiver"],
-  ["Serre froide (tunnel non chauffé)", "Aérer dès 8 h 30 ; double couverture P17/P30 +3 à +5 °C en nuit claire", "Lessiver 100–150 L/m² l'hiver en plusieurs passages lents pour éviter la salinisation au bout de 3 ans"],
-  ["Potager en bacs sur balcon", "Max 350 kg/m² mouillé ; 50 % terreau / 30 % compost / 20 % perlite", "40 cm mini pour tomates/poivrons ; toujours cales + trous Ø 15 mm"],
+  ["Période de Perséphone (< 10 h/j)", "~27 oct. → 15 févr. (Nord) · ~6 nov. → 4 févr. (Sud)", "Semer mâche/épinards en fin août–septembre pour récolter tout l'hiver"],
+  ["Serre froide (tunnel non chauffé)", "Aérer tôt dès réchauffement hors gel ; double couverture P17/P30 +3 à +5 °C en nuit claire", "Lessiver 100–150 L/m² l'hiver en plusieurs passages lents pour éviter la salinisation au bout de 3 ans"],
+  ["Potager en bacs sur balcon", "Charge totale d'exploitation max 350 kg/m² (Eurocode 1, incluant personnes/mobilier ; 150 kg/m² sur toit-terrasse) ; 50 % terreau / 30 % compost / 20 % perlite", "40 cm mini pour tomates/poivrons ; cales + trous Ø 15 mm sans couche de billes d'argile ; vérifier la copropriété"],
 ]
 tip_label = "Loi du gel hivernal"
 tip = "En hiver, ne touchez et ne récoltez JAMAIS un feuillage gelé le matin : attendez le dégel naturel vers 11 h–14 h pour préserver les membranes cellulaires intactes."
@@ -147,10 +147,10 @@ kind = "table"
 columns = ["Pilier pro", "Repère chiffré / Formule", "Geste décisif sur le terrain"]
 rows = [
   ["Planche standard & pépinière", "80 cm × 15 m (12 m²) · 2 à 3 rotations/an · +15 % mottes", "Tout le matériel (P17, filets, T-Tape) devient 100 % interchangeable"],
-  ["Goutte-à-goutte T-Tape", "Filtre 130 µm + régulateur 0,6–0,8 bar (max 1 bar) · 3,3–5 L/h/m", "1 mm = 1 L/m² ; ne jamais dépasser 80 % du débit de la source par vanne"],
+  ["Goutte-à-goutte T-Tape", "Filtre 130 µm + régulateur 0,6–0,8 bar (max 1 bar) · 3,3–5 L/h/m", "1 mm = 1 L/m² ; ne jamais dépasser 80 % du débit en pression de service par vanne"],
   ["Micro-asperseurs semis", "2 à 2,5 bars (en amont du réducteur 1 bar)", "Réservé aux levées fines (carotte, radis, mesclun) et faux-semis"],
-  ["Hydrocooling & stockage", "Zone 1 (0–4 °C) · Zone 2 (10–14 °C) · Zone 3 (12–16 °C sec)", "Tomates/basilic JAMAIS à 4 °C ; séparer pommes/tomates (éthylène) des salades"],
-  ["Bilan organique N · P · K", "100 kg/ha = 10 g/m² · Compost sobre : 1–2 cm/an max", "Compléter N par engrais verts / corne sans surcharger le sol en phosphore P"],
+  ["Hydrocooling & stockage", "Zone 1 (0–4 °C humide : feuilles/racines ; sec : oignons/échalotes) · Zone 2 (10–14 °C) · Zone 3 (12–16 °C courges ; 15–18 °C ail)", "Pas d'hydrocooling sur tomates chaudes, oignons, courges ni baies ; tomates/basilic JAMAIS à 4 °C ; séparer pommes/tomates (éthylène) des salades"],
+  ["Bilan organique N · P · K", "100 kg/ha = 10 g/m² · Compost sobre : 0,5–1 cm/an en moyenne (1–2 cm avant cultures exigeantes)", "Compléter N par engrais verts / corne sans surcharger le sol en phosphore P"],
   ["Micro-ferme 1 UTH (croisière)", "1 500–3 000 m² (+300–500 m² serres) · 35–55 k€ CA", "Prioriser la marge horaire (mesclun, radis, tomates) et 6 sem. de coupure l'hiver"],
 ]
 tip_label = "Ergonomie & durabilité"
@@ -164,16 +164,16 @@ search_summary = "Bio-indicatrices, ortie, plantain, renoncule, prêle, rumex, m
 kind = "table"
 columns = ["Indicateur / Vivace", "Diagnostic terrain", "Action agroécologique prouvée"]
 rows = [
-  ["Mouron blanc (Stellaria media)", "Sol meuble, équilibré et vivant", "Continuer sol vivant ; sarclage fin jeune (comestible !)."],
+  ["Mouron blanc (Stellaria media)", "Sol meuble, équilibré et vivant", "Continuer sol vivant ; sarclage fin jeune (comestible — ne pas confondre avec le mouron rouge toxique à tige carrée !)."],
   ["Grand plantain (Plantago major)", "Compaction mécanique de surface", "Zéro piétinement (planches permanentes), grelinette douce + compost."],
-  ["Renoncule rampante & prêle", "Argile hydromorphe / sous-sol humide", "Planches surélevées (15 cm), drainage, calcium doux si pH < 6."],
+  ["Renoncule rampante & prêle", "Argile hydromorphe / sous-sol humide", "Planches surélevées (15 cm), drainage, calcaire broyé doux si pH < 6."],
   ["Rumex crépu & ortie dense", "Compactage profond / fort excès d'azote", "Extraire le collet du rumex sur 20 cm ; zéro fumier frais enfoui."],
   ["Test bêche VESS (Sq1 → Sq5)", "Sq1–2 idéal · Sq3 ferme · Sq4–5 asphyxié", "Si ≥ Sq3 : grelinette sur sol ressuyé + radis fourrager/féverole + compost."],
-  ["Ratio F:B & Test du slip (60 j)", "Choux bactérien · Tomates 1:1 · Fruits fongique", "Zéro motoculteur (préserve hyphes & glomaline) ; BRF sur petits fruits."],
+  ["Gradient microbien & Test du slip (60 j)", "Choux/salades plutôt bactérien · majorité des légumes équilibré · petits fruits plus fongique", "Zéro motoculteur (préserve hyphes et agrégats) ; BRF sur petits fruits."],
   ["Chiendent / Liseron / Chardon", "Réserves glucidiques souterraines (rhizomes & racines traçantes)", "Jamais de motobineuse ! Fourche-bêche + bâche opaque 4–6 mois (été) + coupe chardon bouton fermé."],
 ]
 tip_label = "Hygiène anti-recontamination"
-tip = "Ne jetez JAMAIS de rhizomes frais (chiendent, liseron, prêle) ni de hampes grainées (rumex) au compost froid : noyez-les 3 semaines dans l'eau ou séchez-les à mort sur une dalle au soleil."
+tip = "Ne jetez JAMAIS de rhizomes frais (chiendent, liseron, prêle) ni de hampes grainées (rumex) au compost froid : noyez-les 3 semaines dans l'eau (ou séchez uniquement les rhizomes sur dalle au soleil ; les hampes déjà grainées partent en sac fermé en déchetterie verte, jamais à sécher au vent)."
 
 [[sheets]]
 number = 12
@@ -183,13 +183,13 @@ search_summary = "DLI PPFD LED, mottes pressées, sciarides, greffage biseau, en
 kind = "table"
 columns = ["Domaine pro", "Seuil / Dosage exact", "Règle d'or de réussite ou sécurité"]
 rows = [
-  ["Pépinière LED & chaleur", "DLI 10–14 mol/m²/j · LED à 15–25 cm · 14–16 h", "Baisser la température dès la levée (sinon filage) ; 6–8 h de nuit noire."],
-  ["Sciarides (mouches terreau)", "Sub-irrigation + 3 mm sable sec + Steinernema", "Assécher la surface coupe la ponte ; nématodes éliminent 95 % des larves."],
+  ["Pépinière LED & chaleur", "DLI 10–14 mol/m²/j · LED à 15–25 cm · 14–16 h", "Baisser la température dès la levée (sinon filage) ; 8–10 h de nuit noire."],
+  ["Sciarides (mouches terreau)", "Sub-irrigation + 3 mm sable sec + Steinernema", "Assécher la surface coupe la ponte ; nématodes très efficaces sur les larves."],
   ["Greffage solanacées (45°)", "J1–2 : 95 % HR, pénombre, 24 °C · J3–4 : lumière douce (95 % HR) · J5–7 : aération", "Laisser le point de greffe 3–5 cm AU-DESSUS du sol et du paillis !"],
-  ["Décoction de prêle & bicarbonate de potassium", "Prêle bouillie 25 min (diluée 10–20 %) · Bicarbonate de potassium 4 g/L", "Prêle = préventif pur ; bicarbonate de potassium + savon noir le soir < 22 °C (oïdium)."],
+  ["Décoction de prêle & bicarbonate de potassium", "Prêle (substance de base) bouillie 25 min (diluée 10–20 %) · Bicarbonate de potassium (biocontrôle AMM/EAJ) 3–5 g/L", "Prêle = préventif pur ; bicarbonate de potassium commercial déjà formulé (ne pas ajouter de savon noir : risque de brûlure) le soir < 22 °C."],
   ["Filets anti-insectes & Btk", "Maille 0,4–0,6 mm (altises) / 0,8 mm (mouches, piéride) · Btk le soir", "Poser le filet dès le semis bords lestés ; Btk sensible aux UV (soir)."],
-  ["Conserves : seuil pH 4,6", "pH < 4,6 : bain-marie 100 °C · pH > 4,6 : autoclave 116–121 °C", "Tomates + 1 c. à s. citron en bouteille / 500 mL ; haricots/ratatouille = autoclave OU congélation blanchie !"],
-  ["Congélation & séchage solaire", "Blanchiment 2–4 min + eau glacée · Séchage 35–55 °C", "Le blanchiment stoppe les enzymes ; jeter tout bocal sans « plop » sans goûter !"],
+  ["Conserves : seuil pH 4,6", "pH < 4,6 : bain-marie 100 °C · pH > 4,6 : autoclave (pressure canner) 116–121 °C", "Tomates + 1 c. à s. jus de citron en bouteille (5 % acidité) / 500 mL ; haricots/ratatouille = autoclave certifié (jamais simple Cocotte-Minute) OU congélation blanchie !"],
+  ["Congélation & séchage solaire", "Blanchiment eau 2–4 min (vapeur ×1,5) + eau glacée · Séchage : herbes ≤ 38 °C, légumes 50–55 °C", "Le blanchiment stoppe les enzymes ; jeter tout bocal sans « plop » sans goûter !"],
 ]
 tip_label = "Sécurité alimentaire absolue"
-tip = "La toxine botulique peut être inodore et insipide : ne stérilisez jamais de légumes peu acides (pH > 4,6) au simple bain-marie à 100 °C, et jetez tout bocal au couvercle bombé ou vide rompu sans jamais goûter."
+tip = "La toxine botulique peut être inodore et insipide : ne stérilisez jamais de légumes peu acides (pH > 4,6) au simple bain-marie à 100 °C ni en simple Cocotte-Minute, et jetez tout bocal au couvercle bombé ou vide rompu sans jamais goûter."

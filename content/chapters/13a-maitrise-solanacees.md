@@ -22,7 +22,7 @@ Le premier piège des Solanacées est de les mettre toutes dans le même sac the
 
 Au [chapitre 6.2](/cours/tuteurage-taille-irrigation), nous avons vu la différence entre port **déterminé** (buissonnant, ne jamais tailler) et port **indéterminé** (liane à tuteurer). Chez les tomates indéterminées, trois conduites coexistent en maraîchage professionnel :
 - **Conduite sur 1 tige (classique sur ficelle ou tuteur)** : on supprime tous les gourmands axillaires dès qu'ils font 3–5 cm (le matin, ils cassent net). **Avantages :** précocité maximale (+10 j sur les premiers fruits), calibre plus gros, aération optimale anti-mildiou. Idéale en **climat frais/océanique** ou sous tunnel à forte densité (45–50 cm sur le rang).
-- **Conduite sur 2 tiges (en Y)** : on conserve uniquement le gourmand très vigoureux situé **juste sous le premier bouquet floral** et on le palisse sur une seconde ficelle en V. **Avantages :** rendement total par pied augmenté de **+30 à +40 %**, feuillage légèrement plus protecteur contre les coups de soleil en climat chaud, et **deux fois moins de plants à acheter/greffer** (espacement porté à 65–70 cm).
+- **Conduite sur 2 tiges (en Y)** : on conserve uniquement le gourmand très vigoureux situé **juste sous le premier bouquet floral** et on le palisse sur une seconde ficelle en V. **Avantages :** rendement total par pied augmenté de **+30 à +40 %**, feuillage légèrement plus protecteur contre les coups de soleil en climat chaud, et **environ 30 % de plants en moins à acheter/greffer** à l'espacement de 65–70 cm (jusqu'à 40–50 % en passant à 80–90 cm sur porte-greffe très vigoureux).
 - **Taille minimale sur tomates cerises** : les tomates cerises (*Miel du Mexique*, *Sungold*, *Black Cherry*) supportent très bien 3 à 4 tiges montées en cage grillagée si elles disposent d'un mètre carré aéré et ensoleillé.
 
 :::retenir L'étêtage de fin d'été : un geste méconnu qui fait gagner des kilos de fruits mûrs
@@ -63,7 +63,7 @@ Cinq semaines avant plantation (dès fin février–mars), disposez vos tubercul
 | :--- | :--- | :--- |
 | **Installation** | Sillon de 10 cm, recouvert puis butté 2 fois à 15 et 25 cm | Tubercules simplement posés sur 3 cm de compost humide puis couverts de **25–30 cm de paille/foin** |
 | **Effort de récolte** | Soulever à la fourche (risque de blesser quelques tubercules) | On soulève simplement la paille à la main : tubercules propres en surface ! |
-| **Risque solanine (verdissement)** | Très faible si buttage soigné | **Vigilance !** Le paillis se tasse : rechargez 10 cm de paille à la floraison pour garder l'obscurité totale |
+| **Risque verdissement / glycoalcaloïdes** | Très faible si buttage soigné | **Vigilance !** Le paillis se tasse : rechargez 10 cm de paille à la floraison pour garder l'obscurité totale (éviter chlorophylle et α-solanine/α-chaconine) |
 | **Risque campagnols & limaces** | Modéré | **Élevé en année humide ou parcelle à campagnols** (ils adorent la litière épaisse) |
 | **Climat idéal** | Tous sols (surtout si campagnols présents) | Sols lourds/caillouteux et étés chauds secs (économie d'eau spectaculaire) |
 

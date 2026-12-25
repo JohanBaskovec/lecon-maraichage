@@ -120,7 +120,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
         {
           label: isArgile
             ? "Attendre 4 jours que la terre soit ressuyée, puis greliner en douceur sans retourner et semer pois, radis et épinards"
-            : "Passer la grelinette en douceur, étaler 3 cm de compost mûr sur la planche Fruits et semer pois ramés, radis et épinards",
+            : "Passer la grelinette en douceur, étaler 1 à 2 cm de compost mûr sur la planche Fruits et semer pois ramés, radis et épinards",
           effects: { soil: 9, water: 3, bio: 4, harvest: 4.5 },
           lesson:
             "Parfait ! Respecter le ressuyage protège les grumeaux du complexe argilo-humique, et les espèces rustiques démarrent dès 5–6 °C (Ch. 1.1 & 8.1).",
@@ -244,14 +244,14 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             : "Tendre un voile d'ombrage 30–50 % sur salades/tomates, garder 10 cm de paillis, arroser copieusement au pied le soir et vérifier la turgescence à 7 h",
           effects: { soil: 6, water: 8, bio: 5, harvest: 9.5 },
           lesson: isOcean
-            ? "Vous avez brisé le triangle du mildiou côté microclimat sans une seule goutte de cuivre (Ch. 7.2) !"
+            ? "Vous avez brisé le microclimat favorable aux spores aéroportées du mildiou (Phytophthora) et aux éclaboussures telluriques (alternariose/septoriose) sans une goutte de cuivre (Ch. 7.2) !"
             : "Parfait ! L'ombrage fait chuter la température foliaire de 5 °C, évite la coulure thermique et stoppe le cul noir lié aux à-coups d'eau (Ch. 10.2 & 7.2).",
         },
         {
           label: "Arroser abondamment tout le feuillage au jet à 14 h en plein soleil pour rafraîchir le potager",
           effects: { soil: -3, water: -16, bio: -2, harvest: 4.5 },
           lesson:
-            "Arroser en plein cagnard évapore près de la moitié de l'eau avant qu'elle n'atteigne les racines et favorise le choc thermique ou les maladies foliaires (Ch. 6.1).",
+            "Arroser en plein cagnard évapore près de la moitié de l'eau avant qu'elle n'atteigne les racines et favorise les maladies foliaires (mildiou aéroporté sur feuilles humides et éclaboussures d'alternariose) (Ch. 6.1).",
         },
         {
           label: "Retirer toutes les feuilles autour des grappes de tomates pour que le soleil tape fort sur les fruits",
@@ -359,7 +359,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
         "Les feuilles mortes tapissent le jardin. Les premières gelées blanches approchent et vos mâches et poireaux sont en place.",
       choices: [
         {
-          label: "Étaler 3 cm de compost mûr + 10 cm de feuilles mortes sur les planches libres, poser un voile P17 sur la mâche, vidanger la cuve hors gel et laisser une bordure sauvage pour les auxiliaires",
+          label: "Étaler 1 cm de compost mûr + 10 cm de feuilles mortes sur les planches libres, poser un voile P17 sur la mâche, vidanger la cuve hors gel et laisser une bordure sauvage pour les auxiliaires",
           effects: { soil: 10, water: 6, bio: 10, harvest: 3.5 },
           lesson:
             "L'hiver prépare le printemps ! Sol protégé du lessivage, cuve sauvée du gel, récoltes d'hiver assurées et gîte préservé pour coccinelles et carabes (Ch. 8.2 & 10.3).",

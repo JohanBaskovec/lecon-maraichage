@@ -39,7 +39,7 @@ Un motoculteur ou un tracteur s'éteint d'un tour de clé en novembre et ne coû
 - **La santé & le pied** : parage ou ferrure toutes les 6 à 8 semaines, dentiste équin annuel, suivi parasitaire par **coproscopie** (pour éviter les vermifuges systématiques toxiques pour le sol — [Ch. 21.1](/cours/fumiers-et-amendements-animaux)).
 
 :::terrain Quand la traction animale est-elle vraiment le bon choix ?
-- **Surface maraîchère entre 0,5 et 2 ha** + **au moins 1,5 ha de prairie attenante** pour 2 équidés (ou un cheval + un âne compagnon).
+- **Surface maraîchère entre 0,5 et 2 ha** + **au moins 2 à 3 ha de prairie attenante** pour 2 chevaux (ou **1,5 à 2 ha** pour un cheval de trait léger + un âne compagnon).
 - **Envie profonde et durable de travailler avec l'animal** (pas seulement une posture écologique théorique : si le soin quotidien devient une corvée, la relation échoue vite).
 - **Alternative très maline sur petite ferme (< 0,5 ha)** : recourir à un **prestataire en traction animale** pour 2 ou 3 chantiers lourds par an (décompactage léger, buttage pommes de terre), en gardant l'outillage manuel et électrique léger au quotidien ([Ch. 16.6](/cours/mecanisation-automatisation-couts)).
 :::

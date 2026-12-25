@@ -36,7 +36,7 @@ function evaluateNursery(temp, light, water, harden) {
 
   if (water === "detrempe") {
     issues.push(
-      "Risque de fonte des semis : arroser trop fort par le dessus détrempe le collet et favorise le champignon qui fait plier la tige."
+      "Risque de fonte des semis : arroser trop fort par le dessus détrempe le collet et favorise les oomycètes (Pythium) et champignons qui font plier la tige."
     );
   }
 

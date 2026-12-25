@@ -25,7 +25,7 @@ Avant toute action, il faut identifier précisément l'adversaire : un remède c
 ### Deux autres maladies clés à connaître dès le départ
 
 - **La fonte des semis** (vue au [Chapitre 4.2](/cours/semis-en-godets)) : champignons/oomycètes du sol (*Pythium*, *Rhizoctonia*) qui étranglent la jeune tige au ras d'un terreau trop détrempé, froid et mal aéré. Prévention : terreau neuf de semis, arrosage par le bas sans eau stagnante, lumière et aération.
-- **La hernie du chou (*Plasmodiophora brassicae*)** : en sol acide (**pH < 6,2**) et lourd, ce parasite tellurique provoque d'énormes renflements difformes sur les racines des Brassicacées, empêchant la plante de boire (elle fane en plein soleil même sur sol humide). Ses spores de repos survivent **10 à 20 ans dans le sol** : la prévention sur planche exposée repose sur une **rotation longue (≥ 5–7 ans)**, un bon drainage, et un chaulage visant un **pH ≥ 7,2**.
+- **La hernie du chou (*Plasmodiophora brassicae*)** : en sol acide (**pH < 6,2**) et lourd, ce protiste parasite tellurique provoque d'énormes renflements difformes sur les racines des Brassicacées, empêchant la plante de boire (elle fane en plein soleil même sur sol humide). Ses spores de repos survivent **10 à 20 ans dans le sol** : la prévention repose sur une **rotation très longue (7 à 10 ans)**, la suppression des crucifères adventices (sanve, bourse-à-pasteur), un bon drainage, un chaulage visant un **pH ≥ 7,2–7,4** et la désinfection des outils à l'eau de Javel diluée (1–2 % chlore actif ; l'alcool à 70° est inefficace sur ses spores).
 
 ## Les troubles physiologiques : quand il n'y a AUCUN microbe !
 
@@ -78,7 +78,7 @@ La bouillie bordelaise agit **uniquement en préventif** (le cuivre forme un fil
 ### Les soutiens doux (préventifs, sans métaux lourds)
 
 - **Décoction de prêle des champs** : pulvérisée en préventif (diluée à 10–20 %), elle agit surtout comme un léger **stimulateur des défenses naturelles (éliciteur)** de la plante, plutôt qu'en renforçant mécaniquement la cuticule cireuse par pénétration foliaire de silice.
-- **Bicarbonate de potassium** (préférable au bicarbonate de soude, car le sodium Na⁺ dégrade la structure du sol et brûle vite les feuilles) : en solution très légère (~3–5 g/L avec une goutte de savon noir, jamais au soleil), il modifie temporairement le pH en surface des feuilles de courges pour freiner un début d'oïdium.
+- **Bicarbonate de potassium** (spécialité de biocontrôle soumise à AMM / mention EAJ en France, préférable au bicarbonate de soude dont le sodium `Na⁺` dégrade la structure du sol) : respectez la dose d'étiquette (~3–5 g/L, jamais au soleil) **sans ajouter de savon noir** — les spécialités commerciales contiennent déjà des mouillants et le mélange brûle le feuillage ! Par choc osmotique et hausse du pH de surface, il freine efficacement un début d'oïdium sur courges.
 
 :::attention Jamais de traitement en plein soleil ni sur plante assoiffée
 Toute pulvérisation foliaire (savon noir, bicarbonate, décoction) doit être faite **tôt le matin ou en fin de soirée**, sur une plante bien hydratée et à l'abri du soleil direct, sous peine de provoquer des brûlures foliaires plus graves que la maladie elle-même.

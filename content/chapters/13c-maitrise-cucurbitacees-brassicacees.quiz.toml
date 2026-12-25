@@ -34,7 +34,7 @@ options = [
   "Des températures estivales dépassant 30 °C associées à un arrosage par aspersion en soirée."
 ]
 correct_index = 1
-explanation = "Les spores de Plasmodiophora brassicae survivent plus de 10 ans dans le sol et explosent en sol acide et humide : rotation de 4 ans en préventif sur sol sain, portée à 5 à 6 ans (voire ≥ 7 ans) une fois le sol contaminé (en comptant moutarde et radis fourrager), drainage et pH autour de 6,8–7,2 sont les meilleures armes."
+explanation = "Les spores de Plasmodiophora brassicae survivent plus de 10 ans dans le sol et explosent en sol acide et humide : rotation de 4 ans en préventif sur sol sain, portée à 7 à 10 ans sur parcelle contaminée (en comptant moutarde, radis fourrager et adventices brassicacées comme la bourse-à-pasteur), drainage et remontée du pH à 7,2–7,4."
 
 [[questions]]
 id = "cuc-q4"

@@ -56,7 +56,7 @@ function simulateWeek(mulch, water, time) {
     mildew = "Élevé";
     mildewLevel = "warn";
   } else if (time === "soir" && mulch === "nu") {
-    mildew = "Modéré (éclaboussures)";
+    mildew = "Modéré (éclaboussures / alternariose)";
     mildewLevel = "warn";
   } else if (time === "soir") {
     mildew = "Modéré (nuit humide)";
@@ -74,13 +74,13 @@ function simulateWeek(mulch, water, time) {
   let summary = "";
   if (success) {
     summary =
-      "Combinaison championne ! Sous 8 cm de paillis, l'arrosage copieux au pied le matin garde la terre fraîche (22 °C), pousse les racines en profondeur, économise l'eau (16 L/m² seulement) et laisse le feuillage parfaitement sec contre le mildiou.";
+      "Combinaison championne ! Sous 8 cm de paillis, l'arrosage copieux au pied le matin garde la terre fraîche (22 °C), pousse les racines en profondeur, économise l'eau (16 L/m² seulement) et laisse le feuillage parfaitement sec contre le mildiou et l'alternariose.";
   } else if (time === "soir" && water === "profond" && mulch === "epais") {
     summary =
-      "Presque parfait ! Le paillis de 8 cm et l'arrosage copieux au pied sont idéaux, mais arroser à 21 h laisse une humidité nocturne qui favorise les limaces et les spores de mildiou. Passez au matin tôt (7 h) !";
+      "Presque parfait ! Le paillis de 8 cm et l'arrosage copieux au pied sont idéaux, mais arroser à 21 h laisse une humidité nocturne qui favorise les limaces et les maladies fongiques (mildiou). Passez au matin tôt (7 h) !";
   } else if (mildewLevel !== "ok") {
     summary =
-      "Alerte maladies & limaces : mouiller les feuilles ou arroser tard le soir crée une humidité nocturne idéale pour le mildiou et les limaces. Préférez le matin tôt, directement au pied !";
+      "Alerte maladies & limaces : mouiller les feuilles favorise les spores aéroportées du mildiou, tandis que les éclaboussures de sol nu projettent alternariose et septoriose et que l'humidité du soir attire les limaces. Préférez le matin tôt, au pied sur sol paillé !";
   } else if (mulch !== "epais") {
     summary =
       "Votre sol chauffe trop et s'évapore vite ! Posez un vrai tapis de 8 cm de foin ou de paille pour protéger la réserve d'eau et les racines.";

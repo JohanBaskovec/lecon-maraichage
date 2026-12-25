@@ -8,10 +8,10 @@ const CASES = [
       "Quelques taches poudreuses blanches apparaissent sur les vieilles feuilles de courgettes. Il fait 31 °C à midi et 19 °C le soir.",
     options: [
       {
-        label: "Retirer les 2–3 feuilles les plus atteintes, puis pulvériser le soir à la fraîche (< 22 °C) 4 g/L de bicarbonate de potassium + 2 mL/L de savon noir mouillant",
+        label: "Retirer les 2–3 feuilles les plus atteintes, puis pulvériser le soir à la fraîche (< 22 °C) une spécialité de biocontrôle AMM/EAJ à base de bicarbonate de potassium (KHCO₃) seule, sans savon noir",
         ok: true,
         feedback:
-          "Impeccable ! Le bicarbonate de potassium relève le pH en surface et stoppe l'oïdium sans saliniser le sol ni brûler les feuilles (grâce à la fraîcheur du soir).",
+          "Impeccable ! Le bicarbonate de potassium (produit de biocontrôle autorisé AMM/EAJ, utilisé seul selon l'étiquette et sans ajout de savon noir qui risquerait de brûler le feuillage) bloque l'oïdium sans saliniser le sol au sodium.",
       },
       {
         label: "Pulvériser du soufre mouillable à 14 h sous 31 °C en plein soleil",
@@ -83,21 +83,21 @@ const CASES = [
   },
   {
     id: "bio-5",
-    title: "Utiliser le purin d'ortie sans affaiblir vos tomates en juillet",
+    title: "Utiliser le purin d'ortie à bon escient sans brûler vos tomates",
     scene:
-      "Vos tomates sont déjà très vigoureuses avec un feuillage vert foncé exubérant et de beaux bouquets en formation. Faut-il leur donner encore du purin d'ortie ?",
+      "Vos tomates sont déjà très vigoureuses en juillet avec un feuillage vert foncé exubérant et de beaux bouquets en formation. Faut-il leur pulvériser ou leur verser du purin d'ortie pur chaque semaine ?",
     options: [
       {
-        label: "Non ! Réserver le purin d'ortie (riche en azote) au démarrage printanier et aux légumes feuilles/choux ; sur tomates déjà vigoureuses, privilégier le purin de consoude (potasse) ou rien",
+        label: "Non ! Le purin d'ortie dilué à 10 % est surtout un biostimulant doux de reprise (~0,05 g N/L) inutile sur tomates déjà vigoureuses — privilégiez un paillis de feuilles de consoude ou laissez le sol vivant travailler",
         ok: true,
         feedback:
-          "Parfait ! Un excès d'azote en plein été fait pousser des feuilles tendres gorgées d'eau qui attirent pucerons et mildiou au détriment des fruits.",
+          "Parfait ! Contrairement au mythe, l'extrait d'ortie dilué à 10 % n'est pas un engrais azoté concentré (un excès d'azote vient plutôt du compost frais ou du sang séché), mais le pulvériser pur brûle le feuillage et l'employer sur des plants déjà vigoureux ne sert à rien.",
       },
       {
-        label: "Arroser les tomates au purin d'ortie pur chaque semaine jusqu'en septembre",
+        label: "Arroser et pulvériser les tomates au purin d'ortie pur chaque semaine jusqu'en septembre",
         ok: false,
         feedback:
-          "Le purin d'ortie pur brûle tissus et racines par sa forte concentration en acides organiques et sels minéraux, et des apports azotés répétés fragilisent les tomates face aux maladies et pucerons !",
+          "Le purin d'ortie fermenté pur (alcalin, pH 7,5–8,2) brûle tissus et racines par sa salinité élevée et sa teneur en ammonium/ammoniac libre ; diluez-le toujours à 10 % au sol à la reprise et évitez les passages inutiles sur tomates déjà vigoureuses !",
       },
     ],
   },

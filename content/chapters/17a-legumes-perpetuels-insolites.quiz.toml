@@ -21,13 +21,13 @@ kind = "choice"
 image = "legumes-perpetuels-insolites.webp"
 prompt = "Comment obtient-on des plants de patate douce productifs au printemps en France sans acheter de graines ?"
 options = [
-  "En coupant un tubercule en éclats à œil unique, plantés en pleine terre fin mars.",
-  "En forçant un tubercule bio à 24–26 °C dès février–mars, puis en bouturant les pousses avant mai.",
-  "En stratifiant des tubercules au froid humide l'hiver pour lever leur dormance.",
-  "En laissant les tubercules sous paillis hivernal afin qu'ils repartent au printemps."
+  "En coupant une racine tubérisée en éclats à œil unique, plantés en pleine terre fin mars.",
+  "En forçant une racine tubérisée bio à 24–26 °C dès février–mars, puis en bouturant les pousses avant mai.",
+  "En stratifiant des racines tubérisées au froid humide l'hiver pour lever leur dormance.",
+  "En laissant les racines tubérisées sous paillis hivernal afin qu'elles repartent au printemps."
 ]
 correct_index = 1
-explanation = "Un seul tubercule bio placé au chaud humide lumineux (24–26 °C) fournit 15 à 25 boutures de 15 cm qui s'enracinent en 5 jours dans l'eau ou en godet, avant plantation en sol chaud (≥ 18 °C) fin mai."
+explanation = "Une seule racine tubérisée bio (souvent appelée « tubercule » par usage courant) placée au chaud humide lumineux (24–26 °C) fournit 15 à 25 boutures de 15 cm qui s'enracinent en 5 jours dans l'eau ou en godet, avant plantation en sol chaud (≥ 18 °C) fin mai."
 
 [[questions]]
 id = "per-q3"

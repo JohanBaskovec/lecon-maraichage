@@ -61,4 +61,4 @@ id = "semp-q5"
 kind = "boolean"
 prompt = "Vrai ou Faux : Passer des graines de haricots ou de petits pois PARFAITEMENT sèches pendant 48 heures au congélateur (−18 °C) dans un bocal hermétique détruit les œufs de bruches sans nuire à la germination."
 answer = true
-explanation = "Vrai ! À condition absolue que les graines soient parfaitement sèches (test de craquement validé), le passage au froid à −18 °C en bocal fermé élimine les larves de bruches sans altérer l'embryon."
+explanation = "Vrai ! À condition absolue que les graines soient parfaitement sèches (test de craquement validé) et qu'on laisse le bocal fermé revenir complètement à température ambiante avant de l'ouvrir (zéro condensation !), le passage à −18 °C élimine les bruches sans altérer l'embryon."

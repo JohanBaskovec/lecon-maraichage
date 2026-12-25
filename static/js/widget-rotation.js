@@ -19,7 +19,7 @@ const GROUPS = [
     id: "racines",
     label: "Racines",
     short: "Racines",
-    family: "Apiacées / Amaryllidacées (Allioidées)",
+    family: "Apiacées / Amaryllidacées (Allioïdées)",
     example: "Carotte, oignon",
     cls: "rot-racines",
   },
@@ -34,7 +34,7 @@ const GROUPS = [
   {
     id: "legum",
     label: "Légumineuses",
-    short: "Légum. (+N₂)",
+    short: "Légum. (+N)",
     family: "Fabacées",
     example: "Haricot, pois",
     cls: "rot-legum",

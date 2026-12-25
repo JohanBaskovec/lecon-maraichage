@@ -8,7 +8,7 @@ const CASES = [
       "L'eau stagne en flaques après chaque pluie et la terre sèche en croûte dure comme du ciment. Vous démarrez en automne.",
     options: [
       {
-        label: "Planches permanentes 80 cm (zéro piétinement), grelinette douce sur sol ressuyé, 4–5 cm de compost mûr + couvert radis fourrager/féverole, puis pionnières (courges, pommes de terre, haricots)",
+        label: "Planches permanentes 80 cm (zéro piétinement), grelinette douce sur sol ressuyé, 3–4 cm de compost mûr + couvert radis fourrager/féverole, puis pionnières (courges, pommes de terre, haricots)",
         ok: true,
         feedback:
           "Plan 24 mois parfait ! En 2 saisons, les racines pivotantes, les vers et l'humus reconstruisent un horizon vivant sans acheter 20 tonnes de terre.",
@@ -48,10 +48,10 @@ const CASES = [
       "Les choux attrapent la hernie et la décomposition organique est très lente. Comment corriger l'acidité ?",
     options: [
       {
-        label: "Apporter en automne un amendement calcaire doux (lithothamne ou dolomie : 150 g/m²/an sur 2–3 ans) associé à du compost mûr",
+        label: "Apporter en automne un amendement calcaire terrestre doux (calcaire broyé CaCO₃ ou dolomie : 150 g/m²/an sur 2–3 ans) associé à du compost mûr",
         ok: true,
         feedback:
-          "Parfait ! On remonte le pH par paliers doux (≤ +0,5 unité/an) pour stimuler les bactéries et les vers sans jamais brûler l'humus.",
+          "Parfait ! On remonte le pH par paliers doux (≤ +0,5 unité/an) avec du calcaire broyé ou de la dolomie (en évitant le lithothamne marin protégé) pour stimuler les bactéries et les vers sans jamais brûler l'humus.",
       },
       {
         label: "Incorporer 1 kg/m² de chaux vive en une seule fois pour passer directement à pH 7,2",

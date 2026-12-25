@@ -6,8 +6,8 @@ En maraîchage manuel diversifié sur planches permanentes (1 UTH = 1 personne �
 - **Surface cultivée réaliste** : **1 500 à 3 000 m² de planches utiles** (environ 125 à 250 planches de 15 m), incluant **300 à 600 m² de tunnels froids** (les serres génèrent souvent **40 à 50 % du chiffre d'affaires annuel** sur seulement 15 % de la surface !).
 - **Chiffre d'affaires (CA) en régime de croisière (années 3 à 5)** : **35 000 à 55 000 € HT / an** pour 1 UTH travaillant ~40 à 45 h/semaine sur 44 semaines (soit environ **18 à 25 € de CA par m² cultivé** — parfois davantage en zone périurbaine à très forte valorisation de mesclun/aromatiques).
   - *Attention à la courbe de montée en puissance :* comptez **50 à 65 %** de ce CA en Année 1, **75 à 85 %** en Année 2, et le plein régime à partir de l'Année 3 ! Ne construisez jamais un prévisionnel bancaire sur le CA de croisière dès le premier avril.
-- **Charges opérationnelles & cotisations (~35 à 45 % du CA)** : semences/plants, terreau/compost, eau/électricité, amortissement des serres et du matériel, assurance, frais de marché/emballages, cotisations sociales agricoles (MSA).
-- **Revenu net mensuel réaliste en croisière** : **1 400 à 2 300 € nets / mois** (après impôts/MSA), avec une autonomie alimentaire quasi totale en légumes.
+- **Charges opérationnelles, amortissements & cotisations sociales (~45 à 55 % du CA)** : semences/plants, terreau/compost, eau/électricité, amortissement des serres et du matériel, assurance, frais de marché/emballages, ainsi que les cotisations sociales agricoles (MSA, qui représentent à elles seules ~35 à 42 % du bénéfice agricole imposable).
+- **Revenu net mensuel réaliste en croisière** : **1 400 à 2 300 € nets / mois** (après charges et cotisations MSA), avec une autonomie alimentaire quasi totale en légumes.
 
 ## 2. L'indicateur roi : la marge HORAIRE par culture (pas le rendement au m² !)
 
@@ -26,7 +26,7 @@ L'erreur économique la plus fréquente en micro-ferme est de choisir ses cultur
 La force immense du maraîchage manuel bio-intensif est son **très faible endettement initial**, qui permet de rester libre et rentable sans rembourser 1 500 € de tracteur chaque mois :
 
 - **Tunnels froids (300 à 400 m² neufs ou d'occasion rebâchés)** : 4 500 à 9 000 €.
-- **Réseau d'irrigation complet** (pompe/forage ou raccord réseau, filtre 130 µm, PEHD, collecteurs, T-Tape, micro-asperseurs) : 1 500 à 3 500 €.
+- **Réseau d'irrigation complet** (pompe de surface ou raccord sur réseau/puits existant, filtre 130 µm, PEHD, collecteurs, T-Tape, micro-asperseurs — *hors création d'un forage neuf, qui coûte à lui seul 8 000 à 18 000 € !*) : 1 500 à 3 500 €.
 - **Outillage manuel pro ergonomique** (grelinettes, houes maraîchères, semoir manuel de précision type *Jang*, presse-mottes, plaques, voiles P17 & filets anti-insectes, bâches d'occultation) : 2 500 à 4 500 €.
 - **Station de lavage, caisses standardisées & chambre froide** (autoconstruite avec climatiseur + régulateur *CoolBot* ou panneau sandwich d'occasion) : 3 000 à 6 500 €.
 - **Fonds de roulement Année 1 (compost initial, semences, utilitaire d'occasion, balance homologuée, barnum de marché)** : 4 000 à 12 000 €.

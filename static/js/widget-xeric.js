@@ -8,10 +8,10 @@ const CASES = [
       "Nous sommes le 15 juillet dans le Gard, le thermomètre affiche 38 °C à l'ombre et plusieurs tomates portent des taches blanches parcheminées côté sud.",
     options: [
       {
-        label: "Tendre une ombrière blanche/verte 35 % à 2 m de haut, vérifier les 12 cm de paille claire au sol et pulvériser un fin film d'argile kaolinite le matin",
+        label: "Tendre une ombrière blanche/verte 35 % à 2 m de haut, vérifier les 12 cm de paille claire au sol et pulvériser un fin film d'argile kaolin calciné le matin (masque FFP2 à la pesée de la poudre)",
         ok: true,
         feedback:
-          "Réflexe pro ! L'ombrière abaisse la température foliaire de 5–6 °C (relançant la pollinisation) et la kaolinite protège les fruits des coups de soleil sans bloquer la photosynthèse.",
+          "Réflexe pro ! L'ombrière abaisse la température foliaire de 5–6 °C (relançant la pollinisation) et le kaolin calciné réfléchit UV, lumière excédentaire et proche infrarouge pour protéger les fruits sans bloquer la photosynthèse.",
       },
       {
         label: "Effeuiller totalement les pieds de tomates pour les « aérer » et arroser les feuilles à 15 h en plein soleil",

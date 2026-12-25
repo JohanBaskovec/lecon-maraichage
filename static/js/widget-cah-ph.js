@@ -287,42 +287,48 @@ if (host) {
   }
 
   function computeNutrients(ph, humus) {
-    const humusBonus = (humus - 2) * 2.2;
+    const humusBonus = (humus - 2) * 1.8;
 
     // Azote (N): microbial activity optimal 6.0-7.5, boosted slightly by humus
     let n = 94;
-    if (ph < 6.0) n -= (6.0 - ph) * 30;
+    if (ph < 6.0) n -= (6.0 - ph) * 32;
     else if (ph > 7.5) n -= (ph - 7.5) * 24;
-    n = Math.round(clamp(n + humusBonus * 0.6, 22, 100));
+    n = Math.round(clamp(n + humusBonus * 0.6, 20, 100));
 
-    // Phosphore (P): sweet spot 6.2-7.2, sharp drop below 5.6 (Al/Fe fixation), drop above 7.5 (Ca fixation)
+    // Phosphore (P): sweet spot 6.2-7.2, strong Al³⁺/Fe³⁺ fixation below 5.6, Ca²⁺ precipitation above 7.4
     let p = 96;
     if (ph < 6.2) {
       const below62 = 6.2 - ph;
-      const sharp = ph < 5.6 ? (5.6 - ph) * 36 : 0;
-      p -= below62 * 24 + sharp;
+      const sharp = ph < 5.6 ? (5.6 - ph) * 58 : 0;
+      p -= below62 * 30 + sharp;
     } else if (ph > 7.2) {
-      p -= (ph - 7.2) * 44;
+      p -= (ph - 7.2) * 46;
     }
-    p = Math.round(clamp(p + humusBonus * 0.4, 14, 100));
+    p = Math.round(clamp(p + humusBonus * 0.35, 12, 100));
 
-    // Potassium (K): high 6.0-7.8, declines in strongly acid soil, helped by CAH humus retention
+    // Potassium (K): high 6.0-7.8, declines in strongly acid soil (H⁺/Al³⁺ competition), helped by CAH humus retention
     let k = 90;
-    if (ph < 6.0) k -= (6.0 - ph) * 32;
+    if (ph < 6.0) k -= (6.0 - ph) * 34;
     else if (ph > 8.0) k -= (ph - 8.0) * 18;
-    k = Math.round(clamp(k + (humus - 3) * 2.5, 28, 100));
+    k = Math.round(clamp(k + (humus - 3) * 2.2, 24, 100));
 
-    // Fer (Fe): high in acid/neutral soil, drops sharply above pH 7.6 -> chlorosis; humus chelates Fe
+    // Fer (Fe): high in acid/neutral soil, drops sharply above pH 7.5-7.6 -> chlorosis; humus chelates Fe modestly
     let fe = 92;
     if (ph > 7.0) {
-      const mild = Math.min(0.6, ph - 7.0) * 24;
-      const sharp = ph > 7.6 ? (ph - 7.6) * 110 : 0;
+      const mild = Math.min(0.6, ph - 7.0) * 34;
+      const sharp = ph > 7.6 ? (ph - 7.6) * 115 : 0;
       fe -= mild + sharp;
     }
-    const chelation = humus >= 5 ? (humus - 4) * 3.8 : 0;
-    fe = Math.round(clamp(fe + chelation, 12, 100));
+    const chelation = humus >= 4 ? (humus - 3.5) * 3.0 : 0;
+    fe = Math.round(clamp(fe + chelation, 10, 100));
 
     return { n, p, k, fe };
+  }
+
+  function computeEffectiveCec(ph, humus) {
+    // La CEC de l'humus est pH-dépendante : en sol acide (< 6,0), les groupements -COOH/-OH se protonent et H⁺/Al³⁺ occupent le CAH.
+    const phFactor = ph < 6.0 ? clamp(0.62 + (ph - 4.5) * 0.253, 0.62, 1.0) : 1.0;
+    return Math.round(clamp((18 + humus * 11) * phFactor, 18, 100));
   }
 
   function statusClass(val) {
@@ -342,7 +348,7 @@ if (host) {
       return {
         label: "Sol très acide",
         cls: "is-warn",
-        note: "Sous pH 5,6, le phosphore (P) se bloque sur le fer et l'aluminium, et la vie bactérienne ralentit. Apportez du compost mûr et un léger amendement calcaire doux (lithothamne / dolomie).",
+        note: "Sous pH 5,6, les ions H⁺ et Al³⁺ saturent le CAH (la CEC effective de l'humus baisse), le phosphore (P) se bloque sur le fer et l'aluminium, et la vie bactérienne ralentit. Apportez du compost mûr et un amendement calcaire terrestre doux (calcaire broyé CaCO₃ ou dolomie si carence en Mg).",
       };
     }
     if (ph < 6.2) {
@@ -369,19 +375,22 @@ if (host) {
     return {
       label: "Calcaire alcalin · Risque chlorose",
       cls: "is-warn",
-      note: "Au-dessus de pH 7,6, le fer (Fe) précipite sous forme insoluble : les jeunes feuilles jaunissent entre les nervures (chlorose ferrique). N'apportez jamais de chaux ni de cendre ; enrichissez en humus tampon (compost de feuilles, BRF) !",
+      note: "Au-dessus de pH 7,6, le fer (Fe) précipite sous forme insoluble : les jeunes feuilles jaunissent entre les nervures (chlorose ferrique). N'apportez jamais de chaux ni de cendre ; en sol très calcaire tamponné par CaCO₃, on ne fait pas chuter le pH durablement — on enrichit en humus chélateur (compost de feuilles, BRF) et on choisit des variétés ou porte-greffes tolérants !",
     };
   }
 
-  function checkMissions() {
+  function checkMissions(nuts) {
     let newlyCompleted = false;
     if (state.lastShower === "trapped") {
       state.missions.trapNitrates = true;
     }
-    if (state.ph < 7.3 && state.humus >= 5) {
+    // Mission 2 : agir sur un sol calcaire (pH >= 7,5) par la chélation humique (>= 6 % d'humus) ou lever une chlorose ferrique (Fe >= 60 % à pH <= 7,5 après départ à 7,9)
+    if (state.ph >= 7.5 && state.humus >= 6 && nuts.fe >= 48) {
+      state.missions.unlockIron = true;
+    } else if (state.ph > 7.2 && state.ph <= 7.5 && state.humus >= 5 && nuts.fe >= 68) {
       state.missions.unlockIron = true;
     }
-    if (state.humus >= 5 && state.ph >= 6.2 && state.ph <= 7.2) {
+    if (state.humus >= 5 && state.ph >= 6.2 && state.ph <= 7.2 && nuts.p >= 72 && nuts.fe >= 72) {
       state.missions.fertilePantry = true;
     }
 
@@ -643,10 +652,10 @@ if (host) {
   }
 
   function update() {
-    const { count } = checkMissions();
     const nuts = computeNutrients(state.ph, state.humus);
+    const { count } = checkMissions(nuts);
     const diag = phDiagnosis(state.ph);
-    const cecScore = Math.round(clamp(18 + state.humus * 11, 20, 100));
+    const cecScore = computeEffectiveCec(state.ph, state.humus);
 
     // Header badge
     const badge = host.querySelector("[data-cah-badge]");
@@ -699,16 +708,22 @@ if (host) {
       })
       .join("");
 
-    // pH specific warning (especially Iron chlorosis > 7.6 or Phosphorus lock < 5.6)
+    // pH specific warning synced directly with actual nutrient gauges (nuts.fe, nuts.p)
     const alertBox = host.querySelector("[data-cah-ph-alert]");
-    if (state.ph > 7.6) {
-      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Alerte chlorose ferrique (pH &gt; 7,6) :</strong> le fer (Fe) précipite et devient inaccessible aux racines. Montez l'humus tampon (≥ 5 %) et ramenez le pH vers 6,2–7,0 (toléré jusqu'à 7,2).</div>`;
-    } else if (state.ph < 5.6) {
-      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Blocage du phosphore (pH &lt; 5,6) :</strong> en sol trop acide, le phosphore (P) est piégé et les jeunes plants stagnent.</div>`;
-    } else if (state.ph >= 6.2 && state.ph <= 7.2) {
-      alertBox.innerHTML = `<div class="cah-alert is-ok"><strong>✓ Fenêtre optimale (pH 6,2–7,0, toléré jusqu'à 7,2) :</strong> tous les éléments majeurs et le fer sont disponibles simultanément.</div>`;
+    if (nuts.fe < 48) {
+      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Alerte chlorose ferrique (Fer à ${nuts.fe} %) :</strong> au-dessus de pH 7,6, le fer (Fe) précipite et devient inaccessible. Montez l'humus chélateur (≥ 6 %) et privilégiez un pH proche de 6,2–7,2 lorsque le sol n'est pas fortement calcaire.</div>`;
+    } else if (state.ph > 7.6 && nuts.fe < 72) {
+      alertBox.innerHTML = `<div class="cah-alert is-mid"><strong>⚠ Fer freiné en sol calcaire (${nuts.fe} %) :</strong> l'humus élevé chélate partiellement le fer et limite la chlorose aiguë, mais le pH alcalin reste contraignant pour les plantes acidophiles.</div>`;
+    } else if (nuts.p < 48) {
+      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Blocage du phosphore (P à ${nuts.p} %) :</strong> ${
+        state.ph < 5.6
+          ? "en sol très acide (pH < 5,6), H⁺ et Al³⁺ saturent le CAH et piègent le phosphore."
+          : "en sol très alcalin, le calcium précipite le phosphore en phosphates peu solubles."
+      }</div>`;
+    } else if (state.ph >= 6.2 && state.ph <= 7.2 && nuts.p >= 72 && nuts.fe >= 72) {
+      alertBox.innerHTML = `<div class="cah-alert is-ok"><strong>✓ Fenêtre optimale (pH 6,2–7,2) :</strong> tous les éléments majeurs et le fer sont disponibles simultanément.</div>`;
     } else {
-      alertBox.innerHTML = `<div class="cah-alert is-mid"><strong>Zone intermédiaire :</strong> la disponibilité reste correcte, mais se rapprocher de 6,2–7,0 (toléré jusqu'à 7,2) sécurise le fer et le phosphore.</div>`;
+      alertBox.innerHTML = `<div class="cah-alert is-mid"><strong>Zone intermédiaire :</strong> la disponibilité reste correcte, mais se rapprocher de pH 6,2–7,2 avec un bon taux d'humus sécurise le fer, le phosphore et la CEC.</div>`;
     }
 
     // Missions list
@@ -721,13 +736,13 @@ if (host) {
       },
       {
         done: state.missions.unlockIron,
-        title: "2. Débloquer le fer d'un sol calcaire",
-        hint: "Ramenez le pH sous 7,3 avec au moins 5 % d'humus tampon.",
+        title: "2. Limiter la chlorose en sol calcaire (pH ≥ 7,5)",
+        hint: "En sol calcaire (pH ≥ 7,5), montez l'humus chélateur à ≥ 6 % pour remonter le Fer ≥ 48 % (ou ramenez vers pH 7,3–7,5 avec ≥ 5 % d'humus).",
       },
       {
         done: state.missions.fertilePantry,
         title: "3. Construire un garde-manger fertile",
-        hint: "Atteignez ≥ 5 % d'humus et un pH dans la zone idéale (6,2–7,0, toléré jusqu'à 7,2).",
+        hint: "Atteignez ≥ 5 % d'humus et un pH dans la zone idéale (6,2–7,2) avec P et Fe optimaux (≥ 72 %).",
       },
     ];
     host.querySelector("[data-cah-missions]").innerHTML = missionDefs
@@ -747,14 +762,26 @@ if (host) {
     // KPIs
     host.querySelector("[data-cah-kpis]").innerHTML = `
       <div class="calc-kpi">
-        <span class="calc-kpi-label">Capacité du garde-manger (CEC)</span>
+        <span class="calc-kpi-label">Capacité du garde-manger (CEC effective)</span>
         <strong class="calc-kpi-val">${cecScore} / 100</strong>
-        <small>${state.humus >= 5 ? "CAH riche : retient fortement Ca²⁺, K⁺, Mg²⁺, NH₄⁺" : "Humus modéré : augmentez le compost mûr"}</small>
+        <small>${
+          state.ph < 5.8
+            ? "Sol acide : H⁺ et Al³⁺ réduisent la CEC variable de l'humus"
+            : state.humus >= 5
+            ? "CAH riche : retient fortement Ca²⁺, K⁺, Mg²⁺, NH₄⁺"
+            : "Humus modéré : augmentez le compost mûr"
+        }</small>
       </div>
       <div class="calc-kpi">
         <span class="calc-kpi-label">Disponibilité du Fer (Fe)</span>
         <strong class="calc-kpi-val ${nuts.fe < 48 ? "is-danger" : ""}">${nuts.fe} %</strong>
-        <small>${state.ph > 7.6 ? "Risque de chlorose sur jeunes feuilles" : "Assimilation fluide par les racines"}</small>
+        <small>${
+          nuts.fe < 48
+            ? "Risque élevé de chlorose sur jeunes feuilles"
+            : nuts.fe < 72
+            ? "Disponibilité freinée par le pH alcalin"
+            : "Assimilation fluide par les racines"
+        }</small>
       </div>
       <div class="calc-kpi">
         <span class="calc-kpi-label">Nitrates (NO₃⁻) sous pluie</span>
@@ -767,7 +794,7 @@ if (host) {
     const resEl = host.querySelector("[data-cah-result]");
     if (done && count === 3) {
       resEl.className = "lab-result cah-lab-result";
-      resEl.innerHTML = `<strong>✓ Bravo ! Les 3 missions du laboratoire CAH &amp; pH sont réussies.</strong> Vous maîtrisez le rôle du CAH (piège à cations Ca²⁺, K⁺, Mg²⁺, NH₄⁺), la protection hivernale contre le lessivage de NO₃⁻ et la fenêtre de pH 6,2–7,2.`;
+      resEl.innerHTML = `<strong>✓ Bravo ! Les 3 missions du laboratoire CAH &amp; pH sont réussies.</strong> Vous maîtrisez le rôle du CAH (piège à cations Ca²⁺, K⁺, Mg²⁺, NH₄⁺), la protection hivernale contre le lessivage de NO₃⁻, la chélation humique en sol calcaire et la fenêtre de pH 6,2–7,2.`;
     } else if (state.lastShower === "leached") {
       resEl.className = "lab-result cah-lab-result is-warn";
       resEl.innerHTML = `<strong>Observation de l'averse :</strong> sur sol nu, les anions <strong>NO₃⁻</strong> (chargés négativement comme le CAH) sont repoussés et lessivés vers la nappe phréatique ! Activez le couvert d'engrais vert et relancez l'averse pour voir les racines les piéger.`;

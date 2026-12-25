@@ -68,10 +68,10 @@ const CASES = [
       "Votre parcelle est acide (pH = 5,6) et vous aviez semé de la moutarde blanche cet hiver avant vos choux pommés.",
     options: [
       {
-        label: "Hernie du chou : j'arrache les pieds atteints (hors compost !), j'observe 5–6 ans sans aucune Brassicacée ni moutarde (4 ans en préventif sain) et je remonte doucement le pH vers 6,8–7,0",
+        label: "Hernie du chou : j'arrache les pieds atteints (hors compost !), j'observe 7–10 ans sans aucune Brassicacée (ni moutarde ni adventices Brassicacées ; 4 ans en sol sain) et je remonte le pH vers 7,2–7,4",
         ok: true,
         feedback:
-          "Réponse exemplaire ! La moutarde fait partie des Brassicacées et multiplie les spores en sol acide ; pH neutre + drainage + longue rotation sont les seules parades.",
+          "Réponse exemplaire ! La moutarde fait partie des Brassicacées et multiplie les spores de Plasmodiophora brassicae en sol acide : en parcelle contaminée, seuls pH 7,2–7,4 + drainage + rotation de 7–10 ans sans hôte bloquent la maladie.",
       },
       {
         label: "Je mets les racines bosselées dans mon compost froid et je replante des choux au même endroit à l'automne",

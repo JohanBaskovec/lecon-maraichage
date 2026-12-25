@@ -55,7 +55,7 @@ kind = "order"
 prompt = "Remettez dans l'ordre le cycle de vie et d'entretien d'une canne de framboisier non remontant :"
 steps = [
   "Au printemps de l'année 1, une jeune canne verte vigoureuse (drageon) sort du sol sans encore porter de fruits",
-  "En hiver, cette canne se lignifie (devient boisée) et reste intacte avec ses bourgeons dormants",
+  "En fin d'été et à l'automne, cette canne s'aoûte (se lignifie en bois) puis passe l'hiver avec ses bourgeons dormants",
   "En juin–juillet de l'année 2, elle fleurit abondamment et donne une grosse récolte de framboises",
   "Après la récolte ou l'hiver suivant, on coupe au ras du sol cette vieille canne sèche qui ne produira plus"
 ]

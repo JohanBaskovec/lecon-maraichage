@@ -35,6 +35,7 @@ La taille des framboisiers intimide souvent les débutants, alors que sa biologi
 
 - **Framboisiers non remontants** : ils fructifient une seule fois en juin–juillet sur les **cannes de l'année précédente** (bois brun). Après la récolte (ou en hiver), on coupe simplement au ras du sol toutes les vieilles cannes sèches qui ont donné, et on conserve les jeunes cannes vertes de l'année pour l'été suivant.
 - **Framboisiers remontants** : les jeunes cannes de l'année donnent une première récolte à leur sommet en **août–octobre**, puis fructifient plus bas en **juin** l'année d'après ! En hiver, raccourcissez simplement la pointe sèche du haut (qui a déjà donné en automne) et supprimez au ras du sol les vieilles cannes grises de 2 ans.
+- **Groseilliers et cassissiers** : ces arbustes en touffe se taillent chaque hiver (hors gel) en **gobelet aéré** en supprimant à la base le tiers des rameaux les plus âgés et sombres (> 3–4 ans) afin de renouveler en permanence du jeune bois productif (le cassis fructifie surtout sur le bois de 1 an, le groseillier sur le bois de 2–3 ans).
 
 {{figure:fruits-rouges-palissage-taille.webp|Planche 2 — Conduite des petits fruits sur leur bande vivace : framboisiers palissés entre deux fils tendus sur piquets de châtaignier, groseilliers rouges et cassis taillés en gobelet aéré au-dessus d'un paillage forestier de BRF et de feuilles mortes.|Illustration botanique aquarelle de framboisiers palissés entre fils tendus et de groseilliers rouges paillés au BRF}}
 

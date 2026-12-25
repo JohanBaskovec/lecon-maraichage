@@ -33,12 +33,12 @@ if (host) {
       tierKey = "tracteur";
       tierName = "Palier 4 — Tracteur maraîcher en voies fixes (CTF)";
       capex = s.focus === "budget" ? 26000 : 48000;
-      annualMaint = s.focus === "budget" ? 2600 : 4100;
+      annualMaint = s.focus === "budget" ? 3100 : 5100; // carburant, assurance, révisions, pneus
       soilScore = s.slope === "pente" ? 74 : 80;
-      soilLabel = "Bon si voies fixes strictes + pneus basse pression (< 1 bar) et zéro passage humide";
+      soilLabel = "Bon si voies fixes strictes + pneus radiaux à pression adaptée (0,8–1 bar arrière en champ ; pression renforcée à l'avant si chargeur frontal chargé) et zéro passage humide";
       hoursSaved = Math.round(420 + ha * 160);
       equipment = [
-        "Tracteur 35–50 ch à voie fixe 1,50–1,80 m + pneus larges basse pression + chargeur frontal",
+        "Tracteur 35–50 ch à voie fixe calée sur vos planches (1,20 m pour planches de 80 cm, ou 1,50–1,80 m pour planches de 1,10–1,30 m) + chargeur frontal (pneus avant gonflés selon charge)",
         "Herse rotative superficielle (3–5 cm), broyeur à fléaux et décompacteur à dents droites",
         "Partage en CUMA recommandé pour les outils ponctuels (arracheuse, dérouleuse)",
       ];
@@ -81,7 +81,7 @@ if (host) {
       autoList.push(
         s.tunnelCount >= 3
           ? `Ouvrants motorisés thermostatés sur ${s.tunnelCount} tunnels (~${ventCost} €)`
-          : `Vérins thermiques à cire 0 W sur ouvrants/châssis (~${ventCost} €)`
+          : `Vérins thermiques à cire minérale (paraffine) 0 W sur ouvrants/châssis (~${ventCost} €)`
       );
     }
     if (s.hasAutoIrrigation) {
@@ -104,8 +104,8 @@ if (host) {
 
     const costFmt = costPerHourSaved.toLocaleString("fr-FR");
     let verdict = "ok";
-    let msg = `Dimensionnement cohérent : ~${costFmt} € de coût complet par heure économisée (bien en dessous d'une heure de travail maraîcher valorisée à 20–35 €/h).`;
-    if (costPerHourSaved > 18) {
+    let msg = `Dimensionnement cohérent : ~${costFmt} € de coût complet par heure économisée (bien en dessous d'une heure de travail maraîcher valorisée à 15–30 €/h).`;
+    if (costPerHourSaved > 14) {
       verdict = "warn";
       msg = `Investissement lourd pour cette surface (${costFmt} € par heure économisée) : privilégiez la location ponctuelle, l'occasion révisée ou la mutualisation en CUMA avant d'acheter neuf.`;
     } else if (tierKey === "tracteur") {

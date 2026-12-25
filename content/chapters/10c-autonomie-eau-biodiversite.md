@@ -4,7 +4,7 @@ Ce chapitre rassemble les trois piliers d'un potager véritablement autonome et 
 
 ## 1. Récupérer l'eau de pluie : calculs réels et pièges à éviter
 
-L'eau de pluie possède trois avantages décisifs sur l'eau du réseau : elle est **gratuite**, **douce (non calcaire et sans chlore)** — contrairement à une idée reçue, les très faibles doses de chlore libre de l'eau du robinet (0,1–0,3 mg/L) n'affectent pas de façon mesurable les micro-organismes d'un sol vivant, mais l'absence de calcaire évite l'entartrage des goutteurs et l'alcalinisation des terreaux en godets, tout en restant idéale pour la lactofermentation —, et **à température ambiante** (pas de choc thermique sur les racines de tomates ou courgettes).
+L'eau de pluie possède trois avantages décisifs sur l'eau du réseau : elle est **gratuite**, **douce (non calcaire et sans chlore)** — contrairement à une idée reçue, les très faibles doses de chlore libre de l'eau du robinet (0,1–0,3 mg/L) n'affectent pas de façon mesurable les micro-organismes d'un sol vivant, mais l'absence de calcaire évite l'entartrage des goutteurs et l'alcalinisation des terreaux en godets *(attention : non potable en raison des retombées de toiture et déjections d'oiseaux, l'eau de pluie reste strictement réservée à l'arrosage — n'en utilisez jamais en lactofermentation !)* —, et **à température ambiante** (pas de choc thermique sur les racines de tomates ou courgettes).
 
 {{schema:cuve-pluie}}
 
@@ -26,7 +26,7 @@ Or, quatre planches permanentes de 4 m × 0,8 m (**12,8 m² cultivés**) bien pa
 4. **Vidange ou mise hors gel en hiver** : l'eau qui gèle dans un robinet ou une cuve pleine fend le plastique et les vannes.
 
 :::retenir La meilleure cuve du jardin reste votre sol vivant
-Avant même d'acheter une seconde cuve de 1 000 L, n'oubliez pas que **chaque point de matière organique supplémentaire dans les 20 à 30 premiers centimètres de terre augmente la réserve utile de plusieurs litres par m² (environ 4 à 10 L/m², soit 40 à 100 m³/ha)** ! Sol humifère + paillis 10 cm + cuve de toiture forment un trio imbattable.
+Avant même d'acheter une seconde cuve de 1 000 L, n'oubliez pas que **chaque point de matière organique supplémentaire dans les 20 à 30 premiers centimètres de terre augmente la réserve utile de 2 à 5 L/m² (soit 20 à 50 m³/ha selon la texture, méta-analyse Minasny & McBratney, 2018)** ! Sol humifère + paillis 10 cm + cuve de toiture forment un trio imbattable.
 :::
 
 ## 2. Biodiversité fonctionnelle : construire le « gîte et le couvert »

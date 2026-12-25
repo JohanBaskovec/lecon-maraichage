@@ -20,7 +20,7 @@ Lors de la construction d'une maison, les engins décapent souvent la couche hum
 - **Semestre 2 (Printemps–été An 1) — Des cultures pionnières tolérantes** :
   - Évitez carottes et panais en année 1 (ils fourcheraient sur les cailloux !). Plantez des **pionnières vigoureuses** qui s'accommodent d'un sol en construction : **pommes de terre sous paillis épais**, **courgettes et courges** (dans un poquet généreux de compost), **haricots verts, pois, fèves** (qui percent et enrichissent en azote), et **tomates** bien paillées.
 - **Semestre 3 (Automne–hiver An 2) — L'année des engrais verts biomax** :
-  - La biologie s'est réveillée : semez un mélange **seigle + vesce** (ou avoine + phacélie + radis) pour injecter des kilomètres de radicelles dans l'horizon 0–30 cm, suivi de 3 cm de compost.
+  - La biologie s'est réveillée : semez un mélange **seigle + vesce** (ou avoine + phacélie + radis) pour injecter des kilomètres de radicelles dans l'horizon 0–30 cm, suivi de **1 à 2 cm de compost mûr** (puis un simple entretien de **0,5 à 1 cm/an** dès l'année 3).
 - **Semestre 4 (Printemps–été An 2) — Le sol est transformé** :
   - L'horizon de surface a foncé, s'effrite en grumeaux, absorbe les orages sans flaques et accueille désormais sans difficulté vos carottes, poireaux et salades !
 
@@ -44,7 +44,7 @@ En Bretagne granitique, Massif central, Landes sableuses ou Vosges, un sol acide
 
 - **La correction raisonnée sur 2–3 ans** :
   - Jamais de chaux vive (qui brûle l'humus et tue la vie microbienne !).
-  - Apportez en automne un **amendement calcaire doux** (**carbonate de calcium fin**, CaCO₃) ou **calco-magnésien** (**dolomie broyée**, **lithothamne** — algue calcaire fossile), à petite dose fractionnée (**100 à 200 g/m² par an maximum** — jamais plus de +0,5 unité de pH par an !), toujours associé à du compost mûr.
+  - Apportez en automne un **amendement calcaire doux terrestre** (**carbonate de calcium / craie broyée**, `CaCO₃`) ou **calco-magnésien** (**dolomie broyée**, `CaMg(CO₃)₂`) — en évitant le **lithothamne** (maërl), algue marine calcaire protégée dont l'extraction est aujourd'hui strictement restreinte/interdite en France —, à petite dose fractionnée (**100 à 200 g/m² par an maximum**, jamais plus de +0,5 unité de pH par an !), toujours associé à du compost mûr.
   - La **cendre de bois non traité** (riche en calcium et potasse) aide légèrement en sol acide, mais à dose homéopathique (**50 à 80 g/m²/an**, soit une fine poignée par m² — au-delà, elle croûte le sol et bloque les oligo-éléments).
   - **Cultures championnes en sol acide (pH 5,5–6,0)** : pommes de terre (gale commune fortement réduite sous pH 5,5), fraisiers, framboisiers, rhubarbe, oseille, patates douces, haricots, courges — et, pour les **sols très acides (pH 4,5–5,2)**, les **myrtilles** (évitez en revanche les Brassicacées comme les choux et les radis en sol acide, où la hernie du chou prospère, ainsi que les carottes, qui peinent nettement sous pH 5,8).
 

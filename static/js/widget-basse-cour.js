@@ -21,9 +21,15 @@ if (host) {
     const manureKgYear = Math.round(s.hens * 38 + s.ducks * 42 + s.rabbits * 45);
     const grainCostYear = Math.round(s.hens * 52 + s.ducks * 58 + s.rabbits * 32);
     const minYardM2 = s.hens * 15 + s.ducks * 35 + s.rabbits * 6;
-    const dailyMin = totalAnimals === 0
-      ? 0
-      : Math.round(8 + (totalBirds > 0 ? 7 : 0) + (s.ducks > 0 ? 8 : 0) + (s.rabbits > 0 ? 10 : 0));
+    const dailyMin =
+      totalAnimals === 0
+        ? 0
+        : Math.round(
+            6 +
+              (s.hens > 0 ? 5 + s.hens * 0.7 : 0) +
+              (s.ducks > 0 ? 8 + s.ducks * 1.2 : 0) +
+              (s.rabbits > 0 ? 7 + s.rabbits * 1.5 : 0)
+          );
 
     const alerts = [];
     let verdict = "ok";
@@ -52,8 +58,14 @@ if (host) {
       verdict = "warn";
       alerts.push("Astreinte 365 j/an : identifiez un voisin ou proche fiable avant l'arrivée des animaux pour l'eau, la nourriture et la fermeture nocturne.");
     }
+    if (s.hens > 0) {
+      alerts.push("Poules : mettez toujours à disposition eau fraîche, grit siliceux (pour le gésier) et coquilles broyées (calcium de ponte).");
+    }
     if (s.ducks > 0) {
-      alerts.push("Canards coureurs : prévoyez un bassin profond de 15–20 cm renouvelé chaque jour sur caillebotis drainant.");
+      alerts.push("Canards coureurs : prévoyez un bassin profond de 15–20 cm renouvelé chaque jour sur caillebotis (jamais de mare naturelle à amphibiens !) et un sex-ratio de 1 mâle pour 3 à 5 femelles (ou que des femelles).");
+    }
+    if (s.rabbits > 0) {
+      alerts.push("Lapins : foin sec à volonté et INTERDICTION absolue de tontes de pelouse (fermentation rapide mortelle) ; distinguez crottes sèches pures (directes en surface) et litière urinée (à composter).");
     }
 
     return { totalBirds, totalAnimals, eggsYear, manureKgYear, grainCostYear, minYardM2, dailyMin, alerts, verdict };
@@ -65,9 +77,9 @@ if (host) {
     const manureNote = r.totalAnimals === 0
       ? "Aucun animal sélectionné"
       : r.totalBirds === 0
-        ? "Fumier de lapin froid, utilisable directement en surface"
+        ? "Crottes sèches de lapin utilisables en surface (litière urinée à composter)"
         : state.rabbits > 0
-          ? "Fientes à composter 6 mois (fumier de lapin froid utilisable direct)"
+          ? "Fientes & litière urinée à composter 6 mois (crottes sèches de lapin directes)"
           : "Fientes à composter 6 mois avec paille/feuilles";
     const vHens = host.querySelector("[data-v-hens]");
     if (vHens) vHens.textContent = `${state.hens}`;

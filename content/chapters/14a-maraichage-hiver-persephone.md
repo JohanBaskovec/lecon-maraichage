@@ -18,14 +18,14 @@ Comment un chou kale, une mâche ou un panais survivent-ils à **−12 °C ou �
 
 ### L'antigel cellulaire naturel (cryoprotection)
 À l'approche des premières nuits fraîches de l'automne (< 5 °C), les plantes rustiques déclenchent une cascade biochimique spectaculaire :
-1. Elles hydrolysent leurs réserves d'**amidon** en **sucres solubles** (saccharose, glucose, fructose, fructanes) et accumulent des acides aminés protecteurs (proline).
+1. Elles convertissent leurs réserves glucidiques en **sucres solubles** (saccharose, glucose, fructose) — par **hydrolyse de l'amidon** (panais, carotte, choux) ou par **dépolymérisation des fructanes déjà stockés** (poireau, chicorée, oignon, topinambour) — et accumulent des acides aminés protecteurs (proline).
 2. Cette concentration en sucres abaisse le point de congélation de la sève vacuolaire (comme du sel sur une route, mais en version gastronomique !) et stabilise les membranes cellulaires.
 3. Si la température descend tout de même sous −3 °C, la plante laisse l'eau geler **dans les espaces intercellulaires** (entre les cellules, pas à l'intérieur), ce qui protège le cytoplasme vivant.
 
 **Résultat culinaire exceptionnel :** après deux ou trois vraies gelées blanches, la teneur en sucres solubles des **panais, carottes, poireaux, épinards, mâches et choux de Bruxelles** bondit de **+30 à +60 %** ! C'est le meilleur moment de l'année pour les goûter.
 
 ### Gel blanc radiatif vs gel noir advectif
-- **Gel blanc (radiatif)** : nuit calme, ciel parfaitement dégagé, air humide → le sol perd sa chaleur par rayonnement infrarouge vers le ciel et une fine gelée blanche recouvre les feuilles. Un simple **voile P17 ou un châssis** bloque le rayonnement et fait gagner +2 à +4 °C immédiatement.
+- **Gel blanc (radiatif)** : nuit calme, ciel parfaitement dégagé, air humide → le sol perd sa chaleur par rayonnement infrarouge vers le ciel et une fine gelée blanche recouvre les feuilles. Un **voile P17** (+1 à +2 °C en simple, +2 à +3 °C doublé) ou un **châssis vitré** (+2 à +3 °C la nuit) freine les pertes radiatives et protège les feuilles sensibles.
 - **Gel noir (advectif)** : vent sec et glacial venu du nord-est (type Moscou-Paris) avec des températures négatives jour et nuit. Le vent arrache l'eau des feuilles alors que le sol gelé empêche les racines de boire : c'est la **sécheresse hivernale**. Seule une **double protection coupe-vent** (tunnel + P30 ou haie brise-vent + cloche) sauve les cultures tendres.
 
 ## 3. La règle d'or absolue : ne JAMAIS toucher un feuillage gelé !

@@ -51,7 +51,7 @@ const CASES = [
         label: "Installer un premier bac de décantation (pour récupérer la terre vers le compost), suivi d'un petit bassin de graviers planté de roseaux et d'iris des marais",
         ok: true,
         feedback:
-          "Boucle vertueuse parfaite ! La décantation évite le colmatage des graviers, et la phytoépuration rend une eau claire prête pour le verger ou la mare.",
+          "Boucle vertueuse parfaite ! La décantation évite le colmatage des graviers, et la phytoépuration (en bassin rigide ou bâche EPDM ≥ 1 mm anti-rhizomes) rend une eau claire pour arroser une noue fruitière ou une haie (jamais une mare écologique à cause de l'eutrophisation).",
       },
       {
         label: "Verser directement la terre et l'eau boueuse sur les graviers sans bac de décantation et ajouter de l'eau de Javel pour « désinfecter »",

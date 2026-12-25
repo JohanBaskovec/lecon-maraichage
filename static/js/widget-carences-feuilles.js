@@ -272,7 +272,7 @@ if (host) {
       step2Options: [
         {
           id: "compost-ortie",
-          label: "Apporter du compost mûr, un extrait d'ortie dilué (1/10) ou intégrer des légumineuses en rotation",
+          label: "Apporter du compost mûr (ou un engrais organique azoté / un léger coup de pouce d'extrait d'ortie dilué à 1/10) et intégrer des légumineuses en rotation",
           ok: true,
         },
         {
@@ -289,7 +289,7 @@ if (host) {
         },
       ],
       explanation:
-        "L'azote (N) est un élément mobile : quand le sol en manque, la plante démonte la chlorophylle de ses vieilles feuilles du bas pour sauver ses jeunes pousses. Compost mûr, extrait d'ortie dilué (coup de pouce rapide) et engrais verts légumineuses (fixation du N₂ atmosphérique) restaurent durablement le stock.",
+        "L'azote (N) est un élément mobile : quand le sol en manque, la plante démonte la chlorophylle de ses vieilles feuilles du bas pour sauver ses jeunes pousses. Compost mûr, engrais organique azoté (corne, guano) ou léger coup de pouce d'ortie diluée et engrais verts légumineuses (fixation du N₂ atmosphérique) restaurent durablement le stock.",
     },
     {
       id: "fer",
@@ -344,7 +344,7 @@ if (host) {
         },
       ],
       explanation:
-        "Le fer (Fe) est un élément immobile : la plante ne peut pas le transférer des vieilles feuilles vers les jeunes pousses. Au-dessus de pH 7,8, le fer précipite en oxydes insolubles. L'humus (compost de feuilles, BRF) forme des chélates naturels qui rendent le fer de nouveau assimilable — sans jamais chauler !",
+        "Le fer (Fe) est un élément immobile : la plante ne peut pas le transférer des vieilles feuilles vers les jeunes pousses. Dès pH 7,6–7,8, le fer précipite en oxydes insolubles. L'humus (compost de feuilles, BRF) forme des chélates naturels qui rendent le fer de nouveau assimilable — sans jamais chauler !",
     },
     {
       id: "phosphore",
@@ -437,14 +437,14 @@ if (host) {
       step2Options: [
         {
           id: "compost-consoude",
-          label: "Apporter du compost mûr, un extrait de consoude (ou une pincée de cendre tamisée en sol non calcaire)",
+          label: "Apporter du compost mûr, un paillis de feuilles de consoude ou du Patentkali (ou une pincée de cendre tamisée en sol non calcaire)",
           ok: true,
         },
         {
           id: "ortie-pur",
-          label: "Apporter de fortes doses d'azote (extrait d'ortie concentré)",
+          label: "Apporter de fortes doses d'azote rapide (sang séché ou farine de plumes en excès)",
           ok: false,
-          hint: "L'excès d'azote fait pousser des feuilles tendres sensibles aux maladies et retarde encore la floraison et la qualité des fruits.",
+          hint: "L'excès d'azote fait pousser des feuilles tendres sensibles aux maladies et déséquilibre encore davantage la floraison et la qualité des fruits.",
         },
         {
           id: "effeuiller-haut",
@@ -454,7 +454,7 @@ if (host) {
         },
       ],
       explanation:
-        "Le potassium (K⁺) est l'élément de la fleur, du fruit, de la régulation hydrique (stomates) et des sucres. Étant mobile, sa carence commence en bordure des vieilles feuilles (aspect brûlé). Le compost mûr, la consoude (très riche en K) et un soupçon de cendre tamisée (uniquement en sol acide ou neutre, jamais calcaire !) corrigent la situation.",
+        "Le potassium (K⁺) est l'élément de la fleur, du fruit, de la régulation hydrique (stomates) et des sucres. Étant mobile, sa carence commence en bordure des vieilles feuilles (aspect brûlé). Le compost mûr, un paillis de feuilles de consoude (riches en K), le Patentkali (en sol calcaire) ou un soupçon de cendre tamisée (uniquement en sol acide ou neutre, jamais calcaire !) corrigent la situation.",
     },
     {
       id: "calcium",

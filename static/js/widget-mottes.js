@@ -4,11 +4,12 @@ function mountMottesLab() {
   const host = document.querySelector('[data-widget="simulateur-mottes"]');
   if (!host) return;
 
-  let fiberPct = 60;
-  let compostPct = 30;
-  let clayPct = 10;
-  let waterDrops = 4; // 0 (sec) .. 10 (soupe) ; idéal 3..5 gouttes au poing
-  let hotbedDay = 10; // jours après montage couche chaude (1..35)
+  // État initial volontairement déséquilibré (trop de compost/EC, trop humide, en plein « coup de feu » J+4) pour éviter l'auto-validation au chargement
+  let fiberPct = 35;
+  let compostPct = 50;
+  let clayPct = 15;
+  let waterDrops = 7; // 0 (sec) .. 9 (soupe) ; idéal 3..5 gouttes au poing
+  let hotbedDay = 4; // jours après montage couche chaude (1..35)
   let done = isExerciseCompletedLocal("simulateur-mottes");
 
   function evalHotbedTemp(day) {
@@ -20,7 +21,7 @@ function mountMottesLab() {
     return Math.max(15, Math.round(24 - (day - 10) * 0.33));
   }
 
-  function evaluate() {
+  function evaluate(fromInteraction = false) {
     const sum = fiberPct + compostPct + clayPct;
     const normClay = sum > 0 ? Math.round((clayPct / sum) * 100) : 0;
     const normCompost = sum > 0 ? Math.round((compostPct / sum) * 100) : 0;
@@ -39,13 +40,13 @@ function mountMottesLab() {
     } else if (normCompost < 20) {
       mixMsg = "Trop pauvre en compost mûr : les jeunes plants manqueront vite d'azote et de vie microbienne.";
     } else if (normCompost > 40) {
-      mixMsg = "Trop de compost (> 40 %) : excès de sels minéraux pouvant brûler les racines tendres des semis fins.";
+      mixMsg = "Trop de compost (> 40 %) : conductivité (EC) trop élevée (> 1,5 mS/cm), les sels minéraux peuvent brûler les racines tendres des semis fins.";
     } else if (normFiber < 45) {
       mixMsg = "Pas assez de fibres (< 45 %) : la motte manque d'aération et risque de se compacter.";
     } else if (normFiber > 70) {
       mixMsg = "Trop de fibres (> 70 %) : le substrat sèche trop vite et manque de réserve nutritive ou de cohésion.";
     } else {
-      mixMsg = "Équilibre sans tourbe optimal (≈ 60 % fibre / 30 % compost tamisé / 10 % terre fine) : aéré, nutritif et cohésif !";
+      mixMsg = "Équilibre sans tourbe optimal (≈ 60 % fibre / 30 % compost tamisé / 10 % terre fine) : aéré, nutritif (EC douce) et cohésif !";
     }
 
     let waterMsg;
@@ -69,7 +70,7 @@ function mountMottesLab() {
     }
 
     const allGood = mixOk && waterOk && hotbedOk;
-    if (allGood && !done) {
+    if (fromInteraction && allGood && !done) {
       done = true;
       recordExerciseComplete("simulateur-mottes", { normFiber, normCompost, normClay, waterDrops, hotbedDay });
     }
@@ -77,8 +78,8 @@ function mountMottesLab() {
     return { normFiber, normCompost, normClay, tempSoil, mixOk, waterOk, hotbedOk, allGood, mixMsg, waterMsg, hotbedMsg };
   }
 
-  function update() {
-    const r = evaluate();
+  function update(fromInteraction = false) {
+    const r = evaluate(fromInteraction);
     const blockStateClass = r.mixOk && r.waterOk ? "is-ok" : "is-warn";
 
     const badge = host.querySelector("[data-badge]");
@@ -157,27 +158,27 @@ function mountMottesLab() {
       <div data-output style="margin-top:0.85rem"></div>
     `;
 
-    update();
+    update(false);
 
     host.querySelector("#mot-fiber")?.addEventListener("input", (e) => {
       fiberPct = Number(e.target.value);
-      update();
+      update(true);
     });
     host.querySelector("#mot-compost")?.addEventListener("input", (e) => {
       compostPct = Number(e.target.value);
-      update();
+      update(true);
     });
     host.querySelector("#mot-clay")?.addEventListener("input", (e) => {
       clayPct = Number(e.target.value);
-      update();
+      update(true);
     });
     host.querySelector("#mot-water")?.addEventListener("input", (e) => {
       waterDrops = Number(e.target.value);
-      update();
+      update(true);
     });
     host.querySelector("#mot-day")?.addEventListener("input", (e) => {
       hotbedDay = Number(e.target.value);
-      update();
+      update(true);
     });
   }
 

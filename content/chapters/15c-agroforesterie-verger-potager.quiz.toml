@@ -48,12 +48,12 @@ kind = "choice"
 prompt = "À quel moment doit-on faucher les tiges sèches de la bande fleurie vivace pour préserver le maximum d'insectes auxiliaires ?"
 options = [
   "Dès la mi-octobre après les premières gelées, afin d'éliminer les foyers hivernaux de champignons.",
-  "En fin d'hiver vers la mi-mars, car les tiges creuses sèches abritent les auxiliaires l'hiver.",
+  "À partir de fin mars–avril (en laissant 30–40 cm de tiges creuses debout pour les abeilles solitaires).",
   "En novembre avant les pluies, en broyant finement les tiges pour pailler les allées.",
   "Deux fois par été juste après chaque pic de floraison, pour forcer la repousse de tiges tendres."
 ]
 correct_index = 1
-explanation = "Faucher en automne détruit l'abri hivernal des auxiliaires (coccinelles adultes, chrysopes adultes, larves et cocons d'abeilles solitaires) qui protégeront vos cultures dès avril : la « propreté » automnale coûte très cher en pucerons au printemps !"
+explanation = "Faucher en automne détruit l'abri hivernal des auxiliaires (coccinelles, chrysopes, cocons d'abeilles solitaires). En attendant fin mars–avril (> 10 °C) et en laissant 30 à 40 cm de tiges creuses debout, on permet l'émergence et la nouvelle nidification des abeilles solitaires !"
 
 [[questions]]
 id = "agr-q5"
