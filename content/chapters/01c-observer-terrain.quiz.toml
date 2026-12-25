@@ -7,10 +7,10 @@ id = "terrain-q1"
 image = "course-soleil-potager.webp"
 prompt = "Combien d'heures de soleil direct par jour faut-il au minimum pour que des légumes-fruits (tomates, courgettes, haricots) produisent bien ?"
 options = [
-  "Environ 2 à 3 heures de soleil le matin",
-  "Entre 3 et 5 heures à mi-ombre légère",
-  "Au moins 6 à 8 heures de plein soleil",
-  "Exactement 4 heures à l'abri de midi"
+  "Environ 2 à 3 heures de soleil le matin, le reste à l'ombre",
+  "Entre 3 et 5 heures par jour, avec une mi-ombre l'après-midi",
+  "Au moins 6 à 8 heures de plein soleil direct chaque journée",
+  "Environ 4 heures de soleil doux en évitant les heures chaudes"
 ]
 correct_index = 2
 explanation = "Les légumes-fruits fabriquent beaucoup de sucres pour nourrir leurs fleurs et leurs fruits : ils ont besoin d'au moins 6 à 8 heures de plein soleil direct par jour. Les zones de 3 à 5 heures conviennent mieux aux légumes-feuilles."
@@ -22,9 +22,9 @@ image = "poche-gel-pente.webp"
 prompt = "Pourquoi un potager installé au fond d'un vallon gèle-t-il plus souvent au printemps qu'une parcelle située à mi-pente ?"
 options = [
   "L'air froid, plus dense, glisse le long des pentes et stagne en bas",
-  "Le vent souffle toujours beaucoup plus fort au fond d'une cuvette",
-  "Le soleil de midi ne réchauffe jamais suffisamment le bas d'un vallon",
-  "La terre y est systématiquement trop sableuse pour garder la chaleur"
+  "Les vents dominants s'engouffrent plus vite au fond d'une cuvette",
+  "Le soleil de midi réchauffe moins bien les zones en bas de pente",
+  "La terre meuble des vallons perd vite sa chaleur durant la nuit"
 ]
 correct_index = 0
 explanation = "Par nuit claire sans vent, l'air refroidi au contact du sol descend par gravité vers les points bas et forme une « poche de gel ». Une mi-pente exposée au sud ou sud-est reste naturellement plus douce."
@@ -41,7 +41,7 @@ kind = "choice"
 id = "terrain-q4"
 prompt = "Quel point de vigilance faut-il anticiper lorsqu'on cultive juste au pied d'un mur en pierre exposé plein sud ?"
 options = [
-  "Un sol constamment gorgé d'eau qui provoque l'asphyxie racinaire",
+  "Un sol souvent gorgé d'eau par ruissellement et l'asphyxie racinaire",
   "Un sol très sec par effet parapluie et des coups de chaud en été",
   "Un manque chronique de chaleur qui retarde les semis printaniers",
   "Des poches de gel printanier plus fréquentes qu'en plein champ"

@@ -7,10 +7,10 @@ id = "plan-q1"
 image = "plan-potager-strates.webp"
 prompt = "Dans un potager situé dans l'hémisphère Nord, où faut-il placer les cultures hautes (tomates tuteurées, haricots à rames) par rapport aux légumes bas (laitues, radis) ?"
 options = [
-  "Au Nord du potager, afin que leur ombre ne tombe jamais sur les légumes bas",
-  "Tout au Sud, pour protéger les laitues du vent du Nord",
-  "Uniquement au centre de chaque planche, en cercle autour des aromatiques",
-  "L'orientation n'a aucun impact tant qu'on arrose suffisamment"
+  "Au Nord du potager, pour éviter qu'elles n'ombrent les légumes bas",
+  "Au Sud du potager, pour qu'elles reçoivent les premiers rayons du soleil",
+  "Au centre de chaque planche, entourées des légumes bas et des aromatiques",
+  "Indifféremment sur la parcelle, tant que l'arrosage reste bien régulier"
 ]
 correct_index = 0
 explanation = "Dans l'hémisphère Nord, le soleil culmine au Sud : placer les plantes hautes au Nord permet à chaque strate (haute, moyenne, basse) de capter directement la lumière sans auto-ombrage."
@@ -20,10 +20,10 @@ kind = "choice"
 id = "plan-q2"
 prompt = "Pourquoi l'association radis + carotte sur une même planche fonctionne-t-elle si bien ?"
 options = [
-  "Parce que le radis fixe l'azote de l'air grâce à des nodosités",
-  "Parce que le radis lève en 4 jours, marque le rang et se récolte avant que la carotte lente ne grossisse",
-  "Parce que les racines du radis descendent à 80 cm et remontent l'eau",
-  "Parce que le radis appartient à la même famille que la carotte"
+  "Parce que le radis fixe l'azote de l'air dans le sol pour nourrir la carotte",
+  "Parce que le radis marque vite le rang et se récolte avant que la carotte grossisse",
+  "Parce que le feuillage dense du radis garde la fraîcheur jusqu'en fin d'été",
+  "Parce que le radis et la carotte sont de la même famille et s'entraident au sol"
 ]
 correct_index = 1
 explanation = "C'est une complémentarité temporelle : le radis germe vite (3–5 jours), brise la croûte de surface, signale le rang lors du sarclage, puis libère la place au bout de 25 jours quand la carotte a besoin d'espace."
@@ -41,10 +41,10 @@ kind = "choice"
 id = "plan-q4"
 prompt = "Quelle association est réellement déconseillée au potager pour des raisons sanitaires directes ?"
 options = [
-  "Tomate et basilic + œillet d'Inde",
-  "Carotte et poireau",
-  "Tomate collée à la pomme de terre",
-  "Courge coureuse et haricot à rames"
+  "Tomate, basilic et œillet d'Inde plantés ensemble en bord de planche",
+  "Carotte et poireau cultivés en rangs alternés sur la même planche",
+  "Tomate et pomme de terre plantées côte à côte sur le même carré",
+  "Courge coureuse et haricot à rames conduits ensemble sur une parcelle"
 ]
 correct_index = 2
 explanation = "Tomates et pommes de terre appartiennent toutes deux aux Solanacées et partagent le même mildiou (Phytophthora infestans) : les coller accélère la contamination croisée par temps humide."

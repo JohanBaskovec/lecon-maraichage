@@ -9,7 +9,7 @@ Les travaux de botanique écologique (notamment les **indices d'Ellenberg** en E
 1. **Une plante isolée ne prouve RIEN !** Un seul pied de rumex ou d'ortie tombé d'une graine portée par le vent ne diagnostique pas votre terrain. Une espèce devient réellement indicatrice lorsqu'elle forme une **population dominante et vigoureuse** (au moins **20 à 30 % de recouvrement** ou une présence répétée en taches denses).
 2. **Toujours lire le « cortège » (au moins 3 espèces ensemble)** : si vous voyez *à la fois* renoncule rampante + prêle + jonc + rumex, le diagnostic d'engorgement hivernal et de tassement est quasi certain.
 3. **Ne jamais confondre l'état de surface (0–10 cm) et le sous-sol (30–80 cm)** : le grand plantain et le mouron blanc racontent ce qui se passe dans les **5 premiers centimètres** ; la prêle, le chardon et le liseron plongent leurs rhizomes à **50–150 cm** et révèlent la nature du sous-sol profond !
-4. **Toujours croiser avec le terrain** : une plante bio-indicatrice pose une **hypothèse rapide et gratuite** ; on la confirme toujours par un **test bêche VESS** (voir [Chapitre 19.2](/cours/microbiologie-sol-test-vess)), un test pH ou une analyse de laboratoire (voir [Chapitre 10.3](/cours/passer-au-micro-maraichage)).
+4. **Toujours croiser avec le terrain** : une plante bio-indicatrice pose une **hypothèse rapide et gratuite** ; on la confirme toujours par un **test bêche VESS** (voir [Chapitre 19.2](/cours/microbiologie-sol-test-vess)), un test pH ou une analyse de laboratoire (voir [Chapitre 11.2](/cours/passer-au-micro-maraichage)).
 
 {{schema:bio-indicatrices}}
 

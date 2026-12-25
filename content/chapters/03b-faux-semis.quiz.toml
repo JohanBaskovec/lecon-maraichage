@@ -21,8 +21,8 @@ id = "faux-q2"
 prompt = "Pourquoi un passage profond de 15 cm à la fin d'un faux-semis annule-t-il tout le bénéfice de la méthode ?"
 options = [
   "Il tasse excessivement la terre fine et bloque la levée des légumes",
-  "Il assèche la nappe phréatique et coupe définitivement la capillarité",
-  "Il détruit toutes les bactéries utiles situées dans les deux centimètres",
+  "Il assèche trop vite les couches profondes et casse la remontée capillaire",
+  "Il perturbe les bactéries de surface qui freinent la levée des adventices",
   "Il remonte en surface des milliers de graines dormantes qui vont germer"
 ]
 correct_index = 3
@@ -41,10 +41,10 @@ kind = "choice"
 id = "faux-q4"
 prompt = "Pourquoi ne faut-il jamais passer un motoculteur ou hacher à la bêche une parcelle envahie de chiendent ou de liseron ?"
 options = [
-  "Leur sève très acide corrode rapidement les dents et lames en acier",
+  "Leur enracinement profond bloque les fraises et compacte le sous-sol",
   "Chaque fragment de rhizome ou racine coupé bouture une nouvelle plante",
-  "Le travail mécanique les enfouit si profond qu'ils étouffent les vers",
-  "Ils libèrent des spores fongiques qui contaminent les semis suivants"
+  "Le travail mécanique enfouit leurs graines et prolonge leur dormance",
+  "Ils libèrent des substances allélopathiques qui bloquent les légumes"
 ]
 correct_index = 1
 explanation = "Chiendent et liseron sont des vivaces à organes souterrains traçants : les fragmenter multiplie les plants par dix ! On extrait les rhizomes entiers à la grelinette ou on les épuise par occultation longue et arrachages répétés."

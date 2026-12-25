@@ -7,10 +7,10 @@ kind = "choice"
 image = "reseau-irrigation-collecteur.webp"
 prompt = "Sur la tête de réseau illustrée sur la planche, quel est le rôle indispensable du cylindre à tamis (130 µm) placé en tout début de ligne avant le régulateur et les gaines ?"
 options = [
-  "Augmenter la pression d'eau à 6 bars.",
-  "Retenir le sable, le limon et les algues fines afin d'empêcher le colmatage définitif des minuscules labyrinthes des gaines goutte-à-goutte.",
-  "Injecter du chlore dans l'eau de pluie.",
-  "Mesurer la température de la serre."
+  "Stabiliser la pression à 2,5 bars pour uniformiser le débit en bout de planche.",
+  "Retenir sable, limon et algues fines pour éviter le colmatage des gaines goutte-à-goutte.",
+  "Neutraliser le calcaire dissous de l'eau de forage avant son passage dans les vannes manuelles.",
+  "Oxygéner l'eau de cuve stagnante pour prévenir le développement de pathogènes sur les racines."
 ]
 correct_index = 1
 explanation = "Sans filtration 130 µm (120 mesh) en tête de réseau, une eau de cuve, de puits ou même de réseau finit immanquablement par boucher les goutteurs."
@@ -20,10 +20,10 @@ id = "irr-q2"
 kind = "choice"
 prompt = "Pourquoi installe-t-on un régulateur de pression taré à ~1 bar sur la branche goutte-à-goutte (T-Tape) alors que la pression domestique arrive à 3,5 bars ?"
 options = [
-  "Parce que l'eau coule plus froid à 1 bar.",
-  "Parce que les gaines T-Tape à paroi mince travaillent à 0,6–1 bar maximum et risquent d'éclater ou de débit irrégulier au-delà de 1,5 bar.",
-  "Parce que 3,5 bars est insuffisant pour faire couler un goutteur.",
-  "Pour empêcher le compteur d'eau de tourner."
+  "Parce qu'une pression de 3,5 bars lessive immédiatement les nitrates hors de la zone racinaire.",
+  "Parce que la T-Tape fonctionne à 0,6–1 bar et éclate ou débite mal au-delà de 1,5 bar.",
+  "Pour ralentir l'eau dans les tuyaux afin qu'elle se réchauffe avant les racines.",
+  "Parce que le filtre à tamis 130 µm situé en amont ne supporte pas plus de 1,5 bar de pression."
 ]
 correct_index = 1
 explanation = "La T-Tape est conçue pour la basse pression (0,6–1 bar). En revanche, la branche micro-asperseurs doit être branchée EN AMONT de ce régulateur 1 bar pour disposer de 2–2,5 bars."
@@ -34,10 +34,10 @@ kind = "choice"
 image = "reseau-irrigation-collecteur.webp"
 prompt = "Pourquoi un maraîcher associe-t-il des gaines goutte-à-goutte (planche de droite) ET des micro-asperseurs (planche de gauche) sur des vannes séparées ?"
 options = [
-  "Uniquement pour dépenser deux fois plus en raccords.",
-  "Parce que le goutte-à-goutte garde le feuillage sec sur tomates/serre (zéro mildiou), tandis que la micro-aspersion humidifie uniformément toute la surface pour la levée des semis directs fins (carottes, radis, mesclun).",
-  "Parce que les carottes ne peuvent jamais être arrosées au goutte-à-goutte.",
-  "Parce que les tomates adorent avoir les feuilles mouillées chaque soir."
+  "Pour disposer d'un réseau de secours si l'une des deux lignes se colmate en plein juillet.",
+  "Le goutte-à-goutte garde le feuillage sec sous serre ; la micro-aspersion humidifie les semis fins.",
+  "Le goutte-à-goutte sert en hiver tandis que la micro-aspersion rafraîchit les tomates l'été.",
+  "Pour équilibrer la pression du réseau en répartissant le débit entre deux types d'émetteurs."
 ]
 correct_index = 1
 explanation = "Chaque émetteur a sa spécialité : micro-aspersion fine pour la germination des semis denses et le faux-semis, goutte-à-goutte pour les légumes-fruits, les serres et les planches paillées."
@@ -47,10 +47,10 @@ id = "irr-q4"
 kind = "choice"
 prompt = "Un robinet délivre 1 500 L/h. Vous posez 3 gaines T-Tape (5 L/h/m chacune) sur des planches de 15 m. Combien de planches pouvez-vous arroser SIMULTANÉMENT sur une même vanne en gardant 20 % de marge ?"
 options = [
-  "1 planche seulement.",
-  "5 planches maximum (1 planche consomme 3 × 5 × 15 = 225 L/h ; 5 planches = 1 125 L/h ≤ 1 200 L/h utiles).",
-  "20 planches en même temps.",
-  "Le débit du robinet n'a aucune importance."
+  "2 planches maximum, car chaque gaine consomme 225 L/h, soit 675 L/h pour une planche de 15 m.",
+  "5 planches maximum : 1 planche consomme 225 L/h, soit 1 125 L/h pour 1 200 L/h utiles.",
+  "10 planches maximum, car la basse pression à 1 bar divise le débit réel des goutteurs par deux.",
+  "8 planches maximum, à condition d'ouvrir la vanne principale en grand pour compenser les pertes."
 ]
 correct_index = 1
 explanation = "1 planche de 15 m avec 3 lignes à 5 L/h/m demande 225 L/h. Avec 1 500 L/h disponibles (1 200 L/h utiles), on ouvre au maximum 5 planches par secteur pour garantir une pression égale partout !"

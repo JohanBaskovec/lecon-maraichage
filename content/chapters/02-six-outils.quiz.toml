@@ -7,7 +7,7 @@ id = "outils-q1"
 prompt = "Pourquoi un maraîcher bio tend-il un cordeau avant de tracer ses rangs de semis ?"
 options = [
   "Pour mesurer la profondeur exacte de chaque sillon sur la planche",
-  "Pour retenir l'eau d'arrosage en pluie fine le long de la ficelle",
+  "Pour calculer exactement l'espacement entre chaque graine sur le rang",
   "Pour empêcher les oiseaux de picorer les graines fraîchement semées",
   "Pour sarcler vite entre des rangs droits sans couper les légumes"
 ]
@@ -23,7 +23,7 @@ options = [
   "Trous vers le haut pour que l'eau retombe en pluie très fine",
   "Trous vers le bas au ras du sol pour limiter l'évaporation",
   "Sans la pomme, au goulot, pour imbiber vite tout le sillon",
-  "Inclinée sur le côté afin de ramener la terre sur les graines"
+  "Trous inclinés de biais pour arroser uniquement le bord du rang"
 ]
 correct_index = 0
 explanation = "Trous vers le haut, l'eau décrit un petit arc et retombe doucement en fines gouttelettes par gravité : les graines légères restent bien à leur place et la terre ne se tasse pas en croûte."
@@ -41,10 +41,10 @@ kind = "choice"
 id = "outils-q4"
 prompt = "Quelle est la bonne longueur de manche pour un râteau ou un sarcloir utilisé debout ?"
 options = [
-  "À hauteur du genou pour garder plus de précision au sol",
-  "À hauteur de la taille afin de mieux appuyer sur la lame",
-  "Entre l'épaule et le menton afin de travailler dos droit",
-  "Trente centimètres au-dessus de la tête pour plus de levier"
+  "À hauteur du nombril pour garder le contrôle près de la terre",
+  "À hauteur du torse afin d'appuyer plus fort dans les sols durs",
+  "Entre l'épaule et le menton afin de travailler le dos bien droit",
+  "Bien au-dessus de la tête afin d'augmenter la portée du geste"
 ]
 correct_index = 2
 explanation = "Un manche arrivant entre l'épaule et le menton évite de vous courber en avant et protège durablement vos lombaires pendant les séances de ratissage ou de sarclage."

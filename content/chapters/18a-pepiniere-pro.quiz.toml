@@ -7,13 +7,13 @@ kind = "choice"
 image = "pepiniere-pro-led-plaques.webp"
 prompt = "Que faut-il faire de la température du terreau aussitôt que les jeunes pousses (cotylédons) sortent de terre sur une table chauffante en mars ?"
 options = [
-  "Monter le thermostat à 32 °C pour accélérer la croissance.",
-  "Baisser la température (vers 15–19 °C selon l'espèce) et maximiser immédiatement la lumière : garder trop de chaleur sous faible lumière fait « filer » les plants en longues tiges fragiles.",
-  "Couper complètement la lumière pendant 5 jours.",
-  "Placer la plaque au congélateur 2 heures."
+  "Maintenir 26–28 °C en continu pour accélérer la sortie des premières vraies feuilles.",
+  "Baisser vers 15–19 °C et maximiser la lumière afin d'éviter le filage des jeunes plants.",
+  "Conserver le chauffage nocturne à 24 °C tout en réduisant l'éclairage pour limiter la transpiration.",
+  "Sortir immédiatement les plaques dehors jour et nuit afin d'endurcir les tiges dès le stade cotylédon."
 ]
 correct_index = 1
-explanation = "La chaleur élevée ne sert qu'à déclencher la germination ! Dès la levée, il faut de la lumière forte (DLI 10–14) et des températures plus fraîches pour obtenir des plants trapus."
+explanation = "La chaleur élevée ne sert qu'à déclencher la germination ! Dès la levée, il faut de la lumière forte (DLI 10–14) et des températures plus fraîches (15–19 °C selon l'espèce) pour obtenir des plants trapus."
 
 [[questions]]
 id = "pep-q2"
@@ -21,10 +21,10 @@ kind = "choice"
 image = "schema-pepiniere-pro.webp"
 prompt = "Quel est le principal avantage racinaire d'une motte pressée (sans godet plastique) par rapport à un godet lisse classique ?"
 options = [
-  "Elle empêche complètement l'eau de rentrer.",
-  "Elle provoque un cernage aérien : dès qu'une racine atteint le bord au contact de l'air, elle stoppe son allongement et se ramifie en chevelu dense, évitant tout chignon racinaire.",
-  "Elle double le besoin en engrais chimiques.",
-  "Elle rend les graines fluorescentes."
+  "Elle maintient une réserve d'eau deux fois supérieure autour du collet entre deux arrosages.",
+  "Elle provoque un cernage aérien qui stoppe l'allongement au bord et forme un chevelu sans chignon.",
+  "Elle accélère la décomposition du terreau en libérant davantage d'azote minéral dès la levée.",
+  "Elle protège les racines latérales de la lumière ambiante en formant une croûte dense en surface."
 ]
 correct_index = 1
 explanation = "Le cernage aérien (air-pruning) crée un système racinaire en brosse prêt à coloniser instantanément la planche dès la mise en terre, sans aucun stress de transplantation."
@@ -34,10 +34,10 @@ id = "pep-q3"
 kind = "choice"
 prompt = "Vous suspendez une rampe LED horticole à 60 cm au-dessus de vos semis au lieu de 20 cm (distance multipliée par 3). Comment évolue l'intensité lumineuse reçue par les feuilles ?"
 options = [
-  "Elle reste identique.",
-  "Elle est divisée par 9 (loi du carré inverse) : les plants risquent fortement de filer !",
-  "Elle est multipliée par 3.",
-  "Elle n'est réduite que de 10 %."
+  "Elle est divisée par 3, proportionnellement à l'augmentation de la distance entre LED et feuilles.",
+  "Elle est divisée par 9 selon la loi du carré inverse, ce qui expose vite les semis au filage.",
+  "Elle reste quasi constante grâce aux optiques directionnelles intégrées dans les barres LED.",
+  "Elle diminue d'environ 25 à 30 %, tout en offrant une répartition plus homogène sur la plaque."
 ]
 correct_index = 1
 explanation = "La lumière décroît avec le carré de la distance : maintenir les barres LED blanches neutres à 15–25 cm de la cime des feuilles (et les remonter chaque semaine) est indispensable."
@@ -47,13 +47,13 @@ id = "pep-q4"
 kind = "choice"
 prompt = "Comment stopper efficacement une attaque de larves de sciarides (moucherons noirs du terreau) en pépinière bio ?"
 options = [
-  "Maintenir la surface du terreau constamment noyée sous 2 cm d'eau.",
-  "Passer à la sub-irrigation, saupoudrer 3 mm de sable sec/vermiculite en surface, poser des pièges jaunes en intérieur et arroser si besoin aux nématodes Steinernema feltiae.",
-  "Pulvériser de l'huile moteur sur les cotylédons.",
-  "Fermer toutes les aérations et monter à 35 °C."
+  "Arroser par le dessus avec une décoction d'ortie fraîche pour asphyxier les œufs.",
+  "Passer en sub-irrigation, couvrir de 3 mm de sable sec et apporter Steinernema feltiae.",
+  "Confiner les plaques sous dôme fermé à 28 °C afin d'empêcher les adultes de pondre dans les alvéoles.",
+  "Rempoter aussitôt chaque jeune plant dans un terreau riche en fumier composté pour stimuler les racines."
 ]
 correct_index = 1
-explanation = "Les sciarides adorent la surface constamment détrempée : sécher la croûte de surface + sable fin + nématodes Steinernema feltiae éliminent 95 % des larves sans aucun pesticide."
+explanation = "Les sciarides adorent la surface détrempée : sub-irrigation, 3 mm de sable fin ou vermiculite en surface, pièges jaunes en intérieur et nématodes Steinernema feltiae éliminent 95 % des larves sans pesticide."
 
 [[questions]]
 id = "pep-q5"

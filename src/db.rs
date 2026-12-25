@@ -164,6 +164,7 @@ pub fn now_iso() -> String {
 }
 
 const MAX_SYNC_ITEMS: usize = 128;
+const MAX_SYNC_MASTERED_QUESTIONS: usize = 512;
 const MAX_DETAILS_JSON_BYTES: usize = 512;
 const MAX_QUIZ_ATTEMPTS_PER_CHAPTER: i64 = 100;
 const MAX_PROFILE_JSON_BYTES: usize = 4096;
@@ -1030,7 +1031,11 @@ impl Db {
             }
         }
 
-        for key in payload.mastered_questions.iter().take(MAX_SYNC_ITEMS) {
+        for key in payload
+            .mastered_questions
+            .iter()
+            .take(MAX_SYNC_MASTERED_QUESTIONS)
+        {
             if let Some((slug, qid)) = key.split_once("::") {
                 if catalog.valid_chapters.contains(slug) && !qid.is_empty() && qid.len() <= 64 {
                     let next_rev = (OffsetDateTime::now_utc() + Duration::days(7))

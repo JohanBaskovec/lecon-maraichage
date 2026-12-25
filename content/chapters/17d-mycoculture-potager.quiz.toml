@@ -7,10 +7,10 @@ kind = "choice"
 image = "mycoculture-potager-champignons.webp"
 prompt = "Pourquoi les copeaux de résineux (pin, sapin, thuya) sont-ils déconseillés pour cultiver le strophaire, le pleurote et le shiitaké ?"
 options = [
-  "Parce que les résineux ne contiennent pas de carbone.",
-  "Parce que les résines et composés aromatiques des résineux inhibent fortement la croissance de leur mycélium : ces trois espèces exigent des bois feuillus sains.",
-  "Parce qu'ils rendent les champignons bleus.",
-  "Parce que les résineux attirent les limaces géantes."
+  "Parce que leur rapport C/N est trop bas, ce qui déclenche des fermentations bactériennes rapides.",
+  "Parce que leurs résines et composés aromatiques inhibent fortement la croissance de ce mycélium.",
+  "Parce que leur lignine trop tendre se décompose en quelques semaines avant la première récolte.",
+  "Parce que les copeaux de conifères retiennent trop peu d'eau pour maintenir le substrat humide."
 ]
 correct_index = 1
 explanation = "Strophaire, pleurote et shiitaké sont des champignons de bois feuillus (chêne, hêtre, charme, saule, peuplier) : les résines naturelles des conifères freinent ou bloquent leur colonisation."
@@ -21,10 +21,10 @@ kind = "choice"
 image = "mycoculture-potager-champignons.webp"
 prompt = "Quel est le meilleur emplacement au potager pour installer un lit de strophaire rouge-vin (Stropharia rugosoannulata) ?"
 options = [
-  "En plein soleil sur un sol sableux sec sans paillis.",
-  "Dans les allées ombragées entre planches (ou sous haie/framboisiers) sur un lit humide de carton + copeaux de feuillus frais.",
-  "Dans un bocal d'eau fermé hermétiquement.",
-  "Directement sur une dalle de béton en plein sud."
+  "En plein soleil sur une planche drainante afin de stimuler la fructification par la chaleur estivale.",
+  "En allées ombragées ou sous haie, sur un lit humide de carton et de copeaux de feuillus frais.",
+  "Au pied des légumes-racines en mélangeant directement le mycélium à du compost mûr tamisé.",
+  "Dans un bac fermé sans drainage, afin de maintenir une saturation en eau constante toute l'année."
 ]
 correct_index = 1
 explanation = "Le strophaire adore la fraîcheur ombragée des passe-pieds en copeaux de feuillus : il produit des champignons charnus tout en transformant vos allées en terreau noir pour les planches !"
@@ -34,10 +34,10 @@ id = "myc-q3"
 kind = "choice"
 prompt = "Quel geste déclenche une fructification (« volée ») abondante sur une bûche de chêne déjà bien colonisée par le shiitaké ?"
 options = [
-  "La passer au four à 180 °C pendant 30 minutes.",
-  "L'immerger 24 heures dans un bac d'eau froide (choc hydrique et thermique) puis la remettre à l'ombre fraîche.",
-  "Retirer complètement son écorce au couteau.",
-  "La planter debout en plein soleil d'août."
+  "L'exposer 48 heures au soleil direct pour provoquer un stress thermique sec sur l'écorce.",
+  "L'immerger 24 heures en eau froide (choc hydrique et thermique) puis la replacer à l'ombre fraîche.",
+  "Gratter partiellement son écorce à la brosse métallique afin de libérer les primordiums dessous.",
+  "L'enterrer à moitié dans un tas de fumier chaud pour relancer l'activité enzymatique du bois."
 ]
 correct_index = 1
 explanation = "L'immersion de 24 h en eau froide imite une forte pluie d'orage automnale et stimule une poussée synchronisée de shiitakés 7 à 10 jours plus tard."
@@ -47,13 +47,13 @@ id = "myc-q4"
 kind = "choice"
 prompt = "Comment agit le bain de chaux hydratée froide (pH 12) utilisé pour pasteuriser la paille destinée aux pleurotes sans énergie ?"
 options = [
-  "Il fertilise la paille en nitrates synthétiques.",
-  "Le pH très alcalin élimine en 12–18 h la majorité des moisissures vertes concurrentes (Trichoderma) sans avoir besoin de faire bouillir l'eau.",
-  "Il transforme la paille en argile.",
-  "Il fait germer des graines de blé dans le seau."
+  "Il enrichit la paille en calcium soluble et accélère la dégradation de la lignine par hydrolyse.",
+  "Son pH très alcalin élimine en 12–18 h les moisissures concurrentes sans eau bouillante.",
+  "Il stérilise totalement toutes les spores bactériennes comme le ferait un autoclave à 121 °C.",
+  "Il abaisse la teneur en eau libre de la paille afin d'empêcher la germination des graines de blé."
 ]
 correct_index = 1
-explanation = "La pasteurisation alcaline à la chaux hydratée CL90 (2 g/L pendant 16 h) est la technique low-tech la plus simple pour offrir au mycélium de pleurote un substrat propre."
+explanation = "La pasteurisation alcaline à la chaux hydratée CL90 (2 g/L pendant 12–18 h) élimine la majorité des moisissures vertes concurrentes (Trichoderma) et offre au mycélium de pleurote un substrat propre."
 
 [[questions]]
 id = "myc-q5"

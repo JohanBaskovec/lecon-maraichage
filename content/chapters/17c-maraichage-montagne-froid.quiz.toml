@@ -7,10 +7,10 @@ kind = "choice"
 image = "potager-montagne-terrasses.webp"
 prompt = "Où faut-il implanter un potager dans une vallée de montagne pour éviter les gelées tardives les plus sévères ?"
 options = [
-  "Tout au fond de la cuvette près du ruisseau, là où le vent ne souffle jamais.",
-  "À mi-pente sur un versant exposé Sud / Sud-Est (adret), en laissant une ouverture en bas de parcelle pour laisser s'écouler l'air froid plus lourd.",
-  "Sur un versant exposé plein Nord (ubac) en haut d'une crête ventée.",
-  "Derrière une haie de thuyas imperméable placée juste en aval du potager."
+  "Au fond de la cuvette près du ruisseau, à l'abri des vents dominants et proche de l'eau.",
+  "À mi-pente sur un adret (Sud / Sud-Est), avec une ouverture en aval pour évacuer l'air froid.",
+  "Sur un versant nord peu ensoleillé afin de retarder le débourrement jusqu'aux beaux jours.",
+  "En bas de pente derrière une haie persistante dense censée bloquer l'air froid."
 ]
 correct_index = 1
 explanation = "La nuit, l'air froid plus dense coule vers le fond des vallées (inversion thermique) et s'accumule devant tout obstacle fermé en aval : la mi-pente en adret est le secteur le plus doux."
@@ -21,10 +21,10 @@ kind = "choice"
 image = "potager-montagne-terrasses.webp"
 prompt = "Pourquoi faut-il éviter de poser un épais paillis de paille dès le mois de mars sur un potager froid d'altitude ?"
 options = [
-  "Parce que la paille attire la foudre.",
-  "Parce que le paillis isole le sol du soleil printanier, le maintenant froid et humide 2 à 3 semaines de plus alors que les racines ont besoin de chaleur pour démarrer.",
-  "Parce que la paille ne se décompose pas au-dessus de 500 m.",
-  "Parce qu'elle fait fondre la neige trop vite."
+  "Parce que la paille humide provoque une faim d'azote immédiate qui bloque toute levée de printemps.",
+  "Parce qu'il isole le sol du soleil printanier, le gardant froid et humide 2 à 3 semaines de plus.",
+  "Parce que le paillis clair réfléchit le gel nocturne vers les jeunes semis et brûle les cotylédons.",
+  "Parce que la paille empêche l'infiltration des pluies de fonte et asphyxie les vers de terre."
 ]
 correct_index = 1
 explanation = "En climat froid, on laisse d'abord le sol nu (ou sous voile/tunnel) capter le soleil printanier, et on ne pose le paillis isolant qu'une fois la terre réchauffée à 14–16 °C."
@@ -34,23 +34,23 @@ id = "mon-q3"
 kind = "choice"
 prompt = "Lorsqu'on monte une couche chaude au fumier frais de cheval sous châssis en mars, quand doit-on semer sur le terreau ?"
 options = [
-  "Le soir même avant la montée en température.",
-  "Au pic de 60 °C pour tuer les graines de légumes.",
-  "Environ 7 jours après montage, une fois passé le « coup de feu » (pic à 55–65 °C), quand le terreau redescend vers 25–28 °C.",
-  "Uniquement au mois d'août."
+  "Le jour même du montage, pour profiter dès le départ de la chaleur fermentaire.",
+  "Au pic thermique autour de 55–60 °C, qui accélère la germination des graines de légumes chauds.",
+  "Après environ 7 jours, passé le « coup de feu », quand le terreau redescend vers 25–28 °C.",
+  "Trois à quatre semaines plus tard, lorsque le fumier est froid et totalement transformé en humus."
 ]
 correct_index = 2
-explanation = "Le coup de feu initial à 60 °C cuit les graines ; dès que la courbe redescend à 25–28 °C, la couche chaude fournit ensuite 6 à 8 semaines de chaleur douce idéale."
+explanation = "Le coup de feu initial à 55–65 °C cuit les graines ; dès que la courbe redescend à 25–28 °C, la couche chaude fournit ensuite 6 à 8 semaines de chaleur douce idéale."
 
 [[questions]]
 id = "mon-q4"
 kind = "choice"
 prompt = "Quel est le rôle d'un muret en pierre sèche ou de bidons d'eau noirs placés côté Nord d'une planche ou d'une serre en montagne ?"
 options = [
-  "Ils jouent le rôle de masse thermique : ils stockent la chaleur du soleil le jour et la restituent lentement par rayonnement la nuit (+2 à +4 °C gagnés).",
-  "Ils empêchent la photosynthèse.",
-  "Ils refroidissent la terre pendant la nuit.",
-  "Ils remplacent totalement l'arrosage."
+  "Agir en masse thermique : capter la chaleur solaire le jour et la restituer la nuit (+2 à +4 °C).",
+  "Réfléchir directement la lumière hivernale rasante vers le sol pour doubler l'éclairement matinal.",
+  "Casser les courants froids venus du nord tout en asséchant l'air ambiant autour des feuillages.",
+  "Éviter l'accumulation de condensation nocturne sur les parois en absorbant l'excès d'humidité."
 ]
 correct_index = 0
 explanation = "L'eau et la pierre possèdent une forte capacité thermique : elles lissent les écarts brutaux entre journées ensoleillées et nuits glaciales d'altitude."

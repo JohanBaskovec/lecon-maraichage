@@ -10,7 +10,7 @@ options = [
   "Le terreau spécial semis manque d'azote dès les cinq premiers jours",
   "La chaleur accélère sa pousse tandis que le manque de lumière l'étire",
   "L'arrosage par le bas gorge la tige d'eau et ramollit ses cellules",
-  "Les graines de tomates germent mal au-dessus de dix-huit degrés"
+  "Les graines de tomates supportent mal une germination au-dessus de 18 °C"
 ]
 correct_index = 1
 explanation = "Le filage est causé par le déséquilibre chaleur élevée + lumière insuffisante. Dès la levée, il faut baisser la température (15–18 °C) et offrir un maximum de lumière !"
@@ -20,10 +20,10 @@ kind = "choice"
 id = "god-q2"
 prompt = "Parmi ces légumes, lesquels préfèrent nettement le semis direct en pleine terre plutôt que l'élevage en godets ?"
 options = [
-  "Les tomates et les aubergines",
-  "Les laitues et les choux",
-  "Les carottes et les panais",
-  "Les poivrons et le basilic"
+  "Les tomates et les aubergines, cultures d'été à cycle assez long",
+  "Les laitues et les choux, cultures rustiques de début de saison",
+  "Les carottes et les panais, légumes-racines à levée assez lente",
+  "Les poivrons et le basilic, espèces exigeantes en chaleur douce"
 ]
 correct_index = 2
 explanation = "Les légumes à longue racine pivotante (carotte, panais, radis, navet) supportent très mal le repiquage : la moindre pliure ou casse de leur pointe racinaire produit des racines fourchues."
@@ -43,7 +43,7 @@ prompt = "À quoi sert la semaine d'endurcissage progressif avant de repiquer se
 options = [
   "À provoquer un léger stress hydrique pour accélérer la floraison",
   "À épuiser le terreau de semis avant d'apporter du compost mûr",
-  "À exposer les jeunes plants au gel nocturne pour les immuniser",
+  "À ralentir la pousse des racines avant le passage en pleine terre",
   "À épaissir la cuticule face aux UV et muscler les tiges au vent"
 ]
 correct_index = 3

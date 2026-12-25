@@ -6,13 +6,13 @@ id = "eco-q1"
 kind = "choice"
 prompt = "En maraîchage manuel sur petite surface, quel est l'indicateur économique le plus décisif pour choisir ses cultures principales ?"
 options = [
-  "Uniquement le nombre de kilos récoltés par mètre carré.",
-  "La marge horaire (€ dégagés par heure de travail incluant plantation, désherbage, récolte et lavage), car le facteur limitant absolu est le temps humain.",
-  "Le nombre total de variétés différentes sur la parcelle.",
-  "Le prix du sachet de graines."
+  "Le rendement brut en kilos par mètre carré, pour maximiser le volume récolté.",
+  "La marge horaire (€/h), car le temps de travail humain reste le vrai facteur limitant.",
+  "Le chiffre d'affaires au mètre carré hors main-d'œuvre, pour prioriser les légumes chers au kilo.",
+  "Le nombre d'espèces cultivées sur la ferme, afin de diluer le risque commercial sur chaque planche."
 ]
 correct_index = 1
-explanation = "Une culture productive au m² mais très longue à cueillir (ex. haricots verts fins) dégage souvent une marge horaire bien inférieure au mesclun, aux radis bottes ou aux tomates sous serre."
+explanation = "Une culture productive au m² mais longue à cueillir (ex. haricots verts fins) dégage souvent une marge horaire (plantation, désherbage, récolte et lavage inclus) bien inférieure au mesclun, aux radis bottes ou aux tomates sous serre."
 
 [[questions]]
 id = "eco-q2"
@@ -20,10 +20,10 @@ kind = "choice"
 image = "microferme-marche-paniers.webp"
 prompt = "Sur une micro-ferme de 2 000 m² cultivés (comme sur l'illustration avec son tunnel froid), quelle part du chiffre d'affaires annuel représentent souvent les 300 à 500 m² de serres froides ?"
 options = [
-  "Moins de 5 %.",
-  "40 à 50 % du chiffre d'affaires annuel sur seulement 15 à 20 % de la surface, grâce aux tomates/concombres protégés et aux récoltes primeurs/hivernales !",
-  "100 % : le plein champ ne rapporte rien.",
-  "0 % : une serre froide coûte plus qu'elle ne rapporte."
+  "Environ 10 à 15 % du chiffre d'affaires, les tunnels servant surtout à produire les plants.",
+  "Environ 40 à 50 % du chiffre d'affaires annuel sur seulement 15 à 20 % de la surface.",
+  "Près de 20 à 25 % du chiffre d'affaires, proportionnellement à la surface occupée sous abri.",
+  "Plus de 75 à 80 % du chiffre d'affaires, le plein champ ne servant qu'aux légumes de garde."
 ]
 correct_index = 1
 explanation = "La serre froide sécurise les cultures à plus forte valeur ajoutée (tomates, concombres, primeurs de printemps, feuilles d'hiver) à l'abri de la pluie et du mildiou."
@@ -34,26 +34,26 @@ kind = "choice"
 image = "microferme-marche-paniers.webp"
 prompt = "Pourquoi la majorité des micro-fermes durables combinent-elles deux circuits de vente (ex. AMAP/paniers + marché ou vente à la ferme) ?"
 options = [
-  "Parce que la loi interdit de n'avoir qu'un seul circuit.",
-  "Parce que les paniers sécurisent la trésorerie et suppriment les invendus, tandis que le marché ou la vente à la ferme offrent une meilleure marge au détail et écoulent librement les pics de récolte.",
-  "Pour multiplier par trois les kilomètres en camionnette.",
-  "Uniquement pour payer deux balances."
+  "Pour compenser les pertes de l'AMAP en vendant des conserves sur les marchés.",
+  "Pour sécuriser la trésorerie sans invendus par les paniers tout en écoulant les surplus au détail.",
+  "Pour répartir les cotisations sociales et la TVA entre deux statuts fiscaux distincts en fin d'année.",
+  "Pour limiter le nombre de cultures à dix espèces fixes en paniers et réserver la diversité au marché."
 ]
 correct_index = 1
-explanation = "Mixer paniers prépayés (stabilité, zéro perte) et étal libre (marge, souplesse sur les pics d'été) rend la ferme bien plus résiliente aux aléas climatiques."
+explanation = "Mixer paniers prépayés (stabilité, zéro perte) et étal libre (meilleure marge au détail, souplesse sur les pics d'été) rend la ferme bien plus résiliente aux aléas climatiques."
 
 [[questions]]
 id = "eco-q4"
 kind = "choice"
 prompt = "Quelle précaution organisationnelle est l'une des meilleures assurances anti-burn-out sur 10 ans en maraîchage ?"
 options = [
-  "Livrer des paniers 52 semaines sur 52 sans jamais prendre de congés.",
-  "Planifier une vraie coupure hivernale sans vente (4 à 8 semaines entre décembre et février), limiter l'an 1 à 15–20 espèces et installer irrigation + station de lavage dès le démarrage.",
-  "Cultiver 50 espèces rares dès la première année pour se démarquer.",
-  "Arroser toutes les planches à l'arrosoir pour économiser 1 500 € de réseau."
+  "Livrer des paniers toute l'année sans pause afin de lisser les rentrées d'argent chaque mois.",
+  "Prévoir 4 à 8 semaines de coupure hivernale, limiter l'an 1 à 15–20 espèces et installer l'irrigation.",
+  "Démarrer avec 45 à 50 espèces rares dès la première année pour fidéliser vite la clientèle locale.",
+  "Reporter l'installation de l'irrigation et du lavage à l'an 3 pour éviter tout prêt initial."
 ]
 correct_index = 1
-explanation = "S'accorder une vraie coupure hivernale (qui coïncide avec la période de Perséphone !), rester sobre sur le nombre d'espèces et soigner l'ergonomie garantissent de durer avec joie."
+explanation = "S'accorder une vraie coupure hivernale (4 à 8 semaines entre décembre et février, durant la période de Perséphone), rester sobre sur le nombre d'espèces et installer irrigation et station de lavage dès le démarrage garantissent de durer avec joie."
 
 [[questions]]
 id = "eco-q5"

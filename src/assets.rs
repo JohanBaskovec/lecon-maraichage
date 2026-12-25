@@ -193,7 +193,7 @@ fn parse_webp_dimensions(data: &[u8]) -> Option<(u32, u32)> {
 }
 
 fn build_asset_response(
-    bytes: Vec<u8>,
+    bytes: std::borrow::Cow<'static, [u8]>,
     hash: &[u8; 32],
     mime: &str,
     cache_control: &'static str,
@@ -213,7 +213,11 @@ fn build_asset_response(
         return resp;
     }
 
-    let mut resp = Response::new(axum::body::Body::from(bytes));
+    let body = match bytes {
+        std::borrow::Cow::Borrowed(slice) => axum::body::Body::from(slice),
+        std::borrow::Cow::Owned(vec) => axum::body::Body::from(vec),
+    };
+    let mut resp = Response::new(body);
     *resp.status_mut() = StatusCode::OK;
     let headers = resp.headers_mut();
     if let Ok(ct) = HeaderValue::from_str(mime) {
@@ -245,7 +249,7 @@ pub async fn serve_static(
             "public, no-cache"
         };
         return build_asset_response(
-            bundle.bytes.clone(),
+            std::borrow::Cow::Borrowed(bundle.bytes.as_slice()),
             &bundle.sha256,
             "text/css; charset=utf-8",
             cache_control,
@@ -269,7 +273,7 @@ pub async fn serve_static(
 
             let mime = mime_guess::from_path(clean).first_or_octet_stream();
             build_asset_response(
-                content.data.into_owned(),
+                content.data,
                 &hash,
                 mime.as_ref(),
                 cache_control,
@@ -285,7 +289,7 @@ pub async fn serve_favicon(req_headers: HeaderMap) -> Response {
         Some(content) => {
             let hash = content.metadata.sha256_hash();
             build_asset_response(
-                content.data.into_owned(),
+                content.data,
                 &hash,
                 "image/svg+xml",
                 "public, max-age=604800",

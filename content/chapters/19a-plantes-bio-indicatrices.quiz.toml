@@ -7,13 +7,13 @@ kind = "choice"
 image = "schema-bio-indicatrices.webp"
 prompt = "Quelle est la condition méthodologique indispensable pour utiliser une plante spontanée comme bio-indicatrice fiable de l'état de votre sol ?"
 options = [
-  "Trouver un seul petit pied isolé suffit pour diagnostiquer 1 hectare.",
-  "Observer une population dominante et vigoureuse (≥ 20–30 % de recouvrement) en croisant un cortège d'au moins 3 espèces, puis confirmer par un test bêche ou pH.",
-  "Arracher toutes les plantes puis demander à son voisin.",
-  "N'observer que les plantes poussant dans les pots en plastique."
+  "Repérer deux ou trois pieds isolés en bordure suffit pour caractériser le terrain.",
+  "Observer une flore dominante (≥ 20–30 %) en cortège d'au moins 3 espèces, puis confirmer au sol.",
+  "Identifier les espèces juste après un travail mécanique du sol, lorsque la banque de graines germe.",
+  "Ne retenir que les plantes annuelles printanières, car les vivaces reflètent uniquement le climat."
 ]
 correct_index = 1
-explanation = "Une graine isolée peut germer n'importe où par hasard : c'est la dominance répétée d'un cortège d'espèces, croisée avec l'observation physique du sol, qui donne un diagnostic rigoureux."
+explanation = "Une graine isolée peut germer n'importe où par hasard : c'est la dominance répétée d'un cortège d'au moins 3 espèces, croisée avec l'observation physique du sol (test bêche ou mesure de pH), qui donne un diagnostic rigoureux."
 
 [[questions]]
 id = "ind-q2"
@@ -21,10 +21,10 @@ kind = "choice"
 image = "plantes-bio-indicatrices-atlas.webp"
 prompt = "Un tapis dense de grand plantain (Plantago major) et de renoncule rampante (bouton d'or) domine le bas de votre futur potager. Que vous signalent-ils ensemble ?"
 options = [
-  "Un sol très sableux, sec et désertique.",
-  "Un sol tassé en surface et argileux engorgé d'eau (hydromorphie / manque d'oxygène) : il faudra stopper le piétinement et créer des planches légèrement surélevées bien drainées.",
-  "Un manque critique d'azote en plein désert.",
-  "La présence obligatoire de métaux lourds radioactifs."
+  "Un sol sableux filtrant, pauvre en argile et sujet au dessèchement rapide dès le printemps.",
+  "Un sol tassé en surface et engorgé d'eau (hydromorphie), appelant arrêt du tassement et drainage.",
+  "Un excès massif d'azote nitrique lié à des apports répétés de fumier frais mal composté.",
+  "Un sol très calcaire à pH supérieur à 8, bloquant l'assimilation du fer et du manganèse."
 ]
 correct_index = 1
 explanation = "Le grand plantain signe la compaction mécanique de surface, et la renoncule rampante l'engorgement en eau sur sol argileux : ensemble, ils dictent planches permanentes surélevées + apport d'humus structurant."
@@ -34,10 +34,10 @@ id = "ind-q3"
 kind = "choice"
 prompt = "Quelle petite plante spontanée à fleurs blanches en étoile est considérée par les maraîchers comme l'un des meilleurs signes d'un sol meuble, équilibré et vivant ?"
 options = [
-  "Le mouron blanc / stellaire (Stellaria media).",
-  "La fougère aigle géante.",
-  "Le jonc des marais.",
-  "Le chardon épineux en tapis dense."
+  "Le mouron blanc ou stellaire (Stellaria media), indicateur de terre fraîche et riche en humus.",
+  "La bourse-à-pasteur (Capsella bursa-pastoris), typique des sols équilibrés jamais travaillés.",
+  "La matricaire inodore (Tripleurospermum inodorum), compagne fidèle des terres forestières meubles.",
+  "L'achillée millefeuille (Achillea millefolium), révélatrice d'un sol maraîcher très humifère."
 ]
 correct_index = 0
 explanation = "Le mouron blanc (Stellaria media) ne prospère abondamment que sur une terre fraîche, meuble, riche en humus équilibré et bien oxygénée — la signature d'un sol maraîcher en pleine santé !"
@@ -47,10 +47,10 @@ id = "ind-q4"
 kind = "choice"
 prompt = "Pourquoi la prêle des champs (Equisetum arvense) peut-elle parfois pousser sur une terre dont la surface semble sèche en été ?"
 options = [
-  "Parce qu'elle n'a pas de racines du tout.",
-  "Parce que ses rhizomes noirs descendent très profondément (jusqu'à 1–1,5 m) et captent une couche d'eau stagnante ou une nappe en sous-sol profond.",
-  "Parce qu'elle pousse uniquement sur le béton.",
-  "Parce qu'elle ne pousse que la nuit."
+  "Parce que ses tiges siliceuses absorbent directement la rosée nocturne et réduisent la transpiration.",
+  "Parce que ses rhizomes profonds (1–1,5 m) captent une couche d'eau stagnante ou une nappe.",
+  "Parce qu'elle entre en symbiose mycorhizienne avec les arbres voisins qui lui fournissent de l'eau.",
+  "Parce que ses racines superficielles dissolvent la roche calcaire pour en extraire l'humidité."
 ]
 correct_index = 1
 explanation = "Ne jamais confondre l'indicateur de surface (plantain, mouron) et l'indicateur profond (prêle, chardon, liseron) : la prêle lit ce qui se passe à 50–150 cm sous vos pieds !"

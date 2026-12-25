@@ -7,13 +7,13 @@ kind = "choice"
 image = "engrais-verts-biomax.webp"
 prompt = "Pourquoi l'association d'une Poacée (seigle ou avoine) et d'une Fabacée (vesce ou trèfle incarnat) est-elle la combinaison reine des engrais verts d'hiver ?"
 options = [
-  "Parce que le seigle tue chimiquement toutes les bactéries du sol.",
-  "Parce que la céréale sert de tuteur et produit un chevelu structurant carboné, tandis que la légumineuse fixe gratuitement l'azote de l'air (N₂) et équilibre le rapport C/N final (20–25).",
-  "Parce que ce mélange pousse sans jamais avoir besoin de lumière ni d'eau.",
-  "Parce que les deux appartiennent à la famille des tomates et choux."
+  "La céréale fixe l'azote atmosphérique tandis que la légumineuse fournit surtout du carbone lignifié.",
+  "La céréale tuteure et structure le sol, tandis que la légumineuse fixe N₂ et équilibre le C/N.",
+  "Ce mélange gèle intégralement dès −2 °C, ce qui garantit sa destruction naturelle avant le printemps.",
+  "Les deux familles sécrètent des composés soufrés qui éliminent les spores fongiques durant l'hiver."
 ]
 correct_index = 1
-explanation = "La synergie céréale + légumineuse associe structuration grumeleuse, fixation d'azote atmosphérique et rapport C/N équilibré évitant toute faim d'azote au printemps."
+explanation = "La synergie céréale + légumineuse associe tuteurage, structuration grumeleuse, fixation d'azote atmosphérique (N₂) et rapport C/N final équilibré (20–25) évitant toute faim d'azote au printemps."
 
 [[questions]]
 id = "ev-q2"
@@ -21,10 +21,10 @@ kind = "choice"
 image = "legume-chou-pomme-kale.webp"
 prompt = "Vous préparez une planche qui accueillera des choux pommés et des brocolis au printemps prochain. Quel engrais vert devez-vous absolument ÉVITER cet automne sur cette planche ?"
 options = [
-  "La phacélie (Hydrophyllacées).",
-  "L'avoine de printemps ou le seigle (Poacées).",
-  "La moutarde blanche et le radis fourrager (Brassicacées), qui appartiennent à la même famille que les choux et favorisent la hernie du chou et les altises.",
-  "Le trèfle incarnat (Fabacées)."
+  "La phacélie (Hydrophyllacées), dont les racines profondes concurrencent fortement les jeunes choux.",
+  "L'avoine ou le seigle (Poacées), qui créent un terrain trop acide pour les Brassicacées de printemps.",
+  "La moutarde blanche et le radis fourrager (Brassicacées), qui partagent hernie du chou et altises.",
+  "Le trèfle incarnat (Fabacées), dont l'azote fixé favorise la pourriture des pommes de chou en été."
 ]
 correct_index = 2
 explanation = "Un engrais vert compte dans la rotation ! Semer une Brassicacée (moutarde, radis, colza) juste avant des choux brise la rotation sanitaire."
@@ -41,10 +41,10 @@ id = "ev-q4"
 kind = "choice"
 prompt = "Quelle méthode manuelle garantit une destruction à 100 % d'un couvert rustique au printemps (seigle + vesce) tout en laissant la planche propre, sombre et prête à planter sans motoculteur ?"
 options = [
-  "Faucher ou coucher le couvert au ras du sol puis dérouler une bâche opaque d'occultation bien lestée pendant 3 à 4 semaines.",
-  "Passer un motoculteur à fraises rotatives quatre fois de suite.",
-  "Arracher chaque brin d'herbe un par un avec toutes ses racines et les jeter à la déchetterie.",
-  "Laisser le seigle mûrir ses graines jusqu'en juillet."
+  "Faucher ou coucher le couvert au ras du sol puis dérouler une bâche opaque lestée 3 à 4 semaines.",
+  "Faucher les tiges très jeunes à 10 cm du sol puis recouvrir d'une fine couche de paille.",
+  "Couper le couvert à la cisaille puis passer la grelinette deux fois pour sécher les racines.",
+  "Laisser le seigle monter en graine jusqu'en mai afin que le couvert sèche sur pied."
 ]
 correct_index = 0
 explanation = "Fauchage/couchage + bâche opaque 3–4 semaines est la technique phare des micro-fermes manuelles : les vers et bactéries digèrent tout sous la bâche, sans aucun travail mécanique agressif."

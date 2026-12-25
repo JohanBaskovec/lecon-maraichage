@@ -7,13 +7,13 @@ kind = "choice"
 image = "voile-ombrage-canicule.webp"
 prompt = "Lors d'une canicule à 38 °C, les fleurs de vos tomates tombent sans former de fruits et les feuilles de courgettes pendent à 15 h. Quelle est l'analyse juste ?"
 options = [
-  "Il s'agit d'une attaque foudroyante de mildiou : pulvérisez immédiatement de la bouillie bordelaise.",
-  "Le pollen devient temporairement stérile au-dessus de 32–34 °C (coulure thermique) et les grandes feuilles limitent leur transpiration : posez un voile d'ombrage 30–50 %, maintenez 10 cm de paillis et vérifiez la turgescence le lendemain matin.",
-  "Il faut arroser abondamment tout le feuillage à 14 h en plein soleil pour le rafraîchir.",
-  "Il faut retirer tout le paillage pour que la terre respire mieux au soleil."
+  "C'est un début de mildiou favorisé par la chaleur : il faut traiter aussitôt à la bouillie bordelaise.",
+  "Coulure thermique (> 32 °C) et stress diurne : ombrer à 30–50 %, pailler et juger la plante à 7 h.",
+  "Les racines manquent brutalement d'eau : il faut arroser copieusement feuillage et sol dès 15 heures.",
+  "Le paillis retient la chaleur du sol : il faut le dégager et apporter de l'engrais azoté."
 ]
 correct_index = 1
-explanation = "Au-delà de 32–34 °C, la coulure thermique est purement physiologique. Un voile d'ombrage sur arceaux baisse la température foliaire de 4 à 6 °C, et vérifier les feuilles à 7 h du matin évite de sur-arroser inutilement."
+explanation = "Au-delà de 32–34 °C, la coulure thermique (pollen temporairement stérile) est purement physiologique. Un voile d'ombrage 30–50 % sur arceaux baisse la température foliaire de 4 à 6 °C, un paillis de 10 cm garde le sol frais, et vérifier la turgescence à 7 h du matin évite de sur-arroser inutilement."
 
 [[questions]]
 id = "cli-q2"
@@ -21,10 +21,10 @@ kind = "choice"
 image = "grele-plantes-secours.webp"
 prompt = "Un orage de grêle vient de perforer les feuilles de vos courgettes et de casser la tête d'un pied de tomate. Quel geste faut-il absolument ÉVITER dans les 48 heures ?"
 options = [
-  "Couper proprement les tiges nettement brisées une fois le feuillage ressuyé.",
-  "Laisser repartir un gourmand sain sur la tomate étêtée.",
-  "Retirer toutes les feuilles encore vertes simplement percées et booster le sol au purin d'ortie pur.",
-  "Re-semer une culture à cycle court (radis, laitues à couper) sur les zones totalement détruites."
+  "Attendre que le feuillage sèche puis tailler proprement les tiges nettement brisées.",
+  "Conserver un gourmand sain sur la tomate étêtée pour reformer rapidement une nouvelle tige principale.",
+  "Retirer toutes les feuilles vertes percées et relancer aussitôt la plante au purin d'ortie.",
+  "Ressemer une culture à cycle court (radis, laitues à couper) sur les zones totalement détruites."
 ]
 correct_index = 2
 explanation = "Les feuilles trouées mais vertes continuent la photosynthèse pour cicatriser la plante, et un coup de fouet azoté juste après des blessures favorise les maladies cryptogamiques."
@@ -41,10 +41,10 @@ id = "cli-q4"
 kind = "choice"
 prompt = "Après quinze jours de pluies continues sur votre sol argileux saturé d'eau, quelle est la règle absolue pour ne pas abîmer votre potager pour toute l'année ?"
 options = [
-  "Passer immédiatement la grelinette en profondeur pour faire descendre l'eau.",
-  "Ne jamais marcher ni travailler dans la terre saturée : rester dans les passe-pieds broyés, dégager le paillis autour des collets et attendre que le sol soit ressuyé.",
-  "Retourner toute la parcelle à la bêche dès la première éclaircie.",
-  "Recouvrir toute la planche d'une bâche plastique hermétique posée sur les légumes."
+  "Passer la grelinette entre les rangs afin de créer aussitôt des fissures de drainage vertical.",
+  "Ne jamais marcher ni travailler en terre saturée, dégager les collets et attendre le ressuyage complet.",
+  "Bêcher superficiellement dès la première éclaircie pour exposer les mottes humides au vent sec.",
+  "Couvrir la planche d'une bâche plastique posée au ras des cultures pour bloquer la pluie."
 ]
 correct_index = 1
 explanation = "Travailler ou piétiner une argile saturée d'eau détruit la structure grumeleuse et crée des mottes bétonnées pour des mois. Patience dans les passe-pieds jusqu'au ressuyage !"

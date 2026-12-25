@@ -6,10 +6,10 @@ id = "var-q1"
 kind = "choice"
 prompt = "Quelle est la principale différence agronomique entre une variété population (reproductible) et un hybride F1 au potager familial ?"
 options = [
-  "Un hybride F1 est forcément un organisme génétiquement modifié (OGM) interdit en agriculture biologique.",
-  "La variété population donne des graines fidèles d'une année sur l'autre (surtout chez les autogames), alors que les graines ressemées d'un hybride F1 donnent des plants hétérogènes.",
-  "Les variétés populations ne germent jamais en dessous de 25 °C.",
-  "Un hybride F1 ne nécessite aucun arrosage ni aucun compost."
+  "Un hybride F1 est issu d'une transgénèse en laboratoire et reste interdit en jardinage bio.",
+  "La variété population donne des graines fidèles, alors que la descendance d'un hybride F1 éclate.",
+  "Les variétés populations produisent des récoltes groupées en une fois, contrairement aux hybrides F1.",
+  "Les graines d'un hybride F1 sont stériles et ne peuvent jamais germer si on les ressème l'an suivant."
 ]
 correct_index = 1
 explanation = "Un hybride F1 n'est pas un OGM (c'est un croisement classique de deux lignées parentales), mais sa descendance F2 éclate génétiquement. Les variétés populations reproductibles permettent de récolter ses propres semences fidèles et étalent mieux les récoltes."
@@ -20,10 +20,10 @@ kind = "choice"
 image = "legume-panais.webp"
 prompt = "Vous retrouvez au fond d'un tiroir un sachet entamé de graines de panais vieux de trois ans. Quelle est la réaction la plus prudente ?"
 options = [
-  "Le semer tel quel sur toute une planche de 4 m sans vérification : toutes les graines se gardent 10 ans.",
-  "Racheter un sachet frais de l'année (ou faire d'abord un test sur essuie-tout humide), car la faculté germinative du panais chute dès 1 à 2 ans.",
-  "Faire bouillir les graines 5 minutes pour les réveiller avant de semer.",
-  "Les enterrer à 10 cm de profondeur pour les protéger du froid."
+  "Le semer directement un peu plus serré, car les graines d'Apiacées conservent leur vigueur 5 à 6 ans.",
+  "Racheter un sachet frais ou faire un test humide, car le panais perd sa germination dès 1 à 2 ans.",
+  "Faire tremper les graines 48 heures dans de l'eau tiède afin de réactiver pleinement leur germination.",
+  "Placer le sachet deux semaines au congélateur pour lever la dormance accumulée en tiroir."
 ]
 correct_index = 1
 explanation = "Le panais (avec l'oignon) possède l'une des durées germinatives les plus courtes du potager (1 à 2 ans maximum). Semer un vieux sachet sans test fait perdre un mois entier sur une planche."
@@ -34,10 +34,10 @@ kind = "choice"
 image = "varietes-catalogue-graines.webp"
 prompt = "Lors d'un test sur essuie-tout humide avec 10 graines de laitue vieilles de quatre ans, seulement 3 graines sortent une radicule au bout de 10 jours (30 %). Que décidez-vous ?"
 options = [
-  "Je renouvelle le sachet : sous 50 % de germination, les plantules restantes manquent souvent de vigueur et risquent de laisser la planche clairsemée.",
-  "C'est un taux excellent, je sème une seule graine tous les 50 cm.",
-  "Je stocke le sachet au soleil sur un radiateur pendant une semaine pour le recharger.",
-  "Je mélange les graines avec du marc de café pur pour stimuler la levée."
+  "Renouveler le sachet : sous 50 % de germination, les plantules manquent souvent de vigueur au champ.",
+  "Semer simplement trois fois plus dense sur le rang afin d'obtenir une levée homogène et vigoureuse.",
+  "Prolonger le test 15 jours à 28 °C, car les vieilles graines de laitue exigent plus de chaleur.",
+  "Semer en godets sous châssis chaud, car la terre de jardin lève mieux que le papier humide."
 ]
 correct_index = 0
 explanation = "En dessous de 50 % de germination, non seulement la moitié des graines ne lèvent pas, mais celles qui germent tardivement produisent souvent des plantules faibles. Mieux vaut renouveler le sachet."

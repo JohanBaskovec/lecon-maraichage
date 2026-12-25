@@ -22,7 +22,7 @@ prompt = "Pourquoi pulvériser un insecticide dès les premiers pucerons provoqu
 options = [
   "Parce que le produit ramollit la cuticule des feuilles et rend la sève plus sucrée pour les pucerons",
   "Parce que les pucerons survivants développent en 48 heures une résistance génétique au traitement",
-  "Parce qu'il élimine aussi les auxiliaires plus lents à revenir, laissant le champ libre aux pucerons",
+  "Parce qu'il détruit aussi les auxiliaires, qui reviennent bien plus tard que les pucerons",
   "Parce que son odeur attire les fourmis voisines qui rapportent aussitôt de nouvelles colonies ailées"
 ]
 correct_index = 2

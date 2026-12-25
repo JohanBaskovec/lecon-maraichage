@@ -7,13 +7,13 @@ kind = "choice"
 image = "legume-poivron-piment.webp"
 prompt = "Pourquoi les graines d'aubergine et de poivron lèvent-elles souvent mal ou mettent-elles plus de 3 semaines lorsqu'on les sème à 18 °C à côté des laitues ?"
 options = [
-  "Parce qu'elles ont besoin d'une obscurité glaciale pour germer.",
-  "Parce que leur température optimale de germination se situe entre 25 et 28 °C (et elles bloquent ensuite si les nuits descendent sous 12–14 °C).",
-  "Parce qu'elles ne germent que dans du sable pur sans eau.",
-  "Parce que les graines de poivron doivent être plantées à 10 cm de profondeur."
+  "Parce qu'elles exigent une vernalisation froide préalable avant de pouvoir germer.",
+  "Parce que leur germination optimale exige 25 à 28 °C constants, loin des 18 °C adaptés aux laitues.",
+  "Parce qu'une hygrométrie élevée sous serre à 18 °C asphyxie l'embryon avant la sortie de la radicule.",
+  "Parce que les graines de Solanacées demandent un semis en surface à la lumière directe pour démarrer."
 ]
 correct_index = 1
-explanation = "Contrairement à la tomate (20–24 °C), poivron et aubergine réclament 25–28 °C constants pour lever vite, puis un repiquage uniquement en sol bien réchauffé (≥ 16 °C)."
+explanation = "Contrairement à la tomate (20–24 °C), poivron et aubergine réclament 25–28 °C constants pour lever vite, bloquent si les nuits descendent sous 12–14 °C et exigent un sol bien réchauffé (≥ 16 °C) au repiquage."
 
 [[questions]]
 id = "sola-q2"
@@ -21,10 +21,10 @@ kind = "choice"
 image = "greffage-solanacees-clayettes.webp"
 prompt = "Au moment de planter en pleine terre un plant de tomate ou d'aubergine GREFFÉ, quelle erreur annule immédiatement toute la protection contre les maladies du sol ?"
 options = [
-  "Laisser le point de greffe 4 cm au-dessus de la terre.",
-  "Conduire le pied sur deux tiges pour équilibrer sa vigueur.",
-  "Enterrer le point de greffe sous la terre humide : le greffon émet alors ses propres racines sensibles au-dessus du porte-greffe.",
-  "Pailler le pied après plantation."
+  "Laisser le bourrelet de greffe à 4 cm au-dessus de la surface du sol lors du repiquage.",
+  "Conduire le pied sur deux tiges principales afin d'équilibrer sa vigueur végétative.",
+  "Enterrer le point de greffe : le greffon émet alors des racines sensibles au-dessus du porte-greffe.",
+  "Installer un paillage organique de 5 cm autour du pied dès que le sol est réchauffé."
 ]
 correct_index = 2
 explanation = "Contrairement à un plant franc de pied qu'on enterre volontiers, le point de greffe d'un plant greffé doit impérativement rester à 3–5 cm au-dessus du sol."
@@ -41,10 +41,10 @@ id = "sola-q4"
 kind = "choice"
 prompt = "En climat tempéré, pourquoi recommande-t-on de pincer la tête (étêter) des tomates indéterminées deux feuilles au-dessus du dernier bouquet noué vers la fin août ?"
 options = [
-  "Pour obliger la plante à concentrer toute sa sève élaborée sur le grossissement et la maturation sucrée des bouquets existants au lieu de nourrir des fleurs tardives qui n'auront plus le temps de mûrir.",
-  "Pour provoquer le mildiou volontairement.",
-  "Pour faire tomber toutes les feuilles en une semaine.",
-  "Parce que les tomates ne produisent jamais au-dessus de 1 m de hauteur."
+  "Pour concentrer la sève élaborée sur le mûrissement des bouquets déjà formés avant l'automne.",
+  "Pour déclencher l'apparition de gourmands latéraux plus vigoureux capables de fructifier en octobre.",
+  "Pour stopper la transpiration foliaire et éviter que l'humidité nocturne ne fasse éclater les fruits.",
+  "Pour limiter la hauteur à un mètre et renforcer la résistance des racines au froid."
 ]
 correct_index = 0
 explanation = "Toute fleur formée après le 20 août manque de chaleur automnale : étêter la tête redirige les sucres vers les grappes déjà formées."

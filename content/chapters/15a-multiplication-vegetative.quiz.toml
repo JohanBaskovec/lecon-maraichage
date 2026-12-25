@@ -6,10 +6,10 @@ id = "bou-q1"
 kind = "choice"
 prompt = "Pourquoi coupe-t-on toujours la base d'une bouture de tige juste SOUS un nœud (point d'attache d'une feuille) ?"
 options = [
-  "Uniquement pour l'esthétique dans le pot.",
-  "Parce que le nœud concentre les cellules méristématiques totipotentes et les réserves où s'accumule le flux descendant d'auxine pour former le cal cicatriciel et les racines.",
-  "Parce que le bois est plus sec au niveau des nœuds.",
-  "Pour empêcher la plante de produire de nouvelles feuilles."
+  "Parce que la tige y est plus lignifiée et résiste mieux aux champignons de pourriture dans le sable.",
+  "Parce que le nœud concentre les cellules méristématiques et l'auxine nécessaires aux racines.",
+  "Parce que le xylème y est plus large et facilite l'absorption directe d'eau.",
+  "Parce que couper au milieu d'un entre-nœud bloque la descente des sucres issus de la photosynthèse."
 ]
 correct_index = 1
 explanation = "L'auxine produite au sommet descend le long de la tige et s'accumule à la coupure : la richesse en cellules indifférenciées autour du nœud maximise la naissance des racines adventives."
@@ -20,10 +20,10 @@ kind = "choice"
 image = "bouturage-marcottage-division.webp"
 prompt = "Sur la gauche de la planche, pourquoi place-t-on une cloche en verre sur la bouture feuillée après avoir réduit ses feuilles de moitié ?"
 options = [
-  "Pour la chauffer à 50 °C en plein soleil.",
-  "Pour maintenir une hygrométrie saturée (~85 % à l'étouffée) et limiter la transpiration le temps que la bouture fabrique ses premières racines.",
-  "Pour priver totalement la bouture de lumière.",
-  "Pour empêcher les racines de pousser trop vite."
+  "Pour concentrer le rayonnement solaire et maintenir la température du substrat au-dessus de 32 °C.",
+  "Pour maintenir une hygrométrie proche de 85 % et limiter la transpiration avant enracinement.",
+  "Pour enrichir l'air confiné en CO₂ nocturne et stimuler l'allongement rapide des jeunes pousses.",
+  "Pour freiner les échanges gazeux et mettre la bouture en repos végétatif."
 ]
 correct_index = 1
 explanation = "Sans racines, la bouture transpire sans pouvoir absorber d'eau : réduire la surface foliaire et cultiver à l'étouffée à la lumière tamisée évite le flétrissement fatal."
@@ -34,23 +34,23 @@ kind = "choice"
 image = "bouturage-marcottage-division.webp"
 prompt = "Au centre de la planche, quel est le principal avantage du marcottage (rameau arqué en terre) par rapport au bouturage détaché ?"
 options = [
-  "Il ne nécessite jamais d'arrosage ni de terre.",
-  "Le rameau reste nourri en eau et en sève par le pied mère pendant tout son enracinement : zéro risque de dessèchement et réussite proche de 100 %.",
-  "Il permet de croiser deux espèces différentes.",
-  "Il se réalise uniquement sur les tomates et laitues."
+  "Il permet d'obtenir des plants génétiquement diversifiés plus résistants aux maladies.",
+  "Le rameau reste nourri en eau et en sève par le pied mère pendant tout son enracinement.",
+  "Il accélère l'apparition des racines en trois semaines sans nécessiter d'arrosage.",
+  "Il s'applique aux légumes annuels vigoureux comme les tomates, aubergines et poivrons."
 ]
 correct_index = 1
-explanation = "Tant qu'elle n'est pas sevrée, la marcotte bénéficie de toute la sève du pied mère : c'est la méthode royale pour les cassissiers, figuiers, noisetiers, vignes et romarins."
+explanation = "Tant qu'elle n'est pas sevrée, la marcotte bénéficie de toute la sève du pied mère (taux de réussite proche de 100 %) : c'est la méthode royale pour les cassissiers, figuiers, noisetiers, vignes et romarins."
 
 [[questions]]
 id = "bou-q4"
 kind = "choice"
 prompt = "À quelle saison et comment réalise-t-on une bouture de bois sec (cassis, groseillier, vigne, figuier) presque sans aucun matériel ?"
 options = [
-  "En juillet en plein soleil dans du compost pur.",
-  "En plein repos hivernal (novembre à février, hors gel), en enfonçant les deux tiers d'un rameau d'un an (20–25 cm) directement en terre meuble à mi-ombre.",
-  "Au mois d'août avec toutes ses feuilles dans un sac hermétique.",
-  "Uniquement en laboratoire stérile."
+  "En juillet, en prélevant un rameau herbacé tendre repiqué en plein soleil dans du compost mûr pur.",
+  "De novembre à février hors gel, en fichant aux deux tiers un rameau d'un an en sol meuble.",
+  "En fin d'été, en conservant toutes les feuilles sous cloche chaude pour activer la sève d'août.",
+  "En avril après le débourrement, en plongeant la base du rameau dans l'eau jusqu'à la floraison."
 ]
 correct_index = 1
 explanation = "Sans feuilles en hiver, le rameau ligneux ne transpire pas : il cicatrise lentement dans le sol frais et émet racines et bourgeons dès le réveil printanier."

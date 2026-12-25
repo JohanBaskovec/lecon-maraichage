@@ -7,13 +7,13 @@ kind = "choice"
 image = "schema-eau-hors-reseau.webp"
 prompt = "Pourquoi les maraîchers hors-réseau préfèrent-ils souvent stocker l'énergie solaire en pompant l'eau au fil du soleil vers une cuve surélevée, plutôt que d'acheter un gros parc de batteries ?"
 options = [
-  "Parce que l'eau stockée en hauteur ne gèle jamais.",
-  "Parce qu'une cuve surélevée (avec flotteur d'arrêt) joue le rôle d'une « batterie gravitaire » fiable pendant 20 ans, sans batteries coûteuses à remplacer tous les 5 ans ni perte de rendement !",
-  "Parce que les panneaux solaires ne marchent pas avec des batteries.",
-  "Parce que la gravité produit 10 bars dès 50 cm de hauteur."
+  "Parce que les panneaux solaires perdent la moitié de leur puissance avec un parc.",
+  "Parce que la cuve haute forme une « batterie gravitaire » durable sans accus coûteux à remplacer.",
+  "Parce que l'eau stockée en hauteur fournit aussitôt 2 à 3 bars suffisants pour l'aspersion rotative.",
+  "Parce que la réglementation agricole interdit les batteries au lithium à proximité des réserves d'eau."
 ]
 correct_index = 1
-explanation = "Remplir une cuve haute dès qu'il y a du soleil supprime l'élément le plus cher et le plus fragile d'une installation autonome : la batterie chimique !"
+explanation = "Remplir une cuve haute (avec flotteur d'arrêt) dès qu'il y a du soleil supprime l'élément le plus cher et le plus fragile d'une installation autonome : la batterie chimique à remplacer tous les 5 ans !"
 
 [[questions]]
 id = "hor-q2"
@@ -21,13 +21,13 @@ kind = "choice"
 image = "schema-eau-hors-reseau.webp"
 prompt = "Quelle pression gravitaire obtient-on en bas d'une cuve pleine placée à 2 mètres au-dessus des planches, et quel système d'irrigation faut-il y raccorder ?"
 options = [
-  "2 bars — parfait pour des arroseurs rotatifs haute pression.",
-  "0,2 bar — il faut impérativement des tuyaux de gros diamètre (Ø 25–32 mm) et des gaines/goutteurs basse pression gravitaires (pas des goutteurs autorégulants 1–2 bars !).",
-  "10 bars — il faut un réducteur de pression.",
-  "0 bar — l'eau ne peut pas couler du tout."
+  "Environ 2 bars, ce qui autorise des arroseurs rotatifs ou des goutteurs classiques.",
+  "Environ 0,2 bar, exigeant de gros tuyaux (Ø 25–32 mm) et des gaines basse pression gravitaires.",
+  "Environ 0,5 bar, suffisant pour alimenter directement des goutteurs autorégulants prévus pour 1,5 bar.",
+  "Environ 1 bar, nécessitant un réducteur de pression en tête de ligne pour protéger les gaines plates."
 ]
 correct_index = 1
-explanation = "10 m de colonne d'eau = 1 bar, donc 2 m = 0,2 bar : la gravité fonctionne très bien à condition de choisir des gaines gravitaires basse pression et de gros tuyaux d'amenée."
+explanation = "10 m de colonne d'eau = 1 bar, donc 2 m = 0,2 bar : la gravité fonctionne très bien à condition de choisir des gaines gravitaires basse pression (jamais des goutteurs autorégulants 1–2 bars) et de gros tuyaux d'amenée."
 
 [[questions]]
 id = "hor-q3"
@@ -35,10 +35,10 @@ kind = "choice"
 image = "pompage-solaire-phytopurification.webp"
 prompt = "Dans un mini-bassin de phytoépuration filtrant l'eau terreuse de lavage des légumes, quel est le rôle exact des roseaux et des iris d'eau plantés dans les graviers ?"
 options = [
-  "Ils aspirent toute la terre à travers leurs feuilles.",
-  "Leurs racines oxygènent le lit de graviers et hébergent des milliards de bactéries aérobies qui digèrent la matière organique et purifient l'eau.",
-  "Ils stérilisent l'eau avec du chlore naturel.",
-  "Ils servent uniquement à faire joli."
+  "Leurs feuilles transpirent la majorité de l'eau grise afin d'éviter tout rejet en sortie de bassin.",
+  "Leurs racines oxygènent les graviers et abritent des bactéries aérobies épurant la matière organique.",
+  "Leurs rhizomes filtrent mécaniquement l'argile fine et neutralisent l'eau en libérant des tanins.",
+  "Leurs tiges creuses captent directement les métaux lourds sans intervention de la flore microbienne."
 ]
 correct_index = 1
 explanation = "Ce sont surtout les bactéries fixées sur les graviers et nourries en oxygène par les racines des hélophytes (roseaux, iris, menthe aquatique) qui réalisent l'épuration biologique !"
@@ -48,13 +48,13 @@ id = "hor-q4"
 kind = "choice"
 prompt = "Quels plastiques faut-il éliminer EN PRIORITÉ au potager pour réduire drastiquement les microplastiques dans le sol sans pénaliser vos récoltes ?"
 options = [
-  "Les tuyaux PEHD rigides enterrés qui durent 25 ans.",
-  "Les plastiques jetables à usage unique : films de paillage fins, ficelles synthétiques (remplacées par du sisal/chanvre compostable) et godets jetables (remplacés par des mottes pressées).",
-  "Les bottes en caoutchouc du jardinier.",
-  "Les caisses de récolte rigides réutilisables 15 ans."
+  "Les tuyaux PEHD rigides enterrés et les raccords d'irrigation pourtant conçus pour durer 20 à 25 ans.",
+  "Les usages uniques fragiles : films de paillage fins, ficelles synthétiques et godets jetables.",
+  "Les caisses de récolte rigides alimentaires et les bacs de lavage réutilisés pendant quinze saisons.",
+  "Les bâches de serres épaisses anti-UV remplacées tous les huit ans et recyclées en filière agricole."
 ]
 correct_index = 1
-explanation = "Remplacer les ficelles synthétiques, paillages plastiques fins et godets jetables élimine 80 % de la pollution plastique tout en réduisant vos achats chaque printemps !"
+explanation = "Remplacer les ficelles synthétiques (par du sisal ou chanvre compostable), paillages plastiques fins et godets jetables (par des mottes pressées) élimine 80 % de la pollution plastique tout en réduisant vos achats chaque printemps !"
 
 [[questions]]
 id = "hor-q5"

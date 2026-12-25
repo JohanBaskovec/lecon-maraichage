@@ -7,13 +7,13 @@ kind = "choice"
 image = "jardin-sec-mediterraneen.webp"
 prompt = "Pourquoi un paillis clair (paille dorée, foin blond) sur 12–15 cm surpasse-t-il largement une toile plastique noire ou un compost noir nu en plein été caniculaire ?"
 options = [
-  "Parce que le plastique noir attire les limaces.",
-  "Parce qu'une surface claire réfléchit le soleil (albédo élevé) et maintient le sol 8 à 12 °C plus frais, tandis qu'une surface noire absorbe la chaleur et monte à 55–65 °C en cuisant collets et racines.",
-  "Parce que la paille produit de l'eau par photosynthèse.",
-  "Parce que les vers de terre ont peur du noir."
+  "Parce qu'une toile noire empêche toute infiltration de pluie et bloque les échanges gazeux du sol.",
+  "Son albédo élevé réfléchit le soleil et garde le sol 8 à 12 °C plus frais qu'une surface sombre.",
+  "Parce que le compost noir immobilise l'azote en surface et bloque l'absorption racinaire de l'eau.",
+  "Parce que les paillis végétaux clairs captent l'humidité nocturne et la restituent aux racines."
 ]
 correct_index = 1
-explanation = "En climat chaud, l'albédo du paillis est capital : une couche claire et épaisse bloque à la fois l'évaporation capillaire et la surchauffe mortelle du sol."
+explanation = "En climat chaud, l'albédo du paillis est capital : une couche claire et épaisse bloque l'évaporation et maintient le sol 8 à 12 °C plus frais, tandis qu'une surface noire monte à 55–65 °C en cuisant collets et racines."
 
 [[questions]]
 id = "xer-q2"
@@ -21,36 +21,36 @@ kind = "choice"
 image = "jardin-sec-mediterraneen.webp"
 prompt = "Comment fonctionne une oya (olla) en terre cuite microporeuse enterrée au pied des tomates ?"
 options = [
-  "Elle pulvérise de l'eau sous pression toutes les heures.",
-  "L'eau traverse lentement ses parois poreuses uniquement lorsque le sol autour s'assèche (succion racinaire), réduisant la consommation de 50 à 70 % avec zéro évaporation de surface.",
-  "Elle chauffe l'eau pour stériliser le sol.",
-  "Elle stocke uniquement l'eau de rosée aérienne."
+  "Elle diffuse l'eau à débit constant par gravité tant que le réservoir reste rempli.",
+  "L'eau traverse ses parois par succion racinaire quand le sol sèche, économisant 50 à 70 % d'eau.",
+  "Elle condense la vapeur d'eau souterraine la nuit grâce à la fraîcheur de l'argile microporeuse.",
+  "Elle libère son eau par surpression thermique dès que le sol dépasse 25 °C au cours de la journée."
 ]
 correct_index = 1
-explanation = "L'oya fonctionne par capillarité et succion : tant que le sol est humide, l'eau ne sort pas ; dès que les racines boivent, l'oya libère exactement la dose nécessaire au cœur du sol."
+explanation = "L'oya fonctionne par capillarité et succion : tant que le sol est humide, l'eau ne sort pas ; dès que les racines boivent, l'oya libère exactement la dose nécessaire au cœur du sol sans évaporation de surface."
 
 [[questions]]
 id = "xer-q3"
 kind = "choice"
 prompt = "Quelle est la condition indispensable pour réussir des tomates ou des courges en dry-farming (culture sans arrosage d'été) ?"
 options = [
-  "Un sol très sableux de 15 cm de profondeur au-dessus de la roche.",
-  "Arroser 1 L tous les soirs sur les feuilles.",
-  "Un sol profond (≥ 60 cm) bien rechargé en pluies hivernales, un sevrage progressif après 2–3 gros arrosages initiaux pour envoyer les racines en profondeur, et une rupture de la capillarité en surface.",
-  "Semer les tomates directement au mois d'août."
+  "Un sol sableux très filtrant pour forcer les racines à descendre dès la plantation.",
+  "Maintenir de légers arrosages quotidiens de surface pendant tout juin avant d'arrêter en juillet.",
+  "Sol profond (≥ 60 cm) rechargé l'hiver, sevrage progressif et rupture de capillarité en surface.",
+  "Planter très densément sous ombrière permanente afin de réduire la transpiration foliaire estivale."
 ]
 correct_index = 2
-explanation = "Le dry-farming repose sur la réserve profonde du sol : il faut forcer les racines à descendre à 80–120 cm puis couper l'évaporation en surface (paillis clair épais ou binage fin)."
+explanation = "Le dry-farming repose sur la réserve profonde du sol : après 2–3 gros arrosages initiaux, un sevrage progressif force les racines à descendre à 80–120 cm, puis un paillis clair épais ou un binage fin coupe l'évaporation."
 
 [[questions]]
 id = "xer-q4"
 kind = "choice"
 prompt = "Pourquoi les fleurs de tomates et de haricots verts tombent-elles souvent sans former de fruits (« coulure ») lors d'une vague de chaleur à 35–38 °C ?"
 options = [
-  "Parce que le pollen devient stérile au-dessus de 32–34 °C — une ombrière 30–40 % et une ventilation naturelle limitent fortement le phénomène.",
-  "Parce que les plantes manquent de gel nocturne.",
-  "Parce que les abeilles mangent les pétales.",
-  "Parce que la tomate a besoin de moins de 15 °C pour mûrir."
+  "Le pollen devient stérile au-dessus de 32–34 °C, ce qu'atténuent une ombrière 30–40 % et l'aération.",
+  "Les pollinisateurs désertent les fleurs dès 32 °C, empêchant toute fécondation des tomates.",
+  "La chaleur excessive bloque la montée de sève brute, provoquant un avortement immédiat du calice.",
+  "L'air trop sec empêche les pétales de s'ouvrir, ce qui asphyxie l'ovaire avant la floraison."
 ]
 correct_index = 0
 explanation = "Au-delà de 32–34 °C, la viabilité du pollen chute brutalement : tendre une ombrière 35 % et arroser tôt le matin suffit souvent à relancer la nouaison."

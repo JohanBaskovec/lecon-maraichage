@@ -7,13 +7,13 @@ kind = "choice"
 image = "schema-conserves-securite.webp"
 prompt = "Pourquoi ne doit-on PAS stériliser uniquement au bain-marie (100 °C) des bocaux de haricots verts, petits pois, carottes ou ratatouille maison ?"
 options = [
-  "Parce que les bocaux en verre fondent à 100 °C.",
-  "Parce que ces légumes sont peu acides (pH > 4,6) : les spores de Clostridium botulinum résistent à 100 °C et peuvent fabriquer la toxine botulique en bocal sans air ! Seul un autoclave sous pression à 116–121 °C détruit ces spores.",
-  "Parce que le bain-marie rend les haricots fluos.",
-  "Parce que les haricots verts ont un pH de 2,0."
+  "Parce que les légumes peu acides perdent toutes leurs vitamines dès une heure d'ébullition à 100 °C.",
+  "À pH > 4,6, les spores de Clostridium botulinum résistent à 100 °C et exigent un autoclave (116–121 °C).",
+  "Parce que le vide d'air ne peut pas se former sur les bocaux à caoutchouc en dessous de 115 °C.",
+  "Parce que les bactéries lactiques survivent au bain-marie et rendent ces conserves aussitôt acides."
 ]
 correct_index = 1
-explanation = "La ligne rouge du pH 4,6 est absolue : au-dessus de 4,6, seul l'autoclave sous pression (116–121 °C) est sûr en conserve appertisée — sinon on choisit la congélation blanchie, le séchage ou la lacto-fermentation !"
+explanation = "La ligne rouge du pH 4,6 est absolue : au-dessus de 4,6, seul l'autoclave sous pression (116–121 °C) détruit les spores botuliques en bocal sans air — sinon on choisit la congélation blanchie, le séchage ou la lacto-fermentation !"
 
 [[questions]]
 id = "con-q2"
@@ -21,13 +21,13 @@ kind = "choice"
 image = "schema-conserves-securite.webp"
 prompt = "Pourquoi les tomates en coulis maison (surtout des variétés anciennes douces) bénéficient-elles d'un ajout de jus de citron (1 c. à soupe par bocal de 500 mL) avant un bain-marie à 100 °C ?"
 options = [
-  "Pour épaissir la sauce en gelée.",
-  "Parce que certaines tomates anciennes très mûres montent autour de pH 4,6–4,8 : le citron abaisse sûrement le pH sous 4,3, garantissant l'inactivation totale du risque botulique au bain-marie.",
-  "Pour augmenter le pH vers 8.",
-  "Pour accélérer la fermentation alcoolique."
+  "Pour activer la pectine naturelle de la tomate et épaissir le coulis sans devoir le réduire longtemps.",
+  "Pour abaisser le pH sous 4,3, car certaines tomates mûres approchent la limite de 4,6.",
+  "Pour neutraliser l'amertume des pépins broyés et empêcher l'oxydation brune du lycopène au stockage.",
+  "Pour élever le point d'ébullition du coulis au-dessus de 105 °C au bain-marie."
 ]
 correct_index = 1
-explanation = "Acidifier légèrement le coulis de tomates maison avec 1 c. à soupe de jus de citron (ou 1/4 c. à café d'acide citrique) par pot de 500 mL le place dans la zone 100 % sûre du bain-marie !"
+explanation = "Certaines tomates anciennes très mûres montent vers pH 4,6–4,8 : ajouter 1 c. à soupe de jus de citron (ou 1/4 c. à café d'acide citrique) par pot de 500 mL abaisse le pH sous 4,3 et élimine tout risque botulique au bain-marie !"
 
 [[questions]]
 id = "con-q3"
@@ -35,10 +35,10 @@ kind = "choice"
 image = "conserves-sterilisation-sechage.webp"
 prompt = "Pourquoi faut-il impérativement blanchir 2 à 4 minutes puis glacer les haricots verts, petits pois et brocolis avant de les congeler ?"
 options = [
-  "Pour faire fondre la cellulose.",
-  "Pour désactiver les enzymes naturelles qui continueraient sinon à dégrader couleur, texture et saveur même à −18 °C.",
-  "Pour les rendre plus salés.",
-  "Pour tuer les spores de botulisme."
+  "Pour éliminer les spores de Clostridium botulinum qui pourraient se réveiller lors de la décongélation.",
+  "Pour désactiver les enzymes qui dégraderaient couleur, texture et saveur même à −18 °C.",
+  "Pour évacuer la majeure partie de l'eau cellulaire afin d'éviter la formation de cristaux de glace.",
+  "Pour précuire totalement les fibres de cellulose et réduire ensuite de moitié le temps de cuisson."
 ]
 correct_index = 1
 explanation = "Le blanchiment rapide suivi du bain d'eau glacée désactive les enzymes responsables du goût de foin et fixe le vert vif pour 10 à 12 mois au congélateur."
@@ -48,13 +48,13 @@ id = "con-q4"
 kind = "choice"
 prompt = "Quel est l'avantage d'un séchoir solaire indirect (capteur d'air chaud + claies à l'ombre ventilée à 45–55 °C) par rapport au séchage direct posé en plein soleil ?"
 options = [
-  "Il cuit les légumes à 150 °C.",
-  "Il protège les légumes et aromatiques des UV directs (préservant vitamines, huiles essentielles et couleurs) tout en créant un flux d'air chaud régulier sans insectes.",
-  "Il rajoute de l'humidité dans les tomates.",
-  "Il fonctionne uniquement la nuit."
+  "Il monte les aliments à 85–95 °C pour les pasteuriser entièrement avant la mise en bocal hermétique.",
+  "Il protège des UV (arômes, vitamines, couleur) grâce à un flux d'air chaud ventilé sans insectes.",
+  "Il fonctionne de façon continue de nuit comme de jour grâce à l'humidité libérée par les claies.",
+  "Il garde une forte humidité autour des claies pour éviter que la peau des tomates ne croûte trop vite."
 ]
 correct_index = 1
-explanation = "Sécher à l'ombre dans un courant d'air réchauffé par un capteur solaire donne des herbes parfumées et des légumes colorés bien mieux conservés qu'en plein UV !"
+explanation = "Sécher à l'ombre dans un courant d'air réchauffé par un capteur solaire donne des herbes parfumées (huiles essentielles préservées) et des légumes colorés bien mieux conservés qu'en plein UV !"
 
 [[questions]]
 id = "con-q5"

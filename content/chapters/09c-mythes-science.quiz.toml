@@ -6,13 +6,13 @@ id = "myt-q1"
 kind = "choice"
 prompt = "Face au calendrier lunaire, quels critères déterminent réellement la réussite d'un semis selon les essais agronomiques ?"
 options = [
-  "Uniquement la phase exacte de la pleine lune, quelle que soit la température de la terre.",
-  "La température du sol, son état ressuyé, la qualité du semis (profondeur et plombage) et la météo réelle des jours suivants.",
-  "Le fait de semer obligatoirement après minuit pour éviter la lumière du jour.",
-  "La couleur de l'arrosoir utilisé pour humidifier le sillon."
+  "L'alternance lune montante et descendante combinée à la température nocturne de l'air.",
+  "La température du sol, son ressuyage, la profondeur du semis et la météo des jours suivants.",
+  "La teneur en azote minéral immédiat et l'apport d'un purin d'ortie dilué dès le premier arrosage.",
+  "L'orientation nord-sud des rangs et la durée exacte d'ensoleillement lors du jour de mise en terre."
 ]
 correct_index = 1
-explanation = "Les essais comparatifs contrôlés ne montrent pas d'effet reproductible de la Lune sur les récoltes : température du sol, humidité ressuyée et météo locale gouvernent la germination."
+explanation = "Les essais comparatifs contrôlés ne montrent pas d'effet reproductible de la Lune sur les récoltes : température du sol, humidité ressuyée, profondeur/plombage du semis et météo locale gouvernent la germination."
 
 [[questions]]
 id = "myt-q2"
@@ -20,10 +20,10 @@ kind = "choice"
 image = "purins-plantes-jardin.webp"
 prompt = "Quel est le rôle réel, chimiquement mesurable, d'un extrait fermenté de consoude (au centre de la planche) dilué à 10 % ?"
 options = [
-  "Éradiquer définitivement le mildiou installé sur les tomates en 24 heures.",
-  "Apporter un coup de pouce soluble riche en potassium (K⁺) pour soutenir floraison et fructification, en complément d'un sol vivant.",
-  "Remplacer totalement le compost, le paillage et l'arrosage pendant trois ans.",
-  "Tuer instantanément toutes les limaces et tous les doryphores du potager."
+  "Bloquer le développement du mildiou sur le feuillage des tomates grâce à ses tanins antifongiques.",
+  "Apporter un complément soluble riche en potassium (K⁺) qui soutient floraison et fructification.",
+  "Corriger durablement un sol pauvre en humus en remplaçant les apports annuels de compost mûr.",
+  "Fournir un fort coup de fouet azoté comparable au purin d'ortie pour relancer les légumes-feuilles."
 ]
 correct_index = 1
 explanation = "La consoude concentre beaucoup de potassium grâce à ses racines profondes : son extrait fermenté est un bon complément liquide doux, mais ne remplace ni l'humus ni la prophylaxie."
@@ -41,10 +41,10 @@ kind = "choice"
 image = "essai-comparatif-planches.webp"
 prompt = "D'après cette coupe comparée, pourquoi une haute butte pentue (à droite) pose-t-elle souvent problème en été ?"
 options = [
-  "Parce qu'elle augmente la surface exposée au vent et au soleil, accélérant le dessèchement du sol et le ruissellement de l'eau.",
-  "Parce que les racines des légumes ne peuvent pas pousser au-dessus du niveau du sol.",
-  "Parce que la gravité empêche l'azote de monter dans une butte de plus de 30 cm.",
-  "Parce que les vers de terre ne supportent aucune pente supérieure à 5 degrés."
+  "Sa grande surface exposée au vent et au soleil accélère le dessèchement et le ruissellement de l'eau.",
+  "Son cœur reste trop froid et mal oxygéné en profondeur, ce qui freine l'enracinement estival.",
+  "La décomposition du bois enfoui acidifie la terre en dessous de pH 5 dès la première saison.",
+  "Les racines restent coincées au sommet et finissent par manquer de potassium assimilable."
 ]
 correct_index = 0
 explanation = "Sauf en terrain marécageux ou très argileux inondable (où une petite surélévation de 15 cm aide au drainage), une haute butte évapore beaucoup plus vite l'eau qu'une planche plate paillée."

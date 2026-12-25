@@ -7,23 +7,23 @@ kind = "choice"
 image = "verger-potager-bande-fleurie.webp"
 prompt = "Pour associer des pommiers ou poiriers au bord de vos planches maraîchères sans plonger les légumes dans une ombre épaisse, quel choix technique est le plus pertinent ?"
 options = [
-  "Planter des fruitiers de plein vent sur franc tous les 3 mètres au Sud du potager.",
-  "Utiliser des porte-greffes nanisants/semi-nanisants (ex. M9, M26, Cognassier Adams) conduits en espalier/axe Nord–Sud, séparés des planches par une bande fleurie de ≥ 1,5 m.",
-  "Planter une rangée de thuyas au Sud du potager.",
-  "Couper toutes les racines des arbres chaque automne à la bêche."
+  "Planter des fruitiers haute tige sur franc tous les 4 m en bordure Sud.",
+  "Utiliser des porte-greffes nanisants en axe Nord–Sud avec une bande fleurie d'au moins 1,5 m.",
+  "Planter des sujets demi-tige en axe Est–Ouest et cerner profondément leurs racines chaque automne.",
+  "Installer une haie brise-vent dense de conifères au Sud pour protéger les planches des vents chauds."
 ]
 correct_index = 1
-explanation = "Les porte-greffes nanisants en axe Nord–Sud procurent une ombre mobile tamisée bienvenue en canicule (−3 à −5 °C) tout en préservant l'ensoleillement et sans concurrencer les légumes."
+explanation = "Les porte-greffes nanisants ou semi-nanisants (M9, M26, Cognassier Adams) conduits en espalier ou axe Nord–Sud procurent une ombre mobile tamisée bienvenue en canicule (−3 à −5 °C) tout en préservant l'ensoleillement et sans concurrencer les légumes."
 
 [[questions]]
 id = "agr-q2"
 kind = "choice"
 prompt = "Quel arbre fruitier ou champêtre faut-il éviter à proximité directe des planches de tomates, poivrons et pommes de terre en raison de sa sécrétion allélopathique (juglone) ?"
 options = [
-  "Le noisetier commun.",
-  "Le noyer (Juglans regia / nigra).",
-  "Le pommier nain.",
-  "Le sureau noir."
+  "Le noisetier commun (Corylus avellana), dont les racines libèrent des tanins inhibiteurs.",
+  "Le noyer (Juglans regia ou nigra), dont racines et feuilles libèrent de la juglone.",
+  "Le sureau noir (Sambucus nigra), dont l'écorce acidifie fortement le sol autour des planches.",
+  "Le pommier sur porte-greffe franc, qui émet des composés phénoliques bloquant les Solanacées."
 ]
 correct_index = 1
 explanation = "Le noyer libère de la juglone par ses racines et ses feuilles mortes, une substance fortement toxique pour les Solanacées (tomate, pomme de terre, aubergine, poivron)."
@@ -34,26 +34,26 @@ kind = "choice"
 image = "verger-potager-bande-fleurie.webp"
 prompt = "Pourquoi intègre-t-on impérativement des ombellifères à petites fleurs plates (aneth, fenouil, coriandre en fleurs, achillée) dans la bande fleurie du potager ?"
 options = [
-  "Uniquement pour parfumer les allées.",
-  "Parce que leurs minuscules fleurs ouvertes rendent le nectar accessible aux tout petits auxiliaires à trompe courte (guêpes parasitoïdes des pucerons et chenilles, syrphes, chrysopes).",
-  "Parce qu'elles font fuir toutes les abeilles.",
-  "Parce qu'elles fleurissent uniquement en janvier."
+  "Parce que leur odeur anisée repousse mécaniquement les altises et les mouches des cultures.",
+  "Parce que leurs fleurs ouvertes offrent un nectar accessible aux micro-auxiliaires à trompe courte.",
+  "Parce que leurs racines pivotantes décompactent profondément les allées tassées du potager.",
+  "Parce qu'elles constituent la principale source hivernale de pollen pour les bourdons terrestres."
 ]
 correct_index = 1
-explanation = "Les micro-hyménoptères parasitoïdes ne peuvent pas atteindre le nectar au fond des fleurs tubulaires profondes : les ombelles plates (aneth, achillée, coriandre) sont leur carburant vital."
+explanation = "Les micro-hyménoptères parasitoïdes, syrphes et chrysopes ne peuvent pas atteindre le nectar au fond des fleurs tubulaires profondes : les ombelles plates (aneth, achillée, coriandre) sont leur carburant vital."
 
 [[questions]]
 id = "agr-q4"
 kind = "choice"
 prompt = "À quel moment doit-on faucher les tiges sèches de la bande fleurie vivace pour préserver le maximum d'insectes auxiliaires ?"
 options = [
-  "Dès le 15 octobre pour avoir un jardin parfaitement « propre » en hiver.",
-  "En fin d'hiver seulement (vers la mi-mars), car les tiges creuses sèches abritent coccinelles, larves de chrysopes et abeilles solitaires durant tout l'hiver.",
-  "Chaque semaine à la tondeuse rase.",
-  "En brûlant les tiges sur place en novembre."
+  "Dès la mi-octobre après les premières gelées, afin d'éliminer les foyers hivernaux de champignons.",
+  "En fin d'hiver vers la mi-mars, car les tiges creuses sèches abritent les auxiliaires l'hiver.",
+  "En novembre avant les pluies, en broyant finement les tiges pour pailler les allées.",
+  "Deux fois par été juste après chaque pic de floraison, pour forcer la repousse de tiges tendres."
 ]
 correct_index = 1
-explanation = "Faucher en automne détruit l'abri hivernal des auxiliaires qui protégeront vos cultures dès avril : la « propreté » automnale coûte très cher en pucerons au printemps !"
+explanation = "Faucher en automne détruit l'abri hivernal des auxiliaires (coccinelles, larves de chrysopes, abeilles solitaires) qui protégeront vos cultures dès avril : la « propreté » automnale coûte très cher en pucerons au printemps !"
 
 [[questions]]
 id = "agr-q5"

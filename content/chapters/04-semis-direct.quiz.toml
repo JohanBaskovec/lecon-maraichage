@@ -19,9 +19,9 @@ kind = "choice"
 id = "semis-q2"
 prompt = "Quelle profondeur de semis convient aux graines très fines de laitue et de carotte ?"
 options = [
-  "Environ 3 à 4 cm pour qu'elles restent bien au frais",
-  "Environ 2 à 3 cm, comme les haricots et petits pois",
-  "Exactement 1,5 à 2 cm pour éviter le déplacement à l'eau",
+  "Environ 3 à 4 cm de profondeur pour rester bien au frais",
+  "Environ 2 à 3 cm, comme on le fait pour pois et haricots",
+  "Entre 1,5 et 2 cm afin d'éviter le lessivage à l'arrosage",
   "Quasi en surface pour la laitue et 5 mm pour la carotte"
 ]
 correct_index = 3
@@ -44,7 +44,7 @@ options = [
   "Éclaircir en plein soleil de midi puis laisser les fanes en paillis",
   "Arracher les plants sur sol bien sec et attendre trois jours pour arroser",
   "Éclaircir le soir sans vent, évacuer les fanes et arroser légèrement",
-  "Ne jamais éclaircir les carottes afin de ne pas dégager d'odeur au sol"
+  "Éclaircir le matin au soleil et enfouir les jeunes fanes le long du rang"
 ]
 correct_index = 2
 explanation = "L'odeur des fanes froissées attire la mouche de la carotte de très loin : on éclaircit le soir par temps calme, on évacue aussitôt les fanes arrachées loin de la planche et on arrose légèrement pour refermer la terre et masquer les odeurs."

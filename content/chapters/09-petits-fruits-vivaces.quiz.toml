@@ -7,10 +7,10 @@ kind = "choice"
 image = "petits-fruits-vivaces.webp"
 prompt = "Sur cette planche botanique, comment se multiplie gratuitement le fraisier (à gauche) pendant l'été ?"
 options = [
-  "Par des stolons : tiges rampantes aériennes qui s'enracinent au contact du sol pour former des jeunes plants.",
-  "En coupant le cœur du pied mère en deux avec un sécateur au mois de juillet.",
-  "En enterrant profondément les fraises mûres sous 15 cm de compost frais.",
-  "En greffant obligatoirement ses feuilles sur une jeune canne de framboisier."
+  "Par des stolons aériens qui s'enracinent au contact du sol pour former de nouveaux plants.",
+  "Par division du pied mère au couteau en plein été, juste après la première vague de récolte.",
+  "Par semis spontané des akènes en enterrant quelques fraises bien mûres sous un peu de compost.",
+  "Par bouturage ligneux des vieilles hampes florales placées dans du sable humide à l'ombre."
 ]
 correct_index = 0
 explanation = "Le fraisier émet des stolons qui s'enracinent naturellement dès qu'ils touchent la terre (ou un petit godet de terreau) : c'est une multiplication végétative gratuite et fidèle."
@@ -20,10 +20,10 @@ id = "viv-q2"
 kind = "choice"
 prompt = "Quelle est la règle impérative de profondeur lors de la plantation d'un fraisier ?"
 options = [
-  "Enterrer la tige et le cœur de 10 cm comme pour une tomate afin de stimuler les racines.",
-  "Placer le collet (le cœur) strictement au ras du sol : ni enterré, ni racines à l'air.",
-  "Poser les racines directement sur le paillis sans toucher la terre minérale.",
-  "Planter le pied couché à l'horizontale en recouvrant entièrement les feuilles."
+  "Enterrer la tige et le cœur de 8 à 10 cm comme une tomate afin de stimuler l'enracinement.",
+  "Placer le collet exactement au ras du sol, sans enterrer le cœur ni laisser de racines à l'air.",
+  "Surélever le collet de 4 cm au-dessus de la terre pour limiter les risques de pourriture.",
+  "Planter la touffe en biais sous 5 cm de compost afin d'ancrer solidement le jeune plant."
 ]
 correct_index = 1
 explanation = "Si le cœur du fraisier est enterré, il pourrit très vite au premier arrosage ; s'il sort trop de terre, les racines sèchent. Le collet doit affleurer exactement la surface."
@@ -41,13 +41,13 @@ id = "viv-q4"
 kind = "choice"
 prompt = "Pourquoi déconseille-t-on de planter du thym et du romarin dans la même terre riche et toujours humide que le persil et les fraisiers ?"
 options = [
-  "Parce que le thym émet un poison qui tue immédiatement tous les fraisiers en 48 heures.",
-  "Parce que le persil et les fraisiers réclament un sol frais riche en humus, alors que les aromatiques méditerranéennes pourrissent en sol humide et perdent leur parfum en sol trop azoté.",
-  "Parce que le romarin a besoin de 100 % d'ombre toute l'année pour fleurir.",
-  "Parce que les vers de terre refusent totalement de vivre à moins de deux mètres d'un pied de sauge."
+  "Parce que les exsudats racinaires du thym et du romarin bloquent la croissance du persil voisin.",
+  "Parce que ces aromatiques sèches pourrissent en sol frais et perdent leur parfum en excès d'azote.",
+  "Parce que le persil et les fraisiers épuisent trop vite le calcaire utile aux tiges ligneuses.",
+  "Parce que les aromatiques ligneuses exigent un sol acide et ombragé que ne tolèrent pas les fraisiers."
 ]
 correct_index = 1
-explanation = "Chaque vivace reflète son milieu d'origine : lisière forestière humifère pour fraisiers/framboisiers/persil, garrigue sèche, drainante et ensoleillée pour thym/romarin/sauge."
+explanation = "Chaque vivace reflète son milieu d'origine : lisière forestière fraîche et humifère pour fraisiers, framboisiers et persil ; garrigue sèche, drainante et ensoleillée pour thym, romarin et sauge, dont un excès d'azote dilue les huiles essentielles."
 
 [[questions]]
 id = "viv-q5"

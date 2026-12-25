@@ -6,10 +6,10 @@ id = "bal-q1"
 kind = "choice"
 prompt = "Quelle est la charge d'exploitation réglementaire standard d'un balcon résidentiel en France, et où placer vos bacs les plus profonds ?"
 options = [
-  "1 000 kg/m² : on peut poser n'importe quel bac n'importe où.",
-  "350 kg/m² (poids MOUILLÉ compris) : il faut utiliser un substrat allégé (~0,7 kg/L) et placer les bacs lourds contre le mur porteur, jamais en bout de porte-à-faux.",
-  "100 kg/m² : seul un pot de basilic est autorisé.",
-  "Le poids de l'eau d'arrosage est négligeable devant celui du bois."
+  "500 kg/m² à sec : on peut répartir les bacs profonds le long du garde-corps pour capter le soleil.",
+  "350 kg/m² poids mouillé compris : substrat allégé et bacs lourds plaqués contre le mur porteur.",
+  "250 kg/m² hors eau d'arrosage : mieux vaut espacer les grands bacs au centre de la dalle en porte-à-faux.",
+  "600 kg/m² en béton armé : seul le poids du contenant bois ou terre cuite compte."
 ]
 correct_index = 1
 explanation = "La norme Eurocode standard d'un balcon est de 350 kg/m². Un substrat allégé à la perlite/pouzzolane divise presque le poids mouillé par deux par rapport à la terre franche."
@@ -20,10 +20,10 @@ kind = "choice"
 image = "balcon-bacs-profondeurs.webp"
 prompt = "Sur la planche du balcon, quelle profondeur minimale de substrat exige le bac de droite pour cultiver des tomates cerises, poivrons ou courgettes productifs ?"
 options = [
-  "12 à 15 cm suffisent amplement.",
-  "Au moins 40 cm de profondeur (60 L+ par grand bac) avec drainage, paillage fin et arrosage régulier (ex. oya enterrée).",
-  "20 cm à condition de ne jamais percer le fond.",
-  "10 cm de billes d'argile et 10 cm de terreau."
+  "20 à 25 cm de terreau enrichi suffisent si l'on fertilise chaque semaine à l'engrais liquide.",
+  "Au moins 40 cm (60 L+ par bac) avec drainage, paillage fin et arrosage régulier.",
+  "30 cm au maximum pour limiter le poids mouillé, en laissant le fond étanche comme réserve d'eau.",
+  "25 cm de substrat léger posés sur 15 cm de billes d'argile pour garder les racines au frais."
 ]
 correct_index = 1
 explanation = "Les légumes-fruits (tomates, poivrons, courgettes) exigent au moins 40 cm de profondeur pour éviter l'échauffement racinaire et les à-coups hydriques générateurs de cul noir."
@@ -33,10 +33,10 @@ id = "bal-q3"
 kind = "choice"
 prompt = "Quelle composition de substrat offre le meilleur équilibre entre légèreté, rétention d'eau, drainage et vie biologique en bac ?"
 options = [
-  "100 % terre argileuse de jardin récupérée sur un chantier.",
+  "70 % terre argileuse de jardin tamisée + 20 % sable fin + 10 % fumier frais de cheval.",
   "50 % terreau fibreux bio + 30 % compost mûr ou lombricompost + 20 % perlite ou pouzzolane fine.",
-  "100 % sable fin de rivière.",
-  "90 % terreau premier prix sec + 10 % fumier frais de cheval."
+  "80 % terreau horticole pur + 20 % tourbe blonde pour maximiser la rétention en eau l'été.",
+  "50 % sable de rivière lavé + 30 % terre végétale + 20 % billes d'argile expansée en mélange."
 ]
 correct_index = 1
 explanation = "Ce mélange reste léger (~0,70 kg/L mouillé), aéré (20 % minéral poreux), vivant et nourricier (30 % compost mûr/lombricompost) sans jamais bétonner."
@@ -47,10 +47,10 @@ kind = "choice"
 image = "balcon-bacs-profondeurs.webp"
 prompt = "Dans le grand bac à tomates sur la droite de la planche, quel est le rôle de la petite jarre en terre cuite enterrée jusqu'au col ?"
 options = [
-  "Un piège à limaces rempli de bière.",
-  "Une oya (olla) microporeuse : elle diffuse l'eau par capillarité directement aux racines selon leur besoin réel, offrant 4 à 7 jours d'autonomie.",
-  "Une décoration pour empêcher les oiseaux d'approcher.",
-  "Un thermomètre en céramique."
+  "Un récupérateur d'excédent d'arrosage qui draine l'eau stagnante hors du fond du bac.",
+  "Une oya microporeuse diffusant l'eau par capillarité aux racines avec 4 à 7 jours d'autonomie.",
+  "Un diffuseur de purin organique qui libère l'azote liquide au contact des racines superficielles.",
+  "Un tampon thermique en céramique destiné à rafraîchir le substrat exposé au soleil l'après-midi."
 ]
 correct_index = 1
 explanation = "L'oya diffuse l'eau doucement au cœur du système racinaire uniquement par succion, évitant à la fois la sécheresse et le lessivage des nutriments."

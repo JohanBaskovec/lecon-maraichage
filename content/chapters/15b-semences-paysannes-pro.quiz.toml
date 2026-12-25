@@ -6,10 +6,10 @@ id = "semp-q1"
 kind = "choice"
 prompt = "Pourquoi ne doit-on jamais récolter ses graines sur les premiers plants de laitue ou d'épinard qui montent en fleurs au printemps ?"
 options = [
-  "Parce que ces graines sont stériles.",
-  "Parce que cela sélectionne génétiquement le caractère indésirable « montée rapide à graines » : la sélection massale privilégie au contraire les plants les plus tardifs, sains et vigoureux.",
-  "Parce que les fleurs de printemps n'attirent pas les abeilles.",
-  "Parce que les laitues ne font des graines qu'en hiver."
+  "Parce que les hampes florales précoces produisent majoritairement des graines vides et stériles.",
+  "Parce que cela sélectionne la montée rapide à graines au lieu des plants tardifs et vigoureux.",
+  "Parce que les températures fraîches du printemps empêchent les insectes de polliniser ces fleurs.",
+  "Parce que les graines formées avant juin perdent leur germination dès l'hiver."
 ]
 correct_index = 1
 explanation = "La sélection massale façonne vos variétés d'année en année : garder les porte-graines les plus lents à monter renforce la résistance à la chaleur de toute votre lignée."
@@ -20,10 +20,10 @@ kind = "choice"
 image = "porte-graines-vannage.webp"
 prompt = "Sur la table d'atelier semencier (à droite du panier de vannage), pourquoi fait-on fermenter 2 à 4 jours dans un bocal d'eau les graines de tomates entourées de leur pulpe ?"
 options = [
-  "Pour faire germer les graines avant le stockage.",
-  "Pour dissoudre le gel inhibiteur de germination, éliminer certains pathogènes de surface et séparer facilement par flottaison les bonnes graines denses (au fond) de la pulpe.",
-  "Pour colorer les graines en rouge vif.",
-  "C'est uniquement utile pour les haricots et les petits pois."
+  "Pour déclencher une pré-germination contrôlée qui réduira ensuite la durée de levée au printemps.",
+  "Pour dissoudre le gel inhibiteur, assainir la surface et séparer les graines denses au fond.",
+  "Pour durcir l'enveloppe externe des semences afin qu'elles résistent mieux aux attaques de bruches.",
+  "Pour extraire les sucres de la pulpe et enrober naturellement les graines d'un film nutritif."
 ]
 correct_index = 1
 explanation = "Une fermentation courte (2–4 jours à 20–24 °C) nettoie parfaitement le mucilage, assainit la semence et garantit un taux de germination supérieur à 95 % pendant 6 à 8 ans."
@@ -34,13 +34,13 @@ kind = "choice"
 image = "legume-courge-potimarron.webp"
 prompt = "Vous cultivez ensemble un potimarron (Cucurbita maxima), une butternut (Cucurbita moschata) et une courgette verte (Cucurbita pepo). Risquent-ils de s'hybrider entre eux ?"
 options = [
-  "Oui, à 100 % : il faut les séparer de 5 km.",
-  "Quasiment pas, car ils appartiennent à trois espèces botaniques distinctes ! En revanche, attention aux croisements entre variétés d'une même espèce (ex. courgette × coloquinte amère toxique).",
-  "Uniquement si on les arrose le matin.",
-  "Non, car les courges sont strictement autogames."
+  "Oui, systématiquement : toutes les courges se croisent dès qu'elles poussent à moins de 800 m.",
+  "Quasiment pas, car ce sont trois espèces distinctes ; le risque reste fort au sein d'une même espèce.",
+  "Non, car les Cucurbitacées sont strictement autogames et s'autofécondent avant l'ouverture.",
+  "Uniquement si leurs floraisons coïncident en juillet lors de périodes chaudes sans vent."
 ]
 correct_index = 1
-explanation = "Connaître les trois espèces botaniques (maxima, moschata, pepo) permet de produire trois semences de courges pures dans le même jardin, tout en restant vigilant vis-à-vis des variétés voisines de même espèce."
+explanation = "Connaître les trois espèces botaniques (maxima, moschata, pepo) permet de produire trois semences de courges pures dans le même jardin, tout en restant vigilant vis-à-vis des variétés voisines de même espèce (ex. courgette × coloquinte amère toxique)."
 
 [[questions]]
 id = "semp-q4"
@@ -48,10 +48,10 @@ kind = "choice"
 image = "porte-graines-vannage.webp"
 prompt = "Quel est le risque si vous laissez fleurir des carottes potagères dans une campagne où poussent de nombreuses carottes sauvages (Daucus carota) aux bords des chemins ?"
 options = [
-  "Aucun risque : la carotte sauvage est une autre espèce.",
-  "Elles appartiennent à la même espèce et s'hybrident facilement via les insectes : vos semis suivants donneront des racines blanches, dures et fourchues.",
-  "Vos carottes deviendront des panais.",
-  "Les abeilles refuseront de visiter le jardin."
+  "Aucun risque génétique : la carotte sauvage appartient à une autre espèce et ne se croise pas.",
+  "Elles s'hybrident via les insectes, donnant ensuite des racines blanches, dures et fourchues.",
+  "Le pollen sauvage stérilise les ombelles cultivées, ce qui empêche toute formation de graines.",
+  "Les carottes cultivées produisent des graines toxiques impropres à la consommation potagère."
 ]
 correct_index = 1
 explanation = "Carotte cultivée et carotte sauvage sont la même espèce (Daucus carota) : sans cage d'isolement ou distance d'au moins 800 m–1 km, le croisement est quasi certain."

@@ -6,10 +6,10 @@ id = "eau-q1"
 kind = "choice"
 prompt = "Avec une toiture de cabanon de 20 m² et une pluie d'été de 100 mm (coefficient de rendement 0,85), quel volume d'eau de pluie pouvez-vous récupérer ?"
 options = [
-  "170 litres (à peine 17 arrosoirs).",
-  "1 700 litres (de quoi remplir une cuve de 1 000 L et arroser 4 planches paillées pendant plus de deux mois).",
-  "17 000 litres.",
-  "200 litres exactement."
+  "Environ 170 litres, soit l'équivalent d'une quinzaine d'arrosoirs.",
+  "Environ 1 700 litres, de quoi remplir une grande cuve de 1 000 L et au-delà.",
+  "Environ 17 000 litres, soit assez pour couvrir les besoins annuels d'un verger.",
+  "Environ 2 350 litres, en divisant la surface de toiture par le rendement de 0,85."
 ]
 correct_index = 1
 explanation = "20 m² × 100 mm × 0,85 = 1 700 litres ! On sous-estime presque toujours la quantité d'eau considérable qui tombe même sur un petit toit."
@@ -27,10 +27,10 @@ kind = "choice"
 image = "campagnol-oiseaux-protection.webp"
 prompt = "Une belle laitue fane subitement en quelques heures et vient toute seule sans racine quand vous tirez dessus. Qui est le coupable et comment réagir ?"
 options = [
-  "Une taupe carnivore : utilisez immédiatement des granulés anticoagulants.",
-  "Un campagnol (rongeur herbivore) : protégez les racines vivaces par des paniers grillagés, installez des perchoirs à rapaces et, si pullulation, utilisez un piégeage mécanique ciblé sans aucun poison.",
-  "Un merle qui a mangé la racine par en dessous.",
-  "Un manque de soleil : arrachez toutes les autres laitues."
+  "Une taupe creusant sous le rang : repousser l'animal avec des répulsifs ou des pièges à taupinière.",
+  "Un campagnol herbivore : protéger les vivaces au grillage, poser des perchoirs et piéger sans poison.",
+  "Des larves de taupin ou de hanneton : retourner la planche à la bêche pour les exposer aux oiseaux.",
+  "Une fonte du collet par excès d'eau : suspendre tout arrosage et saupoudrer de la cendre de bois."
 ]
 correct_index = 1
 explanation = "Contrairement à la taupe (insectivore), le campagnol terrestre coupe les racines par des galeries horizontales superficielles. Jamais de poison (qui tue chouettes, buses et chats) : paniers grillagés, prédateurs naturels et pièges mécaniques ciblés."
@@ -41,10 +41,10 @@ kind = "choice"
 image = "mare-haie-biodiversite.webp"
 prompt = "Pourquoi une petite mare naturelle (même 1 m²) sans poissons ne devient-elle pas un foyer à moustiques mais au contraire une alliée du potager ?"
 options = [
-  "Parce que les moustiques ne pondent jamais dans l'eau de pluie.",
-  "Parce qu'elle est rapidement colonisée par des prédateurs aquatiques (larves de libellules, notonectes) et amphibiens (grenouilles) qui dévorent les larves de moustiques ainsi que les limaces autour des planches.",
-  "Parce que les iris sécrètent un insecticide mortel dans l'eau.",
-  "Uniquement si l'on verse un verre d'eau de Javel chaque semaine."
+  "Parce que les plantes oxygénantes brassent l'eau et empêchent les moustiques femelles d'y pondre.",
+  "Parce que libellules, notonectes et amphibiens la colonisent et régulent moustiques et limaces.",
+  "Parce que la fermentation des feuilles mortes acidifie l'eau à un pH incompatible avec les larves.",
+  "Parce que l'évaporation estivale renouvelle l'eau trop vite pour le cycle des larves."
 ]
 correct_index = 1
 explanation = "Une eau stagnante dans un seau ou une soucoupe élève des moustiques ; une vraie mini-mare plantée héberge libellules, tritons et grenouilles qui régulent larves de moustiques et limaces !"
@@ -54,10 +54,10 @@ id = "eau-q5"
 kind = "choice"
 prompt = "Comment empêcher simplement les chats du quartier de gratter votre planche de semis de carottes tout juste ratissée ?"
 options = [
-  "Poser temporairement des branchages légers ou un grillage plat à même la planche (et garder la surface humide) jusqu'à la levée.",
-  "Saupoudrer de la chaux vive sur le semis.",
-  "Laisser le sol totalement sec et poussiéreux pendant trois semaines.",
-  "Retourner la planche à la bêche chaque soir."
+  "Poser des branchages légers ou un grillage plat à même la planche et garder le sol humide.",
+  "Saupoudrer une couche épaisse de marc de café frais et de cendre de bois sur toute la surface.",
+  "Laisser sécher la croûte superficielle une semaine afin de rendre la terre moins meuble au grattage.",
+  "Pailler aussitôt le semis sous 10 cm de paille sèche pour dissimuler la terre fine fraîchement ratissée."
 ]
 correct_index = 0
 explanation = "Quelques rameaux croisés ou un grillage posé à plat rendent le grattage impossible sans bloquer ni la lumière ni la pluie ; dès que les feuilles couvrent le rang, le problème disparaît."

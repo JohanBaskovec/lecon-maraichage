@@ -7,10 +7,10 @@ kind = "choice"
 image = "outils-micro-maraichage.webp"
 prompt = "Pourquoi standardiser toutes les planches à une largeur identique (75 ou 80 cm) et une même longueur devient-il crucial à partir de 200 m² ?"
 options = [
-  "Uniquement pour faire joli sur les photos aériennes.",
-  "Parce que filets, bâches, arceaux, rampes d'arrosage, houe maraîchère et calculs de compost deviennent instantanément interchangeables d'une planche à l'autre sans perte de temps.",
-  "Parce que les légumes refusent de pousser sur des planches de longueurs différentes.",
-  "Pour permettre le passage d'un tracteur lourd au milieu des carottes."
+  "Parce que le rendement biologique au mètre carré double lorsque toutes les planches ont le même format.",
+  "Parce que filets, bâches, arceaux, irrigation et dosages deviennent interchangeables sans perte de temps.",
+  "Parce que la réglementation des micro-fermes impose des planches de 75 cm pour certifier les récoltes.",
+  "Parce que l'espacement fixe supprime la concurrence entre rangs et évite d'avoir à désherber à la main."
 ]
 correct_index = 1
 explanation = "La standardisation géométrique est la clé du maraîchage sur petite surface : tout le matériel (filets, voiles, goutte-à-goutte, outils) se transpose en 2 minutes d'une planche à l'autre."
@@ -20,10 +20,10 @@ id = "mic-q2"
 kind = "choice"
 prompt = "Une analyse de sol de votre future parcelle de 400 m² indique : pH = 6,6 ; Matière Organique (MO) = 1,6 % ; CEC = 7 meq/100 g (sol sableux). Quelle est la priorité agronomique n° 1 ?"
 options = [
-  "Chauler massivement pour faire monter le pH à 8,5.",
-  "Construire le réservoir d'humus par des apports réguliers et fractionnés de compost mûr et d'engrais verts, car le pH est déjà optimal mais la MO et la CEC sont trop faibles.",
-  "Épandre 10 cm de bois frais broyé et l'enfouir profondément à la motobineuse.",
-  "Ne rien apporter du tout pendant 5 ans."
+  "Chauler à 300 g/m² afin de remonter le pH au-dessus de 7,5 et d'améliorer la rétention des minéraux.",
+  "Bâtir l'humus par des apports fractionnés de compost mûr et d'engrais verts, le pH étant déjà bon.",
+  "Enfouir 10 cm de bois broyé frais à la motobineuse pour faire grimper la matière organique d'un coup.",
+  "Apporter des engrais azotés solubles à chaque arrosage pour compenser la faible CEC du sable."
 ]
 correct_index = 1
 explanation = "Avec un pH parfait (6,6), le point faible est la faible MO (1,6 %) et la petite CEC sableuse (7) : il faut bâtir de l'humus par apports fractionnés de compost mûr et couverts végétaux."
@@ -33,10 +33,10 @@ id = "mic-q3"
 kind = "choice"
 prompt = "Que signale un rapport C/N du sol égal à 16 sur un bulletin d'analyse (alors que la zone équilibrée d'un sol est de 9 à 12) ?"
 options = [
-  "Un excès d'azote qui brûle immédiatement les plantes.",
-  "Une matière organique encore trop carbonée qui se décompose lentement, avec un risque marqué de faim d'azote pour les cultures.",
-  "Un sol parfaitement équilibré pour les laitues.",
-  "Un taux de calcaire mortel."
+  "Un excès d'azote minéral libre qui risque de brûler les jeunes racines et de lessiver en hiver.",
+  "Une matière organique trop carbonée à décomposition lente, avec risque marqué de faim d'azote.",
+  "Un rapport idéal proche de celui du compost, garantissant une minéralisation rapide au printemps.",
+  "Un blocage du phosphore dû à un excès de calcaire actif qui empêche la formation de l'humus."
 ]
 correct_index = 1
 explanation = "Dans un sol cultivé (à ne pas confondre avec un tas de compost !), un C/N > 14 signale un blocage de la minéralisation et une probable faim d'azote."
@@ -54,10 +54,10 @@ kind = "choice"
 image = "outils-micro-maraichage.webp"
 prompt = "Quel outil manuel permet de diviser par 4 à 5 le temps de désherbage entre les rangs sur une parcelle de 300 m² tout en gardant le dos parfaitement droit ?"
 options = [
-  "Une petite griffe à fleurs à manche de 30 cm.",
-  "Une houe maraîchère équipée d'une lame oscillante passée régulièrement au stade fil blanc.",
-  "Une bêche plate traditionnelle utilisée tous les dix jours.",
-  "Un motoculteur à fraises rotatives passé entre les carottes."
+  "Une griffe à trois dents à manche court passée à genoux entre chaque rangée de semis.",
+  "Une houe maraîchère à lame oscillante passée régulièrement au stade fil blanc.",
+  "Une bêche plate traditionnelle passée tous les quinze jours pour enfouir les jeunes pousses.",
+  "Une grelinette à cinq dents utilisée toutes les semaines entre les rangs pour aérer la croûte."
 ]
 correct_index = 1
 explanation = "La houe maraîchère à lame oscillante tranche les plantules au stade fil blanc en marchant à vitesse normale, sans retourner le sol ni courber le dos."

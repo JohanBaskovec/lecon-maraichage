@@ -1960,3 +1960,109 @@ async fn recovery_code_missions_and_challenge_flow() {
     assert!(dash_html.contains("1 / 57"));
     assert!(dash_html.contains("89 / 100"));
 }
+
+#[test]
+fn chapter_cross_references_match_real_chapter_numbers() {
+    let catalog = CourseCatalog::load().expect("load embedded course");
+    let mut checked = 0usize;
+
+    for (src_slug, page) in &catalog.chapters_by_slug {
+        let html = page.html_body.as_str();
+        let mut rest = html;
+        while let Some(pos) = rest.find("<a href=\"/cours/") {
+            let after_prefix = &rest[pos + "<a href=\"/cours/".len()..];
+            let Some(quote_end) = after_prefix.find('"') else {
+                break;
+            };
+            let target_slug = &after_prefix[..quote_end];
+            let Some(target) = catalog.chapters_by_slug.get(target_slug) else {
+                panic!("Broken chapter link /cours/{target_slug} inside {src_slug}");
+            };
+
+            let after_tag = &after_prefix[quote_end..];
+            let Some(label_start) = after_tag.find('>') else {
+                break;
+            };
+            let after_gt = &after_tag[label_start + 1..];
+            let Some(label_end) = after_gt.find("</a>") else {
+                break;
+            };
+            let label = &after_gt[..label_end];
+
+            // Extract any `X.Y` chapter number mentioned inside the link text.
+            let bytes = label.as_bytes();
+            let mut i = 0;
+            while i < bytes.len() {
+                if bytes[i].is_ascii_digit() {
+                    let start = i;
+                    while i < bytes.len() && bytes[i].is_ascii_digit() {
+                        i += 1;
+                    }
+                    if i < bytes.len()
+                        && bytes[i] == b'.'
+                        && i + 1 < bytes.len()
+                        && bytes[i + 1].is_ascii_digit()
+                    {
+                        i += 1;
+                        while i < bytes.len() && bytes[i].is_ascii_digit() {
+                            i += 1;
+                        }
+                        let cited = &label[start..i];
+                        assert_eq!(
+                            cited, target.summary.number,
+                            "Mismatched chapter reference in {src_slug}: label '{label}' cites {cited}, but /cours/{target_slug} is chapter {}",
+                            target.summary.number
+                        );
+                        checked += 1;
+                    }
+                } else {
+                    i += 1;
+                }
+            }
+
+            rest = &after_gt[label_end + 4..];
+        }
+    }
+
+    assert!(
+        checked >= 30,
+        "Expected to validate at least 30 numbered chapter cross-references, got {checked}"
+    );
+}
+
+#[test]
+fn sync_preserves_all_mastered_questions_without_truncation() {
+    let catalog = CourseCatalog::load().expect("load embedded course");
+    let db = Db::open_in_memory().expect("in-memory sqlite");
+    let user = db
+        .create_user("sync_srs_user", "Sync SRS", "hash", "rec_hash")
+        .expect("create user");
+
+    let mut all_keys = Vec::new();
+    for (slug, page) in &catalog.chapters_by_slug {
+        if let Some(quiz) = &page.quiz {
+            for q in &quiz.questions {
+                all_keys.push(format!("{slug}::{}", q.id()));
+            }
+        }
+    }
+    assert!(
+        all_keys.len() > 200,
+        "Expected > 200 total quiz questions, got {}",
+        all_keys.len()
+    );
+
+    let payload = maraichage::db::SyncPayload {
+        mastered_questions: all_keys.clone(),
+        ..Default::default()
+    };
+    db.merge_local_progress(user.id, &payload, &catalog)
+        .expect("merge local progress");
+
+    let progress = db.get_user_progress(user.id).expect("get progress");
+    assert_eq!(
+        progress.mastered_questions.len(),
+        all_keys.len(),
+        "All mastered questions must sync without being truncated at 128"
+    );
+}

@@ -7,10 +7,10 @@ kind = "choice"
 image = "lactofermentation-bocaux.webp"
 prompt = "Pourquoi la lactofermentation en bocal à joint caoutchouc bloque-t-elle naturellement le développement des bactéries pathogènes sans aucune cuisson ?"
 options = [
-  "Parce que l'on ajoute 30 % de sel pour momifier les légumes.",
-  "Parce que le sel (2–3 %) et l'absence d'oxygène sélectionnent les bactéries lactiques, qui transforment les sucres en acide lactique et abaissent le pH sous 4,5.",
-  "Parce que le verre du bocal émet des rayons ultraviolets stérilisants.",
-  "Parce qu'il faut ouvrir le bocal deux fois par jour pour aérer les légumes."
+  "La forte dose de sel déshydrate totalement les légumes et empêche toute vie microbienne dans le bocal.",
+  "Le sel (2–3 %) et l'anaérobiose favorisent les bactéries lactiques qui abaissent le pH sous 4,5.",
+  "La fermentation alcoolique produit assez d'éthanol pour stériliser la saumure en deux jours.",
+  "La pression du dioxyde de carbone éjecte les spores pathogènes par le joint caoutchouc dès le début."
 ]
 correct_index = 1
 explanation = "Sous pH 4,5 en anaérobiose, les bactéries pathogènes (notamment Clostridium botulinum) ne peuvent plus se développer : c'est l'acidification naturelle par l'acide lactique qui stabilise les bocaux pour des mois."
@@ -20,10 +20,10 @@ id = "con-q2"
 kind = "choice"
 prompt = "Vous préparez une choucroute maison (salage à sec à 2 %) avec 1,5 kg de chou finement râpé. Quelle masse exacte de sel gris non iodé devez-vous peser ?"
 options = [
-  "15 g de sel.",
-  "30 g de sel (20 g par kilogramme de légumes).",
-  "75 g de sel.",
-  "150 g de sel."
+  "15 g de sel gris non iodé, soit 10 g par kilogramme de chou finement râpé.",
+  "30 g de sel gris non iodé, soit 20 g par kilogramme de chou râpé.",
+  "45 g de sel gris non iodé, soit 30 g par kilogramme de chou râpé.",
+  "75 g de sel gris non iodé, soit 50 g par kilogramme de légume préparé."
 ]
 correct_index = 1
 explanation = "2 % de 1 500 g = 30 g de sel (20 g/kg). Le sel non iodé fait dégorger le chou par osmose et sélectionne la flore lactique."
@@ -34,10 +34,10 @@ kind = "choice"
 image = "silo-sable-sechage.webp"
 prompt = "Vous venez de récolter de superbes potimarrons et oignons jaunes en fin d'été. Où se conserveront-ils le mieux tout l'hiver ?"
 options = [
-  "Dans une cave froide (3 °C) et très humide (90 %) à côté des carottes dans le sable.",
-  "Dans un local sec, aéré et tempéré (12–16 °C), bien distinct de la cave fraîche et humide réservée aux racines.",
-  "Directement au congélateur entier sans les éplucher.",
-  "Dans un sac plastique fermé hermétiquement au garage."
+  "En cave froide (2–4 °C) et humide dans une caisse de sable frais, à côté des carottes.",
+  "Dans un local sec, aéré et tempéré (12–16 °C), bien distinct de la cave humide des racines.",
+  "Dans un cellier frais (4–6 °C) enfermés en sacs micro-perforés contre le dessèchement.",
+  "En silo enterré sous 30 cm de paille sèche au jardin pour garder une fraîcheur stable."
 ]
 correct_index = 1
 explanation = "Courges et alliacées (ail, oignon, échalote) pourrissent au froid humide : elles réclament un air sec à 12–16 °C, alors que carottes et betteraves demandent du froid humide (1–5 °C) en sable."
@@ -54,10 +54,10 @@ id = "con-q5"
 kind = "choice"
 prompt = "Dans une démarche zéro-gaspi au potager, quelles feuilles sont parfaitement comestibles et lesquelles sont toxiques ?"
 options = [
-  "Les fanes tendres de radis, carottes et betteraves sont comestibles, tandis que les feuilles de rhubarbe, de tomate et de pomme de terre sont toxiques.",
-  "Toutes les feuilles vertes du potager se mangent en salade sans exception.",
-  "Les feuilles de rhubarbe sont délicieuses crues, mais les fanes de radis sont mortelles.",
-  "Seules les racines sont comestibles au potager."
+  "Fanes de radis, carottes et betteraves se mangent ; feuilles de rhubarbe et tomate sont toxiques.",
+  "Fanes de carottes et feuilles de rhubarbe se mangent cuites ; seule la tomate reste toxique.",
+  "Feuilles de betterave et navet se cuisinent ; les fanes de carotte et radis sont indigestes.",
+  "Toutes les feuilles des légumes-racines et de la pomme de terre se mangent après cuisson prolongée."
 ]
 correct_index = 0
-explanation = "Fanes de radis, carottes jeunes, navets et feuilles de betterave/brocoli enrichissent soupes et pestos ; en revanche, les feuilles de rhubarbe (acide oxalique) et des Solanacées (alcaloïdes) vont uniquement au compost."
+explanation = "Fanes de radis, carottes jeunes, navets et feuilles de betterave/brocoli enrichissent soupes et pestos ; en revanche, les feuilles de rhubarbe (acide oxalique) et des Solanacées (tomate, pomme de terre, riches en alcaloïdes) vont uniquement au compost."

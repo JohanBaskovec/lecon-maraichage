@@ -7,10 +7,10 @@ image = "tuteurage-taille-tomate.webp"
 kind = "choice"
 prompt = "Pourquoi ne faut-il PAS supprimer les gourmands d'une variété de tomate à port déterminé (type Roma) ?"
 options = [
-  "Parce que sa tige principale s'arrête naturellement et que les gourmands portent l'essentiel de la récolte.",
-  "Parce que la coupe d'un gourmand empêche définitivement les fleurs déjà ouvertes d'être fécondées.",
-  "Parce que les variétés à port déterminé possèdent une sève acide qui attaque les racines voisines.",
-  "Parce que les gourmands remplacent les racines en absorbant l'eau de pluie directement dans l'air."
+  "Sa tige principale s'arrête tôt et les gourmands portent l'essentiel de la récolte.",
+  "La suppression d'un gourmand empêche les fleurs déjà ouvertes de nouer leurs fruits.",
+  "Les variétés déterminées cicatrisent mal et risquent la pourriture grise à chaque coupe.",
+  "Les gourmands servent surtout à ombrer les racines superficielles contre le soleil d'été."
 ]
 correct_index = 0
 explanation = "Une tomate à port déterminé (buissonnante) cesse de croître après 3 ou 4 bouquets sur la tige principale : supprimer ses pousses latérales revient à amputer la plus grande partie de sa production."
@@ -21,10 +21,10 @@ image = "ramage-buttage-planche.webp"
 kind = "choice"
 prompt = "Au-delà du rendement, quelle raison sanitaire impose de butter les pommes de terre pendant leur croissance ?"
 options = [
-  "Le buttage maintient les tubercules dans le noir afin d'éviter leur verdissement et la formation de solanine toxique.",
-  "Le buttage réchauffe la surface au-dessus de 35 °C pour détruire immédiatement les larves de doryphores.",
-  "Le buttage empêche les fleurs blanches de tomber au sol et de transmettre l'oïdium aux stolons souterrains.",
-  "Le buttage bloque toute infiltration d'eau de pluie pour forcer les tubercules à grossir sans humidité."
+  "Il garde les tubercules à l'abri de la lumière pour éviter leur verdissement toxique.",
+  "Il étouffe les larves de doryphores qui hivernent au pied des jeunes pousses au printemps.",
+  "Il empêche l'oïdium du feuillage de coloniser les tubercules par temps sec et venteux.",
+  "Il bloque l'infiltration d'eau de pluie pour que les tubercules restent secs jusqu'à la récolte."
 ]
 correct_index = 0
 explanation = "Exposé à la lumière, un tubercule de pomme de terre produit de la chlorophylle (il verdit) et de la solanine, un composé amer et toxique qui ne disparaît pas à la cuisson. La butte le garde dans l'obscurité."
@@ -42,10 +42,10 @@ image = "irrigation-gravitaire-oya.webp"
 kind = "choice"
 prompt = "Quel principe physique permet à une oya en terre cuite enterrée d'économiser 50 à 70 % d'eau par rapport à un arrosage de surface ?"
 options = [
-  "La condensation nocturne qui remplit automatiquement la jarre grâce à l'air frais du matin.",
-  "La gravité qui vide toute la jarre d'un coup en vingt minutes dès que l'on remet le couvercle.",
-  "La succion matricielle : la terre sèche aspire l'eau à travers l'argile poreuse uniquement à la demande des racines.",
-  "La pression osmotique du sel contenu dans la terre cuite qui bloque l'évaporation des feuilles."
+  "La condensation nocturne qui recharge lentement la jarre grâce à l'humidité de l'air frais.",
+  "La pression gravitaire qui diffuse un débit constant et identique par temps sec ou pluvieux.",
+  "La succion matricielle : le sol sec attire l'eau à travers l'argile poreuse selon les besoins.",
+  "La capillarité ascendante qui fait remonter l'eau souterraine jusqu'aux racines de surface."
 ]
 correct_index = 2
 explanation = "Par succion matricielle, l'eau ne traverse la paroi microporeuse de l'oya que lorsque le sol voisin s'assèche. La surface reste sèche (moins d'évaporation et moins d'adventices) et les racines boivent en continu."

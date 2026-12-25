@@ -7,13 +7,13 @@ kind = "choice"
 image = "sol-remblai-renaissance.webp"
 prompt = "Vous héritez d'une terre de remblai grisâtre, compactée par les engins de chantier (MO < 1 %). Quelle stratégie la régénère le plus sûrement sur 24 mois sans labour destructeur ?"
 options = [
-  "Semer immédiatement des carottes longues sur sol nu la première année.",
-  "Tracer des planches permanentes (zéro piétinement), passer la grelinette en douceur sur sol ressuyé, apporter 4–5 cm de compost mûr + paillis, planter des pionnières (courges, pommes de terre, haricots) puis un couvert biomax à l'automne.",
-  "Passer la fraise rotative chaque mois et laisser la terre nue tout l'hiver.",
-  "Verser de l'engrais chimique liquide chaque semaine sans matière organique."
+  "Semer d'emblée des légumes-racines longs (carottes, panais) sur sol nu pour fissurer la croûte.",
+  "Planches sans piétinement, grelinette, compost et paillis, pionnières puis couvert biomax.",
+  "Passer la fraise rotative deux fois par an puis enfouir du bois broyé frais sur 20 cm de fond.",
+  "Apporter de la chaux vive et des engrais liquides chaque mois afin de relancer la fertilité."
 ]
 correct_index = 1
-explanation = "Arrêter le piétinement, relancer la biologie par le compost de surface + paillis et faire travailler les racines de pionnières et d'engrais verts transforme un remblai en sol vivant en deux ans."
+explanation = "Arrêter le piétinement, passer la grelinette sur sol ressuyé, apporter 4–5 cm de compost mûr + paillis et faire travailler des pionnières (courges, pommes de terre, haricots) puis un couvert biomax transforme un remblai en sol vivant en deux ans."
 
 [[questions]]
 id = "sdiff-q2"
@@ -21,13 +21,13 @@ kind = "choice"
 image = "carences-feuilles-comparaison.webp"
 prompt = "En sol très calcaire (pH = 8,1), les jeunes feuilles de vos haricots et fraisiers jaunissent entre des nervures restées vert foncé. Quelle est la solution durable en sol vivant ?"
 options = [
-  "Épandre 500 g/m² de cendre de bois chaque hiver.",
-  "Verser du vinaigre pur sur toute la planche pour descendre durablement à pH 6,0.",
-  "Entretenir un riche matelas d'humus de surface (compost de feuilles mortes / broyat), éviter tout compactage et arroser à l'eau de pluie afin de rendre le fer assimilable par chélation organique.",
-  "Retourner la terre lorsqu'elle est détrempée."
+  "Apporter 300 g/m² de cendre de bois chaque hiver pour stimuler la vie bactérienne et les racines.",
+  "Arroser régulièrement avec de l'eau vinaigrée afin d'abaisser durablement le pH du sol vers 6,2.",
+  "Entretenir un riche humus de surface, éviter le compactage et arroser à l'eau de pluie.",
+  "Incorporer du sable siliceux sur 25 cm et bêcher profondément pour diluer la teneur en calcaire."
 ]
 correct_index = 2
-explanation = "Le pouvoir tampon du calcaire annule toute tentative d'acidification chimique durable : seuls l'humus (acides humiques chélateurs), l'aération et l'eau douce résolvent la chlorose ferrique."
+explanation = "Le pouvoir tampon du calcaire annule toute tentative d'acidification chimique durable : seuls l'humus de surface (compost de feuilles mortes / broyat, dont les acides humiques chélatent le fer), l'aération sans compactage et l'eau douce résolvent la chlorose ferrique."
 
 [[questions]]
 id = "sdiff-q3"
@@ -42,10 +42,10 @@ kind = "choice"
 image = "legume-epinard.webp"
 prompt = "Votre potager urbain ne reçoit que 3 h 30 de soleil direct par jour (mi-ombre fraîche). Quelles cultures donneront pourtant d'excellentes récoltes ?"
 options = [
-  "Aubergines, melons, poivrons et tomates Cœur de Bœuf.",
-  "Laitues, épinards, mâche, roquette, blettes, chou kale, radis, persil, ciboulette, rhubarbe et groseilliers.",
-  "Aucune plante comestible ne pousse avec moins de 8 h de soleil direct.",
-  "Uniquement des pastèques et du basilic."
+  "Aubergines, melons, poivrons doux, pastèques, tomates Cœur de Bœuf et basilic grand vert.",
+  "Laitues, épinards, mâche, blettes, chou kale, radis, persil, rhubarbe et groseilliers.",
+  "Haricots à rames, maïs doux, courges musquées, patates douces, thym, romarin et lavande.",
+  "Ail, oignons jaunes de garde, échalotes, tomates cerises tardives, concombres et sauge."
 ]
 correct_index = 1
 explanation = "Les légumes-feuilles, radis, aromatiques fraîches et petits fruits de sous-bois produisent très bien à 3–4 h de soleil direct (et montent même moins vite en graine en été !)."
@@ -55,10 +55,10 @@ id = "sdiff-q5"
 kind = "choice"
 prompt = "Sur un sol argileux gorgé d'eau chaque hiver en fond de vallon, quel aménagement protège le mieux les racines de l'asphyxie sans dessécher en été ?"
 options = [
-  "Des buttes très hautes de 80 cm à flancs raides.",
-  "Des planches légèrement bombées de 15–20 cm bordées de passe-pieds légèrement creusés servant de drains doux vers un point bas planté.",
-  "Recouvrir tout le jardin d'une dalle de béton percée.",
-  "Arroser deux fois par jour en hiver pour chasser l'eau froide."
+  "Des buttes pentues de 70 à 80 cm qui évacuent l'excès d'eau par gravité toute l'année.",
+  "Des planches légèrement bombées de 15–20 cm bordées de passe-pieds creusés servant de drains doux.",
+  "Un apport massif de sable fin mélangé à la motobineuse sur 30 cm pour alléger l'argile.",
+  "Un labour d'automne profond laissant de grosses mottes nues au gel pour assécher le sol."
 ]
 correct_index = 1
 explanation = "Une légère surélévation de 15–20 cm suffit à garder le collet et les 20 premiers centimètres hors d'eau en hiver, sans provoquer le dessèchement estival des hautes buttes."

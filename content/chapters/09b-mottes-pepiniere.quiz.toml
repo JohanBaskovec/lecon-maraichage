@@ -7,23 +7,23 @@ kind = "choice"
 image = "presse-mottes-semis.webp"
 prompt = "Quel phénomène biologique explique pourquoi les plants en mottes pressées (visibles ci-dessus) reprennent si vite au potager ?"
 options = [
-  "L'auto-cernage racinaire (air-pruning) : au contact de l'air extérieur, les pointes stoppent leur allongement et se ramifient en brosse dense sans former de chignon.",
-  "L'acier du presse-mottes magnétise les graines pour qu'elles germent deux fois plus vite.",
-  "L'absence de pot empêche totalement les racines de pousser avant le repiquage en pleine terre.",
-  "Le cube sèche complètement en 24 heures, ce qui met la plante en dormance protectrice."
+  "L'auto-cernage à l'air stoppe l'allongement des pointes et ramifie les racines sans chignon.",
+  "La forte compression du cube concentre l'azote disponible et accélère l'émission de pivots profonds.",
+  "Le substrat dense retient deux fois plus d'eau qu'un godet, évitant tout stress hydrique au repiquage.",
+  "La lumière latérale stimule les racines de surface et transforme le bord du cube en mycélium."
 ]
 correct_index = 0
-explanation = "Sans paroi en plastique, aucune racine ne tourne en rond : l'air cernant la pointe déclenche une ramification interne très dense, prête à coloniser le sol dès le repiquage."
+explanation = "Sans paroi en plastique, aucune racine ne tourne en rond : l'auto-cernage (air-pruning) déclenche une ramification interne en brosse très dense, prête à coloniser le sol dès le repiquage."
 
 [[questions]]
 id = "mot-q2"
 kind = "choice"
 prompt = "Pourquoi ajoute-t-on environ 10 % de terre de jardin argilo-limoneuse fine dans un terreau à mottes sans tourbe ?"
 options = [
-  "Pour rendre le substrat acide (pH 4,5) comme de la tourbe pure.",
-  "Pour apporter un liant minéral naturel qui assure la cohésion mécanique du cube lors du démoulage et des arrosages.",
-  "Pour bloquer la germination des graines pendant les quinze premiers jours.",
-  "Pour empêcher l'eau de pénétrer à l'intérieur de la motte."
+  "Pour acidifier le mélange autour de pH 5,5 et imiter la réaction chimique d'une tourbe blonde.",
+  "Pour apporter un liant minéral naturel qui assure la cohésion du cube au démoulage et à l'arrosage.",
+  "Pour inoculer les bactéries nitrifiantes et remplacer tout apport de compost mûr dans le mélange.",
+  "Pour alourdir le substrat afin d'empêcher les jeunes racines de soulever la motte en poussant."
 ]
 correct_index = 1
 explanation = "Les fibres végétales sans tourbe (bois, coco) manquent parfois de cohésion : une petite fraction d'argile/limon fin et un mouillage suffisant soudent parfaitement le cube."
@@ -41,10 +41,10 @@ id = "mot-q4"
 kind = "choice"
 prompt = "Comment reconnaître à la main que l'humidité de votre mélange est idéale pour former des mottes pressées qui se tiennent ?"
 options = [
-  "Le mélange doit être parfaitement sec et poussiéreux comme de la farine.",
-  "En serrant fermement une poignée dans le poing, 3 à 5 gouttes d'eau perlent entre les doigts et la motte garde l'empreinte des doigts.",
-  "Le terreau doit flotter dans une bassine d'eau liquide comme une soupe.",
-  "L'humidité n'a aucune importance : seule la force du ressort du presse-mottes compte."
+  "Le terreau reste meuble et légèrement frais au toucher, mais s'effrite aussitôt lorsqu'on ouvre la main.",
+  "En serrant une poignée au poing, 3 à 5 gouttes d'eau perlent et la boule garde l'empreinte des doigts.",
+  "Le mélange est saturé d'eau au point de former une pâte fluide qui coule entre les doigts sans presser.",
+  "La poignée se compacte en boule sèche sans aucune goutte d'eau, comme un terreau de godet."
 ]
 correct_index = 1
 explanation = "Un substrat à mottes doit être nettement plus mouillé qu'un terreau de godet classique (test des 3–5 gouttes au poing) afin que l'eau crée des ponts capillaires maintenant le cube."

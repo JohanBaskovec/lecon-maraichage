@@ -7,13 +7,13 @@ kind = "choice"
 image = "legumes-perpetuels-insolites.webp"
 prompt = "Pourquoi ne doit-on PAS récolter les jeunes turions d'asperge dès l'année 1 (et très peu l'année 2) après la plantation des griffes ?"
 options = [
-  "Parce que les asperges de première année sont toxiques.",
-  "Parce que la griffe doit d'abord développer tout son feuillage plumeux (« fougères ») pendant 2 étés pour emmagasiner assez d'énergie afin de produire 12 à 15 ans de suite.",
-  "Parce que les asperges ne poussent qu'en hiver.",
-  "Pour attirer les doryphores."
+  "Parce que les turions de première année contiennent des composés amers qui s'estompent.",
+  "Parce que la griffe doit former son feuillage deux étés pour stocker assez de réserves durables.",
+  "Parce que la coupe précoce empêche la plante de produire des racines profondes contre le gel d'hiver.",
+  "Parce que les griffes nouvellement plantées n'émettent que des tiges stériles trop fibreuses au début."
 ]
 correct_index = 1
-explanation = "Récolter trop tôt épuise définitivement la griffe : deux saisons de patience garantissent ensuite 12 à 15 printemps de récoltes abondantes."
+explanation = "Récolter trop tôt épuise définitivement la griffe : la laisser développer son feuillage plumeux (« fougères ») durant deux saisons garantit ensuite 12 à 15 printemps de récoltes abondantes."
 
 [[questions]]
 id = "per-q2"
@@ -21,23 +21,23 @@ kind = "choice"
 image = "legumes-perpetuels-insolites.webp"
 prompt = "Comment obtient-on des plants de patate douce productifs au printemps en France sans acheter de graines ?"
 options = [
-  "En coupant un tubercule en 10 morceaux enterrés dehors dès février.",
-  "En plaçant un tubercule bio au chaud humide lumineux (24–26 °C) dès février–mars, puis en bouturant les pousses de 15 cm dans l'eau/godet avant de planter en sol chaud (≥ 18 °C) fin mai.",
-  "En la semant à la volée en novembre.",
-  "En la greffant sur un chou kale."
+  "En coupant un tubercule en éclats à œil unique, plantés en pleine terre fin mars.",
+  "En forçant un tubercule bio à 24–26 °C dès février–mars, puis en bouturant les pousses avant mai.",
+  "En stratifiant des tubercules au froid humide l'hiver pour lever leur dormance.",
+  "En laissant les tubercules sous paillis hivernal afin qu'ils repartent au printemps."
 ]
 correct_index = 1
-explanation = "Un seul tubercule bio placé au chaud fournit 15 à 25 boutures vigoureuses qui s'enracinent en 5 jours et échappent totalement au mildiou et aux doryphores !"
+explanation = "Un seul tubercule bio placé au chaud humide lumineux (24–26 °C) fournit 15 à 25 boutures de 15 cm qui s'enracinent en 5 jours dans l'eau ou en godet, avant plantation en sol chaud (≥ 18 °C) fin mai."
 
 [[questions]]
 id = "per-q3"
 kind = "choice"
 prompt = "Quel est le geste exact pour récolter le poireau perpétuel afin qu'il repousse aussitôt sans jamais le replanter ?"
 options = [
-  "L'arracher entièrement avec toutes ses racines à la fourche.",
-  "Couper les tiges au couteau 2 cm au-dessus du plateau racinaire (en laissant bulbes et racines en terre) : il régénère de nouveaux fûts tendres dès les pluies !",
-  "Arracher uniquement les fleurs.",
-  "L'arroser à l'eau bouillante en juillet."
+  "Tirer délicatement sur les feuilles externes une à une en laissant le cœur intact jusqu'à l'été.",
+  "Couper les tiges 2 cm au-dessus du plateau racinaire en laissant bulbes et racines en terre.",
+  "Arracher la touffe à la fourche, prélever les gros fûts puis replanter aussitôt les petits caïeux.",
+  "Rabattre la hampe florale au printemps pour forcer la souche à produire des rejets."
 ]
 correct_index = 1
 explanation = "La coupe haute au-dessus du plateau laisse intacte la souche qui se divise spontanément d'année en année tout en dormant sans eau en plein été."
@@ -47,13 +47,13 @@ id = "per-q4"
 kind = "choice"
 prompt = "Où et comment faut-il installer des topinambours au potager ?"
 options = [
-  "En plein centre de la planche de carottes de la rotation 4 ans.",
-  "En bordure isolée hors rotation (car le moindre petit tubercule oublié repousse l'année suivante !), puis les laisser en terre tout l'hiver et arracher au besoin.",
-  "Dans une jardinière de 12 cm de profondeur.",
-  "Uniquement en serre chauffée à 25 °C."
+  "Dans la parcelle des légumes-racines de la rotation, en les récoltant tous en octobre pour les stocker.",
+  "En bordure isolée hors rotation, puis laissés en pleine terre tout l'hiver et arrachés au besoin.",
+  "Au centre du potager en sol très drainant, en protégeant les tubercules du gel sous tunnel hivernal.",
+  "En association serrée au pied des tomates pour limiter l'évaporation estivale par leur ombrage."
 ]
 correct_index = 1
-explanation = "Le topinambour résiste à −25 °C, adore la pleine terre hivernale (il ramollit vite une fois arraché) et se cantonne idéalement en bordure permanente dédiée."
+explanation = "Le topinambour résiste à −25 °C, adore la pleine terre hivernale (il ramollit vite une fois arraché) et doit rester en bordure permanente hors rotation car le moindre tubercule oublié repousse."
 
 [[questions]]
 id = "per-q5"

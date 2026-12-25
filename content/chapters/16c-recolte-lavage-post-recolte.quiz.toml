@@ -7,10 +7,10 @@ kind = "choice"
 image = "station-lavage-recolte.webp"
 prompt = "En maraîchage diversifié manuel, quelle part approximative du temps de travail annuel représentent la récolte, le lavage, le conditionnement et la vente ?"
 options = [
-  "Environ 10 % seulement.",
-  "55 à 65 % du temps de travail total : c'est donc le premier poste à organiser ergonomiquement (tables à hauteur de hanches, flux continu, chariot).",
-  "Moins de 5 %.",
-  "95 % du temps."
+  "Environ 20 à 25 %, l'essentiel du temps annuel étant absorbé par le désherbage et les semis.",
+  "55 à 65 % du temps total : c'est donc le premier poste à organiser de façon ergonomique.",
+  "35 à 40 %, à parts égales avec la préparation du sol et l'entretien des planches.",
+  "Plus de 85 % du temps annuel, les cultures sur planches permanentes ne demandant aucun soin."
 ]
 correct_index = 1
 explanation = "La récolte et le post-récolte forment plus de la moitié des heures annuelles d'une micro-ferme : gagner 20 % d'efficacité à la station de lavage transforme votre semaine !"
@@ -21,13 +21,13 @@ kind = "choice"
 image = "station-lavage-recolte.webp"
 prompt = "Sur la station de lavage illustrée, quel est l'intérêt précis des deux bacs d'eau froide suivis d'une essoreuse pour le mesclun et les épinards ?"
 options = [
-  "Faire gonfler les feuilles pour augmenter le poids d'eau vendu.",
-  "Réaliser un hydrocooling rapide (évacuer la chaleur de champ 15× plus vite que l'air) puis éliminer toute eau libre en surface afin que les feuilles restent croquantes 7 à 10 jours sans pourrir.",
-  "Cuire légèrement les feuilles avant stockage.",
-  "Retirer le goût amer des tomates."
+  "Gorger les feuilles d'eau avant pesée pour augmenter le poids vendu au marché.",
+  "Assurer un hydrocooling rapide puis retirer l'eau libre pour garder les feuilles 7 à 10 jours.",
+  "Rincer les résidus de terre puis conserver un film d'eau en surface pour empêcher le flétrissement.",
+  "Abaisser la température à 0 °C afin de stopper définitivement toute respiration cellulaire en caisse."
 ]
 correct_index = 1
-explanation = "L'hydrocooling chute instantanément la respiration des feuilles, et l'essorage doux supprime l'eau libre responsable des pourritures bactériennes en caisse."
+explanation = "L'hydrocooling (qui évacue la chaleur de champ 15× plus vite que l'air) chute instantanément la respiration des feuilles, et l'essorage doux supprime l'eau libre responsable des pourritures bactériennes en caisse."
 
 [[questions]]
 id = "pos-q3"
@@ -35,10 +35,10 @@ kind = "choice"
 image = "legume-tomate.webp"
 prompt = "Pourquoi ne doit-on JAMAIS stocker tomates, courgettes, concombres, haricots verts ni basilic au réfrigérateur à 2–4 °C ?"
 options = [
-  "Parce qu'ils dégagent trop de chaleur et font fondre le frigo.",
-  "Parce que ces cultures d'origine chaude subissent des dommages par le froid (chilling injury) : perte définitive des arômes de la tomate, noircissement du basilic et piqûres sur courgettes/haricots. Ils se gardent à 10–14 °C !",
-  "Parce qu'ils gèlent dès +6 °C.",
-  "Uniquement par manque de place."
+  "Parce que leur forte teneur en eau provoque une formation précoce de cristaux de glace dès +4 °C.",
+  "Parce qu'ils subissent un chilling injury (perte d'arômes, piqûres) : il faut viser 10–14 °C.",
+  "Parce qu'ils poursuivent leur respiration rapide au froid et dégagent une condensation excessive.",
+  "Parce que le froid humide active les spores d'oïdium latentes sur l'épiderme en moins de 24 h."
 ]
 correct_index = 1
 explanation = "Sous 10 °C, les membranes cellulaires et enzymes aromatiques des tomates et du basilic sont altérées de manière irréversible : la Zone 2 (10–14 °C) préserve toute leur qualité gastronomique."
@@ -48,10 +48,10 @@ id = "pos-q4"
 kind = "choice"
 prompt = "Que se passe-t-il si vous stockez dans la même pièce fermée vos caisses de pommes et tomates mûres juste à côté de vos carottes, salades et brocolis ?"
 options = [
-  "Les carottes deviennent plus sucrées.",
-  "L'éthylène (C₂H₄) émis par les pommes et tomates fait rougir/flétrir les salades, jaunir les brocolis et rend les carottes amères !",
-  "Rien du tout : les légumes ne communiquent pas entre eux.",
-  "Les tomates deviennent vertes."
+  "L'humidité dégagée par les salades accélère l'apparition de taches de mildiou sur les tomates.",
+  "L'éthylène (C₂H₄) des pommes et tomates flétrit salades, jaunit brocolis et rend carottes amères.",
+  "Le CO₂ respiré par les carottes bloque la maturation aromatique des pommes et des tomates.",
+  "Les sucres volatils des pommes migrent par condensation et adoucissent légèrement les carottes."
 ]
 correct_index = 1
 explanation = "L'éthylène est une puissante hormone gazeuse de maturation/sénescence : les producteurs forts (pommes, poires, tomates, melons) doivent toujours être séparés des légumes sensibles."

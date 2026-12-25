@@ -7,13 +7,13 @@ kind = "choice"
 image = "fleurs-cucurbitacees-choux.webp"
 prompt = "En juin, votre jeune pied de courgette produit une dizaine de fleurs jaunes sur tiges fines qui tombent toutes sans donner de fruit. Que se passe-t-il ?"
 options = [
-  "Le pied est stérile et malade : il faut l'arracher.",
-  "Ce sont les premières fleurs mâles qui s'ouvrent 1 à 2 semaines avant les fleurs femelles (portant un mini-fruit sous les pétales) afin d'attirer les pollinisateurs : c'est parfaitement normal.",
-  "Il faut supprimer toutes les feuilles pour forcer les fruits.",
-  "Un insecte a mangé tous les fruits dans la nuit."
+  "Un excès d'azote disponible dans le sol provoque la coulure systématique des premières fleurs femelles.",
+  "Ce sont les premières fleurs mâles, ouvertes avant les femelles pour attirer les pollinisateurs.",
+  "Une carence en bore et en potassium empêche la fécondation et fait avorter les jeunes embryons.",
+  "Les nuits encore fraîches de juin rendent le pollen stérile et imposent de polliniser au pinceau."
 ]
 correct_index = 1
-explanation = "Les Cucurbitacées sont monoïques et produisent presque toujours d'abord des fleurs mâles pour installer les allées et venues des bourdons avant d'ouvrir les fleurs femelles."
+explanation = "Les Cucurbitacées sont monoïques : elles produisent d'abord des fleurs mâles (1 à 2 semaines avant les fleurs femelles reconnaissables au mini-fruit sous les pétales) pour installer les allées et venues des bourdons."
 
 [[questions]]
 id = "cuc-q2"
@@ -28,23 +28,23 @@ kind = "choice"
 image = "fleurs-cucurbitacees-choux.webp"
 prompt = "Sur la partie droite de cette planche, un chou flétrit en plein soleil malgré un sol humide et ses racines portent de grosses galles bosselées (hernie du chou). Quelles conditions favorisent cette maladie ?"
 options = [
-  "Un sol très sec et très calcaire à pH 7,8.",
-  "Un sol acide (pH < 6,2), humide/mal drainé et des retours trop rapprochés de Brassicacées (y compris moutarde ou radis fourrager).",
-  "La présence de coccinelles sur les feuilles.",
-  "Le fait de repiquer le chou jusqu'aux cotylédons."
+  "Un sol très calcaire (pH > 7,6), sec en surface et enrichi en compost trop riche en potassium.",
+  "Un sol acide (pH < 6,2), mal drainé et des retours trop rapprochés de Brassicacées sur la planche.",
+  "Un repiquage trop profond jusqu'aux cotylédons accompagné d'un paillage organique épais dès mai.",
+  "Des températures estivales dépassant 30 °C associées à un arrosage par aspersion en soirée."
 ]
 correct_index = 1
-explanation = "Les spores de Plasmodiophora brassicae survivent plus de 10 ans dans le sol et explosent en sol acide et humide : rotation ≥ 4 ans, drainage et pH autour de 6,8–7,2 sont les meilleures armes."
+explanation = "Les spores de Plasmodiophora brassicae survivent plus de 10 ans dans le sol et explosent en sol acide et humide : rotation ≥ 4 ans (en comptant moutarde et radis fourrager), drainage et pH autour de 6,8–7,2 sont les meilleures armes."
 
 [[questions]]
 id = "cuc-q4"
 kind = "choice"
 prompt = "Pourquoi supprime-t-on les 3 à 4 tout premiers fruits et gourmands situés sur les 40 premiers centimètres d'un concombre conduit à la verticale ?"
 options = [
-  "Parce que ces fruits sont toxiques.",
-  "Pour permettre au jeune plant de bâtir un système racinaire et un feuillage puissants avant de supporter une fructification continue sur 1,80 m de haut.",
-  "Pour empêcher le concombre de grimper sur le treillis.",
-  "Uniquement pour les donner aux limaces."
+  "Pour éviter que les fruits bas ne touchent le sol humide et ne propagent l'oïdium.",
+  "Pour que le plant bâtisse racines et feuillage puissants avant de porter une récolte continue.",
+  "Parce que les tout premiers fruits issus de la tige principale sont naturellement amers et fibreux.",
+  "Pour stimuler la ramification basse et obtenir trois tiges principales grimpant sur le treillis."
 ]
 correct_index = 1
 explanation = "En conduite verticale, sacrifier les 3 premiers fruits du bas double la vigueur du pied et prolonge la récolte de fruits droits et sains sur tout l'été."
@@ -54,10 +54,10 @@ id = "cuc-q5"
 kind = "choice"
 prompt = "À l'intérieur de la tige de vos brocolis, le cœur devient creux et brunâtre (sans aucun insecte visible). Quelle est la piste agronomique prioritaire ?"
 options = [
-  "Une attaque de doryphores.",
-  "Une carence en bore (souvent aggravée par un sol trop sec ou un chaulage brutal) → entretenir compost mûr riche en oligo-éléments et fraîcheur régulière sous paillis.",
-  "Un excès d'ombre en hiver.",
-  "La piéride du chou."
+  "Une pourriture bactérienne vasculaire causée par un excès d'eau stagnante au collet.",
+  "Une carence en bore, souvent aggravée par un sol trop sec ou un chaulage brutal.",
+  "Un excès d'azote rapide qui fait croître la moelle plus vite que l'épiderme de la tige.",
+  "Un stress thermique nocturne provoquant l'éclatement interne des vaisseaux conducteurs."
 ]
 correct_index = 1
 explanation = "Les Brassicacées (brocoli, chou-fleur, navet) sont particulièrement sensibles au manque de bore disponible : humus régulier et sol frais sous paillis préviennent ce trouble."

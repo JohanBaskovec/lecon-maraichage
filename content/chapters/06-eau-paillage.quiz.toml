@@ -23,7 +23,7 @@ options = [
   "Un petit arrosage quotidien chaque soir pour maintenir les 3 premiers centimètres humides",
   "Des arrosages légers en pluie fine à midi afin de rafraîchir le feuillage au pic de chaleur",
   "Des arrosages fréquents sur terre nue afin de surveiller facilement la couleur de la surface",
-  "Des arrosages copieux et espacés tous les 3 à 5 jours, versés lentement au pied sous paillis"
+  "Des arrosages copieux tous les 3 à 5 jours, versés lentement au pied sous le paillis"
 ]
 correct_index = 3
 explanation = "Un arrosage copieux (10–15 L/m²) humecte le sol sur 15–20 cm de profondeur et incite les racines à plonger chercher cette réserve fraîche, tandis que le paillis divise l'évaporation par 2 à 3."
@@ -41,9 +41,9 @@ id = "eau-q4"
 image = "arrosage-pied-tomate.webp"
 prompt = "Pourquoi évite-t-on de mouiller le feuillage des tomates et pommes de terre lors de l'arrosage, surtout en fin de journée ?"
 options = [
-  "Parce qu'un film d'eau prolongé la nuit permet aux spores de mildiou et d'alternariose de germer",
-  "Parce que les gouttes d'eau sur les feuilles déclenchent directement l'apparition de l'oïdium",
-  "Parce que le feuillage mouillé absorbe trop d'eau par ses stomates et fait éclater les tiges",
+  "Parce qu'un feuillage mouillé la nuit favorise la germination du mildiou et de l'alternariose",
+  "Parce que l'eau liquide sur le feuillage déclenche directement la germination des spores d'oïdium",
+  "Parce que les gouttes froides du soir bloquent la montée de sève et font fendre les fruits",
   "Parce que l'eau froide sur les feuilles bloque durablement la photosynthèse du lendemain matin"
 ]
 correct_index = 0

@@ -7,10 +7,10 @@ kind = "choice"
 image = "maladies-feuilles-diagnostic.webp"
 prompt = "Comment distinguer visuellement l'alternariose du mildiou sur une feuille de tomate ?"
 options = [
-  "L'alternariose recouvre toute la face supérieure de la feuille d'une poudre blanche farineuse très facile à essuyer.",
-  "L'alternariose forme des taches rondes à anneaux concentriques entourées d'un halo jaune, sans duvet blanc au revers.",
-  "L'alternariose attaque uniquement le dessous des fruits allongés en laissant toutes les feuilles parfaitement vertes.",
-  "L'alternariose détruit un pied entier en quarante-huit heures dès la première rosée fraîche du mois de juin."
+  "Elle couvre la face supérieure des feuilles d'un feutrage blanc farineux facile à essuyer.",
+  "Elle forme des taches rondes à anneaux concentriques et halo jaune, sans duvet au revers.",
+  "Elle nécrose uniquement le dessous des fruits allongés en laissant les feuilles bien vertes.",
+  "Elle noircit tiges et bouquets en 48 heures avec un fin duvet pâle au revers des feuilles."
 ]
 correct_index = 1
 explanation = "Les taches en « cible » (anneaux concentriques + halo jaune) sur les feuilles basses caractérisent l'alternariose, beaucoup moins fulgurante que le mildiou (taches irrégulières brun-olive + duvet pâle au revers)."
@@ -21,10 +21,10 @@ kind = "choice"
 image = "troubles-physiologiques-tomate.webp"
 prompt = "Quelle est la cause la plus fréquente de la nécrose apicale (« cul noir ») sur les tomates ?"
 options = [
-  "Une bactérie transportée par les coccinelles lorsque les températures dépassent 25 °C en plein été.",
-  "Une attaque d'oïdium qui descend depuis les fleurs fanées jusqu'au bas du fruit pendant la nuit.",
-  "Un arrosage irrégulier qui bloque le transport du calcium par la sève brute vers le bout du jeune fruit.",
-  "Un excès d'ombre sous le paillis qui empêche la peau du fruit de fabriquer assez de chlorophylle."
+  "Un champignon du sol qui remonte par les racines dès que la terre dépasse 25 °C en été.",
+  "Une attaque de mildiou localisée qui débute par le bas du fruit lors des nuits humides.",
+  "Un arrosage irrégulier qui freine l'apport de calcium par la sève vers le bout du fruit.",
+  "Une carence en azote provoquée par un paillage trop épais au pied des variétés allongées."
 ]
 correct_index = 2
 explanation = "Le « cul noir » est un trouble physiologique, pas une maladie ! Le calcium voyage uniquement dans l'eau absorbée par les racines : pailler épais et arroser régulièrement résout le problème pour les bouquets suivants."
@@ -41,10 +41,10 @@ id = "mal-q4"
 kind = "choice"
 prompt = "Pourquoi un simple toit transparent ouvert sur les quatre côtés protège-t-il si efficacement les tomates du mildiou ?"
 options = [
-  "Parce que le toit élève la température au-dessus de 45 °C chaque après-midi pour stériliser le feuillage.",
-  "Parce qu'il empêche les insectes piqueurs de venir déposer les spores du mildiou sur les tiges vertes.",
-  "Parce qu'il bloque les rayons ultraviolets qui déclenchent la germination des spores dans les feuilles.",
-  "Parce qu'il garde le feuillage au sec tout en laissant circuler le vent, privant l'oomycète d'eau liquide."
+  "Il accumule assez de chaleur sous la bâche pour empêcher les spores de survivre l'après-midi.",
+  "Il limite le passage des insectes piqueurs qui transmettent le mildiou d'un pied à l'autre.",
+  "Il filtre les rayons ultraviolets qui fragilisent la cuticule et ouvrent la porte au mildiou.",
+  "Il garde les feuilles au sec tout en laissant l'air circuler, privant l'oomycète d'eau liquide."
 ]
 correct_index = 3
 explanation = "Les spores de Phytophthora infestans ont besoin d'eau liquide persistante sur la feuille pour germer. Un abri parapluie ouvert coupe la pluie tout en évitant la condensation d'une serre fermée."

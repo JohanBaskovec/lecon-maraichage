@@ -32,7 +32,7 @@ Le *dry-farming* n'a rien de magique : il ne fonctionne **que** si trois conditi
 
 ## 3. Oyas, goutte-à-goutte enterré et brise-vent : l'eau chirurgicale
 
-Lorsque votre sol est trop sableux ou superficiel pour le *dry-farming* pur, chaque litre d'eau disponible doit atteindre les racines avec **zéro évaporation** (voir aussi [Chapitre 15.2](/cours/irrigation-technique-reseau) et [Chapitre 20.2](/cours/eau-hors-reseau-plastiques)).
+Lorsque votre sol est trop sableux ou superficiel pour le *dry-farming* pur, chaque litre d'eau disponible doit atteindre les racines avec **zéro évaporation** (voir aussi [Chapitre 16.2](/cours/irrigation-technique-reseau) et [Chapitre 20.2](/cours/eau-hors-reseau-plastiques)).
 
 | Dispositif | Principe physique | Économie d'eau | Idéal pour |
 | --- | --- | --- | --- |

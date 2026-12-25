@@ -7,10 +7,10 @@ kind = "choice"
 image = "schema-test-vess-microbio.webp"
 prompt = "Lors d'un test bêche VESS, vous extrayez un bloc grisâtre compact (score Sq5) sentant la vase, avec des racines qui s'aplatissent à l'horizontale dès 8 cm de profondeur. Quel est le problème majeur ?"
 options = [
-  "Votre sol est trop riche en vers de terre.",
-  "Une compaction sévère et une asphyxie (anaérobiose / manque d'oxygène) qui empêchent l'eau et les racines de descendre.",
-  "Un excès de grumeaux poreux.",
-  "Un excès de mycorhizes forestières."
+  "Une carence sévère en azote nitrique empêchant les racines secondaires de s'allonger en profondeur.",
+  "Une compaction sévère avec asphyxie (anaérobiose), qui bloque l'eau et la descente racinaire.",
+  "Un excès de matière organique ligneuse mal décomposée formant une barrière hydrophobe en surface.",
+  "Une salinisation de surface due à des arrosages répétés à l'eau calcaire en été."
 ]
 correct_index = 1
 explanation = "La teinte gris-bleutée, l'odeur soufrée/de vase et les racines bloquées à angle droit signent une asphyxie grave (Sq5) : drainage, arrêt du tassement et reconstruction organique s'imposent."
@@ -21,10 +21,10 @@ kind = "choice"
 image = "microbiologie-sol-vess.webp"
 prompt = "Quelle substance protéique sécrétée par les champignons mycorhiziens agit comme une « colle imperméable » empêchant les grumeaux du sol d'éclater en boue sous un gros orage ?"
 options = [
-  "La chlorophylle.",
-  "La glomaline.",
-  "Le bicarbonate de soude.",
-  "Le sulfate de cuivre."
+  "La lignine, polymère fibreux qui renforce mécaniquement les particules argileuses.",
+  "La glomaline, glycoprotéine qui cimente argiles, limons et humus en agrégats stables à l'eau.",
+  "La subérine, cire végétale relarguée par les racines mortes pour imperméabiliser la rhizosphère.",
+  "La chitine, polysaccharide structural qui relie les grains de sable autour des galeries de vers."
 ]
 correct_index = 1
 explanation = "La glomaline enrobe et cimente durablement argiles, limons et matières organiques en agrégats poreux stables à l'eau — c'est le meilleur rempart contre la croûte de battance !"
@@ -34,10 +34,10 @@ id = "ves-q3"
 kind = "choice"
 prompt = "Pourquoi un passage annuel de motoculteur favorise-t-il une hyper-dominance bactérienne et l'explosion des adventices annuelles pionnières ?"
 options = [
-  "Parce que le motoculteur sème des bactéries venant du réservoir d'essence.",
-  "Parce que les fraises rotatives pulvérisent les longs filaments fragiles (hyphes) des champignons du sol tout en stimulant les bactéries à multiplication éclair.",
-  "Parce que les champignons ne poussent qu'en plein désert.",
-  "Parce que les fraises abaissent le pH à 2."
+  "Parce que le brassage détruit les mycorhizes en abaissant brutalement le pH sous le seuil de 5.",
+  "Parce que les fraises pulvérisent les longs hyphes fongiques tout en stimulant les bactéries rapides.",
+  "Parce que les vibrations chassent les champignons en profondeur au-delà de la zone racinaire.",
+  "Parce que l'aération excessive oxyde les spores bactériennes et libère l'azote des engrais verts."
 ]
 correct_index = 1
 explanation = "Les filaments fongiques sont physiquement broyés par les lames rotatives ; ne plus retourner le sol et pailler ramène le précieux équilibre F:B ≈ 1:1 des légumes potagers."
@@ -47,10 +47,10 @@ id = "ves-q4"
 kind = "choice"
 prompt = "Que mesure exactement le « test du slip » (carré de tissu 100 % coton enterré 60 jours à 12 cm au printemps) ?"
 options = [
-  "La teneur exacte en potassium minéral.",
-  "L'activité biologique réelle des micro-organismes cellulolytiques (bactéries et champignons capables de digérer la cellulose végétale).",
-  "La présence de métaux lourds dans le sous-sol.",
-  "La profondeur de la nappe phréatique."
+  "La réserve utile en eau et la vitesse de drainage interne du sol sur les vingt premiers centimètres.",
+  "L'activité réelle des micro-organismes cellulolytiques capables de digérer la cellulose végétale.",
+  "Le taux de matière organique humifiée déjà stabilisée dans le complexe argilo-humique du sol.",
+  "La richesse du sol en azote nitrique et en potassium immédiatement assimilables par les légumes."
 ]
 correct_index = 1
 explanation = "Le coton étant presque de la cellulose pure, sa vitesse de décomposition en 60 jours mesure directement la vigueur digestive de votre microbiote du sol !"

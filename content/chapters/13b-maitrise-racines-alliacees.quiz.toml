@@ -7,10 +7,10 @@ kind = "choice"
 image = "poireau-oignon-curing.webp"
 prompt = "Que démontrent les essais agronomiques comparatifs sur la tradition de « l'habillage sévère » des poireaux (couper court les racines et la moitié des feuilles au repiquage) ?"
 options = [
-  "Couper 90 % des racines double la vitesse de reprise.",
-  "Mutiler sévèrement racines et feuillage retarde la reprise de 10 à 15 jours et réduit le calibre : mieux vaut conserver ~80 % du chevelu racinaire en ne rafraîchissant que les pointes trop longues.",
-  "Le poireau ne peut reprendre que si on supprime toutes ses racines.",
-  "L'habillage rend le poireau totalement immunisé contre la mouche mineuse."
+  "Tailler court racines et feuillage provoque un choc stimulant qui accélère la reprise et grossit le fût.",
+  "Elle retarde la reprise de 10 à 15 jours et réduit le calibre : mieux vaut garder ~80 % des racines.",
+  "Elle n'a aucun effet sur le calibre mais bloque l'installation de la teigne et de la mouche mineuse.",
+  "Elle est indispensable en sol argileux lourd pour empêcher le pourrissement du plateau racinaire."
 ]
 correct_index = 1
 explanation = "Chaque racine saine conservée pompe aussitôt eau et minéraux ; on ne raccourcit que ce qui empêcherait le plant de descendre droit au fond du trou du plantoir."
@@ -21,10 +21,10 @@ kind = "choice"
 image = "legume-oignon.webp"
 prompt = "En juin, la moitié de vos oignons plantés au printemps à partir de gros bulbilles (22 mm) émettent brusquement une haute tige florale creuse. Quelle en est la cause biologique ?"
 options = [
-  "Une attaque d'altises.",
-  "La vernalisation : des bulbilles trop gros (> 18 mm) ayant subi le froid printanier s'induisent en fleur (comportement de bisannuelle) au lieu de former un bulbe de garde.",
-  "Un manque de soleil en juin.",
-  "Un excès d'ombre sous un voile P17."
+  "Un stress hydrique prolongé au printemps, qui déclenche une floraison de survie prématurée.",
+  "La vernalisation : des bulbilles trop gros (> 18 mm) exposés au froid printanier s'induisent en fleur.",
+  "Un excès d'azote minéral en début de culture, qui privilégie la hampe florale au détriment du bulbe.",
+  "Une plantation trop superficielle exposant le collet au rayonnement solaire dès le mois d'avril."
 ]
 correct_index = 1
 explanation = "Les petits bulbilles (< 16 mm) ou les oignons issus de semis en mini-mottes ne sont pas vernalisés par le froid de printemps et grossissent sans monter à graines."
@@ -41,23 +41,23 @@ id = "rac-q4"
 kind = "choice"
 prompt = "Quelle précaution pendant les 15 jours de séchage (curing) et de stockage permet de garder ses oignons jaunes 8 à 10 mois sans pourriture ni germination précoce ?"
 options = [
-  "Arroser jusqu'à la veille de l'arrachage puis stocker à 7 °C en cave humide.",
-  "Stopper l'arrosage 3 semaines avant récolte, laisser sécher 10–15 jours à l'ombre ventilée jusqu'à collet parcheminé, puis stocker au sec absolu entre 12 et 15 °C (éviter 5–10 °C).",
-  "Laver chaque oignon à grande eau puis l'enfermer dans un sac plastique hermétique.",
-  "Coucher brutalement toutes les tiges encore vertes dès le 15 juin."
+  "Maintenir l'arrosage jusqu'à la récolte, puis stocker en cave fraîche à 6–8 °C.",
+  "Arrêter l'eau 3 semaines avant récolte, sécher à collet sec, puis stocker au sec à 12–15 °C.",
+  "Coucher les tiges encore vertes dès la mi-juin, laver les bulbes à l'eau claire et les mettre au frais.",
+  "Récolter dès le jaunissement des pointes, sécher en plein soleil brûlant et conserver en bac fermé."
 ]
 correct_index = 1
-explanation = "Le collet parfaitement sec bloque la pourriture grise (Botrytis), et la plage 12–15 °C au sec évite la plage 5–10 °C qui lève la dormance germinative de l'oignon."
+explanation = "Stopper l'arrosage 3 semaines avant récolte puis sécher 10–15 jours à l'ombre ventilée jusqu'à collet parcheminé bloque la pourriture grise (Botrytis) ; stocker au sec à 12–15 °C évite la plage 5–10 °C qui lève la dormance germinative."
 
 [[questions]]
 id = "rac-q5"
 kind = "choice"
 prompt = "Comment empêcher la surface d'un semis de carottes ou de panais de sécher pendant ses 15 à 25 jours de germination lente en avril ?"
 options = [
-  "Enterrer les graines à 5 cm de profondeur.",
-  "Poser une toile de jute humide (ou planche légère) sur le rang après faux-semis et plombage, brumiser légèrement tous les 2 jours et retirer aussitôt dès les premiers brins verts.",
-  "Ajouter 5 cm de fumier de cheval frais directement dans le sillon.",
-  "Éclaircir en plein midi par temps chaud et laisser les fanes coupées sur place."
+  "Semer les graines plus profondément (3 à 4 cm) afin qu'elles profitent de la fraîcheur du sous-sol.",
+  "Poser une toile de jute humide après plombage, brumiser tous les 2 jours et retirer à la levée.",
+  "Incorporer une épaisse couche de fumier frais dans le sillon pour retenir l'humidité par capillarité.",
+  "Arroser abondamment une fois par semaine au jet fort afin de maintenir une croûte protectrice en surface."
 ]
 correct_index = 1
 explanation = "La toile de jute maintient l'humidité constante dans les 5 premiers millimètres sans battance ; une inspection matinale dès J+8 permet de la retirer pile à la levée."

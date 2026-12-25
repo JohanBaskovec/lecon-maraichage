@@ -7,10 +7,10 @@ kind = "choice"
 image = "schema-chambre-froide-lowtech.webp"
 prompt = "Dans une chambre froide artisanale pilotée par un régulateur à deux sondes (système type CoolBot) relié à un climatiseur standard, quel est le rôle crucial de la deuxième sonde placée sur les ailettes ?"
 options = [
-  "Elle sert à chauffer les tomates à 25 °C.",
-  "Elle détecte l'approche de 0 °C sur l'évaporateur et coupe brièvement le compresseur pour empêcher la formation de glace (givre) tout en maintenant la pièce à 4 °C.",
-  "Elle mesure le taux de sucre des carottes.",
-  "Elle remplace l'isolation des murs."
+  "Elle régule l'hygrométrie ambiante autour de 90 % afin d'éviter le flétrissement des feuilles.",
+  "Elle détecte l'approche de 0 °C sur l'évaporateur et coupe brièvement le compresseur contre le givre.",
+  "Elle accélère le ventilateur intérieur pour homogénéiser la température entre le sol et le plafond.",
+  "Elle mesure la consommation électrique du compresseur pour limiter la puissance en heures pleines."
 ]
 correct_index = 1
 explanation = "Sans sonde antigivre, un climatiseur forcé à 4 °C se transforme vite en bloc de glace inefficace : la seconde sonde pilote des micro-dégivrages automatiques très économes."
@@ -21,10 +21,10 @@ kind = "choice"
 image = "autoconstruction-abris-froid.webp"
 prompt = "Pourquoi faut-il isoler AUSSI le sol (en plus des murs et du plafond) lors de l'autoconstruction d'une petite chambre froide à 4 °C ?"
 options = [
-  "Uniquement pour l'esthétique.",
-  "Parce que la terre ou une dalle béton reste vers 13–16 °C : sans isolant sous le plancher, la chaleur remonte en continu par le sol et fait tourner le climatiseur presque sans arrêt.",
-  "Pour empêcher les carottes de pousser dans le béton.",
-  "Parce que le froid monte toujours au plafond."
+  "Parce que l'humidité du sol fait gonfler les caisses en bois et favorise le développement du givre.",
+  "Parce qu'une dalle reste vers 13–16 °C et réchauffe la pièce en continu sans isolant au plancher.",
+  "Parce que la chaleur s'accumule surtout près du sol tandis que l'air refroidi monte vers le plafond.",
+  "Parce que le béton nu absorbe la vapeur d'eau et fait chuter l'hygrométrie sous 50 %."
 ]
 correct_index = 1
 explanation = "Une isolation continue sur les 6 faces (y compris le sol !) et un joint de porte étanche divisent par deux la consommation électrique d'une chambre froide."
@@ -34,10 +34,10 @@ id = "low-q3"
 kind = "choice"
 prompt = "Quels légumes ne doivent JAMAIS entrer dans une chambre froide à 4 °C sous peine de perdre goût, texture et de pourrir rapidement (chilling injury) ?"
 options = [
-  "Carottes, radis, laitues et épinards.",
-  "Tomates, aubergines, courges, patates douces et basilic (qui se conservent plutôt à 12–15 °C).",
-  "Poireaux et choux kale.",
-  "Mâche et mesclun essoré."
+  "Les carottes lavées, radis bottes, laitues pommées et épinards frais récoltés le matin à la fraîche.",
+  "Les tomates, aubergines, courges, patates douces et basilic, à garder plutôt vers 12–15 °C.",
+  "Les poireaux d'hiver, choux kale, betteraves rouges et céleris-raves de garde.",
+  "La mâche, la roquette, le mesclun essoré et les jeunes pousses d'épinard en caisses perforées."
 ]
 correct_index = 1
 explanation = "Les cultures tropicales/chaleur (tomate, basilic, patate douce, courge, aubergine) subissent des lésions cellulaires irréversibles sous 10–12 °C !"
@@ -47,13 +47,13 @@ id = "low-q4"
 kind = "choice"
 prompt = "Quel est l'intérêt majeur d'une chenille maraîchère (tunnel léger à bâche tenue par cordes et non enterrée) sur une petite surface ?"
 options = [
-  "Elle coûte 3 fois plus cher qu'une serre en verre.",
-  "Elle coûte 4 à 5 fois moins cher, s'aère en 2 minutes en relevant la bâche entre les cordes et peut se déplacer sur une autre planche pour rompre les cycles de maladies.",
-  "Elle résiste aux ouragans de 200 km/h sans aucun ancrage.",
-  "Elle empêche complètement la lumière de passer."
+  "Elle supporte des charges de neige importantes et dure vingt ans sans jamais remplacer la bâche.",
+  "Elle coûte 4 à 5 fois moins cher, s'aère vite entre cordes et se déplace entre planches.",
+  "Elle assure une étanchéité thermique équivalente à une serre en verre chauffée au cœur de l'hiver.",
+  "Elle accueille les tomates hautes tout en permettant de palisser directement sur les arceaux légers."
 ]
 correct_index = 1
-explanation = "Légère, économique et mobile, la chenille maraîchère est l'outil idéal pour allonger les saisons sans endetter un jeune projet."
+explanation = "Légère, économique et mobile (permettant de rompre les cycles de maladies d'une planche à l'autre), la chenille maraîchère est l'outil idéal pour allonger les saisons sans endetter un jeune projet."
 
 [[questions]]
 id = "low-q5"

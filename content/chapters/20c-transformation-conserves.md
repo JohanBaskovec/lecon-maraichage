@@ -1,4 +1,4 @@
-Récolter 40 kg de tomates, 15 kg de haricots verts et 20 courgettes en août est un bonheur… à condition de ne rien gaspiller et de savoir **nourrir votre foyer tout l'hiver en toute sécurité sanitaire** ! Après avoir découvert la lacto-fermentation et le silo frais au [Chapitre 9.3](/cours/conservation-lactofermentation) et la chaîne post-récolte au [Chapitre 16.2](/cours/ergonomie-recolte-lavage-stockage), ce dernier chapitre complète votre maîtrise des **quatre grandes techniques de conservation longue durée** : **stérilisation sûre (et règle vitale anti-botulisme)**, **déshydratation solaire**, **congélation blanchie** et **pickles au vinaigre**.
+Récolter 40 kg de tomates, 15 kg de haricots verts et 20 courgettes en août est un bonheur… à condition de ne rien gaspiller et de savoir **nourrir votre foyer tout l'hiver en toute sécurité sanitaire** ! Après avoir découvert la lacto-fermentation et le silo frais au [Chapitre 10.4](/cours/conservation-lactofermentation) et la chaîne post-récolte au [Chapitre 16.3](/cours/ergonomie-recolte-lavage-stockage), ce dernier chapitre complète votre maîtrise des **quatre grandes techniques de conservation longue durée** : **stérilisation sûre (et règle vitale anti-botulisme)**, **déshydratation solaire**, **congélation blanchie** et **pickles au vinaigre**.
 
 ## 1. Stérilisation en bocaux : la règle de sécurité VITALE du pH 4,6 (botulisme)
 
@@ -62,7 +62,7 @@ Contrairement à la lacto-fermentation (qui repose sur le sel et les bactéries 
 
 | Légume en surplus | Méthode n° 1 recommandée | Alternative excellente |
 | --- | --- | --- |
-| **Tomates** | Coulis / tomates pelées **acidifiées (citron) au bain-marie** | **Déshydratation solaire** en pétales (puis huile ou sec) |
+| **Tomates** | Coulis / tomates pelées **acidifiées (citron) au bain-marie** | **Déshydratation solaire** en pétales (stockés à sec ; mise en huile uniquement après acidification au vinaigre ou au frigo pour quelques jours, pour écarter tout risque de botulisme) |
 | **Haricots verts & petits pois** | **Congélation blanchie (3 min)** *(ou autoclave 121 °C !)* | **Lacto-fermentation** en saumure 2 % |
 | **Choux, carottes, radis, navets** | **Lacto-fermentation** (choucroute, kimchi, pickles lactiques) | **Silo / cave fraîche** (8–10 °C) ou pickles vinaigre |
 | **Courgettes & aubergines** | **Déshydratation en tranches fines** ou ratatouille **congelée** | Pickles aigre-doux (courgettes) ou autoclave 121 °C |

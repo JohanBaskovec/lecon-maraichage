@@ -7,10 +7,10 @@ kind = "choice"
 image = "schema-vivaces-coriaces.webp"
 prompt = "Pourquoi passer le motoculteur ou la motobineuse sur une parcelle envahie de chiendent ou de liseron aggrave-t-il dramatiquement le problème ?"
 options = [
-  "Parce que le bruit attire les graines par le vent.",
-  "Parce que les fraises rotatives découpent les rhizomes en dizaines de fragments, et chaque petit tronçon pourvu d'un bourgeon dormant redonne une nouvelle plante vigoureuse !",
-  "Parce que le motoculteur fait disparaître les carottes sauvages.",
-  "Parce qu'il refroidit le sol en été."
+  "Parce que le sol affiné retient mieux la chaleur nocturne et lève la dormance des graines enfouies.",
+  "Parce que les fraises tronçonnent les rhizomes, dont chaque fragment à bourgeon redonne un pied.",
+  "Parce que le tassement sous les fraises crée une semelle humide qui élimine les plantes concurrentes.",
+  "Parce que l'oxygénation minéralise l'azote au profit exclusif des racines de surface."
 ]
 correct_index = 1
 explanation = "La fragmentation mécanique est une bouture industrielle involontaire : face aux vivaces à rhizomes, seuls la fourche-bêche (extraction entière), l'occultation longue et l'épuisement fonctionnent."
@@ -21,10 +21,10 @@ kind = "choice"
 image = "adventices-vivaces-racines.webp"
 prompt = "Quel est le moment biologiquement le plus efficace pour couper le chardon des champs (Cirsium arvense) à ras du sol afin d'épuiser son réseau racinaire ?"
 options = [
-  "Une fois que ses graines cotonneuses se sont envolées en septembre.",
-  "Juste au stade bouton floral fermé (avant l'ouverture des fleurs) : c'est l'instant exact où il a vidé ses réserves racinaires pour monter sa tige, sans avoir encore eu le temps de les recharger.",
-  "En plein mois de janvier quand il n'a plus de feuilles.",
-  "Jamais, il faut le laisser pousser 3 ans."
+  "Dès l'apparition des toutes premières feuilles en rosette au début du printemps avant montaison.",
+  "Au stade bouton floral fermé, quand ses réserves racinaires sont vidées sans avoir été rechargées.",
+  "Après la floraison d'été, quand la plante a épuisé sa sève à former ses capitules et ses graines.",
+  "À la fin de l'automne avant les gelées, afin d'empêcher les tiges sèches d'abriter les bourgeons."
 ]
 correct_index = 1
 explanation = "Au stade bouton floral, le chardon atteint son point bas énergétique annuel : une coupe rase répétée à ce stade (sans jamais laisser grainer) épuise ses racines en 2 saisons."
@@ -34,23 +34,23 @@ id = "viv-q3"
 kind = "choice"
 prompt = "Quelle durée d'occultation sous bâche d'ensilage noire 100 % opaque faut-il prévoir pour épuiser sérieusement du chiendent ou du liseron ?"
 options = [
-  "3 jours suffisent en janvier.",
-  "4 à 6 mois en saison chaude (ex. avril à septembre) pour que la chaleur force les rhizomes à germer dans le noir et à épuiser leurs réserves d'amidon.",
-  "10 minutes sous un voile blanc transparent.",
-  "Uniquement 2 semaines en décembre sous la neige."
+  "Trois à quatre semaines au printemps, le temps de priver les pousses vertes de photosynthèse.",
+  "Quatre à six mois en saison chaude, afin que les rhizomes germent dans le noir et s'épuisent.",
+  "Deux mois en plein hiver, lorsque le gel sous la bâche fragilise les bourgeons souterrains.",
+  "Six semaines sous paillis de carton seul, qui étouffe définitivement tous les organes de réserve."
 ]
 correct_index = 1
-explanation = "En hiver, les rhizomes dorment sans dépenser d'énergie : c'est l'occultation opaque en période chaude (4–6 mois) qui force les bourgeons à se vider jusqu'à épuisement."
+explanation = "En hiver, les rhizomes dorment sans dépenser d'énergie : c'est l'occultation opaque en période chaude (4–6 mois, par ex. avril à septembre) qui force les bourgeons à se vider jusqu'à épuisement."
 
 [[questions]]
 id = "viv-q4"
 kind = "choice"
 prompt = "Que faut-il faire des rhizomes frais de chiendent et de liseron que vous venez d'extraire à la fourche-bêche pour ne JAMAIS recontaminer votre jardin ?"
 options = [
-  "Les jeter frais tels quels dans votre tas de compost domestique froid.",
-  "Les noyer 3 semaines dans un bidon d'eau (macération qui tue 100 % des bourgeons) OU les sécher à mort en plein soleil sur une dalle jusqu'à ce qu'ils soient cassants comme de la paille.",
-  "Les utiliser en paillis frais au pied des fraisiers.",
-  "Les broyer finement à la tondeuse sur la planche de salades."
+  "Les enfouir au cœur du compost domestique froid afin que l'humidité accélère leur décomposition.",
+  "Les noyer 3 semaines dans un bidon d'eau ou les sécher à mort en plein soleil sur une dalle.",
+  "Les étaler en paillis de surface dans les allées enherbées pour bloquer les annuelles estivales.",
+  "Les hacher finement à la tondeuse puis les incorporer légèrement en surface comme engrais vert."
 ]
 correct_index = 1
 explanation = "Dans un compost froid, un rhizome frais de chiendent ou de liseron survit tranquillement et revient partout à l'épandage ! Noyade prolongée ou dessiccation totale sur dalle assurent zéro reprise."

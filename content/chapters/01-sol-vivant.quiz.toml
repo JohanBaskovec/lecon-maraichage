@@ -7,10 +7,10 @@ id = "sol-q1"
 image = "test-boule-main.webp"
 prompt = "En maraîchage biologique manuel, quel est le rôle principal du maraîcher vis-à-vis du sol ?"
 options = [
-  "Nourrir et protéger la vie du sol, qui alimente ensuite les légumes",
-  "Apporter des engrais solubles à chaque arrosage pour les racines",
+  "Nourrir et protéger la vie du sol, qui alimente les légumes",
+  "Apporter des engrais minéraux solubles directement à chaque arrosage",
   "Retourner profondément la terre à l'automne pour aérer le sous-sol",
-  "Maintenir la surface totalement nue et ratissée entre les cultures"
+  "Maintenir la surface nue et finement ratissée entre chaque culture"
 ]
 correct_index = 0
 explanation = "Un sol vivant fonctionne comme un écosystème : bactéries, champignons et vers de terre transforment la matière organique (compost, paillis) en nutriments assimilables par les racines."

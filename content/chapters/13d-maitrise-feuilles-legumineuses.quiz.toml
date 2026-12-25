@@ -7,10 +7,10 @@ kind = "choice"
 image = "legume-laitue.webp"
 prompt = "En plein mois de juillet (terre à 28 °C), vos graines de laitues neuves refusent totalement de germer. Comment lever immédiatement cette thermodormance ?"
 options = [
-  "Les enterrer à 4 cm de profondeur en plein soleil.",
-  "Les semer en mottes/godets à l'ombre fraîche (16–20 °C) pendant 72 h (ou les passer 24 h sur essuie-tout humide au réfrigérateur avant le semis du soir).",
-  "Arroser le sillon à l'eau bouillante.",
-  "Multiplier par trois la dose de compost frais."
+  "Les semer à 3 cm de profondeur sous un paillage opaque afin de bloquer totalement la lumière.",
+  "Les démarrer 72 h au frais (16–20 °C) à l'ombre, ou 24 h sur papier humide au réfrigérateur.",
+  "Les faire tremper 24 h dans une eau tiède à 30 °C pour ramollir leur enveloppe.",
+  "Doubler l'apport de compost mûr en surface et arroser abondamment deux fois par jour au soleil."
 ]
 correct_index = 1
 explanation = "Passé 24–25 °C, les graines de laitue se mettent en dormance de survie : 72 h au frais (< 20 °C) suffisent à faire sortir la radicule avant de remettre au lumineux."
@@ -21,10 +21,10 @@ kind = "choice"
 image = "mesclun-chicoree-nodosites.webp"
 prompt = "En coupant une nodosité sur une racine de haricot en fleur (à droite sur la planche), son intérieur apparaît rose vif / rouge sang. Que signifie cette couleur ?"
 options = [
-  "Une pourriture fongique grave : arrachez tout le rang.",
-  "La symbiose avec les bactéries Rhizobium est pleinement active (présence de léghémoglobine) et fixe gratuitement l'azote N₂ de l'air !",
-  "Un manque de calcium.",
-  "La présence de larves de mouche des semis."
+  "Une infection fongique vasculaire débutante qui nécrose les racines avant la formation des gousses.",
+  "La symbiose avec les bactéries Rhizobium est active et fixe efficacement l'azote N₂ de l'air.",
+  "Une sénescence avancée des nodosités indiquant que la plante a cessé de fixer l'azote atmosphérique.",
+  "Une accumulation de fer ferrique en sol acide bloquant l'absorption du phosphore."
 ]
 correct_index = 1
 explanation = "La léghémoglobine rosée protège l'enzyme nitrogénase contre l'oxygène et témoigne d'une fixation symbiotique d'azote en plein fonctionnement."
@@ -35,10 +35,10 @@ kind = "choice"
 image = "mesclun-chicoree-nodosites.webp"
 prompt = "Pour réussir le blanchiment d'une chicorée scarole (au centre de la planche) sans la faire pourrir de l'intérieur, quelle précaution est indispensable ?"
 options = [
-  "Lier les feuilles ou poser la cloche après un gros arrosage par le dessus.",
-  "Opérer uniquement sur feuillage parfaitement SEC (jamais mouillé de rosée ou de pluie) pendant 10 à 15 jours avant récolte.",
-  "Laisser la cloche en place pendant 3 mois d'affilée.",
-  "Couper toutes les racines avant de poser la cloche."
+  "Lier les feuilles juste après un arrosage copieux afin que le cœur reste bien turgescent.",
+  "Lier ou coiffer uniquement sur feuillage parfaitement sec, pendant 10 à 15 jours avant récolte.",
+  "Poser une cloche opaque dès la reprise au repiquage et la maintenir jusqu'à la récolte finale.",
+  "Butter la plante avec de la terre humide jusqu'au sommet des feuilles dès septembre."
 ]
 correct_index = 1
 explanation = "Lier une scarole humide emprisonne l'eau dans le cœur et provoque une pourriture en 72 h : on lie ou coiffe toujours l'après-midi par temps sec."
@@ -55,10 +55,10 @@ id = "feu-q5"
 kind = "choice"
 prompt = "Pourquoi obtient-on souvent des nodosités blanches et inactives si l'on sème des haricots ou des pois sur une planche couverte de 5 cm de compost frais ou de fumier ?"
 options = [
-  "Parce que le compost tue toutes les graines de haricot.",
-  "Parce que lorsque le sol regorge déjà d'azote minéral facile, la plante cesse d'alimenter ses bactéries Rhizobium en sucres : les Fabacées se sèment en Année 4 sans apport d'azote !",
-  "Parce que les haricots ne consomment jamais d'azote.",
-  "Parce que les bactéries Rhizobium ne vivent que sur les feuilles."
+  "Parce que la chaleur de fermentation du compost frais détruit les souches locales de Rhizobium.",
+  "Parce qu'en présence d'azote facile, la plante cesse de nourrir ses Rhizobium en sucres.",
+  "Parce que les acides humiques du compost empêchent les poils absorbants de capter l'oxygène.",
+  "Parce que les Fabacées exigent un pH très acide que l'apport de compost organique neutralise."
 ]
 correct_index = 1
 explanation = "La symbiose coûte du carbone à la plante : elle ne la maintient activement que lorsque l'azote libre du sol est modéré (Année 4 de rotation)."

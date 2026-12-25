@@ -23,7 +23,7 @@ options = [
   "Couper les tiges au ras du sol et laisser les racines en terre pour nourrir la vie du sol",
   "Arracher tout le plant avec ses racines afin d'éviter la pourriture des nodosités en hiver",
   "Bêcher profondément pour enfouir tiges et racines à 25 cm et libérer tout l'azote en une fois",
-  "Tasser fortement la terre au pied des tiges sèches pour bloquer la repousse des adventices"
+  "Arracher les plants entiers et les sécher au soleil avant de les incorporer dans le compost"
 ]
 correct_index = 0
 explanation = "Même si la récolte des gousses de haricot exporte 70 à 85 % de l'azote fixé, couper les tiges au ras du sol sans arracher les racines est un excellent réflexe en non-travail du sol : les racines aèrent la terre, nourrissent les micro-organismes et laissent un précieux reliquat d'azote."
@@ -43,7 +43,7 @@ prompt = "Pourquoi la phacélie est-elle un engrais vert particulièrement prati
 options = [
   "Parce qu'elle fixe directement l'azote de l'air grâce à des nodosités rosées sur ses racines",
   "Parce qu'elle appartient aux Brassicacées et nettoie le sol avant une culture de choux pommés",
-  "Parce qu'elle reste vivace plusieurs hivers sans jamais demander de semis ni de fauchage manuel",
+  "Parce qu'elle reste vivace plusieurs hivers et repousse chaque printemps sans nouveau semis",
   "Parce qu'elle n'est cousine d'aucun légume courant, structure le sol et se détruit facilement"
 ]
 correct_index = 3

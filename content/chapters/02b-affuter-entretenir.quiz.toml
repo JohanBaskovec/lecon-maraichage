@@ -30,7 +30,7 @@ prompt = "Quelle est la méthode la plus sûre et durable pour nettoyer et prot�
 options = [
   "Décaper dans un seau de sable sec puis essuyer avec une huile non siccative",
   "Mélanger de l'huile de lin dans du sable fin pour nettoyer et huiler d'un coup",
-  "Rincer longuement les lames à l'eau froide puis les ranger encore humides",
+  "Laver les lames au jet d'eau puis les laisser sécher à l'air libre au cabanon",
   "Enduire généreusement l'acier d'huile de tournesol de cuisine avant rangement"
 ]
 correct_index = 0
@@ -42,9 +42,9 @@ id = "ent-q4"
 image = "manche-frene-huile-lin.webp"
 prompt = "Pourquoi privilégie-t-on l'huile de lin plutôt qu'un vernis brillant pour entretenir les manches en frêne ?"
 options = [
-  "Elle alourdit le bois pour mieux enfoncer la lame dans les sols argileux",
+  "Elle durcit la surface du bois en formant une croûte étanche et brillante",
   "Elle nourrit et protège le bois en profondeur sans former de film glissant",
-  "Elle empêche totalement les chiffons huilés de chauffer dans un bac fermé",
+  "Elle sèche à froid sans aucun risque d'échauffement des chiffons rangés",
   "Elle évite d'avoir à poncer les échardes ou à vérifier le serrage des cales"
 ]
 correct_index = 1

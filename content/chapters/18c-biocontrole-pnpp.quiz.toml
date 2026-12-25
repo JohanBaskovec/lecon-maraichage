@@ -7,10 +7,10 @@ kind = "choice"
 image = "schema-pnpp-biocontrole.webp"
 prompt = "Pourquoi faut-il préparer la prêle des champs en décoction (bouillie 20–30 minutes après trempage) plutôt qu'en simple infusion tiède ?"
 options = [
-  "Pour obtenir une belle couleur violette.",
-  "Parce que la silice contenue dans les tiges de prêle ne se libère efficacement dans l'eau qu'à l'ébullition prolongée — et cette décoction s'utilise en PRÉVENTIF pour renforcer l'épiderme des feuilles.",
-  "Pour tuer instantanément les doryphores adultes par contact.",
-  "Parce que la prêle froide explose dans le pulvérisateur."
+  "Pour concentrer ses tanins fongicides et détruire par contact les spores de mildiou déjà installées.",
+  "Pour extraire la silice des tiges à l'ébullition et renforcer préventivement l'épiderme foliaire.",
+  "Pour réduire l'azote soluble des tiges qui risquerait de brûler les jeunes pousses.",
+  "Pour déclencher une fermentation lactique rapide capable de stabiliser la préparation plusieurs mois."
 ]
 correct_index = 1
 explanation = "La décoction (ébullition 20–30 min) extrait la silice qui consolide les parois cellulaires végétales : c'est un très bon renfort préventif, jamais un curatif miracle."
@@ -21,10 +21,10 @@ kind = "choice"
 image = "biocontrole-pnpp-jardin.webp"
 prompt = "À quel moment de la journée doit-on pulvériser Bacillus thuringiensis (Btk) contre de jeunes chenilles de piéride sur choux ?"
 options = [
-  "À midi en plein soleil pour qu'il sèche vite.",
-  "Le soir au coucher du soleil, en mouillant le dessous des feuilles : les UV du soleil détruisent rapidement cette bactérie, et les chenilles se nourrissent la nuit.",
-  "Juste avant un gros orage pour diluer la bactérie.",
-  "En plein mois de janvier sur le sol gelé."
+  "En fin de matinée par temps ensoleillé, afin que la chaleur active rapidement la toxine bactérienne.",
+  "Le soir sous les feuilles : les UV dégradent le Btk et les chenilles mangent la nuit.",
+  "Juste avant une pluie fine pour aider la bactérie à pénétrer directement dans la sève du chou.",
+  "Très tôt à l'aube sur la rosée abondante, afin que la dilution augmente la surface de contact."
 ]
 correct_index = 1
 explanation = "Le Btk est sensible aux rayons UV et agit par ingestion : appliqué le soir sans pluie annoncée sur jeunes chenilles, il atteint plus de 90 % d'efficacité sans nuire aux abeilles ni aux coccinelles."
@@ -34,23 +34,23 @@ id = "bio-q3"
 kind = "choice"
 prompt = "Pourquoi les maraîchers en sol vivant évitent-ils au maximum la bouillie bordelaise (sulfate de cuivre), pourtant autorisée en agriculture biologique ?"
 options = [
-  "Parce qu'elle ne fonctionne sur aucun champignon.",
-  "Parce que le cuivre est un métal lourd non biodégradable qui s'accumule définitivement dans le sol et intoxique vers de terre, bactéries et champignons mycorhiziens.",
-  "Parce qu'elle rend les tomates transparentes.",
-  "Parce qu'elle attire les campagnols."
+  "Parce que le cuivre se lessive vite en profondeur et perd toute efficacité après deux saisons.",
+  "Parce que ce métal lourd non biodégradable s'accumule dans le sol et intoxique sa vie biologique.",
+  "Parce que le sulfate de cuivre alcalinise les terres argileuses et bloque le phosphore.",
+  "Parce qu'il détruit directement les pollinisateurs dès qu'il sèche sur les feuilles de tomate."
 ]
 correct_index = 1
-explanation = "Le cuivre ne se dégrade jamais dans le sol : un abri parapluie aéré, des variétés tolérantes et une bonne prophylaxie protègent les tomates bien plus durablement !"
+explanation = "Le cuivre ne se dégrade jamais dans le sol, où il intoxique vers de terre, bactéries et mycorhizes : un abri parapluie aéré, des variétés tolérantes et une bonne prophylaxie protègent les tomates bien plus durablement !"
 
 [[questions]]
 id = "bio-q4"
 kind = "choice"
 prompt = "Quel piège classique rend un filet anti-insectes totalement inefficace contre la mouche de la carotte ou l'altise ?"
 options = [
-  "Le poser trop tôt le jour même du semis.",
-  "Le poser trop tard (après les premières pontes) ou oublier de lester hermétiquement les bords au sol, ce qui enferme le ravageur dedans sans ses prédateurs !",
-  "Choisir une maille fine de 0,8 mm.",
-  "Le poser sur des arceaux pour qu'il ne touche pas les feuilles."
+  "Le poser dès le semis, ce qui réduit la lumière et fragilise la levée des plantules.",
+  "Le poser après les premières pontes ou mal lester les bords, créant un abri sans prédateurs.",
+  "Utiliser une maille fine de 0,8 mm qui bloque la pollinisation nécessaire au grossissement des racines.",
+  "Le tendre sur des arceaux pour éviter tout contact direct entre la maille et le feuillage humide."
 ]
 correct_index = 1
 explanation = "Un filet mal lesté ou posé trop tard devient un véritable paradis protégé pour le ravageur (à l'abri des oiseaux et coccinelles !) : il se pose dès le semis et se ferme bord à bord."

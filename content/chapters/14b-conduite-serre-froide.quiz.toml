@@ -7,10 +7,10 @@ kind = "choice"
 image = "serre-tunnel-aeration.webp"
 prompt = "En plein mois de mars, il fait 7 °C dehors mais les parois de votre tunnel ruissellent de buée (92 % d'humidité) au-dessus de vos laitues. Quel est le réflexe prioritaire ?"
 options = [
-  "Garder la serre hermétiquement fermée toute la journée pour conserver un maximum de chaleur.",
-  "Ouvrir les portes dès 8 h 30–9 h pour évacuer l'air saturé d'humidité, arroser uniquement le matin au pied, et refermer 1 h avant le coucher du soleil.",
-  "Arroser abondamment par aspersion le soir pour réchauffer le sol.",
-  "Pulvériser de l'eau sur les feuilles de laitue."
+  "Maintenir le tunnel hermétiquement fermé toute la journée pour stocker un maximum de chaleur au sol.",
+  "Ouvrir dès 8 h 30–9 h pour évacuer l'air saturé, arroser le matin et fermer 1 h avant la nuit.",
+  "Arroser légèrement par aspersion en fin d'après-midi pour augmenter l'inertie thermique du sol.",
+  "N'aérer qu'entre 14 h et 15 h lorsque la température extérieure dépasse les 15 °C sous abri."
 ]
 correct_index = 1
 explanation = "L'humidité stagnante (> 85 % HR) provoque le botrytis sur les laitues et la cladosporiose sur les tomates : renouveler l'air le matin est vital même par temps frais."
@@ -20,10 +20,10 @@ id = "ser-q2"
 kind = "choice"
 prompt = "Quel gain thermique réel permet la « double couverture » (tunnel froid fermé + petits arceaux internes recouverts d'un voile P17/P30) lors d'une nuit de gel radiatif ?"
 options = [
-  "+0,5 °C à peine.",
+  "À peine +1 à +2 °C, car un voile non tissé laisse passer l'essentiel du rayonnement infrarouge.",
   "+5 à +8 °C grâce aux deux lames d'air immobiles, sans aucune consommation électrique.",
-  "+25 °C garantis même par −20 °C.",
-  "Aucun gain : le voile P17 refroidit les plantes."
+  "Environ +12 à +15 °C par effet de serre cumulé, ce qui permet de cultiver des tomates en janvier.",
+  "+2 à +3 °C au mieux, l'intérêt principal du voile interne étant surtout de bloquer les courants d'air."
 ]
 correct_index = 1
 explanation = "Un tunnel simple gagne à peine +1 à +2 °C en nuit claire, mais l'ajout d'une seconde lame d'air sous voile P17/P30 porte le gain réel à +5 à +8 °C."
@@ -34,10 +34,10 @@ kind = "choice"
 image = "legume-tomate.webp"
 prompt = "En juillet, la température sous votre tunnel atteint 39 °C tous les après-midi et vos fleurs de tomates sèchent puis tombent sans faire de fruits. Pourquoi ?"
 options = [
-  "Les tomates manquent de froid nocturne.",
-  "Au-delà de 35 °C, le pollen de la tomate devient stérile (coulure florale) : il faut ombrer la serre par l'EXTÉRIEUR (filet ou blanc horticole) et ventiler jour et nuit.",
-  "C'est un manque de compost frais.",
-  "Il faut fermer les portes latérales pour éviter les courants d'air."
+  "Un excès de ventilation assèche les stigmates et empêche les grains de pollen d'y adhérer.",
+  "Passé 35 °C, le pollen devient stérile : il faut ombrer par l'extérieur et ventiler jour et nuit.",
+  "L'absence de bourdons sous tunnel empêche la vibration nécessaire à la fécondation florale.",
+  "L'arrosage matinal abaisse la température du sol et déclenche la coulure des fleurs."
 ]
 correct_index = 1
 explanation = "La stérilité pollinique démarre dès 35 °C : poser un filet d'ombrage à l'extérieur ou blanchir la bâche au blanc de Meudon abaisse la température de 5 à 7 °C."
@@ -47,13 +47,13 @@ id = "ser-q4"
 kind = "choice"
 prompt = "Après 4 années de culture intensive sous votre serre, une croûte blanchâtre apparaît en surface du sol et les jeunes semis jaunissent. De quoi s'agit-il et comment y remédier ?"
 options = [
-  "C'est du mycélium bénéfique : il faut tripler la dose de compost.",
-  "C'est une salinisation de surface due à l'absence de pluie : pratiquez un lessivage hivernal généreux à l'eau de pluie (40–60 L/m²), modérez le compost et semez un engrais vert.",
-  "C'est un excès de pluie hivernale.",
-  "Il faut remplacer toute la terre par du sable pur."
+  "D'une prolifération d'oïdium du sol : il faut suspendre tout arrosage et griffer sur 5 cm.",
+  "D'une salinisation faute de pluie : lessiver à l'eau de pluie (40–60 L/m²) et modérer le compost.",
+  "D'une carence en calcium assimilable : il faut chauler en surface et doubler la dose annuelle de compost.",
+  "D'un développement de mycélium saprophyte dû à un excès d'humidité hivernale sous la bâche."
 ]
 correct_index = 1
-explanation = "Sans pluie pour lessiver les sels solubles, l'évaporation concentre nitrates, sulfates et chlorures en surface : un vrai lessivage hivernal (ou débâchage périodique) rééquilibre le sol."
+explanation = "Sans pluie pour lessiver les sels solubles, l'évaporation concentre nitrates, sulfates et chlorures en surface : un vrai lessivage hivernal (ou débâchage périodique), des apports modérés de compost et un engrais vert rééquilibrent le sol."
 
 [[questions]]
 id = "ser-q5"
