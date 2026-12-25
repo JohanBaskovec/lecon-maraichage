@@ -83,10 +83,12 @@ Pour réveiller une graine, il faut réunir **trois facteurs simultanément** �
 - **De l'eau** : elle pénètre dans la graine (notamment par le minuscule *micropyle* et à travers le tégument), la fait gonfler (imbibition) et active les enzymes qui transforment l'amidon en sucres utilisables.
 - **De l'oxygène** : la graine respire très intensément pour germer ! Dans une terre compactée ou noyée d'eau, elle s'asphyxie et pourrit.
 - **Une température de sol adaptée** : il faut distinguer le **seuil minimal** (en dessous duquel la graine ne démarre pas ou pourrit) de la **température optimale** (où la levée est rapide et homogène) :
-  - **Pois, radis, épinard** : min. **4–5 °C** / opt. **15–18 °C**
+  - **Épinard** : min. **2–4 °C** / opt. **15–21 °C** *(germination freinée au-dessus de 25 °C)*
+  - **Pois, radis** : min. **4–5 °C** / opt. **20–24 °C** *(lèvent déjà bien dès 12–18 °C au printemps, plage idéale pour la culture)*
   - **Laitue** : min. **2–4 °C** / opt. **15–20 °C** *(risque de thermodormance au-dessus de 22–25 °C)*
   - **Carotte** : min. **4–5 °C** *(pratique 7–8 °C)* / opt. **20–25 °C**
-  - **Haricot, courge** : min. **12–15 °C** / opt. **22–25 °C**
+  - **Haricot** : min. **12–15 °C** *(pratique ≥ 15 °C)* / opt. **22–26 °C**
+  - **Courge** : min. **15–16 °C** / opt. **25–30 °C**
   - **Tomate** : min. **12–15 °C** / opt. **20–24 °C**
   - **Aubergine, poivron** : min. **15–16 °C** / opt. **24–28 °C**
 

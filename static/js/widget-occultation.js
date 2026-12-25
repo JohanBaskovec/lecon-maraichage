@@ -11,8 +11,8 @@ if (host) {
       tabLabel: "Défi 1 : Pelouse classique au printemps",
       title: "Pelouse classique au printemps (ray-grass, trèfle, pissenlits)",
       context:
-        "Vous créez votre première planche sur une pelouse dense en mars–avril (sol frais ~12 °C). Objectif : obtenir un sol propre, meuble et grouillant de vers sans jamais sortir le motoculteur.",
-      minWeeksCarton: 8,
+        "Vous créez votre première planche sur une pelouse dense (ray-grass, trèfle, quelques pissenlits) en mars–avril (sol frais ~12 °C). Objectif : obtenir un sol propre, meuble et grouillant de vers sans jamais sortir le motoculteur (note : en sol frais, le carton paillé isole du soleil et demande ~12 semaines contre ~8 sous bâche noire qui réchauffe le sol).",
+      minWeeksCarton: 12,
       minWeeksBache: 8,
       hasRhizomes: false,
     },
@@ -289,7 +289,7 @@ if (host) {
       verdictTone: "is-ok",
       msg: sc.hasRhizomes
         ? `Défi 2 réussi ! Après ${w} semaines sous bâche ensilage opaque en saison chaude sur sol humide et ras, les rhizomes superficiels du chiendent rampant (5–15 cm) ont épuisé leurs réserves. Sous plastique noir en plein été, les vers descendent au frais en profondeur ; dès la bâche retirée avec 1 à 2 cm de compost mûr et un paillis frais, ils remontent vite ! Pour le liseron des champs (racines traçantes très profondes), tirez régulièrement les rares repousses à la main (ou prolongez 12–24 mois sur foyer très dense).`
-        : `Défi 1 réussi ! En ${w} semaines (${s.method === "carton_paille" ? "carton mouillé digéré sur place + paille/compost" : "bâche ensilage opaque"} sur pelouse tondue et arrosée), les vers de terre ont aéré et digéré le gazon en un lit sombre et grumeleux, sans un seul coup de motoculteur !`,
+        : `Défi 1 réussi ! En ${w} semaines (${s.method === "carton_paille" ? "carton mouillé digéré sur place + paille/compost, plus long en sol frais car le paillis isole du soleil" : "bâche ensilage opaque qui réchauffe le sol au printemps"} sur pelouse tondue et arrosée), les vers de terre ont aéré et digéré le gazon en un lit sombre et grumeleux, sans motoculteur (extrayez simplement les rares pivots profonds de pissenlit s'il en reste).`,
     };
   }
 

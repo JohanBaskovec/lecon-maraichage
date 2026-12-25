@@ -325,10 +325,16 @@ if (host) {
     return { n, p, k, fe };
   }
 
+  function computeCecPhFactor(ph) {
+    // La CEC variable de l'humus croît progressivement avec le pH (déprotonation des groupements -COOH dès pH 4,5–6,5 puis phénoliques -OH jusqu'à pH 8+).
+    if (ph < 6.5) {
+      return clamp(0.56 + ((ph - 4.5) / 2.0) * 0.34, 0.56, 0.9);
+    }
+    return clamp(0.9 + ((ph - 6.5) / 1.5) * 0.1, 0.9, 1.0);
+  }
+
   function computeEffectiveCec(ph, humus) {
-    // La CEC de l'humus est pH-dépendante : en sol acide (< 6,0), les groupements -COOH/-OH se protonent et H⁺/Al³⁺ occupent le CAH.
-    const phFactor = ph < 6.0 ? clamp(0.62 + (ph - 4.5) * 0.253, 0.62, 1.0) : 1.0;
-    return Math.round(clamp((18 + humus * 11) * phFactor, 18, 100));
+    return Math.round(clamp((18 + humus * 11) * computeCecPhFactor(ph), 18, 100));
   }
 
   function statusClass(val) {
@@ -404,7 +410,7 @@ if (host) {
   }
 
   function renderSvg() {
-    const phFactor = state.ph < 6.0 ? clamp(0.62 + (state.ph - 4.5) * 0.253, 0.62, 1.0) : 1.0;
+    const phFactor = computeCecPhFactor(state.ph);
     const rawCationCount = clamp(Math.round((2 + state.humus * 1.5) * phFactor), 3, CATION_SLOTS.length);
     const isAcid = state.ph < 5.6;
     const acidSlotCount = isAcid ? Math.min(Math.max(2, Math.round((5.6 - state.ph) * 3.5)), Math.max(2, rawCationCount - 1)) : 0;
@@ -723,13 +729,17 @@ if (host) {
     // pH specific warning synced directly with actual nutrient gauges (nuts.fe, nuts.p)
     const alertBox = host.querySelector("[data-cah-ph-alert]");
     if (nuts.fe < 48) {
-      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Alerte chlorose ferrique (Fer à ${nuts.fe} %) :</strong> au-dessus de pH 7,6, le fer (Fe) précipite et devient inaccessible. Montez l'humus chélateur (≥ 6 %) et privilégiez un pH proche de 6,2–7,2 lorsque le sol n'est pas fortement calcaire.</div>`;
+      const extraP =
+        nuts.p < 48
+          ? ` Le phosphore est lui aussi bloqué (P à ${nuts.p} %) par précipitation en phosphates de calcium peu solubles.`
+          : "";
+      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Alerte chlorose ferrique (Fer à ${nuts.fe} %) :</strong> au-dessus de pH 7,6, le fer (Fe) précipite et devient inaccessible.${extraP} Montez l'humus chélateur (≥ 6 %) et privilégiez un pH proche de 6,2–7,2 lorsque le sol n'est pas fortement calcaire.</div>`;
     } else if (state.ph > 7.6 && nuts.fe < 72) {
       alertBox.innerHTML = `<div class="cah-alert is-mid"><strong>⚠ Fer freiné en sol calcaire (${nuts.fe} %) :</strong> l'humus élevé chélate partiellement le fer et limite la chlorose aiguë, mais le pH alcalin reste contraignant pour les plantes acidophiles.</div>`;
     } else if (nuts.p < 48) {
       alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Blocage du phosphore (P à ${nuts.p} %) :</strong> ${
         state.ph < 5.6
-          ? "en sol très acide (pH < 5,6), H⁺ et Al³⁺ saturent le CAH et piègent le phosphore."
+          ? "en sol très acide (pH < 5,6), H⁺ et Al³⁺ saturent le CAH tandis que les ions et oxydes de fer (Fe) et d'aluminium (Al) immobilisent le phosphore."
           : "en sol très alcalin, le calcium précipite le phosphore en phosphates peu solubles."
       }</div>`;
     } else if (state.ph >= 6.2 && state.ph <= 7.2 && nuts.p >= 72 && nuts.fe >= 72) {

@@ -366,7 +366,7 @@ if (host) {
 
   function renderMapSvg() {
     const hasHedgeAtE = placements.E === "haie";
-    const windSpeed = hasHedgeAtE ? "13 km/h (freiné 10× H)" : "32 km/h (non abrité)";
+    const windSpeed = hasHedgeAtE ? "13 km/h (−60 % en zone abritée 3–5× H)" : "32 km/h (non abrité)";
     const frostWarnInC = placements.C === "frileux" || placements.C === "planches";
 
     const pinsHtml = SLOTS.map((s) => {
@@ -499,8 +499,8 @@ if (host) {
       <div class="calc-kpi-grid">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Protection contre le vent (mi-pente B)</span>
-          <strong class="calc-kpi-val ${hasHedgeAtE ? "" : "is-danger"}">${hasHedgeAtE ? "−60 % (10× H)" : "Exposé"}</strong>
-          <small>${hasHedgeAtE ? "Haie semi-perméable en E : air filtré sans tourbillons" : "Placez la haie vive côté Nord-Ouest (E)"}</small>
+          <strong class="calc-kpi-val ${hasHedgeAtE ? "" : "is-danger"}">${hasHedgeAtE ? "−60 % (zone 3–5× H)" : "Exposé"}</strong>
+          <small>${hasHedgeAtE ? "Haie semi-perméable en E : pic à 3–5× H, abri jusqu'à 10–15× H" : "Placez la haie vive côté Nord-Ouest (E)"}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Gain thermique mur Sud (A)</span>
