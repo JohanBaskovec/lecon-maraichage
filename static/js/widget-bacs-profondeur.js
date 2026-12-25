@@ -65,234 +65,87 @@ if (host) {
     };
   }
 
-  function renderCropFoliage(crop, cx, soilY) {
-    switch (crop.id) {
-      case "radis":
-        return `
-          <path d="M ${cx} ${soilY} Q ${cx - 12} ${soilY - 22} ${cx - 16} ${soilY - 30} Q ${cx - 6} ${soilY - 22} ${cx} ${soilY - 8} Z" fill="#4f9447" />
-          <path d="M ${cx} ${soilY} Q ${cx + 12} ${soilY - 22} ${cx + 16} ${soilY - 30} Q ${cx + 6} ${soilY - 22} ${cx} ${soilY - 8} Z" fill="#4f9447" />
-          <path d="M ${cx} ${soilY} Q ${cx - 4} ${soilY - 26} ${cx} ${soilY - 34} Q ${cx + 4} ${soilY - 26} ${cx} ${soilY} Z" fill="#6ab05a" />
-          <circle cx="${cx}" cy="${soilY + 6}" r="7.5" fill="#d14242" />
-        `;
-      case "laitue":
-        return `
-          <path d="M ${cx} ${soilY} C ${cx - 18} ${soilY - 2} ${cx - 24} ${soilY - 20} ${cx - 12} ${soilY - 26} C ${cx - 4} ${soilY - 34} ${cx + 4} ${soilY - 34} ${cx + 12} ${soilY - 26} C ${cx + 24} ${soilY - 20} ${cx + 18} ${soilY - 2} ${cx} ${soilY} Z" fill="#63a84f" />
-          <path d="M ${cx} ${soilY - 2} C ${cx - 10} ${soilY - 8} ${cx - 10} ${soilY - 20} ${cx} ${soilY - 24} C ${cx + 10} ${soilY - 20} ${cx + 10} ${soilY - 8} ${cx} ${soilY - 2} Z" fill="#92cc72" />
-        `;
-      case "basilic":
-        return `
-          <line x1="${cx}" y1="${soilY}" x2="${cx}" y2="${soilY - 32}" stroke="#3f7c3c" stroke-width="2.5" />
-          <ellipse cx="${cx - 10}" cy="${soilY - 14}" rx="9" ry="5.5" transform="rotate(-20 ${cx - 10} ${soilY - 14})" fill="#3b8740" />
-          <ellipse cx="${cx + 10}" cy="${soilY - 14}" rx="9" ry="5.5" transform="rotate(20 ${cx + 10} ${soilY - 14})" fill="#3b8740" />
-          <ellipse cx="${cx - 8}" cy="${soilY - 26}" rx="8" ry="5" transform="rotate(-25 ${cx - 8} ${soilY - 26})" fill="#55a356" />
-          <ellipse cx="${cx + 8}" cy="${soilY - 26}" rx="8" ry="5" transform="rotate(25 ${cx + 8} ${soilY - 26})" fill="#55a356" />
-          <ellipse cx="${cx}" cy="${soilY - 36}" rx="6" ry="8" fill="#6bbd68" />
-        `;
-      case "fraisier":
-        return `
-          <path d="M ${cx} ${soilY} Q ${cx - 14} ${soilY - 16} ${cx - 18} ${soilY - 24}" stroke="#447e3d" stroke-width="2" fill="none" />
-          <path d="M ${cx} ${soilY} Q ${cx + 14} ${soilY - 16} ${cx + 18} ${soilY - 24}" stroke="#447e3d" stroke-width="2" fill="none" />
-          <path d="M ${cx} ${soilY} L ${cx} ${soilY - 28}" stroke="#447e3d" stroke-width="2" />
-          <circle cx="${cx - 16}" cy="${soilY - 24}" r="6.5" fill="#3f8540" />
-          <circle cx="${cx}" cy="${soilY - 30}" r="7.5" fill="#4f994d" />
-          <circle cx="${cx + 16}" cy="${soilY - 24}" r="6.5" fill="#3f8540" />
-          <path d="M ${cx + 10} ${soilY - 11} Q ${cx + 14} ${soilY - 3} ${cx + 10} ${soilY - 1} Q ${cx + 6} ${soilY - 3} ${cx + 10} ${soilY - 11} Z" fill="#d93b3b" />
-        `;
-      case "haricot":
-        return `
-          <line x1="${cx}" y1="${soilY}" x2="${cx}" y2="${soilY - 40}" stroke="#3e7d3b" stroke-width="2.6" />
-          <path d="M ${cx} ${soilY - 16} Q ${cx - 18} ${soilY - 24} ${cx - 18} ${soilY - 34} Q ${cx - 6} ${soilY - 32} ${cx} ${soilY - 22} Z" fill="#3e8442" />
-          <path d="M ${cx} ${soilY - 16} Q ${cx + 18} ${soilY - 24} ${cx + 18} ${soilY - 34} Q ${cx + 6} ${soilY - 32} ${cx} ${soilY - 22} Z" fill="#3e8442" />
-          <path d="M ${cx} ${soilY - 30} Q ${cx - 12} ${soilY - 46} ${cx} ${soilY - 50} Q ${cx + 12} ${soilY - 46} ${cx} ${soilY - 30} Z" fill="#56a154" />
-          <path d="M ${cx + 8} ${soilY - 22} Q ${cx + 13} ${soilY - 12} ${cx + 9} ${soilY - 5}" stroke="#83c267" stroke-width="3" fill="none" stroke-linecap="round" />
-        `;
-      case "carotte":
-        return `
-          <g stroke="#468f45" stroke-width="2" fill="none" stroke-linecap="round">
-            <path d="M ${cx} ${soilY} Q ${cx - 12} ${soilY - 22} ${cx - 20} ${soilY - 38}" />
-            <path d="M ${cx} ${soilY} Q ${cx - 4} ${soilY - 28} ${cx - 6} ${soilY - 46}" />
-            <path d="M ${cx} ${soilY} Q ${cx + 6} ${soilY - 26} ${cx + 8} ${soilY - 45}" />
-            <path d="M ${cx} ${soilY} Q ${cx + 14} ${soilY - 20} ${cx + 21} ${soilY - 36}" />
-          </g>
-        `;
-      case "tomate":
-        return `
-          <line x1="${cx}" y1="${soilY}" x2="${cx}" y2="${soilY - 58}" stroke="#397236" stroke-width="3" />
-          <path d="M ${cx} ${soilY - 22} Q ${cx - 18} ${soilY - 30} ${cx - 22} ${soilY - 24} Q ${cx - 12} ${soilY - 18} ${cx} ${soilY - 18} Z" fill="#397538" />
-          <path d="M ${cx} ${soilY - 34} Q ${cx + 20} ${soilY - 42} ${cx + 23} ${soilY - 35} Q ${cx + 12} ${soilY - 29} ${cx} ${soilY - 30} Z" fill="#397538" />
-          <path d="M ${cx} ${soilY - 46} Q ${cx - 16} ${soilY - 56} ${cx - 18} ${soilY - 48} Q ${cx - 8} ${soilY - 42} ${cx} ${soilY - 43} Z" fill="#4f9149" />
-          <circle cx="${cx + 11}" cy="${soilY - 22}" r="4.8" fill="#d94032" />
-          <circle cx="${cx - 10}" cy="${soilY - 36}" r="4.8" fill="#d94032" />
-          <circle cx="${cx + 8}" cy="${soilY - 46}" r="4.2" fill="#e55a45" />
-        `;
-      case "courgette":
-        return `
-          <path d="M ${cx} ${soilY} C ${cx - 26} ${soilY - 8} ${cx - 32} ${soilY - 34} ${cx - 16} ${soilY - 42} C ${cx - 6} ${soilY - 40} ${cx - 2} ${soilY - 20} ${cx} ${soilY} Z" fill="#2f7038" />
-          <path d="M ${cx} ${soilY} C ${cx + 26} ${soilY - 8} ${cx + 32} ${soilY - 34} ${cx + 16} ${soilY - 42} C ${cx + 6} ${soilY - 40} ${cx + 2} ${soilY - 20} ${cx} ${soilY} Z" fill="#2f7038" />
-          <path d="M ${cx} ${soilY - 4} C ${cx - 14} ${soilY - 24} ${cx - 12} ${soilY - 48} ${cx} ${soilY - 54} C ${cx + 12} ${soilY - 48} ${cx + 14} ${soilY - 24} ${cx} ${soilY - 4} Z" fill="#468d4a" />
-          <circle cx="${cx + 7}" cy="${soilY - 20}" r="5.5" fill="#f0b631" />
-        `;
-      default:
-        return "";
-    }
-  }
-
-  function renderCropRoots(crop, cx, soilY, soilBottomY, pxPerCm) {
-    const neededPx = crop.minDepth * pxPerCm;
-    const availablePx = soilBottomY - soilY;
-    const isBlocked = crop.minDepth > state.depthCm;
-    const rootColor = isBlocked ? "#e05a3a" : "#e8d5b3";
-    const tipY = Math.min(soilBottomY - 3, soilY + neededPx);
-
-    if (crop.id === "carotte") {
-      if (!isBlocked) {
-        return `
-          <path d="M ${cx - 7} ${soilY + 1} L ${cx + 7} ${soilY + 1} L ${cx + 1.5} ${tipY - 8} L ${cx - 1.5} ${tipY - 8} Z" fill="#e67e22" />
-          <path d="M ${cx} ${tipY - 8} L ${cx} ${tipY}" stroke="#f2b880" stroke-width="1.6" />
-        `;
-      }
-      // Blocked carrot visibly forks / bends against the bottom of the planter!
-      const floorY = soilBottomY - 4;
-      return `
-        <path d="M ${cx - 7} ${soilY + 1} L ${cx + 7} ${soilY + 1} L ${cx + 3} ${floorY - 6} L ${cx - 3} ${floorY - 6} Z" fill="#d95a34" />
-        <path d="M ${cx - 2} ${floorY - 7} Q ${cx - 10} ${floorY} ${cx - 18} ${floorY}" stroke="#ff8261" stroke-width="3.2" fill="none" stroke-linecap="round" />
-        <path d="M ${cx + 2} ${floorY - 7} Q ${cx + 10} ${floorY} ${cx + 18} ${floorY}" stroke="#ff8261" stroke-width="3.2" fill="none" stroke-linecap="round" />
-      `;
-    }
-
-    if (!isBlocked) {
-      return `
-        <g stroke="${rootColor}" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.92">
-          <path d="M ${cx} ${soilY + 2} Q ${cx - 4} ${soilY + neededPx * 0.55} ${cx} ${tipY}" />
-          <path d="M ${cx - 2} ${soilY + 6} Q ${cx - 14} ${soilY + neededPx * 0.5} ${cx - 16} ${tipY - 5}" />
-          <path d="M ${cx + 2} ${soilY + 6} Q ${cx + 14} ${soilY + neededPx * 0.5} ${cx + 16} ${tipY - 5}" />
-          <path d="M ${cx - 1} ${soilY + neededPx * 0.35} Q ${cx - 10} ${soilY + neededPx * 0.72} ${cx - 8} ${tipY - 1}" />
-          <path d="M ${cx + 1} ${soilY + neededPx * 0.35} Q ${cx + 10} ${soilY + neededPx * 0.72} ${cx + 8} ${tipY - 1}" />
-        </g>
-      `;
-    }
-
-    // Blocked roots hitting the bottom wall and curling sideways in terracotta warning color!
-    const floorY = soilBottomY - 3.5;
-    const midY = soilY + availablePx * 0.58;
-    return `
-      <g stroke="${rootColor}" stroke-width="2.2" fill="none" stroke-linecap="round">
-        <path d="M ${cx} ${soilY + 2} L ${cx} ${floorY - 3} Q ${cx + 6} ${floorY} ${cx + 18} ${floorY}" />
-        <path d="M ${cx - 2} ${soilY + 5} Q ${cx - 12} ${midY} ${cx - 12} ${floorY - 2} Q ${cx - 16} ${floorY} ${cx - 24} ${floorY}" />
-        <path d="M ${cx + 2} ${soilY + 5} Q ${cx + 12} ${midY} ${cx + 12} ${floorY - 2} Q ${cx + 16} ${floorY} ${cx + 24} ${floorY}" />
-      </g>
-      <circle cx="${cx}" cy="${floorY}" r="3.5" fill="#ff9e80" stroke="#a62e17" stroke-width="1.2" />
-    `;
-  }
+  const CROP_IMAGES = {
+    radis: "legume-radis.webp",
+    laitue: "legume-laitue.webp",
+    basilic: "legume-basilic-annuelles.webp",
+    fraisier: "repiquage-fraisier.webp",
+    haricot: "legume-haricot-vert.webp",
+    carotte: "legume-carotte.webp",
+    tomate: "legume-tomate.webp",
+    courgette: "legume-courgette.webp",
+  };
 
   function renderPlanterSvg(m) {
-    const soilTopY = 92;
-    const pxPerCm = 3.0;
-    const soilHeight = state.depthCm * pxPerCm;
-    const soilBottomY = soilTopY + soilHeight;
-    const boxWidth = Math.round(230 + ((state.lengthCm - 60) / 90) * 220);
-    const boxCenterX = 310;
-    const boxLeft = Math.round(boxCenterX - boxWidth / 2);
-    const boxRight = boxLeft + boxWidth;
-    const wallT = 11;
-
-    // Depth ruler ticks on left
-    const rulerTicks = [0, 15, 25, 35, 50]
-      .map((cm) => {
-        const y = soilTopY + cm * pxPerCm;
-        const active = cm === state.depthCm;
-        return `
-          <line x1="50" y1="${y}" x2="58" y2="${y}" stroke="${active ? "var(--forest)" : "var(--rule-strong)"}" stroke-width="${active ? 2 : 1}" />
-          <text x="46" y="${y + 3.5}" text-anchor="end" font-size="10" font-weight="${active ? "700" : "500"}" fill="${active ? "var(--forest)" : "var(--ink-muted)"}">${cm} cm</text>
-        `;
-      })
-      .join("");
-
-    // Render crops evenly across the planter width
-    const count = m.selectedCrops.length;
-    const innerPad = 28;
-    const usableW = Math.max(40, boxWidth - innerPad * 2);
-    const cropsSvg =
-      count === 0
-        ? `<text x="${boxCenterX}" y="${soilTopY - 26}" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--ink-muted)">Cliquez sur des légumes ci-dessous pour les planter dans votre bac</text>`
-        : m.selectedCrops
-            .map((crop, i) => {
-              const cx = count === 1 ? boxCenterX : Math.round(boxLeft + innerPad + (usableW * i) / (count - 1));
-              const isBlocked = crop.minDepth > state.depthCm;
-              return `
-                <g>
-                  ${renderCropRoots(crop, cx, soilTopY, soilBottomY, pxPerCm)}
-                  ${renderCropFoliage(crop, cx, soilTopY)}
-                  <rect x="${cx - 24}" y="12" width="48" height="17" rx="8.5" fill="${isBlocked ? "var(--terracotta)" : "var(--forest)"}" />
-                  <text x="${cx}" y="23.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">
-                    ${isBlocked ? "✕" : "✓"} ${crop.minDepth} cm
-                  </text>
-                </g>
-              `;
-            })
-            .join("");
-
-    // Wooden plank horizontal seams
-    const plankCount = Math.max(2, Math.round(soilHeight / 34));
-    let plankLines = "";
-    for (let p = 1; p < plankCount; p += 1) {
-      const py = Math.round(soilTopY + (soilHeight * p) / plankCount);
-      plankLines += `
-        <line x1="${boxLeft - wallT}" y1="${py}" x2="${boxLeft}" y2="${py}" stroke="#593a21" stroke-width="1.2" />
-        <line x1="${boxRight}" y1="${py}" x2="${boxRight + wallT}" y2="${py}" stroke="#593a21" stroke-width="1.2" />
-      `;
-    }
-
-    // Balcony slab indicator
-    const slabY = soilBottomY + 14;
-    const slabColor = m.balconyOverload ? "var(--terracotta)" : "var(--rule-strong)";
+    const soilPx = Math.round(state.depthCm * 3.6);
+    const maxPx = 50 * 3.6;
     const slabText = state.onBalcony
       ? m.balconyOverload
         ? `⚠ SURCHARGE BALCON : ${m.loadKgM2} kg/m² (limite 350 kg/m²)`
         : `Balcon / terrasse : ${m.loadKgM2} kg/m² ≤ 350 kg/m² (sûr)`
       : `Posé en pleine terre / jardin (${m.loadKgM2} kg/m² — sans limite de charge)`;
 
+    const cropsHtml =
+      m.selectedCrops.length === 0
+        ? `<div class="bac-empty">Cliquez sur des légumes ci-dessous pour les planter dans votre bac</div>`
+        : m.selectedCrops
+            .map((crop) => {
+              const isBlocked = crop.minDepth > state.depthCm;
+              const rootPct = Math.min(100, Math.round((crop.minDepth / state.depthCm) * 100));
+              const imgFile = CROP_IMAGES[crop.id] || "legume-laitue.webp";
+              return `
+                <div class="bac-crop-col ${isBlocked ? "is-blocked" : "is-fit"}">
+                  <div class="bac-crop-top">
+                    <span class="bac-depth-pill ${isBlocked ? "is-blocked" : "is-fit"}">
+                      ${isBlocked ? "✕" : "✓"} ${crop.minDepth} cm
+                    </span>
+                    <div class="bac-crop-art">
+                      <img
+                        src="/static/img/${imgFile}"
+                        alt="${escapeHtml(crop.name)}"
+                        width="120"
+                        height="90"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                    <span class="bac-crop-name">${escapeHtml(crop.name)}</span>
+                  </div>
+                  <div class="bac-root-track" style="height:${soilPx}px;">
+                    <div class="bac-root-bar ${isBlocked ? "is-blocked" : "is-fit"}" style="height:${rootPct}%;">
+                      <span class="bac-root-cap">${isBlocked ? "Bloqué !" : `${crop.minDepth} cm`}</span>
+                    </div>
+                  </div>
+                </div>
+              `;
+            })
+            .join("");
+
+    const rulerHtml = [0, 15, 25, 35, 50]
+      .map((cm) => {
+        const topPx = Math.round(cm * 3.6);
+        const active = cm === state.depthCm;
+        return `<span class="bac-ruler-tick ${active ? "is-active" : ""}" style="top:${topPx}px;">${cm} cm</span>`;
+      })
+      .join("");
+
     return `
-      <svg viewBox="0 0 560 286" width="100%" role="img" aria-label="Coupe du bac potager de ${state.lengthCm} cm par ${state.widthCm} cm et ${state.depthCm} cm de profondeur" style="display:block;border-radius:var(--radius-md);border:1px solid var(--rule-strong);background:var(--paper);">
-        <!-- Vertical depth ruler -->
-        <line x1="54" y1="${soilTopY}" x2="54" y2="${soilTopY + 50 * pxPerCm}" stroke="var(--rule-strong)" stroke-width="1.2" />
-        ${rulerTicks}
-        <!-- Active depth bracket -->
-        <line x1="58" y1="${soilBottomY}" x2="${boxLeft - wallT - 4}" y2="${soilBottomY}" stroke="var(--forest)" stroke-width="1.5" stroke-dasharray="3 3" />
-
-        <!-- Soil cutaway body -->
-        <rect x="${boxLeft}" y="${soilTopY}" width="${boxWidth}" height="${soilHeight}" fill="#5c3f28" />
-        <!-- Drainage bottom strip (billes d'argile / géotextile) -->
-        <rect x="${boxLeft}" y="${soilBottomY - 6}" width="${boxWidth}" height="6" fill="#7c6855" opacity="0.85" />
-
-        <!-- Subtle soil texture dots -->
-        <g fill="#3a2515" opacity="0.4">
-          <circle cx="${boxLeft + 26}" cy="${soilTopY + Math.min(20, soilHeight - 10)}" r="2" />
-          <circle cx="${boxCenterX - 30}" cy="${soilTopY + soilHeight * 0.55}" r="2.2" />
-          <circle cx="${boxCenterX + 45}" cy="${soilTopY + soilHeight * 0.35}" r="1.8" />
-          <circle cx="${boxRight - 28}" cy="${soilTopY + soilHeight * 0.72}" r="2.4" />
-        </g>
-
-        <!-- Crops (roots + foliage) -->
-        ${cropsSvg}
-
-        <!-- Wooden planter walls (left, right, bottom) -->
-        <rect x="${boxLeft - wallT}" y="${soilTopY - 6}" width="${wallT}" height="${soilHeight + 18}" rx="2" fill="#9b6a42" stroke="#634024" stroke-width="1.2" />
-        <rect x="${boxRight}" y="${soilTopY - 6}" width="${wallT}" height="${soilHeight + 18}" rx="2" fill="#9b6a42" stroke="#634024" stroke-width="1.2" />
-        <rect x="${boxLeft - wallT}" y="${soilBottomY}" width="${boxWidth + wallT * 2}" height="12" rx="2" fill="#845733" stroke="#593a21" stroke-width="1.2" />
-        ${plankLines}
-
-        <!-- Dimension pill inside bottom right of SVG -->
-        <text x="${boxCenterX}" y="${soilBottomY + 9}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#faf3e8">
-          ${state.lengthCm} × ${state.widthCm} cm • Profondeur : ${state.depthCm} cm
-        </text>
-
-        <!-- Balcony / ground support bar -->
-        <rect x="64" y="${slabY + 4}" width="474" height="22" rx="6" fill="${m.balconyOverload ? "var(--terracotta-tint)" : "var(--paper-warm)"}" stroke="${slabColor}" stroke-width="1.2" />
-        <text x="301" y="${slabY + 18.5}" text-anchor="middle" font-size="10.5" font-weight="700" fill="${m.balconyOverload ? "var(--terracotta)" : "var(--ink-soft)"}">
+      <div class="bac-stage" role="img" aria-label="Coupe du bac potager de ${state.lengthCm} cm par ${state.widthCm} cm et ${state.depthCm} cm de profondeur">
+        <div class="bac-cutaway-row">
+          <div class="bac-ruler" style="height:${maxPx}px;" aria-hidden="true">
+            ${rulerHtml}
+          </div>
+          <div class="bac-wood-wrap">
+            <div class="bac-crops-row">${cropsHtml}</div>
+            <div class="bac-wood-footer">
+              ${state.lengthCm} × ${state.widthCm} cm • Profondeur utile : <strong>${state.depthCm} cm</strong> (drainage inclus)
+            </div>
+          </div>
+        </div>
+        <div class="bac-slab-bar ${m.balconyOverload ? "is-overload" : ""}">
           ${escapeHtml(slabText)}
-        </text>
-      </svg>
+        </div>
+      </div>
     `;
   }
 

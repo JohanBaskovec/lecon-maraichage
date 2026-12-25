@@ -108,91 +108,60 @@ function evaluatePlant(temp, water, light, minerals) {
   };
 }
 
+const PLANT_PLATES = {
+  sec: {
+    file: "atelier-plante-graine.webp",
+    alt: "Coupe aquarelle d'une graine de haricot en dormance dans un sol sec",
+  },
+  froid: {
+    file: "atelier-plante-graine.webp",
+    alt: "Coupe aquarelle d'une graine de haricot bloquée dans un sol trop froid",
+  },
+  noye: {
+    file: "atelier-plante-noye.webp",
+    alt: "Coupe aquarelle d'un sol gorgé d'eau où la graine manque d'oxygène",
+  },
+  file: {
+    file: "atelier-plante-file.webp",
+    alt: "Coupe aquarelle d'une jeune pousse de haricot filée et pâle par manque de lumière",
+  },
+  carence: {
+    file: "atelier-plante-carence.webp",
+    alt: "Coupe aquarelle d'un jeune plant de haricot au feuillage jauni par carence minérale",
+  },
+  croissance: {
+    file: "atelier-plante-floraison.webp",
+    alt: "Coupe aquarelle d'un plant de haricot sain en pleine croissance avec racines et nodosités",
+  },
+  floraison: {
+    file: "atelier-plante-floraison.webp",
+    alt: "Coupe aquarelle d'un plant de haricot vigoureux en fleurs et jeunes gousses avec nodosités racinaires",
+  },
+};
+
 function renderPlantSvg(evalRes, temp, water, light) {
-  const skyOpacity = (0.25 + (light / 100) * 0.75).toFixed(2);
-  const soilColor =
-    water < 25 ? "#C9AE8B" : water > 85 ? "#3E2C1E" : "#6B4E35";
-  const soilTextColor = water < 25 ? "#2E2013" : "#FFFDF8";
-  const puddle =
-    water > 85
-      ? `<rect x="16" y="164" width="188" height="10" rx="4" fill="#5D92A8" opacity="0.72"/>`
-      : "";
-
-  let plantGraphic = "";
-  if (evalRes.state === "sec" || evalRes.state === "froid") {
-    plantGraphic = `
-      <ellipse cx="110" cy="196" rx="11" ry="7" fill="#B67749" stroke="#5A341C" stroke-width="1.8"/>
-      <text x="110" y="226" text-anchor="middle" font-size="11" font-weight="700" fill="${soilTextColor}">Graine endormie</text>
-    `;
-  } else if (evalRes.state === "noye") {
-    plantGraphic = `
-      <ellipse cx="110" cy="196" rx="12" ry="8" fill="#6F5B48" stroke="#3A281A" stroke-width="1.8"/>
-      <path d="M 110 204 C 108 214, 114 220, 108 228" stroke="#9B8C78" stroke-width="2" fill="none"/>
-      <circle cx="94" cy="186" r="3" fill="#7AB3C7" opacity="0.8"/>
-      <circle cx="128" cy="192" r="2.5" fill="#7AB3C7" opacity="0.8"/>
-      <text x="110" y="242" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFDF8">Manque d'O₂</text>
-    `;
-  } else if (evalRes.state === "file") {
-    plantGraphic = `
-      <!-- Weak shallow roots -->
-      <path d="M 110 172 L 110 205 M 110 184 L 96 198 M 110 188 L 122 200" stroke="#E5D7BC" stroke-width="2" fill="none"/>
-      <!-- Very tall, skinny pale curved stem -->
-      <path d="M 110 172 C 110 130, 122 92, 98 56" stroke="#A6BD74" stroke-width="3.2" fill="none" stroke-linecap="round"/>
-      <ellipse cx="88" cy="54" rx="12" ry="6" transform="rotate(-20 88 54)" fill="${evalRes.leafColor}" stroke="#5C7038" stroke-width="1.4"/>
-      <ellipse cx="106" cy="50" rx="12" ry="6" transform="rotate(20 106 50)" fill="${evalRes.leafColor}" stroke="#5C7038" stroke-width="1.4"/>
-    `;
-  } else {
-    const scale = evalRes.state === "floraison" ? 1 : evalRes.state === "carence" ? 0.78 : 0.88;
-    const blossoms =
-      evalRes.state === "floraison"
-        ? `
-          <circle cx="98" cy="96" r="5" fill="#FFFDF8" stroke="#C8A96B" stroke-width="1.3"/>
-          <circle cx="122" cy="88" r="5" fill="#FFFDF8" stroke="#C8A96B" stroke-width="1.3"/>
-          <path d="M 118 114 C 126 126, 128 142, 122 152" stroke="#3D7344" stroke-width="5.5" stroke-linecap="round" fill="none"/>
-          <path d="M 101 120 C 94 132, 92 144, 96 154" stroke="#4D8B49" stroke-width="5" stroke-linecap="round" fill="none"/>
-        `
-        : "";
-    plantGraphic = `
-      <!-- Branching roots + nodules -->
-      <g stroke="#EFE1C6" stroke-width="2.4" fill="none" stroke-linecap="round">
-        <path d="M 110 172 L 110 238"/>
-        <path d="M 110 186 C 90 198, 76 212, 66 228"/>
-        <path d="M 110 190 C 130 202, 144 214, 154 230"/>
-        <path d="M 110 212 C 94 224, 84 234, 78 244"/>
-        <path d="M 110 216 C 124 226, 134 236, 140 245"/>
-      </g>
-      <circle cx="88" cy="204" r="3" fill="#DEC79A"/>
-      <circle cx="132" cy="208" r="3" fill="#DEC79A"/>
-      <circle cx="100" cy="222" r="2.8" fill="#DEC79A"/>
-
-      <!-- Sturdy stem & foliage -->
-      <g transform="translate(110 172) scale(${scale}) translate(-110 -172)">
-        <path d="M 110 172 L 110 74" stroke="#3D7344" stroke-width="6.5" stroke-linecap="round"/>
-        <!-- Leaves -->
-        <path d="M 108 132 C 80 112, 56 116, 54 132 C 66 148, 90 148, 108 132 Z" fill="${evalRes.leafColor}" stroke="#2F5938" stroke-width="1.6"/>
-        <path d="M 112 126 C 140 106, 164 110, 166 126 C 154 142, 130 142, 112 126 Z" fill="${evalRes.leafColor}" stroke="#2F5938" stroke-width="1.6"/>
-        <path d="M 108 98 C 84 76, 66 80, 64 96 C 78 110, 96 110, 108 98 Z" fill="${evalRes.leafColor}" stroke="#2F5938" stroke-width="1.6"/>
-        <path d="M 112 94 C 136 72, 154 76, 156 92 C 142 106, 124 106, 112 94 Z" fill="${evalRes.leafColor}" stroke="#2F5938" stroke-width="1.6"/>
-        <path d="M 110 76 C 96 54, 104 42, 110 42 C 116 42, 124 54, 110 76 Z" fill="${evalRes.leafColor}" stroke="#2F5938" stroke-width="1.6"/>
-        ${blossoms}
-      </g>
-    `;
-  }
-
+  const plate = PLANT_PLATES[evalRes.state] || PLANT_PLATES.floraison;
+  const tone = evalRes.optimal ? "is-ok" : evalRes.stress ? "is-danger" : "is-warn";
+  const imgClass = evalRes.state === "froid" ? "is-cold" : "";
   return `
-    <svg viewBox="0 0 220 260" width="220" height="260" role="img" aria-label="Simulation visuelle de la plante : ${evalRes.stage}">
-      <!-- Sky -->
-      <rect x="12" y="10" width="196" height="162" rx="10" fill="#EDF4EA" opacity="${skyOpacity}" stroke="#D5CBB8" stroke-width="1.5"/>
-      <!-- Sun -->
-      <circle cx="42" cy="38" r="${(10 + light * 0.1).toFixed(1)}" fill="#F2C85B" opacity="${(0.18 + (light / 100) * 0.82).toFixed(2)}"/>
-      <!-- Temp badge -->
-      <rect x="150" y="20" width="46" height="22" rx="11" fill="#FFFDF8" stroke="#D5CBB8"/>
-      <text x="173" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#3A312A">${temp} °C</text>
-      <!-- Soil cutaway -->
-      <rect x="12" y="170" width="196" height="80" rx="10" fill="${soilColor}" stroke="#5A422E" stroke-width="1.5"/>
-      ${puddle}
-      ${plantGraphic}
-    </svg>
+    <div class="atelier-plate-stage ${imgClass}" role="img" aria-label="Simulation visuelle de la plante : ${evalRes.stage}">
+      <img
+        src="/static/img/${plate.file}"
+        alt="${plate.alt}"
+        width="900"
+        height="672"
+        loading="lazy"
+        decoding="async"
+      />
+      <div class="atelier-plate-pills is-top">
+        <span class="atelier-pill ${tone}">${evalRes.stage}</span>
+      </div>
+      <div class="atelier-plate-pills is-bottom">
+        <span class="atelier-pill is-neutral">🌡 ${temp} °C</span>
+        <span class="atelier-pill is-neutral">💧 ${water} %</span>
+        <span class="atelier-pill is-neutral">☀ ${light} %</span>
+      </div>
+    </div>
   `;
 }
 

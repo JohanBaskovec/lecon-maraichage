@@ -60,31 +60,44 @@ function evaluateNursery(temp, light, water, harden) {
   return { stateLabel, stemHeight, stemWidth, leafColor, issues, success };
 }
 
-function renderSeedlingSvg(res) {
-  const potTop = 148;
-  const stemHeight = Math.min(100, res.stemHeight);
-  const stemTop = potTop - stemHeight;
-  const isLeggy = stemHeight > 90;
-  const leftCx = isLeggy ? 116 : 94;
-  const rightCx = isLeggy ? 156 : 146;
-  const topCx = isLeggy ? 136 : 120;
+function renderSeedlingSvg(res, temp, light, water, harden) {
+  let file = "atelier-godet-file.webp";
+  let alt = "Aquarelle d'un jeune plant de tomate filé en godet de terre cuite";
+  if (res.success) {
+    file = "atelier-godet-trapu.webp";
+    alt = "Aquarelle d'un plant de tomate trapu et vigoureux en godet de terre cuite";
+  } else if (water === "detrempe" && temp === "frais" && light === "soleil") {
+    file = "atelier-godet-fonte.webp";
+    alt = "Aquarelle d'un jeune plant de tomate couché par la fonte des semis dans un terreau détrempé";
+  } else if (water === "detrempe") {
+    file = "atelier-godet-fonte.webp";
+    alt = "Aquarelle d'un jeune plant de tomate affaibli par la fonte des semis";
+  } else if (temp === "frais" && light === "soleil") {
+    file = "atelier-godet-trapu.webp";
+    alt = "Aquarelle d'un plant de tomate compact en godet de terre cuite";
+  }
+
+  const tone = res.success ? "is-ok" : "is-danger";
   return `
-    <svg viewBox="0 0 240 205" class="water-sim-svg" role="img" aria-label="Silhouette du jeune plant de tomate : ${res.stateLabel}">
-      <rect x="0" y="0" width="240" height="205" fill="#FBF8F1"/>
-      <!-- Terracotta pot -->
-      <polygon points="74,148 166,148 156,194 84,194" fill="#C47451" stroke="#7A422B" stroke-width="1.6"/>
-      <rect x="68" y="138" width="104" height="12" rx="3" fill="#CE805C" stroke="#7A422B" stroke-width="1.6"/>
-      <ellipse cx="120" cy="148" rx="44" ry="5" fill="#5A422E"/>
-      <!-- Stem -->
-      <path d="M 120 148 Q ${isLeggy ? 132 : 120} ${(potTop + stemTop) / 2} ${topCx} ${stemTop}" fill="none" stroke="${res.leafColor}" stroke-width="${res.stemWidth}" stroke-linecap="round"/>
-      <!-- Leaves -->
-      <ellipse cx="${leftCx}" cy="${stemTop + 16}" rx="20" ry="8" fill="${res.leafColor}" transform="rotate(-16 ${leftCx} ${stemTop + 16})"/>
-      <ellipse cx="${rightCx}" cy="${stemTop + 12}" rx="20" ry="8" fill="${res.leafColor}" transform="rotate(16 ${rightCx} ${stemTop + 12})"/>
-      <ellipse cx="${topCx}" cy="${stemTop - 2}" rx="15" ry="7" fill="${res.leafColor}"/>
-      <text x="120" y="20" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="${
-        res.success ? "#2F5938" : "#8C3B2B"
-      }">${res.stateLabel}</text>
-    </svg>
+    <div class="atelier-plate-stage" role="img" aria-label="État du jeune plant de tomate : ${res.stateLabel}">
+      <img
+        src="/static/img/${file}"
+        alt="${alt}"
+        width="900"
+        height="672"
+        loading="lazy"
+        decoding="async"
+      />
+      <div class="atelier-plate-pills is-top">
+        <span class="atelier-pill ${tone}">${res.success ? "✓ " : "⚠ "}${res.stateLabel}</span>
+      </div>
+      <div class="atelier-plate-pills is-bottom">
+        <span class="atelier-pill is-neutral">${temp === "frais" ? "🌡 16–18 °C" : "🔥 23 °C"}</span>
+        <span class="atelier-pill is-neutral">${light === "soleil" ? "☀ Plein sud" : "☁ Ombre"}</span>
+        <span class="atelier-pill is-neutral">${water === "bas" ? "💧 Capillarité" : "🌊 Détrempé"}</span>
+        <span class="atelier-pill is-neutral">${harden === "progressif" ? "🌿 Endurci 7 j" : "⚡ Choc UV"}</span>
+      </div>
+    </div>
   `;
 }
 
@@ -121,6 +134,10 @@ function mountGodetsWidget() {
       </p>
 
       <div class="water-sim-grid">
+        <div class="water-sim-visual">
+          ${renderSeedlingSvg(res, temp, light, water, harden)}
+        </div>
+
         <div class="water-sim-controls">
           <div class="water-control-group">
             <p class="water-control-label">1. Température après la levée</p>
@@ -153,10 +170,6 @@ function mountGodetsWidget() {
               <button type="button" class="pill-btn ${harden === "progressif" ? "is-active" : ""}" aria-pressed="${harden === "progressif" ? "true" : "false"}" data-harden="progressif">Endurcissage progressif sur 7 jours</button>
             </div>
           </div>
-        </div>
-
-        <div class="water-sim-visual">
-          ${renderSeedlingSvg(res)}
         </div>
       </div>
 

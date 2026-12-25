@@ -157,10 +157,9 @@
 }
 
 .water-sim-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
-  gap: 1.35rem;
-  align-items: start;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
 }
 
 .water-control-group {

@@ -95,54 +95,67 @@ function simulateWeek(mulch, water, time) {
   return { soilTemp, waterUsed, moisture, rootDepth, mildew, mildewLevel, success, summary };
 }
 
+const ARROSAGE_PLATES = {
+  nu: {
+    file: "atelier-arrosage-sec.webp",
+    alt: "Coupe aquarelle d'un sol nu fissuré et sec avec racines superficielles sous un plant de tomate",
+  },
+  fin: {
+    file: "atelier-arrosage-fin.webp",
+    alt: "Coupe aquarelle d'un plant de tomate sous paillis fin de 2 cm avec humidité et racines moyennes",
+  },
+  epais: {
+    file: "atelier-arrosage-paille.webp",
+    alt: "Coupe aquarelle d'un plant de tomate sous 8 cm de paillis de foin avec sol humide profond et racines plongeantes",
+  },
+};
+
 function renderSoilSvg(mulch, res) {
-  const mulchH = mulch === "epais" ? 22 : mulch === "fin" ? 8 : 0;
-  const soilY = 76;
-  const moistH = Math.round((res.moisture / 100) * 110);
-  const rootPx = Math.round(res.rootDepth * 4.2);
-  const depthLabelY = soilY + Math.max(18, Math.round(rootPx / 2));
+  const plate = ARROSAGE_PLATES[mulch] || ARROSAGE_PLATES.nu;
+  const tempTone = res.soilTemp <= 25 ? "is-ok" : res.soilTemp <= 32 ? "is-warn" : "is-danger";
+  const rootTone = res.rootDepth >= 18 ? "is-ok" : res.rootDepth >= 12 ? "is-warn" : "is-danger";
+  const moistTone = res.moisture >= 65 ? "is-ok" : res.moisture >= 45 ? "is-warn" : "is-danger";
+  const rootPct = Math.min(100, Math.round((res.rootDepth / 25) * 100));
 
   return `
-    <svg viewBox="0 0 360 215" class="water-sim-svg" role="img" aria-label="Coupe du sol et des racines : racines à ${res.rootDepth} cm, sol à ${res.soilTemp} degrés">
-      <rect x="0" y="0" width="360" height="76" fill="#F4F1E8"/>
-      <!-- Tomato stem & leaves -->
-      <path d="M 180 76 L 180 18" stroke="#2F5938" stroke-width="5" stroke-linecap="round"/>
-      <ellipse cx="155" cy="38" rx="22" ry="9" fill="#4E7C4D" transform="rotate(-18 155 38)"/>
-      <ellipse cx="205" cy="34" rx="22" ry="9" fill="#4E7C4D" transform="rotate(18 205 34)"/>
-      <circle cx="166" cy="52" r="7" fill="#C44D34"/>
-      <circle cx="195" cy="48" r="6.5" fill="#C44D34"/>
-
-      <!-- Soil background (dry base) -->
-      <rect x="0" y="${soilY}" width="360" height="139" fill="#B5936D"/>
-      <!-- Moist zone -->
-      <rect x="0" y="${soilY}" width="360" height="${Math.min(139, moistH + 14)}" fill="#5E4632" opacity="${Math.max(0.25, res.moisture / 100)}"/>
-
-      <!-- Mulch layer -->
-      ${
-        mulchH > 0
-          ? `<rect x="0" y="${soilY - mulchH}" width="360" height="${mulchH}" fill="#DEC176" stroke="#B59347" stroke-width="1"/>`
-          : ""
-      }
-
-      <!-- Roots scaled to rootDepth -->
-      <g stroke="#F7ECD6" stroke-width="2.2" fill="none" stroke-linecap="round">
-        <path d="M 180 ${soilY} Q 176 ${soilY + rootPx * 0.5} 180 ${soilY + rootPx}"/>
-        <path d="M 180 ${soilY + 10} Q 154 ${soilY + rootPx * 0.5} ${130 - rootPx * 0.25} ${soilY + rootPx * 0.85}"/>
-        <path d="M 180 ${soilY + 10} Q 206 ${soilY + rootPx * 0.5} ${230 + rootPx * 0.25} ${soilY + rootPx * 0.85}"/>
-        <path d="M 180 ${soilY + 18} Q 165 ${soilY + rootPx * 0.7} 152 ${soilY + rootPx * 0.95}"/>
-        <path d="M 180 ${soilY + 18} Q 196 ${soilY + rootPx * 0.7} 210 ${soilY + rootPx * 0.95}"/>
-      </g>
-
-      <!-- Depth indicator with high-contrast pill -->
-      <line x1="296" y1="${soilY}" x2="296" y2="${soilY + rootPx}" stroke="#2A1E14" stroke-width="2.6" stroke-dasharray="3 3" opacity="0.5"/>
-      <line x1="296" y1="${soilY}" x2="296" y2="${soilY + rootPx}" stroke="#FFFDF8" stroke-width="1.6" stroke-dasharray="3 3"/>
-      <rect x="302" y="${depthLabelY - 12}" width="50" height="18" rx="4" fill="rgba(42, 30, 20, 0.86)"/>
-      <text x="327" y="${depthLabelY + 1}" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFDF8">${res.rootDepth} cm</text>
-
-      <!-- Soil temp pill with high WCAG contrast even over dry soil -->
-      <rect x="8" y="189" width="128" height="20" rx="4" fill="rgba(42, 30, 20, 0.86)"/>
-      <text x="15" y="203" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFFDF8">Sol à 5 cm : ${res.soilTemp} °C</text>
-    </svg>
+    <div class="atelier-plate-stage" role="img" aria-label="Coupe du sol et des racines : racines à ${res.rootDepth} cm, sol à ${res.soilTemp} degrés">
+      <img
+        src="/static/img/${plate.file}"
+        alt="${plate.alt}"
+        width="900"
+        height="672"
+        loading="lazy"
+        decoding="async"
+      />
+      <div class="atelier-plate-pills is-top">
+        <span class="atelier-pill ${tempTone}">🌡 Sol 5 cm : ${res.soilTemp} °C</span>
+        <span class="atelier-pill ${rootTone}">🌱 Racines : ${res.rootDepth} cm</span>
+      </div>
+      <div class="atelier-plate-pills is-bottom">
+        <span class="atelier-pill ${moistTone}">💧 Humidité J+7 : ${res.moisture} %</span>
+        <span class="atelier-pill ${res.mildewLevel === "ok" ? "is-ok" : "is-danger"}">Mildiou : ${res.mildew}</span>
+      </div>
+    </div>
+    <div class="occ-meters-grid" style="margin-top:0.55rem;border-radius:var(--radius-md);border:1px solid var(--rule);">
+      <div class="occ-meter">
+        <div class="occ-meter-head">
+          <span>Profondeur d'enracinement (cible ≥ 18 cm)</span>
+          <strong>${res.rootDepth} cm</strong>
+        </div>
+        <div class="occ-meter-track">
+          <div class="occ-meter-fill ${rootTone}" style="width:${rootPct}%;"></div>
+        </div>
+      </div>
+      <div class="occ-meter">
+        <div class="occ-meter-head">
+          <span>Réserve d'humidité à J+7 (cible ≥ 65 %)</span>
+          <strong>${res.moisture} %</strong>
+        </div>
+        <div class="occ-meter-track">
+          <div class="occ-meter-fill ${moistTone}" style="width:${res.moisture}%;"></div>
+        </div>
+      </div>
+    </div>
   `;
 }
 
@@ -183,6 +196,10 @@ function mountArrosageWidget() {
       </p>
 
       <div class="water-sim-grid">
+        <div class="water-sim-visual">
+          ${renderSoilSvg(mulch, res)}
+        </div>
+
         <div class="water-sim-controls">
           <div class="water-control-group">
             <p class="water-control-label">1. Couverture de la planche</p>
@@ -219,10 +236,6 @@ function mountArrosageWidget() {
               ).join("")}
             </div>
           </div>
-        </div>
-
-        <div class="water-sim-visual">
-          ${renderSoilSvg(mulch, res)}
         </div>
       </div>
 

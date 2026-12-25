@@ -517,6 +517,20 @@ impl CourseCatalog {
             "repiquage-poireau.webp",
             "repiquage-chou.webp",
             "repiquage-fraisier.webp",
+            "atelier-plante-graine.webp",
+            "atelier-plante-noye.webp",
+            "atelier-plante-file.webp",
+            "atelier-plante-carence.webp",
+            "atelier-plante-floraison.webp",
+            "atelier-compost-vert.webp",
+            "atelier-compost-brun.webp",
+            "atelier-compost-ideal.webp",
+            "atelier-godet-trapu.webp",
+            "atelier-godet-file.webp",
+            "atelier-godet-fonte.webp",
+            "atelier-arrosage-sec.webp",
+            "atelier-arrosage-fin.webp",
+            "atelier-arrosage-paille.webp",
         ] {
             referenced_images.insert(img.to_string());
         }

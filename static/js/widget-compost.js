@@ -96,52 +96,76 @@ function computeCompost(counts) {
   };
 }
 
+const COMPOST_PLATES = {
+  "too-green": {
+    file: "atelier-compost-vert.webp",
+    alt: "Aquarelle d'un composteur en bois trop rempli de tontes vertes compactées et humides",
+    badge: "Trop d'azote (anaérobie)",
+  },
+  "too-brown": {
+    file: "atelier-compost-brun.webp",
+    alt: "Aquarelle d'un composteur en bois trop sec rempli de paille, feuilles mortes et brindilles",
+    badge: "Trop de carbone (froid)",
+  },
+  empty: {
+    file: "atelier-compost-brun.webp",
+    alt: "Aquarelle d'un composteur en bois en attente d'apports équilibrés",
+    badge: "Composteur vide",
+  },
+  ideal: {
+    file: "atelier-compost-ideal.webp",
+    alt: "Aquarelle d'un composteur équilibré en couches vertes et brunes avec vers de terre et vapeur chaude",
+    badge: "Phase thermophile active",
+  },
+};
+
 function renderCompostSvg(res) {
-  const fillH = Math.min(110, res.totalBuckets * 14);
-  const yTop = 178 - fillH;
-  const pileColor =
-    res.status === "too-green"
-      ? "#5E6B3A"
-      : res.status === "too-brown"
-        ? "#A38256"
-        : "#4D3927";
-  const steam =
-    res.temp >= 55
-      ? `
-        <path d="M 76 ${yTop - 6} Q 70 ${yTop - 22}, 78 ${yTop - 36}" fill="none" stroke="#B6C4B2" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 102 ${yTop - 8} Q 108 ${yTop - 24}, 100 ${yTop - 40}" fill="none" stroke="#B6C4B2" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M 126 ${yTop - 6} Q 120 ${yTop - 22}, 128 ${yTop - 36}" fill="none" stroke="#B6C4B2" stroke-width="2.5" stroke-linecap="round"/>
-      `
-      : "";
-  const tempColor =
-    res.temp >= 55 ? "#A6492E" : res.temp >= 32 ? "#C28628" : "#3B7A8C";
-  const mercH = Math.max(12, Math.round(((res.temp - 10) / 60) * 78));
+  const plate = COMPOST_PLATES[res.status] || COMPOST_PLATES.ideal;
+  const tone = res.ideal ? "is-ok" : res.status === "too-green" ? "is-danger" : "is-warn";
+  const cnPct = res.cn > 0 ? Math.min(100, Math.max(4, Math.round((res.cn / 60) * 100))) : 0;
+  const tempPct = Math.min(100, Math.max(8, Math.round(((res.temp - 10) / 60) * 100)));
+  const tempTone = res.temp >= 55 ? "is-ok" : res.temp >= 32 ? "is-warn" : "is-danger";
 
   return `
-    <svg viewBox="0 0 215 215" width="210" height="210" role="img" aria-label="Composteur à ${res.temp} degrés">
-      <!-- Bin walls -->
-      <rect x="26" y="64" width="128" height="122" rx="6" fill="#F4EDE0" stroke="#7A5B3E" stroke-width="2.5"/>
-      <!-- Compost pile -->
-      ${
-        fillH > 0
-          ? `<rect x="30" y="${yTop}" width="120" height="${fillH + 4}" rx="4" fill="${pileColor}"/>`
-          : ""
-      }
-      <!-- Wooden slats -->
-      <line x1="26" y1="94" x2="154" y2="94" stroke="#8C6B4B" stroke-width="4" opacity="0.45"/>
-      <line x1="26" y1="126" x2="154" y2="126" stroke="#8C6B4B" stroke-width="4" opacity="0.45"/>
-      <line x1="26" y1="158" x2="154" y2="158" stroke="#8C6B4B" stroke-width="4" opacity="0.45"/>
-      ${steam}
-
-      <!-- Thermometer on right -->
-      <rect x="174" y="66" width="14" height="92" rx="7" fill="#FFFDF8" stroke="#5A4E41" stroke-width="1.8"/>
-      <rect x="177" y="${155 - mercH}" width="8" height="${mercH}" rx="4" fill="${tempColor}"/>
-      <circle cx="181" cy="164" r="12" fill="${tempColor}" stroke="#5A4E41" stroke-width="1.8"/>
-      <text x="181" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="${tempColor}">${res.temp} °C</text>
-      <text x="90" y="204" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4E4337">
-        ${res.cn > 0 ? `Ratio C/N ≈ ${res.cn}` : "Vide"}
-      </text>
-    </svg>
+    <div class="atelier-plate-stage" role="img" aria-label="Composteur à ${res.temp} °C, ratio C/N ${res.cn > 0 ? res.cn : "vide"}">
+      <img
+        src="/static/img/${plate.file}"
+        alt="${plate.alt}"
+        width="900"
+        height="672"
+        loading="lazy"
+        decoding="async"
+      />
+      <div class="atelier-plate-pills is-top">
+        <span class="atelier-pill ${tone}">${res.ideal ? "✓ " : ""}${plate.badge}</span>
+        <span class="atelier-pill ${tempTone}">🌡 ${res.temp} °C</span>
+      </div>
+      <div class="atelier-plate-pills is-bottom">
+        <span class="atelier-pill is-neutral">${res.cn > 0 ? `Ratio C/N ≈ ${res.cn} (cible 25–35)` : "Ajoutez des seaux"}</span>
+        <span class="atelier-pill is-neutral">${res.totalBuckets} seau${res.totalBuckets > 1 ? "x" : ""}</span>
+      </div>
+    </div>
+    <div class="compost-meters">
+      <div class="occ-meter">
+        <div class="occ-meter-head">
+          <span>Équilibre C/N (zone idéale 25–35)</span>
+          <strong>${res.cn > 0 ? `C/N ≈ ${res.cn}` : "Vide"}</strong>
+        </div>
+        <div class="compost-cn-track">
+          <div class="compost-cn-sweet" aria-hidden="true"></div>
+          <div class="compost-cn-pin ${tone}" style="left:${cnPct}%;"></div>
+        </div>
+      </div>
+      <div class="occ-meter">
+        <div class="occ-meter-head">
+          <span>Température au cœur du tas</span>
+          <strong>${res.temp} °C</strong>
+        </div>
+        <div class="occ-meter-track">
+          <div class="occ-meter-fill ${tempTone}" style="width:${tempPct}%;"></div>
+        </div>
+      </div>
+    </div>
   `;
 }
 

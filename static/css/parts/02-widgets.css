@@ -79,13 +79,13 @@
 }
 
 .bocal-grid {
-  display: grid;
-  grid-template-columns: 205px minmax(0, 1fr);
-  gap: 1.6rem;
-  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
 }
 
 .bocal-jar-panel {
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -365,10 +365,9 @@
 /* Heirloom seed packet workshop */
 
 .sachet-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-  gap: 1.4rem;
-  align-items: start;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
   margin-bottom: 1rem;
 }
 
