@@ -11,16 +11,10 @@ if (host) {
     style.id = STYLE_ID;
     style.textContent = `
       .cah-layout {
-        display: grid;
-        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
-        gap: 1.2rem;
-        align-items: start;
+        display: flex;
+        flex-direction: column;
+        gap: 1.05rem;
         margin: 1rem 0;
-      }
-      @media (max-width: 820px) {
-        .cah-layout {
-          grid-template-columns: 1fr;
-        }
       }
       .cah-stage {
         border-radius: var(--radius-md, 12px);
@@ -37,17 +31,17 @@ if (host) {
       .cah-panel {
         display: flex;
         flex-direction: column;
-        gap: 0.9rem;
+        gap: 1rem;
       }
       .cah-card {
-        padding: 0.95rem 1.05rem;
+        padding: 1rem 1.15rem;
         border-radius: var(--radius-md, 12px);
         background: var(--paper);
         border: 1px solid var(--rule);
       }
       .cah-card h4 {
-        margin: 0 0 0.65rem;
-        font-size: 1rem;
+        margin: 0 0 0.75rem;
+        font-size: 1.02rem;
         color: var(--ink);
       }
       .cah-toggle-row {
@@ -79,9 +73,14 @@ if (host) {
         cursor: pointer;
       }
       .cah-meter-list {
-        display: flex;
-        flex-direction: column;
-        gap: 0.62rem;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.8rem 1.2rem;
+      }
+      @media (max-width: 560px) {
+        .cah-meter-list {
+          grid-template-columns: 1fr;
+        }
       }
       .cah-meter-head {
         display: flex;
@@ -118,10 +117,10 @@ if (host) {
       .cah-meter-fill.is-mid { background: var(--ochre); }
       .cah-meter-fill.is-low { background: var(--terracotta); }
       .cah-alert {
-        margin-top: 0.7rem;
-        padding: 0.62rem 0.78rem;
+        margin-top: 0.8rem;
+        padding: 0.65rem 0.85rem;
         border-radius: var(--radius-sm, 6px);
-        font-size: 0.86rem;
+        font-size: 0.88rem;
         line-height: 1.45;
         background: var(--terracotta-tint);
         border: 1px solid var(--terracotta);
@@ -136,9 +135,9 @@ if (host) {
         border-color: var(--ochre);
       }
       .cah-missions {
-        display: flex;
-        flex-direction: column;
-        gap: 0.55rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 0.65rem;
         margin: 0;
         padding: 0;
         list-style: none;

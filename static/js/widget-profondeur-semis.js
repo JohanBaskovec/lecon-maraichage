@@ -111,8 +111,8 @@ if (host) {
       .ps-seed-meta strong { color: var(--ink); }
       .ps-visuals-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
-        gap: 0.9rem;
+        grid-template-columns: 1fr;
+        gap: 0.95rem;
         margin: 0.9rem 0 1rem;
       }
       .ps-viz-card {

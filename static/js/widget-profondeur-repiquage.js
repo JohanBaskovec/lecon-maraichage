@@ -151,206 +151,42 @@ if (host) {
   const solved = new Set();
   let completed = isExerciseCompletedLocal(EXERCISE_ID);
 
+  const CROP_SOIL_HEIGHTS = {
+    tomate: { 1: 12, 2: 24, 3: 38, 4: 60, 5: 76 },
+    laitue: { 1: 22, 2: 39, 3: 50, 4: 62, 5: 74 },
+    poireau: { 1: 15, 2: 26, 3: 39, 4: 50, 5: 61 },
+    chou: { 1: 18, 2: 33, 3: 43, 4: 53, 5: 68 },
+    fraisier: { 1: 18, 2: 29, 3: 41, 4: 54, 5: 68 },
+  };
+
   function renderPlantSvg(crop, level) {
-    const soilY = LEVEL_META[level].soilY;
+    const heights = CROP_SOIL_HEIGHTS[crop.id] || CROP_SOIL_HEIGHTS.tomate;
+    const hPct = heights[level] ?? 38;
     const fb = feedbackByCrop[crop.id];
     const lineColor = fb ? (fb.ok ? "var(--forest)" : "var(--terracotta)") : "var(--ochre)";
-    const cx = 148;
+    const showAdvRoots = crop.id === "tomate" && level >= 4;
 
-    let plantArtwork = "";
-
-    if (crop.id === "tomate") {
-      // Adventitious roots appear along buried stem when soil covers stem (level >= 4)
-      const advRoots =
-        level >= 4
-          ? `
-          <g stroke="#d7c29e" stroke-width="1.6" fill="none" stroke-linecap="round">
-            <path d="M ${cx - 4} 150 Q ${cx - 18} 154 ${cx - 26} 162" />
-            <path d="M ${cx + 4} 153 Q ${cx + 19} 157 ${cx + 27} 166" />
-            <path d="M ${cx - 4} 164 Q ${cx - 20} 168 ${cx - 30} 175" />
-            <path d="M ${cx + 4} 167 Q ${cx + 18} 171 ${cx + 26} 179" />
-          </g>`
-          : "";
-      plantArtwork = `
-        <!-- Rootball -->
-        <path d="M ${cx - 24} 188 L ${cx + 24} 188 L ${cx + 19} 248 Q ${cx} 254 ${cx - 19} 248 Z" fill="#6b5038" opacity="0.88" />
-        <g stroke="#e0cba8" stroke-width="1.5" fill="none" opacity="0.9">
-          <path d="M ${cx - 10} 195 Q ${cx - 16} 218 ${cx - 24} 246" />
-          <path d="M ${cx} 192 Q ${cx - 3} 222 ${cx - 6} 254" />
-          <path d="M ${cx + 8} 194 Q ${cx + 16} 220 ${cx + 23} 248" />
-          <path d="M ${cx - 3} 206 Q ${cx + 12} 226 ${cx + 10} 252" />
-        </g>
-        <!-- Hairy stem -->
-        <rect x="${cx - 4.5}" y="84" width="9" height="106" rx="4" fill="#4f8344" />
-        <g stroke="#92c27c" stroke-width="1.2" opacity="0.85">
-          <line x1="${cx - 5}" y1="148" x2="${cx - 9}" y2="146" />
-          <line x1="${cx + 5}" y1="154" x2="${cx + 9}" y2="152" />
-          <line x1="${cx - 5}" y1="164" x2="${cx - 9}" y2="162" />
-          <line x1="${cx + 5}" y1="170" x2="${cx + 9}" y2="168" />
-          <line x1="${cx - 5}" y1="176" x2="${cx - 9}" y2="174" />
-        </g>
-        ${advRoots}
-        <!-- Cotyledons -->
-        <ellipse cx="${cx - 18}" cy="158" rx="14" ry="4.5" transform="rotate(-10 ${cx - 18} 158)" fill="#77a859" />
-        <ellipse cx="${cx + 18}" cy="158" rx="14" ry="4.5" transform="rotate(10 ${cx + 18} 158)" fill="#77a859" />
-        <!-- First true leaves (serrated tomato leaflets) -->
-        <path d="M ${cx - 4} 138 Q ${cx - 28} 126 ${cx - 52} 132 Q ${cx - 36} 145 ${cx - 18} 141 Z" fill="#3a7239" />
-        <path d="M ${cx + 4} 138 Q ${cx + 28} 126 ${cx + 52} 132 Q ${cx + 36} 145 ${cx + 18} 141 Z" fill="#3a7239" />
-        <!-- Upper foliage & apical shoot -->
-        <path d="M ${cx - 4} 112 Q ${cx - 34} 96 ${cx - 58} 106 Q ${cx - 38} 122 ${cx - 14} 116 Z" fill="#2f6632" />
-        <path d="M ${cx + 4} 112 Q ${cx + 34} 96 ${cx + 58} 106 Q ${cx + 38} 122 ${cx + 14} 116 Z" fill="#2f6632" />
-        <path d="M ${cx} 86 Q ${cx - 14} 64 ${cx} 56 Q ${cx + 14} 64 ${cx} 86 Z" fill="#529147" />
-        <circle cx="${cx}" cy="84" r="4" fill="#82bd66" />
-      `;
-    } else if (crop.id === "laitue") {
-      plantArtwork = `
-        <!-- Compact peat plug -->
-        <path d="M ${cx - 22} 188 L ${cx + 22} 188 L ${cx + 17} 246 Q ${cx} 252 ${cx - 17} 246 Z" fill="#6b5038" opacity="0.9" />
-        <g stroke="#e0cba8" stroke-width="1.4" fill="none">
-          <path d="M ${cx - 8} 194 Q ${cx - 14} 222 ${cx - 16} 248" />
-          <path d="M ${cx} 192 Q ${cx + 2} 220 ${cx - 2} 250" />
-          <path d="M ${cx + 9} 194 Q ${cx + 15} 220 ${cx + 18} 246" />
-        </g>
-        <!-- Collar (highlighted delicate zone) -->
-        <rect x="${cx - 7}" y="174" width="14" height="15" rx="4" fill="#d9e5b2" stroke="#85a858" stroke-width="1.2" />
-        <!-- Rosette of wavy butterhead lettuce leaves -->
-        <path d="M ${cx - 4} 175 C ${cx - 32} 172 ${cx - 64} 152 ${cx - 58} 128 C ${cx - 42} 118 ${cx - 22} 138 ${cx - 4} 164 Z" fill="#5b9c49" />
-        <path d="M ${cx + 4} 175 C ${cx + 32} 172 ${cx + 64} 152 ${cx + 58} 128 C ${cx + 42} 118 ${cx + 22} 138 ${cx + 4} 164 Z" fill="#5b9c49" />
-        <path d="M ${cx - 2} 172 C ${cx - 26} 152 ${cx - 44} 122 ${cx - 28} 102 C ${cx - 10} 96 ${cx - 4} 128 ${cx} 162 Z" fill="#74b55a" />
-        <path d="M ${cx + 2} 172 C ${cx + 26} 152 ${cx + 44} 122 ${cx + 28} 102 C ${cx + 10} 96 ${cx + 4} 128 ${cx} 162 Z" fill="#74b55a" />
-        <path d="M ${cx} 168 C ${cx - 16} 140 ${cx - 14} 112 ${cx} 96 C ${cx + 14} 112 ${cx + 16} 140 ${cx} 168 Z" fill="#9bd076" />
-      `;
-    } else if (crop.id === "poireau") {
-      plantArtwork = `
-        <!-- Trimmed bare roots ("habillées") -->
-        <g stroke="#e6d6b8" stroke-width="1.8" fill="none" stroke-linecap="round">
-          <path d="M ${cx - 7} 204 Q ${cx - 16} 226 ${cx - 18} 248" />
-          <path d="M ${cx - 3} 205 Q ${cx - 8} 228 ${cx - 8} 252" />
-          <path d="M ${cx + 2} 205 Q ${cx + 4} 228 ${cx + 4} 252" />
-          <path d="M ${cx + 7} 204 Q ${cx + 16} 226 ${cx + 18} 247" />
-        </g>
-        <!-- Root plate -->
-        <ellipse cx="${cx}" cy="202" rx="11" ry="4.5" fill="#d9cbb0" />
-        <!-- Long white-to-pale-green cylindrical shaft ("fût") -->
-        <linearGradient id="poireauShaft" x1="0" y1="1" x2="0" y2="0">
-          <stop offset="0%" stop-color="#f5f0e2" />
-          <stop offset="65%" stop-color="#e5ebd2" />
-          <stop offset="100%" stop-color="#7eb06a" />
-        </linearGradient>
-        <path d="M ${cx - 10} 201 L ${cx - 8.5} 108 L ${cx + 8.5} 108 L ${cx + 10} 201 Z" fill="url(#poireauShaft)" stroke="#9ab08a" stroke-width="1" />
-        <!-- V-shaped strap leaves fanning from y=108 -->
-        <path d="M ${cx - 8} 112 Q ${cx - 26} 76 ${cx - 56} 56 Q ${cx - 34} 84 ${cx - 2} 114 Z" fill="#3c7849" />
-        <path d="M ${cx + 8} 112 Q ${cx + 26} 76 ${cx + 56} 56 Q ${cx + 34} 84 ${cx + 2} 114 Z" fill="#3c7849" />
-        <path d="M ${cx - 5} 110 Q ${cx - 16} 68 ${cx - 32} 42 Q ${cx - 14} 72 ${cx} 108 Z" fill="#4f8f5c" />
-        <path d="M ${cx + 5} 110 Q ${cx + 16} 68 ${cx + 32} 42 Q ${cx + 14} 72 ${cx} 108 Z" fill="#4f8f5c" />
-        <path d="M ${cx - 3} 108 Q ${cx} 68 ${cx} 36 Q ${cx + 4} 68 ${cx + 3} 108 Z" fill="#68a872" />
-      `;
-    } else if (crop.id === "chou") {
-      plantArtwork = `
-        <!-- Rootball -->
-        <path d="M ${cx - 23} 188 L ${cx + 23} 188 L ${cx + 18} 248 Q ${cx} 254 ${cx - 18} 248 Z" fill="#6b5038" opacity="0.88" />
-        <g stroke="#e0cba8" stroke-width="1.5" fill="none">
-          <path d="M ${cx - 8} 195 Q ${cx - 16} 220 ${cx - 20} 247" />
-          <path d="M ${cx} 193 Q ${cx} 222 ${cx - 2} 252" />
-          <path d="M ${cx + 8} 195 Q ${cx + 17} 222 ${cx + 20} 248" />
-        </g>
-        <!-- Sturdy cabbage stem -->
-        <rect x="${cx - 5.5}" y="114" width="11" height="76" rx="4" fill="#689a6e" />
-        <!-- Kidney-shaped cotyledons at y=154 -->
-        <ellipse cx="${cx - 17}" cy="154" rx="12" ry="5" transform="rotate(-8 ${cx - 17} 154)" fill="#7bb079" />
-        <ellipse cx="${cx + 17}" cy="154" rx="12" ry="5" transform="rotate(8 ${cx + 17} 154)" fill="#7bb079" />
-        <!-- Broad blue-green cabbage leaves -->
-        <path d="M ${cx - 5} 138 C ${cx - 34} 134 ${cx - 60} 108 ${cx - 48} 86 C ${cx - 30} 78 ${cx - 14} 104 ${cx - 4} 126 Z" fill="#3a7c66" />
-        <path d="M ${cx + 5} 138 C ${cx + 34} 134 ${cx + 60} 108 ${cx + 48} 86 C ${cx + 30} 78 ${cx + 14} 104 ${cx + 4} 126 Z" fill="#3a7c66" />
-        <!-- Midribs -->
-        <path d="M ${cx - 6} 132 Q ${cx - 28} 114 ${cx - 42} 96" stroke="#b9dfc8" stroke-width="1.6" fill="none" />
-        <path d="M ${cx + 6} 132 Q ${cx + 28} 114 ${cx + 42} 96" stroke="#b9dfc8" stroke-width="1.6" fill="none" />
-        <!-- Inner heart bud (must stay clear!) -->
-        <ellipse cx="${cx}" cy="100" rx="14" ry="18" fill="#5da388" />
-        <ellipse cx="${cx}" cy="100" rx="7" ry="11" fill="#8fd0b2" />
-      `;
-    } else if (crop.id === "fraisier") {
-      plantArtwork = `
-        <!-- Fanned dark fibrous strawberry roots -->
-        <g stroke="#b89872" stroke-width="2" fill="none" stroke-linecap="round">
-          <path d="M ${cx - 6} 188 Q ${cx - 28} 214 ${cx - 38} 248" />
-          <path d="M ${cx - 3} 189 Q ${cx - 16} 220 ${cx - 18} 252" />
-          <path d="M ${cx} 190 Q ${cx} 224 ${cx + 1} 254" />
-          <path d="M ${cx + 3} 189 Q ${cx + 16} 220 ${cx + 20} 251" />
-          <path d="M ${cx + 6} 188 Q ${cx + 28} 214 ${cx + 38} 248" />
-        </g>
-        <!-- Petioles & trifoliate leaves -->
-        <g stroke="#4b8440" stroke-width="2.6" fill="none" stroke-linecap="round">
-          <path d="M ${cx - 4} 174 Q ${cx - 26} 146 ${cx - 42} 122" />
-          <path d="M ${cx} 172 Q ${cx} 136 ${cx} 102" />
-          <path d="M ${cx + 4} 174 Q ${cx + 26} 146 ${cx + 42} 122" />
-        </g>
-        <!-- Left trifoliate leaf -->
-        <ellipse cx="${cx - 46}" cy="116" rx="13" ry="9" transform="rotate(-35 ${cx - 46} 116)" fill="#3b7a38" />
-        <ellipse cx="${cx - 56}" cy="127" rx="11" ry="7" transform="rotate(-15 ${cx - 56} 127)" fill="#4c8c46" />
-        <ellipse cx="${cx - 34}" cy="126" rx="11" ry="7" transform="rotate(15 ${cx - 34} 126)" fill="#4c8c46" />
-        <!-- Center trifoliate leaf -->
-        <ellipse cx="${cx}" cy="92" rx="12" ry="15" fill="#3b7a38" />
-        <ellipse cx="${cx - 14}" cy="104" rx="11" ry="8" transform="rotate(-25 ${cx - 14} 104)" fill="#4c8c46" />
-        <ellipse cx="${cx + 14}" cy="104" rx="11" ry="8" transform="rotate(25 ${cx + 14} 104)" fill="#4c8c46" />
-        <!-- Right trifoliate leaf -->
-        <ellipse cx="${cx + 46}" cy="116" rx="13" ry="9" transform="rotate(35 ${cx + 46} 116)" fill="#3b7a38" />
-        <ellipse cx="${cx + 56}" cy="127" rx="11" ry="7" transform="rotate(15 ${cx + 56} 127)" fill="#4c8c46" />
-        <ellipse cx="${cx + 34}" cy="126" rx="11" ry="7" transform="rotate(-15 ${cx + 34} 126)" fill="#4c8c46" />
-        <!-- Central crown / heart bud (key landmark at y=178!) -->
-        <path d="M ${cx - 12} 188 Q ${cx - 11} 172 ${cx} 166 Q ${cx + 11} 172 ${cx + 12} 188 Z" fill="#8b5a3c" stroke="#c78a5d" stroke-width="1.3" />
-        <path d="M ${cx - 4} 176 Q ${cx} 164 ${cx + 4} 176 Z" fill="#8cc468" />
-      `;
-    }
-
-    const calloutSvg = crop.callouts
-      .map(
-        (pt) => `
-        <g>
-          <line x1="${cx + 54}" y1="${pt.y}" x2="232" y2="${pt.y}" stroke="var(--rule-strong)" stroke-width="1" stroke-dasharray="2 2" />
-          <circle cx="232" cy="${pt.y}" r="2.2" fill="var(--ink-muted)" />
-          <text x="238" y="${pt.y + 3.5}" font-size="10.5" fill="var(--ink-soft)" font-weight="600">${escapeHtml(pt.label)}</text>
-        </g>`
-      )
-      .join("");
-
-    // Translucent soil cross-section so buried roots/stem remain visible!
-    const soilHeight = 290 - soilY;
     return `
-      <svg viewBox="0 0 360 290" width="100%" role="img" aria-label="Coupe de plantation pour ${escapeHtml(crop.name)} au niveau ${level}" style="display:block;border-radius:var(--radius-md);border:1px solid var(--rule-strong);background:var(--paper);">
-        <!-- Subtle sky/air backdrop -->
-        <rect x="0" y="0" width="360" height="${soilY}" fill="var(--paper-warm)" opacity="0.55" />
-        <text x="12" y="20" font-size="10" font-weight="700" letter-spacing="0.06em" fill="var(--ink-muted)">AIR &amp; LUMIÈRE</text>
-
-        <!-- Soil backdrop behind plant -->
-        <rect x="0" y="${soilY}" width="360" height="${soilHeight}" fill="#6e4b30" opacity="0.22" />
-
-        <!-- Botanical plant -->
-        ${plantArtwork}
-
-        <!-- Translucent foreground soil cutaway -->
-        <rect x="0" y="${soilY}" width="222" height="${soilHeight}" fill="#5c3c24" opacity="0.56" />
-        <!-- Humus speckles & tiny pebbles inside cutaway -->
-        <g fill="#3a2313" opacity="0.45">
-          <circle cx="26" cy="${Math.min(278, soilY + 18)}" r="2" />
-          <circle cx="62" cy="${Math.min(275, soilY + 34)}" r="2.5" />
-          <circle cx="195" cy="${Math.min(274, soilY + 22)}" r="2" />
-          <circle cx="44" cy="${Math.min(282, soilY + 54)}" r="1.8" />
-          <circle cx="186" cy="${Math.min(280, soilY + 48)}" r="2.6" />
-          <circle cx="94" cy="${Math.min(283, soilY + 62)}" r="1.8" />
-        </g>
-
-        <!-- Moving soil surface line -->
-        <line x1="0" y1="${soilY}" x2="225" y2="${soilY}" stroke="${lineColor}" stroke-width="3.2" />
-        <line x1="225" y1="${soilY}" x2="354" y2="${soilY}" stroke="${lineColor}" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.7" />
-        <rect x="8" y="${soilY - 22}" width="92" height="18" rx="9" fill="${lineColor}" />
-        <text x="54" y="${soilY - 9.5}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">Niveau du sol</text>
-
-        <text x="12" y="279" font-size="10" font-weight="700" letter-spacing="0.06em" fill="#f5eadc" opacity="0.9">TERRE / SOL</text>
-
-        <!-- Anatomical callouts on right side -->
-        ${calloutSvg}
-      </svg>
+      <div class="rep-watercolor-stage" role="img" aria-label="Plant de ${escapeHtml(crop.name)} repiqué au niveau ${level} sur 5 (${escapeHtml(LEVEL_META[level].short)})">
+        <span class="rep-air-tag" aria-hidden="true">AIR &amp; LUMIÈRE</span>
+        <img
+          src="/static/img/repiquage-${crop.id}.webp"
+          alt="Étude botanique aquarelle d'un jeune plant de ${escapeHtml(crop.name)} racines nues ou en motte"
+          width="900"
+          height="672"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="rep-soil-curtain" style="height:${hPct}%;border-top-color:${lineColor};">
+          <span class="rep-soil-tag" style="background:${lineColor};">Niveau du sol · ${level}/5</span>
+          ${
+            showAdvRoots
+              ? `<span class="rep-adv-badge">+ Racines adventives sur la tige enterrée</span>`
+              : ""
+          }
+          <span class="rep-ground-tag" aria-hidden="true">TERRE / SOL</span>
+        </div>
+      </div>
     `;
   }
 
@@ -386,7 +222,7 @@ if (host) {
             data-level="${lv}"
             style="
               text-align:left;
-              padding:0.52rem 0.72rem;
+              padding:0.55rem 0.78rem;
               border-radius:var(--radius-sm);
               border:1.5px solid ${active ? "var(--forest)" : "var(--rule-strong)"};
               background:${active ? "var(--forest-tint)" : "var(--paper)"};
@@ -405,7 +241,7 @@ if (host) {
               <strong style="display:block;font-size:0.88rem;">${lv}. ${escapeHtml(meta.short)}</strong>
               <small style="display:block;font-size:0.78rem;color:var(--ink-soft);">${escapeHtml(meta.desc)}</small>
             </span>
-            <span style="font-weight:700;font-size:0.85rem;color:${active ? "var(--forest)" : "var(--ink-muted)"};">
+            <span style="font-weight:700;font-size:0.85rem;color:${active ? "var(--forest)" : "var(--ink-muted)"};white-space:nowrap;">
               ${active ? "◀ Sol" : ""}
             </span>
           </button>
@@ -430,20 +266,20 @@ if (host) {
         ${tabsHtml}
       </div>
 
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem;align-items:start;">
+      <div style="display:flex;flex-direction:column;gap:1.05rem;">
         <div>
           <div data-svg-slot>${renderPlantSvg(crop, level)}</div>
-          <p style="margin:0.55rem 0 0;font-size:0.85rem;color:var(--ink-soft);">
+          <p style="margin:0.6rem 0 0;font-size:0.88rem;color:var(--ink-soft);text-align:center;">
             <strong>${escapeHtml(crop.name)}</strong> (${escapeHtml(crop.badge)}) — ${escapeHtml(crop.hint)}
           </p>
         </div>
 
-        <div style="display:flex;flex-direction:column;gap:0.5rem;">
-          <label class="lab-field" style="margin-bottom:0.2rem;">
+        <div style="display:flex;flex-direction:column;gap:0.65rem;">
+          <label class="lab-field" style="margin-bottom:0.1rem;">
             <span>Régler la hauteur du sol : <strong data-level-val>Niveau ${level} / 5</strong></span>
             <input type="range" min="1" max="5" step="1" value="${level}" data-depth-range aria-label="Profondeur de repiquage de 1 trop haut à 5 très profond" />
           </label>
-          <div data-depth-buttons style="display:flex;flex-direction:column;gap:0.5rem;">
+          <div data-depth-buttons style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0.5rem;">
             ${depthButtonsHtml}
           </div>
         </div>

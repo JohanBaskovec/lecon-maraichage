@@ -53,32 +53,37 @@ if (host) {
         color: var(--forest);
       }
       .clin-grid {
-        display: grid;
-        grid-template-columns: 270px minmax(0, 1fr);
-        gap: 1.25rem;
-        align-items: start;
-      }
-      @media (max-width: 780px) {
-        .clin-grid {
-          grid-template-columns: 1fr;
-        }
+        display: flex;
+        flex-direction: column;
+        gap: 1.05rem;
       }
       .clin-plate {
         border-radius: var(--radius-md, 12px);
         border: 1px solid var(--rule-strong);
-        background: var(--paper);
-        padding: 0.75rem;
+        background: #faf7f0;
+        padding: 0.75rem 0.9rem;
         display: flex;
         flex-direction: column;
+        align-items: center;
         gap: 0.55rem;
       }
-      .clin-plate svg {
+      .clin-plate img {
         width: 100%;
+        max-width: 520px;
         height: auto;
         display: block;
         border-radius: var(--radius-sm, 6px);
+        mix-blend-mode: multiply;
+      }
+      html[data-theme="dark"] .clin-plate {
+        background: #f3eee2;
+        border-color: var(--rule);
+      }
+      html[data-theme="dark"] .clin-plate img {
+        mix-blend-mode: normal;
       }
       .clin-plate-caption {
+        width: 100%;
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -499,177 +504,42 @@ if (host) {
     },
   ];
 
+  const CASE_IMAGES = {
+    azote: {
+      file: "carence-azote-feuilles.webp",
+      alt: "Planche botanique aquarelle montrant le jaunissement uniforme des vieilles feuilles basses",
+    },
+    fer: {
+      file: "carence-fer-chlorose.webp",
+      alt: "Planche botanique aquarelle montrant de jeunes feuilles jaunes aux nervures restées vert vif",
+    },
+    phosphore: {
+      file: "carence-phosphore-pourpre.webp",
+      alt: "Planche botanique aquarelle montrant une teinte violacée sur les feuilles et pétioles",
+    },
+    potassium: {
+      file: "carence-potassium-bordures.webp",
+      alt: "Planche botanique aquarelle montrant des bordures brunes et grillées sur les vieilles feuilles",
+    },
+    calcium: {
+      file: "carence-calcium-cul-noir.webp",
+      alt: "Planche botanique aquarelle montrant une nécrose noire enfoncée à l'apex des tomates",
+    },
+  };
+
   function renderPlantSvg(caseId) {
-    // Shared plant silhouette: soil, stem, 2 lower old leaves, 2 mid leaves, 2 upper young leaves, fruit cluster
-    // Colors carefully tailored per symptom so the learner SEES old vs young leaves, veins, undersides, and fruit apex!
-    const isN = caseId === "azote";
-    const isFe = caseId === "fer";
-    const isP = caseId === "phosphore";
-    const isK = caseId === "potassium";
-    const isCa = caseId === "calcium";
-
-    const greenHealthy = "#4D8A49";
-    const greenDark = "#2B5B2E";
-    const greenYoung = "#68A85A";
-    const yellowPale = "#E6D26A";
-    const yellowChlorosis = "#F4E268";
-    const purpleTint = "#874382";
-    const scorchBrown = "#8A3E21";
-
-    const lowerLeafFill = isN ? yellowPale : isK ? "#7CA654" : isP ? "#5E6B52" : greenHealthy;
-    const lowerLeafStroke = isN ? "#B99D37" : isK ? scorchBrown : isP ? purpleTint : greenDark;
-    const lowerVeinStroke = isN ? "#CBB652" : isP ? purpleTint : greenDark;
-
-    const upperLeafFill = isFe ? yellowChlorosis : isP ? "#687D58" : greenYoung;
-    const upperLeafStroke = isFe ? "#2A6B34" : isP ? purpleTint : greenDark;
-    const upperVeinStroke = isFe ? "#1F6D2E" : isP ? purpleTint : greenDark;
-    const upperVeinWidth = isFe ? "2.2" : "1.2";
-
-    const stemColor = isP ? "#7C4574" : isN ? "#849E5A" : "#3F733B";
-    const stemScaleY = isN || isP ? "0.94" : "1";
-
-    // Extra visual details per case
-    let extraVisuals = "";
-    if (isN) {
-      extraVisuals = `
-        <!-- Flèche indiquant la remobilisation de N vers le haut -->
-        <path d="M 118 205 L 118 118" fill="none" stroke="var(--ochre)" stroke-width="2" stroke-dasharray="4 3"/>
-        <path d="M 113 125 L 118 116 L 123 125" fill="none" stroke="var(--ochre)" stroke-width="2" stroke-linecap="round"/>
-        <rect x="10" y="196" width="84" height="32" rx="6" fill="var(--ochre-tint)" stroke="var(--ochre)" stroke-width="1.2"/>
-        <text x="52" y="210" text-anchor="middle" font-size="9" font-weight="800" fill="var(--ink)">Jaune uniforme</text>
-        <text x="52" y="222" text-anchor="middle" font-size="8.5" fill="var(--ink-soft)">(vieilles feuilles)</text>
-      `;
-    } else if (isFe) {
-      extraVisuals = `
-        <!-- Zoom nervures vertes sur jeune feuille du haut -->
-        <circle cx="198" cy="64" r="32" fill="var(--card)" stroke="var(--forest)" stroke-width="1.8"/>
-        <path d="M 176 74 Q 198 36 220 56 Q 204 86 176 74 Z" fill="${yellowChlorosis}" stroke="#1E6B2D" stroke-width="1.6"/>
-        <path d="M 178 73 L 217 57 M 188 68 L 194 53 M 196 65 L 204 51 M 194 66 L 205 71 M 203 62 L 211 66" fill="none" stroke="#1E6B2D" stroke-width="2" stroke-linecap="round"/>
-        <text x="198" y="108" text-anchor="middle" font-size="8.8" font-weight="700" fill="var(--ink)">Nervures vert vif</text>
-        <!-- Cailloux calcaires dans le sol -->
-        <circle cx="52" cy="252" r="5" fill="#E6E0D2" stroke="#B6AC98"/>
-        <circle cx="176" cy="256" r="6" fill="#E6E0D2" stroke="#B6AC98"/>
-        <circle cx="102" cy="258" r="4" fill="#E6E0D2" stroke="#B6AC98"/>
-        <rect x="148" y="232" width="78" height="20" rx="10" fill="var(--terracotta-tint)" stroke="var(--terracotta)"/>
-        <text x="187" y="245" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--ink)">Sol pH 8,1</text>
-      `;
-    } else if (isP) {
-      extraVisuals = `
-        <!-- Encart feuille retournée (revers pourpre) -->
-        <circle cx="196" cy="116" r="32" fill="var(--card)" stroke="#874382" stroke-width="1.8"/>
-        <path d="M 173 124 Q 196 86 218 108 Q 202 138 173 124 Z" fill="#8E488A" stroke="#5A2757" stroke-width="1.5"/>
-        <path d="M 176 123 L 215 109 M 189 118 L 196 104 M 199 114 L 206 122" fill="none" stroke="#D39ED0" stroke-width="1.4" stroke-linecap="round"/>
-        <text x="196" y="160" text-anchor="middle" font-size="8.8" font-weight="700" fill="var(--ink)">Revers pourpre</text>
-        <!-- Badge sol froid -->
-        <rect x="148" y="232" width="80" height="20" rx="10" fill="var(--ochre-tint)" stroke="var(--ochre)"/>
-        <text x="188" y="245" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--ink)">❄ Sol 9 °C</text>
-      `;
-    } else if (isK) {
-      extraVisuals = `
-        <!-- Liserés bruns grillés en bordure des vieilles feuilles -->
-        <path d="M 52 178 C 44 186, 48 198, 62 204 C 76 208, 92 204, 102 195" fill="none" stroke="${scorchBrown}" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="7 3"/>
-        <path d="M 186 184 C 194 192, 188 205, 174 209 C 160 212, 146 207, 136 198" fill="none" stroke="${scorchBrown}" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="7 3"/>
-        <rect x="12" y="128" width="86" height="32" rx="6" fill="var(--terracotta-tint)" stroke="var(--terracotta)" stroke-width="1.2"/>
-        <text x="55" y="142" text-anchor="middle" font-size="8.8" font-weight="800" fill="var(--ink)">Bords grillés</text>
-        <text x="55" y="154" text-anchor="middle" font-size="8.2" fill="var(--ink-soft)">(vieilles feuilles)</text>
-      `;
-    } else if (isCa) {
-      extraVisuals = `
-        <!-- Zoom sur la tomate avec nécrose apicale "cul noir" -->
-        <circle cx="195" cy="144" r="35" fill="var(--card)" stroke="var(--terracotta)" stroke-width="1.8"/>
-        <!-- Tomate allongée -->
-        <path d="M 195 117 C 211 117, 215 136, 210 156 C 206 168, 184 168, 180 156 C 175 136, 179 117, 195 117 Z" fill="#D14932" stroke="#8C2B1C" stroke-width="1.5"/>
-        <!-- Calice vert -->
-        <path d="M 188 118 L 195 113 L 202 118 M 195 113 L 195 109" fill="none" stroke="#2D6A35" stroke-width="2" stroke-linecap="round"/>
-        <!-- Tache noire enfoncée à l'apex -->
-        <ellipse cx="195" cy="161" rx="11.5" ry="6.5" fill="#261C18" stroke="#4D372E" stroke-width="1.2"/>
-        <text x="195" y="191" text-anchor="middle" font-size="8.8" font-weight="800" fill="var(--terracotta)">Apex noir enfoncé</text>
-        <!-- Sol sec/humide irrégulier -->
-        <path d="M 30 245 L 42 254 L 36 262 M 162 246 L 172 255 L 166 263" fill="none" stroke="var(--terracotta)" stroke-width="1.4" opacity="0.7"/>
-        <rect x="134" y="232" width="96" height="20" rx="10" fill="var(--ochre-tint)" stroke="var(--ochre)"/>
-        <text x="182" y="245" text-anchor="middle" font-size="8.8" font-weight="800" fill="var(--ink)">Eau irrégulière</text>
-      `;
-    }
-
-    const fruitSvg = isCa
-      ? `
-        <g>
-          <path d="M 134 150 Q 146 152 148 162" fill="none" stroke="#3F733B" stroke-width="1.8"/>
-          <ellipse cx="148" cy="171" rx="8" ry="11" fill="#D14932" stroke="#8C2B1C" stroke-width="1.2"/>
-          <ellipse cx="148" cy="179" rx="5.5" ry="3.2" fill="#261C18"/>
-        </g>
-      `
-      : isK
-      ? `
-        <g>
-          <path d="M 132 148 Q 146 150 148 160" fill="none" stroke="#3F733B" stroke-width="1.6"/>
-          <circle cx="148" cy="166" r="6.5" fill="#E3A578" stroke="#A86942" stroke-width="1.2"/>
-        </g>
-      `
-      : `
-        <g>
-          <path d="M 132 148 Q 146 150 148 160" fill="none" stroke="#3F733B" stroke-width="1.6"/>
-          <circle cx="148" cy="167" r="7.5" fill="#D25238" stroke="#8C2B1C" stroke-width="1.2"/>
-        </g>
-      `;
-
+    const img = CASE_IMAGES[caseId] || CASE_IMAGES.azote;
     return `
-      <svg viewBox="0 0 240 272" role="img" aria-label="Illustration des symptômes : ${escapeHtml(CASES.find((c) => c.id === caseId)?.title || "")}">
-        <!-- Fond carnet botanique -->
-        <rect x="0" y="0" width="240" height="272" rx="8" fill="var(--paper-warm)"/>
-        <!-- Sol -->
-        <rect x="0" y="236" width="240" height="36" fill="var(--paper)"/>
-        <rect x="0" y="236" width="240" height="36" fill="#6E5238" opacity="0.22"/>
-        <line x1="0" y1="236" x2="240" y2="236" stroke="var(--rule-strong)" stroke-width="2"/>
-
-        <!-- Repères de zone (Haut = jeunes / Bas = vieilles) -->
-        <text x="10" y="20" font-size="9.2" font-weight="700" fill="var(--ink-soft)">▲ Sommet (jeunes feuilles)</text>
-        <text x="10" y="229" font-size="9.2" font-weight="700" fill="var(--ink-soft)">▼ Base (vieilles feuilles)</text>
-
-        <!-- Racines légères -->
-        <path d="M 120 236 C 114 248, 102 256, 92 262 M 120 236 C 122 250, 128 258, 140 264 M 120 240 L 116 265" fill="none" stroke="#8C6E4E" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
-
-        <g transform="translate(0 ${stemScaleY === "1" ? 0 : 14}) scale(1 ${stemScaleY})">
-          <!-- Tige principale -->
-          <path d="M 120 236 C 118 186, 122 128, 120 62" fill="none" stroke="${stemColor}" stroke-width="6" stroke-linecap="round"/>
-
-          <!-- Vieilles feuilles (bas) -->
-          <g>
-            <!-- Gauche bas -->
-            <path d="M 118 192 Q 86 164 52 178 Q 62 212 104 198 Z" fill="${lowerLeafFill}" stroke="${lowerLeafStroke}" stroke-width="2"/>
-            <path d="M 117 192 Q 86 184 58 181 M 92 187 L 82 175 M 84 186 L 74 198" fill="none" stroke="${lowerVeinStroke}" stroke-width="1.4" stroke-linecap="round"/>
-            <!-- Droite bas -->
-            <path d="M 122 196 Q 154 170 186 184 Q 176 216 134 202 Z" fill="${lowerLeafFill}" stroke="${lowerLeafStroke}" stroke-width="2"/>
-            <path d="M 123 196 Q 154 188 180 187 M 148 191 L 158 179 M 156 190 L 166 202" fill="none" stroke="${lowerVeinStroke}" stroke-width="1.4" stroke-linecap="round"/>
-          </g>
-
-          <!-- Feuilles intermédiaires -->
-          <g>
-            <path d="M 119 138 Q 88 114 62 126 Q 74 152 110 144 Z" fill="${isP ? "#5E6E52" : greenHealthy}" stroke="${isP ? purpleTint : greenDark}" stroke-width="1.8"/>
-            <path d="M 118 138 Q 92 132 68 128" fill="none" stroke="${isP ? purpleTint : greenDark}" stroke-width="1.2"/>
-            <path d="M 121 142 Q 148 118 174 130 Q 162 154 128 147 Z" fill="${isP ? "#5E6E52" : greenHealthy}" stroke="${isP ? purpleTint : greenDark}" stroke-width="1.8"/>
-            <path d="M 122 142 Q 148 135 168 132" fill="none" stroke="${isP ? purpleTint : greenDark}" stroke-width="1.2"/>
-          </g>
-
-          <!-- Fruit -->
-          ${fruitSvg}
-
-          <!-- Jeunes feuilles (sommet) -->
-          <g>
-            <!-- Gauche haut -->
-            <path d="M 119 86 Q 94 60 72 72 Q 82 98 112 91 Z" fill="${upperLeafFill}" stroke="${upperLeafStroke}" stroke-width="1.9"/>
-            <path d="M 118 86 Q 96 78 76 74 M 102 81 L 96 70 M 94 79 L 87 88" fill="none" stroke="${upperVeinStroke}" stroke-width="${upperVeinWidth}" stroke-linecap="round"/>
-            <!-- Droite haut -->
-            <path d="M 121 84 Q 146 58 168 70 Q 158 96 128 90 Z" fill="${upperLeafFill}" stroke="${upperLeafStroke}" stroke-width="1.9"/>
-            <path d="M 122 84 Q 144 76 164 72 M 138 79 L 144 68 M 146 77 L 153 86" fill="none" stroke="${upperVeinStroke}" stroke-width="${upperVeinWidth}" stroke-linecap="round"/>
-            <!-- Apex central -->
-            <path d="M 120 64 Q 108 40 120 30 Q 132 40 120 64 Z" fill="${upperLeafFill}" stroke="${upperLeafStroke}" stroke-width="1.8"/>
-            <line x1="120" y1="62" x2="120" y2="34" stroke="${upperVeinStroke}" stroke-width="${upperVeinWidth}"/>
-          </g>
-        </g>
-
-        ${extraVisuals}
-      </svg>
+      <div class="clin-plate-art">
+        <img
+          src="/static/img/${img.file}"
+          alt="${escapeHtml(img.alt)}"
+          width="900"
+          height="672"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
     `;
   }
 

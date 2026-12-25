@@ -33,6 +33,9 @@ if (host) {
     { id: "arroser", label: "Arroser" },
   ];
 
+  const toolThumb = (file, alt) =>
+    `<img src="/static/img/${file}" alt="${alt}" loading="lazy" decoding="async" class="bo-tool-img" />`;
+
   const TOOLS = [
     {
       id: "grelinette4",
@@ -42,7 +45,7 @@ if (host) {
       tag: "Tous sols · Idéale argile",
       tone: "good",
       desc: "Décompacte sans retourner les couches vivantes. Parfaite en terre argileuse lourde comme en sol franc ou sableux.",
-      icon: `<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M9 5v15M27 5v15M8 20h20M11 20v11M15.7 20v11M20.3 20v11M25 20v11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>`,
+      icon: toolThumb("grelinette-ergonomie.webp", "Grelinette 4 dents"),
     },
     {
       id: "grelinette5",
@@ -53,7 +56,7 @@ if (host) {
       tone: "neutral",
       clayWarn: true,
       desc: "Rendement rapide en sol meuble, mais trop large et fatigante en sol argileux lourd (risque de tordre les dents).",
-      icon: `<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M7 5v15M29 5v15M6 20h24M8.5 20v11M13.2 20v11M18 20v11M22.8 20v11M27.5 20v11" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>`,
+      icon: toolThumb("outils-micro-maraichage.webp", "Grelinette large 5 dents"),
     },
     {
       id: "sarcloir",
@@ -63,7 +66,7 @@ if (host) {
       tag: "Désherbage debout",
       tone: "good",
       desc: "Tranche les jeunes adventices à 1–2 cm sous terre en aller-retour, dos droit et sans remonter de graines dormantes.",
-      icon: `<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M18 4v18M11 22l2 8h10l2-8M11 22h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+      icon: toolThumb("sarcloir-fil-blanc.webp", "Sarcloir oscillant"),
     },
     {
       id: "rateau",
@@ -73,7 +76,7 @@ if (host) {
       tag: "Lit de semence",
       tone: "good",
       desc: "Émiette le compost en surface, nivelle la planche et trace les sillons droits avec le dos ou le manche.",
-      icon: `<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M18 4v18M6 22h24M8 22v7M12 22v7M16 22v7M20 22v7M24 22v7M28 22v7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>`,
+      icon: toolThumb("glossaire-rateau-droit.webp", "Râteau droit en acier"),
     },
     {
       id: "arrosoir",
@@ -83,7 +86,7 @@ if (host) {
       tag: "Arrosage doux",
       tone: "good",
       desc: "La pomme tournée vers le haut crée une pluie fine qui ne tasse pas la terre et ne déplace pas les graines fines.",
-      icon: `<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M10 16h12v13H10zM22 22l7-8M27 12l4 3M10 18c-4 0-5 5-2 8M13 16c0-4 6-4 6 0" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+      icon: toolThumb("arrosoir-pomme-haut.webp", "Arrosoir à pomme fine"),
     },
     {
       id: "plantoir",
@@ -93,7 +96,7 @@ if (host) {
       tag: "Repiquage précis",
       tone: "good",
       desc: "Robuste, gradué si besoin, parfait pour ouvrir un avant-trou propre et borgner les mottes sans écraser les racines.",
-      icon: `<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M10 9h16M18 9v16l-2.5 6h5L18 25" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+      icon: toolThumb("plantoir-repiquage-poireau.webp", "Plantoir en bois en T"),
     },
     {
       id: "cordeau",
@@ -103,7 +106,7 @@ if (host) {
       tag: "0 € · Récup' maline",
       tone: "good",
       desc: "Deux bâtons de noisetier et une ficelle de chanvre tendue : des rangs droits facilitent ensuite tout le sarclage !",
-      icon: `<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M8 10v19M28 10v19M8 16h20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0"/><circle cx="18" cy="16" r="2" fill="currentColor"/></svg>`,
+      icon: toolThumb("glossaire-cordeau.webp", "Cordeau de jardin"),
     },
     {
       id: "beche",
@@ -116,7 +119,7 @@ if (host) {
       trapMsg:
         "Bêche plate : utilisée pour bêcher les planches, elle retourne les horizons (bactéries aérobies étouffées en profondeur, anaérobies exposées à l'air) et sectionne les vers de terre !",
       desc: "Outil de terrassement : utile pour planter un arbre, mais à éviter pour préparer les planches potagères.",
-      icon: `<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M18 4v14M12 18h12v10l-6 4-6-4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>`,
+      icon: toolThumb("glossaire-beche.webp", "Bêche plate"),
     },
     {
       id: "motobineuse",
@@ -129,7 +132,7 @@ if (host) {
       trapMsg:
         "Motobineuse thermique (390 €) : elle pulvérise les grumeaux (croûte de battance), hache les vers de terre, bouture le chiendent ×5 et explose à elle seule le budget Jour 1 !",
       desc: "Bruyante, lourde, destructrice pour la structure grumeleuse et la pédofaune, hors budget.",
-      icon: `<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M7 10l9 6h9v7H14M11 26a5 5 0 1 0 10 0 5 5 0 1 0-10 0M24 26a4 4 0 1 0 8 0 4 4 0 1 0-8 0" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+      icon: toolThumb("glossaire-motoculteur.webp", "Motobineuse thermique"),
     },
     {
       id: "kit_plastique",
@@ -142,7 +145,7 @@ if (host) {
       trapMsg:
         "Kit plastique premier prix : casse dès le premier caillou ou terre sèche, et oblige à jardiner courbé ou à genoux — une fausse économie.",
       desc: "Manches courts et plastique cassant : inconfortable pour le dos et vite à la poubelle.",
-      icon: `<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M10 8v20M18 8v20M26 8v20M8 22l4 6M16 22l4 6M24 22l4 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 2"/></svg>`,
+      icon: toolThumb("glossaire-transplantoir.webp", "Petits outils à main"),
     },
     {
       id: "bonus_seau",
@@ -153,7 +156,7 @@ if (host) {
       tone: "bonus",
       bonus: true,
       desc: "Pratique pour récolter et tailler, mais non indispensable Jour 1 si votre panier frôle déjà les 180 €.",
-      icon: `<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M10 14h16l-2 15H12zM12 14c0-5 12-5 12 0" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+      icon: toolThumb("glossaire-secateur.webp", "Sécateur de jardin"),
     },
   ];
 
@@ -252,20 +255,29 @@ if (host) {
         border-color: var(--ochre);
         box-shadow: 0 0 0 1px var(--ochre);
       }
-      .bo-tool-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem; }
+      .bo-tool-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.55rem; }
       .bo-tool-icon {
-        width: 38px;
-        height: 38px;
+        width: 74px;
+        height: 54px;
         border-radius: 10px;
-        background: var(--card);
+        background: #faf7f0;
         border: 1px solid var(--rule);
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        color: var(--forest);
+        overflow: hidden;
         flex-shrink: 0;
       }
-      .bo-tool-card.is-trap .bo-tool-icon { color: var(--terracotta); }
+      .bo-tool-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        mix-blend-mode: multiply;
+      }
+      html[data-theme="dark"] .bo-tool-icon { background: #f2ece0; }
+      html[data-theme="dark"] .bo-tool-img { mix-blend-mode: normal; }
+      .bo-tool-card.is-trap .bo-tool-icon { border-color: var(--terracotta-border); }
       .bo-tool-price {
         font-weight: 800;
         font-size: 0.96rem;

@@ -290,164 +290,79 @@ if (host) {
     };
   }
 
+  const METHOD_PLATES = {
+    carton_paille: {
+      file: "occultation-carton-paille.webp",
+      alt: "Planche aquarelle montrant l'occultation par carton brun mouillé couvert de paille et compost",
+      caption: "Carton brun mouillé + 15 cm paille & compost",
+    },
+    carton_sec: {
+      file: "occultation-carton-paille.webp",
+      alt: "Planche aquarelle d'une occultation au carton mal humidifié et non lesté",
+      caption: "Carton sec gondolé : la lumière et l'air passent dessous",
+    },
+    bache_noire: {
+      file: "liseron-chiendent-bache-occultation.webp",
+      alt: "Planche aquarelle montrant une bâche ensilage noire opaque lestée étouffant chiendent et liseron",
+      caption: "Bâche ensilage noire 100 % opaque + sacs de lest",
+    },
+    motoculteur: {
+      file: "glossaire-motoculteur.webp",
+      alt: "Planche aquarelle d'un motoculteur à fraises rotatives",
+      caption: "Fraises rotatives : semelle de labour + rhizomes bouturés ×5",
+    },
+  };
+
   function renderSoilSvg(s, r) {
-    const sc = SCENARIOS[s.scenario];
-    const p = r.progress;
-    const isMoto = s.method === "motoculteur";
-    const isDry = s.method === "carton_sec";
-    const isCarton = s.method === "carton_paille";
-    const isBache = s.method === "bache_noire";
-
-    const rCol = Math.round(138 - r.humusLevel * 68);
-    const gCol = Math.round(104 - r.humusLevel * 54);
-    const bCol = Math.round(70 - r.humusLevel * 38);
-    const topsoilFill = isMoto ? "#b49772" : `rgb(${rCol},${gCol},${bCol})`;
-
-    const grassCount = 26;
-    let grassSvg = "";
-    for (let i = 0; i < grassCount; i++) {
-      const x = 28 + i * 23;
-      const seed = (i * 37) % 11;
-      if (isMoto) {
-        const h = sc.hasRhizomes ? 24 + (seed % 16) : 14 + (seed % 12);
-        const col = sc.hasRhizomes ? "#4e8d38" : "#6c9a42";
-        grassSvg += `<path d="M${x} 112 Q${x - 6} ${112 - h * 0.6} ${x - 10} ${112 - h}" fill="none" stroke="${col}" stroke-width="2.4" stroke-linecap="round"/>`;
-        grassSvg += `<path d="M${x} 112 Q${x + 6} ${112 - h * 0.55} ${x + 9} ${112 - h * 0.9}" fill="none" stroke="${col}" stroke-width="2.2" stroke-linecap="round"/>`;
-      } else if (r.ready) {
-        if (i % 2 === 0) {
-          grassSvg += `<circle cx="${x}" cy="110" r="${2.2 + (seed % 2)}" fill="#463222" opacity="0.85"/>`;
-        }
-      } else if (isDry || (isCarton && sc.hasRhizomes && s.weeks >= 6)) {
-        if (i % 2 === 0) {
-          const h = 28 + (seed % 14);
-          grassSvg += `<path d="M${x} 112 Q${x + (i % 4 === 0 ? -7 : 7)} ${112 - h * 0.5} ${x + (i % 4 === 0 ? -4 : 6)} ${112 - h}" fill="none" stroke="#5b9a3d" stroke-width="2.4" stroke-linecap="round"/>`;
-        }
-      } else {
-        const h = Math.max(3, Math.round((1 - p * 0.85) * (s.prep ? 12 : 24)));
-        const col = p < 0.35 ? "#8fa644" : p < 0.7 ? "#b9a148" : "#6b5536";
-        grassSvg += `<path d="M${x} 112 Q${x + 4} ${112 - h * 0.5} ${x + 9} ${112 - h * 0.4}" fill="none" stroke="${col}" stroke-width="2" stroke-linecap="round" opacity="${(1 - p * 0.6).toFixed(2)}"/>`;
-      }
-    }
-
-    let coverSvg = "";
-    if (isCarton) {
-      const cartonOpacity = Math.max(0.28, 1 - p * 0.68).toFixed(2);
-      coverSvg = `
-        <rect x="18" y="96" width="604" height="14" rx="3" fill="#a87c4f" opacity="${cartonOpacity}" stroke="#7b5834" stroke-width="1"/>
-        <rect x="18" y="75" width="604" height="22" rx="6" fill="#d8b566" stroke="#b38c3c" stroke-width="1.2"/>
-        ${Array.from({ length: 18 }, (_, k) => `<line x1="${30 + k * 33}" y1="${81 + (k % 3) * 4}" x2="${52 + k * 33}" y2="${85 + ((k + 1) % 3) * 3}" stroke="#9a7228" stroke-width="1.6" stroke-linecap="round"/>`).join("")}
-        <text x="320" y="90" text-anchor="middle" font-size="11.5" font-weight="700" fill="#433010">Carton mouillé + 15 cm paille &amp; compost</text>
-      `;
-    } else if (isBache) {
-      coverSvg = `
-        <rect x="16" y="92" width="608" height="16" rx="4" fill="#23272b" stroke="#0f1214" stroke-width="1.5"/>
-        <rect x="34" y="80" width="44" height="13" rx="5" fill="#9a8f7e" stroke="#6c6356" stroke-width="1.2"/>
-        <rect x="562" y="80" width="44" height="13" rx="5" fill="#9a8f7e" stroke="#6c6356" stroke-width="1.2"/>
-        <text x="320" y="103" text-anchor="middle" font-size="11" font-weight="700" fill="#e8ece9">Bâche ensilage noire 100 % opaque + sacs de lest</text>
-      `;
-    } else if (isDry) {
-      coverSvg = `
-        <path d="M22 98 Q180 105 320 97 Q470 104 612 82 L616 93 Q470 112 320 107 Q180 113 22 108 Z" fill="#c6a074" stroke="#8a6842" stroke-width="1.2"/>
-        <text x="320" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9e3d24">Carton sec gondolé : air &amp; lumière passent dessous !</text>
-      `;
-    } else if (isMoto) {
-      coverSvg = `
-        <rect x="18" y="156" width="604" height="12" fill="#8b7355" opacity="0.9"/>
-        <text x="320" y="165" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff5e6">Semelle de labour compactée par les fraises</text>
-        <text x="320" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#9e3d24">Sol pulvérisé → battance + explosion de repousses !</text>
-      `;
-    }
-
-    let rhizomeSvg = "";
-    if (sc.hasRhizomes) {
-      if (isMoto) {
-        rhizomeSvg = Array.from({ length: 14 }, (_, k) => {
-          const rx = 36 + k * 42;
-          const ry = 124 + (k % 3) * 11;
-          return `<path d="M${rx} ${ry} q10 -6 20 2" fill="none" stroke="#f0e4b8" stroke-width="3" stroke-linecap="round"/>
-                  <path d="M${rx + 10} ${ry - 2} L${rx + 10} 106" fill="none" stroke="#d8e39d" stroke-width="2" stroke-dasharray="3 2"/>`;
-        }).join("");
-      } else {
-        const rhizOpacity = r.ready ? 0.14 : Math.max(0.25, 1 - p * 0.85);
-        rhizomeSvg = `
-          <g opacity="${rhizOpacity.toFixed(2)}">
-            <path d="M40 138 Q120 128 210 142 T390 136 T590 142" fill="none" stroke="#efe2b6" stroke-width="3.2" stroke-linecap="round"/>
-            <path d="M75 154 Q180 146 285 158 T520 150" fill="none" stroke="#e5d5a1" stroke-width="2.5" stroke-linecap="round"/>
-          </g>
-        `;
-      }
-    }
-
-    const wormCoords = [
-      [74, 152], [148, 134], [218, 165], [292, 130], [362, 156],
-      [430, 128], [496, 162], [556, 136], [260, 182],
-    ];
-    const wormsSvg = wormCoords
-      .slice(0, r.wormCount)
-      .map(([wx, wy], idx) => {
-        const lift = r.ready ? -12 : isDry ? 18 : Math.round(-p * 10);
-        const y = Math.min(205, Math.max(118, wy + lift));
-        return `
-          <g>
-            <path d="M${wx - 12} ${y + 4} Q${wx - 4} ${y - 5} ${wx + 4} ${y + 2} T${wx + 18} ${y - 2}" fill="none" stroke="#d97b6c" stroke-width="3.2" stroke-linecap="round"/>
-            <circle cx="${wx + (idx % 2 === 0 ? 3 : -2)}" cy="${y}" r="1.4" fill="#f3b6aa"/>
-          </g>
-        `;
-      })
-      .join("");
-
-    const readySprouts = r.ready
-      ? [110, 220, 320, 420, 530]
-          .map(
-            (sx) => `
-          <g>
-            <path d="M${sx} 112 V94" stroke="#2f7d44" stroke-width="2.4" stroke-linecap="round"/>
-            <ellipse cx="${sx - 6}" cy="93" rx="6" ry="3.2" transform="rotate(-22 ${sx - 6} 93)" fill="#4ca962"/>
-            <ellipse cx="${sx + 6}" cy="93" rx="6" ry="3.2" transform="rotate(22 ${sx + 6} 93)" fill="#4ca962"/>
-          </g>`
-          )
-          .join("")
-      : "";
-
-    const moistureSvg =
-      s.prep && !isMoto && !isDry
-        ? [95, 195, 315, 435, 545]
-            .map((mx) => `<circle cx="${mx}" cy="119" r="2.4" fill="#5ca4d6" opacity="0.75"/>`)
-            .join("")
-        : "";
+    const plate = METHOD_PLATES[s.method] || METHOD_PLATES.carton_paille;
+    const isDanger = r.verdictTone === "is-danger";
+    const isWarn = r.verdictTone === "is-warn";
+    const pillTone = r.ready ? "is-ok" : isDanger ? "is-danger" : isWarn ? "is-warn" : "";
+    const progressPct = Math.round(Math.max(0, Math.min(1, r.progress)) * 100);
+    const wormPct = Math.round(Math.max(0, Math.min(1, r.wormCount / 9)) * 100);
+    const grassBarTone = r.ready ? "is-ok" : isDanger ? "is-danger" : "is-warn";
+    const wormBarTone = r.wormsTone === "danger" ? "is-danger" : r.wormsTone === "warn" ? "is-warn" : "is-ok";
+    const imgFilterClass = s.method === "carton_sec" ? "is-dry" : s.method === "motoculteur" ? "is-moto" : "";
 
     return `
-      <svg viewBox="0 0 640 230" role="img" aria-label="Coupe du sol après ${s.weeks} semaines">
-        <defs>
-          <linearGradient id="occ-sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#cde4f4"/>
-            <stop offset="100%" stop-color="#eef5f8"/>
-          </linearGradient>
-        </defs>
-        <rect x="0" y="0" width="640" height="112" fill="url(#occ-sky)"/>
-        <circle cx="585" cy="34" r="18" fill="#f5c654" opacity="0.9"/>
+      <div class="occ-watercolor-box">
+        <div class="occ-watercolor-frame ${imgFilterClass}">
+          <img
+            src="/static/img/${plate.file}"
+            alt="${escapeHtml(plate.alt)}"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="occ-week-pill ${pillTone}">
+            Semaine ${s.weeks} / 20 • ${escapeHtml(r.readyLabel)}
+          </span>
+          <span class="occ-method-pill ${pillTone}">
+            ${escapeHtml(r.ready ? "✓ Humus noir grumeleux prêt à planter" : plate.caption)}
+          </span>
+        </div>
 
-        <rect x="0" y="112" width="640" height="62" fill="${topsoilFill}"/>
-        <rect x="0" y="174" width="640" height="56" fill="#7c6348"/>
+        <div class="occ-meters-grid">
+          <div class="occ-meter">
+            <div class="occ-meter-head">
+              <span>Étouffement de l'herbe</span>
+              <strong>${progressPct} %</strong>
+            </div>
+            <div class="occ-meter-track" role="progressbar" aria-valuenow="${progressPct}" aria-valuemin="0" aria-valuemax="100" aria-label="Progression de l'étouffement de l'herbe">
+              <div class="occ-meter-fill ${grassBarTone}" style="width:${progressPct}%;"></div>
+            </div>
+          </div>
 
-        ${Array.from({ length: 24 }, (_, k) => {
-          const sx = 18 + ((k * 53) % 605);
-          const sy = 120 + ((k * 29) % 48);
-          return `<circle cx="${sx}" cy="${sy}" r="${1.5 + (k % 3) * 0.6}" fill="#2b1e14" opacity="${(0.15 + r.humusLevel * 0.35).toFixed(2)}"/>`;
-        }).join("")}
-
-        ${rhizomeSvg}
-        ${moistureSvg}
-        ${wormsSvg}
-        ${!r.ready ? coverSvg : ""}
-        ${grassSvg}
-        ${readySprouts}
-
-        <text x="12" y="128" font-size="10.5" font-weight="700" fill="#fff8ec" opacity="0.9">0–15 cm · Horizon vivant</text>
-        <text x="12" y="191" font-size="10.5" font-weight="600" fill="#f3e6d0" opacity="0.85">15–30 cm · Sous-sol &amp; galeries</text>
-        <rect x="12" y="12" width="142" height="24" rx="12" fill="#213826" opacity="0.88"/>
-        <text x="83" y="28" text-anchor="middle" font-size="11.5" font-weight="700" fill="#f4f8f4">Semaine ${s.weeks} / 20</text>
-      </svg>
+          <div class="occ-meter">
+            <div class="occ-meter-head">
+              <span>Activité des vers de terre</span>
+              <strong>${r.wormCount} / 9</strong>
+            </div>
+            <div class="occ-meter-track" role="progressbar" aria-valuenow="${wormPct}" aria-valuemin="0" aria-valuemax="100" aria-label="Activité des vers de terre">
+              <div class="occ-meter-fill ${wormBarTone}" style="width:${wormPct}%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
     `;
   }
 

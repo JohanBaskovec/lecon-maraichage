@@ -2599,3 +2599,397 @@ html[data-theme="dark"] .nav-dropdown-menu a[aria-current="page"] {
   margin-top: 2rem;
 }
 
+/* ===== Botanical Watercolor Interactive Stages (Workshops) ===== */
+
+/* Leaf deficiency clinic watercolor wrapper */
+.clin-plate-art {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Microclimates panoramic watercolor stage & clickable pins */
+.micro-hud-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  padding: 0.65rem 0.8rem;
+  background: var(--paper-warm);
+  border-bottom: 1px solid var(--rule);
+}
+
+.micro-hud-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.24rem 0.62rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--card);
+  border: 1px solid var(--rule-strong);
+  color: var(--ink);
+}
+
+.micro-hud-pill.is-ok {
+  background: var(--forest-tint);
+  border-color: var(--forest-border);
+  color: var(--forest-deep);
+}
+
+.micro-hud-pill.is-warm {
+  background: var(--ochre-tint);
+  border-color: var(--ochre);
+}
+
+.micro-hud-pill.is-warn {
+  background: var(--terracotta-tint);
+  border-color: var(--terracotta);
+  color: var(--terracotta);
+}
+
+.micro-hud-pill.is-cold {
+  background: rgba(75, 123, 181, 0.12);
+  border-color: rgba(75, 123, 181, 0.45);
+  color: #2f5b8f;
+}
+
+.micro-hud-pill.is-danger {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  color: #fff;
+}
+
+.micro-watercolor-stage {
+  position: relative;
+  width: 100%;
+  background: #faf7f0;
+  overflow: hidden;
+}
+
+.micro-watercolor-stage img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.micro-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.34rem;
+  padding: 0.24rem 0.56rem 0.24rem 0.26rem;
+  border-radius: 999px;
+  border: 2px solid var(--rule-strong);
+  background: rgba(250, 247, 240, 0.94);
+  color: #1f241f;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.15;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(26, 36, 28, 0.22);
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.micro-pin:hover,
+.micro-pin:focus-visible {
+  transform: translate(-50%, -50%) scale(1.06);
+  border-color: var(--forest);
+  box-shadow: 0 4px 14px rgba(26, 36, 28, 0.32);
+  z-index: 4;
+}
+
+.micro-pin.is-target {
+  border-color: var(--ochre);
+  border-style: dashed;
+}
+
+.micro-pin.is-placed {
+  border-color: var(--forest);
+  background: rgba(244, 250, 244, 0.96);
+}
+
+.micro-pin.is-correct {
+  border-color: var(--forest);
+  background: #e4f2e6;
+}
+
+.micro-pin.is-wrong {
+  border-color: var(--terracotta);
+  background: #fdeae5;
+}
+
+.micro-pin-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 0.3rem;
+  border-radius: 999px;
+  background: var(--ochre);
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+.micro-pin.is-placed .micro-pin-badge,
+.micro-pin.is-correct .micro-pin-badge {
+  background: var(--forest);
+}
+
+.micro-pin.is-wrong .micro-pin-badge {
+  background: var(--terracotta);
+}
+
+.micro-pin-label {
+  max-width: 118px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 560px) {
+  .micro-pin {
+    padding: 0.18rem;
+  }
+  .micro-pin-label {
+    display: none;
+  }
+}
+
+/* Transplant depth watercolor stage & rising translucent soil curtain */
+.rep-watercolor-stage {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--rule-strong);
+  background: #faf7f0;
+  overflow: hidden;
+}
+
+.rep-watercolor-stage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.rep-air-tag {
+  position: absolute;
+  top: 0.55rem;
+  left: 0.65rem;
+  z-index: 2;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  color: #6a6357;
+  background: rgba(250, 247, 240, 0.85);
+  padding: 0.14rem 0.45rem;
+  border-radius: 999px;
+}
+
+.rep-soil-curtain {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-top: 3px dashed var(--ochre);
+  background: linear-gradient(
+    180deg,
+    rgba(96, 65, 39, 0.52) 0%,
+    rgba(72, 47, 27, 0.68) 45%,
+    rgba(50, 32, 18, 0.8) 100%
+  );
+  transition: height 0.22s ease, border-top-color 0.2s ease;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.rep-soil-tag {
+  position: absolute;
+  top: -15px;
+  left: 0.65rem;
+  display: inline-block;
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 800;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+}
+
+.rep-adv-badge {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.65rem;
+  padding: 0.2rem 0.58rem;
+  border-radius: 999px;
+  background: rgba(45, 90, 61, 0.92);
+  color: #f4f9f4;
+  font-size: 0.73rem;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+}
+
+.rep-ground-tag {
+  position: absolute;
+  bottom: 0.45rem;
+  left: 0.65rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  color: #f7ecdc;
+  opacity: 0.92;
+}
+
+/* Occultation simulator watercolor stage & live progress meters */
+.occ-watercolor-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.occ-watercolor-frame {
+  position: relative;
+  background: #faf7f0;
+  overflow: hidden;
+  border-bottom: 1px solid var(--rule);
+}
+
+.occ-watercolor-frame img {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  margin: 0 auto;
+  mix-blend-mode: multiply;
+  transition: filter 0.2s ease;
+}
+
+.occ-watercolor-frame.is-dry img {
+  filter: sepia(0.28) saturate(0.85) contrast(1.04);
+}
+
+.occ-watercolor-frame.is-moto img {
+  filter: contrast(1.05);
+}
+
+.occ-week-pill,
+.occ-method-pill {
+  position: absolute;
+  left: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.68rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: rgba(31, 48, 35, 0.88);
+  color: #f7f4ec;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  max-width: calc(100% - 1.4rem);
+}
+
+.occ-week-pill {
+  top: 0.65rem;
+}
+
+.occ-method-pill {
+  bottom: 0.65rem;
+  background: rgba(250, 247, 240, 0.93);
+  color: #23201c;
+  border: 1px solid var(--rule-strong);
+}
+
+.occ-week-pill.is-ok {
+  background: rgba(36, 98, 56, 0.94);
+}
+
+.occ-week-pill.is-warn {
+  background: rgba(154, 96, 16, 0.94);
+}
+
+.occ-week-pill.is-danger {
+  background: rgba(164, 48, 32, 0.94);
+}
+
+.occ-method-pill.is-ok {
+  background: rgba(232, 246, 235, 0.95);
+  border-color: var(--forest);
+  color: #1d4d2c;
+}
+
+.occ-method-pill.is-danger {
+  background: rgba(253, 236, 231, 0.95);
+  border-color: var(--terracotta);
+  color: #8f2a1b;
+}
+
+.occ-meters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem 1.15rem;
+  padding: 0.8rem 0.95rem;
+  background: var(--paper);
+}
+
+.occ-meter-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+  margin-bottom: 0.3rem;
+  color: var(--ink-soft);
+}
+
+.occ-meter-head strong {
+  color: var(--ink);
+}
+
+.occ-meter-track {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--rule);
+  overflow: hidden;
+}
+
+.occ-meter-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.22s ease, background-color 0.2s ease;
+  background: var(--forest);
+}
+
+.occ-meter-fill.is-warn {
+  background: var(--ochre);
+}
+
+.occ-meter-fill.is-danger {
+  background: var(--terracotta);
+}
+
+/* Dark-mode adjustments for watercolor canvases */
+html[data-theme="dark"] .micro-watercolor-stage,
+html[data-theme="dark"] .rep-watercolor-stage,
+html[data-theme="dark"] .occ-watercolor-frame {
+  background: #f3eee2;
+}
+
+html[data-theme="dark"] .rep-watercolor-stage img,
+html[data-theme="dark"] .occ-watercolor-frame img {
+  mix-blend-mode: normal;
+}
+
+html[data-theme="dark"] .micro-hud-pill.is-cold {
+  background: rgba(96, 155, 220, 0.18);
+  color: #b8d8f8;
+}
+
+

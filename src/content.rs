@@ -506,6 +506,17 @@ impl CourseCatalog {
             "geste-pincer-gourmand.webp",
             "geste-terreau-semis-vs-universel.webp",
             "geste-demarrer-petit-planches.webp",
+            "carence-azote-feuilles.webp",
+            "carence-fer-chlorose.webp",
+            "carence-phosphore-pourpre.webp",
+            "carence-potassium-bordures.webp",
+            "carence-calcium-cul-noir.webp",
+            "atelier-microclimats-terrain.webp",
+            "repiquage-tomate.webp",
+            "repiquage-laitue.webp",
+            "repiquage-poireau.webp",
+            "repiquage-chou.webp",
+            "repiquage-fraisier.webp",
         ] {
             referenced_images.insert(img.to_string());
         }

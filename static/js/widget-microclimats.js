@@ -356,170 +356,73 @@ if (host) {
     return score;
   }
 
+  const PIN_POS = {
+    E: { left: 16, top: 38, zone: "Crête NO" },
+    A: { left: 34, top: 50, zone: "Mur Sud" },
+    B: { left: 55, top: 43, zone: "Mi-pente" },
+    C: { left: 72, top: 68, zone: "Creux gel" },
+    D: { left: 85, top: 34, zone: "Zone 1" },
+  };
+
   function renderMapSvg() {
     const hasHedgeAtE = placements.E === "haie";
     const windSpeed = hasHedgeAtE ? "11 km/h (freiné 10× H)" : "32 km/h (non abrité)";
-    const windColor = hasHedgeAtE ? "var(--forest)" : "var(--terracotta)";
     const frostWarnInC = placements.C === "frileux" || placements.C === "planches";
 
-    const windStreamSvg = hasHedgeAtE
-      ? `
-        <!-- Vent fort avant la haie, puis flux doux filtré sur 10x hauteur -->
-        <path d="M 8 82 L 50 82" fill="none" stroke="var(--terracotta)" stroke-width="2.4" stroke-linecap="round"/>
-        <path d="M 44 77 L 52 82 L 44 87" fill="none" stroke="var(--terracotta)" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M 118 86 Q 245 78, 395 104 T 580 132" fill="none" stroke="var(--forest)" stroke-width="2" stroke-dasharray="7 5" opacity="0.85"/>
-        <path d="M 118 104 Q 260 100, 425 128 T 572 152" fill="none" stroke="var(--forest)" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.65"/>
-        <rect x="292" y="64" width="170" height="22" rx="11" fill="var(--forest-tint)" stroke="var(--forest-border)"/>
-        <text x="377" y="79" text-anchor="middle" font-size="10" font-weight="800" fill="var(--ink)">✓ Zone abritée (10× hauteur)</text>
-      `
-      : `
-        <!-- Rafales non filtrées balayant toute la pente -->
-        <path d="M 8 82 Q 165 78, 330 106 T 592 148" fill="none" stroke="var(--terracotta)" stroke-width="2.2" stroke-dasharray="8 4" opacity="0.78"/>
-        <path d="M 16 102 Q 175 102, 340 128 T 582 168" fill="none" stroke="var(--terracotta)" stroke-width="1.8" stroke-dasharray="6 4" opacity="0.6"/>
-        <path d="M 582 142 L 593 148 L 581 154" fill="none" stroke="var(--terracotta)" stroke-width="2" stroke-linecap="round"/>
-      `;
-
-    const hedgeVisual = hasHedgeAtE
-      ? `
-        <!-- Haie vive semi-perméable poussée en E -->
-        <g aria-hidden="true">
-          <ellipse cx="44" cy="146" rx="16" ry="22" fill="#3B7A42" opacity="0.85"/>
-          <ellipse cx="66" cy="138" rx="20" ry="26" fill="#2F6636" opacity="0.9"/>
-          <ellipse cx="88" cy="146" rx="16" ry="20" fill="#4D8F52" opacity="0.85"/>
-        </g>
-      `
-      : "";
-
-    const slotsSvg = SLOTS.map((s) => {
+    const pinsHtml = SLOTS.map((s) => {
       const assigned = getItem(placements[s.id]);
       const isOk = checked && placements[s.id] === s.expected;
       const isErr = checked && placements[s.id] !== s.expected;
-      const ringStroke = isOk
-        ? "var(--forest)"
+      const pos = PIN_POS[s.id];
+      const stateCls = isOk
+        ? "is-correct"
         : isErr
-        ? "var(--terracotta)"
+        ? "is-wrong"
         : assigned
-        ? "var(--forest)"
+        ? "is-placed"
         : selectedItemId
-        ? "var(--ochre)"
-        : "var(--rule-strong)";
-      const boxFill = isOk
-        ? "var(--forest-tint)"
-        : isErr
-        ? "var(--terracotta-tint)"
-        : assigned
-        ? "var(--card)"
-        : "var(--paper)";
-
-      const pillText = assigned ? `${assigned.icon} ${assigned.shortLabel}` : `Cliquer pour placer`;
-      const badgeLabel = isOk ? `✓ ${s.id}` : isErr ? `✕ ${s.id}` : `${s.id}`;
-      const badgeBg = isOk ? "var(--forest)" : isErr ? "var(--terracotta)" : assigned ? "var(--forest)" : "var(--ochre)";
+        ? "is-target"
+        : "";
+      const badgeLabel = isOk ? `✓ ${s.id}` : isErr ? `✕ ${s.id}` : s.id;
+      const subLabel = assigned ? `${assigned.icon} ${assigned.shortLabel}` : pos.zone;
 
       return `
-        <g
-          class="micro-svg-slot"
+        <button
+          type="button"
+          class="micro-pin ${stateCls}"
+          style="left:${pos.left}%;top:${pos.top}%;"
           data-svg-slot="${s.id}"
-          tabindex="0"
-          role="button"
           aria-label="${escapeHtml(s.title)}${assigned ? ` — contient : ${escapeHtml(assigned.label)}` : " — vide"}"
         >
-          <rect
-            class="micro-slot-ring"
-            x="${s.svgX - 56}"
-            y="${s.svgY - 23}"
-            width="112"
-            height="46"
-            rx="10"
-            fill="${boxFill}"
-            stroke="${ringStroke}"
-            stroke-width="${assigned ? "2.2" : "1.8"}"
-            stroke-dasharray="${assigned ? "none" : "5 3"}"
-          />
-          <circle cx="${s.svgX - 42}" cy="${s.svgY - 11}" r="10.5" fill="${badgeBg}"/>
-          <text x="${s.svgX - 42}" y="${s.svgY - 7.5}" text-anchor="middle" font-size="9.2" font-weight="800" fill="#fff">${badgeLabel}</text>
-          <text x="${s.svgX + 8}" y="${s.svgY - 8}" text-anchor="middle" font-size="8.6" font-weight="700" fill="var(--ink-soft)">${escapeHtml(s.id === "A" ? "Mur Sud" : s.id === "B" ? "Mi-pente" : s.id === "C" ? "Creux gel" : s.id === "D" ? "Zone 1" : "Crête NO")}</text>
-          <text x="${s.svgX}" y="${s.svgY + 12}" text-anchor="middle" font-size="9" font-weight="800" fill="var(--ink)">${escapeHtml(pillText)}</text>
-        </g>
+          <span class="micro-pin-badge">${badgeLabel}</span>
+          <span class="micro-pin-label">${escapeHtml(subLabel)}</span>
+        </button>
       `;
     }).join("");
 
     return `
-      <svg viewBox="0 0 760 355" role="img" aria-label="Coupe interactive d'un terrain en pente avec 5 emplacements microclimatiques A à E">
-        <!-- Ciel -->
-        <rect x="0" y="0" width="760" height="355" fill="var(--paper-warm)"/>
-
-        <!-- Repères cardinaux -->
-        <text x="14" y="24" font-size="11" font-weight="800" fill="var(--ink-soft)">↖ NORD-OUEST (vent dominant)</text>
-        <text x="486" y="24" font-size="11" font-weight="800" fill="var(--ochre)">☀ SUD / PLEIN SOLEIL</text>
-
-        <!-- Soleil -->
-        <circle cx="556" cy="52" r="17" fill="#F2C85B" stroke="#C48E24" stroke-width="2"/>
-        <line x1="534" y1="65" x2="395" y2="164" stroke="#E5B642" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.65"/>
-        <line x1="552" y1="72" x2="520" y2="192" stroke="#E5B642" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.65"/>
-
-        <!-- Indicateurs météo/microclimat en direct (HUD) -->
-        <rect x="602" y="12" width="148" height="76" rx="9" fill="var(--card)" stroke="var(--rule-strong)" stroke-width="1.3"/>
-        <text x="612" y="30" font-size="9.5" font-weight="800" fill="var(--ink)">Microclimat en direct</text>
-        <text x="612" y="47" font-size="9.1" font-weight="700" fill="${windColor}">Vent B : ${escapeHtml(windSpeed)}</text>
-        <text x="612" y="62" font-size="9.1" font-weight="700" fill="var(--terracotta)">Mur A : +2 à +4 °C</text>
-        <text x="612" y="77" font-size="9.1" font-weight="700" fill="#4B7BB5">Creux C : −3 °C ${frostWarnInC ? "⚠ GEL !" : "(nuit)"}</text>
-
-        <!-- Vent -->
-        ${windStreamSvg}
-
-        <!-- Profil topographique en pente -->
-        <path
-          d="M 0 160 L 122 160 L 136 206 L 456 218 L 594 268 L 620 300 L 716 300 L 716 355 L 0 355 Z"
-          fill="var(--paper)"
-          stroke="var(--rule-strong)"
-          stroke-width="2"
+      <div class="micro-hud-strip" aria-live="polite">
+        <span class="micro-hud-pill ${hasHedgeAtE ? "is-ok" : "is-warn"}">
+          💨 Vent B : <strong>${escapeHtml(windSpeed)}</strong>
+        </span>
+        <span class="micro-hud-pill is-warm">
+          ☀ Mur Sud A : <strong>+2 à +4 °C</strong>
+        </span>
+        <span class="micro-hud-pill ${frostWarnInC ? "is-danger" : "is-cold"}">
+          ❄ Creux C : <strong>−3 °C ${frostWarnInC ? "⚠ GEL !" : "(nuit)"}</strong>
+        </span>
+      </div>
+      <div class="micro-watercolor-stage">
+        <img
+          src="/static/img/atelier-microclimats-terrain.webp"
+          alt="Coupe panoramique aquarelle d'un terrain en pente avec crête Nord-Ouest, mur en pierre Sud, mi-pente ensoleillée, creux de gel et porte de cuisine"
+          width="1300"
+          height="726"
+          loading="lazy"
+          decoding="async"
         />
-        <path
-          d="M 0 160 L 122 160 L 136 206 L 456 218 L 594 268 L 620 300 L 716 300 L 716 355 L 0 355 Z"
-          fill="#7A5D41"
-          opacity="0.16"
-        />
-
-        <!-- Haie vive si placée en E -->
-        ${hedgeVisual}
-
-        <!-- Maison & porte de la cuisine (gauche de D) -->
-        <g>
-          <rect x="134" y="142" width="44" height="64" fill="var(--card)" stroke="var(--rule-strong)" stroke-width="1.6"/>
-          <polygon points="129,144 156,120 183,144" fill="var(--terracotta)" opacity="0.85"/>
-          <rect x="160" y="176" width="14" height="30" rx="2" fill="var(--ochre)" stroke="var(--ink-soft)" stroke-width="1.2"/>
-          <text x="156" y="159" text-anchor="middle" font-size="8.4" font-weight="800" fill="var(--ink)">Cuisine</text>
-          <!-- Pas quotidiens vers D -->
-          <line x1="176" y1="194" x2="186" y2="194" stroke="var(--forest)" stroke-width="2" stroke-dasharray="3 2"/>
-        </g>
-
-        <!-- Mur en pierre plein Sud (gauche de A) + ondes de chaleur -->
-        <g>
-          <rect x="306" y="148" width="18" height="66" rx="2" fill="#B5A68E" stroke="#5E5244" stroke-width="1.6"/>
-          <line x1="306" y1="164" x2="324" y2="164" stroke="#5E5244" stroke-width="1"/>
-          <line x1="306" y1="182" x2="324" y2="182" stroke="#5E5244" stroke-width="1"/>
-          <line x1="306" y1="198" x2="324" y2="198" stroke="#5E5244" stroke-width="1"/>
-          <!-- Ondes thermiques -->
-          <path d="M 329 164 Q 335 172 329 180 M 335 160 Q 341 172 335 184" fill="none" stroke="var(--terracotta)" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
-          <text x="315" y="141" text-anchor="middle" font-size="8.8" font-weight="800" fill="var(--terracotta)">+3 °C</text>
-        </g>
-
-        <!-- Flux d'air froid nocturne descendant vers le creux C -->
-        <path d="M 456 226 Q 535 250, 598 282" fill="none" stroke="#4B86B4" stroke-width="2" stroke-dasharray="5 4" opacity="0.8"/>
-        <path d="M 588 275 L 600 283 L 587 287" fill="none" stroke="#4B86B4" stroke-width="2" stroke-linecap="round"/>
-        <!-- Poche de gel derrière le mur plein -->
-        <ellipse cx="658" cy="296" rx="52" ry="18" fill="#4B86B4" opacity="0.22"/>
-        <text x="650" y="326" text-anchor="middle" font-size="9.5" font-weight="800" fill="#4B7BB5">❄ Poche de gel (−3 °C)</text>
-
-        <!-- Mur plein bloquant le bas de pente + tourbillon -->
-        <rect x="716" y="234" width="18" height="121" fill="#8C8375" stroke="#4F4940" stroke-width="1.6"/>
-        <text x="725" y="227" text-anchor="middle" font-size="8.4" font-weight="700" fill="var(--ink-soft)">Mur plein</text>
-        <!-- Tourbillon -->
-        <path d="M 686 240 C 704 230, 712 250, 694 256 C 682 258, 684 244, 696 246" fill="none" stroke="var(--terracotta)" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
-
-        <!-- 5 Emplacements cliquables A..E -->
-        ${slotsSvg}
-      </svg>
+        ${pinsHtml}
+      </div>
     `;
   }
 
@@ -657,15 +560,9 @@ if (host) {
       });
     });
 
-    // Bind clickable SVG slots (mouse + keyboard Enter/Space)
+    // Bind clickable map pin buttons
     host.querySelectorAll("[data-svg-slot]").forEach((el) => {
       el.addEventListener("click", () => placeInSlot(el.dataset.svgSlot));
-      el.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          placeInSlot(el.dataset.svgSlot);
-        }
-      });
     });
 
     // Bind accessible slot buttons below SVG
