@@ -21,10 +21,10 @@ image = "ramage-buttage-planche.webp"
 kind = "choice"
 prompt = "Au-delà du rendement, quelle raison sanitaire impose de butter les pommes de terre pendant leur croissance ?"
 options = [
-  "Il garde les tubercules à l'abri de la lumière pour éviter leur verdissement toxique.",
-  "Il étouffe les larves de doryphores qui hivernent au pied des jeunes pousses au printemps.",
-  "Il empêche l'oïdium du feuillage de coloniser les tubercules par temps sec et venteux.",
-  "Il bloque l'infiltration d'eau de pluie pour que les tubercules restent secs jusqu'à la récolte."
+  "Le buttage garde les tubercules à l'abri de la lumière pour éviter leur verdissement toxique.",
+  "Le buttage étouffe les larves de doryphores qui hivernent au pied des jeunes pousses au printemps.",
+  "Le buttage empêche l'oïdium du feuillage de coloniser les tubercules par temps sec et venteux.",
+  "Le buttage bloque l'infiltration d'eau de pluie pour que les tubercules restent secs jusqu'à la récolte."
 ]
 correct_index = 0
 explanation = "Exposé à la lumière, un tubercule de pomme de terre produit de la chlorophylle (il verdit) et de la solanine, un composé amer et toxique qui ne disparaît pas à la cuisson. La butte le garde dans l'obscurité."

@@ -57,7 +57,7 @@ Dès qu'une planche se libère en août, septembre ou octobre, semez un **engrai
 - **Le trèfle incarnat ou la vesce** (Fabacées) : fixent l'azote de l'air tout l'automne et l'hiver. Sans motoculteur, la terminaison manuelle est très simple : intervenez à la **pleine floraison** (pic d'azote, reprise quasi nulle), **fauchez au ras du sol** et laissez sécher en paillis — ou **occultez 2 à 3 semaines** sous bâche opaque ou carton avant de semer la culture suivante.
 - **La moutarde blanche** : pousse en 6 semaines à l'automne et gèle l'hiver, mais attention : c'est une **Brassicacée** — évitez-la juste avant des choux ou des radis !
 
-{{figure:engrais-verts-phacelie-trefle.webp|Planche 2 — Deux engrais verts champions du maraîchage manuel : à gauche la phacélie (fleurs mauve-lavande mellifères et chevelu racinaire ultra-fin qui crée un couscous de grumeaux) ; à droite le trèfle incarnat (épis cramoisis et nodosités rosées fixatrices d'azote sur ses racines).|Planche botanique aquarelle comparant la phacélie et le trèfle incarnat avec leurs systèmes racinaires}}
+{{figure:engrais-verts-phacelie-trefle.webp|Planche 2 — Trois engrais verts champions du maraîchage manuel : à gauche la phacélie (fleurs mauve-lavande mellifères et chevelu racinaire ultra-fin qui crée un couscous de grumeaux) ; au centre le trèfle incarnat (épis cramoisis et nodosités rosées fixatrices d'azote sur ses racines) ; à droite la moutarde blanche (fleurs jaunes à 4 pétales de Brassicacée et racine pivotante).|Planche botanique aquarelle comparant la phacélie, le trèfle incarnat et la moutarde blanche avec leurs systèmes racinaires}}
 
 ## Les associations bénéfiques : entraide entre voisines
 

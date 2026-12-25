@@ -3,7 +3,7 @@ Vous savez désormais faire vivre un sol, piloter des séries sans trou, irrigue
 ## 1. Les vrais ordres de grandeur sur 1 500 à 3 500 m² (pour 1 personne)
 
 En maraîchage manuel diversifié sur planches permanentes (1 UTH = 1 personne à temps plein) :
-- **Surface cultivée réaliste** : **1 500 à 3 000 m² de planches utiles** (environ 100 à 180 planches de 15 m), incluant **300 à 600 m² de tunnels froids** (les serres génèrent souvent **40 à 50 % du chiffre d'affaires annuel** sur seulement 15 % de la surface !).
+- **Surface cultivée réaliste** : **1 500 à 3 000 m² de planches utiles** (environ 125 à 250 planches de 15 m), incluant **300 à 600 m² de tunnels froids** (les serres génèrent souvent **40 à 50 % du chiffre d'affaires annuel** sur seulement 15 % de la surface !).
 - **Chiffre d'affaires (CA) en régime de croisière (années 3 à 5)** : **35 000 à 55 000 € HT / an** pour 1 UTH travaillant ~40 à 45 h/semaine sur 44 semaines (soit environ **18 à 25 € de CA par m² cultivé** — parfois davantage en zone périurbaine à très forte valorisation de mesclun/aromatiques).
   - *Attention à la courbe de montée en puissance :* comptez **50 à 65 %** de ce CA en Année 1, **75 à 85 %** en Année 2, et le plein régime à partir de l'Année 3 ! Ne construisez jamais un prévisionnel bancaire sur le CA de croisière dès le premier avril.
 - **Charges opérationnelles & cotisations (~35 à 45 % du CA)** : semences/plants, terreau/compost, eau/électricité, amortissement des serres et du matériel, assurance, frais de marché/emballages, cotisations sociales agricoles (MSA).

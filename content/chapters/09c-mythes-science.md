@@ -6,7 +6,7 @@ Ce chapitre vous donne l'outil le plus précieux d'un maraîcher autonome — pl
 
 Le calendrier lunaire repose sur l'idée que la position de la Lune (montante, descendante, constellations « feuilles/fruits/racines ») influencerait la montée de sève et le rendement des légumes.
 
-Qu'en dit la physique et l'agronomie ?
+Qu'en disent la physique et l'agronomie ?
 - **Gravité** : l'attraction gravitationnelle de la Lune déplace des milliards de tonnes d'eau dans les océans, mais sur une graine de radis ou une tige de tomate, sa force est **plus faible que celle d'un moustique posé à un mètre** ! La montée de sève est pilotée par l'évapotranspiration des stomates et la capillarité (voir le [chapitre 1.2](/cours/comment-pousse-une-plante)).
 - **Essais comparatifs en double aveugle** : les méta-analyses menées par des instituts agronomiques (notamment la Société Nationale d'Horticulture de France et l'université de Göttingen sur plusieurs décennies) n'ont mesuré **aucune différence statistique reproductible** de germination ou de rendement entre jours « favorables » et « défavorables ».
 

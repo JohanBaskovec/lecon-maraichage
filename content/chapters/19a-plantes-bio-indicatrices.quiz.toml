@@ -4,7 +4,7 @@ intro = "Cinq questions pour interpréter rigoureusement la flore spontanée de 
 [[questions]]
 id = "ind-q1"
 kind = "choice"
-image = "schema-bio-indicatrices.webp"
+image = "plantes-bio-indicatrices-atlas.webp"
 prompt = "Quelle est la condition méthodologique indispensable pour utiliser une plante spontanée comme bio-indicatrice fiable de l'état de votre sol ?"
 options = [
   "Repérer deux ou trois pieds isolés en bordure suffit pour caractériser le terrain.",

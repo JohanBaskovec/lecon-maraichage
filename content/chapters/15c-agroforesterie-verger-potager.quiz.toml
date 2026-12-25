@@ -32,7 +32,7 @@ explanation = "Le noyer libère de la juglone par ses racines et ses feuilles mo
 id = "agr-q3"
 kind = "choice"
 image = "verger-potager-bande-fleurie.webp"
-prompt = "Pourquoi intègre-t-on impérativement des ombellifères à petites fleurs plates (aneth, fenouil, coriandre en fleurs, achillée) dans la bande fleurie du potager ?"
+prompt = "Pourquoi intègre-t-on impérativement des ombellifères et fleurs plates en corymbe (aneth, fenouil, coriandre en fleurs, achillée) dans la bande fleurie du potager ?"
 options = [
   "Parce que leur odeur anisée repousse mécaniquement les altises et les mouches des cultures.",
   "Parce que leurs fleurs ouvertes offrent un nectar accessible aux micro-auxiliaires à trompe courte.",
@@ -40,7 +40,7 @@ options = [
   "Parce qu'elles constituent la principale source hivernale de pollen pour les bourdons terrestres."
 ]
 correct_index = 1
-explanation = "Les micro-hyménoptères parasitoïdes, syrphes et chrysopes ne peuvent pas atteindre le nectar au fond des fleurs tubulaires profondes : les ombelles plates (aneth, achillée, coriandre) sont leur carburant vital."
+explanation = "Les micro-hyménoptères parasitoïdes, syrphes et chrysopes ne peuvent pas atteindre le nectar au fond des fleurs tubulaires profondes : les ombelles et corymbes plats (aneth, achillée, coriandre) sont leur carburant vital."
 
 [[questions]]
 id = "agr-q4"

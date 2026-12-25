@@ -12,19 +12,19 @@ Lors de la construction d'une maison, les engins décapent souvent la couche hum
 
 ### Le plan de renaissance en 4 semestres (sans faire venir de terre)
 
-- **Semestre 1 (Automne An 1) — Briser l'asphyxie & amorcer la vie** :
+- **Semestre 1 (Automne–hiver An 1) — Briser l'asphyxie & amorcer la vie** :
   1. Ramassez uniquement les gros cailloux (> 5 cm) et gravats de ciment (gardez les petits cailloux : ils drainent et restituent la chaleur !).
   2. Tracez aussitôt vos **planches permanentes (80 cm)** pour ne plus JAMAIS marcher dessus.
   3. Sur sol ressuyé, passez la **grelinette en soulevant légèrement sans retourner** tous les 15 cm.
   4. Apportez **4 à 5 cm de compost mûr de déchets verts ou fumier composté** en surface (pour réintroduire immédiatement humus + micro-organismes), puis couvrez de **10 cm de feuilles mortes ou paille** (ou semez un couvert décompactant **radis fourrager + féverole**).
-- **Semestre 2 (Printemps–Été An 1) — Des cultures pionnières tolérantes** :
+- **Semestre 2 (Printemps–été An 1) — Des cultures pionnières tolérantes** :
   - Évitez carottes et panais en année 1 (ils fourcheraient sur les cailloux !). Plantez des **pionnières vigoureuses** qui s'accommodent d'un sol en construction : **pommes de terre sous paillis épais**, **courgettes et courges** (dans un poquet généreux de compost), **haricots verts, pois, fèves** (qui percent et enrichissent en azote), et **tomates** bien paillées.
-- **Semestre 3 (Automne An 2) — L'année des engrais verts biomax** :
+- **Semestre 3 (Automne–hiver An 2) — L'année des engrais verts biomax** :
   - La biologie s'est réveillée : semez un mélange **seigle + vesce** (ou avoine + phacélie + radis) pour injecter des kilomètres de radicelles dans l'horizon 0–30 cm, suivi de 3 cm de compost.
-- **Semestre 4 (Printemps An 3) — Le sol est transformé** :
+- **Semestre 4 (Printemps–été An 2) — Le sol est transformé** :
   - L'horizon de surface a foncé, s'effrite en grumeaux, absorbe les orages sans flaques et accueille désormais sans difficulté vos carottes, poireaux et salades !
 
-:::retenir L'alternative express si le sol contient des gravats ou soupçon de pollution
+:::retenir L'alternative express si le sol contient des gravats ou en cas de soupçon de pollution
 En ancien terrain industriel, bord de route très passante ou remblai truffé de plâtre/béton : ne prenez aucun risque sanitaire (métaux lourds, plomb). Installez des **planches surélevées en bois non traité (35–40 cm de haut)** isolées du fond par un géotextile perméable et remplies d'un mélange **50 % terre végétale saine / 35 % compost mûr / 15 % sable ou fibre végétale**.
 :::
 
@@ -68,7 +68,7 @@ La différence est simple : fabriquer un **fruit sucré** (tomate, aubergine, po
 | :--- | :--- | :--- |
 | **3 à 4 h (mi-ombre fraîche)** | **Laitues, roquette, mesclun, épinards, mâche, claytone de Cuba, blettes, chou kale, radis, persil, ciboulette, coriandre, menthe, oseille, rhubarbe, fraisiers des bois, groseilliers** | Tomates gros fruits, aubergines, poivrons, melons, pastèques, basilic |
 | **4 à 5 h (mi-ombre lumineuse)** | Toutes les précédentes + **petits pois, fèves, haricots nains, betteraves, carottes courtes, navets, poireaux, brocolis, framboisiers** | Aubergines, poivrons, melons |
-| **Astuces pour gagner +30 % de lumière** | Murs clairs réfléchissants (chaux blanche), taille douce des branches basses (élagage en transparence), **paillis clair** (paille dorée qui renvoie la lumière sous les feuilles), densités légèrement plus espacées | Haie opaque au Sud, plantation trop serrée |
+| **Astuces pour gagner +30 % de lumière** | Murs clairs réfléchissants (chaux blanche), taille douce des branches basses (élagage en transparence), **paillis clair** (paille dorée qui renvoie la lumière sous les feuilles), densités légèrement plus espacées | Haie opaque au sud, plantation trop serrée |
 
 :::attention L'ombre d'un mur n'est pas l'ombre d'un arbre !
 Sous un grand arbre (tilleul, bouleau, noyer, platane), le principal obstacle n'est pas seulement l'ombre : ce sont ses **racines de surface qui aspirent l'eau et les nutriments**. Si vous cultivez à moins de 4 mètres d'un grand arbre, installez des bacs ou surélevez légèrement vos planches et surveillez l'humidité du sol au doigt deux fois plus souvent.

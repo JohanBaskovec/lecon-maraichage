@@ -32,7 +32,7 @@ node --test tests/js/agronomy.test.mjs
 ## Structure du contenu
 
 - `content/course.toml` : plan complet des **21 modules**, **64 chapitres** (`published = true`), **64 missions terrain (15 min)** et **74 ateliers/calculateurs** (`script`), guidés depuis l'accueil par un **sélecteur d'itinéraire en 3 profils** (*Balcon & bacs*, *Premier jardin 15–50 m²*, *Autonomie & micro-ferme*).
-- `content/glossary.toml` : glossaire scientifique de **231 termes** (**182 illustrés** d'aquarelles botaniques avec zoom plein écran, filtrables sur 4 catégories canoniques ; alimente `/glossaire` et les infobulles illustrées en ligne avec gestion des pluriels et acronymes scientifiques).
+- `content/glossary.toml` : glossaire scientifique de **305 termes** (**100 % illustrés** d'aquarelles botaniques avec zoom plein écran, filtrables sur 4 catégories canoniques ; alimente `/glossaire` et les infobulles illustrées en ligne avec gestion des pluriels et acronymes scientifiques).
 - `content/crops.toml` : répertoire des **48 légumes, vivaces, aromatiques et petits fruits** avec portraits botaniques dédiés (`/legumes`) et des 4 zones climatiques (décalages printemps et automne séparés).
 - `content/diagnostics.toml` : assistant SOS Potager et **40 fiches illustrées** (`/diagnostic`).
 - `content/sheets.toml` : **12 fiches mémo A4 imprimables** (impression globale ou fiche individuelle) sur `/fiches`.

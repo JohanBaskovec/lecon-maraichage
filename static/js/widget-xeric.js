@@ -83,7 +83,7 @@ const CASES = [
   },
   {
     id: "xer-5",
-    title: "Casser un Mistral brûlant à 70 km/h qui dessèche les planches",
+    title: "Casser un mistral brûlant à 70 km/h qui dessèche les planches",
     scene:
       "Le vent du nord souffle fort 100 jours par an sur votre potager ouvert.",
     options: [

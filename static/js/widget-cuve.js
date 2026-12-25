@@ -25,18 +25,20 @@ if (host) {
   function render() {
     const r = computeRainwaterTank(state);
     const toneClass = r.autonomyWeeks >= 4 ? "is-ok" : "is-warn";
+    const weeksFr = String(r.autonomyWeeks).replace(".", ",");
+    const areaFr = String(r.gardenAreaM2).replace(".", ",");
     const verdict =
       r.autonomyWeeks >= 6
         ? `Excellente autonomie ! Avec ${r.tank.toLocaleString("fr-FR")} L stockés sur sol ${
             state.mulched ? "paillé" : "nu"
-          }, vous tenez ${r.autonomyWeeks} semaines sèches complètes sans ouvrir le robinet du réseau.`
+          }, vous tenez ${weeksFr} semaines sèches complètes sans ouvrir le robinet du réseau.`
         : r.autonomyWeeks >= 3
-          ? `Bonne réserve intermédiaire (${r.autonomyWeeks} semaines sèches). ${
+          ? `Bonne réserve intermédiaire (${weeksFr} semaines sèches). ${
               !state.mulched
                 ? "Activez le paillage 10 cm : il double instantanément votre autonomie !"
                 : `Pour viser 5 semaines sans pluie, une cuve d'environ ${r.recommendedTankL.toLocaleString("fr-FR")} L est idéale.`
             }`
-          : `Réserve courte (${r.autonomyWeeks} semaines sans pluie). ${
+          : `Réserve courte (${weeksFr} semaine${r.autonomyWeeks >= 2 ? "s" : ""} sans pluie). ${
               !state.mulched
                 ? "Priorité n° 1 : paillez à 10 cm pour diviser votre consommation par deux avant même d'agrandir la cuve !"
                 : `Envisagez de coupler une cuve supplémentaire pour approcher ${r.recommendedTankL.toLocaleString("fr-FR")} L.`
@@ -105,13 +107,13 @@ if (host) {
           <small>dont ~${r.summerCollectL.toLocaleString("fr-FR")} L en été</small>
         </div>
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Besoin d'été (${r.gardenAreaM2} m²)</span>
+          <span class="calc-kpi-label">Besoin d'été (${areaFr} m²)</span>
           <strong class="calc-kpi-val">${r.weeklyNeedL.toLocaleString("fr-FR")} L / sem.</strong>
           <small>${r.summerNeed12WeeksL.toLocaleString("fr-FR")} L sur 12 semaines</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Autonomie sèche (cuve pleine)</span>
-          <strong class="calc-kpi-val">${r.autonomyWeeks} sem.</strong>
+          <strong class="calc-kpi-val">${weeksFr} sem.</strong>
           <small>Couverture estivale estimée : ${r.coveragePct} %</small>
         </div>
         <div class="calc-kpi">

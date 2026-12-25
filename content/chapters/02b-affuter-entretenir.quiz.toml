@@ -4,7 +4,6 @@ intro = "Vérifiez que vous connaissez les bons gestes d'affûtage, de protectio
 [[questions]]
 kind = "choice"
 id = "ent-q1"
-image = "affutage-lime-sarcloir.webp"
 prompt = "Quel angle de biseau et quel outil privilégier pour affûter la lame fine d'un sarcloir oscillant ?"
 options = [
   "Un angle très fin de 10° réalisé rapidement à la meuleuse électrique",
@@ -25,7 +24,6 @@ explanation = "Vrai ! Les dents d'une lime sont taillées pour couper uniquement
 [[questions]]
 kind = "choice"
 id = "ent-q3"
-image = "seau-sable-huile-outils.webp"
 prompt = "Quelle est la méthode la plus sûre et durable pour nettoyer et protéger l'acier des petits outils contre la rouille en fin de séance ?"
 options = [
   "Décaper dans un seau de sable sec puis essuyer avec une huile non siccative",

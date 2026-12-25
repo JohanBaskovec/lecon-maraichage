@@ -26,11 +26,11 @@ Comment un chou kale, une mâche ou un panais survivent-ils à **−12 °C ou �
 
 ### Gel blanc radiatif vs gel noir advectif
 - **Gel blanc (radiatif)** : nuit calme, ciel parfaitement dégagé, air humide → le sol perd sa chaleur par rayonnement infrarouge vers le ciel et une fine gelée blanche recouvre les feuilles. Un simple **voile P17 ou un châssis** bloque le rayonnement et fait gagner +2 à +4 °C immédiatement.
-- **Gel noir (advectif)** : vent sec et glacial venu du Nord-Est (type Moscou-Paris) avec des températures négatives jour et nuit. Le vent arrache l'eau des feuilles alors que le sol gelé empêche les racines de boire : c'est la **sécheresse hivernale**. Seule une **double protection coupe-vent** (tunnel + P30 ou haie brise-vent + cloche) sauve les cultures tendres.
+- **Gel noir (advectif)** : vent sec et glacial venu du nord-est (type Moscou-Paris) avec des températures négatives jour et nuit. Le vent arrache l'eau des feuilles alors que le sol gelé empêche les racines de boire : c'est la **sécheresse hivernale**. Seule une **double protection coupe-vent** (tunnel + P30 ou haie brise-vent + cloche) sauve les cultures tendres.
 
 ## 3. La règle d'or absolue : ne JAMAIS toucher un feuillage gelé !
 
-C'est l'erreur n°1 qui détruit les plus belles récoltes d'épinards, de mâche ou de laitues d'hiver :
+C'est l'erreur n° 1 qui détruit les plus belles récoltes d'épinards, de mâche ou de laitues d'hiver :
 
 {{figure:cultures-hiver-givre.webp|Planche 1 — Le garde-manger d'hiver sur pied : poireaux bleutés, choux kale frisés et rosettes de mâche couverts de givre matinal au milieu de leurs allées paillées. En hiver, on admire le givre à l'aube, mais on attend toujours le dégel complet de midi avant de cueillir ou de frôler le feuillage.|Illustration aquarelle de poireaux, choux kale et mâche givrés sur une planche paillée d'hiver}}
 
@@ -44,16 +44,16 @@ Voici les dix cultures les plus fiables pour récolter de novembre à mars en Fr
 
 | Culture & variétés phares | Date butoir de semis (climat tempéré) | Seuil plein champ | Seuil sous P17 / tunnel froid | Récolte principale |
 | --- | --- | --- | --- | --- |
-| **Panais** (*Demi-long de Guernesey*) | Fin mai – mi-juin | −20 °C (sous paillis) | −25 °C | Nov. → Mars |
-| **Poireau d'hiver** (*Bleu de Solaize*, *Saint-Victor*) | Mars – avril (repiquage juin–juil.) | −15 °C | −20 °C | Nov. → Avril |
-| **Chou kale & choux de Bruxelles** (*Nero di Toscana*, *Westland Winter*) | Mai – mi-juin (repiquage juil.) | −15 °C | −18 °C | Nov. → Mars |
-| **Mâche** (*Coquille de Louviers*, *Verte de Cambrai*) | 15 août – 25 sept. | −15 °C | −20 °C | Nov. → Mars |
-| **Épinard d'hiver** (*Géant d'Hiver*, *Monstrueux de Viroflay*) | 20 août – 20 sept. | −12 °C | −16 °C | Nov. → Avril |
-| **Claytone de Cuba** (*Pourpier d'hiver*) | 1er – 25 sept. | −10 °C | −15 °C | Déc. → Mars |
-| **Carotte de garde** (*Colmar à cœur rouge*, *Flakkee*) | 15 juin – 10 juil. | −8 °C (sous 20 cm feuilles) | −14 °C | Nov. → Mars |
-| **Roquette sauvage & moutardes** (*Mizuna*, *Moutarde rouge*) | 15 août – 15 sept. | −8 °C | −14 °C | Oct. → Mars |
-| **Chicorée pain de sucre & scarole** (*Cornet d'Anjou*) | 1er – 25 juil. | −6 °C | −12 °C | Oct. → Janv. |
-| **Laitue d'hiver** (*Brune d'Hiver*, *Merveille d'Hiver*, *Val d'Orge*) | 25 août – 20 sept. | −6 °C (au stade rosette) | −12 °C | Mars → Avril (reprise) |
+| **Panais** (*Demi-long de Guernesey*) | Fin mai – mi-juin | −20 °C (sous paillis) | −25 °C | Nov. → mars |
+| **Poireau d'hiver** (*Bleu de Solaize*, *Saint-Victor*) | Mars – avril (repiquage juin–juil.) | −15 °C | −20 °C | Nov. → avril |
+| **Chou kale & choux de Bruxelles** (*Nero di Toscana*, *Westland Winter*) | Mai – mi-juin (repiquage juil.) | −15 °C | −18 °C | Nov. → mars |
+| **Mâche** (*Coquille de Louviers*, *Verte de Cambrai*) | 15 août – 25 sept. | −15 °C | −20 °C | Nov. → mars |
+| **Épinard d'hiver** (*Géant d'Hiver*, *Monstrueux de Viroflay*) | 20 août – 20 sept. | −12 °C | −16 °C | Nov. → avril |
+| **Claytone de Cuba** (*Pourpier d'hiver*) | 1er – 25 sept. | −10 °C | −15 °C | Déc. → mars |
+| **Carotte de garde** (*Colmar à cœur rouge*, *Flakkee*) | 15 juin – 10 juil. | −8 °C (sous 20 cm feuilles) | −14 °C | Nov. → mars |
+| **Roquette sauvage & moutardes** (*Mizuna*, *Moutarde rouge*) | 15 août – 15 sept. | −8 °C | −14 °C | Oct. → mars |
+| **Chicorée pain de sucre & scarole** (*Cornet d'Anjou*) | 1er – 25 juil. | −6 °C | −12 °C | Oct. → janv. |
+| **Laitue d'hiver** (*Brune d'Hiver*, *Merveille d'Hiver*, *Val d'Orge*) | 25 août – 20 sept. | −6 °C (au stade rosette) | −12 °C | Mars → avril (reprise) |
 
 > **Le truc du paillage « anti-pioche » pour racines d'hiver :** une carotte ou un panais résiste très bien au gel dans le sol, mais si la terre gèle sur 10 cm en surface, impossible de les arracher sans casser la fourche ! Dès fin novembre, couvrez vos rangs de carottes, betteraves et panais d'un **matelas de 20 cm de feuilles mortes ou de paille sèche** maintenu par un filet : dessous, la terre reste meuble à +1 °C même quand il fait −8 °C dehors !
 

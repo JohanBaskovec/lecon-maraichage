@@ -521,7 +521,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Activité des vers de terre</span>
           <strong class="calc-kpi-val ${r.wormsTone === "danger" ? "is-danger" : ""}" style="font-size:1.02rem;">${escapeHtml(r.wormsState)}</strong>
-          <small>${r.wormCount} vers actifs sur la coupe</small>
+          <small>${r.wormCount} ver${r.wormCount > 1 ? "s" : ""} actif${r.wormCount > 1 ? "s" : ""} sur la coupe</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Prêt à planter ?</span>

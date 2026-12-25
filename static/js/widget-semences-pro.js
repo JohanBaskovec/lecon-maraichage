@@ -21,7 +21,7 @@ if (host) {
       name: "Haricot & Petit pois (Fabacées)",
       level: "Très facile • Autogame stricte",
       pollination: "Autogame stricte (fécondation avant l'ouverture de la fleur)",
-      isolation: "2 à 5 m entre variétés (15 m pour le haricot d'Espagne Phaseolus coccineus, très allogame !)",
+      isolation: "2 à 5 m entre variétés (250 à 500 m pour le haricot d'Espagne Phaseolus coccineus, très allogame !)",
       minPlants: "10 à 20 plants sains",
       cycle: "Annuelle",
       method: "Voie sèche : laisser les gousses sécher complètement sur pied, écosser, test de craquement + 48 h congélateur (−18 °C) anti-bruches.",

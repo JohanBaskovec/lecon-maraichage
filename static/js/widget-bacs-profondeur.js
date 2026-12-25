@@ -382,7 +382,7 @@ if (host) {
 
       <div class="lab-actions-row">
         <button type="button" class="btn ${completed ? "btn-completed" : "btn-primary"}" data-validate-box>
-          ${completed ? "✓ Bac validé — Re-vérifier" : "Valider mon bac"}
+          ${completed ? "✓ Bac validé — Revérifier" : "Valider mon bac"}
         </button>
       </div>
     `;

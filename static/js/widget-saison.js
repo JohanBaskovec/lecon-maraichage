@@ -187,7 +187,7 @@ function mountSaisonWidget() {
 
       <div class="season-slots">
         <div class="season-slot">
-          <p class="season-slot-head">1. Printemps <span>Mars → Mai</span></p>
+          <p class="season-slot-head">1. Printemps <span>Mars → mai</span></p>
           <select id="sel-spring" class="season-select" aria-label="Culture de printemps">
             ${SPRING_CROPS.map(
               (c) => `<option value="${c.id}" ${c.id === springId ? "selected" : ""}>${c.name} (${c.family})</option>`
@@ -197,7 +197,7 @@ function mountSaisonWidget() {
         </div>
 
         <div class="season-slot">
-          <p class="season-slot-head">2. Été <span>Mi-Mai → Fin Août</span></p>
+          <p class="season-slot-head">2. Été <span>Mi-mai → fin août</span></p>
           <select id="sel-summer" class="season-select" aria-label="Culture d'été">
             ${SUMMER_CROPS.map(
               (c) => `<option value="${c.id}" ${c.id === summerId ? "selected" : ""}>${c.name} (${c.family})</option>`
@@ -207,7 +207,7 @@ function mountSaisonWidget() {
         </div>
 
         <div class="season-slot">
-          <p class="season-slot-head">3. Automne-Hiver <span>Fin Août–Sept. → Hiver</span></p>
+          <p class="season-slot-head">3. Automne-Hiver <span>Fin août–sept. → hiver</span></p>
           <select id="sel-autumn" class="season-select" aria-label="Culture d'automne-hiver">
             ${AUTUMN_CROPS.map(
               (c) => `<option value="${c.id}" ${c.id === autumnId ? "selected" : ""}>${c.name} (${c.family})</option>`

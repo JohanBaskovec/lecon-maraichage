@@ -338,7 +338,7 @@ function initBedCalculatorAndShoppingList() {
         )
         .join("");
       latestListText =
-        `Liste de démarrage potager (${stats.beds} planches × ${fmtFr(stats.len)} m = ${fmtFr(
+        `Liste de démarrage potager (${stats.beds} planche${stats.beds > 1 ? "s" : ""} × ${fmtFr(stats.len)} m = ${fmtFr(
           stats.totalArea
         )} m²)\n` +
         shopping.items.map((it) => `- ${it.label} : ${it.qty} (${it.note})`).join("\n");
@@ -446,6 +446,9 @@ function initGardenJournal() {
           logs = logs.filter((l) => String(l.id) !== String(rawId));
           renderLogs();
           if (statusEl) statusEl.textContent = "Entrée supprimée.";
+        } else {
+          delBtn.disabled = false;
+          if (statusEl) statusEl.textContent = "Impossible de supprimer cette entrée.";
         }
       } catch {
         delBtn.disabled = false;
@@ -963,9 +966,16 @@ function initCarnetBackup() {
             }
           }
         }
+        const missionSet = new Set(cur.completed_missions || []);
+        if (Array.isArray(data.progress.completed_missions)) {
+          for (const slug of data.progress.completed_missions) {
+            if (typeof slug === "string" && slug.length > 0 && slug.length < 120) missionSet.add(slug);
+          }
+        }
         saveLocalProgress({
           read_chapters: Array.from(readSet),
           completed_exercises: Array.from(exSet),
+          completed_missions: Array.from(missionSet),
           quizzes: mergedQuizzes,
         });
 

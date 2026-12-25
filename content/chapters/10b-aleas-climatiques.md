@@ -14,8 +14,8 @@ Passé **32–34 °C**, la plupart des légumes tempérés ferment leurs stomate
 
 1. **Ombrager temporairement (30 à 50 %)** : un filet d'ombrage léger (ou un vieux drap clair / canisse) tendu sur des arceaux à 40 cm au-dessus des cultures abaisse la température foliaire de **4 à 6 °C**, évite les coups de soleil sur les tomates et maintient les laitues croquantes.
 2. **Renforcer le paillis à 10–12 cm** : comme vu au [chapitre 6.1](/cours/pailler-et-arroser), un sol paillé reste autour de 20–23 °C quand un sol nu brûle à 45 °C.
-3. **Arroser copieux le soir (ou très tôt le matin) au pied** : en pleine canicule, un arrosage du soir laisse toute la nuit au sol pour stocker l'eau en profondeur sans évaporation immédiate, et ne déclenche pas de mildiou (qui demande des pluies fraîches, jamais 38 °C secs).
-4. **Ne jamais tailler ni repiquer en plein pic de chaleur** : reportez toute plantation et tout désherbage agressif à la fin d'épisode ; les jeunes plants repiqués sous 36 °C s'épuisent en quelques heures.
+3. **Arroser copieusement le soir (ou très tôt le matin) au pied** : en pleine canicule, un arrosage du soir laisse toute la nuit au sol pour stocker l'eau en profondeur sans évaporation immédiate, et ne déclenche pas de mildiou (qui demande des pluies fraîches, jamais 38 °C secs).
+4. **Ne jamais tailler ni repiquer en plein pic de chaleur** : reportez toute plantation et tout désherbage agressif à la fin de l'épisode ; les jeunes plants repiqués sous 36 °C s'épuisent en quelques heures.
 
 :::retenir Pourquoi les feuilles de courgette pendent à 15 h — et se relèvent à 20 h
 Une courgette ou une courge dont les grandes feuilles ramollissent à 15 h par 36 °C ne manque pas forcément d'eau : ses racines ne peuvent simplement pas pomper assez vite face à la transpiration extrême. Vérifiez l'humidité du sol sous le paillis **le lendemain matin à 7 h** : si les feuilles sont redevenues turgescentes, inutile de noyer la planche !
@@ -40,7 +40,7 @@ Dix minutes de grêle en juin laissent un spectacle démoralisant : feuilles de 
 1. **Attendre 24 à 48 h que le soleil sèche les plaies** avant de manipuler les plantes (travailler sur feuillage détrempé propage champignons et bactéries dans chaque blessure).
 2. **Tailler proprement au sécateur désinfecté** uniquement les tiges nettement brisées et les fruits fendus. **Laissez toutes les feuilles même trouées** : tant qu'elles restent vertes, elles continuent à photosynthétiser et nourrir la cicatrisation ! Sur une tomate dont la tête est cassée, laissez simplement repartir le gourmand sain le plus vigoureux juste en dessous.
 3. **Zéro apport d'engrais azoté ou de purin d'ortie immédiat** : forcer une pousse tendre et gorgée d'eau juste après des blessures ouvre un boulevard aux maladies cryptogamiques. Laissez la plante cicatriser sur ses réserves et sur le compost déjà en place.
-4. **Activer le plan de secours « cycle court »** : pour les semis rasés (laitues, haricots, jeunes courgettes), re-semez immédiatement des espèces rapides (radis, laitues à couper, haricots nains, courgettes jusqu'au 15 juin) — vous récolterez à peine trois semaines plus tard.
+4. **Activer le plan de secours « cycle court »** : pour les semis rasés (laitues, haricots, jeunes courgettes), ressemez immédiatement des espèces rapides (radis, laitues à couper, haricots nains, courgettes jusqu'au 15 juin) — vous récolterez à peine trois semaines plus tard.
 
 :::attention Bonus inattendu du filet anti-insectes
 Un simple filet maille 0,8 mm tendu sur des arceaux (voir [chapitre 7.1](/cours/auxiliaires-et-prevention)) amortit remarquablement les petits et moyens grêlons : il fait rebondir la glace et sauve les jeunes planches sensibles en un seul équipement deux-en-un.

@@ -56,7 +56,7 @@ prompt = "Remettez dans l'ordre les 4 étapes pour créer une planche permanente
 steps = [
   "Tondre l'herbe très ras puis arroser copieusement la zone",
   "Poser cartons sans scotch et paillage (ou bâche opaque) jusqu'à décomposition de l'herbe",
-  "Étaler 3 à 5 cm de compost mûr en surface et aérer sans retourner à la grelinette",
-  "Délimiter la planche de 80 cm au cordeau et pailler les passe-pieds autour"
+  "Délimiter la planche de 80 cm au cordeau et pailler les passe-pieds autour",
+  "Étaler 3 à 5 cm de compost mûr sur la planche et aérer sans retourner à la grelinette"
 ]
-explanation = "Tonte et humidification → occultation opaque → compost mûr et aération verticale → délimitation des planches et paillage des passe-pieds : la terre reste souple et jamais piétinée !"
+explanation = "Tonte et humidification → occultation opaque → délimitation des planches et paillage des passe-pieds → compost mûr et aération verticale sur la planche : on ne gaspille pas de compost dans les allées et on ne piétine plus la terre une fois aérée !"

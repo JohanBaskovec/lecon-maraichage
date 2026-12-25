@@ -408,7 +408,7 @@ export function initChapterGardenHint() {
 
   banner.innerHTML = `
     <div class="cgh-head">
-      <strong>Repère pour votre potager (${gp.bed_count} planches · ${surface} m²)</strong>
+      <strong>Repère pour votre potager (${gp.bed_count} planche${gp.bed_count > 1 ? "s" : ""} · ${surface} m²)</strong>
       <a href="/carnet#dash-garden-heading">Modifier mon profil →</a>
     </div>
     <p>${escapeHtml(lines.join(" "))}</p>

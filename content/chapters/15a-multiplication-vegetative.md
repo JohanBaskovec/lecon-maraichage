@@ -26,7 +26,7 @@ Chaque famille végétale a sa fenêtre biologique optimale :
 
 ### B. Bouturage semi-aoûté / à talon (fin d'été : août → septembre)
 - **Plantes phares** : romarin, thym, sauge officinale, lavande, sarriette, laurier-sauce, verveine arbustive, figuier en vert.
-- **Technique** : la tige de l'année est encore verte en pointe mais commence à devenir ligneuse (marron clair) à la base. Prélevez un rameau de 12–15 cm **à l'étouffée**, idéalement « **à talon** » (arraché d'un coup sec vers le bas en emportant un minuscule éclat d'écorce du rameau porteur, bourré de cambium !). Enracinement en **4 à 8 semaines**.
+- **Technique** : la tige de l'année est encore verte en pointe mais commence à devenir ligneuse (marron clair) à la base. Prélevez un rameau de 12–15 cm, idéalement « **à talon** » (arraché d'un coup sec vers le bas en emportant un minuscule éclat d'écorce du rameau porteur, bourré de cambium !), puis bouturez-le **à l'étouffée**. Enracinement en **4 à 8 semaines**.
 
 ### C. Bouturage de bois sec (hiver : novembre → février)
 - **Plantes phares** : **cassis, groseilliers, casseille, vigne, figuier, sureau noir, saule osier, mûrier sans épines**.
@@ -34,7 +34,7 @@ Chaque famille végétale a sa fenêtre biologique optimale :
 
 > **L'hormone de bouturage naturelle maison — l'eau de saule :** les jeunes rameaux de saule (*Salix*) contiennent naturellement de l'acide indole-butyrique (auxine d'enracinement) et de l'acide salicylique (défense contre les pourritures). Hachez quelques jeunes rameaux verts de saule, laissez-les macérer 48 h dans de l'eau de pluie, et trempez la base de vos boutures 2 heures dans cette infusion avant plantation !
 
-{{figure:boutures-romarin-cassis-sable.webp|Planche 1 — Atelier de bouturage et division sur l'établi : boutures semi-aoûtées de romarin et de cassis en pot de sable-compost humide, cloche en verre à l'étouffée, sécateur propre et touffe de ciboulette divisée.|Illustration aquarelle d'un établi de bouturage avec romarin, cassis, cloche en verre, sécateur et ciboulette divisée}}
+{{figure:boutures-romarin-cassis-sable.webp|Planche 1 — Atelier de bouturage et division sur l'établi : boutures semi-aoûtées de romarin et de cassis en pot de sable-terreau humide, cloche en verre à l'étouffée, sécateur propre et touffe de ciboulette divisée.|Illustration aquarelle d'un établi de bouturage avec romarin, cassis, cloche en verre, sécateur et ciboulette divisée}}
 
 ## 3. Le marcottage : 100 % de réussite sans jamais couper le cordon
 

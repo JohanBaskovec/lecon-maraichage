@@ -417,7 +417,7 @@ if (host) {
     const statusBadgeBg = ev.rowsOk ? "#214d2c" : ev.rowsTooMany ? "#8b3422" : "#8f6315";
 
     return `
-      <svg viewBox="0 0 280 274" role="img" aria-label="Vue de dessus de la planche de 80 cm avec ${s.rows} rangs">
+      <svg viewBox="0 0 280 274" role="img" aria-label="Vue de dessus de la planche de 80 cm avec ${s.rows} rang${s.rows > 1 ? "s" : ""}">
         <rect x="0" y="0" width="280" height="274" fill="#a8987d"/>
         <text x="19" y="150" text-anchor="middle" font-size="10" font-weight="700" fill="#3a3126" transform="rotate(-90 19 150)">Passe-pied</text>
         <text x="261" y="150" text-anchor="middle" font-size="10" font-weight="700" fill="#3a3126" transform="rotate(90 261 150)">Passe-pied</text>
@@ -597,7 +597,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Entre-rang sur 80 cm</span>
           <strong class="calc-kpi-val">${ev.interRow} cm</strong>
-          <small>${state.rows} rang${state.rows > 1 ? "s" : ""} parallèles</small>
+          <small>${state.rows > 1 ? `${state.rows} rangs parallèles` : "1 seul rang"}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Taux de levée estimé (J+12)</span>

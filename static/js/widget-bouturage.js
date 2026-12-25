@@ -71,7 +71,7 @@ const CASES = [
         label: "Marcottage par couchage : inciser légèrement l'écorce sous un nœud, maintenir dans un sillon de terreau frais avec un crochet en bois et sevrer à l'automne suivant",
         ok: true,
         feedback:
-          "100 % de réussite ! Alimentée en continu par le pied mère, la marcotte fabrique tranquillement son propre système racinaire sans aucun stress hydrique.",
+          "100 % de réussite ! Alimentée en continu par le pied-mère, la marcotte fabrique tranquillement son propre système racinaire sans aucun stress hydrique.",
       },
       {
         label: "Couper la branche immédiatement en juin avec toutes ses grandes feuilles et la planter en plein champ",
@@ -105,11 +105,17 @@ const CASES = [
 
 mountCaseQuizWidget({
   widgetId: "atelier-bouturage",
+  exerciseId: "atelier-bouturage",
   kicker: "Atelier multiplication végétative • Chapitre 15.1",
-  title: "Choisir le geste exact de bouturage, marcottage ou division",
+  heading: "Choisir le geste exact de bouturage, marcottage ou division",
+  tablistLabel: "Choisir un cas de multiplication végétative",
+  tabPrefix: "Cas",
+  nextLabel: "Cas suivant →",
+  resetLabel: "Recommencer les 5 cas",
+  minPassScore: 4,
   cases: CASES,
   passMessage: (score, total) =>
     `${score}/${total} : vous maîtrisez désormais la multiplication gratuite de vos aromatiques, petits fruits et vivaces !`,
-  failMessage: (score, total) =>
-    `${score}/${total} — révisez la différence entre bois sec d'hiver, bouture semi-aoûtée à l'étouffée et marcottage.`,
+  failMessage: (score, total, min) =>
+    `${score}/${total} — visez ${min}/${total} en révisant la différence entre bois sec d'hiver, bouture semi-aoûtée à l'étouffée et marcottage.`,
 });

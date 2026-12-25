@@ -56,7 +56,7 @@ if (host) {
       msg = `RISQUE DE BURN-OUT (${peakSummerHours} h/sem. en pic d'été pour 1 personne) ! Réduisez la surface cultivée, embauchez un saisonnier d'été ou basculez vers une gamme à plus haute marge horaire.`;
     } else if (s.weeksWorked >= 50) {
       verdict = "warn";
-      msg = `Attention : seulement ${52 - s.weeksWorked} semaines de pause par an ! Bloquez au moins 4 à 6 semaines sans vente en hiver (Perséphone) pour tenir sur 10 ans.`;
+      msg = `Attention : seulement ${52 - s.weeksWorked} semaine${52 - s.weeksWorked > 1 ? "s" : ""} de pause par an ! Bloquez au moins 4 à 6 semaines sans vente en hiver (Perséphone) pour tenir sur 10 ans.`;
     } else if (netMonthly < 1100 && s.yearPhase === "croisiere") {
       verdict = "warn";
       msg = `Revenu modeste (${netMonthly} €/mois en croisière) : augmentez la part de tunnels froids (très haute valeur au m²) ou orientez la gamme vers les cultures à forte marge horaire (mesclun, primeurs, herbes).`;
@@ -130,12 +130,12 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Revenu net mensuel (après charges)</span>
           <strong class="calc-kpi-val">${r.netMonthly.toLocaleString("fr-FR")} € / mois</strong>
-          <small>Charges est. : ${r.totalCharges.toLocaleString("fr-FR")} € / an (${r.hourlyNet} €/h net)</small>
+          <small>Charges est. : ${r.totalCharges.toLocaleString("fr-FR")} € / an (${String(r.hourlyNet).replace(".", ",")} €/h net)</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Temps de travail moyen / pic été</span>
           <strong class="calc-kpi-val ${r.peakSummerHours > 58 ? "is-danger" : ""}">${r.avgWeeklyHours} h / ${r.peakSummerHours} h</strong>
-          <small>${52 - state.weeksWorked} semaines de coupure hivernale</small>
+          <small>${52 - state.weeksWorked} semaine${52 - state.weeksWorked > 1 ? "s" : ""} de coupure hivernale</small>
         </div>
       </div>
 

@@ -49,7 +49,7 @@ Pourquoi un plant d'aubergine ou de tomate greffé coûte-t-il trois fois plus c
 1. Semez porte-greffe et greffon pour obtenir des tiges du **même diamètre (1,8 à 2,5 mm)** — souvent en semant le porte-greffe 3 à 5 jours avant.
 2. À l'aide d'une lame de rasoir neuve désinfectée, tranchez les deux tiges **en biseau net à 45°** (sous les cotylédons ou juste au-dessus pour le porte-greffe — retirez alors les bourgeons axillaires du porte-greffe pour éviter qu'il ne rejette).
 3. Glissez le greffon et le porte-greffe dans un **clip de greffage en silicone** (Ø 2 mm) pour mettre les tissus conducteurs (xylème/phloème) en contact parfait.
-4. Placez immédiatement les plants en **chambre de confinement** (boîte transparente brumisée : **95 % d'humidité, 22 °C, obscurité les 48 premières heures puis ombre douce**) pendant **7 jours**, puis ré-acclimatez progressivement à l'air sec et à la lumière sur 3 jours : les vaisseaux se sont soudés !
+4. Placez immédiatement les plants en **chambre de confinement** (boîte transparente brumisée : **95 % d'humidité, 22 °C, obscurité les 48 premières heures puis ombre douce**) pendant **7 jours**, puis réacclimatez progressivement à l'air sec et à la lumière sur 3 jours : les vaisseaux se sont soudés !
 
 ## 4. Pomme de terre : pré-germination, culture sous paillis épais vs buttage
 
@@ -68,7 +68,7 @@ Cinq semaines avant plantation (dès fin février–mars), disposez vos tubercul
 | **Climat idéal** | Tous sols (surtout si campagnols présents) | Sols lourds/caillouteux et étés chauds secs (économie d'eau spectaculaire) |
 
 :::attention Tubercules oubliés = bombe à mildiou l'année suivante !
-*Phytophthora infestans* (le mildiou) ne survit à l'hiver que dans les **tubercules vivants restés en terre**. Qu'elle soit buttée ou paillée, passez minutieusement la main dans la planche à la récolte et arrachez dès avril toute repousse spontanée de pomme de terre sur l'ancienne planche !
+*Phytophthora infestans* (le mildiou) survit principalement à l'hiver dans les **tubercules vivants restés en terre** (et plus rarement dans le sol sous forme d'oospores issues de reproduction sexuée). Qu'elle soit buttée ou paillée, passez minutieusement la main dans la planche à la récolte et arrachez dès avril toute repousse spontanée de pomme de terre sur l'ancienne planche !
 :::
 
 ## Atelier interactif : pilotage thermique, conduite & greffage des Solanacées

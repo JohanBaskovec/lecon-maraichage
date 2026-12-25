@@ -45,7 +45,7 @@ explanation = "Les poules résistent très bien au froid sec mais souffrent vite
 [[questions]]
 id = "bc-q4"
 kind = "boolean"
-prompt = "Vrai ou Faux : Les épluchures de cuisine et fanes du potager suffisent à elles seules à nourrir équilibrément des poules pondeuses toute l'année sans aucun achat de grain."
+prompt = "Vrai ou Faux : Les épluchures de cuisine et fanes du potager suffisent à elles seules à nourrir de façon équilibrée des poules pondeuses toute l'année sans aucun achat de grain."
 answer = false
 explanation = "Faux ! Les épluchures sont un complément utile (en évitant pomme de terre verte/crue, avocat, sel), mais une pondeuse a besoin chaque jour de 110–130 g d'aliment équilibré riche en céréales, protéines et calcium (coquilles d'huîtres)."
 

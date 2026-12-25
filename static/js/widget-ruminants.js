@@ -85,9 +85,13 @@ if (host) {
       verdict = "warn";
       alerts.push("Divisez en au moins 4 paddocks tournants (repos 25–40 j) pour laisser l'herbe repousser et couper le cycle des strongles.");
     }
-    if (sp.treeDanger && !s.treeGuards) {
+    if (!s.treeGuards) {
       verdict = "warn";
-      alerts.push("Alerte verger : sans corsets grillagés rigides solidement tuteurés, les chèvres écorcent et tuent les jeunes arbres fruitiers !");
+      alerts.push(
+        sp.treeDanger
+          ? "Alerte verger : sans corsets grillagés rigides solidement tuteurés, les chèvres écorcent et tuent les jeunes arbres fruitiers !"
+          : "Protection des fruitiers : même avec des brebis ou des vaches, protégez impérativement chaque jeune arbre avec un corset grillagé rigide à 3 piquets (frottements, branches basses)."
+      );
     }
     if (sp.milkLYear > 0) {
       alerts.push("Production laitière = traite biquotidienne 6–10 mois/an + mise bas annuelle (gestion des chevreaux/agneaux/veaux à anticiper).");
@@ -139,13 +143,13 @@ if (host) {
       <div class="calc-kpi-grid">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Charge (UGB) & foin d'hiver</span>
-          <strong class="calc-kpi-val">${r.totalUgb} UGB</strong>
+          <strong class="calc-kpi-val">${r.totalUgb.toLocaleString("fr-FR")} UGB</strong>
           <small>Foin d'hiver : ~${r.hayKg.toLocaleString("fr-FR")} kg/an</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">${r.milkYear > 0 ? "Lait & potentiel fromage" : "Laine brute tondue"}</span>
-          <strong class="calc-kpi-val">${r.milkYear > 0 ? `${r.milkYear.toLocaleString("fr-FR")} L / an` : `${r.woolKg} kg / an`}</strong>
-          <small>${r.milkYear > 0 ? `≈ ${r.cheeseKg} kg de fromage fermier` : `Paille ~${r.woolMulchM2} m² au potager`}</small>
+          <strong class="calc-kpi-val">${r.milkYear > 0 ? `${r.milkYear.toLocaleString("fr-FR")} L / an` : `${r.woolKg.toLocaleString("fr-FR")} kg / an`}</strong>
+          <small>${r.milkYear > 0 ? `≈ ${r.cheeseKg.toLocaleString("fr-FR")} kg de fromage fermier` : `Paille ~${r.woolMulchM2.toLocaleString("fr-FR")} m² au potager`}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Astreinte quotidienne</span>

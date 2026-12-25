@@ -281,14 +281,14 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "substrat-bac",
         file: "schema-substrat-bac.webp",
         title: "Anatomie d'un bac potager vivant de balcon et profondeurs minimales par culture",
-        caption: "Schéma 14.3 — Cales de surélévation, drainage drainant + géotextile, substrat léger 50/30/20, oya enterrée et respect strict de la charge balcon (350 kg/m²).",
+        caption: "Schéma 14.3 — Cales de surélévation, lit drainant + géotextile, substrat léger 50/30/20, oya enterrée et respect strict de la charge balcon (350 kg/m²).",
         alt: "Coupe aquarelle d'un bac potager de balcon avec paillage fin, oya enterrée, substrat allégé (50 % terreau, 30 % compost, 20 % perlite), géotextile, billes d'argile, trous de drainage et cales, accompagnée de l'échelle des profondeurs (15, 25 et 40 cm+) et de la charge maximale de 350 kg/m².",
     },
     DiagramPlate {
         id: "bouturage-physiologie",
         file: "schema-bouturage-physiologie.webp",
         title: "Physiologie du bouturage (flux d'auxine), marcottage et division de touffe",
-        caption: "Schéma 15.1 — Coupe sous un nœud, réduction foliaire à l'étouffée, marcottage nourri par le pied mère et division printanière des vivaces.",
+        caption: "Schéma 15.1 — Coupe sous un nœud, réduction foliaire à l'étouffée, marcottage nourri par le pied-mère et division printanière des vivaces.",
         alt: "Planche botanique aquarelle en 3 volets détaillant 1. la bouture de tige sous cloche (flux descendant d'auxine, feuilles coupées de moitié, coupe en biseau sous un nœud, cal et racines), 2. le marcottage par couchage avant sevrage, et 3. la division nette d'une touffe vivace.",
     },
     DiagramPlate {
@@ -393,8 +393,8 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "pnpp-biocontrole",
         file: "schema-pnpp-biocontrole.webp",
         title: "Biocontrôle fondé sur les preuves : les quatre leviers validés sans chimie",
-        caption: "Schéma 18.3 — Barrières physiques (filets, argile kaolinite), substances de base (prêle, bicarbonate de potassium), micro-organismes ciblés (Btk) et auxiliaires vivants.",
-        alt: "Planche aquarelle en 4 médaillons du biocontrôle validé : 1. Barrières physiques (filet anti-insectes sur Brassica oleracea et argile kaolinite), 2. Substances de base (prêle Equisetum arvense et bicarbonate de potassium), 3. Micro-organismes ciblés (Bacillus thuringiensis contre chenilles), 4. Macro-organismes auxiliaires (chrysopes, syrphes, coccinelles).",
+        caption: "Schéma 18.3 — Barrières physiques (filets, argile kaolinite), substances de base et biocontrôle (prêle, bicarbonate), micro-organismes ciblés (Btk) et auxiliaires vivants.",
+        alt: "Planche aquarelle en 4 médaillons du biocontrôle validé : 1. Barrières physiques (filet anti-insectes sur Brassica oleracea et argile kaolinite), 2. Substances de base et biocontrôle (prêle Equisetum arvense et bicarbonate de potassium), 3. Micro-organismes ciblés (Bacillus thuringiensis contre chenilles), 4. Macro-organismes auxiliaires (chrysopes, syrphes, coccinelles).",
     },
     DiagramPlate {
         id: "bio-indicatrices",
@@ -436,7 +436,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-conserves-securite.webp",
         title: "Sécurité sanitaire des conserves maison : la ligne rouge du pH 4,6 anti-botulisme",
         caption: "Schéma 20.3 — Aliments acides (< pH 4,6 : bain-marie 100 °C suffisant) vs légumes peu acides (> pH 4,6 : autoclave 116–121 °C obligatoire), séchage < 10 % d'eau et blanchiment avant congélation.",
-        alt: "Planche aquarelle de sécurité alimentaire centrée sur une échelle de pH graduée marquée au seuil critique pH 4,6 : à gauche aliments acides (tomates, choucroute lacto-fermentée, cornichons au vinaigre) stérilisés au bain-marie 100 °C ; à droite légumes peu acides (haricots verts, petits pois, carottes, ratatouille) exigeant un autoclave à 116–121 °C ; en bas déshydratation < 10 % eau et blanchiment avant congélation.",
+        alt: "Planche aquarelle de sécurité alimentaire centrée sur une échelle de pH graduée marquée au seuil critique pH 4,6 : à gauche aliments acides (tomates acidifiées, choucroute lactofermentée, cornichons au vinaigre) stérilisés au bain-marie 100 °C ; à droite légumes peu acides (haricots verts, petits pois, carottes, ratatouille) exigeant un autoclave à 116–121 °C ; en bas déshydratation < 10 % eau et blanchiment avant congélation.",
     },
     DiagramPlate {
         id: "mecanisation-echelles",

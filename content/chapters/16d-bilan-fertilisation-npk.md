@@ -12,7 +12,7 @@ Pourquoi le compost seul finit-il par déséquilibrer le sol si l'on tente de co
 
 ## 2. Les 3 étages du bilan N–P–K : Exportations − Fournitures = Complément
 
-En agronomie biologique, un bilan de fertilisation repose sur une addition très simple (exprimée en `kg/ha`, ou encore plus lisible au jardin : **`100 kg/ha = 10 g/m²`** !) :
+En agronomie biologique, un bilan de fertilisation repose sur une soustraction très simple (exprimée en `kg/ha`, ou encore plus lisible au jardin : **`100 kg/ha = 10 g/m²`** !) :
 
 {{schema:bilan-fertilite}}
 

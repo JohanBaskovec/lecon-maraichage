@@ -41,47 +41,30 @@ if (host) {
     return { rows, totalMlCultivated, physicalMlNeeded, bedsNeeded, cultivatedAreaM2, grossAreaM2, totalKg, totalPlugs };
   }
 
-  function render() {
-    const r = compute(state);
-    host.innerHTML = `
-      <div class="lab-header">
-        <div>
-          <p class="lab-kicker">Planificateur bio-intensif • Chapitre 16.1</p>
-          <h3>Dimensionnez vos planches, séries et mottes de pépinière</h3>
-        </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Plan calibré" : `${r.bedsNeeded} planches de ${state.bedLength} m`}
-        </span>
-      </div>
+  function renderResults(r) {
+    const badge = host.querySelector("[data-pc-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done
+        ? "✓ Plan calibré"
+        : `${r.bedsNeeded} planche${r.bedsNeeded > 1 ? "s" : ""} de ${state.bedLength} m`;
+    }
+    const vBaskets = host.querySelector("[data-v-baskets]");
+    if (vBaskets) vBaskets.textContent = `${state.baskets} panier${state.baskets > 1 ? "s" : ""} / sem.`;
+    const vBed = host.querySelector("[data-v-bedLength]");
+    if (vBed) vBed.textContent = `${state.bedLength} m`;
+    const vMargin = host.querySelector("[data-v-marginPct]");
+    if (vMargin) vMargin.textContent = `+${state.marginPct} %`;
+    const vRot = host.querySelector("[data-v-rotations]");
+    if (vRot) vRot.textContent = `${state.rotations}`;
 
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Objectif hebdomadaire : <strong>${state.baskets} panier${state.baskets > 1 ? "s" : ""} / sem.</strong></span>
-          <input type="range" min="1" max="50" step="1" value="${state.baskets}" data-r="baskets" />
-        </label>
-        <label class="lab-field">
-          <span>Longueur standard d'une planche : <strong>${state.bedLength} m</strong></span>
-          <select class="season-select" data-s="bedLength">
-            <option value="5" ${state.bedLength === 5 ? "selected" : ""}>5 m (potager familial)</option>
-            <option value="10" ${state.bedLength === 10 ? "selected" : ""}>10 m (grand potager)</option>
-            <option value="15" ${state.bedLength === 15 ? "selected" : ""}>15 m (micro-ferme standard)</option>
-            <option value="30" ${state.bedLength === 30 ? "selected" : ""}>30 m (ferme maraîchère)</option>
-          </select>
-        </label>
-        <label class="lab-field">
-          <span>Marge sécurité pépinière : <strong>+${state.marginPct} %</strong></span>
-          <input type="range" min="10" max="25" step="5" value="${state.marginPct}" data-r="marginPct" />
-        </label>
-        <label class="lab-field">
-          <span>Rotations moyennes / planche / an : <strong>${state.rotations}</strong></span>
-          <input type="range" min="1.5" max="2.8" step="0.1" value="${state.rotations}" data-r="rotations" />
-        </label>
-      </div>
-
+    const out = host.querySelector("[data-pc-output]");
+    if (!out) return;
+    out.innerHTML = `
       <div class="calc-kpi-grid">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Planches physiques (80 cm)</span>
-          <strong class="calc-kpi-val">${r.bedsNeeded} planches</strong>
+          <strong class="calc-kpi-val">${r.bedsNeeded} planche${r.bedsNeeded > 1 ? "s" : ""}</strong>
           <small>${r.cultivatedAreaM2} m² cultivés (${r.grossAreaM2} m² avec allées)</small>
         </div>
         <div class="calc-kpi">
@@ -125,6 +108,52 @@ if (host) {
           </tbody>
         </table>
       </div>
+    `;
+
+    const btn = host.querySelector("[data-validate]");
+    if (btn) {
+      btn.textContent = done ? "✓ Plan de culture validé" : "Valider ce dimensionnement annuel";
+    }
+  }
+
+  function init() {
+    const r = compute(state);
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Planificateur bio-intensif • Chapitre 16.1</p>
+          <h3>Dimensionnez vos planches, séries et mottes de pépinière</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-pc-badge aria-live="polite">
+          ${done ? "✓ Plan calibré" : `${r.bedsNeeded} planche${r.bedsNeeded > 1 ? "s" : ""} de ${state.bedLength} m`}
+        </span>
+      </div>
+
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Objectif hebdomadaire : <strong data-v-baskets>${state.baskets} panier${state.baskets > 1 ? "s" : ""} / sem.</strong></span>
+          <input type="range" min="1" max="50" step="1" value="${state.baskets}" data-r="baskets" />
+        </label>
+        <label class="lab-field">
+          <span>Longueur standard d'une planche : <strong data-v-bedLength>${state.bedLength} m</strong></span>
+          <select class="season-select" data-s="bedLength">
+            <option value="5" ${state.bedLength === 5 ? "selected" : ""}>5 m (potager familial)</option>
+            <option value="10" ${state.bedLength === 10 ? "selected" : ""}>10 m (grand potager)</option>
+            <option value="15" ${state.bedLength === 15 ? "selected" : ""}>15 m (micro-ferme standard)</option>
+            <option value="30" ${state.bedLength === 30 ? "selected" : ""}>30 m (ferme maraîchère)</option>
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Marge sécurité pépinière : <strong data-v-marginPct>+${state.marginPct} %</strong></span>
+          <input type="range" min="10" max="25" step="5" value="${state.marginPct}" data-r="marginPct" />
+        </label>
+        <label class="lab-field">
+          <span>Rotations moyennes / planche / an : <strong data-v-rotations>${state.rotations}</strong></span>
+          <input type="range" min="1.5" max="2.8" step="0.1" value="${state.rotations}" data-r="rotations" />
+        </label>
+      </div>
+
+      <div data-pc-output></div>
 
       <div class="lab-actions-row">
         <button type="button" class="btn btn-primary" data-validate>
@@ -133,24 +162,26 @@ if (host) {
       </div>
     `;
 
+    renderResults(r);
+
     host.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
-        render();
+        renderResults(compute(state));
       });
     });
     host.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = Number(sel.value);
-        render();
+        renderResults(compute(state));
       });
     });
     host.querySelector("[data-validate]")?.addEventListener("click", async () => {
       done = true;
       await recordExerciseComplete("atelier-plan-culture");
-      render();
+      renderResults(compute(state));
     });
   }
 
-  render();
+  init();
 }

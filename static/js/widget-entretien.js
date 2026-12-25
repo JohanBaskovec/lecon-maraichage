@@ -112,13 +112,13 @@ const CASES = [
     id: "chiffon-lin",
     title: "Outil 5 — Chiffon bien imbibé d'huile de lin après entretien des manches",
     scene:
-      "Vous venez de huiler tous vos manches en frêne : que faites-vous du chiffon en coton saturé d'huile de lin ?",
+      "Vous venez d'huiler tous vos manches en frêne : que faites-vous du chiffon en coton saturé d'huile de lin ?",
     options: [
       {
         label: "L'étendre bien à plat dehors ou le tremper dans de l'eau savonneuse",
         ok: true,
         feedback:
-          "Réflexe sécurité parfait ! L'huile de lin s'oxyde en chauffant : étendu à plat ou mouillé, la chaleur se dissipe sans aucun danger.",
+          "Réflexe sécurité parfait ! L'huile de lin s'oxyde en chauffant : si le chiffon est étendu à plat ou mouillé, la chaleur se dissipe sans aucun danger.",
       },
       {
         label: "Le rouler en boule serrée au fond d'une poubelle fermée dans l'abri en bois",

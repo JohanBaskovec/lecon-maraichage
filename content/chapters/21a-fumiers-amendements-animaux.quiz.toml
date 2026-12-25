@@ -13,7 +13,7 @@ options = [
   "Le fumier de mouton non composté"
 ]
 correct_index = 1
-explanation = "Le fumier de lapin est un fumier froid, sec et équilibré qui ne brûle pas les racines. À l'inverse, les fientes de volailles sont ultra-concentrées en ammoniaque et doivent impérativement être compostées avec du carbone pendant au moins 6 mois."
+explanation = "Le fumier de lapin est un fumier froid, sec et équilibré qui ne brûle pas les racines. À l'inverse, les fientes de volailles sont ultra-concentrées en ammoniac et doivent impérativement être compostées avec du carbone pendant au moins 6 mois."
 
 [[questions]]
 id = "fum-q2"
@@ -57,6 +57,6 @@ steps = [
   "Laine de mouton brute en paillage (libération lente sur 1–2 ans)",
   "Fumier bovin composté (humifère et doux)",
   "Fumier de mouton ou de cheval frais (chaud)",
-  "Fientes de volailles fraîches (très concentrées en ammoniaque et phosphore)"
+  "Fientes de volailles fraîches (très concentrées en ammoniac et phosphore)"
 ]
 explanation = "La laine libère son azote très progressivement ; le fumier bovin composté est doux et humifère ; cheval et mouton frais fermentent fort ; les fientes fraîches de volailles brûlent immédiatement les racines si elles ne sont pas compostées."

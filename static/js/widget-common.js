@@ -29,18 +29,20 @@ export function restoreFocus(host, selector) {
  */
 export function mountCaseQuizWidget({
   widgetId,
-  exerciseId,
-  kicker,
-  heading,
-  tablistLabel,
-  tabPrefix,
-  nextLabel,
-  resetLabel,
+  exerciseId = widgetId,
+  kicker = "",
+  heading = "",
+  tablistLabel = "Choisir un cas",
+  tabPrefix = "Cas",
+  nextLabel = "Cas suivant →",
+  resetLabel = "Recommencer",
   minPassScore,
   passMessage,
   failMessage,
   cases,
 }) {
+  const effectiveMinPass =
+    typeof minPassScore === "number" ? minPassScore : Math.max(1, cases.length - 1);
   const host = document.querySelector(`[data-widget="${widgetId}"]`);
   if (!host) return;
 
@@ -69,7 +71,7 @@ export function mountCaseQuizWidget({
       if (idx !== undefined && itemOpts[idx]?.ok) score += 1;
     }
 
-    if (answers.size === cases.length && score >= minPassScore && !done) {
+    if (answers.size === cases.length && score >= effectiveMinPass && !done) {
       done = true;
       recordExerciseComplete(exerciseId, { score, total: cases.length });
     }
@@ -160,12 +162,12 @@ export function mountCaseQuizWidget({
         ${
           answers.size === cases.length
             ? `<span class="aux-score-note" aria-live="polite">${escapeHtml(
-                score >= minPassScore
+                score >= effectiveMinPass
                   ? typeof passMessage === "function"
                     ? passMessage(score, cases.length)
                     : passMessage
                   : typeof failMessage === "function"
-                    ? failMessage(score, cases.length, minPassScore)
+                    ? failMessage(score, cases.length, effectiveMinPass)
                     : failMessage
               )}</span>`
             : ""

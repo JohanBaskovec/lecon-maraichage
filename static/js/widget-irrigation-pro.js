@@ -75,7 +75,7 @@ if (host) {
           !r.m.isSprinkler
             ? `
           <label class="lab-field">
-            <span>Lignes par planche de 80 cm : <strong>${state.linesPerBed} lignes</strong></span>
+            <span>Lignes par planche de 80 cm : <strong>${state.linesPerBed} ligne${state.linesPerBed > 1 ? "s" : ""}</strong></span>
             <input type="range" min="1" max="4" step="1" value="${state.linesPerBed}" data-r="linesPerBed" />
           </label>`
             : ""
@@ -102,7 +102,7 @@ if (host) {
         </label>
 
         <label class="lab-field">
-          <span>Intervalle entre 2 arrosages : <strong>tous les ${state.daysBetween} jour${state.daysBetween > 1 ? "s" : ""}</strong></span>
+          <span>Intervalle entre 2 arrosages : <strong>${state.daysBetween === 1 ? "tous les jours" : `tous les ${state.daysBetween} jours`}</strong></span>
           <input type="range" min="1" max="4" step="1" value="${state.daysBetween}" data-r="daysBetween" />
         </label>
 
@@ -121,12 +121,12 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Durée d'ouverture de la vanne</span>
           <strong class="calc-kpi-val">${r.minutes} min</strong>
-          <small>Pour apporter ${r.targetMm} mm (${r.totalLiters} L au total)</small>
+          <small>Pour apporter ${String(r.targetMm).replace(".", ",")} mm (${r.totalLiters} L au total)</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Pluviométrie du réseau</span>
-          <strong class="calc-kpi-val">${r.mmPerHour} mm/h</strong>
-          <small>Sur ${r.totalAreaM2} m² cultivés</small>
+          <strong class="calc-kpi-val">${String(r.mmPerHour).replace(".", ",")} mm/h</strong>
+          <small>Sur ${String(r.totalAreaM2).replace(".", ",")} m² cultivés</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Débit instantané appelé</span>
@@ -139,7 +139,7 @@ if (host) {
         <strong>Pression conseillée :</strong> ${escapeHtml(r.m.pressure)} + filtre à disques/tamis 130 µm.<br />
         ${
           r.flowOk
-            ? `<strong>Hydraulique conforme :</strong> votre source (${state.sourceFlowLh} L/h) alimente aisément ces ${state.bedsOnZone} planches simultanément avec une pression uniforme.`
+            ? `<strong>Hydraulique conforme :</strong> votre source (${state.sourceFlowLh} L/h) alimente aisément ${state.bedsOnZone > 1 ? `ces ${state.bedsOnZone} planches simultanément` : "cette planche"} avec une pression uniforme.`
             : `<strong>Alerte zonage :</strong> ce secteur appelle ${r.zoneFlowLh} L/h alors que votre source n'assure que ${r.usableFlow} L/h utiles ! Divisez en deux vannes (maximum ${r.maxBedsSafe} planche${r.maxBedsSafe > 1 ? "s" : ""} simultanée${r.maxBedsSafe > 1 ? "s" : ""}).`
         }
       </div>

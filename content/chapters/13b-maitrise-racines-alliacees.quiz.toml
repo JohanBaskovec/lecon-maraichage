@@ -19,15 +19,15 @@ explanation = "Chaque racine saine conservée pompe aussitôt eau et minéraux ;
 id = "rac-q2"
 kind = "choice"
 image = "legume-oignon.webp"
-prompt = "En juin, la moitié de vos oignons plantés au printemps à partir de gros bulbilles (22 mm) émettent brusquement une haute tige florale creuse. Quelle en est la cause biologique ?"
+prompt = "En juin, la moitié de vos oignons plantés au printemps à partir de grosses bulbilles (22 mm) émettent brusquement une haute tige florale creuse. Quelle en est la cause biologique ?"
 options = [
   "Un stress hydrique prolongé au printemps, qui déclenche une floraison de survie prématurée.",
-  "La vernalisation : des bulbilles trop gros (> 18 mm) exposés au froid printanier s'induisent en fleur.",
+  "La vernalisation : des bulbilles trop grosses (> 18 mm) exposées au froid printanier s'induisent en fleur.",
   "Un excès d'azote minéral en début de culture, qui privilégie la hampe florale au détriment du bulbe.",
   "Une plantation trop superficielle exposant le collet au rayonnement solaire dès le mois d'avril."
 ]
 correct_index = 1
-explanation = "Les petits bulbilles (< 16 mm) ou les oignons issus de semis en mini-mottes ne sont pas vernalisés par le froid de printemps et grossissent sans monter à graines."
+explanation = "Les petites bulbilles (< 16 mm) ou les oignons issus de semis en mini-mottes ne sont pas vernalisés par le froid de printemps et grossissent sans monter à graines."
 
 [[questions]]
 id = "rac-q3"

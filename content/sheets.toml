@@ -23,7 +23,7 @@ tip = "Coupez les haricots, pois et fèves au ras du sol en fin de culture en la
 number = 2
 id = "fiche-2"
 title = "Repères de semis : profondeur, température et levée"
-search_summary = "Profondeur de semis, température du sol, durée de levée et espacement final des 32 cultures"
+search_summary = "Profondeur de semis, température du sol, durée de levée et espacement final des 48 cultures"
 kind = "crops_table"
 tip_label = "Règle universelle"
 tip = "Semez à 2–3× l'épaisseur de la graine, plombez légèrement (ou voile de compost tamisé en sol argileux battant), et gardez humide sans noyer jusqu'à la levée."
@@ -95,8 +95,8 @@ rows = [
   ["Après un orage de grêle", "Attendre 24–48 h au soleil, couper tiges nettes, zéro azote", "Conserver les feuilles trouées encore vertes (photosynthèse)"],
   ["Cuve d'eau de pluie", "Volume (L) = Toiture (m²) × Pluie (mm) × 0,85", "Cuve opaque, filtre crapaudine et moustiquaire anti-moustiques"],
   ["Graines courtes (1–2 ans)", "Panais, oignon, poireau, persil, ciboulette, cerfeuil", "Faire un test sur essuie-tout humide (10 graines) si doute"],
-  ["Graines moyennes (3–4 ans)", "Carotte, haricot, pois, laitue, épinard, radis, betterave", "Stocker au sec, frais (4–12 °C) et noir en bocal hermétique"],
-  ["Graines longues (5–8 ans)", "Tomate, courge, courgette, concombre, melon, choux", "Test de craquement avant stockage ; 48 h congélateur anti-bruches"],
+  ["Graines moyennes (3–4 ans)", "Carotte, haricot, pois, laitue, épinard, radis, betterave", "Stocker au sec, frais (4–12 °C) et noir en bocal hermétique ; 48 h congélateur anti-bruches (haricot, pois)"],
+  ["Graines longues (5–8 ans)", "Tomate, courge, courgette, concombre, melon, choux", "Test de craquement avant stockage en bocal hermétique au sec et à l'abri de la lumière"],
 ]
 tip_label = "Kit d'urgence météo"
 tip = "Gardez toujours au même endroit accessible 6 arceaux, un voile P17 et un filet d'ombrage 40 % : 5 minutes d'anticipation la veille sauvent 3 mois de cultures."

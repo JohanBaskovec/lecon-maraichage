@@ -48,7 +48,7 @@ const CASES = [
       "Votre sachet de carottes de 3 ans donne 6 radicules franches sur 10 graines après 10 jours sur essuie-tout humide à 20 °C (soit 60 %).",
     options: [
       {
-        label: "Sachet encore utilisable : je sème simplement environ 40 % plus dense sur le rang pour obtenir une levée homogène",
+        label: "Sachet encore utilisable : je sème simplement environ 65 % plus dense (≈ 1,7×) sur le rang pour obtenir une levée homogène",
         ok: true,
         feedback:
           "Bien raisonné ! Entre 50 % et 75 % de germination, les semences restent tout à fait exploitables en ajustant la densité de semis. En dessous de 50 %, on renouvelle.",

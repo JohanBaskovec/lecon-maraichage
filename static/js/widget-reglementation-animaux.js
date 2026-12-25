@@ -33,8 +33,8 @@ if (host) {
     if (s.poules) {
       steps.push("Volailles : respect des arrêtés biosécurité grippe aviaire (mise à l'abri en période à risque) ; ≤ 50 volailles = basse-cour familiale.");
       if (isSale) {
-        steps.push("Vente d'œufs : déclaration DDPP, jamais laver les œufs à l'eau, vente directe locale possible sans centre d'emballage jusqu'à 250 poules (date de ponte/DCR).");
-        steps.push("Vente de viande (volailles/lapins) : abattoir agréé ou salle d'abattage agréée à la ferme (EANA) obligatoire — jamais d'abattage familial pour la vente !");
+        steps.push("Vente d'œufs : déclaration DDPP, ne jamais laver les œufs à l'eau, vente directe locale possible sans centre d'emballage jusqu'à 250 poules (date de ponte/DCR).");
+        steps.push("Vente de viande (volailles/lapins) : abattoir agréé ou salle d'abattage à la ferme déclarée (EANA) obligatoire — jamais d'abattage familial pour la vente !");
       } else {
         steps.push("Autoconsommation œufs/volailles : ne pas laver les œufs à l'eau ; abattage familial réservé au foyer strict avec étourdissement préalable obligatoire.");
       }

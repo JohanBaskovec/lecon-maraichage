@@ -229,23 +229,35 @@ function initCropsDirectory() {
   initCompanionMatrix(crops, cropMap);
 }
 
+const TOKEN_STOPWORDS = new Set(["les", "des", "une", "aux", "par", "sur", "pour", "avec", "sans", "dans", "vert", "doux", "rouge", "blanc", "noir", "jaune", "nain", "petit", "gros", "garde", "hiver", "printemps", "ete", "automne", "feuille", "feuilles", "fleur", "jets", "pomme", "terre", "douce", "annuelles", "vivaces"]);
+
 function cropTokens(crop) {
-  const base = norm(crop.name.split("(")[0]);
-  const tokens = [base, norm(crop.slug.replace(/-/g, " "))];
+  const base = norm(crop.name.split("(")[0]).trim();
+  const tokens = [base, norm(crop.slug.replace(/-/g, " ")).trim()];
   for (const part of base.split(/[,/&]+|\bet\b/)) {
     const t = part.trim();
-    if (t.length >= 4) tokens.push(t);
-    if (t.endsWith("s") && t.length >= 5) tokens.push(t.slice(0, -1));
+    if (t.length >= 3) tokens.push(t);
+    if (t.endsWith("s") && t.length >= 4) tokens.push(t.slice(0, -1));
+    for (const w of t.split(/\s+/)) {
+      if (w.length >= 3 && !TOKEN_STOPWORDS.has(w)) {
+        tokens.push(w);
+        if (w.endsWith("s") && w.length >= 4) tokens.push(w.slice(0, -1));
+      }
+    }
   }
   return Array.from(new Set(tokens.filter(Boolean)));
 }
 
 function listMentionsCrop(list, crop) {
   if (!Array.isArray(list) || !list.length) return false;
-  const hay = norm(list.join(" | "));
-  const fam = norm(crop.family || "");
-  if (fam.length >= 6 && hay.includes(fam)) return true;
-  return cropTokens(crop).some((tok) => hay.includes(tok));
+  const hay = ` ${norm(list.join(" | ")).replace(/[^a-z0-9]+/g, " ")} `;
+  const fam = norm(crop.family || "").split("(")[0].trim().replace(/[^a-z0-9]+/g, " ");
+  if (fam.length >= 6 && hay.includes(` ${fam} `)) return true;
+  return cropTokens(crop).some((tok) => {
+    const clean = tok.replace(/[^a-z0-9]+/g, " ").trim();
+    if (!clean) return false;
+    return hay.includes(` ${clean} `) || hay.includes(` ${clean}s `) || hay.includes(` ${clean}x `);
+  });
 }
 
 function evaluatePair(a, b) {

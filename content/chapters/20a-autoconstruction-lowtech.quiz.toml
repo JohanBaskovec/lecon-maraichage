@@ -4,7 +4,7 @@ intro = "Cinq questions sur les chenilles maraîchères, l'ergonomie du lavage e
 [[questions]]
 id = "low-q1"
 kind = "choice"
-image = "schema-chambre-froide-lowtech.webp"
+image = "autoconstruction-abris-froid.webp"
 prompt = "Dans une chambre froide artisanale pilotée par un régulateur à deux sondes (système type CoolBot) relié à un climatiseur standard, quel est le rôle crucial de la deuxième sonde placée sur les ailettes ?"
 options = [
   "Elle régule l'hygrométrie ambiante autour de 90 % afin d'éviter le flétrissement des feuilles.",

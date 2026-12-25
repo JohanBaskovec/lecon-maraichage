@@ -1,4 +1,4 @@
-Pendant un siècle, l'agriculture industrielle a arraché les haies et séparé les arbres des légumes. Aujourd'hui, face aux canicules à 40 °C, aux vents desséchants et à l'effondrement des insectes auxiliaires, les maraîchers bio-intensifs redécouvrent une évidence millénaire : **l'arbre et la fleur sauvage sont les meilleurs alliés du légume**. Bien conçu — sans excès d'ombre ni concurrence racinaire —, un **verger-potager agroforestier** abaisse la température estivale de **−3 à −5 °C**, freine le vent, pompe les minéraux en profondeur et entretient une armée permanente d'auxiliaires de mars à novembre.
+Pendant un siècle, l'agriculture industrielle a arraché les haies et séparé les arbres des légumes. Aujourd'hui, face aux canicules à 40 °C, aux vents desséchants et à l'effondrement des insectes auxiliaires, les maraîchers bio-intensifs redécouvrent une évidence millénaire : **l'arbre et la fleur sauvage sont les meilleurs alliés du légume**. Bien conçu — sans excès d'ombre ni concurrence racinaire —, un **verger-potager agroforestier** abaisse la température estivale de **3 à 5 °C**, freine le vent, pompe les minéraux en profondeur et entretient une armée permanente d'auxiliaires de mars à novembre.
 
 ## 1. La synergie arbre–légume : oui, mais sans erreurs de débutant !
 
@@ -12,7 +12,7 @@ Un pommier greffé sur franc (semis) atteint 8 à 10 m de haut et 8 m d'envergur
 
 ### Règle 2 — Orienter les lignes d'arbres Nord–Sud
 - Une ligne d'arbres orientée **Nord–Sud** projette son ombre à l'Ouest le matin et à l'Est l'après-midi : **toutes les planches reçoivent le plein soleil une partie de la journée et bénéficient d'une pause fraîcheur salvatrice lors des pics de chaleur** !
-- En été caniculaire (juillet–août), cette **ombre dynamique tamisée** réduit le stress hydrique des salades, haricots, épinards, fraisiers et choux de **20 à 35 %** et fait baisser la température de surface du sol de **−3 à −5 °C**.
+- En été caniculaire (juillet–août), cette **ombre dynamique tamisée** réduit le stress hydrique des salades, haricots, épinards, fraisiers et choux de **20 à 35 %** et fait baisser la température de surface du sol de **3 à 5 °C**.
 
 ### Règle 3 — Respecter la zone tampon racinaire (≥ 1,5 m) et les strates
 - Laissez toujours une **bande permanente non travaillée d'au moins 1 m à 1,50 m de large** au pied de la ligne d'arbres (et plantez-y vos vivaces fleuries ou petits fruits !) avant la première planche de légumes annuels.

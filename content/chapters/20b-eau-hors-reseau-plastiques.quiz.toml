@@ -4,7 +4,7 @@ intro = "Cinq questions sur le pompage solaire gravitaire, la phytoépuration et
 [[questions]]
 id = "hor-q1"
 kind = "choice"
-image = "schema-eau-hors-reseau.webp"
+image = "pompage-solaire-phytopurification.webp"
 prompt = "Pourquoi les maraîchers hors-réseau préfèrent-ils souvent stocker l'énergie solaire en pompant l'eau au fil du soleil vers une cuve surélevée, plutôt que d'acheter un gros parc de batteries ?"
 options = [
   "Parce que les panneaux solaires perdent la moitié de leur puissance avec un parc.",
@@ -18,7 +18,7 @@ explanation = "Remplir une cuve haute (avec flotteur d'arrêt) dès qu'il y a du
 [[questions]]
 id = "hor-q2"
 kind = "choice"
-image = "schema-eau-hors-reseau.webp"
+image = "pompage-solaire-phytopurification.webp"
 prompt = "Quelle pression gravitaire obtient-on en bas d'une cuve pleine placée à 2 mètres au-dessus des planches, et quel système d'irrigation faut-il y raccorder ?"
 options = [
   "Environ 2 bars, ce qui autorise des arroseurs rotatifs ou des goutteurs classiques.",

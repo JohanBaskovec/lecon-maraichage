@@ -12,11 +12,11 @@ C'est une bactérie très courante dans la **terre du potager** (donc potentiell
 | Catégorie d'aliments | Exemples du potager | Traitement thermique SÛR obligatoire | Pourquoi ça marche |
 | --- | --- | --- | --- |
 | **Aliments ACIDES (`pH < 4,6`)** | **Pickles au vinaigre**, confitures de fruits acides, **choucroute / légumes lacto-fermentés** (pH 3,6–4,0), **coulis de tomates acidifié** *(ajouter 1 c. à soupe de jus de citron par bocal de 500 mL par sécurité, car certaines tomates anciennes douces montent à pH 4,7 !)* | **Bain-marie bouillant à 100 °C** (stérilisateur classique ou grand faitout couvert d'eau : 35 à 45 min pour coulis/tomates pelées). | À **pH < 4,6**, les spores de *Clostridium botulinum* sont **chimiquement incapables de germer** ; la chaleur de 100 °C tue levures, moisissures et bactéries végétatives ! |
-| **Légumes PEU ACIDES (`pH > 4,6`)** | **Haricots verts (pH 5,6), petits pois, carottes, courgettes, betteraves, ratatouille, soupes de légumes, maïs, aubergines, asperges, sauces avec oignons/huile !** | **Autoclave sous pression à 116–121 °C** (*pressure canner* avec manomètre fiable — 10 à 15 PSI / ~0,7 à 1 bar — pendant 20 à 40 min selon volume). | Les spores résistent plusieurs heures à 100 °C ! **Seule une température ≥ 116–121 °C sous pression les détruit à 100 %.** |
+| **Légumes PEU ACIDES (`pH > 4,6`)** | **Haricots verts (pH 5,6), petits pois, carottes, courgettes, betteraves, ratatouille, soupes de légumes, maïs, aubergines, asperges, sauces avec oignons/huile !** | **Autoclave sous pression à 116–121 °C** (*pressure canner* avec manomètre fiable — 10 à 15 PSI / ~0,7 à 1 bar — pendant 20 à 85 min selon l'aliment et le volume : suivre impérativement un barème officiel validé type USDA / Le Parfait, sans excès d'huile ni purée dense non validée). | Les spores résistent plusieurs heures à 100 °C ! **Seule une température ≥ 116–121 °C sous pression les détruit à 100 %.** |
 
 > **Le double réflexe sécurité absolu** :
 > 1. **Sans autoclave (si vous n'avez qu'un stérilisateur bain-marie à 100 °C)** : réservez les bocaux maison aux **tomates acidifiées**, **pickles au vinaigre** et **confitures**, et conservez haricots verts, pois, carottes et ratatouilles par **congélation blanchie**, **lacto-fermentation** ou **déshydratation** !
-> 2. **À l'ouverture de tout bocal maison** : vérifiez le **« plop » du vide d'air** (si le couvercle est bombé, se dévisse sans effort, mousse ou sent mauvais → **jetez immédiatement sans même goûter !**). Et pour tout légume peu acide en conserve maison dont vous auriez le moindre doute, une **ébullition franche de 10 minutes dans la casserole avant dégustation** détruit la toxine botulique (thermolabile à 85–100 °C) !
+> 2. **À l'ouverture de tout bocal maison** : vérifiez le **« plop » du vide d'air** (si le couvercle est bombé, se dévisse sans effort, mousse ou sent mauvais → **jetez immédiatement sans même goûter !**). En cas du moindre doute sur la stérilisation d'un bocal, **jetez-le sans jamais le goûter !** Par précaution supplémentaire sur tout légume peu acide en conserve maison d'apparence parfaitement saine, une **ébullition franche de 10 minutes dans la casserole avant dégustation** détruit toute éventuelle toxine botulique (thermolabile à 85–100 °C).
 
 {{schema:conserves-securite}}
 
@@ -56,7 +56,7 @@ Contrairement à la lacto-fermentation (qui repose sur le sel et les bactéries 
 - **Légumes champions en pickles** : cornichons/concombres, radis roses, oignons rouges/grelots, haricots verts croquants, fleurettes de chou-fleur, betteraves, piments, courgettes fermes et jeunes carottes.
 - **Deux options de conservation** :
   - **Pickles rapides au frigo** : versez la saumure bouillante sur les légumes crus bien tassés en bocal propre, fermez, laissez refroidir → prêt en **24–48 h**, croquant extrême, garde **2 à 3 mois au frigo**.
-  - **Pickles longue garde (1 an au placard)** : pasteurisez les bocaux fermés **10 à 15 min à 85–90 °C** au bain-marie (assez chaud pour faire le vide sans ramollir le croquant !).
+  - **Pickles longue garde (1 an au placard)** : traitez les bocaux fermés soit **10 à 15 min au bain-marie bouillant à 100 °C**, soit en **pasteurisation basse température 30 min à 82–85 °C** (pour préserver au maximum le croquant tout en garantissant la conservation !).
 
 ## 5. Tableau de décision : quelle méthode pour chaque récolte d'abondance ?
 

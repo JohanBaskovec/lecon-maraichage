@@ -95,7 +95,7 @@ if (host) {
       gestures: ["repiquer"],
       tag: "Repiquage précis",
       tone: "good",
-      desc: "Robuste, gradué si besoin, parfait pour ouvrir un avant-trou propre et borgner les mottes sans écraser les racines.",
+      desc: "Robuste, gradué si besoin, parfait pour ouvrir un avant-trou propre et borner les mottes sans écraser les racines.",
       icon: toolThumb("plantoir-repiquage-poireau.webp", "Plantoir en bois en T"),
     },
     {

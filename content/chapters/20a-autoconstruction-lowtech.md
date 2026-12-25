@@ -37,7 +37,7 @@ Un **climatiseur mural ou fenêtre standard neuf** (classe A++, ~350–500 €) 
 
 {{schema:chambre-froide-lowtech}}
 
-### Les 4 conditions absolues pour qu'une chambre froide maison consomme presque rien
+### Les 4 conditions absolues pour qu'une chambre froide maison ne consomme presque rien
 | Élément | Exigence technique minimale | Pourquoi c'est capital |
 | --- | --- | --- |
 | **Isolation continue** | **10 à 12 cm** d'isolant performant (polyuréthane / PIR **R ≥ 4,5**, ou 16 cm de liège expansé écologique) sur **les 4 murs, le plafond ET le sol** ! | Le sol est souvent oublié : sans isolation au sol, la terre à 14 °C réchauffe la pièce par en dessous 24 h/24 ! |

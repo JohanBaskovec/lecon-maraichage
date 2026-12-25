@@ -7,7 +7,7 @@ En maraîchage sur petite surface (méthode Jean-Martin Fortier / Eliot Coleman 
 - **Longueur standardisée** sur toute la parcelle (ou par bloc) : **10 m, 15 m ou 30 m** (une planche de 80 cm × 15 m = **12 m² cultivés** ; 80 cm × 30 m = **24 m² cultivés**).
 - **Pourquoi cette standardisation divise-t-elle votre charge mentale par trois ?**
   - Toutes vos bâches d'occultation, voiles P17, filets anti-insectes, tuyaux goutte-à-goutte et arceaux ont **la même longueur** : on les déplace d'une planche à l'autre en 2 minutes sans rien recouper !
-  - Vos calculs de compost, de semences et de nombre de mottes deviennent instantanés (ex. : *1 planche de 15 m = 135 laitues à 3 rangs = 1,5 plaque de 104 alvéoles*).
+  - Vos calculs de compost, de semences et de nombre de mottes deviennent instantanés (ex. : *1 planche de 15 m = 135 laitues à 3 rangs = 1,5 plaque de 104 alvéoles avec +15 % de marge pépinière*).
 
 ## 2. Construire un plan de culture « à rebours » (depuis le panier jusqu'au semis)
 
@@ -63,12 +63,12 @@ Voici les valeurs de terrain réalistes en maraîchage manuel bio-intensif (incl
 
 ## 5. Équilibrer un panier hebdomadaire (AMAP ou autonomie familiale)
 
-Que vous nourrissiez votre famille (1 panier/semaine) ou 40 adhérents d'AMAP, un panier réussi obéit à la **règle des 5 familles culinaires** chaque semaine :
+Que vous nourrissiez votre famille (1 panier/semaine) ou 40 adhérents d'AMAP, un panier réussi obéit à la **règle des 4 familles culinaires** chaque semaine :
 1. **1 légume-feuille frais** (salade, mesclun, épinard, mâche ou blette).
 2. **1 légume racine ou bulbe** (carotte, radis, navet, betterave, oignon nouveau, poireau, pomme de terre).
 3. **1 légume-fruit de saison** en été–automne (tomate, courgette, concombre, poivron, haricot vert, courge) ou **1 chou / courge de garde** en hiver.
 4. **1 touche aromatique ou bonus** (persil, basilic, coriandre, ciboulette, fraises).
-5. **Simplicité vitale en année 1** : limitez-vous à **15 à 20 espèces maîtrisées à fond** plutôt que 45 curiosités ingérables ! Mieux vaut d'excellentes carottes, laitues, tomates, haricots, épinards et courges sans trou de production que 40 micro-planches à moitié réussies.
+> **Simplicité vitale en année 1** : limitez-vous à **15 à 20 espèces maîtrisées à fond** plutôt que 45 curiosités ingérables ! Mieux vaut d'excellentes carottes, laitues, tomates, haricots, épinards et courges sans trou de production que 40 micro-planches à moitié réussies.
 
 ## Atelier interactif : dimensionneur de plan de culture (famille ou micro-ferme)
 

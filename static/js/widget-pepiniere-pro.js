@@ -72,22 +72,63 @@ const CONTAINERS = {
     const dli = Number(((state.ppfd * state.hours * 3600) / 1_000_000).toFixed(1));
 
     let dliStatus = "is-ok";
-    let dliMsg = `DLI optimal (${dli} mol/m²/j ≥ ${crop.dliMin}) : plants trapus, nœuds serrés et feuillage vert foncé !`;
+    let dliMsg = `DLI optimal (${String(dli).replace(".", ",")} mol/m²/j ≥ ${crop.dliMin}) : plants trapus, nœuds serrés et feuillage vert foncé !`;
     if (state.hours > 18) {
       dliStatus = "is-warn";
       dliMsg = `Photopériode trop longue (${state.hours} h) : laissez au moins 6–8 h de nuit noire pour éviter le stress foliaire et la chlorose !`;
     } else if (dli < crop.dliMin) {
       dliStatus = "is-warn";
-      dliMsg = `DLI insuffisant (${dli} mol/m²/j < ${crop.dliMin}) : risque élevé de filage ! Rapprochez la rampe LED à 15–20 cm (augmente le PPFD) ou passez à 14–16 h/j.`;
+      dliMsg = `DLI insuffisant (${String(dli).replace(".", ",")} mol/m²/j < ${crop.dliMin}) : risque élevé de filage ! Rapprochez la rampe LED à 15–20 cm (augmente le PPFD) ou passez à 14–16 h/j.`;
     }
 
+    const badge = host.querySelector("[data-pep-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Simulation interactive";
+    }
+    const selCont = host.querySelector('select[data-field="container"]');
+    if (selCont && selCont.value !== state.container) selCont.value = state.container;
+    const vQty = host.querySelector("[data-v-qty]");
+    if (vQty) vQty.textContent = `${state.qty}`;
+    const vSafe = host.querySelector("[data-v-safety]");
+    if (vSafe) vSafe.textContent = `${safetyQty}`;
+    const vPpfd = host.querySelector("[data-v-ppfd]");
+    if (vPpfd) vPpfd.textContent = `${state.ppfd} µmol/m²/s`;
+    const vHours = host.querySelector("[data-v-hours]");
+    if (vHours) vHours.textContent = `${state.hours} h / jour`;
+
+    const kpis = host.querySelector("[data-pep-kpis]");
+    if (kpis) {
+      kpis.innerHTML = `
+        <div class="calc-kpi"><span>Terreau nécessaire</span><strong>${String(mixLiters).replace(".", ",")} L</strong></div>
+        <div class="calc-kpi"><span>Plaques / caisses</span><strong>${trays}</strong></div>
+        <div class="calc-kpi"><span>Germination (terreau)</span><strong>${escapeHtml(crop.germC)}</strong></div>
+        <div class="calc-kpi"><span>Après levée</span><strong>${escapeHtml(crop.growC)}</strong></div>
+        <div class="calc-kpi"><span>Durée pépinière</span><strong>${escapeHtml(crop.weeks)}</strong></div>
+        <div class="calc-kpi"><span>DLI calculé</span><strong>${String(dli).replace(".", ",")} mol/m²/j</strong></div>
+      `;
+    }
+    const diag = host.querySelector("[data-pep-diag]");
+    if (diag) {
+      diag.className = `lab-diagnosis ${dliStatus}`;
+      diag.innerHTML = `<p>${escapeHtml(dliMsg)}</p>`;
+    }
+    const btn = host.querySelector('[data-action="validate"]');
+    if (btn) {
+      btn.textContent = done
+        ? "✓ Plan de pépinière validé"
+        : "Valider ce réglage de pépinière";
+    }
+  }
+
+  function init() {
     host.innerHTML = `
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Calculateur de pépinière pro • Chapitre 18.1</p>
           <h3>Dimensionner vos semis, votre terreau et votre dose de lumière (DLI)</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
+        <span class="lab-badge ${done ? "is-done" : ""}" data-pep-badge aria-live="polite">
           ${done ? "✓ Atelier validé" : "Simulation interactive"}
         </span>
       </div>
@@ -118,33 +159,23 @@ const CONTAINERS = {
         </label>
 
         <label class="calc-field">
-          <span>Nombre de plants souhaités : <strong>${state.qty}</strong> (+15 % marge = ${safetyQty})</span>
+          <span>Nombre de plants souhaités : <strong data-v-qty>${state.qty}</strong> (+15 % marge = <span data-v-safety></span>)</span>
           <input type="range" min="10" max="250" step="5" value="${state.qty}" data-field="qty" />
         </label>
 
         <label class="calc-field">
-          <span>Intensité LED au niveau des feuilles (PPFD) : <strong>${state.ppfd} µmol/m²/s</strong></span>
+          <span>Intensité LED au niveau des feuilles (PPFD) : <strong data-v-ppfd>${state.ppfd} µmol/m²/s</strong></span>
           <input type="range" min="60" max="360" step="10" value="${state.ppfd}" data-field="ppfd" />
         </label>
 
         <label class="calc-field">
-          <span>Durée d'éclairage quotidien : <strong>${state.hours} h / jour</strong></span>
+          <span>Durée d'éclairage quotidien : <strong data-v-hours>${state.hours} h / jour</strong></span>
           <input type="range" min="8" max="22" step="1" value="${state.hours}" data-field="hours" />
         </label>
       </div>
 
-      <div class="calc-kpis">
-        <div class="calc-kpi"><span>Terreau nécessaire</span><strong>${mixLiters} L</strong></div>
-        <div class="calc-kpi"><span>Plaques / caisses</span><strong>${trays}</strong></div>
-        <div class="calc-kpi"><span>Germination (terreau)</span><strong>${escapeHtml(crop.germC)}</strong></div>
-        <div class="calc-kpi"><span>Après levée</span><strong>${escapeHtml(crop.growC)}</strong></div>
-        <div class="calc-kpi"><span>Durée pépinière</span><strong>${escapeHtml(crop.weeks)}</strong></div>
-        <div class="calc-kpi"><span>DLI calculé</span><strong>${dli} mol/m²/j</strong></div>
-      </div>
-
-      <div class="lab-diagnosis ${dliStatus}" aria-live="polite">
-        <p>${escapeHtml(dliMsg)}</p>
-      </div>
+      <div class="calc-kpis" data-pep-kpis></div>
+      <div class="lab-diagnosis is-ok" data-pep-diag aria-live="polite"></div>
 
       <div class="lab-actions-row">
         <button type="button" class="btn btn-primary" data-action="validate">
@@ -153,8 +184,11 @@ const CONTAINERS = {
       </div>
     `;
 
+    render();
+
     host.querySelectorAll("[data-field]").forEach((el) => {
-      el.addEventListener("input", () => {
+      const ev = el.tagName === "SELECT" ? "change" : "input";
+      el.addEventListener(ev, () => {
         const key = el.dataset.field;
         if (key === "crop") {
           state.crop = el.value;
@@ -169,6 +203,8 @@ const CONTAINERS = {
     });
 
     host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
+      const crop = CROPS[state.crop];
+      const dli = Number(((state.ppfd * state.hours * 3600) / 1e6).toFixed(1));
       if (dli >= crop.dliMin && state.hours <= 18) {
         if (!done) {
           done = true;
@@ -176,13 +212,14 @@ const CONTAINERS = {
         }
         render();
       } else {
-        const diag = host.querySelector(".lab-diagnosis");
+        const diag = host.querySelector("[data-pep-diag]");
         if (diag) {
+          diag.className = "lab-diagnosis is-warn";
           diag.innerHTML = `<p>Ajustez d'abord le PPFD (≥ 200 µmol/m²/s) et la durée (14–16 h/j) pour atteindre un DLI sain d'au moins ${crop.dliMin} mol/m²/j avant de valider !</p>`;
         }
       }
     });
   }
 
-  render();
+  init();
 })();

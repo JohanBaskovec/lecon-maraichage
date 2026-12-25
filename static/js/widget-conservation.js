@@ -23,7 +23,7 @@ if (host) {
       crop: "8 potimarrons mûrs récoltés avant le gel",
       options: [
         { label: "Affinage 15 j au chaud puis stockage au sec tempéré (12–16 °C)", ok: true },
-        { label: "Enfoui dans une caisse de sable humide à 3 °C", ok: false },
+        { label: "Enfouis dans une caisse de sable humide à 3 °C", ok: false },
       ],
       explanation: "Les courges pourrissent au froid humide : elles se gardent 4 à 8 mois au sec à température douce.",
     },

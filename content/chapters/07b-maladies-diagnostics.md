@@ -61,7 +61,7 @@ Brisez **un seul côté de ce triangle** et la maladie reste anecdotique :
 - **Gardez le feuillage au sec** : arrosage strictement au pied ([Chapitre 6.1](/cours/pailler-et-arroser)), espacement généreux (60–70 cm entre tomates), épamprage des 30 cm du bas, paillage anti-éclaboussures — et, en région pluvieuse, un simple **toit parapluie ouvert sur les côtés** au-dessus des tomates (ventilation maximale + zéro pluie sur les feuilles = quasi zéro mildiou sans aucun traitement !).
 - **Évacuez les foyers tôt** : coupez les premières feuilles tachées par temps sec dans un panier (ne les jetez jamais au pied des plantes ni dans un composteur froid). Ramassez tous les tubercules de pommes de terre en fin de saison pour supprimer les repousses porteuses de mildiou au printemps suivant.
 - **Évitez l'excès d'azote** : une plante sur-engraissée au purin ou au fumier frais fabrique des parois cellulaires fines gorgées d'eau, très vulnérables aux spores.
-- **Choisissez des variétés rustiques** : certaines variétés de tomates (ex. *Phylovita*, *Crimson Crush*, *Defiant*, ou tomates cerises rustiques comme *Miel du Mexique*) tolèrent nettement mieux le mildiou en climat humide.
+- **Choisissez des variétés rustiques** : certaines variétés de tomates (ex. *Philovita*, *Crimson Crush*, *Defiant*, ou tomates cerises rustiques comme *Miel du Mexique*) tolèrent nettement mieux le mildiou en climat humide.
 
 {{svg:triangle-maladie}}
 

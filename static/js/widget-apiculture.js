@@ -95,17 +95,17 @@ if (host) {
       <div class="calc-kpi-grid">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Récolte douce estimée (hausse)</span>
-          <strong class="calc-kpi-val">~${r.honeyKg} kg miel / an</strong>
+          <strong class="calc-kpi-val">~${r.honeyKg.toLocaleString("fr-FR")} kg miel / an</strong>
           <small>En laissant les réserves hivernales dans le corps</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Cire d'opercules</span>
-          <strong class="calc-kpi-val">~${r.waxG} g / an</strong>
+          <strong class="calc-kpi-val">~${r.waxG.toLocaleString("fr-FR")} g / an</strong>
           <small>Baume outils bois/acier & mastic de greffage</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Budget matériel départ</span>
-          <strong class="calc-kpi-val">~${r.capex} €</strong>
+          <strong class="calc-kpi-val">~${r.capex.toLocaleString("fr-FR")} €</strong>
           <small>Ruches, essaims, combinaison, enfumoir (hors extracteur)</small>
         </div>
       </div>

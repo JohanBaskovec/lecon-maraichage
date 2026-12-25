@@ -2,9 +2,9 @@ title = "Contrôle du chapitre 19.3 — Vaincre les adventices vivaces sans herb
 intro = "Cinq questions pour déjouer le piège du motoculteur et épuiser chiendent, liseron, chardon, rumex et souchet."
 
 [[questions]]
-id = "viv-q1"
+id = "adv-q1"
 kind = "choice"
-image = "schema-vivaces-coriaces.webp"
+image = "adventices-vivaces-racines.webp"
 prompt = "Pourquoi passer le motoculteur ou la motobineuse sur une parcelle envahie de chiendent ou de liseron aggrave-t-il dramatiquement le problème ?"
 options = [
   "Parce que le sol affiné retient mieux la chaleur nocturne et lève la dormance des graines enfouies.",
@@ -16,7 +16,7 @@ correct_index = 1
 explanation = "La fragmentation mécanique est une bouture industrielle involontaire : face aux vivaces à rhizomes, seuls la fourche-bêche (extraction entière), l'occultation longue et l'épuisement fonctionnent."
 
 [[questions]]
-id = "viv-q2"
+id = "adv-q2"
 kind = "choice"
 image = "adventices-vivaces-racines.webp"
 prompt = "Quel est le moment biologiquement le plus efficace pour couper le chardon des champs (Cirsium arvense) à ras du sol afin d'épuiser son réseau racinaire ?"
@@ -30,7 +30,7 @@ correct_index = 1
 explanation = "Au stade bouton floral, le chardon atteint son point bas énergétique annuel : une coupe rase répétée à ce stade (sans jamais laisser grainer) épuise ses racines en 2 saisons."
 
 [[questions]]
-id = "viv-q3"
+id = "adv-q3"
 kind = "choice"
 prompt = "Quelle durée d'occultation sous bâche d'ensilage noire 100 % opaque faut-il prévoir pour épuiser sérieusement du chiendent ou du liseron ?"
 options = [
@@ -43,7 +43,7 @@ correct_index = 1
 explanation = "En hiver, les rhizomes dorment sans dépenser d'énergie : c'est l'occultation opaque en période chaude (4–6 mois, par ex. avril à septembre) qui force les bourgeons à se vider jusqu'à épuisement."
 
 [[questions]]
-id = "viv-q4"
+id = "adv-q4"
 kind = "choice"
 prompt = "Que faut-il faire des rhizomes frais de chiendent et de liseron que vous venez d'extraire à la fourche-bêche pour ne JAMAIS recontaminer votre jardin ?"
 options = [
@@ -56,7 +56,7 @@ correct_index = 1
 explanation = "Dans un compost froid, un rhizome frais de chiendent ou de liseron survit tranquillement et revient partout à l'épandage ! Noyade prolongée ou dessiccation totale sur dalle assurent zéro reprise."
 
 [[questions]]
-id = "viv-q5"
+id = "adv-q5"
 kind = "boolean"
 prompt = "Vrai ou Faux : Pour éliminer durablement un pied de rumex crépu, il suffit de couper ses feuilles à ras sans toucher au collet de sa racine pivotante."
 answer = false

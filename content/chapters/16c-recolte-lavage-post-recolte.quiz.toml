@@ -27,7 +27,7 @@ options = [
   "Abaisser la température à 0 °C afin de stopper définitivement toute respiration cellulaire en caisse."
 ]
 correct_index = 1
-explanation = "L'hydrocooling (qui évacue la chaleur de champ 15× plus vite que l'air) chute instantanément la respiration des feuilles, et l'essorage doux supprime l'eau libre responsable des pourritures bactériennes en caisse."
+explanation = "L'hydrocooling (qui évacue la chaleur de champ 15× plus vite que l'air) fait chuter instantanément la respiration des feuilles, et l'essorage doux supprime l'eau libre responsable des pourritures bactériennes en caisse."
 
 [[questions]]
 id = "pos-q3"
@@ -49,7 +49,7 @@ kind = "choice"
 prompt = "Que se passe-t-il si vous stockez dans la même pièce fermée vos caisses de pommes et tomates mûres juste à côté de vos carottes, salades et brocolis ?"
 options = [
   "L'humidité dégagée par les salades accélère l'apparition de taches de mildiou sur les tomates.",
-  "L'éthylène (C₂H₄) des pommes et tomates flétrit salades, jaunit brocolis et rend carottes amères.",
+  "L'éthylène (C₂H₄) des pommes et tomates flétrit les salades, jaunit les brocolis et rend les carottes amères.",
   "Le CO₂ respiré par les carottes bloque la maturation aromatique des pommes et des tomates.",
   "Les sucres volatils des pommes migrent par condensation et adoucissent légèrement les carottes."
 ]

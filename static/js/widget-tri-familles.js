@@ -8,7 +8,7 @@ if (host) {
 
   const FAMILIES = [
     { id: "solanacees", name: "Solanacées", color: "#c44d34", icon: "🍅", clue: "Fleur en étoile • gourmandes" },
-    { id: "brassicacees", name: "Brassicacées", color: "#2f7a4d", icon: "🥦", clue: "Fleur en croix • anciens choux" },
+    { id: "brassicacees", name: "Brassicacées", color: "#2f7a4d", icon: "🥦", clue: "Fleur en croix • ex-Crucifères (choux)" },
     { id: "apiacees", name: "Apiacées", color: "#d4842a", icon: "🥕", clue: "Fleur en ombelle • aromatiques" },
     { id: "alliacees", name: "Alliacées", color: "#7e57a8", icon: "🧅", clue: "Bulbe ou fût • odeur soufrée" },
     { id: "fabacees", name: "Fabacées", color: "#2e856e", icon: "🫘", clue: "Gousses • fixent l'azote" },

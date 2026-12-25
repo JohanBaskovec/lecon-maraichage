@@ -6,7 +6,7 @@ id = "var-q1"
 kind = "choice"
 prompt = "Quelle est la principale différence agronomique entre une variété population (reproductible) et un hybride F1 au potager familial ?"
 options = [
-  "Un hybride F1 est issu d'une transgénèse en laboratoire et reste interdit en jardinage bio.",
+  "Un hybride F1 est issu d'une transgenèse en laboratoire et reste interdit en jardinage bio.",
   "La variété population donne des graines fidèles, alors que la descendance d'un hybride F1 éclate.",
   "Les variétés populations produisent des récoltes groupées en une fois, contrairement aux hybrides F1.",
   "Les graines d'un hybride F1 sont stériles et ne peuvent jamais germer si on les ressème l'an suivant."

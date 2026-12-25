@@ -30,7 +30,7 @@ Un buisson de chou qui pousse **tout seul toute l'année**, ne fait presque jama
 - **Multiplication éclair** : il se bouture en 15 jours en piquant simplement un jeune rameau latéral de 15 cm en terre humide au printemps ou en septembre !
 - **Conduite** : 1 pied couvre 1 m² ; prélevez régulièrement les pousses latérales (ce qui stimule de nouvelles ramifications) et renouvelez par bouture tous les 4–5 ans.
 
-### D. Poireau perpétuel, céleri perpétuel (livèche) & oseille
+### D. Poireau perpétuel & céleri perpétuel (livèche)
 - **Poireau perpétuel (*Allium ampeloprasum*)** : se multiplie tout seul en touffes de 10–15 fûts fins ; coupez-le **2 cm au-dessus du plateau racinaire** (sans l'arracher !), il repousse immédiatement ! Il entre en dormance l'été (zéro arrosage en juillet–août !) et repart dès septembre.
 - **Livèche (*céleri perpétuel*)** : rustique à −20 °C, repart chaque mars avec des feuilles au parfum puissant de céleri pour bouillons et poêlées.
 

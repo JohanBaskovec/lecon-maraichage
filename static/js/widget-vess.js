@@ -84,7 +84,7 @@ const FB_TARGETS = {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur VESS & Ratio F:B • Chapitre 19.2</p>
+          <p class="lab-kicker">Simulateur VESS &amp; Ratio F:B • Chapitre 19.2</p>
           <h3>Calculer votre note bêche VESS (Sq1–Sq5) et votre paillis microbiologique</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
@@ -99,7 +99,7 @@ const FB_TARGETS = {
             <option value="1" ${state.aggregates === 1 ? "selected" : ""}>Grumeaux poreux 1–10 mm (couscous)</option>
             <option value="2" ${state.aggregates === 2 ? "selected" : ""}>Petites mottes friables (cèdent facilement)</option>
             <option value="3" ${state.aggregates === 3 ? "selected" : ""}>Mottes anguleuses fermes (3–8 cm)</option>
-            <option value="4" ${state.aggregates === 4 ? "selected" : ""}>Gros blocs durs > 10 cm à faces lisses</option>
+            <option value="4" ${state.aggregates === 4 ? "selected" : ""}>Gros blocs durs &gt; 10 cm à faces lisses</option>
             <option value="5" ${state.aggregates === 5 ? "selected" : ""}>Bloc massif très dur, quasi sans pores</option>
           </select>
         </label>
@@ -107,7 +107,7 @@ const FB_TARGETS = {
         <label class="calc-field">
           <span>Trajet des racines dans le bloc</span>
           <select data-field="roots">
-            <option value="1" ${state.roots === 1 ? "selected" : ""}>Racines fines partout jusque 25 cm</option>
+            <option value="1" ${state.roots === 1 ? "selected" : ""}>Racines fines partout jusqu'à 25 cm</option>
             <option value="2" ${state.roots === 2 ? "selected" : ""}>Bonnes racines traversant la majorité des mottes</option>
             <option value="3" ${state.roots === 3 ? "selected" : ""}>Racines concentrées dans les fissures entre mottes</option>
             <option value="4" ${state.roots === 4 ? "selected" : ""}>Racines coudées à angle droit (semelle dure)</option>

@@ -56,7 +56,7 @@ En plein été, un pot de tomates en plein soleil réclame parfois un arrosage *
 
 ## 5. Adapter son top 12 à l'ensoleillement réel du balcon
 
-- **Plein Sud / Sud-Ouest (> 6 h de soleil direct)** : tomates cerises (*Sweet Million*, *Dwarf Artic Rose*), poivrons/piments, aubergine mini, courgette non coureuse, haricots nains ou à rames sur treillis, basilic, thym, romarin. *Attention : prévoir un voile d'ombrage léger lors des canicules > 35 °C.*
+- **Plein Sud / Sud-Ouest (> 6 h de soleil direct)** : tomates cerises (*Sweet Million*, *Dwarf Arctic Rose*), poivrons/piments, aubergine mini, courgette non coureuse, haricots nains ou à rames sur treillis, basilic, thym, romarin. *Attention : prévoir un voile d'ombrage léger lors des canicules > 35 °C.*
 - **Est ou Ouest (3 à 5 h de soleil/jour)** : radis 18 jours, laitues à couper & mesclun, épinards, betteraves rondes, carottes courtes, petits pois nains, fraisiers remontants, persil, ciboulette, haricots nains.
 - **Nord / cour ombragée (< 3 h de soleil direct)** : oubliez les tomates, mais récoltez abondamment **menthe (seule en pot !), ciboulette, persil, coriandre, cerfeuil, oseille, mâche, claytone de Cuba, roquette et jeune mesclun** !
 

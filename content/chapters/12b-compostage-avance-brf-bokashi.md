@@ -46,7 +46,7 @@ Mot japonais signifiant *« matière organique fermentée »*, le **bokashi** n'
 - On place dans un seau parfaitement hermétique **tous les déchets alimentaires coupés en petits morceaux** — y compris restes cuits, pain, agrumes, petites quantités de fromage ou de viande/poisson (impossibles en composteur classique sans attirer les rats !).
 - À chaque couche, on tasse fort pour chasser l'air et on saupoudre une poignée de **son de blé inoculé de bactéries lactiques et levures** (son bokashi).
 - On soutire le jus acide tous les 2–3 jours au robinet (dilué à **1 pour 100** pour arroser le sol des plantes adultes, jamais sur jeunes semis car pH ≈ 3,5–4 !).
-- Une fois le seau plein, on le laisse **fermer 14 jours à température ambiante** : les déchets ne pourrissent pas, ils se « confisent » avec une odeur aigre-douce de cidre ou de cornichon, et **conservent presque 100 % de leur carbone et de leur azote** (aucune évaporation de `CO₂` ni d'ammoniac !).
+- Une fois le seau plein, on le laisse **fermé 14 jours à température ambiante** : les déchets ne pourrissent pas, ils se « confisent » avec une odeur aigre-douce de cidre ou de cornichon, et **conservent presque 100 % de leur carbone et de leur azote** (quasi aucune perte gazeuse en `CO₂` ni volatilisation d'ammoniac !).
 
 :::retenir L'étape obligatoire du bokashi : la « tranchée d'enterrement »
 À la sortie du seau après 14 jours, le bokashi est encore **très acide (pH ≈ 4)** et les morceaux sont intacts : **ne le mettez jamais directement au contact des racines !** Enfouissez-le dans une petite tranchée de 15–20 cm dans une planche libre (ou dans un bac de terreau/compost) : en **2 à 3 semaines**, vers de terre et bactéries du sol le neutralisent et le digèrent intégralement — vous pouvez alors semer ou planter au-dessus sur un lit d'une richesse extraordinaire.
@@ -54,7 +54,7 @@ Mot japonais signifiant *« matière organique fermentée »*, le **bokashi** n'
 
 ## 4. L'écologie du BRF (Bois Raméal Fragmenté) : bâtir un humus forestier
 
-Mis au point au Québec par le professeur Gilles Lemieux et l'université Laval, le **BRF** n'est pas de simples « copeaux de bois décoratifs » : c'est le broyat frais de **jeunes rameaux de feuillus de moins de 7 cm de diamètre** (branches vivantes riches en cambium, sucres, acides aminés et lignine jeune, pas de vieux troncs morts !).
+Mis au point au Québec par le professeur Gilles Lemieux et l'université Laval, le **BRF** ne se résume pas à de simples « copeaux de bois décoratifs » : c'est le broyat frais de **jeunes rameaux de feuillus de moins de 7 cm de diamètre** (branches vivantes riches en cambium, sucres, acides aminés et lignine jeune, pas de vieux troncs morts !).
 
 ### Pourquoi les champignons du BRF sont uniques
 Alors que le compost classique est dominé par les **bactéries** (humus rapide), le BRF active les **champignons basidiomycètes de pourriture blanche** — les seuls organismes terrestres capables de dépolymériser la lignine en **humus stable à très longue durée de vie**, capable de retenir l'eau comme une éponge forestière et d'abriter un réseau mycorhizien exceptionnel.

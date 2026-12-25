@@ -71,7 +71,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             "Piège classique d'année 1 : trop d'espèces dispersent votre attention et les variétés trop tardives peinent à mûrir avant l'automne (Ch. 10.1).",
         },
         {
-          label: "Ressémer uniquement un vieux sachet de panais de 4 ans et des graines récupérées sur une courge achetée au marché",
+          label: "Ressemer uniquement un vieux sachet de panais de 4 ans et des graines récupérées sur une courge achetée au marché",
           effects: { soil: 0, water: 0, bio: -2, harvest: -1 },
           lesson:
             "Double risque : le panais ne germe plus passé 2 ans, et une courge allogame non certifiée peut s'être hybridée avec une coloquinte amère (Ch. 8.2 & 10.1).",
@@ -239,7 +239,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
         {
           label: isOcean
             ? "Épamprer proprement les 30 cm bas par temps sec, poser un abri parapluie ouvert au vent et arroser strictement au pied"
-            : "Tendre un voile d'ombrage 30–50 % sur salades/tomates, garder 10 cm de paillis, arroser copieux au pied le soir et vérifier la turgescence à 7 h",
+            : "Tendre un voile d'ombrage 30–50 % sur salades/tomates, garder 10 cm de paillis, arroser copieusement au pied le soir et vérifier la turgescence à 7 h",
           effects: { soil: 6, water: 8, bio: 5, harvest: 9.5 },
           lesson: isOcean
             ? "Vous avez brisé le triangle du mildiou côté microclimat sans une seule goutte de cuivre (Ch. 7.2) !"
@@ -249,7 +249,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Arroser abondamment tout le feuillage au jet à 14 h en plein soleil pour rafraîchir le potager",
           effects: { soil: -3, water: -16, bio: -2, harvest: 4.5 },
           lesson:
-            "Arroser en plein cagnard évapore la moitié de l'eau avant qu'elle n'atteigne les racines et favorise les brûlures ou maladies foliaires (Ch. 6.1).",
+            "Arroser en plein cagnard évapore près de la moitié de l'eau avant qu'elle n'atteigne les racines et favorise le choc thermique ou les maladies foliaires (Ch. 6.1).",
         },
         {
           label: "Retirer toutes les feuilles autour des grappes de tomates pour que le soleil tape fort sur les fruits",
@@ -273,7 +273,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
         {
           label: hailEvent
             ? "Attendre 48 h, tailler juste les tiges brisées (garder feuilles trouées vertes, zéro azote), récolter à blanc, pailler 12 cm + oyas et confier les récoltes au voisin"
-            : "Récolter à blanc courgettes/haricots/tomates mûres, renforcer le paillis à 12 cm, arroser profond, remplir les oyas et offrir les récoltes à un voisin",
+            : "Récolter à blanc courgettes/haricots/tomates mûres, renforcer le paillis à 12 cm, arroser profondément, remplir les oyas et offrir les récoltes à un voisin",
           effects: { soil: 5, water: 8, bio: 4, harvest: 8.5 },
           lesson:
             "Exemplaire (Ch. 10.2 & 11.1) ! Les feuilles trouées continuent la photosynthèse, récolter à blanc maintient la floraison, et le trio paillis + oyas + voisin sauve les vacances.",
@@ -515,7 +515,10 @@ function initChallenge() {
     const cl = CLIMATES[selectedClimate] || CLIMATES.tempere;
     const so = SOILS[selectedSoil] || SOILS.franc;
     const seedRoll = Math.floor(Math.random() * 1000);
-    turns = buildTurns(selectedClimate, selectedSoil, seedRoll);
+    turns = buildTurns(selectedClimate, selectedSoil, seedRoll).map((t) => ({
+      ...t,
+      choices: t.choices.map((c, idx) => ({ ...c, good: idx === 0 })),
+    }));
     turnIndex = 0;
     state = {
       soil: clamp(60 + so.soilBonus, 30, 80),
@@ -642,7 +645,7 @@ function initChallenge() {
 
   function renderPlaying() {
     const turn = turns[turnIndex];
-    const progressPct = Math.round(((turnIndex + (lastChoice ? 1 : 0)) / turns.length) * 100);
+    const progressPct = Math.round(((turnIndex + (lastChoice !== null ? 1 : 0)) / turns.length) * 100);
 
     mount.innerHTML = `
       <div class="challenge-topbar">
@@ -670,7 +673,7 @@ function initChallenge() {
                 .map((ch, idx) => {
                   let cls = "";
                   if (lastChoice !== null) {
-                    if (idx === lastChoice) cls = ch.effects.soil >= 0 && ch.effects.bio >= 0 && ch.effects.harvest >= 2 ? "is-correct" : "is-picked";
+                    if (idx === lastChoice) cls = ch.good ? "is-correct" : "is-picked";
                   }
                   return `
                     <button
@@ -688,11 +691,7 @@ function initChallenge() {
             ${
               lastChoice !== null
                 ? `<div class="lab-diagnosis ${
-                    turn.choices[lastChoice].effects.soil >= 0 &&
-                    turn.choices[lastChoice].effects.bio >= 0 &&
-                    turn.choices[lastChoice].effects.harvest >= 2
-                      ? "is-ok"
-                      : "is-warn"
+                    turn.choices[lastChoice].good ? "is-ok" : "is-warn"
                   }" aria-live="polite">
                      <p>${escapeHtml(turn.choices[lastChoice].lesson)}</p>
                    </div>
@@ -730,7 +729,7 @@ function initChallenge() {
           title: turn.title,
           choice: picked.label,
           lesson: picked.lesson,
-          good: picked.effects.soil >= 0 && picked.effects.bio >= 0 && picked.effects.harvest >= 2,
+          good: Boolean(picked.good),
         });
         render();
         mount.querySelector("#chall-next-btn")?.focus();
@@ -745,6 +744,7 @@ function initChallenge() {
         render();
       } else {
         finalResult = computeFinalResult(state);
+        lastDelta = null;
         phase = "summary";
         saving = true;
         render();

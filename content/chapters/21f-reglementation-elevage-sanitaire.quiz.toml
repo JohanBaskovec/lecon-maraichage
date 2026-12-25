@@ -35,12 +35,12 @@ kind = "choice"
 prompt = "Quelle est la règle légale en France concernant l'abattage des animaux destinés à la vente directe de viande ?"
 options = [
   "On peut abattre soi-même des agneaux ou poulets dans son jardin puis les vendre au marché du village.",
-  "Toute commercialisation de viande impose un passage en abattoir agréé (ou salle d'abattage agréée à la ferme EANA pour volailles/lapins) ; l'abattage familial de volailles/lapins est strictement limité à sa propre table.",
+  "Toute commercialisation de viande impose un passage en abattoir agréé (ou salle d'abattage à la ferme déclarée EANA pour volailles/lapins) ; l'abattage familial de volailles/lapins est strictement limité à sa propre table.",
   "L'abattage familial est autorisé à la vente jusqu'à 10 brebis par an.",
   "L'étourdissement préalable n'est obligatoire que dans les grands abattoirs industriels."
 ]
 correct_index = 1
-explanation = "L'abattage familial (avec étourdissement obligatoire) ne concerne que volailles et lapins pour la seule consommation du foyer. Toute vente de viande — et tout abattage de ruminants/porcs — passe par une structure agréée."
+explanation = "L'abattage familial (avec étourdissement obligatoire) est strictement réservé à la consommation du foyer et interdit pour les bovins (Code rural, art. R654-30). Toute vente de viande impose un abattoir agréé (ou une salle d'abattage à la ferme déclarée EANA pour volailles et lapins)."
 
 [[questions]]
 id = "reg-q4"

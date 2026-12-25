@@ -62,7 +62,7 @@ Face à un chiffre hors norme sur une analyse de sol, **ne tentez jamais de tout
 
 ## 4. Et pour tester l'ensemble de vos acquis ?
 
-Vous avez désormais parcouru l'intégralité du parcours agronomique — du complexe argilo-humique jusqu'à l'analyse de laboratoire. Une fois l'atelier ci-dessous validé, mettez tous vos réflexes à l'épreuve dans notre grand simulateur de synthèse : **[le Défi « 12 mois au potager »](/defi)** !
+Vous avez désormais parcouru l'intégralité du parcours fondamental (modules 1 à 11) — du complexe argilo-humique jusqu'à l'analyse de laboratoire. Une fois l'atelier ci-dessous validé, mettez tous vos réflexes à l'épreuve dans notre grand simulateur de synthèse : **[le Défi « 12 mois au potager »](/defi)** !
 
 ## Atelier pratique : interpréter une analyse de sol & dimensionner une micro-parcelle
 

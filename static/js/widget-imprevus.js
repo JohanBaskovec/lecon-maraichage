@@ -88,7 +88,7 @@ const CASES = [
       "Les derniers haricots nains sont récoltés. Que faire de cette planche jusqu'au printemps suivant ?",
     options: [
       {
-        label: "Je coupe les tiges au ras du sol (racines azotées laissées en terre) et je sème un engrais vert gélif (moutarde/phacélie) ou j'étale feuilles mortes",
+        label: "Je coupe les tiges au ras du sol (racines azotées laissées en terre) et je sème un engrais vert gélif (moutarde/phacélie) ou j'étale des feuilles mortes",
         ok: true,
         feedback:
           "Exact ! Les nodosités des haricots restent dans le sol et le couvert végétal empêche le lessivage hivernal.",

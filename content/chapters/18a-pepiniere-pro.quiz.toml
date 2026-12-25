@@ -18,7 +18,7 @@ explanation = "La chaleur élevée ne sert qu'à déclencher la germination ! D�
 [[questions]]
 id = "pep-q2"
 kind = "choice"
-image = "schema-pepiniere-pro.webp"
+image = "pepiniere-pro-led-plaques.webp"
 prompt = "Quel est le principal avantage racinaire d'une motte pressée (sans godet plastique) par rapport à un godet lisse classique ?"
 options = [
   "Elle maintient une réserve d'eau deux fois supérieure autour du collet entre deux arrosages.",

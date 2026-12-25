@@ -7,17 +7,18 @@ if (host) {
     crop: "tomate",
     moPct: 4,
     coverCrop: true,
-    compostKgM2: 6, // 1 cm ~ 6 kg/m²
-    hornGM2: 30, // corne/plume ~12-0-0
-    kaliGM2: 20, // patentkali ~0-0-30
+    compostKgM2: 18, // 3 cm de compost seul -> surcharge en phosphore à corriger !
+    hornGM2: 0, // corne/plume ~12-0-0
+    kaliGM2: 0, // patentkali ~0-0-30
   };
+  let interacted = false;
   let done = isExerciseCompletedLocal("atelier-bilan-npk");
 
   // Targets in g/m² (10 g/m² = 100 kg/ha)
   const CROPS = {
-    tomate: { label: "Tomates / Aubergines / Courges (très exigeants)", n: 18, p: 6.5, k: 26 },
+    tomate: { label: "Tomates / Aubergines / Courges (très exigeantes)", n: 18, p: 6.5, k: 26 },
     chou: { label: "Choux / Poireaux d'hiver (très exigeants)", n: 19, p: 6.0, k: 22 },
-    carotte: { label: "Carottes / Betteraves / Laitues (moyens)", n: 10, p: 4.5, k: 16 },
+    carotte: { label: "Carottes / Betteraves / Laitues (moyennes)", n: 10, p: 4.5, k: 16 },
     haricot: { label: "Haricots / Petits pois (légumineuses)", n: 2, p: 3.0, k: 8 },
   };
 
@@ -83,11 +84,13 @@ if (host) {
   function bar(label, val, target, pct, dangerHigh) {
     const clamped = Math.min(200, Math.max(0, pct));
     const cls = pct > dangerHigh ? "is-danger" : pct < 75 ? "is-warn" : "is-ok";
+    const valFr = String(val).replace(".", ",");
+    const targetFr = String(target).replace(".", ",");
     return `
       <div class="npk-bar-row">
         <div class="npk-bar-head">
           <span><strong>${label}</strong></span>
-          <span>${val} g/m² / cible ${target} g/m² (<strong>${pct} %</strong>)</span>
+          <span>${valFr} g/m² / cible ${targetFr} g/m² (<strong>${pct} %</strong>)</span>
         </div>
         <div class="npk-track">
           <div class="npk-fill ${cls}" style="width:${Math.min(100, clamped / 2)}%"></div>
@@ -98,7 +101,7 @@ if (host) {
 
   function render() {
     const r = compute(state);
-    if (r.balanced && !done) {
+    if (interacted && r.balanced && !done) {
       done = true;
       recordExerciseComplete("atelier-bilan-npk");
     }
@@ -130,7 +133,7 @@ if (host) {
         </label>
 
         <label class="lab-field">
-          <span>Compost mûr : <strong>${state.compostKgM2} kg/m²</strong> (~${(state.compostKgM2 / 6).toFixed(1)} cm)</span>
+          <span>Compost mûr : <strong>${state.compostKgM2} kg/m²</strong> (~${(state.compostKgM2 / 6).toFixed(1).replace(".", ",")} cm)</span>
           <input type="range" min="0" max="24" step="2" value="${state.compostKgM2}" data-r="compostKgM2" />
         </label>
 
@@ -151,7 +154,7 @@ if (host) {
       </div>
 
       <div class="npk-bars">
-        ${bar("Azote disponible (N)", r.totalN, r.c.n, r.pctN, 135)}
+        ${bar("Azote disponible (N)", r.totalN, r.c.n, r.pctN, state.crop === "haricot" ? 800 : 135)}
         ${bar("Phosphore (P₂O₅)", r.totalP, r.c.p, r.pctP, 165)}
         ${bar("Potassium (K₂O)", r.totalK, r.c.k, r.pctK, 150)}
       </div>
@@ -163,18 +166,21 @@ if (host) {
 
     host.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
+        interacted = true;
         state[inp.dataset.r] = Number(inp.value);
         render();
       });
     });
     host.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
+        interacted = true;
         state[sel.dataset.s] = sel.value;
         render();
       });
     });
     host.querySelectorAll("[data-b]").forEach((cb) => {
       cb.addEventListener("change", () => {
+        interacted = true;
         state[cb.dataset.b] = cb.checked;
         render();
       });

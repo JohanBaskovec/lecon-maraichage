@@ -6,8 +6,8 @@ Avant même d'y planter la première laitue, quatre choix de conception déciden
 
 1. **La bâche thermique diffusante (200 µm, garantie UV 4–5 saisons, durée réelle 8–10 ans)** : préférez un film **diffusant** (légèrement opalescent) plutôt que cristal pur : il casse les ombres portées, évite les brûlures directes sur les fruits et éclaire jusqu'aux feuilles basses.
 2. **L'orientation** :
-   - **Nord–Sud** (recommandé en France) : la lumière d'été baigne équitablement le côté Est le matin et le côté Ouest l'après-midi, évitant qu'un rang de tomates n'ombre toute la serre.
-   - **Est–Ouest** : intéressant uniquement pour les petits tunnels dédiés aux **cultures hivernales** aux latitudes nordiques (le soleil bas d'hiver entre par tout le grand côté Sud).
+   - **Nord–Sud** (recommandé en France) : la lumière d'été baigne équitablement le côté est le matin et le côté ouest l'après-midi, évitant qu'un rang de tomates n'ombre toute la serre.
+   - **Est–Ouest** : intéressant uniquement pour les petits tunnels dédiés aux **cultures hivernales** aux latitudes nordiques (le soleil bas d'hiver entre par tout le grand côté sud).
 3. **Les ouvrants latéraux à manivelle (enrouleurs)** : dès que le tunnel dépasse **8 à 10 mètres de long**, deux portes aux pignons ne suffisent plus à évacuer la chaleur estivale. Les côtés relevables sur 1,20 m créent un **effet cheminée latéral** doux qui évacue la chaleur et l'humidité sans coucher les plants !
 4. **L'ancrage anti-tempête** : enterrez toujours la bâche dans une tranchée périphérique de **35 à 40 cm** (ou fixez-la sur clips pro sur tube bas) et tendez-la **par une journée chaude (> 20 °C)** : posée par temps froid, elle flottera au vent dès le mois de mai et se déchirera par battement.
 
@@ -26,7 +26,7 @@ Pour gagner un véritable coussin antigel sans un watt d'électricité, combinez
 {{figure:chauffage-serre-voile-double.webp|Planche 1 — La double couverture passive sous serre froide par matinée givrée : de petits arceaux habillés d'un voile d'hivernage P17/P30 à l'intérieur du tunnel créent une seconde lame d'air immobile qui protège salades, épinards et radis sans aucun chauffage électrique.|Illustration aquarelle en coupe d'une serre froide hivernale avec tunnel bas de voile d'hivernage P17 protégeant des salades et épinards}}
 
 ### Vaincre l'humidité stagnante : le réflexe de 8 h 30
-Sous serre, l'ennemi n°1 n'est pas le froid, mais **la condensation (> 85 % d'humidité relative)** :
+Sous serre, l'ennemi n° 1 n'est pas le froid, mais **la condensation (> 85 % d'humidité relative)** :
 - En hiver et au printemps, les gouttes d'eau qui retombent du plafond froid sur des laitues déclenchent le **botrytis** (pourriture grise du collet).
 - En été, une atmosphère confinée et moite déclenche la **cladosporiose** (*Fulvia fulva* — taches jaune pâle dessus, duvet brun-olive dessous sur les feuilles de tomate).
 - **Les 3 règles d'hygrométrie pro** :
@@ -43,7 +43,7 @@ Dès que la température sous tunnel dépasse **35 °C** pendant plusieurs heure
 - Les fruits exposés au soleil direct subissent des **brûlures solaires** (taches blanches parcheminées) et des désordres calciques (**nécrose apicale / cul noir**).
 
 **Les 3 parades estivales efficaces :**
-1. **Ombrage par l'EXTÉRIEUR** : posez un filet d'ombrage 35–45 % *au-dessus* de la bâche (jamais à l'intérieur : une fois le rayonnement infrarouge passé dans la serre, la chaleur y reste piégée !) ou pulvérisez du **blanc horticole** (lait de craie / blanc de Meudon) en juin — il abaisse la température de **−5 à −7 °C** et disparaît naturellement avec les pluies d'automne.
+1. **Ombrage par l'EXTÉRIEUR** : posez un filet d'ombrage 35–45 % *au-dessus* de la bâche (jamais à l'intérieur : une fois le rayonnement solaire passé dans la serre, la chaleur y reste piégée !) ou pulvérisez du **blanc horticole** (lait de craie / blanc de Meudon) en juin — il abaisse la température de **−5 à −7 °C** et disparaît naturellement avec les pluies d'automne.
 2. **Ouverture intégrale 24 h/24** de fin mai à mi-septembre (pignons + côtés relevés nuit et jour dès que les nuits dépassent 13 °C).
 3. **Paillage clair (paille de blé) + brumisation ponctuelle des allées** à midi lors des pics > 38 °C pour faire baisser la température par évaporation (sans mouiller le feuillage !).
 
@@ -57,8 +57,8 @@ Regardez attentivement la surface d'un sol de serre après trois ou quatre saiso
 
 ### Les 4 gestes pour garder un sol de serre sain 20 ans
 1. **Le grand lessivage d'hiver** : entre deux cultures (décembre ou février), apportez **40 à 60 L/m² d'eau de pluie** en plusieurs passages lents (asperseurs suspendus) pour réhydrater le sous-sol en profondeur et entraîner l'excès de sels sous la zone racinaire.
-2. **Semer un engrais vert pompe-à-sels** (seigle, avoine ou moutarde) pendant 8–10 semaines en automne–hiver si la serre n'est pas occupée à 100 % : ses racines réorganisent les minéraux en matière organique vivante.
-3. **Dosez sobrement le compost sous tunnel** : la chaleur accélère la minéralisation par deux ! **1,5 à 2 cm de compost mûr par an** suffisent largement (au lieu de 3–4 cm), complétés par des paillis carbonés (foin, paille).
+2. **Semer un engrais vert pompe à sels** (seigle, avoine ou moutarde) pendant 8–10 semaines en automne–hiver si la serre n'est pas occupée à 100 % : ses racines réorganisent les minéraux en matière organique vivante.
+3. **Dosez sobrement le compost sous tunnel** : la chaleur double la vitesse de minéralisation ! **1,5 à 2 cm de compost mûr par an** suffisent largement (au lieu de 3–4 cm), complétés par des paillis carbonés (foin, paille).
 4. **Appliquez une vraie rotation sous serre** : n'enchaînez pas 5 ans de tomates sur la même planche ! Alternez **planche A (tomates)** → **planche B (concombres / melons / courgettes précoces)** → **planche C (poivrons / aubergines / haricots à rames précoces)** → puis une **culture hivernale de feuilles/racines** (épinards, mâche, radis, navets primeurs) partout entre octobre et avril !
 
 ## Atelier interactif : pilotage du microclimat d'une serre froide

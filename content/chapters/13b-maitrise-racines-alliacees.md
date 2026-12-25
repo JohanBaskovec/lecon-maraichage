@@ -4,7 +4,7 @@ Pourtant, presque tous ces échecs obéissent à des lois physiques et physiolog
 
 ## 1. Carotte et panais : vaincre les 21 jours critiques de la levée
 
-Une graine de carotte pèse à peine 1 milligramme, met **14 à 21 jours** à lever (et **18 à 28 jours** pour le panais !), et ne supporte pas plus de 5 mm de terre au-dessus d'elle. Or, en avril-mai, les 5 premiers millimètres du sol sèchent en **trois heures de vent d'Est** : si la radicule tout juste sortie se déshydrate une seule demi-journée, le semis entier est perdu.
+Une graine de carotte pèse à peine 1 milligramme, met **14 à 21 jours** à lever (et **18 à 28 jours** pour le panais !), et ne supporte pas plus de 5 mm de terre au-dessus d'elle. Or, en avril-mai, les 5 premiers millimètres du sol sèchent en **trois heures de vent d'est** : si la radicule tout juste sortie se déshydrate une seule demi-journée, le semis entier est perdu.
 
 ### Le protocole professionnel « 95 % de réussite » sur carotte & panais
 1. **Faux-semis obligatoire** 14 jours avant (scalpage à 2 cm au stade fil blanc — voir [chapitre 3.2](/cours/faux-semis)). Sans faux-semis, les adventices poussent trois fois plus vite que la carotte et vous passez deux heures à quatre pattes à trier les brins !
@@ -40,12 +40,12 @@ La formation du bulbe d'oignon (*bulbaison*) n'est pas déclenchée par l'âge d
 - **Conséquence pratique** : plus le plant possède de **feuilles bien développées avant le 21 juin** (chaque feuille correspond à une tunique interne du futur bulbe !), plus l'oignon sera gros ! Un oignon semé trop tard (fin avril) n'a que 3 feuilles en juin et forme une minuscule bille.
 - **Semis en mini-mottes (février-mars) vs bulbilles** : semer 4 à 5 graines d'oignon par mini-motte de 4 cm en février puis repiquer la touffe entière tous les 25 cm (technique dite *multi-semis* de Charles Dowding) donne des oignons plus sains, beaucoup moins chers et **zéro montée à graines** !
 
-### 2) La vernalisation (pourquoi certains bulbilles montent en fleur dès mai)
-L'oignon est une **bisannuelle** : si un jeune bulbille dépasse **18–20 mm de diamètre** et subit une période froide prolongée (2 à 10 °C au printemps), son bourgeon interne s'induit en fleur (*vernalisation*). Il émet une haute tige creuse dure au centre et ne se conserve plus du tout !
-- **Parade imparable** : lors de l'achat de bulbilles, **triez et rejetez les plus gros** (utilisez-les en oignons frais de printemps !) et ne plantez pour la garde que les **petits calibres fermes (10 à 16 mm)**, ou choisissez des bulbilles traités thermiquement (chauffés à l'étuve en bio) / le semis direct.
+### 2) La vernalisation (pourquoi certaines bulbilles montent en fleur dès mai)
+L'oignon est une **bisannuelle** : si une jeune bulbille dépasse **18–20 mm de diamètre** et subit une période froide prolongée (2 à 10 °C au printemps), son bourgeon interne s'induit en fleur (*vernalisation*). Il émet une haute tige creuse dure au centre et ne se conserve plus du tout !
+- **Parade imparable** : lors de l'achat de bulbilles, **triez et rejetez les plus grosses** (utilisez-les en oignons frais de printemps !) et ne plantez pour la garde que les **petits calibres fermes (10 à 16 mm)**, ou choisissez des bulbilles traitées thermiquement (chauffées à l'étuve en bio) / le semis direct.
 
 ### 3) L'ail : l'exigence inverse (besoin de froid !)
-À l'opposé du bulbille d'oignon, **l'ail a besoin de froid hivernal** (< 10 °C pendant 4 à 6 semaines) pour que le caïeu unique se divise en une tête de 8 à 12 gousses !
+À l'opposé de la bulbille d'oignon, **l'ail a besoin de froid hivernal** (< 10 °C pendant 4 à 6 semaines) pour que le caïeu unique se divise en une tête de 8 à 12 gousses !
 - **Ail blanc & violet** : plantation d'**octobre à décembre** (uniquement les plus gros caïeux extérieurs du bulbe, pointe affleurante sur petit ados drainant en terre argileuse).
 - **Ail rose** (plus tardif et longue conservation jusqu'au printemps suivant) : plantation de **février à début mars**.
 - **Zéro humidité stagnante, zéro compost frais** : l'azote frais et l'eau stagnante font pourrir les caïeux et exploser la rouille orangée.

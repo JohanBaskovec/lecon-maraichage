@@ -30,7 +30,7 @@ On trouve sur Internet des tableaux géants affirmant qu'un légume « aime » o
 | **Gîte et couvert des auxiliaires** | **Bourrache, souci, phacélie, fenouil** en bordure | Le pollen et le nectar attirent syrphes, chrysopes et abeilles solitaires ([Chapitre 7.1](/cours/auxiliaires-et-prevention)) — une bande fleurie de 30 cm au bout des planches vaut tous les sprays ! |
 
 À l'inverse, **deux associations sont réellement à éviter** :
-- **Tomate contre pomme de terre** : même famille (Solanacées) et même ravageur redoutable — le mildiou (*Phytophthora infestans*) passe de l'une à l'autre en une nuit humide.
+- **Tomate contre pomme de terre** : même famille (Solanacées) et même pathogène redoutable — le mildiou (*Phytophthora infestans*) passe de l'une à l'autre en une nuit humide.
 - **Alliacées (ail, oignon, échalote) collées aux Fabacées (haricots, pois)** : certaines substances soufrées émises par les bulbes freinent légèrement la croissance des légumineuses et leurs bactéries *Rhizobium*.
 
 {{figure:plan-potager-strates.webp|Planche 1 — Une planche maraîchère pensée par strates et associations : tomates tuteurées et haricots grimpants à l'arrière (nord), carottes et choux au centre, laitues, radis, œillets d'Inde et bourrache en bordure sud.|Illustration aquarelle en coupe d'une planche potagère étagée avec tomates, haricots, carottes, choux, laitues, radis, œillets d'Inde et bourrache}}
@@ -77,7 +77,7 @@ Pourquoi ? Parce qu'une fraise rotative découpe chaque **rhizome** de chiendent
 ### Et les limaces & campagnols au printemps ?
 
 - **Limaces** : elles sont indispensables comme décomposeurs, mais redoutables sur jeunes semis en avril-mai. Plutôt que de tout nettoyer à nu, **repiquez des plants déjà vigoureux** (4–5 feuilles en godets, [Chapitre 4.2](/cours/semis-en-godets)), **dégagez le paillis de 5 cm autour des jeunes collets**, arrosez le matin (et jamais le soir), et accueillez leurs prédateurs naturels (**carabes dorés, staphylins, hérissons, orvets**) grâce à des bordures vivantes. En cas de forte pression sur des plants précieux, quelques granulés de **phosphate ferrique** (utilisable en bio) ou un ramassage à la lampe frontale après la pluie suffisent.
-- **Campagnols terrestres** : dans un potager de campagne, ils raffolent des racines d'artichauts, carottes et pommes de terre. Les **nichoirs à rapaces** (perchoirs en T de 2 m pour buses et faucons), les chats, et les **paniers en grillage fin** autour des jeunes arbres ou planches sensibles restent les solutions manuelles les plus fiables.
+- **Campagnols terrestres** : dans un potager de campagne, ils raffolent des racines d'artichauts, carottes et pommes de terre. Les **perchoirs à rapaces** (poteaux en T de 2 m pour buses et faucons), les chats et les **paniers en grillage fin** autour des jeunes arbres ou planches sensibles restent les solutions manuelles les plus fiables.
 
 :::retenir L'essentiel pour dessiner et tenir son potager
 - Placez les **plantes hautes au Nord** et les **basses + fleurs auxiliaires au Sud** pour éviter tout auto-ombrage.

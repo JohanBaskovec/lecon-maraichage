@@ -496,11 +496,11 @@ if (host) {
           id: "stopper-eau",
           label: "Arrêter d'arroser pendant 10 jours pour assécher la tache",
           ok: false,
-          hint: "Stopper l'eau aggrave immédiatement le problème : c'est justement l'à-coup sec/humide qui prive l'extrémité du fruit en Ca²⁺ !",
+          hint: "Stopper l'eau aggrave immédiatement le problème : c'est justement l'à-coup sec/humide qui prive l'extrémité du fruit de Ca²⁺ !",
         },
       ],
       explanation:
-        "Le calcium (Ca²⁺) est presque toujours présent en quantité suffisante dans le sol ! Mais il ne voyage que dans la sève brute (xylème), porté par la transpiration. Un alternance sec / gros arrosage coupe son arrivée jusqu'au bout du fruit : arrosage régulier + paillage épais règlent définitivement le « cul noir » sur les grappes suivantes.",
+        "Le calcium (Ca²⁺) est presque toujours présent en quantité suffisante dans le sol ! Mais il ne voyage que dans la sève brute (xylème), porté par la transpiration. Une alternance sec / gros arrosage coupe son arrivée jusqu'au bout du fruit : arrosage régulier + paillage épais règlent définitivement le « cul noir » sur les grappes suivantes.",
     },
   ];
 
@@ -616,7 +616,7 @@ if (host) {
                 class="clin-dot-btn ${isCurrent ? "is-current" : ""} ${isSolved ? "is-solved" : ""}"
                 data-clin-goto="${idx}"
               >
-                ${isSolved ? "✓" : `${idx + 1}.`} ${escapeHtml(item.shortLabel)}
+                ${isSolved ? "✓ " : ""}${escapeHtml(item.shortLabel)}
               </button>
             `;
           }).join("")}

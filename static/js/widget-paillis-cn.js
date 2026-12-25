@@ -379,7 +379,7 @@ if (host) {
         }
         ${
           solvedCount === SCENARIOS.length
-            ? `<span class="lab-badge is-done">✓ Tous les 5 scénarios maîtrisés !</span>`
+            ? `<span class="lab-badge is-done">✓ Les 5 scénarios maîtrisés !</span>`
             : ""
         }
       </div>

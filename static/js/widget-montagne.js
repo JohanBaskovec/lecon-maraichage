@@ -115,7 +115,7 @@ mountCaseQuizWidget({
   minPassScore: 4,
   cases: CASES,
   passMessage: (score, total) =>
-    `${score}/${total} : vous maîtrisez l'adret, l'inversion thermique, la couche chaude et les variétés d'altitude !`,
+    `${score}/${total} : vous maîtrisez l'adret, l'inversion thermique, le paillage tardif, la double protection P30 et les variétés d'altitude !`,
   failMessage: (score, total, min) =>
     `${score}/${total} — visez ${min}/${total} en révisant l'inversion thermique en fond de vallon, le moment du paillage et la double protection P30.`,
 });

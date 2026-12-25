@@ -61,7 +61,7 @@ Essayez l'atelier interactif ci-dessous pour apprendre à interpréter n'importe
 Dès que votre bocal révèle une texture marquée, adaptez vos gestes dès la première saison :
 
 - **Si votre sol est très argileux (lourd, collant)** : aérer à la **grelinette** (grande fourche à deux manches qui soulève et fissure la terre sans la retourner, présentée au [chapitre 2.1](/cours/les-six-outils-manuels)) à l'**automne avant les gelées** afin que le gel fragmente naturellement les mottes durant l'hiver ; former des **planches légèrement surélevées** (10 à 15 cm) pour faciliter le drainage ; **ne jamais poser un pied ni un outil sur terre mouillée** ; recouvrir vos sillons de semis fins (carottes, laitues) d'un léger voile de **compost tamisé** (un compost bien mûr passé à travers une grille fine pour retirer bâtons et cailloux, afin que la croûte ne durcisse pas sur les jeunes pousses).
-- **Si votre sol est très sableux (léger, filtrant)** : **fractionner les apports de compost** en plusieurs petites doses dans l'année (car la matière organique s'y minéralise vite) ; faire d'un **paillage épais et permanent** votre priorité absolue ; arroser **plus fréquemment par quantités plus modestes** pour ne pas lessiver l'eau sous les racines.
+- **Si votre sol est très sableux (léger, filtrant)** : **fractionner les apports de compost** en plusieurs petites doses dans l'année (car la matière organique s'y minéralise vite) ; faire d'un **paillage épais et permanent** votre priorité absolue ; arroser **plus fréquemment par quantités plus modestes** pour ne pas laisser l'eau percoler (et lessiver les nutriments) sous les racines.
 
 ## Les minéraux de la Terre et le « garde-manger » du sol
 
@@ -71,7 +71,7 @@ D'où viennent les éléments minéraux qui nourrissent nos légumes ? De la len
 
 Mais un sable pur, fait presque uniquement de grains de quartz (de la **silice**, un minéral dur et chimiquement inerte, le même qui sert à fabriquer le verre), laisse filer l'eau et les nutriments dès la première averse. Pour que les nutriments restent à portée des racines au lieu d'être entraînés en profondeur, le sol a inventé une merveille de chimie naturelle : le **complexe argilo-humique (CAH)** *(pour un rappel très visuel sur les atomes et charges électriques, voir [Bases de physique-chimie](/bases-sciences))*.
 
-Dans l'eau du sol, les nutriments minéraux sont dissous sous forme d'**ions** : ce sont des atomes qui portent une minuscule **charge électrique** positive (`+`) ou négative (`−`), exactement comme les deux pôles d'un aimant (deux charges opposées s'attirent ; deux charges identiques se repoussent) :
+Dans l'eau du sol, les nutriments minéraux sont dissous sous forme d'**ions** : ce sont des atomes (ou groupes d'atomes) qui portent une minuscule **charge électrique** positive (`+`) ou négative (`−`), exactement comme les deux pôles d'un aimant (deux charges opposées s'attirent ; deux charges identiques se repoussent) :
 
 - On appelle **cation** un ion chargé **positivement (`+`)** : c'est le cas du **calcium (`Ca²⁺`)**, du **potassium (`K⁺`)**, du **magnésium (`Mg²⁺`)** et de l'**ammonium (`NH₄⁺`)**.
 - On appelle **anion** un ion chargé **négativement (`−`)** : c'est le cas des **nitrates (`NO₃⁻`)** et des **phosphates**.

@@ -85,7 +85,7 @@ const CASES = [
     id: "gre-5",
     title: "Débuter le greffage des melons/concombres sur courge avec un taux maximal de succès",
     scene:
-      "Vous voulez greffer 6 concombres sur courge figuier sans enceinte climatique sophistiquée.",
+      "Vous voulez greffer 6 concombres sur courge à feuilles de figuier (courge de Siam) sans enceinte climatique sophistiquée.",
     options: [
       {
         label: "Utiliser le greffage par approche en languette : les deux plantes gardent leurs propres racines côte à côte pendant les 7 jours de soudure avant sevrage",

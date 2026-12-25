@@ -6,7 +6,7 @@ Vous semez un sachet de laitues flambant neuf le 15 juillet, vous arrosez tous l
 
 - Au-dessus de **24–25 °C** dans le sol (fréquent dès fin juin en plein soleil), les graines de laitue entrent en **dormance thermique** afin d'éviter de germer en pleine sécheresse estivale.
 - **Les 3 parades de maraîcher pour lever à 100 % en juillet–août** :
-  1. **Semis en mini-mottes ou godets à l'ombre fraîche** (garage frais, cave lumineuse ou côté Nord de la maison à **16–20 °C**) pendant les 72 premières heures : dès que la radicule pointe (stade « point blanc »), la dormance est levée et le plant supporte très bien la chaleur au soleil tamisé !
+  1. **Semis en mini-mottes ou godets à l'ombre fraîche** (garage frais, cave lumineuse ou côté nord de la maison à **16–20 °C**) pendant les 72 premières heures : dès que la radicule pointe (stade « point blanc »), la dormance est levée et le plant supporte très bien la chaleur au soleil tamisé !
   2. **Astuce du « coup de froid » (*priming*)** : en pleine canicule, placez les graines sur un essuie-tout humide **24 heures dans le bac à légumes du réfrigérateur (5–6 °C)** juste avant le semis du soir — la germination démarre en 48 heures !
   3. **Choix variétal impératif** : abandonnez les laitues de printemps (*Appia*, *Reine de Mai*) dès mai et basculez sur des **batavias et romaines d'été** (*Reine des Glaces*, *Blonde de Paris*, *Grenobloise*, *Sucrine*, *Feuille de chêne blonde*) associées à un **voile d'ombrage 30–50 %** en juillet–août.
 
@@ -47,7 +47,7 @@ Arrachez une racine d'un pied de haricot ou de fève au moment de la floraison e
 - **Intérieur blanc terne, gris ou vert** : nodosités inactives ou sénescentes (souvent à cause d'un **excès d'azote/compost frais** sur la planche : si le sol est déjà gavé de nitrates, la plante refuse de « payer » les bactéries en sucres !).
 
 ### Les 4 règles de conduite pro des haricots et pois
-1. **Zéro compost sur la planche de Fabacées** (Année 4 de rotation) : force la plante à activer ses nodosités et évite un feuillage mou attiré par les pucerons.
+1. **Zéro compost sur la planche de Fabacées** (Année 4 de rotation) : force la plante à activer ses nodosités et évite un feuillage mou qui attire les pucerons.
 2. **Température de sol stricte pour le haricot** : **≥ 15 °C** dans le sol (20 °C idéal). En sol froid et humide (10–12 °C), les graines pourrissent ou se font dévorer par la **mouche des semis** (*Delia platura*) avant même de sortir ! Privilégiez **2 à 3 séries décalées** (mi-mai, mi-juin, mi-juillet) de 2 m de rang plutôt qu'un semis géant impossible à cueillir d'un coup.
 3. **Haricots à rames vs nains** : sur la même surface au sol, un haricot à rames palissé sur tipi ou filet à 2 m de haut produit **2 à 3 fois plus longtemps et deux fois plus de kilos au m²** que le nain, et se cueille debout sans mal de dos ! En revanche, le nain produit plus tôt (55 j vs 70 j) : combinez **1 série de nains en mai + 1 rang à rames en juin** pour une abondance continue jusqu'en octobre !
 4. **Règle de fin de cycle** : coupez toujours les tiges au ras du sol en laissant les racines en terre — et semez ensuite des cultures gourmandes (choux d'automne, épinards, ou tomates au printemps suivant) qui capteront l'azote libéré !

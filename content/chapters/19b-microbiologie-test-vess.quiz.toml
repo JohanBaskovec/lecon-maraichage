@@ -4,7 +4,7 @@ intro = "Cinq questions pour évaluer votre sol à la bêche, comprendre le rati
 [[questions]]
 id = "ves-q1"
 kind = "choice"
-image = "schema-test-vess-microbio.webp"
+image = "microbiologie-sol-vess.webp"
 prompt = "Lors d'un test bêche VESS, vous extrayez un bloc grisâtre compact (score Sq5) sentant la vase, avec des racines qui s'aplatissent à l'horizontale dès 8 cm de profondeur. Quel est le problème majeur ?"
 options = [
   "Une carence sévère en azote nitrique empêchant les racines secondaires de s'allonger en profondeur.",

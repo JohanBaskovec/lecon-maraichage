@@ -623,7 +623,7 @@ pub async fn crops(State(state): State<AppState>, jar: CookieJar) -> Response {
     let canonical_url = abs_url(&state.config.site_origin, "/legumes");
     render_template(CropsTemplate {
         page_title: "Répertoire des légumes — L'Atelier du Sol Vivant",
-        meta_description: "Trente-deux fiches culturales illustrées du semis à la conservation, filtrables par mois, famille botanique, difficulté et zone climatique.",
+        meta_description: "Quarante-huit fiches culturales illustrées du semis à la conservation, filtrables par mois, famille botanique, difficulté et zone climatique.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -660,7 +660,7 @@ pub async fn sheets(State(state): State<AppState>, jar: CookieJar) -> Response {
     let canonical_url = abs_url(&state.config.site_origin, "/fiches");
     render_template(SheetsTemplate {
         page_title: "Fiches mémo imprimables — L'Atelier du Sol Vivant",
-        meta_description: "Six antisèches imprimables de maraîchage bio : 7 familles, semis, paillis, calendrier par zone climatique, diagnostic maladies/auxiliaires, repiquage et conservation.",
+        meta_description: "Douze antisèches imprimables de maraîchage bio : 7 familles, semis des 48 cultures, paillis, calendrier climatique, diagnostic, bio-indicatrices, VESS, greffage, PNPP, NPK et pH 4,6.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -973,7 +973,7 @@ fn atelier_theme_for_module(module_number: usize) -> (&'static str, &'static str
         1 | 3 | 12 | 19 => ("sol", "Sol, Compost & Chimie"),
         4 | 9 | 15 | 18 => ("semis", "Semis, Plants & Greffage"),
         6 | 10 | 14 | 17 => ("eau", "Eau, Climat & Abris"),
-        2 | 5 | 7 | 8 => ("plan", "Outils, Plan & Santé"),
+        2 | 5 | 7 | 8 | 13 => ("plan", "Outils, Plan & Santé"),
         21 => ("animaux", "Animaux & Produits"),
         _ => ("pro", "Micro-ferme & Conserves"),
     }

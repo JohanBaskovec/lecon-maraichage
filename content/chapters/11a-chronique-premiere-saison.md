@@ -18,8 +18,8 @@ Pour suivre exactement la rotation sur 4 ans du [chapitre 5.1](/cours/grandes-fa
 ## 2. Printemps (mars–mai) : l'impatience et les trois ratés classiques
 
 - **Mars** : premier passage de grelinette sur sol ressuyé, semis des pois, radis, épinards et premières laitues. *Raté classique n° 1 :* une nuit douce et humide d'avril, les limaces dévorent la moitié des jeunes laitues fraîchement sorties. **Correction :** au lieu de tout abandonner, on dégage le paillis de 5 cm autour des tiges, on repique des **mottes de laitues déjà fortes (4–5 feuilles)** et on arrose uniquement le matin.
-- **Avril** : faux-semis sur la planche 3, puis semis de carottes. *Raté classique n° 2 :* quatre jours de vent d'Est dessèchent la croûte de surface et les carottes ne lèvent presque pas. **Correction :** on pose une toile de jute humide (ou une planche de bois) sur le sillon jusqu'aux premiers germes, en brumisant légèrement tous les deux jours.
-- **Mi-mai (après les dernières gelées)** : grand week-end de plantation des tomates (tige enterrée jusqu'aux premières vraies feuilles), du basilic et de la courgette, suivis du semis de haricots nains en terre à 16 °C. *Raté classique n° 3 :* vouloir planter trop serré « parce que les plants sont petits en mai ». En juillet, des tomates espacées de 35 cm s'étouffent et attrapent le mildiou : tenez bon sur **60 cm d'écart** !
+- **Avril** : faux-semis sur la planche 3, puis semis de carottes. *Raté classique n° 2 :* quatre jours de vent d'est dessèchent la croûte de surface et les carottes ne lèvent presque pas. **Correction :** on pose une toile de jute humide (ou une planche de bois) sur le sillon jusqu'aux premiers germes, en brumisant légèrement tous les deux jours.
+- **Mi-mai (après les dernières gelées)** : grand week-end de plantation des tomates (tige enterrée jusqu'aux premières vraies feuilles), du basilic et de la courgette, suivie du semis de haricots nains en terre à 16 °C. *Raté classique n° 3 :* vouloir planter trop serré « parce que les plants sont petits en mai ». En juillet, des tomates espacées de 35 cm s'étouffent et attrapent le mildiou : tenez bon sur **60 cm d'écart** !
 
 ## 3. Été (juin–août) : abondance, rythme et gestion des vacances
 
@@ -45,8 +45,8 @@ Un semis en cours de germination demande une surface humide chaque jour. Planifi
 
 Beaucoup de jardiniers « ferment » le potager fin septembre — c'est pourtant là que se gagne la moitié de la réussite de l'année suivante !
 - **Septembre** : on sème **mâche et épinards d'hiver** sur la planche 4 (sol simplement ratissé, ferme), et un **engrais vert gélif** (moutarde ou phacélie) sur la planche 2 libérée par les haricots.
-- **Octobre–Novembre** : fin des tomates. On coupe les tiges au ras du sol (pour laisser les racines saines nourrir la vie du sol, sauf attaque sévère de mildiou où l'on évacue les tiges au compost chaud), on étale **3 cm de compost mûr** puis **10 cm de feuilles mortes** sur les planches vides.
-- **Décembre–Février** : on récolte poireaux, carottes sous paillis, mâche et épinards sous voile P17 ; au chaud à la maison, on relit son [carnet de bord](/carnet) pour noter les 3 choses qui ont le mieux marché et faire tourner les 4 planches d'un cran au printemps !
+- **Octobre–novembre** : fin des tomates. On coupe les tiges au ras du sol (pour laisser les racines saines nourrir la vie du sol, sauf attaque sévère de mildiou où l'on évacue les tiges au compost chaud), on étale **3 cm de compost mûr** puis **10 cm de feuilles mortes** sur les planches vides.
+- **Décembre–février** : on récolte poireaux, carottes sous paillis, mâche et épinards sous voile P17 ; au chaud à la maison, on relit son [carnet de bord](/carnet) pour noter les 3 choses qui ont le mieux marché et faire tourner les 4 planches d'un cran au printemps !
 
 ## Atelier pratique : 6 imprévus réels d'une première saison
 

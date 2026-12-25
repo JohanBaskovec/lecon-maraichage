@@ -39,6 +39,10 @@ function mountMottesLab() {
       mixMsg = "Trop pauvre en compost mûr : les jeunes plants manqueront vite d'azote et de vie microbienne.";
     } else if (normCompost > 40) {
       mixMsg = "Trop de compost (> 40 %) : excès de sels minéraux pouvant brûler les racines tendres des semis fins.";
+    } else if (normFiber < 45) {
+      mixMsg = "Pas assez de fibres (< 45 %) : la motte manque d'aération et risque de se compacter.";
+    } else if (normFiber > 70) {
+      mixMsg = "Trop de fibres (> 70 %) : le substrat sèche trop vite et manque de réserve nutritive ou de cohésion.";
     } else {
       mixMsg = "Équilibre sans tourbe optimal (≈ 60 % fibre / 30 % compost tamisé / 10 % terre fine) : aéré, nutritif et cohésif !";
     }

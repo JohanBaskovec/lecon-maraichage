@@ -15,7 +15,7 @@ Or, toutes les plantes n'aiment pas le même équilibre **F:B** (masse de Champi
 | **Tomates, courges, haricots, carottes, poireaux, laitues** *(cœur du potager)* | **Équilibre 1:1** (F:B ≈ **0,7 à 1,2**) | Mix équilibré nitrates + ammonium (NH₄⁺) | **Non-retournement du sol** (la charrue broie les filaments fongiques !), compost mûr de feuilles/broyat + paillis de foin ou paille. |
 | **Fraisiers, framboisiers, cassis, asperges, arbres fruitiers** *(vivaces & lisière)* | **Dominance fongique** (F:B ≈ **2 à 10**) | Ammonium (NH₄⁺) libéré lentement | **BRF** (bois raméal fragmenté), copeaux de feuillus, feuilles mortes d'automne, zéro travail mécanique ! |
 
-> **Le grand secret pratique** : un sol passé au motoculteur chaque année retombe automatiquement en **hyper-dominance bactérienne** (car les lames pulvérisent le réseau mycélien !), ce qui favorise… les **adventices pionnières annuelles** (chénopode, amarante, chiendent) ! Le simple fait d'arrêter de retourner la terre et de pailler avec des matériaux un peu carbonés ramène naturellement votre potager vers le précieux équilibre **1:1**.
+> **Le grand secret pratique** : un sol passé au motoculteur chaque année retombe automatiquement en **hyper-dominance bactérienne** (car les lames pulvérisent le réseau mycélien !), ce qui favorise… les **adventices pionnières annuelles** (chénopode, amarante, morelle noire, séneçon) ! Le simple fait d'arrêter de retourner la terre et de pailler avec des matériaux un peu carbonés ramène naturellement votre potager vers le précieux équilibre **1:1**.
 
 {{schema:test-vess-microbio}}
 
@@ -36,7 +36,7 @@ Mis au point par des agronomes écossais (Ball *et al.*) et utilisé aujourd'hui
 - **Sq2 — Intact (Très bon)** : mélange de grumeaux poreux et de petites mottes friables de 1 à 4 cm qui cèdent facilement entre deux doigts. **Action** : entretien courant, zéro travail profond.
 - **Sq3 — Ferme (Moyen, à surveiller)** : mottes anguleuses de 3 à 8 cm demandant une pression franche des doigts pour casser, racines passant surtout dans les fissures entre mottes. **Action** : un passage doux de **grelinette** sur sol ressuyé + couvert végétal pivotant (radis fourrager, féverole) + compost.
 - **Sq4 — Compact (Problématique)** : gros blocs durs > 10 cm à faces lisses, très peu de pores visibles, racines aplaties et déviées à l'horizontale. **Action** : arrêt strict de tout piétinement/motoculteur, décompactage progressif à la grelinette + engrais vert racinaire puissant + 4 cm de compost mûr.
-- **Sq5 — Très compact / Asphyxié (Urgence)** : bloc massif grisâtre presque impossible à briser, odeur de vase/soufre, taches rouille (fer réduit par manque d'O₂), aucune racine en profondeur. **Action** : drainage indispensable (planches surélevées), couvert pionnier puis culture de surface en lasagne/compost pendant 1 à 2 ans le temps que les vers percent la semelle !
+- **Sq5 — Très compact / Asphyxié (Urgence)** : bloc massif gris-bleuté (fer réduit Fe²⁺ par manque d'O₂) presque impossible à briser, odeur de vase/soufre, taches rouille (fer réoxydé Fe³⁺ dans les fissures), aucune racine en profondeur. **Action** : drainage indispensable (planches surélevées), couvert pionnier puis culture de surface en lasagne/compost pendant 1 à 2 ans le temps que les vers percent la semelle !
 
 {{figure:microbiologie-sol-vess.webp|Planche 1 — Les outils gratuits du diagnostic vivant du sol : bloc extrait à la bêche montrant grumeaux riches, vers de terre et filaments blancs de mycélium, en contraste avec une motte compactée grise, loupe de terrain et carré de coton à demi digéré (test du slip).|Illustration aquarelle du test bêche VESS, du mycélium fongique et du test du coton enterré}}
 
@@ -57,6 +57,7 @@ Inventé par des chercheurs en agroécologie pour rendre visible l'activité inv
 Enfoncez de 5 cm dans le sol une boîte de conserve ouverte des deux côtés (diamètre ≈ 10 cm, section ≈ 78 cm²). Versez doucement **200 mL d'eau** (ce qui correspond à un gros orage de **25 mm** !) en protégeant la terre d'un petit morceau de feuille pour ne pas la battre, et chronométrez le temps de disparition complète de l'eau :
 - **< 2 minutes** : porosité de rêve (votre sol absorbe les plus violents orages sans jamais ruisseler !).
 - **2 à 10 minutes** : correct, à améliorer par du paillage permanent.
+- **10 à 20 minutes** : infiltration lente — sol en cours de tassement à décompacter en douceur à la grelinette et pailler.
 - **> 20 minutes** (ou eau qui stagne) : **croûte de battance ou semelle compactée** — faites immédiatement un test VESS pour identifier la couche bloquée !
 
 ## 4. Le test de stabilité structurale dans un verre d'eau (effet glomaline !)

@@ -6,7 +6,7 @@ Le greffage n'est pas réservé aux arbres fruitiers ! En maraîchage bio intens
 
 On ne peut greffer ensemble que deux espèces botaniquement très proches :
 - **Solanacées** : **tomate** ou **aubergine** greffée sur porte-greffe de tomate hybride vigoureux (*Maxifort*, *Arnold*, *Beaufort*, *Emperador* — ou *Solanum torvum* / *Solanum habrochaites* pour l'aubergine et les amateurs en variétés reproductibles). Attention : on **ne greffe pas** le poivron sur la tomate (incompatibilité rapide) — le poivron se greffe uniquement sur un autre *Capsicum* vigoureux !
-- **Cucurbitacées** : **melon**, **pastèque** ou **concombre** greffé sur **courge hybride *Cucurbita maxima × moschata*** (type *Shintoza* ou *Cobalt*) ou sur **courge figuier** (*Cucurbita ficifolia*, excellente résistance au froid du sol pour le concombre !).
+- **Cucurbitacées** : **melon**, **pastèque** ou **concombre** greffé sur **courge hybride *Cucurbita maxima × moschata*** (type *Shintoza* ou *Cobalt*) ou sur **courge de Siam** (ou **courge à feuilles de figuier**, *Cucurbita ficifolia*, excellente résistance au froid du sol pour le concombre !).
 
 ## 2. Le calendrier millimétré : obtenir le MÊME diamètre de tige !
 
@@ -45,7 +45,7 @@ La réussite du greffage ne se joue pas tant au couteau que dans **la gestion mi
 | **Jours 1 & 2 (confinement total)** | **95–98 %** (buée sur les parois, jamais d'eau ruisselant sur la coupe !) | **Obscurité ou très forte pénombre** (drap sombre par-dessus) | **23–25 °C** | Fermer les stomates pour **stopper à 100 % la transpiration** du greffon sans racines, pendant que les cellules commencent la soudure. |
 | **Jours 3 & 4 (démarrage du cal)** | **90–95 %** | **Lumière douce très diffuse** (voile d'ombrage épais, zéro rayon direct !) | **22–24 °C** | Relancer une micro-photosynthèse qui fournit les sucres nécessaires à la reconnexion des vaisseaux (xylème/phloème). |
 | **Jours 5 & 6 (acclimatation progressive)** | **80 → 65 %** (entrouvrir le couvercle 1 cm puis 5 cm) | Lumière indirecte claire (matin/soir) | **20–22 °C** | Réveiller doucement les stomates : si une feuille baisse la tête, vaporiser la paroi et refermer 4 heures ! |
-| **Jour 7 à 10 (retour en pépinière)** | Ambiante (55–65 %) | Lumière normale (hors plein soleil midi les 2 premiers jours) | **18–20 °C** | La soudure est complète ! La pince silicone tombe toute seule en s'ouvrant quand la tige grossit (sinon retirez-la doucement à J+14). |
+| **Jours 7 à 10 (retour en pépinière)** | Ambiante (55–65 %) | Lumière normale (hors plein soleil midi les 2 premiers jours) | **18–20 °C** | La soudure est complète ! La pince silicone tombe toute seule en s'ouvrant quand la tige grossit (sinon retirez-la doucement à J+14). |
 
 ## 5. Les 2 erreurs fatales après la réussite du greffage
 

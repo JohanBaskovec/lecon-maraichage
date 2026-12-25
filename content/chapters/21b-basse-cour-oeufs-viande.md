@@ -39,7 +39,7 @@ Contrairement aux poules, le **canard coureur indien** (*Anas platyrhynchos*) po
 | --- | --- | --- |
 | **Poules pondeuses** | Œufs quotidiens, recyclage déchets, nettoyage planches en tracteur mobile | Détruisent le potager si libres ; coût grain bio (40–60 €/poule/an) ; soins **365 j/an** (vacances = relais obligatoire) ; rats attirés par les mangeoires ouvertes |
 | **Canards coureurs** | Régulent massivement limaces sans gratter les paillis | Eau propre quotidienne obligatoire ; boue autour du bassin ; mangent jeunes semis tendres ; ponte plus saisonnière |
-| **Lapins** | 100 % herbivores (foin/fanes), silencieux, fumier froid direct | Maladies virales rapides (VHD/myxomatose) ; sensible à la chaleur (> 28 °C) ; abattage familial émotionnellement exigeant |
+| **Lapins** | 100 % herbivores (foin/fanes), silencieux, fumier froid direct | Maladies virales rapides (VHD/myxomatose) ; sensibles à la chaleur (> 28 °C) ; abattage familial émotionnellement exigeant |
 | **Poulets / oies viande** | Viande locale traçable et élevée en plein air | Rentabilité faible en tout petit nombre ; réglementation stricte sur l'abattage (voir [Ch. 21.6](/cours/reglementation-elevage-sanitaire)) |
 :::
 

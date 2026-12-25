@@ -153,8 +153,8 @@ function mountBocalWidget() {
 
     <div class="bocal-presets" role="group" aria-label="Exemples de sols types">
       ${PRESETS.map(
-        (p, i) =>
-          `<button type="button" class="preset-btn ${i === 0 ? "is-active" : ""}" aria-pressed="${i === 0 ? "true" : "false"}" data-preset="${p.id}">${p.label}</button>`
+        (p) =>
+          `<button type="button" class="preset-btn ${p.id === initPreset.id ? "is-active" : ""}" aria-pressed="${p.id === initPreset.id ? "true" : "false"}" data-preset="${p.id}">${p.label}</button>`
       ).join("")}
     </div>
 

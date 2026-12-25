@@ -4,7 +4,7 @@ intro = "Cinq questions pour distinguer les leviers scientifiquement prouvés de
 [[questions]]
 id = "bio-q1"
 kind = "choice"
-image = "schema-pnpp-biocontrole.webp"
+image = "biocontrole-pnpp-jardin.webp"
 prompt = "Pourquoi faut-il préparer la prêle des champs en décoction (bouillie 20–30 minutes après trempage) plutôt qu'en simple infusion tiède ?"
 options = [
   "Pour concentrer ses tanins fongicides et détruire par contact les spores de mildiou déjà installées.",

@@ -3,7 +3,7 @@ import { mountCaseQuizWidget } from "./widget-common.js";
 const CASES = [
   {
     id: "myt-1",
-    title: "« Il ne faut jamais semer ses carottes un jour feuilles du calendrier lunaire ! »",
+    title: "« Il ne faut jamais semer ses carottes un jour fleur du calendrier lunaire ! »",
     scene:
       "Votre terre est enfin ressuyée, douce (16 °C), et une petite pluie fine est annoncée demain… mais le calendrier lunaire indique un « jour fleur ».",
     options: [

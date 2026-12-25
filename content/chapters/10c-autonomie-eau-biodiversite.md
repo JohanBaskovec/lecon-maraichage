@@ -16,7 +16,7 @@ Chaque millimètre de pluie tombé correspond à **1 litre par mètre carré** d
 
 Exemple concret : un simple cabanon ou garage de **30 m²** sous un climat recevant **600 mm/an** (et environ 120 mm sur les trois mois d'été) capte **15 300 L par an**, dont environ **3 060 L** sur les seuls mois d'été !
 
-Or, quatre planches permanentes de 4 m × 0,8 m (**12,8 m² cultivés**) bien paillées consomment environ **12 L/m²/semaine** au cœur de l'été (voir le [chapitre 6.1](/cours/pailler-et-arroser)), soit **~155 L par semaine**. Une seule cuve opaque de **1 000 L** offre donc déjà **plus de six semaines d'autonomie complète sans la moindre goutte de pluie** !
+Or, quatre planches permanentes de 4 m × 0,8 m (**12,8 m² cultivés**) bien paillées consomment environ **12 à 15 L/m²/semaine** au cœur de l'été (voir les [chapitres 6.1](/cours/pailler-et-arroser) et [6.2](/cours/tuteurage-taille-irrigation)), soit **~155 à 190 L par semaine**. Une seule cuve opaque de **1 000 L** offre donc déjà **5 à 6 semaines d'autonomie complète sans la moindre goutte de pluie** !
 
 ### Quatre règles techniques pour une cuve durable
 
@@ -26,7 +26,7 @@ Or, quatre planches permanentes de 4 m × 0,8 m (**12,8 m² cultivés**) bien pa
 4. **Vidange ou mise hors gel en hiver** : l'eau qui gèle dans un robinet ou une cuve pleine fend le plastique et les vannes.
 
 :::retenir La meilleure cuve du jardin reste votre sol vivant
-Avant même d'acheter une seconde cuve de 1 000 L, n'oubliez pas que **chaque point de matière organique supplémentaire dans les 20 premiers centimètres de terre stocke jusqu'à 20 à 30 L d'eau utile par m²** ! Sol humifère + paillis 10 cm + cuve de toiture forment un trio imbattable.
+Avant même d'acheter une seconde cuve de 1 000 L, n'oubliez pas que **chaque point de matière organique supplémentaire dans les 20 à 30 premiers centimètres de terre augmente la réserve utile de plusieurs litres par m² (environ 4 à 10 L/m², soit 40 à 100 m³/ha !)** ! Sol humifère + paillis 10 cm + cuve de toiture forment un trio imbattable.
 :::
 
 ## 2. Biodiversité fonctionnelle : construire le « gîte et le couvert »

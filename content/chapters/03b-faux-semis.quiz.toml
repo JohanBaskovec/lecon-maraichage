@@ -4,7 +4,6 @@ intro = "Vérifiez que vous comprenez le fonctionnement de la banque de graines 
 [[questions]]
 kind = "choice"
 id = "faux-q1"
-image = "banque-graines-sol-coupe.webp"
 prompt = "Dans quelle couche du sol se trouvent les graines d'adventices qui germent activement sur une planche préparée ?"
 options = [
   "Entre 10 et 25 cm de profondeur, près de l'humidité permanente",

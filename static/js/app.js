@@ -553,7 +553,7 @@ function initFieldMission() {
         }
         if (feedback) {
           feedback.innerHTML =
-            'Consigné dans votre <a href="/carnet#dash-log-heading">Journal de terrain</a> ✓';
+            'Consigné dans votre <a href="/carnet#dash-journal-heading">Journal de terrain</a> ✓';
         }
       } catch (err) {
         if (feedback) feedback.textContent = err.message || "Impossible de consigner.";
@@ -1152,12 +1152,17 @@ function initAuthForms() {
       if (box && val && body.recovery_code) {
         val.textContent = body.recovery_code;
         box.hidden = false;
-        copyBtn?.addEventListener("click", () => {
-          navigator.clipboard?.writeText(body.recovery_code).then(() => {
-            copyBtn.textContent = "✓ Code copié";
-          }).catch(() => {});
-        });
-        printBtn?.addEventListener("click", () => window.print());
+        if (copyBtn) {
+          copyBtn.textContent = "Copier le code";
+          copyBtn.onclick = () => {
+            navigator.clipboard?.writeText(body.recovery_code).then(() => {
+              copyBtn.textContent = "✓ Code copié";
+            }).catch(() => {});
+          };
+        }
+        if (printBtn) {
+          printBtn.onclick = () => window.print();
+        }
       }
       setAccountMsg("Nouveau code de secours généré ! Notez-le ou imprimez-le maintenant.", "");
     } catch {

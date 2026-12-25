@@ -58,6 +58,6 @@ explanation = "L'oya diffuse l'eau doucement au cœur du système racinaire uniq
 [[questions]]
 id = "bal-q5"
 kind = "boolean"
-prompt = "Vrai ou Faux : Un balcon orienté au Nord avec moins de 3 heures de soleil direct par jour permet tout de même de cultiver abondamment du persil, de la ciboulette, de la menthe, de la mâche et du mesclun."
+prompt = "Vrai ou Faux : Un balcon orienté au nord avec moins de 3 heures de soleil direct par jour permet tout de même de cultiver abondamment du persil, de la ciboulette, de la menthe, de la mâche et du mesclun."
 answer = true
 explanation = "Vrai ! Si les légumes-fruits exigent > 6 h de soleil, les légumes-feuilles tendres et les aromatiques vivaces prospèrent parfaitement à mi-ombre fraîche."

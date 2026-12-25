@@ -32,11 +32,19 @@ if (host) {
       recommendation = "Prestataire traction animale (prairie insuffisante pour détenir un équidé)";
       annualCost = 900;
       notes.push(`Prairie disponible trop réduite (${(s.pastureM2 / 10000).toFixed(2).replace(".", ",")} ha) : un âne + compagnon demande au moins 0,8–1 ha, et un cheval + compagnon 1,5–2 ha.`);
-    } else if (s.vegAreaM2 <= 10000 && s.pastureM2 < 15000) {
+    } else if (s.vegAreaM2 < 8000) {
       recommendation = "Âne maraîcher (+ compagnon) + porte-outils léger";
       annualCost = 1450;
       manureTons = 4;
       notes.push("Surface cohérente pour un âne ou mulet maraîcher (binage, buttage, transport léger) complété par l'outillage manuel de précision.");
+    } else if (s.pastureM2 < 15000) {
+      verdict = "warn";
+      recommendation = s.vegAreaM2 <= 10000
+        ? "Âne maraîcher (+ compagnon) — prairie trop juste pour un cheval"
+        : "Prestataire traction animale ou prairie ≥ 1,5 ha (insuffisante pour un cheval)";
+      annualCost = s.vegAreaM2 <= 10000 ? 1450 : 1200;
+      manureTons = s.vegAreaM2 <= 10000 ? 4 : 0;
+      notes.push(`Prairie insuffisante (${(s.pastureM2 / 10000).toFixed(2).replace(".", ",")} ha) pour un cheval de trait + compagnon (1,5–2 ha requis) : orientez-vous vers un âne maraîcher (≤ 1 ha cultivé) ou un prestataire.`);
     } else {
       recommendation = "Cheval de trait léger (+ compagnon) + Kassine / porte-outils";
       annualCost = 2900;

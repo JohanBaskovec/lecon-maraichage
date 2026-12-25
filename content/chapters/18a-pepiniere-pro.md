@@ -9,7 +9,7 @@ Les graines ne germent pas grâce à la température de l'air du salon : elles g
 
 | Famille / Espèce | Température idéale de germination (terreau) | Température optimale **après levée** (jour / nuit) | Durée en pépinière avant plantation |
 | --- | --- | --- | --- |
-| **Aubergine, poivron, piment, basilic** | **26–28 °C** (en dessous de 20 °C : 3 semaines ou pourriture !) | 20–22 °C / 16 °C | 7 à 9 semaines |
+| **Aubergine, poivron, piment, basilic** | **26–28 °C** (en dessous de 20 °C : 3 semaines ou pourriture !) | 20–22 °C / 16 °C | Aubergine/poivron/piment : 7–9 sem. ; Basilic : 4–5 sem. |
 | **Tomate, melon, concombre, courge** | **22–25 °C** | 18–20 °C / 14 °C | Tomate : 6–7 sem. ; Cucurbitacées : **3–4 sem. max** ! |
 | **Laitue, chicorée, oignon, poireau, persil, céleri** | **16–20 °C** *(attention : la laitue bloque au-dessus de 25 °C !)* | 14–18 °C / 8–10 °C | Salade : 4 sem. ; Poireau/oignon : 8–10 sem. |
 | **Choux, betterave, blette, fenouil** | **18–22 °C** | 15–18 °C / 8–10 °C | 4 à 6 semaines |
@@ -37,7 +37,7 @@ Chaque contenant possède un rôle précis en pépinière (voir aussi [Chapitre 
 | Contenant | Avantages clés | Limites & vigilance | Cultures idéales |
 | --- | --- | --- | --- |
 | **Mottes pressées (mini-mottes 4 × 4 cm ou 5 × 5 cm)** | **Zéro plastique**, **cernage aérien** parfait (les racines s'arrêtent net au contact de l'air entre deux mottes et se ramifient en chevelu dense — zéro chignon !), reprise fulgurante au champ. | Exige un **terreau spécifique fibreux riche en fibres longues** (tourbe ou fibre de coco/bois bien mouillée à 80 %) et un arrosage en pluie fine fréquent car les bords sèchent vite. | Salades, betteraves, blettes, choux, oignons/poireaux en touffes, fenouil, épinards. |
-| **Plaques alvéolées rigides (77, 104 ou 150 trous, rainurées)** | Gain de place énorme (150 plants sur 30 × 50 cm !), manutention éclair, alvéoles à parois striées verticalement guidant les racines vers le bas. | Volume de terreau réduit : ne jamais laisser traîner le plant plus de 4–5 semaines sinon il jaunit (faim d'azote) et s'enroule. | Séries rapides de salades, choux, oignons en mini-mottes, semis de tomates avant repiquage. |
+| **Plaques alvéolées rigides (77, 104 ou 150 trous, rainurées)** | Gain de place énorme (150 plants sur 30 × 50 cm !), manutention éclair, alvéoles à parois striées verticalement guidant les racines vers le bas. | Volume de terreau réduit : ne jamais laisser traîner le plant plus de 4–5 semaines sinon il jaunit (faim d'azote) et s'enroule. | Séries rapides de salades, choux, oignons en touffes (alvéoles), semis de tomates avant repiquage. |
 | **Godets carrés profonds (7 × 7 ou 9 × 9 cm, anti-chignon)** | Grand volume de réserve (400–600 mL) permettant d'élever un plant robuste pendant 6–8 semaines jusqu'aux saints de glace. | Évitez les godets ronds à parois lisses trop petits où la racine tourne en spirale (**chignon racinaire** qui étrangle le plant même après plantation !). | Tomates, aubergines, poivrons, courges, melons, concombres, plants greffés. |
 
 {{figure:table-chauffante-plaques-alveolees.webp|Planche 2 — Banc de pépinière sur lit de sable chauffé par câble thermostaté : plaques alvéolées homogènes de jeunes plants trapus sous rampe LED horticole suspendue et thermomètre de contrôle.|Illustration aquarelle d'une table de pépinière chauffante garnie de plaques alvéolées sous rampe LED}}
@@ -45,7 +45,7 @@ Chaque contenant possède un rôle précis en pépinière (voir aussi [Chapitre 
 ## 4. Substrat, arrosage par sub-irrigation et fertigation douce
 
 - **Deux terreaux distincts** : utilisez un **terreau de semis fin et pauvre** (faible conductivité électrique — peu de sels minéraux — pour ne pas brûler les toutes premières radicelles par [osmose](/bases-sciences)) pour la germination, puis un **terreau de rempotage plus riche** (avec 20–30 % de compost mûr tamisé ou lombricompost) dès le passage en godet.
-- **L'arrosage par le bas (sub-irrigation)** : plonger le fond de la plaque 10 minutes dans un bac contenant 2 cm d'eau tiède (18 °C) puis laisser bien égoutter mouille tout le bloc par capillarité sans coucher les jeunes pousses ni détremper la surface (ce qui stoppe net la **fonte des semis** — champignon *Pythium* qui pince le collet !).
+- **L'arrosage par le bas (sub-irrigation)** : plonger le fond de la plaque 10 minutes dans un bac contenant 2 cm d'eau tiède (18 °C) puis laisser bien égoutter mouille tout le bloc par capillarité sans coucher les jeunes pousses ni détremper la surface (ce qui stoppe net la **fonte des semis** — oomycète *Pythium* ou champignon *Rhizoctonia* qui pince le collet !).
 - **Fertigation bio si les cotylédons jaunissent** : au bout de 4 semaines en petite alvéole, les réserves s'épuisent. Un arrosage hebdomadaire au **purin d'ortie filtré dilué à 5 %** (ou engrais organique liquide autorisé en AB type vinasse/algues à 2 mL/L) redonne immédiatement un vert soutenu.
 - **Le brossage mécanique (thigmomorphogenèse)** : passer doucement la main ou un tube léger sur la cime des jeunes tomates 15 fois chaque matin (ou faire souffler un petit ventilateur oscillant 15 min/heure) simule le vent ! En réaction à ce contact mécanique (**thigmomorphogenèse**), la plante fabrique de la lignine et de l'éthylène qui épaississent sa tige de **+30 %** et la rendent trapue !
 

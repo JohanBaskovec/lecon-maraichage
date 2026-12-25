@@ -499,11 +499,12 @@ export function analyzeRotationPlan(grid) {
         totalChecks += 1;
         const prev = years[y - 1];
         if (prev === cur && cur !== "vivaces") {
+          const grpLabel = ROTATION_GROUPS.find((g) => g.id === cur)?.short || cur;
           warnings.push({
             bed: bedNum,
             year: y + 1,
             severity: "error",
-            message: `Planche ${bedNum} (An ${y} → An ${y + 1}) : répétition immédiate du même groupe (${cur}) — risque accru de maladies telluriques et d'épuisement ciblé.`,
+            message: `Planche ${bedNum} (An ${y} → An ${y + 1}) : répétition immédiate du même groupe (${grpLabel}) — risque accru de maladies telluriques et d'épuisement ciblé.`,
           });
         } else {
           cleanTransitions += 1;

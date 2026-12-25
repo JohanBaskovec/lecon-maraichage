@@ -175,7 +175,7 @@ function formatTodayFr(isoDate) {
           <p class="diploma-lead">Décerné avec honneur à</p>
           <p class="diploma-recipient" id="diploma-recipient-display">${escapeHtml(displayName)}</p>
           <p class="diploma-body">
-            Pour avoir validé avec succès le Grand Examen Final couvrant les <strong>20 modules</strong> et <strong>57 chapitres</strong> du programme : pédologie vivante, botanique, semis &amp; pépinière, greffage, biocontrôle fondé sur les preuves, plantes bio-indicatrices, test bêche VESS, gestion de l'eau, micro-ferme low-tech et sécurité alimentaire.
+            Pour avoir validé avec succès le Grand Examen Final couvrant les <strong>21 modules</strong> et <strong>64 chapitres</strong> du programme : pédologie vivante, botanique, semis &amp; pépinière, greffage, biocontrôle fondé sur les preuves, plantes bio-indicatrices, test bêche VESS, gestion de l'eau, micro-ferme low-tech, élevage paysan et sécurité alimentaire.
           </p>
           <div class="diploma-meta">
             <div><span>Score obtenu</span><strong>${score} / ${total} (${pct} %)</strong></div>
@@ -218,7 +218,7 @@ function formatTodayFr(isoDate) {
       mount.innerHTML = `
         <div class="exam-intro-card no-print">
           <div class="exam-rules-grid">
-            <div class="exam-rule"><strong>30 questions</strong><span>Couvrant équitablement les 20 modules</span></div>
+            <div class="exam-rule"><strong>30 questions</strong><span>Couvrant équitablement les 21 modules</span></div>
             <div class="exam-rule"><strong>Seuil : 24 / 30</strong><span>80 % requis pour obtenir le diplôme</span></div>
             <div class="exam-rule"><strong>PDF A4 imprimable</strong><span>Certificat nominatif « Maître du Sol Vivant »</span></div>
           </div>

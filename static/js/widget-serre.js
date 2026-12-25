@@ -15,14 +15,14 @@ if (host) {
       evalText: (cfg) => {
         const tempIn = -6 + (cfg.vents === "closed" ? 2 : 0) + (cfg.p17 ? 5.5 : 0);
         const hr = cfg.vents === "closed" ? (cfg.watering === "evening" ? 95 : 82) : 76;
-        const ok = tempIn >= -0.5 && hr < 90;
+        const ok = cfg.vents === "closed" && cfg.p17 && cfg.watering !== "evening";
         return {
           tempIn: Number(tempIn.toFixed(1)),
           hr,
           ok,
           msg: ok
             ? "Bravo ! Tunnel fermé + double couverture interne P17 maintiennent environ +1,5 °C au ras des feuilles : vos laitues passent −6 °C sans une brûlure."
-            : tempIn < -0.5
+            : cfg.vents !== "closed" || !cfg.p17
               ? "Trop froid au ras des cultures ! Fermez les portes pour la nuit ET ajoutez des arceaux + voile P17 pour obtenir le gain de +5 à +8 °C."
               : "Attention : arroser le soir en hiver fait grimper l'humidité à 95 % et déclenche le botrytis sous le voile !",
         };
@@ -52,7 +52,9 @@ if (host) {
                 ? "Jamais d'arrosage le soir sous tunnel : la vapeur d'eau se condense toute la nuit sur les feuilles."
                 : cfg.shade
                   ? "Pas besoin d'ombrage en mars : vos plants ont besoin de chaque photon printanier !"
-                  : "En mars, laisser ouvert toute la nuit refroidit inutilement le sol : préférez l'aération de journée (fermeture 1 h avant la nuit).",
+                  : cfg.vents !== "day"
+                    ? "En mars, laisser ouvert toute la nuit refroidit inutilement le sol : préférez l'aération de journée (fermeture 1 h avant la nuit)."
+                    : "Sélectionnez l'arrosage le matin au pied pour nourrir vos laitues et fraisiers tout en laissant le sol sec avant la nuit.",
         };
       },
     },

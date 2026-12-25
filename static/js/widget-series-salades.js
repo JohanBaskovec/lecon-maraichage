@@ -71,50 +71,25 @@ if (host) {
         ]
       : [];
 
-    const totalSaladsYear = plantsPerSeries * series.length;
-    return { plantsPerSeries, bedMetersPerSeries, series, beanSeries, totalSaladsYear };
+    const seriesPerYear = Math.round(36 / s.intervalWeeks);
+    const totalSaladsYear = plantsPerSeries * seriesPerYear;
+    return { plantsPerSeries, bedMetersPerSeries, series, seriesPerYear, beanSeries, totalSaladsYear };
   }
 
-  function render() {
-    const p = buildPlan(state);
-    host.innerHTML = `
-      <div class="lab-header">
-        <div>
-          <p class="lab-kicker">Planificateur de séries • Chapitre 13.4</p>
-          <h3>Produire des salades & haricots sans trou pendant 40 semaines</h3>
-        </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Calendrier validé" : `${p.totalSaladsYear} salades / an`}
-        </span>
-      </div>
+  function renderResults(p) {
+    const badge = host.querySelector("[data-sal-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Calendrier validé" : `${p.totalSaladsYear} salades / an`;
+    }
+    const hhVal = host.querySelector("[data-val-household]");
+    if (hhVal) hhVal.textContent = `${state.household} personne${state.household > 1 ? "s" : ""}`;
+    const intVal = host.querySelector("[data-val-interval]");
+    if (intVal) intVal.textContent = `toutes les ${state.intervalWeeks} semaines`;
 
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Taille du foyer : <strong>${state.household} personne${state.household > 1 ? "s" : ""}</strong></span>
-          <input type="range" min="1" max="8" step="1" value="${state.household}" data-f="household" />
-        </label>
-
-        <label class="lab-field">
-          <span>Rythme des séries : <strong>toutes les ${state.intervalWeeks} semaines</strong></span>
-          <input type="range" min="2" max="4" step="1" value="${state.intervalWeeks}" data-f="intervalWeeks" />
-        </label>
-
-        <label class="lab-field">
-          <span>Zone climatique</span>
-          <select class="season-select" data-f="climate">
-            <option value="tempere" ${state.climate === "tempere" ? "selected" : ""}>Tempéré de plaine</option>
-            <option value="oceanique" ${state.climate === "oceanique" ? "selected" : ""}>Océanique</option>
-            <option value="continental" ${state.climate === "continental" ? "selected" : ""}>Continental / Montagne</option>
-            <option value="mediterraneen" ${state.climate === "mediterraneen" ? "selected" : ""}>Méditerranéen</option>
-          </select>
-        </label>
-
-        <label class="lab-field lab-checkbox-field">
-          <input type="checkbox" ${state.includeBeans ? "checked" : ""} data-f="includeBeans" />
-          <span>Inclure 3 séries de haricots (nains + rames)</span>
-        </label>
-      </div>
-
+    const out = host.querySelector("[data-sal-output]");
+    if (!out) return;
+    out.innerHTML = `
       <div class="calc-kpi-grid">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Taille idéale d'une série</span>
@@ -129,7 +104,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Récolte annuelle estimée</span>
           <strong class="calc-kpi-val">~${p.totalSaladsYear} salades</strong>
-          <small>6 séries étagées sans gaspi</small>
+          <small>${p.seriesPerYear} séries étagées / an sans gaspi</small>
         </div>
       </div>
 
@@ -137,7 +112,7 @@ if (host) {
         <table class="sheet-table">
           <thead>
             <tr>
-              <th>Série</th>
+              <th>Fenêtre</th>
               <th>Variété / Type</th>
               <th>Semis</th>
               <th>Récolte</th>
@@ -173,6 +148,56 @@ if (host) {
              </div>`
           : ""
       }
+    `;
+    const btn = host.querySelector('[data-action="validate"]');
+    if (btn) {
+      btn.textContent = done
+        ? "✓ Enregistrer ce calendrier de séries"
+        : "Valider mon calendrier de séries";
+    }
+  }
+
+  function init() {
+    const p = buildPlan(state);
+    host.innerHTML = `
+      <div class="lab-header">
+        <div>
+          <p class="lab-kicker">Planificateur de séries • Chapitre 13.4</p>
+          <h3>Produire des salades &amp; haricots sans trou pendant 40 semaines</h3>
+        </div>
+        <span class="lab-badge ${done ? "is-done" : ""}" data-sal-badge aria-live="polite">
+          ${done ? "✓ Calendrier validé" : `${p.totalSaladsYear} salades / an`}
+        </span>
+      </div>
+
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Taille du foyer : <strong data-val-household>${state.household} personne${state.household > 1 ? "s" : ""}</strong></span>
+          <input type="range" min="1" max="8" step="1" value="${state.household}" data-f="household" />
+        </label>
+
+        <label class="lab-field">
+          <span>Rythme des séries : <strong data-val-interval>toutes les ${state.intervalWeeks} semaines</strong></span>
+          <input type="range" min="2" max="4" step="1" value="${state.intervalWeeks}" data-f="intervalWeeks" />
+        </label>
+
+        <label class="lab-field">
+          <span>Zone climatique</span>
+          <select class="season-select" data-f="climate">
+            <option value="tempere" ${state.climate === "tempere" ? "selected" : ""}>Tempéré de plaine</option>
+            <option value="oceanique" ${state.climate === "oceanique" ? "selected" : ""}>Océanique</option>
+            <option value="continental" ${state.climate === "continental" ? "selected" : ""}>Continental / Montagne</option>
+            <option value="mediterraneen" ${state.climate === "mediterraneen" ? "selected" : ""}>Méditerranéen</option>
+          </select>
+        </label>
+
+        <label class="lab-field lab-checkbox-field">
+          <input type="checkbox" ${state.includeBeans ? "checked" : ""} data-f="includeBeans" />
+          <span>Inclure 3 séries de haricots (nains + rames)</span>
+        </label>
+      </div>
+
+      <div data-sal-output></div>
 
       <div class="lab-actions-row">
         <button type="button" class="btn btn-primary" data-action="validate">
@@ -181,24 +206,27 @@ if (host) {
       </div>
     `;
 
+    renderResults(p);
+
     host.querySelectorAll("[data-f]").forEach((el) => {
       const ev = el.type === "checkbox" || el.tagName === "SELECT" ? "change" : "input";
       el.addEventListener(ev, () => {
         const k = el.dataset.f;
         state[k] = el.type === "checkbox" ? el.checked : k === "climate" ? el.value : Number(el.value);
-        render();
+        renderResults(buildPlan(state));
       });
     });
 
     host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
       done = true;
+      const plan = buildPlan(state);
       recordExerciseComplete("atelier-series-salades", {
         ...state,
-        plantsPerSeries: p.plantsPerSeries,
+        plantsPerSeries: plan.plantsPerSeries,
       });
-      render();
+      renderResults(plan);
     });
   }
 
-  render();
+  init();
 }

@@ -16,15 +16,22 @@ if (host) {
 
   function compute(s) {
     const totalBirds = s.hens + s.ducks;
+    const totalAnimals = totalBirds + s.rabbits;
     const eggsYear = s.hens * 185 + s.ducks * 140;
     const manureKgYear = Math.round(s.hens * 38 + s.ducks * 42 + s.rabbits * 22);
     const grainCostYear = Math.round(s.hens * 52 + s.ducks * 58 + s.rabbits * 32);
     const minYardM2 = s.hens * 15 + s.ducks * 25 + s.rabbits * 6;
-    const dailyMin = Math.round(8 + (totalBirds > 0 ? 7 : 0) + (s.ducks > 0 ? 8 : 0) + (s.rabbits > 0 ? 10 : 0));
+    const dailyMin = totalAnimals === 0
+      ? 0
+      : Math.round(8 + (totalBirds > 0 ? 7 : 0) + (s.ducks > 0 ? 8 : 0) + (s.rabbits > 0 ? 10 : 0));
 
     const alerts = [];
     let verdict = "ok";
 
+    if (totalAnimals === 0) {
+      verdict = "warn";
+      alerts.push("Ajoutez au moins un type d'animal ci-dessus pour dimensionner votre basse-cour.");
+    }
     if (s.hens === 1 || s.ducks === 1) {
       verdict = "warn";
       alerts.push("Poules et canards sont grégaires : accueillez toujours au minimum 2 à 3 individus de la même espèce.");
@@ -35,25 +42,33 @@ if (host) {
     }
     if (!s.hasFence && totalBirds > 0) {
       verdict = "warn";
-      alerts.push("Sans séparation physique (ou tracteur mobile post-récolte), les poules détruiront vos semis et paillis en quelques minutes !");
+      alerts.push(
+        s.hens > 0
+          ? "Sans séparation physique (ou tracteur mobile post-récolte), les poules détruiront vos semis et paillis en quelques minutes !"
+          : "Sans protection temporaire autour des jeunes semis tendres (laitues, pois), les canards coureurs risquent de les grignoter !"
+      );
     }
-    if (!s.hasHolidayRelay) {
+    if (!s.hasHolidayRelay && totalAnimals > 0) {
       verdict = "warn";
       alerts.push("Astreinte 365 j/an : identifiez un voisin ou proche fiable avant l'arrivée des animaux pour l'eau, la nourriture et la fermeture nocturne.");
-    }
-    if (totalBirds > 50) {
-      verdict = "warn";
-      alerts.push("Seuil > 50 volailles : vous quittez le cadre basse-cour familiale (enregistrement DDPP et prophylaxie obligatoires — voir Ch. 21.6).");
     }
     if (s.ducks > 0) {
       alerts.push("Canards coureurs : prévoyez un bassin profond de 15–20 cm renouvelé chaque jour sur caillebotis drainant.");
     }
 
-    return { eggsYear, manureKgYear, grainCostYear, minYardM2, dailyMin, alerts, verdict };
+    return { totalBirds, totalAnimals, eggsYear, manureKgYear, grainCostYear, minYardM2, dailyMin, alerts, verdict };
   }
 
   function render() {
     const r = compute(state);
+    const weeklyEggs = Math.round(r.eggsYear / 52);
+    const manureNote = r.totalAnimals === 0
+      ? "Aucun animal sélectionné"
+      : r.totalBirds === 0
+        ? "Fumier de lapin froid, utilisable directement en surface"
+        : state.rabbits > 0
+          ? "Fientes à composter 6 mois (fumier de lapin froid utilisable direct)"
+          : "Fientes à composter 6 mois avec paille/feuilles";
     host.innerHTML = `
       <div class="widget-head">
         <div>
@@ -97,17 +112,17 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Production d'œufs estimée</span>
           <strong class="calc-kpi-val">~${r.eggsYear.toLocaleString("fr-FR")} / an</strong>
-          <small>≈ ${Math.round(r.eggsYear / 52)} œufs par semaine (races rustiques)</small>
+          <small>≈ ${weeklyEggs.toLocaleString("fr-FR")} ${weeklyEggs >= 2 ? "œufs" : "œuf"} par semaine (races rustiques)</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Fumier & fientes produits</span>
-          <strong class="calc-kpi-val">~${r.manureKgYear} kg / an</strong>
-          <small>Fientes à composter 6 mois avec paille/feuilles</small>
+          <strong class="calc-kpi-val">~${r.manureKgYear.toLocaleString("fr-FR")} kg / an</strong>
+          <small>${escapeHtml(manureNote)}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Budget grain bio & temps</span>
-          <strong class="calc-kpi-val">~${r.grainCostYear} € / an</strong>
-          <small>~${r.dailyMin} min/jour · surface min. ${r.minYardM2} m²</small>
+          <strong class="calc-kpi-val">~${r.grainCostYear.toLocaleString("fr-FR")} € / an</strong>
+          <small>~${r.dailyMin} min/jour · surface min. ${r.minYardM2.toLocaleString("fr-FR")} m²</small>
         </div>
       </div>
 

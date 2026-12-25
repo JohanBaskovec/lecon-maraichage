@@ -51,7 +51,7 @@ const CASES = [
         label: "Je lève le pied sur le compost : passage à un entretien léger (engrais verts, paillis carbonés) pour éviter les excès de phosphore et nitrates",
         ok: true,
         feedback:
-          "Excellente lecture ! Trop de compost finit aussi par déséquilibrer le sol : l'analyse de contrôle tous les 3–4 ans évite la sur-fertilisation invisible.",
+          "Excellente lecture ! Trop de compost finit aussi par déséquilibrer le sol : l'analyse de contrôle tous les 3–4 ans évite la surfertilisation invisible.",
       },
       {
         label: "Je double la dose à 8 cm de compost pour viser 20 % de MO",

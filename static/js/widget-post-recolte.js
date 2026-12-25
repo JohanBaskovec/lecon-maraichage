@@ -105,11 +105,17 @@ const CASES = [
 
 mountCaseQuizWidget({
   widgetId: "atelier-post-recolte",
+  exerciseId: "atelier-post-recolte",
   kicker: "Atelier post-récolte • Chapitre 16.3",
-  title: "Maîtriser cueillette, hydrocooling, stockage et éthylène",
+  heading: "Maîtriser cueillette, hydrocooling, stockage et éthylène",
+  tablistLabel: "Choisir un cas post-récolte",
+  tabPrefix: "Cas",
+  nextLabel: "Cas suivant →",
+  resetLabel: "Recommencer les 5 cas",
+  minPassScore: 4,
   cases: CASES,
   passMessage: (score, total) =>
     `${score}/${total} : votre chaîne post-récolte garantit fraîcheur gastronomique, conservation longue et dos préservé !`,
-  failMessage: (score, total) =>
-    `${score}/${total} — revoyez les 3 zones thermiques, l'hydrocooling sans eau libre et l'incompatibilité à l'éthylène.`,
+  failMessage: (score, total, min) =>
+    `${score}/${total} — visez ${min}/${total} en revoyant les 3 zones thermiques, l'hydrocooling sans eau libre et l'incompatibilité à l'éthylène.`,
 });

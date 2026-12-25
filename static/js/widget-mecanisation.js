@@ -181,7 +181,7 @@ if (host) {
         </label>
         <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.95rem;cursor:pointer;">
           <input type="checkbox" data-c="hasTensiometer" ${state.hasTensiometer ? "checked" : ""} />
-          <span>Tensiomètre sol (zéro sur-arrosage)</span>
+          <span>Tensiomètre sol (zéro surarrosage)</span>
         </label>
       </div>
 

@@ -25,19 +25,19 @@ const CASES = [
     id: "rac-2",
     title: "Oignons qui montent tous en fleur dès la fin mai",
     scene:
-      "Vous avez choisi les plus gros bulbilles du filet (22–25 mm) en mars « pour avoir de plus gros oignons », et la moitié monte en tige florale dure.",
+      "Vous avez choisi les plus grosses bulbilles du filet (22–25 mm) en mars « pour avoir de plus gros oignons », et la moitié monte en tige florale dure.",
     options: [
       {
-        label: "Vernalisation de gros bulbilles par le froid : l'an prochain, je ne plante en garde que des petits calibres (< 16 mm) ou je sème en mini-mottes multi-semis en février",
+        label: "Vernalisation de grosses bulbilles par le froid : l'an prochain, je ne plante en garde que des petits calibres (< 16 mm) ou je sème en mini-mottes multi-semis en février",
         ok: true,
         feedback:
-          "Diagnostic 100 % juste ! Les petits bulbilles (< 16 mm) ne sont pas induits à fleurir par le froid printanier et produisent des oignons fermes longue conservation.",
+          "Diagnostic 100 % juste ! Les petites bulbilles (< 16 mm) ne sont pas induites à fleurir par le froid printanier et produisent des oignons fermes longue conservation.",
       },
       {
-        label: "Il fallait planter des bulbilles encore plus gros (35 mm) en janvier",
+        label: "Il fallait planter des bulbilles encore plus grosses (35 mm) en janvier",
         ok: false,
         feedback:
-          "Plus le bulbille est gros et exposé au froid, plus il se comporte en bisannuelle de deuxième année et fleurit immédiatement !",
+          "Plus la bulbille est grosse et exposée au froid, plus elle se comporte en bisannuelle de deuxième année et fleurit immédiatement !",
       },
     ],
   },

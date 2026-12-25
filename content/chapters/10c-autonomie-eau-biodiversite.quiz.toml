@@ -2,7 +2,7 @@ title = "Contrôle du chapitre 10.3 — Autonomie en eau, biodiversité et cohab
 intro = "Cinq questions pour dimensionner votre récupération d'eau de pluie et cohabiter efficacement avec la faune du jardin."
 
 [[questions]]
-id = "eau-q1"
+id = "aut-q1"
 kind = "choice"
 prompt = "Avec une toiture de cabanon de 20 m² et une pluie d'été de 100 mm (coefficient de rendement 0,85), quel volume d'eau de pluie pouvez-vous récupérer ?"
 options = [
@@ -15,14 +15,14 @@ correct_index = 1
 explanation = "20 m² × 100 mm × 0,85 = 1 700 litres ! On sous-estime presque toujours la quantité d'eau considérable qui tombe même sur un petit toit."
 
 [[questions]]
-id = "eau-q2"
+id = "aut-q2"
 kind = "boolean"
 prompt = "Vrai ou Faux : Une cuve d'eau de pluie transparente placée en plein soleil est préférable à une cuve opaque car la lumière purifie l'eau pour le goutte-à-goutte."
 answer = false
 explanation = "Faux ! La lumière dans une cuve transparente fait proliférer des algues vertes qui encrassent rapidement filtres et goutteurs. On choisit toujours une cuve opaque (ou habillée de bois) munie d'un filtre crapaudine."
 
 [[questions]]
-id = "eau-q3"
+id = "aut-q3"
 kind = "choice"
 image = "campagnol-oiseaux-protection.webp"
 prompt = "Une belle laitue fane subitement en quelques heures et vient toute seule sans racine quand vous tirez dessus. Qui est le coupable et comment réagir ?"
@@ -36,7 +36,7 @@ correct_index = 1
 explanation = "Contrairement à la taupe (insectivore), le campagnol terrestre coupe les racines par des galeries horizontales superficielles. Jamais de poison (qui tue chouettes, buses et chats) : paniers grillagés, prédateurs naturels et pièges mécaniques ciblés."
 
 [[questions]]
-id = "eau-q4"
+id = "aut-q4"
 kind = "choice"
 image = "mare-haie-biodiversite.webp"
 prompt = "Pourquoi une petite mare naturelle (même 1 m²) sans poissons ne devient-elle pas un foyer à moustiques mais au contraire une alliée du potager ?"
@@ -50,7 +50,7 @@ correct_index = 1
 explanation = "Une eau stagnante dans un seau ou une soucoupe élève des moustiques ; une vraie mini-mare plantée héberge libellules, tritons et grenouilles qui régulent larves de moustiques et limaces !"
 
 [[questions]]
-id = "eau-q5"
+id = "aut-q5"
 kind = "choice"
 prompt = "Comment empêcher simplement les chats du quartier de gratter votre planche de semis de carottes tout juste ratissée ?"
 options = [

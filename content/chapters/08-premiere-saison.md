@@ -1,6 +1,6 @@
 Vous connaissez maintenant la vie du sol, la biologie des plantes, les 6 outils manuels, les planches permanentes, les semis, les rotations, le paillage et les auxiliaires. Il ne manque plus qu'une chose pour récolter des paniers pleins dès cette année : **un plan de saison réaliste, simple et joyeux !**
 
-La plus grande erreur d'une première année est de vouloir cultiver 35 espèces compliquées sur 200 m² — et de s'épuiser en juillet. En maraîchage bio manuel, **4 à 6 planches permanentes de 80 cm × 4 m** (soit seulement 15 à 20 m² cultivés !) suffisent largement pour produire des légumes ultra-frais pendant **9 à 10 mois de l'année** grâce au secret des maraîchers : **les successions de cultures**.
+La plus grande erreur d'une première année est de vouloir cultiver 35 espèces compliquées sur 200 m² — et de s'épuiser en juillet. En maraîchage bio manuel, **4 à 6 planches permanentes de 80 cm × 4 m** (soit seulement 12,8 à 19,2 m² cultivés !) suffisent largement pour produire des légumes ultra-frais pendant **9 à 10 mois de l'année** grâce au secret des maraîchers : **les successions de cultures**.
 
 ## Les 4 saisons du potager manuel
 

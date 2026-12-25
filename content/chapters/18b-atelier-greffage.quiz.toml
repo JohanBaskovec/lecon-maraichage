@@ -1,10 +1,10 @@
-title = "Contrôle du chapitre 18.2 — Atelier greffage potager pas-à-pas"
+title = "Contrôle du chapitre 18.2 — Atelier greffage potager pas à pas"
 intro = "Cinq questions pour synchroniser vos semis, réussir la cicatrisation et éviter les deux erreurs fatales à la plantation."
 
 [[questions]]
 id = "gre-q1"
 kind = "choice"
-image = "schema-greffage-etapes.webp"
+image = "atelier-greffage-confinement.webp"
 prompt = "Pourquoi place-t-on les jeunes plants fraîchement greffés en pénombre à 95 % d'humidité pendant les 48 premières heures dans l'enceinte de cicatrisation ?"
 options = [
   "Pour stimuler la photosynthèse du porte-greffe tout en freinant la croissance de la tige du greffon.",

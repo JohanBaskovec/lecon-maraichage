@@ -105,11 +105,17 @@ const CASES = [
 
 mountCaseQuizWidget({
   widgetId: "atelier-agroforesterie",
+  exerciseId: "atelier-agroforesterie",
   kicker: "Atelier agroforesterie • Chapitre 15.3",
-  title: "Concevoir un verger-potager productif et résilient",
+  heading: "Concevoir un verger-potager productif et résilient",
+  tablistLabel: "Choisir un cas d'agroforesterie",
+  tabPrefix: "Cas",
+  nextLabel: "Cas suivant →",
+  resetLabel: "Recommencer les 5 cas",
+  minPassScore: 4,
   cases: CASES,
   passMessage: (score, total) =>
     `${score}/${total} : votre verger-potager conjugue désormais arbres, auxiliaires et planches maraîchères en harmonie !`,
-  failMessage: (score, total) =>
-    `${score}/${total} — relisez les règles d'orientation Nord–Sud, porte-greffes nanisants et floraison continue mars–novembre.`,
+  failMessage: (score, total, min) =>
+    `${score}/${total} — visez ${min}/${total} en relisant les règles d'orientation Nord–Sud, porte-greffes nanisants et floraison continue mars–novembre.`,
 });

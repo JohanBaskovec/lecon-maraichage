@@ -55,7 +55,7 @@ Sur une planche de 80 cm de large, cultiver à la verticale multiplie par deux o
 
 ## Passer de l'arrosoir à l'irrigation économe (gravitaire & oyas)
 
-L'arrosoir reste irremplaçable pour les semis fins, les jeunes plants fraîchement repiqués et les petits potagers de 15 à 30 m². Mais dès que vous cultivez **50 à 200 m²**, arroser à la main en plein mois de juillet représente 40 à 120 arrosoirs par semaine — soit 400 à 1 200 kg d'eau portés à bout de bras !
+L'arrosoir reste irremplaçable pour les semis fins, les jeunes plants fraîchement repiqués et les petits potagers de 15 à 30 m². Mais dès que vous cultivez **50 à 200 m²**, arroser à la main en plein mois de juillet représente **75 à 400 arrosoirs** par semaine (à 15–20 L/m²) — soit 750 kg à 4 tonnes d'eau portées à bout de bras !
 
 Deux systèmes manuels, sobres et sans pompe électrique prennent le relais avec une efficacité remarquable :
 

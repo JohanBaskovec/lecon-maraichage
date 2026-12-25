@@ -48,7 +48,7 @@ const CASES = [
       "Les feuilles de vos courgettes sont percées de dizaines de trous, deux tomates ont la tête cassée, et les jeunes laitues sont hachées.",
     options: [
       {
-        label: "J'attends 24–48 h que les plaies sèchent, je coupe net les tiges cassées (en gardant les feuilles vertes trouées), zéro engrais azoté, et je re-sème des laitues/radis",
+        label: "J'attends 24–48 h que les plaies sèchent, je coupe net les tiges cassées (en gardant les feuilles vertes trouées), zéro engrais azoté, et je resème des laitues/radis",
         ok: true,
         feedback:
           "Exact ! Les feuilles percées continuent de nourrir la plante, un gourmand remplacera la tête des tomates, et éviter l'azote évite les champignons sur les plaies.",

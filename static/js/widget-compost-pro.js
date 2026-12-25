@@ -34,16 +34,17 @@ if (host) {
     let tone = "is-warn";
     let diag = "";
 
-    if (totalVol < 4) {
+    const cnFr = String(cn).replace(".", ",");
+    if (totalVol < 6) {
       diag =
         "Ajoutez au moins 6 seaux/brouettes pour atteindre un volume critique (≥ 1 m³ réel en méthode Berkeley).";
-    } else if (cn < 22) {
-      diag = `C/N = ${cn} (trop azoté !) : risque d'odeur d'ammoniac, de tassement visqueux et de perte d'azote. Ajoutez des feuilles mortes, de la paille ou du carton brun.`;
-    } else if (cn > 38) {
-      diag = `C/N = ${cn} (trop carboné) : la montée thermique sera lente (processus fongique de 12 mois). Pour chauffer à 55–65 °C en 18 jours, ajoutez des tontes, fanes vertes ou fumier frais.`;
+    } else if (cn < 25) {
+      diag = `C/N = ${cnFr} (trop azoté !) : risque d'odeur d'ammoniac, de tassement visqueux et de perte d'azote. Ajoutez des feuilles mortes, de la paille ou du carton brun.`;
+    } else if (cn > 35) {
+      diag = `C/N = ${cnFr} (trop carboné) : la montée thermique sera lente (processus fongique de 12 mois). Pour chauffer à 55–65 °C en 18 jours, ajoutez des tontes, fanes vertes ou fumier frais.`;
     } else {
       tone = "is-ok";
-      diag = `Équilibre idéal (C/N = ${cn}) ! Avec 50–60 % d'humidité et un retournement tous les 2 jours dès J+4, ce mélange monte à 55–65 °C et donne un compost hygiénisé en 18 à 21 jours (Berkeley).`;
+      diag = `Équilibre idéal (C/N = ${cnFr}) ! Avec 50–60 % d'humidité et un retournement tous les 2 jours dès J+4, ce mélange monte à 55–65 °C et donne un compost hygiénisé en 18 à 21 jours (Berkeley).`;
     }
 
     host.innerHTML = `
@@ -53,7 +54,7 @@ if (host) {
           <h3>Composer un tas thermophile (méthode Berkeley)</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Recette validée" : `C/N actuel : ${cn}`}
+          ${done ? "✓ Recette validée" : `C/N actuel : ${cnFr}`}
         </span>
       </div>
 
@@ -74,7 +75,7 @@ if (host) {
       <div class="calc-kpi-grid">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Rapport C/N estimé</span>
-          <strong class="calc-kpi-val">${cn}</strong>
+          <strong class="calc-kpi-val">${cnFr}</strong>
           <small>Cible thermophile : 25 – 35</small>
         </div>
         <div class="calc-kpi">

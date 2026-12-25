@@ -40,7 +40,7 @@ L'erreur la plus répandue — chez les particuliers comme dans les premiers fri
 | **Zone 3 : Tempéré sec & ventilé** | **12 à 16 °C · 55–70 % HR** | **Courges d'hiver (potimarron, butternut), oignons, ail, échalotes, patate douce** (*et pommes de terre à 6–9 °C dans le NOIR absolu*) | Humidité > 75 % (pourriture grise des courges et germination des oignons) ou lumière sur pommes de terre (verdissement toxique à la solanine !) |
 
 ### Le gaz invisible qui fait vieillir vos légumes : l'éthylène (`C₂H₄`)
-Certains fruits dits **climactériques** dégagent naturellement une hormone gazeuse de maturation appelée **éthylène** : **tomates mûres, pommes, poires, melons, bananes, avocats, courges blessées**.
+Certains fruits dits **climactériques** dégagent naturellement une hormone gazeuse de maturation appelée **éthylène** : **tomates mûres, pommes, poires, melons, bananes, avocats** (ainsi que les fruits ou courges blessés, qui libèrent de l'éthylène de stress).
 Si vous stockez vos pommes ou tomates dans la même armoire fermée que vos **salades, carottes, brocolis, concombres ou choux**, l'éthylène déclenche chez eux :
 - L'apparition de **taches rousses** et le flétrissement express des laitues ;
 - L'**amertume (isocoumarine)** des carottes ;

@@ -87,11 +87,11 @@ if (host) {
 
     if (s.maturity === "frais" && !src.freshSafe) {
       verdict = "warn";
-      alerts.push("Risque de brûlure racinaire (ammoniaque) et pathogènes : compostez 6–12 mois (ou phase thermophile 55–65 °C) avant d'étaler !");
+      alerts.push("Risque de brûlure racinaire (ammoniac) et pathogènes : compostez 6–12 mois (ou phase thermophile 55–65 °C) avant d'étaler !");
     }
     if (s.maturity === "frais" && s.source !== "laine") {
       delay = s.cropType === "cru" || s.cropType === "racine"
-        ? "120 jours obligatoires avant récolte (légume cru en contact avec le sol)"
+        ? "120 jours recommandés avant récolte (légume cru en contact avec le sol)"
         : "90 jours recommandés avant récolte (légume hors sol / cuit)";
     }
     if (s.cropType === "racine" && s.source !== "laine") {
@@ -162,11 +162,11 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Dose conseillée</span>
           <strong class="calc-kpi-val">${r.totalKg.toLocaleString("fr-FR")} kg</strong>
-          <small>≈ ${r.wheelbarrows.toLocaleString("fr-FR")} brouette(s) de 45 kg</small>
+          <small>≈ ${r.wheelbarrows.toLocaleString("fr-FR")} ${r.wheelbarrows >= 2 ? "brouettes" : "brouette"} de 45 kg</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Apports estimés (total)</span>
-          <strong class="calc-kpi-val">${r.nG} g N · ${r.pG} g P · ${r.kG} g K</strong>
+          <strong class="calc-kpi-val">${r.nG.toLocaleString("fr-FR")} g N · ${r.pG.toLocaleString("fr-FR")} g P · ${r.kG.toLocaleString("fr-FR")} g K</strong>
           <small>Libération progressive dans le sol</small>
         </div>
         <div class="calc-kpi">

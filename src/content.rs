@@ -1077,9 +1077,25 @@ impl CourseCatalog {
             "kind": "atelier",
             "badge": "Certification A4",
             "title": "Grand Examen Final « Maître du Sol Vivant »",
-            "snippet": "30 questions équilibrées sur les 20 modules pour obtenir votre diplôme imprimable A4.",
+            "snippet": "30 questions équilibrées sur les 21 modules pour obtenir votre diplôme imprimable A4.",
             "url": "/examen",
             "keywords": "examen diplome certificat evaluation 30 questions maitre sol vivant",
+        }));
+        search_items.push(serde_json::json!({
+            "kind": "atelier",
+            "badge": "Répertoire pratique",
+            "title": "Les 74 ateliers interactifs",
+            "snippet": "Simulateurs, diagnostics guidés, calculateurs d'arrosage, NPK, pépinière, plan de culture et rotation.",
+            "url": "/ateliers",
+            "keywords": "ateliers interactifs simulateurs calculateurs exercices pratiques",
+        }));
+        search_items.push(serde_json::json!({
+            "kind": "atelier",
+            "badge": "Bibliothèque",
+            "title": "Ressources, livres & instituts de référence",
+            "snippet": "Ouvrages fondamentaux de maraîchage bio-intensif, guides techniques ITAB/INRAE et ressources semencières.",
+            "url": "/ressources",
+            "keywords": "ressources livres bibliographie itab inrae references ouvrages semences",
         }));
 
         // Offline course manifest for the 1-click "Télécharger tout le cours hors-ligne" button in /carnet.
@@ -1088,10 +1104,12 @@ impl CourseCatalog {
             "/premiers-gestes".into(),
             "/bases-sciences".into(),
             "/ce-mois".into(),
+            "/ateliers".into(),
             "/legumes".into(),
             "/diagnostic".into(),
             "/glossaire".into(),
             "/fiches".into(),
+            "/ressources".into(),
             "/defi".into(),
             "/examen".into(),
             "/search-index.json".into(),
@@ -1103,6 +1121,7 @@ impl CourseCatalog {
             asset_url("js/quiz.js"),
             asset_url("js/agronomy-math.js"),
             asset_url("js/widget-common.js"),
+            asset_url("js/page-ateliers.js"),
             asset_url("js/page-crops.js"),
             asset_url("js/page-diagnostic.js"),
             asset_url("js/page-sheets.js"),
@@ -1245,6 +1264,8 @@ fn validate_internal_markdown_links(
         } else if !matches!(
             path_no_query,
             "/" | "/ce-mois"
+                | "/ateliers"
+                | "/ressources"
                 | "/carnet"
                 | "/compte"
                 | "/defi"
@@ -1275,6 +1296,16 @@ fn slugify(text: &str) -> String {
     let mut out = String::new();
     let mut prev_dash = false;
     for ch in text.chars() {
+        if matches!(ch, 'œ' | 'Œ') {
+            out.push_str("oe");
+            prev_dash = false;
+            continue;
+        }
+        if matches!(ch, 'æ' | 'Æ') {
+            out.push_str("ae");
+            prev_dash = false;
+            continue;
+        }
         let lower = match ch {
             'à' | 'â' | 'ä' | 'À' | 'Â' | 'Ä' => 'a',
             'é' | 'è' | 'ê' | 'ë' | 'É' | 'È' | 'Ê' | 'Ë' => 'e',
@@ -1282,7 +1313,6 @@ fn slugify(text: &str) -> String {
             'ô' | 'ö' | 'Ô' | 'Ö' => 'o',
             'ù' | 'û' | 'ü' | 'Ù' | 'Û' | 'Ü' => 'u',
             'ç' | 'Ç' => 'c',
-            'œ' | 'Œ' => 'o',
             other => other.to_ascii_lowercase(),
         };
         if lower.is_ascii_alphanumeric() {
@@ -1480,8 +1510,9 @@ fn render_chapter_markdown(
 
         // Track H2 headings for automatic table of contents + unique anchor IDs.
         if let Some(h2_text) = trimmed.strip_prefix("## ") {
-            let clean_title = h2_text.trim();
-            let base_id = slugify(clean_title);
+            let raw_title = h2_text.trim();
+            let plain_title = raw_title.replace("**", "").replace(['*', '`'], "");
+            let base_id = slugify(&plain_title);
             let count = seen_ids.entry(base_id.clone()).or_insert(0);
             *count += 1;
             let id = if *count == 1 {
@@ -1491,16 +1522,18 @@ fn render_chapter_markdown(
             };
             toc.push(TocItem {
                 id: id.clone(),
-                text: clean_title.to_string(),
+                text: plain_title,
             });
+            let rendered_h2 = markdown_to_html(raw_title);
+            let inner_h2 = rendered_h2
+                .trim()
+                .strip_prefix("<p>")
+                .and_then(|s| s.strip_suffix("</p>"))
+                .unwrap_or_else(|| rendered_h2.trim());
             let token = format!("MARAICHAGEBLOCK{}END", post_replacements.len());
             post_replacements.push((
                 format!("<p>{token}</p>"),
-                format!(
-                    "<h2 id=\"{}\">{}</h2>",
-                    escape_html(&id),
-                    escape_html(clean_title)
-                ),
+                format!("<h2 id=\"{}\">{inner_h2}</h2>", escape_html(&id)),
             ));
             preprocessed.push_str(&format!("\n{token}\n\n"));
             continue;
@@ -1525,29 +1558,27 @@ fn annotate_inline_glossary(html: &str, chapter_slug: &str, glossary: &[Glossary
     ordered_entries.sort_by_key(|g| if g.chapter_slug == chapter_slug { 0 } else { 1 });
 
     let mut candidates: Vec<(String, bool, &GlossaryEntry)> = Vec::new();
-    for entry in ordered_entries {
-        let base = entry
-            .term
-            .split('(')
-            .next()
-            .unwrap_or(&entry.term)
-            .trim()
-            .to_string();
-        let base_len = base.chars().count();
-        if base_len >= 4 {
-            candidates.push((base, false, entry));
-        } else if base_len >= 2 {
-            // Short terms/acronyms (pH, F1, AB, EC, C/N, BRF, CAH, CEC, ETP, NPK, bar, µm) match case-sensitively
-            candidates.push((base, true, entry));
+    fn push_pattern<'a>(
+        candidates: &mut Vec<(String, bool, &'a GlossaryEntry)>,
+        pat: &str,
+        entry: &'a GlossaryEntry,
+    ) {
+        let p_len = pat.chars().count();
+        if p_len < 2 {
+            return;
         }
+        let case_sensitive = p_len < 4;
+        candidates.push((pat.to_string(), case_sensitive, entry));
+        if pat.contains('\'') {
+            candidates.push((pat.replace('\'', "\u{2019}"), case_sensitive, entry));
+            candidates.push((pat.replace('\'', "&#x27;"), case_sensitive, entry));
+        }
+    }
+    for entry in ordered_entries {
+        let base = entry.term.split('(').next().unwrap_or(&entry.term).trim();
+        push_pattern(&mut candidates, base, entry);
         for alias in &entry.aliases {
-            let a = alias.trim();
-            let a_len = a.chars().count();
-            if a_len >= 4 {
-                candidates.push((a.to_string(), false, entry));
-            } else if a_len >= 2 {
-                candidates.push((a.to_string(), true, entry));
-            }
+            push_pattern(&mut candidates, alias.trim(), entry);
         }
     }
     // Prefer longer patterns first within the same priority so multi-word phrases match before sub-words
@@ -1730,16 +1761,15 @@ fn replace_glossary_in_text<'a>(
                     img_attr,
                     matched
                 );
-                let mut result = String::with_capacity(text.len() + btn.len());
-                result.push_str(&text[..start]);
+                // Recursively scan both prefix and suffix so earlier terms in the node are not skipped
+                let prefix =
+                    replace_glossary_in_text(&text[..start], candidates, annotated_slugs, limit);
+                let suffix =
+                    replace_glossary_in_text(&text[end..], candidates, annotated_slugs, limit);
+                let mut result = String::with_capacity(prefix.len() + btn.len() + suffix.len());
+                result.push_str(&prefix);
                 result.push_str(&btn);
-                // Recursively scan the remainder of the text node for other terms
-                result.push_str(&replace_glossary_in_text(
-                    &text[end..],
-                    candidates,
-                    annotated_slugs,
-                    limit,
-                ));
+                result.push_str(&suffix);
                 return result;
             }
             search_from = start + needle.len();
@@ -1807,6 +1837,10 @@ mod tests {
             slugify("L'aération à la grelinette"),
             "l-aeration-a-la-grelinette"
         );
+        assert_eq!(
+            slugify("Œillet d'Inde & Cœur de bœuf"),
+            "oeillet-d-inde-coeur-de-boeuf"
+        );
     }
 
     #[test]
@@ -1826,6 +1860,19 @@ mod tests {
                 initial_letter: "M".into(),
             },
             GlossaryEntry {
+                slug: "faim-d-azote".into(),
+                term: "Faim d'azote".into(),
+                category_key: "sol".into(),
+                category_label: "Sol".into(),
+                definition: "Blocage temporaire de l'azote.".into(),
+                chapter_number: "6.1".into(),
+                chapter_slug: "pailler-et-arroser".into(),
+                image: String::new(),
+                image_url: String::new(),
+                aliases: vec![],
+                initial_letter: "F".into(),
+            },
+            GlossaryEntry {
                 slug: "ph-du-sol".into(),
                 term: "pH (potentiel Hydrogène)".into(),
                 category_key: "sol".into(),
@@ -1839,9 +1886,10 @@ mod tests {
                 initial_letter: "P".into(),
             },
         ];
-        let html = "<p>Les mycorhizes aident la plante quand le pH est neutre (pas le philo).</p>";
+        let html = "<p>La faim d\u{2019}azote et les mycorhizes aident la plante quand le pH est neutre (pas le philo).</p>";
         let out = annotate_inline_glossary(html, "le-sol-vivant", &glossary);
         assert!(out.contains("data-glossary-img=\"/static/img/reseau-mycorhizes.webp?v=test\""));
+        assert!(out.contains(">faim d\u{2019}azote</button>"));
         assert!(out.contains(">mycorhizes</button>"));
         assert!(out.contains(">pH</button>"));
         assert!(out.contains("(pas le philo)"));

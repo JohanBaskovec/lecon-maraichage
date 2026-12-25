@@ -60,4 +60,4 @@ id = "myc-q5"
 kind = "boolean"
 prompt = "Vrai ou Faux : Une fois que des blocs de paille à pleurotes ou un lit de copeaux à strophaires ont fini de produire, le substrat épuisé doit être jeté à la déchetterie car il est toxique pour les légumes."
 answer = false
-explanation = "Faux ! Le substrat mycorhizé épuisé est au contraire un amendement organique fabuleux : prédigéré par les enzymes du champignon, il nourrit instantanément les vers de terre et enrichit vos planches."
+explanation = "Faux ! Le substrat mycélié épuisé est au contraire un amendement organique fabuleux : prédigéré par les enzymes du champignon, il nourrit instantanément les vers de terre et enrichit vos planches."

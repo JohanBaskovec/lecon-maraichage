@@ -63,7 +63,7 @@ if (host) {
         species = [
           { name: "Avoine de printemps", pct: 50, role: "Chevelu dense, gélif sous −6 °C" },
           { name: "Phacélie", pct: 30, role: "Neutre vis-à-vis des choux (zéro risque hernie)" },
-          { name: "Trèfle incarnat ou pois", pct: 20, role: "Apport d'azote pour les futurs choux gourmands" },
+          { name: "Pois fourrager de printemps (ou vesce de printemps)", pct: 20, role: "Apport d'azote pour les futurs choux gourmands, gélif sous −6 °C" },
         ];
         doseGPerM2 = 14;
       } else if (avoidLegume) {

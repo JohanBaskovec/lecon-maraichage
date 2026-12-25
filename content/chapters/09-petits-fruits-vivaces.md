@@ -1,6 +1,6 @@
 Jusqu'ici, nous avons surtout cultivé des légumes **annuels** : on sème au printemps, on récolte quelques mois plus tard, puis la plante meurt et tout recommence l'année suivante. C'est le cœur du potager productif, mais cela demande du travail chaque saison.
 
-Les **petits fruits, aromatiques et légumes vivaces** suivent une toute autre logique : vous les plantez **une seule fois** dans une zone calme en bordure du potager (hors de la rotation annuelle), et ils reviennent fidèlement pendant **3 à 15 ans** ! Pour un débutant, c'est le meilleur investissement temps/plaisir du jardin : des récoltes dès le mois d'avril (rhubarbe, ciboulette, oseille), puis des fraises et framboises tout l'été jusqu'aux gelées.
+Les **petits fruits, aromatiques et légumes vivaces** suivent une tout autre logique : vous les plantez **une seule fois** dans une zone calme en bordure du potager (hors de la rotation annuelle), et ils reviennent fidèlement pendant **3 à 15 ans** ! Pour un débutant, c'est le meilleur investissement temps/plaisir du jardin : des récoltes dès le mois d'avril (rhubarbe, ciboulette, oseille), puis des fraises et framboises tout l'été jusqu'aux gelées.
 
 {{figure:petits-fruits-vivaces.webp|Planche 1 — Trois piliers vivaces du potager manuel : à gauche un fraisier émettant un stolon qui s'enracine en jeune plant ; au centre un framboisier associant une vieille canne fruitière boisée et une jeune pousse verte de l'année ; à droite une touffe de ciboulette en fleur à côté du thym ligneux.|Illustration aquarelle botanique d'un fraisier avec stolon, d'un framboisier avec canne fruitière et jeune pousse, et de ciboulette avec thym}}
 
@@ -23,7 +23,7 @@ Le fraisier (*Fragaria × ananassa*) produit généreusement pendant **3 à 4 an
 - **Remontants** (ex. *Charlotte*, *Mara des Bois*) : des récoltes étalées de juin jusqu'aux premières gelées d'automne.
 
 Trois gestes scientifiques font toute la différence :
-1. **Planter le collet strictement au ras du sol** : le « cœur » (bourgeon central) ne doit jamais être enterré sous terre (risque de pourriture immédiate) ni laisser les racines à l'air libre.
+1. **Planter le collet strictement au ras du sol** : le « cœur » (bourgeon central) ne doit jamais être enterré sous terre (risque de pourriture immédiate), ni les racines laissées à l'air libre.
 2. **Pailler avec un matériau sec et propre** (paille sèche, paillette de lin ou aiguilles de pin) : les fruits ne touchent plus la terre humide, ce qui bloque la **pourriture grise (*Botrytis*)**.
 3. **Multiplier gratuitement par stolons** : en été, le pied mère lance de longues tiges rampantes (les **stolons**) portant des plantules. Glissez un petit godet rempli de terreau sous 2 ou 3 beaux stolons : dès qu'ils sont enracinés (3 semaines), coupez le cordon ombilical — vous avez de nouveaux plants gratuits pour renouveler votre planche tous les 3 ans !
 

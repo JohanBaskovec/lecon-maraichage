@@ -113,7 +113,7 @@ if (host) {
       shallowMsg:
         "Pas assez enterré ! Avec une tige grêle exposée, le chou se couche au premier coup de vent ou bascule sous le poids de sa future pomme.",
       deepMsg:
-        "Trop profond ! Ne recouvrez jamais le bourgeon central (le cœur) du chou : enseveli sous la terre humide, il borgne et ne pourra plus former de pomme.",
+        "Trop profond ! Ne recouvrez jamais le bourgeon central (le cœur) du chou : enseveli sous la terre humide, il devient borgne et ne pourra plus former de pomme.",
       callouts: [
         { y: 96, label: "Cœur (à dégager)" },
         { y: 138, label: "1res feuilles" },

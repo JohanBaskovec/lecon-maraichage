@@ -36,7 +36,7 @@ Un terreau juste humide comme pour des godets s'effondre dès qu'on démoule la 
 
 ## La couche chaude : chauffer ses semis à 20 °C sans électricité
 
-Dès le mois de février, comment faire germer des tomates, poivrons ou premiers radis dans un jardin sans serre chauffée ni câble électrique ? Les maraîchers parisiens du XIXe siècle ont perfectionné une méthode d'une efficacité redoutable : la **couche chaude**.
+Dès le mois de février, comment faire germer des tomates, poivrons ou premiers radis dans un jardin sans serre chauffée ni câble électrique ? Les maraîchers parisiens du XIXᵉ siècle ont perfectionné une méthode d'une efficacité redoutable : la **couche chaude**.
 
 {{figure:couche-chaude-chassis.webp|Planche 3 — Coupe d'une couche chaude sous châssis vitré en fin d'hiver : au fond, 35 cm de fumier frais pailleux en fermentation aérobie dégagent une douce chaleur continue ; au-dessus, 15 cm de terreau fin accueillent laitues, radis et jeunes tomates, tandis qu'une cale entrouvre la vitre pour évacuer l'excès de vapeur.|Illustration aquarelle en coupe d'une couche chaude dans un châssis en bois montrant la couche de fumier pailleux fumant, le terreau et les jeunes plants}}
 
