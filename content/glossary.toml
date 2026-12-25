@@ -30,6 +30,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Interaction biochimique entre plantes par l'émission de substances volatiles ou racinaires (par exemple les composés soufrés des œillets d'Inde contre certains nématodes, ou l'odeur du poireau qui perturbe la mouche de la carotte)."
 chapter_number = "5.2"
 chapter_slug = "plan-potager-associations-vivaces"
+image = "glossaire-allelopathie.webp"
 
 [[entries]]
 slug = "alternariose"
@@ -157,6 +158,7 @@ category_label = "Botanique & Graines"
 definition = "Substance très amère et toxique pouvant apparaître dans des courges ou courgettes issues de graines maison croisées par les abeilles avec une coloquinte ornementale."
 chapter_number = "8.2"
 chapter_slug = "quatre-saisons-et-graines"
+image = "legume-courgette.webp"
 
 [[entries]]
 slug = "cuticule"
@@ -166,6 +168,7 @@ category_label = "Botanique & Graines"
 definition = "Fine couche cireuse imperméable qui recouvre l'épiderme des feuilles et limite la perte d'eau. L'endurcissage dehors l'épaissit contre les UV et le vent."
 chapter_number = "4.2"
 chapter_slug = "semis-en-godets"
+image = "feuille-stomates-micro.webp"
 
 [[entries]]
 slug = "eclaircissage"
@@ -186,6 +189,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Pullulation encore plus forte d'un ravageur (ex. pucerons) après un traitement insecticide non sélectif qui a détruit ses prédateurs naturels plus lents à se reproduire."
 chapter_number = "7.1"
 chapter_slug = "auxiliaires-et-prevention"
+image = "auxiliaires-potager-planche.webp"
 
 [[entries]]
 slug = "endurcissage"
@@ -216,6 +220,7 @@ category_label = "Sol & Chimie"
 definition = "Blocage temporaire de l'azote minéral du sol par les micro-organismes lorsqu'on enfouit une matière très riche en carbone (paille, copeaux, BRF) : les légumes jaunissent. Toujours pailler en surface !"
 chapter_number = "6.1"
 chapter_slug = "pailler-et-arroser"
+image = "glossaire-faim-azote.webp"
 
 [[entries]]
 slug = "faux-semis"
@@ -257,6 +262,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Maladie des jeunes plantules en godets (champignons/oomycètes du sol) qui fait pincer et plier la tige au ras d'un terreau trop détrempé, froid et mal aéré."
 chapter_number = "4.2"
 chapter_slug = "semis-en-godets"
+image = "glossaire-fonte-semis.webp"
 
 [[entries]]
 slug = "glomerule"
@@ -320,6 +326,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Capacité d'un mur en pierre, d'une mare ou d'un sol humide à accumuler la chaleur le jour et à la restituer doucement la nuit, créant un microclimat précieux contre les gelées."
 chapter_number = "1.3"
 chapter_slug = "observer-son-terrain"
+image = "glossaire-inertie-thermique.webp"
 
 [[entries]]
 slug = "lacto-fermentation"
@@ -436,6 +443,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Mode de reproduction sans fécondation (notamment chez les femelles pucerons au printemps), permettant une multiplication fulgurante — mais qui attire vite coccinelles et syrphes."
 chapter_number = "7.1"
 chapter_slug = "auxiliaires-et-prevention"
+image = "glossaire-puceron.webp"
 
 [[entries]]
 slug = "photosynthese"
@@ -509,6 +517,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Repère climatique traditionnel marquant la fin habituelle des gelées tardives en plaine tempérée (à nuancer selon votre région) avant de planter tomates, haricots et courgettes."
 chapter_number = "8.1"
 chapter_slug = "calendrier-premiere-saison"
+image = "cultures-hiver-givre.webp"
 aliases = ["Saints de Glace"]
 
 [[entries]]
@@ -551,6 +560,7 @@ category_label = "Botanique & Graines"
 definition = "Pression interne de l'eau dans les cellules végétales qui rend les feuilles croquantes et fermes, maximale tôt le matin avant la transpiration de midi."
 chapter_number = "8.1"
 chapter_slug = "calendrier-premiere-saison"
+image = "glossaire-turgescence.webp"
 
 [[entries]]
 slug = "vivace-adventice"
@@ -637,6 +647,7 @@ category_label = "Botanique & Graines"
 definition = "Chute prématurée des fleurs (tomates, poivrons, haricots) sans formation de fruit, le plus souvent due à un pic de chaleur (> 32–34 °C) rendant le pollen temporairement stérile."
 chapter_number = "1.3"
 chapter_slug = "observer-son-terrain"
+image = "glossaire-coulure-fleurs.webp"
 
 [[entries]]
 slug = "drageon"
@@ -657,6 +668,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Substance naturelle (comme la silice de la prêle ou certains extraits végétaux) qui ne tue pas directement un champignon mais signale à la plante de renforcer ses propres parois cellulaires et défenses."
 chapter_number = "9.3"
 chapter_slug = "mythes-et-science-potager"
+image = "biocontrole-pnpp-jardin.webp"
 aliases = ["éliciteurs"]
 
 [[entries]]
@@ -744,6 +756,7 @@ category_label = "Botanique & Graines"
 definition = "Durée nécessaire entre le semis (ou repiquage) et la première récolte. En climat frais ou d'altitude, les variétés hâtives (cycle court) sécurisent la récolte avant les gelées d'automne."
 chapter_number = "10.1"
 chapter_slug = "choisir-varietes-et-graines"
+image = "varietes-catalogue-graines.webp"
 aliases = ["hâtive", "variété hâtive"]
 
 [[entries]]
@@ -798,6 +811,7 @@ category_label = "Sol & Chimie"
 definition = "Milieu privé d'oxygène (O₂). Indésirable dans le sol ou un purin (où elle provoque asphyxie et putréfaction), elle est au contraire indispensable en bocal de lactofermentation pour bloquer les moisissures et laisser travailler les bactéries lactiques."
 chapter_number = "10.4"
 chapter_slug = "conservation-lactofermentation"
+image = "glossaire-aerobiose-anaerobiose.webp"
 aliases = ["anaérobie"]
 
 [[entries]]
@@ -808,6 +822,7 @@ category_label = "Sol & Chimie"
 definition = "Mesure de laboratoire (en meq/100 g) indiquant la taille du réservoir électrostatique du complexe argilo-humique capable de retenir les cations nutritifs (Ca²⁺, K⁺, Mg²⁺, NH₄⁺). Faible (< 10) en sol sableux, élevée (> 20) en sol argilo-humifère."
 chapter_number = "11.2"
 chapter_slug = "passer-au-micro-maraichage"
+image = "science-ions-charges.webp"
 aliases = ["capacité d'échange cationique", "CEC"]
 
 [[entries]]
@@ -971,6 +986,7 @@ category_label = "Botanique & Graines"
 definition = "Exposition prolongée au froid hivernal (généralement 0 à 8 °C pendant plusieurs semaines) nécessaire aux plantes bisannuelles (carotte, betterave, poireau, oignon, chou) pour déclencher leur floraison l'année suivante."
 chapter_number = "13.2"
 chapter_slug = "maitrise-racines-alliacees"
+image = "glossaire-vernalisation.webp"
 
 [[entries]]
 slug = "photoperiode"
@@ -980,6 +996,7 @@ category_label = "Botanique & Graines"
 definition = "Durée quotidienne d'éclairement naturel qui pilote des étapes physiologiques majeures comme la bulbaison de l'oignon, la montaison des épinards ou l'entrée en période de Perséphone sous 10 h de jour."
 chapter_number = "13.2"
 chapter_slug = "maitrise-racines-alliacees"
+image = "glossaire-photoperiode.webp"
 
 [[entries]]
 slug = "monoique"
@@ -1010,6 +1027,7 @@ category_label = "Botanique & Graines"
 definition = "Blocage temporaire de la germination déclenché par une température de sol trop élevée (dès 24–25 °C chez la laitue et l'épinard). Se lève en faisant démarrer les graines 48–72 h à l'ombre fraîche (< 20 °C) ou 24 h au réfrigérateur humide."
 chapter_number = "13.4"
 chapter_slug = "maitrise-feuilles-legumineuses"
+image = "glossaire-thermodormance.webp"
 
 [[entries]]
 slug = "leghemoglobine"
@@ -1019,6 +1037,7 @@ category_label = "Botanique & Graines"
 definition = "Protéine rosée/rouge présente au cœur des nodosités actives des légumineuses (haricots, pois, fèves, trèfles), qui protège de l'oxygène l'enzyme nitrogénase fixant le diazote N₂ de l'air."
 chapter_number = "13.4"
 chapter_slug = "maitrise-feuilles-legumineuses"
+image = "mesclun-chicoree-nodosites.webp"
 
 [[entries]]
 slug = "fenetre-persephone"
@@ -1039,6 +1058,7 @@ category_label = "Sol & Chimie"
 definition = "Accumulation progressive de sels solubles (nitrates, sulfates, chlorures) en croûte blanchâtre à la surface des sols sous abri privés de pluie hivernale. Se corrige par lessivage hivernal (40–60 L/m²), engrais verts et compostage sobre."
 chapter_number = "14.2"
 chapter_slug = "conduite-serre-froide"
+image = "science-capillarite-osmose.webp"
 aliases = ["salinisation"]
 
 [[entries]]
@@ -1059,6 +1079,7 @@ category_label = "Botanique & Graines"
 definition = "Hormone végétale produite par les bourgeons terminaux qui circule vers le bas et s'accumule au niveau d'un nœud coupé lors du bouturage pour déclencher la formation du cal cicatriciel et des racines adventives."
 chapter_number = "15.1"
 chapter_slug = "multiplication-vegetative-bouturage"
+image = "boutures-romarin-cassis-sable.webp"
 aliases = ["auxines"]
 
 [[entries]]
@@ -1123,6 +1144,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Quantité d'eau (en mm/jour, soit L/m²/jour) perdue cumulativement par évaporation du sol et transpiration d'un couvert végétal bien alimenté : 2–3 mm/j au printemps, 4–6 mm/j en été, jusqu'à 7 mm/j en canicule."
 chapter_number = "16.2"
 chapter_slug = "irrigation-technique-reseau"
+image = "glossaire-etp.webp"
 aliases = ["évapotranspiration", "ETP"]
 
 [[entries]]
@@ -1143,6 +1165,7 @@ category_label = "Botanique & Graines"
 definition = "Hormone végétale gazeuse émise par les fruits climactériques (tomates, pommes, poires, melons) qui accélère le vieillissement, le jaunissement ou l'amertume des légumes sensibles stockés à proximité (salades, carottes, brocolis)."
 chapter_number = "16.3"
 chapter_slug = "ergonomie-recolte-lavage-stockage"
+image = "glossaire-ethylene.webp"
 
 [[entries]]
 slug = "marge-horaire"
@@ -1152,6 +1175,7 @@ category_label = "Outils & Gestes"
 definition = "Revenu dégagé par une culture divisé par l'ensemble des heures de travail qu'elle exige (implantation, soin, récolte, lavage et vente). En maraîchage manuel, c'est l'indicateur économique prioritaire devant le rendement au m²."
 chapter_number = "16.5"
 chapter_slug = "installer-microferme-economie"
+image = "outils-recolte-bottelage-champ.webp"
 
 [[entries]]
 slug = "compost"
@@ -1307,6 +1331,7 @@ category_label = "Sol & Chimie"
 definition = "Transformation progressive par les bactéries et champignons du sol de la matière organique (humus, compost, engrais verts) en ions minéraux directement assimilables par les racines."
 chapter_number = "16.4"
 chapter_slug = "bilan-fertilisation-organique-pro"
+image = "science-humus-compost.webp"
 
 [[entries]]
 slug = "osmose"
@@ -1386,6 +1411,7 @@ category_label = "Botanique & Graines"
 definition = "État de vie ralentie réversible d'une graine sèche dans son sachet (< 10 % d'eau) : il suffit d'eau, d'oxygène et de chaleur pour la réveiller, contrairement à la dormance physiologique verrouillée."
 chapter_number = "1.2"
 chapter_slug = "comment-pousse-une-plante"
+image = "schema-graine-coupe.webp"
 
 [[entries]]
 slug = "aerobiose"
@@ -1395,6 +1421,7 @@ category_label = "Sol & Chimie"
 definition = "Milieu bien oxygéné indispensable à la respiration des racines, des vers de terre, des champignons bénéfiques et d'un compostage sain sans odeur de putréfaction."
 chapter_number = "1.1"
 chapter_slug = "le-sol-vivant"
+image = "glossaire-aerobiose-anaerobiose.webp"
 aliases = ["aérobie", "aérobies"]
 
 [[entries]]
@@ -1427,6 +1454,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Part du rayonnement solaire réfléchie par une surface : un paillis clair (paille dorée, fort albédo) garde le sol 8 à 12 °C plus frais qu'une toile plastique noire ou un sol nu sombre."
 chapter_number = "17.2"
 chapter_slug = "maraichage-climat-chaud-sec"
+image = "glossaire-albedo.webp"
 
 [[entries]]
 slug = "inversion-thermique"
@@ -1501,6 +1529,7 @@ category_label = "Botanique & Graines"
 definition = "Réaction mécanique d'une plante au vent ou au brossage doux quotidien de sa cime : elle renforce la lignine de sa tige (+30 % d'épaisseur) et reste courte et trapue."
 chapter_number = "18.1"
 chapter_slug = "pepiniere-professionnelle-plants"
+image = "plant-trapu-vs-file.webp"
 
 [[entries]]
 slug = "cambium"
@@ -1552,6 +1581,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Bactérie naturelle de biocontrôle ciblant exclusivement les chenilles de papillons (piéride, noctuelle, pyrale) par ingestion, sans nuire aux abeilles ni aux coccinelles ; s'applique le soir hors UV."
 chapter_number = "18.3"
 chapter_slug = "biocontrole-pnpp-preuves"
+image = "glossaire-pieride.webp"
 aliases = ["Btk", "Bt"]
 
 [[entries]]
@@ -1573,6 +1603,7 @@ category_label = "Sol & Chimie"
 definition = "Rapport entre biomasse fongique et bactérienne du sol : les choux préfèrent une dominance bactérienne, la plupart des légumes un équilibre 1:1 (préservé par le non-travail), et les petits fruits/arbres une dominance fongique (BRF)."
 chapter_number = "19.2"
 chapter_slug = "microbiologie-sol-test-vess"
+image = "glossaire-ratio-fb-glomaline.webp"
 
 [[entries]]
 slug = "glomaline"
@@ -1582,6 +1613,7 @@ category_label = "Sol & Chimie"
 definition = "Glycoprotéine collante sécrétée par les champignons mycorhiziens qui soude durablement argiles, limons et humus en grumeaux poreux résistant à l'éclatement sous les pluies d'orage."
 chapter_number = "19.2"
 chapter_slug = "microbiologie-sol-test-vess"
+image = "glossaire-ratio-fb-glomaline.webp"
 
 [[entries]]
 slug = "test-vess"
@@ -1667,6 +1699,7 @@ category_label = "Sol & Chimie"
 definition = "Élément minéral secondaire situé au cœur même de chaque molécule de chlorophylle : sans magnésium, la plante jaunit entre les nervures et ne peut plus faire de photosynthèse."
 chapter_number = "1.1"
 chapter_slug = "le-sol-vivant"
+image = "carences-feuilles-comparaison.webp"
 aliases = ["MgO"]
 
 [[entries]]
@@ -1677,6 +1710,7 @@ category_label = "Sol & Chimie"
 definition = "Élément nutritif essentiel aux protéines et aux composés aromatiques des choux, de l'ail et de l'oignon. Sous forme de soufre mouillable, il sert aussi de fongicide de contact (attention aux brûlures au-dessus de 25 °C)."
 chapter_number = "1.1"
 chapter_slug = "le-sol-vivant"
+image = "legume-oignon.webp"
 aliases = ["soufre mouillable"]
 
 [[entries]]
@@ -1687,6 +1721,7 @@ category_label = "Sol & Chimie"
 definition = "Forme d'azote chargée positivement (cation), retenue par l'argile et l'humus sans être lessivée par la pluie ; particulièrement appréciée des petits fruits, arbres et sols riches en champignons."
 chapter_number = "1.1"
 chapter_slug = "le-sol-vivant"
+image = "science-ions-charges.webp"
 
 [[entries]]
 slug = "sable-limon-argile"
@@ -1728,6 +1763,7 @@ category_label = "Sol & Chimie"
 definition = "Ensemble des vides microscopiques et galeries entre les grumeaux d'un sol vivant : idéalement 50 % du volume d'une bonne terre (moitié air pour la respiration des racines, moitié eau utile)."
 chapter_number = "1.1"
 chapter_slug = "le-sol-vivant"
+image = "sol-vivant-coupe.webp"
 
 [[entries]]
 slug = "enzyme"
@@ -1737,6 +1773,7 @@ category_label = "Sol & Chimie"
 definition = "Protéine biologique spécialisée agissant comme un minuscule « ciseau chimique » : les microbes du sol sécrètent des enzymes pour digérer paille et bois en humus, et celles des légumes doivent être stoppées par blanchiment avant congélation."
 chapter_number = "1.1"
 chapter_slug = "le-sol-vivant"
+image = "science-humus-compost.webp"
 
 [[entries]]
 slug = "symbiose"
@@ -1746,6 +1783,7 @@ category_label = "Sol & Chimie"
 definition = "Alliance durable à bénéfice réciproque entre deux êtres vivants : par exemple une plante qui donne du sucre (glucose) à un champignon mycorhizien ou à une bactérie Rhizobium en échange d'eau, de phosphore ou d'azote."
 chapter_number = "1.1"
 chapter_slug = "le-sol-vivant"
+image = "reseau-mycorhizes.webp"
 aliases = ["symbiotique"]
 
 [[entries]]
@@ -1777,6 +1815,7 @@ category_label = "Sol & Chimie"
 definition = "Engorgement prolongé d'un sol par de l'eau stagnante qui chasse l'oxygène, asphyxie les racines et donne à la terre une teinte gris-bleutée parsemée de taches rouille (révélée par renoncule rampante et prêle)."
 chapter_number = "19.1"
 chapter_slug = "plantes-bio-indicatrices-atlas"
+image = "ortie-rumex-prele-mouron-sol.webp"
 aliases = ["hydromorphe"]
 
 [[entries]]
@@ -1787,6 +1826,7 @@ category_label = "Sol & Chimie"
 definition = "« Pince moléculaire » formée par les acides humiques du compost qui protège le fer et les oligo-éléments contre le blocage par le calcaire, les gardant assimilables par les racines même à pH élevé."
 chapter_number = "12.3"
 chapter_slug = "rehabiliter-sols-difficiles"
+image = "carences-feuilles-comparaison.webp"
 
 [[entries]]
 slug = "lithothamne-dolomie"
@@ -1879,6 +1919,7 @@ category_label = "Botanique & Graines"
 definition = "Verrou biologique interne empêchant une graine de germer même en présence d'eau tant qu'un signal naturel précis n'a pas été reçu (période de froid hivernal, flash de lumière ou température fraîche)."
 chapter_number = "1.2"
 chapter_slug = "comment-pousse-une-plante"
+image = "schema-graine-coupe.webp"
 
 [[entries]]
 slug = "racine-pivotante"
@@ -1953,6 +1994,7 @@ category_label = "Botanique & Graines"
 definition = "Stade clé juste après la pollinisation où la fleur fanée laisse place à un minuscule fruit qui commence à grossir (son échec par froid ou canicule > 34 °C s'appelle la coulure)."
 chapter_number = "7.1"
 chapter_slug = "auxiliaires-et-prevention"
+image = "glossaire-pollinisation.webp"
 
 [[entries]]
 slug = "autogame-allogame"
@@ -1994,6 +2036,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Mode de culture officiel interdisant tout engrais chimique de synthèse, herbicide, pesticide de synthèse et OGM, reposant sur la fertilité du sol vivant, les rotations et les semences biologiques."
 chapter_number = "4.1"
 chapter_slug = "lire-un-sachet-et-semer"
+image = "graines-reproductibles-sachets.webp"
 aliases = ["AB"]
 
 [[entries]]
@@ -2072,17 +2115,6 @@ chapter_slug = "tracer-une-planche"
 image = "planche-permanente-coupe.webp"
 
 [[entries]]
-slug = "chassis-cloche"
-term = "Châssis froid, cloche & tunnel nantais"
-category_key = "gestes"
-category_label = "Outils & Gestes"
-definition = "Petits abris non chauffés (coffre bois vitré, cloche individuelle ou tunnel bas à arceaux) qui captent la chaleur du soleil et gagnent 3 à 5 semaines de précocité au printemps comme à l'automne."
-chapter_number = "8.2"
-chapter_slug = "quatre-saisons-et-graines"
-image = "glossaire-chassis-cloche.webp"
-aliases = ["châssis", "cloche", "tunnel nantais"]
-
-[[entries]]
 slug = "voile-p30"
 term = "Voile P30 (voile d'hivernage)"
 category_key = "gestes"
@@ -2103,17 +2135,6 @@ chapter_number = "3.1"
 chapter_slug = "tracer-une-planche"
 image = "schema-voies-compostage.webp"
 aliases = ["fermentation", "thermophile"]
-
-[[entries]]
-slug = "decoction-infusion"
-term = "Décoction, infusion & macération"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Trois façons d'extraire les principes d'une plante : macération (trempage à froid 24 h), infusion (eau frémissante versée sur les feuilles), décoction (ébullition prolongée 20–30 min, indispensable pour extraire la silice de la prêle)."
-chapter_number = "18.3"
-chapter_slug = "biocontrole-pnpp-preuves"
-image = "glossaire-decoction-infusion.webp"
-aliases = ["décoction"]
 
 [[entries]]
 slug = "sub-irrigation-fertigation"
@@ -2189,17 +2210,6 @@ image = "glossaire-pieride.webp"
 aliases = ["piéride"]
 
 [[entries]]
-slug = "mouche-carotte-poireau"
-term = "Mouche de la carotte & mineuse du poireau"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Deux petites mouches dont les larves creusent des galeries dans les racines de carottes ou les fûts de poireaux : la parade la plus fiable à 99 % reste le filet anti-insectes maille 0,8 mm posé dès le semis/repiquage."
-chapter_number = "13.2"
-chapter_slug = "maitrise-racines-alliacees"
-image = "ravageurs-doryphore-mouche.webp"
-aliases = ["mouche de la carotte", "mouche du poireau", "mineuse", "teigne"]
-
-[[entries]]
 slug = "taupin"
 term = "Taupin (ver fil de fer)"
 category_key = "ecologie"
@@ -2227,6 +2237,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Microscopique « graine » de survie et de dissémination des champignons (mildiou, oïdium, mais aussi pleurotes et shiitakés !) ou de certaines bactéries (Clostridium botulinum), très résistante au froid et au sec."
 chapter_number = "2.2"
 chapter_slug = "affuter-et-entretenir"
+image = "maladies-feuilles-diagnostic.webp"
 
 [[entries]]
 slug = "prophylaxie"
@@ -2237,39 +2248,6 @@ definition = "Ensemble des gestes préventifs simples qui empêchent une maladie
 chapter_number = "7.1"
 chapter_slug = "auxiliaires-et-prevention"
 image = "prophylaxie-aeration-tomate.webp"
-
-[[entries]]
-slug = "maladies-vasculaires"
-term = "Verticilliose, fusariose, rouille & cladosporiose"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Principales maladies cryptogamiques (champignons) : verticilliose et fusariose bouchent les vaisseaux depuis le sol (parées par rotation/greffage) ; la rouille fait des pustules orange sur poireau/ail ; la cladosporiose tache les feuilles de tomate en serre mal ventilée."
-chapter_number = "14.2"
-chapter_slug = "conduite-serre-froide"
-image = "maladies-feuilles-diagnostic.webp"
-aliases = ["verticilliose", "fusariose", "rouille", "cladosporiose"]
-
-[[entries]]
-slug = "auxiliaires-cles"
-term = "Coccinelle, syrphe, chrysope & carabe"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Les quatre grands gardiens naturels du potager : larves de coccinelles, de syrphes (mouches rayées imitant les guêpes) et de chrysopes dévorent chacune des centaines de pucerons, tandis que le carabe nocturne chasse limaces et œufs au sol."
-chapter_number = "7.1"
-chapter_slug = "auxiliaires-et-prevention"
-image = "auxiliaires-potager-planche.webp"
-aliases = ["coccinelle", "syrphe", "chrysope", "carabe"]
-
-[[entries]]
-slug = "savon-noir-bicarbonate"
-term = "Savon noir potassique & bicarbonate de potassium"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Deux outils doux de biocontrôle : le savon noir (1,5–3 % en eau douce) agit par contact sur les pucerons (et sert de mouillant) ; le bicarbonate de potassium (4 g/L le soir < 22 °C) stoppe l'oïdium sans saliniser le sol."
-chapter_number = "18.3"
-chapter_slug = "biocontrole-pnpp-preuves"
-image = "glossaire-savon-noir-bicarbonate.webp"
-aliases = ["savon noir", "bicarbonate", "mouillant"]
 
 [[entries]]
 slug = "vannage-battage"
@@ -2300,6 +2278,7 @@ category_label = "Sol & Chimie"
 definition = "Mesure de la concentration totale en sels minéraux dissous dans un terreau ou un sol de serre : trop élevée (salinisation), elle inverse l'osmose et brûle les jeunes radicelles."
 chapter_number = "14.2"
 chapter_slug = "conduite-serre-froide"
+image = "schema-microclimat-serre.webp"
 aliases = ["EC"]
 
 [[entries]]
@@ -2321,6 +2300,7 @@ category_label = "Outils & Gestes"
 definition = "Les repères clés d'installation en France : UTH (1 travailleur temps plein), BPREA (diplôme agricole ouvrant droit aux aides DJA), MSA (sécurité sociale agricole), RENETA (réseau d'espaces-tests pour tester son activité sans risque) et AMAP (paniers engagés en circuit court)."
 chapter_number = "16.5"
 chapter_slug = "installer-microferme-economie"
+image = "outils-micro-maraichage.webp"
 aliases = ["UTH", "BPREA", "DJA", "MSA", "RENETA", "AMAP"]
 
 [[entries]]
@@ -2331,6 +2311,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "ADIVALOR est la filière française officielle de collecte et recyclage des films plastiques agricoles en fin de vie ; le SPANC contrôle l'assainissement non collectif des eaux usées domestiques de maison (distinct de l'eau claire de lavage des légumes)."
 chapter_number = "20.2"
 chapter_slug = "eau-hors-reseau-plastiques"
+image = "cuve-pluie-filtre-phytoepuration.webp"
 aliases = ["ADIVALOR", "SPANC"]
 
 [[entries]]
@@ -2384,6 +2365,7 @@ category_label = "Outils & Gestes"
 definition = "Coopérative locale d'agriculteurs permettant d'acheter et de partager ensemble des machines coûteuses ou ponctuelles (broyeur de branches, décompacteur, arracheuse, remorque), divisant fortement l'endettement individuel."
 chapter_number = "16.6"
 chapter_slug = "mecanisation-automatisation-couts"
+image = "schema-mecanisation-echelles.webp"
 aliases = ["CUMA"]
 
 [[entries]]
@@ -2394,6 +2376,7 @@ category_label = "Botanique & Graines"
 definition = "Culture de plantes sans terre dont les racines baignent dans un substrat inerte irrigué par une solution minérale nutritive pilotée (pH/EC) : forts rendements et économie d'eau, mais non éligible au label Agriculture Biologique européen."
 chapter_number = "16.6"
 chapter_slug = "mecanisation-automatisation-couts"
+image = "automatisation-serre-irrigation.webp"
 aliases = ["hors-sol"]
 
 [[entries]]
@@ -2890,3 +2873,201 @@ chapter_number = "5.1"
 chapter_slug = "grandes-familles-legumes"
 image = "legume-betterave.webp"
 aliases = ["Amaranthacée", "Amaranthacées", "Chénopodiacée", "Chénopodiacées"]
+
+[[entries]]
+slug = "coccinelle"
+term = "Coccinelle (adulte & larve)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Coléoptère auxiliaire emblématique du potager. Sa larve allongée gris-ardoise tachée d'orange (à ne jamais écraser !) est encore plus vorace que l'adulte : elle consomme jusqu'à 100 à 150 pucerons par jour dès le printemps."
+chapter_number = "7.1"
+chapter_slug = "auxiliaires-et-prevention"
+image = "glossaire-coccinelle.webp"
+aliases = ["coccinelle", "coccinelles"]
+
+[[entries]]
+slug = "syrphe"
+term = "Syrphe (adulte & larve)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Petite mouche rayée jaune et noir pratiquant le vol stationnaire devant les fleurs (totalement inoffensive : elle ne pique pas). L'adulte pollinise les ombellifères (aneth, fenouil, coriandre), tandis que sa larve vert translucide sans pattes dévore 400 à 700 pucerons avant sa nymphose."
+chapter_number = "7.1"
+chapter_slug = "auxiliaires-et-prevention"
+image = "glossaire-syrphe.webp"
+aliases = ["syrphe", "syrphes"]
+
+[[entries]]
+slug = "chrysope"
+term = "Chrysope (demoiselle aux yeux d'or)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Insecte vert pâle aux ailes finement nervurées en dentelle et aux yeux dorés, actif au crépuscule. Elle pond des œufs blancs caractéristiques au bout d'un fin fil de soie sous les feuilles ; sa larve (« lion des pucerons ») décime pucerons, acariens, thrips et œufs d'aleurodes."
+chapter_number = "7.1"
+chapter_slug = "auxiliaires-et-prevention"
+image = "glossaire-chrysope.webp"
+aliases = ["chrysope", "chrysopes"]
+
+[[entries]]
+slug = "carabe"
+term = "Carabe doré"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Grand coléoptère coureur aux reflets vert métallique et bronze qui chasse la nuit au ras du sol. Prédateur redoutable des limaces, œufs d'escargots, taupins et chenilles noctuelles : il prospère dès qu'on lui laisse paillis, pierres plates et zones non bêchées."
+chapter_number = "7.1"
+chapter_slug = "auxiliaires-et-prevention"
+image = "glossaire-carabe.webp"
+aliases = ["carabe", "carabes"]
+
+[[entries]]
+slug = "chassis-froid"
+term = "Châssis froid"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Coffre bas en bois surmonté d'un couvercle vitré ou en polycarbonate incliné vers le sud, sans chauffage artificiel. Il fait gagner +3 à +5 °C dès février-mars pour avancer radis, laitues et semis en godets — penser impérativement à entrebâiller le couvercle dès que le soleil chauffe."
+chapter_number = "8.2"
+chapter_slug = "quatre-saisons-et-graines"
+image = "glossaire-chassis-froid.webp"
+aliases = ["châssis", "châssis froid"]
+
+[[entries]]
+slug = "cloche-forcage"
+term = "Cloche de forçage"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Abri individuel transparent en verre ou plastique épais posé sur un jeune plant frileux (salade précoce, courgette, melon) pour le protéger des gelées blanches, du vent froid et des limaces tout en créant un mini effet de serre. À soulever ou aérer en journée ensoleillée."
+chapter_number = "8.2"
+chapter_slug = "quatre-saisons-et-graines"
+image = "glossaire-cloche-forcage.webp"
+aliases = ["cloche", "cloches"]
+
+[[entries]]
+slug = "tunnel-nantais"
+term = "Tunnel nantais"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Abri bas formé d'arceaux métalliques espacés de 1,5 m et recouverts d'un film plastique tendu (ou d'un voile P17/P30) sur toute la longueur d'une planche de 80 cm. Idéal pour hâter carottes, navets, épinards et fraises avec un relevage latéral rapide pour aérer."
+chapter_number = "8.2"
+chapter_slug = "quatre-saisons-et-graines"
+image = "glossaire-tunnel-nantais.webp"
+aliases = ["tunnel nantais"]
+
+[[entries]]
+slug = "verticilliose"
+term = "Verticilliose"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie vasculaire causée par un champignon du sol (Verticillium) qui bouche les vaisseaux de sève des tomates, aubergines, pommes de terre et fraisiers, provoquant jaunissement en V et flétrissement d'un côté des feuilles. Prévention : rotation longue (4 ans) et éviter les fraisiers après Solanacées."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+image = "glossaire-verticilliose.webp"
+aliases = ["verticilliose"]
+
+[[entries]]
+slug = "fusariose"
+term = "Fusariose"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Champignon vasculaire du sol (Fusarium) favorisé par la chaleur, attaquant tomates, melons, pois et haricots : les feuilles basses jaunissent puis la plante flétrit brusquement malgré un sol humide, avec des stries brunes visibles dans la tige coupée. Prévention : variétés résistantes, greffage, bon drainage et rotation."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+image = "glossaire-fusariose.webp"
+aliases = ["fusariose"]
+
+[[entries]]
+slug = "rouille-plantes"
+term = "Rouille (maladie des plantes)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie fongique très reconnaissable à ses petites pustules poudreuses orange-rouille sur les feuilles de poireau, ail, ciboulette, haricot ou fève. Favorisée par l'humidité stagnante et les excès d'azote ; on la limite en espaçant les rangs, en arrosant au pied et avec une décoction de prêle préventive."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+image = "glossaire-rouille-plantes.webp"
+aliases = ["rouille du poireau", "rouille des plantes"]
+
+[[entries]]
+slug = "cladosporiose"
+term = "Cladosporiose"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie foliaire classique des tomates sous serre trop humide (> 85 % d'hygrométrie) : taches jaune pâle sur le dessus des feuilles doublées d'un feutrage velouté brun-olive au revers. Prévention : aérer très tôt le matin, effeuiller le bas des pieds et semer des variétés tolérantes."
+chapter_number = "14.2"
+chapter_slug = "conduite-serre-froide"
+image = "glossaire-cladosporiose.webp"
+aliases = ["cladosporiose"]
+
+[[entries]]
+slug = "mouche-carotte"
+term = "Mouche de la carotte"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Petite mouche noire à tête jaune (Psila rosae) attirée par l'odeur des fanes froissées de carotte, panais ou céleri. Son asticot creuse des galeries couleur rouille qui rendent la racine amère et impropre à la garde. Parade absolue : filet maille 0,8 mm dès le semis et voisinage de poireaux/oignons."
+chapter_number = "13.2"
+chapter_slug = "maitrise-racines-alliacees"
+image = "glossaire-mouche-carotte.webp"
+aliases = ["mouche de la carotte"]
+
+[[entries]]
+slug = "mineuse-poireau"
+term = "Mineuse & teigne du poireau"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Deux ravageurs redoutables du poireau : la mouche mineuse (Phytomyza gymnostoma) laisse des piqûres blanches alignées en pointillés sur les feuilles puis des pupes brunes en grain de riz dans le fût ; la chenille de la teigne perfore le cœur. Protection n° 1 : filet maille fine 0,8 mm durant les vols de printemps et d'automne."
+chapter_number = "13.2"
+chapter_slug = "maitrise-racines-alliacees"
+image = "glossaire-mineuse-poireau.webp"
+aliases = ["mineuse du poireau", "mouche mineuse", "teigne du poireau"]
+
+[[entries]]
+slug = "decoction"
+term = "Décoction (végétale)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Préparation naturelle obtenue en laissant tremper une plante fibreuse (notamment la prêle riche en silice) 24 h dans l'eau froide puis en la faisant frémir 20 à 30 minutes à couvert avant filtration. Pulvérisée diluée, la décoction de prêle renforce préventivement les parois foliaires contre les champignons."
+chapter_number = "18.3"
+chapter_slug = "biocontrole-pnpp-preuves"
+image = "glossaire-decoction-infusion.webp"
+aliases = ["décoction"]
+
+[[entries]]
+slug = "infusion-vegetale"
+term = "Infusion végétale"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Extraction douce des principes volatils d'une plante tendre ou aromatique (camomille, tanaisie, ail, sauge) en versant de l'eau frémissante dessus puis en laissant infuser à couvert 15 à 30 minutes sans faire bouillir. S'utilise refroidie et filtrée en pulvérisation rapide."
+chapter_number = "18.3"
+chapter_slug = "biocontrole-pnpp-preuves"
+image = "glossaire-decoction-infusion.webp"
+aliases = ["infusion"]
+
+[[entries]]
+slug = "maceration"
+term = "Macération (à froid)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Trempage de plantes fraîches hachées dans l'eau froide (de pluie de préférence) pendant 12 à 48 heures maximum, avant que la fermentation ne démarre (contrairement au purin qui fermente 1 à 2 semaines). La macération courte d'ortie ou d'ail s'utilise diluée comme répulsif doux."
+chapter_number = "18.3"
+chapter_slug = "biocontrole-pnpp-preuves"
+image = "purins-plantes-jardin.webp"
+aliases = ["macération"]
+
+[[entries]]
+slug = "savon-noir"
+term = "Savon noir potassique"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Savon mou liquide à base d'huile végétale et de potasse (sans solvant ni parfum). Dilué à 2–5 % en pulvérisation le soir (hors plein soleil et hors présence d'abeilles), il agit par contact physique en dissolvant la cuticule cireuse des pucerons, cochenilles et aleurodes."
+chapter_number = "18.3"
+chapter_slug = "biocontrole-pnpp-preuves"
+image = "glossaire-savon-noir-bicarbonate.webp"
+aliases = ["savon noir", "savon noir potassique"]
+
+[[entries]]
+slug = "bicarbonate-potassium"
+term = "Bicarbonate de potassium"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Sel minéral basique (à préférer au bicarbonate de sodium qui accumule du sel nocif dans le sol) dilué à 3–5 g/L avec une goutte de savon noir. En modifiant le pH en surface des feuilles, il bloque préventivement la germination des spores d'oïdium sur courgettes, concombres et melons."
+chapter_number = "18.3"
+chapter_slug = "biocontrole-pnpp-preuves"
+image = "glossaire-savon-noir-bicarbonate.webp"
+aliases = ["bicarbonate de potassium", "bicarbonate"]

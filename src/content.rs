@@ -81,6 +81,15 @@ pub struct GlossaryEntry {
     pub image_url: String,
     #[serde(default)]
     pub aliases: Vec<String>,
+    #[serde(default)]
+    pub initial_letter: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct CropLink {
+    pub label: String,
+    #[serde(default)]
+    pub slug: String,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -144,6 +153,22 @@ pub struct CropEntry {
     pub storage_tip: String,
     pub chapter_slug: String,
     pub chapter_number: String,
+    #[serde(skip)]
+    pub companion_links: Vec<CropLink>,
+    #[serde(skip)]
+    pub avoid_links: Vec<CropLink>,
+    #[serde(skip)]
+    pub key_gesture_html: String,
+    #[serde(skip)]
+    pub main_issue_html: String,
+    #[serde(skip)]
+    pub harvest_tip_html: String,
+    #[serde(skip)]
+    pub storage_tip_html: String,
+    #[serde(skip)]
+    pub companions_reason_html: String,
+    #[serde(skip)]
+    pub avoid_reason_html: String,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -181,6 +206,16 @@ pub struct DiagnosticCase {
     pub prevention: String,
     pub chapter_slug: String,
     pub chapter_number: String,
+    #[serde(skip)]
+    pub symptom_html: String,
+    #[serde(skip)]
+    pub quick_check_html: String,
+    #[serde(skip)]
+    pub cause_html: String,
+    #[serde(skip)]
+    pub action_now_html: String,
+    #[serde(skip)]
+    pub prevention_html: String,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -488,7 +523,13 @@ impl CourseCatalog {
                 g.image_url = asset_url(&img_path);
                 referenced_images.insert(g.image.clone());
             }
+            g.initial_letter = slugify(&g.term)
+                .chars()
+                .find(|c| c.is_ascii_alphabetic())
+                .map(|c| c.to_ascii_uppercase().to_string())
+                .unwrap_or_else(|| "#".to_string());
         }
+        glossary.sort_by_key(|g| slugify(&g.term));
 
         for m in manifest.modules {
             let mut ch_summaries = Vec::new();
@@ -686,6 +727,45 @@ impl CourseCatalog {
             }
         }
 
+        // Resolve clickable links for companions/avoid and annotate inline glossary tooltips on crop cards
+        for c in &mut crops {
+            c.companion_links = c
+                .companions
+                .iter()
+                .map(|label| CropLink {
+                    label: label.clone(),
+                    slug: resolve_crop_slug(label, &seen_crop_slugs)
+                        .filter(|s| s != &c.slug)
+                        .unwrap_or_default(),
+                })
+                .collect();
+            c.avoid_links = c
+                .avoid
+                .iter()
+                .map(|label| CropLink {
+                    label: label.clone(),
+                    slug: resolve_crop_slug(label, &seen_crop_slugs)
+                        .filter(|s| s != &c.slug)
+                        .unwrap_or_default(),
+                })
+                .collect();
+            c.key_gesture_html =
+                annotate_inline_glossary(&escape_html(&c.key_gesture), &c.chapter_slug, &glossary);
+            c.main_issue_html =
+                annotate_inline_glossary(&escape_html(&c.main_issue), &c.chapter_slug, &glossary);
+            c.harvest_tip_html =
+                annotate_inline_glossary(&escape_html(&c.harvest_tip), &c.chapter_slug, &glossary);
+            c.storage_tip_html =
+                annotate_inline_glossary(&escape_html(&c.storage_tip), &c.chapter_slug, &glossary);
+            c.companions_reason_html = annotate_inline_glossary(
+                &escape_html(&c.companions_reason),
+                &c.chapter_slug,
+                &glossary,
+            );
+            c.avoid_reason_html =
+                annotate_inline_glossary(&escape_html(&c.avoid_reason), &c.chapter_slug, &glossary);
+        }
+
         let mut seen_diag_cats = HashSet::new();
         for cat in &diagnostics_categories {
             if !seen_diag_cats.insert(cat.id.as_str()) {
@@ -720,6 +800,16 @@ impl CourseCatalog {
                 d.image_url = asset_url(&img_path);
                 referenced_images.insert(d.image.clone());
             }
+            d.symptom_html =
+                annotate_inline_glossary(&escape_html(&d.symptom), &d.chapter_slug, &glossary);
+            d.quick_check_html =
+                annotate_inline_glossary(&escape_html(&d.quick_check), &d.chapter_slug, &glossary);
+            d.cause_html =
+                annotate_inline_glossary(&escape_html(&d.cause), &d.chapter_slug, &glossary);
+            d.action_now_html =
+                annotate_inline_glossary(&escape_html(&d.action_now), &d.chapter_slug, &glossary);
+            d.prevention_html =
+                annotate_inline_glossary(&escape_html(&d.prevention), &d.chapter_slug, &glossary);
         }
 
         let mut seen_months = HashSet::new();
@@ -1634,6 +1724,50 @@ fn replace_glossary_in_text<'a>(
     text.to_string()
 }
 
+fn resolve_crop_slug(label: &str, valid_slugs: &HashSet<String>) -> Option<String> {
+    let key = slugify(label);
+    if valid_slugs.contains(&key) {
+        return Some(key);
+    }
+    let mapped = match key.as_str() {
+        "haricot" | "haricots" => "haricot-vert",
+        "pois" | "petits-pois" => "petit-pois",
+        "chou" | "choux" => "chou-pomme-kale",
+        "courge" | "courges" | "courge-coureuse" => "courge-potimarron",
+        "fraisier" | "fraisiers" => "fraise",
+        "ail" | "echalote" | "echalotes" => "ail-echalote",
+        "basilic" => "basilic-annuelles",
+        "persil" | "ciboulette" => "persil-ciboulette",
+        "thym" | "sauge" | "sarriette" | "romarin" | "aromatiques-vivaces" => "aromatiques-vivaces",
+        "aneth" | "coriandre" => "aneth-coriandre",
+        "mais" | "mais-doux" => "mais-doux",
+        "poivron" | "piment" => "poivron-piment",
+        "roquette" | "mesclun" => "roquette-mesclun",
+        "rhubarbe" => "rhubarbe-vivaces",
+        "cassis" | "groseillier" => "cassis-groseillier",
+        "chicoree" | "scarole" => "chicoree-scarole",
+        "pommes-de-terre" => "pomme-de-terre",
+        "tomates" => "tomate",
+        "carottes" => "carotte",
+        "oignons" => "oignon",
+        "poireaux" => "poireau",
+        "laitues" => "laitue",
+        "epinards" => "epinard",
+        "feves" => "feve",
+        "navets" => "navet",
+        "betteraves" => "betterave",
+        "blettes" => "blette",
+        "courgettes" => "courgette",
+        "concombres" => "concombre",
+        "aubergines" => "aubergine",
+        _ => "",
+    };
+    if !mapped.is_empty() && valid_slugs.contains(mapped) {
+        return Some(mapped.to_string());
+    }
+    None
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -1664,6 +1798,7 @@ mod tests {
                 image: "reseau-mycorhizes.webp".into(),
                 image_url: "/static/img/reseau-mycorhizes.webp?v=test".into(),
                 aliases: vec![],
+                initial_letter: "M".into(),
             },
             GlossaryEntry {
                 slug: "ph-du-sol".into(),
@@ -1676,6 +1811,7 @@ mod tests {
                 image: String::new(),
                 image_url: String::new(),
                 aliases: vec!["pH".into()],
+                initial_letter: "P".into(),
             },
         ];
         let html = "<p>Les mycorhizes aident la plante quand le pH est neutre (pas le philo).</p>";

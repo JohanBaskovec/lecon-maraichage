@@ -105,6 +105,19 @@
           <button type="button" class="pill-btn" aria-pressed="false" data-crop-diff="facile">Débutant (facile)</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-crop-diff="intermediaire">Intermédiaire</button>
         </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par famille botanique">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-crop-family="all">Toutes familles</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-family="solanacees">Solanacées</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-family="brassicacees">Brassicacées</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-family="fabacees">Fabacées</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-family="cucurbitacees">Cucurbitacées</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-family="alliacees">Alliacées</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-family="apiacees">Apiacées</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-family="asteracees">Astéracées</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-family="amaranthacees">Amaranthacées</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-crop-family="autres">Autres &amp; vivaces</button>
+        </div>
       </div>
 
       <p class="glossary-count" id="crops-count" aria-live="polite">{{ crops.len() }} fiches affichées</p>
@@ -119,7 +132,7 @@
         data-difficulty="{{ c.difficulty }}"
         data-category="{{ c.category }}"
         data-family="{{ c.family_key }}"
-        data-search="{{ c.name }} {{ c.family }} {{ c.mode }} {{ c.key_gesture }} {{ c.main_issue }} {{ c.storage_tip }}"
+        data-search="{{ c.name }} {{ c.family }} {{ c.mode }} {{ c.key_gesture }} {{ c.main_issue }} {{ c.storage_tip }} {{ c.companions_reason }} {{ c.avoid_reason }}"
       >
         {% if !c.image_url.is_empty() %}
         <div class="crop-card-thumb">
@@ -158,20 +171,20 @@
         </dl>
 
         <div class="crop-notes">
-          <p><strong>Geste clé :</strong> {{ c.key_gesture }}</p>
-          <p><strong>Vigilance bio :</strong> {{ c.main_issue }}</p>
-          <p><strong>Récolte :</strong> {{ c.harvest_tip }}</p>
-          <p><strong>Garde :</strong> {{ c.storage_tip }}</p>
+          <p><strong>Geste clé :</strong> {{ c.key_gesture_html|safe }}</p>
+          <p><strong>Vigilance bio :</strong> {{ c.main_issue_html|safe }}</p>
+          <p><strong>Récolte :</strong> {{ c.harvest_tip_html|safe }}</p>
+          <p><strong>Garde :</strong> {{ c.storage_tip_html|safe }}</p>
         </div>
 
         <div class="crop-companions">
           <div class="comp-ok">
-            <strong>Alliés :</strong> {% for comp in c.companions %}{% if !loop.first %}, {% endif %}{{ comp }}{% endfor %}
-            {% if !c.companions_reason.is_empty() %}<span class="comp-why">{{ c.companions_reason }}</span>{% endif %}
+            <strong>Alliés :</strong> {% for item in c.companion_links %}{% if !loop.first %}, {% endif %}{% if !item.slug.is_empty() %}<a class="comp-link" href="#legume-{{ item.slug }}">{{ item.label }}</a>{% else %}{{ item.label }}{% endif %}{% endfor %}
+            {% if !c.companions_reason_html.is_empty() %}<span class="comp-why">{{ c.companions_reason_html|safe }}</span>{% endif %}
           </div>
           <div class="comp-no">
-            <strong>À éloigner :</strong> {% for av in c.avoid %}{% if !loop.first %}, {% endif %}{{ av }}{% endfor %}
-            {% if !c.avoid_reason.is_empty() %}<span class="comp-why">{{ c.avoid_reason }}</span>{% endif %}
+            <strong>À éloigner :</strong> {% for item in c.avoid_links %}{% if !loop.first %}, {% endif %}{% if !item.slug.is_empty() %}<a class="comp-link" href="#legume-{{ item.slug }}">{{ item.label }}</a>{% else %}{{ item.label }}{% endif %}{% endfor %}
+            {% if !c.avoid_reason_html.is_empty() %}<span class="comp-why">{{ c.avoid_reason_html|safe }}</span>{% endif %}
           </div>
         </div>
 

@@ -742,6 +742,58 @@ figure.has-zoom-hint:hover .zoom-hint {
   color: var(--ink-soft);
 }
 
+.comp-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 2px;
+  font-weight: 600;
+}
+
+.comp-link:hover,
+.comp-link:focus-visible {
+  text-decoration-style: solid;
+}
+
+.glossary-alpha-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem;
+  margin-top: 0.55rem;
+}
+
+.alpha-btn {
+  min-width: 1.9rem;
+  padding: 0.25rem 0.45rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--paper-card);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.alpha-btn:hover:not(:disabled),
+.alpha-btn:focus-visible:not(:disabled) {
+  border-color: var(--forest);
+  color: var(--forest-deep);
+}
+
+.alpha-btn.is-active {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: #fff;
+}
+
+.alpha-btn.is-empty,
+.alpha-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
 /* Sheets Climate Bar */
 
 .sheet-climate-bar {

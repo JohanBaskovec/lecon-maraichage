@@ -30,11 +30,13 @@ function initCropsDirectory() {
   let activePeriod = "all";
   let activeCat = "all";
   let activeDiff = "all";
+  let activeFamily = "all";
 
   const climateBtns = Array.from(root.querySelectorAll("[data-climate-select]"));
   const monthBtns = Array.from(root.querySelectorAll("[data-crop-month]"));
   const catBtns = Array.from(root.querySelectorAll("[data-crop-cat]"));
   const diffBtns = Array.from(root.querySelectorAll("[data-crop-diff]"));
+  const familyBtns = Array.from(root.querySelectorAll("[data-crop-family]"));
   const searchInput = document.getElementById("crops-search");
   const countEl = document.getElementById("crops-count");
   const emptyEl = document.getElementById("crops-empty");
@@ -107,6 +109,12 @@ function initCropsDirectory() {
     return true;
   }
 
+  function familyMatches(fam) {
+    if (activeFamily === "all") return true;
+    if (activeFamily === "autres") return fam === "autres" || fam === "vivaces";
+    return fam === activeFamily;
+  }
+
   function applyFilters() {
     const q = norm(searchInput?.value.trim() || "");
     const { springShift, autumnShift } = getClimateShifts();
@@ -117,9 +125,10 @@ function initCropsDirectory() {
       const crop = cropMap[slug];
       const diffOk = activeDiff === "all" || card.dataset.difficulty === activeDiff;
       const catOk = categoryMatches(card.dataset.category || "");
+      const famOk = familyMatches(card.dataset.family || "");
       const textOk = !q || norm(card.dataset.search).includes(q);
       const perOk = crop ? periodMatches(crop, springShift, autumnShift) : true;
-      const visible = diffOk && catOk && textOk && perOk;
+      const visible = diffOk && catOk && famOk && textOk && perOk;
       card.hidden = !visible;
       if (visible) shown += 1;
     }
@@ -176,6 +185,18 @@ function initCropsDirectory() {
     btn.addEventListener("click", () => {
       activeDiff = btn.dataset.cropDiff;
       diffBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      applyFilters();
+    });
+  });
+
+  familyBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeFamily = btn.dataset.cropFamily;
+      familyBtns.forEach((b) => {
         const active = b === btn;
         b.classList.toggle("is-active", active);
         b.setAttribute("aria-pressed", active ? "true" : "false");

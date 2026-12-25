@@ -243,7 +243,7 @@ export function initGlobalSearch() {
 /* ---------- 3. Inline Glossary Tooltips inside Chapters ---------- */
 
 export function initInlineGlossaryTooltips() {
-  const prose = document.querySelector(".chapter-article .prose, .science-page");
+  const prose = document.querySelector(".chapter-article .prose, .science-page, .crops-page, .diagnostic-page");
   if (!prose) return;
 
   const popover = document.createElement("div");

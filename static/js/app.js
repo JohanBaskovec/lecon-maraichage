@@ -1200,9 +1200,33 @@ function initGlossarySearch() {
   const countEl = document.getElementById("glossary-count");
   const emptyEl = document.getElementById("glossary-empty");
   const catBtns = Array.from(document.querySelectorAll("[data-glossary-cat]"));
+  const alphaBtns = Array.from(document.querySelectorAll("[data-glossary-letter]"));
   if (!input || cards.length === 0) return;
 
   let activeCat = "all";
+  let activeLetter = "all";
+
+  function syncAlphaAvailability(q) {
+    if (!alphaBtns.length) return;
+    const available = new Set();
+    for (const card of cards) {
+      const cat = card.dataset.category || "";
+      const hay = (card.dataset.search || "")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+      if ((activeCat === "all" || cat === activeCat) && (!q || hay.includes(q))) {
+        if (card.dataset.letter) available.add(card.dataset.letter);
+      }
+    }
+    alphaBtns.forEach((btn) => {
+      const letter = btn.dataset.glossaryLetter;
+      if (letter === "all") return;
+      const hasAny = available.has(letter);
+      btn.disabled = !hasAny;
+      btn.classList.toggle("is-empty", !hasAny);
+    });
+  }
 
   function applyFilter() {
     const q = input.value
@@ -1214,14 +1238,20 @@ function initGlossarySearch() {
 
     for (const card of cards) {
       const cat = card.dataset.category || "";
+      const letter = card.dataset.letter || "";
       const hay = (card.dataset.search || "")
         .toLowerCase()
         .normalize("NFD")
         .replace(/[\u0300-\u036f]/g, "");
-      const match = (activeCat === "all" || cat === activeCat) && (!q || hay.includes(q));
+      const match =
+        (activeCat === "all" || cat === activeCat) &&
+        (activeLetter === "all" || letter === activeLetter) &&
+        (!q || hay.includes(q));
       card.hidden = !match;
       if (match) shown += 1;
     }
+
+    syncAlphaAvailability(q);
 
     if (countEl) {
       countEl.textContent = `${shown} notion${shown > 1 ? "s" : ""} affichée${shown > 1 ? "s" : ""}`;
@@ -1229,7 +1259,18 @@ function initGlossarySearch() {
     if (emptyEl) emptyEl.hidden = shown > 0;
   }
 
-  input.addEventListener("input", applyFilter);
+  input.addEventListener("input", () => {
+    if (activeLetter !== "all") {
+      activeLetter = "all";
+      alphaBtns.forEach((b) => {
+        const active = b.dataset.glossaryLetter === "all";
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+    }
+    applyFilter();
+  });
+
   catBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       activeCat = btn.dataset.glossaryCat;
@@ -1241,6 +1282,20 @@ function initGlossarySearch() {
       applyFilter();
     });
   });
+
+  alphaBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeLetter = btn.dataset.glossaryLetter;
+      alphaBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      applyFilter();
+    });
+  });
+
+  applyFilter();
 }
 
 async function initAutoSync() {

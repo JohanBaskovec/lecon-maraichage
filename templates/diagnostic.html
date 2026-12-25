@@ -71,23 +71,23 @@
           <span class="diag-badge kind-{{ c.kind }}">{{ c.kind_label }}</span>
           <a class="diag-ch-link" href="/cours/{{ c.chapter_slug }}">Ch. {{ c.chapter_number }} →</a>
         </div>
-        <p class="diag-symptom"><strong>Symptôme :</strong> {{ c.symptom }}</p>
+        <p class="diag-symptom"><strong>Symptôme :</strong> {{ c.symptom_html|safe }}</p>
         <h3>{{ c.diagnosis }}</h3>
         {% if !c.quick_check.is_empty() %}
-        <p class="diag-quick-check"><strong>Test clé :</strong> {{ c.quick_check }}</p>
+        <p class="diag-quick-check"><strong>Test clé :</strong> {{ c.quick_check_html|safe }}</p>
         {% endif %}
         <dl class="diag-dl">
           <div>
             <dt>Cause probable</dt>
-            <dd>{{ c.cause }}</dd>
+            <dd>{{ c.cause_html|safe }}</dd>
           </div>
           <div class="diag-action-row">
             <dt>Geste immédiat en bio</dt>
-            <dd>{{ c.action_now }}</dd>
+            <dd>{{ c.action_now_html|safe }}</dd>
           </div>
           <div>
             <dt>Prévention durable</dt>
-            <dd>{{ c.prevention }}</dd>
+            <dd>{{ c.prevention_html|safe }}</dd>
           </div>
         </dl>
       </article>
