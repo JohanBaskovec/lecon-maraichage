@@ -404,8 +404,20 @@ if (host) {
   }
 
   function renderSvg() {
-    const cationCount = clamp(Math.round(2 + state.humus * 1.5), 4, CATION_SLOTS.length);
-    const activeCations = CATION_SLOTS.slice(0, cationCount);
+    const phFactor = state.ph < 6.0 ? clamp(0.62 + (state.ph - 4.5) * 0.253, 0.62, 1.0) : 1.0;
+    const rawCationCount = clamp(Math.round((2 + state.humus * 1.5) * phFactor), 3, CATION_SLOTS.length);
+    const isAcid = state.ph < 5.6;
+    const acidSlotCount = isAcid ? Math.min(Math.max(2, Math.round((5.6 - state.ph) * 3.5)), Math.max(2, rawCationCount - 1)) : 0;
+    const activeCations = CATION_SLOTS.slice(0, rawCationCount).map((slot, idx) => {
+      if (isAcid && idx >= rawCationCount - acidSlotCount) {
+        return {
+          ...slot,
+          label: idx % 2 === 0 ? "Al³⁺" : "H⁺",
+          tone: "acid",
+        };
+      }
+      return slot;
+    });
     const humusRatio = (state.humus - 1) / 7; // 0..1
     const humusRx = (42 + humusRatio * 24).toFixed(1);
     const humusRy = (26 + humusRatio * 14).toFixed(1);
@@ -448,8 +460,8 @@ if (host) {
 
     const cationsSvg = activeCations
       .map((c) => {
-        const stroke = c.tone === "forest" ? "var(--forest)" : "var(--ochre)";
-        const fill = c.tone === "forest" ? "var(--forest-tint)" : "var(--ochre-tint)";
+        const stroke = c.tone === "acid" ? "var(--terracotta)" : c.tone === "forest" ? "var(--forest)" : "var(--ochre)";
+        const fill = c.tone === "acid" ? "var(--terracotta-tint)" : c.tone === "forest" ? "var(--forest-tint)" : "var(--ochre-tint)";
         // Attraction line toward CAH core center (235, 195)
         return `
           <line x1="${c.x}" y1="${c.y}" x2="235" y2="195" stroke="${stroke}" stroke-width="1.15" stroke-dasharray="3 3" opacity="0.55"/>
@@ -516,10 +528,10 @@ if (host) {
           <rect x="132" y="206" width="76" height="12" rx="4" fill="#B6774E" stroke="#7A4929" stroke-width="1.5"/>
           <text x="170" y="170" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--ink)">Argile⁻</text>
 
-          <!-- Pont calcique Ca²⁺ -->
-          <line x1="208" y1="196" x2="262" y2="196" stroke="var(--forest)" stroke-width="2.6"/>
-          <circle cx="235" cy="196" r="17" fill="var(--forest-solid)" stroke="var(--paper)" stroke-width="2"/>
-          <text x="235" y="200" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">Ca²⁺</text>
+          <!-- Pont calcique Ca²⁺ (ou oxydes Fe/Al en sol très acide) -->
+          <line x1="208" y1="196" x2="262" y2="196" stroke="${isAcid ? "var(--terracotta)" : "var(--forest)"}" stroke-width="2.6"/>
+          <circle cx="235" cy="196" r="17" fill="${isAcid ? "var(--terracotta)" : "var(--forest-solid)"}" stroke="var(--paper)" stroke-width="2"/>
+          <text x="235" y="200" text-anchor="middle" font-size="10.2" font-weight="800" fill="#fff">${isAcid ? "Fe/Al" : "Ca²⁺"}</text>
 
           <!-- Colloïde Humus(-) dont la taille croît avec le % d'humus -->
           <ellipse cx="305" cy="196" rx="${humusRx}" ry="${humusRy}" fill="#5A3F2B" stroke="#3B2719" stroke-width="1.8" opacity="0.92"/>
@@ -527,8 +539,8 @@ if (host) {
           <text x="305" y="207" text-anchor="middle" font-size="9.5" font-weight="600" fill="#EFE4D0">${state.humus.toFixed(1).replace(".", ",")} %</text>
 
           <!-- Étiquette de formule du CAH -->
-          <rect x="138" y="88" width="194" height="24" rx="12" fill="var(--card)" stroke="var(--rule-strong)" stroke-width="1.2"/>
-          <text x="235" y="104" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">Argile⁻ — Ca²⁺ — Humus⁻</text>
+          <rect x="122" y="88" width="226" height="24" rx="12" fill="var(--card)" stroke="var(--rule-strong)" stroke-width="1.2"/>
+          <text x="235" y="104" text-anchor="middle" font-size="10.8" font-weight="800" fill="var(--ink)">${isAcid ? "Argile⁻ — Fe/Al — Humus⁻ (acide)" : "Argile⁻ — Ca²⁺ — Humus⁻"}</text>
         </g>
 
         <!-- Anions NO₃⁻ repoussés -->

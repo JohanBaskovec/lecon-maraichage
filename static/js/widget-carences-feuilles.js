@@ -753,7 +753,7 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Règle d'or à retenir</span>
-            <strong class="calc-kpi-val" style="font-size:1.05rem;">Bas = N, K, Mg · Haut = Fe · Fruit = Ca</strong>
+            <strong class="calc-kpi-val" style="font-size:1.05rem;">Bas = N, P, K, Mg · Haut = Fe · Apex &amp; Fruit = Ca</strong>
             <small>Avant d'ajouter, vérifiez pH, froid et eau</small>
           </div>
         </div>

@@ -42,18 +42,33 @@ function classifySoil(sand, silt, clay) {
       ],
     };
   }
-  if (clay >= 27) {
+  if (clay >= 27 && sand <= 20) {
     return {
       key: "limono-argileux",
       profileKey: "argileux",
       name: "Sol argilo-limoneux (fertile et soutenu)",
-      desc: "Excellente réserve d'eau et belle fertilité naturelle ; demande simplement un peu de vigilance sur l'humidité avant de passer la grelinette.",
-      water: 82,
-      drainage: 48,
+      desc: "Très forte part de limon associée à l'argile : excellente réserve d'eau et belle fertilité naturelle ; demande simplement de la vigilance sur l'humidité avant de passer la grelinette.",
+      water: 84,
+      drainage: 44,
       advice: [
         "Très bon sol pour les légumes gourmands (choux, courges, tomates, poireaux).",
         "Aérez à la grelinette au printemps sur terre ressuyée et évitez tout piétinement des planches.",
-        "Un paillage fin en été évite les fissures de sécheresse en surface.",
+        "Un paillage continu évite à la fois la battance hivernale et les fissures de sécheresse en été.",
+      ],
+    };
+  }
+  if (clay >= 27) {
+    return {
+      key: "franc-argileux",
+      profileKey: "argileux",
+      name: "Sol franc argileux (équilibré et riche)",
+      desc: "Mélange équilibré d'argile, de sable et de limon : excellente fertilité et bonne réserve d'eau, plus souple qu'une argile pure tout en restant sensible au travail sur terre mouillée.",
+      water: 80,
+      drainage: 52,
+      advice: [
+        "Très bon sol polyvalent, notamment pour les légumes gourmands (choux, courges, tomates, poireaux).",
+        "Aérez à la grelinette sur terre bien ressuyée (jamais détrempée) et ne marchez pas sur les planches.",
+        "Entretenez sa structure grumeleuse avec un apport sobre de compost mûr et un paillage estival.",
       ],
     };
   }

@@ -10,7 +10,7 @@ Si l'on analyse chimiquement un légume frais tout juste récolté (une laitue, 
 2. **Dans la matière sèche restante, plus de 90 % provient de l'air et de l'eau** : du **carbone (`C`)** capté dans le dioxyde de carbone de l'air (`CO₂`), combiné à de l'**oxygène (`O`)** et de l'**hydrogène (`H`)**. Assemblés en chaînes comme des briques de Lego, ils forment trois grandes familles de molécules :
    - le **glucose**, un sucre simple qui sert de carburant immédiat à la plante ;
    - l'**amidon**, une forme de sucre compacté qui sert de **réserve d'énergie** dans les graines (haricots, pois), les tubercules (pommes de terre) et les racines tubérisées (patates douces) ;
-   - la **cellulose**, de longs fils microscopiques très solides (les « fibres » végétales) qui bâtissent la **charpente rigide des parois cellulaires** des tiges et des feuilles (renforcée plus tard par la **lignine** dans le bois des arbustes).
+   - la **cellulose**, de longs fils microscopiques très solides (les « fibres » végétales) qui bâtissent la **charpente souple et résistante des parois cellulaires** des tiges et des feuilles (rigidifiée plus tard par la **lignine** dans le bois des arbustes).
 3. **Seulement 5 à 10 % de la matière sèche provient des minéraux du sol** (azote, phosphore, potassium, calcium, magnésium, oligo-éléments). Leur masse est faible, mais ils sont absolument vitaux : ce sont les « outils chimiques » sans lesquels aucune cellule ne peut fonctionner.
 
 {{schema:feuille-molecules}}

@@ -34,8 +34,8 @@ function evaluatePlant(temp, water, light, minerals) {
       resp: water > 85 ? 5 : 14,
       sap: 0,
       leafColor: "#639A58",
-      desc: `À ${temp} °C, le haricot est sous son seuil thermique (~15 °C). La graine s'imbibe d'eau mais sa germination reste bloquée, ce qui l'expose aux pathogènes du sol (fonte des semis : oomycètes comme Pythium et champignons).`,
-      tip: "Patientez jusqu'en mai (ou semez des légumes de climat frais comme les petits pois, radis ou épinards qui lèvent dès 5 °C).",
+      desc: `À ${temp} °C, le haricot est sous son seuil pratique de levée fiable (~15 °C ; seuil minimal biologique ~12 °C). La graine s'imbibe d'eau mais germe trop lentement ou reste bloquée, ce qui l'expose aux pathogènes du sol (fonte des semis : oomycètes comme Pythium et champignons).`,
+      tip: "Patientez jusqu'en mai (ou semez des légumes de climat frais comme les petits pois, radis ou épinards qui lèvent dès 4–5 °C).",
     };
   }
   if (water > 85) {
@@ -124,7 +124,7 @@ function evaluatePlant(temp, water, light, minerals) {
       : "Le jeune plant pousse et fabrique ses sucres, mais un léger ajustement de température, d'arrosage, de lumière ou de fertilité lui permettrait de fleurir pleinement.",
     tip: optimal
       ? "Maintenez un paillage au pied pour garder cette humidité régulière et nourrir le sol vivant toute la saison."
-      : "Visez 18–26 °C, 50–70 % d'humidité, plein soleil (> 75 %) et un sol fertile bien pourvu en matière organique (curseur richesse > 60 % ; soit 4 à 6 % d'humus réel au jardin).",
+      : "Visez 18–26 °C, 50–70 % d'humidité, plein soleil (≥ 85 %) et un sol fertile bien pourvu en matière organique (curseur richesse ≥ 75 % ; soit 4 à 6 % d'humus réel au jardin).",
   };
 }
 
