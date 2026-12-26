@@ -1,0 +1,129 @@
+# Génère le livre complet (PDF A4 illustré + EPUB 3 couleur & e-ink) à la demande
+# via scripts/export_book.py, puis publie les fichiers en téléchargement direct
+# (Release GitHub + artefact Actions) — pratique sur Android comme sur ordinateur.
+name: Export livre (PDF & EPUB)
+
+on:
+  workflow_dispatch:
+    inputs:
+      format:
+        description: "Format à générer"
+        type: choice
+        default: all
+        options:
+          - all
+          - pdf
+          - epub
+      include_eink:
+        description: "Générer aussi l'EPUB noir & blanc optimisé liseuse e-ink"
+        type: boolean
+        default: true
+      split_volumes:
+        description: "Générer aussi le coffret EPUB en 3 tomes"
+        type: boolean
+        default: false
+      release_mode:
+        description: "Publication des fichiers en Release GitHub (téléchargement direct sans .zip)"
+        type: choice
+        default: draft
+        options:
+          - draft
+          - public
+          - none
+
+permissions:
+  contents: read
+
+concurrency:
+  group: export-book-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Installer Pillow, polices DejaVu et vérifier Chrome
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends python3-pil fonts-dejavu-core
+          if ! command -v google-chrome >/dev/null 2>&1 && ! command -v chromium >/dev/null 2>&1; then
+            sudo apt-get install -y --no-install-recommends chromium-browser
+          fi
+          python3 --version
+          (google-chrome --version || chromium --version || chromium-browser --version)
+
+      - name: Générer les exports (PDF A4 / EPUB 3)
+        env:
+          EXPORT_FORMAT: ${{ inputs.format || 'all' }}
+          INCLUDE_EINK: ${{ inputs.include_eink }}
+          SPLIT_VOLUMES: ${{ inputs.split_volumes }}
+        run: |
+          mkdir -p dist
+          python3 scripts/export_book.py --format "$EXPORT_FORMAT" --out-dir dist --cache-dir /tmp/atelier-img-cache
+
+          if [ "$INCLUDE_EINK" = "true" ] && [ "$EXPORT_FORMAT" != "pdf" ]; then
+            python3 scripts/export_book.py --format epub --eink --out-dir dist --cache-dir /tmp/atelier-img-cache
+          fi
+
+          if [ "$SPLIT_VOLUMES" = "true" ] && [ "$EXPORT_FORMAT" != "pdf" ]; then
+            python3 scripts/export_book.py --format epub --split-volumes --out-dir dist --cache-dir /tmp/atelier-img-cache
+          fi
+
+          ls -lh dist/*.pdf dist/*.epub 2>/dev/null || true
+
+      - name: Archiver les fichiers en artefact GitHub Actions
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: atelier-du-sol-vivant-livre
+          path: |
+            dist/*.pdf
+            dist/*.epub
+          retention-days: 30
+
+      - name: Publier en Release GitHub (téléchargement direct 1 clic)
+        if: ${{ inputs.release_mode != 'none' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_MODE: ${{ inputs.release_mode || 'draft' }}
+        run: |
+          shopt -s nullglob
+          FILES=(dist/*.pdf dist/*.epub)
+          if [ "${#FILES[@]}" -eq 0 ]; then
+            echo "Aucun fichier PDF/EPUB trouvé dans dist/" >&2
+            exit 1
+          fi
+
+          TAG="livre-export"
+          DATE_FR="$(date -u +'%d/%m/%Y')"
+          SHORT_SHA="${GITHUB_SHA:0:7}"
+          NOTES="Exports générés automatiquement depuis \`${GITHUB_REF_NAME}\` (\`${SHORT_SHA}\`) le ${DATE_FR} par \`scripts/export_book.py\`."
+
+          if [ "$RELEASE_MODE" = "draft" ]; then
+            # Supprimer l'éventuel brouillon précédent portant le même tag pour garder un lien propre
+            OLD_ID="$(gh api "repos/${GH_REPO}/releases" --jq ".[] | select(.draft == true and .tag_name == \"${TAG}\") | .id" | head -n 1 || true)"
+            if [ -n "$OLD_ID" ]; then
+              gh api -X DELETE "repos/${GH_REPO}/releases/${OLD_ID}"
+            fi
+            gh release create "$TAG" "${FILES[@]}" \
+              --draft \
+              --target "$GITHUB_SHA" \
+              --title "L'Atelier du Sol Vivant — Livre PDF & EPUB (${DATE_FR})" \
+              --notes "$NOTES"
+          else
+            gh release view "$TAG" >/dev/null 2>&1 || \
+              gh release create "$TAG" --prerelease --target "$GITHUB_SHA" \
+                --title "L'Atelier du Sol Vivant — Livre PDF & EPUB" \
+                --notes "$NOTES"
+            gh release edit "$TAG" --target "$GITHUB_SHA" \
+              --title "L'Atelier du Sol Vivant — Livre PDF & EPUB (${DATE_FR})" \
+              --notes "$NOTES"
+            gh release upload "$TAG" "${FILES[@]}" --clobber
+          fi
