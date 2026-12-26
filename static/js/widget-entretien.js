@@ -92,7 +92,7 @@ const CASES = [
           "Nettoyer la lame à l'eau savonneuse puis bien la sécher (ou eau de Javel diluée aussitôt rincée et huilée — jamais à la flamme !) avant de continuer",
         ok: true,
         feedback:
-          "Bravo ! Le lavage minutieux au savon suivi d'un séchage complet (ou d'un trempage à l'eau de Javel diluée immédiatement rincée puis huilée) élimine les sporanges de mildiou et autres pathogènes sans détremper l'acier comme le ferait une flamme — pensez aussi à vous laver les mains !",
+          "Bravo ! Les sporanges de mildiou étant très sensibles au savon et à la dessiccation, un lavage minutieux suivi d'un séchage complet suffit ici sans détremper l'acier comme le ferait une flamme (en revanche, en cas de suspicion de virus ou de spores fongiques résistantes, il faut impérativement compléter par un trempage à l'eau de Javel diluée à ~0,5–0,6 % de chlore actif, immédiatement rincée puis huilée). Pensez aussi à vous laver les mains !",
       },
       {
         label: "Passer la lame à la flamme d'un briquet puis l'essuyer sur son pantalon",

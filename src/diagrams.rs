@@ -44,7 +44,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-graine-coupe.webp",
         title: "Anatomie interne d'une graine de haricot",
         caption: "Schéma 1.5 — Une graine n'est pas inerte : c'est un embryon en vie ralentie accompagné de son propre stock de nourriture. C'est pourquoi une petite graine (laitue) ne peut jamais être enfouie profondément.",
-        alt: "Coupe aquarelle annotée d'une graine de haricot : tégument protecteur, micropyle d'entrée d'eau, et embryon composé des cotylédons (remplis de réserves nutritives) et de l'axe embryonnaire comprenant la gemmule (futures feuilles), la tigelle (future tige) et la radicule (future racine).",
+        alt: "Coupe aquarelle annotée d'une graine de haricot : tégument protecteur, micropyle d'entrée d'eau, et embryon composé des cotylédons (remplis de réserves nutritives) et de l'axe embryonnaire comprenant la gemmule (future tige feuillée et premières feuilles), la tigelle (future base de la tige) et la radicule (future racine).",
     },
     DiagramPlate {
         id: "haie-brise-vent",
