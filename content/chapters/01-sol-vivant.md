@@ -35,9 +35,22 @@ Le sol idéal pour le maraîchage s'appelle un **sol limono-sableux** ou **franc
 
 {{figure:croute-vs-grumeaux.webp|Planche 2 — Effet de la pluie sur deux structures opposées : à gauche, un sol limoneux nu tassé forme une croûte de battance imperméable où l'eau stagne ; à droite, une terre riche en humus protégée par un paillis boit instantanément la pluie jusqu'aux racines.|Comparaison aquarelle en coupe d'une croûte de battance fissurée avec flaques et d'un sol vivant grumeleux paillé}}
 
+## Le test tactile du boudin (en 2 minutes sur le terrain)
+
+Avant même de sortir un bocal, vos doigts savent déjà lire la plasticité réelle de votre terre — c'est le **test tactile du boudin** (ou test du ruban), pratiqué par tous les agronomes sur le terrain :
+
+1. Prélevez une petite poignée de terre entre **5 et 15 cm de profondeur** (ôtez cailloux et racines).
+2. Ajoutez quelques gouttes d'eau et malaxez-la dans votre paume pour obtenir une pâte humide qui ne dégouline pas, puis essayez successivement de former une **boule**, un **boudin d'environ 1 cm d'épaisseur**, et enfin de **courber ce boudin en anneau** :
+   - **Sableux** : les grains grincent sous les doigts ; la terre ne tient même pas en boule et file entre les doigts.
+   - **Limoneux** : toucher doux et soyeux (comme de la farine humide) ; forme une boule fragile qui se brise dès qu'on tente de la rouler en boudin.
+   - **Franc / limono-argileux (idéal)** : forme un beau boudin souple qui **se fendille légèrement** lorsqu'on tente de le plier en U ou en anneau.
+   - **Très argileux** : pâte lisse, brillante et collante qui se courbe en **anneau fermé complet sans aucune fissure** (comme de la pâte à modeler).
+
+{{schema:test-boudin-textures}}
+
 ## Faire le « test du bocal » chez soi
 
-Vous n'avez besoin d'aucun laboratoire pour connaître la texture de votre terre. Un simple bocal en verre transparent (type pot de confiture ou bocal à conserves) et un peu d'eau suffisent.
+En complément du test tactile, un simple bocal en verre transparent (type pot de confiture ou bocal à conserves) et un peu d'eau permettent d'observer visuellement les proportions relatives de sable, limon et argile.
 
 {{figure:test-bocal-sol.webp|Planche 3 — Après 24 à 48 heures de repos, les particules minérales se déposent selon leur taille et leur densité (loi de Stokes) : le sable grossier au fond, le limon au milieu, puis la fine argile au sommet. Les petits débris végétaux, moins denses, flottent à la surface.|Illustration aquarelle d'un bocal en verre contenant un test de sédimentation de sol montrant trois couches distinctes sable, limon et argile}}
 

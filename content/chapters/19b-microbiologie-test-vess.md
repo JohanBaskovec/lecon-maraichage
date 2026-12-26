@@ -2,7 +2,7 @@ Pas besoin d'un microscope électronique ni d'une analyse à 300 € pour savoir
 
 ## 1. Le ratio F:B (Champignons / Bactéries) : quel sol pour quelle culture ?
 
-Dans une poignée de sol vivant cohabitent deux grandes tribus microscopiques aux rôles complémentaires (voir [Chapitre 1.1](/cours/le-sol-vivant) et [Bases de physique-chimie](/bases-sciences)) :
+Dans une poignée de sol vivant cohabitent deux grandes tribus microscopiques aux rôles complémentaires (voir [Chapitre 1.2](/cours/le-sol-vivant) et [Bases de physique-chimie](/bases-sciences)) :
 
 - **Les bactéries** : minuscules, elles se multiplient à vitesse éclair dès qu'il y a de l'azote frais, des matières vertes tendres (tontes, compost jeune) ou un travail mécanique du sol. Elles libèrent rapidement des **nitrates (NO₃⁻)** qui boostent la croissance foliaire.
 - **Les champignons du sol**, regroupant deux grands rôles complémentaires : les **champignons saprotrophes**, qui tissent de longs filaments microscopiques (**hyphes**) pour digérer le bois et la lignine, et les **champignons mycorhiziens à arbuscules** (symbiotiques), qui forment des autoroutes d'eau et de phosphore pour les racines et contiennent dans la paroi de leurs hyphes et spores une glycoprotéine remarquable — la **glomaline** — libérée dans le sol lors du renouvellement des hyphes. Cette « colle » fongique participe à souder les grains de sable, de limon et d'argile en **grumeaux stables** qui résistent aux pluies d'orage !

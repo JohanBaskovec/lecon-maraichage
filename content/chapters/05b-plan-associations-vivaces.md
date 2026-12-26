@@ -2,7 +2,7 @@ Connaître les 7 grandes familles et le principe de la rotation ([Chapitre 5.1](
 
 ## Dessiner son plan : orientation et strates végétales
 
-Avant de planter le premier piquet, regardez la course du soleil observée au [Chapitre 1.3](/cours/observer-son-terrain). Une erreur fréquente du débutant consiste à installer ses tomates tuteurées (1,80 m) devant ses laitues et ses carottes : dès le mois de juin, un mur de feuillage plonge les légumes bas dans l'ombre.
+Avant de planter le premier piquet, regardez la course du soleil observée au [Chapitre 1.4](/cours/observer-son-terrain). Une erreur fréquente du débutant consiste à installer ses tomates tuteurées (1,80 m) devant ses laitues et ses carottes : dès le mois de juin, un mur de feuillage plonge les légumes bas dans l'ombre.
 
 Deux règles simples organisent tout le potager :
 

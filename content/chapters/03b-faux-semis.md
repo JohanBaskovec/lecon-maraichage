@@ -41,6 +41,8 @@ Le faux-semis est un outil formidable, mais il n'est pas nécessaire partout :
 Il arrive que 4 ou 5 jours de pluie bloquent le sarclage au moment clé et que les adventices atteignent déjà 5 à 8 cm. À ce stade, un simple passage de sarcloir oscillant ne suffit plus à les tuer : leurs petites mottes racinaires se repiquent facilement en terre humide. Dès que le sol ressuie, tranchez-les superficiellement puis **ramassez-les au râteau ou arrachez-les à la main** avant de semer. Et surtout, gardez toujours en tête la règle d'or anti-banque de graines : **ne laissez jamais une adventice annuelle monter en graines sur ou autour de vos planches** — un seul pied oublié de chénopode blanc ou d'amarante peut libérer **de 10 000 à plus de 100 000 graines** qui rechargeront la terre pour des années !
 :::
 
+{{schema:stade-fil-blanc-sarclage}}
+
 ## Lire son sol grâce aux adventices : 4 plantes « bio-indicatrices »
 
 Les herbes sauvages ne poussent jamais par hasard : chaque espèce possède des exigences précises et vous renseigne gratuitement sur l'état de votre terre — à condition d'observer leur **abondance** *(un pied isolé ne prouve rien : c'est une espèce qui s'installe massivement sur la parcelle qui livre un vrai diagnostic)* ! Voici les 4 plus fréquentes au potager :

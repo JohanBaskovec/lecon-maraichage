@@ -36,6 +36,8 @@ Tous les légumes ne se fécondent pas de la même manière :
 - Les plantes **allogames** dépendent du vent ou surtout des **insectes pollinisateurs** (abeilles, bourdons). C'est le cas des **courgettes, courges et concombres de plein champ**, qui sont **monoïques** : un même pied porte séparément des **fleurs mâles** (sur un pédoncule long et fin, riches en pollen) et des **fleurs femelles** (reconnaissables à leur **ovaire infère** déjà renflé en forme de minuscule fruit juste sous les pétales). En début de saison, la plante produit presque toujours **uniquement des fleurs mâles pendant une à deux semaines** pour attirer les pollinisateurs avant d'ouvrir les premières fleurs femelles : c'est parfaitement normal ! *(Nous détaillerons leur conduite au [chapitre 13.3](/cours/maitrise-cucurbitacees-brassicacees).)*
 :::
 
+{{schema:fleur-male-femelle-pollinisation}}
+
 {{figure:feuille-stomates-micro.webp|Planche 2 — Face inférieure d'une feuille nervurée et agrandissement naturaliste de l'épiderme : les petits orifices ovales bordés de deux cellules en forme de haricot sont les stomates, par lesquels la plante respire et capte le CO₂.|Planche botanique d'une feuille verte avec médaillon microscopique montrant les stomates ouverts}}
 
 ## Comment poussent les plantes : photosynthèse, respiration et double sève

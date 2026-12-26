@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art {
+  position: absolute;
+  left: 52px;
+  top: 2px;
+  width: 1240px;
+  height: 698px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <!-- Titre -->
+    <text x="672" y="42" text-anchor="middle" class="serif" font-size="27.5" font-weight="600" letter-spacing="0.8" fill="#2A2018">LE TIMING DU SARCLAGE : STADE « FIL BLANC » VS TROP TARD</text>
+    <text x="672" y="65" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Pourquoi passer 5 minutes au sarcloir oscillant au bon stade remplace 2 heures de désherbage à genoux</text>
+    <line x1="316" y1="78" x2="646" y2="78" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 78 Q 672 70 688 78 Q 672 86 656 78 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="78" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="78" x2="1028" y2="78" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- 3 bandeaux supérieurs -->
+    <g transform="translate(52, 94)">
+      <rect x="0" y="0" width="388" height="54" rx="8" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.4"/>
+      <text x="194" y="22" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#284A2E">1. STADE « FIL BLANC » (J8–J12)</text>
+      <text x="194" y="41" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#37573B">★ Fenêtre idéale : efficacité proche de 100 %</text>
+    </g>
+
+    <g transform="translate(478, 94)">
+      <rect x="0" y="0" width="388" height="54" rx="8" fill="#FBF3E2" stroke="#B67A22" stroke-width="1.4"/>
+      <text x="194" y="22" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#7A5012">2. STADE COTYLÉDONS (J12–J15)</text>
+      <text x="194" y="41" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#5C4420">✓ Encore parfait par après-midi sec</text>
+    </g>
+
+    <g transform="translate(904, 94)">
+      <rect x="0" y="0" width="388" height="54" rx="8" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.4"/>
+      <text x="194" y="22" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#8A2D1D">3. PLANTULE 5–8 CM (trop tard !)</text>
+      <text x="194" y="41" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#6A332A">✗ Après 5 j de pluie : risque de repiquage</text>
+    </g>
+
+    <!-- Repère profondeur 1–2 cm sur la vignette 1 -->
+    <g transform="translate(76, 350)">
+      <line x1="0" y1="0" x2="0" y2="54" stroke="#284A2E" stroke-width="1.6"/>
+      <line x1="-5" y1="0" x2="5" y2="0" stroke="#284A2E" stroke-width="1.4"/>
+      <line x1="-5" y1="54" x2="5" y2="54" stroke="#284A2E" stroke-width="1.4"/>
+      <text x="-8" y="30" text-anchor="end" class="sans" font-size="11.5" font-weight="700" fill="#284A2E">1–2 cm</text>
+      <text x="-8" y="43" text-anchor="end" class="sans" font-size="10.5" fill="#37573B">MAX</text>
+    </g>
+
+    <!-- 3 cartes explicatives en bas -->
+    <g transform="translate(52, 576)">
+      <rect x="0" y="0" width="388" height="150" rx="9" fill="#EDF3EC" stroke="#4D7852" stroke-width="1.3"/>
+      <text x="16" y="24" class="serif" font-size="15" font-weight="700" fill="#284A2E">Invisible de loin, décisif de près !</text>
+      <text x="16" y="46" class="sans" font-size="12.5" fill="#253E2A">• Minuscules germes blancs filiformes juste</text>
+      <text x="26" y="63" class="sans" font-size="12.5" fill="#253E2A">sous ou au ras de la croûte (avant les feuilles).</text>
+      <text x="16" y="84" class="sans" font-size="12.5" fill="#253E2A">• La lame du sarcloir oscillant glisse à <tspan font-weight="700">1–2 cm</tspan></text>
+      <text x="26" y="101" class="sans" font-size="12.5" fill="#253E2A">en reculant : aucune graine profonde remontée.</text>
+      <text x="16" y="128" class="serif" font-style="italic" font-size="12.5" fill="#284A2E">Astuce : grattez 1 cm au doigt à J10 pour vérifier !</text>
+    </g>
+
+    <g transform="translate(478, 576)">
+      <rect x="0" y="0" width="388" height="150" rx="9" fill="#FAF4E8" stroke="#C9A255" stroke-width="1.3"/>
+      <text x="16" y="24" class="serif" font-size="15" font-weight="700" fill="#7A5012">Soleil &amp; air sec = vos meilleurs alliés</text>
+      <text x="16" y="46" class="sans" font-size="12.5" fill="#3B2E22">• 2 petites feuilles rondes (dicotylédones) ou</text>
+      <text x="26" y="63" class="sans" font-size="12.5" fill="#3B2E22">1ʳᵉ pointe verte fine (graminées).</text>
+      <text x="16" y="84" class="sans" font-size="12.5" fill="#3B2E22">• Tranchées par <tspan font-weight="700">après-midi sec et ensoleillé</tspan>,</text>
+      <text x="26" y="101" class="sans" font-size="12.5" fill="#3B2E22">elles sèchent et meurent en 2 heures sur place.</text>
+      <text x="16" y="128" class="serif" font-style="italic" font-size="12.5" fill="#7A5012">Le lendemain (J15) : semez carottes ou radis !</text>
+    </g>
+
+    <g transform="translate(904, 576)">
+      <rect x="0" y="0" width="388" height="150" rx="9" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="16" y="24" class="serif" font-size="15" font-weight="700" fill="#8A2D1D">Rattrapage calme après une semaine pluvieuse</text>
+      <text x="16" y="46" class="sans" font-size="12.5" fill="#4A2720">• Racines déjà ramifiées retenant une motte</text>
+      <text x="26" y="63" class="sans" font-size="12.5" fill="#4A2720">humide : un simple sarclage les repique !</text>
+      <text x="16" y="84" class="sans" font-size="12.5" fill="#4A2720">• <tspan font-weight="700">Action</tspan> : dès que le sol ressuie, tranchez</text>
+      <text x="26" y="101" class="sans" font-size="12.5" fill="#4A2720">superficiellement puis <tspan font-weight="700">ramassez au râteau</tspan>.</text>
+      <text x="16" y="128" class="serif" font-style="italic" font-size="12.5" fill="#8A2D1D">Jamais de montée en graines (10 000+ graines/pied) !</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

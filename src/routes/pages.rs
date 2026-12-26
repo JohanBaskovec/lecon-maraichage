@@ -1103,7 +1103,7 @@ pub async fn ateliers(State(state): State<AppState>, jar: CookieJar) -> Response
 
     render_template(AteliersTemplate {
         page_title: "Tous les ateliers & calculateurs interactifs — L'Atelier du Sol Vivant",
-        meta_description: "Index complet et filtrable des 74 ateliers pratiques, simulateurs et calculateurs agronomiques du cours de maraîchage biologique manuel.",
+        meta_description: "Index complet et filtrable des 75 ateliers pratiques, simulateurs et calculateurs agronomiques du cours de maraîchage biologique manuel.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),

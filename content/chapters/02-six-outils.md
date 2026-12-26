@@ -87,6 +87,9 @@ Au fil de vos premières semaines, cinq alliés très concrets viendront naturel
 - **Le transplantoir** (petite pelle à main courbée) : indispensable pour creuser les trous de plantation des godets de tomates, courges ou choux.
 - **Le croc ou la griffe** (3 ou 4 dents recourbées) : pratique pour incorporer superficiellement le compost en surface ou décompacter une croûte fine.
 - **Le sécateur à lame franche (*by-pass*)** : utile pour tailler les feuilles malades, récolter proprement les courgettes et couper les tiges d'engrais verts ou de cultures terminées au ras du sol.
+- **Deux petits « oubliés » du Jour 1 qui évitent bien des confusions** : un paquet d'**étiquettes durables (bois ou ardoise) + un crayon à papier graphite** (l'encre des feutres classiques s'efface au soleil en trois semaines, alors que le graphite résiste à la pluie et aux UV toute la saison — indispensable pour ne pas oublier où sont semées vos carottes !), ainsi qu'un **panier ajouré et un couteau de récolte**.
+
+{{schema:anatomie-outils-allies}}
 
 :::attention Confort et sécurité dès la première séance
 - **Chaussures fermées et rigides** indispensables dès que vous utilisez une grelinette ou une fourche (jamais en tongs ni en baskets souples !).

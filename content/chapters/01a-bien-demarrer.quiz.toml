@@ -1,0 +1,61 @@
+title = "Contrôle de connaissances — Bien démarrer sur sol vivant"
+intro = "Vérifiez vos repères de départ avant d'explorer la vie souterraine du sol au chapitre suivant. Chaque réponse est expliquée immédiatement."
+
+[[questions]]
+kind = "choice"
+id = "dem-q1"
+image = "bien-demarrer-potager.webp"
+prompt = "Quelle est la règle d'or n° 1 qui distingue le maraîchage bio sur sol vivant du jardinage conventionnel classique ?"
+options = [
+  "Nourrir et protéger la vie du sol (compost en surface, paillage, zéro retournement), qui nourrit ensuite les légumes",
+  "Retourner profondément la terre chaque automne pour enfouir le paillis et garder une surface nue",
+  "Apporter un engrais minéral liquide à chaque arrosage pour compenser l'absence de labour",
+  "Construire obligatoirement de hautes buttes en bois avant de semer la moindre graine"
+]
+correct_index = 0
+explanation = "En maraîchage biologique sur sol vivant, on ne retourne pas les horizons du sol : on couvre la terre, on l'aère verticalement sans la piétiner et on nourrit vers de terre, bactéries et champignons qui alimentent durablement les cultures."
+
+[[questions]]
+kind = "choice"
+id = "dem-q2"
+prompt = "Vous découvrez ce cours au mois d'octobre avec une pelouse à convertir : quelle est la meilleure stratégie ?"
+options = [
+  "Attendre le mois d'avril suivant sans rien faire pour ne pas perturber l'herbe en hiver",
+  "Louer une motobineuse pour hacher finement toute la pelouse avant les pluies d'automne",
+  "Tester votre sol puis occulter la pelouse (cartons bruns mouillés + feuilles mortes ou paille) pour la retrouver meuble en mars",
+  "Semer immédiatement des tomates et des courgettes sous un simple voile d'hivernage"
+]
+correct_index = 2
+explanation = "L'automne est la saison royale pour démarrer ! Poser une occultation biodégradable (cartons + feuilles mortes/paille) dès octobre permet aux vers de terre et aux microbes de digérer la pelouse tout l'hiver sans effort mécanique — et vous pouvez même déjà planter ail, fèves, mâche ou petits fruits."
+
+[[questions]]
+kind = "boolean"
+id = "dem-q3"
+prompt = "Vrai ou faux : si l'on commence le potager au mois de juillet, il est trop tard pour semer le moindre légume avant l'année suivante."
+answer = false
+explanation = "Faux ! Juillet-août ouvre la seconde saison des semis de relais : haricots nains (jusqu'à mi-juillet), radis noirs, navets, épinards, roquette et mâche poussent très bien pour l'automne-hiver — et la chaleur estivale permet aussi d'occulter une pelouse en seulement 6 à 8 semaines."
+
+[[questions]]
+kind = "choice"
+id = "dem-q4"
+prompt = "Vous disposez d'environ 2 heures par semaine d'avril à août pour votre toute première année au jardin. Quelle surface est la plus réaliste ?"
+options = [
+  "100 à 120 m² pour rentabiliser immédiatement l'achat de tous les outils",
+  "15 à 30 m² (2 à 4 planches permanentes de 80 cm × 4 m, allées comprises)",
+  "500 m² afin d'obtenir une autonomie alimentaire totale dès le premier été",
+  "Un seul petit pot de 10 cm de diamètre, car 2 heures par semaine ne suffisent pas pour la pleine terre"
+]
+correct_index = 1
+explanation = "Avec 2 à 4 planches permanentes (15 à 30 m² allées comprises), 1 h 30 à 2 h 30 par semaine (en 2 à 3 courtes séances) suffisent pour garder un potager propre, paillé et productif tout l'été sans jamais se laisser déborder."
+
+[[questions]]
+kind = "order"
+id = "dem-q5"
+prompt = "Remettez dans le bon ordre les 4 réflexes pour démarrer sereinement votre première saison :"
+steps = [
+  "Définir une surface réaliste adaptée à votre temps hebdomadaire (ex. 2 à 4 planches)",
+  "Observer l'ensoleillement, le vent, le point d'eau et tester la texture de votre sol",
+  "Préparer vos planches permanentes sans motoculteur selon la saison en cours",
+  "Lancer vos premiers semis de 6 à 8 légumes faciles et consigner vos observations au carnet"
+]
+explanation = "Calibrer d'abord son temps et sa surface, observer son terrain et sa terre avant d'acheter, préparer des planches propres sans retournement puis semer quelques valeurs sûres : c'est la recette anti-découragement d'une première année réussie !"

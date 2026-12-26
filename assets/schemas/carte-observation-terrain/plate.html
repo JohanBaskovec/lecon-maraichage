@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art {
+  position: absolute;
+  left: 162px;
+  top: 76px;
+  width: 1020px;
+  height: 574px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <!-- Titre -->
+    <text x="672" y="42" text-anchor="middle" class="serif" font-size="27.5" font-weight="600" letter-spacing="0.8" fill="#2A2018">CARTE D'OBSERVATION D'UN TERRAIN AVANT DE TRACER</text>
+    <text x="672" y="65" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Réunir sur un seul croquis : soleil, murs chauds, arbres concurrents, vent, point d'eau, composteur et zones à éviter</text>
+    <line x1="316" y1="78" x2="646" y2="78" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 78 Q 672 70 688 78 Q 672 86 656 78 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="78" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="78" x2="1028" y2="78" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- Rose des vents discrète en haut à gauche du plan -->
+    <g transform="translate(324, 134)">
+      <circle cx="0" cy="0" r="24" fill="#FAF7F0" stroke="#9C8A72" stroke-width="1.2"/>
+      <polygon points="0,-19 4.5,0 0,-3 -4.5,0" fill="#8A2D1D"/>
+      <polygon points="0,19 4.5,0 0,3 -4.5,0" fill="#9C8A72"/>
+      <line x1="-16" y1="0" x2="16" y2="0" stroke="#9C8A72" stroke-width="1"/>
+      <text x="0" y="-28" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#8A2D1D">N</text>
+      <text x="0" y="38" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#3B2E22">S</text>
+      <text x="-32" y="4" text-anchor="middle" class="sans" font-size="11" fill="#635344">O</text>
+      <text x="32" y="4" text-anchor="middle" class="sans" font-size="11" fill="#635344">E</text>
+    </g>
+
+    <!-- COLONNE GAUCHE : 3 repères d'observation -->
+    <!-- 1. Grand arbre / noyer -->
+    <g>
+      <rect x="24" y="176" width="298" height="94" rx="8" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="36" y="197" class="serif" font-size="14.5" font-weight="700" fill="#8A2D1D">⚠ Grand arbre / Noyer (garder 3–5 m)</text>
+      <text x="36" y="216" class="sans" font-size="12" fill="#4A2720">• Racines pompeuses jusqu'à 1,5–2× la ramure.</text>
+      <text x="36" y="233" class="sans" font-size="12" fill="#4A2720">• Noyer : juglone (surtout sur sol mal drainé).</text>
+      <text x="36" y="250" class="sans" font-size="12" font-weight="600" fill="#8A2D1D">→ Zone tampon enherbée ou banc d'ombre</text>
+      <line x1="322" y1="224" x2="438" y2="236" stroke="#A63F2B" stroke-width="1.5"/>
+      <circle cx="438" cy="236" r="3.8" fill="#A63F2B"/>
+    </g>
+
+    <!-- 2. Passage brouette & chemin quotidien -->
+    <g>
+      <rect x="24" y="294" width="298" height="84" rx="8" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.3"/>
+      <text x="36" y="315" class="serif" font-size="14.5" font-weight="700" fill="#3B2E22">Passage brouette &amp; « chemin quotidien »</text>
+      <text x="36" y="334" class="sans" font-size="12" fill="#4E4033">• Allée d'accès dégagée (≥ 50–60 cm).</text>
+      <text x="36" y="351" class="sans" font-size="12" fill="#4E4033">• Planches proches de la porte : 3 min/jour</text>
+      <text x="36" y="366" class="sans" font-size="12" fill="#4E4033">suffisent pour repérer limaces ou sécheresse.</text>
+      <line x1="322" y1="336" x2="594" y2="288" stroke="#7A6A58" stroke-width="1.5"/>
+      <circle cx="594" cy="288" r="3.8" fill="#7A6A58"/>
+    </g>
+
+    <!-- 3. Zone à éviter : épandage / fosse septique / point bas -->
+    <g>
+      <rect x="24" y="404" width="298" height="96" rx="8" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="36" y="425" class="serif" font-size="14.5" font-weight="700" fill="#8A2D1D">✗ Zone exclue : épandage / flaques &gt; 24 h</text>
+      <text x="36" y="444" class="sans" font-size="12" fill="#4A2720">• Jamais de potager sur fosse septique ou</text>
+      <text x="46" y="460" class="sans" font-size="12" fill="#4A2720">conduites enterrées (hygiène + drains).</text>
+      <text x="36" y="477" class="sans" font-size="12" fill="#4A2720">• En ville/remblai : test métaux lourds labo.</text>
+      <text x="36" y="492" class="sans" font-size="12" font-weight="600" fill="#8A2D1D">→ Laisser en pelouse ou fleurs non récoltées</text>
+      <line x1="322" y1="462" x2="466" y2="486" stroke="#A63F2B" stroke-width="1.5"/>
+      <circle cx="466" cy="486" r="3.8" fill="#A63F2B"/>
+    </g>
+
+    <!-- COLONNE DROITE : 4 repères positifs -->
+    <!-- 1. Mur plein sud + cuve pluie -->
+    <g>
+      <rect x="1008" y="106" width="312" height="96" rx="8" fill="#EEF3FA" stroke="#5A7EA6" stroke-width="1.3"/>
+      <text x="1020" y="127" class="serif" font-size="14.5" font-weight="700" fill="#1F4A78">Mur plein Sud (+2 à +4 °C) &amp; Cuve pluie</text>
+      <text x="1020" y="146" class="sans" font-size="12" fill="#243B54">• Inertie thermique précieuse, mais décaler</text>
+      <text x="1030" y="162" class="sans" font-size="12" fill="#243B54">de 40–50 cm (ombre pluviométrique + été).</text>
+      <text x="1020" y="179" class="sans" font-size="12" font-weight="600" fill="#1F4A78">• Cuve surélevée collée aux planches</text>
+      <text x="1030" y="194" class="sans" font-size="11.5" fill="#3E6184">(eau douce tempérée, zéro 60 m à porter !)</text>
+      <line x1="1008" y1="168" x2="906" y2="246" stroke="#3B6998" stroke-width="1.5"/>
+      <circle cx="906" cy="246" r="3.8" fill="#3B6998"/>
+    </g>
+
+    <!-- 2. Cœur ensoleillé 6-8 h -->
+    <g>
+      <rect x="1008" y="224" width="312" height="96" rx="8" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.4"/>
+      <text x="1020" y="245" class="serif" font-size="14.5" font-weight="700" fill="#284A2E">✓ Planches permanentes en plein soleil</text>
+      <text x="1020" y="264" class="sans" font-size="12" fill="#253E2A">• <tspan font-weight="700">6–8 h/j</tspan> au Nord (haut) : tomates, courges.</text>
+      <text x="1020" y="281" class="sans" font-size="12" fill="#253E2A">• <tspan font-weight="700">5–6 h/j</tspan> : carottes, radis, betteraves.</text>
+      <text x="1020" y="298" class="sans" font-size="12" fill="#253E2A">• <tspan font-weight="700">3–5 h/j</tspan> (mi-ombre) : laitues, épinards.</text>
+      <text x="1020" y="313" class="sans" font-size="11.5" fill="#3D6B44" font-weight="600">En pente : planches perpendiculaires à la pente</text>
+      <line x1="1008" y1="286" x2="832" y2="338" stroke="#3D6B44" stroke-width="1.5"/>
+      <circle cx="832" cy="338" r="3.8" fill="#3D6B44"/>
+    </g>
+
+    <!-- 3. Haie brise-vent -->
+    <g>
+      <rect x="1008" y="344" width="312" height="82" rx="8" fill="#EDF3EC" stroke="#6E9A74" stroke-width="1.3"/>
+      <text x="1020" y="365" class="serif" font-size="14.5" font-weight="700" fill="#284A2E">Haie vive brise-vent (perméable ~50 %)</text>
+      <text x="1020" y="384" class="sans" font-size="12" fill="#37573B">• Protège sur 10–12× sa hauteur sans remous</text>
+      <text x="1030" y="400" class="sans" font-size="12" fill="#37573B">(jamais en barrage étanche en bas de pente !).</text>
+      <text x="1020" y="416" class="sans" font-size="12" fill="#284A2E" font-weight="600">• Refuge oiseaux, coccinelles &amp; pollinisateurs.</text>
+      <line x1="1008" y1="398" x2="914" y2="438" stroke="#4D7852" stroke-width="1.5"/>
+      <circle cx="914" cy="438" r="3.8" fill="#4D7852"/>
+    </g>
+
+    <!-- 4. Composteur mi-ombre -->
+    <g>
+      <rect x="1008" y="448" width="312" height="84" rx="8" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.3"/>
+      <text x="1020" y="469" class="serif" font-size="14.5" font-weight="700" fill="#7A5012">Composteur 2 bacs &amp; stockage paille</text>
+      <text x="1020" y="488" class="sans" font-size="12" fill="#5C4420">• Installé à <tspan font-weight="700">mi-ombre</tspan>, sur terre nue (jamais</text>
+      <text x="1030" y="504" class="sans" font-size="12" fill="#5C4420">sur dalle béton), à mi-chemin cuisine/potager.</text>
+      <text x="1020" y="521" class="sans" font-size="12" fill="#7A5012" font-weight="600">• Coin discret pour feuilles mortes et broyat.</text>
+      <line x1="1008" y1="506" x2="806" y2="578" stroke="#B67A22" stroke-width="1.5"/>
+      <circle cx="806" cy="578" r="3.8" fill="#B67A22"/>
+    </g>
+
+    <!-- Bandeau bas : Mission terrain 9h / 13h / 17h -->
+    <g transform="translate(24, 658)">
+      <rect x="0" y="0" width="1296" height="72" rx="10" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.3"/>
+      <text x="20" y="25" class="serif" font-size="15.5" font-weight="700" fill="#3B2E22">Votre méthode express en 1 journée : relevez les ombres à 9 h, 13 h et 17 h !</text>
+      <text x="20" y="50" class="sans" font-size="13" fill="#4E4033">
+        Notez aussi votre <tspan font-weight="700">zone climatique</tspan> + <tspan font-weight="700">altitude</tspan> (−0,6 °C / 100 m), le sens du <tspan font-weight="700">vent dominant</tspan> et la qualité de votre <tspan font-weight="700">source d'eau</tspan> (pluie, robinet ou puits).
+      </text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

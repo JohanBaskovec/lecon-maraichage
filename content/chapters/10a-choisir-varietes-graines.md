@@ -44,7 +44,7 @@ Pour les espèces exigeantes en chaleur dès février-mars (**tomate, poivron, a
 
 ## 4. Durée germinative, stockage et test sur essuie-tout
 
-Une graine est un embryon vivant qui respire très lentement (voir le [chapitre 1.2](/cours/comment-pousse-une-plante)). Sa durée de vie dépend à la fois de son **espèce** et de ses **conditions de conservation**.
+Une graine est un embryon vivant qui respire très lentement (voir le [chapitre 1.3](/cours/comment-pousse-une-plante)). Sa durée de vie dépend à la fois de son **espèce** et de ses **conditions de conservation**.
 
 {{schema:duree-germinative}}
 

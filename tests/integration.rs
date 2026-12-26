@@ -78,7 +78,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("application/ld+json"));
     assert!(html.contains("/manifest.webmanifest"));
     assert!(html.contains("Aller au contenu principal"));
-    assert!(html.contains("64 chapitres complets"));
+    assert!(html.contains("65 chapitres complets"));
     assert!(html.contains("<script type=\"importmap\">"));
     assert!(html.contains("href=\"/ce-mois\""));
     assert!(html.contains("href=\"/premiers-gestes\""));
@@ -90,8 +90,15 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("href=\"/defi\""));
     assert!(html.contains("/static/img/plan-culture-tableur-planches.webp?v="));
 
-    // All 58 published chapters with their unique widget, annotated watercolor diagram, plate, script, field mission, inline glossary tooltips, and image dimensions
+    // All 65 published chapters with their unique widget, annotated watercolor diagram, plate, script, field mission, inline glossary tooltips, and image dimensions
     let chapters: &[(&str, &str, &str, &str, &str)] = &[
+        (
+            "bien-demarrer-sol-vivant",
+            "atelier-demarrage",
+            "data-diagram-id=\"demarrer-quatre-saisons\"",
+            "bien-demarrer-potager.webp",
+            "widget-demarrage.js",
+        ),
         (
             "le-sol-vivant",
             "test-bocal",
@@ -1153,9 +1160,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (483 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (490 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 483, "expected 483 botanical WebP plates");
+    assert_eq!(all_webps.len(), 490, "expected 490 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
@@ -1387,7 +1394,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
         .unwrap();
     assert_eq!(dup_res.status(), StatusCode::CONFLICT);
 
-    // Authenticated home page smart resume CTA points to next unread chapter (1.2) + toolbox strip
+    // Authenticated home page smart resume CTA points to next unread chapter (1.1) + toolbox strip
     let home_res = app
         .clone()
         .oneshot(
@@ -1399,7 +1406,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
         .await
         .unwrap();
     let home_html = body_text(home_res).await;
-    assert!(home_html.contains("Reprendre : Chapitre 1.2"));
+    assert!(home_html.contains("Reprendre : Chapitre 1.1"));
     assert!(home_html.contains("toolbox-strip"));
     assert!(home_html.contains("href=\"/diagnostic\""));
 
@@ -1529,7 +1536,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille Jardin"));
     assert!(dash.contains("Atelier pratique"));
-    assert!(dash.contains("2 / 64"));
+    assert!(dash.contains("2 / 65"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("Mon Potager"));
     assert!(dash.contains("id=\"revision-bank\""));
@@ -2178,7 +2185,7 @@ async fn recovery_code_missions_and_challenge_flow() {
         .unwrap(),
     )
     .await;
-    assert!(dash_html.contains("1 / 64"));
+    assert!(dash_html.contains("1 / 65"));
     assert!(dash_html.contains("89 / 100"));
 }
 
@@ -2400,7 +2407,8 @@ async fn new_directory_pages_cycles_nav_and_companion_matrix() {
         .unwrap();
     assert_eq!(ateliers_res.status(), StatusCode::OK);
     let ateliers_html = body_text(ateliers_res).await;
-    assert!(ateliers_html.contains("Les 74 ateliers"));
+    assert!(ateliers_html.contains("Les 75 ateliers"));
+    assert!(ateliers_html.contains("data-exercise-id=\"atelier-demarrage\""));
     assert!(ateliers_html.contains("data-exercise-id=\"test-bocal\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-cah-ph\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-mecanisation\""));

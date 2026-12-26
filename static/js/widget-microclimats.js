@@ -435,7 +435,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Carte tactique interactive • Chapitre 1.3</p>
+          <p class="lab-kicker">Carte tactique interactive • Chapitre 1.4</p>
           <h3>Placement tactique : gel, vent, chaleur et zones sur votre terrain</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">

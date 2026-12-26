@@ -4,14 +4,39 @@ subtitle = "Cours complet de maraîchage biologique à la main — pensé pour p
 [[modules]]
 id = "sol-vivant"
 number = 1
-title = "Observer et comprendre le sol vivant"
-summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos pieds : la vie du sol, sa texture, et pourquoi un maraîcher bio ne retourne pas la terre."
+title = "Bien démarrer & comprendre le sol vivant"
+summary = "Posez votre boussole selon la saison et votre temps libre, puis découvrez la vie du sol, la biologie des plantes et les microclimats de votre terrain."
 
   [[modules.chapters]]
-  slug = "le-sol-vivant"
+  slug = "bien-demarrer-sol-vivant"
   number = "1.1"
+  title = "Bien démarrer : la boussole du sol vivant, votre saison et votre temps"
+  subtitle = "Philosophie du maraîchage bio sur sol vivant, par où commencer selon la saison en cours (automne, hiver, printemps, été), temps réel par semaine et mode d'emploi du cours."
+  published = true
+  file = "chapters/01a-bien-demarrer.md"
+  quiz = "chapters/01a-bien-demarrer.quiz.toml"
+  cover_image = "bien-demarrer-potager.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-demarrage"
+    title = "Planificateur Jour 1 : feuille de route saison, surface & temps libre"
+    script = "widget-demarrage.js"
+
+    [modules.chapters.mission]
+    title = "Définir votre objectif réaliste, votre créneau hebdomadaire et votre 1ᵉʳ geste"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Choisissez une surface réaliste pour votre temps libre (3–6 bacs pour 1 h/sem., ou 2–4 planches de 80 cm × 4 m pour 2 h/sem.) et bloquez 2 créneaux fixes de 30–45 min dans votre semaine.",
+      "Identifiez la saison en cours dans le tableau du chapitre et notez votre unique action prioritaire des 7 prochains jours (test du sol, occultation, semis rustique ou semis de relais).",
+      "Ouvrez votre Carnet de bord (/carnet) pour enregistrer votre profil de départ sans acheter un seul outil superflu avant d'avoir observé votre terrain.",
+    ]
+  [[modules.chapters]]
+  slug = "le-sol-vivant"
+  number = "1.2"
   title = "Le sol est vivant (et pourquoi on ne le retourne pas)"
-  subtitle = "Texture minérale, profondeur utile, test du bocal et du drainage, complexe argilo-humique, vers de terre, mycorhizes et aération sans retournement."
+  subtitle = "Texture minérale, test tactile du boudin, test du bocal et du drainage, profondeur utile, complexe argilo-humique, vers de terre, mycorhizes et aération sans retournement."
   published = true
   file = "chapters/01-sol-vivant.md"
   quiz = "chapters/01-sol-vivant.quiz.toml"
@@ -40,7 +65,7 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     ]
   [[modules.chapters]]
   slug = "comment-pousse-une-plante"
-  number = "1.2"
+  number = "1.3"
   title = "Comment pousse une plante ? (anatomie, photosynthèse & vie d'une graine)"
   subtitle = "Photosynthèse, respiration 24 h/24, transpiration, minéraux N-P-K, pollinisation, cycles (annuelle, bisannuelle, vivace) et germination."
   published = true
@@ -71,9 +96,9 @@ summary = "Avant de semer la moindre graine, découvrez ce qui se passe sous vos
     ]
   [[modules.chapters]]
   slug = "observer-son-terrain"
-  number = "1.3"
+  number = "1.4"
   title = "Observer son terrain : soleil, eau, vent et microclimats"
-  subtitle = "Heures de soleil, zones climatiques et gelées, poches de gel, haie brise-vent, concurrence des arbres, drainage/pente et simulateur."
+  subtitle = "Heures de soleil, zones climatiques et gelées, poches de gel, haie brise-vent, concurrence des arbres, qualité de l'eau, drainage/pente et simulateur."
   published = true
   file = "chapters/01c-observer-terrain.md"
   quiz = "chapters/01c-observer-terrain.quiz.toml"

@@ -104,7 +104,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Retourner toute la parcelle à la bêche dès le dégel pour « aérer en profondeur »",
           effects: { soil: -14, water: -6, bio: -8, harvest: 0 },
           lesson:
-            "Retourner la terre en hiver asphyxie la vie aérobie de surface, détruit les galeries de vers anéciques et remonte des milliers de graines d'adventices (Ch. 1.1).",
+            "Retourner la terre en hiver asphyxie la vie aérobie de surface, détruit les galeries de vers anéciques et remonte des milliers de graines d'adventices (Ch. 1.2).",
         },
       ],
     },
@@ -123,7 +123,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             : "Passer la grelinette en douceur, étaler 1 à 2 cm de compost mûr sur la planche Fruits et semer pois ramés, radis et épinards",
           effects: { soil: 9, water: 3, bio: 4, harvest: 4.5 },
           lesson:
-            "Parfait ! Respecter le ressuyage protège les grumeaux du complexe argilo-humique, et les espèces rustiques démarrent dès 5–6 °C (Ch. 1.1 & 8.1).",
+            "Parfait ! Respecter le ressuyage protège les grumeaux du complexe argilo-humique, et les espèces rustiques démarrent dès 5–6 °C (Ch. 1.2 & 8.1).",
         },
         {
           label: isArgile
@@ -131,7 +131,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             : "Apporter 8 cm de fumier frais sur les 4 planches, y compris celle des carottes et oignons",
           effects: { soil: -12, water: -4, bio: -5, harvest: 1 },
           lesson: isArgile
-            ? "Travailler une argile collante détruit la structure poreuse pour des mois (Ch. 1.1 & 10.2)."
+            ? "Travailler une argile collante détruit la structure poreuse pour des mois (Ch. 1.2 & 10.2)."
             : "Le fumier frais fait fourcher les carottes et pourrir les oignons ; on réserve le compost mûr aux légumes-fruits (Ch. 5.1).",
         },
         {
@@ -776,7 +776,7 @@ function initChallenge() {
       advice.push({
         text: "Renforcer la structure et la vie du sol (ressuyage, non-retournement, compost en surface)",
         href: "/cours/le-sol-vivant",
-        label: "Revoir Ch. 1.1 & 3.1",
+        label: "Revoir Ch. 1.2 & 3.1",
       });
     }
     if (r.waterScore < 70) {

@@ -107,6 +107,17 @@ Comme il faut **6 à 12 mois** pour obtenir son premier compost maison, comment 
 - **Reconnaître un compost mûr** : texture sombre, grumeleuse et homogène où l'on ne reconnaît plus les déchets d'origine, **odeur de sous-bois frais**, et **température revenue à l'ambiante** (un compost encore chaud ou qui sent l'ammoniac brûlerait vos jeunes semis).
 - **Quelle dose étaler ?** En entretien annuel, comptez **0,5 à 1 cm par an en moyenne** sur l'ensemble de la rotation (**1 à 2 cm** devant les légumes très gourmands comme courges, tomates ou choux, et **0 cm** avant les carottes, oignons et légumineuses, en cohérence avec les [chapitres 5.1](/cours/grandes-familles-legumes) et [16.4](/cours/bilan-fertilisation-organique-pro)) afin d'éviter une surcharge silencieuse en phosphore (`P₂O₅`). Réservez les apports généreux de **3 à 5 cm uniquement à la création initiale** d'une nouvelle planche sur sol pauvre (hors démarrage immédiat sur carton en compost de déchets verts vu plus haut, qui dispense ensuite d'apport pendant 2 à 3 ans), toujours posés ou très légèrement griffés en surface.
 
+:::attention Vigilance Année 1 : le piège des herbicides persistants dans la paille, le foin ou le fumier
+Si vous récupérez gratuitement de la **paille**, du **foin** ou du **fumier de cheval** auprès d'une exploitation **non biologique**, vérifiez toujours que les prairies ou céréales d'origine n'ont pas reçu d'herbicides persistants de la famille des **auxines de synthèse** (*aminopyralide*, *clopyralide*, *piclorame*). Ces molécules survivent à la digestion du cheval et même à plusieurs mois de compostage — elles déforment gravement les feuilles en « griffes » et bloquent la fructification des tomates, pommes de terre, haricots et pois ! Privilégiez une **source bio certifiée** ou faites le **bio-essai express sur 3 graines de haricot** en godet avant d'épandre sur vos planches (protocole complet au [chapitre 21.1](/cours/fumiers-et-amendements-animaux)).
+:::
+
+:::terrain Où trouver vos matières organiques gratuitement dès l'Année 1 ?
+- **Cartons bruns non imprimés, non cirés et sans vernis brillant** : arrière-boutiques de magasins bio, vélocistes, librairies ou quincailleries (retirez toujours scotch et agrafes).
+- **Feuilles mortes en automne** : voisins ravis de vous les céder en sacs, parcs ou voirie municipale hors bords de grands axes routiers.
+- **Broyat de bois (pour les allées et le composteur)** : élagueurs locaux (qui paient souvent pour décharger leur broyat en déchèterie !) ou opérations communales de broyage de sapins et tailles.
+- **Compost mûr en vrac & marc de café** : plateformes de compostage intercommunales (souvent gratuites ou 20–40 €/m³ sur présentation de justificatif de domicile) et torréfacteurs/cafés de quartier.
+:::
+
 ## Atelier interactif : équilibrez votre propre tas de compost
 
 Composez votre mélange d'ingrédients du jardin et de la cuisine ci-dessous pour observer en direct le ratio C/N, la température du tas et le diagnostic biologique :

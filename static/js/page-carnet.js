@@ -113,7 +113,7 @@ function initGardenProfileDashboard() {
           SOIL_ADVICE[soil]
         )}</p>`;
       } else {
-        adviceEl.innerHTML = `<p>Pas encore testé votre sol ? Faites le <a href="/cours/le-sol-vivant#lab-test-bocal">test du bocal (Chapitre 1.1)</a> puis revenez sélectionner votre texture ici.</p>`;
+        adviceEl.innerHTML = `<p>Pas encore testé votre sol ? Faites le <a href="/cours/le-sol-vivant#lab-test-bocal">test du bocal (Chapitre 1.2)</a> puis revenez sélectionner votre texture ici.</p>`;
       }
     }
   }

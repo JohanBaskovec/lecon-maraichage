@@ -73,17 +73,27 @@ Si une haie brise-vent est précieuse à quelques mètres, **coller vos planches
 
 Trois critères très concrets font la différence entre un potager abandonné en juillet et un potager qui nourrit la maison toute l'année :
 
-1. **Observer le drainage et la pente après une forte pluie** : repérez les flaques qui persistent plus de 12 à 24 h (zone hydromorphe ou tassée à éviter ou à aménager en planches bombées, voir le test du trou d'eau au [chapitre 1.1](/cours/le-sol-vivant)). Sur un terrain en pente, tracez vos futures planches **perpendiculairement à la pente** (suivant les courbes de niveau) afin de freiner le ruissellement, éviter l'érosion et faire pénétrer chaque pluie dans le sol.
+1. **Observer le drainage et la pente après une forte pluie** : repérez les flaques qui persistent plus de 12 à 24 h (zone hydromorphe ou tassée à éviter ou à aménager en planches bombées, voir le test du trou d'eau au [chapitre 1.2](/cours/le-sol-vivant)). Sur un terrain en pente, tracez vos futures planches **perpendiculairement à la pente** (suivant les courbes de niveau) afin de freiner le ruissellement, éviter l'érosion et faire pénétrer chaque pluie dans le sol.
 2. **La distance à l'eau** : un arrosoir plein pèse **10 à 12 kg**. Si votre robinet ou récupérateur d'eau de pluie est à 60 mètres, vous finirez par moins arroser. Placez votre récupérateur d'eau de pluie au plus près des planches (surélevé sur des parpaings ou des pierres pour glisser l'arrosoir dessous !).
 3. **La règle du « chemin quotidien »** : installez vos premières planches **là où vous passez tous les jours** (près de la cuisine ou de l'allée d'entrée), pas au fond caché du terrain. On dit en maraîchage que *« le meilleur engrais, c'est l'ombre du jardinier »* : passer 3 minutes chaque matin permet de repérer une attaque de limaces ou une terre qui sèche avant qu'il ne soit trop tard.
 
 {{figure:recuperateur-eau-pluie.webp|Planche 3 — Récupérateur d'eau de pluie en chêne raccordé à la gouttière et surélevé sur des pierres plates : l'arrosoir se remplit en quelques secondes juste à côté des premières planches, avec une eau douce à température ambiante.|Illustration aquarelle d'un tonneau récupérateur d'eau de pluie surélevé remplissant un arrosoir près d'un potager}}
 
+### Qualité de l'eau d'arrosage : eau de pluie, robinet ou puits ?
+
+Pas de panique si vous n'avez encore qu'un robinet extérieur en Année 1 : **vos légumes pousseront très bien**, à condition de connaître trois nuances physiques simples :
+
+- **L'eau de pluie (idéale)** : douce (non calcaire), à température ambiante dans une cuve ombragée et gratuite — parfaite pour les semis, les godets et les plantes acidophiles (myrtillier, fraisier).
+- **L'eau du robinet (tout à fait utilisable)** : le **chlore libre** ajouté en réseau potable est très faiblement dosé et se dissipe vite au contact de l'air et de la matière organique du sol (les micro-organismes d'un sol vivant ne meurent pas à cause d'un arrosage au robinet !). Deux vraies précautions seulement : si votre eau est **très calcaire**, privilégiez l'eau de pluie pour les **bacs et godets** (où le calcaire s'accumule vite et remonte le pH) ; et en plein été, évitez le **choc thermique** d'une eau glacée à 10–12 °C directement sur les racines chaudes en remplissant un grand bac ou vos arrosoirs quelques heures à l'avance *(si votre réseau utilise des chloramines, moins volatiles que le chlore libre, cela reste sans danger pour le sol plein champ)*.
+- **L'eau de puits ou de forage** : très économique mais souvent **très froide (10–13 °C)** et parfois riche en fer ou en calcaire — faites-la toujours transiter par une cuve tampon au soleil/mi-ombre pour la tempérer avant d'arroser vos courgettes et tomates !
+
 :::attention Trois vérifications oubliées avant de planter le premier piquet
 - **Réseaux enterrés et assainissement** : vérifiez l'emplacement des conduites d'eau, gaines électriques et surtout d'une éventuelle **fosse septique et de son champ d'épandage** (ne cultivez jamais de légumes comestibles au-dessus d'un épandage d'assainissement individuel, pour des raisons sanitaires et pour ne pas endommager les drains).
-- **Historique du terrain** : ancien remblai de chantier, bord de route très fréquentée ou ancien bâti industriel → faites analyser les éléments traces métalliques avant de manger des légumes-racines et feuilles ([chapitre 1.1](/cours/le-sol-vivant)).
+- **Historique du terrain** : ancien remblai de chantier, bord de route très fréquentée ou ancien bâti industriel → faites analyser les éléments traces métalliques avant de manger des légumes-racines et feuilles ([chapitre 1.2](/cours/le-sol-vivant)).
 - **Logistique dès le Jour 1** : réservez un passage dégagé pour la **brouette** et un petit coin discret à **mi-ombre** pour votre futur composteur et le stockage de paille ou feuilles mortes.
 :::
+
+{{schema:carte-observation-terrain}}
 
 :::terrain Votre carnet d'observation sur 1 journée
 Choisissez une journée ensoleillée cette semaine et jetez un œil à votre terrain à **9 h, 13 h et 17 h**. Notez simplement sur une feuille :

@@ -24,7 +24,7 @@ En climat tempéré, les légumes-fruits d'été (tomates, poivrons, aubergines,
 
 ## 2. La haie brise-vent fruitière : bouclier climatique & garde-manger
 
-En bordure Ouest et Nord-Ouest (face aux vents dominants) ou Nord-Est (vents glacés d'hiver), remplacez le grillage nu ou la haie de thuyas par une **haie fruitière diversifiée à 3 étages** (voir aussi [Chapitre 1.3](/cours/observer-son-terrain) et [Chapitre 10.3](/cours/autonomie-eau-biodiversite)) :
+En bordure Ouest et Nord-Ouest (face aux vents dominants) ou Nord-Est (vents glacés d'hiver), remplacez le grillage nu ou la haie de thuyas par une **haie fruitière diversifiée à 3 étages** (voir aussi [Chapitre 1.4](/cours/observer-son-terrain) et [Chapitre 10.3](/cours/autonomie-eau-biodiversite)) :
 - **Étage haut (3–5 m)** : noisetier franc ou amélioré, sureau noir (*Sambucus nigra*, fleurs et baies + refuge à chrysopes !), amélanchier, cornouiller mâle (première floraison mellifère dès février !), prunellier, aubépine.
 - **Étage moyen (1,5–2,5 m)** : cassissiers, groseilliers à grappes et à maquereau, casseille, aronia, argousier (fixateur d'azote !), éléagnus (*goumi du Japon*, fixateur d'azote !).
 - **Pied de haie (0–80 cm)** : consoude *Bocking 14* (barrière anti-chiendent et usine à paillis !), fraisiers des bois, ail des ours (à l'ombre fraîche), rhubarbe, orties (une petite touffe volontaire de 1 m² pour les papillons et purins).

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art {
+  position: absolute;
+  left: 24px;
+  top: -32px;
+  width: 1296px;
+  height: 729px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <!-- Titre -->
+    <text x="672" y="44" text-anchor="middle" class="serif" font-size="28" font-weight="600" letter-spacing="0.8" fill="#2A2018">LE TEST TACTILE DU BOUDIN : LIRE SA TERRE DANS LA PAUME</text>
+    <text x="672" y="68" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Prélevez une poignée de terre (5–15 cm), mouillez-la juste assez pour la malaxer sans qu'elle coule, puis essayez de former boule, boudin et anneau</text>
+    <line x1="316" y1="81" x2="646" y2="81" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 81 Q 672 73 688 81 Q 672 89 656 81 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="81" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="81" x2="1028" y2="81" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- 4 en-têtes au-dessus des mains -->
+    <g transform="translate(46, 98)">
+      <rect x="0" y="0" width="290" height="54" rx="8" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.4"/>
+      <text x="145" y="22" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A5012">1. SOL SABLEUX</text>
+      <text x="145" y="41" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#5C4420">Rugueux · ne tient pas en boule</text>
+    </g>
+
+    <g transform="translate(368, 98)">
+      <rect x="0" y="0" width="290" height="54" rx="8" fill="#F5EFE3" stroke="#9C8A72" stroke-width="1.4"/>
+      <text x="145" y="22" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#4A3C2C">2. SOL LIMONEUX</text>
+      <text x="145" y="41" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#5E5042">Soyeux / farineux · boule fragile</text>
+    </g>
+
+    <g transform="translate(690, 98)">
+      <rect x="0" y="0" width="290" height="54" rx="8" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.4"/>
+      <text x="145" y="22" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">3. SOL FRANC / LIMONO-ARGILEUX</text>
+      <text x="145" y="41" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#37573B">✓ Boudin souple qui fissure au pliage</text>
+    </g>
+
+    <g transform="translate(1012, 98)">
+      <rect x="0" y="0" width="286" height="54" rx="8" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.4"/>
+      <text x="143" y="22" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#8A2D1D">4. SOL TRÈS ARGILEUX</text>
+      <text x="143" y="41" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#6A332A">Collant · anneau lisse sans fissure</text>
+    </g>
+
+    <!-- 4 fiches diagnostic sous les mains -->
+    <g transform="translate(46, 540)">
+      <rect x="0" y="0" width="290" height="122" rx="8" fill="#FAF4E8" stroke="#C9A255" stroke-width="1.2"/>
+      <text x="12" y="22" class="sans" font-size="12.5" fill="#3B2E22"><tspan font-weight="700">Au toucher :</tspan> grains visibles qui grincent</text>
+      <text x="12" y="39" class="sans" font-size="12.5" fill="#3B2E22">entre les doigts ; file à travers la main.</text>
+      <text x="12" y="62" class="sans" font-size="12.5" fill="#7A5012"><tspan font-weight="700">Réflexe :</tspan> compost en petites doses</text>
+      <text x="12" y="79" class="sans" font-size="12.5" fill="#4E4033">répétées + paillage épais permanent</text>
+      <text x="12" y="96" class="sans" font-size="12.5" fill="#4E4033">+ arrosages plus courts et fréquents.</text>
+    </g>
+
+    <g transform="translate(368, 540)">
+      <rect x="0" y="0" width="290" height="122" rx="8" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.2"/>
+      <text x="12" y="22" class="sans" font-size="12.5" fill="#3B2E22"><tspan font-weight="700">Au toucher :</tspan> doux comme de la farine</text>
+      <text x="12" y="39" class="sans" font-size="12.5" fill="#3B2E22">mouillée ; boule friable, pas de boudin.</text>
+      <text x="12" y="62" class="sans" font-size="12.5" fill="#5C4420"><tspan font-weight="700">Réflexe :</tspan> très fertile mais sensible à</text>
+      <text x="12" y="79" class="sans" font-size="12.5" fill="#4E4033">la croûte de battance → ne jamais</text>
+      <text x="12" y="96" class="sans" font-size="12.5" fill="#4E4033">laisser nu sous la pluie (paillis/couverts).</text>
+    </g>
+
+    <g transform="translate(690, 540)">
+      <rect x="0" y="0" width="290" height="122" rx="8" fill="#EDF3EC" stroke="#4D7852" stroke-width="1.2"/>
+      <text x="12" y="22" class="sans" font-size="12.5" fill="#253E2A"><tspan font-weight="700">Au toucher :</tspan> forme un boudin de 1 cm</text>
+      <text x="12" y="39" class="sans" font-size="12.5" fill="#253E2A">qui se fendille quand on le courbe en U.</text>
+      <text x="12" y="62" class="sans" font-size="12.5" fill="#284A2E"><tspan font-weight="700">Réflexe :</tspan> l'équilibre idéal ! Retient eau</text>
+      <text x="12" y="79" class="sans" font-size="12.5" fill="#37573B">et cations tout en restant bien drainant.</text>
+      <text x="12" y="96" class="sans" font-size="12.5" fill="#37573B">Entretien doux : compost + paillage.</text>
+    </g>
+
+    <g transform="translate(1012, 540)">
+      <rect x="0" y="0" width="286" height="122" rx="8" fill="#FBF2EE" stroke="#C47868" stroke-width="1.2"/>
+      <text x="12" y="22" class="sans" font-size="12.5" fill="#4A2720"><tspan font-weight="700">Au toucher :</tspan> pâte à modeler brillante qui</text>
+      <text x="12" y="39" class="sans" font-size="12.5" fill="#4A2720">colle aux doigts ; anneau fermé lisse.</text>
+      <text x="12" y="62" class="sans" font-size="12.5" fill="#8A2D1D"><tspan font-weight="700">Réflexe :</tspan> très riche, mais interdit d'y</text>
+      <text x="12" y="79" class="sans" font-size="12.5" fill="#6A332A">entrer mouillé ! Grelinette d'automne,</text>
+      <text x="12" y="96" class="sans" font-size="12.5" fill="#6A332A">planches bombées + compost tamisé.</text>
+    </g>
+
+    <!-- Bandeau pied de page -->
+    <g transform="translate(46, 678)">
+      <rect x="0" y="0" width="1252" height="52" rx="9" fill="#EEF3FA" stroke="#7896BC" stroke-width="1.2"/>
+      <text x="626" y="22" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#1F4A78">Deux tests complémentaires — jamais contradictoires !</text>
+      <text x="626" y="41" text-anchor="middle" class="sans" font-size="13" fill="#2B4666">Le <tspan font-weight="700">test du boudin</tspan> (2 min) révèle la plasticité réelle de l'argile dans vos mains ; le <tspan font-weight="700">test du bocal</tspan> (24–48 h) mesure les proportions relatives de sable, limon et argile.</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

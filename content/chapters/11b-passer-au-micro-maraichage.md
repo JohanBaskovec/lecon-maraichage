@@ -27,7 +27,7 @@ Les études ergonomiques en micro-fermes montrent que **la récolte, le lavage e
 
 ## 3. Lire une analyse de sol de laboratoire sans diplôme de chimie
 
-Lorsque vous cultivez 15 m² pour le plaisir, le test du bocal ([chapitre 1.1](/cours/le-sol-vivant)) et l'observation des plantes bio-indicatrices ([chapitre 3.2](/cours/faux-semis)) suffisent largement. Mais dès que vous investissez sur **300 à 1 500 m²** (ou reprenez une ancienne prairie/friche agricole), une **analyse physico-chimique de sol en laboratoire** (~60 à 100 €) est le meilleur investissement de départ.
+Lorsque vous cultivez 15 m² pour le plaisir, le test du bocal ([chapitre 1.2](/cours/le-sol-vivant)) et l'observation des plantes bio-indicatrices ([chapitre 3.2](/cours/faux-semis)) suffisent largement. Mais dès que vous investissez sur **300 à 1 500 m²** (ou reprenez une ancienne prairie/friche agricole), une **analyse physico-chimique de sol en laboratoire** (~60 à 100 €) est le meilleur investissement de départ.
 
 Prélevez **10 à 15 carottes de terre** sur les 20 premiers centimètres en zigzag sur la parcelle, mélangez-les dans un **seau en plastique propre** *(jamais dans un seau galvanisé : le zinc relargué contamine et fausse l'analyse des oligo-éléments et métaux traces !)* et envoyez 500 g au laboratoire. À réception du rapport, concentrez-vous sur **quatre chiffres essentiels** :
 
@@ -51,7 +51,7 @@ Prélevez **10 à 15 carottes de terre** sur les 20 premiers centimètres en zig
 - **C/N > 14** : matière organique peu évoluée, **faim d'azote** probable (sol acide, froid ou trop riche en bois frais enfoui) → aération douce, compost mûr et légumineuses.
 
 ### 4) La CEC (Capacité d'Échange Cationique, en meq/100 g ou cmol⁺/kg)
-C'est littéralement la **taille du réservoir électrostatique** du complexe argilo-humique étudié au [chapitre 1.1](/cours/le-sol-vivant) :
+C'est littéralement la **taille du réservoir électrostatique** du complexe argilo-humique étudié au [chapitre 1.2](/cours/le-sol-vivant) :
 - **CEC faible (< 10)** : sol sableux filtrant. Ne mettez jamais de grosses doses d'engrais d'un coup (tout serait lessivé) ; fractionnez les apports de compost mûr pour construire de l'humus.
 - **CEC moyenne (10–20)** : sol limono-argileux idéal, polyvalent et facile à piloter.
 - **CEC élevée (> 20)** : sol argileux ou très humifère au gros pouvoir tampon — très fertile, à condition absolue de respecter le ressuyage pour éviter le compactage.

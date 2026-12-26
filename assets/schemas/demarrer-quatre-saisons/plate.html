@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art {
+  position: absolute;
+  left: 0;
+  top: -16px;
+  width: 1344px;
+  height: 756px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <!-- Titre -->
+    <text x="672" y="44" text-anchor="middle" class="serif" font-size="28" font-weight="600" letter-spacing="0.8" fill="#2A2018">PAR OÙ COMMENCER SELON LA SAISON EN COURS ?</text>
+    <text x="672" y="68" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">On peut démarrer un potager sur sol vivant n'importe quel mois de l'année — voici vos 3 premiers gestes immédiats</text>
+    <line x1="320" y1="81" x2="646" y2="81" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 81 Q 672 73 688 81 Q 672 89 656 81 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="81" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="81" x2="1024" y2="81" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- 4 badges saisons au-dessus des vignettes -->
+    <!-- Automne -->
+    <g transform="translate(42, 98)">
+      <rect x="0" y="0" width="292" height="62" rx="8" fill="#FBF3E2" stroke="#B67A22" stroke-width="1.4"/>
+      <text x="146" y="23" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#7A5012">1. AUTOMNE (sept. – nov.)</text>
+      <text x="146" y="42" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#5C4420">★ Saison royale pour démarrer !</text>
+      <text x="146" y="56" text-anchor="middle" class="sans" font-size="11.5" fill="#6E5835">La nature travaille tout l'hiver pour vous</text>
+    </g>
+
+    <!-- Hiver -->
+    <g transform="translate(362, 98)">
+      <rect x="0" y="0" width="292" height="62" rx="8" fill="#EEF3FA" stroke="#5A7EA6" stroke-width="1.4"/>
+      <text x="146" y="23" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#1F4A78">2. HIVER (déc. – fév.)</text>
+      <text x="146" y="42" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#2B527A">Préparer sans précipitation</text>
+      <text x="146" y="56" text-anchor="middle" class="sans" font-size="11.5" fill="#3E6184">Plan, graines, outils &amp; occultation tardive</text>
+    </g>
+
+    <!-- Printemps -->
+    <g transform="translate(684, 98)">
+      <rect x="0" y="0" width="292" height="62" rx="8" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.4"/>
+      <text x="146" y="23" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#284A2E">3. PRINTEMPS (mars – mai)</text>
+      <text x="146" y="42" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#37573B">Démarrage express &amp; premiers semis</text>
+      <text x="146" y="56" text-anchor="middle" class="sans" font-size="11.5" fill="#4B6650">2 à 4 planches propres, jamais trop grand</text>
+    </g>
+
+    <!-- Été -->
+    <g transform="translate(1008, 98)">
+      <rect x="0" y="0" width="294" height="62" rx="8" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.4"/>
+      <text x="147" y="23" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#8A2D1D">4. ÉTÉ (juin – août)</text>
+      <text x="147" y="42" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#6A332A">Loin d'être trop tard !</text>
+      <text x="147" y="56" text-anchor="middle" class="sans" font-size="11.5" fill="#7B4035">Relais d'automne + occultation rapide</text>
+    </g>
+
+    <!-- 4 fiches actions sous les vignettes -->
+    <g transform="translate(42, 526)">
+      <rect x="0" y="0" width="292" height="118" rx="8" fill="#FAF4E8" stroke="#C9A255" stroke-width="1.2"/>
+      <text x="12" y="22" class="sans" font-size="12.5" fill="#3B2E22">• <tspan font-weight="700">Tests sol</tspan> : bocal, boudin &amp; drainage</text>
+      <text x="12" y="42" class="sans" font-size="12.5" fill="#3B2E22">• <tspan font-weight="700">Occultez</tspan> la pelouse (cartons + feuilles</text>
+      <text x="22" y="58" class="sans" font-size="12.5" fill="#3B2E22">mortes / paille) jusqu'en mars</text>
+      <text x="12" y="78" class="sans" font-size="12.5" fill="#3B2E22">• <tspan font-weight="700">Plantez</tspan> ail, fèves, mâche, petits fruits</text>
+      <text x="12" y="102" class="serif" font-style="italic" font-size="12" fill="#7A5012">→ Lire Ch. 1.2, 1.4 &amp; 3.1 en priorité</text>
+    </g>
+
+    <g transform="translate(362, 526)">
+      <rect x="0" y="0" width="292" height="118" rx="8" fill="#F2F6FB" stroke="#89A4C4" stroke-width="1.2"/>
+      <text x="12" y="22" class="sans" font-size="12.5" fill="#243B54">• <tspan font-weight="700">Observez</tspan> soleil bas, vent &amp; flaques</text>
+      <text x="12" y="42" class="sans" font-size="12.5" fill="#243B54">• <tspan font-weight="700">Commandez</tspan> 6–8 sachets bio &amp; chinez</text>
+      <text x="22" y="58" class="sans" font-size="12.5" fill="#243B54">4 outils forgés d'occasion</text>
+      <text x="12" y="78" class="sans" font-size="12.5" fill="#243B54">• <tspan font-weight="700">Ne travaillez pas</tspan> une terre gelée/boue</text>
+      <text x="12" y="102" class="serif" font-style="italic" font-size="12" fill="#1F4A78">→ Lire Modules 1, 2 &amp; 5 tranquillement</text>
+    </g>
+
+    <g transform="translate(684, 526)">
+      <rect x="0" y="0" width="292" height="118" rx="8" fill="#F0F6EF" stroke="#6E9A74" stroke-width="1.2"/>
+      <text x="12" y="22" class="sans" font-size="12.5" fill="#253E2A">• <tspan font-weight="700">Démarrez express</tspan> : scalpage 4 cm ou</text>
+      <text x="22" y="38" class="sans" font-size="12.5" fill="#253E2A">carton + 12 cm de compost bien mûr</text>
+      <text x="12" y="58" class="sans" font-size="12.5" fill="#253E22">• <tspan font-weight="700">Semez</tspan> radis, laitues, pois (mars-avr.)</text>
+      <text x="12" y="78" class="sans" font-size="12.5" fill="#253E2A">• <tspan font-weight="700">Plantez</tspan> tomates &amp; courgettes en mai</text>
+      <text x="12" y="102" class="serif" font-style="italic" font-size="12" fill="#284A2E">→ Lire Ch. 3.1, 4.1 &amp; Premiers gestes</text>
+    </g>
+
+    <g transform="translate(1008, 526)">
+      <rect x="0" y="0" width="294" height="118" rx="8" fill="#FBF2EE" stroke="#C47868" stroke-width="1.2"/>
+      <text x="12" y="22" class="sans" font-size="12.5" fill="#4A2720">• <tspan font-weight="700">Semez en relais</tspan> : haricots (jusqu'à</text>
+      <text x="22" y="38" class="sans" font-size="12.5" fill="#4A2720">mi-juil.), radis noir, navets, épinards</text>
+      <text x="12" y="58" class="sans" font-size="12.5" fill="#4A2720">• <tspan font-weight="700">Occultez 6–8 sem.</tspan> au chaud pour</text>
+      <text x="22" y="74" class="sans" font-size="12.5" fill="#4A2720">vos planches d'automne (mâche, ail)</text>
+      <text x="12" y="102" class="serif" font-style="italic" font-size="12" fill="#8A2D1D">→ Lire Ch. 3.1, 6.1 (paillage) &amp; 8.1</text>
+    </g>
+
+    <!-- Bandeau bas : Temps réel hebdomadaire -->
+    <g transform="translate(42, 660)">
+      <rect x="0" y="0" width="1260" height="72" rx="10" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.3"/>
+      <text x="20" y="26" class="serif" font-size="15.5" font-weight="700" fill="#3B2E22">Combien de temps réel par semaine ? (repères honnêtes en pic de printemps-été · divisé par 3 en automne-hiver)</text>
+      <text x="20" y="52" class="sans" font-size="13.5" fill="#4E4033">
+        <tspan font-weight="700" fill="#284A2E">Balcon (3–6 bacs)</tspan> : 45 min à 1 h / sem. (5–10 min/j d'arrosage l'été)   •
+        <tspan font-weight="700" fill="#7A5012"> Premier jardin (15–30 m² · 2–4 planches)</tspan> : 1 h 30 à 2 h 30 / sem.   •
+        <tspan font-weight="700" fill="#8A2D1D"> Potager familial (60–120 m²)</tspan> : 4 à 6 h / sem.
+      </text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>
