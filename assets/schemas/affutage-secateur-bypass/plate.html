@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art {
+  position: absolute;
+  left: 24px;
+  top: 96px;
+  width: 1056px;
+  height: 594px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2E5E36"/>
+      </marker>
+      <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+      </marker>
+    </defs>
+
+    <!-- Titre -->
+    <text x="672" y="48" text-anchor="middle" class="serif" font-size="29" font-weight="600" letter-spacing="0.9" fill="#2A2018">AFFÛTER UN SÉCATEUR À LAME FRANCHE (BY-PASS)</text>
+    <text x="672" y="72" text-anchor="middle" class="serif" font-style="italic" font-size="16" fill="#635344">Mécanique de ciseaux : seul le biseau extérieur de la lame coupante s'affûte — jamais la face plate intérieure ni la contre-lame</text>
+    <line x1="336" y1="85" x2="646" y2="85" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 85 Q 672 77 688 85 Q 672 93 656 85 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="85" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="85" x2="1008" y2="85" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- ANNOTATIONS SUR L'AQUARELLE (MOITIÉ GAUCHE) -->
+    <g>
+      <!-- Pierre fine -->
+      <polyline points="172,146 194,264" fill="none" stroke="#5A4B3C" stroke-width="1.4"/>
+      <circle cx="194" cy="264" r="3.5" fill="#5A4B3C"/>
+      <rect x="40" y="102" width="246" height="44" rx="7" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.2"/>
+      <text x="163" y="120" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#3B2E22">Pierre fine (diamant / carbure)</text>
+      <text x="163" y="137" text-anchor="middle" class="sans" font-size="11.8" fill="#5E5042">Pousser du talon vers la pointe</text>
+
+      <!-- Biseau extérieur lame coupante -->
+      <polyline points="384,156 384,234" fill="none" stroke="#2E5E36" stroke-width="1.6"/>
+      <circle cx="384" cy="234" r="3.6" fill="#2E5E36"/>
+      <rect x="308" y="102" width="290" height="54" rx="7" fill="#EDF3EC" stroke="#4D7852" stroke-width="1.4"/>
+      <text x="453" y="121" text-anchor="middle" class="serif" font-size="14.2" font-weight="700" fill="#284A2E">✓ Biseau extérieur (20–25°)</text>
+      <text x="453" y="138" text-anchor="middle" class="sans" font-size="12" fill="#37573B">Seule face à affûter sur la <tspan font-weight="700" fill="#284A2E">lame coupante</tspan></text>
+      <text x="453" y="151" text-anchor="middle" class="sans" font-size="11" fill="#4B6650">(jamais la face plate de derrière !)</text>
+
+      <!-- Contre-lame -->
+      <polyline points="468,266 436,282" fill="none" stroke="#A63F2B" stroke-width="1.5"/>
+      <circle cx="436" cy="282" r="3.6" fill="#A63F2B"/>
+      <rect x="468" y="236" width="144" height="58" rx="7" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="540" y="255" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#8A2D1D">✗ Contre-lame</text>
+      <text x="540" y="271" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#8A2D1D">Ne jamais affûter</text>
+      <text x="540" y="286" text-anchor="middle" class="sans" font-size="10.8" fill="#6A332A">(nettoyer seulement)</text>
+
+      <!-- Pivot / huile -->
+      <polyline points="452,356 355,314" fill="none" stroke="#7A5012" stroke-width="1.4"/>
+      <circle cx="355" cy="314" r="3.6" fill="#7A5012"/>
+      <rect x="452" y="330" width="160" height="50" rx="7" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.2"/>
+      <text x="532" y="349" text-anchor="middle" class="serif" font-size="13.8" font-weight="700" fill="#7A5012">Axe &amp; lames</text>
+      <text x="532" y="366" text-anchor="middle" class="sans" font-size="11.4" fill="#5C4420">1 goutte d'huile camélia</text>
+
+      <!-- Légendes des deux rameaux en bas à gauche -->
+      <rect x="52" y="616" width="214" height="44" rx="7" fill="#EDF3EC" stroke="#4D7852" stroke-width="1.2"/>
+      <text x="159" y="634" text-anchor="middle" class="serif" font-size="13.8" font-weight="700" fill="#284A2E">✓ Coupe franche &amp; lisse</text>
+      <text x="159" y="651" text-anchor="middle" class="sans" font-size="11.5" fill="#37573B">Cicatrisation rapide, 0 blessure</text>
+
+      <rect x="278" y="616" width="214" height="44" rx="7" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.2"/>
+      <text x="385" y="634" text-anchor="middle" class="serif" font-size="13.8" font-weight="700" fill="#8A2D1D">✗ Tige mâchée / écorchée</text>
+      <text x="385" y="651" text-anchor="middle" class="sans" font-size="11.5" fill="#6A332A">Porte d'entrée aux maladies</text>
+    </g>
+
+    <!-- SCHÉMAS EN COUPE VECTORIELS GÉOMÉTRIQUEMENT EXACTS (MOITIÉ DROITE) -->
+    <!-- CARTE HAUT DROITE : BON AFFÛTAGE (0 JEU) -->
+    <g transform="translate(632, 104)">
+      <rect x="0" y="0" width="656" height="270" rx="11" fill="#EDF3EC" stroke="#4D7852" stroke-width="1.6"/>
+      <text x="20" y="28" class="serif" font-size="17" font-weight="700" fill="#284A2E">✓ COUPE EN PROFIL : BISEAU EXTÉRIEUR SEUL (20–25°)</text>
+      <text x="20" y="47" class="sans" font-size="12.8" fill="#37573B">La face interne parfaitement plate glisse au ras de la contre-lame → cisaillement net sans écraser</text>
+
+      <!-- Schéma vectoriel exact des 2 lames en coupe -->
+      <g transform="translate(26, 66)">
+        <!-- Fond schéma -->
+        <rect x="0" y="0" width="330" height="186" rx="8" fill="#FAF7F0" stroke="#B7CBB8" stroke-width="1.2"/>
+        <!-- Contre-lame (à droite, fixe) -->
+        <polygon points="168,108 214,108 214,174 168,174" fill="#B8B6B0" stroke="#4A453F" stroke-width="1.6"/>
+        <text x="224" y="138" class="sans" font-size="12" font-weight="700" fill="#4A453F">Contre-lame</text>
+        <text x="224" y="154" class="sans" font-size="11" fill="#635344">(ne jamais limer)</text>
+
+        <!-- Lame coupante (à gauche, face droite parfaitement plate collée à x=168 !) -->
+        <polygon points="122,18 168,18 168,128 122,52" fill="#D9D7D0" stroke="#2D241C" stroke-width="1.7"/>
+        <!-- Surlignage vert du biseau extérieur -->
+        <line x1="122" y1="52" x2="168" y2="128" stroke="#2E5E36" stroke-width="3.2"/>
+        <!-- Surlignage bleu/gris face plate intérieure -->
+        <line x1="168" y1="18" x2="168" y2="128" stroke="#3B6EA5" stroke-width="2.2" stroke-dasharray="4 3"/>
+
+        <!-- Pierre à affûter alignée parallèlement au biseau extérieur -->
+        <g transform="translate(94, 102) rotate(58.8)">
+          <rect x="-44" y="-12" width="88" height="18" rx="3" fill="#8E969C" stroke="#3B4248" stroke-width="1.4"/>
+        </g>
+        <line x1="84" y1="68" x2="116" y2="116" stroke="#2E5E36" stroke-width="1.8" marker-end="url(#arr-green)"/>
+
+        <!-- Repère d'angle 20–25° bien lisible à gauche -->
+        <path d="M 168 84 A 44 44 0 0 0 145 90" fill="none" stroke="#2E5E36" stroke-width="1.6"/>
+        <rect x="64" y="148" width="66" height="22" rx="4" fill="#EDF3EC" stroke="#4D7852" stroke-width="1"/>
+        <text x="97" y="163" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#284A2E">20–25°</text>
+        <line x1="130" y1="158" x2="155" y2="120" stroke="#2E5E36" stroke-width="1.1" stroke-dasharray="3 2"/>
+
+        <!-- Plan de contact affleurant -->
+        <circle cx="168" cy="116" r="5" fill="none" stroke="#2E5E36" stroke-width="1.8"/>
+        <text x="14" y="32" class="sans" font-size="11.5" font-weight="700" fill="#284A2E">Pierre sur le</text>
+        <text x="14" y="47" class="sans" font-size="11.5" font-weight="700" fill="#284A2E">biseau seul</text>
+        <text x="180" y="42" class="sans" font-size="11.5" font-weight="700" fill="#234873">Face interne</text>
+        <text x="180" y="57" class="sans" font-size="11.2" fill="#234873">100 % plate</text>
+        <text x="180" y="72" class="sans" font-size="10.8" fill="#3B5B82">(contact 0 jeu)</text>
+      </g>
+
+      <!-- Checklist 4 gestes à droite -->
+      <g transform="translate(372, 74)">
+        <text x="0" y="16" class="serif" font-size="15" font-weight="700" fill="#284A2E">Les 4 étapes exactes :</text>
+        <text x="0" y="42" class="sans" font-size="12.8" fill="#2E4A32"><tspan font-weight="700">1.</tspan> Nettoyer sève &amp; résine au savon</text>
+        <text x="14" y="59" class="sans" font-size="12.2" fill="#4B6650">(ou alcool si bactéries — voir Ch. 2.2).</text>
+        <text x="0" y="84" class="sans" font-size="12.8" fill="#2E4A32"><tspan font-weight="700">2.</tspan> Suivre le <tspan font-weight="700">biseau extérieur à 20–25°</tspan></text>
+        <text x="14" y="101" class="sans" font-size="12.2" fill="#4B6650">en poussant du talon vers la pointe.</text>
+        <text x="0" y="126" class="sans" font-size="12.8" fill="#2E4A32"><tspan font-weight="700">3.</tspan> Passer 1 coup <tspan font-weight="700">100 % à plat</tspan> côté</text>
+        <text x="14" y="143" class="sans" font-size="12.2" fill="#4B6650">interne uniquement pour ôter le morfil.</text>
+        <text x="0" y="168" class="sans" font-size="12.8" fill="#2E4A32"><tspan font-weight="700">4.</tspan> Huiler pivot + lames (huile camélia).</text>
+      </g>
+    </g>
+
+    <!-- CARTE BAS DROITE : ERREUR À ÉVITER (DOUBLE BISEAU = JEU) -->
+    <g transform="translate(632, 392)">
+      <rect x="0" y="0" width="656" height="264" rx="11" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.6"/>
+      <text x="20" y="28" class="serif" font-size="17" font-weight="700" fill="#8A2D1D">✗ L'ERREUR QUI RUINE UN SÉCATEUR : BISEAUTER LA FACE PLATE</text>
+      <text x="20" y="47" class="sans" font-size="12.8" fill="#6A332A">Affûter comme un couteau des deux côtés crée un vide entre les lames : l'écorce se coince au lieu d'être coupée</text>
+
+      <!-- Schéma vectoriel erreur -->
+      <g transform="translate(26, 66)">
+        <rect x="0" y="0" width="330" height="180" rx="8" fill="#FAF7F0" stroke="#D8B3A8" stroke-width="1.2"/>
+        <!-- Contre-lame -->
+        <polygon points="184,104 230,104 230,168 184,168" fill="#B8B6B0" stroke="#4A453F" stroke-width="1.6"/>
+        <!-- Lame coupante mal affûtée des deux côtés -->
+        <polygon points="122,18 168,18 168,72 146,124 122,64" fill="#D9D7D0" stroke="#2D241C" stroke-width="1.7"/>
+        <!-- Surlignage rouge du faux biseau interne -->
+        <line x1="168" y1="72" x2="146" y2="124" stroke="#A63F2B" stroke-width="3.2"/>
+
+        <!-- Flèche rouge montrant le jour / jeu ouvert -->
+        <line x1="154" y1="112" x2="180" y2="112" stroke="#A63F2B" stroke-width="2" marker-start="url(#arr-red)" marker-end="url(#arr-red)"/>
+        <!-- Fibres coincées dans le jeu -->
+        <path d="M 157 124 Q 168 118 178 128 Q 168 136 158 132 Z" fill="#859E56" stroke="#4E6628" stroke-width="1.2"/>
+
+        <text x="16" y="40" class="sans" font-size="11.5" font-weight="700" fill="#8A2D1D">Double biseau</text>
+        <text x="16" y="55" class="sans" font-size="11.2" fill="#6A332A">(erreur de couteau)</text>
+        <text x="186" y="44" class="sans" font-size="12" font-weight="700" fill="#8A2D1D">✗ JEU OUVERT</text>
+        <text x="186" y="61" class="sans" font-size="11.2" fill="#6A332A">L'écorce glisse</text>
+        <text x="186" y="76" class="sans" font-size="11.2" fill="#6A332A">dans l'espace !</text>
+      </g>
+
+      <!-- Encadré conséquences & autres erreurs -->
+      <g transform="translate(372, 74)">
+        <text x="0" y="16" class="serif" font-size="15" font-weight="700" fill="#8A2D1D">3 erreurs fatales à éviter :</text>
+        <text x="0" y="44" class="sans" font-size="12.8" fill="#5A2820">• <tspan font-weight="700">Limer la face plate intérieure</tspan> → crée</text>
+        <text x="12" y="61" class="sans" font-size="12.2" fill="#6A332A">un jour permanent, lame irrécupérable.</text>
+        <text x="0" y="88" class="sans" font-size="12.8" fill="#5A2820">• <tspan font-weight="700">Meuleuse ou flamme</tspan> → bleuit l'acier</text>
+        <text x="12" y="105" class="sans" font-size="12.2" fill="#6A332A">et lui fait perdre sa trempe (métal mou).</text>
+        <text x="0" y="132" class="sans" font-size="12.8" fill="#5A2820">• <tspan font-weight="700">Tordre sur une grosse branche</tspan> → tord</text>
+        <text x="12" y="149" class="sans" font-size="12.2" fill="#6A332A">le pivot (au-delà de 2 cm, passez à la scie).</text>
+      </g>
+    </g>
+
+    <!-- Bandeau bas : Rangement & Hivernage hors gel -->
+    <line x1="48" y1="678" x2="1296" y2="678" stroke="#D5C8B4" stroke-width="1.2"/>
+    <g transform="translate(48, 690)">
+      <rect x="0" y="0" width="1248" height="44" rx="8" fill="#EEF3FA" stroke="#7896BC" stroke-width="1.2"/>
+      <text x="624" y="19" text-anchor="middle" class="sans" font-size="13.2" font-weight="700" fill="#1F4A78">❄ RANGEMENT &amp; HIVERNAGE HORS GEL : suspendre les outils hors du sol humide · vidanger arrosoirs, tuyaux, oyas &amp; cuves avant 0 °C</text>
+      <text x="624" y="36" text-anchor="middle" class="serif" font-style="italic" font-size="13" fill="#35587D">En gelant, l'eau augmente d'environ +9 % de volume — assez pour fendre robinets, raccords, plastique, terre cuite et métal.</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

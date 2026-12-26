@@ -41,6 +41,8 @@ C'est l'outil que les débutants abîment le plus souvent en voulant bien faire 
 - **Affûtez uniquement le biseau extérieur de la lame coupante** (angle d'origine autour de **20 à 25°**), avec une petite pierre à affûter fine (diamantée ou carbure de silicium), toujours **du talon vers la pointe en poussant**.
 - **Ne biseautez jamais la face plate intérieure ni la contre-lame** : vous créeriez un jour entre les deux pièces et le sécateur mâcherait les tiges au lieu de les couper net ! Passez seulement un coup très léger et **parfaitement à plat** sur la face intérieure pour décrocher le minuscule morfil, puis déposez une goutte d'huile non siccative sur le pivot et les lames.
 
+{{schema:affutage-secateur-bypass}}
+
 ## Nourrir ses manches en frêne : bois vivant, zéro ampoule
 
 Pourquoi les meilleurs outils traditionnels (grelinette, râteau, sarcloir) ont-ils des manches en **frêne** (*Fraxinus excelsior*) ? Parce que les fibres longues et droites du frêne absorbent les vibrations et résistent remarquablement à la flexion sans casser sec. Mais le bois est une matière hygroscopique : exposé au soleil puis à la pluie, il gonfle, se rétracte, **grise et forme des échardes** qui blessent les mains.

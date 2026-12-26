@@ -77,6 +77,8 @@ La texture du bocal ne dit pas tout : une terre franche sur 12 cm posée au-dess
    - **Vidé en 2 à 6 heures** : drainage modéré, typique d'une bonne terre limono-argileuse fraîche.
    - **Eau encore stagnante après 12 à 24 heures** : sol **hydromorphe** ou semelle compactée en profondeur → risque élevé d'**asphyxie racinaire**. Évitez les points bas, formez des planches légèrement bombées (15 à 20 cm) et ne travaillez jamais cette terre humide *(nous verrons aussi le test calibré d'infiltration au cylindre au [chapitre 19.2](/cours/microbiologie-sol-test-vess))*.
 
+{{schema:drainage-profondeur-sol}}
+
 ## Les minéraux de la Terre et le « garde-manger » du sol
 
 :::retenir Pas besoin de retenir chaque formule chimique dès le Jour 1 !

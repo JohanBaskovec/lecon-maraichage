@@ -89,6 +89,8 @@ Tous nos légumes n'ont pas le même calendrier biologique — connaître leur c
 La **montaison précoce** n'est pas une maladie : c'est un réflexe de survie hormonal ! Chez les annuelles de temps frais (laitue, épinard, radis, coriandre), les **jours longs (> 14 h)** combinés à un **coup de chaud** ou un **manque d'eau** poussent la plante à faire vite ses graines avant de mourir (les feuilles deviennent amères). Chez une **bisannuelle** (oignon, betterave, céleri) semée trop tôt, un **coup de froid prolongé au printemps** peut aussi déclencher une fausse vernalisation dès la première année ([chapitre 7.2](/cours/maladies-et-diagnostics) et [chapitre 13.2](/cours/maitrise-racines-alliacees)).
 :::
 
+{{schema:cycles-vie-plantes}}
+
 ## De quoi est faite une graine (et comment elle germe)
 
 Une graine sèche dans son sachet semble complètement endormie : elle est en **quiescence** (une vie ralentie réversible, avec moins de 10 % d'eau), prête à repartir dès qu'elle retrouve eau, air et chaleur. Ce repos simple se distingue de la véritable **dormance physiologique** (que nous verrons au [chapitre 3.2](/cours/faux-semis) sur les graines d'adventices du sol), où des verrous internes empêchent la germination même en présence d'eau tant qu'un signal précis (lumière, froid hivernal…) n'a pas levé le blocage.

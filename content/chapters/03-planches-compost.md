@@ -50,6 +50,8 @@ Si le printemps est déjà là et que vous voulez planter **dès cette semaine**
 1. **Le décapage superficiel du gazon (*scalpage*)** : sur terre ressuyée, glissez une bêche plate bien affûtée (ou une houe) à plat sur les **3 à 5 premiers centimètres** pour lever uniquement le tapis d'herbe. Secouez la terre fine sur la planche et empilez les mottes **herbe tournée vers le bas** dans un coin ou au compost (en 6 à 12 mois, elles forment un terreau de gazon superbe !). Il suffit ensuite de passer la grelinette, d'étaler 3 à 5 cm de compost mûr et de semer dès la semaine suivante. *(À éviter si la parcelle est envahie de chiendent ou de liseron : couper leurs organes souterrains les multiplierait — privilégiez alors l'occultation longue.)*
 2. **La plantation immédiate sur carton + compost épais (méthode « lasagne »)** : sur pelouse tondue ras et arrosée, posez des cartons bruns mouillés qui se chevauchent, puis couvrez de **10 à 15 cm de compost bien mûr** *(jamais de compost jeune encore chaud ni de fumier frais, trop riches en sels et ammoniac qui brûleraient les jeunes radicelles !)*, ou d'une fine alternance de couches vertes/brunes surmontée d'au moins 10 cm de compost mûr. Vous pouvez y semer ou repiquer aussitôt des légumes à racines superficielles (radis, laitues, haricots) — ou **inciser le carton en croix** au couteau pour repiquer directement tomates, courgettes et courges dans le sol en dessous : le carton se ramollira et disparaîtra bien avant que leurs racines ne s'étalent !
 
+{{schema:demarrer-printemps-planche}}
+
 ### Préparer sa planche de A à Z (après occultation ou entre deux cultures)
 
 Une fois l'herbe disparue (ou quand une récolte se termine), suivez toujours la même séquence simple en 5 temps :
@@ -95,6 +97,8 @@ Pas besoin de calculatrice au jardin : pour **1 seau d'épluchures ou de tontes 
 | **Odeur d'œuf pourri ou d'ammoniac, tas gluant** | Excès d'eau et de matières vertes → manque d'oxygène (**anaérobiose**). | Brasser à la fourche et incorporer généreusement du **brun sec grossier** (carton déchiré, feuilles sèches, broyat). |
 | **Tas sec, froid, inchangé depuis des mois** | Excès de matières brunes ou manque d'eau. | Arroser en pluie fine tout en brassant et ajouter 1 ou 2 seaux de **vert** (épluchures, tontes fraîches). |
 | **Moucherons ou visite de rongeurs** | Épluchures laissées à nu en surface, ou présence de pain/plats cuits/gras. | Recouvrir systématiquement chaque apport d'une couche sèche de feuilles ou broyat, bannir les restes cuits/gras, et poser un **grillage métallique soudé (maille ≤ 10–13 mm)** sous le bac (laisse passer les vers, bloque rats et campagnols). |
+
+{{schema:composteur-domestique-guide}}
 
 ### Trouver son compost en année 1 et reconnaître un compost mûr
 

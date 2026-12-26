@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art {
+  position: absolute;
+  left: 162px;
+  top: 112px;
+  width: 1020px;
+  height: 574px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-cycle" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7A5012"/>
+      </marker>
+    </defs>
+
+    <!-- Titre -->
+    <text x="672" y="48" text-anchor="middle" class="serif" font-size="29.5" font-weight="600" letter-spacing="0.9" fill="#2A2018">ANNUELLE, BISANNUELLE, VIVACE : LES 3 CYCLES DE VIE</text>
+    <text x="672" y="72" text-anchor="middle" class="serif" font-style="italic" font-size="16" fill="#635344">Connaître le calendrier biologique de chaque légume pour anticiper récolte, vernalisation, montaison et emplacement</text>
+    <line x1="336" y1="85" x2="646" y2="85" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 85 Q 672 77 688 85 Q 672 93 656 85 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="85" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="85" x2="1008" y2="85" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- Séparateurs verticaux entre les 3 colonnes -->
+    <line x1="454" y1="104" x2="454" y2="546" stroke="#D5C8B4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <line x1="890" y1="104" x2="890" y2="546" stroke="#D5C8B4" stroke-width="1.2" stroke-dasharray="5 5"/>
+
+    <!-- EN-TÊTES DES 3 COLONNES -->
+    <!-- Col 1 : Annuelle -->
+    <g transform="translate(56, 100)">
+      <rect x="0" y="0" width="380" height="50" rx="8" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.4"/>
+      <text x="190" y="21" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#7A5012">1. PLANTE ANNUELLE</text>
+      <text x="190" y="40" text-anchor="middle" class="sans" font-size="12.8" font-weight="600" fill="#5C4420">Graine → feuilles → fleurs → graines en 1 saison</text>
+    </g>
+
+    <!-- Col 2 : Bisannuelle -->
+    <g transform="translate(482, 100)">
+      <rect x="0" y="0" width="380" height="50" rx="8" fill="#F8EFE6" stroke="#C59C72" stroke-width="1.4"/>
+      <text x="190" y="21" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#8C4F16">2. PLANTE BISANNUELLE</text>
+      <text x="190" y="40" text-anchor="middle" class="sans" font-size="12.8" font-weight="600" fill="#6D4B28">An 1 : réserves · Hiver : froid · An 2 : fleurs &amp; graines</text>
+    </g>
+
+    <!-- Col 3 : Vivace -->
+    <g transform="translate(908, 100)">
+      <rect x="0" y="0" width="380" height="50" rx="8" fill="#EDF3EC" stroke="#4D7852" stroke-width="1.4"/>
+      <text x="190" y="21" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#284A2E">3. PLANTE VIVACE</text>
+      <text x="190" y="40" text-anchor="middle" class="sans" font-size="12.8" font-weight="600" fill="#37573B">Vit &amp; produit 3 à 15 ans+ sans ressemer</text>
+    </g>
+
+    <!-- Petites annotations botaniques sur les illustrations -->
+    <!-- Annuelle : montaison -->
+    <g>
+      <rect x="292" y="160" width="144" height="36" rx="6" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.2"/>
+      <text x="364" y="176" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#8A2D1D">Montaison en graine</text>
+      <text x="364" y="190" text-anchor="middle" class="sans" font-size="10.8" fill="#6A332A">Jours &gt; 14 h + chaud/sec</text>
+    </g>
+
+    <!-- Bisannuelle : An 1 -> Hiver (0-8 °C) -> An 2 -->
+    <g>
+      <rect x="490" y="162" width="114" height="26" rx="5" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.1"/>
+      <text x="547" y="179" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#5C4420">An 1 : racine</text>
+
+      <rect x="610" y="159" width="128" height="34" rx="6" fill="#EEF3FA" stroke="#7896BC" stroke-width="1.2"/>
+      <text x="674" y="174" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#1F4A78">❄ Vernalisation</text>
+      <text x="674" y="187" text-anchor="middle" class="sans" font-size="10.6" fill="#35587D">Hiver (0 à 8 °C)</text>
+
+      <rect x="744" y="162" width="112" height="26" rx="5" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.1"/>
+      <text x="800" y="179" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#7A5012">An 2 : ombelle</text>
+    </g>
+
+    <!-- Vivace : labels espèces en haut, bien dégagés au-dessus des plantes -->
+    <g>
+      <rect x="916" y="162" width="122" height="24" rx="5" fill="#EDF3EC" stroke="#85A788" stroke-width="1.1"/>
+      <text x="977" y="178" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#284A2E">Fraisier (stolons)</text>
+      <rect x="1048" y="162" width="102" height="24" rx="5" fill="#EDF3EC" stroke="#85A788" stroke-width="1.1"/>
+      <text x="1099" y="178" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#284A2E">Ciboulette</text>
+      <rect x="1160" y="162" width="102" height="24" rx="5" fill="#EDF3EC" stroke="#85A788" stroke-width="1.1"/>
+      <text x="1211" y="178" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#284A2E">Romarin</text>
+    </g>
+
+    <!-- CARTES DÉTAILLÉES EN BAS -->
+    <g transform="translate(56, 540)">
+      <rect x="0" y="0" width="380" height="140" rx="10" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.3"/>
+      <text x="16" y="23" class="serif" font-size="15" font-weight="700" fill="#7A5012">Exemples &amp; conduite</text>
+      <text x="16" y="45" class="sans" font-size="12.5" fill="#4E4033">• <tspan font-weight="700">Radis, laitue, épinard, haricot, pois, courgette</tspan></text>
+      <text x="16" y="65" class="sans" font-size="12.2" fill="#6E5835">• + Tomate, poivron, aubergine (vivaces tropicales</text>
+      <text x="26" y="81" class="sans" font-size="12.2" fill="#6E5835">cultivées en annuelles chez nous car tuées par le gel).</text>
+      <text x="16" y="103" class="sans" font-size="12.5" fill="#8A2D1D">• <tspan font-weight="700">Piège</tspan> : laitue, épinard, radis &amp; coriandre montent</text>
+      <text x="26" y="120" class="sans" font-size="12.5" fill="#8A2D1D">vite en fleurs dès juin (feuilles amères, Ch. 7.2).</text>
+    </g>
+
+    <g transform="translate(482, 540)">
+      <rect x="0" y="0" width="380" height="140" rx="10" fill="#F8EFE6" stroke="#C59C72" stroke-width="1.3"/>
+      <text x="16" y="23" class="serif" font-size="15" font-weight="700" fill="#8C4F16">Exemples &amp; conduite</text>
+      <text x="16" y="45" class="sans" font-size="12.5" fill="#4E4033">• <tspan font-weight="700">Carotte, betterave, panais, navet, oignon,</tspan></text>
+      <text x="26" y="62" class="sans" font-size="12.5" fill="#4E4033"><tspan font-weight="700">poireau, chou pommé, persil, céleri</tspan></text>
+      <text x="16" y="84" class="sans" font-size="12.5" fill="#4E4033">• On récolte l'organe de réserve en An 1 avant fleurs.</text>
+      <text x="16" y="106" class="sans" font-size="12.5" fill="#1F4A78">• <tspan font-weight="700">Piège</tspan> : un coup de froid prolongé au printemps sur</text>
+      <text x="26" y="123" class="sans" font-size="12.5" fill="#1F4A78">jeune plant déclenche une fausse vernalisation !</text>
+    </g>
+
+    <g transform="translate(908, 540)">
+      <rect x="0" y="0" width="380" height="140" rx="10" fill="#EDF3EC" stroke="#4D7852" stroke-width="1.3"/>
+      <text x="16" y="23" class="serif" font-size="15" font-weight="700" fill="#284A2E">Exemples &amp; conduite</text>
+      <text x="16" y="45" class="sans" font-size="12.5" fill="#2E4A32">• <tspan font-weight="700">Fraisier, framboisier, rhubarbe, asperge,</tspan></text>
+      <text x="26" y="62" class="sans" font-size="12.5" fill="#2E4A32"><tspan font-weight="700">artichaut, ciboulette, thym, romarin, oseille</tspan></text>
+      <text x="16" y="84" class="sans" font-size="12.5" fill="#2E4A32">• À installer en <tspan font-weight="700">bordure ou parcelle dédiée</tspan>, hors</text>
+      <text x="26" y="101" class="sans" font-size="12.5" fill="#2E4A32">de la rotation annuelle des planches (Ch. 9.1).</text>
+      <text x="16" y="123" class="sans" font-size="12.5" fill="#37573B">• Multiplication gratuite par stolons, division, boutures.</text>
+    </g>
+
+    <!-- Pied de planche -->
+    <line x1="56" y1="696" x2="1288" y2="696" stroke="#D5C8B4" stroke-width="1.1"/>
+    <text x="672" y="722" text-anchor="middle" class="serif" font-style="italic" font-size="14.5" fill="#5C4C3D">Règle de vie : toutes ces plantes respirent 24 h/24 (y compris par leurs racines dans le noir) et transpirent &gt; 95 % de l'eau absorbée par leurs stomates.</text>
+  </svg>
+</div>
+</body>
+</html>
