@@ -787,8 +787,10 @@ if (host) {
         <span class="calc-kpi-label">Capacité du garde-manger (CEC effective)</span>
         <strong class="calc-kpi-val">${cecScore} / 100</strong>
         <small>${
-          state.ph < 5.8
-            ? "Sol acide : H⁺ réduit la CEC variable de l'humus et Al³⁺ sature les sites"
+          state.ph < 5.6
+            ? "Sol très acide : H⁺ réduit la CEC variable de l'humus et Al³⁺ sature les sites"
+            : state.ph < 6.2
+            ? "Sol légèrement acide : CEC variable de l'humus un peu réduite"
             : state.humus >= 5
             ? "CAH riche : retient fortement Ca²⁺, K⁺, Mg²⁺, NH₄⁺"
             : "Humus modéré : augmentez le compost mûr"
