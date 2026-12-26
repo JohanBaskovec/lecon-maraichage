@@ -16,7 +16,7 @@ Si l'on analyse chimiquement un légume frais tout juste récolté (une laitue, 
 {{schema:feuille-molecules}}
 
 :::terrain L'expérience célèbre du saule en pot (1648)
-Au XVIIᵉ siècle, le savant flamand Jean-Baptiste Van Helmont planta un jeune saule de 2,2 kg dans exactement 90 kg de terre sèche, en ne lui donnant que de l'eau de pluie. Cinq ans plus tard, l'arbre pesait **76 kg**… mais la terre du pot n'avait perdu que **57 grammes** ! Ce sont bien l'eau et le carbone invisible de l'air qui avaient bâti presque tout le bois de l'arbre — et la petite fraction de minéraux puisée dans la terre et l'eau avait servi de **briques et régulateurs indispensables** (protéines, chlorophylle, parois cellulaires et enzymes).
+Au XVIIᵉ siècle, le savant flamand Jean-Baptiste Van Helmont planta un jeune saule de 2,2 kg dans environ 90 kg de terre sèche (200 livres de l'époque), en ne lui donnant que de l'eau de pluie. Cinq ans plus tard, l'arbre pesait **76 kg**… mais la terre du pot n'avait perdu que **57 grammes** ! Ce sont bien l'eau et le carbone invisible de l'air qui avaient bâti presque tout le bois de l'arbre — et la petite fraction de minéraux puisée dans la terre et l'eau avait servi de **briques et régulateurs indispensables** (protéines, chlorophylle, parois cellulaires et enzymes).
 :::
 
 ## Anatomie d'un légume : des poils absorbants aux fruits
@@ -28,7 +28,7 @@ Chaque organe de la plante remplit une fonction précise et coordonnée. Observo
 - **Les racines et les poils absorbants** : les grosses racines ancrent solidement la plante dans la terre, mais ce sont les millions de minuscules **poils absorbants** situés près de leurs extrémités (souvent prolongés par les mycorhizes) qui boivent l'eau et les ions minéraux dissous. Chez les légumineuses (haricots, pois, fèves), de petites boules beiges appelées **nodosités** hébergent des bactéries (*Rhizobium*) capables de capter directement l'azote de l'air !
 - **La tige** : c'est à la fois la charpente et le réseau d'autoroutes de la plante, parcouru par deux types de tubes microscopiques — le **xylème** (qui fait monter l'eau et les minéraux) et le **phloème** (qui assure un transport **bidirectionnel**, des feuilles productrices vers tous les organes demandeurs, aussi bien vers le haut que vers le bas).
 - **Les feuilles et leurs stomates** : ce sont les panneaux solaires de la plante. Certaines espèces portent des **feuilles simples** (un seul plateau vert, ou *limbe*, comme la laitue ou l'épinard), tandis que d'autres comme le haricot, le trèfle ou le fraisier portent des **feuilles trifoliées** (une seule feuille découpée en **trois petites folioles** réunies sur la même queue appelée *pétiole*). Leur couleur verte vient de la **chlorophylle**, un pigment qui capte l'énergie lumineuse. Situées surtout sur la face inférieure des feuilles — **mais souvent aussi sur le dessus** chez de nombreux légumes (feuilles *amphistomatiques*) —, des milliers de minuscules bouches réglables appelées **stomates** s'ouvrent pour laisser entrer le `CO₂` et relâcher l'oxygène (`O₂`) ainsi que la vapeur d'eau.
-- **Les fleurs, puis les fruits et les graines** : une fois pollinisée (par le vent ou les insectes), la fleur se transforme en fruit (gousse, tomate, courgette) chargé de protéger les graines qui assureront la génération suivante.
+- **Les fleurs, puis les fruits et les graines** : une fois pollinisée (par autopollinisation, par le vent ou par les insectes), la fleur se transforme en fruit (gousse, tomate, courgette) chargé de protéger les graines qui assureront la génération suivante.
 
 {{figure:feuille-stomates-micro.webp|Planche 2 — Face inférieure d'une feuille nervurée et agrandissement naturaliste de l'épiderme : les petits orifices ovales bordés de deux cellules en forme de haricot sont les stomates, par lesquels la plante respire et capte le CO₂.|Planche botanique d'une feuille verte avec médaillon microscopique montrant les stomates ouverts}}
 
@@ -89,7 +89,7 @@ Pour réveiller une graine, il faut réunir **trois facteurs simultanément** �
   - **Carotte** : min. **4–5 °C** *(pratique 7–8 °C)* / opt. **20–25 °C**
   - **Haricot** : min. **12–15 °C** *(pratique ≥ 15 °C)* / opt. **22–26 °C**
   - **Courge** : min. **15–16 °C** / opt. **25–30 °C**
-  - **Tomate** : min. **12–15 °C** / opt. **20–24 °C**
+  - **Tomate** : min. **10 °C** *(pratique 12–15 °C)* / opt. **20–24 °C**
   - **Aubergine, poivron** : min. **15–16 °C** / opt. **24–28 °C**
 
 :::retenir Pourquoi ne faut-il jamais enterrer trop profond une petite graine ?

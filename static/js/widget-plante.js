@@ -124,7 +124,7 @@ function evaluatePlant(temp, water, light, minerals) {
       : "Le jeune plant pousse et fabrique ses sucres, mais un léger ajustement de température, d'arrosage, de lumière ou de fertilité lui permettrait de fleurir pleinement.",
     tip: optimal
       ? "Maintenez un paillage au pied pour garder cette humidité régulière et nourrir le sol vivant toute la saison."
-      : "Visez 18–26 °C, 50–70 % d'humidité, plein soleil (≥ 85 %) et un sol fertile bien pourvu en matière organique (curseur richesse ≥ 75 % ; soit 4 à 6 % d'humus réel au jardin).",
+      : "Visez 18–26 °C, 50–70 % d'humidité, plein soleil (≥ 85 %) et un sol fertile bien pourvu en matière organique (curseur richesse ≥ 75 % ; soit 4 à 6 % de matière organique réelle au jardin).",
   };
 }
 

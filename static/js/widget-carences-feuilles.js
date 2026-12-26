@@ -289,7 +289,7 @@ if (host) {
         },
       ],
       explanation:
-        "L'azote (N) est un élément mobile : quand le sol en manque, la plante démonte la chlorophylle de ses vieilles feuilles du bas pour sauver ses jeunes pousses. Compost mûr, engrais organique azoté (corne, guano) ou léger coup de pouce d'ortie diluée et engrais verts légumineuses (fixation du N₂ atmosphérique) restaurent durablement le stock.",
+        "L'azote (N) est un élément mobile : quand le sol en manque, la plante démonte les protéines chloroplastiques (notamment la RuBisCO) de ses vieilles feuilles du bas pour réexporter l'azote vers ses jeunes pousses — la chlorophylle est dégradée en parallèle, provoquant le jaunissement. Compost mûr, engrais organique azoté (corne, guano) ou léger coup de pouce d'ortie diluée et engrais verts légumineuses (fixation du N₂ atmosphérique) restaurent durablement le stock.",
     },
     {
       id: "fer",
@@ -344,7 +344,7 @@ if (host) {
         },
       ],
       explanation:
-        "Le fer (Fe) est un élément immobile : la plante ne peut pas le transférer des vieilles feuilles vers les jeunes pousses. Dès pH 7,6–7,8, le fer précipite en oxydes et hydroxydes ferriques insolubles. L'humus (compost de feuilles, BRF) forme des chélates naturels qui rendent le fer de nouveau assimilable — sans jamais chauler !",
+        "Le fer (Fe) est un élément immobile : la plante ne peut pas le transférer des vieilles feuilles vers les jeunes pousses. Au-dessus de pH 7,5–7,8 en sol calcaire, la solubilité résiduelle des oxydes et hydroxydes ferriques devient trop faible et les bicarbonates (HCO₃⁻) empêchent les racines d'acidifier la rhizosphère pour absorber le fer. L'humus (compost de feuilles, BRF) forme des chélates naturels qui rendent le fer de nouveau assimilable — sans jamais chauler !",
     },
     {
       id: "phosphore",
@@ -387,7 +387,7 @@ if (host) {
         },
         {
           id: "paillage-epais-avril",
-          label: "Poser immédiatement 15 cm de paille fraîche sur le sol gelé",
+          label: "Poser immédiatement 15 cm de paille fraîche sur le sol encore froid",
           ok: false,
           hint: "Un paillage épais posé sur un sol encore froid l'isole du soleil printanier et prolonge le blocage du phosphore !",
         },

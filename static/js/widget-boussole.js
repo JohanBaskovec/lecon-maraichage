@@ -19,7 +19,7 @@ const CONFIGS = [
     sunHours: 4.5,
     shadedRange: [10, 16],
     title: "Ombre portée aux heures chaudes (~4 h 30 de soleil)",
-    desc: "Dans l'hémisphère Nord, le soleil culmine toujours au Sud. Un grand arbre ou un bâtiment placé au Sud projette son ombre sur votre planche précisément entre 10 h et 16 h.",
+    desc: "Aux latitudes tempérées de l'hémisphère Nord (au nord du tropique du Cancer, comme en France métropolitaine), le soleil culmine toujours au Sud. Un grand arbre ou un bâtiment placé au Sud projette son ombre sur votre planche précisément entre 10 h et 16 h.",
     crops: "Évitez les tomates et courges ici ; privilégiez laitues d'été, épinards, mâche, persil et menthe.",
     good: false,
   },

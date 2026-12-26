@@ -361,7 +361,7 @@ if (host) {
       return {
         label: "Légèrement acide",
         cls: "is-mid",
-        note: "Correct pour pommes de terre et courges, mais un peu juste pour choux, alliacées et légumineuses. L'humus tamponne doucement vers la neutralité.",
+        note: "Correct pour pommes de terre et courges, mais un peu juste pour choux, Amaryllidacées (Allioïdées : oignons, poireaux, ail) et légumineuses. Un apport de compost mûr relève modestement un sol légèrement acide tandis que l'humus amortit les variations brutales de pH.",
       };
     }
     if (ph <= 7.2) {
@@ -381,7 +381,7 @@ if (host) {
     return {
       label: "Calcaire alcalin · Risque chlorose",
       cls: "is-warn",
-      note: "Au-dessus de pH 7,6, le fer (Fe) précipite sous forme insoluble : les jeunes feuilles jaunissent entre les nervures (chlorose ferrique). N'apportez jamais de chaux ni de cendre ; en sol très calcaire tamponné par CaCO₃, on ne fait pas chuter le pH durablement — on enrichit en humus chélateur (compost de feuilles, BRF) et on choisit des variétés ou porte-greffes tolérants !",
+      note: "Au-dessus de pH 7,6 en sol calcaire, la solubilité du fer (Fe) chute sous le seuil assimilable et les bicarbonates (HCO₃⁻) bloquent son absorption racinaire : les jeunes feuilles jaunissent entre les nervures (chlorose ferrique). N'apportez jamais de chaux ni de cendre ; en sol très calcaire tamponné par CaCO₃, on ne fait pas chuter le pH durablement — on enrichit en humus chélateur (compost de feuilles, BRF) et on choisit des variétés ou porte-greffes tolérants !",
     };
   }
 
@@ -584,8 +584,8 @@ if (host) {
         </label>
 
         <label class="lab-field">
-          <span>Taux d'humus (matière organique) : <strong data-cah-humus-val></strong></span>
-          <input type="range" min="1" max="8" step="0.5" value="${state.humus}" data-cah-humus aria-label="Taux d'humus en pourcentage" />
+          <span>Matière organique / humus du sol : <strong data-cah-humus-val></strong></span>
+          <input type="range" min="1" max="8" step="0.5" value="${state.humus}" data-cah-humus aria-label="Taux de matière organique et d'humus en pourcentage" />
         </label>
       </div>
 
@@ -733,7 +733,7 @@ if (host) {
         nuts.p < 48
           ? ` Le phosphore est lui aussi bloqué (P à ${nuts.p} %) par précipitation en phosphates de calcium peu solubles.`
           : "";
-      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Alerte chlorose ferrique (Fer à ${nuts.fe} %) :</strong> au-dessus de pH 7,6, le fer (Fe) précipite et devient inaccessible.${extraP} Montez l'humus chélateur (≥ 6 %) et privilégiez un pH proche de 6,2–7,2 lorsque le sol n'est pas fortement calcaire.</div>`;
+      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Alerte chlorose ferrique (Fer à ${nuts.fe} %) :</strong> au-dessus de pH 7,6 en sol calcaire, la solubilité du fer (Fe) devient trop faible et les bicarbonates (HCO₃⁻) bloquent son absorption.${extraP} Montez l'humus chélateur (≥ 6 %) et privilégiez un pH proche de 6,2–7,2 lorsque le sol n'est pas fortement calcaire.</div>`;
     } else if (state.ph > 7.6 && nuts.fe < 72) {
       alertBox.innerHTML = `<div class="cah-alert is-mid"><strong>⚠ Fer freiné en sol calcaire (${nuts.fe} %) :</strong> l'humus élevé chélate partiellement le fer et limite la chlorose aiguë, mais le pH alcalin reste contraignant pour les plantes acidophiles.</div>`;
     } else if (nuts.p < 48) {

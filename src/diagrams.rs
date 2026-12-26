@@ -23,7 +23,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-beche-vs-grelinette.webp",
         title: "Comparaison entre le bêchage qui retourne le sol et la grelinette qui l'aère",
         caption: "Schéma 1.2 — Pourquoi l'aération à la grelinette respecte les étages biologiques du sol vivant, contrairement au retournement classique.",
-        alt: "Planche didactique aquarelle comparant le retournement à la bêche (couches inversées, graines d'adventices réveillées, vie de surface asphyxiée, semelle compactée) et l'aération douce à la grelinette sous paillis protecteur (vie aérobie 0–10 cm préservée, air et eau pénétrant dans le sol fissuré, galeries de vers intactes).",
+        alt: "Planche didactique aquarelle comparant le retournement à la bêche (couches inversées, graines d'adventices réveillées, vie de surface perturbée avec risque d'asphyxie en sol lourd/humide, risque de semelle en sol argileux humide) et l'aération douce à la grelinette sous paillis protecteur (vie aérobie 0–10 cm préservée, air et eau pénétrant dans le sol fissuré, réseau de galeries largement préservé).",
     },
     DiagramPlate {
         id: "complexe-argilo-humique",

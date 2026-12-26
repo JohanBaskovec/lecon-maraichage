@@ -262,15 +262,15 @@ if (host) {
       id: "C",
       num: 3,
       title: "Emplacement C — Creux en bas de pente (mur plein)",
-      short: "Creux gel −3 °C + tourbillons",
-      desc: "Poche de gel nocturne (−3 °C) : l'air froid s'accumule derrière le mur plein, qui crée aussi des tourbillons violents.",
+      short: "Creux gel −3 °C / tourbillons",
+      desc: "Poche de gel par nuit claire sans vent (−3 °C) : l'air froid s'accumule en amont du mur plein qui fait barrage ; par temps venteux, un mur plein crée aussi des tourbillons violents.",
       expected: "mare",
       svgX: 650,
       svgY: 274,
       okFeedback:
-        "Bien vu ! L'air froid plus dense dévale la pente et reste piégé derrière le mur plein (−3 °C + turbulences) : on y place une mare ou des arbustes très rustiques, jamais des frileuses !",
+        "Bien vu ! Par nuit claire et calme, l'air froid plus dense dévale la pente et reste piégé en amont du mur plein (−3 °C) ; par temps venteux, un mur plein engendre en outre des turbulences brutales : on y place une mare ou des arbustes très rustiques, jamais des frileuses !",
       errFeedback:
-        "Danger de gel tardif (−3 °C) et tourbillons derrière le mur plein ! Il faut absolument y éviter les légumes frileux et réserver ce creux à une mare ou des arbustes rustiques.",
+        "Danger de gel tardif par nuit calme (−3 °C contre le barrage du mur plein) et de turbulences par temps venteux ! Il faut absolument y éviter les légumes frileux et réserver ce creux à une mare ou des arbustes rustiques.",
     },
     {
       id: "D",
@@ -510,7 +510,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Poche de gel bas de pente (C)</span>
           <strong class="calc-kpi-val ${placements.C === "frileux" || placements.C === "planches" ? "is-danger" : ""}">−3 °C la nuit</strong>
-          <small>${placements.C === "mare" ? "Valorisé sans risque par mare / arbustes rustiques" : "Air froid piégé par le mur plein + tourbillons"}</small>
+          <small>${placements.C === "mare" ? "Valorisé sans risque par mare / arbustes rustiques" : "Air froid piégé en amont du mur par nuit calme (turbulences par vent fort)"}</small>
         </div>
       </div>
 

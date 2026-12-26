@@ -16,7 +16,7 @@ const SCENARIOS = [
       "Votre planche est légèrement tassée après les pluies d'hiver. Vous voulez l'aérer sur 20 cm avant le printemps sans déranger les étages de vie du sol.",
     answer: "grelinette",
     explain:
-      "La grelinette fissure et soulève la terre verticalement sans jamais retourner les couches ni couper les galeries des vers de terre.",
+      "La grelinette fissure et soulève la terre verticalement sans retourner les couches et en préservant l'essentiel du réseau de galeries des vers de terre.",
   },
   {
     prompt:
