@@ -34,6 +34,13 @@ Inutile d'investir dans une meuleuse électrique ! Une meuleuse chauffe l'acier 
 
 {{svg:angle-affutage-biseau}}
 
+### Le cas particulier du sécateur à lame franche (*by-pass*)
+
+C'est l'outil que les débutants abîment le plus souvent en voulant bien faire ! Contrairement à un couteau de cuisine affûté des deux côtés, un sécateur à lame franche fonctionne comme une paire de ciseaux : la lame coupante glisse au ras de la contre-lame.
+
+- **Affûtez uniquement le biseau extérieur de la lame coupante** (angle d'origine autour de **20 à 25°**), avec une petite pierre à affûter fine (diamantée ou carbure de silicium), toujours **du talon vers la pointe en poussant**.
+- **Ne biseautez jamais la face plate intérieure ni la contre-lame** : vous créeriez un jour entre les deux pièces et le sécateur mâcherait les tiges au lieu de les couper net ! Passez seulement un coup très léger et **parfaitement à plat** sur la face intérieure pour décrocher le minuscule morfil, puis déposez une goutte d'huile non siccative sur le pivot et les lames.
+
 ## Nourrir ses manches en frêne : bois vivant, zéro ampoule
 
 Pourquoi les meilleurs outils traditionnels (grelinette, râteau, sarcloir) ont-ils des manches en **frêne** (*Fraxinus excelsior*) ? Parce que les fibres longues et droites du frêne absorbent les vibrations et résistent remarquablement à la flexion sans casser sec. Mais le bois est une matière hygroscopique : exposé au soleil puis à la pluie, il gonfle, se rétracte, **grise et forme des échardes** qui blessent les mains.
@@ -48,6 +55,13 @@ Une fois par an (à l'automne ou avant le printemps), offrez-leur un soin de 5 m
 :::attention Sécurité incendie avec les chiffons d'huile de lin !
 L'huile de lin sèche par oxydation (réaction exothermique qui dégage de la chaleur). **Ne roulez jamais en boule un chiffon imbibé d'huile de lin dans une poubelle ou un tas** : il peut s'échauffer jusqu'à s'enflammer spontanément ! Étendez-le toujours bien à plat dehors (à l'écart de tout matériau combustible) jusqu'à ce qu'il soit parfaitement sec et durci, OU maintenez-le totalement immergé dans un récipient métallique ou en verre fermé rempli d'eau (un simple rinçage ne suffit pas : l'oxydation reprend dès que l'eau s'évapore !).
 :::
+
+## Rangement au sec et hivernage hors gel
+
+Deux derniers réflexes prolongent la vie de tout votre matériel sans effort :
+
+- **Suspendre hors du sol humide** : rangez vos outils sur des crochets muraux ou un râtelier dans un abri ventilé (jamais posés directement sur une terre battue humide ou un béton qui condense, qui pourrissent les manches et piquent l'acier).
+- **Vidanger tout circuit d'eau avant les premières gelées (< 0 °C)** : en passant à l'état de glace, l'eau augmente d'environ **9 % de volume** — une dilatation irrésistible qui fend arrosoirs pleins, raccords, robinets, tuyaux, oyas exposées et cuves d'eau de pluie. Videz-les complètement à l'automne et laissez les robinets de cuve ouverts (ou démontés à l'abri) jusqu'au printemps.
 
 ## Atelier pratique : 5 diagnostics d'entretien d'outils
 

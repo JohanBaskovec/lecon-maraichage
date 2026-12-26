@@ -7,16 +7,18 @@ En maraîchage biologique manuel (inspiré des micro-fermes sur sol vivant), tou
 Dans un jardin traditionnel, on marche partout entre les légumes, ce qui tasse la terre à chaque passage — et oblige ensuite à la décompacter péniblement l'année suivante. Le système des **planches permanentes** sépare définitivement deux espaces :
 
 - **Les planches de culture (75 à 80 cm de large)** : c'est le royaume exclusif des racines, des vers de terre et du compost. **On ne pose jamais un seul pied dessus.**
-- **Les passe-pieds / allées (30 à 40 cm de large)** : recouverts de copeaux de bois, de paille ou d'herbe tondue, ils servent uniquement à marcher, poser son arrosoir et passer la brouette.
+- **Les passe-pieds / allées (30 à 40 cm de large)** : recouverts de copeaux de bois, de paille ou d'herbe tondue, ils servent uniquement à marcher, poser son arrosoir et circuler. Prévoyez **50 à 60 cm** pour votre **allée principale** afin de passer aisément la brouette sans accrocher les bordures.
 
 {{figure:planche-permanente-coupe.webp|Planche 1 — Coupe de deux planches permanentes sans bordures rigides (80 cm de terre sombre jamais piétinée où les racines plongent librement), encadrées de cordeaux et séparées par une allée paillée aux copeaux de bois.|Illustration aquarelle en coupe de deux planches permanentes bombées séparées par un passe-pieds paillé aux copeaux}}
 
-### Pourquoi exactement 75 à 80 cm de largeur ?
+### Pourquoi exactement 75 à 80 cm (et comment orienter et border vos planches) ?
 
 C'est une mesure ergonomique éprouvée dans les micro-fermes du monde entier :
 1. **Zéro contorsion** : depuis l'allée de gauche ou de droite, votre main atteint facilement le centre de la planche (40 cm) sans jamais forcer sur le dos ni marcher sur la terre.
 2. **Standardisation** : un arceau de filet anti-insectes, une bâche ou un râteau maraîcher s'adaptent sur toutes vos planches indifféremment.
 3. **Rendement élevé** : au lieu de laisser de larges espaces vides entre chaque rang, vous pouvez cultiver en lignes serrées (3 rangs de carottes ou de laitues côte à côte sur 80 cm), ce qui couvre vite le sol et étouffe les mauvaises herbes.
+4. **Orientation au soleil (ou à la pente)** : sur terrain plat, orientez autant que possible vos planches **Nord → Sud** afin que le soleil éclaire équitablement le côté est le matin, le dessus à midi et le côté ouest l'après-midi *(nous verrons comment étager les légumes hauts au nord au [chapitre 5.2](/cours/plan-potager-associations-vivaces))*. Sur terrain pentu, tracez-les au contraire **perpendiculairement à la pente** pour retenir l'eau de pluie et stopper l'érosion.
+5. **Empêcher l'herbe des allées d'envahir les planches** : si vos passe-pieds restent en pelouse non entretenue, graminées et trèfle rampent vite sur la terre riche des planches dès mai. La solution la plus propre consiste à poser dans les allées des **cartons bruns recouverts de 8 à 10 cm de copeaux ou broyat de bois** (ou, si vous gardez des allées enherbées, à tondre et recouper net les bordures tous les mois).
 
 :::attention Faut-il obligatoirement construire des bacs en bois ?
 Non ! Les planches entourées de bordures en bois sont jolies sur les photos, mais elles coûtent cher, finissent par pourrir et servent parfois d'abri aux limaces. Une **planche en pleine terre simplement délimitée par quatre piquets et un cordeau** fonctionne merveilleusement bien, gratuitement, et laisse les racines communiquer avec tout le terrain. Et avant toute préparation d'outil sur une nouvelle planche, vérifiez toujours que votre terre est **ressuyée** grâce au test de la boule !
@@ -41,6 +43,23 @@ Le principe scientifique est imparable : **privée de lumière, la pelouse ne pe
 
 {{widget:atelier-occultation|Simulateur d'occultation : transformer une pelouse sans motoculteur}}
 
+### Et si vous démarrez en mars–avril sans 6 à 8 semaines devant vous ?
+
+Si le printemps est déjà là et que vous voulez planter **dès cette semaine** sans motoculteur, deux alternatives manuelles propres permettent de démarrer tout de suite :
+
+1. **Le décapage superficiel du gazon (*scalpage*)** : sur terre ressuyée, glissez une bêche plate bien affûtée (ou une houe) à plat sur les **3 à 5 premiers centimètres** pour lever uniquement le tapis d'herbe. Secouez la terre fine sur la planche et empilez les mottes **herbe tournée vers le bas** dans un coin ou au compost (en 6 à 12 mois, elles forment un terreau de gazon superbe !). Il suffit ensuite de passer la grelinette, d'étaler 3 à 5 cm de compost mûr et de semer dès la semaine suivante. *(À éviter si la parcelle est envahie de chiendent ou de liseron : couper leurs organes souterrains les multiplierait — privilégiez alors l'occultation longue.)*
+2. **La plantation immédiate sur carton + compost épais (méthode « lasagne »)** : sur pelouse tondue ras et arrosée, posez des cartons bruns mouillés qui se chevauchent, puis couvrez de **10 à 15 cm de compost bien mûr** *(jamais de compost jeune encore chaud ni de fumier frais, trop riches en sels et ammoniac qui brûleraient les jeunes radicelles !)*, ou d'une fine alternance de couches vertes/brunes surmontée d'au moins 10 cm de compost mûr. Vous pouvez y semer ou repiquer aussitôt des légumes à racines superficielles (radis, laitues, haricots) — ou **inciser le carton en croix** au couteau pour repiquer directement tomates, courgettes et courges dans le sol en dessous : le carton se ramollira et disparaîtra bien avant que leurs racines ne s'étalent !
+
+### Préparer sa planche de A à Z (après occultation ou entre deux cultures)
+
+Une fois l'herbe disparue (ou quand une récolte se termine), suivez toujours la même séquence simple en 5 temps :
+
+1. **Libérer la surface sans arracher les racines saines** : retirez la bâche, ou entre deux cultures **coupez les tiges terminées au ras du sol au sécateur** plutôt que de tout arracher. Les racines mortes nourrissent les vers et champignons en place et laissent des galeries gratuites *(n'arrachez que les plantes fortement malades ou les vivaces indésirables)*.
+2. **Vérifier le ressuyage** : test de la boule dans la paume (la terre doit s'effriter sous le pouce).
+3. **Aérer à la grelinette en reculant** (tous les 15 à 20 cm, sans retourner) — *étape facultative sur une planche déjà souple et jamais piétinée !*
+4. **Étaler le compost mûr en surface** (voir doses ci-dessous) et l'incorporer très légèrement au croc ou au râteau sur les 3 à 5 premiers centimètres.
+5. **Niveler et affiner au râteau** en conservant de **petits grumeaux** (taille d'un grain de riz à un petit pois) : n'affinez jamais la terre en poussière fine, qui forme une croûte dure dès la première pluie !
+
 ## La science du compost : l'équilibre Carbone / Azote (C/N)
 
 Pour nourrir vos planches permanentes sans engrais industriels, le **compost mûr** est votre or noir. Mais pourquoi certains tas de compost sentent-ils mauvais alors que d'autres restent secs et intacts pendant deux ans ? Tout se résume à un chiffre biologique simple : le **rapport Carbone / Azote (C/N)**.
@@ -60,6 +79,22 @@ Rassurez-vous si vous alimentez un petit bac domestique au fil des semaines : **
 :::retenir La règle pratique des seaux (1 vert pour 1 à 2 bruns)
 Pas besoin de calculatrice au jardin : pour **1 seau d'épluchures ou de tontes fraîches (vert)**, ajoutez toujours environ **1 à 2 seaux de feuilles mortes, paille ou broyat sec (brun)**, et brassez légèrement à la fourche une fois par mois pour ramener de l'oxygène. Un bon compost sent toujours la forêt après la pluie — jamais l'œuf pourri !
 :::
+
+### Installer, trier et dépanner son composteur domestique
+
+- **Où installer votre composteur ?** À **mi-ombre** (le plein soleil d'été dessèche le tas et bloque les microbes), **directement posé sur la terre nue** — jamais sur une dalle de béton — afin que les vers, champignons et l'excès d'humidité circulent librement, à mi-chemin entre la cuisine et le potager. Dès que l'espace le permet, adoptez un **système à 2 ou 3 bacs** : pendant que le bac 1 reçoit vos apports quotidiens, le bac 2 mûrit tranquillement pendant 4 à 6 mois sans nouveaux déchets frais.
+
+| Catégorie | Exemples concrets | Précaution scientifique |
+| :--- | :--- | :--- |
+| **À mettre librement** | Épluchures de fruits/légumes, marc de café + filtres papier non blanchi, sachets de thé sans plastique, coquilles d'œufs écrasées, fanes saines, feuilles mortes, paille, carton brun non imprimé, broyat fin. | Les coquilles d'œufs (`CaCO₃`) se décomposent très lentement : écrasez-les finement pour aérer le tas. |
+| **Avec modération** | Tontes de gazon fraîches, agrumes et oignons, cendre de bois non traité, aiguilles de résineux / feuilles de noyer. | Jamais plus de 3–5 cm de tontes sans brun sec ; agrumes/oignons passent très bien en tas de jardin équilibré (modérer seulement en lombricomposteur) ; **cendre de bois très alcaline (pH 10–12)** : 1 à 2 poignées par brouette max, sinon elle freine les microbes et fait partir l'azote en gaz ammoniac (`NH₃`). |
+| **À éviter (en bac froid)** | Viande, poisson, produits laitiers, huiles/graisses, excréments de chiens/chats, bois peint ou traité, herbes montées en graines, rhizomes de vivaces (chiendent, liseron, rumex), plantes atteintes de maladies persistantes. | Viandes/gras attirent les rongeurs ; déjections de carnivores présentent un risque parasitaire (*Toxoplasma*, *Toxocara*) ; hernie du chou, sclérotiniose, virus et tubercules de pomme de terre atteints de mildiou survivent en compost froid *(pour les restes cuits en appartement/jardin, voir le bokashi au [chapitre 12.2](/cours/compostage-avance-brf-bokashi))*. |
+
+| Symptôme dans le composteur | Cause probable | Correction immédiate |
+| :--- | :--- | :--- |
+| **Odeur d'œuf pourri ou d'ammoniac, tas gluant** | Excès d'eau et de matières vertes → manque d'oxygène (**anaérobiose**). | Brasser à la fourche et incorporer généreusement du **brun sec grossier** (carton déchiré, feuilles sèches, broyat). |
+| **Tas sec, froid, inchangé depuis des mois** | Excès de matières brunes ou manque d'eau. | Arroser en pluie fine tout en brassant et ajouter 1 ou 2 seaux de **vert** (épluchures, tontes fraîches). |
+| **Moucherons ou visite de rongeurs** | Épluchures laissées à nu en surface, ou présence de pain/plats cuits/gras. | Recouvrir systématiquement chaque apport d'une couche sèche de feuilles ou broyat, bannir les restes cuits/gras, et poser un **grillage métallique soudé (maille ≤ 10–13 mm)** sous le bac (laisse passer les vers, bloque rats et campagnols). |
 
 ### Trouver son compost en année 1 et reconnaître un compost mûr
 

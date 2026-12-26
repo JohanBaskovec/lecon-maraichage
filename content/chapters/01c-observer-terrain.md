@@ -28,6 +28,19 @@ Essayez l'atelier ci-dessous pour visualiser comment la course du soleil et un o
 
 {{widget:boussole-terrain|Simulateur d'ensoleillement et d'ombres au jardin}}
 
+## Connaître sa zone climatique et ses dates de gelées
+
+Avant même d'ouvrir votre premier sachet de graines, situez votre terrain dans son grand climat régional : la date de la **dernière gelée de printemps** (et de la première d'automne) fixe le vrai départ de votre saison pour les légumes frileux (tomate, courgette, courge, haricot, basilic, qui gèlent dès 0 °C), alors que les légumes **rustiques** (radis, petit pois, fève, épinard, laitue, carotte, oignon, chou) se sèment dès mars–avril sur sol ressuyé.
+
+| Grande zone climatique | Dernières gelées habituelles | Repère pratique |
+| :--- | :--- | :--- |
+| **Méditerranéen** (Sud, Sud-Est) | Fin mars à mi-avril | Printemps précoce, étés secs : paillage épais obligatoire et seconde saison d'automne-hiver. |
+| **Océanique** (Ouest, littoral) | Mi-avril à début mai | Hivers doux, printemps humide : vigilance limaces et bonne aération des tomates. |
+| **Tempéré de plaine** (référence du cours) | Autour de mi-mai (*Saints de Glace*) | Repère classique de pleine terre pour les légumes d'été. |
+| **Continental / Montagne** (Est, > 500 m) | Fin mai à début juin | Saison plus courte : variétés précoces et petits abris froids très rentables. |
+
+**L'effet de l'altitude** : la température moyenne de l'air diminue d'environ **0,6 à 0,65 °C tous les 100 mètres de dénivelé** (ce qui retarde souvent le printemps de 3 à 5 jours par tranche de 100 m !). Notez dès aujourd'hui votre zone climatique dans votre [Carnet](/carnet) — nous bâtirons votre calendrier complet mois par mois au [chapitre 8.1](/cours/calendrier-premiere-saison).
+
 ## L'air froid coule comme de l'eau : éviter les poches de gel
 
 Voici un phénomène physique que presque tous les débutants ignorent : **l'air froid est plus dense et plus lourd que l'air chaud**. Les nuits claires et sans vent de printemps (les fameuses gelées radiatives d'avril ou de mai), l'air refroidi au contact du sol glisse silencieusement le long des pentes, exactement comme un ruisseau invisible, et vient s'accumuler tout en bas des creux ou contre un mur plein placé en bas de pente.
@@ -47,20 +60,35 @@ Pourtant, bloquer le vent avec un mur plein ou une palissade étanche est une fa
 
 Une **haie vive champêtre** (noisetier, aubépine, sureau, charme, petits fruits…) perméable à environ 50 % laisse filtrer une partie de l'air tout en brisant son énergie sans créer de remous. Résultat : une zone calme protégée sur **10 à 15 fois la hauteur de la haie** (environ 10 à 12× en pratique selon sa densité), moins d'arrosage en été, et un refuge précieux pour les oiseaux, coccinelles et pollinisateurs.
 
-## L'eau et la praticité : la règle des « zones »
+## Arbres, haies et concurrence racinaire : garder ses distances
 
-Deux critères très concrets font la différence entre un potager abandonné en juillet et un potager qui nourrit la maison toute l'année :
+Si une haie brise-vent est précieuse à quelques mètres, **coller vos planches au ras d'un grand arbre ou d'une haie mature** est l'une des causes les plus fréquentes de récoltes décevantes. Les racines absorbantes d'un arbre (bouleau, saule, peuplier, platane, tilleul) ou d'une haie persistante (thuya, cyprès, laurier-cerise) s'étendent dans les 30 premiers centimètres du sol **au moins jusqu'à l'aplomb du feuillage — et souvent 1,5 à 2 fois plus loin** — en pompant massivement l'eau et les minéraux avant vos légumes.
 
-1. **La distance à l'eau** : un arrosoir plein pèse **10 à 12 kg**. Si votre robinet ou récupérateur d'eau de pluie est à 60 mètres, vous finirez par moins arroser. Placez votre récupérateur d'eau de pluie au plus près des planches (surélevé sur des parpaings ou des pierres pour glisser l'arrosoir dessous !).
-2. **La règle du « chemin quotidien »** : installez vos premières planches **là où vous passez tous les jours** (près de la cuisine ou de l'allée d'entrée), pas au fond caché du terrain. On dit en maraîchage que *« le meilleur engrais, c'est l'ombre du jardinier »* : passer 3 minutes chaque matin permet de repérer une attaque de limaces ou une terre qui sèche avant qu'il ne soit trop tard.
+- **La bonne marge de sécurité** : gardez si possible **3 à 5 mètres** entre un grand arbre (ou une haie de conifères) et vos planches en pleine terre ; si l'espace manque, privilégiez des **bacs ou planches surélevées** et surveillez l'humidité au doigt deux fois plus souvent ([chapitre 12.3](/cours/rehabiliter-sols-difficiles)).
+- **Le cas du noyer (*Juglans regia* et surtout le noyer noir *Juglans nigra*)** : en plus de son ombre dense et de sa forte concurrence hydrique, ses racines et feuilles libèrent de la **juglone**, un composé **allélopathique** qui persiste surtout dans les sols lourds et mal drainés (où les bactéries la dégradent plus lentement) et peut freiner les cultures sensibles, en particulier les **Solanacées** (tomates, pommes de terre, aubergines). Évitez d'installer votre potager directement sous sa ramure.
+
+## L'eau, la pente et les vérifications pratiques avant de tracer
+
+Trois critères très concrets font la différence entre un potager abandonné en juillet et un potager qui nourrit la maison toute l'année :
+
+1. **Observer le drainage et la pente après une forte pluie** : repérez les flaques qui persistent plus de 12 à 24 h (zone hydromorphe ou tassée à éviter ou à aménager en planches bombées, voir le test du trou d'eau au [chapitre 1.1](/cours/le-sol-vivant)). Sur un terrain en pente, tracez vos futures planches **perpendiculairement à la pente** (suivant les courbes de niveau) afin de freiner le ruissellement, éviter l'érosion et faire pénétrer chaque pluie dans le sol.
+2. **La distance à l'eau** : un arrosoir plein pèse **10 à 12 kg**. Si votre robinet ou récupérateur d'eau de pluie est à 60 mètres, vous finirez par moins arroser. Placez votre récupérateur d'eau de pluie au plus près des planches (surélevé sur des parpaings ou des pierres pour glisser l'arrosoir dessous !).
+3. **La règle du « chemin quotidien »** : installez vos premières planches **là où vous passez tous les jours** (près de la cuisine ou de l'allée d'entrée), pas au fond caché du terrain. On dit en maraîchage que *« le meilleur engrais, c'est l'ombre du jardinier »* : passer 3 minutes chaque matin permet de repérer une attaque de limaces ou une terre qui sèche avant qu'il ne soit trop tard.
 
 {{figure:recuperateur-eau-pluie.webp|Planche 3 — Récupérateur d'eau de pluie en chêne raccordé à la gouttière et surélevé sur des pierres plates : l'arrosoir se remplit en quelques secondes juste à côté des premières planches, avec une eau douce à température ambiante.|Illustration aquarelle d'un tonneau récupérateur d'eau de pluie surélevé remplissant un arrosoir près d'un potager}}
+
+:::attention Trois vérifications oubliées avant de planter le premier piquet
+- **Réseaux enterrés et assainissement** : vérifiez l'emplacement des conduites d'eau, gaines électriques et surtout d'une éventuelle **fosse septique et de son champ d'épandage** (ne cultivez jamais de légumes comestibles au-dessus d'un épandage d'assainissement individuel, pour des raisons sanitaires et pour ne pas endommager les drains).
+- **Historique du terrain** : ancien remblai de chantier, bord de route très fréquentée ou ancien bâti industriel → faites analyser les éléments traces métalliques avant de manger des légumes-racines et feuilles ([chapitre 1.1](/cours/le-sol-vivant)).
+- **Logistique dès le Jour 1** : réservez un passage dégagé pour la **brouette** et un petit coin discret à **mi-ombre** pour votre futur composteur et le stockage de paille ou feuilles mortes.
+:::
 
 :::terrain Votre carnet d'observation sur 1 journée
 Choisissez une journée ensoleillée cette semaine et jetez un œil à votre terrain à **9 h, 13 h et 17 h**. Notez simplement sur une feuille :
 - Quelles zones reçoivent du soleil aux trois moments ? → Futur emplacement des légumes-fruits (tomates, courges, haricots).
 - Quelles zones ont 3 à 5 h de soleil ? → Idéal pour les salades, épinards et herbes aromatiques.
-- D'où vient le vent principal et où l'eau de pluie forme-t-elle des flaques après une grosse averse ?
+- D'où vient le vent principal, où se trouvent les grands arbres/haies et où l'eau de pluie forme-t-elle des flaques après une grosse averse ?
+- Quelle est votre **zone climatique** (et votre altitude) pour calibrer vos dates de gelées dans le [Carnet](/carnet) ?
 :::
 
 {{widget:atelier-microclimats|Placement tactique : gel, vent, chaleur et zones sur votre terrain}}

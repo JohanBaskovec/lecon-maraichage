@@ -63,7 +63,23 @@ Dès que votre bocal révèle une texture marquée, adaptez vos gestes dès la p
 - **Si votre sol est très argileux (lourd, collant)** : aérer à la **grelinette** (grande fourche à deux manches qui soulève et fissure la terre sans la retourner, présentée au [chapitre 2.1](/cours/les-six-outils-manuels)) à l'**automne avant les gelées** afin que le gel fragmente naturellement les mottes durant l'hiver ; former des **planches légèrement surélevées** (10 à 15 cm) pour faciliter le drainage ; **ne jamais poser un pied ni un outil sur terre mouillée** ; recouvrir vos sillons de semis fins (carottes, laitues) d'un léger voile de **compost tamisé** (un compost bien mûr passé à travers une grille fine pour retirer bâtons et cailloux, afin que la croûte ne durcisse pas sur les jeunes pousses).
 - **Si votre sol est très sableux (léger, filtrant)** : **fractionner les apports de compost** en plusieurs petites doses dans l'année (car la matière organique s'y minéralise vite) ; faire d'un **paillage épais et permanent** votre priorité absolue ; arroser **plus fréquemment par quantités plus modestes** pour ne pas laisser l'eau percoler (et lessiver les nutriments) sous les racines.
 
+### Deux vérifications rapides avant de planter : profondeur utile et drainage
+
+La texture du bocal ne dit pas tout : une terre franche sur 12 cm posée au-dessus d'une dalle de remblai ou d'une couche d'argile imperméable ne se cultive pas comme 40 cm de terre profonde.
+
+1. **Sonder la profondeur utile** : après une pluie (sur terre fraîche, pas sèche), enfoncez verticalement une fourche-bêche ou une tige métallique en 3 ou 4 points de votre future parcelle :
+   - **Moins de 15 à 20 cm** avant de buter sur la roche, des gravats ou un remblai très compact : privilégiez d'abord les légumes à enracinement superficiel (laitues, radis, épinards, aromatiques) ou installez des **planches légèrement surélevées / bacs** ([chapitres 12.3](/cours/rehabiliter-sols-difficiles) et [14.3](/cours/potager-bacs-balcon-terrasse)).
+   - **25 à 30 cm et plus** : profondeur largement suffisante pour la quasi-totalité des légumes potagers, y compris les carottes, poireaux et tomates.
+2. **Tester le drainage (test simple du trou d'eau)** : creusez un petit trou d'environ **20 à 25 cm de profondeur** et 15 à 20 cm de large. Remplissez-le d'eau une **première fois** et laissez-le se vider pour humecter les parois *(étape importante : une terre très sèche absorbe vite par capillarité et peut masquer un mauvais drainage en profondeur !)*, puis remplissez-le une **seconde fois** et observez :
+   - **Vidé en moins de 1 à 2 heures** : bon drainage *(moins de 15–30 minutes révèle un sol très filtrant/sableux où le paillage et les arrosages fractionnés seront essentiels)*.
+   - **Vidé en 2 à 6 heures** : drainage modéré, typique d'une bonne terre limono-argileuse fraîche.
+   - **Eau encore stagnante après 12 à 24 heures** : sol **hydromorphe** ou semelle compactée en profondeur → risque élevé d'**asphyxie racinaire**. Évitez les points bas, formez des planches légèrement bombées (15 à 20 cm) et ne travaillez jamais cette terre humide *(nous verrons aussi le test calibré d'infiltration au cylindre au [chapitre 19.2](/cours/microbiologie-sol-test-vess))*.
+
 ## Les minéraux de la Terre et le « garde-manger » du sol
+
+:::retenir Pas besoin de retenir chaque formule chimique dès le Jour 1 !
+Si vous débutez tout juste, retenez simplement l'idée centrale de cette section : **argile + humus retiennent l'eau et la plupart des minéraux nutritifs comme une éponge chargée**, mais **les nitrates partent avec la pluie sur un sol nu**. Les formules (`Ca²⁺`, `NO₃⁻`, `pH`…) sont là pour vous faire comprendre le *pourquoi* scientifique — vous pourrez y revenir tranquillement au fil des saisons.
+:::
 
 D'où viennent les éléments minéraux qui nourrissent nos légumes ? L'essentiel (potassium, calcium, magnésium, phosphore, fer, oligo-éléments…) provient de la lente dégradation de la **roche-mère** — la couche de roche solide profonde présente sous votre terrain (granite, calcaire, schiste, grès…) — qui s'effrite au fil des millénaires sous l'effet de la pluie, du gel, des racines et des acides sécrétés par les micro-organismes, complétée par le recyclage permanent des plantes mortes. **Une exception majeure : l'azote (`N`)**, quasi absent de la plupart des roches-mères (hormis certaines roches sédimentaires), provient pour l'essentiel de l'atmosphère (diazote `N₂` fixé par les bactéries libres du sol et celles des légumineuses) puis est stocké et recyclé dans l'humus.
 

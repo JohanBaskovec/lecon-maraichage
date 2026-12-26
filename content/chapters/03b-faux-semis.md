@@ -30,6 +30,17 @@ Le principe est d'une malice géniale : **vous faites croire aux herbes sauvages
 Vous pouvez aussi réaliser un faux-semis sans sarcler : après avoir ratissé et arrosé votre planche nue, posez une **bâche opaque sombre** pendant **14 à 21 jours au début du printemps frais** (ou **10 jours en été chaud**). Comment les herbes germent-elles sous une bâche noire si elles ont besoin de lumière ? D'abord, le passage du râteau en plein jour a déjà donné le bref flash lumineux déclencheur aux graines de surface ; ensuite, de nombreuses adventices germent à la seule faveur de la chaleur et de l'humidité sous la bâche, puis s'étiolent et meurent faute de lumière avant de pouvoir verdir !
 :::
 
+## Quand faire un faux-semis… et quand s'en passer !
+
+Le faux-semis est un outil formidable, mais il n'est pas nécessaire partout :
+
+- **Indispensable et ultra-rentable** : avant tous les **semis directs lents à lever ou en rangs serrés** que l'on ne peut pas pailler immédiatement — **carotte, panais, persil, oignon et poireau semés, mâche, betterave, épinard**.
+- **Inutile** : avant le **repiquage de plants déjà grands et espacés** (**tomates, courgettes, courges, choux, aubergines, poireaux repiqués**). Sur ces cultures, un **paillage de 8 à 10 cm** posé aussitôt autour des pieds prive directement les graines d'adventices de lumière sans vous faire perdre deux semaines en mai !
+
+:::attention Et si la pluie vous fait rater la fenêtre de J14 ?
+Il arrive que 4 ou 5 jours de pluie bloquent le sarclage au moment clé et que les adventices atteignent déjà 5 à 8 cm. À ce stade, un simple passage de sarcloir oscillant ne suffit plus à les tuer : leurs petites mottes racinaires se repiquent facilement en terre humide. Dès que le sol ressuie, tranchez-les superficiellement puis **ramassez-les au râteau ou arrachez-les à la main** avant de semer. Et surtout, gardez toujours en tête la règle d'or anti-banque de graines : **ne laissez jamais une adventice annuelle monter en graines sur ou autour de vos planches** — un seul pied oublié de chénopode blanc ou d'amarante peut libérer **de 10 000 à plus de 100 000 graines** qui rechargeront la terre pour des années !
+:::
+
 ## Lire son sol grâce aux adventices : 4 plantes « bio-indicatrices »
 
 Les herbes sauvages ne poussent jamais par hasard : chaque espèce possède des exigences précises et vous renseigne gratuitement sur l'état de votre terre — à condition d'observer leur **abondance** *(un pied isolé ne prouve rien : c'est une espèce qui s'installe massivement sur la parcelle qui livre un vrai diagnostic)* ! Voici les 4 plus fréquentes au potager :

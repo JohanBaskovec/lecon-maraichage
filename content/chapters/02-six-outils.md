@@ -67,17 +67,33 @@ Retenez ces trois règles simples avant chaque geste :
 2. **Le poids du corps, pas les lombaires** : pour enfoncer une grelinette, montez tranquillement sur la barre d'appui avec votre pied et laissez la gravité faire le travail. Pour tirer les manches vers vous, **reculez d'un pas en gardant le dos droit**.
 3. **Ne marchez jamais sur vos planches** : travaillez toujours depuis l'allée (ou en reculant derrière la grelinette). Une terre jamais piétinée reste souple et demande trois fois moins de force à travailler la saison suivante !
 
-## Budget de démarrage, priorités et trois petits alliés utiles
+### La chorégraphie des 3 gestes clés
+
+- **Passer la grelinette** : placez-vous sur la planche et travaillez **en reculant**, avec un pas tous les **15 à 20 cm**. Enfoncez les dents verticalement au poids du corps sur la barre d'appui, tirez doucement les manches vers vous d'un angle mesuré (environ **30 à 45°**) pour fissurer la motte sans la retourner, puis remontez droit et reculez d'un pas. *Si les dents butent sur une grosse pierre ou une racine, ne faites jamais levier brutalement au risque de les tordre : dégagez l'obstacle avant de continuer.*
+- **Manier le sarcloir oscillant** : tenez le manche **pouces dirigés vers le haut** (poignets dans l'axe, bras relâchés près du corps — jamais en mouvement de pioche !). Faites glisser la lame à plat à **1–2 cm de profondeur** par petits allers-retours fluides **en reculant**, pour ne jamais repiétiner les jeunes adventices fraîchement tranchées (qui risqueraient sinon de se repiquer). Une lame de **12 à 15 cm de large** est la plus polyvalente pour circuler entre vos rangs sur une planche de 80 cm.
+- **Niveler au râteau droit** : réalisez de petits va-et-vient courts, manche tenu haut, pour casser les mottes et lisser la surface sans entraîner toute la terre au bout de la planche. Pour refermer puis **plomber** délicatement un sillon de semis, retournez simplement la tête **dents vers le haut** et appuyez avec le dos plat du râteau.
+
+## Budget de démarrage, critères de qualité et alliés utiles
 
 Inutile de tout acheter le premier week-end — ni de viser d'emblée 200 m² ! Pour débuter sereinement, commencez petit avec **2 à 4 planches permanentes** de 80 cm × 4 m (soit **6,4 à 12,8 m²** cultivés, environ **15 à 25 m²** allées comprises) : c'est largement suffisant pour récolter des salades, radis, haricots, carottes et courgettes toute la saison sans jamais être débordé *(retrouvez nos listes d'achat détaillées par budget et les pièges à éviter en jardinerie sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes))*.
 
 - **Budget indicatif pour les 6 outils neufs de qualité** : comptez environ **150 à 300 €** au total (la grelinette en acier forgé représente à elle seule 90 à 150 €).
 - **Alternatives économiques** : râteau, arrosoir et fourche se trouvent très facilement en **brocante, recyclerie ou sur les petites annonces**, et le cordeau comme le plantoir peuvent se fabriquer maison en dix minutes. En année 1, priorisez **grelinette (ou fourche-bêche utilisée sans retourner), râteau, sarcloir oscillant et arrosoir à pomme fine**.
+- **Reconnaître un bon outil (en magasin ou en brocante)** : privilégiez une tête en **acier forgé** (ou acier trempé épais, jamais de tôle fine peinte qui plie), un **emmanchement à douille** (le manche entre dans un cône métallique robuste, bien plus résistant qu'une simple tige fine à soie) et un **manche en frêne non verni** dont les **fibres sont bien droites et sans gros nœud** (un nœud est un point de casse net sous effort).
 
-Au fil des chapitres suivants, trois petits outils complémentaires viendront naturellement compléter votre boîte à outils :
+Au fil de vos premières semaines, cinq alliés très concrets viendront naturellement compléter vos 6 outils :
+- **La fourche à fumier (4 dents fines courbées)** ou **fourche à foin** : indispensable dès que vous manipulez paille, feuilles mortes ou compost (la grelinette est trop droite et lourde pour charger, et le râteau ne soulève pas la paille).
+- **La brouette** : choisissez une **roue pneumatique large ou increvable** (beaucoup plus roulante sur l'herbe et la terre) et chargez toujours le poids **vers l'avant, au-dessus de l'essieu**, pour soulager vos bras et votre dos.
 - **Le transplantoir** (petite pelle à main courbée) : indispensable pour creuser les trous de plantation des godets de tomates, courges ou choux.
 - **Le croc ou la griffe** (3 ou 4 dents recourbées) : pratique pour incorporer superficiellement le compost en surface ou décompacter une croûte fine.
-- **Le sécateur** : utile pour tailler les feuilles malades, récolter proprement les courgettes et couper les tiges d'engrais verts.
+- **Le sécateur à lame franche (*by-pass*)** : utile pour tailler les feuilles malades, récolter proprement les courgettes et couper les tiges d'engrais verts ou de cultures terminées au ras du sol.
+
+:::attention Confort et sécurité dès la première séance
+- **Chaussures fermées et rigides** indispensables dès que vous utilisez une grelinette ou une fourche (jamais en tongs ni en baskets souples !).
+- **Règle absolue du râteau** : ne posez **jamais** un râteau ou une fourche dents tournées vers le ciel au sol — toujours dents contre terre ou outil adossé debout.
+- **Protégez genoux et mains** : un simple **coussin en mousse** (ou des genouillères) transforme les séances de repiquage et d'éclaircissage, et des **gants ajustés** (cuir souple ou nitrile respirant) évitent ampoules et échardes sans gêner la précision des doigts.
+- **Vaccination contre le tétanos à jour** : la bactérie *Clostridium tetani* survit sous forme de spores très résistantes naturellement présentes dans la terre (et non dans la « rouille » en elle-même, simple témoin d'un métal exposé dehors) et peut contaminer la moindre coupure ou piqûre d'épine souillée de sol.
+:::
 
 {{widget:atelier-budget-outils|Composez votre panoplie d'outils Jour 1 (budget 180 €)}}
 

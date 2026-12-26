@@ -30,9 +30,15 @@ Chaque organe de la plante remplit une fonction précise et coordonnée. Observo
 - **Les feuilles et leurs stomates** : ce sont les panneaux solaires de la plante. Certaines espèces portent des **feuilles simples** (un seul plateau vert, ou *limbe*, comme la laitue ou l'épinard), tandis que d'autres comme le haricot, le trèfle ou le fraisier portent des **feuilles trifoliées** (une seule feuille découpée en **trois petites folioles** réunies sur la même queue appelée *pétiole*). Leur couleur verte vient de la **chlorophylle**, un pigment qui capte l'énergie lumineuse. Situées surtout sur la face inférieure des feuilles — **mais souvent aussi sur le dessus** chez de nombreux légumes (feuilles *amphistomatiques*) —, des milliers de minuscules bouches réglables appelées **stomates** s'ouvrent pour laisser entrer le `CO₂` et relâcher l'oxygène (`O₂`) ainsi que la vapeur d'eau.
 - **Les fleurs, puis les fruits et les graines** : une fois pollinisée puis fécondée (par autopollinisation, par le vent ou par les insectes), l'ovaire de la fleur se transforme en fruit (gousse, tomate, courgette) chargé de protéger les graines qui assureront la génération suivante.
 
+:::terrain Pollinisation : pourquoi vos premières fleurs de courgette tombent sans faire de fruit
+Tous les légumes ne se fécondent pas de la même manière :
+- Les plantes majoritairement **autogames** (haricot, petit pois, laitue, tomate) s'autopollinisent facilement — la tomate étant aidée par les vibrations du vent ou des bourdons.
+- Les plantes **allogames** dépendent du vent ou surtout des **insectes pollinisateurs** (abeilles, bourdons). C'est le cas des **courgettes, courges et concombres de plein champ**, qui sont **monoïques** : un même pied porte séparément des **fleurs mâles** (sur tige longue et fine, riches en pollen) et des **fleurs femelles** (reconnaissables au minuscule fruit déjà renflé juste sous les pétales). En début de saison, la plante produit presque toujours **uniquement des fleurs mâles pendant une à deux semaines** pour attirer les pollinisateurs avant d'ouvrir les premières fleurs femelles : c'est parfaitement normal ! *(Nous détaillerons leur conduite au [chapitre 13.3](/cours/maitrise-cucurbitacees-brassicacees).)*
+:::
+
 {{figure:feuille-stomates-micro.webp|Planche 2 — Face inférieure d'une feuille nervurée et agrandissement naturaliste de l'épiderme : les petits orifices ovales bordés de deux cellules en forme de haricot sont les stomates, par lesquels la plante respire et capte le CO₂.|Planche botanique d'une feuille verte avec médaillon microscopique montrant les stomates ouverts}}
 
-## Comment poussent les plantes : photosynthèse et double sève
+## Comment poussent les plantes : photosynthèse, respiration et double sève
 
 Pour grandir, une plante combine deux flux permanents complémentaires dans sa tige :
 
@@ -41,6 +47,13 @@ Pour grandir, une plante combine deux flux permanents complémentaires dans sa t
 3. **La sève élaborée circule dans les deux sens** par le **phloème** : riche surtout en **saccharose** (le principal sucre transporté, issu du glucose), ce sirop nourricier part des organes « sources » (les feuilles matures) vers tous les organes « puits » qui construisent de nouvelles cellules — aussi bien **vers le haut** (jeunes pousses, bourgeons, fleurs, fruits) que **vers le bas** (racines, réserves… et jusqu'à 20 % en exsudats offerts aux champignons et bactéries du sol !).
 
 {{svg:photosynthese-seve}}
+
+### Respiration 24 h/24 et transpiration : deux lois qui évitent les erreurs d'arrosage
+
+Deux phénomènes quotidiens, souvent mal compris, expliquent une grande part des accidents de culture :
+
+- **Une plante respire jour et nuit — y compris par ses racines !** Contrairement à une idée reçue, les plantes ne « respirent pas seulement la nuit » : toutes leurs cellules vivantes pratiquent la **respiration cellulaire 24 h/24**, consommant de l'oxygène (`O₂`) et des sucres pour produire l'énergie nécessaire à leur croissance, en rejetant du `CO₂`. En plein jour, la photosynthèse dépasse largement la respiration dans les feuilles vertes (bilan net : entrée de `CO₂`, sortie d'`O₂`). Mais la nuit — et **en permanence dans les racines**, qui vivent dans le noir sans chlorophylle — seule la respiration fonctionne. Voilà pourquoi un sol noyé d'eau ou compacté tue vite les racines par **asphyxie racinaire**, et pourquoi un jeune semis gardé au chaud sans assez de lumière brûle ses réserves et s'épuise.
+- **Transpiration et « faux flétrissement » de midi** : plus de **95 % de l'eau** pompée par les racines ne reste pas dans la plante — elle s'évapore en vapeur d'eau par les stomates (**transpiration**), ce qui tire la sève brute vers le haut et rafraîchit le feuillage. Par un après-midi brûlant et sec (> 30–32 °C), il arrive que la transpiration dépasse temporairement la capacité d'absorption des racines : les grandes feuilles (courgette, courge, blette) perdent un peu de leur **turgescence** et pendent mollement, puis la plante referme partiellement ses stomates et **se redresse toute seule à la fraîcheur du soir** ! Ne cédez jamais à la panique en noyant une planche à 15 h : vérifiez l'humidité du sol au doigt et l'état des feuilles **tôt le lendemain matin** ([chapitre 10.2](/cours/aleas-climatiques-resilience)).
 
 ### Le rôle des grands minéraux (et comment lire ses feuilles)
 
@@ -61,6 +74,20 @@ Si une feuille jaunit, cela ne signifie pas forcément que le sol manque de min�
 :::
 
 {{widget:atelier-carences-feuilles|Clinique des feuilles : diagnostiquez 5 carences minérales}}
+
+## Annuelle, bisannuelle, vivace : les 3 cycles de vie (et la montaison)
+
+Tous nos légumes n'ont pas le même calendrier biologique — connaître leur cycle évite bien des surprises :
+
+| Cycle de vie | Comment vit la plante | Exemples au potager | Conséquence concrète au jardin |
+| :--- | :--- | :--- | :--- |
+| **Annuelle** | Accomplit tout son cycle (graine → feuilles → fleurs → nouvelles graines → mort) en **une seule saison**. | Radis, laitue, épinard, haricot, petit pois, courgette *(plus tomate, poivron et aubergine, vivaces en climat tropical mais cultivés en annuelles chez nous car tués par le gel)*. | On récolte feuilles, racines ou fruits dans l'année ; certaines espèces de fraîcheur (laitue, épinard, radis, coriandre) montent vite en fleurs dès que les jours rallongent et chauffent. |
+| **Bisannuelle** | **Année 1** : fabrique ses feuilles et stocke ses réserves (racine, bulbe ou pomme). **Hiver** : subit le froid (**vernalisation**, plusieurs semaines entre 0 et 8 °C). **Année 2** : fleurit, fait ses graines et meurt. | Carotte, betterave, panais, navet, oignon, poireau, chou pommé, persil. | On récolte l'organe de réserve dès la 1ʳᵉ année avant la floraison ; pour produire ses graines, il faut laisser passer un hiver ([chapitre 15.2](/cours/produire-semences-paysannes)). |
+| **Vivace** | Vit et produit **plusieurs années de suite** (3 à 15 ans et plus) sans être ressemée chaque printemps. | Fraisier, framboisier, rhubarbe, asperge, artichaut, ciboulette, thym, romarin, oseille. | À installer en **bordure ou parcelle dédiée**, hors de la rotation annuelle des légumes ([chapitre 9.1](/cours/petits-fruits-et-vivaces)). |
+
+:::retenir Pourquoi une laitue ou un radis « monte en graine » trop tôt ?
+La **montaison précoce** n'est pas une maladie : c'est un réflexe de survie hormonal ! Chez les annuelles de temps frais (laitue, épinard, radis, coriandre), les **jours longs (> 14 h)** combinés à un **coup de chaud** ou un **manque d'eau** poussent la plante à faire vite ses graines avant de mourir (les feuilles deviennent amères). Chez une **bisannuelle** (oignon, betterave, céleri) semée trop tôt, un **coup de froid prolongé au printemps** peut aussi déclencher une fausse vernalisation dès la première année ([chapitre 7.2](/cours/maladies-et-diagnostics) et [chapitre 13.2](/cours/maitrise-racines-alliacees)).
+:::
 
 ## De quoi est faite une graine (et comment elle germe)
 
