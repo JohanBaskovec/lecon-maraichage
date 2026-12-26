@@ -26,8 +26,17 @@ function simulateWeek(mulch, water, time) {
   // Water applied over 7 days (L/m²): deep mulched watering saves substantial water
   const waterUsed = water === "profond" ? 16 : water === "quotidien" ? 24.5 : 28;
 
-  // Effective retention factor
-  const evapPenalty = time === "midi" ? 0.58 : time === "matin" ? 0.94 : 0.92;
+  // Effective retention factor (midi pénalise surtout l'aspersion et le sol nu, moins un arrosage au pied sous paillis épais)
+  const evapPenalty =
+    time === "midi"
+      ? water === "profond" && mulch === "epais"
+        ? 0.84
+        : water === "aspersion" || mulch === "nu"
+          ? 0.58
+          : 0.72
+      : time === "matin"
+        ? 0.94
+        : 0.92;
   const mulchRetention = mulch === "epais" ? 1.0 : mulch === "fin" ? 0.72 : 0.44;
   const depthFactor = water === "profond" ? 1.0 : water === "aspersion" ? 0.78 : 0.62;
 
@@ -77,7 +86,7 @@ function simulateWeek(mulch, water, time) {
       "Combinaison championne ! Sous 8 cm de paillis, l'arrosage copieux au pied le matin garde la terre fraîche (22 °C), pousse les racines en profondeur, économise l'eau (16 L/m² seulement) et laisse le feuillage parfaitement sec contre le mildiou et l'alternariose.";
   } else if (time === "soir" && water === "profond" && mulch === "epais") {
     summary =
-      "Presque parfait ! Le paillis de 8 cm et l'arrosage copieux au pied sont idéaux, mais arroser à 21 h laisse une humidité nocturne qui favorise les limaces et les maladies fongiques (mildiou). Passez au matin tôt (7 h) !";
+      "Presque parfait ! Le paillis de 8 cm et l'arrosage copieux au pied sont idéaux, mais arroser à 21 h entretient une humidité nocturne qui favorise les limaces et les maladies cryptogamiques (mildiou — un oomycète — et alternariose). Passez au matin tôt (7 h) !";
   } else if (mildewLevel !== "ok") {
     summary =
       "Alerte maladies & limaces : mouiller les feuilles favorise les spores aéroportées du mildiou, tandis que les éclaboussures de sol nu projettent alternariose et septoriose et que l'humidité du soir attire les limaces. Préférez le matin tôt, au pied sur sol paillé !";
@@ -86,7 +95,9 @@ function simulateWeek(mulch, water, time) {
       "Votre sol chauffe trop et s'évapore vite ! Posez un vrai tapis de 8 cm de foin ou de paille pour protéger la réserve d'eau et les racines.";
   } else if (time === "midi") {
     summary =
-      "Arroser à 14 h en plein soleil évapore près de 40 % de votre arrosoir avant même qu'il n'atteigne les racines. Essayez le matin tôt !";
+      water === "profond" && mulch === "epais"
+        ? "Sous 8 cm de paillis au pied, la perte immédiate reste bien moindre qu'en aspersion sur sol nu (jusqu'à 40 %), mais arroser le matin tôt (7 h) reste optimal pour limiter l'évaporation et hydrater la plante avant les heures chaudes !"
+        : "Arroser à 14 h en plein soleil (surtout sur sol nu ou en pluie fine) évapore jusqu'à 40 % de votre eau avant même qu'elle n'atteigne les racines. Essayez le matin tôt !";
   } else {
     summary =
       "Les petits arrosages quotidiens consomment davantage d'eau tout en gardant les racines prisonnières des premiers centimètres. Espacez et versez copieusement au pied pour les faire plonger !";

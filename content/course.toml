@@ -358,7 +358,7 @@ summary = "Éviter d'épuiser la terre grâce aux grandes familles et aux engrai
     log_action = "observation"
     log_crop = ""
     steps = [
-      "Faites le tour de votre parcelle pour identifier les éventuelles vivaces (chiendent, liseron, rumex, bouton d'or) afin de les extraire entières à la fourche.",
+      "Faites le tour de votre parcelle pour identifier les éventuelles vivaces : chiendent, rumex et bouton d'or (à extraire entiers à la fourche sur sol ressuyé), ou liseron (à épuiser par arrachages répétés des jeunes pousses et paillage/occultation, sans chercher à creuser).",
       "Placez sur votre plan les cultures hautes (tomates, pois/haricots ramés) côté Nord et les cultures basses (radis, laitues, aromatiques) côté Sud.",
       "Prévoyez 2 emplacements fleuris en bout de planche (soucis, œillets d'Inde, bourrache) pour accueillir les auxiliaires.",
     ]

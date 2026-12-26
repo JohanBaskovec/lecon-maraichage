@@ -10,71 +10,71 @@ if (host) {
     {
       id: "carotte",
       name: "Carotte",
-      diamLabel: "1,5 mm",
+      diamLabel: "ép. ~1,5 mm",
       diamMm: 1.5,
       minDepth: 0.5,
       maxDepth: 1.0,
-      minRows: 4,
+      minRows: 3,
       maxRows: 5,
       needsFineRain: true,
       seedColor: "#9c7e4e",
       canopyRadius: 7.5,
-      tip: "Graine minuscule (1,5 mm) à levée lente (12–21 j) : enfouissement très superficiel (0,5–1 cm), plombage ferme et humidité constante en pluie fine (voire voile humide ou planche posée jusqu'à la levée) !",
+      tip: "Graine minuscule (~1,5 mm) à levée lente (14–21 j) : enfouissement très superficiel (0,5–1 cm), plombage ferme et humidité constante en pluie fine (voire toile de jute humide jusqu'à la levée), sur 3 à 5 rangs sur 80 cm !",
       initDepth: 2.5,
-      initRows: 3,
+      initRows: 2,
     },
     {
       id: "radis",
       name: "Radis",
-      diamLabel: "3 mm",
+      diamLabel: "ép. ~2,5–3 mm",
       diamMm: 3,
       minDepth: 1.0,
       maxDepth: 1.5,
-      minRows: 5,
+      minRows: 4,
       maxRows: 6,
       needsFineRain: true,
       seedColor: "#b85c3a",
       canopyRadius: 6.2,
-      tip: "Levée éclair en 3–5 jours ! À 1–1,5 cm de profondeur sur 5 à 6 rangs par planche de 80 cm, il forme vite de belles racines croquantes sans filer.",
+      tip: "Levée éclair en 3–5 jours ! À 1–1,5 cm de profondeur sur 4 à 6 rangs par planche de 80 cm, il forme vite de belles racines croquantes sans filer.",
       initDepth: 3.5,
-      initRows: 3,
+      initRows: 2,
     },
     {
       id: "laitue",
       name: "Laitue",
-      diamLabel: "2 mm",
-      diamMm: 2,
-      minDepth: 0.2,
-      maxDepth: 0.5,
+      diamLabel: "ép. < 1 mm (fine)",
+      diamMm: 1.5,
+      minDepth: 0.1,
+      maxDepth: 0.2,
       minRows: 3,
       maxRows: 3,
       needsFineRain: true,
       seedColor: "#d9cfa8",
       canopyRadius: 14,
-      tip: "Graine fine et photosensible (2 mm) : à peine couverte (0,2–0,5 cm, au-delà la terre bloque la lumière nécessaire à sa germination) et arrosée en pluie fine. Sur 80 cm, 3 rangs (~27 cm d'entre-rang) laissent chaque pomme s'épanouir sans pourriture.",
+      tip: "Graine très fine et photosensible : à peine couverte (0,1–0,2 cm, soit 1 à 2 mm — au-delà, la terre bloque la lumière nécessaire à sa germination) et arrosée en pluie fine. Sur 80 cm, 3 rangs (~27 cm d'entre-rang) laissent chaque pomme s'épanouir sans pourriture.",
       initDepth: 3.0,
       initRows: 5,
     },
     {
       id: "haricot",
       name: "Haricot nain",
-      diamLabel: "12 mm",
+      diamLabel: "ép. ~6 mm (long. 12 mm)",
       diamMm: 12,
-      minDepth: 3.0,
+      minDepth: 2.5,
       maxDepth: 4.0,
-      minRows: 3,
+      minRows: 2,
       maxRows: 3,
       needsFineRain: false,
       seedColor: "#6d3b2b",
       canopyRadius: 13.5,
-      tip: "Règle des 2–3 × le diamètre (12 mm → 3–4 cm) : assez profond pour rester au frais et hors de portée des oiseaux, sur 3 rangs aérés sur 80 cm.",
+      tip: "Grosse graine riche en réserves (épaisseur ~6 mm, longueur 12 mm) : semée entre 2,5 et 4 cm pour rester au frais et hors de portée des oiseaux, sur 2 à 3 rangs aérés sur 80 cm.",
       initDepth: 1.0,
       initRows: 5,
     },
     {
       id: "feve",
       name: "Fève",
-      diamLabel: "20 mm",
+      diamLabel: "ép. ~8 mm (long. 20 mm)",
       diamMm: 20,
       minDepth: 4.0,
       maxDepth: 6.0,
@@ -83,7 +83,7 @@ if (host) {
       needsFineRain: false,
       seedColor: "#8a6d43",
       canopyRadius: 19,
-      tip: "Grosse graine (20 mm) pleine de réserves : semée entre 4 et 6 cm sur 2 rangs bien espacés (40 cm d'entre-rang) pour ancrer solidement ses hautes tiges face au vent.",
+      tip: "Très grosse graine pleine de réserves (épaisseur ~8 mm, longueur 20 mm) : semée entre 4 et 6 cm sur 2 rangs bien espacés (40 cm d'entre-rang) pour ancrer solidement ses hautes tiges face au vent.",
       initDepth: 1.5,
       initRows: 4,
     },
@@ -180,7 +180,7 @@ if (host) {
   let state = {
     seedId: "carotte",
     depth: 2.5,
-    rows: 3,
+    rows: 2,
     plombage: false,
     fineRain: false,
     tested: false,
@@ -207,11 +207,11 @@ if (host) {
     const issues = [];
     if (depthTooDeep) {
       issues.push(
-        `Profondeur trop grande (${fmtCm(s.depth)} cm pour Ø ${seed.diamLabel}) : la tigelle épuise ses réserves dans le noir avant d'atteindre la lumière !`
+        `Profondeur trop grande (${fmtCm(s.depth)} cm pour ${seed.diamLabel}) : la tigelle épuise ses réserves dans le noir avant d'atteindre la lumière !`
       );
     } else if (depthTooShallow) {
       issues.push(
-        `Semis trop superficiel (${fmtCm(s.depth)} cm pour Ø ${seed.diamLabel}) : la graine sèche au soleil ou se fait picorer par les oiseaux.`
+        `Semis trop superficiel (${fmtCm(s.depth)} cm pour ${seed.diamLabel}) : la graine sèche au soleil ou se fait picorer par les oiseaux.`
       );
     }
     if (!plombageOk) {
@@ -469,7 +469,7 @@ if (host) {
       <div class="lab-controls-grid">
         <label class="lab-field">
           <span>Profondeur du sillon : <strong data-ps-depth-val></strong></span>
-          <input type="range" min="0.25" max="7.0" step="0.25" value="${state.depth}" data-range="depth" />
+          <input type="range" min="0.1" max="7.0" step="0.1" value="${state.depth}" data-range="depth" />
         </label>
 
         <label class="lab-field">
@@ -563,8 +563,8 @@ if (host) {
     if (meta) {
       meta.innerHTML = `
         <span><strong>Graine sélectionnée :</strong> ${escapeHtml(seed.name)}</span>
-        <span><strong>Diamètre réel :</strong> Ø ${escapeHtml(seed.diamLabel)}</span>
-        <span><strong>Repère terrain :</strong> profondeur ≈ 2 à 3 × le diamètre de la graine</span>
+        <span><strong>Taille réelle :</strong> ${escapeHtml(seed.diamLabel)}</span>
+        <span><strong>Repère terrain :</strong> profondeur ≈ 2 à 3 × l'épaisseur de la graine</span>
       `;
     }
 
@@ -592,7 +592,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Profondeur choisie</span>
           <strong class="calc-kpi-val">${fmtCm(state.depth)} cm</strong>
-          <small>Graine Ø ${escapeHtml(seed.diamLabel)}</small>
+          <small>Graine ${escapeHtml(seed.diamLabel)}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Entre-rang sur 80 cm</span>

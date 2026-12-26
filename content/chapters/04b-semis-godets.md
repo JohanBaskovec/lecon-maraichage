@@ -1,4 +1,4 @@
-Pourquoi ne sème-t-on pas les tomates, aubergines, poivrons ou choux d'été directement en pleine terre en mars ? Tout simplement parce qu'en mars, **la terre dehors est encore à 7 °C et risque de geler**, alors qu'une graine de tomate a besoin de **20 à 24 °C** pour germer et de 2 mois de croissance avant d'être assez forte pour affronter le jardin !
+Pourquoi ne sème-t-on pas les tomates, aubergines ou poivrons directement en pleine terre en mars ? Tout simplement parce qu'en mars, **la terre dehors est encore à 7 °C et risque de geler**, alors qu'une graine de tomate a besoin de **20 à 24 °C** pour germer (24–28 °C pour poivrons et aubergines) et de 2 mois de croissance avant d'être assez forte pour affronter le jardin ! Quant aux **choux d'été** — pourtant rustiques et capables de germer dès 7–10 °C —, les démarrer en godets à l'abri protège leurs jeunes pousses des altises et limaces tout en libérant les planches.
 
 Élever ses propres plants en **godets** à l'abri (rebord de fenêtre lumineux, véranda ou petit **châssis froid** — un coffre vitré ou translucide non chauffé qui protège les plants du vent et gagne quelques degrés au soleil) vous offre **4 à 6 semaines d'avance** sur la saison, un choix infini de variétés paysannes goûteuses, et des plants parfaitement acclimatés à votre jardin.
 
@@ -34,7 +34,7 @@ Pourquoi la plante fait-elle cela ? Parce qu'elle combine deux capteurs biologiq
 
 :::retenir La règle d'or anti-filage : Chaud pour germer, Frais & Lumineux dès que ça sort !
 - **Avant la levée** : **20–24 °C** (5–8 jours) pour tomates, courges et basilic ; **24–28 °C** (et **10 à 21 jours** de patience !) pour les poivrons et aubergines. La plupart des graines germent dans le noir, mais **le basilic et la laitue** apprécient une légère lumière en surface (recouvrez-les à peine d'1 à 2 mm ; rappelez-vous aussi que la laitue se bloque en **thermodormance au-dessus de 22–25 °C**).
-- **Dès la minute où la petite boucle verte perce le terreau** : déplacez immédiatement les godets dans l'endroit **le plus lumineux possible** (plein sud, ou dehors la journée sous châssis dès qu'il fait ≥ 12 °C) et **baissez la température à 15–18 °C** !
+- **Dès la minute où la petite boucle verte perce le terreau** : déplacez immédiatement les godets dans l'endroit **le plus lumineux possible** et abaissez la température selon l'espèce : **15–18 °C** pour les **tomates** (et 12–16 °C pour choux et laitues, qui peuvent sortir la journée sous châssis dès ≥ 12 °C), mais maintenez **18–22 °C** (20–24 °C pour le **basilic**) pour les **poivrons, aubergines et basilic**, qui bloquent leur croissance dès 12–15 °C !
 :::
 
 :::attention Châssis froid ou mini-serre au soleil : aérez tous les matins !
@@ -79,7 +79,7 @@ Le jour de la mise en terre arrive enfin ! Un plant bien repiqué reprend en 48 
 | **Tomate** | **Profonde** (retirer les 2 feuilles basses et enterrer la tige sur 10–15 cm, ou couchée) | Sa tige produit de vigoureuses **racines adventives** qui doublent son ancrage et sa résistance au sec |
 | **Chou** | **Jusqu'aux premières vraies feuilles** | Stabilise ce légume lourd contre le vent et stimule l'enracinement du collet |
 | **Laitue, courgette, courge, basilic** | **Collet** (jonction entre racines et tige, ou base de la rosette chez la laitue) **strictement affleurant** (au ras du sol, voire 5 mm au-dessus pour la laitue) | Si le cœur ou le collet est enterré, l'humidité fait **pourrir** le plant en quelques jours |
-| **Poireau** | **Profond (10 à 12 cm)** au plantoir en T, après avoir **habillé** racines et extrémités des feuilles | Permet d'obtenir un long « fût » blanc tendre protégé de la lumière |
+| **Poireau** | **Profond (10 à 12 cm)** au plantoir en T *(raccourcissez seulement les racines trop longues pour qu'elles ne se plient pas ; évitez de couper les feuilles, dont les plaies attirent la mouche mineuse et la teigne)* | Permet d'obtenir un long « fût » blanc tendre protégé de la lumière |
 
 :::terrain Le super-pouvoir de la tomate au repiquage
 Contrairement à la laitue (dont le collet ne doit **jamais** être enterré sous peine de pourrir), la **tomate** sait fabriquer de nouvelles racines (dites **racines adventives**) tout le long de sa tige poilue ! Même si un de vos premiers plants a un peu filé derrière la fenêtre, vous pouvez le sauver au moment de la plantation en couchant sa tige à l'horizontale dans un sillon et en ne laissant dépasser que le bouquet de feuilles du haut !

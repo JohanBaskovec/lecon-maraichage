@@ -167,7 +167,7 @@ if (host) {
         foin:
           "Le foin se dégrade vite et peut apporter des graines de graminées au milieu des tiges de framboisiers difficiles à désherber.",
         feuilles:
-          "Les feuilles mortes aident en complément, mais le BRF de feuillus (5–8 cm en surface) reste le roi incontesté des petits fruits grâce à sa richesse en lignine fongique.",
+          "Les feuilles mortes aident en complément, mais le BRF de feuillus (5–8 cm en surface) reste le roi incontesté des petits fruits grâce à sa richesse en lignine, qui nourrit durablement les champignons saprotrophes du sol.",
       },
     },
     {

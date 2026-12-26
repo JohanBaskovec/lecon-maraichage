@@ -198,7 +198,7 @@ function mountSachetWidget() {
         );
       } else if (depth > p.depthMax) {
         issues.push(
-          `Trop profond (${depth} mm) : la graine risque d'épuiser ses cotylédons avant la lumière ! Visez ${p.depthIdeal}.`
+          `Trop profond (${depth} mm) : la graine risque d'épuiser ses réserves avant d'atteindre la lumière ! Visez ${p.depthIdeal}.`
         );
       }
       if (spacing < p.spaceMin) {

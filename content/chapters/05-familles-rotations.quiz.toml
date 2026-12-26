@@ -26,7 +26,7 @@ options = [
   "Arracher les plants entiers et les sécher au soleil avant de les incorporer dans le compost"
 ]
 correct_index = 0
-explanation = "Même si la récolte des gousses de haricot exporte 70 à 85 % de l'azote fixé, couper les tiges au ras du sol sans arracher les racines est un excellent réflexe en non-travail du sol : les racines aèrent la terre, nourrissent les micro-organismes et laissent un précieux reliquat d'azote."
+explanation = "Même si la récolte des haricots exporte une bonne part de l'azote fixé (35 à 55 % en gousses vertes, jusqu'à 70 à 85 % en grains secs), couper les tiges au ras du sol sans arracher les racines est un excellent réflexe en non-travail du sol : les racines aèrent la terre, nourrissent les micro-organismes et laissent un précieux reliquat d'azote."
 
 [[questions]]
 kind = "boolean"

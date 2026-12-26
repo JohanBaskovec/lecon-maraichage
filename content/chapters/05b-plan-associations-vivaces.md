@@ -33,7 +33,7 @@ On trouve sur Internet des tableaux géants affirmant qu'un légume « aime » o
 - **Tomate contre pomme de terre** : même famille (Solanacées) et même pathogène redoutable — le mildiou (*Phytophthora infestans*) passe de l'une à l'autre en une nuit humide.
 - **Amaryllidacées / Allioïdées (ail, oignon, échalote) collées aux Fabacées (haricots, pois)** : la vraie incompatibilité est pratique plutôt que chimique — leurs **besoins en eau d'été s'opposent** (oignons et ails exigent un sol sec pour mûrir sans pourrir, alors que les haricots verts réclament des arrosages réguliers à la floraison) et les haricots hauts **font de l'ombre** aux bulbes.
 
-{{figure:plan-potager-strates.webp|Planche 1 — Une planche maraîchère pensée par strates et associations : tomates tuteurées et haricots grimpants à l'arrière (nord), carottes et choux au centre, laitues, radis, œillets d'Inde et bourrache en bordure sud.|Illustration aquarelle en coupe d'une planche potagère étagée avec tomates, haricots, carottes, choux, laitues, radis, œillets d'Inde et bourrache}}
+{{figure:plan-potager-strates.webp|Planche 1 — Une planche maraîchère pensée par strates et associations : tomates tuteurées et haricots grimpants à l'arrière (nord), carottes et choux au centre, laitues, radis et œillets d'Inde en bordure sud (et bourrache en bout de planche, où sa hauteur n'ombre pas les légumes bas).|Illustration aquarelle en coupe d'une planche potagère étagée avec tomates, haricots, carottes, choux, laitues, radis, œillets d'Inde et bourrache}}
 
 ## Démarrer sur petite surface : carrés potagers, bacs et balcons
 

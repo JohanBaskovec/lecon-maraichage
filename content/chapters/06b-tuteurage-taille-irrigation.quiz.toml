@@ -21,7 +21,7 @@ image = "ramage-buttage-planche.webp"
 kind = "choice"
 prompt = "Au-delà du rendement, quelle raison sanitaire impose de butter les pommes de terre pendant leur croissance ?"
 options = [
-  "Le buttage garde les tubercules à l'abri de la lumière pour éviter leur verdissement toxique.",
+  "Le buttage garde les tubercules à l'abri de la lumière pour éviter verdissement et toxines.",
   "Le buttage étouffe les larves de doryphores qui hivernent au pied des jeunes pousses au printemps.",
   "Le buttage empêche l'oïdium du feuillage de coloniser les tubercules par temps sec et venteux.",
   "Le buttage bloque l'infiltration d'eau de pluie pour que les tubercules restent secs jusqu'à la récolte."
@@ -60,4 +60,4 @@ steps = [
   "Pincer les jeunes gourmands de 3 à 5 cm à l'aisselle des feuilles par matinée sèche",
   "Supprimer les feuilles basses proches du paillis en juillet puis étêter en fin d'été en climat frais"
 ]
-explanation = "Planter d'abord le tuteur évite de transpercer les racines. Viennent ensuite l'attache lâche en « 8 », le pincement régulier des jeunes gourmands par temps sec, puis l'épamprage du bas et l'étêtage de fin de saison."
+explanation = "Planter d'abord le tuteur évite de transpercer les racines. Viennent ensuite l'attache lâche en « 8 », le pincement régulier des jeunes gourmands par temps sec, puis l'effeuillage du bas et l'étêtage de fin de saison."

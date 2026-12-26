@@ -86,7 +86,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-profondeur-semis-echelle.webp",
         title: "Profondeur de semis à l'échelle selon la taille de la graine",
         caption: "Schéma 4.1 — Plus la graine est petite, plus elle doit rester proche de la lumière ; plus elle est grosse, plus elle profite de l'humidité stable en profondeur.",
-        alt: "Coupe de sol aquarelle graduée de 0 à 50 mm présentant la règle des 2 à 3 fois l'épaisseur de la graine : laitue à 2–3 mm, carotte à 5 mm, radis à 10 mm, haricot à 30 mm et courge à 40 mm.",
+        alt: "Coupe de sol aquarelle graduée de 0 à 50 mm présentant la règle des 2 à 3 fois l'épaisseur de la graine : laitue à 1–2 mm, carotte à 5 mm, radis à 10 mm, haricot à 25–30 mm et courge à 25–30 mm.",
     },
     DiagramPlate {
         id: "etapes-godet-endurcissage",

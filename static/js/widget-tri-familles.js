@@ -59,7 +59,7 @@ if (host) {
       id: "betterave",
       name: "Betterave",
       emoji: "🟣",
-      teaser: "Racine ronde et sucrée aux nervures pourpres.",
+      teaser: "Organe souterrain rond et sucré (racine/hypocotyle) au feuillage à nervures pourpres.",
       family: "amaranthacees",
       rotationClue:
         "Même famille que l'épinard et la blette (ex-Chénopodiacées) : culture sobre idéale en 2e ou 3e année après un légume très gourmand.",
@@ -89,7 +89,7 @@ if (host) {
       teaser: "Fruit violet brillant, très frileux, fleur étoilée mauve.",
       family: "solanacees",
       rotationClue:
-        "Cousine de la tomate, du poivron et de la pomme de terre : attendez 3 à 4 ans avant de remettre une Solanacée au même endroit (verticilliose, mildiou).",
+        "Cousine de la tomate, du poivron et de la pomme de terre : attendez 3 à 4 ans avant de remettre une Solanacée au même endroit (verticilliose, alternariose, nématodes).",
     },
     {
       id: "navet",
@@ -125,7 +125,7 @@ if (host) {
       teaser: "Touffe de bulbes cuivrés récoltés au cœur de l'été.",
       family: "alliacees",
       rotationClue:
-        "Même famille que l'ail, l'oignon et le poireau : aime les sols sobres sans compost frais (qui favorise la pourriture blanche) — idéale en fin de rotation.",
+        "Même famille que l'ail, l'oignon et le poireau : aime les sols sobres sans fumier ni compost frais (qui favorisent les pourritures du collet et la mouche de l'oignon) — idéale en Année 2 après une culture gourmande.",
     },
   ];
 
