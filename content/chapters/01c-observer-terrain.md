@@ -50,6 +50,8 @@ Voici un phénomène physique que presque tous les débutants ignorent : **l'air
 - **Le meilleur emplacement sur un terrain en pente** : toujours **à mi-pente orientée sud ou sud-est**, jamais au fond d'une cuvette où stagne l'air glacial.
 - **Attention aux obstacles en bas de pente** : une haie très dense ou un mur plein situé *sous* votre potager peut retenir l'air froid comme un barrage et transformer votre jardin en congélateur !
 
+{{schema:poche-gel-pente-physique}}
+
 ## Le vent : pourquoi une haie vive bat toujours un mur plein
 
 Un vent régulier n'abîme pas seulement les tiges : il **assèche le sol et les feuilles** en permanence (en chassant la fine couche d'air humide qui protège les stomates, ce qui force la plante à transpirer beaucoup plus ou à fermer ses stomates et arrêter sa photosynthèse !).

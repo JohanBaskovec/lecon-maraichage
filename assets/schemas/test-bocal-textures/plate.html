@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art-jar {
+  position: absolute;
+  left: 416px;
+  top: 108px;
+  width: 520px;
+  height: 390px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art-jar" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <!-- Titre -->
+    <text x="672" y="50" text-anchor="middle" class="serif" font-size="30" font-weight="600" letter-spacing="1" fill="#2A2018">LE TEST DU BOCAL : LIRE LA TEXTURE DE SON SOL</text>
+    <text x="672" y="75" text-anchor="middle" class="serif" font-style="italic" font-size="16.5" fill="#635344">Sédimentation par taille de grains (loi de Stokes) : 1/3 de terre émiettée + eau claire + ½ c. à c. de dispersant non moussant</text>
+    <line x1="340" y1="88" x2="646" y2="88" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 88 Q 672 80 688 88 Q 672 96 656 88 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="88" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="88" x2="1004" y2="88" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- Protocole express (colonne gauche haut) -->
+    <g transform="translate(58, 126)">
+      <rect x="0" y="0" width="330" height="126" rx="10" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.3"/>
+      <text x="16" y="25" class="serif" font-size="16" font-weight="700" fill="#3B2E22">Protocole en 5 minutes</text>
+      <text x="16" y="48" class="sans" font-size="13" fill="#4E4033">1. Prélever sous les 3 premiers cm (0 caillou)</text>
+      <text x="16" y="68" class="sans" font-size="13" fill="#4E4033">2. Remplir 1/3 terre + eau à 3 cm du bord</text>
+      <text x="16" y="88" class="sans" font-size="13" fill="#4E4033">3. Ajouter ½ c. à c. poudre lave-vaisselle</text>
+      <text x="16" y="108" class="sans" font-size="13" fill="#4E4033">4. Secouer <tspan font-weight="700">2 min</tspan>, puis poser à plat sans bouger</text>
+    </g>
+
+    <!-- Traits de rappel GAUCHE (chronologie des marques au feutre sur le bocal) -->
+    <g>
+      <!-- Matière organique flottante (y~258) -->
+      <polyline points="424,284 480,284 604,258" fill="none" stroke="#3D6B44" stroke-width="1.4"/>
+      <circle cx="604" cy="258" r="3.4" fill="#3D6B44"/>
+      <text x="415" y="280" text-anchor="end" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">Débris organiques flottants</text>
+      <text x="415" y="298" text-anchor="end" class="sans" font-size="12.5" fill="#4B604E">Moins denses que l'eau (débris végétaux, racines fines)</text>
+
+      <!-- Argile (24-48h, y~324) -->
+      <polyline points="424,338 602,324" fill="none" stroke="#7A5012" stroke-width="1.5"/>
+      <circle cx="602" cy="324" r="3.4" fill="#7A5012"/>
+      <text x="415" y="335" text-anchor="end" class="serif" font-size="15.5" font-weight="700" fill="#7A5012">Marque 3 · 24 à 48 h : Argile</text>
+      <text x="415" y="353" text-anchor="end" class="sans" font-size="12.5" fill="#5C4420">Grains &lt; 0,002 mm (eau parfois trouble)</text>
+
+      <!-- Limon (2-6h, y~368) -->
+      <polyline points="424,394 602,368" fill="none" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="602" cy="368" r="3.4" fill="#5A4B3C"/>
+      <text x="415" y="391" text-anchor="end" class="serif" font-size="15.5" font-weight="700" fill="#3B2E22">Marque 2 · 2 à 6 h : Limon</text>
+      <text x="415" y="409" text-anchor="end" class="sans" font-size="12.5" fill="#5E5042">Grains 0,002 à 0,05 mm (soyeux)</text>
+
+      <!-- Sable (1 min, y~430) -->
+      <polyline points="424,450 602,430" fill="none" stroke="#9A5B1F" stroke-width="1.5"/>
+      <circle cx="602" cy="430" r="3.4" fill="#9A5B1F"/>
+      <text x="415" y="447" text-anchor="end" class="serif" font-size="15.5" font-weight="700" fill="#8C4F16">Marque 1 · 1 min : Sable</text>
+      <text x="415" y="465" text-anchor="end" class="sans" font-size="12.5" fill="#6D4B28">Grains 0,05 à 2 mm (tombent aussitôt)</text>
+    </g>
+
+    <!-- Traits de rappel DROITE (propriétés agronomiques de chaque strate) -->
+    <g>
+      <!-- Note méthodologique en haut droite -->
+      <rect x="898" y="126" width="388" height="72" rx="9" fill="#EDF3EC" stroke="#7EA482" stroke-width="1.3"/>
+      <text x="914" y="150" class="sans" font-size="13.5" font-weight="700" fill="#284A2E">✓ Sol idéal (« terre franche ») :</text>
+      <text x="914" y="170" class="sans" font-size="12.8" fill="#37573B">Équilibre sable + limon + argile enrichi en humus (~5 %).</text>
+      <text x="914" y="187" class="sans" font-size="12" fill="#4B6650">Note : le volume d'argile gonflée surestime légèrement la masse réelle.</text>
+
+      <!-- Argile comportement -->
+      <polyline points="752,324 892,262" fill="none" stroke="#7A5012" stroke-width="1.4"/>
+      <circle cx="752" cy="324" r="3.4" fill="#7A5012"/>
+      <rect x="898" y="220" width="388" height="76" rx="8" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.2"/>
+      <text x="912" y="242" class="serif" font-size="15" font-weight="700" fill="#7A5012">ARGILE : le garde-manger (eau + ions)</text>
+      <text x="912" y="262" class="sans" font-size="12.5" fill="#5C4420">+ Retient eau et cations (Ca²⁺, K⁺, Mg²⁺, NH₄⁺)</text>
+      <text x="912" y="280" class="sans" font-size="12.5" fill="#8A2D1D">− Collant humide, béton sec · lourd à réchauffer</text>
+
+      <!-- Limon comportement -->
+      <polyline points="752,370 892,354" fill="none" stroke="#5A4B3C" stroke-width="1.4"/>
+      <circle cx="752" cy="370" r="3.4" fill="#5A4B3C"/>
+      <rect x="898" y="314" width="388" height="76" rx="8" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.2"/>
+      <text x="912" y="336" class="serif" font-size="15" font-weight="700" fill="#3B2E22">LIMON : finesse &amp; fertilité</text>
+      <text x="912" y="356" class="sans" font-size="12.5" fill="#4E4033">+ Doux comme de la farine, très agréable à travailler</text>
+      <text x="912" y="374" class="sans" font-size="12.5" fill="#8A2D1D">− Croûte de battance sous pluie si laissé nu</text>
+
+      <!-- Sable comportement -->
+      <polyline points="752,432 892,446" fill="none" stroke="#9A5B1F" stroke-width="1.4"/>
+      <circle cx="752" cy="432" r="3.4" fill="#9A5B1F"/>
+      <rect x="898" y="408" width="388" height="76" rx="8" fill="#F8EFE6" stroke="#C59C72" stroke-width="1.2"/>
+      <text x="912" y="430" class="serif" font-size="15" font-weight="700" fill="#8C4F16">SABLE : drainage &amp; précocité</text>
+      <text x="912" y="450" class="sans" font-size="12.5" fill="#5C4420">+ Se réchauffe vite au printemps, ne colle jamais</text>
+      <text x="912" y="468" class="sans" font-size="12.5" fill="#8A2D1D">− Filtre trop vite : sèche vite &amp; lessive les nutriments</text>
+    </g>
+
+    <!-- Bandeau bas : Plans d'action terrain selon le résultat -->
+    <line x1="58" y1="530" x2="1286" y2="530" stroke="#D5C8B4" stroke-width="1.2"/>
+    <text x="672" y="558" text-anchor="middle" class="serif" font-size="17.5" font-weight="700" fill="#3B2E22">ADAPTER SES GESTES DÈS LA 1ʳᵉ SAISON SELON LE RÉSULTAT</text>
+
+    <g transform="translate(58, 574)">
+      <rect x="0" y="0" width="392" height="148" rx="10" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.3"/>
+      <text x="16" y="26" class="serif" font-size="16" font-weight="700" fill="#7A5012">Si votre sol est très ARGILEUX</text>
+      <text x="16" y="50" class="sans" font-size="13" fill="#4E4033">• Grelinette en automne avant les gelées</text>
+      <text x="16" y="72" class="sans" font-size="13" fill="#4E4033">• Planches surélevées (+10 à 15 cm) pour drainer</text>
+      <text x="16" y="94" class="sans" font-size="13" fill="#4E4033">• <tspan font-weight="700" fill="#8A2D1D">Jamais un pied ni un outil</tspan> sur sol mouillé</text>
+      <text x="16" y="116" class="sans" font-size="13" fill="#4E4033">• Couvrir semis fins de <tspan font-weight="700">compost tamisé</tspan></text>
+      <text x="16" y="136" class="sans" font-size="12.5" fill="#6E5835">(évite la croûte dure sur carottes &amp; laitues)</text>
+    </g>
+
+    <g transform="translate(476, 574)">
+      <rect x="0" y="0" width="392" height="148" rx="10" fill="#EDF3EC" stroke="#85A788" stroke-width="1.3"/>
+      <text x="16" y="26" class="serif" font-size="16" font-weight="700" fill="#284A2E">Si votre sol est LIMONEUX / FRANC</text>
+      <text x="16" y="50" class="sans" font-size="13" fill="#2E4A32">• <tspan font-weight="700">Couverture permanente</tspan> (paillis ou engrais vert)</text>
+      <text x="16" y="72" class="sans" font-size="13" fill="#2E4A32">  pour empêcher la battance sous la pluie</text>
+      <text x="16" y="94" class="sans" font-size="13" fill="#2E4A32">• Entretien sobre au compost mûr en surface</text>
+      <text x="16" y="116" class="sans" font-size="13" fill="#2E4A32">• Zéro labour : préserver galeries de vers</text>
+      <text x="16" y="136" class="sans" font-size="12.5" fill="#4B6650">(composition idéale : 45 % minéral · 25 % air · 25 % eau · 5 % MO)</text>
+    </g>
+
+    <g transform="translate(894, 574)">
+      <rect x="0" y="0" width="392" height="148" rx="10" fill="#F8EFE6" stroke="#C59C72" stroke-width="1.3"/>
+      <text x="16" y="26" class="serif" font-size="16" font-weight="700" fill="#8C4F16">Si votre sol est très SABLEUX</text>
+      <text x="16" y="50" class="sans" font-size="13" fill="#4E4033">• <tspan font-weight="700">Fractionner le compost</tspan> en 2–3 petits apports</text>
+      <text x="16" y="72" class="sans" font-size="13" fill="#4E4033">  (la matière organique s'y minéralise vite)</text>
+      <text x="16" y="94" class="sans" font-size="13" fill="#4E4033">• <tspan font-weight="700">Paillage épais permanent</tspan> (priorité n° 1)</text>
+      <text x="16" y="116" class="sans" font-size="13" fill="#4E4033">• Arrosages plus fréquents par doses modérées</text>
+      <text x="16" y="136" class="sans" font-size="12.5" fill="#6D4B28">(limite la percolation et le lessivage sous les racines)</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

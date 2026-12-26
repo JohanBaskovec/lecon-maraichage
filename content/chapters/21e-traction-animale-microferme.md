@@ -22,6 +22,8 @@ Oubliez l'image archaïque du lourd labour à la charrue ! En maraîchage bio mo
 | **Tempérament & dressage** | Intelligent, réfléchi, refuse de céder à la panique mais exige calme et patience | Puissant, franc et régulier au pas, mais **dressage maraîcher indispensable** (1 à 2 ans d'apprentissage du meneur !) |
 | **Budget entretien annuel** | 800 à 1 600 €/an (parage, foin, vétérinaire, vermifuges raisonnés) | 1 800 à 3 500 €/an (maréchal/parage 6–8 sem., dentiste, foin, harnais, assurance) |
 
+{{schema:traction-animale-gabarits}}
+
 ### Les outils modernes : porte-outils et harnais sur mesure
 
 - **Le porte-outils maraîcher sur roues (type Kassine, Neo-Bucher)** : châssis léger où l'on clipse en 30 secondes des dents de binage, disques butteurs, lames sarcleuses ou socs arracheurs, guidé avec une précision centimétrique derrière l'animal.

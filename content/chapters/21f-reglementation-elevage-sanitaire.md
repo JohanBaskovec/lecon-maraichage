@@ -37,6 +37,8 @@ C'est ici que se concentrent les plus grosses erreurs : **ce qui est toléré po
 - **Autoconsommation** : libre (avec déclaration NAPI annuelle). **⚠️ Rappel ANSES / OMS** : ne donnez **jamais** de miel à un **nourrisson de moins d'un an** (risque de **botulisme infantile** !).
 - **Vente (même quelques pots)** : demande un **numéro SIRET** (immatriculation agricole / micro-BA), un local d'extraction propre (miellerie conforme hygiène), un **étiquetage légal complet** (dénomination « Miel », poids net, DDM, numéro de lot, nom et adresse du producteur, pays d'origine « France ») et un cahier de miellerie.
 
+{{schema:reglementation-elevage-arbre}}
+
 ## 3. Fumiers, voisinage, PLU et bien-être animal
 
 - **Fumiers & cours d'eau (RSD — Règlement Sanitaire Départemental)** : ne stockez jamais un tas de fumier frais sur un terrain en pente vers un ruisseau ou un puits ! Les règles départementales imposent généralement une **distance minimale de 35 m des cours d'eau, sources et puits** (et des distances aux habitations voisines, souvent 15 à 50 m selon la taille de l'élevage) ainsi qu'un stockage sur aire étanche ou bâché en cas de pluie prolongée pour éviter le lessivage des nitrates.

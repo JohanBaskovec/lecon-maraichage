@@ -77,6 +77,8 @@ Voici un aide-mémoire prêt à l'emploi pour organiser vos premiers semis direc
 | **Haricot nain** | 2,5 à 3 cm | 5 à 8 cm (ou **poquet** — petit trou regroupant 4–5 graines — tous les 35 cm) | **2 rangs** (espacés de 40 cm) | 8 à 10 jours |
 | **Courgette / Courge** | 2 à 3 cm | 80 à 100 cm | **1 rang central** | 6 à 10 jours |
 
+{{schema:espacements-planche-80cm}}
+
 *Besoin d'un mémo visuel des 3 façons de semer (en sillon, en poquet, à la volée), du plombage et de l'éclaircissage ? Retrouvez la planche complète sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes).*
 
 {{widget:atelier-profondeur-semis|Calibreur tactile de semis : profondeur, plombage & rangs sur 80 cm}}

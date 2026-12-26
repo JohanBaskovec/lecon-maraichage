@@ -52,6 +52,8 @@ Vous n'avez besoin d'aucun laboratoire pour connaître la texture de votre terre
    - Au bout de **2 à 6 heures**, l'essentiel du **limon** (gros puis fins limons) s'est déposé au-dessus du sable. Seconde marque.
    - Au bout de **24 à 48 heures**, l'essentiel de l'**argile** s'est déposé en haut (les plus fines particules d'argile colloïdale peuvent toutefois garder l'eau légèrement trouble plusieurs jours). Troisième marque *(remarque : le bocal compare des **volumes** de couches sédimentées — l'argile gonflant dans l'eau, ce test simple surestime légèrement la part d'argile par rapport à une analyse granulométrique en masse au laboratoire, mais reste un excellent repère de terrain)*.
 
+{{schema:test-bocal-textures}}
+
 Essayez l'atelier interactif ci-dessous pour apprendre à interpréter n'importe quel résultat de bocal et savoir quoi faire sur votre terrain :
 
 {{widget:test-bocal|Simulateur interactif du test du bocal}}

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art {
+  position: absolute;
+  left: 62px;
+  top: 152px;
+  width: 1220px;
+  height: 455px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-d" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4A3C2F"/>
+      </marker>
+    </defs>
+
+    <!-- Titre -->
+    <text x="672" y="50" text-anchor="middle" class="serif" font-size="30" font-weight="600" letter-spacing="1" fill="#2A2018">PLANS DE SEMIS SUR UNE PLANCHE DE 80 cm</text>
+    <text x="672" y="75" text-anchor="middle" class="serif" font-style="italic" font-size="16.5" fill="#635344">De 1 à 4 rangs longitudinaux à l'échelle : espacements entre rangs, sur le rang et profondeur de semis</text>
+    <line x1="340" y1="88" x2="646" y2="88" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 88 Q 672 80 688 88 Q 672 96 656 88 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="88" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="88" x2="1004" y2="88" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- 4 colonnes correspondant aux 4 planches (centres ~ 292, 545, 798, 1052 — ajusté à la largeur 1220 contenue dans 455px = ~809px de large -> left ~ 268..1076) -->
+    <!-- Wait: base.webp is 16:9; contained in height 455px, rendered width = 455 * 16/9 = 809px, centered at x=672 -> x_art = 267..1076! -->
+    <!-- Let's place 4 crisp dimension headers directly above each of the 4 strips -->
+
+    <!-- Cote 80 cm au-dessus de chaque planche -->
+    <!-- Strip 1 (center ~ 396) -->
+    <g>
+      <text x="396" y="122" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#284A2E">1 RANG CENTRAL</text>
+      <line x1="322" y1="142" x2="470" y2="142" stroke="#4A3C2F" stroke-width="1.5" marker-start="url(#arr-d)" marker-end="url(#arr-d)"/>
+      <rect x="372" y="131" width="48" height="20" rx="4" fill="#FAF7F0"/>
+      <text x="396" y="145" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#4A3C2F">80 cm</text>
+    </g>
+
+    <!-- Strip 2 (center ~ 580) -->
+    <g>
+      <text x="580" y="122" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#284A2E">2 RANGS (40 cm)</text>
+      <line x1="506" y1="142" x2="654" y2="142" stroke="#4A3C2F" stroke-width="1.5" marker-start="url(#arr-d)" marker-end="url(#arr-d)"/>
+      <rect x="556" y="131" width="48" height="20" rx="4" fill="#FAF7F0"/>
+      <text x="580" y="145" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#4A3C2F">80 cm</text>
+    </g>
+
+    <!-- Strip 3 (center ~ 764) -->
+    <g>
+      <text x="764" y="122" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#284A2E">3 RANGS (25 cm)</text>
+      <line x1="690" y1="142" x2="838" y2="142" stroke="#4A3C2F" stroke-width="1.5" marker-start="url(#arr-d)" marker-end="url(#arr-d)"/>
+      <rect x="740" y="131" width="48" height="20" rx="4" fill="#FAF7F0"/>
+      <text x="764" y="145" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#4A3C2F">80 cm</text>
+    </g>
+
+    <!-- Strip 4 (center ~ 948) -->
+    <g>
+      <text x="948" y="122" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#284A2E">4 RANGS (18–20 cm)</text>
+      <line x1="874" y1="142" x2="1022" y2="142" stroke="#4A3C2F" stroke-width="1.5" marker-start="url(#arr-d)" marker-end="url(#arr-d)"/>
+      <rect x="924" y="131" width="48" height="20" rx="4" fill="#FAF7F0"/>
+      <text x="948" y="145" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#4A3C2F">80 cm</text>
+    </g>
+
+    <!-- Encadré latéral GAUCHE : Passe-pieds & ergonomie -->
+    <g transform="translate(46, 224)">
+      <rect x="0" y="0" width="218" height="260" rx="10" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.3"/>
+      <text x="109" y="28" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#3B2E22">Pourquoi 80 cm ?</text>
+      <line x1="16" y1="39" x2="202" y2="39" stroke="#DDD0BC" stroke-width="1"/>
+      <text x="16" y="64" class="sans" font-size="13" fill="#4E4033">• On atteint le centre</text>
+      <text x="16" y="82" class="sans" font-size="13" fill="#4E4033">  depuis chaque passe-pieds</text>
+      <text x="16" y="100" class="sans" font-size="13" font-weight="700" fill="#284A2E">  sans JAMAIS marcher</text>
+      <text x="16" y="118" class="sans" font-size="13" font-weight="700" fill="#284A2E">  sur la terre cultivée !</text>
+      <text x="16" y="148" class="sans" font-size="13" fill="#4E4033">• Passe-pieds : <tspan font-weight="700">35–40 cm</tspan></text>
+      <text x="16" y="168" class="sans" font-size="13" fill="#4E4033">• Standard compatible</text>
+      <text x="16" y="186" class="sans" font-size="13" fill="#4E4033">  voiles P17 &amp; filets</text>
+      <text x="16" y="204" class="sans" font-size="13" fill="#4E4033">  (largeur 2 m sur arceaux)</text>
+      <text x="16" y="234" class="sans" font-size="12.5" font-weight="700" fill="#8C4F16">✓ Toujours tendre un cordeau</text>
+      <text x="16" y="250" class="sans" font-size="12" fill="#6D4B28">pour sarcler vite entre les rangs</text>
+    </g>
+
+    <!-- Encadré latéral DROIT : Éclaircissage & astuce carotte -->
+    <g transform="translate(1080, 224)">
+      <rect x="0" y="0" width="218" height="260" rx="10" fill="#EDF3EC" stroke="#85A788" stroke-width="1.3"/>
+      <text x="109" y="28" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#284A2E">Réussir les rangs fins</text>
+      <line x1="16" y1="39" x2="202" y2="39" stroke="#C5D8C7" stroke-width="1"/>
+      <text x="16" y="64" class="sans" font-size="13" font-weight="700" fill="#284A2E">• Toile de jute humide :</text>
+      <text x="16" y="82" class="sans" font-size="12.5" fill="#37573B">  sur semis de carottes,</text>
+      <text x="16" y="99" class="sans" font-size="12.5" fill="#37573B">  vérifier dès J+6 et retirer</text>
+      <text x="16" y="116" class="sans" font-size="12.5" fill="#37573B">  dès les 1ᵉʳˢ germes blancs</text>
+      <text x="16" y="146" class="sans" font-size="13" font-weight="700" fill="#284A2E">• Éclaircissage (2–4 feuilles) :</text>
+      <text x="16" y="164" class="sans" font-size="12.5" fill="#37573B">  aux ciseaux au ras du sol</text>
+      <text x="16" y="194" class="sans" font-size="12.8" font-weight="700" fill="#8A2D1D">⚠ Mouche de la carotte :</text>
+      <text x="16" y="212" class="sans" font-size="12.2" fill="#6A332A">  éclaircir le matin frais,</text>
+      <text x="16" y="229" class="sans" font-size="12.2" fill="#6A332A">  évacuer les fanes + arroser</text>
+      <text x="16" y="246" class="sans" font-size="12.2" fill="#6A332A">  + filet maille 0,8 mm</text>
+    </g>
+
+    <!-- 4 fiches chiffrées en bas alignées sous chaque planche -->
+    <g transform="translate(274, 596)">
+      <rect x="0" y="0" width="186" height="130" rx="9" fill="#F8F3E9" stroke="#C5B297" stroke-width="1.3"/>
+      <text x="93" y="22" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#3B2E22">Courgette / Courge</text>
+      <text x="12" y="45" class="sans" font-size="12.5" fill="#4E4033">• Sur le rang : <tspan font-weight="700">80–100 cm</tspan></text>
+      <text x="12" y="65" class="sans" font-size="12.5" fill="#4E4033">• Profondeur : <tspan font-weight="700">2–3 cm</tspan></text>
+      <text x="12" y="85" class="sans" font-size="12.5" fill="#4E4033">• Levée : 6–10 jours</text>
+      <text x="12" y="112" class="sans" font-size="11.3" fill="#6E5835">Aussi en 1 rang : tomate (50–70 cm)</text>
+    </g>
+
+    <g transform="translate(476, 596)">
+      <rect x="0" y="0" width="186" height="130" rx="9" fill="#F8F3E9" stroke="#C5B297" stroke-width="1.3"/>
+      <text x="93" y="22" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#3B2E22">Haricot nain / Pois</text>
+      <text x="12" y="45" class="sans" font-size="12.5" fill="#4E4033">• Sur le rang : <tspan font-weight="700">5–8 cm</tspan></text>
+      <text x="12" y="63" class="sans" font-size="11.8" fill="#665747">  (ou poquet 4–5 gr. / 35 cm)</text>
+      <text x="12" y="83" class="sans" font-size="12.5" fill="#4E4033">• Prof. : <tspan font-weight="700">2,5–3 cm</tspan></text>
+      <text x="12" y="103" class="sans" font-size="12.5" fill="#4E4033">• Pois : 3–5 cm · 8–12 j</text>
+      <text x="12" y="121" class="sans" font-size="11.8" fill="#6E5835">2 rangs espacés de 40 cm</text>
+    </g>
+
+    <g transform="translate(678, 596)">
+      <rect x="0" y="0" width="186" height="130" rx="9" fill="#EFF5EF" stroke="#85A788" stroke-width="1.3"/>
+      <text x="93" y="22" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#284A2E">Laitue / Betterave</text>
+      <text x="12" y="45" class="sans" font-size="12.5" fill="#2E4A32">• Laitue : <tspan font-weight="700">25–30 cm</tspan></text>
+      <text x="12" y="63" class="sans" font-size="11.8" fill="#4B6650">  en quinconce · prof. 1–2 mm</text>
+      <text x="12" y="83" class="sans" font-size="12.5" fill="#2E4A32">• Betterave : <tspan font-weight="700">10–15 cm</tspan></text>
+      <text x="12" y="101" class="sans" font-size="11.8" fill="#4B6650">  prof. 1,5–2 cm · 7–12 j</text>
+      <text x="12" y="121" class="sans" font-size="11.8" fill="#3B5B40">3 rangs espacés de 25 cm</text>
+    </g>
+
+    <g transform="translate(880, 596)">
+      <rect x="0" y="0" width="186" height="130" rx="9" fill="#EFF5EF" stroke="#85A788" stroke-width="1.3"/>
+      <text x="93" y="22" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#284A2E">Carotte / Radis / Épin.</text>
+      <text x="12" y="45" class="sans" font-size="11.8" fill="#2E4A32">• Carotte : <tspan font-weight="700">3–4 cm</tspan> (prof. 0,5 cm)</text>
+      <text x="12" y="65" class="sans" font-size="12.5" fill="#2E4A32">• Radis : <tspan font-weight="700">2–3 cm</tspan> (4–5 rangs</text>
+      <text x="12" y="82" class="sans" font-size="11.8" fill="#4B6650">  à 15 cm · prof. 1 cm · 3–5 j)</text>
+      <text x="12" y="102" class="sans" font-size="12.5" fill="#2E4A32">• Épinard/Mâche : <tspan font-weight="700">5–8 cm</tspan></text>
+      <text x="12" y="121" class="sans" font-size="11.8" fill="#3B5B40">4 rangs espacés de 18–20 cm</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

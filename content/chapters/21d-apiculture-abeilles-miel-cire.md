@@ -29,6 +29,8 @@ Une apiculture paysanne douce (sans nourrissement intensif au sucre ni surexploi
   - ***Varroa destructor*** : acarien parasite présent dans **la quasi-totalité des ruches en France** *(à de rares exceptions insulaires près, comme l'île d'Ouessant)*. Sans suivi (comptage sur lange graissé) ni traitement vétérinaire disposant d'une AMM et autorisé en bio (**gels en barquette ou plaquettes au thymol**, ou **lanières d'acide formique** fin d'été + dégouttement ou sublimation d'**acide oxalique** à AMM hors couvain en hiver), une colonie meurt quasi systématiquement en 1 à 2 ans.
   - **Frelon asiatique (*Vespa velutina*)** : stresse les colonies en vol stationnaire devant l'entrée d'août à novembre. Installez des **muselières / grilles sélectives** devant la planche d'envol ; évitez les pièges « bouteilles sucrées » non sélectifs qui massacrent des milliers de papillons, syrphes et frelons européens utiles.
 
+{{schema:ruche-dadant-implantation}}
+
 :::retenir Bénéfices vs inconvénients de l'apiculture familiale
 - **Bénéfices** : pollinisation renforcée du verger et des courges, miel local ultra-traçable, cire d'abeille pour outils et greffes, école extraordinaire d'observation du vivant, peu de surface au sol requise.
 - **Inconvénients & risques** : **formation préalable indispensable** (1 an en rucher-école ou avec un parrain), investissement de départ de **450 à 900 €** pour 2 ruches + combinaison + enfumoir + matériel d'extraction, risque de piqûres / allergie sévère (venin), **déclaration annuelle NAPI obligatoire dès la 1ʳᵉ ruche**, suivi sanitaire strict (Varroa) et risque de concurrence avec les abeilles sauvages en zone saturée.

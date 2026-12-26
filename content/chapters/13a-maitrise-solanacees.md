@@ -25,6 +25,8 @@ Au [chapitre 6.2](/cours/tuteurage-taille-irrigation), nous avons vu la différe
 - **Conduite sur 2 tiges (en Y)** : on conserve uniquement le gourmand très vigoureux situé **juste sous le premier bouquet floral** et on le palisse sur une seconde ficelle en V. **Avantages :** rendement total par pied augmenté de **+30 à +40 %**, feuillage légèrement plus protecteur contre les coups de soleil en climat chaud, et **environ 30 % de plants en moins à acheter/greffer** à l'espacement de 65–70 cm (jusqu'à 40–50 % en passant à 80–90 cm sur porte-greffe très vigoureux).
 - **Taille minimale sur tomates cerises** : les tomates cerises (*Miel du Mexique*, *Sungold*, *Black Cherry*) supportent très bien 3 à 4 tiges montées en cage grillagée si elles disposent d'un mètre carré aéré et ensoleillé.
 
+{{schema:conduite-tomate-architectures}}
+
 :::retenir L'étêtage de fin d'été : un geste méconnu qui fait gagner des kilos de fruits mûrs
 En climat tempéré ou continental, toute fleur de tomate ouverte après le **15–20 août** n'aura plus assez de degrés-jours pour mûrir avant les gelées d'octobre. **Pincez la tête de la tige principale deux feuilles au-dessus du dernier bouquet déjà noué** fin août : toute la sève élaborée se concentre sur le grossissement et la teneur en sucre des derniers fruits !
 :::

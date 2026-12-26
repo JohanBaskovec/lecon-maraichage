@@ -34,6 +34,8 @@ Contrairement aux poules, le **canard coureur indien** (*Anas platyrhynchos*) po
   - *Oies* : excellentes tondeuses herbivores (80 % herbe !), gardiennes bruyantes, mais déjections abondantes et agressivité possible au printemps.
   - *Cailles* : toutes petites, silencieuses **uniquement si l'on ne garde que des femelles** *(les mâles chantent fort jour et nuit !)*, adaptées aux petits jardins en volière couverte, 250–300 petits œufs/an, mais très sensibles aux courants d'air et durée de vie courte (2–3 ans).
 
+{{schema:basse-cour-synergies}}
+
 :::attention Bilan honnête : bénéfices vs inconvénients de la basse-cour
 | Espèce | Bénéfices majeurs | Inconvénients & contraintes réelles |
 | --- | --- | --- |

@@ -84,6 +84,8 @@ La bouillie bordelaise agit **uniquement en préventif** (le cuivre forme un fil
 Toute pulvérisation foliaire (savon noir, bicarbonate, décoction) doit être faite **tôt le matin ou en fin de soirée**, sur une plante bien hydratée et à l'abri du soleil direct, sous peine de provoquer des brûlures foliaires plus graves que la maladie elle-même.
 :::
 
+{{schema:cle-maladies-foliaires}}
+
 ## Atelier pratique : diagnostiquez la plante sans vous tromper
 
 Six cas réels de terrain — saurez-vous distinguer une vraie maladie fongique, un oomycète et un simple trouble physiologique ?
