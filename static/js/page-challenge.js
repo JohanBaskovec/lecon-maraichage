@@ -89,7 +89,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
         "Les jours rallongent. Vous voulez avancer vos premiers plants (laitues, tomates ou fèves) et préparer vos outils.",
       choices: [
         {
-          label: "Affûter sarcloir et sécateur à 25–30°, installer une cuve opaque sur le cabanon et préparer un châssis lumineux pour les mottes",
+          label: "Affûter le sarcloir à 25–30° et le sécateur à 20–25° (biseau extérieur seul), installer une cuve opaque sur le cabanon et préparer un châssis lumineux pour les mottes",
           effects: { soil: 3, water: 12, bio: 2, harvest: 2.5 },
           lesson:
             "Anticiper la récupération d'eau de pluie avant le printemps et affûter ses outils fait gagner des heures et sécurise tout l'été (Ch. 2.2 & 10.3).",

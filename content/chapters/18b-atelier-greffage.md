@@ -22,7 +22,7 @@ C'est **le secret n° 1 de 95 % des réussites** : au moment de la greffe (stade
 C'est la méthode professionnelle la plus rapide, la plus propre et la plus fiable (taux de reprise courant de **85 à 95 %** dès le deuxième essai) :
 
 ### Matériel propre sur table à l'ombre fraîche (jamais en plein soleil !)
-- Une **lame de rasoir neuve** (ou scalpel) : l'alcool à 70° nettoie bactéries et champignons mais **n'inactive PAS les Tobamovirus** (TMV, ToMV, ToBRFV) transmis par la sève ! Pour bloquer tout virus entre deux lots, trempez la lame dans du **lait écrémé dilué à 20 %** *(ou de l'eau de Javel à ~1 % de chlore actif, rincée et essuyée)*, ou changez de lame neuve à chaque variété ;
+- Une **lame de rasoir neuve** (ou scalpel) : l'alcool à 70° nettoie bactéries et champignons mais **n'inactive PAS les Tobamovirus** (TMV, ToMV, ToBRFV) transmis par la sève ! Pour limiter la transmission mécanique des Tobamovirus classiques (TMV, ToMV) entre deux lots, trempez la lame dans du **lait écrémé liquide pur** *(ou du lait écrémé en poudre reconstitué à 10–20 %, soit 100–200 g/L)* ; contre le **ToBRFV** (sur lequel le lait est insuffisant), privilégiez impérativement une **lame neuve** à chaque lot ou un trempage ≥ 1 min dans de l'**eau de Javel à ~1–2 % de chlore actif** (puis rinçage et essuyage soigneux) ;
 - Des **pinces en silicone translucide souple** calibrées au bon diamètre (**1,5 mm** ou **2,0 mm**) ;
 - Un **brumisateur d'eau propre** et votre **enceinte de cicatrisation** déjà pré-humidifiée à 95 % !
 

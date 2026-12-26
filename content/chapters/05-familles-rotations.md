@@ -17,7 +17,7 @@ En maraîchage biologique, connaître les familles sert à trois choses concrèt
 
 | Famille | Légumes phares | Appétit en compost | Particularité scientifique clé |
 | --- | --- | --- | --- |
-| **Solanacées** | Tomate, pomme de terre, aubergine, poivron | **Très gourmandes** | Aiment chaleur (sauf la pomme de terre, plus fraîche : 15–20 °C), potasse (`K`) et calcium (`Ca`) ; tomate et pomme de terre partagent le mildiou (*P. infestans*, qui n'attaque pas le poivron), et toute la famille craint la verticilliose. |
+| **Solanacées** | Tomate, pomme de terre, aubergine, poivron | **Très gourmandes** | Aiment chaleur (sauf la pomme de terre, plus fraîche : 15–20 °C), potassium (`K`) et calcium (`Ca`) ; tomate et pomme de terre partagent le mildiou (*P. infestans*, qui n'attaque pas le poivron), et toute la famille craint la verticilliose. |
 | **Cucurbitacées** | Courgette, courge, potimarron, concombre, melon | **Très gourmandes** | Feuillage immense qui ombrage le sol ; fleurs mâles et femelles séparées chez courges, courgettes et concombres, tandis que la plupart des **melons** cultivés sont **andromonoïques** (fleurs mâles et hermaphrodites) — pollinisation par les abeilles. |
 | **Brassicacées** | Choux (cabus, brocoli, kale), radis, navet, roquette | **Variable** (très gourmandes pour les choux pommés, sobres pour radis/navets) | Contiennent des molécules soufrées (glucosinolates) au goût piquant ; attirent altises et piérides. |
 | **Apiacées** *(Ombellifères)* | Carotte, panais, persil, céleri, fenouil | **Peu gourmandes** *(sauf le céleri, très gourmand)* | Fleurs en ombelles adorées des insectes auxiliaires ; carotte et panais détestent le fumier frais (racines fourchues !). |

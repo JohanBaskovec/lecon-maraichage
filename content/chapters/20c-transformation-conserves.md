@@ -50,9 +50,9 @@ Vous avez peut-être déjà congelé directement des haricots verts ou des courg
 
 ## 4. Pickles au vinaigre (aigre-doux) : croquants, express et 100 % sûrs
 
-Contrairement à la lacto-fermentation (qui repose sur le sel et les bactéries vivantes), les **pickles** assurent leur conservation instantanée grâce à l'**acide acétique du vinaigre** qui fait chuter le pH vers **3,2–3,8** (très loin sous le seuil de 4,6 !).
+Contrairement à la lactofermentation (qui repose sur le sel et les bactéries vivantes), les **pickles** assurent leur conservation instantanée grâce à l'**acide acétique du vinaigre** qui fait chuter le pH vers **3,2–3,8** (très loin sous le seuil de 4,6 !).
 
-- **La saumure vinaigrée universelle sûre** : **50 % de vinaigre blanc ou de cidre à au moins 5 % d'acidité** + **50 % d'eau** + **15 à 20 g de sel fin/L** + **20 à 40 g de sucre/L** (facultatif pour l'équilibre aigre-doux) + aromates (graines de moutarde, coriandre, aneth, ail, poivre, estragon).
+- **La saumure vinaigrée de base (50/50)** : **50 % de vinaigre blanc ou de cidre à au moins 5 % d'acidité** + **50 % d'eau** + **15 à 20 g de sel fin/L** + **20 à 40 g de sucre/L** (facultatif pour l'équilibre aigre-doux) + aromates (graines de moutarde, coriandre, aneth, ail, poivre, estragon). *(Valable telle quelle pour tous les **pickles rapides au frigo**, et au placard sur recettes validées de concombres, haricots verts, betteraves, courgettes et carottes ; pour une **garde d'un an au placard** de légumes denses comme **chou-fleur, piments et oignons**, les barèmes validés USDA/NCHFP exigent **67 à 100 % de vinaigre à 5 %** — ou du vinaigre blanc français à **8 %** dilué 50/50 — sans jamais surcharger le bocal en légumes !)*
 - **Légumes champions en pickles** : cornichons/concombres, radis roses, oignons rouges/grelots, haricots verts croquants, fleurettes de chou-fleur, betteraves, piments, courgettes fermes et jeunes carottes.
 - **Deux options de conservation** :
   - **Pickles rapides au frigo** : versez la saumure bouillante sur les légumes crus bien tassés en bocal propre, fermez, laissez refroidir → prêt en **24–48 h**, croquant extrême, garde **2 à 3 mois au frigo**.

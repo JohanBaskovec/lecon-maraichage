@@ -41,7 +41,7 @@ options = [
   "Parce que le froid humide active les spores d'oïdium latentes sur l'épiderme en moins de 24 h."
 ]
 correct_index = 1
-explanation = "Sous 4 °C, ces légumes sensibles au froid subissent un chilling injury irréversible, avec des plages optimales distinctes : haricots verts à 5–7 °C · 95 % HR (jaunissement/respiration rapide > 10 °C), courgettes et poivrons à 7–10 °C · 90–95 % HR, tomates, concombres, aubergines et basilic à 10–14 °C · 85–95 % HR, et patate douce à 13–15 °C · 85–90 % HR."
+explanation = "À 4 °C (ou sous leur seuil critique respectif : < 5 °C pour haricots verts/courgettes, < 7 °C pour poivrons, < 10 °C pour tomates/basilic/concombres/aubergines), ces légumes subissent un chilling injury irréversible. Plages optimales : haricots verts à 5–7 °C · 95 % HR (jaunissement/respiration rapide > 10 °C), courgettes et poivrons à 7–10 °C · 90–95 % HR, tomates, concombres, aubergines et basilic à 10–14 °C · 85–95 % HR, et patate douce à 13–15 °C · 85–90 % HR."
 
 [[questions]]
 id = "pos-q4"

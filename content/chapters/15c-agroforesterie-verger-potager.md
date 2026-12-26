@@ -1,4 +1,4 @@
-Pendant un siècle, l'agriculture industrielle a arraché les haies et séparé les arbres des légumes. Aujourd'hui, face aux canicules à 40 °C, aux vents desséchants et à l'effondrement des insectes auxiliaires, les maraîchers bio-intensifs redécouvrent une évidence millénaire : **l'arbre et la fleur sauvage sont les meilleurs alliés du légume**. Bien conçu — sans excès d'ombre ni concurrence racinaire —, un **verger-potager agroforestier** abaisse la température estivale de **3 à 5 °C**, freine le vent, pompe les minéraux en profondeur et entretient une armée permanente d'auxiliaires de mars à novembre.
+Pendant un siècle, l'agriculture industrielle a arraché les haies et séparé les arbres des légumes. Aujourd'hui, face aux canicules à 40 °C, aux vents desséchants et à l'effondrement des insectes auxiliaires, les maraîchers bio-intensifs redécouvrent une évidence millénaire : **l'arbre et la fleur sauvage sont les meilleurs alliés du légume**. Bien conçu — sans excès d'ombre ni concurrence racinaire —, un **verger-potager agroforestier** abaisse la température estivale de **3 à 5 °C**, freine le vent, recycle en profondeur l'eau et les minéraux (notamment via les arbres et arbustes de haie à enracinement plus profond) et entretient une armée permanente d'auxiliaires de fin d'hiver à l'automne.
 
 ## 1. La synergie arbre–légume : oui, mais sans erreurs de débutant !
 
@@ -7,7 +7,7 @@ Planter un grand cerisier ou un noyer au milieu d'un petit potager de 100 m² se
 {{schema:verger-potager}}
 
 ### Règle 1 — Choisir des porte-greffes nanisants ou semi-nanisants
-Un pommier greffé sur franc (semis) atteint 8 à 10 m de haut et 8 m d'envergure ; le même pommier greffé sur porte-greffe vraiment compact (**M9** ou **M26**), un poirier sur **Cognassier C ou Adams** ou un cerisier sur **Gisela 5** reste dans un gabarit contenu (**2 à 3,5 m**), fructifie dès la 2ᵉ ou 3ᵉ année, se cueille sans échelle et diffuse une **ombre tamisée mobile** idéale pour les légumes ! *(Les porte-greffes semi-vigoureux comme **MM106** ou **Cognassier BA29** atteignent déjà **4 à 5 m** en forme libre : ils ne restent compacts près des planches qu'en conduite stricte en espalier.)*
+Un pommier greffé sur franc (semis) atteint 8 à 10 m de haut et 8 m d'envergure ; le même pommier greffé sur porte-greffe vraiment compact (**M9** — à tuteurer en permanence car son enracinement superficiel est fragile — ou **M26**), un poirier sur **Cognassier C ou Adams** ou un cerisier sur **Gisela 5** reste dans un gabarit contenu (**2 à 3,5 m**), fructifie dès la 2ᵉ ou 3ᵉ année, se cueille sans échelle et diffuse une **ombre tamisée mobile** idéale pour les légumes ! *(Les porte-greffes semi-vigoureux comme **MM106** ou **Cognassier BA29** atteignent déjà **4 à 5 m** en forme libre : ils ne restent compacts près des planches qu'en conduite stricte en espalier.)*
 - **Conduite en espalier, palmette ou cordon vertical** (alignée le long d'une allée sur fils tendus) : épaisseur de seulement 40 cm au sol, zéro encombrement des planches, rendement fruitier exceptionnel au mètre linéaire !
 
 ### Règle 2 — Orienter les lignes d'arbres Nord–Sud
@@ -33,7 +33,7 @@ En bordure Ouest et Nord-Ouest (face aux vents dominants) ou Nord-Est (vents gla
 
 {{figure:haie-fruitiere-nichoir-pollinisateurs.webp|Planche 2 — Bordure agroforestière vivante en fin de printemps : haie fruitière diversifiée (pommier, sureau, noisetier, groseilliers), bande mellifère de phacélie, bourrache et soucis butinée par les auxiliaires, et nichoir à mésanges.|Illustration naturaliste aquarelle d'une haie fruitière bordée d'une bande fleurie et de planches potagères}}
 
-## 3. La bande fleurie continue (mars → novembre) : nourrir ses auxiliaires 9 mois sur 9
+## 3. La bande fleurie continue (février → novembre) : nourrir ses auxiliaires 9 à 10 mois sur 12
 
 Un piège fréquent consiste à semer un joli sachet de fleurs en mai qui fleurit en juillet… puis plus rien en mars ni en octobre ! Or, les auxiliaires (**syrphes, chrysopes, coccinelles, hyménoptères parasitoïdes, abeilles solitaires**) ont besoin de **nectar et de pollen en continu de la sortie d'hiver jusqu'aux premières gelées** — notamment les **ombellifères à petites fleurs plates** (corolles peu profondes accessibles aux minuscules guêpes parasitoïdes !).
 

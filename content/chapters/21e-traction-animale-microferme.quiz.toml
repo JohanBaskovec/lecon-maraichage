@@ -5,7 +5,7 @@ intro = "Cinq questions sur les outils modernes, les surfaces cohérentes et les
 id = "trac-q1"
 kind = "choice"
 image = "traction-animale-outils-maraichage.webp"
-prompt = "À quoi sert un porte-outils maraîcher sur roues (type Kassine ou Neo-Bucher) attelé à un cheval de trait léger ?"
+prompt = "À quoi sert un porte-outils maraîcher sur roues (type Kassine ou Néo-Bucher) attelé à un cheval de trait léger ?"
 options = [
   "Uniquement à labourer profondément à 35 cm en retournant la terre",
   "À clipser rapidement des outils superficiels (bineuse, buttoir, herse étrille, arracheuse) guidés précisément entre les rangs sans retourner le sol",

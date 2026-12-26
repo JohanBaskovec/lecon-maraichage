@@ -480,7 +480,7 @@ summary = "Inviter les auxiliaires au potager, poser un filet anti-insectes au b
     log_crop = "tomate"
     steps = [
       "Observez les feuilles basses de vos tomates, courges ou choux : repérez les éventuelles taches (duvet au revers ? cercles concentriques ? poudre blanche ?).",
-      "Supprimez proprement au sécateur les feuilles basses touchant le sol (épamprage sur 25–30 cm pour les tomates) par temps sec.",
+      "Supprimez proprement au sécateur les feuilles basses touchant le sol (effeuillage sur 25–30 cm pour les tomates) par temps sec.",
       "En cas de doute sur un symptôme, testez immédiatement le guide SOS Potager (/diagnostic) et consignez l'observation dans le journal.",
     ]
 [[modules]]
@@ -1812,7 +1812,7 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
     log_crop = ""
     steps = [
       "Calculez la surface de prairie réellement disponible en dehors de vos planches cultivées.",
-      "Repérez les prestataires ou associations de traction animale (Prommata, France Trait) dans votre département.",
+      "Repérez les prestataires ou associations de traction animale (Prommata, SFET, Hippotese) dans votre département.",
       "Listez les 2 ou 3 chantiers annuels (buttage, préparation de saison) où un passage ponctuel serait pertinent.",
     ]
 

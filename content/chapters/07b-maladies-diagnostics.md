@@ -24,7 +24,7 @@ Avant toute action, il faut identifier précisément l'adversaire : un remède c
 
 ### Deux autres maladies clés à connaître dès le départ
 
-- **La fonte des semis** (vue au [Chapitre 4.2](/cours/semis-en-godets)) : champignons/oomycètes du sol (*Pythium*, *Rhizoctonia*) qui étranglent la jeune tige au ras d'un terreau trop détrempé, froid et mal aéré. Prévention : terreau neuf de semis, arrosage par le bas sans eau stagnante, lumière et aération.
+- **La fonte des semis** (vue au [Chapitre 4.2](/cours/semis-en-godets)) : oomycètes/champignons du sol (*Pythium*, *Rhizoctonia*) qui étranglent la jeune tige au ras d'un terreau trop détrempé, froid et mal aéré. Prévention : terreau neuf de semis, arrosage par le bas sans eau stagnante, lumière et aération.
 - **La hernie du chou (*Plasmodiophora brassicae*)** : en sol acide (**pH < 6,2**) et lourd, ce protiste parasite tellurique provoque d'énormes renflements difformes sur les racines des Brassicacées, empêchant la plante de boire (elle fane en plein soleil même sur sol humide). Ses spores de repos survivent **10 à 20 ans dans le sol** : la prévention repose sur une **rotation très longue (7 à 10 ans)**, la suppression des crucifères adventices (sanve, bourse-à-pasteur), un bon drainage, un chaulage visant un **pH ≥ 7,2–7,4** et la désinfection des outils à l'eau de Javel diluée (1–2 % chlore actif ; l'alcool à 70° est inefficace sur ses spores).
 
 ## Les troubles physiologiques : quand il n'y a AUCUN microbe !
@@ -58,7 +58,7 @@ En agronomie, une maladie infectieuse ne peut exploser que si **trois conditions
 
 Brisez **un seul côté de ce triangle** et la maladie reste anecdotique :
 
-- **Gardez le feuillage au sec** : arrosage strictement au pied ([Chapitre 6.1](/cours/pailler-et-arroser)), espacement généreux (60–70 cm entre tomates), épamprage des 30 cm du bas, paillage anti-éclaboussures — et, en région pluvieuse, un simple **toit parapluie ouvert sur les côtés** au-dessus des tomates (ventilation maximale + zéro pluie sur les feuilles = quasi zéro mildiou sans aucun traitement !).
+- **Gardez le feuillage au sec** : arrosage strictement au pied ([Chapitre 6.1](/cours/pailler-et-arroser)), espacement généreux (60–70 cm entre tomates), effeuillage des 30 cm du bas, paillage anti-éclaboussures — et, en région pluvieuse, un simple **toit parapluie ouvert sur les côtés** au-dessus des tomates (ventilation maximale + zéro pluie sur les feuilles = quasi zéro mildiou sans aucun traitement !).
 - **Évacuez les foyers tôt** : coupez les premières feuilles tachées par temps sec dans un panier (ne les jetez jamais au pied des plantes ni dans un composteur froid). Ramassez tous les tubercules de pommes de terre en fin de saison pour supprimer les repousses porteuses de mildiou au printemps suivant.
 - **Évitez l'excès d'azote** : une plante sur-engraissée aux engrais azotés rapides (sang séché, guano, fumier frais) fabrique des parois cellulaires fines gorgées d'eau, très vulnérables aux spores.
 - **Choisissez des variétés rustiques** : certaines variétés de tomates (ex. *Philovita*, *Crimson Crush*, *Defiant*, ou tomates cerises rustiques comme *Miel du Mexique*) tolèrent nettement mieux le mildiou en climat humide.
@@ -73,7 +73,7 @@ Même en agriculture biologique, **« autorisé en bio » ne signifie pas « san
 
 ### La bouillie bordelaise (sulfate de cuivre neutralisé à la chaux) : dernier recours très encadré
 
-La bouillie bordelaise agit **uniquement en préventif** (le cuivre forme un film qui empêche les spores de mildiou de germer, il ne guérit jamais une tache existante). Son grand défaut écologique est simple : le **cuivre (Cu²⁺) est un métal lourd qui ne se biodégrade jamais**. Lessivé par la pluie, il s'accumule durablement dans les premiers centimètres du sol, où il devient toxique pour les **vers de terre**, les **champignons mycorhiziens** et la vie microbienne que nous chérissons depuis le [Chapitre 1.1](/cours/le-sol-vivant) ! En jardin manuel, un abri parapluie, l'espacement et des variétés tolérantes évitent dans la grande majorité des cas d'y recourir.
+La bouillie bordelaise agit **uniquement en préventif** (le cuivre forme un film qui empêche les spores de mildiou de germer, il ne guérit jamais une tache existante). Son grand défaut écologique est simple : le **cuivre (Cu²⁺) est un métal lourd qui ne se biodégrade jamais**. Lessivé par la pluie, il s'accumule durablement dans les premiers centimètres du sol, où il devient toxique pour les **vers de terre**, les **champignons mycorhiziens** et la vie microbienne que nous chérissons depuis le [Chapitre 1.1](/cours/le-sol-vivant) ! En Europe, son usage agricole (bio comme conventionnel) est d'ailleurs strictement plafonné à **28 kg de cuivre métal/ha sur 7 ans** (soit **4 kg/ha/an en moyenne**, Règlement UE 2018/1981), et au jardin amateur en France seules les spécialités portant une **AMM avec mention EAJ** sont autorisées dans le strict respect des doses d'étiquette. En jardin manuel, un abri parapluie, l'espacement et des variétés tolérantes évitent dans la grande majorité des cas d'y recourir.
 
 ### Les soutiens doux (préventifs, sans métaux lourds)
 
@@ -81,7 +81,7 @@ La bouillie bordelaise agit **uniquement en préventif** (le cuivre forme un fil
 - **Bicarbonate de potassium** (spécialité de biocontrôle soumise à AMM / mention EAJ en France, préférable au bicarbonate de soude dont le sodium `Na⁺` dégrade la structure du sol) : respectez la dose d'étiquette (~3–5 g/L, jamais au soleil) **sans ajouter de savon noir** — les spécialités commerciales contiennent déjà des mouillants et le mélange brûle le feuillage ! Par choc osmotique et hausse du pH de surface, il freine efficacement un début d'oïdium sur courges.
 
 :::attention Jamais de traitement en plein soleil ni sur plante assoiffée
-Toute pulvérisation foliaire (savon noir, bicarbonate, décoction) doit être faite **tôt le matin ou en fin de soirée**, sur une plante bien hydratée et à l'abri du soleil direct, sous peine de provoquer des brûlures foliaires plus graves que la maladie elle-même.
+Toute pulvérisation foliaire (savon potassique AMM/EAJ, bicarbonate, décoction) doit être faite **tôt le matin ou en fin de soirée**, sur une plante bien hydratée et à l'abri du soleil direct, sous peine de provoquer des brûlures foliaires plus graves que la maladie elle-même.
 :::
 
 {{schema:cle-maladies-foliaires}}

@@ -39,7 +39,7 @@ En maraîchage pro, **un seul système ne peut pas tout faire** : on combine tou
 
 | Critère | Gaine goutte-à-goutte (T-Tape / tuyau intégré) | Micro-asperseurs (sur piquets ou rampes suspendues) |
 | --- | --- | --- |
-| **Pression de service** | **0,6 à 0,8 bar** *(max 1,0 bar ; régulateur obligatoire)* | **2,0 à 2,5 bars** |
+| **Pression de service** | **0,6 à 0,8 bar** *(max 1,0 bar ; régulateur obligatoire)* pour une gaine plate **T-Tape** ; **1,0 à 2,0 bars** *(jusqu'à 3 bars en autorégulant)* pour un **tuyau PE rigide à goutteurs intégrés** | **2,0 à 2,5 bars** |
 | **Débit typique** | **3,3 à 5 L/h par mètre linéaire** (goutteurs tous les 20–30 cm) | **8 à 15 mm/h** sur toute la largeur de la planche |
 | **Nombre de lignes / planche 80 cm** | **2 lignes** (tomates, courges, choux) ou **3 lignes** (laitues, carottes après levée, poireaux) | **1 ligne centrale** de micro-asperseurs espacés tous les 1,5 à 2 m |
 | **Cultures idéales** | **Toutes les Solanacées, Cucurbitacées, serres, cultures paillées** (garde le feuillage 100 % sec → zéro mildiou !) | **Levée des semis directs fins** (carotte, radis, mesclun, navet, mâche), faux-semis, lessivage hivernal sous serre |

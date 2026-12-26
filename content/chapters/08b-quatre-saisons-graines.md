@@ -28,15 +28,15 @@ Acheter ses sachets chaque printemps est très pratique la première année. Mai
 
 ### Hybrides F1 vs variétés population (reproductibles)
 
-- **Hybride F1** : croisement contrôlé entre deux lignées parentales très différentes. **Un hybride F1 n'est PAS un OGM** (aucune manipulation génétique en laboratoire !). Il combine souvent vigueur et résistance aux maladies, mais les graines récoltées sur ses fruits donneront en génération F2 des plantes hétérogènes, souvent moins productives.
+- **Hybride F1** : croisement contrôlé entre deux lignées pures parentales distinctes. **Un hybride F1 n'est PAS un OGM** (aucune manipulation génétique en laboratoire !). Il combine souvent vigueur et résistance aux maladies, mais les graines récoltées sur ses fruits donneront en génération F2 des plantes hétérogènes, souvent moins productives.
 - **Variété population / paysanne (reproductible)** : ses graines reproduisent fidèlement les qualités de la plante mère, à condition d'éviter les croisements indésirables avec une autre variété de la même espèce.
 
-### Les 3 espèces les plus faciles pour débuter (autogames)
+### Les 4 espèces les plus faciles pour débuter (autogames)
 
 Les plantes **autogames** s'autofécondent généralement avant même que les insectes ne visitent la fleur : le risque de croisement involontaire est quasi nul !
 
-1. **Haricots et pois (Fabacées)** : laissez quelques gousses sécher complètement sur le pied jusqu'à ce qu'elles deviennent couleur paille et crissent sous les doigts. Écossez, **séchez impérativement 2 semaines au sec à l'ombre** (des graines encore humides meurent au gel !), puis passez les grains bien secs **48 à 72 heures au congélateur (−18 °C)** dans un bocal hermétique pour éliminer les œufs microscopiques de bruche du haricot. **Règle anti-condensation** : à la sortie du congélateur, laissez le bocal **fermé** revenir totalement à température ambiante (plusieurs heures) avant de l'ouvrir !
-2. **Tomates (Solanacées)** : choisissez un fruit bien mûr sur un pied sain et productif. Pressez pulpe et graines dans un petit verre d'eau pendant **2 à 4 jours à température ambiante** : une légère fermentation naturelle (voile blanc en surface) dissout le gel inhibiteur qui entoure chaque graine et élimine certains pathogènes de surface. Rincez au tamis fin et séchez sur papier sulfurisé (pas sur essuie-tout où les graines collent !).
+1. **Haricots et pois (Fabacées)** : laissez quelques gousses sécher complètement sur le pied jusqu'à ce qu'elles deviennent couleur paille et crissent sous les doigts. Écossez, **séchez impérativement 2 semaines au sec à l'ombre** (des graines encore humides meurent au gel !), puis passez les grains bien secs **48 à 72 heures au congélateur (−18 °C)** dans un bocal hermétique pour éliminer les œufs et larves de bruches (du haricot et du pois). **Règle anti-condensation** : à la sortie du congélateur, laissez le bocal **fermé** revenir totalement à température ambiante (plusieurs heures) avant de l'ouvrir !
+2. **Tomates (Solanacées)** : choisissez un fruit bien mûr sur un pied sain et productif. Pressez pulpe et graines dans un petit verre (dans leur propre jus, en n'ajoutant qu'un fond d'eau pour les variétés très charnues) pendant **2 à 4 jours à température ambiante** : une légère fermentation naturelle (voile blanc en surface) dissout le gel inhibiteur qui entoure chaque graine et élimine certains pathogènes de surface. Rincez au tamis fin et séchez sur papier sulfurisé (pas sur essuie-tout où les graines collent !).
 3. **Laitues (Astéracées)** : laissez monter 2 ou 3 belles laitues en fleurs. Quand les capitules forment de petits plumeaux blancs secs, secouez la tige dans un grand sac en papier.
 
 :::attention Alerte sécurité sur les courges et courgettes maison !
@@ -55,7 +55,7 @@ La promesse du maraîchage manuel sur sol vivant tient en un mot : **standardisa
 
 1. **Des planches toutes identiques** : fixez une seule largeur (**80 cm**) et une seule longueur de module (ex. **5 m** ou **10 m**, soit 4 m² ou 8 m² par planche). Chaque filet anti-insectes, chaque voile P17, chaque tuyau goutte-à-goutte et chaque bâche d'occultation devient **interchangeable** sur tout le jardin !
 2. **Un coin compost à 3 bacs et de l'eau à portée** : un bac qu'on remplit, un bac en chauffe/maturation, un bac de compost mûr prêt à l'emploi — situés à l'entrée des planches pour limiter les trajets en brouette.
-3. **Une analyse de sol en laboratoire (optionnelle mais précieuse)** : avant d'investir sur une grande surface — et **indispensable en zone urbaine ou périurbaine** pour vérifier l'absence de plomb/métaux lourds —, une analyse agronomique (~60–90 €) mesure votre pH exact, votre taux de matière organique, votre calcaire actif et vos réserves en phosphore/potassium/magnésium.
+3. **Une analyse de sol en laboratoire (optionnelle mais précieuse)** : avant d'investir sur une grande surface, une analyse agronomique (~60–90 €) mesure votre pH exact, votre taux de matière organique, votre calcaire actif et vos réserves en phosphore/potassium/magnésium ; en **zone urbaine ou périurbaine**, complétez-la impérativement par une **analyse spécifique des éléments traces métalliques (ETM : plomb, cadmium, arsenic… — généralement 80 à 150 € supplémentaires)**, non incluse dans le bilan de fertilité standard.
 4. **Un carnet de culture minimaliste** : notez simplement sur une page par planche la date de semis/plantation, la variété, l'apport de compost et une ligne d'observation. C'est votre meilleure boussole pour les rotations sur 4 ans.
 5. **Grandir progressivement** : commencez par **4 planches (16–25 m²)** la première année, doublez l'année suivante seulement quand vos gestes (faux-semis, paillage, irrigation) deviennent fluides.
 

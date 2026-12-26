@@ -1022,7 +1022,8 @@ function initCarnetBackup() {
           try {
             const existingRes = await fetch("/api/v1/garden/logs");
             if (existingRes.ok) {
-              const existing = await existingRes.json();
+              const existingData = await existingRes.json();
+              const existing = Array.isArray(existingData) ? existingData : existingData?.logs;
               if (Array.isArray(existing)) {
                 for (const l of existing) {
                   seen.add(

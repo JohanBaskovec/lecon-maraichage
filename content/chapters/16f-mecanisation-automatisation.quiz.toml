@@ -59,4 +59,4 @@ steps = [
   "Motoculteur porte-outils avec herse rotative superficielle et broyeur à fléaux",
   "Tracteur maraîcher en voies fixes (CTF) avec chargeur frontal et outils portés"
 ]
-explanation = "On suit une montée en puissance progressive calée sur la surface et la trésorerie : manuel (< 1 500 m²), électrique léger (0,1–0,35 ha), porte-outils (0,3–1 ha), puis tracteur en voies fixes au-delà de 1 à 1,5 ha."
+explanation = "On suit une montée en puissance progressive calée sur la surface et la trésorerie : manuel (< 1 500 m²), électrique léger (0,05–0,35 ha, soit 500–3 500 m²), porte-outils (0,3–1 ha), puis tracteur en voies fixes au-delà de 1 à 1,5 ha."

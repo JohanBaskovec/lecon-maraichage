@@ -25,8 +25,8 @@ Au potager familial sur sol vivant, privilégiez **80 à 100 % de variétés rep
 Plutôt que de choisir au nom poétique, lisez quatre paramètres concrets sur la fiche variétale :
 
 1. **La précocité (durée de cycle)** : en climat continental ou en altitude (> 500 m), une tomate « tardive » de 85 jours mûrira trop tard avant les gelées d'octobre. Choisissez une variété **hâtive** (55–65 jours après repiquage : *Stupice*, *Glacier*, *Bloody Butcher*) ou une **tomate cerise** (*Miel du Mexique*).
-2. **La saisonnalité (jours longs vs jours courts)** : semer une laitue de printemps en juillet la fait monter en fleur en quinze jours. À l'inverse, une batavia d'été (*Blonde de Paris*, *Reine des Glaces*) ou un épinard d'hiver (*Géant d'Hiver*) sont sélectionnés pour leur résistance physiologique à la chaleur ou au gel.
-3. **Le port de la plante** : en petit espace ou sur balcon, les variétés **naines** ou **déterminées** (haricot nain *Contender*, courgettes non coureuses reproductibles *Verte non coureuse d'Italie*, *Black Beauty* ou *Ronde de Nice* — ou encore l'hybride *Diamant F1*) évitent d'envahir les passe-pieds. À l'inverse, sur un treillis au nord de la planche, un haricot à rames ou un concombre palissé double le rendement au mètre carré.
+2. **La saisonnalité (jours longs vs jours courts)** : semer une laitue de printemps en juillet la fait vite monter en fleur (souvent en 3 à 5 semaines, avant même de pommer). À l'inverse, une batavia d'été (*Blonde de Paris*, *Reine des Glaces*) ou un épinard d'hiver (*Géant d'Hiver*) sont sélectionnés pour leur résistance physiologique à la chaleur ou au gel.
+3. **Le port de la plante** : en petit espace ou sur balcon, les variétés **naines**, **buissonnantes** ou **déterminées** (haricot nain *Contender*, courgettes non coureuses reproductibles *Verte non coureuse d'Italie*, *Black Beauty* ou *Ronde de Nice* — ou encore l'hybride *Diamant F1*) évitent d'envahir les passe-pieds. À l'inverse, sur un treillis au nord de la planche, un haricot à rames ou un concombre palissé double le rendement au mètre carré.
 4. **La tolérance naturelle aux maladies locales** : en région pluvieuse, une pomme de terre tolérante au mildiou (*Sarpo Mira*, *Alouette*, *Carolus*) ou un pois résistant à l'oïdium sécurise la récolte sans aucun traitement.
 
 {{figure:varietes-catalogue-graines.webp|Planche 2 — Sachets de semences rustiques, diversité morphologique des graines potagères (courge, haricot, petit pois, panais, laitue) et test de germination maison sur linge humide.|Illustration aquarelle de sachets de graines en papier kraft ficelés, petits tas de graines potagères variées et coupelle contenant un test de germination de graines de radis}}
@@ -49,7 +49,7 @@ Une graine est un embryon vivant qui respire très lentement (voir le [chapitre 
 {{schema:duree-germinative}}
 
 Pour prolonger la faculté germinative de vos sachets au maximum, respectez la **règle des trois ennemis** — chaleur, humidité et lumière :
-- Rangez vos sachets bien refermés dans une **boîte métallique ou en bois hermétique**, dans une pièce fraîche et sèche (**10 à 16 °C**, jamais au-dessus d'un radiateur ni dans une serre en été).
+- Rangez vos sachets bien refermés dans une **boîte métallique ou un bocal en verre hermétique**, dans une pièce fraîche et sèche (**10 à 16 °C**, jamais au-dessus d'un radiateur ni dans une serre en été).
 - Inscrivez systématiquement l'**année d'achat** (ou de récolte) au feutre sur le sachet.
 
 :::attention Le piège des graines à vie courte : panais, oignon, poireau
@@ -60,7 +60,7 @@ Un sachet de panais ou d'oignon vieux de deux ans germe souvent à moins de 10 %
 
 Avant de semer un sachet entamé depuis plus de deux ans :
 1. Pliez une feuille d'essuie-tout (ou un filtre à café) humidifiée mais non dégoulinante dans une soucoupe.
-2. Disposez **10 graines** bien espacées, repliez par-dessus et couvrez d'une seconde soucoupe (ou glissez dans un bocal entrouvert) à **18–22 °C**.
+2. Disposez **10 graines** bien espacées, repliez par-dessus et couvrez d'une seconde soucoupe (ou glissez dans un bocal entrouvert) à **18–22 °C** *(en visant plutôt **15–18 °C** pour laitue, épinard et panais, et **24–28 °C** pour poivron et aubergine)*.
 3. Comptez les graines ayant sorti une radicule blanche après le délai normal de levée (**4 à 10 jours** pour les espèces rapides comme radis, laitue, chou ou tomate, mais **14 à 21 jours** pour les espèces lentes comme panais, carotte, persil ou poivron — ne jetez jamais un test d'espèce lente au jour 10 !) :
    - **8 à 10 graines germées (80–100 %)** : semis normal, vigueur excellente.
    - **5 à 7 graines germées (50–70 %)** : sachet encore utilisable, mais **semez un peu plus serré** pour compenser.

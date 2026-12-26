@@ -57,7 +57,7 @@ if (host) {
     { name: "Navet boule d'or / Radis noir", baseDay: 42, hardyC: -6, harvest: "Oct. → Févr.", note: "Filet anti-altise indispensable à la levée" },
     { name: "Épinard Géant d'Hiver", baseDay: 72, hardyC: -12, harvest: "Nov. → Avril", note: "Semer au frais en fin de journée" },
     { name: "Mâche Coquille de Louviers", baseDay: 78, hardyC: -15, harvest: "Nov. → Mars", note: "Sol très ferme, graine juste plombée" },
-    { name: "Claytone de Cuba (Pourpier)", baseDay: 80, hardyC: -10, harvest: "Déc. → Mars", note: "Repousse 3 à 4 fois même en janvier" },
+    { name: "Claytone de Cuba (Pourpier d'hiver)", baseDay: 80, hardyC: -10, harvest: "Déc. → Mars", note: "Repousse 3 à 4 fois même en janvier" },
     { name: "Roquette sauvage / Mizuna", baseDay: 70, hardyC: -8, harvest: "Oct. → Mars", note: "Coupe haute à 3 cm, hors gel" },
     { name: "Laitue d'hiver (Brune / Val d'Orge)", baseDay: 75, hardyC: -6, harvest: "Févr. → Avril", note: "Hiverne en rosette, explose dès 10 h de jour" },
   ];

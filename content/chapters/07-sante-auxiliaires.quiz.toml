@@ -8,12 +8,12 @@ image = "auxiliaires-potager-planche.webp"
 prompt = "Sur une jeune tige couverte de pucerons, vous observez une larve allongée gris-ardoise tachée d'orange qui ressemble à un minuscule crocodile. Quel est le bon réflexe ?"
 options = [
   "L'écraser rapidement à la main, car c'est une larve de doryphore qui dévore le feuillage",
-  "Pulvériser aussitôt du savon noir sur toute la tige pour éliminer pucerons et larves ensemble",
+  "Pulvériser aussitôt un savon insecticide sur toute la tige pour éliminer pucerons et larves ensemble",
   "Couper et jeter la pousse entière afin d'empêcher cette chenille de migrer vers les voisins",
   "La laisser tranquille et la protéger, car c'est une larve de coccinelle vorace de pucerons"
 ]
 correct_index = 3
-explanation = "La larve de coccinelle ne ressemble pas du tout à l'adulte ! Allongée, gris-noir à taches orange, elle peut dévorer jusqu'à 100 à 150 pucerons par jour en fin de croissance — et le savon noir, non sélectif sur les larves à corps mou, la tuerait aussi."
+explanation = "La larve de coccinelle ne ressemble pas du tout à l'adulte ! Allongée, gris-noir à taches orange, elle peut dévorer jusqu'à 100 à 150 pucerons par jour en fin de croissance — et un savon insecticide (savon potassique AMM/EAJ), non sélectif sur les larves à corps mou, la tuerait aussi."
 
 [[questions]]
 kind = "choice"

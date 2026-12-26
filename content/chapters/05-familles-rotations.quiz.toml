@@ -9,11 +9,11 @@ prompt = "Pourquoi évite-t-on de planter des tomates juste après des pommes de
 options = [
   "Parce que les pommes de terre acidifient durablement le pH du sol pour toute la saison suivante",
   "Parce que le buttage des pommes de terre détruit définitivement les bactéries fixatrices d'azote",
-  "Parce que ces deux Solanacées partagent maladies du sol, besoins minéraux et repousses à mildiou",
+  "Parce que ces deux Solanacées partagent maladies (du sol et des résidus), besoins minéraux et repousses à mildiou",
   "Parce que les racines de pommes de terre sécrètent une toxine qui bloque la floraison des tomates"
 ]
 correct_index = 2
-explanation = "Tomates et pommes de terre sont des Solanacées : les faire se succéder favorise les pathogènes du sol (alternariose, verticilliose), épuise les mêmes minéraux (potasse, calcium) et laisse des repousses de tubercules oubliés où hiverne l'oomycète du mildiou."
+explanation = "Tomates et pommes de terre sont des Solanacées : les faire se succéder favorise les pathogènes conservés sur les résidus ou dans le sol (alternariose, verticilliose), épuise les mêmes minéraux (potassium, calcium) et laisse des repousses de tubercules oubliés où hiverne l'oomycète du mildiou."
 
 [[questions]]
 kind = "choice"

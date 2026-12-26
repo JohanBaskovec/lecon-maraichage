@@ -8,7 +8,7 @@ image = "fumiers-comparaison-six-especes.webp"
 prompt = "Quel fumier est considéré comme un « fumier froid » pouvant être déposé directement en surface autour des cultures sans risque de brûler les racines ?"
 options = [
   "Les fientes de poules fraîches",
-  "Le fumier de lapin (granulés secs)",
+  "Le fumier de lapin (crottes sèches pures)",
   "Le lisier de porc frais",
   "Le fumier de mouton non composté"
 ]

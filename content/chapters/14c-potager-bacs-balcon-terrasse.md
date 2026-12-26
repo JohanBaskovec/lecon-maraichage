@@ -40,7 +40,7 @@ Les deux pires erreurs en bac sont **100 % terre de jardin** (bétonne, asphyxie
 
 ### Entretenir la fertilité sans jamais vider son bac
 - **Au démarrage des légumes-fruits** : incorporez 1 petite poignée (~40 g) d'engrais organique complet (corne broyée + guano ou farine de plume + potasse organique) pour 40 L de substrat.
-- **En cours de saison (mai → septembre)** : chaque arrosage en bac lessive une partie de l'azote et du potassium. Faites un **surfaçage de 2 cm de lombricompost** une fois par mois + un arrosage au **purin de consoude ou thé de compost dilué à 10 %** tous les 15 jours dès la floraison.
+- **En cours de saison (mai → septembre)** : chaque arrosage en bac lessive une partie de l'azote et du potassium. Faites un **surfaçage de 2 cm de lombricompost** une fois par mois + un arrosage au **purin de consoude (ou lombrithé) dilué à 10 %, ou au thé de compost non dilué**, tous les 15 jours dès la floraison.
 - **D'une année sur l'autre** : ne jetez pas votre substrat ! Retirez les grosses racines et les 10 cm supérieurs, rechargez avec un tiers de compost neuf + un peu de perlite, et pratiquez une **mini-rotation entre vos bacs** (ne replantez pas la tomate dans le même bac deux ans de suite).
 
 {{figure:balcon-bacs-profondeurs.webp|Planche 1 — Trois profondeurs de bacs sur un balcon ensoleillé : à gauche, jardinière basse (15 cm) de radis, laitues à couper et persil ; au centre, bac intermédiaire (25 cm) de haricots nains et basilic ; à droite, bac profond (40 cm+) avec tomates cerises tuteurées, paillis fin et oya enterrée.|Illustration aquarelle de trois bacs potagers de profondeurs croissantes sur un balcon avec oya enterrée}}
@@ -54,7 +54,7 @@ En plein été, un pot de tomates en plein soleil réclame parfois un arrosage *
 
 {{figure:balcon-arrosage-substrat-leger.webp|Planche 2 — Balcon gourmand bien conçu : bacs profonds en bois et terre cuite garnis d'un substrat vivant allégé à la perlite, tomates cerises tuteurées, salades à couper, basilic, fraisiers et oya d'arrosage économe.|Illustration naturaliste aquarelle d'un potager productif en bacs profonds sur balcon ensoleillé}}
 
-## 5. Adapter son top 12 à l'ensoleillement réel du balcon
+## 5. Adapter ses cultures à l'ensoleillement réel du balcon
 
 - **Plein Sud / Sud-Ouest (> 6 h de soleil direct)** : tomates cerises (*Sweet Million*, *Dwarf Arctic Rose*), poivrons/piments, aubergine mini, courgette non coureuse, haricots nains ou à rames sur treillis, basilic, thym, romarin. *Attention : prévoir un voile d'ombrage léger lors des canicules > 35 °C.*
 - **Est ou Ouest (3 à 5 h de soleil/jour)** : radis 18 jours, laitues à couper & mesclun, épinards, betteraves rondes, carottes courtes, petits pois nains, fraisiers remontants, persil, ciboulette, haricots nains.

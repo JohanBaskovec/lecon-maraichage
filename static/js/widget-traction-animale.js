@@ -51,7 +51,7 @@ if (host) {
       recommendation = "Cheval de trait léger (+ compagnon âne ; 2–3 ha pour une paire) + Kassine / porte-outils";
       annualCost = 2900;
       manureTons = 9;
-      notes.push("Configuration adaptée à un cheval de trait léger (Comtois, Fjord, Breton léger) avec porte-outils sur roues travaillant uniquement dans les passe-pieds (prévoyez 2–3 ha si vous détenez deux chevaux de trait).");
+      notes.push("Configuration adaptée à un cheval de trait léger (Comtois, Postier Breton, Cob Normand — ou petit cheval rustique type Fjord/Haflinger/Mérens ~450–550 kg) avec porte-outils sur roues travaillant uniquement dans les passe-pieds (prévoyez 2–3 ha si vous détenez deux chevaux de trait).");
     }
 
     if (s.experience === "debutant" && (recommendation.includes("Cheval") || recommendation.includes("Âne"))) {

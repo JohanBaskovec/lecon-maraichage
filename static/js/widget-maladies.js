@@ -49,7 +49,7 @@ const CASES = [
         label: "Virus incurable : brûler tout le potager et ne plus cultiver de légumes pendant dix ans",
         ok: false,
         feedback:
-          "N'exagérons rien ! L'alternariose évolue lentement et se maîtrise très bien par l'épamprage sanitaire, le paillage et la rotation.",
+          "N'exagérons rien ! L'alternariose évolue lentement et se maîtrise très bien par l'effeuillage sanitaire, le paillage et la rotation.",
       },
     ],
   },

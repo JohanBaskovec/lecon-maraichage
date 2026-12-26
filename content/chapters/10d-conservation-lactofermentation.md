@@ -30,7 +30,7 @@ La sécurité repose d'abord sur le **trio sel (2–3 %) + immersion totale + ac
 ### La courbe de température : le détail qui change tout
 
 - **Jours 1 à 7–14** : laissez le bocal à température ambiante (**18–22 °C**) sur une assiette creuse (du jus déborde souvent au pic de dégagement de CO₂ — c'est bon signe !), **sans ouvrir le bocal** afin de préserver l'anaérobiose.
-- **Après 2 à 3 semaines** : stockez dans un endroit frais (**10–15 °C**, cave ou placard frais) : la fermentation ralentit fortement et les légumes se gardent **6 à 12 mois** croquants, riches en vitamine C et en probiotiques.
+- **Ensuite (à partir du jour 7 à 14)** : transférez dans un endroit frais (**10–15 °C**, cave ou placard frais) ; la fermentation ralentit fortement, les saveurs s'affinent au bout de 3 semaines au total et les légumes se gardent **6 à 12 mois** croquants, riches en vitamine C et en probiotiques.
 
 ## 2. Cave, silo de sable, tressage et séchage : à chaque légume son climat
 
@@ -54,8 +54,8 @@ Un maraîcher attentif récolte presque le double sur la même surface simplemen
 - **Tomates encore vertes fin octobre** (avant le premier gel) : au lieu de les laisser pourrir au jardin, mûrissez les plus grosses en cagette à l'intérieur avec une pomme (éthylène naturel), et conservez les plus fermes par **lactofermentation** ou transformez-les en chutney !
 - **Tiges et épluchures saines** : bouillons de légumes maison, puis retour direct au **tas de compost** (boucle complète du sol vivant).
 
-:::attention Les seules parties réellement toxiques à ne jamais manger
-Ne consommez jamais les **feuilles et tiges des *Solanum*** (tomate, pomme de terre, aubergine — riches en glycoalcaloïdes stéroïdiens toxiques ; les feuilles de poivron *Capsicum annuum* n'en contiennent pas), les **limbes verts des feuilles de rhubarbe** (acide oxalique, seuls les pétioles se consomment), ni une **courge/courgette au goût amer** (cucurbitacine, voir [chapitre 8.2](/cours/quatre-saisons-et-graines)).
+:::attention Les principales parties toxiques à ne jamais consommer
+Ne consommez jamais les **feuilles et tiges des *Solanum*** (tomate, pomme de terre, aubergine — riches en glycoalcaloïdes stéroïdiens toxiques ; les feuilles de poivron *Capsicum annuum* n'en contiennent pas), les **pommes de terre verdies ou germées** (α-solanine et α-chaconine), les **haricots crus** (lectines / phasine toxiques avant cuisson 10 min à l'eau bouillante), les **fanes de panais** (riches en furanocoumarines phototoxiques, contrairement aux fanes de carottes), les **limbes verts des feuilles de rhubarbe** (acide oxalique, seuls les pétioles se consomment), ni une **courge/courgette au goût amer** (cucurbitacine, voir [chapitre 8.2](/cours/quatre-saisons-et-graines)).
 :::
 
 ## Atelier pratique : calculateur de saumure & association de méthodes

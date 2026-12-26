@@ -343,7 +343,7 @@ function initFruitsDirectory() {
     const pollTip =
       poll === "autofertile"
         ? "Toutes les espèces affichées fructifient seules (1 seul plant suffit)."
-        : "Pour les fruitiers à pollinisation croisée (pommier, poirier, baie de mai, kiwi, châtaignier, noisetier), associez 2 variétés fleurissant en même temps.";
+        : "Pour les fruitiers à pollinisation croisée (pommier, poirier, baie de mai, châtaignier, noisetier), associez 2 variétés fleurissant en même temps (et pour le kiwi, espèce dioïque, 1 pied mâle + 1 pied femelle ou une variété autofertile).";
 
     guideOut.innerHTML = `
       <div class="animal-guide-result">

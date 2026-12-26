@@ -40,7 +40,7 @@ options = [
   "Parce que le gel détruit les fibres cellulosiques de la paroi, libérant des glucides de réserve."
 ]
 correct_index = 1
-explanation = "Cette cryoprotection naturelle (hydrolyse de l'amidon chez panais/carotte/choux, dépolymérisation des fructanes chez le poireau et les chicorées) augmente les sucres solubles de +30 à +60 %, abaissant le point de congélation tout en sublimant la saveur."
+explanation = "Cette cryoprotection naturelle (hydrolyse de l'amidon chez le panais et les choux, accumulation directe de sucres solubles chez la carotte et l'épinard, dépolymérisation des fructanes chez le poireau et les chicorées) augmente les sucres solubles de +30 à +60 %, abaissant le point de congélation tout en sublimant la saveur."
 
 [[questions]]
 id = "hiv-q4"

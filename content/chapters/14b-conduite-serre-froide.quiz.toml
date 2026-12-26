@@ -40,7 +40,7 @@ options = [
   "L'arrosage matinal abaisse la température du sol et déclenche la coulure des fleurs."
 ]
 correct_index = 1
-explanation = "La viabilité du pollen de tomate chute fortement au-delà de 32–34 °C, jusqu'à une stérilité quasi totale dès 35 °C : poser un filet d'ombrage à l'extérieur ou blanchir la bâche au blanc de Meudon abaisse la température de 5 à 7 °C."
+explanation = "La viabilité du pollen de tomate chute fortement au-delà de 32–34 °C, jusqu'à une stérilité quasi totale dès 35 °C : poser un filet d'ombrage à l'extérieur ou blanchir la bâche au blanc horticole abaisse la température de 5 à 7 °C."
 
 [[questions]]
 id = "ser-q4"

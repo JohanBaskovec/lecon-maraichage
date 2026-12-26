@@ -48,18 +48,18 @@ if (host) {
     }
 
     if (s.ruminants) {
-      steps.push("Ovins / caprins / bovins / porcs : déclaration obligatoire à l'EDE dès le 1ᵉʳ animal, boucles auriculaires et registre d'élevage ; vétérinaire sanitaire et prophylaxies obligatoires dès le 1ᵉʳ bovin, dès 6 ovins/caprins de plus de 6 mois ou au-delà d'1 porc.");
+      steps.push("Ovins / caprins / bovins / porcs : déclaration obligatoire à l'EDE dès le 1ᵉʳ animal, identification (2 boucles dont 1 électronique pour ovins/caprins ; 2 boucles + passeport pour bovins ; tatouage/boucle pour porcs) et registre d'élevage ; vétérinaire sanitaire obligatoire dès le 1ᵉʳ bovin, ovin ou caprin (et dès 1 porc reproducteur ou 2 porcs charcutiers, arrêté du 23 juil. 2012) ; prophylaxies obligatoires dès le 1ᵉʳ bovin ou dès 6 ovins/caprins de plus de 6 mois (brucellose).");
       if (isSale) {
         steps.push("Vente de lait cru / fromages : déclaration DDPP (plus autorisation préfectorale spécifique, cheptel officiellement indemne, refroidissement < 4 °C et DLC 72 h pour le lait cru liquide ; voire agrément sanitaire), fromagerie conforme Paquet Hygiène (CE 852/853), PMS et autocontrôles Listeria / Salmonella / E. coli / Staphylococcus.");
         steps.push("Vente de viande (agneaux, chevreaux, veaux, porcs) : passage en abattoir agréé 100 % obligatoire.");
       } else {
         steps.push("Abattage familial (Code rural art. R. 214-73) : strictement INTERDIT pour les bovins (abattoir agréé obligatoire même en autoconsommation !) ; autorisé uniquement pour ovins, caprins et porcins élevés sur place, pour la consommation stricte du foyer (zéro vente ni don à des tiers), avec étourdissement + saignée immédiate obligatoires (règl. CE 1099/2009).");
-        warnings.push("Ruminants : même en autoconsommation, les obligations EDE, bouclage et registre d'élevage s'appliquent dès le 1ᵉʳ animal (vétérinaire sanitaire et prophylaxies dès le 1ᵉʳ bovin ou dès 6 ovins/caprins > 6 mois) ; gardez toujours au moins 2 animaux (espèce grégaire).");
+        warnings.push("Ruminants : même en autoconsommation, les obligations EDE, bouclage, registre d'élevage et désignation d'un vétérinaire sanitaire s'appliquent dès le 1ᵉʳ bovin, ovin ou caprin (prophylaxie brucellose dès 6 ovins/caprins > 6 mois) ; gardez toujours au moins 2 animaux (espèce grégaire).");
       }
     }
 
     if (s.equides) {
-      steps.push("Équidés (âne / cheval) : puce électronique + livret SIRE (IFCE) + déclaration de lieu de détention obligatoire + assurance responsabilité civile spécifique (et abattage familial strictement interdit).");
+      steps.push("Équidés (âne / cheval) : puce électronique + livret SIRE (IFCE) + déclaration de lieu de détention obligatoire + registre d'élevage (vétérinaire sanitaire obligatoire dès 3 équidés) + assurance responsabilité civile spécifique (et abattage familial strictement interdit).");
     }
 
     const hasLivestockWithManure = s.poules || s.ruminants || s.equides;

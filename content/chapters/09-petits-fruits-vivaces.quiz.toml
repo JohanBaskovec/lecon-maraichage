@@ -47,7 +47,7 @@ options = [
   "Parce que les aromatiques ligneuses exigent un sol acide et ombragé que ne tolèrent pas les fraisiers."
 ]
 correct_index = 1
-explanation = "Chaque vivace reflète son milieu d'origine : lisière forestière fraîche et humifère pour fraisiers, framboisiers et persil ; garrigue sèche, drainante et ensoleillée pour thym, romarin et sauge, dont un excès d'azote dilue les huiles essentielles."
+explanation = "Chaque plante reflète ses exigences écologiques : sol frais et humifère (milieu de lisière forestière pour les fraisiers et framboisiers, également apprécié du persil bisannuel) ; garrigue sèche, drainante et ensoleillée pour les vivaces méditerranéennes (thym, romarin, sauge), dont un excès d'azote dilue les huiles essentielles."
 
 [[questions]]
 id = "viv-q5"

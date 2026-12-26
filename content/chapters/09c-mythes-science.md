@@ -36,9 +36,9 @@ Un bon extrait fermenté doit être brassé chaque jour et filtré dès que les 
 - **Coquilles d'œufs broyées contre le « cul noir » ou les limaces** : le carbonate de calcium des coquilles met **des années** à se dissoudre dans le sol (aucun effet sur le cul noir de l'été, qui vient de l'arrosage irrégulier), et les limaces glissent sur leur mucus sans se couper dessus. Au compost broyées très finement, elles apportent simplement un peu de calcium à long terme.
 - **Bicarbonate de soude contre l'oïdium** : substance de base autorisée dont le pH alcalin perturbe temporairement les spores de surface de l'oïdium, mais à trop forte dose il peut brûler le feuillage et accumuler du **sodium (Na⁺)** nuisible à la structure argileuse du sol. Privilégiez le paillage, l'arrosage régulier au pied ou, en dernier recours, une spécialité de biocontrôle au **bicarbonate de potassium** (AMM/EAJ, sans ajout de savon noir).
 
-## 4. Buttes hautes & lasagnes vs planches permanentes plates
+## 4. Buttes hautes (*Hügelkultur*) vs planches permanentes plates
 
-Les grandes buttes en dôme (type *Hügelkultur* avec troncs enfouis) sont devenues très populaires. Sont-elles adaptées à tous les jardins ? La physique de l'évaporation répond clairement :
+Les grandes buttes en dôme (type *Hügelkultur* avec troncs enfouis) sont devenues très populaires. Sont-elles adaptées à tous les jardins ? La physique de l'évaporation répond clairement *(à ne pas confondre avec le simple démarrage plat sur carton + compost mûr vu au [chapitre 3.1](/cours/tracer-une-planche), qui s'affaisse en une saison en planche plate)* :
 
 {{figure:essai-comparatif-planches.webp|Planche 2 — Coupe comparée sous le soleil d'été : à gauche, une planche permanente plate de 80 cm sous paillis garde une humidité profonde et homogène pour les racines ; à droite, une haute butte pentue expose une grande surface au vent et au soleil, séchant rapidement sur ses flancs.|Illustration aquarelle en coupe comparant une planche plate paillée humide et une haute butte de terre sèche et craquelée}}
 

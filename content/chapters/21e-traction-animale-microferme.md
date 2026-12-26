@@ -10,11 +10,11 @@ Oubliez l'image archaïque du lourd labour à la charrue ! En maraîchage bio mo
 - **Buttage propre** (pommes de terre, poireaux, maïs) en un passage rapide sans épuiser le dos.
 - **Préparation superficielle** (herse étrille, cultivateur léger à dents souples, griffage de faux-semis) et **arrachage** des pommes de terre.
 - **Transport silencieux** : charrette maraîchère pour rentrer les caisses de récolte ou apporter le compost dans les allées.
-- **Impact sol remarquable** : contrairement aux 2 à 3 tonnes d'un tracteur, un âne (250–350 kg) ou un cheval de trait léger (550–750 kg) marche **dans les passe-pieds** sans créer de semelle profonde s'il travaille sur sol ressuyé, et restitue **6 à 10 tonnes de fumier pailleux par an** (pour un cheval).
+- **Impact sol remarquable** : contrairement aux 2 à 3 tonnes d'un tracteur, un âne (250–350 kg), un petit cheval rustique ou un cheval de trait léger (450–750 kg) marche **dans les passe-pieds** sans créer de semelle profonde s'il travaille sur sol ressuyé, et restitue **6 à 10 tonnes de fumier pailleux par an** (pour un cheval).
 
 ## 2. Âne maraîcher vs cheval de trait léger : quelle surface ?
 
-| Critère | Âne / mulet maraîcher | Cheval de trait léger (Comtois, Breton, Cob Normand, Haflinger, Fjord, Mérens) |
+| Critère | Âne / mulet maraîcher | Cheval de trait léger (Comtois, Cob Normand, Postier Breton) ou petit cheval rustique (Haflinger, Fjord, Mérens) |
 | --- | --- | --- |
 | **Surface maraîchère cohérente** | **0,3 à 1 hectare** | **0,8 à 2,5 hectares** |
 | **Effort de traction** | Travaux légers à moyens : binage, buttage, hersage fin, portage | Travaux moyens à lourds : porte-outils (Kassine, Bucher), buttage lourd, arrachage, charrette lourde |
@@ -26,7 +26,7 @@ Oubliez l'image archaïque du lourd labour à la charrue ! En maraîchage bio mo
 
 ### Les outils modernes : porte-outils et harnais sur mesure
 
-- **Le porte-outils maraîcher sur roues (type Kassine, Neo-Bucher)** : châssis léger où l'on clipse en 30 secondes des dents de binage, disques butteurs, lames sarcleuses ou socs arracheurs, guidé avec une précision centimétrique derrière l'animal.
+- **Le porte-outils maraîcher sur roues (type Kassine, Néo-Bucher)** : châssis léger où l'on clipse en 30 secondes des dents de binage, disques butteurs, lames sarcleuses ou socs arracheurs, guidé avec une précision centimétrique derrière l'animal.
 - **Le harnais (collier ou bricole) ajusté sur mesure** : un collier mal adapté blesse les épaules en quelques heures et rend l'animal rétif. Faites toujours vérifier l'ajustement par un bourrelier ou un formateur en traction animale.
 
 ## 3. La réalité 365 jours par an : avantages vs inconvénients sans filtre
@@ -37,7 +37,7 @@ Un motoculteur ou un tracteur s'éteint d'un tour de clé en novembre et ne coû
 
 - **Le temps de soins & d'attelage** : compter 20 à 30 minutes pour préparer, brosser, curer les pieds et atteler avant 1 à 2 heures de travail, puis 20 minutes pour dételer et soigner — **non rentable pour une mini-parcelle de 300 m²** !
 - **L'emprise foncière cachée** : il faut **1 à 1,5 ha de prairie** (clôturée, abritée, avec eau) pour nourrir un cheval (et **un compagnon** — jamais un équidé seul !). Si vous n'avez que 2 000 m² au total, la traction animale propre n'est pas réaliste : mieux vaut faire appel à un **prestataire local en traction animale** deux fois par an !
-- **La courbe d'apprentissage** : on ne « pilote » pas un cheval comme une machine. Il faut impérativement se former (CS Utilisateur de Chevaux Attelés, stages Prommata / France Trait) avant d'atteler seul près de légumes fragiles.
+- **La courbe d'apprentissage** : on ne « pilote » pas un cheval comme une machine. Il faut impérativement se former (CS Utilisateur de Chevaux Attelés, stages Prommata / SFET / Hippotese / IFCE) avant d'atteler seul près de légumes fragiles.
 - **La santé & le pied** : parage ou ferrure toutes les 6 à 8 semaines, dentiste équin annuel, suivi parasitaire par **coproscopie** (pour éviter les vermifuges systématiques toxiques pour le sol — [Ch. 21.1](/cours/fumiers-et-amendements-animaux)).
 
 :::terrain Quand la traction animale est-elle vraiment le bon choix ?

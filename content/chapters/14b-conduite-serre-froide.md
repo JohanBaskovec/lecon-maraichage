@@ -8,7 +8,7 @@ Avant même d'y planter la première laitue, quatre choix de conception déciden
 2. **L'orientation** :
    - **Nord–Sud** (recommandé en France) : la lumière d'été baigne équitablement le côté est le matin et le côté ouest l'après-midi, évitant qu'un rang de tomates n'ombre toute la serre.
    - **Est–Ouest** : intéressant uniquement pour les petits tunnels dédiés aux **cultures hivernales** aux latitudes nordiques (le soleil bas d'hiver entre par tout le grand côté sud).
-3. **Les ouvrants latéraux à manivelle (enrouleurs)** : dès que le tunnel dépasse **8 à 10 mètres de long**, deux portes aux pignons ne suffisent plus à évacuer la chaleur estivale. Les côtés relevables sur 1,20 m créent un **effet cheminée latéral** doux qui évacue la chaleur et l'humidité sans coucher les plants !
+3. **Les ouvrants latéraux à manivelle (enrouleurs)** : dès que le tunnel dépasse **8 à 10 mètres de long**, deux portes aux pignons ne suffisent plus à évacuer la chaleur estivale. Les côtés relevables sur 1,20 m créent une **ventilation transversale** douce (et un véritable **effet cheminée** lorsqu'ils sont combinés aux portes/ouvrants hauts des pignons ou à un faîtage ouvrant) qui évacue la chaleur et l'humidité sans coucher les plants !
 4. **L'ancrage anti-tempête** : enterrez toujours la bâche dans une tranchée périphérique de **35 à 40 cm** (ou fixez-la sur clips pro sur tube bas) et tendez-la **par une journée chaude (> 20 °C)** : posée par temps froid, elle flottera au vent dès le mois de mai et se déchirera par battement.
 
 ## 2. Physique de l'aération, de la condensation & de la double couverture
@@ -43,7 +43,7 @@ Dès que la température sous tunnel atteint **32 à 35 °C** pendant plusieurs 
 - Les fruits exposés au soleil direct subissent des **brûlures solaires** (taches blanches parcheminées) et des désordres calciques (**nécrose apicale / cul noir**).
 
 **Les 3 parades estivales efficaces :**
-1. **Ombrage par l'EXTÉRIEUR** : posez un filet d'ombrage 35–45 % *au-dessus* de la bâche (jamais à l'intérieur : une fois le rayonnement solaire passé dans la serre, la chaleur y reste piégée !) ou pulvérisez du **blanc horticole** (lait de craie / blanc de Meudon) en juin — il abaisse la température de **5 à 7 °C** et disparaît naturellement avec les pluies d'automne.
+1. **Ombrage par l'EXTÉRIEUR** : posez un filet d'ombrage 35–45 % *au-dessus* de la bâche (jamais à l'intérieur : une fois le rayonnement solaire passé dans la serre, la chaleur y reste piégée !) ou pulvérisez du **blanc horticole d'ombrage** (craie formulée avec un liant naturel — le blanc de Meudon pur sans liant est lessivé dès le premier orage ; **ne jamais utiliser de chaux**, qui dégrade les stabilisants UV du film PE) en juin — il abaisse la température de **5 à 7 °C** et s'estompe naturellement avec les pluies d'automne.
 2. **Ouverture intégrale 24 h/24** de fin mai à mi-septembre (pignons + côtés relevés nuit et jour dès que les nuits dépassent 13 °C).
 3. **Paillage clair (paille de blé) + brumisation ponctuelle des allées** à midi lors des pics > 38 °C pour faire baisser la température par évaporation (sans mouiller le feuillage !).
 

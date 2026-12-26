@@ -38,7 +38,7 @@ Les bulbes d'Allioïdées (Amaryllidacées / ex-Alliacées) sont pilotés par de
 ### 1) La photopériode (pourquoi les oignons ne grossissent pas s'ils sont semés trop tard)
 La formation du bulbe d'oignon (*bulbaison*) n'est pas déclenchée par l'âge de la plante, mais par la **durée du jour** (typiquement **> 14 à 15 heures** pour les variétés de garde européennes, autour de mai–juin).
 - **Conséquence pratique** : plus le plant possède de **feuilles bien développées avant le 21 juin** (chaque feuille correspond à une tunique interne du futur bulbe !), plus l'oignon sera gros ! Un oignon semé trop tard (fin avril) n'a que 3 feuilles en juin et forme une minuscule bille.
-- **Semis en mini-mottes (février-mars) vs bulbilles** : semer 4 à 5 graines d'oignon par mini-motte de 4 cm en février puis repiquer la touffe entière tous les 25 cm (technique dite *multi-semis* de Charles Dowding) donne des oignons plus sains, beaucoup moins chers et **zéro montée à graines** !
+- **Semis en mini-mottes (février-mars) vs bulbilles** : semer 4 à 5 graines d'oignon par mini-motte de 4 cm en février puis repiquer la touffe entière tous les 25 cm (technique dite *multi-semis* de Charles Dowding) donne des oignons plus sains, beaucoup moins chers et une **montée à graines quasi nulle** !
 
 ### 2) La vernalisation (pourquoi certaines bulbilles montent en fleur dès mai)
 L'oignon est une **bisannuelle** : si une jeune bulbille dépasse **18–20 mm de diamètre** et subit une période froide prolongée (2 à 10 °C au printemps), son bourgeon interne s'induit en fleur (*vernalisation*). Il émet une haute tige creuse dure au centre et ne se conserve plus du tout !

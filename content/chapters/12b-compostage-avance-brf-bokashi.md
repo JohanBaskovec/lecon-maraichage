@@ -9,7 +9,7 @@ Ce chapitre ouvre le capot microbiologique des **quatre grandes filières de tra
 Développée à l'université de Californie à Berkeley, cette méthode produit un compost sombre, hygiénisé (graines d'adventices et majorité des pathogènes courants comme le mildiou détruits — mais jamais les racines atteintes de hernie du chou, dont les spores résistent souvent au compostage domestique) en **moins de trois semaines**, grâce au pilotage rigoureux de quatre paramètres physiques :
 
 1. **Un volume critique minimal de 1 m³** (environ 1 m × 1 m × 1 m monté **d'un seul coup**, jamais au compte-gouttes !). En dessous de 0,8 m³, les déperditions thermiques par les parois empêchent le cœur de dépasser 45 °C.
-2. **Un rapport C/N précis de 25 à 30** : comptez environ **2/3 de matières brunes carbonées** (paille hachée, feuilles mortes broyées, broyat fin, carton non imprimé) pour **1/3 de matières vertes très azotées en volume** (tontes fraîches, fanes vertes, marc de café, fientes diluées). *(Remarque : un **fumier frais déjà pailleux** possède d'emblée un C/N proche de 20–30 : il monte en température presque seul ou mêlé à une petite part de matière brune, mais ne joue pas le rôle d'activateur azoté pour 2/3 de paille sèche !)*
+2. **Un rapport C/N précis de 25 à 30** : comptez environ **2/3 de matières brunes carbonées** (paille hachée, feuilles mortes broyées, broyat fin, carton non imprimé) pour **1/3 de matières vertes très azotées en volume** (tontes fraîches, fanes vertes, marc de café, ou fientes de volaille en faible proportion — ≤ 5–10 % du volume car très concentrées en azote). *(Remarque : un **fumier frais déjà pailleux** possède d'emblée un C/N proche de 20–30 : il monte en température presque seul ou mêlé à une petite part de matière brune, mais ne joue pas le rôle d'activateur azoté pour 2/3 de paille sèche !)*
 3. **Une granulométrie fine (1 à 5 cm)** et une **humidité d'éponge essorée (50–60 %)** : une poignée pressée fort forme un bloc humide et laisse perler une seule goutte d'eau.
 4. **Le calendrier de retournement** :
    - **Jours 1 à 4** : ne touchez à rien — les bactéries mésophiles puis **thermophiles** font grimper le cœur entre **55 et 65 °C**.
@@ -36,7 +36,7 @@ Contrairement aux vers de terre *anéciques* du jardin (qui creusent des galerie
   1. **Température entre 15 et 25 °C** (sous 5 °C ils entrent en **dormance** et ne gèlent qu'à **≤ 0 °C** ; au-dessus de 30 °C ils fuient et meurent vers **35 °C** : placez le bac à l'abri, garage, cellier ou cuisine).
   2. **Règle des 30 % de carton brun déchiré** (rouleaux de papier toilette, boîtes à œufs) à chaque apport d'épluchures : absorbe l'excès d'humidité et équilibre le C/N.
   3. **Éviter les excès d'agrumes, ail/oignon crus, viandes, laitages et plats salés**.
-  4. **Récupérer le « lombrithé »** (jus au robinet inférieur) uniquement comme léger complément liquide **dilué à 1 pour 10** dans l'eau d'arrosage, et jamais stocké fermé (il tourne en anaérobie).
+  4. **Récupérer le « lombrithé » (percolat / lixiviat au robinet inférieur)** uniquement s'il est sans mauvaise odeur, comme léger complément liquide **dilué à 1 pour 10 au pied des plantes** (jamais en pulvérisation sur feuillage comestible, ni stocké fermé où il tourne en anaérobie).
 
 ## 3. Le bokashi : valoriser 100 % des restes de cuisine (y compris cuits !)
 

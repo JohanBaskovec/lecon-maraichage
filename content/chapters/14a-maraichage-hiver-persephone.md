@@ -5,8 +5,8 @@ Pour la grande majorité des jardiniers débutants, le potager s'arrête fin oct
 En hiver, ce n'est pas d'abord le froid qui empêche une laitue ou un épinard de pousser : c'est le **manque de lumière**.
 
 - Dès que la durée du jour passe sous la barre des **10 heures de lumière quotidienne**, la photosynthèse nette devient trop faible pour fabriquer de nouveaux tissus végétaux. La plante entre en **dormance lumineuse** : elle survit, elle garde ses feuilles vertes, mais elle **ne grossit presque plus**.
-- En France métropolitaine (latitudes 43°N à 50°N), cette **période de Perséphone** s'étend grossièrement de **début novembre à début ou mi-février** (environ **14 à 15 semaines** dans la moitié Nord, de fin octobre à mi-février, et **12 semaines** sur le pourtour méditerranéen, vers le 10 novembre au 3 février).
-- **Conséquence stratégique fondamentale** : un potager d'hiver n'est **pas** un jardin de croissance hivernale — c'est un **garde-manger vivant sur pied** ! Vos légumes d'hiver doivent atteindre **75 à 90 % de leur taille adulte AVANT le 10 novembre**, afin que vous puissiez simplement venir les cueillir au fur et à mesure de novembre à mars.
+- En France métropolitaine (latitudes 42°N à 51°N), cette **période de Perséphone** s'étend grossièrement de **fin octobre / début novembre à début ou mi-février** (environ **14 à 16 semaines** dans la moitié Nord, de fin octobre à mi-février, et **12 semaines** sur le pourtour méditerranéen, vers le 10 novembre au 3 février).
+- **Conséquence stratégique fondamentale** : un potager d'hiver n'est **pas** un jardin de croissance hivernale — c'est un **garde-manger vivant sur pied** ! Vos légumes d'hiver doivent atteindre **75 à 90 % de leur taille adulte AVANT l'entrée en période de Perséphone** (fin octobre dans la moitié Nord, début novembre au centre, vers le 10 novembre sur le pourtour méditerranéen), afin que vous puissiez simplement venir les cueillir au fur et à mesure de novembre à mars.
 
 {{schema:fenetre-persephone}}
 
@@ -18,15 +18,16 @@ Comment un chou kale, une mâche ou un panais survivent-ils à **−12 °C ou �
 
 ### L'antigel cellulaire naturel (cryoprotection)
 À l'approche des premières nuits fraîches de l'automne (< 5 °C), les plantes rustiques déclenchent une cascade biochimique spectaculaire :
-1. Elles convertissent leurs réserves glucidiques en **sucres solubles** (saccharose, glucose, fructose) — par **hydrolyse de l'amidon** (panais, carotte, choux) ou par **dépolymérisation des fructanes déjà stockés** (poireau, chicorée, oignon, topinambour) — et accumulent des acides aminés protecteurs (proline).
+1. Elles enrichissent leur sève en **sucres solubles** (saccharose, glucose, fructose) — par **hydrolyse de l'amidon** (panais, choux), par **accumulation directe de saccharose et d'hexoses** (carotte — dont la racine mature contient très peu d'amidon —, épinard, mâche) ou par **dépolymérisation des fructanes déjà stockés** (poireau, chicorée, oignon, topinambour) — et accumulent des acides aminés protecteurs (proline).
 2. Cette concentration en sucres abaisse le point de congélation de la sève vacuolaire (comme du sel sur une route, mais en version gastronomique !) et stabilise les membranes cellulaires.
 3. Si la température descend tout de même sous −3 °C, la plante laisse l'eau geler **dans les espaces intercellulaires** (entre les cellules, pas à l'intérieur), ce qui protège le cytoplasme vivant.
 
 **Résultat culinaire exceptionnel :** après deux ou trois vraies gelées blanches, la teneur en sucres solubles des **panais, carottes, poireaux, épinards, mâches et choux de Bruxelles** bondit de **+30 à +60 %** ! C'est le meilleur moment de l'année pour les goûter.
 
-### Gel blanc radiatif vs gel noir advectif
-- **Gel blanc (radiatif)** : nuit calme, ciel parfaitement dégagé, air humide → le sol perd sa chaleur par rayonnement infrarouge vers le ciel et une fine gelée blanche recouvre les feuilles. Un **voile P17** (+1 à +2 °C en simple, +2 à +3 °C doublé) ou un **châssis vitré** (+2 à +3 °C la nuit) freine les pertes radiatives et protège les feuilles sensibles.
-- **Gel noir (advectif)** : vent sec et glacial venu du nord-est (type Moscou-Paris) avec des températures négatives jour et nuit. Le vent arrache l'eau des feuilles alors que le sol gelé empêche les racines de boire : c'est la **sécheresse hivernale**. Seule une **double protection coupe-vent** (tunnel + P30 ou haie brise-vent + cloche) sauve les cultures tendres.
+### Gel radiatif (souvent gelée blanche) vs gel advectif (souvent gelée noire)
+*(La distinction « gelée blanche » vs « gelée noire » dépend de l'humidité de l'air — formation de givre ou non au point de rosée —, mais en pratique les deux grands régimes météorologiques s'y associent fortement :)*
+- **Gel radiatif (typiquement gelée blanche en air humide)** : nuit calme, ciel parfaitement dégagé → le sol perd sa chaleur par rayonnement infrarouge vers le ciel et, si l'air est humide, une fine gelée blanche recouvre les feuilles (un gel radiatif en air très sec peut toutefois être « noir », sans givre). Un **voile P17** (+1 à +2 °C en simple, +2 à +3 °C doublé) ou un **châssis vitré** (+2 à +3 °C la nuit) freine les pertes radiatives et protège les feuilles sensibles.
+- **Gel advectif (souvent gel noir en air sec)** : masse d'air glacial et vent sec venu du nord-est (type Moscou-Paris) avec des températures négatives jour et nuit. Le vent arrache l'eau des feuilles alors que le sol gelé empêche les racines de boire : c'est la **sécheresse hivernale**. Seule une **double protection coupe-vent** (tunnel + P30 ou haie brise-vent + cloche) sauve les cultures tendres.
 
 ## 3. La règle d'or absolue : ne JAMAIS toucher un feuillage gelé !
 

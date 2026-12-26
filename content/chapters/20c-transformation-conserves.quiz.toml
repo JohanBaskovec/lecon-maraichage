@@ -27,7 +27,7 @@ options = [
   "Pour élever le point d'ébullition du coulis au-dessus de 105 °C au bain-marie."
 ]
 correct_index = 1
-explanation = "Certaines tomates anciennes très mûres montent vers pH 4,6–4,8 : ajouter 1 c. à soupe de jus de citron en bouteille standardisé à 5 % (jamais de citron frais à acidité variable ! — ou 1/4 c. à café d'acide citrique) par pot de 500 mL abaisse le pH sous 4,3 et élimine tout risque botulique au bain-marie !"
+explanation = "Certaines tomates anciennes très mûres montent vers pH 4,6–4,8 : ajouter 1 c. à soupe de jus de citron en bouteille standardisé à 5 % (jamais de citron frais à acidité variable ! — ou ¼ c. à café d'acide citrique) par pot de 500 mL abaisse le pH sous 4,3 et élimine tout risque botulique au bain-marie !"
 
 [[questions]]
 id = "tra-q3"

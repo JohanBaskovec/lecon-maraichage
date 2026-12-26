@@ -17,16 +17,16 @@ L'asperge est la reine des vivaces potagères : une seule planche de 4 m (10 gri
 - **Patience obligatoire (le secret de la longévité)** :
   - **Année 1** : **zéro récolte** ! Laissez pousser le beau feuillage plumeux (« fougères ») qui fabrique les réserves dans la griffe.
   - **Année 2** : récolte symbolique de 15 jours maximum (ou aucune).
-  - **Années 3 à 15** : récolte abondante pendant **6 à 8 semaines** (d'avril à début juin), puis arrêt impératif vers le **15 juin** pour laisser les tiges se développer tout l'été et recharger la griffe ! Coupez le feuillage sec uniquement en novembre (ou février) et apportez 2 cm de compost.
+  - **Années 3 à 15** : récolte abondante pendant **6 à 8 semaines** (d'avril à début juin), puis arrêt impératif vers le **15 juin** pour laisser les tiges se développer tout l'été et recharger la griffe ! Coupez le feuillage sec uniquement en novembre (ou février) et apportez une fine couche d'entretien de **0,5 à 1 cm de compost mûr** (2 à 5 kg/m²/an, voire un an sur deux en sol déjà riche, afin d'éviter la surcharge en phosphore).
 - **Astuce verte vs blanche** : l'asperge **verte** (récoltée au soleil sans buttage) demande 5 fois moins de travail que la blanche buttée, et est deux fois plus riche en vitamines et antioxydants !
 
-### B. L'artichaut & le cardon (Astéracées vivaces, 4 à 6 ans)
-- **Installation** : par **œilletons** (rejets latéraux prélevés avec talon sur un vieux pied en mars–avril) en sol profond, riche et drainant, à **90 cm–1 m** en tous sens.
+### B. L'artichaut (vivace 4 à 6 ans) & son cousin le cardon
+- **Artichaut (*Cynara cardunculus* var. *scolymus*) — installation par œilletons** : prélevez des rejets latéraux avec talon sur un vieux pied en mars–avril en sol profond, riche et drainant, à **90 cm–1 m** en tous sens. *(Son proche cousin le **cardon**, *C. cardunculus* var. *altilis*, bien que botaniquement vivace, se conduit presque toujours **en annuelle par semis** au printemps afin d'éviter une montée à graines précoce après vernalisation hivernale qui rendrait ses côtes creuses et fibreuses.)*
 - **Protection hivernale** : rustique jusqu'à −7/−8 °C (le vrai ennemi n'est pas le froid sec, mais l'**eau gelée dans le cœur** !). En novembre, liez les feuilles, buttez la base et couvrez d'un manteau de feuilles sèches ou paille recouvert d'une tuile ou cloche aérée pour écarter la pluie.
 - **Renouvellement** : une touffe s'épuise après 4–5 ans ; prélevez chaque printemps 2 beaux œilletons pour renouveler gratuitement votre rang !
 
 ### C. Le chou perpétuel Daubenton (*Brassica oleracea* var. *ramosa*)
-Un buisson de chou qui pousse **tout seul toute l'année**, ne fait presque jamais de fleur et produit en continu des centaines de petites pousses tendres au goût fin de chou-brocoli — **même en plein mois de janvier par −10 °C** !
+Un buisson de chou qui pousse **tout seul toute l'année**, ne fait presque jamais de fleur et fournit des centaines de petites pousses tendres au goût fin de chou-brocoli — **qui résistent jusqu'à −10 °C et restent récoltables même en plein mois de janvier** (la croissance repartant dès les redoux) !
 - **Multiplication éclair** : il se bouture en 15 jours en piquant simplement un jeune rameau latéral de 15 cm en terre humide au printemps ou en septembre !
 - **Conduite** : 1 pied couvre 1 m² ; prélevez régulièrement les pousses latérales (ce qui stimule de nouvelles ramifications) et renouvelez par bouture tous les 4–5 ans.
 
