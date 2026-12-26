@@ -445,4 +445,18 @@ const DIAGRAMS: &[DiagramPlate] = &[
         caption: "Schéma 16.6 — Du manuel pur (< 1 500 m²) aux outils sur batterie (0,1–0,35 ha), au porte-outils à herse rotative superficielle 3 cm (0,3–1 ha) jusqu'au tracteur en voies fixes (> 1 ha, roues uniquement dans les passe-pieds).",
         alt: "Planche didactique Deyrolle aquarelle comparant quatre niveaux de mécanisation maraîchère : 1. Manuel (< 1 500 m²) avec grelinette et houe maraîchère, 2. Batterie (0,1–0,35 ha) avec brouette électrique et broyeur, 3. Porte-outils (0,3–1 ha) avec herse rotative superficielle 3 cm, 4. Tracteur voies fixes (> 1 ha) roulant uniquement dans les passe-pieds enherbés sans tasser la planche.",
     },
+    DiagramPlate {
+        id: "bioessai-fumier-securite",
+        file: "schema-bioessai-fumier-securite.webp",
+        title: "Sécurité des fumiers : bio-essai du haricot en godet & délais sanitaires",
+        caption: "Schéma 21.1 — Comparer un pot témoin (100 % terre) et un pot test (50 % terre + 50 % fumier) aux premières feuilles trifoliées (14–21 j) pour démasquer les herbicides persistants, et respecter les 3 verrous sanitaires avant récolte.",
+        alt: "Planche didactique Deyrolle aquarelle et vectorielle montrant deux godets de haricots côte à côte : à gauche le pot témoin (100 % terre) aux feuilles trifoliées planes et tige droite ; à droite le pot test (50 % terre + 50 % fumier contaminé à l'aminopyralide/clopyralide) aux feuilles vrillées en griffe et tige tordue (à ne pas étaler au potager). En bas, les 3 verrous sanitaires : 1. compostage 55–65 °C pendant au moins 2 semaines (3 retournements) ou 6–12 mois lent, 2. délais de 90 jours (légumes hors-sol) et 120 jours (légumes crus au sol) pour fumier peu mûr, 3. vigilance vermifuges (2–4 semaines) et zéro fumier frais sur carottes, oignons et ail.",
+    },
+    DiagramPlate {
+        id: "paturage-tournant-dynamique",
+        file: "schema-paturage-tournant-dynamique.webp",
+        title: "Pâturage tournant dynamique : hauteur d'herbe (6–8 cm), larves L3 & rotation sur 8 à 12 paddocks",
+        caption: "Schéma 21.3 — Sortir les ruminants avant 6–8 cm d'herbe résiduelle pour éviter les ~80 % de larves L3 de strongles concentrées entre 0 et 5 cm, faire tourner 8 à 12 paddocks (25–40 j de repousse) et assainir par fauche ou repos long (≥ 60–90 j).",
+        alt: "Planche didactique Deyrolle en deux volets : à gauche, coupe verticale d'une prairie graduée de 0 à 20 cm comparant pâturage raisonné (entrée 15–20 cm, sortie à 6–8 cm, racines profondes) et surpâturage ras sous 5 cm (zone rouge où se concentrent ~80 % des larves L3 de strongles près des crottes) ; à droite, boucle de rotation sur 8 paddocks (P1 actif 3–4 jours, P2–P7 en repousse 25–40 jours, P8 fauché en foin ou repos sec ≥ 60–90 jours pour assainir), avec rappel que moutons et chèvres partagent les mêmes strongles, corsets sur fruitiers et bloc minéral sans cuivre pour les ovins.",
+    },
 ];

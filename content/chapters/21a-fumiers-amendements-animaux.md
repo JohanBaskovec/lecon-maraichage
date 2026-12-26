@@ -43,6 +43,8 @@ Récupérer gratuitement une remorque de fumier dans un centre équestre ou une 
 Si vous récupérez un fumier ou un foin dont l'origine non traitée n'est pas certifiée bio à 100 %, faites un **bio-essai simple en 14 à 21 jours** : remplissez 2 godets avec 50 % de votre terre + 50 % du fumier suspect, et 2 godets témoins avec votre terre seule. Semez 2 graines de **haricot** ou de **petit pois** dans chaque godet et observez jusqu'aux **premières feuilles trifoliées**. Si les jeunes feuilles sortent recroquevillées, épaissies ou en griffe dans les godets avec fumier alors que les témoins sont normaux, **n'étalez jamais ce fumier au potager** (réservez-le au gazon ou aux arbres ornementaux, les graminées y étant insensibles).
 :::
 
+{{schema:bioessai-fumier-securite}}
+
 ## Atelier pratique : calculateur & vérificateur de fumiers et amendements animaux
 
 Sélectionnez la source animale, l'état de maturité, votre surface et le type de culture envisagée pour calculer la dose exacte, les apports N-P-K et les alertes sanitaires :
