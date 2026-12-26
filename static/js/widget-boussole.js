@@ -97,17 +97,26 @@ function renderCompassSvg(cfg, hour) {
     `;
   } else if (cfg.obstacle === "west") {
     const ox = 60;
-    const baseEdgeX = ux >= 0 ? ox + 16 : ox;
-    const sdx = Math.max(-44, Math.min(110, ux * 58 * shadowScale));
-    const sdy = Math.max(-28, Math.min(28, uy * 26 * shadowScale));
-    const x1 = baseEdgeX;
-    const x2 = Math.max(12, Math.min(244, baseEdgeX + sdx));
-    const yTop2 = Math.max(28, 82 + sdy);
-    const yBot2 = Math.min(214, 136 + sdy);
-    shadowSvg = `<polygon points="${x1},82 ${x2.toFixed(1)},${yTop2.toFixed(1)} ${x2.toFixed(1)},${yBot2.toFixed(1)} ${x1},136" fill="rgba(35,38,32,0.22)"/>`;
+    const ow = 16;
+    const topY = 82;
+    const botY = 136;
+    // Scale horizontal shadow so it reaches the bed (x = 88) right at 16h (matching shadedRange [16, 19])
+    const sdx = Math.max(-44, Math.min(108, ux * 30 * shadowScale));
+    const sdy = Math.max(-28, Math.min(28, uy * 24 * shadowScale));
+    const xL = ox;
+    const xR = ox + ow;
+    const txL = Math.max(12, Math.min(244, xL + sdx));
+    const txR = Math.max(12, Math.min(244, xR + sdx));
+    const tyTop = Math.max(28, topY + sdy);
+    const tyBot = Math.min(214, botY + sdy);
+    const pts =
+      sdx >= 0
+        ? `${xL},${topY} ${txL.toFixed(1)},${tyTop.toFixed(1)} ${txR.toFixed(1)},${tyTop.toFixed(1)} ${txR.toFixed(1)},${tyBot.toFixed(1)} ${xR},${botY}`
+        : `${xR},${topY} ${txR.toFixed(1)},${tyTop.toFixed(1)} ${txL.toFixed(1)},${tyTop.toFixed(1)} ${txL.toFixed(1)},${tyBot.toFixed(1)} ${xL},${botY}`;
+    shadowSvg = `<polygon points="${pts}" fill="rgba(35,38,32,0.22)"/>`;
     obstacleSvg = `
-      <rect x="${ox}" y="82" width="16" height="54" rx="8" fill="#639A58" stroke="#2F5938" stroke-width="1.6"/>
-      <text x="${ox + 8}" y="75" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2F5938">Haie</text>
+      <rect x="${ox}" y="${topY}" width="${ow}" height="${botY - topY}" rx="8" fill="#639A58" stroke="#2F5938" stroke-width="1.6"/>
+      <text x="${ox + ow / 2}" y="75" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2F5938">Haie</text>
     `;
   }
 

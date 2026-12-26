@@ -354,7 +354,7 @@ if (host) {
       return {
         label: "Sol très acide",
         cls: "is-warn",
-        note: "Sous pH 5,6, les ions H⁺ et Al³⁺ saturent le CAH (la CEC effective de l'humus baisse), le phosphore (P) se bloque sur le fer et l'aluminium, et la vie bactérienne ralentit. Apportez du compost mûr et un amendement calcaire terrestre doux (calcaire broyé CaCO₃ ou dolomie si carence en Mg).",
+        note: "Sous pH 5,6, les ions H⁺ protonent l'humus (réduisant sa CEC variable) tandis que l'aluminium toxique Al³⁺ sature les sites restants du CAH à la place de Ca²⁺, Mg²⁺ et K⁺ ; le phosphore (P) se bloque sur le fer et l'aluminium, et la vie bactérienne ralentit. Apportez du compost mûr et un amendement calcaire terrestre doux (calcaire broyé CaCO₃ ou dolomie si carence en Mg).",
       };
     }
     if (ph < 6.2) {
@@ -788,7 +788,7 @@ if (host) {
         <strong class="calc-kpi-val">${cecScore} / 100</strong>
         <small>${
           state.ph < 5.8
-            ? "Sol acide : H⁺ et Al³⁺ réduisent la CEC variable de l'humus"
+            ? "Sol acide : H⁺ réduit la CEC variable de l'humus et Al³⁺ sature les sites"
             : state.humus >= 5
             ? "CAH riche : retient fortement Ca²⁺, K⁺, Mg²⁺, NH₄⁺"
             : "Humus modéré : augmentez le compost mûr"
