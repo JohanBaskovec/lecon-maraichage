@@ -27,7 +27,7 @@ La tradition jardinière enseigne depuis un siècle « d'habiller » les plants 
 - **Le vrai geste pro** : contentez-vous de **rafraîchir uniquement les pointes de racines trop longues (> 6–8 cm)** juste pour éviter qu'elles ne se replient vers le haut dans le trou du plantoir (gardez **80 % du chevelu racinaire intact**), et ne coupez que le bout des feuilles qui traîneraient par terre !
 - **Réussir la reprise et bloquer les vers du poireau (teigne / mineuse)** : un bref trempage des plants à racines nues 15 minutes dans l'eau fraîche aide simplement à les **réhydrater avant repiquage** (il ne protège pas des pontes). Plantez-les au fond d'un **sillon profond de 12 à 15 cm** sans tasser de terre dans le cœur, bornez au pied par un arrosage au goulot (qui colle la terre aux racines), et **posez immédiatement un filet anti-insectes maille 0,8 mm tendu sur arceaux SANS toucher le feuillage** jusqu'en novembre (sinon la mouche mineuse pond à travers la maille !) — c'est la **seule barrière physique réellement efficace** contre la teigne et la mouche mineuse du poireau.
 
-{{figure:poireau-oignon-curing.webp|Planche 2 — Maîtrise des Alliacées : à gauche, coupe d'un rang de poireaux repiqués au fond d'un sillon de 15 cm puis buttés progressivement pour blanchir un long fût ; à droite, séchage ventilé (curing) d'oignons jaunes et d'échalotes sur claie en bois à l'ombre.|Illustration aquarelle de poireaux buttés en sillon profond et d'oignons et échalotes séchant sur une claie à l'ombre}}
+{{figure:poireau-oignon-curing.webp|Planche 2 — Maîtrise des Allioïdées (Amaryllidacées) : à gauche, coupe d'un rang de poireaux repiqués au fond d'un sillon de 15 cm puis buttés progressivement pour blanchir un long fût ; à droite, séchage ventilé (curing) d'oignons jaunes et d'échalotes sur claie en bois à l'ombre.|Illustration aquarelle de poireaux buttés en sillon profond et d'oignons et échalotes séchant sur une claie à l'ombre}}
 
 ## 3. Oignon, échalote et ail : photopériode, vernalisation et « curing »
 
@@ -56,8 +56,8 @@ L'oignon est une **bisannuelle** : si une jeune bulbille dépasse **18–20 mm d
 3. Arrachez par **journée sèche et ensoleillée**, laissez ressuyer 24 h au sol puis terminez le **curing pendant 10 à 15 jours** sur une claie aérée **à l'abri de la pluie et du plein soleil brûlant** jusqu'à ce que le collet soit totalement sec, mince et parcheminé comme du papier.
 4. **Adaptez la température de stockage à l'espèce (ne confondez pas oignon et ail !)** : pour les **oignons et échalotes**, le pic de germination se situe autour de **10–15 °C** ; stockez-les donc **au sec et ventilés, le plus frais possible hors gel (idéalement 0–4 °C, 65–70 % HR)**. À l'inverse, **l'ail** fait exception : sa dormance se lève entre **4 et 10 °C** ; sans chambre froide professionnelle à **−1 / 0 °C**, l'ail se conserve le mieux **au sec et ventilé à 15–18 °C**.
 
-## Atelier interactif : maîtriser levées lentes, alliacées & garde
+## Atelier interactif : maîtriser levées lentes, Allioïdées & garde
 
 Résolvez cinq situations techniques typiques des carottes, panais, poireaux, oignons et ail :
 
-{{widget:atelier-racines-alliacees|Atelier maîtrise Racines & Alliacées : levée, photopériode & habillage}}
+{{widget:atelier-racines-alliacees|Atelier maîtrise Racines & Allioïdées (Amaryllidacées) : levée, photopériode & habillage}}

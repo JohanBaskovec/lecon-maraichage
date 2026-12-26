@@ -232,7 +232,7 @@ function initCropsDirectory() {
 const TOKEN_STOPWORDS = new Set(["les", "des", "une", "aux", "par", "sur", "pour", "avec", "sans", "dans", "vert", "doux", "rouge", "blanc", "noir", "jaune", "nain", "petit", "gros", "garde", "hiver", "printemps", "ete", "automne", "feuille", "feuilles", "fleur", "jets", "pomme", "terre", "douce", "annuelles", "vivaces", "non", "coureuse", "coureur", "tous", "mois", "cuba"]);
 const INVARIANT_S = new Set(["mais", "radis", "pois", "cassis", "panais"]);
 const XERIC_CROPS = new Set(["pois-chiche-lentille", "aromatiques-vivaces"]);
-const WATER_HUNGRY_CROPS = new Set(["celeri", "courgette", "courge", "concombre", "carotte", "laitue", "epinard", "poireau", "fraisier", "fraise", "chou-fleur", "chou-pomme-kale", "chou-bruxelles"]);
+const WATER_HUNGRY_CROPS = new Set(["celeri", "courgette", "courge-potimarron", "concombre", "carotte", "laitue", "epinard", "poireau", "fraise", "chou-fleur", "chou-pomme-kale", "chou-bruxelles"]);
 
 function baseBotanicalFamilies(crop) {
   const raw = norm(crop.family || "").split("(")[0];
@@ -294,7 +294,19 @@ function evaluatePair(a, b) {
   let status = "neutral"; // good | neutral | warn
   let badge = "Association neutre / compatible";
 
-  if (a.slug === "fenouil" || b.slug === "fenouil") {
+  if (compAB && !avoidAB) {
+    status = "good";
+    badge = "Synergie recommandée";
+    if (a.companions_reason && listMentionsCrop(a.companions, b)) reasons.push(a.companions_reason);
+    if (b.companions_reason && listMentionsCrop(b.companions, a) && b.companions_reason !== a.companions_reason) {
+      reasons.push(b.companions_reason);
+    }
+    if (waterMismatch) {
+      reasons.push(
+        "Astuce d'implantation : placez l'aromatique méditerranéenne en bordure plus sèche et drainée de la planche pour ne pas noyer ses racines."
+      );
+    }
+  } else if (a.slug === "fenouil" || b.slug === "fenouil") {
     status = "warn";
     badge = "À éloigner (forte concurrence)";
     reasons.push(
@@ -320,13 +332,6 @@ function evaluatePair(a, b) {
     if (a.avoid_reason && listMentionsCrop(a.avoid, b)) reasons.push(a.avoid_reason);
     if (b.avoid_reason && listMentionsCrop(b.avoid, a) && b.avoid_reason !== a.avoid_reason) {
       reasons.push(b.avoid_reason);
-    }
-  } else if (compAB) {
-    status = "good";
-    badge = "Synergie recommandée";
-    if (a.companions_reason && listMentionsCrop(a.companions, b)) reasons.push(a.companions_reason);
-    if (b.companions_reason && listMentionsCrop(b.companions, a) && b.companions_reason !== a.companions_reason) {
-      reasons.push(b.companions_reason);
     }
   }
 

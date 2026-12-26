@@ -28,7 +28,7 @@ const CASES = [
       "Au printemps, 40 % de la zone basse de votre terrain est envahie de boutons d'or rampants et de prêle des champs.",
     options: [
       {
-        label: "Diagnostiquer un engorgement hivernal / sous-sol humide (manque d'oxygène) : cultiver en planches surélevées drainantes de 15 cm et vérifier le pH/calcium",
+        label: "Diagnostiquer un engorgement hivernal / sous-sol humide (manque d'oxygène) : cultiver en planches surélevées drainantes de 15 cm et apporter de la matière organique structurante",
         ok: true,
         feedback:
           "Cortège lu à la perfection ! Renoncule + prêle signent l'eau stagnante et l'asphyxie hivernale ; surélever les planches sauve les racines !",

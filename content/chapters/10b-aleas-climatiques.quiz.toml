@@ -23,7 +23,7 @@ prompt = "Un orage de grêle vient de perforer les feuilles de vos courgettes et
 options = [
   "Attendre que le feuillage sèche puis tailler proprement les tiges nettement brisées.",
   "Conserver un gourmand sain sur la tomate étêtée pour reformer rapidement une nouvelle tige principale.",
-  "Retirer toutes les feuilles vertes percées et relancer aussitôt la plante au purin d'ortie.",
+  "Retirer toutes les feuilles vertes percées et relancer aussitôt la plante avec un engrais azoté rapide (sang séché ou engrais liquide).",
   "Ressemer une culture à cycle court (radis, laitues à couper) sur les zones totalement détruites."
 ]
 correct_index = 2

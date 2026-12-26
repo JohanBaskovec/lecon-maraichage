@@ -12,14 +12,15 @@ if (host) {
       name: "Carotte",
       diamLabel: "ép. ~1,5 mm",
       diamMm: 1.5,
-      minDepth: 0.5,
+      evalDay: "J+18",
+      minDepth: 0.4,
       maxDepth: 1.0,
       minRows: 3,
       maxRows: 5,
       needsFineRain: true,
       seedColor: "#9c7e4e",
       canopyRadius: 7.5,
-      tip: "Graine minuscule (~1,5 mm) à levée lente (14–21 j) : enfouissement très superficiel (0,5–1 cm), plombage ferme et humidité constante en pluie fine (voire toile de jute humide jusqu'à la levée), sur 3 à 5 rangs sur 80 cm !",
+      tip: "Graine minuscule (~1,5 mm) à levée lente (14–21 j) : enfouissement très superficiel (0,4–1 cm), plombage léger et humidité constante en pluie fine (voire toile de jute humide jusqu'à la levée), sur 3 à 5 rangs sur 80 cm !",
       initDepth: 2.5,
       initRows: 2,
     },
@@ -28,14 +29,15 @@ if (host) {
       name: "Radis",
       diamLabel: "ép. ~2,5–3 mm",
       diamMm: 3,
-      minDepth: 1.0,
+      evalDay: "J+5",
+      minDepth: 0.8,
       maxDepth: 1.5,
       minRows: 4,
       maxRows: 6,
       needsFineRain: true,
       seedColor: "#b85c3a",
       canopyRadius: 6.2,
-      tip: "Levée éclair en 3–5 jours ! À 1–1,5 cm de profondeur sur 4 à 6 rangs par planche de 80 cm, il forme vite de belles racines croquantes sans filer.",
+      tip: "Levée éclair en 3–5 jours ! À 0,8–1,5 cm de profondeur sur 4 à 6 rangs par planche de 80 cm, il forme vite de belles racines croquantes sans filer.",
       initDepth: 3.5,
       initRows: 2,
     },
@@ -44,6 +46,7 @@ if (host) {
       name: "Laitue",
       diamLabel: "ép. < 1 mm (fine)",
       diamMm: 1.5,
+      evalDay: "J+10",
       minDepth: 0.1,
       maxDepth: 0.2,
       minRows: 3,
@@ -58,8 +61,9 @@ if (host) {
     {
       id: "haricot",
       name: "Haricot nain",
-      diamLabel: "ép. ~6 mm (long. 12 mm)",
+      diamLabel: "long. ~12 mm (ép. 6 mm)",
       diamMm: 12,
+      evalDay: "J+10",
       minDepth: 2.5,
       maxDepth: 4.0,
       minRows: 2,
@@ -67,15 +71,16 @@ if (host) {
       needsFineRain: false,
       seedColor: "#6d3b2b",
       canopyRadius: 13.5,
-      tip: "Grosse graine riche en réserves (épaisseur ~6 mm, longueur 12 mm) : semée entre 2,5 et 4 cm pour rester au frais et hors de portée des oiseaux, sur 2 à 3 rangs aérés sur 80 cm.",
+      tip: "Grosse graine riche en réserves (longueur ~12 mm, épaisseur 6 mm) : semée entre 2,5 et 4 cm pour rester au frais et hors de portée des oiseaux, sur 2 à 3 rangs aérés sur 80 cm.",
       initDepth: 1.0,
       initRows: 5,
     },
     {
       id: "feve",
       name: "Fève",
-      diamLabel: "ép. ~8 mm (long. 20 mm)",
+      diamLabel: "long. ~20 mm (ép. 8 mm)",
       diamMm: 20,
+      evalDay: "J+14",
       minDepth: 4.0,
       maxDepth: 6.0,
       minRows: 2,
@@ -83,7 +88,7 @@ if (host) {
       needsFineRain: false,
       seedColor: "#8a6d43",
       canopyRadius: 19,
-      tip: "Très grosse graine pleine de réserves (épaisseur ~8 mm, longueur 20 mm) : semée entre 4 et 6 cm sur 2 rangs bien espacés (40 cm d'entre-rang) pour ancrer solidement ses hautes tiges face au vent.",
+      tip: "Très grosse graine pleine de réserves (longueur ~20 mm, épaisseur 8 mm) : semée entre 4 et 6 cm sur 2 rangs bien espacés (40 cm d'entre-rang) pour ancrer solidement ses hautes tiges face au vent.",
       initDepth: 1.5,
       initRows: 4,
     },
@@ -307,7 +312,7 @@ if (host) {
           <ellipse cx="150" cy="${surfaceY - 26}" rx="10" ry="5" transform="rotate(-24 150 ${surfaceY - 26})" fill="#54b767"/>
           <ellipse cx="170" cy="${surfaceY - 26}" rx="10" ry="5" transform="rotate(24 170 ${surfaceY - 26})" fill="#54b767"/>
           <rect x="64" y="10" width="128" height="20" rx="10" fill="#214d2c" opacity="0.92"/>
-          <text x="128" y="24" text-anchor="middle" font-size="10.5" font-weight="700" fill="#f3fbf4">J+12 : Levée vigoureuse !</text>
+          <text x="128" y="24" text-anchor="middle" font-size="10.5" font-weight="700" fill="#f3fbf4">${seed.evalDay} : Levée vigoureuse !</text>
         `;
       } else if (ev.depthTooDeep) {
         const reachY = Math.max(surfaceY + 18, seedY - (seed.maxDepth + 1.2) * cmPx);
@@ -419,8 +424,8 @@ if (host) {
     return `
       <svg viewBox="0 0 280 274" role="img" aria-label="Vue de dessus de la planche de 80 cm avec ${s.rows} rang${s.rows > 1 ? "s" : ""}">
         <rect x="0" y="0" width="280" height="274" fill="#a8987d"/>
-        <text x="19" y="150" text-anchor="middle" font-size="10" font-weight="700" fill="#3a3126" transform="rotate(-90 19 150)">Passe-pied</text>
-        <text x="261" y="150" text-anchor="middle" font-size="10" font-weight="700" fill="#3a3126" transform="rotate(90 261 150)">Passe-pied</text>
+        <text x="19" y="150" text-anchor="middle" font-size="10" font-weight="700" fill="#3a3126" transform="rotate(-90 19 150)">Passe-pieds</text>
+        <text x="261" y="150" text-anchor="middle" font-size="10" font-weight="700" fill="#3a3126" transform="rotate(90 261 150)">Passe-pieds</text>
 
         <rect x="${bedX}" y="0" width="${bedW}" height="274" fill="#5e4632"/>
         <line x1="${bedX}" y1="0" x2="${bedX}" y2="274" stroke="#3c2a1d" stroke-width="2"/>
@@ -564,7 +569,7 @@ if (host) {
       meta.innerHTML = `
         <span><strong>Graine sélectionnée :</strong> ${escapeHtml(seed.name)}</span>
         <span><strong>Taille réelle :</strong> ${escapeHtml(seed.diamLabel)}</span>
-        <span><strong>Repère terrain :</strong> profondeur ≈ 2 à 3 × l'épaisseur de la graine</span>
+        <span><strong>Repère terrain :</strong> profondeur ≈ 2 à 3 × la taille de la graine (sa longueur pour les grosses graines)</span>
       `;
     }
 
@@ -600,7 +605,7 @@ if (host) {
           <small>${state.rows > 1 ? `${state.rows} rangs parallèles` : "1 seul rang"}</small>
         </div>
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Taux de levée estimé (J+12)</span>
+          <span class="calc-kpi-label">Taux de levée estimé (${seed.evalDay})</span>
           <strong class="calc-kpi-val ${state.tested && !ev.success ? "is-danger" : ""}">
             ${state.tested ? `${ev.germinationRate} %` : "À tester"}
           </strong>
@@ -613,7 +618,7 @@ if (host) {
     if (actions) {
       actions.innerHTML = `
         <button type="button" class="btn ${state.tested && ev.success ? "btn-completed" : "btn-primary"}" data-action="sow">
-          ${state.tested && ev.success ? `✓ Levée réussie pour : ${escapeHtml(seed.name)}` : "Semer & observer la levée (J+12)"}
+          ${state.tested && ev.success ? `✓ Levée réussie pour : ${escapeHtml(seed.name)}` : `Semer & observer la levée (${seed.evalDay})`}
         </button>
         ${
           state.tested && ev.success && state.mastered.size < SEEDS.length
@@ -647,13 +652,13 @@ if (host) {
         ? `<div class="lab-result ps-result ${ev.success ? "is-ok" : ev.issues.length >= 2 ? "is-danger" : "is-warn"}" role="status" aria-live="polite">
             ${
               ev.success
-                ? `<p style="margin:0 0 0.35rem;"><strong>Bravo ! Semis réussi à J+12 (${ev.germinationRate} % de levée) :</strong> ${escapeHtml(seed.tip)}</p>
+                ? `<p style="margin:0 0 0.35rem;"><strong>Bravo ! Semis réussi à ${seed.evalDay} (${ev.germinationRate} % de levée) :</strong> ${escapeHtml(seed.tip)}</p>
                    ${
                      !state.fineRain && !seed.needsFineRain
                        ? `<p style="margin:0;font-size:0.86rem;color:var(--ink-soft);">Astuce bonus : même sur grosse graine, la pomme orientée vers le haut évite de tasser la surface.</p>`
                        : ""
                    }`
-                : `<p style="margin:0;"><strong>Bilan J+12 (${ev.germinationRate} % de levée) — ajustez vos réglages :</strong></p>
+                : `<p style="margin:0;"><strong>Bilan ${seed.evalDay} (${ev.germinationRate} % de levée) — ajustez vos réglages :</strong></p>
                    <ul>${ev.issues.map((msg) => `<li>${escapeHtml(msg)}</li>`).join("")}</ul>`
             }
           </div>`

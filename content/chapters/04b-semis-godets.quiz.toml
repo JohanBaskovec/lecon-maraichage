@@ -33,7 +33,7 @@ kind = "boolean"
 id = "god-q3"
 prompt = "Vrai ou faux : au moment de planter une tomate au jardin, il est bénéfique d'enterrer une partie de sa tige après avoir retiré les feuilles basses."
 answer = true
-explanation = "Vrai ! La tige de la tomate produit de vigoureuses racines adventives tout le long de la partie enterrée, ce qui la rend bien plus résistante à la sécheresse. À l'inverse, pour une laitue ou une courge, on laisse strictement le collet affleurer !"
+explanation = "Vrai ! La tige de la tomate produit de vigoureuses racines adventives tout le long de la partie enterrée, ce qui la rend bien plus résistante à la sécheresse. À l'inverse, pour une laitue on laisse la motte légèrement surélevée (collet hors sol de 5 à 10 mm) et pour une courge on laisse le collet strictement affleurer !"
 
 [[questions]]
 kind = "choice"

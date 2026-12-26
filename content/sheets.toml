@@ -12,8 +12,8 @@ rows = [
   ["Cucurbitacées", "Courgette, courge, potimarron, concombre", "Année 1 (Fruits)", "1,5–2 cm compost mûr (3 cm uniquement à la création ; ~0,5–1 cm/an en moyenne sur 4 ans, cf. Fiche 10)"],
   ["Apiacées", "Carotte, panais, persil, fenouil (An 2) ; céleri (An 1/3)", "Année 2 (Racines) · An 1/3 (Céleri)", "Carotte/panais : aucun fumier/compost frais · Céleri : 2 cm compost mûr (+ azote organique si besoin)"],
   ["Amaryllidacées (Allioïdées / ex-Alliacées)", "Oignon, ail, échalote (An 2) ; poireau (An 2–3)", "Année 2 (Bulbes) · An 2–3 (Poireau)", "Oignon/ail/échalote : aucun compost frais · Poireau : 1–2 cm compost mûr"],
-  ["Amaranthacées (ex-Chénopodiacées)", "Betterave (An 2), blette & épinard (An 3)", "Année 2–3", "Modéré (sol déjà digéré)"],
-  ["Brassicacées", "Radis & navet (An 2) ; choux & roquette (An 3)", "Année 2–3", "1–2 cm compost mûr (compléter en azote organique pour les choux pommés gourmands)"],
+  ["Amaranthacées (ex-Chénopodiacées)", "Betterave, blette & épinard", "Année 3 (Feuilles & Racines légères)", "Modéré : 0,5–1 cm compost mûr (ou sur sous-parcelle distincte en An 2, sans jamais faire suivre deux Amaranthacées)"],
+  ["Brassicacées", "Choux, roquette, radis & navet", "Année 3 (Choux / Brassicacées)", "1–2 cm compost mûr (compléter en azote organique pour les choux pommés ; radis/navet sur sous-parcelle dédiée sans retour < 3–4 ans)"],
   ["Fabacées", "Haricot, petit pois, fève, trèfle incarnat", "Année 4 (Régénération)", "Nul — nodosités fixatrices de N₂"],
 ]
 tip_label = "Réflexe clé"
@@ -169,7 +169,7 @@ rows = [
   ["Renoncule rampante & prêle", "Argile hydromorphe / sous-sol humide", "Planches surélevées (15 cm), drainage, calcaire broyé doux si pH < 6."],
   ["Rumex crépu & ortie dense", "Compactage profond / fort excès d'azote", "Extraire le collet du rumex sur 20 cm ; zéro fumier frais enfoui."],
   ["Test bêche VESS (Sq1 → Sq5)", "Sq1–2 idéal · Sq3 ferme · Sq4–5 asphyxié", "Si ≥ Sq3 : grelinette sur sol ressuyé + radis fourrager/féverole + compost."],
-  ["Gradient microbien & Test du slip (60 j)", "Choux/salades plutôt bactérien · majorité des légumes équilibré · petits fruits plus fongique", "Zéro motoculteur (préserve hyphes et agrégats) ; BRF sur petits fruits."],
+  ["Gradient microbien & Test du slip (60 j)", "Choux/épinards/betteraves plutôt bactérien · majorité des légumes (dont salades) équilibré · petits fruits plus fongique", "Zéro motoculteur (préserve hyphes et agrégats) ; BRF sur petits fruits."],
   ["Chiendent / Liseron / Chardon", "Réserves glucidiques souterraines (rhizomes & racines traçantes)", "Jamais de motobineuse ! Fourche-bêche + bâche opaque 4–6 mois (été) + coupe chardon bouton fermé."],
 ]
 tip_label = "Hygiène anti-recontamination"
@@ -188,7 +188,7 @@ rows = [
   ["Greffage solanacées (45°)", "J1–2 : 95 % HR, pénombre, 24 °C · J3–4 : lumière douce (95 % HR) · J5–7 : aération", "Laisser le point de greffe 3–5 cm AU-DESSUS du sol et du paillis !"],
   ["Décoction de prêle & bicarbonate de potassium", "Prêle (substance de base) bouillie 25 min (diluée 10–20 %) · Bicarbonate de potassium (biocontrôle AMM/EAJ) 3–5 g/L", "Prêle = préventif pur ; bicarbonate de potassium commercial déjà formulé (ne pas ajouter de savon noir : risque de brûlure) le soir < 22 °C."],
   ["Filets anti-insectes & Btk", "Maille 0,4–0,6 mm (altises) / 0,8 mm (mouches, piéride) · Btk le soir", "Poser le filet dès le semis bords lestés ; Btk sensible aux UV (soir)."],
-  ["Conserves : seuil pH 4,6", "pH < 4,6 : bain-marie 100 °C · pH > 4,6 : autoclave (pressure canner) 116–121 °C", "Tomates + 1 c. à s. jus de citron en bouteille (5 % acidité) / 500 mL ; haricots/ratatouille = autoclave certifié (jamais simple Cocotte-Minute) OU congélation blanchie !"],
+  ["Conserves : seuil pH 4,6", "pH < 4,6 : bain-marie 100 °C · pH > 4,6 : autoclave (pressure canner) 116–121 °C", "Tomates + 1 c. à s. jus de citron en bouteille (5 % acidité) / 500 mL ; haricots/carottes/betteraves = autoclave certifié (jamais simple Cocotte-Minute) OU congélation blanchie (obligatoire pour courgettes, aubergines et ratatouille huilée) !"],
   ["Congélation & séchage solaire", "Blanchiment eau 2–4 min (vapeur ×1,5) + eau glacée · Séchage : herbes ≤ 38 °C, légumes 50–55 °C", "Le blanchiment stoppe les enzymes ; jeter tout bocal sans « plop » sans goûter !"],
 ]
 tip_label = "Sécurité alimentaire absolue"

@@ -19,7 +19,7 @@ Pour suivre exactement la rotation sur 4 ans du [chapitre 5.1](/cours/grandes-fa
 
 - **Mars** : premier passage de grelinette sur sol ressuyé, semis des pois, radis, épinards et premières laitues. *Raté classique n° 1 :* une nuit douce et humide d'avril, les limaces dévorent la moitié des jeunes laitues fraîchement sorties. **Correction :** au lieu de tout abandonner, on dégage le paillis de 5 cm autour des tiges, on repique des **mottes de laitues déjà fortes (4–5 feuilles)** et on arrose uniquement le matin.
 - **Avril** : faux-semis sur la planche 3, puis semis de carottes. *Raté classique n° 2 :* quatre jours de vent d'est dessèchent la croûte de surface et les carottes ne lèvent presque pas. **Correction :** on pose une toile de jute humide (ou une planche de bois) sur le sillon jusqu'aux premiers germes, en brumisant légèrement tous les deux jours.
-- **Mi-mai (après les dernières gelées)** : grand week-end de plantation des tomates (tige enterrée jusqu'aux premières vraies feuilles), du basilic et de la courgette, suivie du semis de haricots nains en terre à 16 °C. *Raté classique n° 3 :* vouloir planter trop serré « parce que les plants sont petits en mai ». En juillet, des tomates espacées de 35 cm s'étouffent et attrapent le mildiou : tenez bon sur **60 cm d'écart** !
+- **Mi-mai (après les dernières gelées)** : grand week-end de plantation des tomates (tige enterrée jusqu'aux premières vraies feuilles), du basilic et de la courgette — le semis de haricots verts nains suivra en relais dès **mi-juin** sur la planche 2, une fois les petits pois récoltés et la terre bien réchauffée (≥ 16 °C). *Raté classique n° 3 :* vouloir planter trop serré « parce que les plants sont petits en mai ». En juillet, des tomates espacées de 35 cm s'étouffent et attrapent le mildiou : tenez bon sur **60 cm d'écart** !
 
 ## 3. Été (juin–août) : abondance, rythme et gestion des vacances
 
@@ -33,7 +33,7 @@ C'est la question numéro un des jardiniers salariés ! Un potager paillé trave
 
 1. **Quelques jours avant — le meilleur « système d'arrosage » gratuit** : confiez les clés du jardin à un voisin ou ami en échange de **toutes les tomates, courgettes et haricots qu'il récoltera pendant votre absence** ! Deux visites par semaine suffisent largement.
 2. **La veille au matin** : désherbez finement, **arrosez très profondément** (20 à 25 L/m² en deux passages lents) pour recharger la réserve hydrique profonde, puis **montez le paillis à 10–12 cm** autour de chaque pied (surtout tomates, courgettes, haricots, poireaux) pour enfermer cette fraîcheur.
-3. **La veille au soir** : **remplissez toutes les oyas** (ou programmez un goutte-à-goutte gravitaire sur minuteur mécanique simple) et **posez un voile d'ombrage 30–50 %** sur la planche de laitues et jeunes semis pour réduire l'évapotranspiration de moitié.
+3. **La veille au soir** : **remplissez toutes les oyas** (ou programmez un goutte-à-goutte gravitaire sur minuteur mécanique simple) et **posez un voile d'ombrage 30–50 %** sur la planche de laitues et jeunes semis pour réduire l'évapotranspiration d'environ un tiers (25 à 40 %).
 4. **Juste avant de partir — récolter à blanc** toutes les courgettes (même petites de 12 cm !), haricots verts, concombres et tomates qui commencent à tourner : une courgette laissée 15 jours devient une massue de 3 kg qui épuise le pied et bloque les nouvelles fleurs.
 
 :::retenir Ne semez jamais de carottes ni de radis trois jours avant de partir !
@@ -45,10 +45,10 @@ Un semis en cours de germination demande une surface humide chaque jour. Planifi
 Beaucoup de jardiniers « ferment » le potager fin septembre — c'est pourtant là que se gagne la moitié de la réussite de l'année suivante !
 - **Septembre** : on sème **mâche et épinards d'hiver** sur la planche 4 (sol simplement ratissé, ferme), et un **engrais vert gélif** (phacélie, ou moutarde si elle ne précède pas des choux) sur la planche 2 libérée par les haricots.
 - **Octobre–novembre** : fin des tomates. On coupe les tiges au ras du sol (pour laisser les racines saines nourrir la vie du sol ; en cas d'attaque sévère de mildiou, évacuez les tiges hors du compost froid domestique), on couvre les planches vides de **10 cm de feuilles mortes**, et l'on réserve un apport sobre de **1,5–2 cm de compost mûr** uniquement à la future planche de gourmands (et **0,5–1 cm** aux feuilles, soit **~0,5–1 cm/an en moyenne** sur l'ensemble du potager pour éviter tout excès de phosphore).
-- **Décembre–février** : on récolte poireaux, carottes sous paillis, mâche et épinards sous voile P17 ; au chaud à la maison, on relit son [carnet de bord](/carnet) pour noter les 3 choses qui ont le mieux marché et faire tourner les 4 planches d'un cran au printemps !
+- **Décembre–février** : on récolte poireaux, carottes sous paillis, mâche et épinards sous voile P17 ; au chaud à la maison, on relit son [carnet de bord](/carnet) pour noter les 3 choses qui ont le mieux marché et faire avancer chaque planche d'une étape dans la rotation du chapitre 5.1 (Fruits → Racines → Feuilles → Légumineuses → Fruits) au printemps !
 
 ## Atelier pratique : 6 imprévus réels d'une première saison
 
-Mettez-vous dans les bottes d'un jardinier de première année face à six situations typiques de mars à novembre :
+Mettez-vous dans les bottes d'un jardinier de première année face à six situations typiques d'avril à novembre :
 
 {{widget:atelier-imprevus|Atelier fil rouge : 6 imprévus d'une première saison}}

@@ -67,7 +67,7 @@ if (host) {
       hint: "Son collet est très sensible à l'humidité stagnante et aux champignons de surface.",
       idealLabel: "Collet strictement au-dessus du sol (motte affleurante / légèrement surélevée)",
       okMsg:
-        "Exact ! Chez la laitue, on laisse la motte affleurer voire dépasser de 0,5 à 1 cm : le collet reste au sec et bien ventilé, ce qui évite la pourriture grise (Botrytis) et le sclérotinia.",
+        "Exact ! Chez la laitue, on laisse la motte affleurer voire dépasser de 0,5 à 1 cm : le collet reste au sec et bien ventilé, ce qui évite la pourriture grise (Botrytis) et la sclérotiniose (Sclerotinia).",
       shallowMsg:
         "Trop haut ! Les racines de la motte sont carrément à l'air libre : elles vont sécher en quelques heures au premier coup de vent ou de soleil.",
       deepMsg:

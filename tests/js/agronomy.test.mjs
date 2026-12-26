@@ -23,10 +23,14 @@ test("shiftMonths wraps around 12-month boundary without duplicates", () => {
 });
 
 test("shiftCropMonths shifts spring and autumn independently for continental and mediterranean climates", () => {
-  // Continental (+1 spring, -1 autumn): delays spring sowings [3,4] -> [4,5] AND advances autumn [8,9] -> [7,8]
-  assert.deepEqual(shiftCropMonths([3, 4, 8, 9], 1, -1), [4, 5, 7, 8]);
-  // Mediterranean (-1 spring, +1 autumn): advances spring [3,4] -> [2,3] AND extends autumn [8,9] -> [9,10]
-  assert.deepEqual(shiftCropMonths([3, 4, 8, 9], -1, 1), [2, 3, 9, 10]);
+  // Continental (+1 spring, -1 autumn): delays spring sowings [3,4] -> [4,5] AND shifts autumn [9,10] -> [8,9]
+  assert.deepEqual(shiftCropMonths([3, 4, 9, 10], 1, -1), [4, 5, 8, 9]);
+  // Mediterranean (-1 spring, +1 autumn): advances spring [3,4] -> [2,3] AND extends autumn [9,10] -> [10,11]
+  assert.deepEqual(shiftCropMonths([3, 4, 9, 10], -1, 1), [2, 3, 10, 11]);
+  // Peak summer [6,7,8] keeps August intact in continental climate (never collapses to [7])
+  assert.deepEqual(shiftCropMonths([6, 7, 8], 1, -1), [7, 8]);
+  assert.deepEqual(shiftCropMonths([6, 7, 8], -1, 1), [5, 6, 7, 8]);
+  assert.deepEqual(shiftCropMonths([7, 8], 1, -1), [7, 8]);
   // Tempere (0, 0): unchanged
   assert.deepEqual(shiftCropMonths([3, 4, 8, 9], 0, 0), [3, 4, 8, 9]);
 });

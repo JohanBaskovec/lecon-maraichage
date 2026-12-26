@@ -63,7 +63,7 @@ const CASES = [
         label: "Altises : je garde le sol frais/humide et je pose un filet fin",
         ok: true,
         feedback:
-          "Parfait ! Les altises adorent la sécheresse et détestent l'humidité. Des arrosages fins et un filet anti-insectes stoppent immédiatement les dégâts.",
+          "Parfait ! Les altises adorent la sécheresse et détestent l'humidité : des brumisations fines freinent les attaques, et un filet anti-insectes à maille très fine (0,4–0,6 mm, idéalement posé dès le semis — ou après avoir fait fuir les adultes présents) protège durablement la planche.",
       },
       {
         label: "Auxiliaires : je laisse la terre sécher au soleil",

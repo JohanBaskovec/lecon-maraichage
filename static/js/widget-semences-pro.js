@@ -59,7 +59,7 @@ if (host) {
       pollination: "Allogame stricte par insectes (auto-incompatibilité)",
       isolation: "800 m à 1,5 km entre TOUS les choux oleracea (kale, brocoli, chou-fleur, cabus, Bruxelles se croisent tous entre eux !)",
       minPlants: "20 à 40 porte-graines (éviter la consanguinité)",
-      cycle: "Bisannuelle (vernalisation hivernale)",
+      cycle: "Bisannuelle avec vernalisation hivernale (sauf brocoli et chou-fleur d'été, annuels)",
       method: "Récolter les siliques sèches avant éclatement, battre dans un drap et vanner.",
       longevity: "4 à 6 ans",
       trap: "Brocoli, kale, chou-fleur et chou de Bruxelles sont la MÊME espèce : un seul type en fleurs à la fois par jardin !",

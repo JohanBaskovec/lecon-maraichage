@@ -63,6 +63,6 @@ Regardez attentivement la surface d'un sol de serre après trois ou quatre saiso
 
 ## Atelier interactif : pilotage du microclimat d'une serre froide
 
-Prenez les commandes d'un tunnel maraîcher face à 4 situations critiques de l'année (gel matinal, condensation de printemps, canicule de juillet, sol salinisé) et observez en direct la température intérieure, l'hygrométrie et la santé des cultures :
+Prenez les commandes d'un tunnel maraîcher face à 3 situations critiques de l'année (nuit gélive de janvier, condensation de printemps, canicule de juillet) et observez en direct la température intérieure, l'hygrométrie et la santé des cultures :
 
 {{widget:atelier-serre|Simulateur de microclimat & pilotage d'aération sous serre froide}}

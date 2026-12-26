@@ -9,8 +9,8 @@ Le premier piège des Solanacées est de les mettre toutes dans le même sac the
 | Espèce | T° optimale germination | Délai de levée | Seuil de blocage végétatif (nuit) | Date de semis au chaud (climat tempéré) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Tomate** (*Solanum lycopersicum*) | **20–24 °C** | 6–9 jours | < 10 °C | **Mi-mars** (8 semaines avant plantation) |
-| **Poivron / Piment** (*Capsicum annuum*) | **25–28 °C** | 10–18 jours | **< 12–13 °C** | **Mi-février à début mars** (10–11 semaines avant) |
-| **Aubergine** (*Solanum melongena*) | **25–28 °C** | 10–16 jours | **< 14 °C** | **Mi-février à début mars** (10–11 semaines avant) |
+| **Poivron / Piment** (*Capsicum annuum*) | **25–28 °C** | 10–18 jours | **< 12–13 °C** | **Fin février à mi-mars** (10–12 semaines avant plantation fin mai) |
+| **Aubergine** (*Solanum melongena*) | **25–28 °C** | 10–16 jours | **< 14 °C** | **Fin février à mi-mars** (10–12 semaines avant plantation fin mai) |
 | **Pomme de terre** (*Solanum tuberosum*) | Sol à **8–10 °C** | 15–25 jours | Gel < −1 °C sur fanes | Plantation **fin mars–avril** (floraison du lilas) |
 
 ### Les trois règles de pépinière qui changent tout
@@ -49,7 +49,7 @@ Pourquoi un plant d'aubergine ou de tomate greffé coûte-t-il trois fois plus c
 1. Semez porte-greffe et greffon de façon à obtenir des tiges du **même diamètre (1,8 à 2,5 mm)** le jour J : pour la **tomate** sur porte-greffe hybride (*Maxifort*, *Arnold*), semez le porte-greffe **3 à 5 jours avant** le greffon ; pour l'**aubergine** greffée sur porte-greffe tomate (croissance plus lente au départ), faites l'**inverse** en semant l'aubergine **7 à 14 jours avant** le porte-greffe !
 2. À l'aide d'une lame de rasoir neuve désinfectée, tranchez les deux tiges **en biseau net à 45°** (sous les cotylédons ou juste au-dessus pour le porte-greffe — retirez alors les bourgeons axillaires du porte-greffe pour éviter qu'il ne rejette).
 3. Glissez le greffon et le porte-greffe dans un **clip de greffage en silicone** (Ø 2 mm) pour mettre les tissus conducteurs (xylème/phloème) en contact parfait.
-4. Placez immédiatement les plants en **chambre de confinement** (boîte transparente brumisée : **95 % d'humidité, 22 °C, obscurité les 48 premières heures puis ombre douce**) pendant **7 jours**, puis réacclimatez progressivement à l'air sec et à la lumière sur 3 jours : les vaisseaux se sont soudés !
+4. Placez immédiatement les plants en **chambre de confinement** (boîte transparente brumisée : **95 % d'humidité, 22–24 °C, obscurité/pénombre les 48 premières heures puis lumière douce diffuse Jours 3–4**) pendant **4 jours**, puis réacclimatez progressivement à l'air ambiant et à la lumière sur **3 jours** (Jours 5–7) : en 7 jours au total, les vaisseaux se sont soudés !
 
 ## 4. Pomme de terre : pré-germination, culture sous paillis épais vs buttage
 

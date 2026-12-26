@@ -26,7 +26,7 @@ Les **extraits fermentés** (souvent appelés « purins ») suscitent deux excè
 | **Extrait fermenté de consoude** (dilué à 10 %) | **Traces de potassium (~0,05–0,10 g K⁺/L dilué)** — même ordre de grandeur que l'azote de l'ortie à 10 %, mais à **ratio K/N élevé** — plus allantoïne | Complément liquide doux à ratio K/N favorable à la floraison/fructification (en paillis de feuilles fraîches, la consoude apporte nettement plus de K !) | Ne remplace ni un paillis riche en K ni un sol pourvu en humus et compost mûr |
 | **Décoction de prêle** (bouillie 20 min, diluée à 10 %) | **Silice soluble** modérée, flavonoïdes et acides phénoliques | Effet **éliciteur** préventif léger stimulant les défenses de surface (sans épaissir mécaniquement la cuticule cireuse) | Inefficace une fois le mildiou ou l'oïdium installé |
 
-:::attention Attention à la fermentation anaérobie (pourriture) !
+:::attention Attention à la putréfaction (fermentation putride) !
 Un bon extrait fermenté doit être brassé chaque jour et filtré dès que les fines bulles de fermentation s'arrêtent (odeur herbacée forte, pas d'égout). S'il sent l'œuf pourri (putréfaction anaérobie), jetez-le au compost : il contient des composés toxiques qui brûlent les jeunes racines.
 :::
 

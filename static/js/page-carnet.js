@@ -1018,18 +1018,37 @@ function initCarnetBackup() {
 
       if (Array.isArray(data.garden_logs) && data.garden_logs.length > 0) {
         if (isAuthenticated()) {
-          for (const item of data.garden_logs.slice(0, 100)) {
+          const seen = new Set();
+          try {
+            const existingRes = await fetch("/api/v1/garden/logs");
+            if (existingRes.ok) {
+              const existing = await existingRes.json();
+              if (Array.isArray(existing)) {
+                for (const l of existing) {
+                  seen.add(
+                    `${l.log_date || ""}|${Number(l.bed_number) || 0}|${l.crop_slug || ""}|${l.action_kind || ""}|${l.note || ""}`
+                  );
+                }
+              }
+            }
+          } catch {}
+          for (const item of data.garden_logs.slice(0, 500)) {
+            if (!item || typeof item !== "object") continue;
+            const payload = {
+              log_date: typeof item.log_date === "string" ? item.log_date.slice(0, 32) : "",
+              bed_number: Math.max(0, Math.min(50, Math.round(Number(item.bed_number) || 0))),
+              crop_slug: typeof item.crop_slug === "string" ? item.crop_slug.slice(0, 64) : "",
+              action_kind: typeof item.action_kind === "string" ? item.action_kind.slice(0, 32) : "observation",
+              note: typeof item.note === "string" ? item.note.slice(0, 2000) : "",
+            };
+            const sig = `${payload.log_date}|${payload.bed_number}|${payload.crop_slug}|${payload.action_kind}|${payload.note}`;
+            if (seen.has(sig)) continue;
+            seen.add(sig);
             try {
               await fetch("/api/v1/garden/logs", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({
-                  log_date: item.log_date || "",
-                  bed_number: Number(item.bed_number) || 0,
-                  crop_slug: item.crop_slug || "",
-                  action_kind: item.action_kind || "observation",
-                  note: item.note || "",
-                }),
+                body: JSON.stringify(payload),
               });
             } catch {}
           }
@@ -1174,7 +1193,7 @@ function initPlotPlanner() {
       .join("");
 
     if (analysis.warnings.length === 0) {
-      warnEl.innerHTML = `<p class="plot-warning-item is-ok">✓ Aucune répétition de famille ni retour trop rapide de Solanacées/Cucurbitacées : votre assolement sur 4 ans est équilibré !</p>`;
+      warnEl.innerHTML = `<p class="plot-warning-item is-ok">✓ Aucune répétition ni retour trop rapide d'une même famille sensible : votre assolement sur 4 ans est équilibré !</p>`;
     } else {
       warnEl.innerHTML = analysis.warnings
         .map(

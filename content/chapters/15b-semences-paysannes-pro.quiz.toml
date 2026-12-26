@@ -26,7 +26,7 @@ options = [
   "Pour extraire les sucres de la pulpe et enrober naturellement les graines d'un film nutritif."
 ]
 correct_index = 1
-explanation = "Une fermentation courte (2–4 jours à 20–24 °C) nettoie parfaitement le mucilage, assainit la semence et garantit un taux de germination supérieur à 95 % pendant 6 à 8 ans."
+explanation = "Une fermentation courte (2–4 jours à 20–24 °C) nettoie parfaitement le mucilage, assainit la semence et favorise un taux de germination élevé (> 90–95 %), préservé pendant 5 à 8 ans si le séchage (< 30 °C) et le stockage au frais et au sec sont respectés."
 
 [[questions]]
 id = "semp-q3"
@@ -40,7 +40,7 @@ options = [
   "Uniquement si leurs floraisons coïncident en juillet lors de périodes chaudes sans vent."
 ]
 correct_index = 1
-explanation = "Connaître les trois espèces botaniques (maxima, moschata, pepo) permet de produire trois semences de courges pures dans le même jardin, tout en restant vigilant vis-à-vis des variétés voisines de même espèce (ex. courgette × coloquinte amère toxique)."
+explanation = "Connaître les trois espèces (maxima, moschata, pepo) élimine l'essentiel du risque (C. pepo et C. maxima ne se croisent pas entre elles). Attention toutefois : C. moschata pouvant occasionnellement se croiser avec C. maxima, la pollinisation manuelle au ruban reste recommandée pour une pureté stricte — sans oublier la vigilance face aux variétés voisines de même espèce (ex. courgette × coloquinte amère toxique)."
 
 [[questions]]
 id = "semp-q4"

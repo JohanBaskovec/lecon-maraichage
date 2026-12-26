@@ -43,7 +43,7 @@ const CASES = [
         label: "Carence en azote : apporter immédiatement un arrosoir entier de purin d'ortie pur sur les feuilles",
         ok: false,
         feedback:
-          "Un excès d'azote fragilise encore davantage les feuilles et le purin pur brûle le feuillage : ici ce sont bien des taches d'alternariose.",
+          "Ce sont des taches d'alternariose (pas une carence en azote), et le purin d'ortie pur — alcalin et salin, tout en restant pauvre en azote — brûlerait aussitôt le feuillage par choc osmotique !",
       },
       {
         label: "Virus incurable : brûler tout le potager et ne plus cultiver de légumes pendant dix ans",

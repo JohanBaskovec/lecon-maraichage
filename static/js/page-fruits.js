@@ -29,14 +29,14 @@ const SCALE_ADVICE = {
 function soilMatches(fruitSoil, selectedSoil) {
   if (selectedSoil === "all") return true;
   if (fruitSoil === "tout-sol") return true;
-  if (selectedSoil === "neutre") return fruitSoil === "neutre" || fruitSoil === "acide";
+  if (selectedSoil === "neutre") return fruitSoil === "neutre";
   return fruitSoil === selectedSoil;
 }
 
 function climateHardinessOk(fruit, climateId, scale) {
   // Potted citrus & passionfruit can be overwintered indoors in any climate
   if (fruit.scale === "balcon-pot" && (fruit.category === "agrumes" || fruit.slug === "passiflore")) {
-    return scale === "balcon-pot" || climateId !== "continental";
+    return true;
   }
   const minRequired = CLIMATE_MIN_TEMP[climateId] ?? -15;
   return Number(fruit.hardiness_min) <= minRequired;
@@ -165,7 +165,7 @@ function initFruitsDirectory() {
     if (activeTrait === "autofertile") return poll === "autofertile";
     if (activeTrait === "croisee") return poll === "croisee" || poll === "partiel";
     if (activeTrait === "calcaire") return soil === "calcaire" || soil === "tout-sol";
-    if (activeTrait === "acide") return soil === "acide" || soil === "neutre" || soil === "tout-sol";
+    if (activeTrait === "acide") return soil === "acide" || soil === "tout-sol";
     if (activeTrait === "rustique") return hardiness <= -20;
     return true;
   }
@@ -302,25 +302,29 @@ function initFruitsDirectory() {
     });
 
     const monthCounts = new Array(12).fill(0);
+    const shiftedHarvest = new Map();
     for (const f of matched) {
       const { harvest } = shiftedFruitMonths(f, springShift, autumnShift);
+      shiftedHarvest.set(f.slug, harvest);
       for (const m of new Set(harvest)) {
         if (m >= 1 && m <= 12) monthCounts[m - 1] += 1;
       }
     }
     const coveredMonths = monthCounts.filter((c) => c > 0).length;
 
-    const early = matched.filter((f) => (f.harvest_months || []).some((m) => m >= 5 && m <= 7));
-    const mid = matched.filter(
-      (f) =>
-        !(f.harvest_months || []).some((m) => m >= 5 && m <= 7) &&
-        (f.harvest_months || []).some((m) => m === 8 || m === 9)
-    );
-    const late = matched.filter(
-      (f) =>
-        !(f.harvest_months || []).some((m) => m >= 5 && m <= 9) ||
-        (f.harvest_months || []).some((m) => m >= 10 || m <= 4)
-    );
+    const isWinter = (h) => h.some((m) => m === 12 || m <= 3);
+    const early = matched.filter((f) => {
+      const h = shiftedHarvest.get(f.slug) || [];
+      return !isWinter(h) && h.some((m) => m >= 4 && m <= 7);
+    });
+    const mid = matched.filter((f) => {
+      const h = shiftedHarvest.get(f.slug) || [];
+      return !isWinter(h) && !h.some((m) => m >= 4 && m <= 7) && h.some((m) => m === 8 || m === 9) && !h.some((m) => m >= 10);
+    });
+    const late = matched.filter((f) => {
+      const h = shiftedHarvest.get(f.slug) || [];
+      return isWinter(h) || (!h.some((m) => m >= 4 && m <= 7) && h.some((m) => m >= 10));
+    });
 
     const chipHtml = (list) =>
       list

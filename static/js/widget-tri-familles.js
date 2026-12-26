@@ -13,7 +13,7 @@ if (host) {
     { id: "alliacees", name: "Allioïdées (Amaryllidacées)", color: "#7e57a8", icon: "🧅", clue: "Ex-Alliacées • bulbe ou fût soufré" },
     { id: "fabacees", name: "Fabacées", color: "#2e856e", icon: "🫘", clue: "Gousses • fixent l'azote" },
     { id: "cucurbitacees", name: "Cucurbitacées", color: "#b59226", icon: "🎃", clue: "Coureuses à vrilles • compost" },
-    { id: "amaranthacees", name: "Amaranthacées", color: "#a83c5e", icon: "🥬", clue: "Ex-Chénopodiacées • peu gourmandes" },
+    { id: "amaranthacees", name: "Amaranthacées", color: "#a83c5e", icon: "🥬", clue: "Ex-Chénopodiacées • besoins moyens" },
   ];
 
   const FAMILY_MAP = Object.fromEntries(FAMILIES.map((f) => [f.id, f]));
@@ -62,7 +62,7 @@ if (host) {
       teaser: "Organe souterrain rond et sucré (racine/hypocotyle) au feuillage à nervures pourpres.",
       family: "amaranthacees",
       rotationClue:
-        "Même famille que l'épinard et la blette (ex-Chénopodiacées) : culture sobre idéale en 2e ou 3e année après un légume très gourmand.",
+        "Même famille que l'épinard et la blette (ex-Chénopodiacées) : besoins moyens, à placer ensemble en Année 3 pour ne faire revenir les Amaranthacées qu'une fois tous les 4 ans.",
     },
     {
       id: "feve",

@@ -33,12 +33,12 @@ const SCENARIOS = [
   },
   {
     id: "vague-froid",
-    label: "Vague de froid de janvier (−4,5 °C, scaroles & laitues d'hiver tendres)",
-    weather: "Matinée glaciale d'hiver (−4,5 °C) avec vent du nord desséchant, ciel couvert.",
+    label: "Nuit glaciale de janvier (−4,5 °C, jeunes scaroles & laitues d'automne)",
+    weather: "Nuit claire et calme d'hiver (−4,5 °C à l'aube après une journée ensoleillée) : fort gel radiatif.",
     outsideTemp: -4.5,
     sunny: false,
-    crop: "Jeunes scaroles et laitues tendres d'hiver (feuillage abîmé sous −2 °C ; contrairement aux pois d'hiver rustiques jusqu'à −8 °C)",
-    goal: "Couper le vent glacé et remonter la température au-dessus de −2 °C.",
+    crop: "Jeunes scaroles et laitues d'automne tendres (feuillage abîmé sous −2 °C ; contrairement aux vraies laitues d'hiver ou pois d'hiver rustiques jusqu'à −8 °C)",
+    goal: "Piéger la chaleur stockée dans le sol et remonter la température au-dessus de −2 °C.",
     bestTip: "Châssis froid fermé (+2,5 °C) ou double couverture mini-tunnel + voile interne P17 (+3,5 °C) — un simple P17 seul (+1,5 °C) reste trop juste à −4,5 °C.",
     check: (shelter, vent) => {
       const t = computeTemp(-4.5, false, shelter, vent);
@@ -49,10 +49,10 @@ const SCENARIOS = [
 
 const SHELTERS = [
   { id: "aucun", label: "Plein air (aucun abri)" },
-  { id: "p17", label: "Voile P17 (+1,5 °C)" },
-  { id: "tunnel", label: "Mini-tunnel nantais film IR (+1,5 °C / effet de serre)" },
-  { id: "chassis", label: "Châssis froid vitré (+2,5 °C / fort effet de serre)" },
-  { id: "double", label: "Mini-tunnel + voile interne P17 (+3,5 °C)" },
+  { id: "p17", label: "Voile P17 (+1,5 °C nuit)" },
+  { id: "tunnel", label: "Mini-tunnel nantais film IR (+1,5 °C nuit / air confiné)" },
+  { id: "chassis", label: "Châssis froid vitré (+2,5 °C nuit / fort confinement solaire)" },
+  { id: "double", label: "Mini-tunnel + voile interne P17 (+3,5 °C nuit)" },
 ];
 
 const VENTS = [

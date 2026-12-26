@@ -31,7 +31,7 @@ const CASES = [
         label: "Éloigner les Solanacées hors de la zone racinaire du noyer (juglone allélopathique) et utiliser son pied pour des allées, du stockage ou des arbustes tolérants",
         ok: true,
         feedback:
-          "Exact ! Le noyer sécrète de la juglone qui provoque flétrissement et blocage de croissance chez les tomates, poivrons, aubergines et pommes de terre.",
+          "Exact ! Le noyer sécrète de la juglone (surtout le noyer noir Juglans nigra, très allélopathique, et dans une moindre mesure le noyer commun Juglans regia sous sa couronne et sa litière fraîche) qui freine les tomates, poivrons, aubergines et pommes de terre.",
       },
       {
         label: "Pailler généreusement les tomates avec les feuilles mortes du noyer",
@@ -48,7 +48,7 @@ const CASES = [
       "Au printemps, les pucerons explosent avant l'arrivée des syrphes et coccinelles faute de fleurs précoces.",
     options: [
       {
-        label: "Compléter la bande pour couvrir mars → novembre : ciboulette, romarin et phacélie d'automne (printemps), aneth/achillée/bourrache (été), asters et lierre (automne)",
+        label: "Compléter la bande pour couvrir mars → novembre : ciboulette, romarin et phacélie semée en automne (en hiver doux), aneth/achillée/bourrache (été), asters et lierre (automne)",
         ok: true,
         feedback:
           "Stratégie pro ! Un continuum nectarifère sur 9 mois fidélise les auxiliaires sur place dès la sortie d'hiver et prépare les reines de bourdons avant le gel.",
@@ -68,7 +68,7 @@ const CASES = [
       "Les tiges d'achillée, de fenouil et d'aneth sont sèches et brunies après les premières gelées.",
     options: [
       {
-        label: "Laisser toutes les tiges creuses sèches debout tout l'hiver et ne faucher qu'à la mi-mars pour épargner les auxiliaires en hibernation",
+        label: "Laisser les tiges creuses sèches debout tout l'hiver et ne tailler qu'à partir de fin mars–avril (> 10 °C), en laissant 30–40 cm debout pour les abeilles solitaires",
         ok: true,
         feedback:
           "Réflexe écologique essentiel ! Ces tiges creuses sont l'hôtel 5 étoiles d'hiver des coccinelles, chrysopes et abeilles solitaires.",

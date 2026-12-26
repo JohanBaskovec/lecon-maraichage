@@ -24,7 +24,7 @@ season = "Fin d'hiver"
 headline = "Réveiller la pépinière au chaud et planter les premiers rustiques"
 summary = "Les jours rallongent nettement : c'est le moment des semis précoces au chaud (poivrons, aubergines), des semis au frais sous abri (poireaux, laitues) et de l'installation de la couche chaude."
 tasks = [
-  "Lancez les semis au chaud (22–26 °C) des poivrons, piments et aubergines, et séparément au frais sous abri (15–18 °C) les premiers poireaux et laitues (la laitue entre en thermodormance au-delà de 24 °C).",
+  "Lancez les semis au chaud (24–28 °C) des poivrons, piments et aubergines, et séparément au frais sous abri (15–18 °C) les premiers poireaux et laitues (la laitue entre en thermodormance au-delà de 24 °C).",
   "Montez une couche chaude sous châssis froid si vous souhaitez prendre 3 semaines d'avance sans électricité.",
   "En sol ressuyé (jamais collant !), plantez ail rose, échalotes et framboisiers/groseilliers à racines nues.",
   "Étalez 1 à 2 cm de compost mûr en surface des planches prévues pour les légumes gourmands (3 cm uniquement à la création d'une nouvelle planche).",
@@ -56,7 +56,7 @@ season = "Printemps"
 headline = "Accélération des semis, plantations de pommes de terre et vigilance gelées"
 summary = "La croissance explose, les mauvaises herbes aussi ! C'est le mois décisif du sarclage précoce au fil blanc et de la préparation des plants d'été."
 tasks = [
-  "Semez courgettes, concombres et potimarrons en godets individuels vers mi-avril (20–24 °C).",
+  "Semez courgettes, concombres et potimarrons en godets individuels vers mi-avril (22–26 °C).",
   "Plantez les pommes de terre germées quand le lilas fleurit (sol à 8–10 °C), et préparez le premier buttage.",
   "Sarclez toutes les semaines au sarcloir oscillant par journée sèche : 10 minutes maintenant évitent 3 heures en mai.",
   "Posez des filets anti-insectes dès le semis des carottes et le repiquage des premiers choux.",

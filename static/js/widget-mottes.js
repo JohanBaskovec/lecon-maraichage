@@ -13,10 +13,10 @@ function mountMottesLab() {
   let done = isExerciseCompletedLocal("simulateur-mottes");
 
   function evalHotbedTemp(day) {
-    // Courbe réaliste : montée rapide jours 1-4 -> pic coup de feu 34°C jours 4-5 -> ≤25°C dès jour 8 -> 24°C jour 10 -> ~19°C jour 25
-    if (day <= 4) return Math.round(12 + day * 5.5);
-    if (day === 5) return 34;
-    if (day <= 8) return Math.round(34 - (day - 5) * 3);
+    // Courbe réaliste : montée rapide jours 1-4 -> pic coup de feu 38–39°C (plage 35–45°C) jours 4-5 -> ≤25°C dès jour 8 -> 24°C jour 10 -> ~19°C jour 25
+    if (day <= 4) return Math.round(12 + day * 6.75);
+    if (day === 5) return 38;
+    if (day <= 8) return Math.round(38 - (day - 5) * 4.33);
     if (day <= 10) return Math.round(25 - (day - 8) * 0.5);
     return Math.max(15, Math.round(24 - (day - 10) * 0.33));
   }
@@ -60,7 +60,7 @@ function mountMottesLab() {
 
     let hotbedMsg;
     if (hotbedDay <= 2 && tempSoil <= 25) {
-      hotbedMsg = `Montée en température (${tempSoil} °C au jour ${hotbedDay}) : le « coup de feu » (30–35 °C vers J+4) n'est pas encore passé — attendez qu'il culmine puis redescende sous 25 °C (jour 8+) avant de semer !`;
+      hotbedMsg = `Montée en température (${tempSoil} °C au jour ${hotbedDay}) : le « coup de feu » (35–45 °C vers J+4–5) n'est pas encore passé — attendez qu'il culmine puis redescende sous 25 °C (jour 8+) avant de semer !`;
     } else if (tempSoil > 25 || hotbedDay < 8) {
       hotbedMsg = `Danger « coup de feu » (${tempSoil} °C dans le terreau au jour ${hotbedDay}) : attendez encore quelques jours que la sonde redescende sous 25 °C avant de semer !`;
     } else if (tempSoil < 18) {

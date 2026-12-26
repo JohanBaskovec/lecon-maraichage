@@ -29,7 +29,7 @@ const SPRING_CROPS = [
     family: "Fabacées",
     frostSafe: true,
     kg: 2.5,
-    note: "Rustique dès mars, fixe l'azote de l'air pour la culture d'été !",
+    note: "Rustique dès mars ; en laissant ses racines (et fanes en paillis) en terre, il restitue un petit reliquat d'azote pour la suite !",
   },
   {
     id: "tomate-mars",
@@ -49,7 +49,7 @@ const SUMMER_CROPS = [
     heatSafe: true,
     nitrogenBonus: true,
     kg: 4.5,
-    note: "Semé mi-mai en sol chaud ; ses racines laissent de l'azote pour l'automne !",
+    note: "Semé mi-mai en sol chaud ; en coupant ses tiges au ras après récolte, ses racines nourrissent le sol et laissent un petit reliquat d'azote !",
   },
   {
     id: "courgette",
@@ -58,7 +58,7 @@ const SUMMER_CROPS = [
     heatSafe: true,
     nitrogenBonus: false,
     kg: 9.5,
-    note: "Plantée en godet dès mi-mai, elle produit généreusement de fin juin à fin août puis cède la place au semis d'automne (ou s'arrache dès les premiers signes d'oïdium).",
+    note: "Plantée en godet dès mi-mai, elle produit généreusement de fin juin à fin août puis cède la place au semis d'automne en fin de cycle.",
   },
   {
     id: "laitue-ete",
@@ -251,7 +251,7 @@ function mountSaisonWidget() {
                           res.a.id === "phacelie" ? " tout en régénérant votre sol l'hiver avec la phacélie" : ""
                         }${
                           res.u.nitrogenBonus || res.s.id === "pois"
-                            ? " — avec en bonus de l'azote naturel fixé par les Fabacées !"
+                            ? " — avec en bonus un petit reliquat d'azote restitué au sol par les racines de Fabacées !"
                             : " !"
                         }</p>`
                      : `<p><strong>Votre plan demande quelques ajustements :</strong></p>

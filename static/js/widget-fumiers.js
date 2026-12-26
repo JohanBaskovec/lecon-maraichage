@@ -94,6 +94,13 @@ if (host) {
     if (s.maturity === "frais" && !src.freshSafe) {
       verdict = "warn";
       alerts.push("Risque de brûlure racinaire (ammoniac) et pathogènes : compostez 6–12 mois (ou phase thermophile 55–65 °C) avant d'étaler !");
+    } else if (s.maturity === "frais" && s.source === "lapin") {
+      if (s.cropType === "cru" || s.cropType === "racine") {
+        verdict = "warn";
+        alerts.push("Crottes de lapin fraîches sur légumes crus ou racines : même sans brûlure racinaire (si pures et sans urine), respectez impérativement 120 jours avant récolte ou compostez à chaud contre les pathogènes !");
+      } else {
+        alerts.push("Crottes de lapin fraîches : utilisables en surface uniquement si sèches et pures (sans litière urinée), en respectant 90 jours avant récolte (ou compostez en cas de doute).");
+      }
     }
     if (s.maturity === "frais" && s.source !== "laine") {
       delay = s.cropType === "cru" || s.cropType === "racine"

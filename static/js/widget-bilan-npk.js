@@ -71,9 +71,9 @@ if (host) {
     return { c, totalN, totalP, totalK, pctN, pctP, pctK, pOverload, balanced, advice };
   }
 
-  function bar(label, val, target, pct, dangerHigh) {
+  function bar(label, val, target, pct, minOk, dangerHigh) {
     const clamped = Math.min(200, Math.max(0, pct));
-    const cls = pct > dangerHigh ? "is-danger" : pct < 75 ? "is-warn" : "is-ok";
+    const cls = pct > dangerHigh ? "is-danger" : pct < minOk ? "is-warn" : "is-ok";
     const valFr = String(val).replace(".", ",");
     const targetFr = String(target).replace(".", ",");
     return `
@@ -114,9 +114,9 @@ if (host) {
     if (out) {
       out.innerHTML = `
         <div class="npk-bars">
-          ${bar("Azote disponible (N)", r.totalN, r.c.n, r.pctN, state.crop === "haricot" ? 650 : 135)}
-          ${bar("Phosphore (P₂O₅)", r.totalP, r.c.p, r.pctP, 165)}
-          ${bar("Potassium (K₂O)", r.totalK, r.c.k, r.pctK, 150)}
+          ${bar("Azote disponible (N)", r.totalN, r.c.n, r.pctN, state.crop === "haricot" ? 0 : 85, state.crop === "haricot" ? 650 : 135)}
+          ${bar("Phosphore (P₂O₅)", r.totalP, r.c.p, r.pctP, 65, 165)}
+          ${bar("Potassium (K₂O)", r.totalK, r.c.k, r.pctK, 80, 150)}
         </div>
 
         <div class="lab-feedback ${r.balanced ? "is-ok" : "is-warn"}" role="status">

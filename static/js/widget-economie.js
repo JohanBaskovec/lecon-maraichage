@@ -34,20 +34,20 @@ if (host) {
     const rawCa = (s.openFieldM2 * st.caPerM2Open + s.tunnelM2 * st.caPerM2Tunnel) * ch.priceMult * phaseFactor;
     const ca = Math.round(rawCa / 100) * 100;
 
-    // Charges d'exploitation + amortissements (~28 % variables + fixes), puis cotisations MSA (~35 % du résultat avant MSA, cotisation minimale ~2 800 €/an)
+    // Charges d'exploitation + amortissements (~24 % variables + fixes), puis cotisations MSA (~38 % du bénéfice agricole net = 0,38 / 1,38 ≈ 27,5 % du résultat avant MSA, cotisation minimale ~3 800 €/an hors exonérations début d'activité)
     const fixedCharges = 4200 + Math.round(s.tunnelM2 * 3.5);
-    const variableCharges = Math.round(ca * 0.28);
+    const variableCharges = Math.round(ca * 0.24);
     const opCharges = fixedCharges + variableCharges;
     const grossProfit = ca - opCharges;
-    const msa = grossProfit > 0 ? Math.max(2800, Math.round(grossProfit * 0.35)) : 2800;
+    const msa = grossProfit > 0 ? Math.max(3800, Math.round(grossProfit * (0.38 / 1.38))) : 3800;
     const totalCharges = opCharges + msa;
     const netAnnual = ca - totalCharges;
     const netMonthly = Math.round(netAnnual / 12);
 
-    // Le pic estival dépend de la surface et de la gamme (indépendant de la pause hivernale) ; les semaines d'hiver ajoutent une charge légère d'entretien/vente.
+    // Le pic estival dépend de la surface et de la gamme (indépendant de la pause hivernale) ; les semaines d'hiver au-delà de 44 ajoutent une charge légère d'entretien/vente.
     const baseWeeklyHours = ((s.openFieldM2 / 100) * st.hPer100M2 + (s.tunnelM2 / 100) * (st.hPer100M2 * 1.6)) * ch.hoursMult + 8;
     const peakSummerHours = Math.round(baseWeeklyHours * 1.24);
-    const annualHours = Math.round(baseWeeklyHours * 44 + Math.max(0, s.weeksWorked - 44) * 18);
+    const annualHours = Math.round(baseWeeklyHours * Math.min(44, s.weeksWorked) + Math.max(0, s.weeksWorked - 44) * 18);
     const avgWeeklyHours = Math.round(annualHours / s.weeksWorked);
     const hourlyNet = annualHours > 0 ? Number((netAnnual / annualHours).toFixed(1)) : 0;
 

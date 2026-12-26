@@ -13,7 +13,7 @@ options = [
   "Dégager le paillage autour des pieds afin que la rosée nocturne et les orages pénètrent mieux le sol."
 ]
 correct_index = 1
-explanation = "Une courgette ou un haricot qui monte en graines envoie un signal hormonal à la plante d'arrêter sa floraison ! Récolter à blanc, pailler à 10–12 cm, arroser profondément la veille et partager la cueillette avec un voisin garde les pieds productifs jusqu'en octobre."
+explanation = "Une courgette ou un haricot dont on laisse mûrir les fruits jusqu'à formation des graines envoie un signal hormonal à la plante d'arrêter sa floraison ! Récolter à blanc, pailler à 10–12 cm, arroser profondément la veille et partager la cueillette avec un voisin garde les pieds productifs jusqu'en octobre."
 
 [[questions]]
 id = "chr-q2"

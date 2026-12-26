@@ -249,14 +249,17 @@ function initAnimalsDirectory() {
         </div>
         <p class="animal-guide-advice">${escapeHtml(SCALE_ADVICE[scale] || "")}</p>
         ${
-          wildList.length
-            ? `<div class="animal-rec-group"><span class="animal-rec-label">Faune sauvage gratuite à accueillir (${wildList.length}) :</span><div class="animal-rec-chips">${chipsHtml(wildList)}</div></div>`
-            : ""
-        }
-        ${
-          farmList.length
-            ? `<div class="animal-rec-group"><span class="animal-rec-label">Élevages adaptés (${farmList.length}) :</span><div class="animal-rec-chips">${chipsHtml(farmList)}</div></div>`
-            : `<p class="animal-guide-note">Aucun élevage domestique requis pour cet objectif sur cette surface : la faune sauvage alliée suffit à elle seule !</p>`
+          matching.length === 0
+            ? `<p class="animal-guide-note">Aucune espèce ne correspond à cet objectif sur cette surface : l'éco-pâturage, le fumier abondant ou la traction animale exigent davantage de terrain (choisissez une surface plus grande ou un objectif adapté).</p>`
+            : `${
+                wildList.length
+                  ? `<div class="animal-rec-group"><span class="animal-rec-label">Faune sauvage gratuite à accueillir (${wildList.length}) :</span><div class="animal-rec-chips">${chipsHtml(wildList)}</div></div>`
+                  : ""
+              }${
+                farmList.length
+                  ? `<div class="animal-rec-group"><span class="animal-rec-label">Élevages adaptés (${farmList.length}) :</span><div class="animal-rec-chips">${chipsHtml(farmList)}</div></div>`
+                  : `<p class="animal-guide-note">Aucun élevage domestique requis pour cet objectif sur cette surface : la faune sauvage alliée suffit à elle seule !</p>`
+              }`
         }
       </div>
     `;

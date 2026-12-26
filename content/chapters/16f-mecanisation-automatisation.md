@@ -49,8 +49,8 @@ C'est la nuance technique la plus importante — et la plus méconnue — du mar
 
 ### La révolution du tracteur en sol vivant : les « voies fixes » (*Controlled Traffic Farming*)
 Sur 1 à 5 hectares, les maraîchers bio modernes qui utilisent un tracteur sans détruire leur sol adoptent le principe des **planches permanentes à voies fixes** (*Controlled Traffic Farming*, **CTF**) :
-1. **Largeur de voie standardisée** (souvent 1,50 m ou 1,80 m d'axe de roue à axe de roue) : les roues du tracteur roulent **toute l'année exactement dans les mêmes passe-pieds** et ne posent **jamais** un pneu sur la zone cultivée !
-2. **Pneus larges basse pression** (0,6 à 0,9 bar au lieu de 2 bars) pour diviser la pression au sol et éviter de tasser les côtés des planches.
+1. **Largeur de voie standardisée** (1,20 m pour des planches de 80 cm, ou 1,50 à 1,80 m d'axe de roue à axe de roue pour des planches tracteur de 1,10–1,30 m) : les roues du tracteur roulent **toute l'année exactement dans les mêmes passe-pieds** et ne posent **jamais** un pneu sur la zone cultivée !
+2. **Pneus radiaux larges à pression adaptée** (0,8 à 1,0 bar à l'arrière au champ — jusqu'à 0,6 bar uniquement en pneus VF/IF — tout en conservant une pression renforcée à l'avant lors du travail au chargeur frontal) pour diviser la pression au sol et éviter de tasser les côtés des planches.
 3. **Zéro passage sur sol mouillé** : **70 à 80 % de la compaction d'une trace de roue se produit dès le tout premier passage**, et cet écrasement est démultiplié sur sol humide dont la portance s'effondre après une pluie !
 
 ## 4. Automatisation utile vs gadgets coûteux

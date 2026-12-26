@@ -45,7 +45,7 @@ const CASES = [
     id: "gra-3",
     title: "Résultat du test sur essuie-tout : 6 / 10 graines de carottes germées",
     scene:
-      "Votre sachet de carottes de 3 ans donne 6 radicules franches sur 10 graines après 10 jours sur essuie-tout humide à 20 °C (soit 60 %).",
+      "Votre sachet de carottes de 3 ans donne 6 radicules franches sur 10 graines après 14 jours sur essuie-tout humide à 20 °C (soit 60 %).",
     options: [
       {
         label: "Sachet encore utilisable : je sème simplement environ 65 % plus dense (≈ 1,7×) sur le rang pour obtenir une levée homogène",

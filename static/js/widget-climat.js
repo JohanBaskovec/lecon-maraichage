@@ -31,7 +31,7 @@ const CASES = [
         label: "À 18 h, je pose un double voile P17 sur arceaux (sans toucher les feuilles), bien lesté jusqu'au sol",
         ok: true,
         feedback:
-          "Réflexe parfait ! La double couche d'air + P17 piège la chaleur rayonnée par le sol (+2 à +4 °C) et protège les tissus sans contact gelé.",
+          "Réflexe parfait ! La double couche d'air + P17 piège la chaleur rayonnée par le sol (+2 à +3 °C) et protège les tissus sans contact gelé.",
       },
       {
         label: "Je pose une fine bâche plastique collée directement sur les feuilles humides",
@@ -48,13 +48,13 @@ const CASES = [
       "Les feuilles de vos courgettes sont percées de dizaines de trous, deux tomates ont la tête cassée, et les jeunes laitues sont hachées.",
     options: [
       {
-        label: "J'attends 24–48 h que les plaies sèchent, je coupe net les tiges cassées (en gardant les feuilles vertes trouées), zéro engrais azoté, et je resème des laitues/radis",
+        label: "J'attends 24–48 h que les plaies sèchent, je coupe net les tiges cassées (en gardant les feuilles vertes trouées), zéro engrais azoté, et je ressème des laitues/radis",
         ok: true,
         feedback:
           "Exact ! Les feuilles percées continuent de nourrir la plante, un gourmand remplacera la tête des tomates, et éviter l'azote évite les champignons sur les plaies.",
       },
       {
-        label: "J'arrache toutes les feuilles trouées dès la fin de l'averse et j'arrose au purin d'ortie pour booster la repousse",
+        label: "J'arrache toutes les feuilles trouées dès la fin de l'averse et j'arrose avec un engrais azoté rapide (sang séché ou engrais liquide) pour booster la repousse",
         ok: false,
         feedback:
           "Double erreur : défolier prive la plante d'énergie de cicatrisation et un boost azoté sur plaies humides ouvre la porte aux maladies.",

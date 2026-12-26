@@ -35,7 +35,7 @@ if (host) {
     }
     if (!s.hasHedge2m) {
       verdict = "warn";
-      alerts.push("Sans haie ou palissade continue ≥ 2 m devant la planche d'envol, vous devez respecter les distances préfectorales aux voisins/routes (souvent 10 à 20 m).");
+      alerts.push("Sans mur, haie ou palissade continue ≥ 2 m de haut séparant les ruches des voisins/voies publiques et dépassant d'au moins 2 m de chaque côté (art. L. 211-7 CRPM), vous devez respecter les distances préfectorales (souvent 10–20 m des propriétés/routes et 50–100 m des écoles/hôpitaux).");
     }
     if (!s.hasWater) {
       verdict = "warn";

@@ -198,7 +198,7 @@ if (host) {
       <div class="lab-controls-grid">
         <label class="lab-field">
           <span>Surface cultivée : <strong data-v-areaM2>${state.areaM2.toLocaleString("fr-FR")} m²</strong></span>
-          <input type="range" min="200" max="20000" step="200" value="${state.areaM2}" data-r="areaM2" />
+          <input type="range" min="200" max="20000" step="100" value="${state.areaM2}" data-r="areaM2" />
         </label>
 
         <label class="lab-field">

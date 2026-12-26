@@ -46,13 +46,16 @@ En Bretagne granitique, Massif central, Landes sableuses ou Vosges, un sol acide
   - Jamais de chaux vive (qui brûle l'humus et tue la vie microbienne !).
   - Apportez en automne un **amendement calcaire doux terrestre** (**carbonate de calcium / craie broyée**, `CaCO₃`) ou **calco-magnésien** (**dolomie broyée**, `CaMg(CO₃)₂`) — en évitant le **lithothamne** (maërl), algue marine calcaire protégée dont l'extraction est aujourd'hui strictement restreinte/interdite en France —, à petite dose fractionnée (**100 à 200 g/m² par an maximum**, jamais plus de +0,5 unité de pH par an !), toujours associé à du compost mûr.
   - La **cendre de bois non traité** (riche en calcium et potasse) aide légèrement en sol acide, mais à dose homéopathique (**50 à 80 g/m²/an**, soit une fine poignée par m² — au-delà, elle croûte le sol et bloque les oligo-éléments).
-  - **Cultures championnes en sol acide (pH 5,5–6,0)** : pommes de terre (gale commune fortement réduite sous pH 5,5), fraisiers, framboisiers, rhubarbe, oseille, patates douces, haricots, courges — et, pour les **sols très acides (pH 4,5–5,2)**, les **myrtilles** (évitez en revanche les Brassicacées comme les choux et les radis en sol acide, où la hernie du chou prospère, ainsi que les carottes, qui peinent nettement sous pH 5,8).
+  - **Cultures championnes en sol acide (pH 5,2–6,0)** : pommes de terre (gale commune fortement réduite sous pH 5,5), fraisiers, framboisiers, rhubarbe, oseille, patates douces, haricots, courges — et, pour les **sols très acides (pH 4,5–5,2)**, les **myrtilles** (évitez en revanche les Brassicacées comme les choux et les radis en sol acide, où la hernie du chou prospère, ainsi que les carottes, qui peinent nettement sous pH 5,8).
 
-## 4. Sol hydromorphe (gorgé d'eau l'hiver) ou très caillouteux
+## 4. Sol hydromorphe, sable sec ou terrain très caillouteux
 
 - **Terrain très humide / argile lourde en fond de vallon** :
   - Aménagez des **planches légèrement bombées (15 à 20 cm de haut)** — jamais des buttes pentues de 70 cm qui sèchent l'été — avec des **passe-pieds creusés sur 10 cm** servant de noues de drainage doux vers une mare ou une haie assoiffée (saule, aulne, sureau) en point bas.
   - Plantez ail, échalotes et oignons sur de petits **ados** (crêtes de 10 cm) pour traverser l'hiver au sec.
+- **Sol très sableux et sec (Landes, littoraux, alluvions filtrantes)** :
+  - Très rapide à se réchauffer au printemps et facile à travailler, le sable souffre d'une **CEC faible** et d'une **réserve utile minuscule** : l'eau et les nitrates (NO₃⁻) filent vite en profondeur et l'humus se minéralise plus vite dans ce sol très aéré.
+  - **Humification fractionnée** : préférez **deux petits apports par an** (printemps + automne, ~0,5–1 cm de compost mûr chacun) plutôt qu'un gros apport lessivé, associés à un **paillage permanent épais** (8–10 cm de paille, foin ou BRF pré-composté) et à des **engrais verts systématiques** (seigle + vesce, phacélie) pour retenir eau et minéraux. Jamais d'engrais solubles massifs en une fois !
 - **Terrain très caillouteux** :
   - N'essayez pas de tamiser votre jardin (les pierres remontent sans cesse avec le gel et drainent très bien !). Choisissez des variétés à racines courtes/rondes (**carotte *Marché de Paris* ou *Oxheart***, **radis ronds**, **betteraves rondes**, **navets ronds**) et montez progressivement l'horizon de surface par apports de compost en surface (5 cm la 1ʳᵉ année).
 

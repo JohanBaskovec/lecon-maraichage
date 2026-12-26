@@ -37,12 +37,16 @@ if (host) {
           ? `Bonne réserve intermédiaire (${weeksFr} semaines sèches). ${
               !state.mulched
                 ? "Activez le paillage 10 cm : il double instantanément votre autonomie !"
-                : `Pour viser 5 semaines sans pluie, une cuve d'environ ${r.recommendedTankL.toLocaleString("fr-FR")} L est idéale.`
+                : r.roofLimited
+                  ? `Votre toiture limite le remplissage hivernal à ~${r.recommendedTankL.toLocaleString("fr-FR")} L (pour un besoin 5 sem. de ${r.rawRecommendedTankL.toLocaleString("fr-FR")} L) : raccorder une seconde gouttière ou un abri augmente directement votre stock.`
+                  : `Pour viser 5 semaines sans pluie, une cuve d'environ ${r.recommendedTankL.toLocaleString("fr-FR")} L est idéale.`
             }`
           : `Réserve courte (${weeksFr} semaine${r.autonomyWeeks >= 2 ? "s" : ""} sans pluie). ${
               !state.mulched
                 ? "Priorité n° 1 : paillez à 10 cm pour diviser votre consommation par deux avant même d'agrandir la cuve !"
-                : `Envisagez de coupler une cuve supplémentaire pour approcher ${r.recommendedTankL.toLocaleString("fr-FR")} L.`
+                : r.roofLimited || state.tankLiters >= r.recommendedTankL
+                  ? `Votre toiture actuelle plafonne le remplissage hivernal à ~${r.recommendedTankL.toLocaleString("fr-FR")} L (besoin 5 sem. : ${r.rawRecommendedTankL.toLocaleString("fr-FR")} L) : raccordez une surface de toit supplémentaire (ou réduisez la surface irriguée) plutôt que de surdimensionner la cuve.`
+                  : `Envisagez de coupler une cuve supplémentaire pour approcher ${r.recommendedTankL.toLocaleString("fr-FR")} L.`
             }`;
 
     const badge = host.querySelector("[data-badge]");
@@ -87,9 +91,9 @@ if (host) {
             <small>Couverture estivale estimée : ${r.coveragePct} %</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Cuve conseillée (5 sem. sans pluie)</span>
+            <span class="calc-kpi-label">${r.roofLimited ? "Cuve max remplissable (toit limitant)" : "Cuve conseillée (5 sem. sans pluie)"}</span>
             <strong class="calc-kpi-val">${r.recommendedTankL.toLocaleString("fr-FR")} L</strong>
-            <small>Cuve opaque + filtre crapaudine</small>
+            <small>${r.roofLimited ? `Besoin 5 sem. : ${r.rawRecommendedTankL.toLocaleString("fr-FR")} L` : "Cuve opaque + filtre crapaudine"}</small>
           </div>
         </div>
 

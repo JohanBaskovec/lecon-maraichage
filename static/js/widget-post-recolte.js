@@ -11,7 +11,7 @@ const CASES = [
         label: "Cueillir dès 6 h 30 au maximum de turgescence, faire un bain rapide d'hydrocooling (eau potable fraîche 8–10 °C), essorer doucement sans eau libre et stocker en Zone 1 (2–4 °C)",
         ok: true,
         feedback:
-          "Protocole d'orfèvre ! En eau potable renouvelée (réservé aux feuilles, radis et carottes — jamais sur tomates chaudes à cause de l'infiltration par le pédoncule, ni sur courges, oignons ou haricots), vos mescluns et radis arrivent croquants et tiennent 7 jours !",
+          "Protocole d'orfèvre ! En eau potable renouvelée (réservé aux feuilles, radis et carottes — jamais sur tomates chaudes à cause de l'infiltration par le pédoncule, ni sur courges, oignons/ail, petits fruits fragiles ou légumes tropicaux comme le basilic et l'aubergine), vos mescluns et radis arrivent croquants et tiennent 7 jours !",
       },
       {
         label: "Cueillir à 15 h en plein soleil pour qu'ils soient bien secs, puis les tasser mouillés en sacs fermés à 15 °C",
@@ -31,7 +31,7 @@ const CASES = [
         label: "Dans un local frais à 11–14 °C (Zone 2), hors du frigo à 3 °C qui casse irréversiblement les arômes des tomates et noircit le basilic !",
         ok: true,
         feedback:
-          "Exact ! Le froid vif (< 10 °C) détruit les composés volatils de la tomate et provoque des piqûres de froid (chilling injury) sur courgettes, concombres et haricots.",
+          "Exact ! Le froid du frigo (2–4 °C) détruit les composés volatils de la tomate, noircit le basilic (< 10 °C) et provoque des piqûres de froid (chilling injury) sous 10 °C sur concombres/aubergines, sous 7 °C sur courgettes et sous 4–5 °C sur haricots verts (plages optimales : 10–14 °C tomates/basilic, 7–10 °C courgettes, 5–7 °C haricots verts).",
       },
       {
         label: "Tout mettre à 3 °C avec les carottes pour que ça tienne trois semaines",

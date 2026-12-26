@@ -58,7 +58,7 @@ if (host) {
       labelEl.innerHTML =
         mode === "dry"
           ? `Masse de légumes râpés : <strong>${amount} g</strong>`
-          : `Volume d'eau potable (non chlorée) : <strong>${String(amount).replace(".", ",")} L</strong>`;
+          : `Volume d'eau potable (filtrée/reposée, jamais d'eau de pluie) : <strong>${String(amount).replace(".", ",")} L</strong>`;
     }
     const saltVal = host.querySelector("[data-salt-val]");
     if (saltVal) saltVal.textContent = `${calc.saltG} g`;
@@ -106,7 +106,7 @@ if (host) {
             <span data-amount-label>${
               mode === "dry"
                 ? `Masse de légumes râpés : <strong>${amount} g</strong>`
-                : `Volume d'eau potable (non chlorée) : <strong>${String(amount).replace(".", ",")} L</strong>`
+                : `Volume d'eau potable (filtrée/reposée, jamais d'eau de pluie) : <strong>${String(amount).replace(".", ",")} L</strong>`
             }</span>
             <input
               type="range"

@@ -6,7 +6,7 @@ Sous climat tempéré, les légumes d'hiver (mâche, épinards, poireaux, laitue
 
 ### Trois outils low-tech complémentaires
 
-1. **Le voile d'hivernage / forçage P17** (intissé polypropylène de 17 g/m²) : posé directement sur des arceaux bas ou même flottant sur des salades, il laisse passer **~85 % de la lumière et la pluie**, coupe le vent et retient une partie du rayonnement infrarouge nocturne du sol. Gain thermique nocturne contre le gel : **+1 à +2 °C** en simple épaisseur (souvent décisif lors d'une petite gelée blanche en avril !). On peut le doubler (**double P17 ou P30**, gain **+2 à +4 °C**) lors d'une vague de froid plus marquée.
+1. **Le voile d'hivernage / forçage P17** (intissé polypropylène de 17 g/m²) : posé directement sur des arceaux bas ou même flottant sur des salades, il laisse passer **~85 % de la lumière et la pluie**, coupe le vent et retient une partie du rayonnement infrarouge nocturne du sol. Gain thermique nocturne contre le gel : **+1 à +2 °C** en simple épaisseur (souvent décisif lors d'une petite gelée blanche en avril !). On peut le doubler (**double P17 ou P30**, gain **+2 à +3 °C**) lors d'une vague de froid plus marquée.
 2. **Le châssis froid (coffre bois + vitre inclinée vers le sud)** : sa masse d'air close se réchauffe surtout en **bloquant la convection** (l'air chauffé au contact de la terre ensoleillée reste confiné au lieu de s'échapper, et le verre freine aussi les pertes infrarouges nocturnes). Gain : **+2 à +3 °C la nuit** contre le gel (et **+10 à +20+ °C** en journée ensoleillée si fermé, d'où l'impératif d'aérer dès 18–20 °C !), idéal dès février-mars pour des semis précoces de radis, carottes primeurs, laitues et pour **endurcir** les plants en godets ([chapitre 4.2](/cours/semis-en-godets)).
 3. **Le mini-tunnel nantais** (arceaux souples + film polyéthylène transparent de **1,60 à 2,00 m de large** pour couvrir l'arche et lester les deux bords sur une planche de 80 cm) : fonctionne lui aussi en **bloquant la convection** et le vent ; il réchauffe rapidement la terre au soleil de 3 à 5 °C dès mars. *Attention à la physique nocturne* : un film polyéthylène (PE) simple laisse passer une large part du rayonnement infrarouge lointain du sol par nuit claire — son gain nocturne contre le gel reste faible (**0 à +1 °C**, avec parfois une légère inversion thermique par ciel pur), d'où l'intérêt d'un **voile P17 en doublage interne** pour gagner **+3 à +5 °C** la nuit !
 
@@ -14,7 +14,7 @@ Sous climat tempéré, les légumes d'hiver (mâche, épinards, poireaux, laitue
 Dès que le soleil brille en mars-avril, même par 10 °C dehors, la température à l'intérieur d'un châssis froid ou d'un tunnel fermé dépasse **35 à 42 °C en trente minutes**, cuisant littéralement vos jeunes plants ! **Règle absolue** : entrebâillez le châssis ou relevez les côtés du tunnel dès que le soleil sort (et refermez vers 16–17 h pour emprisonner la chaleur de la journée avant la nuit).
 :::
 
-{{figure:abris-saison-froide.webp|Planche 1 — Trois abris passifs sans chauffage : à gauche, voile P17 sur arceaux lesté de pierres (+1–2 °C la nuit en simple, +2–4 °C doublé, perméable à la pluie) ; au centre, châssis froid en bois entrebâillé à la cale crantée pour éviter la surchauffe ; à droite, mini-tunnel nantais relevé sur un côté.|Illustration naturaliste montrant un voile P17, un châssis froid entrebâillé et un mini-tunnel nantais}}
+{{figure:abris-saison-froide.webp|Planche 1 — Trois abris passifs sans chauffage : à gauche, voile P17 sur arceaux lesté de pierres (+1–2 °C la nuit en simple, +2–3 °C doublé, perméable à la pluie) ; au centre, châssis froid en bois entrebâillé à la cale crantée pour éviter la surchauffe ; à droite, mini-tunnel nantais relevé sur un côté.|Illustration naturaliste montrant un voile P17, un châssis froid entrebâillé et un mini-tunnel nantais}}
 
 ### Pourquoi un arrosage la veille d'un gel protège les plantes
 
@@ -62,13 +62,13 @@ La promesse du maraîchage manuel sur sol vivant tient en un mot : **standardisa
 {{figure:plan-microferme-planches.webp|Planche 3 — Exemple d'un potager maraîcher manuel standardisé d'environ 150 m² : deux blocs de planches permanentes de 80 cm séparées de passe-pieds en broyat, bordures fleuries pour les auxiliaires, station de compostage 3 bacs, cuves d'eau, châssis froid et haie brise-vent.|Illustration en vue cavalière d'un potager manuel standardisé de 150 m² en planches permanentes}}
 
 :::retenir L'essentiel pour cultiver toute l'année
-- Un **voile P17** (+1–2 °C la nuit en simple, +2–4 °C doublé), un **châssis froid vitré** (+2–3 °C la nuit, +10 à +20+ °C fermé au soleil) et un **mini-tunnel PE** (réchauffement diurne rapide, mais seulement 0–1 °C seul la nuit par ciel clair sans P17 interne) prolongent les récoltes sans énergie fossile — à condition d'**aérer dès le moindre rayon de soleil** !
+- Un **voile P17** (+1–2 °C la nuit en simple, +2–3 °C doublé), un **châssis froid vitré** (+2–3 °C la nuit, +10 à +20+ °C fermé au soleil) et un **mini-tunnel PE** (réchauffement diurne rapide, mais seulement 0–1 °C seul la nuit par ciel clair sans P17 interne) prolongent les récoltes sans énergie fossile — à condition d'**aérer dès le moindre rayon de soleil** !
 - Commencez vos graines maison par les **autogames** (haricots, pois, tomates, laitues) ; restez prudent avec les Cucurbitacées (risque d'hybridation amère toxique thermostable).
 - Pour changer d'échelle sans fatigue, **standardisez** la taille de vos planches et de vos bâches/filets, et agrandissez par paliers.
 :::
 
 ## Atelier pratique : choisissez le bon abri selon la météo
 
-Testez la physique des abris froids sur quatre scénarios de fin d'hiver et début de printemps :
+Testez la physique des abris froids sur trois scénarios d'hiver et de début de printemps :
 
 {{widget:simulateur-abris|Simulateur d'abris froids : protéger sans surchauffer}}

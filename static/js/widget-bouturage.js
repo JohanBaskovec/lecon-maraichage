@@ -91,7 +91,7 @@ const CASES = [
         label: "Découper les racines en tronçons de 5 cm et les enterrer à plat sous 3 cm de terreau humide : chaque bouture de racine forme un plant complet !",
         ok: true,
         feedback:
-          "Super-pouvoir végétal ! La consoude Bocking 14 ne monte jamais en graine envahissante et se multiplie à l'infini par simples éclats de racine.",
+          "Super-pouvoir végétal ! La consoude Bocking 14 fleurit mais ne produit pas de graines viables envahissantes et se multiplie à l'infini par simples éclats de racine.",
       },
       {
         label: "Attendre les graines de la Bocking 14 pour les semer en pépinière",

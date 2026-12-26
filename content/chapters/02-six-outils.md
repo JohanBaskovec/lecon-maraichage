@@ -38,7 +38,7 @@ Un simple bâton de bois dur (frêne ou buis) taillé en pointe, avec une poign�
 
 - **Son rôle** : **repiquer** — c'est-à-dire replanter en pleine terre un jeune plant déjà démarré en caissette ou en godet (voir [chapitre 4.2](/cours/semis-en-godets) et [Premiers gestes](/premiers-gestes)) — en ouvrant un trou propre et calibré dans la terre meuble pour y glisser des plants à racines nues (poireaux, oignons, salades) ou de petites mottes, puis refermer délicatement la terre autour des racines.
 
-{{figure:plantoir-repiquage-poireau.webp|Planche 4 — Repiquage d'un poireau au plantoir en T : le bois dur ouvre un puits conique propre de 10 cm dans la terre meuble où les racines « habillées » (raccourcies par commodité mécanique — afin d'éviter que des racines trop longues ne se replient vers le haut dans le trou, sans que la coupe ne stimule physiologiquement la reprise — tandis que raccourcir le feuillage limite la transpiration) descendent droites sans se plier.|Coupe aquarelle montrant un plantoir en T creusant un trou à côté d'un jeune poireau repiqué}}
+{{figure:plantoir-repiquage-poireau.webp|Planche 4 — Repiquage d'un poireau au plantoir en T : le bois dur ouvre un puits conique propre de 10 cm dans la terre meuble où les racines « habillées » (raccourcies par commodité mécanique — afin d'éviter que des racines trop longues ne se replient vers le haut dans le trou, sans que la coupe ne stimule physiologiquement la reprise ; en revanche, on évite de couper le feuillage dont les plaies odorantes attirent la mouche mineuse et la teigne, voir chapitre 4.2) descendent droites sans se plier.|Coupe aquarelle montrant un plantoir en T creusant un trou à côté d'un jeune poireau repiqué}}
 
 ### 5. Le cordeau — *Semer droit pour mieux entretenir*
 

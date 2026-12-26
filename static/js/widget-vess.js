@@ -42,17 +42,17 @@ const VESS_PROFILES = {
 const FB_TARGETS = {
   choux: {
     label: "Choux, radis, épinards, betteraves",
-    ratio: "Tendance bactérienne (F:B indicatif ≈ 0,1 à 0,5)",
+    ratio: "Tendance plutôt bactérienne (sol jeune minéralisant)",
     mulch: "Compost mûr criblé, engrais verts jeunes fauchés (trèfle, vesce, moutarde), tontes préfanées.",
   },
   equilibre: {
     label: "Tomates, courges, carottes, poireaux, laitues",
-    ratio: "Équilibre mixte (F:B indicatif ≈ 0,7 à 1,2)",
+    ratio: "Équilibre mixte bactéries / champignons",
     mulch: "Zéro retournement + paillis de foin/paille + compost mûr équilibré feuilles/déchets verts.",
   },
   fongique: {
     label: "Fraisiers, framboisiers, cassis, groseilliers, verger",
-    ratio: "Dominance fongique (F:B indicatif ≈ 2 à 10)",
+    ratio: "Tendance nettement plus fongique (litière ligneuse)",
     mulch: "BRF (bois raméal fragmenté), copeaux de feuillus, feuilles mortes d'automne et zéro travail mécanique.",
   },
 };
@@ -157,7 +157,9 @@ const FB_TARGETS = {
         ${
           hasSevereAnaerobiosis
             ? `<p><strong>⚠ Alerte hydromorphie / asphyxie :</strong> la couleur gris-bleuté et l'odeur de vase signalent une anaérobiose sévère (note plancher Sq4 appliquée) — ne travaillez jamais ce sol saturé et traitez en priorité le drainage (planches surélevées, matière organique structurante, zéro piétinement).</p>`
-            : ""
+            : state.smell === 3
+              ? `<p><strong>Observation couleur/odeur :</strong> teinte pâle et odeur neutre — pas d'asphyxie avérée (un sol limoneux ou calcaire sain peut être clair), mais enrichissez la surface en humus (paillis organique + compost mûr sobre) pour stimuler la vie microbienne.</p>`
+              : ""
         }
         <p><strong>Plan d'action structure :</strong> ${escapeHtml(prof.plan)}</p>
         <p><strong>Microbiote visé (${escapeHtml(fb.ratio)}) :</strong> ${escapeHtml(fb.mulch)}</p>

@@ -88,7 +88,7 @@ const CASES = [
       "Des centaines de tiges vertes de prêle sortent sur 6 m² au bas du jardin.",
     options: [
       {
-        label: "Accepter qu'elle ne s'extrait pas à la bêche : surélever/drainer la planche, vérifier le pH/calcium, ombrer fortement (courges denses) et récolter ses tiges pour vos décoctions !",
+        label: "Accepter qu'elle ne s'extrait pas à la bêche : surélever/drainer la planche, ombrer fortement (courges denses) et récolter ses tiges pour vos décoctions !",
         ok: true,
         feedback:
           "Approche lucide et maligne ! L'ombre dense des courges et le drainage font reculer la prêle, tout en vous fournissant gratuitement la meilleure substance de base antifongique !",

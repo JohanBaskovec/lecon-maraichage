@@ -281,7 +281,7 @@ if (host) {
               🌡 Sol : ${escapeHtml(m.tempDelta)}
             </span>
             <span style="padding:0.14rem 0.48rem;border-radius:999px;background:var(--paper-warm);color:var(--ink-soft);font-weight:600;">
-              💧 Eau sauvée : ${escapeHtml(m.waterSaved)}
+              💧 Évap. réduite : ${escapeHtml(m.waterSaved)}
             </span>
           </div>
         </button>
@@ -362,9 +362,9 @@ if (host) {
                 <small>${pickedMulch.id === "sol-nu" ? "Par rapport à un sol paillé au printemps" : "Par rapport à un sol nu"}</small>
               </div>
               <div class="calc-kpi">
-                <span class="calc-kpi-label">Eau économisée</span>
+                <span class="calc-kpi-label">Évaporation réduite</span>
                 <strong class="calc-kpi-val">${escapeHtml(pickedMulch.waterSaved)}</strong>
-                <small>Réduction d'évaporation</small>
+                <small>Évaporation directe du sol</small>
               </div>
             </div>`
           : ""

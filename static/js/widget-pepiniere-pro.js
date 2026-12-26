@@ -59,7 +59,7 @@ const CONTAINERS = {
     qty: 60,
     container: "godet7",
     ppfd: 220,
-    hours: 15,
+    hours: 16,
   };
   let done = isExerciseCompletedLocal("atelier-pepiniere-pro");
 
@@ -78,7 +78,7 @@ const CONTAINERS = {
       dliMsg = `Photopériode trop longue (${state.hours} h) : laissez au moins 6–8 h de nuit noire pour éviter le stress foliaire et la chlorose !`;
     } else if (dli < crop.dliMin) {
       dliStatus = "is-warn";
-      dliMsg = `DLI insuffisant (${String(dli).replace(".", ",")} mol/m²/j < ${crop.dliMin}) : risque élevé de filage ! Rapprochez la rampe LED à 15–20 cm (augmente le PPFD) ou passez à 14–16 h/j.`;
+      dliMsg = `DLI insuffisant (${String(dli).replace(".", ",")} mol/m²/j < ${crop.dliMin}) : risque élevé de filage ! Rapprochez la rampe LED à 15–20 cm (augmente le PPFD) ou passez à 15–16 h/j.`;
     }
 
     const badge = host.querySelector("[data-pep-badge]");
@@ -175,7 +175,7 @@ const CONTAINERS = {
       </div>
 
       <div class="calc-kpis" data-pep-kpis></div>
-      <div class="lab-diagnosis is-ok" data-pep-diag aria-live="polite"></div>
+      <div class="lab-diagnosis" data-pep-diag aria-live="polite"></div>
 
       <div class="lab-actions-row">
         <button type="button" class="btn btn-primary" data-action="validate">

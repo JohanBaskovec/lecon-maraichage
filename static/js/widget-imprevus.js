@@ -25,10 +25,10 @@ const CASES = [
     id: "imp-2",
     title: "Fin avril : les carottes ne lèvent toujours pas après 14 jours",
     scene:
-      "Un vent d'Est sec a soufflé pendant une semaine sur votre sillon de carottes de la planche 3. La croûte de surface est sèche.",
+      "Un vent d'est sec a soufflé pendant une semaine sur votre sillon de carottes de la planche 3. La croûte de surface est sèche.",
     options: [
       {
-        label: "J'humidifie finement et je pose une toile de jute humide (ou planche) sur le rang en surveillant chaque matin dès J+10",
+        label: "J'humidifie finement et je pose une toile de jute humide (ou planche) sur le rang en surveillant chaque matin jusqu'à la levée",
         ok: true,
         feedback:
           "Classique du maraîcher ! La carotte exige 15 à 21 jours d'humidité continue en surface ; la toile de jute évite le dessèchement et se retire dès le premier brin vert.",
@@ -65,7 +65,7 @@ const CASES = [
     id: "imp-4",
     title: "Fin juillet : départ en vacances de 12 jours !",
     scene:
-      "Vous partez après-demain. Vos deux courgettes et vos haricots donnent à plein régime, et vous aviez prévu de semer des carottes d'automne.",
+      "Vous partez après-demain. Votre pied de courgette et vos haricots donnent à plein régime, et vous aviez prévu de semer des carottes d'automne.",
     options: [
       {
         label: "Je récolte tout à blanc (même les petites courgettes), je paille à 12 cm, j'arrose profond, je reporte le semis au retour et je propose au voisin de cueillir !",
@@ -129,7 +129,7 @@ mountCaseQuizWidget({
   kicker: "Atelier fil rouge • Chapitre 11.1",
   heading: "6 imprévus d'une première saison sur 4 planches",
   tablistLabel: "Choisir un imprévu saisonnier",
-  tabPrefix: "Mois",
+  tabPrefix: "Imprévu",
   nextLabel: "Imprévu suivant →",
   resetLabel: "Recommencer la saison",
   minPassScore: 5,

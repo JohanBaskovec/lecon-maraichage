@@ -37,7 +37,7 @@ const CASES = [
         label: "Mélanger 50 % d'oignons, d'aubergines et d'huile d'olive sans acidifier et ne chauffer qu'à 75 °C",
         ok: false,
         feedback:
-          "Ajouter des légumes peu acides (aubergines, oignons) remonte fortement le pH au-dessus de 4,6 : ce mélange exige un autoclave certifié (pressure canner, jamais une simple cocotte-minute) ou le congélateur !",
+          "Ajouter des légumes peu acides (aubergines, oignons) remonte fortement le pH au-dessus de 4,6 ; de plus, aucun barème domestique n'est validé à l'autoclave (pressure canner) pour les aubergines ni les préparations à l'huile d'olive : ce mélange doit être congelé !",
       },
     ],
   },

@@ -42,15 +42,15 @@ export function shiftMonths(months, shift) {
 /**
  * Agronomically realistic seasonal shift:
  * - Spring / early-summer window (Feb–Jun, months 2..6) shifts by `springShift` (clamped 1..7)
- * - Autumn / late-summer window (Aug–Nov, months 8..11) shifts by `autumnShift` (clamped 7..12)
- * - Mid-summer (7) and mid-winter (12, 1) stay anchored unless spring/autumn extends into them.
+ * - Autumn window (Sep–Nov, months 9..11) shifts by `autumnShift` (clamped 8..12)
+ * - Peak summer (7, 8) and mid-winter (12, 1) stay anchored unless spring/autumn extends into them.
  */
 export function shiftCropMonths(months, springShift = 0, autumnShift = 0) {
   if (!Array.isArray(months)) return [];
   if (!springShift && !autumnShift) return months.slice();
   const mapMonth = (m) => {
     if (m >= 2 && m <= 6) return Math.max(1, Math.min(7, m + springShift));
-    if (m >= 8 && m <= 11) return Math.max(7, Math.min(12, m + autumnShift));
+    if (m >= 9 && m <= 11) return Math.max(8, Math.min(12, m + autumnShift));
     return m;
   };
   const orig = new Set(months.map(Number).filter((m) => m >= 1 && m <= 12));
@@ -148,7 +148,7 @@ export function computeStarterShoppingList(bedsRaw, lengthRaw, soilType = "", cl
       note:
         climateZone === "continental"
           ? "Indispensable en climat continental pour sécuriser printemps et automne"
-          : "Protège semis précoces et mâche d'hiver (+1 à +2 °C ; +2 à +4 °C en double épaisseur)",
+          : "Protège semis précoces et mâche d'hiver (+1 à +2 °C ; +2 à +3 °C en double épaisseur)",
     },
     {
       label: "Filet anti-insectes maille 0,8 mm (largeur 2 m)",
@@ -237,6 +237,7 @@ export function computeRainwaterTank({
   const maxFillableTankL =
     offSeasonCollectL > 0 ? Math.max(200, Math.floor(offSeasonCollectL / 100) * 100) : 300;
   const recommendedTankL = Math.min(rawRecommendedTankL, maxFillableTankL);
+  const roofLimited = maxFillableTankL < rawRecommendedTankL;
   const coveragePct =
     summerNeed12WeeksL > 0
       ? Math.min(100, Math.round(((effectiveTankL + usableSummerCollectL) / summerNeed12WeeksL) * 100))
@@ -256,7 +257,9 @@ export function computeRainwaterTank({
     summerNeed12WeeksL,
     tank,
     autonomyWeeks,
+    rawRecommendedTankL,
     recommendedTankL,
+    roofLimited,
     coveragePct,
   };
 }
@@ -543,6 +546,7 @@ export function analyzeRotationPlan(grid) {
     { id: "gourmands", label: "Solanacées/Cucurbitacées" },
     { id: "feuilles", label: "Brassicacées/Feuilles (hernie du chou)" },
     { id: "racines", label: "Allioïdées/Apiacées (pourriture blanche/mouche)" },
+    { id: "legumineuses", label: "Fabacées/Légumineuses (pourriture racinaire Aphanomyces/Fusarium)" },
   ];
 
   rows.forEach((years, bedIdx) => {

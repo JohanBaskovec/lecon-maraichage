@@ -116,7 +116,8 @@ if (host) {
         </div>
 
         <div class="lab-diagnosis ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
-          ${r.alerts.length ? `<ul style="margin:0;padding-left:1.2rem;">${r.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>` : `<p style="margin:0;"><strong>Équilibre cohérent :</strong> parcours suffisant, potager protégé et charge réaliste pour un foyer.</p>`}
+          ${r.verdict === "ok" ? `<p style="margin:0 0 0.45rem;"><strong>✓ Équilibre cohérent :</strong> parcours suffisant, potager protégé et charge réaliste pour un foyer.</p>` : ""}
+          ${r.alerts.length ? `<ul style="margin:0;padding-left:1.2rem;">${r.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>` : ""}
         </div>
       `;
     }

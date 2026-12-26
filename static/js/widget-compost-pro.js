@@ -49,7 +49,7 @@ if (host) {
     const cnFr = String(cn).replace(".", ",");
     if (totalVol < 6) {
       diag =
-        "Ajoutez au moins 6 seaux/brouettes pour atteindre un volume critique (≥ 1 m³ réel en méthode Berkeley).";
+        "Ajoutez au moins 6 parts pour équilibrer les proportions du mélange (puis montez un tas réel d'au moins 1 m³, soit ~10 à 12 brouettes, en méthode Berkeley).";
     } else if (cn < 25) {
       diag = `C/N = ${cnFr} (trop azoté !) : risque de volatilisation d'ammoniac (NH₃), de tassement anaérobie malodorant (H₂S) et de perte d'azote. Ajoutez des feuilles mortes, de la paille ou un peu de carton brun.`;
     } else if (cn > 35) {

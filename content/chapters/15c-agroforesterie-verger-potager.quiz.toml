@@ -26,7 +26,7 @@ options = [
   "Le pommier sur porte-greffe franc, qui émet des composés phénoliques bloquant les Solanacées."
 ]
 correct_index = 1
-explanation = "Le noyer libère de la juglone par ses racines et ses feuilles mortes, une substance fortement toxique pour les Solanacées (tomate, pomme de terre, aubergine, poivron)."
+explanation = "Le noyer libère de la juglone par ses racines et ses feuilles mortes (surtout le noyer noir Juglans nigra, très allélopathique, et dans une moindre mesure le noyer commun Juglans regia sous sa couronne et sa litière fraîche — un effet cumulé à l'ombre dense et à la concurrence racinaire), nuisible aux Solanacées."
 
 [[questions]]
 id = "agr-q3"

@@ -28,10 +28,10 @@ const CASES = [
       "Chaque automne, 80 mm de pluie tombent en 3 heures et dévalent votre parcelle sans pénétrer la terre sèche.",
     options: [
       {
-        label: "Creuser une noue d'infiltration strictement horizontale en amont (suivant la courbe de niveau), pailler le fond de broyat et cultiver en planches légèrement encaissées en aval",
+        label: "Sur ce sol perméable en pente douce, creuser une noue d'infiltration horizontale en amont munie d'un trop-plein stabilisé, pailler le fond de broyat et cultiver en planches légèrement encaissées en aval",
         ok: true,
         feedback:
-          "Magnifique hydrologie régénérative ! L'eau d'orage est ralentie, étalée et infiltrée en profondeur où elle formera une réserve souterraine pour le printemps.",
+          "Magnifique hydrologie régénérative ! L'eau d'orage est ralentie, étalée et infiltrée en profondeur (le trop-plein enherbé ou empierré évacue sans ravinement le surplus des gros orages ; à éviter toutefois sur pente forte > 12–15 % ou argile imperméable).",
       },
       {
         label: "Construire de hautes buttes orientées dans le sens de la pente pour accélérer l'écoulement",
@@ -71,7 +71,7 @@ const CASES = [
         label: "Tétragone cornue, pourpier doré, amarante-épinard et jeunes feuilles de blette sous ombrière 35 %",
         ok: true,
         feedback:
-          "Exact ! La tétragone et le pourpier prospèrent sous la chaleur intense là où l'épinard classique avorte dès 24 °C.",
+          "Exact ! La tétragone et le pourpier prospèrent sous la chaleur intense là où l'épinard classique monte aussitôt en graine dès 24 °C.",
       },
       {
         label: "Ressemer de l'épinard géant d'hiver et de la mâche en plein soleil sans ombrage",

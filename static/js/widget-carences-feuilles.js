@@ -272,7 +272,7 @@ if (host) {
       step2Options: [
         {
           id: "compost-ortie",
-          label: "Apporter du compost mûr (ou un engrais organique azoté / un léger coup de pouce d'extrait d'ortie dilué à 1/10) et intégrer des légumineuses en rotation",
+          label: "Apporter du compost mûr ou un engrais organique azoté (corne, guano, sang séché) et intégrer des légumineuses en rotation",
           ok: true,
         },
         {
@@ -289,7 +289,7 @@ if (host) {
         },
       ],
       explanation:
-        "L'azote (N) est un élément mobile : quand le sol en manque, la plante démonte les protéines chloroplastiques (notamment la RuBisCO) de ses vieilles feuilles du bas pour réexporter l'azote vers ses jeunes pousses — la chlorophylle est dégradée en parallèle, provoquant le jaunissement. Compost mûr, engrais organique azoté (corne, guano) ou léger coup de pouce d'ortie diluée et engrais verts légumineuses (fixation du N₂ atmosphérique) restaurent durablement le stock.",
+        "L'azote (N) est un élément mobile : quand le sol en manque, la plante démonte les protéines chloroplastiques (notamment la RuBisCO) de ses vieilles feuilles du bas pour réexporter l'azote vers ses jeunes pousses — la chlorophylle est dégradée en parallèle, provoquant le jaunissement. Compost mûr, engrais organique azoté (corne, guano) et engrais verts légumineuses (fixation du N₂ atmosphérique) restaurent durablement le stock (un extrait d'ortie dilué à 10 % n'apporte que ~0,05 g N/L : c'est un biostimulant, pas un engrais azoté).",
     },
     {
       id: "fer",

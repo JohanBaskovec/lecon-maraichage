@@ -68,8 +68,8 @@ Alors que le compost classique est dominé par les **bactéries** (humus rapide)
 | **Épaisseur & pose** | **2 à 3 cm maximum en surface** sur planche cultivée (ou 8–10 cm dans les passe-pieds) | Enfouir profondément 10 cm de broyat dans la terre → blocage total de l'azote |
 | **Cultures compagnes de l'An 1** | **Fabacées** (haricots, pois, fèves), petits fruits, tomates/courges avec 2 cm de compost dessous | Semis directs fins (carottes, radis, épinards) dans un BRF encore brut non digéré |
 
-## Atelier interactif : calculateur de compost C/N & choix de filière
+## Atelier interactif : calculateur de compost C/N & maturation
 
-Composez votre mélange de compost (chaud Berkeley ou classique) à partir de vos matières réelles et vérifiez immédiatement votre rapport C/N, votre humidité et la meilleure filière organique :
+Composez votre mélange de compost (chaud Berkeley ou classique) à partir de vos matières réelles et vérifiez immédiatement votre rapport C/N et le temps de maturation estimé :
 
-{{widget:atelier-compost-pro|Formulateur C/N avancé & choix de filière organique}}
+{{widget:atelier-compost-pro|Formulateur C/N avancé & durée de maturation}}

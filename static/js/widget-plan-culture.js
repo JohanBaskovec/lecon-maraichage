@@ -16,11 +16,11 @@ if (host) {
     { name: "Laitues pommées (en séries)", mlPerBasket: 3.5, series: 8, plugsPerMl: 9, yieldKgPerMl: 2.5 },
     { name: "Radis, navets & betteraves", mlPerBasket: 3.5, series: 5, plugsPerMl: 0, yieldKgPerMl: 2.8 },
     { name: "Mesclun, épinards & blettes (coupes)", mlPerBasket: 3.2, series: 4, plugsPerMl: 0, yieldKgPerMl: 2.5 },
-    { name: "Carottes & racines de garde (panais, céleri)", mlPerBasket: 7.0, series: 3, plugsPerMl: 0, yieldKgPerMl: 3.2 },
+    { name: "Carottes & racines de garde (panais, radis d'hiver)", mlPerBasket: 7.0, series: 3, plugsPerMl: 0, yieldKgPerMl: 3.2 },
     { name: "Tomates palissées (serre + plein champ)", mlPerBasket: 4.0, series: 2, plugsPerMl: 2.5, yieldKgPerMl: 9.0 },
     { name: "Courgettes, concombres & poivrons", mlPerBasket: 3.5, series: 2, plugsPerMl: 1.5, yieldKgPerMl: 5.5 },
     { name: "Haricots verts, petits pois & fèves", mlPerBasket: 5.0, series: 3, plugsPerMl: 0, yieldKgPerMl: 1.3 },
-    { name: "Poireaux, choux, courges & pommes de terre", mlPerBasket: 15.0, series: 2, plugsPerMl: 5.5, yieldKgPerMl: 4.0 },
+    { name: "Poireaux, choux, céleri-rave & courges (mottes) + pommes de terre (plants)", mlPerBasket: 15.0, series: 2, plugsPerMl: 5.5, yieldKgPerMl: 4.0 },
   ];
 
   function compute(s) {

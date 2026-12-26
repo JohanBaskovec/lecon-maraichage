@@ -45,7 +45,7 @@ if (host) {
       soilLiters >= 90 ? "2 oyas de 1,5 L (ou 1 grande de 3 L)" : soilLiters >= 40 ? "1 oya moyenne de 1,5 L" : "1 petite oya de 0,5 L";
 
     let status = "ok";
-    let statusMsg = "Charge compatible avec un balcon standard (Eurocode 1 : 350 kg/m² de charge d'exploitation TOTALE incluant personnes, mobilier et bacs mouillés). Placez de préférence contre le mur porteur.";
+    let statusMsg = "Charge compatible avec un balcon standard (Eurocode 1 : 350 kg/m² de charge d'exploitation TOTALE incluant personnes, mobilier et bacs mouillés ; attention : souvent 150 kg/m² seulement sur toiture-terrasse privée — vérifiez le règlement de copropriété). Placez de préférence contre le mur porteur.";
     if (loadKgM2 > 350) {
       status = "danger";
       statusMsg = "ALERTE SURCHARGE (> 350 kg/m² Eurocode 1) ! Passez au substrat allégé à la perlite ou réduisez la profondeur sur un balcon suspendu.";

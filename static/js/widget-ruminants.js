@@ -44,7 +44,7 @@ if (host) {
       milkLYear: 3200,
       cheeseRatio: 8.5,
       woolKg: 0,
-      hayKgWinter: 2400,
+      hayKgWinter: 3200,
       dailyMin: 70,
       treeDanger: false,
     },
@@ -54,7 +54,7 @@ if (host) {
     species: "mouton_laine",
     count: 3,
     pastureM2: 5000,
-    rotationalPaddocks: 4,
+    rotationalPaddocks: 8,
     treeGuards: true,
   };
   let done = isExerciseCompletedLocal("atelier-ruminants");
@@ -82,9 +82,15 @@ if (host) {
       verdict = "warn";
       alerts.push(`Surface insuffisante (${s.pastureM2.toLocaleString("fr-FR")} m² vs ${neededM2.toLocaleString("fr-FR")} m² conseillés) : risque fort de surpâturage, parasites et achat massif de foin.`);
     }
-    if (s.rotationalPaddocks < 4) {
+    if (s.rotationalPaddocks < 8) {
       verdict = "warn";
-      alerts.push("Divisez en au moins 4 paddocks tournants (repos 25–40 j pour la repousse de l'herbe) ; pour vraiment couper le cycle des strongles, laissez au moins 6–8 cm d'herbe au départ et combinez avec ≥ 60–90 j de repos sec en été, une fauche à foin ou une alternance bovins/équidés (ovins et caprins partagent les mêmes strongles).");
+      const minRest = (s.rotationalPaddocks - 1) * 3;
+      const maxRest = (s.rotationalPaddocks - 1) * 4;
+      const restDetail =
+        s.rotationalPaddocks === 1
+          ? "avec 1 seul parc en pâturage continu, l'herbe n'a aucun temps de repos au lieu des 25–40 j souhaités pour sa repousse"
+          : `avec ${s.rotationalPaddocks} paddocks et 3–4 j de séjour, le repos n'est que de ${minRest}–${maxRest} j au lieu des 25–40 j souhaités pour la repousse de l'herbe`;
+      alerts.push(`Divisez idéalement en 8 à 12 paddocks tournants (${restDetail}) ; pour vraiment couper le cycle des strongles, laissez au moins 6–8 cm d'herbe au départ et combinez avec ≥ 60–90 j de repos sec en été, une fauche à foin ou une alternance bovins/équidés (ovins et caprins partagent les mêmes strongles).`);
     }
     if (!s.treeGuards) {
       verdict = "warn";
@@ -192,7 +198,7 @@ if (host) {
         </label>
         <label class="lab-field">
           <span>Nombre de paddocks tournants : <strong data-v-rotationalPaddocks>${state.rotationalPaddocks}</strong></span>
-          <input type="range" min="1" max="8" step="1" value="${state.rotationalPaddocks}" data-r="rotationalPaddocks" />
+          <input type="range" min="1" max="12" step="1" value="${state.rotationalPaddocks}" data-r="rotationalPaddocks" />
         </label>
       </div>
 

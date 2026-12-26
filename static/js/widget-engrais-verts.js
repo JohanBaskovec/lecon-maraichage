@@ -29,7 +29,7 @@ if (host) {
         { name: "Phacélie", gPerM2: 0.4, role: "Chevelu fin, mellifère, 100 % neutre en rotation" },
       ];
       destruction =
-        "Fauchage manuel au ras dès le début de floraison (6–7 semaines, avant toute graine !), puis laisser en paillis sur place.";
+        "Fauchage manuel au ras vers 5 semaines (7 à 10 jours après le début de floraison du sarrasin, qui démarre dès 3–4 semaines en été, avant toute graine mûre !), puis laisser en paillis sur place.";
     } else if (s.season === "automne_tardif") {
       mixName = avoidLegume
         ? "Couvert rustique d'hiver sans Fabacées (seigle + céréale d'hiver)"
@@ -67,7 +67,7 @@ if (host) {
         mixName = "Couvert piège à nitrates sans Fabacées (avant Haricots/Pois)";
         species = [
           { name: "Avoine de printemps", gPerM2: 7.0, role: "Structure les grumeaux et capte les nitrates" },
-          { name: "Moutarde blanche", gPerM2: 0.6, role: "Levée éclair 4 j + biofumigation douce" },
+          { name: "Moutarde blanche", gPerM2: 0.6, role: "Levée éclair 4 j + pompe à nitrates (CIPAN)" },
           { name: "Phacélie", gPerM2: 0.4, role: "Neutre et mellifère" },
         ];
       } else {

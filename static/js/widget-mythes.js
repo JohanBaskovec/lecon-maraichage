@@ -45,10 +45,10 @@ const CASES = [
     id: "myt-3",
     title: "« Le purin de consoude dilué à 10 % est un engrais potassique concentré qui suffit aux tomates »",
     scene:
-      "Un voisin vous propose un arrosoir d'extrait fermenté de consoude bien brassé (sans odeur d'égout), dilué à 10 % (1 L complété à 10 L d'eau), pour remplacer tout apport au pied de vos tomates.",
+      "Un voisin vous propose un arrosoir d'extrait fermenté de consoude bien brassé (sans odeur d'égout), dilué à 10 % (1 L d'extrait + 9 L d'eau), pour remplacer tout apport au pied de vos tomates.",
     options: [
       {
-        label: "Vrai très nuancé : les feuilles en paillis sont riches en potassium, mais dilué à 10 % l'extrait n'apporte que des traces (~0,05–0,10 g K⁺/L) — coup de pouce doux au ratio K/N élevé, pas un vrai engrais",
+        label: "Plutôt faux (très nuancé) : les feuilles en paillis sont riches en potassium, mais dilué à 10 % l'extrait n'apporte que des traces (~0,05–0,10 g K⁺/L) — coup de pouce doux au ratio K/N élevé, pas un vrai engrais",
         ok: true,
         feedback:
           "Juste ! Ce n'est ni de la magie ni du vent : à 10 %, l'extrait apporte des traces de K⁺ et un effet biostimulant doux, tandis que le vrai apport potassique vient du sol vivant, du compost mûr ou d'un paillis de feuilles de consoude.",

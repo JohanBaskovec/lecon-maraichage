@@ -152,7 +152,7 @@ if (host) {
                 <tr>
                   <td><strong>${escapeHtml(c.name)}</strong></td>
                   <td><strong>${escapeHtml(cutoff)}</strong></td>
-                  <td><span class="badge-pill ${safe ? "badge-ok" : "badge-warn"}">${safe ? "Sûr" : "Voile P30 si vague"} (−${Math.abs(c.hardyC)} °C)</span></td>
+                  <td><span class="badge-pill ${safe ? "badge-ok" : "badge-warn"}">${safe ? "Sûr" : state.shelter === "p17" ? "Doubler P30 / tunnel si vague" : "Voile P30 si vague"} (−${Math.abs(c.hardyC)} °C)</span></td>
                   <td>${escapeHtml(c.harvest)}</td>
                   <td>${escapeHtml(c.note)}</td>
                 </tr>`;

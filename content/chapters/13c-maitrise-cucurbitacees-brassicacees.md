@@ -31,7 +31,7 @@ Laisser courir un concombre au sol expose les fruits aux limaces, les courbe en 
 - Au-dessus, laissez filer la tige principale (ou 2 tiges) et pincez les rameaux latéraux courts à 1–2 feuilles après un fruit si la végétation devient trop dense. Résultat : des concombres longs, droits, propres, aérés (beaucoup moins d'oïdium) et une récolte multipliée par deux au m² !
 
 ### 3) Melon : une taille ciblée (uniquement en climat frais/tempéré)
-Chez les variétés classiques non sélectionnées « sans taille » (*Charentais* traditionnel), les fleurs femelles apparaissent surtout sur les **rameaux secondaires et tertiaires**, rarement sur la tige principale :
+Chez les variétés classiques non sélectionnées « sans taille » (*Charentais* traditionnel), les fleurs fructifères (hermaphrodites ou femelles) apparaissent surtout sur les **rameaux secondaires et tertiaires**, rarement sur la tige principale :
 - **En climat frais ou tempéré** (saison courte), **pincez la tige principale au-dessus de la 2ᵉ vraie feuille** (quand le plant a 4 feuilles) pour déclencher aussitôt deux belles branches latérales, puis raccourcissez ces branches après 3–4 feuilles pour faire surgir les rameaux fructifères plus tôt ! Conservez 4 à 6 fruits maximum par pied (posez chaque melon sur une tuile ou ardoise chaude qui restitue la chaleur la nuit).
 - **En climat méditerranéen chaud** (ou avec des variétés modernes dites *sans taille*, ou des variétés anciennes vigoureuses tolérant bien l'absence de taille comme *Petit Gris de Rennes* et *Ancien Vieille France*), laissez pousser naturellement : les plaies de taille sous chaleur favorisent la pourriture bactérienne.
 

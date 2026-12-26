@@ -97,7 +97,7 @@ const CASES = [
         label: "Le brûler dans un incinérateur pour éviter qu'il ne « contamine » les carottes",
         ok: false,
         feedback:
-          "Le pleurote est un saprophyte (il ne mange que du végétal mort) : il n'attaque jamais les plantes vivantes et enrichit formidablement le sol !",
+          "Le pleurote est un saprotrophe (il ne mange que du végétal mort) : il n'attaque jamais les plantes vivantes et enrichit formidablement le sol !",
       },
     ],
   },

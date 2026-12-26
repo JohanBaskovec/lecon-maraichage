@@ -37,7 +37,7 @@ if (host) {
       steps.push(
         isSale
           ? "Volailles (activité commerciale) : dès le 1ᵉʳ œuf ou animal vendu, ce n'est plus une basse-cour familiale — déclaration d'élevage (EDE/DDPP), registre et biosécurité grippe aviaire obligatoires."
-          : "Volailles (autoconsommation) : respect des arrêtés biosécurité grippe aviaire (mise à l'abri en période à risque) ; ≤ 50 volailles en basse-cour familiale stricte."
+          : "Volailles (autoconsommation) : déclaration en mairie obligatoire pour toute détention en plein air (Cerfa 15472), respect des arrêtés biosécurité grippe aviaire (mise à l'abri en période à risque) ; ≤ 50 volailles en basse-cour familiale stricte."
       );
       if (isSale) {
         steps.push("Vente directe d'œufs : déclaration DDPP, ne jamais laver les œufs à l'eau ; dispense de centre d'emballage jusqu'à 250 poules en vente directe au consommateur final ; dispense de marquage coquille jusqu'à 250 poules à la ferme et ≤ 50 poules sur marché public local (marquage obligatoire de 51 à 250 poules sur marché local).");
@@ -48,13 +48,13 @@ if (host) {
     }
 
     if (s.ruminants) {
-      steps.push("Ovins / caprins / bovins / porcs : déclaration obligatoire à l'EDE dès le 1ᵉʳ animal, boucles auriculaires, registre d'élevage et vétérinaire sanitaire (prophylaxies).");
+      steps.push("Ovins / caprins / bovins / porcs : déclaration obligatoire à l'EDE dès le 1ᵉʳ animal, boucles auriculaires et registre d'élevage ; vétérinaire sanitaire et prophylaxies obligatoires dès le 1ᵉʳ bovin, dès 6 ovins/caprins de plus de 6 mois ou au-delà d'1 porc.");
       if (isSale) {
-        steps.push("Vente de lait cru / fromages : déclaration ou agrément DDPP, fromagerie conforme Paquet Hygiène (CE 852/853), PMS et autocontrôles Listeria / E. coli / Staphylococcus.");
+        steps.push("Vente de lait cru / fromages : déclaration DDPP (plus autorisation préfectorale spécifique, cheptel officiellement indemne, refroidissement < 4 °C et DLC 72 h pour le lait cru liquide ; voire agrément sanitaire), fromagerie conforme Paquet Hygiène (CE 852/853), PMS et autocontrôles Listeria / Salmonella / E. coli / Staphylococcus.");
         steps.push("Vente de viande (agneaux, chevreaux, veaux, porcs) : passage en abattoir agréé 100 % obligatoire.");
       } else {
         steps.push("Abattage familial (Code rural art. R. 214-73) : strictement INTERDIT pour les bovins (abattoir agréé obligatoire même en autoconsommation !) ; autorisé uniquement pour ovins, caprins et porcins élevés sur place, pour la consommation stricte du foyer (zéro vente ni don à des tiers), avec étourdissement + saignée immédiate obligatoires (règl. CE 1099/2009).");
-        warnings.push("Ruminants : même en autoconsommation, les obligations EDE, bouclage et prophylaxies s'appliquent dès le 1ᵉʳ animal ; gardez toujours au moins 2 animaux (espèce grégaire).");
+        warnings.push("Ruminants : même en autoconsommation, les obligations EDE, bouclage et registre d'élevage s'appliquent dès le 1ᵉʳ animal (vétérinaire sanitaire et prophylaxies dès le 1ᵉʳ bovin ou dès 6 ovins/caprins > 6 mois) ; gardez toujours au moins 2 animaux (espèce grégaire).");
       }
     }
 

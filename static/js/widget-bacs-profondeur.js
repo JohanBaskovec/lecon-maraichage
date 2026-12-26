@@ -86,7 +86,7 @@ if (host) {
     const slabText = state.onBalcony
       ? m.balconyOverload
         ? `⚠ SURCHARGE BALCON : ${m.loadKgM2} kg/m² (limite 350 kg/m²)`
-        : `Balcon / terrasse : ${m.loadKgM2} kg/m² ≤ 350 kg/m² (sûr)`
+        : `Balcon standard : ${m.loadKgM2} kg/m² ≤ 350 kg/m² total (attention : souvent 150 kg/m² sur toiture-terrasse privée)`
       : `Posé en pleine terre / jardin (${m.loadKgM2} kg/m² — sans limite de charge)`;
 
     const cropsHtml =
@@ -363,7 +363,7 @@ if (host) {
 
         <label class="lab-field lab-checkbox-field" style="align-self:end;">
           <input type="checkbox" ${state.onBalcony ? "checked" : ""} data-balcony />
-          <span><strong>Posé sur balcon / terrasse</strong> (limite 350 kg/m²)</span>
+          <span><strong>Posé sur balcon standard</strong> (limite 350 kg/m² total ; 150 kg/m² en toiture-terrasse)</span>
         </label>
       </div>
 

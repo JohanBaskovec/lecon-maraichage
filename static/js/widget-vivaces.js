@@ -83,16 +83,16 @@ const CASES = [
     id: "viv-4",
     title: "Première récolte sur une jeune souche de rhubarbe",
     scene:
-      "Votre pied de rhubarbe planté il y a 2 ans produit enfin de superbes tiges rouges et d'énormes feuilles vertes.",
+      "Votre pied de rhubarbe planté il y a 2 ans produit enfin de superbes pétioles rouges et d'énormes limbes verts.",
     options: [
       {
-        label: "Arracher les pétioles rouges en les tordant à la base (sans couper au couteau) et mettre les feuilles toxiques en paillis/compost",
+        label: "Arracher les pétioles rouges en les tordant à la base (sans couper au couteau) et mettre les limbes verts toxiques en paillis/compost",
         ok: true,
         feedback:
-          "Geste parfait ! Tordre évite de laisser un moignon qui pourrit, et les feuilles riches en acide oxalique ne se mangent jamais mais font un excellent paillis.",
+          "Geste parfait ! Tordre évite de laisser un moignon qui pourrit, et les limbes verts riches en acide oxalique ne se mangent jamais mais font un excellent paillis.",
       },
       {
-        label: "Cuisiner les grandes feuilles vertes comme des épinards et jeter les tiges rouges",
+        label: "Cuisiner les grands limbes verts comme des épinards et jeter les pétioles rouges",
         ok: false,
         feedback:
           "Surtout pas ! C'est exactement l'inverse : les limbes verts de la rhubarbe sont toxiques (acide oxalique), seuls les pétioles sont comestibles.",

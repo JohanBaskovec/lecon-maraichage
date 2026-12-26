@@ -596,7 +596,7 @@ summary = "Installer des petits fruits et légumes vivaces pour récolter chaque
     log_crop = ""
     steps = [
       "Lisez la composition de votre sac de terreau actuel (présence de tourbe ? granulométrie ? utilisable en agriculture biologique ?).",
-      "Testez l'humidité idéale façon presse-mottes sur une poignée dans un bol : pressée fort, elle se tient en bloc compact et laisse perler à peine 1 à 2 gouttes d'eau.",
+      "Testez l'humidité idéale façon presse-mottes sur une poignée dans un bol : pressée fort, elle se tient en bloc compact et laisse perler 3 à 5 gouttes d'eau.",
       "Repérez un emplacement très lumineux (ou un petit châssis) où vos futurs plants ne fileront pas.",
     ]
   [[modules.chapters]]
@@ -655,7 +655,7 @@ summary = "Choisir des variétés adaptées à son climat, absorber les aléas m
     steps = [
       "Sortez tous vos sachets de graines, inscrivez l'année au feutre sur chacun et séparez les sachets de plus de 2 ans (surtout panais, oignon, carotte).",
       "Déposez 10 graines de votre plus vieux sachet sur une feuille d'essuie-tout humide pliée dans une soucoupe couverte à 20 °C.",
-      "Rangez votre boîte au frais et au sec (10–16 °C) et comptez les radicules dans 5 à 8 jours pour connaître le taux exact.",
+      "Rangez votre boîte à graines au frais et au sec (10–16 °C) et comptez les radicules dans la soucoupe au bout de 4 à 10 jours (espèces rapides) ou 14 à 21 jours (espèces lentes : panais, carotte, persil — à 24–28 °C pour poivron/aubergine) pour connaître le taux exact.",
     ]
   [[modules.chapters]]
   slug = "aleas-climatiques-resilience"
@@ -707,7 +707,7 @@ summary = "Choisir des variétés adaptées à son climat, absorber les aléas m
     steps = [
       "Mesurez au pas la longueur et la largeur de la toiture la plus proche du potager (cabanon, abri, garage) et entrez cette surface dans le calculateur du chapitre.",
       "Vérifiez la présence d'un filtre crapaudine ou d'une moustiquaire sur votre cuve (ou repérez l'emplacement plat idéal pour en installer une).",
-      "Placez une petite soucoupe peu profonde remplie d'eau avec 3 galets (piste d'atterrissage pour abeilles et oiseaux) à l'ombre d'une bordure.",
+      "Placez une petite soucoupe peu profonde remplie d'eau avec 3 galets (piste d'atterrissage pour abeilles et oiseaux) à l'ombre d'une bordure, en renouvelant l'eau tous les 2 à 3 jours pour éviter la ponte des moustiques.",
     ]
   [[modules.chapters]]
   slug = "conservation-lactofermentation"
@@ -823,7 +823,7 @@ summary = "Couvrir et nourrir le sol par des engrais verts biomax détruits à l
     steps = [
       "Choisissez une planche qui restera libre au moins 6 à 8 semaines (fin d'été ou automne) et ratissez grossièrement les résidus secs.",
       "Semez à la volée un mélange adapté à votre fenêtre (ex. moutarde + phacélie gélive en fin août, ou seigle + vesce en octobre) puis griffez légèrement sur 1–2 cm.",
-      "Notez dès aujourd'hui dans votre journal la date limite de destruction avant la floraison/montée en graine.",
+      "Notez dès aujourd'hui dans votre journal la fenêtre de destruction (à la pleine floraison / anthèse, avant toute formation de graines viables).",
     ]
 
   [[modules.chapters]]
@@ -838,7 +838,7 @@ summary = "Couvrir et nourrir le sol par des engrais verts biomax détruits à l
 
     [[modules.chapters.exercises]]
     id = "atelier-compost-pro"
-    title = "Calculateur de compost chaud Berkeley (rapport C/N & humidité)"
+    title = "Calculateur de compost chaud Berkeley (rapport C/N & maturation)"
     script = "widget-compost-pro.js"
 
     [modules.chapters.mission]
@@ -855,8 +855,8 @@ summary = "Couvrir et nourrir le sol par des engrais verts biomax détruits à l
   [[modules.chapters]]
   slug = "rehabiliter-sols-difficiles"
   number = "12.3"
-  title = "Réhabiliter les sols difficiles : argile lourde, sable sec, calcaire actif & remblai"
-  subtitle = "Diagnostic de terrain extrême, drainage par planches bombées, humification fractionnée en sable, chlorose ferrique en sol calcaire et renaissance d'un remblai de chantier."
+  title = "Réhabiliter les sols difficiles : remblai, argile, sable sec, calcaire, acide & mi-ombre"
+  subtitle = "Renaissance d'un remblai en 24 mois, drainage par planches bombées, humification fractionnée en sable, chlorose ferrique en sol calcaire, correction douce en sol acide et potager à mi-ombre."
   published = true
   file = "chapters/12c-rehabiliter-sols-difficiles.md"
   quiz = "chapters/12c-rehabiliter-sols-difficiles.quiz.toml"
@@ -913,8 +913,8 @@ summary = "Passer des généralités à la conduite agronomique fine de chaque f
   [[modules.chapters]]
   slug = "maitrise-racines-alliacees"
   number = "13.2"
-  title = "Maîtrise des Racines & Alliacées (Amaryllidacées) : carottes, panais, poireaux, oignons & ail"
-  subtitle = "Lever 100 % de carottes et panais sur planche fine, habillage et buttage du poireau, photopériode des oignons, curing au sec et prévention des mouches."
+  title = "Maîtrise des Racines & Allioïdées (Amaryllidacées) : carottes, panais, poireaux, oignons & ail"
+  subtitle = "Lever 100 % de carottes et panais sur planche fine, habillage raisonné (minimal) et buttage du poireau, photopériode des oignons, curing au sec et prévention des mouches."
   published = true
   file = "chapters/13b-maitrise-racines-alliacees.md"
   quiz = "chapters/13b-maitrise-racines-alliacees.quiz.toml"
@@ -922,17 +922,17 @@ summary = "Passer des généralités à la conduite agronomique fine de chaque f
 
     [[modules.chapters.exercises]]
     id = "atelier-racines-alliacees"
-    title = "Atelier Racines & Alliacées : 5 gestes techniques de précision"
+    title = "Atelier Racines & Allioïdées (Amaryllidacées) : 5 gestes techniques de précision"
     script = "widget-racines-alliacees.js"
 
     [modules.chapters.mission]
-    title = "Préparer un lit de semis ultra-fin ou ressuyer une récolte d'Alliacées"
+    title = "Préparer un lit de semis ultra-fin ou ressuyer une récolte d'Allioïdées"
     duration = "15 min"
     log_action = "semis"
     log_crop = "carotte"
     steps = [
       "Avant un semis de carotte ou panais : tamisez 1 cm de terreau fin sur la ligne, plombez au dos du râteau et posez une toile de jute humide (à retirer dès le premier germe !).",
-      "Lors d'un repiquage de poireaux : habillez 1/3 du feuillage et des racines, plantez dans un sillon de 15 cm sans tasser la terre (arrosage au goulot pour borner).",
+      "Lors d'un repiquage de poireaux : évitez l'habillage sévère (gardez ~80 % des racines intactes, en rafraîchissant seulement les pointes > 6–8 cm), plantez dans un sillon de 15 cm sans tasser la terre (arrosage au goulot pour borner) et posez un filet 0,8 mm sur arceaux.",
       "À la récolte d'oignons ou d'ail : laissez ressuyer 10 jours au sec ventilé à l'ombre avant de tresser ou ranger en cagette ajourée.",
     ]
 
@@ -1099,7 +1099,7 @@ summary = "Cloner gratuitement vivaces, aromatiques et petits fruits, produire d
     log_action = "plantation"
     log_crop = ""
     steps = [
-      "Selon la saison : prélevez 3 boutures herbacées (menthe, basilic, gourmand de tomate), semi-aoûtées à l'étouffée (romarin, sauge, thym en août) OU bois sec (cassis, groseillier, figuier en novembre–février).",
+      "Selon la saison : prélevez 3 boutures herbacées (menthe, basilic, gourmand de tomate), semi-aoûtées à l'étouffée (romarin, sauge, thym en août) OU bois sec (cassis, groseillier, vigne en novembre–février ; figuier en février–mars en pot abrité au tiède).",
       "Coupez proprement juste sous un nœud, réduisez les grandes feuilles de moitié et plantez dans un substrat léger pauvre (50 % terreau / 50 % sable-perlite) à la lumière tamisée.",
       "Étiquetez avec la date et notez la reprise dans votre journal 3 semaines plus tard.",
     ]
@@ -1152,7 +1152,7 @@ summary = "Cloner gratuitement vivaces, aromatiques et petits fruits, produire d
     log_crop = ""
     steps = [
       "Réservez une bande de 60 à 100 cm de large en bordure de vos planches (ou au pied d'un fruitier) dédiée à la flore auxiliaire permanente.",
-      "Vérifiez que votre palette couvre bien les 4 périodes : printemps (ciboulette, phacélie), été (achillée, aneth, bourrache, souci), fin d'été (cosmos, sarrasin) et automne (asters, lierre).",
+      "Vérifiez que votre palette couvre bien les 4 périodes : printemps (ciboulette, lamier, consoude, ou phacélie d'automne en hiver doux), été (achillée, aneth, bourrache, souci), fin d'été (cosmos, sarrasin) et automne (asters, lierre).",
       "Notez la règle d'or dans votre carnet : ne pas faucher avant fin mars–avril (après le réveil des auxiliaires), et laisser 30 à 40 cm de tiges creuses debout pour les abeilles solitaires !",
     ]
 
@@ -1236,7 +1236,7 @@ summary = "Passer du grand potager passionné à la maîtrise professionnelle co
     log_crop = ""
     steps = [
       "Rehaussez votre bac ou grille de rinçage sur des tréteaux à hauteur de hanches (~90 cm) pour ne plus jamais laver vos légumes dos courbé.",
-      "Vérifiez vos rangements à la maison ou au local : tomates, courgettes et basilic hors du frigo (10–14 °C), courges et ail au sec tempéré (12–16 °C / 15–18 °C), oignons et échalotes au sec frais (0–4 °C ou cellier sec < 8 °C), et fruits climactériques (pommes, tomates) éloignés des salades et carottes (éthylène) !",
+      "Vérifiez vos rangements à la maison ou au local : tomates, concombres et basilic hors du frigo (10–14 °C), courgettes et poivrons en zone fraîche (7–10 °C), haricots verts à 5–7 °C, courges et ail au sec tempéré (12–16 °C / 15–18 °C), oignons et échalotes au sec frais (0–4 °C ou cellier sec < 8 °C), et fruits climactériques (pommes, tomates) éloignés des salades et carottes (éthylène) !",
       "Testez lors de votre prochaine cueillette de feuilles un bain d'eau fraîche de 3 minutes suivi d'un essorage doux : comparez la fraîcheur à J+5.",
     ]
 
@@ -1675,7 +1675,7 @@ summary = "Autoconstruire chenille maraîchère, table de lavage et chambre froi
     log_action = "recolte"
     log_crop = "haricot-vert"
     steps = [
-      "Imprimez ou notez sur la porte de votre cuisine la règle vitale : pH < 4,6 (tomates + citron en bouteille, pickles ; lactofermentation crue déjà sécurisée par pH < 4,5) = bain-marie 100 °C ; pH > 4,6 (haricots, carottes, ratatouille) = autoclave certifié / pressure canner à 116–121 °C (jamais une simple Cocotte-Minute !) OU congélation blanchie !",
+      "Imprimez ou notez sur la porte de votre cuisine la règle vitale : pH < 4,6 (tomates + jus de citron en bouteille à 5 %, pickles) = bain-marie 100 °C (la lactofermentation crue étant déjà sécurisée à froid sous pH 4,5) ; pH > 4,6 (haricots verts, petits pois, carottes, betteraves) = autoclave certifié / pressure canner à 116–121 °C sur barème validé (jamais une simple Cocotte-Minute !) OU congélation blanchie (obligatoire pour courgettes, aubergines et ratatouille huilée, sans barème domestique validé en bocal) !",
       "Testez lors de votre prochaine récolte de haricots verts ou brocolis le protocole complet : blanchiment 3 min, bain d'eau glacée, séchage sur torchon puis congélation à plat.",
       "Contrôlez toujours le « plop » du vide à l'ouverture de chaque bocal maison (et jetez immédiatement tout bocal suspect sans jamais goûter).",
     ]
@@ -1733,7 +1733,7 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
     log_action = "observation"
     log_crop = ""
     steps = [
-      "Mesurez la surface herbeuse disponible (visez ≥ 15 m²/poule ou ≥ 25 m²/canard) et vérifiez la séparation physique avec vos planches.",
+      "Mesurez la surface herbeuse disponible (visez ≥ 15 m²/poule ou ≥ 35 m²/canard) et vérifiez la séparation physique avec vos planches.",
       "Repérez un emplacement ombragé l'été et hors courant d'air pour le poulailler, avec possibilité d'enterrer un grillage soudé sur 40 cm.",
       "Identifiez un voisin ou proche capable de prendre le relais pendant vos absences (eau, grain, trappe du soir).",
     ]
@@ -1760,7 +1760,7 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
     log_crop = ""
     steps = [
       "Mesurez votre prairie réelle et calculez la charge animale soutenable (0,15 UGB par brebis/chèvre, 1 UGB par vache).",
-      "Dessinez 7 à 10 paddocks (ou 4 à 6 complétés par une fauche) permettant 3–4 jours de pâture en laissant 6–8 cm d'herbe pour 25–35 jours de repos, avec accès à l'eau propre et abri sec — et prévoyez ≥ 60–90 jours de repos en été sec, une fauche ou une alternance avec bovins/équidés contre les strongles.",
+      "Dessinez 8 à 12 paddocks permettant 3–4 jours de pâture en laissant 6–8 cm d'herbe pour 25–40 jours de repos, avec accès à l'eau propre et abri sec — et prévoyez ≥ 60–90 jours de repos en été sec, une fauche ou une alternance avec bovins/équidés contre les strongles.",
       "Vérifiez que chaque jeune arbre fruitier possède un corset grillagé rigide solidement tuteuré avant toute entrée d'animaux.",
     ]
 

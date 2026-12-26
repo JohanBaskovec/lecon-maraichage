@@ -7,7 +7,7 @@ kind = "choice"
 prompt = "Lors d'un compostage à chaud express (méthode Berkeley), pourquoi doit-on retourner le tas dès que la température dépasse 65–68 °C ?"
 options = [
   "Au-delà de 65 °C, les bactéries lactiques prennent le dessus et bloquent l'activité des champignons.",
-  "Au-delà de 70 °C, la flore thermophile meurt, l'azote fuit en ammoniac (NH₃) et le tas s'assèche.",
+  "Au-delà de 70 °C, la diversité thermophile bénéfique s'effondre, l'azote fuit en ammoniac (NH₃) et le tas s'assèche.",
   "Au-delà de 65 °C, les graines d'adventices entrent en dormance profonde au lieu d'être détruites.",
   "Au-delà de 65 °C, le carbone se transforme en acide oxalique qui rend le compost toxique aux semis."
 ]

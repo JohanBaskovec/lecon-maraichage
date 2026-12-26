@@ -85,7 +85,7 @@ const CASES = [
     id: "mic-5",
     title: "Passer de 20 m² à 400 m² sans s'épuiser",
     scene:
-      "Vous disposez d'un budget d'outillage limité pour aménager 20 planches permanentes de 15 m × 0,80 m.",
+      "Vous disposez d'un budget d'outillage limité pour aménager une parcelle de 400 m² comprenant 20 planches permanentes de 15 m × 0,80 m (240 m² cultivés + passe-pieds et bordures).",
     options: [
       {
         label: "Je standardise toutes les planches (0,80 × 15 m) et j'investis d'abord dans une houe maraîchère, une grelinette large et des filets de 15 m interchangeables",

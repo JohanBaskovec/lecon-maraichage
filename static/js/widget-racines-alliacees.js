@@ -71,7 +71,7 @@ const CASES = [
         label: "Arrosage stoppé 3 semaines avant, arrachage par jour sec, curing 10–15 j à l'ombre ventilée jusqu'à collet papier, puis stockage au froid sec (0–4 °C, 65–70 % HR)",
         ok: true,
         feedback:
-          "Zéro perte ! Le curing scelle le collet contre Botrytis, et le froid sec (0–4 °C, 65–70 % HR) assure 9 mois de garde : l'oignon germe au contraire le plus vite entre 10 et 15 °C (à la différence de l'ail et des courges d'hiver, stockés au sec à 12–16 °C car l'ail évite 4–10 °C).",
+          "Zéro perte ! Le curing scelle le collet contre Botrytis, et le froid sec (0–4 °C, 65–70 % HR) assure 9 mois de garde : l'oignon germe au contraire le plus vite entre 10 et 15 °C (à la différence des courges d'hiver à 12–16 °C et de l'ail au sec à 15–18 °C hors chambre froide à −1/0 °C, car la dormance de l'ail se lève entre 4 et 10 °C).",
       },
       {
         label: "Arroser abondamment avant d'arracher, laver les bulbes au jet et les ranger dans du sable humide à 6 °C",

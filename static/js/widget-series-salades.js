@@ -15,7 +15,6 @@ if (host) {
 
   function buildPlan(s) {
     const shiftSpring = s.climate === "mediterraneen" ? -1 : s.climate === "continental" ? 1 : 0;
-    const shiftAutumn = s.climate === "oceanique" || s.climate === "mediterraneen" ? 1 : s.climate === "continental" ? -1 : 0;
     const plantsPerSeries = Math.max(6, Math.round(s.household * s.intervalWeeks * 1.1));
     const bedMetersPerSeries = Number((plantsPerSeries / 9).toFixed(1)); // ~9 laitues / mètre linéaire (3 rangs)
 
@@ -37,35 +36,35 @@ if (host) {
       {
         num: 3,
         name: "Été 1 (Batavia Reine des Glaces + Mesclun)",
-        sowMonth: s.climate === "continental" ? 6 : 5,
-        harvestMonth: s.climate === "continental" ? 8 : 7,
+        sowMonth: s.climate === "continental" ? 6 : s.climate === "mediterraneen" ? 4 : 5,
+        harvestMonth: s.climate === "continental" ? 8 : s.climate === "mediterraneen" ? 6 : 7,
         tip: "Germination au frais (< 20 °C) puis voile d'ombrage",
       },
       {
         num: 4,
-        name: "Été 2 (Romaine / Sucrine + Batavia blonde)",
+        name: "Été 2 (Romaine / Sucrine + semis Scarole d'automne)",
         sowMonth: s.climate === "continental" ? 7 : 6,
         harvestMonth: s.climate === "continental" ? 9 : 8,
-        tip: "Astuce frigo 24 h si > 25 °C + paillis 8 cm",
+        tip: "Astuce frigo 24 h si > 25 °C ; la scarole semée en juillet se récolte d'octobre à décembre",
       },
       {
         num: 5,
-        name: "Automne (Feuille de chêne rouge + Scarole)",
-        sowMonth: Math.min(9, 8 + Math.max(0, shiftAutumn)),
-        harvestMonth: Math.min(11, 10 + Math.max(0, shiftAutumn)),
-        tip: "Blanchir la scarole au sec 12 j avant récolte",
+        name: "Automne (Feuille de chêne rouge + Batavia d'automne)",
+        sowMonth: s.climate === "mediterraneen" ? 9 : 8,
+        harvestMonth: s.climate === "mediterraneen" ? 11 : 10,
+        tip: "Croissance douce hors canicule ; blanchissez au sec les scaroles semées en juillet",
       },
       {
         num: 6,
         name: "Hiver (Mâche + Épinard Géant d'Hiver)",
-        sowMonth: Math.max(8, Math.min(10, 9 + shiftAutumn)),
+        sowMonth: s.climate === "continental" ? 8 : s.climate === "mediterraneen" ? 10 : 9,
         harvestMonth: 12,
         directSow: true,
         tip:
           s.climate === "continental"
-            ? "Sol ferme plombé + voile P17 dès octobre"
+            ? "Sol ferme plombé + voile P17 dès octobre (avant la période de Perséphone)"
             : s.climate === "oceanique"
-              ? "Sol ferme plombé — automne doux océanique, récolte déc.–fév."
+              ? "Semis impératif en septembre avant les jours courts (< 10 h début nov.), récolte déc.–fév."
               : "Sol ferme plombé + voile P17 dès novembre",
       },
     ];

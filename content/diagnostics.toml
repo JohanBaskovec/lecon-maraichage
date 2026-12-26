@@ -176,7 +176,7 @@ chapter_number = "7.2"
 [[cases]]
 id = "eclatement-fruits"
 category = "fruits"
-plants = ["tomate-solanacees", "racines-bulbes"]
+plants = ["tomate-solanacees", "racines-bulbes", "choux-radis"]
 image = "troubles-physiologiques-tomate.webp"
 quick_check = "Fissures apparues juste après une grosse averse ou un arrosage massif ?"
 symptom = "Tomates, carottes ou radis fendus en étoile ou en cercles concentriques"
@@ -314,7 +314,7 @@ kind = "physiologique"
 kind_label = "Cycle naturel (0 microbe)"
 diagnosis = "Montaison précoce"
 cause = "Jours longs (> 14 h), coup de chaud (> 25–28 °C) ou manque d'eau déclenchant la reproduction de survie."
-action_now = "Récoltez avant amertume ou laissez 2 beaux pieds fleurir pour nourrir les auxiliaires et récolter vos propres graines reproductibles."
+action_now = "Récoltez immédiatement avant amertume, ou laissez 1–2 pieds fleurir uniquement pour nourrir les auxiliaires (ne récoltez JAMAIS de graines sur des plants à montaison précoce : vous sélectionneriez la montée rapide ; réservez la production de semences aux pieds les plus tardifs à monter)."
 prevention = "Semez épinards et radis au frais (printemps/automne), choisissez des batavias d'été et gardez les racines fraîches sous paillis."
 chapter_slug = "maladies-et-diagnostics"
 chapter_number = "7.2"

@@ -174,7 +174,9 @@ function buildTurns(climateKey, soilKey, seedRoll) {
       month: "Mai",
       season: "Saints de Glace",
       image: "/static/img/abris-saison-froide.webp",
-      title: "Alerte gelée tardive (−2 °C) & plantation des frileuses",
+      title: isMed
+        ? "Coup de frais nocturne (+1 °C) & plantation des frileuses"
+        : "Alerte gelée tardive (−2 °C) & plantation des frileuses",
       event: isMed
         ? "Le printemps est déjà chaud, mais une descente d'air frais surprise annonce +1 °C à l'aube sur vos jeunes tomates et courgettes."
         : "Vos tomates et courgettes sont prêtes, mais la météo annonce une nuit claire à −2 °C autour du 12 mai !",
@@ -183,19 +185,25 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Attendre le passage du coup de froid (ou poser un double voile P17 sur arceaux sans toucher les feuilles), puis planter à 60 cm d'écart avec tige de tomate enterrée",
           effects: { soil: 4, water: 2, bio: 4, harvest: 7 },
           lesson:
-            "Gestion impeccable ! Le double P17 sur arceaux gagne +2 à +4 °C, et espacer les tomates à 60 cm prévient le mildiou tout l'été (Ch. 6.2 & 10.2).",
+            "Gestion impeccable ! Le double P17 sur arceaux gagne +2 à +3 °C, et espacer les tomates à 60 cm prévient le mildiou tout l'été (Ch. 6.2 & 10.2).",
         },
         {
-          label: "Planter dès le 2 mai très serré (12 tomates sur 4 m) sans protection pour gagner deux semaines",
+          label: isMed
+            ? "Planter très serré (12 tomates sur 4 m) sans voile de protection malgré le coup de froid nocturne"
+            : "Planter dès le 2 mai très serré (12 tomates sur 4 m) sans protection pour gagner deux semaines",
           effects: { soil: -2, water: -4, bio: -2, harvest: 1 },
-          lesson:
-            "Double pénalité : le gel tardif brûle les jeunes tiges, et des tomates serrées à 30 cm s'étouffent dans l'humidité estivale (Ch. 7.2 & 11.1).",
+          lesson: isMed
+            ? "Double pénalité : le choc thermique (+1 °C) bloque la reprise des jeunes plants frileux, et des tomates serrées à 30 cm s'étouffent dans l'humidité estivale (Ch. 7.2 & 11.1)."
+            : "Double pénalité : le gel tardif brûle les jeunes tiges, et des tomates serrées à 30 cm s'étouffent dans l'humidité estivale (Ch. 7.2 & 11.1).",
         },
         {
-          label: "Poser une bâche plastique directement collée sur les jeunes feuilles la veille du gel",
+          label: isMed
+            ? "Poser une bâche plastique directement collée sur les jeunes feuilles la veille du coup de frais"
+            : "Poser une bâche plastique directement collée sur les jeunes feuilles la veille du gel",
           effects: { soil: 0, water: 0, bio: 0, harvest: 2.5 },
-          lesson:
-            "Le plastique humide posé contre les feuilles gèle les tissus par conduction : utilisez toujours un voile P17 respirant sur arceaux (Ch. 10.2).",
+          lesson: isMed
+            ? "Le plastique humide collé au feuillage favorise la condensation glacée et le refroidissement radiatif : utilisez toujours un voile P17 respirant sur arceaux (Ch. 10.2)."
+            : "Le plastique humide posé contre les feuilles gèle les tissus par conduction : utilisez toujours un voile P17 respirant sur arceaux (Ch. 10.2).",
         },
       ],
     },
@@ -274,11 +282,12 @@ function buildTurns(climateKey, soilKey, seedRoll) {
       choices: [
         {
           label: hailEvent
-            ? "Attendre 48 h, tailler juste les tiges brisées (garder feuilles trouées vertes, zéro azote), récolter à blanc, pailler 12 cm + oyas et confier les récoltes au voisin"
+            ? "Attendre 48 h, tailler juste les tiges brisées (garder feuilles trouées vertes, zéro engrais azoté), récolter à blanc, pailler 12 cm + oyas et confier les récoltes au voisin"
             : "Récolter à blanc courgettes/haricots/tomates mûres, renforcer le paillis à 12 cm, arroser profondément, remplir les oyas et offrir les récoltes à un voisin",
           effects: { soil: 5, water: 8, bio: 4, harvest: 8.5 },
-          lesson:
-            "Exemplaire (Ch. 10.2 & 11.1) ! Les feuilles trouées continuent la photosynthèse, récolter à blanc maintient la floraison, et le trio paillis + oyas + voisin sauve les vacances.",
+          lesson: hailEvent
+            ? "Exemplaire (Ch. 10.2 & 11.1) ! Les feuilles trouées continuent la photosynthèse, récolter à blanc maintient la floraison, et le trio paillis + oyas + voisin sauve les vacances."
+            : "Exemplaire (Ch. 11.1) ! Récolter à blanc maintient la floraison pendant votre absence, et le trio paillis épais + oyas + voisin sauve les vacances.",
         },
         {
           label: "Semer une grande planche de carottes juste avant de partir et laisser les courgettes grossir sur pied",
@@ -287,10 +296,13 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             "Un semis frais grille en 48 h sans brumisation, et des courgettes de 3 kg envoient un signal hormonal stoppant toute nouvelle fleur (Ch. 11.1) !",
         },
         {
-          label: "Arracher toutes les feuilles trouées et doper au purin d'ortie pur avant de fermer le portail",
+          label: hailEvent
+            ? "Arracher toutes les feuilles trouées et doper à l'engrais azoté rapide (sang séché / guano) avant de fermer le portail"
+            : "Retirer le paillage pour que la pluie pénètre mieux et apporter une forte dose d'engrais azoté rapide avant de partir",
           effects: { soil: -3, water: -4, bio: -3, harvest: 1.5 },
-          lesson:
-            "Défolier affaiblit la cicatrisation et un excès d'azote sur plaies ouvre un boulevard aux champignons opportunistes (Ch. 10.2).",
+          lesson: hailEvent
+            ? "Défolier affaiblit la cicatrisation et un excès d'azote rapide sur plaies produit des tissus tendres vulnérables aux champignons opportunistes (Ch. 10.2)."
+            : "Retirer le paillis accélère le dessèchement du sol en plein été, et un excès d'azote rapide sans suivi d'arrosage stresse les plantes et attire les pucerons (Ch. 6.1 & 11.1).",
         },
       ],
     },
