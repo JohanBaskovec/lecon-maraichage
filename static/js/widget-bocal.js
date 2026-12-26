@@ -120,7 +120,7 @@ function classifySoil(sand, silt, clay) {
     return {
       key: "limoneux",
       name: "Sol limoneux (soyeux mais battant)",
-      desc: "Fertile et très agréable à travailler à la main, mais pauvre en argile structurante et exposé à la « battance » : la pluie forme une croûte dure s'il reste nu.",
+      desc: "Fertile et très agréable à travailler à la main, mais dominé par les limons fins et sensible à la « battance » (d'autant plus que la part d'argile ou d'humus est faible) : la pluie forme une croûte dure s'il reste nu.",
       water: 70,
       drainage: 56,
       advice: [

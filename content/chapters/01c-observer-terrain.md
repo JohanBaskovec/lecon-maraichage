@@ -41,7 +41,7 @@ Voici un phénomène physique que presque tous les débutants ignorent : **l'air
 
 Un vent régulier n'abîme pas seulement les tiges : il **assèche le sol et les feuilles** en permanence (en chassant la fine couche d'air humide qui protège les stomates, ce qui force la plante à transpirer beaucoup plus ou à fermer ses stomates et arrêter sa photosynthèse !).
 
-Pourtant, bloquer le vent avec un mur plein ou une palissade étanche est une fausse bonne idée : l'air bloqué franchit l'obstacle en accélérant puis retombe en **tourbillons violents** au-delà d'environ **3 fois la hauteur du mur**, cassant les plants juste derrière la zone d'abri.
+Pourtant, bloquer le vent avec un mur plein ou une palissade étanche est une fausse bonne idée : l'air bloqué franchit l'obstacle en accélérant puis retombe **immédiatement derrière le mur en tourbillons violents** (zone courte et agitée de **2 à 5 fois la hauteur du mur**, où les rabattements cassent les plants avant que le vent ne retrouve vite toute sa vitesse).
 
 {{svg:haie-brise-vent}}
 

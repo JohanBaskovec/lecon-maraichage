@@ -34,7 +34,7 @@ kind = "boolean"
 id = "terrain-q3"
 prompt = "Vrai ou faux : une haie arbustive perméable à environ 50 % protège le potager du vent beaucoup plus loin qu'un mur plein de même hauteur."
 answer = true
-explanation = "Vrai ! Un mur plein accélère l'air au sommet et crée des tourbillons violents au-delà d'environ 3 fois sa hauteur. Une haie perméable filtre doucement le flux et abrite les cultures sur 10 à 15 fois sa hauteur (10 à 12× en pratique)."
+explanation = "Vrai ! Un mur plein accélère l'air au sommet et le fait retomber immédiatement derrière lui en tourbillons violents (abri court et agité de 2 à 5 fois sa hauteur). Une haie perméable filtre doucement le flux et abrite les cultures sur 10 à 15 fois sa hauteur (10 à 12× en pratique)."
 
 [[questions]]
 kind = "choice"

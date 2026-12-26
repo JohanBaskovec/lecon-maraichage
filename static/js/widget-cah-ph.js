@@ -295,11 +295,11 @@ if (host) {
     else if (ph > 7.5) n -= (ph - 7.5) * 24;
     n = Math.round(clamp(n + humusBonus * 0.6, 20, 100));
 
-    // Phosphore (P): sweet spot 6.2-7.2, strong Al³⁺/Fe³⁺ fixation below 5.6, Ca²⁺ precipitation above 7.4
+    // Phosphore (P): sweet spot 6.2-7.2, strong Al³⁺/Fe³⁺ fixation below 5.5, Ca²⁺ precipitation above 7.4
     let p = 96;
     if (ph < 6.2) {
       const below62 = 6.2 - ph;
-      const sharp = ph < 5.6 ? (5.6 - ph) * 58 : 0;
+      const sharp = ph < 5.5 ? (5.5 - ph) * 60 : 0;
       p -= below62 * 30 + sharp;
     } else if (ph > 7.2) {
       p -= (ph - 7.2) * 46;
@@ -350,11 +350,11 @@ if (host) {
   }
 
   function phDiagnosis(ph) {
-    if (ph < 5.6) {
+    if (ph < 5.5) {
       return {
         label: "Sol très acide",
         cls: "is-warn",
-        note: "Sous pH 5,6, les ions H⁺ protonent l'humus (réduisant sa CEC variable) tandis que l'aluminium toxique Al³⁺ sature les sites restants du CAH à la place de Ca²⁺, Mg²⁺ et K⁺ ; le phosphore (P) se bloque sur le fer et l'aluminium, et la vie bactérienne ralentit. Apportez du compost mûr et un amendement calcaire terrestre doux (calcaire broyé CaCO₃ ou dolomie si carence en Mg).",
+        note: "Sous pH 5,5, les ions H⁺ protonent l'humus (réduisant sa CEC variable) tandis que l'aluminium toxique Al³⁺ se solubilise et sature les sites restants du CAH à la place de Ca²⁺, Mg²⁺ et K⁺ ; le phosphore (P) se bloque sur le fer et l'aluminium, et la vie bactérienne ralentit. Apportez du compost mûr et un amendement calcaire terrestre doux (calcaire broyé CaCO₃ ou dolomie si carence en Mg).",
       };
     }
     if (ph < 6.2) {
@@ -412,8 +412,8 @@ if (host) {
   function renderSvg() {
     const phFactor = computeCecPhFactor(state.ph);
     const rawCationCount = clamp(Math.round((2 + state.humus * 1.5) * phFactor), 3, CATION_SLOTS.length);
-    const isAcid = state.ph < 5.6;
-    const acidSlotCount = isAcid ? Math.min(Math.max(2, Math.round((5.6 - state.ph) * 3.5)), Math.max(2, rawCationCount - 1)) : 0;
+    const isAcid = state.ph < 5.5;
+    const acidSlotCount = isAcid ? Math.min(Math.max(2, Math.round((5.5 - state.ph) * 3.5)), Math.max(2, rawCationCount - 1)) : 0;
     const activeCations = CATION_SLOTS.slice(0, rawCationCount).map((slot, idx) => {
       if (isAcid && idx >= rawCationCount - acidSlotCount) {
         return {
@@ -738,8 +738,8 @@ if (host) {
       alertBox.innerHTML = `<div class="cah-alert is-mid"><strong>⚠ Fer freiné en sol calcaire (${nuts.fe} %) :</strong> l'humus élevé chélate partiellement le fer et limite la chlorose aiguë, mais le pH alcalin reste contraignant pour les plantes acidophiles.</div>`;
     } else if (nuts.p < 48) {
       alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Blocage du phosphore (P à ${nuts.p} %) :</strong> ${
-        state.ph < 5.6
-          ? "en sol très acide (pH < 5,6), H⁺ et Al³⁺ saturent le CAH tandis que les ions et oxydes de fer (Fe) et d'aluminium (Al) immobilisent le phosphore."
+        state.ph < 5.5
+          ? "en sol très acide (pH < 5,5), H⁺ et Al³⁺ saturent le CAH tandis que les ions et oxydes de fer (Fe) et d'aluminium (Al) immobilisent le phosphore."
           : "en sol très alcalin, le calcium précipite le phosphore en phosphates peu solubles."
       }</div>`;
     } else if (state.ph >= 6.2 && state.ph <= 7.2 && nuts.p >= 72 && nuts.fe >= 72) {
@@ -787,7 +787,7 @@ if (host) {
         <span class="calc-kpi-label">Capacité du garde-manger (CEC effective)</span>
         <strong class="calc-kpi-val">${cecScore} / 100</strong>
         <small>${
-          state.ph < 5.6
+          state.ph < 5.5
             ? "Sol très acide : H⁺ réduit la CEC variable de l'humus et Al³⁺ sature les sites"
             : state.ph < 6.2
             ? "Sol légèrement acide : CEC variable de l'humus un peu réduite"

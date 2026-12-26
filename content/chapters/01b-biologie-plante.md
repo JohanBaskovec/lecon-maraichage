@@ -16,7 +16,7 @@ Si l'on analyse chimiquement un légume frais tout juste récolté (une laitue, 
 {{schema:feuille-molecules}}
 
 :::terrain L'expérience célèbre du saule en pot (1648)
-Au XVIIᵉ siècle, le savant flamand Jean-Baptiste Van Helmont planta un jeune saule de 2,2 kg dans exactement 90 kg de terre sèche, en ne lui donnant que de l'eau de pluie. Cinq ans plus tard, l'arbre pesait **76 kg**… mais la terre du pot n'avait perdu que **57 grammes** ! Ce sont bien l'eau et le carbone invisible de l'air qui avaient bâti presque tout le bois de l'arbre — et les 57 grammes de minéraux disparus de la terre avaient servi de **briques et régulateurs indispensables** (protéines, chlorophylle, parois cellulaires et enzymes).
+Au XVIIᵉ siècle, le savant flamand Jean-Baptiste Van Helmont planta un jeune saule de 2,2 kg dans exactement 90 kg de terre sèche, en ne lui donnant que de l'eau de pluie. Cinq ans plus tard, l'arbre pesait **76 kg**… mais la terre du pot n'avait perdu que **57 grammes** ! Ce sont bien l'eau et le carbone invisible de l'air qui avaient bâti presque tout le bois de l'arbre — et la petite fraction de minéraux puisée dans la terre et l'eau avait servi de **briques et régulateurs indispensables** (protéines, chlorophylle, parois cellulaires et enzymes).
 :::
 
 ## Anatomie d'un légume : des poils absorbants aux fruits
@@ -80,7 +80,7 @@ Pourtant, si vous ouvrez un haricot préalablement trempé une nuit dans l'eau, 
 
 Pour réveiller une graine, il faut réunir **trois facteurs simultanément** — pas un de moins :
 
-- **De l'eau** : elle pénètre dans la graine (notamment par le minuscule *micropyle* et à travers le tégument), la fait gonfler (imbibition) et active les enzymes qui transforment l'amidon en sucres utilisables.
+- **De l'eau** : elle pénètre dans la graine (notamment par le minuscule *micropyle* et à travers le tégument), la fait gonfler (imbibition) et active les enzymes qui mobilisent les réserves (amidon, lipides, protéines) en énergie et briques utilisables.
 - **De l'oxygène** : la graine respire très intensément pour germer ! Dans une terre compactée ou noyée d'eau, elle s'asphyxie et pourrit.
 - **Une température de sol adaptée** : il faut distinguer le **seuil minimal** (en dessous duquel la graine ne démarre pas ou pourrit) de la **température optimale** (où la levée est rapide et homogène) :
   - **Épinard** : min. **2–4 °C** / opt. **15–21 °C** *(germination freinée au-dessus de 25 °C)*
