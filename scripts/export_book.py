@@ -686,9 +686,19 @@ def render_inline_md(text: str, repo: RepoContent, opts: BuildOptions) -> str:
 
 
 def _format_emphasis(escaped: str) -> str:
-    escaped = re.sub(r"\*\*\*([^\*]+)\*\*\*", r"<strong><em>\1</em></strong>", escaped)
-    escaped = re.sub(r"\*\*([^\*]+)\*\*", r"<strong>\1</strong>", escaped)
-    escaped = re.sub(r"(?<!\*)\*([^\*\n]+)\*(?!\*)", r"<em>\1</em>", escaped)
+    escaped = re.sub(r"\*\*\*([^\*\n]+?)\*\*\*", r"<strong><em>\1</em></strong>", escaped)
+
+    def _bold_repl(m: re.Match) -> str:
+        inner = m.group(1) if m.group(1) is not None else m.group(2)
+        inner = re.sub(r"(?<!\*)(?<!\w)\*(?!\s)([^\*\n]+?)(?<!\s)\*(?!\*)(?!\w)", r"<em>\1</em>", inner)
+        return f"<strong>{inner}</strong>"
+
+    escaped = re.sub(
+        r"\*\*(?!\s)((?:(?!\*\*).)+?)\*\*(?!\*)|\*\*(?!\s)((?:(?!\*\*).)+?\*)\*\*",
+        _bold_repl,
+        escaped,
+    )
+    escaped = re.sub(r"(?<!\*)(?<!\w)\*(?!\s)([^\*\n]+?)(?<!\s)\*(?!\*)(?!\w)", r"<em>\1</em>", escaped)
     return escaped
 
 
@@ -2042,7 +2052,7 @@ th {{ background: #ecf2ec; font-weight: 700; color: #1b3821; }}
 .card-notes p:last-child {{ margin-bottom: 0; }}
 .card-ref {{ margin: 1.5mm 0 0 0; font-size: 8.2pt; color: #2f5938; text-align: right; }}
 
-.month-card, .science-card, .trap-card, .budget-card, .resource-card {{ border: 0.5pt solid #cfd6cf; border-radius: 1.5mm; padding: 3mm 3.8mm; margin-bottom: 3.5mm; break-inside: avoid; }}
+.month-card, .science-card, .trap-card, .budget-card, .ressource-card {{ border: 0.5pt solid #cfd6cf; border-radius: 1.5mm; padding: 3mm 3.8mm; margin-bottom: 3.5mm; break-inside: avoid; }}
 .sheet-block {{ break-before: page; margin-bottom: 4mm; }}
 .sheet-block:first-of-type {{ break-before: auto; }}
 .sheet-tip {{ background: #f5f8f5; border-left: 2pt solid #2f5938; padding: 2mm 3mm; font-size: 9pt; margin-top: 2.5mm; }}
@@ -2223,7 +2233,7 @@ th {{ background-color: #ecf2ec; font-weight: bold; }}
 .gloss-footnote p {{ margin: 0; line-height: 1.38; }}
 .fn-back, .fn-gloss-link {{ font-family: sans-serif; font-size: 0.9em; text-decoration: none; }}
 
-.directory-card, .month-card, .science-card, .sheet-block {{
+.directory-card, .month-card, .science-card, .sheet-block, .ressource-card {{
   border: 1px solid #c4cdc4;
   padding: 0.75em 0.9em;
   margin: 0 0 1.2em 0;

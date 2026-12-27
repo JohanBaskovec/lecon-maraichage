@@ -16,7 +16,7 @@ Tous les fumiers ne se valent pas ! En agronomie, on distingue les **fumiers « 
 | **Porc (lisier)** | Liquide, anaérobie (pH ~7–8) | Riche en **azote ammoniacal et phosphore (P)** | **À éviter au potager** | Réservé en pratique aux grandes cultures et prairies sous plan d'épandage *(interdit en AB s'il provient d'élevage hors sol)* | Odeurs fortes, risque pathogène élevé, excès de cuivre/zinc en élevage conventionnel |
 
 :::retenir La règle d'or des légumes-racines et des Alliacées
-N'apportez **jamais** de fumier frais (ni même demi-mûr) avant de semer **carottes, panais, radis, oignons, ail ou échalotes** : l'excès d'azote ammoniacal fait fourcher les racines de carotte, favorise la mouche de la carotte et fait pourrir les bulbes d'oignon et d'ail. Réservez les fumiers compostés aux légumes gourmands en année 1 de rotation (courges, tomates, choux, pommes de terre, poireaux — voir [Ch. 4.1](/cours/grandes-familles-legumes)).
+N'apportez **jamais** de fumier frais (ni même demi-mûr) avant de semer **carottes, panais, radis, oignons, ail ou échalotes** : l'excès d'azote ammoniacal fait fourcher et éclater les racines de carotte, favorise la mouche de l'oignon ou des semis et fait pourrir les bulbes d'oignon et d'ail. Réservez les fumiers compostés aux légumes gourmands en année 1 de rotation (courges, tomates, choux, pommes de terre, poireaux — voir [Ch. 4.1](/cours/grandes-familles-legumes)).
 :::
 
 ## Les autres produits animaux utiles au potager bio

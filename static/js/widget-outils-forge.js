@@ -59,7 +59,8 @@ if (host) {
   function temperColorInfo(t) {
     if (t === 0) return "Aucun revenu (martensite brute)";
     if (t < 185) return "Trop bas (< 185 °C) — contraintes encore fortes";
-    if (t <= 225) return "Jaune très pâle à jaune paille (dureté max, tranchant fin)";
+    if (t <= 215) return "Jaune très pâle à jaune paille clair (dureté max, tranchant fin)";
+    if (t <= 225) return "Jaune paille soutenu (intermédiaire : un peu doux pour couteau fin, trop dur pour choc)";
     if (t <= 255) return "Jaune foncé à brun-bronze (ténacité élevée, binettes/hachettes)";
     if (t <= 290) return "Pourpre / violet à bleu (260–290 °C — burins, merlins, chocs forts)";
     return "Bleu pâle / gris (> 290 °C — ressort très souple, perd le fil)";
@@ -138,8 +139,10 @@ if (host) {
 
       if (s.quenchMedium === "air") {
         verdict = "warn";
-        resultLabel = "Acier recuit / normalisé (mou)";
-        resultSub = "Refroidissement trop lent à l'air";
+        if (s.quenchTempC <= 1150) {
+          resultLabel = "Acier recuit / normalisé (mou)";
+          resultSub = "Refroidissement trop lent à l'air";
+        }
         alerts.push("Ces aciers au carbone ne trempent pas à l'air : plongez la lame dans de l'huile végétale tiède (~50–60 °C).");
       } else if (s.quenchMedium === "eau_froide") {
         verdict = "warn";

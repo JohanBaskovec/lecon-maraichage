@@ -35,8 +35,8 @@ Pourquoi perd-on près de la moitié de l'énergie ? D'abord parce qu'un kilo de
 
 | Famille d'essences | Exemples typiques | Énergie par stère sec (H < 20 %) | Comportement au foyer |
 | --- | --- | --- | --- |
-| **Feuillus durs (G1)** | **Charme, chêne, hêtre, frêne**, érable, robinier | **~2 000 à 2 200 kWh / stère** | Haute densité, combustion lente, braises longues et régulières (le chêne gagne à rester 6–12 mois sous la pluie pour lessiver ses tanins avant séchage couvert). |
-| **Feuillus mi-durs (G2) & tendres (G3)** | Bouleau, châtaignier (G2) ; peuplier, saule (G3) | ~1 600–1 800 kWh/stère (G2) ; ~1 200–1 400 kWh/stère (G3) | Montée en température rapide, moins de braises durables ; parfaits pour l'allumage et la mi-saison. |
+| **Feuillus durs (G1 NF)** | **Charme, chêne, hêtre, frêne**, érable, orme | **~2 000 à 2 200 kWh / stère** | Haute densité, combustion lente, braises longues et régulières (le chêne gagne à rester 6–12 mois sous la pluie pour lessiver ses tanins avant séchage couvert). |
+| **Feuillus G2 & G3 (NF)** | Châtaignier, robinier, fruitiers (**G2**) ; bouleau, peuplier, saule (**G3**) | ~1 800–2 100 kWh/stère (G2 ; robinier proche du G1) ; ~1 600–1 800 (bouleau) ; ~1 200–1 400 (peuplier, saule) | Montée en température rapide (bouleau, tendres), braises très denses pour le robinier ; les bois tendres (G3) sont parfaits pour l'allumage et la mi-saison. |
 | **Résineux secs** | Épicéa, pin, sapin, douglas | ~1 450 à 1 650 kWh / stère | PCI au **kilogramme** équivalent voire légèrement supérieur (~4,2 kWh/kg à H < 20 % grâce aux résines), mais bois léger donc moins d'énergie au **stère** ; à brûler uniquement très secs et à allure vive pour éviter l'encrassement. |
 
 ### Séchage dans les règles et allumage inversé (*top-down*)

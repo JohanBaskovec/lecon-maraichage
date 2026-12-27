@@ -1560,7 +1560,7 @@ summary = "Élever des plants trapus sous chaleur et DLI maîtrisés, greffer to
   slug = "atelier-greffage-potager"
   number = "18.2"
   title = "Atelier greffage potager pas à pas & conduite de l'enceinte de cicatrisation"
-  subtitle = "Couples compatibles, décalage exact des semis pour diamètres égaux, greffage japonais en biseau à 45°, enceinte à 95 % HR pendant 7 jours, approche cucurbitacées et point de greffe hors sol."
+  subtitle = "Couples compatibles, décalage exact des semis pour diamètres égaux, greffage japonais en biseau à 45°, enceinte de cicatrisation sur 7 jours (95 % HR J1–4 puis acclimatation J5–7), approche cucurbitacées et point de greffe hors sol."
   published = true
   file = "chapters/18b-atelier-greffage.md"
   quiz = "chapters/18b-atelier-greffage.quiz.toml"
@@ -1714,13 +1714,13 @@ summary = "Autoconstruire chenille maraîchère, table de lavage et chambre froi
     script = "widget-lowtech.js"
 
     [modules.chapters.mission]
-    title = "Optimiser votre poste de lavage et vos deux zones thermiques de conservation"
+    title = "Optimiser votre poste de lavage et vos zones thermiques de conservation"
     duration = "15 min"
     log_action = "observation"
     log_crop = ""
     steps = [
       "Mesurez votre hauteur de poignet bras ballant (souvent 88–95 cm) pour régler ou construire votre table de lavage à claire-voie à l'ombre sans jamais courber le dos.",
-      "Séparez clairement votre zone froide humide (3–4 °C pour feuilles, carottes, radis) de votre cellier tempéré (12–15 °C pour tomates, courges, patates douces et basilic).",
+      "Séparez clairement vos 3 zones : froid humide (1–4 °C / 90–95 % HR pour feuilles, carottes, radis), frais-tempéré humide (10–15 °C / 85–90 % HR pour tomates, basilic et patates douces, en éloignant les tomates émettrices d'éthylène) et cellier tempéré sec (12–15 °C / 55–70 % HR pour courges d'hiver).",
       "Si vous prévoyez une chambre froide maison ou un caveau enterré, listez les 6 faces à isoler (y compris le sol !) et l'emplacement ombragé côté Nord.",
     ]
 

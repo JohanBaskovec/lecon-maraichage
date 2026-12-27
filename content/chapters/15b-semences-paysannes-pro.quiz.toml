@@ -40,7 +40,7 @@ options = [
   "Uniquement si leurs floraisons coïncident en juillet lors de périodes chaudes sans vent."
 ]
 correct_index = 1
-explanation = "Connaître les trois espèces (maxima, moschata, pepo) élimine l'essentiel du risque (C. pepo et C. maxima ne se croisent pas entre elles). Attention toutefois : C. moschata pouvant occasionnellement se croiser avec C. maxima, la pollinisation manuelle au ruban reste recommandée pour une pureté stricte — sans oublier la vigilance face aux variétés voisines de même espèce (ex. courgette × coloquinte amère toxique)."
+explanation = "Connaître les trois espèces (maxima, moschata, pepo) élimine l'essentiel du risque (C. pepo et C. maxima ne se croisent pas entre elles). Attention toutefois : C. moschata pouvant occasionnellement se croiser avec C. maxima (et plus rarement avec C. pepo), la pollinisation manuelle au ruban reste recommandée pour une pureté stricte — sans oublier la vigilance face aux variétés voisines de même espèce (ex. courgette × coloquinte amère toxique)."
 
 [[questions]]
 id = "semp-q4"

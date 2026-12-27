@@ -95,9 +95,12 @@ if (host) {
       verdict = "warn";
       alerts.push(`Isolation trop fine (${s.insulCm} cm) : prévoyez 10 à 15 cm de laine, foin tassé ou liège sur les 6 faces pour maintenir 80–95 °C.`);
     }
-    if (!s.fillFull || endTempC < 63) {
+    if (endTempC < 63) {
       verdict = "warn";
-      alerts.push(`Alerte sécurité alimentaire : température finale estimée ≈ ${endTempC} °C ! Ne laissez jamais un plat descendre sous +63 °C pendant plusieurs heures (zone de danger ANSES +4 à +63 °C : spores de Clostridium perfringens et Bacillus cereus). Remplissez la marmite au moins aux 2/3.`);
+      alerts.push(`Alerte sécurité alimentaire : température finale estimée ≈ ${endTempC} °C (< +63 °C) ! Ne laissez jamais un plat descendre sous +63 °C pendant plusieurs heures (zone de danger ANSES +4 à +63 °C : spores de Clostridium perfringens et Bacillus cereus). Augmentez l'isolation (≥ 10–12 cm) et remplissez la marmite au moins aux 2/3.`);
+    } else if (!s.fillFull) {
+      verdict = "warn";
+      alerts.push(`Inertie thermique réduite (marmite remplie < 2/3, fin estimée ≈ ${endTempC} °C) : le volume d'air refroidit le plat plus vite et réduit la marge de sécurité au-dessus du seuil ANSES (+63 °C) si vous prolongez l'attente ou ouvrez le couvercle. Remplissez idéalement la marmite aux 2/3 ou utilisez une marmite plus petite.`);
     } else {
       alerts.push(`Cuisson sûre : la marmite reste autour de ${endTempC}–95 °C (hors zone de danger +4 à +63 °C) avec ${effectiveSavePct} % d'énergie économisée.`);
     }
@@ -233,7 +236,7 @@ if (host) {
             <div class="calc-kpi">
               <span class="calc-kpi-label">Température fin de cuisson</span>
               <strong class="calc-kpi-val">~${r.endTempC} °C</strong>
-              <small>${r.endTempC >= 63 ? "Sûr (≥ +63 °C)" : "Sous le seuil sûr (+63 °C) !"}</small>
+              <small>${r.endTempC < 63 ? "Sous le seuil sûr (+63 °C) !" : !state.fillFull ? "Marge réduite (< 2/3 rempli)" : "Sûr (≥ +63 °C)"}</small>
             </div>
             <div class="calc-kpi">
               <span class="calc-kpi-label">Zeer pot à ${state.airRhPct} % HR</span>

@@ -203,7 +203,7 @@ function mountArrosageWidget() {
 
       <p class="lab-intro">
         <strong>Objectif :</strong> après 7 jours de soleil d'été, obtenez une humidité du sol <strong>≥ 65 %</strong>,
-        une température <strong>≤ 25 °C</strong>, des racines profondes (<strong>≥ 18 cm</strong>), un risque mildiou <strong>faible</strong> et une consommation <strong>≤ 20 L/m²</strong>.
+        une température <strong>≤ 25 °C</strong>, des racines profondes (<strong>≥ 18 cm</strong>), un risque mildiou <strong>faible</strong>, une consommation <strong>≤ 20 L/m²</strong> et un arrosage au <strong>matin tôt</strong>.
       </p>
 
       <div class="water-sim-grid">
@@ -266,6 +266,10 @@ function mountArrosageWidget() {
         <div class="kpi-card ${res.mildewLevel === "ok" ? "is-good" : "is-bad"}">
           <span>Risque mildiou</span>
           <strong>${res.mildew}</strong>
+        </div>
+        <div class="kpi-card ${time === "matin" ? "is-good" : "is-bad"}">
+          <span>Horaire</span>
+          <strong>${time === "matin" ? "Matin tôt" : time === "midi" ? "14 h (évap.)" : "21 h (humide)"}</strong>
         </div>
       </div>
 

@@ -33,7 +33,7 @@ kind = "boolean"
 id = "rot-q3"
 prompt = "Vrai ou faux : il est conseillé d'apporter une épaisse couche de fumier frais juste avant de semer des carottes."
 answer = false
-explanation = "Faux ! Le fumier ou le compost frais fait fourcher les racines de carottes et attire la mouche de la carotte. Les légumes-racines se placent en Année 2, après les cultures très gourmandes, sur un sol dont la matière organique est déjà bien digérée."
+explanation = "Faux ! Le fumier ou le compost frais fait fourcher et éclater les racines de carottes et favorise un feuillage excessif au détriment de la racine (ainsi que les pourritures racinaires). Les légumes-racines se placent en Année 2, après les cultures très gourmandes, sur un sol dont la matière organique est déjà bien digérée."
 
 [[questions]]
 kind = "choice"

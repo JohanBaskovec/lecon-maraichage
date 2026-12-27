@@ -273,10 +273,13 @@ if (host) {
           scalesState = "FEUTRAGE IRRÉVERSIBLE !";
           alerts.push("Alerte feutrage : frotter ou brasser la laine dans l'eau chaude emboîte définitivement les écailles — impossible ensuite de la carder ou la filer !");
         }
-        if (state.thermalShock) {
+        if (state.thermalShock && state.waterTempC >= 45) {
           verdict = "warn";
           scalesState = "FEUTRAGE par choc thermique !";
           alerts.push("Choc thermique : rincer une laine chaude à l'eau froide fait claquer et verrouiller les écailles. Rincez impérativement à la même température (50–60 °C).");
+        } else if (state.thermalShock) {
+          verdict = "warn";
+          alerts.push("Attention au rinçage à l'eau froide : dès que vous monterez le bain à 50–60 °C pour dissoudre la lanoline, un rinçage froid déclenchera un feutrage par choc thermique. Rincez toujours à température égale.");
         }
         alerts.push("Après séchage à plat : cardage doux, filage au fuseau suspendu puis retordage de deux brins en sens inverse pour un fil équilibré.");
       } else {
@@ -289,9 +292,11 @@ if (host) {
           verdict = "warn";
           scalesState = "Fibres non soudées";
           alerts.push("Sans frottement progressif ni roulage, les écailles ne s'imbriquent pas : commencez doucement puis frottez et roulez fermement.");
-        } else {
+        } else if (state.waterTempC >= 45) {
           scalesState = "Emboîtement dense (feutre solide)";
           alerts.push("Excellent protocole de feutrage : eau chaude savonneuse + frottement progressif + rinçage contrasté en fin de travail pour resserrer le feutre.");
+        } else {
+          alerts.push("Le frottement est bon, mais en eau froide (< 45 °C) les écailles s'ouvrent peu : chauffez le bain à 50–65 °C pour obtenir un feutre dense.");
         }
       }
 

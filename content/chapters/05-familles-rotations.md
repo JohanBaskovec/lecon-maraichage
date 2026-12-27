@@ -50,7 +50,7 @@ L'air que vous respirez contient **78 % de diazote (`N₂`)**, mais **aucune pla
 
 ## Les engrais verts : ne jamais laisser une planche nue en hiver
 
-Dans la nature, un sol fertile n'est **jamais** laissé nu sous la pluie battante de l'automne et de l'hiver. Une terre sans racines subit deux pertes graves : la pluie détruit ses grumeaux (battance) et **lessive les nitrates (`NO₃⁻`)** en profondeur, hors de portée de vos futurs légumes.
+Dans la nature, un sol fertile n'est **jamais** laissé nu sous la pluie battante de l'automne et de l'hiver. Une terre sans racines subit deux pertes graves : la pluie détruit ses grumeaux (battance) et **lixivie les nitrates (`NO₃⁻`)** *(souvent dit « lessive »)* en profondeur, hors de portée de vos futurs légumes.
 
 Dès qu'une planche se libère en août, septembre ou octobre, semez un **engrais vert** — une plante cultivée non pour être mangée, mais pour **protéger, décompacter et nourrir la terre** :
 - **La phacélie** (*Phacelia tanacetifolia*) : une merveille pour débutants ! Elle n'appartient à **aucune famille potagère** (zéro risque pour vos rotations), pousse très vite, étouffe les herbes folles, attire les abeilles par centaines, et **gèle généralement vers −6 °C** en formant un paillis tout prêt au printemps. *Attention en hiver doux* : si le gel ne suffit pas à la détruire, il suffit de la **faucher à la cisaille ou à la faux** (ou de la coucher puis l'**occulter 2 à 3 semaines sous bâche opaque**) avant qu'elle ne forme des graines !

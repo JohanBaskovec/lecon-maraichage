@@ -261,7 +261,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-series-salades.webp",
         title: "Échelonnement en séries courtes de salades et mesclun sur 40 semaines",
         caption: "Schéma 13.5 — Semer 8 à 12 salades toutes les 3 semaines supprime à la fois les montées massives en juin et les pénuries d'été.",
-        alt: "Frise chronologique aquarelle montrant 5 séries successives de laitues, batavias d'été sous ombrage, scaroles d'automne et mâche d'hiver échelonnées en semis de mars à septembre (récoltes jusqu'en février) pour récolter sans interruption.",
+        alt: "Frise chronologique aquarelle montrant 5 séries successives de laitues, batavias d'été sous ombrage, scaroles d'automne (semées juin–juillet, repiquées août–septembre) et mâche d'hiver (semée jusqu'en septembre, récoltes jusqu'en février) pour récolter sans interruption.",
     },
     DiagramPlate {
         id: "fenetre-persephone",
@@ -324,7 +324,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-chaine-post-recolte.webp",
         title: "Chaîne post-récolte, hydrocooling et les 3 zones thermiques de stockage",
         caption: "Schéma 16.3 — Cueillette à l'aube, hydrocooling (légumes-feuilles et racines), essorage sans eau libre, zones de stockage par espèce (cf. tableau détaillé ci-dessous pour haricots 5–7 °C et ail 15–18 °C) et séparation de l'éthylène.",
-        alt: "Planche aquarelle présentant la chaîne post-récolte en 4 étapes (cueillette à l'aube, hydrocooling, essorage doux, stockage par zone thermique) et les 3 familles illustrées : Zone 1 froid humide 0–4 °C / 90–95 % HR (carottes, salades, radis, épinards, choux), Zone 2 frais 10–14 °C / 85–90 % HR (tomates, concombres, aubergines — tandis que haricots verts et courgettes préfèrent 5–7 °C / 90–95 % HR et poivrons 7–10 °C), Zone 3 garde selon espèce (courges 12–15 °C sec, ail sec 15–18 °C, pommes de terre 6–9 °C au noir, oignons 0–4 °C sec), avec bandeau d'alerte éthylène.",
+        alt: "Planche aquarelle présentant la chaîne post-récolte en 4 étapes (cueillette à l'aube, hydrocooling, essorage doux, stockage par zone thermique) et les 3 familles illustrées : Zone 1 froid humide 0–4 °C / 90–95 % HR (carottes, salades, radis, épinards, choux), Zone 2 frais 10–14 °C / 85–90 % HR (tomates, concombres, aubergines — tandis que les haricots verts préfèrent 5–7 °C / 95 % HR et courgettes/poivrons 7–10 °C / 90–95 % HR), Zone 3 garde selon espèce (courges 12–15 °C sec, ail sec 15–18 °C, pommes de terre 6–9 °C au noir, oignons 0–4 °C sec), avec bandeau d'alerte éthylène.",
     },
     DiagramPlate {
         id: "bilan-fertilite",
@@ -352,7 +352,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-legumes-perpetuels.webp",
         title: "Cycle et conduite des légumes perpétuels et insolites (asperge, artichaut, patate douce, chou Daubenton)",
         caption: "Schéma 17.1 — Installer les vivaces en bordure hors rotation, respecter le repos des asperges en An 1–2, protéger l'artichaut/chou Daubenton et récolter patate douce et yacon avant gel (topinambour rustique en terre).",
-        alt: "Planche didactique aquarelle en 3 bandeaux : 1. Asperge (An 1–2 repos racinaire, An 3–15 récolte) ; 2. Artichaut (œilletons, paillis sec d'hiver) et chou Daubenton (bouture) ; 3. Tubercules productifs (patate douce, topinambour et yacon).",
+        alt: "Planche didactique aquarelle en 3 bandeaux : 1. Asperge (An 1–2 repos racinaire, An 3–15 récolte) ; 2. Artichaut (œilletons, paillis sec d'hiver) et chou Daubenton (bouture) ; 3. Organes souterrains productifs : tubercule caulinaire (topinambour) et racines tubérisées (patate douce et yacon).",
     },
     DiagramPlate {
         id: "maraichage-xeric",
@@ -485,7 +485,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-reglementation-elevage-arbre.webp",
         title: "Réglementation élevage en France : déclarations dès le 1ᵉʳ animal & vente directe",
         caption: "Schéma 21.6 — Synthèse réglementaire par filière (abeilles, volailles/œufs UE 2022/2258, ruminants/porcs et lait cru Paquet Hygiène CE 852/853-2004, équidés/lapins et abattage Art. R. 214-70 / R. 214-73) + socle commun (fumier ≥ 35 m cours d'eau, PLU, bien-être Art. 515-14 C. civ.).",
-        alt: "Arbre décisionnel réglementaire en 4 colonnes : 1. Abeilles et miel (NAPI dès la 1ʳᵉ ruche, déclaration sept.–déc., écran ≥ 2 m Art. L. 211-7, zéro miel < 1 an ; vente directe SIRET, miellerie, étiquetage complet) ; 2. Volailles et œufs (mairie Cerfa 15472 ≤ 50 plein air, influenza aviaire, prophylaxie Salmonella obligatoire > 250 pondeuses, ne jamais laver les œufs ; vente UE 2022/2258 DCR ≤ 28 j, dispense centre ≤ 250, marquage coquille dispensé ≤ 250 à la ferme mais obligatoire 51–250 sur marché local) ; 3. Ruminants et porcs (EDE + identification boucles/tatouage + registre dès le 1ᵉʳ animal, vétérinaire sanitaire obligatoire dès 1 bovin, ovin ou caprin et dès 1 porc reprod. ou 2 porcs charcutiers, prophylaxie brucellose dès 6 ovins/caprins > 6 mois ; lait cru/fromages DDPP, autorisation préfectorale lait cru liquide, Paquet Hygiène CE 852/853-2004, PMS et labo) ; 4. Équidés et lapins (puce + SIRE + lieu de détention IFCE dès le 1ᵉʳ équidé, véto ≥ 3 ; abattage familial Art. R. 214-70 / R. 214-73 interdit bovins/équidés, 0 vente/don, étourdissement CE 1099/2009 ; vente abattoir agréé ou EANA < 25 000 éq.-poulets/an). Socle commun : stockage fumier ≥ 35 m cours d'eau/puits (RSD), PLU et bien-être animal.",
+        alt: "Arbre décisionnel réglementaire en 4 colonnes : 1. Abeilles et miel (NAPI dès la 1ʳᵉ ruche, déclaration sept.–déc., écran ≥ 2 m Art. L. 211-7, zéro miel < 1 an ; vente directe SIRET, miellerie, étiquetage complet) ; 2. Volailles et œufs (mairie Cerfa 15472 ≤ 50 plein air, influenza aviaire, prophylaxie Salmonella obligatoire ≥ 250 pondeuses, ne jamais laver les œufs ; vente UE 2022/2258 DCR ≤ 28 j, dispense centre ≤ 250, marquage coquille dispensé ≤ 250 à la ferme mais obligatoire 51–250 sur marché local) ; 3. Ruminants et porcs (EDE + identification boucles/tatouage + registre dès le 1ᵉʳ animal, vétérinaire sanitaire obligatoire dès 1 bovin, ovin ou caprin et dès 1 porc reprod. ou 2 porcs charcutiers, prophylaxie brucellose dès 6 ovins/caprins > 6 mois et dès le 1ᵉʳ animal en cas de vente laitière ; lait cru/fromages DDPP, autorisation préfectorale lait cru liquide, Paquet Hygiène CE 852/853-2004, PMS et labo) ; 4. Équidés et lapins (puce + SIRE + lieu de détention IFCE dès le 1ᵉʳ équidé, véto ≥ 3 ; abattage familial Art. R. 214-70 / R. 214-73 interdit bovins/équidés, 0 vente/don, étourdissement CE 1099/2009 ; vente abattoir agréé ou EANA < 25 000 éq.-poulets/an). Socle commun : stockage fumier ≥ 35 m cours d'eau/puits (RSD), PLU et bien-être animal.",
     },
     DiagramPlate {
         id: "test-bocal-textures",
@@ -639,7 +639,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-meteo-jardinier-gel-pluie.webp",
         title: "Lire la météo avec des yeux de maraîcher : gel radiatif, température du sol et pluviomètre",
         caption: "Schéma 1.16 — Trois mesures physiques décisives : +2 °C sous abri peut geler au sol par nuit claire calme, la terre à 10 cm garde 2–3 semaines de retard sur l'air, et 10 mm au pluviomètre valent 1 arrosoir/m².",
-        alt: "Planche en 3 volets sur la météo pratique du potager : 1. Gelée radiative par nuit claire étoilée sans vent (+2 °C mesurés sous abri météo à 1,5 m mais −1 à −2 °C au ras du sol avec gel blanc sur les jeunes plants → poser un voile P17 dès 18 h) ; 2. Température du sol à 10 cm avec thermomètre de terre et repères phénologiques (floraison du forsythia ≈ sol à 8–10 °C pour radis/pois/carottes ; floraison du lilas ≈ 12–15 °C pour les haricots) ; 3. Pluviomètre gradué comparé à un arrosoir de 10 L (1 mm = 1 L/m², 2–4 mm ne mouillent que la surface, 10–15 mm remplacent un arrosage profond, et vigilance vent sec + soleil).",
+        alt: "Planche en 3 volets sur la météo pratique du potager : 1. Gelée radiative par nuit claire étoilée sans vent (+2 °C mesurés sous abri météo à 1,5 m mais −1 à −2 °C au ras du sol avec gel blanc sur les jeunes plants → poser un voile P17 dès 18 h) ; 2. Température du sol à 10 cm avec thermomètre de terre et repères phénologiques (floraison du forsythia ≈ sol à 8–10 °C pour radis/pois/carottes ; fin du lilas / floraison du robinier ≈ 12–15 °C pour les haricots) ; 3. Pluviomètre gradué comparé à un arrosoir de 10 L (1 mm = 1 L/m², 2–4 mm ne mouillent que la surface, 10–15 mm remplacent un arrosage profond, et vigilance vent sec + soleil).",
     },
     DiagramPlate {
         id: "choregraphie-grelinette-sarcloir",

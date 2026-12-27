@@ -39,7 +39,7 @@ Beaucoup de jardiniers s'étonnent de retrouver leurs pommes de terre ou leurs j
 
 ### Utiliser le point de rosée pour anticiper le gel blanc
 
-Le **point de rosée** est la température à laquelle l'air ambiant doit refroidir (à humidité absolue constante) pour atteindre 100 % d'humidité relative et condenser sa vapeur d'eau en rosée (ou en **gelée blanche / givre** sous 0 °C).
+Le **point de rosée** est la température à laquelle l'air ambiant doit refroidir (à pression atmosphérique et teneur en vapeur d'eau constantes) pour atteindre 100 % d'humidité relative et condenser sa vapeur d'eau en rosée (ou en **gelée blanche / givre** sous 0 °C).
 
 - **Repère pratique en fin d'après-midi** : lors d'une nuit radiative calme, la température nocturne descend vite jusqu'au point de rosée, puis la condensation libère de la chaleur latente qui freine nettement la chute thermique.
 - **Règle de vigilance** : si, vers 18–19 h par ciel clair et vent nul, l'air est sec avec un **point de rosée ≤ 0 °C** (ex. 8 °C et 45 % d'humidité relative → point de rosée à −3 °C), le risque de gel au ras du sol avant l'aube est **très élevé**. Posez un voile d'hivernage P17 (double épaisseur si besoin) dès la fin d'après-midi pour piéger la chaleur encore stockée dans le sol ([Ch. 8.2](/cours/quatre-saisons-et-graines)).
