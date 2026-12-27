@@ -1,0 +1,61 @@
+title = "Contrôle de connaissances — Plants bio, légumes faciles & premières récoltes"
+intro = "Vérifiez vos réflexes d'achat au marché, de protection des jeunes semis et de première cueillette. Chaque réponse est expliquée aussitôt."
+
+[[questions]]
+kind = "choice"
+id = "plr-q1"
+image = "choisir-plants-premiere-recolte.webp"
+prompt = "Sur l'étal d'une jardinerie en mai, deux plants de tomates bio sont vendus au même prix. Lequel choisissez-vous ?"
+options = [
+  "Un grand plant de 40 cm à tige fine portant déjà deux petites tomates vertes dans un godet de 8 cm",
+  "Un plant trapu de 15–20 cm à tige épaisse, feuillage vert sain sans fleurs, aux racines blanches non enroulées",
+  "Un plant aux feuilles jaunies dont les racines forment un bloc brun compact au fond du godet",
+  "Un plant avec quelques petites mouches blanches sous les feuilles (elles partiront dehors)"
+]
+correct_index = 1
+explanation = "Un plant trapu de 15–20 cm sans fleurs ni chignon racinaire reprend très vite en pleine terre et dépasse largement un grand plant stressé qui a fleuri prématurément par manque de place dans son petit godet."
+
+[[questions]]
+kind = "boolean"
+id = "plr-q2"
+prompt = "Vrai ou faux : pour récolter davantage de haricots verts et de courgettes, il vaut mieux laisser quelques gros fruits mûrir complètement sur le pied."
+answer = false
+explanation = "Faux ! Dès qu'une courgette ou un haricot mûrit ses graines, la plante considère sa reproduction accomplie et ralentit ou stoppe la production de nouvelles fleurs. Cueillir jeune tous les 2–3 jours relance au contraire la floraison."
+
+[[questions]]
+kind = "choice"
+id = "plr-q3"
+prompt = "Au lendemain d'une nuit pluvieuse, vos jeunes laitues fraîchement repiquées ont disparu ou sont trouées avec des traces brillantes : quelle est la meilleure réaction bio immédiate ?"
+options = [
+  "Écarter le paillage de 5 cm autour des tiges, poser une planche-piège et faire une tournée rapide à la lampe frontale le soir",
+  "Ajouter 15 cm de paille humide collée contre les jeunes tiges pour les cacher",
+  "Retourner toute la planche à la bêche pour enterrer les limaces",
+  "Ne plus jamais arroser la planche pendant deux semaines"
+]
+correct_index = 0
+explanation = "Écarter le paillis de 5 cm autour des collets, piéger sous une planchette humide et ramasser 5 minutes le soir après la pluie protège efficacement les jeunes plants sans nuire au sol vivant."
+
+[[questions]]
+kind = "choice"
+id = "plr-q4"
+prompt = "Comment récolter une laitue à couper, un épinard ou une blette pour en manger plusieurs fois de suite ?"
+options = [
+  "Arracher la plante entière avec ses racines dès qu'elle a 4 feuilles",
+  "Couper uniquement les grandes feuilles extérieures en laissant le cœur central intact pour qu'il repousse",
+  "Récolter uniquement en plein soleil à 15 h pour que les feuilles soient plus chaudes",
+  "Tondre le cœur au ras de la racine principale"
+]
+correct_index = 1
+explanation = "En prélevant uniquement les feuilles extérieures le matin frais et en préservant le bourgeon central (cœur), la plante continue de produire de nouvelles feuilles pendant plusieurs semaines."
+
+[[questions]]
+kind = "order"
+id = "plr-q5"
+prompt = "Remettez dans le bon ordre les 4 étapes pour réussir un plant bio acheté en jardinerie au mois de mai :"
+steps = [
+  "Inspecter la silhouette trapue, l'absence de fleurs en petit godet, la motte et le revers des feuilles avant d'acheter",
+  "Endurcir progressivement le plant 3 à 5 jours à mi-ombre dehors s'il sort d'une serre chauffée",
+  "Repiquer en fin d'après-midi à la bonne profondeur, arroser au goulot et dégager le paillis de 5 cm autour de la tige",
+  "Surveiller limaces et humidité pendant 15 jours, puis récolter jeune et régulièrement le matin"
+]
+explanation = "Bien choisir, acclimater aux UV si besoin, repiquer calmement le soir puis veiller les 15 premiers jours assure une reprise éclair et des récoltes abondantes."

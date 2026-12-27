@@ -254,14 +254,14 @@ summary = "Dessiner des planches de 75 à 80 cm de large qu'on ne piétine plus 
 [[modules]]
 id = "semis-et-plants"
 number = 4
-title = "Graines, semis et repiquage"
-summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semis en pleine terre comme en godets, puis repiquer au jardin."
+title = "Graines, semis, plants bio & premières récoltes"
+summary = "Lire un sachet de graines sans se tromper, réussir ses semis directs et en godets, choisir de beaux plants bio, protéger ses jeunes levées et cueillir au bon geste."
 
   [[modules.chapters]]
   slug = "lire-un-sachet-et-semer"
   number = "4.1"
   title = "Décrypter un sachet de graines et réussir son semis direct"
-  subtitle = "Taille des graines, règle de profondeur, physique du plombage, éclaircissage et atelier interactif de semis."
+  subtitle = "Taille des graines, lecture du sachet bio, règle de profondeur, physique du plombage, éclaircissage et autopsie d'un semis raté."
   published = true
   file = "chapters/04-semis-direct.md"
   quiz = "chapters/04-semis-direct.quiz.toml"
@@ -276,6 +276,11 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
     id = "atelier-profondeur-semis"
     title = "Calibreur tactile de semis : profondeur, plombage & rangs sur 80 cm"
     script = "widget-profondeur-semis.js"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-autopsie-semis"
+    title = "Enquête au sillon : pourquoi ce semis n'a-t-il pas levé ?"
+    script = "widget-autopsie-semis.js"
 
 
     [modules.chapters.mission]
@@ -318,6 +323,32 @@ summary = "Lire un sachet de graines sans se tromper, réussir ses premiers semi
       "Humidifiez votre terreau de semis dans un seau avant de remplir les godets (il doit rester souple sans goutter quand on le presse).",
       "Tassez légèrement les coins, déposez 2 graines par godet à 2 mm de profondeur et recouvrez d'une fine pincée de terreau tamisé.",
       "Placez la laitue en pleine lumière près d'une fenêtre fraîche ou sous châssis (12–18 °C), et séparément le basilic (plante tropicale) au chaud et en pleine lumière (20–24 °C), puis arrosez par capillarité dans la soucoupe.",
+    ]
+  [[modules.chapters]]
+  slug = "plants-legumes-premieres-recoltes"
+  number = "4.3"
+  title = "Choisir ses premiers plants bio, ses 8 légumes faciles et réussir ses premières récoltes"
+  subtitle = "Inspecter un plant au marché, panier express des 8 légumes « victoire garantie », kit de survie des 15 premiers jours (limaces, oiseaux) et gestes de cueillette."
+  published = true
+  file = "chapters/04c-plants-legumes-recolte.md"
+  quiz = "chapters/04c-plants-legumes-recolte.quiz.toml"
+  cover_image = "choisir-plants-premiere-recolte.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-plants-recolte"
+    title = "Au marché & au jardin : choisir ses plants bio, protéger ses semis et récolter juste"
+    script = "widget-plants-recolte.js"
+
+
+    [modules.chapters.mission]
+    title = "Inspecter un plant bio (ou votre premier semis) et poser votre parade anti-limaces"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = "laitue"
+    steps = [
+      "Lors de votre prochaine visite au marché ou en pépinière bio, vérifiez les 5 critères d'un bon plant : silhouette trapue sans fleurs en petit pot, motte à racines blanches et revers de feuilles sain.",
+      "Sur vos jeunes semis ou repiquages, dégagez le paillis sur 5 cm autour des tiges et posez une planchette-piège humide en bord de planche.",
+      "Lors de votre première récolte de salade à couper, épinards ou radis, cueillez tôt le matin en préservant le cœur des légumes-feuilles puis rincez soigneusement sous l'eau courante.",
     ]
 [[modules]]
 id = "rotations-associations"

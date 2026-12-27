@@ -40,19 +40,48 @@ L'erreur qui pousse le plus de débutants à abandonner en juillet n'est ni un m
 
 | Configuration | Surface cultivée | Temps réel en pic (avril – août) | Temps en automne – hiver | Budget indicatif An 1 *(détail sur [Premiers gestes](/premiers-gestes))* |
 | :--- | :--- | :--- | :--- | :--- |
+| **Test « budget quasi zéro » (récup' & troc)** | 1 à 2 planches (3–6 m²) ou 2–3 bacs récup' | **45 min à 1 h / sem.** | **15 min / sem.** | **0 à 40 €** *(outils empruntés/brocante, grainothèque, cartons & compost communal gratuits)* |
 | **Balcon & terrasse** | 3 à 6 grands bacs (≥ 30 cm prof.) | **45 min à 1 h / sem.** *(surtout 5–10 min/j d'arrosage par temps chaud)* | **15 min / sem.** | **110 à 165 €** |
 | **Premier jardin (idéal débutant)** | **15 à 30 m²** *(2 à 4 planches de 80 cm × 4 m + allées)* | **1 h 30 à 2 h 30 / sem.** *(ex. 3 séances de 30–45 min)* | **30 min / sem.** | **150 à 260 €** *(divisé par 2 en brocante)* |
 | **Potager familial autonome** | **60 à 120 m²** *(8 à 12 planches permanentes)* | **4 à 6 h / sem.** *(+ récoltes et conserves en août-sept.)* | **1 à 2 h / sem.** | **350 à 560 €** |
 
+{{schema:surface-temps-libre}}
+
 :::attention Gardez toujours 20 % de marge !
-Si vous disposez d'environ **2 heures par semaine**, ne tracez pas 80 m² dès la première année : démarrez avec **2 à 4 planches permanentes** (15–30 m²). Une fois vos gestes rodés, vos planches paillées et votre faux-semis maîtrisé, il est enfantin d'ajouter deux nouvelles planches l'année suivante !
+Si vous disposez d'environ **2 heures par semaine**, ne tracez pas 80 m² dès la première année : démarrez avec **2 à 4 planches permanentes** (15–30 m²). Une fois vos gestes rodés, vos planches paillées et votre faux-semis maîtrisé, il est enfantin d'ajouter deux nouvelles planches l'année suivante ! Et si vous voulez d'abord tester sans investir, la voie **< 40 €** (fourche-bêche de brocante, arrosoir d'occasion, grainothèque municipale et feuilles/cartons gratuits) suffit largement pour vivre une vraie première saison.
 :::
+
+## Les 6 faux-amis qui piègent tous les débutants la 1ʳᵉ semaine
+
+Avant même d'ouvrir votre premier sac ou votre premier sachet, lever ces six confusions très fréquentes évite 80 % des malentendus en jardinerie :
+
+1. **Terre végétale ≠ compost mûr ≠ terreau spécial semis ≠ terreau plantation** : la *terre de jardin* (minérale + humus) est le socle en pleine terre, mais elle durcit en pot ; le *compost mûr* est un **amendement** riche à étaler en fine couche (0,5–2 cm) ou à mélanger (20–30 % max en bac — on ne sème pas dans 100 % compost pur, trop riche en sels et trop lourd) ; le *terreau spécial semis* est tamisé fin (0–5 mm) et volontairement pauvre pour ne pas brûler les radicelles ; le *terreau plantation/potager* est plus fibreux et nourrissant pour les godets rempotés et les bacs.
+2. **Amendement ≠ engrais** : un **amendement** (compost mûr, feuilles mortes, BRF, calcaire doux) améliore durablement la *structure* et la *vie* du sol (humus, éponge à eau) ; un **engrais** (corne broyée, sang séché, purin) nourrit vite la *plante* à court terme sans construire d'humus. Sur sol vivant, on mise d'abord sur les amendements !
+3. **Semer ≠ planter ≠ repiquer** : on **sème** une *graine* (en pleine terre ou en godet), on **plante** un *plant*, un *bulbe* (ail, oignon) ou un *tubercule* (pomme de terre), et on **repique** un *jeune plant* issu de semis (godet ou pépinière) à sa place définitive.
+4. **Légume rustique ≠ légume gélif** : les légumes **rustiques** (radis, pois, fève, épinard, laitue, carotte, chou, ail) tolèrent le froid et même un léger gel — on les sème dès mars–avril ; les légumes **gélifs** (tomate, courgette, courge, haricot, aubergine, poivron, basilic) meurent dès **0 °C** et attendent la fin des gelées locales.
+5. **Adventice annuelle ≠ vivace** : une *annuelle* (mouron blanc, chénopode) vit sur ses graines et disparaît en un coup de sarcloir à 2 cm ; une *vivace* (chiendent, liseron, rumex) repousse depuis ses racines profondes ou rhizomes : la hacher au motoculteur la multiplie !
+6. **« Bio » ≠ « sans entretien » et « hybride F1 » ≠ « OGM »** : un potager bio demande moins de force physique mais de courtes observations régulières ; quant aux graines *hybrides F1*, elles sont issues d'un croisement classique (et non d'une modification génétique), simplement non reproductibles fidèlement d'une année sur l'autre — d'où notre préférence pour les **semences bio reproductibles**.
+
+{{schema:quatre-substrats-comparaison}}
+
+:::terrain Défi express Semaine 1 : votre première récolte en 21 jours !
+Inutile d'attendre d'avoir terminé les Modules 1 à 3 pour goûter à votre tout premier légume ! Si nous sommes entre **mars et septembre**, offrez-vous une victoire rapide dès ce week-end : semez **un seul rang de radis de 18 jours** (profondeur 1 cm) ou un **bac de mesclun / roquette** (profondeur 2–3 mm) dans un coin ensoleillé ou une simple jardinière profonde de 15 cm remplie de terreau bio. Gardez la surface fraîche : vous croquerez vos premières feuilles ou vos premiers radis dans **3 à 4 semaines**, pendant que vous préparerez tranquillement vos vraies planches permanentes !
+:::
+
+## Vraie vie : locataire, voisinage, animaux et carnet en 5 lignes
+
+Quelques repères très concrets qui rassurent dès le premier jour :
+
+- **Si vous êtes locataire (ou en jardin partagé)** : vous pouvez cultiver sans jamais défigurer une pelouse à rendre en fin de bail grâce aux **bacs / carrés posés sur géotextile**, ou à une **planche sur carton + compost** (qu'il suffira de ressemer en gazon à votre départ).
+- **Voisinage & limites de propriété** : en France (Code civil, art. 671), gardez vos **plantations de moins de 2 m de haut** (framboisiers, tomates tuteurées, haies basses) à au moins **50 cm** de la limite séparative (et **2 m** au-delà de 2 m de hauteur). Placez votre **composteur** à l'écart des fenêtres voisines — bien équilibré en carbone/azote, il ne dégage aucune mauvaise odeur !
+- **Chiens, chats et jeunes enfants** : les chats adorent gratter la terre fraîchement ratissée des semis (quelques branchages épineux ou un filet léger posé sur le rang les dissuadent aussitôt). Avec de jeunes enfants, apprenez-leur vite que **toutes les feuilles ne se mangent pas** : les **feuilles de rhubarbe** (très riches en acide oxalique), ainsi que les **feuilles et tiges de tomate, pomme de terre et aubergine** (glycoalcaloïdes) sont toxiques — seuls les pétioles de rhubarbe et les fruits mûrs ou tubercules non verdis se consomment.
+- **Tenir un carnet utile en 5 lignes par semaine** : pas besoin d'un roman ! Notez uniquement **1) la date**, **2) la culture et la variété**, **3) le geste (semis, repiquage, compost)**, **4) un événement météo ou ravageur marquant**, et **5) la date de votre 1ʳᵉ récolte**. L'an prochain, ces cinq lignes vaudront mieux que n'importe quel calendrier générique !
 
 ## Comment utiliser ce cours sans jamais vous sentir noyé ?
 
 Avec **21 modules** couvrant tout le chemin du premier carré de radis jusqu'à la micro-ferme bio-intensive et aux animaux au jardin, ce cours est conçu comme une **encyclopédie progressive** — vous n'avez surtout pas besoin de tout lire avant de semer votre première graine !
 
-- **Cycle 1 (Modules 1 à 8) — Les fondamentaux** : c'est votre **tronc commun indispensable** pour réussir une première saison complète (sol vivant, biologie, terrain, 6 outils, planches, semis, rotations, paillage, santé et calendrier). Lisez-le dans l'ordre, tranquillement.
+- **Cycle 1 (Modules 1 à 8) — Les fondamentaux** : c'est votre **tronc commun indispensable** pour réussir une première saison complète (sol vivant, biologie, terrain, 6 outils, planches, semis, choix de plants et premières récoltes, rotations, paillage, santé et calendrier). Lisez-le dans l'ordre, tranquillement.
 - **Cycle 2 (Modules 9 à 11) — Vers l'autonomie & l'esprit critique** : à explorer dès que vos premières planches tournent (petits fruits vivaces, mottes pressées, mythes vs science, variétés, aléas météo, eau de pluie, lactofermentation et chronique d'une 1ʳᵉ saison réelle).
 - **Cycle 3 (Modules 12 à 21) — Maîtrise technique, micro-ferme & animaux** : piochez-y à la carte selon votre projet (balcon au [Ch. 14.3](/cours/potager-bacs-balcon-terrasse), serre froide au [Ch. 14.2](/cours/conduite-serre-froide), engrais verts au [Ch. 12.1](/cours/engrais-verts-couverts-vegetaux), greffage, économie de micro-ferme, basse-cour ou apiculture).
 
@@ -60,7 +89,7 @@ Avec **21 modules** couvrant tout le chemin du premier carré de radis jusqu'à 
 - **[Premiers gestes & Guide d'achat Jour 1](/premiers-gestes)** : les 10 verbes clés en images (semer, plomber, éclaircir, repiquer, ressuyage…) et les pièges à éviter en jardinerie.
 - **[Bases de physique-chimie du jardinier](/bases-sciences)** : un rappel très visuel sur les ions, le pH, l'humus, la capillarité et les conversions concrètes en brouettes et arrosoirs — **zéro prérequis scolaire** !
 - **[Ce mois-ci au potager](/ce-mois)** & **[Répertoire des 48 légumes](/legumes)** : savoir exactement quoi semer ce mois-ci selon votre climat.
-- **[Votre Carnet de bord](/carnet)** : enregistrez votre profil de sol, votre zone climatique et vos 4 planches pour suivre vos saisons.
+- **[Votre Carnet de bord](/carnet)** : enregistrez vos observations de terrain et votre journal de saison.
 :::
 
 ## Atelier interactif : votre feuille de route personnalisée Jour 1

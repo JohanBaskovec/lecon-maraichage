@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art {
+  position: absolute;
+  left: 0;
+  top: 22px;
+  width: 1344px;
+  height: 700px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <text x="672" y="40" text-anchor="middle" class="serif" font-size="27" font-weight="600" letter-spacing="0.8" fill="#2A2018">DÉCRYPTER UN SACHET DE GRAINES BIO EN 30 SECONDES</text>
+    <text x="672" y="64" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Les 6 informations clés imprimées recto-verso qui évitent 90 % des erreurs de semis direct</text>
+    <line x1="310" y1="77" x2="646" y2="77" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 77 Q 672 69 688 77 Q 672 85 656 77 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="77" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="77" x2="1034" y2="77" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- Sous-titres Recto / Verso -->
+    <text x="458" y="114" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#5A4B3C">RECTO DU SACHET</text>
+    <text x="886" y="114" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#5A4B3C">VERSO DU SACHET</text>
+
+    <!-- Impression typographique sur le RECTO du sachet kraft (x ~ 298..618, y ~ 138..606) -->
+    <text x="458" y="176" text-anchor="middle" class="serif" font-size="22" font-weight="700" letter-spacing="0.6" fill="#3B2418">RADIS DE 18 JOURS</text>
+    <text x="458" y="198" text-anchor="middle" class="serif" font-style="italic" font-size="13.5" fill="#5C4030">Raphanus sativus · Variété précoce</text>
+    <line x1="352" y1="210" x2="564" y2="210" stroke="#7A5B42" stroke-width="1" opacity="0.7"/>
+
+    <!-- Badge AB sur le sachet recto -->
+    <g transform="translate(318, 536)">
+      <rect x="0" y="0" width="54" height="36" rx="4" fill="#3D6B44" fill-opacity="0.9"/>
+      <text x="27" y="21" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#FAF7F0">AB</text>
+      <text x="27" y="32" text-anchor="middle" class="sans" font-size="8.5" font-weight="700" fill="#DCEBD9">BIO UE</text>
+    </g>
+    <!-- Mention reproductible sur le sachet recto -->
+    <g transform="translate(384, 538)">
+      <rect x="0" y="0" width="214" height="34" rx="4" fill="#FAF4E6" fill-opacity="0.78" stroke="#6E5238" stroke-width="1"/>
+      <text x="107" y="15" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#284A2E">Semence population reproductible</text>
+      <text x="107" y="28" text-anchor="middle" class="sans" font-size="10.5" fill="#5A422E">Non hybride F1 · Poids net 5 g</text>
+    </g>
+
+    <!-- Impression typographique sur le VERSO du sachet kraft (x ~ 726..1046, y ~ 138..606) -->
+    <!-- Calendrier semis/récolte -->
+    <g transform="translate(744, 240)">
+      <text x="0" y="14" class="sans" font-size="11.5" font-weight="700" fill="#3B2418">CALENDRIER (J F M A M J J A S O N D)</text>
+      <rect x="0" y="22" width="284" height="22" rx="3" fill="#FAF4E6" fill-opacity="0.75" stroke="#8C6D4E" stroke-width="0.9"/>
+      <text x="8" y="37" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">Semis</text>
+      <!-- Mars à Sept (mois 3..9) -->
+      <rect x="102" y="26" width="124" height="14" rx="2" fill="#3D6B44" fill-opacity="0.85"/>
+      <text x="164" y="37" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#FAF7F0">Mars → Sept.</text>
+
+      <rect x="0" y="48" width="284" height="22" rx="3" fill="#FAF4E6" fill-opacity="0.75" stroke="#8C6D4E" stroke-width="0.9"/>
+      <text x="8" y="63" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">Récolte</text>
+      <rect x="120" y="52" width="128" height="14" rx="2" fill="#A63F2B" fill-opacity="0.85"/>
+      <text x="184" y="63" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#FAF7F0">Avril → Oct.</text>
+    </g>
+
+    <!-- Tableau repères techniques sur le verso -->
+    <g transform="translate(744, 336)">
+      <rect x="0" y="0" width="284" height="126" rx="5" fill="#FAF4E6" fill-opacity="0.75" stroke="#8C6D4E" stroke-width="0.9"/>
+      <text x="12" y="24" class="sans" font-size="12.5" fill="#3B2418">• <tspan font-weight="700">Profondeur :</tspan> 1 cm (2–3× la graine)</text>
+      <text x="12" y="48" class="sans" font-size="12.5" fill="#3B2418">• <tspan font-weight="700">Espacement :</tspan> 2–3 cm × 15 cm entre rangs</text>
+      <text x="12" y="72" class="sans" font-size="12.5" fill="#3B2418">• <tspan font-weight="700">Durée de levée :</tspan> 3 à 5 jours (sol ≥ 8 °C)</text>
+      <text x="12" y="96" class="sans" font-size="12.5" fill="#3B2418">• <tspan font-weight="700">Exposition :</tspan> soleil ou mi-ombre l'été</text>
+      <text x="12" y="116" class="sans" font-size="11" font-style="italic" fill="#5C442E">Garder humide jusqu'à la levée · Éclaircir clair</text>
+    </g>
+
+    <!-- Lot & validité en bas du verso -->
+    <g transform="translate(744, 488)">
+      <rect x="0" y="0" width="284" height="54" rx="5" fill="#FAF4E6" fill-opacity="0.78" stroke="#8C6D4E" stroke-width="0.9"/>
+      <text x="12" y="20" class="sans" font-size="11.5" font-weight="700" fill="#3B2418">Lot n° FR-BIO-2026-418</text>
+      <text x="12" y="38" class="sans" font-size="11.5" fill="#5C4030">Conditionné : 01/2026 · <tspan font-weight="700" fill="#8A2D1D">À semer av. 2029</tspan></text>
+    </g>
+
+    <!-- 3 CALLOUTS MARGE GAUCHE (vers Recto) -->
+    <g transform="translate(24, 146)">
+      <rect x="0" y="0" width="240" height="84" rx="8" fill="#FBF3E2" stroke="#B67A22" stroke-width="1.3"/>
+      <text x="12" y="22" class="serif" font-size="14" font-weight="700" fill="#7A5012">1. Espèce &amp; variété</text>
+      <text x="12" y="42" class="sans" font-size="12" fill="#3B2E22">Vérifiez la <tspan font-weight="700">précocité</tspan> (hâtive,</text>
+      <text x="12" y="58" class="sans" font-size="12" fill="#3B2E22">d'été, d'hiver) : une laitue de</text>
+      <text x="12" y="74" class="sans" font-size="12" fill="#3B2E22">printemps monte vite en juillet.</text>
+    </g>
+    <line x1="264" y1="184" x2="346" y2="184" stroke="#7A5012" stroke-width="1.3"/>
+    <circle cx="346" cy="184" r="3" fill="#7A5012"/>
+
+    <g transform="translate(24, 344)">
+      <rect x="0" y="0" width="240" height="94" rx="8" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.3"/>
+      <text x="12" y="22" class="serif" font-size="14" font-weight="700" fill="#284A2E">2. Label Bio (AB)</text>
+      <text x="12" y="42" class="sans" font-size="12" fill="#253E2A">Garantit des semences issues</text>
+      <text x="12" y="58" class="sans" font-size="12" fill="#253E2A">de plantes cultivées <tspan font-weight="700">sans</tspan></text>
+      <text x="12" y="74" class="sans" font-size="12" fill="#253E2A"><tspan font-weight="700">pesticides de synthèse</tspan> et</text>
+      <text x="12" y="88" class="sans" font-size="12" fill="#253E2A">non enrobées chimiquement.</text>
+    </g>
+    <line x1="264" y1="422" x2="316" y2="546" stroke="#284A2E" stroke-width="1.3"/>
+    <circle cx="316" cy="546" r="3" fill="#284A2E"/>
+
+    <g transform="translate(24, 498)">
+      <rect x="0" y="0" width="240" height="104" rx="8" fill="#EEF3FA" stroke="#5A7EA6" stroke-width="1.3"/>
+      <text x="12" y="22" class="serif" font-size="14" font-weight="700" fill="#1F4A78">3. Reproductible vs F1</text>
+      <text x="12" y="42" class="sans" font-size="12" fill="#243B54">• <tspan font-weight="700">Population</tspan> : vous pouvez</text>
+      <text x="22" y="57" class="sans" font-size="12" fill="#243B54">récolter vos propres graines !</text>
+      <text x="12" y="76" class="sans" font-size="12" fill="#243B54">• <tspan font-weight="700">Hybride F1</tspan> (≠ OGM) : vigoureux</text>
+      <text x="22" y="92" class="sans" font-size="12" fill="#243B54">en An 1, non fidèle en An 2.</text>
+    </g>
+    <path d="M 264 588 L 442 588 L 442 572" fill="none" stroke="#1F4A78" stroke-width="1.3"/>
+    <circle cx="442" cy="572" r="3" fill="#1F4A78"/>
+
+    <!-- 3 CALLOUTS MARGE DROITE (vers Verso) -->
+    <g transform="translate(1080, 178)">
+      <rect x="0" y="0" width="240" height="104" rx="8" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.3"/>
+      <text x="12" y="22" class="serif" font-size="14" font-weight="700" fill="#284A2E">4. Fenêtre de semis</text>
+      <text x="12" y="42" class="sans" font-size="12" fill="#253E2A">Adaptez toujours à votre climat</text>
+      <text x="12" y="58" class="sans" font-size="12" fill="#253E2A">et à la <tspan font-weight="700">température du sol</tspan> :</text>
+      <text x="12" y="76" class="sans" font-size="12" fill="#253E2A">−2 sem. au Sud, +2 sem. en</text>
+      <text x="12" y="92" class="sans" font-size="12" fill="#253E2A">montagne / climat continental.</text>
+    </g>
+    <line x1="1080" y1="268" x2="1028" y2="274" stroke="#284A2E" stroke-width="1.3"/>
+    <circle cx="1028" cy="274" r="3" fill="#284A2E"/>
+
+    <g transform="translate(1080, 326)">
+      <rect x="0" y="0" width="240" height="114" rx="8" fill="#FBF3E2" stroke="#B67A22" stroke-width="1.3"/>
+      <text x="12" y="22" class="serif" font-size="14" font-weight="700" fill="#7A5012">5. Profondeur &amp; levée</text>
+      <text x="12" y="42" class="sans" font-size="12" fill="#3B2E22">• <tspan font-weight="700">Profondeur</tspan> : 2–3× la graine</text>
+      <text x="22" y="58" class="sans" font-size="12" fill="#3B2E22">(laitue = 1–2 mm seulement !).</text>
+      <text x="12" y="78" class="sans" font-size="12" fill="#3B2E22">• <tspan font-weight="700">Levée</tspan> : 3–5 j (radis) contre</text>
+      <text x="22" y="94" class="sans" font-size="12" fill="#3B2E22">14–21 j (carotte/persil : ne pas</text>
+      <text x="22" y="108" class="sans" font-size="12" fill="#3B2E22">abandonner l'arrosage trop tôt !).</text>
+    </g>
+    <line x1="1080" y1="386" x2="1028" y2="386" stroke="#7A5012" stroke-width="1.3"/>
+    <circle cx="1028" cy="386" r="3" fill="#7A5012"/>
+
+    <g transform="translate(1080, 480)">
+      <rect x="0" y="0" width="240" height="114" rx="8" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="12" y="22" class="serif" font-size="14" font-weight="700" fill="#8A2D1D">6. Date &amp; conservation</text>
+      <text x="12" y="42" class="sans" font-size="12" fill="#4A2720">• Oignon/panais : <tspan font-weight="700">1–2 ans</tspan> max.</text>
+      <text x="12" y="59" class="sans" font-size="12" fill="#4A2720">• Tomate/courge/chou : <tspan font-weight="700">5+ ans</tspan>.</text>
+      <text x="12" y="78" class="sans" font-size="12" fill="#4A2720">• Stockage au frais, sec &amp; noir</text>
+      <text x="22" y="94" class="sans" font-size="12" fill="#4A2720">(placard, jamais cabanon à 40 °C)</text>
+      <text x="22" y="108" class="sans" font-size="11.5" font-style="italic" fill="#8A2D1D">Doute ? Test 10 graines/essuie-tout !</text>
+    </g>
+    <line x1="1080" y1="522" x2="1028" y2="522" stroke="#8A2D1D" stroke-width="1.3"/>
+    <circle cx="1028" cy="522" r="3" fill="#8A2D1D"/>
+
+    <!-- Bandeau bas -->
+    <g transform="translate(24, 666)">
+      <rect x="0" y="0" width="1296" height="62" rx="9" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.3"/>
+      <text x="648" y="25" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#284A2E">Astuce anti-oubli : notez au crayon graphite sur une étiquette bois la variété et la date du semis dès la fermeture du sillon !</text>
+      <text x="648" y="47" text-anchor="middle" class="sans" font-size="13" fill="#4E4033">Le feutre ordinaire s'efface au soleil en 3 semaines — le simple crayon à papier résiste toute la saison à la pluie et aux UV.</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

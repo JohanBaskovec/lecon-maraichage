@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art {
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 1344px;
+  height: 756px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <text x="672" y="42" text-anchor="middle" class="serif" font-size="27" font-weight="600" letter-spacing="0.8" fill="#2A2018">LA CHAÎNE ALIMENTAIRE DU SOL VIVANT (RÉSEAU TROPHIQUE)</text>
+    <text x="672" y="66" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">De la feuille morte posée en surface jusqu'aux minéraux assimilés par les racines : chaque équipe passe le relais</text>
+    <line x1="310" y1="79" x2="646" y2="79" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 79 Q 672 71 688 79 Q 672 87 656 79 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="79" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="79" x2="1034" y2="79" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- 4 étapes supérieures -->
+    <g transform="translate(42, 98)">
+      <rect x="0" y="0" width="286" height="68" rx="8" fill="#FBF3E2" stroke="#B67A22" stroke-width="1.4"/>
+      <text x="143" y="24" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A5012">1. BROYEURS DE SURFACE</text>
+      <text x="143" y="43" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#5C4420">Cloportes, collemboles, mille-pattes</text>
+      <text x="143" y="59" text-anchor="middle" class="sans" font-size="11.5" fill="#6E5835">Découpent feuilles &amp; paille en confettis</text>
+    </g>
+
+    <path d="M 334 132 L 356 132 M 350 126 L 357 132 L 350 138" fill="none" stroke="#8C7A64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g transform="translate(362, 98)">
+      <rect x="0" y="0" width="310" height="68" rx="8" fill="#EEF3FA" stroke="#5A7EA6" stroke-width="1.4"/>
+      <text x="155" y="24" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#1F4A78">2. CHIMISTES MICROSCOPIQUES</text>
+      <text x="155" y="43" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#2B527A">Champignons saprophytes &amp; bactéries</text>
+      <text x="155" y="59" text-anchor="middle" class="sans" font-size="11.5" fill="#3E6184">Digèrent lignine/cellulose → humus + colles</text>
+    </g>
+
+    <path d="M 678 132 L 700 132 M 694 126 L 701 132 L 694 138" fill="none" stroke="#8C7A64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g transform="translate(706, 98)">
+      <rect x="0" y="0" width="286" height="68" rx="8" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.4"/>
+      <text x="143" y="24" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#8A2D1D">3. LABOUREURS &amp; BROUTEURS</text>
+      <text x="143" y="43" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#6A332A">Vers de terre, protozoaires, nématodes</text>
+      <text x="143" y="59" text-anchor="middle" class="sans" font-size="11.5" fill="#7B4035">Brassent argile + humus · libèrent l'azote</text>
+    </g>
+
+    <path d="M 998 132 L 1020 132 M 1014 126 L 1021 132 L 1014 138" fill="none" stroke="#8C7A64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g transform="translate(1026, 98)">
+      <rect x="0" y="0" width="276" height="68" rx="8" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.5"/>
+      <text x="138" y="24" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">4. RACINES &amp; MYCORHIZES</text>
+      <text x="138" y="43" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#2F5938">Absorption d'eau &amp; ions (NH₄⁺, K⁺, P)</text>
+      <text x="138" y="59" text-anchor="middle" class="sans" font-size="11.5" fill="#46634B">Exsudats sucrés renvoyés au sol !</text>
+    </g>
+
+    <!-- Étiquettes fines pointées vers les organismes -->
+    <line x1="228" y1="274" x2="228" y2="352" stroke="#3B2E22" stroke-width="1.1"/>
+    <circle cx="228" cy="352" r="2.8" fill="#3B2E22"/>
+    <text x="228" y="264" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#3B2E22">Cloporte &amp; collembole</text>
+
+    <line x1="392" y1="274" x2="392" y2="452" stroke="#3B2E22" stroke-width="1.1"/>
+    <circle cx="392" cy="452" r="2.8" fill="#3B2E22"/>
+    <text x="392" y="264" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#3B2E22">Mille-pattes</text>
+
+    <line x1="595" y1="274" x2="595" y2="395" stroke="#1F4A78" stroke-width="1.1"/>
+    <circle cx="595" cy="395" r="2.8" fill="#1F4A78"/>
+    <text x="595" y="264" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#1F4A78">Mycélium fongique</text>
+
+    <line x1="715" y1="274" x2="715" y2="395" stroke="#1F4A78" stroke-width="1.1"/>
+    <circle cx="715" cy="395" r="2.8" fill="#1F4A78"/>
+    <text x="715" y="264" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#1F4A78">Champignons</text>
+
+    <line x1="825" y1="274" x2="825" y2="425" stroke="#1F4A78" stroke-width="1.1"/>
+    <circle cx="825" cy="425" r="2.8" fill="#1F4A78"/>
+    <text x="825" y="264" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#1F4A78">Bactéries (N)</text>
+
+    <line x1="958" y1="274" x2="958" y2="342" stroke="#8A2D1D" stroke-width="1.1"/>
+    <circle cx="958" cy="342" r="2.8" fill="#8A2D1D"/>
+    <text x="958" y="264" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#8A2D1D">Ver de terre</text>
+
+    <!-- Bandeau bas : Boucle complète -->
+    <g transform="translate(42, 620)">
+      <rect x="0" y="0" width="1260" height="106" rx="10" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.3"/>
+      <text x="20" y="28" class="serif" font-size="16" font-weight="700" fill="#284A2E">Pourquoi nourrir le sol en surface (paillis + compost mûr) plutôt qu'avec des granulés chimiques ?</text>
+      <text x="20" y="54" class="sans" font-size="13.5" fill="#3B2E22">
+        • <tspan font-weight="700">Matières brunes boisées</tspan> (feuilles, paille, BRF) → nourrissent surtout les <tspan font-weight="700" fill="#1F4A78">champignons</tspan> (colles naturelles + humus durable).
+      </text>
+      <text x="20" y="76" class="sans" font-size="13.5" fill="#3B2E22">
+        • <tspan font-weight="700">Matières tendres &amp; compost</tspan> → stimulent les <tspan font-weight="700" fill="#7A5012">bactéries</tspan> et <tspan font-weight="700" fill="#8A2D1D">micro-prédateurs</tspan> qui libèrent l'azote (<tspan font-weight="700">minéralisation</tspan>) au rythme exact des racines.
+      </text>
+      <text x="20" y="96" class="sans" font-size="12.5" font-style="italic" fill="#5A4B3C">
+        ✓ Zéro labour + couverture permanente = toute la chaîne travaille 24 h/24 gratuitement pour vos légumes !
+      </text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

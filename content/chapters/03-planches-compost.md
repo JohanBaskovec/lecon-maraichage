@@ -52,6 +52,19 @@ Si le printemps est déjà là et que vous voulez planter **dès cette semaine**
 
 {{schema:demarrer-printemps-planche}}
 
+### Et si vous ne partez pas d'une pelouse propre ? (4 terrains de départ)
+
+Dans la vraie vie, tout le monde n'hérite pas d'une pelouse bien tondue. Adaptez simplement le tout premier geste à l'état réel de votre parcelle :
+
+| Terrain de départ | Premier geste prioritaire | Erreur classique à éviter |
+| :--- | :--- | :--- |
+| **1. Pelouse classique** | Tondre ras, arroser puis **occulter** (carton + paille ou bâche) — ou scalpage / carton + compost mûr en mode express au printemps. | Bêcher ou passer le motoculteur en pensant « nettoyer » (réveille 10 000 graines dormantes). |
+| **2. Friche haute, orties & ronces** | **Faucher ras avant la montée en graines** (l'herbe jeune sans graines fait un excellent paillis ou compost !). Extraire les **souches ligneuses de ronces** à la fourche-bêche ou à la pioche sur terre fraîche, puis poser une **bâche opaque 3 à 6 mois en saison chaude** pour épuiser les repousses. | Poser directement un simple carton sur des ronces ou herbes montées en graines (les ronces percent le carton en 15 jours !). |
+| **3. Sol nu compacté ou très caillouteux** | Attendre une terre ressuyée, passer la **grelinette en 2 passages croisés doux**, retirer uniquement les **gros cailloux (> 4–5 cm / taille d'un œuf)** — les petits graviers aèrent le sol et stockent la chaleur ! — puis couvrir de 3–5 cm de compost mûr + paillis. | Tamiser obsessionnellement 20 cm de terre pour enlever chaque gravier (épuisant et inutile, sauf semis fin de carottes longues). |
+| **4. Ancien potager abandonné ou labouré** | Repérer d'abord d'éventuelles **vivaces traçantes** (chiendent, liseron, rumex), couper les vieilles tiges au ras, ne plus retourner la terre, relancer la vie avec **2–3 cm de compost mûr** puis enchaîner sur un **faux-semis** ([chapitre 3.2](/cours/faux-semis)). | Relabourer une parcelle déjà remuée par l'ancien propriétaire. |
+
+{{schema:quatre-terrains-depart}}
+
 ### Préparer sa planche de A à Z (après occultation ou entre deux cultures)
 
 Une fois l'herbe disparue (ou quand une récolte se termine), suivez toujours la même séquence simple en 5 temps :

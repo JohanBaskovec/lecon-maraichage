@@ -73,6 +73,8 @@ Retenez ces trois règles simples avant chaque geste :
 - **Manier le sarcloir oscillant** : tenez le manche **pouces dirigés vers le haut** (poignets dans l'axe, bras relâchés près du corps — jamais en mouvement de pioche !). Faites glisser la lame à plat à **1–2 cm de profondeur** par petits allers-retours fluides **en reculant**, pour ne jamais repiétiner les jeunes adventices fraîchement tranchées (qui risqueraient sinon de se repiquer). Une lame de **12 à 15 cm de large** est la plus polyvalente pour circuler entre vos rangs sur une planche de 80 cm.
 - **Niveler au râteau droit** : réalisez de petits va-et-vient courts, manche tenu haut, pour casser les mottes et lisser la surface sans entraîner toute la terre au bout de la planche. Pour refermer puis **plomber** délicatement un sillon de semis, retournez simplement la tête **dents vers le haut** et appuyez avec le dos plat du râteau.
 
+{{schema:choregraphie-grelinette-sarcloir}}
+
 ## Budget de démarrage, critères de qualité et alliés utiles
 
 Inutile de tout acheter le premier week-end — ni de viser d'emblée 200 m² ! Pour débuter sereinement, commencez petit avec **2 à 4 planches permanentes** de 80 cm × 4 m (soit **6,4 à 12,8 m²** cultivés, environ **15 à 25 m²** allées comprises) : c'est largement suffisant pour récolter des salades, radis, haricots, carottes et courgettes toute la saison sans jamais être débordé *(retrouvez nos listes d'achat détaillées par budget et les pièges à éviter en jardinerie sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes))*.

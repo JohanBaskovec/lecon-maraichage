@@ -46,7 +46,7 @@ Sous une vitre ou un couvercle transparent en plein soleil de printemps, la temp
 Le terreau spécial semis est volontairement **pauvre en nutriments** pour ne pas brûler les toutes jeunes radicelles. Si vos plants (tomates, aubergines, poivrons, choux) doivent attendre **plus de 4 semaines** avant d'aller au jardin, ils finissent par épuiser ce petit garde-manger et jaunissent.
 
 - **Quand rempoter ?** Dès que le plant porte **2 à 4 vraies feuilles** (ou que des racines blanches apparaissent sous le pot), transférez-le délicatement dans un **godet plus grand (9 à 10 cm)** rempli d'un **terreau bio de rempotage ou de plantation** plus riche en compost. Pour les tomates, profitez-en pour enterrer la tige jusqu'aux cotylédons !
-- **Pas de fenêtre plein sud ?** Rassurez-vous : en première année, **acheter 6 à 10 plants bio robustes** (tomates, courgettes, aubergines) chez un maraîcher local ou en pépinière bio est un choix parfaitement malin et économique ! Vous réservez vos propres semis en godets aux cultures faciles (laitues, courges, basilic) en attendant d'installer un châssis dehors.
+- **Pas de fenêtre plein sud ?** Rassurez-vous : en première année, **acheter 6 à 10 plants bio robustes** (tomates, courgettes, aubergines) chez un maraîcher local ou en pépinière bio est un choix parfaitement malin et économique — nous détaillons exactement comment les inspecter et les choisir au [chapitre 4.3](/cours/plants-legumes-premieres-recoltes) ! Vous réservez vos propres semis en godets aux cultures faciles (laitues, courges, basilic) en attendant d'installer un châssis dehors.
 
 ## L'endurcissage : 7 jours d'entraînement avant le grand saut
 

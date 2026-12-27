@@ -1356,7 +1356,7 @@ impl CourseCatalog {
         search_items.push(serde_json::json!({
             "kind": "atelier",
             "badge": "Répertoire pratique",
-            "title": "Les 75 ateliers interactifs",
+            "title": "Les 77 ateliers interactifs",
             "snippet": "Simulateurs, diagnostics guidés, calculateurs d'arrosage, NPK, pépinière, plan de culture et rotation.",
             "url": "/ateliers",
             "keywords": "ateliers interactifs simulateurs calculateurs exercices pratiques",

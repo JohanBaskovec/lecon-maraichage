@@ -133,9 +133,18 @@ Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 �
 
 {{widget:atelier-cah-ph|Laboratoire du Complexe Argilo-Humique (CAH) & du pH}}
 
-## Les ingénieurs souterrains : vers de terre et mycorhizes
+## Les ingénieurs souterrains : chaîne alimentaire, vers de terre et mycorhizes
 
-Comment la matière organique posée en surface (paille, feuilles mortes, compost) descend-elle nourrir le complexe argilo-humique ? Grâce à deux équipes d'alliés infatigables :
+Comment la matière organique posée en surface (paille, feuilles mortes, compost) se transforme-t-elle en humus puis en minéraux assimilables par les racines ? Grâce à une **véritable chaîne alimentaire souterraine** (le *réseau trophique du sol*) où chaque maillon prépare le travail du suivant :
+
+### De la feuille morte à l'humus : qui fait quoi ?
+
+1. **Les broyeurs de surface (macro- et mésofaune)** : **cloportes, mille-pattes, collemboles et acariens décomposeurs** découpent et mâchent les feuilles mortes et la paille en minuscules confettis, multipliant la surface accessible aux microbes.
+2. **Les chimistes microscopiques (champignons saprophytes et bactéries)** : les **champignons décomposeurs** digèrent les matières dures et boisées (cellulose, lignine) grâce à leurs enzymes et sécrètent des colles naturelles (*glomaline*, polysaccharides) qui soudent les grumeaux du sol ; les **bactéries** digèrent les matières tendres et azotées et transforment l'azote organique en ions assimilables (`NH₄⁺`, `NO₃⁻`) — un processus appelé **minéralisation**.
+3. **Les micro-prédateurs (protozoaires, nématodes bactérivores)** : en broutant bactéries et champignons en excès autour des racines, ils relâchent de l'azote minéral directement au contact des poils absorbants !
+4. **Les brassages profonds (vers de terre)** et **l'extension racinaire (mycorhizes)** bouclent la boucle en liant matière minérale, humus et racines.
+
+{{schema:reseau-trophique-sol}}
 
 ### Les trois groupes écologiques de vers de terre
 
@@ -156,6 +165,13 @@ Leurs filaments d'une finesse extrême (les *hyphes*) se branchent sur les racin
 - En échange, la plante lui livre une partie des **sucres** qu'elle fabrique grâce au soleil.
 
 {{figure:reseau-mycorhizes.webp|Planche 6 — Symbiose mycorhizienne : autour des racines d'un jeune plant, un fin réseau de filaments fongiques blancs explore chaque recoin entre les grains minéraux et les grumeaux d'humus.|Illustration aquarelle rapprochée des racines d'une jeune plante reliées à un réseau de mycélium blanc dans la terre}}
+
+:::attention Hygiène simple du potager familial (légumes crus, animaux & fumier)
+Un sol vivant est sain pour les mains et pour la table, à condition de garder trois réflexes simples d'hygiène alimentaire :
+- **Lavage mécanique des légumes crus poussant au ras du sol** (laitues, radis, fraises, carottes, aromatiques) : le geste qui protège vraiment (notamment contre les oocystes de *Toxoplasma* — vigilance particulière en cas de grossesse — ou les œufs d'échinocoque en zone rurale) est un **frottement soigneux et plusieurs rinçages abondants à l'eau courante** (éventuellement avec une petite brosse à légumes). Attention à une idée reçue tenace : **le vinaigre blanc dilué ne détruit ni les œufs d'échinocoque ni les oocystes de toxoplasmose** — c'est l'action mécanique de l'eau qui les décroche (et seule la cuisson > 60–70 °C les inactive).
+- **Protéger les planches basses des chats et renards** : couvrez les semis fraîchement ratissés de quelques branchages ou d'un filet léger, et clôturez si possible les carrés de fraises/salades dans les zones fréquentées par les renards.
+- **Jamais de fumier frais avant des légumes consommés crus** : respectez un délai minimal de **90 à 120 jours** entre un épandage de fumier non composté et la récolte d'un légume cru (en potager, privilégiez toujours du **compost bien mûr** !).
+:::
 
 ## Pourquoi ne retourne-t-on pas la terre en maraîchage bio ?
 

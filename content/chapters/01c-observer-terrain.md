@@ -39,7 +39,20 @@ Avant même d'ouvrir votre premier sachet de graines, situez votre terrain dans 
 | **Tempéré de plaine** (référence du cours) | Autour de mi-mai (*Saints de Glace*) | Repère classique de pleine terre pour les légumes d'été. |
 | **Continental / Montagne** (Est, > 500 m) | Fin mai à début juin | Saison plus courte : variétés précoces et petits abris froids très rentables. |
 
-**L'effet de l'altitude** : la température moyenne de l'air diminue d'environ **0,6 à 0,65 °C tous les 100 mètres de dénivelé** (ce qui retarde souvent le printemps de 3 à 5 jours par tranche de 100 m !). Notez dès aujourd'hui votre zone climatique dans votre [Carnet](/carnet) — nous bâtirons votre calendrier complet mois par mois au [chapitre 8.1](/cours/calendrier-premiere-saison).
+**L'effet de l'altitude** : la température moyenne de l'air diminue d'environ **0,6 à 0,65 °C tous les 100 mètres de dénivelé** (ce qui retarde souvent le printemps de 3 à 5 jours par tranche de 100 m !). Notez dès aujourd'hui votre zone climatique et votre altitude dans votre carnet — nous bâtirons votre calendrier complet mois par mois au [chapitre 8.1](/cours/calendrier-premiere-saison).
+
+{{schema:zones-climatiques-france}}
+
+## Lire la météo avec des yeux de maraîcher
+
+Une application météo classique parle pour les promeneurs ; au potager, quatre détails physiques font toute la différence entre un semis réussi et une mauvaise surprise :
+
+1. **Température de l'air ≠ température du sol** : au printemps, l'air peut grimper à 20 °C dès avril alors que la terre à 10 cm de profondeur stagne encore à **9–11 °C** (inertie thermique de l'eau contenue dans le sol, soit 2 à 3 semaines de retard). Or c'est la **température de la terre** qui décide si vos haricots ou courges germent ou pourrissent ! Un simple **thermomètre de sol** (8–12 €) ou les repères naturels de votre quartier (*phénologie* : floraison du forsythia ≈ sols réchauffés vers 8–10 °C pour radis/pois/carottes ; floraison du lilas ≈ 12–15 °C pour les premiers haricots) sont plus fiables qu'une date fixe.
+2. **Le piège du « +2 °C annoncé » (gelée radiative au ras du sol)** : les stations météo mesurent la température **sous abri à 1,5 m du sol**. Par **nuit claire sans nuages et sans vent**, la surface de la terre rayonne sa chaleur vers le ciel et se refroidit de **2 à 4 °C de plus** que l'air à hauteur d'homme : un « +2 °C » sur votre téléphone au lever du jour signifie souvent **−1 à −2 °C sur vos jeunes feuilles** (gel blanc) ! À l'inverse, une nuit couverte et venteuse à +2 °C ne gèle presque jamais au sol.
+3. **Mesurer la vraie pluie au pluviomètre** : une « matinée pluvieuse » fine ne dépose parfois que **2 à 4 mm** — à peine de quoi mouiller les feuilles sans atteindre les racines. Un simple **pluviomètre gradué** planté au potager (5 €) donne la vérité immédiate : rappelez-vous que **1 mm de pluie = 1 litre d'eau par m²** ; il faut **10 à 15 mm** pour remplacer un vrai arrosage d'été !
+4. **Le duo vent sec + plein soleil** : un vent desséchant à 25 km/h double l'évaporation de surface et peut sécher un semis de carottes en 3 heures, même à 18 °C.
+
+{{schema:meteo-jardinier-gel-pluie}}
 
 ## L'air froid coule comme de l'eau : éviter les poches de gel
 

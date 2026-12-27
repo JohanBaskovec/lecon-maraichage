@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art {
+  position: absolute;
+  left: 0;
+  top: -8px;
+  width: 1344px;
+  height: 756px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <text x="672" y="42" text-anchor="middle" class="serif" font-size="27" font-weight="600" letter-spacing="0.8" fill="#2A2018">LIRE LA MÉTÉO AVEC DES YEUX DE MARAÎCHER</text>
+    <text x="672" y="66" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Trois mesures physiques simples qui valent mieux qu'une prévision météo générique sur téléphone</text>
+    <line x1="310" y1="79" x2="646" y2="79" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 79 Q 672 71 688 79 Q 672 87 656 79 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="79" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="79" x2="1034" y2="79" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- 3 titres supérieurs -->
+    <g transform="translate(46, 98)">
+      <rect x="0" y="0" width="388" height="58" rx="8" fill="#EEF3FA" stroke="#5A7EA6" stroke-width="1.4"/>
+      <text x="194" y="23" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#1F4A78">1. LE PIÈGE DU « +2 °C ANNONCÉ »</text>
+      <text x="194" y="44" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#2B527A">Gelée radiative par nuit claire sans vent</text>
+    </g>
+
+    <g transform="translate(478, 98)">
+      <rect x="0" y="0" width="388" height="58" rx="8" fill="#FBF3E2" stroke="#B67A22" stroke-width="1.4"/>
+      <text x="194" y="23" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#7A5012">2. TEMPÉRATURE DU SOL (À 10 CM)</text>
+      <text x="194" y="44" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#5C4420">2 à 3 sem. de retard sur l'air au printemps</text>
+    </g>
+
+    <g transform="translate(910, 98)">
+      <rect x="0" y="0" width="388" height="58" rx="8" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.4"/>
+      <text x="194" y="23" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#284A2E">3. LA VRAIE PLUIE AU PLUVIOMÈTRE</text>
+      <text x="194" y="44" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#2F5938">1 mm de pluie = 1 litre d'eau par m²</text>
+    </g>
+
+    <!-- Étiquettes chiffrées précises sur les vignettes -->
+    <!-- Gauche : abri +2°C vs sol -1°C -->
+    <g transform="translate(260, 268)">
+      <rect x="0" y="0" width="144" height="38" rx="6" fill="#FAF7F0" fill-opacity="0.93" stroke="#5A7EA6" stroke-width="1.2"/>
+      <text x="72" y="16" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#1F4A78">+2 °C sous abri</text>
+      <text x="72" y="31" text-anchor="middle" class="sans" font-size="11" fill="#3E6184">(mesure à 1,5 m)</text>
+    </g>
+    <line x1="260" y1="286" x2="236" y2="286" stroke="#1F4A78" stroke-width="1.3"/>
+    <circle cx="236" cy="286" r="2.8" fill="#1F4A78"/>
+
+    <g transform="translate(256, 488)">
+      <rect x="0" y="0" width="166" height="38" rx="6" fill="#F8ECE8" fill-opacity="0.96" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="83" y="16" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#8A2D1D">−1 à −2 °C au sol !</text>
+      <text x="83" y="31" text-anchor="middle" class="sans" font-size="11" fill="#6A332A">Gel blanc sur plants</text>
+    </g>
+    <line x1="256" y1="506" x2="224" y2="506" stroke="#8A2D1D" stroke-width="1.3"/>
+    <circle cx="224" cy="506" r="2.8" fill="#8A2D1D"/>
+
+    <!-- Centre : phénologie & profondeur 10 cm -->
+    <g transform="translate(466, 174)">
+      <rect x="0" y="0" width="146" height="36" rx="6" fill="#FBF3E2" stroke="#B67A22" stroke-width="1.1"/>
+      <text x="73" y="15" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#7A5012">Forsythia en fleurs</text>
+      <text x="73" y="29" text-anchor="middle" class="sans" font-size="11" fill="#5C4420">Sol ≈ 8–10 °C (radis, pois)</text>
+    </g>
+    <g transform="translate(730, 174)">
+      <rect x="0" y="0" width="146" height="36" rx="6" fill="#F5EEF8" stroke="#7E5A94" stroke-width="1.1"/>
+      <text x="73" y="15" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#55326B">Lilas en fleurs</text>
+      <text x="73" y="29" text-anchor="middle" class="sans" font-size="11" fill="#634575">Sol ≈ 12–15 °C (haricots)</text>
+    </g>
+
+    <!-- Droite : équivalence 10 mm = 1 arrosoir -->
+    <g transform="translate(1062, 232)">
+      <rect x="0" y="0" width="194" height="44" rx="6" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.2"/>
+      <text x="97" y="18" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#284A2E">10 mm au pluviomètre</text>
+      <text x="97" y="36" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#2F5938">= 1 arrosoir de 10 L / m²</text>
+    </g>
+
+    <!-- 3 fiches pratiques en bas -->
+    <g transform="translate(46, 588)">
+      <rect x="0" y="0" width="388" height="142" rx="9" fill="#F2F6FB" stroke="#89A4C4" stroke-width="1.2"/>
+      <text x="14" y="24" class="sans" font-size="13" font-weight="700" fill="#1F4A78">Le bon réflexe gelée tardive :</text>
+      <text x="14" y="46" class="sans" font-size="12.5" fill="#243B54">• Ciel étoilé + vent nul + ≤ +3 °C annoncés =</text>
+      <text x="24" y="64" class="sans" font-size="12.5" font-weight="700" fill="#8A2D1D">risque réel de gel au ras du sol !</text>
+      <text x="14" y="88" class="sans" font-size="12.5" fill="#243B54">• Posez un <tspan font-weight="700">voile P17</tspan> dès 18 h sur vos plants</text>
+      <text x="24" y="106" class="sans" font-size="12.5" fill="#243B54">frileux (tomates, courgettes, haricots).</text>
+      <text x="14" y="128" class="sans" font-size="12" font-style="italic" fill="#3E6184">Nuit nuageuse à +2 °C : quasi aucun gel au sol.</text>
+    </g>
+
+    <g transform="translate(478, 588)">
+      <rect x="0" y="0" width="388" height="142" rx="9" fill="#FAF4E8" stroke="#C9A255" stroke-width="1.2"/>
+      <text x="14" y="24" class="sans" font-size="13" font-weight="700" fill="#7A5012">Le bon réflexe semis de printemps :</text>
+      <text x="14" y="46" class="sans" font-size="12.5" fill="#3B2E22">• Un thermomètre de sol à 8 € planté à <tspan font-weight="700">10 cm</tspan></text>
+      <text x="24" y="64" class="sans" font-size="12.5" fill="#3B2E22">évite de faire pourrir ses haricots et courges.</text>
+      <text x="14" y="88" class="sans" font-size="12.5" fill="#3B2E22">• <tspan font-weight="700" fill="#284A2E">≥ 7–10 °C</tspan> : radis, pois, carotte, laitue, épinard.</text>
+      <text x="14" y="108" class="sans" font-size="12.5" fill="#3B2E22">• <tspan font-weight="700" fill="#A63F2B">≥ 15 °C</tspan> : haricot nain, courgette, courge.</text>
+      <text x="14" y="128" class="sans" font-size="12" font-style="italic" fill="#6E5835">Un paillis clair garde la terre fraîche : pailler après réchauffement.</text>
+    </g>
+
+    <g transform="translate(910, 588)">
+      <rect x="0" y="0" width="388" height="142" rx="9" fill="#F0F6EF" stroke="#6E9A74" stroke-width="1.2"/>
+      <text x="14" y="24" class="sans" font-size="13" font-weight="700" fill="#284A2E">Le bon réflexe pluie &amp; vent :</text>
+      <text x="14" y="46" class="sans" font-size="12.5" fill="#253E2A">• <tspan font-weight="700" fill="#A63F2B">2 à 4 mm</tspan> (petite averse) : mouille juste la surface,</text>
+      <text x="24" y="64" class="sans" font-size="12.5" fill="#253E2A">les racines restent au sec !</text>
+      <text x="14" y="88" class="sans" font-size="12.5" fill="#253E2A">• <tspan font-weight="700" fill="#284A2E">10 à 15 mm</tspan> : vrai arrosage en profondeur.</text>
+      <text x="14" y="108" class="sans" font-size="12.5" fill="#253E2A">• <tspan font-weight="700">Vent sec + soleil</tspan> : double l'évaporation des</text>
+      <text x="24" y="126" class="sans" font-size="12.5" fill="#253E2A">semis de surface (surveiller matin et soir).</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

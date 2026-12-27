@@ -24,6 +24,8 @@ Le dos d'un sachet de graines bio est une véritable fiche technique concentrée
 4. **Le temps de levée** : 3 à 5 jours pour les radis (parfait pour les débutants impatients !), 8 à 10 jours pour les haricots, **14 à 21 jours pour les carottes et le persil** (il ne faut surtout pas abandonner l'arrosage trop tôt !).
 5. **La mention « reproductible » (population) vs « hybride F1 »** : un **hybride F1 n'est pas un OGM** ! C'est le fruit d'un croisement dirigé entre deux lignées qui donne une première génération vigoureuse et très homogène — mais si vous récoltez ses graines, la génération suivante perdra ces qualités. En maraîchage bio manuel, privilégiez les **semences paysannes / reproductibles certifiées AB** (*Agriculture Biologique*, garantissant des graines produites sans pesticides de synthèse ni engrais chimiques de synthèse) : elles gardent leurs traits d'une année sur l'autre et s'adaptent peu à peu à votre terroir.
 
+{{schema:decrypter-sachet-graines}}
+
 :::terrain Conserver ses sachets entamés (et tester de vieilles graines)
 Un sachet ouvert se garde **au frais, au sec et à l'obscurité** (dans une boîte hermétique dans un placard de maison — jamais dans un cabanon de jardin surchauffé à 40 °C en été !). La **durée germinative** varie beaucoup selon les espèces : **panais et oignon** ne se gardent guère que **1 à 2 ans**, **carottes et persil** environ **2 à 3 ans**, le **radis** **4 à 5 ans**, alors que **tomates, choux et courges** germent encore très bien après **5 ans ou plus**. En cas de doute sur un vieux sachet, faites un **test de germination** : posez 10 graines sur un essuie-tout humide dans une soucoupe couverte à **20 °C** (15–18 °C pour laitue, épinard et panais ; 24–28 °C pour poivron et aubergine) et comptez combien germent au bout de **5 à 7 jours** pour les espèces rapides (radis, choux, laitue, haricot) et **14 à 21 jours** pour les espèces lentes (carotte, persil, panais, poivron) !
 :::
@@ -82,6 +84,19 @@ Voici un aide-mémoire prêt à l'emploi pour organiser vos premiers semis direc
 *Besoin d'un mémo visuel des 3 façons de semer (en sillon, en poquet, à la volée), du plombage et de l'éclaircissage ? Retrouvez la planche complète sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes).*
 
 {{widget:atelier-profondeur-semis|Calibreur tactile de semis : profondeur, plombage & rangs sur 80 cm}}
+
+## Autopsie d'un semis qui n'a pas levé : j'attends ou je ressème ?
+
+Dix jours après avoir semé, rien n'est sorti : faut-il patienter ou tout recommencer ? Avant de ressemer à l'aveugle, **gratter délicatement 10 cm du sillon au doigt** livre presque toujours le coupable en 30 secondes :
+
+1. **Graine intacte, sèche et dure (ou radicule sèche ratatinée)** : manque d'eau pendant la levée, mauvais plombage ou **semis trop profond** (pour une petite graine). *Réflexe* : arrosez finement et régulièrement (toile de jute sur carottes) — ou ressemez moins profond si vous avez enterré des laitues/carottes à 3 cm !
+2. **Graine gonflée, molle, qui s'écrase en bouillie** : **sol trop froid et/ou noyé d'eau** (classique sur haricots ou courges semés avant 15 °C au sol → asphyxie et pourriture). *Réflexe* : attendez que le sol se réchauffe et ressuie avant de ressemer.
+3. **Graine germée avec petite tige pâle tordue bloquée sous la surface** : **croûte de battance** (sol limoneux/argileux tassé par la pluie ou un jet trop fort). *Réflexe* : ressemez en recouvrant le sillon d'un fin voile de **compost tamisé ou terreau semis** au lieu de terre lourde.
+4. **Graines introuvables (ou cotylédons rasés à la base en une nuit)** : **oiseaux (merles, pigeons), mulots, fourmis ou limaces** ! *Réflexe* : protégez immédiatement le nouveau semis (branchages, filet léger ou piège anti-limaces — voir le kit de survie au [chapitre 4.3](/cours/plants-legumes-premieres-recoltes)).
+
+{{schema:autopsie-semis-rate}}
+
+{{widget:atelier-autopsie-semis|Enquête au sillon : pourquoi ce semis n'a-t-il pas levé ?}}
 
 ## Atelier interactif : décryptez le sachet et semez sans erreur
 
