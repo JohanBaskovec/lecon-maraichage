@@ -18,7 +18,7 @@ explanation = "Une culture productive au m² mais longue à cueillir (ex. harico
 id = "eco-q2"
 kind = "choice"
 image = "microferme-marche-paniers.webp"
-prompt = "Sur une micro-ferme de 2 000 m² cultivés (comme sur l'illustration avec son tunnel froid), quelle part du chiffre d'affaires annuel représentent souvent les 300 à 500 m² de serres froides ?"
+prompt = "Sur une micro-ferme de 2 000 m² cultivés (comme sur l'illustration avec son tunnel froid), quelle part du chiffre d'affaires annuel représentent souvent les 300 à 400 m² de serres froides ?"
 options = [
   "Environ 10 à 15 % du chiffre d'affaires, les tunnels servant surtout à produire les plants.",
   "Environ 40 à 50 % du chiffre d'affaires annuel sur seulement 15 à 20 % de la surface.",

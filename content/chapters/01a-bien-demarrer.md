@@ -38,17 +38,17 @@ Beaucoup de débutants referment un livre de jardinage en se disant *« Zut, on 
 
 L'erreur qui pousse le plus de débutants à abandonner en juillet n'est ni un mauvais sol ni le manque de « main verte » : c'est **une surface trop grande par rapport à son emploi du temps réel**. Le potager n'a pas besoin de journées entières le week-end ; il préfère **de courtes visites régulières** (15 à 30 minutes, 2 à 3 fois par semaine) qui permettent d'arroser juste à temps, de sarcler en 5 minutes au stade « fil blanc » et de récolter au meilleur goût.
 
-| Configuration | Surface cultivée | Temps réel en pic (avril – août) | Temps en automne – hiver | Budget indicatif An 1 *(détail sur [Premiers gestes](/premiers-gestes))* |
+| Configuration | Surface (cultivée / totale avec allées) | Temps réel en pic (avril – août) | Temps en automne – hiver | Budget indicatif An 1 *(détail sur [Premiers gestes](/premiers-gestes))* |
 | :--- | :--- | :--- | :--- | :--- |
-| **Test « budget quasi zéro » (récup' & troc)** | 1 à 2 planches (3–6 m²) ou 2–3 bacs récup' | **45 min à 1 h / sem.** | **15 min / sem.** | **0 à 40 €** *(outils empruntés/brocante, grainothèque, cartons & compost communal gratuits)* |
+| **Test « budget quasi zéro » (récup' & troc)** | 1 à 2 planches (**3,2–6,4 m²** cultivés, ~7–13 m² avec allées) ou 2–3 bacs récup' | **45 min à 1 h / sem.** | **15 min / sem.** | **0 à 40 €** *(outils empruntés/brocante, grainothèque, cartons & compost communal gratuits)* |
 | **Balcon & terrasse** | 3 à 6 grands bacs (≥ 30 cm prof.) | **45 min à 1 h / sem.** *(surtout 5–10 min/j d'arrosage par temps chaud)* | **15 min / sem.** | **110 à 165 €** |
-| **Premier jardin (idéal débutant)** | **15 à 30 m²** *(2 à 4 planches de 80 cm × 4 m + allées)* | **1 h 30 à 2 h 30 / sem.** *(ex. 3 séances de 30–45 min)* | **30 min / sem.** | **150 à 260 €** *(divisé par 2 en brocante)* |
-| **Potager familial autonome** | **60 à 120 m²** *(8 à 12 planches permanentes)* | **4 à 6 h / sem.** *(+ récoltes et conserves en août-sept.)* | **1 à 2 h / sem.** | **350 à 560 €** |
+| **Premier jardin (idéal débutant)** | **6,4 à 12,8 m² cultivés** *(2 à 4 planches de 80 cm × 4 m, soit **15 à 30 m²** allées comprises)* | **1 h 30 à 2 h 30 / sem.** *(ex. 3 séances de 30–45 min)* | **30 min / sem.** | **150 à 260 €** *(divisé par 2 en brocante)* |
+| **Potager familial autonome** | **25 à 50 m² cultivés** *(8 à 12 planches permanentes, soit **60 à 120 m²** allées comprises)* | **4 à 6 h / sem.** *(+ récoltes et conserves en août-sept.)* | **1 à 2 h / sem.** | **350 à 560 €** |
 
 {{schema:surface-temps-libre}}
 
 :::attention Gardez toujours 20 % de marge !
-Si vous disposez d'environ **2 heures par semaine**, ne tracez pas 80 m² dès la première année : démarrez avec **2 à 4 planches permanentes** (15–30 m²). Une fois vos gestes rodés, vos planches paillées et votre faux-semis maîtrisé, il est enfantin d'ajouter deux nouvelles planches l'année suivante ! Et si vous voulez d'abord tester sans investir, la voie **< 40 €** (fourche-bêche de brocante, arrosoir d'occasion, grainothèque municipale et feuilles/cartons gratuits) suffit largement pour vivre une vraie première saison.
+Si vous disposez d'environ **2 heures par semaine**, ne tracez pas 80 m² dès la première année : démarrez avec **2 à 4 planches permanentes** (6,4–12,8 m² cultivés, 15–30 m² allées comprises). Une fois vos gestes rodés, vos planches paillées et votre faux-semis maîtrisé, il est enfantin d'ajouter deux nouvelles planches l'année suivante ! Et si vous voulez d'abord tester sans investir, la voie **< 40 €** (fourche-bêche de brocante, arrosoir d'occasion, grainothèque municipale et feuilles/cartons gratuits) suffit largement pour vivre une vraie première saison.
 :::
 
 ## Les 6 faux-amis qui piègent tous les débutants la 1ʳᵉ semaine

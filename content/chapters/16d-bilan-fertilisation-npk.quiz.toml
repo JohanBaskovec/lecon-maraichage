@@ -21,12 +21,12 @@ image = "amendements-organiques-equilibre.webp"
 prompt = "Votre analyse de sol indique un excès de phosphore (P₂O₅ très élevé), mais vos poireaux et choux manquent d'azote disponible. Quel complément organique AB (visible sur la planche) est le plus adapté ?"
 options = [
   "Un épandage généreux de fumier de volaille composté, très concentré en azote rapidement assimilable.",
-  "Un engrais vert légumineux avec corne broyée ou farine de plumes, riches en azote sans phosphore.",
+  "Un engrais vert légumineux avec corne broyée ou farine de plumes, riches en azote quasi sans phosphore.",
   "De la cendre de bois tamisée associée à du compost vert mûr pour stimuler la minéralisation printanière.",
   "Du phosphate naturel moulu complété par du calcaire broyé afin de débloquer l'azote humique du sol."
 ]
 correct_index = 1
-explanation = "Corne broyée (~13-0-0) et farine de plumes (~12-0-0) libèrent de l'azote organique progressif sans rajouter une seule unité de phosphore au sol déjà saturé."
+explanation = "Corne broyée (~13-0-0) et farine de plumes (~12-0-0) libèrent de l'azote organique progressif avec une teneur négligeable en phosphore (< 1 % P₂O₅), évitant d'aggraver la saturation du sol."
 
 [[questions]]
 id = "npk-q3"

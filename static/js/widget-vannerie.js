@@ -145,7 +145,7 @@ if (host) {
       const piquets = Math.ceil(s.size / 0.4) + 1;
       const brinsTresses = Math.round(s.size * 9);
       totalBrins = piquets + brinsTresses;
-      detailBrins = `${piquets} piquets imputrescibles (châtaignier/acacia tous les 40 cm) • ~${brinsTresses} tiges souples (hauteur 30 cm)`;
+      detailBrins = `${piquets} piquets durables (robinier faux-acacia imputrescible ou cœur de châtaignier tous les 40 cm) • ~${brinsTresses} tiges souples (hauteur 30 cm)`;
     }
 
     const alerts = [];
@@ -177,7 +177,7 @@ if (host) {
       }
     }
     if (s.project === "plessis") {
-      alerts.push("Durabilité au potager : utilisez des piquets de châtaignier ou robinier faux-acacia (classe 4 naturelle) ; les tiges tressées tiendront 4 à 7 ans avant de retourner au compost.");
+      alerts.push("Durabilité au potager : utilisez des piquets de robinier faux-acacia (classe 4 naturelle, imputrescible) ou de cœur de châtaignier (classe 3, très durable) ; les tiges tressées tiendront 4 à 7 ans avant de retourner au compost.");
     }
     alerts.push(mat.note);
 

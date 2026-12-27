@@ -55,19 +55,33 @@ svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
     </g>
 
     <!-- Impression typographique sur le VERSO du sachet kraft (x ~ 726..1046, y ~ 138..606) -->
-    <!-- Calendrier semis/récolte -->
+    <!-- Calendrier semis/récolte (12 colonnes mensuelles alignées : x=64..280, 18 px/mois) -->
     <g transform="translate(744, 240)">
-      <text x="0" y="14" class="sans" font-size="11.5" font-weight="700" fill="#3B2418">CALENDRIER (J F M A M J J A S O N D)</text>
+      <text x="0" y="14" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">MOIS</text>
+      <text x="73" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">J</text>
+      <text x="91" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">F</text>
+      <text x="109" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">M</text>
+      <text x="127" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">A</text>
+      <text x="145" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">M</text>
+      <text x="163" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">J</text>
+      <text x="181" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">J</text>
+      <text x="199" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">A</text>
+      <text x="217" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">S</text>
+      <text x="235" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">O</text>
+      <text x="253" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">N</text>
+      <text x="271" y="14" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">D</text>
+
       <rect x="0" y="22" width="284" height="22" rx="3" fill="#FAF4E6" fill-opacity="0.75" stroke="#8C6D4E" stroke-width="0.9"/>
       <text x="8" y="37" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">Semis</text>
-      <!-- Mars à Sept (mois 3..9) -->
-      <rect x="102" y="26" width="124" height="14" rx="2" fill="#3D6B44" fill-opacity="0.85"/>
-      <text x="164" y="37" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#FAF7F0">Mars → Sept.</text>
+      <!-- Mars à Sept (mois 3..9 : x = 64 + 2*18 = 100, width = 7*18 = 126) -->
+      <rect x="100" y="26" width="126" height="14" rx="2" fill="#3D6B44" fill-opacity="0.88"/>
+      <text x="163" y="36.5" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#FAF7F0">Mars → Sept.</text>
 
       <rect x="0" y="48" width="284" height="22" rx="3" fill="#FAF4E6" fill-opacity="0.75" stroke="#8C6D4E" stroke-width="0.9"/>
       <text x="8" y="63" class="sans" font-size="10.5" font-weight="700" fill="#3B2418">Récolte</text>
-      <rect x="120" y="52" width="128" height="14" rx="2" fill="#A63F2B" fill-opacity="0.85"/>
-      <text x="184" y="63" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#FAF7F0">Avril → Oct.</text>
+      <!-- Avril à Oct (mois 4..10 : x = 64 + 3*18 = 118, width = 7*18 = 126) -->
+      <rect x="118" y="52" width="126" height="14" rx="2" fill="#A63F2B" fill-opacity="0.88"/>
+      <text x="181" y="62.5" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#FAF7F0">Avril → Oct.</text>
     </g>
 
     <!-- Tableau repères techniques sur le verso -->

@@ -77,7 +77,7 @@ Le sel est le premier conservateur avant tout fumage : par osmose, il extrait l'
 :::
 
 :::retenir L'essentiel des fermentations céréalières et acétiques
-- **Levain naturel** : pH 4,0–4,3 → active la **phytase** (minéraux libérés) et inhibe les amylases du **seigle**.
+- **Levain naturel** : l'acidification progressive vers pH 4,0–4,3 traverse la zone optimale de la **phytase** (pH 4,5–5,5 → minéraux libérés) et inhibe les amylases du **seigle**.
 - **Règle boulangère** : 100 % farine, 68–75 % eau, 15–20 % levain actif, 1,8–2 % sel, cuisson vapeur en cocotte fonte (230–250 °C).
 - **Vinaigre** : fermentation alcoolique **anaérobie** puis fermentation acétique **strictement aérobie** (`C₂H₅OH + O₂ → CH₃COOH + H₂O`), linge respirant obligatoire.
 - **Fumage** : bois feuillus secs non traités uniquement, fumée fine bleutée, **< 25 °C** à froid sur produit salé/séché.

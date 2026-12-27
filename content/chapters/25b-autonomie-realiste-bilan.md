@@ -22,7 +22,7 @@ Tous les savoir-faire du cours ne se valent pas sur le plan du **ratio bénéfic
 | --- | --- | --- | --- | --- |
 | **Potager sur sol vivant** (4 planches permanentes paillées) | 2 à 4 h/sem. · 30–150 m² | Très simple | **Très élevé** (goût, santé, fraîcheur) | **Priorité absolue (fort levier)** |
 | **Eau de pluie & filtration gravitaire** ([Ch. 20.2](/cours/eau-hors-reseau-plastiques), [Ch. 22.3](/cours/eau-potable-filtration-puits-sanitaire)) | Installation 1 week-end | Disconnexion réseau potable obligatoire | **Très élevé** (sécurité sécheresse) | **Priorité absolue (fort levier)** |
-| **Marmite norvégienne** | 2 h de couture / assemblage | Risque nul (maintenir > 63 °C) | **Élevé** (−50 à −70 % d'énergie de cuisson) | **Fort levier & zéro contrainte** |
+| **Marmite norvégienne** | 2 h de couture / assemblage | Risque faible (maintenir impérativement > 63 °C) | **Élevé** (−50 à −70 % d'énergie de cuisson) | **Fort levier & zéro contrainte** |
 | **Pain au levain maison** | ~25 min actives / fournée | Très simple | **Très élevé** (coût ÷ 3, conservation 5–7 j) | **Fort levier & grand plaisir** |
 | **Lactofermentation & conserves sûres** ([Ch. 20.3](/cours/transformation-conservation-complete)) | Par lots en saison | **Strict** (seuil **pH 4,6** anti-botulisme) | **Très élevé** (garde-manger 4 saisons) | **Fort levier** *(autoclave mutualisé !)* |
 | **Yaourts, beurre & fromages frais** *(sur lait fermier local)* | 30–60 min / sem. | Hygiène propre + froid < 4 °C | **Élevé** sans astreinte d'élevage | **Excellent levier sans traite 365 j/an** |

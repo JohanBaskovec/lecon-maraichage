@@ -12,7 +12,7 @@ if (host) {
 
   const WOOD_SPECIES = {
     frene: { label: "Frêne (Fraxinus excelsior)", strength: "Haute élasticité, absorbe les chocs", outdoor: false },
-    acacia_chataignier: { label: "Robinier faux-acacia / Châtaignier", strength: "Classe 4 naturelle (riche en tanins, imputrescible)", outdoor: true },
+    acacia_chataignier: { label: "Robinier faux-acacia / Châtaignier", strength: "Robinier : classe 4 naturelle (flavonoïdes, imputrescible) ; châtaignier : classe 3 (tanins, piquets de cœur très durables)", outdoor: true },
     hetre_charme: { label: "Hêtre / Charme", strength: "Très dense, grain serré résistant à l'écrasement", outdoor: false },
     bouleau_tilleul: { label: "Bouleau / Tilleul", strength: "Tendre, léger, homogène et sans échardes", outdoor: false },
   };

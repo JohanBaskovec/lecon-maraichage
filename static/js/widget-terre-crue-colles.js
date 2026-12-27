@@ -79,12 +79,12 @@ if (host) {
     let shrinkRisk = "Faible (retrait maîtrisé)";
 
     if (s.earthUse === "oya") {
-      if (s.clayPct < 60) {
+      if (s.clayPct < u.idealClayMin) {
         verdict = "warn";
         shrinkRisk = "Pâte trop maigre (difficile au colombin)";
         correction = "Purifiez par lévigation (décantation à l'eau) pour concentrer l'argile fine";
-        alerts.push("Pour la poterie au colombin, une terre brute < 60 % d'argile manque de plasticité : pratiquez la lévigation puis réincorporez 15–25 % de dégraissant fin (chamotte ou sable fin).");
-      } else if (s.clayPct > 85) {
+        alerts.push(`Pour la poterie au colombin, une terre brute < ${u.idealClayMin} % d'argile manque de plasticité : pratiquez la lévigation puis réincorporez 15–25 % de dégraissant fin (chamotte ou sable fin).`);
+      } else if (s.clayPct > u.idealClayMax) {
         verdict = "warn";
         shrinkRisk = "Élevé (risque fissures / casse à la cuisson)";
         const addDeg = Math.round(((s.clayPct - 78) / 78) * 100);

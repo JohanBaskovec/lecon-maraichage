@@ -205,7 +205,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-chronique-annee.webp",
         title: "Chronique d'une première saison réelle sur 4 planches permanentes de mars à février",
         caption: "Schéma 11.1 — Quatre planches de 4 m suffisent pour enchaîner cultures primeurs, légumes d'été, vacances sereines et récoltes d'hiver sans laisser la terre nue.",
-        alt: "Frise chronologique aquarelle sur 4 saisons (printemps, été, automne, hiver) répartissant les cultures de 4 planches permanentes : fruits (radis puis tomates-basilic puis feuilles mortes), graines (pois ramés puis haricots avec oyas puis moutarde), racines (faux-semis carottes et poireaux sous filet 0,8 mm récoltés l'hiver) et feuilles (laitues, ombrage d'été, mâche et épinards sous P17).",
+        alt: "Frise chronologique aquarelle sur 4 saisons (printemps, été, automne, hiver) répartissant les cultures de 4 planches permanentes : fruits (compost 2–3 cm à la création puis tomates-basilic puis feuilles mortes), graines (pois puis haricots avec oyas puis engrais vert phacélie), racines (faux-semis carottes et poireaux sous filet 0,8 mm récoltés l'hiver) et feuilles & Brassicacées (radis primeurs, laitues et épinards, ombrage d'été, mâche et épinards sous P17).",
     },
     DiagramPlate {
         id: "analyse-sol-labo",
@@ -330,8 +330,8 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "bilan-fertilite",
         file: "schema-bilan-fertilite.webp",
         title: "Piloter un bilan de fertilisation organique équilibré (N · P · K)",
-        caption: "Schéma 16.4 — Soustraire les fournitures gratuites du sol et des engrais verts aux exportations des cultures, puis ajuster sans surcharger le phosphore.",
-        alt: "Planche agronomique aquarelle en 3 volets : 1. Exportations des cultures (exigeants 150–210 kg N/ha, moyens 80–120, légumineuses autonomes), 2. Fournitures gratuites du sol (minéralisation de l'humus 70–90 kg N/ha à 4 % MO, engrais verts +40–80), 3. Compléments ciblés (compost sobre 0,4–0,7 cm/an en entretien — max 1 cm en année 1 gourmande —, corne/plume N sans P, consoude K, Patentkali K + Mg).",
+        caption: "Schéma 16.4 — Soustraire les fournitures gratuites du sol et des engrais verts aux prélèvements des cultures, puis ajuster sans surcharger le phosphore.",
+        alt: "Planche agronomique aquarelle en 3 volets : 1. Prélèvements totaux des cultures (exigeants 150–210 kg N/ha, moyens 80–120, légumineuses autonomes), 2. Fournitures gratuites du sol (minéralisation de l'humus 70–90 kg N/ha à 4 % MO, engrais verts +40–80), 3. Compléments ciblés (compost sobre 0,4–0,7 cm/an en entretien — max 1 cm en année 1 gourmande —, corne/plume N quasi sans P, consoude K, Patentkali K + Mg).",
     },
     DiagramPlate {
         id: "economie-microferme",
@@ -681,7 +681,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-six-gestes-repiquage-tuteur.webp",
         title: "Les 6 gestes du repiquage réussi en pleine terre et la pose du tuteur avant plantation",
         caption: "Schéma 5.7 — Baigner la motte, démouler sans tirer la tige, poser le tuteur avant de planter la tomate, borner en cuvette et arroser copieusement le soir garantissent une reprise sans choc.",
-        alt: "Planche séquentielle en 6 étapes illustrées pour réussir le repiquage en fin d'après-midi ou par temps couvert : 1. Baigner les godets 2–3 min jusqu'à fin des bulles ; 2. Démouler pot renversé entre deux doigts sans tirer la tige ; 3. Creuser au transplantoir sans lisser les parois et griffer doucement un chignon (jamais sur courges/courgettes) ; 4. Enfoncer le tuteur à 5–8 cm du trou AVANT de planter la tomate profondément pour ne jamais percer ses racines ; 5. Borner fermement du bout des doigts et former une cuvette (collet hors sol pour la laitue) ; 6. Verser 1 à 2 L d'eau d'arrosage de reprise dans la cuvette. Bandeau bas : alerte gelée tardive d'avril–mai (voile P17 ou cloche le soir sous +3 °C, à retirer dès le matin).",
+        alt: "Planche séquentielle en 6 étapes illustrées pour réussir le repiquage en fin d'après-midi ou par temps couvert : 1. Baigner les godets 2–3 min jusqu'à fin des bulles ; 2. Démouler pot renversé entre deux doigts sans tirer la tige ; 3. Creuser au transplantoir sans lisser les parois et griffer doucement un chignon (jamais sur courges/courgettes) ; 4. Enfoncer le tuteur à 5–8 cm du trou AVANT de planter la tomate profondément pour ne jamais percer ses racines ; 5. Borner fermement du bout des doigts et former une cuvette (collet hors sol pour la laitue) ; 6. Verser 1 à 2 L d'eau d'arrosage de reprise dans la cuvette. Bandeau bas : alerte gelée tardive d'avril–mai (voile P17 ou cloche le soir sous +3 °C, cloche étanche à retirer dès le matin).",
     },
     DiagramPlate {
         id: "choisir-plant-bio-marche",
@@ -743,8 +743,8 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "levain-vinaigre-fermentations",
         file: "schema-levain-vinaigre-fermentations.webp",
         title: "Fermentations paysannes : levain naturel, vinaigre & fumage",
-        caption: "Schéma 23.2 — Piloter la symbiose du levain (phytase à pH 4,0–4,3), la meunerie des céréales, l'oxydation acétique aérobie du vinaigre et la sécurité du fumage à froid ou à chaud.",
-        alt: "Planche didactique aquarelle sur les fermentations et céréales : levain naturel (levures sauvages + bactéries lactiques ~1:100, pH 4,0–4,3 activant la phytase, hydratation 68–75 %, sel 1,8–2 %), meunerie (blé, petit épeautre, seigle nécessitant un levain acide), vinaigre en deux temps (fermentation alcoolique anaérobie puis Acetobacter aérobie sous linge respirant), et salaison/fumage (froid < 25 °C vs chaud 65–85 °C, feuillus secs non traités uniquement).",
+        caption: "Schéma 23.2 — Piloter la symbiose du levain (activation de la phytase vers pH 4,5–5,5), la meunerie des céréales, l'oxydation acétique aérobie du vinaigre et la sécurité du fumage à froid ou à chaud.",
+        alt: "Planche didactique aquarelle sur les fermentations et céréales : levain naturel (levures sauvages + bactéries lactiques ~1:100, acidification traversant la zone optimale de la phytase pH 4,5–5,5 jusqu'à pH 4,0–4,3, hydratation 68–75 %, sel 1,8–2 %), meunerie (blé, petit épeautre, seigle nécessitant un levain acide), vinaigre en deux temps (fermentation alcoolique anaérobie puis Acetobacter aérobie sous linge respirant), et salaison/fumage (froid < 25 °C vs chaud 65–85 °C, feuillus secs non traités uniquement).",
     },
     DiagramPlate {
         id: "saponification-cendre-baume",

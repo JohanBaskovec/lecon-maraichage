@@ -10,10 +10,10 @@ Pour suivre exactement la rotation sur 4 ans du [chapitre 4.1](/cours/grandes-fa
 
 {{schema:chronique-annee}}
 
-- **Planche 1 (Gourmands / Fruits)** : **2 à 3 cm de compost mûr** à la création *(puis 1,5 à 2 cm en entretien annuel)* → radis express en mars-avril, puis **5 tomates + basilic** (et 1 courgette en bout de planche) après mi-mai.
-- **Planche 2 (Légumineuses / Graines)** : zéro compost → **petits pois nains hâtifs** dès mars (récoltés fin mai–début juin), puis **haricots verts nains** en relais de mi-juin à fin août, puis engrais vert (phacélie — ou moutarde uniquement s'il n'y a aucune Brassicacée, ni choux ni radis/navets, au printemps suivant) en septembre.
-- **Planche 3 (Racines & Bulbes)** : zéro fumier frais → faux-semis fin mars, puis **carottes + radis marqueurs** en avril, et **poireaux** repiqués en juin sur la seconde moitié, le tout sous **filet anti-insectes 0,8 mm** (décollé du feuillage des poireaux).
-- **Planche 4 (Feuilles)** : **1 cm de compost mûr** → **laitues & épinards** de mars à juin, **laitues d'été sous voile d'ombrage** en juillet-août, puis **mâche & épinards d'hiver** semés en septembre sous voile P17 dès novembre.
+- **Planche 1 (Gourmands / Fruits)** : **2 à 3 cm de compost mûr** à la création *(puis 1,5 à 2 cm en entretien annuel)* → maintenue paillée jusqu'au réchauffement du sol, puis **5 tomates + basilic** (et 1 courgette en bout de planche) après mi-mai.
+- **Planche 2 (Légumineuses / Graines)** : zéro compost → **petits pois nains hâtifs** dès mars (récoltés fin mai–début juin), puis **haricots verts nains** en relais de mi-juin à fin août, puis engrais vert (**phacélie** — ou moutarde uniquement s'il n'y a aucune Brassicacée, ni choux ni radis/navets, au printemps suivant) en septembre.
+- **Planche 3 (Racines & Bulbes)** : zéro fumier frais → faux-semis fin mars, puis **carottes** en avril (rang repéré au cordeau sous toile de jute humide, sans radis marqueurs afin de réserver les Brassicacées à la planche 4), et **poireaux** repiqués en juin sur la seconde moitié, le tout sous **filet anti-insectes 0,8 mm** (décollé du feuillage des poireaux).
+- **Planche 4 (Feuilles & Brassicacées)** : **1 cm de compost mûr** → **radis express, laitues & épinards** de mars à juin, **laitues d'été sous voile d'ombrage** en juillet-août, puis **mâche & épinards d'hiver** semés en septembre sous voile P17 dès novembre.
 
 ## 2. Printemps (mars–mai) : l'impatience et les trois ratés classiques
 

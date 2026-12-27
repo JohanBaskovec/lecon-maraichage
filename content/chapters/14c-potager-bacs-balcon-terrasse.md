@@ -21,12 +21,12 @@ La profondeur du bac fixe mathématiquement ce qui va prospérer ou végéter :
 ### Les 3 paliers de profondeur réelle
 1. **15 à 20 cm (jardinières & bacs bas)** : parfait pour **radis, mesclun, roquette, mâche, ciboulette, persil, coriandre, thym, fraisiers remontants**.
 2. **25 à 30 cm (bacs moyens, 30–60 L)** : idéal pour **laitues pommées, épinards, haricots nains, betteraves rondes, carottes courtes (*Marché de Paris*, *Parmex*, *Rondo*, *Guérande*), oignons nouveaux, basilic, blettes**.
-3. **40 à 50 cm minimum (grands bacs, 60–120 L)** : indispensable pour **tomates cerises ou déterminées (*Dwarf*, *Roma*, *Sweet Million*), poivrons, piments, aubergines compactes, courgettes non coureuses, concombres palissés et petits fruitiers (framboisier nain, groseillier)**.
+3. **40 à 50 cm minimum (grands bacs, 60–120 L)** : indispensable pour **tomates cerises, déterminées ou naines compactes (*Dwarf*, *Roma*, *Sweet Million*), poivrons, piments, aubergines compactes, courgettes non coureuses, concombres palissés et petits fruitiers (framboisier nain, groseillier)**.
 
 ### Les 4 clés d'un montage inratable
 1. **Surélévation par cales (2–3 cm)** : laisse circuler l'air sous le bac, évite la pourriture du bois et permet à l'eau en excès de s'évacuer librement.
 2. **Trous de drainage généreux (Ø 15 mm tous les 20 cm)** : **zéro drainage = asphyxie racinaire garantie** dès le premier orage ! Ne bouchez jamais un bac avec une soucoupe pleine d'eau stagnante.
-3. **Simple grille fine ou carré de géotextile sur les trous (et NON un lit de billes d'argile !)** : contrairement à une idée reçue tenace, placer 4 cm de billes d'argile ou de graviers au fond d'un bac **n'améliore pas le drainage — c'est l'inverse** ! La discontinuité texturale entre un substrat fin et une couche grossière crée une **nappe perchée** (*perched water table*) : l'eau ne descend dans les billes que lorsque la base du terreau est totalement saturée, ce qui **remonte la zone saturée plus près des racines** et réduit la profondeur utile du bac. Couvrez simplement les trous d'une grille fine ou d'un morceau de géotextile perméable pour retenir le substrat, et assurez le drainage grâce à un **substrat homogène et poreux sur toute la hauteur** (incluant 20 % de perlite ou vermiculite bien mélangée).
+3. **Simple grille fine ou carré de géotextile sur les trous (et NON un lit de billes d'argile !)** : contrairement à une idée reçue tenace, placer 4 cm de billes d'argile ou de graviers au fond d'un bac **n'améliore pas le drainage — c'est l'inverse** ! La discontinuité texturale entre un substrat fin et une couche grossière crée une **nappe perchée** (*perched water table*) : l'eau ne descend dans les billes que lorsque la base du terreau est totalement saturée, ce qui **remonte la zone saturée plus près des racines** et réduit la profondeur utile du bac. Couvrez simplement les trous d'une grille fine ou d'un morceau de géotextile perméable pour retenir le substrat, et assurez le drainage grâce à un **substrat homogène et poreux sur toute la hauteur** (incluant 20 % de perlite — ou de pouzzolane fine en rez-de-jardin — bien mélangée).
 4. **Paillage fin de surface (3 cm)** : paillettes de chanvre, lin, cosses de sarrasin ou feuilles broyées — indispensable pour diviser l'évaporation estivale par deux et empêcher la croûte de battance.
 
 ## 3. La recette du substrat vivant allégé & la nutrition en bac
@@ -56,7 +56,7 @@ En plein été, un pot de tomates en plein soleil réclame parfois un arrosage *
 
 ## 5. Adapter ses cultures à l'ensoleillement réel du balcon
 
-- **Plein Sud / Sud-Ouest (> 6 h de soleil direct)** : tomates cerises (*Sweet Million*, *Dwarf Arctic Rose*), poivrons/piments, aubergine mini, courgette non coureuse, haricots nains ou à rames sur treillis, basilic, thym, romarin. *Attention : prévoir un voile d'ombrage léger lors des canicules > 35 °C.*
+- **Plein Sud / Sud-Ouest (> 6 h de soleil direct)** : tomates cerises ou naines compactes (*Sweet Million*, *Dwarf Arctic Rose*), poivrons/piments, aubergine mini, courgette non coureuse, haricots nains ou à rames sur treillis, basilic, thym, romarin. *Attention : prévoir un voile d'ombrage léger lors des canicules > 35 °C.*
 - **Est ou Ouest (3 à 5 h de soleil/jour)** : radis 18 jours, laitues à couper & mesclun, épinards, betteraves rondes, carottes courtes, petits pois nains, fraisiers remontants, persil, ciboulette, haricots nains.
 - **Nord / cour ombragée (< 3 h de soleil direct)** : oubliez les tomates, mais récoltez abondamment **menthe (seule en pot !), ciboulette, persil, coriandre, cerfeuil, oseille, mâche, claytone de Cuba, roquette et jeune mesclun** !
 
