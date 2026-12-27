@@ -1,0 +1,189 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section crops-page wild-plants-page" id="wild-plants-root">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">Cueillette prudente &amp; ethnobotanique • Alimentation, soin &amp; artisanat</p>
+      <h1>Répertoire des {{ wild_plants.len() }} plantes sauvages comestibles &amp; utiles</h1>
+      <p class="section-desc">
+        Feuilles et légumes sauvages, baies et glands, plantes de soin domestique, vannerie, cordage, feu, lessive et teintures végétales : critères d'identification botanique précis, calendrier de récolte, sosies toxiques à connaître et précautions sanitaires.
+      </p>
+    </header>
+
+    <div class="wild-safety-banner" role="note" aria-label="Règles vitales de sécurité en cueillette sauvage">
+      <strong>Règle absolue du cueilleur prudent :</strong> ne consommez <em>jamais</em> une plante sans l'avoir identifiée à 100 % sur au moins <strong>3 critères botaniques indépendants</strong> (feuille, tige/pétiole, fleur/odeur). Le moindre doute = on laisse sur place. En zone d'<strong>échinococcose alvéolaire</strong> (Est/Nord-Est, baies/plantes &lt; 50 cm) ou sur plantes de zones humides (douve du foie), une <strong>cuisson &gt; 65 °C</strong> est indispensable.
+    </div>
+
+    <section class="companion-matrix-card" id="wild-guide-card" aria-labelledby="wild-guide-title">
+      <div class="companion-matrix-head">
+        <div>
+          <p class="climate-kicker">Assistant de terrain • Cueillir au bon mois et sans risque</p>
+          <h2 id="wild-guide-title">Quelle plante sauvage chercher ce mois-ci ?</h2>
+          <p class="companion-matrix-sub">
+            Choisissez le mois, votre usage (cuisine, baume, vannerie, feu/lessive) et votre niveau de prudence pour obtenir immédiatement une liste ciblée.
+          </p>
+        </div>
+        <div class="choice-pills companion-presets" role="group" aria-label="Exemples rapides de recherche">
+          <button type="button" class="pill-btn" data-wild-preset="now,cuisine,debutant">Ce mois-ci · Débutant cuisine</button>
+          <button type="button" class="pill-btn" data-wild-preset="4,cuisine,all">Printemps (avril)</button>
+          <button type="button" class="pill-btn" data-wild-preset="10,cuisine,all">Automne : baies &amp; glands</button>
+          <button type="button" class="pill-btn" data-wild-preset="all,soin,all">Tisanes &amp; baumes</button>
+          <button type="button" class="pill-btn" data-wild-preset="all,vannerie,all">Vannerie &amp; cordage</button>
+          <button type="button" class="pill-btn" data-wild-preset="all,feu-lessive,all">Feu, lessive &amp; teinture</button>
+        </div>
+      </div>
+
+      <div class="companion-selects wild-guide-selects">
+        <label class="lab-field">
+          <span>Mois de récolte</span>
+          <select id="wild-guide-month" class="season-select">
+            <option value="all">Toute l'année</option>
+            <option value="1">Janvier</option>
+            <option value="2">Février</option>
+            <option value="3">Mars</option>
+            <option value="4">Avril</option>
+            <option value="5">Mai</option>
+            <option value="6">Juin</option>
+            <option value="7">Juillet</option>
+            <option value="8">Août</option>
+            <option value="9">Septembre</option>
+            <option value="10">Octobre</option>
+            <option value="11">Novembre</option>
+            <option value="12">Décembre</option>
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Usage recherché</span>
+          <select id="wild-guide-goal" class="season-select">
+            <option value="all" selected>Tous les usages</option>
+            <option value="cuisine">Alimentation (feuilles, fleurs, fruits, glands)</option>
+            <option value="soin">Soin domestique, tisanes &amp; baumes</option>
+            <option value="vannerie">Vannerie, plessis &amp; cordage</option>
+            <option value="feu-lessive">Feu, lessive, polissage &amp; teinture</option>
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Niveau de prudence</span>
+          <select id="wild-guide-safety" class="season-select">
+            <option value="debutant" selected>Débutant sûr (espèces faciles)</option>
+            <option value="all">Toutes espèces (y compris vigilance sosies)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="companion-output" id="wild-guide-output" aria-live="polite"></div>
+    </section>
+
+    <div class="crops-toolbar">
+      <label class="glossary-search-wrap">
+        <span class="sr-only">Rechercher une plante sauvage, un usage ou un sosie toxique</span>
+        <input type="search" id="wild-search" class="glossary-search" placeholder="Chercher une plante, un usage ou un sosie toxique (ex. ortie, ail des ours, muguet, vannerie, lessive, gland, feu…)" autocomplete="off">
+      </label>
+
+      <div class="crops-filter-row">
+        <div class="choice-pills" role="group" aria-label="Filtrer par catégorie">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-wild-cat="all">Toutes catégories</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-cat="comestible-feuilles">Feuilles &amp; légumes</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-cat="fleurs-fruits-graines">Fleurs, baies &amp; noix</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-cat="medicinal-soin">Soin, tisanes &amp; baumes</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-cat="utilitaire-artisanat">Vannerie, feu &amp; artisanat</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par statut de consommation">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-wild-edibility="all">Tous statuts</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="comestible">Comestible direct</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="cuisson-obligatoire">Cuisson / lessivage requis</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="externe-utilitaire">Usage externe / artisanal</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par niveau d'identification">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-wild-diff="all">Tous niveaux</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-diff="facile">Facile (débutant)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-diff="intermediaire">Intermédiaire</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-diff="vigilance">⚠ Vigilance sosies</button>
+        </div>
+      </div>
+
+      <p class="glossary-count" id="wild-count" aria-live="polite">{{ wild_plants.len() }} fiches affichées</p>
+    </div>
+
+    <div class="crops-grid" id="wild-grid">
+      {% for p in wild_plants %}
+      <article
+        class="crop-card wild-card"
+        id="sauvage-{{ p.slug }}"
+        data-wild-slug="{{ p.slug }}"
+        data-category="{{ p.category }}"
+        data-edibility="{{ p.edibility }}"
+        data-difficulty="{{ p.difficulty }}"
+        data-search="{{ p.name }} {{ p.latin_name }} {{ p.family }} {{ p.category_label }} {{ p.edibility_label }} {{ p.parts_used }} {{ p.habitat }} {{ p.identification }} {{ p.uses }} {{ p.preparation }} {{ p.safety_warning }} {% for lk in p.toxic_lookalikes %}{{ lk }} {% endfor %}"
+      >
+        {% if !p.image_url.is_empty() %}
+        <div class="crop-card-thumb">
+          <img src="{{ p.image_url }}" alt="Planche botanique naturaliste : {{ p.name }} ({{ p.latin_name }})" loading="lazy" decoding="async">
+        </div>
+        {% endif %}
+        <header class="crop-card-head">
+          <div>
+            <div class="animal-pill-row">
+              <span class="crop-family-pill">{{ p.category_label }}</span>
+              <span class="wild-edibility-pill {% if p.edibility == "comestible" %}is-edible{% else if p.edibility == "cuisson-obligatoire" %}is-cook{% else %}is-external{% endif %}">
+                {% if p.edibility == "comestible" %}Comestible{% else if p.edibility == "cuisson-obligatoire" %}Cuisson / traitement{% else %}Externe / utilitaire{% endif %}
+              </span>
+            </div>
+            <h2>{{ p.name }}</h2>
+            <p class="animal-latin"><em>{{ p.latin_name }}</em> · {{ p.family }}</p>
+          </div>
+          <span class="crop-diff-badge {% if p.difficulty == "facile" %}is-easy{% else if p.difficulty == "intermediaire" %}is-mid{% else %}is-adv{% endif %}">
+            {% if p.difficulty == "facile" %}Facile{% else if p.difficulty == "intermediaire" %}Intermédiaire{% else %}⚠ Vigilance{% endif %}
+          </span>
+        </header>
+
+        <p class="crop-mode"><strong>Statut :</strong> {{ p.edibility_label }}</p>
+
+        <div class="crop-calendar-strip" data-wild-cal="{{ p.slug }}" aria-label="Calendrier annuel de récolte et de floraison">
+          <div class="crop-cal-legend">
+            <span><i class="cal-dot is-harvest"></i> Récolte optimale</span>
+            <span><i class="cal-dot is-sow"></i> Floraison / repérage</span>
+          </div>
+          <div class="crop-months-bar" data-wild-months-bar="{{ p.slug }}"></div>
+        </div>
+
+        <dl class="crop-specs">
+          <div class="spec-wide"><dt>Parties utilisées</dt><dd>{{ p.parts_used }}</dd></div>
+          <div class="spec-wide"><dt>Milieu / habitat</dt><dd>{{ p.habitat }}</dd></div>
+        </dl>
+
+        <div class="crop-notes">
+          <p><strong>Identification (3 critères) :</strong> {{ p.identification_html|safe }}</p>
+          <p><strong>Usages concrets :</strong> {{ p.uses_html|safe }}</p>
+          <p><strong>Préparation &amp; récolte :</strong> {{ p.preparation_html|safe }}</p>
+        </div>
+
+        <div class="crop-companions">
+          <div class="comp-no">
+            <strong>Sosies &amp; confusions :</strong> {% for item in p.toxic_lookalikes %}{% if !loop.first %} · {% endif %}{{ item }}{% endfor %}
+          </div>
+          <div class="wild-safety-note">
+            <strong>Sécurité &amp; précautions :</strong> {{ p.safety_warning_html|safe }}
+          </div>
+        </div>
+
+        <a class="glossary-link" href="/cours/{{ p.chapter_slug }}">Approfondir au Chapitre {{ p.chapter_number }} →</a>
+      </article>
+      {% endfor %}
+    </div>
+
+    <p class="empty-state" id="wild-empty" hidden>
+      Aucune plante sauvage ne correspond à ces filtres. Essayez « Toutes catégories » ou un autre mot-clé.
+    </p>
+
+    <script type="application/json" id="wild-plants-data">{{ wild_plants_json|safe }}</script>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_wild_plants_js }}"></script>
+{% endblock %}

@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 23.1 — Laiterie maison : beurre, crème, ghee & fromages"
+intro = "Cinq questions sur la physico-chimie du lait, l'écrémage naturel, la température de barattage, le lavage du beurre, la clarification et la sécurité du lait cru."
+
+[[questions]]
+id = "lait-q1"
+kind = "choice"
+image = "laiterie-beurre-baratte.webp"
+prompt = "Pourquoi un lait entier UHT ou pasteurisé homogénéisé du commerce ne forme-t-il pratiquement pas de couche de crème par gravité au repos ?"
+options = [
+  "Parce que toute la matière grasse a été remplacée par du lactose",
+  "Parce que l'homogénéisation à haute pression brise les globules gras sous 1 µm et les stabilise avec des caséines, empêchant leur remontée naturelle",
+  "Parce que le lait homogénéisé a une température de congélation plus élevée",
+  "Parce que le récipient utilisé n'était pas en bois"
+]
+correct_index = 1
+explanation = "L'écrémage naturel par gravité (12–24 h à 4–10 °C) exige un lait cru ou pasteurisé NON homogénéisé dont les globules gras entiers (3–5 µm) remontent naturellement en surface."
+
+[[questions]]
+id = "lait-q2"
+kind = "choice"
+image = "laiterie-beurre-baratte.webp"
+prompt = "Quelle est la plage de température critique de la crème lors du barattage pour obtenir une inversion de phase propre et un bon rendement en beurre ?"
+options = [
+  "2 à 5 °C (sortie directe du congélateur)",
+  "10 à 14 °C",
+  "25 à 30 °C (température estivale ambiante)",
+  "42 à 45 °C (comme pour le yaourt)"
+]
+correct_index = 1
+explanation = "Entre 10 et 14 °C, l'équilibre entre graisse solide et liquide est idéal pour briser les membranes et agglomérer les grains : sous 8 °C le barattage est interminable, et au-dessus de 16–18 °C le beurre sort mou et huileux avec un mauvais rendement."
+
+[[questions]]
+id = "lait-q3"
+kind = "choice"
+prompt = "Pourquoi est-il indispensable de rincer les grains de beurre 2 à 3 fois à l'eau potable très froide (4–8 °C) juste après le barattage jusqu'à obtenir une eau claire ?"
+options = [
+  "Pour éliminer le babeurre et le lactose résiduels qui provoqueraient un aigrissement et un rancissement rapides",
+  "Pour faire fondre la matière grasse et la transformer directement en ghee",
+  "Pour stériliser le beurre à 100 °C",
+  "Pour empêcher la formation de diacétyle pendant le stockage"
+]
+correct_index = 0
+explanation = "Le babeurre emprisonné entre les grains contient du lactose et des protéines qui fermentent et altèrent très vite le beurre : un lavage soigneux à l'eau glacée suivi d'un bon malaxage (et idéalement 1–2 % de sel) assure sa tenue."
+
+[[questions]]
+id = "lait-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Le lait cru et la majorité des fromages au lait cru frais ou à pâte molle sont déconseillés aux femmes enceintes, aux enfants de moins de 5 ans et aux personnes immunodéprimées, qui doivent privilégier le lait pasteurisé (63 °C pendant 30 min ou 72 °C pendant 15 s)."
+answer = true
+explanation = "Vrai ! Le lait cru peut exposer ces publics vulnérables à des infections graves (Listeria monocytogenes, E. coli STEC, Salmonella). La pasteurisation maîtrisée au thermomètre sécurise le lait avant transformation."
+
+[[questions]]
+id = "lait-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre chronologique les 4 étapes de fabrication d'un beurre de baratte de garde (puis de beurre clarifié / ghee) à partir de lait entier non homogénéisé :"
+steps = [
+  "Écrémer par gravité (12–24 h à 4–10 °C) ou à l'écrémeuse centrifuge pour isoler la crème (~30–35 % MG)",
+  "Maturer la crème 12–24 h à 18–20 °C avec un ferment lactique (acidification pH ~4,6–4,8 et formation de diacétyle)",
+  "Ramener la crème à 10–14 °C, baratter jusqu'à séparation des grains et du babeurre, puis laver 2–3 fois à l'eau glacée et malaxer",
+  "Faire fondre doucement le beurre pour évaporer les ~16 % d'eau et filtrer la caséine afin d'obtenir un ghee stable hors frigo (~99 % MG)"
+]
+explanation = "Écrémage → maturation aromatique (diacétyle) → barattage à 10–14 °C + lavage/malaxage → clarification douce si l'on souhaite une garde longue hors réfrigérateur."

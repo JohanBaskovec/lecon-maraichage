@@ -3209,3 +3209,180 @@ chapter_number = "1.2"
 chapter_slug = "comment-pousse-une-plante"
 image = "schema-photosynthese-seve.webp"
 aliases = ["xylème", "phloème"]
+
+[[entries]]
+slug = "pyrolyse"
+term = "Pyrolyse"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Décomposition thermique d'une matière organique (bois, coton) sous l'effet de la chaleur (280–650 °C) en quasi-absence d'oxygène : elle libère des gaz combustibles (brûlés dans un réchaud TLUD) et laisse un squelette de carbone pur (braise, tissu carbonisé ou biochar)."
+chapter_number = "22.1"
+chapter_slug = "faire-un-feu-et-rechauds"
+image = "feu-friction-rechauds.webp"
+aliases = ["pyrolyse", "pyrolysé"]
+
+[[entries]]
+slug = "biochar"
+term = "Biochar (charbon horticole)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Charbon végétal très poreux obtenu par pyrolyse propre du bois (ex. fosse Kon-Tiki à 450–650 °C). Brut, il adsorbe les nutriments (risque de faim d'azote) : il doit toujours être chargé en compost ou urine diluée avant d'amender durablement le sol."
+chapter_number = "22.2"
+chapter_slug = "cuisson-sobre-froid-et-bois-energie"
+image = "cuisson-marmite-four-solaire.webp"
+aliases = ["biochar", "Kon-Tiki"]
+
+[[entries]]
+slug = "schmutzdecke"
+term = "Schmutzdecke (biofilm bio-sable)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Fine couche biologique vivante (bactéries prédatrices, protozoaires, algues) qui se forme en 2 à 3 semaines à la surface d'un filtre à sable lent (bio-sable) et élimine la majeure partie des bactéries pathogènes de l'eau par prédation et adsorption."
+chapter_number = "22.3"
+chapter_slug = "eau-potable-filtration-puits-sanitaire"
+image = "eau-filtration-puits-belier.webp"
+aliases = ["schmutzdecke", "bio-sable"]
+
+[[entries]]
+slug = "sodis"
+term = "SODIS (désinfection solaire de l'eau)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Méthode validée par l'OMS exposant au plein soleil pendant 6 h (ou 2 jours nuageux) des bouteilles PET transparentes ≤ 2 L remplies d'eau limpide (< 30 NTU) : la synergie UV-A + chaleur inactive bactéries, virus et protozoaires."
+chapter_number = "22.3"
+chapter_slug = "eau-potable-filtration-puits-sanitaire"
+image = "eau-filtration-puits-belier.webp"
+aliases = ["SODIS"]
+
+[[entries]]
+slug = "belier-hydraulique"
+term = "Bélier hydraulique"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Pompe mécanique sans moteur ni électricité utilisant l'énergie cinétique d'un cours d'eau chutant de 1 à 3 m (coup de bélier cyclique) pour remonter 10 à 15 % du débit 5 à 10 fois plus haut, 24 h/24."
+chapter_number = "22.3"
+chapter_slug = "eau-potable-filtration-puits-sanitaire"
+image = "eau-filtration-puits-belier.webp"
+aliases = ["bélier hydraulique"]
+
+[[entries]]
+slug = "diacetyle"
+term = "Diacétyle (maturation de la crème)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Molécule aromatique naturelle produite par les ferments lactiques (Lactococcus lactis subsp. lactis biovar. diacetylactis) lors de la maturation de la crème à 18–20 °C, responsable de l'arôme noisette caractéristique du beurre de baratte."
+chapter_number = "23.1"
+chapter_slug = "beurre-creme-fromages-maison"
+image = "laiterie-beurre-baratte.webp"
+aliases = ["diacétyle", "inversion de phase", "babeurre", "ghee"]
+
+[[entries]]
+slug = "phytase"
+term = "Phytase & acide phytique"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Enzyme naturellement présente dans les céréales qui s'active lorsque le levain naturel abaisse le pH de la pâte vers 4,0–4,3 : elle dégrade l'acide phytique du son et rend le fer, le zinc et le magnésium beaucoup plus assimilables."
+chapter_number = "23.2"
+chapter_slug = "pain-levain-farines-boissons"
+image = "pain-levain-moulin-vinaigre.webp"
+aliases = ["phytase", "acide phytique"]
+
+[[entries]]
+slug = "saponification-sap"
+term = "Saponification à froid (SAF) & indice SAP"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Réaction chimique totale entre des triglycérides (huiles/beurres) et une base forte (soude NaOH pour savon solide, potasse KOH pour savon mou) donnant du savon et de la glycérine. L'indice SAP indique la masse exacte de NaOH par gramme d'huile avant surgraissage de 5–8 %."
+chapter_number = "23.3"
+chapter_slug = "savonnerie-menage-cire-plantes"
+image = "savon-froid-cendre-bougies.webp"
+aliases = ["saponification", "indice SAP", "surgraissage"]
+
+[[entries]]
+slug = "alcaloides-pyrrolizidiniques"
+term = "Alcaloïdes pyrrolizidiniques (AP)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Composés végétaux naturels hépatotoxiques présents notamment dans la consoude (Symphytum) et le séneçon : ils interdisent strictement l'usage interne de la consoude et limitent son emploi externe à la peau intacte sur de courtes durées."
+chapter_number = "23.3"
+chapter_slug = "savonnerie-menage-cire-plantes"
+image = "sauvage-consoude-officinale.webp"
+aliases = ["alcaloïdes pyrrolizidiniques"]
+
+[[entries]]
+slug = "echinococcose-alveolaire"
+term = "Échinococcose alvéolaire"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie parasitaire grave due aux œufs microscopiques d'un ténia du renard (Echinococcus multilocularis) déposés sur baies et plantes basses (< 50 cm), surtout dans l'Est/Nord-Est. La congélation domestique (−18 °C) ne les tue pas : seule une cuisson > 60–70 °C les détruit."
+chapter_number = "23.4"
+chapter_slug = "cueillette-sauvage-plantes-utiles"
+image = "cueillette-sauvage-panier-plantes.webp"
+aliases = ["échinococcose", "échinococcose alvéolaire", "Echinococcus multilocularis"]
+
+[[entries]]
+slug = "furanocoumarines"
+term = "Furanocoumarines (phototoxicité)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Substances présentes dans la sève de certaines Apiacées (berce commune, berce du Caucase, panais, figuier) qui, au contact de la peau puis des rayons UV du soleil, déclenchent des brûlures cutanées sévères (phytophotodermatite)."
+chapter_number = "23.4"
+chapter_slug = "cueillette-sauvage-plantes-utiles"
+image = "sauvage-berce-commune.webp"
+aliases = ["furanocoumarines", "phototoxique", "phytophotodermatite"]
+
+[[entries]]
+slug = "plessis-vannerie"
+term = "Plessis & torche (vannerie)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Le plessis est un tressage horizontal de rameaux souples (noisetier, osier, châtaignier) entre piquets formant bordures de planches ou brise-vent. En vannerie de panier, la torche (cordon à 3 brins) verrouille solidement les montants à la base."
+chapter_number = "24.1"
+chapter_slug = "vannerie-osier-paniers-plessis"
+image = "vannerie-osier-panier-plessis.webp"
+aliases = ["plessis", "torche"]
+
+[[entries]]
+slug = "trempe-revenu-curie"
+term = "Point de Curie, martensite, trempe & revenu"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "En forge d'acier carboné, le point de Curie (~770 °C) marque la perte de magnétisme qui précède la température de trempe (~800–830 °C). Le refroidissement rapide à l'huile forme de la martensite très dure mais cassante, qu'un revenu au four (180–250 °C) rend tenace."
+chapter_number = "24.2"
+chapter_slug = "bois-vert-outils-manches-forge"
+image = "bois-vert-manches-forge.webp"
+aliases = ["point de Curie", "martensite", "revenu"]
+
+[[entries]]
+slug = "toronnage-inverse"
+term = "Toronnage en torsion inverse"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Technique universelle de fabrication de corde à la main (ortie, liber de tilleul, chanvre) : chaque toron est tordu individuellement dans un sens puis les deux torons sont enroulés ensemble en sens opposé, bloquant la corde par équilibre des couples."
+chapter_number = "24.3"
+chapter_slug = "cordages-noeuds-laine-textiles"
+image = "cordage-ortie-noeuds-laine.webp"
+aliases = ["torsion inverse", "toronnage", "fibres libériennes"]
+
+[[entries]]
+slug = "levigation-terre-crue"
+term = "Lévigation, bauge, torchis & adobe"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "La lévigation purifie une argile brute par décantation dans l'eau pour la poterie/oyas. En terre crue (15–25 % argile + sable + paille), le torchis remplit un clayonnage, la bauge monte des murs/fours massifs et l'adobe désigne les briques crues séchées au soleil."
+chapter_number = "24.4"
+chapter_slug = "terre-crue-poterie-pierre-colles"
+image = "terre-crue-poterie-pierre.webp"
+aliases = ["lévigation", "bauge", "torchis", "adobe", "colle de caséine"]
+
+[[entries]]
+slug = "gelee-radiative"
+term = "Gelée radiative & diffusion de Rayleigh"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Une gelée radiative survient par nuit claire sans nuages ni vent lorsque le sol perd sa chaleur par rayonnement infrarouge vers l'espace. La diffusion de Rayleigh (lumière bleue diffusée, rouge transmise) explique pourquoi un ciel rouge à l'Ouest au coucher annonce souvent du beau temps."
+chapter_number = "25.1"
+chapter_slug = "meteo-terrain-orientation-sans-gps"
+image = "meteo-ciel-orientation-soleil.webp"
+aliases = ["gelée radiative", "diffusion de Rayleigh", "point de rosée"]
+

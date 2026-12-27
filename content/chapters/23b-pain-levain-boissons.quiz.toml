@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 23.2 — Pain au levain, meunerie, vinaigre & fumage"
+intro = "Cinq questions sur la microbiologie du levain, la spécificité du seigle, la double fermentation du vinaigre, la moutarde et la sécurité du fumage."
+
+[[questions]]
+id = "lev-q1"
+kind = "choice"
+image = "pain-levain-moulin-vinaigre.webp"
+prompt = "Pourquoi l'acidification apportée par le levain naturel (pH ~4,0–4,3) améliore-t-elle la valeur nutritionnelle d'un pain semi-complet ou complet ?"
+options = [
+  "Parce que le pH acide active la phytase endogène du grain, qui dégrade l'acide phytique et améliore la biodisponibilité du fer, du zinc et du magnésium",
+  "Parce que les bactéries lactiques synthétisent directement du gluten dans la farine de sarrasin",
+  "Parce que l'acide lactique transforme tout l'amidon en lipides oméga-3",
+  "Parce que le levain permet de cuire le pain à 80 °C sans croûte"
+]
+correct_index = 0
+explanation = "Entre pH 4,0 et 4,5, la phytase naturelle de la céréale atteint son efficacité maximale et hydrolyse l'acide phytique qui piégeait les minéraux essentiels (Fe, Zn, Mg)."
+
+[[questions]]
+id = "lev-q2"
+kind = "choice"
+prompt = "Pourquoi la panification au levain acide est-elle scientifiquement indispensable pour réussir un pain riche en farine de seigle ?"
+options = [
+  "Parce que le seigle ne contient aucun sucre fermentescible",
+  "Parce que l'acidité inhibe les amylases très actives du seigle qui, sinon, liquéfieraient l'amidon à la cuisson et donneraient une mie collante et gommeuse",
+  "Parce que le seigle possède un gluten deux fois plus fort que le blé tendre",
+  "Uniquement pour colorer la croûte en blanc"
+]
+correct_index = 1
+explanation = "Pauvre en gluten mais riche en pentosanes et en amylases, le seigle exige une acidification nette au levain pour bloquer l'action excessive des amylases pendant la cuisson."
+
+[[questions]]
+id = "lev-q3"
+kind = "choice"
+image = "pain-levain-moulin-vinaigre.webp"
+prompt = "Quelle condition physique est absolument indispensable lors de la deuxième étape (fermentation acétique par Acetobacter) pour transformer un cidre ou un vin en vinaigre maison ?"
+options = [
+  "Une fermeture 100 % hermétique sous vide sans aucun accès à l'air",
+  "Un large contact avec l'oxygène de l'air (C₂H₅OH + O₂ → CH₃COOH + H₂O) dans un récipient couvert d'un linge respirant entre 20 et 30 °C",
+  "L'ajout de sulfites (SO₂) pour accélérer la croissance de la mère",
+  "Une température inférieure à 4 °C au réfrigérateur"
+]
+correct_index = 1
+explanation = "Contrairement à la fermentation alcoolique (anaérobie), la fermentation acétique par Acetobacter est strictement aérobie : un bocal fermé hermétiquement bloque la transformation, tandis qu'un linge respirant laisse passer O₂ et bloque les drosophiles."
+
+[[questions]]
+id = "lev-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour un fumage à froid (< 25 °C) ou à chaud, on doit utiliser exclusivement des bois de feuillus secs et non traités (hêtre, chêne, pommier, aulne) et éviter tout résineux ou bois peint afin de limiter les goudrons et les HAP."
+answer = true
+explanation = "Vrai ! Les résineux dégagent des goudrons âcres et nocifs, et les bois traités/peints libèrent des polluants toxiques. Une sciure ou un bois de feuillus secs produisant une fumée fine bleutée minimise les HAP."
+
+[[questions]]
+id = "lev-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre chronologique les 4 grandes étapes de fabrication d'un pain au levain maison sans pétrissage mécanique :"
+steps = [
+  "Rafraîchir le levain chef (4–6 h avant) jusqu'à ce qu'il double de volume et bulle activement",
+  "Réaliser l'autolyse (farine + eau 30–45 min), incorporer levain et sel, puis effectuer 3–4 séries de rabats doux pendant le pointage",
+  "Façonner la pâte, laisser faire l'apprêt puis grigner la surface d'un coup de lame franc",
+  "Cuire à 230–250 °C avec vapeur (ex. cocotte fonte préchauffée couvercle fermé 20 min puis 20–25 min découvert)"
+]
+explanation = "Levain actif → autolyse + rabats/pointage → façonnage, apprêt et grignage → cuisson chaude avec vapeur pour une belle levée au four."

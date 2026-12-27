@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 24.1 — Vannerie, paniers de récolte & plessis"
+intro = "Cinq questions sur les plantes vannières, le cycle séchage-trempage-mise en moite et la construction mécanique d'un panier rond en osier."
+
+[[questions]]
+id = "van-q1"
+kind = "choice"
+image = "vannerie-osier-panier-plessis.webp"
+prompt = "Pourquoi fait-on sécher l'osier brut récolté en hiver pendant 3 à 6 mois avant de le faire tremper pour tresser un panier serré ?"
+options = [
+  "Parce que le bois frais est trop mou pour être tenu en main",
+  "Pour que l'osier effectue son retrait de séchage avant le tressage : tressé frais, il rétrécit ensuite et le panier prend du jeu",
+  "Uniquement pour faire tomber les feuilles collées sur les tiges",
+  "Pour rendre les fibres définitivement cassantes et rigides"
+]
+correct_index = 1
+explanation = "En séchant, l'osier frais perd son eau et rétrécit de 8 à 12 % en diamètre. S'il est tressé vert, les rangs se desserrent dès qu'il sèche. En le séchant d'abord puis en le réhydratant juste ce qu'il faut, le panier reste ferme et serré durablement."
+
+[[questions]]
+id = "van-q2"
+kind = "choice"
+prompt = "Quelle différence majeure existe-t-il entre le trempage d'un osier brut sec (avec écorce) et celui d'un osier blanc (écorcé) ?"
+options = [
+  "L'osier brut demande ~4 à 12 jours en eau froide (~1 j par 30 cm) puis 24 h de mise en moite, alors que l'osier blanc écorcé ne demande que quelques heures (1 à 4 h)",
+  "Les deux doivent tremper exactement 15 jours dans l'eau bouillante",
+  "L'osier blanc doit tremper trois fois plus longtemps que l'osier brut",
+  "L'osier brut ne se trempe jamais et se tresse directement sec"
+]
+correct_index = 0
+explanation = "L'écorce agit comme une barrière imperméable qui ralentit la réhydratation (4 à 12 jours selon diamètre et température de l'eau). Sans écorce, l'osier blanc absorbe l'eau en 1 à 4 heures : trop trempé, il noircit et devient cassant."
+
+[[questions]]
+id = "van-q3"
+kind = "boolean"
+image = "vannerie-osier-panier-plessis.webp"
+prompt = "Vrai ou Faux : Lors du tressage du fond d'un panier rond sur croisée, on lui donne une légère courbure en « cul de bouteille » dont le bombé (convexité) se trouvera à l'intérieur du panier terminé et le creux (concavité) en dessous afin qu'il repose stablement sur son pourtour."
+answer = true
+explanation = "Vrai ! Un fond parfaitement plat ou bombé vers le sol ferait basculer le panier au moindre caillou. Avec une légère convexité tournée vers l'intérieur (et le creux côté sol), le panier porte uniquement sur son anneau périphérique et reste parfaitement stable."
+
+[[questions]]
+id = "van-q4"
+kind = "choice"
+prompt = "Pourquoi plante-t-on les boutures (plançons) d'une mini-oseraie de 10 m² à un écartement très serré (environ 20 × 40 cm) ?"
+options = [
+  "Pour empêcher les racines de pousser en profondeur",
+  "Pour forcer les pousses d'un an à filer droit vers la lumière sans produire de ramifications latérales",
+  "Pour obtenir des troncs très épais dès la première année",
+  "Parce que le saule ne peut pas vivre seul et a besoin de pollinisation croisée pour faire des tiges"
+]
+correct_index = 1
+explanation = "La densité serrée crée une compétition lumineuse qui pousse chaque souche à produire des brins longs, droits, fins et dépourvus de branches latérales — exactement le profil recherché en vannerie."
+
+[[questions]]
+id = "van-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre chronologique exact les étapes de montage d'un panier rond en osier sur fond croisé :"
+steps = [
+  "Monter la croisée (3×3 ou 4×4) et tresser le fond légèrement bombé",
+  "Piquer les montants taillés en biseau, les pincer au sécateur et les relever",
+  "Tresser la torche (cordon à 3 brins) pour verrouiller la base et écarter régulièrement les montants",
+  "Monter la clôture (parois) en tassant régulièrement au battoir",
+  "Rabattre les montants en bordure roulée puis poser et ligaturer l'anse"
+]
+explanation = "Chaque étape verrouille mécaniquement la précédente : le fond porte les montants, la torche bloque le relevage, la clôture forme le volume et la bordure roulée verrouille le sommet avant d'ancrer l'anse."

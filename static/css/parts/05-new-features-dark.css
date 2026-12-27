@@ -3566,6 +3566,74 @@ html[data-theme="dark"] .bac-crop-art img {
   color: var(--ochre-deep);
 }
 
+/* ---------- Wild Plants Directory (/plantes-sauvages) ---------- */
+
+.wild-safety-banner {
+  margin: 0 0 1.4rem;
+  padding: 0.9rem 1.15rem;
+  border-radius: 12px;
+  border: 1px solid var(--terracotta-border, #d8a69a);
+  background: var(--terracotta-tint);
+  color: var(--terracotta-deep);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.wild-guide-selects {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 820px) {
+  .wild-guide-selects {
+    grid-template-columns: 1fr;
+  }
+}
+
+.wild-edibility-pill {
+  display: inline-block;
+  padding: 0.14rem 0.52rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.wild-edibility-pill.is-edible {
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+  border: 1px solid var(--forest-border);
+}
+
+.wild-edibility-pill.is-cook {
+  background: var(--ochre-tint);
+  color: var(--ochre-deep);
+  border: 1px solid var(--ochre-border);
+}
+
+.wild-edibility-pill.is-external {
+  background: var(--terracotta-tint);
+  color: var(--terracotta-deep);
+  border: 1px solid var(--terracotta-border, #d8a69a);
+}
+
+.wild-safety-note {
+  margin-top: 0.55rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--line);
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.wild-card.is-hash-highlight {
+  box-shadow: 0 0 0 3px var(--forest-border), var(--shadow-hover);
+  border-color: var(--forest);
+}
+
+.search-kind-badge.kind-sauvage {
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+}
+
 /* ---------- Fruits Directory (/fruits) ---------- */
 
 .fruit-poll-pill {

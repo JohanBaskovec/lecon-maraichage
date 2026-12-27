@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 22.1 — Faire un feu sans allumettes & réchauds autonomes"
+intro = "Cinq questions sur la physique de la pyrolyse, la percussion minérale, la friction bois sur bois, les réchauds TLUD et la sécurité du feu."
+
+[[questions]]
+id = "feu-q1"
+kind = "choice"
+image = "feu-friction-rechauds.webp"
+prompt = "Pourquoi frapper deux silex l'un contre l'autre ne permet-il PAS d'allumer un feu, contrairement à un silex frappé contre un briquet en acier au carbone ou une marcassite ?"
+options = [
+  "Parce que le silex est trop tendre pour créer un choc mécanique suffisant.",
+  "Parce que deux silex ne produisent qu'une faible triboluminescence froide : pour obtenir des étincelles incandescentes, il faut arracher et oxyder des particules de fer/acier (~800–1 000 °C) ou de sulfure de fer FeS₂.",
+  "Parce que le silex ne fonctionne qu'à l'intérieur d'un réchaud TLUD.",
+  "Parce que le silex contient trop d'humidité interne."
+]
+correct_index = 1
+explanation = "La silice (SiO₂) du silex est déjà oxydée et ne brûle pas : deux silex entrechoqués ne produisent qu'une lueur froide de triboluminescence. Ce sont les micro-copeaux d'acier au carbone ou de sulfure de fer (pyrite/marcassite FeS₂) arrachés par le choc qui s'oxydent dans l'air en étincelles incandescentes."
+
+[[questions]]
+id = "feu-q2"
+kind = "choice"
+prompt = "Pour réussir un feu par friction à l'archet (bow drill), quel couple de bois devez-vous choisir — et quelle famille faut-il éviter ?"
+options = [
+  "Des bois verts fraîchement coupés pour éviter qu'ils ne cassent, de préférence du pin résineux.",
+  "Des bois très secs, tendres à mi-tendres et NON résineux (saule, tilleul, lierre, clématite, noisetier) — en évitant les résineux dont la résine fond et glace la cupule.",
+  "Uniquement du chêne très dur et mouillé pour produire plus de fumée.",
+  "N'importe quel bois ramassé au sol humide tant que la corde de l'archet est en nylon."
+]
+correct_index = 1
+explanation = "La friction exige un bois parfaitement sec qui se râpe en fine sciure brun-noir dans l'encoche en V jusqu'à son auto-inflammation (~380–420 °C). Les bois résineux font fondre leur résine, vernissent (« glacent ») la cupule et empêchent la montée en température."
+
+[[questions]]
+id = "feu-q3"
+kind = "choice"
+image = "feu-friction-rechauds.webp"
+prompt = "Quel est le principe physique qui permet à un réchaud à bois gazéificateur (TLUD) de consommer 2 à 3 fois moins de bois et d'émettre très peu de fumée ?"
+options = [
+  "Il brûle le bois sous vide sans aucun apport d'oxygène.",
+  "Il fonctionne par double combustion : l'air primaire pyrolyse le bois de haut en bas, puis les gaz combustibles chauds sont brûlés proprement au sommet grâce à de l'air secondaire préchauffé.",
+  "Il utilise obligatoirement de l'éthanol mélangé à de l'essence.",
+  "Il refroidit la flamme sous 100 °C pour éviter l'évaporation de l'eau."
+]
+correct_index = 1
+explanation = "Dans un TLUD (Top-Lit UpDraft), l'allumage par le haut crée un front de pyrolyse descendant ; les gaz issus du bois remontent et s'enflamment complètement au contact de l'air secondaire préchauffé entre les deux parois, offrant un très haut rendement et presque aucune fumée."
+
+[[questions]]
+id = "feu-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : On peut recharger sans risque un réchaud à alcool à l'éthanol dès qu'on ne voit plus de flamme jaune en plein soleil."
+answer = false
+explanation = "Faux ! La flamme de l'éthanol est bleu pâle et quasi invisible en plein soleil : verser de l'alcool sur un brûleur encore allumé ou brûlant provoque un retour de flamme explosif. Il faut toujours vérifier l'extinction complète et attendre le refroidissement total avant de recharger."
+
+[[questions]]
+id = "feu-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre chronologique rigoureux les quatre étapes d'un allumage autonome réussi :"
+steps = [
+  "Préparer l'amadou, le nid sec et les trois calibres de bois mort sec (« clac » net) à portée de main",
+  "Produire l'étincelle (acier/ferrocérium) ou la sciure incandescente par friction (~380–420 °C) dans l'encoche en V",
+  "Transférer délicatement la braise stabilisée dans le nid d'amadou et souffler régulièrement jusqu'à l'apparition des flammes",
+  "Nourrir progressivement le feu du calibre allumette vers le calibre pouce puis bûchettes sans étouffer l'arrivée d'O₂"
+]
+explanation = "90 % d'un allumage réussi repose sur la préparation préalable du nid et des trois calibres de bois sec : une fois la braise née, il ne reste que quelques dizaines de secondes pour la transformer en flamme durable."

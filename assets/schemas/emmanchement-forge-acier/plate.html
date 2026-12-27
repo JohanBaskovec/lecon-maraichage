@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1344px; height: 756px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1344px; height: 756px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art { position: absolute; object-fit: contain; mix-blend-mode: multiply; }
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+
+.art-main { left: 52px; top: 96px; width: 1240px; height: 414px; }
+</style></head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art art-main" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    
+    <text x="672" y="48" text-anchor="middle" class="serif" font-size="27" font-weight="600" letter-spacing="0.8" fill="#2A2018">FABRICATION D'OUTILS : BOIS VERT, EMMANCHEMENT &amp; FORGE ACIER</text>
+    <text x="672" y="73" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Orientation vitale des cernes du frêne et traitements thermiques (forgeage, trempe, revenu)</text>
+    <line x1="300" y1="87" x2="646" y2="87" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 87 Q 672 79 688 87 Q 672 95 656 87 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="87" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="87" x2="1044" y2="87" stroke="#B7A892" stroke-width="1.2"/>
+    
+    
+    <g transform="translate(48, 512)">
+      <rect x="0" y="0" width="302" height="166" rx="8" fill="#EEF4EC" stroke="#4B7650" stroke-width="1.25"/>
+      <text x="14" y="21" class="serif" font-size="14.5" font-weight="700" fill="#26482B">1. Bois vert &amp; fil continu</text>
+      <text x="14" y="39" class="sans" font-size="12.6" fill="#3B593F">• Fendre au coin/coutre (suit les fibres !)</text><text x="14" y="57" class="sans" font-size="12.6" fill="#3B593F">• Frêne (manches), acacia/châtaignier (piquets)</text><text x="14" y="75" class="sans" font-size="12.6" fill="#3B593F">• Façonner à la plane sur banc d'âne</text><text x="14" y="93" class="sans" font-size="12.6" fill="#3B593F">• Sécher lentement (bout paraffiné/peint)</text><text x="14" y="111" class="sans" font-size="12.6" fill="#3B593F">  pour éviter les fentes de retrait</text>
+    </g>
+    
+    <g transform="translate(366, 512)">
+      <rect x="0" y="0" width="298" height="166" rx="8" fill="#FBF4E4" stroke="#BC852E" stroke-width="1.25"/>
+      <text x="14" y="21" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">2. Emmanchement solide</text>
+      <text x="14" y="39" class="sans" font-size="12.6" fill="#5C4422">• Cernes de croissance PARALLÈLES à l'effort</text><text x="14" y="57" class="sans" font-size="12.6" fill="#5C4422">  (jamais en travers → casse nette au choc !)</text><text x="14" y="75" class="sans" font-size="12.6" fill="#5C4422">• Ajustage précis dans l'œil à la râpe</text><text x="14" y="93" class="sans" font-size="12.6" fill="#5C4422">• Fente + coin bois dur + coin métal croisé</text><text x="14" y="111" class="sans" font-size="12.6" fill="#5C4422">• Protection : huile de lin (chiffon étendu !)</text>
+    </g>
+    
+    <g transform="translate(680, 512)">
+      <rect x="0" y="0" width="300" height="166" rx="8" fill="#FCF9F2" stroke="#B7A68E" stroke-width="1.25"/>
+      <text x="14" y="21" class="serif" font-size="14.5" font-weight="700" fill="#2D241C">3. Traitements thermiques acier</text>
+      <text x="14" y="39" class="sans" font-size="12.6" fill="#54473A">• Acier carboné récup : lime, lame de ressort</text><text x="14" y="57" class="sans" font-size="12.6" fill="#54473A">• Forgeage : orange-jaune (850–1 050 °C)</text><text x="14" y="75" class="sans" font-size="12.6" fill="#54473A">• Trempe : rouge cerise (~800–830 °C, juste</text><text x="14" y="93" class="sans" font-size="12.6" fill="#54473A">  au-dessus du point de Curie ~770 °C non-aimanté)</text><text x="14" y="111" class="sans" font-size="12.6" fill="#54473A">  → plonger dans l'huile végétale tiède</text>
+    </g>
+    
+    <g transform="translate(996, 512)">
+      <rect x="0" y="0" width="300" height="166" rx="8" fill="#FDF1ED" stroke="#B34B36" stroke-width="1.25"/>
+      <text x="14" y="21" class="serif" font-size="14.5" font-weight="700" fill="#8A2D1D">4. Revenu obligatoire &amp; sécurité</text>
+      <text x="14" y="39" class="sans" font-size="12.6" fill="#683328">• Après trempe : martensite dure mais cassante</text><text x="14" y="57" class="sans" font-size="12.6" fill="#683328">• REVENU 1–2 h au four à 180–230 °C</text><text x="14" y="75" class="sans" font-size="12.6" fill="#683328">  (jaune paille = couteau · bronze = outil terre)</text><text x="14" y="93" class="sans" font-size="12.6" fill="#683328">• ⚠ Coton/laine uniquement (jamais synthétique)</text><text x="14" y="111" class="sans" font-size="12.6" fill="#683328">• Lunettes, aération (CO), eau/sable à portée</text>
+    </g>
+    
+    <g transform="translate(48, 694)">
+      <rect x="0" y="0" width="1248" height="42" rx="8" fill="#EEF4EC" stroke="#4B7650" stroke-width="1.25"/>
+      <text x="624" y="26" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#26482B">Règle mécanique : un manche fendu au fil dans le frêne + cernes orientés dans le sens de frappe dure 10× plus longtemps qu'un manche scié.</text>
+    </g>
+    
+  </svg>
+</div>
+</body>
+</html>

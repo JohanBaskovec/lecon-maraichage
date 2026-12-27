@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1344px; height: 756px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1344px; height: 756px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art { position: absolute; object-fit: contain; mix-blend-mode: multiply; }
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+
+.art-main { left: 56px; top: 96px; width: 1232px; height: 416px; }
+</style></head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art art-main" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    
+    <text x="672" y="48" text-anchor="middle" class="serif" font-size="27" font-weight="600" letter-spacing="0.8" fill="#2A2018">MÉTÉO DE TERRAIN &amp; ORIENTATION SANS GPS NI ÉLECTRONIQUE</text>
+    <text x="672" y="73" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Lire les étages nuageux, la pression barométrique, l'axe solaire des ombres et l'Étoile Polaire</text>
+    <line x1="300" y1="87" x2="646" y2="87" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 87 Q 672 79 688 87 Q 672 95 656 87 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="87" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="87" x2="1044" y2="87" stroke="#B7A892" stroke-width="1.2"/>
+    
+    
+    <g transform="translate(48, 512)">
+      <rect x="0" y="0" width="302" height="166" rx="8" fill="#FCF9F2" stroke="#B7A68E" stroke-width="1.25"/>
+      <text x="14" y="21" class="serif" font-size="14.5" font-weight="700" fill="#2D241C">1. Étages de nuages clés</text>
+      <text x="14" y="39" class="sans" font-size="12.6" fill="#54473A">• Cirrus (6–12 km, filaments) : front chaud</text><text x="14" y="57" class="sans" font-size="12.6" fill="#54473A">  souvent annoncé à 24–36 h si suivis d'altostratus</text><text x="14" y="75" class="sans" font-size="12.6" fill="#54473A">• Cumulus plats : beau temps stable</text><text x="14" y="93" class="sans" font-size="12.6" fill="#54473A">• Cumulonimbus (enclume) : orage, rafales,</text><text x="14" y="111" class="sans" font-size="12.6" fill="#54473A">  foudre et risque de grêle imminent !</text>
+    </g>
+    
+    <g transform="translate(366, 512)">
+      <rect x="0" y="0" width="298" height="166" rx="8" fill="#FBF4E4" stroke="#BC852E" stroke-width="1.25"/>
+      <text x="14" y="21" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">2. Baromètre &amp; gel radiatif</text>
+      <text x="14" y="39" class="sans" font-size="12.6" fill="#5C4422">• Chute rapide (&gt; 4 hPa en 3 h) = vent/pluie</text><text x="14" y="57" class="sans" font-size="12.6" fill="#5C4422">• Hausse régulière = amélioration durable</text><text x="14" y="75" class="sans" font-size="12.6" fill="#5C4422">• Gelée radiative : ciel clair + nuit calme</text><text x="14" y="93" class="sans" font-size="12.6" fill="#5C4422">  + air sec → refroidissement maximal à l'aube</text><text x="14" y="111" class="sans" font-size="12.6" fill="#5C4422">• « Rouge le soir » : air sec à l'Ouest (Rayleigh)</text>
+    </g>
+    
+    <g transform="translate(680, 512)">
+      <rect x="0" y="0" width="300" height="166" rx="8" fill="#EEF4EC" stroke="#4B7650" stroke-width="1.25"/>
+      <text x="14" y="21" class="serif" font-size="14.5" font-weight="700" fill="#26482B">3. Orientation solaire exacte</text>
+      <text x="14" y="39" class="sans" font-size="12.6" fill="#3B593F">• Méthode du bâton d'ombre : planter droit,</text><text x="14" y="57" class="sans" font-size="12.6" fill="#3B593F">  marquer l'ombre à t₀ (Ouest) puis t₀ + 30 min</text><text x="14" y="75" class="sans" font-size="12.6" fill="#3B593F">  (Est) → ligne droite Est-Ouest universelle !</text><text x="14" y="93" class="sans" font-size="12.6" fill="#3B593F">• Montre (hémisphère Nord) : corriger l'heure</text><text x="14" y="111" class="sans" font-size="12.6" fill="#3B593F">  légale FR (−2 h été / −1 h hiver) avant calcul</text>
+    </g>
+    
+    <g transform="translate(996, 512)">
+      <rect x="0" y="0" width="300" height="166" rx="8" fill="#FDF1ED" stroke="#B34B36" stroke-width="1.25"/>
+      <text x="14" y="21" class="serif" font-size="14.5" font-weight="700" fill="#8A2D1D">4. Nuit &amp; mythes à écarter</text>
+      <text x="14" y="39" class="sans" font-size="12.6" fill="#683328">• Grande Ourse : reporter 5× l'écart des 2</text><text x="14" y="57" class="sans" font-size="12.6" fill="#683328">  étoiles du bord → Étoile Polaire (Nord vrai)</text><text x="14" y="75" class="sans" font-size="12.6" fill="#683328">• ✗ Mythe « la mousse pousse au Nord » :</text><text x="14" y="93" class="sans" font-size="12.6" fill="#683328">  elle suit l'humidité locale et l'ombre des</text><text x="14" y="111" class="sans" font-size="12.6" fill="#683328">  vents pluvieux, pas la boussole !</text>
+    </g>
+    
+    <g transform="translate(48, 694)">
+      <rect x="0" y="0" width="1248" height="42" rx="8" fill="#EEF4EC" stroke="#4B7650" stroke-width="1.25"/>
+      <text x="624" y="26" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#26482B">La méthode du bâton d'ombre fonctionne à toute saison et sans montre, mais perd sa précision sous les tropiques quand le soleil passe au zénith.</text>
+    </g>
+    
+  </svg>
+</div>
+</body>
+</html>

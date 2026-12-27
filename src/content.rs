@@ -297,6 +297,48 @@ pub struct AnimalEntry {
 }
 
 #[derive(Debug, Clone, Deserialize)]
+struct WildPlantsManifest {
+    pub wild_plants: Vec<WildPlantEntry>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct WildPlantEntry {
+    pub slug: String,
+    pub name: String,
+    pub latin_name: String,
+    pub family: String,
+    pub category: String,
+    pub category_label: String,
+    pub edibility: String,
+    pub edibility_label: String,
+    pub difficulty: String,
+    #[serde(default)]
+    pub image: String,
+    #[serde(default)]
+    pub image_url: String,
+    pub harvest_months: Vec<u8>,
+    #[serde(default)]
+    pub flower_months: Vec<u8>,
+    pub parts_used: String,
+    pub habitat: String,
+    pub identification: String,
+    pub uses: String,
+    pub preparation: String,
+    pub toxic_lookalikes: Vec<String>,
+    pub safety_warning: String,
+    pub chapter_slug: String,
+    pub chapter_number: String,
+    #[serde(skip)]
+    pub identification_html: String,
+    #[serde(skip)]
+    pub uses_html: String,
+    #[serde(skip)]
+    pub preparation_html: String,
+    #[serde(skip)]
+    pub safety_warning_html: String,
+}
+
+#[derive(Debug, Clone, Deserialize)]
 struct DiagnosticsManifest {
     pub categories: Vec<DiagnosticCategory>,
     pub cases: Vec<DiagnosticCase>,
@@ -537,6 +579,7 @@ pub struct CourseCatalog {
     pub crops: Vec<CropEntry>,
     pub fruits: Vec<FruitEntry>,
     pub animals: Vec<AnimalEntry>,
+    pub wild_plants: Vec<WildPlantEntry>,
     pub climates: Vec<ClimateZone>,
     pub diagnostics_categories: Vec<DiagnosticCategory>,
     pub diagnostics_cases: Vec<DiagnosticCase>,
@@ -548,6 +591,7 @@ pub struct CourseCatalog {
     pub crops_json: String,
     pub fruits_json: String,
     pub animals_json: String,
+    pub wild_plants_json: String,
     pub climates_json: String,
     pub calendar_json: String,
     pub diagnostics_json: String,
@@ -600,6 +644,14 @@ impl CourseCatalog {
         let animals_manifest: AnimalsManifest = toml::from_str(raw_animals)
             .map_err(|e| format!("Erreur de parsing dans content/animals.toml: {e}"))?;
         let mut animals = animals_manifest.animals;
+
+        let raw_wild_plants = CONTENT_DIR
+            .get_file("wild_plants.toml")
+            .and_then(|f| f.contents_utf8())
+            .ok_or("content/wild_plants.toml introuvable")?;
+        let wild_plants_manifest: WildPlantsManifest = toml::from_str(raw_wild_plants)
+            .map_err(|e| format!("Erreur de parsing dans content/wild_plants.toml: {e}"))?;
+        let mut wild_plants = wild_plants_manifest.wild_plants;
 
         let raw_diagnostics = CONTENT_DIR
             .get_file("diagnostics.toml")
@@ -1043,6 +1095,44 @@ impl CourseCatalog {
                 annotate_inline_glossary(&escape_html(&a.avoid_reason), &a.chapter_slug, &glossary);
         }
 
+        let mut seen_wild_slugs = HashSet::new();
+        for w in &mut wild_plants {
+            if !seen_wild_slugs.insert(w.slug.clone()) {
+                return Err(format!("Slug de plante sauvage dupliqué : {}", w.slug));
+            }
+            if !valid_chapters.contains(&w.chapter_slug) {
+                return Err(format!(
+                    "Fiche plante sauvage '{}' pointe vers un chapitre invalide : {}",
+                    w.name, w.chapter_slug
+                ));
+            }
+            if !w.image.is_empty() {
+                let img_path = format!("img/{}", w.image);
+                if !asset_exists(&img_path) {
+                    return Err(format!(
+                        "Illustration introuvable pour la plante sauvage '{}' : static/{img_path}",
+                        w.name
+                    ));
+                }
+                w.image_url = asset_url(&img_path);
+                referenced_images.insert(w.image.clone());
+            }
+            w.identification_html = annotate_inline_glossary(
+                &escape_html(&w.identification),
+                &w.chapter_slug,
+                &glossary,
+            );
+            w.uses_html =
+                annotate_inline_glossary(&escape_html(&w.uses), &w.chapter_slug, &glossary);
+            w.preparation_html =
+                annotate_inline_glossary(&escape_html(&w.preparation), &w.chapter_slug, &glossary);
+            w.safety_warning_html = annotate_inline_glossary(
+                &escape_html(&w.safety_warning),
+                &w.chapter_slug,
+                &glossary,
+            );
+        }
+
         let mut seen_diag_cats = HashSet::new();
         for cat in &diagnostics_categories {
             if !seen_diag_cats.insert(cat.id.as_str()) {
@@ -1291,6 +1381,16 @@ impl CourseCatalog {
                 "keywords": format!("{} {} {} {} {} {} {}", a.latin_name, a.category_label, a.origin, a.manure_or_service, a.production, a.regulation, a.vigilance),
             }));
         }
+        for w in &wild_plants {
+            search_items.push(serde_json::json!({
+                "kind": "sauvage",
+                "badge": format!("Plante sauvage · {}", w.category_label),
+                "title": w.name,
+                "snippet": format!("{} — {}", w.edibility_label, w.uses),
+                "url": format!("/plantes-sauvages#sauvage-{}", w.slug),
+                "keywords": format!("{} {} {} {} {} {} {}", w.latin_name, w.family, w.category_label, w.parts_used, w.identification, w.toxic_lookalikes.join(" "), w.safety_warning),
+            }));
+        }
         for s in &sheets {
             search_items.push(serde_json::json!({
                 "kind": "fiche",
@@ -1349,17 +1449,17 @@ impl CourseCatalog {
             "kind": "atelier",
             "badge": "Certification A4",
             "title": "Grand Examen Final « Maître du Sol Vivant »",
-            "snippet": "30 questions équilibrées sur les 21 modules pour obtenir votre diplôme imprimable A4.",
+            "snippet": "30 questions équilibrées sur les 25 modules pour obtenir votre diplôme imprimable A4.",
             "url": "/examen",
             "keywords": "examen diplome certificat evaluation 30 questions maitre sol vivant",
         }));
         search_items.push(serde_json::json!({
             "kind": "atelier",
             "badge": "Répertoire pratique",
-            "title": "Les 77 ateliers interactifs",
-            "snippet": "Simulateurs, diagnostics guidés, calculateurs d'arrosage, NPK, pépinière, plan de culture et rotation.",
+            "title": "Les 90 ateliers interactifs",
+            "snippet": "Simulateurs, diagnostics guidés, calculateurs d'arrosage, NPK, pépinière, plan de culture, savonnerie, levain, vannerie et autonomie.",
             "url": "/ateliers",
-            "keywords": "ateliers interactifs simulateurs calculateurs exercices pratiques",
+            "keywords": "ateliers interactifs simulateurs calculateurs exercices pratiques autonomie savon levain feu eau",
         }));
         search_items.push(serde_json::json!({
             "kind": "atelier",
@@ -1380,6 +1480,7 @@ impl CourseCatalog {
             "/legumes".into(),
             "/fruits".into(),
             "/animaux".into(),
+            "/plantes-sauvages".into(),
             "/diagnostic".into(),
             "/glossaire".into(),
             "/fiches".into(),
@@ -1399,6 +1500,7 @@ impl CourseCatalog {
             asset_url("js/page-crops.js"),
             asset_url("js/page-fruits.js"),
             asset_url("js/page-animals.js"),
+            asset_url("js/page-wild-plants.js"),
             asset_url("js/page-diagnostic.js"),
             asset_url("js/page-sheets.js"),
             asset_url("js/page-agenda.js"),
@@ -1430,6 +1532,9 @@ impl CourseCatalog {
         let animals_json = escape_json_for_script(
             &serde_json::to_string(&animals).unwrap_or_else(|_| "[]".into()),
         );
+        let wild_plants_json = escape_json_for_script(
+            &serde_json::to_string(&wild_plants).unwrap_or_else(|_| "[]".into()),
+        );
         let climates_json = escape_json_for_script(
             &serde_json::to_string(&climates).unwrap_or_else(|_| "[]".into()),
         );
@@ -1453,6 +1558,7 @@ impl CourseCatalog {
             crops,
             fruits,
             animals,
+            wild_plants,
             climates,
             diagnostics_categories,
             diagnostics_cases,
@@ -1464,6 +1570,7 @@ impl CourseCatalog {
             crops_json,
             fruits_json,
             animals_json,
+            wild_plants_json,
             climates_json,
             calendar_json,
             diagnostics_json,
@@ -1557,6 +1664,9 @@ fn validate_internal_markdown_links(
                 | "/bases-sciences"
                 | "/premiers-gestes"
                 | "/examen"
+                | "/fruits"
+                | "/animaux"
+                | "/plantes-sauvages"
         ) {
             return Err(format!(
                 "Route interne inconnue dans le chapitre {chapter_slug} : {target}"

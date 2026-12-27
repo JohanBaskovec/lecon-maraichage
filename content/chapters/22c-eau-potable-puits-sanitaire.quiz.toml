@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 22.3 — Eau potable, puits, pompage mécanique & sanitaire autonome"
+intro = "Cinq questions sur les limites réelles de chaque étape de potabilisation, la physique des pompes, la sécurité des puits et le cycle sanitaire des toilettes sèches."
+
+[[questions]]
+id = "eaupot-q1"
+kind = "choice"
+image = "eau-filtration-puits-belier.webp"
+prompt = "Quelle idée reçue dangereuse faut-il absolument déconstruire à propos d'un filtre à charbon actif seul ?"
+options = [
+  "Le charbon actif ne retire aucun goût ni aucune odeur de chlore.",
+  "Le charbon actif adsorbe goûts, odeurs, chlore et certains COV/pesticides, mais il NE bloque NI les bactéries NI les virus (il peut même devenir un nid bactérien s'il n'est pas remplacé) et NE retire PAS les nitrates.",
+  "Le charbon actif stérilise 100 % des virus et dessale automatiquement l'eau de mer.",
+  "Le charbon actif ne fonctionne qu'à une température supérieure à 100 °C."
+]
+correct_index = 1
+explanation = "Le charbon actif améliore nettement le goût et adsorbe le chlore et certains composés organiques, mais il n'est pas un désinfectant biologique (il laisse passer bactéries et virus et s'encrasse en biofilm s'il n'est pas renouvelé) et n'élimine pas les nitrates dissous."
+
+[[questions]]
+id = "eaupot-q2"
+kind = "choice"
+prompt = "Votre nappe phréatique se situe à 12 mètres sous le niveau du sol en été. Pourquoi une pompe à bras aspirante posée en surface ne remontera-t-elle jamais une seule goutte d'eau ?"
+options = [
+  "Parce que le tuyau d'aspiration est trop étroit pour laisser passer l'eau froide.",
+  "Parce qu'une pompe aspirante repose sur la pression atmosphérique (10,33 m théoriques, soit ~7 à 8 m pratiques maximum) : à 12 m, il faut impérativement une pompe immergée à tringle/piston ou une pompe à corde.",
+  "Parce qu'il est interdit en France de pomper sous 10 m avec une pompe manuelle.",
+  "Parce que l'eau souterraine à 12 m gèle dans le tuyau en plein été."
+]
+correct_index = 1
+explanation = "La pression atmosphérique ne peut pousser une colonne d'eau qu'à 10,33 m maximum dans le vide parfait (~7–8 m en pratique). Au-delà, on ne peut plus aspirer depuis la surface : il faut pousser ou remonter l'eau depuis le fond (pompe immergée à tringle ou pompe à corde)."
+
+[[questions]]
+id = "eaupot-q3"
+kind = "choice"
+image = "eau-filtration-puits-belier.webp"
+prompt = "Parmi ces procédés de traitement d'eau low-tech, lequel est le SEUL capable d'éliminer les nitrates, les sels dissous et les métaux lourds non volatils ?"
+options = [
+  "L'ébullition franche pendant 5 minutes.",
+  "La désinfection solaire SODIS pendant 6 heures.",
+  "La distillation solaire (évaporation puis condensation sur vitre inclinée, rendement ~1 à 3 L/m²/j).",
+  "Le filtre céramique 0,2 µm seul."
+]
+correct_index = 2
+explanation = "L'ébullition et SODIS inactivent les micro-organismes (bactéries, protozoaires, virus) mais ne retirent aucun sel ni nitrate (l'ébullition les concentre même légèrement). Seule la distillation laisse les nitrates, sels et métaux non volatils dans le bac d'évaporation."
+
+[[questions]]
+id = "eaupot-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour sécuriser un puits domestique en France, il faut déposer le formulaire Cerfa 13837*03 (ou via le téléservice DUPLOS) en mairie au moins 1 mois avant travaux, respecter ≥ 35 m vis-à-vis de toute fosse septique ou fumière, ne jamais creuser au-delà de 1,3 m sans blindage/cuvelage et ventiler contre le CO₂/H₂S."
+answer = true
+explanation = "Vrai ! Ces quatre piliers cumulent le cadre légal (Cerfa 13837*03 / DUPLOS + distance sanitaire ≥ 35 m + analyse ARS si eau potable) et les deux sécurités vitales de chantier (blindage/havage au-delà de 1,3 m contre les éboulements mortels, et ventilation + détecteur contre l'asphyxie au CO₂/H₂S)."
+
+[[questions]]
+id = "eaupot-q5"
+kind = "order"
+prompt = "Ordonnez du début à la fin les étapes d'une chaîne complète de potabilisation d'une eau de ruisseau trouble (hors pollution aux nitrates/métaux) :"
+steps = [
+  "Décantation et pré-filtration grossière (tissu serré / gravier) pour éliminer la turbidité (< 30 NTU)",
+  "Filtration fine (bio-sable ou céramique / microfiltration 0,1–0,2 µm) arrêtant protozoaires et bactéries",
+  "Passage optionnel sur charbon actif propre pour adsorber goûts, odeurs et certains composés organiques",
+  "Désinfection finale (ébullition franche 1 min ou 3 min > 2 000 m, ou SODIS 6 h plein soleil) pour éliminer aussi les virus"
+]
+explanation = "On clarifie toujours en premier pour protéger les filtres et rendre la désinfection efficace, puis on filtre mécaniquement/biologiquement, on affine éventuellement au charbon actif, et l'on termine par une désinfection capable d'inactiver les virus."

@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 24.4 — Terre crue, poterie, pierre sèche & colles"
+intro = "Cinq questions sur la formulation de la terre à bâtir, la carbonatation de la chaux, la sécurité de cuisson des oyas, la pierre sèche et les colles naturelles."
+
+[[questions]]
+id = "terr-q1"
+kind = "choice"
+image = "terre-crue-poterie-pierre.webp"
+prompt = "Que signifie la règle architecturale « de bonnes bottes et un bon chapeau » appliquée aux constructions en terre crue (torchis, bauge, adobe) ?"
+options = [
+  "Qu'il faut porter des bottes en caoutchouc et un chapeau de paille pendant le chantier",
+  "Qu'un mur en terre doit reposer sur un soubassement drainant/pierre hors remontées capillaires (bottes) et être abrité de la pluie battante par un généreux débord de toit (chapeau)",
+  "Qu'il faut enduire l'extérieur du mur avec du ciment Portland étanche",
+  "Qu'on ne peut construire en terre crue que dans les régions désertiques sans pluie"
+]
+correct_index = 1
+explanation = "La terre crue résiste des siècles si elle reste au sec : un soubassement en pierre (30–50 cm) bloque l'humidité du sol et les éclaboussures, tandis qu'un large débord de toit protège les façades."
+
+[[questions]]
+id = "terr-q2"
+kind = "choice"
+prompt = "Lors d'une cuisson primitive en fosse pour fabriquer des oyas d'irrigation en argile sauvage, pourquoi un préchauffage progressif au-dessus de 100 °C autour des braises (1 à 2 h) est-il vital avant de couvrir de bois vif ?"
+options = [
+  "Uniquement pour noircir joliment la poterie à la fumée",
+  "Parce qu'un pot sec au toucher contient encore de l'eau résiduelle et liée : chauffé trop vite, la vapeur d'eau sous pression fait exploser les parois",
+  "Pour faire fondre la silice et rendre l'oya totalement imperméable comme du verre",
+  "Pour que l'argile absorbe davantage d'humidité avant la cuisson"
+]
+correct_index = 1
+explanation = "Tant que toute l'eau résiduelle n'a pas été évacuée doucement au-delà de 100 °C, une montée brutale en température vaporise l'eau piégée dans les pores de l'argile et fait éclater la poterie."
+
+[[questions]]
+id = "terr-q3"
+kind = "boolean"
+image = "terre-crue-poterie-pierre.webp"
+prompt = "Vrai ou Faux : Dans un muret en pierre sèche retenant un talus, on évite absolument les « coups de sabre » (joints verticaux alignés) et l'on place des boutisses longues traversantes ainsi qu'un drainage en cailloux à l'arrière."
+answer = true
+explanation = "Vrai ! Croiser les joints (« une sur deux, deux sur une »), lier le mur en profondeur par des boutisses, donner un fruit de 10–15 % et drainer l'eau derrière le muret assurent sa tenue séculaire."
+
+[[questions]]
+id = "terr-q4"
+kind = "choice"
+prompt = "Dans la recette de la colle de caséine (colle au lait) destinée au travail du bois, quel ingrédient alcalin transforme le caillé pressé de lait écrémé en un caséinate de calcium très résistant à l'eau ?"
+options = [
+  "De l'huile de lin crue",
+  "Une petite quantité de chaux éteinte Ca(OH)₂",
+  "Du sucre en poudre chauffé à 70 °C",
+  "Du charbon de bois pilé"
+]
+correct_index = 1
+explanation = "En milieu fortement alcalin apporté par la chaux éteinte Ca(OH)₂, les protéines de caséine forment un caséinate de calcium qui durcit en une colle à bois remarquablement résistante à l'eau."
+
+[[questions]]
+id = "terr-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre exact les étapes pour fabriquer et cuire une oya d'irrigation poreuse à partir d'argile sauvage :"
+steps = [
+  "Purifier l'argile sauvage par lévigation (décantation à l'eau pour séparer cailloux et gros graviers)",
+  "Pétrir la pâte avec 15 à 25 % de dégraissant (sable fin ou chamotte) puis façonner l'oya au colombin sans bulle d'air",
+  "Sécher lentement à l'ombre à l'abri des courants d'air pendant 1 à 2 semaines",
+  "Préchauffer progressivement autour des braises (> 100 °C pendant 1–2 h) puis cuire en fosse à 700–850 °C et laisser refroidir lentement"
+]
+explanation = "La lévigation nettoie l'argile, le dégraissant évite les fissures au retrait et aux chocs thermiques, le séchage lent évite les craquelures, et le préchauffage progressif > 100 °C empêche l'explosion par vapeur lors de la cuisson."

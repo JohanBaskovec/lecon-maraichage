@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 25.1 — Météorologie de terrain & orientation sans électronique"
+intro = "Cinq questions pour vérifier votre lecture du baromètre, des nuages, des gelées radiatives et vos repères d'orientation au Soleil et aux étoiles."
+
+[[questions]]
+id = "met-q1"
+kind = "choice"
+image = "meteo-ciel-orientation-soleil.webp"
+prompt = "En observant votre baromètre anéroïde calé sur votre altitude locale, quel signal annonce le plus sûrement l'arrivée imminente d'une perturbation venteuse et pluvieuse ?"
+options = [
+  "Une chute rapide de la pression supérieure à 4 hPa en 3 heures",
+  "Une pression stable à 1010 hPa depuis 48 heures",
+  "Une hausse régulière de +3 hPa en 3 heures",
+  "Une valeur absolue de 995 hPa non corrigée dans un jardin situé à 500 m d'altitude"
+]
+correct_index = 0
+explanation = "En météorologie de terrain, la tendance prime sur la valeur absolue : une baisse brutale de plus de 4 hPa en 3 h signale l'approche rapide d'une dépression active (vent fort, pluie ou grain). À 500 m d'altitude, une pression brute non corrigée autour de 955–960 hPa est simplement normale !"
+
+[[questions]]
+id = "met-q2"
+kind = "choice"
+image = "meteo-ciel-orientation-soleil.webp"
+prompt = "Pour trouver le Sud en France métropolitaine avec une montre à aiguilles en plein mois de juillet (heure d'été UTC+2), quelle étape est impérative avant de pointer la petite aiguille vers le Soleil ?"
+options = [
+  "Ajouter +2 heures à l'heure affichée sur la montre",
+  "Convertir d'abord l'heure légale en heure solaire locale en retranchant 2 heures (plus l'ajustement fin de longitude), puis prendre la bissectrice entre cette aiguille et le 12",
+  "Pointer directement la grande aiguille des minutes vers le Soleil sans corriger l'heure",
+  "Vérifier de quel côté pousse la mousse sur les arbres les plus proches"
+]
+correct_index = 1
+explanation = "En heure d'été (UTC+2), l'heure légale française a environ 2 heures d'avance sur le Soleil (1 heure en hiver). Sans retrancher 2 h (et ajuster selon la longitude), l'erreur d'orientation atteint environ 30° !"
+
+[[questions]]
+id = "met-q3"
+kind = "choice"
+prompt = "Pourquoi une nuit d'avril parfaitement claire, sans nuages, sans vent et à air sec (point de rosée ≤ 0 °C) présente-t-elle un risque maximal de gelée au ras du potager juste avant l'aube ?"
+options = [
+  "Parce que la pleine lune émet un rayonnement infrarouge froid qui brûle les bourgeons",
+  "Parce que le sol rayonne sa chaleur en infrarouge vers l'espace sans couverture nuageuse, que l'absence de vent laisse l'air froid dense stagner au ras du sol et que la condensation tarde à freiner la baisse thermique",
+  "Parce que les Saints de Glace provoquent un refroidissement magnétique systématique",
+  "Parce que l'effet de foehn fait chuter brutalement la température sous les nuages"
+]
+correct_index = 1
+explanation = "C'est la physique de la gelée radiative : sans nuages pour renvoyer l'infrarouge ni vent pour brasser l'air, la température au sol dégringole jusqu'au point de rosée (et au-delà vers l'aube). La Lune n'y est pour rien !"
+
+[[questions]]
+id = "met-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Dans l'hémisphère Nord, observer la face des troncs d'arbres couverte de mousse est une méthode fiable pour repérer le Nord géographique."
+answer = false
+explanation = "Faux ! Les mousses poussent simplement du côté le plus humide et le plus ombragé du tronc : souvent face aux vents pluvieux dominants (Ouest / Sud-Ouest en France) ou à l'ombre d'un arbre voisin. Utilisez plutôt le bâton d'ombre, la montre en heure solaire ou l'Étoile Polaire."
+
+[[questions]]
+id = "met-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre chronologique la séquence nuageuse typique annonçant l'arrivée d'un front chaud sur 24 à 36 heures, suivie d'un orage convectif de fin de journée :"
+steps = [
+  "Cirrus en filaments de glace à haute altitude (6–12 km)",
+  "Cirrostratus en voile laiteux formant un halo autour du Soleil ou de la Lune",
+  "Altostratus gris épaissi masquant le Soleil avant les pluies continues",
+  "Cumulonimbus à enclume atteignant la tropopause (orage, rafales et risque de grêle)"
+]
+explanation = "L'arrivée classique d'un front chaud suit l'épaississement progressif cirrus → cirrostratus (halo) → altostratus → nimbostratus (pluies continues). Le cumulonimbus à enclume correspond, lui, à une instabilité convective profonde (orage, grêle, foudre)."

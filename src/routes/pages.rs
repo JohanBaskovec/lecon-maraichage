@@ -3,6 +3,7 @@ use crate::auth::current_user;
 use crate::content::{
     escape_json_for_script, AnimalEntry, ChapterPage, ClimateZone, CropEntry, DiagnosticCase,
     DiagnosticCategory, FruitEntry, GlossaryEntry, MemoSheet, ModuleView, MonthGuide, QuizQuestion,
+    WildPlantEntry,
 };
 use crate::db::{ChallengeSummary, GardenProfile, User, UserProgress};
 use crate::AppState;
@@ -28,6 +29,7 @@ pub struct AssetLinks {
     pub page_crops_js: String,
     pub page_fruits_js: String,
     pub page_animals_js: String,
+    pub page_wild_plants_js: String,
     pub page_diagnostic_js: String,
     pub page_sheets_js: String,
     pub page_agenda_js: String,
@@ -50,6 +52,7 @@ impl AssetLinks {
             page_crops_js: asset_url("js/page-crops.js"),
             page_fruits_js: asset_url("js/page-fruits.js"),
             page_animals_js: asset_url("js/page-animals.js"),
+            page_wild_plants_js: asset_url("js/page-wild-plants.js"),
             page_diagnostic_js: asset_url("js/page-diagnostic.js"),
             page_sheets_js: asset_url("js/page-sheets.js"),
             page_agenda_js: asset_url("js/page-agenda.js"),
@@ -255,6 +258,21 @@ struct AnimalsTemplate<'a> {
     user: Option<User>,
     animals: &'a [AnimalEntry],
     animals_json: &'a str,
+}
+
+#[derive(Template)]
+#[template(path = "wild_plants.html")]
+struct WildPlantsTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
+    wild_plants: &'a [WildPlantEntry],
+    wild_plants_json: &'a str,
 }
 
 #[derive(Template)]
@@ -709,6 +727,23 @@ pub async fn animals(State(state): State<AppState>, jar: CookieJar) -> Response 
     })
 }
 
+pub async fn wild_plants(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let canonical_url = abs_url(&state.config.site_origin, "/plantes-sauvages");
+    render_template(WildPlantsTemplate {
+        page_title: "Répertoire des plantes sauvages comestibles & utiles — L'Atelier du Sol Vivant",
+        meta_description: "Trente-six fiches botaniques illustrées à l'aquarelle : plantes sauvages comestibles, baumes, vannerie, cordage, feu, lessive, teinture et sosies toxiques à éviter.",
+        canonical_url,
+        og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "sauvages",
+        user,
+        wild_plants: &state.catalog.wild_plants,
+        wild_plants_json: &state.catalog.wild_plants_json,
+    })
+}
+
 pub async fn diagnostic(State(state): State<AppState>, jar: CookieJar) -> Response {
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     let canonical_url = abs_url(&state.config.site_origin, "/diagnostic");
@@ -1028,7 +1063,7 @@ pub async fn exam(State(state): State<AppState>, jar: CookieJar) -> Response {
     let canonical_url = abs_url(&state.config.site_origin, "/examen");
     render_template(ExamTemplate {
         page_title: "Grand Examen Final « Maître du Sol Vivant » — L'Atelier du Sol Vivant",
-        meta_description: "Évaluez votre maîtrise des 21 modules de maraîchage biologique sur 30 questions équilibrées et générez votre diplôme imprimable au format A4.",
+        meta_description: "Évaluez votre maîtrise des 25 modules de maraîchage biologique et d'autonomie sur 30 questions équilibrées et générez votre diplôme imprimable au format A4.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -1047,6 +1082,7 @@ fn atelier_theme_for_module(module_number: usize) -> (&'static str, &'static str
         6 | 10 | 14 | 17 => ("eau", "Eau, Climat & Abris"),
         2 | 5 | 7 | 8 | 13 => ("plan", "Outils, Plan & Santé"),
         21 => ("animaux", "Animaux & Produits"),
+        22..=25 => ("autonomie", "Autonomie & Savoir-Faire"),
         _ => ("pro", "Micro-ferme & Conserves"),
     }
 }
@@ -1103,7 +1139,7 @@ pub async fn ateliers(State(state): State<AppState>, jar: CookieJar) -> Response
 
     render_template(AteliersTemplate {
         page_title: "Tous les ateliers & calculateurs interactifs — L'Atelier du Sol Vivant",
-        meta_description: "Index complet et filtrable des 77 ateliers pratiques, simulateurs et calculateurs agronomiques du cours de maraîchage biologique manuel.",
+        meta_description: "Index complet et filtrable des 90 ateliers pratiques, simulateurs et calculateurs agronomiques et d'autonomie du cours de maraîchage biologique manuel.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -1163,6 +1199,7 @@ pub async fn sitemap_xml(State(state): State<AppState>) -> Response {
         ("/legumes", "0.9"),
         ("/fruits", "0.9"),
         ("/animaux", "0.9"),
+        ("/plantes-sauvages", "0.9"),
         ("/diagnostic", "0.9"),
         ("/bases-sciences", "0.85"),
         ("/glossaire", "0.8"),

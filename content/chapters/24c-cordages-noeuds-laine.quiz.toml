@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 24.3 — Cordages végétaux, nœuds, laine & teintures"
+intro = "Cinq questions sur la physique du toronnage en torsion inverse, les nœuds de terrain, le feutrage de la laine et la chimie du mordançage."
+
+[[questions]]
+id = "cord-q1"
+kind = "choice"
+image = "cordage-ortie-noeuds-laine.webp"
+prompt = "Pourquoi la technique de torsion inverse (« reverse wrap ») empêche-t-elle une corde en fibres d'ortie ou de tilleul de se dérouler toute seule ?"
+options = [
+  "Parce que la sève de l'ortie agit comme une colle instantanée",
+  "Parce que chaque brin est tordu dans un sens (ex. horaire) puis croisé avec l'autre en sens opposé (anti-horaire) : les deux couples de détorsion s'opposent et verrouillent la corde",
+  "Parce qu'on fait un nœud d'arrêt tous les 5 centimètres",
+  "Parce que les fibres sont chauffées au feu pour fondre ensemble"
+]
+correct_index = 1
+explanation = "Chaque brin tordu individuellement cherche à se détordre en sens inverse, tandis que l'assemblage des deux brins cherche à se dérouler dans l'autre sens : ces deux forces élastiques s'équilibrent et maintiennent la corde fermement serrée."
+
+[[questions]]
+id = "cord-q2"
+kind = "choice"
+prompt = "Vous devez former une boucle fixe au bout d'une corde qui subira une très forte traction, tout en pouvant la défaire facilement à la main ensuite. Quel nœud choisissez-vous ?"
+options = [
+  "Le nœud simple doublé",
+  "Le nœud de chaise (bowline)",
+  "Le nœud de pêcheur double",
+  "Le brêlage carré"
+]
+correct_index = 1
+explanation = "Le nœud de chaise est le roi des boucles fixes : il ne glisse pas, ne serre pas ce qu'il entoure et se « casse » (se défait) sans effort même après une charge énorme."
+
+[[questions]]
+id = "cord-q3"
+kind = "boolean"
+image = "cordage-ortie-noeuds-laine.webp"
+prompt = "Vrai ou Faux : Pour laver de la laine brute destinée à être filée au fuseau, il faut la frotter vigoureusement dans de l'eau bouillante savonneuse puis la rincer à l'eau froide pour bien dégraisser le suint."
+answer = false
+explanation = "Faux ! Chaleur excessive + frottement + choc thermique + savon ouvrent et emboîtent irréversiblement les écailles de kératine : la laine feutre en boule impossible à filer ! Pour filer, on trempe doucement à 50–60 °C sans frotter et on rince à la même température."
+
+[[questions]]
+id = "cord-q4"
+kind = "choice"
+prompt = "En teinture végétale grand teint sur laine avec des pelures d'oignon ou de la garance, quel est le rôle de l'alun de potassium KAl(SO₄)₂ (dosé à 10–15 % du poids de fibre sèche) ?"
+options = [
+  "Blanchir la laine avant la teinture",
+  "Servir de mordant chimique pour lier durablement les pigments végétaux à la fibre et éviter qu'ils ne partent au lavage",
+  "Faire feutrer la laine plus rapidement",
+  "Assombrir systématiquement toutes les couleurs en noir"
+]
+correct_index = 1
+explanation = "Contrairement aux plantes très riches en tanins comme le brou de noix (teinture directe), la majorité des plantes tinctoriales exigent un mordançage à l'alun (et un bain de tanin préalable sur coton/lin) pour fixer solidement le pigment."
+
+[[questions]]
+id = "cord-q5"
+kind = "order"
+prompt = "Remettez dans le bon ordre les étapes pour transformer une toison de brebis brute en un fil de laine équilibré prêt à tricoter :"
+steps = [
+  "Trier la toison (garder dos/flancs propres ; mettre le ventre souillé en paillage au potager)",
+  "Laver par trempages doux à 50–60 °C sans frotter ni tordre, rincer à même température et sécher à plat",
+  "Carder la laine sèche pour ouvrir et aligner les fibres",
+  "Filer un brin simple au fuseau suspendu puis retordre deux fils ensemble en sens inverse"
+]
+explanation = "Ce cheminement préserve l'intégrité des écailles sans feutrer la fibre ; le retordage final en sens inverse équilibre la torsion pour obtenir un fil souple et durable."

@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 22.2 — Cuisson sobre, bois énergie, biochar & kit solaire 12 V"
+intro = "Cinq questions sur la marmite norvégienne, le PCI du bois selon son humidité, la charge du biochar, la physique du Zeer pot et le dimensionnement solaire 12 V."
+
+[[questions]]
+id = "ener-q1"
+kind = "choice"
+image = "cuisson-marmite-four-solaire.webp"
+prompt = "Pourquoi un bois vert à 50 % d'humidité sur brut ne délivre-t-il qu'environ 2,1 kWh/kg (et < 2,0 kWh/kg au-delà de 53 %, contre ≈ 4,0 kWh/kg pour du bois sec à H < 20 %) ?"
+options = [
+  "Parce que le bois vert ne contient pas encore de lignine ni de cellulose.",
+  "Parce qu'il contient moitié moins de matière sèche par kilo ET que la combustion gaspille ~2 442 kJ/kg d'eau (à 25 °C) rien que pour vaporiser l'humidité, refroidissant le foyer et créant bistre et particules fines.",
+  "Uniquement parce que l'écorce du bois vert empêche la lumière d'entrer dans le poêle.",
+  "Parce que le bois sec absorbe du dioxygène supplémentaire pendant son stockage."
+]
+correct_index = 1
+explanation = "Deux effets se cumulent : moitié moins de matière combustible par kilo et forte énergie engloutie par la chaleur latente de vaporisation de l'eau (~2 442 kJ/kg à 25 °C selon EN ISO 18125, 2 257 kJ/kg à 100 °C). Le foyer refroidi brûle mal, dégage des particules fines et dépose du bistre/créosote inflammable dans le conduit."
+
+[[questions]]
+id = "ener-q2"
+kind = "choice"
+prompt = "Avant d'incorporer au potager du biochar tout juste produit dans une fosse Kon-Tiki, quelle étape agronomique est indispensable et pourquoi ?"
+options = [
+  "Le laisser sécher au soleil 2 ans afin qu'il devienne parfaitement stérile.",
+  "Le broyer puis le charger en nutriments (compostage actif, urine diluée ou purin) : brut, le biochar adsorbe d'abord les nitrates du sol et risque de provoquer une faim d'azote.",
+  "Le mélanger à de la chaux vive et à de l'eau de Javel pour ouvrir ses pores.",
+  "Aucune préparation n'est nécessaire : plus il est brut et poudreux, plus il nourrit immédiatement les tomates."
+]
+correct_index = 1
+explanation = "La structure microporeuse vierge du biochar fraîchement pyrolysé agit comme une éponge à cations et nitrates : non chargé, il concurrence les racines la première saison. Le charger au compost, au purin ou à l'urine diluée le transforme en réserve fertile durable."
+
+[[questions]]
+id = "ener-q3"
+kind = "choice"
+image = "cuisson-marmite-four-solaire.webp"
+prompt = "Dans quelles conditions climatiques un frigo du désert (Zeer pot en terre cuite + sable humide) refroidit-il réellement vos légumes de −8 à −12 °C ?"
+options = [
+  "En cave humide et fermée (> 80 % d'humidité relative) pour que le sable ne sèche jamais.",
+  "Par air chaud et sec (< 35–40 % d'humidité relative), à l'ombre et dans un courant d'air : au-dessus de 70 % HR, l'évaporation s'arrête et le gain devient quasi nul.",
+  "Uniquement en plein soleil direct avec un pot vernissé étanche.",
+  "Avec exactement la même efficacité de −10 °C sous tous les climats, même pluvieux."
+]
+correct_index = 1
+explanation = "Le Zeer pot repose sur la chaleur latente de vaporisation de l'eau à travers la terre cuite poreuse non vernissée. Si l'air ambiant est déjà humide (> 70 % HR), l'eau ne peut presque plus s'évaporer et le dispositif perd toute efficacité."
+
+[[questions]]
+id = "ener-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Dans un petit kit solaire 12 V, les tensions sont trop faibles pour présenter un risque d'incendie, ce qui rend le fusible près de la batterie inutile."
+answer = false
+explanation = "Faux ! Une batterie 12 V (plomb ou LiFePO₄) peut débiter des centaines d'ampères lors d'un court-circuit et enflammer un câble en quelques secondes. Un fusible calibré placé au plus près (< 15 cm) de la borne positive (+) de la batterie est absolument vital."
+
+[[questions]]
+id = "ener-q5"
+kind = "order"
+prompt = "Classez dans le bon ordre les étapes d'une cuisson sûre et économe à la marmite norvégienne :"
+steps = [
+  "Porter la marmite remplie au moins aux 2/3 et couverte à ébullition franche pendant 5 à 10 minutes",
+  "Transférer immédiatement la marmite fermée dans une caisse garnie de 10 à 15 cm d'isolant sur les 6 faces sans poche d'air",
+  "Laisser cuire doucement entre 80 et 95 °C sans ouvrir le couvercle (50 à 70 % d'économie d'énergie)",
+  "Vérifier que le plat reste au-dessus de 60 °C (hors zone de multiplication bactérienne 5–60 °C) avant de servir ou refroidir rapidement"
+]
+explanation = "La cuisson des légumes et légumineuses s'effectue entre 80 et 95 °C : une courte ébullition initiale suivie d'une excellente isolation économise 50 à 70 % d'énergie, à condition de ne jamais laisser le plat stagner sous 60 °C."

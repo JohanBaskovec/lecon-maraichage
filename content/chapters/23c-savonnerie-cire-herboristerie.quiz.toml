@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 23.3 — Savonnerie à froid, cendre, cire & herboristerie"
+intro = "Cinq questions sur les indices SAP et la sécurité de la soude caustique, la lessive à la cendre, la cire d'abeille et les précautions pharmacologiques des plantes."
+
+[[questions]]
+id = "sav-q1"
+kind = "choice"
+image = "savon-froid-cendre-bougies.webp"
+prompt = "Lors de la préparation de la lessive de soude en saponification à froid, quelle règle de sécurité chimique est absolument vitale ?"
+options = [
+  "Verser l'eau bouillante directement sur les perles de soude dans une casserole en aluminium",
+  "Porter lunettes fermées et gants nitrile, verser TOUJOURS la soude lentement DANS l'eau froide, et utiliser uniquement de l'inox, du verre borosilicate ou du PEHD/PP (JAMAIS d'aluminium)",
+  "Remplacer la soude (NaOH) par le même poids de potasse (KOH) pour obtenir un savon encore plus dur",
+  "Utiliser le savon dès 24 heures après le démoulage sans attendre la cure"
+]
+correct_index = 1
+explanation = "Verser l'eau dans la soude risque de provoquer des projections caustiques bouillantes, et l'aluminium réagit violemment avec NaOH en dégageant du dihydrogène inflammable (H₂). La cure de 4 à 6 semaines est ensuite obligatoire."
+
+[[questions]]
+id = "sav-q2"
+kind = "choice"
+prompt = "Vous formulez un savon 100 % huile d'olive (500 g, indice SAP = 0,134 g NaOH/g) avec un surgraissage de 6 %. Quelle masse exacte de soude caustique (NaOH) devez-vous peser ?"
+options = [
+  "67,0 g (soit 500 × 0,134 sans surgraissage)",
+  "63,0 g (soit 500 × 0,134 × 0,94 = 62,98 g)",
+  "86,0 g (comme pour de l'huile de coco)",
+  "33,5 g"
+]
+correct_index = 1
+explanation = "La masse théorique à 0 % de surgraissage est 500 × 0,134 = 67,0 g. Avec un surgraissage de 6 %, on multiplie par (1 − 0,06) = 0,94, soit 62,98 g (≈ 63,0 g) de NaOH : zéro soude libre garantie."
+
+[[questions]]
+id = "sav-q3"
+kind = "choice"
+image = "savon-froid-cendre-bougies.webp"
+prompt = "Pourquoi la lessive à la cendre de bois (riche en carbonate de potassium K₂CO₃, pH ~10,5–11,5) ne doit-elle PAS être utilisée pour laver les pulls en laine ou la soie ?"
+options = [
+  "Parce qu'elle ne dissout pas du tout les graisses",
+  "Parce que son alcalinité élevée attaque et fragilise la kératine (protéines) des fibres animales",
+  "Parce que le carbonate de potassium gèle à 20 °C",
+  "Uniquement parce qu'elle sent trop la lavande"
+]
+correct_index = 1
+explanation = "Les fibres protéiques animales (laine, soie) sont dégradées par les milieux fortement alcalins (pH > 9). Réservez la lessive à la cendre au coton, au lin et aux textiles courants, et neutralisez le rinçage au vinaigre blanc dans le bac adoucissant."
+
+[[questions]]
+id = "sav-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : La consoude officinale (Symphytum officinale) contient des alcaloïdes pyrrolizidiniques hépatotoxiques et doit être strictement réservée à un usage EXTERNE sur peau saine non ouverte, tandis que le millepertuis est photosensibilisant en cutané et puissant inducteur enzymatique (CYP450) réduisant l'efficacité de nombreux médicaments en interne."
+answer = true
+explanation = "Vrai ! Ce sont deux règles pharmacologiques fondamentales en herboristerie domestique : jamais de consoude par voie interne ni sur plaie ouverte, et vigilance stricte face au soleil et aux interactions médicamenteuses avec le millepertuis."
+
+[[questions]]
+id = "sav-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre chronologique les 4 étapes de fabrication d'un savon saponifié à froid sûr pour la peau :"
+steps = [
+  "Calculer la masse exacte de NaOH à partir des indices SAP de chaque huile et du taux de surgraissage (5–8 %)",
+  "Équipé de lunettes et gants nitrile, verser la soude dans l'eau froide (récipient inox/verre/PEHD) et amener lessive et huiles vers 35–45 °C",
+  "Mixer jusqu'à la trace, mouler, isoler 24 h (phase de gel) puis découper avec des gants à 24–48 h",
+  "Laisser sécher en cure obligatoire pendant 4 à 6 semaines dans un local ventilé et contrôler le pH final (~9–10) avant usage"
+]
+explanation = "Calcul SAP exact → dissolution sécurisée soude dans l'eau → mixage à la trace, moulage et découpe → cure complète de 4 à 6 semaines."

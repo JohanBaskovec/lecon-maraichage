@@ -1,0 +1,61 @@
+title = "Contrôle du chapitre 25.2 — Autonomie réaliste, feuille de route sur 3 ans & entraide"
+intro = "Cinq questions de synthèse pour distinguer autonomie choisie et mythe autarcique, prioriser les savoir-faire à fort levier et ancrer les lignes rouges de sécurité."
+
+[[questions]]
+id = "aut-q1"
+kind = "choice"
+image = "autonomie-realiste-atelier-collectif.webp"
+prompt = "Pourquoi le mythe de l'autarcie individuelle complète (produire seul 100 % de sa nourriture, ses vêtements, ses outils et son énergie) est-il irréaliste et historiquement faux ?"
+options = [
+  "Parce qu'il exige plusieurs hectares et plus de 60–70 h/semaine de travail physique 365 j/an sans filet de sécurité ; historiquement, les villages ont toujours vécu d'entraide et de spécialisation (forgeron, meunier, four banal, échanges)",
+  "Parce que le potager sur sol vivant ne peut produire aucun légume frais sans tracteur",
+  "Parce que la loi française interdit de faire son pain au levain ou son savon chez soi",
+  "Parce que la mutualisation entre voisins augmente toujours le temps de travail de chacun"
+]
+correct_index = 0
+explanation = "Aucun paysan n'a jamais vécu en autarcie solitaire ! La résilience durable repose sur l'autonomie choisie (maîtriser chez soi les gestes à fort levier) combinée à un réseau local d'entraide et de mutualisation."
+
+[[questions]]
+id = "aut-q2"
+kind = "choice"
+image = "autonomie-realiste-atelier-collectif.webp"
+prompt = "Parmi ces combinaisons de savoir-faire, laquelle offre le meilleur rapport gain d'autonomie / temps investi et sécurité pour démarrer dès l'Année 1 ?"
+options = [
+  "Acheter immédiatement une vache laitière, creuser un puits de 8 m à la main et installer une forge complète",
+  "Installer la récupération d'eau de pluie, 4 planches permanentes paillées, le pain au levain, la lactofermentation, la marmite norvégienne et l'affûtage des 6 outils",
+  "Filer et tisser intégralement tous les vêtements de la famille avant de planter un seul légume",
+  "Mettre en conserve des haricots verts au bain-marie à 100 °C sans autoclave"
+]
+correct_index = 1
+explanation = "Ces 5 piliers d'Année 1 (eau, 4 planches paillées, levain/lactofermentation, marmite norvégienne, entretien des 6 outils) offrent un levier considérable pour seulement 3 à 5 h par semaine et sans risque majeur."
+
+[[questions]]
+id = "aut-q3"
+kind = "choice"
+prompt = "Parmi ces règles de sécurité du Cycle 4, laquelle est strictement exacte et non négociable ?"
+options = [
+  "En savonnerie à froid, il faut toujours verser l'eau froide sur les perles de soude caustique (NaOH) sèches",
+  "Pour les légumes peu acides (pH > 4,6), la stérilisation exige un autoclave sous pression (116–121 °C) car le bain-marie à 100 °C ne détruit pas les spores de Clostridium botulinum",
+  "La congélation domestique à −18 °C détruit systématiquement les œufs d'échinococcose alvéolaire sur les baies sauvages",
+  "On peut recharger un réchaud à alcool dès que l'on ne voit plus de flamme en plein soleil"
+]
+correct_index = 1
+explanation = "La ligne rouge du pH 4,6 est absolue contre le botulisme ! En revanche : on verse toujours la soude DANS l'eau froide (jamais l'inverse), la congélation à −18 °C ne tue PAS les œufs d'échinococcose (cuisson ≥ 60–70 °C requise), et la flamme d'alcool est quasi invisible en plein jour."
+
+[[questions]]
+id = "aut-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Mutualiser avec 4 ou 5 voisins un autoclave, un pressoir à pommes, un broyeur ou un four à pain partagé réduit à la fois les coûts, l'encombrement et le risque d'épuisement tout en renforçant la résilience locale."
+answer = true
+explanation = "Vrai ! La mutualisation d'équipements utilisés quelques jours par an (et le partage des chauffes de four à pain ou des journées de chantier) est l'un des leviers les plus intelligents de l'autonomie réaliste."
+
+[[questions]]
+id = "aut-q5"
+kind = "order"
+prompt = "Classez ces étapes dans l'ordre logique de la feuille de route progressive sur 3 ans proposée dans le chapitre :"
+steps = [
+  "Année 1 (Socle vital) : récupération d'eau de pluie, 4 planches paillées, pain au levain, lactofermentation, marmite norvégienne et affûtage des 6 outils",
+  "Année 2 (Transformation & sobriété) : conserves sûres (pH 4,6) / séchoir solaire, savon à froid, cueillette des 10 plantes sûres, bois sec < 20 % et premiers plessis/manches",
+  "Année 3 (Pérennité & réseau) : verger-potager, graines reproductibles, petit élevage choisi si présence 365 j/an, petit kit solaire 12 V et cercle d'entraide / four partagé"
+]
+explanation = "Avancer par paliers annuels (Socle vital → Transformation & sobriété → Pérennité & réseau) permet d'ancrer solidement chaque pratique avant d'en ajouter de nouvelles, sans jamais basculer dans la surcharge."

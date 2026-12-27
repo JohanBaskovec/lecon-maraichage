@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1344px; height: 756px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1344px; height: 756px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art { position: absolute; object-fit: contain; mix-blend-mode: multiply; }
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+
+.art-main { left: 56px; top: 100px; width: 1232px; height: 410px; }
+</style></head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <img class="art art-main" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    
+    <text x="672" y="48" text-anchor="middle" class="serif" font-size="27" font-weight="600" letter-spacing="0.8" fill="#2A2018">CUEILLETTE SAUVAGE : NE JAMAIS CONFONDRE L'AIL DES OURS !</text>
+    <text x="672" y="73" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Trois espèces printanières de sous-bois aux feuilles ressemblantes : 1 comestible et 2 plantes mortelles</text>
+    <line x1="300" y1="87" x2="646" y2="87" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 87 Q 672 79 688 87 Q 672 95 656 87 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="87" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="87" x2="1044" y2="87" stroke="#B7A892" stroke-width="1.2"/>
+    
+    
+    <g transform="translate(52, 514)">
+      <rect x="0" y="0" width="384" height="164" rx="8" fill="#EEF4EC" stroke="#4B7650" stroke-width="1.25"/>
+      <text x="14" y="21" class="serif" font-size="14.5" font-weight="700" fill="#26482B">✓ AIL DES OURS (Allium ursinum) — Comestible</text>
+      <text x="14" y="39" class="sans" font-size="12.6" fill="#3B593F">• Feuilles souples sur pétioles INDIVIDUELS fins</text><text x="14" y="57" class="sans" font-size="12.6" fill="#3B593F">• Face inférieure mate (dessus brillant)</text><text x="14" y="75" class="sans" font-size="12.6" fill="#3B593F">• Forte odeur d'ail dès froissement (nettoyer ses doigts !)</text><text x="14" y="93" class="sans" font-size="12.6" fill="#3B593F">• Ombelle de fleurs blanches en étoiles à 6 pointes</text><text x="14" y="111" class="sans" font-size="12.6" fill="#3B593F">• Bulbe blanc allongé et fin — cueillir feuille par feuille</text>
+    </g>
+    
+    <g transform="translate(476, 514)">
+      <rect x="0" y="0" width="392" height="164" rx="8" fill="#FDF1ED" stroke="#B34B36" stroke-width="1.25"/>
+      <text x="14" y="21" class="serif" font-size="14.5" font-weight="700" fill="#8A2D1D">✗ MUGUET (Convallaria majalis) — MORTEL</text>
+      <text x="14" y="39" class="sans" font-size="12.6" fill="#683328">• Feuilles fermes, coriaces, EMBOÎTÉES par 2 autour</text><text x="14" y="57" class="sans" font-size="12.6" fill="#683328">  de la tige (base engainante, jamais de pétiole fin)</text><text x="14" y="75" class="sans" font-size="12.6" fill="#683328">• Zéro odeur d'ail au froissement</text><text x="14" y="93" class="sans" font-size="12.6" fill="#683328">• Clochettes blanches pendantes (hétérosides cardiaques)</text><text x="14" y="111" class="sans" font-size="12.6" fill="#683328">• ⚠ Pousse souvent dans les MÊMES sous-bois !</text>
+    </g>
+    
+    <g transform="translate(904, 514)">
+      <rect x="0" y="0" width="388" height="164" rx="8" fill="#FDF1ED" stroke="#B34B36" stroke-width="1.25"/>
+      <text x="14" y="21" class="serif" font-size="14.5" font-weight="700" fill="#8A2D1D">✗ COLCHIQUE (Colchicum autumnale) — MORTEL</text>
+      <text x="14" y="39" class="sans" font-size="12.6" fill="#683328">• Feuilles très épaisses, rigides, charnues, SANS pétiole</text><text x="14" y="57" class="sans" font-size="12.6" fill="#683328">• Poussent en rosette dressée autour d'une capsule centrale</text><text x="14" y="75" class="sans" font-size="12.6" fill="#683328">• Aucune odeur d'ail ; floraison violette en automne</text><text x="14" y="93" class="sans" font-size="12.6" fill="#683328">• Contient de la colchicine (poison cellulaire foudroyant)</text><text x="14" y="111" class="sans" font-size="12.6" fill="#683328">• ⚠ Même une seule feuille peut être fatale !</text>
+    </g>
+    
+    <g transform="translate(48, 694)">
+      <rect x="0" y="0" width="1248" height="42" rx="8" fill="#FDF1ED" stroke="#B34B36" stroke-width="1.25"/>
+      <text x="624" y="26" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#7F2A1B">Règle absolue : doute = on laisse ! Et en zone d'échinococcose (Est/Nord-Est) ou plantes aquatiques (douve), cuisson &gt; 65 °C obligatoire.</text>
+    </g>
+    
+  </svg>
+</div>
+</body>
+</html>

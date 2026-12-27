@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 23.4 — Cueillette sauvage, sosies toxiques & sécurité"
+intro = "Cinq questions vitales sur les confusions mortelles en France, la prévention de l'échinococcose et de la douve du foie, et le lessivage des glands de chêne."
+
+[[questions]]
+id = "cueil-q1"
+kind = "choice"
+image = "cueillette-sauvage-panier-plantes.webp"
+prompt = "Lors d'une cueillette d'ail des ours (Allium ursinum) au printemps, quel piège classique provoque des confusions mortelles avec le muguet ou le colchique d'automne ?"
+options = [
+  "Cueillir par poignées sans vérifier chaque pétiole individuel et se fier uniquement à l'odeur d'ail déjà imprégnée sur ses propres doigts",
+  "Laver les feuilles à l'eau froide avant de les mixer en pesto",
+  "Utiliser un couteau en inox au lieu d'un couteau en céramique",
+  "Cueillir les feuilles avant le coucher du soleil"
+]
+correct_index = 0
+explanation = "L'ail des ours possède des feuilles souples à pétiole fin individuel et face inférieure mate, contrairement au muguet (feuilles engainantes coriaces) et au colchique (en cornet sans pétiole). Il faut toujours cueillir feuille par feuille et ne pas se laisser tromper par l'odeur d'ail restée sur les mains !"
+
+[[questions]]
+id = "cueil-q2"
+kind = "choice"
+prompt = "Comment distingue-t-on à coup sûr le sureau noir comestible (Sambucus nigra) du sureau yèble toxique (Sambucus ebulus), et quelle règle s'applique aux baies de sureau noir ?"
+options = [
+  "Le sureau noir est une petite plante herbacée à baies dressées vers le ciel, qui se mange crue sans précaution",
+  "Le sureau noir est un arbuste/arbre ligneux à moelle blanche et baies pendantes (à consommer IMPÉRATIVEMENT CUITES à cause de la sambunigrine), tandis que le sureau yèble est une plante herbacée à tige verte et baies dressées",
+  "Il n'existe aucune différence visuelle : seule une analyse de laboratoire permet de les séparer",
+  "Le sureau noir ne pousse qu'au bord de la mer"
+]
+correct_index = 1
+explanation = "Sureau noir = ligneux, moelle blanche, baies pendantes (toujours cuites pour détruire la sambunigrine cyanogène). Sureau yèble = plante herbacée vivace à rhizome traçant (tiges aériennes vertes disparaissant l'hiver) et baies dressées vers le ciel, toxique."
+
+[[questions]]
+id = "cueil-q3"
+kind = "choice"
+image = "cueillette-sauvage-panier-plantes.webp"
+prompt = "En zone à risque d'échinococcose alvéolaire (Echinococcus multilocularis), quel traitement domestique garantit réellement la destruction des œufs du parasite sur des baies ou plantes basses ?"
+options = [
+  "Un simple rinçage de 10 secondes à l'eau froide",
+  "Un passage de 48 heures au congélateur domestique à −18 °C",
+  "Une cuisson à plus de 60–70 °C pendant quelques minutes (confiture, coulis, soupe, poêlée)",
+  "Un arrosage avec un filet de jus de citron frais"
+]
+correct_index = 2
+explanation = "La congélation domestique (−18 °C) ne tue PAS les œufs d'Echinococcus multilocularis (il faut −80 °C), et le lavage ne garantit pas 100 % d'élimination : seule la cuisson > 60–70 °C les détruit de façon fiable."
+
+[[questions]]
+id = "cueil-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Le cresson sauvage poussant dans les ruisseaux ou fossés proches de prairies pâturées ne doit jamais être mangé cru en salade, car il peut porter des larves enkystées de douve du foie (Fasciola hepatica) que seule la cuisson détruit."
+answer = true
+explanation = "Vrai ! Les métacercaires de la douve du foie se fixent solidement sur les plantes aquatiques sauvages (cresson, mâche d'eau, menthe aquatique) : consommez-les toujours cuites en soupe ou purée."
+
+[[questions]]
+id = "cueil-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre les 4 étapes du protocole sûr pour transformer des glands de chêne sauvages en farine comestible (méthode à l'eau froide) :"
+steps = [
+  "Trier par flottaison (écarter les glands percés qui flottent), décortiquer la coque et ôter la fine peau brune tannique",
+  "Concasser ou broyer finement les amandes pour accélérer la sortie des tanins hydrosolubles",
+  "Lessiver dans l'eau froide renouvelée 2 fois par jour pendant 3 à 7 jours jusqu'à disparition TOTALE de l'amertume au goût",
+  "Égoutter, presser puis sécher rapidement (< 60 °C) avant de stocker la farine au sec ou au congélateur"
+]
+explanation = "Tri/décorticage → broyage fin → lessivage à l'eau froide renouvelée jusqu'à absence totale d'astringence (préserve l'amidon liant) → séchage rapide pour éviter moisissures et rancissement."

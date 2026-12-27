@@ -78,7 +78,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("application/ld+json"));
     assert!(html.contains("/manifest.webmanifest"));
     assert!(html.contains("Aller au contenu principal"));
-    assert!(html.contains("66 chapitres complets"));
+    assert!(html.contains("79 chapitres complets"));
     assert!(html.contains("<script type=\"importmap\">"));
     assert!(html.contains("href=\"/ce-mois\""));
     assert!(html.contains("href=\"/premiers-gestes\""));
@@ -631,6 +631,133 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         assert!(html.contains("id=\"quiz-data\""));
     }
 
+    // All 13 Cycle 4 (Modules 22–25: Autonomie & savoir-faire paysans) chapters with plates, hybrid diagrams, widgets & field missions
+    let m22_25_chapters = [
+        (
+            "faire-un-feu-et-rechauds",
+            "atelier-feu-rechauds",
+            "data-diagram-id=\"feu-allumage-rechauds\"",
+            "feu-friction-rechauds.webp",
+            "widget-feu-rechauds.js",
+        ),
+        (
+            "cuisson-sobre-froid-et-bois-energie",
+            "atelier-energie-cuisson",
+            "data-diagram-id=\"cuisson-sobre-biochar\"",
+            "cuisson-marmite-four-solaire.webp",
+            "widget-energie-cuisson.js",
+        ),
+        (
+            "eau-potable-filtration-puits-sanitaire",
+            "atelier-eau-potable-puits",
+            "data-diagram-id=\"potabilisation-puits\"",
+            "eau-filtration-puits-belier.webp",
+            "widget-eau-potable-puits.js",
+        ),
+        (
+            "beurre-creme-fromages-maison",
+            "atelier-laiterie-beurre",
+            "data-diagram-id=\"beurre-creme-fromage\"",
+            "laiterie-beurre-baratte.webp",
+            "widget-laiterie-beurre.js",
+        ),
+        (
+            "pain-levain-farines-boissons",
+            "atelier-levain-fermentations",
+            "data-diagram-id=\"levain-vinaigre-fermentations\"",
+            "pain-levain-moulin-vinaigre.webp",
+            "widget-levain-fermentations.js",
+        ),
+        (
+            "savonnerie-menage-cire-plantes",
+            "atelier-savonnerie",
+            "data-diagram-id=\"saponification-cendre-baume\"",
+            "savon-froid-cendre-bougies.webp",
+            "widget-savonnerie.js",
+        ),
+        (
+            "cueillette-sauvage-plantes-utiles",
+            "atelier-cueillette-sauvage",
+            "data-diagram-id=\"cueillette-confusions-toxiques\"",
+            "cueillette-sauvage-panier-plantes.webp",
+            "widget-cueillette-sauvage.js",
+        ),
+        (
+            "vannerie-osier-paniers-plessis",
+            "atelier-vannerie",
+            "data-diagram-id=\"vannerie-panier-etapes\"",
+            "vannerie-osier-panier-plessis.webp",
+            "widget-vannerie.js",
+        ),
+        (
+            "bois-vert-outils-manches-forge",
+            "atelier-outils-forge",
+            "data-diagram-id=\"emmanchement-forge-acier\"",
+            "bois-vert-manches-forge.webp",
+            "widget-outils-forge.js",
+        ),
+        (
+            "cordages-noeuds-laine-textiles",
+            "atelier-cordages-noeuds",
+            "data-diagram-id=\"cordage-noeuds-laine\"",
+            "cordage-ortie-noeuds-laine.webp",
+            "widget-cordages-noeuds.js",
+        ),
+        (
+            "terre-crue-poterie-pierre-colles",
+            "atelier-terre-crue-colles",
+            "data-diagram-id=\"terre-crue-pierre-seche\"",
+            "terre-crue-poterie-pierre.webp",
+            "widget-terre-crue-colles.js",
+        ),
+        (
+            "meteo-terrain-orientation-sans-gps",
+            "atelier-meteo-orientation",
+            "data-diagram-id=\"meteo-nuages-orientation\"",
+            "meteo-ciel-orientation-soleil.webp",
+            "widget-meteo-orientation.js",
+        ),
+        (
+            "autonomie-realiste-bilan-collectif",
+            "atelier-bilan-autonomie",
+            "data-diagram-id=\"pyramide-autonomie-realiste\"",
+            "autonomie-realiste-atelier-collectif.webp",
+            "widget-bilan-autonomie.js",
+        ),
+    ];
+    for (slug, widget_id, diagram_attr, plate, script_name) in m22_25_chapters {
+        let res = app
+            .clone()
+            .oneshot(
+                Request::get(format!("/cours/{slug}"))
+                    .body(Body::empty())
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
+        assert_eq!(res.status(), StatusCode::OK, "chapter {slug} failed");
+        let html = body_text(res).await;
+        assert!(
+            html.contains(&format!("data-widget=\"{widget_id}\"")),
+            "chapter {slug} missing widget {widget_id}"
+        );
+        assert!(
+            html.contains(diagram_attr),
+            "chapter {slug} missing diagram {diagram_attr}"
+        );
+        assert!(html.contains(plate), "chapter {slug} missing plate {plate}");
+        assert!(
+            html.contains("id=\"mission-terrain\""),
+            "chapter {slug} missing field mission"
+        );
+        assert!(
+            html.contains(&format!("/static/js/{script_name}?v=")),
+            "chapter {slug} missing script {script_name}"
+        );
+        assert!(html.contains("id=\"quiz-data\""));
+        assert!(!html.contains("onclick="));
+    }
+
     // Glossary, crops, diagnostics, calendar & sheets integrity loaded from TOML
     let catalog = CourseCatalog::load().expect("catalog");
     assert!(catalog.glossary.len() >= 150);
@@ -740,6 +867,27 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(animals_html.contains("id=\"animals-data\""));
     assert!(!animals_html.contains("onclick="));
 
+    // Wild plants directory (/plantes-sauvages) with 36 species, Delachaux watercolor portraits & safety rules
+    let res = app
+        .clone()
+        .oneshot(
+            Request::get("/plantes-sauvages")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let wild_html = body_text(res).await;
+    assert!(wild_html.contains("id=\"wild-plants-root\""));
+    assert!(wild_html.contains("id=\"sauvage-ortie-dioique\""));
+    assert!(wild_html.contains("/static/img/sauvage-ortie-dioique.webp?v="));
+    assert!(wild_html.contains("id=\"sauvage-ail-des-ours\""));
+    assert!(wild_html.contains("id=\"sauvage-amadouvier\""));
+    assert!(wild_html.contains("id=\"sauvage-saule-osier\""));
+    assert!(wild_html.contains("id=\"wild-plants-data\""));
+    assert!(!wild_html.contains("onclick="));
+
     // SOS Potager diagnostic page (/diagnostic) with 40 cases & fingerprinted thumbnails
     let res = app
         .clone()
@@ -812,12 +960,16 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     let sm_xml = body_text(sitemap).await;
     assert!(sm_xml.contains("/cours/plan-potager-associations-vivaces"));
     assert!(sm_xml.contains("/cours/transformation-conservation-complete"));
+    assert!(sm_xml.contains("/cours/faire-un-feu-et-rechauds"));
+    assert!(sm_xml.contains("/cours/beurre-creme-fromages-maison"));
+    assert!(sm_xml.contains("/cours/vannerie-osier-paniers-plessis"));
     assert!(sm_xml.contains("/premiers-gestes"));
     assert!(sm_xml.contains("/bases-sciences"));
     assert!(sm_xml.contains("/examen"));
     assert!(sm_xml.contains("/legumes"));
     assert!(sm_xml.contains("/fruits"));
     assert!(sm_xml.contains("/animaux"));
+    assert!(sm_xml.contains("/plantes-sauvages"));
     assert!(sm_xml.contains("/diagnostic"));
 
     let search = app
@@ -844,6 +996,10 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(
         search_arr.iter().any(|x| x["kind"] == "animal"),
         "search index should contain animal entries"
+    );
+    assert!(
+        search_arr.iter().any(|x| x["kind"] == "sauvage"),
+        "search index should contain wild plant entries"
     );
 
     let manifest = app
@@ -1167,9 +1323,43 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (501 total) is served AND referenced by the course (zero orphans)
+    // Every wild plant entry (36 total) has valid portrait, harvest months, identification, lookalikes & safety warning
+    assert_eq!(
+        catalog.wild_plants.len(),
+        36,
+        "expected 36 wild plants in catalog"
+    );
+    for wp in &catalog.wild_plants {
+        assert!(
+            !wp.image_url.is_empty(),
+            "missing portrait on wild plant '{}'",
+            wp.slug
+        );
+        assert!(
+            !wp.harvest_months.is_empty(),
+            "missing harvest_months on wild plant '{}'",
+            wp.slug
+        );
+        assert!(
+            !wp.identification.trim().is_empty(),
+            "missing identification on wild plant '{}'",
+            wp.slug
+        );
+        assert!(
+            !wp.toxic_lookalikes.is_empty(),
+            "missing toxic_lookalikes on wild plant '{}'",
+            wp.slug
+        );
+        assert!(
+            !wp.safety_warning.trim().is_empty(),
+            "missing safety_warning on wild plant '{}'",
+            wp.slug
+        );
+    }
+
+    // Every embedded WebP illustration (563 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 501, "expected 501 botanical WebP plates");
+    assert_eq!(all_webps.len(), 563, "expected 563 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
@@ -1543,7 +1733,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille Jardin"));
     assert!(dash.contains("Atelier pratique"));
-    assert!(dash.contains("2 / 66"));
+    assert!(dash.contains("2 / 79"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("Mon Potager"));
     assert!(dash.contains("id=\"revision-bank\""));
@@ -2192,7 +2382,7 @@ async fn recovery_code_missions_and_challenge_flow() {
         .unwrap(),
     )
     .await;
-    assert!(dash_html.contains("1 / 66"));
+    assert!(dash_html.contains("1 / 79"));
     assert!(dash_html.contains("89 / 100"));
 }
 
@@ -2402,11 +2592,13 @@ async fn new_directory_pages_cycles_nav_and_companion_matrix() {
     assert!(home.contains("data-cycle-filter=\"1\""));
     assert!(home.contains("data-cycle-filter=\"2\""));
     assert!(home.contains("data-cycle-filter=\"3\""));
+    assert!(home.contains("data-cycle-filter=\"4\""));
     assert!(home.contains("class=\"nav-dropdown"));
     assert!(home.contains("href=\"/ateliers\""));
+    assert!(home.contains("href=\"/plantes-sauvages\""));
     assert!(home.contains("href=\"/ressources\""));
 
-    // /ateliers directory lists all 68 interactive workshops with jump links
+    // /ateliers directory lists all 90 interactive workshops with jump links
     let ateliers_res = app
         .clone()
         .oneshot(Request::get("/ateliers").body(Body::empty()).unwrap())
@@ -2414,13 +2606,16 @@ async fn new_directory_pages_cycles_nav_and_companion_matrix() {
         .unwrap();
     assert_eq!(ateliers_res.status(), StatusCode::OK);
     let ateliers_html = body_text(ateliers_res).await;
-    assert!(ateliers_html.contains("Les 77 ateliers"));
+    assert!(ateliers_html.contains("Les 90 ateliers"));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-demarrage\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-autopsie-semis\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-plants-recolte\""));
     assert!(ateliers_html.contains("data-exercise-id=\"test-bocal\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-cah-ph\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-mecanisation\""));
+    assert!(ateliers_html.contains("data-exercise-id=\"atelier-savonnerie\""));
+    assert!(ateliers_html.contains("data-exercise-id=\"atelier-vannerie\""));
+    assert!(ateliers_html.contains("data-atelier-theme=\"autonomie\""));
     assert!(ateliers_html.contains("/static/js/page-ateliers.js?v="));
 
     // /ressources bibliography & field networks page

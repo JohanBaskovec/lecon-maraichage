@@ -1897,3 +1897,366 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
       "Notez les contacts utiles de votre département : Chambre d'agriculture (EDE), DDPP et GDS (Groupement de Défense Sanitaire).",
       "Si vous détenez déjà ruches, volailles, ruminants ou équidés, vérifiez que vos déclarations annuelles (NAPI/EDE/SIRE) et votre registre d'élevage sont à jour.",
     ]
+
+[[modules]]
+id = "autonomie-feu-energie-eau"
+number = 22
+title = "Feu, énergie sobre & eau potable hors-réseau"
+summary = "Maîtriser toutes les techniques d'allumage du feu et les réchauds autonomes, cuisiner avec 70 % d'énergie en moins, produire son biochar, potabiliser l'eau et sécuriser un puits."
+
+  [[modules.chapters]]
+  slug = "faire-un-feu-et-rechauds"
+  number = "22.1"
+  title = "Faire un feu de A à Z : physique, pierres, friction bois sur bois & réchauds autonomes"
+  subtitle = "Pyrolyse du bois, amadouvier et tissu carbonisé, vraie chimie de l'étincelle (silex + pyrite FeS₂ / acier), friction à l'archet, gazéificateur TLUD, réchaud à alcool et sécurité incendie."
+  published = true
+  file = "chapters/22a-faire-un-feu-rechauds.md"
+  quiz = "chapters/22a-faire-un-feu-rechauds.quiz.toml"
+  cover_image = "feu-friction-rechauds.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-feu-rechauds"
+    title = "Simulateur Feu & Réchauds : choisir méthode d'allumage, couple bois/amadou et rendement"
+    script = "widget-feu-rechauds.js"
+
+    [modules.chapters.mission]
+    title = "Constituer votre trousse d'amadous naturels et trier vos 3 calibres de bois sec"
+    duration = "20 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Lors d'une promenade, récoltez exclusivement sur bois mort ou tombé au sol de fines lamelles externes d'écorce de bouleau, des herbes très sèches et repérez éventuellement un amadouvier sur un vieux hêtre/bouleau mort.",
+      "Stockez un petit échantillon bien sec dans une boîte métallique étanche (pour fabriquer plus tard du tissu 100 % coton carbonisé) et entraînez-vous à classer 3 calibres de brindilles sèches avant tout essai d'allumage.",
+      "Vérifiez la réglementation locale d'emploi du feu (distance de 200 m des forêts et arrêtés préfectoraux sécheresse) avant toute pratique en extérieur.",
+    ]
+
+  [[modules.chapters]]
+  slug = "cuisson-sobre-froid-et-bois-energie"
+  number = "22.2"
+  title = "Cuisson ultra-sobre, bois énergie, biochar, froid passif & kit solaire 12 V"
+  subtitle = "Marmite norvégienne (−60 % de combustible), four solaire, PCI du bois sec (H < 20 %) vs bois vert, pyrolyse Kon-Tiki (biochar chargé), limites réelles du zeer pot et électricité 12 V."
+  published = true
+  file = "chapters/22b-cuisson-sobre-bois-energie.md"
+  quiz = "chapters/22b-cuisson-sobre-bois-energie.quiz.toml"
+  cover_image = "cuisson-marmite-four-solaire.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-energie-cuisson"
+    title = "Calculateur Énergie sobre : bois sec vs vert, marmite norvégienne & kit solaire 12 V"
+    script = "widget-energie-cuisson.js"
+
+    [modules.chapters.mission]
+    title = "Tester votre première cuisson en marmite norvégienne improvisée"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Faites bouillir 5 minutes une casserole de riz, lentilles ou soupe dans une marmite fermée par son couvercle.",
+      "Enveloppez immédiatement la casserole brûlante dans deux couvertures en laine épaisses au fond d'un panier ou d'un carton bien calé (zéro circulation d'air) et laissez cuire passivement 30 à 45 minutes sans aucun feu.",
+      "Si vous stockez du bois de chauffage, vérifiez qu'il est fendu, surélevé du sol, ventilé sur les côtés et couvert uniquement sur le dessus (visée < 20 % d'humidité).",
+    ]
+
+  [[modules.chapters]]
+  slug = "eau-potable-filtration-puits-sanitaire"
+  number = "22.3"
+  title = "Récupérer & potabiliser l'eau, creuser un puits, pompes mécaniques & toilettes sèches"
+  subtitle = "Toitures sûres et first flush, bio-sable (schmutzdecke), limites du charbon actif, céramique 0,2 µm, ébullition/SODIS, sécurité vitale et loi des puits, pompe à bras, bélier hydraulique et TLB."
+  published = true
+  file = "chapters/22c-eau-potable-puits-sanitaire.md"
+  quiz = "chapters/22c-eau-potable-puits-sanitaire.quiz.toml"
+  cover_image = "eau-filtration-puits-belier.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-eau-potable-puits"
+    title = "Concepteur Eau potable & Puits : chaîne de filtration, diagnostic contaminants & pompe"
+    script = "widget-eau-potable-puits.js"
+
+    [modules.chapters.mission]
+    title = "Auditer votre ressource en eau locale et vérifier votre protocole de potabilisation"
+    duration = "20 min"
+    log_action = "arrosage"
+    log_crop = ""
+    steps = [
+      "Identifiez le revêtement de votre toiture (tuile/ardoise OK vs bitume/plomb/amiante-ciment à proscrire) et vérifiez si un séparateur de premières eaux est installable avant la cuve.",
+      "Notez sur une fiche mémo la règle à 2 étapes d'une eau sûre : filtration physique (turbidité + bactéries/protozoaires) + désinfection (ébullition franche 1 min ou SODIS 6 h sur eau limpide < 30 NTU).",
+      "Si vous avez un puits existant ou un projet, vérifiez la distance ≥ 35 m de toute fosse/fumière et la déclaration Cerfa 13837*03 (ou téléservice DUPLOS) en mairie.",
+    ]
+
+[[modules]]
+id = "savoir-faire-alimentaires-savonnerie"
+number = 23
+title = "Laiterie maison, levain, savonnerie & cueillette sauvage"
+summary = "Faire sa crème, son beurre et ses fromages, maîtriser le pain au levain et le vinaigre, formuler un savon à froid en toute sécurité et cueillir les plantes sauvages sans confusion."
+
+  [[modules.chapters]]
+  slug = "beurre-creme-fromages-maison"
+  number = "23.1"
+  title = "Faire sa crème, son beurre, son yaourt & ses fromages maison (science du lait)"
+  subtitle = "Lait cru non homogénéisé, écrémage naturel, maturation lactique, inversion de phase du barattage à 10–14 °C, lavage anti-rancissement, ghee clarifié, caillage et hygiène laitière."
+  published = true
+  file = "chapters/23a-beurre-creme-fromages.md"
+  quiz = "chapters/23a-beurre-creme-fromages.quiz.toml"
+  cover_image = "laiterie-beurre-baratte.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-laiterie-beurre"
+    title = "Simulateur Laiterie maison : rendements crème, beurre, ghee, fromage & température de barattage"
+    script = "widget-laiterie-beurre.js"
+
+    [modules.chapters.mission]
+    title = "Réaliser votre première motte de beurre lavé au bocal (250 mL de crème)"
+    duration = "20 min"
+    log_action = "recolte"
+    log_crop = ""
+    steps = [
+      "Versez 250 mL de crème fraîche entière (≥ 30 % MG) tempérée à 12–13 °C dans un grand bocal propre rempli au tiers et secouez vigoureusement 8 à 12 minutes jusqu'à séparation nette des grains jaunes et du babeurre.",
+      "Égouttez le babeurre (gardez-le pour des crêpes ou du pain !) puis lavez les grains de beurre 2 à 3 fois à l'eau potable glacée en les pressant à la cuillère jusqu'à ce que l'eau reste parfaitement limpide.",
+      "Malaxez pour chasser les dernières gouttes d'eau, ajoutez éventuellement 1,5 % de sel fin et goûtez la différence avec un beurre industriel !",
+    ]
+
+  [[modules.chapters]]
+  slug = "pain-levain-farines-boissons"
+  number = "23.2"
+  title = "Pain au levain naturel, meunerie maison, vinaigre de cidre & boissons fermentées"
+  subtitle = "Symbiose levures/bactéries lactiques et phytase à pH 4,0–4,3, pourcentages boulangers, seigle/épeautre, fermentation acétique aérobie (Acetobacter), hydromel, moutarde et fumage sûr."
+  published = true
+  file = "chapters/23b-pain-levain-boissons.md"
+  quiz = "chapters/23b-pain-levain-boissons.quiz.toml"
+  cover_image = "pain-levain-moulin-vinaigre.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-levain-fermentations"
+    title = "Calculateur Pain au levain (boulanger) & suivi vinaigre / fermentations"
+    script = "widget-levain-fermentations.js"
+
+    [modules.chapters.mission]
+    title = "Démarrer votre propre levain naturel (Jour 1) ou votre vinaigrier de cidre"
+    duration = "15 min"
+    log_action = "recolte"
+    log_crop = ""
+    steps = [
+      "Dans un bocal propre, mélangez 30 g de farine bio semi-complète (T80 ou seigle) et 30 g d'eau non chlorée à 24 °C ; couvrez sans fermer hermétiquement et placez à 22–25 °C.",
+      "Notez dans votre carnet de rafraîchir (même poids farine + eau) toutes les 24 h pendant 5 à 7 jours jusqu'à ce qu'il double de volume en 4–6 h avec une odeur acidulée-fruitée agréable.",
+      "Option vinaigre : versez 500 mL de cidre brut non pasteurisé dans un bocal large couvert d'un linge respirant fixé à l'élastique (jamais bouché !) à 22–25 °C pour laisser travailler Acetobacter.",
+    ]
+
+  [[modules.chapters]]
+  slug = "savonnerie-menage-cire-plantes"
+  number = "23.3"
+  title = "Savon à froid (chimie exacte), lessive à la cendre, cire d'abeille & baumes aux plantes"
+  subtitle = "Saponification à froid (indices SAP, surgraissage 5–8 %, sécurité NaOH et interdit aluminium), lixiviation de cendre K₂CO₃, lierre, bougies/encaustique et pharmacopée rigoureuse."
+  published = true
+  file = "chapters/23c-savonnerie-cire-herboristerie.md"
+  quiz = "chapters/23c-savonnerie-cire-herboristerie.quiz.toml"
+  cover_image = "savon-froid-cendre-bougies.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-savonnerie"
+    title = "Calculateur scientifique de Saponification à froid (SAF) : masses NaOH, SAP, surgraissage & eau"
+    script = "widget-savonnerie.js"
+
+    [modules.chapters.mission]
+    title = "Préparer 1 litre de lessive à la cendre filtrée ou votre premier macérat de calendula"
+    duration = "20 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Lessive cendre : tamisez finement 150 g de cendre grise de feuillus non traités dans 1 L d'eau de pluie, brassez 2 fois par jour pendant 48 h puis filtrez sur un linge propre dans un bidon clairement étiqueté (réservé au coton/lin, jamais laine/soie).",
+      "Ou macérat cutané : remplissez un bocal propre de fleurs de souci (calendula) parfaitement sèches, couvrez totalement d'huile d'olive et laissez macérer 3 semaines à l'abri du soleil direct.",
+      "Si vous préparez votre premier savon à froid, vérifiez votre trousse sécurité AVANT tout achat : gants nitrile, lunettes fermées, balance au gramme et zéro ustensile en aluminium.",
+    ]
+
+  [[modules.chapters]]
+  slug = "cueillette-sauvage-plantes-utiles"
+  number = "23.4"
+  title = "Cueillette sauvage comestible & plantes utilitaires : botanique, sécurité & glands"
+  subtitle = "Règle des 3 critères croisés, 4 confusions mortelles majeures (ail des ours/muguet/colchique, Apiacées, sureaux, digitale), échinococcose & douve du foie, 10 plantes sûres et lessivage des glands."
+  published = true
+  file = "chapters/23d-cueillette-sauvage-securite.md"
+  quiz = "chapters/23d-cueillette-sauvage-securite.quiz.toml"
+  cover_image = "cueillette-sauvage-panier-plantes.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-cueillette-sauvage"
+    title = "Atelier anti-confusion : identifier les sosies toxiques et appliquer le protocole de sécurité"
+    script = "widget-cueillette-sauvage.js"
+
+    [modules.chapters.mission]
+    title = "Identifier 3 plantes sauvages sûres autour de chez vous (sur 3 critères croisés)"
+    duration = "20 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Ouvrez le Répertoire des 36 plantes sauvages (/plantes-sauvages) en mode « Débutant sûr » pour le mois en cours.",
+      "Repérez sur le terrain 3 espèces faciles sans sosie mortel (ex. ortie dioïque, pissenlit, plantain lancéolé ou stellaire moyenne) en validant au moins 3 critères botaniques sur chaque plante avant de cueillir.",
+      "Vérifiez que la station est propre (loin des routes, champs traités et déjections) et appliquez la cuisson > 65 °C si vous êtes en zone d'échinococcose.",
+    ]
+
+[[modules]]
+id = "artisanat-vannerie-outils-materiaux"
+number = 24
+title = "Vannerie, outils maison, cordages, laine & terre crue"
+summary = "Tresser ses propres paniers en osier et plessis, tailler ses manches en bois vert, s'initier à la forge low-tech, fabriquer cordes et fils de laine, bâtir en terre crue et cuire ses oyas."
+
+  [[modules.chapters]]
+  slug = "vannerie-osier-paniers-plessis"
+  number = "24.1"
+  title = "Vannerie paysanne : récolter l'osier, tresser un panier de récolte & monter des plessis"
+  subtitle = "Osier, noisetier, ronce et clématite, coupe hivernale hors sève, trempage calibré + ressuyage 24 h, panier rond pas à pas (croisée, montants, torche, clôture, bordure, anse) et plessis."
+  published = true
+  file = "chapters/24a-vannerie-paniers-plessis.md"
+  quiz = "chapters/24a-vannerie-paniers-plessis.quiz.toml"
+  cover_image = "vannerie-osier-panier-plessis.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-vannerie"
+    title = "Planificateur de Vannerie : essence, temps de trempage, nombre de brins & bordure"
+    script = "widget-vannerie.js"
+
+    [modules.chapters.mission]
+    title = "Réaliser votre première croisée 3×3 ou tresser 1 mètre de bordure en plessis"
+    duration = "25 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Récupérez 10 à 15 brins longs et souples (saule, noisetier fin, cornouiller ou clématite avec gants) lors d'une taille hivernale ou d'un entretien de haie.",
+      "Exercez-vous soit à fendre 3 brins pour assembler une croisée 3×3 et tisser 3 tours de fond, soit à tresser un mini-plessis de 1 m entre 4 piquets en bordure d'une planche de potager.",
+      "Si vous avez un coin frais de 5–10 m², notez d'y bouturer 15 plançons d'osier (Salix viminalis) cet hiver pour votre future autonomie en vannerie.",
+    ]
+
+  [[modules.chapters]]
+  slug = "bois-vert-outils-manches-forge"
+  number = "24.2"
+  title = "Fabriquer et réparer ses outils : bois vert, manches en frêne & petite forge low-tech"
+  subtitle = "Fendre dans le fil, banc d'âne et plane, essences par usage (frêne, acacia, charme), orientation des cernes et coins, forge charbon de bois, trempe à l'huile (Curie ~770 °C) et revenu."
+  published = true
+  file = "chapters/24b-bois-vert-outils-forge.md"
+  quiz = "chapters/24b-bois-vert-outils-forge.quiz.toml"
+  cover_image = "bois-vert-manches-forge.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-outils-forge"
+    title = "Atelier Outils & Forge : choix d'essence, fil du bois & simulateur thermique trempe/revenu"
+    script = "widget-outils-forge.js"
+
+    [modules.chapters.mission]
+    title = "Inspecter le fil du bois de vos manches et réparer un outil desserré"
+    duration = "20 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Examinez le bout du manche de votre bêche, hachette ou binette : repérez l'orientation des cernes de croissance (parallèles à l'axe de l'effort = idéal) et l'éventuel jeu dans l'œil métallique.",
+      "Si un outil bouge légèrement, resserrez-le avec un petit coin sec en bois dur (chêne/frêne) enfoncé au maillet puis nourrissez le bois à l'huile de lin (étendez le chiffon dehors après usage).",
+      "Récupérez et mettez de côté une vieille lime usée ou un ressort d'acier carboné si vous souhaitez un jour participer à un stage de forge.",
+    ]
+
+  [[modules.chapters]]
+  slug = "cordages-noeuds-laine-textiles"
+  number = "24.3"
+  title = "Cordages sauvages, nœuds d'atelier, filage de la laine, teintures végétales & réparation"
+  subtitle = "Fibres libériennes (ortie, liber de tilleul), physique du toronnage en torsion inverse, 8 nœuds essentiels et brêlages, lavage doux de la kératine (sans feutrer), mordançage à l'alun et couture sellier."
+  published = true
+  file = "chapters/24c-cordages-noeuds-laine.md"
+  quiz = "chapters/24c-cordages-noeuds-laine.quiz.toml"
+  cover_image = "cordage-ortie-noeuds-laine.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-cordages-noeuds"
+    title = "Atelier Cordages, Nœuds & Laine : choisir le bon nœud, la fibre et le mordant de teinture"
+    script = "widget-cordages-noeuds.js"
+
+    [modules.chapters.mission]
+    title = "Tresser 50 cm de corde en torsion inverse et maîtriser 3 nœuds clés"
+    duration = "20 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Prenez deux brins de ficelle de chanvre (ou des fibres d'ortie/liber séchées) : entraînez-vous au geste de torsion inverse (tordre vers la droite, croiser vers la gauche) jusqu'à obtenir 50 cm de corde régulière qui ne se défait pas.",
+      "Exercez-vous 5 fois de suite sur un piquet aux trois nœuds rois du terrain : nœud de chaise (boucle fixe), cabestan (amarrage perche) et nœud de tendeur réglable.",
+      "Gardez vos prochaines pelures d'oignon jaune dans un sac papier sec pour tester une première teinture végétale dorée sur coton ou laine.",
+    ]
+
+  [[modules.chapters]]
+  slug = "terre-crue-poterie-pierre-colles"
+  number = "24.4"
+  title = "Terre crue (torchis, bauge, adobe), poterie primitive, pierre sèche & colles naturelles"
+  subtitle = "Tester sa terre à bâtir (argile 15–25 % + sable + paille), lévigation et cuisson d'oyas en fosse (préchauffe > 100 °C), joints croisés en pierre sèche, brai de pin et colle de caséine au lait."
+  published = true
+  file = "chapters/24d-terre-crue-poterie-pierre-colles.md"
+  quiz = "chapters/24d-terre-crue-poterie-pierre-colles.quiz.toml"
+  cover_image = "terre-crue-poterie-pierre.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-terre-crue-colles"
+    title = "Formulateur Terre à bâtir (torchis, bauge, adobe) & sélecteur de colles naturelles"
+    script = "widget-terre-crue-colles.js"
+
+    [modules.chapters.mission]
+    title = "Réaliser le test de la pastille sèche sur la terre de votre sous-sol"
+    duration = "20 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Prélevez deux poignées de terre minérale sous la couche d'humus (à 30–40 cm de profondeur, sans racines ni matière organique) et humidifiez-la en pâte ferme.",
+      "Façonnez 3 petits palets d'essai (100 % terre pure, 70 % terre + 30 % sable, et 50 % terre + 50 % sable) et laissez-les sécher 48 h à l'ombre pour observer lequel sèche sans fissures tout en résistant sous le pouce.",
+      "Notez ce ratio dans votre carnet : vous connaîtrez exactement la formulation gratuite de votre terrain pour un futur enduit, muret en bauge ou four à pain !",
+    ]
+
+[[modules]]
+id = "meteo-orientation-autonomie-realiste"
+number = 25
+title = "Météo de terrain, orientation & autonomie réaliste"
+summary = "Lire les nuages et la pression barométrique, s'orienter au soleil et aux étoiles sans GPS, puis bâtir une feuille de route d'autonomie réaliste, sûre et collective sur 3 ans."
+
+  [[modules.chapters]]
+  slug = "meteo-terrain-orientation-sans-gps"
+  number = "25.1"
+  title = "Lire le ciel, la météo de terrain & s'orienter sans GPS ni réseau"
+  subtitle = "Baromètre (> 4 hPa/3 h), atlas des nuages (cirrus, cumulus, cumulonimbus), gelée radiative et point de rosée, dictons passés au tamis scientifique (Rayleigh), bâton d'ombre, montre et Étoile Polaire."
+  published = true
+  file = "chapters/25a-meteo-terrain-orientation.md"
+  quiz = "chapters/25a-meteo-terrain-orientation.quiz.toml"
+  cover_image = "meteo-ciel-orientation-soleil.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-meteo-orientation"
+    title = "Atelier Météo & Orientation : lire nuages/baromètre et calculer le Sud solaire en France"
+    script = "widget-meteo-orientation.js"
+
+    [modules.chapters.mission]
+    title = "Tracer un axe Est-Ouest exact au bâton d'ombre dans votre jardin"
+    duration = "30 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Un jour ensoleillé, plantez un bâton bien droit sur un carré de sol plat et marquez l'extrémité de son ombre avec un 1ᵉʳ caillou (repère Ouest).",
+      "Attendez exactement 25 à 30 minutes puis posez un 2ᵉ caillou sur la nouvelle extrémité de l'ombre (repère Est) : tracez la droite Ouest → Est et vérifiez la perpendiculaire Nord-Sud face à votre boussole.",
+      "Le même soir, repérez le ciel : identifiez le type de nuage dominant (ou la Grande Ourse → 5× vers Polaris par nuit claire) et notez le risque éventuel de gelée radiative.",
+    ]
+
+  [[modules.chapters]]
+  slug = "autonomie-realiste-bilan-collectif"
+  number = "25.2"
+  title = "Bilan honnête de l'autonomie : temps réel, sécurité, priorités & entraide locale"
+  subtitle = "Autonomie choisie vs mythe de l'autarcie solitaire, matrice Effort / Sécurité / Gain de chaque savoir-faire, feuille de route progressive sur 3 ans et lignes rouges non négociables."
+  published = true
+  file = "chapters/25b-autonomie-realiste-bilan.md"
+  quiz = "chapters/25b-autonomie-realiste-bilan.quiz.toml"
+  cover_image = "autonomie-realiste-atelier-collectif.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-bilan-autonomie"
+    title = "Planificateur d'Autonomie réaliste sur 3 ans : temps hebdo, priorités à fort levier & entraide"
+    script = "widget-bilan-autonomie.js"
+
+    [modules.chapters.mission]
+    title = "Choisir vos 3 savoir-faire prioritaires de l'Année 1 et vos 2 ressources à mutualiser"
+    duration = "20 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Utilisez le planificateur du chapitre avec votre temps libre réel par semaine (sans surestimer vos soirées ni vos week-ends).",
+      "Inscrivez dans votre carnet vos 3 chantiers prioritaires de l'Année 1 à fort levier et grand plaisir (ex. eau de pluie, levain, marmite norvégienne, savon ou potager paillé).",
+      "Listez 2 équipements ou savoir-faire que vous choisissez volontairement de mutualiser autour de vous (autoclave, pressoir, broyeur, moulin, atelier bois/forge ou voisins jardiniers).",
+    ]
+

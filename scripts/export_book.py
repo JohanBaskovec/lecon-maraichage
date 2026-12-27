@@ -136,6 +136,7 @@ class RepoContent:
         self.crops_data = self._load_toml("crops.toml")
         self.fruits_data = self._load_toml("fruits.toml")
         self.animals_data = self._load_toml("animals.toml")
+        self.wild_plants_data = self._load_toml("wild_plants.toml")
         self.glossary_data = self._load_toml("glossary.toml")
         self.diagnostics_data = self._load_toml("diagnostics.toml")
         self.sheets_data = self._load_toml("sheets.toml")
@@ -158,6 +159,7 @@ class RepoContent:
         self.valid_crop_slugs = {c["slug"] for c in self.crops_data.get("crops", [])}
         self.valid_fruit_slugs = {f["slug"] for f in self.fruits_data.get("fruits", [])}
         self.valid_animal_slugs = {a["slug"] for a in self.animals_data.get("animals", [])}
+        self.valid_wild_plant_slugs = {w["slug"] for w in self.wild_plants_data.get("wild_plants", [])}
         self.valid_glossary_slugs = {g["slug"] for g in self.glossary_data.get("entries", [])}
         self.valid_diag_ids = {c["id"] for c in self.diagnostics_data.get("cases", [])}
 
@@ -214,6 +216,7 @@ class RepoContent:
             "repertoire-legumes.xhtml",
             "repertoire-fruits.xhtml",
             "repertoire-animaux.xhtml",
+            "repertoire-plantes-sauvages.xhtml",
             "annexe-diagnostics.xhtml",
         }
         vol3 = {
@@ -376,6 +379,7 @@ def resolve_internal_href(href: str, repo: RepoContent, opts: BuildOptions) -> t
         "/legumes": ("repertoire-legumes.xhtml", "repertoire-legumes"),
         "/fruits": ("repertoire-fruits.xhtml", "repertoire-fruits"),
         "/animaux": ("repertoire-animaux.xhtml", "repertoire-animaux"),
+        "/plantes-sauvages": ("repertoire-plantes-sauvages.xhtml", "repertoire-plantes-sauvages"),
         "/glossaire": ("glossaire.xhtml", "glossaire"),
         "/diagnostic": ("annexe-diagnostics.xhtml", "annexe-diagnostics"),
         "/fiches": ("annexe-fiches.xhtml", "annexe-fiches"),
@@ -395,6 +399,8 @@ def resolve_internal_href(href: str, repo: RepoContent, opts: BuildOptions) -> t
             elif path_clean == "/fruits" and frag.startswith("fruit-") and frag[6:] in repo.valid_fruit_slugs:
                 valid_frag = frag
             elif path_clean == "/animaux" and frag.startswith("animal-") and frag[7:] in repo.valid_animal_slugs:
+                valid_frag = frag
+            elif path_clean == "/plantes-sauvages" and frag.startswith("sauvage-") and frag[8:] in repo.valid_wild_plant_slugs:
                 valid_frag = frag
             elif path_clean == "/glossaire" and frag.startswith("terme-") and frag[6:] in repo.valid_glossary_slugs:
                 valid_frag = frag
@@ -1496,6 +1502,63 @@ def build_sections(
                     f"<h1>Répertoire des {len(animals)} animaux du potager &amp; de la micro-ferme</h1>"
                     f'<p class="section-intro">Basse-cour, ruminants, traction animale, pollinisateurs et faune sauvage alliée : espace, habitat, alimentation, services écologiques et réglementation.</p>'
                     f'{"".join(animal_cards)}'
+                    f"</section>"
+                ),
+                part_label="Partie II — Répertoires naturalistes & diagnostic",
+                toc_level=1,
+                volume_num=2,
+            )
+        )
+
+        # 3bis. Plantes sauvages comestibles & utiles
+        wild_plants = repo.wild_plants_data.get("wild_plants", [])
+        wild_cards = []
+        for w in wild_plants:
+            jpg = img_mgr.register(w.get("image", ""))
+            img_block = (
+                f'<div class="card-plate"><img src="{xml_escape(opts.img_prefix + jpg)}" alt="Planche botanique : {xml_escape(w["name"])}"/></div>'
+                if jpg
+                else ""
+            )
+            ch_href, _ = resolve_internal_href(f'/cours/{w["chapter_slug"]}', repo, opts)
+            ch_ref = (
+                f'<p class="card-ref"><a href="{xml_escape(ch_href)}">Approfondir au Chapitre {xml_escape(w["chapter_number"])}</a></p>'
+                if ch_href
+                else f'<p class="card-ref">Référence cours : Chapitre {xml_escape(w["chapter_number"])}</p>'
+            )
+            wild_cards.append(
+                f'<article class="directory-card" id="sauvage-{xml_escape(w["slug"])}">'
+                f'<div class="card-top">{img_block}<div class="card-head-meta">'
+                f'<p class="card-kicker">{xml_escape(w["category_label"])} • {xml_escape(w["difficulty"].capitalize())}</p>'
+                f'<h2>{xml_escape(w["name"])} <span class="latin-sub">({xml_escape(w["latin_name"])} · {xml_escape(w["family"])})</span></h2>'
+                f'<p class="card-lead"><strong>Statut :</strong> {xml_escape(w["edibility_label"])}</p>'
+                f'<p class="card-cal"><strong>Récolte :</strong> {fmt_months(w.get("harvest_months", []))} · '
+                f'<strong>Floraison :</strong> {fmt_months(w.get("flower_months", []))}</p>'
+                f"</div></div>"
+                f'<div class="card-specs">'
+                f'<div class="spec-wide"><span class="spec-label">Parties utilisées</span> {xml_escape(w["parts_used"])}</div>'
+                f'<div class="spec-wide"><span class="spec-label">Habitat</span> {xml_escape(w["habitat"])}</div>'
+                f"</div>"
+                f'<div class="card-notes">'
+                f'<p><strong>Identification (3 critères) :</strong> {render_inline_md(w["identification"], repo, opts)}</p>'
+                f'<p><strong>Usages :</strong> {render_inline_md(w["uses"], repo, opts)}</p>'
+                f'<p><strong>Préparation :</strong> {render_inline_md(w["preparation"], repo, opts)}</p>'
+                f'<p><strong>Sosies &amp; confusions :</strong> {xml_escape(" · ".join(w.get("toxic_lookalikes", [])))}</p>'
+                f'<p><strong>Sécurité &amp; précautions :</strong> {render_inline_md(w["safety_warning"], repo, opts)}</p>'
+                f"</div>{ch_ref}</article>"
+            )
+
+        sections.append(
+            BookSection(
+                filename="repertoire-plantes-sauvages.xhtml",
+                anchor_id="repertoire-plantes-sauvages",
+                title=f"Répertoire des {len(wild_plants)} plantes sauvages comestibles & utiles",
+                html_body=(
+                    f'<section class="directory-section" id="repertoire-plantes-sauvages">'
+                    f'<p class="part-kicker">Partie II — Répertoires naturalistes</p>'
+                    f"<h1>Répertoire des {len(wild_plants)} plantes sauvages comestibles &amp; utiles</h1>"
+                    f'<p class="section-intro">Feuilles sauvages, baies, glands, plantes de soin, vannerie, cordage, feu, lessive et teintures : critères botaniques croisés, sosies toxiques et règles de sécurité.</p>'
+                    f'{"".join(wild_cards)}'
                     f"</section>"
                 ),
                 part_label="Partie II — Répertoires naturalistes & diagnostic",
@@ -2643,6 +2706,7 @@ def _volume_meta_summary(repo: RepoContent, vol_num: int) -> str:
     nb_crops = len(repo.crops_data.get("crops", []))
     nb_fruits = len(repo.fruits_data.get("fruits", []))
     nb_animals = len(repo.animals_data.get("animals", []))
+    nb_wild = len(repo.wild_plants_data.get("wild_plants", []))
     nb_gloss = len(repo.glossary_data.get("entries", []))
     nb_diag = len(repo.diagnostics_data.get("cases", []))
     nb_sheets = len(repo.sheets_data.get("sheets", []))
@@ -2650,13 +2714,13 @@ def _volume_meta_summary(repo: RepoContent, vol_num: int) -> str:
     if vol_num == 1:
         return f"<strong>Tome 1</strong> · <strong>{nb_chap} chapitres</strong> · Missions terrain, contrôles de connaissances &amp; corrigés"
     if vol_num == 2:
-        return f"<strong>Tome 2</strong> · <strong>{nb_crops} légumes</strong> · <strong>{nb_fruits} fruits</strong> · <strong>{nb_animals} animaux</strong> · <strong>{nb_diag} diagnostics terrain</strong>"
+        return f"<strong>Tome 2</strong> · <strong>{nb_crops} légumes</strong> · <strong>{nb_fruits} fruits</strong> · <strong>{nb_animals} animaux</strong> · <strong>{nb_wild} plantes sauvages</strong> · <strong>{nb_diag} diagnostics terrain</strong>"
     if vol_num == 3:
         return f"<strong>Tome 3</strong> · Premiers gestes &amp; sciences · Calendrier 12 mois · <strong>{nb_sheets} fiches mémo</strong> · <strong>{nb_gloss} notions de glossaire</strong>"
     return (
         f"<strong>{nb_chap} chapitres</strong> · <strong>{nb_crops} légumes</strong> · "
         f"<strong>{nb_fruits} fruits</strong> · <strong>{nb_animals} animaux</strong> · "
-        f"<strong>{nb_gloss} notions de glossaire</strong> · Annexes &amp; corrigés"
+        f"<strong>{nb_wild} plantes sauvages</strong> · <strong>{nb_gloss} notions de glossaire</strong> · Annexes &amp; corrigés"
     )
 
 
@@ -2677,7 +2741,7 @@ def get_volume_specs(repo: RepoContent, split: bool) -> list[VolumeSpec]:
             number=2,
             slug_suffix="-tome-2-repertoires",
             title=f"{base_title} — Tome 2 : Plantes, animaux & diagnostic",
-            subtitle="Répertoires illustrés des légumes, fruits, animaux du potager et SOS Diagnostic terrain.",
+            subtitle="Répertoires illustrés des légumes, fruits, animaux, plantes sauvages utiles et SOS Diagnostic terrain.",
             series_name=base_title,
         ),
         VolumeSpec(
@@ -2733,6 +2797,7 @@ def main(argv: list[str] | None = None) -> int:
         f"{len(repo.crops_data.get('crops', []))} légumes, "
         f"{len(repo.fruits_data.get('fruits', []))} fruits, "
         f"{len(repo.animals_data.get('animals', []))} animaux, "
+        f"{len(repo.wild_plants_data.get('wild_plants', []))} plantes sauvages, "
         f"{len(repo.glossary_data.get('entries', []))} notions de glossaire, "
         f"{len(repo.diagnostics_data.get('cases', []))} diagnostics, "
         f"{len(repo.sheets_data.get('sheets', []))} fiches mémo."
