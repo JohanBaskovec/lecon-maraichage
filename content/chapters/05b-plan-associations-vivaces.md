@@ -18,6 +18,26 @@ Deux règles simples organisent tout le potager :
 Associer des légumes dont les **racines explorent des profondeurs différentes** limite la concurrence : une laitue ou un radis puise dans les 10 premiers centimètres, une carotte descend à 25–30 cm, et une tomate bien enracinée plonge à 50–80 cm. C'est ainsi qu'on récolte davantage sur une petite surface sans épuiser la terre.
 :::
 
+### Combien planter selon la taille de votre foyer ? (1–2 pers. vs 4 pers.)
+
+C'est l'erreur de planification la plus classique en première année : planter **6 courgettes pour deux personnes** (et crouler sous 120 fruits en juillet !) alors qu'on ne sème qu'**un mètre de haricots verts** (à peine une poignée par cueillette). Voici des repères réalistes pour un potager familial bio en consommation fraîche régulière, calculés sur nos **planches permanentes de 80 cm** :
+
+| Légume socle | Pour 1–2 personnes | Pour une famille de 4 personnes | Repère de planification (planche de 80 cm) |
+| :--- | :--- | :--- | :--- |
+| **Radis** | **1 à 1,5 m de rang** toutes les 3 sem. (~1–2 bottes) | **2 à 3 m de rang** toutes les 3 sem. (~3–4 bottes) | 4–5 rangs / 80 cm : semer peu et souvent pour éviter les radis creux et piquants. |
+| **Laitue (pommée / à couper)** | **6 à 8 plants** toutes les 3 sem. (~0,7 m de planche) | **10 à 14 plants** toutes les 3 sem. (~1,2 m de planche) | 3 rangs / 80 cm : échelonner en petites séries (sinon tout monte en graine ensemble !). |
+| **Tomate** | **4 à 6 pieds** (~2,5–3,5 m de planche → ~10–20 kg) | **8 à 12 pieds** (~5–7 m ; +4–6 pieds si coulis/conserves) | 1 rang centré à 60 cm : combinez 1–2 cerises (productives) + précoces + cœur de saison. |
+| **Courgette non coureuse** | **1 pied** (~1 m de planche → 15 à 25 fruits !) | **2 pieds** (~2 m de planche → 30 à 50 fruits) | 1 rang centré à 90–100 cm : deux pieds suffisent amplement pour quatre ! |
+| **Concombre palissé** | **1 à 2 pieds** (~1 m sur treillis côté Nord) | **2 à 3 pieds** (~1,5–2 m sur treillis) | Palissé verticalement à 50–60 cm d'écart : 3× moins d'emprise au sol. |
+| **Haricot vert nain** | **3 à 4 m de rang** / semis (~1,5–2 m de planche, 2–3 semis) | **6 à 8 m de rang** / semis (~3–4 m de planche, 2–3 semis) | 2 rangs / 80 cm : comptez plusieurs mètres par série pour de vrais plats (0,4–0,8 kg/m de rang). |
+| **Carotte (*Nantaise*)** | **3 à 4 m de rang** (~1 m de planche → ~3–5 kg) | **6 à 8 m de rang** (~2 m de planche → ~6–10 kg) | 3–4 rangs / 80 cm : 1 semis de printemps (primeurs) + 1 semis de juin–juillet (garde). |
+| **Betterave** | **1,5 à 2 m de rang** (~12–18 racines) | **3 à 4 m de rang** (~25–35 racines) | 3 rangs / 80 cm (10–12 cm sur le rang) : 2 petits semis (avril et juin). |
+| **Pomme de terre** | **10 à 15 plants** (~2–3 m de planche → ~10–18 kg) | **20 à 30 plants** (~4–6 m de planche → ~20–35 kg) | 2 rangs / 80 cm : sur petite surface (< 20 m²), misez sur 10 plants de primeurs (récolte dès juin). |
+| **Courge d'hiver** (*potimarron / butternut*) | **1 à 2 pieds** (en bout de planche) | **2 à 4 pieds** (~8–18 courges pour l'hiver) | 1 rang (120–150 cm) : laissez courir les tiges hors de la planche ! |
+| **Oignon & ail (garde)** | **20–30 oignons + 15–20 ails** (~1,5–2 m de planche) | **40–60 oignons + 30–40 ails** (~3–4 m de planche) | 3 rangs / 80 cm : très peu d'entretien et conservation sèche tout l'hiver. |
+
+*(En pratique, vous n'avez pas besoin d'additionner toutes ces longueurs d'un coup : grâce aux **successions** — radis/pois au printemps, puis haricots ou mâche sur la même planche en été/automne — **4 planches de 80 cm × 4 m**, soit 12,8 m² cultivés, couvrent déjà une belle part des légumes frais d'un foyer de 2 à 4 personnes !)*
+
 ## La vraie science des associations (et les mythes à oublier)
 
 On trouve sur Internet des tableaux géants affirmant qu'un légume « aime » ou « déteste » tel voisin sans jamais expliquer pourquoi. En agronomie écologique, les associations qui fonctionnent durablement reposent sur **quatre mécanismes mesurables** :

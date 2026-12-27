@@ -48,7 +48,7 @@ Inutile d'attendre le [chapitre 8.1](/cours/calendrier-premiere-saison) (où nou
 | **Aromatiques (basilic, persil, ciboulette)** | 3 godets bio en bordure | **Continu** | Parfument la cuisine chaque jour et attirent les insectes alliés en fleurs. |
 
 :::retenir L'erreur du collectionneur pressé
-En Année 1, mieux vaut réussir magnifiquement **6 à 8 espèces simples** que de semer 25 légumes exigeants (chou-fleur, melon, céleri-rave, artichaut) dont les soins complexes vous décourageraient. Vous aurez tout le loisir d'élargir votre palette dès la saison 2 grâce au [Répertoire des 48 légumes](/legumes) !
+En Année 1, mieux vaut réussir magnifiquement **6 à 8 espèces simples** que de semer 25 légumes exigeants (chou-fleur, melon, céleri-rave, artichaut) dont les soins complexes vous décourageraient. Pour calibrer le nombre exact de pieds ou de mètres de rang selon la taille de votre foyer (1–2 pers. vs 4 pers.), consultez notre tableau de dimensionnement au [chapitre 4.2](/cours/plan-potager-associations-vivaces) — et élargissez tranquillement votre palette dès la saison 2 grâce au [Répertoire des 48 légumes](/legumes) !
 :::
 
 ## Le kit de survie des 15 premiers jours (ravageurs, météo & arrosage)

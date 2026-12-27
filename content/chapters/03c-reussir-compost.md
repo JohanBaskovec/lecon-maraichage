@@ -25,6 +25,7 @@ Pas besoin de calculatrice au jardin : pour **1 seau d'épluchures ou de tontes 
 ## Installer, trier et dépanner son composteur domestique
 
 - **Où installer votre composteur ?** À **mi-ombre** (le plein soleil d'été dessèche le tas et bloque les microbes), **directement posé sur la terre nue** — jamais sur une dalle de béton — afin que les vers, champignons et l'excès d'humidité circulent librement, à mi-chemin entre la cuisine et le potager. Dès que l'espace le permet, adoptez un **système à 2 ou 3 bacs** : pendant que le bac 1 reçoit vos apports quotidiens, le bac 2 mûrit tranquillement pendant 4 à 6 mois sans nouveaux déchets frais.
+- **Sans jardin (appartement ou balcon) ?** Deux solutions simples existent : rejoindre un **composteur partagé de quartier / point d'apport biodéchets communal** (généralisé en France depuis la loi AGEC) où l'on récupère souvent du compost mûr gratuit pour ses bacs, ou installer un **lombricomposteur d'intérieur** à plateaux avec des vers épigés de litière (*Eisenia fetida* / *E. andrei* — voir [chapitre 12.2](/cours/compostage-avance-brf-bokashi) ; ne relâchez pas ces vers en pleine terre nue, ils ne vivent que dans la matière organique riche).
 
 | Catégorie | Exemples concrets | Précaution scientifique |
 | :--- | :--- | :--- |

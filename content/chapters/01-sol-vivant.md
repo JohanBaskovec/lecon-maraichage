@@ -118,6 +118,11 @@ Un réflexe essentiel du débutant : **ne travaillez jamais un sol détrempé**,
 
 {{figure:test-boule-main.webp|Planche 4 — Le test de la boule dans la paume : à gauche, une terre gorgée d'eau qui colle et brille (interdit d'y toucher) ; à droite, une terre « ressuyée » qui s'effrite en beaux grumeaux sous le pouce (prête à être aérée).|Illustration aquarelle de deux mains comparant une boule de terre trop mouillée et collante avec une terre ressuyée grumeleuse}}
 
+:::retenir Vous cultivez uniquement en bacs ou sur balcon (ou vous êtes pressé de semer) ?
+- **Balcon & terrasse** : en pot ou en bac hors-sol, **n'utilisez jamais de terre de jardin pure** (elle se tasse en bloc et dépasse vite la charge admissible d'un balcon) — filez directement vers nos mélanges vivants allégés aux [chapitre 4.2](/cours/plan-potager-associations-vivaces) et [chapitre 14.3](/cours/potager-bacs-balcon-terrasse) !
+- **En pleine terre** : le chapitre suivant ([1.3 — Chimie & vie du sol](/cours/chimie-vie-du-sol)) soulève le capot scientifique (ions, CAH, pH, mycorhizes). Si vous préférez d'abord agir au jardin et revenir à la chimie plus tard, vous pouvez parfaitement sauter directement à l'observation du terrain ([1.5](/cours/observer-son-terrain)) ou au démarrage express ([3.1](/cours/tracer-une-planche)).
+:::
+
 :::terrain Votre premier exercice concret dès cette semaine
 Avant de passer au [chapitre 1.3](/cours/chimie-vie-du-sol) (où nous plongerons dans la chimie du sol, le pH, les vers de terre et les mycorhizes), allez dehors avec un bocal, une petite pelle ou même une vieille cuillère. Prenez une poignée de terre, sentez son odeur (un sol vivant sent le sous-bois frais, jamais l'œuf pourri), faites le test de la boule et du boudin dans votre main, puis lancez votre premier test du bocal sur le rebord d'une fenêtre !
 :::
