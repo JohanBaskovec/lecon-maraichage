@@ -35,9 +35,10 @@ Key rules:
 
 ## Git, CI & Deployment Conventions
 
-- Work directly on `main` (unless asked otherwise), keeping `dev` fast-forwarded to `main` (`git branch -f dev main && git push origin main dev`) because the VPS `dev-update` / `deploy-live maraichage` scripts verify Sigstore provenance built from `.github/workflows/dev.yml` on `refs/heads/dev`.
+- Work directly on `main` (unless asked otherwise). There is no `dev` branch: every push to `main` runs `.github/workflows/build.yml`, publishes `build.tar.gz` + `version.txt` to the `main-build` release with Sigstore provenance on `refs/heads/main`, and the VPS `dev-update` / `deploy-live maraichage` scripts fetch and verify it directly.
 - Before pushing, always verify:
   1. `cargo fmt --check`
   2. `cargo clippy --all-targets -- -D warnings`
   3. `cargo test`
-- If a push from an automated token does not trigger `dev.yml` automatically, run `gh workflow run dev.yml -R JohanBaskovec/lecon-maraichage --ref dev`.
+  4. `node --test tests/js/agronomy.test.mjs`
+- If a push from an automated token does not trigger `build.yml` automatically, run `gh workflow run build.yml -R JohanBaskovec/lecon-maraichage --ref main`.

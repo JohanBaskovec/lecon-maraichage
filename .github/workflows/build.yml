@@ -1,26 +1,25 @@
-# Chaque modification de la branche dev : tests, puis compilation statique musl,
-# publiée dans la release « dev-build ». GitHub n'a aucun accès au VPS : c'est
+# Chaque modification de la branche main : tests, puis compilation statique musl,
+# publiée dans la release « main-build ». GitHub n'a aucun accès au VPS : c'est
 # le VPS qui vient chercher le binaire (dev-update), après avoir vérifié la
 # preuve Sigstore de GitHub qu'il a été compilé ici depuis ce commit. La mise
-# en ligne se fait à la main avec `deploy-live maraichage`, une fois dev
-# copiée sur main (fast-forward).
+# en ligne se fait à la main avec `deploy-live maraichage`.
 # Voir docs/live.md du dépôt https://github.com/JohanBaskovec/server.
 #
-# Ce fichier et la branche dev sont ce que le VPS vérifie : ne pas les renommer.
-name: Dev build
+# Ce fichier, la branche main et la release main-build sont ce que le VPS vérifie : ne pas les renommer.
+name: Build
 
 on:
   push:
-    branches: [dev]
+    branches: [main]
   pull_request:
-    branches: [dev, main]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: dev-build-${{ github.ref }}
+  group: build-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -43,7 +42,7 @@ jobs:
       - run: node --test tests/js/agronomy.test.mjs
 
   build:
-    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/dev'
+    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
     needs: test
     runs-on: ubuntu-24.04
     timeout-minutes: 30
@@ -75,7 +74,7 @@ jobs:
           retention-days: 1
 
   publish:
-    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/dev'
+    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -89,8 +88,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          gh release view dev-build >/dev/null 2>&1 ||
-            gh release create dev-build --prerelease --target "$GITHUB_SHA" --title "Dernière compilation de dev" --notes "Compilée depuis la branche dev. Remplacée à chaque compilation."
+          gh release view main-build >/dev/null 2>&1 ||
+            gh release create main-build --prerelease --target "$GITHUB_SHA" --title "Dernière compilation de main" --notes "Compilée depuis la branche main. Remplacée à chaque compilation."
           echo "$GITHUB_SHA $(sha256sum build.tar.gz | cut -d' ' -f1)" >version.txt
-          gh release upload dev-build build.tar.gz --clobber
-          gh release upload dev-build version.txt --clobber
+          gh release upload main-build build.tar.gz --clobber
+          gh release upload main-build version.txt --clobber
