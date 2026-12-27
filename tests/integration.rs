@@ -95,7 +95,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "bien-demarrer-sol-vivant",
             "atelier-demarrage",
-            "data-diagram-id=\"demarrer-quatre-saisons\"",
+            "data-cards-id=\"demarrer-quatre-saisons\"",
             "bien-demarrer-potager.webp",
             "widget-demarrage.js",
         ),
@@ -1371,9 +1371,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (568 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (579 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 568, "expected 568 botanical WebP plates");
+    assert_eq!(all_webps.len(), 579, "expected 579 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

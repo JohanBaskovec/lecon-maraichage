@@ -41,12 +41,55 @@ Avant même de sortir un bocal, vos doigts savent déjà lire la plasticité ré
 
 1. Prélevez une petite poignée de terre entre **5 et 15 cm de profondeur** (ôtez cailloux et racines).
 2. Ajoutez quelques gouttes d'eau et malaxez-la dans votre paume pour obtenir une pâte humide qui ne dégouline pas, puis essayez successivement de former une **boule**, un **boudin d'environ 1 cm d'épaisseur**, et enfin de **courber ce boudin en anneau** :
-   - **Sableux** : les grains grincent sous les doigts ; la terre ne tient même pas en boule et file entre les doigts.
-   - **Limoneux** : toucher doux et soyeux (comme de la farine humide) ; forme une boule fragile qui se brise dès qu'on tente de la rouler en boudin.
-   - **Franc / limono-argileux (idéal)** : forme un beau boudin souple qui **se fendille légèrement** lorsqu'on tente de le plier en U ou en anneau.
-   - **Très argileux** : pâte lisse, brillante et collante qui se courbe en **anneau fermé complet sans aucune fissure** (comme de la pâte à modeler).
 
-{{schema:test-boudin-textures}}
+:::cartes id=test-boudin-textures cols=2
+@titre Lire sa terre dans la paume (4 textures types)
+@soustitre Comparez la tenue de la boule, du boudin et de l'anneau entre vos doigts pour adapter aussitôt vos gestes.
+
+---
+image: carte-boudin-sable.webp
+alt: Illustration aquarelle d'une main ouverte contenant du sable rugueux qui file entre les doigts
+ton: ochre
+titre: 1. Sol sableux
+meta: Rugueux · ne tient pas en boule
+
+- **Au toucher** : grains visibles qui grincent entre les doigts ; la terre ne tient pas en boule et file à travers la main.
+- **Réflexe** : compost en petites doses répétées + paillage épais permanent + arrosages plus courts et fréquents.
+
+---
+image: carte-boudin-limon.webp
+alt: Illustration aquarelle d'une main tenant une boule de terre limoneuse fragile légèrement fissurée
+ton: slate
+titre: 2. Sol limoneux
+meta: Soyeux / farineux · boule fragile
+
+- **Au toucher** : doux comme de la farine humide ; forme une boule fragile qui se brise dès qu'on tente de la rouler en boudin.
+- **Réflexe** : très fertile mais sensible à la **croûte de battance** → ne jamais laisser nu sous la pluie (paillis ou couverts végétaux).
+
+---
+image: carte-boudin-franc.webp
+alt: Illustration aquarelle d'une main courbant un boudin de terre franche souple qui se fendille légèrement
+badge: ★ Équilibre idéal
+ton: forest
+titre: 3. Sol franc / limono-argileux
+meta: Boudin souple qui se fendille au pliage
+
+- **Au toucher** : forme un beau boudin souple de 1 cm qui **se fendille légèrement** lorsqu'on tente de le plier en U ou en anneau.
+- **Réflexe** : l'équilibre idéal ! Retient eau et cations tout en restant bien drainant — entretien sobre au compost mûr et paillage.
+
+---
+image: carte-boudin-argile.webp
+alt: Illustration aquarelle d'une main tenant un anneau fermé lisse et brillant d'argile plastique
+ton: terracotta
+titre: 4. Sol très argileux
+meta: Collant · anneau fermé lisse sans fissure
+
+- **Au toucher** : pâte lisse, brillante et collante (comme de la pâte à modeler) qui se courbe en **anneau fermé complet sans aucune fissure**.
+- **Réflexe** : très riche, mais interdit d'y entrer mouillé ! Grelinette d'automne avant les gelées, planches légèrement bombées + compost tamisé sur les semis fins.
+
+===
+**Deux tests complémentaires — jamais contradictoires :** le **test du boudin** (2 min) révèle la plasticité réelle de l'argile dans vos mains ; le **test du bocal** ci-dessous (24–48 h) mesure les proportions relatives de sable, limon et argile.
+:::
 
 ## Faire le « test du bocal » chez soi
 
@@ -76,6 +119,7 @@ Essayez l'atelier interactif ci-dessous pour apprendre à interpréter n'importe
 Dès que votre bocal révèle une texture marquée, adaptez vos gestes dès la première saison :
 
 - **Si votre sol est très argileux (lourd, collant)** : aérer à la **grelinette** (grande fourche à deux manches qui soulève et fissure la terre sans la retourner, présentée au [chapitre 2.1](/cours/les-six-outils-manuels)) à l'**automne avant les gelées** afin que le gel fragmente naturellement les mottes durant l'hiver ; former des **planches légèrement surélevées** (10 à 15 cm) pour faciliter le drainage ; **ne jamais poser un pied ni un outil sur terre mouillée** ; recouvrir vos sillons de semis fins (carottes, laitues) d'un léger voile de **compost tamisé** (un compost bien mûr passé à travers une grille fine pour retirer bâtons et cailloux, afin que la croûte ne durcisse pas sur les jeunes pousses).
+- **Si votre sol est limoneux ou franc (équilibré, doux au toucher)** : maintenir une **couverture permanente** (paillis ou engrais vert) pour empêcher la **croûte de battance** sous la pluie battante, entretenir sobrement au **compost mûr en surface** et pratiquer le **zéro labour** pour préserver les galeries de vers de terre.
 - **Si votre sol est très sableux (léger, filtrant)** : **fractionner les apports de compost** en plusieurs petites doses dans l'année (car la matière organique s'y minéralise vite) ; faire d'un **paillage épais et permanent** votre priorité absolue ; arroser **plus fréquemment par quantités plus modestes** pour ne pas laisser l'eau percoler (et lessiver les nutriments) sous les racines.
 
 ### Deux vérifications rapides avant de planter : profondeur utile et drainage

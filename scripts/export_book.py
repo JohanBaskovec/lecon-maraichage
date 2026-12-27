@@ -713,6 +713,110 @@ def _is_widget_intro_paragraph(lines_group: list[str]) -> bool:
     return False
 
 
+def render_visual_cards_block(
+    header_attrs: str,
+    lines: list[str],
+    repo: RepoContent,
+    img_mgr: ImageManager,
+    opts: BuildOptions,
+) -> str:
+    cols = "2"
+    for tok in header_attrs.split():
+        if tok.startswith("cols="):
+            v = tok[5:].strip()
+            if v in ("2", "3"):
+                cols = v
+
+    footer_idx = next((idx for idx, l in enumerate(lines) if l.strip() == "==="), None)
+    main_lines = lines[:footer_idx] if footer_idx is not None else lines
+    footer_lines = lines[footer_idx + 1 :] if footer_idx is not None else []
+
+    deck_title = ""
+    deck_subtitle = ""
+    card_chunks: list[list[str]] = []
+    cur: list[str] | None = None
+    for line in main_lines:
+        st = line.strip()
+        if st == "---":
+            if cur is not None:
+                card_chunks.append(cur)
+            cur = []
+        elif cur is None:
+            if st.startswith("@titre "):
+                deck_title = st[7:].strip()
+            elif st.startswith("@soustitre "):
+                deck_subtitle = st[11:].strip()
+        else:
+            cur.append(line)
+    if cur is not None:
+        card_chunks.append(cur)
+
+    parts_html = [f'<section class="vcard-deck vcard-cols-{cols}">']
+    if deck_title or deck_subtitle:
+        parts_html.append('<header class="vcard-deck-head">')
+        if deck_title:
+            parts_html.append(f'<p class="vcard-deck-title">{render_inline_md(deck_title, repo, opts)}</p>')
+        if deck_subtitle:
+            parts_html.append(f'<p class="vcard-deck-sub">{render_inline_md(deck_subtitle, repo, opts)}</p>')
+        parts_html.append("</header>")
+
+    parts_html.append('<div class="vcard-grid">')
+    for chunk in card_chunks:
+        meta_map: dict[str, str] = {}
+        body_start = len(chunk)
+        for idx, line in enumerate(chunk):
+            st = line.strip()
+            if not st:
+                body_start = idx + 1
+                break
+            if ":" in st:
+                k, v = st.split(":", 1)
+                k = k.strip().lower()
+                if k in ("image", "alt", "titre", "meta", "badge", "ton"):
+                    meta_map[k] = v.strip()
+                    continue
+            body_start = idx
+            break
+
+        ton = meta_map.get("ton", "forest")
+        if ton not in ("ochre", "forest", "slate", "terracotta"):
+            ton = "forest"
+        parts_html.append(f'<article class="vcard vcard-tone-{ton}">')
+        img_file = meta_map.get("image", "")
+        if img_file:
+            jpg = img_mgr.register(img_file)
+            if jpg:
+                alt = meta_map.get("alt") or meta_map.get("titre", "")
+                parts_html.append(
+                    f'<div class="vcard-art">'
+                    f'<img src="{xml_escape(opts.img_prefix + jpg)}" alt="{xml_escape(alt)}"/>'
+                    f"</div>"
+                )
+        parts_html.append('<div class="vcard-content">')
+        if meta_map.get("titre") or meta_map.get("meta") or meta_map.get("badge"):
+            parts_html.append('<div class="vcard-head">')
+            if meta_map.get("titre"):
+                parts_html.append(f'<h4 class="vcard-title">{render_inline_md(meta_map["titre"], repo, opts)}</h4>')
+            if meta_map.get("badge"):
+                parts_html.append(f'<span class="vcard-badge">{render_inline_md(meta_map["badge"], repo, opts)}</span>')
+            parts_html.append("</div>")
+            if meta_map.get("meta"):
+                parts_html.append(f'<p class="vcard-meta">{render_inline_md(meta_map["meta"], repo, opts)}</p>')
+        body_md = "\n".join(chunk[body_start:]).strip()
+        if body_md:
+            body_html = render_chapter_markdown(body_md, repo, img_mgr, opts)
+            parts_html.append(f'<div class="vcard-body">{body_html}</div>')
+        parts_html.append("</div></article>")
+    parts_html.append("</div>")
+
+    footer_md = "\n".join(footer_lines).strip()
+    if footer_md:
+        footer_html = render_chapter_markdown(footer_md, repo, img_mgr, opts)
+        parts_html.append(f'<div class="vcard-deck-footer">{footer_html}</div>')
+    parts_html.append("</section>")
+    return "\n".join(parts_html)
+
+
 def render_chapter_markdown(
     raw_md: str,
     repo: RepoContent,
@@ -746,6 +850,16 @@ def render_chapter_markdown(
                 parts = rest.split(None, 1)
                 kind_raw = parts[0]
                 title = parts[1].strip() if len(parts) > 1 else ""
+                if kind_raw == "cartes":
+                    block_lines = []
+                    i += 1
+                    while i < n and raw_lines[i].strip() != ":::":
+                        block_lines.append(raw_lines[i])
+                        i += 1
+                    i += 1
+                    deck_html = render_visual_cards_block(title, block_lines, repo, img_mgr, opts)
+                    out_blocks.append(("cards", deck_html))
+                    continue
                 if kind_raw == "terrain":
                     cls, default_t, icon = "callout-terrain", "Sur le terrain", "◆"
                 elif kind_raw == "attention":
@@ -2008,6 +2122,30 @@ figure.plate-figure img, figure.concept-plate img {{ max-width: 138mm; max-heigh
 figure.diagram-plate img {{ max-width: 162mm; max-height: 108mm; }}
 figure figcaption {{ font-size: 8.6pt; line-height: 1.32; color: #444d45; font-style: italic; margin-top: 1.5mm; text-align: left; }}
 
+.vcard-deck {{ margin: 4mm 0; padding: 3mm 3.5mm; background: #faf7f0; border: 0.5pt solid #d8d1c2; border-radius: 2mm; }}
+.vcard-deck-head {{ text-align: center; margin-bottom: 2.5mm; padding-bottom: 1.8mm; border-bottom: 0.4pt solid #d8d1c2; break-after: avoid; }}
+.vcard-deck-title {{ font-family: 'Newsreader', Georgia, serif; font-size: 11.2pt; font-weight: 700; color: #1f4026; margin: 0 0 0.6mm 0; text-align: center; }}
+.vcard-deck-sub {{ font-style: italic; font-size: 8.6pt; color: #4a534b; margin: 0; text-align: center; }}
+.vcard-grid {{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.8mm; }}
+.vcard-cols-3 .vcard-grid {{ grid-template-columns: repeat(3, 1fr); }}
+.vcard {{ background: #fff; border: 0.45pt solid #cfd6cf; border-top: 1.8pt solid #2f5938; border-radius: 1.5mm; overflow: hidden; break-inside: avoid; display: flex; flex-direction: column; }}
+.vcard-tone-ochre {{ border-top-color: #9e6b1e; }}
+.vcard-tone-slate {{ border-top-color: #3f6789; }}
+.vcard-tone-terracotta {{ border-top-color: #a6462b; }}
+.vcard-art {{ background: #fff; padding: 2mm 2.5mm 1mm 2.5mm; text-align: center; border-bottom: 0.3pt solid #ece8dc; }}
+.vcard-art img {{ max-width: 100%; max-height: 30mm; width: auto; height: auto; display: block; margin: 0 auto; }}
+.vcard-content {{ padding: 2mm 2.6mm 2.4mm 2.6mm; font-size: 8.4pt; line-height: 1.32; }}
+.vcard-head {{ display: flex; justify-content: space-between; align-items: baseline; gap: 1.5mm; margin-bottom: 0.6mm; }}
+.vcard-title {{ font-family: 'Newsreader', Georgia, serif; font-size: 9.8pt; font-weight: 700; color: #1f4026; margin: 0; }}
+.vcard-badge {{ font-size: 7pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #2f5938; background: #edf3ed; padding: 0.3mm 1.4mm; border-radius: 1mm; white-space: nowrap; }}
+.vcard-meta {{ font-size: 7.8pt; font-style: italic; color: #526054; margin: 0 0 1.4mm 0; text-align: left; }}
+.vcard-body ul {{ margin: 0; padding-left: 3.8mm; }}
+.vcard-body li {{ margin-bottom: 0.8mm; }}
+.vcard-body p {{ margin: 0 0 1mm 0; text-align: left; }}
+.vcard-body p:last-child, .vcard-body ul:last-child {{ margin-bottom: 0; }}
+.vcard-deck-footer {{ margin-top: 2.5mm; padding: 2mm 2.8mm; background: #f3f7f3; border-left: 2pt solid #2f5938; font-size: 8.5pt; line-height: 1.34; break-inside: avoid; }}
+.vcard-deck-footer p {{ margin: 0; text-align: left; }}
+
 .table-wrap {{ margin: 3.2mm 0; }}
 table {{ width: 100%; border-collapse: collapse; font-size: 8.8pt; line-height: 1.3; }}
 thead {{ display: table-header-group; }}
@@ -2084,7 +2222,7 @@ h1, h2, h3, h4, a, .callout-title, .callout-attention .callout-title,
 .part-kicker, .chapter-kicker, .card-kicker, .spec-label { color: inherit; }
 .module-opener, .callout, .callout-attention, .callout-terrain,
 .field-mission, .quiz-answers, .card-cal, .card-specs, .glossary-letter,
-.epub-row-card, th {
+.epub-row-card, .vcard-deck, .vcard, .vcard-art, .vcard-badge, .vcard-deck-footer, th {
   background-color: transparent;
   border-color: #333;
 }
@@ -2157,6 +2295,23 @@ hr {{ border: none; border-top: 1px solid #d0d7d0; margin: 1em 0; }}
 figure {{ margin: 0.9em 0; text-align: center; page-break-inside: avoid; }}
 img {{ max-width: 100%; height: auto; }}
 figcaption {{ font-size: 0.86em; font-style: italic; margin-top: 0.35em; text-align: left; }}
+
+.vcard-deck {{ margin: 1em 0; }}
+.vcard-deck-head {{ margin-bottom: 0.55em; padding-bottom: 0.3em; border-bottom: 1px solid #d5ddd5; }}
+.vcard-deck-title {{ font-family: sans-serif; font-weight: bold; font-size: 1.02em; color: #1f4026; margin: 0 0 0.15em 0; }}
+.vcard-deck-sub {{ font-style: italic; font-size: 0.88em; margin: 0; }}
+.vcard {{ border: 1px solid #c4cdc4; border-left: 3px solid #2f5938; padding: 0.55em 0.7em; margin-bottom: 0.7em; page-break-inside: avoid; }}
+.vcard-tone-ochre {{ border-left-color: #9e6b1e; }}
+.vcard-tone-slate {{ border-left-color: #3f6789; }}
+.vcard-tone-terracotta {{ border-left-color: #a6462b; }}
+.vcard-art {{ text-align: center; margin-bottom: 0.4em; }}
+.vcard-art img {{ max-width: 72%; max-height: 11em; width: auto; height: auto; }}
+.vcard-title {{ font-family: sans-serif; font-size: 0.98em; font-weight: bold; margin: 0 0 0.15em 0; color: #1f4026; }}
+.vcard-badge {{ display: inline-block; font-family: sans-serif; font-size: 0.76em; font-weight: bold; padding: 0.08em 0.45em; border: 1px solid #9db29f; margin-bottom: 0.25em; }}
+.vcard-meta {{ font-style: italic; font-size: 0.86em; margin: 0 0 0.35em 0; }}
+.vcard-body {{ font-size: 0.92em; }}
+.vcard-body ul {{ margin: 0.2em 0 0 0; }}
+.vcard-deck-footer {{ border-left: 3px solid #2f5938; background-color: #f3f7f3; padding: 0.45em 0.7em; margin-top: 0.4em; font-size: 0.9em; page-break-inside: avoid; }}
 
 /* Tableaux compacts (<= 3 colonnes) */
 .table-wrap {{ margin: 0.8em 0; }}

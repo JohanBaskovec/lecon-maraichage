@@ -3737,6 +3737,299 @@ html[data-theme="dark"] .bac-crop-art img {
   color: var(--terracotta-deep);
 }
 
+/* ---------- Illustrated HTML Card Decks (:::cartes) ---------- */
+.vcard-deck {
+  margin: 2rem 0 2.2rem;
+  padding: 1.25rem;
+  border-radius: var(--radius-lg);
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  box-shadow: var(--shadow-soft);
+}
+
+.vcard-deck-head {
+  text-align: center;
+  margin-bottom: 1.15rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.prose .vcard-deck-title {
+  font-family: var(--font-serif);
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  margin: 0 0 0.25rem;
+}
+
+.prose .vcard-deck-subtitle {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-soft);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.vcard-grid {
+  display: grid;
+  gap: 0.95rem;
+}
+
+.vcard-cols-2 .vcard-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.vcard-cols-3 .vcard-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.vcard-cols-3 .vcard-head {
+  padding: 0.75rem 0.9rem 0.65rem;
+}
+
+.vcard-cols-3 .vcard-body {
+  padding: 0.7rem 0.9rem 0.95rem;
+  font-size: 0.87rem;
+}
+
+.vcard-cols-3 .vcard-body ul {
+  padding-left: 1rem;
+}
+
+.vcard {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--rule-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.vcard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.vcard-tone-ochre {
+  border-top-color: var(--ochre);
+}
+
+.vcard-tone-forest {
+  border-top-color: var(--forest);
+}
+
+.vcard-tone-slate {
+  border-top-color: #4f7396;
+}
+
+.vcard-tone-terracotta {
+  border-top-color: var(--terracotta);
+}
+
+.vcard-head {
+  padding: 0.85rem 0.95rem 0.65rem;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+
+.vcard-tone-ochre .vcard-head {
+  background: var(--ochre-tint);
+  border-bottom-color: var(--ochre-border);
+}
+
+.vcard-tone-forest .vcard-head {
+  background: var(--forest-tint);
+  border-bottom-color: var(--forest-border);
+}
+
+.vcard-tone-slate .vcard-head {
+  background: #edf3f9;
+  border-bottom-color: #c4d5e6;
+}
+
+.vcard-tone-terracotta .vcard-head {
+  background: var(--terracotta-tint);
+  border-bottom-color: var(--terracotta-border);
+}
+
+.vcard-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 0.14rem 0.52rem;
+  border-radius: 999px;
+  margin-bottom: 0.35rem;
+  background: rgba(37, 32, 26, 0.08);
+  color: var(--ink);
+}
+
+.vcard-tone-ochre .vcard-badge {
+  background: rgba(181, 132, 44, 0.18);
+  color: var(--ochre-deep);
+}
+
+.vcard-tone-forest .vcard-badge {
+  background: rgba(47, 89, 56, 0.15);
+  color: var(--forest-deep);
+}
+
+.vcard-tone-slate .vcard-badge {
+  background: rgba(79, 115, 150, 0.16);
+  color: #1f4a78;
+}
+
+.vcard-tone-terracotta .vcard-badge {
+  background: rgba(166, 73, 46, 0.15);
+  color: var(--terracotta-deep);
+}
+
+.prose .vcard-title {
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ink);
+  margin: 0;
+}
+
+.vcard-tone-ochre .vcard-title { color: var(--ochre-deep); }
+.vcard-tone-forest .vcard-title { color: var(--forest-deep); }
+.vcard-tone-slate .vcard-title { color: #1f4a78; }
+.vcard-tone-terracotta .vcard-title { color: var(--terracotta-deep); }
+
+.prose .vcard-meta {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  line-height: 1.35;
+  margin: 0.25rem 0 0;
+}
+
+.vcard-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 0.85rem 0.45rem;
+  background: var(--card);
+}
+
+.vcard-art img {
+  width: 100%;
+  max-height: 175px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.vcard-body {
+  padding: 0.55rem 0.95rem 0.9rem;
+  font-size: 0.91rem;
+  line-height: 1.5;
+  color: var(--ink);
+  flex: 1;
+}
+
+.prose .vcard-body p {
+  font-size: 0.91rem;
+  line-height: 1.5;
+  margin: 0 0 0.5rem;
+}
+
+.prose .vcard-body p:last-child {
+  margin-bottom: 0;
+}
+
+.prose .vcard-body ul {
+  margin: 0 0 0.55rem;
+  padding-left: 1.15rem;
+}
+
+.prose .vcard-body ul:last-child {
+  margin-bottom: 0;
+}
+
+.prose .vcard-body li {
+  font-size: 0.9rem;
+  line-height: 1.46;
+  margin-bottom: 0.35rem;
+}
+
+.prose .vcard-body li:last-child {
+  margin-bottom: 0;
+}
+
+.vcard-deck-footer {
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--card);
+  border: 1px solid var(--rule);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.prose .vcard-deck-footer p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0 0 0.35rem;
+}
+
+.prose .vcard-deck-footer p:last-child {
+  margin-bottom: 0;
+}
+
+.vcard-deck-footer strong {
+  color: var(--ink);
+}
+
+@media (max-width: 780px) {
+  .vcard-cols-3 .vcard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .vcard-deck {
+    padding: 0.9rem;
+  }
+  .vcard-cols-2 .vcard-grid {
+    grid-template-columns: 1fr;
+  }
+  .vcard-art img {
+    max-height: 155px;
+  }
+}
+
+html[data-theme="dark"] .vcard-tone-slate .vcard-head {
+  background: rgba(79, 115, 150, 0.16);
+  border-bottom-color: rgba(126, 166, 204, 0.32);
+}
+
+html[data-theme="dark"] .vcard-tone-slate .vcard-badge {
+  background: rgba(126, 166, 204, 0.22);
+  color: #b7d3ee;
+}
+
+html[data-theme="dark"] .vcard-tone-slate .vcard-title {
+  color: #c2daf2;
+}
+
+html[data-theme="dark"] .vcard-art {
+  background: #f3eee2;
+  border-bottom: 1px solid var(--rule);
+}
+
+html[data-theme="dark"] .vcard-art img {
+  mix-blend-mode: multiply;
+}
+
 
 
 

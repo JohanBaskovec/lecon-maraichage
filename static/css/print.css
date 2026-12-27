@@ -84,9 +84,17 @@ body {
 .sheet-season,
 .crop-card,
 .saved-plan-box,
-.bed-calc-box {
+.bed-calc-box,
+.vcard,
+.vcard-deck-footer {
   break-inside: avoid;
   page-break-inside: avoid;
+}
+
+.vcard-deck {
+  box-shadow: none;
+  border-color: #bbb;
+  background: #fff;
 }
 
 .crop-card,

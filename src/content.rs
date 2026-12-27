@@ -1737,6 +1737,215 @@ fn markdown_to_html(md: &str) -> String {
     html_out
 }
 
+/// Renders a `:::cartes` block into a responsive illustrated HTML card deck (replacing text-heavy
+/// comparison charts with real typography, clickable links, dark-mode support, and silent watercolor vignettes).
+fn render_visual_cards_block(
+    header_args: &str,
+    lines: &[&str],
+    chapter_slug: &str,
+    chapter_images: &mut Vec<String>,
+) -> Result<String, String> {
+    let mut cols: usize = 2;
+    let mut deck_id = String::new();
+    for tok in header_args.split_whitespace() {
+        if let Some(v) = tok.strip_prefix("cols=") {
+            if let Ok(n) = v.parse::<usize>() {
+                cols = n.clamp(2, 3);
+            }
+        } else if let Some(v) = tok.strip_prefix("id=") {
+            deck_id = v.trim().to_string();
+        }
+    }
+
+    #[derive(Default)]
+    struct CardSpec {
+        image: String,
+        alt: String,
+        title: String,
+        meta: String,
+        badge: String,
+        tone: String,
+        body: String,
+    }
+
+    let mut deck_title = String::new();
+    let mut deck_subtitle = String::new();
+    let mut cards: Vec<CardSpec> = Vec::new();
+    let mut footer_md = String::new();
+
+    enum Mode {
+        Header,
+        CardMeta,
+        CardBody,
+        Footer,
+    }
+    let mut mode = Mode::Header;
+
+    for raw in lines {
+        let trimmed = raw.trim();
+        if trimmed == "---" {
+            cards.push(CardSpec::default());
+            mode = Mode::CardMeta;
+            continue;
+        }
+        if trimmed == "===" {
+            mode = Mode::Footer;
+            continue;
+        }
+        match mode {
+            Mode::Header => {
+                if let Some(v) = trimmed.strip_prefix("@titre ") {
+                    deck_title = v.trim().to_string();
+                } else if let Some(v) = trimmed.strip_prefix("@soustitre ") {
+                    deck_subtitle = v.trim().to_string();
+                }
+            }
+            Mode::CardMeta => {
+                if trimmed.is_empty() {
+                    mode = Mode::CardBody;
+                    continue;
+                }
+                if let Some(card) = cards.last_mut() {
+                    if let Some((k, v)) = trimmed.split_once(':') {
+                        let val = v.trim().to_string();
+                        match k.trim() {
+                            "image" => card.image = val,
+                            "alt" => card.alt = val,
+                            "titre" => card.title = val,
+                            "meta" => card.meta = val,
+                            "badge" => card.badge = val,
+                            "ton" => card.tone = val,
+                            _ => {
+                                card.body.push_str(raw);
+                                card.body.push('\n');
+                                mode = Mode::CardBody;
+                            }
+                        }
+                    } else {
+                        card.body.push_str(raw);
+                        card.body.push('\n');
+                        mode = Mode::CardBody;
+                    }
+                }
+            }
+            Mode::CardBody => {
+                if let Some(card) = cards.last_mut() {
+                    card.body.push_str(raw);
+                    card.body.push('\n');
+                }
+            }
+            Mode::Footer => {
+                footer_md.push_str(raw);
+                footer_md.push('\n');
+            }
+        }
+    }
+
+    let mut html = String::with_capacity(2048);
+    let id_attr = if deck_id.is_empty() {
+        String::new()
+    } else {
+        format!(" data-cards-id=\"{}\"", escape_html(&deck_id))
+    };
+    let aria_attr = if deck_title.is_empty() {
+        String::new()
+    } else {
+        format!(" aria-label=\"{}\"", escape_html(&deck_title))
+    };
+    html.push_str(&format!(
+        "<section class=\"vcard-deck vcard-cols-{cols}\"{id_attr}{aria_attr}>"
+    ));
+
+    if !deck_title.is_empty() || !deck_subtitle.is_empty() {
+        html.push_str("<header class=\"vcard-deck-head\">");
+        if !deck_title.is_empty() {
+            html.push_str(&format!(
+                "<p class=\"vcard-deck-title\">{}</p>",
+                escape_html(&deck_title)
+            ));
+        }
+        if !deck_subtitle.is_empty() {
+            html.push_str(&format!(
+                "<p class=\"vcard-deck-subtitle\">{}</p>",
+                escape_html(&deck_subtitle)
+            ));
+        }
+        html.push_str("</header>");
+    }
+
+    html.push_str("<div class=\"vcard-grid\">");
+    for card in cards {
+        let tone_cls = match card.tone.as_str() {
+            "ochre" => " vcard-tone-ochre",
+            "forest" => " vcard-tone-forest",
+            "slate" => " vcard-tone-slate",
+            "terracotta" => " vcard-tone-terracotta",
+            _ => "",
+        };
+        html.push_str(&format!("<article class=\"vcard{tone_cls}\">"));
+        html.push_str("<div class=\"vcard-head\">");
+        if !card.badge.is_empty() {
+            html.push_str(&format!(
+                "<span class=\"vcard-badge\">{}</span>",
+                escape_html(&card.badge)
+            ));
+        }
+        if !card.title.is_empty() {
+            html.push_str(&format!(
+                "<h4 class=\"vcard-title\">{}</h4>",
+                escape_html(&card.title)
+            ));
+        }
+        if !card.meta.is_empty() {
+            html.push_str(&format!(
+                "<p class=\"vcard-meta\">{}</p>",
+                escape_html(&card.meta)
+            ));
+        }
+        html.push_str("</div>");
+
+        if !card.image.is_empty() {
+            let file = card.image.as_str();
+            if !asset_exists(&format!("img/{file}")) {
+                return Err(format!(
+                    "Vignette de carte introuvable dans le chapitre {chapter_slug} : static/img/{file}"
+                ));
+            }
+            chapter_images.push(file.to_string());
+            let dims_attr = webp_dimensions(file)
+                .map(|(w, h)| format!(" width=\"{w}\" height=\"{h}\""))
+                .unwrap_or_default();
+            let img_src = asset_url(&format!("img/{file}"));
+            let alt = if card.alt.is_empty() {
+                card.title.as_str()
+            } else {
+                card.alt.as_str()
+            };
+            html.push_str(&format!(
+                "<div class=\"vcard-art\"><img src=\"{}\" alt=\"{}\"{dims_attr} loading=\"lazy\" decoding=\"async\"></div>",
+                escape_html(&img_src),
+                escape_html(alt),
+            ));
+        }
+
+        if !card.body.trim().is_empty() {
+            let body_html = markdown_to_html(&card.body);
+            html.push_str(&format!("<div class=\"vcard-body\">{body_html}</div>"));
+        }
+        html.push_str("</article>");
+    }
+    html.push_str("</div>");
+
+    if !footer_md.trim().is_empty() {
+        let foot_html = markdown_to_html(&footer_md);
+        html.push_str(&format!(
+            "<div class=\"vcard-deck-footer\">{foot_html}</div>"
+        ));
+    }
+    html.push_str("</section>");
+    Ok(html)
+}
+
 /// Converts chapter Markdown with custom callouts, figures, SVGs and interactive JS widgets,
 /// strictly validating that every referenced image, SVG, and widget actually exists.
 fn render_chapter_markdown(
@@ -1768,6 +1977,27 @@ fn render_chapter_markdown(
         if in_code_fence {
             preprocessed.push_str(line);
             preprocessed.push('\n');
+            continue;
+        }
+
+        // Illustrated HTML cards deck: :::cartes id=... cols=2|3 ... :::
+        if let Some(rest) = trimmed.strip_prefix(":::cartes") {
+            let mut block_lines = Vec::new();
+            for inner in lines.by_ref() {
+                if inner.trim() == ":::" {
+                    break;
+                }
+                block_lines.push(inner);
+            }
+            let rendered = render_visual_cards_block(
+                rest.trim(),
+                &block_lines,
+                chapter_slug,
+                &mut chapter_images,
+            )?;
+            let token = format!("MARAICHAGEBLOCK{}END", post_replacements.len());
+            post_replacements.push((format!("<p>{token}</p>"), rendered));
+            preprocessed.push_str(&format!("\n{token}\n\n"));
             continue;
         }
 
