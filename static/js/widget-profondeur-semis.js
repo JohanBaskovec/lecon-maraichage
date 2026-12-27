@@ -462,7 +462,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calibreur tactile de semis • Chapitre 4.1</p>
+          <p class="lab-kicker">Calibreur tactile de semis • Chapitre 5.1</p>
           <h3>Calibreur tactile de semis : profondeur, plombage &amp; rangs sur 80 cm</h3>
         </div>
         <span class="lab-badge" data-ps-badge aria-live="polite"></span>

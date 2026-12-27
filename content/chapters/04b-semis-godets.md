@@ -46,7 +46,7 @@ Sous une vitre ou un couvercle transparent en plein soleil de printemps, la temp
 Le terreau spécial semis est volontairement **pauvre en nutriments** pour ne pas brûler les toutes jeunes radicelles. Si vos plants (tomates, aubergines, poivrons, choux) doivent attendre **plus de 4 semaines** avant d'aller au jardin, ils finissent par épuiser ce petit garde-manger et jaunissent.
 
 - **Quand rempoter ?** Dès que le plant porte **2 à 4 vraies feuilles** (ou que des racines blanches apparaissent sous le pot), transférez-le délicatement dans un **godet plus grand (9 à 10 cm)** rempli d'un **terreau bio de rempotage ou de plantation** plus riche en compost. Pour les tomates, profitez-en pour enterrer la tige jusqu'aux cotylédons !
-- **Pas de fenêtre plein sud ?** Rassurez-vous : en première année, **acheter 6 à 10 plants bio robustes** (tomates, courgettes, aubergines) chez un maraîcher local ou en pépinière bio est un choix parfaitement malin et économique — nous détaillons exactement comment les inspecter et les choisir au [chapitre 4.3](/cours/plants-legumes-premieres-recoltes) ! Vous réservez vos propres semis en godets aux cultures faciles (laitues, courges, basilic) en attendant d'installer un châssis dehors.
+- **Pas de fenêtre plein sud ?** Rassurez-vous : en première année, **acheter 6 à 10 plants bio robustes** (tomates, courgettes, aubergines) chez un maraîcher local ou en pépinière bio est un choix parfaitement malin et économique — nous détaillons exactement comment les inspecter et les choisir au [chapitre 5.3](/cours/plants-legumes-premieres-recoltes) ! Vous réservez vos propres semis en godets aux cultures faciles (laitues, courges, basilic) en attendant d'installer un châssis dehors.
 
 ## L'endurcissage : 7 jours d'entraînement avant le grand saut
 
@@ -61,16 +61,22 @@ Prenez **7 jours d'endurcissage progressif** :
 
 {{svg:etapes-godet-endurcissage}}
 
-## Réussir le repiquage en pleine terre (pas à pas)
+## Réussir le repiquage en pleine terre (et poser son tuteur au bon moment)
 
-Le jour de la mise en terre arrive enfin ! Un plant bien repiqué reprend en 48 heures sans même flétrir. Suivez ces **6 gestes simples** :
+Le jour de la mise en terre arrive enfin ! Plantez toujours **en fin d'après-midi** ou par **temps couvert**, jamais en plein cagnard de midi (le plant profite ainsi de toute la nuit fraîche pour reconnecter ses racines). Un plant bien repiqué reprend en 48 heures sans même flétrir si vous suivez ces **6 gestes simples** :
 
-1. **Choisissez le bon créneau météo** : plantez toujours **en fin d'après-midi** ou par **temps couvert**, jamais en plein cagnard de midi (le plant profite de toute la nuit fraîche pour reconnecter ses racines).
-2. **Baignez les mottes avant de démouler** : plongez les godets 2 à 3 minutes dans un seau d'eau jusqu'à ce qu'il n'y ait plus de bulles d'air. Une motte sèche plantée dans une terre sèche a énormément de mal à se réhydrater.
-3. **Démoulez sans tirer sur la tige** : renversez le godet entre vos doigts et tapotez le fond. Si les racines tournent en spirale serrée au fond du pot (*chignon*), **griffez très délicatement** le bas de la motte pour les libérer (sauf chez les courges/courgettes, qu'on manipule le moins possible).
-4. **Creusez au transplantoir et ajustez la profondeur** : en terre argileuse humide, évitez de lisser les parois du trou (cela créerait un « pot » étanche autour des racines).
-5. **Bornez et formez une cuvette** : ramenez la terre meuble autour de la motte et **pressez fermement avec le bout des doigts** (*borner*) pour chasser les poches d'air sans écraser la motte, puis façonnez une petite **cuvette d'arrosage** autour du pied.
-6. **Arrosez copieusement au goulot** : versez 1 à 2 litres d'eau doucement dans la cuvette (même si la terre semble humide !). Cet « arrosage de reprise » plaque intimement la terre contre les radicelles.
+1. **Baignez les mottes avant de démouler (2–3 min)** : plongez les godets dans un seau d'eau jusqu'à ce qu'il n'y ait plus de bulles d'air. Une motte sèche plantée dans une terre sèche a énormément de mal à se réhydrater.
+2. **Démoulez sans tirer sur la tige** : renversez le godet entre deux doigts et tapotez doucement le fond pour libérer la motte intacte.
+3. **Creusez au transplantoir et libérez un éventuel chignon** : si les racines tournent en spirale serrée au fond du pot (*chignon*), **griffez très délicatement** le bas de la motte pour les déplier *(sauf chez les courges et courgettes, qu'on manipule le moins possible)*. En terre argileuse humide, évitez de lisser les parois du trou.
+4. **Posez le tuteur AVANT ou PENDANT la plantation !** C'est un réflexe en or qui évite un accident très fréquent : pour vos **tomates** (ou vos **pois et haricots à rames**), enfoncez solidement le tuteur (bambou, châtaignier ou fer) à **5–8 cm du trou avant d'y poser la motte** *(nous détaillerons l'attache souple et la taille au [chapitre 6.2](/cours/tuteurage-taille-irrigation))*. Si vous plantez le tuteur trois semaines plus tard, vous risquez de transpercer la motte racinaire !
+5. **Bornez et formez une cuvette** : ajustez la profondeur selon l'espèce, ramenez la terre meuble autour de la motte et **pressez fermement avec le bout des doigts** (*borner*) pour chasser les poches d'air sans écraser la motte, puis façonnez une petite **cuvette d'arrosage** autour du pied.
+6. **Arrosez copieusement au pied (1 à 2 L)** : versez l'eau doucement dans la cuvette (même si la terre semble fraîche !). Cet « arrosage de reprise » plaque intimement la terre contre les radicelles.
+
+{{schema:six-gestes-repiquage-tuteur}}
+
+:::attention Alerte gelée tardive d'avril–mai : le réflexe express du soir !
+Vous avez repiqué vos tomates ou courgettes et la météo annonce une **nuit claire sans vent sous +3 °C** (soit souvent **−1 à 0 °C au ras du sol** par rayonnement, vu au [chapitre 1.5](/cours/observer-son-terrain)) ? Pas de panique : posez le soir un **voile de forçage P17** sur arceaux (+1 à +2 °C en simple épaisseur) ou une **cloche de récupération** (grand pot retourné, bidon d'eau coupé) sur chaque plant frileux — et pensez impérativement à **retirer toute cloche étanche dès le lendemain matin** avant que le soleil ne cuise le feuillage ([chapitres 8.2](/cours/quatre-saisons-et-graines) et [10.2](/cours/aleas-climatiques-resilience)) !
+:::
 
 ### Quelle profondeur selon le légume ?
 

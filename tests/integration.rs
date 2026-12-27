@@ -78,7 +78,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("application/ld+json"));
     assert!(html.contains("/manifest.webmanifest"));
     assert!(html.contains("Aller au contenu principal"));
-    assert!(html.contains("79 chapitres complets"));
+    assert!(html.contains("81 chapitres complets"));
     assert!(html.contains("<script type=\"importmap\">"));
     assert!(html.contains("href=\"/ce-mois\""));
     assert!(html.contains("href=\"/premiers-gestes\""));
@@ -90,7 +90,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("href=\"/defi\""));
     assert!(html.contains("/static/img/plan-culture-tableur-planches.webp?v="));
 
-    // All 66 published chapters with their unique widget, annotated watercolor diagram, plate, script, field mission, inline glossary tooltips, and image dimensions
+    // All 81 published chapters with their unique widget, annotated watercolor diagram, plate, script, field mission, inline glossary tooltips, and image dimensions
     let chapters: &[(&str, &str, &str, &str, &str)] = &[
         (
             "bien-demarrer-sol-vivant",
@@ -103,8 +103,15 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
             "le-sol-vivant",
             "test-bocal",
             "data-diagram-id=\"beche-vs-grelinette\"",
-            "vers-de-terre-familles.webp",
+            "sol-vivant-coupe.webp",
             "widget-bocal.js",
+        ),
+        (
+            "chimie-vie-du-sol",
+            "atelier-cah-ph",
+            "data-diagram-id=\"complexe-argilo-humique\"",
+            "vers-de-terre-familles.webp",
+            "widget-cah-ph.js",
         ),
         (
             "comment-pousse-une-plante",
@@ -136,9 +143,16 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         ),
         (
             "tracer-une-planche",
-            "atelier-compost",
+            "atelier-occultation",
             "data-diagram-id=\"occultation-chronologie\"",
             "planche-permanente-coupe.webp",
+            "widget-occultation.js",
+        ),
+        (
+            "reussir-son-compost",
+            "atelier-compost",
+            "data-diagram-id=\"composteur-domestique-guide\"",
+            "tas-compost-couches.webp",
             "widget-compost.js",
         ),
         (
@@ -151,21 +165,21 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "lire-un-sachet-et-semer",
             "sachet-graines",
-            "data-diagram-id=\"profondeur-semis-echelle\"",
+            "data-diagram-id=\"cotyledons-huit-legumes\"",
             "graines-comparaison-taille.webp",
             "widget-sachet.js",
         ),
         (
             "semis-en-godets",
             "atelier-godets",
-            "data-diagram-id=\"etapes-godet-endurcissage\"",
+            "data-diagram-id=\"six-gestes-repiquage-tuteur\"",
             "plant-trapu-vs-file.webp",
             "widget-godets.js",
         ),
         (
             "plants-legumes-premieres-recoltes",
             "atelier-plants-recolte",
-            "data-diagram-id=\"choisir-plant-bio-marche\"",
+            "data-diagram-id=\"planter-tubercules-bulbes\"",
             "choisir-plants-premiere-recolte.webp",
             "widget-plants-recolte.js",
         ),
@@ -1357,9 +1371,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (563 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (568 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 563, "expected 563 botanical WebP plates");
+    assert_eq!(all_webps.len(), 568, "expected 568 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
@@ -1733,7 +1747,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille Jardin"));
     assert!(dash.contains("Atelier pratique"));
-    assert!(dash.contains("2 / 79"));
+    assert!(dash.contains("2 / 81"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("Mon Potager"));
     assert!(dash.contains("id=\"revision-bank\""));
@@ -2382,7 +2396,7 @@ async fn recovery_code_missions_and_challenge_flow() {
         .unwrap(),
     )
     .await;
-    assert!(dash_html.contains("1 / 79"));
+    assert!(dash_html.contains("1 / 81"));
     assert!(dash_html.contains("89 / 100"));
 }
 
@@ -2506,7 +2520,7 @@ async fn early_chapters_load_multiple_interactive_workshops() {
     assert!(home.contains("2 ateliers interactifs"));
 
     let extra_widgets: &[(&str, &str, &str)] = &[
-        ("le-sol-vivant", "atelier-cah-ph", "widget-cah-ph.js"),
+        ("chimie-vie-du-sol", "atelier-cah-ph", "widget-cah-ph.js"),
         (
             "comment-pousse-une-plante",
             "atelier-carences-feuilles",

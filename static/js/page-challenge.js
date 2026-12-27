@@ -98,7 +98,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Semer mes tomates dès le 10 février dans le salon chauffé à 22 °C, loin de la fenêtre",
           effects: { soil: 0, water: 0, bio: 0, harvest: -1 },
           lesson:
-            "Trop tôt et pas assez lumineux ! Les plants filent en tiges pâles et faibles : mieux vaut semer en mars ou sortir au frais lumineux dès la levée (Ch. 4.2).",
+            "Trop tôt et pas assez lumineux ! Les plants filent en tiges pâles et faibles : mieux vaut semer en mars ou sortir au frais lumineux dès la levée (Ch. 5.2).",
         },
         {
           label: "Retourner toute la parcelle à la bêche dès le dégel pour « aérer en profondeur »",
@@ -132,7 +132,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           effects: { soil: -12, water: -4, bio: -5, harvest: 1 },
           lesson: isArgile
             ? "Travailler une argile collante détruit la structure poreuse pour des mois (Ch. 1.2 & 10.2)."
-            : "Le fumier frais fait fourcher les carottes et pourrir les oignons ; on réserve le compost mûr aux légumes-fruits (Ch. 5.1).",
+            : "Le fumier frais fait fourcher les carottes et pourrir les oignons ; on réserve le compost mûr aux légumes-fruits (Ch. 4.1).",
         },
         {
           label: "Ne rien semer du tout avant fin mai pour être absolument sûr qu'il ne gèle plus",
@@ -154,7 +154,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Pratiquer un faux-semis (scalpage à 2 cm au fil blanc) avant les carottes + repiquer des laitues en mottes vigoureuses (collet dégagé, arrosage le matin)",
           effects: { soil: 6, water: 2, bio: 6, harvest: 5.5 },
           lesson:
-            "Double coup de maître ! Le faux-semis divise le désherbage des carottes par 5 (Ch. 3.2), et des plants vigoureux au collet sec résistent bien aux limaces (Ch. 11.1).",
+            "Double coup de maître ! Le faux-semis divise le désherbage des carottes par 5 (Ch. 3.3), et des plants vigoureux au collet sec résistent bien aux limaces (Ch. 11.1).",
         },
         {
           label: "Semer les carottes directement dans les herbes levées et saupoudrer du marc de café pur partout contre les limaces",
@@ -408,7 +408,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Replanter tomates et pommes de terre exactement sur la même planche l'an prochain puisque les tuteurs y sont déjà",
           effects: { soil: -6, water: 0, bio: -4, harvest: 0.5 },
           lesson:
-            "Répéter les Solanacées au même emplacement accumule les maladies telluriques (alternariose, fusariose, verticilliose, nématodes) et laisse les repousses de pommes de terre relancer le mildiou : décalez toujours vos tuteurs sur la planche suivante (Ch. 5.1) !",
+            "Répéter les Solanacées au même emplacement accumule les maladies telluriques (alternariose, fusariose, verticilliose, nématodes) et laisse les repousses de pommes de terre relancer le mildiou : décalez toujours vos tuteurs sur la planche suivante (Ch. 4.1) !",
         },
         {
           label: "Passer directement de 12 m² à 400 m² en mars prochain sans standardiser ni outils adaptés",

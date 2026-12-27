@@ -14,7 +14,7 @@ Regardez une forêt en plein mois d'août : personne ne l'arrose jamais, et pour
 
 ## Les 4 grands paillis du maraîcher bio (et leur rapport C/N)
 
-Tous les paillis ne se comportent pas pareil ! Exactement comme au tas de compost ([chapitre 3.1](/cours/tracer-une-planche)), leur **rapport Carbone / Azote (C/N)** détermine leur vitesse de décomposition et les légumes qu'ils préfèrent :
+Tous les paillis ne se comportent pas pareil ! Exactement comme au tas de compost ([chapitre 3.2](/cours/reussir-son-compost)), leur **rapport Carbone / Azote (C/N)** détermine leur vitesse de décomposition et les légumes qu'ils préfèrent :
 
 {{figure:quatre-paillis-planche.webp|Planche 1 — Les quatre grands paillis structurants du maraîcher bio, de gauche à droite : paille de céréales dorée, foin de prairie équilibré, feuilles mortes d'automne et broyat de bois raméal fragmenté (BRF).|Planche aquarelle naturaliste présentant quatre paillis organiques : paille, foin, feuilles mortes et broyat de bois BRF}}
 

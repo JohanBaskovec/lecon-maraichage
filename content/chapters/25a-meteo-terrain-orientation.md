@@ -1,4 +1,4 @@
-Avant les satellites et les applications météo sur smartphone, chaque paysan, berger ou marin lisait sa journée dans le ciel, le baromètre et la course du Soleil. Savoir interpréter une chute de pression atmosphérique, reconnaître un nuage d'orage ou retrouver le Sud exact sans réseau ni batterie n'a rien d'un folklore nostalgique : c'est une **compétence concrète de terrain** pour protéger ses jeunes plants d'une gelée d'avril, sécuriser ses tunnels avant un grain de grêle ou implanter correctement son potager ([Ch. 1.4](/cours/observer-son-terrain)).
+Avant les satellites et les applications météo sur smartphone, chaque paysan, berger ou marin lisait sa journée dans le ciel, le baromètre et la course du Soleil. Savoir interpréter une chute de pression atmosphérique, reconnaître un nuage d'orage ou retrouver le Sud exact sans réseau ni batterie n'a rien d'un folklore nostalgique : c'est une **compétence concrète de terrain** pour protéger ses jeunes plants d'une gelée d'avril, sécuriser ses tunnels avant un grain de grêle ou implanter correctement son potager ([Ch. 1.5](/cours/observer-son-terrain)).
 
 {{figure:meteo-ciel-orientation-soleil.webp|Planche 1 — Lire le ciel et s'orienter sans électronique : cirrus précurseurs, cumulus de beau temps et cumulonimbus d'orage au-dessus du potager, bâton d'ombre Est-Ouest, baromètre anéroïde et repérage de l'Étoile Polaire.|Nuages, baromètre, bâton d'ombre et constellation de la Grande Ourse}}
 
@@ -35,7 +35,7 @@ Beaucoup de jardiniers s'étonnent de retrouver leurs pommes de terre ou leurs j
 
 1. Le jour, le sol absorbe le rayonnement solaire ; la nuit, il réémet cette chaleur vers l'espace sous forme de **rayonnement infrarouge**.
 2. Quand le ciel est **couvert de nuages bas**, ceux-ci renvoient une grande partie de cet infrarouge vers le sol comme une couverture thermique.
-3. Quand une nuit de printemps est à la fois **claire (sans nuages), sans vent et à air sec**, la perte de chaleur vers l'espace est maximale. Sans vent pour brasser les couches d'air, l'air refroidi — plus dense et plus lourd — s'accumule au ras du sol et coule dans les points bas (« trous à gel », [Ch. 1.4](/cours/observer-son-terrain)). Le minimum de température est atteint **juste avant le lever du Soleil**.
+3. Quand une nuit de printemps est à la fois **claire (sans nuages), sans vent et à air sec**, la perte de chaleur vers l'espace est maximale. Sans vent pour brasser les couches d'air, l'air refroidi — plus dense et plus lourd — s'accumule au ras du sol et coule dans les points bas (« trous à gel », [Ch. 1.5](/cours/observer-son-terrain)). Le minimum de température est atteint **juste avant le lever du Soleil**.
 
 ### Utiliser le point de rosée pour anticiper le gel blanc
 

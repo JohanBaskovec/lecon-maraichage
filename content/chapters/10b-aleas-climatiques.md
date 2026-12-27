@@ -23,7 +23,7 @@ Une courgette ou une courge dont les grandes feuilles ramollissent à 15 h par 3
 
 ## 2. Gelée tardive de printemps : les degrés qui sauvent
 
-Une nuit claire, sans vent, après un passage pluvieux de fin avril ou mi-mai suffit à faire chuter la température au ras du sol à **−1 ou −2 °C** (en particulier dans les creux de pente où s'accumulent les poches d'air froid, vues au [chapitre 1.4](/cours/observer-son-terrain)).
+Une nuit claire, sans vent, après un passage pluvieux de fin avril ou mi-mai suffit à faire chuter la température au ras du sol à **−1 ou −2 °C** (en particulier dans les creux de pente où s'accumulent les poches d'air froid, vues au [chapitre 1.5](/cours/observer-son-terrain)).
 
 - **Le réflexe préventif de la veille à 18 h** : posez un **voile P17 en double épaisseur** sur arceaux (gain de **+2 à +3 °C**) en le lestant parfaitement jusqu'au sol pour emprisonner la chaleur rayonnée par la terre. Évitez que le voile ne touche directement le feuillage humide : la condensation qui gèle sur le tissu brûle les feuilles au point de contact.
 - **L'astuce physique du sol humide** : un sol légèrement humide (arrosé en début d'après-midi la veille) emmagasine bien plus de chaleur solaire et la restitue la nuit qu'un sol sec ou fraîchement paillé de paille claire isolante !

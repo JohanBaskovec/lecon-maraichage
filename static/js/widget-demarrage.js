@@ -17,8 +17,8 @@ if (host) {
       ],
       chapters: [
         { label: "Ch. 1.2 — Sol vivant & tests", href: "/cours/le-sol-vivant" },
-        { label: "Ch. 1.4 — Observer son terrain", href: "/cours/observer-son-terrain" },
-        { label: "Ch. 3.1 — Occultation & compost", href: "/cours/tracer-une-planche" },
+        { label: "Ch. 1.5 — Observer son terrain", href: "/cours/observer-son-terrain" },
+        { label: "Ch. 3.1 — Occultation & planches", href: "/cours/tracer-une-planche" },
       ],
     },
     hiver: {
@@ -31,9 +31,9 @@ if (host) {
         "Évitez de toucher une terre gelée ou détrempée ; posez éventuellement une occultation hors gel.",
       ],
       chapters: [
-        { label: "Ch. 1.4 — Observer son terrain", href: "/cours/observer-son-terrain" },
+        { label: "Ch. 1.5 — Observer son terrain", href: "/cours/observer-son-terrain" },
         { label: "Ch. 2.1 — Les 6 outils manuels", href: "/cours/les-six-outils-manuels" },
-        { label: "Ch. 5.1 — Familles & rotations", href: "/cours/grandes-familles-legumes" },
+        { label: "Ch. 4.1 — Familles & rotations", href: "/cours/grandes-familles-legumes" },
       ],
     },
     printemps: {
@@ -48,7 +48,7 @@ if (host) {
       chapters: [
         { label: "Premiers gestes & Jour 1", href: "/premiers-gestes" },
         { label: "Ch. 3.1 — Démarrage express", href: "/cours/tracer-une-planche" },
-        { label: "Ch. 4.1 — Semis direct", href: "/cours/lire-un-sachet-et-semer" },
+        { label: "Ch. 5.1 — Semis direct", href: "/cours/lire-un-sachet-et-semer" },
       ],
     },
     ete: {

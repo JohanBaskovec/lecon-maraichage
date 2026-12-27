@@ -564,7 +564,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Atelier interactif • Chapitre 1.2</p>
+          <p class="lab-kicker">Atelier interactif • Chapitre 1.3</p>
           <h3>Laboratoire du Complexe Argilo-Humique (CAH) &amp; du pH</h3>
         </div>
         <span class="lab-badge" data-cah-badge aria-live="polite"></span>

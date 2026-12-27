@@ -256,7 +256,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Jeu de tri express • Chapitre 5.1</p>
+          <p class="lab-kicker">Jeu de tri express • Chapitre 4.1</p>
           <h3>Bilan botanique : ${score} / ${total} légumes bien classés</h3>
         </div>
         <span class="lab-badge ${completed ? "is-done" : ""}" aria-live="polite">
@@ -378,7 +378,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Jeu de tri express • Chapitre 5.1</p>
+          <p class="lab-kicker">Jeu de tri express • Chapitre 4.1</p>
           <h3>Jeu de tri express : classez 12 légumes dans leur famille botanique !</h3>
         </div>
         <span class="lab-badge ${completed ? "is-done" : ""}" aria-live="polite">

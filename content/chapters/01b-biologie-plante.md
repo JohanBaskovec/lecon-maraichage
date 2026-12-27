@@ -95,7 +95,7 @@ La **montaison précoce** n'est pas une maladie : c'est un réflexe de survie ho
 
 ## De quoi est faite une graine (et comment elle germe)
 
-Une graine sèche dans son sachet semble complètement endormie : elle est en **quiescence** (une vie ralentie réversible, avec moins de 10 % d'eau), prête à repartir dès qu'elle retrouve eau, air et chaleur. Ce repos simple se distingue de la véritable **dormance physiologique** (que nous verrons au [chapitre 3.2](/cours/faux-semis) sur les graines d'adventices du sol), où des verrous internes empêchent la germination même en présence d'eau tant qu'un signal précis (lumière, froid hivernal…) n'a pas levé le blocage.
+Une graine sèche dans son sachet semble complètement endormie : elle est en **quiescence** (une vie ralentie réversible, avec moins de 10 % d'eau), prête à repartir dès qu'elle retrouve eau, air et chaleur. Ce repos simple se distingue de la véritable **dormance physiologique** (que nous verrons au [chapitre 3.3](/cours/faux-semis) sur les graines d'adventices du sol), où des verrous internes empêchent la germination même en présence d'eau tant qu'un signal précis (lumière, froid hivernal…) n'a pas levé le blocage.
 
 Pourtant, si vous ouvrez un haricot préalablement trempé une nuit dans l'eau, vous verrez à l'œil nu que la graine contient déjà **une plante miniature complète accompagnée de son sac à dos de nourriture** :
 

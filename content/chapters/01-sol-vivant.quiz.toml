@@ -1,5 +1,5 @@
-title = "Contrôle de connaissances — Le sol vivant"
-intro = "Vérifiez que vous maîtrisez les bases du sol vivant avant de découvrir comment pousse une plante. Pas de piège : chaque réponse est expliquée immédiatement."
+title = "Contrôle de connaissances — Connaître sa terre sur le terrain"
+intro = "Vérifiez que vous maîtrisez la texture, le drainage, le ressuyage et le non-retournement avant d'explorer la chimie et la vie invisible du sol. Chaque réponse est expliquée immédiatement."
 
 [[questions]]
 kind = "choice"
@@ -39,15 +39,15 @@ explanation = "Faux ! Travailler une terre gorgée d'eau (surtout argileuse) lis
 [[questions]]
 kind = "choice"
 id = "sol-q4"
-prompt = "Comment se comporte le complexe argilo-humique (chargé négativement) face aux différents ions minéraux du sol ?"
+prompt = "Lors du test du trou d'eau (20–25 cm) pour évaluer le drainage, pourquoi faut-il le remplir une première fois et le laisser se vider avant de chronométrer le second remplissage ?"
 options = [
-  "Il fixe uniquement les nitrates et laisse filer le potassium en hiver",
-  "Il retient tous les minéraux à l'identique, quelle que soit leur charge",
-  "Il repousse le calcium et le magnésium vers les couches plus profondes",
-  "Il retient les cations positifs mais repousse les nitrates négatifs"
+  "Pour rincer le calcaire présent sur les parois du trou",
+  "Parce qu'une terre très sèche absorbe vite par capillarité et peut masquer un mauvais drainage profond",
+  "Pour faire remonter les vers de terre anéciques à la surface",
+  "Parce que l'eau froide du premier remplissage fausse la couleur de l'argile"
 ]
-correct_index = 3
-explanation = "Chargé négativement, le complexe argilo-humique attire et stocke les cations positifs (NH₄⁺, K⁺, Ca²⁺, Mg²⁺). En revanche, les nitrates (NO₃⁻), eux aussi négatifs, sont repoussés et facilement lessivés par les pluies d'hiver sur un sol nu."
+correct_index = 1
+explanation = "Une terre sèche aspire rapidement le premier versement par capillarité même si un sous-sol compacté bloque l'infiltration plus bas. Le second remplissage sur parois humectées révèle le vrai drainage (hydromorphie si l'eau stagne encore après 12 à 24 h)."
 
 [[questions]]
 kind = "order"

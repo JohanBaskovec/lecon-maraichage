@@ -1,5 +1,5 @@
-title = "Contrôle de connaissances — Planches permanentes & compost"
-intro = "Vérifiez que vous maîtrisez l'ergonomie des planches permanentes, les vrais délais de l'occultation et la science du compostage."
+title = "Contrôle de connaissances — Planches permanentes & occultation"
+intro = "Vérifiez que vous maîtrisez l'ergonomie des planches permanentes, les vrais délais de l'occultation, le démarrage express au printemps et les 4 terrains de départ."
 
 [[questions]]
 kind = "choice"
@@ -27,27 +27,27 @@ options = [
   "Parce que les pluies hivernales rincent les substances nutritives du paillis"
 ]
 correct_index = 1
-explanation = "En hiver, les vivaces sont naturellement en dormance : elles ne tentent pas de pousser sous la bâche et conservent leurs réserves intactes. Pour épuiser le chiendent, il faut occulter 3 à 6 mois en saison de croissance active — et combiner occultation longue et arrachages répétés des repousses pour venir à bout du liseron des champs."
+explanation = "En hiver, les vivaces sont naturellement en dormance : elles ne tentent pas de pousser sous la bâche et conservent leurs réserves intactes. Pour épuiser le chiendent, il faut occulter 3 à 6 mois en saison de croissance active — et combiner occultation longue et arrachages répétés pour venir à bout du liseron des champs."
 
 [[questions]]
 kind = "boolean"
 id = "planche-q3"
-prompt = "Vrai ou faux : un tas de compost composé uniquement de tontes de gazon fraîches se transforme vite en un compost inodore et aéré."
+prompt = "Vrai ou faux : en fin de culture, il faut systématiquement arracher toutes les racines saines des légumes terminés et affiner la terre en poussière très fine au râteau."
 answer = false
-explanation = "Faux ! Trop d'azote et d'humidité sans matières brunes carbonées (C/N trop bas) tasse le tas, chasse l'oxygène et déclenche une fermentation anaérobie malodorante. On suit toujours la règle pratique des seaux : 1 vert pour 1 à 2 bruns."
+explanation = "Faux ! Couper les tiges saines au ras du sol au sécateur laisse les racines nourrir les vers et champignons tout en laissant des galeries gratuites ; et affiner en poussière fine provoque une croûte de battance dure dès la première pluie (on garde toujours de petits grumeaux)."
 
 [[questions]]
 kind = "choice"
 id = "planche-q4"
-prompt = "Quelles conditions faut-il réunir pour déclencher une phase thermophile (55–65 °C) dans un composteur ?"
+prompt = "Vous démarrez en mars–avril sur une pelouse sans avoir 8 semaines devant vous et choisissez la méthode carton + compost épais (10–15 cm) pour semer aussitôt : quel compost utiliser ?"
 options = [
-  "Un ratio C/N de 25 à 35, de l'air, de l'eau et un volume d'environ 1 m³",
-  "Un petit bac rempli peu à peu d'épluchures fraîches sans retournement",
-  "Un tas très sec composé surtout de broyat de bois au ratio C/N de 100",
-  "Un mélange tassé dans un récipient fermé pour bloquer l'entrée d'air"
+  "Un compost jeune encore chaud à 50 °C pour réchauffer les racines",
+  "Du fumier de cheval pur et frais pour apporter un maximum d'azote",
+  "Un compost de déchets verts bien mûr et peu salin (ou moitié terre végétale / moitié compost mûr)",
+  "De la sciure fraîche pure recouverte d'un peu d'eau"
 ]
-correct_index = 0
-explanation = "La montée en température (55–65 °C) exige un équilibre C/N entre 25 et 35, une humidité d'éponge essorée, de l'oxygène et un volume critique (~0,8 à 1 m³ monté d'un coup), suivi d'un retournement pour hygiéniser aussi les bords."
+correct_index = 2
+explanation = "Un compost jeune, un fumier frais ou un compost de fumier pur sont trop riches en sels, ammoniac et phosphore et brûleraient les jeunes pousses. Seul un compost de déchets verts bien mûr et peu salin (ou coupé de terre végétale) permet un semis immédiat sur carton — en dispensant ensuite d'apport pendant 2 à 3 ans."
 
 [[questions]]
 kind = "order"

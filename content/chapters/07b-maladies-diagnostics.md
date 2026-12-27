@@ -24,7 +24,7 @@ Avant toute action, il faut identifier précisément l'adversaire : un remède c
 
 ### Deux autres maladies clés à connaître dès le départ
 
-- **La fonte des semis** (vue au [Chapitre 4.2](/cours/semis-en-godets)) : oomycètes/champignons du sol (*Pythium*, *Rhizoctonia*) qui étranglent la jeune tige au ras d'un terreau trop détrempé, froid et mal aéré. Prévention : terreau neuf de semis, arrosage par le bas sans eau stagnante, lumière et aération.
+- **La fonte des semis** (vue au [Chapitre 5.2](/cours/semis-en-godets)) : oomycètes/champignons du sol (*Pythium*, *Rhizoctonia*) qui étranglent la jeune tige au ras d'un terreau trop détrempé, froid et mal aéré. Prévention : terreau neuf de semis, arrosage par le bas sans eau stagnante, lumière et aération.
 - **La hernie du chou (*Plasmodiophora brassicae*)** : en sol acide (**pH < 6,2**) et lourd, ce protiste parasite tellurique provoque d'énormes renflements difformes sur les racines des Brassicacées, empêchant la plante de boire (elle fane en plein soleil même sur sol humide). Ses spores de repos survivent **10 à 20 ans dans le sol** : la prévention repose sur une **rotation très longue (7 à 10 ans)**, la suppression des crucifères adventices (sanve, bourse-à-pasteur), un bon drainage, un chaulage visant un **pH ≥ 7,2–7,4** et la désinfection des outils à l'eau de Javel diluée (1–2 % chlore actif ; l'alcool à 70° est inefficace sur ses spores).
 
 ## Les troubles physiologiques : quand il n'y a AUCUN microbe !

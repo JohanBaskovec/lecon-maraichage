@@ -256,7 +256,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Atelier interactif • Chapitre 4.2</p>
+          <p class="lab-kicker">Atelier interactif • Chapitre 5.2</p>
           <h3>Atelier repiquage : à quelle hauteur enterrer la tige ?</h3>
         </div>
         <span class="lab-badge ${completed ? "is-done" : ""}" aria-live="polite">

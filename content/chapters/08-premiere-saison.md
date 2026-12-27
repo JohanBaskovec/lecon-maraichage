@@ -16,7 +16,7 @@ Pour votre toute première saison, misez sur **8 espèces généreuses, peu capr
 2. **La laitue à couper ou batavia** *(Astéracées)* — pousse vite, se glisse partout, récolte feuille à feuille ou en pomme.
 3. **Le petit pois nain** *(Fabacées)* — adore le frais dès mars, enrichit votre sol en azote et se récolte en mai-juin.
 4. **La carotte** *(Apiacées)* — demande juste de la patience (15–20 jours de levée) et une surface fraîche, puis se conserve des mois.
-5. **Le haricot vert nain** *(Fabacées)* — semé à partir de mi-mai (sol chaud ≥ 15 °C), productif tout l'été sans tuteur ; en coupant ses tiges au ras du sol en fin de saison, ses racines nourrissent la vie du sol et laissent un reliquat d'azote ([Chapitre 5.1](/cours/grandes-familles-legumes)).
+5. **Le haricot vert nain** *(Fabacées)* — semé à partir de mi-mai (sol chaud ≥ 15 °C), productif tout l'été sans tuteur ; en coupant ses tiges au ras du sol en fin de saison, ses racines nourrissent la vie du sol et laissent un reliquat d'azote ([Chapitre 4.1](/cours/grandes-familles-legumes)).
 6. **La courgette non coureuse** *(Cucurbitacées)* — **2 pieds suffisent** pour une famille de 4 personnes ! Productivité spectaculaire dès juillet.
 7. **L'épinard** *(Amaranthacées, ex-Chénopodiacées)* — champion des saisons fraîches (semis de printemps en mars-avril, puis surtout d'automne en août-septembre).
 8. **La mâche** *(Caprifoliacées, ex-Valérianacées)* — semée fin août–septembre, elle traverse le gel sans broncher et garnit vos saladiers tout l'hiver !
@@ -48,7 +48,7 @@ Sur une planche permanente de 80 cm bien vivante, la terre ne reste pas vide apr
 
 Observez la finesse agronomique de cette succession :
 - **Mars → fin avril** : **Radis** *(Brassicacées)* — cycle express de 30 jours sur le compost fin de sortie d'hiver.
-- **Mi-mai → mi-août** : **Haricots nains** *(Fabacées)* — profitent du sol réchauffé. Même si le haricot vert fixe plus modestement l'azote que la fève ou le trèfle et en exporte la majeure partie dans les gousses récoltées ([Chapitre 5.1](/cours/grandes-familles-legumes)), on coupe ses tiges au ras du sol en laissant ses racines en place pour nourrir les micro-organismes et laisser un petit reliquat d'azote !
+- **Mi-mai → mi-août** : **Haricots nains** *(Fabacées)* — profitent du sol réchauffé. Même si le haricot vert fixe plus modestement l'azote que la fève ou le trèfle et en exporte la majeure partie dans les gousses récoltées ([Chapitre 4.1](/cours/grandes-familles-legumes)), on coupe ses tiges au ras du sol en laissant ses racines en place pour nourrir les micro-organismes et laisser un petit reliquat d'azote !
 - **Fin août → hiver** : **Mâche & épinards** *(Caprifoliacées / Amaranthacées)* — s'installent sur cette terre vivante (avec un fin voile de compost mûr si besoin pour les épinards) et gardent la planche couverte tout l'hiver !
 
 ## Récolter au meilleur moment (la physiologie du goût)

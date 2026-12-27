@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art-band {
+  position: absolute;
+  left: 0;
+  width: 1344px;
+  overflow: hidden;
+  mix-blend-mode: multiply;
+}
+.art-band img {
+  position: absolute;
+  left: 140px;
+  width: 1064px;
+  height: 598.5px;
+}
+/* Scale = 1064/1344 = 0.7917. Row 1 y=56..364 -> 44..288 (h=244). Row 2 y=404..716 -> 320..567 (h=247). */
+.row1 { top: 86px; height: 222px; }
+.row1 img { top: -52px; }
+.row2 { top: 384px; height: 224px; }
+.row2 img { top: -322px; }
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <div class="art-band row1"><img src="{{IMG:base.webp}}" alt="" /></div>
+  <div class="art-band row2"><img src="{{IMG:base.webp}}" alt="" /></div>
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <text x="672" y="40" text-anchor="middle" class="serif" font-size="26.5" font-weight="600" letter-spacing="0.8" fill="#2A2018">LES 6 GESTES DU REPIQUAGE RÉUSSI (ET LA POSE DU TUTEUR)</text>
+    <text x="672" y="64" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Toujours en fin d'après-midi ou par temps couvert : zéro stress de reprise et zéro racine percée</text>
+    <line x1="300" y1="77" x2="646" y2="77" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 77 Q 672 69 688 77 Q 672 85 656 77 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="77" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="77" x2="1044" y2="77" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- RANGÉE 1 : étapes 1, 2, 3 (centres X ≈ 338, 672, 1006) -->
+    <g transform="translate(86, 312)">
+      <rect x="0" y="0" width="366" height="66" rx="7" fill="#F2F6FB" stroke="#5A7EA6" stroke-width="1.2"/>
+      <text x="14" y="22" class="serif" font-size="15" font-weight="700" fill="#1F4A78">1. Baigner les godets (2–3 min)</text>
+      <text x="14" y="41" class="sans" font-size="12.5" fill="#243B54">Trempez les mottes jusqu'à la fin des bulles d'air :</text>
+      <text x="14" y="57" class="sans" font-size="12.5" fill="#243B54">une motte sèche en terre sèche se réhydrate très mal.</text>
+    </g>
+
+    <g transform="translate(489, 312)">
+      <rect x="0" y="0" width="366" height="66" rx="7" fill="#F0F6EF" stroke="#6E9A74" stroke-width="1.2"/>
+      <text x="14" y="22" class="serif" font-size="15" font-weight="700" fill="#284A2E">2. Démouler sans tirer sur la tige</text>
+      <text x="14" y="41" class="sans" font-size="12.5" fill="#253E2A">Renversez le pot entre deux doigts et tapotez le fond</text>
+      <text x="14" y="57" class="sans" font-size="12.5" fill="#253E2A">pour libérer la motte intacte aux racines blanches.</text>
+    </g>
+
+    <g transform="translate(892, 312)">
+      <rect x="0" y="0" width="366" height="66" rx="7" fill="#F0F6EF" stroke="#6E9A74" stroke-width="1.2"/>
+      <text x="14" y="22" class="serif" font-size="15" font-weight="700" fill="#284A2E">3. Creuser &amp; libérer un chignon</text>
+      <text x="14" y="41" class="sans" font-size="12.5" fill="#253E2A">Griffez doucement le bas si les racines tournent</text>
+      <text x="14" y="57" class="sans" font-size="12.5" fill="#253E2A"><tspan font-weight="700">(jamais sur courges/courgettes)</tspan> ; ne lissez pas le trou.</text>
+    </g>
+
+    <!-- RANGÉE 2 : étapes 4, 5, 6 -->
+    <g transform="translate(86, 612)">
+      <rect x="0" y="0" width="366" height="68" rx="7" fill="#FAF4E8" stroke="#B67A22" stroke-width="1.4"/>
+      <text x="14" y="22" class="serif" font-size="15" font-weight="700" fill="#7A5012">4. Poser le tuteur AVANT de planter !</text>
+      <text x="14" y="41" class="sans" font-size="12.5" fill="#3B2E22">Enfoncez le tuteur à 5–8 cm du trou <tspan font-weight="700">avant</tspan> d'installer</text>
+      <text x="14" y="57" class="sans" font-size="12.5" fill="#3B2E22">la tomate (profond) pour ne pas percer ses racines.</text>
+    </g>
+
+    <g transform="translate(489, 612)">
+      <rect x="0" y="0" width="366" height="68" rx="7" fill="#F0F6EF" stroke="#6E9A74" stroke-width="1.2"/>
+      <text x="14" y="22" class="serif" font-size="15" font-weight="700" fill="#284A2E">5. Borner &amp; façonner une cuvette</text>
+      <text x="14" y="41" class="sans" font-size="12.5" fill="#253E2A">Tassez fermement autour au bout des doigts (sans</text>
+      <text x="14" y="57" class="sans" font-size="12.5" fill="#253E2A">écraser la motte) : collet hors sol pour la laitue !</text>
+    </g>
+
+    <g transform="translate(892, 612)">
+      <rect x="0" y="0" width="366" height="68" rx="7" fill="#F2F6FB" stroke="#5A7EA6" stroke-width="1.2"/>
+      <text x="14" y="22" class="serif" font-size="15" font-weight="700" fill="#1F4A78">6. Arrosage de reprise copieux</text>
+      <text x="14" y="41" class="sans" font-size="12.5" fill="#243B54">Versez <tspan font-weight="700">1 à 2 L d'eau</tspan> doucement dans la cuvette</text>
+      <text x="14" y="57" class="sans" font-size="12.5" fill="#243B54">(même sur sol frais) pour coller la terre aux radicelles.</text>
+    </g>
+
+    <!-- Bandeau bas -->
+    <g transform="translate(86, 694)">
+      <rect x="0" y="0" width="1172" height="44" rx="8" fill="#F8ECE8" stroke="#A63F2B" stroke-width="1.2"/>
+      <text x="586" y="27" text-anchor="middle" class="sans" font-size="13.5" fill="#4A2720">
+        <tspan font-weight="700" fill="#8A2D1D">Alerte gelée tardive (avril–mai) :</tspan> si une nuit claire sous +3 °C est annoncée, couvrez vos plants frileux d'un <tspan font-weight="700">voile P17</tspan> ou d'une <tspan font-weight="700">cloche</tspan> le soir — et retirez-la dès le matin !
+      </text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

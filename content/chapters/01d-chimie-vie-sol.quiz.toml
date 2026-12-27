@@ -1,0 +1,62 @@
+title = "Contrôle de connaissances — Chimie et vie secrète du sol"
+intro = "Vérifiez que vous maîtrisez le complexe argilo-humique, le rôle du pH, les vers de terre, les mycorhizes et les réflexes d'hygiène du potager familial."
+
+[[questions]]
+kind = "choice"
+id = "chimie-q1"
+prompt = "Comment se comporte le complexe argilo-humique (chargé négativement) face aux différents ions minéraux du sol ?"
+options = [
+  "Il fixe uniquement les nitrates et laisse filer le potassium en hiver",
+  "Il retient tous les minéraux à l'identique, quelle que soit leur charge",
+  "Il repousse le calcium et le magnésium vers les couches plus profondes",
+  "Il retient les cations positifs mais repousse les nitrates négatifs"
+]
+correct_index = 3
+explanation = "Chargé négativement, le complexe argilo-humique attire et stocke les cations positifs (NH₄⁺, K⁺, Ca²⁺, Mg²⁺). En revanche, les nitrates (NO₃⁻), eux aussi négatifs, sont repoussés et facilement lixiviés par les pluies d'hiver sur un sol nu."
+
+[[questions]]
+kind = "choice"
+id = "chimie-q2"
+image = "vers-de-terre-familles.webp"
+prompt = "Quel groupe écologique de vers de terre creuse de profondes galeries verticales (1 à 2 m) et remonte chaque nuit tirer les feuilles mortes de la surface ?"
+options = [
+  "Les épigés, qui vivent uniquement dans la litière de surface",
+  "Les endogés, qui creusent des galeries horizontales entre 5 et 30 cm",
+  "Les anéciques, qui laissent des turricules fertiles en surface",
+  "Les nématodes bactérivores, qui vivent autour des poils absorbants"
+]
+correct_index = 2
+explanation = "Les grands vers anéciques sont les laboureurs verticaux gratuits du maraîcher : ils entraînent les débris végétaux en profondeur, aèrent le profil sur plus d'un mètre et déposent des turricules très riches en surface."
+
+[[questions]]
+kind = "choice"
+id = "chimie-q3"
+image = "reseau-mycorhizes.webp"
+prompt = "Parmi ces légumes, lequel appartient à une famille qui ne forme PAS de symbiose mycorhizienne avec les champignons du sol ?"
+options = [
+  "La tomate (Solanacées)",
+  "Le chou et le radis (Brassicacées)",
+  "Le poireau et l'oignon (Amaryllidacées)",
+  "Le haricot et le petit pois (Fabacées)"
+]
+correct_index = 1
+explanation = "Plus de 85 % des plantes terrestres forment des mycorhizes, mais trois familles potagères font exception : les Brassicacées (choux, radis, navets, roquette), les Amaranthacées (épinards, betteraves, blettes) et les Polygonacées (oseille, rhubarbe, sarrasin)."
+
+[[questions]]
+kind = "boolean"
+id = "chimie-q4"
+prompt = "Vrai ou faux : faire tremper ses laitues et fraises crues dans de l'eau avec un peu de vinaigre blanc détruit efficacement les œufs d'échinocoque et les oocystes de toxoplasmose."
+answer = false
+explanation = "Faux ! Le vinaigre blanc dilué ne détruit ni les œufs d'échinocoque ni les oocystes de Toxoplasma. Le geste qui protège vraiment pour les légumes crus est un frottement mécanique soigneux suivi de plusieurs rinçages abondants à l'eau courante (seule la cuisson > 60–70 °C les inactive)."
+
+[[questions]]
+kind = "order"
+id = "chimie-q5"
+prompt = "Remettez dans le bon ordre les 4 maillons de la chaîne alimentaire du sol qui transforment une feuille morte en nutriments assimilables :"
+steps = [
+  "Cloportes, collemboles et vers épigés découpent et fragmentent la litière de surface",
+  "Champignons décomposeurs et bactéries digèrent cellulose, lignine et protéines en humus",
+  "Bactéries minéralisatrices et micro-prédateurs libèrent des ions minéraux près des racines",
+  "Poils absorbants et filaments de mycorhizes puisent eau et minéraux pour nourrir le légume"
+]
+explanation = "Du broyage mécanique en surface jusqu'à la minéralisation microbienne et l'absorption par les racines mycorhizées, chaque maillon du réseau trophique prépare le travail du suivant."

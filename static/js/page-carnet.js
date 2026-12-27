@@ -234,7 +234,7 @@ function initGardenProfileDashboard() {
     plansEl.innerHTML =
       cards.length > 0
         ? cards.join("")
-        : `<p class="empty-state">Aucun plan enregistré pour le moment : validez vos plans dans les ateliers des chapitres <a href="/cours/grandes-familles-legumes#lab-simulateur-rotation">5.1</a>, <a href="/cours/plan-potager-associations-vivaces#lab-plan-potager">5.2</a> et <a href="/cours/calendrier-premiere-saison#lab-planificateur-saison">8.1</a> pour les retrouver ici.</p>`;
+        : `<p class="empty-state">Aucun plan enregistré pour le moment : validez vos plans dans les ateliers des chapitres <a href="/cours/grandes-familles-legumes#lab-simulateur-rotation">4.1</a>, <a href="/cours/plan-potager-associations-vivaces#lab-plan-potager">4.2</a> et <a href="/cours/calendrier-premiere-saison#lab-planificateur-saison">8.1</a> pour les retrouver ici.</p>`;
   }
 
   [soilEl, climEl, bedsEl, lenEl].forEach((el) => el?.addEventListener("input", updateDerived));

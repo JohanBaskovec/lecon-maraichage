@@ -617,7 +617,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Clinique visuelle • Chapitre 1.3</p>
+          <p class="lab-kicker">Clinique visuelle • Chapitre 1.4</p>
           <h3>Clinique des feuilles : diagnostiquez 5 carences minérales</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">

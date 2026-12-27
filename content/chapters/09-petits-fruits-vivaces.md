@@ -6,9 +6,9 @@ Les **petits fruits, aromatiques et légumes vivaces** suivent une tout autre lo
 
 ## Pourquoi réserver une « bande vivace » hors rotation ?
 
-Contrairement aux tomates ou carottes qui changent de planche chaque année (voir le [chapitre 5.1](/cours/grandes-familles-legumes)), les plantes vivaces installent un système racinaire profond et des symbioses mycorhiziennes durables qu'on **ne dérange plus jamais**.
+Contrairement aux tomates ou carottes qui changent de planche chaque année (voir le [chapitre 4.1](/cours/grandes-familles-legumes)), les plantes vivaces installent un système racinaire profond et des symbioses mycorhiziennes durables qu'on **ne dérange plus jamais**.
 
-Le meilleur emplacement pour elles suit deux règles simples vues au [chapitre 5.2](/cours/plan-potager-associations-vivaces) :
+Le meilleur emplacement pour elles suit deux règles simples vues au [chapitre 4.2](/cours/plan-potager-associations-vivaces) :
 - **Au nord du potager** pour les petits fruits arbustifs (framboisiers, groseilliers, cassissiers) : hauts de 1,2 à 1,8 m, ils forment une mini-haie brise-vent sans faire d'ombre aux légumes annuels.
 - **En Zone 1 (au plus près de la cuisine)** pour les aromatiques (ciboulette, thym, romarin, sauge, oseille) et les fraisiers : on passe devant tous les jours, on cueille une poignée sans effort.
 

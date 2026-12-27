@@ -1,0 +1,61 @@
+title = "Contrôle de connaissances — Réussir son compost domestique"
+intro = "Vérifiez que vous maîtrisez l'équilibre Carbone/Azote (C/N), le compostage à chaud et à froid, le dépannage du bac et la vigilance herbicides."
+
+[[questions]]
+kind = "boolean"
+id = "compost-q1"
+image = "tas-compost-couches.webp"
+prompt = "Vrai ou faux : un tas de compost composé uniquement de tontes de gazon fraîches se transforme vite en un compost inodore et aéré."
+answer = false
+explanation = "Faux ! Trop d'azote et d'humidité sans matières brunes carbonées (C/N trop bas) tasse le tas, chasse l'oxygène et déclenche une fermentation anaérobie malodorante (ammoniac NH₃, œuf pourri H₂S). On suit toujours la règle pratique des seaux : 1 vert pour 1 à 2 bruns."
+
+[[questions]]
+kind = "choice"
+id = "compost-q2"
+prompt = "Quelles conditions faut-il réunir pour déclencher une phase thermophile (55–65 °C) dans un composteur ?"
+options = [
+  "Un ratio C/N de 25 à 35, de l'air, de l'eau et un volume d'environ 0,8 à 1 m³ monté en une fois",
+  "Un petit bac rempli peu à peu d'épluchures fraîches sans retournement",
+  "Un tas très sec composé surtout de broyat de bois au ratio C/N de 100",
+  "Un mélange tassé dans un récipient fermé pour bloquer l'entrée d'air"
+]
+correct_index = 0
+explanation = "La montée en température (55–65 °C) exige un équilibre C/N entre 25 et 35, une humidité d'éponge essorée, de l'oxygène et un volume critique (~0,8 à 1 m³ monté d'un coup), suivi d'un retournement pour hygiéniser aussi les bords."
+
+[[questions]]
+kind = "choice"
+id = "compost-q3"
+prompt = "Votre composteur domestique sent l'œuf pourri et devient gluant : quelle est la correction immédiate la plus efficace ?"
+options = [
+  "L'arroser abondamment chaque jour pour laver les odeurs",
+  "Ajouter de la chaux vive ou un seau complet de cendre de bois",
+  "Brasser à la fourche et incorporer généreusement du brun sec grossier (feuilles sèches, carton déchiré, broyat)",
+  "Fermer hermétiquement le couvercle pour empêcher l'oxygène d'entrer"
+]
+correct_index = 2
+explanation = "Une odeur d'œuf pourri (H₂S) et un aspect gluant signalent un excès d'eau/azote et un manque d'oxygène (anaérobiose). Brasser et apporter du brun sec grossier rétablit aussitôt la structure aérée et l'équilibre C/N."
+
+[[questions]]
+kind = "choice"
+id = "compost-q4"
+prompt = "Quelle précaution indispensable prendre avant d'épandre gratuitement de la paille, du foin ou du fumier de cheval provenant d'une ferme NON biologique ?"
+options = [
+  "S'assurer de l'absence d'herbicides persistants (aminopyralide, clopyralide, piclorame), au besoin par un bio-essai sur graines de haricot",
+  "Le laisser simplement deux semaines au soleil pour détruire tous les résidus",
+  "L'enfouir profondément à 30 cm pour qu'il ne touche pas les feuilles",
+  "Aucune précaution : la digestion du cheval détruit tous les herbicides agricoles"
+]
+correct_index = 0
+explanation = "Les herbicides de la famille des auxines de synthèse (aminopyralide, clopyralide, piclorame) survivent à la digestion du cheval et à des mois de compostage, déformant gravement tomates, pommes de terre et haricots. Privilégiez une source bio ou testez sur 3 graines de haricot en godet !"
+
+[[questions]]
+kind = "order"
+id = "compost-q5"
+prompt = "Remettez dans le bon ordre les 4 étapes pour installer et conduire un composteur domestique sans odeurs ni rongeurs :"
+steps = [
+  "Installer le bac à mi-ombre directement sur la terre nue (avec grillage ≤ 10–13 mm dessous si rongeurs)",
+  "Alterner chaque seau de matières vertes avec 1 à 2 seaux de matières brunes sèches",
+  "Recouvrir chaque apport de cuisine d'un peu de brun sec et brasser légèrement une fois par mois",
+  "Laisser mûrir 4 à 6 mois jusqu'à obtenir un terreau sombre, froid et parfumé au sous-bois"
+]
+explanation = "Posé sur terre nue à mi-ombre, équilibré en C/N (1 vert pour 1–2 bruns), couvert après chaque apport et mûri jusqu'à refroidissement complet, le composteur produit un amendement sûr et totalement inodore."

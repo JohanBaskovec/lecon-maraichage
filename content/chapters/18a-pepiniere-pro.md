@@ -32,7 +32,7 @@ Deux unités simples permettent de ne plus jamais rater son éclairage artificie
 
 ## 3. Plaques alvéolées, mottes pressées ou godets : quel contenant choisir ?
 
-Chaque contenant possède un rôle précis en pépinière (voir aussi [Chapitre 4.2](/cours/semis-en-godets)) :
+Chaque contenant possède un rôle précis en pépinière (voir aussi [Chapitre 5.2](/cours/semis-en-godets)) :
 
 | Contenant | Avantages clés | Limites & vigilance | Cultures idéales |
 | --- | --- | --- | --- |

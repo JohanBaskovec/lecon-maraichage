@@ -1,8 +1,8 @@
-Connaître les 7 grandes familles et le principe de la rotation ([Chapitre 5.1](/cours/grandes-familles-legumes)) donne les règles du jeu. Reste à passer du papier au terrain : **comment disposer concrètement ses planches face au soleil**, quelles associations fonctionnent vraiment (au-delà des mythes de jardin), comment démarrer si vous n'avez que **5 m² ou un balcon**, et comment venir à bout des **vivaces coriaces** (chiendent, liseron, rumex) ou des **limaces** sans chimie ni motoculteur.
+Connaître les 7 grandes familles et le principe de la rotation ([Chapitre 4.1](/cours/grandes-familles-legumes)) donne les règles du jeu. Reste à passer du papier au terrain : **comment disposer concrètement ses planches face au soleil**, quelles associations fonctionnent vraiment (au-delà des mythes de jardin), comment démarrer si vous n'avez que **5 m² ou un balcon**, et comment venir à bout des **vivaces coriaces** (chiendent, liseron, rumex) ou des **limaces** sans chimie ni motoculteur.
 
 ## Dessiner son plan : orientation et strates végétales
 
-Avant de planter le premier piquet, regardez la course du soleil observée au [Chapitre 1.4](/cours/observer-son-terrain). Une erreur fréquente du débutant consiste à installer ses tomates tuteurées (1,80 m) devant ses laitues et ses carottes : dès le mois de juin, un mur de feuillage plonge les légumes bas dans l'ombre.
+Avant de planter le premier piquet, regardez la course du soleil observée au [Chapitre 1.5](/cours/observer-son-terrain). Une erreur fréquente du débutant consiste à installer ses tomates tuteurées (1,80 m) devant ses laitues et ses carottes : dès le mois de juin, un mur de feuillage plonge les légumes bas dans l'ombre.
 
 Deux règles simples organisent tout le potager :
 
@@ -78,7 +78,7 @@ Pourquoi ? Parce qu'une fraise rotative découpe chaque **rhizome** de chiendent
 
 ### Et les limaces & campagnols au printemps ?
 
-- **Limaces** : elles sont indispensables comme décomposeurs, mais redoutables sur jeunes semis en avril-mai. Plutôt que de tout nettoyer à nu, **repiquez des plants déjà vigoureux** (4–5 feuilles en godets, [Chapitre 4.2](/cours/semis-en-godets)), **dégagez le paillis de 5 cm autour des jeunes collets**, arrosez le matin (et jamais le soir), et accueillez leurs prédateurs naturels (**carabes dorés, staphylins, hérissons, orvets**) grâce à des bordures vivantes. En cas de forte pression sur des plants précieux, quelques granulés de **phosphate ferrique** (utilisable en bio) ou un ramassage à la lampe frontale après la pluie suffisent.
+- **Limaces** : elles sont indispensables comme décomposeurs, mais redoutables sur jeunes semis en avril-mai. Plutôt que de tout nettoyer à nu, **repiquez des plants déjà vigoureux** (4–5 feuilles en godets, [Chapitre 5.2](/cours/semis-en-godets)), **dégagez le paillis de 5 cm autour des jeunes collets**, arrosez le matin (et jamais le soir), et accueillez leurs prédateurs naturels (**carabes dorés, staphylins, hérissons, orvets**) grâce à des bordures vivantes. En cas de forte pression sur des plants précieux, quelques granulés de **phosphate ferrique** (utilisable en bio) ou un ramassage à la lampe frontale après la pluie suffisent.
 - **Campagnols terrestres** : dans un potager de campagne, ils raffolent des racines d'artichauts, carottes et pommes de terre. Les **perchoirs à rapaces** (poteaux en T de 2 m pour buses et faucons), les chats et les **paniers en grillage fin** autour des jeunes arbres ou planches sensibles restent les solutions manuelles les plus fiables.
 
 :::retenir L'essentiel pour dessiner et tenir son potager

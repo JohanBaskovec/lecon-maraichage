@@ -6,7 +6,7 @@ Ce chapitre raconte **une première année complète, honnête et concrète** su
 
 ## 1. Le plan de départ : 4 planches, 4 groupes de rotation
 
-Pour suivre exactement la rotation sur 4 ans du [chapitre 5.1](/cours/grandes-familles-legumes), on attribue un rôle clair à chaque planche dès le mois de mars :
+Pour suivre exactement la rotation sur 4 ans du [chapitre 4.1](/cours/grandes-familles-legumes), on attribue un rôle clair à chaque planche dès le mois de mars :
 
 {{schema:chronique-annee}}
 
@@ -45,7 +45,7 @@ Un semis en cours de germination demande une surface humide chaque jour. Planifi
 Beaucoup de jardiniers « ferment » le potager fin septembre — c'est pourtant là que se gagne la moitié de la réussite de l'année suivante !
 - **Septembre** : on sème **mâche et épinards d'hiver** sur la planche 4 (sol simplement ratissé, ferme), et un **engrais vert gélif** (phacélie, ou moutarde si elle ne précède pas des choux) sur la planche 2 libérée par les haricots.
 - **Octobre–novembre** : fin des tomates. On coupe les tiges au ras du sol (pour laisser les racines saines nourrir la vie du sol ; en cas d'attaque sévère de mildiou, évacuez les tiges hors du compost froid domestique), on couvre les planches vides de **10 cm de feuilles mortes**, et l'on réserve un apport sobre de **1,5–2 cm de compost mûr** uniquement à la future planche de gourmands (et **0,5–1 cm** aux feuilles, soit **~0,5–1 cm/an en moyenne** sur l'ensemble du potager pour éviter tout excès de phosphore).
-- **Décembre–février** : on récolte poireaux, carottes sous paillis, mâche et épinards sous voile P17 ; au chaud à la maison, on relit son [carnet de bord](/carnet) pour noter les 3 choses qui ont le mieux marché et faire avancer chaque planche d'une étape dans la rotation du chapitre 5.1 (Fruits → Racines → Feuilles → Légumineuses → Fruits) au printemps !
+- **Décembre–février** : on récolte poireaux, carottes sous paillis, mâche et épinards sous voile P17 ; au chaud à la maison, on relit son [carnet de bord](/carnet) pour noter les 3 choses qui ont le mieux marché et faire avancer chaque planche d'une étape dans la rotation du [chapitre 4.1](/cours/grandes-familles-legumes) (Fruits → Racines → Feuilles → Légumineuses → Fruits) au printemps !
 
 ## Atelier pratique : 6 imprévus réels d'une première saison
 

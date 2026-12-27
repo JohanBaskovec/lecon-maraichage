@@ -337,7 +337,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Atelier interactif • Chapitre 5.2</p>
+          <p class="lab-kicker">Atelier interactif • Chapitre 4.2</p>
           <h3>Architecte de bac &amp; carré potager : profondeur, volume &amp; poids</h3>
         </div>
         <span class="lab-badge ${completed ? "is-done" : ""}" data-planter-badge aria-live="polite">

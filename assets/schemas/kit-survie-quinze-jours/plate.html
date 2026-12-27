@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+.art-band {
+  position: absolute;
+  left: 0;
+  width: 1344px;
+  overflow: hidden;
+  mix-blend-mode: multiply;
+}
+.art-band img {
+  position: absolute;
+  left: 162px;
+  width: 1020px;
+  height: 574px;
+}
+/* Scale = 1020/1344 = 0.7589. Row 1 y=84..356 -> 64..270 (h=206). Row 2 y=424..696 -> 322..528 (h=206). */
+.row1 { top: 118px; height: 202px; }
+.row1 img { top: -64px; }
+.row2 { top: 436px; height: 206px; }
+.row2 img { top: -322px; }
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <div class="art-band row1"><img src="{{IMG:base.webp}}" alt="" /></div>
+  <div class="art-band row2"><img src="{{IMG:base.webp}}" alt="" /></div>
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <text x="672" y="38" text-anchor="middle" class="serif" font-size="26.5" font-weight="600" letter-spacing="0.8" fill="#2A2018">KIT DE SURVIE DES 15 PREMIERS JOURS : RECONNAÎTRE &amp; PROTÉGER</text>
+    <text x="672" y="61" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Identifier le coupable en 5 secondes sur une jeune levée, puis poser aussitôt la parade bio adaptée</text>
+    <line x1="300" y1="73" x2="646" y2="73" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 73 Q 672 65 688 73 Q 672 81 656 73 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="73" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="73" x2="1044" y2="73" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- Titre Bandeau 1 : Diagnostic express -->
+    <g transform="translate(56, 84)">
+      <rect x="0" y="0" width="1232" height="28" rx="6" fill="#F8ECE8" stroke="#C47868" stroke-width="1.1"/>
+      <text x="616" y="19" text-anchor="middle" class="serif" font-size="14" font-weight="700" letter-spacing="0.5" fill="#8A2D1D">A. DISTINGUER LES 3 ACCIDENTS DES JEUNES POUSSES EN 5 SECONDES</text>
+    </g>
+
+    <!-- Cartes diagnostics sous Rangée 1 (y=322..386) -->
+    <g transform="translate(56, 322)">
+      <rect x="0" y="0" width="388" height="64" rx="7" fill="#FBF2EE" stroke="#C47868" stroke-width="1.2"/>
+      <text x="14" y="21" class="serif" font-size="15" font-weight="700" fill="#8A2D1D">1. Limaces &amp; escargots (nuit humide)</text>
+      <text x="14" y="40" class="sans" font-size="12" fill="#4A2720">Feuilles découpées irrégulièrement ou rasées +</text>
+      <text x="14" y="55" class="sans" font-size="12" fill="#4A2720"><tspan font-weight="700">traînées de mucus brillant</tspan> au petit matin.</text>
+    </g>
+
+    <g transform="translate(478, 322)">
+      <rect x="0" y="0" width="388" height="64" rx="7" fill="#FBF2EE" stroke="#C47868" stroke-width="1.2"/>
+      <text x="14" y="21" class="serif" font-size="15" font-weight="700" fill="#8A2D1D">2. Altises (temps chaud &amp; sec)</text>
+      <text x="14" y="40" class="sans" font-size="12" fill="#4A2720">Minuscules trous ronds en <tspan font-weight="700">« passoire »</tspan> sur radis,</text>
+      <text x="14" y="55" class="sans" font-size="12" fill="#4A2720">roquette et choux (petits coléoptères sauteurs).</text>
+    </g>
+
+    <g transform="translate(900, 322)">
+      <rect x="0" y="0" width="388" height="64" rx="7" fill="#FBF2EE" stroke="#C47868" stroke-width="1.2"/>
+      <text x="14" y="21" class="serif" font-size="15" font-weight="700" fill="#8A2D1D">3. Fonte des semis (godets trop humides)</text>
+      <text x="14" y="40" class="sans" font-size="12" fill="#4A2720">Feuillage intact mais <tspan font-weight="700">tige étranglée et pliée net</tspan></text>
+      <text x="14" y="55" class="sans" font-size="12" fill="#4A2720">au ras du terreau (<tspan font-style="italic">Pythium</tspan> / <tspan font-style="italic">Rhizoctonia</tspan>).</text>
+    </g>
+
+    <!-- Titre Bandeau 2 : Parades bio -->
+    <g transform="translate(56, 398)">
+      <rect x="0" y="0" width="1232" height="28" rx="6" fill="#EDF3EC" stroke="#6E9A74" stroke-width="1.1"/>
+      <text x="616" y="19" text-anchor="middle" class="serif" font-size="14" font-weight="700" letter-spacing="0.5" fill="#284A2E">B. LES 3 PARADES BIO IMMÉDIATES À POSER DÈS LE JOUR DU SEMIS OU REPIQUAGE</text>
+    </g>
+
+    <!-- Cartes parades sous Rangée 2 (y=646..732) -->
+    <g transform="translate(56, 646)">
+      <rect x="0" y="0" width="388" height="86" rx="7" fill="#F0F6EF" stroke="#6E9A74" stroke-width="1.2"/>
+      <text x="14" y="21" class="serif" font-size="15" font-weight="700" fill="#284A2E">✓ Anti-limaces : cercle nu + planche-piège</text>
+      <text x="14" y="40" class="sans" font-size="12" fill="#253E2A">• Écartez le paillis sur <tspan font-weight="700">5 cm</tspan> autour des jeunes collets.</text>
+      <text x="14" y="57" class="sans" font-size="12" fill="#253E2A">• Planche humide au bord + ramassage soir (5 min).</text>
+      <text x="14" y="74" class="sans" font-size="12" fill="#253E2A">• Si forte invasion : phosphate ferrique bio à dose fine.</text>
+    </g>
+
+    <g transform="translate(478, 646)">
+      <rect x="0" y="0" width="388" height="86" rx="7" fill="#F0F6EF" stroke="#6E9A74" stroke-width="1.2"/>
+      <text x="14" y="21" class="serif" font-size="15" font-weight="700" fill="#284A2E">✓ Anti-oiseaux, chats &amp; altises : filet souple</text>
+      <text x="14" y="40" class="sans" font-size="12" fill="#253E2A">• Branchages ou filet léger sur arceaux jusqu'à 8–10 cm.</text>
+      <text x="14" y="57" class="sans" font-size="12" fill="#253E2A">• Contre les altises : <tspan font-weight="700">filet maille 0,4–0,6 mm</tspan></text>
+      <text x="24" y="74" class="sans" font-size="12" fill="#253E2A">(ou arrosage fin régulier du feuillage sur radis).</text>
+    </g>
+
+    <g transform="translate(900, 646)">
+      <rect x="0" y="0" width="388" height="86" rx="7" fill="#F0F6EF" stroke="#6E9A74" stroke-width="1.2"/>
+      <text x="14" y="21" class="serif" font-size="15" font-weight="700" fill="#284A2E">✓ Anti-soleil brûlant &amp; gelée surprise</text>
+      <text x="14" y="40" class="sans" font-size="12" fill="#253E2A">• <tspan font-weight="700">Cagette retournée</tspan> 48 h pour ombrer un repiquage.</text>
+      <text x="14" y="57" class="sans" font-size="12" fill="#253E2A">• <tspan font-weight="700">Voile P17</tspan> (+1 à +2 °C) la nuit si gelée tardive.</text>
+      <text x="14" y="74" class="sans" font-size="12" fill="#253E2A">• En godets : arroser par le bas, aérer et égoutter !</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>
