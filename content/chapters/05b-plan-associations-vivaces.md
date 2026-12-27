@@ -66,12 +66,12 @@ Un cadre en bois brut non traité (mélèze, douglas, châtaignier — jamais de
 - Les bordures délimitent physiquement la zone qu'on ne piétine jamais (largeur max **120 cm** si accessible des deux côtés, **60 cm** contre un mur).
 - **Substrat recommandé** :
   - **En carré potager posé au sol (jardin)** : plutôt que du terreau pur en sac (qui sèche trop vite et s'affaisse), mélangez **50 % de vraie terre végétale franche**, **35 % de compost mûr** et **15 % de fibre structurante** (feuilles décomposées ou terreau grossier), puis paillez généreusement en surface.
-  - **Sur balcon ou toiture-terrasse (sécurité structurelle !)** : **ne mettez JAMAIS 50 % de terre de jardin franche** ! Saturée d'eau, elle atteint 600 à 750 kg/m² sur 40 cm et dépasse la surcharge totale admissible d'un balcon (350 kg/m² selon l'Eurocode 1, incluant personnes et mobilier — et souvent 150 kg/m² en toiture-terrasse). Utilisez impérativement un **substrat vivant allégé** (**50 % terreau sans tourbe + 30 % compost mûr + 20 % perlite/fibre de coco**, détaillé au [Chapitre 14.3](/cours/potager-bacs-balcon-terrasse)).
+  - **Sur balcon ou toiture-terrasse (sécurité structurelle !)** : **ne mettez JAMAIS 50 % de terre de jardin franche** ! Saturée d'eau, la terre de jardin pure atteint 600 à 680 kg/m² sur 40 cm — et même un mélange à 50 % frôle ou dépasse 500 kg/m² bac compris, bien au-delà de la surcharge totale admissible d'un balcon (350 kg/m² selon l'Eurocode 1, incluant personnes et mobilier — et souvent 150 kg/m² en toiture-terrasse). Utilisez impérativement un **substrat vivant allégé** (**50 % terreau sans tourbe à base de fibres de bois/coco + 30 % compost mûr + 20 % perlite**, détaillé au [Chapitre 14.3](/cours/potager-bacs-balcon-terrasse)).
 
 ### Quelle profondeur de terre pour chaque légume en bac ?
 
 - **15 à 20 cm** : radis, laitues à couper, mâche, épinards, ciboulette, persil, basilic, fraisiers.
-- **25 à 30 cm** : haricots nains, betteraves, carottes courtes (type *Marché de Paris* ou *Nantaise*), blettes, poireaux.
+- **25 à 30 cm** : haricots nains, betteraves, carottes courtes à demi-longues (type *Marché de Paris*, *Guérande* ou *Nantaise*), blettes, poireaux.
 - **35 à 45 cm (ou pot de 25–30 L minimum)** : tomates cerises ou déterminées, courgettes compactes, aubergines, pommes de terre en bac.
 
 :::terrain L'arrosage en bac : le seul vrai piège

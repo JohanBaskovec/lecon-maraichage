@@ -13,7 +13,7 @@ if (host) {
       actions: [
         "Faites vos tests de sol (boudin, bocal et trou d'eau) sur terre fraîche.",
         "Posez vos cartons bruns mouillés + 15 cm de feuilles mortes ou paille sur la pelouse (terre prête en mars).",
-        "Plantez déjà ail, fèves, mâche, épinards d'hiver et vos premiers petits fruits (fraisiers, framboisiers).",
+        "Semez déjà fèves, mâche et épinards d'hiver, et plantez l'ail ainsi que vos premiers petits fruits (fraisiers, framboisiers).",
       ],
       chapters: [
         { label: "Ch. 1.2 — Sol vivant & tests", href: "/cours/le-sol-vivant" },

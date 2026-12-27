@@ -124,6 +124,10 @@ const COMPOST_PLATES = {
 
 function renderCompostSvg(res) {
   const plate = COMPOST_PLATES[res.status] || COMPOST_PLATES.ideal;
+  const pillBadge =
+    res.status === "ideal" && !res.ideal
+      ? "Phase mésophile (volume faible)"
+      : plate.badge;
   const tone = res.ideal ? "is-ok" : res.status === "too-green" ? "is-danger" : "is-warn";
   const cnPct = res.cn > 0 ? Math.min(100, Math.max(4, Math.round((res.cn / 60) * 100))) : 0;
   const tempPct = Math.min(100, Math.max(8, Math.round(((res.temp - 10) / 60) * 100)));
@@ -140,7 +144,7 @@ function renderCompostSvg(res) {
         decoding="async"
       />
       <div class="atelier-plate-pills is-top">
-        <span class="atelier-pill ${tone}">${res.ideal ? "✓ " : ""}${plate.badge}</span>
+        <span class="atelier-pill ${tone}">${res.ideal ? "✓ " : ""}${pillBadge}</span>
         <span class="atelier-pill ${tempTone}">🌡 ${res.temp} °C</span>
       </div>
       <div class="atelier-plate-pills is-bottom">
