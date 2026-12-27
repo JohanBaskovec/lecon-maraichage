@@ -44,7 +44,7 @@
           <h2>{{ item.term }}</h2>
           <span class="glossary-cat-pill">{{ item.category_label }}</span>
         </div>
-        <p>{{ item.definition }}</p>
+        <p>{{ item.definition_html|safe }}</p>
         <a class="glossary-link" href="/cours/{{ item.chapter_slug }}">Voir dans le chapitre {{ item.chapter_number }} →</a>
       </article>
       {% endfor %}

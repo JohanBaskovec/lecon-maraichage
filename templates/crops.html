@@ -149,7 +149,7 @@
           </span>
         </header>
 
-        <p class="crop-mode"><strong>Installation :</strong> {{ c.mode }}</p>
+        <p class="crop-mode"><strong>Installation :</strong> {{ c.mode_html|safe }}</p>
 
         <div class="crop-calendar-strip" data-crop-cal="{{ c.slug }}" aria-label="Calendrier semis, plantation et récolte">
           <div class="crop-cal-legend">

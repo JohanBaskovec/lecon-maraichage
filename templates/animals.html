@@ -71,6 +71,7 @@
           <button type="button" class="pill-btn" aria-pressed="false" data-animal-cat="pollinisateurs">Pollinisateurs</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-animal-cat="auxiliaires">Auxiliaires du sol &amp; insectes</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-animal-cat="faune-alliee">Faune sauvage alliée</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-animal-cat="ravageurs">Ravageurs &amp; parasites</button>
         </div>
 
         <div class="choice-pills" role="group" aria-label="Filtrer par mode d'accueil">
@@ -131,7 +132,7 @@
           </span>
         </header>
 
-        <p class="crop-mode"><strong>Rôle au potager :</strong> {{ a.role_summary }}</p>
+        <p class="crop-mode"><strong>Rôle au potager :</strong> {{ a.role_summary_html|safe }}</p>
 
         <div class="crop-calendar-strip" data-animal-cal="{{ a.slug }}" aria-label="Calendrier annuel d'activité, de pic et de repos">
           <div class="crop-cal-legend">

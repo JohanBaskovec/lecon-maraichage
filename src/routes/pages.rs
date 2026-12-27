@@ -1250,6 +1250,22 @@ pub async fn search_index(State(state): State<AppState>) -> Response {
     resp
 }
 
+pub async fn lexicon_index(State(state): State<AppState>) -> Response {
+    let mut resp = Response::new(axum::body::Body::from(
+        state.catalog.lexicon_index_json.clone(),
+    ));
+    *resp.status_mut() = StatusCode::OK;
+    resp.headers_mut().insert(
+        header::CONTENT_TYPE,
+        HeaderValue::from_static("application/json; charset=utf-8"),
+    );
+    resp.headers_mut().insert(
+        header::CACHE_CONTROL,
+        HeaderValue::from_static("public, max-age=3600"),
+    );
+    resp
+}
+
 pub async fn not_found(State(state): State<AppState>, jar: CookieJar) -> Response {
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     render_not_found(user, &state.config.site_origin)

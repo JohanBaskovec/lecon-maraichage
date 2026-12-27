@@ -219,6 +219,7 @@ pub fn build_router(state: AppState) -> Router {
         .route("/robots.txt", get(routes::pages::robots_txt))
         .route("/sitemap.xml", get(routes::pages::sitemap_xml))
         .route("/search-index.json", get(routes::pages::search_index))
+        .route("/lexique-index.json", get(routes::pages::lexicon_index))
         .route("/manifest.webmanifest", get(assets::serve_manifest))
         .route("/sw.js", get(assets::serve_sw))
         // Health check

@@ -438,6 +438,7 @@ pub async fn serve_sw() -> Response {
         "/ateliers".into(),
         "/ressources".into(),
         "/search-index.json".into(),
+        "/lexique-index.json".into(),
         asset_url("css/fonts.css"),
         asset_url("css/style.css"),
         asset_url("css/print.css"),
@@ -497,7 +498,7 @@ self.addEventListener("fetch", (event) => {{
     return;
   }}
 
-  if (url.pathname === "/search-index.json") {{
+  if (url.pathname === "/search-index.json" || url.pathname === "/lexique-index.json") {{
     event.respondWith(
       fetch(req)
         .then((resp) => {{

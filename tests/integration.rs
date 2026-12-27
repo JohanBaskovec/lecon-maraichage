@@ -82,9 +82,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("<script type=\"importmap\">"));
     assert!(html.contains("href=\"/ce-mois\""));
     assert!(html.contains("href=\"/premiers-gestes\""));
-    assert!(html.contains("data-starter-tab=\"balcon\""));
-    assert!(html.contains("data-starter-tab=\"jardin\""));
-    assert!(html.contains("data-starter-tab=\"microferme\""));
+    assert!(!html.contains("data-starter-tab=\"balcon\""));
+    assert!(!html.contains("class=\"principles-grid\""));
+    assert!(!html.contains("Votre itinéraire sur mesure"));
     assert!(html.contains("href=\"/bases-sciences\""));
     assert!(html.contains("href=\"/examen\""));
     assert!(html.contains("href=\"/defi\""));
@@ -807,14 +807,16 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(gloss.contains("id=\"terme-glomaline\""));
     assert!(gloss.contains("id=\"terme-botulisme\""));
     assert!(gloss.contains("id=\"terme-azote\""));
-    assert!(gloss.contains("id=\"terme-limace\""));
+    assert!(!gloss.contains("id=\"terme-limace\""));
     assert!(gloss.contains("id=\"terme-repiquage\""));
+    assert!(gloss.contains("id=\"terme-echinococcose-alveolaire\""));
     assert!(gloss.contains("class=\"glossary-card-thumb\""));
-    assert!(gloss.contains("/static/img/glossaire-limace.webp?v="));
+    assert!(gloss.contains("glossary-inline-term"));
+    assert!(gloss.contains("/static/img/glossaire-echinococcose-alveolaire.webp?v="));
+    assert!(gloss.contains("/static/img/glossaire-fanes.webp?v="));
     assert!(gloss.contains("/static/img/glossaire-tensiometre.webp?v="));
     assert!(gloss.contains("/static/img/glossaire-stolon.webp?v="));
     assert!(gloss.contains("/static/img/glossaire-montaison.webp?v="));
-    assert!(gloss.contains("/static/img/glossaire-frelon-asiatique.webp?v="));
     let illustrated_glossary_count = catalog
         .glossary
         .iter()
@@ -1307,8 +1309,8 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every animal entry (24 total) has valid portrait, active months, regulation, and resolved cohabitation links
-    assert_eq!(catalog.animals.len(), 24, "expected 24 animals in catalog");
+    // Every animal entry (38 total: 24 original + 14 moved from glossary) has valid portrait, active months, regulation, and resolved cohabitation links
+    assert_eq!(catalog.animals.len(), 38, "expected 38 animals in catalog");
     for animal in &catalog.animals {
         assert!(
             !animal.image_url.is_empty(),
@@ -1337,11 +1339,174 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every wild plant entry (36 total) has valid portrait, harvest months, identification, lookalikes & safety warning
+    // Verify no insects/animals remain in glossary and split terms exist separately
+    let glossary_slugs: HashSet<&str> = catalog.glossary.iter().map(|g| g.slug.as_str()).collect();
+    for moved in [
+        "carabe",
+        "coccinelle",
+        "syrphe",
+        "chrysope",
+        "canard-coureur-indien",
+        "limace",
+        "puceron",
+        "altise",
+        "doryphore",
+        "pieride",
+        "taupin",
+        "sciarides",
+        "campagnol-terrestre",
+        "frelon-asiatique",
+        "varroa",
+        "nematode",
+        "mouche-carotte",
+        "mineuse-poireau",
+        "aleurode-noctuelle",
+        "vers-aneciques",
+    ] {
+        assert!(
+            !glossary_slugs.contains(moved),
+            "animal/insect '{moved}' should have been moved out of glossary"
+        );
+    }
+    for required_slug in [
+        "godet",
+        "caissette",
+        "plaque-alveolee",
+        "bar-pression",
+        "micron",
+        "amendement",
+        "engrais",
+        "engrais-organique",
+        "agronomie",
+        "permaculture",
+        "agroecologie",
+        "bechage",
+        "pesticide",
+        "guano",
+        "sang-seche",
+        "corne-broyee",
+        "patentkali",
+        "biocontrole",
+        "maraichage",
+        "bio-intensif",
+        "inrae",
+        "itab",
+        "grab",
+        "autogame",
+        "allogame",
+        "pollinisation",
+        "pollen",
+        "rameau",
+        "plant",
+        "semis",
+        "pepiniere",
+        "terreau",
+        "terreau-special-semis",
+        "terreau-plantation",
+        "toile-de-jute",
+        "geotextile",
+        "composteur",
+        "acide-oxalique",
+        "glycoalcaloides",
+        "vannerie",
+    ] {
+        assert!(
+            glossary_slugs.contains(required_slug),
+            "expected glossary slug '{required_slug}'"
+        );
+    }
+
+    // Verify /lexique-index.json serves all 5 entity kinds with recursively annotated HTML
+    let res = app
+        .clone()
+        .oneshot(Request::get("/lexique-index.json").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let lex_body = body_text(res).await;
+    let lex_json: serde_json::Value = serde_json::from_str(&lex_body).expect("valid lexicon JSON");
+    let lex_map = lex_json.as_object().expect("lexicon map");
+    for key in [
+        "glossary:bio-intensif",
+        "glossary:echinococcose-alveolaire",
+        "glossary:fane",
+        "crop:tomate",
+        "crop:pomme-de-terre",
+        "crop:aubergine",
+        "crop:rhubarbe-vivaces",
+        "fruit:fraisier",
+        "animal:carabe-dore",
+        "animal:limace",
+        "wild_plant:stellaire-moyenne",
+        "wild_plant:chenopode-blanc",
+        "wild_plant:chiendent-rampant",
+        "wild_plant:liseron-des-champs",
+        "wild_plant:rumex-patience",
+    ] {
+        assert!(lex_map.contains_key(key), "lexicon index missing '{key}'");
+    }
+    assert!(
+        lex_map["glossary:bio-intensif"]["body_html"]
+            .as_str()
+            .unwrap()
+            .contains("glossary-inline-term"),
+        "glossary definitions should contain recursive inline links"
+    );
+
+    // Verify Chapter 1.1 links repeated occurrences, conjugated/plural forms, and plants/animals
+    let ch1 = catalog
+        .chapters_by_slug
+        .get("bien-demarrer-sol-vivant")
+        .expect("chapter 1.1");
+    for needle in [
+        "data-ref-kind=\"glossary\" data-ref-slug=\"agronomie\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"permaculture\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"agroecologie\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"bechage\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"engrais-organique\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"bio-intensif\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"inrae\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"itab\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"grab\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"occultation\">Occultez</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"semis\">Semez</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"terreau-special-semis\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"terreau-plantation\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"toile-de-jute\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"geotextile\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"composteur\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"acide-oxalique\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"glycoalcaloides\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"vannerie\"",
+        "data-ref-kind=\"wild_plant\" data-ref-slug=\"stellaire-moyenne\"",
+        "data-ref-kind=\"wild_plant\" data-ref-slug=\"chenopode-blanc\"",
+        "data-ref-kind=\"wild_plant\" data-ref-slug=\"chiendent-rampant\"",
+        "data-ref-kind=\"wild_plant\" data-ref-slug=\"liseron-des-champs\"",
+        "data-ref-kind=\"wild_plant\" data-ref-slug=\"rumex-patience\"",
+        "data-ref-kind=\"crop\" data-ref-slug=\"rhubarbe-vivaces\"",
+        "data-ref-kind=\"crop\" data-ref-slug=\"pomme-de-terre\"",
+        "data-ref-kind=\"crop\" data-ref-slug=\"tomate\"",
+        "data-ref-kind=\"crop\" data-ref-slug=\"aubergine\"",
+        "data-ref-kind=\"animal\" data-ref-slug=\"limace\"",
+    ] {
+        assert!(
+            ch1.html_body.contains(needle),
+            "Chapter 1.1 missing expected inline link: {needle}"
+        );
+    }
+    assert!(
+        ch1.html_body
+            .matches("data-ref-slug=\"compost\"")
+            .count()
+            >= 3,
+        "repeated glossary terms should be linked multiple times in the same chapter"
+    );
+
+    // Every wild plant entry (39 total) has valid portrait, harvest months, identification, lookalikes & safety warning
     assert_eq!(
         catalog.wild_plants.len(),
-        36,
-        "expected 36 wild plants in catalog"
+        39,
+        "expected 39 wild plants in catalog"
     );
     for wp in &catalog.wild_plants {
         assert!(
@@ -1371,9 +1536,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (579 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (582 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 579, "expected 579 botanical WebP plates");
+    assert_eq!(all_webps.len(), 582, "expected 582 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

@@ -83,6 +83,8 @@ pub struct GlossaryEntry {
     pub aliases: Vec<String>,
     #[serde(default)]
     pub initial_letter: String,
+    #[serde(skip)]
+    pub definition_html: String,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -153,10 +155,14 @@ pub struct CropEntry {
     pub storage_tip: String,
     pub chapter_slug: String,
     pub chapter_number: String,
+    #[serde(default)]
+    pub aliases: Vec<String>,
     #[serde(skip)]
     pub companion_links: Vec<CropLink>,
     #[serde(skip)]
     pub avoid_links: Vec<CropLink>,
+    #[serde(skip)]
+    pub mode_html: String,
     #[serde(skip)]
     pub key_gesture_html: String,
     #[serde(skip)]
@@ -220,8 +226,12 @@ pub struct FruitEntry {
     pub avoid_reason: String,
     pub chapter_slug: String,
     pub chapter_number: String,
+    #[serde(default)]
+    pub aliases: Vec<String>,
     #[serde(skip)]
     pub companion_links: Vec<CropLink>,
+    #[serde(skip)]
+    pub summary_html: String,
     #[serde(skip)]
     pub key_gesture_html: String,
     #[serde(skip)]
@@ -280,8 +290,12 @@ pub struct AnimalEntry {
     pub avoid_reason: String,
     pub chapter_slug: String,
     pub chapter_number: String,
+    #[serde(default)]
+    pub aliases: Vec<String>,
     #[serde(skip)]
     pub companion_links: Vec<CropLink>,
+    #[serde(skip)]
+    pub role_summary_html: String,
     #[serde(skip)]
     pub key_gesture_html: String,
     #[serde(skip)]
@@ -328,6 +342,8 @@ pub struct WildPlantEntry {
     pub safety_warning: String,
     pub chapter_slug: String,
     pub chapter_number: String,
+    #[serde(default)]
+    pub aliases: Vec<String>,
     #[serde(skip)]
     pub identification_html: String,
     #[serde(skip)]
@@ -588,6 +604,7 @@ pub struct CourseCatalog {
     pub dashboard_catalog_json: String,
     pub revision_bank_json: String,
     pub search_index_json: String,
+    pub lexicon_index_json: String,
     pub crops_json: String,
     pub fruits_json: String,
     pub animals_json: String,
@@ -753,6 +770,16 @@ impl CourseCatalog {
         }
         glossary.sort_by_key(|g| slugify(&g.term));
 
+        // Build unified lexicon matcher across glossary, crops, fruits, animals, and wild plants.
+        let lexicon_matcher =
+            LexiconMatcher::new(&glossary, &crops, &fruits, &animals, &wild_plants);
+
+        // Annotate glossary definitions with clickable links to other glossary terms, plants, and animals.
+        for g in &mut glossary {
+            g.definition_html =
+                lexicon_matcher.annotate_html(&escape_html(&g.definition), Some(("glossary", &g.slug)));
+        }
+
         for m in manifest.modules {
             let mut ch_summaries = Vec::new();
             for ch in m.chapters {
@@ -806,8 +833,8 @@ impl CourseCatalog {
                         referenced_images.insert(img);
                     }
 
-                    // Enhance first prose occurrences of glossary terms with inline interactive definitions.
-                    let html_body = annotate_inline_glossary(&raw_html, &ch.slug, &glossary);
+                    // Enhance every prose occurrence of glossary terms, vegetables, fruits, animals & wild plants.
+                    let html_body = lexicon_matcher.annotate_html(&raw_html, None);
 
                     let quiz = if let Some(quiz_rel) = ch.quiz.as_deref() {
                         let quiz_raw = CONTENT_DIR
@@ -949,7 +976,7 @@ impl CourseCatalog {
             }
         }
 
-        // Resolve clickable links for companions/avoid and annotate inline glossary tooltips on crop cards
+        // Resolve clickable links for companions/avoid and annotate inline lexicon tooltips on crop cards
         for c in &mut crops {
             c.companion_links = c
                 .companions
@@ -971,21 +998,15 @@ impl CourseCatalog {
                         .unwrap_or_default(),
                 })
                 .collect();
-            c.key_gesture_html =
-                annotate_inline_glossary(&escape_html(&c.key_gesture), &c.chapter_slug, &glossary);
-            c.main_issue_html =
-                annotate_inline_glossary(&escape_html(&c.main_issue), &c.chapter_slug, &glossary);
-            c.harvest_tip_html =
-                annotate_inline_glossary(&escape_html(&c.harvest_tip), &c.chapter_slug, &glossary);
-            c.storage_tip_html =
-                annotate_inline_glossary(&escape_html(&c.storage_tip), &c.chapter_slug, &glossary);
-            c.companions_reason_html = annotate_inline_glossary(
-                &escape_html(&c.companions_reason),
-                &c.chapter_slug,
-                &glossary,
-            );
-            c.avoid_reason_html =
-                annotate_inline_glossary(&escape_html(&c.avoid_reason), &c.chapter_slug, &glossary);
+            let ex = Some(("crop", c.slug.as_str()));
+            c.mode_html = lexicon_matcher.annotate_html(&escape_html(&c.mode), ex);
+            c.key_gesture_html = lexicon_matcher.annotate_html(&escape_html(&c.key_gesture), ex);
+            c.main_issue_html = lexicon_matcher.annotate_html(&escape_html(&c.main_issue), ex);
+            c.harvest_tip_html = lexicon_matcher.annotate_html(&escape_html(&c.harvest_tip), ex);
+            c.storage_tip_html = lexicon_matcher.annotate_html(&escape_html(&c.storage_tip), ex);
+            c.companions_reason_html =
+                lexicon_matcher.annotate_html(&escape_html(&c.companions_reason), ex);
+            c.avoid_reason_html = lexicon_matcher.annotate_html(&escape_html(&c.avoid_reason), ex);
         }
 
         let mut seen_fruit_slugs = HashSet::new();
@@ -1023,21 +1044,15 @@ impl CourseCatalog {
                         .unwrap_or_default(),
                 })
                 .collect();
-            f.key_gesture_html =
-                annotate_inline_glossary(&escape_html(&f.key_gesture), &f.chapter_slug, &glossary);
-            f.main_issue_html =
-                annotate_inline_glossary(&escape_html(&f.main_issue), &f.chapter_slug, &glossary);
-            f.harvest_tip_html =
-                annotate_inline_glossary(&escape_html(&f.harvest_tip), &f.chapter_slug, &glossary);
-            f.storage_tip_html =
-                annotate_inline_glossary(&escape_html(&f.storage_tip), &f.chapter_slug, &glossary);
-            f.companions_reason_html = annotate_inline_glossary(
-                &escape_html(&f.companions_reason),
-                &f.chapter_slug,
-                &glossary,
-            );
-            f.avoid_reason_html =
-                annotate_inline_glossary(&escape_html(&f.avoid_reason), &f.chapter_slug, &glossary);
+            let ex = Some(("fruit", f.slug.as_str()));
+            f.summary_html = lexicon_matcher.annotate_html(&escape_html(&f.summary), ex);
+            f.key_gesture_html = lexicon_matcher.annotate_html(&escape_html(&f.key_gesture), ex);
+            f.main_issue_html = lexicon_matcher.annotate_html(&escape_html(&f.main_issue), ex);
+            f.harvest_tip_html = lexicon_matcher.annotate_html(&escape_html(&f.harvest_tip), ex);
+            f.storage_tip_html = lexicon_matcher.annotate_html(&escape_html(&f.storage_tip), ex);
+            f.companions_reason_html =
+                lexicon_matcher.annotate_html(&escape_html(&f.companions_reason), ex);
+            f.avoid_reason_html = lexicon_matcher.annotate_html(&escape_html(&f.avoid_reason), ex);
         }
 
         let mut seen_animal_slugs = HashSet::new();
@@ -1075,24 +1090,17 @@ impl CourseCatalog {
                         .unwrap_or_default(),
                 })
                 .collect();
-            a.key_gesture_html =
-                annotate_inline_glossary(&escape_html(&a.key_gesture), &a.chapter_slug, &glossary);
-            a.vigilance_html =
-                annotate_inline_glossary(&escape_html(&a.vigilance), &a.chapter_slug, &glossary);
-            a.garden_synergy_html = annotate_inline_glossary(
-                &escape_html(&a.garden_synergy),
-                &a.chapter_slug,
-                &glossary,
-            );
-            a.regulation_html =
-                annotate_inline_glossary(&escape_html(&a.regulation), &a.chapter_slug, &glossary);
-            a.companions_reason_html = annotate_inline_glossary(
-                &escape_html(&a.companions_reason),
-                &a.chapter_slug,
-                &glossary,
-            );
-            a.avoid_reason_html =
-                annotate_inline_glossary(&escape_html(&a.avoid_reason), &a.chapter_slug, &glossary);
+            let ex = Some(("animal", a.slug.as_str()));
+            a.role_summary_html =
+                lexicon_matcher.annotate_html(&escape_html(&a.role_summary), ex);
+            a.key_gesture_html = lexicon_matcher.annotate_html(&escape_html(&a.key_gesture), ex);
+            a.vigilance_html = lexicon_matcher.annotate_html(&escape_html(&a.vigilance), ex);
+            a.garden_synergy_html =
+                lexicon_matcher.annotate_html(&escape_html(&a.garden_synergy), ex);
+            a.regulation_html = lexicon_matcher.annotate_html(&escape_html(&a.regulation), ex);
+            a.companions_reason_html =
+                lexicon_matcher.annotate_html(&escape_html(&a.companions_reason), ex);
+            a.avoid_reason_html = lexicon_matcher.annotate_html(&escape_html(&a.avoid_reason), ex);
         }
 
         let mut seen_wild_slugs = HashSet::new();
@@ -1117,20 +1125,13 @@ impl CourseCatalog {
                 w.image_url = asset_url(&img_path);
                 referenced_images.insert(w.image.clone());
             }
-            w.identification_html = annotate_inline_glossary(
-                &escape_html(&w.identification),
-                &w.chapter_slug,
-                &glossary,
-            );
-            w.uses_html =
-                annotate_inline_glossary(&escape_html(&w.uses), &w.chapter_slug, &glossary);
-            w.preparation_html =
-                annotate_inline_glossary(&escape_html(&w.preparation), &w.chapter_slug, &glossary);
-            w.safety_warning_html = annotate_inline_glossary(
-                &escape_html(&w.safety_warning),
-                &w.chapter_slug,
-                &glossary,
-            );
+            let ex = Some(("wild_plant", w.slug.as_str()));
+            w.identification_html =
+                lexicon_matcher.annotate_html(&escape_html(&w.identification), ex);
+            w.uses_html = lexicon_matcher.annotate_html(&escape_html(&w.uses), ex);
+            w.preparation_html = lexicon_matcher.annotate_html(&escape_html(&w.preparation), ex);
+            w.safety_warning_html =
+                lexicon_matcher.annotate_html(&escape_html(&w.safety_warning), ex);
         }
 
         let mut seen_diag_cats = HashSet::new();
@@ -1167,16 +1168,11 @@ impl CourseCatalog {
                 d.image_url = asset_url(&img_path);
                 referenced_images.insert(d.image.clone());
             }
-            d.symptom_html =
-                annotate_inline_glossary(&escape_html(&d.symptom), &d.chapter_slug, &glossary);
-            d.quick_check_html =
-                annotate_inline_glossary(&escape_html(&d.quick_check), &d.chapter_slug, &glossary);
-            d.cause_html =
-                annotate_inline_glossary(&escape_html(&d.cause), &d.chapter_slug, &glossary);
-            d.action_now_html =
-                annotate_inline_glossary(&escape_html(&d.action_now), &d.chapter_slug, &glossary);
-            d.prevention_html =
-                annotate_inline_glossary(&escape_html(&d.prevention), &d.chapter_slug, &glossary);
+            d.symptom_html = lexicon_matcher.annotate_html(&escape_html(&d.symptom), None);
+            d.quick_check_html = lexicon_matcher.annotate_html(&escape_html(&d.quick_check), None);
+            d.cause_html = lexicon_matcher.annotate_html(&escape_html(&d.cause), None);
+            d.action_now_html = lexicon_matcher.annotate_html(&escape_html(&d.action_now), None);
+            d.prevention_html = lexicon_matcher.annotate_html(&escape_html(&d.prevention), None);
         }
 
         let mut seen_months = HashSet::new();
@@ -1488,6 +1484,7 @@ impl CourseCatalog {
             "/defi".into(),
             "/examen".into(),
             "/search-index.json".into(),
+            "/lexique-index.json".into(),
             asset_url("css/fonts.css"),
             asset_url("css/style.css"),
             asset_url("css/print.css"),
@@ -1525,6 +1522,14 @@ impl CourseCatalog {
 
         let search_index_json =
             serde_json::to_string(&search_items).unwrap_or_else(|_| "[]".into());
+        let lexicon_index_json = build_lexicon_index_json(
+            &lexicon_matcher,
+            &glossary,
+            &crops,
+            &fruits,
+            &animals,
+            &wild_plants,
+        );
         let crops_json =
             escape_json_for_script(&serde_json::to_string(&crops).unwrap_or_else(|_| "[]".into()));
         let fruits_json =
@@ -1567,6 +1572,7 @@ impl CourseCatalog {
             dashboard_catalog_json,
             revision_bank_json,
             search_index_json,
+            lexicon_index_json,
             crops_json,
             fruits_json,
             animals_json,
@@ -2180,237 +2186,1015 @@ fn render_chapter_markdown(
     Ok((html_body, toc, reading_minutes, chapter_images))
 }
 
-/// Enhances the first prose occurrence of glossary terms in a chapter with accessible inline
-/// definition buttons, strictly skipping tags, links, headings, SVGs, figures, and code blocks.
-fn annotate_inline_glossary(html: &str, chapter_slug: &str, glossary: &[GlossaryEntry]) -> String {
-    // Build candidate (pattern, case_sensitive, entry) tuples prioritizing terms belonging to this chapter.
-    let mut ordered_entries: Vec<&GlossaryEntry> = glossary.iter().collect();
-    ordered_entries.sort_by_key(|g| if g.chapter_slug == chapter_slug { 0 } else { 1 });
+#[derive(Debug, Clone)]
+struct CompiledLexiconRule {
+    tokens: Vec<String>,
+    raw_first: String,
+    case_sensitive: bool,
+    kind: &'static str,
+    slug: String,
+    priority: u8,
+    char_len: usize,
+    is_verb_single: bool,
+}
 
-    let mut candidates: Vec<(String, bool, &GlossaryEntry)> = Vec::new();
-    fn push_pattern<'a>(
-        candidates: &mut Vec<(String, bool, &'a GlossaryEntry)>,
-        pat: &str,
-        entry: &'a GlossaryEntry,
-    ) {
-        let p_len = pat.chars().count();
-        if p_len < 2 {
-            return;
-        }
-        let case_sensitive = p_len < 4;
-        candidates.push((pat.to_string(), case_sensitive, entry));
-        if pat.contains('\'') {
-            candidates.push((pat.replace('\'', "\u{2019}"), case_sensitive, entry));
-            candidates.push((pat.replace('\'', "&#x27;"), case_sensitive, entry));
-        }
-    }
-    for entry in ordered_entries {
-        let base = entry.term.split('(').next().unwrap_or(&entry.term).trim();
-        push_pattern(&mut candidates, base, entry);
-        for alias in &entry.aliases {
-            push_pattern(&mut candidates, alias.trim(), entry);
-        }
-    }
-    // Prefer longer patterns first within the same priority so multi-word phrases match before sub-words
-    candidates.sort_by(|a, b| {
-        let prio_a = if a.2.chapter_slug == chapter_slug {
-            0
-        } else {
-            1
-        };
-        let prio_b = if b.2.chapter_slug == chapter_slug {
-            0
-        } else {
-            1
-        };
-        prio_a
-            .cmp(&prio_b)
-            .then_with(|| b.0.chars().count().cmp(&a.0.chars().count()))
-    });
+pub struct LexiconMatcher {
+    by_first_word: HashMap<String, Vec<CompiledLexiconRule>>,
+}
 
-    let mut annotated_slugs: HashSet<&str> = HashSet::new();
-    let max_terms_per_chapter = 40usize;
+impl LexiconMatcher {
+    pub fn new(
+        glossary: &[GlossaryEntry],
+        crops: &[CropEntry],
+        fruits: &[FruitEntry],
+        animals: &[AnimalEntry],
+        wild_plants: &[WildPlantEntry],
+    ) -> Self {
+        let mut by_first_word: HashMap<String, Vec<CompiledLexiconRule>> = HashMap::new();
+        let mut seen_keys: HashSet<(String, String, String)> = HashSet::new();
 
-    // Walk HTML segments: only rewrite text nodes when outside forbidden parent tags.
-    let mut out = String::with_capacity(html.len() + 2048);
-    let mut skip_depth: usize = 0;
-    let mut i = 0;
-    let bytes = html.as_bytes();
-
-    while i < bytes.len() {
-        if bytes[i] == b'<' {
-            let start = i;
-            while i < bytes.len() && bytes[i] != b'>' {
-                i += 1;
-            }
-            if i < bytes.len() {
-                i += 1;
-            }
-            let tag = &html[start..i];
-            let lower = tag.to_ascii_lowercase();
-            let is_closing = lower.starts_with("</");
-            let tag_name = lower
-                .trim_start_matches("</")
-                .trim_start_matches('<')
-                .split(|c: char| c.is_whitespace() || c == '>' || c == '/')
-                .next()
-                .unwrap_or("");
-            let is_skip_tag = matches!(
-                tag_name,
-                "a" | "h1"
-                    | "h2"
-                    | "h3"
-                    | "h4"
-                    | "h5"
-                    | "h6"
-                    | "code"
-                    | "pre"
-                    | "svg"
-                    | "figure"
-                    | "button"
-                    | "script"
-                    | "noscript"
-                    | "style"
+        // Priority order on exact same pattern length: glossary (0) < wild_plant (1) < animal (2) < crop (3) < fruit (4)
+        for g in glossary {
+            let base = g.term.split('(').next().unwrap_or(&g.term).trim();
+            add_pattern_to_index(
+                &mut by_first_word,
+                &mut seen_keys,
+                base,
+                "glossary",
+                &g.slug,
+                0,
             );
-            let self_closing = lower.ends_with("/>");
-            if is_skip_tag && !self_closing {
-                if is_closing {
-                    skip_depth = skip_depth.saturating_sub(1);
+            for alias in &g.aliases {
+                add_pattern_to_index(
+                    &mut by_first_word,
+                    &mut seen_keys,
+                    alias.trim(),
+                    "glossary",
+                    &g.slug,
+                    0,
+                );
+            }
+        }
+
+        for w in wild_plants {
+            for pat in wild_plant_patterns(w) {
+                add_pattern_to_index(
+                    &mut by_first_word,
+                    &mut seen_keys,
+                    &pat,
+                    "wild_plant",
+                    &w.slug,
+                    1,
+                );
+            }
+        }
+
+        for a in animals {
+            for pat in animal_patterns(a) {
+                add_pattern_to_index(
+                    &mut by_first_word,
+                    &mut seen_keys,
+                    &pat,
+                    "animal",
+                    &a.slug,
+                    2,
+                );
+            }
+        }
+
+        for c in crops {
+            for pat in crop_patterns(c) {
+                add_pattern_to_index(
+                    &mut by_first_word,
+                    &mut seen_keys,
+                    &pat,
+                    "crop",
+                    &c.slug,
+                    3,
+                );
+            }
+        }
+
+        for f in fruits {
+            for pat in fruit_patterns(f) {
+                add_pattern_to_index(
+                    &mut by_first_word,
+                    &mut seen_keys,
+                    &pat,
+                    "fruit",
+                    &f.slug,
+                    4,
+                );
+            }
+        }
+
+        for rules in by_first_word.values_mut() {
+            rules.sort_by(|a, b| {
+                b.tokens
+                    .len()
+                    .cmp(&a.tokens.len())
+                    .then_with(|| b.char_len.cmp(&a.char_len))
+                    .then_with(|| a.priority.cmp(&b.priority))
+            });
+        }
+
+        Self { by_first_word }
+    }
+
+    /// Annotates EVERY prose occurrence of glossary terms, vegetables, fruits, animals, and wild plants
+    /// (including French plurals, agreements, and conjugated verb forms), skipping forbidden HTML tags.
+    pub fn annotate_html(&self, html: &str, exclude_self: Option<(&str, &str)>) -> String {
+        let mut out = String::with_capacity(html.len() + 1024);
+        let mut skip_depth: usize = 0;
+        let mut i = 0;
+        let bytes = html.as_bytes();
+
+        while i < bytes.len() {
+            if bytes[i] == b'<' {
+                let start = i;
+                while i < bytes.len() && bytes[i] != b'>' {
+                    i += 1;
+                }
+                if i < bytes.len() {
+                    i += 1;
+                }
+                let tag = &html[start..i];
+                let lower = tag.to_ascii_lowercase();
+                let is_closing = lower.starts_with("</");
+                let tag_name = lower
+                    .trim_start_matches("</")
+                    .trim_start_matches('<')
+                    .split(|c: char| c.is_whitespace() || c == '>' || c == '/')
+                    .next()
+                    .unwrap_or("");
+                let is_skip_tag = matches!(
+                    tag_name,
+                    "a" | "h1"
+                        | "h2"
+                        | "h3"
+                        | "h4"
+                        | "h5"
+                        | "h6"
+                        | "code"
+                        | "pre"
+                        | "svg"
+                        | "figure"
+                        | "button"
+                        | "script"
+                        | "noscript"
+                        | "style"
+                );
+                let self_closing = lower.ends_with("/>");
+                if is_skip_tag && !self_closing {
+                    if is_closing {
+                        skip_depth = skip_depth.saturating_sub(1);
+                    } else {
+                        skip_depth += 1;
+                    }
+                }
+                out.push_str(tag);
+            } else {
+                let start = i;
+                while i < bytes.len() && bytes[i] != b'<' {
+                    i += 1;
+                }
+                let text = &html[start..i];
+                if skip_depth > 0 {
+                    out.push_str(text);
                 } else {
-                    skip_depth += 1;
+                    self.annotate_text_node(text, exclude_self, &mut out);
                 }
             }
-            out.push_str(tag);
-        } else {
-            let start = i;
-            while i < bytes.len() && bytes[i] != b'<' {
-                i += 1;
+        }
+        out
+    }
+
+    fn annotate_text_node(
+        &self,
+        text: &str,
+        exclude_self: Option<(&str, &str)>,
+        out: &mut String,
+    ) {
+        if text.trim().is_empty() {
+            out.push_str(text);
+            return;
+        }
+        let tokens = tokenize_text_node(text);
+        if tokens.is_empty() {
+            out.push_str(text);
+            return;
+        }
+
+        let mut cursor = 0usize;
+        let mut ti = 0usize;
+        while ti < tokens.len() {
+            let tok = &tokens[ti];
+            let mut matched_rule: Option<(&CompiledLexiconRule, usize)> = None;
+
+            if let Some(rules) = self.by_first_word.get(&tok.lower) {
+                for rule in rules {
+                    if let Some((ex_kind, ex_slug)) = exclude_self {
+                        if rule.kind == ex_kind && rule.slug == ex_slug {
+                            continue;
+                        }
+                    }
+                    let needed = rule.tokens.len();
+                    if ti + needed > tokens.len() {
+                        continue;
+                    }
+                    if rule.case_sensitive {
+                        if needed == 1 {
+                            if tok.raw != rule.raw_first {
+                                continue;
+                            }
+                        } else if !tokens_match_exact_case(text, &tokens[ti..ti + needed], rule) {
+                            continue;
+                        }
+                    } else if needed == 1 {
+                        // First-word bucket already matched either exact or inflected form.
+                        if !rule.is_verb_single
+                            && !single_token_matches_rule(&tok.lower, &rule.tokens[0])
+                        {
+                            continue;
+                        }
+                    } else if !multi_tokens_match(text, &tokens[ti..ti + needed], rule) {
+                        continue;
+                    }
+
+                    matched_rule = Some((rule, needed));
+                    break;
+                }
             }
-            let text = &html[start..i];
-            if skip_depth > 0 || annotated_slugs.len() >= max_terms_per_chapter {
-                out.push_str(text);
+
+            if let Some((rule, count)) = matched_rule {
+                let match_start = tokens[ti].start;
+                let match_end = tokens[ti + count - 1].end;
+                out.push_str(&text[cursor..match_start]);
+                let matched_slice = &text[match_start..match_end];
+                out.push_str("<button type=\"button\" class=\"glossary-inline-term glossary-kind-");
+                out.push_str(rule.kind);
+                out.push_str("\" data-ref-kind=\"");
+                out.push_str(rule.kind);
+                out.push_str("\" data-ref-slug=\"");
+                out.push_str(&escape_html(&rule.slug));
+                out.push_str("\">");
+                out.push_str(matched_slice);
+                out.push_str("</button>");
+                cursor = match_end;
+                ti += count;
             } else {
-                out.push_str(&replace_glossary_in_text(
-                    text,
-                    &candidates,
-                    &mut annotated_slugs,
-                    max_terms_per_chapter,
-                ));
+                ti += 1;
             }
         }
+        out.push_str(&text[cursor..]);
+    }
+}
+
+struct TextToken<'a> {
+    start: usize,
+    end: usize,
+    raw: &'a str,
+    lower: String,
+}
+
+fn is_token_char(c: char) -> bool {
+    c.is_alphanumeric() || c == '-' || c == '/' || c == 'µ'
+}
+
+fn html_entity_len(s: &str) -> Option<usize> {
+    if !s.starts_with('&') {
+        return None;
+    }
+    let max_scan = s.len().min(12);
+    let bytes = s.as_bytes();
+    for j in 1..max_scan {
+        let b = bytes[j];
+        if b == b';' && j >= 2 {
+            return Some(j + 1);
+        }
+        if !(b.is_ascii_alphanumeric() || b == b'#') {
+            return None;
+        }
+    }
+    None
+}
+
+fn tokenize_text_node(text: &str) -> Vec<TextToken<'_>> {
+    let mut tokens = Vec::new();
+    let mut i = 0;
+    let len = text.len();
+    while i < len {
+        let rest = &text[i..];
+        if let Some(ent_len) = html_entity_len(rest) {
+            i += ent_len;
+            continue;
+        }
+        let Some(ch) = rest.chars().next() else {
+            break;
+        };
+        if is_token_char(ch) {
+            let start = i;
+            i += ch.len_utf8();
+            while i < len {
+                let r = &text[i..];
+                if html_entity_len(r).is_some() {
+                    break;
+                }
+                let Some(nc) = r.chars().next() else {
+                    break;
+                };
+                if is_token_char(nc) {
+                    i += nc.len_utf8();
+                } else {
+                    break;
+                }
+            }
+            let raw_full = &text[start..i];
+            let trimmed_start_offset = raw_full
+                .find(|c: char| c != '-' && c != '/')
+                .unwrap_or(raw_full.len());
+            let trimmed_end_len = raw_full
+                .rfind(|c: char| c != '-' && c != '/')
+                .map(|idx| idx + raw_full[idx..].chars().next().map_or(0, char::len_utf8))
+                .unwrap_or(0);
+            if trimmed_start_offset < trimmed_end_len {
+                let s = start + trimmed_start_offset;
+                let e = start + trimmed_end_len;
+                let raw = &text[s..e];
+                tokens.push(TextToken {
+                    start: s,
+                    end: e,
+                    raw,
+                    lower: raw.to_lowercase(),
+                });
+            }
+        } else {
+            i += ch.len_utf8();
+        }
+    }
+    tokens
+}
+
+fn is_join_separator(sep: &str) -> bool {
+    let mut s = sep;
+    while !s.is_empty() {
+        if let Some(rest) = s
+            .strip_prefix("&#x27;")
+            .or_else(|| s.strip_prefix("&#39;"))
+            .or_else(|| s.strip_prefix("&nbsp;"))
+        {
+            s = rest;
+            continue;
+        }
+        let Some(c) = s.chars().next() else {
+            break;
+        };
+        if c.is_whitespace() || c == '\'' || c == '\u{2019}' || c == '\u{00A0}' {
+            s = &s[c.len_utf8()..];
+        } else {
+            return false;
+        }
+    }
+    true
+}
+
+fn tokens_match_exact_case(text: &str, slice: &[TextToken<'_>], rule: &CompiledLexiconRule) -> bool {
+    if slice.len() != rule.tokens.len() {
+        return false;
+    }
+    if slice[0].raw != rule.raw_first {
+        return false;
+    }
+    for k in 1..slice.len() {
+        let sep = &text[slice[k - 1].end..slice[k].start];
+        if !is_join_separator(sep) {
+            return false;
+        }
+        if slice[k].lower != rule.tokens[k] {
+            return false;
+        }
+    }
+    true
+}
+
+fn multi_tokens_match(text: &str, slice: &[TextToken<'_>], rule: &CompiledLexiconRule) -> bool {
+    if slice.len() != rule.tokens.len() {
+        return false;
+    }
+    for k in 1..slice.len() {
+        let sep = &text[slice[k - 1].end..slice[k].start];
+        if !is_join_separator(sep) {
+            return false;
+        }
+        if !single_token_matches_rule(&slice[k].lower, &rule.tokens[k]) {
+            return false;
+        }
+    }
+    true
+}
+
+fn single_token_matches_rule(cand_lower: &str, base_lower: &str) -> bool {
+    if cand_lower == base_lower {
+        return true;
+    }
+    let base_chars = base_lower.chars().count();
+    if base_chars < 4 {
+        return false;
+    }
+    for form in expand_french_noun_adj_forms(base_lower) {
+        if cand_lower == form {
+            return true;
+        }
+    }
+    false
+}
+
+fn is_french_conjugatable_verb(lower: &str) -> bool {
+    matches!(
+        lower,
+        "occulter"
+            | "repiquer"
+            | "greffer"
+            | "bêcher"
+            | "pailler"
+            | "palisser"
+            | "tuteurer"
+            | "sarcler"
+            | "biner"
+            | "butter"
+            | "pincer"
+            | "étêter"
+            | "plomber"
+            | "borner"
+            | "habiller"
+            | "décompacter"
+            | "éclaircir"
+            | "marcotter"
+            | "bouturer"
+            | "composter"
+            | "polliniser"
+            | "semer"
+            | "pré-germer"
+    )
+}
+
+fn expand_french_verb_forms(infinitive: &str) -> Vec<String> {
+    let mut forms = vec![infinitive.to_string()];
+    if let Some(stem) = infinitive.strip_suffix("er") {
+        let stem_c = stem.ends_with('c');
+        let stem_g = stem.ends_with('g');
+        // Stem-changing verbs like semer -> sème / sèmera
+        let accented_stem = if infinitive == "semer" {
+            Some("sèm".to_string())
+        } else {
+            None
+        };
+        let pres_stem = accented_stem.as_deref().unwrap_or(stem);
+
+        let avoid_bare_e = matches!(infinitive, "bêcher" | "pailler");
+        if !avoid_bare_e {
+            forms.push(format!("{pres_stem}e"));
+            forms.push(format!("{pres_stem}es"));
+        }
+        forms.push(format!("{pres_stem}ent"));
+        forms.push(format!("{stem}ez"));
+        forms.push(format!("{stem}ions"));
+        forms.push(format!("{stem}iez"));
+        if stem_c {
+            let c_stem = &stem[..stem.len() - 1];
+            forms.push(format!("{c_stem}çons"));
+            forms.push(format!("{c_stem}çais"));
+            forms.push(format!("{c_stem}çait"));
+            forms.push(format!("{c_stem}çaient"));
+            forms.push(format!("{c_stem}çant"));
+        } else if stem_g {
+            forms.push(format!("{stem}eons"));
+            forms.push(format!("{stem}eais"));
+            forms.push(format!("{stem}eait"));
+            forms.push(format!("{stem}eaient"));
+            forms.push(format!("{stem}eant"));
+        } else {
+            forms.push(format!("{stem}ons"));
+            forms.push(format!("{stem}ais"));
+            forms.push(format!("{stem}ait"));
+            forms.push(format!("{stem}aient"));
+            forms.push(format!("{stem}ant"));
+        }
+        let fut_stem = accented_stem.as_deref().unwrap_or(stem);
+        forms.push(format!("{fut_stem}erai"));
+        forms.push(format!("{fut_stem}eras"));
+        forms.push(format!("{fut_stem}era"));
+        forms.push(format!("{fut_stem}erons"));
+        forms.push(format!("{fut_stem}erez"));
+        forms.push(format!("{fut_stem}eront"));
+        forms.push(format!("{stem}é"));
+        forms.push(format!("{stem}ée"));
+        forms.push(format!("{stem}és"));
+        forms.push(format!("{stem}ées"));
+    } else if let Some(stem) = infinitive.strip_suffix("ir") {
+        forms.push(format!("{stem}is"));
+        forms.push(format!("{stem}it"));
+        forms.push(format!("{stem}issons"));
+        forms.push(format!("{stem}issez"));
+        forms.push(format!("{stem}issent"));
+        forms.push(format!("{stem}issais"));
+        forms.push(format!("{stem}issait"));
+        forms.push(format!("{stem}issaient"));
+        forms.push(format!("{stem}issant"));
+        forms.push(format!("{stem}irai"));
+        forms.push(format!("{stem}ira"));
+        forms.push(format!("{stem}iront"));
+        forms.push(format!("{stem}i"));
+        forms.push(format!("{stem}ie"));
+        forms.push(format!("{stem}ies"));
+    }
+    forms
+}
+
+fn expand_french_noun_adj_forms(word: &str) -> Vec<String> {
+    let mut forms = vec![word.to_string()];
+    if word.chars().count() < 4 {
+        return forms;
+    }
+    if word.ends_with("eau") || word.ends_with("eu") || matches!(word, "chou" | "caillou" | "hibou")
+    {
+        forms.push(format!("{word}x"));
+    } else if let Some(stem) = word.strip_suffix("al") {
+        forms.push(format!("{stem}aux"));
+        forms.push(format!("{word}e"));
+        forms.push(format!("{word}es"));
+    } else if let Some(stem) = word.strip_suffix("if") {
+        forms.push(format!("{word}s"));
+        forms.push(format!("{stem}ive"));
+        forms.push(format!("{stem}ives"));
+    } else if let Some(stem) = word.strip_suffix("eux") {
+        forms.push(format!("{stem}euse"));
+        forms.push(format!("{stem}euses"));
+    } else if word.ends_with('é') {
+        forms.push(format!("{word}s"));
+        forms.push(format!("{word}e"));
+        forms.push(format!("{word}es"));
+    } else if let Some(stem) = word.strip_suffix("er") {
+        forms.push(format!("{word}s"));
+        forms.push(format!("{stem}ère"));
+        forms.push(format!("{stem}ères"));
+    } else if let Some(stem) = word.strip_suffix("eur") {
+        forms.push(format!("{word}s"));
+        forms.push(format!("{stem}rice"));
+        forms.push(format!("{stem}rices"));
+        forms.push(format!("{stem}euse"));
+        forms.push(format!("{stem}euses"));
+    } else if word.ends_with('s') || word.ends_with('x') || word.ends_with('z') {
+        // Also allow singular if pattern itself was given in plural (e.g. "fanes" -> "fane")
+        if let Some(sing) = word.strip_suffix('s') {
+            if sing.chars().count() >= 4 {
+                forms.push(sing.to_string());
+            }
+        }
+    } else {
+        forms.push(format!("{word}s"));
+    }
+    forms
+}
+
+fn add_pattern_to_index(
+    by_first_word: &mut HashMap<String, Vec<CompiledLexiconRule>>,
+    seen_keys: &mut HashSet<(String, String, String)>,
+    pattern: &str,
+    kind: &'static str,
+    slug: &str,
+    priority: u8,
+) {
+    let trimmed = pattern.trim();
+    let char_len = trimmed.chars().count();
+    if char_len < 2 {
+        return;
+    }
+    let toks = tokenize_text_node(trimmed);
+    if toks.is_empty() {
+        return;
+    }
+    let token_lowers: Vec<String> = toks.iter().map(|t| t.lower.clone()).collect();
+    let raw_first = toks[0].raw.to_string();
+    let case_sensitive = token_lowers.len() == 1
+        && (char_len < 4
+            || raw_first
+                .chars()
+                .all(|c| !c.is_alphabetic() || c.is_uppercase()));
+
+    let key = (
+        token_lowers.join(" "),
+        kind.to_string(),
+        slug.to_string(),
+    );
+    if !seen_keys.insert(key) {
+        return;
+    }
+
+    let is_verb_single =
+        token_lowers.len() == 1 && !case_sensitive && is_french_conjugatable_verb(&token_lowers[0]);
+
+    let first_variants: Vec<String> = if case_sensitive {
+        vec![token_lowers[0].clone()]
+    } else if is_verb_single {
+        expand_french_verb_forms(&token_lowers[0])
+    } else {
+        expand_french_noun_adj_forms(&token_lowers[0])
+    };
+
+    let rule = CompiledLexiconRule {
+        tokens: token_lowers,
+        raw_first,
+        case_sensitive,
+        kind,
+        slug: slug.to_string(),
+        priority,
+        char_len,
+        is_verb_single,
+    };
+
+    for variant in first_variants {
+        by_first_word
+            .entry(variant)
+            .or_default()
+            .push(rule.clone());
+    }
+}
+
+fn crop_patterns(c: &CropEntry) -> Vec<String> {
+    let mut out: Vec<String> = c.aliases.clone();
+    let base = c.name.split('(').next().unwrap_or(&c.name).trim();
+    out.push(base.to_string());
+    match c.slug.as_str() {
+        "radis" => out.extend(["radis", "radis noir", "radis de 18 jours"].into_iter().map(String::from)),
+        "laitue" => out.extend(["laitue", "batavia", "romaine"].into_iter().map(String::from)),
+        "roquette-mesclun" => out.extend(["roquette", "mesclun"].into_iter().map(String::from)),
+        "haricot-vert" => out.extend(["haricot", "haricot vert", "haricot nain", "haricot à rames"].into_iter().map(String::from)),
+        "feve" => out.push("fève".into()),
+        "petit-pois" => out.extend(["petit pois", "pois"].into_iter().map(String::from)),
+        "courgette" => out.push("courgette".into()),
+        "concombre" => out.extend(["concombre", "cornichon"].into_iter().map(String::from)),
+        "courge-potimarron" => out.extend(["courge", "potimarron", "butternut"].into_iter().map(String::from)),
+        "tomate" => out.extend(["tomate", "tomate cerise"].into_iter().map(String::from)),
+        "poivron-piment" => out.extend(["poivron", "piment"].into_iter().map(String::from)),
+        "aubergine" => out.push("aubergine".into()),
+        "pomme-de-terre" => out.push("pomme de terre".into()),
+        "carotte" => out.push("carotte".into()),
+        "panais" => out.push("panais".into()),
+        "fenouil" => out.push("fenouil".into()),
+        "betterave" => out.push("betterave".into()),
+        "blette" => out.extend(["blette", "poirée"].into_iter().map(String::from)),
+        "epinard" => out.push("épinard".into()),
+        "mache" => out.extend(["mâche", "doucette"].into_iter().map(String::from)),
+        "oignon" => out.push("oignon".into()),
+        "ail-echalote" => out.extend(["ail", "échalote"].into_iter().map(String::from)),
+        "poireau" => out.push("poireau".into()),
+        "chou-pomme-kale" => out.extend(["chou", "chou pommé", "chou kale", "kale"].into_iter().map(String::from)),
+        "brocoli" => out.push("brocoli".into()),
+        "navet" => out.push("navet".into()),
+        "fraise" => {} // Handled via fruit "fraisier"
+        "framboisier" => {} // Handled via fruit "framboisier"
+        "basilic-annuelles" => out.push("basilic".into()),
+        "persil-ciboulette" => out.extend(["persil", "ciboulette"].into_iter().map(String::from)),
+        "aromatiques-vivaces" => out.extend(["thym", "romarin", "sauge", "origan"].into_iter().map(String::from)),
+        "rhubarbe-vivaces" => out.push("rhubarbe".into()),
+        "celeri" => out.extend(["céleri", "céleri-rave", "céleri-branche"].into_iter().map(String::from)),
+        "chou-fleur" => out.push("chou-fleur".into()),
+        "chou-bruxelles" => out.push("chou de Bruxelles".into()),
+        "melon" => out.push("melon".into()),
+        "patate-douce" => out.push("patate douce".into()),
+        "asperge" => out.push("asperge".into()),
+        "artichaut" => out.push("artichaut".into()),
+        "chicoree-scarole" => out.extend(["chicorée", "scarole", "frisée"].into_iter().map(String::from)),
+        "cassis-groseillier" => {} // Handled via fruit "cassis-groseillier"
+        "mais-doux" => out.extend(["maïs", "maïs doux"].into_iter().map(String::from)),
+        "oseille" => out.push("oseille".into()),
+        "aneth-coriandre" => out.extend(["aneth", "coriandre"].into_iter().map(String::from)),
+        "topinambour" => out.push("topinambour".into()),
+        "claytone-cuba" => out.extend(["claytone", "claytone de Cuba", "pourpier d'hiver"].into_iter().map(String::from)),
+        "tetragone" => out.extend(["tétragone", "tétragone cornue"].into_iter().map(String::from)),
+        "pois-chiche-lentille" => out.extend(["pois chiche", "lentille"].into_iter().map(String::from)),
+        _ => {}
+    }
+    // Avoid overlapping fruit slugs that exist in both crops & fruits
+    if matches!(c.slug.as_str(), "fraise" | "framboisier" | "cassis-groseillier") {
+        out.clear();
     }
     out
 }
 
-fn is_word_char(c: char) -> bool {
-    c.is_alphanumeric() || c == '-' || c == '/'
+fn fruit_patterns(f: &FruitEntry) -> Vec<String> {
+    let mut out: Vec<String> = f.aliases.clone();
+    let base = f.name.split('(').next().unwrap_or(&f.name).trim();
+    if !base.contains('&') {
+        out.push(base.to_string());
+    }
+    match f.slug.as_str() {
+        "fraisier" => out.extend(["fraisier", "fraise"].into_iter().map(String::from)),
+        "framboisier" => out.extend(["framboisier", "framboise"].into_iter().map(String::from)),
+        "cassis-groseillier" => out.extend(["cassis", "cassissier", "groseillier", "groseille"].into_iter().map(String::from)),
+        "groseillier-maquereau" => out.push("groseillier à maquereau".into()),
+        "casseille" => out.extend(["casseille", "josta"].into_iter().map(String::from)),
+        "mure-sans-epines" => out.push("mûrier sans épines".into()),
+        "myrtillier" => out.extend(["myrtillier", "myrtille"].into_iter().map(String::from)),
+        "baie-de-mai" => out.extend(["baie de mai", "camérisier", "haskap"].into_iter().map(String::from)),
+        "amelanchier" => out.push("amélanchier".into()),
+        "sureau-noir" => {} // Handled via wild_plant "sureau-noir"
+        "argousier" => out.push("argousier".into()),
+        "aronia" => out.push("aronia".into()),
+        "goji" => out.extend(["goji", "baie de goji"].into_iter().map(String::from)),
+        "vigne" => out.extend(["vigne", "raisin"].into_iter().map(String::from)),
+        "kiwi-kiwai" => out.extend(["kiwi", "kiwaï"].into_iter().map(String::from)),
+        "passiflore" => out.extend(["passiflore", "fruit de la passion"].into_iter().map(String::from)),
+        "pommier" => out.push("pommier".into()),
+        "poirier" => out.push("poirier".into()),
+        "cognassier" => out.extend(["cognassier", "coing"].into_iter().map(String::from)),
+        "neflier" => out.extend(["néflier", "nèfle"].into_iter().map(String::from)),
+        "nashi" => out.push("nashi".into()),
+        "cerisier" => out.extend(["cerisier", "cerise"].into_iter().map(String::from)),
+        "prunier" => out.extend(["prunier", "prune", "mirabelle", "quetsche"].into_iter().map(String::from)),
+        "pecher" => out.extend(["pêcher", "brugnonier"].into_iter().map(String::from)),
+        "abricotier" => out.extend(["abricotier", "abricot"].into_iter().map(String::from)),
+        "figuier" => out.extend(["figuier", "figue"].into_iter().map(String::from)),
+        "plaqueminier-kaki" => out.extend(["plaqueminier", "kaki"].into_iter().map(String::from)),
+        "grenadier" => out.push("grenadier".into()),
+        "asiminier" => out.extend(["asiminier", "paw-paw"].into_iter().map(String::from)),
+        "feijoa" => out.push("feijoa".into()),
+        "olivier" => out.push("olivier".into()),
+        "murier-arbre" => out.extend(["mûrier noir", "mûrier blanc"].into_iter().map(String::from)),
+        "jujubier" => out.push("jujubier".into()),
+        "citronnier" => out.push("citronnier".into()),
+        "yuzu-mandarinier" => out.extend(["yuzu", "mandarinier"].into_iter().map(String::from)),
+        "kumquat" => out.push("kumquat".into()),
+        "noisetier" => out.extend(["noisetier", "noisette"].into_iter().map(String::from)),
+        "noyer" => out.push("noyer".into()),
+        "chataignier" => out.extend(["châtaignier", "châtaigne"].into_iter().map(String::from)),
+        "amandier" => out.extend(["amandier", "amande"].into_iter().map(String::from)),
+        _ => {}
+    }
+    if f.slug == "sureau-noir" {
+        out.clear();
+    }
+    out
 }
 
-fn replace_glossary_in_text<'a>(
-    text: &str,
-    candidates: &[(String, bool, &'a GlossaryEntry)],
-    annotated_slugs: &mut HashSet<&'a str>,
-    limit: usize,
+fn animal_patterns(a: &AnimalEntry) -> Vec<String> {
+    let mut out: Vec<String> = a.aliases.clone();
+    let base = a.name.split('(').next().unwrap_or(&a.name).trim();
+    if !base.contains('&') {
+        out.push(base.to_string());
+    }
+    match a.slug.as_str() {
+        "poule-pondeuse" => out.extend(["poule", "poule pondeuse"].into_iter().map(String::from)),
+        "canard-coureur-indien" => out.extend(["canard coureur", "canard coureur indien", "coureur indien"].into_iter().map(String::from)),
+        "oie-fermiere" => out.extend(["oie", "oie fermière"].into_iter().map(String::from)),
+        "caille-japon" => out.extend(["caille", "caille du Japon"].into_iter().map(String::from)),
+        "lapin-fermier" => out.extend(["lapin", "lapin fermier"].into_iter().map(String::from)),
+        "pigeon-fermier" => out.push("pigeon".into()),
+        "chevre-laitiere" => out.extend(["chèvre", "chèvre laitière"].into_iter().map(String::from)),
+        "brebis-mouton" => out.extend(["brebis", "mouton"].into_iter().map(String::from)),
+        "vache-laitiere" => out.extend(["vache", "vache laitière"].into_iter().map(String::from)),
+        "ane-maraicher" => out.push("âne maraîcher".into()),
+        "cheval-de-trait" => out.push("cheval de trait".into()),
+        "abeille-domestique" => out.extend(["abeille", "abeille domestique"].into_iter().map(String::from)),
+        "osmie-rousse" => out.extend(["osmie", "osmie rousse"].into_iter().map(String::from)),
+        "bourdon-terrestre" => out.extend(["bourdon", "bourdon terrestre"].into_iter().map(String::from)),
+        "ver-de-terre-anecique" => out.extend(["ver de terre", "vers de terre", "lombric", "anécique", "épigé", "endogé"].into_iter().map(String::from)),
+        "coccinelle" => out.extend(["coccinelle", "coccinelle à sept points"].into_iter().map(String::from)),
+        "syrphe" => out.extend(["syrphe", "syrphe ceinturé"].into_iter().map(String::from)),
+        "chrysope" => out.extend(["chrysope", "chrysope verte"].into_iter().map(String::from)),
+        "carabe-dore" => out.extend(["carabe", "carabe doré"].into_iter().map(String::from)),
+        "perce-oreille" => out.extend(["perce-oreille", "forficule"].into_iter().map(String::from)),
+        "herisson" => out.extend(["hérisson", "hérisson d'Europe"].into_iter().map(String::from)),
+        "crapaud-commun" => out.extend(["crapaud", "crapaud commun", "grenouille"].into_iter().map(String::from)),
+        "mesange" => out.extend(["mésange", "mésange charbonnière", "mésange bleue"].into_iter().map(String::from)),
+        "pipistrelle" => out.extend(["chauve-souris", "pipistrelle"].into_iter().map(String::from)),
+        _ => {}
+    }
+    out
+}
+
+fn wild_plant_patterns(w: &WildPlantEntry) -> Vec<String> {
+    let mut out: Vec<String> = w.aliases.clone();
+    let base = w.name.split('(').next().unwrap_or(&w.name).trim();
+    if !base.contains('&') && base.to_lowercase() != "souci officinal" {
+        out.push(base.to_string());
+    }
+    match w.slug.as_str() {
+        "ortie-dioique" => out.extend(["ortie", "grande ortie"].into_iter().map(String::from)),
+        "pissenlit" => out.extend(["pissenlit", "dent-de-lion"].into_iter().map(String::from)),
+        "plantain-lanceole" => out.extend(["plantain", "plantain lancéolé", "grand plantain"].into_iter().map(String::from)),
+        "ail-des-ours" => out.push("ail des ours".into()),
+        "alliaire-officinale" => out.extend(["alliaire", "herbe à ail"].into_iter().map(String::from)),
+        "chenopode-blanc" => out.extend(["chénopode", "chénopode blanc", "épinard sauvage"].into_iter().map(String::from)),
+        "stellaire-moyenne" => out.extend(["mouron blanc", "stellaire moyenne"].into_iter().map(String::from)),
+        "berce-commune" => out.extend(["berce", "berce commune"].into_iter().map(String::from)),
+        "egopode-podagraire" => out.extend(["égopode", "herbe aux goutteux"].into_iter().map(String::from)),
+        "petite-oseille" => out.push("petite oseille".into()),
+        "pourpier-maraicher" => out.extend(["pourpier", "pourpier sauvage", "pourpier maraîcher"].into_iter().map(String::from)),
+        "lierre-terrestre" => out.extend(["lierre terrestre", "gléchome"].into_iter().map(String::from)),
+        "sureau-noir" => out.extend(["sureau", "sureau noir"].into_iter().map(String::from)),
+        "ronce-commune" => out.extend(["ronce", "ronce commune"].into_iter().map(String::from)),
+        "eglantier" => out.extend(["églantier", "cynorrhodon"].into_iter().map(String::from)),
+        "aubepine" => out.push("aubépine".into()),
+        "noisetier-sauvage" => out.push("coudrier".into()),
+        "chene-glands" => out.extend(["chêne", "gland"].into_iter().map(String::from)),
+        "tilleul" => out.push("tilleul".into()),
+        "paquerette" => out.push("pâquerette".into()),
+        "violette-odorante" => out.push("violette odorante".into()),
+        "reine-des-pres" => out.extend(["reine-des-prés", "ulmaire"].into_iter().map(String::from)),
+        "achillee-millefeuille" => out.extend(["achillée", "achillée millefeuille"].into_iter().map(String::from)),
+        "millepertuis-perfore" => out.push("millepertuis".into()),
+        "camomille-matricaire" => out.extend(["camomille", "camomille matricaire"].into_iter().map(String::from)),
+        "consoude-officinale" => out.extend(["consoude", "consoude officinale"].into_iter().map(String::from)),
+        "mauve-sylvestre" => out.push("mauve sylvestre".into()),
+        "souci-calendula" => out.extend(["souci officinal", "calendula"].into_iter().map(String::from)),
+        "thym-serpolet" => out.extend(["thym serpolet", "serpolet"].into_iter().map(String::from)),
+        "prele-des-champs" => out.extend(["prêle", "prêle des champs"].into_iter().map(String::from)),
+        "saule-osier" => out.extend(["osier", "saule des vanniers", "saule blanc"].into_iter().map(String::from)),
+        "lierre-grimpant" => out.push("lierre grimpant".into()),
+        "bouleau-verruqueux" => out.push("bouleau".into()),
+        "clematite-vigne-blanche" => out.extend(["clématite", "clématite vigne-blanche"].into_iter().map(String::from)),
+        "noyer-commun" => out.push("brou de noix".into()),
+        "amadouvier" => out.push("amadouvier".into()),
+        "chiendent-rampant" => out.extend(["chiendent", "chiendent rampant"].into_iter().map(String::from)),
+        "liseron-des-champs" => out.extend(["liseron", "liseron des champs", "liseron des haies"].into_iter().map(String::from)),
+        "rumex-patience" => out.extend(["rumex", "patience sauvage"].into_iter().map(String::from)),
+        _ => {}
+    }
+    out
+}
+
+fn crop_category_fr(cat: &str) -> &'static str {
+    match cat {
+        "racine" => "Légume-racine ou tubercule",
+        "feuille" => "Légume-feuille",
+        "fruit" => "Légume-fruit",
+        "graine" => "Légume-graine",
+        "bulbe" => "Légume-bulbe",
+        "vivace" => "Légume ou petit fruit vivace",
+        "aromatique" => "Plante aromatique",
+        _ => "Légume potager",
+    }
+}
+
+fn build_crop_summary_text(c: &CropEntry) -> String {
+    format!(
+        "{} de la famille des {} (niveau {}). Installation : {}. Espacement : {} · Soleil : {} · Eau : {}. Geste clé : {}",
+        crop_category_fr(&c.category),
+        c.family,
+        c.difficulty,
+        c.mode,
+        c.spacing,
+        c.sun_hours,
+        c.water_need,
+        c.key_gesture
+    )
+}
+
+fn build_fruit_summary_text(f: &FruitEntry) -> String {
+    format!(
+        "{} ({}, famille des {}, rusticité {}, {}). {} Geste clé : {}",
+        f.category_label,
+        f.latin_name,
+        f.family,
+        f.hardiness_label,
+        f.pollination_label,
+        f.summary,
+        f.key_gesture
+    )
+}
+
+fn build_animal_summary_text(a: &AnimalEntry) -> String {
+    format!(
+        "{} ({}). {} Geste clé : {}",
+        a.category_label, a.latin_name, a.role_summary, a.key_gesture
+    )
+}
+
+fn build_wild_plant_summary_text(w: &WildPlantEntry) -> String {
+    format!(
+        "Plante sauvage ({}, famille des {}) — {}. Identification : {} Usages : {}",
+        w.latin_name, w.family, w.edibility_label, w.identification, w.uses
+    )
+}
+
+fn build_lexicon_index_json(
+    matcher: &LexiconMatcher,
+    glossary: &[GlossaryEntry],
+    crops: &[CropEntry],
+    fruits: &[FruitEntry],
+    animals: &[AnimalEntry],
+    wild_plants: &[WildPlantEntry],
 ) -> String {
-    if text.trim().is_empty() {
-        return text.to_string();
-    }
-    let lower_text = text.to_lowercase();
-    // Guard: ensure char-length alignment between lower_text and text (true for standard French).
-    if lower_text.len() != text.len() {
-        return text.to_string();
-    }
+    let mut map = serde_json::Map::new();
 
-    for (pattern, case_sensitive, entry) in candidates {
-        if annotated_slugs.len() >= limit {
-            break;
-        }
-        if annotated_slugs.contains(entry.slug.as_str()) {
-            continue;
-        }
-        let haystack = if *case_sensitive {
-            text
-        } else {
-            lower_text.as_str()
-        };
-        let needle = if *case_sensitive {
-            pattern.clone()
-        } else {
-            pattern.to_lowercase()
-        };
-        if needle.len() != pattern.len() || needle.is_empty() {
-            continue;
-        }
-        let mut search_from = 0;
-        while let Some(rel_idx) = haystack[search_from..].find(&needle) {
-            let start = search_from + rel_idx;
-            let mut end = start + needle.len();
-            if !text.is_char_boundary(start) || !text.is_char_boundary(end) {
-                break;
-            }
-            let before_ok = text[..start]
-                .chars()
-                .next_back()
-                .map(|c| !is_word_char(c))
-                .unwrap_or(true);
-
-            // Allow optional French plural suffix ('s' or 'x') on words >= 4 chars
-            if !*case_sensitive && !needle.ends_with('s') && !needle.ends_with('x') {
-                if let Some(next_ch) = text[end..].chars().next() {
-                    if matches!(next_ch, 's' | 'S' | 'x' | 'X') {
-                        let after_plural_end = end + next_ch.len_utf8();
-                        let plural_boundary_ok = text[after_plural_end..]
-                            .chars()
-                            .next()
-                            .map(|c| !is_word_char(c))
-                            .unwrap_or(true);
-                        if plural_boundary_ok {
-                            end = after_plural_end;
-                        }
-                    }
-                }
-            }
-
-            let after_ok = text[end..]
-                .chars()
-                .next()
-                .map(|c| !is_word_char(c))
-                .unwrap_or(true);
-
-            if before_ok && after_ok {
-                annotated_slugs.insert(entry.slug.as_str());
-                let matched = &text[start..end];
-                let img_attr = if entry.image_url.is_empty() {
-                    String::new()
-                } else {
-                    format!(" data-glossary-img=\"{}\"", escape_html(&entry.image_url))
-                };
-                let btn = format!(
-                    "<button type=\"button\" class=\"glossary-inline-term\" data-glossary-slug=\"{}\" data-glossary-term=\"{}\" data-glossary-def=\"{}\" data-glossary-chapter=\"{}\" data-glossary-ch-num=\"{}\"{}>{}</button>",
-                    escape_html(&entry.slug),
-                    escape_html(&entry.term),
-                    escape_html(&entry.definition),
-                    escape_html(&entry.chapter_slug),
-                    escape_html(&entry.chapter_number),
-                    img_attr,
-                    matched
-                );
-                // Recursively scan both prefix and suffix so earlier terms in the node are not skipped
-                let prefix =
-                    replace_glossary_in_text(&text[..start], candidates, annotated_slugs, limit);
-                let suffix =
-                    replace_glossary_in_text(&text[end..], candidates, annotated_slugs, limit);
-                let mut result = String::with_capacity(prefix.len() + btn.len() + suffix.len());
-                result.push_str(&prefix);
-                result.push_str(&btn);
-                result.push_str(&suffix);
-                return result;
-            }
-            search_from = start + needle.len();
-        }
+    for g in glossary {
+        let key = format!("glossary:{}", g.slug);
+        map.insert(
+            key,
+            serde_json::json!({
+                "kind": "glossary",
+                "kind_label": format!("Glossaire · {}", g.category_label),
+                "slug": g.slug,
+                "title": g.term,
+                "image_url": g.image_url,
+                "body_html": g.definition_html,
+                "detail_url": format!("/glossaire#terme-{}", g.slug),
+                "detail_label": "Voir dans le glossaire →",
+                "chapter_slug": g.chapter_slug,
+                "chapter_number": g.chapter_number,
+            }),
+        );
     }
 
-    text.to_string()
+    for c in crops {
+        let key = format!("crop:{}", c.slug);
+        let summary_raw = build_crop_summary_text(c);
+        let body_html = matcher.annotate_html(&escape_html(&summary_raw), Some(("crop", &c.slug)));
+        map.insert(
+            key,
+            serde_json::json!({
+                "kind": "crop",
+                "kind_label": format!("Légume · {}", c.family),
+                "slug": c.slug,
+                "title": c.name,
+                "image_url": c.image_url,
+                "body_html": body_html,
+                "detail_url": format!("/legumes#legume-{}", c.slug),
+                "detail_label": "Voir la fiche légume →",
+                "chapter_slug": c.chapter_slug,
+                "chapter_number": c.chapter_number,
+            }),
+        );
+    }
+
+    for f in fruits {
+        let key = format!("fruit:{}", f.slug);
+        let summary_raw = build_fruit_summary_text(f);
+        let body_html = matcher.annotate_html(&escape_html(&summary_raw), Some(("fruit", &f.slug)));
+        map.insert(
+            key,
+            serde_json::json!({
+                "kind": "fruit",
+                "kind_label": format!("Fruit · {}", f.category_label),
+                "slug": f.slug,
+                "title": f.name,
+                "image_url": f.image_url,
+                "body_html": body_html,
+                "detail_url": format!("/fruits#fruit-{}", f.slug),
+                "detail_label": "Voir la fiche fruit →",
+                "chapter_slug": f.chapter_slug,
+                "chapter_number": f.chapter_number,
+            }),
+        );
+    }
+
+    for a in animals {
+        let key = format!("animal:{}", a.slug);
+        let summary_raw = build_animal_summary_text(a);
+        let body_html =
+            matcher.annotate_html(&escape_html(&summary_raw), Some(("animal", &a.slug)));
+        map.insert(
+            key,
+            serde_json::json!({
+                "kind": "animal",
+                "kind_label": format!("Animal · {}", a.category_label),
+                "slug": a.slug,
+                "title": a.name,
+                "image_url": a.image_url,
+                "body_html": body_html,
+                "detail_url": format!("/animaux#animal-{}", a.slug),
+                "detail_label": "Voir la fiche animal →",
+                "chapter_slug": a.chapter_slug,
+                "chapter_number": a.chapter_number,
+            }),
+        );
+    }
+
+    for w in wild_plants {
+        let key = format!("wild_plant:{}", w.slug);
+        let summary_raw = build_wild_plant_summary_text(w);
+        let body_html =
+            matcher.annotate_html(&escape_html(&summary_raw), Some(("wild_plant", &w.slug)));
+        map.insert(
+            key,
+            serde_json::json!({
+                "kind": "wild_plant",
+                "kind_label": format!("Plante sauvage · {}", w.category_label),
+                "slug": w.slug,
+                "title": w.name,
+                "image_url": w.image_url,
+                "body_html": body_html,
+                "detail_url": format!("/plantes-sauvages#sauvage-{}", w.slug),
+                "detail_label": "Voir la fiche plante sauvage →",
+                "chapter_slug": w.chapter_slug,
+                "chapter_number": w.chapter_number,
+            }),
+        );
+    }
+
+    serde_json::Value::Object(map).to_string()
 }
 
 fn resolve_crop_slug(label: &str, valid_slugs: &HashSet<String>) -> Option<String> {
@@ -2531,9 +3315,12 @@ fn resolve_animal_slug(label: &str, valid_slugs: &HashSet<String>) -> Option<Str
         "abeille" | "abeilles" => "abeille-domestique",
         "osmie" | "osmies" => "osmie-rousse",
         "bourdon" | "bourdons" => "bourdon-terrestre",
-        "ver-de-terre" | "vers-de-terre" | "lombric" | "ver-de-terre-anecique" => {
-            "ver-de-terre-anecique"
-        }
+        "ver-de-terre"
+        | "vers-de-terre"
+        | "lombric"
+        | "ver-de-terre-anecique"
+        | "ver-de-terre-aneciques-epiges-endoges" => "ver-de-terre-anecique",
+        "nematode-auxiliaire-vs-parasite" | "nematodes" => "nematode",
         "coccinelle-a-sept-points" | "coccinelles" => "coccinelle",
         "syrphe-ceinture" | "syrphes" => "syrphe",
         "chrysope-verte" | "chrysopes" => "chrysope",
@@ -2572,7 +3359,7 @@ mod tests {
     }
 
     #[test]
-    fn annotate_inline_glossary_matches_plurals_and_short_acronyms() {
+    fn lexicon_matcher_links_repeated_occurrences_plurals_and_conjugations() {
         let glossary = vec![
             GlossaryEntry {
                 slug: "mycorhize".into(),
@@ -2586,6 +3373,7 @@ mod tests {
                 image_url: "/static/img/reseau-mycorhizes.webp?v=test".into(),
                 aliases: vec![],
                 initial_letter: "M".into(),
+                definition_html: String::new(),
             },
             GlossaryEntry {
                 slug: "faim-d-azote".into(),
@@ -2599,6 +3387,7 @@ mod tests {
                 image_url: String::new(),
                 aliases: vec![],
                 initial_letter: "F".into(),
+                definition_html: String::new(),
             },
             GlossaryEntry {
                 slug: "ph-du-sol".into(),
@@ -2612,14 +3401,51 @@ mod tests {
                 image_url: String::new(),
                 aliases: vec!["pH".into()],
                 initial_letter: "P".into(),
+                definition_html: String::new(),
+            },
+            GlossaryEntry {
+                slug: "occultation".into(),
+                term: "Occultation".into(),
+                category_key: "gestes".into(),
+                category_label: "Outils & Gestes".into(),
+                definition: "Priver l'herbe de lumière.".into(),
+                chapter_number: "3.1".into(),
+                chapter_slug: "tracer-une-planche".into(),
+                image: String::new(),
+                image_url: String::new(),
+                aliases: vec!["occulter".into()],
+                initial_letter: "O".into(),
+                definition_html: String::new(),
+            },
+            GlossaryEntry {
+                slug: "repiquage".into(),
+                term: "Repiquage".into(),
+                category_key: "gestes".into(),
+                category_label: "Outils & Gestes".into(),
+                definition: "Replanter un jeune plant.".into(),
+                chapter_number: "5.2".into(),
+                chapter_slug: "semis-en-godets".into(),
+                image: String::new(),
+                image_url: String::new(),
+                aliases: vec!["repiquer".into()],
+                initial_letter: "R".into(),
+                definition_html: String::new(),
             },
         ];
-        let html = "<p>La faim d\u{2019}azote et les mycorhizes aident la plante quand le pH est neutre (pas le philo).</p>";
-        let out = annotate_inline_glossary(html, "le-sol-vivant", &glossary);
-        assert!(out.contains("data-glossary-img=\"/static/img/reseau-mycorhizes.webp?v=test\""));
-        assert!(out.contains(">faim d\u{2019}azote</button>"));
-        assert!(out.contains(">mycorhizes</button>"));
-        assert!(out.contains(">pH</button>"));
+        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[]);
+        let html = "<p>La faim d\u{2019}azote et les mycorhizes aident la plante quand le pH est neutre (pas le philo). Plus loin, les mycorhizes reviennent quand vous occultez et repiquez une planche occultée.</p>";
+        let out = matcher.annotate_html(html, None);
+        assert!(out.contains("data-ref-kind=\"glossary\" data-ref-slug=\"faim-d-azote\">faim d\u{2019}azote</button>"));
+        assert_eq!(out.matches(">mycorhizes</button>").count(), 2);
+        assert!(out.contains("data-ref-slug=\"ph-du-sol\">pH</button>"));
         assert!(out.contains("(pas le philo)"));
+        assert!(out.contains("data-ref-slug=\"occultation\">occultez</button>"));
+        assert!(out.contains("data-ref-slug=\"occultation\">occultée</button>"));
+        assert!(out.contains("data-ref-slug=\"repiquage\">repiquez</button>"));
+
+        // Self-exclusion avoids linking a term inside its own definition
+        let self_out = matcher.annotate_html("Les mycorhizes et le pH.", Some(("glossary", "mycorhize")));
+        assert!(!self_out.contains("data-ref-slug=\"mycorhize\""));
+        assert!(self_out.contains("data-ref-slug=\"ph-du-sol\""));
     }
 }

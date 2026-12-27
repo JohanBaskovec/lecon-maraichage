@@ -382,23 +382,114 @@ figure.has-zoom-hint:hover .zoom-hint {
   color: var(--forest-deep);
 }
 
+.glossary-inline-term.glossary-kind-crop,
+.glossary-inline-term.glossary-kind-fruit {
+  text-decoration-color: rgba(154, 102, 34, 0.55);
+}
+
+.glossary-inline-term.glossary-kind-animal {
+  text-decoration-color: rgba(140, 59, 43, 0.5);
+}
+
+.glossary-inline-term.glossary-kind-wild_plant {
+  text-decoration-color: rgba(58, 107, 68, 0.55);
+}
+
 .glossary-popover {
   position: fixed;
   z-index: 1050;
   max-width: calc(100vw - 24px);
-  max-height: 75vh;
+  max-height: 78vh;
   overflow-y: auto;
   background: var(--card);
   border: 1.5px solid var(--forest);
   border-radius: var(--radius-md);
-  padding: 0.95rem 1.05rem;
+  padding: 0.85rem 1.05rem 0.95rem;
   box-shadow: 0 14px 36px rgba(25, 22, 16, 0.24);
   font-size: 0.92rem;
-  line-height: 1.52;
+  line-height: 1.54;
+  transition: opacity 0.14s ease, filter 0.14s ease, box-shadow 0.14s ease;
+}
+
+.glossary-popover.is-under-popover {
+  opacity: 0.92;
+  filter: saturate(0.85);
+  box-shadow: 0 8px 22px rgba(25, 22, 16, 0.16);
+}
+
+.glossary-popover.is-top-popover {
+  box-shadow: 0 18px 44px rgba(20, 17, 12, 0.3);
 }
 
 .glossary-popover[hidden] {
   display: none;
+}
+
+.glossary-popover-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.glossary-popover-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+}
+
+.glossary-popover-badge.badge-kind-crop,
+.glossary-popover-badge.badge-kind-fruit {
+  background: var(--ochre-tint, #f5ead6);
+  color: var(--ochre-deep, #7a4f12);
+}
+
+.glossary-popover-badge.badge-kind-animal {
+  background: rgba(140, 59, 43, 0.12);
+  color: #7d3122;
+}
+
+.glossary-popover-badge.badge-kind-wild_plant {
+  background: rgba(47, 89, 56, 0.13);
+  color: var(--forest-deep);
+}
+
+.glossary-popover-depth {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--ink-muted, var(--ink-soft));
+}
+
+.glossary-popover-controls {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.glossary-popover-close-all {
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink-soft);
+  border-radius: var(--radius-sm);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.18rem 0.48rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.glossary-popover-close-all:hover {
+  background: var(--forest-tint);
+  color: var(--forest-deep);
+  border-color: var(--forest);
 }
 
 .glossary-popover-head {
@@ -411,7 +502,7 @@ figure.has-zoom-hint:hover .zoom-hint {
 
 .glossary-popover-head strong {
   font-family: var(--font-serif);
-  font-size: 1.02rem;
+  font-size: 1.05rem;
   color: var(--forest-deep);
 }
 
@@ -427,7 +518,8 @@ figure.has-zoom-hint:hover .zoom-hint {
   touch-action: manipulation;
 }
 
-.glossary-popover p {
+.glossary-popover p,
+.glossary-popover-body {
   margin: 0 0 0.7rem;
   color: var(--ink);
 }
@@ -455,10 +547,10 @@ figure.has-zoom-hint:hover .zoom-hint {
   .glossary-popover {
     left: 12px !important;
     right: 12px !important;
-    bottom: 14px !important;
+    bottom: 14px;
     top: auto !important;
     width: auto !important;
-    padding: 1rem 1.1rem;
+    padding: 0.95rem 1.05rem;
     box-shadow: 0 10px 40px rgba(20, 18, 14, 0.34);
   }
 }

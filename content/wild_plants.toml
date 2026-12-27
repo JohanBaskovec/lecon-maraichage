@@ -836,3 +836,77 @@ toxic_lookalikes = ["Polypore marginé (Fomitopsis pinicola — sur résineux, m
 safety_warning = "Champignon non toxique mais immangeable (consistance ligneuse). Une fois allumé, l'amadou se consume très lentement sans flamme : éteindre soigneusement dans une boîte métallique étanche (étouffement) pour éviter tout départ de feu."
 chapter_slug = "faire-un-feu-et-rechauds"
 chapter_number = "22.1"
+
+# ---------- 5. Adventices vivaces & bio-indicatrices incontournables du potager (3 espèces) ----------
+
+[[wild_plants]]
+slug = "chiendent-rampant"
+name = "Chiendent rampant (Chiendent officinal)"
+latin_name = "Elymus repens (ex-Agropyron repens)"
+family = "Poacées (Graminées)"
+category = "medicinal-soin"
+category_label = "Soin, tisanes & baumes"
+edibility = "cuisson-obligatoire"
+edibility_label = "Tisane de rhizomes (et bio-indicatrice majeure)"
+difficulty = "facile"
+image = "sauvage-chiendent-rampant.webp"
+harvest_months = [3, 4, 5, 9, 10, 11]
+flower_months = [6, 7, 8]
+parts_used = "Rhizomes blancs souterrains (nettoyés et séchés pour infusion) ; plante entière comme bio-indicatrice"
+habitat = "Sols lourds, compactés, tassés ou travaillés au motoculteur, bordures de potager et vieilles prairies (Ch. 19.1 & 19.3)"
+identification = "Graminée vivace à feuilles vert glauque légèrement rugueuses munies de deux petites oreillettes embrassant la tige ; épi aplati ressemblant à un fin épi de blé ; longs rhizomes souterrains blanc ivoire articulés, rigides et très pointus à leur extrémité."
+uses = "Au potager, le chiendent est l'adventice vivace type qu'il ne faut JAMAIS hacher au motoculteur (chaque fragment de 2 cm redonne un pied !). En herboristerie traditionnelle, ses rhizomes lavés, séchés et bouillis donnent une tisane douce, légèrement sucrée et diurétique (riche en triticin et silice)."
+preparation = "Pour le jardin : extraire délicatement les rhizomes entiers à la fourche-bêche en terre ressuyée sans les briser, ou pratiquer une occultation longue (4 à 8 mois sous bâche opaque) ; ne jamais jeter les rhizomes frais dans un compost froid. Pour la tisane : laver, couper en tronçons, faire bouillir 1 min, jeter cette première eau (amertume), puis décoction 10 min."
+toxic_lookalikes = ["Ivraie vivace (Lolium perenne, sans rhizomes blancs traçants)", "Chiendent pied-de-poule (Cynodon dactylon, épis en doigts rayonnants, également non toxique)"]
+safety_warning = "Plante non toxique. Au potager, tout travail rotatif (motobineuse) la multiplie par dix : séchez les rhizomes arrachés plusieurs semaines au soleil sur du béton avant de les composter ou les brûler."
+chapter_slug = "vaincre-adventices-vivaces"
+chapter_number = "19.3"
+aliases = ["chiendent", "chiendent rampant", "chiendent officinal"]
+
+[[wild_plants]]
+slug = "liseron-des-champs"
+name = "Liseron des champs & Liseron des haies"
+latin_name = "Convolvulus arvensis / Calystegia sepium"
+family = "Convolvulacées"
+category = "utilitaire-artisanat"
+category_label = "Vannerie, feu & artisanat"
+edibility = "externe-utilitaire"
+edibility_label = "Non comestible (purgatif) · Bio-indicatrice & vannerie souple"
+difficulty = "facile"
+image = "sauvage-liseron-des-champs.webp"
+harvest_months = [5, 6, 7, 8, 9, 10]
+flower_months = [5, 6, 7, 8, 9]
+parts_used = "Longues tiges volubiles souples (liens de jardin éphémères) ; observation bio-indicatrice"
+habitat = "Sols compactés, riches en azote ou ayant reçu des excès de matière organique mal décomposée (Ch. 19.1 & 19.3)"
+identification = "Tiges rampantes ou grimpantes s'enroulant toujours en spirale dans le sens inverse des aiguilles d'une montre ; feuilles alternes en fer de lance (hastées) ; fleurs en entonnoir (trompette) blanches ou rayées de rose pâle s'ouvrant le matin."
+uses = "Bio-indicateur précieux d'un sol tassé et saturé en nitrates ou en matière organique mal aérée. Ses longues tiges flexibles servent parfois de liens rapides sur le terrain ; ses fleurs nourrissent syrphes et petits pollinisateurs."
+preparation = "Au potager, ne jamais passer la motobineuse (chaque morceau de rhizome blanc régénère un pied depuis 1 à 2 m de profondeur !). Épuiser les réserves en arrachant les repousses toutes les 2 semaines avant qu'elles n'atteignent 4–5 feuilles, puis couvrir par un engrais vert dense ou une occultation longue."
+toxic_lookalikes = ["Renouée liseron (Fallopia convolvulus, annuelle à petites fleurs verdâtres discrètes sans corolle en entonnoir)", "Taminier / Herbe aux femmes battues (Dioscorea communis, baies rouges TOXIQUE)"]
+safety_warning = "NE PAS CONSOMMER : toute la plante (et surtout les rhizomes) contient des résines purgatives irritantes (convolvuline, jalapine) et des alcaloïdes tropaniques. Ne jamais mettre ses racines vivantes au compost domestique."
+chapter_slug = "vaincre-adventices-vivaces"
+chapter_number = "19.3"
+aliases = ["liseron", "liserons", "liseron des champs", "liseron des haies"]
+
+[[wild_plants]]
+slug = "rumex-patience"
+name = "Rumex (Patience crépue & Patience à feuilles obtuses)"
+latin_name = "Rumex crispus / Rumex obtusifolius"
+family = "Polygonacées"
+category = "comestible-feuilles"
+category_label = "Feuilles & légumes sauvages"
+edibility = "cuisson-obligatoire"
+edibility_label = "Jeunes feuilles cuites avec modération (acide oxalique) · Bio-indicatrice"
+difficulty = "facile"
+image = "sauvage-rumex-patience.webp"
+harvest_months = [3, 4, 5, 9, 10]
+flower_months = [5, 6, 7, 8]
+parts_used = "Très jeunes feuilles tendres du cœur (en faible quantité, cuites), tiges à frotter sur piqûres d'ortie, graines sèches"
+habitat = "Sols compactés, lourds, argileux, humides ou hydromorphes, prairies surpâturées et bordures de potager (Ch. 19.1)"
+identification = "Grande rosette basale de feuilles allongées (bord ondulé chez R. crispus, très larges et arrondies chez R. obtusifolius) souvent nervurées de rougeâtre ; puissante racine pivotante jaune-brun très profonde ; haute hampe dressée couverte de milliers de petits fruits ailés brun-rouille en été."
+uses = "Bio-indicateur classique d'un sol tassé, engorgé ou manquant d'aération. Ses toutes jeunes pousses printanières, blanchies à l'eau bouillante, se cuisinent comme des épinards acidulés ; froissée sur la peau, sa feuille fraîche apaise aussi une piqûre d'ortie (comme le plantain)."
+preparation = "Au jardin, empêchez absolument la montée à graines (un seul pied produit jusqu'à 40 000 graines viables des décennies !) et extrayez le haut de la racine pivotante sur 15–20 cm à la fourche-bêche en sol humide, ou coupez régulièrement au collet pour l'épuiser. En cuisine, blanchir les jeunes feuilles et jeter l'eau de cuisson."
+toxic_lookalikes = ["Arum tacheté (jeunes feuilles en flèche tachées de noir, TOXIQUE)", "Colchique (feuilles charnues à nervures parallèles, MORTEL)"]
+safety_warning = "Riche en acide oxalique (comme l'oseille et les feuilles de rhubarbe) : consommer uniquement très jeune, cuit en jetant l'eau de cuisson, et toujours en petite quantité (à éviter en cas de calculs rénaux ou d'arthrite)."
+chapter_slug = "plantes-bio-indicatrices-atlas"
+chapter_number = "19.1"
+aliases = ["rumex", "patience sauvage", "patience crépue"]

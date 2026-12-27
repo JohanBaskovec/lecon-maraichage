@@ -163,7 +163,7 @@
           </span>
         </header>
 
-        <p class="crop-mode"><strong>Atout au verger :</strong> {{ f.summary }}</p>
+        <p class="crop-mode"><strong>Atout au verger :</strong> {{ f.summary_html|safe }}</p>
 
         <div class="crop-calendar-strip" data-fruit-cal="{{ f.slug }}" aria-label="Calendrier de plantation, taille et récolte">
           <div class="crop-cal-legend">

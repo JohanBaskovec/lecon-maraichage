@@ -240,137 +240,293 @@ export function initGlobalSearch() {
   });
 }
 
-/* ---------- 3. Inline Glossary Tooltips inside Chapters ---------- */
+/* ---------- 3. Inline Lexicon Tooltips (Glossary, Crops, Fruits, Animals & Wild Plants) with Infinite Stacking ---------- */
 
 export function initInlineGlossaryTooltips() {
-  const prose = document.querySelector(".chapter-article .prose, .science-page, .crops-page, .fruits-page, .animals-page, .wild-plants-page, .diagnostic-page");
-  if (!prose) return;
+  if (!document.querySelector(".glossary-inline-term")) return;
 
-  const popover = document.createElement("div");
-  popover.className = "glossary-popover";
-  popover.id = "glossary-popover";
-  popover.hidden = true;
-  popover.setAttribute("role", "dialog");
-  popover.setAttribute("aria-label", "Définition du glossaire");
-  popover.innerHTML = `
-    <div class="glossary-popover-head">
-      <strong id="gp-pop-term"></strong>
-      <button type="button" class="glossary-popover-close" aria-label="Fermer la définition">✕</button>
-    </div>
-    <img id="gp-pop-img" class="glossary-popover-thumb" alt="" loading="lazy" decoding="async" hidden>
-    <p id="gp-pop-def"></p>
-    <div class="glossary-popover-links">
-      <a id="gp-pop-glossary-link" href="/glossaire">Voir dans le glossaire →</a>
-      <a id="gp-pop-chapter-link" href="/" hidden></a>
-    </div>
-  `;
-  document.body.appendChild(popover);
+  let lexiconCache = null;
+  let lexiconPromise = null;
+  const stack = [];
+  let baseScrollY = 0;
 
-  const termEl = popover.querySelector("#gp-pop-term");
-  const imgEl = popover.querySelector("#gp-pop-img");
-  const defEl = popover.querySelector("#gp-pop-def");
-  const linkEl = popover.querySelector("#gp-pop-glossary-link");
-  const chLinkEl = popover.querySelector("#gp-pop-chapter-link");
-  const closeBtn = popover.querySelector(".glossary-popover-close");
-  let activeTrigger = null;
-  let openScrollY = 0;
+  async function loadLexicon() {
+    if (lexiconCache) return lexiconCache;
+    if (!lexiconPromise) {
+      lexiconPromise = fetch("/lexique-index.json")
+        .then((res) => (res.ok ? res.json() : {}))
+        .then((data) => {
+          lexiconCache = data && typeof data === "object" ? data : {};
+          return lexiconCache;
+        })
+        .catch(() => {
+          lexiconCache = {};
+          return lexiconCache;
+        });
+    }
+    return lexiconPromise;
+  }
 
-  function closePopover() {
-    popover.hidden = true;
-    if (activeTrigger) {
-      activeTrigger.setAttribute("aria-expanded", "false");
-      activeTrigger = null;
+  function closeTop() {
+    const item = stack.pop();
+    if (!item) return;
+    item.el.remove();
+    if (item.trigger) {
+      item.trigger.setAttribute("aria-expanded", "false");
+    }
+    updateStackVisuals();
+    if (item.trigger && typeof item.trigger.focus === "function" && document.contains(item.trigger)) {
+      item.trigger.focus({ preventScroll: true });
     }
   }
 
-  function openPopover(btn) {
-    if (activeTrigger === btn && !popover.hidden) {
-      closePopover();
-      return;
+  function closeAbove(index) {
+    while (stack.length > index + 1) {
+      const item = stack.pop();
+      item.el.remove();
+      if (item.trigger) item.trigger.setAttribute("aria-expanded", "false");
     }
-    if (activeTrigger) activeTrigger.setAttribute("aria-expanded", "false");
-    activeTrigger = btn;
-    openScrollY = window.scrollY;
-    btn.setAttribute("aria-expanded", "true");
+    updateStackVisuals();
+  }
 
-    const termLabel = btn.dataset.glossaryTerm || btn.textContent;
-    termEl.textContent = termLabel;
-    const imgSrc = btn.dataset.glossaryImg || "";
-    if (imgSrc) {
-      imgEl.src = imgSrc;
-      imgEl.alt = termLabel;
-      imgEl.hidden = false;
-    } else {
-      imgEl.hidden = true;
-      imgEl.removeAttribute("src");
-      imgEl.alt = "";
+  function closeAll() {
+    const firstTrigger = stack[0]?.trigger || null;
+    while (stack.length > 0) {
+      const item = stack.pop();
+      item.el.remove();
+      if (item.trigger) item.trigger.setAttribute("aria-expanded", "false");
     }
-    defEl.textContent = btn.dataset.glossaryDef || "";
-    linkEl.href = `/glossaire#terme-${encodeURIComponent(btn.dataset.glossarySlug || "")}`;
-
-    const targetSlug = btn.dataset.glossaryChapter || "";
-    const targetNum = btn.dataset.glossaryChNum || "";
-    const currentPath = window.location.pathname;
-    if (targetSlug && currentPath !== `/cours/${targetSlug}`) {
-      chLinkEl.href = `/cours/${encodeURIComponent(targetSlug)}`;
-      chLinkEl.textContent = targetNum ? `Expliqué au Ch. ${targetNum} →` : "Voir le chapitre →";
-      chLinkEl.hidden = false;
-    } else {
-      chLinkEl.hidden = true;
+    if (firstTrigger && typeof firstTrigger.focus === "function" && document.contains(firstTrigger)) {
+      firstTrigger.focus({ preventScroll: true });
     }
+  }
 
-    popover.hidden = false;
+  function updateStackVisuals() {
+    stack.forEach((item, idx) => {
+      const isTop = idx === stack.length - 1;
+      item.el.style.zIndex = String(1050 + idx * 4);
+      item.el.classList.toggle("is-top-popover", isTop);
+      item.el.classList.toggle("is-under-popover", !isTop);
+      const closeAllBtn = item.el.querySelector(".glossary-popover-close-all");
+      if (closeAllBtn) closeAllBtn.hidden = stack.length < 2;
+      const depthEl = item.el.querySelector(".glossary-popover-depth");
+      if (depthEl) {
+        depthEl.hidden = stack.length < 2;
+        depthEl.textContent = `Fenêtre ${idx + 1}/${stack.length}`;
+      }
+    });
+  }
+
+  function positionPopover(popover, triggerBtn, parentPopover, depth) {
     const isMobileSheet = window.innerWidth <= 640;
     if (isMobileSheet) {
       popover.style.width = "";
       popover.style.left = "";
       popover.style.top = "";
+      const lift = Math.min(depth * 10, 60);
+      popover.style.bottom = `${14 + lift}px`;
       return;
     }
 
-    const rect = btn.getBoundingClientRect();
-    const popW = Math.min(360, window.innerWidth - 24);
+    const popW = Math.min(390, window.innerWidth - 24);
     popover.style.width = `${popW}px`;
-    const popH = popover.offsetHeight || 160;
-    const left = Math.max(12, Math.min(window.innerWidth - popW - 12, rect.left + rect.width / 2 - popW / 2));
-    const spaceBelow = window.innerHeight - rect.bottom;
-    const rawTop = spaceBelow > popH + 16 ? rect.bottom + 8 : rect.top - popH - 8;
-    const top = Math.max(12, Math.min(window.innerHeight - popH - 12, rawTop));
-    popover.style.left = `${left}px`;
-    popover.style.top = `${top}px`;
+    const popH = Math.min(popover.offsetHeight || 220, window.innerHeight - 24);
+
+    let left;
+    let top;
+    if (parentPopover) {
+      const pRect = parentPopover.getBoundingClientRect();
+      const step = 22;
+      left = pRect.left + step;
+      top = pRect.top + step;
+      if (left + popW > window.innerWidth - 12) {
+        left = Math.max(12, 24 + ((depth * 18) % Math.max(40, window.innerWidth - popW - 48)));
+      }
+      if (top + popH > window.innerHeight - 12) {
+        top = Math.max(12, 24 + ((depth * 18) % Math.max(40, window.innerHeight - popH - 48)));
+      }
+    } else {
+      const rect = triggerBtn.getBoundingClientRect();
+      left = Math.max(12, Math.min(window.innerWidth - popW - 12, rect.left + rect.width / 2 - popW / 2));
+      const spaceBelow = window.innerHeight - rect.bottom;
+      const rawTop = spaceBelow > popH + 16 ? rect.bottom + 8 : rect.top - popH - 8;
+      top = Math.max(12, Math.min(window.innerHeight - popH - 12, rawTop));
+    }
+
+    popover.style.left = `${Math.round(left)}px`;
+    popover.style.top = `${Math.round(top)}px`;
+    popover.style.bottom = "";
   }
 
-  prose.addEventListener("click", (e) => {
-    const btn = e.target.closest(".glossary-inline-term");
-    if (!btn) return;
-    e.preventDefault();
-    e.stopPropagation();
-    openPopover(btn);
-  });
+  function resolveEntrySyncFallback(btn) {
+    if (!btn.dataset.glossaryTerm && !btn.dataset.glossaryDef) return null;
+    const slug = btn.dataset.glossarySlug || "";
+    return {
+      kind: "glossary",
+      kind_label: "Glossaire",
+      slug,
+      title: btn.dataset.glossaryTerm || btn.textContent,
+      image_url: btn.dataset.glossaryImg || "",
+      body_html: escapeHtml(btn.dataset.glossaryDef || ""),
+      detail_url: `/glossaire#terme-${encodeURIComponent(slug)}`,
+      detail_label: "Voir dans le glossaire →",
+      chapter_slug: btn.dataset.glossaryChapter || "",
+      chapter_number: btn.dataset.glossaryChNum || "",
+    };
+  }
 
-  closeBtn.addEventListener("click", () => {
-    const prev = activeTrigger;
-    closePopover();
-    prev?.focus({ preventScroll: true });
-  });
+  async function openForTrigger(btn) {
+    const parentEl = btn.closest(".glossary-popover");
+    const parentIdx = parentEl ? stack.findIndex((s) => s.el === parentEl) : -1;
+
+    // Toggle off if clicking the exact active trigger of the top popover
+    if (stack.length > 0 && stack[stack.length - 1].trigger === btn) {
+      closeTop();
+      return;
+    }
+
+    if (parentIdx === -1) {
+      // Triggered from the main page: reset stack
+      while (stack.length > 0) {
+        const old = stack.pop();
+        old.el.remove();
+        if (old.trigger) old.trigger.setAttribute("aria-expanded", "false");
+      }
+      baseScrollY = window.scrollY;
+    } else {
+      // Triggered inside an existing popover: stack on top of that popover
+      closeAbove(parentIdx);
+    }
+
+    const refKind = btn.dataset.refKind || "glossary";
+    const refSlug = btn.dataset.refSlug || btn.dataset.glossarySlug || "";
+    const key = `${refKind}:${refSlug}`;
+
+    let entry = lexiconCache?.[key] || null;
+    if (!entry && refSlug) {
+      const index = await loadLexicon();
+      entry = index[key] || null;
+    }
+    if (!entry) {
+      entry = resolveEntrySyncFallback(btn);
+    }
+    if (!entry) return;
+
+    const depth = stack.length;
+    const popover = document.createElement("div");
+    popover.className = `glossary-popover glossary-popover-kind-${entry.kind || "glossary"}`;
+    popover.setAttribute("role", "dialog");
+    popover.setAttribute("aria-label", entry.title || "Définition");
+
+    const currentPath = window.location.pathname;
+    const showChapterLink =
+      entry.chapter_slug && currentPath !== `/cours/${entry.chapter_slug}`;
+    const chLabel = entry.chapter_number
+      ? `Expliqué au Ch. ${escapeHtml(entry.chapter_number)} →`
+      : "Voir le chapitre →";
+
+    popover.innerHTML = `
+      <div class="glossary-popover-meta">
+        <span class="glossary-popover-badge badge-kind-${escapeHtml(entry.kind || "glossary")}">${escapeHtml(entry.kind_label || "Glossaire")}</span>
+        <span class="glossary-popover-depth" hidden></span>
+        <div class="glossary-popover-controls">
+          <button type="button" class="glossary-popover-close-all" title="Fermer toutes les fenêtres" hidden>Tout fermer</button>
+          <button type="button" class="glossary-popover-close" aria-label="Fermer cette fenêtre">✕</button>
+        </div>
+      </div>
+      <div class="glossary-popover-head">
+        <strong>${escapeHtml(entry.title || btn.textContent || "")}</strong>
+      </div>
+      ${
+        entry.image_url
+          ? `<img class="glossary-popover-thumb" src="${escapeHtml(entry.image_url)}" alt="${escapeHtml(entry.title || "")}" loading="lazy" decoding="async">`
+          : ""
+      }
+      <div class="glossary-popover-body">${entry.body_html || ""}</div>
+      <div class="glossary-popover-links">
+        ${
+          entry.detail_url
+            ? `<a href="${escapeHtml(entry.detail_url)}">${escapeHtml(entry.detail_label || "Voir la fiche →")}</a>`
+            : ""
+        }
+        ${
+          showChapterLink
+            ? `<a href="/cours/${encodeURIComponent(entry.chapter_slug)}">${chLabel}</a>`
+            : ""
+        }
+      </div>
+    `;
+
+    document.body.appendChild(popover);
+    btn.setAttribute("aria-expanded", "true");
+    stack.push({ el: popover, trigger: btn, key });
+    updateStackVisuals();
+    positionPopover(popover, btn, parentIdx >= 0 ? stack[parentIdx].el : null, depth);
+
+    popover.querySelector(".glossary-popover-close")?.addEventListener("click", (ev) => {
+      ev.stopPropagation();
+      const idx = stack.findIndex((s) => s.el === popover);
+      if (idx === stack.length - 1) {
+        closeTop();
+      } else if (idx >= 0) {
+        closeAbove(idx - 1);
+      }
+    });
+
+    popover.querySelector(".glossary-popover-close-all")?.addEventListener("click", (ev) => {
+      ev.stopPropagation();
+      closeAll();
+    });
+  }
+
+  // Prefetch lexicon on first hover/focus over any inline term for instant first click
+  let prefetched = false;
+  const prefetchOnce = (e) => {
+    if (prefetched) return;
+    if (e.target && e.target.closest && e.target.closest(".glossary-inline-term")) {
+      prefetched = true;
+      loadLexicon();
+    }
+  };
+  document.addEventListener("pointerenter", prefetchOnce, true);
+  document.addEventListener("focusin", prefetchOnce, true);
 
   document.addEventListener("click", (e) => {
-    if (!popover.hidden && !popover.contains(e.target) && !e.target.closest(".glossary-inline-term")) {
-      closePopover();
+    const btn = e.target.closest?.(".glossary-inline-term");
+    if (btn) {
+      e.preventDefault();
+      e.stopPropagation();
+      openForTrigger(btn);
+      return;
+    }
+
+    if (stack.length === 0) return;
+
+    const clickedPopover = e.target.closest?.(".glossary-popover");
+    if (!clickedPopover) {
+      closeAll();
+      return;
+    }
+
+    // Clicking inside a lower popover brings it back to top by closing windows above it
+    const idx = stack.findIndex((s) => s.el === clickedPopover);
+    if (idx >= 0 && idx < stack.length - 1) {
+      closeAbove(idx);
     }
   });
+
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && !popover.hidden) {
-      const prev = activeTrigger;
-      closePopover();
-      prev?.focus({ preventScroll: true });
+    if (e.key === "Escape" && stack.length > 0) {
+      e.preventDefault();
+      closeTop();
     }
   });
+
   window.addEventListener(
     "scroll",
     () => {
-      if (!popover.hidden && Math.abs(window.scrollY - openScrollY) > 65) {
-        closePopover();
+      if (stack.length === 1 && Math.abs(window.scrollY - baseScrollY) > 120) {
+        closeAll();
       }
     },
     { passive: true }

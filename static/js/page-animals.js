@@ -223,6 +223,7 @@ function initAnimalsDirectory() {
     const goalSet = GOAL_SLUGS[goal] || null;
 
     const matching = animals.filter((a) => {
+      if (a.category === "ravageurs") return false;
       const rankOk = (SCALE_RANK[a.scale] || 1) <= maxRank;
       const goalOk = !goalSet || goalSet.has(a.slug);
       return rankOk && goalOk;

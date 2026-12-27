@@ -9,7 +9,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Mode de culture officiel interdisant tout engrais chimique de synthèse, herbicide, pesticide de synthèse et OGM, reposant sur la fertilité du sol vivant, les rotations et les semences biologiques."
 chapter_number = "5.1"
 chapter_slug = "lire-un-sachet-et-semer"
-aliases = ["AB"]
+aliases = ["AB", "agriculture biologique"]
 
 [[entries]]
 slug = "adivalor-spanc"
@@ -64,17 +64,6 @@ chapter_slug = "comment-pousse-une-plante"
 image = "glossaire-albumen.webp"
 
 [[entries]]
-slug = "aleurode-noctuelle"
-term = "Aleurode (mouche blanche) & noctuelle"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Deux ravageurs fréquents au potager : l'aleurode est un minuscule insecte piqueur blanc qui s'envole en nuage sous les feuilles de choux ou tomates (surtout sous serre chaude) ; la noctuelle est un papillon nocturne dont la chenille grise ronge le collet des jeunes plants la nuit ou perfore les tomates et salades."
-chapter_number = "18.3"
-chapter_slug = "biocontrole-pnpp-preuves"
-image = "glossaire-aleurode-noctuelle.webp"
-aliases = ["aleurode", "aleurodes", "mouche blanche", "noctuelle", "noctuelles"]
-
-[[entries]]
 slug = "allelopathie"
 term = "Allélopathie"
 category_key = "ecologie"
@@ -106,16 +95,6 @@ chapter_slug = "maladies-et-diagnostics"
 image = "glossaire-alternariose.webp"
 
 [[entries]]
-slug = "altise"
-term = "Altise (puce de terre)"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Minuscule coléoptère noir sauteur (2 mm) qui crible de petits trous ronds les feuilles de radis, navets et jeunes choux par temps chaud et sec ; exclu strictement par un filet maille très fine 0,4–0,6 mm (le 0,8 mm ne le limite que partiellement) et freiné par des bassinages frais."
-chapter_number = "4.1"
-chapter_slug = "grandes-familles-legumes"
-image = "glossaire-altise.webp"
-
-[[entries]]
 slug = "amaranthacees"
 term = "Amaranthacées (Chénopodiacées)"
 category_key = "botanique"
@@ -125,17 +104,6 @@ chapter_number = "4.1"
 chapter_slug = "grandes-familles-legumes"
 image = "legume-betterave.webp"
 aliases = ["Amaranthacée", "Amaranthacées", "Chénopodiacée", "Chénopodiacées"]
-
-[[entries]]
-slug = "amendement"
-term = "Amendement (vs engrais organique)"
-category_key = "sol"
-category_label = "Sol & Chimie"
-definition = "Un amendement améliore durablement les propriétés du sol : organique (compost mûr, fumier composté, BRF) pour construire l'humus et nourrir la vie du sol, ou minéral (calcaire broyé, dolomie) pour corriger le pH et la structure sans apporter d'humus. Un engrais organique (sang séché ou guano rapides ; corne broyée à libération lente) ou minéral naturel (Patentkali, cendre de bois riche en K/Ca mais à 0 % d'azote) cible les besoins nutritifs (N, P, K) de la culture."
-chapter_number = "16.4"
-chapter_slug = "bilan-fertilisation-organique-pro"
-image = "amendements-organiques-equilibre.webp"
-aliases = ["amendement", "amendements", "engrais organique"]
 
 [[entries]]
 slug = "amidon"
@@ -254,17 +222,6 @@ image = "schema-motte-pressee-air-pruning.webp"
 aliases = ["air-pruning", "auto-cernage"]
 
 [[entries]]
-slug = "autogame-allogame"
-term = "Autogame vs allogame"
-category_key = "botanique"
-category_label = "Botanique & Graines"
-definition = "Une plante autogame (tomate, haricot, petit pois, laitue) s'autoféconde majoritairement (graines faciles à récolter pures), parfois dans une fleur fermée (cléistogame comme le pois), parfois en fleur ouverte aidée par les vibrations des bourdons ou du vent (tomate) ; une allogame (courge, chou, maïs) croise facilement avec ses voisines par les insectes ou le vent."
-chapter_number = "15.2"
-chapter_slug = "produire-semences-paysannes"
-image = "schema-semences-isolement.webp"
-aliases = ["autogame", "allogame", "hybridation"]
-
-[[entries]]
 slug = "auxiliaire"
 term = "Auxiliaire"
 category_key = "ecologie"
@@ -314,17 +271,6 @@ definition = "Stock de milliers de graines d'adventices endormies dans le sol. L
 chapter_number = "3.3"
 chapter_slug = "faux-semis"
 image = "banque-graines-sol-coupe.webp"
-
-[[entries]]
-slug = "pression-bar-micron"
-term = "Bar (pression) & micron (µm)"
-category_key = "gestes"
-category_label = "Outils & Gestes"
-definition = "Deux unités techniques du jardin : 1 bar correspond à 10 m de hauteur d'eau (gaine T-Tape = 0,6–0,8 bar, max 1 bar ; robinet = 3–4 bars) ; 1 micron (µm) vaut 1 millième de millimètre (filtre goutte-à-goutte = 130 µm, bâche d'occultation = 150 µm)."
-chapter_number = "16.2"
-chapter_slug = "irrigation-technique-reseau"
-image = "schema-unites-jardinier.webp"
-aliases = ["bar", "bars", "micron", "µm"]
 
 [[entries]]
 slug = "vannage-battage"
@@ -541,28 +487,6 @@ chapter_slug = "atelier-greffage-potager"
 image = "glossaire-cambium-greffe.webp"
 
 [[entries]]
-slug = "campagnol-terrestre"
-term = "Campagnol terrestre (rat taupier)"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Rongeur souterrain strictement herbivore (à ne pas confondre avec la taupe insectivore !) qui creuse des galeries horizontales superficielles pour consommer racines et bulbes. Se régule sans poison par paniers grillagés, perchoirs à rapaces et piégeage mécanique."
-chapter_number = "10.3"
-chapter_slug = "autonomie-eau-biodiversite"
-image = "glossaire-campagnol.webp"
-aliases = ["campagnol", "rat taupier"]
-
-[[entries]]
-slug = "canard-coureur-indien"
-term = "Canard coureur indien"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Race de canard au port très dressé prisée au potager bio : ses pattes palmées ne grattent pas les paillis et il régule efficacement limaces et escargots (exige un point d'eau profond quotidien pour rincer ses narines)."
-chapter_number = "21.2"
-chapter_slug = "basse-cour-oeufs-et-viande"
-image = "glossaire-canard-coureur.webp"
-aliases = ["canard coureur", "canards coureurs", "coureur indien"]
-
-[[entries]]
 slug = "capillarite"
 term = "Capillarité"
 category_key = "sol"
@@ -571,17 +495,6 @@ definition = "Remontée naturelle de l'eau dans les fins pores du sol, comme le 
 chapter_number = "5.1"
 chapter_slug = "lire-un-sachet-et-semer"
 image = "science-capillarite-osmose.webp"
-
-[[entries]]
-slug = "carabe"
-term = "Carabe doré"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Grand coléoptère coureur aux reflets vert métallique et bronze qui chasse surtout de jour au ras du sol (contrairement à la majorité des autres carabes, qui sont nocturnes) et ne vole pas. Prédateur redoutable des limaces, œufs d'escargots, taupins et chenilles de noctuelles : il prospère dès qu'on lui laisse paillis, pierres plates et zones non bêchées."
-chapter_number = "7.1"
-chapter_slug = "auxiliaires-et-prevention"
-image = "glossaire-carabe.webp"
-aliases = ["carabe", "carabes"]
 
 [[entries]]
 slug = "carpophore"
@@ -696,17 +609,6 @@ image = "carence-fer-chlorose.webp"
 aliases = ["chlorose"]
 
 [[entries]]
-slug = "chrysope"
-term = "Chrysope (demoiselle aux yeux d'or)"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Insecte vert pâle aux ailes finement nervurées en dentelle et aux yeux dorés, actif au crépuscule. Elle pond des œufs vert pâle (devenant blanchâtres avant l'éclosion) au bout d'un fin pédicelle rigide sous les feuilles ; sa larve (« lion des pucerons ») décime pucerons, acariens, thrips et œufs d'aleurodes."
-chapter_number = "7.1"
-chapter_slug = "auxiliaires-et-prevention"
-image = "glossaire-chrysope.webp"
-aliases = ["chrysope", "chrysopes"]
-
-[[entries]]
 slug = "cipan"
 term = "CIPAN (Culture Intermédiaire Piège à Nitrates)"
 category_key = "sol"
@@ -751,17 +653,6 @@ image = "glossaire-cloche-forcage.webp"
 aliases = ["cloche", "cloches"]
 
 [[entries]]
-slug = "coccinelle"
-term = "Coccinelle (adulte & larve)"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Coléoptère auxiliaire emblématique du potager. Sa larve allongée gris-ardoise tachée d'orange (à ne jamais écraser !) est encore plus vorace que l'adulte : elle consomme jusqu'à 100 à 150 pucerons par jour dès le printemps."
-chapter_number = "7.1"
-chapter_slug = "auxiliaires-et-prevention"
-image = "glossaire-coccinelle.webp"
-aliases = ["coccinelle", "coccinelles"]
-
-[[entries]]
 slug = "collet"
 term = "Collet (d'une plante)"
 category_key = "botanique"
@@ -791,7 +682,7 @@ definition = "Amendement organique noir, grumeleux et à l'odeur de sous-bois ob
 chapter_number = "3.2"
 chapter_slug = "reussir-son-compost"
 image = "tas-compost-couches.webp"
-aliases = ["compost mûr"]
+aliases = ["compost mûr", "composter"]
 
 [[entries]]
 slug = "compost-tamise"
@@ -947,16 +838,6 @@ category_label = "Botanique & Graines"
 definition = "Verrou biologique interne empêchant une graine de germer même en présence d'eau tant qu'un signal naturel précis n'a pas été reçu (période de froid hivernal, flash de lumière ou température fraîche)."
 chapter_number = "1.4"
 chapter_slug = "comment-pousse-une-plante"
-
-[[entries]]
-slug = "doryphore"
-term = "Doryphore"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Coléoptère jaune rayé de noir dont les larves dodues rouge-orangé dévorent rapidement le feuillage des pommes de terre et aubergines ; contrôlé par ramassage matinal précoce, paillage épais et rotation."
-chapter_number = "7.1"
-chapter_slug = "auxiliaires-et-prevention"
-image = "glossaire-doryphore.webp"
 
 [[entries]]
 slug = "double-couverture"
@@ -1263,17 +1144,6 @@ chapter_slug = "semis-en-godets"
 image = "glossaire-fonte-semis.webp"
 
 [[entries]]
-slug = "frelon-asiatique"
-term = "Frelon asiatique (Vespa velutina)"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Prédateur invasif des abeilles chassant en vol stationnaire devant les ruches de fin d'été à l'automne. On protège les entrées avec des grilles/muselières sélectives plutôt qu'avec des pièges non sélectifs."
-chapter_number = "21.4"
-chapter_slug = "apiculture-abeilles-miel-cire"
-image = "glossaire-frelon-asiatique.webp"
-aliases = ["frelon asiatique", "Vespa velutina"]
-
-[[entries]]
 slug = "fumier"
 term = "Fumier (frais vs composté)"
 category_key = "sol"
@@ -1347,17 +1217,6 @@ definition = "Sucre simple fabriqué dans les feuilles lors de la photosynthèse
 chapter_number = "1.4"
 chapter_slug = "comment-pousse-une-plante"
 image = "science-molecules-plante.webp"
-
-[[entries]]
-slug = "godet-caissette"
-term = "Godet, caissette & plaque alvéolée"
-category_key = "gestes"
-category_label = "Outils & Gestes"
-definition = "Contenants de pépinière pour démarrer ses plants à l'abri avant le repiquage : la caissette accueille les semis denses avant repiquage, la plaque alvéolée élève des dizaines de mini-mottes individuelles (salades, poireaux, choux), et le godet (7 × 7 à 9 × 9 cm) permet aux plants vigoureux (tomates, courges) de développer une belle motte racinaire."
-chapter_number = "5.2"
-chapter_slug = "semis-en-godets"
-image = "semis-godets-terreau.webp"
-aliases = ["godet", "godets", "caissette", "plaque alvéolée"]
 
 [[entries]]
 slug = "gourmand"
@@ -1688,16 +1547,6 @@ chapter_slug = "compostage-avance-brf-bokashi"
 image = "science-molecules-plante.webp"
 
 [[entries]]
-slug = "limace"
-term = "Limace (grise & loche)"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Mollusque nocturne raffolant des tout jeunes semis tendres par temps humide : régulée par carabes, hérissons, planches propres au semis, piégeage sous tuile/planche et phosphate ferrique en dernier recours."
-chapter_number = "7.1"
-chapter_slug = "auxiliaires-et-prevention"
-image = "glossaire-limace.webp"
-
-[[entries]]
 slug = "lime-plate"
 term = "Lime plate à main"
 category_key = "gestes"
@@ -1820,17 +1669,6 @@ chapter_number = "16.4"
 chapter_slug = "bilan-fertilisation-organique-pro"
 
 [[entries]]
-slug = "mineuse-poireau"
-term = "Mineuse & teigne du poireau"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Deux ravageurs redoutables du poireau : la mouche mineuse (Phytomyza gymnostoma) laisse des piqûres nutritionnelles en pointillés blancs sur les feuilles puis pond dans le feuillage (pupes brunes en grain de riz dans le fût) ; la chenille de la teigne perfore le cœur. Protection n° 1 : filet 0,8 mm tendu sur arceaux SANS toucher le feuillage durant les vols de printemps et d'automne."
-chapter_number = "13.2"
-chapter_slug = "maitrise-racines-alliacees"
-image = "glossaire-mineuse-poireau.webp"
-aliases = ["mineuse du poireau", "mouche mineuse", "teigne du poireau"]
-
-[[entries]]
 slug = "montaison"
 term = "Montaison (monter en graines)"
 category_key = "botanique"
@@ -1851,17 +1689,6 @@ chapter_number = "3.1"
 chapter_slug = "tracer-une-planche"
 image = "glossaire-motoculteur.webp"
 aliases = ["motoculteur", "motoculteurs"]
-
-[[entries]]
-slug = "mouche-carotte"
-term = "Mouche de la carotte"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Petite mouche noire à tête jaune (Chamaepsila rosae, ex-Psila rosae, pic de vol 16 h–20 h) attirée par l'odeur des fanes froissées de carotte, panais ou céleri. Son asticot creuse des galeries rouille dans la racine. Parade absolue : filet 0,8 mm dès le semis + éclaircissage le matin par temps frais/venté suivi d'un arrosage (le voisinage poireau/oignon reste un complément partiel)."
-chapter_number = "13.2"
-chapter_slug = "maitrise-racines-alliacees"
-image = "glossaire-mouche-carotte.webp"
-aliases = ["mouche de la carotte"]
 
 [[entries]]
 slug = "mycelium"
@@ -1916,16 +1743,6 @@ image = "carence-calcium-cul-noir.webp"
 aliases = ["nécrose apicale", "cul noir"]
 
 [[entries]]
-slug = "nematode"
-term = "Nématode (auxiliaire vs parasite)"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Ver microscopique filiforme vivant dans l'eau du sol : la majorité sont bénéfiques ou auxiliaires de biocontrôle (Steinernema contre les sciarides) ; quelques rares espèces parasites font des galles sur racines si l'on ne respecte pas la rotation."
-chapter_number = "4.1"
-chapter_slug = "grandes-familles-legumes"
-image = "glossaire-nematode.webp"
-
-[[entries]]
 slug = "nitrates"
 term = "Nitrates (NO₃⁻)"
 category_key = "sol"
@@ -1974,6 +1791,7 @@ definition = "Technique sans moteur consistant à priver une pelouse de lumière
 chapter_number = "3.1"
 chapter_slug = "tracer-une-planche"
 image = "occultation-carton-paille.webp"
+aliases = ["occulter"]
 
 [[entries]]
 slug = "oidium"
@@ -2035,7 +1853,7 @@ definition = "Couverture organique posée en surface du sol (foin, paille, feuil
 chapter_number = "6.1"
 chapter_slug = "pailler-et-arroser"
 image = "quatre-paillis-planche.webp"
-aliases = ["paillage", "paillis"]
+aliases = ["paillage", "paillis", "pailler"]
 
 [[entries]]
 slug = "parthenogenese"
@@ -2153,17 +1971,6 @@ image = "cuve-pluie-filtre-phytoepuration.webp"
 aliases = ["phytopurification", "hélophytes"]
 
 [[entries]]
-slug = "pieride"
-term = "Piéride du chou"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Papillon blanc commun dont les chenilles vertes/jaunes dévorent les feuilles de choux ; bloqué mécaniquement par filet anti-insectes dès la plantation ou ciblé le soir au Bacillus thuringiensis (Btk)."
-chapter_number = "4.1"
-chapter_slug = "grandes-familles-legumes"
-image = "glossaire-pieride.webp"
-aliases = ["piéride"]
-
-[[entries]]
 slug = "pincement-etetage"
 term = "Pincement & étêtage"
 category_key = "gestes"
@@ -2259,17 +2066,6 @@ chapter_number = "18.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "biocontrole-pnpp-jardin.webp"
 aliases = ["substances de base", "PNPP"]
-
-[[entries]]
-slug = "pollinisation"
-term = "Pollinisation, pollen & pistil"
-category_key = "botanique"
-category_label = "Botanique & Graines"
-definition = "Transport du pollen (poussière fertile mâle) sur le pistil (organe femelle) par le vent (maïs, épinard) ou les insectes (courges, fraises, fèves), indispensable à la formation des fruits et des graines."
-chapter_number = "4.1"
-chapter_slug = "grandes-familles-legumes"
-image = "glossaire-pollinisation.webp"
-aliases = ["pollinisation", "pollen", "pistil", "entomophile"]
 
 [[entries]]
 slug = "porosite"
@@ -2384,16 +2180,6 @@ chapter_number = "21.4"
 chapter_slug = "apiculture-abeilles-miel-cire"
 image = "glossaire-propolis.webp"
 aliases = ["propolis"]
-
-[[entries]]
-slug = "puceron"
-term = "Puceron"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Petit insecte piqueur-suceur vivant en colonies sur les jeunes pousses tendres (souvent favorisé par un excès d'azote) : proie favorite des larves de coccinelles, syrphes et chrysopes."
-chapter_number = "7.1"
-chapter_slug = "auxiliaires-et-prevention"
-image = "glossaire-puceron.webp"
 
 [[entries]]
 slug = "quiescence"
@@ -2540,6 +2326,7 @@ definition = "Organisation consistant à ne pas cultiver deux années de suite l
 chapter_number = "4.1"
 chapter_slug = "grandes-familles-legumes"
 image = "schema-rotation-quatre-ans.webp"
+aliases = ["rotation", "rotations", "rotation des cultures"]
 
 [[entries]]
 slug = "rouille-plantes"
@@ -2636,17 +2423,6 @@ chapter_number = "18.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "glossaire-savon-noir-bicarbonate.webp"
 aliases = ["savon noir", "savon noir potassique"]
-
-[[entries]]
-slug = "sciarides"
-term = "Sciarides (mouches du terreau)"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Minuscules moucherons noirs de pépinière dont les larves translucides à tête noire grignotent les radicelles dans les terreaux détrempés ; combattues par sub-irrigation, sable sec en surface et nématodes Steinernema feltiae."
-chapter_number = "18.1"
-chapter_slug = "pepiniere-professionnelle-plants"
-image = "glossaire-sciarides.webp"
-aliases = ["mouche du terreau", "mouches du terreau"]
 
 [[entries]]
 slug = "secateur"
@@ -2837,17 +2613,6 @@ chapter_slug = "chimie-vie-du-sol"
 aliases = ["symbiotique"]
 
 [[entries]]
-slug = "syrphe"
-term = "Syrphe (adulte & larve)"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Petite mouche rayée jaune et noir pratiquant le vol stationnaire devant les fleurs (totalement inoffensive : elle ne pique pas). L'adulte pollinise les ombellifères (aneth, fenouil, coriandre), tandis que sa larve vert translucide sans pattes dévore 400 à 700 pucerons avant sa nymphose."
-chapter_number = "7.1"
-chapter_slug = "auxiliaires-et-prevention"
-image = "glossaire-syrphe.webp"
-aliases = ["syrphe", "syrphes"]
-
-[[entries]]
 slug = "tamis"
 term = "Tamis de jardin"
 category_key = "gestes"
@@ -2857,16 +2622,6 @@ chapter_number = "9.2"
 chapter_slug = "mottes-pressees-et-pepiniere"
 image = "compost-tamise-terreau-semis.webp"
 aliases = ["tamis"]
-
-[[entries]]
-slug = "taupin"
-term = "Taupin (ver fil de fer)"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Coléoptère dont la larve jaune-cuivré rigide (« ver fil de fer ») vit plusieurs années dans les vieilles prairies retournées, capable de perforer les tubercules de pommes de terre ou les collets de salades ; piégée par demi-pommes de terre enterrées."
-chapter_number = "7.1"
-chapter_slug = "auxiliaires-et-prevention"
-image = "glossaire-taupin.webp"
 
 [[entries]]
 slug = "tegument"
@@ -3036,7 +2791,7 @@ definition = "Soutenir les cultures hautes ou grimpantes (tomates, haricots à r
 chapter_number = "6.2"
 chapter_slug = "tuteurage-taille-irrigation"
 image = "tuteurage-taille-tomate.webp"
-aliases = ["tuteurage", "palissage", "palisser"]
+aliases = ["tuteurage", "tuteurer", "palissage", "palisser", "légume palissé", "légumes palissés"]
 
 [[entries]]
 slug = "ugb"
@@ -3080,17 +2835,6 @@ chapter_slug = "petits-fruits-et-vivaces"
 aliases = ["remontants", "remontante"]
 
 [[entries]]
-slug = "varroa"
-term = "Varroa destructor"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Acarien parasite présent dans la quasi-totalité des ruches en France qui affaiblit les abeilles et transmet des virus mortels. Impose un comptage régulier et des traitements bio adaptés (thymol, acide oxalique)."
-chapter_number = "21.4"
-chapter_slug = "apiculture-abeilles-miel-cire"
-image = "glossaire-varroa.webp"
-aliases = ["Varroa", "Varroa destructor"]
-
-[[entries]]
 slug = "verin-thermique-cire"
 term = "Vérin thermique à cire"
 category_key = "gestes"
@@ -3110,17 +2854,6 @@ definition = "Exposition prolongée au froid hivernal (généralement 0 à 8 °C
 chapter_number = "13.2"
 chapter_slug = "maitrise-racines-alliacees"
 image = "glossaire-vernalisation.webp"
-
-[[entries]]
-slug = "vers-aneciques"
-term = "Vers anéciques, épigés & endogés"
-category_key = "sol"
-category_label = "Sol & Chimie"
-definition = "Les trois catégories écologiques de vers de terre (en Europe tempérée, la quasi-totalité appartiennent à la famille des Lumbricidae) : les épigés (petits rouges en surface dans le paillis/compost), les endogés (pâles creusant à l'horizontale) et les anéciques (gros lombrics creusant des galeries verticales profondes qui drainent et fertilisent le sol)."
-chapter_number = "1.3"
-chapter_slug = "chimie-vie-du-sol"
-image = "vers-de-terre-familles.webp"
-aliases = ["anécique", "épigé", "endogé"]
 
 [[entries]]
 slug = "verticilliose"
@@ -3317,7 +3050,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Maladie parasitaire grave due aux œufs microscopiques d'un ténia du renard (Echinococcus multilocularis) déposés sur baies et plantes basses (< 50 cm), surtout dans l'Est/Nord-Est. La congélation domestique (−18 °C) ne les tue pas : seule une cuisson > 60–70 °C les détruit."
 chapter_number = "23.4"
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-image = "cueillette-sauvage-panier-plantes.webp"
+image = "glossaire-echinococcose-alveolaire.webp"
 aliases = ["échinococcose", "échinococcose alvéolaire", "Echinococcus multilocularis"]
 
 [[entries]]
@@ -3385,4 +3118,440 @@ chapter_number = "25.1"
 chapter_slug = "meteo-terrain-orientation-sans-gps"
 image = "meteo-ciel-orientation-soleil.webp"
 aliases = ["gelée radiative", "diffusion de Rayleigh", "point de rosée"]
+# ---------- Articles scindés & ajouts du Chapitre 1 ----------
 
+[[entries]]
+slug = "amendement"
+term = "Amendement"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Matière apportée au sol pour améliorer durablement sa structure physique, son pH et sa vie biologique (et non pour nourrir directement la plante à court terme). On distingue les amendements organiques (compost mûr, fumier composté, feuilles mortes, BRF), qui bâtissent l'humus et la réserve en eau, des amendements minéraux (calcaire broyé, dolomie), qui corrigent l'acidité et la structure argileuse sans apporter d'humus."
+chapter_number = "16.4"
+chapter_slug = "bilan-fertilisation-organique-pro"
+image = "amendements-organiques-equilibre.webp"
+aliases = ["amendement", "amendements"]
+
+[[entries]]
+slug = "engrais"
+term = "Engrais"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Substance concentrée apportée pour nourrir directement la plante en éléments nutritifs assimilables (azote N, phosphore P, potassium K), sans construire l'humus du sol. En conventionnel, on utilise des engrais minéraux solubles de synthèse (qui court-circuitent la vie microbienne et se lessivent) ; en maraîchage bio sur sol vivant, on mise d'abord sur les amendements organiques (compost) et on réserve les engrais organiques ou minéraux naturels aux cultures très gourmandes."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+image = "amendements-organiques-equilibre.webp"
+aliases = ["engrais"]
+
+[[entries]]
+slug = "engrais-organique"
+term = "Engrais organique"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Engrais d'origine animale ou végétale utilisable en agriculture biologique, dont les nutriments doivent être minéralisés par les micro-organismes du sol avant d'être absorbés par les racines : rapide comme le sang séché ou le guano (coup de fouet en 1 à 2 semaines), ou progressif comme la corne broyée et les plumes hydrolysées (libération lente sur 2 à 6 mois). Il complète ponctuellement le compost sans le remplacer."
+chapter_number = "16.4"
+chapter_slug = "bilan-fertilisation-organique-pro"
+image = "amendements-plumes-compost-cendres.webp"
+aliases = ["engrais organique", "engrais organiques"]
+
+[[entries]]
+slug = "guano"
+term = "Guano"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Engrais organique naturel issu d'excréments d'oiseaux marins ou de chauves-souris accumulés et séchés. Très concentré en azote (N) et phosphore (P) rapidement assimilables, il s'emploie en agriculture biologique à très faible dose comme coup de fouet ponctuel sur légumes gourmands (tomates, courges, choux), sans jamais remplacer le compost."
+chapter_number = "16.4"
+chapter_slug = "bilan-fertilisation-organique-pro"
+image = "amendements-organiques-equilibre.webp"
+aliases = ["guano"]
+
+[[entries]]
+slug = "sang-seche"
+term = "Sang séché"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Engrais organique d'origine animale très riche en azote (12 à 14 % N) à libération rapide (1 à 2 semaines dès que le sol est tiède). Utilisé en bio à petite dose pour relancer une culture carencée (légumes-feuilles, choux) ; un surdosage brûle les radicelles et favorise les pucerons."
+chapter_number = "16.4"
+chapter_slug = "bilan-fertilisation-organique-pro"
+image = "amendements-organiques-equilibre.webp"
+aliases = ["sang séché"]
+
+[[entries]]
+slug = "corne-broyee"
+term = "Corne broyée (ou torréfiée)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Engrais organique azoté naturel (13 à 14 % N) issu de kératine de cornes et sabots, à libération très progressive (3 à 6 mois) grâce aux micro-organismes du sol. Douce et sans risque de brûlure racinaire, elle accompagne idéalement la plantation des cultures longues (tomates, poireaux, choux, arbustes fruitiers)."
+chapter_number = "16.4"
+chapter_slug = "bilan-fertilisation-organique-pro"
+image = "amendements-plumes-compost-cendres.webp"
+aliases = ["corne broyée", "corne torréfiée", "corne"]
+
+[[entries]]
+slug = "patentkali"
+term = "Patentkali"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Engrais minéral naturel d'origine géologique (sulfate de potassium et de magnésium, 30 % K₂O et 10 % MgO, sans chlore), autorisé en agriculture biologique en cas de carence avérée en potasse ou magnésium (tomates, pommes de terre, légumes-fruits sur sols pauvres ou sableux). Il n'apporte ni azote ni humus."
+chapter_number = "16.4"
+chapter_slug = "bilan-fertilisation-organique-pro"
+image = "carence-potassium-bordures.webp"
+aliases = ["Patentkali"]
+
+[[entries]]
+slug = "godet"
+term = "Godet"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Petit pot individuel carré ou rond (généralement 7 × 7 à 9 × 9 cm, percé au fond pour le drainage) utilisé en pépinière pour semer les grosses graines (courgettes, haricots, pois) ou rempoter les plants vigoureux (tomates, aubergines, poivrons) afin qu'ils développent une motte racinaire dense avant la mise en pleine terre."
+chapter_number = "5.2"
+chapter_slug = "semis-en-godets"
+image = "semis-godets-terreau.webp"
+aliases = ["godet", "godets"]
+
+[[entries]]
+slug = "caissette"
+term = "Caissette de semis"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Bac plat et peu profond (5 à 8 cm), percé au fond, dans lequel on sème en lignes serrées ou à la volée des graines fines (laitues, tomates, poireaux, basilic) avant de repiquer chaque jeune plantule individuellement en godet ou en pleine terre dès l'apparition des premières vraies feuilles."
+chapter_number = "5.2"
+chapter_slug = "semis-en-godets"
+image = "semis-godets-terreau.webp"
+aliases = ["caissette", "caissettes"]
+
+[[entries]]
+slug = "plaque-alveolee"
+term = "Plaque alvéolée"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Plateau de pépinière divisé en dizaines de petites cellules individuelles (de 40 à 150 alvéoles) permettant d'élever en un minimum de place des mini-mottes indépendantes (salades, choux, betteraves, poireaux, oignons) faciles à démouler et à repiquer sans casser les radicelles."
+chapter_number = "18.1"
+chapter_slug = "pepiniere-professionnelle-plants"
+image = "pepiniere-pro-led-plaques.webp"
+aliases = ["plaque alvéolée", "plaques alvéolées", "plaque de semis"]
+
+[[entries]]
+slug = "bar-pression"
+term = "Bar (pression)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Unité de mesure de la pression de l'eau dans un réseau d'irrigation : 1 bar correspond à peu près à 10 mètres de hauteur de colonne d'eau. Un robinet domestique délivre 3 à 4 bars, alors qu'une gaine goutte-à-goutte T-Tape fonctionne entre 0,6 et 0,8 bar (jamais plus de 1 bar sous peine d'éclater), d'où la nécessité d'un régulateur de pression."
+chapter_number = "16.2"
+chapter_slug = "irrigation-technique-reseau"
+image = "schema-unites-jardinier.webp"
+aliases = ["bar", "bars"]
+
+[[entries]]
+slug = "micron"
+term = "Micron (µm)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Unité de longueur valant un millième de millimètre (1 000 µm = 1 mm), utilisée au potager pour mesurer la finesse des filtres d'irrigation (un filtre 130 µm = 0,13 mm protège les goutteurs du colmatage) et l'épaisseur des bâches (une bâche d'occultation ou de serre robuste mesure 150 à 200 µm)."
+chapter_number = "16.2"
+chapter_slug = "irrigation-technique-reseau"
+image = "schema-unites-jardinier.webp"
+aliases = ["micron", "microns", "µm"]
+
+[[entries]]
+slug = "autogame"
+term = "Autogame"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Qualifie une plante capable de s'autoféconder majoritairement (son propre pollen féconde son pistil), ce qui rend la récolte de graines pures très facile avec peu ou pas d'isolement : pois et haricot (souvent en fleur fermée / cléistogame), laitue, tomate (aidée par les vibrations du vent ou des bourdons)."
+chapter_number = "15.2"
+chapter_slug = "produire-semences-paysannes"
+image = "schema-semences-isolement.webp"
+aliases = ["autogame", "autogames"]
+
+[[entries]]
+slug = "allogame"
+term = "Allogame"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Qualifie une plante à fécondation croisée privilégiée, dont le pollen est transporté d'un pied à l'autre par les insectes (courges, courgettes, choux, radis, carottes, oignons) ou le vent (maïs, épinard, betterave). Pour récolter des graines fidèles à la variété, il faut isoler les porte-graines (distance, cages ou pollinisation manuelle)."
+chapter_number = "15.2"
+chapter_slug = "produire-semences-paysannes"
+image = "schema-semences-isolement.webp"
+aliases = ["allogame", "allogames", "hybridation"]
+
+[[entries]]
+slug = "pollinisation"
+term = "Pollinisation"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Transport du pollen (cellules reproductrices mâles) depuis les étamines jusqu'au pistil (organe femelle) d'une fleur, assuré par le vent (maïs, épinard, noisetier) ou par les insectes pollinisateurs — abeilles, bourdons, osmies, syrphes (courges, fraises, fèves, arbres fruitiers). Elle est indispensable à la formation des fruits et des graines."
+chapter_number = "4.1"
+chapter_slug = "grandes-familles-legumes"
+image = "glossaire-pollinisation.webp"
+aliases = ["pollinisation", "polliniser", "pistil", "entomophile"]
+
+[[entries]]
+slug = "pollen"
+term = "Pollen"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Fine poussière fertile produite par les étamines (organes mâles) des fleurs, renfermant les gamètes mâles nécessaires à la fécondation de l'ovule. C'est aussi la source essentielle de protéines qui nourrit les larves d'abeilles, de bourdons et d'osmies."
+chapter_number = "4.1"
+chapter_slug = "grandes-familles-legumes"
+image = "glossaire-pollinisation.webp"
+aliases = ["pollen", "pollens"]
+
+[[entries]]
+slug = "agronomie"
+term = "Agronomie"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Science qui étudie les relations entre les plantes cultivées, le sol, le climat et les pratiques agricoles afin de produire durablement tout en préservant la fertilité des terres. Elle réunit pédologie (science du sol), biologie végétale, écologie et observations de terrain."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+image = "sol-vivant-coupe.webp"
+aliases = ["agronomie", "agronomique", "agronome"]
+
+[[entries]]
+slug = "permaculture"
+term = "Permaculture"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Méthode globale de conception (design) de systèmes agricoles et d'habitats durables inspirés du fonctionnement des écosystèmes naturels : observation fine du site, gestion de l'eau, organisation en zones, synergies plantes-animaux et sobriété énergétique. Au potager, on en retient la logique d'observation et de diversité tout en soumettant chaque technique à l'épreuve des faits."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+image = "plan-potager-strates.webp"
+aliases = ["permaculture", "permacole"]
+
+[[entries]]
+slug = "agroecologie"
+term = "Agroécologie"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Approche scientifique et pratique de l'agriculture qui s'appuie sur les processus écologiques naturels (vie du sol, biodiversité des auxiliaires, couverts végétaux, cycles fermés du carbone et de l'azote, agroforesterie) pour réduire au maximum les intrants extérieurs et bâtir des cultures résilientes."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+image = "verger-potager-bande-fleurie.webp"
+aliases = ["agroécologie", "agroécologique"]
+
+[[entries]]
+slug = "bechage"
+term = "Bêchage"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Travail traditionnel du sol consistant à découper et retourner la terre sur 20 à 30 cm de profondeur à l'aide d'une bêche. En maraîchage sur sol vivant, on l'évite car le retournement enfouit les organismes aérobies de surface, détruit les galeries de vers de terre, accélère l'oxydation de l'humus et remonte les graines d'adventices à la lumière : on lui préfère la grelinette."
+chapter_number = "1.2"
+chapter_slug = "le-sol-vivant"
+image = "schema-beche-vs-grelinette.webp"
+aliases = ["bêchage", "bêcher"]
+
+[[entries]]
+slug = "pesticide"
+term = "Pesticide (produit phytosanitaire)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Substance destinée à repousser ou détruire des organismes jugés indésirables : herbicides (adventices), insecticides (insectes), fongicides (champignons) ou molluscicides (limaces). Les pesticides chimiques de synthèse sont bannis en agriculture biologique et chez les particuliers en France (loi Labbé) car ils contaminent l'eau et déciment pollinisateurs et auxiliaires."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+image = "schema-equilibre-proie-predateur.webp"
+aliases = ["pesticide", "pesticides"]
+
+[[entries]]
+slug = "biocontrole"
+term = "Biocontrôle"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Ensemble des méthodes de protection des cultures basées sur des mécanismes naturels plutôt que sur la chimie de synthèse : macro-organismes auxiliaires (coccinelles, nématodes Steinernema), micro-organismes ciblés (Bacillus thuringiensis contre les chenilles), médiateurs chimiques (phéromones) et substances naturelles (savon noir, bicarbonate, argile kaolinite, PNPP)."
+chapter_number = "18.3"
+chapter_slug = "biocontrole-pnpp-preuves"
+image = "biocontrole-pnpp-jardin.webp"
+aliases = ["biocontrôle", "bio-contrôle", "bio contrôle"]
+
+[[entries]]
+slug = "maraichage"
+term = "Maraîchage"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Culture professionnelle ou intensive de légumes (et parfois petits fruits ou aromatiques) sur des surfaces relativement restreintes, historiquement née dans les « marais » fertiles autour des villes. Elle se distingue des grandes cultures par la diversité des espèces, la succession rapide des récoltes et la précision des gestes."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+image = "bien-demarrer-potager.webp"
+aliases = ["maraîchage", "maraîcher", "maraîchère", "maraîchers"]
+
+[[entries]]
+slug = "bio-intensif"
+term = "Maraîchage bio-intensif (vs simple « bio »)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Méthode de culture sur petites surfaces combinant agriculture biologique, planches permanentes standardisées (75–80 cm) jamais piétinées, densité élevée, successions rapides (2 à 4 récoltes/an sur la même planche), compost en surface et outils manuels ergonomiques. Différence clé avec le simple « bio » (AB) : le cahier des charges AB interdit seulement les engrais et pesticides de synthèse, mais autorise le labour profond, les tracteurs lourds et de grandes monocultures espacées ; le bio-intensif sur sol vivant va beaucoup plus loin pour régénérer l'humus et maximiser la production au m² sans moteur."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+image = "microferme-marche-paniers.webp"
+aliases = ["bio-intensif", "bio-intensive", "maraîchage bio-intensif", "MSV", "maraîchage sur sol vivant"]
+
+[[entries]]
+slug = "inrae"
+term = "INRAE"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Institut national de recherche pour l'agriculture, l'alimentation et l'environnement (né en 2020 de la fusion de l'INRA et d'Irstea). Principal organisme public français de recherche agronomique, référence scientifique sur la vie des sols, l'agroécologie, les variétés, le climat et la santé des plantes."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+aliases = ["INRAE"]
+
+[[entries]]
+slug = "itab"
+term = "ITAB"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Institut de l'Agriculture et de l'Alimentation Biologiques : institut technique national français qui coordonne la recherche appliquée, les essais de terrain et les guides pratiques de référence en agriculture biologique (fertilisation organique, semences paysannes, biocontrôle, PNPP)."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+aliases = ["ITAB"]
+
+[[entries]]
+slug = "grab"
+term = "GRAB"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Groupe de Recherche en Agriculture Biologique, station expérimentale de référence basée à Avignon depuis 1979. Ses essais de terrain en maraîchage bio, sols vivants, agroforesterie verger-potager et variétés rustiques font autorité chez les maraîchers professionnels."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+aliases = ["GRAB"]
+
+[[entries]]
+slug = "rameau"
+term = "Rameau"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Jeune branche fine de l'année ou de l'année précédente (diamètre inférieur à 7 cm), encore riche en cambium vivant, bourgeons, minéraux et lignine jeune. C'est la matière première du BRF (Bois Raméal Fragmenté), du bouturage, de la taille fruitière et de la vannerie (osier, noisetier, cornouiller)."
+chapter_number = "12.2"
+chapter_slug = "compostage-avance-brf-bokashi"
+image = "glossaire-brf.webp"
+aliases = ["rameau", "rameaux"]
+
+[[entries]]
+slug = "plant"
+term = "Plant (jeune plant)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Jeune légume déjà germé et élevé pendant 3 à 8 semaines en pépinière (en godet, motte pressée ou plaque alvéolée), muni de vraies feuilles et d'un système racinaire formé, prêt à être repiqué au potager pour gagner plusieurs semaines de récolte (tomate, laitue, chou, courgette, poireau)."
+chapter_number = "5.3"
+chapter_slug = "plants-legumes-premieres-recoltes"
+image = "choisir-plants-premiere-recolte.webp"
+aliases = ["plant", "plants", "jeune plant", "jeunes plants"]
+
+[[entries]]
+slug = "semis"
+term = "Semis (semer)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Action de mettre en terre une graine (en pleine terre en sillon, en poquet ou à la volée, ou bien sous abri en caissette, plaque alvéolée ou godet) à une profondeur adaptée à sa taille (2 à 3 fois son épaisseur) puis de plomber et garder la surface fraîche jusqu'à la levée."
+chapter_number = "5.1"
+chapter_slug = "lire-un-sachet-et-semer"
+image = "geste-semer-trois-modes.webp"
+aliases = ["semis", "semer"]
+
+[[entries]]
+slug = "pepiniere"
+term = "Pépinière (potagère)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Espace dédié et abrité (châssis froid, serre, mini-tunnel, tablette lumineuse ou petite planche de terre fine) où l'on démarre ses semis dans des conditions contrôlées de chaleur, de lumière et d'arrosage afin d'obtenir des plants trapus avant de les repiquer au jardin."
+chapter_number = "5.2"
+chapter_slug = "semis-en-godets"
+image = "pepiniere-pro-led-plaques.webp"
+aliases = ["pépinière", "pépinières"]
+
+[[entries]]
+slug = "terreau"
+term = "Terreau"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Substrat de culture fabriqué en mélangeant des matières organiques compostées (écorces fines compostées, fibres de bois, fibre de coco, compost végétal mûr) et parfois des minéraux drainants (perlite, pouzzolane). Choisissez-le toujours certifié utilisable en agriculture biologique (AB) et sans tourbe (pour préserver les tourbières), et adapté à l'usage : terreau spécial semis (fin et léger) ou terreau de plantation/rempotage (plus fibreux et nourrissant)."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+image = "geste-terreau-semis-vs-universel.webp"
+aliases = ["terreau", "terreaux"]
+
+[[entries]]
+slug = "terreau-special-semis"
+term = "Terreau spécial semis"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Terreau tamisé très fin (granulométrie 0–5 mm), aéré, sans gros morceaux et volontairement peu fertilisé (faible salinité / EC basse) pour ne pas brûler les toutes jeunes radicelles lors de la germination en caissette, plaque alvéolée ou godet. Trop pauvre au-delà de 3–4 semaines, il impose un rempotage dès 2 à 4 vraies feuilles."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+image = "carte-substrat-semis.webp"
+aliases = ["terreau spécial semis", "terreau de semis", "terreau semis"]
+
+[[entries]]
+slug = "terreau-plantation"
+term = "Terreau de plantation (ou rempotage)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Terreau plus grossier, fibreux et enrichi en engrais organiques que le terreau de semis, conçu pour le rempotage en godets de 9–10 cm (tomates, courges, aubergines) et le remplissage des bacs de balcon en mélange avec 20–30 % de compost mûr. Fuyez les sacs « universels » premier prix pleins d'écorces crues qui provoquent une faim d'azote."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+image = "carte-substrat-plantation.webp"
+aliases = ["terreau plantation", "terreau de plantation", "terreau de rempotage", "terreau rempotage"]
+
+[[entries]]
+slug = "toile-de-jute"
+term = "Toile de jute"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Tissu végétal naturel, biodégradable et perméable à l'eau posé temporairement à plat sur un semis délicat à levée lente (notamment les carottes et le persil) : il maintient la surface du sol constamment fraîche et protège contre la croûte de battance. À retirer impérativement dès l'apparition des tout premiers germes pour qu'ils voient la lumière !"
+chapter_number = "5.1"
+chapter_slug = "lire-un-sachet-et-semer"
+aliases = ["toile de jute", "toiles de jute"]
+
+[[entries]]
+slug = "geotextile"
+term = "Géotextile (feutre géotextile)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Feutre non-tissé perméable à l'eau qui sépare deux couches sans bloquer le drainage : utile sous un bac ou carré potager posé sur pelouse (pour les locataires devant rendre le gazon intact) ou au fond d'un bac de balcon au-dessus de la couche drainante, afin d'empêcher la terre de colmater les trous d'évacuation."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+image = "potager-bacs-petit-espace.webp"
+aliases = ["géotextile", "feutre géotextile"]
+
+[[entries]]
+slug = "composteur"
+term = "Composteur (bac à compost)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Bac sans fond (en bois non traité ou plastique recyclé, 300 à 600 L, idéalement en système de 2 à 3 bacs) posé directement sur la terre à mi-ombre pour transformer déchets de cuisine et matières sèches du jardin en compost mûr. Le contact direct avec le sol laisse entrer vers épigés, cloportes, champignons et bactéries."
+chapter_number = "3.2"
+chapter_slug = "reussir-son-compost"
+image = "tas-compost-couches.webp"
+aliases = ["composteur", "composteurs", "bac à compost"]
+
+[[entries]]
+slug = "acide-oxalique"
+term = "Acide oxalique"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Acide organique naturellement présent dans certaines plantes (limbes verts des feuilles de rhubarbe à concentration toxique, oseille, épinard, rumex, betterave). En excès, il capte le calcium et forme des cristaux d'oxalate irritants pour les reins : on ne mange donc JAMAIS les feuilles vertes de rhubarbe (seuls les pétioles se consomment) et on consomme oseille et rumex avec modération."
+chapter_number = "10.4"
+chapter_slug = "conservation-lactofermentation"
+image = "legume-rhubarbe-vivaces.webp"
+aliases = ["acide oxalique", "oxalates"]
+
+[[entries]]
+slug = "glycoalcaloides"
+term = "Glycoalcaloïdes (stéroïdiens)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Famille de composés défensifs toxiques (α-solanine, α-chaconine, tomatine) produits par les plantes du genre Solanum (feuilles, tiges, baies et tubercules verdis ou germés de pomme de terre ; feuilles et tiges de tomate et d'aubergine) pour repousser herbivores et ravageurs. Thermostables (non détruits par la cuisson), ils interdisent la consommation de ces feuillages et des pommes de terre vertes."
+chapter_number = "10.4"
+chapter_slug = "conservation-lactofermentation"
+image = "glossaire-solanine.webp"
+aliases = ["glycoalcaloïde", "glycoalcaloïdes", "glycoalcaloïdes stéroïdiens"]
+
+[[entries]]
+slug = "vannerie"
+term = "Vannerie"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Art paysan du tressage de tiges et rameaux végétaux souples (osier de saule, noisetier, châtaignier, ronce, clématite, cornouiller) pour fabriquer des paniers de récolte durables, des claies de séchage, des bordures de planches en plessis et des tuteurs sans plastique ni énergie fossile."
+chapter_number = "24.1"
+chapter_slug = "vannerie-osier-paniers-plessis"
+image = "vannerie-osier-panier-plessis.webp"
+aliases = ["vannerie"]
