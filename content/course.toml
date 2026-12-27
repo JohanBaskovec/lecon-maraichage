@@ -970,7 +970,7 @@ summary = "Couvrir et nourrir le sol par des engrais verts biomax détruits à l
     log_crop = ""
     steps = [
       "Creusez un petit trou de 25 × 25 cm, remplissez-le d'eau une fois pour saturer les parois, puis remplissez-le à nouveau et notez le temps d'infiltration (test de percolation).",
-      "Versez une cuillère à soupe de vinaigre blanc sur une motte de terre sèche dans une soucoupe : forte effervescence immédiate = sol calcaire riche en carbonates (bannissez la cendre ; seule une analyse de laboratoire dose le calcaire actif).",
+      "Versez une cuillère à soupe de vinaigre blanc sur une motte de terre légèrement humide dans une soucoupe (pour éviter les fausses bulles d'air d'une terre sèche) : forte effervescence immédiate = sol calcaire riche en carbonates (bannissez la cendre ; seule une analyse de laboratoire dose le calcaire actif).",
       "Consignez votre diagnostic dans votre Carnet de bord pour adapter durablement vos apports.",
     ]
 
@@ -2168,7 +2168,7 @@ summary = "Tresser ses propres paniers en osier et plessis, tailler ses manches 
   slug = "bois-vert-outils-manches-forge"
   number = "24.2"
   title = "Fabriquer et réparer ses outils : bois vert, manches en frêne & petite forge low-tech"
-  subtitle = "Fendre dans le fil, banc d'âne et plane, essences par usage (frêne, acacia, charme), orientation des cernes et coins, forge charbon de bois, trempe à l'huile (Curie ~770 °C) et revenu."
+  subtitle = "Fendre dans le fil, banc d'âne et plane, essences par usage (frêne, robinier faux-acacia, charme), orientation des cernes et coins, forge charbon de bois, trempe à l'huile (Curie ~770 °C) et revenu."
   published = true
   file = "chapters/24b-bois-vert-outils-forge.md"
   quiz = "chapters/24b-bois-vert-outils-forge.quiz.toml"
@@ -2264,13 +2264,13 @@ summary = "Lire les nuages et la pression barométrique, s'orienter au soleil et
     script = "widget-meteo-orientation.js"
 
     [modules.chapters.mission]
-    title = "Tracer un axe Est-Ouest exact au bâton d'ombre dans votre jardin"
+    title = "Tracer un axe Est-Ouest au bâton d'ombre dans votre jardin"
     duration = "30 min"
     log_action = "observation"
     log_crop = ""
     steps = [
-      "Un jour ensoleillé, plantez un bâton bien droit sur un carré de sol plat et marquez l'extrémité de son ombre avec un 1ᵉʳ caillou (repère Ouest).",
-      "Attendez exactement 25 à 30 minutes puis posez un 2ᵉ caillou sur la nouvelle extrémité de l'ombre (repère Est) : tracez la droite Ouest → Est et vérifiez la perpendiculaire Nord-Sud face à votre boussole.",
+      "Un jour ensoleillé (idéalement autour de midi solaire, ~13 h en hiver ou ~14 h en été, pour limiter la dérive), plantez un bâton bien droit sur un carré de sol plat et marquez l'extrémité de son ombre avec un 1ᵉʳ caillou (repère Ouest).",
+      "Attendez 25 à 30 minutes puis posez un 2ᵉ caillou sur la nouvelle extrémité de l'ombre (repère Est) : tracez la droite Ouest → Est (bonne approximation près de midi solaire ; pour un axe exact à toute heure, utilisez deux ombres de même longueur avant et après midi solaire) et vérifiez la perpendiculaire Nord-Sud face à votre boussole.",
       "Le même soir, repérez le ciel : identifiez le type de nuage dominant (ou la Grande Ourse → 5× vers Polaris par nuit claire) et notez le risque éventuel de gelée radiative.",
     ]
 

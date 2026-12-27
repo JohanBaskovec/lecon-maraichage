@@ -316,9 +316,9 @@ export function computeBalconyBox({
   const wetWeightKg = Math.round(boxTareKg + soilLiters * density);
   const loadKgM2 = Math.round(wetWeightKg / Math.max(0.02, exactAreaM2));
 
-  const terreauL = Math.round(soilLiters * 0.5);
-  const compostL = Math.round(soilLiters * 0.3);
-  const perliteL = Math.max(1, soilLiters - terreauL - compostL);
+  const perliteL = Math.max(1, Math.round(soilLiters * 0.2));
+  const compostL = Math.max(1, Math.round(soilLiters * 0.3));
+  const terreauL = Math.max(1, soilLiters - compostL - perliteL);
 
   return {
     areaM2,

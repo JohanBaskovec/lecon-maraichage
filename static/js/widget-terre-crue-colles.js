@@ -88,7 +88,7 @@ if (host) {
         verdict = "warn";
         shrinkRisk = "Élevé (risque fissures / casse à la cuisson)";
         const addDeg = Math.round(((s.clayPct - 78) / 78) * 100);
-        correction = `Ajoutez ~${Math.max(15, Math.min(30, addDeg + 12))} % de chamotte ou sable fin`;
+        correction = `Ajoutez ~${Math.max(15, Math.min(25, addDeg))} % de chamotte ou sable fin`;
         alerts.push("Argile très pure (> 85 %) : ajoutez impérativement 15–25 % de dégraissant (sable fin tamisé ou terre cuite pilée / chamotte) pour absorber les chocs thermiques.");
       } else {
         correction = "Ajoutez ~15–20 % de dégraissant fin (sable fin ou chamotte)";

@@ -26,7 +26,7 @@ options = [
   "Semer immédiatement des tomates et des courgettes sous un simple voile d'hivernage"
 ]
 correct_index = 2
-explanation = "L'automne est la saison royale pour démarrer ! Poser une occultation biodégradable (cartons + feuilles mortes/paille) dès octobre permet aux vers de terre et aux microbes de digérer la pelouse tout l'hiver sans effort mécanique — et vous pouvez même déjà planter ail, fèves, mâche ou petits fruits."
+explanation = "L'automne est la saison royale pour démarrer ! Poser une occultation biodégradable (cartons + feuilles mortes/paille) dès octobre permet aux vers de terre et aux microbes de digérer la pelouse tout l'hiver sans effort mécanique — et vous pouvez même déjà semer fèves ou mâche et planter ail ou petits fruits."
 
 [[questions]]
 kind = "boolean"

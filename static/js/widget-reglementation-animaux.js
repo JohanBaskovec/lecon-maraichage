@@ -48,7 +48,7 @@ if (host) {
     }
 
     if (s.ruminants) {
-      steps.push("Ovins / caprins / bovins / porcs : déclaration obligatoire à l'EDE dès le 1ᵉʳ animal, identification (2 boucles dont 1 électronique pour ovins/caprins ; 2 boucles + passeport pour bovins ; tatouage/boucle pour porcs) et registre d'élevage ; vétérinaire sanitaire obligatoire dès le 1ᵉʳ bovin, ovin ou caprin (et dès 1 porc reproducteur ou 2 porcs charcutiers, arrêté du 23 juil. 2012) ; prophylaxies obligatoires dès le 1ᵉʳ bovin ou dès 6 ovins/caprins de plus de 6 mois (brucellose).");
+      steps.push("Ovins / caprins / bovins / porcs : déclaration obligatoire à l'EDE dès le 1ᵉʳ animal, identification (2 boucles dont 1 électronique + recensement annuel pour ovins/caprins ; 2 boucles + passeport pour bovins ; tatouage/boucle pour porcs) et registre d'élevage ; vétérinaire sanitaire obligatoire dès le 1ᵉʳ bovin, ovin ou caprin (et dès 1 porc reproducteur ou 2 porcs charcutiers, arrêté du 23 juil. 2012) ; prophylaxies obligatoires dès le 1ᵉʳ bovin, dès 6 ovins/caprins de plus de 6 mois — ou dès le 1ᵉʳ ovin/caprin en cas de vente de lait/fromages (brucellose, arrêté du 10 oct. 2013).");
       if (isSale) {
         steps.push("Vente de lait cru / fromages : déclaration DDPP (plus autorisation préfectorale spécifique, cheptel officiellement indemne, refroidissement < 4 °C et DLC 72 h pour le lait cru liquide ; voire agrément sanitaire), fromagerie conforme Paquet Hygiène (CE 852/853), PMS et autocontrôles Listeria / Salmonella / E. coli / Staphylococcus.");
         steps.push("Vente de viande (agneaux, chevreaux, veaux, porcs) : passage en abattoir agréé 100 % obligatoire.");

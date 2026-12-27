@@ -315,7 +315,7 @@ if (host) {
           <text x="128" y="24" text-anchor="middle" font-size="10.5" font-weight="700" fill="#f3fbf4">${seed.evalDay} : Levée vigoureuse !</text>
         `;
       } else if (ev.depthTooDeep) {
-        const reachY = Math.max(surfaceY + 18, seedY - (seed.maxDepth + 1.2) * cmPx);
+        const reachY = Math.max(surfaceY + 6, Math.min(seedY - seedRy - 4, seedY - (seed.maxDepth + 1.2) * cmPx));
         sproutSvg = `
           <path d="M160 ${seedY - seedRy} Q152 ${(seedY + reachY) / 2} 165 ${reachY}" fill="none" stroke="#d9cf82" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="4 2"/>
           <circle cx="165" cy="${reachY}" r="4" fill="#d97059"/>

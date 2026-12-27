@@ -176,8 +176,8 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "duree-germinative",
         file: "schema-duree-germinative.webp",
         title: "Durée germinative moyenne des graines potagères et test de germination sur essuie-tout",
-        caption: "Schéma 10.1 — Toutes les graines ne vieillissent pas au même rythme : avant de semer un vieux sachet, 10 graines sur essuie-tout humide donnent la vérité en 4 à 10 jours (14 à 21 jours pour les espèces lentes : panais, carotte, persil).",
-        alt: "Graphique aquarelle gradué de 0 à 6 ans comparant la longévité germinative (panais et oignon 1 à 2 ans ; carotte, poireau et persil 3 ans ; haricot, pois, radis, laitue 4 ans ; tomate, courge, chou 5 à 6 ans) accompagné d'un test pratique sur essuie-tout humide montrant 8 graines germées sur 10 (80 %).",
+        caption: "Schéma 10.1 — Toutes les graines ne vieillissent pas au même rythme : panais, oignon et poireau perdent vite leur pouvoir germinatif (1–2 ans en conditions courantes, jusqu'à 2–3 ans au frais et très sec pour le poireau). Avant de semer un vieux sachet, 10 graines sur essuie-tout humide donnent la vérité en 4 à 10 jours (14 à 21 jours pour les espèces lentes : panais, carotte, persil).",
+        alt: "Graphique aquarelle gradué de 0 à 6 ans comparant la longévité germinative (panais et oignon 1 à 2 ans ; carotte, persil et poireau jusqu'à 3 ans en stockage frais et très sec — plutôt 1 à 2 ans en conditions courantes pour le poireau ; haricot, pois, radis, laitue 4 ans ; tomate, courge, chou 5 à 6 ans) accompagné d'un test pratique sur essuie-tout humide montrant 8 graines germées sur 10 (80 %).",
     },
     DiagramPlate {
         id: "reflexes-aleas",
@@ -422,7 +422,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-chambre-froide-lowtech.webp",
         title: "Chambre froide basse consommation autoconstruite (système type CoolBot à 2 sondes)",
         caption: "Schéma 20.1 — Isolation continue sur les 6 faces, pare-vapeur côté chaud (extérieur), joint étanche et régulateur antigivre à 2 sondes pour maintenir 4 °C (légumes en bacs fermés pour conserver ~90 % d'humidité).",
-        alt: "Coupe architecturale aquarelle d'une petite chambre froide en bois isolé de 2 m sur 2 m montrant l'isolation 10 cm, le joint de porte étanche, le climatiseur standard piloté par régulateur à 2 sondes (4 °C sans givre), l'unité extérieure abritée à l'ombre et les cagettes doublées/fermées protégeant les légumes du dessèchement.",
+        alt: "Coupe architecturale aquarelle d'une petite chambre froide en bois isolé de 2 m sur 2 m montrant l'isolation continue (10 cm de polyuréthane/PIR R ≥ 4,5, ou 18 cm de liège expansé), le joint de porte étanche, le climatiseur standard piloté par régulateur à 2 sondes (4 °C sans givre), l'unité extérieure abritée à l'ombre et les cagettes doublées/fermées protégeant les légumes du dessèchement.",
     },
     DiagramPlate {
         id: "eau-hors-reseau",
@@ -569,7 +569,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-demarrer-quatre-saisons.webp",
         title: "Par où commencer selon la saison en cours & temps réel par semaine",
         caption: "Schéma 1.1 — On peut démarrer un potager sur sol vivant en automne (saison royale), en hiver, au printemps ou en été, avec des repères réalistes de temps hebdomadaire selon sa surface.",
-        alt: "Planche didactique en 4 colonnes présentant les 3 premiers gestes concrets selon la saison où l'on démarre : 1. Automne (sept.–nov., saison royale : tests sol bocal/boudin/drainage, occultation cartons+feuilles/paille jusqu'en mars, plantation ail/fèves/mâche/petits fruits) ; 2. Hiver (déc.–fév. : observer soleil bas/vent/flaques, commander 6–8 sachets bio et chiner 4 outils forgés, ne jamais travailler terre gelée ou boueuse) ; 3. Printemps (mars–mai : démarrage express par scalpage 4 cm ou carton+12 cm de compost bien mûr, semis radis/laitues/pois puis plantation tomates/courgettes en mai) ; 4. Été (juin–août : semis relais haricots jusqu'à mi-juillet, radis noir, navets, épinards + occultation 6–8 sem. au chaud pour l'automne). Bandeau bas : temps réel hebdomadaire en pic printemps-été (balcon 3–6 bacs : 45 min–1 h/sem. ; premier jardin 15–30 m² : 1 h 30–2 h 30/sem. ; potager familial 60–120 m² : 4–6 h/sem., divisé par 3 en automne-hiver).",
+        alt: "Planche didactique en 4 colonnes présentant les 3 premiers gestes concrets selon la saison où l'on démarre : 1. Automne (sept.–nov., saison royale : tests sol bocal/boudin/drainage, occultation cartons+feuilles/paille jusqu'en mars, semis fèves/mâche et plantation ail/petits fruits) ; 2. Hiver (déc.–fév. : observer soleil bas/vent/flaques, commander 6–8 sachets bio et chiner 4 outils forgés, ne jamais travailler terre gelée ou boueuse) ; 3. Printemps (mars–mai : démarrage express par scalpage 4 cm ou carton+12 cm de compost bien mûr, semis radis/laitues/pois puis plantation tomates/courgettes en mai) ; 4. Été (juin–août : semis relais haricots jusqu'à mi-juillet, radis noir, navets, épinards + occultation 6–8 sem. au chaud pour l'automne). Bandeau bas : temps réel hebdomadaire en pic printemps-été (balcon 3–6 bacs : 45 min–1 h/sem. ; premier jardin 15–30 m² : 1 h 30–2 h 30/sem. ; potager familial 60–120 m² : 4–6 h/sem., divisé par 3 en automne-hiver).",
     },
     DiagramPlate {
         id: "test-boudin-textures",
@@ -772,7 +772,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-emmanchement-forge-acier.webp",
         title: "Fabrication d'outils : bois vert, emmanchement & forge de l'acier",
         caption: "Schéma 24.2 — Fendre le frêne dans le fil, aligner les cernes dans le sens de l'effort, puis maîtriser les 4 températures clés de l'acier carboné (forgeage, normalisation, trempe à l'huile et revenu au four).",
-        alt: "Planche technique aquarelle sur les outils maison : 1. Bois vert fendu au fil (frêne pour manches, acacia/châtaignier pour piquets) façonné à la plane sur banc d'âne ; 2. Emmanchement solide avec cernes parallèles à l'effort et coins bois + métal ; 3. Petite forge au charbon de bois (forgeage 850–1 050 °C, trempe à l'huile tiède vers 800–830 °C juste au-dessus du point de Curie ~770 °C) ; 4. Revenu obligatoire au four 1–2 h à 190–250 °C contre la fragilité de la martensite + sécurité coton/laine.",
+        alt: "Planche technique aquarelle sur les outils maison : 1. Bois vert fendu au fil (frêne pour manches, robinier/châtaignier pour piquets) façonné à la plane sur banc d'âne ; 2. Emmanchement solide avec cernes parallèles à l'effort et coins bois + métal ; 3. Petite forge au charbon de bois (forgeage 850–1 050 °C, trempe à l'huile tiède vers 800–830 °C juste au-dessus du point de Curie ~770 °C) ; 4. Revenu obligatoire au four 1–2 h à 190–250 °C contre la fragilité de la martensite + sécurité coton/laine.",
     },
     DiagramPlate {
         id: "cordage-noeuds-laine",

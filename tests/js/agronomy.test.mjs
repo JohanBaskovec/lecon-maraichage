@@ -207,6 +207,10 @@ test("computeBalconyBox calculates volume without clay-ball drainage, wall+floor
   // Small deep pot (20x20x50 cm) must divide by actual 0.04 m² footprint, not clamped 0.08 m²
   const smallDeepPot = computeBalconyBox({ lengthCm: 20, widthCm: 20, depthCm: 50, wetKgPerL: 1.0 });
   assert.ok(smallDeepPot.loadKgM2 > 500);
+
+  // Minimum pot (20x15x14 cm -> 3 L) must still conserve total substrate volume
+  const minPot = computeBalconyBox({ lengthCm: 20, widthCm: 15, depthCm: 14, wetKgPerL: 0.72 });
+  assert.equal(minPot.terreauL + minPot.compostL + minPot.perliteL, minPot.soilLiters);
 });
 
 test("computeIrrigationMinutes computes exact T-Tape and micro-sprinkler runtimes without premature rounding", () => {

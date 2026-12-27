@@ -63,7 +63,7 @@ if (host) {
       forSolar: "mid",
     },
     pin_resineux: {
-      label: "Bois résineux (pin / épicéa) ou bois humide",
+      label: "Bois résineux sec (pin / épicéa — non adapté à la friction)",
       forFriction: "fail_resin",
       forSpark: "high_only",
       forSolar: "low",
@@ -87,7 +87,7 @@ if (host) {
       forSolar: "low",
     },
     papier_blanc: {
-      label: "Papier blanc lisse ou herbe humide",
+      label: "Papier blanc lisse ou bois/herbe humide",
       forFriction: "wrong_tool",
       forSpark: "none",
       forSolar: "fail_white",
@@ -95,9 +95,9 @@ if (host) {
   };
 
   const WEATHERS = {
-    sec_soleil: { label: "Temps sec & plein soleil", penalty: 0, sun: true, wet: false, wind: false },
-    couvert_vent: { label: "Temps couvert & vent soutenu", penalty: 18, sun: false, wet: false, wind: true },
-    humide_pluie: { label: "Bruine / air très humide", penalty: 32, sun: false, wet: true, wind: false },
+    sec_soleil: { label: "Temps sec & plein soleil", sun: true, wet: false, wind: false },
+    couvert_vent: { label: "Temps couvert & vent soutenu", sun: false, wet: false, wind: true },
+    humide_pluie: { label: "Bruine / air très humide", sun: false, wet: true, wind: false },
   };
 
   const STOVES = {
@@ -175,11 +175,11 @@ if (host) {
         notes.push("Pour la friction, sélectionnez d'abord un couple de bois sec non résineux (planchette + drille) : le char cloth ou l'écorce servent de récepteur/nid, pas de couple de friction.");
       }
       if (w.wet) {
-        prob = Math.max(5, prob - 40);
+        prob = Math.max(Math.min(prob, 5), prob - 40);
         verdict = "warn";
         notes.push("Par bruine ou air saturé d'humidité, la friction bois sur bois devient très difficile : abritez la planchette et fendez du bois mort pour prélever le cœur sec.");
       } else if (w.wind) {
-        prob = Math.max(10, prob - 15);
+        prob = Math.max(Math.min(prob, 10), prob - 15);
         notes.push("Protégez l'encoche en V du vent (corps ou abri) : un courant d'air refroidit la sciure avant les 380–420 °C d'auto-inflammation.");
       }
     } else if (m.kind === "spark_low" || m.kind === "spark_med") {
@@ -195,7 +195,7 @@ if (host) {
         notes.push("Étincelle trop brève pour ce support : silex + acier ou FeS₂ exigent impérativement du tissu carbonisé (char cloth) ou de l'amadouvier (trama) sec pour former une braise.");
       }
       if (w.wet) {
-        prob = Math.max(10, prob - 25);
+        prob = Math.max(Math.min(prob, 10), prob - 25);
         verdict = "warn";
         notes.push("Gardez absolument l'amadouvier ou le char cloth en boîte étanche : humide, il ne capte plus l'étincelle.");
       }
@@ -212,7 +212,8 @@ if (host) {
         notes.push("Un support humide ou lisse bloque la prise de flamme même avec un ferrocérium : grattez de l'écorce de bouleau ou préparez des copeaux fins de bois gras.");
       }
       if (w.wet) {
-        prob = Math.max(35, prob - 12);
+        const wetFloor = t.forSpark === "ideal" || t.forSpark === "high_only" ? 35 : 5;
+        prob = Math.max(Math.min(prob, wetFloor), prob - 12);
         notes.push("Atout du ferrocérium : la barre fonctionne même mouillée, et la bétuline de l'écorce de bouleau reste inflammable sous la pluie.");
       }
     } else if (m.kind === "solar") {
@@ -227,13 +228,13 @@ if (host) {
         verdict = "warn";
         notes.push("Le papier blanc réfléchit une grande partie de la lumière (ou l'herbe humide bloque à 100 °C) : préférez un amadou sombre (char cloth, bois noirci, amadouvier).");
       } else {
-        prob = Math.max(35, prob - 35);
+        prob = Math.max(Math.min(prob, 35), prob - 35);
         notes.push("Allumage plus lent sur bois clair ou résineux : noircissez le point visé au charbon ou utilisez du char cloth.");
       }
     }
 
     if (!s.threeCalibers && prob > 0) {
-      prob = Math.max(10, prob - 30);
+      prob = Math.max(Math.min(prob, 10), prob - 30);
       verdict = "warn";
       notes.push("Attention : sans vos 3 calibres de bois mort sec (« clac » net) préparés AVANT la première étincelle, votre braise risque de s'éteindre avant de nourrir une vraie flamme !");
     }

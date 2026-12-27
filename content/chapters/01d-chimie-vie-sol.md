@@ -51,7 +51,7 @@ Comment la matière organique posée en surface (paille, feuilles mortes, compos
 
 1. **Les broyeurs de surface (macro- et mésofaune)** : **cloportes, mille-pattes, collemboles et acariens décomposeurs** découpent et mâchent les feuilles mortes et la paille en minuscules confettis, multipliant la surface accessible aux microbes.
 2. **Les chimistes microscopiques (champignons saprophytes et bactéries)** : les **champignons décomposeurs** digèrent les matières dures et boisées (cellulose, lignine) grâce à leurs enzymes et sécrètent des colles naturelles (polysaccharides, mucilages) qui, avec leur réseau de filaments, soudent les grumeaux du sol ; les **bactéries** digèrent les matières tendres et azotées et transforment l'azote organique en ions assimilables (`NH₄⁺`, `NO₃⁻`) — un processus appelé **minéralisation**.
-3. **Les micro-prédateurs (protozoaires, nématodes bactérivores)** : en broutant bactéries et champignons en excès autour des racines, ils relâchent de l'azote minéral directement au contact des poils absorbants !
+3. **Les micro-prédateurs (protozoaires, nématodes bactérivores et fongivores)** : en broutant bactéries et champignons en excès autour des racines, ils relâchent de l'azote minéral directement au contact des poils absorbants !
 4. **Les brassages profonds (vers de terre)** et **l'extension racinaire (mycorhizes)** bouclent la boucle en liant matière minérale, humus et racines.
 
 {{schema:reseau-trophique-sol}}

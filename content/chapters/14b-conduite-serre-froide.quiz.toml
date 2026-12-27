@@ -26,7 +26,7 @@ options = [
   "Aucun gain thermique la nuit : le voile interne sert uniquement à empêcher la condensation de tomber."
 ]
 correct_index = 1
-explanation = "Un tunnel simple gagne à peine +1 à +2 °C par nuit claire ; l'ajout d'une seconde lame d'air sous P17 porte le gain passif à +3 à +5 °C lors d'un gel radiatif (jusqu'à +5 à +6 °C avec P30 ou double épaisseur après une belle journée ensoleillée, mais seulement +2 à +3 °C lors d'une vague de froid advective nuageuse)."
+explanation = "Un tunnel simple ne garde que 0 à +1 °C par nuit claire (au mieux +1 à +2 °C avec un film thermique chargé) ; l'ajout d'une seconde lame d'air sous P17 porte le gain passif à +3 à +5 °C lors d'un gel radiatif (jusqu'à +5 à +6 °C avec P30 ou double épaisseur après une belle journée ensoleillée, mais seulement +2 à +3 °C lors d'une vague de froid advective nuageuse)."
 
 [[questions]]
 id = "ser-q3"

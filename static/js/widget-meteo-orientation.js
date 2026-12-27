@@ -83,7 +83,7 @@ if (host) {
       verdict = "warn";
       baroText = `Chute rapide (${s.baroDelta.toFixed(1).replace(".", ",")} hPa / 3 h)`;
       baroDetail = "Perturbation active / coup de vent imminent !";
-      alerts.push("Alerte barométrique (> 4 hPa de chute en 3 h) : arrimez tunnels, châssis, bâches et tuteurs dès maintenant.");
+      alerts.push("Alerte barométrique (≥ 4 hPa de chute en 3 h) : arrimez tunnels, châssis, bâches et tuteurs dès maintenant.");
     } else if (s.baroDelta <= -1.5) {
       baroText = `Baisse modérée (${s.baroDelta.toFixed(1).replace(".", ",")} hPa / 3 h)`;
       baroDetail = "Approche d'un front dans les 12–24 h.";
@@ -111,7 +111,7 @@ if (host) {
       frostDetail = "Note physique : le point de rosée ne dépasse jamais la température de l'air (saturation / brouillard à 100 % HR). Ajustez vos curseurs.";
       verdict = "warn";
       alerts.push("Cohérence physique : le point de rosée est toujours inférieur ou égal à la température de l'air (lorsqu'ils sont égaux, l'air est saturé à 100 % HR : rosée ou brouillard).");
-    } else if (c.clearSky && s.calmWind && s.dewPoint <= 0 && s.tempEvening <= 12) {
+    } else if (c.clearSky && s.calmWind && s.dewPoint <= 0 && s.tempEvening <= 16) {
       frostLevel = "Élevé (gelée radiative)";
       frostDetail = `Point de rosée à ${s.dewPoint} °C sous ciel clair sans vent : gel blanc probable avant l'aube.`;
       verdict = "warn";
@@ -121,6 +121,7 @@ if (host) {
       frostDetail = s.calmWind
         ? `Refroidissement marqué au ras du sol (point de rosée ${s.dewPoint} °C).`
         : "Le vent brasse l'air, mais attention s'il tombe en seconde partie de nuit !";
+      if (s.dewPoint <= 0) verdict = "warn";
       alerts.push("Nuit fraîche sous ciel clair : surveillez particulièrement les points bas du terrain (« trous à gel ») où l'air froid s'accumule.");
     }
 

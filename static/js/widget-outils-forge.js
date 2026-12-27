@@ -25,7 +25,7 @@ if (host) {
 
   const FORGE_TOOLS = {
     couteau: { label: "Couteau de récolte / ciseau à bois (tranchant fin)", minT: 190, maxT: 215, targetColor: "Jaune pâle à jaune paille clair (190–210 °C)" },
-    choc: { label: "Binette / serfouette / hachette légère (outil de choc)", minT: 230, maxT: 255, targetColor: "Jaune foncé à brun-bronze (230–250 °C ; burin/merlin : 265–290 °C pourpre-bleu)" },
+    choc: { label: "Binette / serfouette / hachette légère (outil de choc)", minT: 230, maxT: 255, targetColor: "Jaune foncé à brun-bronze (230–250 °C ; burin/merlin : 260–290 °C pourpre-bleu)" },
   };
 
   let state = {
@@ -49,7 +49,7 @@ if (host) {
 
   function tempColorInfo(t) {
     if (t < 720) return { label: "Rouge sombre (sous point de Curie)", mag: "Magnétique (aimant colle)" };
-    if (t < 775) return { label: "Rouge cerise naissant (proche Curie ~770 °C)", mag: "Transition magnétique" };
+    if (t < 785) return { label: "Rouge cerise naissant (proche Curie ~770 °C)", mag: "Transition magnétique (trop juste pour tremper)" };
     if (t <= 845) return { label: "Rouge cerise clair (zone de trempe idéale)", mag: "Amagnétique (au-dessus de Curie)" };
     if (t <= 1050) return { label: "Rouge-orange à jaune (zone de forgeage)", mag: "Amagnétique (grain grossit si trempé ici !)" };
     if (t <= 1150) return { label: "Jaune clair (limite haute de forgeage — grain grossit très vite)", mag: "Amagnétique (surchauffe dangereuse !)" };
@@ -61,7 +61,7 @@ if (host) {
     if (t < 185) return "Trop bas (< 185 °C) — contraintes encore fortes";
     if (t <= 225) return "Jaune très pâle à jaune paille (dureté max, tranchant fin)";
     if (t <= 255) return "Jaune foncé à brun-bronze (ténacité élevée, binettes/hachettes)";
-    if (t <= 290) return "Pourpre / violet à bleu (265–290 °C — burins, merlins, chocs forts)";
+    if (t <= 290) return "Pourpre / violet à bleu (260–290 °C — burins, merlins, chocs forts)";
     return "Bleu pâle / gris (> 290 °C — ressort très souple, perd le fil)";
   }
 
@@ -129,10 +129,10 @@ if (host) {
         resultLabel = "Trempe ratée (trop froid)";
         resultSub = "Sous ou trop près du point de Curie (~770 °C)";
         alerts.push("Température trop basse : chauffez jusqu'à perte franche de magnétisme à l'aimant (~770 °C) puis montez à ~800–830 °C (rouge cerise clair) avant de plonger.");
-      } else if (s.quenchTempC > 860) {
+      } else if (s.quenchTempC > 845) {
         verdict = "warn";
         resultLabel = "Grain grossier & fragile";
-        resultSub = "Trempe trop chaude (> 860 °C)";
+        resultSub = "Trempe trop chaude (> 845 °C)";
         alerts.push("Trempe trop chaude : le grain cristallin grossit et rend la lame cassante. Normalisez puis trempez juste au-dessus du point de Curie (800–830 °C).");
       }
 
@@ -143,6 +143,10 @@ if (host) {
         alerts.push("Ces aciers au carbone ne trempent pas à l'air : plongez la lame dans de l'huile végétale tiède (~50–60 °C).");
       } else if (s.quenchMedium === "eau_froide") {
         verdict = "warn";
+        if (s.quenchTempC >= 785 && s.quenchTempC <= 845) {
+          resultLabel = "Risque de tapures (fissures)";
+          resultSub = "Trempe à l'eau froide trop brutale";
+        }
         alerts.push("Risque de tapures (fissures) ! L'eau froide refroidit trop brutalement les aciers de récupération (limes, ressorts) : préférez l'huile végétale tiède (~50–60 °C).");
       }
 
@@ -316,7 +320,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Blocage d'emmanchement</span>
             <strong class="calc-kpi-val">Coin bois dur sec</strong>
-            <small>Chêne/acacia + huile de lin (sans vernis)</small>
+            <small>Chêne/robinier + huile de lin (sans vernis)</small>
           </div>
         </div>
         <div class="lab-diagnosis ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">

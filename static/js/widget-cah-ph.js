@@ -319,7 +319,7 @@ if (host) {
       const sharp = ph > 7.6 ? (ph - 7.6) * 115 : 0;
       fe -= mild + sharp;
     }
-    const chelation = humus >= 4 ? (humus - 3.5) * 3.0 : 0;
+    const chelation = humus >= 4 ? (humus - 3.0) * 7.5 : 0;
     fe = Math.round(clamp(fe + chelation, 10, 100));
 
     return { n, p, k, fe };

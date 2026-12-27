@@ -248,7 +248,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
       choices: [
         {
           label: isOcean
-            ? "Épamprer proprement les 30 cm bas par temps sec, poser un abri parapluie ouvert au vent et arroser strictement au pied"
+            ? "Effeuiller proprement les 30 cm bas par temps sec, poser un abri parapluie ouvert au vent et arroser strictement au pied"
             : "Tendre un voile d'ombrage 30–50 % sur salades/tomates, garder 10 cm de paillis, arroser copieusement au pied le soir et vérifier la turgescence à 7 h",
           effects: { soil: 6, water: 8, bio: 5, harvest: 9.5 },
           lesson: isOcean
