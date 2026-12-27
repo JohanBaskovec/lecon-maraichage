@@ -776,8 +776,8 @@ impl CourseCatalog {
 
         // Annotate glossary definitions with clickable links to other glossary terms, plants, and animals.
         for g in &mut glossary {
-            g.definition_html =
-                lexicon_matcher.annotate_html(&escape_html(&g.definition), Some(("glossary", &g.slug)));
+            g.definition_html = lexicon_matcher
+                .annotate_html(&escape_html(&g.definition), Some(("glossary", &g.slug)));
         }
 
         for m in manifest.modules {
@@ -1091,8 +1091,7 @@ impl CourseCatalog {
                 })
                 .collect();
             let ex = Some(("animal", a.slug.as_str()));
-            a.role_summary_html =
-                lexicon_matcher.annotate_html(&escape_html(&a.role_summary), ex);
+            a.role_summary_html = lexicon_matcher.annotate_html(&escape_html(&a.role_summary), ex);
             a.key_gesture_html = lexicon_matcher.annotate_html(&escape_html(&a.key_gesture), ex);
             a.vigilance_html = lexicon_matcher.annotate_html(&escape_html(&a.vigilance), ex);
             a.garden_synergy_html =
@@ -2264,14 +2263,7 @@ impl LexiconMatcher {
 
         for c in crops {
             for pat in crop_patterns(c) {
-                add_pattern_to_index(
-                    &mut by_first_word,
-                    &mut seen_keys,
-                    &pat,
-                    "crop",
-                    &c.slug,
-                    3,
-                );
+                add_pattern_to_index(&mut by_first_word, &mut seen_keys, &pat, "crop", &c.slug, 3);
             }
         }
 
@@ -2369,12 +2361,7 @@ impl LexiconMatcher {
         out
     }
 
-    fn annotate_text_node(
-        &self,
-        text: &str,
-        exclude_self: Option<(&str, &str)>,
-        out: &mut String,
-    ) {
+    fn annotate_text_node(&self, text: &str, exclude_self: Option<(&str, &str)>, out: &mut String) {
         if text.trim().is_empty() {
             out.push_str(text);
             return;
@@ -2466,9 +2453,7 @@ fn html_entity_len(s: &str) -> Option<usize> {
         return None;
     }
     let max_scan = s.len().min(12);
-    let bytes = s.as_bytes();
-    for j in 1..max_scan {
-        let b = bytes[j];
+    for (j, &b) in s.as_bytes()[..max_scan].iter().enumerate().skip(1) {
         if b == b';' && j >= 2 {
             return Some(j + 1);
         }
@@ -2558,7 +2543,11 @@ fn is_join_separator(sep: &str) -> bool {
     true
 }
 
-fn tokens_match_exact_case(text: &str, slice: &[TextToken<'_>], rule: &CompiledLexiconRule) -> bool {
+fn tokens_match_exact_case(
+    text: &str,
+    slice: &[TextToken<'_>],
+    rule: &CompiledLexiconRule,
+) -> bool {
     if slice.len() != rule.tokens.len() {
         return false;
     }
@@ -2782,11 +2771,7 @@ fn add_pattern_to_index(
                 .chars()
                 .all(|c| !c.is_alphabetic() || c.is_uppercase()));
 
-    let key = (
-        token_lowers.join(" "),
-        kind.to_string(),
-        slug.to_string(),
-    );
+    let key = (token_lowers.join(" "), kind.to_string(), slug.to_string());
     if !seen_keys.insert(key) {
         return;
     }
@@ -2814,10 +2799,7 @@ fn add_pattern_to_index(
     };
 
     for variant in first_variants {
-        by_first_word
-            .entry(variant)
-            .or_default()
-            .push(rule.clone());
+        by_first_word.entry(variant).or_default().push(rule.clone());
     }
 }
 
@@ -2826,15 +2808,31 @@ fn crop_patterns(c: &CropEntry) -> Vec<String> {
     let base = c.name.split('(').next().unwrap_or(&c.name).trim();
     out.push(base.to_string());
     match c.slug.as_str() {
-        "radis" => out.extend(["radis", "radis noir", "radis de 18 jours"].into_iter().map(String::from)),
-        "laitue" => out.extend(["laitue", "batavia", "romaine"].into_iter().map(String::from)),
+        "radis" => out.extend(
+            ["radis", "radis noir", "radis de 18 jours"]
+                .into_iter()
+                .map(String::from),
+        ),
+        "laitue" => out.extend(
+            ["laitue", "batavia", "romaine"]
+                .into_iter()
+                .map(String::from),
+        ),
         "roquette-mesclun" => out.extend(["roquette", "mesclun"].into_iter().map(String::from)),
-        "haricot-vert" => out.extend(["haricot", "haricot vert", "haricot nain", "haricot à rames"].into_iter().map(String::from)),
+        "haricot-vert" => out.extend(
+            ["haricot", "haricot vert", "haricot nain", "haricot à rames"]
+                .into_iter()
+                .map(String::from),
+        ),
         "feve" => out.push("fève".into()),
         "petit-pois" => out.extend(["petit pois", "pois"].into_iter().map(String::from)),
         "courgette" => out.push("courgette".into()),
         "concombre" => out.extend(["concombre", "cornichon"].into_iter().map(String::from)),
-        "courge-potimarron" => out.extend(["courge", "potimarron", "butternut"].into_iter().map(String::from)),
+        "courge-potimarron" => out.extend(
+            ["courge", "potimarron", "butternut"]
+                .into_iter()
+                .map(String::from),
+        ),
         "tomate" => out.extend(["tomate", "tomate cerise"].into_iter().map(String::from)),
         "poivron-piment" => out.extend(["poivron", "piment"].into_iter().map(String::from)),
         "aubergine" => out.push("aubergine".into()),
@@ -2849,35 +2847,64 @@ fn crop_patterns(c: &CropEntry) -> Vec<String> {
         "oignon" => out.push("oignon".into()),
         "ail-echalote" => out.extend(["ail", "échalote"].into_iter().map(String::from)),
         "poireau" => out.push("poireau".into()),
-        "chou-pomme-kale" => out.extend(["chou", "chou pommé", "chou kale", "kale"].into_iter().map(String::from)),
+        "chou-pomme-kale" => out.extend(
+            ["chou", "chou pommé", "chou kale", "kale"]
+                .into_iter()
+                .map(String::from),
+        ),
         "brocoli" => out.push("brocoli".into()),
         "navet" => out.push("navet".into()),
-        "fraise" => {} // Handled via fruit "fraisier"
+        "fraise" => {}      // Handled via fruit "fraisier"
         "framboisier" => {} // Handled via fruit "framboisier"
         "basilic-annuelles" => out.push("basilic".into()),
         "persil-ciboulette" => out.extend(["persil", "ciboulette"].into_iter().map(String::from)),
-        "aromatiques-vivaces" => out.extend(["thym", "romarin", "sauge", "origan"].into_iter().map(String::from)),
+        "aromatiques-vivaces" => out.extend(
+            ["thym", "romarin", "sauge", "origan"]
+                .into_iter()
+                .map(String::from),
+        ),
         "rhubarbe-vivaces" => out.push("rhubarbe".into()),
-        "celeri" => out.extend(["céleri", "céleri-rave", "céleri-branche"].into_iter().map(String::from)),
+        "celeri" => out.extend(
+            ["céleri", "céleri-rave", "céleri-branche"]
+                .into_iter()
+                .map(String::from),
+        ),
         "chou-fleur" => out.push("chou-fleur".into()),
         "chou-bruxelles" => out.push("chou de Bruxelles".into()),
         "melon" => out.push("melon".into()),
         "patate-douce" => out.push("patate douce".into()),
         "asperge" => out.push("asperge".into()),
         "artichaut" => out.push("artichaut".into()),
-        "chicoree-scarole" => out.extend(["chicorée", "scarole", "frisée"].into_iter().map(String::from)),
+        "chicoree-scarole" => out.extend(
+            ["chicorée", "scarole", "frisée"]
+                .into_iter()
+                .map(String::from),
+        ),
         "cassis-groseillier" => {} // Handled via fruit "cassis-groseillier"
         "mais-doux" => out.extend(["maïs", "maïs doux"].into_iter().map(String::from)),
         "oseille" => out.push("oseille".into()),
         "aneth-coriandre" => out.extend(["aneth", "coriandre"].into_iter().map(String::from)),
         "topinambour" => out.push("topinambour".into()),
-        "claytone-cuba" => out.extend(["claytone", "claytone de Cuba", "pourpier d'hiver"].into_iter().map(String::from)),
-        "tetragone" => out.extend(["tétragone", "tétragone cornue"].into_iter().map(String::from)),
-        "pois-chiche-lentille" => out.extend(["pois chiche", "lentille"].into_iter().map(String::from)),
+        "claytone-cuba" => out.extend(
+            ["claytone", "claytone de Cuba", "pourpier d'hiver"]
+                .into_iter()
+                .map(String::from),
+        ),
+        "tetragone" => out.extend(
+            ["tétragone", "tétragone cornue"]
+                .into_iter()
+                .map(String::from),
+        ),
+        "pois-chiche-lentille" => {
+            out.extend(["pois chiche", "lentille"].into_iter().map(String::from))
+        }
         _ => {}
     }
     // Avoid overlapping fruit slugs that exist in both crops & fruits
-    if matches!(c.slug.as_str(), "fraise" | "framboisier" | "cassis-groseillier") {
+    if matches!(
+        c.slug.as_str(),
+        "fraise" | "framboisier" | "cassis-groseillier"
+    ) {
         out.clear();
     }
     out
@@ -2892,12 +2919,20 @@ fn fruit_patterns(f: &FruitEntry) -> Vec<String> {
     match f.slug.as_str() {
         "fraisier" => out.extend(["fraisier", "fraise"].into_iter().map(String::from)),
         "framboisier" => out.extend(["framboisier", "framboise"].into_iter().map(String::from)),
-        "cassis-groseillier" => out.extend(["cassis", "cassissier", "groseillier", "groseille"].into_iter().map(String::from)),
+        "cassis-groseillier" => out.extend(
+            ["cassis", "cassissier", "groseillier", "groseille"]
+                .into_iter()
+                .map(String::from),
+        ),
         "groseillier-maquereau" => out.push("groseillier à maquereau".into()),
         "casseille" => out.extend(["casseille", "josta"].into_iter().map(String::from)),
         "mure-sans-epines" => out.push("mûrier sans épines".into()),
         "myrtillier" => out.extend(["myrtillier", "myrtille"].into_iter().map(String::from)),
-        "baie-de-mai" => out.extend(["baie de mai", "camérisier", "haskap"].into_iter().map(String::from)),
+        "baie-de-mai" => out.extend(
+            ["baie de mai", "camérisier", "haskap"]
+                .into_iter()
+                .map(String::from),
+        ),
         "amelanchier" => out.push("amélanchier".into()),
         "sureau-noir" => {} // Handled via wild_plant "sureau-noir"
         "argousier" => out.push("argousier".into()),
@@ -2905,14 +2940,22 @@ fn fruit_patterns(f: &FruitEntry) -> Vec<String> {
         "goji" => out.extend(["goji", "baie de goji"].into_iter().map(String::from)),
         "vigne" => out.extend(["vigne", "raisin"].into_iter().map(String::from)),
         "kiwi-kiwai" => out.extend(["kiwi", "kiwaï"].into_iter().map(String::from)),
-        "passiflore" => out.extend(["passiflore", "fruit de la passion"].into_iter().map(String::from)),
+        "passiflore" => out.extend(
+            ["passiflore", "fruit de la passion"]
+                .into_iter()
+                .map(String::from),
+        ),
         "pommier" => out.push("pommier".into()),
         "poirier" => out.push("poirier".into()),
         "cognassier" => out.extend(["cognassier", "coing"].into_iter().map(String::from)),
         "neflier" => out.extend(["néflier", "nèfle"].into_iter().map(String::from)),
         "nashi" => out.push("nashi".into()),
         "cerisier" => out.extend(["cerisier", "cerise"].into_iter().map(String::from)),
-        "prunier" => out.extend(["prunier", "prune", "mirabelle", "quetsche"].into_iter().map(String::from)),
+        "prunier" => out.extend(
+            ["prunier", "prune", "mirabelle", "quetsche"]
+                .into_iter()
+                .map(String::from),
+        ),
         "pecher" => out.extend(["pêcher", "brugnonier"].into_iter().map(String::from)),
         "abricotier" => out.extend(["abricotier", "abricot"].into_iter().map(String::from)),
         "figuier" => out.extend(["figuier", "figue"].into_iter().map(String::from)),
@@ -2921,7 +2964,11 @@ fn fruit_patterns(f: &FruitEntry) -> Vec<String> {
         "asiminier" => out.extend(["asiminier", "paw-paw"].into_iter().map(String::from)),
         "feijoa" => out.push("feijoa".into()),
         "olivier" => out.push("olivier".into()),
-        "murier-arbre" => out.extend(["mûrier noir", "mûrier blanc"].into_iter().map(String::from)),
+        "murier-arbre" => out.extend(
+            ["mûrier noir", "mûrier blanc"]
+                .into_iter()
+                .map(String::from),
+        ),
         "jujubier" => out.push("jujubier".into()),
         "citronnier" => out.push("citronnier".into()),
         "yuzu-mandarinier" => out.extend(["yuzu", "mandarinier"].into_iter().map(String::from)),
@@ -2946,29 +2993,74 @@ fn animal_patterns(a: &AnimalEntry) -> Vec<String> {
     }
     match a.slug.as_str() {
         "poule-pondeuse" => out.extend(["poule", "poule pondeuse"].into_iter().map(String::from)),
-        "canard-coureur-indien" => out.extend(["canard coureur", "canard coureur indien", "coureur indien"].into_iter().map(String::from)),
+        "canard-coureur-indien" => out.extend(
+            ["canard coureur", "canard coureur indien", "coureur indien"]
+                .into_iter()
+                .map(String::from),
+        ),
         "oie-fermiere" => out.extend(["oie", "oie fermière"].into_iter().map(String::from)),
         "caille-japon" => out.extend(["caille", "caille du Japon"].into_iter().map(String::from)),
         "lapin-fermier" => out.extend(["lapin", "lapin fermier"].into_iter().map(String::from)),
         "pigeon-fermier" => out.push("pigeon".into()),
-        "chevre-laitiere" => out.extend(["chèvre", "chèvre laitière"].into_iter().map(String::from)),
+        "chevre-laitiere" => {
+            out.extend(["chèvre", "chèvre laitière"].into_iter().map(String::from))
+        }
         "brebis-mouton" => out.extend(["brebis", "mouton"].into_iter().map(String::from)),
         "vache-laitiere" => out.extend(["vache", "vache laitière"].into_iter().map(String::from)),
         "ane-maraicher" => out.push("âne maraîcher".into()),
         "cheval-de-trait" => out.push("cheval de trait".into()),
-        "abeille-domestique" => out.extend(["abeille", "abeille domestique"].into_iter().map(String::from)),
+        "abeille-domestique" => out.extend(
+            ["abeille", "abeille domestique"]
+                .into_iter()
+                .map(String::from),
+        ),
         "osmie-rousse" => out.extend(["osmie", "osmie rousse"].into_iter().map(String::from)),
-        "bourdon-terrestre" => out.extend(["bourdon", "bourdon terrestre"].into_iter().map(String::from)),
-        "ver-de-terre-anecique" => out.extend(["ver de terre", "vers de terre", "lombric", "anécique", "épigé", "endogé"].into_iter().map(String::from)),
-        "coccinelle" => out.extend(["coccinelle", "coccinelle à sept points"].into_iter().map(String::from)),
+        "bourdon-terrestre" => out.extend(
+            ["bourdon", "bourdon terrestre"]
+                .into_iter()
+                .map(String::from),
+        ),
+        "ver-de-terre-anecique" => out.extend(
+            [
+                "ver de terre",
+                "vers de terre",
+                "lombric",
+                "anécique",
+                "épigé",
+                "endogé",
+            ]
+            .into_iter()
+            .map(String::from),
+        ),
+        "coccinelle" => out.extend(
+            ["coccinelle", "coccinelle à sept points"]
+                .into_iter()
+                .map(String::from),
+        ),
         "syrphe" => out.extend(["syrphe", "syrphe ceinturé"].into_iter().map(String::from)),
         "chrysope" => out.extend(["chrysope", "chrysope verte"].into_iter().map(String::from)),
         "carabe-dore" => out.extend(["carabe", "carabe doré"].into_iter().map(String::from)),
         "perce-oreille" => out.extend(["perce-oreille", "forficule"].into_iter().map(String::from)),
-        "herisson" => out.extend(["hérisson", "hérisson d'Europe"].into_iter().map(String::from)),
-        "crapaud-commun" => out.extend(["crapaud", "crapaud commun", "grenouille"].into_iter().map(String::from)),
-        "mesange" => out.extend(["mésange", "mésange charbonnière", "mésange bleue"].into_iter().map(String::from)),
-        "pipistrelle" => out.extend(["chauve-souris", "pipistrelle"].into_iter().map(String::from)),
+        "herisson" => out.extend(
+            ["hérisson", "hérisson d'Europe"]
+                .into_iter()
+                .map(String::from),
+        ),
+        "crapaud-commun" => out.extend(
+            ["crapaud", "crapaud commun", "grenouille"]
+                .into_iter()
+                .map(String::from),
+        ),
+        "mesange" => out.extend(
+            ["mésange", "mésange charbonnière", "mésange bleue"]
+                .into_iter()
+                .map(String::from),
+        ),
+        "pipistrelle" => out.extend(
+            ["chauve-souris", "pipistrelle"]
+                .into_iter()
+                .map(String::from),
+        ),
         _ => {}
     }
     out
@@ -2983,16 +3075,42 @@ fn wild_plant_patterns(w: &WildPlantEntry) -> Vec<String> {
     match w.slug.as_str() {
         "ortie-dioique" => out.extend(["ortie", "grande ortie"].into_iter().map(String::from)),
         "pissenlit" => out.extend(["pissenlit", "dent-de-lion"].into_iter().map(String::from)),
-        "plantain-lanceole" => out.extend(["plantain", "plantain lancéolé", "grand plantain"].into_iter().map(String::from)),
+        "plantain-lanceole" => out.extend(
+            ["plantain", "plantain lancéolé", "grand plantain"]
+                .into_iter()
+                .map(String::from),
+        ),
         "ail-des-ours" => out.push("ail des ours".into()),
-        "alliaire-officinale" => out.extend(["alliaire", "herbe à ail"].into_iter().map(String::from)),
-        "chenopode-blanc" => out.extend(["chénopode", "chénopode blanc", "épinard sauvage"].into_iter().map(String::from)),
-        "stellaire-moyenne" => out.extend(["mouron blanc", "stellaire moyenne"].into_iter().map(String::from)),
+        "alliaire-officinale" => {
+            out.extend(["alliaire", "herbe à ail"].into_iter().map(String::from))
+        }
+        "chenopode-blanc" => out.extend(
+            ["chénopode", "chénopode blanc", "épinard sauvage"]
+                .into_iter()
+                .map(String::from),
+        ),
+        "stellaire-moyenne" => out.extend(
+            ["mouron blanc", "stellaire moyenne"]
+                .into_iter()
+                .map(String::from),
+        ),
         "berce-commune" => out.extend(["berce", "berce commune"].into_iter().map(String::from)),
-        "egopode-podagraire" => out.extend(["égopode", "herbe aux goutteux"].into_iter().map(String::from)),
+        "egopode-podagraire" => out.extend(
+            ["égopode", "herbe aux goutteux"]
+                .into_iter()
+                .map(String::from),
+        ),
         "petite-oseille" => out.push("petite oseille".into()),
-        "pourpier-maraicher" => out.extend(["pourpier", "pourpier sauvage", "pourpier maraîcher"].into_iter().map(String::from)),
-        "lierre-terrestre" => out.extend(["lierre terrestre", "gléchome"].into_iter().map(String::from)),
+        "pourpier-maraicher" => out.extend(
+            ["pourpier", "pourpier sauvage", "pourpier maraîcher"]
+                .into_iter()
+                .map(String::from),
+        ),
+        "lierre-terrestre" => out.extend(
+            ["lierre terrestre", "gléchome"]
+                .into_iter()
+                .map(String::from),
+        ),
         "sureau-noir" => out.extend(["sureau", "sureau noir"].into_iter().map(String::from)),
         "ronce-commune" => out.extend(["ronce", "ronce commune"].into_iter().map(String::from)),
         "eglantier" => out.extend(["églantier", "cynorrhodon"].into_iter().map(String::from)),
@@ -3003,22 +3121,56 @@ fn wild_plant_patterns(w: &WildPlantEntry) -> Vec<String> {
         "paquerette" => out.push("pâquerette".into()),
         "violette-odorante" => out.push("violette odorante".into()),
         "reine-des-pres" => out.extend(["reine-des-prés", "ulmaire"].into_iter().map(String::from)),
-        "achillee-millefeuille" => out.extend(["achillée", "achillée millefeuille"].into_iter().map(String::from)),
+        "achillee-millefeuille" => out.extend(
+            ["achillée", "achillée millefeuille"]
+                .into_iter()
+                .map(String::from),
+        ),
         "millepertuis-perfore" => out.push("millepertuis".into()),
-        "camomille-matricaire" => out.extend(["camomille", "camomille matricaire"].into_iter().map(String::from)),
-        "consoude-officinale" => out.extend(["consoude", "consoude officinale"].into_iter().map(String::from)),
+        "camomille-matricaire" => out.extend(
+            ["camomille", "camomille matricaire"]
+                .into_iter()
+                .map(String::from),
+        ),
+        "consoude-officinale" => out.extend(
+            ["consoude", "consoude officinale"]
+                .into_iter()
+                .map(String::from),
+        ),
         "mauve-sylvestre" => out.push("mauve sylvestre".into()),
-        "souci-calendula" => out.extend(["souci officinal", "calendula"].into_iter().map(String::from)),
+        "souci-calendula" => out.extend(
+            ["souci officinal", "calendula"]
+                .into_iter()
+                .map(String::from),
+        ),
         "thym-serpolet" => out.extend(["thym serpolet", "serpolet"].into_iter().map(String::from)),
-        "prele-des-champs" => out.extend(["prêle", "prêle des champs"].into_iter().map(String::from)),
-        "saule-osier" => out.extend(["osier", "saule des vanniers", "saule blanc"].into_iter().map(String::from)),
+        "prele-des-champs" => {
+            out.extend(["prêle", "prêle des champs"].into_iter().map(String::from))
+        }
+        "saule-osier" => out.extend(
+            ["osier", "saule des vanniers", "saule blanc"]
+                .into_iter()
+                .map(String::from),
+        ),
         "lierre-grimpant" => out.push("lierre grimpant".into()),
         "bouleau-verruqueux" => out.push("bouleau".into()),
-        "clematite-vigne-blanche" => out.extend(["clématite", "clématite vigne-blanche"].into_iter().map(String::from)),
+        "clematite-vigne-blanche" => out.extend(
+            ["clématite", "clématite vigne-blanche"]
+                .into_iter()
+                .map(String::from),
+        ),
         "noyer-commun" => out.push("brou de noix".into()),
         "amadouvier" => out.push("amadouvier".into()),
-        "chiendent-rampant" => out.extend(["chiendent", "chiendent rampant"].into_iter().map(String::from)),
-        "liseron-des-champs" => out.extend(["liseron", "liseron des champs", "liseron des haies"].into_iter().map(String::from)),
+        "chiendent-rampant" => out.extend(
+            ["chiendent", "chiendent rampant"]
+                .into_iter()
+                .map(String::from),
+        ),
+        "liseron-des-champs" => out.extend(
+            ["liseron", "liseron des champs", "liseron des haies"]
+                .into_iter()
+                .map(String::from),
+        ),
         "rumex-patience" => out.extend(["rumex", "patience sauvage"].into_iter().map(String::from)),
         _ => {}
     }
@@ -3444,7 +3596,8 @@ mod tests {
         assert!(out.contains("data-ref-slug=\"repiquage\">repiquez</button>"));
 
         // Self-exclusion avoids linking a term inside its own definition
-        let self_out = matcher.annotate_html("Les mycorhizes et le pH.", Some(("glossary", "mycorhize")));
+        let self_out =
+            matcher.annotate_html("Les mycorhizes et le pH.", Some(("glossary", "mycorhize")));
         assert!(!self_out.contains("data-ref-slug=\"mycorhize\""));
         assert!(self_out.contains("data-ref-slug=\"ph-du-sol\""));
     }

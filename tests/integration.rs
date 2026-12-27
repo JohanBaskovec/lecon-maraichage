@@ -1419,7 +1419,11 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     // Verify /lexique-index.json serves all 5 entity kinds with recursively annotated HTML
     let res = app
         .clone()
-        .oneshot(Request::get("/lexique-index.json").body(Body::empty()).unwrap())
+        .oneshot(
+            Request::get("/lexique-index.json")
+                .body(Body::empty())
+                .unwrap(),
+        )
         .await
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
@@ -1495,10 +1499,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
     assert!(
-        ch1.html_body
-            .matches("data-ref-slug=\"compost\"")
-            .count()
-            >= 3,
+        ch1.html_body.matches("data-ref-slug=\"compost\"").count() >= 3,
         "repeated glossary terms should be linked multiple times in the same chapter"
     );
 
