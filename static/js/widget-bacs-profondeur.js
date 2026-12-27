@@ -142,7 +142,7 @@ if (host) {
           <div class="bac-wood-wrap">
             <div class="bac-crops-row">${cropsHtml}</div>
             <div class="bac-wood-footer">
-              ${state.lengthCm} × ${state.widthCm} cm • Profondeur de terre utile : <strong>${state.depthCm} cm</strong>
+              ${state.lengthCm} × ${state.widthCm} cm • Profondeur de substrat utile : <strong>${state.depthCm} cm</strong>
             </div>
           </div>
         </div>
@@ -162,9 +162,9 @@ if (host) {
         <small>≈ ${m.bags40L} sac${m.bags40L > 1 ? "s" : ""} de 40 L (${m.areaM2.toFixed(2).replace(".", ",")} m²)</small>
       </div>
       <div class="calc-kpi">
-        <span class="calc-kpi-label">Poids humide estimé</span>
+        <span class="calc-kpi-label">Poids humide estimé (substrat allégé)</span>
         <strong class="calc-kpi-val ${m.balconyOverload ? "is-danger" : ""}">${m.totalWeightKg} kg</strong>
-        <small>${m.loadKgM2} kg/m² ${state.onBalcony ? "(limite balcon : 350)" : "(sol / jardin)"}</small>
+        <small>${m.loadKgM2} kg/m² ${state.onBalcony ? "(~0,85 kg/L, sans terre franche · limite : 350)" : "(substrat humide · sol / jardin)"}</small>
       </div>
       <div class="calc-kpi">
         <span class="calc-kpi-label">Compatibilité racinaire</span>
@@ -225,7 +225,7 @@ if (host) {
       const names = m.blocked.map((c) => `${c.name} (${c.minDepth} cm)`).join(", ");
       return `
         <div class="lab-feedback is-warn" role="status">
-          <strong>Racines à l'étroit :</strong> ${escapeHtml(names)} touche${m.blocked.length > 1 ? "nt" : ""} le fond du bac (${state.depthCm} cm). Augmentez la profondeur de terre ou choisissez des cultures à enracinement plus superficiel.
+          <strong>Racines à l'étroit :</strong> ${escapeHtml(names)} touche${m.blocked.length > 1 ? "nt" : ""} le fond du bac (${state.depthCm} cm). Augmentez la profondeur de substrat ou choisissez des cultures à enracinement plus superficiel.
         </div>
       `;
     }
@@ -357,7 +357,7 @@ if (host) {
         </label>
 
         <label class="lab-field">
-          <span>Profondeur de terre : <strong data-val-depth>${state.depthCm} cm</strong></span>
+          <span>Profondeur de substrat : <strong data-val-depth>${state.depthCm} cm</strong></span>
           <input type="range" min="15" max="50" step="5" value="${state.depthCm}" data-slider="depthCm" />
         </label>
 
@@ -429,7 +429,7 @@ if (host) {
         const names = current.blocked.map((c) => c.name).join(", ");
         validateMsg = {
           ok: false,
-          text: `Impossible de valider : ${names} manque${current.blocked.length > 1 ? "nt" : ""} de profondeur (${state.depthCm} cm). Augmentez la hauteur de terre ou adaptez les cultures.`,
+          text: `Impossible de valider : ${names} manque${current.blocked.length > 1 ? "nt" : ""} de profondeur (${state.depthCm} cm). Augmentez la hauteur de substrat ou adaptez les cultures.`,
         };
         updateLiveSlots();
         return;

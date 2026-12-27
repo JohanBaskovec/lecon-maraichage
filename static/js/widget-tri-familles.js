@@ -107,7 +107,7 @@ if (host) {
       teaser: "Racine pivotante profonde au feuillage finement découpé.",
       family: "apiacees",
       rotationClue:
-        "Déteste le fumier frais (qui fait fourcher sa racine) : placez-la en 2e ou 3e année après une culture gourmande, loin du céleri et du panais.",
+        "Déteste le fumier frais (qui fait fourcher sa racine) : placez-la en 2ᵉ année après une culture gourmande, loin du céleri et du panais.",
     },
     {
       id: "epinard",
