@@ -178,9 +178,8 @@ if (host) {
   }
 
   function renderWatchSvg(sun) {
-    // Rotate dial so the hour hand points UP (toward Sun) — visual intuition!
-    // On a flat watch where hour hand points toward the Sun (top of SVG = Sun),
-    // the angle of "12" relative to top is -handAngleDeg, and South is at (southDialDeg - handAngleDeg).
+    // Render watch dial fixed with 12 at top (0°), placing the hour hand (pointed at Sun)
+    // and the bisector arrow toward South at their respective dial angles.
     const toRad = (deg) => ((deg - 90) * Math.PI) / 180;
     const handRad = toRad(sun.handAngleDeg);
     const southRad = toRad(sun.southDialDeg);

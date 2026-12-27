@@ -16,7 +16,7 @@ Le premier piège des Solanacées est de les mettre toutes dans le même sac the
 ### Les trois règles de pépinière qui changent tout
 1. **Thermopériode jour/nuit** : une fois levées, tomates, poivrons et aubergines ont besoin d'une **baisse nocturne de 4 à 6 °C** (ex. 20 °C le jour / 14–15 °C la nuit pour la tomate ; 22 °C / 16 °C pour l'aubergine) associée à une lumière maximale. Sans cet écart thermique, la respiration nocturne consomme les sucres produits le jour et les plants filent !
 2. **Ne jamais planter poivrons et aubergines en sol froid** : repiquer une aubergine le 1ᵉʳ mai dans un sol à 12 °C ne fait pas gagner trois semaines — au contraire, la plante se lignifie et bloque sa croissance jusqu'en juillet ! Attendez un sol réchauffé (**≥ 16 °C**, souvent fin mai en climat tempéré).
-3. **La fleur royale du poivron** : la toute première fleur formée exactement dans la fourche basse du poivron (à 15 cm du sol) détourne l'énergie du jeune plant. La supprimer délicatement au doigt favorise une ramification vigoureuse et double souvent la récolte estivale !
+3. **La fleur royale du poivron** : la toute première fleur formée exactement dans la fourche basse du poivron (à 15 cm du sol) détourne l'énergie du jeune plant. La supprimer délicatement au doigt favorise une ramification vigoureuse et augmente sensiblement la récolte estivale (souvent +15 à +30 % sur les poivrons à gros fruits) !
 
 ## 2. Conduite de la tomate : 1 tige, 2 tiges ou taille minimale ?
 

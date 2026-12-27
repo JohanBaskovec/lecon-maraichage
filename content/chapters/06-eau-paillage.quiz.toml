@@ -47,7 +47,7 @@ options = [
   "Parce que l'eau froide sur les feuilles bloque durablement la photosynthèse du lendemain matin"
 ]
 correct_index = 0
-explanation = "Les spores de mildiou et d'alternariose ont besoin d'eau liquide sur le feuillage pendant plusieurs heures pour germer. À l'inverse, l'eau liquide inhibe les spores d'oïdium, qui prospère plutôt par humidité nocturne de l'air, écarts thermiques et stress hydrique aux racines."
+explanation = "Les sporanges du mildiou et les spores de l'alternariose ont besoin d'eau liquide sur le feuillage pendant plusieurs heures pour germer. À l'inverse, l'eau liquide inhibe les spores d'oïdium, qui prospère plutôt par humidité nocturne de l'air, écarts thermiques et stress hydrique aux racines."
 
 [[questions]]
 kind = "order"

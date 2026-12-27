@@ -47,7 +47,7 @@ options = [
   "Il garde les feuilles au sec tout en laissant l'air circuler, privant l'oomycète d'eau liquide."
 ]
 correct_index = 3
-explanation = "Les spores de Phytophthora infestans ont besoin d'eau liquide persistante sur la feuille pour germer. Un abri parapluie ouvert coupe la pluie tout en évitant la condensation d'une serre fermée."
+explanation = "Les sporanges (et zoospores) de Phytophthora infestans ont besoin d'eau liquide persistante sur la feuille pour germer. Un abri parapluie ouvert coupe la pluie tout en évitant la condensation d'une serre fermée."
 
 [[questions]]
 id = "mal-q5"

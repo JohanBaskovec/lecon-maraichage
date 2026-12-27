@@ -111,14 +111,19 @@ const CASES = [
   },
 ];
 
-export function init(root) {
-  mountCaseQuizWidget(root, {
-    exerciseId: "atelier-autopsie-semis",
-    title: "Enquête au sillon : pourquoi ce semis n'a-t-il pas levé ?",
-    intro:
-      "Inspectez 4 sillons où rien n'a levé : observez l'indice trouvé dans la terre pour identifier le coupable exact et choisir le bon réflexe !",
-    cases: CASES,
-    completeMessage:
-      "Bravo ! Vous savez désormais autopsier un semis raté en 30 secondes au lieu de douter de vos graines ou de ressemer deux fois la même erreur.",
-  });
-}
+mountCaseQuizWidget({
+  widgetId: "atelier-autopsie-semis",
+  exerciseId: "atelier-autopsie-semis",
+  kicker: "Atelier enquête • Chapitre 5.1",
+  heading: "Enquête au sillon : pourquoi ce semis n'a-t-il pas levé ?",
+  tablistLabel: "Choisir une enquête de semis",
+  tabPrefix: "Enquête",
+  nextLabel: "Enquête suivante →",
+  resetLabel: "Recommencer les 4 enquêtes",
+  minPassScore: 3,
+  passMessage: (score, total) =>
+    `Bravo (${score}/${total}) ! Vous savez désormais autopsier un semis raté en 30 secondes au lieu de douter de vos graines ou de ressemer deux fois la même erreur.`,
+  failMessage: (score, total, min) =>
+    `Score actuel : ${score}/${total} (minimum ${min}/${total}). Observez bien l'indice dans le sillon et recommencez !`,
+  cases: CASES,
+});

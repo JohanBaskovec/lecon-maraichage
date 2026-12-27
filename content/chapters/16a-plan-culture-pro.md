@@ -30,7 +30,7 @@ Sur une planche permanente bien nourrie et libérée proprement (grâce à la cu
 
 - **Planche ultra-rapide (3 rotations / an, 3 familles distinctes)** :
   - *Mars → fin avril* (45 j) : **Radis & navets primeurs** *(Brassicacées)*.
-  - *Début mai → fin juillet* (80 j) : **Haricots verts** *(Fabacées)* — ou 2 séries de laitues / mesclun *(Astéracées)*.
+  - *Début mai → fin juillet* (80 j) : **Haricots verts** *(Fabacées)* — ou 2 séries de laitues pommées ou à couper *(Astéracées — en évitant un mesclun contenant roquette ou moutardes asiatiques, qui sont aussi des Brassicacées)*.
   - *Fin août → décembre* (110 j) : **Mâche** *(Caprifoliacées)* ou **épinards d'hiver** *(Amaranthacées)* — **sans jamais répéter la famille du printemps** (pas de radis noir après radis/navet, ni d'épinard d'hiver après épinard de printemps !).
 - **Planche d'été gourmande (2 rotations + engrais vert)** :
   - *Mars → mi-mai* (55 j) : **Laitues primeurs ou radis** (récoltés juste avant la plantation des légumes d'été !).

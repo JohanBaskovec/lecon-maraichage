@@ -34,7 +34,7 @@ id = "chr-q3"
 kind = "boolean"
 prompt = "Vrai ou Faux : Après la récolte des haricots en septembre, mieux vaut laisser la planche totalement nue tout l'hiver afin que le gel « repose » la terre."
 answer = false
-explanation = "Faux ! Un sol nu sous les pluies d'automne-hiver subit battance et lessivage des nitrates. On sème un engrais vert (moutarde, phacélie) ou l'on couvre de compost et feuilles mortes."
+explanation = "Faux ! Un sol nu sous les pluies d'automne-hiver subit battance et lixiviation des nitrates. On sème un engrais vert (phacélie, ou moutarde hors future culture de Brassicacées) ou l'on couvre de compost et feuilles mortes."
 
 [[questions]]
 id = "chr-q4"

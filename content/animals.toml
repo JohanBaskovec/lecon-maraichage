@@ -486,8 +486,8 @@ companions = ["Carabe doré", "Hérisson d'Europe", "Lapin fermier"]
 companions_reason = "Paillage permanent, fumier composté et non-labour profitent simultanément aux vers de terre, aux carabes nocturnes et aux champignons mycorhiziens."
 avoid = ["Motobineuse / rotavator", "Sol nu exposé au soleil", "Cuivre en excès"]
 avoid_reason = "Un sol travaillé mécaniquement à haute vitesse détruit les galeries verticales qui mettent des mois à être recréées et expose les vers aux prédateurs et aux UV."
-chapter_slug = "le-sol-vivant"
-chapter_number = "1.1"
+chapter_slug = "chimie-vie-du-sol"
+chapter_number = "1.3"
 
 [[animals]]
 slug = "coccinelle"

@@ -20,13 +20,13 @@ id = "van-q2"
 kind = "choice"
 prompt = "Quelle différence majeure existe-t-il entre le trempage d'un osier brut sec (avec écorce) et celui d'un osier blanc (écorcé) ?"
 options = [
-  "L'osier brut demande ~4 à 12 jours en eau froide (~1 j par 30 cm) puis 24 h de mise en moite, alors que l'osier blanc écorcé ne demande que quelques heures (1 à 4 h)",
+  "L'osier brut demande ~4 à 12 jours en eau froide (~1 j par 30 cm) puis 24 h de mise en moite, alors que l'osier blanc écorcé ne demande que 30 min à 2–3 h",
   "Les deux doivent tremper exactement 15 jours dans l'eau bouillante",
   "L'osier blanc doit tremper trois fois plus longtemps que l'osier brut",
   "L'osier brut ne se trempe jamais et se tresse directement sec"
 ]
 correct_index = 0
-explanation = "L'écorce agit comme une barrière imperméable qui ralentit la réhydratation (4 à 12 jours selon diamètre et température de l'eau). Sans écorce, l'osier blanc absorbe l'eau en 1 à 4 heures : trop trempé, il noircit et devient cassant."
+explanation = "L'écorce agit comme une barrière imperméable qui ralentit la réhydratation (4 à 12 jours selon diamètre et température de l'eau). Sans écorce, l'osier blanc absorbe l'eau en 30 min à 2–3 heures : trop trempé, il noircit et devient cassant."
 
 [[questions]]
 id = "van-q3"

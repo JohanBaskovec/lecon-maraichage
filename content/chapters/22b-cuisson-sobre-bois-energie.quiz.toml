@@ -57,6 +57,6 @@ steps = [
   "Porter la marmite remplie au moins aux 2/3 et couverte à ébullition franche pendant 5 à 10 minutes",
   "Transférer immédiatement la marmite fermée dans une caisse garnie de 10 à 15 cm d'isolant sur les 6 faces sans poche d'air",
   "Laisser cuire doucement entre 80 et 95 °C sans ouvrir le couvercle (50 à 70 % d'économie d'énergie)",
-  "Vérifier que le plat reste au-dessus de 60 °C (hors zone de multiplication bactérienne 5–60 °C) avant de servir ou refroidir rapidement"
+  "Vérifier que le plat reste au-dessus de +63 °C (hors zone de danger +4 à +63 °C) avant de servir ou refroidir rapidement"
 ]
-explanation = "La cuisson des légumes et légumineuses s'effectue entre 80 et 95 °C : une courte ébullition initiale suivie d'une excellente isolation économise 50 à 70 % d'énergie, à condition de ne jamais laisser le plat stagner sous 60 °C."
+explanation = "La cuisson des légumes et légumineuses s'effectue entre 80 et 95 °C : une courte ébullition initiale suivie d'une excellente isolation économise 50 à 70 % d'énergie, à condition de ne jamais laisser le plat stagner sous +63 °C (seuil français ANSES contre les spores thermorésistantes de Clostridium perfringens et Bacillus cereus)."

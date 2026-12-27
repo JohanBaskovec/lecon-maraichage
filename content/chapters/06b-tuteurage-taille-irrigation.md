@@ -41,7 +41,7 @@ Toutes les plantes n'ont pas besoin d'être taillées, mais plusieurs légumes c
 Sur une planche de 80 cm de large, cultiver à la verticale multiplie par deux ou trois la surface de feuillage exposée au soleil sans prendre un mètre carré de terre supplémentaire :
 
 - **Pois grimpants (rames de 1,50 m)** : ils grimpent grâce à des **vrilles** qui s'accrochent aux supports fins (branchages de noisetier ramifiés ou filet à grosses mailles). Semez des deux côtés d'un tipi ou d'une double ligne de rameaux inclinés en « A ».
-- **Haricots à rames (perches de 2,20 m)** : contrairement aux pois, leurs tiges sont **volubiles** — elles s'enroulent en spirale autour d'un support vertical (toujours dans le sens inverse des aiguilles d'une montre, par mouvement de *circumnutation*). Plantez les perches de noisetier ou de bambou en tipi solide avant le semis, 5 à 6 graines au pied de chaque perche.
+- **Haricots à rames (perches de 2,20 m)** : contrairement aux pois, leurs tiges sont **volubiles** — elles s'enroulent en spirale autour d'un support vertical (toujours dans le sens inverse des aiguilles d'une montre vu du dessus, par mouvement de *circumnutation*). Plantez les perches de noisetier ou de bambou en tipi solide avant le semis, 5 à 6 graines au pied de chaque perche.
 - **Concombres et petites courges** : palissés sur un grillage incliné ou une arche légère, leurs fruits pendent propres, droits, à l'abri des limaces et faciles à repérer.
 
 ### Butter pommes de terre et poireaux : jouer avec la lumière

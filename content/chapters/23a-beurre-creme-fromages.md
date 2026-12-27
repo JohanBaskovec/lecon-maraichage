@@ -20,7 +20,7 @@ On peut baratter de la crème douce fraîchement écrémée (beurre de crème do
 
 ### La maturation lactique : texture et arôme de noisette (diacétyle)
 
-Ensemencez la crème (à raison de 2 à 5 % en volume) avec un peu de crème crue fraîche, de yaourt nature, de kéfir ou de babeurre vivant de la veille, puis laissez maturer **12 à 24 heures à 18–20 °C** :
+Ensemencez la crème (à raison de 2 à 5 % en volume) avec un peu de crème crue fraîche, de lait ribot / babeurre vivant, de kéfir ou de ferment lactique mésophile *(évitez le yaourt, dont les bactéries sont thermophiles à 42–45 °C)*, puis laissez maturer **12 à 24 heures à 18–20 °C** :
 
 1. Les bactéries lactiques mésophiles transforment une fraction du lactose en **acide lactique**, faisant chuter le pH vers **4,6–4,8**.
 2. Cette acidification coagule doucement les caséines résiduelles et épaissit la crème : vous venez d'obtenir une véritable **crème fraîche épaisse fermière** !
@@ -34,7 +34,7 @@ Baratter (dans une baratte manuelle, un robot pâtissier ou même un grand bocal
 - **La fenêtre thermique critique : 10 à 14 °C** (en hiver plutôt 13–14 °C, en été plutôt 10–12 °C) :
   - **Trop froid (< 8 °C)** : les triglycérides sont trop cristallisés et rigides ; les globules rebondissent sans fusionner et le barattage devient interminable.
   - **Trop chaud (> 16–18 °C)** : la matière grasse est trop liquide ; le beurre sort mou, huileux, retient beaucoup de babeurre et une part importante de gras repart perdue dans le liquide (mauvais rendement).
-- **Ordres de grandeur réalistes** : avec un lait de vache entier fermier (~3,8 à 4,2 % MG), il faut compter **20 à 25 L de lait entier ≈ 2 L de crème (à ~35–40 % MG) ≈ 1 kg de beurre** (et environ 1 L de babeurre + 18 à 22 L de lait écrémé). Avec une vache Jersiaise (5 % MG), 16 à 18 L suffisent déjà pour 1 kg !
+- **Ordres de grandeur réalistes** : avec un lait de vache entier fermier (~3,8 à 4,2 % MG), il faut compter **20 à 25 L de lait entier ≈ 2,2 à 2,5 L de crème (à ~35–40 % MG) ≈ 1 kg de beurre** (et environ 1,2 à 1,5 L de babeurre + 18 à 22 L de lait écrémé). Avec une vache Jersiaise (5 % MG), 16 à 18 L suffisent déjà pour 1 kg !
 
 ### Lavage à l'eau glacée et malaxage : le secret de la conservation
 
@@ -63,9 +63,9 @@ Les mêmes principes microbiologiques permettent de diversifier tout le garde-ma
 
 | Produit | Flore / Agent coagulant | Température & durée | Points techniques clés |
 | --- | --- | --- | --- |
-| **Yaourt ferme** | Symbiose exacte : *Streptococcus thermophilus* + *Lactobacillus delbrueckii* subsp. *bulgaricus* | **42 à 45 °C** pendant **6 à 8 h** | Préchauffer le lait (80–85 °C 10 min puis refroidir à 45 °C) dénature les protéines sériques et donne un yaourt bien plus ferme ; étuvage zéro électricité dans une **marmite norvégienne** (Ch. 22.2) ! |
+| **Yaourt ferme** | Symbiose exacte : *Streptococcus thermophilus* + *Lactobacillus delbrueckii* subsp. *bulgaricus* | **42 à 45 °C** pendant **6 à 8 h** | Préchauffer le lait (80–85 °C 10 min puis refroidir à 45 °C) dénature les protéines sériques et donne un yaourt bien plus ferme ; étuvage zéro électricité dans une **marmite norvégienne** ([Ch. 22.2](/cours/cuisson-sobre-froid-et-bois-energie)) ! |
 | **Kéfir de lait** | Grains symbiotiques vivants (bactéries lactiques + bactéries acétiques + levures) | **18 à 24 °C** pendant **24 h** | Aucun chauffage nécessaire ! Filtrer sur passoire non métallique (ou inox), rincer rarement les grains et les relancer immédiatement dans du lait frais. Boisson légèrement pétillante et très digeste. |
-| **Fromage frais / faisselle (coagulation lactique)** | Ferments lactiques (petit-lait de la veille ou yaourt) + **très peu de présure** (2–4 gouttes/L) | **20 à 22 °C** pendant **20 à 24 h** | Acidification lente → caillé friable, doux et acide. Mouler à la louche sans casser le caillé, égoutter 12–24 h, saler légèrement (0,8–1 %). Idéal en lait de chèvre ou lait écrémé ! |
+| **Fromage frais / faisselle (coagulation lactique)** | Ferments lactiques mésophiles (petit-lait de la veille d'un fromage lactique, lait ribot / babeurre vivant ou ferment mésophile — *pas de yaourt, thermophile à 42–45 °C*) + **très peu de présure** (2–4 gouttes/L) | **20 à 22 °C** pendant **20 à 24 h** | Acidification lente → caillé friable, doux et acide. Mouler à la louche sans casser le caillé, égoutter 12–24 h, saler légèrement (0,8–1 %). Idéal en lait de chèvre ou lait écrémé ! |
 | **Tomme fermière simple (coagulation enzymatique)** | Ferments + **présure en dose pleine** (0,3 à 0,5 mL/L selon titre) | **32 à 35 °C** pendant **30 à 45 min** | Caillé ferme et élastique → découper en cubes (tranchage), brasser doucement (parfois chauffer à 38–40 °C), mouler et **presser**, saler (saumure ou sel sec), puis affiner en cave fraîche humide (10–12 °C, 80–85 % HR). |
 
 :::terrain Valoriser tout le lactosérum (zéro déchet)
@@ -81,13 +81,13 @@ Le lait est un milieu nutritif quasi complet à pH neutre (~6,6–6,7) : c'est a
 - **Agents pathogènes à prévenir** : une hygiène défaillante ou un troupeau non suivi exposent à *Listeria monocytogenes* (capable de se multiplier même à +4 °C au frigo !), *Salmonella*, *Escherichia coli* producteurs de shigatoxines (STEC) et *Brucella* (maladie contrôlée en France via la prophylaxie vétérinaire obligatoire, voir [Ch. 21.6](/cours/reglementation-elevage-sanitaire)).
 
 :::attention Règle sanitaire impérative : populations vulnérables et pasteurisation maison
-Le lait cru et les fromages au lait cru (hors pâtes pressées cuites affinées longuement type Comté/Beaufort) sont **strictement déconseillés aux femmes enceintes, aux jeunes enfants de moins de 5 ans et aux personnes immunodéprimées** (risques graves de listériose ou de syndrome hémolytique et urémique à *E. coli* STEC). Pour ces publics — ou face à un lait d'origine incertaine — pratiquez une **pasteurisation domestique rigoureuse au thermomètre sonde** : **63 °C maintenus pendant 30 minutes** (pasteurisation basse en bain-marie, qui préserve mieux le goût et la capacité fromagère) ou **72 °C pendant 15 secondes** (pasteurisation haute), suivie d'un **refroidissement rapide** en plongeant la casserole dans un évier d'eau glacée. Après pasteurisation, réensemencez toujours avec un ferment sain (yaourt, babeurre ou ferment lyophilisé) pour la maturation et la fromagerie.
+Le lait cru et les fromages au lait cru (hors pâtes pressées cuites affinées longuement type Comté/Beaufort) sont **strictement déconseillés aux femmes enceintes, aux jeunes enfants de moins de 5 ans et aux personnes immunodéprimées** (risques graves de listériose ou de syndrome hémolytique et urémique à *E. coli* STEC). Pour ces publics — ou face à un lait d'origine incertaine — pratiquez une **pasteurisation domestique rigoureuse au thermomètre sonde** : **63 °C maintenus pendant 30 minutes** (pasteurisation basse en bain-marie, qui préserve mieux le goût et la capacité fromagère) ou **72 °C pendant 15 secondes** (pasteurisation haute), suivie d'un **refroidissement rapide** en plongeant la casserole dans un évier d'eau glacée. Après pasteurisation, réensemencez toujours avec un ferment sain adapté à la température (babeurre / lait ribot ou ferment mésophile pour la crème et les fromages lactiques à 18–22 °C ; yaourt ou ferment thermophile vers 42–45 °C).
 :::
 
 :::retenir Les 5 chiffres clés de la laiterie maison
 1. **12–24 h à 4–10 °C** : écrémage naturel par gravité du lait entier **non homogénéisé** (~8–12 % de crème).
 2. **10 à 14 °C** : température critique de barattage pour réussir l'inversion de phase du beurre.
-3. **20 à 25 L de lait entier ≈ 2 L de crème ≈ 1 kg de beurre ≈ 820 g de ghee**.
+3. **20 à 25 L de lait entier ≈ 2,2–2,5 L de crème ≈ 1 kg de beurre ≈ 820 g de ghee**.
 4. **2 à 3 lavages à l'eau potable glacée (4–8 °C)** : indispensables pour chasser le babeurre et empêcher le beurre de rancir.
 5. **42–45 °C (6–8 h)** pour la symbiose du yaourt ; **63 °C / 30 min** (ou **72 °C / 15 s**) pour pasteuriser le lait destiné aux publics vulnérables.
 :::

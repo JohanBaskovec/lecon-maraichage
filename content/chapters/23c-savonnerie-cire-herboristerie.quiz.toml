@@ -35,7 +35,7 @@ image = "savon-froid-cendre-bougies.webp"
 prompt = "Pourquoi la lessive à la cendre de bois (riche en carbonate de potassium K₂CO₃, pH ~10,5–11,5) ne doit-elle PAS être utilisée pour laver les pulls en laine ou la soie ?"
 options = [
   "Parce qu'elle ne dissout pas du tout les graisses",
-  "Parce que son alcalinité élevée attaque et fragilise la kératine (protéines) des fibres animales",
+  "Parce que son alcalinité élevée attaque et fragilise les protéines des fibres animales (kératine de la laine, fibroïne de la soie)",
   "Parce que le carbonate de potassium gèle à 20 °C",
   "Uniquement parce qu'elle sent trop la lavande"
 ]

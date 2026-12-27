@@ -36,7 +36,7 @@ Les deux pires erreurs en bac sont **100 % terre de jardin** (bétonne, asphyxie
 ### La formule d'or légère et vivante (~0,70 kg/L mouillé)
 - **50 % terreau horticole fibreux bio** (idéalement sans tourbe, à base de fibres de bois/coco compostées et d'écorces fines) → rétention en eau + légèreté.
 - **30 % compost mûr de déchets verts criblé** (ou **15 à 20 % maximum de lombricompost**, plus concentré en sels, complété en terreau — voir [Chapitre 12.2](/cours/compostage-avance-brf-bokashi)) → vie microbienne, humus stable et nutriments progressifs.
-- **20 % allégeant minéral poreux** (**perlite horticole ou vermiculite**, ultra-légères sur balcon ; ou pouzzolane fine 3–7 mm en rez-de-jardin, plus lourde : ~1,0 kg/L mouillée) → aération permanente des racines !
+- **20 % allégeant minéral poreux** (**perlite horticole**, ultra-légère et incompressible sur balcon — à préférer à la vermiculite, qui retient surtout l'eau et finit par se tasser ; ou pouzzolane fine 3–7 mm en rez-de-jardin, plus lourde : ~1,0 kg/L mouillée) → aération durable des racines !
 
 ### Entretenir la fertilité sans jamais vider son bac
 - **Au démarrage des légumes-fruits** : incorporez 1 petite poignée (~40 g) d'engrais organique complet (corne broyée + guano ou farine de plume + potasse organique) pour 40 L de substrat.

@@ -360,6 +360,7 @@ struct BasesSciencesTemplate<'a> {
     molecules_img_url: String,
     capillarite_img_url: String,
     unites_img_url: String,
+    glossary_count: usize,
 }
 
 #[derive(Template)]
@@ -1020,6 +1021,7 @@ pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Re
         molecules_img_url: asset_url("img/science-molecules-plante.webp"),
         capillarite_img_url: asset_url("img/science-capillarite-osmose.webp"),
         unites_img_url: asset_url("img/schema-unites-jardinier.webp"),
+        glossary_count: state.catalog.glossary.len(),
     })
 }
 

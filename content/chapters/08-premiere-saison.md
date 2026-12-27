@@ -34,7 +34,7 @@ Un calendrier potager n'est jamais identique à Brest, Lyon, Annecy ou Marseille
 | **Continental / Montagne** (Est, > 500 m) | Fin mai à début juin | 2 à 3 semaines plus tard | Voile P17, châssis froid ([Chapitre 8.2](/cours/quatre-saisons-et-graines)) et variétés précoces. |
 | **Méditerranéen** (Sud, Sud-Est) | Fin mars à mi-avril | 3 à 4 semaines plus tôt | Paillage très épais (10–12 cm) l'été et grande seconde saison de semis d'automne-hiver. |
 
-:::terrain Le repère météo des « Saints de Glace » (~15 mai)
+:::terrain Le repère météo des « Saints de Glace » (11–13 mai, mi-mai)
 Les légumes se divisent en deux camps face au froid :
 - **Les rustiques (supportent 0 à 5 °C, voire de petites gelées)** : radis, petit pois, fève, épinard, laitue, carotte, oignon, poireau, chou, mâche. Vous pouvez les semer dès **mars–avril** dès que le sol est ressuyé.
 - **Les frileux (meurent dès 0 °C !)** : tomate, courgette, courge, haricot, basilic, concombre, aubergine, poivron. En pleine terre sans abri, attendez impérativement la **fin des risques de gelées** de votre région.

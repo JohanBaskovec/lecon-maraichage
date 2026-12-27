@@ -212,7 +212,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-analyse-sol-labo.webp",
         title: "Lire les 4 indicateurs clés d'une analyse de sol en maraîchage",
         caption: "Schéma 11.2 — pH, matière organique (MO %), rapport C/N et CEC racontent l'état de fertilité réel d'une parcelle avant de s'installer ou d'agrandir.",
-        alt: "Planche aquarelle graduée présentant quatre jauges agronomiques : pH eau (optimal 6,2–7,0 ; acide < 5,8 ; calcaire > 7,8 risque chlorose), matière organique (idéal potager 4–8 %), rapport C/N du sol (équilibré 9–12 ; > 14 faim d'azote) et CEC du complexe argilo-humique (faible < 10 sable, moyenne 10–20, élevée > 20 argile + humus).",
+        alt: "Planche aquarelle graduée présentant quatre jauges agronomiques : pH eau (optimal 6,2–7,0 ; acide < 5,8 ; calcaire > 7,8 risque chlorose), matière organique (idéal potager 4–8 %), rapport C/N du sol (équilibré 9–12 ; > 14 faim d'azote) et CEC du complexe argilo-humique en méq/100 g (faible < 10 sable, moyenne 10–20, élevée > 20 argile + humus).",
     },
     DiagramPlate {
         id: "destruction-engrais-verts",
@@ -239,8 +239,8 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "greffage-tomate",
         file: "schema-greffage-tomate.webp",
         title: "Greffage de la tomate en biseau à clip (4 étapes)",
-        caption: "Schéma 13.2 — Même diamètre de tige, coupe nette à 45°, clip de greffage et confinement 7 jours ; à la plantation, laissez toujours le point de greffe 4 à 5 cm au-dessus du sol.",
-        alt: "Planche technique aquarelle en 4 étapes du greffage de la tomate à clip : 1. porte-greffe vigoureux et greffon gustatif de même diamètre, 2. coupe nette à 45° à la lame désinfectée (tiges 2 mm), 3. assemblage exact des vaisseaux maintenu par clip de greffage, et 4. confinement 7 jours sous cloche à 95 % d'humidité et 22 °C à l'ombre.",
+        caption: "Schéma 13.2 — Même diamètre de tige, coupe nette à 45°, clip de greffage et cicatrisation 7 jours (4 j confinés + 3 j d'acclimatation) ; à la plantation, laissez toujours le point de greffe 3 à 5 cm au-dessus du sol.",
+        alt: "Planche technique aquarelle en 4 étapes du greffage de la tomate à clip : 1. porte-greffe vigoureux et greffon gustatif de même diamètre, 2. coupe nette à 45° à la lame désinfectée (tiges 2 mm), 3. assemblage exact des vaisseaux maintenu par clip de greffage, et 4. 4 jours de confinement à 95 % d'humidité et 22–24 °C (pénombre 48 h puis lumière douce diffuse) suivis de 3 jours d'acclimatation progressive.",
     },
     DiagramPlate {
         id: "cycle-alliacees",
@@ -435,7 +435,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "conserves-securite",
         file: "schema-conserves-securite.webp",
         title: "Sécurité sanitaire des conserves maison : la ligne rouge du pH 4,6 anti-botulisme",
-        caption: "Schéma 20.3 — Aliments acides (pH < 4,6 : bain-marie 100 °C suffisant) vs légumes peu acides (pH > 4,6 : autoclave 116–121 °C obligatoire), séchage < 10 % d'eau et blanchiment avant congélation.",
+        caption: "Schéma 20.3 — Aliments acides (pH < 4,6 : bain-marie 100 °C suffisant) vs légumes peu acides (pH ≥ 4,6 : autoclave 116–121 °C obligatoire), séchage < 10 % d'eau et blanchiment avant congélation.",
         alt: "Planche aquarelle de sécurité alimentaire centrée sur une échelle de pH graduée marquée au seuil critique pH 4,6 : à gauche aliments acides (tomates acidifiées, choucroute lactofermentée, cornichons au vinaigre) pasteurisés au bain-marie 100 °C (les spores bactériennes restant inhibées par l'acidité pH < 4,6) ; à droite légumes peu acides (haricots verts, petits pois, carottes, betteraves) stérilisés à l'autoclave à 116–121 °C ; en bas déshydratation < 10 % eau et blanchiment avant congélation.",
     },
     DiagramPlate {
@@ -450,7 +450,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-bioessai-fumier-securite.webp",
         title: "Sécurité des fumiers : bio-essai du haricot en godet & délais sanitaires",
         caption: "Schéma 21.1 — Comparer un pot témoin (100 % terre) et un pot test (50 % terre + 50 % fumier) aux premières feuilles trifoliées (14–21 j) pour démasquer les herbicides persistants, et respecter les 3 verrous sanitaires avant récolte.",
-        alt: "Planche didactique Deyrolle aquarelle et vectorielle montrant deux godets de haricots côte à côte : à gauche le pot témoin (100 % terre) aux feuilles trifoliées planes et tige droite ; à droite le pot test (50 % terre + 50 % fumier contaminé à l'aminopyralide/clopyralide) aux feuilles vrillées en griffe et tige tordue (à ne pas étaler au potager). En bas, les 3 verrous sanitaires : 1. compostage 55–65 °C pendant au moins 2 semaines (3 retournements) ou 6–12 mois lent, 2. délais de 90 jours (légumes hors-sol) et 120 jours (légumes crus au sol) pour fumier peu mûr, 3. vigilance vermifuges (2–4 semaines) et zéro fumier frais sur carottes, oignons et ail.",
+        alt: "Planche didactique Deyrolle aquarelle et vectorielle montrant deux godets de haricots côte à côte : à gauche le pot témoin (100 % terre) aux feuilles trifoliées planes et tige droite ; à droite le pot test (50 % terre + 50 % fumier contaminé à l'aminopyralide/clopyralide) aux feuilles vrillées en griffe et tige tordue (à ne pas étaler au potager). En bas, les 3 verrous sanitaires : 1. compostage 55–65 °C pendant au moins 2 semaines (3 retournements) ou 6–12 mois lent, 2. délais de 90 jours (légumes sans contact au sol) et 120 jours (légumes crus au sol) pour fumier peu mûr, 3. vigilance vermifuges (2–4 semaines) et zéro fumier frais sur carottes, oignons et ail.",
     },
     DiagramPlate {
         id: "paturage-tournant-dynamique",
@@ -562,7 +562,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-composteur-domestique-guide.webp",
         title: "Le composteur domestique : installer, trier, doser et dépanner",
         caption: "Schéma 3.4 — Installer son composteur à mi-ombre sur terre nue (avec grillage soudé ≤ 10–13 mm contre les rongeurs) en 2 bacs, respecter le tri et les doses de surface, et corriger les 3 déséquilibres courants en un coup d'œil.",
-        alt: "Planche complète autour d'un composteur en bois à 2 bacs sous un rameau feuillu (mi-ombre fraîche, Bac 1 apports vert+brun, Bac 2 maturation 4–6 mois, posé sur terre nue avec grillage soudé maille ≤ 10–13 mm laissant passer les vers et bloquant rats/campagnols) : à gauche, guide de tri en bac froid (librement : épluchures, marc de café, feuilles, paille, carton, coquilles CaCO₃ ; avec modération : tontes 3–5 cm + brun, agrumes/oignons, cendre pH 10–12 max 1–2 poignées/brouette contre perte NH₃ ; à éviter : viandes/laitages/huiles, déjections carnivores Toxoplasma, bois traité, graines/vivaces, maladies persistantes) ; à droite, pilotage C/N 25–35 (1 vert : 1–2 bruns, humidité éponge essorée, brassage 1×/mois), critères de maturité et doses annuelles (3–5 cm création, 0,5–1 cm/an entretien, 1–2 cm gourmands, 0 cm carotte/oignon/légumineuses) ; en bas, 3 diagnostics de dépannage (odeur œuf pourri H₂S par anaérobiose ou ammoniac NH₃ par excès d'azote → brasser + brun sec ; tas sec bloqué → arroser + vert ; moucherons/rongeurs → couvrir de feuilles sèches + grillage ≤ 10–13 mm).",
+        alt: "Planche complète autour d'un composteur en bois à 2 bacs sous un rameau feuillu (mi-ombre fraîche, Bac 1 apports vert+brun, Bac 2 maturation 4–6 mois, posé sur terre nue avec grillage soudé maille ≤ 10–13 mm laissant passer les vers et bloquant rats/campagnols) : à gauche, guide de tri en bac froid (librement : épluchures, marc de café, feuilles, paille, carton, coquilles CaCO₃ ; avec modération : tontes 3–5 cm + brun, agrumes/oignons, cendre pH 10–12 max 1–2 poignées/brouette contre perte NH₃ ; à éviter : viandes/laitages/huiles, déjections chiens/chats (Toxoplasma, Toxocara), bois traité, graines/vivaces, maladies persistantes) ; à droite, pilotage C/N 25–35 (1 vert : 1–2 bruns, humidité éponge essorée, brassage 1×/mois), critères de maturité et doses annuelles (3–5 cm création, 0,5–1 cm/an entretien, 1–2 cm gourmands, 0 cm carotte/oignon/légumineuses) ; en bas, 3 diagnostics de dépannage (odeur œuf pourri H₂S par anaérobiose ou ammoniac NH₃ par excès d'azote → brasser + brun sec ; tas sec bloqué → arroser + vert ; moucherons/rongeurs → couvrir de feuilles sèches + grillage ≤ 10–13 mm).",
     },
     DiagramPlate {
         id: "demarrer-quatre-saisons",
@@ -625,7 +625,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-reseau-trophique-sol.webp",
         title: "La chaîne alimentaire du sol vivant : de la feuille morte à l'humus et aux racines",
         caption: "Schéma 1.9 — Quatre équipes complémentaires transforment votre paillis en humus fertile et libèrent les minéraux (minéralisation) exactement au rythme des racines.",
-        alt: "Coupe botanique horizontale de la chaîne alimentaire du sol vivant en 4 étapes : 1. Broyeurs de surface (cloportes, collemboles et mille-pattes découpant les feuilles mortes et la paille en confettis) ; 2. Chimistes microscopiques (champignons saprophytes digérant lignine/cellulose et sécrétant des colles d'humus + bactéries assurant la minéralisation de l'azote) ; 3. Laboureurs et micro-prédateurs (vers de terre brassant argile et humus, protozoaires et nématodes relâchant l'azote minéral) ; 4. Racines et mycorhizes absorbant eau et ions (NH₄⁺, K⁺, P) tout en renvoyant des exsudats sucrés au sol.",
+        alt: "Coupe botanique horizontale de la chaîne alimentaire du sol vivant en 4 étapes : 1. Broyeurs de surface (cloportes, collemboles et mille-pattes découpant les feuilles mortes et la paille en confettis) ; 2. Chimistes microscopiques (champignons saprophytes digérant lignine/cellulose et sécrétant des colles d'humus + bactéries assurant la minéralisation de l'azote) ; 3. Laboureurs et micro-prédateurs (vers de terre brassant argile et humus, protozoaires et nématodes relâchant l'azote minéral) ; 4. Racines et mycorhizes absorbant eau et ions (NH₄⁺, K⁺, H₂PO₄⁻) tout en renvoyant des exsudats sucrés au sol.",
     },
     DiagramPlate {
         id: "zones-climatiques-france",
@@ -723,7 +723,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-cuisson-sobre-biochar.webp",
         title: "Cuisson sobre, bois énergie, biochar & froid évaporatif",
         caption: "Schéma 22.2 — Diviser la consommation de bois grâce à la marmite norvégienne et au four solaire, brûler du bois sec (H < 20 %), produire son biochar en fosse Kon-Tiki et connaître les limites physiques du zeer pot.",
-        alt: "Planche didactique aquarelle regroupant les outils de sobriété thermique : marmite norvégienne isolée (cuisson passive 80–95 °C économisant 50–70 % de combustible, ne pas descendre sous 60 °C), four solaire boîte (110–150 °C) et bois sec (H < 20 % ≈ 4,0 kWh/kg contre ≈ 2,1 kWh/kg en bois vert 50 % + bistre), fosse conique Kon-Tiki à pyrolyse 450–650 °C produisant du charbon/biochar (à charger au compost avant usage au sol), et zeer pot en terre cuite (efficace en air sec < 40 % HR, inefficace en air humide).",
+        alt: "Planche didactique aquarelle regroupant les outils de sobriété thermique : marmite norvégienne isolée (cuisson passive 80–95 °C économisant 50–70 % de combustible, ne pas descendre sous +63 °C), four solaire boîte (110–150 °C) et bois sec (H < 20 % ≈ 4,0 kWh/kg contre ≈ 2,1 kWh/kg en bois vert 50 % + bistre), fosse conique Kon-Tiki à pyrolyse 450–650 °C produisant du charbon/biochar (à charger au compost avant usage au sol), et zeer pot en terre cuite (efficace en air sec < 40 % HR, inefficace en air humide).",
     },
     DiagramPlate {
         id: "potabilisation-puits",
@@ -764,15 +764,15 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "vannerie-panier-etapes",
         file: "schema-vannerie-panier-etapes.webp",
         title: "Vannerie paysanne : les 4 étapes d'un panier rond en osier",
-        caption: "Schéma 24.1 — Croisée du fond bombé, piquage et relevage des montants, torche 3 brins + clôture en crocane, et bordure roulée avec anse solide après trempage calibré de l'osier.",
-        alt: "Planche séquentielle aquarelle des 4 étapes de fabrication d'un panier rond en osier : 1. Croisée 3×3 ou 4×4 et fond tressé légèrement bombé ; 2. Piquage de 24 à 32 montants affûtés en biseau et relevage à la verticale ; 3. Torche (cordon 3 brins) verrouillant la base puis clôture en crocane ; 4. Bordure roulée et pose de l'anse ligaturée. Cycle rappelé : récolte nov.–fév., séchage 3–6 mois, trempage 5–12 jours, ressuyage 24 h.",
+        caption: "Schéma 24.1 — Croisée du fond bombé, piquage et relevage des montants, torche 3 brins + clôture à brins suivis, et bordure roulée avec anse solide après trempage calibré de l'osier.",
+        alt: "Planche séquentielle aquarelle des 4 étapes de fabrication d'un panier rond en osier : 1. Croisée 3×3 ou 4×4 et fond tressé légèrement bombé ; 2. Piquage de 24 à 32 montants affûtés en biseau et relevage à la verticale ; 3. Torche (cordon 3 brins) verrouillant la base puis clôture à brins suivis ; 4. Bordure roulée et pose de l'anse ligaturée. Cycle rappelé : récolte nov.–fév., séchage 3–6 mois, trempage 4–12 jours (osier brut), ressuyage 24 h.",
     },
     DiagramPlate {
         id: "emmanchement-forge-acier",
         file: "schema-emmanchement-forge-acier.webp",
         title: "Fabrication d'outils : bois vert, emmanchement & forge de l'acier",
         caption: "Schéma 24.2 — Fendre le frêne dans le fil, aligner les cernes dans le sens de l'effort, puis maîtriser les 4 températures clés de l'acier carboné (forgeage, normalisation, trempe à l'huile et revenu au four).",
-        alt: "Planche technique aquarelle sur les outils maison : 1. Bois vert fendu au fil (frêne pour manches, acacia/châtaignier pour piquets) façonné à la plane sur banc d'âne ; 2. Emmanchement solide avec cernes parallèles à l'effort et coins bois + métal ; 3. Petite forge au charbon de bois (forgeage 850–1 050 °C, trempe à l'huile tiède vers 800–830 °C juste au-dessus du point de Curie ~770 °C) ; 4. Revenu obligatoire au four 1–2 h à 180–230 °C contre la fragilité de la martensite + sécurité coton/laine.",
+        alt: "Planche technique aquarelle sur les outils maison : 1. Bois vert fendu au fil (frêne pour manches, acacia/châtaignier pour piquets) façonné à la plane sur banc d'âne ; 2. Emmanchement solide avec cernes parallèles à l'effort et coins bois + métal ; 3. Petite forge au charbon de bois (forgeage 850–1 050 °C, trempe à l'huile tiède vers 800–830 °C juste au-dessus du point de Curie ~770 °C) ; 4. Revenu obligatoire au four 1–2 h à 190–250 °C contre la fragilité de la martensite + sécurité coton/laine.",
     },
     DiagramPlate {
         id: "cordage-noeuds-laine",

@@ -47,7 +47,7 @@ Entre **novembre et mars** (hors jours de gel), les pépiniéristes vendent fram
 
 En plus des petits fruits, quelques légumes vivaces offrent un rendement surprenant avec presque zéro entretien :
 
-{{figure:legumes-vivaces-rhubarbe.webp|Planche 3 — Trois légumes vivaces fidèles : à gauche la rhubarbe aux pétioles rouges (seuls les pétioles se consomment — partie de la feuille, la vraie tige étant un rhizome souterrain — jamais les limbes verts riches en acide oxalique) ; au centre l'artichaut au feuillage argenté découpé ; à droite l'oseille fraîche et l'oignon rocambole portant ses bulbilles aériennes.|Illustration aquarelle botanique d'une rhubarbe, d'un artichaut, d'une touffe d'oseille et d'oignons rocamboles}}
+{{figure:legumes-vivaces-rhubarbe.webp|Planche 3 — Quatre légumes vivaces fidèles : à gauche la rhubarbe aux pétioles rouges (seuls les pétioles se consomment — partie de la feuille, la vraie tige étant un rhizome souterrain — jamais les limbes verts riches en acide oxalique) ; au centre l'artichaut au feuillage argenté découpé ; à droite l'oseille fraîche et l'oignon rocambole portant ses bulbilles aériennes.|Illustration aquarelle botanique d'une rhubarbe, d'un artichaut, d'une touffe d'oseille et d'oignons rocamboles}}
 
 | Plante vivace | Longévité | Sol & exposition | Geste d'entretien clé |
 | :--- | :--- | :--- | :--- |

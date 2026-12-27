@@ -2467,6 +2467,56 @@ fn chapter_cross_references_match_real_chapter_numbers() {
         checked >= 30,
         "Expected to validate at least 30 numbered chapter cross-references, got {checked}"
     );
+
+    // Every TOML catalog entry citing a chapter_slug must cite its exact live chapter_number.
+    let check_catalog_ref = |kind: &str, id: &str, slug: &str, num: &str| {
+        let Some(target) = catalog.chapters_by_slug.get(slug) else {
+            panic!("Unknown chapter_slug '{slug}' in {kind} '{id}'");
+        };
+        assert_eq!(
+            num, target.summary.number,
+            "Stale chapter_number in {kind} '{id}': cites '{num}', but /cours/{slug} is '{}'",
+            target.summary.number
+        );
+    };
+    for e in &catalog.glossary {
+        check_catalog_ref("glossary", &e.slug, &e.chapter_slug, &e.chapter_number);
+    }
+    for e in &catalog.crops {
+        check_catalog_ref("crops", &e.slug, &e.chapter_slug, &e.chapter_number);
+    }
+    for e in &catalog.fruits {
+        check_catalog_ref("fruits", &e.slug, &e.chapter_slug, &e.chapter_number);
+    }
+    for e in &catalog.animals {
+        check_catalog_ref("animals", &e.slug, &e.chapter_slug, &e.chapter_number);
+    }
+    for e in &catalog.wild_plants {
+        check_catalog_ref("wild_plants", &e.slug, &e.chapter_slug, &e.chapter_number);
+    }
+    for e in &catalog.diagnostics_cases {
+        check_catalog_ref("diagnostics", &e.id, &e.chapter_slug, &e.chapter_number);
+    }
+    for e in &catalog.calendar_months {
+        check_catalog_ref("calendar", &e.name, &e.chapter_slug, &e.chapter_number);
+    }
+
+    // Chapter widgets are loaded via <script type="module" src="..."> and must self-mount
+    // (never export an uncalled `export function init(...)` that leaves the mount point blank).
+    let js_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("static/js");
+    for entry in std::fs::read_dir(&js_dir).expect("read static/js") {
+        let path = entry.expect("dir entry").path();
+        let Some(name) = path.file_name().and_then(|s| s.to_str()) else {
+            continue;
+        };
+        if name.starts_with("widget-") && name.ends_with(".js") {
+            let src = std::fs::read_to_string(&path).expect("read widget js");
+            assert!(
+                !src.contains("export function init(") && !src.contains("export default function"),
+                "Widget {name} exports an uncalled init function instead of self-mounting on load"
+            );
+        }
+    }
 }
 
 #[test]

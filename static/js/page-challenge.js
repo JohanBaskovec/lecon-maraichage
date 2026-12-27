@@ -104,7 +104,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Retourner toute la parcelle à la bêche dès le dégel pour « aérer en profondeur »",
           effects: { soil: -14, water: -6, bio: -8, harvest: 0 },
           lesson:
-            "Retourner la terre en hiver asphyxie la vie aérobie de surface, détruit les galeries de vers anéciques et remonte des milliers de graines d'adventices (Ch. 1.2).",
+            "Retourner la terre en hiver asphyxie la vie aérobie de surface, détruit les galeries de vers anéciques et remonte des milliers de graines d'adventices (Ch. 1.2–1.3).",
         },
       ],
     },
@@ -123,7 +123,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             : "Passer la grelinette en douceur, étaler 1 à 2 cm de compost mûr sur la planche Fruits et semer pois ramés, radis et épinards",
           effects: { soil: 9, water: 3, bio: 4, harvest: 4.5 },
           lesson:
-            "Parfait ! Respecter le ressuyage protège les grumeaux du complexe argilo-humique, et les espèces rustiques démarrent dès 5–6 °C (Ch. 1.2 & 8.1).",
+            "Parfait ! Respecter le ressuyage protège les grumeaux du complexe argilo-humique, et les espèces rustiques démarrent dès 5–6 °C (Ch. 1.2–1.3 & 8.1).",
         },
         {
           label: isArgile
@@ -358,7 +358,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Laisser les potimarrons dehors jusqu'aux premières gelées de novembre pour qu'ils grossissent encore",
           effects: { soil: 0, water: 0, bio: 0, harvest: 1 },
           lesson:
-            "Un seul coup de gel détruit les cellules de l'écorce des courges : elles pourrissent ensuite en moins de 15 jours (Ch. 8.2).",
+            "Un seul coup de gel détruit les cellules de l'écorce des courges : elles pourrissent ensuite en moins de 15 jours (Ch. 10.2 & 10.4).",
         },
       ],
     },
@@ -386,7 +386,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Enfouir profondément 15 cm de broyat de bois frais dans la terre des futures planches de printemps",
           effects: { soil: -6, water: 2, bio: 0, harvest: 1 },
           lesson:
-            "Le bois frais (BRF) se pose toujours en surface, jamais enfoui : mélangé à la terre, son C/N élevé déclenche une faim d'azote au printemps (Ch. 6.1 & 11.2) !",
+            "Le bois frais (BRF) se pose toujours en surface, jamais enfoui : mélangé à la terre, son C/N élevé déclenche une faim d'azote au printemps (Ch. 6.1 & 12.2) !",
         },
       ],
     },
@@ -776,7 +776,7 @@ function initChallenge() {
       advice.push({
         text: "Renforcer la structure et la vie du sol (ressuyage, non-retournement, compost en surface)",
         href: "/cours/le-sol-vivant",
-        label: "Revoir Ch. 1.2 & 3.1",
+        label: "Revoir Ch. 1.2–1.3 & 3.1–3.2",
       });
     }
     if (r.waterScore < 70) {

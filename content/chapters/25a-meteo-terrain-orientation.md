@@ -70,15 +70,15 @@ Fiable partout hors de la zone intertropicale, elle ne demande **ni montre ni ca
 1. Plantez un bâton bien droit (~80 cm à 1 m) sur une zone plane et ensoleillée.
 2. Posez un premier caillou exactement à l'extrémité de son ombre à l'instant `t₀` : ce repère indique l'**Ouest**.
 3. Attendez **20 à 30 minutes** (le Soleil se déplace apparemment d'Est en Ouest, donc son ombre progresse d'Ouest en Est) et posez un second caillou au nouveau bout de l'ombre : ce repère indique l'**Est**.
-4. La droite reliant le 1ᵉʳ caillou au 2ᵉ donne l'axe exact **Ouest → Est**. Posez votre pied gauche sur le 1ᵉʳ caillou (Ouest) et votre pied droit sur le 2ᵉ (Est) : vous regardez droit vers le **Nord** (et la perpendiculaire côté Soleil indique le **Sud** dans l'hémisphère Nord).
+4. La droite reliant le 1ᵉʳ caillou au 2ᵉ donne une bonne approximation de l'axe **Ouest → Est** *(très précise près de midi solaire ou sur 1–2 h ; moins précise tôt le matin ou tard le soir)*. Posez votre pied gauche sur le 1ᵉʳ caillou (Ouest) et votre pied droit sur le 2ᵉ (Est) : vous regardez droit vers le **Nord** (et la perpendiculaire côté Soleil indique le **Sud** dans l'hémisphère Nord).
 
 ### 2. La méthode de la montre à aiguilles (hémisphère Nord)
 
 Attention à l'erreur commise par 9 personnes sur 10 : **n'utilisez JAMAIS directement l'heure légale française !** La France vit en avance permanente sur le Soleil.
 
 1. **Convertissez d'abord votre heure légale en heure solaire locale** :
-   - En **heure d'été (UTC+2)** : retranchez **−2 h** (ex. 14 h 00 légales ≈ 12 h 00 solaires).
-   - En **heure d'hiver (UTC+1)** : retranchez **−1 h** (ex. 13 h 00 légales ≈ 12 h 00 solaires).
+   - En **heure d'été (UTC+2)** : retranchez **2 h** (`−2 h`, ex. 14 h 00 légales ≈ 12 h 00 solaires).
+   - En **heure d'hiver (UTC+1)** : retranchez **1 h** (`−1 h`, ex. 13 h 00 légales ≈ 12 h 00 solaires).
    - *Affinage par longitude* : ajoutez ou retranchez 4 minutes par degré d'écart au méridien de Greenwich (~−18 min à Brest, +9 min à Paris, +31 min à Strasbourg).
 2. Tenez une montre à aiguilles à plat (ou imaginez son cadran 12 h réglé sur cette **heure solaire**) et **pointez la petite aiguille des heures vers le Soleil**.
 3. La **bissectrice** de l'angle entre cette petite aiguille (à l'heure solaire) et le chiffre **12** indique le **Sud** ! *(Avant midi solaire, on partage l'angle dans le sens horaire vers le 12 ; après midi solaire, dans le sens antihoraire vers le 12).*

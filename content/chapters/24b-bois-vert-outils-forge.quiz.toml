@@ -42,12 +42,12 @@ kind = "choice"
 prompt = "Juste après avoir trempé un couteau en acier carboné (vieille lime ou lame de ressort) à ~815 °C dans de l'huile tiède (50–60 °C), quel est l'état de l'acier et quelle étape est absolument obligatoire ?"
 options = [
   "L'acier est mou ; il faut le retremper immédiatement dans de l'eau glacée",
-  "L'acier est transformé en martensite très dure mais cassante comme du verre ; il faut impérativement effectuer un revenu au four (180–200 °C pendant 1 à 2 h)",
+  "L'acier est transformé en martensite très dure mais cassante comme du verre ; il faut impérativement effectuer un revenu au four (190–210 °C pendant 1 à 2 h)",
   "L'acier est prêt à l'emploi sans autre traitement thermique",
   "L'acier a perdu tout son carbone et ne peut plus être affûté"
 ]
 correct_index = 1
-explanation = "La trempe produit de la martensite d'une dureté extrême mais très fragile. Le revenu contrôlé au four (180–200 °C jaune paille pour un couteau, 220–250 °C bronze/violet pour une binette ou une hachette) relâche les contraintes internes et rend l'outil tenace."
+explanation = "La trempe produit de la martensite d'une dureté extrême mais très fragile. Le revenu contrôlé au four (190–210 °C jaune pâle/paille pour un couteau, 230–250 °C jaune foncé/bronze pour une binette ou une hachette ; 265–290 °C pourpre/bleu pour un burin) relâche les contraintes internes et rend l'outil tenace."
 
 [[questions]]
 id = "forg-q5"
@@ -57,6 +57,6 @@ steps = [
   "Forgeage au rouge-orange / jaune (~850–1 050 °C) sans jamais atteindre le blanc étincelant",
   "Normalisation : 2 à 3 cycles de chauffe rouge cerise suivis d'un refroidissement calme à l'air",
   "Trempe : chauffe juste au-dessus du point de Curie (~770 °C à l'aimant → ~800–830 °C) puis plongée dans l'huile tiède (~50–60 °C)",
-  "Revenu obligatoire de 1 à 2 h au four (180–200 °C pour un tranchant fin, 220–250 °C pour un outil de choc)"
+  "Revenu obligatoire de 1 à 2 h au four (190–210 °C pour un tranchant fin, 230–250 °C pour une binette ou hachette)"
 ]
 explanation = "Le forgeage met en forme, la normalisation affine le grain cristallin, la trempe durcit l'acier en martensite et le revenu transforme cette martensite cassante en acier résilient prêt pour le terrain."

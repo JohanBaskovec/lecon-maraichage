@@ -32,7 +32,7 @@ Les plantes puisent ainsi trois grandes familles de minéraux :
 {{svg:complexe-argilo-humique}}
 
 :::retenir Le rôle du pH du sol
-Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 à 14 (7 étant neutre). La grande majorité des légumes potagers s'épanouissent entre **pH 6,2 et 7,0** *(toléré jusqu'à 7,2)* : dans cette zone, presque tous les minéraux restent solubles et faciles à absorber. Un sol trop acide (**pH < 5,5**, terre de bruyère) bloque le phosphore et se trouve **appauvri en calcium** (lessivé et remplacé par de l'aluminium `Al³⁺` toxique pour les racines) ; à l'inverse, en sol calcaire, le fer devient peu assimilable dès **pH > 7,5–7,8**, provoquant le jaunissement des jeunes feuilles (**chlorose ferrique**). Là encore, **l'humus du compost est précieux** : il **tamponne** les variations brutales de pH, relève modestement les sols acides tout en complexant l'aluminium toxique (`Al³⁺`), et en sol calcaire il maintient le fer disponible par **chélation** (sans pour autant ramener le pH global d'un sol calcaire jusqu'à 7).
+Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 à 14 (7 étant neutre). La grande majorité des légumes potagers s'épanouissent entre **pH 6,2 et 7,0** *(toléré jusqu'à 7,2)* : dans cette zone, presque tous les minéraux restent solubles et faciles à absorber. Un sol trop acide (**pH < 5,5**, terre de bruyère) bloque le phosphore et se trouve **appauvri en calcium** (lixivié et remplacé par de l'aluminium `Al³⁺` toxique pour les racines) ; à l'inverse, en sol calcaire, le fer devient peu assimilable dès **pH > 7,5–7,8**, provoquant le jaunissement des jeunes feuilles (**chlorose ferrique**). Là encore, **l'humus du compost est précieux** : il **tamponne** les variations brutales de pH, relève modestement les sols acides tout en complexant l'aluminium toxique (`Al³⁺`), et en sol calcaire il maintient le fer disponible par **chélation** (sans pour autant ramener le pH global d'un sol calcaire jusqu'à 7).
 :::
 
 ### Estimer son pH à la maison (et quand faire analyser en laboratoire)
@@ -50,7 +50,7 @@ Comment la matière organique posée en surface (paille, feuilles mortes, compos
 ### De la feuille morte à l'humus : qui fait quoi ?
 
 1. **Les broyeurs de surface (macro- et mésofaune)** : **cloportes, mille-pattes, collemboles et acariens décomposeurs** découpent et mâchent les feuilles mortes et la paille en minuscules confettis, multipliant la surface accessible aux microbes.
-2. **Les chimistes microscopiques (champignons saprophytes et bactéries)** : les **champignons décomposeurs** digèrent les matières dures et boisées (cellulose, lignine) grâce à leurs enzymes et sécrètent des colles naturelles (*glomaline*, polysaccharides) qui soudent les grumeaux du sol ; les **bactéries** digèrent les matières tendres et azotées et transforment l'azote organique en ions assimilables (`NH₄⁺`, `NO₃⁻`) — un processus appelé **minéralisation**.
+2. **Les chimistes microscopiques (champignons saprophytes et bactéries)** : les **champignons décomposeurs** digèrent les matières dures et boisées (cellulose, lignine) grâce à leurs enzymes et sécrètent des colles naturelles (polysaccharides, mucilages) qui, avec leur réseau de filaments, soudent les grumeaux du sol ; les **bactéries** digèrent les matières tendres et azotées et transforment l'azote organique en ions assimilables (`NH₄⁺`, `NO₃⁻`) — un processus appelé **minéralisation**.
 3. **Les micro-prédateurs (protozoaires, nématodes bactérivores)** : en broutant bactéries et champignons en excès autour des racines, ils relâchent de l'azote minéral directement au contact des poils absorbants !
 4. **Les brassages profonds (vers de terre)** et **l'extension racinaire (mycorhizes)** bouclent la boucle en liant matière minérale, humus et racines.
 
@@ -70,7 +70,7 @@ Contrairement aux idées reçues, tous les vers de terre ne font pas le même m�
 
 Les racines d'un jeune légume n'explorent directement qu'une petite fraction du volume de terre. Heureusement, **plus de 85 % des plantes terrestres** (et la grande majorité des légumes potagers : tomates, carottes, poireaux, courges, haricots…) concluent un pacte avec des **champignons mycorhiziens** microscopiques bénéfiques — l'organe symbiotique formé par l'association de la racine et du champignon s'appelant une **mycorhize** — à l'exception notable de trois familles potagères : les **Brassicacées** (choux, radis, navets, roquette), les **Amaranthacées** (épinards, betteraves, blettes) et les **Polygonacées** (oseille, rhubarbe, sarrasin).
 
-Leurs filaments d'une finesse extrême (les *hyphes*) se branchent sur les racines et multiplient par **10 à 100** la surface d'exploration du sol ! Le marché est gagnant-gagnant :
+Leurs filaments d'une finesse extrême (les *hyphes*) se branchent sur les racines et multiplient par **10 à 100** la surface d'exploration du sol ! Les champignons mycorhiziens à arbuscules (*Glomeromycota*) produisent aussi des protéines-colles apparentées à la **glomaline**, qui stabilisent durablement les agrégats du sol. Le marché est gagnant-gagnant :
 - Le champignon va chercher dans les minuscules pores de la terre de l'**eau** et du **phosphore** inaccessibles aux racines seules.
 - En échange, la plante lui livre une partie des **sucres** qu'elle fabrique grâce au soleil.
 

@@ -115,12 +115,12 @@ main_issue = "Limaces sur jeunes plants → plantez des mottes déjà vigoureuse
 harvest_tip = "Coupez tôt le matin (turgescence maximale) ; les variétés à couper repoussent 2 à 3 fois."
 storage_tip = "4–6 jours dans un linge humide au réfrigérateur."
 chapter_slug = "semis-en-godets"
-chapter_number = "4.2"
+chapter_number = "5.2"
 
 [[crops]]
 slug = "roquette-mesclun"
 name = "Roquette & mesclun"
-family = "Brassicacées"
+family = "Brassicacées (roquette ; mesclun = mélange multi-familles)"
 family_key = "brassicacees"
 category = "feuille"
 difficulty = "facile"
@@ -148,7 +148,7 @@ main_issue = "Altises et montaison rapide dès les premières chaleurs → filet
 harvest_tip = "Récoltez jeune (feuilles de 10–12 cm) le matin avant la floraison ; la roquette sauvage est vivace et rustique."
 storage_tip = "2–3 jours au réfrigérateur dans un linge légèrement humide."
 chapter_slug = "plan-potager-associations-vivaces"
-chapter_number = "5.2"
+chapter_number = "4.2"
 
 [[crops]]
 slug = "haricot-vert"
@@ -174,14 +174,14 @@ compost_need = "Nul (fixe N₂ grâce aux nodosités)"
 water_need = "Modéré avant floraison, puis régulier à la formation des gousses"
 companions = ["Courge", "Maïs", "Radis", "Carotte", "Sarriette"]
 companions_reason = "Ses nodosités couvrent ses propres besoins en azote sans concurrencer maïs ni courges (le maïs sert de tuteur et les résidus enrichissent le sol pour la culture suivante) ; la sarriette attire les auxiliaires ; radis et carotte occupent un autre horizon racinaire."
-avoid = ["Autres Fabacées (en succession)", "Alliacées mûrissantes (oignon, ail)"]
+avoid = ["Autres Fabacées (en succession)", "Allioïdées (ex-Alliacées) mûrissantes (oignon, ail)"]
 avoid_reason = "En succession, les autres Fabacées partagent fonte des semis et maladies racinaires ; côté associations, l'oignon et l'ail mûrissants réclament le sec et le plein soleil alors que le haricot en fleur demande des arrosages réguliers et crée de l'ombre."
 key_gesture = "Buttez légèrement le pied quand le plant atteint 15 cm ; en fin de saison, coupez au ras du sol en laissant les racines azotées en terre."
 main_issue = "Fonte des graines en sol trop froid/humide → attendez 15 °C dans la terre et ne noyez jamais le sillon."
 harvest_tip = "Cueillez tous les 2–3 jours tant que les gousses cassent net sans fil, sinon la plante stoppe sa floraison."
 storage_tip = "3–5 jours au frais ; se blanchit et se congèle très bien, ou se lactofermente après cuisson 10 min à l'eau bouillante (destruction de la phasine toxique à cru, avec réensemencement par ail/chou cru) — ou à cuire avant dégustation."
 chapter_slug = "grandes-familles-legumes"
-chapter_number = "5.1"
+chapter_number = "4.1"
 
 [[crops]]
 slug = "feve"
@@ -207,14 +207,14 @@ compost_need = "Nul (gros fixateur d'azote N₂)"
 water_need = "Très sobre (profite des pluies de printemps)"
 companions = ["Pomme de terre", "Épinard", "Laitue", "Sarriette"]
 companions_reason = "Couvre ses propres besoins en azote sans concurrencer les pommes de terre (et enrichit le sol pour la culture suivante à la minéralisation de ses racines) ; épinard et laitue profitent de son ombrage printanier ; la sarriette attire les auxiliaires."
-avoid = ["Autres Fabacées (en succession)", "Alliacées de garde (oignon, ail) à son ombre"]
+avoid = ["Autres Fabacées (en succession)", "Allioïdées (ex-Alliacées) de garde (oignon, ail) à son ombre"]
 avoid_reason = "En succession, les autres Fabacées partagent maladies racinaires et ravageurs ; en association serrée, ses tiges hautes (80–120 cm) ombrent excessivement les oignons et l'ail qui exigent le plein soleil."
 key_gesture = "Pincez le sommet des tiges dès que 5–6 étages de fleurs sont formés : cela accélère le remplissage des gousses et éloigne les pucerons noirs."
 main_issue = "Pucerons noirs sur les têtes tendres → pincez l'apex et laissez venir les coccinelles et syrphes (les fèves résistent très bien)."
 harvest_tip = "Récoltez jeune (gousses bien vertes et souples) pour manger cru à la croque-au-sel, ou plus mûre à écosser."
 storage_tip = "3–4 jours en cosses au frais ; les grains secs se gardent 1 an en bocal."
 chapter_slug = "grandes-familles-legumes"
-chapter_number = "5.1"
+chapter_number = "4.1"
 
 [[crops]]
 slug = "petit-pois"
@@ -240,7 +240,7 @@ compost_need = "Nul (fixateur d'azote N₂)"
 water_need = "Modéré ; plus régulier à la floraison"
 companions = ["Carotte", "Radis", "Laitue", "Épinard"]
 companions_reason = "Couvre ses propres besoins en azote sans concurrencer les légumes de printemps à cycle court (radis, laitue, épinard) tout en leur offrant une ombre douce, et enrichit le sol pour la culture suivante ; laisse la strate souterraine libre pour la carotte."
-avoid = ["Autres Fabacées (en succession)", "Alliacées à l'ombre des rames"]
+avoid = ["Autres Fabacées (en succession)", "Allioïdées (ex-Alliacées) à l'ombre des rames"]
 avoid_reason = "En succession, les autres Fabacées partagent fonte des semis et maladies racinaires ; en association serrée, les pois ramés ombrent les Alliacées de plein soleil (oignon, ail) et gênent le sarclage."
 key_gesture = "Posez les rames (branchages de noisetier ou grillage) dès que les plants font 10 cm et protégez les jeunes pousses des oiseaux avec un filet."
 main_issue = "Oiseaux picorant les pousses tendres + oïdium en juin → filet léger à la levée et semis précoces dès mars."
@@ -394,7 +394,7 @@ sow_months = [2, 3]
 plant_months = [5, 6]
 harvest_months = [7, 8, 9, 10]
 depth_mm = "5 mm"
-temp_soil = "24–28 °C indispensables pour germer !"
+temp_soil = "18 °C min / 24–28 °C opt. (levée très lente sous 22 °C)"
 germination_days = "10–18 j"
 spacing = "45–50 cm entre pieds"
 plants_per_m2 = 4.0
@@ -412,7 +412,7 @@ main_issue = "Germination lente si substrat < 22 °C + coulure des fleurs au-des
 harvest_tip = "Coupez au sécateur (les tiges cassent facilement) ; vert pour plus de productivité, rouge/jaune pour le sucre."
 storage_tip = "7–10 jours au frais (10–12 °C)."
 chapter_slug = "semis-en-godets"
-chapter_number = "4.2"
+chapter_number = "5.2"
 
 [[crops]]
 slug = "aubergine"
@@ -445,7 +445,7 @@ main_issue = "Doryphores (ils adorent l'aubergine autant que la pomme de terre !
 harvest_tip = "Cueillez au sécateur quand la peau est encore très brillante et souple sous le pouce : mate, elle devient fibreuse et amère."
 storage_tip = "4–6 jours dans un endroit frais (10–12 °C)."
 chapter_slug = "semis-en-godets"
-chapter_number = "4.2"
+chapter_number = "5.2"
 
 [[crops]]
 slug = "pomme-de-terre"
@@ -511,7 +511,7 @@ main_issue = "Mouche de la carotte → filet anti-insectes maille 0,8 mm posé d
 harvest_tip = "Soulevez à la grelinette en terre sèche pour ne pas casser les racines."
 storage_tip = "En caisse de sable légèrement humide (0–4 °C) ou laissée en terre sous 15 cm de feuilles mortes."
 chapter_slug = "faux-semis"
-chapter_number = "3.2"
+chapter_number = "3.3"
 
 [[crops]]
 slug = "panais"
@@ -610,7 +610,7 @@ main_issue = "Rarement malade ! Les jeunes feuilles peuvent être grignotées pa
 harvest_tip = "Récoltez de la taille d'une balle de tennis (tendres et sucrées) ; tordez les fanes au lieu de couper au couteau pour ne pas « saigner » la racine."
 storage_tip = "Plusieurs mois en cave fraîche (2–6 °C) dans du sable."
 chapter_slug = "lire-un-sachet-et-semer"
-chapter_number = "4.1"
+chapter_number = "5.1"
 
 [[crops]]
 slug = "blette"
@@ -643,7 +643,7 @@ main_issue = "Pucerons ou cercosporiose (petites taches bénignes sur vieilles f
 harvest_tip = "Détachez les côtes extérieures d'un geste sec vers le bas en préservant le cœur ; elle repousse jusqu'en année 2."
 storage_tip = "3–4 jours dans un linge humide au frais (feuilles comme épinards, cardes en gratin)."
 chapter_slug = "grandes-familles-legumes"
-chapter_number = "5.1"
+chapter_number = "4.1"
 
 [[crops]]
 slug = "epinard"
@@ -735,7 +735,7 @@ compost_need = "Aucun compost frais (fait pourrir les bulbes !)"
 water_need = "Très faible ; stoppez totalement l'arrosage 3 semaines avant récolte"
 companions = ["Carotte", "Betterave", "Laitue", "Fraisier"]
 companions_reason = "Avec la carotte, l'oignon offre une complémentarité racinaire et une perturbation visuelle partielle des atterrissages de la mouche de la carotte (sans remplacer le filet 0,8 mm) ; betterave, laitue et fraisier ne partagent ni ses maladies ni sa strate racinaire."
-avoid = ["Autres Alliacées (ail, échalote, poireau)", "Cultures hautes très arrosées l'été (haricots à rames, courges)"]
+avoid = ["Autres Allioïdées (ex-Alliacées : ail, échalote, poireau)", "Cultures hautes très arrosées l'été (haricots à rames, courges)"]
 avoid_reason = "Les autres Allioïdées (ex-Alliacées) partagent pourriture blanche et ravageurs du sol ; les cultures hautes et très arrosées en été (haricots à rames, courges) ombrent son feuillage et maintiennent une humidité néfaste à la maturation sèche des bulbes."
 key_gesture = "En sol argileux, plantez sur petite butte drainante de 10 cm ; gardez la planche propre au sarcloir oscillant car son feuillage étroit n'étouffe pas les herbes."
 main_issue = "Pourriture blanche / excès d'eau → jamais de fumier frais ni de paillis mouillé contre les bulbes."
@@ -768,7 +768,7 @@ compost_need = "Nul (craint absolument l'azote frais et l'humidité)"
 water_need = "Quasi nul hors printemps très sec"
 companions = ["Fraisier", "Carotte", "Laitue"]
 companions_reason = "Son feuillage étroit et dressé n'ombre pas les fraisiers ni les carottes et appartient à une famille botanique distincte sans maladies communes (l'allicine ne se forme que dans les tissus écrasés, pas en halo autour d'une plante intacte) ; la laitue occupe bien les interlignes au printemps."
-avoid = ["Autres Alliacées (oignon, poireau)", "Cultures hautes très arrosées en juin (tomates, haricots, courges)"]
+avoid = ["Autres Allioïdées (ex-Alliacées : oignon, poireau)", "Cultures hautes très arrosées en juin (tomates, haricots, courges)"]
 avoid_reason = "Les autres Allioïdées (oignon, poireau) partagent pourriture blanche, rouille et nématodes ; les cultures hautes et arrosées en juin (tomates, haricots, courges) ombrent et humidifient les bulbes juste en phase de maturation sèche."
 key_gesture = "Sélectionnez les plus gros caïeux extérieurs du bulbe et plantez-les sur de petits ados (buttes de 10 cm) en sol argileux pour traverser l'hiver au sec."
 main_issue = "Pourriture hivernale en terre lourde ou rouille orangée au printemps humide → drainage parfait et plants certifiés sains."
@@ -801,7 +801,7 @@ compost_need = "Modéré à bon (1,5–2 cm de compost bien mûr)"
 water_need = "Régulier en été pour obtenir de beaux fûts"
 companions = ["Carotte", "Fraisier", "Mâche", "Laitue"]
 companions_reason = "Duo classique avec la carotte : leurs strates racinaires se complètent et le feuillage diversifié crée une perturbation visuelle partielle des atterrissages de la mouche de la carotte (sans remplacer le filet 0,8 mm) ; fraisier, mâche et laitue occupent le sol sans gêner le buttage."
-avoid = ["Autres Alliacées (oignon, ail, échalote)", "Cultures denses ombrageant le rang"]
+avoid = ["Autres Allioïdées (ex-Alliacées : oignon, ail, échalote)", "Cultures denses ombrageant le rang"]
 avoid_reason = "Les autres Allioïdées partagent rouille, mineuse, teigne et pourriture blanche du sol ; les cultures hautes et très denses (haricots à rames, courges) ombrent le poireau et compliquent le buttage progressif."
 key_gesture = "Repiquez des plants gros comme un crayon au fond d'un sillon, puis comblez progressivement en été pour blanchir le fût sans mettre de terre dans le cœur."
 main_issue = "Teigne et mouche mineuse du poireau → filet anti-insectes maille 0,8 mm bien tendu sur arceaux (sans qu'il touche les feuilles !) posé dès le repiquage."
@@ -1435,7 +1435,7 @@ main_issue = "Oiseaux sur semis frais (protéger par filet jusqu'à 15 cm) et py
 harvest_tip = "Récoltez dès que les soies brunissent et qu'un grain percé à l'ongle libère un jus LAITEUX blanc (trop tôt = eau claire ; trop tard = pâteux farineux) !"
 storage_tip = "À cuire le jour même ! Les sucres se transforment vite en amidon après cueillette ; se congèle très bien blanchi 3 min."
 chapter_slug = "plan-potager-associations-vivaces"
-chapter_number = "5.2"
+chapter_number = "4.2"
 
 [[crops]]
 slug = "oseille"

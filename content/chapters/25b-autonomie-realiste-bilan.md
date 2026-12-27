@@ -21,7 +21,7 @@ Tous les savoir-faire du cours ne se valent pas sur le plan du **ratio bénéfic
 | Savoir-faire | Temps / foncier réel | Niveau de sécurité requis | Gain d'autonomie & plaisir | Verdict réaliste |
 | --- | --- | --- | --- | --- |
 | **Potager sur sol vivant** (4 planches permanentes paillées) | 2 à 4 h/sem. · 30–150 m² | Très simple | **Très élevé** (goût, santé, fraîcheur) | **Priorité absolue (fort levier)** |
-| **Eau de pluie & filtration gravitaire** ([Ch. 20.2](/cours/eau-hors-reseau-plastiques)) | Installation 1 week-end | Disconnexion réseau potable obligatoire | **Très élevé** (sécurité sécheresse) | **Priorité absolue (fort levier)** |
+| **Eau de pluie & filtration gravitaire** ([Ch. 20.2](/cours/eau-hors-reseau-plastiques), [Ch. 22.3](/cours/eau-potable-filtration-puits-sanitaire)) | Installation 1 week-end | Disconnexion réseau potable obligatoire | **Très élevé** (sécurité sécheresse) | **Priorité absolue (fort levier)** |
 | **Marmite norvégienne** | 2 h de couture / assemblage | Risque nul (maintenir > 63 °C) | **Élevé** (−50 à −70 % d'énergie de cuisson) | **Fort levier & zéro contrainte** |
 | **Pain au levain maison** | ~25 min actives / fournée | Très simple | **Très élevé** (coût ÷ 3, conservation 5–7 j) | **Fort levier & grand plaisir** |
 | **Lactofermentation & conserves sûres** ([Ch. 20.3](/cours/transformation-conservation-complete)) | Par lots en saison | **Strict** (seuil **pH 4,6** anti-botulisme) | **Très élevé** (garde-manger 4 saisons) | **Fort levier** *(autoclave mutualisé !)* |
@@ -57,7 +57,7 @@ Vouloir tout lancer en un printemps mène droit à la saturation. Étaler vos ch
 ### Année 3 — Pérennité, vivaces & cercle d'entraide local
 - **Verger-potager & vivaces** : planter petits fruits, aromatiques et légumes perpétuels ([Ch. 9.1](/cours/petits-fruits-et-vivaces)) et récolter ses premières **graines reproductibles** ([Ch. 8.2](/cours/quatre-saisons-et-graines)).
 - **Petit élevage choisi** : uniquement si votre présence est assurée **365 j/an** (ou avec un voisin de confiance pour les remplacements) et toutes démarches légales validées ([Ch. 21.6](/cours/reglementation-elevage-sanitaire)).
-- **Bâti & sobriété énergétique** : participer à un chantier de **terre crue** ou de **four à pain partagé**, installer un petit **kit solaire 12 V** sobre (éclairage, recharge, pompage au fil du soleil — [Ch. 20.2](/cours/eau-hors-reseau-plastiques)) et, si le terrain s'y prête, des **toilettes sèches** avec compostage dédié sur 2 ans minimum.
+- **Bâti & sobriété énergétique** : participer à un chantier de **terre crue** ou de **four à pain partagé**, installer un petit **kit solaire 12 V** sobre (éclairage et recharge — [Ch. 22.2](/cours/cuisson-sobre-froid-et-bois-energie) ; pompage au fil du soleil — [Ch. 20.2](/cours/eau-hors-reseau-plastiques)) et, si le terrain s'y prête, des **toilettes sèches** avec compostage dédié sur 2 ans minimum ([Ch. 22.3](/cours/eau-potable-filtration-puits-sanitaire)).
 - **Le multiplicateur décisif — le réseau d'entraide** : rejoignez ou créez un petit cercle local (voisins, association, **CUMA** ou atelier partagé) pour **mutualiser les achats coûteux qui ne servent que 3 jours par an** (autoclave, pressoir à pommes, broyeur de végétaux, remorque, four à pain) et échanger surplus, plants, graines et journées de chantier.
 
 :::terrain Le calcul imparable de la mutualisation

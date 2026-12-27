@@ -138,14 +138,19 @@ const CASES = [
   },
 ];
 
-export function init(root) {
-  mountCaseQuizWidget(root, {
-    exerciseId: "atelier-plants-recolte",
-    title: "Au marché & au jardin : 5 réflexes pour réussir son premier mois",
-    intro:
-      "Choisissez les bons plants bio, déjouez les pièges des 15 premiers jours (endurcissage, limaces) et récoltez au bon geste sur 5 cas concrets !",
-    cases: CASES,
-    completeMessage:
-      "Parfait ! Vous avez tous les réflexes pour choisir de beaux plants bio, protéger vos jeunes levées et récolter deux fois plus longtemps.",
-  });
-}
+mountCaseQuizWidget({
+  widgetId: "atelier-plants-recolte",
+  exerciseId: "atelier-plants-recolte",
+  kicker: "Atelier pratique • Chapitre 5.3",
+  heading: "Au marché & au jardin : 5 réflexes pour réussir son premier mois",
+  tablistLabel: "Choisir une situation pratique",
+  tabPrefix: "Situation",
+  nextLabel: "Situation suivante →",
+  resetLabel: "Recommencer les 5 situations",
+  minPassScore: 4,
+  passMessage: (score, total) =>
+    `Parfait (${score}/${total}) ! Vous avez tous les réflexes pour choisir de beaux plants bio, protéger vos jeunes levées et récolter deux fois plus longtemps.`,
+  failMessage: (score, total, min) =>
+    `Score actuel : ${score}/${total} (minimum ${min}/${total}). Reprenez les cas piégeux pour valider vos réflexes !`,
+  cases: CASES,
+});

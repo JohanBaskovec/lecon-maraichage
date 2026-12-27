@@ -95,11 +95,11 @@ if (host) {
       verdict = "warn";
       alerts.push(`Isolation trop fine (${s.insulCm} cm) : prévoyez 10 à 15 cm de laine, foin tassé ou liège sur les 6 faces pour maintenir 80–95 °C.`);
     }
-    if (!s.fillFull || endTempC < 65) {
+    if (!s.fillFull || endTempC < 63) {
       verdict = "warn";
-      alerts.push(`Alerte sécurité alimentaire : température finale estimée ≈ ${endTempC} °C ! Ne laissez jamais un plat descendre sous 60 °C pendant plusieurs heures (zone bactérienne 5–60 °C). Remplissez la marmite au moins aux 2/3.`);
+      alerts.push(`Alerte sécurité alimentaire : température finale estimée ≈ ${endTempC} °C ! Ne laissez jamais un plat descendre sous +63 °C pendant plusieurs heures (zone de danger ANSES +4 à +63 °C : spores de Clostridium perfringens et Bacillus cereus). Remplissez la marmite au moins aux 2/3.`);
     } else {
-      alerts.push(`Cuisson sûre : la marmite reste autour de ${endTempC}–95 °C (hors zone bactérienne 5–60 °C) avec ${effectiveSavePct} % d'énergie économisée.`);
+      alerts.push(`Cuisson sûre : la marmite reste autour de ${endTempC}–95 °C (hors zone de danger +4 à +63 °C) avec ${effectiveSavePct} % d'énergie économisée.`);
     }
 
     if (s.airRhPct > 70) {
@@ -131,14 +131,20 @@ if (host) {
     const ctrlFactor = s.controller === "mppt" ? 0.82 : 0.65;
     const panelWc = Math.max(20, Math.ceil((dailyWh / (s.sunHoursEq * ctrlFactor)) / 10) * 10);
 
-    // Peak current estimate for main fuse near battery (+)
-    const peakW = 10 + 18 + (s.pumpMin > 0 ? 30 : 0) + (s.fridgeHours > 0 ? 45 : 0);
-    const peakA = peakW / 12;
-    const fuseA = Math.max(15, Math.ceil((peakA * 1.5) / 5) * 5);
+    // Peak current estimate for main fuse near battery (+): max of active discharge loads and PV charge current
+    const peakLoadW =
+      (s.ledHours > 0 ? 10 : 0) +
+      (s.phoneCharges > 0 ? 18 : 0) +
+      (s.pumpMin > 0 ? 30 : 0) +
+      (s.fridgeHours > 0 ? 45 : 0);
+    const peakLoadA = peakLoadW / 12;
+    const peakChargeA = panelWc / 12;
+    const peakA = Math.max(peakLoadA, peakChargeA);
+    const fuseA = Math.max(15, Math.ceil((peakA * 1.35) / 5) * 5);
 
     const alerts = [];
     let verdict = "ok";
-    alerts.push(`Calculs de base : P = U × I, E = ${dailyWh} Wh/j → en 12 V avec ${s.autonomyDays} j d'autonomie (${s.batteryType === "lifepo4" ? "LiFePO₄ 80 % DoD, 3 000+ cycles" : "Plomb AGM/Gel 50 % DoD max, 400–800 cycles"}), il faut ~${battAh} Ah.`);
+    alerts.push(`Calculs de base : P = U × I, E = ${dailyWh} Wh/j → en 12 V avec ${s.autonomyDays} j d'autonomie (${s.batteryType === "lifepo4" ? "LiFePO₄ 80 % DoD, 3 000+ cycles" : "Plomb AGM/Gel 50 % DoD max, 400–800 cycles"}), il faut ~${battAh} Ah (panneau calibré sur ${s.sunHoursEq.toFixed(1).replace(".", ",")} h eq. plein soleil/j).`);
     if (s.controller === "pwm" && panelWc > 100) {
       verdict = "warn";
       alerts.push(`Panneau de ${panelWc} Wc avec régulateur PWM : vous perdez 15 à 30 % de production ! Passez en régulateur MPPT au-dessus de 100 Wc.`);
@@ -146,9 +152,9 @@ if (host) {
     if (s.batteryType === "agm" && dailyWh > 250) {
       alerts.push("Conseil longévité : avec cette consommation, une batterie LiFePO₄ (80 % DoD) évite de surdimensionner le poids du plomb et dure 4 à 6× plus longtemps.");
     }
-    alerts.push(`SÉCURITÉ INCENDIE OBLIGATOIRE : posez un fusible de ~${fuseA} A à moins de 15 cm de la borne (+) de la batterie, avec câbles de section adaptée, et branchez toujours la batterie AVANT le panneau solaire.`);
+    alerts.push(`SÉCURITÉ INCENDIE OBLIGATOIRE : posez un fusible de ~${fuseA} A à moins de 15 cm de la borne (+) de la batterie (calibré sur le max entre charges actives et courant de charge PV), avec câbles de section adaptée, et branchez toujours la batterie AVANT le panneau solaire.`);
     if (s.batteryType === "lifepo4") {
-      alerts.push("Attention hiver (LiFePO₄) : ne rechargez jamais une batterie LiFePO₄ sous 0 °C sans BMS muni d'une coupure basse température.");
+      alerts.push("Attention hiver (LiFePO₄) : ne rechargez jamais une batterie LiFePO₄ sous 0 °C (placage irréversible du lithium — choisissez un BMS à coupure basse température ou une batterie auto-chauffante).");
     }
 
     return { dailyWh, battAh, panelWc, fuseA, alerts, verdict };
@@ -227,7 +233,7 @@ if (host) {
             <div class="calc-kpi">
               <span class="calc-kpi-label">Température fin de cuisson</span>
               <strong class="calc-kpi-val">~${r.endTempC} °C</strong>
-              <small>${r.endTempC >= 65 ? "Sûr (> 60 °C)" : "Sous le seuil sûr !"}</small>
+              <small>${r.endTempC >= 63 ? "Sûr (≥ +63 °C)" : "Sous le seuil sûr (+63 °C) !"}</small>
             </div>
             <div class="calc-kpi">
               <span class="calc-kpi-label">Zeer pot à ${state.airRhPct} % HR</span>

@@ -45,7 +45,7 @@ Les Cucurbitacées (courgettes, potimarrons, courges) sont **allogames** : les a
 
 ### Conserver ses graines plusieurs années
 
-Les ennemis de la faculté germinative sont la **chaleur**, l'**humidité** et la **lumière**. Rangez vos sachets kraft bien étiquetés (espèce, variété, année) dans une boîte métallique ou un bocal en verre hermétique, au frais et au sec (**10–15 °C**, jamais dans un cabanon en plein soleil d'été). Testez un vieux sachet douteux en plaçant 10 graines sur un essuie-tout humide dans une assiette couverte à 20 °C : si 7 germent en une semaine, votre taux de germination est de 70 %.
+Les ennemis de la faculté germinative sont la **chaleur**, l'**humidité** et la **lumière**. Rangez vos sachets kraft bien étiquetés (espèce, variété, année) dans une boîte métallique ou un bocal en verre hermétique, au frais et au sec (**10–15 °C**, jamais dans un cabanon en plein soleil d'été). Testez un vieux sachet douteux en plaçant 10 graines sur un essuie-tout humide dans une assiette couverte à ~20 °C (24–28 °C pour poivron et aubergine) : si 7 germent dans le délai normal de l'espèce (4 à 10 jours pour radis, laitue ou tomate ; 14 à 21 jours pour carotte, panais ou persil — voir [chapitre 10.1](/cours/choisir-varietes-et-graines)), votre taux de germination est de 70 %.
 
 {{figure:recolte-graines-maison.webp|Planche 2 — Produire ses semences reproductibles : fermentation et rinçage au tamis des graines de tomate, séchage sur pied des gousses de haricots, plumeaux de laitue et conservation au sec en bocal hermétique.|Illustration botanique d'un établi de récolte et conservation de graines de tomate, haricot et laitue}}
 

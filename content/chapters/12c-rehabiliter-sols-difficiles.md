@@ -52,7 +52,7 @@ En Bretagne granitique, Massif central, Landes sableuses ou Vosges, un sol acide
 
 - **Terrain très humide / argile lourde en fond de vallon** :
   - Aménagez des **planches légèrement bombées (15 à 20 cm de haut)** — jamais des buttes pentues de 70 cm qui sèchent l'été — avec des **passe-pieds creusés sur 10 cm** servant de noues de drainage doux vers une mare ou une haie assoiffée (saule, aulne, sureau) en point bas.
-  - Plantez ail, échalotes et oignons sur de petits **ados** (crêtes de 10 cm) pour traverser l'hiver au sec.
+  - Plantez ail, échalotes et oignons sur de petits **billons** (crêtes de 10 cm) pour traverser l'hiver au sec.
 - **Sol très sableux et sec (Landes, littoraux, alluvions filtrantes)** :
   - Très rapide à se réchauffer au printemps et facile à travailler, le sable souffre d'une **CEC faible** et d'une **réserve utile minuscule** : l'eau et les nitrates (NO₃⁻) filent vite en profondeur et l'humus se minéralise plus vite dans ce sol très aéré.
   - **Humification fractionnée** : préférez **deux petits apports par an** (printemps + automne, ~0,5–1 cm de compost mûr chacun) plutôt qu'un gros apport lessivé, associés à un **paillage permanent épais** (8–10 cm de paille, foin ou BRF pré-composté) et à des **engrais verts systématiques** (seigle + vesce, phacélie) pour retenir eau et minéraux. Jamais d'engrais solubles massifs en une fois !

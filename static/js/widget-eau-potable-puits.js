@@ -76,15 +76,20 @@ if (host) {
     let verdict = "ok";
 
     const clearOk = !src.turbidity || s.stepDecant || s.stepBiosand || s.stepDistill;
-    const protoOk = !src.protozoa || s.stepBiosand || s.stepCeramic || s.stepBoil || (s.stepSodis && clearOk) || s.stepDistill;
-    const bactOk = !src.bacteria || s.stepBiosand || s.stepCeramic || s.stepBoil || (s.stepSodis && clearOk) || s.stepDistill;
+    const ceramicOk = s.stepCeramic && (!src.turbidity || s.stepDecant || s.stepBiosand);
+    const protoOk = !src.protozoa || s.stepBiosand || ceramicOk || s.stepBoil || s.stepDistill;
+    const bactOk = !src.bacteria || s.stepBiosand || ceramicOk || s.stepBoil || (s.stepSodis && clearOk) || s.stepDistill;
     const virusOk = !src.virus || s.stepBoil || (s.stepSodis && clearOk) || s.stepDistill;
     const vocOk = !src.voc || s.stepCarbon;
     const nitratesOk = !src.nitrates || s.stepDistill;
 
-    if (src.turbidity && !s.stepDecant && (s.stepCeramic || s.stepCarbon || s.stepSodis)) {
+    if (src.turbidity && !s.stepDecant && !s.stepBiosand && (s.stepCeramic || s.stepCarbon || s.stepSodis)) {
       verdict = "warn";
       alerts.push("Erreur critique : sans décantation / pré-filtration préalable sur une eau trouble, le filtre céramique/charbon se colmate et la désinfection SODIS est inefficace (> 30 NTU) !");
+    }
+    if (src.protozoa && s.stepSodis && !s.stepBiosand && !ceramicOk && !s.stepBoil && !s.stepDistill) {
+      verdict = "warn";
+      alerts.push("Limite SODIS sur Cryptosporidium : en climat frais (eau < 45–50 °C), les oocystes de Cryptosporidium résistent à SODIS seul. Couplez toujours SODIS avec une filtration céramique ou bio-sable (ou une ébullition) !");
     }
     if (s.stepCarbon && !s.stepCeramic && !s.stepBiosand && !s.stepBoil && !s.stepSodis && !s.stepDistill) {
       verdict = "warn";
@@ -110,7 +115,7 @@ if (host) {
       );
     }
     if (s.stepSodis) {
-      alerts.push("Protocole SODIS : bouteille PET transparente ≤ 2 L (jamais verre épais !), eau limpide (< 30 NTU), 6 h en plein soleil ou 2 jours consécutifs par temps couvert.");
+      alerts.push("Protocole SODIS : bouteille PET transparente ≤ 2 L (jamais verre épais !), eau limpide (< 30 NTU), 6 h en plein soleil sur tôle ondulée ou support sombre (ou 2 jours consécutifs par temps couvert).");
     }
     if (s.stepDistill) {
       alerts.push("Distillation solaire : rendement modeste (~1–3 L/m²/j) et eau déminéralisée — ajoutez si possible du charbon actif pour les COV volatils et reminéralisez légèrement pour un usage prolongé.");

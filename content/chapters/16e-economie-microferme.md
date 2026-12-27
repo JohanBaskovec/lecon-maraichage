@@ -29,7 +29,7 @@ La force immense du maraîchage manuel bio-intensif est son **très faible endet
 - **Réseau d'irrigation complet** (pompe de surface ou raccord sur réseau/puits existant, filtre 130 µm, PEHD, collecteurs, T-Tape, micro-asperseurs — *hors création d'un forage neuf, qui coûte à lui seul 8 000 à 18 000 € !*) : 1 500 à 3 500 €.
 - **Outillage manuel pro ergonomique** (grelinettes, houes maraîchères, semoir manuel de précision type *Jang*, presse-mottes, plaques, voiles P17 & filets anti-insectes, bâches d'occultation) : 2 500 à 4 500 €.
 - **Station de lavage, caisses standardisées & chambre froide** (autoconstruite avec climatiseur + régulateur *CoolBot* ou panneau sandwich d'occasion) : 3 000 à 6 500 €.
-- **Fonds de roulement Année 1 (compost initial, semences, utilitaire d'occasion, balance homologuée, barnum de marché)** : 4 000 à 12 000 €.
+- **Véhicule, matériel de marché & trésorerie de départ Année 1** (utilitaire d'occasion, balance homologuée, barnum de marché + fonds de roulement pour compost initial et semences) : 4 000 à 12 000 €.
 
 ## 4. Choisir son mix de commercialisation : trésorerie vs marge
 

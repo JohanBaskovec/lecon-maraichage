@@ -46,7 +46,7 @@ La soude caustique (NaOH) provoque des **brûlures chimiques profondes et irrév
 1. **Préparation des deux phases** : dissolvez la soude dans l'eau froide (typiquement ~30–33 % du poids des huiles), laissez refroidir vers **35–45 °C** ; faites fondre doucement les corps gras solides (karité, coco, cire), ajoutez les huiles liquides et amenez aussi vers **35–45 °C**.
 2. **Mixage à la « trace »** : versez la lessive de soude dans les huiles et mixez par impulsions au mixeur plongeant dédié (inox) jusqu'à la **trace** (la pâte prend la consistance d'une crème anglaise légère et laisse un sillon visible en surface).
 3. **Moulage, phase de gel et découpe** : coulez en moule (silicone ou bois chemisé de papier sulfurisé), couvrez et isolez sous une couverture 24 h (la réaction exothermique peut traverser une « phase de gel » qui rend le savon plus dur et brillant), puis démoulez et découpez avec des gants à **24–48 h**.
-4. **Cure obligatoire de 4 à 6 semaines** : posez les pains espacés sur une claie dans un local sec, ventilé et à l'abri du soleil. Durant cette cure, la saponification s'achève complètement et l'excès d'eau s'évapore. Avant la première utilisation, vérifiez le **pH à la bandelette** sur une mousse humide : un savon mûr présente un **pH doux entre 9 et 10** (au-delà de 11 = soude libre résiduelle, impropre à la peau).
+4. **Cure obligatoire de 4 à 6 semaines** : posez les pains espacés sur une claie dans un local sec, ventilé et à l'abri du soleil. L'essentiel de la saponification chimique s'achève en 24–48 h, tandis que la cure évapore l'excès d'eau et durcit la structure cristalline du savon. Avant la première utilisation, vérifiez le **pH à la bandelette** sur une mousse humide : un savon mûr présente un **pH normal entre 9 et 10,5** (au-delà de 11 = soude libre résiduelle, impropre à la peau).
 
 {{schema:saponification-cendre-baume}}
 
@@ -60,7 +60,7 @@ La cendre fine de **bois de feuillus non traités** (hêtre, chêne, charme, fru
 2. Laissez macérer **24 à 48 heures** en remuant 2 à 3 fois par jour, puis laissez décanter et **filtrez très soigneusement** à travers un linge serré ou un filtre à café (aucune particule grise ne doit rester pour éviter de griser le linge).
 3. Vous obtenez une solution légèrement savonneuse au toucher, alcaline (**pH ~10,5–11,5**), qui saponifie partiellement les graisses et nettoie efficacement le linge courant (coton, lin, synthétique : 100–150 mL dans le tambour).
 
-- **Limites techniques importantes** : l'alcalinité de la cendre **attaque la kératine des fibres animales** — ne l'utilisez **JAMAIS sur la laine ni la soie** ! Ajoutez aussi une petite dose de **vinaigre blanc dans le bac adoucissant** pour neutraliser le calcaire et l'alcalinité résiduelle au rinçage (ne jamais mélanger le vinaigre directement avec la lessive avant lavage, cela les neutraliserait mutuellement !).
+- **Limites techniques importantes** : l'alcalinité de la cendre **attaque les protéines des fibres animales (kératine de la laine, fibroïne de la soie)** — ne l'utilisez **JAMAIS sur la laine ni la soie** ! Ajoutez aussi une petite dose de **vinaigre blanc dans le bac adoucissant** pour neutraliser le calcaire et l'alcalinité résiduelle au rinçage (ne jamais mélanger le vinaigre directement avec la lessive avant lavage, cela les neutraliserait mutuellement !).
 
 ### Lessive au lierre grimpant (*Hedera helix*)
 
@@ -74,13 +74,13 @@ La **cire d'opercules** récoltée lors de l'extraction du miel ([Ch. 21.4](/cou
 
 - **Bougies trempées à la cire d'abeille** : faites fondre la cire propre exclusivement au **bain-marie doux (~65–70 °C)** dans un récipient haut dédié — **JAMAIS sur flamme directe** (surchauffée au-delà de son point éclair > 200 °C, la cire s'enflamme violemment ; et si cela arrivait, on étouffe sous un couvercle métallique, **jamais d'eau** sur une graisse/cire en feu !). Trempez à plusieurs reprises une **mèche de coton pur tressé** (calibrée au diamètre souhaité) en laissant refroidir 15–20 s entre chaque bain jusqu'à l'épaisseur voulue.
 - **Lampe à huile végétale de secours** : un petit bocal rempli d'huile végétale courante (colza, tournesol, olive) avec une mèche courte en coton maintenue par un petit flotteur en liège/métal fournit une flamme calme et sans fumée pendant des heures.
-- **Encaustique naturelle pour bois, manches d'outils et cuir** : faites fondre au bain-marie **1/3 de cire d'abeille** dans **2/3 d'huile de lin crue** (ou d'essence de térébenthine pure gemme en local très ventilé — inflammable !). Appliquée au chiffon sur les manches de bêche/grelinette, les planches à découper (version huile de lin alimentaire/noix sans térébenthine) ou les chaussures en cuir, elle imperméabilise et prolonge la durée de vie de tout l'outillage.
+- **Encaustique naturelle pour bois, manches d'outils et cuir** : faites fondre au bain-marie **1/3 de cire d'abeille** dans **2/3 d'huile de lin crue** (ou d'essence de térébenthine pure gemme en local très ventilé — inflammable !). Appliquée au chiffon sur les manches de bêche/grelinette, les planches à découper (version huile de lin alimentaire/noix sans térébenthine) ou les chaussures en cuir, elle imperméabilise et prolonge la durée de vie de tout l'outillage *(sécurité atelier : étendez toujours à plat dehors ou noyez dans l'eau les chiffons imbibés d'huile de lin avant de les jeter — roulés en boule, leur oxydation exothermique peut provoquer une auto-inflammation !)*.
 
 ## 4. Macérats huileux et baumes domestiques : rigueur pharmacologique
 
 Pour capturer les principes actifs liposolubles des plantes du jardin (**souci / calendula**, **plantain**, **camomille matricaire**, **lavande**), la règle n° 1 contre le rancissement et les moisissures est d'**éliminer l'eau libre de la plante** :
 
-1. **Séchage / pré-fanage obligatoire** : faites sécher vos fleurs ou feuilles à l'ombre ventilée (24–48 h de pré-fanage minimum, idéalement séchage complet) afin qu'aucune goutte d'eau ne reste dans le bocal (l'eau provoque moisissures et fermentation anaérobie dans l'huile).
+1. **Séchage complet recommandé (pré-fanage minimum)** : faites sécher vos fleurs ou feuilles à l'ombre ventilée (séchage complet vivement préférable, au minimum 24–48 h de pré-fanage en usage cosmétique) afin qu'aucune goutte d'eau ne reste dans le bocal (l'eau provoque moisissures et fermentation anaérobie dans l'huile — proscrivez absolument les plantes fraîches dans l'huile pour tout usage alimentaire en raison du risque de *Clostridium botulinum*).
 2. **Macération douce** : remplissez un bocal propre aux 2/3 de plantes sèches et recouvrez totalement d'une **huile végétale stable** (olive ou tournesol oléique). Laissez macérer **3 à 4 semaines à température ambiante à l'abri du soleil direct trop chaud** (les UV et la surchauffe oxydent les acides gras et détruisent les pigments !) en remuant doucement tous les 2–3 jours — ou réalisez une extraction rapide au **bain-marie très doux (< 45 °C)** pendant 2–3 h — puis filtrez sur linge propre et ajoutez éventuellement 0,2 % de vitamine E naturelle.
 3. **Baume simple (onguent)** : faites fondre au bain-marie **85 à 90 % de macérat huileux** avec **10 à 15 % de cire d'abeille** (ex. 88 g de macérat de calendula + 12 g de cire), coulez en pot propre et laissez figer à l'air libre avant de refermer.
 
@@ -92,7 +92,7 @@ Les plantes médicinales contiennent de vraies molécules actives — « naturel
 
 :::retenir L'essentiel de l'atelier chimie douce & cire
 - **SAF** : `Masse NaOH = Somme(masse_i × SAP_i) × (1 − surgraissage/100)` ; jamais de substitution d'huile sans recalcul.
-- **Sécurité soude** : gants nitrile + lunettes, **soude DANS l'eau froide**, matériel inox/verre/PEHD (**JAMAIS d'aluminium** → dégagement de H₂ !), **cure de 4 à 6 semaines** (pH final ~9–10).
+- **Sécurité soude** : gants nitrile + lunettes, **soude DANS l'eau froide**, matériel inox/verre/PEHD (**JAMAIS d'aluminium** → dégagement de H₂ !), **cure de 4 à 6 semaines** (pH final ~9–10,5).
 - **Lessive à la cendre** : 150–200 g cendre tamisée / L d'eau de pluie → K₂CO₃ (pH ~10,5–11,5), efficace sur coton/lin, **interdite sur laine et soie**.
 - **Herboristerie sûre** : plantes bien séchées avant macération à l'abri des UV ; **consoude = externe sur peau intacte uniquement** ; **millepertuis = photosensibilisant cutané & interactions médicamenteuses CYP450**.
 :::

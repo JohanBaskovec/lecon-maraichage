@@ -47,7 +47,7 @@ tasks = [
   "Plantez les oignons en bulbilles sur sol bien drainé et les fraisiers de printemps."
 ]
 chapter_slug = "faux-semis"
-chapter_number = "3.2"
+chapter_number = "3.3"
 
 [[months]]
 number = 4
@@ -63,7 +63,7 @@ tasks = [
   "Gardez un voile P17 prêt près des jeunes plants pour contrer les gelées blanches nocturnes."
 ]
 chapter_slug = "lire-un-sachet-et-semer"
-chapter_number = "4.1"
+chapter_number = "5.1"
 
 [[months]]
 number = 5
@@ -79,7 +79,7 @@ tasks = [
   "Arrosez généreusement puis posez votre paillage (8–10 cm) une fois la terre bien réchauffée."
 ]
 chapter_slug = "semis-en-godets"
-chapter_number = "4.2"
+chapter_number = "5.2"
 
 [[months]]
 number = 6

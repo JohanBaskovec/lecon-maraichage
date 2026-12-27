@@ -24,8 +24,8 @@ if (host) {
   };
 
   const FORGE_TOOLS = {
-    couteau: { label: "Couteau de récolte / ciseau à bois (tranchant fin)", minT: 180, maxT: 205, targetColor: "Jaune paille (180–200 °C)" },
-    choc: { label: "Binette / hachette / burin (outil de choc)", minT: 220, maxT: 255, targetColor: "Bronze à violet (220–250 °C)" },
+    couteau: { label: "Couteau de récolte / ciseau à bois (tranchant fin)", minT: 190, maxT: 215, targetColor: "Jaune pâle à jaune paille clair (190–210 °C)" },
+    choc: { label: "Binette / serfouette / hachette légère (outil de choc)", minT: 230, maxT: 255, targetColor: "Jaune foncé à brun-bronze (230–250 °C ; burin/merlin : 265–290 °C pourpre-bleu)" },
   };
 
   let state = {
@@ -41,7 +41,7 @@ if (host) {
     forgeTool: "choc",
     quenchTempC: 815,
     quenchMedium: "huile_tiede", // huile_tiede | eau_froide | air
-    temperTempC: 230,
+    temperTempC: 240,
     normalized: true,
   };
   let done = isExerciseCompletedLocal("atelier-outils-forge");
@@ -58,10 +58,11 @@ if (host) {
 
   function temperColorInfo(t) {
     if (t === 0) return "Aucun revenu (martensite brute)";
-    if (t < 175) return "Trop bas (< 175 °C) — contraintes encore fortes";
-    if (t <= 205) return "Jaune paille (dureté max, tranchant fin)";
-    if (t <= 255) return "Bronze à violet (ténacité élevée, chocs)";
-    return "Bleu / gris (> 260 °C — ressort très souple, perd le fil)";
+    if (t < 185) return "Trop bas (< 185 °C) — contraintes encore fortes";
+    if (t <= 225) return "Jaune très pâle à jaune paille (dureté max, tranchant fin)";
+    if (t <= 255) return "Jaune foncé à brun-bronze (ténacité élevée, binettes/hachettes)";
+    if (t <= 290) return "Pourpre / violet à bleu (265–290 °C — burins, merlins, chocs forts)";
+    return "Bleu pâle / gris (> 290 °C — ressort très souple, perd le fil)";
   }
 
   function computeWood(s) {
@@ -150,7 +151,7 @@ if (host) {
         alerts.push("Normalisation omise : faites 2–3 cycles rouge cerise + refroidissement à l'air avant la trempe pour affiner le grain après forgeage.");
       }
 
-      if (s.quenchMedium !== "air" && s.quenchTempC >= 785 && s.quenchTempC <= 1050) {
+      if (s.quenchMedium !== "air" && s.quenchTempC >= 785 && s.quenchTempC <= 1150) {
         if (s.temperTempC === 0) {
           verdict = "warn";
           resultLabel = "DANGER : cassant comme du verre";

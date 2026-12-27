@@ -58,6 +58,6 @@ explanation = "L'eau et la pierre possèdent une forte capacité thermique : ell
 [[questions]]
 id = "mon-q5"
 kind = "boolean"
-prompt = "Vrai ou Faux : Après les premières petites gelées d'automne, des légumes comme le panais, le chou kale, le chou de Bruxelles ou la carotte deviennent naturellement plus sucrés car la plante convertit une partie de son amidon en sucres antigel."
+prompt = "Vrai ou Faux : Après les premières petites gelées d'automne, des légumes comme le panais, le chou kale ou le chou de Bruxelles deviennent naturellement plus sucrés car la plante convertit une partie de son amidon en sucres solubles antigel."
 answer = true
 explanation = "Vrai ! Pour éviter que ses cellules ne gèlent, la plante concentre des sucres solubles dans sa sève (abaissant le point de congélation), ce qui rend les légumes d'altitude délicieux !"

@@ -39,7 +39,7 @@ explanation = "Faux ! Chaleur excessive + frottement + choc thermique + savon ou
 [[questions]]
 id = "cord-q4"
 kind = "choice"
-prompt = "En teinture végétale grand teint sur laine avec des pelures d'oignon ou de la garance, quel est le rôle de l'alun de potassium KAl(SO₄)₂ (dosé à 10–15 % du poids de fibre sèche) ?"
+prompt = "En teinture végétale grand teint sur laine avec des pelures d'oignon ou de la garance, quel est le rôle de l'alun de potassium dodécahydraté KAl(SO₄)₂·12H₂O (dosé à 10–15 % du poids de fibre sèche) ?"
 options = [
   "Blanchir la laine avant la teinture",
   "Servir de mordant chimique pour lier durablement les pigments végétaux à la fibre et éviter qu'ils ne partent au lavage",

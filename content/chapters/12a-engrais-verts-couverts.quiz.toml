@@ -55,7 +55,7 @@ kind = "order"
 prompt = "Remettez dans l'ordre les étapes pour implanter et réussir un couvert végétal d'automne sur une planche libérée fin août :"
 steps = [
   "Retirer le paillis épais sec éventuel et griffer finement les 2 premiers centimètres de terre",
-  "Semer le mélange biomax à la volée en deux passages croisés à bonne densité (12–15 g/m²)",
+  "Semer le mélange biomax à la volée en deux passages croisés à bonne densité (8–15 g/m² selon les espèces)",
   "Recouvrir légèrement au râteau, plomber fermement au sol et arroser (ou semer juste avant une pluie)",
   "Détruire par le gel, par fauchage à floraison ou par occultation avant toute montée à graines"
 ]

@@ -1578,7 +1578,7 @@ summary = "Élever des plants trapus sous chaleur et DLI maîtrisés, greffer to
     log_crop = "tomate"
     steps = [
       "Récupérez une caisse plastique translucide à couvercle (ou un petit cadre bois + film polyéthylène), tapissez le fond de 2 cm de sable ou serpillière humide et préparez un voile d'ombrage opaque.",
-      "Notez sur votre calendrier le décalage exact entre semis du porte-greffe et semis du greffon (ex. +12 jours d'avance pour l'aubergine).",
+      "Notez sur votre calendrier le décalage exact entre semis du porte-greffe et semis du greffon (ex. +10 à 14 jours d'avance pour le greffon d'aubergine sur porte-greffe tomate).",
       "Mémorisez la règle absolue à la plantation : laisser le bourrelet de greffe 3 à 5 cm au-dessus de la terre et du paillis.",
     ]
 
@@ -1935,7 +1935,7 @@ summary = "Fumiers et laine brute, basse-cour (œufs & viande), producteurs de l
     steps = [
       "Consultez le PLU de votre commune (en ligne ou en mairie) et, le cas échéant, votre règlement de lotissement.",
       "Notez les contacts utiles de votre département : Chambre d'agriculture (EDE), DDPP et GDS (Groupement de Défense Sanitaire).",
-      "Si vous détenez déjà ruches, volailles, ruminants ou équidés, vérifiez que vos déclarations annuelles (NAPI/EDE/SIRE) et votre registre d'élevage sont à jour.",
+      "Si vous détenez déjà ruches, volailles, ruminants ou équidés, vérifiez que vos déclarations réglementaires (déclaration annuelle NAPI pour les ruches, recensement annuel EDE pour ovins/caprins, déclaration en mairie Cerfa 15472 pour les volailles, lieu de détention SIRE/IFCE pour les équidés) et votre registre d'élevage sont à jour.",
     ]
 
 [[modules]]

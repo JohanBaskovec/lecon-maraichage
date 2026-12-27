@@ -330,7 +330,7 @@ if (host) {
       let verdict = "ok";
 
       if (state.fiberType === "coton" && p.needsMordant) {
-        alerts.push("Fibre cellulosique (coton/lin) : réalisez impérativement le bain de tanin (noix de galle ou feuilles de chêne) AVANT le bain d'alun KAl(SO₄)₂ pour une tenue grand teint.");
+        alerts.push("Fibre cellulosique (coton/lin) : réalisez impérativement le bain de tanin (noix de galle ou feuilles de chêne) AVANT le bain d'alun KAl(SO₄)₂·12H₂O pour une tenue grand teint.");
       }
       if (state.fiberType === "laine" && state.useIron) {
         verdict = "warn";
@@ -341,7 +341,7 @@ if (host) {
       out.innerHTML = `
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Mordant Alun KAl(SO₄)₂</span>
+            <span class="calc-kpi-label">Mordant Alun KAl(SO₄)₂·12H₂O</span>
             <strong class="calc-kpi-val">${alumG > 0 ? `${alumG} g` : "0 g (direct)"}</strong>
             <small>${escapeHtml(helperLabel)}</small>
           </div>

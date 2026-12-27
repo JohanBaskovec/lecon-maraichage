@@ -120,8 +120,8 @@ diagnosis = "Chlorose ferrique (blocage du fer)"
 cause = "Un sol très calcaire (pH > 7,8) ou un arrosage excessif à l'eau très dure rend le fer insoluble, même s'il est présent dans la terre."
 action_now = "Amendez en surface avec du compost bien mûr de feuilles mortes (chélation naturelle), arrosez à l'eau de pluie si possible et, en cas sévère sur culture pérenne ou serre, utilisez un chélate de fer adapté aux sols calcaires (EDDHA, utilisable en AB sur carence avérée)."
 prevention = "Apports réguliers d'humus (compost mûr, feuilles mortes) qui chélate naturellement le fer pour le maintenir biodisponible même en sol calcaire (pH > 7,8, que l'humus ne fait pas chuter à 6,8–7,2), et récupération d'eau de pluie."
-chapter_slug = "le-sol-vivant"
-chapter_number = "1.1"
+chapter_slug = "chimie-vie-du-sol"
+chapter_number = "1.3"
 
 [[cases]]
 id = "carence-magnesium"
@@ -137,7 +137,7 @@ cause = "Très fréquent en sol sableux ou après un excès de potassium (cendre
 action_now = "Ne paniquez pas : ce symptôme en fin d'été compromet rarement la récolte. Stoppez tout apport de cendres et apportez du compost mûr équilibré."
 prevention = "Compost diversifié, paillage vivant et parcimonie absolue avec la cendre de bois (jamais plus d'une poignée/m²/an)."
 chapter_slug = "comment-pousse-une-plante"
-chapter_number = "1.2"
+chapter_number = "1.4"
 
 [[cases]]
 id = "enroulement-tomate"
@@ -219,7 +219,7 @@ cause = "Au-delà de 32–34 °C (surtout avec air très sec ou nuits > 22 °C),
 action_now = "Aucune maladie ! Maintenez le sol frais sous 10 cm de paillis et posez si besoin un voile d'ombrage léger ; la nouaison reprend dès que la température redescend."
 prevention = "Paillage épais, haies/arbres créant un microclimat moins brûlant et variétés adaptées au climat chaud."
 chapter_slug = "observer-son-terrain"
-chapter_number = "1.3"
+chapter_number = "1.5"
 
 [[cases]]
 id = "pollinisation-courgette"
@@ -269,7 +269,7 @@ cause = "Trop de chaleur (20–24 °C) combinée à un manque de lumière dès l
 action_now = "Placez immédiatement les godets à 15–18 °C en pleine lumière (véranda fraîche, châssis froid le jour). Pour les tomates, rempotez en enterrant la tige jusqu'aux cotylédons."
 prevention = "Dès que les crosses sortent, sortez les godets de la chaleur du salon vers un endroit très lumineux et frais."
 chapter_slug = "semis-en-godets"
-chapter_number = "4.2"
+chapter_number = "5.2"
 
 [[cases]]
 id = "fonte-des-semis"
@@ -285,7 +285,7 @@ cause = "Terreau trop détrempé, froid, mal aéré ou réutilisé d'une ancienn
 action_now = "Isolez les godets sains, espacez les arrosages, aérez largement et laissez sécher légèrement la surface entre deux arrosages par le bas."
 prevention = "Terreau neuf de semis fin (ou mottes pressées bien aérées), arrosage par capillarité et bonne ventilation."
 chapter_slug = "semis-en-godets"
-chapter_number = "4.2"
+chapter_number = "5.2"
 
 [[cases]]
 id = "limaces-jeunes-plants"
@@ -301,7 +301,7 @@ cause = "Printemps humide, semis fragiles trop jeunes et paillis collé contre l
 action_now = "Dégagez le paillis de 5 cm autour des jeunes plants, arrosez uniquement le matin, ramassez à la lampe frontale après la pluie (ou phosphate ferrique bio en dernier recours)."
 prevention = "Repiquez des plants déjà vigoureux en godets/mottes (4–5 feuilles) et favorisez les carabes, hérissons et orvets grâce aux bordures vivantes."
 chapter_slug = "plan-potager-associations-vivaces"
-chapter_number = "5.2"
+chapter_number = "4.2"
 
 [[cases]]
 id = "montaison-laitue"
@@ -639,7 +639,7 @@ kind = "physiologique"
 kind_label = "Accident caniculaire"
 diagnosis = "Échaudure solaire (coup de soleil sur fruits)"
 cause = "Effeuillage excessif exposant brutalement des fruits verts au rayonnement direct lors d'une vague de chaleur (> 34 °C)."
-action_now = "Tendez une ombrière claire 30–40 % au-dessus de la planche, gardez le feuillage sain au-dessus des grappes et appliquez le matin une fine pellicule d'argile kaolinite blanche (40 g/L) sur les fruits exposés."
+action_now = "Tendez une ombrière claire 30–40 % au-dessus de la planche, gardez le feuillage sain au-dessus des grappes et appliquez le matin une fine pellicule d'argile kaolinite blanche (40 g/L — portez un masque FFP2 lors de la pesée de la poudre) sur les fruits exposés."
 prevention = "Ne jamais effeuiller au-dessus des grappes en période chaude, installer une ombrière dès juin dans le Sud et pailler épais avec un paillis clair."
 chapter_slug = "maraichage-climat-chaud-sec"
 chapter_number = "17.2"

@@ -16,7 +16,7 @@ Un arbre résiste au vent grâce à des **fibres ligneuses longitudinales contin
 | Essence | Nom botanique | Propriétés mécaniques & durabilité | Usages de référence à la ferme |
 | --- | --- | --- | --- |
 | **Frêne** | *Fraxinus excelsior* | Élasticité exceptionnelle, fibres longues qui absorbent les chocs sans casser net | **Manches soumis aux chocs et leviers** : grelinette, bêche, fourche, hache, merlin, marteau |
-| **Robinier faux-acacia & Châtaignier** | *Robinia pseudoacacia*, *Castanea sativa* | Duramen très riche en tanins et flavonoïdes : **classe 4 naturelle** (imputrescible au contact du sol sans traitement chimique) | Piquets de clôture, tuteurs durables, bordures, traverses de châssis, barrières |
+| **Robinier faux-acacia & Châtaignier** | *Robinia pseudoacacia*, *Castanea sativa* | Duramen riche en flavonoïdes (robinier, **seule essence feuillue européenne de classe 4 naturelle** au contact permanent du sol) ou en tanins (châtaignier, **classe 3** mais piquets de cœur très durables 10–15 ans) | Piquets de clôture, tuteurs durables, bordures, traverses de châssis, barrières |
 | **Hêtre & Charme** | *Fagus sylvatica*, *Carpinus betulus* | Bois très denses à grain serré et homogène ; résistent à l'écrasement et à l'usure (mais pourrissent dehors) | Maillets de frappe, corps de rabots, chevilles, dents d'engrenage, outils d'établi |
 | **Bouleau & Tilleul** | *Betula pendula*, *Tilia cordata* | Tendres, légers, grain fin sans écharde, très faciles à sculpter au couteau croche | Cuillères, louches, bols, manches légers de râteau ou de petits outils à main |
 
@@ -40,7 +40,7 @@ Forger ou réparer une binette, un couteau de récolte, une dent de grelinette o
 - **Le foyer** : un lit de **briques réfractaires** posées à sec (ou un foyer moulé en terre argileuse + sable réfractaire + un peu de cendre) forme un creuset d'environ 15–20 cm de diamètre et 10–12 cm de profondeur.
 - **La tuyère d'arrivée d'air** : un tube en **acier noir épais ou en fonte** (Ø 30–50 mm) amène l'air latéralement ou par le dessous du lit de braises. **⚠️ Interdiction absolue d'utiliser un tuyau galvanisé au feu** : le zinc fond dès **419,5 °C**, bout à **907 °C** et dégage dès **450–500 °C** (puis massivement vers 900 °C) des fumées blanches d'**oxyde de zinc (`ZnO`) hautement toxiques** provoquant la **« fièvre des fondeurs »** (frissons violents, fièvre, détresse respiratoire grave) !
 - **La soufflerie** : un **soufflet manuel à double chambre** (qui souffle en continu sans électricité), une vieille manivelle à engrenages ou un petit ventilateur 12 V (type soufflerie de chauffage automobile alimenté sur batterie solaire) muni d'un registre pour moduler le débit d'air.
-- **Le combustible** : du **charbon de bois dur** (chêne, hêtre, charme — que l'on peut produire soi-même, voir Ch. 22.2), concassé en morceaux réguliers de 2 à 4 cm. Contrairement à la houille, il ne contient ni soufre ni mâchefer toxique et chauffe très proprement.
+- **Le combustible** : du **charbon de bois dur** (chêne, hêtre, charme — que l'on peut produire soi-même, voir [Ch. 22.2](/cours/cuisson-sobre-froid-et-bois-energie)), concassé en morceaux réguliers de 2 à 4 cm. Contrairement à la houille, il ne contient ni soufre ni mâchefer toxique et chauffe très proprement.
 - **L'enclume de récupération** : un morceau de **rail de chemin de fer** monté solidement, ou mieux encore une **grosse tête de masse lourde (4–6 kg) ou un bloc d'acier massif** encastré verticalement dans un billot de chêne lourd à hauteur des phalanges (bras tendu le long du corps).
 
 ## 4. Métallurgie de l'acier accessible : reconnaître, forger, tremper et faire le revenu
@@ -58,20 +58,20 @@ Tous les aciers ne se comportent pas de la même manière au feu : leur capacit�
 2. **Normalisation (2 à 3 cycles)** : après forgeage, les grains cristallins de l'acier sont grossiers et irréguliers. Chauffez la pièce uniformément au **rouge cerise (~820–850 °C)** puis laissez-la **refroidir calmement à l'air libre** (2 à 3 fois de suite) : chaque cycle affine le grain et relâche les tensions internes.
 3. **Trempe (juste au-dessus du point de Curie, ~800–830 °C)** : chauffez la lame lentement et uniformément dans un lit de braises sans souffler trop fort. Repère physique infaillible : vers **770 °C (point de Curie)**, l'acier perd brutalement son magnétisme — **vérifiez-le avec un aimant au bout d'une tige !** Dès que l'aimant n'attire plus l'acier, poursuivez la chauffe de quelques dizaines de degrés jusqu'au **rouge cerise clair (~800–830 °C)** puis plongez immédiatement la lame tranchant en bas (sans agiter latéralement, mais d'avant en arrière) dans un bac d'**huile végétale préchauffée à ~50–60 °C** (colza ou tournesol). L'huile tiède est plus fluide et moins brutale que l'eau froide : elle évite les **tapures** (fissures de trempe) tout en refroidissant assez vite pour piéger le carbone sous forme de **martensite** — une structure cristalline extrêmement dure (la lime glisse dessus sans mordre !), **mais cassante comme du verre**.
 4. **Revenu OBLIGATOIRE (au four de cuisine, 1 à 2 h)** : ne sautez **JAMAIS** le revenu après la trempe, sinon votre lame risque de casser en éclats au premier choc ! Nettoyez la lame à blanc (papier abrasif), puis passez-la **1 à 2 heures dans un four de cuisine régulé** :
-   - **180 à 200 °C (teinte d'oxyde jaune paille)** : dureté maximale conservée → idéal pour **couteaux de récolte, greffoirs, ciseaux à bois**.
-   - **220 à 250 °C (teinte bronze à violet)** : légèrement moins dur mais beaucoup plus tenace et résistant aux chocs → idéal pour **binettes, serfouettes, hachettes, merlins et burins**.
+   - **190 à 210 °C (teinte d'oxyde jaune très pâle à jaune paille clair)** : dureté maximale conservée → idéal pour **couteaux de récolte, greffoirs, ciseaux à bois**.
+   - **230 à 250 °C au four (teinte jaune paille foncé à brun-bronze)** : légèrement moins dur mais beaucoup plus tenace et résistant aux chocs → idéal pour **binettes, serfouettes et hachettes légères**. *(Pour un **burin** ou un **merlin** soumis à des chocs violents, montez jusqu'au **pourpre/violet à bleu, 265–290 °C**, à la chaleur résiduelle sur bloc chaud ou au chalumeau, au-delà du maximum d'un four domestique.)*
 
 :::attention Sécurité vitale à la forge — zéro compromis
 - **Vêtements 100 % coton, lin, laine ou cuir** : **JAMAIS de polyester, nylon ou polaire !** Une étincelle ou un morceau chaud fait fondre le synthétique instantanément sur la peau, aggravant dramatiquement les brûlures.
 - **Yeux et mains** : lunettes de protection systématiques (éclats de calamine chaude et étincelles), chaussures fermées en cuir ; utilisez des gants ajustés (attention aux gants trop larges dans lesquels une braise brûlante peut tomber et rester coincée).
-- **Ventilation et incendie** : forgez **en extérieur ou sous abri largement ouvert** (la combustion du charbon de bois produit du **monoxyde de carbone `CO`**, gaz inodore et mortel en local fermé !), gardez toujours un **seau de sable sec**, un **seau d'eau** et un couvercle métallique pour étouffer le bac d'huile en cas de flambée.
+- **Ventilation et incendie** : forgez **en extérieur ou sous abri largement ouvert** (la combustion du charbon de bois produit du **monoxyde de carbone `CO`**, gaz inodore et mortel en local fermé !), gardez toujours un **seau de sable sec**, un **seau d'eau** (pour le charbon/bois uniquement — **ne jamais verser d'eau sur un feu d'huile !**) et un couvercle métallique pour étouffer le bac d'huile en cas de flambée.
 :::
 
 :::retenir Les 4 lois d'or des outils durables
 1. **Bois fendu > bois scié** : suivre le fil au coutre et à la plane sur banc d'âne préserve l'intégrité des fibres de frêne.
 2. **Cernes parallèles à l'effort** + coin en bois dur sec + huile de lin (chiffon séché à plat dehors).
 3. **Jamais de métal galvanisé dans la forge** (`ZnO` toxique) et **jamais de vêtements synthétiques**.
-4. **Point de Curie (~770 °C à l'aimant) → trempe à 800–830 °C dans l'huile tiède (50–60 °C) → revenu obligatoire 1–2 h (180–200 °C couteau / 220–250 °C outil de choc)**.
+4. **Point de Curie (~770 °C à l'aimant) → trempe à 800–830 °C dans l'huile tiède (50–60 °C) → revenu obligatoire 1–2 h (190–210 °C couteau / 230–250 °C binette-hachette ; 265–290 °C pourpre-bleu pour burin/merlin)**.
 :::
 
 ## Atelier pratique : choix du bois, fil & simulateur thermique de forge

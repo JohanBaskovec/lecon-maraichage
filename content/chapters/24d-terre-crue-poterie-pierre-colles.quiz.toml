@@ -21,7 +21,7 @@ kind = "choice"
 prompt = "Lors d'une cuisson primitive en fosse pour fabriquer des oyas d'irrigation en argile sauvage, pourquoi un préchauffage progressif au-dessus de 100 °C autour des braises (1 à 2 h) est-il vital avant de couvrir de bois vif ?"
 options = [
   "Uniquement pour noircir joliment la poterie à la fumée",
-  "Parce qu'un pot sec au toucher contient encore de l'eau résiduelle et liée : chauffé trop vite, la vapeur d'eau sous pression fait exploser les parois",
+  "Parce qu'un pot sec au toucher contient encore de l'eau résiduelle adsorbée dans ses pores : chauffé trop vite au-delà de 100 °C, la vapeur d'eau sous pression fait exploser les parois",
   "Pour faire fondre la silice et rendre l'oya totalement imperméable comme du verre",
   "Pour que l'argile absorbe davantage d'humidité avant la cuisson"
 ]

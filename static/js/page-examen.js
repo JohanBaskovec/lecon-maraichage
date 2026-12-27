@@ -39,7 +39,7 @@ function pickBalancedExamQuestions(bank) {
   const target = Math.min(EXAM_LENGTH, eligible.length);
   const modules = Array.from(queues.keys()).sort((a, b) => a - b);
 
-  // Round 1: pick 1 question from every module so all 21 modules are covered
+  // Round 1: pick 1 question from every module so all 25 modules are covered
   for (const mod of modules) {
     const list = queues.get(mod);
     if (list && list.length > 0 && chosen.length < target) {
@@ -189,7 +189,7 @@ function formatTodayFr(isoDate) {
           <p class="diploma-lead">Décerné avec honneur à</p>
           <p class="diploma-recipient" id="diploma-recipient-display">${escapeHtml(displayName)}</p>
           <p class="diploma-body">
-            Pour avoir validé avec succès le Grand Examen Final couvrant les <strong>25 modules</strong> et <strong>79 chapitres</strong> du programme : pédologie vivante, botanique, semis &amp; pépinière, greffage, biocontrôle fondé sur les preuves, plantes bio-indicatrices, test bêche VESS, gestion de l'eau, micro-ferme low-tech, élevage paysan, sécurité alimentaire et savoir-faire d'autonomie (feu, eau potable, laiterie, levain, savonnerie, cueillette sauvage, vannerie, forge &amp; terre crue).
+            Pour avoir validé avec succès le Grand Examen Final couvrant les <strong>25 modules</strong> et <strong>81 chapitres</strong> du programme : pédologie vivante, botanique, semis &amp; pépinière, greffage, biocontrôle fondé sur les preuves, plantes bio-indicatrices, test bêche VESS, gestion de l'eau, micro-ferme low-tech, élevage paysan, sécurité alimentaire et savoir-faire d'autonomie (feu, eau potable, laiterie, levain, savonnerie, cueillette sauvage, vannerie, forge &amp; terre crue).
           </p>
           <div class="diploma-meta">
             <div><span>Score obtenu</span><strong>${score} / ${total} (${pct} %)</strong></div>
