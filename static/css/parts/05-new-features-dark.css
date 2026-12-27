@@ -3916,13 +3916,14 @@ html[data-theme="dark"] .bac-crop-art img {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 0.7rem 0.85rem 0.45rem;
+  padding: 0.7rem 0.75rem 0.45rem;
   background: var(--card);
 }
 
 .vcard-art img {
   width: 100%;
-  max-height: 175px;
+  height: auto;
+  max-height: 225px;
   object-fit: contain;
   mix-blend-mode: multiply;
 }
@@ -3993,6 +3994,13 @@ html[data-theme="dark"] .bac-crop-art img {
   .vcard-cols-3 .vcard-grid {
     grid-template-columns: 1fr;
   }
+  .vcard-cols-3 .vcard-art {
+    padding: 0.85rem 0.5rem 0.5rem;
+  }
+  .vcard-cols-3 .vcard-art img {
+    max-width: 440px;
+    max-height: 300px;
+  }
 }
 
 @media (max-width: 640px) {
@@ -4002,8 +4010,12 @@ html[data-theme="dark"] .bac-crop-art img {
   .vcard-cols-2 .vcard-grid {
     grid-template-columns: 1fr;
   }
+  .vcard-art {
+    padding: 0.85rem 0.45rem 0.5rem;
+  }
   .vcard-art img {
-    max-height: 155px;
+    max-width: 440px;
+    max-height: 290px;
   }
 }
 
