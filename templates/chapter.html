@@ -26,7 +26,7 @@
             {% endif %}
           </div>
           <h1>{{ chapter.summary.title }}</h1>
-          <p class="chapter-subtitle">{{ chapter.summary.subtitle }}</p>
+          <p class="chapter-subtitle">{{ chapter.summary.subtitle_html|safe }}</p>
         </header>
       </div>
 
@@ -95,8 +95,8 @@
               </span>
             </div>
             <ol class="field-mission-steps">
-              {% for step in m.steps %}
-              <li>{{ step }}</li>
+              {% for step in chapter.mission_steps_html %}
+              <li>{{ step|safe }}</li>
               {% endfor %}
             </ol>
             <div class="field-mission-actions no-print">

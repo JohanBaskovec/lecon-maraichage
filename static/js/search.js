@@ -1,5 +1,6 @@
 import { escapeHtml, loadGardenProfileLocal } from "./app.js";
 import { norm } from "./agronomy-math.js";
+import { searchResultRank, textMatchesQuery } from "./lexicon-query.js";
 
 const THEME_KEY = "maraichage_theme_v1";
 const FONT_SIZE_KEY = "maraichage_font_large_v1";
@@ -121,14 +122,9 @@ export function initGlobalSearch() {
     if (!q) {
       matches = list.filter((x) => x.kind === "chapitre" || x.kind === "fiche" || x.kind === "agenda").slice(0, 8);
     } else {
-      const terms = q.split(/\s+/).filter(Boolean);
       matches = list
-        .filter((item) => terms.every((t) => item._hay.includes(t)))
-        .sort((a, b) => {
-          const aTitle = a._titleNorm.includes(q) ? 0 : 1;
-          const bTitle = b._titleNorm.includes(q) ? 0 : 1;
-          return aTitle - bTitle;
-        })
+        .filter((item) => textMatchesQuery(item._hay, q))
+        .sort((a, b) => searchResultRank(a, q) - searchResultRank(b, q))
         .slice(0, 14);
     }
 

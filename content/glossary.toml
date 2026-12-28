@@ -4134,7 +4134,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Molécule faite de deux atomes d'hydrogène et d'un atome d'oxygène. Au potager, c'est le liquide qui dissout les minéraux, transporte les ions jusqu'aux racines, et permet la photosynthèse. Un sol vivant la retient dans ses pores et son humus, sans rester noyé."
 chapter_number = "1.3"
 chapter_slug = "chimie-vie-du-sol"
-aliases = ["eau", "Eau"]
+aliases = ["eau", "Eau", "eaux", "Eaux"]
 
 [[entries]]
 slug = "aromatique"

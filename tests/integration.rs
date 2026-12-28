@@ -1632,6 +1632,49 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
             .contains("race <button type=\"button\" class=\"glossary-inline-term glossary-kind-glossary\" data-ref-kind=\"glossary\" data-ref-slug=\"rusticite\">rustique</button>"),
         "race rustique must not keep a nested plant-hardiness link on rustique"
     );
+
+    let ch13 = catalog
+        .chapters_by_slug
+        .get("chimie-vie-du-sol")
+        .expect("chapter 1.3");
+    assert!(
+        ch13.html_body
+            .contains("data-ref-kind=\"glossary\" data-ref-slug=\"eau\">eau</button>"),
+        "chapter 1.3 should link the short glossary word eau"
+    );
+    assert!(
+        ch13.html_body.contains(
+            "data-ref-kind=\"glossary\" data-ref-slug=\"aromatique\">aromatiques</button>"
+        ),
+        "chapter 1.3 should link aromatiques to the glossary"
+    );
+    let ch12 = catalog
+        .chapters_by_slug
+        .get("le-sol-vivant")
+        .expect("chapter 1.2");
+    assert!(
+        ch12.mission_steps_html.iter().any(|step| {
+            step.contains("data-ref-kind=\"glossary\" data-ref-slug=\"eau\">eau</button>")
+        }),
+        "field mission steps should link eau to the glossary"
+    );
+
+    let ch91 = catalog
+        .chapters_by_slug
+        .get("petits-fruits-et-vivaces")
+        .expect("chapter 9.1");
+    assert!(
+        ch91.html_body.contains(
+            "data-ref-kind=\"glossary\" data-ref-slug=\"aromatique\">aromatiques</button>"
+        ),
+        "chapter 9.1 should link aromatiques to the glossary"
+    );
+    assert!(
+        ch91.summary.subtitle_html.contains(
+            "data-ref-kind=\"glossary\" data-ref-slug=\"aromatique\">aromatiques</button>"
+        ),
+        "chapter 9.1 subtitle should link aromatiques to the glossary"
+    );
     for needle in [
         "data-ref-slug=\"coryza\"",
         "data-ref-slug=\"meteorisation\"",

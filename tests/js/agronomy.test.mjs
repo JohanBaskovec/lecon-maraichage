@@ -375,3 +375,37 @@ test("buildDefaultRotationGrid and analyzeRotationPlan validate clean 4-year rot
   assert.ok(resBrassica.warnings.some((w) => w.severity === "warn"));
 });
 
+test("short glossary queries match whole words and rank the glossary entry first", async () => {
+  const { searchResultRank, textMatchesQuery } = await import("../../static/js/lexicon-query.js");
+
+  assert.equal(textMatchesQuery("l'eau du sol", "eau"), true);
+  assert.equal(textMatchesQuery("les eaux de pluie", "eaux"), true);
+  assert.equal(textMatchesQuery("terreau fin et biseau", "eau"), false);
+  assert.equal(textMatchesQuery("trois niveaux de biologie", "eau"), false);
+  assert.equal(textMatchesQuery("plantes aromatiques sèches", "aromatiques"), true);
+
+  const glossaryEau = {
+    kind: "glossaire",
+    title: "Eau (H₂O)",
+    keywords: "eau Eau eaux Eaux",
+  };
+  const chapter = {
+    kind: "chapitre",
+    title: "Observer son terrain : soleil, eau, vent et microclimats",
+    keywords: "eau",
+  };
+  assert.ok(searchResultRank(glossaryEau, "eau") < searchResultRank(chapter, "eau"));
+
+  const glossaryAro = {
+    kind: "glossaire",
+    title: "Aromatique (plante aromatique)",
+    keywords: "aromatique aromatiques plante aromatique",
+  };
+  const chapterAro = {
+    kind: "chapitre",
+    title: "Petits fruits, aromatiques et légumes vivaces",
+    keywords: "aromatiques",
+  };
+  assert.ok(searchResultRank(glossaryAro, "aromatiques") < searchResultRank(chapterAro, "aromatiques"));
+});
+

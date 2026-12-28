@@ -1,3 +1,5 @@
+import { textMatchesQuery } from "./lexicon-query.js";
+
 const STORAGE_KEY = "maraichage_local_progress_v1";
 const GARDEN_PROFILE_KEY = "maraichage_garden_profile_v1";
 const GARDEN_DIRTY_KEY = "maraichage_garden_dirty_v1";
@@ -1216,11 +1218,8 @@ function initGlossarySearch() {
     const available = new Set();
     for (const card of cards) {
       const cat = card.dataset.category || "";
-      const hay = (card.dataset.search || "")
-        .toLowerCase()
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "");
-      if ((activeCat === "all" || cat === activeCat) && (!q || hay.includes(q))) {
+      const hay = card.dataset.search || "";
+      if ((activeCat === "all" || cat === activeCat) && (!q || textMatchesQuery(hay, q))) {
         if (card.dataset.letter) available.add(card.dataset.letter);
       }
     }
@@ -1244,14 +1243,11 @@ function initGlossarySearch() {
     for (const card of cards) {
       const cat = card.dataset.category || "";
       const letter = card.dataset.letter || "";
-      const hay = (card.dataset.search || "")
-        .toLowerCase()
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "");
+      const hay = card.dataset.search || "";
       const match =
         (activeCat === "all" || cat === activeCat) &&
         (activeLetter === "all" || letter === activeLetter) &&
-        (!q || hay.includes(q));
+        (!q || textMatchesQuery(hay, q));
       card.hidden = !match;
       if (match) shown += 1;
     }
