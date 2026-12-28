@@ -1409,6 +1409,27 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         "acide-oxalique",
         "glycoalcaloides",
         "vannerie",
+        "produits-chimiques-de-synthese",
+        "esprit-scientifique",
+        "pedologie",
+        "ligneux",
+        "perlite",
+        "pouzzolane",
+        "bulbe",
+        "race-rustique",
+        "coryza",
+        "meteorisation",
+        "enterotoxemie",
+        "coccidiose",
+        "myxomatose",
+        "vhd1",
+        "vhd2",
+        "collembole",
+        "cloporte",
+        "acarien",
+        "matieres-carbonees",
+        "sulfate",
+        "chlorure",
     ] {
         assert!(
             glossary_slugs.contains(required_slug),
@@ -1482,6 +1503,10 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         "data-ref-kind=\"glossary\" data-ref-slug=\"acide-oxalique\"",
         "data-ref-kind=\"glossary\" data-ref-slug=\"glycoalcaloides\"",
         "data-ref-kind=\"glossary\" data-ref-slug=\"vannerie\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"produits-chimiques-de-synthese\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"esprit-scientifique\"",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"plant\">plants</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"bulbe\">bulbes</button>",
         "data-ref-kind=\"wild_plant\" data-ref-slug=\"stellaire-moyenne\"",
         "data-ref-kind=\"wild_plant\" data-ref-slug=\"chenopode-blanc\"",
         "data-ref-kind=\"wild_plant\" data-ref-slug=\"chiendent-rampant\"",
@@ -1502,6 +1527,59 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         ch1.html_body.matches("data-ref-slug=\"compost\"").count() >= 3,
         "repeated glossary terms should be linked multiple times in the same chapter"
     );
+    assert!(
+        ch1.html_body.contains("<figcaption>") && ch1.html_body.contains("glossary-inline-term"),
+        "figure captions should receive inline glossary links"
+    );
+    let caption_start = ch1
+        .html_body
+        .find("<figcaption>")
+        .expect("chapter 1.1 should contain a figure caption");
+    let caption_end = ch1.html_body[caption_start..]
+        .find("</figcaption>")
+        .map(|i| caption_start + i)
+        .expect("figure caption should close");
+    assert!(
+        ch1.html_body[caption_start..caption_end].contains("glossary-inline-term"),
+        "image captions should expose clickable glossary terms"
+    );
+
+    let ch_basse_cour = catalog
+        .chapters_by_slug
+        .get("basse-cour-oeufs-et-viande")
+        .expect("chapter 21.2");
+    assert!(
+        ch_basse_cour.html_body.contains(
+            "data-ref-kind=\"glossary\" data-ref-slug=\"race-rustique\">race rustique</button>"
+        ),
+        "animal 'race rustique' should open the livestock definition, not plant hardiness"
+    );
+    assert!(
+        ch_basse_cour.html_body.contains(
+            "data-ref-kind=\"glossary\" data-ref-slug=\"race-rustique\">rustiques européennes</button>"
+        ),
+        "rustiques européennes should open the livestock definition"
+    );
+    assert!(
+        !ch_basse_cour
+            .html_body
+            .contains("race <button type=\"button\" class=\"glossary-inline-term glossary-kind-glossary\" data-ref-kind=\"glossary\" data-ref-slug=\"rusticite\">rustique</button>"),
+        "race rustique must not keep a nested plant-hardiness link on rustique"
+    );
+    for needle in [
+        "data-ref-slug=\"coryza\"",
+        "data-ref-slug=\"meteorisation\"",
+        "data-ref-slug=\"enterotoxemie\"",
+        "data-ref-slug=\"coccidiose\"",
+        "data-ref-slug=\"myxomatose\"",
+        "data-ref-slug=\"vhd1\"",
+        "data-ref-slug=\"vhd2\"",
+    ] {
+        assert!(
+            ch_basse_cour.html_body.contains(needle),
+            "Chapter 21.2 missing expected inline link: {needle}"
+        );
+    }
 
     // Every wild plant entry (39 total) has valid portrait, harvest months, identification, lookalikes & safety warning
     assert_eq!(

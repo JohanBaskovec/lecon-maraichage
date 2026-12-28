@@ -434,15 +434,17 @@ export function initInlineGlossaryTooltips() {
           <button type="button" class="glossary-popover-close" aria-label="Fermer cette fenêtre">✕</button>
         </div>
       </div>
-      <div class="glossary-popover-head">
-        <strong>${escapeHtml(entry.title || btn.textContent || "")}</strong>
+      <div class="glossary-popover-scroll">
+        <div class="glossary-popover-head">
+          <strong>${escapeHtml(entry.title || btn.textContent || "")}</strong>
+        </div>
+        ${
+          entry.image_url
+            ? `<img class="glossary-popover-thumb" src="${escapeHtml(entry.image_url)}" alt="${escapeHtml(entry.title || "")}" loading="lazy" decoding="async">`
+            : ""
+        }
+        <div class="glossary-popover-body">${entry.body_html || ""}</div>
       </div>
-      ${
-        entry.image_url
-          ? `<img class="glossary-popover-thumb" src="${escapeHtml(entry.image_url)}" alt="${escapeHtml(entry.title || "")}" loading="lazy" decoding="async">`
-          : ""
-      }
-      <div class="glossary-popover-body">${entry.body_html || ""}</div>
       <div class="glossary-popover-links">
         ${
           entry.detail_url
@@ -477,6 +479,22 @@ export function initInlineGlossaryTooltips() {
       ev.stopPropagation();
       closeAll();
     });
+
+    const scrollEl = popover.querySelector(".glossary-popover-scroll");
+    scrollEl?.addEventListener(
+      "wheel",
+      (ev) => {
+        ev.stopPropagation();
+      },
+      { passive: true }
+    );
+    scrollEl?.addEventListener(
+      "touchmove",
+      (ev) => {
+        ev.stopPropagation();
+      },
+      { passive: true }
+    );
   }
 
   // Prefetch lexicon on first hover/focus over any inline term for instant first click

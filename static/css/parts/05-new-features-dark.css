@@ -231,7 +231,7 @@ html[data-font-scale="large"] {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  max-height: 150px;
+  max-height: 220px;
   object-fit: contain;
   border-radius: var(--radius-sm);
   margin: 0.45rem 0 0.55rem;
