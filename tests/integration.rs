@@ -877,6 +877,10 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(animals_html.contains("id=\"animal-canard-coureur-indien\""));
     assert!(animals_html.contains("id=\"animal-herisson\""));
     assert!(animals_html.contains("/static/img/animal-herisson.webp?v="));
+    assert!(animals_html.contains("id=\"animal-renard\""));
+    assert!(animals_html.contains("/static/img/animal-renard.webp?v="));
+    assert!(animals_html.contains("id=\"animal-chat\""));
+    assert!(animals_html.contains("/static/img/animal-chat.webp?v="));
     assert!(animals_html.contains("id=\"animal-abeille-domestique\""));
     assert!(animals_html.contains("id=\"animal-cheval-de-trait\""));
     assert!(animals_html.contains("href=\"#animal-canard-coureur-indien\""));
@@ -1322,7 +1326,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     }
 
     // Every animal entry (38 total: 24 original + 14 moved from glossary) has valid portrait, active months, regulation, and resolved cohabitation links
-    assert_eq!(catalog.animals.len(), 38, "expected 38 animals in catalog");
+    assert_eq!(catalog.animals.len(), 40, "expected 40 animals in catalog");
     for animal in &catalog.animals {
         assert!(
             !animal.image_url.is_empty(),
@@ -1369,6 +1373,8 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         "campagnol-terrestre",
         "frelon-asiatique",
         "varroa",
+        "renard",
+        "chat",
         "nematode",
         "mouche-carotte",
         "mineuse-poireau",
@@ -1480,8 +1486,6 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         "aromatique",
         "oocyste",
         "toxoplasmose",
-        "renard",
-        "chat",
         "dissolution",
     ] {
         assert!(
@@ -1668,9 +1672,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (599 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (601 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 599, "expected 599 botanical WebP plates");
+    assert_eq!(all_webps.len(), 601, "expected 601 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
