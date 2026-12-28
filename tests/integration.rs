@@ -1487,6 +1487,15 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         "oocyste",
         "toxoplasmose",
         "dissolution",
+        "ver-epige",
+        "ver-endoge",
+        "ver-anecique",
+        "oomycete",
+        "chignon-racinaire",
+        "lixiviation",
+        "moustique-tigre",
+        "acide-lactique",
+        "reserve-utile",
     ] {
         assert!(
             glossary_slugs.contains(required_slug),
@@ -1674,7 +1683,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
 
     // Every embedded WebP illustration (601 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 601, "expected 601 botanical WebP plates");
+    assert_eq!(all_webps.len(), 607, "expected 607 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

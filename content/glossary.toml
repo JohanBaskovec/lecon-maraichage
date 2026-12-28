@@ -4176,3 +4176,245 @@ definition = "Passage d'un solide dans un liquide, où il se disperse en particu
 chapter_number = "1.3"
 chapter_slug = "chimie-vie-du-sol"
 aliases = ["dissolution", "dissoudre", "dissous", "dissoute", "dissolvent", "se dissolvent"]
+
+[[entries]]
+slug = "ver-epige"
+term = "Ver épigé"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Petit ver de terre rouge foncé qui vit dans la litière et le paillis, tout en surface. Il fragmente feuilles mortes et compost, mais ne creuse pas de galeries profondes. Les vers du fumier (Eisenia) sont des épigés."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "vers-de-terre-familles.webp"
+aliases = ["épigés", "vers épigés", "ver épigé"]
+
+[[entries]]
+slug = "ver-endoge"
+term = "Ver endogé"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Ver de terre pâle, rose ou gris, qui creuse des galeries horizontales entre 5 et 30 cm. Il avale de la terre et la mélange à l'humus, sans monter chercher des feuilles en surface comme l'anécique."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "vers-de-terre-familles.webp"
+aliases = ["endogés", "vers endogés", "ver endogé"]
+
+[[entries]]
+slug = "ver-anecique"
+term = "Ver anécique"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Grand lombric à tête sombre qui creuse des galeries verticales, parfois jusqu'à 1 ou 2 m. La nuit, il tire des feuilles dans sa galerie et dépose en surface des tortillons fertiles, les turricules."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "vers-de-terre-familles.webp"
+aliases = ["anéciques", "ver anécique", "lombric anécique"]
+
+[[entries]]
+slug = "oomycete"
+term = "Oomycète"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Micro-organisme proche des algues, longtemps classé avec les champignons. Le mildiou (Phytophthora) et certains agents de la fonte des semis (Pythium) sont des oomycètes : ils ont besoin d'eau liquide pour infecter la plante."
+chapter_number = "4.1"
+chapter_slug = "grandes-familles-legumes"
+image = "glossaire-mildiou.webp"
+aliases = ["oomycète", "oomycètes"]
+
+[[entries]]
+slug = "pythium"
+term = "Pythium"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Oomycète du terreau humide et froid, une des causes de la fonte des semis. Il pince la jeune tige au ras du sol. On l'évite en arrosant par le bas, en égouttant les godets et en aérant."
+chapter_number = "5.2"
+chapter_slug = "semis-en-godets"
+image = "glossaire-fonte-semis.webp"
+aliases = ["Pythium"]
+
+[[entries]]
+slug = "rhizoctonia"
+term = "Rhizoctonia"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Champignon du sol qui participe à la fonte des semis : il fait plier la tige des plantules dans un terreau détrempé et mal aéré. Un godet qui reste dans l'eau toute la nuit lui offre les conditions idéales."
+chapter_number = "5.2"
+chapter_slug = "semis-en-godets"
+image = "glossaire-fonte-semis.webp"
+aliases = ["Rhizoctonia"]
+
+[[entries]]
+slug = "chignon-racinaire"
+term = "Chignon racinaire"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Paquet de racines qui tournent en spirale au fond d'un godet trop petit ou gardé trop longtemps. Au repiquage, le plant met 10 à 15 jours à les démêler. On griffe délicatement le bas de la motte, sauf chez les courges."
+chapter_number = "5.2"
+chapter_slug = "semis-en-godets"
+image = "glossaire-chignon-racinaire.webp"
+aliases = ["chignon", "chignon racinaire", "chignons"]
+
+[[entries]]
+slug = "racine-adventive"
+term = "Racine adventive"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Racine qui naît sur une tige, et non sur la racine d'origine. La tomate en produit tout le long de sa tige poilue : on peut donc l'enterrer plus profond, ou la coucher, pour l'ancrer et la sauver si elle a filé."
+chapter_number = "5.2"
+chapter_slug = "semis-en-godets"
+image = "repiquage-tomate.webp"
+aliases = ["racine adventive", "racines adventives"]
+
+[[entries]]
+slug = "phosphate-ferrique"
+term = "Phosphate ferrique"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Granulé anti-limaces autorisé en agriculture biologique, bien moins dangereux pour les hérissons que le métaldéhyde. On l'emploie seulement en petite dose autour des jeunes semis, quand les prédateurs et le ramassage ne suffisent plus."
+chapter_number = "5.3"
+chapter_slug = "plants-legumes-premieres-recoltes"
+image = "glossaire-limace.webp"
+aliases = ["phosphate ferrique"]
+
+[[entries]]
+slug = "andromonoique"
+term = "Andromonoïque"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Plante qui porte à la fois des fleurs mâles et des fleurs hermaphrodites. La plupart des melons cultivés sont andromonoïques : ils ont quand même besoin des abeilles pour féconder les fruits, contrairement à une courgette strictement monoïque."
+chapter_number = "4.1"
+chapter_slug = "grandes-familles-legumes"
+image = "glossaire-andromonoique.webp"
+aliases = ["andromonoïque", "andromonoïques"]
+
+[[entries]]
+slug = "acide-lactique"
+term = "Acide lactique"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Acide produit par les bactéries lactiques quand elles transforment les sucres des légumes en bocal. En 5 à 7 jours à 18–22 °C, le pH descend sous 4,6, seuil sous lequel Clostridium botulinum ne peut plus se développer."
+chapter_number = "10.4"
+chapter_slug = "conservation-lactofermentation"
+image = "lactofermentation-bocaux.webp"
+aliases = ["acide lactique"]
+
+[[entries]]
+slug = "reserve-utile"
+term = "Réserve utile"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Eau que le sol retient après une pluie, une fois l'excès drainé, et que les racines peuvent encore boire. L'humus l'augmente : environ 1,3 à 2 L/m² de plus pour chaque point de matière organique dans les 20 à 30 premiers centimètres."
+chapter_number = "10.3"
+chapter_slug = "autonomie-eau-biodiversite"
+image = "glossaire-reserve-utile.webp"
+aliases = ["réserve utile"]
+
+[[entries]]
+slug = "lixiviation"
+term = "Lixiviation"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Entraînement, par l'eau, d'ions dissous hors de portée des racines. Les nitrates sont lixiviés sur sol nu. En pédologie, on distingue ce départ d'ions du lessivage au sens strict, qui désigne la migration de particules solides."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "schema-complexe-argilo-humique.webp"
+aliases = ["lixiviation", "lixivié", "lixiviés", "lixivie"]
+
+[[entries]]
+slug = "sporange"
+term = "Sporange"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Petit sac qui libère les spores, ou les zoospores, d'un champignon ou d'un oomycète. Ceux du mildiou ont besoin d'eau liquide sur la feuille pour infecter la plante. Un lavage des outils à l'eau savonneuse suffit à éliminer ces sporanges fragiles."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+image = "glossaire-mildiou.webp"
+aliases = ["sporange", "sporanges"]
+
+[[entries]]
+slug = "anthracnose"
+term = "Anthracnose"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie fongique qui creuse des taches sombres et enfoncées, souvent sur les gousses de haricot. Elle se propage quand le feuillage reste mouillé. On arrose au pied, on espace les rangs et on évite de manipuler les plantes humides."
+chapter_number = "6.1"
+chapter_slug = "pailler-et-arroser"
+image = "glossaire-anthracnose.webp"
+aliases = ["anthracnose"]
+
+[[entries]]
+slug = "sclerotiniose"
+term = "Sclérotiniose"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Pourriture blanche due à Sclerotinia : un feutrage cotonneux, puis de petits grains noirs et durs, les sclérotes, qui survivent des années dans le sol. Elle aime l'humidité stagnante au collet des laitues et des haricots."
+chapter_number = "6.1"
+chapter_slug = "pailler-et-arroser"
+image = "glossaire-sclerotiniose.webp"
+aliases = ["sclérotiniose", "sclérote", "sclérotes"]
+
+[[entries]]
+slug = "moustique-tigre"
+term = "Moustique tigre (Aedes albopictus)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Moustique noir et blanc qui pond dans toute petite réserve d'eau stagnante : soucoupe, seau, cuve ouverte. On ferme le récupérateur d'eau de pluie, on filtre gouttière et trop-plein avec une moustiquaire, et on vide les soucoupes."
+chapter_number = "1.5"
+chapter_slug = "observer-son-terrain"
+image = "glossaire-moustique-tigre.webp"
+aliases = ["moustique tigre", "Aedes albopictus", "Aedes"]
+
+[[entries]]
+slug = "bande-fleurie"
+term = "Bande fleurie"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Lisière de fleurs (phacélie, souci, bourrache, fenouil) semée en bout de planche. Le pollen et le nectar nourrissent les adultes de syrphes et de chrysopes avant qu'ils pondent près des pucerons."
+chapter_number = "4.2"
+chapter_slug = "plan-potager-associations-vivaces"
+image = "verger-potager-bande-fleurie.webp"
+aliases = ["bande fleurie", "bandes fleuries"]
+
+[[entries]]
+slug = "exsudat"
+term = "Exsudat racinaire"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Sucres et molécules que les racines libèrent dans le sol. Jusqu'à environ 20 % des sucres fabriqués par la plante peuvent partir ainsi, nourrissant bactéries et champignons de la rhizosphère, dont les mycorhizes."
+chapter_number = "1.4"
+chapter_slug = "comment-pousse-une-plante"
+image = "reseau-mycorhizes.webp"
+aliases = ["exsudat", "exsudats", "exsudats racinaires"]
+
+[[entries]]
+slug = "zoospore"
+term = "Zoospore"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Spore mobile du mildiou, libérée dans l'eau liquide sur la feuille par temps frais (10–15 °C). Elle nage quelques heures puis pénètre les tissus. Sans film d'eau, elle ne peut pas infecter."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+image = "glossaire-mildiou.webp"
+aliases = ["zoospore", "zoospores"]
+
+[[entries]]
+slug = "stress-hydrique"
+term = "Stress hydrique"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Manque d'eau au niveau des racines, même si l'air est humide. Il favorise l'oïdium des courges et fait avorter des fleurs ou des fruits. Un paillis et un arrosage régulier au pied limitent ces à-coups."
+chapter_number = "6.1"
+chapter_slug = "pailler-et-arroser"
+image = "arrosage-pied-tomate.webp"
+aliases = ["stress hydrique"]
+
+[[entries]]
+slug = "germination-epigee"
+term = "Germination épigée"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Mode de levée où les cotylédons sortent de terre, comme chez le haricot. À l'inverse, chez une germination hypogée (pois, fève), les cotylédons restent sous terre. Un haricot gelé en surface ne repart donc pas d'un bourgeon souterrain."
+chapter_number = "5.1"
+chapter_slug = "lire-un-sachet-et-semer"
+image = "germination-graine-haricot.webp"
+aliases = ["germination épigée", "épigée"]
