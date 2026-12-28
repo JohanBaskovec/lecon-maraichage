@@ -4168,26 +4168,6 @@ chapter_slug = "chimie-vie-du-sol"
 aliases = ["toxoplasmose", "Toxoplasma"]
 
 [[entries]]
-slug = "renard"
-term = "Renard"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Canidé sauvage qui peut déposer sur le sol des œufs d'échinocoque, surtout dans l'Est et le Nord-Est de la France. Au potager, on protège les planches basses et on lave soigneusement fraises, salades et baies ramassées près du sol. Le renard menace aussi la basse-cour s'il entre la nuit."
-chapter_number = "1.3"
-chapter_slug = "chimie-vie-du-sol"
-aliases = ["renard", "renards"]
-
-[[entries]]
-slug = "chat"
-term = "Chat"
-category_key = "ecologie"
-category_label = "Écologie, Eau & Santé"
-definition = "Animal domestique qui peut déposer dans la terre des oocystes de toxoplasme. Au potager familial, on évite que les chats utilisent les planches de légumes crus comme litière, et on lave soigneusement salades, radis et fraises."
-chapter_number = "1.3"
-chapter_slug = "chimie-vie-du-sol"
-aliases = ["chat", "chats"]
-
-[[entries]]
 slug = "dissolution"
 term = "Dissolution (se dissoudre)"
 category_key = "sol"
