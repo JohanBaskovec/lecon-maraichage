@@ -1192,7 +1192,19 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(sci_html.contains("/static/img/science-capillarite-osmose.webp?v="));
     assert!(sci_html.contains("/static/img/schema-unites-jardinier.webp?v="));
     assert!(sci_html.contains("id=\"unites-conversions\""));
+    assert!(sci_html.contains("glossary-inline-term"));
+    assert!(sci_html.contains("data-ref-slug=\"ion\""));
+    assert!(sci_html.contains("data-ref-slug=\"mineral\""));
+    assert!(
+        sci_html.contains("data-ref-slug=\"ph-du-sol\"")
+            || sci_html.contains("data-ref-slug=\"sol-acide\"")
+    );
+    assert!(sci_html.contains("data-ref-slug=\"dissolution\""));
+    assert!(sci_html.contains("hydrogène"));
     assert!(!sci_html.contains("onclick="));
+    let title_start = sci_html.find("<title>").expect("title");
+    let title_end = sci_html.find("</title>").expect("title close");
+    assert!(!sci_html[title_start..title_end].contains("glossary-inline-term"));
 
     let pg_res = app
         .clone()
@@ -1430,6 +1442,47 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         "matieres-carbonees",
         "sulfate",
         "chlorure",
+        "calcium",
+        "fer",
+        "mineral",
+        "quartz",
+        "nutriments-mineraux",
+        "phosphate",
+        "sol-acide",
+        "oxydes-fer-aluminium",
+        "attraction-electrostatique",
+        "adsorption",
+        "fongicide",
+        "bore",
+        "zinc",
+        "manganese",
+        "terre-de-bruyere",
+        "sol-calcaire",
+        "nervure",
+        "carbonate-de-calcium",
+        "metalloide",
+        "cadmium",
+        "mercure",
+        "arsenic",
+        "reseau-trophique",
+        "macrofaune",
+        "mesofaune",
+        "champignon-saprophyte",
+        "mille-pattes",
+        "polysaccharide",
+        "mucilage",
+        "protozoaire",
+        "fongivore",
+        "sarrasin",
+        "hyphe",
+        "arbuscule",
+        "eau",
+        "aromatique",
+        "oocyste",
+        "toxoplasmose",
+        "renard",
+        "chat",
+        "dissolution",
     ] {
         assert!(
             glossary_slugs.contains(required_slug),

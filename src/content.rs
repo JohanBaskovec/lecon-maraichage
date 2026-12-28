@@ -2321,7 +2321,8 @@ impl LexiconMatcher {
                     .unwrap_or("");
                 let is_skip_tag = matches!(
                     tag_name,
-                    "a" | "h1"
+                    "a" | "title"
+                        | "h1"
                         | "h2"
                         | "h3"
                         | "h4"
@@ -2445,6 +2446,19 @@ struct TextToken<'a> {
 
 fn is_token_char(c: char) -> bool {
     c.is_alphanumeric() || c == '-' || c == 'µ'
+}
+
+/// Short acronyms stay case-sensitive (`pH`, `CAH`, `AB`). Ordinary short nouns
+/// (`Fer`, `eau`, `ion`) match regardless of capitalisation so chapter prose can link them.
+fn is_case_sensitive_short_pattern(raw: &str) -> bool {
+    let letters: Vec<char> = raw.chars().filter(|c| c.is_alphabetic()).collect();
+    if letters.is_empty() {
+        return raw.chars().count() < 4;
+    }
+    let all_upper = letters.iter().all(|c| c.is_uppercase());
+    let capitalized = letters[0].is_uppercase() && letters.iter().skip(1).all(|c| c.is_lowercase());
+    let mixed_acronym = letters.iter().any(|c| c.is_uppercase()) && !all_upper && !capitalized;
+    all_upper || mixed_acronym
 }
 
 fn html_entity_len(s: &str) -> Option<usize> {
@@ -2764,11 +2778,7 @@ fn add_pattern_to_index(
     }
     let token_lowers: Vec<String> = toks.iter().map(|t| t.lower.clone()).collect();
     let raw_first = toks[0].raw.to_string();
-    let case_sensitive = token_lowers.len() == 1
-        && (char_len < 4
-            || raw_first
-                .chars()
-                .all(|c| !c.is_alphabetic() || c.is_uppercase()));
+    let case_sensitive = token_lowers.len() == 1 && is_case_sensitive_short_pattern(&raw_first);
 
     let key = (token_lowers.join(" "), kind.to_string(), slug.to_string());
     if !seen_keys.insert(key) {
@@ -3673,5 +3683,63 @@ mod tests {
         );
         assert!(caption.contains("data-ref-slug=\"compost\">compost</button>"));
         assert!(caption.contains("alt=\"tas\""));
+    }
+
+    #[test]
+    fn lexicon_matcher_links_short_common_nouns_but_keeps_acronyms_case_sensitive() {
+        let glossary = vec![
+            GlossaryEntry {
+                slug: "fer".into(),
+                term: "Fer (Fe)".into(),
+                category_key: "sol".into(),
+                category_label: "Sol".into(),
+                definition: "Oligo-élément.".into(),
+                chapter_number: "1.3".into(),
+                chapter_slug: "chimie-vie-du-sol".into(),
+                image: String::new(),
+                image_url: String::new(),
+                aliases: vec!["fer".into()],
+                initial_letter: "F".into(),
+                definition_html: String::new(),
+            },
+            GlossaryEntry {
+                slug: "eau".into(),
+                term: "Eau (H₂O)".into(),
+                category_key: "ecologie".into(),
+                category_label: "Eau".into(),
+                definition: "Molécule H₂O.".into(),
+                chapter_number: "1.3".into(),
+                chapter_slug: "chimie-vie-du-sol".into(),
+                image: String::new(),
+                image_url: String::new(),
+                aliases: vec!["eau".into()],
+                initial_letter: "E".into(),
+                definition_html: String::new(),
+            },
+            GlossaryEntry {
+                slug: "ph-du-sol".into(),
+                term: "pH (potentiel Hydrogène)".into(),
+                category_key: "sol".into(),
+                category_label: "Sol".into(),
+                definition: "Mesure l'acidité.".into(),
+                chapter_number: "1.3".into(),
+                chapter_slug: "chimie-vie-du-sol".into(),
+                image: String::new(),
+                image_url: String::new(),
+                aliases: vec!["pH".into()],
+                initial_letter: "P".into(),
+                definition_html: String::new(),
+            },
+        ];
+        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[]);
+        let out = matcher.annotate_html(
+            "<p>Le fer et l'eau, pas le philo, avec un pH neutre.</p>",
+            None,
+        );
+        assert!(out.contains("data-ref-slug=\"fer\">fer</button>"));
+        assert!(out.contains("data-ref-slug=\"eau\">eau</button>"));
+        assert!(out.contains("data-ref-slug=\"ph-du-sol\">pH</button>"));
+        assert!(out.contains("philo"));
+        assert!(!out.contains("data-ref-slug=\"ph-du-sol\">philo"));
     }
 }

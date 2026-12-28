@@ -554,10 +554,11 @@ slug = "charge-electrique"
 term = "Charge électrique (des ions et de l'argile)"
 category_key = "sol"
 category_label = "Sol & Chimie"
-definition = "Propriété positive (+) ou négative (−) portée par les particules microscopiques du sol : par attraction électrostatique (distincte du magnétisme), argile et humus (−) retiennent les cations nutritifs (+) et repoussent les anions mobiles (−) tels que les nitrates NO₃⁻."
+definition = "Un atome est normalement neutre : il a autant de charges positives (protons, dans le noyau) que de charges négatives (électrons, autour du noyau). S'il perd un ou plusieurs électrons, il devient positif (+). S'il en gagne, il devient négatif (−). Cette charge n'est pas un aimant : c'est un déséquilibre électrique. Les charges opposées s'attirent, les charges identiques se repoussent. Dans le sol, argile et humus (−) retiennent ainsi les cations nutritifs (+) et repoussent les nitrates NO₃⁻."
 chapter_number = "1.3"
 chapter_slug = "chimie-vie-du-sol"
 image = "science-ions-charges.webp"
+aliases = ["charge", "charges", "charge électrique", "charges électriques", "charge d'un atome"]
 
 [[entries]]
 slug = "chassis-froid"
@@ -575,9 +576,10 @@ slug = "chelate"
 term = "Chélate (organique)"
 category_key = "sol"
 category_label = "Sol & Chimie"
-definition = "« Pince moléculaire » formée par les acides humiques du compost qui protège le fer et les oligo-éléments contre le blocage par le calcaire, les gardant assimilables par les racines même à pH élevé."
+definition = "« Pince moléculaire » formée par les acides humiques du compost qui protège le fer et les oligo-éléments contre le blocage par le calcaire, les gardant assimilables par les racines même à pH élevé. On dit que l'humus chélate le fer : il l'enveloppe pour qu'il reste soluble."
 chapter_number = "12.3"
 chapter_slug = "rehabiliter-sols-difficiles"
+aliases = ["chélate", "chélates", "chélation", "chélater", "chélaté", "humus chélateur"]
 
 [[entries]]
 slug = "chilling-injury"
@@ -1217,6 +1219,7 @@ definition = "Sucre simple fabriqué dans les feuilles lors de la photosynthèse
 chapter_number = "1.4"
 chapter_slug = "comment-pousse-une-plante"
 image = "science-molecules-plante.webp"
+aliases = ["sucre", "sucres", "sucre simple"]
 
 [[entries]]
 slug = "gourmand"
@@ -1647,6 +1650,7 @@ category_label = "Sol & Chimie"
 definition = "Éléments traces métalliques (plomb, cadmium) et métalloïdes toxiques (comme l'arsenic) persistants pouvant contaminer les sols urbains, industriels ou remblayés. Invisibles à l'œil nu, ils s'évaluent par analyse en laboratoire avant de cultiver des légumes en pleine terre en ville."
 chapter_number = "1.3"
 chapter_slug = "chimie-vie-du-sol"
+aliases = ["métaux lourds", "métal lourd", "ETM"]
 
 [[entries]]
 slug = "mildiou"
@@ -3051,7 +3055,7 @@ definition = "Maladie parasitaire grave due aux œufs microscopiques d'un ténia
 chapter_number = "23.4"
 chapter_slug = "cueillette-sauvage-plantes-utiles"
 image = "glossaire-echinococcose-alveolaire.webp"
-aliases = ["échinococcose", "échinococcose alvéolaire", "Echinococcus multilocularis"]
+aliases = ["échinococcose", "échinococcose alvéolaire", "Echinococcus multilocularis", "échinocoque", "échinocoques"]
 
 [[entries]]
 slug = "furanocoumarines"
@@ -3773,3 +3777,422 @@ definition = "Ion chlorure, très soluble, apporté par certains engrais potassi
 chapter_number = "14.2"
 chapter_slug = "conduite-serre-froide"
 aliases = ["chlorure", "chlorures", "Cl⁻"]
+
+[[entries]]
+slug = "calcium"
+term = "Calcium (Ca)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Minéral indispensable aux parois des cellules végétales et aux ponts du complexe argilo-humique. Dans l'eau du sol il circule surtout sous forme d'ion Ca²⁺. Un manque dans le fruit, souvent lié à un arrosage irrégulier plus qu'à un sol vraiment pauvre, provoque le cul noir de la tomate."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "carence-calcium-cul-noir.webp"
+aliases = ["calcium", "Ca", "Ca²⁺"]
+
+[[entries]]
+slug = "fer"
+term = "Fer (Fe)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Oligo-élément nécessaire à la fabrication de la chlorophylle. En sol calcaire (pH élevé), le fer devient peu soluble : les jeunes feuilles jaunissent alors que les nervures restent vertes (chlorose ferrique). L'humus aide en chélatant le fer, c'est-à-dire en le gardant assimilable."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "carence-fer-chlorose.webp"
+aliases = ["fer", "Fe"]
+
+[[entries]]
+slug = "mineral"
+term = "Minéral"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Substance solide naturelle issue de la roche, avec une composition chimique définie : quartz, calcaire, argile, feldspath. Au potager, on dit aussi « minéraux » pour les éléments nutritifs issus de ces roches (calcium, potassium, fer…). La plante ne mange pas le caillou : elle absorbe ces éléments surtout une fois dissous dans l'eau, sous forme d'ions."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["minéral", "minéraux", "minérale", "minérales"]
+
+[[entries]]
+slug = "quartz"
+term = "Quartz"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Minéral très dur fait de silice cristalline (SiO₂), principal constituant de la plupart des sables. Un grain de quartz se dissout à peine : il ne retient presque ni eau ni nutriments. D'où le besoin d'humus dans un sol sableux."
+chapter_number = "1.2"
+chapter_slug = "le-sol-vivant"
+image = "science-roche-silice.webp"
+aliases = ["quartz"]
+
+[[entries]]
+slug = "nutriments-mineraux"
+term = "Nutriments minéraux"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Éléments que la plante ne fabrique pas elle-même et qu'elle absorbe dans le sol : azote, phosphore, potassium, calcium, magnésium, soufre, et oligo-éléments comme le fer. Ils deviennent assimilables surtout lorsqu'ils sont dissous dans l'eau du sol sous forme d'ions."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["nutriment minéral", "nutriments minéraux", "nutriments"]
+
+[[entries]]
+slug = "phosphate"
+term = "Phosphate"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Forme ionique du phosphore dans l'eau du sol (H₂PO₄⁻ ou HPO₄²⁻). Contrairement aux nitrates, les phosphates sont peu mobiles : ils se fixent sur le calcium, le fer ou l'aluminium. Les racines et les mycorhizes doivent donc aller les chercher tout près."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["phosphate", "phosphates", "H₂PO₄⁻", "HPO₄²⁻"]
+
+[[entries]]
+slug = "sol-acide"
+term = "Sol acide"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Terre dont l'eau contient beaucoup d'ions hydrogène H⁺, donc un pH inférieur à 7. Vers pH 5,5 et en dessous, le calcium se lessive, l'aluminium peut devenir toxique, et le phosphore se bloque. La terre de bruyère est un exemple de sol très acide."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "science-echelle-ph.webp"
+aliases = ["sol acide", "sols acides", "terre acide", "acidité"]
+
+[[entries]]
+slug = "oxydes-fer-aluminium"
+term = "Oxydes de fer et d'aluminium"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Composés minéraux issus de l'altération des roches, souvent colorés (rouille pour le fer). En sol acide, leur surface peut porter des charges positives : ils collent alors l'humus et retiennent fortement les phosphates. On parle d'adsorption, pas d'une simple dissolution."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["oxyde de fer", "oxydes de fer", "oxyde d'aluminium", "oxydes d'aluminium", "oxydes de fer et d'aluminium", "oxydes de fer/aluminium"]
+
+[[entries]]
+slug = "attraction-electrostatique"
+term = "Attraction électrostatique"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Force électrique entre charges : un + attire un −, deux charges identiques se repoussent. Ce n'est pas du magnétisme. Dans le sol, cette attraction retient les cations nutritifs sur l'argile et l'humus négatifs."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "science-ions-charges.webp"
+aliases = ["attraction électrostatique", "électrostatique"]
+
+[[entries]]
+slug = "adsorption"
+term = "Adsorption"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Fixation d'ions ou de molécules à la surface d'un solide, sans qu'ils entrent forcément à l'intérieur. Dans le sol, les phosphates s'adsorbent sur les oxydes de fer et d'aluminium : ils restent collés et se lessivent très peu."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["adsorption", "adsorbé", "adsorbés", "adsorber", "s'adsorbent"]
+
+[[entries]]
+slug = "fongicide"
+term = "Fongicide"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Substance destinée à freiner ou détruire un champignon pathogène (mildiou, oïdium, botrytis…). En bio, on privilégie d'abord la prévention ; certains fongicides minéraux comme le cuivre restent autorisés seulement à doses strictes, car ils s'accumulent dans le sol."
+chapter_number = "7.2"
+chapter_slug = "maladies-et-diagnostics"
+aliases = ["fongicide", "fongicides"]
+
+[[entries]]
+slug = "bore"
+term = "Bore (B)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Oligo-élément nécessaire à la croissance des jeunes tissus, à la floraison et à la nouaison. Une carence déforme les pousses ; un excès brûle les feuilles. En sol très calcaire, le bore devient moins disponible, comme le fer."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["bore"]
+
+[[entries]]
+slug = "zinc"
+term = "Zinc (Zn)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Oligo-élément qui active de nombreuses enzymes de la plante. Les besoins sont minuscules. Un sol vivant, riche en humus et proche de la neutralité, en fournit en général assez sans engrais spécialisé."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["zinc"]
+
+[[entries]]
+slug = "manganese"
+term = "Manganèse (Mn)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Oligo-élément impliqué dans la photosynthèse et plusieurs enzymes. En sol très calcaire il devient peu assimilable, parfois en même temps que le fer. En sol très acide, au contraire, il peut devenir trop soluble."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["manganèse"]
+
+[[entries]]
+slug = "terre-de-bruyere"
+term = "Terre de bruyère"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Terre très acide (souvent pH 4 à 5,5), pauvre en calcaire, qui convient aux plantes acidophiles comme la myrtille. On ne l'utilise pas pour acidifier un sol calcaire de pleine terre : le calcaire fait remonter le pH. Pour les myrtilles, un grand pot de terre de bruyère sans tourbe est plus réaliste."
+chapter_number = "12.3"
+chapter_slug = "rehabiliter-sols-difficiles"
+aliases = ["terre de bruyère"]
+
+[[entries]]
+slug = "sol-calcaire"
+term = "Sol calcaire"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Terre riche en carbonate de calcium, souvent à pH supérieur à 7,5. Elle bloque le fer et parfois le bore ou le manganèse : les jeunes feuilles jaunissent (chlorose). Le calcaire a un fort pouvoir tampon : vinaigre ou terre de bruyère ne l'acidifient pas durablement."
+chapter_number = "12.3"
+chapter_slug = "rehabiliter-sols-difficiles"
+aliases = ["calcaire", "sol calcaire", "sols calcaires", "terre calcaire"]
+
+[[entries]]
+slug = "nervure"
+term = "Nervure (de feuille)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Petit vaisseau visible sur le limbe d'une feuille, qui prolonge le pétiole et transporte sève et eau. En chlorose ferrique, le limbe jaunit tandis que les nervures restent souvent vert foncé : ce contraste aide à reconnaître la carence."
+chapter_number = "1.4"
+chapter_slug = "comment-pousse-une-plante"
+aliases = ["nervure", "nervures"]
+
+[[entries]]
+slug = "carbonate-de-calcium"
+term = "Carbonate de calcium (CaCO₃)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Sel minéral du calcaire et de la craie. Au contact d'un acide (vinaigre), il mousse en libérant du CO₂ : c'est le test maison du calcaire. Dans le sol, il maintient un pH élevé et peut bloquer le fer."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["carbonate de calcium", "carbonates de calcium", "CaCO₃"]
+
+[[entries]]
+slug = "metalloide"
+term = "Métalloïde"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Élément aux propriétés intermédiaires entre métal et non-métal. Au potager, le plus surveillé est l'arsenic : un métalloïde toxique qui peut contaminer certains sols urbains ou remblayés, invisible à l'œil nu."
+chapter_number = "12.3"
+chapter_slug = "rehabiliter-sols-difficiles"
+aliases = ["métalloïde", "métalloïdes"]
+
+[[entries]]
+slug = "cadmium"
+term = "Cadmium (Cd)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Métal lourd toxique qui peut s'accumuler dans certains sols pollués (anciennes activités industrielles, engrais phosphatés contaminés, remblais). Les légumes, surtout feuilles et racines, peuvent l'absorber. Une analyse de sol s'impose avant de cultiver en pleine terre en ville."
+chapter_number = "12.3"
+chapter_slug = "rehabiliter-sols-difficiles"
+aliases = ["cadmium"]
+
+[[entries]]
+slug = "mercure"
+term = "Mercure (Hg)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Métal lourd toxique, persistant dans l'environnement. Il n'a aucun rôle nutritif pour les légumes. Comme le plomb ou le cadmium, sa présence éventuelle dans un sol urbain ou remblayé se vérifie par une analyse de laboratoire, pas à l'œil."
+chapter_number = "12.3"
+chapter_slug = "rehabiliter-sols-difficiles"
+aliases = ["mercure"]
+
+[[entries]]
+slug = "arsenic"
+term = "Arsenic (As)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Métalloïde toxique, parfois présent naturellement dans certaines roches et surtout concentré par d'anciennes pollutions humaines. Invisible et inodore, il peut passer dans les légumes-racines. En zone urbaine ou sur remblai, seule une analyse de sol permet de savoir s'il faut cultiver hors-sol."
+chapter_number = "12.3"
+chapter_slug = "rehabiliter-sols-difficiles"
+aliases = ["arsenic", "métalloïde arsenic"]
+
+[[entries]]
+slug = "reseau-trophique"
+term = "Réseau trophique du sol"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Chaîne alimentaire souterraine : broyeurs (cloportes, mille-pattes), décomposeurs (champignons, bactéries), puis prédateurs (protozoaires, nématodes) qui relâchent des nutriments près des racines. Chaque maillon prépare le travail du suivant, jusqu'à l'humus et aux minéraux assimilables."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "schema-reseau-trophique-sol.webp"
+aliases = ["réseau trophique", "réseau trophique du sol", "chaîne alimentaire souterraine"]
+
+[[entries]]
+slug = "macrofaune"
+term = "Macrofaune du sol"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Animaux du sol visibles à l'œil nu, en général plus grands que 2 mm : vers de terre, cloportes, mille-pattes, insectes. Ils fragmentent la litière, creusent des galeries et mélangent matière organique et terre."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["macrofaune", "macro-faune"]
+
+[[entries]]
+slug = "mesofaune"
+term = "Mésofaune du sol"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Petits animaux du sol, entre environ 0,1 et 2 mm : collemboles, acariens, petits insectes. On les voit mal sans se pencher. Ils découpent la litière en fragments plus fins, accessibles ensuite aux microbes."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["mésofaune", "mésofaune du sol"]
+
+[[entries]]
+slug = "champignon-saprophyte"
+term = "Champignon saprophyte"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Champignon qui se nourrit de matière organique morte (feuilles, bois, paille), sans parasiter une plante vivante. Ses enzymes digèrent cellulose et lignine ; ses filaments aident aussi à coller les grumeaux du sol."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["champignon saprophyte", "champignons saprophytes", "saprophyte", "saprophytes"]
+
+[[entries]]
+slug = "mille-pattes"
+term = "Mille-pattes"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Petit arthropode allongé de la litière, avec de nombreuses pattes. Les diplopodes, souvent appelés mille-pattes, broient feuilles mortes et bois tendre. Ils font partie des décomposeurs utiles du sol, à ne pas confondre avec les scolopendres carnivores."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["mille-pattes", "millepattes", "mille-patte"]
+
+[[entries]]
+slug = "polysaccharide"
+term = "Polysaccharide"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Grande molécule faite de nombreux sucres assemblés (amidon, cellulose, et aussi des colles microbiennes). Dans le sol, bactéries et champignons sécrètent des polysaccharides qui aident à souder les grumeaux."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["polysaccharide", "polysaccharides"]
+
+[[entries]]
+slug = "mucilage"
+term = "Mucilage"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Gel collant riche en sucres, sécrété par des racines, des graines ou des microbes. Dans le sol, ces mucilages collent les particules en grumeaux stables et aident à retenir l'eau autour des racines."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["mucilage", "mucilages"]
+
+[[entries]]
+slug = "protozoaire"
+term = "Protozoaire"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Organisme microscopique unicellulaire du sol, souvent prédateur de bactéries. En les mangeant, il relâche de l'azote minéral près des racines. Les protozoaires font partie des micro-prédateurs du réseau trophique."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["protozoaire", "protozoaires"]
+
+[[entries]]
+slug = "fongivore"
+term = "Fongivore"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Animal ou micro-organisme qui se nourrit de champignons. Dans le sol, certains nématodes et acariens fongivores broutent le mycélium et relâchent des nutriments. « Bactérivore » désigne de même ceux qui mangent des bactéries."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["fongivore", "fongivores", "bactérivore", "bactérivores"]
+
+[[entries]]
+slug = "sarrasin"
+term = "Sarrasin"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Plante de la famille des Polygonacées (comme l'oseille et la rhubarbe), cultivée pour son grain sans gluten ou comme engrais vert d'été. Particularité potagère : le sarrasin ne forme pas de mycorhizes, comme les Brassicacées et les Amaranthacées."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["sarrasin"]
+
+[[entries]]
+slug = "hyphe"
+term = "Hyphe"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Filament microscopique d'un champignon. L'ensemble des hyphes forme le mycélium. Chez les mycorhizes, ces hyphes prolongent les racines et explorent des pores du sol trop fins pour elles."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "reseau-mycorhizes.webp"
+aliases = ["hyphe", "hyphes"]
+
+[[entries]]
+slug = "arbuscule"
+term = "Arbuscule"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Petit arbre microscopique formé par un champignon mycorhizien à l'intérieur d'une cellule de racine. C'est là que s'échangent l'eau et le phosphore apportés par le champignon contre les sucres de la plante."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "reseau-mycorhizes.webp"
+aliases = ["arbuscule", "arbuscules", "champignons mycorhiziens à arbuscules"]
+
+[[entries]]
+slug = "eau"
+term = "Eau (H₂O)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Molécule faite de deux atomes d'hydrogène et d'un atome d'oxygène. Au potager, c'est le liquide qui dissout les minéraux, transporte les ions jusqu'aux racines, et permet la photosynthèse. Un sol vivant la retient dans ses pores et son humus, sans rester noyé."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["eau", "Eau"]
+
+[[entries]]
+slug = "aromatique"
+term = "Aromatique (plante aromatique)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Plante cultivée surtout pour le parfum de ses feuilles ou graines : basilic, persil, ciboulette, thym, romarin, sauge. Les aromatiques fraîches aiment un sol frais ; les méditerranéennes (thym, romarin) veulent au contraire un sol sec et drainé."
+chapter_number = "9.1"
+chapter_slug = "petits-fruits-et-vivaces"
+image = "legume-aromatiques-vivaces.webp"
+aliases = ["aromatique", "aromatiques", "plante aromatique", "plantes aromatiques", "légumes aromatiques"]
+
+[[entries]]
+slug = "oocyste"
+term = "Oocyste"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Forme de résistance microscopique de certains parasites, comme Toxoplasma. Les oocystes peuvent souiller la terre et les légumes poussant au ras du sol. Le vinaigre ne les détruit pas : il faut frotter et rincer abondamment, et cuire pour les inactiver."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["oocyste", "oocystes"]
+
+[[entries]]
+slug = "toxoplasmose"
+term = "Toxoplasmose"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Infection due au parasite Toxoplasma gondii, dont le chat est l'hôte définitif. Les oocystes peuvent contaminer terre, crudités et fruits bas. Vigilance particulière pendant la grossesse : laver soigneusement les légumes crus, et se laver les mains après le jardinage."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["toxoplasmose", "Toxoplasma"]
+
+[[entries]]
+slug = "renard"
+term = "Renard"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Canidé sauvage qui peut déposer sur le sol des œufs d'échinocoque, surtout dans l'Est et le Nord-Est de la France. Au potager, on protège les planches basses et on lave soigneusement fraises, salades et baies ramassées près du sol. Le renard menace aussi la basse-cour s'il entre la nuit."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["renard", "renards"]
+
+[[entries]]
+slug = "chat"
+term = "Chat"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Animal domestique qui peut déposer dans la terre des oocystes de toxoplasme. Au potager familial, on évite que les chats utilisent les planches de légumes crus comme litière, et on lave soigneusement salades, radis et fraises."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["chat", "chats"]
+
+[[entries]]
+slug = "dissolution"
+term = "Dissolution (se dissoudre)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Passage d'un solide dans un liquide, où il se disperse en particules invisibles. Le sel disparaît dans l'eau : il est toujours là, mais dissous. Dans le sol, une partie des minéraux se dissout ainsi et devient des ions que les racines peuvent absorber. Le quartz, lui, se dissout à peine."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["dissolution", "dissoudre", "dissous", "dissoute", "dissolvent", "se dissolvent"]

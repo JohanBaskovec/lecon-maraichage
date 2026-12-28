@@ -2,8 +2,8 @@ use crate::assets::{asset_url, import_map_json};
 use crate::auth::current_user;
 use crate::content::{
     escape_json_for_script, AnimalEntry, ChapterPage, ClimateZone, CropEntry, DiagnosticCase,
-    DiagnosticCategory, FruitEntry, GlossaryEntry, MemoSheet, ModuleView, MonthGuide, QuizQuestion,
-    WildPlantEntry,
+    DiagnosticCategory, FruitEntry, GlossaryEntry, LexiconMatcher, MemoSheet, ModuleView,
+    MonthGuide, QuizQuestion, WildPlantEntry,
 };
 use crate::db::{ChallengeSummary, GardenProfile, User, UserProgress};
 use crate::AppState;
@@ -1002,7 +1002,7 @@ pub async fn challenge(State(state): State<AppState>, jar: CookieJar) -> Respons
 pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Response {
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     let canonical_url = abs_url(&state.config.site_origin, "/bases-sciences");
-    render_template(BasesSciencesTemplate {
+    let tmpl = BasesSciencesTemplate {
         page_title: "Bases de physique-chimie du jardinier — L'Atelier du Sol Vivant",
         meta_description: "Rappel illustré et accessible sans prérequis : une planche dédiée par concept (ions, pH, humus, roche-mère, molécules végétales, capillarité/osmose et conversions concrètes du jardinier).",
         canonical_url,
@@ -1022,7 +1022,27 @@ pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Re
         capillarite_img_url: asset_url("img/science-capillarite-osmose.webp"),
         unites_img_url: asset_url("img/schema-unites-jardinier.webp"),
         glossary_count: state.catalog.glossary.len(),
-    })
+    };
+    match tmpl.render() {
+        Ok(html) => {
+            let matcher = LexiconMatcher::new(
+                &state.catalog.glossary,
+                &state.catalog.crops,
+                &state.catalog.fruits,
+                &state.catalog.animals,
+                &state.catalog.wild_plants,
+            );
+            Html(matcher.annotate_html(&html, None)).into_response()
+        }
+        Err(err) => {
+            tracing::error!("Erreur de rendu template: {err}");
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "Erreur interne lors du rendu de la page.",
+            )
+                .into_response()
+        }
+    }
 }
 
 pub async fn premiers_gestes(State(state): State<AppState>, jar: CookieJar) -> Response {
