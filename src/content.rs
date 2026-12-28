@@ -2330,7 +2330,6 @@ impl LexiconMatcher {
                         | "code"
                         | "pre"
                         | "svg"
-                        | "figure"
                         | "button"
                         | "script"
                         | "noscript"
@@ -2445,7 +2444,7 @@ struct TextToken<'a> {
 }
 
 fn is_token_char(c: char) -> bool {
-    c.is_alphanumeric() || c == '-' || c == '/' || c == 'µ'
+    c.is_alphanumeric() || c == '-' || c == 'µ'
 }
 
 fn html_entity_len(s: &str) -> Option<usize> {
@@ -2534,7 +2533,7 @@ fn is_join_separator(sep: &str) -> bool {
         let Some(c) = s.chars().next() else {
             break;
         };
-        if c.is_whitespace() || c == '\'' || c == '\u{2019}' || c == '\u{00A0}' {
+        if c.is_whitespace() || c == '\'' || c == '\u{2019}' || c == '\u{00A0}' || c == '/' {
             s = &s[c.len_utf8()..];
         } else {
             return false;
@@ -3600,5 +3599,79 @@ mod tests {
             matcher.annotate_html("Les mycorhizes et le pH.", Some(("glossary", "mycorhize")));
         assert!(!self_out.contains("data-ref-slug=\"mycorhize\""));
         assert!(self_out.contains("data-ref-slug=\"ph-du-sol\""));
+    }
+
+    #[test]
+    fn lexicon_matcher_links_slash_separated_terms_and_figure_captions() {
+        let glossary = vec![
+            GlossaryEntry {
+                slug: "plant".into(),
+                term: "Plant (jeune plant)".into(),
+                category_key: "botanique".into(),
+                category_label: "Botanique".into(),
+                definition: "Jeune plant prêt à être repiqué.".into(),
+                chapter_number: "5.3".into(),
+                chapter_slug: "plants-legumes-premieres-recoltes".into(),
+                image: String::new(),
+                image_url: String::new(),
+                aliases: vec!["plants".into()],
+                initial_letter: "P".into(),
+                definition_html: String::new(),
+            },
+            GlossaryEntry {
+                slug: "bulbe".into(),
+                term: "Bulbe".into(),
+                category_key: "botanique".into(),
+                category_label: "Botanique".into(),
+                definition: "Organe de réserve souterrain.".into(),
+                chapter_number: "5.3".into(),
+                chapter_slug: "plants-legumes-premieres-recoltes".into(),
+                image: String::new(),
+                image_url: String::new(),
+                aliases: vec!["bulbes".into()],
+                initial_letter: "B".into(),
+                definition_html: String::new(),
+            },
+            GlossaryEntry {
+                slug: "rapport-cn".into(),
+                term: "Rapport C/N (Carbone / Azote)".into(),
+                category_key: "sol".into(),
+                category_label: "Sol".into(),
+                definition: "Équilibre carbone/azote.".into(),
+                chapter_number: "3.2".into(),
+                chapter_slug: "reussir-son-compost".into(),
+                image: String::new(),
+                image_url: String::new(),
+                aliases: vec!["C/N".into()],
+                initial_letter: "R".into(),
+                definition_html: String::new(),
+            },
+            GlossaryEntry {
+                slug: "compost".into(),
+                term: "Compost".into(),
+                category_key: "sol".into(),
+                category_label: "Sol".into(),
+                definition: "Amendement organique mûr.".into(),
+                chapter_number: "3.2".into(),
+                chapter_slug: "reussir-son-compost".into(),
+                image: String::new(),
+                image_url: String::new(),
+                aliases: vec![],
+                initial_letter: "C".into(),
+                definition_html: String::new(),
+            },
+        ];
+        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[]);
+        let slash = matcher.annotate_html("<p>plants/bulbes et un C/N équilibré.</p>", None);
+        assert!(slash.contains("data-ref-slug=\"plant\">plants</button>"));
+        assert!(slash.contains("data-ref-slug=\"bulbe\">bulbes</button>"));
+        assert!(slash.contains("data-ref-slug=\"rapport-cn\">C/N</button>"));
+
+        let caption = matcher.annotate_html(
+            "<figure class=\"plate-figure\"><img src=\"/x.webp\" alt=\"tas\"><figcaption>Planche 1 — Un compost mûr.</figcaption></figure>",
+            None,
+        );
+        assert!(caption.contains("data-ref-slug=\"compost\">compost</button>"));
+        assert!(caption.contains("alt=\"tas\""));
     }
 }

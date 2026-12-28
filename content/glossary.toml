@@ -2116,7 +2116,7 @@ definition = "Minéraux poreux et imputrescibles ajoutés au terreau des semis o
 chapter_number = "14.3"
 chapter_slug = "potager-bacs-balcon-terrasse"
 image = "glossaire-pouzzolane-perlite.webp"
-aliases = ["pouzzolane", "perlite", "vermiculite"]
+aliases = ["vermiculite"]
 
 [[entries]]
 slug = "pre-germination"
@@ -3555,3 +3555,221 @@ chapter_number = "24.1"
 chapter_slug = "vannerie-osier-paniers-plessis"
 image = "vannerie-osier-panier-plessis.webp"
 aliases = ["vannerie"]
+
+[[entries]]
+slug = "produits-chimiques-de-synthese"
+term = "Produits chimiques de synthèse"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Engrais minéraux solubles, pesticides, herbicides ou fongicides fabriqués industriellement (et non extraits tels quels d'une roche, d'une plante ou d'un compost). L'agriculture biologique les interdit : ils nourrissent mal la vie du sol, contaminent souvent l'eau et déciment pollinisateurs et auxiliaires. Au potager, on leur préfère compost, rotations, paillage et biocontrôle."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+aliases = ["produit chimique de synthèse", "produits chimiques de synthèse", "chimie de synthèse"]
+
+[[entries]]
+slug = "esprit-scientifique"
+term = "Esprit scientifique"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Attitude qui consiste à observer, formuler une hypothèse, tester sur une petite surface et comparer avec un témoin, plutôt que d'appliquer une recette par habitude. Au potager, cela veut dire noter ce qui marche vraiment (levée, maladies, goût, temps de travail) et abandonner un mythe s'il ne résiste pas à l'épreuve du terrain."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+aliases = ["esprit scientifique"]
+
+[[entries]]
+slug = "pedologie"
+term = "Pédologie"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Science du sol : elle étudie comment la roche-mère, le climat, le relief, le temps et les êtres vivants fabriquent les horizons, la texture (sable, limon, argile), la structure et la fertilité. Au jardin, elle aide à lire une terre avant de la travailler ou de l'amender."
+chapter_number = "1.1"
+chapter_slug = "bien-demarrer-sol-vivant"
+aliases = ["pédologie", "pédologique"]
+
+[[entries]]
+slug = "ligneux"
+term = "Ligneux (plante ligneuse)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Plante dont les tiges se lignifient, c'est-à-dire se chargent de lignine et deviennent du bois (arbres, arbustes, lianes comme la vigne ou le kiwi, thym âgé). À l'inverse, une plante herbacée reste tendre et souvent annuelle. Les tissus ligneux portent le cambium, indispensable au bouturage d'hiver et au greffage."
+chapter_number = "15.1"
+chapter_slug = "multiplication-vegetative-bouturage"
+aliases = ["ligneux", "ligneuse", "ligneuses", "bouturage ligneux"]
+
+[[entries]]
+slug = "perlite"
+term = "Perlite"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Roche volcanique expansée à très haute température, blanche, ultra-légère et imputrescible. Mélangée au terreau (souvent 10 à 20 %), elle crée des pores d'air, évite le tassement des godets et des bacs de balcon, et retient un peu d'eau sans asphyxier les racines."
+chapter_number = "14.3"
+chapter_slug = "potager-bacs-balcon-terrasse"
+image = "glossaire-pouzzolane-perlite.webp"
+aliases = ["perlite"]
+
+[[entries]]
+slug = "pouzzolane"
+term = "Pouzzolane"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Roche volcanique poreuse, beaucoup plus lourde que la perlite (~700–1 100 kg/m³). On l'utilise en drainage au fond des pots, en paillage minéral ou dans un substrat, mais son poids la rend peu adaptée aux balcons où la charge est limitée."
+chapter_number = "14.3"
+chapter_slug = "potager-bacs-balcon-terrasse"
+image = "glossaire-pouzzolane-perlite.webp"
+aliases = ["pouzzolane"]
+
+[[entries]]
+slug = "bulbe"
+term = "Bulbe"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Organe de réserve souterrain formé de tuniques charnues (oignon, ail, échalote) ou d'écailles. On plante soit un jeune plant, soit un bulbe ou une bulbille déjà formés : le calibre, le froid hivernal et la durée du jour décident ensuite si la plante grossit ou monte à graines."
+chapter_number = "5.3"
+chapter_slug = "plants-legumes-premieres-recoltes"
+aliases = ["bulbe", "bulbes", "bulbilles", "bulbaison"]
+
+[[entries]]
+slug = "race-rustique"
+term = "Race rustique (animaux)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Race d'élevage sélectionnée pour sa robustesse plutôt que pour un rendement maximal : meilleure résistance aux maladies, longévité, aptitude à valoriser l'herbe et le parcours, souvent une ponte ou une croissance plus modestes. Chez les poules, des races comme Marans, Gâtinaise, Cou-nu, Sussex ou Bresse pondent moins qu'une hybride industrielle, mais vivent plus longtemps et tombent moins malades. À ne pas confondre avec la rusticité d'une plante face au gel."
+chapter_number = "21.2"
+chapter_slug = "basse-cour-oeufs-et-viande"
+image = "animal-poule-pondeuse.webp"
+aliases = ["race rustique", "races rustiques", "poule rustique", "poules rustiques", "poule pondeuse rustique", "rustiques européennes", "brebis rustique", "brebis rustiques", "mouton rustique", "moutons rustiques", "vache rustique", "vaches rustiques", "vache laitière rustique", "cheval rustique", "conduite rustique"]
+
+[[entries]]
+slug = "coryza"
+term = "Coryza (volailles)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Infection respiratoire des poules, souvent favorisée par un poulailler trop humide, mal ventilé et chargé d'ammoniac. On observe écoulement nasal, yeux gonflés, éternuements et baisse de ponte. La prévention passe par une ventilation haute sous le toit, une litière sèche, sans courant d'air direct sur les perchoirs."
+chapter_number = "21.2"
+chapter_slug = "basse-cour-oeufs-et-viande"
+aliases = ["coryza"]
+
+[[entries]]
+slug = "meteorisation"
+term = "Météorisation"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Accident digestif où des gaz s'accumulent brutalement dans l'estomac ou le rumen (ballonnement). Chez le lapin, de l'herbe coupée laissée en tas, surtout de la tonte de tondeuse, fermente en quelques heures et peut tuer. On donne l'herbe fraîche et sèche aussitôt cueillie, jamais en tas, et on introduit tout changement alimentaire progressivement."
+chapter_number = "21.2"
+chapter_slug = "basse-cour-oeufs-et-viande"
+aliases = ["météorisation", "météorisations", "météorisé"]
+
+[[entries]]
+slug = "enterotoxemie"
+term = "Entérotoxémie"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Toxi-infection intestinale foudroyante due à des bactéries (souvent des Clostridium) qui prolifèrent quand le tube digestif fermente trop vite. Chez le lapin, une herbe hachée ou fermentée peut la déclencher ; chez la chèvre ou le mouton, un excès brutal de grains, de pain ou de fruits tombés. L'animal peut mourir en quelques heures : on évite tout changement alimentaire brutal."
+chapter_number = "21.2"
+chapter_slug = "basse-cour-oeufs-et-viande"
+aliases = ["entérotoxémie", "entérotoxémies", "enterotoxemie", "entérotoxémie foudroyante"]
+
+[[entries]]
+slug = "coccidiose"
+term = "Coccidiose"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie parasitaire due à des protozoaires (Eimeria) qui attaquent l'intestin, surtout chez les jeunes lapins et volailles élevés au sol humide et surchargé. Diarrhée, amaigrissement et mortalité peuvent suivre. Un clapier mobile déplacé chaque jour, une litière sèche et une densité raisonnable limitent fortement le risque."
+chapter_number = "21.2"
+chapter_slug = "basse-cour-oeufs-et-viande"
+aliases = ["coccidiose", "coccidies", "Eimeria"]
+
+[[entries]]
+slug = "myxomatose"
+term = "Myxomatose"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie virale grave et très contagieuse du lapin, transmise notamment par les insectes piqueurs et les moustiques. Elle provoque des œdèmes de la tête et des paupières, de la fièvre et souvent la mort. La vaccination annuelle, associée à une protection contre les insectes, est vivement conseillée en élevage familial."
+chapter_number = "21.2"
+chapter_slug = "basse-cour-oeufs-et-viande"
+image = "animal-lapin-fermier.webp"
+aliases = ["myxomatose"]
+
+[[entries]]
+slug = "vhd1"
+term = "VHD1 (maladie hémorragique virale du lapin)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Première forme de la maladie hémorragique virale du lapin (RHDV1), très contagieuse et souvent foudroyante. Le virus circule par contact, insectes, fourrage ou chaussures souillés. Les anciens vaccins VHD1 ne protègent pas contre le VHD2 : il faut un vaccin à jour couvrant les deux souches."
+chapter_number = "21.2"
+chapter_slug = "basse-cour-oeufs-et-viande"
+image = "animal-lapin-fermier.webp"
+aliases = ["VHD1", "VHD 1", "RHDV1"]
+
+[[entries]]
+slug = "vhd2"
+term = "VHD2 (variant de la maladie hémorragique virale)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Variant plus récent de la maladie hémorragique virale du lapin (RHDV2), capable de toucher aussi de jeunes animaux et parfois d'autres lagomorphes. Un lapin vacciné seulement contre le VHD1 reste exposé : la vaccination trivalente myxomatose + VHD1 + VHD2 est la protection recommandée."
+chapter_number = "21.2"
+chapter_slug = "basse-cour-oeufs-et-viande"
+image = "animal-lapin-fermier.webp"
+aliases = ["VHD2", "VHD 2", "RHDV2"]
+
+[[entries]]
+slug = "collembole"
+term = "Collembole"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Minuscule arthropode sauteur du sol et de la litière (souvent 1 à 2 mm), ni insecte vrai ni ravageur du potager. Les collemboles broient les débris végétaux, régulent champignons et bactéries, et signalent une litière vivante. On les observe sous une planche, un paillis ou une pierre plate."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+aliases = ["collembole", "collemboles"]
+
+[[entries]]
+slug = "cloporte"
+term = "Cloporte"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Petit crustacé terrestre gris, ovale, qui se roule parfois en boule. Détritivore de la litière, il fragmente feuilles mortes, bois et compost, surtout en phase de maturation quand le tas a refroidi. Sa présence sous un paillis indique un sol couvert, humide et vivant."
+chapter_number = "1.3"
+chapter_slug = "chimie-vie-du-sol"
+image = "tas-compost-couches.webp"
+aliases = ["cloporte", "cloportes"]
+
+[[entries]]
+slug = "acarien"
+term = "Acarien"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Minuscule arachnide à huit pattes, souvent invisible à l'œil nu. Au potager, certains acariens (tétranyques, « araignées rouges ») piquent les feuilles par temps chaud et sec ; d'autres sont des auxiliaires prédateurs. En élevage, le pou rouge des poules et le Varroa des abeilles sont aussi des acariens : on les surveille et on traite le logement, pas seulement l'animal."
+chapter_number = "7.1"
+chapter_slug = "auxiliaires-et-prevention"
+aliases = ["acarien", "acariens"]
+
+[[entries]]
+slug = "matieres-carbonees"
+term = "Matières carbonées (brunes)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Matières riches en carbone, en général sèches et brunes : feuilles mortes, paille, broyat, carton non imprimé, BRF. Au compost, elles équilibrent les matières vertes azotées ; un rapport C/N trop bas (trop de vert) tasse le tas et le fait sentir l'ammoniac. Comptez souvent 2 volumes de brun pour 1 volume de vert."
+chapter_number = "3.2"
+chapter_slug = "reussir-son-compost"
+image = "tas-compost-couches.webp"
+aliases = ["carbonée", "carbonées", "carboné", "carbonés", "matières carbonées", "matière carbonée", "matières brunes carbonées"]
+
+[[entries]]
+slug = "sulfate"
+term = "Sulfate (SO₄²⁻)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Ion soufré soluble présent dans le sol, les composts, certains engrais (sulfate de potassium, patentkali) et les eaux. Les plantes en ont besoin pour fabriquer protéines et enzymes. Sous serre, l'évaporation sans pluie peut concentrer sulfates et autres sels en surface : un lessivage hivernal les ramène en profondeur."
+chapter_number = "14.2"
+chapter_slug = "conduite-serre-froide"
+aliases = ["sulfate", "sulfates", "SO₄²⁻"]
+
+[[entries]]
+slug = "chlorure"
+term = "Chlorure (Cl⁻)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Ion chlorure, très soluble, apporté par certains engrais potassiques (chlorure de potassium), composts salés ou eaux d'irrigation. À faible dose il participe à la physiologie de la plante ; en excès, surtout sous abri, il contribue à la salinisation et brûle les racines sensibles. On préfère souvent des sources de potasse sans chlore, comme le patentkali."
+chapter_number = "14.2"
+chapter_slug = "conduite-serre-froide"
+aliases = ["chlorure", "chlorures", "Cl⁻"]
