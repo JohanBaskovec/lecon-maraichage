@@ -7,27 +7,29 @@
 
 <div class="chapter-shell" data-chapter-page="{{ chapter.summary.slug }}" data-completed-exercises="{{ completed_exercises_json }}">
   <div class="container">
-    <nav class="breadcrumb" aria-label="Fil d'Ariane">
-      <a href="/">Programme</a>
-      <span aria-hidden="true">/</span>
-      <span>Module {{ chapter.summary.module_number }} — {{ chapter.summary.module_title }}</span>
-    </nav>
-
-    <header class="chapter-hero">
-      <div class="chapter-kicker">
-        <span>Chapitre {{ chapter.summary.number }}</span>
-        <span aria-hidden="true">•</span>
-        <span>{{ chapter.summary.reading_minutes }} min de lecture</span>
-        {% if chapter.summary.has_quiz %}
-        <span aria-hidden="true">•</span>
-        <a href="#controle-connaissances">Contrôle ({{ quiz_total }} questions)</a>
-        {% endif %}
-      </div>
-      <h1>{{ chapter.summary.title }}</h1>
-      <p class="chapter-subtitle">{{ chapter.summary.subtitle }}</p>
-    </header>
-
     <div class="chapter-layout">
+      <div class="chapter-header-col">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="/">Programme</a>
+          <span aria-hidden="true">/</span>
+          <span>Module {{ chapter.summary.module_number }} — {{ chapter.summary.module_title }}</span>
+        </nav>
+
+        <header class="chapter-hero">
+          <div class="chapter-kicker">
+            <span>Chapitre {{ chapter.summary.number }}</span>
+            <span aria-hidden="true">•</span>
+            <span>{{ chapter.summary.reading_minutes }} min de lecture</span>
+            {% if chapter.summary.has_quiz %}
+            <span aria-hidden="true">•</span>
+            <a href="#controle-connaissances">Contrôle ({{ quiz_total }} questions)</a>
+            {% endif %}
+          </div>
+          <h1>{{ chapter.summary.title }}</h1>
+          <p class="chapter-subtitle">{{ chapter.summary.subtitle }}</p>
+        </header>
+      </div>
+
       <aside class="chapter-toc" aria-label="Sommaire du chapitre">
         <div class="toc-sticky">
           <details class="toc-details" id="toc-details" open>

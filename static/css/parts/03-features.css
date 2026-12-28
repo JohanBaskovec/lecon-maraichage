@@ -490,8 +490,8 @@
   color: var(--forest-deep);
   font-weight: 700;
   border-left: 2px solid var(--forest);
-  padding-left: 0.55rem;
-  margin-left: -0.65rem;
+  padding-left: 0.9rem;
+  margin-left: -2px;
 }
 
 /* ---------- Lightbox Zoom ---------- */
@@ -520,7 +520,7 @@ body.lightbox-open {
 }
 
 .lightbox-dialog {
-  max-width: min(1120px, 95vw);
+  max-width: min(1520px, 96vw);
   max-height: 92vh;
   background: var(--paper);
   border-radius: var(--radius-lg);
@@ -644,7 +644,7 @@ body.lightbox-open {
 }
 
 .page-intro {
-  max-width: 720px;
+  max-width: none;
   margin-bottom: 1.8rem;
 }
 

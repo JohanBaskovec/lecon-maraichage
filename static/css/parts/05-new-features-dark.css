@@ -670,7 +670,16 @@ html[data-theme="dark"] .rot-legum {
   display: block;
   width: 100%;
   height: auto;
+  margin: 0 auto;
   border-radius: var(--radius-sm);
+}
+
+@media (min-width: 961px) {
+  .diagram-plate img {
+    width: auto;
+    max-width: 100%;
+    max-height: 760px;
+  }
 }
 
 /* ---------- Printable 16-Char Recovery Code Box ---------- */
@@ -3923,7 +3932,7 @@ html[data-theme="dark"] .bac-crop-art img {
 .vcard-art img {
   width: 100%;
   height: auto;
-  max-height: 265px;
+  max-height: 340px;
   object-fit: contain;
   mix-blend-mode: multiply;
 }
@@ -3990,35 +3999,42 @@ html[data-theme="dark"] .bac-crop-art img {
   color: var(--ink);
 }
 
-@media (max-width: 780px) {
+@media (max-width: 960px), (hover: none) and (pointer: coarse) and (max-height: 540px) {
+  .vcard-deck {
+    padding: 0.75rem 0.45rem;
+  }
+  .vcard-cols-2 .vcard-grid,
   .vcard-cols-3 .vcard-grid {
     grid-template-columns: 1fr;
+    gap: 1rem;
   }
+  .vcard-art,
   .vcard-cols-3 .vcard-art {
-    padding: 0.85rem 0.45rem 0.5rem;
+    padding: 0.5rem 0.25rem 0.35rem;
   }
+  .vcard-art img,
   .vcard-cols-3 .vcard-art img {
-    max-width: 480px;
-    max-height: 380px;
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
   }
 }
 
 @media (max-width: 640px) {
   .diagram-plate {
-    padding: 0.35rem;
+    padding: 0.25rem;
+    margin-left: -0.35rem;
+    margin-right: -0.35rem;
   }
   .vcard-deck {
-    padding: 0.75rem;
+    margin-left: -0.35rem;
+    margin-right: -0.35rem;
+    padding: 0.65rem 0.3rem;
+    border-radius: var(--radius-md);
   }
-  .vcard-cols-2 .vcard-grid {
-    grid-template-columns: 1fr;
-  }
-  .vcard-art {
-    padding: 0.75rem 0.35rem 0.45rem;
-  }
-  .vcard-art img {
-    max-width: 480px;
-    max-height: 380px;
+  .vcard-art,
+  .vcard-cols-3 .vcard-art {
+    padding: 0.4rem 0.15rem 0.3rem;
   }
 }
 

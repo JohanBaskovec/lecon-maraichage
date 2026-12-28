@@ -21,13 +21,25 @@
   }
 
   .chapter-layout {
-    grid-template-columns: 1fr;
-    gap: 1.8rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    grid-template-areas:
+      "header"
+      "toc"
+      "article";
+    gap: 1.25rem;
+  }
+
+  .chapter-hero {
+    padding-bottom: 1.25rem;
+    margin-bottom: 0.25rem;
   }
 
   .toc-sticky {
     position: static;
-    padding: 1rem 1.15rem;
+    max-height: none;
+    overflow: visible;
+    padding: 0.9rem 1rem;
     background: var(--card);
     border: 1px solid var(--rule);
     border-radius: var(--radius-md);
