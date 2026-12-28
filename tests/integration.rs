@@ -102,14 +102,14 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "le-sol-vivant",
             "test-bocal",
-            "data-diagram-id=\"beche-vs-grelinette\"",
+            "data-cards-id=\"beche-vs-grelinette\"",
             "sol-vivant-coupe.webp",
             "widget-bocal.js",
         ),
         (
             "chimie-vie-du-sol",
             "atelier-cah-ph",
-            "data-diagram-id=\"complexe-argilo-humique\"",
+            "data-cards-id=\"complexe-argilo-humique\"",
             "vers-de-terre-familles.webp",
             "widget-cah-ph.js",
         ),
@@ -1537,9 +1537,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (589 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (599 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 589, "expected 589 botanical WebP plates");
+    assert_eq!(all_webps.len(), 599, "expected 599 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

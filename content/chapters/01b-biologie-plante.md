@@ -7,13 +7,43 @@ Comprendre de quoi sont faites une plante et une graine — et comment circulent
 Si l'on analyse chimiquement un légume frais tout juste récolté (une laitue, un haricot ou une courgette), on découvre trois grands compartiments *(voir aussi notre rappel visuel [Bases de physique-chimie du jardinier](/bases-sciences))* :
 
 1. **80 à 95 % d'eau (`H₂O`)** : l'eau ne sert pas seulement à « désaltérer » la plante. Elle maintient la pression interne des cellules (la *turgescence*, qui garde les feuilles bien droites et croquantes), transporte les nutriments et rafraîchit le feuillage en s'évaporant.
-2. **Dans la matière sèche restante, plus de 90 % provient de l'air et de l'eau** : du **carbone (`C`)** capté dans le dioxyde de carbone de l'air (`CO₂`), combiné à de l'**oxygène (`O`)** et de l'**hydrogène (`H`)**. Assemblés en chaînes comme des briques de Lego, ils forment trois grandes familles de molécules :
-   - le **glucose**, un sucre simple qui sert de carburant immédiat à la plante ;
-   - l'**amidon**, une forme de sucre compacté qui sert de **réserve d'énergie** dans les graines (haricots, pois), les tubercules (pommes de terre) et les racines tubérisées (patates douces) ;
-   - la **cellulose**, de longs fils microscopiques très solides (les « fibres » végétales) qui bâtissent la **charpente souple et résistante des parois cellulaires** des tiges et des feuilles (rigidifiée plus tard par la **lignine** dans le bois des arbustes).
+2. **Dans la matière sèche restante, plus de 90 % provient de l'air et de l'eau** : du **carbone (`C`)** capté dans le dioxyde de carbone de l'air (`CO₂`), combiné à de l'**oxygène (`O`)** et de l'**hydrogène (`H`)**. Assemblés en chaînes comme des briques de Lego, ils forment trois grandes familles de molécules : **glucose**, **amidon** et **cellulose**.
 3. **Seulement 5 à 10 % de la matière sèche provient des minéraux du sol** (azote, phosphore, potassium, calcium, magnésium, oligo-éléments). Leur masse est faible, mais ils sont absolument vitaux : ce sont les « outils chimiques » sans lesquels aucune cellule ne peut fonctionner.
 
-{{schema:feuille-molecules}}
+:::cartes id=molecules-vegetales cols=3
+@titre Les 3 grandes molécules bâties à partir de l'air et de l'eau
+@soustitre Du sucre produit au soleil aux réserves des graines et à la charpente des tiges.
+
+---
+image: carte-molecule-glucose.webp
+alt: Illustration aquarelle d'une feuille verte baignée de soleil produisant du glucose par photosynthèse
+badge: Carburant
+ton: ochre
+titre: Glucose
+meta: Sucre simple produit au soleil
+
+- Fabriqué dans les feuilles à partir de `CO₂` et d'eau (`H₂O`), c'est le **carburant immédiat** de toutes les cellules végétales.
+
+---
+image: carte-molecule-amidon.webp
+alt: Illustration aquarelle d'une pomme de terre coupée et d'une gousse de pois contenant des réserves d'amidon
+badge: Stockage
+ton: terracotta
+titre: Amidon
+meta: Réserve d'énergie compactée
+
+- Forme de sucre stockée dans les **graines** (haricots, pois), les **tubercules** (pommes de terre) et les **racines tubérisées** (patates douces).
+
+---
+image: carte-molecule-cellulose.webp
+alt: Illustration aquarelle en coupe d'une tige végétale montrant les faisceaux de fibres de cellulose
+badge: Charpente
+ton: forest
+titre: Cellulose
+meta: Fibres solides des parois cellulaires
+
+- Longs fils microscopiques très résistants qui bâtissent la **charpente souple** des tiges et des feuilles *(rigidifiée par la **lignine** dans le bois des arbustes)*.
+:::
 
 :::terrain L'expérience célèbre du saule en pot (1648)
 Au XVIIᵉ siècle, le savant flamand Jean-Baptiste Van Helmont planta un jeune saule de 2,2 kg dans environ 90 kg de terre sèche (200 livres de l'époque), en ne lui donnant que de l'eau de pluie. Cinq ans plus tard, l'arbre pesait **76 kg**… mais la terre du pot n'avait perdu que **57 grammes** ! Ce sont bien l'eau et le carbone invisible de l'air qui avaient bâti presque tout le bois de l'arbre — et la petite fraction de minéraux puisée dans la terre et l'eau avait servi de **briques et régulateurs indispensables** (protéines, chlorophylle, parois cellulaires et enzymes).
@@ -27,8 +57,33 @@ Chaque organe de la plante remplit une fonction précise et coordonnée. Observo
 
 - **Les racines et les poils absorbants** : les grosses racines ancrent solidement la plante dans la terre, mais ce sont les millions de minuscules **poils absorbants** situés près de leurs extrémités (souvent prolongés par les mycorhizes) qui boivent l'eau et les ions minéraux dissous. Chez les légumineuses (haricots, pois, fèves), de petites boules beiges appelées **nodosités** hébergent des bactéries (*Rhizobium*) capables de capter directement l'azote de l'air !
 - **La tige** : c'est à la fois la charpente et le réseau d'autoroutes de la plante, parcouru par deux types de tubes microscopiques — le **xylème** (qui fait monter l'eau et les minéraux) et le **phloème** (qui assure un transport **bidirectionnel**, des feuilles productrices vers tous les organes demandeurs, aussi bien vers le haut que vers le bas).
-- **Les feuilles et leurs stomates** : ce sont les panneaux solaires de la plante. Certaines espèces portent des **feuilles simples** (un seul plateau vert, ou *limbe*, comme la laitue ou l'épinard), tandis que d'autres comme le haricot, le trèfle ou le fraisier portent des **feuilles trifoliées** (une seule feuille découpée en **trois petites folioles** réunies sur la même queue appelée *pétiole*). Leur couleur verte vient de la **chlorophylle**, un pigment qui capte l'énergie lumineuse. Situées surtout sur la face inférieure des feuilles — **mais souvent aussi sur le dessus** chez de nombreux légumes (feuilles *amphistomatiques*) —, des milliers de minuscules bouches réglables appelées **stomates** s'ouvrent pour laisser entrer le `CO₂` et relâcher l'oxygène (`O₂`) ainsi que la vapeur d'eau.
+- **Les feuilles et leurs stomates** : ce sont les panneaux solaires de la plante. Leur couleur verte vient de la **chlorophylle**, un pigment qui capte l'énergie lumineuse. Situées surtout sur la face inférieure des feuilles — **mais souvent aussi sur le dessus** chez de nombreux légumes (feuilles *amphistomatiques*) —, des milliers de minuscules bouches réglables appelées **stomates** s'ouvrent pour laisser entrer le `CO₂` et relâcher l'oxygène (`O₂`) ainsi que la vapeur d'eau.
 - **Les fleurs, puis les fruits et les graines** : une fois pollinisée puis fécondée (par autopollinisation, par le vent ou par les insectes), l'ovaire de la fleur se transforme en fruit (gousse, tomate, courgette) chargé de protéger les graines qui assureront la génération suivante.
+
+:::cartes id=feuille-morphologie cols=2
+@titre Reconnaître une feuille simple et une feuille trifoliée
+@soustitre Un seul limbe continu ou trois folioles portées sur un même pétiole.
+
+---
+image: carte-feuille-simple.webp
+alt: Illustration botanique aquarelle d'une feuille simple annotée du limbe et du pétiole
+badge: 1 seul limbe
+ton: forest
+titre: Feuille simple
+meta: Laitue, épinard, blette, chou
+
+- Un **seul plateau vert continu** (*limbe*) porté par sa queue (*pétiole*).
+
+---
+image: carte-feuille-trifoliee.webp
+alt: Illustration botanique aquarelle d'une feuille trifoliée annotée d'une foliole et du pétiole commun
+badge: 3 folioles
+ton: ochre
+titre: Feuille trifoliée
+meta: Haricot, trèfle, fraisier
+
+- Une **seule feuille découpée en trois petites folioles** réunies sur un même *pétiole*.
+:::
 
 :::terrain Pollinisation : pourquoi vos premières fleurs de courgette tombent sans faire de fruit
 Tous les légumes ne se fécondent pas de la même manière :

@@ -126,15 +126,35 @@ Dès que votre bocal révèle une texture marquée, adaptez vos gestes dès la p
 
 La texture du bocal ne dit pas tout : une terre franche sur 12 cm posée au-dessus d'une dalle de remblai ou d'une couche d'argile imperméable ne se cultive pas comme 40 cm de terre profonde.
 
-1. **Sonder la profondeur utile** : après une pluie (sur terre fraîche, pas sèche), enfoncez verticalement une fourche-bêche ou une tige métallique en 3 ou 4 points de votre future parcelle :
-   - **Moins de 15 à 20 cm** avant de buter sur la roche, des gravats ou un remblai très compact : privilégiez d'abord les légumes à enracinement superficiel (laitues, radis, épinards, aromatiques) ou installez des **planches légèrement surélevées / bacs** ([chapitres 12.3](/cours/rehabiliter-sols-difficiles) et [14.3](/cours/potager-bacs-balcon-terrasse)).
-   - **25 à 30 cm et plus** : profondeur largement suffisante pour la quasi-totalité des légumes potagers, y compris les carottes, poireaux et tomates.
-2. **Tester le drainage (test simple du trou d'eau)** : creusez un petit trou d'environ **20 à 25 cm de profondeur** et 15 à 20 cm de large. Remplissez-le d'eau une **première fois** et laissez-le se vider pour humecter les parois *(étape importante : une terre très sèche absorbe vite par capillarité et peut masquer un mauvais drainage en profondeur !)*, puis remplissez-le une **seconde fois** et observez :
-   - **Vidé en moins de 1 à 2 heures** : bon drainage *(moins de 15–30 minutes révèle un sol très filtrant/sableux où le paillage et les arrosages fractionnés seront essentiels)*.
-   - **Vidé en 2 à 6 heures** : drainage modéré, typique d'une bonne terre limono-argileuse fraîche.
-   - **Eau encore stagnante après 12 à 24 heures** : sol **hydromorphe** ou semelle compactée en profondeur → risque élevé d'**asphyxie racinaire**. Évitez les points bas, formez des planches légèrement bombées (15 à 20 cm) et ne travaillez jamais cette terre humide *(nous verrons aussi le test calibré d'infiltration au cylindre au [chapitre 19.2](/cours/microbiologie-sol-test-vess))*.
+:::cartes id=drainage-profondeur-sol cols=2
+@titre Profondeur utile & test de drainage sur terre fraîche
+@soustitre Deux vérifications de terrain en 15 minutes avant d'implanter vos planches.
 
-{{schema:drainage-profondeur-sol}}
+---
+image: carte-profondeur-sol.webp
+alt: Coupe de sol graduée de 0 à 30 cm comparant un sol mince sur roche (< 15-20 cm) et un sol profond (25-30 cm et plus) sondé à la fourche-bêche
+badge: 5 min · sol frais
+ton: ochre
+titre: 1. Sonder la profondeur utile
+meta: Fourche-bêche ou tige en 3–4 points après une pluie
+
+- **Moins de 15–20 cm** avant de buter sur la roche, des gravats ou un remblai compact : privilégiez d'abord les racines courtes (laitues, radis, épinards, aromatiques) ou montez des **planches surélevées / bacs** ([Ch. 12.3](/cours/rehabiliter-sols-difficiles) et [Ch. 14.3](/cours/potager-bacs-balcon-terrasse)).
+- **25–30 cm et plus** : profondeur idéale pour tous les légumes, y compris carottes, poireaux et tomates.
+- *Ne jamais forcer sur terre sèche durcie : le sondage ne vaut que sur sol frais !*
+
+---
+image: carte-drainage-trous.webp
+alt: Coupe de trois trous d'eau de 20-25 cm comparant bon drainage (< 1-2 h), drainage modéré (2-12 h) et eau stagnante (> 12-24 h)
+badge: 2ᵉ remplissage !
+ton: slate
+titre: 2. Test du trou d'eau (drainage)
+meta: Trou de prof. 20–25 cm × Ø 15–20 cm, pré-humecté
+
+- **Étape clé** : remplissez une **1ʳᵉ fois** et laissez vider *(une terre sèche absorbe vite par capillarité et masque un mauvais drainage)*, puis remplissez une **2ᵉ fois** et chronométrez :
+- **< 1 à 2 h** : bon drainage *(si < 15–30 min : très filtrant → paillage épais & arrosages fractionnés)*.
+- **2 à 6 h** *(lent jusqu'à 12 h)* : drainage modéré, typique limono-argileux frais.
+- **> 12 à 24 h** : sol **hydromorphe** ou tassé (risque d'**asphyxie racinaire**) → évitez les points bas, montez des planches bombées (+15–20 cm), jamais d'outil sur terre mouillée *(test calibré [Ch. 19.2](/cours/microbiologie-sol-test-vess))*.
+:::
 
 ## Pourquoi ne retourne-t-on pas la terre en maraîchage bio ?
 
@@ -145,14 +165,34 @@ Dans un sol non retourné :
 - **Plus bas** (au-delà de 10 cm, alors que la lumière ne dépasse déjà pas 1 à 2 mm de profondeur) vivent d'autres communautés microbiennes adaptées à moins de matière organique fraîche et à une disponibilité en oxygène progressivement plus faible (voire à des zones anoxiques dans les horizons profonds ou tassés).
 - **Entre les deux**, les vers de terre anéciques creusent des galeries verticales qui servent à la fois de tuyaux d'arrosage naturel et d'autoroutes pour les racines de vos carottes ou tomates.
 
-Si vous retournez la motte avec une bêche :
-1. Vous **enfouissez la vie de surface** loin de sa litière et de la rhizosphère, dans un horizon plus froid et moins oxygéné (avec un risque de fermentation anaérobie surtout en sol lourd ou humide si de la matière organique fraîche est enfouie).
-2. Vous **ramenez à la lumière** des milliers de graines de mauvaises herbes qui dormaient tranquillement en profondeur — elles germent toutes d'un coup !
-3. Vous **brisez les galeries** des vers de terre et le réseau de mycélium qui alimentait vos plants.
+:::cartes id=beche-vs-grelinette cols=2
+@titre Retournement à la bêche vs aération douce à la grelinette
+@soustitre Pourquoi l'aération verticale préserve les étages biologiques du sol vivant.
 
-{{svg:beche-vs-grelinette}}
+---
+image: carte-travail-beche.webp
+alt: Coupe aquarelle annotée d'un sol retourné à la bêche montrant couches inversées, graines d'adventices réveillées, vie de surface asphyxiée et semelle compactée
+badge: À éviter
+ton: terracotta
+titre: Retournement à la bêche
+meta: Inverse les horizons et perturbe la biologie
 
-À la place du retournement, le maraîcher manuel pratique l'**aération verticale** : on enfonce les dents d'une **grelinette** (fourche à deux manches), on bascule légèrement d'avant en arrière pour fissurer et soulever la terre de quelques centimètres, puis on retire l'outil. Les étages restent dans le bon ordre, mais l'air et l'eau circulent à nouveau librement.
+- **Enfouit la vie de surface** loin de sa litière et de la rhizosphère, dans un horizon plus froid et moins oxygéné (risque de fermentation anaérobie si matière organique fraîche enfouie en sol lourd/humide).
+- **Ramène à la lumière** des milliers de graines de mauvaises herbes qui dormaient en profondeur — elles germent toutes d'un coup !
+- **Brise les galeries** de vers de terre et le réseau de mycélium, avec risque de **semelle compactée** en sol argileux humide.
+
+---
+image: carte-travail-grelinette.webp
+alt: Coupe aquarelle annotée d'un sol aéré à la grelinette sous paillis protecteur montrant air et eau pénétrant, vie aérobie 0-10 cm préservée, sol fissuré sans retourner et galeries de vers intactes
+badge: Sol vivant
+ton: forest
+titre: Aération douce à la grelinette
+meta: Soulève et fissure sans jamais retourner
+
+- **Étages respectés** : on enfonce les dents verticalement au poids du corps, on bascule doucement d'avant en arrière pour fissurer la terre de quelques centimètres, puis on retire l'outil.
+- **Air et eau circulent** à nouveau librement dans les fissures sous le paillis protecteur.
+- **Vie aérobie (0–10 cm), galeries de vers et mycélium** restent dans le bon ordre !
+:::
 
 :::attention Jamais sur une terre gorgée d'eau !
 Un réflexe essentiel du débutant : **ne travaillez jamais un sol détrempé**, même à la grelinette. Prenez une poignée de terre et serrez-la dans votre paume :

@@ -3923,7 +3923,7 @@ html[data-theme="dark"] .bac-crop-art img {
 .vcard-art img {
   width: 100%;
   height: auto;
-  max-height: 225px;
+  max-height: 265px;
   object-fit: contain;
   mix-blend-mode: multiply;
 }
@@ -3995,27 +3995,30 @@ html[data-theme="dark"] .bac-crop-art img {
     grid-template-columns: 1fr;
   }
   .vcard-cols-3 .vcard-art {
-    padding: 0.85rem 0.5rem 0.5rem;
+    padding: 0.85rem 0.45rem 0.5rem;
   }
   .vcard-cols-3 .vcard-art img {
-    max-width: 440px;
-    max-height: 300px;
+    max-width: 480px;
+    max-height: 380px;
   }
 }
 
 @media (max-width: 640px) {
+  .diagram-plate {
+    padding: 0.35rem;
+  }
   .vcard-deck {
-    padding: 0.9rem;
+    padding: 0.75rem;
   }
   .vcard-cols-2 .vcard-grid {
     grid-template-columns: 1fr;
   }
   .vcard-art {
-    padding: 0.85rem 0.45rem 0.5rem;
+    padding: 0.75rem 0.35rem 0.45rem;
   }
   .vcard-art img {
-    max-width: 440px;
-    max-height: 290px;
+    max-width: 480px;
+    max-height: 380px;
   }
 }
 

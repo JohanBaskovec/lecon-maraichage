@@ -19,38 +19,24 @@ pub fn all_diagrams() -> &'static [DiagramPlate] {
 
 const DIAGRAMS: &[DiagramPlate] = &[
     DiagramPlate {
-        id: "beche-vs-grelinette",
-        file: "schema-beche-vs-grelinette.webp",
-        title: "Comparaison entre le bêchage qui retourne le sol et la grelinette qui l'aère",
-        caption: "Schéma 1.3 — Pourquoi l'aération à la grelinette respecte les étages biologiques du sol vivant, contrairement au retournement classique.",
-        alt: "Planche didactique aquarelle comparant le retournement à la bêche (couches inversées, graines d'adventices réveillées, vie de surface perturbée avec risque d'asphyxie en sol lourd/humide, risque de semelle en sol argileux humide) et l'aération douce à la grelinette sous paillis protecteur (vie aérobie 0–10 cm préservée, air et eau pénétrant dans le sol fissuré, réseau de galeries largement préservé).",
-    },
-    DiagramPlate {
-        id: "complexe-argilo-humique",
-        file: "schema-complexe-argilo-humique.webp",
-        title: "Le garde-manger du sol : l'attraction électrostatique du complexe argilo-humique",
-        caption: "Schéma 1.4 — En 3 étapes simples : attraction électrostatique (−/+ s'attirent, −/− se repoussent), éponge argile + humus retenue par le pont calcium (Ca²⁺), et lessivage des nitrates (−) sur sol nu.",
-        alt: "Planche didactique aquarelle en 3 zones : 1. Règle électrostatique montrant que charges négatives (−) et positives (+) s'attirent tandis que deux charges négatives (−) se repoussent ; 2. L'éponge fertile où l'argile (−) et l'humus (−) reliés par des ponts calcium (Ca²⁺) retiennent les nutriments positifs (K⁺, Mg²⁺, NH₄⁺) à portée des racines d'un jeune plant ; 3. Lessivage sur sol nu où les nitrates négatifs (NO₃⁻) sont repoussés et emportés par la pluie, d'où l'intérêt de couvrir le sol de racines.",
-    },
-    DiagramPlate {
         id: "photosynthese-seve",
         file: "schema-photosynthese-seve.webp",
         title: "Comment pousse une plante : photosynthèse, sève brute et sève élaborée",
-        caption: "Schéma 1.8 — La plante construit l'essentiel de son corps avec le carbone du CO₂ de l'air et l'eau du sol, en utilisant les minéraux comme outils chimiques indispensables.",
+        caption: "Schéma 1.4 — La plante construit l'essentiel de son corps avec le carbone du CO₂ de l'air et l'eau du sol, en utilisant les minéraux comme outils chimiques indispensables.",
         alt: "Planche didactique aquarelle d'un pied de tomate montrant l'énergie solaire, l'entrée du CO₂ par les stomates, la photosynthèse fabriquant des sucres et libérant O₂ et vapeur d'eau, la montée de la sève brute par le xylème et la circulation de la sève élaborée par le phloème (dans les deux sens, des feuilles sources vers bourgeons, fruits et racines).",
     },
     DiagramPlate {
         id: "graine-coupe",
         file: "schema-graine-coupe.webp",
         title: "Anatomie interne d'une graine de haricot",
-        caption: "Schéma 1.9 — Une graine n'est pas inerte : c'est un embryon en vie ralentie accompagné de son propre stock de nourriture. C'est pourquoi une petite graine (laitue) ne peut jamais être enfouie profondément.",
+        caption: "Schéma 1.5 — Une graine n'est pas inerte : c'est un embryon en vie ralentie accompagné de son propre stock de nourriture. C'est pourquoi une petite graine (laitue) ne peut jamais être enfouie profondément.",
         alt: "Coupe aquarelle annotée d'une graine de haricot : tégument protecteur, micropyle d'entrée d'eau, et embryon composé des cotylédons (remplis de réserves nutritives) et de l'axe embryonnaire comprenant la gemmule (future tige feuillée et premières feuilles), la tigelle (future base de la tige) et la radicule (future racine).",
     },
     DiagramPlate {
         id: "haie-brise-vent",
         file: "schema-haie-brise-vent.webp",
         title: "Aérodynamique au jardin : mur plein contre haie brise-vent perméable",
-        caption: "Schéma 1.13 — Pourquoi une haie arbustive mélangée protège beaucoup mieux et plus loin qu'un mur plein, tout en hébergeant oiseaux et insectes auxiliaires.",
+        caption: "Schéma 1.9 — Pourquoi une haie arbustive mélangée protège beaucoup mieux et plus loin qu'un mur plein, tout en hébergeant oiseaux et insectes auxiliaires.",
         alt: "Planche comparative aquarelle montrant un mur imperméable créant de violents tourbillons destructeurs derrière lui face à une haie vive perméable filtrant 50 % du vent et abritant les cultures sur dix fois sa hauteur tout en accueillant les auxiliaires.",
     },
     DiagramPlate {
@@ -341,13 +327,6 @@ const DIAGRAMS: &[DiagramPlate] = &[
         alt: "Planche infographique aquarelle en 3 volets : repères de surface (2 000 m², 35–55 paniers/sem., 35–55 k€ CA, 40–45 h/sem.), classement des marges horaires par culture (mesclun/radis/herbes très élevée jusqu'à pommes de terre/courges faible), et comparaison des circuits courts (AMAP, marché plein vent, vente à la ferme).",
     },
     DiagramPlate {
-        id: "feuille-molecules",
-        file: "schema-feuille-molecules.webp",
-        title: "Feuille simple vs feuille trifoliée et les trois molécules végétales (glucose, amidon, cellulose)",
-        caption: "Schéma 1.6 — Reconnaître une feuille trifoliée (haricot, trèfle, fraisier) et comprendre comment la plante transforme le glucose en amidon (réserve) et en cellulose (charpente).",
-        alt: "Planche botanique aquarelle comparant une feuille simple et une feuille trifoliée (trois folioles), puis détaillant les trois usages du glucose produit par photosynthèse : sève sucrée, réserves d'amidon dans graines et tubercules, et fibres résistantes de cellulose dans les parois cellulaires.",
-    },
-    DiagramPlate {
         id: "legumes-perpetuels",
         file: "schema-legumes-perpetuels.webp",
         title: "Cycle et conduite des légumes perpétuels et insolites (asperge, artichaut, patate douce, chou Daubenton)",
@@ -498,7 +477,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "poche-gel-pente-physique",
         file: "schema-poche-gel-pente-physique.webp",
         title: "Physique du gel en pente : l'air froid coule comme de l'eau (gelée radiative)",
-        caption: "Schéma 1.12 — Par nuit claire sans vent, l'air refroidi plus dense glisse le long de la pente : la mi-pente Sud/Sud-Est reste hors gel (ceinture thermique), tandis qu'un mur ou une haie pleine en aval crée une poche de gel juste en amont, comme le fond de cuvette.",
+        caption: "Schéma 1.8 — Par nuit claire sans vent, l'air refroidi plus dense glisse le long de la pente : la mi-pente Sud/Sud-Est reste hors gel (ceinture thermique), tandis qu'un mur ou une haie pleine en aval crée une poche de gel juste en amont, comme le fond de cuvette.",
         alt: "Coupe paysagère d'un coteau annotée montrant l'écoulement gravitaire de l'air froid dense par nuit claire sans vent : 1. Sommet/crête exposé au vent froid et sec ; 2. Mi-pente Sud/Sud-Est idéale en ceinture thermique (+1 à +2 °C) où les planches potagères restent hors gel ; 3. Piège d'un mur plein ou d'une haie étanche en aval qui bloque l'air froid et crée une poche de givre contre sa face amont ; 4. Fond de cuvette près du ruisseau (−2 à −4 °C, givre blanc) à éviter. Rappel en pied de planche : un mur plein exposé sud AU-DESSUS du potager (nord) restitue +2 à +4 °C la nuit, jamais en barrage en aval.",
     },
     DiagramPlate {
@@ -530,13 +509,6 @@ const DIAGRAMS: &[DiagramPlate] = &[
         alt: "Planche comparative en 3 colonnes illustrant les architectures de conduite de la tomate : 1. Indéterminé 1 tige sur ficelle (espacement 45–50 cm, précocité +10 j, pincement des gourmands à 3–5 cm le matin, effeuillage bas 30 cm, étêtage 15–20 août à 2 feuilles au-dessus du dernier bouquet) ; 2. Indéterminé 2 tiges en Y sur deux ficelles en V (gourmand sous 1ᵉʳ bouquet conservé, espacement 65–70 cm ou 80–90 cm greffé, +30 à +40 % rendement/pied, −30 % plants, obligatoire sur plants greffés avec point de greffe 3–5 cm hors sol) ; 3. Port déterminé buissonnant en cage (ne jamais tailler, récolte groupée 4–6 sem. ; tomates cerises indéterminées tolérant 3–4 tiges en cage). Rappel en pied : ne jamais dénuder les grappes.",
     },
     DiagramPlate {
-        id: "drainage-profondeur-sol",
-        file: "schema-drainage-profondeur-sol.webp",
-        title: "Profondeur utile et test de drainage en coupe",
-        caption: "Schéma 1.2 — Repères visuels en coupe sur terre fraîche : épaisseur exploitable avec règle 0–30 cm (< 15–20 cm vs 25–30 cm et +) et vitesse d'infiltration au 2ᵉ remplissage du trou d'eau.",
-        alt: "Planche didactique en coupe en deux volets : à gauche, sondage de la profondeur utile sur sol frais avec règle graduée 0, 15 et 30 cm comparant un sol mince (< 15–20 cm sur roche, dalle ou remblai compact) et un sol profond (25–30 cm et +, où la fourche s'enfonce sans buter) ; à droite, test du trou d'eau (20–25 cm, au 2ᵉ remplissage après pré-humectation) comparant trois profils d'évacuation (vidé en < 1 à 2 h = bon drainage, très filtrant si < 30 min ; vidé en 2 à 12 h = drainage modéré à lent au-delà de 6 h, typique limono-argileux ; eau stagnante > 12 à 24 h = sol hydromorphe à risque d'asphyxie racinaire).",
-    },
-    DiagramPlate {
         id: "affutage-secateur-bypass",
         file: "schema-affutage-secateur-bypass.webp",
         title: "Affûter un sécateur à lame franche (by-pass) et hivernage hors gel",
@@ -554,14 +526,14 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "fleur-male-femelle-pollinisation",
         file: "schema-fleur-male-femelle-pollinisation.webp",
         title: "Pollinisation : distinguer fleur mâle et fleur femelle chez la courgette et les courges",
-        caption: "Schéma 1.7 — Chez les cucurbitacées monoïques, les fleurs mâles (tige fine) s'ouvrent 1 à 2 semaines avant les fleurs femelles (ovaire renflé en mini-courgette) ; les abeilles et bourdons transfèrent le pollen le matin.",
+        caption: "Schéma 1.3 — Chez les cucurbitacées monoïques, les fleurs mâles (tige fine) s'ouvrent 1 à 2 semaines avant les fleurs femelles (ovaire renflé en mini-courgette) ; les abeilles et bourdons transfèrent le pollen le matin.",
         alt: "Planche botanique comparative de deux fleurs de courgette (Cucurbita pepo) : à gauche, fleur mâle portée par une tige longue, fine et droite sans renflement, aux étamines soudées en une colonne centrale couverte de pollen jaune, qui fane et tombe naturellement dès l'après-midi ; à droite, fleur femelle portée sur un ovaire renflé formant déjà une mini-courgette verte avant pollinisation, au stigmate charnu plurilobé visité par un bourdon pollinisateur, reliées par la flèche de transfert du pollen le matin (6 h–11 h).",
     },
     DiagramPlate {
         id: "carte-observation-terrain",
         file: "schema-carte-observation-terrain.webp",
         title: "Carte synthétique d'observation d'un terrain avant de tracer ses planches",
-        caption: "Schéma 1.14 — Rassembler sur un seul croquis l'orientation Nord/Sud, le mur chaud décalé de 40–50 cm, les zones d'ensoleillement, la marge de 3–5 m face aux grands arbres, le point d'eau, le composteur à mi-ombre et les zones à exclure.",
+        caption: "Schéma 1.10 — Rassembler sur un seul croquis l'orientation Nord/Sud, le mur chaud décalé de 40–50 cm, les zones d'ensoleillement, la marge de 3–5 m face aux grands arbres, le point d'eau, le composteur à mi-ombre et les zones à exclure.",
         alt: "Planche vue de dessus d'un jardin familial annoté d'une rose des vents (Nord en haut, Sud en bas) : maison et mur plein Sud (+2 à +4 °C mais planches décalées de 40–50 cm contre l'ombre pluviométrique et la surchauffe) avec cuve d'eau de pluie surélevée collée aux planches ; 3 planches permanentes au soleil (6–8 h/j tomates, 5–6 h/j racines, 3–5 h/j mi-ombre salades ; perpendiculaires à la pente si terrain pentu) ; passage brouette ≥ 50–60 cm proche de la porte (chemin quotidien) ; grand arbre/noyer au Nord-Ouest maintenu à 3–5 m (concurrence racinaire et juglone) ; haie vive brise-vent perméable ~50 % (protège sur 10–12× sa hauteur) ; composteur 2 bacs à mi-ombre sur terre nue ; zone exclue sur fosse septique/épandage ou flaques > 24 h.",
     },
     DiagramPlate {
@@ -582,21 +554,21 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "reseau-trophique-sol",
         file: "schema-reseau-trophique-sol.webp",
         title: "La chaîne alimentaire du sol vivant : de la feuille morte à l'humus et aux racines",
-        caption: "Schéma 1.5 — Quatre équipes complémentaires transforment votre paillis en humus fertile et libèrent les minéraux (minéralisation) exactement au rythme des racines.",
+        caption: "Schéma 1.2 — Quatre équipes complémentaires transforment votre paillis en humus fertile et libèrent les minéraux (minéralisation) exactement au rythme des racines.",
         alt: "Coupe botanique horizontale de la chaîne alimentaire du sol vivant en 4 étapes : 1. Broyeurs de surface (cloportes, collemboles et mille-pattes découpant les feuilles mortes et la paille en confettis) ; 2. Chimistes microscopiques (champignons saprophytes digérant lignine/cellulose et sécrétant des colles d'humus + bactéries assurant la minéralisation de l'azote) ; 3. Laboureurs et micro-prédateurs (vers de terre brassant argile et humus, protozoaires et nématodes relâchant l'azote minéral) ; 4. Racines et mycorhizes absorbant eau et ions (NH₄⁺, K⁺, H₂PO₄⁻) tout en renvoyant des exsudats sucrés au sol.",
     },
     DiagramPlate {
         id: "zones-climatiques-france",
         file: "schema-zones-climatiques-france.webp",
         title: "Les 4 grands climats de France (dernières gelées) et concurrence racinaire des arbres",
-        caption: "Schéma 1.10 — Situer sa fenêtre habituelle de dernières gelées selon sa région et garder 3 à 5 m de distance face aux racines superficielles d'un grand arbre.",
+        caption: "Schéma 1.6 — Situer sa fenêtre habituelle de dernières gelées selon sa région et garder 3 à 5 m de distance face aux racines superficielles d'un grand arbre.",
         alt: "Planche en deux volets : à gauche, carte aquarelle de France métropolitaine et Corse présentant les 4 grandes zones climatiques et leurs dates habituelles de dernières gelées (Océanique mi-avril à début mai ; Tempéré de plaine mi-mai aux Saints de Glace ; Continental et Montagne fin mai à début juin ; Méditerranéen fin mars à mi-avril) ; à droite, coupe d'un grand arbre feuillu montrant ses racines absorbantes dans les 30 premiers cm s'étendant sur 1,5 à 2 fois la largeur de la couronne, avec une marge de sécurité de 3 à 5 m avant les planches potagères.",
     },
     DiagramPlate {
         id: "meteo-jardinier-gel-pluie",
         file: "schema-meteo-jardinier-gel-pluie.webp",
         title: "Lire la météo avec des yeux de maraîcher : gel radiatif, température du sol et pluviomètre",
-        caption: "Schéma 1.11 — Trois mesures physiques décisives : +2 °C sous abri peut geler au sol par nuit claire calme, la terre à 10 cm garde 2–3 semaines de retard sur l'air, et 10 mm au pluviomètre valent 1 arrosoir/m².",
+        caption: "Schéma 1.7 — Trois mesures physiques décisives : +2 °C sous abri peut geler au sol par nuit claire calme, la terre à 10 cm garde 2–3 semaines de retard sur l'air, et 10 mm au pluviomètre valent 1 arrosoir/m².",
         alt: "Planche en 3 volets sur la météo pratique du potager : 1. Gelée radiative par nuit claire étoilée sans vent (+2 °C mesurés sous abri météo à 1,5 m mais −1 à −2 °C au ras du sol avec gel blanc sur les jeunes plants) ; 2. Température du sol à 10 cm avec thermomètre de terre et repères phénologiques (floraison du forsythia ≈ sol à 8–10 °C ; fin du lilas / robinier ≈ 12–15 °C) ; 3. Pluviomètre gradué comparé à un arrosoir de 10 L (10 mm = 1 arrosoir de 10 L/m²).",
     },
     DiagramPlate {

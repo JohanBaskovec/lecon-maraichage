@@ -29,7 +29,43 @@ Les plantes puisent ainsi trois grandes familles de minéraux :
 - **Éléments secondaires** : le **calcium** (`Ca²⁺`), le **magnésium** (`Mg²⁺`, au cœur de la molécule de chlorophylle) et le **soufre** (`S`).
 - **Oligo-éléments** : **fer** (`Fe`), **bore** (`B`), **zinc** (`Zn`), **manganèse** (`Mn`)… nécessaires en quantités minuscules mais indispensables au bon fonctionnement des enzymes végétales.
 
-{{svg:complexe-argilo-humique}}
+:::cartes id=complexe-argilo-humique cols=3
+@titre Le garde-manger du sol : l'attraction électrostatique (CAH)
+@soustitre Pourquoi l'argile et l'humus retiennent les cations (+) mais laissent filer les nitrates (−) sur sol nu.
+
+---
+image: carte-cah-electrostatique.webp
+alt: Schéma électrostatique montrant que les charges opposées (− et +) s'attirent tandis que deux charges identiques (− et −) se repoussent
+badge: Étape 1
+ton: slate
+titre: 1. Règle électrostatique
+meta: Charges opposées s'attirent · identiques se repoussent
+
+- Deux charges **opposées (`−` et `+`) s'attirent** solidement.
+- Deux charges **identiques (`−` et `−`) se repoussent** — c'est toute la clé de la fertilité du sol !
+
+---
+image: carte-cah-eponge.webp
+alt: Schéma aquarelle du complexe argilo-humique montrant feuillets d'argile négatifs et humus négatif soudés par des ponts calcium Ca²⁺, retenant les cations positifs K⁺, Mg²⁺ et NH₄⁺ à portée des racines
+badge: Étape 2
+ton: forest
+titre: 2. L'éponge fertile (CAH)
+meta: Argile (−) + ponts Ca²⁺ + humus (−)
+
+- L'argile (`−`) et l'humus (`−`) sont soudés entre eux par des **ponts calcium (`Ca²⁺`)** (ou oxydes de fer/aluminium en sol acide).
+- Cette éponge chargée retient les **cations (`K⁺`, `Mg²⁺`, `NH₄⁺`)** directement à portée des racines.
+
+---
+image: carte-cah-lessivage.webp
+alt: Schéma aquarelle de la pluie entraînant les anions nitrates NO₃⁻ repoussés par le complexe argilo-humique vers les profondeurs d'un sol nu
+badge: Étape 3
+ton: terracotta
+titre: 3. Lessivage sur sol nu
+meta: Les nitrates (NO₃⁻) sont repoussés et lixiviés
+
+- Chargés **négativement (`−`)**, les **nitrates (`NO₃⁻`)** sont repoussés par le CAH et emportés en profondeur par les pluies.
+- **Parade** : couvrir le sol de racines vivantes ([Ch. 4.1](/cours/grandes-familles-legumes) & [Ch. 12.1](/cours/engrais-verts-couverts-vegetaux)) !
+:::
 
 :::retenir Le rôle du pH du sol
 Le **pH** mesure l'acidité ou l'alcalinité de la terre sur une échelle de 0 à 14 (7 étant neutre). La grande majorité des légumes potagers s'épanouissent entre **pH 6,2 et 7,0** *(toléré jusqu'à 7,2)* : dans cette zone, presque tous les minéraux restent solubles et faciles à absorber. Un sol trop acide (**pH < 5,5**, terre de bruyère) bloque le phosphore et se trouve **appauvri en calcium** (lixivié et remplacé par de l'aluminium `Al³⁺` toxique pour les racines) ; à l'inverse, en sol calcaire, le fer devient peu assimilable dès **pH > 7,5–7,8**, provoquant le jaunissement des jeunes feuilles (**chlorose ferrique**). Là encore, **l'humus du compost est précieux** : il **tamponne** les variations brutales de pH, relève modestement les sols acides tout en complexant l'aluminium toxique (`Al³⁺`), et en sol calcaire il maintient le fer disponible par **chélation** (sans pour autant ramener le pH global d'un sol calcaire jusqu'à 7).
