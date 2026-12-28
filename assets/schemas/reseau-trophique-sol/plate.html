@@ -5,8 +5,8 @@
 <style>
 {{FONTS_CSS}}
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
-.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+html, body { width: 1344px; height: 604px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 604px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
 .art {
   position: absolute;
   left: 0;
@@ -16,15 +16,15 @@ html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0
   object-fit: contain;
   mix-blend-mode: multiply;
 }
-svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 604px; }
 .serif { font-family: 'Newsreader', Georgia, serif; }
 .sans { font-family: 'Source Sans 3', sans-serif; }
 </style>
 </head>
-<body data-width="1344" data-height="756">
+<body data-width="1344" data-height="604">
 <div class="plate">
   <img class="art" src="{{IMG:base.webp}}" alt="" />
-  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+  <svg class="overlay" viewBox="0 0 1344 604" xmlns="http://www.w3.org/2000/svg">
     <text x="672" y="42" text-anchor="middle" class="serif" font-size="27" font-weight="600" letter-spacing="0.8" fill="#2A2018">LA CHAÎNE ALIMENTAIRE DU SOL VIVANT (RÉSEAU TROPHIQUE)</text>
     <text x="672" y="66" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">De la feuille morte posée en surface jusqu'aux minéraux assimilés par les racines : chaque équipe passe le relais</text>
     <line x1="310" y1="79" x2="646" y2="79" stroke="#B7A892" stroke-width="1.2"/>
@@ -92,20 +92,6 @@ svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
     <circle cx="958" cy="342" r="2.8" fill="#8A2D1D"/>
     <text x="958" y="264" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#8A2D1D">Ver de terre</text>
 
-    <!-- Bandeau bas : Boucle complète -->
-    <g transform="translate(42, 620)">
-      <rect x="0" y="0" width="1260" height="106" rx="10" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.3"/>
-      <text x="20" y="28" class="serif" font-size="16" font-weight="700" fill="#284A2E">Pourquoi nourrir le sol en surface (paillis + compost mûr) plutôt qu'avec des granulés chimiques ?</text>
-      <text x="20" y="54" class="sans" font-size="13.5" fill="#3B2E22">
-        • <tspan font-weight="700">Matières brunes boisées</tspan> (feuilles, paille, BRF) → nourrissent surtout les <tspan font-weight="700" fill="#1F4A78">champignons</tspan> (colles naturelles + humus durable).
-      </text>
-      <text x="20" y="76" class="sans" font-size="13.5" fill="#3B2E22">
-        • <tspan font-weight="700">Matières tendres &amp; compost</tspan> → stimulent les <tspan font-weight="700" fill="#7A5012">bactéries</tspan> et <tspan font-weight="700" fill="#8A2D1D">micro-prédateurs</tspan> qui libèrent l'azote (<tspan font-weight="700">minéralisation</tspan>) au rythme exact des racines.
-      </text>
-      <text x="20" y="96" class="sans" font-size="12.5" font-style="italic" fill="#5A4B3C">
-        ✓ Zéro labour + couverture permanente = toute la chaîne travaille 24 h/24 gratuitement pour vos légumes !
-      </text>
-    </g>
   </svg>
 </div>
 </body>

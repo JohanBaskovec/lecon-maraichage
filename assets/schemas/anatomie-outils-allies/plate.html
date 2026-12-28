@@ -5,8 +5,8 @@
 <style>
 {{FONTS_CSS}}
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
-.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+html, body { width: 1344px; height: 636px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 636px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
 .art {
   position: absolute;
   left: 0;
@@ -16,15 +16,15 @@ html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0
   object-fit: contain;
   mix-blend-mode: multiply;
 }
-svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 636px; }
 .serif { font-family: 'Newsreader', Georgia, serif; }
 .sans { font-family: 'Source Sans 3', sans-serif; }
 </style>
 </head>
-<body data-width="1344" data-height="756">
+<body data-width="1344" data-height="636">
 <div class="plate">
   <img class="art" src="{{IMG:base.webp}}" alt="" />
-  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+  <svg class="overlay" viewBox="0 0 1344 636" xmlns="http://www.w3.org/2000/svg">
     <!-- Titre -->
     <text x="672" y="42" text-anchor="middle" class="serif" font-size="27.5" font-weight="600" letter-spacing="0.8" fill="#2A2018">RECONNAÎTRE UN BON OUTIL &amp; LES ALLIÉS DU QUOTIDIEN</text>
     <text x="672" y="65" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Neuf ou en brocante : vérifier l'emmanchement et le bois en 10 secondes — puis compléter ses 6 outils de base selon vos besoins</text>
@@ -34,7 +34,7 @@ svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
     <line x1="698" y1="78" x2="1028" y2="78" stroke="#B7A892" stroke-width="1.2"/>
 
     <!-- Séparateur central -->
-    <line x1="668" y1="100" x2="668" y2="730" stroke="#D5C8B4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <line x1="668" y1="100" x2="668" y2="620" stroke="#D5C8B4" stroke-width="1.2" stroke-dasharray="5 5"/>
 
     <!-- PARTIE GAUCHE : Critères de qualité -->
     <g transform="translate(42, 98)">
@@ -75,15 +75,6 @@ svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
       <circle cx="518" cy="452" r="3.4" fill="#A63F2B"/>
     </g>
 
-    <!-- Encadré astuce brocante -->
-    <g transform="translate(42, 636)">
-      <rect x="0" y="0" width="596" height="92" rx="9" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.2"/>
-      <text x="16" y="24" class="serif" font-size="14.5" font-weight="700" fill="#7A5012">Astuce brocante &amp; sécurité dès la 1ʳᵉ séance</text>
-      <text x="16" y="45" class="sans" font-size="12.5" fill="#4E4033">• Une vieille tête forgée rouillée (3–8 € en brocante) montée sur un manche en frêne</text>
-      <text x="26" y="61" class="sans" font-size="12.5" fill="#4E4033">neuf surpasse presque tous les kits neufs premier prix.</text>
-      <text x="16" y="80" class="sans" font-size="12.5" fill="#8A2D1D" font-weight="600">• Chaussures rigides · râteau dents contre terre · vaccin tétanos à jour !</text>
-    </g>
-
     <!-- PARTIE DROITE : Les 5 alliés + étiquettes -->
     <g transform="translate(698, 98)">
       <rect x="0" y="0" width="604" height="48" rx="8" fill="#EEF3FA" stroke="#7896BC" stroke-width="1.3"/>
@@ -122,16 +113,6 @@ svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
       <text x="1208" y="592" text-anchor="middle" class="sans" font-size="11.5" fill="#37573B">Le graphite résiste à la pluie &amp; UV !</text>
       <line x1="1208" y1="556" x2="1208" y2="532" stroke="#3D6B44" stroke-width="1.3"/>
       <circle cx="1208" cy="532" r="3" fill="#3D6B44"/>
-    </g>
-
-    <!-- Résumé fonctionnel des 5 alliés + panier -->
-    <g transform="translate(698, 616)">
-      <rect x="0" y="0" width="604" height="112" rx="9" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.2"/>
-      <text x="16" y="23" class="sans" font-size="12.5" fill="#3B2E22">• <tspan font-weight="700">Fourche à fumier (4 dents courbes)</tspan> : charger paille, feuilles et compost sans forcer.</text>
-      <text x="16" y="42" class="sans" font-size="12.5" fill="#3B2E22">• <tspan font-weight="700">Brouette à roue large/increvable</tspan> : chargez vers l'avant (au-dessus de l'essieu).</text>
-      <text x="16" y="61" class="sans" font-size="12.5" fill="#3B2E22">• <tspan font-weight="700">Transplantoir + Croc + Sécateur by-pass</tspan> : planter les godets, griffer et récolter net.</text>
-      <text x="16" y="80" class="sans" font-size="12.5" fill="#284A2E">• <tspan font-weight="700">Oubliés du Jour 1</tspan> : <tspan font-weight="700">étiquettes + crayon bois</tspan> (pour ne jamais perdre un rang de carottes)</text>
-      <text x="26" y="97" class="sans" font-size="12.5" fill="#284A2E">et un simple <tspan font-weight="700">panier / couteau de récolte</tspan> + coussin en mousse pour les genoux !</text>
     </g>
   </svg>
 </div>

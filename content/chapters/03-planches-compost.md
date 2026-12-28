@@ -45,25 +45,104 @@ Le principe scientifique est imparable : **privée de lumière, la pelouse ne pe
 
 ### Et si vous démarrez en mars–avril sans 6 à 8 semaines devant vous ?
 
-Si le printemps est déjà là et que vous voulez planter **dès cette semaine** sans motoculteur, deux alternatives manuelles propres permettent de démarrer tout de suite :
+Si le printemps est déjà là et que vous voulez planter **dès cette semaine** sans motoculteur, deux alternatives manuelles propres complètent l'occultation — choisissez simplement la voie qui correspond à votre calendrier et à l'état de votre gazon :
 
-1. **Le décapage superficiel du gazon (*scalpage*)** : sur terre ressuyée, glissez une bêche plate bien affûtée (ou une houe) à plat sur les **3 à 5 premiers centimètres** pour lever uniquement le tapis d'herbe. Secouez la terre fine sur la planche et empilez les mottes **herbe tournée vers le bas** dans un coin ou au compost (en 6 à 12 mois, elles forment un terreau de gazon superbe !). Il suffit ensuite de passer la grelinette, d'étaler 3 à 5 cm de compost mûr et de semer dès la semaine suivante. *(À éviter si la parcelle est envahie de chiendent ou de liseron : couper leurs organes souterrains les multiplierait — privilégiez alors l'occultation longue.)*
-2. **La plantation immédiate sur carton + compost épais (méthode sans travail du sol, ou « lasagne » en couches alternées)** : sur pelouse tondue ras et arrosée, posez des cartons bruns mouillés qui se chevauchent, puis couvrez de **10 à 15 cm de compost de déchets verts bien mûr et peu salin** (ou d'un mélange moitié terre végétale / moitié compost mûr — *jamais de compost jeune encore chaud, de fumier frais ni de compost de fumier pur, trop riches en sels, ammoniac et phosphore !*), ou d'une alternance de couches vertes/brunes (« lasagne ») surmontée d'au moins 10 cm de compost vert mûr. Cet apport de démarrage unique dispense ensuite d'ajout de compost pendant 2 à 3 ans. Vous pouvez y semer ou repiquer aussitôt des légumes à racines superficielles (radis, laitues, épinards, roquette) — ou **inciser le carton en croix** au couteau pour repiquer directement tomates, courgettes et courges dans le sol en dessous : le carton se ramollira et disparaîtra bien avant que leurs racines ne s'étalent !
+:::cartes id=demarrer-printemps-planche cols=3
+@titre Passer d'une pelouse à une planche sans motoculteur
+@soustitre Trois méthodes 100 % manuelles selon votre délai : de l'anticipation en automne au semis dès aujourd'hui.
 
-{{schema:demarrer-printemps-planche}}
+---
+image: carte-planche-occultation.webp
+alt: Coupe isométrique aquarelle d'une occultation sur pelouse avec cartons bruns mouillés, paille dorée, compost et vers de terre actifs
+badge: Zéro effort
+ton: ochre
+titre: 1. Occultation
+meta: 6–8 sem. au chaud · 4–5 mois l'hiver
+
+- **Protocole** : tondre ras, arroser, poser **cartons bruns mouillés** (chevauchés 15 cm) + 5 cm de compost mûr ou 15 cm de paille.
+- **Atout** : zéro muscle, l'herbe nourrit les vers en place.
+- **Vivaces** : bâche opaque 3–6 mois au chaud (chiendent ; + arrachages sur liseron — l'hiver ne les épuise pas). *Surveiller les limaces au printemps.*
+
+---
+image: carte-planche-decapage.webp
+alt: Coupe isométrique aquarelle d'un décapage superficiel du gazon à la bêche plate sur 3 à 5 cm avec mottes empilées herbe vers le bas
+badge: Prêt semaine pro !
+ton: terracotta
+titre: 2. Décapage (3–5 cm)
+meta: Solution rapide de mars–avril sur gazon sain
+
+- **Protocole** : sur **sol ressuyé**, glisser une bêche plate bien affûtée (ou une houe) sur les **3–5 premiers cm** pour lever le feutre racinaire.
+- **Mottes** : secouer la terre fine et empiler les mottes **herbe vers le bas** (terreau de gazon en 6–12 mois !), puis grelinette + 3–5 cm de compost mûr.
+- **À éviter** si chiendent ou liseron : couper leurs organes souterrains les multiplierait !
+
+---
+image: carte-planche-carton-compost.webp
+alt: Coupe isométrique aquarelle d'une planche sans travail sur pelouse tondue, carton brun mouillé et 12 cm de compost mûr déjà planté de salades et tomate
+badge: Semis le jour même !
+ton: forest
+titre: 3. Carton + compost
+meta: Sans travail du sol (ou « lasagne ») dès le printemps
+
+- **Protocole** : pelouse tondue ras et arrosée + cartons bruns mouillés + **10–15 cm de compost vert bien mûr et peu salin** (ou 50/50 terre + compost mûr).
+- **Plantation** : semis immédiat (radis, laitues, épinards, roquette) ou **incision en croix** du carton au couteau pour repiquer tomates et courgettes dessous.
+- **Impératif** : jamais de compost jeune chaud ni de fumier frais (dispense d'apport pendant 2–3 ans).
+
+===
+**Dans les 3 cas :** largeur **75–80 cm** jamais piétinée · orientation **Nord → Sud** (ou perpendiculaire à la pente) · allées **30–40 cm** (**50–60 cm** pour l'allée brouette).
+:::
 
 ### Et si vous ne partez pas d'une pelouse propre ? (4 terrains de départ — dont le lotissement neuf)
 
 Dans la vraie vie, tout le monde n'hérite pas d'une pelouse bien tondue. Adaptez simplement le tout premier geste à l'état réel de votre parcelle :
 
-| Terrain de départ | Premier geste prioritaire | Erreur classique à éviter |
-| :--- | :--- | :--- |
-| **1. Pelouse classique** | Tondre ras, arroser puis **occulter** (carton + paille ou bâche) — ou scalpage / carton + compost mûr en mode express au printemps. | Bêcher ou passer le motoculteur en pensant « nettoyer » (réveille 10 000 graines dormantes). |
-| **2. Friche haute, orties & ronces** | **Faucher ras avant la montée en graines** (l'herbe jeune sans graines fait un excellent paillis ou compost ! Pensez aux gants épais, pantalon long rentré dans les chaussettes et inspection anti-tiques au retour, [Ch. 2.1](/cours/les-six-outils-manuels)). Extraire les **souches ligneuses de ronces** à la fourche-bêche ou à la pioche sur terre fraîche, puis poser une **bâche opaque 3 à 6 mois en saison chaude** pour épuiser les repousses. | Poser directement un simple carton sur des ronces ou herbes montées en graines (les ronces percent le carton en 15 jours !). |
-| **3. Sol nu compacté, caillouteux ou terrain de lotissement neuf (terre de chantier)** | Sur un lotissement neuf, les engins ont souvent décapé la terre végétale et compacté un sous-sol argileux mêlé de gravats. Sondez la profondeur utile ([Ch. 1.2](/cours/le-sol-vivant)) : si le sol reste profond, passez la **grelinette en 2 passages croisés doux** sur terre ressuyée, ôtez seulement les **gros cailloux (> 4–5 cm)** et débris de chantier, puis couvrez de 3–5 cm de compost mûr + paillis. S'il y a moins de 15 cm avant un remblai bétonné ou douteux, optez pour une **planche surélevée (25–30 cm)** et faites vérifier les métaux lourds ([Ch. 12.3](/cours/rehabiliter-sols-difficiles)). | Tamiser obsessionnellement 20 cm de terre pour retirer chaque petit gravier (épuisant et inutile, sauf semis fin de carottes longues) ou planter sans vérifier la profondeur du remblai. |
-| **4. Ancien potager abandonné ou labouré** | Repérer d'abord d'éventuelles **vivaces traçantes** (chiendent, liseron, rumex), couper les vieilles tiges au ras, ne plus retourner la terre, relancer la vie avec **2–3 cm de compost mûr** puis enchaîner sur un **faux-semis** ([chapitre 3.3](/cours/faux-semis)). | Relabourer une parcelle déjà remuée par l'ancien propriétaire. |
+:::cartes id=quatre-terrains-depart cols=2
+@titre 4 terrains de départ : quelle méthode manuelle choisir ?
+@soustitre Chaque parcelle réelle possède son protocole propre — sans jamais recourir au motoculteur.
 
-{{schema:quatre-terrains-depart}}
+---
+image: carte-terrain-pelouse.webp
+alt: Bloc isométrique aquarelle d'une pelouse classique recouverte de cartons bruns mouillés et de paille
+badge: Le plus simple
+ton: forest
+titre: 1. Pelouse classique
+meta: Occultation ou démarrage express sans moteur
+
+- **Marche à suivre** : tondre ras, arroser puis **occulter** (carton + paille/feuilles en automne, ou bâche) — ou décapage 3–5 cm / carton + 10–15 cm de compost vert mûr au printemps.
+- **Piège à éviter** : bêcher ou passer le motoculteur en pensant « nettoyer » — cela réveille des milliers de graines dormantes.
+
+---
+image: carte-terrain-friche.webp
+alt: Bloc isométrique aquarelle d'une friche haute d'orties et de ronces dont on extrait les souches ligneuses à la fourche-bêche
+badge: Bâche longue
+ton: terracotta
+titre: 2. Friche haute, orties & ronces
+meta: Fauchage + extraction des souches + bâche 3–6 mois
+
+- **Marche à suivre** : **faucher ras avant la montée en graines** (l'herbe jeune fait un excellent paillis ; gants épais, pantalon rentré dans les chaussettes et contrôle anti-tiques, [Ch. 2.1](/cours/les-six-outils-manuels)). Extraire les **souches ligneuses de ronces** à la fourche-bêche sur terre fraîche, puis poser une **bâche opaque 3–6 mois en saison chaude**.
+- **Piège à éviter** : poser un simple carton sur des ronces — elles le percent en 15 jours !
+
+---
+image: carte-terrain-caillouteux.webp
+alt: Bloc isométrique aquarelle d'un sol nu compacté et caillouteux avec un seau de gros cailloux triés et un tas de compost sombre
+badge: Lotissement neuf
+ton: ochre
+titre: 3. Sol nu, caillouteux ou terre de chantier
+meta: Sonder le remblai + grelinette douce + humus
+
+- **Marche à suivre** : sonder la profondeur utile ([Ch. 1.2](/cours/le-sol-vivant)). Si le sol est profond : **grelinette en 2 passages croisés doux** sur sol ressuyé, ôter seulement les **gros cailloux (> 4–5 cm)** et débris, puis 3–5 cm de compost mûr + paillis. Si < 15 cm sur remblai bétonné ou douteux : **planche surélevée (25–30 cm)** + analyse métaux lourds ([Ch. 12.3](/cours/rehabiliter-sols-difficiles)).
+- **Piège à éviter** : tamiser 20 cm de terre pour retirer chaque petit gravier (les graviers aèrent et réchauffent le sol !).
+
+---
+image: carte-terrain-ancien.webp
+alt: Bloc isométrique aquarelle d'un ancien potager abandonné aux vieilles tiges sèches et rhizomes blancs de chiendent
+badge: Relance douce
+ton: slate
+titre: 4. Ancien potager abandonné ou labouré
+meta: Repérer les vivaces + relancer la vie + faux-semis
+
+- **Marche à suivre** : repérer et sortir entiers **chiendent, liseron et rumex**, couper les vieilles tiges au ras, tracer vos planches permanentes de 80 cm avec **2–3 cm de compost mûr** puis enchaîner sur un **faux-semis** ([Ch. 3.3](/cours/faux-semis)).
+- **Piège à éviter** : relabourer une parcelle déjà remuée par l'ancien propriétaire (multiplie les rhizomes de vivaces).
+:::
 
 ### Préparer sa planche de A à Z (après occultation ou entre deux cultures)
 

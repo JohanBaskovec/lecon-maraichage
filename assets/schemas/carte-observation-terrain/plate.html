@@ -5,8 +5,8 @@
 <style>
 {{FONTS_CSS}}
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
-.plate { position: relative; width: 1344px; height: 756px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
+html, body { width: 1344px; height: 648px; overflow: hidden; background: #FAF7F0; color: #2D241C; font-family: 'Source Sans 3', sans-serif; -webkit-font-smoothing: antialiased; }
+.plate { position: relative; width: 1344px; height: 648px; background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.65) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0; }
 .art {
   position: absolute;
   left: 162px;
@@ -16,15 +16,15 @@ html, body { width: 1344px; height: 756px; overflow: hidden; background: #FAF7F0
   object-fit: contain;
   mix-blend-mode: multiply;
 }
-svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 648px; }
 .serif { font-family: 'Newsreader', Georgia, serif; }
 .sans { font-family: 'Source Sans 3', sans-serif; }
 </style>
 </head>
-<body data-width="1344" data-height="756">
+<body data-width="1344" data-height="648">
 <div class="plate">
   <img class="art" src="{{IMG:base.webp}}" alt="" />
-  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+  <svg class="overlay" viewBox="0 0 1344 648" xmlns="http://www.w3.org/2000/svg">
     <!-- Titre -->
     <text x="672" y="42" text-anchor="middle" class="serif" font-size="27.5" font-weight="600" letter-spacing="0.8" fill="#2A2018">CARTE D'OBSERVATION D'UN TERRAIN AVANT DE TRACER</text>
     <text x="672" y="65" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Réunir sur un seul croquis : soleil, murs chauds, arbres concurrents, vent, point d'eau, composteur et zones à éviter</text>
@@ -127,14 +127,6 @@ svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
       <circle cx="806" cy="578" r="3.8" fill="#B67A22"/>
     </g>
 
-    <!-- Bandeau bas : Mission terrain 9h / 13h / 17h -->
-    <g transform="translate(24, 658)">
-      <rect x="0" y="0" width="1296" height="72" rx="10" fill="#F5EFE3" stroke="#BBA98E" stroke-width="1.3"/>
-      <text x="20" y="25" class="serif" font-size="15.5" font-weight="700" fill="#3B2E22">Votre méthode express en 1 journée : relevez les ombres à 9 h, 13 h et 17 h !</text>
-      <text x="20" y="50" class="sans" font-size="13" fill="#4E4033">
-        Notez aussi votre <tspan font-weight="700">zone climatique</tspan> + <tspan font-weight="700">altitude</tspan> (−0,6 °C / 100 m), le sens du <tspan font-weight="700">vent dominant</tspan> et la qualité de votre <tspan font-weight="700">source d'eau</tspan> (pluie, robinet ou puits).
-      </text>
-    </g>
   </svg>
 </div>
 </body>

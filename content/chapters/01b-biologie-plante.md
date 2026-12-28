@@ -81,17 +81,53 @@ Si une feuille jaunit, cela ne signifie pas forcément que le sol manque de min�
 
 Tous nos légumes n'ont pas le même calendrier biologique — connaître leur cycle évite bien des surprises :
 
-| Cycle de vie | Comment vit la plante | Exemples au potager | Conséquence concrète au jardin |
-| :--- | :--- | :--- | :--- |
-| **Annuelle** | Accomplit tout son cycle (graine → feuilles → fleurs → nouvelles graines → mort) en **une seule saison**. | Radis, laitue, épinard, haricot, petit pois, courgette *(plus tomate, poivron et aubergine, vivaces en climat tropical mais cultivés en annuelles chez nous car tués par le gel)*. | On récolte feuilles, racines ou fruits dans l'année ; certaines espèces de fraîcheur (laitue, épinard, radis, coriandre) montent vite en fleurs dès que les jours rallongent et chauffent. |
-| **Bisannuelle** | **Année 1** : fabrique ses feuilles et stocke ses réserves (racine, bulbe ou pomme). **Hiver** : subit le froid (**vernalisation**, plusieurs semaines entre 0 et 8 °C). **Année 2** : fleurit, fait ses graines et meurt. | Carotte, betterave, panais, navet, oignon, poireau, chou pommé, persil. | On récolte l'organe de réserve dès la 1ʳᵉ année avant la floraison ; pour produire ses graines, il faut laisser passer un hiver ([chapitre 15.2](/cours/produire-semences-paysannes)). |
-| **Vivace** | Vit et produit **plusieurs années de suite** (3 à 15 ans et plus) sans être ressemée chaque printemps. | Fraisier, framboisier, rhubarbe, asperge, artichaut, ciboulette, thym, romarin, oseille. | À installer en **bordure ou parcelle dédiée**, hors de la rotation annuelle des légumes ([chapitre 9.1](/cours/petits-fruits-et-vivaces)). |
+:::cartes id=cycles-vie-plantes cols=3
+@titre Annuelle, bisannuelle, vivace : les 3 cycles de vie
+@soustitre Connaître le calendrier biologique de chaque légume pour anticiper récolte, vernalisation, montaison et emplacement.
+
+---
+image: carte-cycle-annuelle.webp
+alt: Illustration aquarelle de plantes annuelles : radis rose, laitue pommée et laitue montée en fleurs jaunes
+badge: 1 saison
+ton: ochre
+titre: 1. Plante annuelle
+meta: Graine → feuilles → fleurs → graines en 1 an
+
+- **Exemples** : radis, laitue, épinard, haricot, petit pois, courgette *(plus tomate, poivron et aubergine, vivaces tropicales cultivées en annuelles car tuées par le gel)*.
+- **Conduite** : on récolte feuilles, racines ou fruits dans l'année.
+- **Piège** : laitue, épinard, radis et coriandre montent vite en fleurs dès que les jours dépassent 14 h et chauffent (feuilles amères, [Ch. 7.2](/cours/maladies-et-diagnostics)).
+
+---
+image: carte-cycle-bisannuelle.webp
+alt: Illustration aquarelle d'une carotte bisannuelle montrant la racine de première année et la tige fleurie en ombelle de deuxième année
+badge: 2 saisons · vernalisation
+ton: terracotta
+titre: 2. Plante bisannuelle
+meta: An 1 réserves · hiver froid (0–8 °C) · An 2 fleurs
+
+- **Exemples** : carotte, betterave, panais, navet, oignon, poireau, chou pommé, persil, céleri.
+- **Conduite** : on récolte l'organe de réserve en 1ʳᵉ année avant la floraison ; pour produire ses graines, il faut laisser passer un hiver ([Ch. 15.2](/cours/produire-semences-paysannes)).
+- **Piège** : un coup de froid printanier prolongé sur un jeune plant déclenche une **vernalisation précoce** !
+
+---
+image: carte-cycle-vivace.webp
+alt: Illustration aquarelle de plantes vivaces potagères : fraisier à stolons, touffe de ciboulette fleurie et rameau de romarin
+badge: 3 à 15 ans+
+ton: forest
+titre: 3. Plante vivace
+meta: Vit et produit plusieurs années sans ressemer
+
+- **Exemples** : fraisier, framboisier, rhubarbe, asperge, artichaut, ciboulette, thym, romarin, oseille.
+- **Conduite** : à installer en **bordure ou parcelle dédiée**, hors de la rotation annuelle des planches ([Ch. 9.1](/cours/petits-fruits-et-vivaces)).
+- **Atout** : multiplication gratuite par stolons, division de touffe ou boutures ([Ch. 15.1](/cours/multiplication-vegetative-bouturage)).
+
+===
+**Règle de vie commune :** toutes ces plantes **respirent 24 h/24** (y compris par leurs racines dans le noir, d'où l'importance d'un sol aéré) et **transpirent > 95 % de l'eau absorbée** par leurs stomates.
+:::
 
 :::retenir Pourquoi une laitue ou un radis « monte en graine » trop tôt ?
 La **montaison précoce** n'est pas une maladie : c'est un réflexe de survie hormonal ! Chez les annuelles de temps frais (laitue, épinard, radis, coriandre), les **jours longs (> 14 h)** combinés à un **coup de chaud** ou un **manque d'eau** poussent la plante à faire vite ses graines avant de mourir (les feuilles deviennent amères). Chez une **bisannuelle** (oignon, betterave, céleri) semée trop tôt, un **coup de froid prolongé au printemps** agit comme un « faux hiver » et peut aussi déclencher une **vernalisation précoce** dès la première année ([chapitre 7.2](/cours/maladies-et-diagnostics) et [chapitre 13.2](/cours/maitrise-racines-alliacees)).
 :::
-
-{{schema:cycles-vie-plantes}}
 
 ## De quoi est faite une graine (et comment elle germe)
 
