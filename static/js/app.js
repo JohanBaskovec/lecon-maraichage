@@ -1440,13 +1440,23 @@ function initMobileHeader() {
     document.getElementById("open-search-btn")?.click();
   });
 
-  // Auto-hide header on mobile when scrolling down, reveal smoothly on scroll up
+  // Auto-hide header on mobile, tablets & compact landscape when scrolling down, reveal on scroll up
+  const touchTabletMq = window.matchMedia?.("(hover: none) and (pointer: coarse)");
+  const shouldAutoHide = () =>
+    window.innerWidth <= 1200 ||
+    window.innerHeight <= 620 ||
+    Boolean(touchTabletMq?.matches);
+
+  header.addEventListener("focusin", () => {
+    header.classList.remove("is-hidden-mobile");
+  });
+
   let lastY = window.scrollY;
   let ticking = false;
   const onScroll = () => {
     ticking = false;
-    const isMobile = window.innerWidth <= 920;
-    if (!isMobile || header.classList.contains("is-nav-open")) {
+    const hasOpenDropdown = Boolean(header.querySelector(".nav-dropdown[open]"));
+    if (!shouldAutoHide() || header.classList.contains("is-nav-open") || hasOpenDropdown) {
       header.classList.remove("is-hidden-mobile");
       lastY = window.scrollY;
       return;
@@ -1476,6 +1486,8 @@ function initMobileHeader() {
   window.addEventListener("resize", () => {
     if (window.innerWidth > 920) {
       setOpen(false);
+    }
+    if (!shouldAutoHide()) {
       header.classList.remove("is-hidden-mobile");
     }
   });
