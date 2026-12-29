@@ -155,7 +155,7 @@ def render_chlorophylle(fonts_css: str) -> str:
   <text x="732" y="428" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="13.2" fill="{INK_SOFT}">Sans N, Mg ni Fe : jaunissement (chlorose) rapide</text>
 </svg>"""
     return wrap_plate(
-        fonts_css, "pig.", "Chl.", "C₅₅H₇₂MgN₄O₅", "Chlorophylle",
+        fonts_css, "pig.", "Chl. a", "C₅₅H₇₂MgN₄O₅", "Chlorophylle",
         "Pigment vert des feuilles captant la lumière solaire pour la photosynthèse",
         "Biochimie végétale", GREEN, svg,
         "<strong>Carence en fer (Fe) ou magnésium (Mg) :</strong> la feuille ne fabrique plus assez de chlorophylle",
@@ -280,12 +280,12 @@ def render_mineralisation(fonts_css: str) -> str:
   <!-- Box 3: Mineral ions -->
   <rect x="695" y="75" width="265" height="330" rx="14" fill="#EEF4F7" stroke="{SLATE}" stroke-width="2"/>
   <text x="827" y="118" text-anchor="middle" font-family="Newsreader,serif" font-size="22" font-weight="700" fill="{SLATE}">3. Ions minéraux</text>
-  <text x="827" y="144" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="14" fill="{INK_SOFT}">Directement absorbés par racines</text>
+  <text x="827" y="144" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="14" fill="{INK_SOFT}">Directement absorbés par les racines</text>
   <g transform="translate(725,180)">
     {"".join(
-      f'<circle cx="{cx}" cy="{cy}" r="30" fill="#FFFDF8" stroke="{col}" stroke-width="2.4"/>'
-      f'<text x="{cx}" y="{cy+6}" text-anchor="middle" font-family="Newsreader,serif" font-size="18" font-weight="700" fill="{col}">{lbl}</text>'
-      for cx, cy, col, lbl in [(48,30,GREEN,"NH₄⁺"),(152,30,TERRA,"NO₃⁻"),(48,112,OCHRE,"H₂PO₄⁻"),(152,112,SLATE,"K⁺"),(100,178,OCHRE,"SO₄²⁻")]
+      f'<circle cx="{cx}" cy="{cy}" r="36" fill="#FFFDF8" stroke="{col}" stroke-width="2.4"/>'
+      f'<text x="{cx}" y="{cy+6}" text-anchor="middle" font-family="Newsreader,serif" font-size="15.5" font-weight="700" fill="{col}">{lbl}</text>'
+      for cx, cy, col, lbl in [(44,24,GREEN,"NH₄⁺"),(156,24,TERRA,"NO₃⁻"),(44,114,OCHRE,"H₂PO₄⁻"),(156,114,SLATE,"K⁺"),(100,188,OCHRE,"SO₄²⁻")]
     )}
   </g>
 
@@ -314,7 +314,7 @@ def render_calcaire_actif(fonts_css: str) -> str:
   <text x="242" y="422" text-anchor="middle" font-size="13.5" fill="{INK_SOFT}">Relargue très lentement du carbonate</text>
 
   <rect x="515" y="26" width="445" height="440" rx="14" fill="#FAF2DE" stroke="{OCHRE}" stroke-width="2"/>
-  <text x="737" y="68" text-anchor="middle" font-family="Newsreader,serif" font-size="22" font-weight="700" fill="{OCHRE}">Calcaire actif (poudre fine &lt; 20 µm)</text>
+  <text x="737" y="68" text-anchor="middle" font-family="Newsreader,serif" font-size="22" font-weight="700" fill="{OCHRE}">Calcaire actif (fraction fine &lt; 50 µm)</text>
   <text x="737" y="94" text-anchor="middle" font-size="14" fill="{INK_SOFT}">Même poids · Surface multipliée par 100 à 1 000 !</text>
   <g>
     {"".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#F3EBDA" stroke="{OCHRE}" stroke-width="1.6"/>' for cx, cy, r in [(620,175,18),(668,162,14),(718,178,19),(772,165,15),(825,180,18),(868,215,14),(645,222,16),(694,230,13),(746,225,18),(798,232,14),(620,275,15),(670,282,19),(725,280,14),(778,278,17),(832,272,15),(864,312,13),(648,325,17),(702,326,15),(754,330,18),(806,325,14)])}
@@ -357,7 +357,7 @@ def render_salinisation(fonts_css: str) -> str:
   {"".join(f'<rect x="{x}" y="{y}" width="58" height="26" rx="13" fill="#FFFDF8" stroke="{TERRA}" stroke-width="1.6"/><text x="{x+29}" y="{y+18}" text-anchor="middle" font-size="12.5" font-weight="700" fill="{TERRA}">{lbl}</text>' for x, y, lbl in [(520,285,"Na⁺"),(600,320,"Cl⁻"),(685,290,"SO₄²⁻"),(760,338,"NO₃⁻"),(555,360,"K⁺"),(655,368,"Ca²⁺")])}
 </svg>"""
     return wrap_plate(
-        fonts_css, "serre", "NaCl", "EC ↑", "Salinisation des sols de serre",
+        fonts_css, "serre", "Sels", "EC ↑", "Salinisation des sols de serre",
         "Accumulation progressive de sels solubles en surface sous abri fermé",
         "Risque sous abri", TERRA, svg,
         "<strong>Signe visuel :</strong> dépôts blancs poussiéreux sur la terre sèche et bords de feuilles brûlés",
@@ -372,8 +372,8 @@ def render_phosphore_olsen(fonts_css: str) -> str:
   <text x="162" y="84" text-anchor="middle" font-family="Newsreader,serif" font-size="22" font-weight="700" fill="{INK}">1. Échantillon de sol</text>
   <rect x="78" y="138" width="168" height="175" rx="12" fill="#EEF4F7" stroke="{INK}" stroke-width="2"/>
   <rect x="78" y="255" width="168" height="58" rx="6" fill="#9E8264"/>
-  <text x="162" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Terre + NaHCO₃</text>
-  <text x="162" y="210" text-anchor="middle" font-size="14" font-weight="700" fill="{SLATE}">Bicarbonate pH 8,5</text>
+  <text x="162" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Terre sèche</text>
+  <text x="162" y="206" text-anchor="middle" font-size="13.5" font-weight="700" fill="{SLATE}">Solution NaHCO₃ (pH 8,5)</text>
   <text x="162" y="362" text-anchor="middle" font-size="13.5" fill="{INK_SOFT}">Extrait le phosphore</text>
   <text x="162" y="384" text-anchor="middle" font-size="13.5" fill="{INK_SOFT}">« disponible » (pas le stock total)</text>
 
@@ -399,7 +399,7 @@ def render_phosphore_olsen(fonts_css: str) -> str:
         "Méthode de laboratoire mesurant la fraction de phosphore réellement assimilable",
         "Analyse de sol", OCHRE, svg,
         "<strong>Référence internationale :</strong> adaptée aux sols neutres et calcaires (pH &gt; 6,5)",
-        "En sol très acide, on emploie parfois la méthode Joret-Hébert ou Dyer",
+        "En France : Joret-Hébert (sols peu calcaires) ou Dyer (sols acides)",
     )
 
 
@@ -411,7 +411,7 @@ def render_hydrophobe(fonts_css: str) -> str:
   <text x="242" y="94" text-anchor="middle" font-size="14" fill="{INK_SOFT}">Tourbe ou terreau très sec · angle de contact &gt; 90°</text>
   <rect x="70" y="280" width="344" height="56" rx="8" fill="#8C6D4E" stroke="{INK}" stroke-width="2"/>
   <!-- Beaded droplet -->
-  <path d="M180,280 C150,240 165,175 242,175 C319,175 334,240 304,280 Z" fill="#C9D9E3" stroke="{SLATE}" stroke-width="3"/>
+  <path d="M202,280 C138,262 152,172 242,172 C332,172 346,262 282,280 Z" fill="#C9D9E3" stroke="{SLATE}" stroke-width="3"/>
   <text x="242" y="236" text-anchor="middle" font-family="Newsreader,serif" font-size="22" font-weight="700" fill="{SLATE}">H₂O</text>
   <text x="242" y="382" text-anchor="middle" font-size="14.5" font-weight="700" fill="{TERRA}">La goutte roule en perle sans pénétrer</text>
   <text x="242" y="408" text-anchor="middle" font-size="13.5" fill="{INK_SOFT}">L'eau file par les côtés du pot : réhumidifier par bassinage</text>
@@ -432,7 +432,7 @@ def render_hydrophobe(fonts_css: str) -> str:
         "Qui repousse l'eau au lieu de l'absorber (fréquent sur terreau ou tourbe desséchés)",
         "Physique de l'eau", TERRA, svg,
         "<strong>Réflexe jardinier :</strong> un godet hydrophobe se plonge 10 min dans un seau d'eau tiède",
-        "Aussi observé sur les feuilles cireuses du chou (prisme déperlant)",
+        "Aussi observé sur les feuilles cireuses du chou (cuticule cireuse déperlante)",
     )
 
 
@@ -445,9 +445,9 @@ def render_hygroscopique(fonts_css: str) -> str:
 
   <!-- Air humidity molecules converging -->
   {"".join(
-    f'<circle cx="{sx}" cy="{sy}" r="14" fill="#fff" stroke="{SLATE}" stroke-width="1.8"/>'
-    f'<text x="{sx}" y="{sy+4}" text-anchor="middle" font-size="10.5" font-weight="700" fill="{SLATE}">H₂O</text>'
     f'<line x1="{sx}" y1="{sy}" x2="{tx}" y2="{ty}" stroke="{SLATE}" stroke-width="2" stroke-dasharray="4 3" opacity="0.7"/>'
+    f'<circle cx="{sx}" cy="{sy}" r="19" fill="#fff" stroke="{SLATE}" stroke-width="1.8"/>'
+    f'<text x="{sx}" y="{sy+4}" text-anchor="middle" font-size="10.5" font-weight="700" fill="{SLATE}">H₂O</text>'
     for sx, sy, tx, ty in [(175,165,245,235),(315,155,280,232),(665,155,700,232),(805,165,735,235)]
   )}
 
@@ -469,7 +469,7 @@ def render_hygroscopique(fonts_css: str) -> str:
         fonts_css, "phys.", "Air→", "eau", "Hygroscopique",
         "Propriété d'une substance qui absorbe l'humidité présente dans l'air ambiant",
         "Physique & conservation", SLATE, svg,
-        "<strong>Conservation des graines :</strong> bocaux hermétiques au sec (un peu de riz ou silice absorbe l'humidité)",
+        "<strong>Conservation des graines :</strong> bocaux hermétiques au sec (un sachet de gel de silice absorbe l'humidité)",
         "C'est aussi pourquoi le sel et les cendres s'agglomèrent l'hiver",
     )
 

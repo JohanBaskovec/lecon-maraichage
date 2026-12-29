@@ -665,7 +665,7 @@ def render_element_plate(el: dict, fonts_css: str) -> str:
       <div class="col-label">Schéma de l'atome · Modèle de Bohr ({el['z']} e⁻)</div>
       <div class="visual-box">{atom}</div>
       <div class="meta-row">{chips}</div>
-      <p class="caption-box"><strong>{el['z']} protons</strong> dans le noyau · couche externe en couleur (électrons de valence).</p>
+      <p class="caption-box"><strong>{el['z']} protons</strong> dans le noyau · couche externe en couleur ({'couches d internes aussi actives' if el['symbol'] in ('Fe','Mn','Zn','Cd','Hg') else 'électrons de valence'}).</p>
     </section>
 
     <div class="divider"></div>
@@ -1117,17 +1117,19 @@ def render_sulfate(fonts_css: str) -> str:
   <path d="M378,32 L396,32 L396,378 L378,378" fill="none" stroke="{INK}" stroke-width="2.5"/>
   <text x="392" y="64" text-anchor="end" font-family="Newsreader,serif" font-size="30" font-weight="700" fill="{OCHRE}">2−</text>
 
-  <line x1="211" y1="205" x2="211" y2="90" stroke="{INK}" stroke-width="4.2"/>
-  <line x1="219" y1="205" x2="219" y2="90" stroke="{INK}" stroke-width="4.2"/>
-  <line x1="215" y1="205" x2="112" y2="266" stroke="{INK}" stroke-width="6"/>
-  <line x1="215" y1="205" x2="318" y2="266" stroke="{INK}" stroke-width="6"/>
+  <line x1="211" y1="205" x2="211" y2="90" stroke="{INK}" stroke-width="3.8"/>
+  <line x1="219" y1="205" x2="219" y2="90" stroke="{INK}" stroke-width="3.8"/>
+  <line x1="213" y1="201" x2="110" y2="262" stroke="{INK}" stroke-width="3.8"/>
+  <line x1="217" y1="209" x2="114" y2="270" stroke="{INK}" stroke-width="3.8"/>
+  <line x1="215" y1="205" x2="318" y2="266" stroke="{INK}" stroke-width="5.5"/>
   <line x1="215" y1="205" x2="215" y2="316" stroke="{INK}" stroke-width="4" stroke-dasharray="6 4" opacity="0.72"/>
 
   <circle cx="215" cy="205" r="44" fill="#F7EAC3" stroke="{OCHRE}" stroke-width="3"/>
   <text x="215" y="216" text-anchor="middle" font-family="Newsreader,serif" font-size="36" font-weight="700" fill="{INK}">S</text>
 
   {"".join(f'<circle cx="{x}" cy="{y}" r="30" fill="#F2DDD7" stroke="{TERRA}" stroke-width="2.5"/><text x="{x}" y="{y+9}" text-anchor="middle" font-family="Newsreader,serif" font-size="26" font-weight="700" fill="{INK}">O</text>' for x, y in [(215,90),(112,266),(318,266),(215,316)])}
-  <text x="215" y="366" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="13.5" font-weight="600" fill="{INK_SOFT}">Symétrie tétraédrique (109,5°) · 1 S + 4 O</text>
+  <text x="215" y="358" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="13.2" font-weight="600" fill="{INK_SOFT}">Symétrie tétraédrique (109,5°) · 1 S + 4 O</text>
+  <text x="215" y="376" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="12" fill="{INK_SOFT}">2 liaisons S=O et 2 liaisons S−O⁻ (résonance)</text>
 </svg>"""
     right = f"""
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 390" width="430" height="390">
@@ -1137,7 +1139,7 @@ def render_sulfate(fonts_css: str) -> str:
 
   <rect x="30" y="158" width="370" height="84" rx="10" fill="#E3EDE2" stroke="{GREEN}" stroke-width="1.8"/>
   <text x="52" y="190" font-family="Newsreader,serif" font-size="19" font-weight="700" fill="{INK}">Sources naturelles</text>
-  <text x="52" y="218" font-family="Source Sans 3,sans-serif" font-size="14" fill="{INK_SOFT}">Compost, fumier, gypse, sulfate de potassium (patentkali).</text>
+  <text x="52" y="218" font-family="Source Sans 3,sans-serif" font-size="14" fill="{INK_SOFT}">Compost, fumier, gypse, sulfate de potassium, patentkali.</text>
 
   <rect x="30" y="262" width="370" height="84" rx="10" fill="#DCE5EC" stroke="{SLATE}" stroke-width="1.8"/>
   <text x="52" y="294" font-family="Newsreader,serif" font-size="19" font-weight="700" fill="{INK}">Usage en potager</text>
@@ -1189,7 +1191,7 @@ def render_dissolution(fonts_css: str) -> str:
       f'<circle cx="0" cy="0" r="14" fill="#C9D9E3" stroke="{SLATE}" stroke-width="1.8"/>'
       f'<circle cx="-11" cy="-12" r="7" fill="#fff" stroke="{INK_SOFT}" stroke-width="1.2"/>'
       f'<circle cx="11" cy="-12" r="7" fill="#fff" stroke="{INK_SOFT}" stroke-width="1.2"/>'
-      f'<text x="0" y="4" text-anchor="middle" font-size="10" font-weight="700" fill="{TERRA}">−</text></g>'
+      f'</g>'
       for deg in [0, 90, 180, 270]
     )}
     <text x="0" y="135" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="13.5" font-weight="700" fill="{SLATE}">Pôle O (δ⁻) attiré par Na⁺</text>
@@ -1204,13 +1206,14 @@ def render_dissolution(fonts_css: str) -> str:
       f'<circle cx="-10" cy="14" r="7" fill="#fff" stroke="{INK_SOFT}" stroke-width="1.2"/>'
       f'<circle cx="10" cy="14" r="7" fill="#fff" stroke="{INK_SOFT}" stroke-width="1.2"/>'
       f'<circle cx="0" cy="0" r="14" fill="#C9D9E3" stroke="{SLATE}" stroke-width="1.8"/>'
-      f'<text x="0" y="4" text-anchor="middle" font-size="10" font-weight="700" fill="{SLATE}">+</text></g>'
+      f'</g>'
       for deg in [45, 135, 225, 315]
     )}
     <text x="0" y="135" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="13.5" font-weight="700" fill="{GREEN}">Pôle H (δ⁺) attiré par Cl⁻</text>
   </g>
 
-  <text x="665" y="432" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="14.5" font-weight="600" fill="{INK}">Les ions deviennent invisibles à l'œil nu et absorbables par les racines.</text>
+  <g transform="translate(472,400)"><circle cx="0" cy="-4" r="9" fill="#C9D9E3" stroke="{SLATE}" stroke-width="1.6"/><text x="16" y="1" font-family="Source Sans 3,sans-serif" font-size="13" fill="{INK_SOFT}">Oxygène (δ⁻)</text><circle cx="136" cy="-4" r="6" fill="#fff" stroke="{INK_SOFT}" stroke-width="1.2"/><text x="149" y="1" font-family="Source Sans 3,sans-serif" font-size="13" fill="{INK_SOFT}">Hydrogène (δ⁺)</text><text x="275" y="1" font-family="Source Sans 3,sans-serif" font-size="13" fill="{INK_SOFT}">· Molécule d'eau H₂O</text></g>
+  <text x="665" y="438" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="14.5" font-weight="600" fill="{INK}">Les ions deviennent invisibles à l'œil nu et absorbables par les racines.</text>
 </svg>"""
     body = f"""
 <div class="plate">
