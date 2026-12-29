@@ -337,7 +337,7 @@ category_label = "Outils & Gestes"
 definition = "Lors de l'affûtage à la lime, le biseau est la pente du tranchant (25 à 30° pour un outil de sol afin de rester solide face aux graviers), le morfil est la minuscule bavure de métal retournée au dos de la lame qu'on casse d'un coup léger à plat, et la trempe est le traitement thermique qui donne sa dureté à l'acier (qu'une meuleuse détruit en le faisant chauffer)."
 chapter_number = "2.2"
 chapter_slug = "affuter-et-entretenir"
-image = "schema-angle-affutage-biseau.webp"
+image = "glossaire-biseau-morfil.webp"
 aliases = ["morfil", "trempe", "angle d'origine du biseau"]
 
 [[entries]]
