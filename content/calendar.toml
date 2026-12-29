@@ -15,7 +15,7 @@ tasks = [
   "Surveillez vos légumes de garde en cave ou au cellier (retirez aussitôt une pomme de terre ou une courge qui s'abîme)."
 ]
 chapter_slug = "plan-culture-annuel-series"
-chapter_number = "16.1"
+chapter_number = "21.1"
 
 [[months]]
 number = 2

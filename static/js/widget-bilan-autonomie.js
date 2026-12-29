@@ -279,7 +279,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Planificateur bilan • Chapitre 25.2</p>
+          <p class="lab-kicker">Planificateur bilan • Chapitre 32.2</p>
           <h3>Planificateur d'Autonomie réaliste sur 3 ans</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

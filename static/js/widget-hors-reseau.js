@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-hors-reseau",
   exerciseId: "atelier-hors-reseau",
-  kicker: "Atelier autonomie • Chapitre 20.2",
+  kicker: "Atelier autonomie • Chapitre 23.2",
   heading: "Maîtriser le pompage solaire, la phytoépuration et la sortie du plastique",
   tablistLabel: "Choisir un défi d'autonomie",
   tabPrefix: "Cas",

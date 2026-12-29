@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 25.7 — Santé animale, parasites & lutte pratique anti-Varroa"
+intro = "Cinq questions clés pour diagnostiquer les parasites de la basse-cour, prévenir la météorisation des ruminants et piloter la lutte bio contre Varroa."
+
+[[questions]]
+id = "elev7-q1"
+kind = "choice"
+image = "sante-animale-soins-varroa.webp"
+prompt = "Vos poules ont la crête pâle et refusent de rentrer au poulailler le soir, mais vous ne voyez aucun parasite sur elles en plein jour. Quel test simple faire en priorité ?"
+options = [
+  "Donner un antibiotique à large spectre dans l'eau sans examen",
+  "Frotter une feuille blanche sous les perchoirs la nuit à la lampe torche pour détecter les poux rouges (acariens nocturnes cachés le jour dans les fentes du bois)",
+  "Laver chaque poule au shampoing chaud",
+  "Fermer hermétiquement toute aération du poulailler"
+]
+correct_index = 1
+explanation = "Dermanyssus gallinae (le pou rouge) pique les poules la nuit et se cache le jour dans les fentes du bois ! Le test nocturne sur feuille blanche révèle immédiatement des traînées rouge sang."
+
+[[questions]]
+id = "elev7-q2"
+kind = "choice"
+prompt = "Quel geste de prévention simple évite quasiment à 100 % la météorisation spumeuse aiguë (urgence mortelle) chez les chèvres, brebis et vaches au printemps ?"
+options = [
+  "Les lâcher à jeun dès l'aube dans la luzerne couverte de rosée",
+  "Leur donner du pain sec ou un seau de blé juste avant la pâture",
+  "Distribuer toujours du bon foin sec AVANT la sortie sur trèfle ou luzerne jeune humide et opérer des transitions lentes sur 10–15 jours",
+  "Supprimer complètement l'eau de boisson avant la mise à l'herbe"
+]
+correct_index = 2
+explanation = "Le foin sec tapisse le rumen de fibres longues stimulant la rumination et l'éructation : jamais de sortie à jeun sur luzerne/trèfle jeune humide, et si le flanc gauche gonfle en tambour → vétérinaire en urgence absolue !"
+
+[[questions]]
+id = "elev7-q3"
+kind = "choice"
+image = "sante-animale-soins-varroa.webp"
+prompt = "En apiculture biologique, à quelle condition biologique STRICTE le traitement hivernal à l'acide oxalique (AMM) est-il réellement efficace contre Varroa destructor ?"
+options = [
+  "En plein mois de mai lorsque les hausses à miel sont posées",
+  "Strictement HORS COUVAIN (novembre–décembre ou après encagement de reine), car l'acide oxalique ne tue pas les varroas cachés sous les opercules",
+  "En répétant le dégouttement chaque semaine tout l'hiver",
+  "Uniquement si la température extérieure dépasse 30 °C"
+]
+correct_index = 1
+explanation = "L'acide oxalique n'agit que sur les varroas phorétiques accrochés aux abeilles adultes : il doit donc être appliqué en une seule fois strictement hors couvain (en complément du traitement pivot de fin d'été au thymol ou acide formique)."
+
+[[questions]]
+id = "elev7-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour protéger durablement un petit troupeau de chèvres ou brebis contre les vers internes, le meilleur réflexe est de vermifuger tout le monde systématiquement 4 fois par an à l'ivermectine sans analyse."
+answer = false
+explanation = "Faux ! La vermifugation systématique à l'aveugle sélectionne des vers résistants et détruit les bousiers (ivermectine dans les bouses). Combinez pâturage tournant, inspection FAMACHA et coproscopie avant un traitement ciblé vétérinaire !"
+
+[[questions]]
+id = "elev7-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre annuel logique ces 4 étapes clés d'une lutte raisonnée bio contre Varroa destructor :"
+steps = [
+  "Poser le lange graissé pour suivre la chute naturelle de varroas tout au long de la saison (sans traiter pendant la miellée)",
+  "Dès le retrait des hausses en fin d'été (fin juillet–août), appliquer un traitement bio AMM (thymol ou acide formique) pour protéger les abeilles d'hiver",
+  "Vérifier par comptage la diminution des chutes après le traitement d'été",
+  "En hiver (novembre–décembre), strictement hors couvain, réaliser un unique traitement de finition AMM à l'acide oxalique"
+]
+explanation = "Comptage régulier → traitement pivot dès août hors hausses → vérification → finition hivernale à l'acide oxalique hors couvain : c'est le socle éprouvé pour garder des colonies saines."

@@ -1,4 +1,4 @@
-Une fois maîtrisés les bases du pompage solaire au fil du soleil ([Ch. 20.2](/cours/eau-hors-reseau-plastiques)), du petit kit 12 V d'atelier ([Ch. 22.2](/cours/cuisson-sobre-froid-et-bois-energie)) et de la potabilisation d'un puits ([Ch. 22.3](/cours/eau-potable-filtration-puits-sanitaire)), comment passer à **l'échelle d'un véritable habitat** — van 4 saisons, tiny house ou maison hors-réseau ? En production autonome, une règle d'or domine toutes les autres : **chaque kilowattheure économisé coûte 4 à 5 fois moins cher que chaque kilowattheure produit et stocké en batterie !**
+Une fois maîtrisés les bases du pompage solaire au fil du soleil ([Ch. 23.2](/cours/eau-hors-reseau-plastiques)), du petit kit 12 V d'atelier ([Ch. 26.2](/cours/cuisson-sobre-froid-et-bois-energie)) et de la potabilisation d'un puits ([Ch. 26.4](/cours/eau-potable-filtration-puits-sanitaire)), comment passer à **l'échelle d'un véritable habitat** — van 4 saisons, tiny house ou maison hors-réseau ? En production autonome, une règle d'or domine toutes les autres : **chaque kilowattheure économisé coûte 4 à 5 fois moins cher que chaque kilowattheure produit et stocké en batterie !**
 
 {{figure:autonomie-solaire-eau-maison.webp|Planche 1 — Les quatre sources autonomes d'un habitat rural : toiture photovoltaïque reliée à un local technique (batteries + onduleur), récupérateur d'eau de pluie à séparateur de premières eaux vers une citerne enterrée, éolienne lointaine sur crête dégagée et petite roue micro-hydraulique sur ruisseau.|Habitat rural combinant solaire, citerne d'eau de pluie, éolien et hydroélectricité}}
 
@@ -40,7 +40,7 @@ Avant d'acheter le moindre panneau solaire, calculez votre **besoin journalier r
 
 ## 4. Produire et sécuriser son eau à l'échelle d'une maison
 
-En complément des techniques de potabilisation low-tech et de sécurité des puits détaillées au [Ch. 22.3](/cours/eau-potable-filtration-puits-sanitaire), passer d'un jardin à un **habitat complet** suppose de bien calibrer ses volumes :
+En complément des techniques de potabilisation low-tech et de sécurité des puits détaillées au [Ch. 26.4](/cours/eau-potable-filtration-puits-sanitaire), passer d'un jardin à un **habitat complet** suppose de bien calibrer ses volumes :
 
 - **Calcul réaliste de récupération d'eau de pluie** : `Volume collecté (L/an) = Surface projetée au sol de la toiture (m²) × Pluviométrie (mm/an) × 0,85`.
   - *Exemple concret* : une maison de **80 m²** en région tempérée recevant **750 mm/an** capte `80 × 750 × 0,85 =` **51 000 L/an (51 m³)**. Or une personne sobre avec **toilettes sèches** consomme **~40 à 70 L/jour** (contre **~145 L/j** en moyenne française !) — soit **~30 à 50 m³/an pour un couple** !

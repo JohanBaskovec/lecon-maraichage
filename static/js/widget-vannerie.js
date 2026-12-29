@@ -244,7 +244,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Planificateur vannerie • Chapitre 24.1</p>
+          <p class="lab-kicker">Planificateur vannerie • Chapitre 28.1</p>
           <h3>Planificateur de Vannerie : essence, trempage, brins &amp; bordure</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

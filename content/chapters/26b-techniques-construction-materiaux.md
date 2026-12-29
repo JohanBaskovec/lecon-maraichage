@@ -1,4 +1,4 @@
-Construire une maison — ou rénover durablement une cabane ou une ferme — n'a rien d'un mystère réservé aux initiés. Qu'elle soit en **brique monomur**, en **ossature bois isolée en paille**, en **terre crue** ([Ch. 24.4](/cours/terre-crue-poterie-pierre-colles)) ou détournée d'un **container maritime**, chaque technique repose sur les mêmes **8 étapes de chantier** et sur la même physique du bâtiment : **portance**, **protection contre l'eau**, **isolation `R`**, **déphasage d'été** et **perspirance**.
+Construire une maison — ou rénover durablement une cabane ou une ferme — n'a rien d'un mystère réservé aux initiés. Qu'elle soit en **brique monomur**, en **ossature bois isolée en paille**, en **terre crue** ([Ch. 28.4](/cours/terre-crue-poterie-pierre-colles)) ou détournée d'un **container maritime**, chaque technique repose sur les mêmes **8 étapes de chantier** et sur la même physique du bâtiment : **portance**, **protection contre l'eau**, **isolation `R`**, **déphasage d'été** et **perspirance**.
 
 {{figure:techniques-construction-chantier.webp|Planche 1 — Quatre grandes familles constructives côte à côte : maçonnerie de brique monomur sur soubassement pierre, ossature bois remplie de bottes de paille enduites à la chaux, mur massif en pisé sous large débord de toit, et container maritime sur pieux vissés isolé par l'intérieur.|Panorama comparatif de quatre techniques de construction de murs}}
 
@@ -7,7 +7,7 @@ Construire une maison — ou rénover durablement une cabane ou une ferme — n'
 Pour ne jamais commettre d'erreur irréversible (comme bâtir sans drainage ou isoler avant d'être hors d'eau), respectez l'enchaînement chronologique universel :
 
 1. **Étude de sol géotechnique (G1 puis G2)** : en France, la **loi ELAN** rend obligatoire une étude préalable **G1** lors de la vente d'un terrain en zone argileuse moyenne ou forte (risque de retrait-gonflement des argiles !). Une étude **G2** dimensionne ensuite précisément vos fondations avant travaux.
-2. **Implantation, terrassement & drainage** : piquetage hors gel, décapage de la terre végétale (à **sauvegarder pour votre potager**, jamais enterrée sous la maison !), tranchées de fondations et **fourreaux VRD** ([Ch. 26.4](/cours/se-raccorder-eau-electricite-assainissement)).
+2. **Implantation, terrassement & drainage** : piquetage hors gel, décapage de la terre végétale (à **sauvegarder pour votre potager**, jamais enterrée sous la maison !), tranchées de fondations et **fourreaux VRD** ([Ch. 29.4](/cours/se-raccorder-eau-electricite-assainissement)).
 3. **Fondations & soubassement** : semelles filantes béton armé hors gel (50–100 cm selon région/altitude), ou **plots béton / pieux vissés** (idéaux pour bois, tiny house ou terrain pentu sans couler des tonnes de béton !). Coupure capillaire indispensable sous les murs.
 4. **Dalle ou plancher bas** : dalle béton sur hérisson isolé, **dalle chaux-chanvre / pouzzolane** (perspirante sur sol humide ancien), ou **plancher bois ventilé** sur vide sanitaire / pilotis (évite les remontées d'eau et le radon).
 5. **Structure porteuse (gros œuvre)** : élévation des murs (maçonnerie, ossature bois, pisé, rondins, poteaux-poutres) et planchers d'étage.
@@ -53,7 +53,7 @@ ton: ochre
 titre: 3. Terre crue (pisé, bauge, torchis) & chanvre-chaux
 meta: Inertie colossale · très bas carbone
 
-- **Pisé / bauge** : terre locale compactée en coffrage ou montée par levées (voir [Ch. 24.4](/cours/terre-crue-poterie-pierre-colles)) → confort acoustique et hygrométrique incomparable, mais **faible isolation** (`R ≈ 0,5 à 0,6` pour 50 cm de pisé pur, jusqu'à `~1` pour de la bauge très fibrée) : prévoir un enduit isolant **chaux-chanvre** ou un doublage isolant en climat froid !
+- **Pisé / bauge** : terre locale compactée en coffrage ou montée par levées (voir [Ch. 28.4](/cours/terre-crue-poterie-pierre-colles)) → confort acoustique et hygrométrique incomparable, mais **faible isolation** (`R ≈ 0,5 à 0,6` pour 50 cm de pisé pur, jusqu'à `~1` pour de la bauge très fibrée) : prévoir un enduit isolant **chaux-chanvre** ou un doublage isolant en climat froid !
 - **Béton de chanvre** (`chaux + chènevotte`) : bon compromis isolant + inertie (`R ≈ 3–4` en 30 cm), perspirant et résistant au feu/rongeurs.
 - **Règle d'or** : **bonnes bottes** (socle pierre 30–50 cm) + **bon chapeau** (débord de toit ≥ 50 cm).
 

@@ -323,7 +323,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Formulateur Matériaux &amp; Colles • Chapitre 24.4</p>
+          <p class="lab-kicker">Formulateur Matériaux &amp; Colles • Chapitre 28.4</p>
           <h3>Formulateur Terre à bâtir (torchis, bauge, adobe, oya) &amp; colles naturelles</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

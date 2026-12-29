@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 610px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 610px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 72px; top: 44px;
+  width: 1016px; height: 548px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 610px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="610">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 610" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#234873"/>
+      </marker>
+    </defs>
+
+    <!-- Hauteur d'aspiration max ~7 m -->
+    <line x1="258" y1="142" x2="258" y2="332" stroke="#234873" stroke-width="2" marker-start="url(#arr-blue)" marker-end="url(#arr-blue)"/>
+    <rect x="118" y="204" width="132" height="44" rx="6" fill="#EDF3FA" stroke="#366294" stroke-width="1.2"/>
+    <text x="184" y="222" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#234873">Aspiration max</text>
+    <text x="184" y="240" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8A2D1D">≤ 7 m (physique)</text>
+
+    <!-- Tuyau PEHD bande bleue -->
+    <text x="378" y="36" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2D241C">PEHD bande bleue</text>
+    <text x="378" y="53" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Rigide anti-écrasement</text>
+    <line x1="378" y1="60" x2="395" y2="142" stroke="#5A4B3C" stroke-width="1.5"/>
+    <circle cx="395" cy="142" r="3.6" fill="#5A4B3C"/>
+
+    <!-- Pompe + manomètre -->
+    <text x="580" y="36" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2D241C">Pompe + manomètre</text>
+    <text x="580" y="53" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Enclenchement ex. 1,5–3 bar</text>
+    <line x1="580" y1="60" x2="581" y2="164" stroke="#5A4B3C" stroke-width="1.5"/>
+    <circle cx="581" cy="164" r="3.6" fill="#5A4B3C"/>
+
+    <!-- Vanne d'arrêt -->
+    <text x="772" y="72" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2D241C">Vanne d'arrêt</text>
+    <line x1="772" y1="78" x2="758" y2="198" stroke="#5A4B3C" stroke-width="1.5"/>
+    <circle cx="758" cy="198" r="3.6" fill="#5A4B3C"/>
+
+    <!-- Filasse + pâte -->
+    <text x="1032" y="102" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">Filasse + pâte</text>
+    <text x="1032" y="120" text-anchor="middle" class="sans" font-size="12.5" fill="#5C4422">Sens du vissage (laiton)</text>
+    <line x1="1014" y1="128" x2="948" y2="245" stroke="#B67A22" stroke-width="1.5"/>
+    <circle cx="948" cy="245" r="3.6" fill="#B67A22"/>
+
+    <!-- Purge hors-gel (cleanly below purge valve, zero overlap with pipe) -->
+    <text x="812" y="328" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#234873">Vanne de purge</text>
+    <text x="812" y="346" text-anchor="middle" class="sans" font-size="12.5" fill="#35587D">Point bas hors-gel</text>
+    <line x1="818" y1="308" x2="824" y2="262" stroke="#366294" stroke-width="1.5"/>
+    <circle cx="824" cy="262" r="3.6" fill="#366294"/>
+
+    <!-- Crépine / clapet (exact brass strainer) -->
+    <text x="342" y="572" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#285230">Crépine + clapet anti-retour</text>
+    <line x1="348" y1="552" x2="356" y2="466" stroke="#3D6B44" stroke-width="1.5"/>
+    <circle cx="356" cy="466" r="3.6" fill="#3D6B44"/>
+
+    <!-- Vessie eau -->
+    <text x="580" y="572" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#234873">Vessie souple (eau)</text>
+    <line x1="580" y1="552" x2="585" y2="444" stroke="#366294" stroke-width="1.5"/>
+    <circle cx="585" cy="444" r="3.6" fill="#366294"/>
+
+    <!-- Valve Schrader -->
+    <text x="875" y="424" text-anchor="start" class="serif" font-size="15.5" font-weight="700" fill="#8A2D1D">Valve d'air (Schrader)</text>
+    <text x="875" y="443" text-anchor="start" class="sans" font-size="13" font-weight="700" fill="#8A2D1D">P_air = P_encl. − 0,2 bar</text>
+    <text x="875" y="460" text-anchor="start" class="sans" font-size="12.5" fill="#6A332A">Circuit vidé &amp; hors tension !</text>
+    <line x1="868" y1="432" x2="800" y2="432" stroke="#A63F2B" stroke-width="1.6"/>
+    <circle cx="800" cy="432" r="3.6" fill="#A63F2B"/>
+
+    <!-- Coussin d'air -->
+    <text x="875" y="538" text-anchor="start" class="serif" font-size="14.5" font-weight="700" fill="#5A4B3C">Coussin d'air</text>
+    <text x="875" y="555" text-anchor="start" class="sans" font-size="12.5" fill="#5A4B3C">Évite l'effet « mitraillette »</text>
+    <line x1="868" y1="542" x2="744" y2="452" stroke="#5A4B3C" stroke-width="1.4"/>
+    <circle cx="744" cy="452" r="3.5" fill="#5A4B3C"/>
+  </svg>
+</div>
+</body>
+</html>

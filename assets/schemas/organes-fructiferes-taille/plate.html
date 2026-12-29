@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 602px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate { position: relative; width: 1160px; height: 602px; background: #FAF7F0; }
+.art {
+  position: absolute; left: 0; top: 0;
+  width: 1160px; height: 602px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 602px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1160" data-height="602">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 602" xmlns="http://www.w3.org/2000/svg">
+    <!-- Acrotony upward sap flow arrow beside vertical shoot -->
+    <g stroke="#A63F2B" stroke-width="2.4" fill="none">
+      <path d="M 148 330 L 188 152"/>
+      <polygon points="190,144 181,156 194,159" fill="#A63F2B" stroke="none"/>
+    </g>
+    <rect x="16" y="138" width="152" height="44" rx="7" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.4"/>
+    <text x="92" y="157" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#8C3B2B">↑ Sève rapide</text>
+    <text x="92" y="175" text-anchor="middle" class="sans" font-size="12.5" fill="#7F2A1B">Acrotonie = bois</text>
+
+    <!-- 1. Œil à bois -->
+    <rect x="306" y="42" width="194" height="54" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.5"/>
+    <text x="403" y="65" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#2D241C">Œil à bois</text>
+    <text x="403" y="86" text-anchor="middle" class="sans" font-size="13.5" fill="#5A4B3C">Étroit · pointu · plaqué</text>
+    <line x1="306" y1="74" x2="239" y2="102" stroke="#5A4B3C" stroke-width="1.8"/>
+    <circle cx="239" cy="102" r="4.2" fill="#5A4B3C"/>
+
+    <!-- 2. Dard -->
+    <rect x="316" y="142" width="186" height="54" rx="8" fill="#FBF3E2" stroke="#BC852E" stroke-width="1.5"/>
+    <text x="409" y="165" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#7A4F10">Dard (éperon)</text>
+    <text x="409" y="186" text-anchor="middle" class="sans" font-size="13.5" fill="#5C4422">Futur bouton à fleur</text>
+    <line x1="409" y1="196" x2="409" y2="254" stroke="#B67A22" stroke-width="1.8"/>
+    <circle cx="409" cy="254" r="4.2" fill="#B67A22"/>
+
+    <!-- 3. Bouton à fleur -->
+    <rect x="342" y="458" width="218" height="54" rx="8" fill="#EDF3EC" stroke="#4B7650" stroke-width="1.5"/>
+    <text x="451" y="481" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#26482B">Bouton à fleur</text>
+    <text x="451" y="502" text-anchor="middle" class="sans" font-size="13.5" fill="#3B593F">Gros · arrondi · duveteux</text>
+    <polyline points="486,458 528,412 544,376" fill="none" stroke="#3D6B44" stroke-width="1.8"/>
+    <circle cx="544" cy="376" r="4.2" fill="#3D6B44"/>
+
+    <!-- 4. Lambourde & bourse -->
+    <rect x="540" y="34" width="234" height="58" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.6"/>
+    <text x="657" y="58" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#26482B">✓ Lambourde &amp; bourse</text>
+    <text x="657" y="80" text-anchor="middle" class="sans" font-size="13.5" fill="#2F5938">Ridée · annelée · intouchable</text>
+    <line x1="657" y1="92" x2="672" y2="178" stroke="#2F5938" stroke-width="1.8"/>
+    <circle cx="672" cy="178" r="4.2" fill="#2F5938"/>
+
+    <!-- Slowed sap arcure arrow along horizontal branch -->
+    <g stroke="#2F5938" stroke-width="2.2" fill="none">
+      <path d="M 456 320 Q 590 278 730 302"/>
+      <polygon points="738,304 726,296 725,308" fill="#2F5938" stroke="none"/>
+    </g>
+    <rect x="518" y="294" width="176" height="24" rx="5" fill="rgba(237,243,236,0.92)" stroke="#4B7650" stroke-width="1"/>
+    <text x="606" y="310" text-anchor="middle" class="sans" font-size="12.8" font-weight="700" fill="#26482B">Arcure → sève freinée</text>
+
+    <!-- 5. Brindille couronnée -->
+    <rect x="832" y="16" width="244" height="56" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.6"/>
+    <text x="954" y="40" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#26482B">✓ Brindille couronnée</text>
+    <text x="954" y="61" text-anchor="middle" class="sans" font-size="13.5" fill="#2F5938">Ne jamais couper la pointe !</text>
+    <line x1="948" y1="72" x2="932" y2="96" stroke="#2F5938" stroke-width="1.8"/>
+    <circle cx="932" cy="96" r="4.2" fill="#2F5938"/>
+
+    <!-- 6. Coupe hors bourrelet -->
+    <rect x="920" y="218" width="224" height="58" rx="8" fill="#FBF3E2" stroke="#BC852E" stroke-width="1.5"/>
+    <text x="1032" y="242" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#7A4F10">Coupe hors bourrelet</text>
+    <text x="1032" y="264" text-anchor="middle" class="sans" font-size="13.5" fill="#5C4422">Biseau net · sans chicot</text>
+    <polyline points="1032,276 1054,344 1038,416" fill="none" stroke="#B67A22" stroke-width="1.8"/>
+    <circle cx="1038" cy="416" r="4.2" fill="#B67A22"/>
+
+    <!-- 7. Bouquet de mai (cerisier / prunier) -->
+    <rect x="900" y="492" width="244" height="58" rx="8" fill="#EDF3FA" stroke="#366294" stroke-width="1.5"/>
+    <text x="1022" y="516" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#2A466D">Bouquet de mai (noyaux)</text>
+    <text x="1022" y="538" text-anchor="middle" class="sans" font-size="13.5" fill="#35587D">Rosette de fleurs · taille en vert</text>
+    <line x1="900" y1="518" x2="848" y2="478" stroke="#366294" stroke-width="1.8"/>
+    <circle cx="848" cy="478" r="4.2" fill="#366294"/>
+  </svg>
+</div>
+</body>
+</html>

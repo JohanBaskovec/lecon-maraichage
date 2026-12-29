@@ -112,7 +112,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Physique du bâtiment • Chapitre 26.2</p>
+        <p class="lab-kicker">Physique du bâtiment • Chapitre 29.2</p>
         <h3>Calculateur de paroi : résistance R, coefficient U, déphasage d'été &amp; Sd</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

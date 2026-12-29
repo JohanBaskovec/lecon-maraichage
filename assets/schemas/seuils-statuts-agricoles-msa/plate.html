@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 610px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 610px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.42) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 10px; top: 38px; width: 1140px; height: 489px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 610px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="610">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 610" xmlns="http://www.w3.org/2000/svg">
+    <!-- Top spatial tags pointing to the 3 ascending scales -->
+    <g>
+      <rect x="26" y="14" width="248" height="48" rx="6" fill="#FAF7F0" fill-opacity="0.94" stroke="#8C7A64" stroke-width="1.3"/>
+      <text x="150" y="34" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Particulier (jardin)</text>
+      <text x="150" y="52" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Surplus ponctuel · domicile</text>
+      <line x1="150" y1="62" x2="178" y2="176" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="178" cy="176" r="4" fill="#5A4B3C"/>
+    </g>
+
+    <g>
+      <rect x="372" y="14" width="276" height="48" rx="6" fill="#FBF4E4" fill-opacity="0.95" stroke="#B67A22" stroke-width="1.3"/>
+      <text x="510" y="34" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">2. Cotisant solidaire MSA</text>
+      <text x="510" y="52" text-anchor="middle" class="sans" font-size="12.5" fill="#5C4422">¼ à &lt; 1 SMA · 150–1 199 h/an</text>
+      <line x1="510" y1="62" x2="545" y2="215" stroke="#B67A22" stroke-width="1.5"/>
+      <circle cx="545" cy="215" r="4" fill="#B67A22"/>
+    </g>
+
+    <g>
+      <rect x="758" y="14" width="376" height="48" rx="6" fill="#EEF4EC" fill-opacity="0.95" stroke="#3D6B44" stroke-width="1.4"/>
+      <text x="946" y="34" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#26482B">3. Chef d'exploitation MSA</text>
+      <text x="946" y="52" text-anchor="middle" class="sans" font-size="12.5" fill="#3B593F">≥ 1 SMA · ≥ 1 200 h/an · ou ≥ 800 SMIC</text>
+      <line x1="895" y1="62" x2="862" y2="128" stroke="#3D6B44" stroke-width="1.5"/>
+      <circle cx="862" cy="128" r="4" fill="#3D6B44"/>
+      <line x1="1025" y1="62" x2="1045" y2="125" stroke="#3D6B44" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <circle cx="1045" cy="125" r="3.5" fill="#3D6B44"/>
+    </g>
+
+    <!-- Spatial pointer to Bio ledger & leaves in foreground bottom-right -->
+    <g>
+      <rect x="526" y="452" width="234" height="48" rx="6" fill="#EEF4EC" fill-opacity="0.95" stroke="#3D6B44" stroke-width="1.3"/>
+      <text x="643" y="472" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">Certification Bio (AB)</text>
+      <text x="643" y="490" text-anchor="middle" class="sans" font-size="12" fill="#3B593F">Agence Bio + OC · 2 ans conv.</text>
+      <line x1="760" y1="474" x2="852" y2="452" stroke="#3D6B44" stroke-width="1.5"/>
+      <circle cx="852" cy="452" r="4" fill="#3D6B44"/>
+    </g>
+
+    <!-- Graduated horizontal MSA threshold ruler at bottom -->
+    <g transform="translate(26, 534)">
+      <!-- Segment 1: Particulier -->
+      <rect x="0" y="16" width="328" height="14" rx="4" fill="#E3DACB" stroke="#8C7A64" stroke-width="1"/>
+      <!-- Segment 2: Cotisant solidaire -->
+      <rect x="334" y="16" width="360" height="14" rx="4" fill="#F2DFB8" stroke="#B67A22" stroke-width="1"/>
+      <!-- Segment 3: Chef d'exploitation -->
+      <rect x="700" y="16" width="408" height="14" rx="4" fill="#CFE2CE" stroke="#3D6B44" stroke-width="1"/>
+      <!-- Arrow tip right -->
+      <polygon points="1108,13 1122,23 1108,33" fill="#3D6B44"/>
+
+      <!-- Threshold ticks -->
+      <line x1="331" y1="4" x2="331" y2="40" stroke="#A63F2B" stroke-width="2.2"/>
+      <text x="331" y="0" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#8C3B2B">¼ SMA · 150 h</text>
+
+      <line x1="697" y1="4" x2="697" y2="40" stroke="#26482B" stroke-width="2.2"/>
+      <text x="697" y="0" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#26482B">1 SMA · 1 200 h</text>
+
+      <!-- Compact axis captions under each band -->
+      <text x="164" y="54" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#5A4B3C">✗ Zéro vente régulière (ni auto-entrepreneur)</text>
+      <text x="514" y="54" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#7A4F10">✓ SIRET légal · ⚠ sans retraite ni maladie MSA</text>
+      <text x="904" y="54" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#26482B">✓ Droits MSA complets · Micro-BA (−87 %) / Réel</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

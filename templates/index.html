@@ -58,9 +58,9 @@
         <p>Semis, plantations, récoltes illustrés par climat + export calendrier .ics annuel.</p>
       </a>
       <a class="toolbox-card" href="/legumes">
-        <span class="toolbox-badge">48 fiches</span>
+        <span class="toolbox-badge">60 fiches</span>
         <h3>Répertoire des légumes</h3>
-        <p>48 légumes, vivaces, aromatiques et petits fruits illustrés, filtrables par mois, famille et climat.</p>
+        <p>60 légumes, vivaces, aromatiques, céréales et oléagineux illustrés, filtrables par mois, famille et climat.</p>
       </a>
       <a class="toolbox-card" href="/fruits">
         <span class="toolbox-badge">40 fiches</span>
@@ -68,9 +68,9 @@
         <p>Petits fruits, lianes, arbres à pépins, noyaux, méditerranéens, agrumes et fruits à coque illustrés.</p>
       </a>
       <a class="toolbox-card" href="/animaux">
-        <span class="toolbox-badge">38 fiches</span>
+        <span class="toolbox-badge">42 fiches</span>
         <h3>Répertoire des animaux</h3>
-        <p>Basse-cour, ruminants, traction, pollinisateurs, auxiliaires et ravageurs : espace, rôle, fumier et loi.</p>
+        <p>Basse-cour, ruminants, porc plein air, étang, traction, pollinisateurs, auxiliaires et ravageurs.</p>
       </a>
       <a class="toolbox-card" href="/plantes-sauvages">
         <span class="toolbox-badge">39 fiches</span>
@@ -80,17 +80,17 @@
       <a class="toolbox-card" href="/diagnostic">
         <span class="toolbox-badge badge-sos">SOS Terrain</span>
         <h3>Assistant diagnostic</h3>
-        <p>Guide pas à pas en 3 clics + 40 fiches illustrées (maladies, pépinière, vivaces, alliés).</p>
+        <p>Guide pas à pas en 3 clics + 56 fiches illustrées (potager, verger bio, ravageurs émergents, alliés).</p>
       </a>
       <a class="toolbox-card" href="/fiches">
         <span class="toolbox-badge">PDF / A4</span>
-        <h3>12 fiches imprimables</h3>
-        <p>Rotation 4 ans, bio-indicatrices, VESS, greffage, PNPP, bilan NPK et sécurité pH 4,6.</p>
+        <h3>22 fiches imprimables</h3>
+        <p>Rotation, verger, vivrier, foncier, forêt, élevage, conserves pH 4,6, habitat, atelier &amp; secours.</p>
       </a>
       <a class="toolbox-card" href="/examen">
         <span class="toolbox-badge">Diplôme A4</span>
         <h3>Grand Examen Final</h3>
-        <p>30 questions sur les 25 modules pour décrocher votre certificat imprimable « Maître du Sol Vivant ».</p>
+        <p>32 questions sur les 32 modules pour décrocher votre certificat imprimable « Maître du Sol Vivant ».</p>
       </a>
       <a class="toolbox-card" href="/defi">
         <span class="toolbox-badge">Simulateur</span>
@@ -98,7 +98,7 @@
         <p>Pilotez 4 planches de janvier à décembre : sol, eau, biodiversité et récoltes face aux aléas.</p>
       </a>
       <a class="toolbox-card" href="/ateliers">
-        <span class="toolbox-badge">90 outils</span>
+        <span class="toolbox-badge">130 outils</span>
         <h3>Ateliers &amp; calculateurs</h3>
         <p>Index filtrable de tous les simulateurs, laboratoires visuels et calculateurs du cours.</p>
       </a>
@@ -118,7 +118,7 @@
         <p class="eyebrow">Le parcours complet</p>
         <h2>Programme en {{ modules.len() }} modules</h2>
         <p class="section-desc">
-          {% if published_count == total_chapters_count %}{{ published_count }} chapitres complets{% else %}{{ published_count }} chapitres complets publiés sur {{ total_chapters_count }}{% endif %} — organisés en 4 cycles progressifs avec planches naturalistes, schémas scientifiques, ateliers interactifs et contrôles de connaissances.
+          {% if published_count == total_chapters_count %}{{ published_count }} chapitres complets{% else %}{{ published_count }} chapitres complets publiés sur {{ total_chapters_count }}{% endif %} — organisés en 5 cycles progressifs avec planches naturalistes, schémas scientifiques, ateliers interactifs et contrôles de connaissances.
         </p>
       </div>
       <div class="progress-pill-box" id="home-progress-summary" data-published-count="{{ published_count }}">
@@ -131,11 +131,12 @@
     </header>
 
     <div class="cycle-filter-bar" role="group" aria-label="Filtrer le programme par cycle">
-      <button type="button" class="pill-btn is-active" aria-pressed="true" data-cycle-filter="all">Tout le parcours (25 modules)</button>
+      <button type="button" class="pill-btn is-active" aria-pressed="true" data-cycle-filter="all">Tout le parcours ({{ modules.len() }} modules)</button>
       <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="1">Cycle 1 · Premiers pas (M1–M8)</button>
-      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="2">Cycle 2 · Vers l'autonomie (M9–M11)</button>
-      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="3">Cycle 3 · Micro-ferme &amp; animaux (M12–M21)</button>
-      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="4">Cycle 4 · Autonomie &amp; faire soi-même (M22–M25)</button>
+      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="2">Cycle 2 · Résilience (M9–M11)</button>
+      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="3">Cycle 3 · Verger, vivrier &amp; micro-ferme (M12–M23)</button>
+      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="4">Cycle 4 · Forêt, eau &amp; élevage (M24–M25)</button>
+      <button type="button" class="pill-btn" aria-pressed="false" data-cycle-filter="5">Cycle 5 · Autonomie, habitat &amp; sécurité (M26–M32)</button>
     </div>
 
     <div class="modules-list">
@@ -152,28 +153,36 @@
       <div class="cycle-banner" data-cycle-banner="2">
         <span class="cycle-tag">Cycle 2 • Modules 9 à 11</span>
         <div>
-          <h3>Vers l'autonomie, l'esprit critique et la résilience</h3>
-          <p>Vivaces, mottes pressées, mythes passés au tamis scientifique, aléas climatiques, lactofermentation et chronique d'une première saison réelle.</p>
+          <h3>Résilience, esprit critique &amp; première saison</h3>
+          <p>Vivaces, mottes pressées, mythes et écoles agronomiques passés au tamis scientifique, aléas climatiques, lactofermentation et chronique d'une première saison réelle.</p>
         </div>
       </div>
       {% else if module.number == 12 %}
       <div class="cycle-banner" data-cycle-banner="3">
-        <span class="cycle-tag">Cycle 3 • Modules 12 à 21</span>
+        <span class="cycle-tag">Cycle 3 • Modules 12 à 23</span>
         <div>
-          <h3>Maîtrise technique, micro-ferme &amp; animaux au jardin</h3>
-          <p>Spécialisation par famille, hiver et serre froide, semences, irrigation technique, économie, mécanisation raisonnée, greffage, microbiologie, low-tech et élevage paysan (fumiers, basse-cour, lait, laine, abeilles, traction animale &amp; réglementation).</p>
+          <h3>Maîtrise végétale, verger, vivrier, micro-ferme &amp; foncier</h3>
+          <p>Sols difficiles et urbains, spécialisation par famille, hiver, balcon, micropousses, fleurs/PPAM, arboriculture fruitière complète, cultures vivrières (calories/céréales/secs/huiles), climats extrêmes, greffage, microbiologie, micro-ferme, droit rural/foncier/MSA et transformation complète.</p>
         </div>
       </div>
-      {% else if module.number == 22 %}
+      {% else if module.number == 24 %}
       <div class="cycle-banner" data-cycle-banner="4">
-        <span class="cycle-tag">Cycle 4 • Modules 22 à 25</span>
+        <span class="cycle-tag">Cycle 4 • Modules 24 à 25</span>
         <div>
-          <h3>Autonomie complète &amp; savoir-faire paysans (tout faire soi-même)</h3>
-          <p>Maîtrise du feu et réchauds, cuisson sobre, biochar, eau potable et puits, beurre/crème/fromages, pain au levain, savon à froid, cueillette sauvage sûre, vannerie, outils en bois vert et forge, cordages, laine, terre crue, météo et autonomie réaliste.</p>
+          <h3>Écosystème élargi : forêt paysanne, hydrologie &amp; élevage</h3>
+          <p>Sylviculture paysanne et trognes, bûcheronnage sûr, fauchage à la faux, plessage de haie, mares et hydrologie keyline, puis élevage paysan complet (fumiers, basse-cour, ruminants, porc plein air, pisciculture/aquaponie, apiculture, traction, santé animale/Varroa, salaison/tannage &amp; réglementation).</p>
+        </div>
+      </div>
+      {% else if module.number == 26 %}
+      <div class="cycle-banner" data-cycle-banner="5">
+        <span class="cycle-tag">Cycle 5 • Modules 26 à 32</span>
+        <div>
+          <h3>Autonomie complète : énergie, cuisine, artisanat, habitat, atelier &amp; sécurité</h3>
+          <p>Feu et réchauds, solaire thermique et poêle de masse, eau potable et puits, laiterie, levain, savonnerie, cueillette sauvage, vannerie, bois vert et forge, terre crue, habitat autonome, bricolage pratique (électricité, plomberie, charpente, soudure, rénovation ancienne), ergonomie, premiers secours et bilan réaliste de l'autonomie.</p>
         </div>
       </div>
       {% endif %}
-      <section class="module-block" data-cycle="{% if module.number <= 8 %}1{% else if module.number <= 11 %}2{% else if module.number <= 21 %}3{% else %}4{% endif %}" aria-labelledby="mod-{{ module.id }}">
+      <section class="module-block" data-cycle="{% if module.number <= 8 %}1{% else if module.number <= 11 %}2{% else if module.number <= 23 %}3{% else if module.number <= 25 %}4{% else %}5{% endif %}" aria-labelledby="mod-{{ module.id }}">
         <div class="module-head">
           <span class="module-number">Module {{ module.number }}</span>
           <div>

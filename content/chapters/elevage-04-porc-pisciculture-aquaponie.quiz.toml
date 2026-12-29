@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 25.4 — Porc plein air, pisciculture d'étang & aquaponie"
+intro = "Cinq questions de terrain et d'esprit critique sur la biosécurité porcine (PPA/trichine), l'étang extensif et les réalités chimiques de l'aquaponie."
+
+[[questions]]
+id = "elev4-q1"
+kind = "choice"
+image = "porc-plein-air-etang-aquaponie.webp"
+prompt = "En France, quelle règle sanitaire s'applique impérativement dès le premier porc élevé en plein air face à la Peste Porcine Africaine (PPA) et à la trichine ?"
+options = [
+  "Aucune démarche en dessous de 5 porcs en autoconsommation familiale",
+  "Déclaration EDE dès 1 porc, double clôture anti-sangliers, interdiction absolue des eaux grasses contenant de la viande, et dépistage obligatoire de la trichine",
+  "Il suffit de nourrir le porc avec les restes de charcuterie du foyer bien cuits",
+  "Un simple fil électrique à 50 cm de haut suffit en bordure de forêt"
+]
+correct_index = 1
+explanation = "La biosécurité porcine est tolérance zéro en France : EDE dès 1 porc, double barrière anti-sangliers, zéro déchets de cuisine carnés (vecteur majeur de la PPA), et analyse trichine indispensable sur porc plein air !"
+
+[[questions]]
+id = "elev4-q2"
+kind = "choice"
+image = "porc-plein-air-etang-aquaponie.webp"
+prompt = "Pourquoi un porc élevé en plein air a-t-il absolument besoin d'une souille boueuse à l'ombre durant l'été ?"
+options = [
+  "Parce qu'il aime simplement salir son pelage",
+  "Parce qu'il ne possède presque aucune glande sudoripare fonctionnelle (il ne transpire pas) : la boue le refroidit par évaporation et protège sa peau du soleil",
+  "Pour digérer les glands qu'il mange à l'automne",
+  "Pour éviter de boire de l'eau propre à l'abreuvoir"
+]
+correct_index = 1
+explanation = "Le porc ne transpire pas ! En canicule, une souille boueuse ombragée évite le coup de chaleur mortel et protège sa peau des UV et des insectes piqueurs."
+
+[[questions]]
+id = "elev4-q3"
+kind = "choice"
+prompt = "Quelle est la principale vulnérabilité technique quotidienne d'un système aquaponique en circuit fermé par rapport à un étang extensif naturel ?"
+options = [
+  "L'aquaponie consomme 10 fois plus d'eau qu'un potager arrosé au tuyau",
+  "Une dépendance électrique 24 h/24 (2 à 3 h de panne de pompe/bulleur par temps chaud asphyxient les poissons), un compromis pH étroit (6,8–7,0) et des carences Fe/K/Ca sur fruits",
+  "Les bactéries Nitrosomonas et Nitrobacter détruisent les racines des laitues",
+  "Il est impossible d'y cultiver des laitues ou du basilic"
+]
+correct_index = 1
+explanation = "L'aquaponie économise ~85–90 % d'eau et produit bien des légumes-feuilles, mais dépend 24 h/24 d'électricité/secours, exige un pilotage fin du pH (~6,8–7,0) et un apport extérieur d'aliment pour les poissons."
+
+[[questions]]
+id = "elev4-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : On peut élever facilement des truites toute l'année dans un petit étang argileux clos dont l'eau calme monte à 24 °C l'été."
+answer = false
+explanation = "Faux ! Les truites exigent impérativement une eau vive, courante, très oxygénée et fraîche (< 18 °C). En étang calme tempéré, on élève des espèces rustiques comme la carpe, la tanche et le gardon (~150–300 kg/ha)."
+
+[[questions]]
+id = "elev4-q5"
+kind = "order"
+prompt = "Replacez dans le bon ordre biochimique les 4 étapes du cycle de l'azote en aquaponie :"
+steps = [
+  "Les poissons nourris excrètent de l'ammoniac / ammonium (NH₃ / NH₄⁺) dans le bassin",
+  "Les bactéries aérobies Nitrosomonas oxydent l'ammonium en nitrites (NO₂⁻, encore très toxiques)",
+  "Les bactéries Nitrobacter transforment les nitrites en nitrates (NO₃⁻), peu toxiques pour les poissons",
+  "Les racines des légumes-feuilles absorbent les nitrates et le siphon cloche renvoie une eau filtrée et réoxygénée"
+]
+explanation = "Sans cette double chaîne bactérienne aérobie (qui met 4–6 semaines à s'établir lors du cyclage !), ammoniac et nitrites empoisonnent rapidement les poissons."

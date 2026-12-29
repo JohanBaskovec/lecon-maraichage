@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 590px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 590px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.42) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 10px; top: 38px; width: 1140px; height: 500px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 590px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="590">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 590" xmlns="http://www.w3.org/2000/svg">
+    <!-- Top spatial point labels anchored directly to each vessel -->
+    <!-- 1. Kéfir d'eau -->
+    <g>
+      <rect x="34" y="16" width="214" height="48" rx="6" fill="#EDF3FA" fill-opacity="0.95" stroke="#366294" stroke-width="1.2"/>
+      <text x="141" y="36" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#234366">Kéfir d'eau (tibicos)</text>
+      <text x="141" y="54" text-anchor="middle" class="sans" font-size="12" fill="#2F547C">20–25 °C · pH &lt; 4,2</text>
+      <line x1="148" y1="64" x2="152" y2="162" stroke="#366294" stroke-width="1.5"/>
+      <circle cx="152" cy="162" r="4" fill="#366294"/>
+    </g>
+
+    <!-- 2. Kombucha -->
+    <g>
+      <rect x="266" y="16" width="208" height="48" rx="6" fill="#FBF4E4" fill-opacity="0.95" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="370" y="36" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7A4F10">Kombucha (SCOBY)</text>
+      <text x="370" y="54" text-anchor="middle" class="sans" font-size="12" fill="#5C4422">O₂ requis · pH 2,8–3,5</text>
+      <line x1="356" y1="64" x2="348" y2="128" stroke="#B67A22" stroke-width="1.5"/>
+      <circle cx="348" cy="128" r="4" fill="#B67A22"/>
+    </g>
+
+    <!-- 3. Bière paysanne (offset right of tall airlock) -->
+    <g>
+      <rect x="598" y="16" width="222" height="48" rx="6" fill="#EFEAE1" fill-opacity="0.95" stroke="#5A4B3C" stroke-width="1.2"/>
+      <text x="709" y="36" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2D241C">Bière paysanne</text>
+      <text x="709" y="54" text-anchor="middle" class="sans" font-size="12" fill="#5A4B3C">Barboteur CO₂ · 18–22 °C</text>
+      <line x1="598" y1="42" x2="555" y2="88" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="555" cy="88" r="4" fill="#5A4B3C"/>
+    </g>
+
+    <!-- 4. Tempeh & Tofu -->
+    <g>
+      <rect x="646" y="110" width="226" height="48" rx="6" fill="#EEF4EC" fill-opacity="0.95" stroke="#3D6B44" stroke-width="1.3"/>
+      <text x="759" y="130" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#26482B">Tempeh &amp; Tofu</text>
+      <text x="759" y="148" text-anchor="middle" class="sans" font-size="12" fill="#3B593F">Rhizopus 30–32 °C · MgCl₂</text>
+      <line x1="759" y1="158" x2="762" y2="232" stroke="#3D6B44" stroke-width="1.5"/>
+      <circle cx="762" cy="232" r="4" fill="#3D6B44"/>
+      <line x1="816" y1="158" x2="824" y2="305" stroke="#3D6B44" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <circle cx="824" cy="305" r="3.5" fill="#3D6B44"/>
+    </g>
+
+    <!-- 5. Koji & Miso -->
+    <g>
+      <rect x="908" y="16" width="226" height="48" rx="6" fill="#FDF1ED" fill-opacity="0.95" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="1021" y="36" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7F2A1B">Koji &amp; Miso paysan</text>
+      <text x="1021" y="54" text-anchor="middle" class="sans" font-size="12" fill="#6E2E20">A. oryzae · sel 5–13 %</text>
+      <line x1="988" y1="64" x2="972" y2="296" stroke="#A63F2B" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <circle cx="972" cy="296" r="3.5" fill="#A63F2B"/>
+      <line x1="1044" y1="64" x2="1050" y2="188" stroke="#A63F2B" stroke-width="1.5"/>
+      <circle cx="1050" cy="188" r="4" fill="#A63F2B"/>
+    </g>
+
+    <!-- Bottom spatial parameter ruler aligned directly under the 5 counter stations -->
+    <g transform="translate(20, 446)">
+      <!-- Axis line -->
+      <line x1="16" y1="10" x2="1104" y2="10" stroke="#8C7A64" stroke-width="1.8"/>
+      <polygon points="1104,5 1116,10 1104,15" fill="#8C7A64"/>
+
+      <!-- 1. Kéfir -->
+      <circle cx="132" cy="10" r="5" fill="#366294"/>
+      <text x="132" y="38" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#234366">24–48 h</text>
+      <text x="132" y="58" text-anchor="middle" class="sans" font-size="12" fill="#5A4B3C">Eau minéralisée + 5 % sucre</text>
+      <text x="132" y="76" text-anchor="middle" class="sans" font-size="11.8" font-weight="600" fill="#8C3B2B">⚠ F2 bouteille pression</text>
+
+      <!-- 2. Kombucha -->
+      <circle cx="330" cy="10" r="5" fill="#B67A22"/>
+      <text x="330" y="38" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">7–14 jours</text>
+      <text x="330" y="58" text-anchor="middle" class="sans" font-size="12" fill="#5A4B3C">Thé + 7 % sucre + 15 % starter</text>
+      <text x="330" y="76" text-anchor="middle" class="sans" font-size="11.8" font-weight="600" fill="#8C3B2B">⚠ Alcool résiduel 0,5–2 %</text>
+
+      <!-- 3. Bière -->
+      <circle cx="536" cy="10" r="5" fill="#5A4B3C"/>
+      <text x="536" y="38" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#2D241C">2–4 semaines</text>
+      <text x="536" y="58" text-anchor="middle" class="sans" font-size="12" fill="#5A4B3C">Empâtage 65–68 °C · houblon</text>
+      <text x="536" y="76" text-anchor="middle" class="sans" font-size="11.8" font-weight="600" fill="#8C3B2B">⚠ Resucrage 5–7 g/L max</text>
+
+      <!-- 4. Tempeh / Tofu -->
+      <circle cx="766" cy="10" r="5" fill="#3D6B44"/>
+      <text x="766" y="38" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">36–48 h (30 °C)</text>
+      <text x="766" y="58" text-anchor="middle" class="sans" font-size="12" fill="#5A4B3C">Décortiqué · vinaigre · aéré</text>
+      <text x="766" y="76" text-anchor="middle" class="sans" font-size="11.8" font-weight="600" fill="#8C3B2B">✗ Jeter si NH₃ / gluant</text>
+
+      <!-- 5. Koji / Miso -->
+      <circle cx="1002" cy="10" r="5" fill="#A63F2B"/>
+      <text x="1002" y="38" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7F2A1B">3–18 mois</text>
+      <text x="1002" y="58" text-anchor="middle" class="sans" font-size="12" fill="#5A4B3C">Amylases &amp; protéases (umami)</text>
+      <text x="1002" y="76" text-anchor="middle" class="sans" font-size="11.8" font-weight="600" fill="#26482B">✓ Lest 100 % → tamari</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

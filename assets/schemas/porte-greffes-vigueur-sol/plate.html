@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 630px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate { position: relative; width: 1160px; height: 630px; background: #FAF7F0; }
+.art {
+  position: absolute; left: 16px; top: 0;
+  width: 1140px; height: 630px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 630px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1160" data-height="630">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 630" xmlns="http://www.w3.org/2000/svg">
+    <!-- Vertical height ruler on far left (ground at y=476, 1m ≈ 53px) -->
+    <g stroke="#7A6A58" stroke-width="1.5">
+      <line x1="48" y1="52" x2="48" y2="476"/>
+      <line x1="42" y1="476" x2="56" y2="476"/>
+      <line x1="42" y1="370" x2="54" y2="370"/>
+      <line x1="42" y1="264" x2="54" y2="264"/>
+      <line x1="42" y1="158" x2="54" y2="158"/>
+      <line x1="42" y1="52" x2="54" y2="52"/>
+    </g>
+    <g class="sans" font-size="13.5" font-weight="700" fill="#5A4B3C" text-anchor="end">
+      <text x="38" y="480">0 m</text>
+      <text x="38" y="374">2 m</text>
+      <text x="38" y="268">4 m</text>
+      <text x="38" y="162">6 m</text>
+      <text x="38" y="56">8 m</text>
+    </g>
+    <!-- Subtle dashed height guides -->
+    <g stroke="#C8B9A2" stroke-width="1" stroke-dasharray="5,5">
+      <line x1="56" y1="370" x2="108" y2="370"/>
+      <line x1="56" y1="264" x2="310" y2="264"/>
+      <line x1="56" y1="158" x2="535" y2="158"/>
+      <line x1="56" y1="52" x2="860" y2="52"/>
+    </g>
+
+    <!-- Gardener scale tag -->
+    <rect x="64" y="330" width="66" height="24" rx="5" fill="rgba(250,247,240,0.92)" stroke="#B7A892" stroke-width="1"/>
+    <text x="97" y="346" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#5A4B3C">1,75 m</text>
+    <line x1="97" y1="354" x2="97" y2="376" stroke="#7A6A58" stroke-width="1.4"/>
+    <circle cx="97" cy="376" r="3" fill="#7A6A58"/>
+
+    <!-- Tree 1: M9 Nain -->
+    <rect x="86" y="218" width="184" height="58" rx="8" fill="#FBF3E2" stroke="#BC852E" stroke-width="1.5"/>
+    <text x="178" y="242" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#7A4F10">M9 · Nain</text>
+    <text x="178" y="264" text-anchor="middle" class="sans" font-size="13.5" fill="#5C4422">2–2,5 m · tuteur · An 2</text>
+    <line x1="178" y1="276" x2="178" y2="308" stroke="#B67A22" stroke-width="1.8"/>
+    <circle cx="178" cy="308" r="4" fill="#B67A22"/>
+
+    <!-- Tree 2: MM106 Demi-vigueur -->
+    <rect x="242" y="138" width="214" height="58" rx="8" fill="#EDF3EC" stroke="#4B7650" stroke-width="1.5"/>
+    <text x="349" y="162" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#26482B">MM106 · Demi-vigueur</text>
+    <text x="349" y="184" text-anchor="middle" class="sans" font-size="13.5" fill="#3B593F">3,5–4,5 m · autonome · An 3–4</text>
+    <line x1="349" y1="196" x2="349" y2="270" stroke="#3D6B44" stroke-width="1.8"/>
+    <circle cx="349" cy="270" r="4" fill="#3D6B44"/>
+
+    <!-- Tree 3: MM111 Vigoureux -->
+    <rect x="466" y="72" width="222" height="58" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.5"/>
+    <text x="577" y="96" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#2D241C">MM111 · Vigoureux</text>
+    <text x="577" y="118" text-anchor="middle" class="sans" font-size="13.5" fill="#5A4B3C">4,5–5,5 m · sol sec · An 4–5</text>
+    <line x1="577" y1="130" x2="577" y2="192" stroke="#5A4B3C" stroke-width="1.8"/>
+    <circle cx="577" cy="192" r="4" fill="#5A4B3C"/>
+
+    <!-- Tree 4: Franc Haute-tige -->
+    <rect x="658" y="12" width="228" height="58" rx="8" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.5"/>
+    <text x="772" y="36" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#8C3B2B">Franc · Haute-tige</text>
+    <text x="772" y="58" text-anchor="middle" class="sans" font-size="13.5" fill="#7F2A1B">7–9 m · 80 ans · An 7–10</text>
+    <polyline points="886,41 914,41 914,68" fill="none" stroke="#A63F2B" stroke-width="1.8"/>
+    <circle cx="914" cy="68" r="4" fill="#A63F2B"/>
+
+    <!-- Subterranean root depth indicators -->
+    <rect x="74" y="576" width="228" height="40" rx="7" fill="rgba(250,247,240,0.93)" stroke="#BC852E" stroke-width="1.3"/>
+    <text x="188" y="601" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#7A4F10">Racines superficielles (30–50 cm)</text>
+    <line x1="176" y1="576" x2="176" y2="544" stroke="#B67A22" stroke-width="1.6"/>
+    <circle cx="176" cy="544" r="3.6" fill="#B67A22"/>
+
+    <rect x="524" y="576" width="256" height="40" rx="7" fill="rgba(250,247,240,0.93)" stroke="#6B4F3B" stroke-width="1.3"/>
+    <text x="652" y="601" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#4A3525">Ancrage profond · tolère sécheresse</text>
+    <polyline points="780,596 862,596 894,572" fill="none" stroke="#6B4F3B" stroke-width="1.6"/>
+    <circle cx="894" cy="572" r="3.8" fill="#6B4F3B"/>
+  </svg>
+</div>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 600px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 600px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 50px; top: 56px;
+  width: 1060px; height: 525px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 600px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="600">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 600" xmlns="http://www.w3.org/2000/svg">
+    <rect x="64" y="14" width="372" height="28" rx="6" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.2"/>
+    <text x="250" y="33" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#285230">PETIT MOTEUR 4T · AIR / CARBURANT / ÉTINCELLE</text>
+
+    <rect x="640" y="14" width="340" height="28" rx="6" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.2"/>
+    <text x="810" y="33" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#8A2D1D">SOUDURE À L'ARC (MMA) · INVERTER</text>
+
+    <!-- 1. Bougie (exact top ceramic spark plug) -->
+    <text x="195" y="72" text-anchor="end" class="serif" font-size="15" font-weight="700" fill="#8A2D1D">1. Bougie (étincelle)</text>
+    <line x1="202" y1="68" x2="290" y2="132" stroke="#A63F2B" stroke-width="1.5"/>
+    <circle cx="290" cy="132" r="3.6" fill="#A63F2B"/>
+
+    <!-- 2. Filtre à air (clean cream space right of filter) -->
+    <text x="488" y="84" text-anchor="start" class="serif" font-size="15" font-weight="700" fill="#285230">2. Filtre à air</text>
+    <text x="488" y="102" text-anchor="start" class="sans" font-size="12.5" fill="#3B593F">Souffler / nettoyer</text>
+    <line x1="482" y1="90" x2="452" y2="158" stroke="#3D6B44" stroke-width="1.5"/>
+    <circle cx="452" cy="158" r="3.6" fill="#3D6B44"/>
+
+    <!-- 3. Carburateur + purge (exact float bowl drain screw) -->
+    <text x="478" y="396" text-anchor="start" class="serif" font-size="15" font-weight="700" fill="#8A2D1D">3. Carburateur &amp; purge</text>
+    <text x="478" y="414" text-anchor="start" class="sans" font-size="12.5" font-weight="600" fill="#8A2D1D">Vidanger l'E10 avant hiver !</text>
+    <line x1="472" y1="400" x2="472" y2="346" stroke="#A63F2B" stroke-width="1.6"/>
+    <circle cx="472" cy="346" r="3.6" fill="#A63F2B"/>
+
+    <!-- Carter d'huile 4T -->
+    <text x="454" y="488" text-anchor="start" class="serif" font-size="15" font-weight="700" fill="#7A4F10">Huile 4T séparée</text>
+    <text x="454" y="506" text-anchor="start" class="sans" font-size="12.5" fill="#5C4422">(2T = mélange 2 %)</text>
+    <line x1="448" y1="492" x2="365" y2="452" stroke="#B67A22" stroke-width="1.5"/>
+    <circle cx="365" cy="452" r="3.6" fill="#B67A22"/>
+
+    <!-- Cagoule DIN 9-13 -->
+    <text x="692" y="88" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2D241C">Cagoule DIN 9–13</text>
+    <text x="692" y="106" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Anti « coup d'arc » UV</text>
+    <line x1="692" y1="112" x2="692" y2="152" stroke="#5A4B3C" stroke-width="1.5"/>
+    <circle cx="692" cy="152" r="3.6" fill="#5A4B3C"/>
+
+    <!-- Gants cuir -->
+    <text x="952" y="88" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#285230">Gants cuir + coton</text>
+    <text x="952" y="106" text-anchor="middle" class="sans" font-size="12.5" fill="#8A2D1D">✗ Zéro synthétique</text>
+    <line x1="952" y1="112" x2="962" y2="168" stroke="#3D6B44" stroke-width="1.5"/>
+    <circle cx="962" cy="168" r="3.6" fill="#3D6B44"/>
+
+    <!-- Électrode & angle 70° (clean cream pill above rod, zero overlap!) -->
+    <rect x="822" y="216" width="182" height="44" rx="6" fill="#FAF7F0" fill-opacity="0.95" stroke="#B67A22" stroke-width="1.1"/>
+    <text x="913" y="235" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">Électrode 6013 · ~70°</text>
+    <text x="913" y="252" text-anchor="middle" class="sans" font-size="12.2" fill="#5C4422">~30–40 A / mm d'acier</text>
+    <line x1="850" y1="260" x2="846" y2="278" stroke="#B67A22" stroke-width="1.5"/>
+    <circle cx="846" cy="278" r="3.6" fill="#B67A22"/>
+
+    <!-- Cordon + laitier -->
+    <text x="692" y="538" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#8A2D1D">Cordon + laitier à piquer</text>
+    <text x="692" y="556" text-anchor="middle" class="sans" font-size="12.5" fill="#6A332A">Tiré (jamais galvanisé en clos !)</text>
+    <line x1="726" y1="518" x2="774" y2="352" stroke="#A63F2B" stroke-width="1.5"/>
+    <circle cx="774" cy="352" r="3.6" fill="#A63F2B"/>
+
+    <!-- Pince de masse (exact copper ground clamp) -->
+    <text x="980" y="544" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#234873">Pince de masse</text>
+    <text x="980" y="562" text-anchor="middle" class="sans" font-size="12.5" fill="#35587D">Contact métal nu franc</text>
+    <line x1="974" y1="526" x2="962" y2="394" stroke="#366294" stroke-width="1.5"/>
+    <circle cx="962" cy="394" r="3.6" fill="#366294"/>
+  </svg>
+</div>
+</body>
+</html>

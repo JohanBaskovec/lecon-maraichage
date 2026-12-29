@@ -153,7 +153,7 @@ meta: Trou de prof. 20–25 cm × Ø 15–20 cm, pré-humecté
 - **Étape clé** : remplissez une **1ʳᵉ fois** et laissez vider *(une terre sèche absorbe vite par capillarité et masque un mauvais drainage)*, puis remplissez une **2ᵉ fois** et chronométrez :
 - **< 1 à 2 h** : bon drainage *(si < 15–30 min : très filtrant → paillage épais & arrosages fractionnés)*.
 - **2 à 6 h** *(lent jusqu'à 12 h)* : drainage modéré, typique limono-argileux frais.
-- **> 12 à 24 h** : sol **hydromorphe** ou tassé (risque d'**asphyxie racinaire**) → évitez les points bas, montez des planches bombées (+15–20 cm), jamais d'outil sur terre mouillée *(test calibré [Ch. 19.2](/cours/microbiologie-sol-test-vess))*.
+- **> 12 à 24 h** : sol **hydromorphe** ou tassé (risque d'**asphyxie racinaire**) → évitez les points bas, montez des planches bombées (+15–20 cm), jamais d'outil sur terre mouillée *(test calibré [Ch. 20.2](/cours/microbiologie-sol-test-vess))*.
 :::
 
 ## Pourquoi ne retourne-t-on pas la terre en maraîchage bio ?

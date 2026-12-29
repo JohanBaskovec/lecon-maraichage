@@ -1,0 +1,99 @@
+Peu de gestes au jardin intimident autant que la taille des arbres fruitiers. Entre les vieux traités géométriques à vingt règles contradictoires et la peur de « couper la branche qui allait donner des fruits », beaucoup de jardiniers hésitent — jusqu'à soit ne jamais toucher l'arbre, soit le tondre brutalement en boule tous les hivers, déclenchant une explosion de rejets verticaux stériles.
+
+Bonne nouvelle : **la taille fruitière moderne est infiniment plus simple** dès que l'on comprend **deux lois biologiques** (la circulation de la sève et la différence radicale entre arbres à pépins et arbres à noyaux) et que l'on apprend à **lire six bourgeons** sur un rameau nu. Ce chapitre vous apprend à observer avant de couper — pour tailler moins, mieux, et récolter plus régulièrement.
+
+{{figure:taille-fruitiere-bourgeons.webp|Planche 1 — Savoir lire un arbre en hiver : lambourdes annelées et gros boutons à fleur duveteux sur pommier (en haut à gauche), yeux à bois plats et pointus sur jeune rameau avec coupe biaise au-dessus d'un œil extérieur (au centre), et bouquets de mai sur cerisier (en bas à droite).|Étude botanique de bourgeons à bois, lambourdes, boutons à fleur, bouquets de mai et sécateur}}
+
+## 1. Physiologie de la sève : acrotonie et miracle de l'arcure
+
+Un arbre ne répartit jamais sa sève également dans toutes ses branches. Il obéit à une loi fondamentale appelée **acrotonie** (ou dominance apicale) :
+
+- **Plus une branche est verticale, plus la sève brute y file à toute vitesse**. Les bourgeons situés au sommet produisent une hormone (l'**auxine**) qui descend le long de la tige et inhibe les bourgeons latéraux situés plus bas. Résultat : une branche verticale ou taillée trop court fabrique du **bois vigoureux** (de longs rameaux droits appelés **gourmands**), mais très peu de fleurs !
+- **Plus une branche s'incline vers l'horizontale (45° à 60°, ou arquée en douceur vers le bas)**, plus la vitesse de la sève brute ralentit et plus la sève élaborée (riche en sucres) s'accumule dans les bourgeons latéraux. Ce calme hormonal déclenche l'**induction florale** : les yeux à bois se transforment naturellement en **boutons à fleur** !
+
+C'est cette découverte scientifique — popularisée en France par l'agronome Jean-Marie Lespinasse avec la conduite **Solaxe** — qui a révolutionné l'arboriculture bio : au lieu de combattre la vigueur de l'arbre à coups de coupes sévères chaque hiver (ce qui ne fait qu'exciter encore plus de gourmands !), on **arque les branches** avec de petits poids ou des ficelles, et l'arbre se met à fruits de lui-même tout en se calmant !
+
+:::attention Le paradoxe de la taille sévère
+**Plus vous taillez court un arbre vigoureux en hiver, plus il repousse fort en bois stérile au printemps !** Pourquoi ? Parce que son système racinaire reste intact et pousse toute sa sève printanière dans deux fois moins de bourgeons restants. À l'inverse, une taille douce en hiver — ou une **taille en vert** (en juin–août, quand les feuilles ont déjà consommé les réserves) — calme naturellement un arbre trop fougueux.
+:::
+
+## 2. Lire son arbre avant de couper : les 7 organes clés à reconnaître
+
+Avant d'ouvrir votre sécateur, approchez-vous de vos rameaux entre décembre et février et apprenez à distinguer **ce qui fabrique des feuilles** de **ce qui prépare votre récolte**.
+
+{{schema:organes-fructiferes-taille}}
+
+| Organe fruitier | Espèces concernées | À quoi il ressemble | Rôle & règle de taille |
+| --- | --- | --- | --- |
+| **Œil à bois** | Toutes espèces | Petit, étroit, **pointu et plaqué** contre l'écorce lisse. | Donne un rameau feuillé (croissance). On coupe au-dessus d'un œil à bois **tourné vers l'extérieur** pour ouvrir la ramure. |
+| **Dard** | Pommier, poirier | Petit éperon raide de 1 à 4 cm, pointu à son extrémité, portant une rosette de feuilles l'été. | **Futur organe à fruit** : il grossit d'une année sur l'autre pour devenir un bouton à fleur. **À conserver !** |
+| **Bouton à fleur** | Pommier, poirier, cognassier | **Gros, dodu, arrondi**, souvent grisâtre et **duveteux** au toucher (écailles bombées). | Contient une grappe entière de 5 à 6 fleurs (corymbe). **C'est votre prochaine récolte : ne le supprimez pas par mégarde !** |
+| **Lambourde** | Pommier, poirier | Court rameau de 2 à 6 cm tout **ridé et annelé** (marques des années), terminé par un bouton à fleur. | Organe productif durable (5 à 10 ans). À préserver précieusement ; rajeunir seulement les vieilles lambourdes épuisées de plus de 8 ans. |
+| **Bourse** | Pommier, poirier | **Renflement charnu et bosselé** à la base d'un ancien bouquet de fruits, chargé de réserves nutritives. | Usine à fruits : elle émet de nouveaux dards et lambourdes pendant des années. **Ne jamais couper une bourse !** |
+| **Brindille couronnée** | Pommier, poirier | Rameau fin et souple de 15 à 30 cm, souvent un peu arqué, **terminé par un unique gros bouton à fleur**. | **Trésor du verger moderne** : donne les plus beaux fruits bien éclairés puis s'arque sous leur poids. **Ne jamais raccourcir sa pointe !** |
+| **Bouquet de mai** | Cerisier, prunier, abricotier | Petite rosette très serrée de **4 à 7 boutons à fleur arrondis** groupés autour d'**1 œil à bois central pointu**. | Principal organe fructifère des noyaux (vit 8 à 12 ans). **Intouchable !** |
+| **Rameau mixte** | Pêcher (et nectarinier) | Rameau d'un an vigoureux portant à chaque nœud des **triplets** : **2 gros boutons à fleur** encadrant **1 petit œil à bois central**. | Le pêcher ne fructifie **que sur le bois de l'année précédente** : on renouvelle doucement les rameaux ayant déjà porté pour éviter que la production ne fuie en bout de branche. |
+
+## 3. La grande fracture d'or : pépins en hiver, noyaux en vert !
+
+C'est probablement la règle sanitaire la plus importante de toute l'arboriculture biologique. **Ne taillez jamais un cerisier ou un abricotier comme un pommier !**
+
+### Fruits à pépins (pommier, poirier, cognassier) : taille principale en hiver
+
+Les pépins cicatrisent remarquablement bien et supportent sans problème les coupes en plein **repos végétatif, entre janvier et mars** (toujours par temps sec et **hors période de gel < −5 °C**, qui rend le bois cassant et brûle le cambium fraîchement exposé).
+- **Taille de formation (An 1 à 4)** : construire une charpente équilibrée et lumineuse.
+- **Taille d'entretien / fructification (dès An 5)** : supprimer les 3 « D » (**bois mort/Desséché, bois Malade/chancreux, branches qui se Croisent ou frottent**), aérer le cœur de l'arbre pour laisser entrer le soleil (la lumière fabrique les sucres et sèche vite la rosée anti-tavelure !), et supprimer quelques gourmands verticaux mal placés (ou les arquer à 45° s'il y a de la place).
+- **Bonus estival** : sur un pommier trop vigoureux, une légère **taille en vert en juillet-août** (éclaircir quelques jeunes pousses verticales de l'année) freine la vigueur sans provoquer de repousses folles !
+
+### Fruits à noyaux (cerisier, prunier, abricotier, pêcher) : le moins possible, et EN VERT !
+
+Les *Prunus* (arbres à noyaux) réagissent très mal aux grosses coupes hivernales. En hiver, l'arbre est endormi et incapable de barricader une plaie ; le froid humide laisse la porte grande ouverte au **chancre bactérien** (*Pseudomonas syringae*), à la **moniliose** et au **plomb parasitaire**, déclenchant des coulées d'ambre collant appelées **gommose** qui épuisent la branche voire tout l'arbre.
+
+- **Cerisier, prunier, abricotier** : privilégiez la **non-taille** une fois la charpente formée ! Limitez-vous au bois mort et aux branches cassées ou gênantes, en intervenant **juste après la récolte (juin à août), par temps chaud et sec** (*taille en vert*). En plein été, les défenses de l'arbre sont actives et la plaie se referme en quelques semaines sans gommose !
+- **Pêcher** : exception partielle car il fructifie sur le bois d'un an qui s'épuise vite. Taillez-le **au débourrement / stade bouton rose (mars-avril)**, quand la sève monte déjà et que les boutons à fleur sont parfaitement visibles, en raccourcissant doucement les rameaux ayant fructifié l'an passé au profit de beaux rameaux mixtes proches de la charpente (taille dite « en crochet » ou en renouvellement souple).
+- **Et le figuier ?** Très peu taillé également ! Intervenez **après les grosses gelées (mars-avril)** uniquement pour aérer ou limiter la hauteur, en gardant à l'esprit que les **figues-fleurs** (juin-juillet) poussent sur l'extrémité des rameaux de l'an dernier, tandis que les figues d'automne poussent sur les pousses nouvelles de l'année.
+
+## 4. Choisir sa forme de conduite : gobelet, axe libre ou espalier ?
+
+Trois architectures simples couvrent 99 % des besoins d'un verger bio :
+
+1. **Le gobelet aéré (vase ouvert)** : tronc court (60 à 120 cm) divisé en **3 ou 4 branches charpentières** réparties en étoile autour d'un centre volontairement ouvert à la lumière. **Roi incontesté des arbres à noyaux** (pêcher, abricotier, prunier, cerisier) et des pommiers/poiriers rustiques sur MM106 ou Franc. Zéro palissage, excellente ventilation antifongique, cueillette facile.
+2. **L'axe libre / Solaxe** : un **tronc central unique** (flèche verticale non rabattue) portant des branches fruitières insérées tout autour puis **arquées souplement à 45–60°**. Mise à fruit ultra-rapide (dès An 2–3), très peu de taille chaque hiver, emprise au sol compacte : **le standard moderne du verger bio** sur pommier (M9, M26, MM106) et poirier (cognassier).
+3. **L'espalier / palmette / cordon (formes palissées)** : branches guidées en deux dimensions sur fils tendus contre un **mur exposé Sud, Sud-Est ou Sud-Ouest** (ou en haie fruitière séparant deux zones du potager). Le mur restitue sa chaleur la nuit (+2 à +3 °C de microclimat !), les fruits se colorent admirablement et l'emprise au sol est inférieure à 60 cm. En contrepartie, l'espalier demande un **porte-greffe faible** (M9, M26, cognassier Adams/BA29) et une **taille rigoureuse hiver + été** pour maintenir la silhouette.
+
+## 5. L'anatomie d'une coupe propre (et la vérité sur le mastic)
+
+Un arbre ne « guérit » pas comme la peau humaine en régénérant des tissus disparus : il **compartimente** la blessure (modèle **CODIT** du biologiste Alex Shigo) en dressant des barrières chimiques puis en recouvrant la plaie par un bourrelet de bois neuf issu du cambium. Toute la qualité de cette cicatrisation dépend de **deux millimètres** :
+
+- **Sur une grosse branche (fourche)** : repérez à sa base le léger renflement annelé appelé **bourrelet cicatriciel** (ou col de branche) et la ride d'écorce supérieure. **Coupez juste à l'extérieur de ce bourrelet** — ni **à ras du tronc** (vous détruisez la zone de défense et ouvrez un boulevard aux champignons lignivores !), ni en laissant un **chicot** de 5 cm (qui sèche, pourrit et empêche le bourrelet de se refermer). Pour toute branche de plus de 3 cm de diamètre, utilisez la **coupe en trois temps** (1 : entaille dessous à 20 cm du tronc ; 2 : coupe dessus un peu plus loin pour faire tomber le poids sans arracher l'écorce ; 3 : coupe propre finale juste hors bourrelet).
+- **Sur un jeune rameau au sécateur** : coupez en **biseau à 30–45°**, **5 mm au-dessus d'un œil dirigé vers l'extérieur**, la pente s'inclinant à l'opposé du bourgeon afin que l'eau de pluie s'égoutte loin de lui. Utilisez toujours un **sécateur à lames croisées (by-pass)** parfaitement affûté ([Ch. 2.2](/cours/affuter-et-entretenir)), jamais un sécateur à enclume qui écrase les vaisseaux du bois vivant !
+- **Faut-il badigeonner du mastic cicatrisant ?** Surprise scientifique confirmée par des décennies d'essais forestiers et arboricoles : **NON sur les coupes propres inférieures à 4–5 cm !** Les mastics chimiques ou bitumineux épais emprisonnent l'humidité et les spores de champignons dans le noir tout en ralentissant le séchage de surface et le recouvrement du bourrelet. Une coupe nette, bien positionnée hors bourrelet, séchée à l'air et au soleil compartimente mieux **à nu**. (Réservez un baume naturel respirant à la cire d'abeille/argile uniquement aux accidents d'écorce arrachée ou au greffage du [Ch. 16.4](/cours/greffage-ligneux-arbres-fruitiers).)
+
+## 6. L'éclaircissage de juin : sacrifier la moitié pour gagner sur toute la ligne
+
+Votre pommier ou votre pêcher croule sous des grappes serrées de quatre à six petits fruits fin mai ? Si vous le laissez tout porter, quatre catastrophes s'enchaînent : les branches plient et cassent sous le poids, les fruits restent minuscules et fades, la moniliose et le carpocapse se propagent de fruit en fruit par contact… et surtout, votre arbre entre en **alternance** !
+
+### Pourquoi l'alternance survient-elle ?
+
+Les pépins en croissance des jeunes fruits synthétisent en juin–juillet des hormones appelées **gibbérellines**, qui diffusent dans la bourse voisine et **bloquent l'initiation des boutons à fleur pour l'année suivante**. Trop de fruits l'année N = zéro fleur l'année N+1 = surcharge à nouveau l'année N+2 !
+
+### Le geste d'éclaircissage (fin mai – juin, après la chute physiologique)
+
+Attendez la fin de la chute naturelle des fruits mal fécondés (début à mi-juin), puis passez calmement avec un petit ciseau ou entre le pouce et l'index (en pinçant le pédoncule sans arracher la bourse !) :
+- **Pommiers & poiriers** : ne gardez que **1 à 2 beaux fruits par bouquet** (le plus sain et le mieux formé, en supprimant les fruits véreux ou tavelés en priorité !), espacés d'environ **12 à 15 cm** le long de la branche. Comptez environ **30 à 40 feuilles saines pour nourrir correctement une belle pomme sucrée**.
+- **Pêchers & abricotiers** : ne laissez qu'**1 fruit tous les 15 à 20 cm** (jamais deux pêches qui se touchent : la moniliose y pourrirait toute la branche en 48 h).
+- **Cerisiers & petits pruniers** : pas d'éclaircissage manuel nécessaire (trop nombreux ; seuls les gros pruniers japonais gagnent à être éclaircis à 8–10 cm).
+
+:::retenir Les 5 règles d'or de la taille raisonnée
+1. **Arquez plutôt que de couper court** : la verticalité fait du bois (acrotonie), l'inclinaison à 45–60° calme la sève et fabrique des boutons à fleur.
+2. **Protégez les organes à fruit** : ne coupez jamais ni les **bourses**, ni la pointe des **brindilles couronnées**, ni les **bouquets de mai** !
+3. **Pépins en hiver, noyaux en vert** : pommier/poirier de janvier à mars hors gel ; cerisier/prunier/abricotier le moins possible et juste après récolte (juin–août) contre la gommose.
+4. **Coupez juste hors du bourrelet cicatriciel** : jamais à ras du tronc, jamais de chicot, et laissez les petites coupes propres sécher à l'air libre sans mastic étouffant.
+5. **Éclaircissez en juin** : 1 à 2 fruits par bouquet tous les 15 cm pour briser l'alternance, concentrer les sucres et aérer la récolte.
+:::
+
+## Atelier pratique : reconnaître les 6 organes & choisir le bon geste de taille
+
+Entraînez votre œil avant de sortir le sécateur ! Identifiez les organes fructifères clés et choisissez la bonne saison et la bonne coupe face à six situations concrètes au verger (pommier, poirier, pêcher, cerisier, prunier et figuier) :
+
+{{widget:atelier-taille-fruitiere|Atelier de taille : reconnaître les 6 organes & choisir le bon geste}}

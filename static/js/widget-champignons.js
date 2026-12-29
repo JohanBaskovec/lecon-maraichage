@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-champignons",
   exerciseId: "atelier-champignons",
-  kicker: "Atelier mycoculture • Chapitre 17.4",
+  kicker: "Atelier mycoculture • Chapitre 18.4",
   heading: "Réussir strophaires, pleurotes et shiitakés au potager",
   tablistLabel: "Choisir un cas de mycoculture",
   tabPrefix: "Cas",

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 610px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 610px;
+  background: radial-gradient(ellipse at 50% 48%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.42) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 60px; top: 18px;
+  width: 1020px; height: 589px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 610px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="610">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 610" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+      </marker>
+    </defs>
+
+    <!-- Subtle vertical divider -->
+    <line x1="546" y1="22" x2="546" y2="588" stroke="#D5C8B4" stroke-width="1.2" stroke-dasharray="5 5"/>
+
+    <!-- LEFT : Salaison sèche sûre -->
+    <g>
+      <rect x="14" y="20" width="232" height="46" rx="6" fill="rgba(253,241,237,0.95)" stroke="#A63F2B" stroke-width="1.2"/>
+      <text x="130" y="40" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#8C3B2B">⚠ Froid &lt; 4 °C (anti-botulisme)</text>
+      <text x="130" y="57" text-anchor="middle" class="sans" font-size="12.8" fill="#7F2A1B">Salage &amp; hygiène maîtrisés</text>
+      <line x1="196" y1="66" x2="308" y2="262" stroke="#A63F2B" stroke-width="1.5"/>
+      <circle cx="308" cy="262" r="3.8" fill="#A63F2B"/>
+    </g>
+
+    <g>
+      <rect x="336" y="128" width="196" height="58" rx="6" fill="rgba(238,244,236,0.96)" stroke="#3D6B44" stroke-width="1.3"/>
+      <text x="434" y="149" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">Aw &lt; 0,90 ✓</text>
+      <text x="434" y="167" text-anchor="middle" class="sans" font-size="12.8" fill="#3B593F">Perte −30 à −38 %</text>
+      <text x="434" y="182" text-anchor="middle" class="sans" font-size="12.5" fill="#3B593F">Zéro croûtage périphérique</text>
+      <line x1="336" y1="180" x2="246" y2="354" stroke="#3D6B44" stroke-width="1.6"/>
+      <circle cx="246" cy="354" r="3.8" fill="#3D6B44"/>
+    </g>
+
+    <g>
+      <rect x="14" y="346" width="156" height="56" rx="6" fill="rgba(238,243,250,0.95)" stroke="#366294" stroke-width="1.2"/>
+      <text x="92" y="368" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2A466D">Séchage lent</text>
+      <text x="92" y="386" text-anchor="middle" class="sans" font-size="12.8" fill="#2A466D">12–15 °C · 75–80 % HR</text>
+      <line x1="102" y1="402" x2="144" y2="484" stroke="#366294" stroke-width="1.5"/>
+      <circle cx="144" cy="484" r="3.8" fill="#366294"/>
+    </g>
+
+    <g>
+      <rect x="336" y="370" width="194" height="44" rx="6" fill="rgba(250,247,240,0.95)" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="433" y="389" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#2D241C">Sel sec (2,8–3,5 %)</text>
+      <text x="433" y="406" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Non iodé · pesé au gramme</text>
+      <line x1="433" y1="414" x2="412" y2="482" stroke="#5A4B3C" stroke-width="1.4"/>
+      <circle cx="412" cy="482" r="3.6" fill="#5A4B3C"/>
+    </g>
+
+    <!-- RIGHT : Tannage végétal progressif -->
+    <g>
+      <rect x="564" y="88" width="196" height="46" rx="6" fill="rgba(250,247,240,0.95)" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="662" y="108" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Écharnage</text>
+      <text x="662" y="125" text-anchor="middle" class="sans" font-size="13" fill="#5A4B3C">Raclage sur chevalet</text>
+      <line x1="654" y1="134" x2="652" y2="262" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="652" cy="262" r="3.8" fill="#5A4B3C"/>
+    </g>
+
+    <g>
+      <rect x="772" y="54" width="176" height="46" rx="6" fill="rgba(251,243,226,0.95)" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="860" y="74" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7A4F10">2. Bain faible</text>
+      <text x="860" y="91" text-anchor="middle" class="sans" font-size="12.8" fill="#5C4422">Ouvre les pores sans brûler</text>
+      <line x1="836" y1="100" x2="808" y2="208" stroke="#B67A22" stroke-width="1.5"/>
+      <circle cx="808" cy="208" r="3.8" fill="#B67A22"/>
+    </g>
+
+    <!-- Progression arrow between tubs -->
+    <path d="M 852 178 Q 906 154 946 184" fill="none" stroke="#B67A22" stroke-width="2.4" marker-end="url(#arr-o)"/>
+
+    <g>
+      <rect x="960" y="88" width="184" height="46" rx="6" fill="rgba(251,243,226,0.95)" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="1052" y="108" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7A4F10">3. Bain fort</text>
+      <text x="1052" y="125" text-anchor="middle" class="sans" font-size="12.8" fill="#5C4422">Tanins chêne · châtaignier</text>
+      <line x1="1018" y1="134" x2="964" y2="228" stroke="#B67A22" stroke-width="1.5"/>
+      <circle cx="964" cy="228" r="3.8" fill="#B67A22"/>
+    </g>
+
+    <g>
+      <rect x="742" y="540" width="212" height="46" rx="6" fill="rgba(238,244,236,0.95)" stroke="#3D6B44" stroke-width="1.3"/>
+      <text x="848" y="560" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">4. Cuir végétal durable ✓</text>
+      <text x="848" y="577" text-anchor="middle" class="sans" font-size="12.8" fill="#3B593F">Résistant à l'eau · imputrescible</text>
+      <line x1="860" y1="540" x2="872" y2="412" stroke="#3D6B44" stroke-width="1.6"/>
+      <circle cx="872" cy="412" r="3.8" fill="#3D6B44"/>
+    </g>
+
+    <g>
+      <rect x="970" y="540" width="174" height="46" rx="6" fill="rgba(250,247,240,0.95)" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="1057" y="560" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#2D241C">Écorces riches</text>
+      <text x="1057" y="577" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Chêne · châtaignier</text>
+      <line x1="1032" y1="540" x2="985" y2="452" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="985" cy="452" r="3.6" fill="#5A4B3C"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

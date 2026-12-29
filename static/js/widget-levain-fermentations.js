@@ -384,7 +384,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calculateur Boulangerie &amp; Fermentations • Chapitre 23.2</p>
+          <p class="lab-kicker">Calculateur Boulangerie &amp; Fermentations • Chapitre 27.2</p>
           <h3>Pain au levain (pourcentages boulangers), vinaigre, boissons &amp; fumage</h3>
         </div>
         <span class="${badgeCls}" data-badge aria-live="polite">${badgeTxt}</span>

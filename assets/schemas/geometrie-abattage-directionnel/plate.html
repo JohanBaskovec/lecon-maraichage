@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 610px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 610px;
+  background: radial-gradient(ellipse at 50% 48%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.42) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 115px; top: 34px;
+  width: 930px; height: 556px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 610px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="610">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 610" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+      </marker>
+      <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+      </marker>
+      <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+      </marker>
+    </defs>
+
+    <!-- Sens de chute (right curved thick arrow) -->
+    <g>
+      <path d="M 755 95 Q 890 105 975 182" fill="none" stroke="#A63F2B" stroke-width="3.2" marker-end="url(#arr-r)"/>
+      <rect x="820" y="42" width="210" height="40" rx="18" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.4"/>
+      <text x="925" y="67" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#8C3B2B">Sens de chute visé →</text>
+    </g>
+
+    <!-- Charnière intacte (top-center) -->
+    <g>
+      <rect x="516" y="16" width="236" height="46" rx="7" fill="rgba(238,244,236,0.96)" stroke="#3D6B44" stroke-width="1.4"/>
+      <text x="634" y="36" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#284A2E">Charnière intacte ✓</text>
+      <text x="634" y="54" text-anchor="middle" class="sans" font-size="13" fill="#3B593F">Épaisseur ≈ 1/10 Ø (guide l'arbre)</text>
+      <line x1="634" y1="62" x2="634" y2="296" stroke="#3D6B44" stroke-width="1.6" stroke-dasharray="5 3"/>
+      <circle cx="634" cy="296" r="4.2" fill="#3D6B44"/>
+      <!-- Bracket showing exact hinge width between back cut end and notch apex -->
+      <line x1="612" y1="316" x2="656" y2="316" stroke="#2F5938" stroke-width="2" marker-start="url(#arr-g)" marker-end="url(#arr-g)"/>
+    </g>
+
+    <!-- Entaille directionnelle (right) -->
+    <g>
+      <rect x="854" y="256" width="286" height="58" rx="7" fill="rgba(251,243,226,0.96)" stroke="#B67A22" stroke-width="1.3"/>
+      <text x="997" y="278" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#7A4F10">Entaille directionnelle (45–70°)</text>
+      <text x="997" y="298" text-anchor="middle" class="sans" font-size="13.2" fill="#5C4422">Profondeur = 1/4 à 1/3 du Ø</text>
+      <line x1="854" y1="286" x2="722" y2="294" stroke="#B67A22" stroke-width="1.6"/>
+      <circle cx="722" cy="294" r="3.8" fill="#B67A22"/>
+    </g>
+
+    <!-- Plancher horizontal -->
+    <g>
+      <rect x="854" y="346" width="248" height="44" rx="7" fill="rgba(250,247,240,0.95)" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="978" y="366" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Plancher d'entaille</text>
+      <text x="978" y="383" text-anchor="middle" class="sans" font-size="13" fill="#5A4B3C">Coupe basse horizontale</text>
+      <line x1="854" y1="364" x2="718" y2="338" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="718" cy="338" r="3.8" fill="#5A4B3C"/>
+    </g>
+
+    <!-- Coin plastique / alu (left) -->
+    <g>
+      <rect x="20" y="246" width="278" height="58" rx="7" fill="rgba(253,241,237,0.96)" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="159" y="268" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#8C3B2B">Coin plastique ou alu ✓</text>
+      <text x="159" y="288" text-anchor="middle" class="sans" font-size="13" fill="#7F2A1B">✗ Jamais d'acier près de la chaîne</text>
+      <line x1="298" y1="278" x2="452" y2="304" stroke="#A63F2B" stroke-width="1.6"/>
+      <circle cx="452" cy="304" r="3.8" fill="#A63F2B"/>
+    </g>
+
+    <!-- Trait d'abattage (left-lower) -->
+    <g>
+      <rect x="20" y="330" width="278" height="56" rx="7" fill="rgba(250,247,240,0.95)" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="159" y="352" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Trait d'abattage arrière</text>
+      <text x="159" y="371" text-anchor="middle" class="sans" font-size="13" fill="#5A4B3C">Horizontal · +2 à 5 cm au-dessus</text>
+      <line x1="298" y1="354" x2="562" y2="302" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="562" cy="302" r="3.8" fill="#5A4B3C"/>
+    </g>
+
+    <!-- Mini vue de dessus : zones de repli à 45° (top-left) -->
+    <g transform="translate(20, 22)">
+      <rect x="0" y="0" width="292" height="198" rx="10" fill="rgba(250,247,240,0.95)" stroke="#BBA98E" stroke-width="1.3"/>
+      <text x="146" y="22" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" letter-spacing="0.6" fill="#5A4B3C">VUE DE DESSUS : REPLI À 45°</text>
+      <!-- Danger rear bounce wedge -->
+      <path d="M 162 110 L 82 86 L 82 134 Z" fill="rgba(166,63,43,0.18)" stroke="#A63F2B" stroke-width="1" stroke-dasharray="3 2"/>
+      <text x="42" y="114" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#8C3B2B">⚠ Recul</text>
+      <!-- Fall arrow right -->
+      <line x1="184" y1="110" x2="268" y2="110" stroke="#A63F2B" stroke-width="2.4" marker-end="url(#arr-r)"/>
+      <text x="240" y="100" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#8C3B2B">Chute</text>
+      <!-- Two 45° escape paths -->
+      <line x1="148" y1="98" x2="94" y2="44" stroke="#2F5938" stroke-width="2.4" marker-end="url(#arr-g)"/>
+      <line x1="148" y1="122" x2="94" y2="176" stroke="#2F5938" stroke-width="2.4" marker-end="url(#arr-g)"/>
+      <text x="152" y="54" class="sans" font-size="12" font-weight="700" fill="#284A2E">Repli 45° ✓</text>
+      <text x="152" y="176" class="sans" font-size="12" font-weight="700" fill="#284A2E">Repli 45° ✓</text>
+      <!-- Stump circle -->
+      <circle cx="164" cy="110" r="18" fill="#E9D6B5" stroke="#5A4B3C" stroke-width="1.6"/>
+      <line x1="166" y1="93" x2="166" y2="127" stroke="#2F5938" stroke-width="3.2"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

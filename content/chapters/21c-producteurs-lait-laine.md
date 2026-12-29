@@ -4,7 +4,7 @@ Produire son propre lait, ses yaourts, ses fromages fermiers ou sa laine tout en
 
 ## 1. Les producteurs de lait : chèvre, brebis ou vache rustique ?
 
-Un principe biologique souvent oublié par les néophytes : **aucun mammifère ne produit de lait sans avoir mis bas** ! Produire du lait implique donc chaque année (ou tous les 18–24 mois en lactation longue chez certaines chèvres) une **saillie**, une **gestation**, une **mise bas**, puis la gestion honnête des jeunes nés (chevreaux, agneaux, veaux : garde, vente, ou filière viande en abattoir agréé — [Ch. 21.6](/cours/reglementation-elevage-sanitaire)).
+Un principe biologique souvent oublié par les néophytes : **aucun mammifère ne produit de lait sans avoir mis bas** ! Produire du lait implique donc chaque année (ou tous les 18–24 mois en lactation longue chez certaines chèvres) une **saillie**, une **gestation**, une **mise bas**, puis la gestion honnête des jeunes nés (chevreaux, agneaux, veaux : garde, vente, ou filière viande en abattoir agréé — [Ch. 25.9](/cours/reglementation-elevage-sanitaire)).
 
 | Espèce | Races rustiques adaptées | Production laitière | Surface minimale (par bête) | Bénéfices majeurs | Inconvénients majeurs |
 | --- | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Si vous ne voulez pas l'astreinte quotidienne de la traite, les **moutons rustiq
 
 - **La tonte annuelle (mai-juin)** : elle est **indispensable pour le bien-être animal** (coups de chaleur estivaux et risque mortel de myiases — larves de mouches sous une toison souillée). Faites appel à un tondeur professionnel (5 à 10 €/brebis, ou formation) : une brebis produit **1,5 à 4 kg de laine brute par an**.
 - **Trois débouchés concrets pour la laine brute** :
-  1. **Paillage horticole au potager** (le plus simple !) : posée brute en collerette autour des jeunes fruitiers, tomates ou courges, elle retient l'eau, bloque les adventices, décourage les limaces et contient 9–12 % d'azote libéré lentement ([Ch. 21.1](/cours/fumiers-et-amendements-animaux)).
+  1. **Paillage horticole au potager** (le plus simple !) : posée brute en collerette autour des jeunes fruitiers, tomates ou courges, elle retient l'eau, bloque les adventices, décourage les limaces et contient 9–12 % d'azote libéré lentement ([Ch. 25.1](/cours/fumiers-et-amendements-animaux)).
   2. **Feutrage artisanal ou isolation low-tech** (après lavage à l'eau chaude + savon doux sans agiter brutalement pour éviter le feutrage prématuré).
   3. **Filage et tricot** (races à fibre fine : Mérinos, Île-de-France, ou alpaga / lapin angora — travail long de triage, lavage, cardage et filage).
 

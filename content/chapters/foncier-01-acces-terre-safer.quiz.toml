@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 22.1 — Foncier rural, SAFER, bail rural & diagnostics"
+intro = "Cinq questions concrètes pour sécuriser l'achat ou la location d'une parcelle agricole en France sans tomber dans les pièges classiques."
+
+[[questions]]
+id = "fonc1-q1"
+kind = "choice"
+image = "foncier-rural-cadastre-safer.webp"
+prompt = "Lorsqu'un notaire notifie la vente d'une parcelle agricole à la SAFER, de quel délai légal dispose celle-ci pour exercer son droit de préemption ?"
+options = [
+  "15 jours calendaires",
+  "2 mois à compter de la réception de la notification complète",
+  "6 mois renouvelables",
+  "La SAFER ne peut intervenir que sur les surfaces supérieures à 20 hectares"
+]
+correct_index = 1
+explanation = "La SAFER dispose d'un délai légal de 2 mois après réception de la notification complète du notaire pour préempter (au prix convenu ou avec révision de prix) afin de rétrocéder le bien à un projet agricole prioritaire."
+
+[[questions]]
+id = "fonc1-q2"
+kind = "choice"
+prompt = "Quelle est la durée minimale légale d'un bail rural soumis au statut du fermage en France ?"
+options = [
+  "1 an reconductible tacitement",
+  "3 ans comme un bail d'habitation vide",
+  "9 ans minimum, avec droit au renouvellement automatique et loyer encadré par arrêté préfectoral",
+  "25 ans obligatoires chez notaire"
+]
+correct_index = 2
+explanation = "Le bail rural classique (statut du fermage, d'ordre public) dure au minimum 9 ans, bénéficie d'un renouvellement automatique et d'un fermage encadré par arrêté préfectoral. Les baux de 18 ou 25 ans sont des baux ruraux à long terme optionnels."
+
+[[questions]]
+id = "fonc1-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un commodat (prêt à usage gratuit) est idéal pour installer une grande serre ancrée durablement, un forage coûteux et un verger fruitier pérenne."
+answer = false
+explanation = "Faux ! Le commodat est strictement gratuit et échappe au statut du fermage : il n'offre ni droit au renouvellement automatique, ni droit de préemption, ni indemnité pour vos investissements. Ne bâtissez jamais d'infrastructure lourde ou pérenne sur un commodat !"
+
+[[questions]]
+id = "fonc1-q4"
+kind = "choice"
+image = "foncier-rural-cadastre-safer.webp"
+prompt = "Lors d'un sondage du sol à la tarière sur 60 cm avant achat, quel indice visuel signale une hydromorphie (engorgement hivernal et manque d'oxygène) ?"
+options = [
+  "Des grumeaux sombres riches en racines fines et galeries de vers de terre",
+  "Des taches de couleur rouille et gris-bleu dans l'horizon argileux",
+  "La présence de quelques cailloux calcaires secs en surface",
+  "Une odeur fraîche de sous-bois humide"
+]
+correct_index = 1
+explanation = "Les taches rouille (fer oxydé) mêlées à des zones gris-bleu (fer réduit en absence d'O₂) trahissent une nappe temporaire stagnante qui asphyxie les racines l'hiver et retarde fortement le réchauffement printanier."
+
+[[questions]]
+id = "fonc1-q5"
+kind = "order"
+prompt = "Classez dans l'ordre logique les 4 étapes sécurisées pour accéder à une parcelle maraîchère viable en France :"
+steps = [
+  "Clarifier son projet (surface, budget, statut) et prendre contact avec la SAFER, Terre de Liens ou un Espace-Test",
+  "Auditer le terrain sur place : PLU/CUb, servitude d'accès, débit d'eau d'été, sondage sol à la tarière et Géorisques/BASIAS",
+  "Sécuriser l'engagement par écrit : bail rural/BRE avec état des lieux, ou compromis avec conditions suspensives (CUb, eau, SAFER)",
+  "N'engager les investissements lourds (serres, irrigation, verger) qu'une fois l'acte définitif ou le bail rural signé"
+]
+explanation = "Vérifier l'eau, le sol, l'accès et l'urbanisme AVANT de signer — et ne jamais investir lourdement sans titre de propriété ou bail rural écrit — évite les impasses financières les plus courantes."

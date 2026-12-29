@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 646px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate { position: relative; width: 1160px; height: 646px; background: #FAF7F0; }
+.art {
+  position: absolute; left: 42px; top: 0;
+  width: 1076px; height: 646px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 646px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1160" data-height="646">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 646" xmlns="http://www.w3.org/2000/svg">
+    <!-- Subtle seasonal flow arrows around the codling moth cycle -->
+    <g stroke="#A63F2B" stroke-width="2.2" stroke-dasharray="6,4" fill="none">
+      <!-- Moth -> Apple larva -->
+      <path d="M 412 138 Q 528 84 624 128"/>
+      <polygon points="630,131 618,120 615,131" fill="#A63F2B" stroke="none"/>
+      <!-- Larva -> Fallen apple / trunk descent -->
+      <path d="M 654 272 Q 664 388 618 450"/>
+      <polygon points="613,456 626,449 617,442" fill="#A63F2B" stroke="none"/>
+    </g>
+
+    <!-- 1. Adult moth flight (top-left) -->
+    <rect x="16" y="42" width="256" height="58" rx="8" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.5"/>
+    <text x="144" y="66" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#8C3B2B">1. Papillon crépusculaire</text>
+    <text x="144" y="88" text-anchor="middle" class="sans" font-size="13.5" fill="#7F2A1B">Mai–août · vol dès T &gt; 15 °C</text>
+    <polyline points="272,72 316,72 342,196" fill="none" stroke="#A63F2B" stroke-width="1.8"/>
+    <circle cx="342" cy="196" r="4.2" fill="#A63F2B"/>
+
+    <!-- Delta pheromone trap (mid-left) -->
+    <rect x="16" y="294" width="252" height="58" rx="8" fill="#FBF3E2" stroke="#BC852E" stroke-width="1.5"/>
+    <text x="142" y="318" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#7A4F10">Piège delta phéromones</text>
+    <text x="142" y="340" text-anchor="middle" class="sans" font-size="13.5" fill="#5C4422">Suit le pic de vol dès fin avril</text>
+    <line x1="268" y1="322" x2="386" y2="318" stroke="#B67A22" stroke-width="1.8"/>
+    <circle cx="386" cy="318" r="4.2" fill="#B67A22"/>
+
+    <!-- 3. Corrugated cardboard band (lower-left) -->
+    <rect x="16" y="446" width="268" height="62" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.8"/>
+    <text x="150" y="471" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#26482B">3. Carton ondulé (juin–oct.)</text>
+    <text x="150" y="494" text-anchor="middle" class="sans" font-size="13.5" fill="#2F5938">Piège les cocons · brûler en nov.</text>
+    <polyline points="284,476 472,476 530,458" fill="none" stroke="#2F5938" stroke-width="1.9"/>
+    <circle cx="530" cy="458" r="4.4" fill="#2F5938"/>
+
+    <!-- Flowering understory (bottom-left) -->
+    <rect x="16" y="556" width="248" height="50" rx="8" fill="#EDF3EC" stroke="#4B7650" stroke-width="1.4"/>
+    <text x="140" y="578" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#26482B">Strate fleurie pérenne</text>
+    <text x="140" y="597" text-anchor="middle" class="sans" font-size="13" fill="#3B593F">Nourrit syrphes &amp; parasitoïdes</text>
+    <line x1="264" y1="576" x2="364" y2="516" stroke="#3D6B44" stroke-width="1.6"/>
+    <circle cx="364" cy="516" r="3.8" fill="#3D6B44"/>
+
+    <!-- 2. Larva inside fruit (top-right) -->
+    <rect x="862" y="28" width="280" height="58" rx="8" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.5"/>
+    <text x="1002" y="52" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#8C3B2B">2. Chenille vers les pépins</text>
+    <text x="1002" y="74" text-anchor="middle" class="sans" font-size="13.5" fill="#7F2A1B">Carpovirusine avant pénétration</text>
+    <polyline points="862,58 764,58 704,182" fill="none" stroke="#A63F2B" stroke-width="1.8"/>
+    <circle cx="704" cy="182" r="4.2" fill="#A63F2B"/>
+
+    <!-- Blue tit auxiliary (mid-right) -->
+    <rect x="876" y="274" width="266" height="58" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.6"/>
+    <text x="1009" y="298" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#26482B">✓ Mésanges &amp; nichoirs</text>
+    <text x="1009" y="320" text-anchor="middle" class="sans" font-size="13.5" fill="#2F5938">5 000–10 000 chenilles / nichée</text>
+    <line x1="876" y1="296" x2="836" y2="254" stroke="#2F5938" stroke-width="1.8"/>
+    <circle cx="836" cy="254" r="4.2" fill="#2F5938"/>
+
+    <!-- 4. Fallen fruits & leaf prophylaxis (bottom-right) -->
+    <rect x="854" y="492" width="288" height="62" rx="8" fill="#EDF3FA" stroke="#366294" stroke-width="1.6"/>
+    <text x="998" y="517" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#2A466D">4. Prophylaxie sanitaire</text>
+    <text x="998" y="540" text-anchor="middle" class="sans" font-size="13.5" fill="#35587D">Fruits véreux + feuilles mortes (−80 %)</text>
+    <line x1="854" y1="524" x2="758" y2="524" stroke="#366294" stroke-width="1.8"/>
+    <circle cx="758" cy="524" r="4.2" fill="#366294"/>
+  </svg>
+</div>
+</body>
+</html>

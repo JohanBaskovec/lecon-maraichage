@@ -1,0 +1,61 @@
+title = "Contrôle du chapitre 9.4 — Comparatif scientifique des 6 écoles agronomiques"
+intro = "Cinq questions pour démêler mécanismes démontrés, limites de terrain et dogmes entre permaculture, syntropie, MSV, bio-intensif, biodynamie et hydroponie."
+
+[[questions]]
+id = "ecoles-q1"
+kind = "choice"
+image = "ecoles-agronomiques-comparatif.webp"
+prompt = "Quelle limite concrète faut-il anticiper au printemps lors d'une conduite en Maraîchage sur Sol Vivant (MSV) sous épais paillage clair (paille ou foin) ?"
+options = [
+  "Un sol qui se réchauffe plus lentement (−2 à −4 °C en mars–avril) et une pression accrue des limaces sur semis directs.",
+  "Une stérilisation rapide des champignons mycorhiziens causée par l'absence de travail mécanique.",
+  "Une évaporation estivale deux fois plus forte que sur une planche laissée en terre nue.",
+  "Une impossibilité totale d'utiliser des plants repiqués en mottes pressées sur la parcelle."
+]
+correct_index = 0
+explanation = "La paille claire réfléchit le soleil et isole le sol, ce qui retarde le réchauffement printanier et crée un abri humide pour les limaces. En MSV, on contourne ce frein en écartant le paillis ou en posant une bâche sombre au dégel, et en privilégiant les plants vigoureux repiqués."
+
+[[questions]]
+id = "ecoles-q2"
+kind = "choice"
+prompt = "Dans l'agriculture syntropique (Ernst Götsch), quel double effet biologique recherche-t-on en taillant sévèrement les arbres et arbustes « de service » ?"
+options = [
+  "Éliminer définitivement toute ombre pour transformer le jardin en monoculture annuelle plein soleil.",
+  "Créer un afflux de lumière et de biomasse lignifiée au sol tout en stimulant la dynamique racinaire et la croissance des cultures voisines.",
+  "Remplacer l'eau de pluie par la sève qui s'écoule des branches fraîchement coupées.",
+  "Empêcher les champignons saprophytes de se développer afin de maintenir un sol 100 % bactérien."
+]
+correct_index = 1
+explanation = "La taille de biomasse (« pruning pulse ») ouvre la lumière aux strates inférieures, dépose un paillis ligneux qui nourrit le réseau fongique et déclenche un renouvellement racinaire et hormonal stimulant les plantes associées."
+
+[[questions]]
+id = "ecoles-q3"
+kind = "choice"
+prompt = "Que montrent les synthèses scientifiques et les essais contrôlés (comme l'essai suisse DOK) au sujet de l'agriculture biodynamique ?"
+options = [
+  "Que les préparations 500 et 501 doublent les rendements même sur un sol pauvre sans aucun apport de compost.",
+  "Que les résultats remarquables sur les sols proviennent d'une agronomie bio très soignée (composts, couverts, observation), tandis que les préparations homéopathiques et l'astrologie manquent d'effet démontré face à un témoin bio identique.",
+  "Que la biodynamie détruit plus d'humus et de vers de terre que l'agriculture chimique conventionnelle.",
+  "Que le calendrier des constellations de Maria Thun a été confirmé statistiquement sur toutes les espèces potagères."
+]
+correct_index = 1
+explanation = "Les essais comparatifs de long terme montrent une très bonne qualité de sol en biodynamie grâce aux fumiers compostés, rotations et soins attentifs — au même niveau qu'une agriculture biologique exigeante — sans effet spécifique reproductible prouvé pour les dilutions 500/501 ou l'astrologie."
+
+[[questions]]
+id = "ecoles-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : L'hydroponie en circuit fermé économise 70 à 90 % d'eau par rapport au plein champ, mais elle ne construit aucun sol vivant et reste entièrement vulnérable à une panne électrique ou d'approvisionnement en sels minéraux."
+answer = true
+explanation = "Vrai ! L'hydroponie brille sur le recyclage hydrique en milieu clos, mais elle dépend d'électricité continue, d'engrais minéraux solubles et d'infrastructures plastiques, sans séquestrer de carbone ni nourrir d'écosystème du sol (ce qui exclut d'ailleurs la certification bio européenne)."
+
+[[questions]]
+id = "ecoles-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre logique une démarche hybride et raisonnée pour concevoir une nouvelle parcelle nourricière sans tomber dans le dogme :"
+steps = [
+  "Observer le terrain, l'eau, le vent et organiser les zones d'usage (principes de design permaculturel)",
+  "Planter les haies brise-vent et ligneux producteurs de biomasse espacés pour la lumière tempérée (inspiration syntropique)",
+  "Standardiser des planches permanentes de 75–80 cm avec pépinière en mottes (efficacité bio-intensive)",
+  "Couvrir durablement le sol par couverts végétaux et paillages adaptés à la saison (sol vivant MSV), en mesurant ses résultats par demi-planche témoin"
+]
+explanation = "Les meilleures micro-fermes et jardins autonomes combinent le design hydrologique (permaculture), la structure arborée (agroforesterie/syntropie), l'ergonomie des planches (bio-intensif) et la couverture biologique permanente (MSV), le tout vérifié par l'observation scientifique !"

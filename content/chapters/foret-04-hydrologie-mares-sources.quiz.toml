@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 24.4 — Hydrologie régénérative, mare naturelle & captage de source"
+intro = "Cinq questions essentielles pour infiltrer l'eau sans risque géotechnique, bâtir une mare vivante sans moustiques et capter proprement une source."
+
+[[questions]]
+id = "for4-q1"
+kind = "choice"
+image = "mare-naturelle-baissiere-source.webp"
+prompt = "Pourquoi ne faut-il JAMAIS introduire de poissons rouges (ou carpes koï) dans une mare naturelle écologique de jardin ?"
+options = [
+  "Parce que les poissons rouges meurent dès la première semaine dans l'eau de pluie",
+  "Parce qu'ils dévorent les têtards, tritons et larves de libellules (qui sont vos meilleurs prédateurs anti-moustiques !) et troublent l'eau en remuant la vase",
+  "Parce que les poissons rouges empêchent les iris de fleurir",
+  "Parce qu'ils percent automatiquement les bâches EPDM"
+]
+correct_index = 1
+explanation = "Sans poissons rouges, une mare naturelle colonisée par notonectes, dytiques, larves de libellules, tritons et grenouilles fonctionne comme un redoutable piège écologique à moustiques !"
+
+[[questions]]
+id = "for4-q2"
+kind = "choice"
+prompt = "Dans quel cas géotechnique précis doit-on s'abstenir de creuser une baissière (noue d'infiltration) profonde sur un terrain ?"
+options = [
+  "Sur une pente douce de 4 % en sol limoneux",
+  "Sur une pente raide (> 15 %) en sol argileux ou marneux (risque de saturation du talus et de glissement de terrain !)",
+  "Dès que la pluviométrie annuelle dépasse 500 mm",
+  "À chaque fois qu'on souhaite planter des fruitiers en aval"
+]
+correct_index = 1
+explanation = "Infiltrer massivement de l'eau en ligne sur un versant argileux pentu (> 15 %) chute la résistance au cisaillement du sous-sol et peut déclencher un glissement de terrain : privilégiez haies et couverture végétale."
+
+[[questions]]
+id = "for4-q3"
+kind = "choice"
+image = "mare-naturelle-baissiere-source.webp"
+prompt = "Quels sont les trois paliers de profondeur recommandés dans une mare naturelle autonome pour protéger la faune hiver comme été ?"
+options = [
+  "Un fond plat uniforme de 30 cm pour réchauffer vite l'eau",
+  "Des parois verticales de 2 m tout autour sans aucun rebord",
+  "Palier marécageux doux 10–25 cm (sortie faune), palier médian 40–60 cm (plantes oxygénantes/nénuphars) et fosse centrale 80–120 cm (hors gel)",
+  "Uniquement une zone de 50 cm équipée d'une pompe UV 24 h/24"
+]
+correct_index = 2
+explanation = "Ces 3 paliers offrent une sortie sûre aux hérissons/amphibiens, 30–50 % d'ombre flottante contre les algues vertes, et un refuge hors gel à ~4 °C au fond en hiver, le tout sans pompe !"
+
+[[questions]]
+id = "for4-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : L'eau limpide et fraîche qui sort directement d'un captage de source gravitaire en campagne est automatiquement potable sans analyse ni traitement."
+answer = false
+explanation = "Faux ! Même parfaitement claire, une source peu profonde peut être contaminée par des bactéries fécales (E. coli), des parasites (Cryptosporidium, Giardia) ou des nitrates agricoles : analyse et traitement adapté sont indispensables avant consommation (Ch. 26.4)."
+
+[[questions]]
+id = "for4-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre logique ces 4 étapes de réalisation d'une mare naturelle sur bâche EPDM :"
+steps = [
+  "Observer l'écoulement des pluies, tracer l'implantation et creuser les 3 paliers (10–25 cm, 40–60 cm, 80–120 cm) + trop-plein enherbé",
+  "Retirer tous les cailloux et racines, poser 5 cm de sable fin puis un géotextile épais (300 g/m²) et la bâche EPDM 1 mm",
+  "Remplir de préférence à l'eau de pluie, habiller les bords de pierres/terre et poser un peu de terre pauvre/graviers au fond",
+  "Planter oxygénantes immergées, flottantes (30–50 % d'ombre) et hélophytes locales, et laisser la faune sauvage coloniser sans poissons rouges"
+]
+explanation = "Des paliers doux + protection soignée sous l'EPDM + eau pauvre en nutriments + 3 strates végétales locales sans poissons rouges garantissent une mare claire et vivante pour 30 à 50 ans."

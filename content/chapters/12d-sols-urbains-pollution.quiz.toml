@@ -1,0 +1,61 @@
+title = "Contrôle du chapitre 12.4 — Sols urbains, métaux lourds & remédiation réaliste"
+intro = "Cinq questions essentielles pour lire une analyse de sol urbain, limiter l'exposition réelle et choisir entre pleine terre adaptée et bac isolé."
+
+[[questions]]
+id = "urbain-q1"
+kind = "choice"
+prompt = "Dans un jardin urbain modérément chargé en plomb (Pb), quelle est la principale voie de contamination humaine (souvent 60 à 90 % de l'exposition totale) ?"
+options = [
+  "L'accumulation massive du plomb par la sève jusque dans les tomates mûres et les haricots verts.",
+  "L'ingestion directe de fines particules de terre et de poussières (éclaboussures sur feuilles basses, peau de racines mal lavée, mains souillées).",
+  "L'inhalation de vapeurs gazeuses de plomb qui s'évaporent du sol humide au soleil.",
+  "Le passage du plomb à travers la peau intacte des mains lors de l'arrosage."
+]
+correct_index = 1
+explanation = "Les plantes transfèrent relativement peu de plomb jusqu'aux fruits : le danger majeur vient des poussières et éclaboussures de terre avalées sur les légumes mal lavés ou via les mains (notamment chez les jeunes enfants). Pailler, laver et éplucher réduit drastiquement le risque !"
+
+[[questions]]
+id = "urbain-q2"
+kind = "choice"
+prompt = "Sur une parcelle urbaine en zone de vigilance (ex. plomb à 180 mg/kg, pH 7,0, sol bien paillé), quel trio de cultures présente le risque d'accumulation le plus faible ?"
+options = [
+  "Épinards, radis roses et laitues pommées.",
+  "Carottes, persil plat et blettes.",
+  "Tomates tuteurées, haricots grimpants et courgettes.",
+  "Pommes de terre primeurs avec la peau, mâche et céleri-rave."
+]
+correct_index = 2
+explanation = "Les légumes-fruits tenus hors du sol (tomates, haricots, courges, courgettes) et les fruits d'arbres bénéficient de barrières physiologiques fortes et évitent les éclaboussures, contrairement aux racines et légumes-feuilles bas (surtout l'épinard, fort accumulateur de cadmium)."
+
+[[questions]]
+id = "urbain-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : Semer des tournesols pendant deux étés consécutifs puis les composter permet de dépolluer efficacement un jardin urbain contenant 450 mg/kg de plomb."
+answer = false
+explanation = "Faux sur toute la ligne ! Les tournesols n'extraient qu'une fraction infime du plomb (< 0,5 %/an, il faudrait des siècles !) et les composter remettrait immédiatement tout le métal extrait dans la terre. Au-dessus de 300 mg/kg de Pb, la vraie solution est le bac hors-sol isolé sur géotextile."
+
+[[questions]]
+id = "urbain-q4"
+kind = "choice"
+image = "sols-urbains-pollution-bacs.webp"
+prompt = "Pour installer ce bac potager hors-sol sur un terrain urbain pollué (> 300 mg/kg de Pb), quelle construction est techniquement correcte et durable ?"
+options = [
+  "Des traverses de chemin de fer récupérées posées sur une bâche plastique totalement étanche, remplies de 15 cm de terreau pur.",
+  "Un cadre en bois brut non traité (mélèze/douglas) de ≥ 40 cm de haut, doublé d'un géotextile perméable (≥ 200 g/m²) et rempli de terre végétale saine + compost normé.",
+  "Des planches peintes anciennes posées directement sur la terre polluée sans barrière afin que les vers de terre remontent l'argile du dessous.",
+  "Un bac en bois traité CCA vert posé sur du gravier de mâchefer d'incinération."
+]
+correct_index = 1
+explanation = "Il faut impérativement un bois non traité durable (jamais de traverses créosotées ni bois CCA), un géotextile perméable bloquant le mélange des terres tout en laissant drainer la pluie, et au moins 40 cm de substrat sain vérifié."
+
+[[questions]]
+id = "urbain-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre la démarche scientifique recommandée avant de créer un potager sur un terrain urbain ancien :"
+steps = [
+  "Mener l'enquête historique gratuite (Géorisques / CASIAS, photos aériennes IGN, présence de vieilles façades ou routes)",
+  "Prélever un échantillon composite homogène (0–25 cm, 8–12 carottes à la truelle inox) et l'envoyer en laboratoire (ETM, HAP, pH, MO)",
+  "Interpréter les résultats par rapport aux seuils (Pb < 100 sûr ; 100–300 vigilance ; > 300 hors-sol) en vérifiant aussi Cd, As et HAP",
+  "Mettre en œuvre le protocole adapté : maintien du pH 6,5–7,5 + paillage + cultures adaptées, ou bacs isolés ≥ 40 cm sur géotextile et allées couvertes"
+]
+explanation = "L'enquête documentaire guide l'échantillonnage, l'analyse labo objective les concentrations exactes, et les seuils dictent calmement entre pleine terre sécurisée et bacs hors-sol isolés."

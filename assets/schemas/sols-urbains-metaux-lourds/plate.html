@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 618px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 618px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 4px; top: 4px;
+  width: 1068px; height: 585px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 618px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="618">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 618" xmlns="http://www.w3.org/2000/svg">
+
+    <!-- Peeling old paint wall (scale=0.89, left=4, top=4) -->
+    <g>
+      <text x="252" y="38" class="serif" font-size="16" font-weight="700" fill="#A63F2B">⚠ Vieille peinture (Pb)</text>
+      <text x="252" y="57" class="sans" font-size="13" fill="#683328">Zone critique 1–3 m du mur</text>
+      <polyline points="244,42 204,42 172,170" fill="none" stroke="#A63F2B" stroke-width="1.6"/>
+      <circle cx="172" cy="170" r="4" fill="#A63F2B" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+
+    <!-- Rain splash on low lettuce -->
+    <g>
+      <text x="252" y="122" class="serif" font-size="16" font-weight="700" fill="#A63F2B">✗ Éclaboussures (voie n° 1)</text>
+      <text x="252" y="141" class="sans" font-size="13" fill="#683328">Poussières sur feuilles basses</text>
+      <line x1="286" y1="150" x2="274" y2="296" stroke="#A63F2B" stroke-width="1.6"/>
+      <circle cx="274" cy="296" r="4" fill="#A63F2B" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+
+    <!-- Direct contact carrot root -->
+    <g>
+      <text x="372" y="206" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#A63F2B">✗ Racines en sol nu</text>
+      <text x="372" y="224" text-anchor="middle" class="sans" font-size="12.8" fill="#683328">Contact direct Pb / Cd</text>
+      <line x1="372" y1="232" x2="376" y2="424" stroke="#A63F2B" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <circle cx="376" cy="424" r="4" fill="#A63F2B" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+
+    <!-- Tomato pointer -->
+    <g>
+      <text x="556" y="78" text-anchor="end" class="serif" font-size="15.5" font-weight="700" fill="#2F5938">Tomate tuteurée</text>
+      <text x="556" y="97" text-anchor="end" class="sans" font-size="12.8" fill="#3D5A42">Transfert Pb minimal</text>
+      <polyline points="564,84 584,212" fill="none" stroke="#2F5938" stroke-width="1.6"/>
+      <circle cx="584" cy="212" r="4" fill="#2F5938" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+
+    <!-- High fruiting crops -->
+    <g>
+      <text x="955" y="44" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#2F5938">✓ Légumes-fruits hauts</text>
+      <text x="955" y="64" text-anchor="middle" class="sans" font-size="13.2" font-weight="600" fill="#3D5A42">Barrière physiologique forte</text>
+      <text x="955" y="82" text-anchor="middle" class="sans" font-size="12.8" fill="#3D5A42">Hors portée des éclaboussures</text>
+      <polyline points="894,90 832,208" fill="none" stroke="#2F5938" stroke-width="1.6"/>
+      <circle cx="832" cy="208" r="4" fill="#2F5938" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+
+    <!-- Clean straw mulch in crisp right margin -->
+    <g>
+      <text x="1146" y="218" text-anchor="end" class="serif" font-size="16" font-weight="700" fill="#7A4F10">✓ Paillis propre</text>
+      <text x="1146" y="237" text-anchor="end" class="sans" font-size="13" fill="#5C4422">Bloque poussières</text>
+      <line x1="1018" y1="226" x2="900" y2="332" stroke="#B67A22" stroke-width="1.7"/>
+      <circle cx="900" cy="332" r="4" fill="#B67A22" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+
+    <!-- Depth ruler >= 40 cm right of raised bed cleanly on cream background -->
+    <g transform="translate(1018, 332)">
+      <line x1="0" y1="0" x2="0" y2="146" stroke="#2F5938" stroke-width="2.2"/>
+      <line x1="-6" y1="0" x2="6" y2="0" stroke="#2F5938" stroke-width="2.2"/>
+      <line x1="-6" y1="146" x2="6" y2="146" stroke="#2F5938" stroke-width="2.2"/>
+      <rect x="10" y="34" width="118" height="90" rx="6" fill="rgba(250,247,240,0.92)"/>
+      <text x="18" y="56" class="serif" font-size="17" font-weight="700" fill="#2F5938">≥ 40 cm</text>
+      <text x="18" y="76" class="sans" font-size="13.2" font-weight="600" fill="#3D5A42">Terre saine</text>
+      <text x="18" y="94" class="sans" font-size="12.8" fill="#3D5A42">+ compost</text>
+      <text x="18" y="112" class="sans" font-size="12.5" font-weight="600" fill="#2F5938">pH 6,5–7,5</text>
+    </g>
+
+    <!-- Bottom spatial anchors -->
+    <g>
+      <rect x="14" y="572" width="322" height="36" rx="6" fill="rgba(253,241,237,0.96)" stroke="#A63F2B" stroke-width="1.25"/>
+      <text x="175" y="595" text-anchor="middle" class="sans" font-size="13.2" font-weight="700" fill="#8A2D1D">✗ Remblai urbain ancien (Pb &gt; 300 mg/kg)</text>
+      <line x1="175" y1="572" x2="188" y2="518" stroke="#A63F2B" stroke-width="1.6"/>
+      <circle cx="188" cy="518" r="4" fill="#A63F2B" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+
+    <g>
+      <rect x="382" y="572" width="218" height="36" rx="6" fill="rgba(250,247,240,0.96)" stroke="#8C7A64" stroke-width="1.25"/>
+      <text x="491" y="595" text-anchor="middle" class="sans" font-size="13.2" font-weight="700" fill="#2D241C">Bois brut non traité</text>
+      <line x1="472" y1="572" x2="472" y2="496" stroke="#5A4B3C" stroke-width="1.6"/>
+      <circle cx="472" cy="496" r="4" fill="#5A4B3C" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+
+    <g>
+      <rect x="646" y="572" width="388" height="36" rx="6" fill="rgba(238,244,236,0.96)" stroke="#2F5938" stroke-width="1.3"/>
+      <text x="840" y="595" text-anchor="middle" class="sans" font-size="13.2" font-weight="700" fill="#26482B">✓ Géotextile perméable (≥ 200 g/m² · anti-mélange)</text>
+      <line x1="840" y1="572" x2="840" y2="478" stroke="#2F5938" stroke-width="1.8"/>
+      <circle cx="840" cy="478" r="4.2" fill="#2F5938" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 30.1 — Électricité pratique domestique & solaire DC"
+intro = "Cinq questions essentielles sur la sécurité (VAT), les lois P = U × I et U = R × I, la norme NF C 15-100, la chute de tension DC et le multimètre."
+
+[[questions]]
+id = "atel1-q1"
+kind = "choice"
+image = "electricite-tableau-multimetre-dc.webp"
+prompt = "Quelle intensité I circule dans un câble alimentant un appareil de 1 000 W sous une tension continue de 12 V (contre 230 V à la maison) ?"
+options = [
+  "Environ 4,3 A, exactement comme sur le secteur 230 V",
+  "Environ 12 A, soit 1 A par volt",
+  "Environ 83 A en 12 V (contre 4,3 A en 230 V), imposant des câbles en cuivre de très forte section pour éviter chute de tension et incendie",
+  "Environ 120 A uniquement lorsque l'appareil est en veille"
+]
+correct_index = 2
+explanation = "Selon P = U × I, on a I = P / U = 1 000 / 12 ≈ 83,3 A en 12 V (19× plus qu'en 230 V !). Les pertes par effet Joule croissant comme I², la basse tension 12 V impose des sections massives dès que la puissance augmente."
+
+[[questions]]
+id = "atel1-q2"
+kind = "choice"
+image = "electricite-tableau-multimetre-dc.webp"
+prompt = "Dans un tableau domestique 230 V conforme à la norme NF C 15-100, quel est le rôle exact de l'interrupteur différentiel 30 mA (et quand le type A est-il obligatoire) ?"
+options = [
+  "Il protège les personnes contre l'électrocution en détectant toute fuite de courant ≥ 30 mA vers la terre ; le type A est obligatoire sur lave-linge et plaques de cuisson (et conseillé sur onduleur)",
+  "Il protège uniquement les câbles contre les courts-circuits entre phase et neutre",
+  "Il remplace totalement la prise de terre dans une vieille maison",
+  "Il sert uniquement à couper l'éclairage extérieur par temps de pluie"
+]
+correct_index = 0
+explanation = "Le disjoncteur divisionnaire (16 A, 20 A…) protège les câbles contre surcharges et courts-circuits, tandis que l'interrupteur différentiel 30 mA protège les humains en coupant en quelques millisecondes dès qu'une fuite ≥ 30 mA s'échappe vers la terre."
+
+[[questions]]
+id = "atel1-q3"
+kind = "choice"
+prompt = "Sur une installation solaire ou de van en 12/24/48 V DC, où doit impérativement être placé le fusible principal (ANL / MEGA / MIDI) ?"
+options = [
+  "Au plus près de l'appareil consommateur, peu importe la longueur de câble depuis la batterie",
+  "Sur le fil négatif noir uniquement, jamais sur le positif",
+  "Sur le câble positif (+) au plus près de la borne positive de la batterie (< 15 cm), pour protéger toute la longueur du câble contre un court-circuit incendiaire",
+  "Un simple disjoncteur 230 V AC de récupération au milieu du câble suffit largement"
+]
+correct_index = 2
+explanation = "Un fusible DC protège le câble qui suit contre la fusion et l'incendie en cas de court-circuit : il doit donc être installé au plus près du (+) batterie (< 15 cm) et dimensionné pour le courant continu (un disjoncteur AC classique ne sait pas éteindre un fort arc DC !)."
+
+[[questions]]
+id = "atel1-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : On peut utiliser le mode continuité (« bip » sonore) ou résistance (Ω) d'un multimètre directement sur une prise murale 230 V encore sous tension pour vérifier qu'un fil n'est pas coupé."
+answer = false
+explanation = "Faux et dangereux ! Le mode continuité / résistance (Ω) s'utilise EXCLUSIVEMENT HORS TENSION (disjoncteur coupé ou batterie débranchée) : sur un circuit sous tension, il détruit le multimètre et présente un risque de court-circuit ou de choc électrique."
+
+[[questions]]
+id = "atel1-q5"
+kind = "order"
+prompt = "Replacez ces 4 étapes dans l'ordre obligatoire pour remplacer en sécurité une prise murale 230 V :"
+steps = [
+  "Couper le disjoncteur général (ou le différentiel + disjoncteur du circuit) et signaler la coupure",
+  "Tester le vérificateur ou multimètre en V AC sur une source connue sous tension, puis effectuer la VAT (0 V entre phase, neutre et terre) sur la prise",
+  "Raccorder les fils en respectant les couleurs (bleu neutre, vert/jaune terre, phase) et vérifier le serrage franc des bornes en tirant sur chaque conducteur",
+  "Refermer le mécanisme proprement puis réarmer le disjoncteur et vérifier le fonctionnement"
+]
+explanation = "La consignation suivie d'une Vérification d'Absence de Tension (VAT) réelle est la règle d'or absolue avant tout contact avec des conducteurs ; le serrage franc des bornes évite ensuite tout échauffement incendiaire."

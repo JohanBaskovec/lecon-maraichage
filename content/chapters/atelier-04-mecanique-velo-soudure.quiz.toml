@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 30.4 — Mécanique légère, petits moteurs, vélo-cargo & soudure MMA"
+intro = "Cinq questions d'atelier pour éviter le serrage 2T et le gommage E10, entretenir un vélo utilitaire et souder à l'arc en sécurité."
+
+[[questions]]
+id = "atel4-q1"
+kind = "choice"
+image = "mecanique-moteur-velo-soudure.webp"
+prompt = "Pourquoi tant de tondeuses, broyeurs ou motopompes refusent-ils de démarrer au printemps après avoir passé l'hiver avec du SP95-E10 dans le réservoir ?"
+options = [
+  "Parce que la bougie se démagnétise complètement avec le froid hivernal",
+  "Parce que l'éthanol absorbe l'humidité, se dégrade en 30–60 jours et forme un vernis gommeux qui bouche le minuscule gicleur du carburateur (d'où l'intérêt de l'alkylate ou de purger le carburateur avant remisage)",
+  "Parce que l'essence sans plomb gèle dès 0 °C et fait éclater le cylindre",
+  "Parce qu'il faut toujours ajouter 10 % d'huile moteur dans un moteur 4 temps"
+]
+correct_index = 1
+explanation = "L'éthanol hydrophile (E5/E10) capte l'eau, oxyde l'aluminium et gomme les gicleurs en quelques semaines d'immobilisation. Passer à l'essence alkylate pour les 2T/machines occasionnelles ou fermer le robinet et purger la cuve du carburateur supprime 80 % des pannes de printemps."
+
+[[questions]]
+id = "atel4-q2"
+kind = "choice"
+image = "mecanique-moteur-velo-soudure.webp"
+prompt = "Vous devez réparer un tube d'arceau en acier doux de 3 mm d'épaisseur avec un poste Inverter MMA et une électrode rutile 6013 de Ø 2,5 mm. Quel réglage et quel geste sont adaptés ?"
+options = [
+  "Environ 70–85 A (~30–40 A/mm d'électrode), cagoule DIN 9–13 + gants cuir + coton, arc court, électrode inclinée ~70° en tirant le cordon, puis piquage du laitier avec lunettes de protection",
+  "Environ 200 A à fond, en poussant la baguette à 90° sans cagoule pour mieux voir l'amorçage",
+  "Souder directement sur la peinture épaisse et la rouille en portant une veste polaire en polyester",
+  "Utiliser un poste MMA uniquement dans une pièce totalement fermée sans ventilation sur de l'acier galvanisé"
+]
+correct_index = 0
+explanation = "Sur acier 2–4 mm, une baguette rutile 6013 de Ø 2,5 mm travaille autour de 70–85 A (30–40 A par mm de diamètre), tirée à ~70° sur métal blanchi avec une bonne masse, protégé par cagoule DIN 9–13, cuir et coton pur (jamais de synthétique qui fond !)."
+
+[[questions]]
+id = "atel4-q3"
+kind = "choice"
+prompt = "Quel grave risque sanitaire survient si l'on soude à l'arc de l'acier galvanisé dans un atelier clos sans meuler le revêtement ni ventiler ?"
+options = [
+  "Aucun risque particulier, la fumée blanche est simplement de la vapeur d'eau",
+  "La vaporisation du zinc produit des fumées toxiques d'oxyde de zinc déclenchant la « fièvre des fondeurs » (fièvre brutale, frissons, nausées, atteinte pulmonaire)",
+  "Le poste à souder inverse automatiquement sa polarité",
+  "L'acier galvanisé ne peut jamais produire d'étincelles"
+]
+correct_index = 1
+explanation = "Le zinc des aciers galvanisés se vaporise bien avant la fusion de l'acier en fumées blanches très toxiques : il faut meuler la couche de zinc autour du joint, travailler dehors vent dans le dos (ou avec aspiration/masque P3), et ne JAMAIS souder un fût ou réservoir fermé (risque d'explosion mortelle !)."
+
+[[questions]]
+id = "atel4-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Sur une tronçonneuse ou une débroussailleuse 2 temps, on peut exceptionnellement faire un plein d'essence pure sans huile 2T le temps de finir 10 minutes de travail."
+answer = false
+explanation = "Faux ! Un moteur 2 temps n'a aucun carter d'huile séparé : c'est l'huile mélangée à l'essence (2 %) qui lubrifie piston et roulements. Avec de l'essence pure, le moteur serre et se détruit en moins de 2 minutes !"
+
+[[questions]]
+id = "atel4-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre logique les 4 étapes d'une réparation propre de crevaison sur un vélo-cargo de ferme :"
+steps = [
+  "Déposer la roue et extraire le pneu avec des démonte-pneus en plastique (jamais un tournevis métallique)",
+  "Localiser le trou sur la chambre à air ET inspecter délicatement l'intérieur du pneu aux doigts pour retirer l'épine ou l'éclat de verre encore planté",
+  "Poncer légèrement autour du trou, étaler la dissolution et attendre 2–3 minutes qu'elle soit mate avant de presser fermement la rustine",
+  "Remonter pneu et chambre légèrement pré-gonflée sans la pincer, puis gonfler à la pression recommandée (3–4,5 bars)"
+]
+explanation = "Oublier d'inspecter l'intérieur du pneu ou coller la rustine avant que la dissolution n'ait séché sont les deux causes classiques d'une rechute immédiate à 100 m de l'atelier !"

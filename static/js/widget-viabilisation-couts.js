@@ -106,7 +106,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Viabilisation &amp; VRD • Chapitre 26.4</p>
+        <p class="lab-kicker">Viabilisation &amp; VRD • Chapitre 29.4</p>
         <h3>Estimer le coût réel de raccordement (eau, électricité, fibre &amp; assainissement)</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

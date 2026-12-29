@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 17.2 — Céréales & pseudo-céréales à petite échelle"
+intro = "Cinq questions pratiques sur la distinction grains nus vs vêtus, le semis du maïs en bloc, la verse, la moisson et le stockage sain."
+
+[[questions]]
+id = "viv2-q1"
+kind = "choice"
+image = "cereales-moisson-vannage.webp"
+prompt = "Quelle distinction botanique est capitale avant de semer une première parcelle de céréales destinée à être battue à la main sans machine ?"
+options = [
+  "La couleur de la paille au printemps",
+  "Grains nus (blé tendre, seigle, maïs, avoine nue : se battent propres à la main) vs grains vêtus (grand épeautre, engrain, orge vêtue : glumes adhérentes exigeant un décortiqueur mécanique)",
+  "La hauteur des racines uniquement",
+  "Toutes les céréales se battent de façon identique au fléau"
+]
+correct_index = 1
+explanation = "Les grains nus sortent propres de l'épi au battage manuel. Les grains vêtus (engrain, grand épeautre, orge vêtue) gardent leurs enveloppes siliceuses collées au grain et nécessitent un décortiqueur mécanique."
+
+[[questions]]
+id = "viv2-q2"
+kind = "choice"
+prompt = "Pourquoi faut-il toujours semer le maïs grain en bloc compact d'au moins 4 × 4 rangs plutôt qu'en une seule longue ligne en bordure de jardin ?"
+options = [
+  "Pour que ses racines se tiennent chaud l'hiver",
+  "Parce que le maïs est pollinisé par le vent (pollen de la panicule tombant sur les soies des épis) : en ligne unique, le vent disperse le pollen à côté et les épis restent à moitié vides",
+  "Pour empêcher le maïs de fixer l'azote de l'air",
+  "Uniquement pour faciliter le passage de la faucheuse"
+]
+correct_index = 1
+explanation = "Chaque soie sur l'épi femelle de maïs correspond à un grain. En bloc carré (≥ 4 × 4 rangs), le nuage de pollen emporté par le vent féconde efficacement tous les épis quelle que soit sa direction."
+
+[[questions]]
+id = "viv2-q3"
+kind = "choice"
+image = "cereales-moisson-vannage.webp"
+prompt = "Quelle est la principale cause agronomique de la verse (tiges de blé ou de seigle couchées à plat avant la moisson) sur une parcelle de jardin ?"
+options = [
+  "Un manque total d'arrosage en janvier",
+  "Un excès d'azote (fumier frais ou compost massif) qui produit des tiges trop hautes, molles et fragiles",
+  "Le semis en lignes espacées de 15 cm",
+  "Le choix d'une variété barbue contre les oiseaux"
+]
+correct_index = 1
+explanation = "L'excès d'azote fait filer les céréales et fragilise leurs parois cellulaires. Placez-les toujours en année 2 ou 3 de rotation (après pommes de terre ou légumineuses), jamais sur un fumier frais !"
+
+[[questions]]
+id = "viv2-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : On peut stocker du blé fraîchement moissonné à 18 % d'humidité dans un fût métallique hermétique dès le soir de la récolte, car le manque d'air empêche toute dégradation."
+answer = false
+explanation = "Faux ! Au-dessus de 13–14 % d'humidité, le grain respire, chauffe, moisit (mycotoxines) et favorise les charançons. Le grain doit être dur à l'ongle et craquer sec sous la dent (< 13 % H₂O) avant fermeture hermétique."
+
+[[questions]]
+id = "viv2-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique les 4 étapes manuelles qui mènent de l'épi mûr au grenier :"
+steps = [
+  "Moissonner à la faucille au stade grain dur à l'ongle (< 14–16 % H₂O) et lier en gerbes",
+  "Sécher en moyettes coiffées d'une gerbe-chapeau anti-pluie (5 à 10 jours)",
+  "Battre par temps chaud et sec (tonneau, piétinement ou fléau) puis vanner au vent",
+  "Vérifier le séchage (< 13 % H₂O) et stocker en fût hermétique sur cales hors humidité"
+]
+explanation = "Moisson au bon stade → séchage protégé en moyette → battage/vannage par temps sec → stockage hermétique sec et surélevé : cette séquence garantit un grain propre et sain pour plusieurs années."

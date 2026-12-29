@@ -1,0 +1,61 @@
+title = "Contrôle du chapitre 15.4 — Fleurs coupées bio, plantes tinctoriales & PPAM"
+intro = "Cinq questions pratiques pour pincer et récolter vos fleurs au bon stade, maîtriser la physique du séchage aromatique et respecter le cadre légal."
+
+[[questions]]
+id = "ppam-q1"
+kind = "choice"
+prompt = "Quel est l'objectif physiologique du pincement (couper la pointe de la tige centrale à 15–25 cm) sur de jeunes plants de zinnia, cosmos, dahlia ou muflier ?"
+options = [
+  "Empêcher définitivement la plante de fleurir afin de renforcer son système racinaire pour l'hiver.",
+  "Lever la dominance apicale (flux d'auxine) pour faire démarrer 4 à 8 longues tiges florales ramifiées au lieu d'une seule grosse tige centrale.",
+  "Doubler la teneur en huiles essentielles des pétales en créant un stress hydrique.",
+  "Éviter que les feuilles ne développent de l'oïdium en fin d'été."
+]
+correct_index = 1
+explanation = "Couper l'apex supprime la dominance apicale exercée par l'auxine : les bourgeons axillaires débourrent aussitôt et produisent plusieurs longues tiges droites de qualité bouquet, augmentant nettement la récolte sur la saison."
+
+[[questions]]
+id = "ppam-q2"
+kind = "choice"
+prompt = "Pourquoi faut-il impérativement sécher les PPAM (verveine citronnelle, mélisse, camomille, lavande) à l'obscurité totale et entre 25 et 35 °C plutôt qu'en plein soleil ou au four à 55 °C ?"
+options = [
+  "Parce qu'au-dessus de 35–40 °C les huiles essentielles aromatiques se volatilisent et les UV du soleil détruisent la chlorophylle et les pigments.",
+  "Parce que le soleil direct fait germer les feuilles sèches dans les bocaux.",
+  "Parce que les plantes médicinales absorbent l'azote de l'air uniquement dans le noir complet.",
+  "Parce que le séchage à 55 °C empêche toute évaporation de l'eau contenue dans les tiges."
+]
+correct_index = 0
+explanation = "Les molécules aromatiques (citral, linalol, thymol) sont très volatiles dès 35–40 °C, et les UV oxydent chlorophylle et pigments floraux. Un séchoir obscur ventilé entre 25 et 35 °C préserve intactes couleurs, odeurs et saveurs."
+
+[[questions]]
+id = "ppam-q3"
+kind = "choice"
+image = "fleurs-coupees-ppam-sechoir.webp"
+prompt = "Pour obtenir 150 g de feuilles sèches prêtes à mettre en bocal ambré à partir de verveine citronnelle ou de mélisse fraîche (rapport frais:sec moyen d'environ 5:1 à 6:1), quelle masse approximative de plante fraîche faut-il récolter ?"
+options = [
+  "Environ 200 g de plante fraîche.",
+  "Environ 750 à 900 g de plante fraîche.",
+  "Environ 2,5 à 3 kg de plante fraîche.",
+  "Exactement 150 g, car les feuilles ne perdent presque pas d'eau."
+]
+correct_index = 1
+explanation = "Les feuilles fraîches contiennent ~80–85 % d'eau (rapport frais:sec d'environ 5:1 à 6:1, voire 7:1–8:1 pour des fleurs comme le souci) : pour 150 g secs, il faut récolter environ 750 à 900 g de plante fraîche !"
+
+[[questions]]
+id = "ppam-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : En France, un producteur de plantes aromatiques peut librement vendre en tisane sèche les 148 plantes libérées du décret de 2008 (verveine, mélisse, thym, camomille…), à condition de ne porter aucune allégation médicale (« guérit », « soigne ») sur ses sachets."
+answer = true
+explanation = "Vrai ! Le décret n° 2008-841 (art. D.4211-11 du Code de la santé publique) libère 148 plantes du monopole pharmaceutique, mais la vente en tisane alimentaire interdit toute allégation thérapeutique non autorisée (règlement CE 1924/2006)."
+
+[[questions]]
+id = "ppam-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre le protocole professionnel de récolte et de conditionnement d'un bouquet de fleurs coupées bio (zinnias, cosmos, dahlias) pour maximiser sa tenue en vase :"
+steps = [
+  "Cueillir tôt le matin (6 h–9 h, turgescence maximale) au stade exact du bouton en coupant profondément au-dessus d'un nœud bas",
+  "Effeuiller soigneusement le tiers inférieur des tiges afin qu'aucune feuille ne trempe dans l'eau",
+  "Plonger aussitôt les tiges dans un seau parfaitement propre rempli d'eau fraîche et laisser hydrater 4 à 12 h au frais à l'ombre",
+  "Composer le bouquet, puis renouveler l'eau tous les 2 jours en retaillant 1 cm de tige en biseau"
+]
+explanation = "Cueillir à l'aube, supprimer toute feuille immergée (qui nourrit les bactéries bouchant le xylème) et hydrater au frais avant montage double souvent la durée de vie des fleurs en vase."

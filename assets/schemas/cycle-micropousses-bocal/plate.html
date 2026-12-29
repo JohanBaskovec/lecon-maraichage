@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 610px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 610px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 6px; top: 30px;
+  width: 970px; height: 564px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 610px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="610">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 610" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-up" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+      </marker>
+    </defs>
+
+    <!-- Spatial zone headers well above artwork -->
+    <text x="195" y="24" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" letter-spacing="0.8" fill="#2D241C">GRAINES GERMÉES · EAU SEULE (3–6 J)</text>
+    <text x="665" y="24" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" letter-spacing="0.8" fill="#2F5938">MICROPOUSSES · SUBSTRAT + LUMIÈRE (7–12 J)</text>
+
+    <!-- Cotyledons on magnified sprout -->
+    <g>
+      <text x="18" y="102" class="serif" font-size="15.5" font-weight="700" fill="#2F5938">Cotylédons</text>
+      <line x1="106" y1="97" x2="176" y2="128" stroke="#2F5938" stroke-width="1.5"/>
+      <circle cx="176" cy="128" r="3.8" fill="#2F5938" stroke="#FAF7F0" stroke-width="1.1"/>
+    </g>
+
+    <!-- Root hairs distinction -->
+    <g>
+      <text x="18" y="196" class="serif" font-size="15.5" font-weight="700" fill="#2F5938">✓ Poils absorbants</text>
+      <text x="18" y="215" class="sans" font-size="12.8" font-weight="600" fill="#3D5A42">Sains (≠ moisissure !)</text>
+      <line x1="102" y1="224" x2="138" y2="246" stroke="#2F5938" stroke-width="1.5"/>
+      <circle cx="138" cy="246" r="3.8" fill="#2F5938" stroke="#FAF7F0" stroke-width="1.1"/>
+    </g>
+
+    <!-- Tilted jar -->
+    <g>
+      <text x="270" y="160" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Bocal incliné 45°</text>
+      <text x="270" y="179" class="sans" font-size="12.8" fill="#5A4B3C">2 rinçages / jour</text>
+      <text x="270" y="196" class="sans" font-size="12.5" font-weight="600" fill="#A63F2B">✗ Jamais mucilagineuses</text>
+      <line x1="304" y1="206" x2="290" y2="268" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="290" cy="268" r="3.8" fill="#5A4B3C" stroke="#FAF7F0" stroke-width="1.1"/>
+    </g>
+
+    <!-- Mesh lid & complete drainage -->
+    <g>
+      <text x="18" y="358" class="serif" font-size="15" font-weight="700" fill="#2D241C">Tamis inox</text>
+      <text x="18" y="377" class="sans" font-size="12.6" fill="#5A4B3C">Égouttage complet</text>
+      <line x1="116" y1="364" x2="166" y2="364" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="166" cy="364" r="3.8" fill="#5A4B3C" stroke="#FAF7F0" stroke-width="1.1"/>
+    </g>
+
+    <!-- Whole eaten tag on table -->
+    <rect x="78" y="560" width="246" height="32" rx="6" fill="rgba(238,244,236,0.95)" stroke="#2F5938" stroke-width="1.2"/>
+    <text x="201" y="581" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#26482B">Consommées entières (+ racine)</text>
+
+    <!-- Vertical cycle progression spine with clean numbered nodes (no crossing lines!) -->
+    <line x1="894" y1="454" x2="894" y2="296" stroke="#2F5938" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-up)"/>
+    <line x1="894" y1="262" x2="894" y2="152" stroke="#2F5938" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-up)"/>
+
+    <!-- Stage 3 (Top tier): Harvest -->
+    <g>
+      <line x1="880" y1="132" x2="764" y2="142" stroke="#2F5938" stroke-width="1.6"/>
+      <circle cx="764" cy="142" r="4" fill="#2F5938" stroke="#FAF7F0" stroke-width="1.2"/>
+      <circle cx="894" cy="132" r="12" fill="#2F5938"/>
+      <text x="894" y="137" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#FAF7F0">3</text>
+      <text x="916" y="122" class="serif" font-size="16.5" font-weight="700" fill="#2F5938">Récolte · J7–J12</text>
+      <text x="916" y="142" class="sans" font-size="13.2" font-weight="600" fill="#3D5A42">Coupe à sec à +1 cm</text>
+      <text x="916" y="160" class="sans" font-size="12.6" fill="#5A4B3C">Racines laissées au bac</text>
+    </g>
+
+    <!-- Stage 2 (Middle tier): LED Light & DLI -->
+    <g>
+      <line x1="880" y1="278" x2="782" y2="248" stroke="#B67A22" stroke-width="1.6"/>
+      <circle cx="782" cy="248" r="4" fill="#B67A22" stroke="#FAF7F0" stroke-width="1.2"/>
+      <circle cx="894" cy="278" r="12" fill="#B67A22"/>
+      <text x="894" y="283" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#FAF7F0">2</text>
+      <text x="916" y="272" class="serif" font-size="16.5" font-weight="700" fill="#7A4F10">Lumière · J4–J7</text>
+      <text x="916" y="292" class="sans" font-size="13.2" font-weight="600" fill="#5C4422">LED 14–16 h/j · DLI 6–12</text>
+      <text x="916" y="311" class="sans" font-size="12.6" fill="#5A4B3C">Sub-irrigation par le bas</text>
+      <text x="916" y="329" class="sans" font-size="12.6" fill="#5A4B3C">Air ventilé (45–60 % HR)</text>
+    </g>
+
+    <!-- Stage 1 (Bottom tier): Weighted blackout -->
+    <g>
+      <line x1="880" y1="470" x2="774" y2="470" stroke="#5A4B3C" stroke-width="1.6"/>
+      <circle cx="774" cy="470" r="4" fill="#5A4B3C" stroke="#FAF7F0" stroke-width="1.2"/>
+      <circle cx="894" cy="470" r="12" fill="#5A4B3C"/>
+      <text x="894" y="475" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#FAF7F0">1</text>
+      <text x="916" y="458" class="serif" font-size="16.5" font-weight="700" fill="#2D241C">Obscurité · J1–J3</text>
+      <text x="916" y="478" class="sans" font-size="13.2" font-weight="600" fill="#5A4B3C">Lest 2–4 kg (blackout)</text>
+      <text x="916" y="497" class="sans" font-size="12.6" fill="#5A4B3C">Substrat fin 2–3 cm</text>
+      <text x="916" y="515" class="sans" font-size="12.6" fill="#5A4B3C">Ancre racines &amp; coques</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

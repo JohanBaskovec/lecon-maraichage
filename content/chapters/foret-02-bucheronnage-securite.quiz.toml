@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 24.2 — Bûcheronnage sûr, abattage directionnel, fendage & EPI"
+intro = "Cinq questions essentielles sur la géométrie d'abattage, les EPI anticoupure, les arbres encroués, le fendage au merlin et l'affûtage de chaîne."
+
+[[questions]]
+id = "for2-q1"
+kind = "choice"
+image = "bucheronnage-abattage-merlin-epi.webp"
+prompt = "Quel est le rôle physique de la charnière (bande de fibres intactes ≈ 1/10ᵉ du diamètre) lors d'un abattage directionnel ?"
+options = [
+  "Elle est purement optionnelle : il faut la scier entièrement pour accélérer la chute",
+  "Elle agit comme les gonds d'une porte pour guider l'arbre dans le sens exact visé et l'empêcher de basculer n'importe où",
+  "Elle sert uniquement à retenir la tronçonneuse pour éviter les rebonds",
+  "Elle remplace le port du casque forestier et des coins d'abattage"
+]
+correct_index = 1
+explanation = "Ne sciez JAMAIS la charnière ! Cette bande intacte de fibres (~1/10 Ø) maintient la liaison entre tronc et souche pendant la chute et dirige l'arbre précisément vers la direction de l'entaille."
+
+[[questions]]
+id = "for2-q2"
+kind = "choice"
+prompt = "Dans quelle direction précise devez-vous dégager vos deux couloirs de repli avant d'abattre un arbre ?"
+options = [
+  "Droit derrière l'arbre (à 180° de la chute)",
+  "Sur les deux côtés perpendiculaires à 90°",
+  "À 45° vers l'arrière (à gauche et à droite de l'axe opposé à la chute)",
+  "En courant dans le sens de la chute devant l'arbre"
+]
+correct_index = 2
+explanation = "Ne reculez jamais droit derrière l'arbre (risque mortel de recul violent de la bille quand la cime touche le sol !) : dégagez toujours deux couloirs propres à 45° vers l'arrière."
+
+[[questions]]
+id = "for2-q3"
+kind = "choice"
+image = "bucheronnage-abattage-merlin-epi.webp"
+prompt = "Pourquoi utilise-t-on exclusivement des coins d'abattage en plastique haute densité ou en aluminium (et JAMAIS en acier) dans le trait d'abattage ?"
+options = [
+  "Parce que les coins en plastique sont plus lourds que l'acier",
+  "Pour éviter qu'un contact accidentel avec la chaîne lancée à > 20 m/s ne fasse éclater les dents et projette des éclats métalliques mortels",
+  "Parce que l'acier ne rentre pas dans le bois vert",
+  "Uniquement pour les repérer plus facilement dans les feuilles mortes"
+]
+correct_index = 1
+explanation = "Si la chaîne touche un coin en acier trempé, elle casse net et projette des fragments d'acier à très haute vitesse. Les coins en plastique (ou aluminium) protègent la chaîne et l'opérateur."
+
+[[questions]]
+id = "for2-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Si un arbre coupé reste coincé (encroué) dans les branches d'un voisin, la bonne méthode consiste à abattre l'arbre voisin qui le retient pour faire tomber les deux d'un coup."
+answer = false
+explanation = "Faux — c'est l'un des gestes les plus mortels en forêt ! Ne passez jamais sous un arbre encroué et n'abattez jamais l'arbre porteur : utilisez un treuil/tirfor à distance ou appelez un professionnel."
+
+[[questions]]
+id = "for2-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique sûr ces 4 étapes d'un abattage directionnel (une fois les EPI complets portés et le binôme hors zone) :"
+steps = [
+  "Observer penchant, vent et branches mortes (chicots), puis dégager deux couloirs de repli à 45° arrière",
+  "Tailler l'entaille directionnelle ouverte (45–70°, profondeur 1/4 à 1/3 Ø) face au sens de chute visé",
+  "Exécuter le trait d'abattage arrière horizontal (+2 à 5 cm au-dessus du plancher) en préservant la charnière et en posant un coin plastique",
+  "Dès que la fente s'ouvre, arrêter la coupe, enclencher le frein de chaîne et reculer à 45° en surveillant la cime"
+]
+explanation = "Reconnaissance + couloirs de repli d'abord, puis entaille ouverte, trait arrière décalé avec charnière intacte + coin plastique, et enfin repli immédiat à 45° les yeux vers le haut !"

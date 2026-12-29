@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 16.4 — Greffage ligneux des arbres fruitiers"
+intro = "Cinq questions sur la compatibilité botanique, l'alignement du cambium, le décalage végétatif et les 4 grandes techniques de greffe."
+
+[[questions]]
+id = "arbo4-q1"
+kind = "choice"
+image = "greffage-ligneux-fruitiers.webp"
+prompt = "Quel tissu vivant extrêmement fin doit impérativement être mis en contact entre le porte-greffe et le greffon pour qu'une greffe se soude ?"
+options = [
+  "La moelle centrale du cœur de la branche",
+  "L'écorce morte externe (le liège)",
+  "Le cambium, fine pellicule vert tendre génératrice située juste sous l'écorce",
+  "Uniquement le bois dur central (aubier)"
+]
+correct_index = 2
+explanation = "Seul le cambium (zone génératrice de quelques cellules d'épaisseur située entre l'écorce/liber et l'aubier) fabrique le cal cicatriciel et les nouveaux vaisseaux conducteurs. Attention : sur un gros porte-greffe à écorce épaisse, rentrez légèrement le greffon pour aligner les cambiums !"
+
+[[questions]]
+id = "arbo4-q2"
+kind = "choice"
+prompt = "Pourquoi prélève-t-on les greffons de printemps dès janvier–février pour les conserver au frais (2–4 °C) jusqu'en mars–avril ?"
+options = [
+  "Pour que le greffon développe des fleurs dans le réfrigérateur avant la greffe",
+  "Pour créer un « décalage végétatif » : le porte-greffe monte déjà en sève alors que le greffon dort encore, évitant qu'il ne transpire et sèche avant la soudure",
+  "Parce que la sève des greffons d'avril est toxique pour le porte-greffe",
+  "Pour stériliser naturellement le greffon par congélation à −18 °C"
+]
+correct_index = 1
+explanation = "Si le greffon ouvre ses feuilles avant que la soudure vasculaire soit formée, il se déshydrate et meurt. Gardé dormant au frais (et loin des pommes émettrices d'éthylène !), il reçoit immédiatement la sève montante du porte-greffe réveillé."
+
+[[questions]]
+id = "arbo4-q3"
+kind = "choice"
+image = "greffage-ligneux-fruitiers.webp"
+prompt = "Quelle technique de greffe est la mieux adaptée pour surgreffer une grosse branche (6–8 cm) d'un vieux pommier en avril–mai, quand l'écorce se décolle facilement ?"
+options = [
+  "La greffe anglaise compliquée (réservée aux diamètres égaux de 6–14 mm)",
+  "La greffe en couronne (greffon biseauté glissé proprement entre l'écorce soulevée et l'aubier sans fendre le bois)",
+  "La greffe en écusson d'été",
+  "Le semis direct de pépins dans l'écorce"
+]
+correct_index = 1
+explanation = "La greffe en couronne s'effectue en pleine montée de sève (avril–mai) lorsque l'écorce se détache sans déchirer : elle permet de surgreffer proprement des branches épaisses sans fendre tout le cœur du bois."
+
+[[questions]]
+id = "arbo4-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Sur une greffe en écusson d'été (juillet–septembre) réalisée sur un jeune cerisier ou prunier, si le petit bout de pétiole laissé sur le bourgeon tombe tout seul au bout de 15 jours quand on l'effleure, cela signifie que la greffe a échoué."
+answer = false
+explanation = "Faux, c'est tout le contraire ! Si le pétiole se détache proprement sur une cicatrice verte au bout de 15 jours, l'écusson est vivant et soudé (abscission naturelle) ; s'il reste sec et ratatiné collé au bourgeon, l'écusson a séché."
+
+[[questions]]
+id = "arbo4-q5"
+kind = "order"
+prompt = "Replacez ces 4 étapes essentielles d'une greffe de printemps (fente ou anglaise) dans le bon ordre :"
+steps = [
+  "Prélever en janv.–fév. un rameau d'un an sain à yeux à bois et le conserver en dormance à 2–4 °C",
+  "Tailler nettement au greffoir désinfecté (sans toucher le bois aux doigts) et aligner rigoureusement les cambiums",
+  "Ligaturer serré (raphia/Flexiband) puis protéger les plaies externes et la pointe au mastic sans en faire entrer dans la soudure",
+  "Supprimer chaque semaine les drageons du porte-greffe, poser un perchoir anti-oiseaux et détacher la ligature avant étranglement"
+]
+explanation = "Préparation en dormance → coupe propre et contact cambial → ligature + protection externe → suivi actif (drageons, perchoir et déligaturage) : les quatre piliers d'un taux de reprise supérieur à 85 % !"

@@ -70,7 +70,7 @@ Les feuilles persistantes du lierre grimpant renferment des **saponines naturell
 
 ## 3. Cire d'abeille, éclairage low-tech et entretien du bois
 
-La **cire d'opercules** récoltée lors de l'extraction du miel ([Ch. 21.4](/cours/apiculture-abeilles-miel-cire)) est un trésor multifonction quasi imputrescible (point de fusion **62 à 64 °C**) :
+La **cire d'opercules** récoltée lors de l'extraction du miel ([Ch. 25.5](/cours/apiculture-abeilles-miel-cire)) est un trésor multifonction quasi imputrescible (point de fusion **62 à 64 °C**) :
 
 - **Bougies trempées à la cire d'abeille** : faites fondre la cire propre exclusivement au **bain-marie doux (~65–70 °C)** dans un récipient haut dédié — **JAMAIS sur flamme directe** (surchauffée au-delà de son point éclair > 200 °C, la cire s'enflamme violemment ; et si cela arrivait, on étouffe sous un couvercle métallique, **jamais d'eau** sur une graisse/cire en feu !). Trempez à plusieurs reprises une **mèche de coton pur tressé** (calibrée au diamètre souhaité) en laissant refroidir 15–20 s entre chaque bain jusqu'à l'épaisseur voulue.
 - **Lampe à huile végétale de secours** : un petit bocal rempli d'huile végétale courante (colza, tournesol, olive) avec une mèche courte en coton maintenue par un petit flotteur en liège/métal fournit une flamme calme et sans fumée pendant des heures.

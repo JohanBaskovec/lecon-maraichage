@@ -16,7 +16,7 @@ Supprimez l'un des deux et la rouille devient chimiquement impossible ! La méth
 Si vous venez de couper des feuilles touchées par une maladie avant de passer à un plant sain, adaptez simplement le nettoyage :
 - **Après le mildiou** (tomates, pommes de terre — [chapitre 7.2](/cours/maladies-et-diagnostics)) : un **lavage soigneux à l'eau savonneuse suivi d'un séchage complet** suffit efficacement à éliminer ses sporanges fragiles.
 - **Après une bactériose** : essuyez la lame propre à l'**alcool à 70°** (au moins 30 secondes de contact).
-- **En cas de suspicion de virus ou de champignon persistant** : après lavage au savon, trempez la lame **1 à 5 minutes** dans de l'**eau de Javel diluée** (~0,5–1 % de chlore actif, soit 1 volume de Javel ménagère à 2,6 % pour 2 à 4 volumes d'eau), puis **rincez aussitôt à l'eau claire, séchez et huilez** pour éviter la corrosion *(les protocoles avancés anti-virus en pépinière sont détaillés aux [chapitres 7.2](/cours/maladies-et-diagnostics) et [18.1](/cours/pepiniere-professionnelle-plants))*.
+- **En cas de suspicion de virus ou de champignon persistant** : après lavage au savon, trempez la lame **1 à 5 minutes** dans de l'**eau de Javel diluée** (~0,5–1 % de chlore actif, soit 1 volume de Javel ménagère à 2,6 % pour 2 à 4 volumes d'eau), puis **rincez aussitôt à l'eau claire, séchez et huilez** pour éviter la corrosion *(les protocoles avancés anti-virus en pépinière sont détaillés aux [chapitres 7.2](/cours/maladies-et-diagnostics) et [19.1](/cours/pepiniere-professionnelle-plants))*.
 
 **Ne passez jamais la lame à la flamme** : la chaleur fait perdre sa trempe à l'acier (voir ci-dessous) ! Pensez aussi à vous laver les mains au savon avant de toucher vos plants sains.
 :::

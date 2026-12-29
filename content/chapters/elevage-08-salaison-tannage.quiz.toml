@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 25.8 — Abattage légal, salaison sûre, graisses & tannage naturel"
+intro = "Cinq questions rigoureuses sur le droit français de l'abattage, la physique de l'activité de l'eau (Aw), le débat nitrites/botulisme et le tannage végétal."
+
+[[questions]]
+id = "elev8-q1"
+kind = "choice"
+prompt = "En France, quelle règle légale s'applique à l'abattage d'un bovin ou d'un cheval, ainsi qu'à toute viande destinée à la vente ou au don hors de votre foyer ?"
+options = [
+  "L'abattage à la ferme est libre dès qu'on vend à des voisins",
+  "Passage en abattoir agréé STRICTEMENT OBLIGATOIRE (et pour volailles/lapins en stricte autoconsommation du foyer : étourdissement préalable obligatoire + saignée nette, zéro vente ni don !)",
+  "L'étourdissement préalable n'est obligatoire que pour les bovins",
+  "On peut donner librement de la viande abattue à domicile tant qu'on ne la fait pas payer"
+]
+correct_index = 1
+explanation = "Bovins/équidés = abattoir agréé obligatoire même en autoconsommation ; volailles/lapins = domicile possible uniquement pour le foyer avec étourdissement obligatoire ; zéro vente et zéro don hors abattoir agréé (ou EANA volailles/lapins) !"
+
+[[questions]]
+id = "elev8-q2"
+kind = "choice"
+image = "salaison-charcuterie-tannage-cuir.webp"
+prompt = "En salaison sèche (magret, filet mignon, jambon), que provoque un séchage dans un local trop sec (< 65 % d'humidité relative) ou trop ventilé ?"
+options = [
+  "Une meilleure conservation deux fois plus rapide",
+  "Le croûtage (case hardening) : la surface durcit en croûte imperméable qui piège l'humidité au cœur et fait pourrir la pièce de l'intérieur",
+  "Une chute trop forte du taux de sel",
+  "Aucun effet tant que la température reste à 14 °C"
+]
+correct_index = 1
+explanation = "Une cave à 12–15 °C et 75–80 % HR permet à l'humidité interne de migrer régulièrement jusqu'à la surface sans croûtage, jusqu'à une perte de 30–38 % de poids (Aw < 0,90)."
+
+[[questions]]
+id = "elev8-q3"
+kind = "choice"
+image = "salaison-charcuterie-tannage-cuir.webp"
+prompt = "En tannage végétal aux écorces de chêne ou de châtaignier, pourquoi doit-on impérativement commencer par des bains de tanins très FAIBLES avant d'augmenter progressivement la concentration ?"
+options = [
+  "Pour économiser du bois de chêne au début",
+  "Parce qu'un bain trop concentré d'emblée « brûle » et referme les pores en surface, bloquant la pénétration des tanins vers le cœur de la peau qui finit par pourrir",
+  "Parce que le tanin fort dissout complètement les peaux en 24 heures",
+  "Uniquement pour obtenir une couleur plus claire"
+]
+correct_index = 1
+explanation = "Un bain trop fort au départ fige la couche externe (astringence excessive) et empêche le tannage à cœur. Des bains progressifs (faible → moyen → fort sur 4–12 semaines) donnent un cuir imputrescible et résistant à l'eau."
+
+[[questions]]
+id = "elev8-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Le stress intense d'un animal juste avant l'abattage n'a aucun effet chimique sur la conservation ni sur la réussite d'une salaison."
+answer = false
+explanation = "Faux ! Le stress consomme le glycogène musculaire avant la mort, empêchant la formation normale d'acide lactique : le pH reste trop haut (> 6,0 au lieu de 5,5–5,7), donnant une viande DFD sombre et collante qui échoue en salaison."
+
+[[questions]]
+id = "elev8-q5"
+kind = "order"
+prompt = "Replacez dans le bon ordre chronologique ces 4 étapes clés d'une salaison sèche sûre sans nitrite sur une pièce entière fine (magret ou filet mignon) :"
+steps = [
+  "Partir d'une viande saine et reposée (pH normal 5,5–5,7) maintenue dans une chaîne du froid stricte (0–4 °C)",
+  "Peser exactement 2,8 à 3,5 % de sel fin non iodé et saler au froid strict (< 4 °C) en boîte ou sous vide pendant 3 à 5 jours",
+  "Sécher lentement à 12–15 °C et 75–80 % HR pour éviter tout croûtage périphérique",
+  "Peser chaque semaine jusqu'à constater une perte de poids de 30 à 35 % (Aw < 0,90) avant dégustation"
+]
+explanation = "Froid strict < 4 °C au salage, sel pesé exact, séchage lent à 75–80 % HR et suivi objectif par la pesée sont les quatre verrous d'une salaison sèche familiale sans mauvaise surprise."

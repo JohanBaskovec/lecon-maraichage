@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 31.1 — Ergonomie maraîchère & préserver son corps"
+intro = "Cinq questions de biomécanique et d'organisation terrain pour ménager vos disques lombaires, vos genoux et prévenir les TMS sur 30 ans."
+
+[[questions]]
+id = "sec1-q1"
+kind = "choice"
+image = "ergonomie-maraichage-dos-charges.webp"
+prompt = "Pourquoi soulever une simple caisse de 15 kg dos rond, jambes tendues et bras éloignés du corps est-il si destructeur pour le disque lombaire L5–S1 ?"
+options = [
+  "Parce que le bras de levier long devant les lombaires (face au levier interne minuscule de ~5 cm des muscles du dos) multiplie la contrainte : le disque encaisse > 250 à 350 kg équivalent en flexion asymétrique",
+  "Parce que 15 kg dépassent toujours la résistance osseuse des jambes",
+  "Uniquement si la caisse contient des légumes humides",
+  "Parce que les muscles des cuisses consomment trop d'oxygène quand les genoux restent tendus"
+]
+correct_index = 0
+explanation = "La mécanique des leviers fait toute la différence : rapprocher la charge contre le nombril avec le dos neutre et pousser avec les jambes divise par plus de deux la compression sur L5–S1 et évite le pincement asymétrique du disque."
+
+[[questions]]
+id = "sec1-q2"
+kind = "choice"
+image = "ergonomie-maraichage-dos-charges.webp"
+prompt = "Quelle longueur de manche choisir pour un râteau, un sarcloir oscillant ou une binette afin de travailler sans casser le dos ?"
+options = [
+  "Un manche court arrivant au niveau de la hanche (~1,00 m) pour être plus près du sol",
+  "Un manche long arrivant entre votre épaule et votre menton (~1,50 à 1,75 m selon votre taille), combiné à une lame affûtée qui divise l'effort par 3",
+  "Peu importe la longueur du manche tant qu'on garde les genoux verrouillés",
+  "Un tube métallique très fin de 15 mm de diamètre pour gagner du poids"
+]
+correct_index = 1
+explanation = "Un manche entre l'épaule et le menton permet de travailler colonne droite et épaules relâchées, sans courbure lombaire prolongée ; une lame bien affûtée réduit drastiquement la contrainte sur les poignets et coudes."
+
+[[questions]]
+id = "sec1-q3"
+kind = "choice"
+prompt = "Quel geste répétitif à la pelle ou à la fourche constitue le pire piège biomécanique pour provoquer un lumbago ou une hernie discale ?"
+options = [
+  "Pousser une charrette maraîchère à deux grandes roues bien équilibrée sur l'essieu",
+  "Faire deux petits pas pour pivoter les pieds face à la brouette avant de vider la pelle",
+  "Soulever une pelletée lourde en flexion avant PUIS tourner brusquement le tronc sur le côté alors que les pieds restent plantés au sol (flexion + torsion sous charge)",
+  "Alterner 45 min de repiquage et 45 min de travail debout"
+]
+correct_index = 2
+explanation = "La combinaison flexion lombaire + torsion sous charge cisaille les fibres de l'anneau fibreux du disque. La règle absolue : pivotez toujours les pieds pour accompagner la charge, jamais la taille !"
+
+[[questions]]
+id = "sec1-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour éviter les TMS (tendinites, syndrome du canal carpien, douleurs de genoux), il vaut mieux boucler 5 heures d'affilée la même tâche de repiquage au sol plutôt que d'alterner les postes toutes les 45 à 60 minutes."
+answer = false
+explanation = "Faux ! Les TMS viennent précisément de la répétition prolongée du même geste sans récupération : fractionner et alterner tâches basses (avec genouillères épaisses / banc bas) et tâches debout toutes les 45–60 min protège tendons, poignets et genoux."
+
+[[questions]]
+id = "sec1-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre juste les 4 gestes d'un lever sécurisé d'une caisse de récolte (12–15 kg) posée au sol :"
+steps = [
+  "S'approcher tout près de la caisse, pieds écartés et stables (ou en fente chevalier), pour réduire au minimum le bras de levier",
+  "Plier les genoux et les hanches en gardant la colonne neutre (dos droit, regard vers l'avant, ventre légèrement gainé)",
+  "Saisir fermement la caisse et la coller contre son nombril avant de pousser avec les cuisses et fessiers pour se redresser",
+  "Déplacer et pivoter les pieds (jamais le tronc en torsion) pour déposer la caisse sur la charrette ou la table à hauteur de hanches"
+]
+explanation = "Approcher, fléchir jambes dos neutre, coller au corps et pivoter les pieds : ce protocole simple divise la charge lombaire par deux à trois sur chaque caisse !"

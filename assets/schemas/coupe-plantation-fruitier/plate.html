@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 616px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate { position: relative; width: 1160px; height: 616px; background: #FAF7F0; }
+.art {
+  position: absolute; left: 124px; top: 0;
+  width: 912px; height: 614px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 616px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1160" data-height="616">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 616" xmlns="http://www.w3.org/2000/svg">
+    <!-- Prevailing wind arrow (top left) -->
+    <g stroke="#366294" stroke-width="2" fill="none">
+      <path d="M 38 78 Q 108 72 178 78"/>
+      <polygon points="184,78 172,72 172,84" fill="#366294" stroke="none"/>
+    </g>
+    <text x="110" y="65" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#2A466D">Vent dominant</text>
+
+    <!-- LEFT SIDE SPATIAL LABELS -->
+    <!-- 1. Tuteur 45° + lien en 8 -->
+    <rect x="20" y="138" width="248" height="58" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.5"/>
+    <text x="144" y="162" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#2D241C">Tuteur 45° au vent</text>
+    <text x="144" y="184" text-anchor="middle" class="sans" font-size="13.5" fill="#5A4B3C">Attache souple en huit</text>
+    <polyline points="268,168 504,168 584,212" fill="none" stroke="#5A4B3C" stroke-width="1.8"/>
+    <circle cx="584" cy="212" r="4.2" fill="#5A4B3C"/>
+
+    <!-- 2. Paillis large Ø 1 m -->
+    <rect x="20" y="264" width="248" height="58" rx="8" fill="#FBF3E2" stroke="#BC852E" stroke-width="1.5"/>
+    <text x="144" y="288" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#7A4F10">Paillis sans herbe (Ø 1 m)</text>
+    <text x="144" y="310" text-anchor="middle" class="sans" font-size="13.5" fill="#5C4422">Collet nu sur 10 cm</text>
+    <polyline points="268,294 345,294 404,344" fill="none" stroke="#B67A22" stroke-width="1.8"/>
+    <circle cx="404" cy="344" r="4.2" fill="#B67A22"/>
+
+    <!-- 3. Panier anti-campagnols -->
+    <rect x="20" y="422" width="248" height="58" rx="8" fill="#EDF3FA" stroke="#366294" stroke-width="1.5"/>
+    <text x="144" y="446" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#2A466D">Panier anti-campagnols</text>
+    <text x="144" y="468" text-anchor="middle" class="sans" font-size="13.5" fill="#35587D">Grillage galva maille 13 mm</text>
+    <polyline points="268,452 340,452 372,530 478,518" fill="none" stroke="#366294" stroke-width="1.8"/>
+    <circle cx="478" cy="518" r="4.2" fill="#366294"/>
+
+    <!-- Bottom spatial width dimension bracket for wide shallow hole (zero stake crossing!) -->
+    <g stroke="#5A4B3C" stroke-width="1.7">
+      <line x1="448" y1="588" x2="844" y2="588"/>
+      <line x1="448" y1="580" x2="448" y2="596"/>
+      <line x1="844" y1="580" x2="844" y2="596"/>
+    </g>
+    <rect x="488" y="571" width="316" height="32" rx="6" fill="rgba(250,247,240,0.95)" stroke="#8C7A64" stroke-width="1.3"/>
+    <text x="646" y="592" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#2D241C">Trou Ø 80–100 × 45 cm · parois griffées</text>
+
+    <!-- RIGHT SIDE SPATIAL LABELS -->
+    <!-- 1. CRITICAL: Point de greffe HORS SOL -->
+    <rect x="852" y="136" width="288" height="64" rx="9" fill="#EDF3EC" stroke="#2F5938" stroke-width="2"/>
+    <text x="996" y="162" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#26482B">✓ Point de greffe HORS SOL</text>
+    <text x="996" y="185" text-anchor="middle" class="sans" font-size="13.8" font-weight="600" fill="#2F5938">+5 à 10 cm au-dessus du sol définitif</text>
+    <polyline points="852,172 728,172 658,272" fill="none" stroke="#2F5938" stroke-width="2.1"/>
+    <circle cx="658" cy="272" r="4.8" fill="#2F5938"/>
+
+    <!-- Vertical height bracket between graft union and soil level (placed cleanly left of trunk collar) -->
+    <line x1="612" y1="272" x2="612" y2="396" stroke="#2F5938" stroke-width="1.7" stroke-dasharray="4,3"/>
+    <line x1="606" y1="272" x2="618" y2="272" stroke="#2F5938" stroke-width="1.7"/>
+    <line x1="606" y1="396" x2="618" y2="396" stroke="#2F5938" stroke-width="1.7"/>
+
+    <!-- 2. Protection tronc -->
+    <rect x="866" y="256" width="274" height="58" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.5"/>
+    <text x="1003" y="280" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#2D241C">Protection d'écorce</text>
+    <text x="1003" y="302" text-anchor="middle" class="sans" font-size="13.5" fill="#5A4B3C">60 cm lapins · 1,5 m chevreuils</text>
+    <polyline points="866,286 734,286 664,344" fill="none" stroke="#5A4B3C" stroke-width="1.8"/>
+    <circle cx="664" cy="344" r="4.2" fill="#5A4B3C"/>
+
+    <!-- 3. Cuvette + plombage -->
+    <rect x="866" y="374" width="274" height="58" rx="8" fill="#EDF3FA" stroke="#366294" stroke-width="1.5"/>
+    <text x="1003" y="398" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#2A466D">Cuvette + plombage</text>
+    <text x="1003" y="420" text-anchor="middle" class="sans" font-size="13.5" fill="#35587D">15–20 L d'eau même sous pluie</text>
+    <line x1="866" y1="402" x2="778" y2="386" stroke="#366294" stroke-width="1.8"/>
+    <circle cx="778" cy="386" r="4.2" fill="#366294"/>
+
+    <!-- 4. Racines pralinées étalées -->
+    <rect x="866" y="492" width="274" height="58" rx="8" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.5"/>
+    <text x="1003" y="516" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#8C3B2B">Racines pralinées étalées</text>
+    <text x="1003" y="538" text-anchor="middle" class="sans" font-size="13.5" fill="#7F2A1B">Terre végétale · 0 fumier au fond</text>
+    <polyline points="866,520 778,520 714,458" fill="none" stroke="#A63F2B" stroke-width="1.8"/>
+    <circle cx="714" cy="458" r="4.2" fill="#A63F2B"/>
+  </svg>
+</div>
+</body>
+</html>

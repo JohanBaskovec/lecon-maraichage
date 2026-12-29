@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 590px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 590px;
+  background: radial-gradient(ellipse at 50% 48%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.42) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 30px; top: 28px;
+  width: 1100px; height: 570px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 590px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="590">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 590" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3D6B44"/>
+      </marker>
+    </defs>
+
+    <!-- Subtle vertical center divider -->
+    <line x1="578" y1="24" x2="578" y2="564" stroke="#D5C8B4" stroke-width="1.2" stroke-dasharray="5 5"/>
+
+    <!-- LEFT SIDE : Battage de la faux -->
+    <!-- Marteau -->
+    <g>
+      <rect x="20" y="24" width="214" height="44" rx="6" fill="rgba(250,247,240,0.95)" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="127" y="43" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Marteau à battre</text>
+      <text x="127" y="60" text-anchor="middle" class="sans" font-size="13" fill="#5A4B3C">Coups doux et réguliers</text>
+      <line x1="234" y1="54" x2="294" y2="148" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="294" cy="148" r="3.8" fill="#5A4B3C"/>
+    </g>
+
+    <!-- Fil étiré à froid -->
+    <g>
+      <rect x="330" y="18" width="234" height="46" rx="6" fill="rgba(253,241,237,0.95)" stroke="#A63F2B" stroke-width="1.2"/>
+      <text x="447" y="38" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#8C3B2B">Fil étiré à froid (2–3 mm)</text>
+      <text x="447" y="55" text-anchor="middle" class="sans" font-size="13" fill="#7F2A1B">✗ Jamais à la meule électrique</text>
+      <line x1="422" y1="64" x2="322" y2="232" stroke="#A63F2B" stroke-width="1.6"/>
+      <circle cx="322" cy="232" r="3.8" fill="#A63F2B"/>
+    </g>
+
+    <!-- Enclumette -->
+    <g>
+      <rect x="20" y="492" width="210" height="44" rx="6" fill="rgba(250,247,240,0.95)" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="125" y="511" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">Enclumette sur billot</text>
+      <text x="125" y="528" text-anchor="middle" class="sans" font-size="13" fill="#5C4422">Acier tendre malléable</text>
+      <line x1="175" y1="492" x2="314" y2="288" stroke="#B67A22" stroke-width="1.6"/>
+      <circle cx="314" cy="288" r="3.8" fill="#B67A22"/>
+    </g>
+
+    <!-- Coffin + pierre -->
+    <g>
+      <rect x="330" y="518" width="232" height="44" rx="6" fill="rgba(238,244,236,0.95)" stroke="#3D6B44" stroke-width="1.2"/>
+      <text x="446" y="537" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">Coffin + pierre humide</text>
+      <text x="446" y="554" text-anchor="middle" class="sans" font-size="13" fill="#3B593F">Affilage rapide sur le pré</text>
+      <line x1="446" y1="518" x2="444" y2="478" stroke="#3D6B44" stroke-width="1.5"/>
+      <circle cx="444" cy="478" r="3.8" fill="#3D6B44"/>
+    </g>
+
+    <!-- RIGHT SIDE : Plessage de haie vive -->
+    <!-- Tresse sommitale -->
+    <g>
+      <rect x="606" y="18" width="228" height="44" rx="6" fill="rgba(251,243,226,0.95)" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="720" y="37" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">Tresse sommitale</text>
+      <text x="720" y="54" text-anchor="middle" class="sans" font-size="13" fill="#5C4422">Verrouille la haie au sommet</text>
+      <line x1="720" y1="62" x2="735" y2="178" stroke="#B67A22" stroke-width="1.6"/>
+      <circle cx="735" cy="178" r="3.8" fill="#B67A22"/>
+    </g>
+
+    <!-- Pieux battus -->
+    <g>
+      <rect x="920" y="18" width="220" height="44" rx="6" fill="rgba(250,247,240,0.95)" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="1030" y="37" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Pieux (tous les 60 cm)</text>
+      <text x="1030" y="54" text-anchor="middle" class="sans" font-size="13" fill="#5A4B3C">Châtaignier · noisetier</text>
+      <line x1="990" y1="62" x2="928" y2="138" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="928" cy="138" r="3.8" fill="#5A4B3C"/>
+    </g>
+
+    <!-- Angle 35-45° -->
+    <g>
+      <rect x="924" y="456" width="214" height="44" rx="6" fill="rgba(238,244,236,0.95)" stroke="#3D6B44" stroke-width="1.2"/>
+      <text x="1031" y="475" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">Pliage à 35–45° ✓</text>
+      <text x="1031" y="492" text-anchor="middle" class="sans" font-size="13" fill="#3B593F">Sève montante maintenue</text>
+      <line x1="964" y1="456" x2="872" y2="322" stroke="#3D6B44" stroke-width="1.6"/>
+      <circle cx="872" cy="322" r="3.8" fill="#3D6B44"/>
+    </g>
+
+    <!-- Entaille 70-80 % + languette -->
+    <g>
+      <rect x="598" y="518" width="268" height="46" rx="6" fill="rgba(238,244,236,0.96)" stroke="#3D6B44" stroke-width="1.3"/>
+      <text x="732" y="538" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">Entaille 70–80 % · Languette ✓</text>
+      <text x="732" y="555" text-anchor="middle" class="sans" font-size="13" fill="#3B593F">Écorce + cambium vivants (hiver)</text>
+      <line x1="742" y1="518" x2="764" y2="394" stroke="#3D6B44" stroke-width="1.6"/>
+      <circle cx="764" cy="394" r="4" fill="#3D6B44"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

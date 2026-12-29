@@ -42,7 +42,7 @@ Inutile d'apprendre cent nœuds marins : **huit nœuds maîtrisés les yeux ferm
 
 ## 3. Travailler la laine brute : science des écailles, filage et feutrage
 
-En prolongement du [Ch. 21.3](/cours/producteurs-lait-et-laine), une brebis tondue au printemps donne 1,5 à 4 kg de laine brute en suint. Pour la transformer sans la gâcher, il suffit de comprendre son anatomie microscopique : **chaque fibre de laine est constituée de kératine recouverte de minuscules écailles imbriquées comme les tuiles d'un toit**.
+En prolongement du [Ch. 25.3](/cours/producteurs-lait-et-laine), une brebis tondue au printemps donne 1,5 à 4 kg de laine brute en suint. Pour la transformer sans la gâcher, il suffit de comprendre son anatomie microscopique : **chaque fibre de laine est constituée de kératine recouverte de minuscules écailles imbriquées comme les tuiles d'un toit**.
 
 - **Le mécanisme du feutrage** : lorsque la laine subit ensemble **chaleur + savon alcalin (qui ouvre les écailles) + agitation mécanique ou choc thermique**, les écailles s'ouvrent puis s'accrochent les unes aux autres dans un seul sens et s'emboîtent **irréversiblement** — c'est le feutrage !
 - **Protocole pour FILER (empêcher le feutrage à tout prix)** :

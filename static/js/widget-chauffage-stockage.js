@@ -128,7 +128,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Thermique &amp; garde-manger • Chapitre 26.6</p>
+        <p class="lab-kicker">Thermique &amp; garde-manger • Chapitre 29.6</p>
         <h3>Estimer vos besoins de chauffage et dimensionner votre garde-manger</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

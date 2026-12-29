@@ -172,7 +172,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calculateur fumiers • Chapitre 21.1</p>
+          <p class="lab-kicker">Calculateur fumiers • Chapitre 25.1</p>
           <h3>Calculateur &amp; vérificateur de fumiers et amendements animaux</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

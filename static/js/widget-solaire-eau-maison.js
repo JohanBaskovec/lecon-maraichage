@@ -128,7 +128,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Autonomie eau &amp; électricité • Chapitre 26.5</p>
+        <p class="lab-kicker">Autonomie eau &amp; électricité • Chapitre 29.5</p>
         <h3>Dimensionner votre solaire autonome (12/24/48 V) et votre citerne d'eau de pluie</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

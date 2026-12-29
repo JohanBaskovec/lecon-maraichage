@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 23.4 — Fermentations avancées, protéines végétales & boissons"
+intro = "Cinq questions de biochimie pratique et de sécurité sanitaire sur le tofu, le tempeh, le koji/miso, le kéfir, le kombucha et la bière paysanne."
+
+[[questions]]
+id = "ferm4-q1"
+kind = "choice"
+image = "fermentations-miso-tempeh-kefir.webp"
+prompt = "Lors de la fabrication de tofu maison, pourquoi est-il indispensable de faire bouillir le lait de soja 10 à 15 minutes avant de le laisser tiédir à 75–80 °C pour ajouter le nigari (MgCl₂) ?"
+options = [
+  "Uniquement pour évaporer 80 % de l'eau et obtenir une pâte sèche",
+  "Pour détruire les facteurs antitrypsiques du soja cru et déplier les protéines afin qu'elles puissent coaguler en gel",
+  "Pour tuer les spores d'Aspergillus oryzae présentes naturellement sur le soja",
+  "Parce que le nigari ne réagit chimiquement qu'au-dessus de 100 °C"
+]
+correct_index = 1
+explanation = "La cuisson de 10 à 15 minutes détruit les inhibiteurs de trypsine (antitrypsiques) qui bloqueraient la digestion et dénature légèrement les protéines globulaires afin que les ions Mg²⁺ du nigari puissent les relier en gel à 75–80 °C."
+
+[[questions]]
+id = "ferm4-q2"
+kind = "choice"
+image = "fermentations-miso-tempeh-kefir.webp"
+prompt = "Au bout de 40 h d'incubation d'un tempeh (Rhizopus oligosporus), quel signe impose de JETER immédiatement le lot sans le goûter ?"
+options = [
+  "Un tapis blanc cotonneux ferme qui sent le champignon frais",
+  "Quelques petites taches gris-noir sèches sur les bords près des trous d'aération",
+  "Une forte odeur d'ammoniaque accompagnée d'une texture visqueuse/gluante ou de moisissures roses/vertes",
+  "Une légère montée en chaleur du bloc vers la 24ᵉ heure"
+]
+correct_index = 2
+explanation = "Une légère sporulation gris-noir sur les bords et une auto-chauffe vers 20–24 h sont normales pour Rhizopus. En revanche, une odeur d'ammoniaque, une texture gluante ou des moisissures roses/vertes/orange signalent une contamination dangereuse : il faut jeter."
+
+[[questions]]
+id = "ferm4-q3"
+kind = "choice"
+prompt = "Dans un miso paysan (légumineuse cuite + koji), quel est le rôle principal du koji (Aspergillus oryzae) ?"
+options = [
+  "Produire du gaz CO₂ sous pression pour rendre le miso pétillant",
+  "Apporter des enzymes (amylases et protéases) qui découpent l'amidon en sucres et les protéines en acides aminés umami",
+  "Remplacer totalement le sel afin de faire un miso à 0 % de sel conservable 2 ans",
+  "Faire coaguler le lait de soja comme le chlorure de magnésium"
+]
+correct_index = 1
+explanation = "Le koji agit comme une usine enzymatique : ses amylases libèrent des sucres doux et ses protéases découpent les protéines en acides aminés libres (dont le glutamate, responsable de l'umami), tandis que le sel (5–13 % selon durée) sécurise l'affinage."
+
+[[questions]]
+id = "ferm4-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Lors de la seconde fermentation (F2) d'un kéfir d'eau ou d'un kombucha, une bouteille en verre carrée ou à verre fin suffit amplement car la pression de CO₂ reste négligeable."
+answer = false
+explanation = "Faux ! Les angles d'une bouteille carrée concentrent les contraintes mécaniques et le verre fin peut exploser violemment sous pression de CO₂. Utilisez exclusivement des bouteilles cylindriques épaisses prévues pour la pression (bière/limonade à bouchon mécanique)."
+
+[[questions]]
+id = "ferm4-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre chronologique les 4 étapes biochimiques clés du brassage d'une bière paysanne :"
+steps = [
+  "Empâtage du malt concassé à 65–68 °C pendant 60 min (conversion de l'amidon en maltose par les amylases)",
+  "Filtration des drêches puis ébullition franche 60 min avec ajout de houblon (stérilisation, amertume et antisepsie)",
+  "Refroidissement rapide sous 25 °C, ensemencement en levure et fermentation 2–3 semaines sous barboteur",
+  "Embouteillage en bouteilles épaisses avec resucrage strictement dosé à 5–7 g/L pour la prise de mousse"
+]
+explanation = "Empâtage (65–68 °C) → ébullition houblonnée → refroidissement rapide + fermentation sous barboteur → resucrage maîtrisé (5–7 g/L max) constituent la chaîne sûre du brassage paysan."

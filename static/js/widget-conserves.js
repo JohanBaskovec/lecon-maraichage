@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-conserves",
   exerciseId: "atelier-conserves",
-  kicker: "Atelier conservation sûre • Chapitre 20.3",
+  kicker: "Atelier conservation sûre • Chapitre 23.3",
   heading: "Choisir la bonne technique et sécuriser vos conserves maison",
   tablistLabel: "Choisir une situation de conservation",
   tabPrefix: "Cas",

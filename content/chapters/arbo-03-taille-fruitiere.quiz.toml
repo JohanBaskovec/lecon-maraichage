@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 16.3 — Taille fruitière raisonnée, bourgeons & éclaircissage"
+intro = "Cinq questions pour distinguer les organes fruitiers, respecter la règle pépins vs noyaux et briser l'alternance par l'éclaircissage."
+
+[[questions]]
+id = "arbo3-q1"
+kind = "choice"
+image = "taille-fruitiere-bourgeons.webp"
+prompt = "Sur un pommier en hiver, comment reconnaît-on un bouton à fleur par rapport à un œil à bois ?"
+options = [
+  "Le bouton à fleur est minuscule, pointu et plaqué à plat contre l'écorce lisse",
+  "Le bouton à fleur est gros, dodu, arrondi et souvent duveteux, fréquemment porté par une lambourde annelée ou à la pointe d'une brindille couronnée",
+  "Le bouton à fleur n'apparaît jamais en hiver ; il n'est visible qu'en mai",
+  "Les boutons à fleur ne poussent que sur les gourmands verticaux de l'année"
+]
+correct_index = 1
+explanation = "L'œil à bois est petit, fin, pointu et plaqué contre le rameau ; le bouton à fleur (qui renferme déjà 5 à 6 fleurs miniatures) est nettement plus renflé, arrondi et souvent velouté."
+
+[[questions]]
+id = "arbo3-q2"
+kind = "choice"
+prompt = "Pourquoi évite-t-on les coupes importantes en plein hiver sur les arbres à noyaux (cerisier, prunier, abricotier) ?"
+options = [
+  "Parce que leur bois gèle et casse les lames de sécateur",
+  "Parce qu'en dormance froide et humide, leurs plaies cicatrisent très mal et ouvrent la porte à la gommose et au chancre bactérien : on intervient le moins possible et plutôt en vert après récolte",
+  "Parce que leurs boutons à fleur disparaissent si l'on taille avant mai",
+  "Parce que les arbres à noyaux doivent être rabattus de moitié tous les deux hivers"
+]
+correct_index = 1
+explanation = "C'est la grande fracture de la taille fruitière : les pépins (pommier/poirier) tolèrent bien la taille d'hiver hors gel, alors que les noyaux (cerisier, prunier, abricotier) se taillent au minimum et en vert (été après récolte) par temps sec."
+
+[[questions]]
+id = "arbo3-q3"
+kind = "choice"
+prompt = "Quel effet physiologique produit l'arcure (incliner doucement une branche vigoureuse vers 45–60°) par rapport à une coupe hivernale sévère ?"
+options = [
+  "L'arcure accélère la sève brute et fait pousser encore plus de gourmands verticaux",
+  "L'arcure ralentit la montée de sève brute, calme la dominance apicale et déclenche naturellement la formation de boutons à fleur",
+  "L'arcure empêche définitivement l'arbre de fructifier",
+  "L'arcure remplace l'arrosage pendant les trois premières années"
+]
+correct_index = 1
+explanation = "En contrant l'acrotonie (qui pousse la sève vers les rameaux verticaux), l'inclinaison douce favorise l'accumulation de sève élaborée dans les bourgeons latéraux et stimule la mise à fruit sans exciter de gourmands !"
+
+[[questions]]
+id = "arbo3-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Lorsqu'on supprime une branche charpentière ou secondaire, il faut couper parfaitement à ras du tronc en entamant le bourrelet cicatriciel puis recouvrir toute coupe d'un épais mastic bitumineux."
+answer = false
+explanation = "Faux ! Il faut couper JUSTE À L'EXTÉRIEUR du bourrelet cicatriciel (sans laisser de chicot ni blesser ce col de défense), et laisser sécher les petites coupes propres (< 4–5 cm) à l'air libre sans mastic qui piège l'humidité et les spores."
+
+[[questions]]
+id = "arbo3-q5"
+kind = "choice"
+image = "taille-fruitiere-bourgeons.webp"
+prompt = "À quoi sert principalement l'éclaircissage manuel des jeunes pommes ou pêches en juin (ne garder que 1 à 2 fruits tous les 15 cm) ?"
+options = [
+  "À empêcher les abeilles de revenir polliniser l'arbre en été",
+  "À briser l'alternance (trop de pépins inhibent les fleurs de l'an suivant via les gibbérellines), augmenter calibre/sucre et éviter branches cassées et moniliose par contact",
+  "À faire tomber toutes les feuilles malades de tavelure",
+  "À forcer l'arbre à produire deux récoltes la même année"
+]
+correct_index = 1
+explanation = "Les gibbérellines produites en excès par trop de pépins bloquent l'induction florale en juin–juillet : éclaircir après la chute physiologique garantit des récoltes régulières chaque année et des fruits beaucoup plus sucrés."

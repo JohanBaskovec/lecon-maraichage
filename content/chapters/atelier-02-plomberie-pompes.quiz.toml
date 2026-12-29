@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 30.2 — Plomberie & hydraulique de terrain"
+intro = "Cinq questions pratiques sur les filetages français, le choix des tuyaux, l'étanchéité filasse vs joint plat, le hors-gel et le réglage d'un ballon surpresseur."
+
+[[questions]]
+id = "atel2-q1"
+kind = "choice"
+image = "plomberie-raccords-surpresseur.webp"
+prompt = "Votre pompe de surpresseur se déclenche puis s'arrête toutes les deux secondes (« effet mitraillette ») dès qu'un robinet s'ouvre. Quelle est la cause la plus fréquente et comment la régler ?"
+options = [
+  "Le tuyau d'aspiration est trop gros ; il faut réduire son diamètre à 10 mm",
+  "Le coussin d'air du ballon à vessie s'est dégonflé (ou la vessie est percée) : couper la pompe, vider le circuit à 0 bar robinet ouvert, puis regonfler la valve d'air à P_enclenchement − 0,2 bar",
+  "Il faut gonfler la valve d'air à 6 bars pendant que la pompe tourne à pleine pression",
+  "C'est un fonctionnement tout à fait normal qui prolonge la durée de vie du moteur"
+]
+correct_index = 1
+explanation = "Sans coussin d'air correctement pré-gonflé, l'eau incompressible chute instantanément en pression et fait claquer la pompe des dizaines de fois par minute, risquant de griller le moteur. On règle toujours la pression d'air circuit vidé à 0 bar et hors tension, à P_enclenchement − 0,2 bar !"
+
+[[questions]]
+id = "atel2-q2"
+kind = "choice"
+image = "plomberie-raccords-surpresseur.webp"
+prompt = "Vous devez raccorder une tranchée enterrée de 35 m entre votre citerne et le potager sans outil spécial de sertissage. Quel tuyau est le plus adapté ?"
+options = [
+  "Du PVC gris d'évacuation collé (non prévu pour la pression)",
+  "Du PER standard nu enterré directement sans fourreau",
+  "Du PEHD « bande bleue » (PN 10/16) avec raccords à compression démontables, résistant et posé sous profondeur hors gel",
+  "Un tuyau souple d'arrosage ordinaire enterré à 10 cm"
+]
+correct_index = 2
+explanation = "Le PEHD bande bleue est le standard absolu pour les tranchées extérieures : robuste, durable sous pression, compatible avec des raccords à compression sans outillage coûteux, à poser sous profondeur hors gel."
+
+[[questions]]
+id = "atel2-q3"
+kind = "choice"
+prompt = "Sur quel type de raccord utilise-t-on de la filasse + pâte à joint (et sur lequel ne faut-il JAMAIS en mettre) ?"
+options = [
+  "Filasse + pâte sur un filetage métal/métal (laiton, acier) enroulée dans le sens du vissage ; JAMAIS sur un écrou libre à portée plate qui fonctionne uniquement avec un joint plat (fibre ou EPDM)",
+  "Filasse + pâte systématiquement sur tous les raccords, y compris par-dessus les joints plats en caoutchouc",
+  "Uniquement sur les raccords en plastique fin à serrer au maximum",
+  "Enroulée dans le sens inverse du vissage pour mieux freiner l'écrou"
+]
+correct_index = 0
+explanation = "Sur une portée plate (flexible, raccord union, compteur), c'est l'écrasement du joint plat qui assure l'étanchéité : mettre de la filasse sur le filetage empêche de serrer jusqu'au joint et crée une fuite ! En revanche, filasse + pâte (enroulée dans le sens du vissage sur filets légèrement griffés) excelle sur les raccords filetés laiton."
+
+[[questions]]
+id = "atel2-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une pompe de surface classique installée au bord d'un puits peut facilement aspirer l'eau située à 12 mètres de profondeur verticale."
+answer = false
+explanation = "Faux ! Une pompe de surface s'appuie sur la pression atmosphérique (~10 m théoriques) : avec les pertes de charge et la cavitation, la limite physique d'aspiration est d'environ 7 m de dénivelé vertical. Au-delà, une pompe immergée (qui pousse l'eau vers le haut) est indispensable."
+
+[[questions]]
+id = "atel2-q5"
+kind = "order"
+prompt = "Replacez ces 4 gestes dans l'ordre exact pour mettre un réseau de jardin hors gel avant l'hiver :"
+steps = [
+  "Fermer la vanne d'arrêt intérieure (située dans un local hors gel) qui alimente la branche extérieure",
+  "Ouvrir la vanne de purge située au point le plus bas du circuit extérieur",
+  "Ouvrir tous les robinets de jardin en aval pour faire appel d'air et laisser toute l'eau s'écouler par gravité",
+  "Vidanger le corps de la pompe de surface par son bouchon inférieur (ou la rentrer au sec hors gel)"
+]
+explanation = "L'eau qui gèle gagne ~9 % de volume et fait éclater laiton, cuivre et corps de pompe : fermer en amont, purger au point bas ET ouvrir les robinets pour faire entrer l'air garantissent des tuyaux vraiment vides."

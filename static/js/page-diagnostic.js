@@ -9,6 +9,7 @@ const PLANT_GROUPS = [
   { id: "racines-bulbes", label: "Carotte, poireau, oignon, ail, panais" },
   { id: "legumineuses", label: "Haricot, petit pois, fève" },
   { id: "petits-fruits", label: "Fraisier, framboisier, petits fruits" },
+  { id: "verger-fruitiers", label: "Arbres fruitiers (pommier, poirier, pêcher, cerisier…)" },
   { id: "toutes", label: "Je ne sais pas / plusieurs plantes / un insecte" },
 ];
 
@@ -17,6 +18,7 @@ const ZONE_LABELS = {
   fruits: "Fruits, fleurs ou têtes/tiges (taches, pourriture, coulure, cœur creux)",
   "jeunes-plants": "Jeunes plants, semis ou racines",
   animaux: "Insecte ou petite bête observée",
+  verger: "Arbres fruitiers & petits fruits (cloque, tavelure, carpocapse, momies…)",
 };
 
 function initDiagnosticPage() {

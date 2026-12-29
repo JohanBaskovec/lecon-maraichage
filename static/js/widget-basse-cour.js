@@ -132,7 +132,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur basse-cour • Chapitre 21.2</p>
+          <p class="lab-kicker">Simulateur basse-cour • Chapitre 25.2</p>
           <h3>Dimensionneur de basse-cour au potager</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

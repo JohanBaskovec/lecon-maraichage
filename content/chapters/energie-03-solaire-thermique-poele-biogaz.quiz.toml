@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 26.3 — Solaire thermique, poêle de masse & vérité biogaz / Jean Pain"
+intro = "Cinq questions de physique appliquée et de sécurité sur le thermosiphon solaire, le Rocket Mass Heater, la méthanisation et le compost thermique."
+
+[[questions]]
+id = "ener3-q1"
+kind = "choice"
+image = "solaire-thermique-poele-masse.webp"
+prompt = "Pour qu'un chauffe-eau solaire thermique fonctionne naturellement en thermosiphon (sans aucune pompe électrique), quelle condition géométrique est strictement indispensable ?"
+options = [
+  "Le ballon d'eau chaude doit être enterré sous le capteur",
+  "Le bas du ballon de stockage doit être situé plus haut que le sommet du capteur, avec une conduite chaude en pente montante continue",
+  "Le capteur doit être posé parfaitement à plat (0°) sur le sol",
+  "La conduite chaude doit former un siphon inversé vers le bas avant de remonter dans le ballon"
+]
+correct_index = 1
+explanation = "Le thermosiphon repose sur la poussée d'Archimède : l'eau chauffée (moins dense) monte naturellement vers le ballon surélevé, tandis que l'eau froide redescend vers le bas du capteur. Une pente montante continue sans point haut piège-air est indispensable."
+
+[[questions]]
+id = "ener3-q2"
+kind = "choice"
+prompt = "En France, pourquoi recommande-t-on souvent d'incliner un capteur solaire thermique ECS autour de 55° à 65° plein Sud (plutôt que 25–30°) ?"
+options = [
+  "Pour capter plus efficacement le soleil bas d'hiver et de mi-saison tout en limitant la surchauffe et la vaporisation estivales",
+  "Parce que le verre ne laisse passer la lumière qu'au-dessus de 55°",
+  "Pour empêcher complètement la neige de fondre sur le panneau",
+  "Pour augmenter la production de légionelles dans le ballon"
+]
+correct_index = 0
+explanation = "Une forte inclinaison (55–65°) favorise l'incidence perpendiculaire face au soleil bas d'automne/hiver/printemps et réfléchit une partie du rayonnement excessif du soleil haut d'été, limitant les risques de stagnation et surchauffe."
+
+[[questions]]
+id = "ener3-q3"
+kind = "choice"
+image = "solaire-thermique-poele-masse.webp"
+prompt = "Dans un Rocket Mass Heater ou un poêle de masse, que risque-t-on si l'on rallonge excessivement le banc thermique au point que les fumées sortent sous 90 °C dans la cheminée ?"
+options = [
+  "Un rendement de 120 % sans aucun entretien",
+  "Une perte de tirage et la condensation de vapeur d'eau mêlée aux suies formant du bistre/créosote inflammable (risque de feu de cheminée)",
+  "Une surchauffe immédiate du conduit qui fond l'acier inox",
+  "Aucun effet, plus les fumées sont froides mieux la cheminée tire"
+]
+correct_index = 1
+explanation = "Les fumées doivent quitter le banc thermique au-dessus de ~100–120 °C pour entretenir un tirage franc et éviter la condensation acide qui dépose du bistre hautement inflammable dans le conduit."
+
+[[questions]]
+id = "ener3-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Dans un petit jardin en France métropolitaine, une cuve de biogaz domestique de 2 m³ alimentée par les épluchures d'une famille suffit à assurer gratuitement toute la cuisson en plein mois de janvier."
+answer = false
+explanation = "Faux ! Les archées méthanogènes mésophiles réclament 30–38 °C : en hiver en France, chauffer un petit digesteur consomme presque autant (ou plus) d'énergie qu'il n'en produit, et les simples épluchures familiales représentent un volume bien trop faible face aux besoins quotidiens."
+
+[[questions]]
+id = "ener3-q5"
+kind = "order"
+prompt = "Suivez dans l'ordre exact le trajet des gaz chauds à l'intérieur d'un Rocket Mass Heater bien conçu :"
+steps = [
+  "Arrivée d'air frais extérieur et combustion vive du bois sec dans le foyer et le tunnel horizontal",
+  "Montée des flammes et post-combustion à 800–1 000 °C dans la cheminée interne isolée (heat riser)",
+  "Descente autour de la cloche métallique puis parcours horizontal dans le banc d'inertie en terre (1 à 3 tonnes)",
+  "Évacuation finale (> 100–120 °C) par un conduit de cheminée vertical isolé conforme DTU 24.1"
+]
+explanation = "Le secret du Rocket Mass Heater combine combustion vive ultra-chaude dans le heat riser isolé, transfert thermique dans la cloche et le banc de masse, puis évacuation sûre à température suffisante pour un tirage propre."

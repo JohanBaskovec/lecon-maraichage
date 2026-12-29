@@ -17,7 +17,7 @@ term = "ADIVALOR & SPANC"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "ADIVALOR est la filière française officielle de collecte et recyclage des films plastiques agricoles en fin de vie ; le SPANC contrôle l'assainissement non collectif des eaux usées domestiques de maison (distinct de l'eau claire de lavage des légumes)."
-chapter_number = "20.2"
+chapter_number = "23.2"
 chapter_slug = "eau-hors-reseau-plastiques"
 aliases = ["ADIVALOR", "SPANC"]
 
@@ -49,7 +49,7 @@ term = "Albédo (pouvoir réfléchissant)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Part du rayonnement solaire réfléchie par une surface : un paillis clair (paille dorée, albédo ~0,25–0,35) combine réflexion solaire, ombrage et forte isolation thermique pour garder le sol 8 à 12 °C plus frais qu'une toile plastique noire ou un sol nu sombre."
-chapter_number = "17.2"
+chapter_number = "18.2"
 chapter_slug = "maraichage-climat-chaud-sec"
 image = "glossaire-albedo.webp"
 
@@ -121,7 +121,7 @@ term = "Aminopyralide (herbicide persistant)"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Désherbant sélectif utilisé sur prairies ou céréales conventionnelles qui résiste à la digestion des herbivores ET au compostage. Quelques traces dans un fumier ou foin tordent les feuilles et stérilisent tomates, haricots et pommes de terre (détectable par le test du haricot en 14 à 21 jours, à l'apparition des premières feuilles trifoliées)."
-chapter_number = "21.1"
+chapter_number = "25.1"
 chapter_slug = "fumiers-et-amendements-animaux"
 aliases = ["aminopyralide", "clopyralide"]
 
@@ -174,7 +174,7 @@ term = "Argile kaolinite blanche"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Argile minérale fine (souvent calcinée) pulvérisée en pellicule blanche protectrice : réfléchit une large part du spectre solaire (UV, visible et proche infrarouge) contre les coups de soleil (−4 à −6 °C sur fruits/feuilles) et perturbe la ponte de certains ravageurs. Porter un masque anti-poussières FFP2 lors de la pesée et du mélange."
-chapter_number = "18.3"
+chapter_number = "19.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "argile-kaolinite-pulverisateur-filet.webp"
 aliases = ["kaolin"]
@@ -260,7 +260,7 @@ term = "Bacillus thuringiensis (Btk)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Bactérie naturelle de biocontrôle ciblant exclusivement les chenilles de papillons (piéride, noctuelle, pyrale) par ingestion, sans nuire aux abeilles ni aux coccinelles ; s'applique le soir hors UV."
-chapter_number = "18.3"
+chapter_number = "19.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 aliases = ["Btk", "Bt"]
 
@@ -313,7 +313,7 @@ term = "Bicarbonate de potassium"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Produit phytosanitaire de biocontrôle soumis à AMM / mention EAJ en France (distinct du bicarbonate de sodium, substance de base mais riche en Na⁺ défavorable à la structure du sol). Agit par choc osmotique et alcalinisation de surface contre l'oïdium : respecter la dose d'étiquette (souvent 3–5 g/L) SANS ajouter de savon noir, les spécialités commerciales contenant déjà des mouillants (risque de brûlure foliaire)."
-chapter_number = "18.3"
+chapter_number = "19.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "glossaire-savon-noir-bicarbonate.webp"
 aliases = ["bicarbonate de potassium"]
@@ -346,7 +346,7 @@ term = "Blanchiment (avant congélation)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Immersion courte (2 à 4 min) des légumes dans l'eau bouillante ou à la vapeur suivie d'un refroidissement immédiat dans l'eau glacée afin de désactiver les enzymes qui dégradent couleur et saveur à −18 °C."
-chapter_number = "20.3"
+chapter_number = "23.3"
 chapter_slug = "transformation-conservation-complete"
 image = "glossaire-blanchiment-legumes.webp"
 
@@ -388,7 +388,7 @@ term = "Botulisme & seuil critique du pH 4,6"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Intoxication grave causée par la toxine de Clostridium botulinum en bocal sans air au-dessus de pH 4,6 : les légumes peu acides (haricots, carottes, betteraves, petits pois) exigent un autoclave certifié (pressure canner) à 116–121 °C (jamais un bain-marie à 100 °C ni une simple Cocotte-Minute domestique ! ; courgettes, aubergines et ratatouille huilée se congèlent, sans barème domestique validé en bocal). Par ailleurs, ne jamais donner de miel avant l'âge d'un an (risque de botulisme infantile, ANSES/OMS)."
-chapter_number = "20.3"
+chapter_number = "23.3"
 chapter_slug = "transformation-conservation-complete"
 image = "schema-conserves-securite.webp"
 aliases = ["Clostridium botulinum", "autoclave"]
@@ -486,7 +486,7 @@ term = "Cambium (et cal cicatriciel)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Fine assise de cellules souches actives située entre le xylème (à l'intérieur) et le phloème (à l'extérieur) — sous l'écorce chez les ligneux : son alignement exact entre porte-greffe et greffon permet la soudure (cal) et la reconnexion des vaisseaux en 5 à 7 jours."
-chapter_number = "18.2"
+chapter_number = "19.2"
 chapter_slug = "atelier-greffage-potager"
 image = "glossaire-cambium-greffe.webp"
 
@@ -506,7 +506,7 @@ term = "Carpophore (et volée / flush)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Organe fructifère visible du champignon (pied et chapeau) produit périodiquement en vagues synchronisées appelées « volées » (flush) par le réseau souterrain du mycélium."
-chapter_number = "17.4"
+chapter_number = "18.4"
 chapter_slug = "mycoculture-potager-champignons"
 image = "mycoculture-potager-champignons.webp"
 aliases = ["volée", "flush"]
@@ -593,7 +593,7 @@ term = "Chilling injury (accident de froid au frigo)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Lésion cellulaire irréversible subie sous 10–12 °C par les légumes d'origine tropicale (tomate, basilic, aubergine, patate douce, courge), provoquant perte d'arôme, noircissement ou pourriture rapide."
-chapter_number = "16.3"
+chapter_number = "21.3"
 chapter_slug = "ergonomie-recolte-lavage-stockage"
 
 [[entries]]
@@ -634,7 +634,7 @@ term = "Cire d'abeille"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Cire naturelle sécrétée par les abeilles pour bâtir les rayons et operculer le miel. Fondue avec une huile végétale, elle permet de fabriquer un baume hydrofuge pour outils et un mastic de greffage naturel."
-chapter_number = "21.4"
+chapter_number = "25.5"
 chapter_slug = "apiculture-abeilles-miel-cire"
 image = "glossaire-cire-abeille.webp"
 aliases = ["cire d'abeille", "opercules"]
@@ -794,7 +794,7 @@ term = "CUMA (Coopérative d'Utilisation de Matériel Agricole)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Coopérative locale d'agriculteurs permettant d'acheter et de partager ensemble des machines coûteuses ou ponctuelles (broyeur de branches, décompacteur, arracheuse, remorque), divisant fortement l'endettement individuel."
-chapter_number = "16.6"
+chapter_number = "21.6"
 chapter_slug = "mecanisation-automatisation-couts"
 aliases = ["CUMA"]
 
@@ -814,7 +814,7 @@ term = "Décoction (végétale)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Préparation naturelle obtenue en laissant tremper une plante fibreuse (notamment la prêle riche en silice) 24 h dans l'eau froide puis en la faisant frémir 20 à 30 minutes à couvert avant filtration. Pulvérisée diluée, la décoction de prêle renforce préventivement les parois foliaires contre les champignons."
-chapter_number = "18.3"
+chapter_number = "19.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "glossaire-decoction-infusion.webp"
 aliases = ["décoction"]
@@ -836,7 +836,7 @@ term = "DLI & PPFD (dose de lumière pépinière)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Le PPFD (µmol/m²/s) mesure le débit instantané de photons utiles à la photosynthèse, et le DLI (mol/m²/j) la dose totale cumulée sur la journée : un plant vigoureux exige 10 à 14 mol/m²/j pour ne pas filer."
-chapter_number = "18.1"
+chapter_number = "19.1"
 chapter_slug = "pepiniere-professionnelle-plants"
 aliases = ["PPFD", "DLI"]
 
@@ -876,7 +876,7 @@ term = "Dry-farming (culture en sec)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Technique de culture sans arrosage estival reposant sur un sol profond rechargé en pluies hivernales, un sevrage racinaire précoce (racines plongeant à 80–120 cm) et la coupure de l'évaporation capillaire par paillis clair ou binage fin."
-chapter_number = "17.2"
+chapter_number = "18.2"
 chapter_slug = "maraichage-climat-chaud-sec"
 image = "jardin-sec-mediterraneen.webp"
 aliases = ["culture en sec", "maraîchage xérique"]
@@ -898,7 +898,7 @@ term = "EDE, SIRE, DDPP & EANA (déclarations élevage)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Quatre repères clés en France : l'EDE identifie ovins, caprins, bovins et porcs dès le 1ᵉʳ animal ; le SIRE (IFCE) gère puce et livret des équidés ; la DDPP encadre l'hygiène sanitaire des ventes de produits animaux (œufs, lait, viande) ; un EANA est une salle d'abattage à la ferme déclarée (Établissement d'Abattage Non Agréé) pour producteurs de volailles et lapins (< 25 000 équivalents-poulets/an)."
-chapter_number = "21.6"
+chapter_number = "25.9"
 chapter_slug = "reglementation-elevage-sanitaire"
 aliases = ["EDE", "SIRE", "DDPP", "EANA"]
 
@@ -938,7 +938,7 @@ term = "Enceinte de cicatrisation (greffage)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Mini-caisson humide (95 % d'humidité, 23–25 °C : pénombre J1–2 puis lumière douce diffuse J3–4 avant acclimatation progressive J5–7) indispensable pour empêcher un greffon privé de racines de flétrir pendant la soudure."
-chapter_number = "18.2"
+chapter_number = "19.2"
 chapter_slug = "atelier-greffage-potager"
 image = "atelier-greffage-confinement.webp"
 
@@ -989,7 +989,7 @@ term = "Espèce grégaire & bien-être animal"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Qualifie un animal qui a besoin de vivre en groupe pour son équilibre psychologique et physiologique (poules, canards, brebis, chèvres, chevaux, ânes). En élevage familial, on ne garde jamais un animal grégaire seul."
-chapter_number = "21.6"
+chapter_number = "25.9"
 chapter_slug = "reglementation-elevage-sanitaire"
 aliases = ["grégaire", "grégaires"]
 
@@ -999,7 +999,7 @@ term = "Éthylène (C₂H₄)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Hormone végétale gazeuse émise par les fruits climactériques (tomates, pommes, poires, melons) qui accélère le vieillissement, le jaunissement ou l'amertume des légumes sensibles stockés à proximité (salades, carottes, brocolis)."
-chapter_number = "16.3"
+chapter_number = "21.3"
 chapter_slug = "ergonomie-recolte-lavage-stockage"
 image = "glossaire-ethylene.webp"
 
@@ -1009,7 +1009,7 @@ term = "ETP (Évapotranspiration Potentielle)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Quantité d'eau (en mm/jour, soit L/m²/jour) perdue cumulativement par évaporation du sol et transpiration d'un couvert végétal bien alimenté : 2–3 mm/j au printemps, 4–6 mm/j en été, jusqu'à 7 mm/j en canicule."
-chapter_number = "16.2"
+chapter_number = "21.2"
 chapter_slug = "irrigation-technique-reseau"
 image = "glossaire-etp.webp"
 aliases = ["évapotranspiration", "ETP"]
@@ -1106,7 +1106,7 @@ term = "Fientes (de volailles)"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Déjections de poules, canards ou pigeons, très riches en phosphore et en acide urique rapidement dégradé par les bactéries en ammoniac brûlant (NH₃/NH₄⁺, C/N ≈ 7–10). Brûlantes si utilisées fraîches : toujours les composter 6 mois avec 2 volumes de paille ou feuilles mortes."
-chapter_number = "21.1"
+chapter_number = "25.1"
 chapter_slug = "fumiers-et-amendements-animaux"
 aliases = ["fiente", "fientes"]
 
@@ -1159,7 +1159,7 @@ term = "Fumier (frais vs composté)"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Mélange de déjections animales (cheval, bovin, mouton, volaille, lapin) et de litière végétale (paille). Le fumier frais est trop riche en ammoniac et en graines d'adventices : il brûle les racines et favorise les ravageurs. On le composte presque toujours (6 à 12 mois, odeur de sous-bois) avant usage ; seules les crottes sèches de lapin (0,5–1 kg/m², à distinguer de la litière de lapin imbibée d'urine qui est chaude et brûlante !) s'épandent en surface en respectant les délais sanitaires."
-chapter_number = "21.1"
+chapter_number = "25.1"
 chapter_slug = "fumiers-et-amendements-animaux"
 image = "fumiers-comparaison-six-especes.webp"
 aliases = ["fumier", "fumiers"]
@@ -1192,7 +1192,7 @@ term = "Gaine goutte-à-goutte (T-Tape)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Gaine plate maraîchère basse pression (0,6 à 1 bar) à goutteurs intégrés tous les 20–30 cm, alimentée obligatoirement derrière un filtre 130 µm et un régulateur 1 bar pour irriguer au pied sans mouiller le feuillage."
-chapter_number = "16.2"
+chapter_number = "21.2"
 chapter_slug = "irrigation-technique-reseau"
 image = "filtre-tamis-regulateur-goutte.webp"
 aliases = ["gaine goutte-à-goutte", "T-Tape"]
@@ -1203,7 +1203,7 @@ term = "Glomaline"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Fraction de glycoprotéines liées à la glomaline (GRSP), composants structuraux des parois hyphales des champignons mycorhiziens à arbuscules libérés lors du renouvellement des hyphes (et non une colle activement sécrétée) : avec l'humus, les mucilages microbiens, les hyphes et les ponts Ca²⁺, elles contribuent à stabiliser les grumeaux face aux pluies."
-chapter_number = "19.2"
+chapter_number = "20.2"
 chapter_slug = "microbiologie-sol-test-vess"
 image = "glossaire-ratio-fb-glomaline.webp"
 
@@ -1311,7 +1311,7 @@ term = "Herse rotative superficielle"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Outil animé (sur motoculteur porte-outils ou tracteur) muni de dents verticales travaillant uniquement les 2 à 5 premiers centimètres pour affiner un lit de semence sans retourner le sol ni créer de semelle lissée."
-chapter_number = "16.6"
+chapter_number = "21.6"
 chapter_slug = "mecanisation-automatisation-couts"
 image = "glossaire-herse-rotative.webp"
 aliases = ["herse rotative"]
@@ -1375,7 +1375,7 @@ term = "Hydrocooling (pré-refroidissement)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Immersion rapide (3 à 5 min) des légumes-feuilles et racines dès la cueillette dans un bain d'eau froide potable (8–12 °C) pour évacuer la chaleur de champ 15× plus vite que l'air avant essorage doux. À proscrire sur tomates chaudes (aspiration d'eau par le pédoncule / risque sanitaire), oignons, ail, courges, petits fruits et légumes sensibles au froid (< 10 °C)."
-chapter_number = "16.3"
+chapter_number = "21.3"
 chapter_slug = "ergonomie-recolte-lavage-stockage"
 image = "station-lavage-recolte.webp"
 
@@ -1385,7 +1385,7 @@ term = "Hydromorphie (sol engorgé)"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Engorgement prolongé d'un sol par de l'eau stagnante qui chasse l'oxygène, asphyxie les racines et donne à la terre une teinte gris bleuté parsemée de taches rouille (révélée par renoncule rampante et prêle)."
-chapter_number = "19.1"
+chapter_number = "20.1"
 chapter_slug = "plantes-bio-indicatrices-atlas"
 aliases = ["hydromorphe"]
 
@@ -1406,7 +1406,7 @@ term = "Hydroponie (culture hors-sol)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Culture de plantes sans terre dont les racines baignent dans un substrat inerte irrigué par une solution minérale nutritive pilotée (pH/EC) : forts rendements et économie d'eau, mais non éligible au label Agriculture Biologique européen."
-chapter_number = "16.6"
+chapter_number = "21.6"
 chapter_slug = "mecanisation-automatisation-couts"
 image = "glossaire-hydroponie.webp"
 aliases = ["hors-sol"]
@@ -1449,7 +1449,7 @@ term = "Infusion végétale"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Extraction douce des principes volatils d'une plante tendre ou aromatique (camomille, sauge) en versant de l'eau frémissante dessus 15 à 30 min à couvert sans faire bouillir. Attention : l'ail s'extrait à froid (l'eau > 60 °C détruit l'alliinase qui forme l'allicine) et la tanaisie (riche en thuyone neurotoxique) ne se pulvérise pas sur des feuilles consommables."
-chapter_number = "18.3"
+chapter_number = "19.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "glossaire-decoction-infusion.webp"
 aliases = ["infusion"]
@@ -1460,7 +1460,7 @@ term = "Inversion thermique (lac d'air froid)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Phénomène nocturne par ciel clair où l'air froid, plus dense et plus lourd, coule le long des pentes et s'accumule au fond des vallées, créant des gelées plus sévères qu'à mi-pente en adret (versant ensoleillé au sud, par opposition à l'ubac exposé au nord)."
-chapter_number = "17.3"
+chapter_number = "18.3"
 chapter_slug = "maraichage-montagne-froid"
 image = "poche-gel-pente.webp"
 aliases = ["lac d'air froid", "adret", "ubac"]
@@ -1482,7 +1482,7 @@ term = "Ivermectine (vermifuge)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Antiparasitaire chimique (lactone macrocyclique) fréquemment administré aux chevaux, bovins ou moutons : excrété pendant 2 à 4 semaines dans les crottins, il décime les bousiers, larves d'insectes coprophages, collemboles et nématodes bénéfiques du sol."
-chapter_number = "21.1"
+chapter_number = "25.1"
 chapter_slug = "fumiers-et-amendements-animaux"
 aliases = ["ivermectine", "vermifuge", "vermifuges"]
 
@@ -1503,7 +1503,7 @@ term = "Lactosérum (petit-lait)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Liquide jaune-vert obtenu à l'égouttage du caillé fromager, constitué majoritairement de lactose (~70–75 % de la matière sèche), de protéines solubles et de minéraux. Bien valorisé par les porcs ou dilué au compost ; chez les poules (dépourvues de lactase), ne donner qu'en très faible proportion, dilué ou fermenté pour éviter les diarrhées."
-chapter_number = "21.3"
+chapter_number = "25.3"
 chapter_slug = "producteurs-lait-et-laine"
 aliases = ["lactosérum", "petit-lait"]
 
@@ -1513,7 +1513,7 @@ term = "Laine de mouton (en paillage)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Toison brute non lavée utilisée comme paillage horticole : retient jusqu'à 3 fois son poids en eau, isole le sol, freine les limaces et libère lentement ~10–12 % d'azote sur 1 à 2 ans. Toujours vérifier auprès de l'éleveur l'absence d'ectoparasiticides persistants (cyperméthrine, diazinon, pour-on) avant usage au potager."
-chapter_number = "21.1"
+chapter_number = "25.1"
 chapter_slug = "fumiers-et-amendements-animaux"
 image = "glossaire-laine-mouton-paillage.webp"
 aliases = ["laine de mouton", "laine brute"]
@@ -1618,7 +1618,7 @@ term = "Macération (à froid)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Trempage de plantes fraîches hachées dans l'eau froide (de pluie de préférence) pendant 12 à 48 heures maximum, avant que la fermentation ne démarre (contrairement au purin qui fermente 1 à 2 semaines). La macération courte d'ortie ou d'ail s'utilise diluée comme répulsif doux."
-chapter_number = "18.3"
+chapter_number = "19.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 aliases = ["macération"]
 
@@ -1650,7 +1650,7 @@ term = "Marge horaire (micro-ferme)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Revenu dégagé par une culture divisé par l'ensemble des heures de travail qu'elle exige (implantation, soin, récolte, lavage et vente). En maraîchage manuel, c'est l'indicateur économique prioritaire devant le rendement au m²."
-chapter_number = "16.5"
+chapter_number = "21.5"
 chapter_slug = "installer-microferme-economie"
 
 [[entries]]
@@ -1681,7 +1681,7 @@ term = "Minéralisation"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Transformation progressive par les bactéries et champignons du sol de la matière organique (humus, compost, engrais verts) en ions minéraux directement assimilables par les racines."
-chapter_number = "16.4"
+chapter_number = "21.4"
 chapter_slug = "bilan-fertilisation-organique-pro"
 image = "glossaire-mineralisation.webp"
 
@@ -1723,7 +1723,7 @@ term = "Mycoculture (culture des champignons)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Culture raisonnée de champignons saprotrophes comestibles (strophaire, pleurote, shiitaké) sur copeaux de feuillus, paille pasteurisée ou bûches dans les zones ombragées du jardin."
-chapter_number = "17.4"
+chapter_number = "18.4"
 chapter_slug = "mycoculture-potager-champignons"
 image = "strophaires-broyat-buches-shiitake.webp"
 
@@ -1744,7 +1744,7 @@ term = "NAPI (déclaration de ruches)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Numéro d'Apiculteur attribué lors de la déclaration annuelle obligatoire des ruches en France (du 1ᵉʳ septembre au 31 décembre), exigée dès la toute première ruche même sans vente de miel."
-chapter_number = "21.6"
+chapter_number = "25.9"
 chapter_slug = "reglementation-elevage-sanitaire"
 aliases = ["NAPI"]
 
@@ -1795,7 +1795,7 @@ term = "Noue d'infiltration (swale)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Fossé peu profond creusé strictement à l'horizontale le long d'une courbe de niveau sur un terrain en pente, conçu pour freiner les pluies d'orage et infiltrer lentement l'eau dans le sol."
-chapter_number = "17.2"
+chapter_number = "18.2"
 chapter_slug = "maraichage-climat-chaud-sec"
 image = "schema-maraichage-xeric.webp"
 aliases = ["swale", "noue"]
@@ -1900,7 +1900,7 @@ term = "Pâturage tournant dynamique"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Gestion de prairie divisée en paddocks pâturés brièvement (3–4 jours) en laissant 6–8 cm d'herbe pour optimiser la repousse et éviter ~80 % des larves L3 de strongles ; pour casser réellement leur cycle, il faut un repos long (≥ 60–90 jours en été sec), une fauche de foin ou une alternance avec bovins/équidés."
-chapter_number = "21.3"
+chapter_number = "25.3"
 chapter_slug = "producteurs-lait-et-laine"
 image = "glossaire-paturage-tournant.webp"
 aliases = ["pâturage tournant", "paddock", "paddocks", "strongles"]
@@ -1944,7 +1944,7 @@ term = "Phosphore Olsen (analyse de sol)"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Méthode de laboratoire mesurant la fraction de phosphore réellement assimilable par les plantes ; précieuse pour détecter une surcharge silencieuse après plusieurs années d'apports massifs de compost."
-chapter_number = "16.4"
+chapter_number = "21.4"
 chapter_slug = "bilan-fertilisation-organique-pro"
 aliases = ["Olsen"]
 image = "glossaire-phosphore-olsen.webp"
@@ -1986,7 +1986,7 @@ term = "Phytoépuration (bassin planté)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Épuration biologique d'eaux claires chargées de matière organique (eau de lavage des légumes sans détergent) via un lit de graviers planté d'hélophytes : en filtre horizontal saturé, le massif est majoritairement anoxique avec des micro-zones aérobies localisées autour des racines (aérenchyme). Attention : les rhizomes de roseaux/massettes peuvent perforer une bâche EPDM fine (prévoir géotextile épais ou bac rigide)."
-chapter_number = "20.2"
+chapter_number = "23.2"
 chapter_slug = "eau-hors-reseau-plastiques"
 image = "cuve-pluie-filtre-phytoepuration.webp"
 aliases = ["phytopurification", "hélophytes"]
@@ -2028,7 +2028,7 @@ term = "Plante bio-indicatrice"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Espèce sauvage spontanée qui, lorsqu'elle forme une population dominante en cortège (≥ 20–30 %), fournit un indice terrain sur l'état physique ou chimique du sol (tassement, engorgement, pH, richesse en azote)."
-chapter_number = "19.1"
+chapter_number = "20.1"
 chapter_slug = "plantes-bio-indicatrices-atlas"
 image = "ortie-rumex-prele-mouron-sol.webp"
 aliases = ["plantes bio-indicatrices", "bio-indicatrices"]
@@ -2083,7 +2083,7 @@ term = "PNPP (Préparations Naturelles Peu Préoccupantes)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Catégorie réglementaire regroupant les substances de base européennes validées (décoction de prêle, extrait d'ortie, bicarbonate de sodium, lécithine) et les substances naturelles à usage biostimulant / SNUB (ortie, consoude) — à distinguer des produits de biocontrôle soumis à AMM/EAJ comme le bicarbonate de potassium, les sels potassiques d'acides gras ou le Bacillus thuringiensis (Btk)."
-chapter_number = "18.3"
+chapter_number = "19.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "biocontrole-pnpp-jardin.webp"
 aliases = ["substances de base", "PNPP"]
@@ -2178,7 +2178,7 @@ term = "Présure (coagulation du lait)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Préparation enzymatique coagulante issue strictement de la caillette de jeunes ruminants (les alternatives sans origine animale sont appelées coagulants microbiens ou végétaux), ajoutée au lait tiède avec des ferments lactiques pour obtenir le caillé fromager."
-chapter_number = "21.3"
+chapter_number = "25.3"
 chapter_slug = "producteurs-lait-et-laine"
 aliases = ["présure", "caillé"]
 
@@ -2198,7 +2198,7 @@ term = "Propolis"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Résine végétale récoltée par les abeilles sur les bourgeons d'arbres (peuplier, bouleau, conifères) pour colmater les fissures et assainir la ruche grâce à ses propriétés antiseptiques et antifongiques."
-chapter_number = "21.4"
+chapter_number = "25.5"
 chapter_slug = "apiculture-abeilles-miel-cire"
 image = "glossaire-propolis.webp"
 aliases = ["propolis"]
@@ -2272,7 +2272,7 @@ term = "Ratio F:B (Champignons / Bactéries)"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Gradient écologique entre biomasse fongique et bactérienne du sol (et non une cible rigide universelle 1:1) : les sols remués à apports azotés rapides favorisent plutôt les bactéries (tolérées par les choux), tandis que le non-travail et les paillis carbonés/ligneux (feuilles, BRF) développent les réseaux fongiques précieux pour la majorité des légumes, petits fruits et arbres."
-chapter_number = "19.2"
+chapter_number = "20.2"
 chapter_slug = "microbiologie-sol-test-vess"
 image = "glossaire-ratio-fb-glomaline.webp"
 
@@ -2442,7 +2442,7 @@ term = "Savon noir potassique"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Savon mou liquide à base d'huile végétale et de potasse (sans solvant ni parfum). En France, seuls les sels de potassium d'acides gras dotés d'une AMM / mention EAJ sont autorisés en usage insecticide (hors PNPP ; le savon noir ménager reste réservé au nettoyage du miellat). Dilué à 1,5–3 % (15–30 mL/L) en eau douce ou de pluie et appliqué le soir (hors soleil, abeilles et larves d'auxiliaires), il agit par contact physique en dissolvant la cuticule cireuse des pucerons, cochenilles et aleurodes."
-chapter_number = "18.3"
+chapter_number = "19.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "glossaire-savon-noir-bicarbonate.webp"
 aliases = ["savon noir", "savon noir potassique"]
@@ -2473,7 +2473,7 @@ term = "Semelle de labour"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Croûte souterraine lisse et imperméable formée à 15–25 cm de profondeur par le passage répété d'une charrue ou d'un motoculteur, bloquant l'infiltration de l'eau et déviant les racines à l'horizontale."
-chapter_number = "19.1"
+chapter_number = "20.1"
 chapter_slug = "plantes-bio-indicatrices-atlas"
 image = "schema-beche-vs-grelinette.webp"
 
@@ -2611,7 +2611,7 @@ term = "Sub-irrigation & fertigation"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "La sub-irrigation arrose les semis par le bas (capillarité dans un bac d'eau) en gardant la surface sèche contre fonte des semis et sciarides ; la fertigation apporte un engrais organique doux dilué directement dans l'eau d'arrosage."
-chapter_number = "18.1"
+chapter_number = "19.1"
 chapter_slug = "pepiniere-professionnelle-plants"
 aliases = ["sub-irrigation", "fertigation"]
 
@@ -2663,7 +2663,7 @@ term = "Tensiomètre (du sol)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Capteur à bougie poreuse planté au niveau des racines qui mesure la force de succion nécessaire à la plante pour boire, permettant de déclencher l'irrigation exactement au bon moment sans gaspiller d'eau."
-chapter_number = "16.2"
+chapter_number = "21.2"
 chapter_slug = "irrigation-technique-reseau"
 image = "glossaire-tensiometre.webp"
 
@@ -2673,7 +2673,7 @@ term = "Test bêche VESS (Sq1 à Sq5)"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Méthode standardisée internationale d'évaluation visuelle de la structure du sol sur un bloc de 25 cm prélevé à la bêche, notée de Sq1 (grumeleux idéal) à Sq5 (compact et asphyxié)."
-chapter_number = "19.2"
+chapter_number = "20.2"
 chapter_slug = "microbiologie-sol-test-vess"
 image = "test-beche-vess-motte-grumeaux.webp"
 aliases = ["VESS", "test bêche"]
@@ -2694,7 +2694,7 @@ term = "Thigmomorphogenèse"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Réaction physiologique d'une plante au vent ou au brossage doux quotidien (médiée notamment par les jasmonates et l'éthylène) : elle réduit nettement l'élongation (−20 à −30 % de hauteur), épaissit légèrement la tige (+5 à +15 % de diamètre) et donne un plant trapu et résistant."
-chapter_number = "18.1"
+chapter_number = "19.1"
 chapter_slug = "pepiniere-professionnelle-plants"
 
 [[entries]]
@@ -2714,7 +2714,7 @@ term = "Tracteur à poules (chicken tractor)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Enclos mobile léger sans fond déplacé de planche en planche uniquement après récolte : les poules y grattent les résidus, dévorent larves et limaces et fertilisent sans jamais saccager les cultures actives."
-chapter_number = "21.2"
+chapter_number = "25.2"
 chapter_slug = "basse-cour-oeufs-et-viande"
 image = "glossaire-tracteur-poules.webp"
 aliases = ["tracteur à poules", "chicken tractor"]
@@ -2725,7 +2725,7 @@ term = "Traction animale maraîchère"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Utilisation raisonnée d'un âne ou d'un cheval de trait léger attelé à des porte-outils sur roues (Kassine, bineuse, buttoir) pour biner, butter et transporter sur 0,3 à 2,5 ha avec un très faible tassement du sol."
-chapter_number = "21.5"
+chapter_number = "25.6"
 chapter_slug = "traction-animale-microferme"
 image = "traction-animale-outils-maraichage.webp"
 aliases = ["traction animale", "Kassine", "porte-outils maraîcher"]
@@ -2790,7 +2790,7 @@ term = "Turion & griffe (asperge)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Le turion est la jeune pousse tendre comestible qui émerge chaque printemps de la griffe (souche charnue vivace en étoile) de l'asperge ; on arrête la cueillette au 15 juin pour laisser son feuillage plumeux (tiges ramifiées et cladodes) recharger la griffe."
-chapter_number = "17.1"
+chapter_number = "18.1"
 chapter_slug = "legumes-perpetuels-insolites"
 image = "legume-asperge.webp"
 aliases = ["turion", "turions", "griffe d'asperge"]
@@ -2823,7 +2823,7 @@ term = "UGB (Unité Gros Bétail)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Unité agronomique mesurant la charge animale sur une prairie afin d'éviter le surpâturage : 1 vache laitière = 1 UGB (≈ 1 à 1,5 ha), 1 brebis ou chèvre = 0,15 UGB, 1 cheval de trait = 0,8 à 1 UGB."
-chapter_number = "21.3"
+chapter_number = "25.3"
 chapter_slug = "producteurs-lait-et-laine"
 aliases = ["UGB"]
 
@@ -2833,7 +2833,7 @@ term = "UTH, BPREA, DJA, MSA, RENETA & AMAP"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Les repères clés d'installation en France : UTH (1 travailleur temps plein), BPREA (diplôme agricole ouvrant droit aux aides DJA), MSA (sécurité sociale agricole), RENETA (réseau d'espaces-tests pour tester son activité sans risque) et AMAP (paniers engagés en circuit court)."
-chapter_number = "16.5"
+chapter_number = "21.5"
 chapter_slug = "installer-microferme-economie"
 aliases = ["UTH", "BPREA", "DJA", "MSA", "RENETA", "AMAP"]
 
@@ -2864,7 +2864,7 @@ term = "Vérin thermique à cire"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Piston autonome sans électricité rempli d'une cire minérale (paraffine calibrée) qui se dilate dès 18–22 °C pour ouvrir automatiquement un châssis ou une lucarne de serre, puis se referme à la fraîche pour éviter coups de chaud et gel nocturne."
-chapter_number = "16.6"
+chapter_number = "21.6"
 chapter_slug = "mecanisation-automatisation-couts"
 image = "glossaire-verin-thermique.webp"
 aliases = ["vérin à cire", "vérins à cire"]
@@ -2918,7 +2918,7 @@ term = "Voies fixes / Controlled Traffic Farming (CTF)"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Organisation parcellaire mécanisée où les roues du tracteur (équipées de pneus basse pression < 1 bar) roulent toute l'année exactement dans les mêmes passe-pieds, sans jamais tasser la zone cultivée des planches permanentes."
-chapter_number = "16.6"
+chapter_number = "21.6"
 chapter_slug = "mecanisation-automatisation-couts"
 image = "schema-mecanisation-echelles.webp"
 aliases = ["Controlled Traffic Farming", "voies fixes", "CTF"]
@@ -2973,7 +2973,7 @@ term = "Pyrolyse"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Décomposition thermique d'une matière organique (bois, coton) sous l'effet de la chaleur (280–650 °C) en quasi-absence d'oxygène : elle libère des gaz combustibles (brûlés dans un réchaud TLUD) et laisse un squelette carboné poreux très riche en carbone (braise, tissu carbonisé ou biochar)."
-chapter_number = "22.1"
+chapter_number = "26.1"
 chapter_slug = "faire-un-feu-et-rechauds"
 image = "feu-friction-rechauds.webp"
 aliases = ["pyrolyse", "pyrolysé"]
@@ -2984,7 +2984,7 @@ term = "Biochar (charbon horticole)"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Charbon végétal très poreux obtenu par pyrolyse propre du bois (ex. fosse Kon-Tiki à 450–650 °C). Brut, il adsorbe les nutriments (risque de faim d'azote) : il doit toujours être chargé en compost ou urine diluée avant d'amender durablement le sol."
-chapter_number = "22.2"
+chapter_number = "26.2"
 chapter_slug = "cuisson-sobre-froid-et-bois-energie"
 image = "cuisson-marmite-four-solaire.webp"
 aliases = ["biochar", "Kon-Tiki"]
@@ -2995,7 +2995,7 @@ term = "Schmutzdecke (biofilm bio-sable)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Fine couche biologique vivante (bactéries prédatrices, protozoaires, algues) qui se forme en 2 à 3 semaines à la surface d'un filtre à sable lent (bio-sable) et élimine la majeure partie des bactéries pathogènes de l'eau par prédation et adsorption."
-chapter_number = "22.3"
+chapter_number = "26.4"
 chapter_slug = "eau-potable-filtration-puits-sanitaire"
 image = "eau-filtration-puits-belier.webp"
 aliases = ["schmutzdecke", "bio-sable"]
@@ -3006,7 +3006,7 @@ term = "SODIS (désinfection solaire de l'eau)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Méthode validée par l'OMS exposant au plein soleil pendant 6 h (ou 2 jours nuageux) des bouteilles PET transparentes ≤ 2 L remplies d'eau limpide (< 30 NTU) : la synergie UV-A + chaleur inactive efficacement bactéries et majorité des virus, mais reste partielle sur les protozoaires résistants (Cryptosporidium) si l'eau n'atteint pas 45–50 °C."
-chapter_number = "22.3"
+chapter_number = "26.4"
 chapter_slug = "eau-potable-filtration-puits-sanitaire"
 image = "eau-filtration-puits-belier.webp"
 aliases = ["SODIS"]
@@ -3017,7 +3017,7 @@ term = "Bélier hydraulique"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Pompe mécanique sans moteur ni électricité utilisant l'énergie cinétique d'un cours d'eau chutant de 1 à 3 m (coup de bélier cyclique) pour remonter 5 à 15 % du débit 4 à 10 fois plus haut, 24 h/24 (rendement ~50–65 % : ex. ~12 % du débit à 5× la chute, ~6 % à 10×)."
-chapter_number = "22.3"
+chapter_number = "26.4"
 chapter_slug = "eau-potable-filtration-puits-sanitaire"
 image = "eau-filtration-puits-belier.webp"
 aliases = ["bélier hydraulique"]
@@ -3028,7 +3028,7 @@ term = "Diacétyle (maturation de la crème)"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Molécule aromatique naturelle produite par les ferments lactiques (Lactococcus lactis subsp. lactis biovar. diacetylactis) lors de la maturation de la crème à 18–20 °C, responsable de l'arôme noisette caractéristique du beurre de baratte."
-chapter_number = "23.1"
+chapter_number = "27.1"
 chapter_slug = "beurre-creme-fromages-maison"
 image = "laiterie-beurre-baratte.webp"
 aliases = ["diacétyle", "inversion de phase", "babeurre", "ghee"]
@@ -3039,7 +3039,7 @@ term = "Phytase & acide phytique"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Enzyme naturellement présente dans les céréales dont l'activité est optimale vers pH 4,5–5,5 : en acidifiant progressivement la pâte de ~6,0 vers 4,0–4,3, le levain naturel traverse et maintient cette zone idéale pour dégrader l'acide phytique du son et rendre le fer, le zinc et le magnésium beaucoup plus assimilables."
-chapter_number = "23.2"
+chapter_number = "27.2"
 chapter_slug = "pain-levain-farines-boissons"
 image = "pain-levain-moulin-vinaigre.webp"
 aliases = ["phytase", "acide phytique"]
@@ -3050,7 +3050,7 @@ term = "Saponification à froid (SAF) & indice SAP"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Réaction chimique totale entre des triglycérides (huiles/beurres) et une base forte (soude NaOH pour savon solide, potasse KOH pour savon mou) donnant du savon et de la glycérine. L'indice SAP utilisé en savonnerie (dérivé de l'indice chimique en mg KOH/g) indique la masse exacte de NaOH (ou de KOH pour un savon mou) par gramme d'huile avant surgraissage de 5–8 %."
-chapter_number = "23.3"
+chapter_number = "27.3"
 chapter_slug = "savonnerie-menage-cire-plantes"
 image = "savon-froid-cendre-bougies.webp"
 aliases = ["saponification", "indice SAP", "surgraissage"]
@@ -3061,7 +3061,7 @@ term = "Alcaloïdes pyrrolizidiniques (AP)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Composés végétaux naturels hépatotoxiques présents notamment dans la consoude (Symphytum) et le séneçon : ils interdisent strictement l'usage interne de la consoude et limitent son emploi externe à la peau intacte sur de courtes durées."
-chapter_number = "23.3"
+chapter_number = "27.3"
 chapter_slug = "savonnerie-menage-cire-plantes"
 image = "sauvage-consoude-officinale.webp"
 aliases = ["alcaloïdes pyrrolizidiniques"]
@@ -3072,7 +3072,7 @@ term = "Échinococcose alvéolaire"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Maladie parasitaire grave due aux œufs microscopiques d'un ténia du renard (Echinococcus multilocularis) déposés sur baies et plantes basses (< 50 cm), surtout dans l'Est/Nord-Est. La congélation domestique (−18 °C) ne les tue pas : seule une cuisson > 60–70 °C les détruit."
-chapter_number = "23.4"
+chapter_number = "27.4"
 chapter_slug = "cueillette-sauvage-plantes-utiles"
 image = "glossaire-echinococcose-alveolaire.webp"
 aliases = ["échinococcose", "échinococcose alvéolaire", "Echinococcus multilocularis", "échinocoque", "échinocoques"]
@@ -3083,7 +3083,7 @@ term = "Furanocoumarines (phototoxicité)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Substances présentes dans la sève de certaines Apiacées (berce commune, berce du Caucase, panais) ainsi que d'autres familles comme le figuier (Moracées) ou la rue officinale (Rutacées), qui, au contact de la peau puis des rayons UV du soleil, déclenchent des brûlures cutanées sévères (phytophotodermatite)."
-chapter_number = "23.4"
+chapter_number = "27.4"
 chapter_slug = "cueillette-sauvage-plantes-utiles"
 image = "sauvage-berce-commune.webp"
 aliases = ["furanocoumarines", "phototoxique", "phytophotodermatite"]
@@ -3094,7 +3094,7 @@ term = "Plessis & torche (vannerie)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Le plessis est un tressage horizontal de rameaux souples (noisetier, osier, châtaignier) entre piquets formant bordures de planches ou brise-vent. En vannerie de panier, la torche (cordon à 3 brins) verrouille solidement les montants à la base."
-chapter_number = "24.1"
+chapter_number = "28.1"
 chapter_slug = "vannerie-osier-paniers-plessis"
 image = "vannerie-osier-panier-plessis.webp"
 aliases = ["plessis", "torche"]
@@ -3105,7 +3105,7 @@ term = "Point de Curie, martensite, trempe & revenu"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "En forge d'acier carboné, le point de Curie (~770 °C) marque la perte de magnétisme qui précède la température de trempe (~800–830 °C). Le refroidissement rapide à l'huile forme de la martensite très dure mais cassante, qu'un revenu au four (180–250 °C) rend tenace."
-chapter_number = "24.2"
+chapter_number = "28.2"
 chapter_slug = "bois-vert-outils-manches-forge"
 image = "bois-vert-manches-forge.webp"
 aliases = ["point de Curie", "martensite", "revenu"]
@@ -3116,7 +3116,7 @@ term = "Toronnage en torsion inverse"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Technique universelle de fabrication de corde à la main (ortie, liber de tilleul, chanvre) : chaque toron est tordu individuellement dans un sens puis les deux torons sont enroulés ensemble en sens opposé, bloquant la corde par équilibre des couples."
-chapter_number = "24.3"
+chapter_number = "28.3"
 chapter_slug = "cordages-noeuds-laine-textiles"
 image = "cordage-ortie-noeuds-laine.webp"
 aliases = ["torsion inverse", "toronnage", "fibres libériennes"]
@@ -3127,7 +3127,7 @@ term = "Lévigation, bauge, torchis & adobe"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "La lévigation purifie une argile brute par décantation dans l'eau pour la poterie/oyas. En terre crue (15–25 % argile + sable + paille), le torchis remplit un clayonnage, la bauge monte des murs/fours massifs et l'adobe désigne les briques crues séchées au soleil."
-chapter_number = "24.4"
+chapter_number = "28.4"
 chapter_slug = "terre-crue-poterie-pierre-colles"
 image = "terre-crue-poterie-pierre.webp"
 aliases = ["lévigation", "bauge", "torchis", "adobe", "colle de caséine"]
@@ -3138,7 +3138,7 @@ term = "Gelée radiative & diffusion de Rayleigh"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Une gelée radiative survient par nuit claire sans nuages ni vent lorsque le sol perd sa chaleur par rayonnement infrarouge vers l'espace. La diffusion de Rayleigh (lumière bleue diffusée, rouge transmise) explique pourquoi un ciel rouge à l'Ouest au coucher annonce souvent du beau temps."
-chapter_number = "25.1"
+chapter_number = "32.1"
 chapter_slug = "meteo-terrain-orientation-sans-gps"
 image = "meteo-ciel-orientation-soleil.webp"
 aliases = ["gelée radiative", "diffusion de Rayleigh", "point de rosée"]
@@ -3150,7 +3150,7 @@ term = "Amendement"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Matière apportée au sol pour améliorer durablement sa structure physique, son pH et sa vie biologique (et non pour nourrir directement la plante à court terme). On distingue les amendements organiques (compost mûr, fumier composté, feuilles mortes, BRF), qui bâtissent l'humus et la réserve en eau, des amendements minéraux (calcaire broyé, dolomie), qui corrigent l'acidité et la structure argileuse sans apporter d'humus."
-chapter_number = "16.4"
+chapter_number = "21.4"
 chapter_slug = "bilan-fertilisation-organique-pro"
 image = "amendements-organiques-equilibre.webp"
 aliases = ["amendement", "amendements"]
@@ -3172,7 +3172,7 @@ term = "Engrais organique"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Engrais d'origine animale ou végétale utilisable en agriculture biologique, dont les nutriments doivent être minéralisés par les micro-organismes du sol avant d'être absorbés par les racines : rapide comme le sang séché ou le guano (coup de fouet en 1 à 2 semaines), ou progressif comme la corne broyée et les plumes hydrolysées (libération lente sur 2 à 6 mois). Il complète ponctuellement le compost sans le remplacer."
-chapter_number = "16.4"
+chapter_number = "21.4"
 chapter_slug = "bilan-fertilisation-organique-pro"
 image = "amendements-plumes-compost-cendres.webp"
 aliases = ["engrais organique", "engrais organiques"]
@@ -3183,7 +3183,7 @@ term = "Guano"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Engrais organique naturel issu d'excréments d'oiseaux marins ou de chauves-souris accumulés et séchés. Très concentré en azote (N) et phosphore (P) rapidement assimilables, il s'emploie en agriculture biologique à très faible dose comme coup de fouet ponctuel sur légumes gourmands (tomates, courges, choux), sans jamais remplacer le compost."
-chapter_number = "16.4"
+chapter_number = "21.4"
 chapter_slug = "bilan-fertilisation-organique-pro"
 image = "amendements-organiques-equilibre.webp"
 aliases = ["guano"]
@@ -3194,7 +3194,7 @@ term = "Sang séché"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Engrais organique d'origine animale très riche en azote (12 à 14 % N) à libération rapide (1 à 2 semaines dès que le sol est tiède). Utilisé en bio à petite dose pour relancer une culture carencée (légumes-feuilles, choux) ; un surdosage brûle les radicelles et favorise les pucerons."
-chapter_number = "16.4"
+chapter_number = "21.4"
 chapter_slug = "bilan-fertilisation-organique-pro"
 image = "amendements-organiques-equilibre.webp"
 aliases = ["sang séché"]
@@ -3205,7 +3205,7 @@ term = "Corne broyée (ou torréfiée)"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Engrais organique azoté naturel (13 à 14 % N) issu de kératine de cornes et sabots, à libération très progressive (3 à 6 mois) grâce aux micro-organismes du sol. Douce et sans risque de brûlure racinaire, elle accompagne idéalement la plantation des cultures longues (tomates, poireaux, choux, arbustes fruitiers)."
-chapter_number = "16.4"
+chapter_number = "21.4"
 chapter_slug = "bilan-fertilisation-organique-pro"
 image = "amendements-plumes-compost-cendres.webp"
 aliases = ["corne broyée", "corne torréfiée", "corne"]
@@ -3216,7 +3216,7 @@ term = "Patentkali"
 category_key = "sol"
 category_label = "Sol & Chimie"
 definition = "Engrais minéral naturel d'origine géologique (sulfate de potassium et de magnésium, 30 % K₂O et 10 % MgO, sans chlore), autorisé en agriculture biologique en cas de carence avérée en potasse ou magnésium (tomates, pommes de terre, légumes-fruits sur sols pauvres ou sableux). Il n'apporte ni azote ni humus."
-chapter_number = "16.4"
+chapter_number = "21.4"
 chapter_slug = "bilan-fertilisation-organique-pro"
 image = "carence-potassium-bordures.webp"
 aliases = ["Patentkali"]
@@ -3249,7 +3249,7 @@ term = "Plaque alvéolée"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Plateau de pépinière divisé en dizaines de petites cellules individuelles (de 40 à 150 alvéoles) permettant d'élever en un minimum de place des mini-mottes indépendantes (salades, choux, betteraves, poireaux, oignons) faciles à démouler et à repiquer sans casser les radicelles."
-chapter_number = "18.1"
+chapter_number = "19.1"
 chapter_slug = "pepiniere-professionnelle-plants"
 image = "pepiniere-pro-led-plaques.webp"
 aliases = ["plaque alvéolée", "plaques alvéolées", "plaque de semis"]
@@ -3260,7 +3260,7 @@ term = "Bar (pression)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Unité de mesure de la pression de l'eau dans un réseau d'irrigation : 1 bar correspond à peu près à 10 mètres de hauteur de colonne d'eau. Un robinet domestique délivre 3 à 4 bars, alors qu'une gaine goutte-à-goutte T-Tape fonctionne entre 0,6 et 0,8 bar (jamais plus de 1 bar sous peine d'éclater), d'où la nécessité d'un régulateur de pression."
-chapter_number = "16.2"
+chapter_number = "21.2"
 chapter_slug = "irrigation-technique-reseau"
 image = "schema-unites-jardinier.webp"
 aliases = ["bar", "bars"]
@@ -3271,7 +3271,7 @@ term = "Micron (µm)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Unité de longueur valant un millième de millimètre (1 000 µm = 1 mm), utilisée au potager pour mesurer la finesse des filtres d'irrigation (un filtre 130 µm = 0,13 mm protège les goutteurs du colmatage) et l'épaisseur des bâches (une bâche d'occultation ou de serre robuste mesure 150 à 200 µm)."
-chapter_number = "16.2"
+chapter_number = "21.2"
 chapter_slug = "irrigation-technique-reseau"
 image = "schema-unites-jardinier.webp"
 aliases = ["micron", "microns", "µm"]
@@ -3381,7 +3381,7 @@ term = "Biocontrôle"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Ensemble des méthodes de protection des cultures basées sur des mécanismes naturels plutôt que sur la chimie de synthèse : macro-organismes auxiliaires (coccinelles, nématodes Steinernema), micro-organismes ciblés (Bacillus thuringiensis contre les chenilles), médiateurs chimiques (phéromones) et substances naturelles (savon noir, bicarbonate, argile kaolinite, PNPP)."
-chapter_number = "18.3"
+chapter_number = "19.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "biocontrole-pnpp-jardin.webp"
 aliases = ["biocontrôle", "bio-contrôle", "bio contrôle"]
@@ -3575,7 +3575,7 @@ term = "Vannerie"
 category_key = "gestes"
 category_label = "Outils & Gestes"
 definition = "Art paysan du tressage de tiges et rameaux végétaux souples (osier de saule, noisetier, châtaignier, ronce, clématite, cornouiller) pour fabriquer des paniers de récolte durables, des claies de séchage, des bordures de planches en plessis et des tuteurs sans plastique ni énergie fossile."
-chapter_number = "24.1"
+chapter_number = "28.1"
 chapter_slug = "vannerie-osier-paniers-plessis"
 image = "vannerie-osier-panier-plessis.webp"
 aliases = ["vannerie"]
@@ -3663,7 +3663,7 @@ term = "Race rustique (animaux)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Race d'élevage sélectionnée pour sa robustesse plutôt que pour un rendement maximal : meilleure résistance aux maladies, longévité, aptitude à valoriser l'herbe et le parcours, souvent une ponte ou une croissance plus modestes. Chez les poules, des races comme Marans, Gâtinaise, Cou-nu, Sussex ou Bresse pondent moins qu'une hybride industrielle, mais vivent plus longtemps et tombent moins malades. À ne pas confondre avec la rusticité d'une plante face au gel."
-chapter_number = "21.2"
+chapter_number = "25.2"
 chapter_slug = "basse-cour-oeufs-et-viande"
 image = "animal-poule-pondeuse.webp"
 aliases = ["race rustique", "races rustiques", "poule rustique", "poules rustiques", "poule pondeuse rustique", "rustiques européennes", "brebis rustique", "brebis rustiques", "mouton rustique", "moutons rustiques", "vache rustique", "vaches rustiques", "vache laitière rustique", "cheval rustique", "conduite rustique"]
@@ -3674,7 +3674,7 @@ term = "Coryza (volailles)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Infection respiratoire des poules, souvent favorisée par un poulailler trop humide, mal ventilé et chargé d'ammoniac. On observe écoulement nasal, yeux gonflés, éternuements et baisse de ponte. La prévention passe par une ventilation haute sous le toit, une litière sèche, sans courant d'air direct sur les perchoirs."
-chapter_number = "21.2"
+chapter_number = "25.2"
 chapter_slug = "basse-cour-oeufs-et-viande"
 aliases = ["coryza"]
 image = "glossaire-coryza.webp"
@@ -3685,7 +3685,7 @@ term = "Météorisation"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Accident digestif où des gaz s'accumulent brutalement dans l'estomac ou le rumen (ballonnement). Chez le lapin, de l'herbe coupée laissée en tas, surtout de la tonte de tondeuse, fermente en quelques heures et peut tuer. On donne l'herbe fraîche et sèche aussitôt cueillie, jamais en tas, et on introduit tout changement alimentaire progressivement."
-chapter_number = "21.2"
+chapter_number = "25.2"
 chapter_slug = "basse-cour-oeufs-et-viande"
 aliases = ["météorisation", "météorisations", "météorisé"]
 image = "glossaire-meteorisation.webp"
@@ -3696,7 +3696,7 @@ term = "Entérotoxémie"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Toxi-infection intestinale foudroyante due à des bactéries (souvent des Clostridium) qui prolifèrent quand le tube digestif fermente trop vite. Chez le lapin, une herbe hachée ou fermentée peut la déclencher ; chez la chèvre ou le mouton, un excès brutal de grains, de pain ou de fruits tombés. L'animal peut mourir en quelques heures : on évite tout changement alimentaire brutal."
-chapter_number = "21.2"
+chapter_number = "25.2"
 chapter_slug = "basse-cour-oeufs-et-viande"
 aliases = ["entérotoxémie", "entérotoxémies", "enterotoxemie", "entérotoxémie foudroyante"]
 image = "glossaire-enterotoxemie.webp"
@@ -3707,7 +3707,7 @@ term = "Coccidiose"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Maladie parasitaire due à des protozoaires (Eimeria) qui attaquent l'intestin, surtout chez les jeunes lapins et volailles élevés au sol humide et surchargé. Diarrhée, amaigrissement et mortalité peuvent suivre. Un clapier mobile déplacé chaque jour, une litière sèche et une densité raisonnable limitent fortement le risque."
-chapter_number = "21.2"
+chapter_number = "25.2"
 chapter_slug = "basse-cour-oeufs-et-viande"
 aliases = ["coccidiose", "coccidies", "Eimeria"]
 image = "glossaire-coccidiose.webp"
@@ -3718,7 +3718,7 @@ term = "Myxomatose"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Maladie virale grave et très contagieuse du lapin, transmise notamment par les insectes piqueurs et les moustiques. Elle provoque des œdèmes de la tête et des paupières, de la fièvre et souvent la mort. La vaccination annuelle, associée à une protection contre les insectes, est vivement conseillée en élevage familial."
-chapter_number = "21.2"
+chapter_number = "25.2"
 chapter_slug = "basse-cour-oeufs-et-viande"
 image = "animal-lapin-fermier.webp"
 aliases = ["myxomatose"]
@@ -3729,7 +3729,7 @@ term = "VHD1 (maladie hémorragique virale du lapin)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Première forme de la maladie hémorragique virale du lapin (RHDV1), très contagieuse et souvent foudroyante. Le virus circule par contact, insectes, fourrage ou chaussures souillés. Les anciens vaccins VHD1 ne protègent pas contre le VHD2 : il faut un vaccin à jour couvrant les deux souches."
-chapter_number = "21.2"
+chapter_number = "25.2"
 chapter_slug = "basse-cour-oeufs-et-viande"
 image = "animal-lapin-fermier.webp"
 aliases = ["VHD1", "VHD 1", "RHDV1"]
@@ -3740,7 +3740,7 @@ term = "VHD2 (variant de la maladie hémorragique virale)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Variant plus récent de la maladie hémorragique virale du lapin (RHDV2), capable de toucher aussi de jeunes animaux et parfois d'autres lagomorphes. Un lapin vacciné seulement contre le VHD1 reste exposé : la vaccination trivalente myxomatose + VHD1 + VHD2 est la protection recommandée."
-chapter_number = "21.2"
+chapter_number = "25.2"
 chapter_slug = "basse-cour-oeufs-et-viande"
 image = "animal-lapin-fermier.webp"
 aliases = ["VHD2", "VHD 2", "RHDV2"]
@@ -4481,3 +4481,851 @@ chapter_number = "5.1"
 chapter_slug = "lire-un-sachet-et-semer"
 image = "germination-graine-haricot.webp"
 aliases = ["germination épigée", "épigée"]
+
+# 76 nouvelles entrées scientifiques et techniques ajoutées à /glossaire
+
+# ---------- HABITAT, CONSTRUCTION & ÉNERGIE (M29 & M26.3 — 20 termes) ----------
+
+[[entries]]
+slug = "conductivite-thermique-lambda"
+term = "Conductivité thermique (λ)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Grandeur physique exprimée en W/(m·K) mesurant l'aptitude d'un matériau à conduire la chaleur. Plus le coefficient λ (lambda) est bas, meilleur est l'isolant : ~0,036–0,042 pour la laine de bois, la ouate de cellulose ou le chanvre, ~0,052 pour une botte de paille à plat, contre ~1,4–2,0 pour le béton ou la pierre massive."
+chapter_number = "29.2"
+chapter_slug = "techniques-construction-et-materiaux"
+image = ""
+aliases = ["conductivité thermique", "coefficient lambda", "lambda thermique"]
+
+[[entries]]
+slug = "resistance-thermique-r"
+term = "Résistance thermique (R)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Performance isolante réelle d'une paroi, exprimée en m²·K/W et calculée par R = épaisseur (en mètres) / conductivité λ. Pour un habitat sobre en climat tempéré, on vise généralement R ≥ 4 à 5 en murs et R ≥ 7 à 9 en toiture (soit ~30–35 cm d'isolant biosourcé)."
+chapter_number = "29.2"
+chapter_slug = "techniques-construction-et-materiaux"
+image = ""
+aliases = ["résistance thermique", "valeur R"]
+
+[[entries]]
+slug = "coefficient-transmission-u"
+term = "Coefficient U (transmission thermique)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Flux de chaleur traversant 1 m² de paroi pour 1 °C d'écart entre intérieur et extérieur, exprimé en W/(m²·K) (inverse de la résistance totale : U = 1 / R_total). Plus U est faible, moins la paroi laisse fuir la chaleur ; il sert notamment à comparer les fenêtres (Uw ≤ 1,3 W/m²·K pour un bon double vitrage)."
+chapter_number = "29.2"
+chapter_slug = "techniques-construction-et-materiaux"
+image = ""
+aliases = ["coefficient U", "coefficient Uw", "transmission thermique"]
+
+[[entries]]
+slug = "dephasage-thermique"
+term = "Déphasage thermique"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Temps (en heures) mis par une onde de chaleur estivale pour traverser une paroi isolée. Un isolant dense à forte capacité thermique (fibre de bois dense, ouate de cellulose, botte de paille, terre-paille) offre 10 à 14 h de déphasage — repoussant le pic de chaleur à la nuit quand on peut ventiler — contre seulement 3 à 5 h pour une laine minérale légère."
+chapter_number = "29.2"
+chapter_slug = "techniques-construction-et-materiaux"
+image = ""
+aliases = ["déphasage", "déphasage thermique"]
+
+[[entries]]
+slug = "perspirance-regle-5-1"
+term = "Perspirance & règle 5:1 (Sd / μ)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Capacité d'une paroi (pierre, terre, ossature bois) à laisser migrer la vapeur d'eau sans condensation interne. Elle se pilote grâce au Sd (épaisseur d'air équivalente = μ × épaisseur) et à la règle pratique 5:1 : la face intérieure doit freiner la vapeur au moins 5 fois plus (frein-vapeur Sd 2–10 m) que la face extérieure ouverte (pare-pluie HPV Sd < 0,1 m)."
+chapter_number = "29.2"
+chapter_slug = "techniques-construction-et-materiaux"
+image = ""
+aliases = ["perspirance", "règle 5:1", "valeur Sd", "pare-pluie HPV", "frein-vapeur"]
+
+[[entries]]
+slug = "pont-thermique"
+term = "Pont thermique"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Zone ponctuelle ou linéaire d'un bâtiment où l'isolant est interrompu ou aminci (jonction dalle-mur, linteau béton, encadrement de fenêtre, montant d'ossature), créant une fuite rapide de chaleur et une surface intérieure froide propice à la condensation et aux moisissures."
+chapter_number = "29.2"
+chapter_slug = "techniques-construction-et-materiaux"
+image = ""
+aliases = ["pont thermique", "ponts thermiques"]
+
+[[entries]]
+slug = "inertie-thermique-bati"
+term = "Inertie thermique du bâti"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Aptitude des matériaux lourds placés à l'intérieur de l'enveloppe isolée (murs en pierre, bauge, terre crue, dalle pleine) à stocker la fraîcheur nocturne en été ou la chaleur d'un poêle et du soleil d'hiver, lissant fortement les variations de température intérieure."
+chapter_number = "29.6"
+chapter_slug = "chauffage-ventilation-stockage-alimentaire"
+image = ""
+aliases = ["inertie du bâti", "masse thermique", "effusivité thermique"]
+
+[[entries]]
+slug = "vmc-simple-double-flux"
+term = "VMC simple & double flux"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Ventilation Mécanique Contrôlée assurant le renouvellement hygiénique continu de l'air (évacuation de l'humidité, du CO₂ et des polluants). La simple flux extrait l'air vicié des pièces humides ; la double flux fait croiser air sortant et air neuf dans un échangeur qui récupère 75 à 90 % de la chaleur sans mélanger les flux."
+chapter_number = "29.6"
+chapter_slug = "chauffage-ventilation-stockage-alimentaire"
+image = ""
+aliases = ["VMC", "VMC double flux", "VMC simple flux"]
+
+[[entries]]
+slug = "homologation-vasp"
+term = "Homologation VASP (caravane)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Réception administrative (via la DREAL) transformant la carte grise d'un fourgon utilitaire aménagé pour la vie à bord (couchage, cuisine fixe, rangements, table, aérations réglementaires, gaz et électricité conformes) en Véhicule Automoteur Spécialisé Caravane, indispensable pour passer le contrôle technique et être assuré."
+chapter_number = "29.3"
+chapter_slug = "reglementations-habitat-urbanisme"
+image = ""
+aliases = ["VASP", "homologation VASP", "VASP caravane"]
+
+[[entries]]
+slug = "pastille-stecal"
+term = "Pastille STECAL (loi ALUR)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Secteur de Taille et de Capacité d'Accueil Limitées délimité exceptionnellement par une commune dans son PLU en zone agricole (A) ou naturelle (N) afin d'autoriser légalement des résidences démontables (yourtes, tiny houses, habitat léger réversible) constituant l'habitat permanent de leurs utilisateurs."
+chapter_number = "29.3"
+chapter_slug = "reglementations-habitat-urbanisme"
+image = ""
+aliases = ["STECAL", "pastille STECAL", "résidence démontable"]
+
+[[entries]]
+slug = "certificat-urbanisme-cub"
+term = "Certificat d'urbanisme opérationnel (CUb)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Acte administratif délivré gratuitement par la mairie en 2 mois qui indique si un terrain précis peut accueillir un projet donné (maison, hangar agricole, réhabilitation) et précise l'état des réseaux (eau, électricité, voirie) et servitudes ; indispensable avant de signer un compromis."
+chapter_number = "29.3"
+chapter_slug = "reglementations-habitat-urbanisme"
+image = ""
+aliases = ["CUb", "certificat d'urbanisme", "certificat d'urbanisme opérationnel"]
+
+[[entries]]
+slug = "reglementation-re2020"
+term = "RE2020 (réglementation environnementale)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Norme française encadrant les constructions neuves depuis 2022 : elle impose à la fois une très haute sobriété énergétique (indicateur Bbio), un plafond d'émissions carbone sur tout le cycle de vie des matériaux (favorisant bois, paille, biosourcés) et un seuil de confort d'été (Degrés-Heures DH)."
+chapter_number = "29.3"
+chapter_slug = "reglementations-habitat-urbanisme"
+image = ""
+aliases = ["RE2020", "Bbio", "degrés-heures"]
+
+[[entries]]
+slug = "tranchee-vrd"
+term = "Tranchée VRD & codes couleur"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Voirie et Réseaux Divers : tranchée enterrée hors gel (80–100 cm) acheminant les fluides vers un bâtiment. Chaque gaine posée sur lit de sable est signalée 20–30 cm au-dessus par un grillage avertisseur normé : bleu (eau potable), rouge (électricité), vert (télécoms), jaune (gaz) et marron (assainissement)."
+chapter_number = "29.4"
+chapter_slug = "se-raccorder-eau-electricite-assainissement"
+image = ""
+aliases = ["VRD", "tranchée VRD", "grillage avertisseur"]
+
+[[entries]]
+slug = "consuel-nfc-15-100"
+term = "Consuel & norme NF C 15-100"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "La norme NF C 15-100 fixe toutes les règles de sécurité électrique des installations basse tension en France (mise à la terre, différentiels 30 mA, calibres de câbles et disjoncteurs, volumes salle d'eau). Le Consuel contrôle et délivre l'attestation de conformité obligatoire avant toute mise sous tension par Enedis."
+chapter_number = "29.4"
+chapter_slug = "se-raccorder-eau-electricite-assainissement"
+image = ""
+aliases = ["Consuel", "NF C 15-100"]
+
+[[entries]]
+slug = "batterie-lifepo4"
+term = "Batterie LiFePO₄ (LFP)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Batterie Lithium Fer Phosphate devenue la référence en autonomie solaire : chimie stable sans emballement thermique, 3 000 à 6 000 cycles à 80 % de décharge utile, faible autodécharge et gestion électronique intégrée (BMS). Point critique : ne jamais la charger en dessous de 0 °C (détérioration irréversible)."
+chapter_number = "29.5"
+chapter_slug = "produire-eau-electricite-autonomie"
+image = ""
+aliases = ["LiFePO4", "LiFePO₄", "batterie LFP", "BMS"]
+
+[[entries]]
+slug = "regulateur-mppt"
+term = "Régulateur solaire MPPT"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Contrôleur de charge solaire à suivi du point de puissance maximale (Maximum Power Point Tracking) qui convertit en temps réel la tension élevée des panneaux photovoltaïques en courant optimal de charge batterie, gagnant 15 à 30 % d'énergie par rapport à un ancien régulateur PWM."
+chapter_number = "29.5"
+chapter_slug = "produire-eau-electricite-autonomie"
+image = ""
+aliases = ["MPPT", "régulateur MPPT"]
+
+[[entries]]
+slug = "thermosiphon-solaire"
+term = "Thermosiphon (solaire thermique)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Circulation naturelle d'un fluide caloporteur sans pompe ni électricité : chauffée dans un capteur solaire thermique placé plus bas, l'eau moins dense monte spontanément vers un ballon stocké au-dessus tandis que l'eau froide redescend vers le capteur."
+chapter_number = "26.3"
+chapter_slug = "solaire-thermique-poele-masse-biogaz"
+image = ""
+aliases = ["thermosiphon", "chauffe-eau solaire"]
+
+[[entries]]
+slug = "poele-de-masse"
+term = "Poêle de masse & Rocket Mass Heater"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Appareil de chauffage au bois à combustion très vive et propre (700–900 °C) dont les fumées parcourent un long circuit interne dans 1 à 4 tonnes de briques réfractaires, stéatite ou bauge avant de sortir tièdes : 1 à 2 flambées courtes par jour restituent une chaleur rayonnante douce pendant 12 à 24 h."
+chapter_number = "26.3"
+chapter_slug = "solaire-thermique-poele-masse-biogaz"
+image = ""
+aliases = ["poêle de masse", "Rocket Mass Heater", "PdM"]
+
+[[entries]]
+slug = "biogaz-methanisation"
+term = "Biogaz & méthanisation domestique"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Dégradation anaérobie (sans oxygène, entre 25 et 37 °C) de déjections animales et déchets organiques dans un digesteur étanche produisant un gaz combustible (55–65 % méthane CH₄, 35–45 % CO₂, traces de H₂S à filtrer) et un digestat fertilisant. Très sensible au froid hivernal en climat tempéré."
+chapter_number = "26.3"
+chapter_slug = "solaire-thermique-poele-masse-biogaz"
+image = ""
+aliases = ["biogaz", "méthanisation", "digesteur", "digestat"]
+
+[[entries]]
+slug = "point-de-rosee-habitat"
+term = "Point de rosée (condensation du bâti)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Température précise à laquelle la vapeur d'eau contenue dans l'air (ex. 20 °C à 60 % HR → point de rosée à 12 °C) atteint la saturation et condense en eau liquide au contact d'une surface froide ou au cœur d'un mur mal conçu, risquant moisissures et pourriture des bois."
+chapter_number = "29.2"
+chapter_slug = "techniques-construction-et-materiaux"
+image = ""
+aliases = ["condensation interne", "température de rosée"]
+
+# ---------- ARBORICULTURE FRUITIÈRE (M16 — 13 termes) ----------
+
+[[entries]]
+slug = "porte-greffe-arboricole"
+term = "Porte-greffe arboricole"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Système racinaire ligneux sélectionné qui commande la taille adulte de l'arbre fruitier, sa précocité de mise à fruits et son adaptation au sol (calcaire actif, humidité, sécheresse) : par exemple M9 (nanisant 2–3 m) vs MM106 (4–5 m) vs franc (8 m) sur pommier, ou GF 677 sur pêcher en sol calcaire."
+chapter_number = "16.1"
+chapter_slug = "verger-porte-greffes-pollinisation"
+image = ""
+aliases = ["porte-greffe fruitier", "porte-greffe arboricole", "MM106", "GF 677", "franc de semis"]
+
+[[entries]]
+slug = "pollinisation-croisee-triploide"
+term = "Pollinisation croisée & variété triploïde"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "La plupart des pommiers, poiriers et cerisiers sont auto-stériles et exigent le pollen d'une autre variété fleurissant à la même date (pollinisation croisée). Une variété triploïde (3 lots de chromosomes, ex. 'Belle de Boskoop', 'Jonagold') a un pollen stérile : elle a besoin de deux autres variétés diploïdes qui se pollinisent entre elles."
+chapter_number = "16.1"
+chapter_slug = "verger-porte-greffes-pollinisation"
+image = ""
+aliases = ["pollinisation croisée", "triploïde", "auto-stérile", "autofertile"]
+
+[[entries]]
+slug = "heures-de-froid"
+term = "Heures de froid (dormance fruitière)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Nombre cumulé d'heures hivernales passées entre 0 et 7 °C nécessaire pour lever la dormance des bourgeons d'un arbre fruitier tempéré (de ~250 h pour un amandier ou figuier à 800–1 200 h pour de nombreux pommiers et cerisiers). Un hiver trop doux entraîne floraison erratique et faible fructification."
+chapter_number = "16.1"
+chapter_slug = "verger-porte-greffes-pollinisation"
+image = ""
+aliases = ["heures de froid", "besoin en froid", "levée de dormance"]
+
+[[entries]]
+slug = "pralinage-racines"
+term = "Pralinage (racines nues)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Trempage des racines d'un arbre ou arbuste à racines nues juste avant plantation dans une boue onctueuse (1/3 terre argileuse + 1/3 compost mûr ou bouse fraîche + 1/3 eau) afin d'enrober les radicelles, éviter leur dessèchement à l'air et assurer un contact intime immédiat avec la terre."
+chapter_number = "16.2"
+chapter_slug = "plantation-arbres-fruitiers-jeunes"
+image = ""
+aliases = ["pralinage", "pralin", "praliner"]
+
+[[entries]]
+slug = "alternance-fruitiere"
+term = "Alternance fruitière & éclaircissage des fruits"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Tendance d'un arbre fruitier (pommier, poirier, olivier) à porter une surcharge de petits fruits une année puis presque rien l'année suivante, car les pépins en surnombre libèrent des gibbérellines qui inhibent l'induction florale N+1. L'éclaircissage manuel en juin (1 fruit par bouquet) brise l'alternance et améliore calibre et goût."
+chapter_number = "16.3"
+chapter_slug = "taille-fruitiere-pepins-et-noyaux"
+image = ""
+aliases = ["alternance fruitière", "alternance", "éclaircissage des fruits", "éclaircissage fruitier"]
+
+[[entries]]
+slug = "acrotonie"
+term = "Acrotonie (dominance apicale des arbres)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Phénomène hormonal (auxine) par lequel un arbre alimente prioritairement ses bourgeons les plus hauts et les extrémités verticales (gourmands) au détriment des branches basses. Arcurer doucement un rameau vers l'horizontale freine la sève brute et déclenche la mise à fruits."
+chapter_number = "16.3"
+chapter_slug = "taille-fruitiere-pepins-et-noyaux"
+image = ""
+aliases = ["acrotonie", "dominance apicale", "arcure"]
+
+[[entries]]
+slug = "gommose-noyaux"
+term = "Gommose (fruitiers à noyau)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Écoulement de résine collante ambrée sur le tronc ou les branches d'un cerisier, prunier, pêcher ou abricotier en réaction à un stress, une grosse plaie de taille hivernale humide, un sol asphyxié ou une infection bactérienne. D'où la règle de tailler les fruitiers à noyau en vert (été sec) et par petites coupes."
+chapter_number = "16.3"
+chapter_slug = "taille-fruitiere-pepins-et-noyaux"
+image = ""
+aliases = ["gommose", "gomme fruitière"]
+
+[[entries]]
+slug = "dard-lambourde-bourse"
+term = "Dard, lambourde & bourse (organes fruitiers)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Organes reproducteurs précieux des pommiers et poiriers à reconnaître avant de couper : le dard est un court rameau pointu (1–3 cm) qui évolue en 2–3 ans en lambourde couronnée d'un gros bouton à fleurs rond, puis en bourse renflée et charnue qui portera de nouveaux boutons durant des années."
+chapter_number = "16.3"
+chapter_slug = "taille-fruitiere-pepins-et-noyaux"
+image = ""
+aliases = ["dard", "lambourde", "bourse fruitière", "bouton à fleur"]
+
+[[entries]]
+slug = "greffe-ligneux-fente-couronne-ecusson"
+term = "Greffe en fente, en couronne & en écusson"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Trois grandes greffes arboricoles basées sur la mise en contact exacte des cambiums : en fente ou anglaise en mars–avril (greffon dormant récolté en janvier sur porte-greffe qui démarre), en couronne en avril–mai quand l'écorce se décolle (sur gros sujet), et en écusson à œil dormant en août (un seul bourgeon glissé en T sous l'écorce)."
+chapter_number = "16.4"
+chapter_slug = "greffage-ligneux-arbres-fruitiers"
+image = ""
+aliases = ["greffe en fente", "greffe en couronne", "greffe en écusson", "greffe anglaise", "greffage ligneux"]
+
+[[entries]]
+slug = "cloque-du-pecher"
+term = "Cloque du pêcher (Taphrina deformans)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie fongique printanière emblématique du pêcher et du nectarinier qui déforme, épaissit et rougit les jeunes feuilles dès avril par temps frais et pluvieux. L'infection ayant lieu au gonflement du bourgeon, toute pulvérisation une fois les feuilles ouvertes est inefficace et brûlante."
+chapter_number = "16.5"
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+image = ""
+aliases = ["cloque du pêcher", "Taphrina deformans"]
+
+[[entries]]
+slug = "tavelure-verger"
+term = "Tavelure (Venturia inaequalis / V. pirina)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Champignon majeur du pommier et du poirier provoquant des taches brun-olive sur feuilles et des croûtes noires fendillées sur fruits. Son cycle hivernant sur les feuilles mortes au sol, le simple broyage ou ramassage automnal des feuilles réduit l'inoculum printanier de près de 80 %."
+chapter_number = "16.5"
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+image = ""
+aliases = ["tavelure", "Venturia inaequalis"]
+
+[[entries]]
+slug = "carpocapse-moniliose"
+term = "Carpocapse & moniliose du verger"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Deux ennemis souvent liés au verger : le carpocapse (Cydia pomonella) est la petite chenille rosée qui creuse vers les pépins des pommes et poires ; sa perforation sert fréquemment de porte d'entrée à la moniliose (Monilinia), champignon qui fait pourrir les fruits en cercles de pustules crème avant de les sécher en « momies » hivernantes."
+chapter_number = "16.5"
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+image = ""
+aliases = ["carpocapse", "moniliose", "fruits momifiés", "Cydia pomonella"]
+
+[[entries]]
+slug = "pectine-maturite-climacterique"
+term = "Pectine & fruit climactérique"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "La pectine est un polysaccharide végétal (abondant dans pommes, coings, groseilles, agrumes) qui forme le gel naturel des confitures en présence d'acidité et de sucre. Un fruit climactérique (pomme, poire, pêche, abricot, tomate, kiwi) continue de mûrir après cueillette sous l'effet de l'éthylène, contrairement aux cerises, fraises ou raisins."
+chapter_number = "16.6"
+chapter_slug = "recolte-fruitier-jus-cidre-confitures"
+image = ""
+aliases = ["pectine", "fruit climactérique", "climactérique"]
+
+# ---------- ÉCOLES AGRO, SOLS URBAINS, MICROPOUSSES, PPAM & VIVRIER (10 termes) ----------
+
+[[entries]]
+slug = "agriculture-syntropique"
+term = "Agriculture syntropique"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Système agroforestier dynamique développé par Ernst Götsch imitant la succession naturelle d'une forêt : plantation très dense associant légumes annuels, arbustes, fruitiers et arbres de biomasse taillés régulièrement pour restituer un paillis massif et accélérer la photosynthèse et la création d'humus."
+chapter_number = "9.4"
+chapter_slug = "ecoles-agronomiques-comparatif"
+image = ""
+aliases = ["syntropie", "agriculture syntropique", "agroforesterie syntropique"]
+
+[[entries]]
+slug = "maraichage-sol-vivant-msv"
+term = "Maraîchage sur Sol Vivant (MSV)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Approche agronomique française centrée sur le zéro travail mécanique du sol, la couverture permanente par apports massifs de matières organiques (foin, paille, BRF, compost de déchets verts) et couverts végétaux, visant à nourrir les vers de terre et champignons pour bâtir la structure et la fertilité."
+chapter_number = "9.4"
+chapter_slug = "ecoles-agronomiques-comparatif"
+image = ""
+aliases = ["mulch massif", "zéro travail du sol"]
+
+[[entries]]
+slug = "biodynamie"
+term = "Biodynamie (agriculture biodynamique)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Courant agricole fondé sur l'anthroposophie (Rudolf Steiner, 1924) combinant un cahier des charges biologique très exigeant (compostage soigné, polyculture-élevage, faibles doses de cuivre) — bénéfices agronomiques mesurés — avec des préparations dynamisées (500, 501) et un calendrier lunaire dont l'efficacité propre n'est pas démontrée par les essais contrôlés."
+chapter_number = "9.4"
+chapter_slug = "ecoles-agronomiques-comparatif"
+image = ""
+aliases = ["biodynamie", "agriculture biodynamique", "préparation 500"]
+
+[[entries]]
+slug = "phytoremediation"
+term = "Phytoremédiation"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Dépollution partielle d'un sol contaminé grâce aux plantes et à leur rhizosphère (dégradation de certains hydrocarbures ou extraction lente de métaux par des plantes hyperaccumulatrices comme moutarde indienne ou tabouret). Pour le plomb en jardin urbain, l'extraction réelle prend souvent des décennies : les bacs hors-sol ou l'apport de terre saine restent bien plus sûrs."
+chapter_number = "12.4"
+chapter_slug = "sols-urbains-pollution-metaux-lourds"
+image = ""
+aliases = ["phytoremédiation", "phytoextraction", "phytostabilisation"]
+
+[[entries]]
+slug = "biodisponibilite-metaux-lourds"
+term = "Biodisponibilité des métaux lourds"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Fraction d'un élément trace métallique (plomb, cadmium, arsenic) réellement soluble et absorbable par les racines des légumes ou par ingestion de poussières. Maintenir un pH neutre (6,8–7,2), un taux élevé de matière organique humifiée et un paillis anti-éclaboussures réduit fortement la biodisponibilité du plomb et du cadmium."
+chapter_number = "12.4"
+chapter_slug = "sols-urbains-pollution-metaux-lourds"
+image = ""
+aliases = ["biodisponibilité", "transfert sol-plante"]
+
+[[entries]]
+slug = "micropousses-microgreens"
+term = "Micropousses (microgreens)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Jeunes plantules récoltées aux ciseaux au-dessus du substrat au stade cotylédons ou 1ʳᵉ vraie feuille (7 à 14 jours après semis, ex. radis, brocoli, pois, tournesol, moutarde). Cultivées à la lumière sur fin terreau ou tapis de chanvre, elles diffèrent des graines germées (rincées en bocal sans substrat ni lumière, récoltées racines comprises)."
+chapter_number = "14.4"
+chapter_slug = "graines-germees-et-micropousses"
+image = ""
+aliases = ["micropousses", "microgreens", "micro-pousses"]
+
+[[entries]]
+slug = "ppam"
+term = "PPAM (Plantes à Parfum, Aromatiques et Médicinales)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Filière agricole regroupant les plantes cultivées ou cueillies pour leurs feuilles, fleurs, racines ou huiles essentielles (thym, mélisse, verveine, camomille, calendula, lavande, menthe). En micro-ferme, leur séchage doux (≤ 38 °C) valorise des parcelles sèches ou de petites surfaces en tisanes, aromates ou macérats."
+chapter_number = "15.4"
+chapter_slug = "fleurs-coupees-bio-et-ppam"
+image = ""
+aliases = ["PPAM", "plantes aromatiques et médicinales"]
+
+[[entries]]
+slug = "grain-nu-grain-vetu"
+term = "Grain nu vs grain vêtu"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Distinction essentielle en céréales de jardin : chez un grain nu (blé tendre, seigle, avoine nue), les enveloppes (glumes/balles) se détachent seules au battage et le grain est prêt à moudre ; chez un grain vêtu (épeautre, petit épeautre / engrain, orge vêtue), les balles adhèrent au grain et exigent un décorticage mécanique préalable."
+chapter_number = "17.2"
+chapter_slug = "cereales-jardin-parcelle-battage"
+image = ""
+aliases = ["grain nu", "grain vêtu", "décorticage"]
+
+[[entries]]
+slug = "bruche-legumineuses"
+term = "Bruche des légumineuses"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Petit coléoptère (Acanthoscelides obtectus sur haricot, Bruchus sur fève/pois) dont la femelle pond sur les gousses au champ : la larve invisible se développe à l'intérieur du grain sec et perce un petit trou rond parfait quelques semaines plus tard en bocal. Un passage préventif 48–72 h au congélateur (−18 °C) sur grains bien secs stoppe totalement le cycle."
+chapter_number = "17.3"
+chapter_slug = "legumineuses-seches-garde-bruches"
+image = ""
+aliases = ["bruche", "bruches", "bruche du haricot"]
+
+[[entries]]
+slug = "tourteau-oleagineux"
+term = "Tourteau (oléagineux)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Résidu solide riche en protéines (25–40 %) et minéraux qui sort de la presse après extraction de l'huile des graines (tournesol, colza, cameline, noix, courge). Selon l'espèce et l'hygiène de pressage, il se valorise en alimentation humaine (farine de noix/courge), en complément pour la basse-cour ou en engrais organique azoté (C/N ~6–8)."
+chapter_number = "17.4"
+chapter_slug = "oleagineux-et-huiles-maison"
+image = ""
+aliases = ["tourteau", "tourteaux"]
+
+# ---------- FONCIER, DROIT RURAL & FERMENTATIONS AVANCÉES (10 termes) ----------
+
+[[entries]]
+slug = "safer"
+term = "SAFER (Société d'Aménagement Foncier et d'Établissement Rural)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Organisme français chargé d'une mission d'intérêt général sur le foncier rural : informée de toute vente de terrain agricole ou naturel, la SAFER dispose d'un droit de préemption pour réorienter des terres vers l'installation agricole (notamment jeunes agriculteurs ou projets bio) et limiter la spéculation foncière."
+chapter_number = "22.1"
+chapter_slug = "foncier-rural-safer-bail-diagnostics"
+image = ""
+aliases = ["SAFER", "préemption SAFER"]
+
+[[entries]]
+slug = "bail-rural-fermage"
+term = "Bail rural (statut du fermage)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Contrat de location d'une terre agricole conclu pour 9 ans minimum, renouvelable de droit, à un loyer (fermage) encadré par arrêté préfectoral. Il protège solidement le maraîcher (droit de préemption en cas de vente, indemnité d'améliorations) et peut intégrer des clauses environnementales (BRE : bio, haies, zéro labour)."
+chapter_number = "22.1"
+chapter_slug = "foncier-rural-safer-bail-diagnostics"
+image = ""
+aliases = ["bail rural", "statut du fermage", "fermage", "bail rural environnemental"]
+
+[[entries]]
+slug = "commodat-pret-usage"
+term = "Commodat (prêt à usage)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Contrat par lequel un propriétaire prête gratuitement un terrain à un cultivateur, sans aucun loyer ni contrepartie (sinon il est requalifiable en bail rural !). Pratique pour démarrer un potager sans frais, mais précaire : il ne garantit pas la pérennité sur 10–20 ans pour un verger ou des serres."
+chapter_number = "22.1"
+chapter_slug = "foncier-rural-safer-bail-diagnostics"
+image = ""
+aliases = ["commodat", "prêt à usage"]
+
+[[entries]]
+slug = "msa-cotisant-solidaire"
+term = "Cotisant solidaire (statut MSA)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Statut social agricole intermédiaire à la MSA pour un petit producteur dont l'activité se situe entre 1/4 et moins d'1 SMA (ou entre 150 et 1 199 h/an). Il autorise légalement la vente de récoltes via un SIRET agricole mais ne valide ni trimestre de retraite ni couverture maladie (cotisation de solidarité seule)."
+chapter_number = "22.2"
+chapter_slug = "statuts-agricoles-msa-fiscalite-bio"
+image = ""
+aliases = ["cotisant solidaire", "cotisation de solidarité"]
+
+[[entries]]
+slug = "sma-surface-minimale"
+term = "SMA (Surface Minimale d'Assujettissement)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Seuil départemental de surface (fixé par arrêté préfectoral selon les productions, ex. 0,5 à 2 ha en maraîchage diversifié plein champ, moindre sous serre) au-delà duquel un agriculteur est affilié comme chef d'exploitation à la MSA, ouvrant droits sociaux complets et accès aux aides agricoles."
+chapter_number = "22.2"
+chapter_slug = "statuts-agricoles-msa-fiscalite-bio"
+image = ""
+aliases = ["SMA", "surface minimale d'assujettissement"]
+
+[[entries]]
+slug = "micro-ba"
+term = "Micro-BA (Micro-Bénéfice Agricole)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Régime fiscal simplifié des exploitants agricoles dont la moyenne des recettes hors taxes sur 3 ans reste sous 120 000 € : le bénéfice imposable est calculé forfaitairement après un abattement automatique de 87 % (comptabilité très allégée, mais sans déduction des investissements réels ni récupération de TVA sauf option)."
+chapter_number = "22.2"
+chapter_slug = "statuts-agricoles-msa-fiscalite-bio"
+image = ""
+aliases = ["Micro-BA", "micro-bénéfice agricole"]
+
+[[entries]]
+slug = "marche-en-avant-haccp"
+term = "Marche en avant & méthode HACCP"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Deux principes fondateurs de l'hygiène en laboratoire de transformation alimentaire : la « marche en avant » empêche tout croisement entre produits sales/terreux et produits propres/finis (dans l'espace ou dans le temps avec nettoyage entre étapes) ; la méthode HACCP identifie et contrôle les points critiques (température, pH, propreté, traçabilité)."
+chapter_number = "22.3"
+chapter_slug = "prix-vente-directe-etiquetage-haccp"
+image = ""
+aliases = ["marche en avant", "HACCP", "plan de maîtrise sanitaire"]
+
+[[entries]]
+slug = "koji-aspergillus-oryzae"
+term = "Koji (Aspergillus oryzae)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Moisissure noble domestiquée depuis des millénaires en Asie, cultivée 48 h (30–32 °C, 75–80 % HR) sur riz, orge ou blé cuits à la vapeur. Son mycélium blanc sécrète des enzymes puissantes (amylases, protéases) qui transforment amidons et protéines en sucres et acides aminés umami pour élaborer miso, shoyu (sauce soja) ou amazake."
+chapter_number = "23.4"
+chapter_slug = "fermentations-avancees-proteines-boissons"
+image = ""
+aliases = ["koji", "Aspergillus oryzae", "miso", "shoyu"]
+
+[[entries]]
+slug = "tempeh-rhizopus"
+term = "Tempeh (Rhizopus oligosporus)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Gâteau fermenté traditionnel d'Indonésie obtenu en inoculant des légumineuses cuites, dépelliculées et légèrement acidifiées (soja, pois chiche, lupin, haricot) avec le champignon noble Rhizopus oligosporus à 30–31 °C pendant 36–48 h : le mycélium blanc lie les grains en un bloc ferme, riche en protéines très digestes."
+chapter_number = "23.4"
+chapter_slug = "fermentations-avancees-proteines-boissons"
+image = ""
+aliases = ["tempeh", "Rhizopus oligosporus"]
+
+[[entries]]
+slug = "activite-de-l-eau-aw"
+term = "Activité de l'eau (Aw)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Indicateur (compris entre 0 et 1) mesurant l'eau réellement « libre » et disponible pour les microbes dans un aliment (différent de la simple teneur en eau). Le sel et le sucre lient l'eau et abaissent l'Aw : sous Aw < 0,94 (et par sécurité < 0,90 en salaison sèche), Clostridium botulinum ne peut plus se développer."
+chapter_number = "25.8"
+chapter_slug = "abattage-salaison-charcuterie-tannage"
+image = ""
+aliases = ["activité de l'eau", "Aw"]
+
+# ---------- FORÊT, ÉLEVAGE AVANCÉ, ATELIER & SANTÉ / SECOURS (23 termes) ----------
+
+[[entries]]
+slug = "arbre-tetard-trogne"
+term = "Arbre têtard (trogne)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Arbre feuillu (saule, frêne, charme, chêne, châtaignier) étêté périodiquement tous les 5 à 9 ans en hiver à hauteur hors dent du bétail (1,8–2,5 m) pour récolter bois de feu, BRF, piquets et fourrage d'été tout en créant une tête noueuse creuse d'une longévité séculaire abritant chouettes, chauves-souris et insectes saproxyliques."
+chapter_number = "24.1"
+chapter_slug = "sylviculture-paysanne-trognes-bois"
+image = ""
+aliases = ["trogne", "arbre têtard", "têtard", "émondage"]
+
+[[entries]]
+slug = "stere-bois"
+term = "Stère vs m³ apparent"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Un stère correspond historiquement à 1 m³ apparent de bûches empilées d'1 mètre de long. Lorsqu'on recoupe ce même stère en bûches plus courtes qui s'emboîtent mieux avec moins de vides d'air, le volume apparent diminue sans perte de bois : 1 stère = 0,8 m³ en bûches de 50 cm et 0,7 m³ en bûches de 33 cm."
+chapter_number = "24.1"
+chapter_slug = "sylviculture-paysanne-trognes-bois"
+image = ""
+aliases = ["stère", "mètre cube apparent"]
+
+[[entries]]
+slug = "charniere-abattage"
+term = "Charnière d'abattage"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Bande intacte de fibres de bois (épaisseur ~1/10 du diamètre du tronc) volontairement conservée entre l'entaille directionnelle (1/4 à 1/3 du diamètre) et le trait d'abattage arrière. Elle guide la chute exacte de l'arbre et empêche le tronc de pivoter ou de rebondir sur le bûcheron : on ne la coupe jamais !"
+chapter_number = "24.2"
+chapter_slug = "bucheronnage-securite-abattage-fendage"
+image = ""
+aliases = ["charnière d'abattage", "entaille directionnelle"]
+
+[[entries]]
+slug = "battage-faux-enclumette"
+term = "Battage de la faux (enclumette)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Martelage régulier à froid du bord fin d'une lame de faux autrichienne en acier doux sur une petite enclumette (ou enclume à capuchon) afin d'étirer et écrouir le métal en un fil rasoir de quelques dixièmes de millimètre, ensuite simplement ravivé sur le terrain avec une pierre à eau."
+chapter_number = "24.3"
+chapter_slug = "fauchage-faux-foin-plessage-haie"
+image = ""
+aliases = ["battage de la faux", "enclumette", "battre la faux"]
+
+[[entries]]
+slug = "plessage-haie-vive"
+term = "Plessage de haie vive"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Technique paysanne hivernale consistant à entailler obliquement à la serpe les jeunes tiges d'une haie champêtre (noisetier, charme, aubépine, saule) sur les 2/3 à 3/4 de leur épaisseur sans rompre la bande d'écorce/aubier, puis à les coucher à 30–45° et les tresser entre pieux pour former une clôture vivante qui repousse dru."
+chapter_number = "24.3"
+chapter_slug = "fauchage-faux-foin-plessage-haie"
+image = ""
+aliases = ["plessage", "haie plessée", "plesser"]
+
+[[entries]]
+slug = "baissiere-keyline"
+term = "Baissière & méthode Keyline"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Conception hydrologique paysagère (P. A. Yeomans) aménageant des baissières (fossés végétalisés en très faible pente de 0,3–0,5 %, et non strictement plats) ou un sous-solage orienté pour conduire lentement l'eau de pluie des vallons humides vers les crêtes plus sèches, stockant l'eau dans le sol et limitant l'érosion."
+chapter_number = "24.4"
+chapter_slug = "hydrologie-keyline-mares-sources"
+image = ""
+aliases = ["Keyline", "baissière", "ligne clé", "Keyline Design"]
+
+[[entries]]
+slug = "aquaponie"
+term = "Aquaponie"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Système symbiotique en circuit fermé associant élevage de poissons (carpes, truites, tilapias) et culture de légumes hors-sol : les bactéries nitrifiantes (Nitrosomonas, Nitrobacter) du biofiltre transforment l'ammoniac toxique des poissons en nitrates assimilés par les plantes, qui renvoient une eau purifiée au bassin. Très dépendant d'une pompe électrique continue."
+chapter_number = "25.4"
+chapter_slug = "porc-plein-air-pisciculture-aquaponie"
+image = ""
+aliases = ["aquaponie", "nitrification aquaponique"]
+
+[[entries]]
+slug = "methode-famacha-coproscopie"
+term = "Méthode FAMACHA & coproscopie"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Deux outils d'élevage raisonné évitant le vermifugeage systématique : le score FAMACHA évalue la pâleur de la muqueuse de l'œil (anémie due au ver hématophage Haemonchus chez brebis/chèvres), et la coproscopie compte les œufs de parasites dans les crottes au microscope pour ne traiter que les animaux réellement infestés."
+chapter_number = "25.7"
+chapter_slug = "sante-animale-soins-parasites-varroa"
+image = ""
+aliases = ["FAMACHA", "coproscopie", "Haemonchus"]
+
+[[entries]]
+slug = "parage-onglons"
+term = "Parage des onglons"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Soin régulier (2 à 3 fois par an chez les ovins et caprins) consistant à tailler à la reinette ou au sécateur spécifique l'excès de corne repliée sous les onglons qui ne s'use pas assez en prairie molle, prévenant ainsi les boiteries et l'infection douloureuse du piétin."
+chapter_number = "25.7"
+chapter_slug = "sante-animale-soins-parasites-varroa"
+image = ""
+aliases = ["parage des onglons", "piétin", "parage"]
+
+[[entries]]
+slug = "ppa-trichine"
+term = "Peste Porcine Africaine (PPA) & trichine"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Deux enjeux sanitaires majeurs en élevage porcin plein air : la PPA est un virus foudroyant pour porcs et sangliers (sans danger pour l'humain) imposant une double clôture obligatoire et zéro reste carné ; la trichine (Trichinella) est un ver parasite transmissible à l'humain via viande crue/séchée, imposant une analyse vétérinaire systématique de tout porc plein air abattu."
+chapter_number = "25.9"
+chapter_slug = "reglementation-elevage-sanitaire"
+image = ""
+aliases = ["PPA", "Peste Porcine Africaine", "trichine", "Trichinella"]
+
+[[entries]]
+slug = "tannage-vegetal-alun"
+term = "Tannage végétal vs tannage à l'alun"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Stabilisation imputrescible d'une peau animale en cuir ou fourrure : le tannage végétal utilise des tanins d'écorces (chêne, châtaignier, mimosa) donnant un cuir durable résistant à l'eau mais lent (semaines/mois) ; le mégissage à l'alun de potassium + sel est rapide et souple pour les fourrures (lapin, mouton) mais redoute le lavage à l'eau."
+chapter_number = "25.8"
+chapter_slug = "abattage-salaison-charcuterie-tannage"
+image = ""
+aliases = ["tannage végétal", "tannage à l'alun", "mégissage"]
+
+[[entries]]
+slug = "chute-de-tension-dc"
+term = "Chute de tension (courant continu DC)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Perte de voltage (ΔU = R × I) et échauffement le long d'un câble trop fin ou trop long, particulièrement critique en basse tension continue (12 V / 24 V) où la même puissance exige un courant 10 à 20 fois plus élevé qu'en 230 V. On dimensionne toujours les sections de cuivre (aller + retour) pour rester sous 2 à 3 % de chute de tension."
+chapter_number = "30.1"
+chapter_slug = "electricite-pratique-tableau-solaire-dc"
+image = ""
+aliases = ["chute de tension", "section de câble DC"]
+
+[[entries]]
+slug = "interrupteur-differentiel-30ma"
+term = "Interrupteur différentiel 30 mA"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Dispositif vital du tableau électrique qui compare en permanence le courant entrant (phase) et sortant (neutre) : dès qu'une fuite ≥ 30 mA part vers la terre (par un défaut d'appareil ou un corps humain), il coupe le circuit en quelques millisecondes avant l'électrocution. À tester mensuellement via son bouton « T »."
+chapter_number = "30.1"
+chapter_slug = "electricite-pratique-tableau-solaire-dc"
+image = ""
+aliases = ["interrupteur différentiel", "différentiel 30 mA", "disjoncteur différentiel"]
+
+[[entries]]
+slug = "ballon-surpresseur-vessie"
+term = "Ballon surpresseur à vessie"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Réservoir sous pression contenant une membrane souple (vessie) entourée d'un matelas d'air comprimé, couplé à une pompe et un pressostat : il fournit une pression régulière au robinet (2–3,5 bars) et évite les démarrages incessants qui grillent le moteur de la pompe. Sa pression d'air à vide se règle 0,2 bar sous la pression d'enclenchement."
+chapter_number = "30.2"
+chapter_slug = "plomberie-hydraulique-raccords-pompes"
+image = ""
+aliases = ["ballon surpresseur", "ballon à vessie", "pressostat"]
+
+[[entries]]
+slug = "contreventement-triangulation"
+term = "Contreventement (triangulation)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Dispositif structurel (écharpes obliques en bois, bracons, panneaux OSB cloués) verrouillant la géométrie d'une ossature ou d'une charpente face aux poussées latérales du vent. Un rectangle sans diagonale se déforme en parallélogramme et s'effondre ; un triangle est géométriquement indéformable."
+chapter_number = "30.3"
+chapter_slug = "menuiserie-petite-charpente-toiture"
+image = ""
+aliases = ["contreventement", "triangulation", "bracon", "écharpe charpente"]
+
+[[entries]]
+slug = "soudure-arc-mma"
+term = "Soudure à l'arc (MMA)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Procédé de soudage électrique polyvalent à l'électrode enrobée (Manual Metal Arc) très utile en atelier rural pour réparer outils, châssis et portails en acier, même en extérieur venté. L'enrobage fond en formant un laitier protecteur à piquer au marteau après refroidissement ; masque filtrant adapté, gants cuir et aération sont obligatoires."
+chapter_number = "30.4"
+chapter_slug = "mecanique-legere-moteurs-velo-soudure"
+image = ""
+aliases = ["soudure à l'arc", "soudure MMA", "électrode enrobée", "laitier soudure"]
+
+[[entries]]
+slug = "salpetre-remontees-capillaires"
+term = "Salpêtre & remontées capillaires"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Dans un mur ancien en pierre ou terre sans coupure de capillarité, l'eau du sol remonte par capillarité en transportant des sels minéraux (nitrates, sulfates) qui cristallisent en efflorescences blanches poudreuses (salpêtre) à l'évaporation. Un enduit ciment ou une peinture étanche aggrave le problème en faisant monter l'eau plus haut ; drainage et enduit à la chaux permettent au mur de sécher."
+chapter_number = "30.5"
+chapter_slug = "renovation-ecologique-bati-ancien"
+image = ""
+aliases = ["salpêtre", "remontées capillaires", "chaux NHL"]
+
+[[entries]]
+slug = "trouble-musculo-squelettique-tms"
+term = "Trouble musculo-squelettique (TMS)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Affections douloureuses des tendons, articulations et disques vertébraux (lombalgies, tendinites d'épaule ou poignet, syndrome du canal carpien) causées en maraîchage par les gestes répétitifs, le travail courbé prolongé et le port de caisses lourdes. Prévention : outils réglés à la taille, alternance des tâches, dos neutre et tables à bonne hauteur."
+chapter_number = "31.1"
+chapter_slug = "ergonomie-maraichere-preserver-corps"
+image = ""
+aliases = ["TMS", "trouble musculo-squelettique", "ergonomie maraîchère"]
+
+[[entries]]
+slug = "maladie-lyme-erytheme-migrant"
+term = "Maladie de Lyme & érythème migrant"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Infection bactérienne (Borrelia) transmise par piqûre de tique (Ixodes ricinus), particulièrement en lisière boisée et herbes hautes. Le retrait précoce au tire-tique (< 12–24 h, sans huile ni alcool) réduit fortement le risque ; l'apparition dans les 3 à 30 jours d'une plaque rouge qui s'élargit en anneau (érythème migrant) impose une consultation médicale rapide pour antibiothérapie."
+chapter_number = "31.2"
+chapter_slug = "risques-biologiques-tiques-tetanos-plantes"
+image = ""
+aliases = ["maladie de Lyme", "érythème migrant", "tire-tique", "Borrelia"]
+
+[[entries]]
+slug = "leptospirose-hantavirus"
+term = "Leptospirose & hantavirus"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Deux zoonoses graves liées aux rongeurs en milieu rural : la leptospirose (bactérie dans l'urine de rats/ragondins en eaux douces ou boues) pénètre par les micro-plaies cutanées (porter bottes et gants étanches) ; l'hantavirus (urine sèche de campagnols en grange/bois stocké) s'inhale dans la poussière (humidifier avant balayage + masque FFP2)."
+chapter_number = "31.2"
+chapter_slug = "risques-biologiques-tiques-tetanos-plantes"
+image = ""
+aliases = ["leptospirose", "hantavirus"]
+
+[[entries]]
+slug = "tetanos-sol-vivant"
+term = "Tétanos (Clostridium tetani)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Toxi-infection aiguë et potentiellement mortelle causée par les spores anaérobies de la bactérie Clostridium tetani, naturellement omniprésentes dans tous les sols vivants, les fumiers et sur les épines ou outils souillés. La vaccination à jour (rappels adultes à 25, 45, 65 ans puis tous les 10 ans) et le lavage soigneux de toute plaie constituent l'unique protection fiable."
+chapter_number = "31.2"
+chapter_slug = "risques-biologiques-tiques-tetanos-plantes"
+image = ""
+aliases = ["tétanos", "Clostridium tetani"]
+
+[[entries]]
+slug = "phototoxicite-vegetale"
+term = "Phototoxicité végétale (furocoumarines)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Réaction cutanée sévère (rougeurs, cloques douloureuses apparaissant 24 à 48 h après) déclenchée lorsque la sève de certaines plantes contenant des furocoumarines (berce du Caucase, berce commune, panais, figuier, rue officinale) touche la peau puis est exposée aux rayons UV. En cas de contact : laver immédiatement à l'eau et au savon et couvrir la zone à l'abri du soleil pendant 48 h."
+chapter_number = "31.2"
+chapter_slug = "risques-biologiques-tiques-tetanos-plantes"
+image = ""
+aliases = ["phototoxicité", "furocoumarines", "berce du Caucase"]
+
+[[entries]]
+slug = "regle-des-15-brulure"
+term = "Règle des 15 (brûlure thermique)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Protocole universel de premier secours sur brûlure thermique (feu, eau bouillante, forge) : arroser immédiatement à l'eau tempérée (~15 °C, jamais glacée), pendant 15 minutes, en faisant ruisseler l'eau à 15 cm au-dessus de la lésion sans jet brutal, tout en retirant bagues/montres sans arracher de vêtement collé, et alerter le 15 si la brûlure est étendue, profonde ou sur visage/mains/articulations."
+chapter_number = "31.3"
+chapter_slug = "premiers-secours-terrain-atelier-trousse"
+image = ""
+aliases = ["règle des 15", "brûlure thermique"]

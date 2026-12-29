@@ -47,7 +47,7 @@ Les **oyas** (jarres en terre cuite poreuse enterrées près des légumes — [C
 
 ## 4. Muret en pierre sèche : soutènement, terrasses et microclimat
 
-Au potager en pente ou en climat frais ([Ch. 17.3](/cours/maraichage-montagne-froid)), un **muret en pierre sèche** (sans mortier) retient la terre des terrasses, accumule la chaleur solaire le jour pour la restituer la nuit aux tomates ou abricotiers, et offre un refuge précieux aux lézards et auxiliaires mangeurs de limaces.
+Au potager en pente ou en climat frais ([Ch. 18.3](/cours/maraichage-montagne-froid)), un **muret en pierre sèche** (sans mortier) retient la terre des terrasses, accumule la chaleur solaire le jour pour la restituer la nuit aux tomates ou abricotiers, et offre un refuge précieux aux lézards et auxiliaires mangeurs de limaces.
 
 {{schema:terre-crue-pierre-seche}}
 
