@@ -547,6 +547,7 @@ pub struct ChapterSummary {
     pub module_title: String,
     pub title: String,
     pub subtitle: String,
+    pub subtitle_html: String,
     pub published: bool,
     pub reading_minutes: usize,
     pub cover_image: Option<String>,
@@ -572,6 +573,7 @@ pub struct ModuleView {
 pub struct ChapterPage {
     pub summary: ChapterSummary,
     pub html_body: String,
+    pub mission_steps_html: Vec<String>,
     pub toc: Vec<TocItem>,
     pub quiz: Option<QuizManifest>,
     pub quiz_json: String,
@@ -884,6 +886,8 @@ impl CourseCatalog {
                         module_title: m.title.clone(),
                         title: ch.title.clone(),
                         subtitle: ch.subtitle.clone(),
+                        subtitle_html: lexicon_matcher
+                            .annotate_html(&escape_html(&ch.subtitle), None),
                         published: true,
                         reading_minutes,
                         cover_image: ch.cover_image.clone(),
@@ -896,11 +900,24 @@ impl CourseCatalog {
                         mission: ch.mission.clone(),
                     };
 
+                    let mission_steps_html = ch
+                        .mission
+                        .as_ref()
+                        .map(|mission| {
+                            mission
+                                .steps
+                                .iter()
+                                .map(|step| lexicon_matcher.annotate_html(&escape_html(step), None))
+                                .collect()
+                        })
+                        .unwrap_or_default();
+
                     chapters_by_slug.insert(
                         ch.slug.clone(),
                         ChapterPage {
                             summary: summary.clone(),
                             html_body,
+                            mission_steps_html,
                             toc,
                             quiz,
                             quiz_json,
@@ -918,6 +935,7 @@ impl CourseCatalog {
                         module_number: m.number,
                         module_title: m.title.clone(),
                         title: ch.title,
+                        subtitle_html: escape_html(&ch.subtitle),
                         subtitle: ch.subtitle,
                         published: false,
                         reading_minutes: 0,
@@ -3716,7 +3734,7 @@ mod tests {
                 chapter_slug: "chimie-vie-du-sol".into(),
                 image: String::new(),
                 image_url: String::new(),
-                aliases: vec!["eau".into()],
+                aliases: vec!["eau".into(), "eaux".into()],
                 initial_letter: "E".into(),
                 definition_html: String::new(),
             },
@@ -3737,11 +3755,12 @@ mod tests {
         ];
         let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[]);
         let out = matcher.annotate_html(
-            "<p>Le fer et l'eau, pas le philo, avec un pH neutre.</p>",
+            "<p>Le fer et l'eau, les eaux de pluie, pas le philo, avec un pH neutre.</p>",
             None,
         );
         assert!(out.contains("data-ref-slug=\"fer\">fer</button>"));
         assert!(out.contains("data-ref-slug=\"eau\">eau</button>"));
+        assert!(out.contains("data-ref-slug=\"eau\">eaux</button>"));
         assert!(out.contains("data-ref-slug=\"ph-du-sol\">pH</button>"));
         assert!(out.contains("philo"));
         assert!(!out.contains("data-ref-slug=\"ph-du-sol\">philo"));
