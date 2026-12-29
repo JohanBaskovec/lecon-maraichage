@@ -92,7 +92,7 @@ def render_cec(fonts_css: str) -> str:
         "Taille du réservoir de nutriments chargés positivement (cations) retenus par la terre",
         "Analyse de sol", GREEN, svg,
         "<strong>Astuce :</strong> augmenter l'humus (compost, paillage) booste la CEC de n'importe quel sol",
-        "Unité : méq/100 g ou cmol₊/kg de terre sèche",
+        "Unité : méq/100 g ou cmol(+)/kg de terre sèche",
     )
 
 
@@ -104,7 +104,7 @@ def render_chlorophylle(fonts_css: str) -> str:
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" width="980" height="500">
   <!-- Left: simplified chlorophyll porphyrin ring with Mg2+ -->
   <rect x="20" y="20" width="460" height="450" rx="14" fill="#EDF3EC" stroke="{GREEN}" stroke-width="1.8"/>
-  <text x="250" y="56" text-anchor="middle" font-family="Newsreader,serif" font-size="22" font-weight="700" fill="{GREEN}">Tête porphyrine : atome Mg²⁺ au centre</text>
+  <text x="250" y="56" text-anchor="middle" font-family="Newsreader,serif" font-size="22" font-weight="700" fill="{GREEN}">Tête porphyrine : ion Mg²⁺ au centre</text>
   <g transform="translate(20,30)">
     <!-- Outer ring -->
     <polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x,y in pts)}" fill="#D5E4D6" opacity="0.55" stroke="{GREEN}" stroke-width="3"/>
@@ -123,7 +123,7 @@ def render_chlorophylle(fonts_css: str) -> str:
     <text x="288" y="380" font-family="Source Sans 3,sans-serif" font-size="13.5" fill="{INK_SOFT}">queue phytol</text>
     <text x="288" y="396" font-family="Source Sans 3,sans-serif" font-size="12.5" fill="{INK_SOFT}">(ancrage membrane)</text>
   </g>
-  <text x="250" y="454" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="13.8" fill="{INK}">4 atomes d'azote (N) entourent un atome de magnésium (Mg²⁺)</text>
+  <text x="250" y="454" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="13.8" fill="{INK}">4 atomes d'azote (N) entourent un ion magnésium (Mg²⁺)</text>
 
   <!-- Right: light absorption spectrum -->
   <rect x="505" y="20" width="455" height="450" rx="14" fill="#FFFDF8" stroke="rgba(45,36,28,0.2)"/>
@@ -173,7 +173,7 @@ def render_chelate(fonts_css: str) -> str:
   <text x="170" y="228" text-anchor="middle" font-family="Newsreader,serif" font-size="26" font-weight="700" fill="{INK}">Fe³⁺</text>
   <text x="242" y="228" text-anchor="middle" font-size="26" font-weight="700" fill="{TERRA}">+</text>
   <circle cx="315" cy="220" r="36" fill="#EFE8D4" stroke="{OCHRE}" stroke-width="2.4"/>
-  <text x="315" y="228" text-anchor="middle" font-family="Newsreader,serif" font-size="22" font-weight="700" fill="{INK}">OH⁻</text>
+  <text x="315" y="228" text-anchor="middle" font-family="Newsreader,serif" font-size="21" font-weight="700" fill="{INK}">3 OH⁻</text>
   <path d="M242,272 L242,315" stroke="{TERRA}" stroke-width="4"/>
   <path d="M232,304 L242,318 L252,304" fill="none" stroke="{TERRA}" stroke-width="4" stroke-linecap="round"/>
   <rect x="85" y="330" width="315" height="62" rx="10" fill="#B5654D" stroke="{INK}" stroke-width="1.8"/>
@@ -222,9 +222,9 @@ def render_ec(fonts_css: str) -> str:
     f'<text x="{x+147}" y="402" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="13.2" fill="{INK_SOFT}">{note1}</text>'
     f'<text x="{x+147}" y="424" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="13.2" fill="{INK_SOFT}">{note2}</text>'
     for x, bg, col, title, ec_val, verdict, note1, note2 in [
-      (22, "#F6F8F9", SLATE, "Eau pure / pluie", "EC ≈ 0,02 – 0,1 mS/cm", "Quasi isolante", "Très peu d'ions dissous", "Ne nourrit pas seule les plantes"),
+      (22, "#F6F8F9", SLATE, "Eau de pluie", "EC ≈ 0,02 – 0,1 mS/cm", "Quasi isolante", "Très peu d'ions dissous", "Ne nourrit pas seule les plantes"),
       (343, "#EDF3EC", GREEN, "Sol équilibré", "EC ≈ 0,5 – 1,5 mS/cm", "✓ Idéal potager", "Concentration nutritive douce", "Racines hydratées sans stress"),
-      (664, "#F9EEEB", TERRA, "Sol trop salin", "EC &gt; 3,0 mS/cm", "⚠ Risque de brûlure", "Excès de sels / engrais", "L'eau sort des racines (osmose)"),
+      (664, "#F9EEEB", TERRA, "Sol trop salin", "EC &gt; 2,0 mS/cm", "⚠ Risque de brûlure", "Excès de sels / engrais", "L'eau sort des racines (osmose)"),
     ]
   )}
   <!-- Ions inside middle beaker -->
@@ -239,7 +239,7 @@ def render_ec(fonts_css: str) -> str:
         "Mesure de la quantité totale de sels minéraux dissous dans l'eau ou le substrat",
         "Physique du sol", SLATE, svg,
         "<strong>Plus il y a d'ions dissous,</strong> plus le courant électrique passe facilement entre deux électrodes",
-        "Unité courante : mS/cm (millisiemens par centimètre)",
+        "Extrait de pâte saturée (mS/cm) · en extrait 1:5 : seuil ≈ 0,3 mS/cm",
     )
 
 
@@ -383,15 +383,15 @@ def render_phosphore_olsen(fonts_css: str) -> str:
   <rect x="378" y="40" width="582" height="400" rx="14" fill="#FFFDF8" stroke="{OCHRE}" stroke-width="2"/>
   <text x="669" y="84" text-anchor="middle" font-family="Newsreader,serif" font-size="22" font-weight="700" fill="{OCHRE}">2. Interprétation (mg P₂O₅ / kg de terre sèche)</text>
   <rect x="425" y="128" width="488" height="72" rx="10" fill="#F9EEEB" stroke="{TERRA}" stroke-width="1.6"/>
-  <text x="448" y="160" font-size="16" font-weight="700" fill="{TERRA}">&lt; 25 mg/kg — Carence probable</text>
+  <text x="448" y="160" font-size="16" font-weight="700" fill="{TERRA}">&lt; 30 mg/kg — Carence probable</text>
   <text x="448" y="185" font-size="13.8" fill="{INK}">Renforcer mycorhizes, compost mûr et éventuellement poudre d'os/guano.</text>
 
   <rect x="425" y="218" width="488" height="76" rx="10" fill="#EDF3EC" stroke="{GREEN}" stroke-width="2.2"/>
-  <text x="448" y="250" font-size="16" font-weight="700" fill="{GREEN}">✓ 35 à 70 mg/kg — Zone équilibrée maraîchage</text>
+  <text x="448" y="250" font-size="16" font-weight="700" fill="{GREEN}">✓ 40 à 80 mg/kg — Zone équilibrée maraîchage</text>
   <text x="448" y="276" font-size="13.8" fill="{INK}">Racines vigoureuses et floraison sans sur-fertiliser.</text>
 
   <rect x="425" y="312" width="488" height="72" rx="10" fill="#FAF2DE" stroke="{OCHRE}" stroke-width="1.6"/>
-  <text x="448" y="344" font-size="16" font-weight="700" fill="{OCHRE}">&gt; 100 mg/kg — Excès (fréquent en vieux potagers)</text>
+  <text x="448" y="344" font-size="16" font-weight="700" fill="{OCHRE}">&gt; 120 mg/kg — Excès (fréquent en vieux potagers)</text>
   <text x="448" y="369" font-size="13.8" fill="{INK}">Bloque le zinc et freine les symbioses mycorhiziennes.</text>
 </svg>"""
     return wrap_plate(

@@ -665,7 +665,7 @@ def render_element_plate(el: dict, fonts_css: str) -> str:
       <div class="col-label">Schéma de l'atome · Modèle de Bohr ({el['z']} e⁻)</div>
       <div class="visual-box">{atom}</div>
       <div class="meta-row">{chips}</div>
-      <p class="caption-box"><strong>{el['z']} protons</strong> dans le noyau · couche externe en couleur ({'couches d internes aussi actives' if el['symbol'] in ('Fe','Mn','Zn','Cd','Hg') else 'électrons de valence'}).</p>
+      <p class="caption-box"><strong>{el['z']} protons</strong> dans le noyau · couche externe en couleur ({'couches d internes aussi actives' if el['symbol'] in ('Fe','Mn') else 'électrons de valence'}).</p>
     </section>
 
     <div class="divider"></div>
@@ -822,8 +822,8 @@ def render_carbonate_calcium(fonts_css: str) -> str:
 
   <!-- CO3 2- trigonal planar anion -->
   <g transform="translate(324,175)">
-    <line x1="0" y1="0" x2="0" y2="-82" stroke="{INK}" stroke-width="5"/>
-    <line x1="5" y1="0" x2="5" y2="-82" stroke="{INK}" stroke-width="2.2" transform="translate(4,0)"/>
+    <line x1="-4" y1="0" x2="-4" y2="-82" stroke="{INK}" stroke-width="3.8"/>
+    <line x1="4" y1="0" x2="4" y2="-82" stroke="{INK}" stroke-width="3.8"/>
     <line x1="0" y1="0" x2="-71" y2="41" stroke="{INK}" stroke-width="5"/>
     <line x1="0" y1="0" x2="71" y2="41" stroke="{INK}" stroke-width="5"/>
     <!-- Bracket around CO3 -->
@@ -1503,7 +1503,7 @@ def render_nutriments_mineraux(fonts_css: str) -> str:
       <div class="tile" style="border-color:{GREEN};">
         <span class="tile-z">sol</span>
         <span class="tile-sym" style="color:{GREEN};font-size:21px;">NPK</span>
-        <span class="tile-mass">+10</span>
+        <span class="tile-mass">11 clés</span>
       </div>
       <div class="title-wrap">
         <h1>Nutriments minéraux</h1>
