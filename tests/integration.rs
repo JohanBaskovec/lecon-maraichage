@@ -165,21 +165,21 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "lire-un-sachet-et-semer",
             "sachet-graines",
-            "data-diagram-id=\"cotyledons-huit-legumes\"",
+            "data-cards-id=\"cotyledons-huit-legumes\"",
             "graines-comparaison-taille.webp",
             "widget-sachet.js",
         ),
         (
             "semis-en-godets",
             "atelier-godets",
-            "data-diagram-id=\"six-gestes-repiquage-tuteur\"",
+            "data-cards-id=\"six-gestes-repiquage-tuteur\"",
             "plant-trapu-vs-file.webp",
             "widget-godets.js",
         ),
         (
             "plants-legumes-premieres-recoltes",
             "atelier-plants-recolte",
-            "data-diagram-id=\"planter-tubercules-bulbes\"",
+            "data-cards-id=\"planter-tubercules-bulbes\"",
             "choisir-plants-premiere-recolte.webp",
             "widget-plants-recolte.js",
         ),
@@ -1723,9 +1723,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (733 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (766 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 733, "expected 733 botanical WebP plates");
+    assert_eq!(all_webps.len(), 766, "expected 766 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

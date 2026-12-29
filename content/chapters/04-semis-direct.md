@@ -16,15 +16,37 @@ Regardez la 4ᵉ graine sur la planche ci-dessus : ce petit liège bosselé s'ap
 
 ## Lire un sachet de graines comme un pro
 
-Le dos d'un sachet de graines bio est une véritable fiche technique concentrée en cinq informations clés :
+:::cartes id=decrypter-sachet-graines cols=2
+@titre Décrypter un sachet de graines bio recto-verso en 30 secondes
+@soustitre Les 6 repères clés imprimés recto-verso qui évitent 90 % des erreurs de semis direct.
 
-1. **La période de semis** : certains légumes aiment la fraîcheur dès mars (radis, pois, épinards, carottes), tandis que les légumes frileux originaires des Amériques (haricots, courges, courgettes — issus de Mésoamérique et d'Amérique du Sud) ne se sèment en pleine terre qu'après les dernières gelées — autour de **mi-mai** (« Saints de glace ») en climat tempéré classique, mais dès **mi-avril sur un littoral doux** et plutôt **fin mai en montagne ou dans l'Est froid**, quand le sol atteint durablement 15 °C.
-2. **La profondeur de semis** : toujours environ **2 à 3 fois l'épaisseur de la graine**. Cas particulier important : la **laitue** a besoin d'un peu de lumière pour bien germer et se sème quasi en surface (**1 à 2 mm** à peine, pas à 5 mm !) — de plus, au-delà de **25–28 °C** (parfois dès **22–25 °C** selon les variétés), ses graines entrent en **thermodormance** et refusent de lever (en été, semez-les à la fraîche le soir ou à l'ombre légère).
-3. **L'espacement sur le rang et entre les rangs** : une carotte a besoin de 3–4 cm sur la ligne, une laitue de 25–30 cm, une courgette d'un mètre carré entier !
-4. **Le temps de levée** : 3 à 5 jours pour les radis (parfait pour les débutants impatients !), 8 à 10 jours pour les haricots, **14 à 21 jours pour les carottes et le persil** (il ne faut surtout pas abandonner l'arrosage trop tôt !).
-5. **La mention « reproductible » (population) vs « hybride F1 »** : un **hybride F1 n'est pas un OGM** ! C'est le fruit d'un croisement dirigé entre deux lignées qui donne une première génération vigoureuse et très homogène — mais si vous récoltez ses graines, la génération suivante perdra ces qualités. En maraîchage bio manuel, privilégiez les **semences paysannes / reproductibles certifiées AB** (*Agriculture Biologique*, garantissant des graines produites sans pesticides de synthèse ni engrais chimiques de synthèse) : elles gardent leurs traits d'une année sur l'autre et s'adaptent peu à peu à votre terroir.
+---
+image: carte-sachet-recto.webp
+alt: Recto d'un sachet kraft de graines bio de radis de 18 jours montrant le nom de variété, le label AB et la mention semence population reproductible
+badge: Recto
+ton: forest
+titre: Recto : variété, bio & reproductible
+meta: 3 vérifications en un coup d'œil
 
-{{schema:decrypter-sachet-graines}}
+- **1. Espèce & variété** : vérifiez la **précocité** (hâtive, d'été, d'hiver) — une laitue de printemps monte vite en graines en juillet.
+- **2. Label Bio (`AB`)** : garantit des semences issues de plantes cultivées sans pesticides de synthèse ni enrobage chimique.
+- **3. Reproductible vs hybride F1** : un **hybride F1 n'est pas un OGM** (croisement dirigé vigoureux en An 1, mais non fidèle si vous récoltez ses graines). Privilégiez les **semences paysannes / reproductibles** qui s'adaptent peu à peu à votre terroir.
+
+---
+image: carte-sachet-verso.webp
+alt: Verso d'un sachet kraft de graines bio montrant le calendrier de semis et récolte, la profondeur, l'espacement, la durée de levée et la date limite du lot
+badge: Verso
+ton: ochre
+titre: Verso : calendrier, profondeur & fraîcheur
+meta: La fiche technique complète du semis
+
+- **4. Fenêtre de semis** : adaptez au climat et à la **température du sol** — dès mars pour les rustiques (radis, pois, épinard, carotte), après les dernières gelées (sol ≥ 15 °C : mi-avril sur littoral doux, mi-mai en plaine, fin mai en montagne/Est) pour les frileux (haricots, courges).
+- **5. Profondeur, espacement & levée** : profondeur **2 à 3× l'épaisseur de la graine** *(laitue à **1–2 mm** à peine, et **thermodormance** au-delà de 25–28 °C, parfois dès 22–25 °C)* ; levée en **3–5 j** (radis), **8–10 j** (haricot) ou **14–21 j** (carotte, persil — ne relâchez pas l'arrosage !).
+- **6. Lot & validité** : vérifiez la date de conditionnement (primordiale pour panais, oignon, carotte et persil).
+
+===
+**Astuce anti-oubli** : notez au **crayon à papier graphite** sur une étiquette bois la variété et la date du semis dès la fermeture du sillon (le feutre s'efface au soleil en 3 semaines ; le graphite résiste toute la saison).
+:::
 
 :::retenir Où se procurer de bonnes graines bio en Année 1 ?
 Inutile de vous perdre devant un rayon de grande surface surchauffé ! Quatre circuits fiables garantissent des semences fraîches et vigoureuses :
@@ -67,16 +89,93 @@ Arrosez immédiatement avec la pomme fine orientée **vers le haut**. Tant que l
 
 Dix jours après votre premier semis, des dizaines de petites pousses vertes percent la terre : **lesquelles sont vos légumes et lesquelles sont des adventices à sarcler ?** À la sortie de terre, presque aucune plante ne ressemble encore à son feuillage adulte : elle déploie d'abord ses **cotylédons** (les feuilles embryonnaires déjà pliées dans la graine), dont la forme est une véritable signature botanique !
 
-- **Carotte (Apiacées)** : 2 fines **aiguilles linéaires** très étroites opposées, puis une 1ʳᵉ vraie feuille finement découpée au centre.
-- **Radis, navet, roquette & choux (Brassicacées)** : signature infaillible de toute la famille — **2 cotylédons en forme de petit cœur échancré** (bilobés).
-- **Laitue (Astéracées)** : 2 petites **palettes ovales-spatulées** vert tendre à sommet arrondi.
-- **Betterave (Amaranthacées)** : 2 languettes étroites portées sur une **tigelle rouge carmin** caractéristique (souvent par touffes de 2 à 3 issues du même glomérule).
-- **Épinard (Amaranthacées)** : 2 longs cotylédons étroits en **rubans vert foncé**, vite suivis de feuilles ovales plus larges.
-- **Haricot (Fabacées)** : germination épigée — les 2 gros cotylédons charnus sortent de terre, aussitôt surmontés de **2 grandes premières vraies feuilles simples et opposées en cœur** *(les feuilles trifoliées n'apparaissent qu'ensuite !)*.
-- **Courgette & courge (Cucurbitacées)** : 2 très grandes **palettes ovales épaisses et nervurées** sur une tige robuste.
-- **Oignon & poireau (Amaryllidacées — monocotylédones)** : **1 seul brin cylindrique vert plié en crosse** (en épingle à cheveux) avant de se redresser, portant souvent encore la petite graine noire au bout !
+:::cartes id=cotyledons-huit-legumes cols=2
+@titre Reconnaître ses 8 jeunes pousses au stade cotylédons
+@soustitre Les formes signatures à repérer 5 à 15 jours après le semis pour ne jamais sarcler ses propres légumes.
 
-{{schema:cotyledons-huit-legumes}}
+---
+image: carte-cotyledon-carotte.webp
+alt: Jeune pousse de carotte montrant deux fines aiguilles linéaires opposées et une première vraie feuille découpée au centre
+badge: Apiacées
+ton: ochre
+titre: 1. Carotte
+meta: 2 fines aiguilles linéaires opposées
+
+Très étroites et allongées, vite suivies au centre par la 1ʳᵉ vraie feuille finement découpée (levée lente : 14–21 j).
+
+---
+image: carte-cotyledon-radis.webp
+alt: Jeune pousse de radis montrant deux cotylédons en forme de petit cœur échancré
+badge: Brassicacées
+ton: forest
+titre: 2. Radis, navet, roquette & choux
+meta: 2 cotylédons en cœur échancré (bilobés)
+
+Signature infaillible de toute la famille des Brassicacées, très facile à repérer dès J3–J6 !
+
+---
+image: carte-cotyledon-laitue.webp
+alt: Jeune pousse de laitue montrant deux petites palettes ovales-spatulées vert tendre à sommet arrondi
+badge: Astéracées
+ton: forest
+titre: 3. Laitue
+meta: 2 petites palettes ovales-spatulées
+
+Vert tendre, à sommet bien arrondi, soulevées juste au ras du sol (levée en 5–10 j).
+
+---
+image: carte-cotyledon-betterave.webp
+alt: Touffe de jeunes pousses de betterave aux languettes étroites sur tigelles rouge carmin issues d'un même glomérule
+badge: Amaranthacées
+ton: terracotta
+titre: 4. Betterave
+meta: 2 languettes sur tigelle rouge carmin
+
+Souvent groupées par **2 à 3 pousses** issues du même glomérule, à éclaircir au stade 2–3 feuilles.
+
+---
+image: carte-cotyledon-epinard.webp
+alt: Jeune pousse d'épinard montrant deux longs cotylédons étroits en rubans vert foncé
+badge: Amaranthacées
+ton: forest
+titre: 5. Épinard
+meta: 2 longs rubans vert foncé
+
+Cotylédons étroits en rubans allongés, rapidement suivis de vraies feuilles ovales plus larges.
+
+---
+image: carte-cotyledon-haricot.webp
+alt: Jeune pousse de haricot montrant deux gros cotylédons charnus surmontés de deux grandes premières vraies feuilles simples opposées
+badge: Fabacées
+ton: ochre
+titre: 6. Haricot
+meta: 2 gros cotylédons + 2 feuilles simples en cœur
+
+Germination épigée : les 2 premières vraies feuilles sont simples et opposées *(les feuilles trifoliées n'arrivent qu'ensuite !)*.
+
+---
+image: carte-cotyledon-courge.webp
+alt: Jeune pousse de courgette montrant deux très grandes palettes ovales épaisses et nervurées
+badge: Cucurbitacées
+ton: forest
+titre: 7. Courgette & courge
+meta: 2 grandes palettes ovales épaisses
+
+Feuilles embryonnaires très larges et nervurées sur une tige robuste, parfois coiffées de l'enveloppe de la graine.
+
+---
+image: carte-cotyledon-oignon.webp
+alt: Jeune pousse d'oignon formant un seul brin cylindrique vert plié en crosse portant la graine noire au bout
+badge: Amaryllidacées
+ton: slate
+titre: 8. Oignon & poireau (monocot.)
+meta: 1 seul brin cylindrique plié en crosse
+
+Sort en épingle à cheveux avant de se redresser, portant souvent encore la petite graine noire au sommet !
+
+===
+**Astuce anti-erreur** : semez toujours **en ligne droite au cordeau** — tout ce qui lève aligné dans le sillon est votre légume ; tout ce qui pousse entre les rangs est une adventice !
+:::
 
 :::retenir L'éclaircissage : un mal nécessaire (et la précaution mouche de la carotte)
 Même en semant soigneusement, les petites graines (radis, carottes, navets, betteraves) lèvent souvent un peu trop serrées. Dès que les plants ont **2 à 4 vraies feuilles**, il faut **éclaircir** : retirez les plants en trop pour laisser l'espacement final entre deux légumes. Faites-le sur terre humide ou coupez aux ciseaux au ras du sol pour ne pas déraciner le voisin. Les jeunes pousses éclaircies de **radis, betteraves, laitues et navets** se mangent délicieusement en salade !
@@ -101,7 +200,57 @@ Voici un aide-mémoire prêt à l'emploi pour organiser vos premiers semis direc
 | **Haricot nain** | 2,5 à 3 cm | 5 à 8 cm (ou **poquet** — petit trou regroupant 4–5 graines — tous les 35 cm) | **2 rangs** (espacés de 40 cm) | 8 à 10 jours |
 | **Courgette / Courge** | 2 à 3 cm | 80 à 100 cm | **1 rang central** | 6 à 10 jours |
 
-{{schema:espacements-planche-80cm}}
+:::cartes id=espacements-planche-80cm cols=2
+@titre Plans de semis sur une planche permanente de 80 cm
+@soustitre De 1 à 4 rangs longitudinaux à l'échelle : chaque grande famille trouve son gabarit standard sans jamais piétiner la terre.
+
+---
+image: carte-espacement-1-rang.webp
+alt: Vue de dessus d'une planche de 80 cm accueillant un rang central de courgettes
+badge: 1 rang central
+ton: ochre
+titre: Courgette, courge & tomate
+meta: Sur le rang : 80–100 cm (tomate 50–70 cm)
+
+- **Profondeur** : 2–3 cm (semis courgette/courge).
+- **Levée** : 6–10 jours ; un seul rang centré laisse la place au grand feuillage couvre-sol.
+
+---
+image: carte-espacement-2-rangs.webp
+alt: Vue de dessus d'une planche de 80 cm avec deux rangs espacés de 40 cm de haricots nains
+badge: 2 rangs (40 cm)
+ton: forest
+titre: Haricot nain & petit pois
+meta: 2 rangs espacés de 40 cm
+
+- **Haricot** : 5–8 cm sur le rang (ou poquet 4–5 graines / 35 cm), prof. 2,5–3 cm.
+- **Petit pois** : 3–5 cm sur le rang, prof. 2–3 cm (levée 8–12 j).
+
+---
+image: carte-espacement-3-rangs.webp
+alt: Vue de dessus d'une planche de 80 cm plantée de trois rangs de laitues en quinconce espacés de 25 cm
+badge: 3 rangs (25 cm)
+ton: forest
+titre: Laitue & betterave
+meta: 3 rangs espacés de 25 cm (en quinconce)
+
+- **Laitue** : 25–30 cm en quinconce, prof. **1–2 mm**.
+- **Betterave** : 10–15 cm sur le rang, prof. 1,5–2 cm (levée 7–12 j).
+
+---
+image: carte-espacement-4-rangs.webp
+alt: Vue de dessus d'une planche de 80 cm semée de quatre rangs serrés de carottes et radis espacés de 18 à 20 cm
+badge: 4 rangs (18–20 cm)
+ton: terracotta
+titre: Carotte, radis, épinard & mâche
+meta: 4 rangs espacés de 18–20 cm (radis 4–5 rangs)
+
+- **Carotte** : 3–4 cm sur le rang, prof. 0,5 cm (levée 14–21 j, toile de jute humide + filet 0,8 mm).
+- **Radis** : 2–3 cm (prof. 1 cm) ; **épinard / mâche** : 5–8 cm (prof. 0,5–1 cm).
+
+===
+**Pourquoi 80 cm ?** On atteint le centre depuis chaque passe-pieds (35–40 cm) sans jamais marcher sur la terre, et tous vos voiles P17 et filets sur arceaux (largeur 2 m) deviennent interchangeables !
+:::
 
 *Besoin d'un mémo visuel des 3 façons de semer (en sillon, en poquet, à la volée), du plombage et de l'éclaircissage ? Retrouvez la planche complète sur [Premiers gestes & Guide d'achat Jour 1](/premiers-gestes).*
 
@@ -111,12 +260,54 @@ Voici un aide-mémoire prêt à l'emploi pour organiser vos premiers semis direc
 
 Dix jours après avoir semé, rien n'est sorti : faut-il patienter ou tout recommencer ? Avant de ressemer à l'aveugle, **gratter délicatement 10 cm du sillon au doigt** livre presque toujours le coupable en 30 secondes :
 
-1. **Graine intacte, sèche et dure (ou radicule sèche ratatinée)** : manque d'eau pendant la levée, mauvais plombage ou **semis trop profond** (pour une petite graine). *Réflexe* : arrosez finement et régulièrement (toile de jute sur carottes) — ou ressemez moins profond si vous avez enterré des laitues/carottes à 3 cm !
-2. **Graine gonflée, molle, qui s'écrase en bouillie** : **sol trop froid et/ou noyé d'eau** (classique sur haricots ou courges semés avant 15 °C au sol → asphyxie et pourriture). *Réflexe* : attendez que le sol se réchauffe et ressuie avant de ressemer.
-3. **Graine germée avec petite tige pâle tordue bloquée sous la surface** : **croûte de battance** (sol limoneux/argileux tassé par la pluie ou un jet trop fort). *Réflexe* : ressemez en recouvrant le sillon d'un fin voile de **compost tamisé ou terreau semis** au lieu de terre lourde.
-4. **Graines introuvables (ou cotylédons rasés à la base en une nuit)** : **oiseaux (merles, pigeons), mulots, fourmis ou limaces** ! *Réflexe* : protégez immédiatement le nouveau semis (branchages, filet léger ou piège anti-limaces — voir le kit de survie au [chapitre 5.3](/cours/plants-legumes-premieres-recoltes)).
+:::cartes id=autopsie-semis-rate cols=2
+@titre Autopsie d'un semis qui n'a pas levé
+@soustitre Grattez doucement 10 cm du sillon au doigt : l'état de la graine livre le coupable exact en 30 secondes.
 
-{{schema:autopsie-semis-rate}}
+---
+image: carte-autopsie-seche.webp
+alt: Coupe de sol sec montrant une graine intacte et dure qui n'a pas pu germer faute d'eau
+badge: Cas 1
+ton: ochre
+titre: 1. Graine intacte & sèche
+meta: Manque d'eau, mauvais plombage ou semis trop profond
+
+- **Ce que vous observez** : graine dure intacte ou minuscule radicule sèche morte en chemin.
+- **Réflexe correctif** : semez à **2–3× l'épaisseur**, plombez doucement et gardez la surface fraîche en continu (toile de jute humide sur carottes ; *laitue > 25 °C = thermodormance*).
+
+---
+image: carte-autopsie-pourrie.webp
+alt: Coupe de sol froid et gorgé d'eau montrant une graine gonflée et pourrie
+badge: Cas 2
+ton: slate
+titre: 2. Gonflée & pourrie
+meta: Sol trop froid et/ou noyé (asphyxie)
+
+- **Ce que vous observez** : graine molle, grisâtre, qui s'écrase en bouillie dans la terre froide (classique sur haricots ou courges sous 15 °C).
+- **Réflexe correctif** : vérifiez la **température du sol** (≥ 15 °C pour haricot et courge) et semez uniquement sur terre ressuyée.
+
+---
+image: carte-autopsie-croute.webp
+alt: Coupe de sol craquelé par une croûte de battance bloquant un germe pâle et tordu dessous
+badge: Cas 3
+ton: terracotta
+titre: 3. Germe tordu sous croûte
+meta: Croûte de battance imperméable (sol limoneux/argileux)
+
+- **Ce que vous observez** : croûte dure en surface, jeunes pousses pâles repliées en Z dessous.
+- **Réflexe correctif** : refermez les sillons fins avec un **voile de compost tamisé** (ou terreau de semis), arrosez pomme fine vers le haut et gardez de petits grumeaux.
+
+---
+image: carte-autopsie-predateurs.webp
+alt: Coupe de sol montrant un sillon fouillé par un merle et une limace rasant les jeunes pousses
+badge: Cas 4
+ton: terracotta
+titre: 4. Sillon vide ou rasé
+meta: Oiseaux, mulots, fourmis ou limaces !
+
+- **Ce que vous observez** : terre grattée, graines disparues ou cotylédons rasés en une nuit + traces de mucus.
+- **Réflexe correctif** : posez aussitôt **branchages ou filet léger** (oiseaux/chats) et planche-piège ou sortie lampe frontale (voir le kit de survie au [chapitre 5.3](/cours/plants-legumes-premieres-recoltes)).
+:::
 
 {{widget:atelier-autopsie-semis|Enquête au sillon : pourquoi ce semis n'a-t-il pas levé ?}}
 
