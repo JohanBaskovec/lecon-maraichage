@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1344px; height: 590px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1344px; height: 590px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 0; top: -150px; width: 1344px; height: 756px;
+  object-fit: cover; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 590px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1344" data-height="590">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 590" xmlns="http://www.w3.org/2000/svg">
+    <text x="672" y="42" text-anchor="middle" class="serif" font-size="27" font-weight="600" letter-spacing="0.8" fill="#2A2018">ZONAGE PLU &amp; SEUILS D'URBANISME (FRANCE)</text>
+    <text x="672" y="66" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Toujours consulter le PLU communal et demander un Certificat d'Urbanisme opérationnel (CUb)</text>
+    <line x1="280" y1="80" x2="646" y2="80" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 80 Q 672 72 688 80 Q 672 88 656 80 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="80" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="80" x2="1064" y2="80" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- Zone badges directly under the 4 spot illustrations (x = 189, 509, 833, 1155) -->
+    <!-- Zone U -->
+    <g transform="translate(49, 342)">
+      <rect x="0" y="0" width="280" height="110" rx="8" fill="#EEF4EC" stroke="#4B7650" stroke-width="1.5"/>
+      <text x="140" y="27" text-anchor="middle" class="serif" font-size="19" font-weight="700" fill="#26482B">ZONE U · Urbaine</text>
+      <text x="140" y="52" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#2F5938">✓ Constructible</text>
+      <text x="140" y="74" text-anchor="middle" class="sans" font-size="13.5" fill="#3B593F">Réseaux déjà présents ou proches</text>
+      <text x="140" y="94" text-anchor="middle" class="sans" font-size="13" fill="#3B593F">Extension DP ≤ 40 m² (si total ≤ 150 m²)</text>
+    </g>
+
+    <!-- Zone AU -->
+    <g transform="translate(369, 342)">
+      <rect x="0" y="0" width="280" height="110" rx="8" fill="#FBF4E4" stroke="#BC852E" stroke-width="1.5"/>
+      <text x="140" y="27" text-anchor="middle" class="serif" font-size="19" font-weight="700" fill="#7A4F10">ZONE AU · À urbaniser</text>
+      <text x="140" y="52" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#8C5D12">⚠ Sous conditions</text>
+      <text x="140" y="74" text-anchor="middle" class="sans" font-size="13.5" fill="#5C4422">1AU : ouverture possible avec OAP</text>
+      <text x="140" y="94" text-anchor="middle" class="sans" font-size="13" fill="#5C4422">2AU : gelée (modif./révision du PLU)</text>
+    </g>
+
+    <!-- Zone A -->
+    <g transform="translate(693, 342)">
+      <rect x="0" y="0" width="280" height="110" rx="8" fill="#FDF1ED" stroke="#B34B36" stroke-width="1.5"/>
+      <text x="140" y="27" text-anchor="middle" class="serif" font-size="19" font-weight="700" fill="#7F2A1B">ZONE A · Agricole</text>
+      <text x="140" y="52" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#8C3B2B">✗ Logement très restreint</text>
+      <text x="140" y="74" text-anchor="middle" class="sans" font-size="13.5" fill="#6E2E20">Réservé aux besoins de l'activité agricole</text>
+      <text x="140" y="94" text-anchor="middle" class="sans" font-size="13" fill="#6E2E20">Sauf pastille STECAL explicite</text>
+    </g>
+
+    <!-- Zone N -->
+    <g transform="translate(1015, 342)">
+      <rect x="0" y="0" width="280" height="110" rx="8" fill="#FCF9F2" stroke="#8C7A64" stroke-width="1.5"/>
+      <text x="140" y="27" text-anchor="middle" class="serif" font-size="19" font-weight="700" fill="#2D241C">ZONE N · Naturelle</text>
+      <text x="140" y="52" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#8C3B2B">✗ Inconstructible</text>
+      <text x="140" y="74" text-anchor="middle" class="sans" font-size="13.5" fill="#54473A">Protection paysages / forêts / eau</text>
+      <text x="140" y="94" text-anchor="middle" class="sans" font-size="13" fill="#54473A">Habitats démontables si pastille STECAL</text>
+    </g>
+
+    <!-- Horizontal ruler of surface thresholds -->
+    <g transform="translate(56, 486)">
+      <text x="616" y="0" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" letter-spacing="1" fill="#5A4B3C">SEUILS DE SURFACE (CONSTRUCTIONS NEUVES HORS SECTEUR PROTÉGÉ)</text>
+      <rect x="0" y="16" width="210" height="44" rx="5" fill="#EEF4EC" stroke="#4B7650" stroke-width="1.2"/>
+      <text x="105" y="34" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#26482B">≤ 5 m² (h ≤ 12 m)</text>
+      <text x="105" y="52" text-anchor="middle" class="sans" font-size="12.5" fill="#3B593F">Dispense (hors ABF/PLU)</text>
+
+      <rect x="224" y="16" width="280" height="44" rx="5" fill="#FBF4E4" stroke="#BC852E" stroke-width="1.2"/>
+      <text x="364" y="34" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7A4F10">5 à 20 m² (emprise/plancher)</text>
+      <text x="364" y="52" text-anchor="middle" class="sans" font-size="12.5" fill="#5C4422">Déclaration préalable (DP)</text>
+
+      <rect x="518" y="16" width="330" height="44" rx="5" fill="#F7ECE8" stroke="#A63F2B" stroke-width="1.2"/>
+      <text x="683" y="34" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7F2A1B">20 à 150 m²</text>
+      <text x="683" y="52" text-anchor="middle" class="sans" font-size="12.5" fill="#6E2E20">Permis de construire (+ RE2020 si logement)</text>
+
+      <rect x="862" y="16" width="370" height="44" rx="5" fill="#EDE6DA" stroke="#5A4B3C" stroke-width="1.2"/>
+      <text x="1047" y="34" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2A2018">&gt; 150 m² de surface de plancher</text>
+      <text x="1047" y="52" text-anchor="middle" class="sans" font-size="12.5" fill="#46392E">PC + Architecte inscrit à l'Ordre obligatoire</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

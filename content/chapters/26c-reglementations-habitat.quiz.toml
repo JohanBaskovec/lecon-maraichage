@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 26.3 — Réglementations d'urbanisme, habitats légers & VASP"
+intro = "Cinq questions pour éviter les pièges coûteux du zonage PLU, des seuils de permis, des pastilles STECAL et de l'homologation van."
+
+[[questions]]
+id = "reg-q1"
+kind = "choice"
+image = "reglementation-terrain-plan.webp"
+prompt = "Quel document officiel faut-il exiger avant d'acheter un terrain (en condition suspensive) pour connaître précisément sa constructibilité et l'accès aux réseaux ?"
+options = [
+  "Une simple annonce immobilière mentionnant « terrain de loisir »",
+  "Un Certificat d'Urbanisme opérationnel (CUb), complété par la lecture du PLU communal",
+  "Le témoignage oral d'un voisin",
+  "La facture d'eau de l'ancien propriétaire uniquement"
+]
+correct_index = 1
+explanation = "Le CUb engage juridiquement la commune sur le zonage, les servitudes et l'état des équipements publics (eau, élec, assainissement) — indispensable avant tout achat !"
+
+[[questions]]
+id = "reg-q2"
+kind = "choice"
+image = "reglementation-terrain-plan.webp"
+prompt = "En France, hors secteur protégé, à partir de quelle surface de plancher le recours à un architecte est-il légalement obligatoire pour une maison neuve ?"
+options = [
+  "Dès 20 m²",
+  "Dès 50 m²",
+  "Dès que la surface de plancher dépasse 150 m²",
+  "Jamais si l'on construit soi-même (autoconstruction)"
+]
+correct_index = 2
+explanation = "Entre 5 et 20 m² : déclaration préalable (DP). Entre 20 et 150 m² : permis de construire (PC). Au-delà de 150 m² de surface de plancher : architecte inscrit à l'Ordre obligatoire, même en autoconstruction."
+
+[[questions]]
+id = "reg-q3"
+kind = "choice"
+prompt = "Quelle condition permet de vivre légalement toute l'année en yourte, roulotte ou tiny house démontable en zone agricole (A) ou naturelle (N) ?"
+options = [
+  "Aucune démarche n'est nécessaire si la construction est en bois",
+  "Il suffit d'enlever les roues et de couler une petite dalle en béton",
+  "Que le PLU comporte une pastille STECAL explicite autorisant les résidences démontables (avec DP ou permis d'aménager / PC selon surface et nombre)",
+  "Planter dix arbres fruitiers autour de la parcelle"
+]
+correct_index = 2
+explanation = "Hors pastille STECAL ou terrain autorisé (camping/PRL), la règle générale des 3 mois/an s'applique aux habitats mobiles et un logement permanent en zone A/N est refusé."
+
+[[questions]]
+id = "reg-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un fourgon utilitaire (carte grise CTTE) dans lequel on installe un lit fixe, un meuble cuisine permanent et un circuit gaz doit être homologué en VASP caravane via la DREAL."
+answer = true
+explanation = "Vrai ! Sans homologation VASP caravane, un véhicule aménagé de façon fixe risque le refus au contrôle technique et un défaut d'indemnisation de l'assurance en cas d'accident."
+
+[[questions]]
+id = "reg-q5"
+kind = "order"
+prompt = "Classez ces projets neufs (hors secteur protégé) du niveau d'autorisation le plus léger au plus exigeant :"
+steps = [
+  "Abri de jardin de 4 m² (h ≤ 12 m) : dispense d'autorisation (mais respect du PLU)",
+  "Atelier isolé de 18 m² : Déclaration préalable (DP)",
+  "Maison bioclimatique de 95 m² : Permis de construire (PC) + RE2020",
+  "Grande maison de 170 m² : Permis de construire (PC) + architecte obligatoire"
+]
+explanation = "Les paliers clés du Code de l'urbanisme en neuf hors secteur protégé sont 5 m², 20 m² et 150 m² de surface de plancher."

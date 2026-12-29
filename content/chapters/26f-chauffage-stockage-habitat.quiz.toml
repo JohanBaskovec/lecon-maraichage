@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 26.6 — Se chauffer, ventiler & stocker la nourriture"
+intro = "Cinq questions de synthèse sur la hiérarchie bioclimatique, les systèmes de chauffage, la VMC et les 4 zones du garde-manger."
+
+[[questions]]
+id = "chf-q1"
+kind = "choice"
+image = "chauffage-bioclimatique-cave.webp"
+prompt = "Pourquoi un panneau solaire thermique (eau chaude sanitaire) est-il 2,5 à 3,5× plus efficace qu'un panneau photovoltaïque pour chauffer de l'eau ?"
+options = [
+  "Parce qu'il convertit directement 50 à 70 % du rayonnement solaire en chaleur (contre ~20 % en électricité pour le photovoltaïque)",
+  "Parce qu'il fonctionne la nuit grâce à la lune",
+  "Parce qu'il ne nécessite aucun ballon de stockage",
+  "Parce qu'il produit simultanément de l'électricité 230 V"
+]
+correct_index = 0
+explanation = "Capter directement les infrarouges et le visible dans un fluide caloporteur évite la perte de conversion photovoltaïque : le solaire thermique couvre typiquement 60 à 75 % de l'eau chaude annuelle."
+
+[[questions]]
+id = "chf-q2"
+kind = "choice"
+image = "chauffage-bioclimatique-cave.webp"
+prompt = "Quel est le principal avantage physique d'un poêle de masse par rapport à un poêle à bois en fonte classique dans une maison bien isolée ?"
+options = [
+  "Il consomme du bois vert humide sans aucun encrassement",
+  "Une flambée vive et brève (85–92 % de rendement) charge 1 à 3 tonnes de maçonnerie qui rayonnent doucement pendant 12 à 24 h sans surchauffe",
+  "Il refroidit la maison en été en produisant du froid actif",
+  "Il se pose sans aucun conduit de cheminée ni détecteur CO"
+]
+correct_index = 1
+explanation = "La combustion propre à haute température suivie de l'accumulation thermique évite à la fois la surchauffe et la combustion « au ralenti » polluante génératrice de bistre."
+
+[[questions]]
+id = "chf-q3"
+kind = "choice"
+prompt = "Pourquoi un frigo-coffre (ou un congélateur coffre converti sur thermostat) consomme-t-il souvent 40 à 60 % d'électricité en moins qu'un réfrigérateur à porte verticale en site isolé ?"
+options = [
+  "Parce qu'il est rempli de gaz carbonique",
+  "Parce que l'air froid, plus dense que l'air chaud, reste piégé au fond du coffre à l'ouverture du couvercle supérieur",
+  "Parce qu'il n'a pas besoin de compresseur électrique",
+  "Parce qu'il tourne uniquement la nuit"
+]
+correct_index = 1
+explanation = "Dans un frigo vertical, tout l'air froid « tombe » par terre à chaque ouverture de porte. Un coffre (ou un frigo marin 12/24 V sur-isolé) préserve précieusement le froid stocké."
+
+[[questions]]
+id = "chf-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un caveau enterré à au moins 2 m de profondeur côté Nord maintient naturellement 10 à 12 °C stables toute l'année sans électricité, idéal pour les bocaux et racines (sans y mêler de pommes dont l'éthylène rend les carottes amères)."
+answer = true
+explanation = "Vrai ! L'inertie du sol amortit presque totalement les vagues de gel et de canicule dès ~2 m de profondeur, mais il faut toujours séparer fruits climactériques et racines."
+
+[[questions]]
+id = "chf-q5"
+kind = "order"
+prompt = "Replacez les 4 étapes de l'ordre bioclimatique (Négawatt) du plus prioritaire au dernier :"
+steps = [
+  "Isoler continuellement (toit, murs, sol) et traquer les fuites d'air",
+  "Capter le soleil bas d'hiver au Sud (avec pergola contre le soleil haut d'été)",
+  "Ventiler sainement (VMC hygro ou double flux récupérant 70–90 % de chaleur)",
+  "Dimensionner le chauffage d'appoint sur le seul besoin résiduel"
+]
+explanation = "On ne dimensionne jamais un système de chauffage avant d'avoir réduit les pertes et valorisé les apports solaires gratuits !"

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1220px; height: 690px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1220px; height: 690px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 50%; top: 44px; transform: translateX(-50%);
+  width: 1180px; height: 663px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1220px; height: 690px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1220" data-height="690">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1220 690" xmlns="http://www.w3.org/2000/svg">
+    <text x="610" y="42" text-anchor="middle" class="serif" font-size="26" font-weight="600" letter-spacing="0.7" fill="#2A2018">COUPE D'UNE TRANCHÉE DE VIABILISATION (VRD)</text>
+    <text x="610" y="66" text-anchor="middle" class="serif" font-style="italic" font-size="15" fill="#635344">Code couleur des gaines TPC, grillages avertisseurs, lit de sable et profondeurs hors gel</text>
+    <line x1="250" y1="79" x2="584" y2="79" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 594 79 Q 610 71 626 79 Q 610 87 594 79 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="610" cy="79" r="2.2" fill="#8C7A64"/>
+    <line x1="636" y1="79" x2="970" y2="79" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- Map base coords (x*0.878 + 20, y*0.877 + 44) -->
+    <!-- mesh y~330 -> 333, red (579,430)->(528,421), green (663,429)->(602,420), blue (621,520)->(565,500), brown (750,552)->(679,528) -->
+
+    <!-- Left labels with high-contrast cream cards -->
+    <g>
+      <rect x="64" y="308" width="302" height="52" rx="7" fill="rgba(250,247,240,0.94)" stroke="#B7A892" stroke-width="1.2"/>
+      <text x="352" y="330" text-anchor="end" class="serif" font-size="16" font-weight="700" fill="#2D241C">Grillage avertisseur</text>
+      <text x="352" y="350" text-anchor="end" class="sans" font-size="13.2" fill="#5A4B3C">20–30 cm au-dessus de chaque réseau</text>
+      <line x1="366" y1="334" x2="495" y2="334" stroke="#2D241C" stroke-width="1.6"/>
+      <circle cx="495" cy="334" r="3.8" fill="#2D241C"/>
+    </g>
+
+    <g>
+      <rect x="64" y="396" width="302" height="54" rx="7" fill="rgba(253,241,237,0.95)" stroke="#B34B36" stroke-width="1.3"/>
+      <text x="352" y="418" text-anchor="end" class="serif" font-size="16" font-weight="700" fill="#8C3B2B">Gaine ROUGE · Électricité</text>
+      <text x="352" y="438" text-anchor="end" class="sans" font-size="13.2" fill="#7F2A1B">Prof. ≥ 50 cm (85 cm sous voie carrossable)</text>
+      <line x1="366" y1="421" x2="528" y2="421" stroke="#A63F2B" stroke-width="1.8"/>
+      <circle cx="528" cy="421" r="4" fill="#A63F2B"/>
+    </g>
+
+    <g>
+      <rect x="64" y="482" width="302" height="54" rx="7" fill="rgba(237,243,250,0.95)" stroke="#366294" stroke-width="1.3"/>
+      <text x="352" y="504" text-anchor="end" class="serif" font-size="16" font-weight="700" fill="#2A466D">Gaine BLEUE · Eau potable</text>
+      <text x="352" y="524" text-anchor="end" class="sans" font-size="13.2" fill="#2A466D">Hors gel : 80 cm à 1,00 m (PEHD alimentaire)</text>
+      <line x1="366" y1="505" x2="565" y2="505" stroke="#366294" stroke-width="1.8"/>
+      <circle cx="565" cy="505" r="4" fill="#366294"/>
+    </g>
+
+    <!-- Right labels with high-contrast cream cards -->
+    <g>
+      <rect x="854" y="308" width="318" height="52" rx="7" fill="rgba(251,244,228,0.95)" stroke="#BC852E" stroke-width="1.3"/>
+      <text x="868" y="330" class="serif" font-size="16" font-weight="700" fill="#7A4F10">Lit de sable / gravillon fin</text>
+      <text x="868" y="350" class="sans" font-size="13.2" fill="#5C4422">10 cm dessous + 15–20 cm dessus (anti-cailloux)</text>
+      <line x1="854" y1="334" x2="725" y2="380" stroke="#B67A22" stroke-width="1.6"/>
+      <circle cx="725" cy="380" r="3.8" fill="#B67A22"/>
+    </g>
+
+    <g>
+      <rect x="854" y="396" width="318" height="54" rx="7" fill="rgba(238,244,236,0.95)" stroke="#4B7650" stroke-width="1.3"/>
+      <text x="868" y="418" class="serif" font-size="16" font-weight="700" fill="#26482B">Gaine VERTE · Télécom / Fibre</text>
+      <text x="868" y="438" class="sans" font-size="13.2" fill="#3B593F">Écart ≥ 20 cm des câbles électriques</text>
+      <line x1="854" y1="421" x2="602" y2="421" stroke="#3D6B44" stroke-width="1.8"/>
+      <circle cx="602" cy="421" r="4" fill="#3D6B44"/>
+    </g>
+
+    <g>
+      <rect x="854" y="503" width="318" height="54" rx="7" fill="rgba(247,242,235,0.95)" stroke="#6B4F3B" stroke-width="1.3"/>
+      <text x="868" y="525" class="serif" font-size="16" font-weight="700" fill="#5A4230">Tuyau MARRON · Eaux usées</text>
+      <text x="868" y="545" class="sans" font-size="13.2" fill="#5A4230">Pente 2 % · PVC CR8 · toujours sous l'eau potable</text>
+      <line x1="854" y1="528" x2="679" y2="528" stroke="#6B4F3B" stroke-width="1.8"/>
+      <circle cx="679" cy="528" r="4" fill="#6B4F3B"/>
+    </g>
+
+    <!-- Vertical depth bracket on right edge of trench -->
+    <g transform="translate(768, 205)">
+      <line x1="0" y1="0" x2="0" y2="369" stroke="#2D241C" stroke-width="1.8"/>
+      <line x1="-6" y1="0" x2="6" y2="0" stroke="#2D241C" stroke-width="1.8"/>
+      <line x1="-6" y1="369" x2="6" y2="369" stroke="#2D241C" stroke-width="1.8"/>
+      <rect x="8" y="-11" width="76" height="22" rx="4" fill="rgba(250,247,240,0.94)"/>
+      <text x="14" y="5" class="sans" font-size="12.5" font-weight="700" fill="#2D241C">0 cm (sol)</text>
+      <rect x="8" y="357" width="84" height="22" rx="4" fill="rgba(250,247,240,0.94)"/>
+      <text x="14" y="373" class="sans" font-size="12.5" font-weight="700" fill="#2D241C">~80–120 cm</text>
+    </g>
+
+    <!-- Note gaz yellow compact tag at bottom -->
+    <text x="610" y="655" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#5C4422">Mémo code couleur : <tspan fill="#8C3B2B">● Rouge = Élec</tspan>  ·  <tspan fill="#26482B">● Vert = Télécom</tspan>  ·  <tspan fill="#2A466D">● Bleu = Eau</tspan>  ·  <tspan fill="#9E7410">● Jaune = Gaz</tspan>  ·  <tspan fill="#5A4230">● Marron = Eaux usées</tspan></text>
+  </svg>
+</div>
+</body>
+</html>

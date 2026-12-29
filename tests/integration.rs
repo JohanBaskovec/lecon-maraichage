@@ -78,7 +78,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("application/ld+json"));
     assert!(html.contains("/manifest.webmanifest"));
     assert!(html.contains("Aller au contenu principal"));
-    assert!(html.contains("81 chapitres complets"));
+    assert!(html.contains("87 chapitres complets"));
     assert!(html.contains("<script type=\"importmap\">"));
     assert!(html.contains("href=\"/ce-mois\""));
     assert!(html.contains("href=\"/premiers-gestes\""));
@@ -737,6 +737,48 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
             "data-diagram-id=\"pyramide-autonomie-realiste\"",
             "autonomie-realiste-atelier-collectif.webp",
             "widget-bilan-autonomie.js",
+        ),
+        (
+            "types-habitats-du-nomade-a-la-maison",
+            "atelier-habitats-comparateur",
+            "data-diagram-id=\"habitat-spectre-thermique\"",
+            "habitat-spectre-nomade-maison.webp",
+            "widget-habitats-comparateur.js",
+        ),
+        (
+            "techniques-construction-et-materiaux",
+            "atelier-materiaux-isolation",
+            "data-diagram-id=\"paroi-isolation-dephasage\"",
+            "techniques-construction-chantier.webp",
+            "widget-materiaux-isolation.js",
+        ),
+        (
+            "reglementations-habitat-urbanisme",
+            "atelier-reglementation-habitat",
+            "data-diagram-id=\"reglementation-zones-habitat\"",
+            "reglementation-terrain-plan.webp",
+            "widget-reglementation-habitat.js",
+        ),
+        (
+            "se-raccorder-eau-electricite-assainissement",
+            "atelier-viabilisation-couts",
+            "data-diagram-id=\"viabilisation-tranchee-reseaux\"",
+            "viabilisation-reseaux-maison.webp",
+            "widget-viabilisation-couts.js",
+        ),
+        (
+            "produire-eau-electricite-autonomie",
+            "atelier-solaire-eau-maison",
+            "data-diagram-id=\"systeme-solaire-48v-maison\"",
+            "autonomie-solaire-eau-maison.webp",
+            "widget-solaire-eau-maison.js",
+        ),
+        (
+            "chauffage-ventilation-stockage-alimentaire",
+            "atelier-chauffage-stockage",
+            "data-diagram-id=\"maison-bioclimatique-stockage\"",
+            "chauffage-bioclimatique-cave.webp",
+            "widget-chauffage-stockage.js",
         ),
     ];
     for (slug, widget_id, diagram_attr, plate, script_name) in m22_25_chapters {
@@ -1681,9 +1723,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (675 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (699 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 675, "expected 675 botanical WebP plates");
+    assert_eq!(all_webps.len(), 699, "expected 699 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
@@ -2057,7 +2099,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille Jardin"));
     assert!(dash.contains("Atelier pratique"));
-    assert!(dash.contains("2 / 81"));
+    assert!(dash.contains("2 / 87"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("Mon Potager"));
     assert!(dash.contains("id=\"revision-bank\""));
@@ -2706,7 +2748,7 @@ async fn recovery_code_missions_and_challenge_flow() {
         .unwrap(),
     )
     .await;
-    assert!(dash_html.contains("1 / 81"));
+    assert!(dash_html.contains("1 / 87"));
     assert!(dash_html.contains("89 / 100"));
 }
 
@@ -2980,7 +3022,7 @@ async fn new_directory_pages_cycles_nav_and_companion_matrix() {
         .unwrap();
     assert_eq!(ateliers_res.status(), StatusCode::OK);
     let ateliers_html = body_text(ateliers_res).await;
-    assert!(ateliers_html.contains("Les 90 ateliers"));
+    assert!(ateliers_html.contains("Les 96 ateliers"));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-demarrage\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-autopsie-semis\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-plants-recolte\""));

@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 26.1 — Types d'habitats : de la tente à la maison bioclimatique"
+intro = "Cinq questions concrètes pour comparer résistance thermique R, inertie, condensation, charge utile et sécurité en petit habitat."
+
+[[questions]]
+id = "hab-q1"
+kind = "choice"
+image = "habitat-spectre-nomade-maison.webp"
+prompt = "Pourquoi une cabane en madriers massifs de 45 mm non isolés ne suffit-elle pas pour passer l'hiver sobrement ?"
+options = [
+  "Parce que le bois résineux a λ ≈ 0,13 W/(m·K), soit 3,5× moins isolant que la fibre de bois : 45 mm ne donnent que R ≈ 0,35 m²·K/W",
+  "Parce que le bois laisse passer les rayons UV directement à travers le mur",
+  "Parce que le bois massif absorbe définitivement toute la chaleur du poêle sans jamais la restituer",
+  "Parce que la loi interdit d'habiter un bâtiment en bois sans brique extérieure"
+]
+correct_index = 0
+explanation = "Le bois est un matériau structurel formidable mais un isolant moyen (λ ≈ 0,13 W/m·K) : R = 0,045 / 0,13 ≈ 0,35. Pour un vrai confort d'hiver, il faut 12 à 20 cm d'isolant dédié en murs et davantage en toiture."
+
+[[questions]]
+id = "hab-q2"
+kind = "choice"
+image = "habitat-spectre-nomade-maison.webp"
+prompt = "Quel piège matériel et légal majeur guette presque tous les constructeurs amateurs de tiny house routière ?"
+options = [
+  "La couleur de la toiture qui doit être obligatoirement rouge",
+  "Le dépassement du PTAC maximal de 3,5 tonnes (remorque incluse), rendant le tractage illégal sur route",
+  "L'interdiction d'installer des fenêtres double vitrage sur remorque",
+  "L'obligation d'y couler une dalle béton armé de 20 cm"
+]
+correct_index = 1
+explanation = "La remorque nue pèse déjà 550 à 700 kg. Avec une ossature bois, des menuiseries, une cuisine et un poêle, le seuil légal de 3,5 tonnes (permis BE) est vite franchi si chaque matériau n'est pas pesé."
+
+[[questions]]
+id = "hab-q3"
+kind = "choice"
+prompt = "Que se passe-t-il si l'on vit dans un fourgon aménagé isolé à moitié en laissant la tôle nue et en bouchant les aérations pour garder la chaleur ?"
+options = [
+  "L'air intérieur s'assèche automatiquement et protège la carrosserie",
+  "Les 5 à 10 L de vapeur d'eau produits chaque jour condensent sur les ponts thermiques froids (point de rosée), provoquant moisissures, rouille et risque mortel d'intoxication CO si un chauffage est allumé",
+  "La température reste stable à 19 °C toute la nuit grâce à l'inertie de la tôle",
+  "Aucun risque tant que le fourgon est garé en extérieur"
+]
+correct_index = 1
+explanation = "La tôle d'acier conduit massivement la chaleur et crée des points froids où l'humidité condense instantanément. Ventilation haute/basse permanente et détecteur CO sont vitaux dans tout petit habitat."
+
+[[questions]]
+id = "hab-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une tente, un van ou une roulotte légère possèdent une faible inertie thermique — ils chauffent donc très vite, mais refroidissent aussi très vite et surchauffent rapidement au soleil."
+answer = true
+explanation = "Vrai ! Contrairement à un mur lourd en pierre ou en terre crue, des parois légères stockent très peu de chaleur ou de fraîcheur."
+
+[[questions]]
+id = "hab-q5"
+kind = "order"
+prompt = "Classez ces quatre habitats du plus faible au plus élevé en résistance thermique typique (R des murs) :"
+steps = [
+  "Tente cloche en toile de coton (R ≈ 0,1 m²·K/W)",
+  "Camionnette / van aménagé isolé (R ≈ 1,0–1,8)",
+  "Tiny house en ossature bois isolée (R ≈ 3,0–4,5)",
+  "Maison bioclimatique / passive (R ≥ 5,0–8,0)"
+]
+explanation = "Plus l'habitat s'ancre durablement, plus il peut accueillir des épaisseurs d'isolant importantes et une vraie inertie thermique 4 saisons."

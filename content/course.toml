@@ -2300,3 +2300,166 @@ summary = "Lire les nuages et la pression barométrique, s'orienter au soleil et
       "Listez 2 équipements ou savoir-faire que vous choisissez volontairement de mutualiser autour de vous (autoclave, pressoir, broyeur, moulin, atelier bois/forge ou voisins jardiniers).",
     ]
 
+[[modules]]
+id = "habitat-autonome-construction-reseaux"
+number = 26
+title = "Habitat autonome, construction & réseaux (de la tente à la maison)"
+summary = "Comparer tous les habitats (tente, van, roulotte, tiny house, cabane, maison passive), maîtriser les techniques et matériaux de construction, la réglementation française, la viabilisation, l'autonomie eau/électricité, le chauffage et le stockage alimentaire."
+
+  [[modules.chapters]]
+  slug = "types-habitats-du-nomade-a-la-maison"
+  number = "26.1"
+  title = "Types d'habitats : de la tente et du van aménagé à la maison bioclimatique"
+  subtitle = "Résistance thermique R, inertie, condensation et point de rosée, comparatif complet tente / yourte / van VASP / caravane / roulotte / tiny house (< 3,5 t) / cabane bois / mobile home / maison passive et sécurité CO."
+  published = true
+  file = "chapters/26a-types-habitats-comparaison.md"
+  quiz = "chapters/26a-types-habitats-comparaison.quiz.toml"
+  cover_image = "habitat-spectre-nomade-maison.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-habitats-comparateur"
+    title = "Comparateur d'habitats : de la tente et du van à la maison bioclimatique"
+    script = "widget-habitats-comparateur.js"
+
+    [modules.chapters.mission]
+    title = "Évaluer la résistance thermique et la ventilation de votre habitat actuel ou visé"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Utilisez le comparateur du chapitre avec votre budget réel hors terrain et votre besoin hivernal 4 saisons.",
+      "Repérez les ponts thermiques ou zones froides (vitres, tôle, angle nord) où la condensation apparaît en premier l'hiver.",
+      "Si vous envisagez un habitat mobile ou léger, vérifiez la présence permanente d'aérations haute/basse et d'un détecteur CO certifié EN 50291-1/-2.",
+    ]
+
+  [[modules.chapters]]
+  slug = "techniques-construction-et-materiaux"
+  number = "26.2"
+  title = "Construire une maison : étapes de chantier, techniques, matériaux & isolation"
+  subtitle = "Étude de sol ELAN G1/G2, fondations hors gel et pieux vissés, parpaing/monomur/ossature bois-paille/terre crue/container, formules R = e/λ et U = 1/(R + Rsi + Rse), déphasage estival et règle perspirante 5:1."
+  published = true
+  file = "chapters/26b-techniques-construction-materiaux.md"
+  quiz = "chapters/26b-techniques-construction-materiaux.quiz.toml"
+  cover_image = "techniques-construction-chantier.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-materiaux-isolation"
+    title = "Calculateur de paroi : R, U, déphasage d'été & comparaison des matériaux"
+    script = "widget-materiaux-isolation.js"
+
+    [modules.chapters.mission]
+    title = "Auditer une paroi (mur ou plafond) et comparer deux isolants"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Identifiez la nature exacte d'un mur ou plafond chez vous (épaisseur, matériau porteur, présence d'isolant et revêtement extérieur).",
+      "Testez dans le calculateur la différence entre 20 cm de laine légère et 20 cm de fibre de bois dense (R et déphasage d'été).",
+      "Vérifiez qu'aucune couche étanche (ciment, plastique) ne bloque la vapeur d'eau côté froid sur un mur ancien en pierre ou en terre.",
+    ]
+
+  [[modules.chapters]]
+  slug = "reglementations-habitat-urbanisme"
+  number = "26.3"
+  title = "Réglementations en France : PLU, permis, habitats légers, van VASP & terrains"
+  subtitle = "Zonage PLU (U, AU, A, N) et CUb, seuils 5 / 20 / 150 m² (DP, PC, architecte, RE2020), loi ALUR et pastilles STECAL, règle des 3 mois, mobile home vs tiny house, CTTE vs VASP caravane, décennale, Consuel & SPANC."
+  published = true
+  file = "chapters/26c-reglementations-habitat.md"
+  quiz = "chapters/26c-reglementations-habitat.quiz.toml"
+  cover_image = "reglementation-terrain-plan.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-reglementation-habitat"
+    title = "Assistant réglementaire : zonage PLU, DP/PC, STECAL, VASP & conformités"
+    script = "widget-reglementation-habitat.js"
+
+    [modules.chapters.mission]
+    title = "Consulter le zonage PLU de votre parcelle sur le Géoportail de l'urbanisme"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Ouvrez le Géoportail de l'urbanisme (geoportail-urbanisme.gouv.fr) et relevez la zone exacte (U, AU, A ou N) de votre parcelle ou secteur visé.",
+      "Vérifiez l'existence éventuelle de servitudes (périmètre ABF < 500 m, risque inondation PPRI ou pastille STECAL).",
+      "Notez la règle d'or avant tout achat de terrain : toujours exiger un Certificat d'Urbanisme opérationnel (CUb) en condition suspensive.",
+    ]
+
+  [[modules.chapters]]
+  slug = "se-raccorder-eau-electricite-assainissement"
+  number = "26.4"
+  title = "Viabilisation & raccordement : eau, électricité, assainissement & coûts réels"
+  subtitle = "Tranchée VRD et codes couleur (rouge, vert, bleu, jaune, marron), profondeurs hors gel, Enedis / NF C 15-100 (terre ≤ 100 Ω, 30 mA) / Consuel, regard compteur eau et disconnexion, ANC/SPANC et budgets."
+  published = true
+  file = "chapters/26d-raccordement-eau-electricite.md"
+  quiz = "chapters/26d-raccordement-eau-electricite.quiz.toml"
+  cover_image = "viabilisation-reseaux-maison.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-viabilisation-couts"
+    title = "Estimateur de viabilisation : distances, tranchées, réseaux, ANC & coûts réels"
+    script = "widget-viabilisation-couts.js"
+
+    [modules.chapters.mission]
+    title = "Repérer vos coupures générales (eau, électricité) et tester vos différentiels 30 mA"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Localisez votre vanne d'arrêt générale d'eau potable et votre regard compteur (vérifiez sa protection antigel avant l'hiver).",
+      "Ouvrez votre tableau électrique et appuyez sur le bouton « T » (test) de chaque interrupteur différentiel 30 mA pour vérifier qu'il disjoncte franchement, puis réarmez-le.",
+      "Estimez la distance réelle entre la voirie et un projet de construction/extension pour chiffrer la viabilisation dans l'atelier.",
+    ]
+
+  [[modules.chapters]]
+  slug = "produire-eau-electricite-autonomie"
+  number = "26.5"
+  title = "Produire son eau et son électricité soi-même : solaire, micro-éolien, hydro & eau autonome"
+  subtitle = "Bilan Wh/j sans effet Joule sur batterie, tensions 12/24/48 V, chute hivernale (÷ 4–6 en déc.), inclinaison lat. +10–15°, LiFePO₄ (> 0 °C en charge), réalités du micro-éolien (P ∝ v³) et pico-hydro, citernes 10–20 m³ et UV-C."
+  published = true
+  file = "chapters/26e-produire-eau-electricite-autonomie.md"
+  quiz = "chapters/26e-produire-eau-electricite-autonomie.quiz.toml"
+  cover_image = "autonomie-solaire-eau-maison.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-solaire-eau-maison"
+    title = "Dimensionneur complet : solaire autonome (12/24/48 V), batteries & citerne d'eau de pluie"
+    script = "widget-solaire-eau-maison.js"
+
+    [modules.chapters.mission]
+    title = "Chiffrer votre consommation électrique réelle sur 24 h et votre potentiel pluie"
+    duration = "20 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Listez vos 5 appareils électriques essentiels (hors chauffage/eau chaude) et calculez leur consommation quotidienne E = P × h (en Wh/j).",
+      "Mesurez approximativement l'emprise au sol de votre toiture et entrez-la dans le dimensionneur avec la pluviométrie de votre région.",
+      "Comparez l'autonomie obtenue avec et sans toilettes sèches pour mesurer l'impact concret de la sobriété hydrique.",
+    ]
+
+  [[modules.chapters]]
+  slug = "chauffage-ventilation-stockage-alimentaire"
+  number = "26.6"
+  title = "Se chauffer, ventiler & stocker la nourriture dans un habitat autonome"
+  subtitle = "Ordre bioclimatique Négawatt, solaire d'hiver vs pergola d'été, VMC simple vs double flux (70–90 %), poêle à bois / poêle de masse / solaire thermique / PAC, 4 zones du garde-manger (caveau 10–12 °C, PEPS/FIFO) et sécurité CO."
+  published = true
+  file = "chapters/26f-chauffage-stockage-habitat.md"
+  quiz = "chapters/26f-chauffage-stockage-habitat.quiz.toml"
+  cover_image = "chauffage-bioclimatique-cave.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-chauffage-stockage"
+    title = "Atelier thermique & garde-manger : déperditions, bois/kWh, chauffage & réserves"
+    script = "widget-chauffage-stockage.js"
+
+    [modules.chapters.mission]
+    title = "Auditer vos 4 zones de stockage alimentaire et votre sécurité combustion"
+    duration = "20 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Relevez la température de votre coin le plus frais (cave, cellier, placard Nord) et séparez nettement les fruits émetteurs d'éthylène (pommes/poires) des légumes-racines.",
+      "Transvasez un paquet ouvert de farine, riz ou légumineuses dans un bocal verre hermétique daté (rotation PEPS/FIFO anti-mites et rongeurs).",
+      "Si vous utilisez un poêle, chaudière ou chauffage mobile, vérifiez la date de validité et les piles de votre détecteur CO et votre prochain ramonage.",
+    ]
+
+

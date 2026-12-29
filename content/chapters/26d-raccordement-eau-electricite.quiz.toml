@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 26.4 — Viabilisation, eau, électricité & assainissement"
+intro = "Cinq questions pratiques pour maîtriser codes couleur VRD, profondeur hors gel, NF C 15-100, Consuel et SPANC."
+
+[[questions]]
+id = "vrd-q1"
+kind = "choice"
+image = "viabilisation-reseaux-maison.webp"
+prompt = "Quel est le code couleur normalisé des gaines TPC et grillages avertisseurs enterrés dans une tranchée de viabilisation en France ?"
+options = [
+  "Bleu = électricité, Rouge = eau potable, Vert = gaz, Jaune = télécom",
+  "Rouge = électricité, Vert = télécom/fibre, Bleu = eau potable, Jaune = gaz, Marron = eaux usées",
+  "Vert = électricité, Jaune = eau potable, Bleu = eaux usées",
+  "Les couleurs sont libres tant qu'il y a du sable"
+]
+correct_index = 1
+explanation = "Le code couleur normalisé évite les accidents mortels lors de futurs terrassements : rouge (électricité), vert (télécom), bleu (eau potable), jaune (gaz) et marron (eaux usées)."
+
+[[questions]]
+id = "vrd-q2"
+kind = "choice"
+image = "viabilisation-reseaux-maison.webp"
+prompt = "Quelle attestation obligatoire Enedis exige-t-il avant de mettre sous tension une installation électrique neuve (y compris en autoconstruction) ?"
+options = [
+  "Le certificat Consuel attestant la conformité à la norme NF C 15-100",
+  "Une simple déclaration sur l'honneur du propriétaire",
+  "Le permis de conduire du maître d'œuvre",
+  "Le rapport du SPANC"
+]
+correct_index = 0
+explanation = "Sans visa Consuel (qui vérifie différentiels 30 mA, calibres des disjoncteurs, sections de câbles et prise de terre ≤ 100 Ω), le compteur ne sera pas ouvert."
+
+[[questions]]
+id = "vrd-q3"
+kind = "choice"
+prompt = "Si vous utilisez des toilettes sèches (TLB) dans une maison hors tout-à-l'égout, qu'en est-il des eaux grises (douche, lavabo, évier) ?"
+options = [
+  "On peut les rejeter directement dans un fossé ou le potager sans aucun dispositif",
+  "Elles doivent impérativement être traitées par une filière d'assainissement non collectif (ANC) agréée et validée par le SPANC",
+  "Les toilettes sèches dispensent de toute déclaration SPANC",
+  "Il suffit d'ajouter un filtre à charbon actif sous l'évier"
+]
+correct_index = 1
+explanation = "L'Arrêté du 7 septembre 2009 autorise les toilettes sèches, mais impose le traitement conforme des eaux ménagères (eaux grises) via une filière ANC validée par le SPANC."
+
+[[questions]]
+id = "vrd-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une canalisation d'eau potable enterrée doit toujours être posée hors gel (typiquement 80 cm à 1,00 m de profondeur) parce que l'eau qui gèle se dilate d'environ +9 % et fait éclater tuyaux et compteurs."
+answer = true
+explanation = "Vrai ! La dilatation de la glace (+9 %) détruit les raccords et les compteurs dès le premier hiver rigoureux si le tube n'est pas enterré hors gel dans un regard isolé."
+
+[[questions]]
+id = "vrd-q5"
+kind = "order"
+prompt = "Replacez ces 4 couches d'une tranchée d'électricité/eau dans l'ordre du FOND vers la SURFACE :"
+steps = [
+  "Lit de sable / gravillon fin (10 cm) au fond de la tranchée",
+  "Pose des gaines TPC / PEHD espacées (≥ 20 cm entre élec et télécom)",
+  "Enrobage de sable (15 cm au-dessus des gaines) sans cailloux coupants",
+  "Grillage avertisseur de couleur (20–30 cm au-dessus des réseaux) puis remblaiement"
+]
+explanation = "Le sable protège les gaines de l'écrasement par les pierres, et le grillage avertisseur prévient un futur pelleteur avant qu'il ne touche le câble ou la conduite !"

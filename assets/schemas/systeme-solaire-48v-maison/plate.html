@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1344px; height: 640px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1344px; height: 640px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 0; top: -115px; width: 1344px; height: 756px;
+  object-fit: cover; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 640px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1344" data-height="640">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 640" xmlns="http://www.w3.org/2000/svg">
+    <text x="672" y="42" text-anchor="middle" class="serif" font-size="27" font-weight="600" letter-spacing="0.8" fill="#2A2018">ARCHITECTURE SOLAIRE AUTONOME (12 V / 24 V / 48 V)</text>
+    <text x="672" y="66" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Chaîne photovoltaïque complète, protections fusibles DC obligatoires et mise à la terre</text>
+    <line x1="250" y1="80" x2="646" y2="80" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 80 Q 672 72 688 80 Q 672 88 656 80 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="80" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="80" x2="1094" y2="80" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- Icon x-centers: PV=181, DC=384, MPPT=521, Batt=693, Inv=896, AC=1079, Earth=1224 -->
+    <!-- Connection arrows -->
+    <g stroke="#A63F2B" stroke-width="3" stroke-linecap="round">
+      <line x1="298" y1="265" x2="334" y2="265"/>
+      <polygon points="334,265 324,259 324,271" fill="#A63F2B" stroke="none"/>
+      <line x1="438" y1="265" x2="470" y2="265"/>
+      <polygon points="470,265 460,259 460,271" fill="#A63F2B" stroke="none"/>
+      <line x1="574" y1="265" x2="612" y2="265"/>
+      <polygon points="612,265 602,259 602,271" fill="#A63F2B" stroke="none"/>
+      <line x1="774" y1="265" x2="808" y2="265"/>
+      <polygon points="808,265 798,259 798,271" fill="#A63F2B" stroke="none"/>
+    </g>
+    <!-- AC line -->
+    <g stroke="#2A466D" stroke-width="3" stroke-linecap="round">
+      <line x1="984" y1="265" x2="1018" y2="265"/>
+      <polygon points="1018,265 1008,259 1008,271" fill="#2A466D" stroke="none"/>
+    </g>
+    <!-- Earth line -->
+    <g stroke="#3D6B44" stroke-width="2.6" stroke-dasharray="6,4">
+      <line x1="1142" y1="265" x2="1192" y2="265"/>
+      <polygon points="1192,265 1182,259 1182,271" fill="#3D6B44" stroke="none"/>
+    </g>
+
+    <!-- Top DC / AC band labels -->
+    <rect x="80" y="112" width="730" height="26" rx="5" fill="#FDF1ED" stroke="#B34B36" stroke-width="1"/>
+    <text x="445" y="130" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#7F2A1B">COURANT CONTINU (DC) · Câbles forte section + fusibles à &lt; 15 cm du (+) batterie</text>
+    <rect x="826" y="112" width="445" height="26" rx="5" fill="#EDF3FA" stroke="#366294" stroke-width="1"/>
+    <text x="1048" y="130" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#2A466D">COURANT ALTERNATIF 230 V (AC) · 30 mA &amp; terre</text>
+
+    <!-- Labels below each icon -->
+    <text x="181" y="400" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Panneaux PV</text>
+    <text x="181" y="419" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Sud · inclinaison lat. +10–15°</text>
+    <text x="181" y="436" text-anchor="middle" class="sans" font-size="12" fill="#5A4B3C">48 V recommandé ≥ 3 kW</text>
+
+    <text x="384" y="400" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7F2A1B">2. Coffret DC</text>
+    <text x="384" y="419" text-anchor="middle" class="sans" font-size="12.5" fill="#7F2A1B">Sectionneur + parafoudre</text>
+
+    <text x="521" y="400" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">3. Régulateur</text>
+    <text x="521" y="419" text-anchor="middle" class="sans" font-size="12.5" fill="#2F5938">MPPT (+15 à 30 %)</text>
+
+    <text x="693" y="400" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">4. LiFePO₄ + BMS</text>
+    <text x="693" y="419" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">80 % DoD · 3 000+ cycles</text>
+    <text x="693" y="436" text-anchor="middle" class="sans" font-size="12" fill="#8C3B2B">Pas de charge &lt; 0 °C</text>
+
+    <text x="896" y="400" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">5. Convertisseur</text>
+    <text x="896" y="419" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Pur sinus 230 V</text>
+
+    <text x="1079" y="400" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2A466D">6. Tableau AC</text>
+    <text x="1079" y="419" text-anchor="middle" class="sans" font-size="12.5" fill="#2A466D">Différentiel 30 mA (N–PE)</text>
+    <text x="1079" y="436" text-anchor="middle" class="sans" font-size="12" fill="#5A4B3C">NF C 15-100</text>
+
+    <text x="1224" y="400" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#26482B">7. Terre</text>
+    <text x="1224" y="419" text-anchor="middle" class="sans" font-size="12.5" fill="#26482B">R ≤ 100 Ω</text>
+
+    <!-- Compact seasonal irradiance bar chart inset -->
+    <g transform="translate(240, 480)">
+      <text x="432" y="14" text-anchor="middle" class="sans" font-size="13" font-weight="700" letter-spacing="0.8" fill="#5A4B3C">LE PIÈGE DE L'HIVER EN FRANCE : PRODUCTION D'UN MÊME PANNEAU (kWh/kWc·jour)</text>
+      <g transform="translate(100, 32)">
+        <rect x="0" y="72" width="38" height="24" rx="2" fill="#5B7898"/><text x="19" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Jan</text>
+        <rect x="52" y="56" width="38" height="40" rx="2" fill="#5B7898"/><text x="71" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Fév</text>
+        <rect x="104" y="38" width="38" height="58" rx="2" fill="#7D9668"/><text x="123" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Mar</text>
+        <rect x="156" y="22" width="38" height="74" rx="2" fill="#BC852E"/><text x="175" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Avr</text>
+        <rect x="208" y="10" width="38" height="86" rx="2" fill="#BC852E"/><text x="227" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Mai</text>
+        <rect x="260" y="4" width="38" height="92" rx="2" fill="#C46A34"/><text x="279" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Juin</text>
+        <rect x="312" y="4" width="38" height="92" rx="2" fill="#C46A34"/><text x="331" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Juil</text>
+        <rect x="364" y="14" width="38" height="82" rx="2" fill="#BC852E"/><text x="383" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Août</text>
+        <rect x="416" y="28" width="38" height="68" rx="2" fill="#BC852E"/><text x="435" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Sept</text>
+        <rect x="468" y="50" width="38" height="46" rx="2" fill="#7D9668"/><text x="487" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Oct</text>
+        <rect x="520" y="68" width="38" height="28" rx="2" fill="#5B7898"/><text x="539" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Nov</text>
+        <rect x="572" y="76" width="38" height="20" rx="2" fill="#46607E"/><text x="591" y="112" text-anchor="middle" class="sans" font-size="11.5" fill="#5A4B3C">Déc</text>
+        <text x="625" y="88" class="sans" font-size="11.5" font-weight="700" fill="#46607E">÷ 4 à 6 !</text>
+        <text x="625" y="16" class="sans" font-size="11.5" font-weight="700" fill="#8C3B2B">~5 kWh</text>
+        <text x="625" y="70" class="sans" font-size="11.5" fill="#5A4B3C">~1 kWh</text>
+      </g>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

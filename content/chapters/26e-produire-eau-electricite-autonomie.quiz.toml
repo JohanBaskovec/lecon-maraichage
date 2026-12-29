@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 26.5 — Produire son eau et son électricité soi-même"
+intro = "Cinq questions de physique énergétique et hydrique pour éviter le surcoût et les pannes hivernales hors-réseau."
+
+[[questions]]
+id = "aut-hab-q1"
+kind = "choice"
+image = "autonomie-solaire-eau-maison.webp"
+prompt = "Pourquoi passe-t-on généralement d'un système 12 V à un système 24 V ou 48 V dès que l'on alimente une maison autonome (puissance ≥ 2–3 kW) ?"
+options = [
+  "Parce que les panneaux solaires ne fonctionnent pas en 12 V",
+  "Parce que P = U × I : à puissance égale, quadrupler la tension (12 V → 48 V) divise l'intensité par 4 et les pertes Joule par 16, réduisant fortement les sections de câbles",
+  "Parce que le courant 48 V ne présente aucun danger de court-circuit",
+  "Parce que les batteries LiFePO₄ n'existent qu'en 48 V"
+]
+correct_index = 1
+explanation = "3 000 W en 12 V imposent 250 A (câbles énormes et coûteux !), contre seulement 62,5 A en 48 V. Les fusibles DC restent bien sûr indispensables dans tous les cas."
+
+[[questions]]
+id = "aut-hab-q2"
+kind = "choice"
+image = "autonomie-solaire-eau-maison.webp"
+prompt = "En France métropolitaine, quel est le facteur approximatif de baisse de production quotidienne d'un même panneau solaire entre juillet et décembre ?"
+options = [
+  "Environ −15 % seulement",
+  "Production divisée par 4 à 6 en décembre",
+  "La production est identique toute l'année",
+  "La production double en hiver car les panneaux sont plus froids"
+]
+correct_index = 1
+explanation = "Même si le froid améliore légèrement le rendement instantané, la très faible durée du jour et la hauteur basse du soleil divisent la production journalière par 4 à 6 en décembre !"
+
+[[questions]]
+id = "aut-hab-q3"
+kind = "choice"
+prompt = "Parmi ces propositions concernant l'autonomie énergétique, laquelle reste souvent décevante près des maisons ou des arbres, et pourquoi ?"
+options = [
+  "La pico-hydroélectricité, car l'eau coule moins la nuit",
+  "Le micro-éolien (< 12 m), car P ∝ v³ : les turbulences divisent la vitesse du vent par 2 et donc la puissance récupérée par 8",
+  "La récupération d'eau de pluie, car les toitures en tuiles arrêtent la pluie",
+  "Le régulateur MPPT, car il perd 50 % de la tension"
+]
+correct_index = 1
+explanation = "La puissance éolienne varie avec le cube de la vitesse du vent (v³) : en zone abritée ou sur pignon de toit, un petit mât produit une fraction minuscule de sa puissance nominale."
+
+[[questions]]
+id = "aut-hab-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une maison de 80 m² au sol située dans une région recevant 750 mm de pluie par an peut théoriquement récupérer environ 51 000 litres (51 m³) d'eau de pluie par an (coefficient 0,85)."
+answer = true
+explanation = "Vrai ! 80 m² × 750 mm × 0,85 = 51 000 L/an — de quoi couvrir l'essentiel des besoins d'un couple sobre équipé de toilettes sèches, avec une citerne tampon enterrée de 10 à 20 m³."
+
+[[questions]]
+id = "aut-hab-q5"
+kind = "order"
+prompt = "Replacez ces 4 maillons d'une chaîne solaire autonome dans le bon ordre (du soleil jusqu'au tableau maison) :"
+steps = [
+  "Panneaux photovoltaïques orientés Sud (inclinaison lat. +10–15° en site isolé)",
+  "Coffret de protection DC (sectionneur + parafoudre) puis régulateur MPPT",
+  "Parc de batteries LiFePO₄ (+ BMS et fusible principal < 15 cm du positif)",
+  "Convertisseur pur sinus 230 V puis tableau AC (30 mA + terre ≤ 100 Ω)"
+]
+explanation = "Chaque maillon protège et adapte l'énergie entre le courant continu des panneaux/batteries et le réseau alternatif 230 V sécurisé de la maison."

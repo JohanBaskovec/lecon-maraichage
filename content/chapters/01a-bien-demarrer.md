@@ -1,6 +1,6 @@
 Vous avez envie de faire pousser vos premiers légumes sains, mais vous ne savez pas par quel bout attraper le sujet — ni même si « c'est la bonne saison » pour commencer ? Bonne nouvelle : **ce manuel a été pensé pour partir de zéro**, sans motoculteur, sans produits chimiques de synthèse, et sans avoir besoin d'un diplôme d'agronomie.
 
-Avant de plonger dès le chapitre suivant dans les secrets scientifiques du sol vivant, prenons dix minutes pour poser votre **boussole** : quelle est notre approche, que faire **dès cette semaine** selon le mois où vous ouvrez ce cours, combien de temps y consacrer réellement sans vous décourager, et comment naviguer sereinement dans les 25 modules.
+Avant de plonger dès le chapitre suivant dans les secrets scientifiques du sol vivant, prenons dix minutes pour poser votre **boussole** : quelle est notre approche, que faire **dès cette semaine** selon le mois où vous ouvrez ce cours, combien de temps y consacrer réellement sans vous décourager, et comment naviguer sereinement dans les 26 modules.
 
 {{figure:bien-demarrer-potager.webp|Planche 1 — L'esprit du maraîchage bio manuel sur sol vivant : quelques planches permanentes paillées et jamais piétinées, un composteur à mi-ombre, un récupérateur d'eau proche, un simple carnet d'observations et le plaisir de récolter dès la première saison.|Illustration aquarelle d'un premier potager bio manuel composé de trois planches paillées, un composteur en bois, un tonneau d'eau de pluie, un panier de radis et carottes et un carnet d'observation}}
 
@@ -217,12 +217,12 @@ Quelques repères très concrets qui rassurent dès le premier jour :
 
 ## Comment utiliser ce cours sans jamais vous sentir noyé ?
 
-Avec **25 modules** couvrant tout le chemin du premier carré de radis jusqu'à la micro-ferme bio-intensive, aux animaux au jardin et aux savoir-faire d'autonomie, ce cours est conçu comme une **encyclopédie progressive** — vous n'avez surtout pas besoin de tout lire avant de semer votre première graine !
+Avec **26 modules** couvrant tout le chemin du premier carré de radis jusqu'à la micro-ferme bio-intensive, aux animaux au jardin, aux savoir-faire d'autonomie et à l'habitat autonome, ce cours est conçu comme une **encyclopédie progressive** — vous n'avez surtout pas besoin de tout lire avant de semer votre première graine !
 
 - **Cycle 1 (Modules 1 à 8) — Les fondamentaux** : c'est votre **tronc commun indispensable** pour réussir une première saison complète dans l'ordre exact du terrain (sol vivant & chimie, biologie, observation, 6 outils, planches & compost, familles/rotations/plan, semis, plants/bulbes et 1ʳᵉˢ récoltes, paillage, santé et calendrier). Lisez-le dans l'ordre, tranquillement.
 - **Cycle 2 (Modules 9 à 11) — Vers l'autonomie & l'esprit critique** : à explorer dès que vos premières planches tournent (petits fruits vivaces, mottes pressées, mythes vs science, variétés, aléas météo, eau de pluie, lactofermentation et chronique d'une 1ʳᵉ saison réelle — y compris notre **check-list 48 h avant de partir 10 à 15 jours en vacances** au [Ch. 11.1](/cours/chronique-premiere-saison) !).
 - **Cycle 3 (Modules 12 à 21) — Maîtrise technique, micro-ferme & animaux** : piochez-y à la carte selon votre projet (balcon au [Ch. 14.3](/cours/potager-bacs-balcon-terrasse), serre froide au [Ch. 14.2](/cours/conduite-serre-froide), engrais verts au [Ch. 12.1](/cours/engrais-verts-couverts-vegetaux), greffage, économie de micro-ferme, basse-cour ou apiculture).
-- **Cycle 4 (Modules 22 à 25) — Savoir-faire paysans, autonomie & low-tech** : eau potable, cuisine & conservation sans électricité, cueillette sauvage sécurisée, vannerie, outils maison, terre crue, météo de terrain et autonomie réaliste — à explorer librement par curiosité ou par projet.
+- **Cycle 4 (Modules 22 à 26) — Savoir-faire paysans, autonomie, habitat & low-tech** : eau potable, cuisine & conservation sans électricité, cueillette sauvage sécurisée, vannerie, outils maison, terre crue, météo de terrain, autonomie réaliste et habitat autonome (de la tente et du van à la maison bioclimatique) — à explorer librement par curiosité ou par projet.
 
 :::terrain Parcours express (45 min) : vous voulez semer dès ce week-end ?
 Si nous sommes déjà en **mars–juillet** et que vous avez envie de mettre les mains dans la terre **avant** de lire les 12 premiers chapitres dans l'ordre :
