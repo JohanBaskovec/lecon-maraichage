@@ -175,7 +175,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur ruminants • Chapitre 21.3</p>
+          <p class="lab-kicker">Simulateur ruminants • Chapitre 25.3</p>
           <h3>Simulateur ruminants : lait, laine &amp; autonomie en herbe (UGB)</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

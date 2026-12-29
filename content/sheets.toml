@@ -23,7 +23,7 @@ tip = "Coupez les haricots, pois et fèves au ras du sol en fin de culture en la
 number = 2
 id = "fiche-2"
 title = "Repères de semis : profondeur, température et levée"
-search_summary = "Profondeur de semis, température du sol, durée de levée et espacement final des 48 cultures"
+search_summary = "Profondeur de semis, température du sol, durée de levée et espacement final des 60 cultures"
 kind = "crops_table"
 tip_label = "Règle universelle"
 tip = "Semez à 2–3× l'épaisseur de la graine, plombez légèrement (ou voile de compost tamisé en sol argileux battant), et gardez humide sans noyer jusqu'à la levée."
@@ -193,3 +193,235 @@ rows = [
 ]
 tip_label = "Sécurité alimentaire absolue"
 tip = "La toxine botulique peut être inodore et insipide : ne stérilisez jamais de légumes peu acides (pH > 4,6) au simple bain-marie à 100 °C ni en simple Cocotte-Minute, et jetez tout bocal au couvercle bombé ou vide rompu sans jamais goûter."
+
+# 10 nouvelles fiches mémo imprimables A4 (#13 à #22) ajoutées à /fiches
+
+[[sheets]]
+number = 13
+id = "fiche-13"
+title = "Arboriculture fruitière : porte-greffes, taille pépins vs noyaux, greffes & verger bio"
+search_summary = "Porte-greffe M9 MM106 franc cognassier GF677, pralinage, taille pépins trigemme, taille noyaux été gommose, greffe fente couronne écusson, cloque tavelure carpocapse moniliose"
+kind = "table"
+columns = ["Domaine du verger", "Repère chiffré / Botanique exact", "Geste clé de réussite en bio"]
+rows = [
+  ["Porte-greffes & vigueur", "Pommier : M9 (2–3 m, tuteur fixe) · MM106 (4–5 m) · Franc (8 m) · Poirier : Cognassier (sol frais non calcaire) vs Franc/Pyrodwarf (calcaire)", "Adaptez le porte-greffe à votre sol (calcaire actif, profondeur) et à votre place : ne plantez pas un franc à 2 m d'une clôture !"],
+  ["Pollinisation & froid", "Majorité pommiers/poiriers/cerisiers auto-stériles ; variétés triploïdes ('Boskoop', 'Jonagold') = pollen stérile (prévoir 2 pollinisateurs)", "Associer 2 à 3 variétés de floraison synchrone dans un rayon de 30–50 m ; respecter les heures de froid hivernales (0–7 °C)."],
+  ["Plantation racines nues", "Novembre → mars hors gel · Pralinage (1/3 terre argileuse + 1/3 bouse/compost + 1/3 eau) · Point de greffe 5–10 cm HORS SOL", "Habiller les pointes de racines abîmées, tuteurer au vent dominant, cuvette d'arrosage 20 L + épais paillis BRF/feuilles (hors tronc)."],
+  ["Taille pépins vs noyaux", "Pépins (pommier/poirier) : taille d'hiver douce hors gel (déc.–mars), préserver dards/lambourdes/bourses · Noyaux : taille en VERT (été sec, fin récolte)", "Ne taillez JAMAIS un cerisier, abricotier ou pêcher en hiver humide (risque de gommose et chancre bactérien) ; éclaircir les fruits en juin (1 fruit/bouquet)."],
+  ["Greffage ligneux (calendrier)", "Greffe en fente / anglaise : mars–avril (greffons prélevés en janvier, gardés au frais) · Couronne : avril–mai (en sève) · Écusson à œil dormant : août", "Aligner parfaitement les cambiums (fine couche verte sous l'écorce), ligaturer serré et protéger la plaie au mastic ou cire d'abeille."],
+  ["Prophylaxie maladies", "Cloque pêcher (avant débourrement) · Tavelure (broyer feuilles mortes à l'automne = −80 % spores) · Moniliose (retirer 100 % des momies)", "La prophylaxie hivernale (momies, feuilles mortes, aération de la couronne) évite 80 % des traitements ; privilégier variétés résistantes."],
+  ["Régulation ravageurs", "Carpocapse : bandes carton ondulé juin→oct. + ramassage fruits véreux · Puceron lanigère : perce-oreilles + savon noir · Suzukii : filet 0,8 mm", "Nourrir et héberger mésanges, chauves-souris et perce-oreilles ; récolter les petits fruits tous les 1–2 jours sans en laisser mûrir au sol."],
+]
+tip_label = "Règle absolue du point de greffe"
+tip = "À la plantation d'un arbre fruitier, le bourrelet de greffe doit toujours rester 5 à 10 cm au-dessus du niveau fini du sol (et dégagé du paillis) : s'il touche la terre, la variété s'affranchit par ses propres racines et perd tous les bénéfices du porte-greffe !"
+
+[[sheets]]
+number = 14
+id = "fiche-14"
+title = "Autonomie calorique : rendements kcal/m², céréales, secs, bruches & oléagineux"
+search_summary = "Autonomie calorique kcal/m2 pomme de terre courge patate douce, blé épeautre sarrasin battage vannage, haricot lentille pois chiche bruche congélation, tournesol cameline noix huile"
+kind = "table"
+columns = ["Culture vivrière", "Rendement réaliste & densité énergétique", "Conservation & point critique de terrain"]
+rows = [
+  ["Bilan calorique (1 adulte)", "2 000–2 500 kcal/j = ~800 000 kcal/an · Légumes verts seuls ≈ 150–300 kcal/m² (insuffisant pour tenir l'hiver)", "Couvrir 50–80 % des calories d'un adulte exige 500 à 1 200 m² bien conduits dédiés aux féculents, secs, céréales et oléagineux."],
+  ["Champions tubercules & courges", "Pomme de terre : 2–4 kg/m² (~1 500–3 000 kcal/m²) · Patate douce : 2–3 kg/m² · Courges de garde : 2–5 kg/m²", "Les tubercules et courges offrent le meilleur ratio calories/m²/heure de travail manuel au jardin familial."],
+  ["Céréales (blé, épeautre, seigle)", "0,25–0,45 kg grain/m² (~900–1 500 kcal/m²) · Semis oct.–nov. · Récolte juillet à 14 % humidité", "Grain nu (blé tendre, seigle) facile à moudre vs grain vêtu (épeautre, petit épeautre) nécessitant un décorticage ; stockage < 13 % HR."],
+  ["Sarrasin (pseudo-céréale)", "0,15–0,25 kg/m² en 90–100 j (semis mai–juin après gelées) · Zéro engrais azoté !", "Étouffe les adventices, nourrit les abeilles et pousse en sol pauvre acide ; faucher quand 75 % des grains sont bruns."],
+  ["Légumineuses sèches", "Haricot grain / fève / pois cassé : 0,15–0,30 kg/m² (~500–1 000 kcal/m²) · Lentille / pois chiche : 0,10–0,18 kg/m²", "Apport vital en protéines (20–25 %) et fixation d'azote N₂ ; associer lentille + 10 % avoine/cameline contre la verse."],
+  ["Protection anti-bruches & charançons", "Séchage strict (< 12–13 % humidité) + congélation préventive 48–72 h à −18 °C en bocal fermé", "Laisser impérativement revenir le bocal fermé à température ambiante 24 h avant ouverture pour éviter toute condensation !"],
+  ["Oléagineux & presse maison", "Tournesol oléique : ~30–38 % huile · Cameline : ~25–30 % (oméga-3) · Noix / noisettes : ~50–60 % huile (zéro travail du sol !)", "Les arbres à fruits secs (noyer, noisetier, châtaignier) produisent lipides et glucides pérennes sans semis annuel ; valoriser les tourteaux (poules/cuisine)."],
+]
+tip_label = "Ordre réaliste vers l'autonomie vivrière"
+tip = "Commencez par les plus rentables en calories par heure : (1) pommes de terre, courges de garde et haricots secs, (2) arbres fruitiers et noyers/noisetiers, puis seulement si vous disposez de surface (≥ 500 m²) et d'outils (faux, van, moulin) les céréales et oléagineux."
+
+[[sheets]]
+number = 15
+id = "fiche-15"
+title = "Foncier rural, statuts MSA, certification Bio & étiquetage vente directe / HACCP"
+search_summary = "SAFER bail rural fermage commodat CUb, MSA cotisant solidaire SMA micro-BA, label AB conversion 2 ans, prix vente directe étiquetage allergènes HACCP"
+kind = "table"
+columns = ["Cadre juridique / fiscal", "Seuil ou règle officielle (France)", "Point de vigilance avant signature / vente"]
+rows = [
+  ["Accès au foncier & SAFER", "Droit de préemption SAFER sur terres agricoles · Vérifier zonage PLU (A/N), eau, accès, servitudes et pollution sols", "Réaliser diagnostic sol/eau et vérifier un éventuel permis/bâtiment agricole (CUb) AVANT tout compromis d'achat."],
+  ["Bail rural vs Commodat", "Bail rural (statut du fermage) : durée 9 ans renouvelable, loyer encadré par arrêté préfectoral · Commodat : prêt gratuit précaire", "Ne plantez jamais de verger ou de serres fixes sur un simple prêt verbal ; privilégiez un bail rural écrit (ou bail environnemental)."],
+  ["Statut MSA & SMA", "Chef d'exploitation : ≥ 1 SMA (Surface Minimale d'Assujettissement, ex. 0,5–2 ha en maraîchage selon département) ou ≥ 1 200 h/an · Cotisant solidaire : 1/4 à < 1 SMA (ou 150–1 199 h)", "Le cotisant solidaire paie une cotisation de solidarité sans ouvrir de droits maladie/retraite agricole ; statut incompatible avec micro-entreprise pour une activité agricole pure."],
+  ["Fiscalité agricole (Micro-BA)", "Micro-BA : recettes moyennes triennales ≤ 120 000 € HT (abattement forfaitaire 87 %) · Au-delà ou sur option : Bénéfice Réel", "En micro-ferme qui investit (serre, chambre froide), le régime Réel permet souvent de récupérer la TVA et d'amortir le matériel."],
+  ["Certification Agriculture Biologique (AB)", "Conversion obligatoire : 2 ans pour cultures annuelles (1ʳᵉ année = conventionnel, 2ᵉ année = « en conversion »), 3 ans pour pérennes/vergers", "Déclaration Agence Bio + contrat organisme certificateur agréé (Ecocert, Certipaq…) + cahier de culture/intrants tenu à jour."],
+  ["Vente directe & prix (DGCCRF)", "Affichage obligatoire en € TTC / kg (ou pièce), origine (France), variété et catégorie · Balance homologuée vignette verte vérifiée tous les 2 ans", "Calculer le prix depuis le coût de revient + temps réel de travail (ne jamais brader sous le prix marché au risque de s'épuiser)."],
+  ["Transformation & HACCP", "Marche en avant (propre ≠ sale), matériaux lavables, eau potable, traçabilité lots, étiquetage (ingrédients, allergènes en gras, DLC/DDM, lot, poids net, adresse)", "Vente de produits animaux (œufs, fromages, viande) ou conserves : déclaration DDPP, maîtrise pH/barèmes et autocontrôles documentés."],
+]
+tip_label = "Ne jamais investir sans sécurité foncière"
+tip = "Avant de monter un tunnel, creuser un forage ou planter un verger, sécurisez l'usage du terrain par acte notarié ou bail rural écrit, et testez votre modèle économique 1 à 2 saisons via un espace-test agricole (réseau RENETA) si possible."
+
+[[sheets]]
+number = 16
+id = "fiche-16"
+title = "Forêt paysanne, trognes, bûcheronnage sûr, faux, foin & mares naturelles"
+search_summary = "Trogne têtard taillis BRF, stère m3 séchage bois < 20 %, tronçonneuse EPI charnière abattage, faux battage enclumette foin, plessage haie, keyline baissière mare EPDM argile"
+kind = "table"
+columns = ["Pratique forêt & eau", "Repère chiffré & technique exact", "Sécurité & règle écologique"]
+rows = [
+  ["Trognes (arbres têtards) & taillis", "Cycle d'étêtage : 5–9 ans (saule, frêne, charme, châtaignier, chêne) hors sève (nov.–févr.) · Maintenir le bourrelet de coupe", "Fournit bois de feu, BRF, fourrage d'été et gîtes à chauves-souris/chouettes sur des siècles sans jamais dessoucher."],
+  ["Bois de chauffage & stère", "1 stère = 1 m³ apparent en bûches de 1 m (= 0,8 m³ en 50 cm ; = 0,7 m³ en 33 cm) · Séchage fendu : 18–24 mois sous abri ventilé (< 20 % humidité)", "Brûler du bois humide (> 25 %) divise par 2 le rendement thermique, encrasse le conduit (bistre/feu de cheminée) et multiplie les particules fines."],
+  ["Bûcheronnage sûr (tronçonneuse)", "EPI intégraux obligatoires (pantalon anti-coupure, casque visière/antibruit, chaussures S3, gants) · Entaille directionnelle 1/4 à 1/3 du Ø + charnière intacte de ~1/10 Ø", "Dégager 2 voies de repli à 45° vers l'arrière, ne jamais couper seul en forêt, jamais à hauteur d'épaules et jamais la charnière !"],
+  ["Fauchage à la faux & fenaison", "Faux réglée à sa taille · Battage fin du tranchant à froid (enclumette) + pierre à aiguiser mouillée toutes les 5–10 min · Foin rentré à < 15 % humidité", "Faucher à la rosée du matin par arc fluide sans forcer sur le dos ; un foin stocké encore humide (> 20 %) fermente et peut s'auto-enflammer !"],
+  ["Plessage de haie vive", "Hiver hors gel sur jeunes brins (noisetier, aubépine, charme, saule) : entaille oblique sur 2/3–3/4 de l'épaisseur en gardant l'écorce/aubier continu, couché à 30–45°", "Crée une clôture vivante impénétrable, coupe-vent et corridor écologique ; toujours coucher les brins vers le haut de la pente ou le sens du vent."],
+  ["Hydrologie Keyline & baissières", "Baissières (noues) en très légère pente (0,3–0,5 %) des vallons vers les crêtes pour redistribuer et infiltrer l'eau sans raviner", "Toujours prévoir un trop-plein large et végétalisé sur sol non remanié ; ne jamais creuser de noue sur pente argileuse instable (> 15 % : risque glissement)."],
+  ["Mare naturelle (biodiversité)", "Surface ≥ 15–30 m² · Paliers doux (20 / 50 / 100 cm mini hors gel) · Étanchéité argile compactée ou bâche EPDM sur géotextile + sable", "Exposition mi-soleil (4–6 h), zéro poisson rouge ni carpe (qui dévorent tritons et têtards !) et zéro eau chlorée ou ruissellement de fumier."],
+]
+tip_label = "Sécurité absolue en forêt"
+tip = "La majorité des accidents graves de bûcheronnage surviennent par rebond du nez de guide, chute de branche morte (« faiseuse de veuves ») ou arbre encroué : si un arbre reste coincé, ne coupez jamais le tronc debout à la tronçonneuse — utilisez un tire-fort à distance."
+
+[[sheets]]
+number = 17
+id = "fiche-17"
+title = "Animaux & élevage : fumiers, UGB, soins courants, Varroa, salaison Aw & déclarations"
+search_summary = "Fumiers C/N UGB, pâturage tournant strongles FAMACHA coproscopie parage onglons, varroa acide oxalique thymol, abattage EANA salaison Aw trichine PPA, EDE SIRE NAPI DDPP"
+kind = "table"
+columns = ["Domaine élevage", "Repère chiffré / Protocole sanitaire", "Obligation légale ou règle vitale"]
+rows = [
+  ["Charge UGB & fumiers", "1 vache = 1 UGB (1–1,5 ha) · 1 brebis/chèvre = 0,15 UGB · 1 cheval = 0,8–1 UGB · Fumiers compostés 4–9 mois avant potager (C/N 15–22)", "Ne jamais épandre de fumier frais ou fientes sur légumes-racines ou salades ; stocker à > 35 m des cours d'eau (RSD)."],
+  ["Pâturage tournant & parasites", "Séjour bref 3–5 j par parc (herbe coupée ≥ 6–8 cm = −80 % larves L3) + repos ≥ 60–90 j ou alternance équidés/ruminants", "Contrôler par score FAMACHA (muqueuse oculaire) et coproscopie avant tout vermifuge ; ne jamais utiliser de fumier fraîchement traité à l'ivermectine."],
+  ["Soins courants & toxicités", "Parage onglons ovins/caprins 2–3×/an · Sabots équidés toutes les 6–8 sem. · Pierre à sel SANS cuivre pour moutons !", "Plantes foudroyantes à éradiquer autour des parcs : if, laurier-rose, laurier-cerise, thuya, colchique, séneçon de Jacob, datura."],
+  ["Santé des abeilles (Varroa)", "Suivi chute naturelle sur lange graissé (> 1–2 varroas/j en été = alerte) · Traitement AMM post-miellée (thymol/amitraz/bandes) + acide oxalique hors couvain en hiver", "Déclaration annuelle NAPI obligatoire dès la 1ʳᵉ ruche (1ᵉʳ sept.–31 déc.) ; piégeage ciblé frelon asiatique uniquement par piège sélectif."],
+  ["Porc plein air & biosécurité", "Double clôture anti-sangliers obligatoire (arrêté PPA) · Interdiction absolue des restes de cuisine carnés (« eaux grasses »)", "Analyse Trichinella obligatoire sur 100 % des porcs plein air (même pour consommation familiale !) avant toute charcuterie crue/séchée."],
+  ["Salaison, séchage & Aw", "Sel sec : 25–35 g/kg de viande · Séchage 12–15 °C, 70–80 % HR jusqu'à perte de poids 30–40 % (Aw < 0,90–0,91)", "Maîtriser chaîne du froid (0–4 °C à la découpe), propreté stricte et séchage progressif pour éviter le croûtage et le risque botulique."],
+  ["Déclarations & abattage (France)", "EDE dès le 1ᵉʳ ruminant ou porc · SIRE dès le 1ᵉʳ équidé · Cerfa 15472 volailles plein air · Vétérinaire sanitaire obligatoire", "Vente de viande bouchère : abattoir agréé obligatoire ; volailles/lapins fermiers : EANA déclaré possible (< 25 000 équiv.-poulets/an)."],
+]
+tip_label = "Bien-être & réalisme d'astreinte"
+tip = "Un élevage laitier ou porcin impose une présence quotidienne 365 j/an sans vacances improvisées : commencez toujours par les auxiliaires sauvages et 3 poules ou un partenariat de fumier avec un éleveur voisin avant d'engager de gros animaux."
+
+[[sheets]]
+number = 18
+id = "fiche-18"
+title = "Feu, cuisson sobre, solaire thermique, poêle de masse, potabilisation de l'eau & puits"
+search_summary = "Triangle du feu allumage inversé top-down, rocket stove marmite norvégienne, solaire thermique thermosiphon, poêle de masse, biogaz, eau potable ébullition filtre céramique bio-sable SODIS chlore puits"
+kind = "table"
+columns = ["Énergie / Eau domestique", "Paramètre physique exact", "Règle absolue de sécurité"]
+rows = [
+  ["Allumage inversé (top-down)", "Grosses bûches sèches (< 20 % HR) dessous → petit bois dessus → allume-feu au sommet · Air primaire ouvert au démarrage", "Divise par 3 à 5 les fumées et particules fines ; les gaz de pyrolyse traversent la flamme haute et brûlent proprement."],
+  ["Cuisson sobre & marmite norvégienne", "Rocket stove (chambre isolée + cheminée interne) : −60 % de bois · Marmite norvégienne : porter 5–10 min à ébullition puis finir 1–3 h sans feu", "Consommer les plats mijotés dans la journée ou refroidir vite (< 2 h) pour ne pas laisser l'aliment stagner dans la zone bactérienne 10–60 °C."],
+  ["Poêle de masse (PdM)", "1 à 2 flambées vives/jour (1–2 h à 700–900 °C) stockées dans 1 à 4 tonnes de brique/stéatite → restitution douce par rayonnement sur 12–24 h", "Ramonage mécanique obligatoire 2×/an, entrée d'air frais dédiée, détecteur de monoxyde de carbone (CO) et respect strict des distances au feu."],
+  ["Solaire thermique & biogaz", "Capteur plan/tubes : 1 à 1,5 m²/personne (thermosiphon si ballon plus haut que capteur) · Méthaniseur domestique : anaérobie 25–37 °C (CH₄ + CO₂)", "Installer vase d'expansion + soupape anti-surchauffe sur solaire thermique ; ne jamais stocker ni brûler de biogaz sans filtre H₂S et clapet anti-retour !"],
+  ["Potabilisation de l'eau (microbes)", "Pré-filtration (tissu/sable < 5 NTU) puis : ébullition franche 1 min (3 min > 2 000 m) OU filtre céramique/charbon 0,2 µm OU SODIS 6 h soleil (eau claire, PET ≤ 2 L)", "Attention : l'ébullition et les UV/chlore n'éliminent PAS les métaux lourds, nitrates ni pesticides (il faut charbon actif bloqué ou osmose/analyse)."],
+  ["Bio-sable & désinfection chimique", "Filtre bio-sable lent : couche biologique Schmutzdecke active après 2–3 sem. · Eau de Javel pure non parfumée : 2–4 mg/L chlore libre (attente 30 min)", "Ne jamais mélanger produits chlorés avec acides/vinaigre (dégagement de dichlore toxique) ; toujours protéger l'eau traitée de la recontamination."],
+  ["Puits, forage & réglementation", "Déclaration en mairie (Cerfa 13837) obligatoire pour tout puits/forage > 10 m ou usage domestique · Margelle étanche + périmètre propre ≥ 35 m fosse/fumier", "Interdiction absolue d'interconnecter physiquement un réseau eau de puits/pluie avec le réseau d'eau potable public (disconnexion obligatoire)."],
+]
+tip_label = "Monoxyde de carbone (CO) & eau de pluie"
+tip = "Le CO est inodore, incolore et mortel : ne faites jamais fonctionner réchaud, brasero ou groupe électrogène en espace clos. En France, l'eau de pluie non analysée est réservée aux usages extérieurs/WC/lavage sols — jamais comme eau de boisson courante sans potabilisation contrôlée."
+
+[[sheets]]
+number = 19
+id = "fiche-19"
+title = "Laiterie, levain, fermentations avancées (miso/tempeh), savon SAF & cueillette sûre"
+search_summary = "Crème beurre barattage ghee fromage présure, pain levain hydratation pointage, koji miso shoyu tempeh kéfir kombucha, savonnerie SAF soude NaOH surgraissage, cueillette sauvage confusions toxiques"
+kind = "table"
+columns = ["Transformation artisanale", "Température / Ratio / Durée exacts", "Hygiène & sécurité alimentaire"]
+rows = [
+  ["Beurre, crème & ghee", "Maturation crème 12–24 h à 15–18 °C · Barattage 12–15 °C · Lavage eau glacée · Ghee : cuisson douce 105–115 °C jusqu'à évaporation eau + filtration", "Le lavage soigné du babeurre prolonge la tenue du beurre ; le ghee purifié sans eau ni caséine se conserve des mois hors frigo en bocal propre."],
+  ["Fromage lactique / présuré", "Lait frais cru ou pasteurisé 20–24 °C (lactique) ou 32–35 °C (présure) · Caillage 1–24 h · Égouttage moule + salage sec 1,5–2 %", "Hygiène irréprochable du matériel (eau bouillante) ; respecter la chaîne du froid (< 4 °C) et écarter tout lait issu d'animal malade/traité."],
+  ["Pain au levain naturel", "Rafraîchi 1:1:1 ou 1:2:2 (24–26 °C, 4–6 h) · Pâte : 20 % levain, 65–72 % eau, 1,8 % sel · Pointage + apprêt → cuisson 230–250 °C buée", "La fermentation lactique lente (pH ~4,2) active la phytase (dégrade l'acide phytique), améliore la digestibilité et conserve le pain 5–7 jours."],
+  ["Koji, miso & tempeh", "Koji (Aspergillus oryzae) : 30–32 °C, 75–80 % HR, 48 h · Miso : 6–12 % sel + 6–18 mois · Tempeh (Rhizopus) : 30–31 °C, 36–48 h (pH acidifié vinaigre)", "Toujours partir d'un ferment pur certifié : jeter immédiatement tout lot visqueux, ammoniaqué fort ou présentant des moisissures vertes/noires/roses !"],
+  ["Boissons fermentées (kéfir/kombucha)", "Kéfir de fruits : 24–48 h (20–24 °C) · Kombucha : thé sucré 70–80 g/L + 10–15 % liquide mère (pH initial < 4,5) pendant 7–14 j", "Utiliser exclusivement des bouteilles épaisses résistantes à la pression (bouchon mécanique) pour la 2ᵉ fermentation (risque d'explosion du verre fin !)."],
+  ["Savonnerie à froid (SAF)", "Calcul exact NaOH via indice SAP + surgraissage 6–8 % · Trace à 35–45 °C · Cure obligatoire 4 à 6 semaines à l'air (pH final ~9–10)", "EPI OBLIGATOIRES (lunettes étanches, gants nitrile, manches longues) : TOUJOURS verser la soude DANS l'eau froide, jamais l'inverse (projection caustique)."],
+  ["Cueillette sauvage sûre", "Règle des 3 certitudes : 100 % identifié (flore papier), zone propre (> 50 m route/champ traité), prélèvement ≤ 1/3 du peuplement", "Confusions mortelles : ail des ours vs muguet/colchique/arum ; carotte/cerfeuil sauvage vs grande ciguë/œnanthe ; laver & cuire baies basses contre l'échinococcose."],
+]
+tip_label = "Tolérance zéro sur les confusions botaniques"
+tip = "En cueillette sauvage comme en mycologie ou fermentation : au moindre doute, on NE GOÛTE PAS. L'odeur d'ail froissé distingue immédiatement l'ail des ours du muguet ou du colchique (tous deux mortels), et une seule feuille douteuse fait jeter toute la poignée."
+
+[[sheets]]
+number = 20
+id = "fiche-20"
+title = "Artisanat d'atelier : vannerie, bois vert & forge (Curie/revenu), 8 nœuds, laine & terre crue"
+search_summary = "Vannerie osier trempage torche plessis, bois vert plane banc d'âne manches frêne, forge acier carbone point de Curie trempe huile revenu, 8 nœuds cordage toronnage, laine feutrage, terre crue bauge torchis adobe"
+kind = "table"
+columns = ["Savoir-faire d'atelier", "Paramètre technique clé", "Erreur classique à éviter"]
+rows = [
+  ["Vannerie d'osier & plessis", "Récolte d'osier hors sève (nov.–févr.) · Trempage osier sec : 1 jour par pied de longueur (6–10 j) + ressuyage sous linge 24 h · Torche 3 brins", "Tresser un osier sec casse les fibres ; un osier laissé trop longtemps mouillé moisit et noircit."],
+  ["Bois vert & manches d'outils", "Essences : frêne, acacia (robinier), châtaignier · Fendre au fil (départoir) + plane sur banc d'âne · Séchage lent extrémités paraffinées", "Ne jamais scier un manche en travers du fil (casse au premier choc !) ; toujours orienter les cernes dans le sens de l'effort."],
+  ["Forge d'acier carboné", "Acier ressorts/limes (C70, XC75) · Point de Curie ~770 °C (perte aimantation) → trempe 800–830 °C à l'huile chaude → revenu four 180–250 °C (1–2 h)", "Oublier le revenu laisse une martensite cassante comme du verre ; surchauffer (> 1 000 °C) « brûle » le grain de l'acier de façon irréversible."],
+  ["Les 8 nœuds essentiels", "Chaise (boucle sûre) · Cabestan (piquet) · Huit (arrêt) · Plat (lier 2 bouts égaux) · Écoute (diamètres inégaux) · Tendeur (bâche/hauban) · Prusik · Batelier", "Le nœud plat glisse s'il relie deux cordes de diamètres différents (utiliser le nœud d'écoute) ; s'entraîner les yeux fermés avant le chantier !"],
+  ["Cordages & textiles (laine)", "Toronnage inverse (fibres végétales : ortie, ronce, tilleul) · Lavage laine brute eau 40–50 °C sans agiter ni choc thermique (sinon feutrage !)", "Le feutrage est causé par la friction + eau chaude/froide + savon qui verrouille les écailles de kératine : à provoquer pour chaussons/feutre, à éviter au lavage."],
+  ["Terre crue & test du bocal", "Terre à bâtir idéale : 15–25 % argile + 20–30 % limons + 50–65 % sables/graviers · Torchis (léger sur clayonnage) · Bauge (massif) · Adobe (briques)", "Trop d'argile (> 30 %) fait fissurer au séchage (dégraisser au sable + paille) ; toujours protéger la terre crue « d'un bon chapeau et de bonnes bottes » (toit + soubassement pierre)."],
+  ["Colles & finitions naturelles", "Huile de lin + siccatif / cire d'abeille (bois) · Peinture à la farine (ocre + farine + huile lin + sulfate fer) · Colle de caséine (fromage blanc + chaux)", "ATTENTION : les chiffons imbibés d'huile de lin peuvent s'auto-enflammer en boule ! Les étendre à plat dehors ou les noyer dans un bocal d'eau."],
+]
+tip_label = "Sécurité chiffons d'huile de lin & forge"
+tip = "Deux réflexes vitaux d'atelier : ne jetez jamais un chiffon imbibé d'huile de lin en boule dans une poubelle (risque d'auto-combustion par oxydation exothermique), et portez toujours lunettes, tablier cuir et gants non synthétiques devant la forge."
+
+[[sheets]]
+number = 21
+id = "fiche-21"
+title = "Habitat autonome : matériaux (λ, R, déphasage, Sd 5:1), PLU/VASP, VRD & solaire 48 V"
+search_summary = "Conductivité lambda résistance R déphasage thermique, perspirance règle 5:1 Sd, pont thermique VMC double flux, PLU DP PC CUb STECAL VASP RE2020, VRD codes couleur, solaire 48 V MPPT LiFePO4"
+kind = "table"
+columns = ["Pilier de l'habitat", "Formule / Seuil technique exact", "Piège coûteux ou réglementaire à éviter"]
+rows = [
+  ["Physique thermique (λ, R, U)", "R = épaisseur (m) / λ (W/m·K) · U = 1 / R_total · Cibles performantes : murs R ≥ 4–5, toiture R ≥ 7–9 m²·K/W", "À épaisseur égale, un isolant à λ plus bas isole mieux, mais en été c'est le déphasage qui empêche la surchauffe !"],
+  ["Déphasage & confort d'été", "Laine de bois dense / ouate de cellulose / botte de paille : déphasage 10 à 14 h · Laine minérale légère / polystyrène : 3 à 5 h", "En comble ou tiny house, viser ≥ 10 h de déphasage + protections solaires extérieures (volets, casquettes) + ventilation nocturne."],
+  ["Perspirance & règle 5:1 (Sd)", "Sd (m) = μ × épaisseur (m) · Règle 5:1 : paroi 5× plus ouverte à la vapeur côté EXTÉRIEUR (pare-pluie HPV Sd < 0,1 m) que côté INTÉRIEUR (frein-vapeur Sd 2–10 m)", "Enfermer un mur en pierre ou bois entre deux films étanches (ciment, polyane) provoque condensation interne (point de rosée) et pourrissement."],
+  ["Ventilation (VMC) & ponts thermiques", "Renouvellement d'air continu 24 h/24 : VMC hygroréglable ou double flux (récupération 75–90 % chaleur) · Traiter jonctions dalle/murs/fenêtres", "Une maison étanche sans ventilation mécanique fiable développe moisissures, CO₂ élevé et dégradations structurelles dès le premier hiver."],
+  ["Urbanisme & habitat léger (France)", "DP : 5 à 20 m² (40 m² zone U) · PC : > 20 m² (architecte si > 150 m²) · Habitat réversible/yourte/tiny : zone constructible ou pastille STECAL (PLU) · Fourgon habité : homologation VASP", "Un terrain classé A (agricole) ou N (naturel) au PLU est inconstructible hors nécessité d'exploitation agricole prouvée ou STECAL."],
+  ["VRD & codes couleur tranchées", "Profondeur hors gel : 80–100 cm · Grillage avertisseur 20–30 cm au-dessus : Bleu (eau) · Rouge (élec) · Vert (télécom) · Jaune (gaz) · Marron (assainissement)", "Toujours respecter ≥ 20 cm d'écart entre gaines, un lit de sable sans cailloux autour des tuyaux, et faire valider le SPANC (assainissement non collectif)."],
+  ["Autonomie électrique 48 V", "Solaire PV + régulateur MPPT + parc batteries LiFePO₄ (3 000–6 000 cycles, BMS intégré, pas de charge < 0 °C !) + onduleur pur sinus", "Réduire d'abord les besoins (cuisson gaz/bois, frigo A+++, zéro chauffage électrique) : produire 1 kWh autonome coûte bien plus cher que l'économiser !"],
+]
+tip_label = "Ordre d'or de la sobriété constructive"
+tip = "Un bâtiment sobre suit toujours la séquence Négawatt : (1) orientation bioclimatique sud + compacité, (2) enveloppe isolée continue + perspirance 5:1 + étanchéité à l'air ventilée, (3) seulement ensuite dimensionner un petit poêle et le solaire."
+
+[[sheets]]
+number = 22
+id = "fiche-22"
+title = "Atelier pratique (élec, plomberie, charpente, bâti ancien) & premiers secours terrain"
+search_summary = "Électricité NF C 15-100 différentiel 30 mA chute tension DC, plomberie PEHD PER multicouche surpresseur, charpente contreventement, soudure MMA, chaux salpêtre, ergonomie TMS, tiques Lyme tétanos brûlure règle 15"
+kind = "table"
+columns = ["Domaine technique / Santé", "Repère chiffré & norme pratique", "Réflexe vital de sécurité"]
+rows = [
+  ["Électricité AC & DC (sécurité)", "AC 230 V (NF C 15-100) : terre + différentiel 30 mA (type A plaques/lave-linge, type AC autres) + disjoncteur 10 A (1,5 mm²) / 16–20 A (2,5 mm²) · DC 12/24/48 V : limiter chute tension < 3 % + fusible au + batterie", "TOUJOURS consigner/couper au général et vérifier l'absence de tension (VAT) avant de toucher un conducteur ; en DC, fort courant = gros câbles obligatoires !"],
+  ["Plomberie & pompe surpresseur", "PEHD (enterré extérieur) · PER/multicouche (intérieur) · Pression réseau 2,5–3,5 bars · Ballon vessie prégonflé à P_enclenchement − 0,2 bar", "Protéger tous les tuyaux extérieurs du gel (purge hivernale ou enterrage 80 cm) et installer un clapet anti-retour + filtre amont sur pompe."],
+  ["Charpente, toiture & bâti ancien", "Contreventement triangulé obligatoire sur toute ossature bois · Bâti pierre/terre : enduit CHAUX NHL/aérienne + drain périphérique (JAMAIS de ciment étanche !)", "Le ciment sur un vieux mur bloque l'évaporation, fait monter les remontées capillaires et le salpêtre et détruit les poutres bois encastrées."],
+  ["Mécanique & soudure MMA", "Moteur 4 temps : niveau huile + filtre air + vidange annuelle + essence stabilisée/vidée en hiver · Soudure arc : masque auto-obscurcissant + gants cuir + ventilation", "Ne jamais souder près de paille/carburant ni d'acier galvanisé sans extraction (vapeurs de zinc toxiques) ; débrancher la bougie avant toute intervention lame."],
+  ["Ergonomie & prévention TMS", "Plier les genoux (dos neutre, charge collée au bassin), tables de lavage à hauteur de coude, outils à manches longs adaptés à sa taille", "Alterner les tâches toutes les 45–60 min et investir dans une brouette 2 roues ou caisse ergonomique : le dos est votre premier outil de travail."],
+  ["Risques biologiques terrain", "Tiques : inspection complète le soir, retrait au tire-tique (jamais d'éther/huile !), surveiller 30 j (érythème migrant → médecin) · Tétanos : rappel à jour (25, 45, 65 ans puis 10 ans)", "Gants sur plaies en milieu humide/rongeurs (leptospirose), masque FFP2 en balayant un grenier poussiéreux (hantavirus), lavage eau + savon si contact sève phototoxique."],
+  ["Premiers secours terrain (15 / 112)", "Hémorragie : compression directe forte · Brûlure : règle des 15 (eau 15 °C, 15 min, à 15 cm) · Plaie coupante : rincer sérum phy, couvrir stérile · Allergie grave (œdème/gêne respiratoire) : 15 immédiat", "Garder une trousse visible à l'atelier (gants, compresses stériles, pansement compressif, tire-tique, sérum phy, couverture de survie) et connaître ses coordonnées GPS exactes."],
+]
+tip_label = "Les 3 numéros & la règle d'or d'urgence"
+tip = "En Europe : 15 (SAMU), 18 (Pompiers), 112 (Urgences européennes, accessible même hors réseau de votre opérateur) et 114 (SMS pour sourds/malentendants). En cas de plaie grave, choc allergique ou accident de machine : protégez la zone, alertez immédiatement et ne laissez jamais la victime seule."
+
+# Fiches terrain A4 complémentaires (23 & 24) — L'Atelier du Sol Vivant
+
+[[sheets]]
+number = 23
+id = "fiche-23"
+title = "Vigne bio, jardin-forêt, pépinière d'arbres, reproduction élevage & champignons sauvages"
+search_summary = "Vigne bio cépages PIWI taille Guyot Royat ouillage vinification, jardin-forêt 7 strates actinorhizes Frankia, pépinière stratification froide marcottage en cépée, couvaison mirage oeufs colostrum dystocie essaimage ruche, champignons sauvages amanite phalloïde cortinaire galère cuisson"
+kind = "table"
+columns = ["Domaine", "Repère technique / Chiffre clé", "Sécurité ou règle d'or à respecter"]
+rows = [
+  ["Vigne bio & cépages PIWI", "Cépages résistants mildiou/oïdium (Solaris, Muscaris, Johanniter, Souvignier gris, Prior, Artaban) · Taille Guyot simple : 1 baguette (6–8 yeux) + 1 courson (2 yeux) ou cordon de Royat", "Tailler tard (fév.–mars) en zone gélive pour retarder le débourrement ; préférer les cépages PIWI pour éviter les pulvérisations répétées de cuivre."],
+  ["Vinification naturelle & ouillage", "Fermentation alcoolique 18–25 °C · Soutirage fin de fermentation · Ouillage hebdomadaire (remplir dame-jeanne/fût à ras bord) + bonde hydraulique", "L'air (O₂) déclenche la piqûre acétique (bactéries Acetobacter → vinaigre) et l'oxydation ; ventiler impérativement tout chai/cave (CO₂ de fermentation asphyxiant !)."],
+  ["Jardin-forêt (7 strates) & azote", "7 strates : canopée, arbres bas, arbustes, herbacées, couvre-sol, rhizosphère (racines), lianes · Fixateurs d'azote actinorhiziens (Frankia) : aulne, éléagnus, argousier + Fabacées ligneuses", "Respecter la lumière réelle sous climat tempéré (espacer la canopée pour garder 40–50 % d'éclairement au sol) et ne pas planter de noyer (juglone) contre les fruitiers sensibles."],
+  ["Pépinière maison & stratification", "Stratification froide humide : 2–5 °C pendant 60–120 j dans sable humide (grillage anti-rongeurs) pour lever la dormance · Marcottage en cépée : butter la souche mère pour cloner les porte-greffes", "Ne jamais noyer le sable (pourriture anaérobie) ni laisser dessécher ; étiqueter de façon indélébile (zinc/crayon gras) chaque variété et porte-greffe."],
+  ["Couvaison & mirage des œufs", "Durées : poule 21 j · cane 28 j · oie 30 j · caille 17 j · Couveuse : 37,7 °C, 45–55 % HR puis 65 % HR les 3 derniers jours · Mirage à la lampe LED à J7 et J14", "Écarter aussitôt tout œuf clair ou embryon mort (« anneau de sang ») au mirage : un œuf pourri peut éclater et contaminer toute la couvée."],
+  ["Mises bas, colostrum & essaimage", "Colostrum maternel vital dans les 2–6 premières heures (anticorps IgG) · Dystocie : > 30–60 min d'efforts sans progression → vétérinaire · Ruche : division/essaim artificiel dès cellules royales operculées", "Ne jamais tirer brutalement un petit mal présenté (risque de déchirure mortelle) ; laisser un couloir de ventilation et vérifier la présence de la reine avant toute division."],
+  ["Champignons sauvages (mycologie)", "Espèces sûres débutant (tubes/plis/aiguillons) : cèpe de Bordeaux, girolle, trompette-de-la-mort, pied-de-mouton · Mortels absolus : amanite phalloïde (lames blanches + anneau + volve), cortinaire couleur de rocou, galère marginée", "Tolérance zéro : cueillir entier (pied + volve visible), panier osier aéré (jamais de sac plastique), contrôle pharmacien/société mycologique, cuisson à cœur ≥ 15–20 min obligatoire (morilles, bolets, girolles)."],
+]
+tip_label = "Tolérance zéro en mycologie & biosécurité"
+tip = "Ne vous fiez JAMAIS uniquement à une application photo pour manger un champignon : une seule amanite phalloïde dans un panier empoisonne tout le repas (syndrome phalloïdien mortel à retardement 6–24 h après ingestion). En cas de doute ou de symptôme digestif retardé, appelez immédiatement le 15 ou le Centre Antipoison en gardant les restes."
+
+[[sheets]]
+number = 24
+id = "fiche-24"
+title = "Hydrolats & Douanes, couture/cuir, clôtures électriques, phytoépuration SPANC, crise 72 h–15 j & collectif"
+search_summary = "Hydrolat entraînement vapeur règle 1:1 alambic Douanes sève bouleau, couture utilitaire toile cirée waxed canvas point sellier cuir, clôture électrique jambe de force prise de terre 3 piquets électrificateur joules, phytoépuration filtre planté roseaux bac à graisse SPANC, coupure crise 72 h 15 j radio PMR446 LoRa, écolieu sociocratie consentement clause de sortie"
+kind = "table"
+columns = ["Autonomie / Collectif", "Norme / Dimensionnement exact", "Cadre légal ou règle de sécurité"]
+rows = [
+  ["Hydrolats & alambic (Douanes)", "Entraînement à la vapeur d'eau (plante sur grille, jamais bouillie) · Règle 1:1 : 1 kg plante fraîche → 1 L d'hydrolat · Conservation au frais (4–12 °C) en flacon opaque", "Détention d'un alambic strictement encadrée par les Douanes (autorisation/déclaration préalable obligatoire en France) ; interdiction formelle de distiller de l'alcool hors statut légal."],
+  ["Sèves, sucres & sel naturel", "Sève de bouleau (fin fév.–mars) : 1 perçage Ø 6–8 mm sur 3–4 cm sur arbre mature (Ø > 25 cm), ≤ 5 L/arbre, rebouchage au tourillon bois · Conservation fraîche 3–5 j ou lactofermentée", "Ne jamais saigner un jeune arbre ni multiplier les trous sur un même tronc ; l'évaporation en sirop demande 40 L (érable) à 100 L (bouleau) de sève pour 1 L."],
+  ["Couture utilitaire, toile cirée & cuir", "Toile cirée (waxed canvas) : coton serré ≥ 300 g/m² imprégné cire d'abeille + huile de lin ou paraffine à chaud · Cuir tannage végétal : point sellier 2 aiguilles + fil de lin poissé", "Le point sellier croise deux fils indépendants dans chaque trou : même si un fil s'use ou casse, la couture ne se défait pas (contrairement au point machine)."],
+  ["Clôtures électriques & terrassement", "Jambe de force solidement calée à chaque angle/portail · Prise de terre : 3 piquets galvanisés ≥ 1 m espacés de 3 m en sol humide · Électrificateur : 1–2 J (bovins/chevaux), 3–5 J (ovins/caprins/sangliers) · Ligne ≥ 4 000 V", "90 % des pannes viennent d'une mauvaise prise de terre ou d'herbes touchant le fil bas : contrôler au voltmètre de clôture et signaler par panneaux jaunes en bordure de voie publique."],
+  ["Phytoépuration & contrôle SPANC", "Filtre planté de roseaux (Phragmites australis) à 2 étages (1er vertical + 2e horizontal) : 1,5 à 2,5 m²/EH · Bac à graisses / dégrilleur en amont sur eaux grises · Entretien : faucardage annuel en fin d'hiver", "Tout assainissement non collectif (ANC) exige un dossier d'étude de sol et la validation préalable + contrôle de conformité du SPANC (mairie/intercommunalité) avant travaux."],
+  ["Résilience coupures (72 h – 15 j) & radio", "Eau potable : 3 L/pers./j + filtre gravitaire 0,2 µm · Congélateur plein fermé : tient 24–48 h sans ouvrir · Radio hors réseau : PMR446 sans licence (0,5 W, 1–5 km) + balises LoRa/Meshtastic basse conso + radio FM/AM piles", "Zéro groupe électrogène, brasero ou réchaud gaz/bois non raccordé en intérieur (monoxyde de carbone CO mortel) ; toujours garder un détecteur CO sur piles et des bougies sécurisées."],
+  ["Vie collective, écolieux & sociocratie", "Gouvernance par consentement (sociocratie) : une proposition passe s'il n'y a aucune objection raisonnée et argumentée · Élection sans candidat · Cercles autonomes à double lien", "Règle vitale avant tout achat commun : rédiger statuts (SCI/SCIA/coopérative), pacte d'associés, budget d'entretien, charte de médiation et CLAUSE DE SORTIE chiffrée devant notaire."],
+]
+tip_label = "Conformité légale & pacte écrit"
+tip = "Deux clés évitent 90 % des drames en autonomie rurale : anticiper les cadres légaux incontournables (SPANC avant tout chantier d'eau usée, Douanes pour tout alambic) et formaliser par écrit les règles d'argent, de travail et de sortie avant de lancer un projet collectif."

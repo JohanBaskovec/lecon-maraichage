@@ -230,7 +230,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur Laiterie maison • Chapitre 23.1</p>
+          <p class="lab-kicker">Simulateur Laiterie maison • Chapitre 27.1</p>
           <h3>Rendements crème, beurre, ghee, fromage &amp; température de barattage</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

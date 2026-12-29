@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-vivaces-adventices",
   exerciseId: "atelier-vivaces-adventices",
-  kicker: "Atelier désherbage écologique • Chapitre 19.3",
+  kicker: "Atelier désherbage écologique • Chapitre 20.3",
   heading: "Choisir la bonne tactique face aux vivaces coriaces",
   tablistLabel: "Choisir une adventice vivace",
   tabPrefix: "Cas",

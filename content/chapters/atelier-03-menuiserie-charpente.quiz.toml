@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 30.3 — Menuiserie & petite charpente utilitaire"
+intro = "Cinq questions de mécanique du bois pour construire solide : pieds de poteaux, triangulation, visserie inox, portée sur chant et couverture sans condensation."
+
+[[questions]]
+id = "atel3-q1"
+kind = "choice"
+image = "menuiserie-assemblages-charpente.webp"
+prompt = "Comment fixer les poteaux bois d'un abri à bois ou d'un préau extérieur pour qu'ils durent 30 à 40 ans sans pourrir à la base ?"
+options = [
+  "Couler directement le bas des poteaux en pin dans 40 cm de béton bien serré",
+  "Envelopper le pied de bois dans un sac plastique puis l'enterrer dans la terre",
+  "Utiliser un bois naturellement durable (douglas hors aubier, mélèze, chêne) posé sur un pied de poteau métallique galvanisé surélevé ≥ 15 cm au-dessus du sol, sous un bon débord de toit",
+  "Peindre simplement le pied en bois avec une peinture acrylique étanche avant de le poser directement dans la terre"
+]
+correct_index = 2
+explanation = "Le béton est poreux et maintient le bois debout humide (> 20 % d'humidité = pourriture fongique garantie en quelques années). Surélever le bois sur pied galvanisé hors zone de rejaillissement (≥ 15 cm) + débord de toit le garde durablement au sec."
+
+[[questions]]
+id = "atel3-q2"
+kind = "choice"
+image = "menuiserie-assemblages-charpente.webp"
+prompt = "Pourquoi un cadre de charpente composé uniquement de poteaux verticaux et de poutres horizontales risque-t-il de s'effondrer latéralement sous une rafale de vent ?"
+options = [
+  "Parce qu'un rectangle se déforme librement en parallélogramme : il faut impérativement trianguler (jambes de force diagonales dans les deux axes ou panneaux OSB structurels) pour rendre la structure indéformable",
+  "Parce que le bois résineux n'a aucune résistance en compression verticale",
+  "Uniquement si la toiture pèse moins de 50 kg",
+  "Parce que les poteaux doivent toujours être posés penchés vers l'intérieur"
+]
+correct_index = 0
+explanation = "Le triangle est la seule figure géométrique indéformable : le contreventement (jambes de force / écharpes diagonales dans les 2 directions ou voile rigide OSB) bloque toute déformation en parallélogramme sous le vent ou la neige."
+
+[[questions]]
+id = "atel3-q3"
+kind = "choice"
+prompt = "Pourquoi de la tôle bac acier nue posée directement sur des chevrons au-dessus d'un atelier finit-elle souvent par « pleuvoir » à l'intérieur les matins clairs d'automne ?"
+options = [
+  "Parce que l'acier galvanisé est poreux à la pluie",
+  "Parce que la tôle se refroidit sous le point de rosée par rayonnement nocturne et condense la vapeur d'eau de l'air : il faut un écran sous-toiture + lame d'air ventilée (ou un bac acier avec feutre anti-condensation)",
+  "Parce qu'on a utilisé des vis en inox au lieu de vis à placo",
+  "Uniquement lorsque la pente du toit dépasse 35 %"
+]
+correct_index = 1
+explanation = "La tôle métallique refroidit vite par nuit claire et condense l'humidité ambiante en sous-face. Un écran sous-toiture HPV + contre-lattage ventilé (ou un bac acier muni d'un feutre régulateur anti-condensation + bonne ventilation) supprime totalement ces gouttes."
+
+[[questions]]
+id = "atel3-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Des vis noires à placo sont parfaitement adaptées pour fixer des sabots de charpente ou des poutres en chêne en extérieur."
+answer = false
+explanation = "Faux ! Les vis à placo noires sont en acier dur très cassant au cisaillement (elles rompent net sous charge) et rouillent aussitôt dehors. En charpente porteuse extérieure — et particulièrement dans le chêne riche en tanins acides — on utilise des vis de charpente structurelles ou pointes annelées, idéalement en inox A2/A4."
+
+[[questions]]
+id = "atel3-q5"
+kind = "order"
+prompt = "Replacez ces 4 couches d'une toiture d'atelier bien ventilée de BAS en HAUT (de l'intérieur vers la pluie) :"
+steps = [
+  "Pannes porteuses et chevrons posés sur chant (hauteur verticale maximale pour la rigidité)",
+  "Écran sous-toiture HPV (haute perméabilité à la vapeur) tendu sur les chevrons",
+  "Contre-lattes verticales dans le sens de la pente créant la lame d'air ventilée, puis liteaux horizontaux",
+  "Plaques de couverture (bac acier vissé en sommet d'onde, ou tuiles) avec débord généreux"
+]
+explanation = "Cet empilement protège la charpente de la condensation et de la surchauffe : l'air circule librement sous la couverture grâce au contre-lattage, tandis que l'écran évacue d'éventuelles gouttes vers la gouttière."

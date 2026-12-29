@@ -31,7 +31,37 @@ Trois gestes scientifiques font toute la différence :
 
 La taille des framboisiers intimide souvent les débutants, alors que sa biologie est limpide : la souche vit 10 à 15 ans, mais chaque tige (appelée **canne**) ne vit que **1 à 2 ans** puis sèche.
 
-{{svg:petits-fruits-taille}}
+:::cartes id=petits-fruits-taille cols=2
+@titre Taille d'hiver des framboisiers : reconnaître les deux types en 30 secondes
+@soustitre La souche vit 10 à 15 ans, mais chaque canne ne vit que 1 à 2 ans : la taille dépend uniquement du rythme de fructification.
+
+---
+image: carte-framboisier-non-remontant.webp
+alt: Souche hivernale de framboisier non remontant montrant un sécateur coupant à ras les vieilles cannes grises et sèches de deux ans tandis que les jeunes cannes brun clair d'un an sont gardées intactes
+badge: 1 récolte (juin–juil.)
+ton: ochre
+titre: 1. Framboisier non remontant
+meta: Fructifie sur les cannes de l'année précédente
+
+- **À couper à ras du sol** : toutes les **vieilles cannes de 2 ans**, sèches, grisâtres et cassantes qui ont déjà fructifié.
+- **À conserver intactes** : les **jeunes cannes de l'année** (vertes en été, puis brun clair souples et garnies de bourgeons vivants en hiver) — elles porteront toute la récolte de juin–juillet suivant.
+- **Conduite** : palisser les cannes gardées entre deux fils tendus au-dessus d'un paillis forestier de BRF et de feuilles mortes.
+
+---
+image: carte-framboisier-remontant.webp
+alt: Canne hivernale de framboisier remontant dont un sécateur raccourcit uniquement le sommet sec ayant fructifié en automne en préservant les bourgeons vivants du bas
+badge: 2 récoltes (juin + automne)
+ton: forest
+titre: 2. Framboisier remontant
+meta: Sommet en août–octobre · bourgeons du bas dès juin
+
+- **À raccourcir en hiver** : coupez uniquement le **sommet sec** des cannes de l'année (la partie qui a fructifié en août–octobre), juste au-dessus d'un gros bourgeon vivant.
+- **Ce qui reste** : les **bourgeons du bas** donnent une première récolte dès **juin**, tandis que de nouvelles cannes issues de la souche fructifieront à l'automne.
+- **Nettoyage** : supprimez aussi au ras du sol les vieilles cannes grises de 2 ans arrivées en fin de cycle.
+
+===
+**Et les groseilliers / cassissiers ?** Taillez chaque hiver (hors gel) en **gobelet aéré** en supprimant à la base le tiers des rameaux les plus âgés et sombres (> 3–4 ans) pour renouveler le jeune bois productif.
+:::
 
 - **Framboisiers non remontants** : ils fructifient une seule fois en juin–juillet sur les **cannes de l'année précédente** (bois brun). Après la récolte (ou en hiver), on coupe simplement au ras du sol toutes les vieilles cannes sèches et grisâtres qui ont donné, et on conserve les jeunes cannes de l'année (vertes en été, puis souples et brun clair aoûtées avec des bourgeons vivants en hiver) pour l'été suivant.
 - **Framboisiers remontants** : les jeunes cannes de l'année donnent une première récolte à leur sommet en **août–octobre**, puis fructifient plus bas en **juin** l'année d'après ! En hiver, raccourcissez simplement la pointe sèche du haut (qui a déjà donné en automne) et supprimez au ras du sol les vieilles cannes grises de 2 ans.

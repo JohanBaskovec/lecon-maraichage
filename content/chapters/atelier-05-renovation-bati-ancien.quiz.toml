@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 30.5 — Rénovation écologique du bâti ancien"
+intro = "Cinq questions essentielles sur la physique capillaire des vieux murs, le salpêtre, la chaux-chanvre, le drainage sans risque et la sécurité amiante/plomb."
+
+[[questions]]
+id = "atel5-q1"
+kind = "choice"
+image = "renovation-mur-pierre-chaux.webp"
+prompt = "Pourquoi un enduit en ciment Portland, une dalle béton avec polyane ou un doublage polystyrène ruinent-ils si souvent une maison ancienne en pierre ou en terre ?"
+options = [
+  "Parce que le ciment est trop poreux et laisse entrer toute la pluie par capillarité",
+  "Parce qu'un mur ancien n'a pas de coupure capillaire sous ses fondations : en bloquant l'évaporation naturelle au pied du mur, l'eau est chassée jusqu'à 1,5–2 m de haut, déclenchant salpêtre, cloquage, gel des pierres et pourrissement des poutres",
+  "Uniquement parce que le gris du ciment n'est pas autorisé par les Architectes des Bâtiments de France",
+  "Parce que la pierre calcaire dissout chimiquement le polystyrène en quelques jours"
+]
+correct_index = 1
+explanation = "Une maison d'avant 1948 fonctionne par équilibre capillaire : la faible humidité venue du sol doit s'évaporer librement par le bas via des matériaux perspirants (chaux, terre, dalle chaux sur hérisson). L'emprisonner avec du ciment ou du béton fait grimper l'eau et les sels (salpêtre) dans tout le mur !"
+
+[[questions]]
+id = "atel5-q2"
+kind = "choice"
+image = "renovation-mur-pierre-chaux.webp"
+prompt = "Vous souhaitez supprimer la sensation de « paroi froide » sur un vieux mur en pierre humide sans piéger l'humidité. Quelle solution est la plus saine ?"
+options = [
+  "Coller des panneaux de polystyrène expansé étanche (PSE) au mortier-colle ciment",
+  "Poser un lambris plastique PVC bien étanche sur tasseaux fermés",
+  "Appliquer un enduit correcteur thermique perspirant chaux-chanvre (5–8 cm) ou terre-paille en contact continu sans lame d'air, après avoir piqué tout ancien ciment",
+  "Enduire le mur de peinture glycéro imperméable en trois couches épaisses"
+]
+correct_index = 2
+explanation = "Un enduit chaux-chanvre ou terre-paille posé en continuité capillaire directe sur la pierre réchauffe immédiatement la surface du mur, régule l'humidité intérieure et laisse la vapeur migrer sans jamais condenser derrière un écran étanche."
+
+[[questions]]
+id = "atel5-q3"
+kind = "choice"
+prompt = "Quelle erreur grave faut-il absolument éviter lors de la pose d'un drain périphérique au pied d'une vieille maison en pierre ?"
+options = [
+  "Mettre une pente de 1 à 2 % vers un exutoire gravitaire",
+  "Creuser la tranchée du drain juste contre le mur PLUS BAS que l'assise des vieilles fondations, au risque de décomprimer le sol porteur et de fissurer ou faire bouger le mur",
+  "Enrober le tuyau drainant de gravier roulé lavé protégé par un géotextile",
+  "Réparer d'abord les gouttières percées avant de creuser quoi que ce soit"
+]
+correct_index = 1
+explanation = "Les fondations anciennes sont souvent peu profondes (40–50 cm) et non armées : creuser plus bas au ras du mur peut provoquer un affaissement structurel ! On place le drain au niveau ou légèrement au-dessus de l'assise (ou légèrement décalé), après avoir traité gouttières et pentes de surface."
+
+[[questions]]
+id = "atel5-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour nettoyer ou ajuster de vieilles plaques ondulées grises en fibro-ciment d'un hangar des années 1970, on peut les décaper au nettoyeur haute pression et les couper à la meuleuse en portant un simple mouchoir."
+answer = false
+explanation = "Faux et gravement dangereux ! Le fibro-ciment antérieur à juillet 1997 contient très souvent de l'amiante : scier, meuler ou passer au nettoyeur haute pression libère des millions de fibres cancérogènes invisibles. Il faut un diagnostic avant travaux et une filière de dépose agréée (de même, zéro ponçage à sec sur les peintures au plomb d'avant 1949 !)."
+
+[[questions]]
+id = "atel5-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre méthodique les 4 étapes d'un diagnostic et d'une restauration écologique d'un vieux mur humide :"
+steps = [
+  "Supprimer les apports d'eau évidents (gouttières percées, fuite de toiture, contre-pente extérieure) et vérifier la ventilation intérieure",
+  "Distinguer condensation et capillarité (ex. test du carré d'aluminium 48 h) puis piquer les anciens enduits ciment étanches au pied du mur",
+  "Laisser sécher le mur puis restaurer la perspirance du sol et des joints (chaux naturelle pure NHL 2/3,5 ou CL 90, dalle chaux sur hérisson ventilé)",
+  "Appliquer une correction thermique ou isolation capillaire continue (enduit chaux-chanvre 5–8 cm, terre-paille ou fibre de bois)"
+]
+explanation = "On traite toujours les causes d'arrivée d'eau et les blocages étanches (ciment/béton) AVANT d'enduire ou d'isoler un vieux mur !"

@@ -2,7 +2,61 @@ Au [chapitre 3.2](/cours/reussir-son-compost), nous avons appris les bases du ta
 
 Ce chapitre ouvre le capot microbiologique des **quatre grandes filières de transformation de la matière organique** : le compostage thermophile express (*méthode Berkeley*), le lombricompostage, la fermentation lactique *bokashi* et l'écologie fongique du BRF.
 
-{{schema:voies-compostage}}
+:::cartes id=voies-compostage cols=2
+@titre Les 4 grandes filières de compostage et d'amendement organique
+@soustitre Compostage chaud express, lombricompostage, lactofermentation bokashi et BRF fongique : à chaque volume et objectif sa voie biologique.
+
+---
+image: carte-compost-berkeley.webp
+alt: Illustration aquarelle d'un tas de compost chaud Berkeley fumant à 60 °C avec thermomètre à sonde et fourche
+badge: Express 18–21 j
+ton: terracotta
+titre: 1. Compostage chaud (méthode Berkeley)
+meta: 55–65 °C · C/N 25–30 · volume ≥ 1 m³
+
+- **Pilotage** : tas d'au moins **1 m³** monté d'un seul coup (**2/3 bruns** + **1/3 verts**, granulométrie 1–5 cm, humidité 50–60 %), retourné tous les **2 jours** de J4 à J16 (extérieur froid replacé au cœur).
+- **Hygiénisation** : détruit graines d'adventices et majorité des pathogènes courants *(hors spores résistantes de hernie du chou)* ; ne jamais dépasser **68–70 °C** (risque de « blanc de fumier » et volatilisation de `NH₃`).
+- **Finition** : laisser **2 à 4 semaines** de maturation fongique sous 40 °C avant semis, ou étaler en surface.
+
+---
+image: carte-compost-lombri.webp
+alt: Illustration aquarelle en coupe d'un lombricomposteur à étages habité par des vers Eisenia avec jus de percolation
+badge: Balcon & semis
+ton: ochre
+titre: 2. Lombricompostage à étages
+meta: Vers Eisenia · 15–25 °C · pH neutre ~7,0
+
+- **Biologie** : vers épigés de litière (*Eisenia fetida* / *E. andrei*) consommant la moitié de leur poids/j en épluchures + **30 % de carton brun déchiré** (dormance < 5 °C, gel ≤ 0 °C, fuite > 30 °C).
+- **Usages** : turricules ultra-fins riches en acides humiques pour terreau de semis (**15–20 % max**, jamais pur) ou légumes en bacs ([Ch. 14.3](/cours/potager-bacs-balcon-terrasse)).
+- **Percolat (« lombrithé »)** : uniquement s'il est inodore, dilué à **1 pour 10** au pied des plantes (jamais sur feuillage comestible ni stocké fermé).
+
+---
+image: carte-compost-bokashi.webp
+alt: Illustration aquarelle d'un seau hermétique bokashi à son lactofermenté avec tranchée d'enfouissement au jardin
+badge: 100 % cuisine
+ton: slate
+titre: 3. Bokashi (lactofermentation anaérobie)
+meta: Seau hermétique · 14 j · pH ≈ 4
+
+- **Principe** : tous restes de cuisine (y compris cuits, pain, agrumes, petites parts de fromage/viande) tassés sans air avec du **son inoculé** ; conserve presque 100 % du carbone et de l'azote.
+- **Jus acide** : soutiré tous les 2–3 j et dilué à **1 pour 100** au sol des plantes adultes (jamais sur jeunes semis).
+- **Tranchée obligatoire** : après 14 jours, enfouir **2–3 semaines** dans une tranchée de 15–20 cm pour neutralisation ; fermentation à froid ne détruisant ni graines ni pathogènes.
+
+---
+image: carte-compost-brf.webp
+alt: Illustration aquarelle d'une couche de copeaux fins de BRF de feuillus colonisés en surface par des filaments mycéliens blancs
+badge: Humus forestier
+ton: forest
+titre: 4. BRF en surface (Bois Raméal Fragmenté)
+meta: Feuillus < 7 cm · 2–3 cm · pose d'automne
+
+- **Écologie fongique** : jeunes rameaux frais (< 48 h) de **80–100 % feuillus peu tanniques** (limiter chêne, châtaignier et résineux à ≤ 15–20 %, éviter thuya/noyer) colonisés par les champignons blancs lignivores.
+- **Anti-faim d'azote** : **2 à 3 cm maximum en surface** à l'automne (sept.–nov.), **jamais enfoui au printemps** avant un semis fin.
+- **Cultures An 1** : Fabacées (haricots, pois, fèves), petits fruits, ou tomates/courges avec 2 cm de compost dessous.
+
+===
+**Choisir sa voie** : gros volumes de jardin → **Berkeley** (hygiénisant) ; appartement et terreau de semis → **lombricompost** ; restes cuits de cuisine → **bokashi** (puis enterrement) ; structuration durable et réserve en eau → **BRF en surface** à l'automne.
+:::
 
 ## 1. Le compostage à chaud express (méthode Berkeley en 18–21 jours)
 

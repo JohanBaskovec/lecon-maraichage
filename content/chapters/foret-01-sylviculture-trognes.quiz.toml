@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 24.1 — Sylviculture paysanne, trognes, essences durables & cubage"
+intro = "Cinq questions concrètes pour gérer durablement un petit bois, conduire des trognes, choisir des piquets imputrescibles et ne plus jamais confondre stère et m³ apparent."
+
+[[questions]]
+id = "for1-q1"
+kind = "choice"
+image = "foret-trognes-taillis-piquets.webp"
+prompt = "Vous achetez 5 stères de bois de chauffage recoupés en bûches de 33 cm. Quel volume apparent rangé devez-vous mesurer exactement lors de la livraison ?"
+options = [
+  "5,00 m³ apparents, car un stère vaut toujours 1 m³ quelle que soit la longueur",
+  "4,00 m³ apparents (facteur 0,80)",
+  "3,50 m³ apparents (facteur 0,70, car les bûches courtes laissent moins de vides)",
+  "6,50 m³ apparents (le sciage fait gonfler le volume)"
+]
+correct_index = 2
+explanation = "Selon la norme NF Bois de Chauffage, 1 stère (1 m³ en bûches de 1 m) occupe 0,80 m³ en 50 cm et 0,70 m³ en 33 cm : 5 × 0,70 = 3,50 m³ apparents pour la même masse de bois !"
+
+[[questions]]
+id = "for1-q2"
+kind = "choice"
+image = "foret-trognes-taillis-piquets.webp"
+prompt = "Pourquoi forme-t-on traditionnellement une trogne (arbre têtard) en étêtant un jeune feuillu à 1,80–2,20 m de hauteur ?"
+options = [
+  "Pour que les jeunes pousses et perches soient hors de portée de la dent du bétail (moutons, chèvres, vaches)",
+  "Parce que les arbres ne peuvent pas faire de bourgeons en dessous de 1,80 m",
+  "Pour empêcher complètement la formation de cavités dans le tronc",
+  "Pour pouvoir former des résineux (sapins et épicéas) en trognes"
+]
+correct_index = 0
+explanation = "Former la tête à 1,8–2,2 m permet aux animaux de pâturer sous l'arbre sans brouter les jeunes rejets, tout en offrant bois de feu, BRF, fourrage d'été et cavités riches en biodiversité."
+
+[[questions]]
+id = "for1-q3"
+kind = "choice"
+prompt = "Quelle essence européenne offre naturellement la plus longue durabilité en contact permanent avec la terre (classe d'emploi 4 sans aucun traitement chimique) pour des piquets de clôture ?"
+options = [
+  "Le hêtre et le bouleau (25 à 35 ans en terre)",
+  "Le sapin et l'épicéa dès qu'on a brûlé la pointe au feu",
+  "Le robinier faux-acacia (25 à 40 ans), suivi du châtaignier (15 à 25 ans) et du cœur de chêne",
+  "Le frêne et le peuplier (20 à 30 ans)"
+]
+correct_index = 2
+explanation = "Le robinier faux-acacia est la seule essence européenne naturellement durable en classe 4 (25–40 ans en terre), suivi du châtaignier et du cœur de chêne hors aubier. Hêtre, frêne, bouleau et sapin pourrissent en 2–4 ans au collet."
+
+[[questions]]
+id = "for1-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Carboniser légèrement la pointe d'un piquet en sapin ou en bouleau au feu le rend aussi imputrescible en terre qu'un piquet en robinier faux-acacia."
+answer = false
+explanation = "Faux ! Une croûte carbonisée de 2–3 mm retarde modestement l'attaque initiale, mais les cycles humidité/séchage fissurent vite la couche de charbon et les champignons colonisent le bois tendre en quelques années."
+
+[[questions]]
+id = "for1-q5"
+kind = "order"
+prompt = "Replacez ces 4 étapes clés de la conduite durable d'une ligne de trognes dans le bon ordre chronologique :"
+steps = [
+  "Étêter un jeune feuillu (5–12 cm Ø) hors sève en hiver à 1,80–2,20 m de hauteur",
+  "Laisser pousser les perches 5 à 9 ans en profitant de l'ombre et d'un peu de fourrage d'été en sécheresse",
+  "Recéper en hiver (novembre–février) uniquement une fraction des trognes au-dessus du bourrelet",
+  "Valoriser les tronçons en bois de feu/piquets (séchés 18–24 mois) et broyer frais les rameaux < 7 cm en BRF"
+]
+explanation = "On forme jeune hors sève, on échelonne les coupes hivernales tous les 5–9 ans (jamais en période de nidification mars–juillet) et on valorise toute la biomasse sans rien gaspiller."

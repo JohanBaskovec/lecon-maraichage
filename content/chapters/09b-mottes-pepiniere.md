@@ -13,7 +13,37 @@ En **motte pressée** (un simple cube de terreau humide compacté à la main ave
 
 Résultat : quand vous posez la motte dans votre planche de 80 cm, des centaines de pointes racinaires actives sont déjà prêtes sur les quatre faces et démarrent **le jour même**, sans stress de transplantation ni déchet plastique.
 
-{{svg:motte-pressee-air-pruning}}
+:::cartes id=motte-pressee-air-pruning cols=2
+@titre Godet plastique contre motte pressée : pourquoi l'auto-cernage accélère la reprise
+@soustitre Une simple lame d'air autour du cube de terreau supprime le chignon racinaire et élimine 100 % des pots plastiques.
+
+---
+image: carte-pepiniere-godet-chignon.webp
+alt: Coupe d'un jeune plant de laitue en godet plastique montrant ses racines enroulées en spirale serrée contre la paroi étanche en formant un chignon racinaire
+badge: Chignon racinaire
+ton: terracotta
+titre: 1. Godet plastique à paroi étanche
+meta: Racines en spirale · reprise ralentie au repiquage
+
+- **Mécanisme** : au contact de la paroi plastique lisse et imperméable, les racines continuent de pousser en tournant en rond jusqu'à former un **chignon racinaire**.
+- **Conséquence au jardin** : après repiquage, le plant met souvent **10 à 15 jours** à démêler ses racines avant d'explorer la planche.
+- **Contrainte** : pots à nettoyer, stocker et renouveler au fil des saisons (déchets plastiques).
+
+---
+image: carte-pepiniere-motte-pressee.webp
+alt: Coupe d'un jeune plant de laitue dans une motte pressée carrée posée sur un plateau en bois à claire-voie montrant des racines ramifiées en brosse dense stoppées au contact de l'air
+badge: Auto-cernage (air-pruning)
+ton: forest
+titre: 2. Motte pressée sur claire-voie
+meta: Zéro plastique · reprise immédiate en pleine terre
+
+- **Mécanisme** : dès qu'une pointe racinaire atteint la **lame d'air** sur les faces extérieures, elle stoppe net son allongement (**auto-cernage à l'air**).
+- **Ramification en brosse** : ce signal hormonal déclenche aussitôt l'émission de **dizaines de racines secondaires** actives à l'intérieur du cube.
+- **Conséquence au jardin** : zéro stress de transplantation — des centaines de pointes racinaires démarrent **le jour même**, avec **zéro déchet plastique**.
+
+===
+**Formats repères** : mini-mottes de **3,5–4 cm** (laitues, betteraves, oignons, basilic, choux précoces) et mottes de **5 cm** (tomates, courges, concombres) en substrat sans tourbe (60 % terreau fin / 30 % compost mûr tamisé / 10 % terre argilo-limoneuse).
+:::
 
 :::retenir Les deux tailles qui couvrent 95 % du potager
 - **Mini-mottes de 3,5 à 4 cm** : laitues, épinards, betteraves, oignons, fenouils, persil, basilic, choux précoces.

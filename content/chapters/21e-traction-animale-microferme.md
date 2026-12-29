@@ -1,4 +1,4 @@
-Entre le tout-manuel (parfait sous 2 000 m²) et le tracteur agricole (souvent surdimensionné et coûteux sous 1,5 ha — [Ch. 16.6](/cours/mecanisation-automatisation-couts)), une troisième voie fascine de nombreux maraîchers bio : **la traction animale moderne** avec un âne ou un cheval de trait léger. Silencieuse, non fossile, respectueuse du sol vivant et productrice de fumier… elle est pourtant l'un des choix les plus exigeants techniquement et humainement. Voici la réalité complète, **sans caricature ni romantisme**.
+Entre le tout-manuel (parfait sous 2 000 m²) et le tracteur agricole (souvent surdimensionné et coûteux sous 1,5 ha — [Ch. 21.6](/cours/mecanisation-automatisation-couts)), une troisième voie fascine de nombreux maraîchers bio : **la traction animale moderne** avec un âne ou un cheval de trait léger. Silencieuse, non fossile, respectueuse du sol vivant et productrice de fumier… elle est pourtant l'un des choix les plus exigeants techniquement et humainement. Voici la réalité complète, **sans caricature ni romantisme**.
 
 {{figure:traction-animale-outils-maraichage.webp|Planche 1 — La traction animale maraîchère moderne : cheval de trait léger équipé d'un collier ergonomique tirant un porte-outils sur roues (type Kassine) dans les passe-pieds, et âne maraîcher au buttage sur petite surface.|Illustration naturaliste d'un cheval de trait avec porte-outils maraîcher binant entre rangs et d'un âne maraîcher au buttage}}
 
@@ -38,12 +38,12 @@ Un motoculteur ou un tracteur s'éteint d'un tour de clé en novembre et ne coû
 - **Le temps de soins & d'attelage** : compter 20 à 30 minutes pour préparer, brosser, curer les pieds et atteler avant 1 à 2 heures de travail, puis 20 minutes pour dételer et soigner — **non rentable pour une mini-parcelle de 300 m²** !
 - **L'emprise foncière cachée** : il faut **1 à 1,5 ha de prairie** (clôturée, abritée, avec eau) pour nourrir un cheval (et **un compagnon** — jamais un équidé seul !). Si vous n'avez que 2 000 m² au total, la traction animale propre n'est pas réaliste : mieux vaut faire appel à un **prestataire local en traction animale** deux fois par an !
 - **La courbe d'apprentissage** : on ne « pilote » pas un cheval comme une machine. Il faut impérativement se former (CS Utilisateur de Chevaux Attelés, stages Prommata / SFET / Hippotese / IFCE) avant d'atteler seul près de légumes fragiles.
-- **La santé & le pied** : parage ou ferrure toutes les 6 à 8 semaines, dentiste équin annuel, suivi parasitaire par **coproscopie** (pour éviter les vermifuges systématiques toxiques pour le sol — [Ch. 21.1](/cours/fumiers-et-amendements-animaux)).
+- **La santé & le pied** : parage ou ferrure toutes les 6 à 8 semaines, dentiste équin annuel, suivi parasitaire par **coproscopie** (pour éviter les vermifuges systématiques toxiques pour le sol — [Ch. 25.1](/cours/fumiers-et-amendements-animaux)).
 
 :::terrain Quand la traction animale est-elle vraiment le bon choix ?
 - **Surface maraîchère entre 0,5 et 2 ha** + **au moins 2 à 3 ha de prairie attenante** pour 2 chevaux (ou **1,5 à 2 ha** pour un cheval de trait léger + un âne compagnon).
 - **Envie profonde et durable de travailler avec l'animal** (pas seulement une posture écologique théorique : si le soin quotidien devient une corvée, la relation échoue vite).
-- **Alternative très maline sur petite ferme (< 0,5 ha)** : recourir à un **prestataire en traction animale** pour 2 ou 3 chantiers lourds par an (décompactage léger, buttage pommes de terre), en gardant l'outillage manuel et électrique léger au quotidien ([Ch. 16.6](/cours/mecanisation-automatisation-couts)).
+- **Alternative très maline sur petite ferme (< 0,5 ha)** : recourir à un **prestataire en traction animale** pour 2 ou 3 chantiers lourds par an (décompactage léger, buttage pommes de terre), en gardant l'outillage manuel et électrique léger au quotidien ([Ch. 21.6](/cours/mecanisation-automatisation-couts)).
 :::
 
 ## Atelier pratique : comparer Traction animale vs Manuel, Batterie & Tracteur

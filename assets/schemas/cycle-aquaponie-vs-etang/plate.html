@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 590px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 590px;
+  background: radial-gradient(ellipse at 50% 48%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.42) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 30px; top: 48px;
+  width: 1100px; height: 495px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 590px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="590">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 590" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#366294"/>
+      </marker>
+      <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3D6B44"/>
+      </marker>
+    </defs>
+
+    <!-- Subtle vertical divider -->
+    <line x1="572" y1="22" x2="572" y2="566" stroke="#D5C8B4" stroke-width="1.2" stroke-dasharray="5 5"/>
+
+    <!-- LEFT : Aquaponie (boucle fermée) -->
+    <!-- Plantes & pH -->
+    <g>
+      <rect x="64" y="14" width="384" height="44" rx="7" fill="rgba(238,244,236,0.96)" stroke="#3D6B44" stroke-width="1.3"/>
+      <text x="256" y="34" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">Légumes-feuilles · compromis pH 6,8–7,0</text>
+      <text x="256" y="51" text-anchor="middle" class="sans" font-size="12.8" fill="#3B593F">Absorbent NO₃⁻ (carences Fe / K / Ca sur fruits)</text>
+    </g>
+
+    <!-- Biofiltre billes d'argile -->
+    <g>
+      <rect x="330" y="218" width="230" height="58" rx="6" fill="rgba(251,243,226,0.96)" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="445" y="238" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">Biofiltre bactérien</text>
+      <text x="445" y="255" text-anchor="middle" class="sans" font-size="12.5" fill="#5C4422">NH₄⁺ → NO₂⁻ (tox.) → NO₃⁻</text>
+      <text x="445" y="270" text-anchor="middle" class="sans" font-size="12" fill="#7A4F10">Nitrosomonas · Nitrobacter</text>
+      <line x1="330" y1="234" x2="326" y2="202" stroke="#B67A22" stroke-width="1.5"/>
+      <circle cx="326" cy="202" r="3.6" fill="#B67A22"/>
+    </g>
+
+    <!-- Siphon cloche / retour oxygéné -->
+    <g>
+      <line x1="165" y1="262" x2="165" y2="336" stroke="#3D6B44" stroke-width="2.4" marker-end="url(#arr-g)"/>
+      <rect x="14" y="278" width="136" height="44" rx="6" fill="rgba(238,244,236,0.95)" stroke="#3D6B44" stroke-width="1.2"/>
+      <text x="82" y="297" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#284A2E">Siphon cloche</text>
+      <text x="82" y="314" text-anchor="middle" class="sans" font-size="12.5" fill="#3B593F">Eau filtrée + O₂</text>
+    </g>
+
+    <!-- Pompe 24/7 -->
+    <g>
+      <line x1="422" y1="408" x2="422" y2="310" stroke="#366294" stroke-width="2.4" marker-end="url(#arr-b)"/>
+      <rect x="334" y="528" width="228" height="48" rx="6" fill="rgba(253,241,237,0.96)" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="448" y="548" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#8C3B2B">⚠ Pompe 24 h/24 requise</text>
+      <text x="448" y="566" text-anchor="middle" class="sans" font-size="12.8" fill="#7F2A1B">2 h de panne = asphyxie !</text>
+      <line x1="444" y1="528" x2="426" y2="486" stroke="#A63F2B" stroke-width="1.5"/>
+      <circle cx="426" cy="486" r="3.8" fill="#A63F2B"/>
+    </g>
+
+    <!-- Bassin poissons -->
+    <g>
+      <rect x="26" y="528" width="280" height="48" rx="6" fill="rgba(238,243,250,0.95)" stroke="#366294" stroke-width="1.2"/>
+      <text x="166" y="548" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2A466D">Poissons · excrétion NH₃/NH₄⁺</text>
+      <text x="166" y="566" text-anchor="middle" class="sans" font-size="12.8" fill="#2A466D">Nourrissage externe quotidien</text>
+      <line x1="166" y1="528" x2="254" y2="462" stroke="#366294" stroke-width="1.5"/>
+      <circle cx="254" cy="462" r="3.8" fill="#366294"/>
+    </g>
+
+    <!-- RIGHT : Étang piscicole extensif -->
+    <g>
+      <rect x="658" y="14" width="388" height="44" rx="7" fill="rgba(238,244,236,0.96)" stroke="#3D6B44" stroke-width="1.3"/>
+      <text x="852" y="34" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">Étang piscicole extensif · 0 W ✓</text>
+      <text x="852" y="51" text-anchor="middle" class="sans" font-size="12.8" fill="#3B593F">Aucune pompe · zéro électricité · tampon thermique</text>
+    </g>
+
+    <!-- Chaîne planctonique -->
+    <g>
+      <rect x="910" y="96" width="232" height="46" rx="6" fill="rgba(250,247,240,0.95)" stroke="#3D6B44" stroke-width="1.2"/>
+      <text x="1026" y="116" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#284A2E">Plancton &amp; herbiers</text>
+      <text x="1026" y="133" text-anchor="middle" class="sans" font-size="12.8" fill="#3B593F">Nourriture &amp; O₂ naturels</text>
+      <line x1="992" y1="142" x2="906" y2="334" stroke="#3D6B44" stroke-width="1.5"/>
+      <circle cx="906" cy="334" r="3.8" fill="#3D6B44"/>
+    </g>
+
+    <!-- Charge extensive -->
+    <g>
+      <rect x="606" y="528" width="246" height="48" rx="6" fill="rgba(251,243,226,0.95)" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="729" y="548" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7A4F10">Carpe · tanche · gardon</text>
+      <text x="729" y="566" text-anchor="middle" class="sans" font-size="12.8" fill="#5C4422">Charge sobre : 150–300 kg/ha</text>
+      <line x1="744" y1="528" x2="795" y2="392" stroke="#B67A22" stroke-width="1.5"/>
+      <circle cx="795" cy="392" r="3.8" fill="#B67A22"/>
+    </g>
+
+    <!-- Fond argileux & assec -->
+    <g>
+      <rect x="876" y="528" width="262" height="48" rx="6" fill="rgba(250,247,240,0.95)" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="1007" y="548" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2D241C">Fond argileux &amp; assec</text>
+      <text x="1007" y="566" text-anchor="middle" class="sans" font-size="12.8" fill="#5A4B3C">Minéralisation périodique (Loi Eau)</text>
+      <line x1="948" y1="528" x2="884" y2="478" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="884" cy="478" r="3.8" fill="#5A4B3C"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

@@ -6,31 +6,82 @@ Vous savez désormais réussir vos semis directs et vos godets — mais en premi
 
 Acheter ses premiers plants bio en avril–mai fait gagner deux mois de pépinière — à condition de ne pas ramener chez soi un plant épuisé qui végétera tout l'été ! Prenez **30 secondes pour inspecter cinq points précis** avant d'acheter :
 
-1. **La silhouette : trapue plutôt que grande !** Un jeune plant de tomate idéal mesure **15 à 20 cm** avec une **tige épaisse, ferme et légèrement velue** et des feuilles rapprochées. Fuyez les plants géants de 40 cm à tige fine et pâle : ils ont filé sous serre surchauffée et casseront au premier coup de vent.
-2. **Zéro fleur ni fruit en petit godet !** C'est le piège classique des rayons de jardinerie : une tomate ou une courgette déjà **en fleurs ou portant un mini-fruit** dans un petit godet de 8 cm est en réalité en **stress de faim et d'étroitesse** — elle a sacrifié ses racines pour se reproduire en urgence. Un plant plus jeune et non fleuri la rattrapera et la dépassera largement en 3 semaines !
-3. **Inspectez discrètement la motte (si le vendeur l'autorise) et le dessous du pot** : des **racines blanches, fines et régulièrement réparties** autour du terreau signent un plant vigoureux. À l'inverse, un paquet compact de **racines brunes qui tournent en spirale serrée** (*chignon racinaire*) indique un plant bloqué depuis trop longtemps dans son godet.
-4. **Retournez une feuille** : vérifiez l'absence de **pucerons** (petits grains verts ou noirs collés sous les jeunes pousses), d'**aleurodes** (minuscules mouches blanches qui s'envolent en secouant le feuillage) ou de taches brunes suspectes. N'introduisez jamais un foyer sur vos planches propres !
-5. **Demandez si le plant est endurci** : un plant élevé sous serre chaude en jardinerie a une cuticule fragile — offrez-lui **3 à 5 jours d'endurcissage** dehors à mi-ombre avant de le planter en plein soleil ([chapitre 5.2](/cours/semis-en-godets)). À l'inverse, les plants d'un **maraîcher ou pépiniériste bio local** (marchés de producteurs, ventes à la ferme, AMAP ou trocs de plants en avril–mai) sont souvent déjà acclimatés en extérieur et issus de variétés adaptées à votre climat !
+:::cartes id=choisir-plant-bio-marche cols=2
+@titre Choisir un bon plant bio au marché ou en jardinerie
+@soustitre 5 vérifications visuelles en 30 secondes pour éviter les plants stressés, filés ou bloqués en chignon.
 
-{{schema:choisir-plant-bio-marche}}
+---
+image: carte-plant-bio-bon.webp
+alt: Jeune plant de tomate bio trapu de 15–20 cm à tige épaisse, feuillage vert franc sans fleurs et motte aux racines blanches fines
+badge: Le bon plant bio
+ton: forest
+titre: Plant trapu & racines blanches
+meta: 15–20 cm · zéro fleur en petit godet
+
+- **Feuillage dense vert franc** : feuilles rapprochées, **aucune fleur ni mini-fruit** dans un petit godet de 8–9 cm.
+- **Tige trapue (15–20 cm)** : épaisse, ferme, légèrement velue et courte.
+- **Motte à racines blanches** : fines, saines et bien réparties sans tourner en boule serrée au fond.
+
+---
+image: carte-plant-bio-eviter.webp
+alt: Jeune plant de tomate à éviter : tige longue pâle et filée, fleurs et fruit prématurés, pucerons sous la feuille et chignon racinaire brun
+badge: À éviter
+ton: terracotta
+titre: Plant stressé, filé ou bloqué
+meta: Signes de faim, d'étroitesse ou de parasites
+
+- **Fleurs / fruit prématurés** : signe de stress dans un pot trop étroit — un plant plus jeune et non fleuri le rattrapera en 3 semaines !
+- **Revers des feuilles infesté** : retournez toujours une feuille pour vérifier l'absence de **pucerons**, d'**aleurodes** (mouches blanches) ou de taches brunes.
+- **Tige fine pâle & chignon brun** : plant filé sous serre chaude et racines brunes en spirale serrée.
+
+===
+**5ᵉ réflexe avant d'acheter : demandez si le plant est endurci !** Les plants d'un **maraîcher ou pépiniériste bio local** (marchés, ventes à la ferme, AMAP, trocs) sont souvent déjà acclimatés dehors ; en jardinerie couverte, offrez **3 à 5 jours d'endurcissage** à mi-ombre avant de planter au soleil ([chapitre 5.2](/cours/semis-en-godets)).
+:::
 
 ## Planter tubercules, caïeux et bulbilles : pomme de terre, ail, oignon & échalote
 
 Tous les légumes ne démarrent pas d'une graine ni d'un godet ! Dès votre première saison, trois incontournables se plantent directement sous forme d'organes de réserve — chacun obéissant à quelques règles botaniques simples mais décisives :
 
-- **La pomme de terre (*Solanum tuberosum*, Solanacée — tubercule)** :
-  - Achetez toujours des **plants certifiés bio** (jamais de pommes de terre alimentaires de supermarché, souvent traitées contre la germination ou porteuses de virus et de mildiou).
-  - **Pré-germination en clayettes** : 3 à 4 semaines avant de planter, disposez vos tubercules sur une seule couche dans une cagette ou boîte à œufs, **à la lumière fraîche (10–15 °C)** pour obtenir des **germes courts (1–2 cm), trapus et vert-violacé** *(contrairement aux longs germes blancs cassants qui filent dans le noir)*.
-  - **Plantation** : dès que la terre atteint **8–10 °C** (mars–avril selon climat, à l'abri des fortes gelées — les jeunes feuilles gèlent dès 0 °C), posez les tubercules **germes vers le haut à 10–12 cm de profondeur**, espacés de **35–40 cm** sur 2 rangs par planche de 80 cm. La pomme de terre apprécie le compost bien mûr, mais **jamais de fumier frais** (qui favorise la gale commune, *Streptomyces scabiei*, ex-*S. scabies*). Dès que le feuillage atteint 20 cm, **buttez** les pieds pour protéger les futurs tubercules de la lumière ([chapitres 6.2](/cours/tuteurage-taille-irrigation) et [13.1](/cours/maitrise-solanacees)) !
-- **L'ail (*Allium sativum*, Amaryllidacée — caïeu)** :
-  - Choisissez des **plants certifiés sains** et sélectionnez les **plus gros caïeux extérieurs** de la tête (plus riches en réserves).
-  - Plantez chaque caïeu **pointe vers le haut** (plateau racinaire plat vers le bas), pointe à **2–3 cm sous la surface** (ou **affleurante sur une petite butte / billon drainant** en terre argileuse !), espacés de **12–15 cm** (3 rangs sur 80 cm).
-  - **Saison** : **octobre à décembre** pour l'ail blanc ou violet (qui a besoin du froid hivernal pour se diviser en 8 à 12 gousses), ou **février–mars** pour l'ail rose de printemps. **Zéro compost frais, zéro fumier frais et zéro eau stagnante** (sinon pourriture garantie).
-- **L'oignon (*Allium cepa* — bulbille) et l'échalote (*Allium cepa* var. *aggregatum*, ou *A. oschaninii* pour l'échalote grise — bulbe/caïeu)** *(Amaryllidacées)* :
-  - Plantez en **mars–avril** sur terre ressuyée pour les bulbilles d'oignons de printemps et les échalotes roses/jaunes (dès **février–mars** en climat doux), mais **à l'automne (octobre–novembre)** pour l'**échalote grise (*A. oschaninii*)** qui a besoin du froid hivernal — toujours **pointe affleurant tout juste la surface** (0,5–1 cm max), tous les **10–12 cm** pour l'oignon (15–18 cm pour l'échalote), sur 3 à 4 rangs par planche de 80 cm.
-  - **Astuce scientifique cruciale — triez vos bulbilles d'oignons** : gardez uniquement les **petits calibres fermes (10–16 mm)** pour l'oignon de garde ! Les gros calibres (**> 18–20 mm**) subissent facilement une **vernalisation** (induction florale) lors des nuits fraîches de printemps et montent vite en fleurs au lieu de faire un bulbe de conservation ([chapitre 13.2](/cours/maitrise-racines-alliacees)) — consommez les plus gros en jeunes oignons frais ! Là encore : **zéro compost frais ni fumier frais**, et arrêtez l'arrosage dès que le feuillage jaunit et se couche.
+:::cartes id=planter-tubercules-bulbes cols=3
+@titre Planter tubercules, caïeux & bulbilles
+@soustitre Ni graines ni godets : le bon sens, la bonne profondeur et le bon calibre — jamais de fumier frais !
 
-{{schema:planter-tubercules-bulbes}}
+---
+image: carte-tubercule-pdt.webp
+alt: Coupe de sol aquarelle d'un tubercule de pomme de terre planté germes courts vers le haut comparé à un tubercule aux longs germes blancs filés
+badge: Tubercule
+ton: ochre
+titre: 1. Pomme de terre (*Solanum tuberosum*)
+meta: Mars–avril (sol ≥ 8–10 °C, hors fortes gelées)
+
+- **Pré-germination** : 3–4 sem. en clayette à la **lumière fraîche (10–15 °C)** pour obtenir des **germes courts (1–2 cm), trapus et vert-violacé** *(éviter les longs germes blancs cassants qui filent dans le noir)*.
+- **Plantation** : **plants certifiés bio** uniquement (jamais alimentaires de supermarché), **germes vers le haut à 10–12 cm**, tous les **35–40 cm** (2 rangs / 80 cm).
+- **Soin** : compost mûr OK, **jamais de fumier frais** (gale commune, *Streptomyces scabiei*) ; **buttez** dès 20 cm de feuillage ([chapitres 6.2](/cours/tuteurage-taille-irrigation) & [13.1](/cours/maitrise-solanacees)).
+
+---
+image: carte-tubercule-ail.webp
+alt: Coupe de sol aquarelle d'un caïeu d'ail planté pointe vers le haut sur petite butte drainante
+badge: Caïeu extérieur
+ton: slate
+titre: 2. Ail (*Allium sativum*)
+meta: Oct.–déc. (blanc/violet) · fév.–mars (rose)
+
+- **Sélection** : plants certifiés sains ; choisissez les **plus gros caïeux extérieurs** de la tête.
+- **Plantation** : **pointe vers le haut** (plateau plat en bas) à **2–3 cm sous terre** *(affleurante sur petite butte / billon drainant en terre argileuse)*, tous les **12–15 cm** (3 rangs / 80 cm).
+- **Froid & sol** : l'ail blanc/violet a besoin du froid hivernal pour se diviser en 8–12 gousses. **Zéro compost frais, zéro fumier frais et zéro eau stagnante**.
+
+---
+image: carte-tubercule-oignon.webp
+alt: Coupe de sol aquarelle comparant un petit bulbille d'oignon idéal (10–16 mm) et un gros bulbille (> 18–20 mm) plantés pointe affleurante
+badge: Bulbille
+ton: terracotta
+titre: 3. Oignon & échalote
+meta: Mars–avril (fév.–mars doux ; oct.–nov. échalote grise)
+
+- **Plantation** : enfoncez **pointe affleurant tout juste la surface (0,5–1 cm max)**, tous les **10–12 cm** (15–18 cm pour l'échalote), 3–4 rangs / 80 cm *(l'**échalote grise**, A. oschaninii, se plante à l'automne)*.
+- **Triez vos calibres** : gardez les **petits calibres fermes (10–16 mm)** pour la garde ! Les gros (**> 18–20 mm**) vernalisent au froid printanier et montent en fleurs ([chapitre 13.2](/cours/maitrise-racines-alliacees) — mangez-les en oignons frais).
+- **Sol & eau** : **zéro compost frais ni fumier**, stoppez l'arrosage dès que le feuillage jaunit et se couche.
+:::
 
 ## Le panier express des 8 légumes « victoire garantie » dès l'Année 1
 
@@ -53,23 +104,80 @@ En Année 1, mieux vaut réussir magnifiquement **6 à 8 espèces simples** que 
 
 ## Le kit de survie des 15 premiers jours (ravageurs, météo & arrosage)
 
-C'est le moment le plus frustrant de tout débutant : vos premières laitues et radis lèvent enfin… et **disparaissent en une seule nuit pluvieuse !** Avant même d'arriver aux chapitres détaillés sur le paillage ([chapitre 6.1](/cours/pailler-et-arroser)) et les auxiliaires ([chapitre 7.1](/cours/auxiliaires-et-prevention)), appliquez ces **quatre réflexes immédiats** dès le jour du semis ou du repiquage :
+C'est le moment le plus frustrant de tout débutant : vos premières laitues et radis lèvent enfin… et **disparaissent en une seule nuit pluvieuse !** Avant même d'arriver aux chapitres détaillés sur le paillage ([chapitre 6.1](/cours/pailler-et-arroser)) et les auxiliaires ([chapitre 7.1](/cours/auxiliaires-et-prevention)), sachez identifier le coupable en 5 secondes et poser aussitôt la parade bio adaptée :
 
-1. **Face aux limaces (ennemi n° 1 sur paillis et jeunes plants)** :
-   - **Écartez le paillage de 5 cm autour des jeunes tiges et des rangs qui lèvent** : la paille humide collée au pied sert de garde-manger et d'abri de jour aux limaces.
-   - **Sortie express à la lampe frontale** 1 heure après la tombée de la nuit lors des soirées humides : 5 minutes de ramassage divisent la pression par 5 !
-   - **Planche-piège gratuite** : posez une simple planchette de bois ou une tuile humide au bord de la planche — les limaces s'y réfugient à l'aube et se récoltent d'un geste le matin.
-   - **En cas de forte invasion printanière** : quelques granulés de **phosphate ferrique** (*utilisable en agriculture biologique*, bien moins nocif que le métaldéhyde interdit en bio et au jardin amateur en France, à doser très parcimonieusement autour des jeunes semis sensibles).
-2. **Face aux merles, pigeons et chats gratteurs** :
-   - Les oiseaux fouillent la terre fraîche à la recherche de vers et déterrent les graines de pois/haricots ; les chats grattent les planches finement ratissées. Posez simplement **quelques branchages (noisetier, ronce sèche)** ou un **filet léger posé souple sur arceaux** le temps que les pousses atteignent 8–10 cm.
-3. **Face au coup de sec de midi ou à la gelée surprise** :
-   - Un jeune plant fraîchement repiqué apprécie une **ombre légère 48 heures** (cagette ajourée retournée) si le soleil tape fort en mai ; en cas de nuit claire menaçant de geler, posez un **voile P17** le soir ([chapitre 5.2](/cours/semis-en-godets)).
-4. **Distinguer une limace d'un autre coupable en 5 secondes** :
-   - **Feuilles découpées irrégulièrement + traînées de mucus brillant** = limaces/escargots.
-   - **Minuscules trous ronds en « passoire » sur radis/choux par temps chaud et sec** = altises (arrosez finement le feuillage ou posez un filet maille fine 0,4–0,6 mm).
-   - **Tige intacte mais étranglée et pliée net au ras du terreau** = fonte des semis (excès d'eau en godet).
+:::cartes id=kit-survie-accidents cols=3
+@titre A. Reconnaître les 3 accidents des jeunes pousses en 5 secondes
+@soustitre Un coup d'œil sur les feuilles et le collet évite de traiter au hasard.
 
-{{schema:kit-survie-quinze-jours}}
+---
+image: carte-survie-limaces.webp
+alt: Jeune laitue aux feuilles découpées irrégulièrement entourée de traînées de mucus brillant et d'une limace
+badge: Accident 1
+ton: terracotta
+titre: 1. Limaces & escargots (nuit humide)
+meta: Feuilles découpées + traînées de mucus brillant
+
+Ennemi n° 1 sur paillis humide et jeunes semis au printemps : elles opèrent de nuit et se cachent à l'aube.
+
+---
+image: carte-survie-altises.webp
+alt: Jeunes feuilles de radis criblées de minuscules trous ronds en passoire avec petits coléoptères sauteurs noirs
+badge: Accident 2
+ton: ochre
+titre: 2. Altises (temps chaud & sec)
+meta: Minuscules trous ronds en « passoire »
+
+Petits coléoptères sauteurs qui criblent radis, navets, roquette et choux par temps sec.
+
+---
+image: carte-survie-fonte.webp
+alt: Jeunes plants en godet de terre cuite dont les tiges sont étranglées et pliées net au ras du terreau détrempé
+badge: Accident 3
+ton: slate
+titre: 3. Fonte des semis (godets trop humides)
+meta: Tige étranglée et pliée net au ras du terreau
+
+Provoquée par *Pythium* ou *Rhizoctonia* en terreau saturé d'eau : arrosez toujours par le bas puis égouttez !
+:::
+
+:::cartes id=kit-survie-quinze-jours cols=3
+@titre B. Les 3 parades bio immédiates (dès le jour du semis ou repiquage)
+@soustitre Des gestes préventifs simples qui divisent les pertes par cinq dès la première quinzaine.
+
+---
+image: carte-survie-parade-limaces.webp
+alt: Jeune laitue entourée d'un cercle de terre nue de 5 cm dégageant le paillis avec une planche-piège en bois posée à côté
+badge: Parade 1
+ton: forest
+titre: Anti-limaces : cercle nu + planche-piège
+meta: 5 min à la lampe frontale le soir humide
+
+- **Écartez le paillis sur 5 cm** autour des jeunes collets et posez une **planche-piège** (ou tuile humide) à relever au matin.
+- En cas de forte invasion : **phosphate ferrique** utilisable en bio (à dose fine, jamais de métaldéhyde).
+
+---
+image: carte-survie-parade-filet.webp
+alt: Filet souple posé sur arceaux protégeant un semis de jeunes pousses face à un merle
+badge: Parade 2
+ton: forest
+titre: Anti-oiseaux, chats & altises : filet souple
+meta: Branchages ou filet sur arceaux (jusqu'à 8–10 cm)
+
+- **Merles, pigeons & chats** : posez quelques branchages (noisetier, ronce sèche) ou un filet léger sur arceaux.
+- **Altises** : **filet maille fine 0,4–0,6 mm** (ou arrosage fin régulier du feuillage sur radis).
+
+---
+image: carte-survie-parade-voile.webp
+alt: Cagette en bois ajourée retournée pour ombrer un jeune plant et voile de forçage P17 posé sur arceaux
+badge: Parade 3
+ton: forest
+titre: Anti-soleil brûlant & gelée surprise
+meta: Cagette 48 h · voile P17 la nuit sous +3 °C
+
+- **Coup de sec de midi** : une **cagette ajourée retournée 48 h** protège un plant fraîchement repiqué.
+- **Gelée tardive** : posez un **voile P17** le soir sur arceaux ([chapitre 5.2](/cours/semis-en-godets)).
+:::
 
 ### À quelle fréquence arroser pendant vos 2 premières semaines ?
 
@@ -85,13 +193,57 @@ Avant de maîtriser tout le pilotage estival au [chapitre 6.1](/cours/pailler-et
 
 Récolter au bon stade et avec le bon geste double littéralement votre production — et transforme le goût dans l'assiette :
 
-- **Le meilleur moment : tôt le matin (avant 9 h)** : après la fraîcheur de la nuit, les feuilles et racines sont gorgées d'eau (*turgescence maximale*) — vos salades et radis restent croquants trois fois plus longtemps qu'une cueillette en plein cagnard de 15 h !
-- **Laitues à couper, épinards, blettes, roquette** : **n'arrachez pas toute la plante !** Cueillez ou coupez aux ciseaux uniquement les **feuilles extérieures les plus grandes** en laissant le **cœur central intact** : la plante fabrique aussitôt de nouvelles feuilles pendant 4 à 8 semaines.
-- **Radis** : cueillez-les dès qu'ils atteignent **1,5 à 2 cm de diamètre** (3–4 semaines) — trop vieux ou assoiffés, ils deviennent creux et piquants.
-- **Haricots verts & courgettes** : **plus vous cueillez jeune, plus la plante produit !** Récoltez les haricots à deux mains tous les **2 à 3 jours** (avant que les grains ne bossellent la gousse) et les courgettes vers **15–20 cm** (au sécateur ou couteau propre, jamais en arrachant la tige) : si vous laissez une courgette devenir une massue de 2 kg, la plante estime avoir accompli sa reproduction et stoppe ses nouvelles fleurs !
-- **Lavage simple avant la table** : frottez et rincez abondamment les légumes crus poussant au ras du sol (salades, radis, fraises) sous l'eau courante ([chapitre 1.3](/cours/chimie-vie-du-sol)).
+:::cartes id=gestes-premiere-cueillette cols=2
+@titre Les 4 bons gestes de première cueillette
+@soustitre Cueillir tôt le matin (avant 9 h, turgescence maximale) et au bon calibre prolonge la récolte pendant des semaines.
 
-{{schema:gestes-premiere-cueillette}}
+---
+image: carte-cueillette-laitue.webp
+alt: Main coupant aux ciseaux les grandes feuilles extérieures d'une laitue à couper en laissant le cœur central intact
+badge: Feuille à feuille
+ton: forest
+titre: 1. Laitue à couper, épinard, blette
+meta: 3–4 repousses sur 4 à 8 semaines
+
+- Coupez aux ciseaux uniquement les **grandes feuilles extérieures**.
+- **Laissez le cœur central intact** — n'arrachez jamais le pied entier !
+
+---
+image: carte-cueillette-radis.webp
+alt: Comparaison aquarelle entre un radis croquant récolté à 1,5–2 cm et un vieux radis trop gros creux et piquant
+badge: 3–4 semaines
+ton: terracotta
+titre: 2. Radis de 18 jours
+meta: Calibre idéal : 1,5–2 cm de diamètre
+
+- Récoltez jeune et arrosez régulièrement : trop vieux ou assoiffés, ils deviennent **creux et piquants**.
+- *Astuce zéro déchet* : les fanes fraîches se cuisinent en pesto ou en soupe !
+
+---
+image: carte-cueillette-haricot.webp
+alt: Deux mains cueillant des haricots verts fins : une main tient la tige tandis que l'autre pince le pédoncule
+badge: Tous les 2–3 jours
+ton: forest
+titre: 3. Haricot vert nain
+meta: Gousses fines avant que les grains ne bossellent
+
+- **Cueillez à deux mains** : une main tient la tige, l'autre pince le pédoncule pour ne pas arracher le plant.
+- Plus vous cueillez jeune et souvent, plus la plante refleurit !
+
+---
+image: carte-cueillette-courgette.webp
+alt: Main coupant net au sécateur le pédoncule d'une jeune courgette de 15–20 cm à côté d'une courgette massue trop grosse
+badge: 15–20 cm
+ton: ochre
+titre: 4. Courgette
+meta: Coupée jeune au sécateur (jamais arrachée)
+
+- **Coupez net le pédoncule au sécateur** ou au couteau propre : peau tendre et zéro graine dure.
+- Ne laissez jamais grossir une **massue de 2 kg** : la plante estimerait sa reproduction accomplie et stopperait ses nouvelles fleurs !
+
+===
+**Réflexe fraîcheur & hygiène** : cueillez **tôt le matin (avant 9 h)** quand les tissus sont gorgés d'eau, puis **frottez et rincez abondamment sous l'eau courante** tous les légumes crus poussant au ras du sol ([chapitre 1.3](/cours/chimie-vie-du-sol)).
+:::
 
 ## Atelier interactif : au marché bio & dans vos 15 premiers jours
 

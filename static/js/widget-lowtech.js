@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-lowtech",
   exerciseId: "atelier-lowtech",
-  kicker: "Atelier low-tech • Chapitre 20.1",
+  kicker: "Atelier low-tech • Chapitre 23.1",
   heading: "Concevoir abris, poste de lavage et chambre froide économes",
   tablistLabel: "Choisir une infrastructure",
   tabPrefix: "Cas",

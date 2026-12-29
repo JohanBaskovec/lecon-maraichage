@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 29.7 — Phytoépuration domestique, eaux grises & SPANC"
+intro = "Cinq questions techniques et réglementaires sur la biologie des filtres plantés de roseaux, les deux filières françaises, la chasse à auget et la conformité SPANC."
+
+[[questions]]
+id = "phyto-q1"
+kind = "choice"
+image = "phytoepuration-habitat-roseaux.webp"
+prompt = "Dans un filtre planté de roseaux domestique, qui réalise plus de 90 % de l'épuration biologique des pollutions organiques (DBO₅/DCO) et de la nitrification (NH₄⁺ → NO₃⁻) ?"
+options = [
+  "Uniquement les feuilles des roseaux qui absorbent directement toutes les graisses et bactéries",
+  "Les milliards de bactéries aérobies et anoxiques fixées en biofilm sur les graviers lavés ; les roseaux décolmatent mécaniquement la surface grâce au vent et oxygènent la rhizosphère",
+  "Le rayonnement UV du soleil traversant les 80 cm de graviers",
+  "La géomembrane EPDM au fond du bassin"
+]
+correct_index = 1
+explanation = "Les plantes ne « digèrent » pas la pollution à elles seules : le cœur épurateur est le biofilm bactérien fixé sur le gravier siliceux lavé, maintenu vivant et non colmaté par l'oscillation mécanique des roseaux dans le vent et l'oxygène de leurs racines."
+
+[[questions]]
+id = "phyto-q2"
+kind = "choice"
+prompt = "À quoi sert une chasse à auget basculant (ou un siphon auto-amorçant) en entrée d'un filtre planté vertical ?"
+options = [
+  "À broyer électriquement les matières solides 24 h/24",
+  "À accumuler 60 à 150 L puis les lâcher d'un coup en bâchée sans électricité, pour inonder uniformément toute la surface du lit et aspirer de l'oxygène frais derrière l'eau (effet piston)",
+  "À mélanger les eaux pluviales de toiture avec les eaux usées de la maison",
+  "À remplacer totalement l'alternance des casiers"
+]
+correct_index = 1
+explanation = "Un mince filet continu colmate le gravier sur les 30 premiers centimètres. La chasse à auget / siphon fonctionne à 0 W par gravité (si dénivelé ~1,2–1,8 m) et répartit chaque bâchée sur 100 % du casier tout en renouvelant l'O₂ du massif."
+
+[[questions]]
+id = "phyto-q3"
+kind = "choice"
+image = "phytoepuration-habitat-roseaux.webp"
+prompt = "En filière « eaux totales » (WC à chasse d'eau + eaux grises) sur un filtre planté français classique à 2 étages, quelle affirmation est exacte ?"
+options = [
+  "Il faut obligatoirement installer une grande fosse septique vidangée tous les 2 ans avant les roseaux",
+  "Aucune fosse septique n'est nécessaire : le 1ᵉʳ étage vertical est divisé en 3 casiers alternés (3,5 j d'alimentation / 7 j de repos) qui compostent les boues en surface en milieu aérobie",
+  "On utilise du gravier calcaire concassé non lavé pour faire des économies",
+  "La taille du filtre se calcule uniquement sur le nombre actuel d'occupants du foyer"
+]
+correct_index = 1
+explanation = "Le modèle français eaux totales reçoit les eaux brutes sans fosse septique grâce à ses 3 casiers alternés (3,5 j / 7 j de repos). Le dimensionnement réglementaire se base toujours sur le nombre de pièces principales (EH), avec des graviers roulés lavés NON calcaires."
+
+[[questions]]
+id = "phyto-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : On peut raccorder sans problème les gouttières d'eau de pluie de la toiture sur son filtre planté de roseaux pour « rincer » les graviers lors des orages."
+answer = false
+explanation = "Faux ! Un orage d'été enverrait 2 000 à 4 000 L en quelques minutes, lessivant le biofilm bactérien et noyant la phytoépuration. Les eaux pluviales doivent rester 100 % séparées (et récupérées au potager !)."
+
+[[questions]]
+id = "phyto-q5"
+kind = "order"
+prompt = "Replacez dans le bon ordre chronologique les 4 étapes obligatoires pour réussir un projet de phytoépuration conforme au SPANC en France :"
+steps = [
+  "Faire réaliser une étude de sol & définition de filière (perméabilité Porchet, pente, calcul EH) par un bureau d'études indépendant",
+  "Déposer le dossier de conception au SPANC et obtenir son avis favorable écrit AVANT tout coup de pelle",
+  "Construire la filière (EPDM, graviers roulés lavés non calcaires, drains, cheminées, chasse à auget) et faire valider le contrôle « tranchée ouverte » par le SPANC",
+  "Assurer l'entretien simple régulier : alternance des vannes (3,5–7 j), faucardage annuel exporté en fin d'hiver et zéro produits toxiques/lingettes"
+]
+explanation = "Étude de sol → avis préalable écrit du SPANC → contrôle de bonne exécution tranchée ouverte → entretien régulier (alternance + faucardage) garantissent conformité légale et 30 ans de tranquillité."

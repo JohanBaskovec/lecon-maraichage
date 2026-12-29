@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-xeric",
   exerciseId: "atelier-xeric",
-  kicker: "Atelier climat chaud & sec • Chapitre 17.2",
+  kicker: "Atelier climat chaud & sec • Chapitre 18.2",
   heading: "Concevoir un potager résilient sous canicule et sécheresse",
   tablistLabel: "Choisir un scénario climat sec",
   tabPrefix: "Cas",

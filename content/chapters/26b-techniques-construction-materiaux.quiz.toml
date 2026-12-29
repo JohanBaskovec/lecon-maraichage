@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 29.2 — Techniques de construction, matériaux & isolation"
+intro = "Cinq questions de physique du bâtiment pour maîtriser λ, R, déphasage d'été, perspirance 5:1 et pièges constructifs."
+
+[[questions]]
+id = "bat-q1"
+kind = "choice"
+image = "techniques-construction-chantier.webp"
+prompt = "Quelle est la résistance thermique R d'un mur isolé avec 20 cm (0,20 m) de fibre de bois dont la conductivité vaut λ = 0,040 W/(m·K) ?"
+options = [
+  "R = 0,008 m²·K/W",
+  "R = 0,20 m²·K/W",
+  "R = 5,0 m²·K/W",
+  "R = 8,0 m²·K/W"
+]
+correct_index = 2
+explanation = "R = épaisseur (en m) / λ = 0,20 / 0,040 = 5,0 m²·K/W. Plus λ est petit, plus la résistance thermique R est grande !"
+
+[[questions]]
+id = "bat-q2"
+kind = "choice"
+image = "techniques-construction-chantier.webp"
+prompt = "Pourquoi choisit-on souvent la fibre de bois dense, la ouate de cellulose ou la paille plutôt qu'un isolant synthétique léger en combles ou murs ?"
+options = [
+  "Parce qu'elles ont un déphasage thermique nettement supérieur (10–16 h selon densité/épaisseur contre 3–5 h pour 20 cm de laine légère), retardant l'onde de chaleur estivale jusqu'à la nuit",
+  "Parce que leur conductivité λ est 5 fois meilleure que celle du polyuréthane (PIR)",
+  "Parce qu'elles sont totalement insensibles à une immersion prolongée dans l'eau",
+  "Parce qu'elles ne nécessitent aucun frein-vapeur ni pare-pluie"
+]
+correct_index = 0
+explanation = "La densité et la chaleur spécifique des isolants biosourcés freinent la propagation de la chaleur d'été : le pic de 14 h n'atteint l'intérieur que la nuit, quand on peut rafraîchir en ventilant."
+
+[[questions]]
+id = "bat-q3"
+kind = "choice"
+prompt = "Dans une paroi perspirante saine (ossature bois, paille ou pierre), quelle règle simple régit la perméabilité à la vapeur d'eau (valeur Sd) ?"
+options = [
+  "Poser un film plastique 100 % étanche à l'extérieur et du plâtre ouvert à l'intérieur",
+  "Règle 5:1 : Sd intérieur ≥ 5 × Sd extérieur, afin que toute vapeur entrée côté chaud puisse s'évacuer librement vers l'extérieur",
+  "Mettre systématiquement du ciment Portland sur les murs en terre crue ou en pierre",
+  "L'ordre des couches n'a aucune importance physique"
+]
+correct_index = 1
+explanation = "Si l'extérieur est plus étanche à la vapeur que l'intérieur (ex. ciment ou polystyrène sur terre crue/pierre), la vapeur d'eau se bloque et condense dans le mur, le dégradant durablement."
+
+[[questions]]
+id = "bat-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un container maritime en acier constitue généralement la solution la plus économique et la plus simple à isoler pour construire une maison confortable."
+answer = false
+explanation = "Faux ! L'acier conduit la chaleur ~350 à 400× plus que le bois (et > 1 200× plus qu'un isolant : ponts thermiques et condensation majeurs), le plafond standard est bas, chaque ouverture exige des soudures de renfort, et le coût final rejoint souvent celui d'une vraie ossature bois."
+
+[[questions]]
+id = "bat-q5"
+kind = "order"
+prompt = "Replacez ces 4 étapes clés d'un chantier de maison dans l'ordre chronologique correct :"
+steps = [
+  "Étude de sol géotechnique (G1/G2) et terrassement avec sauvegarde de la terre végétale",
+  "Fondations hors gel, soubassement étanche (coupure capillaire) et plancher bas",
+  "Structure porteuse, charpente, couverture et menuiseries (hors d'eau / hors d'air)",
+  "Isolation continue, frein-vapeur étanche à l'air, réseaux techniques et finitions"
+]
+explanation = "On ne pose jamais d'isolant ni de cloisons avant d'avoir une structure solidement fondée puis parfaitement hors d'eau et hors d'air !"

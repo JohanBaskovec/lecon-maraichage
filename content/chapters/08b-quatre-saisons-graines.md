@@ -20,7 +20,49 @@ Dès que le soleil brille en mars-avril, même par 10 °C dehors, la températur
 
 Un sol légèrement humide stocke **beaucoup plus de chaleur** le jour qu'un sol sec (forte *capacité thermique* de l'eau) et la restitue lentement pendant la nuit. De plus, lors du gel, la transformation de l'eau en glace libère de la *chaleur latente*. Sous abri froid en hiver, arrosez toujours **le matin d'une belle journée** (jamais le soir avant un gel) pour que le feuillage sèche avant la nuit.
 
-{{svg:abris-thermiques}}
+:::cartes id=abris-thermiques cols=3
+@titre Gains thermiques comparés : trois abris passifs sans chauffage
+@soustitre Plus l'abri bloque la convection et le rayonnement infrarouge nocturne, plus la protection augmente — et plus l'aération matinale devient vitale au soleil.
+
+---
+image: carte-abri-p17.webp
+alt: Voile d'hivernage P17 blanc translucide posé sur deux arceaux souples et lesté de pierres au-dessus d'une planche de laitues d'hiver
+badge: +1 à +2 °C nuit
+ton: forest
+titre: 1. Voile P17 sur arceaux
+meta: Simple : +1–2 °C · doublé / P30 : +2–3 °C
+
+- **Physique** : intissé polypropylène (17 g/m²) perméable à l'air, à la pluie et à **~85 % de la lumière**, qui coupe le vent glacé et freine les pertes infrarouges.
+- **Atout majeur** : **faible risque de surchauffe**, aucune ouverture quotidienne obligatoire en mi-saison.
+- **Usages** : petites gelées blanches d'avril, mâche, épinards et salades d'hiver (doubler lors des coups de froid).
+
+---
+image: carte-abri-tunnel.webp
+alt: Mini-tunnel nantais en film polyéthylène transparent sur arceaux souples relevé sur un côté pour aérer de jeunes légumes
+badge: Réchauffage diurne
+ton: ochre
+titre: 2. Mini-tunnel nantais
+meta: PE seul : 0 à +1 °C nuit · + P17 interne : +3 à +5 °C
+
+- **Physique** : film polyéthylène (1,60–2,00 m de large) protégeant de la pluie et du vent ; réchauffe vite la terre de **3 à 5 °C** au soleil dès mars.
+- **Limite nocturne** : le PE standard laisse passer les infrarouges longs par nuit claire calme (**0 à +1 °C** seul ; davantage en film thermique EVA ou avec **voile P17 interne** : **+3 à +5 °C**).
+- **Aération** : ouvrir côté soleil dès **15 °C** (risque 35–42 °C en 30 min fermé) et refermer vers 16–17 h.
+
+---
+image: carte-abri-chassis.webp
+alt: Châssis froid en bois à vitre inclinée maintenue entrebâillée par une cale crantée au-dessus de semis et godets
+badge: +2 à +3 °C nuit
+ton: slate
+titre: 3. Châssis froid bois vitré
+meta: Nuit : +2–3 °C · jour fermé au soleil : +10 à +20+ °C
+
+- **Physique** : coffre bois + vitre inclinée plein sud — le verre est **opaque aux infrarouges longs** et confine l'air réchauffé au contact du sol.
+- **Usages idéaux** : semis primeurs dès février–mars (radis, carottes, laitues), culture d'hiver et **endurcissement** des godets.
+- **Aération vitale** : entrebâiller à la cale dès **18–20 °C** dès le moindre rayon de soleil, et refermer en fin d'après-midi.
+
+===
+**Astuce thermique avant une nuit de gel** : un sol légèrement humide (arrosé le **matin** d'une belle journée, jamais le soir) emmagasine davantage de chaleur solaire et restitue de la chaleur latente la nuit tout en gardant le feuillage sec.
+:::
 
 ## Produire ses propres graines : reproductibles, F1 et règle de sécurité
 

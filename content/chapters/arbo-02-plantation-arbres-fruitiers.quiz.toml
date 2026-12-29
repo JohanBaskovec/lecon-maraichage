@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 16.2 — Planter un fruitier & conduire les 5 premières années"
+intro = "Cinq questions essentielles sur la plantation à racines nues, le point de greffe, le pralinage, le tuteurage et la reprise des jeunes arbres."
+
+[[questions]]
+id = "arbo2-q1"
+kind = "choice"
+image = "plantation-arbre-racines-nues.webp"
+prompt = "À quelle position exacte doit se trouver le bourrelet de greffe une fois l'arbre planté et la terre tassée ?"
+options = [
+  "Enterré à 10 cm sous terre pour le protéger du gel hivernal",
+  "Exactement enterré sous 15 cm de paillage collé contre l'écorce",
+  "5 à 10 cm AU-DESSUS du niveau définitif du sol (environ 10–12 cm avant tassement)",
+  "Sa hauteur n'a aucune importance tant que les racines sont bien étalées"
+]
+correct_index = 2
+explanation = "Si le point de greffe est enterré, le greffon émet ses propres racines (affranchissement), ce qui annule l'effet nanifiant et les résistances au sol du porte-greffe !"
+
+[[questions]]
+id = "arbo2-q2"
+kind = "choice"
+prompt = "Pourquoi un arbre à racines nues planté en novembre (Sainte-Catherine) reprend-il généralement mieux qu'un arbre planté fin mars ?"
+options = [
+  "Parce que le gel de décembre soude les racines plus solidement",
+  "Parce que le sol encore tiède en automne (6–10 °C) permet aux racines d'émettre de nouvelles radicelles tout l'hiver alors que la partie aérienne dort",
+  "Parce que les racines nues n'ont pas besoin d'eau en automne",
+  "Parce qu'un arbre planté en mars perd sa variété greffée"
+]
+correct_index = 1
+explanation = "Les racines continuent de croître lentement dès 4–6 °C en sol humide pendant le repos végétatif hivernal : au printemps, l'arbre planté en automne dispose déjà d'un chevelu actif prêt à alimenter le débourrement."
+
+[[questions]]
+id = "arbo2-q3"
+kind = "choice"
+image = "plantation-arbre-racines-nues.webp"
+prompt = "Quel est le rôle principal du « plombage » (verser 15 à 20 litres d'eau au pied juste après rebouchage), même s'il pleut le jour de la plantation ?"
+options = [
+  "Noyer les campagnols autour du trou",
+  "Faire descendre la terre fine autour des radicelles et chasser les poches d'air souterraines mortelles pour les racines",
+  "Dissoudre le fumier frais enterré au fond du trou",
+  "Faire germer plus vite le gazon autour du tronc"
+]
+correct_index = 1
+explanation = "La pluie ne suffit pas à combler les vides d'air autour des racines : seul un arrosage copieux de plombage (15–20 L) plaque intimement la terre humide contre le chevelu praliné."
+
+[[questions]]
+id = "arbo2-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Laisser pousser le gazon jusqu'au pied d'un jeune fruitier et le laisser porter un maximum de fruits dès la 1ʳᵉ année renforce sa vigueur future."
+answer = false
+explanation = "Faux sur les deux points ! Le gazon vole l'eau et les nitrates (réduisant la croissance de 50–70 % les 3 premières années : gardez un rond paillé de 1 m sans herbe, collet dégagé), et supprimer les fruits en An 1–2 redirige toute l'énergie vers les racines et la charpente."
+
+[[questions]]
+id = "arbo2-q5"
+kind = "order"
+prompt = "Replacez ces 4 gestes de plantation à racines nues dans l'ordre chronologique correct :"
+steps = [
+  "Creuser un trou large (80–100 cm) et peu profond en séparant terre végétale et sous-sol, puis griffer les parois",
+  "Rafraîchir légèrement les pointes abîmées (habillage modéré) et tremper les racines dans un pralin argile-compost-eau",
+  "Poser le tuteur incliné face au vent dominant et installer l'arbre avec le bourrelet de greffe 5–10 cm hors sol avant de reboucher",
+  "Façonner une cuvette, plomber avec 15–20 L d'eau, poser un large paillis (collet dégagé 10 cm) et les protections faune"
+]
+explanation = "On prépare d'abord le trou et les racines, on plante le tuteur AVANT de reboucher (pour ne pas transpercer les racines), on vérifie le point de greffe hors sol, puis on termine par le plombage et le paillage."

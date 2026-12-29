@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 17.1 — Bilan calorique réel (kcal/m²) & surfaces vivrières"
+intro = "Cinq questions de physique nutritionnelle pour distinguer densité calorique, protéines, lipides et surfaces réalistes au potager vivrier."
+
+[[questions]]
+id = "viv1-q1"
+kind = "choice"
+image = "autonomie-calorique-surfaces.webp"
+prompt = "Pourquoi un potager classique composé surtout de tomates, laitues, radis et courgettes ne couvre-t-il généralement que 10 à 15 % des calories annuelles d'un foyer ?"
+options = [
+  "Parce que ces légumes poussent trop lentement en climat tempéré",
+  "Parce qu'ils contiennent 94 à 95 % d'eau (150 à 200 kcal/kg), ce qui donne à peine 350 à 650 kcal/m² contre 2 000 à 2 800 kcal/m² pour les pommes de terre",
+  "Parce que leurs glucides ne sont pas digestibles par l'être humain",
+  "Parce qu'ils ne contiennent aucune vitamine ni aucun minéral"
+]
+correct_index = 1
+explanation = "Tomates, laitues et courgettes sont vitales pour leurs vitamines, minéraux, antioxydants et fibres, mais leur très forte teneur en eau (~94–95 %) limite leur rendement énergétique à ~350–650 kcal/m², loin derrière les tubercules, céréales et noix."
+
+[[questions]]
+id = "viv1-q2"
+kind = "choice"
+image = "autonomie-calorique-surfaces.webp"
+prompt = "En culture biologique manuelle réaliste en climat tempéré, quelle famille affiche le rendement énergétique (kcal/m²) le plus élevé ?"
+options = [
+  "Les tubercules (pomme de terre, patate douce, topinambour) : ~2 000 à 2 800 kcal/m²",
+  "Les laitues et épinards d'été : ~2 400 kcal/m²",
+  "Les haricots verts frais : ~2 200 kcal/m²",
+  "Le sarrasin : ~2 600 kcal/m²"
+]
+correct_index = 0
+explanation = "Avec un indice de récolte dépassant 75 %, la pomme de terre et la patate douce produisent environ 2 000 à 2 800 kcal/m², soit 2× plus que le blé (~1 000–1 500 kcal/m²) et 4 à 6× plus que les légumes verts."
+
+[[questions]]
+id = "viv1-q3"
+kind = "choice"
+prompt = "Selon les travaux bio-intensifs de John Jeavons et les bilans agronomiques réalistes, quelle surface cultivée faut-il compter par adulte ?"
+options = [
+  "50 m² suffisent pour 100 % des calories, du pain et de l'huile",
+  "Environ 350 à 600 m²/personne pour un socle riche en tubercules, courges et secs, et 1 000 à 1 500 m²/personne dès qu'on inclut céréales panifiables et huiles",
+  "Exactement 5 hectares par personne même sans élevage",
+  "La surface ne dépend pas du contenu de l'assiette"
+]
+correct_index = 1
+explanation = "Un socle haute densité (tubercules + courges + légumineuses sèches) demande ~350–600 m²/pers. ; ajouter pain (blé/seigle), huiles végétales et biomasse de compost porte la surface réaliste vers 1 000–1 500 m²/pers."
+
+[[questions]]
+id = "viv1-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Associer des céréales (riches en méthionine) et des légumineuses sèches (riches en lysine) au fil de la journée permet d'obtenir un profil complet d'acides aminés essentiels."
+answer = true
+explanation = "Vrai ! Céréales et légumineuses ont des profils d'acides aminés exactement complémentaires — c'est le socle nutritionnel universel des civilisations vivrières (blé + pois chiches, maïs + haricots, riz + lentilles)."
+
+[[questions]]
+id = "viv1-q5"
+kind = "order"
+prompt = "Classez ces 4 familles vivrières de la PLUS DENSE à la MOINS DENSE en énergie produite par mètre carré (kcal/m²) :"
+steps = [
+  "Tubercules (pomme de terre, patate douce : ~2 000–2 800 kcal/m²)",
+  "Céréales grain (maïs grain ~1 400–2 100 · blé/seigle ~1 000–1 500 kcal/m²)",
+  "Légumineuses sèches & courges d'hiver (~500–1 000 kcal/m²)",
+  "Légumes verts et tomates d'été (~350–650 kcal/m²)"
+]
+explanation = "Les tubercules dominent largement le bilan calorique au m², suivis du maïs/blé, puis des courges et légumineuses sèches (championnes des protéines), et enfin des légumes verts (champions des micronutriments)."

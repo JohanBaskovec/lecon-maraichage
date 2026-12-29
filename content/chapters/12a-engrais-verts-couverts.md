@@ -51,7 +51,61 @@ Un engrais vert mal semé donne trois tiges clairsemées au milieu du chiendent.
 
 C'est LE point qui effraie les maraîchers manuels : que faire en avril d'un mur de seigle et de vesce d'1,20 m de haut sans fraise rotative ? Voici les **quatre techniques manuelles éprouvées**, du plus simple au plus technique :
 
-{{schema:destruction-engrais-verts}}
+:::cartes id=destruction-engrais-verts cols=2
+@titre Les 4 méthodes manuelles pour détruire un engrais vert sans labour
+@soustitre Du couvert gélif « zéro effort » au roulage manuel du seigle en anthèse — quatre voies éprouvées sans motoculteur.
+
+---
+image: carte-ev-gel.webp
+alt: Couvert gélif de moutarde, phacélie et avoine couvert de givre et couché naturellement en paillis doré par le gel hivernal
+badge: Méthode 1 · Zéro effort
+ton: slate
+titre: 1. Destruction par le gel hivernal
+meta: Espèces gélives · dès −5 à −7 °C prolongé
+
+- **Espèces** : moutarde blanche, phacélie, sarrasin (dès 0 à −1 °C), avoine de printemps et radis fourrager.
+- **Résultat** : l'eau gèle dans les cellules et couche le couvert en un **paillis doré propre**, facile à écarter dès mars.
+- **Limite** : en climat océanique très doux ou méditerranéen littoral, l'hiver peut ne pas geler assez — gardez le fauchage ou l'occultation en secours.
+
+---
+image: carte-ev-fauchage.webp
+alt: Mains fauchant au ras du sol avec cisaille et faucille un couvert de trèfle et vesce en fleur en laissant les racines vivantes en terre
+badge: Méthode 2 · Floraison
+ton: forest
+titre: 2. Fauchage ras à la pleine floraison
+meta: Cisaille, faucille ou faux · racines laissées en terre
+
+- **Physiologie clé** : fauché trop jeune (stade végétatif), un couvert repousse aussitôt ; coupé au ras **à pleine floraison / anthèse** (avant la montée en graines viables), il meurt dans 90 % des cas.
+- **Usage** : laissez la biomasse fauchée **en paillis sur place** (elle fond en 3–4 semaines) avec les racines intactes en terre.
+- **Délai culture** : attendez **2–3 semaines** avant un semis direct fin (allélopathie/décomposition), mais repiquez des plants en mottes dès **7–10 jours**.
+
+---
+image: carte-ev-occultation.webp
+alt: Bâche d'occultation noire opaque lestée de pierres et de rondins recouvrant un engrais vert couché en cours de décomposition douce
+badge: Méthode 3 · 100 % garanti
+ton: ochre
+titre: 3. Occultation sous bâche opaque
+meta: 3–4 semaines par temps doux (4–5 sem. en mars)
+
+- **Protocole** : fauchez ou couchez le couvert au ras du sol, puis déroulez une **bâche d'ensilage noire/blanche** (face noire au soleil en avril) bien lestée sur tous les bords.
+- **Biologie** : privation totale de lumière + chaleur douce — vers de terre et bactéries digèrent intégralement tiges tendres et repousses étiolées.
+- **Résultat** : planche **propre, sombre, humide et zéro repousse**, prête à planter dès le retrait de la bâche.
+
+---
+image: carte-ev-roulage.webp
+alt: Jardinier appuyant du pied sur une planche en bois reliée par une corde pour coucher et pincer un couvert haut de seigle en anthèse et vesce
+badge: Méthode 4 · Crimping
+ton: terracotta
+titre: 4. Roulage à la planche sur seigle en anthèse
+meta: Planche de 80 cm + corde · paillis couché orienté
+
+- **Stade précis** : intervenir en mai sur un mélange haut **seigle + vesce velue** au stade **anthèse du seigle** (sortie des étamines) et premières gousses de la vesce.
+- **Mécanisme** : appuyer du pied tous les 15 cm **écrase et pince les entre-nœuds** sans les sectionner net, coupant la circulation de sève sans déclencher de repousse.
+- **Plantation directe** : crée un paillis couché dense dans lequel on repique directement tomates, courges ou choux en écartant les tiges au transplantoir.
+
+===
+**L'erreur fatale** : ne laissez jamais monter à graines un couvert rustique (seigle, moutarde, trèfle incarnat) — deux semaines de retard transforment votre engrais vert en adventice tenace pour deux ans.
+:::
 
 ### 1) La destruction par le gel (la plus facile)
 Choisissez des espèces gélives (moutarde, phacélie, sarrasin, avoine de printemps, radis fourrager). Dès −5 à −7 °C prolongé, l'eau gèle dans leurs cellules et le couvert s'affaisse en un paillis doré facile à écarter au printemps. **Limite :** en climat océanique très doux ou méditerranéen littoral, l'hiver ne gèle parfois pas assez — prévoyez la méthode 2 ou 3 en secours !

@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 31.3 — Premiers secours terrain, atelier & trousse rurale"
+intro = "Cinq questions vitales sur P·A·S, l'hémorragie, les brûlures thermiques (15–15–15), la soude caustique NaOH et le coup de chaleur."
+
+[[questions]]
+id = "sec3-q1"
+kind = "choice"
+image = "premiers-secours-trousse-rurale.webp"
+prompt = "Lors d'une fabrication de savon à froid, une éclaboussure de lessive de soude caustique (NaOH) atteint votre avant-bras. Quel est le SEUL geste immédiat à réaliser ?"
+options = [
+  "Verser aussitôt du vinaigre blanc pur sur la peau pour « neutraliser » chimiquement la soude",
+  "Essuyer rapidement au chiffon sec puis appliquer de l'huile d'olive ou du beurre",
+  "Rincer immédiatement et abondamment sous l'eau courante pendant au moins 20 à 30 minutes (en ôtant les vêtements imbibés sous l'eau) et appeler le 15 / 112 si étendu ou projection oculaire — JAMAIS de vinaigre !",
+  "Attendre 10 minutes pour voir si la peau rougit avant de rincer"
+]
+correct_index = 2
+explanation = "Verser du vinaigre sur de la soude (NaOH) déclenche une réaction acide-base exothermique qui dégage de la chaleur sur la peau déjà brûlée et aggrave la lésion ! Seul un rinçage immédiat et prolongé à grande eau courante (≥ 20–30 min) dilue la base sans risque."
+
+[[questions]]
+id = "sec3-q2"
+kind = "choice"
+image = "premiers-secours-trousse-rurale.webp"
+prompt = "Un coup de faux ou d'outil provoque une hémorragie abondante sur l'avant-bras (sans corps étranger fiché dans la plaie). Quel est le geste prioritaire ?"
+options = [
+  "Appuyer directement et FORTEMENT sur la plaie avec compresses propres ou tissu plié, allonger immédiatement la victime et faire alerter le 15 / 18 / 112 (garrot uniquement si compression impossible ou inefficace)",
+  "Poser d'emblée une ficelle fine très serrée en garrot puis la desserrer toutes les 5 minutes",
+  "Laisser saigner 2 minutes pour « nettoyer » la plaie en gardant la victime debout",
+  "Verser de l'alcool à 70° sur la plaie sans appuyer"
+]
+correct_index = 0
+explanation = "La compression manuelle directe forte (victime allongée !) stoppe la grande majorité des hémorragies externes. Un garrot large homologué n'est posé qu'en cas d'échec ou d'impossibilité de comprimer — on note l'heure exacte et on ne le desserre JAMAIS soi-même."
+
+[[questions]]
+id = "sec3-q3"
+kind = "choice"
+prompt = "Que signifie la règle des « 15 – 15 – 15 » sur une brûlure thermique (eau bouillante, poêle, forge) ?"
+options = [
+  "Attendre 15 min, appliquer 15 glaçons puis bander pendant 15 h",
+  "Arroser immédiatement à l'eau tempérée (15–20 °C), à ~15 cm au-dessus de la plaie (jet doux qui ruisselle), pendant 15 à 20 minutes — sans jamais mettre de glaçon, beurre ni percer les cloques",
+  "Laver 15 secondes à l'eau glacée puis recouvrir d'huile végétale",
+  "Appeler le 15 uniquement si la brûlure mesure plus de 15 cm de large"
+]
+correct_index = 1
+explanation = "L'eau tempérée (15–20 °C) ruisselant doucement 15–20 min extrait la chaleur piégée dans le derme sans provoquer de brûlure par le froid ni d'hypothermie ; corps gras et glaçons aggravent la brûlure."
+
+[[questions]]
+id = "sec3-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : En cas de section accidentelle d'un doigt, il faut plonger le fragment directement dans un verre rempli de glaçons pour le conserver au plus froid possible jusqu'à l'hôpital."
+answer = false
+explanation = "Faux ! Le contact direct avec la glace gèle et nécrose les tissus, rendant la réimplantation chirurgicale impossible. Il faut envelopper le doigt dans une compresse propre, le placer dans un sac plastique étanche, puis poser ce sac SUR un sac d'eau froide + glaçons."
+
+[[questions]]
+id = "sec3-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre immuable les 4 étapes de prise en charge d'un accident grave sur une parcelle rurale isolée :"
+steps = [
+  "PROTÉGER : supprimer ou écarter le danger (couper le courant, arrêter l'outil, ventiler si CO) pour éviter un suraccident",
+  "ÉVALUER & SECOURIR immédiatement si hémorragie massive ou brûlure chimique, tout en déclenchant l'alerte",
+  "ALERTER le 15, 18, 112 (ou 114 par SMS en zone sans voix) en donnant l'adresse exacte, le lieu-dit et les coordonnées GPS, sans raccrocher en premier",
+  "MAINTENIR les gestes (compression, PLS si inconscient qui respire, couverture, surveillance continue) jusqu'à l'arrivée des secours"
+]
+explanation = "Protéger · Alerter (avec des coordonnées GPS précises en milieu rural !) · Secourir : cette discipline sauve à la fois la victime et le témoin."

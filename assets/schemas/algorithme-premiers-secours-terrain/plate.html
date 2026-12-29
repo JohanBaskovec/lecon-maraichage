@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 560px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 560px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 30px; top: 82px;
+  width: 1100px; height: 420px;
+  object-fit: cover; object-position: center 50%;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 560px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="560">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 560" xmlns="http://www.w3.org/2000/svg">
+    <!-- 1. Hémorragie -->
+    <rect x="44" y="22" width="242" height="54" rx="8" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.3"/>
+    <text x="165" y="45" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#8A2D1D">1. Hémorragie grave</text>
+    <text x="165" y="65" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#6A332A">Compression directe forte</text>
+    <line x1="165" y1="76" x2="188" y2="274" stroke="#A63F2B" stroke-width="1.5"/>
+    <circle cx="188" cy="274" r="3.6" fill="#A63F2B"/>
+
+    <text x="165" y="514" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8A2D1D">Garrot si échec · noter l'heure</text>
+    <text x="165" y="534" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Allonger · ne jamais desserrer</text>
+
+    <!-- 2. Brûlure thermique -->
+    <rect x="316" y="22" width="242" height="54" rx="8" fill="#EDF3FA" stroke="#366294" stroke-width="1.3"/>
+    <text x="437" y="45" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#234873">2. Brûlure thermique</text>
+    <text x="437" y="65" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#35587D">Règle des 15–15–15</text>
+    <line x1="437" y1="76" x2="456" y2="274" stroke="#366294" stroke-width="1.5"/>
+    <circle cx="456" cy="274" r="3.6" fill="#366294"/>
+
+    <text x="437" y="514" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#234873">15–20 °C · 15 cm · 15–20 min</text>
+    <text x="437" y="534" text-anchor="middle" class="sans" font-size="12.5" fill="#8A2D1D">✗ Jamais glaçon ni beurre</text>
+
+    <!-- 3. Brûlure chimique NaOH -->
+    <rect x="594" y="22" width="248" height="54" rx="8" fill="#FBF3E2" stroke="#B67A22" stroke-width="1.3"/>
+    <text x="718" y="45" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#7A4F10">3. Chimique (NaOH)</text>
+    <text x="718" y="65" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#5C4422">Rinçage eau ≥ 20–30 min</text>
+    <line x1="718" y1="76" x2="704" y2="276" stroke="#B67A22" stroke-width="1.5"/>
+    <circle cx="704" cy="276" r="3.6" fill="#B67A22"/>
+
+    <text x="718" y="514" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8A2D1D">✗ Jamais de vinaigre sur NaOH !</text>
+    <text x="718" y="534" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Œil : vers l'extérieur + 15/112</text>
+
+    <!-- 4. Choc thermique & Alerte -->
+    <rect x="872" y="22" width="244" height="54" rx="8" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.3"/>
+    <text x="994" y="45" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#285230">4. Choc thermique</text>
+    <text x="994" y="65" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#3B593F">Ombre · refroidir · alerter</text>
+    <line x1="994" y1="76" x2="1016" y2="238" stroke="#3D6B44" stroke-width="1.5"/>
+    <circle cx="1016" cy="238" r="3.6" fill="#3D6B44"/>
+
+    <text x="994" y="514" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#285230">15 · 18 · 112 · 114 (SMS)</text>
+    <text x="994" y="534" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Donner adresse / GPS exact</text>
+  </svg>
+</div>
+</body>
+</html>

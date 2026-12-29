@@ -371,7 +371,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur feu &amp; cuisson • Chapitre 22.1</p>
+          <p class="lab-kicker">Simulateur feu &amp; cuisson • Chapitre 26.1</p>
           <h3>Simulateur Feu &amp; Réchauds : allumage, amadou et rendement</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 17.3 — Légumineuses sèches de garde & parade anti-bruches"
+intro = "Cinq questions essentielles sur la fixation de l'azote N₂, le tuteurage des lentilles, le cycle des bruches et la cuisson sûre des haricots secs."
+
+[[questions]]
+id = "viv3-q1"
+kind = "choice"
+image = "legumineuses-seches-bocaux.webp"
+prompt = "Quelle astuce agronomique simple empêche les tiges frêles des lentilles de se coucher dans la boue (verse) lors des pluies d'été ?"
+options = [
+  "Apporter une épaisse couche de fumier de cheval frais au semis",
+  "Semer un tuteur compagnon à hauteur d'environ 10 % du mélange (orge de printemps ou cameline) sur lequel les lentilles s'accrochent",
+  "Tondre les lentilles à 5 cm de hauteur en juin",
+  "Les arroser tous les soirs au jet sur le feuillage"
+]
+correct_index = 1
+explanation = "Semées avec ~10 % d'orge de printemps ou de cameline, les lentilles enroulent leurs vrilles sur les tiges rigides du compagnon, restent ventilées hors sol et se séparent facilement au tamis après battage."
+
+[[questions]]
+id = "viv3-q2"
+kind = "choice"
+prompt = "Pourquoi des haricots ou des fèves impeccables rangés dans un bocal parfaitement hermétique peuvent-ils se retrouver percés de petits trous ronds par des bruches quelques mois plus tard ?"
+options = [
+  "Parce que les bruches percent le verre épais des bocaux",
+  "Parce que la femelle bruche a pondu ses œufs au champ sur les gousses encore vertes ou jaunissantes, et que les larves cachées à l'intérieur des grains éclosent ensuite dans le bocal",
+  "Parce que les grains secs créent spontanément des insectes quand ils manquent de lumière",
+  "Parce qu'il fallait ajouter du sel dans le bocal"
+]
+correct_index = 1
+explanation = "L'infestation commence toujours au potager sur les gousses en formation ! La larve entre dans le grain (trou microscopique cicatrisé) puis sort adulte à la chaleur de la maison."
+
+[[questions]]
+id = "viv3-q3"
+kind = "choice"
+image = "legumineuses-seches-bocaux.webp"
+prompt = "Quelle est la parade complète sans chimie contre les bruches — et quelle précaution est indispensable en sortant le bocal du congélateur ?"
+options = [
+  "Congeler des grains encore frais 2 heures puis ouvrir immédiatement le bocal au soleil",
+  "Congeler des grains parfaitement secs (< 12 % H₂O) pendant 48 à 72 h à −18 °C en bocal fermé, puis laisser le bocal revenir à température ambiante 12 h SANS l'ouvrir pour éviter toute condensation",
+  "Laver les grains secs à l'eau savonneuse avant mise en bocal",
+  "Exposer les bocaux en plein soleil derrière une vitre en août"
+]
+correct_index = 1
+explanation = "Le froid à −18 °C pendant 48–72 h détruit 100 % des œufs et larves sur grains secs (< 12 % H₂O), et le réchauffement bocal fermé empêche la vapeur d'eau de la pièce de condenser sur les grains glacés."
+
+[[questions]]
+id = "viv3-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Dans un sol européen n'ayant jamais porté de soja, il est nécessaire d'inoculer les semences de soja avec sa bactérie symbiotique spécifique (Bradyrhizobium japonicum) pour qu'il fixe correctement l'azote N₂."
+answer = true
+explanation = "Vrai ! Contrairement aux Rhizobium des haricots, pois, lentilles et fèves présents dans nos sols, Bradyrhizobium japonicum est naturellement absent des sols européens : un premier enrobage d'inoculant est indispensable."
+
+[[questions]]
+id = "viv3-q5"
+kind = "order"
+prompt = "Replacez dans le bon ordre les 4 gestes indispensables pour cuisiner des haricots secs (rouges, blancs, marbrés) en toute sécurité alimentaire (destruction des lectines / phasine) :"
+steps = [
+  "Faire tremper les haricots secs 12 heures dans un grand volume d'eau fraîche",
+  "Jeter l'eau de trempage et rincer les grains à l'eau claire",
+  "Couvrir d'eau fraîche et porter à ébullition franche (100 °C) pendant au moins 10 à 15 minutes",
+  "Poursuivre la cuisson à feu doux jusqu'à tendreté (45–75 min) et saler en fin de cuisson"
+]
+explanation = "Une cuisson douce sous 85 °C (ex. mijoteuse sans ébullition préalable) ne détruit pas la phytohémagglutinine (lectine toxique) des haricots secs : 10–15 min d'ébullition franche à 100 °C l'inactivent à > 99 %."

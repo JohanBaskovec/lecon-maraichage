@@ -79,7 +79,49 @@ Son fonctionnement repose sur une physique élégante : la **succion matricielle
 
 Avant d'installer un récupérateur d'eau, faites le calcul réel : en été, un potager bien paillé consomme environ **15 à 20 L par m² et par semaine** (contre 30–35 L sur sol nu). Pour **50 m²** de planches cultivées, cela représente **750 à 1 000 L par semaine** en période sèche. Une cuve de 300 L offre donc 2 à 3 jours d'autonomie sur 50 m², tandis qu'une cuve de 1 000 L couvre une semaine complète sans pluie — ou trois semaines sur un potager de 15 m².
 
-{{svg:taille-et-irrigation}}
+:::cartes id=taille-et-irrigation cols=3
+@titre Dimensionner l'irrigation économe sur sol paillé
+@soustitre Trois méthodes manuelles sobres, sans pompe électrique, adaptées à votre surface et à l'autonomie recherchée.
+
+---
+image: carte-irrig-arrosoir.webp
+alt: Arrosoir galvanisé à pomme fine arrosant au pied d'un plant de tomate tuteuré sur paillis de paille
+badge: < 30 m²
+ton: slate
+titre: 1. Arrosoir (pomme fine ou goulot)
+meta: Zéro installation · idéal au démarrage
+
+- **Usages clés** : irremplaçable pour les **semis fins** (pomme fine vers le haut), les jeunes plants repiqués et les potagers de moins de 30 m².
+- **Geste sanitaire** : versez au **goulot au pied** sous le paillis (tomates, courges) pour garder tout le feuillage sec.
+- **Limite** : au-delà de 40–50 m², porter 75 à 400 arrosoirs/semaine en juillet devient vite lourd.
+
+---
+image: carte-irrig-oyas.webp
+alt: Coupe de sol paillé montrant une oya en terre cuite microporeuse enterrée diffusant son humidité vers les racines d'une courgette
+badge: −50 à −70 % d'eau
+ton: terracotta
+titre: 2. Oyas en terre cuite
+meta: Bacs & petites planches · autonomie 3 à 7 jours
+
+- **Physique** : jarre non émaillée enterrée jusqu'au col avec couvercle — la **succion matricielle** libère l'eau à la demande exacte des racines.
+- **Atouts** : économise **50 à 70 % d'eau** par rapport à l'arrosage de surface et garde la surface sèche (moins d'adventices).
+- **Entretien** : simple remplissage tous les 3 à 7 jours (à vider ou protéger avant les forts gels d'hiver).
+
+---
+image: carte-irrig-goutte.webp
+alt: Cuve d'eau de pluie surélevée sur support bois alimentant un réseau de goutte-à-goutte gravitaire posé sur une planche paillée
+badge: > 40 m²
+ton: forest
+titre: 3. Goutte-à-goutte gravitaire
+meta: Sans électricité · cuve surélevée (60–100 cm)
+
+- **Installation** : cuve surélevée (**0,06–0,1 bar**) + **filtre à tamis** + tuyaux percés **basse pression** sous le paillis *(les goutteurs autorégulants 1 bar ne coulent pas)*.
+- **Atouts** : feuillage 100 % sec, zéro évaporation au soleil, et 2 min de geste (vanne ouverte **30–45 min** tous les 3–4 jours).
+- **Besoin d'été** : compter **15–20 L/m²/semaine** sur sol paillé (contre 30–35 L sur sol nu).
+
+===
+**Dimensionner sa cuve** : sur **50 m²** paillés (750–1 000 L/semaine en été sec), une cuve de **300 L** offre 2 à 3 jours d'autonomie, tandis qu'une cuve de **1 000 L** couvre une semaine complète sans pluie (ou trois semaines sur 15 m²).
+:::
 
 :::retenir Les 4 règles d'or de l'entretien d'été
 1. **Connaître le port** avant de tailler une tomate : on pince les gourmands des *indéterminées*, on laisse tranquilles les *déterminées*.

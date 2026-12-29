@@ -360,6 +360,10 @@ struct BasesSciencesTemplate<'a> {
     molecules_img_url: String,
     capillarite_img_url: String,
     unites_img_url: String,
+    electricite_img_url: String,
+    thermique_img_url: String,
+    calories_img_url: String,
+    conservation_img_url: String,
     glossary_count: usize,
 }
 
@@ -1004,7 +1008,7 @@ pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Re
     let canonical_url = abs_url(&state.config.site_origin, "/bases-sciences");
     let tmpl = BasesSciencesTemplate {
         page_title: "Bases de physique-chimie du jardinier — L'Atelier du Sol Vivant",
-        meta_description: "Rappel illustré et accessible sans prérequis : une planche dédiée par concept (ions, pH, humus, roche-mère, molécules végétales, capillarité/osmose et conversions concrètes du jardinier).",
+        meta_description: "Rappel illustré et accessible sans prérequis : 11 planches dédiées (ions, pH, humus, roche-mère, molécules végétales, capillarité/osmose, conversions, électricité DC/AC, thermique du bâti, calories vivrières et sécurité pH 4,6/Aw).",
         canonical_url,
         og_image: abs_url(
             &state.config.site_origin,
@@ -1021,6 +1025,10 @@ pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Re
         molecules_img_url: asset_url("img/science-molecules-plante.webp"),
         capillarite_img_url: asset_url("img/science-capillarite-osmose.webp"),
         unites_img_url: asset_url("img/schema-unites-jardinier.webp"),
+        electricite_img_url: asset_url("img/science-electricite-energie.webp"),
+        thermique_img_url: asset_url("img/science-thermique-paroi.webp"),
+        calories_img_url: asset_url("img/science-calories-alimentation.webp"),
+        conservation_img_url: asset_url("img/science-conservation-ph-aw.webp"),
         glossary_count: state.catalog.glossary.len(),
     };
     match tmpl.render() {
@@ -1085,7 +1093,7 @@ pub async fn exam(State(state): State<AppState>, jar: CookieJar) -> Response {
     let canonical_url = abs_url(&state.config.site_origin, "/examen");
     render_template(ExamTemplate {
         page_title: "Grand Examen Final « Maître du Sol Vivant » — L'Atelier du Sol Vivant",
-        meta_description: "Évaluez votre maîtrise des 25 modules de maraîchage biologique et d'autonomie sur 30 questions équilibrées et générez votre diplôme imprimable au format A4.",
+        meta_description: "Évaluez votre maîtrise des 32 modules de maraîchage biologique, verger, vivrier, élevage et autonomie sur 32 questions équilibrées et générez votre diplôme imprimable au format A4.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -1099,13 +1107,15 @@ pub async fn exam(State(state): State<AppState>, jar: CookieJar) -> Response {
 
 fn atelier_theme_for_module(module_number: usize) -> (&'static str, &'static str) {
     match module_number {
-        1 | 3 | 12 | 19 => ("sol", "Sol, Compost & Chimie"),
-        4 | 9 | 15 | 18 => ("semis", "Semis, Plants & Greffage"),
-        6 | 10 | 14 | 17 => ("eau", "Eau, Climat & Abris"),
+        1 | 3 | 12 | 20 => ("sol", "Sol, Compost & Chimie"),
+        4 | 9 | 15 | 19 => ("semis", "Semis, Plants & Greffage"),
+        6 | 10 | 14 | 18 => ("eau", "Eau, Climat & Abris"),
         2 | 5 | 7 | 8 | 13 => ("plan", "Outils, Plan & Santé"),
-        21 => ("animaux", "Animaux & Produits"),
-        22..=25 => ("autonomie", "Autonomie & Savoir-Faire"),
-        _ => ("pro", "Micro-ferme & Conserves"),
+        16 | 17 | 24 => ("verger", "Verger, Vivrier & Forêt"),
+        25 => ("animaux", "Animaux & Élevage"),
+        26..=28 | 32 => ("autonomie", "Autonomie & Savoir-Faire"),
+        29..=31 => ("habitat", "Habitat, Atelier & Sécurité"),
+        _ => ("pro", "Micro-ferme, Foncier & Conserves"),
     }
 }
 
@@ -1161,7 +1171,7 @@ pub async fn ateliers(State(state): State<AppState>, jar: CookieJar) -> Response
 
     render_template(AteliersTemplate {
         page_title: "Tous les ateliers & calculateurs interactifs — L'Atelier du Sol Vivant",
-        meta_description: "Index complet et filtrable des 90 ateliers pratiques, simulateurs et calculateurs agronomiques et d'autonomie du cours de maraîchage biologique manuel.",
+        meta_description: "Index complet et filtrable des 140 ateliers pratiques, simulateurs et calculateurs agronomiques, arboricoles, d'élevage, d'habitat et d'autonomie du cours.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),

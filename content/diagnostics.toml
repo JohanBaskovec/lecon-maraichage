@@ -25,6 +25,16 @@ label = "Insecte ou petite bête observée"
 icon = "🐞"
 summary = "Identifier immédiatement s'il s'agit d'un allié précieux à ne surtout pas déranger ou d'un ravageur à réguler en bio."
 
+# 1 nouvelle catégorie + 16 nouvelles fiches de diagnostic ajoutées à /diagnostic
+
+[[categories]]
+id = "verger"
+label = "Arbres fruitiers & petits fruits"
+icon = "🍎"
+summary = "Feuilles cloquées ou tavelées, fruits momifiés ou véreux, écorce chancreuse, pucerons lanigères ou mouches des fruits."
+
+# ---------- VERGER & PETITS FRUITS (9 fiches) ----------
+
 # ---------- FEUILLES ----------
 
 [[cases]]
@@ -626,7 +636,7 @@ cause = "Surface du terreau maintenue constamment détrempée par des arrosages 
 action_now = "Laissez sécher la croûte de surface, passez à la sub-irrigation (arrosage par le bas), saupoudrez 3 mm de sable fin sec ou vermiculite sur les godets, posez un piège jaune en intérieur et arrosez aux nématodes auxiliaires Steinernema feltiae en cas de forte attaque."
 prevention = "Sub-irrigation systématique, substrat bien drainé sans excès d'eau stagnante et couverture minérale sèche (vermiculite/sable) dès le semis."
 chapter_slug = "pepiniere-professionnelle-plants"
-chapter_number = "18.1"
+chapter_number = "19.1"
 
 [[cases]]
 id = "coup-de-soleil-tomates"
@@ -642,7 +652,7 @@ cause = "Effeuillage excessif exposant brutalement des fruits verts au rayonneme
 action_now = "Tendez une ombrière claire 30–40 % au-dessus de la planche, gardez le feuillage sain au-dessus des grappes et appliquez le matin une fine pellicule d'argile kaolinite blanche (40 g/L — portez un masque FFP2 lors de la pesée de la poudre) sur les fruits exposés."
 prevention = "Ne jamais effeuiller au-dessus des grappes en période chaude, installer une ombrière dès juin dans le Sud et pailler épais avec un paillis clair."
 chapter_slug = "maraichage-climat-chaud-sec"
-chapter_number = "17.2"
+chapter_number = "18.2"
 
 [[cases]]
 id = "adventices-vivaces-rhizomes"
@@ -658,7 +668,7 @@ cause = "Les fraises rotatives (motobineuse) découpent les rhizomes (chiendent,
 action_now = "Rangez définitivement la motobineuse ! Sur sol ressuyé, extrayez les rhizomes superficiels (chiendent, 0–15 cm) entiers à la fourche-bêche (séchage à mort sur dalle ou noyade 3 semaines, jamais au compost froid !) ; pour les racines traçantes profondes (liseron des champs, chardon), ne creusez pas en vain : épuisez-les en arrachant chaque repousse avant 4 feuilles, en coupant le chardon au stade bouton floral fermé, ou sous bâche opaque 4–6 mois en été."
 prevention = "Non-travail mécanique, couverts étouffants denses (sarrasin, courges), coupe du chardon au stade bouton floral fermé et hygiène stricte du compost."
 chapter_slug = "vaincre-adventices-vivaces"
-chapter_number = "19.3"
+chapter_number = "20.3"
 
 [[cases]]
 id = "asphyxie-sol-vess"
@@ -674,4 +684,262 @@ cause = "Piétinement sur terre humide, passages de motoculteur répétés créa
 action_now = "Arrêtez tout piétinement en traçant des planches permanentes légèrement surélevées (15 cm), décompactez doucement à la grelinette sur sol ressuyé et semez un engrais vert pivotant (radis fourrager + féverole) recouvert de 2 à 3 cm de compost mûr."
 prevention = "Ne jamais travailler un sol boueux, pailler en continu pour nourrir vers anéciques, racines et champignons mycorhiziens stabilisant les agrégats, et contrôler chaque printemps par un test bêche VESS."
 chapter_slug = "microbiologie-sol-test-vess"
-chapter_number = "19.2"
+chapter_number = "20.2"
+
+[[cases]]
+id = "cloque-pecher"
+category = "verger"
+plants = ["verger-fruitiers"]
+image = "diag-verger-maladies.webp"
+quick_check = "Jeunes feuilles de pêcher épaissies, boursouflées, gaufrées et rougeâtres dès avril ?"
+symptom = "Feuilles de pêcher ou nectarinier déformées, cloquées, charnues, rouges à jaunâtres qui tombent en mai-juin"
+kind = "maladie"
+kind_label = "Maladie fongique (verger)"
+diagnosis = "Cloque du pêcher (Taphrina deformans)"
+cause = "Champignon hivernant sous les écailles des bourgeons qui infecte les jeunes feuilles dès leur gonflement au printemps par temps frais et pluvieux (8–16 °C). Une fois la feuille ouverte, la contamination est déjà faite."
+action_now = "Inutile de pulvériser du cuivre sur feuilles déjà cloquées (phytotoxique sur pêcher en végétation !). Retirez manuellement les feuilles les plus atteintes si l'arbre est jeune, arrosez et nourrissez au compost pour soutenir la seconde pousse saine de juin."
+prevention = "Choisissez des variétés tolérantes ('Avalon Pride', 'Amsden', 'Pêche de vigne'), installez l'arbre en situation ventilée ou sous auvent de mur sud, et appliquez préventivement une pulvérisation de prêle ou — uniquement en dernier recours au strict stade bourgeon gonflé / pointe verte (avant ouverture) — un cuivre très faiblement dosé."
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+chapter_number = "16.5"
+
+[[cases]]
+id = "tavelure-pommier-poirier"
+category = "verger"
+plants = ["verger-fruitiers"]
+image = "diag-verger-maladies.webp"
+quick_check = "Taches rondes brun-olive veloutées sur feuilles + croûtes liégeuses noires et crevasses sur pommes/poires ?"
+symptom = "Taches brun-olive à noires d'aspect velouté sur feuilles et croûtes liégeuses craquelées sur fruits (pommier, poirier)"
+kind = "maladie"
+kind_label = "Maladie fongique (verger)"
+diagnosis = "Tavelure du pommier / poirier (Venturia inaequalis / V. pirina)"
+cause = "Le champignon hiverne sur les feuilles mortes tombées au sol et projette ses spores lors des pluies douces de printemps (avril–juin) dès que le feuillage reste mouillé 9 à 15 h."
+action_now = "En saison, aucun traitement curatif n'efface les taches déjà apparues (un soufre mouillable bio ou bicarbonate de potassium commercial autorisé peut seulement freiner les contaminations secondaires avant pluie). Les fruits légèrement tavelés restent parfaitement comestibles (en jus, compotes ou épluchés)."
+prevention = "Prophylaxie décisive en automne : ramassez, broyez à la tondeuse ou passez un voile d'azote/compost sur les feuilles mortes tombées sous l'arbre pour accélérer leur digestion par les vers de terre (baisse de 80 % de l'inoculum !). Taillez en couronne aérée et plantez des variétés résistantes ('Topaz', 'Ariane', 'Florina', 'Initial')."
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+chapter_number = "16.5"
+
+[[cases]]
+id = "moniliose-momies-verger"
+category = "verger"
+plants = ["verger-fruitiers"]
+image = "diag-verger-maladies.webp"
+quick_check = "Pourriture brune rapide couverte de coussinets crème en cercles concentriques + fruits secs momifiés restés sur l'arbre ?"
+symptom = "Fruits pourrissant sur la branche avec cercles concentriques de pustules blanc-crème, puis séchant en « momies » dures"
+kind = "maladie"
+kind_label = "Maladie fongique (verger)"
+diagnosis = "Moniliose des fruits et rameaux (Monilinia fructigena / M. laxa)"
+cause = "Champignon opportuniste pénétrant par toute blessure de l'épiderme (piqûre de guêpe, oiseau, carpocapse, grêle, contact entre deux fruits serrés) par temps chaud et humide ; les momies restées dans l'arbre réensemencent tout le verger l'année suivante."
+action_now = "Retirez immédiatement et évacuez (hors du compost froid) tout fruit touché ou momifié, ainsi que les petits rameaux desséchés en coupant 10 cm dans le bois sain et en désinfectant le sécateur à l'alcool à 70°."
+prevention = "Éclaircissez impérativement les fruits en juin (jamais deux fruits qui se touchent !), aérer la ramure par la taille, et effectuez une inspection hivernale systématique pour décrocher 100 % des momies avant février."
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+chapter_number = "16.5"
+
+[[cases]]
+id = "chancre-europeen-bacterien"
+category = "verger"
+plants = ["verger-fruitiers"]
+image = "diag-verger-maladies.webp"
+quick_check = "Plaie d'écorce creusée en bourrelets concentriques (pommier) ou écoulement d'ambre collant / gomme (cerisier, abricotier) ?"
+symptom = "Écorce affaissée, fissurée en plaie ouverte entourée de bourrelets (chancre) ou suintement de gomme brune sur tronc et charpentières"
+kind = "maladie"
+kind_label = "Maladie du bois (champignon / bactérie)"
+diagnosis = "Chancre européen (Neonectria ditissima) ou chancre bactérien (Pseudomonas)"
+cause = "Entrée par plaies de taille mal placées, cicatrices foliaires à la chute des feuilles d'automne, gel ou frottements, fortement aggravée par les sols lourds asphyxiés (hydromorphie) et les excès d'azote."
+action_now = "Sur jeune rameau : supprimez toute la branche atteinte 15–20 cm sous la lésion par temps sec. Sur grosse charpentière : curetez proprement les bords nécrosés jusqu'au bois vert sain avec un couteau désinfecté à l'alcool, sans appliquer de mastic étanche humide (laissez sécher à l'air ou passez une fine argile/lait de chaux)."
+prevention = "Plantez en sol bien drainé (butte si argile froide), taillez les fruitiers à noyau uniquement en été/fin de récolte par temps sec (jamais en hiver pluvieux !), désinfectez les outils entre arbres et évitez les grosses coupes > 5 cm."
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+chapter_number = "16.5"
+
+[[cases]]
+id = "rouille-grillagee-poirier"
+category = "verger"
+plants = ["verger-fruitiers"]
+image = "diag-verger-maladies.webp"
+quick_check = "Taches rondes orange vif cerclées de rouge sur le dessus des feuilles de poirier + excroissances pointues en grillage dessous ?"
+symptom = "Taches orange vif lumineuses sur feuilles de poirier dès juin, formant des pustules coniques brunes au revers en août"
+kind = "maladie"
+kind_label = "Maladie fongique (cycle à 2 hôtes)"
+diagnosis = "Rouille grillagée du poirier (Gymnosporangium sabinae)"
+cause = "Champignon à cycle obligatoirement alterné entre deux hôtes : les spores partent au printemps des galles gélatineuses orange d'un genévrier ornemental (Juniperus sabina, J. × pfitzeriana, J. chinensis) situé parfois jusqu'à 500 m, infectent le poirier en été, puis repartent vers le genévrier à l'automne."
+action_now = "Une attaque modérée (< 30 % des feuilles) reste surtout esthétique et n'empêche pas la récolte ; évitez de paniquer. Retirez les feuilles très atteintes sur un jeune arbre et soutenez sa vigueur (paillis + arrosage raisonné)."
+prevention = "Ne plantez jamais de genévrier ornemental (sabine) à proximité d'un verger (le genévrier commun sauvage Juniperus communis est très peu concerné). Privilégiez une conduite aérée et des décoctions préventives de prêle en avril-mai lors de la période de vol des spores."
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+chapter_number = "16.5"
+
+[[cases]]
+id = "carpocapse-pomme-poire"
+category = "verger"
+plants = ["verger-fruitiers"]
+image = "diag-verger-ravageurs.webp"
+quick_check = "Trou bordé de sciure brune sur la pomme/poire et galerie directe jusqu'aux pépins avec petite chenille rosée ?"
+symptom = "Fruits véreux présentant un orifice d'entrée avec déjections granuleuses brunes et galerie centrale vers les pépins (pommier, poirier, noyer)"
+kind = "ravageur"
+kind_label = "Ravageur (lépidoptère du verger)"
+diagnosis = "Carpocapse des pommes et poires (Cydia pomonella)"
+cause = "Petit papillon crépusculaire pondant dès que la température du soir dépasse 15 °C (mai–juin puis 2ᵉ génération en juillet–août) ; la larve creuse vers les pépins puis redescend hiverner sous l'écorce du tronc."
+action_now = "Ramassez chaque semaine tous les fruits tombés véreux (ne les laissez pas au sol ni au compost froid : donnez-les aux poules ou transformez-les) afin que la chenille ne quitte pas le fruit pour boucler la génération suivante."
+prevention = "Combinez 4 leviers bio : bandes de carton ondulé autour du tronc de juin à octobre (brûler ou détruire les cocons cachés dedans en novembre), nichoirs à mésanges et chauves-souris, filets Alt'Carpo sur formes basses, et en forte pression virus de la granulose (CpGV) ou nématodes Steinernema carpocapsae sur le tronc en automne."
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+chapter_number = "16.5"
+
+[[cases]]
+id = "puceron-lanigere-pommier"
+category = "verger"
+plants = ["verger-fruitiers"]
+image = "diag-verger-ravageurs.webp"
+quick_check = "Amas cotonneux blancs collants sur l'écorce et plaies de taille qui laissent une trace rouge-brun sang au doigt quand on les écrase ?"
+symptom = "Flocons blancs duveteux ressemblant à de la ouate collés sur les rameaux, plaies de taille et chancres du pommier"
+kind = "ravageur"
+kind_label = "Ravageur (puceron pique-suceur)"
+diagnosis = "Puceron lanigère du pommier (Eriosoma lanigerum)"
+cause = "Puceron brun-pourpre sécrétant une cire blanche protectrice qui colonise les jeunes bois et plaies d'écorce, provoquant des nodosités boursouflées (broussins) favorisant l'entrée du chancre."
+action_now = "Sur petits arbres, brossez énergiquement les colonies au pinceau raide imbibé d'eau + savon noir (3–5 %) ou d'alcool ménager dilué à 50 % pour dissoudre le bouclier cireux et écraser les colonies."
+prevention = "Favorisez ses deux redoutables ennemis naturels : le perce-oreille (posez des pots de terre cuite remplis de paille retournés dans la ramure !) et la micro-guêpe parasitoïde Aphelinus mali ; évitez les excès d'azote qui produisent trop de gourmands tendres."
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+chapter_number = "16.5"
+
+[[cases]]
+id = "mouche-cerise-suzukii"
+category = "verger"
+plants = ["petits-fruits", "verger-fruitiers"]
+image = "diag-verger-ravageurs.webp"
+quick_check = "Asticot blanc unique près du noyau (cerise tardive) ou multiples micro-larves dans fruits mous affaissés (framboise, mûre, cerise) ?"
+symptom = "Cerises, framboises, mûres ou myrtilles ramollies, déprimées et contenant un ou plusieurs petits asticots blancs sans pattes"
+kind = "ravageur"
+kind_label = "Ravageur (diptères des fruits)"
+diagnosis = "Mouche de la cerise (Rhagoletis cerasi) ou Drosophile asiatique (Drosophila suzukii)"
+cause = "Rhagoletis pond 1 œuf par cerise juste au changement de couleur (jaune → rose) et se nymphose au sol sous l'arbre ; Drosophila suzukii possède une scie de ponte capable de percer les fruits rouges sains mûrs (framboises, fraises, cerises) avec des cycles très rapides par temps doux humide."
+action_now = "Récoltez tous les 1 à 2 jours dès maturité sans laisser aucun fruit trop mûr ou tombé au sol ; placez immédiatement les fruits douteux au réfrigérateur (2–4 °C stoppe le développement larvaire) ou en confiture/sirop."
+prevention = "Plantez des cerisiers précoces ('Burlat', récolte avant le pic de mouche), posez un filet insect-proof maille 0,8 mm (ou bâche au sol sous le cerisier d'avril à juin pour bloquer l'émergence), laissez les poules gratter sous l'arbre en hiver, et placez des pièges de suivi vinaigre de cidre + vin rouge (en périphérie, jamais dans le buisson pour ne pas attirer sur les fruits)."
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+chapter_number = "16.5"
+
+[[cases]]
+id = "chlorose-ferrique-verger"
+category = "verger"
+plants = ["verger-fruitiers"]
+image = "diag-verger-maladies.webp"
+quick_check = "Jeunes feuilles terminales d'un poirier (sur cognassier) ou pêcher jaune citron vif à nervures restées vert net ?"
+symptom = "Jaunissement internervaire marqué des jeunes pousses de l'extrémité des rameaux (poirier, pêcher, framboisier, actinidia) alors que les nervures restent vertes"
+kind = "physiologique"
+kind_label = "Carence induite par le calcaire (0 microbe)"
+diagnosis = "Chlorose ferrique du verger (blocage du fer en sol calcaire / froid)"
+cause = "Un excès de calcaire actif (pH > 7,5–7,8), aggravé par un sol argileux froid ou saturé d'eau au printemps, précipite le fer en forme insoluble ; fréquent quand un poirier est greffé sur cognassier ou un pêcher sur franc en terrain calcaire."
+action_now = "Ne jetez jamais de cendre de bois au pied de l'arbre ! Décompactez doucement la surface hors racines superficielles, apportez du compost de feuilles mortes acides/BRF et, sur cas sévère, un chélate de fer EDDHA (seul stable à pH > 7,5, autorisé en bio)."
+prevention = "Choisissez impérativement dès la plantation un porte-greffe tolérant au calcaire actif : poirier franc (Pyrus communis) ou Pyrodwarf plutôt que cognassier ; pêcher sur GF 677 ou prunier Saint-Julien ; entretenez un épais paillis fongique (BRF + feuilles) qui favorise les mycorhizes mobilisatrices de fer."
+chapter_slug = "verger-porte-greffes-pollinisation"
+chapter_number = "16.1"
+
+# ---------- RAVAGEURS ÉMERGENTS & SOL AU POTAGER (7 fiches) ----------
+
+[[cases]]
+id = "punaise-verte-diabolique"
+category = "animaux"
+plants = ["tomate-solanacees", "courges", "legumineuses"]
+image = "diag-ravageurs-emergents.webp"
+quick_check = "Insecte plat en bouclier vert (Nezara) ou marbré brun à antennes annelées blanc (diabolique) + taches jaunes farineuses sous peau de tomate ?"
+symptom = "Taches pâles jaunâtres et liégeuses sous la peau des tomates, poivrons ou gousses de haricots déformées, accompagnées de punaises en bouclier"
+kind = "ravageur"
+kind_label = "Ravageur émergent (hétéroptère piqueur)"
+diagnosis = "Punaise verte (Nezara viridula) & punaise diabolique (Halyomorpha halys)"
+cause = "Ces punaises phytophages percent les fruits avec leur rostre pour aspirer la sève et injectent de la salive enzymatique créant des plages dures, fades et parfois un goût rance ; elles pullulent par étés chauds."
+action_now = "Collecte manuelle à la fraîche le matin (elles sont engourdies avant 9 h : secouez les grappes au-dessus d'un seau d'eau savonneuse) et écrasement des pontes géométriques en « petits tonnelets » collés sous les feuilles."
+prevention = "Posez un filet anti-insectes sur les cultures très sensibles si forte pression, implantez des bandes fleuries d'Apiacées pour attirer les micro-guêpes oophages (Trissolcus) et mouches tachinaires parasites, et utilisez des rangs-pièges de moutarde ou soja à inspecter."
+chapter_slug = "biocontrole-pnpp-preuves"
+chapter_number = "19.3"
+
+[[cases]]
+id = "araignee-rouge-serre"
+category = "feuilles"
+plants = ["tomate-solanacees", "courges", "legumineuses"]
+image = "diag-ravageurs-emergents.webp"
+quick_check = "Fin mouchetage jaune-argenté sur feuilles + minuscules toiles soyeuses à l'aisselle des feuilles sous serre chaude et sèche ?"
+symptom = "Feuilles finement piquetées de points jaunes qui bronzent et sèchent, entourées de fines toiles soyeuses abritant des acariens minuscules (< 0,5 mm)"
+kind = "ravageur"
+kind_label = "Ravageur de serre (acarien)"
+diagnosis = "Araignée rouge / tétranyque tisserand (Tetranychus urticae)"
+cause = "Acarien minuscule (visible à la loupe ×10) qui explose dès que l'air dépasse 26–30 °C avec une hygrométrie très basse (< 50 % HR), typiquement dans une serre mal ombrée ou sur aubergine/concombre/haricot stressés."
+action_now = "Baissez immédiatement la température et remontez l'humidité de l'air (ombrage 30–40 %, bassinage des allées le matin, douche fraîche sous le revers des feuilles sur concombre/haricot hors plein soleil ; jamais de mouillage tardif sur tomate)."
+prevention = "Aérez largement la serre, blanchissez la toiture en juin, évitez tout excès d'azote, et en cas de début de foyer en serre lâchez précocement son prédateur spécifique Phytoseiulus persimilis (acarien auxiliaire redoutable)."
+chapter_slug = "conduite-serre-froide"
+chapter_number = "14.2"
+
+[[cases]]
+id = "tuta-absoluta-tomate"
+category = "feuilles"
+plants = ["tomate-solanacees"]
+image = "diag-ravageurs-emergents.webp"
+quick_check = "Larges plages translucides blanchâtres (mines en poche) dans les feuilles de tomate avec micro-crottes noires et minuscule chenille vert-crème ?"
+symptom = "Feuilles de tomate creusées de larges galeries translucides en plaques parcheminées, suivies de petits trous dans les fruits verts près du calice"
+kind = "ravageur"
+kind_label = "Ravageur émergent (microlépidoptère)"
+diagnosis = "Mineuse sud-américaine de la tomate (Tuta absoluta)"
+cause = "Minuscule papillon nocturne gris-brun (6–7 mm) très actif sous abri et dans le Sud, capable d'enchaîner 8 à 12 générations par an dès 20 °C."
+action_now = "Supprimez et évacuez immédiatement en sac fermé (jamais au compost !) chaque foliole minée et fruit percé ; installez un piège delta à phéromones + bac d'eau huileuse sous lampe pour piégeage massif des mâles, et pulvérisez du Bacillus thuringiensis kurstaki (Btk) le soir dès l'éclosion des larves (avant qu'elles n'entrent dans la feuille)."
+prevention = "Posez des filets insect-proof (maille ≤ 0,8 mm) aux ouvrants de serre, favorisez la punaise prédatrice Macrolophus pygmaeus sur plantes-banques (souci, inule visqueuse) et respectez un vide sanitaire strict sans Solanacées en hiver."
+chapter_slug = "biocontrole-pnpp-preuves"
+chapter_number = "19.3"
+
+[[cases]]
+id = "thrips-poireau-oignon"
+category = "feuilles"
+plants = ["racines-bulbes", "tomate-solanacees"]
+image = "diag-ravageurs-emergents.webp"
+quick_check = "Stries gris-argenté brillantes sur feuilles de poireau ou d'oignon constellées de minuscules points noirs (déjections) ?"
+symptom = "Plages décolorées gris-argenté d'aspect plombé sur les feuilles de poireau, oignon ou concombre, ponctuées de petits points noirs goudronneux"
+kind = "ravageur"
+kind_label = "Ravageur (thysanoptère piqueur)"
+diagnosis = "Thrips du tabac / de l'oignon (Thrips tabaci)"
+cause = "Insecte minuscule très fin (1–1,5 mm) aux ailes frangées qui râpe l'épiderme et vide les cellules végétales (les remplaçant par de l'air, d'où l'aspect argenté) ; il pullule par temps chaud et sec."
+action_now = "Rétablissez la fraîcheur par des arrosages par aspersion fine le matin (les thrips détestent l'eau et l'humidité fraîche) et posez des plaques engluées bleues (couleur qui attire spécifiquement les thrips sans trop piéger les abeilles)."
+prevention = "Maintenez un paillage frais autour des Alliacées, associez-les à des bandes fleuries hébergeant punaises Orius et chrysopes, et éliminez les résidus d'oignons/poireaux attaqués en fin de culture (rotation 3–4 ans)."
+chapter_slug = "maitrise-racines-alliacees"
+chapter_number = "13.2"
+
+[[cases]]
+id = "ver-blanc-hanneton"
+category = "jeunes-plants"
+plants = ["feuilles-salades", "racines-bulbes", "petits-fruits"]
+image = "diag-sol-racines-ravageurs.webp"
+quick_check = "Grosse larve blanche arquée en C à grosse tête orange, 6 longues pattes et abdomen grisâtre trouvée sous une salade ou fraisier flétri ?"
+symptom = "Laitues, fraisiers ou jeunes plants qui flétrissent brutalement d'un coup, le collet et les racines étant sectionnés net sous terre"
+kind = "ravageur"
+kind_label = "Ravageur du sol (coléoptère — vérifier vs cétoine !)"
+diagnosis = "Ver blanc / larve de hanneton (Melolontha melolontha)"
+cause = "La larve de hanneton vit 3 ans sous terre en dévorant les racines vivantes (surtout sur ancienne prairie retournée). ATTENTION : ne la confondez jamais avec la larve de cétoine dorée (alliée du compost !), qui a une toute petite tête, des pattes très courtes, un gros cul rond et ne mange que du bois/compost mort."
+action_now = "Dès qu'une laitue fane sans raison, fouillez immédiatement les 5–10 premiers centimètres autour de sa racine pour capturer la larve (test infaillible : sur une surface plane, le hanneton rampe sur ses pattes, la cétoine rampe sur le dos !)."
+prevention = "Accueillez ses grands prédateurs (hérissons, merles, taupes, poules en automne sur planches vides) ; en cas d'infestation avérée de hannetons sur fraisiers, appliquez des nématodes auxiliaires Heterorhabditis bacteriophora en août-septembre sur sol humide > 14 °C."
+chapter_slug = "autonomie-eau-biodiversite"
+chapter_number = "10.3"
+
+[[cases]]
+id = "courtiliere-galeries"
+category = "jeunes-plants"
+plants = ["feuilles-salades", "racines-bulbes"]
+image = "diag-sol-racines-ravageurs.webp"
+quick_check = "Lignes de semis soulevées par des micro-tunnels superficiels (1–2 cm) avec jeunes racines coupées sur sol humifère humide ?"
+symptom = "Semis et jeunes plants soulevés et sectionnés le long de galeries rasantes en surface, parfois tubercules rongés en sol meuble et riche"
+kind = "ravageur"
+kind_label = "Ravageur localisé (orthoptère fouisseur)"
+diagnosis = "Courtilière / taupe-grillon (Gryllotalpa gryllotalpa)"
+cause = "Gros insecte fouisseur de 4–5 cm muni de puissantes pattes avant en pelles qui creuse des galeries superficielles dans les sols légers, humifères et frais pour chasser les larves — cisaillant au passage toutes les racines sur sa trajectoire."
+action_now = "Piégeage doux sans poison : enterrez à ras du sol dans le passage d'une galerie un bocal lisse (ou une boîte remplie d'un peu d'eau ou de fumier chaud attractif en automne) pour capturer et relâcher l'insecte loin du potager (espèce en déclin dans de nombreuses régions)."
+prevention = "Évitez l'excès de fumier frais enfoui en surface qui l'attire pour hiverner, arrosez de façon mesurée et appliquez si nécessaire des nématodes spécifiques Steinernema carpocapsae au printemps (mai-juin, sol > 15 °C)."
+chapter_slug = "autonomie-eau-biodiversite"
+chapter_number = "10.3"
+
+[[cases]]
+id = "nematodes-galles-racines"
+category = "jeunes-plants"
+plants = ["tomate-solanacees", "racines-bulbes", "courges"]
+image = "diag-sol-racines-ravageurs.webp"
+quick_check = "Plants chétifs qui fanent au soleil malgré un sol humide + racines couvertes de nodosités/boules charnues déformées (hors Fabacées) ?"
+symptom = "Croissance bloquée, flétrissement en milieu de journée et racines boursouflées en chapelets de galles charnues (tomate, concombre, carotte, laitue)"
+kind = "ravageur"
+kind_label = "Ravageur tellurique (nématode phytoparasite)"
+diagnosis = "Nématodes à galles des racines (Meloidogyne spp.)"
+cause = "Vers microscopiques du sol (< 1 mm) qui pénètrent dans les racines, détournent la sève et forment des tumeurs bloquant l'absorption d'eau ; favorisés par les sols sableux chauds et le retour trop fréquent de tomates/concombres sous serre. (Ne pas confondre avec les petites nodosités roses utiles sur racines de haricots/pois/fèves !)"
+action_now = "Arrachez soigneusement les racines très gallées en fin de culture et évacuez-les hors du compost froid (elles libèrent des milliers d'œufs) ; ne déplacez pas la terre contaminée sur vos outils ou bottes vers d'autres planches."
+prevention = "Combinez rotation longue (4 ans hors Solanacées/Cucurbitacées), plantation de tomates greffées sur porte-greffes résistants (résistance génétique Mi), culture d'engrais verts nématicides (œillet d'Inde Tagetes patula en dense 3 mois, moutarde brune ou sorgho fourrager broyé), apports massifs de compost mûr et solarisation estivale 4–6 semaines sous serre si attaque grave."
+chapter_slug = "maitrise-solanacees"
+chapter_number = "13.1"

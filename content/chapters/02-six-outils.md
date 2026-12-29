@@ -2,7 +2,70 @@ Quand on entre dans une jardinerie pour la première fois, on se retrouve face �
 
 Pas besoin de motoculteur bruyant, pas besoin d'essence, pas besoin de dizaines de gadgets. Mieux vaut investir dans **peu d'outils, mais solides, bien équilibrés et adaptés à votre taille** : ils vous accompagneront pendant plusieurs décennies et rendront chaque séance au jardin fluide et silencieuse.
 
-{{figure:six-outils-planche.webp|Planche 1 — La panoplie complète du maraîcher à la main : de gauche à droite, la grelinette (5 dents), le râteau droit, le sarcloir oscillant, le plantoir en T, le cordeau en jute et l'arrosoir en zinc muni de sa pomme fine.|Planche naturaliste montrant six outils manuels de maraîchage alignés : grelinette, râteau, sarcloir oscillant, plantoir, cordeau et arrosoir}}
+:::cartes id=six-outils-essentiels cols=3
+@titre Les 6 outils essentiels du maraîcher à la main
+@soustitre Une panoplie sobre, durable et silencieuse — sans motoculteur ni gadgets superflus.
+
+---
+image: carte-outil-grelinette.webp
+alt: Illustration aquarelle d'une grelinette française à 5 dents en acier forgé et deux grands manches en frêne
+badge: Outil 1
+ton: forest
+titre: 1. Grelinette
+meta: Aérer sans retourner
+
+Décompacte la terre sur 20–25 cm en préservant l'ordre des étages vivants du sol.
+
+---
+image: carte-outil-rateau.webp
+alt: Illustration aquarelle d'un râteau maraîcher droit en acier à dents courtes
+badge: Outil 2
+ton: slate
+titre: 2. Râteau droit
+meta: Affiner le lit de semence
+
+Casse les mottes, nivelle la planche et referme délicatement les sillons avec son dos plat.
+
+---
+image: carte-outil-sarcloir.webp
+alt: Illustration aquarelle d'un sarcloir oscillant à lame étrier au bout d'un long manche en bois
+badge: Outil 3
+ton: ochre
+titre: 3. Sarcloir oscillant
+meta: Scalper à 1–2 cm
+
+Tranche les très jeunes adventices au ras de la surface, debout et sans effort.
+
+---
+image: carte-outil-plantoir.webp
+alt: Illustration aquarelle d'un plantoir en bois dur en forme de T avec pointe métallique
+badge: Outil 4
+ton: slate
+titre: 4. Plantoir en T
+meta: Repiquer vite et droit
+
+Ouvre un puits conique propre pour installer poireaux, salades et jeunes mottes.
+
+---
+image: carte-outil-cordeau.webp
+alt: Illustration aquarelle d'un cordeau en ficelle de jute enroulé sur deux piquets de bois
+badge: Outil 5
+ton: ochre
+titre: 5. Cordeau
+meta: Tracer des rangs droits
+
+Un rang tiré au cordeau se sarcle trois fois plus vite sans blesser vos jeunes semis.
+
+---
+image: carte-outil-arrosoir.webp
+alt: Illustration aquarelle d'un arrosoir en zinc muni de sa pomme fine en laiton
+badge: Outil 6
+ton: forest
+titre: 6. Arrosoir à pomme fine
+meta: Arroser en pluie douce
+
+Mouille finement sans déplacer les petites graines ni tasser la terre en croûte.
+:::
 
 ## Présentation des 6 outils indispensables
 
@@ -15,7 +78,7 @@ C'est la pièce maîtresse du maraîchage manuel moderne. Inventée en France da
 - **Son rôle** : décompacter et aérer la terre sur 20 à 25 cm avant d'installer une culture, sans jamais inverser les couches du sol.
 - **Combien de dents choisir ?** En sol léger ou équilibré, une **5 dents** avance vite ; en sol très argileux ou lourd (ou si vous avez un petit gabarit), une **4 dents** demande beaucoup moins d'effort.
 
-{{figure:grelinette-ergonomie.webp|Planche 2 — La grelinette en action : les deux manches en frêne permettent de répartir l'effort de façon symétrique sur les deux épaules et d'utiliser simplement le poids du corps pour enfoncer les dents.|Illustration aquarelle d'une grelinette française à 5 dents plantée dans une terre brune grumeleuse avec un trèfle et un ver de terre}}
+{{figure:grelinette-ergonomie.webp|Planche 1 — La grelinette en action : les deux manches en frêne permettent de répartir l'effort de façon symétrique sur les deux épaules et d'utiliser simplement le poids du corps pour enfoncer les dents.|Illustration aquarelle d'une grelinette française à 5 dents plantée dans une terre brune grumeleuse avec un trèfle et un ver de terre}}
 
 ### 2. Le râteau droit en acier — *Niveler et préparer le lit de semence*
 
@@ -30,7 +93,7 @@ Si vous ne connaissez pas encore cet outil, il va transformer votre rapport au d
 - **Son rôle** : trancher les très jeunes herbes indésirables **juste sous la surface** (1 à 2 cm de profondeur) en un simple va-et-vient, **sans se pencher**.
 - **Le secret** : il ne sert pas à arracher de gros chardons de 30 cm, mais à passer très vite dès le stade **« fil blanc »** (minuscule germe blanc filiforme juste sous ou au ras de la croûte, avant même l'ouverture des feuilles vertes) ou au stade **cotylédons**.
 
-{{figure:sarcloir-fil-blanc.webp|Planche 3 — Le geste exact du sarcloir oscillant : la lame étrier glisse horizontalement à 1 ou 2 cm sous la surface pour trancher les jeunes adventices dès le stade « fil blanc » ou cotylédons, sans jamais déranger le rang de légumes voisins.|Illustration aquarelle d'un sarcloir oscillant tranchant de jeunes pousses d'adventices au ras d'un rang de légumes}}
+{{figure:sarcloir-fil-blanc.webp|Planche 2 — Le geste exact du sarcloir oscillant : la lame étrier glisse horizontalement à 1 ou 2 cm sous la surface pour trancher les jeunes adventices dès le stade « fil blanc » ou cotylédons, sans jamais déranger le rang de légumes voisins.|Illustration aquarelle d'un sarcloir oscillant tranchant de jeunes pousses d'adventices au ras d'un rang de légumes}}
 
 ### 4. Le plantoir en bois (en T) — *Repiquer à la bonne profondeur*
 
@@ -38,7 +101,7 @@ Un simple bâton de bois dur (frêne ou buis) taillé en pointe, avec une poign�
 
 - **Son rôle** : **repiquer** — c'est-à-dire replanter en pleine terre un jeune plant déjà démarré en caissette ou en godet (voir [chapitre 5.2](/cours/semis-en-godets) et [Premiers gestes](/premiers-gestes)) — en ouvrant un trou propre et calibré dans la terre meuble pour y glisser des plants à racines nues (poireaux, oignons, salades) ou de petites mottes, puis refermer délicatement la terre autour des racines.
 
-{{figure:plantoir-repiquage-poireau.webp|Planche 4 — Repiquage d'un poireau au plantoir en T : le bois dur ouvre un puits conique propre de 10 cm dans la terre meuble où les racines « habillées » (raccourcies par commodité mécanique — afin d'éviter que des racines trop longues ne se replient vers le haut dans le trou, sans que la coupe ne stimule physiologiquement la reprise ; en revanche, on évite de couper le feuillage dont les plaies odorantes attirent la mouche mineuse et la teigne, voir chapitre 5.2) descendent droites sans se plier.|Coupe aquarelle montrant un plantoir en T creusant un trou à côté d'un jeune poireau repiqué}}
+{{figure:plantoir-repiquage-poireau.webp|Planche 3 — Repiquage d'un poireau au plantoir en T : le bois dur ouvre un puits conique propre de 10 cm dans la terre meuble où les racines « habillées » (raccourcies par commodité mécanique — afin d'éviter que des racines trop longues ne se replient vers le haut dans le trou, sans que la coupe ne stimule physiologiquement la reprise ; en revanche, on évite de couper le feuillage dont les plaies odorantes attirent la mouche mineuse et la teigne, voir chapitre 5.2) descendent droites sans se plier.|Coupe aquarelle montrant un plantoir en T creusant un trou à côté d'un jeune poireau repiqué}}
 
 ### 5. Le cordeau — *Semer droit pour mieux entretenir*
 
@@ -53,27 +116,83 @@ Choisissez un arrosoir solide (en zinc durable ou en plastique épais recyclé) 
 - **Son rôle** : mouiller en pluie douce. Un jet d'eau brutal déplace les graines de laitue ou de carotte et tasse la surface de la terre en croûte dure.
 - **Astuce de pro** : orientez les trous de la pomme **vers le haut** pour que l'eau retombe en gouttelettes légères par gravité, comme une pluie de printemps !
 
-{{figure:arrosoir-pomme-haut.webp|Planche 5 — Le secret d'un arrosage qui ne déplace jamais les graines : pomme en laiton orientée vers le ciel pour créer un arc de pluie fine retombant en douceur sur les sillons fraîchement semés.|Illustration aquarelle d'un arrosoir en zinc avec la pomme orientée vers le haut arrosant un semis en pluie fine}}
+{{figure:arrosoir-pomme-haut.webp|Planche 4 — Le secret d'un arrosage qui ne déplace jamais les graines : pomme en laiton orientée vers le ciel pour créer un arc de pluie fine retombant en douceur sur les sillons fraîchement semés.|Illustration aquarelle d'un arrosoir en zinc avec la pomme orientée vers le haut arrosant un semis en pluie fine}}
 
 ## L'ergonomie : travailler longtemps sans jamais avoir mal au dos
 
 Le mythe du maraîchage manuel « éreintant » vient presque toujours de deux erreurs : un **manche trop court** et un **dos courbé**.
 
-{{svg:posture-dos}}
+:::cartes id=posture-dos cols=2
+@titre Ergonomie au potager — travailler sans mal de dos
+@soustitre Adapter la longueur du manche à sa taille et utiliser le poids du corps plutôt que les lombaires.
 
-Retenez ces trois règles simples avant chaque geste :
+---
+image: carte-posture-mauvaise.webp
+alt: Illustration aquarelle d'un jardinier au dos courbé avec un manche trop court montrant les lombaires en tension et une fatigue rapide
+badge: À éviter
+ton: terracotta
+titre: Dos rond & manche court
+meta: Lombaires en tension · fatigue rapide
 
-1. **La règle de la hauteur du manche** : pour un râteau ou un sarcloir, le manche posé au sol doit arriver **entre votre épaule et votre menton**. Si vous devez vous pencher pour que la lame touche terre, le manche est trop court.
-2. **Le poids du corps, pas les lombaires** : pour enfoncer une grelinette, montez tranquillement sur la barre d'appui avec votre pied et laissez la gravité faire le travail. Pour tirer les manches vers vous, **reculez d'un pas en gardant le dos droit**.
-3. **Ne marchez jamais sur vos planches** : travaillez toujours depuis l'allée (ou en reculant derrière la grelinette). Une terre jamais piétinée reste souple et demande trois fois moins de force à travailler la saison suivante !
+- Un manche trop court oblige à casser le dos en avant à chaque coup d'outil.
+- Tout l'effort pèse sur les **lombaires** au lieu des jambes et du poids du corps.
+
+---
+image: carte-posture-bonne.webp
+alt: Illustration aquarelle d'un jardinier au dos droit utilisant une grelinette à manches à hauteur d'épaule en appuyant au poids du corps
+badge: Bon geste
+ton: forest
+titre: Dos droit & poids du corps
+meta: Manche entre épaule et menton · bras en levier
+
+- **Règle de la hauteur du manche** : posé au sol, il doit arriver **entre votre épaule et votre menton**.
+- **Poids du corps** : montez sur la barre d'appui pour enfoncer les dents, puis tirez les manches en reculant d'un pas, **colonne droite**.
+:::
+
+Retenez également la troisième règle d'or : **ne marchez jamais sur vos planches** — travaillez toujours depuis l'allée (ou en reculant derrière la grelinette). Une terre jamais piétinée reste souple et demande trois fois moins de force à travailler la saison suivante !
 
 ### La chorégraphie des 3 gestes clés
 
-- **Passer la grelinette** : placez-vous sur la planche et travaillez **en reculant**, avec un pas tous les **15 à 20 cm**. Enfoncez les dents verticalement au poids du corps sur la barre d'appui, tirez doucement les manches vers vous d'un angle mesuré (environ **30 à 45°**) pour fissurer la motte sans la retourner, puis remontez droit et reculez d'un pas. *Si les dents butent sur une grosse pierre ou une racine, ne faites jamais levier brutalement au risque de les tordre : dégagez l'obstacle avant de continuer.*
-- **Manier le sarcloir oscillant** : tenez le manche **pouces dirigés vers le haut** (poignets dans l'axe, bras relâchés près du corps — jamais en mouvement de pioche !). Faites glisser la lame à plat à **1–2 cm de profondeur** par petits allers-retours fluides **en reculant**, pour ne jamais repiétiner les jeunes adventices fraîchement tranchées (qui risqueraient sinon de se repiquer). Une lame de **12 à 15 cm de large** est la plus polyvalente pour circuler entre vos rangs sur une planche de 80 cm.
-- **Niveler au râteau droit** : réalisez de petits va-et-vient courts, manche tenu haut, pour casser les mottes et lisser la surface sans entraîner toute la terre au bout de la planche. Pour refermer puis **plomber** délicatement un sillon de semis, retournez simplement la tête **dents vers le haut** et appuyez avec le dos plat du râteau.
+:::cartes id=choregraphie-grelinette-sarcloir cols=3
+@titre Chorégraphie des gestes clés en reculant
+@soustitre Travailler dos droit et en reculant divise l'effort par deux et évite de repiétiner la terre fraîchement travaillée.
 
-{{schema:choregraphie-grelinette-sarcloir}}
+---
+image: carte-geste-grelinette-enfoncer.webp
+alt: Jardinier debout dos droit enfonçant verticalement les dents d'une grelinette au poids du corps
+badge: Grelinette · 1
+ton: forest
+titre: 1. Enfoncer au poids du corps
+meta: Pied sur la barre · dents verticales · jamais sur terre mouillée
+
+- Placez-vous sur la planche en travaillant **en reculant** (un pas tous les **15 à 20 cm**).
+- Laissez la gravité enfoncer les dents verticalement sans forcer sur le dos.
+
+---
+image: carte-geste-grelinette-basculer.webp
+alt: Jardinier basculant doucement les manches de la grelinette à 30 à 45 degrés pour fissurer la motte sans la retourner
+badge: Grelinette · 2
+ton: forest
+titre: 2. Basculer à 30–45° puis reculer
+meta: Fissure la motte sans inverser les étages
+
+- Tirez doucement les manches d'un angle mesuré (**30 à 45°**), remontez droit et **reculez de 15–20 cm**.
+- *Si les dents butent sur une grosse pierre ou racine, ne faites jamais levier brutalement au risque de les tordre : dégagez l'obstacle d'abord.*
+
+---
+image: carte-geste-sarcloir.webp
+alt: Jardinier debout passant le sarcloir oscillant en reculant entre deux rangs de jeunes plants
+badge: Sarcloir
+ton: ochre
+titre: 3. Sarcloir : scalper à 1–2 cm
+meta: Prise « pouces vers le haut » · par après-midi sec
+
+- Poignets dans l'axe, **pouces vers le haut** (jamais en coup de pioche !), lame de **12–15 cm** à plat sur **1–2 cm max**.
+- Travaillez **en reculant** par petits va-et-vient fluides pour ne pas repiétiner les adventices tranchées.
+
+===
+**Et pour niveler au râteau droit** : procédez par petits va-et-vient courts, manche tenu haut, pour casser les mottes sans entraîner la terre au bout de la planche ; retournez la tête **dents vers le haut** pour refermer et **plomber** délicatement un sillon de semis avec le dos plat.
+:::
 
 ## Budget de démarrage, critères de qualité et alliés utiles
 
@@ -81,18 +200,105 @@ Inutile de tout acheter le premier week-end — ni de viser d'emblée 200 m² ! 
 
 - **Budget indicatif pour les 6 outils neufs de qualité** : comptez environ **150 à 300 €** au total (la grelinette en acier forgé représente à elle seule 90 à 150 €).
 - **Alternatives économiques** : râteau, arrosoir et fourche se trouvent très facilement en **brocante, recyclerie ou sur les petites annonces**, et le cordeau comme le plantoir peuvent se fabriquer maison en dix minutes. En année 1, priorisez **grelinette (ou fourche-bêche utilisée sans retourner), râteau, sarcloir oscillant et arrosoir à pomme fine**.
-- **Reconnaître un bon outil (en magasin ou en brocante)** : privilégiez une tête en **acier forgé** (ou acier trempé épais, jamais de tôle fine peinte qui plie), un **emmanchement à douille** (le manche entre dans un cône métallique robuste, bien plus résistant qu'une simple tige fine à soie) et un **manche en frêne non verni** dont les **fibres sont bien droites et sans gros nœud** (un nœud est un point de casse net sous effort).
 
-Au fil de vos premières semaines, cinq alliés très concrets viendront naturellement compléter vos 6 outils :
-- **La fourche à fumier (4 dents fines courbées)** ou **fourche à foin** : indispensable dès que vous manipulez paille, feuilles mortes ou compost (la grelinette est trop droite et lourde pour charger, et le râteau ne soulève pas la paille).
-- **La brouette** : choisissez une **roue pneumatique large ou increvable** (beaucoup plus roulante sur l'herbe et la terre) et chargez toujours le poids **vers l'avant, au-dessus de l'essieu**, pour soulager vos bras et votre dos.
-- **Le transplantoir** (petite pelle à main courbée) : indispensable pour creuser les trous de plantation des godets de tomates, courges ou choux.
-- **Le croc ou la griffe** (3 ou 4 dents recourbées) : pratique pour incorporer superficiellement le compost en surface ou décompacter une croûte fine.
-- **Le sécateur à lame franche (*by-pass*)** : utile pour tailler les feuilles malades, récolter proprement les courgettes et couper les tiges d'engrais verts ou de cultures terminées au ras du sol.
-- **Deux petits « oubliés » du Jour 1 qui évitent bien des confusions** : un paquet d'**étiquettes durables (bois ou ardoise) + un crayon à papier graphite** (l'encre des feutres classiques s'efface au soleil en trois semaines, alors que le graphite résiste à la pluie et aux UV toute la saison — indispensable pour ne pas oublier où sont semées vos carottes !), ainsi qu'un **panier ajouré et un couteau de récolte**.
-- **Et si vous cultivez uniquement sur balcon ou en bacs ?** Oubliez grelinette, râteau et brouette : **3 petits outils suffisent largement** — un **transplantoir** solide en acier, un **petit arrosoir de 5 L à pomme fine** et un **sécateur *by-pass*** (plus une petite griffe à main pour aérer la surface des bacs — voir [chapitre 14.3](/cours/potager-bacs-balcon-terrasse)).
+### Reconnaître un outil qui dure 30 ans (en magasin ou en brocante)
 
-{{schema:anatomie-outils-allies}}
+:::cartes id=qualite-outil cols=2
+@titre Vérifier l'emmanchement et le bois en 10 secondes
+@soustitre Un acier forgé monté sur douille rivée et frêne droit traverse plusieurs décennies ; la tôle fine peinte cède au premier caillou.
+
+---
+image: carte-outil-douille-bon.webp
+alt: Gros plan aquarelle d'un emmanchement à douille conique en acier forgé rivé sur un manche en frêne non verni à fibres droites
+badge: À privilégier
+ton: forest
+titre: Douille rivée + frêne à fibres droites
+meta: Acier forgé épais · bois non verni sans nœud
+
+- **Emmanchement à douille** : le manche entre dans un cône métallique forgé et rivé — zéro flexion.
+- **Frêne non verni, fibres droites** : absorbe les chocs et évite les ampoules.
+
+---
+image: carte-outil-soie-mauvais.webp
+alt: Gros plan aquarelle d'un outil premier prix en tôle fine peinte à soie fragile et manche fissuré autour d'un gros nœud
+badge: À éviter
+ton: terracotta
+titre: Tôle mince à soie + nœud dans le bois
+meta: Se tord au premier caillou · casse sous effort
+
+- **Tôle fine peinte + soie mince** : la petite tige centrale plie et fend la virole dès le premier sol caillouteux.
+- **Gros nœud ou fente** (ou manche verni glissant) : point de rupture net dès le premier levier.
+:::
+
+### Les alliés utiles au fil des premières semaines
+
+:::cartes id=anatomie-outils-allies cols=3
+@titre Compléter ses 6 outils selon ses besoins
+@soustitre Cinq alliés concrets (plus les deux petits « oubliés » du Jour 1) à acquérir progressivement — sans tout acheter le premier week-end.
+
+---
+image: carte-allie-fourche.webp
+alt: Illustration aquarelle d'une fourche à fumier à 4 dents fines courbées sur manche en bois
+badge: Paillis & compost
+ton: ochre
+titre: Fourche à fumier (4 dents)
+meta: Paille, feuilles mortes & compost
+
+Indispensable pour charger paille et compost (la grelinette est trop droite et lourde, le râteau ne soulève pas la paille).
+
+---
+image: carte-allie-brouette.webp
+alt: Illustration aquarelle d'une brouette métallique robuste à roue pneumatique large
+badge: Transport
+ton: slate
+titre: Brouette
+meta: Poids chargé au-dessus de l'essieu
+
+Choisissez une **roue pneumatique large ou increvable** et chargez toujours vers l'avant pour soulager bras et dos.
+
+---
+image: carte-allie-transplantoir.webp
+alt: Illustration aquarelle d'un transplantoir à main en acier forgé et manche en bois
+badge: Plantation
+ton: forest
+titre: Transplantoir
+meta: Trous de godets (tomates, courges, choux)
+
+Petite pelle à main courbée indispensable pour creuser les trous de plantation des mottes et godets.
+
+---
+image: carte-allie-croc.webp
+alt: Illustration aquarelle d'une petite griffe croc à 3 dents recourbées
+badge: Surface
+ton: ochre
+titre: Croc ou griffe (3–4 dents)
+meta: Griffer le compost sur 3 cm
+
+Pratique pour incorporer superficiellement le compost mûr ou briser une fine croûte de surface.
+
+---
+image: carte-allie-secateur.webp
+alt: Illustration aquarelle d'un sécateur à lame franche by-pass
+badge: Taille & récolte
+ton: forest
+titre: Sécateur by-pass
+meta: Lame franche · coupe nette
+
+Utile pour tailler les feuilles malades, récolter proprement les courgettes et couper les tiges terminées au ras du sol.
+
+---
+image: carte-allie-etiquettes.webp
+alt: Illustration aquarelle d'étiquettes en bois accompagnées d'un crayon à papier graphite
+badge: Oubliés du Jour 1
+ton: slate
+titre: Étiquettes bois + crayon graphite
+meta: Résiste à la pluie et aux UV toute la saison
+
+L'encre des feutres s'efface au soleil en trois semaines, alors que le **graphite** reste lisible jusqu'à la récolte (complétez avec un panier ajouré et un couteau de récolte).
+
+===
+**Potager uniquement sur balcon ou en bacs ?** Oubliez grelinette, râteau et brouette : **3 petits outils suffisent** — un **transplantoir** solide en acier, un **arrosoir de 5 L à pomme fine** et un **sécateur *by-pass*** (plus une petite griffe à main — voir [chapitre 14.3](/cours/potager-bacs-balcon-terrasse)).
+:::
 
 :::attention Confort et sécurité dès la première séance
 - **Chaussures fermées et rigides** indispensables dès que vous utilisez une grelinette ou une fourche (jamais en tongs ni en baskets souples !).
@@ -108,7 +314,7 @@ Au fil de vos premières semaines, cinq alliés très concrets viendront naturel
 
 Un bon outil en acier forgé et bois de frêne peut traverser **plusieurs décennies** à condition de ne jamais le ranger couvert de terre humide. Le prochain chapitre ([**2.2 — Affûter & entretenir ses outils**](/cours/affuter-et-entretenir)) vous montre en détail la chimie de la rouille, la bonne méthode d'affûtage à la lime et le soin annuel des manches en frêne.
 
-{{figure:entretien-outils-huile.webp|Planche 6 — Le coin entretien du maraîcher : brosse dure pour ôter la terre, lime plate pour raviver le tranchant du sarcloir, et chiffon d'huile de lin réservé à la protection annuelle des manches en frêne (détails au chapitre 2.2).|Illustration aquarelle d'un établi d'entretien d'outils avec huile de lin, chiffon en lin, lime plate, brosse et tête de sarcloir propre}}
+{{figure:entretien-outils-huile.webp|Planche 5 — Le coin entretien du maraîcher : brosse dure pour ôter la terre, lime plate pour raviver le tranchant du sarcloir, et chiffon d'huile de lin réservé à la protection annuelle des manches en frêne (détails au chapitre 2.2).|Illustration aquarelle d'un établi d'entretien d'outils avec huile de lin, chiffon en lin, lime plate, brosse et tête de sarcloir propre}}
 
 ## À vous de jouer : quel outil pour quelle situation ?
 

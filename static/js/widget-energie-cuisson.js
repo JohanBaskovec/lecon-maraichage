@@ -290,7 +290,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calculateur sobriété énergétique • Chapitre 22.2</p>
+          <p class="lab-kicker">Calculateur sobriété énergétique • Chapitre 26.2</p>
           <h3>Calculateur Énergie sobre : bois sec vs vert, marmite norvégienne &amp; kit solaire 12 V</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

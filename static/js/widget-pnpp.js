@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-pnpp",
   exerciseId: "atelier-pnpp",
-  kicker: "Atelier biocontrôle & PNPP • Chapitre 18.3",
+  kicker: "Atelier biocontrôle & PNPP • Chapitre 19.3",
   heading: "Choisir le bon levier biologique prouvé face aux ravageurs",
   tablistLabel: "Choisir un scénario de biocontrôle",
   tabPrefix: "Cas",

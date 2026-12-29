@@ -1,0 +1,61 @@
+title = "Contrôle du chapitre 16.6 — Récolte, fruitier, jus pasteurisé, cidre & confitures"
+intro = "Cinq questions pratiques et scientifiques sur la maturité climactérique, le fruitier, la patuline, la fermentation du cidre et la chimie des confitures."
+
+[[questions]]
+id = "arbo6-q1"
+kind = "choice"
+prompt = "Pourquoi faut-il cueillir les poires (Williams, Conférence, Comice) encore légèrement fermes avant qu'elles ne ramollissent sur l'arbre, contrairement aux cerises ?"
+options = [
+  "Parce que la poire est un fruit climactérique qui achève sa maturation grâce à l'éthylène après cueillette (et blettit/devient farineuse si on la laisse mollir sur l'arbre), alors que la cerise non climactérique ne sucre plus jamais une fois cueillie",
+  "Parce que les poires ne contiennent pas encore d'amidon quand elles sont mûres",
+  "Parce que les cerises continuent de mûrir trois semaines au fruitier",
+  "Uniquement pour éviter que les poires ne soient trop sucrées"
+]
+correct_index = 0
+explanation = "Les fruits climactériques (poires, pommes, coings, pêches) convertissent leur amidon en sucres sous l'effet de l'éthylène après récolte ; les non climactériques (cerises, baies, raisins) doivent impérativement être récoltés à maturité gustative."
+
+[[questions]]
+id = "arbo6-q2"
+kind = "choice"
+image = "pressoir-jus-cidre-fruitier.webp"
+prompt = "Lors du pressage d'un jus de pomme artisanal destiné à être pasteurisé, pourquoi doit-on écarter absolument toute pomme moisie ou largement pourrie de brun ?"
+options = [
+  "Uniquement pour une question de couleur du jus",
+  "Parce que les pourritures brunes (Penicillium expansum) produisent de la patuline, une mycotoxine dangereuse qui résiste à la chaleur et n'est PAS détruite par la pasteurisation",
+  "Parce que les pommes pourries empêchent la pasteurisation de monter à 78 °C",
+  "Parce qu'elles transforment instantanément le jus en alcool à 12 %"
+]
+correct_index = 1
+explanation = "La patuline est thermostable : chauffer à 78–80 °C ou même bouillir ne l'élimine pas ! Un tri rigoureux des fruits sains avant broyage est indispensable pour un jus artisanal sain."
+
+[[questions]]
+id = "arbo6-q3"
+kind = "choice"
+prompt = "À quelle température et pendant combien de temps pasteurise-t-on un jus de pomme fraîchement pressé pour le conserver 12 à 24 mois sans lui donner un goût de compote cuite ?"
+options = [
+  "50 °C pendant 30 secondes",
+  "78 à 80 °C pendant 2 à 3 minutes, embouteillé chaud à ras bord puis couché 5 minutes pour stériliser le bouchon",
+  "Ébullition forte à 100 °C pendant 45 minutes",
+  "Congélation à −5 °C pendant 2 heures puis stockage à température ambiante"
+]
+correct_index = 1
+explanation = "Entre 78 et 80 °C pendant 2–3 minutes, levures et moisissures sont inactivées tout en préservant les arômes frais du fruit (au-delà de 85–100 °C apparaît le goût de cuit)."
+
+[[questions]]
+id = "arbo6-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour réussir une confiture allégée en sucre (40–45 % de sucre au lieu de 60–65 %) qui se conserve un an à température ambiante dans un placard, il suffit de retourner le pot chaud 5 minutes sans aucune pasteurisation complémentaire."
+answer = false
+explanation = "Faux ! En dessous de ~60 % de sucres totaux, l'activité de l'eau (aw) reste assez élevée pour permettre le développement de moisissures : une confiture peu sucrée doit impérativement être soit conservée au réfrigérateur (2–3 semaines), soit pasteurisée au bain-marie (20 min à 85–90 °C)."
+
+[[questions]]
+id = "arbo6-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre les 4 étapes clés d'un cidre fermier pétillant maîtrisé et sans risque d'explosion de bouteille :"
+steps = [
+  "Assembler des pommes équilibrées (douces, acidulées et amères/tanniques), trier les fruits sains, broyer et presser",
+  "Laisser fermenter lentement en anaérobie (dame-jeanne à 8–14 °C sous barboteur) en suivant la baisse de densité au densimètre",
+  "Soutirer hors des lies et attendre une densité stable (ex. 1000–1005 inchangée sur 7 jours) avant embouteillage",
+  "Ajouter exactement 4–5 g/L de sucre et embouteiller en bouteilles épaisses champenoises/à cidre pour une prise de mousse sûre"
+]
+explanation = "Attendre une densité stabilisée puis doser précisément 4–5 g/L de sucre dans des bouteilles épaisses prévues pour la pression garantit une belle bulle fine sans jamais créer de bouteille-bombe !"

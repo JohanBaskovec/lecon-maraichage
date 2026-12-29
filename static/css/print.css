@@ -97,6 +97,15 @@ body {
   background: #fff;
 }
 
+.vcard-art img {
+  max-height: 65mm;
+}
+
+.plate-figure img,
+.diagram-plate img {
+  max-height: 110mm;
+}
+
 .crop-card,
 .saved-plan-box,
 .bed-calc-box {

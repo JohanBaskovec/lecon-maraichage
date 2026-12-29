@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 630px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 630px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.42) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 40px; top: 24px; width: 1080px; height: 584px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 630px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="630">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 630" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-hot" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#C44526"/>
+      </marker>
+      <marker id="arr-cold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2E649B"/>
+      </marker>
+    </defs>
+
+    <!-- SOLAR THERMAL THERMOSIPHON (LEFT) -->
+    <!-- Hot rising arrow along upper copper pipe -->
+    <line x1="380" y1="306" x2="380" y2="212" stroke="#C44526" stroke-width="2.6" marker-end="url(#arr-hot)"/>
+    <!-- Cold descending arrow along return copper pipe -->
+    <line x1="432" y1="286" x2="432" y2="394" stroke="#2E649B" stroke-width="2.6" marker-end="url(#arr-cold)"/>
+
+    <!-- Height difference ruler Δh between collector top and tank bottom -->
+    <g stroke="#2F5938" stroke-width="1.4">
+      <line x1="484" y1="274" x2="512" y2="274" stroke-dasharray="3,2"/>
+      <line x1="484" y1="322" x2="512" y2="322" stroke-dasharray="3,2"/>
+      <line x1="504" y1="276" x2="504" y2="320"/>
+    </g>
+    <rect x="444" y="287" width="110" height="22" rx="5" fill="#EEF4EC" fill-opacity="0.95" stroke="#3D6B44" stroke-width="1.1"/>
+    <text x="499" y="302" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#26482B">Δh ≥ 30–50 cm</text>
+
+    <!-- Label: Ballon PLUS HAUT (top-left) -->
+    <g>
+      <rect x="14" y="18" width="234" height="48" rx="6" fill="#FDF1ED" fill-opacity="0.95" stroke="#C44526" stroke-width="1.3"/>
+      <text x="131" y="38" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7F2A1B">Ballon surélevé (&gt; 55 °C)</text>
+      <text x="131" y="56" text-anchor="middle" class="sans" font-size="11.8" fill="#6E2E20">Serpentin glycol · zéro pompe</text>
+      <line x1="248" y1="46" x2="432" y2="178" stroke="#C44526" stroke-width="1.5"/>
+      <circle cx="432" cy="178" r="4" fill="#C44526"/>
+    </g>
+
+    <!-- Label: Capteur solaire 55–65° (mid-left) -->
+    <g>
+      <rect x="14" y="144" width="204" height="48" rx="6" fill="#FBF4E4" fill-opacity="0.95" stroke="#B67A22" stroke-width="1.3"/>
+      <text x="116" y="164" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">Capteur Sud 55–65°</text>
+      <text x="116" y="182" text-anchor="middle" class="sans" font-size="11.8" fill="#5C4422">Rendement 50–70 %</text>
+      <line x1="128" y1="192" x2="254" y2="346" stroke="#B67A22" stroke-width="1.5"/>
+      <circle cx="254" cy="346" r="4" fill="#B67A22"/>
+    </g>
+
+    <!-- Label: Thermosiphon legend inside empty ground-floor room -->
+    <g>
+      <rect x="444" y="346" width="152" height="66" rx="6" fill="#FAF7F0" fill-opacity="0.94" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="520" y="366" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#2D241C">Thermosiphon</text>
+      <text x="520" y="384" text-anchor="middle" class="sans" font-size="11.8" font-weight="600" fill="#C44526">↑ Chaud moins dense</text>
+      <text x="520" y="402" text-anchor="middle" class="sans" font-size="11.8" font-weight="600" fill="#2E649B">↓ Froid plus dense</text>
+    </g>
+
+    <!-- ROCKET MASS HEATER (RIGHT) -->
+    <!-- Hot rise arrow centered inside refractory heat riser & flue flow arrow -->
+    <line x1="812" y1="436" x2="812" y2="364" stroke="#C44526" stroke-width="2.5" marker-end="url(#arr-hot)"/>
+    <line x1="825" y1="490" x2="912" y2="490" stroke="#C44526" stroke-width="2.2" marker-end="url(#arr-hot)"/>
+    <!-- External air arrow under floor -->
+    <line x1="566" y1="538" x2="624" y2="538" stroke="#2E649B" stroke-width="2.4" marker-end="url(#arr-cold)"/>
+
+    <!-- Wavy infrared radiation lines rising from cob bench -->
+    <g fill="none" stroke="#C46A34" stroke-width="1.6" stroke-linecap="round">
+      <path d="M 852 430 Q 847 418 852 406 Q 857 394 852 384"/>
+      <path d="M 874 430 Q 869 418 874 406 Q 879 394 874 384"/>
+      <path d="M 896 430 Q 891 418 896 406 Q 901 394 896 384"/>
+    </g>
+
+    <!-- Label: Cheminée isolée (heat riser) inside upper attic void -->
+    <g>
+      <rect x="614" y="218" width="234" height="48" rx="6" fill="#FDF1ED" fill-opacity="0.95" stroke="#C44526" stroke-width="1.3"/>
+      <text x="731" y="238" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7F2A1B">Heat riser (800–1 000 °C)</text>
+      <text x="731" y="256" text-anchor="middle" class="sans" font-size="11.8" fill="#6E2E20">Post-combustion · fût étanche</text>
+      <line x1="766" y1="266" x2="808" y2="338" stroke="#C44526" stroke-width="1.5"/>
+      <circle cx="808" cy="338" r="4" fill="#C44526"/>
+    </g>
+
+    <!-- Label: Conduit fumées > 110 °C (top-right) -->
+    <g>
+      <rect x="974" y="18" width="174" height="62" rx="6" fill="#EEF4EC" fill-opacity="0.95" stroke="#3D6B44" stroke-width="1.3"/>
+      <text x="1061" y="37" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">Conduit DTU 24.1</text>
+      <text x="1061" y="54" text-anchor="middle" class="sans" font-size="11.8" fill="#3B593F">Fumées &gt; 100–120 °C</text>
+      <text x="1061" y="70" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#8C3B2B">⚠ Anti-bistre · ramonage</text>
+      <line x1="974" y1="54" x2="950" y2="96" stroke="#3D6B44" stroke-width="1.5"/>
+      <circle cx="950" cy="96" r="4" fill="#3D6B44"/>
+    </g>
+
+    <!-- Label: Banc d'inertie 1–3 t (right side) -->
+    <g>
+      <rect x="984" y="302" width="166" height="62" rx="6" fill="#FBF4E4" fill-opacity="0.95" stroke="#B67A22" stroke-width="1.3"/>
+      <text x="1067" y="321" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7A4F10">Banc terre (1–3 t)</text>
+      <text x="1067" y="338" text-anchor="middle" class="sans" font-size="11.8" fill="#5C4422">Rayonnement 12–24 h</text>
+      <text x="1067" y="354" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#26482B">✓ 2–3× moins de bois</text>
+      <line x1="984" y1="342" x2="902" y2="444" stroke="#B67A22" stroke-width="1.5"/>
+      <circle cx="902" cy="444" r="4" fill="#B67A22"/>
+    </g>
+
+    <!-- Label: Prise d'air ext. & détecteur CO (bottom-left/center) -->
+    <g>
+      <rect x="266" y="566" width="268" height="46" rx="6" fill="#EDF3FA" fill-opacity="0.95" stroke="#2E649B" stroke-width="1.3"/>
+      <text x="400" y="585" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#234366">Prise d'air ext. + détecteur CO</text>
+      <text x="400" y="603" text-anchor="middle" class="sans" font-size="11.8" fill="#2F547C">Bois sec &lt; 20 % · sécurité EN 50291</text>
+      <line x1="534" y1="582" x2="636" y2="536" stroke="#2E649B" stroke-width="1.5"/>
+      <circle cx="636" cy="536" r="4" fill="#2E649B"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

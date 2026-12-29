@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 22.3 — Prix de revient, vente directe, étiquetage & HACCP"
+intro = "Cinq questions pratiques pour fixer un juste prix rémunérateur, réussir ses ventes sur les marchés et respecter la réglementation INCO et HACCP."
+
+[[questions]]
+id = "fonc3-q1"
+kind = "choice"
+image = "vente-directe-etiquetage-haccp.webp"
+prompt = "Pourquoi un maraîcher qui calcule son prix de vente uniquement à partir du coût des graines, du terreau et des bocaux risque-t-il de vendre à perte ?"
+options = [
+  "Parce que le coût des graines représente 95 % du budget d'une micro-ferme",
+  "Parce qu'il oublie le temps de récolte, lavage et vente (40–55 % du temps total), les 10–20 % d'invendus/pertes, les amortissements et les cotisations MSA",
+  "Parce que la loi interdit de calculer un prix de revient en agriculture",
+  "Parce que les clients n'achètent jamais de légumes en dessous de 10 €/kg"
+]
+correct_index = 1
+explanation = "Le travail hors champ (récolte, lavage, conditionnement, marché), les pertes réelles, les amortissements (serres, chambre froide, véhicule) et les charges MSA représentent l'essentiel du vrai coût de revient."
+
+[[questions]]
+id = "fonc3-q2"
+kind = "choice"
+image = "vente-directe-etiquetage-haccp.webp"
+prompt = "Quelle obligation s'applique à la balance utilisée pour peser et vendre vos légumes au poids sur un marché de plein vent en France ?"
+options = [
+  "N'importe quelle balance numérique de cuisine précise à 5 g convient",
+  "Une balance homologuée métrologie légale (classe III, marquage CE + M) portant une vignette verte vérifiée tous les 2 ans",
+  "Seules les balances à plateaux et poids en fonte anciennes sont autorisées",
+  "La vérification périodique n'est obligatoire que si le chiffre d'affaires dépasse 100 000 €"
+]
+correct_index = 1
+explanation = "En vente directe au public, la métrologie légale impose un instrument de pesage homologué (CE + M, classe III) avec une vérification périodique tous les 2 ans attestée par la vignette verte visible du client."
+
+[[questions]]
+id = "fonc3-q3"
+kind = "choice"
+prompt = "Sur l'étiquette d'un bocal de velouté de légumes contenant du céleri-rave vendu en direct à la ferme, quelle règle du règlement INCO est obligatoire ?"
+options = [
+  "Indiquer une DLC stricte de 3 jours même si le bocal est stérilisé à l'autoclave",
+  "Mettre le mot « céleri » en évidence typographique (ex. en gras) dans la liste des ingrédients, car il fait partie des 14 allergènes majeurs",
+  "Afficher obligatoirement le tableau complet des calories et vitamines même en petite vente directe locale sans allégation",
+  "Ne pas indiquer le numéro de lot pour protéger son secret de fabrication"
+]
+correct_index = 1
+explanation = "Le céleri fait partie des 14 allergènes majeurs à mettre en évidence (gras, majuscules ou souligné). En revanche, la déclaration nutritionnelle bénéficie d'une exemption artisanale en vente directe locale sans allégation nutritionnelle."
+
+[[questions]]
+id = "fonc3-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Dans un petit atelier fermier ne disposant que d'une seule pièce, il est possible de respecter le principe HACCP de « marche en avant » dans le temps en séparant strictement les étapes sales et propres par un nettoyage et une désinfection complets."
+answer = true
+explanation = "Vrai ! Le Paquet Hygiène reconnaît la marche en avant dans l'espace (idéale) mais autorise aussi la marche en avant dans le temps dans les petites structures, à condition d'appliquer un séquençage strict avec nettoyage-désinfection complet entre lavage des légumes terreux et préparation propre."
+
+[[questions]]
+id = "fonc3-q5"
+kind = "order"
+prompt = "Classez les 4 zones d'un atelier de transformation respectant strictement la marche en avant (du plus sale au plus propre) :"
+steps = [
+  "Réception des caisses terreuses du champ, parage grossier et lavage initial (évacuation des déchets compost)",
+  "Préparation propre, découpe sur planche dédiée et lavage des mains au poste indépendant",
+  "Cuisson, mise en bocaux, stérilisation / pasteurisation et refroidissement maîtrisé",
+  "Stockage propre, pose de l'étiquette conforme INCO (allergènes, DDM/DLC, n° de lot) et comptoir de vente directe"
+]
+explanation = "La marche en avant interdit tout croisement entre produits terreux/déchets et produits propres ou finis : le flux avance toujours de la zone sale vers la zone de vente."

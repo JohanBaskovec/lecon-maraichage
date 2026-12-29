@@ -33,7 +33,7 @@ companions_reason = "Un grand verger clôturé permet de faire tourner poules et
 avoid = ["Planches fraîchement semées", "Épluchures salées ou avocat", "Fientes fraîches sur racines"]
 avoid_reason = "Une poule en liberté gratte les jeunes semis jusqu'à 10 cm de profondeur ; les fientes fraîches brûlent les racines par excès d'ammoniac et présentent un risque bactériologique sur légumes crus."
 chapter_slug = "basse-cour-oeufs-et-viande"
-chapter_number = "21.2"
+chapter_number = "25.2"
 
 [[animals]]
 slug = "canard-coureur-indien"
@@ -65,7 +65,7 @@ companions_reason = "Il complète la chasse diurne du carabe doré et la chasse 
 avoid = ["Jeunes semis de laitues non protégés", "Mare naturelle à amphibiens", "Granulés anti-limaces chimiques", "Eau stagnante croupie"]
 avoid_reason = "Il adore les jeunes pousses tendres de salades et fraises mûres s'il reste trop longtemps sur la planche, consomme têtards et jeunes grenouilles si on le laisse accéder à la mare, et le métaldéhyde ou l'excès de phosphate ferrique sont dangereux pour les palmipèdes."
 chapter_slug = "basse-cour-oeufs-et-viande"
-chapter_number = "21.2"
+chapter_number = "25.2"
 
 [[animals]]
 slug = "oie-fermiere"
@@ -97,7 +97,7 @@ companions_reason = "Sous un verger haute-tige, oies et poules valorisent très 
 avoid = ["Potager non clôturé", "Lotissement dense (bruit)", "Jeunes arbres sans protection de tronc"]
 avoid_reason = "Le bec dentelé de l'oie coupe net les légumes feuilles et les jeunes écorces tendres ; ses cris d'alerte portent loin en zone pavillonnaire."
 chapter_slug = "basse-cour-oeufs-et-viande"
-chapter_number = "21.2"
+chapter_number = "25.2"
 
 [[animals]]
 slug = "caille-japon"
@@ -129,7 +129,7 @@ companions_reason = "Sur un tout petit terrain urbain ou périurbain, cailles (e
 avoid = ["Coexistence directe avec des poules", "Grillage à grosses mailles", "Courants d'air froids"]
 avoid_reason = "Les poules blessent ou tuent les cailles et leur transmettent des parasites ; rats et belettes franchissent les mailles > 15–20 mm, tandis que chats et fouines blessent les oiseaux à travers les grosses mailles ou déchirent un grillage trop fin."
 chapter_slug = "basse-cour-oeufs-et-viande"
-chapter_number = "21.2"
+chapter_number = "25.2"
 
 [[animals]]
 slug = "lapin-fermier"
@@ -161,7 +161,7 @@ companions_reason = "Son fumier pailleux composté est l'un des meilleurs substr
 avoid = ["Tontes de tondeuse (même fraîches ou échauffées)", "Pommes de terre crues ou feuilles de tomate/rhubarbe", "Exposition plein soleil d'été"]
 avoid_reason = "Les Solanacées vertes et la rhubarbe sont toxiques pour le lapin ; la tonte de pelouse hachée finement fermente très vite et provoque une entérotoxémie aiguë."
 chapter_slug = "fumiers-et-amendements-animaux"
-chapter_number = "21.1"
+chapter_number = "25.1"
 
 [[animals]]
 slug = "pigeon-fermier"
@@ -193,7 +193,7 @@ companions_reason = "Mélangée à la paille ou au BRF composté, la colombine f
 avoid = ["Semis de pois/fèves non filetés (si vol libre)", "Application fraîche ou purin cru sur légumes"]
 avoid_reason = "La colombine pure fraîche brûle instantanément radicelles et feuillages par volatilisation ammoniacale et présente un risque sanitaire (Salmonella, pathogènes) sans compostage chaud."
 chapter_slug = "fumiers-et-amendements-animaux"
-chapter_number = "21.1"
+chapter_number = "25.1"
 
 # ---------- 2. Ruminants, prairie & traction (5 espèces) ----------
 
@@ -227,7 +227,7 @@ companions_reason = "La chèvre broute les ligneux hauts (ronces, arbustes) tand
 avoid = ["Jeunes arbres fruitiers non protégés", "If, thuya, laurier-cerise et laurier-rose", "Parcours fixe non tournant"]
 avoid_reason = "L'if est foudroyant même à quelques grammes ; un parc fixe provoque en quelques semaines une infestation parasitaire grave et un surpâturage."
 chapter_slug = "producteurs-lait-et-laine"
-chapter_number = "21.3"
+chapter_number = "25.3"
 
 [[animals]]
 slug = "brebis-mouton"
@@ -259,7 +259,7 @@ companions_reason = "Complémentarité des strates sous verger haute-tige ; l'al
 avoid = ["Bouillie bordelaise sur l'herbe (cuivre)", "Jeunes arbres non manchonnés", "Chiens non surveillés"]
 avoid_reason = "Le mouton accumule le cuivre dans son foie jusqu'à une crise hémolytique mortelle ; un traitement au cuivre au verger interdit le pâturage ovin sous les arbres."
 chapter_slug = "producteurs-lait-et-laine"
-chapter_number = "21.3"
+chapter_number = "25.3"
 
 [[animals]]
 slug = "vache-laitiere"
@@ -291,7 +291,7 @@ companions_reason = "En pâturage tournant (modèle « poules derrière vaches �
 avoid = ["Surfaces < 1 ha", "Absence de stock de foin hivernal", "Proximité immédiate de cours d'eau"]
 avoid_reason = "Sans autonomie fourragère ni aire fumière réglementaire, les coûts d'alimentation et les risques de pollution par jus de fumier deviennent critiques."
 chapter_slug = "producteurs-lait-et-laine"
-chapter_number = "21.3"
+chapter_number = "25.3"
 
 [[animals]]
 slug = "ane-maraicher"
@@ -323,7 +323,7 @@ companions_reason = "Son fumier riche en fibres non digérées nourrit très bie
 avoid = ["Prairie grasse de printemps à volonté", "Travaux lourds en argile trempée", "Achat sans formation d'attelage"]
 avoid_reason = "Un excès de sucres (fructanes) dans l'herbe jeune déclenche une fourbure invalidante ; travailler un sol détrempé lisse et compacte la terre autant qu'un engin."
 chapter_slug = "traction-animale-microferme"
-chapter_number = "21.5"
+chapter_number = "25.6"
 
 [[animals]]
 slug = "cheval-de-trait"
@@ -355,7 +355,7 @@ companions_reason = "Deux équidés s'équilibrent mutuellement au pré ; le fum
 avoid = ["Fumier fraîchement vermifugé (ivermectine)", "Foin poussiéreux ou moisi", "Emprise prairie < 1 ha/cheval"]
 avoid_reason = "Les résidus d'ivermectine tuent les bousiers et freinent la vie du sol ; un foin moisi déclenche rapidement un emphysème respiratoire irréversible."
 chapter_slug = "traction-animale-microferme"
-chapter_number = "21.5"
+chapter_number = "25.6"
 
 # ---------- 3. Pollinisateurs & apiculture (3 espèces) ----------
 
@@ -389,7 +389,7 @@ companions_reason = "À faible densité (1–2 ruches + fleurs abondantes), l'ab
 avoid = ["Surdensité apicole en ville", "Traitements insecticides même bio en journée", "Manque d'eau en été"]
 avoid_reason = "Même le savon noir ou le pyrèthre naturel tuent les butineuses s'ils sont pulvérisés sur fleurs ouvertes ; ne jamais rien traiter pendant la floraison."
 chapter_slug = "apiculture-abeilles-miel-cire"
-chapter_number = "21.4"
+chapter_number = "25.5"
 
 [[animals]]
 slug = "osmie-rousse"
@@ -453,7 +453,7 @@ companions_reason = "Un jardin riche en fleurs précoces (consoude, fèves) et e
 avoid = ["Labour profond des bordures", "Ruchettes commerciales jetables en plein air", "Serre hermétiquement fermée"]
 avoid_reason = "Une serre fermée empêche les bourdons d'accéder aux fleurs de tomates et provoque des coups de chaleur dépassant 35 °C qui rendent le pollen stérile."
 chapter_slug = "apiculture-abeilles-miel-cire"
-chapter_number = "21.4"
+chapter_number = "25.5"
 
 # ---------- 4. Auxiliaires du sol & prédateurs d'insectes (6 espèces) ----------
 
@@ -1009,7 +1009,7 @@ companions_reason = "Pipistrelles en vol nocturne et carabes au sol brisent effi
 avoid = ["Serre confinée surchauffée sans courant d'air", "Éclairage nocturne permanent qui attire les noctuelles et repousse les chauves-souris"]
 avoid_reason = "Chaleur stagnante et air confiné déclenchent l'explosion des aleurodes."
 chapter_slug = "biocontrole-pnpp-preuves"
-chapter_number = "18.3"
+chapter_number = "19.3"
 aliases = ["aleurode", "aleurodes", "mouche blanche", "mouches blanches", "noctuelle", "noctuelles"]
 
 [[animals]]
@@ -1141,7 +1141,7 @@ companions_reason = "Les nématodes auxiliaires Steinernema feltiae parasitent s
 avoid = ["Terreau détrempé en permanence", "Sacs de terreau stockés ouverts sous la pluie"]
 avoid_reason = "Un terreau constamment humide et mal ventilé offre le milieu de ponte idéal aux femelles."
 chapter_slug = "pepiniere-professionnelle-plants"
-chapter_number = "18.1"
+chapter_number = "19.1"
 aliases = ["sciaride", "sciarides", "mouche du terreau", "mouches du terreau"]
 
 [[animals]]
@@ -1207,7 +1207,7 @@ companions_reason = "La protection ciblée des entrées de ruches préserve les 
 avoid = ["Pièges bouteille sucrés non sélectifs au printemps", "Confondre avec le frelon européen (Vespa crabro)"]
 avoid_reason = "Les pièges non sélectifs capturent 95 à 99 % d'insectes autochtones utiles (syrphes, papillons, abeilles sauvages, frelon européen)."
 chapter_slug = "apiculture-abeilles-miel-cire"
-chapter_number = "21.4"
+chapter_number = "25.5"
 aliases = ["frelon asiatique", "frelons asiatiques", "Vespa velutina"]
 
 [[animals]]
@@ -1240,7 +1240,7 @@ companions_reason = "La lutte raisonnée contre le varroa conditionne directemen
 avoid = ["Laisser une ruche sans suivi varroa toute l'année", "Traiter avec des recettes maison non autorisées pendant la miellée"]
 avoid_reason = "L'absence de suivi entraîne la perte de la colonie et réinfeste les ruchers voisins par pillage."
 chapter_slug = "apiculture-abeilles-miel-cire"
-chapter_number = "21.4"
+chapter_number = "25.5"
 aliases = ["Varroa", "varroa", "varroas", "Varroa destructor"]
 
 [[animals]]
@@ -1308,3 +1308,69 @@ avoid_reason = "La terre souillée contamine les légumes crus ; le vinaigre ne 
 chapter_slug = "chimie-vie-du-sol"
 chapter_number = "1.3"
 aliases = ["chat", "chats", "chat domestique", "chatte"]
+
+# 2 nouvelles fiches animales ajoutées au répertoire /animaux
+
+[[animals]]
+slug = "porc-plein-air"
+name = "Porc rustique plein air (Gascon, Basque, Noir de Bigorre)"
+latin_name = "Sus scrofa domesticus"
+category = "ferme"
+category_label = "Ruminants & traction"
+origin = "elevage"
+difficulty = "avance"
+scale = "verger-terrain"
+scale_label = "Parcours clôturé ≥ 1 500 m²"
+image = "animal-porc-plein-air.webp"
+active_months = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+peak_months = [4, 5, 6, 9, 10, 11]
+rest_months = []
+role_summary = "Valorisation des surplus (petit-lait, glands, châtaignes, fruits tombés), travail de défrichage ciblé en parcours tournant et production de viande/saindoux fermiers."
+space_need = "500 à 1 000 m² par porc en parcs tournants (ou 2 000 m² de sous-bois/prairie pour un duo) afin d'éviter la boue nue et le lessivage des nitrates"
+social_need = "Très intelligent et social : élever au minimum par 2 congénères (un porc seul s'ennuie, stresse et détruit davantage les clôtures)"
+diet = "Omnivore exigeant un aliment équilibré : céréales aplaties (orge, blé, pois) + herbe, racines, glands/châtaignes, petit-lait de fromagerie et légumes invendus (JAMAIS de restes de cuisine contenant viande ou charcuterie : interdiction sanitaire stricte !)"
+housing = "Cabane isolée et paillée sèche (3–4 m²/duo) + zone d'ombre + bauge à boue fraîche en été (il ne transpire pas !) + double clôture obligatoire contre tout contact avec les sangliers (biosécurité PPA)"
+manure_or_service = "Défrichage puissant de parcelles envahies de ronces ou de fougères avant remise en culture + 600 à 900 kg de fumier paillé/an/porc (fumier « froid », C/N ≈ 14–16 : composter 6 mois avant potager)"
+production = "100 à 140 kg de carcasse valorisée (viande, jambons, rillettes, saindoux) après 10 à 14 mois d'engraissement lent en race rustique"
+regulation = "Strictement encadré dès le 1ᵉʳ porc en France : déclaration EDE + identifiant de site, double clôture anti-sangliers obligatoire (arrêté biosécurité Peste Porcine Africaine), interdiction absolue des eaux grasses/déchets de cuisine contenant des produits animaux, registre d'élevage, abattage en abattoir agréé pour toute vente (et recherche obligatoire de Trichinella sur tout porc plein air, y compris pour consommation familiale !)."
+key_gesture = "Installez dès le départ 2 fils électriques intérieurs à 20 cm et 45 cm du sol à l'intérieur d'un grillage robuste : un porc éduqué jeune au fil électrique ne force jamais une clôture, et tournez les parcs dès que 30 % de la prairie est retournée."
+vigilance = "Peste Porcine Africaine (PPA : contact zéro avec sangliers et chaussures de chasse), parasite Trichinella (analyse obligatoire en abattoir ou laboratoire vétérinaire avant toute charcuterie crue/séchée), coups de soleil et coups de chaleur en été."
+garden_synergy = "Sur une friche ou un verger ancien à nettoyer avant création de prairie ou plantation, 2 porcs rustiques en parcours bref consomment fruits véreux (coupant le cycle du carpocapse), racines de vivaces et larves de hannetons."
+companions = ["Poule pondeuse rustique", "Vache laitière rustique (Jersiaise, Bretonne Pie Noir)"]
+companions_reason = "Complémentarité historique en polyculture : le petit-lait issu de la fromagerie bovine ou caprine valorise l'engraissement des porcs, tandis que les poules peuvent passer en décalé après le retrait des porcs."
+avoid = ["Contact avec sangliers sauvages", "Restes de table carnés (eaux grasses)", "Parcelle en pente au-dessus d'un cours d'eau"]
+avoid_reason = "La PPA se transmet par simple contact avec un sanglier ou de la charcuterie contaminée ; un parc fixe retourné à nu sur pente lessive massivement les nitrates vers la rivière."
+chapter_slug = "porc-plein-air-pisciculture-aquaponie"
+chapter_number = "25.4"
+
+[[animals]]
+slug = "carpe-tanche-etang"
+name = "Carpe commune & tanche d'étang"
+latin_name = "Cyprinus carpio & Tinca tinca"
+category = "basse-cour"
+category_label = "Basse-cour & petits élevages"
+origin = "elevage"
+difficulty = "intermediaire"
+scale = "verger-terrain"
+scale_label = "Étang naturel ≥ 300–500 m²"
+image = "animal-carpe-tanche.webp"
+active_months = [4, 5, 6, 7, 8, 9, 10]
+peak_months = [5, 6, 7, 8, 9]
+rest_months = [11, 12, 1, 2, 3]
+role_summary = "Pisciculture paysanne extensive autonome (sans intrants industriels), valorisation d'un étang d'irrigation et production locale de protéines peu exigeante en travail quotidien."
+space_need = "Étang dédié de 300 à 2 000 m² minimum (profondeur 1,2 à 2 m pour le hors-gel hivernal et la fraîcheur estivale) ; ne jamais introduire de carpes dans une mare à amphibiens !"
+social_need = "Espèces grégaires vivant en petits bancs calmes ; en polyculture extensive, associer ~60 % de carpes et ~40 % de tanches à faible charge (< 150–250 kg de biomasse/ha sans nourrissage)"
+diet = "Omnivores benthiques : larves aquatiques (chironomes), petits mollusques, zooplancton, graines et jeunes pousses aquatiques ; complément léger possible aux céréales trempées (orge, blé, lupin) en été sans jamais surdoser"
+housing = "Plan d'eau clos (eaux closes ou pisciculture déclarée) bien ensoleillé sur les berges peu profondes (herbiers de ponte), oxygéné, sans apports d'engrais ni ruissellement de fumier"
+manure_or_service = "Valorisation écologique de la production primaire naturelle d'un plan d'eau ; la vase curée occasionnellement lors d'un assec (après vérification sanitaire) constitue un amendement organo-minéral très fertile pour le potager"
+production = "150 à 350 kg de poisson/hectare/an en extensif naturel (soit 8 à 18 kg/an sur un étang de 500 m²), chair fine (tanche) et robuste (carpe), récolte saisonnière d'automne"
+regulation = "En France, vérifier le statut juridique du plan d'eau (Code de l'environnement : eau close véritable sans communication avec le réseau hydrographique vs eau libre soumise à la loi pêche et police de l'eau DDT) ; toute création d'étang > 1 000 m² est soumise à déclaration/autorisation Loi sur l'eau ; ne jamais relâcher de poissons d'élevage dans un cours d'eau public."
+key_gesture = "Respectez une densité très sobre et pratiquez un assec hivernal tous les 3 à 5 ans (vidange contrôlée dans le respect réglementaire) pour minéraliser les vases, oxygéner le fond et prévenir les maladies."
+vigilance = "Anoxie estivale par eutrophisation (chaleur > 26 °C + excès de nourriture qui consomme l'O₂ dissous la nuit), prédation (héron, loutre, cormoran) et turbidité de l'eau causée par la carpe qui fouille la vase."
+garden_synergy = "En aval d'un bassin tampon ou en micro-aquaponie dédiée (truites/tilapias/carpes en circuit fermé), l'eau légèrement chargée en nitrates issus des déjections piscicoles irrigue et fertilise directement les légumes-feuilles."
+companions = ["Canard coureur indien (en accès très modéré hors période de ponte)"]
+companions_reason = "Dans un système de polyculture intégré bien dimensionné, les végétaux riverains filtrent les nutriments et les poissons valorisent les invertébrés tombant des arbres de berge (saules, aulnes)."
+avoid = ["Mare écologique à amphibiens (grenouilles, tritons)", "Surnourrissage estival", "Déversement de fumier ou d'herbe tondue dans l'eau"]
+avoid_reason = "Carpes et tanches dévorent œufs et têtards et détruisent les mares à biodiversité ; les matières organiques en décomposition provoquent une chute brutale d'oxygène mortelle pour tout le banc."
+chapter_slug = "porc-plein-air-pisciculture-aquaponie"
+chapter_number = "25.4"

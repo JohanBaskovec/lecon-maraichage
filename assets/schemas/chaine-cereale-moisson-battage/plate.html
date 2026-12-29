@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 590px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 590px;
+  background: #FAF7F0;
+}
+.art {
+  position: absolute;
+  left: 16px; top: 68px;
+  width: 1128px; height: 521px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 590px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1160" data-height="590">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 590" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#8C6D46"/>
+      </marker>
+    </defs>
+
+    <!-- 1. Moisson à la faucille -->
+    <polyline points="118,74 148,186" fill="none" stroke="#7A4F10" stroke-width="1.9"/>
+    <circle cx="148" cy="186" r="4.5" fill="#7A4F10"/>
+    <rect x="14" y="14" width="206" height="60" rx="9" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.5"/>
+    <text x="117" y="38" text-anchor="middle" class="serif" font-size="17.5" font-weight="700" fill="#7A4F10">1. Moisson · faucille</text>
+    <text x="117" y="59" text-anchor="middle" class="sans" font-size="13.5" fill="#5C4422">Grain dur à l'ongle (&lt; 14 %)</text>
+
+    <!-- Flow arrow 1 -> 2 -->
+    <path d="M 226 44 Q 246 44 260 44" fill="none" stroke="#8C6D46" stroke-width="2" marker-end="url(#arr)"/>
+
+    <!-- 2. Séchage en moyette -->
+    <polyline points="354,74 358,196" fill="none" stroke="#2F5938" stroke-width="1.9"/>
+    <circle cx="358" cy="196" r="4.5" fill="#2F5938"/>
+    <rect x="266" y="14" width="188" height="60" rx="9" fill="#EDF3EC" stroke="#5B8860" stroke-width="1.5"/>
+    <text x="360" y="38" text-anchor="middle" class="serif" font-size="17.5" font-weight="700" fill="#284A2E">2. Séchage moyette</text>
+    <text x="360" y="59" text-anchor="middle" class="sans" font-size="13.5" fill="#37573B">Gerbe-chapeau · 5–10 j</text>
+
+    <!-- Flow arrow 2 -> 3 -->
+    <path d="M 460 44 Q 480 44 494 44" fill="none" stroke="#8C6D46" stroke-width="2" marker-end="url(#arr)"/>
+
+    <!-- 3. Battage au fléau -->
+    <polyline points="596,74 590,384" fill="none" stroke="#8C3B2B" stroke-width="1.9"/>
+    <circle cx="590" cy="384" r="4.5" fill="#8C3B2B"/>
+    <rect x="500" y="14" width="212" height="60" rx="9" fill="#FDF1ED" stroke="#C97B6C" stroke-width="1.5"/>
+    <text x="606" y="38" text-anchor="middle" class="serif" font-size="17.5" font-weight="700" fill="#8C3B2B">3. Battage au fléau</text>
+    <text x="606" y="59" text-anchor="middle" class="sans" font-size="13.5" fill="#7F2A1B">Grains nus ✓ · vêtus ⚠</text>
+
+    <!-- Flow arrow 3 -> 4 -->
+    <path d="M 718 44 Q 736 44 748 44" fill="none" stroke="#8C6D46" stroke-width="2" marker-end="url(#arr)"/>
+
+    <!-- 4. Vannage au vent -->
+    <polyline points="846,74 892,232" fill="none" stroke="#7A4F10" stroke-width="1.9"/>
+    <circle cx="892" cy="232" r="4.5" fill="#7A4F10"/>
+    <rect x="754" y="14" width="184" height="60" rx="9" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.5"/>
+    <text x="846" y="38" text-anchor="middle" class="serif" font-size="17.5" font-weight="700" fill="#7A4F10">4. Vannage au vent</text>
+    <text x="846" y="59" text-anchor="middle" class="sans" font-size="13.5" fill="#5C4422">Balles légères → brise</text>
+
+    <!-- Flow arrow 4 -> 5 -->
+    <path d="M 944 44 Q 958 44 968 44" fill="none" stroke="#8C6D46" stroke-width="2" marker-end="url(#arr)"/>
+
+    <!-- 5. Fût hermétique -->
+    <polyline points="1058,74 1022,314" fill="none" stroke="#1F4A78" stroke-width="1.9"/>
+    <circle cx="1022" cy="314" r="4.5" fill="#1F4A78"/>
+    <rect x="974" y="14" width="172" height="60" rx="9" fill="#EEF3FA" stroke="#7896BC" stroke-width="1.5"/>
+    <text x="1060" y="38" text-anchor="middle" class="serif" font-size="17.5" font-weight="700" fill="#1F4A78">5. Fût hermétique</text>
+    <text x="1060" y="59" text-anchor="middle" class="sans" font-size="13.5" fill="#35587D">&lt; 13 % H₂O · 0 rongeur</text>
+
+    <!-- Bottom spatial callouts (short point-anchored tags only) -->
+    <!-- Paille paillis -->
+    <polyline points="424,528 532,418" fill="none" stroke="#2F5938" stroke-width="1.8"/>
+    <circle cx="532" cy="418" r="4.3" fill="#2F5938"/>
+    <rect x="278" y="514" width="212" height="46" rx="8" fill="#EDF3EC" stroke="#6E9972" stroke-width="1.4"/>
+    <text x="384" y="534" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#284A2E">✓ Paille = paillis potager</text>
+    <text x="384" y="551" text-anchor="middle" class="sans" font-size="12.5" fill="#37573B">~0,4–0,6 kg de paille / m²</text>
+
+    <!-- Grain propre -->
+    <polyline points="750,514 836,378" fill="none" stroke="#7A4F10" stroke-width="1.8"/>
+    <circle cx="836" cy="378" r="4.3" fill="#7A4F10"/>
+    <rect x="642" y="514" width="206" height="46" rx="8" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.4"/>
+    <text x="745" y="534" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#7A4F10">Grain lourd ↓ dans le seau</text>
+    <text x="745" y="551" text-anchor="middle" class="sans" font-size="12.5" fill="#5C4422">Blé, seigle, sarrasin, avoine nue</text>
+
+    <!-- Cales hors humidité -->
+    <polyline points="1038,514 1030,466" fill="none" stroke="#1F4A78" stroke-width="1.8"/>
+    <circle cx="1030" cy="466" r="4.3" fill="#1F4A78"/>
+    <rect x="920" y="514" width="224" height="46" rx="8" fill="#EEF3FA" stroke="#7896BC" stroke-width="1.4"/>
+    <text x="1032" y="534" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1F4A78">Sur cales bois · au sec</text>
+    <text x="1032" y="551" text-anchor="middle" class="sans" font-size="12.5" fill="#35587D">Bloque charançons &amp; humidité</text>
+  </svg>
+</div>
+</body>
+</html>

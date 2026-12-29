@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 580px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 580px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.42) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 10px; top: 48px; width: 1140px; height: 491px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 580px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="580">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 580" xmlns="http://www.w3.org/2000/svg">
+    <!-- 1. Servitude d'accès (top-left) -->
+    <g>
+      <rect x="20" y="10" width="212" height="44" rx="6" fill="#FAF7F0" fill-opacity="0.92" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="126" y="29" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#2D241C">1. Servitude d'accès</text>
+      <text x="126" y="46" text-anchor="middle" class="sans" font-size="12" fill="#5A4B3C">Acte notarié · utilitaire</text>
+      <line x1="126" y1="54" x2="155" y2="215" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="155" cy="215" r="4" fill="#5A4B3C"/>
+    </g>
+
+    <!-- 2. PLU Zone A & CUb (top center-left) -->
+    <g>
+      <rect x="330" y="10" width="216" height="44" rx="6" fill="#EEF4EC" fill-opacity="0.95" stroke="#3D6B44" stroke-width="1.2"/>
+      <text x="438" y="29" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">2. PLU Zone A &amp; CUb</text>
+      <text x="438" y="46" text-anchor="middle" class="sans" font-size="12" fill="#3B593F">Condition suspensive ✓</text>
+      <line x1="438" y1="54" x2="475" y2="265" stroke="#3D6B44" stroke-width="1.5"/>
+      <circle cx="475" cy="265" r="4" fill="#3D6B44"/>
+    </g>
+
+    <!-- 3. Risque PPRI & gel (top center-right) -->
+    <g>
+      <rect x="605" y="10" width="212" height="44" rx="6" fill="#FBF4E4" fill-opacity="0.95" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="711" y="29" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">3. PPRI &amp; poche de gel</text>
+      <text x="711" y="46" text-anchor="middle" class="sans" font-size="12" fill="#5C4422">⚠ Zone inondable · creux</text>
+      <line x1="711" y1="54" x2="715" y2="215" stroke="#B67A22" stroke-width="1.5"/>
+      <circle cx="715" cy="215" r="4" fill="#B67A22"/>
+    </g>
+
+    <!-- 4. BASIAS & dérives (top-right) -->
+    <g>
+      <rect x="898" y="10" width="242" height="44" rx="6" fill="#FDF1ED" fill-opacity="0.95" stroke="#A63F2B" stroke-width="1.2"/>
+      <text x="1019" y="29" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7F2A1B">4. BASIAS &amp; voisinage</text>
+      <text x="1019" y="46" text-anchor="middle" class="sans" font-size="12" fill="#6E2E20">⚠ Sol pollué · dérive phyto</text>
+      <line x1="990" y1="54" x2="915" y2="128" stroke="#A63F2B" stroke-width="1.5"/>
+      <circle cx="915" cy="128" r="4" fill="#A63F2B"/>
+    </g>
+
+    <!-- 5. SAFER & Bail rural (left-bottom corner, pointing to gate & stone marker) -->
+    <g>
+      <rect x="16" y="446" width="224" height="48" rx="6" fill="#EEF4EC" fill-opacity="0.95" stroke="#3D6B44" stroke-width="1.3"/>
+      <text x="128" y="466" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">5. SAFER &amp; Bail rural</text>
+      <text x="128" y="484" text-anchor="middle" class="sans" font-size="12" fill="#3B593F">Préemption 2 mois · 9 ans / BRE</text>
+      <line x1="145" y1="446" x2="180" y2="365" stroke="#3D6B44" stroke-width="1.5"/>
+      <circle cx="180" cy="365" r="4" fill="#3D6B44"/>
+    </g>
+
+    <!-- 6. Sondage tarière (bottom-left pointing right into soil cutaway) -->
+    <g>
+      <rect x="16" y="514" width="224" height="48" rx="6" fill="#FAF7F0" fill-opacity="0.95" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="128" y="534" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#2D241C">6. Sondage tarière (60 cm)</text>
+      <text x="128" y="552" text-anchor="middle" class="sans" font-size="12" fill="#5A4B3C">Profondeur · hydromorphie</text>
+      <line x1="240" y1="534" x2="342" y2="482" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="342" cy="482" r="4" fill="#5A4B3C"/>
+    </g>
+
+    <!-- 7. Eau & droit d'eau (bottom center-right pointing up to well & pond) -->
+    <g>
+      <rect x="615" y="514" width="240" height="48" rx="6" fill="#EDF3FA" fill-opacity="0.95" stroke="#366294" stroke-width="1.3"/>
+      <text x="735" y="534" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#234366">7. Eau &amp; droit d'eau</text>
+      <text x="735" y="552" text-anchor="middle" class="sans" font-size="12" fill="#2F547C">Débit été · forage · réseau ASA</text>
+      <line x1="735" y1="514" x2="738" y2="338" stroke="#366294" stroke-width="1.5"/>
+      <circle cx="738" cy="338" r="4" fill="#366294"/>
+      <line x1="785" y1="514" x2="820" y2="405" stroke="#366294" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <circle cx="820" cy="405" r="3.5" fill="#366294"/>
+    </g>
+
+    <!-- 8. Bâti agricole ≠ logement (bottom-right pointing up to barn & polytunnel) -->
+    <g>
+      <rect x="894" y="514" width="248" height="48" rx="6" fill="#FDF1ED" fill-opacity="0.95" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="1018" y="534" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7F2A1B">⚠ Bâti zone A ≠ logement</text>
+      <text x="1018" y="552" text-anchor="middle" class="sans" font-size="12" fill="#6E2E20">Nécessité agricole · GFA / bail</text>
+      <line x1="978" y1="514" x2="932" y2="318" stroke="#A63F2B" stroke-width="1.5"/>
+      <circle cx="932" cy="318" r="4" fill="#A63F2B"/>
+      <line x1="1045" y1="514" x2="1048" y2="368" stroke="#A63F2B" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <circle cx="1048" cy="368" r="3.5" fill="#A63F2B"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

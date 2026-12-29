@@ -24,7 +24,60 @@ Tous les paillis ne se comportent pas pareil ! Exactement comme au tas de compos
 - **Le BRF (Bois Raméal Fragmenté — `C/N ≈ 50–70`)** : copeaux de **jeunes rameaux feuillus de moins de 7 cm de diamètre** broyés en automne-hiver (riches en écorce vivante, contrairement aux copeaux de vieux bois de tronc ou de bois de cœur qui grimpent à `C/N ≈ 200–500`). C'est le carburant favori des **champignons saprotrophes lignivores** (basidiomycètes de pourriture blanche, distincts des champignons mycorhiziens associés directement aux racines) qui digèrent la lignine et construisent un humus forestier durable ! Réservez-le aux **allées**, aux cultures pérennes (fraisiers, petits fruits, artichauts) ou en voile fin posé **en surface** à l'automne (2–3 cm).
 - **Et les tontes de gazon pré-séchées (`C/N ≈ 15–20`)** : un vrai coup de fouet azoté ! Mais **ne posez jamais un gros tas de tonte fraîche humide** : privé d'oxygène, il chauffe, fermente en purée malodorante et étouffe les plants. Faites-les faner 24 à 48 h au soleil et posez-les en **couches fines de 2 à 3 cm** renouvelées régulièrement.
 
-{{schema:echelle-cn-paillis}}
+:::cartes id=echelle-cn-paillis cols=2
+@titre Échelle C/N des grands paillis organiques & règles de pose en surface
+@soustitre Du plus carboné (protection durable) au plus équilibré et azoté — toujours posés en surface sur sol humide et réchauffé.
+
+---
+image: carte-paillis-paille.webp
+alt: Tas de paille de céréales dorée posée en paillis de surface autour d'un fraisier sur terre sombre
+badge: C/N ≈ 80–100
+ton: ochre
+titre: 1. Paille de céréales (blé, orge, avoine)
+meta: Très carbonée · 8–10 cm en surface
+
+- **Atouts** : claire, aérée, réfléchit la chaleur estivale et tient toute la saison sans pourrir.
+- **Cultures idéales** : fraises (fruits au sec), tomates, courges et pommes de terre.
+- **Vigilance** : **ne jamais enfouir** dans le sol — son carbone élevé provoque une **faim d'azote** en immobilisant temporairement `NH₄⁺` et `NO₃⁻`.
+
+---
+image: carte-paillis-foin.webp
+alt: Coussin de foin de prairie sec mêlé de trèfle sur sol humifère peuplé de vers de terre
+badge: C/N ≈ 25–35 ★
+ton: forest
+titre: 2. Foin de prairie sec (paillis « roi »)
+meta: Équilibré (≈ 20 si légumineuses) · 8–10 cm
+
+- **Atouts** : rapport C/N équilibré (**zéro faim d'azote**), nourrit intensément les vers de terre et libère azote et potasse.
+- **Cultures idéales** : la quasi-totalité des planches nourricières (tomates, choux, courges, pommes de terre).
+- **Vigilance** : éviter le foin récolté trop tard et rempli de graines de graminées mûres.
+
+---
+image: carte-paillis-feuilles.webp
+alt: Tapis automnal de feuilles mortes variées (chêne, tilleul, noisetier) posé sur un sol sombre parcouru de mycélium blanc
+badge: C/N ≈ 40–60
+ton: ochre
+titre: 3. Feuilles mortes d'automne
+meta: Gratuites · 8–10 cm sur planches d'hiver
+
+- **Atouts** : ressource gratuite idéale pour couvrir les planches vides tout l'hiver et stimuler champignons et humus.
+- **Geste malin** : mélanger feuilles fines (tilleul, noisetier, fruitiers) et feuilles coriaces (chêne) pour éviter qu'elles ne collent en croûte.
+- **Printemps** : écarter quelques jours avant les semis précoces de mars–avril pour laisser le soleil réchauffer la terre.
+
+---
+image: carte-paillis-brf-tontes.webp
+alt: Comparaison côte à côte en surface d'une fine couche de BRF de jeunes rameaux feuillus et d'une fine couche de tontes de gazon fanées
+badge: BRF 50–70 · Tontes 15–20
+ton: terracotta
+titre: 4. BRF (feuillus < 7 cm) & tontes pré-séchées
+meta: Deux usages ciblés à ne jamais enfouir ni entasser humides
+
+- **BRF (`C/N ≈ 50–70`, vs vieux bois/tronc `200–500`)** : jeunes rameaux feuillus posés en **2–3 cm en surface à l'automne** (allées, fraisiers, petits fruits, vivaces) — carburant des **champignons saprotrophes lignivores** ; ne jamais enfouir (faim d'azote jusqu'à 3–6 mois).
+- **Tontes pré-séchées (`C/N ≈ 15–20`)** : coup de fouet azoté après **fanage 24–48 h au soleil**, en **couches fines de 2–3 cm max** renouvelées (jamais en tas épais humide qui chauffe et étouffe).
+
+===
+**3 règles vitales avant toute pose** : **1.** Arroser généreusement la terre nue *avant* de pailler (pailler un sol sec enferme la sécheresse). **2.** Attendre le réchauffement du sol (**mai**) et des plantules de **8–10 cm** en dégageant **3–5 cm** au collet. **3.** Toujours poser **en surface**, zéro enfouissement.
+:::
 
 :::attention Qu'est-ce que la « faim d'azote » ?
 Si vous enfouissez dans la terre un matériau très riche en carbone (paille, copeaux de bois ou BRF), les bactéries et champignons du sol se multiplient pour digérer tout ce carbone — et ils ont besoin d'azote pour fabriquer leurs propres protéines. Comme le bois en contient très peu, ils **immobilisent temporairement l'azote minéral (`NH₄⁺`, `NO₃⁻`) déjà présent dans le sol** ! Vos légumes voisins jaunissent et cessent de grandir **pendant plusieurs semaines (et jusqu'à 3 à 6 mois avec du bois ou du BRF enfoui)**, le temps que les micro-organismes rendent cet azote en mourant. La parade est enfantine : **laissez toujours la paille et le BRF posés en surface**, où leur décomposition lente cantonne ce phénomène à l'interface superficielle sans priver la zone racinaire (évitez simplement le contact direct du BRF frais avec des semis très fins).

@@ -1,0 +1,61 @@
+title = "Contrôle du chapitre 24.5 — Clôtures durables, clôture électrique, portails & chemins"
+intro = "Cinq questions de physique et de mécanique rurale : contreventement d'angle, géométrie des portails, prise de terre électrique et coupe d'un chemin sans boue."
+
+[[questions]]
+id = "clot-q1"
+kind = "choice"
+image = "cloture-electrique-piquet-angle.webp"
+prompt = "Pourquoi 80 % des pannes d'une clôture électrique qui « ne pique plus » proviennent-elles de la prise de terre, et comment la vérifier objectivement ?"
+options = [
+  "Parce que les piquets doivent être en bois sec pour isoler le courant du sol",
+  "Parce que le circuit se ferme à travers le sol vers les piquets de terre : il faut 1 à 3 piquets galvanisés de ≥ 1 m espacés de 3 m en sol humide, et la tension sur la terre sous court-circuit doit rester < 300 V",
+  "Parce qu'il faut relier directement un fil de cuivre au tuyau d'eau de la maison",
+  "Parce qu'un seul petit fer à béton rouillé de 30 cm suffit largement tant que l'électrificateur est puissant"
+]
+correct_index = 1
+explanation = "La rouille isole et un piquet court en sol sec crée une résistance énorme qui mange la tension. En créant un court-circuit à 100 m sur le fil, la tension mesurée sur le dernier piquet de terre galvanisé doit rester < 300 V."
+
+[[questions]]
+id = "clot-q2"
+kind = "choice"
+prompt = "Dans quel sens doit IMPÉRATIVEMENT être posée l'écharpe diagonale d'un portail agricole en bois pour qu'il ne s'affaisse jamais ?"
+options = [
+  "Du coin HAUT côté gonds vers le coin BAS côté serrure",
+  "En COMPRESSION : du coin BAS côté gonds vers le coin HAUT côté serrure/loqueteau",
+  "Parfaitement à l'horizontale au milieu du portail",
+  "Le sens de la diagonale n'a aucune influence mécanique"
+]
+correct_index = 1
+explanation = "Posée du coin bas côté gonds vers le coin haut côté serrure, l'écharpe travaille en compression pure et transfère tout le poids du vantail directement sur le gond inférieur."
+
+[[questions]]
+id = "clot-q3"
+kind = "choice"
+prompt = "Comment protéger efficacement un enclos à poules contre le renard qui mordille le fil fin et creuse sous les clôtures ?"
+options = [
+  "Un grillage hexagonal fin à poules (0,7 mm) simplement posé au ras de l'herbe",
+  "Un grillage soudé rigide (fil ≥ 1,4–1,6 mm, maille ≤ 50 × 50 mm) haut d'1,80 m, enterré sur 40 cm OU rabattu au sol en retour en L de 50 cm vers l'extérieur (+ fil électrique bas dissuasif)",
+  "Une simple cordelette blanche tendue à 80 cm du sol",
+  "Un fil barbelé relié à un électrificateur 12 V"
+]
+correct_index = 1
+explanation = "Le renard déchire le grillage hexagonal fin et creuse au pied d'un grillage droit : seul un grillage soudé rigide enterré de 40 cm ou prolongé par une bavette en L de 50 cm au sol l'arrête durablement (et électrifier du barbelé est strictement illégal !)."
+
+[[questions]]
+id = "clot-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Couler du béton autour de la base d'un piquet en bois de robinier ou de châtaignier double sa durée de vie en terre."
+answer = false
+explanation = "Faux ! Le béton se rétracte au séchage, forme une cuvette qui piège l'eau de pluie au ras du collet (zone critique air + humidité) et accélère la pourriture du bois. On cale un piquet en bois durable au gravier concassé et pierres damées !"
+
+[[questions]]
+id = "clot-q5"
+kind = "order"
+prompt = "Replacez de bas en haut (de la fouille à la surface) les 4 couches indispensables d'un chemin agricole empierré qui ne devient jamais boueux :"
+steps = [
+  "Décaisser la terre végétale molle sur 15 à 25 cm jusqu'au sous-sol ferme",
+  "Dérouler un feutre géotextile séparateur (≥ 150–200 g/m²) pour bloquer la remontée d'argile",
+  "Étaler et compacter 12 à 20 cm de grave concassée anguleuse 0/31,5 (jamais de galets ronds roulés)",
+  "Former un bombement central de 3–4 % évacuant la pluie vers un accotement enherbé ou un fossé doux (< 1–2 %)"
+]
+explanation = "Sans décaissement ni géotextile séparateur, les cailloux s'enfoncent dans l'argile en un hiver ; les arêtes anguleuses du 0/31,5 compacté et le bombement central assurent un chemin sec 365 j/an !"

@@ -16,7 +16,7 @@ Supprimez l'un des deux et la rouille devient chimiquement impossible ! La méth
 Si vous venez de couper des feuilles touchées par une maladie avant de passer à un plant sain, adaptez simplement le nettoyage :
 - **Après le mildiou** (tomates, pommes de terre — [chapitre 7.2](/cours/maladies-et-diagnostics)) : un **lavage soigneux à l'eau savonneuse suivi d'un séchage complet** suffit efficacement à éliminer ses sporanges fragiles.
 - **Après une bactériose** : essuyez la lame propre à l'**alcool à 70°** (au moins 30 secondes de contact).
-- **En cas de suspicion de virus ou de champignon persistant** : après lavage au savon, trempez la lame **1 à 5 minutes** dans de l'**eau de Javel diluée** (~0,5–1 % de chlore actif, soit 1 volume de Javel ménagère à 2,6 % pour 2 à 4 volumes d'eau), puis **rincez aussitôt à l'eau claire, séchez et huilez** pour éviter la corrosion *(les protocoles avancés anti-virus en pépinière sont détaillés aux [chapitres 7.2](/cours/maladies-et-diagnostics) et [18.1](/cours/pepiniere-professionnelle-plants))*.
+- **En cas de suspicion de virus ou de champignon persistant** : après lavage au savon, trempez la lame **1 à 5 minutes** dans de l'**eau de Javel diluée** (~0,5–1 % de chlore actif, soit 1 volume de Javel ménagère à 2,6 % pour 2 à 4 volumes d'eau), puis **rincez aussitôt à l'eau claire, séchez et huilez** pour éviter la corrosion *(les protocoles avancés anti-virus en pépinière sont détaillés aux [chapitres 7.2](/cours/maladies-et-diagnostics) et [19.1](/cours/pepiniere-professionnelle-plants))*.
 
 **Ne passez jamais la lame à la flamme** : la chaleur fait perdre sa trempe à l'acier (voir ci-dessous) ! Pensez aussi à vous laver les mains au savon avant de toucher vos plants sains.
 :::
@@ -32,16 +32,100 @@ Inutile d'investir dans une meuleuse électrique ! Une meuleuse chauffe l'acier 
 
 {{figure:affutage-lime-sarcloir.webp|Planche 2 — Affûtage d'un sarcloir oscillant à la lime plate demi-douce : l'outil est calé sur l'établi, la lime suit les biseaux avant et arrière à 25–30° en poussant régulièrement jusqu'à faire briller une arête argentée nette.|Illustration aquarelle de mains gantées affûtant la lame d'un sarcloir oscillant avec une lime plate}}
 
-{{svg:angle-affutage-biseau}}
+:::cartes id=angle-affutage-biseau cols=3
+@titre Affûtage à la lime plate : choisir le bon angle de biseau
+@soustitre Un outil de terre n'a pas besoin d'un fil de rasoir : un biseau franc à 25–30° reste tranchant longtemps même en sol caillouteux.
+
+---
+image: carte-biseau-emousse.webp
+alt: Coupe aquarelle d'une lame de sarcloir émoussée et arrondie qui écrase les tiges d'adventices dans la terre
+badge: À affûter
+ton: terracotta
+titre: Lame émoussée
+meta: Écrase les tiges · demande 2× plus d'effort
+
+Une arête arrondie glisse sur les jeunes pousses au lieu de les trancher net et fatigue vite les épaules.
+
+---
+image: carte-biseau-ideal.webp
+alt: Schéma aquarelle d'une lime plate poussée le long d'un biseau de lame à un angle idéal de 25 à 30 degrés
+badge: Idéal
+ton: forest
+titre: Biseau idéal (25–30°)
+meta: Tranchant net et robuste même sur sol caillouteux
+
+Suivez l'angle d'origine jusqu'à faire apparaître un fin liseré argenté continu sur le tranchant.
+
+---
+image: carte-biseau-trop-fin.webp
+alt: Coupe aquarelle d'une lame affûtée trop finement à 10 degrés dont la pointe s'ébrèche sur un petit caillou
+badge: Trop fragile
+ton: ochre
+titre: Trop fin (10°)
+meta: S'ébrèche dès le premier caillou
+
+Un fil de couteau de cuisine plie ou casse instantanément au contact du moindre gravier.
+
+===
+**Geste clé** : toujours limer **en poussant vers le tranchant**, jamais en va-et-vient (ce qui émousse les dents de la lime).
+:::
 
 ### Le cas particulier du sécateur à lame franche (*by-pass*)
 
 C'est l'outil que les débutants abîment le plus souvent en voulant bien faire ! Contrairement à un couteau de cuisine affûté des deux côtés, un sécateur à lame franche fonctionne comme une paire de ciseaux : la lame coupante glisse au ras de la contre-lame.
 
-- **Affûtez uniquement le biseau extérieur de la lame coupante** (angle d'origine autour de **20 à 25°**), avec une petite pierre à affûter fine (diamantée ou carbure de silicium), toujours **du talon vers la pointe en poussant**.
-- **Ne biseautez jamais la face plate intérieure ni la contre-lame** : vous créeriez un jour entre les deux pièces et le sécateur mâcherait les tiges au lieu de les couper net ! Passez seulement un coup très léger et **parfaitement à plat** sur la face intérieure pour décrocher le minuscule morfil, puis déposez une goutte d'huile non siccative sur le pivot et les lames.
+:::cartes id=affutage-secateur-bypass cols=2
+@titre Affûter un sécateur à lame franche (by-pass)
+@soustitre Mécanique de ciseaux : seul le biseau extérieur de la lame coupante s'affûte — jamais la face plate intérieure ni la contre-lame.
 
-{{schema:affutage-secateur-bypass}}
+---
+image: carte-secateur-lames.webp
+alt: Illustration aquarelle annotée d'un sécateur by-pass et d'une pierre fine pointant le biseau extérieur à 20–25°, la contre-lame à ne jamais affûter et le pivot à huiler
+badge: Anatomie
+ton: slate
+titre: 1. Repérer les 3 zones du sécateur
+meta: Pierre fine diamant/carbure · huile de camélia
+
+- **Biseau extérieur (20–25°)** : seule face à affûter sur la lame coupante.
+- **Contre-lame** : nettoyer la sève uniquement, **ne jamais l'affûter**.
+- **Pivot & lames** : déposer 1 goutte d'huile non siccative (camélia) après entretien.
+
+---
+image: carte-secateur-profil-bon.webp
+alt: Coupe vectorielle de profil montrant la pierre sur le biseau extérieur à 20–25° et la face interne 100 % plate affleurant la contre-lame sans jeu
+badge: Bon geste
+ton: forest
+titre: 2. Biseau extérieur seul (0 jeu)
+meta: Les 4 étapes exactes d'affûtage
+
+1. Nettoyer sève et résine au savon *(ou alcool 70° pendant 30 s si bactériose)*.
+2. Suivre le **biseau extérieur à 20–25°** en poussant du talon vers la pointe.
+3. Passer 1 coup **100 % à plat** côté interne uniquement pour ôter le morfil.
+4. Huiler le pivot et les lames.
+
+---
+image: carte-secateur-profil-erreur.webp
+alt: Coupe vectorielle de profil montrant l'erreur du double biseau qui ouvre un jeu entre les lames où l'écorce se coince
+badge: Erreur fatale
+ton: terracotta
+titre: 3. Ne jamais biseauter la face plate
+meta: 3 erreurs qui ruinent un sécateur
+
+- **Limer la face plate intérieure** → ouvre un jour permanent, l'écorce glisse au lieu d'être coupée (lame irrécupérable).
+- **Meuleuse ou flamme** → bleuit l'acier et lui fait perdre sa trempe (métal mou).
+- **Tordre sur une grosse branche** → fausse le pivot (au-delà de 2 cm, passez à la scie).
+
+---
+image: carte-secateur-coupes.webp
+alt: Comparaison aquarelle entre un rameau coupé franchement et lisse et une tige mâchée et écorchée
+badge: Résultat
+ton: ochre
+titre: 4. Coupe franche vs tige mâchée
+meta: Santé de la plante après la taille
+
+- **Coupe franche & lisse** : cicatrisation (subérisation) rapide.
+- **Tige mâchée / écorchée** : porte d'entrée directe aux champignons et bactéries.
+:::
 
 ## Nourrir ses manches en frêne : bois vivant, zéro ampoule
 

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 620px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 620px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 60px; top: 52px;
+  width: 1040px; height: 553px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 620px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="620">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 620" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-wet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#234873"/>
+      </marker>
+      <marker id="arr-vap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3D6B44"/>
+      </marker>
+    </defs>
+
+    <!-- Zone badges -->
+    <rect x="136" y="12" width="318" height="28" rx="6" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.3"/>
+    <text x="295" y="31" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#8A2D1D">✗ PIÈGE : CIMENT + DALLE BÉTON</text>
+
+    <rect x="694" y="12" width="332" height="28" rx="6" fill="#EDF3EC" stroke="#3D6B44" stroke-width="1.3"/>
+    <text x="860" y="31" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#285230">✓ PERSPIRANT : CHAUX-CHANVRE + DRAIN</text>
+
+    <!-- Left side: Cement disaster -->
+    <line x1="252" y1="465" x2="252" y2="225" stroke="#234873" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arr-wet)"/>
+
+    <text x="172" y="182" text-anchor="end" class="serif" font-size="15" font-weight="700" fill="#234873">Remontée capillaire</text>
+    <text x="172" y="200" text-anchor="end" class="sans" font-size="12.5" fill="#35587D">Monte à 1,5–2 m !</text>
+    <line x1="180" y1="188" x2="245" y2="216" stroke="#366294" stroke-width="1.5"/>
+    <circle cx="245" cy="216" r="3.6" fill="#366294"/>
+
+    <text x="172" y="316" text-anchor="end" class="serif" font-size="15" font-weight="700" fill="#8A2D1D">Enduit ciment étanche</text>
+    <text x="172" y="334" text-anchor="end" class="sans" font-size="12.5" fill="#6A332A">Bloque l'évaporation</text>
+    <line x1="180" y1="322" x2="292" y2="322" stroke="#A63F2B" stroke-width="1.5"/>
+    <circle cx="292" cy="322" r="3.6" fill="#A63F2B"/>
+
+    <!-- Salpêtre placed cleanly high-center-left, zero collision! -->
+    <text x="454" y="102" text-anchor="start" class="serif" font-size="15" font-weight="700" fill="#8A2D1D">Salpêtre &amp; cloquage</text>
+    <text x="454" y="120" text-anchor="start" class="sans" font-size="12.5" fill="#6A332A">Nitrates + gel des pierres</text>
+    <line x1="448" y1="112" x2="342" y2="318" stroke="#A63F2B" stroke-width="1.5"/>
+    <circle cx="342" cy="318" r="3.6" fill="#A63F2B"/>
+
+    <!-- Dalle béton étanche placed in clean cream pill above slab, left of center gap -->
+    <rect x="404" y="256" width="168" height="44" rx="6" fill="#FAF7F0" fill-opacity="0.94" stroke="#A63F2B" stroke-width="1.1"/>
+    <text x="488" y="274" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#8A2D1D">Dalle béton étanche</text>
+    <text x="488" y="291" text-anchor="middle" class="sans" font-size="12" fill="#6A332A">Chasse l'eau dans les murs</text>
+    <line x1="468" y1="300" x2="438" y2="418" stroke="#A63F2B" stroke-width="1.5"/>
+    <circle cx="438" cy="418" r="3.6" fill="#A63F2B"/>
+
+    <!-- Right side: Ecological restoration -->
+    <path d="M 852 346 Q 868 334 885 341" fill="none" stroke="#3D6B44" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-vap)"/>
+    <path d="M 852 298 Q 868 286 885 293" fill="none" stroke="#3D6B44" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-vap)"/>
+
+    <!-- Mur pierre qui respire placed cleanly right of gap -->
+    <text x="712" y="182" text-anchor="end" class="serif" font-size="15" font-weight="700" fill="#285230">Mur pierre qui respire</text>
+    <text x="712" y="200" text-anchor="end" class="sans" font-size="12.5" fill="#3B593F">Joints chaux (0 ciment)</text>
+    <line x1="718" y1="188" x2="762" y2="218" stroke="#3D6B44" stroke-width="1.5"/>
+    <circle cx="762" cy="218" r="3.6" fill="#3D6B44"/>
+
+    <!-- Drain gravitaire placed cleanly in open cream space left of drain -->
+    <text x="708" y="344" text-anchor="end" class="serif" font-size="15" font-weight="700" fill="#234873">Drain gravitaire</text>
+    <text x="708" y="362" text-anchor="end" class="sans" font-size="12.5" fill="#35587D">Sans déchausser la base</text>
+    <line x1="696" y1="368" x2="684" y2="470" stroke="#366294" stroke-width="1.5"/>
+    <circle cx="684" cy="470" r="3.6" fill="#366294"/>
+
+    <!-- Enduit chaux-chanvre -->
+    <text x="975" y="195" text-anchor="start" class="serif" font-size="15" font-weight="700" fill="#7A4F10">Enduit chaux-chanvre</text>
+    <text x="975" y="213" text-anchor="start" class="sans" font-size="12.5" fill="#5C4422">5–8 cm · coupe paroi froide</text>
+    <line x1="967" y1="202" x2="886" y2="246" stroke="#B67A22" stroke-width="1.5"/>
+    <circle cx="886" cy="246" r="3.6" fill="#B67A22"/>
+
+    <!-- Dalle chaux-pouzzolane -->
+    <text x="975" y="344" text-anchor="start" class="serif" font-size="15" font-weight="700" fill="#285230">Dalle chaux-pouzzolane</text>
+    <text x="975" y="362" text-anchor="start" class="sans" font-size="12.5" fill="#3B593F">Ou liège perspirant</text>
+    <line x1="967" y1="352" x2="942" y2="420" stroke="#3D6B44" stroke-width="1.5"/>
+    <circle cx="942" cy="420" r="3.6" fill="#3D6B44"/>
+
+    <!-- Hérisson ventilé in clean cream pill below gravel, zero overlap! -->
+    <rect x="932" y="544" width="212" height="44" rx="6" fill="#FAF7F0" fill-opacity="0.95" stroke="#5A4B3C" stroke-width="1.1"/>
+    <text x="1038" y="562" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#2D241C">Hérisson ventilé</text>
+    <text x="1038" y="579" text-anchor="middle" class="sans" font-size="12.2" fill="#5A4B3C">Galets lavés (zéro film PE)</text>
+    <line x1="1008" y1="544" x2="964" y2="466" stroke="#5A4B3C" stroke-width="1.5"/>
+    <circle cx="964" cy="466" r="3.6" fill="#5A4B3C"/>
+  </svg>
+</div>
+</body>
+</html>

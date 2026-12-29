@@ -25,7 +25,49 @@ Au [chapitre 6.2](/cours/tuteurage-taille-irrigation), nous avons vu la différe
 - **Conduite sur 2 tiges (en Y)** : on conserve uniquement le gourmand très vigoureux situé **juste sous le premier bouquet floral** et on le palisse sur une seconde ficelle en V. **Avantages :** rendement total par pied augmenté de **+30 à +40 %**, feuillage légèrement plus protecteur contre les coups de soleil en climat chaud, et **environ 30 % de plants en moins à acheter/greffer** à l'espacement de 65–70 cm (jusqu'à 40–50 % en passant à 80–90 cm sur porte-greffe très vigoureux).
 - **Taille minimale sur tomates cerises** : les tomates cerises (*Miel du Mexique*, *Sungold*, *Black Cherry*) supportent très bien 3 à 4 tiges montées en cage grillagée si elles disposent d'un mètre carré aéré et ensoleillé.
 
-{{schema:conduite-tomate-architectures}}
+:::cartes id=conduite-tomate-architectures cols=3
+@titre Conduite de la tomate : 3 architectures comparées
+@soustitre Adapter la taille et le palissage au port variétal, au climat et à la vigueur du plant (franc de pied vs greffé).
+
+---
+image: carte-tomate-1-tige.webp
+alt: Illustration aquarelle d'un pied de tomate indéterminée conduit sur une tige verticale unique le long d'une ficelle
+badge: Précocité +10 j
+ton: forest
+titre: 1. Indéterminée sur 1 tige
+meta: 45–50 cm sur le rang · ficelle ou tuteur
+
+- **Geste** : pincer tous les gourmands axillaires dès **3–5 cm** le matin (ils cassent net) et enrouler la tige unique sur ficelle.
+- **Atouts** : **+10 jours de précocité**, gros calibre, aération maximale anti-mildiou — idéale en climat frais/océanique ou sous tunnel à forte densité.
+- **Suivi d'été** : effeuiller progressivement les **30 cm bas** sous le 1ᵉʳ bouquet mûrissant et **étêter vers le 15–20 août** à 2 feuilles au-dessus du dernier bouquet noué.
+
+---
+image: carte-tomate-2-tiges.webp
+alt: Illustration aquarelle d'un pied de tomate indéterminée conduit en Y sur deux tiges palissées sur deux ficelles en V
+badge: +30 à +40 % / pied
+ton: ochre
+titre: 2. Indéterminée sur 2 tiges (en Y)
+meta: 65–70 cm (80–90 cm greffé) · 2 ficelles en V
+
+- **Geste** : conserver uniquement le gourmand vigoureux né **juste sous le 1ᵉʳ bouquet floral** et palisser les deux bras en V.
+- **Atouts** : **+30 à +40 % de rendement/pied**, feuillage plus protecteur contre les coups de soleil en été chaud, et **−30 % de plants** à acheter ou greffer (jusqu'à −40–50 % à 80–90 cm).
+- **Obligatoire sur greffés** : canalise la vigueur du porte-greffe *(laisser le point de greffe 3–5 cm au-dessus du sol)*.
+
+---
+image: carte-tomate-determinee.webp
+alt: Illustration aquarelle d'une tomate à port déterminé buissonnant compact soutenue dans une cage circulaire sans taille
+badge: Zéro taille
+ton: terracotta
+titre: 3. Port déterminé en cage
+meta: Buisson compact · récolte groupée 4–6 sem.
+
+- **Geste** : **ne jamais tailler** les gourmands — chaque rameau s'arrête naturellement sur un bouquet floral, tailler amputerait la récolte.
+- **Support** : une simple **cage grillagée** ou 3–4 piquets reliés soutient les branches chargées hors du sol humide.
+- **Tomates cerises** : même à port indéterminé (*Sungold*, *Miel du Mexique*), elles supportent bien **3 à 4 tiges en cage** si elles disposent d'1 m² aéré.
+
+===
+**Règle commune** : ne dénudez **jamais** totalement les grappes au soleil — les feuilles adjacentes alimentent les fruits en sucres et préviennent les brûlures solaires.
+:::
 
 :::retenir L'étêtage de fin d'été : un geste méconnu qui fait gagner des kilos de fruits mûrs
 En climat tempéré ou continental, toute fleur de tomate ouverte après le **15–20 août** n'aura plus assez de degrés-jours pour mûrir avant les gelées d'octobre. **Pincez la tête de la tige principale deux feuilles au-dessus du dernier bouquet déjà noué** fin août : toute la sève élaborée se concentre sur le grossissement et la teneur en sucre des derniers fruits !
@@ -45,7 +87,57 @@ Pourquoi un plant d'aubergine ou de tomate greffé coûte-t-il trois fois plus c
 3. **Vigueur & rendement** : un système racinaire deux fois plus profond absorbe mieux eau et minéraux — conduisez impérativement vos plants greffés **sur 2 tiges** pour équilibrer cette vigueur !
 4. **Attention au repiquage d'un plant greffé** : contrairement à un plant franc de pied qu'on enterre profondément, **le point de greffe doit impérativement rester à 3–5 cm AU-DESSUS du sol !** Si le greffon touche la terre humide, il émet ses propres racines et perd toute protection contre les maladies du sol.
 
-{{schema:greffage-tomate}}
+:::cartes id=greffage-tomate cols=2
+@titre Greffage de la tomate en biseau à clip (4 étapes)
+@soustitre Souder une variété gustative sur un porte-greffe vigoureux et résistant aux maladies telluriques en 7 jours.
+
+---
+image: carte-greffe-tom-1-biseau.webp
+alt: Illustration aquarelle de la coupe nette en biseau à 45° sur tiges de porte-greffe et de greffon de tomate de même diamètre
+badge: Étape 1 · Jour 0
+ton: ochre
+titre: 1. Même diamètre & coupe nette à 45°
+meta: Tiges 1,8–2,5 mm · lame neuve désinfectée
+
+- **Synchroniser les semis** : semer le porte-greffe hybride (*Maxifort*, *Arnold*) **3 à 5 jours avant** le greffon de tomate *(et l'inverse pour l'**aubergine** : semer l'aubergine **7 à 14 jours avant** le porte-greffe tomate)*.
+- **Coupe propre** : trancher nettement les deux tiges **en biseau à 45°** sous les cotylédons (ou juste au-dessus sur le porte-greffe en retirant ses bourgeons axillaires pour éviter tout rejet).
+
+---
+image: carte-greffe-tom-2-clip.webp
+alt: Illustration aquarelle de l'assemblage des deux tiges en biseau maintenues en contact exact par un clip silicone transparent
+badge: Étape 2 · Jour 0
+ton: forest
+titre: 2. Assemblage dans un clip silicone
+meta: Clip Ø 2 mm · contact exact des vaisseaux
+
+- **Emboîtement** : enfiler le clip silicone fendu à mi-hauteur du porte-greffe puis glisser le biseau du greffon bien face à face, sans poche d'air.
+- **Anatomie** : l'alignement précis des tissus conducteurs (**xylème / phloème**) et du cambium garantit la soudure.
+
+---
+image: carte-greffe-tom-3-enceinte.webp
+alt: Illustration aquarelle d'un jeune plant greffé placé sous enceinte transparente humide et ombragée pendant la cicatrisation
+badge: Étape 3 · Jours 1–4
+ton: slate
+titre: 3. Enceinte de cicatrisation confinée
+meta: 95 % HR · 22–24 °C · pénombre 48 h
+
+- **Confinement immédiat** : placer aussitôt les plants en boîte transparente brumisée à **95 % d'humidité** et **22–24 °C** pour stopper la transpiration avant le raccordement vasculaire.
+- **Lumière** : **pénombre / obscurité les 48 premières heures** (J1–J2), puis **lumière douce diffuse** sans soleil direct (J3–J4).
+
+---
+image: carte-greffe-tom-4-acclimatation.webp
+alt: Illustration aquarelle d'un plant de tomate greffé soudé et acclimaté repiqué avec le bourrelet de greffe bien au-dessus du sol
+badge: Étape 4 · Jours 5–7
+ton: terracotta
+titre: 4. Acclimatation & plantation hors sol
+meta: Sevrage 3 j · point de greffe 3–5 cm hors sol
+
+- **Acclimatation (J5–J7)** : entrouvrir progressivement l'enceinte et rétablir la lumière sur **3 jours** — au 7ᵉ jour, les vaisseaux sont soudés et le clip s'écarte seul avec la croissance.
+- **Repiquage vital** : laisser **toujours le point de greffe 3 à 5 cm AU-DESSUS du sol** (si le greffon s'enracine en terre, toute protection contre les maladies du sol est perdue) et conduire sur **2 tiges**.
+
+===
+**Les 4 bénéfices mesurés** : résistance aux maladies telluriques (verticilliose, fusariose, nématodes, racines liégeuses), activité racinaire dès 10–12 °C au printemps, vigueur doublée et rendements accrus sous tunnel.
+:::
 
 ### Réussir ses propres greffes en biseau (à clip silicone)
 1. Semez porte-greffe et greffon de façon à obtenir des tiges du **même diamètre (1,8 à 2,5 mm)** le jour J : pour la **tomate** sur porte-greffe hybride (*Maxifort*, *Arnold*), semez le porte-greffe **3 à 5 jours avant** le greffon ; pour l'**aubergine** greffée sur porte-greffe tomate (croissance plus lente au départ), faites l'**inverse** en semant l'aubergine **7 à 14 jours avant** le porte-greffe !

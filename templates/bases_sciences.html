@@ -7,7 +7,7 @@
       <p class="eyebrow">Rappel de base • Zéro prérequis scientifique</p>
       <h1>Bases de physique-chimie du jardinier</h1>
       <p class="section-desc">
-        Chaque notion possède sa propre planche illustrée juste à côté de son explication : ions, pH, humus, roche-mère, molécules végétales, physique de l'eau et conversions concrètes en brouettes et arrosoirs.
+        Chaque notion possède sa propre planche illustrée juste à côté de son explication : ions, pH, humus, roche-mère, molécules végétales, physique de l'eau, conversions du jardinier, puis électricité autonome, thermique du bâti, calories vivrières et sécurité des conserves (pH 4,6 &amp; Aw).
       </p>
     </header>
 
@@ -15,6 +15,7 @@
       <a class="pill-btn" href="#cat-chimie-sol">I. Bases de chimie du sol</a>
       <a class="pill-btn" href="#cat-physique-plante">II. Molécules &amp; physique de l'eau</a>
       <a class="pill-btn" href="#cat-unites-jardinier">III. Unités, doses &amp; conversions</a>
+      <a class="pill-btn" href="#cat-energie-habitat">IV. Énergie, habitat, calories &amp; conserves</a>
     </nav>
 
     <section class="concept-category" id="cat-chimie-sol" aria-labelledby="title-chimie-sol">
@@ -183,6 +184,98 @@
             <li><strong>Mailles, microns (<code>µm</code>) et bars</strong> : <code>1 micron (µm) = 0,001 mm</code> — un filet anti-insectes polyvalent (mouche de la carotte, piéride du chou) a une maille de <strong>0,8 mm</strong>, alors qu'un véritable filet <strong>anti-altises</strong> demande une maille de <strong>0,4 à 0,6 mm</strong> ; une bâche de serre mesure <strong>150 à 200 µm</strong> d'épaisseur, un filtre d'irrigation « 120 mesh » filtre à <strong>130 µm</strong>, et une pression de <strong>1 bar</strong> correspond à une colonne d'eau de <strong>10 mètres</strong>.</li>
           </ul>
           <a class="glossary-link" href="/glossaire">Explorer les {{ glossary_count }} définitions du Glossaire →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="concept-category" id="cat-energie-habitat" aria-labelledby="title-energie-habitat">
+      <header class="concept-category-head">
+        <span class="concept-cat-roman">IV</span>
+        <div>
+          <h2 id="title-energie-habitat">Énergie, thermique du bâti, calories &amp; sécurité des conserves</h2>
+          <p>Quatre lois physiques et microbiologiques indispensables pour dimensionner le solaire autonome, isoler sans condensation, nourrir un foyer et stériliser sans risque.</p>
+        </div>
+      </header>
+
+      <div class="concept-stack">
+        <article class="science-card concept-card" id="electricite-energie">
+          <div class="concept-card-head">
+            <span class="science-num">08</span>
+            <h3>Puissance (W), Énergie (Wh / kWh) &amp; lois électriques (<code>P = U × I</code>, <code>U = R × I</code>, chute DC)</h3>
+          </div>
+          <figure class="concept-plate">
+            <img src="{{ electricite_img_url }}" alt="Planche didactique comparant puissance (W) et énergie (Wh) sur une chaîne solaire autonome (panneau photovoltaïque, batterie, lampe) avec les lois P = U × I, E = P × t et U = R × I, et l'impact de la basse tension : 1 000 W en 12 V réclame 83 A et un gros câble de cuivre contre 4,3 A et un fil fin en 230 V" width="1344" height="756" loading="lazy" decoding="async">
+          </figure>
+          <p>
+            On confond presque toujours <strong>puissance</strong> et <strong>énergie</strong>, alors que l'analogie de l'eau les rend limpides&nbsp;: la puissance est un <em>débit</em> instantané (un robinet plus ou moins ouvert), tandis que l'énergie est le <em>volume</em> total d'eau accumulé dans la cuve au bout d'une heure.
+          </p>
+          <ul>
+            <li><strong>Puissance <code>P</code> (en watts, W) — loi <code>P = U × I</code></strong> : c'est la tension <code>U</code> (en volts, V — la « pression » électrique) multipliée par l'intensité <code>I</code> (en ampères, A — le « débit » de charges dans le câble).</li>
+            <li><strong>Énergie <code>E</code> (en Wh ou kWh) — loi <code>E = P × t</code></strong> : une lampe LED de <strong>10 W</strong> allumée pendant <strong>5 heures</strong> consomme <code>50 Wh</code> (<code>0,05 kWh</code>). Une batterie <code>12 V · 100 Ah</code> stocke <code>12 × 100 = 1 200 Wh</code> (<code>1,2 kWh</code>) bruts.</li>
+            <li><strong>Loi d'Ohm (<code>U = R × I</code>) &amp; chute de tension DC</strong> : tout câble possède une résistance électrique <code>R</code> qui dissipe de la chaleur (<code>P<sub>perte</sub> = R × I²</code>) et fait chuter la tension au bout de la ligne. Comme les pertes croissent avec le <em>carré</em> de l'intensité <code>I²</code>, la basse tension est impitoyable&nbsp;: pour tirer <strong>1 000 W</strong>, il passe <strong>83 A en 12 V</strong> (gros câble 25–35 mm² indispensable) contre seulement <strong>4,3 A en 230 V</strong> (simple fil 1,5 mm²) ! C'est pourquoi les installations autonomes sérieuses passent en <strong>24 V ou 48 V</strong>.</li>
+          </ul>
+          <a class="glossary-link" href="/cours/produire-eau-electricite-autonomie">Dimensionner son autonomie solaire (Ch. 29.5) →</a>
+          <a class="glossary-link" href="/cours/electricite-pratique-tableau-solaire-dc">Sections de câbles, sécurité &amp; tableau DC/AC (Ch. 30.1) →</a>
+        </article>
+
+        <article class="science-card concept-card" id="thermique-paroi">
+          <div class="concept-card-head">
+            <span class="science-num">09</span>
+            <h3>Thermique du bâtiment : conductivité <code>λ</code>, résistance <code>R = e / λ</code>, déphasage &amp; point de rosée</h3>
+          </div>
+          <figure class="concept-plate">
+            <img src="{{ thermique_img_url }}" alt="Planche didactique comparant une paroi mince en pierre ou béton (forte conductivité thermique, fuites de chaleur en hiver et condensation au point de rosée en surface froide) à une paroi épaisse isolée en fibre de bois ou botte de paille (résistance R = e / λ élevée et déphasage estival de 12 heures)" width="1344" height="756" loading="lazy" decoding="async">
+          </figure>
+          <p>
+            La chaleur circule toujours du chaud vers le froid. Isoler un atelier, un cellier ou une maison revient à freiner ce flux l'hiver, retarder la vague de chaleur l'été et empêcher l'humidité intérieure de condenser dans le mur.
+          </p>
+          <ul>
+            <li><strong>Conductivité thermique <code>λ</code> (lambda, en W/m·K)</strong> : mesure la facilité d'un matériau à laisser passer la chaleur. Plus <code>λ</code> est <strong>petit</strong>, plus le matériau isole&nbsp;: béton <code>λ ≈ 1,7</code>, bois massif <code>λ ≈ 0,13</code>, botte de paille <code>λ ≈ 0,052</code>, fibre de bois ou ouate de cellulose <code>λ ≈ 0,038–0,042</code>.</li>
+            <li><strong>Résistance thermique <code>R = e / λ</code> (en m²·K/W)</strong> : on divise l'épaisseur <code>e</code> (en mètres) par <code>λ</code>. Exemple&nbsp;: <code>20 cm</code> (<code>0,20 m</code>) de fibre de bois (<code>λ = 0,04</code>) donnent <code>R = 0,20 / 0,04 = 5,0 m²·K/W</code> — il faudrait plus de <strong>8 mètres de béton</strong> pour atteindre le même pouvoir isolant !</li>
+            <li><strong>Déphasage thermique d'été (en heures)</strong> : temps que met le pic de chaleur extérieur (15 h) à traverser la paroi. Une laine légère déphase 3 à 5 h (surchauffe à 19 h), alors qu'une fibre de bois dense ou une botte de paille déphase <strong>10 à 14 h</strong> (la chaleur arrive à 3 h du matin, quand on peut ventiler frais).</li>
+            <li><strong>Point de rosée &amp; perspirance</strong> : l'air chaud contient plus de vapeur d'eau que l'air froid. Si l'air humide intérieur (20 °C, 60 % HR) touche une paroi froide sous ~12 °C, la vapeur condense en eau liquide (moisissures, pourrissement du bois). On garde donc une paroi toujours plus ouverte à la vapeur côté extérieur que côté intérieur (<strong>règle 5:1 sur la valeur <code>Sd</code></strong>).</li>
+          </ul>
+          <a class="glossary-link" href="/cours/techniques-construction-et-materiaux">Appliquer ces lois aux matériaux et parois (Ch. 29.2) →</a>
+        </article>
+
+        <article class="science-card concept-card" id="calories-alimentation">
+          <div class="concept-card-head">
+            <span class="science-num">10</span>
+            <h3>Énergie alimentaire (<code>kcal</code>) &amp; densité calorique par m² cultivé</h3>
+          </div>
+          <figure class="concept-plate">
+            <img src="{{ calories_img_url }}" alt="Planche didactique comparant le rendement énergétique en kilocalories par mètre carré des cultures vivrières : tubercules comme la pomme de terre et la patate douce (~2 200 kcal/m²), céréales (~1 500 kcal/m²), noix et oléagineux (~1 150 kcal/m²), légumineuses sèches (~700 kcal/m²) face aux légumes-feuilles (~200 kcal/m²), mis en regard du besoin quotidien d'un adulte de 2 300 kcal par jour" width="1344" height="756" loading="lazy" decoding="async">
+          </figure>
+          <p>
+            La <strong>kilocalorie (<code>kcal</code></strong>, souvent écrite « Calorie » sur les emballages ; <code>1 kcal = 4,184 kJ</code>) mesure l'énergie chimique utilisable par le corps humain. Un adulte actif dépense en moyenne <strong>2 000 à 2 500 kcal/jour</strong> (repère moyen <strong>~2 300 kcal/j</strong>, soit <strong>~840 000 kcal/an</strong>).
+          </p>
+          <ul>
+            <li><strong>Légumes-feuilles &amp; légumes-fruits (salades, radis, tomates) — ~150 à 400 kcal/m²</strong> : composés à 90–95 % d'eau, ils sont essentiels pour les vitamines, fibres et minéraux, mais ne nourrissent presque pas en énergie&nbsp;: il faudrait plus de <strong>4 000 m² de laitues</strong> pour couvrir les calories annuelles d'un seul adulte !</li>
+            <li><strong>Tubercules (pomme de terre, patate douce) — ~2 000 à 2 600 kcal/m²</strong> : champions absolus de l'énergie au mètre carré grâce à l'amidon stocké sous terre — <strong>1 m² de pommes de terre</strong> fournit quasiment une journée complète de calories d'un adulte (~2 200 kcal) !</li>
+            <li><strong>Céréales (blé, seigle, maïs grain) — ~1 200 à 1 800 kcal/m²</strong> : glucides concentrés et secs, conservables plusieurs années sans froid ni électricité.</li>
+            <li><strong>Légumineuses sèches (~600–850 kcal/m²) &amp; noix/oléagineux (~800–1 500 kcal/m²)</strong> : indispensables pour compléter l'équilibre nutritionnel en <strong>protéines végétales</strong> (haricots secs, lentilles, pois chiches — <code>4 kcal/g</code>) et en <strong>lipides</strong> (noix, noisettes, tournesol — <code>9 kcal/g</code>, plus du double des glucides !).</li>
+          </ul>
+          <a class="glossary-link" href="/cours/autonomie-calorique-bilan-surfaces">Calculer sa vraie surface vivrière au Chapitre 17.1 →</a>
+        </article>
+
+        <article class="science-card concept-card" id="conservation-ph-aw">
+          <div class="concept-card-head">
+            <span class="science-num">11</span>
+            <h3>Sécurité des conserves : seuil <code>pH 4,6</code> (botulisme) &amp; activité de l'eau (<code>Aw</code>)</h3>
+          </div>
+          <figure class="concept-plate">
+            <img src="{{ conservation_img_url }}" alt="Planche didactique illustrant les deux verrous microbiologiques de la conservation sûre : le seuil critique pH 4,6 contre Clostridium botulinum (aliments acides pH inférieur à 4,6 comme lactofermentation, pickles et tomates acidifiées sûrs au bain-marie 100 °C versus légumes peu acides et viandes pH supérieur à 4,6 exigeant un autoclave à 116–121 °C) et l'activité de l'eau Aw inférieure à 0,90 par séchage ou salaison sèche" width="1344" height="756" loading="lazy" decoding="async">
+          </figure>
+          <p>
+            Dans un bocal fermé et privé d'oxygène (anaérobiose), les moisissures sont bloquées mais une bactérie du sol particulièrement redoutable peut se réveiller&nbsp;: <em><strong>Clostridium botulinum</strong></em>, dont la toxine botulique est mortelle même à dose infime, sans odeur ni goût suspects. Ses <strong>spores</strong> résistent à l'eau bouillante (100 °C) pendant des heures&nbsp;! Deux verrous physico-chimiques garantissent une sécurité absolue&nbsp;:
+          </p>
+          <ul>
+            <li><strong>Verrou n° 1 — Le seuil <code>pH &lt; 4,6</code> (acidité)</strong> : en dessous de pH 4,6, les spores de <em>C. botulinum</em> ne peuvent pas germer. Les légumes <strong>lactofermentés</strong> (pH 3,5–4,2), les <strong>pickles au vinaigre</strong> (≥ 5 % d'acide acétique), les fruits acides et les <strong>tomates acidifiées</strong> (1 c. à s. de jus de citron par bocal de 500 mL) se conservent donc en toute sécurité au simple <strong>bain-marie à 100 °C</strong> (ou crus en fermentation active).</li>
+            <li><strong>Zone critique <code>pH &gt; 4,6</code> (aliments peu acides)</strong> : haricots verts, carottes, courges, petits pois, champignons, soupes et viandes ont un pH de 5,0 à 6,8. Le bain-marie à 100 °C ne détruit <strong>PAS</strong> les spores&nbsp;! Il faut impérativement un <strong>autoclave / stérilisateur sous pression à 116–121 °C</strong> (barème temps/pression validé), ou bien congeler, sécher ou lactofermenter.</li>
+            <li><strong>Verrou n° 2 — L'activité de l'eau <code>Aw</code> (0 à 1)</strong> : mesure l'eau <em>chimiquement libre</em> utilisable par les microbes (eau pure = 1,00 ; légumes frais ≈ 0,98). En retirant l'eau (<strong>séchage</strong>) ou en la liant par le sel ou le sucre (<strong>salaison sèche</strong>, confitures ≥ 55–60 % sucre), on abaisse <code>Aw</code> sous <strong>0,90–0,93</strong> (seuil d'arrêt de <em>C. botulinum</em>) et sous <strong>0,70</strong> (arrêt total des bactéries et moisissures pour les fruits secs, graines et herbes).</li>
+          </ul>
+          <a class="glossary-link" href="/cours/transformation-conservation-complete">Barèmes sûrs de stérilisation et séchage (Ch. 23.3) →</a>
+          <a class="glossary-link" href="/cours/abattage-salaison-charcuterie-tannage">Salaison sèche, séchage &amp; maîtrise de l'Aw (Ch. 25.8) →</a>
         </article>
       </div>
     </section>

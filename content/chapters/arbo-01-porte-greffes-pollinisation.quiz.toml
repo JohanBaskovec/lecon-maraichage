@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 16.1 — Porte-greffes, pollinisation & heures de froid"
+intro = "Cinq questions de botanique et d'agronomie fruitière pour choisir le bon porte-greffe selon votre sol, éviter les arbres stériles et anticiper le climat."
+
+[[questions]]
+id = "arbo1-q1"
+kind = "choice"
+image = "verger-porte-greffes-pollinisation.webp"
+prompt = "Dans un arbre fruitier greffé, quel rôle exact joue le porte-greffe (partie racinaire) ?"
+options = [
+  "Il détermine la saveur, la couleur et la date de récolte des fruits",
+  "Il dicte la hauteur adulte de l'arbre, sa vitesse de mise à fruit, son ancrage et sa tolérance au sol (calcaire, sécheresse, humidité)",
+  "Il rend automatiquement n'importe quelle variété autofertile sans besoin de pollinisateur",
+  "Il sert uniquement à accélérer la germination des pépins semés"
+]
+correct_index = 1
+explanation = "Un arbre fruitier est un être composite : le porte-greffe pilote les racines, la vigueur (de 2 m sur M9 à 9 m sur Franc) et l'adaptation au sol, tandis que le greffon détermine la variété de fruit."
+
+[[questions]]
+id = "arbo1-q2"
+kind = "choice"
+prompt = "Votre sol réagit vivement au test du vinaigre blanc (sol calcaire actif, pH > 7,5) et reste sec l'été. Quel couple espèce / porte-greffe évite la chlorose ferrique ?"
+options = [
+  "Poirier sur cognassier d'Angers ou pêcher sur franc de pêcher",
+  "Cerisier sur merisier ou pommier sur M9 en sol sec",
+  "Pêcher sur GF 677, cerisier sur Sainte-Lucie ou poirier sur Franc",
+  "Tout porte-greffe convient dès lors qu'on ajoute du marc de café au pied"
+]
+correct_index = 2
+explanation = "En sol calcaire actif, le fer précipite sous forme insoluble (Fe³⁺) et fait jaunir les feuilles des porte-greffes sensibles (cognassier, franc de pêcher). GF 677, Sainte-Lucie, Myrobolan et Franc de poirier mobilisent efficacement le fer."
+
+[[questions]]
+id = "arbo1-q3"
+kind = "choice"
+image = "verger-porte-greffes-pollinisation.webp"
+prompt = "Vous souhaitez planter un pommier triploïde comme « Belle de Boskoop » ou « Gravenstein ». Quelle plantation assure une bonne récolte sur tous les arbres ?"
+options = [
+  "Un seul arbre isolé, car les variétés triploïdes sont toujours autofertiles",
+  "Un seul pollinisateur diploïde suffit : la Boskoop le pollinisera en retour",
+  "Deux pollinisateurs diploïdes compatibles (ex. Reine des Reinettes + Topaz) de même groupe de floraison (±1 groupe), car le pollen d'un triploïde est stérile",
+  "Planter un poirier juste à côté, car pommiers et poiriers se fécondent mutuellement"
+]
+correct_index = 2
+explanation = "Une variété triploïde (3n) produit un pollen stérile : il faut un premier diploïde pour la féconder, et un second diploïde pour féconder ce premier pollinisateur (à moins de 30–50 m, même espèce et floraison synchronisée) !"
+
+[[questions]]
+id = "arbo1-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un gel sévère de −10 °C est la plage de température la plus efficace pour accumuler les « heures de froid » nécessaires à la levée de dormance des bourgeons."
+answer = false
+explanation = "Faux ! Les heures de froid utiles se cumulent classiquement entre 0 °C et +7 °C : c'est dans cette plage fraîche que l'activité enzymatique dégrade l'acide abscissique (ABA) qui bloque l'endodormance des bourgeons."
+
+[[questions]]
+id = "arbo1-q5"
+kind = "order"
+prompt = "Classez ces 4 porte-greffes de pommier du PLUS NAIN (hauteur ~2 m, récolte très rapide) au PLUS VIGOUREUX (haute-tige ~8 m, longévité séculaire) :"
+steps = [
+  "M9 (nain, 2–2,5 m, tuteur permanent obligatoire, 1ʳᵉ récolte An 2–3)",
+  "MM106 (demi-vigueur, 3,5–4,5 m, polyvalent sans tuteur définitif, 1ʳᵉ récolte An 3–4)",
+  "MM111 (vigoureux, 4,5–5,5 m, tolérant aux sols secs et pauvres, 1ʳᵉ récolte An 4–5)",
+  "Franc de semis (haute-tige, 7–9 m, enracinement profond pour pré-verger, 1ʳᵉ récolte An 7–10)"
+]
+explanation = "Plus le porte-greffe est faible, plus l'arbre reste compact et fructifie tôt (mais exige un sol riche et un tuteur) ; plus il est vigoureux, plus il explore le sol en profondeur et vit longtemps !"

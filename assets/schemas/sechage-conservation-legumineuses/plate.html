@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 616px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 616px;
+  background: #FAF7F0;
+}
+.art {
+  position: absolute;
+  left: 34px; top: 18px;
+  width: 1092px; height: 595px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 616px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1160" data-height="616">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 616" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1F4A78"/>
+      </marker>
+    </defs>
+
+    <!-- 1. Tuteur compagnon (orge/cameline) sur lentille -->
+    <polyline points="184,68 164,154" fill="none" stroke="#2F5938" stroke-width="1.9"/>
+    <circle cx="164" cy="154" r="4.5" fill="#2F5938"/>
+    <rect x="14" y="14" width="224" height="54" rx="8" fill="#EDF3EC" stroke="#5B8860" stroke-width="1.5"/>
+    <text x="126" y="36" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#284A2E">Tuteur orge / cameline</text>
+    <text x="126" y="56" text-anchor="middle" class="sans" font-size="13" fill="#37573B">10 % semis · lentille anti-verse</text>
+
+    <!-- 2. Gousses sèches au cliquetis -->
+    <polyline points="374,68 354,322" fill="none" stroke="#7A4F10" stroke-width="1.9"/>
+    <circle cx="354" cy="322" r="4.5" fill="#7A4F10"/>
+    <rect x="278" y="14" width="194" height="54" rx="8" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.5"/>
+    <text x="375" y="36" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#7A4F10">Récolte au cliquetis ✓</text>
+    <text x="375" y="56" text-anchor="middle" class="sans" font-size="13" fill="#5C4422">Gousses brunes &amp; parcheminées</text>
+
+    <!-- 3. Nodosités Rhizobium -->
+    <polyline points="424,570 232,486" fill="none" stroke="#2F5938" stroke-width="1.9"/>
+    <circle cx="232" cy="486" r="4.5" fill="#2F5938"/>
+    <rect x="330" y="546" width="234" height="54" rx="8" fill="#EDF3EC" stroke="#5B8860" stroke-width="1.5"/>
+    <text x="447" y="568" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#284A2E">Nodosités Rhizobium</text>
+    <text x="447" y="588" text-anchor="middle" class="sans" font-size="13" fill="#37573B">Fixe N₂ de l'air · zéro engrais</text>
+
+    <!-- 4. Bruche + trou de sortie -->
+    <polyline points="618,70 572,184" fill="none" stroke="#A63F2B" stroke-width="1.9"/>
+    <circle cx="572" cy="184" r="4.5" fill="#A63F2B"/>
+    <polyline points="676,70 700,224" fill="none" stroke="#A63F2B" stroke-width="1.9"/>
+    <circle cx="700" cy="224" r="4.5" fill="#A63F2B"/>
+    <rect x="506" y="14" width="256" height="56" rx="8" fill="#FDF1ED" stroke="#C97B6C" stroke-width="1.5"/>
+    <text x="634" y="36" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#8C3B2B">⚠ Bruche (ponte au champ)</text>
+    <text x="634" y="57" text-anchor="middle" class="sans" font-size="13" fill="#7F2A1B">Œuf sur gousse verte → trou en bocal ✗</text>
+
+    <!-- 5. Séchage + battage en sac -->
+    <polyline points="694,546 668,468" fill="none" stroke="#7A4F10" stroke-width="1.9"/>
+    <circle cx="668" cy="468" r="4.5" fill="#7A4F10"/>
+    <rect x="582" y="546" width="224" height="54" rx="8" fill="#FBF3E2" stroke="#C9A255" stroke-width="1.5"/>
+    <text x="694" y="568" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#7A4F10">Séchage &amp; battage en sac</text>
+    <text x="694" y="588" text-anchor="middle" class="sans" font-size="13" fill="#5C4422">Grains très secs (&lt; 12 % H₂O)</text>
+
+    <!-- 6. Parade -18°C -->
+    <polyline points="866,184 866,246" fill="none" stroke="#1F4A78" stroke-width="1.9"/>
+    <circle cx="866" cy="246" r="4.5" fill="#1F4A78"/>
+    <rect x="780" y="124" width="174" height="60" rx="8" fill="#EEF3FA" stroke="#7896BC" stroke-width="1.6"/>
+    <text x="867" y="147" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#1F4A78">Parade −18 °C</text>
+    <text x="867" y="167" text-anchor="middle" class="sans" font-size="13" fill="#35587D">48–72 h · bocal fermé</text>
+
+    <!-- Arrow -18°C -> Garde -->
+    <path d="M 958 154 L 976 154" fill="none" stroke="#1F4A78" stroke-width="2" marker-end="url(#arr2)"/>
+
+    <!-- 7. Garde longue -->
+    <polyline points="1038,184 1030,246" fill="none" stroke="#2F5938" stroke-width="1.9"/>
+    <circle cx="1030" cy="246" r="4.5" fill="#2F5938"/>
+    <rect x="980" y="124" width="166" height="60" rx="8" fill="#EDF3EC" stroke="#5B8860" stroke-width="1.6"/>
+    <text x="1063" y="147" text-anchor="middle" class="serif" font-size="16.5" font-weight="700" fill="#284A2E">✓ Garde 2–3 ans</text>
+    <text x="1063" y="167" text-anchor="middle" class="sans" font-size="13" fill="#37573B">0 bruche · à l'abri</text>
+
+    <!-- Spatial anti-condensation note under frozen jar -->
+    <polyline points="966,546 894,458" fill="none" stroke="#1F4A78" stroke-width="1.8"/>
+    <circle cx="894" cy="458" r="4.3" fill="#1F4A78"/>
+    <rect x="826" y="546" width="320" height="54" rx="8" fill="#EEF3FA" stroke="#7896BC" stroke-width="1.4"/>
+    <text x="986" y="568" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1F4A78">⚠ Réchauffer bocal fermé 12 h</text>
+    <text x="986" y="588" text-anchor="middle" class="sans" font-size="13" fill="#35587D">Évite la condensation d'eau sur les grains froids</text>
+  </svg>
+</div>
+</body>
+</html>

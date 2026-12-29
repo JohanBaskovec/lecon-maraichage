@@ -1,4 +1,4 @@
-# Calendrier mensuel « Ce mois-ci au potager » — L'Atelier du Sol Vivant
+# Calendrier mensuel « Ce mois-ci au potager & sur la micro-ferme » — L'Atelier du Sol Vivant
 # Alimente la page /ce-mois en croisant les gestes mensuels avec content/crops.toml et la zone climatique.
 
 [[months]]
@@ -12,10 +12,13 @@ tasks = [
   "Vérifiez vos sachets de graines (test de germination sur essuie-tout humide pour les vieux sachets) et commandez vos variétés bio.",
   "Affûtez votre sarcloir oscillant à la lime (25–30°) et passez de l'huile de lin sur vos manches en frêne (faites toujours sécher les chiffons à plat dehors : risque d'auto-inflammation).",
   "Aérez vos châssis et tunnels aux heures ensoleillées dès que la température dépasse 12 °C à l'intérieur.",
-  "Surveillez vos légumes de garde en cave ou au cellier (retirez aussitôt une pomme de terre ou une courge qui s'abîme)."
+  "Surveillez vos légumes de garde en cave ou au cellier (retirez aussitôt une pomme de terre ou une courge qui s'abîme).",
+  "[Verger & vigne] Hors gel, taillez les fruitiers à pépins (pommiers, poiriers) et prélevez vos rameaux greffons dormants (à conserver au frais dans du sable humide jusqu'au printemps).",
+  "[Vivrier & forêt] Abattez bois de chauffe et piquets hors sève, recepez vos trognes et récoltez l'osier de vannerie avant la reprise de sève.",
+  "[Élevage & ruches] Soupez vos ruches par l'arrière sans les ouvrir pour vérifier les réserves de miel (posez un pain de candi si trop légère) et gardez la litière du poulailler bien sèche."
 ]
 chapter_slug = "plan-culture-annuel-series"
-chapter_number = "16.1"
+chapter_number = "21.1"
 
 [[months]]
 number = 2
@@ -28,7 +31,10 @@ tasks = [
   "Montez une couche chaude sous châssis froid si vous souhaitez prendre 3 semaines d'avance sans électricité.",
   "En sol ressuyé (jamais collant !), plantez ail rose, échalotes et framboisiers/groseilliers à racines nues.",
   "Étalez 1 à 2 cm de compost mûr en surface des planches prévues pour les légumes gourmands (3 cm uniquement à la création d'une nouvelle planche).",
-  "Semez les premières fèves et petits pois en climat doux ou sous voile P17."
+  "Semez les premières fèves et petits pois en climat doux ou sous voile P17.",
+  "[Verger & vigne] Plantez vos arbres fruitiers et vignes PIWI à racines nues hors gel après pralinage des racines, point de greffe bien dégagé au-dessus du sol.",
+  "[Vivrier & forêt] Terminez le plessage de haies vives et le fendage/empilage du bois vert au soleil et au vent (2 ans de séchage sous chapeau).",
+  "[Élevage & ruches] Nettoyez et désinfectez les nichoirs à oiseaux avant la nidification, contrôlez les onglons des chèvres/brebis et inspectez les clôtures électriques après l'hiver."
 ]
 chapter_slug = "mottes-pressees-et-pepiniere"
 chapter_number = "9.2"
@@ -44,7 +50,10 @@ tasks = [
   "Faites le test de la boule en main : si la terre s'effrite, passez la grelinette sans retourner et préparez vos planches de 80 cm.",
   "Lancez un faux-semis de 15 jours sur la future planche de carottes, puis scalpez au stade fil blanc.",
   "Semez en pleine terre : radis, épinards, petits pois, fèves, laitues rustiques, navets primeurs et premières carottes.",
-  "Plantez les oignons en bulbilles sur sol bien drainé et les fraisiers de printemps."
+  "Plantez les oignons en bulbilles sur sol bien drainé et les fraisiers de printemps.",
+  "[Verger & vigne] Réalisez vos greffes ligneuses (fente, couronne, anglaise) dès la montée de sève et effectuez la taille tardive de la vigne (Guyot simple ou cordon de Royat) pour retarder le débourrement face au gel.",
+  "[Vivrier & forêt] Semez lentilles, pois chiches et avoine/blé de printemps sur sol ressuyé, et récoltez la sève de bouleau en montée de sève (puis rebouchez au tourillon bois).",
+  "[Élevage & ruches] Parage des onglons de printemps, première visite sanitaire rapide des ruches par journée douce (> 14 °C) et lancement éventuel des premières couvaisons (mirage à J7)."
 ]
 chapter_slug = "faux-semis"
 chapter_number = "3.3"
@@ -60,7 +69,10 @@ tasks = [
   "Plantez les pommes de terre germées dès que le sol atteint 8–10 °C (début de floraison du lilas en secteur gélif, ~10–12 °C), et préparez le premier buttage.",
   "Sarclez toutes les semaines au sarcloir oscillant par journée sèche : 10 minutes maintenant évitent 3 heures en mai.",
   "Posez des filets anti-insectes dès le semis des carottes et le repiquage des premiers choux.",
-  "Gardez un voile P17 prêt près des jeunes plants pour contrer les gelées blanches nocturnes."
+  "Gardez un voile P17 prêt près des jeunes plants pour contrer les gelées blanches nocturnes.",
+  "[Verger & vigne] Surveillez les gelées radiatives sur les fruitiers en fleurs (voile ou aspersion fine) et intervenez au stade bourgeon gonflé contre la cloque du pêcher (jamais une fois les feuilles ouvertes).",
+  "[Vivrier & forêt] Semez les graines d'arbres sorties de stratification froide en pépinière, paillez les jeunes plantations de haies et surveillez les bourgeons de jeunes arbres face aux rongeurs.",
+  "[Élevage & ruches] Surveillez le démarrage de la fièvre d'essaimage (pose des hausses à temps) et introduisez les ruminants très progressivement à l'herbe jeune riche en trèfle (foin sec le matin contre la météorisation)."
 ]
 chapter_slug = "lire-un-sachet-et-semer"
 chapter_number = "5.1"
@@ -76,7 +88,10 @@ tasks = [
   "Après les dernières gelées locales, plantez tomates (tige enterrée), courgettes, courges, concombres, aubergines, poivrons et basilic.",
   "Semez les premiers haricots verts en sol bien réchauffé (> 15 °C) et les betteraves/blettes.",
   "Installez tuteurs, rames de pois/haricots et vérifiez sous les feuilles de pommes de terre l'arrivée des premiers doryphores.",
-  "Arrosez généreusement puis posez votre paillage (8–10 cm) une fois la terre bien réchauffée."
+  "Arrosez généreusement puis posez votre paillage (8–10 cm) une fois la terre bien réchauffée.",
+  "[Verger & vigne] Éclaircissez les jeunes pommes, poires et pêches (1 fruit par bouquet) après la chute physiologique pour éviter l'alternance et la casse de branches, et épamprez la base des ceps de vigne.",
+  "[Vivrier & forêt] Semez les cultures vivrières de chaleur dès que le sol dépasse 12–15 °C : maïs grain, haricots secs à rames/nains, sarrasin et tournesol oléagineux.",
+  "[Élevage & ruches] Contrôlez les cadres de couvain tous les 7–9 jours (division préventive si cellules royales) et vérifiez la tension des clôtures électriques (> 4 000 V, dégager l'herbe sous le fil bas)."
 ]
 chapter_slug = "semis-en-godets"
 chapter_number = "5.2"
@@ -92,7 +107,10 @@ tasks = [
   "Attachez les tomates (nœud en 8), effeuillez les 30 cm du bas et retirez les gourmands sur les variétés indéterminées.",
   "Repiquez les poireaux d'hiver au plantoir dans un sillon et les choux/brocolis d'automne sous filet anti-insectes.",
   "Semez une nouvelle série de haricots verts, les carottes de garde, les fenouils (après le 21 juin) et des laitues d'été à mi-ombre.",
-  "Récoltez régulièrement fraises, pois, fèves, courgettes jeunes et pommes de terre primeurs."
+  "Récoltez régulièrement fraises, pois, fèves, courgettes jeunes et pommes de terre primeurs.",
+  "[Verger & vigne] Posez les bandes pièges en carton ondulé contre les larves de carpocapse sur les troncs, effectuez la taille en vert des fruitiers à noyaux (cerisier, prunier, pêcher) et relevez les rameaux de vigne.",
+  "[Vivrier & forêt] Fauchez les prairies à la rosée (faux battue à l'enclumette) et fanez au sec jusqu'à < 15 % d'humidité avant de rentrer le foin (prévention de l'auto-combustion).",
+  "[Élevage & ruches] Surveillez le pou rouge dans les recoins du poulailler (terre de diatomée, huile de cade, perchoirs isolés) et contrôlez la chute naturelle de Varroa sur lange graissé."
 ]
 chapter_slug = "tuteurage-taille-irrigation"
 chapter_number = "6.2"
@@ -108,7 +126,10 @@ tasks = [
   "Récoltez courgettes et haricots tous les 2–3 jours pour maintenir une floraison continue ; arrachez ail, oignons et échalotes par temps sec.",
   "Semez les cultures d'automne dès qu'une planche se libère : haricots tardifs, fenouils, betteraves, carottes courtes, laitues.",
   "Surveillez mildiou (après un orage doux) et doryphores, et vérifiez la présence d'auxiliaires avant d'intervenir.",
-  "Pincez les fleurs du basilic et marcottez les beaux stolons de fraisiers si vous voulez de nouveaux plants gratuits."
+  "Pincez les fleurs du basilic et marcottez les beaux stolons de fraisiers si vous voulez de nouveaux plants gratuits.",
+  "[Verger & vigne] Pratiquez la greffe en écusson à œil dormant sur jeunes porte-greffes en sève, arrosez copieusement les fruitiers plantés depuis moins de 3 ans et ramassez les fruits véreux tombés au sol.",
+  "[Vivrier & forêt] Moissonnez blé, seigle, épeautre et lentilles par temps sec dès que le grain ne se raye plus à l'ongle, puis battez, vannez et stockez en fûts hermétiques secs.",
+  "[Élevage & ruches] Récoltez les hausses de miel operculé à > 80 %, garantissez ombre et eau fraîche renouvelée 2×/jour à la basse-cour et maintenez la rotation rapide des parcs de pâturage."
 ]
 chapter_slug = "pailler-et-arroser"
 chapter_number = "6.1"
@@ -124,7 +145,10 @@ tasks = [
   "Plantez de nouveaux fraisiers dès fin août : ils s'enracinent à l'automne et donneront dès le printemps suivant.",
   "Glissez une tuile ou de la paille sèche sous les potimarrons et courges pour éviter la pourriture au sol.",
   "Récoltez vos graines reproductibles sur vos plus beaux pieds de tomates, haricots et laitues (jamais de courges non isolées).",
-  "Buttez progressivement les poireaux pour allonger leur blanc."
+  "Buttez progressivement les poireaux pour allonger leur blanc.",
+  "[Verger & vigne] Récoltez prunes, pêches, abricots et poires précoces pour séchage solaire et confitures ; supprimez immédiatement tout fruit atteint de moniliose et protégez les grappes de raisin des guêpes/oiseaux.",
+  "[Vivrier & forêt] Terminez le battage et le séchage des céréales, surveillez les plantes aromatiques en fleur (lavande, sarriette, menthe) pour séchage à l'ombre ou distillation d'hydrolats.",
+  "[Élevage & ruches] Dès les hausses retirées, lancez sans tarder le traitement AMM anti-Varroa post-récolte pour protéger la génération vitale des abeilles d'hiver, et réduisez les entrées contre le pillage et le frelon asiatique."
 ]
 chapter_slug = "maraichage-hiver-persephone"
 chapter_number = "14.1"
@@ -140,7 +164,10 @@ tasks = [
   "Terminez les semis d'épinards d'hiver, mâche et laitues d'hivernage, et plantez des aromatiques vivaces (thym, ciboulette, oseille).",
   "Arrachez les pommes de terre de garde par temps sec en ramassant absolument chaque tubercule oublié.",
   "Coupez les haricots au ras du sol (laissez les racines azotées en terre) et récoltez les tomates mûres avant les pluies longues.",
-  "Préparez vos arceaux et voiles P17 pour prolonger salades et courgettes tardives."
+  "Préparez vos arceaux et voiles P17 pour prolonger salades et courgettes tardives.",
+  "[Verger & vigne] Vendangez les raisins à maturité (contrôle sucre/acidité, pressurage et démarrage de vinification avec ouillage rigoureux) et cueillez délicatement les pommes/poires de mi-saison.",
+  "[Vivrier & forêt] Récoltez haricots secs, pois chiches et tournesols bien secs, passez les légumineuses 48–72 h au congélateur (−18 °C) contre les bruches et séchez noix et noisettes en clayettes aérées.",
+  "[Élevage & ruches] Effectuez votre déclaration annuelle NAPI des ruches (ouverte du 1er sept. au 31 déc.), vérifiez les réserves de miel d'hiver et profitez de la repousse d'herbe d'automne en pâturage tournant."
 ]
 chapter_slug = "engrais-verts-couverts-vegetaux"
 chapter_number = "12.1"
@@ -156,7 +183,10 @@ tasks = [
   "Plantez l'ail blanc/violet et les échalotes grises sur sol bien drainé, ainsi que des fèves en climat doux.",
   "Ramassez les feuilles mortes pour couvrir vos planches nues (6–10 cm) et protéger carottes/panais restés en terre.",
   "Arrachez et mettez en jauge ou en sable les betteraves et carottes de garde si vos hivers sont rigoureux.",
-  "Faites le bilan de la saison dans votre journal de terrain tant que les observations sont fraîches."
+  "Faites le bilan de la saison dans votre journal de terrain tant que les observations sont fraîches.",
+  "[Verger & vigne] Cueillez les pommes et poires de garde (en gardant le pédoncule intact pour le fruitier frais à 2–6 °C), pressez jus pasteurisé à 78–80 °C et lancez le cidre artisanal.",
+  "[Vivrier & forêt] Semez blé, épeautre et seigle d'automne, récoltez le maïs grain et les châtaignes, et inspectez les jeunes cèpes/girolles en forêt (contrôle mycologique strict, zéro doute).",
+  "[Élevage & ruches] Rentrez et bâchez vos stocks de foin/paille au sec, contrôlez l'état corporel des animaux avant l'hiver et posez les grilles anti-souris à l'entrée des ruches."
 ]
 chapter_slug = "quatre-saisons-et-graines"
 chapter_number = "8.2"
@@ -172,7 +202,10 @@ tasks = [
   "En sol très argileux, passez une dernière fois la grelinette sur sol ressuyé avant les gelées hivernales.",
   "Couvrez les allées de BRF ou copeaux et les planches libres de feuilles mortes + compost demi-mûr.",
   "Posez voiles P17 ou châssis sur mâche, épinards et laitues d'hiver pour récolter même par temps froid.",
-  "Vidangez tuyaux, récupérateurs exposés au gel et nettoyez vos outils au sable sec puis essuyez l'acier au chiffon huilé (huile non siccative)."
+  "Vidangez tuyaux, récupérateurs exposés au gel et nettoyez vos outils au sable sec puis essuyez l'acier au chiffon huilé (huile non siccative).",
+  "[Verger & vigne] À la Sainte-Catherine, plantez arbres fruitiers, porte-greffes et haies en racines nues ; retirez et évacuez toutes les momies de moniliose dans les branches et broyez les feuilles tavelées au sol.",
+  "[Vivrier & forêt] Mettez en stratification froide humide (sable frais dehors, protégé des rongeurs) pépins, noyaux, noix et glands pour votre pépinière d'arbres, et préparez vos coupes de bois sec.",
+  "[Élevage & ruches] Isolez et mettez hors gel les abreuvoirs de la basse-cour et des parcs, réparez les toitures d'abris et vérifiez l'étanchéité des clôtures avant les tempêtes."
 ]
 chapter_slug = "multiplication-vegetative-bouturage"
 chapter_number = "15.1"
@@ -188,7 +221,10 @@ tasks = [
   "Aérez brièvement les châssis et tunnels froids aux heures les plus douces (hors gel, dès que l'air dépasse 8–10 °C à l'intérieur) pour évacuer la condensation et prévenir le Botrytis, et pratiquez le lessivage hivernal si besoin.",
   "Vérifiez que les paillis d'hiver tiennent bien face au vent (ajoutez quelques branches ou un léger filet si besoin).",
   "Taillez au sec les vieilles cannes sèches de 2 ans des framboisiers non remontants (et raccourcissez le sommet ayant fructifié sur les remontants).",
-  "Relisez vos notes de saison, révisez vos notions clés dans le Carnet de bord et rêvez déjà au printemps !"
+  "Relisez vos notes de saison, révisez vos notions clés dans le Carnet de bord et rêvez déjà au printemps !",
+  "[Verger & vigne] Retirez et brûlez les bandes pièges de carpocapse posées en juin, contrôlez les fruits au fruitier chaque semaine et surveillez les manchons anti-rongeurs au collet des jeunes arbres.",
+  "[Vivrier & forêt] Abattez et débitez le bois d'œuvre/chauffe par sol gelé (faible tassement), broyez les rameaux feuillus en BRF (< 7 cm de diamètre) et vérifiez l'humidité du bois rentré (< 20 %).",
+  "[Élevage & ruches] Réalisez le traitement hivernal AMM à l'acide oxalique par dégouttement dès que les colonies sont hors couvain (3 semaines après les premiers froids), et contrôlez l'eau non gelée de la basse-cour chaque matin."
 ]
 chapter_slug = "conduite-serre-froide"
 chapter_number = "14.2"

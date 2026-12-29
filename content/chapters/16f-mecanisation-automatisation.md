@@ -6,7 +6,57 @@ La réponse agronomique n'est ni « zéro moteur par dogme », ni « tout mécan
 
 La règle d'or économique en maraîchage est simple : **un moteur ne se rentabilise que s'il remplace un goulot d'étranglement réel** (transport de compost, broyage de couverts, préparation rapide de dizaines de planches, récolte de pommes de terre), et non une tâche déjà rapide à la main.
 
-{{schema:mecanisation-echelles}}
+:::cartes id=mecanisation-echelles cols=2
+@titre Les 4 paliers de mécanisation selon la surface et l'impact sol
+@soustitre Un moteur ne se rentabilise que sur un vrai goulot d'étranglement — jamais au prix de la compaction ou de la destruction des grumeaux.
+
+---
+image: carte-meca-manuel.webp
+alt: Illustration aquarelle des outils manuels de précision : grelinette sans barreau intermédiaire, houe maraîchère et semoir manuel
+badge: Palier 1 · < 1 500 m²
+ton: forest
+titre: 1. Manuel de précision
+meta: 600–3 500 € · < 100 €/an · 0 % compaction
+
+- **Équipement pertinent** : **grelinette**, **houe maraîchère**, semoir manuel de précision (*Jang* / *Terradonis*), presse-mottes et brouette 2 roues.
+- **Verdict** : **imbattable sous 1 500 m²** — zéro panne, silence total, respect intégral du sol vivant et amortissement dès la première saison.
+
+---
+image: carte-meca-batterie.webp
+alt: Illustration aquarelle d'outils maraîchers sur batterie silencieux : brouette électrique assistée, débroussailleuse et broyeur compact près d'une serre
+badge: Palier 2 · 0,05–0,35 ha
+ton: ochre
+titre: 2. Électrique léger sur batterie
+meta: 1 500–5 500 € · 150–350 €/an · zéro gaz en serre
+
+- **Équipement pertinent** : **brouette électrique assistée**, broyeur de branches (BRF), débroussailleuse/taille-haie et pulvérisateur dorsal sur **une seule plateforme 36–58 V** (rechargeable au solaire).
+- **Verdict** : **meilleur rapport confort / prix** — supprime la pénibilité (pentes, compost, tunnels fermés sans échappement) sans tasser les planches ; louer ou partager en CUMA les gros engins ponctuels.
+
+---
+image: carte-meca-herse.webp
+alt: Illustration aquarelle d'un motoculteur porte-outils équipé d'une herse rotative superficielle à dents verticales travaillant sur 3 cm
+badge: Palier 3 · 0,3–1 ha
+ton: slate
+titre: 3. Porte-outils à herse superficielle
+meta: 4 500–12 000 € · 400–900 €/an · dents verticales 2–5 cm
+
+- **Équipement pertinent** : cellule porte-outils (*BCS*, *Grillo*, *Ferrari*) avec **herse rotative à dents verticales** (affine le lit de semence sur **2–5 cm** sans retourner) et **broyeur à fléaux** (hache les couverts en surface).
+- **Ligne rouge sol vivant** : **bannir la fraise rotative rapide (rotavator)** qui pulvérise les grumeaux, crée une semelle imperméable et multiplie par 5 les rhizomes ([Ch. 20.3](/cours/vaincre-adventices-vivaces)).
+
+---
+image: carte-meca-ctf.webp
+alt: Illustration aquarelle d'un petit tracteur maraîcher en voies fixes CTF roulant strictement dans les passe-pieds enherbés sans tasser la planche
+badge: Palier 4 · > 1 ha
+ton: terracotta
+titre: 4. Tracteur en voies fixes (CTF)
+meta: 20 000–75 000 € · 2 000–5 500 €/an · roues hors planches
+
+- **Voies fixes (*Controlled Traffic Farming*)** : tracteur 25–55 ch à voie standardisée (1,20 m ou 1,50–1,80 m) roulant **exclusivement dans les passe-pieds** avec pneus radiaux basse pression (0,8–1,0 bar, jamais sur sol mouillé : **70–80 % de la compaction survient dès le 1ᵉʳ passage**).
+- **Seuil économique** : indispensable au-delà de **1–1,5 ha** (manutention palettes/compost, pommes de terre, courges, décompacteur droit), mais surdimensionné et ruineux sur 2 000 m² (~460 €/mois de coût complet).
+
+===
+**Avant d'investir** : rapportez le coût annuel complet aux heures réellement économisées, pensez **location ou CUMA** pour les travaux rares, et priorisez d'abord les automatisations sobres à fort ROI (**vérin thermique à cire 0 W**, programmateur goutte-à-goutte, tensiomètre).
+:::
 
 | Palier & surface cultivée | Équipement pertinent | Budget d'achat indicatif | Coût annuel (entretien + énergie) | Verdict agronomique & économique |
 | --- | --- | --- | --- | --- |
@@ -16,7 +66,7 @@ La règle d'or économique en maraîchage est simple : **un moteur ne se rentabi
 | **4. Micro-tracteur ou tracteur maraîcher** (`> 1 ha` ou gros volumes stockage) | Tracteur 25–55 ch à **voies réglables** + chargeur frontal (compost/palettes), herse rotative légère, décompacteur à dents droites, dérouleuse, arracheuse de pommes de terre. | **20 000 à 75 000 €** *(occasion fiable à neuf avec outils)* | **2 000 à 5 500 € / an** *(carburant, hydraulique, révisions, assurance)* | **Indispensable au-delà de 1–1,5 ha** (surtout pour pommes de terre, courges, poireaux, manutention de tonnes de compost), mais ruineux et surdimensionné sur 2 000 m². |
 
 :::retenir L'équation cachée de l'amortissement
-Un tracteur d'occasion équipé à **30 000 €** amorti sur 10 ans + **2 500 €/an** d'entretien, carburant et assurance coûte environ **5 500 €/an** — soit près de **460 € par mois** à sortir avant de vous verser un seul euro de revenu ! Sur 2 000 m², cet argent est bien mieux investi dans un tunnel froid supplémentaire, une irrigation irréprochable ou une chambre froide (voir [Chapitre 16.5](/cours/installer-microferme-economie)).
+Un tracteur d'occasion équipé à **30 000 €** amorti sur 10 ans + **2 500 €/an** d'entretien, carburant et assurance coûte environ **5 500 €/an** — soit près de **460 € par mois** à sortir avant de vous verser un seul euro de revenu ! Sur 2 000 m², cet argent est bien mieux investi dans un tunnel froid supplémentaire, une irrigation irréprochable ou une chambre froide (voir [Chapitre 21.5](/cours/installer-microferme-economie)).
 :::
 
 ## 2. Outils sur batterie vs thermique (essence) : match concret sur le terrain
@@ -41,7 +91,7 @@ C'est la nuance technique la plus importante — et la plus méconnue — du mar
 
 | Outil motorisé | Action mécanique réelle | Impact sur le sol vivant | Recommandation |
 | --- | --- | --- | --- |
-| **Motobineuse / fraise rotative rapide (rotavator)** | Lames en L tournant vite sur axe **horizontal** (15–25 cm de profondeur) qui frappent et pulvérisent la terre. | **Très destructeur** : brise les grumeaux en poussière (battance), lisse une **semelle de labour** imperméable au fond, tue les vers anéciques et **multiplie par 5** chiendent et liseron (voir [Chapitre 19.3](/cours/vaincre-adventices-vivaces)). | **À bannir** sur planches permanentes vivantes ! |
+| **Motobineuse / fraise rotative rapide (rotavator)** | Lames en L tournant vite sur axe **horizontal** (15–25 cm de profondeur) qui frappent et pulvérisent la terre. | **Très destructeur** : brise les grumeaux en poussière (battance), lisse une **semelle de labour** imperméable au fond, tue les vers anéciques et **multiplie par 5** chiendent et liseron (voir [Chapitre 20.3](/cours/vaincre-adventices-vivaces)). | **À bannir** sur planches permanentes vivantes ! |
 | **Charrue (labour retourné 25–30 cm)** | Retourne complètement la couche arable (0–30 cm). | **Nuisible en maraîchage** : enfouit la litière et les organismes aérobies de surface en profondeur plus froide et moins oxygénée, fragmente les réseaux mycéliens et remonte des milliers de graines d'adventices dormantes. | **À éviter**, sauf rare reprise initiale d'une très vieille prairie très compactée (et encore, l'occultation ou un décompactage droit suffisent souvent). |
 | **Herse rotative superficielle (sur porte-outils ou tracteur)** | Dents **verticales** qui tournent lentement comme un fouet de cuisine sur **2 à 5 cm seulement**, sans retourner les couches. | **Très faible impact** : affine juste le lit de semence en surface avant un semis de carottes/mesclun, zéro semelle, préserve les galeries profondes. | **Excellent outil** dès 0,3–1 ha pour enchaîner rapidement les séries. |
 | **Broyeur à fléaux (sur porte-outils ou tracteur)** | Hache proprement un engrais vert haut (seigle, féverole, sorgho) ou des résidus de culture **en surface**, sans toucher la terre. | **Positif** : dépose un paillis fin uniforme immédiatement colonisé par les vers épigés. | **Très utile** dès 0,3 ha (remplace des heures de débroussailleuse). |
@@ -61,7 +111,7 @@ L'automatisation en maraîchage est brillante lorsqu'elle **sécurise un risque 
 
 ### A. Les automatisations au retour sur investissement imbattable (dès le grand potager !)
 1. **Vérin thermique à cire (0 W d'électricité !)** — **35 à 75 € pièce** : un simple piston rempli de **cire de paraffine calibrée** (minérale) qui fond et se dilate à la chaleur, ouvrant automatiquement votre châssis ou lucarne de serre dès **18–22 °C**, puis la refermant le soir quand l'air fraîchit. Fiable 10 ans, zéro pile, zéro câble : sauve vos semis d'une cuisson à 48 °C pendant votre journée de travail !
-2. **Programmateur + électrovannes multi-zones** — **80 à 400 €** : déclenche automatiquement le goutte-à-goutte (ou les micro-asperseurs de levée de carottes) à **4 h 30 du matin** (évaporation nulle, eau fraîche, zéro temps perdu au tuyau — voir [Chapitre 16.2](/cours/irrigation-technique-reseau)).
+2. **Programmateur + électrovannes multi-zones** — **80 à 400 €** : déclenche automatiquement le goutte-à-goutte (ou les micro-asperseurs de levée de carottes) à **4 h 30 du matin** (évaporation nulle, eau fraîche, zéro temps perdu au tuyau — voir [Chapitre 21.2](/cours/irrigation-technique-reseau)).
 3. **Tensiomètre (ou sonde à matrice granulaire type *Watermark*)** — **40 à 180 €** : mesure directement la **tension matricielle (force de succion réelle)** des racines dans le sol, en centibars / kPa, indépendamment de la texture *(à ne pas confondre avec une **sonde capacitive**, qui mesure la **teneur volumique en eau en %**, une valeur qui dépend fortement de la texture du sol)*. Couplé à l'observation du sol ou à un programmateur, il évite le piège classique de l'arrosage automatique « aveugle » qui continue d'inonder une planche après 30 mm de pluie !
 4. **Ouverture motorisée d'enrouleurs de serre + thermostat** — **500 à 1 800 € par tunnel** : très rentable dès 3 à 4 tunnels pro (économise 30 min matin et soir + sécurise les coups de vent ou orages en votre absence).
 

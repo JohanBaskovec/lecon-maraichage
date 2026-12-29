@@ -2,7 +2,7 @@ import { escapeHtml } from "./app.js";
 
 const EXAM_BEST_KEY = "maraichage_exam_best_v1";
 const EXAM_NAME_KEY = "maraichage_exam_name_v1";
-const EXAM_LENGTH = 30;
+const EXAM_LENGTH = 32;
 const passScoreFor = (total) => Math.ceil(Math.max(1, Number(total) || EXAM_LENGTH) * 0.8);
 
 function shuffle(arr) {
@@ -39,7 +39,7 @@ function pickBalancedExamQuestions(bank) {
   const target = Math.min(EXAM_LENGTH, eligible.length);
   const modules = Array.from(queues.keys()).sort((a, b) => a - b);
 
-  // Round 1: pick 1 question from every module so all 25 modules are covered
+  // Round 1: pick 1 question from every module so all 32 modules are covered
   for (const mod of modules) {
     const list = queues.get(mod);
     if (list && list.length > 0 && chosen.length < target) {
@@ -189,7 +189,7 @@ function formatTodayFr(isoDate) {
           <p class="diploma-lead">Décerné avec honneur à</p>
           <p class="diploma-recipient" id="diploma-recipient-display">${escapeHtml(displayName)}</p>
           <p class="diploma-body">
-            Pour avoir validé avec succès le Grand Examen Final couvrant les <strong>25 modules</strong> et <strong>81 chapitres</strong> du programme : pédologie vivante, botanique, semis &amp; pépinière, greffage, biocontrôle fondé sur les preuves, plantes bio-indicatrices, test bêche VESS, gestion de l'eau, micro-ferme low-tech, élevage paysan, sécurité alimentaire et savoir-faire d'autonomie (feu, eau potable, laiterie, levain, savonnerie, cueillette sauvage, vannerie, forge &amp; terre crue).
+            Pour avoir validé avec succès le Grand Examen Final couvrant les <strong>32 modules</strong> et <strong>131 chapitres</strong> du programme : pédologie vivante, botanique, semis &amp; pépinière, arboriculture &amp; viticulture bio, jardin-forêt, cultures vivrières &amp; autonomie calorique, greffage, biocontrôle fondé sur les preuves, micro-ferme, foncier &amp; droit rural, forêt, clôtures &amp; hydrologie, élevage paysan &amp; reproduction, cueillette &amp; mycologie sûre, artisanat utilitaire, habitat autonome &amp; phytoépuration, atelier pratique, résilience de crise et vie collective.
           </p>
           <div class="diploma-meta">
             <div><span>Score obtenu</span><strong>${score} / ${total} (${pct} %)</strong></div>
@@ -236,8 +236,8 @@ function formatTodayFr(isoDate) {
       mount.innerHTML = `
         <div class="exam-intro-card no-print">
           <div class="exam-rules-grid">
-            <div class="exam-rule"><strong>30 questions</strong><span>Couvrant équitablement les 25 modules</span></div>
-            <div class="exam-rule"><strong>Seuil : 24 / 30</strong><span>80 % requis pour obtenir le diplôme</span></div>
+            <div class="exam-rule"><strong>32 questions</strong><span>1 question par module (32 modules)</span></div>
+            <div class="exam-rule"><strong>Seuil : 26 / 32</strong><span>80 % requis pour obtenir le diplôme</span></div>
             <div class="exam-rule"><strong>PDF A4 imprimable</strong><span>Certificat nominatif « Maître du Sol Vivant »</span></div>
           </div>
           ${
@@ -246,7 +246,7 @@ function formatTodayFr(isoDate) {
               : ""
           }
           <div class="exam-intro-actions">
-            <button type="button" class="btn btn-primary" id="start-exam-btn">Commencer l'examen (30 questions)</button>
+            <button type="button" class="btn btn-primary" id="start-exam-btn">Commencer l'examen (32 questions)</button>
             ${
               best && best.score >= passScoreFor(best.total)
                 ? `<button type="button" class="btn btn-secondary" id="view-saved-diploma-btn">Afficher / Imprimer mon diplôme</button>`

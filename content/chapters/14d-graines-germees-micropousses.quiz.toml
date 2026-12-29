@@ -1,0 +1,61 @@
+title = "Contrôle du chapitre 14.4 — Graines germées & micropousses"
+intro = "Cinq questions de physiologie, de sécurité alimentaire et de conduite technique pour réussir vos bocaux et plateaux 365 jours par an."
+
+[[questions]]
+id = "micro-q1"
+kind = "choice"
+image = "graines-germees-micropousses.webp"
+prompt = "Quelle différence fondamentale sépare les graines germées en bocal (à gauche) des micropousses en plateaux (à droite) ?"
+options = [
+  "Les graines germées poussent dans l'eau seule et se mangent entières avec la racine en 3–6 j, alors que les micropousses poussent sur substrat sous lumière et se coupent au-dessus des racines en 7–14 j.",
+  "Les micropousses poussent dans l'obscurité totale jusqu'à la récolte, tandis que les graines germées exigent 16 h de plein soleil par jour.",
+  "Les graines germées nécessitent un terreau riche en fumier mûr, alors que les micropousses se cultivent uniquement dans l'eau pure.",
+  "Il s'agit exactement de la même technique : seul le contenant en verre ou en terre cuite change."
+]
+correct_index = 0
+explanation = "La distinction est essentielle : la graine germée vit uniquement d'eau en bocal (consommée entière, racine comprise, en 3–6 j), tandis que la micropousse s'enracine sur substrat fin, photosynthétise sous lumière et se récolte aux ciseaux au-dessus du substrat (7–14 j)."
+
+[[questions]]
+id = "micro-q2"
+kind = "choice"
+prompt = "Pourquoi ne doit-on JAMAIS faire tremper ni cultiver des graines de cresson alénois, de chia, de lin ou de basilic dans un bocal germoir classique ?"
+options = [
+  "Parce que ces espèces contiennent de la solanine toxique tant qu'elles ne sont pas cuites.",
+  "Parce qu'elles sécrètent un gel (mucilage) au contact de l'eau qui bouche le tamis, prive les graines d'oxygène et déclenche une pourriture rapide.",
+  "Parce qu'elles mettent plus de 45 jours à germer en milieu humide.",
+  "Parce que leurs racines percent la maille en acier inoxydable du couvercle."
+]
+correct_index = 1
+explanation = "Les graines mucilagineuses forment une enveloppe gélatineuse dès qu'elles sont mouillées : en bocal, ce gel colle tout en masse asphyxiante. On les sème toujours à sec en fine couche sur substrat humide, tapis de chanvre ou coupelle à grille."
+
+[[questions]]
+id = "micro-q3"
+kind = "choice"
+prompt = "À J3 sur votre plateau de micropousses de radis, vous apercevez un fin duvet blanc régulier et brillant uniquement autour des petites racines, qui disparaît sous une goutte d'eau et sent le radis frais. De quoi s'agit-il ?"
+options = [
+  "D'une attaque foudroyante de Botrytis imposant de jeter immédiatement tout le plateau.",
+  "De poils absorbants (root hairs) parfaitement sains servant à absorber l'eau et les nutriments.",
+  "D'une colonie de bactéries Escherichia coli visible à l'œil nu.",
+  "D'une carence grave en azote nécessitant un arrosage immédiat au purin d'ortie."
+]
+correct_index = 1
+explanation = "Les poils absorbants des Brassicacées (radis, brocoli, moutarde) piègent presque tous les débutants ! Contrairement à la moisissure (grisâtre, irrégulière en toile d'araignée entre graines, odeur de renfermé), les poils absorbants sont symétriques sur les radicelles, disparaissent à l'eau et signent une excellente vigueur."
+
+[[questions]]
+id = "micro-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : On peut faire germer sans danger des graines de tomate et des haricots rouges secs (Phaseolus vulgaris) pour les manger crus en salade dès le 5ᵉ jour."
+answer = false
+explanation = "Faux et dangereux ! Toutes les pousses de Solanacées (tomate, aubergine, poivron, pomme de terre) contiennent des alcaloïdes toxiques (solanine/tomatine), et les haricots secs crus (Phaseolus) renferment des lectines toxiques (phasine) que la germination ne détruit pas (seul le haricot mungo se consomme germé cru)."
+
+[[questions]]
+id = "micro-q5"
+kind = "order"
+prompt = "Remettez dans l'ordre chronologique les 4 étapes clés d'une culture réussie de micropousses de tournesol ou de radis sur plateau :"
+steps = [
+  "Étaler 2–3 cm de substrat fin humidifié et semer le grammage exact de graines bio non traitées (après trempage 8–12 h pour le tournesol)",
+  "Maintenir 3 à 4 jours en phase d'obscurité lestée (plateau vide + poids 2–4 kg) pour ancrer les racines et décoller les coques",
+  "Passer sous lumière vive 14–16 h/j (DLI 6–12 mol/m²/j) avec ventilation douce et arrosage par le bas (sub-irrigation)",
+  "Couper à sec au stade cotylédons épanouis (J7–J10), 1 cm au-dessus du substrat, puis stocker au frais (3–4 °C)"
+]
+explanation = "Le triptyque densité pesée + occultation lestée + lumière/ventilation avec sub-irrigation garantit des pousses vigoureuses, propres et d'une conservation de 6 à 10 jours au frais."

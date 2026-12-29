@@ -1,0 +1,61 @@
+title = "Contrôle du chapitre 27.5 — Champignons sauvages & sécurité mycologique"
+intro = "Cinq questions vitales sur l'anatomie (tubes, plis, aiguillons, volve), les 6 espèces sûres, les 5 syndromes mortels et les réflexes d'urgence."
+
+[[questions]]
+id = "myco-q1"
+kind = "choice"
+image = "champignons-sauvages-anatomie.webp"
+prompt = "Comment distinguer immédiatement et à coup sûr une vraie girolle comestible (Cantharellus cibarius) de son sosie toxique le clitocybe de l'olivier (Omphalotus olearius) ?"
+options = [
+  "En frottant une cuillère en argent sur le chapeau pour voir si elle noircit",
+  "La girolle pousse au sol et porte des PLIS épais fourchus décurrents faisant corps avec le chapeau, alors que le clitocybe de l'olivier pousse en touffe sur bois/souches et porte de VRAIES LAMES fines serrées",
+  "En vérifiant si des limaces ont déjà grignoté le chapeau",
+  "En utilisant une application photo sur smartphone"
+]
+correct_index = 1
+explanation = "La différence anatomique plis épais fourchus au sol (girolle) vs vraies lames fines serrées en touffe sur bois (clitocybe de l'olivier) est infaillible — contrairement aux mythes et aux applis !"
+
+[[questions]]
+id = "myco-q2"
+kind = "choice"
+prompt = "Quelle combinaison anatomique signe la famille des Amanites (dont l'amanite phalloïde, printanière et vireuse mortelles), et pourquoi faut-il toujours cueillir un champignon ENTIER ?"
+options = [
+  "Des tubes jaunes sous le chapeau et un pied à réseau blanc",
+  "Des lames blanches libres + un anneau + une VOLVE en sac à la base du pied (souvent cachée dans la mousse, donc perdue si l'on coupe le pied au ras du sol !)",
+  "Des aiguillons cassants sous le chapeau",
+  "Un entonnoir creux gris-noir sans lames"
+]
+correct_index = 1
+explanation = "Couper un champignon dans la mousse laisse la volve en terre et masque l'indice mortel n° 1 de l'amanite phalloïde (> 90 % des décès en Europe, à latence trompeuse de 6 à 24 heures)."
+
+[[questions]]
+id = "myco-q3"
+kind = "choice"
+prompt = "Avant de consommer une jeune vesse-de-loup perlée blanche (Lycoperdon perlatum), quel geste de vérification est STRICTEMENT OBLIGATOIRE sur chaque individu ?"
+options = [
+  "La faire tremper 2 heures dans l'eau vinaigrée",
+  "La fendre entièrement en deux de haut en bas pour vérifier une chair 100 % blanche homogène — en rejetant tout cœur violet-noir (scléroderme) ou toute silhouette miniature de chapeau/pied dans un œuf (jeune amanite phalloïde MORTELLE !)",
+  "Vérifier simplement qu'elle sent bon de l'extérieur",
+  "La transporter dans un sac plastique fermé jusqu'à la maison"
+]
+correct_index = 1
+explanation = "Une très jeune amanite phalloïde encore enfermée dans son œuf ressemble de l'extérieur à une petite boule blanche ! Seule la coupe verticale confirme une chair 100 % blanche uniforme sans aucune silhouette d'amanite ni intérieur violet-noir."
+
+[[questions]]
+id = "myco-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une cuisson longue de 20 minutes à la poêle détruit aussi bien les hémolysines des morilles crues que les amatoxines mortelles de l'amanite phalloïde."
+answer = false
+explanation = "Faux et mortel ! Si la cuisson longue (15–20 min à cœur) est obligatoire pour détruire les hémolysines thermolabiles des morilles ou bolets à pied rouge (toxiques crus !), elle ne détruit JAMAIS les amatoxines (amanite phalloïde, galère marginée) ni l'orellanine (cortinaire rocou)."
+
+[[questions]]
+id = "myco-q5"
+kind = "order"
+prompt = "Replacez dans le bon ordre ces 4 étapes d'une cueillette et consommation sûres de champignons sauvages :"
+steps = [
+  "Prélever chaque champignon ENTIER (base intacte) loin des routes/zones polluées et le déposer dans un panier en osier aéré (jamais en sac plastique)",
+  "Vérifier chaque individu avec certitude (hyménium, absence de volve, contrôle mycologue/société mycologique au moindre doute)",
+  "Photographier le panier étalé avant cuisson, nettoyer à sec sans tremper et cuire longuement 15 à 20 minutes à cœur",
+  "En cas de symptômes post-repas (surtout > 6 h après = urgence absolue !), appeler immédiatement le 15 ou le Centre Antipoison avec photo et épluchures"
+]
+explanation = "Entier en osier loin des polluants → contrôle 100 % certain → photo du panier + cuisson 15–20 min à cœur → appel immédiat 15/Centre Antipoison au moindre signe !"

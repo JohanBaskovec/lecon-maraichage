@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 24.3 — Faux autrichienne, foin sûr & plessage de haie vive"
+intro = "Cinq questions pratiques pour maîtriser le battage à l'enclumette, éviter l'auto-combustion du foin et tresser une haie vive plessée."
+
+[[questions]]
+id = "for3-q1"
+kind = "choice"
+image = "fauchage-faux-enclumette-plessage.webp"
+prompt = "Pourquoi ne faut-il JAMAIS passer une lame de faux autrichienne sur une meule électrique rapide, et préférer le battage à froid à l'enclumette ?"
+options = [
+  "Parce que la meule chauffe et dévore l'acier tendre en laissant un biseau épais, alors que le battage étire à froid les 2–3 derniers mm et écrouit le fil sans perdre de métal",
+  "Parce que l'acier des faux autrichiennes est trop dur pour une meule",
+  "Parce qu'une faux ne s'affûte jamais de toute sa vie",
+  "Uniquement pour faire moins de bruit le matin"
+]
+correct_index = 0
+explanation = "La faux autrichienne utilise un acier tendre malléable conçu pour être étiré à froid au marteau sur enclumette (écrouissage + fil rasoir ultra-fin), puis simplement ravivé sur le pré à la pierre humide."
+
+[[questions]]
+id = "for3-q2"
+kind = "choice"
+prompt = "Quel phénomène physique dangereux peut survenir si l'on stocke en masse en grange un foin insuffisamment séché (> 20–25 % d'humidité) ?"
+options = [
+  "Le foin devient simplement plus riche en protéines pour les chèvres",
+  "Les bactéries thermophiles montent le tas à 55–70 °C puis une oxydation chimique exothermique provoque une auto-combustion spontanée (incendie !)",
+  "Le foin gèle en plein mois de juillet",
+  "Aucun risque si la porte de la grange est fermée"
+]
+correct_index = 1
+explanation = "L'auto-combustion du foin humide déclenche de vrais incendies de grange parfois des semaines après la récolte : ne stockez en bâtiment qu'un foin parfaitement sec (< 15–18 % d'eau, test de torsion net)."
+
+[[questions]]
+id = "for3-q3"
+kind = "choice"
+image = "fauchage-faux-enclumette-plessage.webp"
+prompt = "Lors du plessage hivernal d'une haie vive (aubépine, charme, noisetier), pourquoi ne coupe-t-on le brin qu'à 70–80 % de son diamètre ?"
+options = [
+  "Parce que la serpe ne parvient pas à couper les 20 % restants",
+  "Pour laisser intacte une languette continue d'écorce et de cambium vivant qui continue de nourrir en sève toute la branche couchée à 35–45°",
+  "Pour que la branche sèche vite et serve de clôture en bois mort",
+  "Uniquement pour gagner du temps de coupe"
+]
+correct_index = 1
+explanation = "Cette languette de cambium vivant maintient la circulation de sève dans la tige couchée : au printemps, de jeunes pousses verticales jaillissent tout le long et soudent une clôture vivante infranchissable."
+
+[[questions]]
+id = "for3-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : À la faux autrichienne, on fauche avec le moins d'effort en frappant l'herbe sèche en plein après-midi comme avec un club de golf."
+answer = false
+explanation = "Faux ! On fauche de préférence à l'aube dans la rosée (tiges turgescentes et rigides), en faisant glisser la lame bien à plat en arc de cercle grâce à la rotation douce des hanches — jamais en frappant !"
+
+[[questions]]
+id = "for3-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique correct ces 4 étapes clés d'un chantier de plessage hivernal :"
+steps = [
+  "Nettoyer le pied de la haie hors sève (novembre–février, hors forte gelée) et choisir les beaux brins feuillus souples",
+  "Réaliser à la base une entaille oblique plongeante à 70–80 % du diamètre en préservant la languette de cambium",
+  "Coucher les brins dans le même sens à 35–45° (en montant la pente) et battre des pieux tous les 60 cm",
+  "Verrouiller solidement le sommet des pieux avec une tresse horizontale de noisetier ou de saule"
+]
+explanation = "Un plessage bien exécuté hors sève (avant la nidification mi-mars) régénère la haie par le pied et crée en deux printemps une barrière vivante durable 20 à 30 ans."

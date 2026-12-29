@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 634px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate { position: relative; width: 1160px; height: 634px; background: #FAF7F0; }
+.art {
+  position: absolute; left: -8px; top: -10px;
+  width: 1176px; height: 656px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 634px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1160" data-height="634">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 634" xmlns="http://www.w3.org/2000/svg">
+    <!-- Subtle vertical divider separating Food Forest (left) and Stooling Nursery (right) -->
+    <line x1="844" y1="20" x2="844" y2="614" stroke="#D2C6B2" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+    <!-- LEFT SIDE : 7-LAYER FOOD FOREST (NORTH -> SOUTH CLEARING) -->
+    <!-- North orientation pill -->
+    <rect x="294" y="14" width="186" height="32" rx="16" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.3"/>
+    <text x="387" y="35" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#5A4B3C">← NORD · Grands arbres</text>
+
+    <!-- 1. Canopée -->
+    <rect x="294" y="60" width="212" height="52" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.6"/>
+    <text x="400" y="82" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#26482B">1. Canopée (×1,2–1,5)</text>
+    <text x="400" y="102" text-anchor="middle" class="sans" font-size="13" fill="#2F5938">Espacée pour l'An 20</text>
+    <line x1="294" y1="86" x2="232" y2="108" stroke="#2F5938" stroke-width="1.8"/>
+    <circle cx="232" cy="108" r="4.2" fill="#2F5938"/>
+
+    <!-- 2. Sous-canopée -->
+    <rect x="412" y="136" width="184" height="50" rx="8" fill="#EDF3EC" stroke="#4B7650" stroke-width="1.5"/>
+    <text x="504" y="158" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#26482B">2. Sous-canopée</text>
+    <text x="504" y="177" text-anchor="middle" class="sans" font-size="12.8" fill="#3B593F">Demi-tiges (3–7 m)</text>
+    <line x1="468" y1="186" x2="424" y2="292" stroke="#3D6B44" stroke-width="1.8"/>
+    <circle cx="424" cy="292" r="4.2" fill="#3D6B44"/>
+
+    <!-- Sunlit South clearing rays (clear of every label box!) -->
+    <g stroke="#C68826" stroke-width="2.2" fill="none" stroke-dasharray="6 4">
+      <path d="M 690 78 L 626 364"/>
+      <polygon points="624,373 620,359 632,362" fill="#C68826" stroke="none"/>
+      <path d="M 718 82 L 664 358"/>
+      <polygon points="662,367 658,353 670,356" fill="#C68826" stroke="none"/>
+    </g>
+    <rect x="634" y="14" width="198" height="52" rx="8" fill="#FBF3E2" stroke="#BC852E" stroke-width="1.6"/>
+    <!-- Crisp vector sun icon -->
+    <g transform="translate(658,31)" stroke="#B67A22" stroke-width="1.6" fill="#E3AA3F">
+      <circle cx="0" cy="0" r="4.5"/>
+      <line x1="0" y1="-8.5" x2="0" y2="-6.5"/>
+      <line x1="0" y1="6.5" x2="0" y2="8.5"/>
+      <line x1="-8.5" y1="0" x2="-6.5" y2="0"/>
+      <line x1="6.5" y1="0" x2="8.5" y2="0"/>
+      <line x1="-6" y1="-6" x2="-4.6" y2="-4.6"/>
+      <line x1="4.6" y1="4.6" x2="6" y2="6"/>
+      <line x1="-6" y1="6" x2="-4.6" y2="4.6"/>
+      <line x1="4.6" y1="-4.6" x2="6" y2="-6"/>
+    </g>
+    <text x="742" y="36" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#7A4F10">SUD · Clairière</text>
+    <text x="733" y="56" text-anchor="middle" class="sans" font-size="13" fill="#5C4422">5–7 h soleil direct</text>
+
+    <!-- 3. Arbustes & fixateur N2 (shifted left so sun rays stay 100% unobstructed!) -->
+    <rect x="466" y="218" width="176" height="52" rx="8" fill="#FBF3E2" stroke="#BC852E" stroke-width="1.5"/>
+    <text x="554" y="240" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">3. Fixateur N₂</text>
+    <text x="554" y="260" text-anchor="middle" class="sans" font-size="12.8" fill="#5C4422">Argousier · Frankia</text>
+    <line x1="550" y1="270" x2="538" y2="386" stroke="#B67A22" stroke-width="1.8"/>
+    <circle cx="538" cy="386" r="4.2" fill="#B67A22"/>
+
+    <!-- 7. Liane -->
+    <rect x="718" y="218" width="114" height="48" rx="8" fill="#EDF3FA" stroke="#366294" stroke-width="1.5"/>
+    <text x="775" y="239" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2A466D">7. Liane</text>
+    <text x="775" y="257" text-anchor="middle" class="sans" font-size="12.5" fill="#35587D">Vigne · kiwaï</text>
+    <line x1="784" y1="266" x2="788" y2="356" stroke="#366294" stroke-width="1.7"/>
+    <circle cx="788" cy="356" r="4" fill="#366294"/>
+
+    <!-- 4-5. Herbacées & couvre-sol -->
+    <rect x="14" y="576" width="234" height="46" rx="8" fill="rgba(250,247,240,0.94)" stroke="#4B7650" stroke-width="1.4"/>
+    <text x="131" y="596" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#26482B">4–5. Consoude &amp; fraisiers</text>
+    <text x="131" y="614" text-anchor="middle" class="sans" font-size="12.5" fill="#3B593F">Paillis K⁺ &amp; couvre-sol</text>
+    <polyline points="248,592 310,540 318,472" fill="none" stroke="#3D6B44" stroke-width="1.7"/>
+    <circle cx="318" cy="472" r="4" fill="#3D6B44"/>
+
+    <!-- 6. Rhizosphère & mycorhizes -->
+    <rect x="478" y="576" width="246" height="46" rx="8" fill="rgba(250,247,240,0.94)" stroke="#8C7A64" stroke-width="1.4"/>
+    <text x="601" y="596" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2D241C">6. Racines &amp; mycorhizes</text>
+    <text x="601" y="614" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Nodosités &amp; réseau fongique</text>
+    <line x1="478" y1="594" x2="394" y2="562" stroke="#5A4B3C" stroke-width="1.7"/>
+    <circle cx="394" cy="562" r="4" fill="#5A4B3C"/>
+
+    <!-- RIGHT SIDE : MARCOTTAGE EN CÉPÉE (STOOLING) -->
+    <!-- Jeunes rejets -->
+    <rect x="868" y="14" width="276" height="52" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.6"/>
+    <text x="1006" y="36" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#26482B">Marcottage en cépée</text>
+    <text x="1006" y="56" text-anchor="middle" class="sans" font-size="13" fill="#2F5938">6–12 porte-greffes clonaux/an</text>
+    <line x1="1006" y1="66" x2="1006" y2="206" stroke="#2F5938" stroke-width="1.7"/>
+    <circle cx="1006" cy="206" r="4" fill="#2F5938"/>
+
+    <!-- Buttage 20-25 cm (vertical ruler cleanly along left edge of mound) -->
+    <g stroke="#B67A22" stroke-width="2" fill="none">
+      <line x1="876" y1="416" x2="876" y2="480"/>
+      <line x1="870" y1="416" x2="882" y2="416"/>
+      <line x1="870" y1="480" x2="882" y2="480"/>
+    </g>
+    <rect x="856" y="96" width="144" height="50" rx="8" fill="#FBF3E2" stroke="#BC852E" stroke-width="1.5"/>
+    <text x="928" y="117" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">Buttage 20–25 cm</text>
+    <text x="928" y="136" text-anchor="middle" class="sans" font-size="12.4" fill="#5C4422">Terreau + sciure</text>
+    <polyline points="880,146 866,360 876,448" fill="none" stroke="#B67A22" stroke-width="1.6"/>
+    <circle cx="876" cy="448" r="3.8" fill="#B67A22"/>
+
+    <!-- Pied mère rabattu (routed cleanly around outside right of shoots!) -->
+    <rect x="1014" y="96" width="134" height="50" rx="8" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.5"/>
+    <text x="1081" y="117" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#8C3B2B">✂ Pied mère</text>
+    <text x="1081" y="136" text-anchor="middle" class="sans" font-size="12.4" fill="#7F2A1B">Rabattu 5–10 cm</text>
+    <polyline points="1128,146 1152,392 1018,452" fill="none" stroke="#A63F2B" stroke-width="1.6"/>
+    <circle cx="1018" cy="452" r="4" fill="#A63F2B"/>
+
+    <!-- Racines adventives (bottom-right) -->
+    <rect x="870" y="576" width="272" height="46" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.5"/>
+    <text x="1006" y="596" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#26482B">✓ Racines adventives</text>
+    <text x="1006" y="614" text-anchor="middle" class="sans" font-size="12.5" fill="#2F5938">Sevrage en hiver (MM106 · BA29)</text>
+    <line x1="1006" y1="576" x2="1006" y2="528" stroke="#2F5938" stroke-width="1.7"/>
+    <circle cx="1006" cy="528" r="4" fill="#2F5938"/>
+  </svg>
+</div>
+</body>
+</html>

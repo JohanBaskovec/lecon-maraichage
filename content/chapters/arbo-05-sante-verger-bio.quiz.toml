@@ -1,0 +1,63 @@
+title = "Contrôle du chapitre 16.5 — Santé du verger bio, maladies & prophylaxie"
+intro = "Cinq questions sur les cycles hivernaux (tavelure, moniliose, cloque, carpocapse), les auxiliaires et la sobriété vis-à-vis du cuivre."
+
+[[questions]]
+id = "arbo5-q1"
+kind = "choice"
+prompt = "Votre pêcher présente déjà de nombreuses feuilles boursouflées et rouges de cloque au mois de mai. Que faut-il faire ?"
+options = [
+  "Pulvériser immédiatement une double dose de bouillie bordelaise (cuivre) sur tout le feuillage",
+  "Ne SURTOUT PAS traiter au cuivre sur feuilles ouvertes (inefficace et brûlant !) : arroser modérément, retirer les feuilles très cloquées avant sporulation et attendre la 2ᵉ pousse saine dès > 20 °C, puis anticiper au gonflement des bourgeons l'an prochain",
+  "Abattre l'arbre immédiatement car la cloque tue toujours un pêcher en une saison",
+  "Badigeonner les feuilles avec du blanc arboricole (lait de chaux)"
+]
+correct_index = 1
+explanation = "Taphrina deformans n'infecte le pêcher que pendant la courte fenêtre froide et pluvieuse du gonflement des bourgeons (fév.–mars). En mai, le cuivre est inutile et brûle le feuillage ; l'arbre se refait une seconde feuillaison saine avec la chaleur."
+
+[[questions]]
+id = "arbo5-q2"
+kind = "choice"
+prompt = "Quel geste prophylactique automnal réduit jusqu'à 80 % la pression de tavelure du pommier et de moniliose pour la saison suivante ?"
+options = [
+  "Pulvériser du soufre en plein mois de janvier sur la neige",
+  "Ramasser ou broyer/composter à chaud les feuilles mortes sous les pommiers (tavelure) et retirer 100 % des fruits momifiés restés sur les branches ou au sol (moniliose)",
+  "Tondre l'herbe du verger à ras toutes les semaines jusqu'en novembre",
+  "Clouer une rondelle de zinc dans le tronc du pommier"
+]
+correct_index = 1
+explanation = "La tavelure hiverne sur les feuilles mortes tombées au sol et la moniliose dans les fruits momifiés : supprimer ces deux réservoirs hivernaux casse net l'inoculum de printemps sans aucun traitement !"
+
+[[questions]]
+id = "arbo5-q3"
+kind = "choice"
+image = "sante-verger-maladies-pieges.webp"
+prompt = "Comment fonctionne la bande de carton ondulé posée autour du tronc d'un pommier de juin à octobre ?"
+options = [
+  "Elle empêche les racines de geler pendant l'été",
+  "Elle sert de piège-abri aux chenilles de carpocapse qui descendent du fruit le long du tronc pour tisser leur cocon ; on retire et détruit la bande en juillet puis en novembre",
+  "Elle empêche les mésanges de grimper dans l'arbre",
+  "Elle empêche les papillons adultes de voler vers les branches"
+]
+correct_index = 1
+explanation = "Les chenilles de carpocapse qui sortent des pommes descendent le tronc pour chercher une crevasse d'écorce où nymphoser : les cannelures sombres du carton ondulé les piègent en masse (pensez impérativement à détruire la bande !)."
+
+[[questions]]
+id = "arbo5-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : La bouillie bordelaise (cuivre) étant autorisée en agriculture biologique, elle est biodégradable et totalement inoffensive pour les vers de terre et les champignons mycorhiziens."
+answer = false
+explanation = "Faux ! Le cuivre (Cu²⁺) est un métal lourd qui ne se dégrade jamais : il s'accumule durablement dans le sol, intoxique vers de terre et mycorhizes. En verger bio, on vise zéro ou des micro-doses ciblées uniquement en dernier recours."
+
+[[questions]]
+id = "arbo5-q5"
+kind = "choice"
+image = "sante-verger-maladies-pieges.webp"
+prompt = "Quel est le rôle scientifiquement prouvé du blanc arboricole (lait de chaux) appliqué sur le tronc en hiver ?"
+options = [
+  "Nourrir l'arbre en calcium par l'écorce morte",
+  "Réfléchir le soleil bas d'hiver sur la face Sud du tronc afin d'éviter les écarts thermiques jour/nuit responsables des fissures de gel (gélivures) par où entrent les chancres",
+  "Empêcher les pucerons cendrés de pondre sur les feuilles d'avril",
+  "Remplacer l'installation des nichoirs à mésanges"
+]
+correct_index = 1
+explanation = "Le lait de chaux agit avant tout comme un écran thermique blanc (albédo élevé) évitant les gélivures de l'écorce lors des alternances soleil d'hiver (+15 °C) / gel nocturne (−8 °C), avec un léger assainissement secondaire des mousses."

@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 31.2 — Risques biologiques & plantes dangereuses au terrain"
+intro = "Cinq questions de prévention médicale rurale : tétanos, retrait correct d'une tique, hantavirus en grange, morsure de vipère et sèves phototoxiques."
+
+[[questions]]
+id = "sec2-q1"
+kind = "choice"
+image = "risques-terrain-tique-vipere-seve.webp"
+prompt = "Vous découvrez une tique fixée sur votre mollet après un chantier en herbes hautes. Quel est le protocole exact recommandé ?"
+options = [
+  "L'endormir d'abord avec de l'éther, de l'huile ou de l'alcool puis la presser fort entre les ongles",
+  "La retirer au plus vite avec un crochet tire-tique en tournant doucement sans pincer l'abdomen ni mettre de produit dessus, désinfecter, noter la date et surveiller 30 jours l'apparition éventuelle d'un érythème migrant",
+  "La brûler au bout d'une aiguille chauffée pour qu'elle lâche prise",
+  "Attendre 3 jours qu'elle tombe toute seule pour ne pas laisser la tête"
+]
+correct_index = 1
+explanation = "Mettre de l'éther/huile ou écraser l'abdomen fait régurgiter la tique et augmente le risque de transmission de Borrelia (Lyme). Le retrait rapide par rotation douce au tire-tique, suivi d'une surveillance de 30 jours (érythème migrant → consultation médicale), est le seul bon réflexe."
+
+[[questions]]
+id = "sec2-q2"
+kind = "choice"
+image = "risques-terrain-tique-vipere-seve.webp"
+prompt = "Vous devez nettoyer une vieille grange ou un abri à bois fermé rempli de crottes sèches de campagnols/souris. Comment prévenir l'hantavirus (Puumala) ?"
+options = [
+  "Donner un grand coup de balai sec vigoureux pour finir vite",
+  "Passer un aspirateur ménager classique sans sac HEPA portes fermées",
+  "Aérer grand ouvert au moins 30 minutes, porter masque FFP2/FFP3 et gants, puis humidifier copieusement (eau + un peu de Javel diluée) avant de ramasser à la serpillière humide — JAMAIS de balayage à sec",
+  "L'hantavirus ne se transmet que par morsure directe d'un campagnol"
+]
+correct_index = 2
+explanation = "L'hantavirus se contracte par inhalation des poussières contaminées mises en suspension : aérer 30 min, plaquer les poussières par humidification et porter un masque FFP2/FFP3 évitent toute inhalation d'aérosols viraux."
+
+[[questions]]
+id = "sec2-q3"
+kind = "choice"
+prompt = "Un voisin se fait mordre à la cheville par une vipère en déplaçant un tas de pierres. Quelle conduite adopter immédiatement ?"
+options = [
+  "Poser un garrot serré au-dessus du genou, inciser la plaie et utiliser une pompe Aspivenin",
+  "Faire courir la victime jusqu'à la voiture pour éliminer le venin par la transpiration",
+  "Calmer et allonger la victime, retirer bagues/montre/chaussure serrée, immobiliser le membre sans le comprimer, nettoyer doucement et appeler le 15 ou le 112 (JAMAIS garrot, incision, succion ni Aspivenin)",
+  "Donner un verre d'alcool fort et de l'aspirine puis attendre le lendemain"
+]
+correct_index = 2
+explanation = "Garrot, incision, succion et Aspivenin sont dangereux et inefficaces. Calmer la victime (ralentit la diffusion du venin), ôter tout ce qui peut serrer l'œdème, immobiliser le membre et appeler le 15/112 pour prise en charge hospitalière constituent la seule conduite validée."
+
+[[questions]]
+id = "sec2-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Le tétanos ne s'attrape qu'avec des objets métalliques rouillés ; une petite plaie causée par une épine de rosier ou un outil neuf souillé de terre et de fumier ne présente aucun risque tétanique."
+answer = false
+explanation = "Faux ! Les spores de Clostridium tetani vivent naturellement dans TOUS les sols et fumiers d'herbivores, pas dans la rouille. Toute plaie souillée de terre expose au tétanos si les rappels DTP (25, 45, 65 ans puis tous les 10 ans) ne sont pas à jour."
+
+[[questions]]
+id = "sec2-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre les 4 réflexes exacts si vous recevez de la sève de panais, de figuier ou de berce sur l'avant-bras par une belle journée ensoleillée :"
+steps = [
+  "Quitter immédiatement le plein soleil pour passer à l'ombre (les UV activent les furocoumarines phototoxiques !)",
+  "Laver abondamment et soigneusement la peau à l'eau froide et au savon pour éliminer toute trace de sève",
+  "Couvrir la zone (manches longues) et éviter toute exposition au soleil pendant au moins 48 heures",
+  "Consulter un médecin si des rougeurs importantes, douleurs ou cloques apparaissent malgré tout dans les 24–48 h"
+]
+explanation = "Les furocoumarines déclenchent une grave brûlure chimique uniquement sous l'action des rayons UV : savonner tout de suite et garder la peau à l'abri du soleil 48 h empêche la phytophotodermatite !"

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1280px; height: 700px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1280px; height: 700px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 50%; top: 56px; transform: translateX(-50%);
+  width: 1180px; height: 663px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1280px; height: 700px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1280" data-height="700">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1280 700" xmlns="http://www.w3.org/2000/svg">
+    <text x="640" y="42" text-anchor="middle" class="serif" font-size="26" font-weight="600" letter-spacing="0.7" fill="#2A2018">MAISON BIOCLIMATIQUE, CHAUFFAGE &amp; CAVEAU</text>
+    <text x="640" y="65" text-anchor="middle" class="serif" font-style="italic" font-size="15" fill="#635344">Capter le soleil bas d'hiver, bloquer celui d'été, ventiler à double flux et stocker au nord sous terre</text>
+    <line x1="250" y1="78" x2="614" y2="78" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 624 78 Q 640 70 656 78 Q 640 86 624 78 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="640" cy="78" r="2.2" fill="#8C7A64"/>
+    <line x1="666" y1="78" x2="1030" y2="78" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- Sun rays (Left = South) -->
+    <!-- Summer high sun ray blocked by overhang -->
+    <g>
+      <circle cx="150" cy="145" r="18" fill="#E8B954" stroke="#B67A22" stroke-width="1.5"/>
+      <line x1="168" y1="160" x2="310" y2="275" stroke="#C46A34" stroke-width="2.4" stroke-dasharray="7,4"/>
+      <polygon points="310,275 297,272 305,263" fill="#C46A34"/>
+      <text x="118" y="190" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#8C3B2B">Soleil d'été (~65°)</text>
+      <text x="118" y="207" text-anchor="middle" class="sans" font-size="12" fill="#7F2A1B">bloqué par pergola végétalisée</text>
+    </g>
+
+    <!-- Winter low sun ray entering windows -->
+    <g>
+      <circle cx="122" cy="368" r="14" fill="#F2CF7E" stroke="#BC852E" stroke-width="1.5"/>
+      <line x1="138" y1="368" x2="438" y2="395" stroke="#BC852E" stroke-width="2.4"/>
+      <polygon points="438,395 426,389 426,401" fill="#BC852E"/>
+      <text x="128" y="340" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#7A4F10">Soleil d'hiver (~20°)</text>
+      <text x="128" y="405" text-anchor="middle" class="sans" font-size="12" fill="#5C4422">chauffe gratuitement</text>
+    </g>
+
+    <!-- Left orientation tag -->
+    <text x="275" y="540" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#7A4F10">← SUD (apports solaires)</text>
+
+    <!-- VMC double flux -->
+    <rect x="944" y="138" width="276" height="52" rx="7" fill="rgba(250,247,240,0.92)" stroke="#366294" stroke-width="1.1"/>
+    <text x="955" y="160" class="serif" font-size="15.5" font-weight="700" fill="#2A466D">VMC double flux</text>
+    <text x="955" y="179" class="sans" font-size="13" fill="#2A466D">Récupère 70–90 % de chaleur</text>
+    <line x1="944" y1="168" x2="736" y2="236" stroke="#366294" stroke-width="1.5"/>
+    <circle cx="736" cy="236" r="3.5" fill="#366294"/>
+
+    <!-- Poêle de masse -->
+    <rect x="944" y="273" width="276" height="68" rx="7" fill="rgba(253,241,237,0.93)" stroke="#A63F2B" stroke-width="1.1"/>
+    <text x="955" y="295" class="serif" font-size="15.5" font-weight="700" fill="#8C3B2B">Poêle de masse (inertie)</text>
+    <text x="955" y="314" class="sans" font-size="13" fill="#7F2A1B">1 flambée vive → 12–24 h de chaleur</text>
+    <text x="955" y="331" class="sans" font-size="12.5" font-weight="600" fill="#7F2A1B">Détecteur CO (EN 50291) indispensable</text>
+    <line x1="944" y1="302" x2="640" y2="395" stroke="#A63F2B" stroke-width="1.5"/>
+    <circle cx="640" cy="395" r="3.5" fill="#A63F2B"/>
+
+    <!-- Mur Nord isolé (solidly on thick insulated straw/earth wall x=896) -->
+    <rect x="944" y="373" width="276" height="52" rx="7" fill="rgba(238,244,236,0.93)" stroke="#3D6B44" stroke-width="1.1"/>
+    <text x="955" y="395" class="serif" font-size="15.5" font-weight="700" fill="#2F5938">Façade Nord isolée</text>
+    <text x="955" y="414" class="sans" font-size="13" fill="#3B593F">Peu d'ouvertures · R ≥ 5–8</text>
+    <line x1="944" y1="402" x2="896" y2="380" stroke="#3D6B44" stroke-width="1.5"/>
+    <circle cx="896" cy="380" r="3.5" fill="#3D6B44"/>
+
+    <!-- Caveau enterré -->
+    <rect x="944" y="488" width="290" height="68" rx="7" fill="rgba(250,247,240,0.94)" stroke="#8C7A64" stroke-width="1.1"/>
+    <text x="955" y="510" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Caveau enterré Nord (≥ 2 m)</text>
+    <text x="955" y="529" class="sans" font-size="13" fill="#5A4B3C">10–12 °C stables toute l'année (0 W)</text>
+    <text x="955" y="546" class="sans" font-size="12.5" fill="#5A4B3C">Racines, patates, bocaux (hors pommes)</text>
+    <line x1="944" y1="518" x2="778" y2="532" stroke="#5A4B3C" stroke-width="1.5"/>
+    <circle cx="778" cy="532" r="3.5" fill="#5A4B3C"/>
+
+    <text x="1080" y="616" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#2A466D">NORD (protection &amp; fraîcheur) →</text>
+  </svg>
+</div>
+</body>
+</html>

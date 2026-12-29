@@ -59,20 +59,119 @@ Prenez **7 jours d'endurcissage progressif** :
 
 {{figure:endurcissage-repiquage-motte.webp|Planche 3 — De la pépinière à la planche : endurcissage progressif de la caissette en mi-ombre extérieure, démoulage délicat d'une motte saine garnie de racines blanches, puis plantation profonde d'un plant de tomate jusqu'aux premières feuilles.|Illustration aquarelle en trois étapes : endurcissage dehors, démoulage de la motte racinaire et plantation profonde}}
 
-{{svg:etapes-godet-endurcissage}}
+:::cartes id=etapes-godet-endurcissage cols=2
+@titre Élever un plant trapu en godet : les 4 phases clés
+@soustitre Deux transitions font toute la différence : baisser la température dès la levée (pour garder un plant trapu) et habituer progressivement aux UV avant de planter.
+
+---
+image: carte-godet-germination.webp
+alt: Plateau de godets en terre cuite au chaud avec thermomètre montrant les toutes premières boucles vertes qui germent
+badge: Phase 1
+ton: ochre
+titre: 1. Germination au chaud
+meta: 20–24 °C (24–28 °C poivrons/aubergines) · terreau humide
+
+Gardez le terreau humide comme une éponge essorée jusqu'à ce que la première petite boucle verte perce la surface.
+
+---
+image: carte-godet-lumiere.webp
+alt: Jeune plant de tomate trapu en godet posé devant une fenêtre lumineuse et fraîche
+badge: Phase 2
+ton: forest
+titre: 2. Lumière maximale & fraîcheur
+meta: 15–18 °C (tomates) · évite le filage
+
+Dès la levée, offrez le maximum de lumière et rafraîchissez la pièce pour bloquer l'étiolement *(gardez 18–22 °C pour poivrons, aubergines et basilic)*.
+
+---
+image: carte-godet-endurcissage.webp
+alt: Caissette de jeunes plants en godets sortis à l'extérieur au soleil doux et au vent léger pour l'endurcissage sur 7 jours
+badge: Phase 3
+ton: slate
+titre: 3. Endurcissage (7 jours)
+meta: Soleil & vent progressifs · nuits ≥ 10 °C
+
+Habituez progressivement la cuticule aux UV et au vent (de 2 h à mi-ombre jusqu'à la journée entière) pour éviter tout coup de soleil.
+
+---
+image: carte-godet-repiquage.webp
+alt: Mains plantant une motte racinaire saine de tomate dans un trou paillé au jardin avec un transplantoir
+badge: Phase 4
+ton: forest
+titre: 4. Repiquage au jardin
+meta: Après les dernières gelées · fin d'après-midi
+
+Installez vos plants acclimatés en pleine terre une fois le risque de gel écarté !
+:::
 
 ## Réussir le repiquage en pleine terre (et poser son tuteur au bon moment)
 
 Le jour de la mise en terre arrive enfin ! Plantez toujours **en fin d'après-midi** ou par **temps couvert**, jamais en plein cagnard de midi (le plant profite ainsi de toute la nuit fraîche pour reconnecter ses racines). Un plant bien repiqué reprend en 48 heures sans même flétrir si vous suivez ces **6 gestes simples** :
 
-1. **Baignez les mottes avant de démouler (2–3 min)** : plongez les godets dans un seau d'eau jusqu'à ce qu'il n'y ait plus de bulles d'air. Une motte sèche plantée dans une terre sèche a énormément de mal à se réhydrater.
-2. **Démoulez sans tirer sur la tige** : renversez le godet entre deux doigts et tapotez doucement le fond pour libérer la motte intacte.
-3. **Creusez au transplantoir et libérez un éventuel chignon** : si les racines tournent en spirale serrée au fond du pot (*chignon*), **griffez très délicatement** le bas de la motte pour les déplier *(sauf chez les courges et courgettes, qu'on manipule le moins possible)*. En terre argileuse humide, évitez de lisser les parois du trou.
-4. **Posez le tuteur AVANT ou PENDANT la plantation !** C'est un réflexe en or qui évite un accident très fréquent : pour vos **tomates** (ou vos **pois et haricots à rames**), enfoncez solidement le tuteur (bambou, châtaignier ou fer) à **5–8 cm du trou avant d'y poser la motte** *(nous détaillerons l'attache souple et la taille au [chapitre 6.2](/cours/tuteurage-taille-irrigation))*. Si vous plantez le tuteur trois semaines plus tard, vous risquez de transpercer la motte racinaire !
-5. **Bornez et formez une cuvette** : ajustez la profondeur selon l'espèce, ramenez la terre meuble autour de la motte et **pressez fermement avec le bout des doigts** (*borner*) pour chasser les poches d'air sans écraser la motte, puis façonnez une petite **cuvette d'arrosage** autour du pied.
-6. **Arrosez copieusement au pied (1 à 2 L)** : versez l'eau doucement dans la cuvette (même si la terre semble fraîche !). Cet « arrosage de reprise » plaque intimement la terre contre les radicelles.
+:::cartes id=six-gestes-repiquage-tuteur cols=3
+@titre Les 6 gestes du repiquage réussi (et la pose du tuteur)
+@soustitre Toujours en fin d'après-midi ou par temps couvert : zéro stress de reprise et zéro racine percée.
 
-{{schema:six-gestes-repiquage-tuteur}}
+---
+image: carte-repiquage-1-baigner.webp
+alt: Trois godets de jeunes plants de tomates baignant dans une bassine d'eau pour réhydrater leurs mottes
+badge: Geste 1
+ton: slate
+titre: 1. Baigner les godets (2–3 min)
+meta: Jusqu'à la fin des bulles d'air
+
+Plongez les godets dans un seau d'eau : une motte sèche plantée dans une terre sèche a énormément de mal à se réhydrater.
+
+---
+image: carte-repiquage-2-demouler.webp
+alt: Mains renversant un godet entre deux doigts et tapotant le fond pour démouler la motte sans tirer sur la tige
+badge: Geste 2
+ton: ochre
+titre: 2. Démouler sans tirer sur la tige
+meta: Renverser entre deux doigts
+
+Tapotez doucement le fond du pot pour libérer la motte intacte garnie de racines blanches.
+
+---
+image: carte-repiquage-3-chignon.webp
+alt: Transplantoir creusant un trou et main griffant délicatement le bas d'une motte pour libérer un chignon racinaire
+badge: Geste 3
+ton: ochre
+titre: 3. Creuser & libérer un chignon
+meta: Jamais sur courges/courgettes · ne pas lisser le trou
+
+Si les racines tournent en spirale serrée au fond du pot, **griffez très délicatement** le bas de la motte pour les déplier *(en sol argileux humide, évitez de lisser les parois du trou)*.
+
+---
+image: carte-repiquage-4-tuteur.webp
+alt: Main enfonçant un tuteur en bambou à côté du trou de plantation avant d'y poser la motte de tomate
+badge: Geste 4
+ton: forest
+titre: 4. Poser le tuteur AVANT de planter
+meta: À 5–8 cm du trou · zéro racine percée
+
+Pour tomates, pois ou haricots à rames, plantez le tuteur **avant** de poser la motte *(attache souple et taille au [chapitre 6.2](/cours/tuteurage-taille-irrigation))*.
+
+---
+image: carte-repiquage-5-borner.webp
+alt: Deux mains tassant fermement la terre autour du pied repiqué pour borner et façonner une cuvette d'arrosage
+badge: Geste 5
+ton: forest
+titre: 5. Borner & façonner une cuvette
+meta: Chasser les poches d'air sans écraser la motte
+
+Ramenez la terre meuble, pressez fermement au bout des doigts (*borner*), ajustez la profondeur du collet selon l'espèce et formez une **cuvette d'arrosage**.
+
+---
+image: carte-repiquage-6-arroser.webp
+alt: Arrosoir versant un filet d'eau doux dans la cuvette autour du jeune plant fraîchement repiqué
+badge: Geste 6
+ton: slate
+titre: 6. Arrosage de reprise copieux
+meta: 1 à 2 L d'eau au pied (même sur sol frais)
+
+Versez doucement dans la cuvette pour plaquer intimement la terre contre les radicelles.
+:::
 
 :::attention Alerte gelée tardive d'avril–mai : le réflexe express du soir !
 Vous avez repiqué vos tomates ou courgettes et la météo annonce une **nuit claire sans vent sous +3 °C** (soit souvent **−1 à 0 °C au ras du sol** par rayonnement, vu au [chapitre 1.5](/cours/observer-son-terrain)) ? Pas de panique : posez le soir un **voile de forçage P17** sur arceaux (+1 à +2 °C en simple épaisseur) ou une **cloche de récupération** (grand pot retourné, bidon d'eau coupé) sur chaque plant frileux — et pensez impérativement à **retirer toute cloche étanche dès le lendemain matin** avant que le soleil ne cuise le feuillage ([chapitres 8.2](/cours/quatre-saisons-et-graines) et [10.2](/cours/aleas-climatiques-resilience)) !

@@ -122,7 +122,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Planificateur bio-intensif • Chapitre 16.1</p>
+          <p class="lab-kicker">Planificateur bio-intensif • Chapitre 21.1</p>
           <h3>Dimensionnez vos planches, séries et mottes de pépinière</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-pc-badge aria-live="polite">

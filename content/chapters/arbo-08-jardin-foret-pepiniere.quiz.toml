@@ -1,0 +1,61 @@
+title = "Contrôle du chapitre 16.8 — Jardin-forêt (7 strates) & pépinière d'arbres maison"
+intro = "Cinq questions sur la conception lumineuse à 20 ans, les plantes fixatrices d'azote, la physiologie de la stratification froide et le marcottage en cépée."
+
+[[questions]]
+id = "jfor-q1"
+kind = "choice"
+image = "jardin-foret-sept-strates.webp"
+prompt = "Quelle est l'erreur de conception n° 1 des débutants qui plantent un jardin-forêt en climat tempéré (latitude 45–50° N) ?"
+options = [
+  "Placer les grands arbres au Nord et les strates basses au Sud",
+  "Planter les arbres de canopée trop serrés à l'An 1 (comme sous les tropiques), ce qui ferme totalement la lumière dès l'An 10 et empêche arbustes et herbacées de fructifier",
+  "Associer de la consoude Bocking 14 stérile autour d'un pommier",
+  "Conserver des clairières ensoleillées ouvertes vers le Sud"
+]
+correct_index = 1
+explanation = "Sous nos latitudes où le soleil est oblique, il faut toujours dessiner le plan à l'An 20 : espacer la canopée à 1,2–1,5 × le diamètre de couronne adulte, placer les grands arbres au Nord et ménager des clairières ouvertes au Sud."
+
+[[questions]]
+id = "jfor-q2"
+kind = "choice"
+prompt = "Pourquoi un pépin de pomme semé en pépinière est-il très précieux au verger, même s'il ne redonne presque jamais la variété exacte du fruit mangé ?"
+options = [
+  "Parce qu'il donne toujours un pommier nain de 1,5 m maximum",
+  "Parce que son hétérozygotie en fait un porte-greffe franc vigoureux à racine pivotante profonde, gratuit et résilient, prêt à recevoir un greffon de votre variété choisie 1 à 2 ans plus tard",
+  "Parce qu'il fructifie en 6 mois seulement",
+  "Parce qu'il résiste automatiquement à tous les rongeurs en hiver"
+]
+correct_index = 1
+explanation = "La fécondation croisée rend chaque pépin génétiquement unique (rarement fidèle au fruit parent), mais produit un porte-greffe franc vigoureux et résilient, base idéale du greffage ligneux (Ch. 16.4)."
+
+[[questions]]
+id = "jfor-q3"
+kind = "choice"
+prompt = "Quelles conditions exactes permettent de réussir la stratification froide de pépins ou de noyaux d'arbres fruitiers sans pourriture ni prédation ?"
+options = [
+  "Les laisser sécher 3 mois sur un radiateur à 25 °C avant de les mettre au congélateur à −18 °C",
+  "8 à 16 semaines entre 2 et 5 °C dans un substrat humide mais bien aéré (sable + vermiculite essoré, jamais détrempé), sous grillage anti-rongeurs maille ≤ 6 mm dessus ET dessous",
+  "Les tremper 6 semaines dans un bocal d'eau stagnante à température ambiante",
+  "Les semer directement en surface en plein été sans arrosage"
+]
+correct_index = 1
+explanation = "La levée de dormance (dégradation de l'acide abscissique) exige du froid humide et oxygéné entre 2 et 5 °C (le gel profond fige les enzymes) et une protection grillagée intégrale contre les mulots/campagnols."
+
+[[questions]]
+id = "jfor-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Sous un noyer commun (Juglans regia), on peut installer sans problème des pommiers, tomates et rhubarbes car le noyer enrichit simplement le sol en humus."
+answer = false
+explanation = "Faux ! Le noyer libère de la juglone (molécule allélopathique) qui inhibe ou tue pommiers, poiriers, tomates, pommes de terre et rhubarbes. On n'y associe que des espèces tolérantes (sureau, groseillier, framboisier, consoude, ail des ours)."
+
+[[questions]]
+id = "jfor-q5"
+kind = "order"
+prompt = "Replacez dans le bon ordre chronologique les 4 étapes du marcottage en cépée (stooling) pour cloner gratuitement vos porte-greffes (MM106, cognassier BA29) :"
+steps = [
+  "Planter un pied mère certifié non greffé en terre fertile et le laisser s'enraciner librement toute la 1ʳᵉ saison",
+  "Rabattre le pied mère à 5–10 cm du sol en fin d'hiver pour déclencher la sortie de 6 à 12 jeunes rejets vigoureux",
+  "Butter progressivement la base des jeunes pousses au printemps avec 20–25 cm de terreau/sciure humide pour stimuler l'enracinement adventif",
+  "Débuter délicatement la terre l'hiver suivant et sevrer au sécateur au ras de la souche chaque tige enracinée prête pour la pépinière"
+]
+explanation = "L'obscurité humide de la butte concentre les auxines à la base des jeunes tiges et induit un enracinement clonal gratuit renouvelable chaque hiver pendant 15 ans !"

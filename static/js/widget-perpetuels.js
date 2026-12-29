@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-perpetuels",
   exerciseId: "atelier-perpetuels",
-  kicker: "Atelier vivaces & insolites • Chapitre 17.1",
+  kicker: "Atelier vivaces & insolites • Chapitre 18.1",
   heading: "Implanter et conduire ses légumes perpétuels pour 10 ans",
   tablistLabel: "Choisir un cas de légume perpétuel",
   tabPrefix: "Cas",

@@ -1,0 +1,56 @@
+{
+  "schema_id": "filtre-plante-roseaux-habitat",
+  "base_image": "base.webp",
+  "plate_html": "plate.html",
+  "width": 1160,
+  "height": 610,
+  "labels": [
+    {
+      "text": "✗ Eaux pluviales · ✗ Javel",
+      "sub": "Eaux grises (+ WC si eaux totales)",
+      "tone": "alert",
+      "box": [14, 18, 214, 46],
+      "target": [128, 188]
+    },
+    {
+      "text": "Chasse à auget / siphon (0 W)",
+      "sub": "Bâchées 60–150 L → effet piston O₂",
+      "tone": "water",
+      "box": [16, 492, 218, 58],
+      "target": [218, 338]
+    },
+    {
+      "text": "1ᵉʳ étage vertical (roseaux Phragmites)",
+      "sub": "3 casiers alternés (3,5 j / 7 j repos) · 1,2–1,5 m²/EH",
+      "tone": "good",
+      "box": [272, 18, 298, 56],
+      "target": [421, 195]
+    },
+    {
+      "text": "Graviers roulés lavés NON calcaires + EPDM",
+      "sub": "2–6 mm / 10–20 mm / 20–40 mm + drain Ø 100 + aération",
+      "tone": "neutral",
+      "box": [268, 492, 352, 62],
+      "target": [452, 412]
+    },
+    {
+      "text": "2ᵉ étage finition (iris, joncs)",
+      "sub": "0,8–1 m²/EH · dénitrification NO₃⁻ → N₂",
+      "tone": "ochre",
+      "box": [646, 34, 256, 54],
+      "target": [782, 235]
+    },
+    {
+      "text": "Exutoire infiltré · SPANC ✓",
+      "sub": "Haie saules/aulnes · faucardage fin d'hiver",
+      "tone": "good",
+      "box": [928, 492, 218, 62],
+      "target": [1044, 412]
+    }
+  ],
+  "arrows": [
+    {"from": [225, 268], "to": [285, 268], "color": "#366294", "label": "Bâchée 1ᵉʳ étage"},
+    {"from": [632, 342], "to": [688, 342], "color": "#366294", "label": "Vers 2ᵉ étage"},
+    {"from": [926, 392], "to": [976, 392], "color": "#366294", "label": "Eau épurée"}
+  ]
+}

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1344px; height: 610px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1344px; height: 610px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 0; top: -120px; width: 1344px; height: 756px;
+  object-fit: cover; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 610px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1344" data-height="610">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1344 610" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="mobGrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#3D6B44"/>
+        <stop offset="100%" stop-color="#A63F2B"/>
+      </linearGradient>
+      <linearGradient id="isoGrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#B67A22"/>
+        <stop offset="100%" stop-color="#2F5938"/>
+      </linearGradient>
+    </defs>
+    <text x="672" y="42" text-anchor="middle" class="serif" font-size="27" font-weight="600" letter-spacing="0.8" fill="#2A2018">DU NOMADE À LA MAISON : SPECTRE THERMIQUE &amp; MOBILITÉ</text>
+    <text x="672" y="66" text-anchor="middle" class="serif" font-style="italic" font-size="15.5" fill="#635344">Résistance thermique R des parois, inertie d'été, mobilité et ordre de grandeur budgétaire</text>
+    <line x1="280" y1="80" x2="646" y2="80" stroke="#B7A892" stroke-width="1.2"/>
+    <path d="M 656 80 Q 672 72 688 80 Q 672 88 656 80 Z" fill="none" stroke="#8C7A64" stroke-width="1.2"/>
+    <circle cx="672" cy="80" r="2.2" fill="#8C7A64"/>
+    <line x1="698" y1="80" x2="1064" y2="80" stroke="#B7A892" stroke-width="1.2"/>
+
+    <!-- Top leader labels mapped to shifted artwork (y_img - 120) -->
+    <!-- Tent x=142 -->
+    <text x="142" y="120" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2D241C">1. Tente / Tipi</text>
+    <text x="142" y="139" text-anchor="middle" class="sans" font-size="13" fill="#8C3B2B">R ≈ 0,1 m²·K/W</text>
+    <line x1="142" y1="146" x2="142" y2="188" stroke="#5A4B3C" stroke-width="1.3"/>
+    <circle cx="142" cy="188" r="3" fill="#5A4B3C"/>
+
+    <!-- Van x=362 -->
+    <text x="362" y="120" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2D241C">2. Van aménagé</text>
+    <text x="362" y="139" text-anchor="middle" class="sans" font-size="13" fill="#7A4F10">R ≈ 1,0–1,8 · VASP</text>
+    <line x1="362" y1="146" x2="362" y2="210" stroke="#5A4B3C" stroke-width="1.3"/>
+    <circle cx="362" cy="210" r="3" fill="#5A4B3C"/>
+
+    <!-- Roulotte x=575 -->
+    <text x="575" y="120" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2D241C">3. Roulotte bois</text>
+    <text x="575" y="139" text-anchor="middle" class="sans" font-size="13" fill="#7A4F10">R ≈ 2,0–3,5</text>
+    <line x1="575" y1="146" x2="575" y2="196" stroke="#5A4B3C" stroke-width="1.3"/>
+    <circle cx="575" cy="196" r="3" fill="#5A4B3C"/>
+
+    <!-- Tiny house x=768 -->
+    <text x="768" y="120" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2D241C">4. Tiny house</text>
+    <text x="768" y="139" text-anchor="middle" class="sans" font-size="13" fill="#3D6B44">R ≈ 3,0–4,5 · ≤ 3,5 t</text>
+    <line x1="768" y1="146" x2="768" y2="188" stroke="#5A4B3C" stroke-width="1.3"/>
+    <circle cx="768" cy="188" r="3" fill="#5A4B3C"/>
+
+    <!-- Cabane bois x=965 -->
+    <text x="965" y="120" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2D241C">5. Cabane / Chalet</text>
+    <text x="965" y="139" text-anchor="middle" class="sans" font-size="13" fill="#3D6B44">R ≈ 2,5–5,0 (isolée)</text>
+    <line x1="965" y1="146" x2="965" y2="195" stroke="#5A4B3C" stroke-width="1.3"/>
+    <circle cx="965" cy="195" r="3" fill="#5A4B3C"/>
+
+    <!-- Maison bioclimatique x=1185 -->
+    <text x="1185" y="120" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2F5938">6. Maison passive</text>
+    <text x="1185" y="139" text-anchor="middle" class="sans" font-size="13" fill="#2F5938">R ≥ 5–8 · forte inertie</text>
+    <line x1="1185" y1="146" x2="1185" y2="181" stroke="#2F5938" stroke-width="1.3"/>
+    <circle cx="1185" cy="181" r="3" fill="#2F5938"/>
+
+    <!-- Gradient axes at bottom -->
+    <g transform="translate(80, 480)">
+      <rect x="0" y="9" width="1184" height="6" rx="3" fill="url(#mobGrad)"/>
+      <polygon points="0,12 14,4 14,20" fill="#3D6B44"/>
+      <polygon points="1184,12 1170,4 1170,20" fill="#A63F2B"/>
+      <text x="0" y="38" class="sans" font-size="13.5" font-weight="700" fill="#2F5938">Haute mobilité &amp; réversibilité maximale (règle des 3 mois)</text>
+      <text x="1184" y="38" text-anchor="end" class="sans" font-size="13.5" font-weight="700" fill="#8C3B2B">Ancrage fixe, permis de construire &amp; longévité &gt; 50 ans</text>
+    </g>
+
+    <g transform="translate(80, 540)">
+      <rect x="0" y="9" width="1184" height="6" rx="3" fill="url(#isoGrad)"/>
+      <polygon points="0,12 14,4 14,20" fill="#B67A22"/>
+      <polygon points="1184,12 1170,4 1170,20" fill="#2F5938"/>
+      <text x="0" y="38" class="sans" font-size="13.5" font-weight="700" fill="#7A4F10">Faible inertie thermique · budget initial 500 € – 45 k€</text>
+      <text x="1184" y="38" text-anchor="end" class="sans" font-size="13.5" font-weight="700" fill="#2F5938">Confort 4 saisons &amp; autonomie · budget 80 – 250+ k€</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

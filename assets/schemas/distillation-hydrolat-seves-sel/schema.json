@@ -1,0 +1,66 @@
+{
+  "schema_id": "distillation-hydrolat-seves-sel",
+  "base_image": "base.webp",
+  "plate_html": "plate.html",
+  "width": 1160,
+  "height": 600,
+  "labels": [
+    {
+      "text": "⚠ Déclaration Douanes (DGDDI)",
+      "sub": "0 alcool clandestin · 0 pression",
+      "tone": "alert",
+      "box": [14, 18, 236, 46],
+      "target": [215, 145]
+    },
+    {
+      "text": "Vapeur ~100 °C",
+      "sub": "Grille plantes · inox/cuivre",
+      "tone": "neutral",
+      "box": [14, 250, 164, 44],
+      "target": [212, 305]
+    },
+    {
+      "text": "Serpentin contre-courant",
+      "sub": "Eau froide bas → tiède haut",
+      "tone": "water",
+      "box": [330, 36, 218, 44],
+      "target": [395, 232]
+    },
+    {
+      "text": "Hydrolat 1:1 ✓ (vase florentin)",
+      "sub": "1 kg plantes → 1 L · 4–6 °C (6–12 mois)",
+      "tone": "good",
+      "box": [336, 494, 234, 58],
+      "target": [482, 418]
+    },
+    {
+      "text": "Bouleau adulte Ø > 25 cm ✓",
+      "sub": "1 trou 6–8 mm · prof. 3–4 cm · cheville bois",
+      "tone": "good",
+      "box": [606, 22, 224, 56],
+      "target": [838, 165]
+    },
+    {
+      "text": "Sève érable : 40–80 L → 1 L",
+      "sub": "Très gourmand en bois sec !",
+      "tone": "ochre",
+      "box": [942, 138, 202, 44],
+      "target": [904, 215]
+    },
+    {
+      "text": "Sucrants sobres : miel & fruits",
+      "sub": "Miel = 0 bois · Jus pommes 7 L → 1 L",
+      "tone": "ochre",
+      "box": [606, 498, 232, 56],
+      "target": [735, 412]
+    },
+    {
+      "text": "Sel marin pur (NaCl) · Stock infini ✓",
+      "sub": "2–3 kg/pers./an · non iodé · ✗ cendre K₂CO₃",
+      "tone": "ink",
+      "box": [862, 498, 282, 56],
+      "target": [972, 418]
+    }
+  ],
+  "arrows": []
+}

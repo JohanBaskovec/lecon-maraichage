@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 620px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 620px;
+  background: radial-gradient(ellipse at 50% 48%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.42) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 100px; top: 32px;
+  width: 960px; height: 548px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 620px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="620">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 620" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3D6B44"/>
+      </marker>
+    </defs>
+
+    <!-- Perches / cycle de coupe -->
+    <g>
+      <rect x="14" y="34" width="186" height="44" rx="6" fill="rgba(250,247,240,0.94)" stroke="#3D6B44" stroke-width="1.2"/>
+      <text x="107" y="53" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">Perches (5–9 ans)</text>
+      <text x="107" y="70" text-anchor="middle" class="sans" font-size="13" fill="#3B593F">Bois feu · fourrage d'été</text>
+      <line x1="200" y1="60" x2="278" y2="115" stroke="#3D6B44" stroke-width="1.6"/>
+      <circle cx="278" cy="115" r="3.8" fill="#3D6B44"/>
+    </g>
+
+    <!-- Tête de trogne -->
+    <g>
+      <rect x="14" y="294" width="174" height="44" rx="6" fill="rgba(250,247,240,0.94)" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="101" y="313" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">Tête de trogne</text>
+      <text x="101" y="330" text-anchor="middle" class="sans" font-size="13" fill="#5C4422">Recépage hors sève</text>
+      <line x1="188" y1="316" x2="294" y2="324" stroke="#B67A22" stroke-width="1.6"/>
+      <circle cx="294" cy="324" r="3.8" fill="#B67A22"/>
+    </g>
+
+    <!-- Ruler H = 1,8-2,2 m -->
+    <g>
+      <line x1="214" y1="340" x2="214" y2="516" stroke="#3D6B44" stroke-width="1.8" marker-start="url(#arr-g)" marker-end="url(#arr-g)"/>
+      <rect x="14" y="400" width="186" height="44" rx="6" fill="rgba(238,244,236,0.95)" stroke="#3D6B44" stroke-width="1.2"/>
+      <text x="107" y="419" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">H = 1,8 – 2,2 m ✓</text>
+      <text x="107" y="436" text-anchor="middle" class="sans" font-size="13" fill="#3B593F">Hors dent du bétail</text>
+      <line x1="200" y1="422" x2="214" y2="422" stroke="#3D6B44" stroke-width="1.4"/>
+    </g>
+
+    <!-- Cavité biodiversité -->
+    <g>
+      <rect x="14" y="534" width="196" height="44" rx="6" fill="rgba(250,247,240,0.94)" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="112" y="553" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2D241C">Tronc creux vivant ✓</text>
+      <text x="112" y="570" text-anchor="middle" class="sans" font-size="13" fill="#5A4B3C">Refuge chouettes &amp; insectes</text>
+      <polyline points="210,552 342,552 366,412" fill="none" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="366" cy="412" r="3.8" fill="#5A4B3C"/>
+    </g>
+
+    <!-- Rameaux BRF -->
+    <g>
+      <rect x="598" y="14" width="212" height="44" rx="6" fill="rgba(238,244,236,0.95)" stroke="#3D6B44" stroke-width="1.2"/>
+      <text x="704" y="33" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#284A2E">Rameaux &lt; 7 cm (BRF)</text>
+      <text x="704" y="50" text-anchor="middle" class="sans" font-size="13" fill="#3B593F">Broyat riche en champignons</text>
+      <line x1="704" y1="58" x2="725" y2="115" stroke="#3D6B44" stroke-width="1.6"/>
+      <circle cx="725" cy="115" r="3.8" fill="#3D6B44"/>
+    </g>
+
+    <!-- Piquets classe 4 -->
+    <g>
+      <rect x="932" y="100" width="214" height="44" rx="6" fill="rgba(251,243,226,0.95)" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="1039" y="119" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">Piquets classe 4</text>
+      <text x="1039" y="136" text-anchor="middle" class="sans" font-size="13" fill="#5C4422">Robinier · Châtaignier (15–40 ans)</text>
+      <line x1="990" y1="144" x2="942" y2="215" stroke="#B67A22" stroke-width="1.6"/>
+      <circle cx="942" cy="215" r="3.8" fill="#B67A22"/>
+    </g>
+
+    <!-- 1 m stack -->
+    <g>
+      <rect x="576" y="544" width="218" height="46" rx="6" fill="rgba(250,247,240,0.95)" stroke="#8C7A64" stroke-width="1.2"/>
+      <text x="685" y="564" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Bûches 1 m · 1,00 m³</text>
+      <text x="685" y="581" text-anchor="middle" class="sans" font-size="13" fill="#5A4B3C">Référence légale = 1 stère</text>
+      <line x1="685" y1="544" x2="695" y2="466" stroke="#5A4B3C" stroke-width="1.5"/>
+      <circle cx="695" cy="466" r="3.8" fill="#5A4B3C"/>
+    </g>
+
+    <!-- 33 cm stack -->
+    <g>
+      <rect x="854" y="556" width="256" height="46" rx="6" fill="rgba(253,241,237,0.95)" stroke="#A63F2B" stroke-width="1.2"/>
+      <text x="982" y="576" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#8C3B2B">Bûches 33 cm · 0,70 m³</text>
+      <text x="982" y="593" text-anchor="middle" class="sans" font-size="13" fill="#7F2A1B">= 1 stère (moins de vides !)</text>
+      <line x1="942" y1="556" x2="915" y2="520" stroke="#A63F2B" stroke-width="1.5"/>
+      <circle cx="915" cy="520" r="3.8" fill="#A63F2B"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

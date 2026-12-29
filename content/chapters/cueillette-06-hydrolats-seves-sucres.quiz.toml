@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 27.6 — Hydrolats (cadre Douanes), sèves d'arbres, sucres locaux & sel"
+intro = "Cinq questions sur la physique de l'entraînement à la vapeur, le droit français des alambics (DGDDI), la récolte respectueuse du bouleau, l'énergie des sirops et la gestion stratégique du sel."
+
+[[questions]]
+id = "hydro-q1"
+kind = "choice"
+image = "alambic-hydrolat-seve-bouleau.webp"
+prompt = "En France, quelle règle légale s'applique à la détention d'un alambic et à la distillation à domicile ?"
+options = [
+  "Tout petit alambic de moins de 10 litres est totalement libre sans aucune formalité pour distiller eau-de-vie ou plantes",
+  "L'acquisition/détention d'un alambic relève d'une déclaration/autorisation préalable aux Douanes (DGDDI) et distiller de l'alcool à domicile hors cadre légal agréé (atelier public / bouilleur de cru) est strictement interdit",
+  "Seule la vente d'alcool est interdite : distiller ses prunes pour soi à la maison est libre partout",
+  "Aucune déclaration aux Douanes n'existe depuis 2010"
+]
+correct_index = 1
+explanation = "Le Code général des impôts encadre strictement la détention d'alambics (déclaration/autorisation préalable auprès de la DGDDI) et interdit la distillation clandestine d'alcool à domicile (risques légaux, d'explosion et de toxicité). Par ailleurs, une distillation d'hydrolat fonctionne toujours à pression atmosphérique, sans vert-de-gris."
+
+[[questions]]
+id = "hydro-q2"
+kind = "choice"
+image = "alambic-hydrolat-seve-bouleau.webp"
+prompt = "Pour obtenir un hydrolat artisanal de qualité par entraînement à la vapeur, quel est le repère de rendement et pourquoi privilégie-t-on l'hydrolat à l'huile essentielle chez soi ?"
+options = [
+  "1 kg de plantes fraîches donne ~1 L d'huile essentielle pure et ~10 L d'hydrolat",
+  "1 kg de plantes fraîches donne ~1 L d'hydrolat concentré (ratio 1:1), alors qu'il faut 50 à 300+ kg de plantes pour 1 L d'huile essentielle — l'hydrolat est donc réaliste, doux et beaucoup plus sûr",
+  "L'hydrolat se conserve 10 ans à température ambiante en plein soleil grâce à sa teneur en eau",
+  "Il faut impérativement fermer hermétiquement sous pression l'alambic pour dépasser 130 °C"
+]
+correct_index = 1
+explanation = "Un hydrolat artisanal de qualité se soutire au ratio 1:1 (1 kg de plante fraîche → ~1 L d'hydrolat) à pression atmosphérique, puis se conserve au réfrigérateur (4–6 °C, 6–12 mois) dans un flacon verre teinté stérile rempli à ras bord (à jeter dès l'apparition de filaments)."
+
+[[questions]]
+id = "hydro-q3"
+kind = "choice"
+prompt = "Comment récolter la sève de bouleau en fin d'hiver (février–mars) sans affaiblir l'arbre ?"
+options = [
+  "Percer 4 gros trous de 20 mm sur un jeune bouleau de 12 cm de diamètre pour maximiser le débit",
+  "Choisir un arbre adulte vigoureux (Ø > 25 cm), percer un seul trou propre de 6–8 mm sur 3–4 cm de profondeur, limiter à 1–2 L/j pendant 2–3 semaines avant les feuilles, puis reboucher proprement avec une cheville de bois sec",
+  "Continuer la récolte jusqu'en juin même après l'ouverture complète des feuilles",
+  "Entailler profondément l'écorce à la hachette puis enduire la plaie de goudron bitumineux"
+]
+correct_index = 1
+explanation = "Un seul petit trou propre (6–8 mm, 3–4 cm) sur un bouleau adulte (Ø > 25 cm), arrêté dès le débourrement et refermé avec une cheville de bois sec non traité, permet à l'arbre de compartimenter proprement la micro-blessure."
+
+[[questions]]
+id = "hydro-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : À l'intérieur des terres, on peut facilement remplacer le sel marin (NaCl) en lactofermentation et dans l'alimentation par de la cendre végétale tamisée (K₂CO₃)."
+answer = false
+explanation = "Faux ! Les cendres végétales apportent surtout du carbonate de potassium (K₂CO₃), très alcalin, et presque aucun sodium (NaCl) : elles ne couvrent pas le besoin physiologique en sodium et font rater les lactofermentations. Le sel marin pur non iodé sans anti-agglomérant coûte ~1 €/kg, ne périme jamais et se stocke facilement au sec (2–3 kg/personne/an)."
+
+[[questions]]
+id = "hydro-q5"
+kind = "order"
+prompt = "Classez ces 4 filières de sucrants locaux de la PLUS économe en bois/énergie de transformation (n° 1) à la PLUS gourmande en évaporation (n° 4) :"
+steps = [
+  "Miel local (les abeilles évaporent elles-mêmes le nectar sous 18 % d'eau : 0 bois de chauffe !)",
+  "Sirop de fruits réduits (sirop de Liège pommes/poires ou moût de raisin : ~6 à 8 L de jus → 1 L de sirop)",
+  "Sirop de betterave sucrière maison (lavage, découpe, cuisson, pressage et réduction longue : ~10 kg → 1 kg de mélasse sombre)",
+  "Sirop d'érable européen (sève à 1–2 % de sucre : 40 à 80+ L de sève à évaporer → 45 à 90 kg de bois sec pour 1 L !)"
+]
+explanation = "Le miel local demande zéro bois d'évaporation et les réductions de jus de fruits (12–20 % de sucre) demandent 6× moins d'énergie que les sèves d'érable très diluées (1–2 %)."

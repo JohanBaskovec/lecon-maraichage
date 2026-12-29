@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-greffage",
   exerciseId: "atelier-greffage",
-  kicker: "Atelier greffage • Chapitre 18.2",
+  kicker: "Atelier greffage • Chapitre 19.2",
   heading: "Maîtriser le greffage potager et l'enceinte de cicatrisation",
   tablistLabel: "Choisir une étape de greffage",
   tabPrefix: "Cas",

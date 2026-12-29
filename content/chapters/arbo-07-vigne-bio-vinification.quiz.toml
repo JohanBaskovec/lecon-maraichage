@@ -1,0 +1,61 @@
+title = "Contrôle du chapitre 16.7 — Viticulture bio PIWI, tailles Guyot/Royat & vinification paysanne"
+intro = "Cinq questions pratiques sur les cépages résistants PIWI, les porte-greffes anti-phylloxéra, la biologie de la taille d'hiver et la prévention de la piqûre acétique."
+
+[[questions]]
+id = "vigne-q1"
+kind = "choice"
+image = "vigne-bio-taille-vendange.webp"
+prompt = "Quel est l'avantage agronomique majeur des cépages modernes PIWI / ResDur (Muscat Bleu, Solaris, Johanniter, Regent, Souvignier Gris, Floréal, Artaban) au jardin biologique ?"
+options = [
+  "Ils n'ont jamais besoin de soleil ni de taille hivernale",
+  "Ils cumulent plusieurs gènes de résistance naturelle contre mildiou et oïdium, permettant une culture avec zéro (ou 1–2 max) traitement sans accumuler de cuivre dans le sol",
+  "Ce sont des plantes transgéniques (OGM) résistantes aux herbicides",
+  "Ils peuvent être plantés francs de pied dans n'importe quel sol argileux sans porte-greffe contre le phylloxéra"
+]
+correct_index = 1
+explanation = "Obtenus par croisements sexués classiques puis rétrocroisements, les cépages PIWI et INRAE ResDur réduisent de 80 à 100 % les pulvérisations de cuivre et de soufre, tout en restant généralement greffés (SO4, 3309C, Fercal) contre le phylloxéra."
+
+[[questions]]
+id = "vigne-q2"
+kind = "choice"
+prompt = "Sur quel type de bois apparaissent les grappes de raisin de l'année, et comment organise-t-on une taille Guyot simple en hiver ?"
+options = [
+  "Sur les jeunes gourmands qui percent directement sur le vieux tronc nu",
+  "Uniquement sur les rameaux verts de l'année issus de bourgeons portés par du bois d'1 an : en Guyot simple, on garde 1 baguette horizontale de 6–8 yeux + 1 courson de remplacement à 2 yeux",
+  "Uniquement sur le bois de 4 ans taillé à 1 mètre de haut",
+  "En coupant toute la vigne à ras du sol chaque hiver comme un framboisier non remontant"
+]
+correct_index = 1
+explanation = "La vigne ne fructifie que sur les pousses de l'année issues du bois de l'année précédente (bois d'1 an sur bois de 2 ans). La taille Guyot simple associe une baguette pliée à l'horizontale (6–8 yeux) pour la récolte et un courson bas à 2 yeux pour préparer le bois de l'an prochain."
+
+[[questions]]
+id = "vigne-q3"
+kind = "choice"
+prompt = "En vinification maison, une fois la fermentation alcoolique achevée (densité stable < 1000) et le vin soutiré hors des lies grossières, quel geste est ABSOLUMENT vital pour empêcher le vin de tourner au vinaigre (piqûre acétique) ?"
+options = [
+  "Laisser la dame-jeanne à moitié vide pour que le vin respire bien",
+  "Pratiquer l'ouillage : remplir la dame-jeanne à ras bord jusqu'au goulot (1–2 cm sous le bouchon) et stocker au frais (10–14 °C) pour couper l'oxygène aux bactéries Acetobacter",
+  "Chauffer le vin à 35 °C pendant une semaine après fermentation",
+  "Ajouter de l'eau sucrée tous les mois"
+]
+correct_index = 1
+explanation = "Sans coussin de CO₂ de fermentation, la moindre poche d'air réveille les bactéries aérobies Acetobacter qui oxydent l'éthanol en acide acétique (vinaigre). L'ouillage à ras bord et la fraîcheur (10–14 °C) protègent le vin."
+
+[[questions]]
+id = "vigne-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : En France, il est légal de vendre librement au marché ou à ses voisins quelques dizaines de bouteilles de son vin maison tant qu'on reste sous 100 litres par an."
+answer = false
+explanation = "Faux ! La vinification domestique est strictement réservée à la consommation familiale privée du foyer. Toute vente de vin exige des autorisations de plantation viticole (FranceAgriMer), une déclaration de récolte et le respect du régime fiscal des Douanes."
+
+[[questions]]
+id = "vigne-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés d'une vinification en ROUGE propre à la maison :"
+steps = [
+  "Contrôler la maturité (19,5–23 °Brix / densité 1080–1095 + pépins bruns croquants) et trier impitoyablement les raisins sains le matin au frais",
+  "Égrapper, fouler et faire macérer jus + peaux 5 à 10 jours avec pigeage quotidien du chapeau de marc (22–26 °C max)",
+  "Presser le marc puis terminer la fermentation alcoolique en dame-jeanne fermée par un barboteur hydraulique jusqu'à densité stable (< 1000)",
+  "Soutirer le vin clair hors des lies grossières et pratiquer un ouillage strict à ras bord en cave fraîche (10–14 °C)"
+]
+explanation = "Maturité mesurée et tri strict → cuvaison rouge avec pigeage pour couleur/tanins sans vinaigre → fin de fermentation sous barboteur → soutirage + ouillage à ras bord au frais !"

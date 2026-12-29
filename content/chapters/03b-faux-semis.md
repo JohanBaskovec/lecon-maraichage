@@ -16,15 +16,52 @@ Vous comprenez maintenant le piège mortel du bêchage et du motoculteur : **cha
 
 Le principe est d'une malice géniale : **vous faites croire aux herbes sauvages que le printemps est arrivé, vous les laissez germer toutes ensemble, puis vous les fauchez en 2 minutes avant de semer votre vrai légume !**
 
-1. **Préparer et arroser… sans rien semer (J0)** : affinez votre planche au râteau exactement comme si vous alliez semer vos carottes, puis arrosez copieusement (s'il ne pleut pas).
-2. **Laisser lever la première vague (J8 à J14 en belle saison, jusqu'à 21 jours en début de printemps frais)** : sous l'effet de l'eau, de l'oxygène et de la chaleur, une grande vague de graines non dormantes des 2 premiers centimètres (adaptées à la température de la saison) germent d'abord au **stade « fil blanc »** (un minuscule germe blanc filiforme juste sous ou au ras de la croûte, avant même l'ouverture des feuilles), puis dès la **levée** (**stade cotylédons** — deux minuscules premières feuilles vertes chez la plupart des dicotylédones — ou **stade 1ʳᵉ feuille fine** perçant sa gaine chez les graminées, dont l'unique cotylédon reste caché dans la graine).
-3. **Scalper à 2 cm au sarcloir oscillant (J14)** : choisissez un **après-midi sec et ensoleillé** et passez le sarcloir (ou le râteau) sur **1 à 2 cm de profondeur maximum**. Les jeunes pousses au stade « fil blanc » ou cotylédons sèchent et meurent en 2 heures au soleil — et comme vous n'avez pas creusé profond, **aucune nouvelle graine n'est remontée** !
+:::cartes id=calendrier-faux-semis cols=2
+@titre La technique du faux-semis en 15 jours (diviser le désherbage par 5)
+@soustitre Indispensable avant les semis lents comme la carotte ou le panais : les adventices lèvent avant le légume, puis disparaissent en 2 minutes au sarcloir.
 
-**Le lendemain (J15), place au vrai semis** : vous semez enfin vos carottes, radis ou oignons dans cette fine couche superficielle vidée de ses concurrentes, qui lèveront tranquillement avec jusqu'à cinq fois moins de désherbage !
+---
+image: carte-faux-semis-j0.webp
+alt: Coupe de sol aquarelle d'un lit de semence affiné au râteau et arrosé généreusement à l'arrosoir au jour 0
+badge: Jour 0
+ton: slate
+titre: 1. Lit fin & arrosage à vide
+meta: Sol affiné & humidifié · sans rien semer
+
+Affinez votre planche au râteau exactement comme pour semer vos carottes, puis **arrosez copieusement** (s'il ne pleut pas) pour réveiller les graines de surface.
+
+---
+image: carte-faux-semis-j8.webp
+alt: Coupe de sol aquarelle montrant les adventices germant uniquement dans la couche de surface de 0 à 2 cm tandis que les graines profondes restent dormantes
+badge: Jours 8 à 12
+ton: ochre
+titre: 2. Levée des adventices (0–2 cm)
+meta: 8–14 j en belle saison · jusqu'à 21 j au printemps frais
+
+Sous l'effet de l'eau, de l'oxygène et de la chaleur, la première vague de graines non dormantes des **2 premiers centimètres** germe au **stade « fil blanc »** puis au **stade cotylédons** *(ou 1ʳᵉ feuille fine chez les graminées)*.
+
+---
+image: carte-faux-semis-j14.webp
+alt: Coupe de sol aquarelle montrant le sarcloir oscillant tranchant les pousses au stade fil blanc et cotylédons à 2 cm max sans remonter les graines profondes
+badge: Jour 14
+ton: forest
+titre: 3. Scalpage ultra-superficiel à 2 cm
+meta: Graines profondes laissées endormies
+
+Par **après-midi sec et ensoleillé**, passez le sarcloir oscillant sur **1 à 2 cm max**. Les jeunes pousses sèchent et meurent en 2 heures au soleil sans remonter aucune graine enfouie !
+
+---
+image: carte-faux-semis-j15.webp
+alt: Coupe de sol aquarelle d'une planche propre avec un sillon fin prêt à recevoir un sachet de graines de carotte
+badge: Jour 15
+ton: forest
+titre: 4. Vrai semis du légume
+meta: −80 % d'adventices · jusqu'à 5× moins de désherbage
+
+Semez enfin vos carottes, radis ou oignons dans cette fine couche superficielle vidée de ses concurrentes !
+:::
 
 {{figure:faux-semis-trois-etapes.webp|Planche 2 — Le faux-semis en 3 temps sur la même planche : lit de semence fin arrosé à vide (J0), levée dense des adventices de surface (J10–14), puis passage ultra-superficiel du sarcloir à 2 cm par temps sec qui laisse une terre propre prête pour le vrai semis.|Illustration aquarelle en trois étapes du faux-semis : arrosage à vide, levée des adventices, puis sarclage superficiel}}
-
-{{svg:calendrier-faux-semis}}
 
 :::terrain Faux-semis express sous bâche noire (l'occultation chaude)
 Vous pouvez aussi réaliser un faux-semis sans sarcler : après avoir ratissé et arrosé votre planche nue, posez une **bâche opaque sombre** pendant **14 à 21 jours au début du printemps frais** (ou **10 jours en été chaud**). Comment les herbes germent-elles sous une bâche noire si elles ont besoin de lumière ? D'abord, le passage du râteau en plein jour a déjà donné le bref flash lumineux déclencheur aux graines de surface ; ensuite, de nombreuses adventices germent à la seule faveur de la chaleur et de l'humidité sous la bâche, puis s'étiolent et meurent faute de lumière avant de pouvoir verdir !
@@ -41,7 +78,43 @@ Le faux-semis est un outil formidable, mais il n'est pas nécessaire partout :
 Il arrive que 4 ou 5 jours de pluie bloquent le sarclage au moment clé et que les adventices atteignent déjà 5 à 8 cm. À ce stade, un simple passage de sarcloir oscillant ne suffit plus à les tuer : leurs petites mottes racinaires se repiquent facilement en terre humide. Dès que le sol ressuie, tranchez-les superficiellement puis **ramassez-les au râteau ou arrachez-les à la main** avant de semer. Et surtout, gardez toujours en tête la règle d'or anti-banque de graines : **ne laissez jamais une adventice annuelle monter en graines sur ou autour de vos planches** — un seul pied oublié de chénopode blanc ou d'amarante peut libérer **de 10 000 à plus de 100 000 graines** qui rechargeront la terre pour des années !
 :::
 
-{{schema:stade-fil-blanc-sarclage}}
+:::cartes id=stade-fil-blanc-sarclage cols=3
+@titre Le timing du sarclage : stade « fil blanc » vs trop tard
+@soustitre Pourquoi passer 5 minutes au sarcloir oscillant au bon stade remplace 2 heures de désherbage à genoux.
+
+---
+image: carte-sarclage-fil-blanc.webp
+alt: Coupe de sol aquarelle montrant de minuscules germes blancs filiformes juste sous la surface tranchés à 1–2 cm par la lame horizontale du sarcloir oscillant
+badge: Fenêtre idéale
+ton: forest
+titre: 1. Stade « fil blanc » (J8–J12)
+meta: Lame à 1–2 cm max · efficacité proche de 100 %
+
+- Minuscules germes blancs filiformes juste sous ou au ras de la croûte (avant l'ouverture des feuilles).
+- La lame du sarcloir glisse à **1–2 cm** en reculant : aucune graine profonde n'est remontée. *Astuce : grattez 1 cm au doigt à J10 pour vérifier !*
+
+---
+image: carte-sarclage-cotyledons.webp
+alt: Coupe de sol aquarelle montrant de jeunes plantules au stade deux petites feuilles rondes (cotylédons) avec racines fines superficielles
+badge: Encore parfait
+ton: ochre
+titre: 2. Stade cotylédons (J12–J15)
+meta: Par après-midi sec et ensoleillé
+
+- Deux petites feuilles rondes (dicotylédones) ou 1ʳᵉ pointe verte fine (graminées).
+- Tranchées par **temps sec et soleil**, elles sèchent et meurent en 2 heures sur place avant le semis à J15.
+
+---
+image: carte-sarclage-trop-tard.webp
+alt: Coupe de sol aquarelle montrant une adventice développée de 5 à 8 cm aux racines profondes et ramifiées retenant une motte de terre
+badge: Trop tard !
+ton: terracotta
+titre: 3. Plantule 5–8 cm (après pluie)
+meta: Risque de repiquage au simple sarclage
+
+- Racines déjà ramifiées retenant une motte humide : un simple passage de sarcloir les repique !
+- **Action** : dès que le sol ressuie, tranchez superficiellement puis **ramassez au râteau** — ne laissez jamais monter en graines (10 000+ graines/pied).
+:::
 
 ## Lire son sol grâce aux adventices : 4 plantes « bio-indicatrices »
 

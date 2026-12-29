@@ -32,12 +32,59 @@ Arracher l'herbe à la pioche est épuisant, et passer le motoculteur hache les 
 
 Le principe scientifique est imparable : **privée de lumière, la pelouse ne peut plus faire de photosynthèse**. Elle épuise ses réserves racinaires puis se décompose sur place, nourrissant directement les vers de terre et les bactéries sous la couverture !
 
-{{svg:occultation-chronologie}}
+:::cartes id=occultation-chronologie cols=2
+@titre Passer d'une pelouse à une planche permanente (4 étapes sans moteur)
+@soustitre L'occultation supprime l'herbe par privation de lumière tout en conservant la chaleur, l'humidité et les vers de terre actifs sous la couverture.
+
+---
+image: carte-occultation-tonte.webp
+alt: Carré de pelouse tondu très ras et arrosé généreusement à l'arrosoir avant occultation
+badge: Étape 1
+ton: slate
+titre: 1. Tonte rase & arrosage
+meta: Mettre l'herbe à ras et humidifier le sol en profondeur
+
+- Tondez la pelouse **au plus ras** (ou fauchez) pour plaquer la couverture au sol sans poche d'air.
+- **Arrosez abondamment** : l'humidité lance l'activité des vers de terre et des bactéries sous le futur paillis.
+
+---
+image: carte-occultation-couverture.webp
+alt: Pelouse recouverte de cartons bruns chevauchés, de paille dorée et de pierres avec vers de terre actifs en dessous
+badge: Étape 2
+ton: ochre
+titre: 2. Occultation opaque
+meta: 6–12 semaines au chaud · 4–5 mois l'hiver
+
+- Posez des **cartons bruns mouillés** (chevauchés sur 15 cm) recouverts de paille ou de compost — ou une bâche opaque lestée face aux vivaces coriaces.
+- Privée de lumière, l'herbe se décompose sur place et nourrit les **vers de terre**.
+
+---
+image: carte-occultation-compost.webp
+alt: Sac et panier de compost mûr sombre épandus sur la terre aérée à la grelinette
+badge: Étape 3
+ton: terracotta
+titre: 3. Compost mûr & grelinette
+meta: Décompacter sans retourner, nourrir par-dessus
+
+- Une fois l'herbe disparue, passez la **grelinette** sur sol ressuyé pour aérer sans bouleverser les horizons.
+- Étalez une couche de **compost mûr** en surface (3 cm lors de la création initiale de la planche).
+
+---
+image: carte-occultation-planche.webp
+alt: Planche permanente de 80 cm plantée de laitues et radis bordée d'un passe-pieds paillé de 30 cm
+badge: Étape 4
+ton: forest
+titre: 4. Planche permanente (80 cm)
+meta: 80 cm cultivés jamais piétinés · allée paillée 30–40 cm
+
+- Tracez vos **planches de 75–80 cm** encadrées de **passe-pieds paillés de 30–40 cm** (50–60 cm pour l'allée brouette).
+- Votre terre est prête pour vos premiers semis et repiquages — sans jamais la piétiner !
+:::
 
 ### Deux façons simples d'occulter chez soi (et les vrais délais)
 
 - **La méthode carton + paillage (100 % biodégradable)** : après avoir tondu très ras et bien arrosé la pelouse, posez des **cartons bruns non imprimés** (sans scotch ni agrafes, en les faisant se chevaucher de 15 cm), mouillez-les abondamment puis recouvrez-les de **5 cm de compost mûr ou de 15 cm de paille/foin**. Sur une **pelouse classique ou des annuelles** (plantes qui accomplissent tout leur cycle de la graine à la graine en une seule saison), comptez **6 à 8 semaines en belle saison chaude** (ou **4 à 5 mois de l'automne au printemps**) pour que les vers digèrent le carton et l'herbe en dessous. *Point de vigilance* : l'humidité sous carton et paille offre un abri rêvé aux **limaces** — découvrez ou surveillez bien la planche avant vos premiers semis fragiles de printemps !
-- **La méthode bâche opaque réutilisable** (type bâche d'ensilage noire/blanche lestée de sacs de terre) : indispensable face aux **vivaces traçantes coriaces** (des plantes qui reviennent plusieurs années de suite grâce à leurs organes de réserve, comme le chiendent, le liseron des champs ou la renoncule rampante à stolons — voir le guide complet au [chapitre 19.3](/cours/vaincre-adventices-vivaces)). Attention au calendrier biologique : **3 mois d'hiver ne suffisent jamais à épuiser une vivace !** En hiver, ces organes souterrains — **rhizomes** (tiges souterraines horizontales du chiendent) et **racines traçantes** profondes (du liseron des champs) — sont naturellement au repos (dormance) et ne consomment presque rien ; c'est uniquement **en période de croissance active (printemps-été)** que la plante tente de repousser dans le noir et finit par s'épuiser. Comptez **6 à 8 semaines** au chaud pour une pelouse, **3 à 6 mois (ou plus) en saison active** pour du chiendent, et combinez l'occultation longue avec des arrachages répétés pour venir à bout du liseron ([chapitre 3.3](/cours/faux-semis)).
+- **La méthode bâche opaque réutilisable** (type bâche d'ensilage noire/blanche lestée de sacs de terre) : indispensable face aux **vivaces traçantes coriaces** (des plantes qui reviennent plusieurs années de suite grâce à leurs organes de réserve, comme le chiendent, le liseron des champs ou la renoncule rampante à stolons — voir le guide complet au [chapitre 20.3](/cours/vaincre-adventices-vivaces)). Attention au calendrier biologique : **3 mois d'hiver ne suffisent jamais à épuiser une vivace !** En hiver, ces organes souterrains — **rhizomes** (tiges souterraines horizontales du chiendent) et **racines traçantes** profondes (du liseron des champs) — sont naturellement au repos (dormance) et ne consomment presque rien ; c'est uniquement **en période de croissance active (printemps-été)** que la plante tente de repousser dans le noir et finit par s'épuiser. Comptez **6 à 8 semaines** au chaud pour une pelouse, **3 à 6 mois (ou plus) en saison active** pour du chiendent, et combinez l'occultation longue avec des arrachages répétés pour venir à bout du liseron ([chapitre 3.3](/cours/faux-semis)).
 
 {{figure:occultation-carton-paille.webp|Planche 3 — Vue en couches de l'occultation biodégradable (de droite à gauche) : herbe tondue ras, cartons bruns bien mouillés qui se chevauchent sans jour, couche sombre de compost mûr puis épaisse couverture de paille dorée.|Illustration aquarelle en couches étagées d'une occultation sur pelouse avec carton brun, compost et paille}}
 

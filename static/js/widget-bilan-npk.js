@@ -130,7 +130,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calculateur de bilan N · P · K • Chapitre 16.4</p>
+          <p class="lab-kicker">Calculateur de bilan N · P · K • Chapitre 21.4</p>
           <h3>Équilibrez vos apports organiques sans surcharger en phosphore</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

@@ -2,7 +2,60 @@ Dans les manuels idéaux, le potager s'installe toujours dans une « terre franc
 
 Faut-il renoncer ou faire livrer 20 tonnes de terre végétale (souvent pillée ailleurs et bourrée de graines de vivaces) ? **Presque jamais !** Ce chapitre vous donne des protocoles agronomiques réalistes sur 24 mois pour transformer un terrain ingrat en potager productif.
 
-{{schema:sols-difficiles}}
+:::cartes id=sols-difficiles cols=2
+@titre Stratégies de réhabilitation de 4 terrains difficiles sans excavatrice
+@soustitre Terre de remblai compactée, argile hydromorphe, sable filtrant ou pH extrême : chaque contrainte a son protocole vivant sur 2 à 3 saisons.
+
+---
+image: carte-sol-remblai.webp
+alt: Illustration aquarelle en coupe d'une planche sur terre de remblai compactée avec carton, compost mûr et couverts pivotants de radis fourrager
+badge: Protocole 24 mois
+ton: terracotta
+titre: 1. Terre de remblai compactée
+meta: MO < 1 % · grelinette douce · pionnières An 1
+
+- **Semestre 1** : retirer uniquement les gros cailloux (> 5 cm), tracer des planches permanentes (80 cm), aérer sans retourner à la **grelinette** sur sol ressuyé, puis poser carton + **4–5 cm de compost mûr** + paillis ou couvert pivotant (**radis fourrager + féverole**).
+- **An 1 → An 2** : démarrer par des pionnières (pommes de terre sous paillis, courges, haricots/fèves, tomates) puis engrais verts biomax (**seigle + vesce**) avant carottes et salades en An 2.
+- **Gravats ou doute sanitaire** : analyse labo obligatoire et planches surélevées (45–50 cm) sur coupure capillaire de gravier (8–10 cm entre géotextiles).
+
+---
+image: carte-sol-argile-hydromorphe.webp
+alt: Illustration aquarelle d'une planche bombée surélevée de 15 cm sur argile humide encadrée d'allées drainantes paillées
+badge: Drainage doux
+ton: slate
+titre: 2. Argile lourde & sol hydromorphe
+meta: Planches bombées 15–20 cm · billons d'hiver
+
+- **Modelé du terrain** : façonner des **planches légèrement bombées (15–20 cm)** — jamais de buttes pentues de 70 cm qui sèchent l'été — avec **passe-pieds creusés sur 10 cm** et paillés servant de noues de drainage doux.
+- **Exutoire vivant** : orienter l'excès d'eau vers une mare ou une haie assoiffée (saule, aulne, sureau) en point bas.
+- **Alliacées d'hiver** : planter ail, échalotes et oignons sur petits **billons de 10 cm** pour passer l'hiver au sec.
+
+---
+image: carte-sol-sable-sec.webp
+alt: Illustration aquarelle en coupe d'un sol sableux sec enrichi par apports fractionnés d'humus, paillis épais et argile
+badge: Rétention eau/CEC
+ton: ochre
+titre: 3. Sol très sableux & sec
+meta: CEC faible · apports fractionnés · paillis 8–10 cm
+
+- **Diagnostic** : sol rapide à réchauffer mais à réserve utile minuscule : eau et nitrates (`NO₃⁻`) filent en profondeur et l'humus se minéralise vite.
+- **Humification fractionnée** : préférer **2 petits apports/an** (0,5–1 cm de compost mûr printemps + automne, complété au besoin d'argile/compost vert) plutôt qu'un gros apport lessivé ; zéro engrais soluble massif.
+- **Couverture permanente** : paillis épais (**8–10 cm** de foin, paille ou BRF pré-composté) + engrais verts systématiques (seigle + vesce, phacélie).
+
+---
+image: carte-sol-calcaire-acide.webp
+alt: Illustration aquarelle comparant un sol calcaire chlorosé et un sol équilibré par humus chélatant et amendements doux
+badge: Tampon pH vivant
+ton: forest
+titre: 4. Sol très calcaire (> 7,8) ou très acide (< 5,5)
+meta: Chélates humiques vs amendement calcaire doux
+
+- **Très calcaire (`pH > 7,8`)** : risque de **chlorose ferrique** (`CaCO₃` actif bloquant le fer). Ne pas acidifier chimiquement : bâtir un **matelas d'humus** (compost de feuilles, foin) chélatant le fer + arroser à l'eau de pluie + privilégier choux, betteraves, blettes, alliacées, fèves, asperges.
+- **Très acide (`pH < 5,5`)** : risque de **hernie du chou** et vie bactérienne ralentie. Jamais de chaux vive ni de lithothamne protégé : apporter en automne **100–200 g/m²/an max** de craie broyée (`CaCO₃`) ou dolomie (`CaMg(CO₃)₂`) + compost mûr (+0,5 pH/an max ; cendre ≤ 50–80 g/m²/an). Champions : pommes de terre, fraisiers, framboisiers, myrtilles (< 5,2).
+
+===
+**Deux autres terrains courants** : en **jardin à mi-ombre (3–4 h de soleil)**, misez sur feuilles et racines (laitue, épinard, mâche, radis, persil, blettes, groseilliers) et paillis clair réfléchissant ; en **terrain caillouteux**, ne tamisez pas et choisissez des racines courtes/rondes (*Marché de Paris*, radis, navets et betteraves ronds) sous 5 cm de compost en surface.
+:::
 
 ## 1. Réhabiliter une terre de remblai compactée en 24 mois
 

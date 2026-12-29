@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 25.9 — Reproduction en élevage : couvaison, mise bas/colostrum & essaims"
+intro = "Cinq questions essentielles sur l'incubation et le mirage, la sécurité incendie en poussinière, l'urgence vitale du colostrum et la division d'une ruche."
+
+[[questions]]
+id = "repro-q1"
+kind = "choice"
+image = "reproduction-couvaison-essaim.webp"
+prompt = "Pourquoi ne doit-on JAMAIS laver à l'eau un œuf fécondé avant de le placer sous une poule ou en incubateur, ni ouvrir le couvercle de la couveuse pendant le bêchage (J18–J21) ?"
+options = [
+  "Uniquement pour ne pas refroidir les œufs de 1 °C",
+  "L'eau détruit la cuticule protectrice (aspiration de bactéries par les pores), et ouvrir pendant le bêchage fait chuter l'humidité et colle le poussin vivant dans sa membrane séchée (shrink-wrapping)",
+  "Parce que les poussins ont besoin de bactéries de surface pour briser la coquille",
+  "Parce que le retournement doit continuer jusqu'à l'heure exacte de la sortie du poussin"
+]
+correct_index = 1
+explanation = "Préserver la cuticule sèche protège l'embryon contre la pourriture, et maintenir le couvercle fermé en lockdown (J18–J21, 65–70 % HR, retournement arrêté) évite le dessèchement mortel des membranes internes."
+
+[[questions]]
+id = "repro-q2"
+kind = "choice"
+image = "reproduction-couvaison-essaim.webp"
+prompt = "Pourquoi la prise de colostrum dans les 2 à 6 premières heures est-elle une URGENCE VITALE absolue pour un agneau, un chevreau ou un veau nouveau-né ?"
+options = [
+  "Parce que le colostrum sert uniquement à réchauffer l'estomac pendant 1 heure",
+  "Parce que les ruminants naissent avec ZÉRO anticorps (IgG) dans le sang et que leur paroi intestinale se referme définitivement aux immunoglobulines en 18–24 h",
+  "Parce que la mère arrête définitivement de produire du lait après 6 heures",
+  "Uniquement si la mise bas a eu lieu en hiver sous 0 °C"
+]
+correct_index = 1
+explanation = "Le placenta des ruminants ne laisse pas passer les anticorps maternels : sans colostrum précoce (< 6 h, ~10 % du poids vif sur 12 h, jamais réchauffé au micro-ondes !), le nouveau-né reste sans défense face aux infections néonatales."
+
+[[questions]]
+id = "repro-q3"
+kind = "choice"
+prompt = "Lors d'une division d'essaim artificiel en ruchette (3 cadres de couvain + 2 cadres de provisions + abeilles nourrices), quel élément biologique est INDISPENSABLE pour que la ruchette orpheline puisse élever une nouvelle reine ?"
+options = [
+  "Uniquement des cadres de miel operculé et de vieux faux-bourdons",
+  "Au moins un cadre portant des œufs frais et de très jeunes larves d'ouvrières de moins de 3 jours, que les nourrices élèveront à la gelée royale (éclosion en 16 jours)",
+  "Introduire immédiatement deux reines fécondées en même temps",
+  "Ouvrir la ruchette tous les 2 jours pendant 3 semaines pour surveiller la reine"
+]
+correct_index = 1
+explanation = "Seule une larve femelle de moins de 3 jours nourrie exclusivement à la gelée royale peut devenir une reine (cycle de 16 jours, puis vol nuptial et contrôle calme de la ponte à 3–4 semaines)."
+
+[[questions]]
+id = "repro-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une lampe chauffante infrarouge rouge suspendue au-dessus de la paille sèche est plus sûre et plus économique qu'un panneau chauffant radiant sur pieds pour élever des poussins."
+answer = false
+explanation = "Faux ! Les lampes infrarouges suspendues sont la cause n° 1 d'incendie de poulailler, consomment 5 à 10 fois plus d'électricité et perturbent le rythme jour/nuit. Un panneau radiant basse consommation (15–30 W) sur pieds est bien plus sûr."
+
+[[questions]]
+id = "repro-q5"
+kind = "order"
+prompt = "Replacez dans le bon ordre chronologique ces 4 jalons clés d'une incubation réussie d'œufs de poule (21 jours) :"
+steps = [
+  "Stocker les œufs propres NON lavés pointe en bas à 12–15 °C pendant moins de 7 à 10 jours",
+  "Incuber à 37,7 °C ventilé (45–50 % HR) avec retournement 3 à 5 fois/jour et réaliser le mirage à J7 (retirer œufs clairs et anneaux rouges)",
+  "Passer en verrouillage (lockdown) à J18 : arrêter le retournement, monter l'humidité à 65–70 % HR et garder le couvercle fermé pendant l'éclosion",
+  "Transférer les poussins secs en poussinière sous panneau radiant à 35 °C (puis −3 °C/semaine) avec abreuvoir garni de galets anti-noyade"
+]
+explanation = "Œufs frais non lavés → 37,7 °C + retournement + mirage J7 → lockdown J18 sans ouvrir → poussinière sûre à 35 °C dégressifs !"

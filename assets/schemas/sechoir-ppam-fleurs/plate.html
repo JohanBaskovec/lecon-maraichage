@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 642px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 642px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.45) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 16px; top: 34px;
+  width: 1090px; height: 606px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 642px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="642">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 642" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-cool" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#366294"/>
+      </marker>
+      <marker id="arr-warm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+      </marker>
+      <marker id="arr-flow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#9A5F12"/>
+      </marker>
+    </defs>
+
+    <!-- Left side: Harvest & conditioning -->
+    <g>
+      <text x="18" y="32" class="serif" font-size="16" font-weight="700" fill="#2F5938">Récolte à l'aube</text>
+      <text x="18" y="51" class="sans" font-size="12.8" fill="#3D5A42">Stade bouton précis</text>
+      <line x1="142" y1="42" x2="162" y2="108" stroke="#2F5938" stroke-width="1.6"/>
+      <circle cx="162" cy="108" r="4" fill="#2F5938" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+
+    <g>
+      <text x="18" y="576" class="serif" font-size="15.5" font-weight="700" fill="#2F5938">Coupe sur nœud bas</text>
+      <text x="18" y="595" class="sans" font-size="12.6" fill="#3D5A42">Stimule la ramification</text>
+      <polyline points="172,568 208,568 236,412" fill="none" stroke="#2F5938" stroke-width="1.6"/>
+      <circle cx="236" cy="412" r="4" fill="#2F5938" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+
+    <g>
+      <text x="348" y="612" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#366294">Eau fraîche propre</text>
+      <text x="348" y="630" text-anchor="middle" class="sans" font-size="12.5" fill="#2A466D">0 feuille immergée (4–12 h)</text>
+      <line x1="348" y1="594" x2="348" y2="546" stroke="#366294" stroke-width="1.6"/>
+      <circle cx="348" cy="546" r="4" fill="#366294" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+
+    <!-- Cool intake left louver + crisp pill label -->
+    <path d="M 455 514 Q 498 514 534 502" fill="none" stroke="rgba(250,247,240,0.8)" stroke-width="5.2"/>
+    <path d="M 455 514 Q 498 514 534 502" fill="none" stroke="#366294" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arr-cool)"/>
+    <rect x="404" y="528" width="112" height="39" rx="6" fill="rgba(250,247,240,0.92)" stroke="#7896BC" stroke-width="1"/>
+    <text x="460" y="544" text-anchor="middle" class="sans" font-size="12.4" font-weight="700" fill="#2A466D">Air frais</text>
+    <text x="460" y="560" text-anchor="middle" class="sans" font-size="11.6" fill="#2A466D">Chicane anti-UV</text>
+
+    <!-- Upward convection flow with soft cream halo for high legibility over herbs -->
+    <path d="M 678 468 Q 710 388 742 325" fill="none" stroke="rgba(250,247,240,0.75)" stroke-width="5.5"/>
+    <path d="M 678 468 Q 710 388 742 325" fill="none" stroke="#9A5F12" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arr-flow)"/>
+    <path d="M 792 310 Q 828 242 872 192" fill="none" stroke="rgba(250,247,240,0.75)" stroke-width="5.5"/>
+    <path d="M 792 310 Q 828 242 872 192" fill="none" stroke="#9A5F12" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arr-flow)"/>
+
+    <!-- Warm moist exhaust top right -->
+    <path d="M 922 152 Q 975 132 1018 106" fill="none" stroke="rgba(250,247,240,0.8)" stroke-width="5.2"/>
+    <path d="M 922 152 Q 975 132 1018 106" fill="none" stroke="#A63F2B" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arr-warm)"/>
+    <g>
+      <text x="1142" y="34" text-anchor="end" class="serif" font-size="16" font-weight="700" fill="#A63F2B">Sortie air humide</text>
+      <text x="1142" y="54" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#7F2A1B">Tirage doux · 25–35 °C</text>
+      <text x="1142" y="72" text-anchor="end" class="sans" font-size="12.4" fill="#A63F2B">⚠ &gt; 40 °C = perte d'essences</text>
+    </g>
+
+    <!-- Hanging lavender bundles with cream halo across wood post -->
+    <g>
+      <text x="1142" y="198" text-anchor="end" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Petits bouquets</text>
+      <text x="1142" y="217" text-anchor="end" class="sans" font-size="12.8" fill="#5A4B3C">5–8 tiges tête en bas</text>
+      <line x1="1014" y1="204" x2="808" y2="204" stroke="rgba(250,247,240,0.85)" stroke-width="4"/>
+      <line x1="1014" y1="204" x2="808" y2="204" stroke="#5A4B3C" stroke-width="1.6"/>
+      <circle cx="808" cy="204" r="4.2" fill="#5A4B3C" stroke="#FAF7F0" stroke-width="1.5"/>
+    </g>
+
+    <!-- Mesh trays with cream halo landing cleanly on chamomile tray -->
+    <g>
+      <text x="1142" y="294" text-anchor="end" class="serif" font-size="15.5" font-weight="700" fill="#2F5938">Claies inox fines</text>
+      <text x="1142" y="313" text-anchor="end" class="sans" font-size="12.8" fill="#3D5A42">Couche unique aérée</text>
+      <text x="1142" y="331" text-anchor="end" class="sans" font-size="12.4" fill="#5A4B3C">Obscurité · 3–6 jours</text>
+      <line x1="1010" y1="302" x2="824" y2="294" stroke="rgba(250,247,240,0.85)" stroke-width="4"/>
+      <line x1="1010" y1="302" x2="824" y2="294" stroke="#2F5938" stroke-width="1.6"/>
+      <circle cx="824" cy="294" r="4.2" fill="#2F5938" stroke="#FAF7F0" stroke-width="1.5"/>
+    </g>
+
+    <!-- Amber airtight jar bottom right -->
+    <g>
+      <text x="1142" y="608" text-anchor="end" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">Bocal ambré hermétique</text>
+      <text x="1142" y="627" text-anchor="end" class="sans" font-size="12.6" fill="#5C4422">Craquement sec (&lt; 12 % H₂O)</text>
+      <line x1="1014" y1="590" x2="1014" y2="546" stroke="#B67A22" stroke-width="1.7"/>
+      <circle cx="1014" cy="546" r="4" fill="#B67A22" stroke="#FAF7F0" stroke-width="1.2"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

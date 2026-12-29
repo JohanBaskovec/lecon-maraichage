@@ -80,7 +80,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur économique • Chapitre 16.5</p>
+          <p class="lab-kicker">Simulateur économique • Chapitre 21.5</p>
           <h3>Évaluez la viabilité financière et humaine d'une micro-ferme (1 UTH)</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
