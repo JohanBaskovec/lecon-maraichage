@@ -366,9 +366,13 @@ html[data-theme="dark"] .glossary-popover-thumb {
 }
 
 .quiz-q-figure img {
-  width: 100%;
-  height: auto;
   display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: min(360px, 55vh);
+  max-height: min(360px, 55dvh);
+  margin: 0 auto;
 }
 
 /* ---------- Starter Shopping List & Garden Season Journal (/carnet) ---------- */
@@ -668,18 +672,13 @@ html[data-theme="dark"] .rot-legum {
 
 .diagram-plate img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
+  max-height: min(680px, 76vh);
+  max-height: min(680px, 76dvh);
   margin: 0 auto;
   border-radius: var(--radius-sm);
-}
-
-@media (min-width: 961px) {
-  .diagram-plate img {
-    width: auto;
-    max-width: 100%;
-    max-height: 760px;
-  }
 }
 
 /* ---------- Printable 16-Char Recovery Code Box ---------- */
@@ -1813,8 +1812,13 @@ html[data-theme="dark"] .rot-legum {
 }
 
 .exam-q-media img {
-  width: 100%;
+  display: block;
+  width: auto;
+  max-width: 100%;
   height: auto;
+  max-height: min(340px, 55vh);
+  max-height: min(340px, 55dvh);
+  margin: 0 auto;
   border-radius: 10px;
   border: 1px solid var(--rule, #dfd5c2);
 }
@@ -2257,8 +2261,12 @@ html[data-theme="dark"] .rot-legum {
 
 .concept-plate img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
+  max-height: min(420px, 60vh);
+  max-height: min(420px, 60dvh);
+  margin: 0 auto;
   mix-blend-mode: multiply;
 }
 
@@ -2987,8 +2995,11 @@ html[data-theme="dark"] .nav-dropdown-menu a[aria-current="page"] {
 
 .occ-watercolor-frame img {
   display: block;
-  width: 100%;
-  max-height: 360px;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: min(360px, 58vh);
+  max-height: min(360px, 58dvh);
   object-fit: contain;
   margin: 0 auto;
   mix-blend-mode: multiply;
@@ -3130,9 +3141,11 @@ html[data-theme="dark"] .micro-hud-pill.is-cold {
 
 .atelier-plate-stage img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
-  max-height: 360px;
+  max-height: min(360px, 58vh);
+  max-height: min(360px, 58dvh);
   object-fit: contain;
   margin: 0 auto;
   mix-blend-mode: multiply;
@@ -3930,9 +3943,12 @@ html[data-theme="dark"] .bac-crop-art img {
 }
 
 .vcard-art img {
-  width: 100%;
+  display: block;
+  width: auto;
+  max-width: 100%;
   height: auto;
-  max-height: 340px;
+  max-height: min(300px, 50vh);
+  max-height: min(300px, 50dvh);
   object-fit: contain;
   mix-blend-mode: multiply;
 }
@@ -3999,24 +4015,23 @@ html[data-theme="dark"] .bac-crop-art img {
   color: var(--ink);
 }
 
-@media (max-width: 960px), (hover: none) and (pointer: coarse) and (max-height: 540px) {
+@media (max-width: 960px), (max-height: 540px) {
   .vcard-deck {
-    padding: 0.75rem 0.45rem;
+    padding: 0.75rem 0.6rem;
   }
   .vcard-cols-2 .vcard-grid,
   .vcard-cols-3 .vcard-grid {
-    grid-template-columns: 1fr;
-    gap: 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
   }
   .vcard-art,
   .vcard-cols-3 .vcard-art {
-    padding: 0.5rem 0.25rem 0.35rem;
+    padding: 0.5rem 0.45rem 0.35rem;
   }
   .vcard-art img,
   .vcard-cols-3 .vcard-art img {
-    width: 100%;
-    max-width: 100%;
-    max-height: none;
+    max-height: min(260px, 50vh);
+    max-height: min(260px, 50dvh);
   }
 }
 
@@ -4032,9 +4047,19 @@ html[data-theme="dark"] .bac-crop-art img {
     padding: 0.65rem 0.3rem;
     border-radius: var(--radius-md);
   }
+  .vcard-cols-2 .vcard-grid,
+  .vcard-cols-3 .vcard-grid {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
   .vcard-art,
   .vcard-cols-3 .vcard-art {
-    padding: 0.4rem 0.15rem 0.3rem;
+    padding: 0.45rem 0.35rem 0.3rem;
+  }
+  .vcard-art img,
+  .vcard-cols-3 .vcard-art img {
+    max-height: min(320px, 54vh);
+    max-height: min(320px, 54dvh);
   }
 }
 

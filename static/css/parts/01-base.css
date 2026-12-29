@@ -429,7 +429,13 @@ code {
 }
 
 .hero-plate img {
-  width: 100%;
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: min(520px, 70vh);
+  max-height: min(520px, 70dvh);
+  margin: 0 auto;
   mix-blend-mode: multiply;
   border-radius: var(--radius-lg);
 }
@@ -884,19 +890,14 @@ code {
 
 .plate-figure img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
+  max-height: min(620px, 74vh);
+  max-height: min(620px, 74dvh);
   margin: 0 auto;
   border-radius: var(--radius-md);
   mix-blend-mode: multiply;
-}
-
-@media (min-width: 641px) {
-  .plate-figure img {
-    width: auto;
-    max-width: 100%;
-    max-height: 660px;
-  }
 }
 
 .plate-figure figcaption,
