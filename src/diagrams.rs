@@ -54,17 +54,10 @@ const DIAGRAMS: &[DiagramPlate] = &[
         alt: "Planche technique aquarelle comparant une lame émoussée écrasant les tiges, un biseau idéal à 25–30° affûté à la lime plate (tranchant net et robuste) et un biseau trop fin à 10° qui s'ébrèche sur le premier caillou.",
     },
     DiagramPlate {
-        id: "occultation-chronologie",
-        file: "schema-occultation-chronologie.webp",
-        title: "Transformer une pelouse en planche permanente en 4 étapes sans motoculteur",
-        caption: "Schéma 3.1 — L'occultation supprime l'herbe par privation de lumière tout en conservant la chaleur, l'humidité et les vers de terre actifs sous la couverture.",
-        alt: "Planche en 4 étapes aquarelle : 1. Tonte rase et arrosage ; 2. Occultation opaque 6 à 12 semaines (carton, paille et vers de terre actifs dessous) ; 3. Apport de compost mûr et grelinette ; 4. Planche permanente de 80 cm encadrée de passe-pieds de 30 cm.",
-    },
-    DiagramPlate {
         id: "calendrier-faux-semis",
         file: "schema-calendrier-faux-semis.webp",
         title: "Chronologie du faux-semis sur 15 jours pour diviser le désherbage par cinq",
-        caption: "Schéma 3.3 — Indispensable avant les semis lents comme la carotte ou le panais : les adventices lèvent avant le légume, puis disparaissent en 2 minutes au sarcloir.",
+        caption: "Schéma 3.2 — Indispensable avant les semis lents comme la carotte ou le panais : les adventices lèvent avant le légume, puis disparaissent en 2 minutes au sarcloir.",
         alt: "Planche en 4 étapes aquarelle du faux-semis : Jour 0 lit fin et arrosage, Jours 8 à 12 levée des adventices de surface (0–2 cm), Jour 14 scalpage au sarcloir à 2 cm au stade fil blanc ou cotylédons en laissant les graines profondes endormies, Jour 15 semis de carottes dans un sillon fin de 5 mm avec 80 % d'adventices en moins.",
     },
     DiagramPlate {
@@ -82,17 +75,10 @@ const DIAGRAMS: &[DiagramPlate] = &[
         alt: "Planche aquarelle en 4 étapes : 1. Germination au chaud (20–24 °C), 2. Lumière maximale et fraîcheur (15–18 °C pour éviter le filage), 3. Endurcissage progressif sur 7 jours dehors, 4. Repiquage au jardin après les dernières gelées.",
     },
     DiagramPlate {
-        id: "rotation-quatre-ans",
-        file: "schema-rotation-quatre-ans.webp",
-        title: "Cycle de rotation des cultures sur 4 ans sur une même planche",
-        caption: "Schéma 4.1 — En faisant tourner 4 grands groupes sur 4 ans, on répartit l'usage des minéraux, on profite de l'azote fixé par les légumineuses et on casse le cycle des maladies du sol.",
-        alt: "Cycle circulaire aquarelle sur 4 ans : Année 1 légumes-fruits gourmands sur 1,5–2 cm de compost mûr (3 cm uniquement à la création de la planche), Année 2 racines et bulbes sans compost frais, Année 3 légumes-feuilles sur compost léger (0,5–1 cm), Année 4 légumineuses fixatrices d'azote (N₂ transformé en azote assimilable +N).",
-    },
-    DiagramPlate {
         id: "plan-orientation-strates",
         file: "schema-plan-orientation-strates.webp",
         title: "Étagement Nord-Sud des strates végétales et racines complémentaires",
-        caption: "Schéma 4.2 — Plan en strates aériennes et souterraines : associer des hauteurs et des profondeurs de racines différentes maximise la récolte par m².",
+        caption: "Schéma 4.1 — Plan en strates aériennes et souterraines : associer des hauteurs et des profondeurs de racines différentes maximise la récolte par m².",
         alt: "Coupe Nord-Sud aquarelle de 3 planches de 80 cm sous le soleil au Sud : planche Nord haute (tomates et haricots grimpants, racines profondes), planche Centre moyenne (choux, carottes, poireaux, racines intermédiaires), planche Sud basse (laitues, radis, thym et soucis auxiliaires, racines superficielles).",
     },
     DiagramPlate {
@@ -519,7 +505,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "composteur-domestique-guide",
         file: "schema-composteur-domestique-guide.webp",
         title: "Le composteur domestique : installer, trier, doser et dépanner",
-        caption: "Schéma 3.2 — Installer son composteur à mi-ombre sur terre nue (avec grillage soudé ≤ 10–13 mm contre les rongeurs) en 2 bacs, respecter le tri et les doses de surface, et corriger les 3 déséquilibres courants en un coup d'œil.",
+        caption: "Schéma 3.1 — Installer son composteur à mi-ombre sur terre nue (avec grillage soudé ≤ 10–13 mm contre les rongeurs) en 2 bacs, respecter le tri et les doses de surface, et corriger les 3 déséquilibres courants en un coup d'œil.",
         alt: "Planche complète autour d'un composteur en bois à 2 bacs sous un rameau feuillu (mi-ombre fraîche, Bac 1 apports vert+brun, Bac 2 maturation 4–6 mois, posé sur terre nue avec grillage soudé maille ≤ 10–13 mm laissant passer les vers et bloquant rats/campagnols) : à gauche, guide de tri en bac froid (librement : épluchures, marc de café, feuilles, paille, carton, coquilles CaCO₃ ; avec modération : tontes 3–5 cm + brun, agrumes/oignons, cendre pH 10–12 max 1–2 poignées/brouette contre perte NH₃ ; à éviter : viandes/laitages/huiles, déjections chiens/chats (Toxoplasma, Toxocara), bois traité, graines/vivaces, maladies persistantes) ; à droite, pilotage C/N 25–35 (1 vert : 1–2 bruns, humidité éponge essorée, brassage 1×/mois), critères de maturité et doses annuelles (3–5 cm création, 0,5–1 cm/an entretien, 1–2 cm gourmands, 0 cm carotte/oignon/légumineuses) ; en bas, 3 diagnostics de dépannage (odeur œuf pourri H₂S par anaérobiose ou ammoniac NH₃ par excès d'azote → brasser + brun sec ; tas sec bloqué → arroser + vert ; moucherons/rongeurs → couvrir de feuilles sèches + grillage ≤ 10–13 mm).",
     },
     DiagramPlate {
@@ -547,7 +533,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "stade-fil-blanc-sarclage",
         file: "schema-stade-fil-blanc-sarclage.webp",
         title: "Le timing du sarclage : stade « fil blanc » vs cotylédons vs plantule trop avancée",
-        caption: "Schéma 3.4 — Passer le sarcloir oscillant à 1–2 cm au stade « fil blanc » (J8–J12) ou cotylédons par après-midi sec élimine quasi 100 % des levées sans remonter de graines ; au-delà de 5–8 cm après la pluie, il faut ramasser au râteau.",
+        caption: "Schéma 3.3 — Passer le sarcloir oscillant à 1–2 cm au stade « fil blanc » (J8–J12) ou cotylédons par après-midi sec élimine quasi 100 % des levées sans remonter de graines ; au-delà de 5–8 cm après la pluie, il faut ramasser au râteau.",
         alt: "Planche en trois coupes de sol comparant les 3 stades d'adventices lors d'un faux-semis : 1. Stade fil blanc (J8–J12) : minuscules germes blancs filiformes juste sous la croûte tranchés par la lame horizontale du sarcloir oscillant à 1–2 cm maximum sans remonter de graines profondes (efficacité proche de 100 %) ; 2. Stade cotylédons (J12–J15) : deux petites feuilles rondes ou 1ʳᵉ pointe fine de graminée qui sèchent en 2 h par après-midi sec et ensoleillé avant le vrai semis à J15 ; 3. Plantule de 5–8 cm après une semaine pluvieuse : racines ramifiées retenant une motte humide qui se repique au simple sarclage — trancher superficiellement puis ramasser au râteau et ne jamais laisser monter en graines.",
     },
     DiagramPlate {

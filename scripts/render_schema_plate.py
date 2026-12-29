@@ -13,8 +13,9 @@ Placeholders automatically expanded inside `plate.html`:
                           normalized to pure white for seamless `mix-blend-mode: multiply` on #FAF7F0
   {{RAW:<filename>}}   -> unmodified data URI of <filename> inside assets/schemas/<id>/
 
-Optional canvas size attributes on <body>:
-  <body data-width="1344" data-height="756">   (default: 1344x756 for 16:9; use 1100x825 for 4:3)
+Optional canvas size attributes on <body> (size compactly around the artwork with minimal
+margins on all 4 edges — never leave dead borders that shrink mobile readability):
+  <body data-width="1100" data-height="720">   (default fallback: 1344x756)
 """
 
 from __future__ import annotations

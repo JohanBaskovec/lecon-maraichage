@@ -144,7 +144,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "tracer-une-planche",
             "atelier-occultation",
-            "data-diagram-id=\"occultation-chronologie\"",
+            "data-cards-id=\"occultation-chronologie\"",
             "planche-permanente-coupe.webp",
             "widget-occultation.js",
         ),
@@ -186,7 +186,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "grandes-familles-legumes",
             "simulateur-rotation",
-            "data-diagram-id=\"rotation-quatre-ans\"",
+            "data-cards-id=\"rotation-quatre-ans\"",
             "familles-botaniques-planche.webp",
             "widget-rotation.js",
         ),
@@ -1723,9 +1723,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (699 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (706 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 699, "expected 699 botanical WebP plates");
+    assert_eq!(all_webps.len(), 706, "expected 706 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

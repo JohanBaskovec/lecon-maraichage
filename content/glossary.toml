@@ -2347,7 +2347,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Organisation consistant à ne pas cultiver deux années de suite la même famille botanique sur la même planche (cycle idéal de 4 ans) afin de casser les maladies telluriques et équilibrer les minéraux."
 chapter_number = "4.1"
 chapter_slug = "grandes-familles-legumes"
-image = "schema-rotation-quatre-ans.webp"
+image = "glossaire-rotation.webp"
 aliases = ["rotation", "rotations", "rotation des cultures"]
 
 [[entries]]

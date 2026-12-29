@@ -35,12 +35,57 @@ Vous rencontrerez aussi d'autres familles incontournables au potager : l'immense
 
 Comment organiser concrètement ses planches sans devenir comptable ? La méthode la plus simple — éprouvée depuis des siècles par les maraîchers — consiste à regrouper vos légumes en **4 grands groupes** qui tournent chaque année d'une planche à la suivante, **en veillant à ne jamais répéter la même famille botanique d'une année sur l'autre** :
 
-1. **Année 1 — Légumes très gourmands (surtout légumes-fruits)** (Solanacées, Cucurbitacées, maïs doux — et si vous cultivez du **céleri**, une Apiacée très gourmande, placez-le sur une sous-parcelle qui accueillera des bulbes/Allioïdées plutôt que des carottes ou panais en Année 2 afin de ne jamais faire suivre deux Apiacées) : on leur offre **1,5 à 2 cm de compost mûr** en surface au printemps *(dose sobre qui, répartie sur le cycle de 4 ans, maintient la moyenne autour de 0,5–0,75 cm/an et évite la surcharge progressive en phosphore — voir [chapitre 16.4](/cours/bilan-fertilisation-organique-pro))*.
-2. **Année 2 — Légumes-racines et bulbes** (Apiacées : carotte, panais, fenouil ; **Amaryllidacées / Allioïdées** : oignon, ail, échalote, poireau) : ils profitent des minéraux déjà digérés de l'année 1 **sans aucun compost frais** (`0 cm`, sauf sur la sous-parcelle de **poireaux**, plus exigeants, qui apprécient 1 à 1,5 cm de compost bien mûr — jamais de fumier frais) — la carotte reste parfaitement droite et l'oignon ne pourrit pas.
-3. **Année 3 — Légumes-feuilles, Brassicacées & Amaranthacées** (Astéracées : laitues, chicorées ; Amaranthacées : épinard, blette, betterave ; Brassicacées : choux, radis, navets, roquette — ainsi chaque famille ne revient qu'une seule fois tous les 4 ans !) : un léger voile de compost fin (**0,5 à 1 cm**) suffit aux feuilles et radis, ou un renfort de **1,5–2 cm** sur la sous-parcelle réservée aux grands choux pommés et brocolis.
-4. **Année 4 — Légumineuses (Fabacées)** : haricots, pois ou fèves (**0 cm de compost**, suivis d'un engrais vert hors familles sensibles) viennent recharger la terre en matière organique et en azote avant de repartir pour un nouveau cycle !
+:::cartes id=rotation-quatre-ans cols=2
+@titre La rotation des cultures sur 4 ans (sur une même planche)
+@soustitre En faisant tourner 4 grands groupes sur 4 ans, on répartit l'usage des minéraux, on profite de l'azote fixé par les légumineuses et on casse le cycle des maladies du sol.
 
-{{svg:rotation-quatre-ans}}
+---
+image: carte-rotation-annee-1.webp
+alt: Illustration aquarelle de tomates et courgette représentant les légumes-fruits gourmands de l'année 1
+badge: Année 1
+ton: terracotta
+titre: Légumes-fruits (très gourmands)
+meta: Compost mûr : 1,5 à 2 cm au printemps
+
+- **Familles** : **Solanacées**, **Cucurbitacées**, maïs doux *(si vous cultivez du **céleri**, une Apiacée très gourmande, placez-le sur une sous-parcelle qui accueillera des bulbes/Allioïdées plutôt que des carottes ou panais en Année 2 afin de ne jamais faire suivre deux Apiacées)*.
+- **Compost** : **1,5 à 2 cm de compost mûr** en surface au printemps *(dose sobre qui, répartie sur le cycle de 4 ans, maintient la moyenne autour de 0,5–0,75 cm/an et évite la surcharge progressive en phosphore — voir [chapitre 16.4](/cours/bilan-fertilisation-organique-pro))*.
+
+---
+image: carte-rotation-annee-2.webp
+alt: Illustration aquarelle de carottes, oignons et betterave représentant les légumes-racines et bulbes de l'année 2
+badge: Année 2
+ton: ochre
+titre: Racines & bulbes
+meta: Sans compost frais (0 cm)
+
+- **Familles** : **Apiacées** (carotte, panais, fenouil) et **Amaryllidacées / Allioïdées** (oignon, ail, échalote, poireau).
+- **Compost** : ils profitent des minéraux déjà digérés de l'année 1 **sans aucun compost frais (`0 cm`)** — la carotte reste parfaitement droite et l'oignon ne pourrit pas *(exception : sur la sous-parcelle de **poireaux**, plus exigeants, apportez 1 à 1,5 cm de compost bien mûr, jamais de fumier frais)*.
+
+---
+image: carte-rotation-annee-3.webp
+alt: Illustration aquarelle de chou pommé et laitue représentant les légumes-feuilles de l'année 3
+badge: Année 3
+ton: forest
+titre: Légumes-feuilles & choux
+meta: Compost léger : 0,5 à 1 cm (1,5–2 cm sur grands choux)
+
+- **Familles** : **Astéracées** (laitues, chicorées), **Amaranthacées** (épinard, blette, betterave) et **Brassicacées** (choux, radis, navets, roquette) — ainsi chaque famille ne revient qu'une seule fois tous les 4 ans !
+- **Compost** : un léger voile de compost fin (**0,5 à 1 cm**) suffit aux feuilles et radis, ou un renfort de **1,5–2 cm** sur la sous-parcelle réservée aux grands choux pommés et brocolis.
+
+---
+image: carte-rotation-annee-4.webp
+alt: Illustration aquarelle de haricots, petits pois et racines à nodosités représentant les légumineuses de l'année 4
+badge: Année 4
+ton: slate
+titre: Légumineuses (+N)
+meta: 0 cm de compost · enrichissent le sol en azote
+
+- **Famille** : **Fabacées** (haricots, petits pois, fèves), suivies d'un engrais vert hors familles sensibles.
+- **Rôle** : sans ajout de compost (**0 cm**), elles rechargent la terre en matière organique et en **azote** avant de repartir pour un nouveau cycle en Année 1 !
+
+===
+**Règle des 4 ans** : attendre 4 saisons avant de ramener la même famille sur une planche casse le cycle des maladies et ravageurs du sol tout en équilibrant les réserves minérales.
+:::
 
 :::retenir La magie biochimique des Fabacées (fixation du N₂ — avec nuance !)
 L'air que vous respirez contient **78 % de diazote (`N₂`)**, mais **aucune plante ne sait briser seule** la triple liaison ultra-solide de cette molécule. Les légumineuses ont conclu une symbiose avec des bactéries du sol (les **rhizobiums** ou **rhizobies** : *Rhizobium*, *Bradyrhizobium*, *Mesorhizobium* selon les espèces) : la plante héberge les bactéries dans de petites billes sur ses racines (les **nodosités**), **beiges à l'extérieur et rosées à l'intérieur** (grâce à la *léghémoglobine*) lorsqu'elles fixent activement l'azote, et leur fournit des sucres de photosynthèse ; en échange, les bactéries transforment le `N₂` de l'air en ammonium (`NH₄⁺`) directement assimilable !

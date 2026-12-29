@@ -32,7 +32,54 @@ Arracher l'herbe à la pioche est épuisant, et passer le motoculteur hache les 
 
 Le principe scientifique est imparable : **privée de lumière, la pelouse ne peut plus faire de photosynthèse**. Elle épuise ses réserves racinaires puis se décompose sur place, nourrissant directement les vers de terre et les bactéries sous la couverture !
 
-{{svg:occultation-chronologie}}
+:::cartes id=occultation-chronologie cols=2
+@titre Passer d'une pelouse à une planche permanente (4 étapes sans moteur)
+@soustitre L'occultation supprime l'herbe par privation de lumière tout en conservant la chaleur, l'humidité et les vers de terre actifs sous la couverture.
+
+---
+image: carte-occultation-tonte.webp
+alt: Carré de pelouse tondu très ras et arrosé généreusement à l'arrosoir avant occultation
+badge: Étape 1
+ton: slate
+titre: 1. Tonte rase & arrosage
+meta: Mettre l'herbe à ras et humidifier le sol en profondeur
+
+- Tondez la pelouse **au plus ras** (ou fauchez) pour plaquer la couverture au sol sans poche d'air.
+- **Arrosez abondamment** : l'humidité lance l'activité des vers de terre et des bactéries sous le futur paillis.
+
+---
+image: carte-occultation-couverture.webp
+alt: Pelouse recouverte de cartons bruns chevauchés, de paille dorée et de pierres avec vers de terre actifs en dessous
+badge: Étape 2
+ton: ochre
+titre: 2. Occultation opaque
+meta: 6–12 semaines au chaud · 4–5 mois l'hiver
+
+- Posez des **cartons bruns mouillés** (chevauchés sur 15 cm) recouverts de paille ou de compost — ou une bâche opaque lestée face aux vivaces coriaces.
+- Privée de lumière, l'herbe se décompose sur place et nourrit les **vers de terre**.
+
+---
+image: carte-occultation-compost.webp
+alt: Sac et panier de compost mûr sombre épandus sur la terre aérée à la grelinette
+badge: Étape 3
+ton: terracotta
+titre: 3. Compost mûr & grelinette
+meta: Décompacter sans retourner, nourrir par-dessus
+
+- Une fois l'herbe disparue, passez la **grelinette** sur sol ressuyé pour aérer sans bouleverser les horizons.
+- Étalez une couche de **compost mûr** en surface (3 cm lors de la création initiale de la planche).
+
+---
+image: carte-occultation-planche.webp
+alt: Planche permanente de 80 cm plantée de laitues et radis bordée d'un passe-pieds paillé de 30 cm
+badge: Étape 4
+ton: forest
+titre: 4. Planche permanente (80 cm)
+meta: 80 cm cultivés jamais piétinés · allée paillée 30–40 cm
+
+- Tracez vos **planches de 75–80 cm** encadrées de **passe-pieds paillés de 30–40 cm** (50–60 cm pour l'allée brouette).
+- Votre terre est prête pour vos premiers semis et repiquages — sans jamais la piétiner !
+:::
 
 ### Deux façons simples d'occulter chez soi (et les vrais délais)
 
