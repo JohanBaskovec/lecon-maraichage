@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 540px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 540px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="540">
+<svg viewBox="0 0 1140 540" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="540" fill="url(#paper-bg)"/>
+  
+  <!-- Left: 6 Critical Winter Micronutrients Radar/Cards -->
+  <rect x="18" y="18" width="560" height="504" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="298" y="48" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2D241C">Les 6 micronutriments critiques de l'hiver autonome</text>
+
+  <rect x="38" y="68" width="252" height="132" rx="9" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="164" y="92" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#26482B">Vitamine C (anti-scorbut)</text>
+  <text x="164" y="114" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Choucroute crue · Choux · Mâche</text>
+  <text x="164" y="134" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Cynorrhodon · Graines germées</text>
+  <text x="164" y="156" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#2F5938">Sensible > 60 °C → manger cru !</text>
+  <text x="164" y="178" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">Besoin : 110 mg/j (×3 absorption Fe)</text>
+
+  <rect x="306" y="68" width="252" height="132" rx="9" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="432" y="92" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7D2919">Vitamine B12 (⚠ 0 % végétal)</text>
+  <text x="432" y="114" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Œufs · Produits laitiers · Poissons</text>
+  <text x="432" y="134" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Abats · Viande (synthèse bactér.)</text>
+  <text x="432" y="156" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#A63F2B">Régime 100 % végétal = supplém.</text>
+  <text x="432" y="178" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">Obligatoire (risque neurologique)</text>
+
+  <rect x="38" y="216" width="252" height="132" rx="9" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+  <text x="164" y="240" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7A4F10">Vitamine D &amp; Calcium</text>
+  <text x="164" y="262" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Soleil UVB (avril → sept) +</text>
+  <text x="164" y="282" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Poissons gras · Œufs · Shiitakés UV</text>
+  <text x="164" y="304" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#7A4F10">Ca : laitage, choux, ortie, nixtamal</text>
+  <text x="164" y="326" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">Oct → mars : UVB insuffisants en Fr.</text>
+
+  <rect x="306" y="216" width="252" height="132" rx="9" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.4"/>
+  <text x="432" y="240" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#25435A">Iode &amp; Oméga-3 (ALA/DHA)</text>
+  <text x="432" y="262" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Iode : sel iodé · algues · lait/œufs</text>
+  <text x="432" y="282" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Ω-3 : lin, cameline, noix, pourpier</text>
+  <text x="432" y="304" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#25435A">Ratio Ω-6 / Ω-3 cible &lt; 5 : 1</text>
+  <text x="432" y="326" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">Œufs de poules à l'herbe = ×4 Ω-3</text>
+
+  <rect x="38" y="364" width="520" height="138" rx="9" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.4"/>
+  <text x="298" y="390" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#2D241C">Antinutriments : neutralisation par 3 techniques ancestrales</text>
+  <text x="58" y="418" class="sans" font-size="12.8" font-weight="700" fill="#2F5938">• Acide phytique</text><text x="195" y="418" class="sans" font-size="12.5" fill="#2D241C">Trempage 12–24 h + germination + levain acide (−70 à −90 %)</text>
+  <text x="58" y="444" class="sans" font-size="12.8" font-weight="700" fill="#A63F2B">• Lectines (haricots)</text><text x="195" y="444" class="sans" font-size="12.5" fill="#2D241C">Ébullition FRANCHE 100 °C ≥ 10 min (✗ mijoteuse 80 °C !)</text>
+  <text x="58" y="470" class="sans" font-size="12.8" font-weight="700" fill="#7A4F10">• Solanine / Oxalates</text><text x="195" y="470" class="sans" font-size="12.5" fill="#2D241C">Écarter PdT vertes ; cuire &amp; jeter eau (oseille/épinard)</text>
+  <text x="58" y="492" class="sans" font-size="12" fill="#5D4F42">Complémentarité : 2/3 céréales (méthionine) + 1/3 légumineuses (lysine) = protéine complète.</text>
+
+  <!-- Right: Nixtamalization Biochemistry Flowchart -->
+  <rect x="596" y="18" width="526" height="504" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="859" y="48" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#7A4F10">Chimie de la Nixtamalisation du Maïs (anti-pellagre)</text>
+
+  <rect x="626" y="70" width="466" height="74" rx="9" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.5"/>
+  <text x="859" y="96" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7A4F10">1 · Bain alcalin (pH 11–12)</text>
+  <text x="859" y="118" text-anchor="middle" class="sans" font-size="13" fill="#2D241C">1 kg maïs grain + 3 L eau + 10 g Ca(OH)₂ (1 %)</text>
+  <text x="859" y="136" text-anchor="middle" class="sans" font-size="12" fill="#5C4422">ou 40–50 g cendre de feuillus blanche tamisée</text>
+
+  <line x1="859" y1="146" x2="859" y2="176" stroke="#B67A22" stroke-width="2.4" marker-end="url(#arr-ochre)"/>
+
+  <rect x="626" y="180" width="466" height="76" rx="9" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.5"/>
+  <text x="859" y="206" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7D2919">2 · Frémissement 30–45 min + Trempage 12 h</text>
+  <text x="859" y="228" text-anchor="middle" class="sans" font-size="13" fill="#2D241C">Hydrolyse des hémicelluloses du péricarpe (peau)</text>
+  <text x="859" y="246" text-anchor="middle" class="sans" font-size="12" fill="#7D2919">Cassure des liaisons esters bloquant la Vitamine B3</text>
+
+  <line x1="859" y1="258" x2="859" y2="288" stroke="#2F5938" stroke-width="2.4" marker-end="url(#arr-green)"/>
+
+  <rect x="626" y="292" width="466" height="62" rx="9" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.5"/>
+  <text x="859" y="317" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#25435A">3 · Frottage &amp; Rinçage (2–3 eaux)</text>
+  <text x="859" y="339" text-anchor="middle" class="sans" font-size="13" fill="#2D241C">Élimine péricarpes décollés et excès de chaux (pH → 7,5)</text>
+
+  <line x1="859" y1="356" x2="859" y2="386" stroke="#2F5938" stroke-width="2.4" marker-end="url(#arr-green)"/>
+
+  <rect x="626" y="390" width="466" height="114" rx="9" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.8"/>
+  <text x="859" y="416" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#26482B">✓ 4 Gains Biochimiques Majeurs (Masa)</text>
+  <text x="648" y="442" class="sans" font-size="13" font-weight="700" fill="#2F5938">✓ Niacine (Vit. B3) biodisponible</text><text x="890" y="442" class="sans" font-size="12.5" fill="#2D241C">Stoppe la pellagre !</text>
+  <text x="648" y="466" class="sans" font-size="13" font-weight="700" fill="#2F5938">✓ Calcium ×10 à ×20</text><text x="890" y="466" class="sans" font-size="12.5" fill="#2D241C">Fixé dans l'amidon</text>
+  <text x="648" y="490" class="sans" font-size="13" font-weight="700" fill="#2F5938">✓ Mycotoxines −70 à −90 %</text><text x="890" y="490" class="sans" font-size="12.5" fill="#2D241C">+ pâte liante (tortillas)</text>
+
+</svg>
+</body>
+</html>

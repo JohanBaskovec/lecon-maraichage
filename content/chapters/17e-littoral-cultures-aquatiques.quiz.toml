@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 18.5 — Potager littoral & cultures aquatiques comestibles"
+intro = "Huit questions pratiques sur l'aérodynamique des haies anti-embruns, le goémon, les halophytes, la sécurité anti-douve du cresson et la gestion responsable de l'Azolla."
+
+[[questions]]
+id = "litt-q1"
+kind = "choice"
+image = "potager-littoral-cressonniere-azolla.webp"
+prompt = "En observant cette planche (double haie littorale et cressonnière en eau courante avec azolla), quel avantage écologique supplémentaire offrent l'argousier et l'éléagnus (Elaeagnus × ebbingei) en première ligne face aux embruns ?"
+options = [
+  "Ils sont totalement imperméables au vent comme un mur en béton",
+  "Ils tolèrent les embruns salins tout en fixant l'azote atmosphérique (N₂) grâce à leur symbiose racinaire avec Frankia",
+  "Ils poussent exclusivement les racines immergées dans l'eau de mer",
+  "Ils éliminent définitivement la douve du foie dans les ruisseaux"
+]
+correct_index = 1
+explanation = "L'argousier (Hippophae rhamnoides) et Elaeagnus × ebbingei résistent remarquablement aux vents salés tout en enrichissant les sols sableux pauvres en fixant l'azote atmosphérique (N₂) par symbiose actinorhizienne avec Frankia."
+
+[[questions]]
+id = "litt-q2"
+kind = "choice"
+prompt = "Pourquoi une haie brise-vent semi-perméable (40–50 % de porosité) protège-t-elle un potager littoral beaucoup mieux qu'un mur plein de même hauteur ?"
+options = [
+  "Parce que le mur plein arrête complètement le sel sur 100 mètres",
+  "Parce qu'un mur plein provoque des turbulences rabattantes violentes juste derrière lui (protection 3–5× H), tandis qu'une haie perméable freine le vent en douceur, filtre les embruns et protège sur 10 à 15× sa hauteur",
+  "Parce que le vent traverse un mur plein sans ralentir",
+  "Parce que les embruns ne franchissent jamais les murs en parpaing"
+]
+correct_index = 1
+explanation = "En aérodynamique, un obstacle étanche crée une zone de dépression suivie de tourbillons violents qui cassent les plantes ; une haie perméable (40–50 %) lisse le flux d'air, capte les aérosols salins sur son feuillage et protège sur 10 à 15 fois sa hauteur."
+
+[[questions]]
+id = "litt-q3"
+kind = "choice"
+prompt = "Quelle précaution agronomique et réglementaire faut-il respecter pour utiliser des algues marines (goémon) au potager littoral ?"
+options = [
+  "Arracher les algues vivantes sur les rochers des réserves naturelles et les enfouir fraîches sur les semis",
+  "Prélever modérément des algues d'épave hors zones protégées (sans racler la laisse de mer) puis les dessaler dehors sous 2 à 3 bonnes pluies avant de les utiliser en paillis fin ou au compost",
+  "Les laver à l'eau de javel puis les brûler",
+  "Les utiliser pures en couche de 40 cm sur les semis de carottes sans dessalage"
+]
+correct_index = 1
+explanation = "La loi française limite le prélèvement familial aux algues d'épave hors zones protégées (et la laisse de mer est un écosystème précieux). Le dessalage sous 2 à 3 pluies lessive l'excès de NaCl tout en conservant potassium, alginates et oligo-éléments."
+
+[[questions]]
+id = "litt-q4"
+kind = "choice"
+prompt = "Comment s'infeste-t-on par la grande douve du foie (Fasciola hepatica) avec du cresson de fontaine, et quelle est la seule vraie prévention pour le manger CRU ?"
+options = [
+  "Par un virus transmis par le vent marin ; il suffit de rincer le cresson au vinaigre",
+  "Par des métacercaires issues d'un cycle ruminants → escargot aquatique (limnée) → tiges immergées : pour le manger cru, cultiver en bassin clos alimenté UNIQUEMENT par une eau propre sans pâtures à ruminants en amont (jamais de cresson sauvage cru !)",
+  "Par un excès de calcaire dans l'eau ; il faut faire stagner l'eau à 28 °C",
+  "Par la piqûre des abeilles sur les fleurs de cresson"
+]
+correct_index = 1
+explanation = "Ni le lavage à l'eau ni le vinaigre n'éliminent les métacercaires enkystées de Fasciola hepatica ! Seule une cressonnière domestique alimentée par une eau 100 % protégée des déjections de ruminants (ou la cuisson > 65 °C en soupe) garantit la sécurité."
+
+[[questions]]
+id = "litt-q5"
+kind = "choice"
+prompt = "Pourquoi la fougère aquatique Azolla filiculoides est-elle si précieuse en autonomie, et quelle règle écologique stricte s'impose pour sa culture ?"
+options = [
+  "Elle produit des tubercules comestibles de 2 kg et doit être semée dans toutes les rivières locales",
+  "Sa symbiose avec la cyanobactérie Anabaena azollae fixe l'azote atmosphérique (engrais vert C/N ≈ 10–12 et 20–30 % protéines pour volailles), mais c'est une espèce potentiellement INVASIVE à cultiver STRICTEMENT en bassin artificiel clos sans fuite vers le réseau hydrographique",
+  "Elle désalinise l'eau de mer en 24 heures",
+  "Elle remplace la vitamine B₁₂ humaine"
+]
+correct_index = 1
+explanation = "L'azolla double sa biomasse en 3–7 jours et offre un engrais azoté et un complément protéique remarquables pour canards et poules, mais elle peut étouffer par anoxie les milieux aquatiques naturels : bassin clos obligatoire, zéro rejet dans les cours d'eau !"
+
+[[questions]]
+id = "litt-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Le chou marin (Crambe maritima), la betterave maritime, l'asperge et l'artichaut font partie des cultures les mieux adaptées au jardin littoral, tandis que les haricots et les fraisiers sont très sensibles au sel."
+answer = true
+explanation = "Vrai ! Halophytes côtières (chou marin, betterave maritime, criste marine cultivée) et légumes adaptés (asperge, artichaut, oignon de Roscoff, choux) tolèrent nettement mieux les embruns que les haricots, fraisiers ou carottes qu'il faut installer à l'abri derrière la haie."
+
+[[questions]]
+id = "litt-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un simple lavage prolongé au vinaigre blanc suffit à éliminer les larves (métacercaires) de douve du foie sur du cresson sauvage ramassé dans un ruisseau de prairie."
+answer = false
+explanation = "Faux ! Les métacercaires de Fasciola hepatica sont protégées par un kyste très résistant qui survit au lavage et au vinaigre. Ne mangez jamais de cresson sauvage cru : seule la cuisson à cœur (> 65 °C) détruit le parasite."
+
+[[questions]]
+id = "litt-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre logique de la mer vers le potager abrité ces 4 zones d'un aménagement littoral anti-embruns réussi :"
+steps = [
+  "Ganivelle ajourée provisoire (3 ans) + 1ʳᵉ ligne d'arbustes filtres tolérants au sel (argousier, éléagnus, tamaris, arroche halime)",
+  "2ᵉ ligne brise-vent plus haute en retrait de 3–5 m (pin maritime, chêne vert, arbousier) cassant les rafales en altitude",
+  "Premières planches exposées plantées en espèces côtières robustes (chou marin, asperge, artichaut, choux, betterave maritime)",
+  "Cœur abrité du potager (à 3–10× la hauteur de la haie) réservé aux légumes sensibles au sel (haricots, fraisiers, carottes, laitues tendres)"
+]
+explanation = "Filtre marin semi-perméable (1ʳᵉ ligne) → écran haut en retrait (2ᵉ ligne) → cultures tolérantes au sel en bordure → légumes sensibles bien protégés dans la zone calme !"

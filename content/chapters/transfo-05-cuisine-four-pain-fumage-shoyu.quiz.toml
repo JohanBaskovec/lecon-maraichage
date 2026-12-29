@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 23.5 — Four à pain, fumage sûr, confits, shoyu, maltage & boissons locales"
+intro = "Huit questions pratiques sur la géométrie des 63 % du four à pain, les fournées dégressives, la prévention des HAP au fumoir, la sécurité des confits, la fermentation du shoyu et les substituts de café/thé."
+
+[[questions]]
+id = "four-q1"
+kind = "choice"
+image = "four-a-pain-fumoir-shoyu-autonomie.webp"
+prompt = "Sur cette coupe de four à pain traditionnel, quelle proportion géométrique entre la hauteur de la porte et la hauteur intérieure de la voûte assure un tirage optimal sans perte excessive de chaleur ?"
+options = [
+  "La porte doit mesurer 100 % de la hauteur de la voûte",
+  "La hauteur de porte doit valoir environ 63 % de la hauteur intérieure de la voûte (et la sole réfractaire doit être isolée par dessous)",
+  "La porte doit mesurer 25 % de la hauteur de la voûte",
+  "La proportion de porte n'a aucune influence sur le tirage"
+]
+correct_index = 1
+explanation = "La règle des 63 % (h_porte = 0,63 × H_voûte) organise une circulation fluide : air frais entrant par le bas de la porte, fumées chaudes sortant par le haut tout en retenant une poche thermique sous le dôme."
+
+[[questions]]
+id = "four-q2"
+kind = "choice"
+prompt = "Lors de la chauffe d'un four à pain au bois, que signifie visuellement la « pyrolyse blanche » de la voûte ?"
+options = [
+  "Que le four est encore froid (< 100 °C) et plein de cendres",
+  "Que la voûte a atteint environ 350–400 °C, brûlant toute la suie noire initiale : il est temps d'étaler les braises, décendrer et stabiliser avant d'enfourner",
+  "Que la voûte en terre-paille est en train de fondre",
+  "Qu'il faut jeter un seau d'eau froide directement sur la voûte"
+]
+correct_index = 1
+explanation = "Au début de la chauffe, la suie noircit le dôme ; vers 350–400 °C, cette suie s'oxyde intégralement et la voûte redevient claire/blanche : c'est le repère universel que la masse thermique est chargée !"
+
+[[questions]]
+id = "four-q3"
+kind = "choice"
+prompt = "Pour fumer à froid des viandes ou poissons de manière sûre (sans cuire les graisses et en minimisant les HAP cancérigènes), quelles règles sont impératives ?"
+options = [
+  "Utiliser de la sciure de sapin résineux ou de palette traitée en étouffant le feu pour obtenir une fumée noire très épaisse à 45 °C",
+  "Maintenir la chambre < 25 °C (foyer déporté ou spirale à froid), utiliser uniquement des feuillus secs non traités (hêtre, aulne, chêne, fruitiers), saler et sécher pour former la pellicule, et viser une fumée bleue fine circulante",
+  "Fumer la viande crue non salée et encore humide directement au-dessus des flammes",
+  "Fermer totalement la cheminée haute pour emprisonner la fumée stagnante pendant 24 h"
+]
+correct_index = 1
+explanation = "Le fumage à froid reste sous 25 °C avec des feuillus sains (jamais de résineux ni de bois traités), sur un aliment salé et séché (pellicule), sous une fumée bleue légère bien ventilée et avec lèchefrite anti-gouttes de gras pour limiter les HAP."
+
+[[questions]]
+id = "four-q4"
+kind = "choice"
+prompt = "En fabrication de shoyu (sauce soja maison), pourquoi associe-t-on Aspergillus oryzae (koji) à une saumure forte de 16 à 18 % de sel durant 6 à 12 mois ?"
+options = [
+  "Pour accélérer la cuisson à 100 °C en 30 minutes",
+  "Parce que cette salinité élevée bloque les bactéries pathogènes tout en laissant agir les enzymes du koji (protéases/amylases) ainsi que les bactéries lactiques et levures halotolérantes qui créent l'umami",
+  "Uniquement pour décolorer le blé grillé",
+  "Pour éviter de devoir brasser le moromi pendant toute l'année"
+]
+correct_index = 1
+explanation = "Le bain salé fort (16–18 % en saumure, ~14–16 % final dans le moromi) garantit la sécurité sanitaire longue durée tout en laissant les enzymes du koji et la flore halotolérante développer les arômes profonds."
+
+[[questions]]
+id = "four-q5"
+kind = "choice"
+prompt = "Pour réussir un « thé noir » local à partir de feuilles d'épilobe en épi (Ivan-tchaï), de ronce ou de framboisier, quelle étape clé déclenche la transformation aromatique (oxydation enzymatique) ?"
+options = [
+  "Faire bouillir les feuilles fraîches 1 heure dans l'eau salée",
+  "Après flétrissage, rouler vigoureusement les feuilles pour briser les parois cellulaires, les laisser s'oxyder en tas sous linge humide à 24–28 °C pendant 12 à 36 h, puis les sécher rapidement à 60–70 °C",
+  "Sécher directement les feuilles entières au congélateur sans les toucher",
+  "Les tremper 10 jours dans une saumure à 18 % comme le shoyu"
+]
+correct_index = 1
+explanation = "Le roulage met en contact les polyphénols et les polyphénol-oxydases ; l'oxydation douce (12–36 h à 24–28 °C) brunit les feuilles et crée des notes fruitées-miellées avant fixation au séchage."
+
+[[questions]]
+id = "four-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Des confits ou rillettes recouverts d'une couche de graisse dans un bocal contenant encore des poches de jus aqueux se conservent 2 ans sans risque à température ambiante sans stérilisation à l'autoclave."
+answer = false
+explanation = "Faux ! Des poches d'eau/gelée non acides (pH > 4,6) isolées de l'oxygène sous graisse à température ambiante créent un terrain favorable à Clostridium botulinum. Sans autoclave (116–121 °C), éliminez le jus aqueux et gardez strictement au réfrigérateur (< 4 °C, 2–4 sem.) ou au congélateur."
+
+[[questions]]
+id = "four-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour fabriquer un café de glands local, il faut impérativement lessiver plusieurs fois les glands concassés à l'eau chaude afin d'éliminer les tanins astringents avant séchage et torréfaction."
+answer = true
+explanation = "Vrai ! Les glands crus sont très riches en tanins irritants et amers : 3 à 5 bains d'eau chaude renouvelée sont indispensables avant de sécher puis torréfier à 175–185 °C."
+
+[[questions]]
+id = "four-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique de la chaleur tombante ces 4 fournées dégressives dans un four à pain après une seule chauffe au bois :"
+steps = [
+  "Pizzas et tartes flambées en 90 s à 3 min (350–400 °C, feu poussé sur le côté, porte ouverte)",
+  "Pains au levain avec coup de buée pendant 40–60 min (240–260 °C, sole décendrée, porte fermée)",
+  "Brioches, tartes aux fruits et gratins (190–210 °C), suivis des rôtis lents et cocottes en fonte (130–160 °C)",
+  "Meringues et séchage de fruits/tomates/herbes le lendemain (60–90 °C, porte légèrement entrebâillée)"
+]
+explanation = "La chaleur tombante valorise 100 % du bois : pizzas (350–400 °C) → pains au levain (240–260 °C) → brioches/tartes (200 °C) & rôtis/terrines (150 °C) → meringues & séchage doux (60–90 °C) !"

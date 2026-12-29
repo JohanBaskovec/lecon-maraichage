@@ -9,6 +9,12 @@ Trois phénomènes physiques expliquent pourquoi deux potagers distants de 200 m
 3. **L'inversion thermique (le piège mortel des fonds de vallée)** : l'air froid est **plus dense et plus lourd** que l'air chaud. La nuit, l'air glacial dévale les pentes comme de l'eau invisible et s'accumule en **lac d'air froid** tout au fond des cuvettes et devant les haies ou murs trop denses situés en bas de parcelle.
    - **Conséquence vitale** : n'installez **jamais** votre potager ni votre verger dans le creux le plus bas d'une vallée ! Préférez toujours le **tiers moyen d'un versant exposé Sud / Sud-Est** (l'**adret**, versant ensoleillé, par opposition à l'**ubac**, versant nord à l'ombre), en laissant une **ouverture en bas de parcelle** pour que l'air froid s'écoule plus bas sans stagner sur vos planches !
 
+:::attention Trois pièges classiques du maraîchage d'altitude
+- **Le lac d'air froid en bas de pente** : fermer le bas d'un jardin en pente par un mur plein ou une haie opaque piège l'air glacial sur vos cultures — laissez toujours une échappée libre vers l'aval !
+- **Pailler un sol encore glacé en avril** : un paillis isolant bloque le réchauffement solaire printanier et retarde les racines de trois semaines ; attendez `14–16 °C` dans le sol avant de pailler.
+- **Sous-estimer la neige sur tunnel** : au-dessus de `700–800 m`, exigez des arceaux rapprochés (`1–1,5 m`) en toit ogive, ou débâchez de novembre à février.
+:::
+
 {{schema:climat-froid-montagne}}
 
 ## 2. Capturer chaque calorie : terrasses en pierre sèche, murs masse thermique et couches chaudes
@@ -28,6 +34,10 @@ Avant même que la neige n'ait fondu, les maraîchers d'altitude lancent leurs s
 - Creusez une fosse de 40 cm (ou montez un coffre isolé de bottes de paille), tassez un lit de **35 à 40 cm de fumier de cheval pailleux frais** arrosé uniformément, recouvrez **dès le Jour 0** de **15 cm de terreau tamisé** et fermez le châssis vitré.
 - Les bactéries thermophiles (qui aiment la chaleur) démarrent une décomposition aérobie rapide : le fumier monte à 55–65 °C en 3–4 jours (le « coup de feu ») et chauffe fortement le terreau : **ne semez pas pendant ce pic** !
 - Surveillez au thermomètre-sonde dans le terreau : dès que celui-ci redescend **sous 25 °C (22–25 °C)** (vers J+7), semez ou posez vos plaques… et profitez d'un chauffage gratuit à **18–22 °C pendant 4 à 6 semaines (jusqu'à 8 semaines en coffre isolé)** !
+
+:::terrain Piloter une couche chaude au thermomètre-sonde sans cuire ses semis
+Plantez un simple **thermomètre-sonde de cuisine à 10 cm** dans le terreau de votre châssis dès le montage : attendez impérativement la fin du « coup de feu » (`55–65 °C` dans le fumier) jusqu'à lire **22–25 °C stabilisés**, puis entrouvrez le châssis de 5 cm dès que le soleil d'altitude fait dépasser `26 °C` sous la vitre.
+:::
 
 ### D. La double protection : serre froide + mini-tunnel P30 interne
 En montagne, une serre tunnel simple protège du vent et de la pluie mais ne gagne que **+1 à +2 °C** lors d'une nuit claire glaciale (voire zéro sans masse thermique !). En ajoutant un **mini-tunnel interne couvert d'un voile d'hivernage P30** (voile non tissé de 30 g/m² qui laisse passer 75 % de la lumière et piège une seconde couche d'air immobile — voir [Chapitre 8.2](/cours/quatre-saisons-et-graines) et [Chapitre 14.2](/cours/conduite-serre-froide)), vous gagnez en pratique **+3 à +5 °C** la nuit (et jusqu'à **+5/+6 °C** après une journée ensoleillée sur sol sombre non paillé à forte masse thermique). Protégés du vent glacé sous cette double enveloppe, les légumes-feuilles très rustiques (épinards, mâche, claytone de Cuba, mizuna, laitues d'hiver) supportent facilement **−10 à −15 °C dehors**.
@@ -61,5 +71,12 @@ Si votre terrain dépasse **8 à 10 % de pente** :
 3. **Multiplier les couches d'air** : serre froide + arceaux internes P30 + masse thermique (pierre, bidons d'eau) + couche chaude au fumier frais dès mars.
 4. **Miser sur la génétique 55–65 jours** pour les légumes d'été, et profiter pleinement des choux, racines et salades d'hiver sublimés par le froid.
 5. **Dimensionner les abris pour la neige** (arceaux rapprochés ou toit en ogive) et cultiver en courbes de niveau.
+
+:::retenir L'essentiel du maraîchage de montagne & climat froid
+- **Topographie anti-gel** : s'installer au tiers moyen d'un versant Sud/Sud-Est (**adret**) avec ouverture libre en bas de parcelle contre l'inversion thermique.
+- **Capturer chaque calorie** : planches bombées réchauffées avant paillage, murets pierre sèche/bidons d'eau, **couche chaude** (`22–25 °C`) et double enveloppe **serre + P30 (`+3 à +5 °C`)**.
+- **Génétique ultra-précoce** : variétés de **55–65 jours** (tomate taillée à la tête mi-août) et légumes d'hiver sublimés en sucres par le froid.
+- **Abris et pente** : cultures en courbes de niveau et serres renforcées anti-neige (arceaux `1–1,5 m`, toit en ogive).
+:::
 
 {{widget:atelier-montagne|Atelier montagne & climat froid : 5 scénarios contre l'inversion thermique et le gel}}

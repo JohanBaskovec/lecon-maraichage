@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 21.3 — Ergonomie de récolte, lavage & post-récolte"
-intro = "Cinq questions pour préserver la turgescence, organiser votre station de lavage et maîtriser températures et éthylène."
+intro = "Huit questions pratiques pour optimiser vos vitesses de récolte, concevoir une station de lavage hygiénique en marche en avant et maîtriser hydrocooling, zones thermiques et éthylène."
 
 [[questions]]
 id = "pos-q1"
@@ -62,3 +62,35 @@ kind = "boolean"
 prompt = "Vrai ou Faux : Cueillir ses salades, radis et épinards à l'aube (6 h–8 h) lorsqu'ils sont au maximum de turgescence et de fraîcheur triple souvent leur durée de conservation par rapport à une récolte à 15 h en plein soleil."
 answer = true
 explanation = "Vrai ! La fraîcheur nocturne maximise la pression d'eau cellulaire et évite d'emporter une chaleur de champ élevée qui accélère la dégradation."
+
+[[questions]]
+id = "pos-q6"
+kind = "choice"
+prompt = "Selon la loi physiologique Q₁₀ de respiration cellulaire post-récolte, quel effet produit une baisse de 10 °C sur la vitesse de respiration (et de vieillissement) d'un légume frais ?"
+options = [
+  "Elle ne change rien tant que la température reste au-dessus de 0 °C",
+  "Elle divise par environ 2,5 à 3 la vitesse de respiration cellulaire (un mesclun à 24 °C vieillit ainsi 8 à 10× plus vite qu'à 4 °C !)",
+  "Elle multiplie par 3 la production d'éthylène des carottes",
+  "Elle bloque définitivement toute transpiration même en air sec"
+]
+correct_index = 1
+explanation = "Chaque tranche de −10 °C divise la respiration cellulaire par ~2,5 à 3 : c'est la raison physique pour laquelle évacuer la chaleur de champ dans les 15 minutes après récolte par hydrocooling transforme la tenue des légumes."
+
+[[questions]]
+id = "pos-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour rincer du mesclun ou des radis prêts à consommer crus dans le dernier bac de la station de lavage, on peut utiliser l'eau d'une cuve de récupération d'eau de pluie de toiture afin d'économiser l'eau potable."
+answer = false
+explanation = "Faux ! L'eau de pluie de toiture contient des fientes d'oiseaux et bactéries pathogènes : le lavage final de tout légume consommé cru exige impérativement de l'eau potable (réseau ou forage analysé). De même, on ne plonge jamais des tomates chaudes en eau froide (risque d'aspiration microbienne interne)."
+
+[[questions]]
+id = "pos-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre exact de la « marche en avant » ces 4 étapes du poste de lavage pour un lot de mesclun destiné au marché :"
+steps = [
+  "Récolter à l'aube (6 h–8 h) en caisses dédiées « champ » et transporter aussitôt à l'ombre sur chariot roulant",
+  "Passer les feuilles dans les 3 bacs en cascade (débourbage → lavage → rinçage final / hydrocooling à 8–12 °C à l'eau potable)",
+  "Essorer doucement à l'essoreuse 20 L jusqu'à disparition complète de l'eau libre en surface",
+  "Transférer en caisses propres code couleur (sachet micro-perforé) et stocker immédiatement à 2–4 °C loin des producteurs d'éthylène"
+]
+explanation = "Récolte fraîche en caisse champ → 3 bacs d'hydrocooling à l'eau potable → essorage zéro eau libre → caisse propre dédiée en zone 1 (0–4 °C, sans pommes/tomates) : zéro croisement sale/propre et 10 jours de fraîcheur !"

@@ -31,6 +31,12 @@ Un réseau professionnel durable tient en quatre organes montés dans un ordre p
 4. **Les vannes individuelles en tête de chaque planche** :
    - Une petite vanne quart-de-tour (coût ~1 €) au départ de chaque gaine permet de couper l'eau sur une planche récoltée, en attente ou semée en haricots/oignons en cours de séchage, sans toucher au reste du secteur !
 
+:::attention Trois erreurs hydrauliques qui ruinent un réseau neuf en une semaine
+- **Oublier le filtre `130 µm`** : le premier grain de sable ou d'algue obstrue définitivement les labyrinthes des goutteurs.
+- **Brancher une gaine T-Tape sans régulateur `0,8–1 bar`** : directement sur les `3–4 bars` du réseau domestique, la gaine éclate au premier essai !
+- **Sous-dimensionner les secteurs ou les conduites** : amenez l'eau en **PEHD Ø 25–32 mm** et ne dépassez jamais **80 % du débit réel sous pression** par secteur ouvert.
+:::
+
 ## 3. Gaine goutte-à-goutte (T-Tape) vs micro-aspersion : quand utiliser quoi ?
 
 En maraîchage pro, **un seul système ne peut pas tout faire** : on combine toujours les deux selon le stade et la culture !
@@ -64,6 +70,17 @@ Fini le « je laisse tourner un peu au pif » ! Voici la formule pro exacte qui 
 - **Étape 3 — En déduire la durée exacte** :
   - Pour apporter **10 mm** (l'équivalent de 2–3 jours d'été sous paillis), vous ouvrez la vanne pendant : `10 ÷ 18,75 × 60 = 32 minutes` !
 - **Contrôle de terrain infaillible** : un **tensiomètre** (tube céramique poreux planté à 15–20 cm de profondeur qui mesure en centibars la force de succion nécessaire aux racines pour boire) ou le **test de la motte à 10 cm** vérifie en 5 secondes que le bulbe humide descend bien en profondeur sans jamais noyer le sol.
+
+:::terrain Chronométrer une fois pour ne plus jamais arroser au hasard
+Avant d'acheter vos raccords, mesurez votre débit au **seau de 10 L**, puis après la première mise en eau, coupez la vanne au bout de votre durée calculée et **creusez un petit sondage de 15 cm au transplantoir** juste à côté d'un goutteur : si le bulbe humide descend à 15–20 cm sans flaque en surface, votre minuterie est calibrée pour toute la saison !
+:::
+
+:::retenir Les 4 repères clés d'un réseau d'irrigation maraîcher pro
+- **Unité de base** : **`1 mm = 1 L/m²`**, et amener l'eau en **PEHD Ø 25–32 mm** pour limiter les pertes de charge.
+- **Tête de réseau complète** : **filtre `130 µm`** obligatoire, collecteur zoné (max `80 %` du débit utile), **régulateurs séparés** (`0,8–1 bar` T-Tape vs `2–2,5 bars` micro-asperseurs) et mini-vanne par planche.
+- **Deux outils complémentaires** : **gaine T-Tape** sous paillis (feuillage sec anti-mildiou) et **micro-aspersion** pour semis directs fins et lessivage sous serre.
+- **Pilotage chiffré** : **`ETc = ETP × Kc`** (réduit de `30–40 %` sous paillis), converti en minutes via la pluviométrie horaire réelle (`mm/h`) et vérifié au tensiomètre.
+:::
 
 ## Atelier interactif : calculateur de réseau & durée d'arrosage à la minute
 

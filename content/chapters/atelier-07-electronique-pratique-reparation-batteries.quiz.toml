@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 30.7 — Électronique pratique, soudure & sécurité batteries"
+intro = "Huit questions pour maîtriser la sécurité sur condensateurs haute tension, le diagnostic au multimètre, la soudure à l'étain propre et la gestion sûre des batteries Li-ion et LiFePO₄."
+
+[[questions]]
+id = "atel7-q1"
+kind = "choice"
+image = "electronique-reparation-soudure-bms.webp"
+prompt = "En inspectant cette carte électronique hors tension, vous remarquez un condensateur électrolytique cylindrique dont le dessus métallique est bombé avec une petite trace brunâtre. Que devez-vous faire ?"
+options = [
+  "Appuyer dessus au tournevis pour aplatir le couvercle et rebrancher aussitôt",
+  "Le dessouder proprement et le remplacer par un condensateur de même capacité (µF), tension égale ou supérieure (≥ V), en respectant la polarité (+ / −) et idéalement en qualité 105 °C Low ESR",
+  "Le court-circuiter avec un gros fil d'étain pour rétablir la continuité",
+  "Le laisser tel quel car un condensateur bombé stocke simplement plus d'énergie"
+]
+correct_index = 1
+explanation = "Un condensateur électrolytique bombé a perdu son électrolyte (panne n° 1 des alimentations de 5–10 ans). On le remplace par même capacité (µF), tension ≥ V d'origine, bonne polarité (bande = −) et qualité 105 °C Low ESR."
+
+[[questions]]
+id = "atel7-q2"
+kind = "choice"
+prompt = "Avant de toucher la carte d'une alimentation à découpage débranchée du 230 V — et plus encore face à un four à micro-ondes — quel danger caché peut rester mortel ?"
+options = [
+  "Le magnétisme résiduel de la tresse à dessouder",
+  "La tension continue encore stockée dans les gros condensateurs haute tension (~325 V DC en alimentation à découpage, et jusqu'à 2 000–2 200 V mortels dans un micro-ondes)",
+  "La polarité inversée du cordon de terre vert/jaune",
+  "Aucun danger : dès que la fiche 230 V est débranchée, la tension tombe instantanément à 0 V partout"
+]
+correct_index = 1
+explanation = "Les gros condensateurs haute tension restent chargés après débranchement (325 V DC dans une alimentation secteur, 2 000+ V mortels dans un micro-ondes qu'un amateur ne doit jamais ouvrir !). On mesure toujours au voltmètre DC avant de toucher une carte."
+
+[[questions]]
+id = "atel7-q3"
+kind = "choice"
+prompt = "Lors d'une soudure à l'étain sur circuit imprimé avec un fer thermostaté à 340–350 °C, quel geste produit un beau joint brillant en « volcan » durable ?"
+options = [
+  "Faire fondre une grosse boule d'étain sur la panne du fer puis l'essuyer rapidement sur la patte froide du composant",
+  "Enduire la carte de pâte décapante acide de plomberie avant de chauffer à 480 °C",
+  "Chauffer simultanément la pastille cuivre ET la patte du composant avec la panne propre étamée (1–2 s), puis amener le fil d'étain à âme flux sur la jonction chaude côté opposé",
+  "Secouer la patte du composant pendant le refroidissement pour chasser les bulles"
+]
+correct_index = 2
+explanation = "Le transfert thermique simultané sur la pastille et la patte permet à l'étain et à son flux interne de mouiller les deux métaux par capillarité. Déposer une goutte fondue sur une patte froide donne une soudure froide mate qui casse."
+
+[[questions]]
+id = "atel7-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour remplacer un fusible thermique grillé sur une bouilloire ou une cafetière, il faut le souder solidement au fer à souder à 350 °C pour éviter qu'il ne se détache."
+answer = false
+explanation = "Faux ! Un fusible thermique fond précisément autour de 150–240 °C : le souder avec un fer à 350 °C déclenche immédiatement le fusible neuf ! Il se pose toujours par sertissage mécanique (manchons à sertir)."
+
+[[questions]]
+id = "atel7-q5"
+kind = "choice"
+prompt = "Votre parc de batteries solaires LiFePO₄ (12,8 V nominal, 4S) se trouve dans un cabanon non chauffé où la température tombe à −4 °C par une belle matinée ensoleillée. Que se passe-t-il si le régulateur tente de la CHARGER sans coupure basse température ?"
+options = [
+  "La batterie se recharge 20 % plus vite grâce au froid",
+  "Des ions lithium se déposent en lithium métallique (lithium plating / dendrites) sur l'anode, endommageant irréversiblement la capacité et la sécurité de la batterie",
+  "La tension nominale passe automatiquement de 3,2 V à 4,2 V par cellule",
+  "Rien du tout, seule la décharge est interdite sous 0 °C"
+]
+correct_index = 1
+explanation = "Charger une batterie LiFePO₄ (ou Li-ion) en dessous de 0 °C provoque le lithium plating (dépôt métallique irréversible détruisant les cellules). Une décharge modérée au froid reste possible, mais la CHARGE sous 0 °C doit impérativement être bloquée par le BMS ou par un local hors gel."
+
+[[questions]]
+id = "atel7-q6"
+kind = "choice"
+prompt = "Quelles sont les plages de tension exactes par cellule d'une batterie LiFePO₄ comparée à une batterie Li-ion classique (NMC/NCA) ?"
+options = [
+  "LiFePO₄ : 2,5 à 3,65 V (nominal 3,2 V) ; Li-ion NMC : 2,8–3,0 à 4,20 V (nominal 3,6–3,7 V)",
+  "LiFePO₄ : 3,0 à 4,20 V (nominal 3,7 V) ; Li-ion NMC : 2,0 à 2,4 V (nominal 2,0 V)",
+  "Elles ont exactement la même tension de fin de charge à 4,20 V et peuvent partager le même chargeur",
+  "LiFePO₄ : 1,2 à 1,5 V comme une pile rechargeable NiMH"
+]
+correct_index = 0
+explanation = "La LiFePO₄ fonctionne entre 2,5 V et 3,65 V (3,2 V nominal, 4S = 12,8 V) alors que la Li-ion NMC monte jusqu'à 4,20 V (3,6–3,7 V nominal). Leurs chargeurs et réglages BMS ne sont donc jamais interchangeables !"
+
+[[questions]]
+id = "atel7-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Si une batterie Li-ion souple (pouch) de powerbank ou de téléphone est gonflée comme un coussin, on peut la percer délicatement dehors avec une aiguille pour faire sortir le gaz puis la recharger."
+answer = false
+explanation = "Faux et extrêmement dangereux ! Percer une cellule lithium gonflée provoque un court-circuit interne immédiat, un jet de gaz inflammables/toxiques et un incendie violent. On ne la perce, n'écrase et ne recharge JAMAIS : on l'isole dehors dans un récipient ininflammable (sable sec) avant dépôt en filière batteries agréée."
+
+[[questions]]
+id = "atel7-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre logique et sûr les 4 étapes du dépannage d'une perceuse filaire 230 V qui ne tourne plus :"
+steps = [
+  "Débrancher physiquement la fiche 230 V du secteur et contrôler visuellement le cordon (surtout en sortie de presse-étoupe)",
+  "Ouvrir le carter hors tension et tester au multimètre en mode continuité (bip / Ω) le cordon secteur puis l'interrupteur gâchette",
+  "Contrôler l'usure et le coulissement libre des deux charbons (balais graphite, longueur minimale > 5–6 mm) ainsi que la propreté du collecteur",
+  "Remplacer la pièce défectueuse (cordon raccourci ou charbons neufs), refermer complètement le carter isolant avant tout essai sous 230 V"
+]
+explanation = "On travaille toujours hors tension en allant du plus simple et fréquent (cordon/presse-étoupe → interrupteur → charbons moteur) vers le plus complexe, sans jamais faire d'essai capot ouvert sous 230 V."

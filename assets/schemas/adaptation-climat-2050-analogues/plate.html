@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1120px; height: 560px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1120px; height: 560px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1120" data-height="560">
+<svg viewBox="0 0 1120 560" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="560" fill="url(#paper-bg)"/>
+  
+  <!-- Left: Latitude shift graph (Analogues climatiques +3°C 2050) -->
+  <rect x="18" y="18" width="525" height="524" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <!-- Stylized France hexagon contour -->
+  <path d="M 240 60 L 355 95 L 440 165 L 420 260 L 455 360 L 395 430 L 315 415 L 255 465 L 145 430 L 160 325 L 85 235 L 115 160 L 195 145 Z"
+        fill="#F2EBD9" stroke="#8C7A64" stroke-width="2"/>
+  <!-- Temperature gradient tint south -->
+  <path d="M 155 330 L 450 330 L 455 360 L 395 430 L 315 415 L 255 465 L 145 430 Z" fill="#F6DFD3" opacity="0.65"/>
+  <!-- Shift arrows: South -> North -->
+  <path d="M 210 230 C 205 180, 225 145, 250 105" fill="none" stroke="#A63F2B" stroke-width="3" marker-end="url(#arr-terra)"/>
+  <circle cx="210" cy="230" r="5" fill="#B67A22"/>
+  <circle cx="250" cy="100" r="5.5" fill="#A63F2B"/>
+  <rect x="52" y="74" width="175" height="44" rx="7" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="139" y="94" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7D2919">Lille / Paris 2050</text>
+  <text x="139" y="111" text-anchor="middle" class="sans" font-size="12.5" fill="#5C3B31">≈ Climat Tours / Bordeaux</text>
+
+  <path d="M 355 395 C 365 340, 365 295, 360 250" fill="none" stroke="#A63F2B" stroke-width="3" marker-end="url(#arr-terra)"/>
+  <circle cx="355" cy="395" r="5" fill="#B67A22"/>
+  <circle cx="360" cy="245" r="5.5" fill="#A63F2B"/>
+  <rect x="330" y="176" width="195" height="46" rx="7" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="427" y="196" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7D2919">Lyon / Dijon 2050</text>
+  <text x="427" y="214" text-anchor="middle" class="sans" font-size="12.5" fill="#5C3B31">≈ Climat Avignon / Nîmes</text>
+
+  <path d="M 190 420 C 185 375, 190 345, 200 315" fill="none" stroke="#B67A22" stroke-width="2.6" marker-end="url(#arr-ochre)"/>
+  <circle cx="190" cy="420" r="4.5" fill="#B67A22"/>
+  <circle cx="200" cy="310" r="5" fill="#A63F2B"/>
+  <rect x="32" y="286" width="150" height="44" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+  <text x="107" y="305" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7A4F10">Bordeaux 2050</text>
+  <text x="107" y="322" text-anchor="middle" class="sans" font-size="12.5" fill="#5C4422">≈ Séville / Valence</text>
+
+  <rect x="260" y="478" width="258" height="46" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="389" y="498" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">Remontée +300 à +500 km Nord</text>
+  <text x="389" y="516" text-anchor="middle" class="sans" font-size="12.5" fill="#2F5938">−200 à −400 h de froid hivernal (0–7 °C)</text>
+
+  <!-- Right: Chilling hours & Tree lifespan timeline + 4 levers -->
+  <rect x="562" y="18" width="540" height="252" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <!-- Bar chart: Chilling hours needed -->
+  <line x1="600" y1="226" x2="1075" y2="226" stroke="#8C7A64" stroke-width="1.6"/>
+  <line x1="600" y1="42" x2="600" y2="226" stroke="#8C7A64" stroke-width="1.6"/>
+  <text x="594" y="52" text-anchor="end" class="sans" font-size="11.5" fill="#5D4F42">1200 h</text>
+  <text x="594" y="114" text-anchor="end" class="sans" font-size="11.5" fill="#5D4F42">800 h</text>
+  <text x="594" y="172" text-anchor="end" class="sans" font-size="11.5" fill="#5D4F42">400 h</text>
+  <text x="594" y="228" text-anchor="end" class="sans" font-size="11.5" fill="#5D4F42">0 h</text>
+  <!-- Danger line 2050 South/Center -->
+  <line x1="600" y1="142" x2="1075" y2="142" stroke="#A63F2B" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="1070" y="135" text-anchor="end" class="sans" font-size="12" font-weight="700" fill="#A63F2B">Seuil froid 2050 plaines Sud (~600 h)</text>
+  <!-- Bars -->
+  <rect x="625" y="64" width="66" height="162" rx="5" fill="#E6B8AE" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="658" y="246" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#2D241C">Pommier</text>
+  <text x="658" y="260" text-anchor="middle" class="sans" font-size="11" fill="#7D2919">800–1200 h</text>
+
+  <rect x="714" y="88" width="66" height="138" rx="5" fill="#EED3A8" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="747" y="246" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#2D241C">Cerisier</text>
+  <text x="747" y="260" text-anchor="middle" class="sans" font-size="11" fill="#7A4F10">700–1000 h</text>
+
+  <rect x="803" y="148" width="66" height="78" rx="5" fill="#C7DFC9" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="836" y="246" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#2D241C">Abricotier</text>
+  <text x="836" y="260" text-anchor="middle" class="sans" font-size="11" fill="#2F5938">400–600 h</text>
+
+  <rect x="892" y="176" width="66" height="50" rx="5" fill="#A9CFAF" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="925" y="246" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#2D241C">Amandier</text>
+  <text x="925" y="260" text-anchor="middle" class="sans" font-size="11" fill="#2F5938">250–400 h</text>
+
+  <rect x="981" y="196" width="66" height="30" rx="5" fill="#8CC096" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="1014" y="246" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#2D241C">Figuier / Kaki</text>
+  <text x="1014" y="260" text-anchor="middle" class="sans" font-size="11" fill="#2F5938">100–250 h</text>
+
+  <!-- Bottom Right: 4 Adaptation Pillars Diagram -->
+  <rect x="562" y="286" width="540" height="256" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <rect x="582" y="306" width="242" height="100" rx="9" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="703" y="330" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#26482B">1 · Sol-éponge &amp; Ombre</text>
+  <text x="703" y="352" text-anchor="middle" class="sans" font-size="13" fill="#2D241C">+1 % humus = +150 m³ eau/ha</text>
+  <text x="703" y="372" text-anchor="middle" class="sans" font-size="13" fill="#2F5938">Voiles 30 % &amp; agroforesterie</text>
+  <text x="703" y="392" text-anchor="middle" class="sans" font-size="12.5" fill="#5D4F42">−6 à −10 °C au sol en juillet</text>
+
+  <rect x="840" y="306" width="242" height="100" rx="9" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.4"/>
+  <text x="961" y="330" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#25435A">2 · Eau intersaisonnière</text>
+  <text x="961" y="352" text-anchor="middle" class="sans" font-size="13" fill="#2D241C">Stocker l'hiver (+15 % pluie)</text>
+  <text x="961" y="372" text-anchor="middle" class="sans" font-size="13" fill="#3B5F7A">Cuves enterrées + noues</text>
+  <text x="961" y="392" text-anchor="middle" class="sans" font-size="12.5" fill="#5D4F42">Irriguer l'été (−30 % pluie)</text>
+
+  <rect x="582" y="422" width="242" height="100" rx="9" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+  <text x="703" y="446" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">3 · Essences d'avenir</text>
+  <text x="703" y="468" text-anchor="middle" class="sans" font-size="13" fill="#2D241C">Pistachier · Pacanier · Grenadier</text>
+  <text x="703" y="488" text-anchor="middle" class="sans" font-size="13" fill="#7A4F10">Patate douce · Sorgho · Pois chiche</text>
+  <text x="703" y="508" text-anchor="middle" class="sans" font-size="12.5" fill="#5D4F42">Doubler la saison d'hiver</text>
+
+  <rect x="840" y="422" width="242" height="100" rx="9" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="961" y="446" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7D2919">4 · Vigilance invasives</text>
+  <text x="961" y="468" text-anchor="middle" class="sans" font-size="13" fill="#2D241C">Punaise diabolique · Popillia</text>
+  <text x="961" y="488" text-anchor="middle" class="sans" font-size="13" fill="#A63F2B">Renouée (0 broyage !) · Ambroisie</text>
+  <text x="961" y="508" text-anchor="middle" class="sans" font-size="12.5" fill="#5D4F42">Filets mailles fines + prophylaxie</text>
+
+</svg>
+</body>
+</html>

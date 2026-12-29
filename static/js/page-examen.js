@@ -1,9 +1,105 @@
 import { escapeHtml } from "./app.js";
 
 const EXAM_BEST_KEY = "maraichage_exam_best_v1";
+const EXAM_TRACKS_BEST_KEY = "maraichage_exam_tracks_best_v2";
 const EXAM_NAME_KEY = "maraichage_exam_name_v1";
-const EXAM_LENGTH = 32;
-const passScoreFor = (total) => Math.ceil(Math.max(1, Number(total) || EXAM_LENGTH) * 0.8);
+
+const EXAM_TRACKS = [
+  {
+    id: "express",
+    shortLabel: "Express (32 q.)",
+    title: "Examen Express — « Maître du Sol Vivant »",
+    diplomaTitle: "Diplôme de Maîtrise",
+    diplomaSubtitle: "« Maître du Sol Vivant »",
+    length: 32,
+    modules: null, // All 32 modules (1/module)
+    badge: "32 modules",
+    desc: "1 question équilibrée par module sur les 32 modules du cours. Idéal pour un premier bilan complet en ~15 minutes.",
+    diplomaBody:
+      "Pour avoir validé avec succès l'Examen Express couvrant les <strong>32 modules</strong> et <strong>150 chapitres</strong> du programme : sol vivant, botanique, maraîchage 4 saisons, génétique paysanne, verger &amp; agrumes, vivrier, micro-ferme &amp; trésorerie, forêt, élevage paysan, pêche, cueillette, mycologie, artisanat, habitat, atelier et sécurité rurale.",
+  },
+  {
+    id: "grand",
+    shortLabel: "Grand Examen (64 q.)",
+    title: "Grand Examen Encyclopédique — « Grand Maître du Sol Vivant »",
+    diplomaTitle: "Grand Diplôme Encyclopédique",
+    diplomaSubtitle: "« Grand Maître du Sol Vivant »",
+    length: 64,
+    modules: null, // All 32 modules (2/module)
+    badge: "Épreuve intégrale",
+    desc: "L'épreuve reine : 2 questions tirées dans chacun des 32 modules (64 questions au total, seuil 52 / 64). Pour valider une maîtrise complète des 150 chapitres.",
+    diplomaBody:
+      "Pour avoir réussi le <strong>Grand Examen Encyclopédique (64 questions — 2 par module)</strong> couvrant l'intégralité des <strong>32 modules</strong> et <strong>150 chapitres</strong> de L'Atelier du Sol Vivant : agronomie, climat 2050, génétique, arboriculture, vivrier, économie agricole, forêt, élevage, savoir-faire, écoconstruction, électronique, sécurité incendie/OLD et gouvernance collective.",
+  },
+  {
+    id: "spec-maraichage",
+    shortLabel: "Spé. Maraîchage (20 q.)",
+    title: "Diplôme de Spécialité — Maraîchage Bio-Intensif & Sol Vivant",
+    diplomaTitle: "Diplôme de Spécialité",
+    diplomaSubtitle: "« Spécialiste Maraîchage Bio-Intensif & Sol Vivant »",
+    length: 20,
+    modules: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 18, 19, 20, 21, 22],
+    badge: "Cycles 1–3 · Potager & Pro",
+    desc: "Sol vivant, planches permanentes, semis, pépinière, greffage, serre bioclimatique, génétique paysanne, climat 2050, micro-ferme, BFR et commercialisation.",
+    diplomaBody:
+      "Pour avoir validé la spécialité <strong>Maraîchage Bio-Intensif &amp; Sol Vivant</strong> (Modules 1 à 15 et 18 à 22) : pédologie, outillage manuel, rotations, pépinière, biocontrôle, serre froide et bioclimatique, génétique paysanne, climat 2050, pilotage financier (BFR/EBE) et commercialisation en circuits courts.",
+  },
+  {
+    id: "spec-verger",
+    shortLabel: "Spé. Verger & Vivrier (20 q.)",
+    title: "Diplôme de Spécialité — Verger, Vigne, Vivrier & Forêt",
+    diplomaTitle: "Diplôme de Spécialité",
+    diplomaSubtitle: "« Spécialiste Verger, Vivrier & Agroforesterie »",
+    length: 20,
+    modules: [15, 16, 17, 18, 24],
+    badge: "Arbres & Calories",
+    desc: "Porte-greffes, taille douce, greffage ligneux, vigne PIWI, agrumes/olivier, jardin-forêt, céréales, légumineuses, nutrition hivernale, haies, trognes et hydrologie.",
+    diplomaBody:
+      "Pour avoir validé la spécialité <strong>Verger, Vivrier &amp; Agroforesterie</strong> (Modules 15, 16, 17, 18 et 24) : arboriculture fruitière bio, taille et greffage, viticulture naturelle, agrumes et olivier, autonomie calorique et micronutritionnelle (nixtamalisation), cultures spécialisées, forêt paysanne et gestion hydrologique.",
+  },
+  {
+    id: "spec-elevage",
+    shortLabel: "Spé. Élevage & Pêche (20 q.)",
+    title: "Diplôme de Spécialité — Élevage Paysan, Apiculture & Pêche",
+    diplomaTitle: "Diplôme de Spécialité",
+    diplomaSubtitle: "« Spécialiste Élevage Paysan & Apiculture »",
+    length: 20,
+    modules: [24, 25],
+    badge: "Cycle 4 · Animaux",
+    desc: "Fumiers, basse-cour, volailles rustiques, ruminants, porc plein air, chiens de troupeau, apiculture, reproduction, réglementation sanitaire et pêche durable.",
+    diplomaBody:
+      "Pour avoir validé la spécialité <strong>Élevage Paysan, Apiculture &amp; Pêche Durable</strong> (Modules 24 et 25) : conduite sanitaire et bien-être des volailles et ruminants, pâturage tournant, apiculture et lutte anti-Varroa, chiens de travail, gestion d'étang, protocole ikejime et cadres réglementaires agricoles.",
+  },
+  {
+    id: "spec-savoirfaire",
+    shortLabel: "Spé. Cueillette & Artisanat (20 q.)",
+    title: "Diplôme de Spécialité — Cueillette, Cuisine & Artisanat Rural",
+    diplomaTitle: "Diplôme de Spécialité",
+    diplomaSubtitle: "« Spécialiste Savoir-Faire, Conserves & Artisanat »",
+    length: 20,
+    modules: [10, 23, 27, 28],
+    badge: "Transformation & Mains",
+    desc: "Lactofermentation, stérilisation pH 4,6, four à pain, fumage, laiterie, levain, cueillette sauvage, mycologie sûre, herboristerie galénique, vannerie, couture, bois & métal.",
+    diplomaBody:
+      "Pour avoir validé la spécialité <strong>Savoir-Faire Alimentaires, Cueillette &amp; Artisanat</strong> (Modules 10, 23, 27 et 28) : sécurité pH 4,6, fermentations, four à bois et fumage à froid, fromagerie, levain, botanique et mycologie sûres, galénique, droguerie chimique, vannerie, couture/cuir et atelier bois/métal manuel.",
+  },
+  {
+    id: "spec-habitat",
+    shortLabel: "Spé. Habitat & Sécurité (20 q.)",
+    title: "Diplôme de Spécialité — Habitat Autonome, Atelier & Sécurité",
+    diplomaTitle: "Diplôme de Spécialité",
+    diplomaSubtitle: "« Spécialiste Habitat Autonome, Atelier & Sécurité »",
+    length: 20,
+    modules: [26, 29, 30, 31, 32],
+    badge: "Cycle 5 · Bâti & Résilience",
+    desc: "Feu & bois sec, solaire DC/AC, eau/phytoépuration, écoconstruction, chaux & couverture, électronique & BMS LiFePO₄, DTU 24.1, OLD 50 m, secours PSC et collectif.",
+    diplomaBody:
+      "Pour avoir validé la spécialité <strong>Habitat Autonome, Atelier &amp; Sécurité Rurale</strong> (Modules 26 et 29 à 32) : énergie sobre, hydraulique, phytoépuration, isolation perspirante, maçonnerie chaux et toiture, réparation électronique et sécurité LiFePO₄/BMS, fumisterie DTU 24.1, défense feux de forêt OLD, premiers secours et résilience collective.",
+  },
+];
+
+const TRACK_BY_ID = Object.fromEntries(EXAM_TRACKS.map((t) => [t.id, t]));
+const passScoreFor = (total) => Math.ceil(Math.max(1, Number(total) || 32) * 0.8);
 
 function shuffle(arr) {
   const copy = arr.slice();
@@ -20,8 +116,14 @@ function getModuleNumber(q) {
   return Number.isFinite(n) ? n : 1;
 }
 
-function pickBalancedExamQuestions(bank) {
-  const eligible = bank.filter((q) => q.kind === "choice" || q.kind === "boolean");
+function pickBalancedExamQuestions(bank, track) {
+  const allowedMods = Array.isArray(track.modules) ? new Set(track.modules) : null;
+  const eligible = bank.filter((q) => {
+    if (q.kind !== "choice" && q.kind !== "boolean") return false;
+    if (allowedMods && !allowedMods.has(getModuleNumber(q))) return false;
+    return true;
+  });
+
   const byModule = new Map();
   for (const q of eligible) {
     const mod = getModuleNumber(q);
@@ -29,25 +131,27 @@ function pickBalancedExamQuestions(bank) {
     byModule.get(mod).push(q);
   }
 
-  // Shuffle questions inside each module once
   const queues = new Map();
   for (const [mod, list] of byModule.entries()) {
     queues.set(mod, shuffle(list));
   }
 
   const chosen = [];
-  const target = Math.min(EXAM_LENGTH, eligible.length);
+  const target = Math.min(track.length, eligible.length);
   const modules = Array.from(queues.keys()).sort((a, b) => a - b);
 
-  // Round 1: pick 1 question from every module so all 32 modules are covered
-  for (const mod of modules) {
-    const list = queues.get(mod);
-    if (list && list.length > 0 && chosen.length < target) {
-      chosen.push(list.shift());
+  // Round 1 (+ Round 2 for 64q): cover every target module evenly first
+  const minRounds = target >= modules.length * 2 ? 2 : 1;
+  for (let r = 0; r < minRounds; r++) {
+    for (const mod of modules) {
+      const list = queues.get(mod);
+      if (list && list.length > 0 && chosen.length < target) {
+        chosen.push(list.shift());
+      }
     }
   }
 
-  // Round 2+: fill remaining slots evenly via round-robin across shuffled modules
+  // Remaining slots via shuffled round-robin
   let added = true;
   while (chosen.length < target && added) {
     added = false;
@@ -64,33 +168,51 @@ function pickBalancedExamQuestions(bank) {
   return shuffle(chosen);
 }
 
-function loadBestExam() {
+function loadTrackBests() {
+  const map = {};
   try {
-    const raw = JSON.parse(localStorage.getItem(EXAM_BEST_KEY) || "null");
-    if (!raw || typeof raw !== "object") return null;
-    const score = Number(raw.score);
-    const total = Number(raw.total);
-    if (!Number.isFinite(score) || !Number.isFinite(total) || total <= 0) return null;
-    return { score, total, date: typeof raw.date === "string" ? raw.date : "" };
-  } catch {
-    return null;
-  }
-}
-
-function saveBestExam(entry) {
-  try {
-    const prev = loadBestExam();
-    if (!prev || entry.score >= prev.score) {
-      localStorage.setItem(EXAM_BEST_KEY, JSON.stringify(entry));
+    const rawV2 = JSON.parse(localStorage.getItem(EXAM_TRACKS_BEST_KEY) || "{}");
+    if (rawV2 && typeof rawV2 === "object") {
+      Object.assign(map, rawV2);
     }
   } catch {}
+  // Migrate legacy v1 express score if present
+  if (!map.express) {
+    try {
+      const legacy = JSON.parse(localStorage.getItem(EXAM_BEST_KEY) || "null");
+      if (legacy && Number.isFinite(Number(legacy.score)) && Number(legacy.total) > 0) {
+        map.express = {
+          score: Number(legacy.score),
+          total: Number(legacy.total),
+          date: typeof legacy.date === "string" ? legacy.date : "",
+        };
+      }
+    } catch {}
+  }
+  return map;
+}
+
+function saveTrackBest(trackId, entry) {
+  const map = loadTrackBests();
+  const prev = map[trackId];
+  const prevPct = prev && prev.total > 0 ? prev.score / prev.total : -1;
+  const nextPct = entry.total > 0 ? entry.score / entry.total : 0;
+  if (!prev || nextPct >= prevPct) {
+    map[trackId] = entry;
+    try {
+      localStorage.setItem(EXAM_TRACKS_BEST_KEY, JSON.stringify(map));
+      if (trackId === "express" || trackId === "grand") {
+        localStorage.setItem(EXAM_BEST_KEY, JSON.stringify(entry));
+      }
+    } catch {}
+  }
 }
 
 function getMention(score, total) {
   const pct = total > 0 ? (score / total) * 100 : 0;
   if (pct >= 93) return "Mention Très Bien avec félicitations";
   if (pct >= 86) return "Mention Bien";
-  if (pct >= 80) return "Certifié — Maître du Sol Vivant";
+  if (pct >= 80) return "Certifié — Validation officielle";
   return "En progression";
 }
 
@@ -125,10 +247,11 @@ function formatTodayFr(isoDate) {
     defaultName = localStorage.getItem(EXAM_NAME_KEY) || defaultName;
   } catch {}
 
+  let selectedTrackId = "express";
   let mode = "intro"; // "intro" | "running" | "results"
   let questions = [];
   let index = 0;
-  let answers = []; // { q, ok, pickedLabel, correctLabel }
+  let answers = [];
   let recipientName = defaultName;
   let showOnlySavedDiploma = false;
 
@@ -149,8 +272,13 @@ function formatTodayFr(isoDate) {
   let currentOptions = [];
   let currentPicked = null;
 
+  function currentTrack() {
+    return TRACK_BY_ID[selectedTrackId] || EXAM_TRACKS[0];
+  }
+
   function startExam() {
-    questions = pickBalancedExamQuestions(bank);
+    const track = currentTrack();
+    questions = pickBalancedExamQuestions(bank, track);
     if (questions.length === 0) return;
     index = 0;
     answers = [];
@@ -161,7 +289,7 @@ function formatTodayFr(isoDate) {
     render();
   }
 
-  function renderDiplomaBlock(score, total, dateIso) {
+  function renderDiplomaBlock(track, score, total, dateIso) {
     const displayName = (recipientName || "").trim() || "Jardinier·ère du Sol Vivant";
     const mention = getMention(score, total);
     const pct = Math.round((score / Math.max(1, total)) * 100);
@@ -174,7 +302,7 @@ function formatTodayFr(isoDate) {
         <button type="button" class="btn btn-primary" id="print-diploma-btn">Imprimer / Enregistrer en PDF (A4)</button>
       </div>
 
-      <article class="diploma-card" id="diploma-card" aria-label="Diplôme Maître du Sol Vivant">
+      <article class="diploma-card" id="diploma-card" aria-label="${escapeHtml(track.diplomaTitle)}">
         <div class="diploma-inner">
           <div class="diploma-seal" aria-hidden="true">
             <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
@@ -183,14 +311,12 @@ function formatTodayFr(isoDate) {
               <path d="M32 45V24M32 33c-7-1-11-6-11-12 7 0 11 4 11 12Zm0-4c7-1 11-6 11-12-7 0-11 4-11 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </div>
-          <p class="diploma-eyebrow">L'Atelier du Sol Vivant · Cours complet de maraîchage biologique manuel</p>
-          <h2 class="diploma-title">Diplôme de Maîtrise</h2>
-          <p class="diploma-subtitle">« Maître du Sol Vivant »</p>
+          <p class="diploma-eyebrow">L'Atelier du Sol Vivant · Cours complet de maraîchage biologique &amp; autonomie</p>
+          <h2 class="diploma-title">${escapeHtml(track.diplomaTitle)}</h2>
+          <p class="diploma-subtitle">${escapeHtml(track.diplomaSubtitle)}</p>
           <p class="diploma-lead">Décerné avec honneur à</p>
           <p class="diploma-recipient" id="diploma-recipient-display">${escapeHtml(displayName)}</p>
-          <p class="diploma-body">
-            Pour avoir validé avec succès le Grand Examen Final couvrant les <strong>32 modules</strong> et <strong>131 chapitres</strong> du programme : pédologie vivante, botanique, semis &amp; pépinière, arboriculture &amp; viticulture bio, jardin-forêt, cultures vivrières &amp; autonomie calorique, greffage, biocontrôle fondé sur les preuves, micro-ferme, foncier &amp; droit rural, forêt, clôtures &amp; hydrologie, élevage paysan &amp; reproduction, cueillette &amp; mycologie sûre, artisanat utilitaire, habitat autonome &amp; phytoépuration, atelier pratique, résilience de crise et vie collective.
-          </p>
+          <p class="diploma-body">${track.diplomaBody}</p>
           <div class="diploma-meta">
             <div><span>Score obtenu</span><strong>${score} / ${total} (${pct} %)</strong></div>
             <div><span>Distinction</span><strong>${escapeHtml(mention)}</strong></div>
@@ -230,23 +356,49 @@ function formatTodayFr(isoDate) {
   }
 
   function render() {
-    const best = loadBestExam();
+    const track = currentTrack();
+    const bestMap = loadTrackBests();
+    const best = bestMap[track.id] || null;
+    const passReq = passScoreFor(track.length);
 
     if (mode === "intro") {
+      const earnedCount = EXAM_TRACKS.filter((t) => {
+        const b = bestMap[t.id];
+        return b && b.score >= passScoreFor(b.total);
+      }).length;
+
       mount.innerHTML = `
         <div class="exam-intro-card no-print">
-          <div class="exam-rules-grid">
-            <div class="exam-rule"><strong>32 questions</strong><span>1 question par module (32 modules)</span></div>
-            <div class="exam-rule"><strong>Seuil : 26 / 32</strong><span>80 % requis pour obtenir le diplôme</span></div>
-            <div class="exam-rule"><strong>PDF A4 imprimable</strong><span>Certificat nominatif « Maître du Sol Vivant »</span></div>
+          <div class="lab-header" style="margin-bottom:.75rem;">
+            <div>
+              <p class="eyebrow" style="margin:0 0 .2rem;">Choisissez votre épreuve (${earnedCount} / ${EXAM_TRACKS.length} diplômes validés sur cet appareil)</p>
+              <h2 style="margin:0;">${escapeHtml(track.title)}</h2>
+            </div>
           </div>
+
+          <div class="choice-pills" role="group" aria-label="Choix du mode d'examen" style="margin-bottom:1rem;">
+            ${EXAM_TRACKS.map((t) => {
+              const b = bestMap[t.id];
+              const ok = b && b.score >= passScoreFor(b.total);
+              return `<button type="button" class="pill-btn ${t.id === selectedTrackId ? "is-active" : ""}" data-exam-track="${t.id}" aria-pressed="${t.id === selectedTrackId ? "true" : "false"}">${ok ? "✓ " : ""}${escapeHtml(t.shortLabel)}</button>`;
+            }).join("")}
+          </div>
+
+          <p style="margin:0 0 1rem;color:var(--ink-soft);">${escapeHtml(track.desc)}</p>
+
+          <div class="exam-rules-grid">
+            <div class="exam-rule"><strong>${track.length} questions</strong><span>${escapeHtml(track.badge)}</span></div>
+            <div class="exam-rule"><strong>Seuil : ${passReq} / ${track.length}</strong><span>80 % requis pour obtenir le diplôme</span></div>
+            <div class="exam-rule"><strong>PDF A4 imprimable</strong><span>${escapeHtml(track.diplomaSubtitle)}</span></div>
+          </div>
+
           ${
             best
-              ? `<p class="exam-best-pill">Meilleur score enregistré sur cet appareil : <strong>${best.score} / ${best.total}</strong> (${escapeHtml(getMention(best.score, best.total))}) le ${escapeHtml(formatTodayFr(best.date))}</p>`
+              ? `<p class="exam-best-pill">Meilleur score sur cette épreuve : <strong>${best.score} / ${best.total}</strong> (${escapeHtml(getMention(best.score, best.total))}) le ${escapeHtml(formatTodayFr(best.date))}</p>`
               : ""
           }
           <div class="exam-intro-actions">
-            <button type="button" class="btn btn-primary" id="start-exam-btn">Commencer l'examen (32 questions)</button>
+            <button type="button" class="btn btn-primary" id="start-exam-btn">Commencer l'épreuve (${track.length} questions)</button>
             ${
               best && best.score >= passScoreFor(best.total)
                 ? `<button type="button" class="btn btn-secondary" id="view-saved-diploma-btn">Afficher / Imprimer mon diplôme</button>`
@@ -256,11 +408,18 @@ function formatTodayFr(isoDate) {
         </div>
         ${
           showOnlySavedDiploma && best && best.score >= passScoreFor(best.total)
-            ? renderDiplomaBlock(best.score, best.total, best.date)
+            ? renderDiplomaBlock(track, best.score, best.total, best.date)
             : ""
         }
       `;
 
+      mount.querySelectorAll("[data-exam-track]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          selectedTrackId = btn.dataset.examTrack;
+          showOnlySavedDiploma = false;
+          render();
+        });
+      });
       document.getElementById("start-exam-btn")?.addEventListener("click", startExam);
       document.getElementById("view-saved-diploma-btn")?.addEventListener("click", () => {
         showOnlySavedDiploma = true;
@@ -280,7 +439,7 @@ function formatTodayFr(isoDate) {
       mount.innerHTML = `
         <div class="exam-q-card">
           <div class="exam-progress-head">
-            <span class="tag tag-ok">Question ${index + 1} / ${questions.length}</span>
+            <span class="tag tag-ok">${escapeHtml(track.shortLabel)} · Question ${index + 1} / ${questions.length}</span>
             <span class="tag tag-muted">Module ${modNum} · Ch. ${escapeHtml(q.chapter_number || "")}</span>
             <span class="exam-score-live">Score actuel : <strong>${scoreSoFar}</strong></span>
           </div>
@@ -332,7 +491,7 @@ function formatTodayFr(isoDate) {
                   }</button>`
                 : ""
             }
-            <button type="button" class="btn btn-secondary" id="exam-quit-btn">Abandonner</button>
+            <button type="button" class="btn btn-secondary" id="exam-quit-btn">Changer d'épreuve</button>
           </div>
         </div>
       `;
@@ -363,7 +522,7 @@ function formatTodayFr(isoDate) {
           render();
         } else {
           const score = answers.filter((a) => a.ok).length;
-          saveBestExam({ score, total: questions.length, date: new Date().toISOString() });
+          saveTrackBest(track.id, { score, total: questions.length, date: new Date().toISOString() });
           mode = "results";
           render();
         }
@@ -376,7 +535,6 @@ function formatTodayFr(isoDate) {
       return;
     }
 
-    // Results screen
     const total = answers.length;
     const score = answers.filter((a) => a.ok).length;
     const passThreshold = passScoreFor(total);
@@ -392,18 +550,19 @@ function formatTodayFr(isoDate) {
             <span>/ ${total}</span>
           </div>
           <div>
-            <p class="eyebrow">${passed ? "Certification validée !" : "Encore un petit effort !"}</p>
+            <p class="eyebrow">${escapeHtml(track.title)} · ${passed ? "Certification validée !" : "Encore un petit effort !"}</p>
             <h2>${escapeHtml(getMention(score, total))}</h2>
             <p>${
               passed
-                ? "Bravo ! Vous maîtrisez l'ensemble du programme de maraîchage biologique manuel. Personnalisez votre nom ci-dessous et imprimez ou enregistrez votre diplôme A4."
+                ? `Bravo ! Vous avez validé ${track.diplomaSubtitle}. Personnalisez votre nom ci-dessous et imprimez ou enregistrez votre diplôme A4.`
                 : `Vous avez obtenu ${score} / ${total}. Le diplôme est débloqué à partir de ${passThreshold} / ${total} (80 %). Révisez les chapitres signalés ci-dessous puis retentez votre chance !`
             }</p>
           </div>
         </div>
 
         <div class="exam-intro-actions">
-          <button type="button" class="btn btn-primary" id="retry-exam-btn">Repasser un nouvel examen (30 nouvelles questions)</button>
+          <button type="button" class="btn btn-primary" id="retry-exam-btn">Repasser cette épreuve (${track.length} nouvelles questions)</button>
+          <button type="button" class="btn btn-secondary" id="switch-exam-btn">Choisir une autre certification</button>
           <a class="btn btn-secondary" href="/carnet">Retour au carnet de bord</a>
         </div>
 
@@ -428,10 +587,14 @@ function formatTodayFr(isoDate) {
         }
       </div>
 
-      ${passed ? renderDiplomaBlock(score, total, todayIso) : ""}
+      ${passed ? renderDiplomaBlock(track, score, total, todayIso) : ""}
     `;
 
     document.getElementById("retry-exam-btn")?.addEventListener("click", startExam);
+    document.getElementById("switch-exam-btn")?.addEventListener("click", () => {
+      mode = "intro";
+      render();
+    });
     if (passed) bindDiplomaEvents();
   }
 

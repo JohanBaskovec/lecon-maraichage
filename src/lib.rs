@@ -205,6 +205,7 @@ pub fn build_router(state: AppState) -> Router {
         .route("/fruits", get(routes::pages::fruits))
         .route("/animaux", get(routes::pages::animals))
         .route("/plantes-sauvages", get(routes::pages::wild_plants))
+        .route("/champignons", get(routes::pages::mushrooms))
         .route("/diagnostic", get(routes::pages::diagnostic))
         .route("/fiches", get(routes::pages::sheets))
         .route("/bases-sciences", get(routes::pages::bases_sciences))

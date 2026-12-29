@@ -1,0 +1,95 @@
+title = "Contrôle du chapitre 22.5 — Commercialisation (étal, AMAP, chefs) & main-d'œuvre légale (Entraide, WWOOFing, TESA)"
+intro = "Huit questions concrètes pour optimiser la rentabilité de vos débouchés directs, pérenniser une AMAP et recruter ou collaborer en toute conformité juridique."
+
+[[questions]]
+id = "fonc5-q1"
+kind = "choice"
+image = "etal-marche-amap-equipe-ferme.webp"
+prompt = "Sur un étal de marché maraîcher en fin de matinée (vers 11 h 30), quel geste simple préserve l'attractivité commerciale et limite les invendus ?"
+options = [
+  "Laisser les derniers légumes éparpillés au fond de grandes caisses sur toute la longueur du stand pour occuper l'espace",
+  "Transvaser les volumes restants dans des demi-caisses ou resserrer physiquement l'étal pour maintenir un effet d'abondance et des contrastes de couleurs jusqu'à la fermeture",
+  "Retirer toutes les ardoises de prix pour inciter les clients à négocier",
+  "Regrouper tous les légumes verts d'un côté et retirer la balance homologuée"
+]
+correct_index = 1
+explanation = "Des caisses presque vides envoient un signal inconscient de « fin de stock abîmé ». Resserrer l'étal, utiliser des demi-caisses inclinées à 25–30° et garder des couleurs contrastées maintient l'effet d'abondance jusqu'à la fin du marché."
+
+[[questions]]
+id = "fonc5-q2"
+kind = "choice"
+image = "etal-marche-amap-equipe-ferme.webp"
+prompt = "Dans le fonctionnement juridique conforme d'une AMAP en France, comment doit être structurée la relation financière ?"
+options = [
+  "L'association AMAP achète en gros les légumes au producteur puis les revend avec une marge de 20 % à ses adhérents",
+  "Chaque amapien signe un contrat d'engagement direct avec le producteur et règle ses paniers directement à l'ordre de la ferme (sans achat-revente par l'association)",
+  "Le maraîcher doit obligatoirement compléter les paniers avec des légumes achetés au grossiste en cas de grêle",
+  "Le paiement se fait uniquement en espèces à la fin de l'année sans contrat écrit"
+]
+correct_index = 1
+explanation = "Une vraie AMAP repose sur un contrat direct producteur–mangeur avec prépaiement et partage des aléas climatiques : l'association ne joue aucun rôle commercial d'achat-revente."
+
+[[questions]]
+id = "fonc5-q3"
+kind = "choice"
+prompt = "Quel est le délai légal maximal de paiement autorisé par le Code de commerce (art. L443-1) lorsqu'un maraîcher vend des légumes frais périssables à un restaurateur ?"
+options = [
+  "90 jours fin de mois",
+  "30 jours après la fin de la décade de livraison",
+  "120 jours après la clôture de la saison d'été",
+  "Aucun délai légal n'existe pour les denrées agricoles"
+]
+correct_index = 1
+explanation = "Pour les produits alimentaires périssables (légumes frais), l'article L443-1 du Code de commerce plafonne strictement le délai de paiement à 30 jours après la fin de la décade de livraison."
+
+[[questions]]
+id = "fonc5-q4"
+kind = "choice"
+prompt = "Qui peut légalement bénéficier du cadre de l'entraide agricole défini par l'article L325-1 du Code rural ?"
+options = [
+  "Tout ami, voisin salarié de bureau ou client de l'AMAP venu donner un coup de main régulier contre des paniers de légumes",
+  "Uniquement des agriculteurs chefs d'exploitation entre eux, dans le cadre d'échanges gratuits et réciproques de travail ou de matériel",
+  "Toute personne de passage hébergée en camping-car sur le terrain de la ferme",
+  "Les stagiaires sans convention pendant les vacances scolaires"
+]
+correct_index = 1
+explanation = "L'entraide agricole (art. L325-1 à L325-3 CRPM) est STRICTEMENT réservée aux agriculteurs entre eux, à titre gratuit et réciproque. Un non-agriculteur rémunéré en légumes ou travaillant régulièrement sous vos ordres n'entre jamais dans ce cadre !"
+
+[[questions]]
+id = "fonc5-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Accueillir un WWOOFer sur une ferme commerciale en lui imposant des horaires fixes (7 h–15 h) et des tâches productives quotidiennes pour remplacer un salarié saisonnier, en échange du gîte et des repas, expose à une requalification en travail dissimulé."
+answer = true
+explanation = "Vrai ! Le gîte et le couvert constituent juridiquement une rémunération en nature. Combinés à une prestation productive et un lien de subordination (horaires/rendement imposés), ils caractérisent un contrat de travail dissimulé lourdement sanctionné par la MSA et l'Inspection du travail."
+
+[[questions]]
+id = "fonc5-q6"
+kind = "choice"
+prompt = "Quel est le principal atout du dispositif TESA simplifié de la MSA couplé à l'exonération TO-DE pour embaucher un saisonnier agricole au pic de l'été ?"
+options = [
+  "Il dispense totalement de payer le SMIC au salarié saisonnier",
+  "Un seul formulaire en ligne remplace 11 formalités (DPAE, contrat, paie, DSN, attestation France Travail…) et réduit quasi totalement les cotisations patronales jusqu'à 1,25 SMIC (coût total ≈ 13,50–14,50 €/h)",
+  "Il permet de déclarer le salarié uniquement deux semaines après la fin de son contrat",
+  "Il est réservé exclusivement aux exploitations céréalières de plus de 200 hectares"
+]
+correct_index = 1
+explanation = "Le TESA simplifié (pour CDD ≤ 3 mois en entreprise < 20 salariés) regroupe 11 formalités en 5 minutes en ligne, et l'exonération TO-DE (Travailleurs Occasionnels – Demandeurs d'Emploi, jusqu'à 119 j/an/salarié) rend l'embauche saisonnière légale très accessible."
+
+[[questions]]
+id = "fonc5-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour un stage agricole encadré par une convention tripartite (ex. BPREA ou BTSA), la gratification minimale légale devient obligatoire dès que la durée du stage dépasse 2 mois (plus de 44 jours ou 308 heures sur l'année scolaire)."
+answer = true
+explanation = "Vrai ! En France, tout stage dépassant 2 mois (soit > 44 jours ou > 308 heures, consécutifs ou non sur une même année d'enseignement) ouvre droit à une gratification minimale obligatoire (15 % du plafond horaire Sécurité sociale, soit ~4,35–4,50 €/h net)."
+
+[[questions]]
+id = "fonc5-q8"
+kind = "order"
+prompt = "Classez dans l'ordre chronologique légal et pratique les 4 étapes pour embaucher un saisonnier agricole en juillet via le TESA simplifié :"
+steps = [
+  "Créer son compte employeur sur le portail MSA et préparer le Registre Unique du Personnel ainsi que le DUERP",
+  "Saisir le volet embauche TESA en ligne (avec option TO-DE) AVANT la première minute de travail et faire signer le contrat généré",
+  "Réaliser un briefing clair des standards de récolte/ergonomie au champ et noter précisément les heures effectuées chaque jour",
+  "Déclarer les heures en fin de mois/contrat sur le portail TESA pour éditer automatiquement la fiche de paie (dont 10 % congés payés), le certificat de travail et l'attestation France Travail"
+]
+explanation = "La règle absolue est que la déclaration TESA (valant DPAE) soit toujours enregistrée AVANT la prise de poste — jamais après coup ni pour une « journée d'essai gratuite » !"

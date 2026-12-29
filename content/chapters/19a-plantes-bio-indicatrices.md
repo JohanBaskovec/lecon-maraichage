@@ -11,6 +11,12 @@ Les travaux de botanique écologique (notamment les **indices d'Ellenberg** en E
 3. **Ne jamais confondre l'état de surface (0–10 cm) et le sous-sol (30–80 cm)** : le grand plantain et le mouron blanc racontent ce qui se passe dans les **5 premiers centimètres** ; la prêle, le chardon et le liseron plongent leurs rhizomes ou racines drageonnantes à **50–150 cm** et révèlent la nature du sous-sol profond !
 4. **Toujours croiser avec le terrain** : une plante bio-indicatrice pose une **hypothèse rapide et gratuite** ; on la confirme toujours par un **test bêche VESS** (voir [Chapitre 20.2](/cours/microbiologie-sol-test-vess)), un test pH ou une analyse de laboratoire (voir [Chapitre 11.2](/cours/passer-au-micro-maraichage)).
 
+:::attention Trois erreurs d'interprétation (et une confusion toxique !) à éviter
+- **Diagnostiquer sur une plante isolée** : seul un **cortège d'au moins 3 espèces** couvrant `≥ 20–30 %` d'une zone révèle un véritable déséquilibre du sol.
+- **Mélanger surface et sous-sol** : plantain et mouron lisent les `0–10 cm`, tandis que prêle, chardon et liseron sondent les couches profondes (`50–150 cm`) — et la prêle signale l'eau profonde, **pas** l'acidité !
+- **Attention cueillette** : ne confondez jamais le **mouron blanc** comestible (*Stellaria media*, fleurs blanches fendues, ligne de poils sur la tige) avec le **mouron rouge ou bleu** (*Lysimachia arvensis*, tige carrée sans poils), **toxique** !
+:::
+
 {{schema:bio-indicatrices}}
 
 ## 2. Atlas visuel & pratique des 12 plantes bio-indicatrices majeures du potager
@@ -42,5 +48,16 @@ Avant de créer un nouveau potager (ou chaque printemps pour suivre l'évolution
 1. **Parcourez la parcelle avant de tondre** et notez les **3 à 5 espèces spontanées les plus abondantes** (pas les raretés isolées !).
 2. **Séparez les zones distinctes** : le bas de pente (où l'eau s'accumule → renoncule, prêle) ne raconte pas la même histoire que le haut de parcelle sec et caillouteux (piloselle, thym, coquelicot).
 3. **Observez l'évolution d'année en année** : voir reculer plantain, renoncule et rumex au profit du **mouron blanc** et du **trèfle blanc** au bout de 2 saisons de planches permanentes paillées est la plus belle preuve vivante que votre sol renaît !
+
+:::terrain Le carnet photo de printemps pour suivre la renaissance de votre sol
+Chaque année début avril, **avant la première tonte**, prenez 3 photos de vos zones distinctes (haut sec, planches centrales, bas de pente) et notez les **3 à 5 espèces majoritaires**. Croisez aussitôt votre relevé avec un **test bêche VESS** et un test pH : si plantain et renoncule reculent au profit du mouron blanc en deux saisons, vos planches permanentes tiennent toutes leurs promesses !
+:::
+
+:::retenir Lire la flore bio-indicatrice avec rigueur scientifique
+- **Règle du cortège** : toujours lire **au moins 3 espèces** couvrant `≥ 20–30 %` d'une zone, jamais une plante isolée.
+- **Compaction & eau** : grand plantain (tassement surface), renoncule rampante + rumex (engorgement/tassement), prêle (eau profonde, indifférente au pH).
+- **pH & perturbation** : petite oseille + fougère aigle (`pH < 5,5`), coquelicot + moutarde des champs (calcaire retourné), ortie + chénopode (excès d'azote disponible).
+- **Sol vivant équilibré** : la dominance du **mouron blanc** (*Stellaria media*) signe une terre meuble, humifère et aérée — toujours à confirmer par VESS/pH !
+:::
 
 {{widget:atelier-bio-indicatrices|Atlas pratique : lire la flore bio-indicatrice avec rigueur scientifique}}

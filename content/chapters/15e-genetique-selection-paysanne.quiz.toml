@@ -1,0 +1,100 @@
+title = "Contrôle du chapitre 15.5 — Génétique pratique du jardinier, dé-hybridation F1, croisements & landraces"
+intro = "Huit questions pratiques sur les lois de Mendel (Punnett 3:1 et 9:3:3:1), la dé-hybridation F1→F7, la pollinisation manuelle des courges et tomates, la création de landraces et l'effectif minimal anti-consanguinité."
+
+[[questions]]
+id = "genetique-q1"
+kind = "choice"
+image = "genetique-pollinisation-selection-paysanne.webp"
+prompt = "En observant la pollinisation manuelle contrôlée d'une courge (Cucurbita), pourquoi faut-il ligaturer les boutons floraux mâles et femelles la VEILLE au soir puis polliniser dès l'AUBE (6 h 30 – 9 h) ?"
+options = [
+  "Parce que le pollen de courge ne se forme qu'à minuit",
+  "Pour empêcher les abeilles et bourdons d'apporter du pollen étranger dès l'ouverture matinale, tout en profitant de la pleine viabilité du pollen avant la chaleur",
+  "Parce que la fleur femelle reste ouverte 10 jours d'affilée",
+  "Pour croiser une courgette (C. pepo) avec un potimarron (C. maxima)"
+]
+correct_index = 1
+explanation = "Une fleur de courge ne s'ouvre qu'une seule matinée : fermer les boutons prêts la veille au soir garantit zéro contamination par les insectes, et polliniser tôt le matin (avec 2–3 fleurs mâles) assure une fécondation optimale avant que la chaleur ne dégrade le pollen."
+
+[[questions]]
+id = "genetique-q2"
+kind = "choice"
+prompt = "Si vous semez les graines récoltées sur une tomate hybride F1 rouge hétérozygote (Rr, où rouge R domine jaune r), quelles proportions théoriques obtiendrez-vous à la génération F2 ?"
+options = [
+  "100 % de graines stériles qui ne germent jamais",
+  "75 % de plants à fruits rouges (25 % RR fixés + 50 % Rr hybrides) et 25 % de plants à fruits jaunes rr (déjà fixés !), soit un ratio 3 : 1",
+  "50 % rouges et 50 % bleus",
+  "100 % de fruits exactement identiques à la F1"
+]
+correct_index = 1
+explanation = "Le croisement Rr × Rr donne 25 % RR, 50 % Rr et 25 % rr — soit 75 % de phénotype rouge et 25 % de phénotype jaune (ratio 3 : 1). Les plantes jaunes rr sont homozygotes récessives, donc déjà fixées sur ce caractère dès la F2 !"
+
+[[questions]]
+id = "genetique-q3"
+kind = "choice"
+prompt = "Lors d'une dé-hybridation d'une tomate F1 (espèce autogame) par autofécondation et sélection successive, à partir de quelle génération le taux théorique d'homozygotie dépasse-t-il 96–98 % (variété considérée stabilisée/fixée) ?"
+options = [
+  "Dès la F2 (50 %)",
+  "Dès la F3 (75 %)",
+  "Autour de la F6 à F7 (96,9 % à 98,4 % d'homozygotie)",
+  "Il faut impérativement attendre 40 générations"
+]
+correct_index = 2
+explanation = "En autogamie, la part d'hétérozygotes est divisée par 2 à chaque génération (homozygotie = 1 − (1/2)^(n−1)) : 50 % en F2, 75 % en F3, 87,5 % en F4, 93,75 % en F5, 96,9 % en F6 et 98,4 % en F7."
+
+[[questions]]
+id = "genetique-q4"
+kind = "choice"
+prompt = "Pour vérifier à 100 % dès le stade plantule que votre croisement manuel de tomate a réussi (et qu'il n'y a pas eu autofécondation accidentelle de la plante mère), quelle astuce génétique classique utilise le sélectionneur ?"
+options = [
+  "Croiser deux variétés strictement identiques",
+  "Choisir une Mère portant un caractère récessif visible tôt (ex. feuille pomme de terre cc) pollinisée par un Père à feuille normale dominante (CC) : tous les vrais hybrides F1 (Cc) auront une feuille normale",
+  "Arroser les semis avec du vinaigre blanc",
+  "Semer les graines dans le noir total pendant 3 semaines"
+]
+correct_index = 1
+explanation = "Si la mère est récessive (cc, feuille pomme de terre) et le père dominant (CC, feuille découpée), tout plant F1 issu du vrai croisement sera Cc (feuille normale), tandis qu'un plant à feuille pomme de terre (cc) trahit une autofécondation accidentelle à écarter."
+
+[[questions]]
+id = "genetique-q5"
+kind = "choice"
+prompt = "En quoi consiste la méthode de création d'une « landrace » potagère (population locale adaptative, popularisée par Joseph Lofthouse) ?"
+options = [
+  "Cloner une seule plante par bouturage pendant 20 ans sous engrais chimiques",
+  "Croiser 5 à 20 variétés complémentaires d'une même espèce (grex), cultiver en conditions réelles sans béquilles (zéro traitement, arrosage sobre) et ne ressemer que les survivantes les plus goûteuses sur 3–5 saisons",
+  "Garder les graines d'un unique pied de maïs pendant 10 ans",
+  "Acheter chaque année un nouveau sachet d'hybride F1 uniforme"
+]
+correct_index = 1
+explanation = "Une landrace privilégie la richesse génétique et la sélection directe par votre sol et votre climat : on crée un grex diversifié, on laisse le milieu trier les plus résilientes sans béquilles, et on garde les graines des meilleures survivantes."
+
+[[questions]]
+id = "genetique-q6"
+kind = "choice"
+prompt = "Quelle espèce potagère est particulièrement vulnérable à la dépression de consanguinité et exige idéalement un effectif de 150 à 200 plantes porte-graines (au minimum absolu 50–80) pour conserver sa vigueur ?"
+options = [
+  "Le pois mangetout (autogame strict)",
+  "La laitue (autogame strict)",
+  "Le maïs (Zea mays, allogame anémophile)",
+  "Le haricot nain (autogame strict)"
+]
+correct_index = 2
+explanation = "Le maïs est un allogame anémophile extrêmement sensible à la consanguinité : sous 50 pieds, la vigueur s'effondre en 2 à 3 générations. Les choux, carottes et oignons exigent aussi 60–100 pieds, contre seulement 10–20 pieds pour les autogames (haricot, pois, laitue, tomate)."
+
+[[questions]]
+id = "genetique-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Dans un croisement F2 portant sur deux caractères mendéliens indépendants (RrCc × RrCc, ratio 9:3:3:1), la combinaison réunissant les deux caractères récessifs (rrcc) n'apparaît que chez 1 plant sur 16 (6,25 %), d'où l'intérêt de semer nombreux en F2."
+answer = true
+explanation = "Vrai ! 1/4 × 1/4 = 1/16 (6,25 %). Plus vous visez de caractères récessifs simultanés en F2, plus il faut semer un effectif généreux de plants F2 pour voir apparaître la combinaison recherchée."
+
+[[questions]]
+id = "genetique-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes exactes d'un croisement manuel dirigé sur une fleur de TOMATE :"
+steps = [
+  "Repérer sur la plante Mère un bouton floral encore fermé aux pétales vert-jaune pâle (1–2 jours avant ouverture)",
+  "Retirer délicatement le cône d'étamines (castration / émasculation) à la pince fine désinfectée sans blesser le pistil central",
+  "Déposer sur le stigmate castré du pollen mûr fraîchement récolté sur une fleur ouverte de la plante Père",
+  "Protéger le bouquet sous sachet organza avec une étiquette (Mère × Père) jusqu'à maturité complète du fruit"
+]
+explanation = "Bouton fermé avant maturité du pollen interne → castration du cône d'anthères → dépôt du pollen du Père sur le stigmate → ensachage et étiquetage jusqu'à récolte des graines F1 !"

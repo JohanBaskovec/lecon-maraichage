@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 11.1 — Chronique d'une première saison réelle"
-intro = "Cinq questions pratiques pour traverser les aléas d'une première année sur 4 planches, vacances comprises."
+intro = "Huit questions pratiques pour traverser les aléas d'une première année sur 4 planches, rebondir en 48 h, réussir ses vacances d'été et préparer l'année 2."
 
 [[questions]]
 id = "chr-q1"
@@ -27,7 +27,7 @@ options = [
   "Parce qu'une surface réduite permet de cultiver sans jamais installer de système d'arrosage en été."
 ]
 correct_index = 1
-explanation = "La première cause d'abandon en année 1 est de voir trop grand (100 m² envahis d'herbes en juin). Quatre planches maîtrisées (rotation sur 4 ans, 2–3 h/semaine) produisent bien plus que dix planches délaissées !"
+explanation = "La première cause d'abandon en année 1 est de voir trop grand (100 m² envahis d'herbes en juin). Quatre planches maîtrisées (rotation sur 4 ans, 2–3 h/semaine) produisent 55 à 80 kg de légumes frais !"
 
 [[questions]]
 id = "chr-q3"
@@ -60,3 +60,36 @@ steps = [
   "Juste avant de fermer le portail : récolter à blanc courgettes, haricots, concombres et tomates qui commencent à tourner"
 ]
 explanation = "Avec cette préparation logique (organisation en amont, arrosage profond avant paillage, autonomie hydrique et ombrage, puis récolte à blanc au dernier moment), un potager sur sol vivant traverse deux semaines d'été sans stress !"
+
+[[questions]]
+id = "chr-q6"
+kind = "choice"
+prompt = "Lors de votre bilan d'hiver pour préparer l'Année 2, quel groupe de cultures installez-vous idéalement sur l'ancienne Planche 2 (qui a porté petits pois puis haricots verts en Année 1) ?"
+options = [
+  "De nouveau des petits pois et des haricots verts pour les habituer à la planche",
+  "Les légumes Fruits / Gourmands (tomates, courgettes), qui profitent directement de l'azote fixé par les légumineuses et d'un apport de 1,5–2 cm de compost mûr",
+  "Des carottes dans 5 cm de fumier frais",
+  "Rien du tout pendant 12 mois"
+]
+correct_index = 1
+explanation = "Dans la rotation à 4 blocs (Fruits → Racines → Feuilles → Légumineuses → Fruits), les gourmands (tomates, courgettes) succèdent aux légumineuses afin de valoriser l'azote fixé et la structure fine laissée par leurs racines."
+
+[[questions]]
+id = "chr-q7"
+kind = "choice"
+prompt = "Vos carottes semées mi-avril ne sont toujours pas levées après 15 jours à cause d'un vent d'Est desséchant. Quel rebond en 48 h garantit la levée du second semis ?"
+options = [
+  "Enterrer les nouvelles graines à 6 cm de profondeur pour chercher l'eau",
+  "Ressemer en surface dans un sillon humidifié et couvrir immédiatement d'une toile de jute humide (ou d'une planche de bois) brumisée tous les 2 jours jusqu'aux tout premiers germes",
+  "Ajouter 5 cm de fumier frais sur le rang",
+  "Renoncer définitivement aux carottes jusqu'à l'année suivante"
+]
+correct_index = 1
+explanation = "La carotte germe lentement (10–18 jours) à quelques millimètres de la surface : une toile de jute maintenue fraîche (retirée dès les premiers fils verts) empêche la formation de la croûte sèche."
+
+[[questions]]
+id = "chr-q8"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour doubler ses récoltes en Année 2, il faut épandre systématiquement 5 cm de compost mûr chaque automne sur l'ensemble des quatre planches."
+answer = false
+explanation = "Faux ! Épandre 5 cm de compost partout chaque année crée rapidement un excès de phosphore (P) qui bloque les mycorhizes et les oligo-éléments. Restez sobre : 1,5–2 cm sur les gourmands, 0,5–1 cm sur les feuilles, zéro sur racines et légumineuses."

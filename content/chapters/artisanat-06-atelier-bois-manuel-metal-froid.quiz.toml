@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 28.6 — Atelier bois à la main & métal à froid"
+intro = "Huit questions pratiques pour valider la maîtrise de l'affûtage fin, du rabotage dans le sens du fil, des vitesses de perçage métal, du taraudage ISO et des assemblages mécaniques sûrs."
+
+[[questions]]
+id = "art6-q1"
+kind = "choice"
+image = "atelier-bois-rabot-metal-taraudage.webp"
+prompt = "Sur cet établi d'atelier bois et métal, quel trio de réglages permet d'obtenir un copeau translucide sans arrachement dans un bois au fil difficile ?"
+options = [
+  "Sortir le fer du rabot de 2 mm, reculer le contre-fer de 5 mm et pousser à contre-fil en appuyant très fort",
+  "Polir un micro-biseau à 30° sans morfil (grain 3 000–6 000 + cuir), rapprocher le contre-fer à 0,2–0,4 mm du tranchant et raboter en montant le sens du fil avec une prise ultra-fine",
+  "Arrondir la planche (le dos) du fer sur une pierre grossière grain 120 pour qu'il glisse mieux",
+  "Travailler uniquement à la scie japonaise en poussant fort vers l'avant"
+]
+correct_index = 1
+explanation = "Un tranchant rasoir (planche plane + micro-biseau 30° poli + morfil retiré), un contre-fer bien plaqué à 0,2–0,4 mm qui brise le copeau avant que la fibre ne soulève, et une passe fine en montant le fil suppriment les arrachements."
+
+[[questions]]
+id = "art6-q2"
+kind = "choice"
+prompt = "Pourquoi l'affûtage en deux angles — biseau primaire à 25° puis micro-biseau secondaire à 30° — est-il recommandé sur les ciseaux à bois et fers de rabot ?"
+options = [
+  "Parce qu'un angle de 30° est interdit sur une pierre à eau",
+  "Parce que le micro-biseau ne polit qu'une minuscule facette d'arête (réaffûtage en 60 secondes) tout en rendant le fil plus robuste dans les bois durs",
+  "Parce que cela permet de ne jamais aplanir le dos (la planche) du ciseau",
+  "Parce que la scie ryoba possède exactement les mêmes angles de 25° et 30°"
+]
+correct_index = 1
+explanation = "Le biseau primaire à 25° dégage la matière, et le micro-biseau à 30° concentre le polissage fin sur moins d'un demi-millimètre : on réaffûte dix fois plus vite tout en renforçant la tenue du tranchant."
+
+[[questions]]
+id = "art6-q3"
+kind = "choice"
+prompt = "Vous devez tarauder un filetage métrique standard M8 (pas de 1,25 mm) dans un fer plat en acier doux. Quel diamètre de foret de pré-perçage devez-vous choisir ?"
+options = [
+  "8,0 mm exactement, comme le diamètre nominal",
+  "6,8 mm (selon la règle D_foret = D_nominal − pas = 8 − 1,25 = 6,75 mm, arrondi à 6,8 mm)",
+  "5,0 mm pour que les filets soient très profonds",
+  "7,5 mm afin que le taraud tourne librement sans effort"
+]
+correct_index = 1
+explanation = "Pour un filetage métrique ISO standard, D_foret ≈ D_nominal − pas. Pour M8×1,25, on perce à 6,8 mm (et 5,0 mm pour M6×1,0 ; 8,5 mm pour M10×1,5). Trop petit casse le taraud, trop grand fragilise le filet."
+
+[[questions]]
+id = "art6-q4"
+kind = "choice"
+prompt = "Pour percer un trou de Ø 10 mm dans de l'acier inoxydable (A2/304) avec un foret HSS-Co (cobalt), quelle conduite est techniquement juste ?"
+options = [
+  "Tourner à vitesse maximale (2 500 tr/min) à sec en effleurant doucement la surface",
+  "Tourner LENTEMENT (environ 300–380 tr/min, Vc ≈ 10 m/min), avec huile de coupe abondante, avant-trou Ø 3–4 mm et pression franche continue sans patiner",
+  "Utiliser une mèche bois à 3 pointes en vitesse lente",
+  "Tenir la tôle inox fermement dans sa main gantée de cuir pour sentir la chauffe"
+]
+correct_index = 1
+explanation = "Selon N = 1000 × Vc / (π × D), un foret Ø 10 mm dans l'inox (Vc ≈ 10 m/min) doit tourner autour de 320 tr/min ! Aller trop vite brûle le foret, et patiner sans couper provoque l'écrouissage instantané de l'inox."
+
+[[questions]]
+id = "art6-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour percer une petite patte en tôle d'acier sous une perceuse à colonne, il est plus sûr de porter d'épais gants de travail en cuir et de tenir la pièce fermement à la main."
+answer = false
+explanation = "Faux et doublement dangereux ! Au débouchage, le foret peut accrocher la tôle et la faire tourner comme une hélice tranchante (il faut TOUJOURS brider la pièce en étau ou serre-joint), et les gants amples risquent de s'enrouler autour de la broche en entraînant la main."
+
+[[questions]]
+id = "art6-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une scie japonaise ryoba coupe en tirant, ce qui tend sa lame très fine (0,5 mm) et évite qu'elle ne flambe, contrairement à une scie occidentale qui coupe en poussant."
+answer = true
+explanation = "Vrai ! Comme la lame travaille en traction, elle peut être beaucoup plus fine qu'une scie occidentale tout en restant parfaitement droite, avec un trait de scie étroit et moins d'effort musculaire."
+
+[[questions]]
+id = "art6-q7"
+kind = "choice"
+prompt = "Lors d'un assemblage extérieur exposé à la pluie et aux vibrations avec de la boulonnerie inox A2-70, quelle précaution évite le grippage à froid au serrage et le desserrage dans le temps ?"
+options = [
+  "Serrer à fond à la visseuse à chocs à sec puis chauffer l'écrou au rouge",
+  "Remplacer les écrous inox par des vis classe 4.6 non traitées",
+  "Lubrifier légèrement les filets (pâte anti-seize ou huile) avant un serrage posé à la clé, et utiliser un écrou frein Nylstop ou du frein-filet bleu démontable",
+  "Percer la tôle avec 3 mm de jeu pour laisser respirer la vis"
+]
+correct_index = 2
+explanation = "L'inox sur inox serré vite à sec se micro-soude (grippage à froid). Une goutte de lubrifiant anti-seize + serrage modéré évite ce blocage, tandis qu'un écrou Nylstop ou du frein-filet bleu verrouille durablement contre les vibrations."
+
+[[questions]]
+id = "art6-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique exact les 4 étapes d'un taraudage manuel réussi dans une barre d'acier :"
+steps = [
+  "Tracer au marqueur et à la pointe à tracer, frapper un coup de pointeau net, puis percer d'équerre au diamètre D_nominal − pas avec huile de coupe",
+  "Chanfreiner l'entrée du trou à 45° pour faciliter le guidage et lubrifier généreusement le taraud n° 1 (ébaucheur) monté sur tourne-à-gauche",
+  "Amorcer parfaitement perpendiculaire (vérification à l'équerre dans deux plans) et tarauder par séquences d'1/2 tour avant puis 1/4 de tour arrière pour briser chaque copeau",
+  "Évacuer les copeaux puis passer successivement les tarauds n° 2 (intermédiaire) et n° 3 (finisseur) sans jamais forcer"
+]
+explanation = "Le pré-perçage exact, le chanfrein d'entrée, l'alignement d'équerre et surtout le bris de copeau régulier (1/4 à 1/2 tour en arrière) garantissent un filetage net sans jamais casser le taraud dans la pièce."

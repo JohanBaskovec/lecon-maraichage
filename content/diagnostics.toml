@@ -33,6 +33,18 @@ label = "Arbres fruitiers & petits fruits"
 icon = "🍎"
 summary = "Feuilles cloquées ou tavelées, fruits momifiés ou véreux, écorce chancreuse, pucerons lanigères ou mouches des fruits."
 
+[[categories]]
+id = "elevage"
+label = "Élevage, basse-cour & ruches"
+icon = "🐓"
+summary = "Poux rouges, gale des pattes, coccidiose, météorisation des ruminants, varroa, loque du couvain et frelon asiatique."
+
+[[categories]]
+id = "sol-compost"
+label = "Sol, compost & déséquilibres"
+icon = "🪱"
+summary = "Compost malodorant anaérobie, faim d'azote sous BRF, croûte de battance, semelle de labour hydromorphe et blocage calcaire."
+
 # ---------- VERGER & PETITS FRUITS (9 fiches) ----------
 
 # ---------- FEUILLES ----------
@@ -943,3 +955,330 @@ action_now = "Arrachez soigneusement les racines très gallées en fin de cultur
 prevention = "Combinez rotation longue (4 ans hors Solanacées/Cucurbitacées), plantation de tomates greffées sur porte-greffes résistants (résistance génétique Mi), culture d'engrais verts nématicides (œillet d'Inde Tagetes patula en dense 3 mois, moutarde brune ou sorgho fourrager broyé), apports massifs de compost mûr et solarisation estivale 4–6 semaines sous serre si attaque grave."
 chapter_slug = "maitrise-solanacees"
 chapter_number = "13.1"
+
+# ---------- VIGNE, PETITS FRUITS, CARENCES & RACINES (8 fiches) ----------
+
+[[cases]]
+id = "mildiou-vigne"
+category = "verger"
+plants = ["vigne", "verger-fruitiers"]
+image = "diag-mildiou-vigne.webp"
+quick_check = "Taches jaunes translucides « en tache d'huile » sur le DESSUS de la feuille + feutrage blanc farineux au REVERS ?"
+symptom = "Taches jaunâtres translucides (« taches d'huile ») sur les feuilles de vigne avec feutrage blanc au revers, puis grappes en « rot gris » ou « rot brun »"
+kind = "maladie"
+kind_label = "Maladie (oomycète)"
+diagnosis = "Mildiou de la vigne (Plasmopara viticola)"
+cause = "Oomycète hivernant sur les feuilles mortes au sol : ses spores sont projetées par la pluie (> 10 mm) dès que la température dépasse 11 °C et infectent feuilles et grappes par les stomates en atmosphère humide."
+action_now = "Ébourgeonnez les pousses basses au sol, relevez et palissez en mur fin bien aéré, effeuillez modérément la zone des grappes côté soleil levant (Est) pour accélérer le séchage de la rosée, et éliminez les grappes entièrement grillées."
+prevention = "Au jardin bio, la parade durable n° 1 consiste à planter des cépages résistants PIWI / INRAE ResDur (Muscat Bleu, Solaris, Johanniter, Souvignier Gris, Regent, Floréal, Artaban) qui se passent de cuivre (Cu²⁺ toxique pour les vers et mycorhizes)."
+chapter_slug = "viticulture-bio-vigne-vinification"
+chapter_number = "16.7"
+
+[[cases]]
+id = "oidium-vigne"
+category = "verger"
+plants = ["vigne", "verger-fruitiers"]
+image = "diag-oidium-vigne.webp"
+quick_check = "Poussière gris-blanc farineuse sur feuilles et grains + odeur de champignon + baies qui éclatent en laissant voir les pépins ?"
+symptom = "Feutrage poudreux gris-blanchâtre sur feuilles, rameaux et baies de vigne, odeur nette de moisi/champignon et éclatement des grains (« éclatement en livre ouvert »)"
+kind = "maladie"
+kind_label = "Maladie (champignon de surface)"
+diagnosis = "Oïdium de la vigne (Erysiphe necator)"
+cause = "Champignon aimant la chaleur douce (20–28 °C), le temps lourd ombragé et les feuillages trop denses ; contrairement au mildiou, la pluie battante le gêne tandis que l'humidité de l'air lui suffit."
+action_now = "Aérez immédiatement le feuillage (ébourgeonnage, relevage, effeuillage côté Est) ; sur cépages classiques sensibles en tout début d'attaque, un poudrage/pulvérisation de soufre mouillable (strictement hors forte chaleur < 25 °C pour éviter les brûlures) ou de bicarbonate de potassium homologué freine la progression."
+prevention = "Choisissez des cépages résistants PIWI / ResDur, évitez tout excès d'azote qui produit un feuillage mou et touffu, et pratiquez systématiquement les travaux en vert (palissage fin et rognage) de mai à juillet."
+chapter_slug = "viticulture-bio-vigne-vinification"
+chapter_number = "16.7"
+
+[[cases]]
+id = "black-rot-vigne"
+category = "verger"
+plants = ["vigne", "verger-fruitiers"]
+image = "diag-black-rot-vigne.webp"
+quick_check = "Taches brun-cuivré nettement cerclées de noir ponctuées de minuscules points noirs (pycnides) + grains desséchés en momies bleu-noir ?"
+symptom = "Taches brunes à bordure brun-noir nette constellées de micro-points noirs sur feuilles, puis baies qui brunissent et se ratatinent en momies dures bleu-noir"
+kind = "maladie"
+kind_label = "Maladie (champignon)"
+diagnosis = "Black-rot / pourriture noire de la vigne (Phyllosticta ampelicida)"
+cause = "Champignon se conservant tout l'hiver sur les baies momifiées restées accrochées aux fils ou tombées au sol, qui relâche ses spores lors des pluies chaudes de printemps (15–25 °C) de la floraison à la fermeture de la grappe."
+action_now = "Retirez et détruisez immédiatement (hors compost froid !) chaque grappe et baie momifiée avant qu'elle ne dissémine de nouvelles spores ; aérez la zone des grappes."
+prevention = "Prophylaxie hivernale absolue : ne laissez JAMAIS une seule momie ni vrille porteuse sur le cep ou au sol à la taille d'hiver, et évitez la proximité de vignes abandonnées en friche (foyers majeurs)."
+chapter_slug = "viticulture-bio-vigne-vinification"
+chapter_number = "16.7"
+
+[[cases]]
+id = "oidium-groseillier"
+category = "verger"
+plants = ["petits-fruits"]
+image = "diag-oidium-groseillier.webp"
+quick_check = "Feutrage blanc neigeux devenant brun feutré (« velours brun ») sur l'extrémité des jeunes pousses et la peau des groseilles à maquereau ?"
+symptom = "Duvet blanc puis croûte brune feutrée recouvrant jeunes pousses déformées et baies (groseillier à maquereau, cassissier)"
+kind = "maladie"
+kind_label = "Maladie (champignon)"
+diagnosis = "Oïdium américain du groseillier (Podosphaera mors-uvae)"
+cause = "Champignon favorisé par les étés chauds et humides, les plantations trop serrées à l'ombre confinée et les excès d'engrais azotés ; il hiverne sur les extrémités de rameaux atteints."
+action_now = "Coupez et évacuez (hors compost) les extrémités de jeunes pousses feutrées ; les baies légèrement tachées restent comestibles une fois frottées et cuites en confiture."
+prevention = "Taillez chaque hiver en « gobelet aéré » en supprimant le vieux bois > 4 ans au centre du buisson, espacez de 1,20–1,50 m en situation ventilée et privilégiez des variétés résistantes (ex. groseilliers à maquereau Invicta, Captivator, Hinnonmäki)."
+chapter_slug = "petits-fruits-et-vivaces"
+chapter_number = "9.1"
+
+[[cases]]
+id = "drosophile-petits-fruits"
+category = "verger"
+plants = ["petits-fruits", "verger-fruitiers"]
+image = "diag-drosophile-petits-fruits.webp"
+quick_check = "Cerises, fraises, framboises ou figues saines qui ramollissent et s'affaissent en 48 h avec de minuscules asticots blancs dedans ?"
+symptom = "Petits fruits rouges, cerises, figues ou raisins piqués avant même surmaturité qui deviennent mous, coulent un jus vinaigré et hébergent de fins asticots blancs (2–3 mm)"
+kind = "ravageur"
+kind_label = "Ravageur invasif (diptère)"
+diagnosis = "Drosophile à ailes tachetées (Drosophila suzukii)"
+cause = "Mouche invasive asiatique dont la femelle possède un ovipositeur en scie capable de percer la peau des fruits SAINS sur la plante (contrairement aux drosophiles locales qui n'attaquent que les fruits déjà blessés ou pourris)."
+action_now = "Récoltez impérativement tous les 1 à 2 jours sans laisser un seul fruit mûr ou tombé au sol ; enfermez tous les fruits piqués 48 h au soleil dans un sac noir fermé (> 45 °C détruit 100 % des larves) avant de composter."
+prevention = "La parade fiable à > 90 % est le filet anti-insectes maille très fine ≤ 0,8 × 0,8 mm posé dès la véraison (après pollinisation !), combiné à une taille aérée laissant entrer le soleil sec qu'elle fuit."
+chapter_slug = "adaptation-changement-climatique-invasives"
+chapter_number = "10.5"
+
+[[cases]]
+id = "carence-potassium"
+category = "feuilles"
+plants = ["tomate-solanacees", "courges", "racines-bulbes", "toutes"]
+image = "diag-carence-potassium.webp"
+quick_check = "Bordures des VIEILLES feuilles qui jaunissent puis grillent en brun sec (« liseré brûlé ») + tomates à collet vert/jaune dur ?"
+symptom = "Jaunissement puis dessèchement brun nécrotique sur tout le POURTOUR des vieilles feuilles basses, fruits mal colorés ou peu sucrés (tomates, courges, pommes de terre)"
+kind = "physiologique"
+kind_label = "Carence minérale (potassium K⁺)"
+diagnosis = "Carence en potassium (K⁺)"
+cause = "Le potassium est mobile : la plante le retire des vieilles feuilles pour nourrir ses fruits ; carence fréquente en sol sableux lessivé par les pluies, en pot/bac ou lorsque l'excès de calcium/magnésium bloque son absorption."
+action_now = "Apportez en surface un amendement potassique organique naturel : compost mûr de végétaux/consoude, fumier ovin composté, patenkali (sulfate de potassium autorisé en bio, 20–30 g/m²) ou une pincée mesurée de cendre de bois non traité (≤ 50 g/m²/an, uniquement si pH < 7,2 !)."
+prevention = "Maintenez un sol riche en humus (Complexe Argilo-Humique retenant K⁺), paillis de consoude/foin et arrosage régulier (un sol trop sec empêche l'absorption racinaire du potassium)."
+chapter_slug = "bilan-fertilisation-organique-pro"
+chapter_number = "21.4"
+
+[[cases]]
+id = "carence-phosphore"
+category = "feuilles"
+plants = ["tomate-solanacees", "choux-radis", "toutes"]
+image = "diag-carence-phosphore.webp"
+quick_check = "Jeunes plants à croissance freinée dont les tiges et le revers des feuilles virent nettement au pourpre / violacé par printemps frais ?"
+symptom = "Feuillage vert très sombre prenant une teinte violacée ou pourpre (surtout au revers et le long des nervures) avec croissance lente sur jeunes tomates, choux ou maïs"
+kind = "physiologique"
+kind_label = "Blocage / carence minérale (phosphore P)"
+diagnosis = "Carence ou blocage printanier du phosphore (P)"
+cause = "Le phosphore est très peu mobile dans le sol : en printemps froid (sol < 12–14 °C), les racines et les mycorhizes fonctionnent au ralenti et n'absorbent plus le P, même si le sol en contient ! Un pH extrême (< 5,5 ou > 7,8) bloque également le phosphore."
+action_now = "Ne saturez pas le sol d'engrais phosphaté avant d'avoir vérifié la température : réchauffez la terre (voile P17, châssis, paillis clair posé seulement après réchauffement) ; dès que le sol dépasse 15 °C, la couleur verte normale revient souvent seule en 10 jours !"
+prevention = "Préservez les champignons mycorhiziens (zéro retournement, zéro fongicide cuivré au sol), maintenez le pH entre 6,2 et 7,2 et apportez du compost mûr équilibré (en évitant les excès qui bloquent les mycorhizes)."
+chapter_slug = "bilan-fertilisation-organique-pro"
+chapter_number = "21.4"
+
+[[cases]]
+id = "pourridie-racines"
+category = "verger"
+plants = ["verger-fruitiers", "vigne", "petits-fruits"]
+image = "diag-pourridie-racines.webp"
+quick_check = "Arbre qui dépérit brusquement + feutrage mycélien blanc en éventail à forte odeur de champignon sous l'écorce du collet ?"
+symptom = "Dépérissement rapide d'un arbre fruitier, cep de vigne ou arbuste : feuilles jaunies/petites, écorce du collet qui se décolle en révélant des lames de mycélium blanc en éventail et cordons noirs (rhizomorphes)"
+kind = "maladie"
+kind_label = "Maladie racinaire grave (champignon)"
+diagnosis = "Pourridié des racines / Armillaire (Armillaria mellea)"
+cause = "Champignon lignivore présent sur de vieilles souches ou racines mortes enterrées (ancien verger, défriche forestière) qui progresse par rhizomorphes dans les sols lourds, compacts ou asphyxiés par excès d'eau."
+action_now = "Aucun traitement bio ne guérit un arbre fortement ceinturé au collet : arrachez l'arbre mort en retirant le maximum de grosses racines et de débris ligneux (évacuez hors du terrain ou brûlez si autorisé ; jamais au broyat BRF !), et laissez la fosse ouverte au soleil plusieurs mois."
+prevention = "Ne replantez JAMAIS un jeune fruitier à l'emplacement exact d'une vieille souche morte sans avoir extrait les racines et laissé reposer 3–4 ans (ou semé une prairie), drainez les sols hydromorphes et évitez d'enterrer le point de greffe ou le collet."
+chapter_slug = "sante-verger-bio-maladies-ravageurs"
+chapter_number = "16.5"
+
+# ---------- ÉLEVAGE, BASSE-COUR & RUCHES (7 fiches) ----------
+
+[[cases]]
+id = "poux-rouges-poulailler"
+category = "elevage"
+plants = ["elevage-animaux"]
+image = "diag-poux-rouges-poulailler.webp"
+quick_check = "Poules refusant de rentrer dormir, crête pâle (anémie), baisse de ponte + amas de minuscules points gris/rouges sous les perchoirs la nuit ?"
+symptom = "Poules fatiguées à crête décolorée, chute brutale de ponte, démangeaisons et minuscules acariens rouges gorgés de sang visibles la nuit sous les perchoirs et dans les fentes du bois"
+kind = "ravageur"
+kind_label = "Parasite hématophage (acarien)"
+diagnosis = "Poux rouges des volailles (Dermanyssus gallinae)"
+cause = "Acariens nocturnes qui vivent cachés le jour dans les fissures du bois du poulailler (pas sur la poule !) et montent sucer le sang chaque nuit ; une seule femelle multiplie la colonie par 100 dès que la température dépasse 25 °C."
+action_now = "Videz intégralement la litière (évacuez en sac fermé), nettoyez à l'eau chaude/savon noir puis passez au nettoyeur vapeur ou décapeur thermique les fentes (hors présence des poules !), badigeonnez au blanc de chaux et saupoudrez de terre de diatomée amorphe (non calcinée, port de masque FFP2 !) dans les recoins et le bain de poussière."
+prevention = "Concevez des perchoirs démontables montés sur pieds huilés (coupelles d'huile végétale faisant barrière anti-ascension), supprimez les recoins doubles en bois brut, offrez un bac de cendre/sable sec en permanence et inspectez le dessous des perchoirs chaque semaine de mai à septembre."
+chapter_slug = "basse-cour-oeufs-et-viande"
+chapter_number = "25.2"
+
+[[cases]]
+id = "gale-pattes-volailles"
+category = "elevage"
+plants = ["elevage-animaux"]
+image = "diag-gale-pattes-volailles.webp"
+quick_check = "Écailles des pattes soulevées, épaissies et recouvertes de croûtes gris-blanchâtre crayeuses avec parfois boiterie ?"
+symptom = "Pattes de poules déformées aux écailles hérissées et incrustées de croûtes épaisses grisâtres (aspect « patte de chaux »)"
+kind = "ravageur"
+kind_label = "Parasite cutané (acarien fouisseur)"
+diagnosis = "Gale des pattes des volailles (Cnemidocoptes mutans)"
+cause = "Acarien microscopique contagieux qui creuse des galeries sous les écailles des pattes, favorisé par les parcours boueux, les vieux poulaillers humides et l'introduction d'une volaille porteuse sans quarantaine."
+action_now = "Ramollissez doucement les pattes dans un bain tiède savonneux sans arracher les croûtes (saignement douloureux), séchez, puis badigeonnez généreusement de vaseline ou d'huile végétale + huile de cade vraie diluée (5–10 % max, jamais pure sur peau fissurée !) tous les 3–4 jours pendant 3 semaines afin d'asphyxier les acariens. En cas d'infection ou boiterie sévère, consultez un vétérinaire."
+prevention = "Quarantaine systématique de 15 jours pour toute nouvelle poule, litière sèche et propre, désinfection/huilage régulier des perchoirs en bois où l'acarien passe d'une patte à l'autre."
+chapter_slug = "basse-cour-oeufs-et-viande"
+chapter_number = "25.2"
+
+[[cases]]
+id = "coccidiose-basse-cour"
+category = "elevage"
+plants = ["elevage-animaux"]
+image = "diag-coccidiose-basse-cour.webp"
+quick_check = "Poussins ou lapereaux en boule, plumes/poils hérissés, ailes pendantes, amaigrissement rapide et diarrhée mousseuse ou sanguinolente ?"
+symptom = "Jeunes volailles ou lapereaux prostrés au froid, perte d'appétit, ventre gonflé (lapin) ou fientes liquides brun-rouge/sanglantes sur litière humide"
+kind = "maladie"
+kind_label = "Maladie parasitaire grave (protozoaire)"
+diagnosis = "Coccidiose (Eimeria spp.)"
+cause = "Protozoaires intestinaux dont les oocystes sporulent massivement dans les litières chaudes et humides souillées de fientes, surtout autour des abreuvoirs qui fuient et en surdensité chez les jeunes de 3 à 10 semaines."
+action_now = "Isolez immédiatement les sujets atteints au chaud et au sec, changez intégralement la litière et contactez rapidement un VÉTÉRINAIRE pour un diagnostic (coproscopie) et un traitement anticoccidien ciblé adapté (l'évolution peut être mortelle en 48 h chez les jeunes !)."
+prevention = "Hygiène sèche absolue : abreuvoirs surélevés anti-éclaboussures, faible densité, rotation des parcours, nettoyage complet à la vapeur (les oocystes résistent à l'eau de Javel !) et plantes riches en tanins/thym en soutien alimentaire chez le lapin (noisetier, ronce, thym)."
+chapter_slug = "basse-cour-oeufs-et-viande"
+chapter_number = "25.2"
+
+[[cases]]
+id = "meteorisation-ruminants"
+category = "elevage"
+plants = ["elevage-animaux"]
+image = "diag-meteorisation-ruminants.webp"
+quick_check = "Flanc GAUCHE de la chèvre, brebis ou vache brutalement gonflé et tendu comme un tambour + animal agité qui cesse de ruminer ?"
+symptom = "Distension brutale et spectaculaire du flanc GAUCHE (creux du flanc bombé), essoufflement, salivation et anxiété après entrée sur une prairie jeune de trèfle ou luzerne"
+kind = "physiologique"
+kind_label = "URGENCE VITALE (ruminants)"
+diagnosis = "Météorisation aiguë / tympanisme du rumen"
+cause = "Accumulation rapide de gaz de fermentation (souvent sous forme de mousse stable piégée dans le rumen) après ingestion gloutonne de légumineuses jeunes humides (luzerne, trèfle blanc/violet), d'herbe très riche ou de tontes fermentées ; la pression comprime les poumons et peut provoquer l'asphyxie en moins d'une heure !"
+action_now = "URGENCE VÉTÉRINAIRE IMMÉDIATE ! Appelez le vétérinaire sans attendre, retirez l'animal du pâturage, faites-le marcher doucement sur une pente (tête vers le haut) pour aider l'éructation et placez un bâton propre en travers de la bouche pour stimuler la salivation — ne pratiquez JAMAIS de ponction au trocart sans formation ni instruction vétérinaire."
+prevention = "Ne lâchez JAMAIS des ruminants affamés sur une prairie jeune de trèfle ou luzerne couverte de rosée : distribuez toujours du foin sec fibreux AVANT la sortie au pré, avancez le fil électrique progressivement et bannissez totalement les tontes de pelouse fermentées."
+chapter_slug = "producteurs-lait-et-laine"
+chapter_number = "25.3"
+
+[[cases]]
+id = "varroase-abeille"
+category = "elevage"
+plants = ["ruches-abeilles"]
+image = "diag-varroase-abeille.webp"
+quick_check = "Petits acariens ovales brun-rouge (1,5 mm) sur le thorax des abeilles ou les nymphes + jeunes abeilles naissant aux ailes atrophiées/chiffonnées ?"
+symptom = "Abeilles affaiblies aux ailes déformées traînant devant la ruche, couvain en mosaïque, présence d'acariens rouge-brun sur les abeilles et chutes élevées sur le lange graissé"
+kind = "ravageur"
+kind_label = "Parasite majeur de l'abeille (acarien)"
+diagnosis = "Varroase (Varroa destructor) + virus des ailes déformées (DWV)"
+cause = "Acarien parasite se reproduisant dans les cellules de couvain operculé (surtout mâles) qui ponctionne le corps gras des abeilles et injecte des virus mortels (DWV) provoquant l'effondrement de la colonie en fin d'été ou en hiver."
+action_now = "Mesurez immédiatement l'infestation (comptage de chutes naturelles sur lange graissé ou test au sucre glace sur 300 abeilles) et appliquez sans tarder un traitement disposant d'une AMM (Autorisation de Mise sur le Marché) adapté au bio (lanières/gel à base de thymol, acide formique ou acide oxalique hors couvain selon saison et température, strictement hors période de hausses à miel !)."
+prevention = "Suivi régulier dès juillet, traitement systématique de fin de miellée (août) + contrôle hivernal hors couvain, piégeage biologique par retrait de cadre à mâles au printemps et renouvellement régulier des vieilles cires."
+chapter_slug = "apiculture-abeilles-miel-cire"
+chapter_number = "25.5"
+
+[[cases]]
+id = "couvain-platre-loque"
+category = "elevage"
+plants = ["ruches-abeilles"]
+image = "diag-couvain-platre-loque.webp"
+quick_check = "Opercules affaissés/perforés + larve brun-chocolat qui s'étire en fil visqueux au test de l'allumette (odeur de colle) OU momies blanches crayeuses dures ?"
+symptom = "Couvain en mosaïque : soit larves transformées en bouillie brune filante malodorante sous opercules concaves perforés (loque), soit larves durcies en « momies de craie » blanches/noires (couvain plâtré)"
+kind = "maladie"
+kind_label = "Maladie du couvain (alerte sanitaire)"
+diagnosis = "Loque américaine (Paenibacillus larvae) vs couvain plâtré (Ascosphaera apis)"
+cause = "Deux maladies bien distinctes : le couvain plâtré est un champignon bénin favorisé par le froid humide au printemps (momies sèches crayeuses) ; la LOQUE AMÉRICAINE est une bactérie sporulée extrêmement contagieuse et grave (test de l'allumette positif : fil brun gluant de 2–3 cm + odeur de colle d'os)."
+action_now = "Si le test de l'allumette file brun (suspicion de loque américaine) : fermez les manipulations, désinfectez aussitôt lève-cadres et gants, ne déplacez AUCUN cadre ni ruche et DÉCLAREZ OBLIGATOIREMENT la suspicion au GDS apicole / vétérinaire sanitaire / DDPP (maladie réglementée). Pour un simple couvain plâtré : resserrez la colonie sur partitions au sec et au soleil."
+prevention = "Renouvelez 2 à 3 vieux cadres de corps par an, n'achetez jamais de cires ou cadres bâtis d'origine inconnue, ne nourrissez JAMAIS avec du miel du commerce (vecteur de spores de loque !) et maintenez des ruches sèches, surélevées et ensoleillées."
+chapter_slug = "apiculture-abeilles-miel-cire"
+chapter_number = "25.5"
+
+[[cases]]
+id = "frelon-asiatique-ruche"
+category = "elevage"
+plants = ["ruches-abeilles"]
+image = "diag-frelon-asiatique-ruche.webp"
+quick_check = "Frelons noirs à pattes jaunes faisant du vol stationnaire juste devant la planche d'envol, bloquant la sortie des abeilles ?"
+symptom = "Plusieurs frelons asiatiques (thorax noir, extrémités des pattes jaunes, 4ᵉ segment orange) postés en vol stationnaire devant l'entrée de la ruche, capturant les butineuses au retour et paralysant la colonie"
+kind = "ravageur"
+kind_label = "Prédateur invasif (hyménoptère)"
+diagnosis = "Prédation du rucher par le frelon asiatique (Vespa velutina)"
+cause = "De fin juillet à novembre, les colonies de frelons asiatiques élèvent leurs futures fondatrices et ont besoin d'énormes quantités de protéines : le stress permanent devant la planche d'envol bloque la récolte de pollen et condamne les abeilles à la famine hivernale."
+action_now = "Installez immédiatement des muselières grillagées devant les entrées (maille 5,5 mm laissant passer les abeilles mais tenant le frelon à distance) et/ou une harpe électrique sélective entre deux ruches ; n'utilisez que des pièges sélectifs calibrés (jamais de bouteilles non sélectives !) au pied du rucher attaqué."
+prevention = "Repérez et signalez les nids à la mairie / FREDON / GDS pour destruction professionnelle, regroupez vos ruches en colonies fortes bien provisionnées, réduisez les entrées dès fin août et favorisez les poules sous le rucher (qui gobent parfois les frelons tombés)."
+chapter_slug = "apiculture-abeilles-miel-cire"
+chapter_number = "25.5"
+
+# ---------- SOL, COMPOST & DÉSÉQUILIBRES AGRONOMIQUES (5 fiches) ----------
+
+[[cases]]
+id = "compost-anaerobie"
+category = "sol-compost"
+plants = ["sol-compost"]
+image = "diag-compost-anaerobie.webp"
+quick_check = "Tas de compost compact, luisant, détrempé et froid dégageant une forte odeur d'œuf pourri (H₂S), de vinaigre ou d'ammoniac ?"
+symptom = "Compost pâteux, gorgé d'eau, verdâtre/noirâtre à odeur nauséabonde (putréfaction) qui attire mouches et moucherons au lieu de sentir le sous-bois"
+kind = "physiologique"
+kind_label = "Déséquilibre de fermentation (manque O₂)"
+diagnosis = "Compost anaérobie (excès de matières vertes humides & asphyxie)"
+cause = "Trop d'épluchures ou de tontes de gazon tassées sans apport suffisant de matières brunes sèches structurantes (C/N trop bas < 15) : l'eau chasse l'oxygène (O₂), les bactéries aérobies meurent et la putréfaction anaérobie démarre."
+action_now = "Videz et brassez intégralement le tas à la fourche en incorporant 40 à 50 % de matières brunes sèches et grossières (carton brun déchiré, feuilles mortes sèches, paille, petits branchages broyés) : en 48 heures, l'oxygène revient, la température monte et l'odeur disparaît !"
+prevention = "Appliquez strictement la règle « 1 seau de vert = 1 à 2 seaux de brun sec » à chaque apport, posez un couvercle anti-pluie ventilé et gardez toujours un bac de feuilles sèches ou de broyat à côté du composteur."
+chapter_slug = "reussir-son-compost"
+chapter_number = "3.2"
+
+[[cases]]
+id = "faim-azote-brf"
+category = "sol-compost"
+plants = ["sol-compost", "toutes"]
+image = "diag-faim-azote-brf.webp"
+quick_check = "Semis de printemps chétifs et uniformément jaunissants sur une planche ayant reçu du BRF, des copeaux ou du broyat mélangé à la terre ?"
+symptom = "Croissance bloquée et jaunissement généralisé des jeunes légumes (surtout feuilles, choux, alliacées) durant les 2 à 4 mois suivant un apport frais de BRF ou copeaux"
+kind = "physiologique"
+kind_label = "Immobilisation temporaire d'azote"
+diagnosis = "Faim d'azote induite par le BRF / broyat frais"
+cause = "Le bois raméal fragmenté possède un rapport C/N élevé (~50–80) : les champignons décomposeurs qui digèrent la lignine mobilisent temporairement les nitrates (NO₃⁻) disponibles dans les premiers centimètres du sol pour fabriquer leur propre mycélium."
+action_now = "Ne retirez pas le BRF : arrosez avec un apport azoté organique doux en surface — 1 à 2 cm de compost mûr tamisé, tontes séchées fines, corne broyée (50–80 g/m²) ou sang séché (30 g/m² max) — pour nourrir la culture en attendant la restitution d'azote."
+prevention = "Épandez toujours le BRF frais en AUTOMNE (octobre–novembre) sur 2–3 cm en surface (ou pré-compostez-le 3 à 6 mois) afin que la phase d'immobilisation se déroule pendant l'hiver, ou semez en 1ʳᵉ année des légumineuses (pois, fèves, haricots) qui fixent leur propre N₂ !"
+chapter_slug = "compostage-avance-brf-bokashi"
+chapter_number = "12.2"
+
+[[cases]]
+id = "croute-battance"
+category = "sol-compost"
+plants = ["sol-compost", "toutes"]
+image = "diag-croute-battance.webp"
+quick_check = "Surface de terre limoneuse devenue lisse, brillante, dure et craquelée en plaques après une pluie, bloquant la levée des carottes/radis ?"
+symptom = "Formation d'une carapace dure et imperméable de 5 à 15 mm en surface après pluie ou arrosage, eau qui ruisselle et semis fins incapables de percer"
+kind = "physiologique"
+kind_label = "Dégradation physique du sol"
+diagnosis = "Croûte de battance (sol limoneux nu pauvre en humus)"
+cause = "Les gouttes de pluie (énergie cinétique) détruisent les agrégats fragiles d'un sol riche en limons fins travaillé trop finement et laissé à nu : les particules colmatent les pores en surface, puis durcissent comme du béton en séchant."
+action_now = "Avant la levée, brisez délicatement la croûte en surface au râteau à dents fines ou à la griffe sans toucher les graines, maintenez humide par arrosage en pluie très fine (pomme orientée vers le haut) ou couvrez temporairement d'une toile de jute humide jusqu'à l'émergence."
+prevention = "Ne laissez jamais un sol limoneux nu sous les pluies d'hiver : couvrez en permanence (engrais verts, paillis, feuilles), remontez le taux d'humus (+ compost mûr/BRF qui colle les agrégats) et semez vos carottes dans un sillon recouvert de 1 cm de compost tamisé qui ne bat jamais !"
+chapter_slug = "rehabiliter-sols-difficiles"
+chapter_number = "12.3"
+
+[[cases]]
+id = "semelle-hydromorphie"
+category = "sol-compost"
+plants = ["sol-compost"]
+image = "diag-semelle-hydromorphie.webp"
+quick_check = "Flaques persistantes après la pluie + au test bêche (VESS), couche compacte plate à 20–30 cm aux taches gris-bleu / rouille et odeur de vase ?"
+symptom = "Eau qui stagne des jours dans les allées et planches, racines qui tournent à angle droit à 20 cm de profondeur et horizon souterrain marbré gris-bleu (gley) à odeur anoxique"
+kind = "physiologique"
+kind_label = "Compaction & asphyxie racinaire"
+diagnosis = "Semelle de labour / compaction hydromorphe"
+cause = "Passages répétés d'engins lourds (tracteur, motoculteur/fraise rotative sur sol trop humide) ou remblai de chantier lissant une couche imperméable à 20–30 cm : l'eau ne descend plus, l'oxygène (O₂) disparaît et le fer réduit (Fe²⁺) colore l'argile en gris-bleu."
+action_now = "N'intervenez JAMAIS sur sol détrempé ! Attendez le ressuyage (« terre qui ne colle plus aux bottes »), fissurez en profondeur sans retourner à la grelinette ou fourche-bêche sur planches permanentes surélevées (+15–20 cm) et creusez une noue ou rigole de déviation en amont."
+prevention = "Bannissez définitivement fraise rotative et piétinement des planches, puis semez des engrais verts à puissantes racines pivotantes (radis fourrager daikon, féverole, moutarde, luzerne) qui perforent biologiquement la semelle et laissent des drains verticaux durables."
+chapter_slug = "microbiologie-sol-test-vess"
+chapter_number = "20.2"
+
+[[cases]]
+id = "blocage-calcaire-chaulage"
+category = "sol-compost"
+plants = ["sol-compost", "verger-fruitiers", "toutes"]
+image = "diag-blocage-calcaire-chaulage.webp"
+quick_check = "JEUNES feuilles vert-jaune vif aux nervures restant bien vertes (chlorose ferrique) + sol effervescent au vinaigre ou ayant reçu beaucoup de cendres/chaux ?"
+symptom = "Décoloration jaune citron entre les nervures vertes sur les JEUNES pousses (framboisiers, fraisiers, pêchers, poiriers, haricots, tomates) sur sol alcalin pH > 7,8"
+kind = "physiologique"
+kind_label = "Blocage physico-chimique (pH excessif)"
+diagnosis = "Blocage calcaire / chlorose ferrique par excès de pH (ou chaulage/cendres abusif)"
+cause = "Au-delà de pH 7,6–7,8 (sol naturellement très calcaire OU surdosage de cendre de bois/chaux vive), le fer (Fe²⁺), le manganèse et le zinc précipitent sous forme insoluble : les racines ne peuvent plus les absorber malgré leur présence dans la terre !"
+action_now = "Stoppez immédiatement TOUT apport de cendres de bois, chaux ou lithothamne ! En urgence sur petits fruits/fruitiers très chlorosés, un apport ponctuel de chélate de fer EDDHA (seule forme stable à pH > 7,5) ou de compost acide en surface soulage la plante."
+prevention = "Faites le test du vinaigre avant de jamais chauler (si ça mousse, zéro chaux !), limitez la cendre à 50–70 g/m²/an max uniquement en sol acide, enrichissez en humus tampon (compost de feuilles de chêne/hêtre, BRF) et choisissez des porte-greffes tolérants au calcaire (GF677, Fercal, franc)."
+chapter_slug = "rehabiliter-sols-difficiles"
+chapter_number = "12.3"
+

@@ -61,6 +61,54 @@ Tous les aciers ne se comportent pas de la même manière au feu : leur capacit�
    - **190 à 210 °C (teinte d'oxyde jaune très pâle à jaune paille clair)** : dureté maximale conservée → idéal pour **couteaux de récolte, greffoirs, ciseaux à bois**.
    - **230 à 250 °C au four (teinte jaune paille foncé à brun-bronze)** : légèrement moins dur mais beaucoup plus tenace et résistant aux chocs → idéal pour **binettes, serfouettes et hachettes légères**. *(Pour un **burin** ou un **merlin** soumis à des chocs violents, montez jusqu'au **pourpre/violet à bleu, 265–290 °C**, à la chaleur résiduelle sur bloc chaud ou au chalumeau, au-delà du maximum d'un four domestique.)*
 
+:::cartes id=gestes-bois-vert-forge cols=2
+@titre Les 4 gestes maîtres du bois vert et de la petite forge
+@soustitre De la bille de frêne fendue dans le fil jusqu'à la lame d'acier carboné trempée à l'huile et revenue au four.
+
+---
+image: carte-forge-fente-departoir.webp
+alt: Fente d'une bille de frêne vert dans le fil du bois à l'aide d'un coutre à fendre (départoir) frappé au maillet de bois sur billot
+badge: Bois vert · Fente
+ton: forest
+titre: 1. Fendre au départoir (suivre le fil)
+meta: Frêne vert · maillet bois · 0 fibre tranchée
+
+Frappez le **coutre à fendre (départoir)** avec un maillet en bois dur pour séparer la bille de frêne frais entre ses fibres naturelles. Contrairement à la scie circulaire qui coupe en travers du fil, la fente suit les ondulations du bois et conserve **100 % de sa résistance** en flexion et au choc.
+
+---
+image: carte-forge-banc-plane.webp
+alt: Façonnage ergonomique d'un manche de frêne serré au pied dans la mâchoire d'un banc d'âne et tiré à la plane à deux poignées
+badge: Façonnage
+ton: ochre
+titre: 2. Tirer à la plane sur banc d'âne
+meta: Serrage au pied · cernes parallèles à l'effort
+
+Enfourchez le **banc d'âne**, bloquez l'ébauche à la pédale et tirez la **plane** vers vous en longs copeaux réguliers pour sculpter un manche en moins de 30 minutes. Vérifiez que les cernes annuels restent parallèles à l'axe de frappe, puis cirez aussitôt les extrémités pour éviter les fentes au séchage.
+
+---
+image: carte-forge-foyer-rouge-cerise.webp
+alt: Lame d'acier carboné chauffée au rouge cerise clair dans un foyer de charbon de bois dur et testée avec un aimant au point de Curie
+badge: Chauffe · 800–830 °C
+ton: terracotta
+titre: 3. Chauffe au rouge cerise & test aimant
+meta: Charbon de bois dur · point de Curie ~770 °C
+
+Chauffez l'acier de récupération carboné (lime, lame de ressort) calmement au charbon de bois dur, sans souffler à l'excès ni jamais dépasser le jaune clair. Dès que **l'aimant ne colle plus (~770 °C)**, poursuivez légèrement jusqu'au **rouge cerise clair (800–830 °C)** uniforme sur tout le tranchant.
+
+---
+image: carte-forge-trempe-revenu.webp
+alt: Immersion verticale d'une lame rouge cerise dans un bac d'huile végétale tiède puis contrôle de la teinte jaune paille à bronze du revenu
+badge: Trempe & Revenu
+ton: slate
+titre: 4. Trempe à l'huile tiède & revenu obligatoire
+meta: Huile 50–60 °C · four 190–250 °C (1–2 h)
+
+Plongez la lame **tranchant en bas** (mouvement avant-arrière, jamais latéral) dans de l'huile végétale préchauffée à **50–60 °C** pour former une martensite dure sans tapure. Enchaînez aussitôt par un **revenu au four de 1 à 2 h** (190–210 °C jaune paille pour couteau ; 230–250 °C bronze pour binette/hachette) afin qu'elle ne casse pas comme du verre.
+
+===
+**Rappels sécurité atelier** : jamais de tuyau galvanisé au foyer (`ZnO` toxique), zéro vêtement synthétique qui fond sur la peau, forge en extérieur contre le `CO`, et chiffons à l'huile de lin séchés à plat dehors.
+:::
+
 :::attention Sécurité vitale à la forge — zéro compromis
 - **Vêtements 100 % coton, lin, laine ou cuir** : **JAMAIS de polyester, nylon ou polaire !** Une étincelle ou un morceau chaud fait fondre le synthétique instantanément sur la peau, aggravant dramatiquement les brûlures.
 - **Yeux et mains** : lunettes de protection systématiques (éclats de calamine chaude et étincelles), chaussures fermées en cuir ; utilisez des gants ajustés (attention aux gants trop larges dans lesquels une braise brûlante peut tomber et rester coincée).

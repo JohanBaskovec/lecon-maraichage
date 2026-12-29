@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 21.1 — Plan de culture annuel, séries & mètres linéaires"
-intro = "Cinq questions pour concevoir un plan de culture bio-intensif sans temps mort, sans rupture et sans gaspillage."
+intro = "Huit questions pratiques pour concevoir un plan de culture bio-intensif en Gantt, calculer vos rendements, éviter le creux de soudure et réussir 2 à 3 rotations par planche."
 
 [[questions]]
 id = "pla-q1"
@@ -61,3 +61,41 @@ kind = "boolean"
 prompt = "Vrai ou Faux : Lors d'une première année d'installation (ou de jardin nourricier), il vaut mieux maîtriser parfaitement 15 à 20 espèces de base en séries régulières plutôt que d'éparpiller son énergie sur 45 espèces rares."
 answer = true
 explanation = "Vrai ! La simplicité du plan de culture est la première condition de la qualité, de la régularité des paniers et de la santé mentale du maraîcher."
+
+[[questions]]
+id = "pla-q6"
+kind = "choice"
+prompt = "Pour éviter qu'une planche ne soit réservée par deux cultures en même temps sur votre diagramme de Gantt, quelle durée complète d'occupation au champ faut-il tracer ?"
+options = [
+  "Uniquement la durée en pépinière (JPEP)",
+  "La durée entre plantation et 1ʳᵉ récolte (JTP) + la fenêtre de récolte (JREC) + 3 à 7 jours de transition/préparation",
+  "Uniquement les 7 jours qui précèdent la récolte",
+  "Toujours 30 jours fixes quelle que soit l'espèce"
+]
+correct_index = 1
+explanation = "L'erreur classique en Gantt est d'oublier la fenêtre de récolte (JREC, qui dure 10 à 90 jours selon les espèces) et les quelques jours de nettoyage/préparation : seule la somme JTP + JREC + transition donne la vraie date de libération de la planche."
+
+[[questions]]
+id = "pla-q7"
+kind = "choice"
+prompt = "Quand se prépare réellement la sortie du « creux de soudure » d'avril–mai (période où les légumes d'hiver sont épuisés et où ceux d'été ne produisent pas encore) ?"
+options = [
+  "En achetant uniquement des plants de tomates au 15 mai",
+  "Dès la mi-juillet à début septembre de l'année précédente (semis d'automne/hiver sous tunnel froid : épinards, laitues d'hiver, oignons blancs, mâche) complétés par des semis très précoces en février",
+  "En laissant toutes les serres vides entre octobre et mars",
+  "En doublant la surface de courges Butternut"
+]
+correct_index = 1
+explanation = "Le creux de soudure d'avril–mai se résout dès août–septembre de l'année précédente ! Oublier les semis d'automne parce qu'on est débordé par les tomates en août laisse les paniers vides huit mois plus tard."
+
+[[questions]]
+id = "pla-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre logique d'une année sur une planche rapide (3 rotations / 3 familles botaniques distinctes) ces 4 séquences culturales :"
+steps = [
+  "Mars → fin avril : radis et navets primeurs (Brassicacées, 45 j)",
+  "Début mai → fin juillet : haricots verts nains (Fabacées, 80 j) ou laitues pommées (Astéracées)",
+  "Fin août → décembre : mâche (Caprifoliacées) ou épinards d'hiver (Amaranthacées)",
+  "Janvier–février : libération progressive, apport léger de compost mûr et préparation avant le nouveau cycle de printemps"
+]
+explanation = "Enchaîner Brassicacées → Fabacées/Astéracées → Caprifoliacées/Amaranthacées permet 3 récoltes sur la même planche dans l'année sans jamais répéter la même famille botanique."

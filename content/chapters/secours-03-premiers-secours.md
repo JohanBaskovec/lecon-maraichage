@@ -56,6 +56,54 @@ La fabrication de savon à froid (`NaOH` en perles/lessive), l'usage de chaux vi
 
 {{schema:algorithme-premiers-secours-terrain}}
 
+:::cartes id=gestes-premiers-secours cols=2
+@titre Les 4 gestes d'urgence vitale et de terrain en images
+@soustitre Quatre réflexes conformes aux recommandations PSC à ancrer visuellement avant l'arrivée des secours (15 / 18 / 112 / 114).
+
+---
+image: carte-secours-compression-hemorragie.webp
+alt: Secouriste pratiquant une compression manuelle directe forte sur une plaie hémorragique à travers des compresses sur une victime allongée
+badge: Urgence vitale
+ton: terracotta
+titre: 1. Compression directe forte (hémorragie)
+meta: Victime allongée · pression continue · sauf corps fiché
+
+Appuyez **immédiatement et fortement** sur la plaie qui saigne abondamment à travers compresses ou linge propre (jamais si une lame ou un éclat est planté dedans !), allongez la victime et ne relâchez pas. N'utilisez le garrot homologué (5–7 cm au-dessus, heure notée, **jamais desserré**) que si la compression est impossible ou inefficace.
+
+---
+image: carte-secours-pls-position.webp
+alt: Victime inconsciente qui respire normalement placée en Position Latérale de Sécurité stable sur le côté, jambe supérieure fléchie et bouche orientée vers le sol
+badge: Inconscient respirant
+ton: slate
+titre: 2. Position Latérale de Sécurité (PLS)
+meta: Voies aériennes libres · surveillance continue
+
+Si la victime ne répond pas mais **respire normalement**, tournez-la doucement en bloc sur le côté, jambe supérieure fléchie à angle droit stabilisant le bassin et tête légèrement basculée bouche ouverte vers le bas. Cette posture évite l'étouffement par la langue ou les vomissements en attendant le 15/112.
+
+---
+image: carte-secours-rincage-brulure.webp
+alt: Rinçage doux et prolongé d'une main brûlée sous un filet d'eau courante tempérée à 15–20 °C coulant à 15 cm au-dessus de la lésion
+badge: Thermique / NaOH
+ton: ochre
+titre: 3. Rinçage doux et long à l'eau tempérée
+meta: Thermique 15–20 min · soude NaOH ≥ 20–30 min
+
+Sur brûlure thermique, appliquez la règle des **15–15–15** : eau à **15–20 °C**, à 15 cm, 15–20 min (zéro glaçon, zéro beurre ni corps gras). Sur brûlure chimique à la **soude (`NaOH`)**, rincez à grande eau courante **au moins 20–30 min** et **n'utilisez JAMAIS de vinaigre** (réaction exothermique qui aggrave la brûlure !).
+
+---
+image: carte-secours-retrait-tique.webp
+alt: Retrait délicat d'une tique fixée sur la peau à l'aide d'un crochet tire-tiques glissé à plat et tourné doucement sans écraser l'abdomen
+badge: Prévention Lyme
+ton: forest
+titre: 4. Retrait doux au crochet tire-tiques
+meta: Tourner sans tirer · zéro éther/alcool avant · suivi 30 j
+
+Glissez la fente du crochet tire-tiques au ras de la peau sans jamais comprimer l'abdomen, puis **tournez lentement sans tirer brusquement** jusqu'à ce que la tique se décroche entière. N'appliquez **jamais d'éther, d'huile ni d'alcool avant le retrait** (risque de régurgitation infectieuse), désinfectez ensuite et surveillez la peau pendant 30 jours.
+
+===
+**Rappel formation** : aucun schéma ne remplace la mémoire musculaire — consacrez une journée à une formation pratique **PSC (Premiers Secours Citoyen)** pour ancrer PLS, compression et massage cardiaque.
+:::
+
 ## 4. Coup de chaleur, hypothermie & intoxications rurales
 
 ### A. Coup de chaleur (urgence vitale !) vs simple coup de chaud

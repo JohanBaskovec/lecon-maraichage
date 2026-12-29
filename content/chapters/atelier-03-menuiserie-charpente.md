@@ -42,6 +42,54 @@ Une vis à bois standard fine ou une vis à placo noire est en acier **très dur
 
 {{schema:assemblages-charpente-contreventement}}
 
+:::cartes id=gestes-charpente-assemblages cols=2
+@titre Les 4 gestes d'assemblage d'une petite charpente qui dure 40 ans
+@soustitre Transférer les charges bois sur bois, trianguler contre le vent et tenir chaque poteau hors zone d'humidité.
+
+---
+image: carte-charpente-mi-bois.webp
+alt: Dessin technique aquarelle d'un assemblage à mi-bois où chaque pièce est évidée de la moitié de son épaisseur pour s'emboîter à fleur
+badge: Cadres & châssis
+ton: forest
+titre: 1. Assemblage à mi-bois
+meta: Entaille 50 % / 50 % · affleurant · scie & ciseau
+
+Tracez la largeur exacte de chaque pièce, sciez à mi-épaisseur puis évidez au ciseau à bois bien affûté jusqu'à obtenir un appui plat sans jeu. Simple, rapide et sans surépaisseur, il est idéal pour cadres de serres bois, châssis froids, portes de poulailler et croisements de solives.
+
+---
+image: carte-charpente-tenon-mortaise.webp
+alt: Assemblage traditionnel tenon-mortaise chevillé à tire avec tenon au tiers central et cheville en chêne sec décalée de 1 à 2 mm
+badge: Bois sur bois
+ton: ochre
+titre: 2. Tenon-mortaise chevillé « à tire »
+meta: Tenon au tiers central · cheville chêne/acacia sec
+
+Taillez le tenon au tiers central de la section et ajustez la mortaise pour que l'épaulement repose directement bois sur bois. Percez la mortaise, marquez le tenon en décalant le trou de **1 à 2 mm vers l'épaulement** : en frappant la cheville en chêne sec, l'assemblage se resserre mécaniquement en force !
+
+---
+image: carte-charpente-contreventement.webp
+alt: Contreventement d'un portique en bois par jambes de force en diagonale à 45° dans les deux axes et écharpe de porte en compression
+badge: Anti-tempête
+ton: slate
+titre: 3. Contreventement en triangle (45°)
+meta: 2 axes X & Y · écharpe bas-gonds → haut-serrure
+
+Un rectangle plie sous le vent ; seul le **triangle est géométriquement indéformable**. Posez des jambes de force à 45° (50–80 cm) dans les deux axes de l'abri ; sur une porte ou un portail, l'écharpe part toujours du **bas côté gonds vers le haut côté serrure** pour travailler en compression.
+
+---
+image: carte-charpente-pied-poteau-hors-sol.webp
+alt: Poteau en douglas surélevé de 15 cm au-dessus d'un plot béton hors gel grâce à un pied de poteau métallique galvanisé boulonné
+badge: Hors humidité
+ton: terracotta
+titre: 4. Pied de poteau galvanisé hors sol
+meta: Garde au sol ≥ 15 cm · plot béton hors gel · inox/galva
+
+Ne noyez **jamais** un poteau bois dans la terre ni directement dans le béton poreux qui gorge le bois debout par capillarité. Boulonnez chaque poteau sur un pied galvanisé surélevé d'au moins **15 cm au-dessus du sol** (hors rejaillissement de pluie), ancré dans un plot béton lesté contre l'arrachement au vent.
+
+===
+**Rappel quincaillerie** : bannissez les vis à placo noires cassantes ; utilisez vis de charpente structurelles homologuées (ETA) ou pointes annelées, et passez impérativement en **inox A2/A4** dans le chêne, le châtaignier et le robinier.
+:::
+
 ## 4. Règles de portée pratiques (solives, chevrons) & ancrage au vent
 
 Sans remplacer une note de calcul d'ingénieur pour une maison d'habitation ([Ch. 29.2](/cours/techniques-construction-et-materiaux)), quelques **ordres de grandeur fiables** évitent de sous-dimensionner un petit abri, une mezzanine légère ou une toiture de cabanon :

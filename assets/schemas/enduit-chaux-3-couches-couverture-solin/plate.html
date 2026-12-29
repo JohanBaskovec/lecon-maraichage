@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 530px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 530px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="530">
+<svg viewBox="0 0 1140 530" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="530" fill="url(#paper-bg)"/>
+  
+  <!-- Left: 3-Coat Traditional Lime Render Cross-Section -->
+  <rect x="18" y="18" width="548" height="494" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="292" y="46" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#7A4F10">Enduit traditionnel à la chaux : les 3 couches perspirantes</text>
+
+  <!-- Stone wall -->
+  <rect x="44" y="76" width="110" height="270" fill="#B5A996" stroke="#5D4F42" stroke-width="2"/>
+  <rect x="52" y="90" width="90" height="54" rx="4" fill="#CFC4B2" stroke="#7B6E5C"/>
+  <rect x="54" y="154" width="88" height="62" rx="4" fill="#C4B8A5" stroke="#7B6E5C"/>
+  <rect x="52" y="226" width="92" height="56" rx="4" fill="#CFC4B2" stroke="#7B6E5C"/>
+  <rect x="54" y="290" width="88" height="46" rx="4" fill="#C4B8A5" stroke="#7B6E5C"/>
+  <text x="99" y="368" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#2D241C">Mur pierre</text>
+  <text x="99" y="384" text-anchor="middle" class="sans" font-size="11.5" fill="#3B5F7A">Mouillé veille !</text>
+
+  <!-- Layer 1: Gobetis (3-5 mm, 1:2) -->
+  <rect x="154" y="76" width="38" height="270" fill="#A68B6B" stroke="#5D4126" stroke-width="1.5"/>
+  <text x="173" y="212" text-anchor="middle" transform="rotate(-90 173 212)" class="sans" font-size="12.5" font-weight="700" fill="#FFF">1 · GOBETIS (3–5 mm)</text>
+
+  <!-- Layer 2: Corps d'enduit (10-15 mm, 1:2.5-3) -->
+  <rect x="192" y="76" width="66" height="270" fill="#D4BC98" stroke="#7A4F10" stroke-width="1.5"/>
+  <text x="225" y="212" text-anchor="middle" transform="rotate(-90 225 212)" class="sans" font-size="12.5" font-weight="700" fill="#5D4126">2 · CORPS (12–15 mm)</text>
+
+  <!-- Layer 3: Finition (3-5 mm, 1:3 CL90) -->
+  <rect x="258" y="76" width="36" height="270" fill="#F2E6D0" stroke="#B67A22" stroke-width="1.5"/>
+  <text x="276" y="212" text-anchor="middle" transform="rotate(-90 276 212)" class="sans" font-size="12" font-weight="700" fill="#7A4F10">3 · FINITION</text>
+
+  <!-- Vapor permeability arrow -->
+  <path d="M 110 120 L 322 120" stroke="#3B5F7A" stroke-width="3" stroke-dasharray="5 3" marker-end="url(#arr-slate)"/>
+  <text x="332" y="114" class="sans" font-size="12.5" font-weight="700" fill="#25435A">Vapeur d'eau libre</text>
+  <text x="332" y="132" class="sans" font-size="11.8" fill="#5D4F42">(règle du plus gras</text>
+  <text x="332" y="148" class="sans" font-size="11.8" fill="#5D4F42">au plus maigre !)</text>
+
+  <!-- Ratios table -->
+  <rect x="316" y="172" width="230" height="174" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="431" y="196" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7A4F10">Dosages (Chaux : Sable)</text>
+  <text x="330" y="224" class="sans" font-size="12.5" font-weight="700">1. Gobetis :</text><text x="415" y="224" class="sans" font-size="12.5">1 NHL 3,5 : 2 gros</text>
+  <text x="330" y="252" class="sans" font-size="12.5" font-weight="700">2. Corps :</text><text x="415" y="252" class="sans" font-size="12.5">1 NHL 3,5 : 2,5–3</text>
+  <text x="330" y="280" class="sans" font-size="12.5" font-weight="700">3. Finition :</text><text x="415" y="280" class="sans" font-size="12.5">1 CL 90/NHL2 : 3 fin</text>
+  <text x="330" y="312" class="sans" font-size="12" font-weight="700" fill="#A63F2B">⚠ pH 12,5 = lunettes + gants</text>
+  <text x="330" y="332" class="sans" font-size="11.8" fill="#5C4422">✗ Jamais de ciment sur mur ancien</text>
+
+  <!-- Lime cycle bottom bar -->
+  <rect x="44" y="406" width="502" height="86" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="295" y="432" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">Cycle de la chaux &amp; distinction CL vs NHL</text>
+  <text x="295" y="456" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">CL 90 (aérienne) : prise au CO₂ seul (souple, intérieur/finitions)</text>
+  <text x="295" y="478" text-anchor="middle" class="sans" font-size="12.5" fill="#2F5938">NHL 3,5 (hydraulique naturelle) : prise eau + air (extérieur, pierres, dalles)</text>
+
+  <!-- Right: Traditional Roofing, Flashing (Solin) & Zinc Gutter -->
+  <rect x="584" y="18" width="538" height="494" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="853" y="46" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#25435A">Couverture ventilée, solin étanche &amp; gouttière zinc</text>
+
+  <!-- Roof wall junction with solin -->
+  <rect x="614" y="76" width="46" height="240" fill="#B5A996" stroke="#5D4F42" stroke-width="2"/>
+  <text x="637" y="196" text-anchor="middle" transform="rotate(-90 637 196)" class="sans" font-size="12" font-weight="700" fill="#2D241C">Mur pignon</text>
+  <!-- Rafter + HPV screen + counter-batten + batten + tiles -->
+  <polygon points="660,170 1020,288 1012,312 660,196" fill="#C49A6C" stroke="#5D4126" stroke-width="1.8"/>
+  <!-- HPV screen line -->
+  <line x1="660" y1="164" x2="1024" y2="282" stroke="#3B5F7A" stroke-width="3" stroke-dasharray="6 3"/>
+  <!-- Tiles stepped -->
+  <polyline points="670,152 732,172 736,162 798,182 802,172 864,192 868,182 930,202 934,192 1005,216" fill="none" stroke="#A63F2B" stroke-width="7" stroke-linecap="round"/>
+  <!-- Zinc Solin flashing tucked into wall & over top tile -->
+  <polyline points="650,126 660,126 660,152 710,168" fill="none" stroke="#3B5F7A" stroke-width="5"/>
+  <rect x="676" y="84" width="174" height="48" rx="7" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.5"/>
+  <text x="763" y="105" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#25435A">Solin zinc + engravure</text>
+  <text x="763" y="123" text-anchor="middle" class="sans" font-size="11.8" fill="#2D241C">Recouvrement &gt; 12 cm</text>
+  <line x1="676" y1="116" x2="662" y2="132" stroke="#3B5F7A" stroke-width="1.8"/>
+
+  <!-- Half-round zinc gutter at eaves -->
+  <path d="M 1010 232 A 24 24 0 0 0 1058 232 Z" fill="#8AA0B0" stroke="#25435A" stroke-width="2.2"/>
+  <!-- Raindrop entering gutter cleanly -->
+  <path d="M 1006 218 Q 1022 222 1028 236" fill="none" stroke="#3B5F7A" stroke-width="2.5" marker-end="url(#arr-slate)"/>
+  <rect x="896" y="114" width="206" height="66" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="999" y="136" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">Gouttière demi-ronde</text>
+  <text x="999" y="155" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">Pente : 3 à 5 mm / mètre</text>
+  <text x="999" y="172" text-anchor="middle" class="sans" font-size="11.8" fill="#2F5938">Crapaudine anti-feuilles ✓</text>
+
+  <!-- Ventilation label -->
+  <text x="840" y="274" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#26482B">Contre-liteau ≥ 20 mm = lame d'air ventilée sous tuiles</text>
+
+  <!-- Safety & Maintenance box -->
+  <rect x="610" y="340" width="486" height="152" rx="9" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.6"/>
+  <text x="853" y="366" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7D2919">⚠ 4 règles de sécurité &amp; longévité toiture</text>
+  <text x="628" y="394" class="sans" font-size="12.5" fill="#2D241C">1. JAMAIS monter sur toit mouillé, gelé, moussu ou plaques fibrociment (amiante !)</text>
+  <text x="628" y="418" class="sans" font-size="12.5" fill="#2D241C">2. Harnais + ligne de vie ou échelle de toit accrochée au faîtage dès 3 m</text>
+  <text x="628" y="442" class="sans" font-size="12.5" fill="#2D241C">3. Nettoyage gouttières 2×/an (novembre &amp; printemps) → protège murs &amp; cuve pluie</text>
+  <text x="628" y="466" class="sans" font-size="12.5" fill="#2D241C">4. Pureau respecté + écran HPV → zéro infiltration par vent violent</text>
+
+</svg>
+</body>
+</html>

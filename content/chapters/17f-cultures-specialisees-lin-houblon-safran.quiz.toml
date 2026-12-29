@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 18.6 — Lin & chanvre textiles, houblonnière, safran & truffe"
+intro = "Huit questions pratiques sur le semis et le rouissage du lin, le cadre légal du chanvre, la culture du houblon et du safran, et l'écologie réelle de la truffe noire."
+
+[[questions]]
+id = "spec-q1"
+kind = "choice"
+image = "lin-textile-houblon-safran-truffe.webp"
+prompt = "En observant les quatre cultures spécialisées illustrées sur cette planche (lin textile, houblon, safran et chêne truffier), laquelle suit un cycle inversé (dormance sèche d'été, floraison explosive en octobre) où il faut 150 à 200 fleurs pour produire 1 seul gramme sec ?"
+options = [
+  "Le lin textile (Linum usitatissimum)",
+  "Le houblon grimpant (Humulus lupulus)",
+  "Le safran (Crocus sativus), dont on récolte à l'aube les 3 stigmates rouge carmin",
+  "Le chêne pubescent mycorhizé"
+]
+correct_index = 2
+explanation = "Crocus sativus reste en dormance sèche tout l'été, fleurit en octobre, puis pousse tout l'hiver. Il faut 150 à 200 fleurs cueillies chaque matin à l'aube et émondées le jour même pour obtenir 1 g de safran sec."
+
+[[questions]]
+id = "spec-q2"
+kind = "choice"
+prompt = "Pour obtenir des fibres longues et fines de lin textile, comment faut-il semer et récolter cette culture ?"
+options = [
+  "Semer très clair (50 graines/m²) pour favoriser les branches latérales et faucher haut à la faux",
+  "Semer très dense (1 800–2 000 graines/m²) une variété fibre pour obtenir des tiges hautes, fines et droites, puis ARRACHER les plantes avec la racine (jamais faucher) avant rouissage",
+  "Semer du lin alimentaire brun en automne et le passer à la moissonneuse",
+  "Bouturer des tiges de lin dans un bassin d'eau stagnante"
+]
+correct_index = 1
+explanation = "La forte densité (1 800–2 000 graines/m²) empêche la ramification et affine les fibres libériennes ; l'arrachage conserve toute la longueur utile et évite la pourriture dans des tiges coupées durant le rouissage."
+
+[[questions]]
+id = "spec-q3"
+kind = "choice"
+prompt = "Quel est le rôle biologique exact du rouissage (à la rosée ou à l'eau) dans la transformation du lin textile ?"
+options = [
+  "Teindre naturellement les fibres en bleu indigo",
+  "Déclencher une pectinolyse microbienne contrôlée qui dissout les pectines collant les fibres libériennes au cœur ligneux (anas) afin de permettre le broyage et le teillage",
+  "Augmenter la teneur en huile oméga-3 des tiges",
+  "Stériliser les graines avant le semis suivant"
+]
+correct_index = 1
+explanation = "Le rouissage utilise des champignons de rosée (ou bactéries en eau) pour digérer les pectines qui lient les fibres au bois interne, sans aller trop loin sous peine de fragiliser la cellulose."
+
+[[questions]]
+id = "spec-q4"
+kind = "choice"
+prompt = "En houblonnière familiale (Humulus lupulus), quels pieds doit-on planter et à quelle température maximale faut-il sécher les cônes pour préserver la lupuline ?"
+options = [
+  "Uniquement des pieds mâles, séchés au four à 95 °C",
+  "Uniquement des pieds femelles certifiés (seuls producteurs de cônes riches en lupuline), palissés à 4–6 m sur 3–4 lianes et séchés à 40–45 °C max",
+  "Un mélange 50/50 de pieds mâles et femelles séchés en plein soleil à 70 °C",
+  "Des graines sauvages de fossé récoltées au printemps et congelées fraîches sans séchage"
+]
+correct_index = 1
+explanation = "Le houblon est dioïque : seuls les pieds femelles non pollinisés donnent des cônes sans graines riches en lupuline aromatique et amérisante. Un séchage doux à 40–45 °C max évite la perte des huiles essentielles."
+
+[[questions]]
+id = "spec-q5"
+kind = "choice"
+prompt = "Quelle condition pédologique est ABSOLUMENT indispensable pour espérer récolter des truffes noires du Périgord (Tuber melanosporum) ?"
+options = [
+  "Une terre de bruyère acide (pH 5,0) constamment détrempée en sous-bois dense",
+  "Un sol CALCAIRE (pH eau 7,5–8,3), grumeleux et très bien drainé, planté de plants mycorhizés certifiés CTIFL/INRAE avec un délai réel de 7 à 12 ans",
+  "Un sable pur acide enrichi de 30 cm de fumier frais chaque année",
+  "N'importe quel sol tant qu'on enterre quelques épluchures de truffe sous un pommier"
+]
+correct_index = 1
+explanation = "Tuber melanosporum exige un sol calcaire basique (pH 7,5–8,3), aéré, drainant, chaud et ensoleillé (avec eau estivale), des plants contrôlés CTIFL/INRAE et 7 à 12 ans de patience sans garantie commerciale miraculeuse."
+
+[[questions]]
+id = "spec-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : En France, un particulier a le droit de semer librement du chanvre textile dans son jardin potager et de ressemer chaque année ses propres graines tant que la variété contient moins de 0,3 % de THC."
+answer = false
+explanation = "Faux ! Le cadre légal français réserve la culture du chanvre (même < 0,3 % THC) aux agriculteurs actifs utilisant exclusivement des semences certifiées de variétés inscrites au catalogue UE (interdiction de ressemer sa propre récolte) avec conservation des étiquettes et déclaration."
+
+[[questions]]
+id = "spec-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : L'apparition d'un « brûlé » (zone sans herbe en anneau autour du chêne truffier) est un signe d'activité du mycélium, mais ne garantit pas à lui seul une production abondante ni rapide."
+answer = true
+explanation = "Vrai ! Le brûlé témoigne de l'activité allélopathique du mycélium (souvent vers 4–7 ans), mais d'autres facteurs (hydrométrie d'été, taille, pH, concurrence fongique) décident de la fructification réelle, qui reste irrégulière."
+
+[[questions]]
+id = "spec-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés de la récolte et transformation du lin textile en filasse prête à filer :"
+steps = [
+  "Arracher les tiges entières avec la racine (~100 j après semis) puis égruger les capsules de graines",
+  "Pratiquer le rouissage contrôlé (à terre 3–6 semaines à la rosée) pour dissoudre les pectines liant fibres et bois",
+  "Broyer la paille bien sèche (broie) puis la teiller (écang) pour détacher et éliminer les débris ligneux (anas)",
+  "Peigner / sérancer la filasse sur dents fines pour séparer le lin long brin de l'étoupe"
+]
+explanation = "Arrachage + égrugage → rouissage (pectinolyse) → broyage & teillage (élimination des anas) → peignage/sérançage séparant long brin et étoupe !"

@@ -46,7 +46,12 @@ const SCENARIOS = {
     coverAlt: "Quatre planches permanentes en plein été",
     harvestMax: 55,
     harvestLow: 38,
+    harvestUnit: " kg",
+    summaryVerb: "récolté",
     summaryUnit: "de légumes bio sur vos 4 planches",
+    startBtn: "Démarrer la saison (Janvier → Décembre)",
+    turnPrefix: "Mois",
+    gauges: ["Santé du sol", "Réserve d'eau", "Biodiversité", "Récoltes cumulées"],
   },
   microferme: {
     label: "Micro-ferme autonome — Potager, verger, élevage, eau & énergie",
@@ -56,7 +61,42 @@ const SCENARIOS = {
     coverAlt: "Micro-ferme autonome combinant verger, potager et haies nourricières",
     harvestMax: 72.5,
     harvestLow: 48,
+    harvestUnit: " kg",
+    summaryVerb: "récolté",
     summaryUnit: "de productions vivrières (potager, verger, œufs, miel & réserves)",
+    startBtn: "Démarrer la saison (Janvier → Décembre)",
+    turnPrefix: "Mois",
+    gauges: ["Santé du sol", "Réserve d'eau", "Biodiversité", "Récoltes cumulées"],
+  },
+  proBfr: {
+    label: "Maraîchage pro — Trésorerie (BFR), plan de culture & équipe (12 mois)",
+    shortLabel: "Maraîchage pro & BFR",
+    desc: "Installez et pilotez une <strong>micro-ferme maraîchère bio-intensive de 2 500 m²</strong> : matelas de trésorerie (creux BFR d'avril-mai), choix micro-BA/réel, mix AMAP/marché/chefs, embauche TESA, ergonomie post-récolte, climat 2050 et prévention du burn-out.",
+    cover: "/static/img/tresorerie-bfr-comptabilite-ferme.webp",
+    coverAlt: "Bureau paysan de pilotage de trésorerie BFR et plan de culture",
+    harvestMax: 42,
+    harvestLow: 28,
+    harvestUnit: " k€",
+    summaryVerb: "encaissé",
+    summaryUnit: "de chiffre d'affaires annuel sur 2 500 m²",
+    startBtn: "Démarrer l'exercice annuel (Janvier → Décembre)",
+    turnPrefix: "Mois",
+    gauges: ["Trésorerie & BFR", "Sol & itinéraires", "Équipe & légalité", "Chiffre d'affaires"],
+  },
+  crise15j: {
+    label: "15 jours hors-réseau — Gestion de crise & coupure longue (J1 → J15)",
+    shortLabel: "15 j hors-réseau (Crise)",
+    desc: "Une tempête hivernale coupe <strong>électricité, eau courante et télécoms pour 15 jours</strong>. Gérez sereinement eau potable (3 L/p/j), congélateur, poêle &amp; détecteur CO, batteries LiFePO₄, radio PMR446, alerte crue, premiers secours et entraide de hameau.",
+    cover: "/static/img/securite-incendie-ramonage-old-coupe-feu.webp",
+    coverAlt: "Maison rurale résiliente équipée pour une coupure prolongée",
+    harvestMax: 15,
+    harvestLow: 11,
+    harvestUnit: " j",
+    summaryVerb: "assuré",
+    summaryUnit: "d'autonomie sereine et sécurisée sans réseau",
+    startBtn: "Lancer la simulation (Jour 1 → Jour 15)",
+    turnPrefix: "Étape",
+    gauges: ["Eau & hygiène", "Énergie & chaleur", "Sécurité & santé", "Autonomie sécurisée"],
   },
 };
 
@@ -841,6 +881,762 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
   ];
 }
 
+function buildProBfrTurns(climateKey, soilKey) {
+  const isMed = climateKey === "mediterraneen";
+  const isArgile = soilKey === "argileux";
+  return [
+    {
+      month: "Janvier",
+      season: "Plan financier",
+      image: "/static/img/tresorerie-bfr-comptabilite-ferme.webp",
+      title: "Boucler le budget de trésorerie (BFR) & le régime fiscal",
+      event:
+        "Vous démarrez votre saison sur 2 500 m² de planches permanentes. Vos achats de semences, terreau, voiles et cotisations MSA tombent entre janvier et mai, avant vos premiers gros marchés d'été.",
+      choices: [
+        {
+          label:
+            "Construire un plan de trésorerie mensuel sur 12 mois avec un matelas BFR couvrant 6 mois de charges fixes et comparer micro-BA vs réel avec un comptable agricole avant tout crédit",
+          effects: { soil: 10, water: 5, bio: 6, harvest: 1.5 },
+          lesson:
+            "Réflexe vital (Ch. 22.4) : 60 à 70 % des dépenses sortent avant juin. Sans matelas BFR dédié ni simulation fiscale (amortissements au réel vs abattement micro-BA), même une ferme rentable casse sa trésorerie au printemps.",
+        },
+        {
+          label:
+            "Utiliser toute votre épargne disponible pour acheter du matériel neuf flambant neuf en janvier en comptant sur les ventes de mai pour payer la MSA",
+          effects: { soil: -14, water: 0, bio: 0, harvest: 0.5 },
+          lesson:
+            "Piège classique d'installation (Ch. 22.4) : immobiliser son fonds de roulement en matériel neuf avant la saison crée une impasse de trésorerie dès avril-mai.",
+        },
+        {
+          label:
+            "Démarrer en cotisant solidaire sans suivre vos heures ni vos factures, en pensant voir le résultat en fin d'année",
+          effects: { soil: -6, water: -2, bio: -8, harvest: 0.5 },
+          lesson:
+            "Attention : le cotisant solidaire ne valide pas de trimestres de retraite agricole et l'absence de tableau mensuel masque les cultures déficitaires (Ch. 22.4).",
+        },
+      ],
+    },
+    {
+      month: "Février",
+      season: "Pépinière & Abris",
+      image: "/static/img/serre-bioclimatique-adossee-walipini.webp",
+      title: "Démarrer la pépinière et commander terreau & fournitures",
+      event:
+        "Votre serre froide et votre pépinière doivent produire 8 000 plants de printemps en mottes pressées. Les coûts de chauffage électrique explosent si la pépinière est mal isolée.",
+      choices: [
+        {
+          label:
+            "Grouper les commandes de terreau bio et graines avec deux fermes voisines, isoler la table de germination (nappe chauffante ciblée + double voile P17) et caler les séries sur un diagramme de Gantt",
+          effects: { soil: 8, water: 8, bio: 5, harvest: 1.5 },
+          lesson:
+            "Maîtrise bio-intensive (Ch. 14.5 & 21.1) : chauffer uniquement la zone racinaire sous double couverture réduit la facture énergétique de 70 % et la commande groupée allège le BFR.",
+        },
+        {
+          label:
+            "Chauffer tout le tunnel de 200 m² à 18 °C au canon à air chaud pendant 6 semaines",
+          effects: { soil: -12, water: 2, bio: -2, harvest: 1 },
+          lesson:
+            "Gouffre financier et écologique : chauffer un tunnel simple paroi en février engloutit la marge nette des primeurs (Ch. 14.2 & 14.5).",
+        },
+        {
+          label:
+            "Acheter tous vos 8 000 plants prêts en jardinerie grand public au prix fort sans plan de séries",
+          effects: { soil: -10, water: -3, bio: 0, harvest: 1 },
+          lesson:
+            "Sur une micro-ferme, acheter en jardinerie multiplie par 4 à 6 le coût des plants et vous prive de variétés pro résistantes (Ch. 19.1).",
+        },
+      ],
+    },
+    {
+      month: "Mars",
+      season: "Financement printemps",
+      image: "/static/img/design-masterplan-ferme-zonage.webp",
+      title: "Sécuriser la trésorerie avant le creux d'avril-mai",
+      event:
+        "Les factures de printemps s'accumulent et vous finalisez votre organisation de vente. Deux AMAP locales vous proposent un partenariat de 35 paniers hebdomadaires.",
+      choices: [
+        {
+          label:
+            "Signer un contrat AMAP équilibré (35 paniers préfinancés en 3 chèques trimestriels) couvrant ~40 % du CA, tout en gardant un marché hebdomadaire pour la liberté de gamme",
+          effects: { soil: 12, water: 4, bio: 6, harvest: 3.0 },
+          lesson:
+            "Stratégie d'or (Ch. 22.4–22.5) : le préfinancement AMAP lisse exactement le creux de BFR du printemps, tandis que le marché valorise les surplus d'été à plein tarif.",
+        },
+        {
+          label:
+            "Refuser l'AMAP et tout miser sur un seul marché de plein vent du samedi matin",
+          effects: { soil: -6, water: 0, bio: -2, harvest: 1.5 },
+          lesson:
+            "Dépendance risquée (Ch. 22.5) : un seul orage ou week-end prolongé peut faire chuter vos ventes de 50 % avec des légumes frais périssables sur les bras.",
+        },
+        {
+          label:
+            "Brader vos paniers à 8 € pour attirer vite 80 adhérents sans calculer votre coût de revient horaire",
+          effects: { soil: -10, water: 0, bio: -6, harvest: 2.0 },
+          lesson:
+            "Piège classique : plus de volume sous-facturé vous fait travailler 65 h/semaine pour un revenu négatif ! (Ch. 21.5 & 22.3).",
+        },
+      ],
+    },
+    {
+      month: "Avril",
+      season: "Implantation & Aides",
+      image: "/static/img/grelinette-ergonomie.webp",
+      title: isArgile ? "Sol argileux lent à ressuyer & faux-semis" : "Surcharge de printemps & dossier aides (PCAE/DJA)",
+      event:
+        "Les premières séries de carottes, radis, laitues et navets démarrent. Vous avez un créneau pour déposer une demande d'aide PCAE pour votre station de lavage et serre.",
+      choices: [
+        {
+          label:
+            "Privilégier des faux-semis rigoureux + filets anti-insectes sur planches standardisées (80 cm) et n'engager les travaux PCAE qu'après réception de l'accusé d'éligibilité officiel",
+          effects: { soil: 8, water: 10, bio: 5, harvest: 3.0 },
+          lesson:
+            "Double sans-faute (Ch. 3.3 & 22.4) : démarrer un chantier avant l'accord écrit annule la subvention PCAE/DJA, et le faux-semis économise 50 h de désherbage manuel en mai.",
+        },
+        {
+          label:
+            "Acheter la serre tout de suite sur facture avant l'accord du dossier PCAE et négliger les faux-semis",
+          effects: { soil: -12, water: -8, bio: -4, harvest: 1.5 },
+          lesson:
+            "Erreur administrative fréquente : tout commencement d'exécution avant accusé officiel rend la dépense inéligible à la subvention (Ch. 22.4).",
+        },
+        {
+          label:
+            "Abandonner la standardisation des planches pour cultiver des largeurs différentes à chaque série",
+          effects: { soil: -2, water: -8, bio: -4, harvest: 1.5 },
+          lesson:
+            "Sans largeur standard (75–80 cm), ni bâches, ni arceaux, ni filets, ni semoir ne s'adaptent d'une planche à l'autre : perte énorme de temps ! (Ch. 21.1).",
+        },
+      ],
+    },
+    {
+      month: "Mai",
+      season: "Main-d'œuvre légale",
+      image: "/static/img/etal-marche-amap-equipe-ferme.webp",
+      title: "Pic de plantations d'été : renforcer l'équipe légalement",
+      event:
+        "Tomates, courgettes, haricots et désherbage explosent simultanément : vous avez besoin de 2 semaines de renfort productif. Un ami vous propose de « faire venir deux WWOOFers à temps plein sur le marché ».",
+      choices: [
+        {
+          label:
+            "Embaucher un saisonnier en 5 minutes via le TESA (MSA, déclaratif simplifié) ou un stagiaire avec convention tripartite officielle, en réservant le WWOOFing au partage non productif",
+          effects: { soil: 4, water: 6, bio: 14, harvest: 4.0 },
+          lesson:
+            "Conformité absolue (Ch. 22.5) : le TESA sécurise immédiatement contrat, fiche de paie et couverture ATEXA. Faire travailler un WWOOFer sur un marché ou en horaires imposés est du travail dissimulé !",
+        },
+        {
+          label:
+            "Faire récolter 40 h/semaine et tenir l'étal du marché par deux WWOOFers contre le gîte et le couvert",
+          effects: { soil: -8, water: 2, bio: -18, harvest: 3.0 },
+          lesson:
+            "Risque pénal et URSSAF/MSA majeur (Ch. 22.5) : en cas d'accident ou de contrôle, la requalification en travail dissimulé coûte des dizaines de milliers d'euros et engage votre responsabilité pénale.",
+        },
+        {
+          label:
+            "Travailler seul 85 heures par semaine sans dormir en laissant les adventices envahir la moitié des planches",
+          effects: { soil: -4, water: -8, bio: -12, harvest: 2.0 },
+          lesson:
+            "Voie royale vers l'épuisement et les pertes de récoltes : payer 2 semaines de TESA sur les pics rapporte bien plus que son coût en CA sauvé (Ch. 21.5 & 22.5).",
+        },
+      ],
+    },
+    {
+      month: "Juin",
+      season: "Vente & Post-récolte",
+      image: "/static/img/etal-marche-amap-equipe-ferme.webp",
+      title: "Scénographie d'étal, fraîcheur et lavage en marche en avant",
+      event:
+        "Vos premiers gros marchés d'été battent leur plein (mesclun, radis, courgettes, premières tomates). Les températures grimpent à 29 °C dès 10 h.",
+      choices: [
+        {
+          label:
+            "Récolter à l'aube, laver à l'eau potable en 3 bacs cascades (marche en avant), stocker au frais hors soleil, incliner vos caisses sur un étal abondant avec prix/kg + origine France + AB lisibles",
+          effects: { soil: 8, water: 6, bio: 8, harvest: 5.5 },
+          lesson:
+            "Standard pro (Ch. 21.3 & 22.5) : une récolte fraîche à l'aube divise la respiration Q₁₀ par 3, l'eau potable respecte l'hygiène HACCP et un étal incliné lisible augmente le panier moyen de +20 à +30 % !",
+        },
+        {
+          label:
+            "Laver les salades dans une cuve d'eau de pluie stagnante et exposer les bottes de radis en plein soleil sans affichage du prix au kilo",
+          effects: { soil: -6, water: -4, bio: -12, harvest: 2.5 },
+          lesson:
+            "Double faute grave (Ch. 21.3 & 22.3) : l'eau de lavage des légumes consommés crus DOIT être potable, et l'absence de prix au kilo/origine expose à une amende DGCCRF.",
+        },
+        {
+          label:
+            "Tout cueillir à 14 h en plein cagnard pour éviter de se lever tôt",
+          effects: { soil: -4, water: -4, bio: -2, harvest: 3.0 },
+          lesson:
+            "Un mesclun cueilli à 30 °C fane en 2 heures sur l'étal : jusqu'à 25 % de démarque sèche perdue ! (Ch. 21.3).",
+        },
+      ],
+    },
+    {
+      month: "Juillet",
+      season: "Canicule 2050",
+      image: "/static/img/climat-futur-analogues-invasives.webp",
+      title: isMed ? "Canicule 40 °C & coupure d'eau d'irrigation" : "Vague de chaleur 37 °C & punaise diabolique",
+      event:
+        "Le thermomètre dépasse 37 °C pendant 6 jours : les fleurs de tomates coulent sous serre et vous observez des punaises diaboliques (antennes à anneaux blancs) sur poivrons et tomates.",
+      choices: [
+        {
+          label:
+            "Poser un filet d'ombrage 35 % (ou blanchiment chaux) sur la serre, arroser tôt le matin sous paillis épais et protéger les cultures sensibles par filets insect-proof sans insecticide",
+          effects: { soil: 5, water: 12, bio: 8, harvest: 6.0 },
+          lesson:
+            "Adaptation climat 2050 (Ch. 10.5 & 14.2) : l'ombrage 30–40 % abaisse la température foliaire de 5–8 °C (sauvant la nouaison des tomates), et les filets bloquent les punaises tout en préservant les auxiliaires.",
+        },
+        {
+          label:
+            "Pulvériser un insecticide pyrèthre en plein après-midi sur toutes les fleurs et arroser au jet par-dessus le feuillage à 15 h",
+          effects: { soil: -4, water: -10, bio: -12, harvest: 3.0 },
+          lesson:
+            "Catastrophe agronomique (Ch. 7.1 & 10.5) : le pyrèthre détruit abeilles, bourdons et punaises prédatrices, et arroser en plein soleil brûle les feuilles et favorise l'oïdium/mildiou.",
+        },
+        {
+          label:
+            "Fermer les côtés de la serre pour « garder l'humidité » et attendre la pluie",
+          effects: { soil: -4, water: -12, bio: -2, harvest: 2.5 },
+          lesson:
+            "Sous serre fermée, l'air dépasse 50 °C en 30 minutes : pollen stérilisé à > 32 °C et nécrose apicale généralisée ! (Ch. 14.2).",
+        },
+      ],
+    },
+    {
+      month: "Août",
+      season: "Faim de printemps",
+      image: "/static/img/abris-saison-froide.webp",
+      title: "Préparer les revenus d'hiver et combler le trou d'avril",
+      event:
+        "Vos étals débordent de tomates et courgettes, mais votre plan de culture vous rappelle que si vous ne semez rien en août, votre chiffre d'affaires chutera à zéro entre novembre et avril.",
+      choices: [
+        {
+          label:
+            "Bloquer impérativement 2 demi-journées en août pour semer épinards, mâche, radis d'hiver, navets, fenouils et laitues d'hivernage sous tunnel, afin d'assurer un CA hivernal régulier",
+          effects: { soil: 8, water: 8, bio: 5, harvest: 5.5 },
+          lesson:
+            "Secret des maraîchers rentables (Ch. 14.1 & 21.1) : le chiffre d'affaires de novembre à mars se sème entre le 15 juillet et le 15 septembre !",
+        },
+        {
+          label:
+            "Ne cultiver que les tomates d'été et attendre mars suivant pour recommencer à semer",
+          effects: { soil: -8, water: -4, bio: -2, harvest: 4.5 },
+          lesson:
+            "Vous perdez 4 mois de ventes hivernales et risquez de perdre la fidélité de vos clients AMAP et marché au printemps (Ch. 14.1 & 22.5).",
+        },
+        {
+          label:
+            "Arracher les tomates encore saines dès le 1er août pour tout remplacer par des radis",
+          effects: { soil: -6, water: 0, bio: 0, harvest: 2.5 },
+          lesson:
+            "On utilise des planches dédiées ou la rotation des séries précoces (pois/pommes de terre) sans sacrifier le pic de marge des tomates d'août-septembre (Ch. 21.1).",
+        },
+      ],
+    },
+    {
+      month: "Septembre",
+      season: "Débouchés chefs",
+      image: "/static/img/genetique-pollinisation-selection-paysanne.webp",
+      title: "Développer la vente aux restaurateurs & valoriser les surplus",
+      event:
+        "Un chef local veut commander chaque jeudi 80 € de légumes originaux et aromatiques ; simultanément, vous avez 60 kg de tomates légèrement fendues invendables à l'étal frais.",
+      choices: [
+        {
+          label:
+            "Envoyer au chef une mercuriale SMS claire chaque mardi (produits, calibres, prix pro, franco) et transformer les tomates fendues en coulis pasteurisé (pH < 4,3) via un atelier collectif agréé",
+          effects: { soil: 9, water: 4, bio: 6, harvest: 5.0 },
+          lesson:
+            "Excellence commerciale (Ch. 22.3 & 22.5) : une mercuriale hebdomadaire fiable fidélise les chefs, et la transformation collective valorise 100 % des écarts de tri dans le respect légal HACCP.",
+        },
+        {
+          label:
+            "Vendre des bocaux de ratatouille stérilisés maison dans votre cuisine familiale sans étiquette ni autoclave",
+          effects: { soil: -6, water: 0, bio: -12, harvest: 2.5 },
+          lesson:
+            "Danger sanitaire (botulisme sur légumes pH > 4,6 sans autoclave) et infraction sanitaire grave en vente au public (Ch. 22.3 & 23.3).",
+        },
+        {
+          label:
+            "Livrer le chef 4 fois par semaine pour 15 € de commande à 25 km de la ferme",
+          effects: { soil: -8, water: 0, bio: -4, harvest: 2.5 },
+          lesson:
+            "Un franco de livraison minimum (ex. 60–80 €) et un jour fixe de tournée sont indispensables pour que la livraison ne dévore pas votre marge ! (Ch. 22.5).",
+        },
+      ],
+    },
+    {
+      month: "Octobre",
+      season: "Garde & Trésorerie",
+      image: "/static/img/nutrition-hivernale-nixtamalisation-mais.webp",
+      title: "Récolte des légumes de garde & point de gestion EBE",
+      event:
+        "Courges, patates douces, pommes de terre et carottes de garde arrivent à maturité. Vous faites votre point comptable intermédiaire d'octobre.",
+      choices: [
+        {
+          label:
+            "Affiner les courges 10–15 j au chaud puis stocker à 12–15 °C (séparées des pommes de terre à 5–7 °C), et calculer votre EBE réel en provisionnant MSA + annuités",
+          effects: { soil: 10, water: 6, bio: 4, harvest: 4.0 },
+          lesson:
+            "Gestion rigoureuse (Ch. 21.3 & 22.4) : respecter les 2 zones thermiques de stockage évite 30 % de pourriture, et provisionner la MSA évite la douche froide de l'année N+1.",
+        },
+        {
+          label:
+            "Entasser courges, pommes de terre et oignons ensemble dans une cave humide à 4 °C",
+          effects: { soil: -4, water: -6, bio: 0, harvest: 1.5 },
+          lesson:
+            "Les courges pourrissent sous 10 °C et l'humidité fait germer ou moisir les oignons : des semaines de travail perdues ! (Ch. 21.3).",
+        },
+        {
+          label:
+            "Dépenser tout le solde du compte bancaire pro en octobre sans garder de provision pour la régularisation MSA et le printemps suivant",
+          effects: { soil: -14, water: 0, bio: -4, harvest: 2.0 },
+          lesson:
+            "La trésorerie d'octobre n'est PAS un bénéfice net : elle doit financer les 5 mois creux de l'hiver-printemps suivants (Ch. 22.4).",
+        },
+      ],
+    },
+    {
+      month: "Novembre",
+      season: "Sol & Atelier",
+      image: "/static/img/atelier-bois-rabot-metal-taraudage.webp",
+      title: "Couvrir les planches & entretenir l'outillage avant l'hiver",
+      event:
+        "Les jours raccourcissent, la vente passe en rythme d'hiver (légumes de garde + verdures sous tunnel). Votre matériel manuel et vos bâches ont tourné 9 mois non-stop.",
+      choices: [
+        {
+          label:
+            "Semer seigle/vesce ou pailler de feuilles/compost toutes les planches libres, sécher/plier les bâches à l'abri des rongeurs et affûter/huiler tous les outils manuels",
+          effects: { soil: 6, water: 10, bio: 6, harvest: 2.0 },
+          lesson:
+            "Capital préservé (Ch. 12.1 & 28.6) : une bâche bien rangée dure 8 ans au lieu de 2, et des sols couverts démarrent plus vite et plus propres au printemps.",
+        },
+        {
+          label:
+            "Laisser bâches, tuyaux pleins d'eau et outils dehors sous le gel jusqu'en mars",
+          effects: { soil: -8, water: -6, bio: -2, harvest: 1.0 },
+          lesson:
+            "Tuyaux éclatés par le gel, bâches déchirées aux UV et lames rouillées : des centaines d'euros de charges évitables chaque printemps ! (Ch. 23.2).",
+        },
+        {
+          label:
+            "Labourer profondément au motoculteur sous la pluie pour « nettoyer » les résidus",
+          effects: { soil: -4, water: -12, bio: -6, harvest: 1.0 },
+          lesson:
+            "Tassement durable (semelle de labour) et minéralisation brutale de l'humus lessivé par les pluies d'hiver (Ch. 1.2 & 20.2).",
+        },
+      ],
+    },
+    {
+      month: "Décembre",
+      season: "Bilan & Durabilité",
+      image: "/static/img/autonomie-realiste-atelier-collectif.webp",
+      title: "Clôture comptable, marge horaire & prévention du burn-out",
+      event:
+        "L'exercice touche à sa fin. Vous analysez vos temps de travail par culture, votre revenu disponible net et votre niveau de fatigue pour préparer l'année 2.",
+      choices: [
+        {
+          label:
+            "Supprimer les 3 cultures les moins rentables à l'heure, sécuriser 5 semaines de congés réels sur l'hiver et ajuster vos prix sur vos coûts de revient réels",
+          effects: { soil: 8, water: 6, bio: 10, harvest: 1.5 },
+          lesson:
+            "Clef d'une ferme qui dure 20 ans (Ch. 21.5 & 22.4) : une micro-ferme rentable repose sur des choix clairs de gamme, une rémunération horaire mesurée et un vrai repos hivernal !",
+        },
+        {
+          label:
+            "Ajouter 15 nouvelles espèces complexes l'an prochain tout en travaillant 7 j/7 sans aucun congé hivernal",
+          effects: { soil: -4, water: -4, bio: -14, harvest: 1.0 },
+          lesson:
+            "Première cause d'abandon en maraîchage au bout de 3 ans : la dispersion et l'épuisement chronique (Ch. 21.5).",
+        },
+        {
+          label:
+            "Ne tenir aucun bilan chiffré et reconduire exactement les mêmes erreurs par habitude",
+          effects: { soil: -6, water: -2, bio: -4, harvest: 0.5 },
+          lesson:
+            "Sans analyse annuelle (temps, marges, ratés), on répète les mêmes goulets d'étranglement année après année (Ch. 11.1 & 22.4).",
+        },
+      ],
+    },
+  ];
+}
+
+function buildCrise15jTurns() {
+  return [
+    {
+      month: "Jour 1",
+      season: "Coupure H+2",
+      image: "/static/img/securite-incendie-ramonage-old-coupe-feu.webp",
+      title: "Tempête hivernale : coupure générale électricité, eau & mobile",
+      event:
+        "Il fait 1 °C dehors, les lignes électriques et châteaux d'eau sont hors service pour une durée indéterminée (plusieurs jours). Votre congélateur coffre est plein et le téléphone n'a plus de réseau.",
+      choices: [
+        {
+          label:
+            "Laisser le congélateur FERMÉ (couvert d'une couverture isolante : il tient 36–48 h), couper les appareils sensibles au disjoncteur contre la surtension au retour, et sortir la radio FM à piles",
+          effects: { soil: 6, water: 10, bio: 8, harvest: 1.3 },
+          lesson:
+            "Réflexes parfaits H+2 (Ch. 31.4) : un congélateur coffre plein et fermé garde ses aliments congelés 36–48 h ; ouvrir toutes les 2 heures divise son autonomie par trois.",
+        },
+        {
+          label:
+            "Ouvrir longuement le congélateur pour tout trier immédiatement et brancher un groupe électrogène dans le garage fermé attenant à la maison",
+          effects: { soil: 0, water: -8, bio: -18, harvest: 0.3 },
+          lesson:
+            "DANGER MORTEL (Ch. 31.4) : un groupe électrogène même dans un garage ou sous-sol diffuse du monoxyde de carbone (CO) inodore dans toute la maison ! Toujours dehors à > 6 m des ouvertures.",
+        },
+        {
+          label:
+            "Prendre la voiture sous la tempête nocturne pour aller voir ce qui se passe au bourg",
+          effects: { soil: 0, water: -4, bio: -12, harvest: 0.5 },
+          lesson:
+            "Chutes d'arbres, câbles haute tension au sol et routes inondées : rester à l'abri tant que la tempête n'est pas passée (Ch. 31.4–31.5).",
+        },
+      ],
+    },
+    {
+      month: "Jour 2",
+      season: "Eau potable",
+      image: "/static/img/potager-littoral-cressonniere-azolla.webp",
+      title: "Gérer l'eau potable (3 L/pers./j) et l'eau de lavage",
+      event:
+        "Le robinet ne coule plus. Vous avez 40 L en jerricans propres pour 2 personnes, et une cuve extérieure de 1 000 L d'eau de pluie de toiture.",
+      choices: [
+        {
+          label:
+            "Réserver les jerricans propres à la boisson/cuisine (3 L/p/j), utiliser l'eau de pluie pour les sanitaires, et préparer un filtre gravitaire céramique 0,2 µm + ébullition franche 1 min (ou pastille chlore) pour renouveler l'eau potable",
+          effects: { soil: 14, water: 4, bio: 8, harvest: 1.3 },
+          lesson:
+            "Protocole sanitaire exact (Ch. 26.3 & 31.4) : l'eau de pluie brute de toiture contient bactéries/fientes ; filtrer puis faire bouillir 1 min à gros bouillons la rend potable sans risque de gastro-entérite.",
+        },
+        {
+          label:
+            "Boire directement l'eau de pluie de la cuve sans filtration ni ébullition en gardant l'eau en bouteille pour la vaisselle",
+          effects: { soil: -14, water: 0, bio: -14, harvest: 0.3 },
+          lesson:
+            "Risque majeur de diarrhée infectieuse et déshydratation en pleine coupure sans secours rapides (Ch. 26.3).",
+        },
+        {
+          label:
+            "Ajouter une grosse rasade d'eau de Javel parfumée au pif dans un seau d'eau trouble non filtrée",
+          effects: { soil: -10, water: 0, bio: -12, harvest: 0.4 },
+          lesson:
+            "Double erreur : jamais de Javel parfumée/avec tensioactifs, et le chlore est inactivé par la matière organique d'une eau trouble non filtrée ! (Ch. 26.3).",
+        },
+      ],
+    },
+    {
+      month: "Jour 3",
+      season: "Chaleur & CO",
+      image: "/static/img/securite-incendie-ramonage-old-coupe-feu.webp",
+      title: "Chauffer une pièce refuge au bois sans intoxication au CO",
+      event:
+        "Il gèle à −4 °C la nuit. Votre poêle à bois est ramoné et vous disposez de bois sec (< 20 %), ainsi que d'un détecteur de monoxyde de carbone à piles.",
+      choices: [
+        {
+          label:
+            "Concentrer la vie dans la pièce du poêle (portes fermées, rideaux épais), brûler uniquement du bois sec < 20 % à feu vif en top-down, vérifier l'arrivée d'air frais et le détecteur CO EN 50291",
+          effects: { soil: 4, water: 14, bio: 10, harvest: 1.3 },
+          lesson:
+            "Chaleur sûre et sobre (Ch. 26.1 & 31.5) : une pièce refuge divise par 3 la consommation de bois, et un feu vif sur bois sec évite bistre et monoxyde de carbone.",
+        },
+        {
+          label:
+            "Boucher toutes les grilles d'aération de la pièce et faire couver des bûches humides au ralenti toute la nuit",
+          effects: { soil: 0, water: -6, bio: -18, harvest: 0.2 },
+          lesson:
+            "Combinaison mortelle (Ch. 26.1 & 31.5) : manque d'oxygène + feu couvé = production massive de monoxyde de carbone CO et dépôt rapide de bistre inflammable dans le conduit !",
+        },
+        {
+          label:
+            "Allumer un barbecue à charbon de bois dans la cuisine pour réchauffer plus vite",
+          effects: { soil: 0, water: -8, bio: -20, harvest: 0.1 },
+          lesson:
+            "INTERDICTION ABSOLUE : un brasero ou barbecue intérieur tue une famille en moins d'une heure par intoxication au CO (Ch. 31.4).",
+        },
+      ],
+    },
+    {
+      month: "Jour 4",
+      season: "Électricité sûre",
+      image: "/static/img/electronique-reparation-soudure-bms.webp",
+      title: "Alimenter lampes, radio & frigo sans danger électrique",
+      event:
+        "Un voisin bien intentionné vous propose un « câble mâle-mâle » pour injecter le courant de son groupe électrogène directement dans une prise murale de votre maison.",
+      choices: [
+        {
+          label:
+            "Refuser catégoriquement le câble mâle-mâle (danger mortel !) : alimenter les appareils essentiels uniquement par rallonge directe dédiée ou via un inverseur de source I-0-II conforme, et recharger la station LiFePO₄ à > 5 °C",
+          effects: { soil: 2, water: 12, bio: 12, harvest: 1.3 },
+          lesson:
+            "Sécurité électrique vitale (Ch. 30.7 & 31.4) : un câble mâle-mâle réinjecte 20 000 V sur le réseau Enedis (électrocutant les techniciens) et expose à des broches 230 V mortelles ; une LiFePO₄ ne se charge JAMAIS sous 0 °C.",
+        },
+        {
+          label:
+            "Brancher le câble mâle-mâle dans la prise du salon sans couper le disjoncteur général",
+          effects: { soil: 0, water: -10, bio: -20, harvest: 0.1 },
+          lesson:
+            "Risque d'électrocution mortelle immédiate pour vous et pour les agents Enedis en intervention sur la ligne, plus risque d'incendie au retour du courant (Ch. 31.4).",
+        },
+        {
+          label:
+            "Charger la batterie lithium LiFePO₄ dehors dans l'abri gelé à −5 °C avec le panneau solaire",
+          effects: { soil: 0, water: -10, bio: -8, harvest: 0.5 },
+          lesson:
+            "Charger une cellule LiFePO₄ sous 0 °C provoque un dépôt irréversible de lithium métallique (lithium plating) détruisant la batterie et créant un risque de court-circuit interne (Ch. 30.7).",
+        },
+      ],
+    },
+    {
+      month: "Jour 5",
+      season: "Entraide & Radio",
+      image: "/static/img/autonomie-realiste-atelier-collectif.webp",
+      title: "Information officielle & entraide de hameau",
+      event:
+        "Toujours aucun réseau mobile ni internet. Les rumeurs commencent à circuler dans le village, et une voisine âgée vit seule 200 m plus bas.",
+      choices: [
+        {
+          label:
+            "Écouter les bulletins officiels (France Inter / radio locale FM), convenir d'un canal et d'horaires fixes en PMR446 avec deux voisins et aller vérifier la chaleur, l'eau et les médicaments de la voisine isolée",
+          effects: { soil: 6, water: 6, bio: 12, harvest: 1.4 },
+          lesson:
+            "Cœur de la résilience (Ch. 31.4 & 32.2) : l'information vérifiée évite la panique, des rendez-vous radio PMR446 économisent les piles, et l'entraide de voisinage sauve les personnes vulnérables.",
+        },
+        {
+          label:
+            "S'enfermer chez soi sans parler à personne en laissant les talkies-walkies allumés en continu jour et nuit",
+          effects: { soil: 0, water: -6, bio: -8, harvest: 0.5 },
+          lesson:
+            "L'isolement aggrave les risques en cas d'accident domestique, et la veille radio permanente vide vos piles en 24 heures (Ch. 31.4).",
+        },
+        {
+          label:
+            "Croire une rumeur alarmiste non vérifiée et abandonner sa maison chauffée sur des routes verglacées",
+          effects: { soil: -4, water: -8, bio: -10, harvest: 0.4 },
+          lesson:
+            "On ne quitte jamais un abri sûr sans consigne officielle préfectorale ou danger immédiat avéré (incendie/crue) (Ch. 31.4–31.5).",
+        },
+      ],
+    },
+    {
+      month: "Jour 6",
+      season: "Sauver les vivres",
+      image: "/static/img/four-a-pain-fumoir-shoyu-autonomie.webp",
+      title: "Sauvetage du congélateur sans risque de botulisme",
+      event:
+        "Au 6e jour sans courant durable, les viandes et légumes du congélateur commencent à dégeler (< 4 °C). Il faut les cuisiner ou les stabiliser sans intoxication alimentaire.",
+      choices: [
+        {
+          label:
+            "Cuisiner aussitôt les denrées encore froides (< 4 °C) pour un repas partagé au hameau, saler/lactofermenter les légumes compatibles et n'appertiser viandes/légumes peu acides (pH > 4,6) QU'à l'autoclave 116–121 °C (sinon consommer sous 48 h)",
+          effects: { soil: 8, water: 6, bio: 10, harvest: 1.4 },
+          lesson:
+            "Règle sanitaire absolue (Ch. 23.3 & 31.4) : jamais de recongélation d'un produit décongelé, et jamais de bocaux de viande/haricots au simple bain-marie à 100 °C (risque mortel de Clostridium botulinum !).",
+        },
+        {
+          label:
+            "Mettre viandes et haricots verts décongelés en bocaux et les bouillir 45 minutes dans une simple marmite d'eau (100 °C) pour les garder 6 mois",
+          effects: { soil: -6, water: -4, bio: -18, harvest: 0.2 },
+          lesson:
+            "DANGER MORTEL (Ch. 23.3) : les spores de Clostridium botulinum survivent à 100 °C en milieu pH > 4,6 et produisent une neurotoxine mortelle dans le bocal !",
+        },
+        {
+          label:
+            "Laisser la viande décongelée 4 jours à température ambiante avant de la consommer pour ne pas gaspiller",
+          effects: { soil: -4, water: 0, bio: -16, harvest: 0.2 },
+          lesson:
+            "Toxi-infection alimentaire assurée : tout produit frais resté au-dessus de 4 °C sans cuisson/salaison adaptée doit être écarté.",
+        },
+      ],
+    },
+    {
+      month: "Jour 7",
+      season: "Hygiène sans eau",
+      image: "/static/img/herboristerie-galenique-droguerie-naturelle.webp",
+      title: "Sanitaires, lavage des mains & hygiène domestique sobre",
+      event:
+        "Sans pression d'eau courante, les chasses d'eau classiques consommeraient 40 L/jour. Maintenir une hygiène stricte des mains est pourtant vital pour éviter toute épidémie digestive.",
+      choices: [
+        {
+          label:
+            "Basculer immédiatement sur un seau de toilettes sèches avec sciure/copeaux (compostage dédié 18–24 mois hors potager) et installer un lave-mains gravitaire au savon à la sortie",
+          effects: { soil: 14, water: 6, bio: 10, harvest: 1.3 },
+          lesson:
+            "Hygiène low-tech impeccable (Ch. 29.5 & 31.4) : zéro litre d'eau gaspillé, zéro odeur grâce à la sciure carbonée et lavage des mains systématique au savon.",
+        },
+        {
+          label:
+            "Utiliser vos jerricans d'eau potable pour tirer la chasse d'eau classique",
+          effects: { soil: -16, water: 0, bio: -6, harvest: 0.4 },
+          lesson:
+            "Une seule chasse consomme 9 L = 3 jours d'eau de boisson d'un adulte ! (Ch. 29.5).",
+        },
+        {
+          label:
+            "Mélanger eau de Javel et vinaigre blanc pour « mieux désinfecter » le seau dans la salle de bain fermée",
+          effects: { soil: -6, water: 0, bio: -18, harvest: 0.2 },
+          lesson:
+            "DANGER CHIMIQUE MORTEL (Ch. 27.7) : acide + Javel libère du dichlore gazeux (Cl₂) gravement toxique pour les poumons !",
+        },
+      ],
+    },
+    {
+      month: "Jour 8",
+      season: "Alerte crue",
+      image: "/static/img/maconnerie-chaux-couverture-zinguerie.webp",
+      title: "Pluies diluviennes : montée rapide du ruisseau en bas de vallée",
+      event:
+        "Un redoux pluvieux fait déborder le ruisseau en bas du hameau : la route d'accès est déjà recouverte de 35 cm d'eau rapide et l'eau approche du rez-de-chaussée d'un voisin.",
+      choices: [
+        {
+          label:
+            "Ne JAMAIS s'engager en voiture ni à pied dans les 35 cm d'eau courante ; couper électricité et gaz, mettre vivres/papiers à l'étage et appeler le 112 si évacuation urgente requise",
+          effects: { soil: 6, water: 6, bio: 14, harvest: 1.3 },
+          lesson:
+            "Règle vitale anti-crue (Ch. 31.5) : 30 cm d'eau en mouvement suffisent à soulever et emporter une voiture ! On coupe les réseaux, on monte à l'étage et on attend les secours.",
+        },
+        {
+          label:
+            "Tenter de traverser les 35 cm d'eau en voiture utilitaire pour aller chercher du carburant",
+          effects: { soil: 0, water: -6, bio: -20, harvest: 0.1 },
+          lesson:
+            "Première cause de décès lors des inondations en France : la voiture devient un piège flottant incontrôlable dès 30 cm d'eau rapide (Ch. 31.5).",
+        },
+        {
+          label:
+            "Descendre dans la cave inondée sans avoir coupé le tableau électrique pour sauver des bocaux",
+          effects: { soil: -2, water: -4, bio: -18, harvest: 0.2 },
+          lesson:
+            "Risque mortel d'électrocution et de noyade rapide dans un sous-sol en cours de remplissage (Ch. 31.5).",
+        },
+      ],
+    },
+    {
+      month: "Jour 9",
+      season: "Premiers secours",
+      image: "/static/img/atelier-bois-rabot-metal-taraudage.webp",
+      title: "Incident domestique : brûlure thermique à la cuisson au bois",
+      event:
+        "En manipulant une marmite d'eau bouillante sur le poêle, votre compagnon s'ébouillante l'avant-bras (rougeur vive et cloque sur la taille d'une paume).",
+      choices: [
+        {
+          label:
+            "Appliquer immédiatement la règle 15–15–15 : arroser à l'eau fraîche tempérée (15–20 °C) à 15 cm en amont pendant 15–20 min, retirer bijoux/vêtements non collés sans percer la cloque, couvrir proprement et demander un avis médical (15/112)",
+          effects: { soil: 4, water: 2, bio: 14, harvest: 1.3 },
+          lesson:
+            "Geste PSC irréprochable (Ch. 31.3) : le refroidissement prolongé à eau tempérée stoppe la brûlure en profondeur ; on ne perce jamais une cloque et on ne met aucun corps gras.",
+        },
+        {
+          label:
+            "Appliquer du beurre, de l'huile essentielle pure et des glaçons directement sur la peau, puis percer la cloque avec une aiguille",
+          effects: { soil: 0, water: 0, bio: -16, harvest: 0.3 },
+          lesson:
+            "Triplement dangereux (Ch. 31.3) : le gras retient la chaleur et infecte la plaie, la glace nécrose les tissus et percer la cloque ouvre une porte directe aux infections !",
+        },
+        {
+          label:
+            "Arracher de force la manche collée à la brûlure puis laisser sécher sans refroidir",
+          effects: { soil: 0, water: 0, bio: -14, harvest: 0.4 },
+          lesson:
+            "Un tissu collé à une brûlure ne s'arrache jamais (on refroidit à travers et on découpe autour si besoin) (Ch. 31.3).",
+        },
+      ],
+    },
+    {
+      month: "Jour 10",
+      season: "Nutrition d'hiver",
+      image: "/static/img/nutrition-hivernale-nixtamalisation-mais.webp",
+      title: "Maintenir énergie, vitamine C et digestion sur vos stocks",
+      event:
+        "Depuis dix jours, vous vivez sur vos réserves (blé/riz, lentilles, haricots secs, courges, bocaux de choucroute crue, pommes, noix et sel marin). L'énergie baisse un peu.",
+      choices: [
+        {
+          label:
+            "Associer céréales + légumineuses trempées 12–24 h (réduction des phytates + protéines complètes), ajouter chaque jour choucroute crue / choux du jardin (vitamine C) et noix/huile de colza (oméga-3)",
+          effects: { soil: 8, water: 6, bio: 10, harvest: 1.4 },
+          lesson:
+            "Nutrition d'autonomie maîtrisée (Ch. 17.5) : le trempage divise l'acide phytique et les temps de cuisson au bois, tandis que les légumes lactofermentés crus fournissent la vitamine C cruciale en hiver.",
+        },
+        {
+          label:
+            "Ne manger que des pâtes blanches sans légumes ni protéines et jeter le jus de la choucroute",
+          effects: { soil: -4, water: 0, bio: -8, harvest: 0.6 },
+          lesson:
+            "Carences rapides en fibres, vitamine C et protéines, plus fatigue accrue au froid (Ch. 17.5).",
+        },
+        {
+          label:
+            "Cuire les haricots rouges secs seulement 10 minutes à feu doux pour économiser le bois",
+          effects: { soil: -2, water: 2, bio: -14, harvest: 0.3 },
+          lesson:
+            "Intoxication sévère à la phytohémagglutinine (phasine) ! Les haricots secs doivent tremper puis bouillir à gros bouillons ≥ 10–15 min (marmite norvégienne ensuite pour économiser le bois) (Ch. 17.3).",
+        },
+      ],
+    },
+    {
+      month: "Jour 12",
+      season: "Sécurité feu",
+      image: "/static/img/securite-incendie-ramonage-old-coupe-feu.webp",
+      title: "Fumée inhabituelle & grondement dans le conduit d'un voisin",
+      event:
+        "Un voisin qui brûlait du sapin vert depuis 10 jours vous appelle affolé : un grondement sourd résonne dans son tuyau de poêle et des flammèches sortent sur le toit (feu de cheminée !).",
+      choices: [
+        {
+          label:
+            "Fermer immédiatement tous les tirages d'air du poêle, éloigner tout combustible du conduit, évacuer et alerter les pompiers (18/112) — SANS JAMAIS jeter un seau d'eau froide dans le foyer ou le conduit !",
+          effects: { soil: 4, water: 6, bio: 14, harvest: 1.4 },
+          lesson:
+            "Réflexe vital incendie (Ch. 31.5) : de l'eau jetée dans un conduit à 1 000 °C se vaporise instantanément (×1 700 en volume) et fait exploser la maçonnerie de la cheminée !",
+        },
+        {
+          label:
+            "Jeter un grand seau d'eau glacée directement sur les braises et dans la buse du poêle",
+          effects: { soil: -4, water: -4, bio: -20, harvest: 0.1 },
+          lesson:
+            "DANGER D'EXPLOSION DE VAPEUR et d'éclatement du conduit (Ch. 31.5) : toujours couper l'air et appeler le 18/112 !",
+        },
+        {
+          label:
+            "Ouvrir grand la porte du poêle et toutes les fenêtres pour « évacuer la fumée »",
+          effects: { soil: 0, water: -6, bio: -16, harvest: 0.2 },
+          lesson:
+            "Apporter de l'oxygène attise instantanément le feu de bistre au-delà de 1 200 °C et propage l'incendie à la charpente (Ch. 31.5).",
+        },
+      ],
+    },
+    {
+      month: "Jour 15",
+      season: "Retour réseau",
+      image: "/static/img/electronique-reparation-soudure-bms.webp",
+      title: "Rétablissement du réseau & retour d'expérience du hameau",
+      event:
+        "Le courant et l'eau reviennent au 15e jour ! Avant de tout rebrancher et reprendre la routine, vous sécurisez la remise en route.",
+      choices: [
+        {
+          label:
+            "Réenclencher les circuits progressivement (éviter l'appel de courant simultané), laisser couler l'eau froide quelques minutes (vérifier l'avis mairie de potabilité), recharger les stocks d'eau/piles et noter 3 améliorations en réunion de hameau",
+          effects: { soil: 10, water: 10, bio: 10, harvest: 1.5 },
+          lesson:
+            "Clôture exemplaire (Ch. 31.4 & 32.2) : remise sous tension progressive, vigilance potabilité de l'eau après remise en pression des conduites et apprentissage collectif rendent tout le hameau plus serein pour l'avenir.",
+        },
+        {
+          label:
+            "Tout réenclencher d'un coup, boire immédiatement l'eau trouble du robinet et ranger le matériel de secours sans le recharger",
+          effects: { soil: -8, water: -6, bio: -8, harvest: 0.5 },
+          lesson:
+            "Après une coupure longue, l'eau peut être temporairement non potable lors de la remise en pression et des batteries laissées vides se dégradent vite (Ch. 30.7 & 31.4).",
+        },
+        {
+          label:
+            "Vider la cuve de pluie et revendre le poêle à bois en pensant qu'une coupure n'arrivera plus jamais",
+          effects: { soil: -6, water: -8, bio: -6, harvest: 0.4 },
+          lesson:
+            "Les événements climatiques extrêmes augmentent d'ici 2050 (Ch. 10.5) : entretenir calmement des redondances simples sert toute l'année !",
+        },
+      ],
+    },
+  ];
+}
+
 function badgeForScore(score) {
   if (score >= 85) return "Maître du Sol Vivant";
   if (score >= 70) return "Maraîcher Autonome";
@@ -950,18 +1746,30 @@ function initChallenge() {
     const cl = CLIMATES[selectedClimate] || CLIMATES.tempere;
     const so = SOILS[selectedSoil] || SOILS.franc;
     const seedRoll = Math.floor(Math.random() * 1000);
-    const builder = selectedScenario === "microferme" ? buildFarmTurns : buildTurns;
+    const builder =
+      selectedScenario === "microferme"
+        ? buildFarmTurns
+        : selectedScenario === "proBfr"
+          ? buildProBfrTurns
+          : selectedScenario === "crise15j"
+            ? buildCrise15jTurns
+            : buildTurns;
     turns = builder(selectedClimate, selectedSoil, seedRoll).map((t) => ({
       ...t,
       choices: shuffleArray(t.choices.map((c, idx) => ({ ...c, good: idx === 0 }))),
     }));
     turnIndex = 0;
-    state = {
-      soil: clamp(60 + so.soilBonus, 30, 80),
-      water: clamp(65 + so.waterBonus + cl.rainBonus, 35, 85),
-      bio: 55,
-      harvest: 0,
-    };
+    state =
+      selectedScenario === "crise15j"
+        ? { soil: 60, water: 60, bio: 60, harvest: 0 }
+        : selectedScenario === "proBfr"
+          ? { soil: 55, water: clamp(60 + so.soilBonus, 35, 80), bio: 60, harvest: 0 }
+          : {
+              soil: clamp(60 + so.soilBonus, 30, 80),
+              water: clamp(65 + so.waterBonus + cl.rainBonus, 35, 85),
+              bio: 55,
+              harvest: 0,
+            };
     lastChoice = null;
     lastDelta = null;
     history = [];
@@ -979,34 +1787,36 @@ function initChallenge() {
 
   function renderGauges() {
     const sc = SCENARIOS[selectedScenario] || SCENARIOS.potager;
+    const [g1, g2, g3, g4] = sc.gauges || ["Santé du sol", "Réserve d'eau", "Biodiversité", "Récoltes cumulées"];
+    const unit = sc.harvestUnit || " kg";
     const harvestPct = clamp(Math.round((state.harvest / sc.harvestMax) * 100), 0, 100);
     return `
-      <div class="challenge-gauges" aria-label="Indicateurs du potager">
+      <div class="challenge-gauges" aria-label="Indicateurs de la simulation">
         <div class="gauge-card">
           <div class="gauge-top">
-            <span>Santé du sol</span>
+            <span>${escapeHtml(g1)}</span>
             <strong>${state.soil} / 100 ${lastDelta ? deltaBadge(lastDelta.soil) : ""}</strong>
           </div>
           <div class="gauge-track"><div class="gauge-fill fill-soil" style="width:${state.soil}%"></div></div>
         </div>
         <div class="gauge-card">
           <div class="gauge-top">
-            <span>Réserve d'eau</span>
+            <span>${escapeHtml(g2)}</span>
             <strong>${state.water} / 100 ${lastDelta ? deltaBadge(lastDelta.water) : ""}</strong>
           </div>
           <div class="gauge-track"><div class="gauge-fill fill-water" style="width:${state.water}%"></div></div>
         </div>
         <div class="gauge-card">
           <div class="gauge-top">
-            <span>Biodiversité</span>
+            <span>${escapeHtml(g3)}</span>
             <strong>${state.bio} / 100 ${lastDelta ? deltaBadge(lastDelta.bio) : ""}</strong>
           </div>
           <div class="gauge-track"><div class="gauge-fill fill-bio" style="width:${state.bio}%"></div></div>
         </div>
         <div class="gauge-card">
           <div class="gauge-top">
-            <span>Récoltes cumulées</span>
-            <strong>${state.harvest.toFixed(1).replace(".", ",")} kg ${lastDelta ? deltaBadge(lastDelta.harvest, " kg") : ""}</strong>
+            <span>${escapeHtml(g4)}</span>
+            <strong>${state.harvest.toFixed(1).replace(".", ",")}${escapeHtml(unit)} ${lastDelta ? deltaBadge(lastDelta.harvest, unit) : ""}</strong>
           </div>
           <div class="gauge-track"><div class="gauge-fill fill-harvest" style="width:${harvestPct}%"></div></div>
         </div>
@@ -1077,12 +1887,12 @@ function initChallenge() {
               best && typeof best.best_score === "number"
                 ? `<p class="challenge-best-pill">Record personnel : <strong>${best.best_score} / 100</strong> — ${escapeHtml(
                     best.best_badge || badgeForScore(best.best_score)
-                  )} (${Number(best.runs || best.attempts) || 1} saison${(Number(best.runs || best.attempts) || 1) > 1 ? "s" : ""})</p>`
+                  )} (${Number(best.runs || best.attempts) || 1} partie${(Number(best.runs || best.attempts) || 1) > 1 ? "s" : ""})</p>`
                 : ""
             }
 
             <div class="lab-actions-row">
-              <button type="button" class="btn btn-primary" id="chall-start-btn">Démarrer la saison (Janvier → Décembre)</button>
+              <button type="button" class="btn btn-primary" id="chall-start-btn">${escapeHtml(sc.startBtn || "Démarrer la simulation")}</button>
             </div>
           </div>
 
@@ -1113,15 +1923,16 @@ function initChallenge() {
   }
 
   function renderPlaying() {
+    const sc = SCENARIOS[selectedScenario] || SCENARIOS.potager;
     const turn = turns[turnIndex];
     const progressPct = Math.round(((turnIndex + (lastChoice !== null ? 1 : 0)) / turns.length) * 100);
 
     mount.innerHTML = `
       <div class="challenge-topbar">
-        <span class="challenge-month-pill">Mois ${turnIndex + 1} / 12 · <strong>${escapeHtml(
+        <span class="challenge-month-pill">${escapeHtml(sc.turnPrefix || "Mois")} ${turnIndex + 1} / ${turns.length} · <strong>${escapeHtml(
       turn.month
     )}</strong> (${escapeHtml(turn.season)})</span>
-        <span class="challenge-context-tag">${escapeHtml((SCENARIOS[selectedScenario] || SCENARIOS.potager).shortLabel)} · ${escapeHtml(CLIMATES[selectedClimate].label)} · ${escapeHtml(
+        <span class="challenge-context-tag">${escapeHtml(sc.shortLabel)} · ${escapeHtml(CLIMATES[selectedClimate].label)} · ${escapeHtml(
       SOILS[selectedSoil].label
     )}</span>
       </div>
@@ -1166,7 +1977,7 @@ function initChallenge() {
                    </div>
                    <div class="lab-actions-row">
                      <button type="button" class="btn btn-primary" id="chall-next-btn">
-                       ${turnIndex < turns.length - 1 ? `Passer à ${escapeHtml(turns[turnIndex + 1].month)} →` : "Découvrir mon bilan annuel →"}
+                       ${turnIndex < turns.length - 1 ? `Passer à ${escapeHtml(turns[turnIndex + 1].month)} →` : "Découvrir mon bilan final →"}
                      </button>
                    </div>`
                 : ""
@@ -1227,40 +2038,88 @@ function initChallenge() {
 
   function renderSummary() {
     const sc = SCENARIOS[selectedScenario] || SCENARIOS.potager;
+    const [g1, g2, g3] = sc.gauges || ["Santé du sol", "Réserve d'eau", "Biodiversité"];
     const r = finalResult;
     const advice = [];
-    if (r.soilScore < 70) {
-      advice.push({
-        text: "Renforcer la structure et la vie du sol (ressuyage, non-retournement, compost en surface)",
-        href: "/cours/le-sol-vivant",
-        label: "Revoir Ch. 1.2–1.3 & 3.1–3.2",
-      });
-    }
-    if (r.waterScore < 70) {
-      advice.push({
-        text: "Sécuriser l'autonomie en eau (paillage 10 cm, cuve de pluie, arrosage profond au pied)",
-        href: "/cours/autonomie-eau-biodiversite",
-        label: "Revoir Ch. 6.1 & 10.3",
-      });
-    }
-    if (r.bioScore < 70) {
-      advice.push({
-        text: "Protéger vos auxiliaires (zéro insecticide/poison, bordures d'hiver, filets mécaniques)",
-        href: "/cours/auxiliaires-et-prevention",
-        label: "Revoir Ch. 7.1 & 10.3",
-      });
-    }
-    if (r.harvestKg < sc.harvestLow) {
-      advice.push({
-        text: "Optimiser les relais de saison et la gestion des vacances pour remplir davantage le panier",
-        href: "/cours/chronique-premiere-saison",
-        label: "Revoir Ch. 8.1 & 11.1",
-      });
+
+    if (selectedScenario === "proBfr") {
+      if (r.soilScore < 70) {
+        advice.push({
+          text: "Sécuriser votre matelas BFR de printemps, vos provisions MSA et votre régime fiscal",
+          href: "/cours/tresorerie-bfr-comptabilite-aides-retraite",
+          label: "Revoir Ch. 22.4",
+        });
+      }
+      if (r.waterScore < 70) {
+        advice.push({
+          text: "Fiabiliser plan de culture 4 saisons, ombrage canicule et conservation post-récolte",
+          href: "/cours/plan-culture-annuel-series",
+          label: "Revoir Ch. 21.1 & 21.3",
+        });
+      }
+      if (r.bioScore < 70) {
+        advice.push({
+          text: "Sécuriser vos débouchés (AMAP/chefs) et le cadre légal TESA / WWOOFing / HACCP",
+          href: "/cours/commercialisation-marche-amap-main-doeuvre",
+          label: "Revoir Ch. 22.5",
+        });
+      }
+    } else if (selectedScenario === "crise15j") {
+      if (r.soilScore < 70) {
+        advice.push({
+          text: "Consolider votre protocole eau potable (3 L/p/j, filtration 0,2 µm, ébullition) et toilettes sèches",
+          href: "/cours/eau-autonome-potabilisation-pompes",
+          label: "Revoir Ch. 26.3 & 29.5",
+        });
+      }
+      if (r.waterScore < 70) {
+        advice.push({
+          text: "Maîtriser bois sec < 20 %, batteries LiFePO₄ (> 0 °C) et sécurité électrique hors réseau",
+          href: "/cours/resilience-coupures-crise-radio-autonomie",
+          label: "Revoir Ch. 30.7 & 31.4",
+        });
+      }
+      if (r.bioScore < 70) {
+        advice.push({
+          text: "Revoir les réflexes vitaux anti-CO, feu de cheminée, crue 30 cm, botulisme et gestes PSC",
+          href: "/cours/securite-incendie-ramonage-old-inondations",
+          label: "Revoir Ch. 31.3 & 31.5",
+        });
+      }
+    } else {
+      if (r.soilScore < 70) {
+        advice.push({
+          text: "Renforcer la structure et la vie du sol (ressuyage, non-retournement, compost en surface)",
+          href: "/cours/le-sol-vivant",
+          label: "Revoir Ch. 1.2–1.3 & 3.1–3.2",
+        });
+      }
+      if (r.waterScore < 70) {
+        advice.push({
+          text: "Sécuriser l'autonomie en eau (paillage 10 cm, cuve de pluie, arrosage profond au pied)",
+          href: "/cours/autonomie-eau-biodiversite",
+          label: "Revoir Ch. 6.1 & 10.3",
+        });
+      }
+      if (r.bioScore < 70) {
+        advice.push({
+          text: "Protéger vos auxiliaires (zéro insecticide/poison, bordures d'hiver, filets mécaniques)",
+          href: "/cours/auxiliaires-et-prevention",
+          label: "Revoir Ch. 7.1 & 10.3",
+        });
+      }
+      if (r.harvestKg < sc.harvestLow) {
+        advice.push({
+          text: "Optimiser les relais de saison et la gestion des vacances pour remplir davantage le panier",
+          href: "/cours/chronique-premiere-saison",
+          label: "Revoir Ch. 8.1 & 11.1",
+        });
+      }
     }
 
     mount.innerHTML = `
       <section class="challenge-summary-card">
-        <p class="eyebrow">Bilan annuel • ${escapeHtml(sc.shortLabel)} • ${escapeHtml(CLIMATES[selectedClimate].label)}</p>
+        <p class="eyebrow">Bilan final • ${escapeHtml(sc.shortLabel)} • ${escapeHtml(CLIMATES[selectedClimate].label)}</p>
         <div class="challenge-score-hero">
           <div class="challenge-score-circle">
             <strong>${r.totalScore}</strong>
@@ -1269,7 +2128,7 @@ function initChallenge() {
           <div>
             <h2>${escapeHtml(r.badge)}</h2>
             <p>
-              Vous avez récolté <strong>${r.harvestKg} kg</strong> ${escapeHtml(sc.summaryUnit)}, avec un sol à <strong>${r.soilScore}/100</strong>, une autonomie hydrique à <strong>${r.waterScore}/100</strong> et une biodiversité à <strong>${r.bioScore}/100</strong>.
+              Vous avez ${escapeHtml(sc.summaryVerb || "récolté")} <strong>${String(r.harvestKg).replace(".", ",")}${escapeHtml(sc.harvestUnit || " kg")}</strong> ${escapeHtml(sc.summaryUnit)}, avec « ${escapeHtml(g1)} » à <strong>${r.soilScore}/100</strong>, « ${escapeHtml(g2)} » à <strong>${r.waterScore}/100</strong> et « ${escapeHtml(g3)} » à <strong>${r.bioScore}/100</strong>.
             </p>
             <p class="plan-saved-note">
               ${
@@ -1301,12 +2160,12 @@ function initChallenge() {
                  </ul>
                </div>`
             : `<div class="lab-diagnosis is-ok">
-                 <p>Saison remarquablement équilibrée ! Vos 4 jauges sont au vert : vous avez les réflexes complets d'un maraîcher sur sol vivant.</p>
+                 <p>Parcours remarquablement équilibré ! Vos 4 jauges sont au vert : vous maîtrisez les réflexes techniques et de sécurité de ce scénario.</p>
                </div>`
         }
 
         <details class="challenge-recap-details">
-          <summary>Relire le journal de vos 12 décisions mensuelles</summary>
+          <summary>Relire le journal de vos ${history.length} décisions</summary>
           <ol class="challenge-recap-list">
             ${history
               .map(
@@ -1322,7 +2181,7 @@ function initChallenge() {
         </details>
 
         <div class="lab-actions-row">
-          <button type="button" class="btn btn-primary" id="chall-replay-btn">Rejouer une nouvelle saison</button>
+          <button type="button" class="btn btn-primary" id="chall-replay-btn">Rejouer ce scénario</button>
           <button type="button" class="btn btn-secondary" id="chall-reconfig-btn">Changer de scénario / climat / sol</button>
           <a class="btn btn-secondary" href="/carnet">Retour au carnet de bord</a>
         </div>

@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 17.5 — Nutrition d'hiver, antinutriments & nixtamalisation"
+intro = "Huit questions pratiques sur les 6 micronutriments hivernaux critiques, la toxicité des lectines et de l'if, l'acide phytique et la biochimie de la nixtamalisation du maïs."
+
+[[questions]]
+id = "nutri-q1"
+kind = "choice"
+image = "nutrition-hivernale-nixtamalisation-mais.webp"
+prompt = "En observant les quatre piliers illustrés sur cette planche (choucroute crue, cynorrhodons, maïs nixtamalisé et graines germées), quel micronutriment hivernal majeur est apporté par la choucroute crue, les cynorrhodons et les graines germées pour prévenir le scorbut ?"
+options = [
+  "La vitamine B₁₂ (cobalamine)",
+  "La vitamine C (acide ascorbique), préservée en milieu acide lactofermenté ou synthétisée de novo lors de la germination",
+  "La vitamine D₃",
+  "L'iode thyroïdien"
+]
+correct_index = 1
+explanation = "La choucroute crue lactofermentée protège la vitamine C en milieu acide anaérobie, les cynorrhodons en concentrent 400 à 1 200 mg/100 g frais, et la germination des graines synthétise de novo la vitamine C absente du grain sec."
+
+[[questions]]
+id = "nutri-q2"
+kind = "choice"
+prompt = "Pourquoi un régime d'autonomie 100 % végétalien (sans œufs, produits laitiers, viande ni poisson) exige-t-il obligatoirement une supplémentation fiable en vitamine B₁₂ ?"
+options = [
+  "Parce que la vitamine B₁₂ n'existe que dans les agrumes tropicaux",
+  "Parce que la vitamine B₁₂ active biodisponible n'est pas présente dans les végétaux terrestres (la spiruline et les algues contiennent surtout des analogues inactifs), et sa carence provoque une anémie et des lésions neurologiques irréversibles",
+  "Parce que les légumes du potager détruisent la vitamine B₁₂ lors de la cuisson",
+  "Ce n'est pas nécessaire : il suffit de manger des graines germées et du pain au levain"
+]
+correct_index = 1
+explanation = "La vitamine B₁₂ est synthétisée exclusivement par des micro-organismes et ne se trouve sous forme active fiable que dans les produits animaux (ou les compléments/aliments enrichis). Se fier aux algues ou aux légumes non lavés expose à des séquelles neurologiques irréversibles."
+
+[[questions]]
+id = "nutri-q3"
+kind = "choice"
+prompt = "Quel est le danger précis lié à la cuisson de haricots rouges secs directement dans une mijoteuse électrique basse température (75–85 °C) sans ébullition préalable ?"
+options = [
+  "Les haricots perdent tout leur amidon dans l'eau",
+  "La phytohémagglutinine (lectine toxique) n'est pas détruite à 80 °C et sa toxicité gastro-intestinale peut même être multipliée par 5 : il faut impérativement une ébullition franche à 100 °C pendant au moins 10 minutes après trempage rincé",
+  "Cela transforme les haricots en alcool éthylique",
+  "Les haricots absorbent trop d'iode de l'eau"
+]
+correct_index = 1
+explanation = "Les lectines (PHA) des haricots secs exigent impérativement 100 °C en ébullition franche pendant au moins 10 à 15 minutes (après trempage dont on jette l'eau) pour être dénaturées à > 99 %."
+
+[[questions]]
+id = "nutri-q4"
+kind = "choice"
+prompt = "Quel est le double rôle biochimique majeur de la nixtamalisation du maïs grain en milieu alcalin (chaux alimentaire Ca(OH)₂ à 1 % ou cendre tamisée, pH 11–12) ?"
+options = [
+  "Elle sucre le maïs et élimine totalement ses protéines",
+  "Elle libère la niacine (vitamine B₃) liée pour prévenir la pellagre, enrichit fortement le grain en calcium assimilable (×10–20 avec Ca(OH)₂), décolle le péricarpe et détruit 70–90 % des mycotoxines",
+  "Elle remplace la vitamine B₁₂ et l'iode dans l'alimentation d'hiver",
+  "Elle sert uniquement à blanchir la couleur des grains sans changer leur valeur nutritive"
+]
+correct_index = 1
+explanation = "En milieu alcalin (pH 11–12), les ions OH⁻ hydrolysent la niacytine pour rendre la vitamine B₃ biodisponible (anti-pellagre), le calcium de Ca(OH)₂ enrichit massivement le grain, le péricarpe se détache pour former la pâte masa, et 70–90 % des mycotoxines sont détruites."
+
+[[questions]]
+id = "nutri-q5"
+kind = "choice"
+prompt = "Comment réduire de 60 à 90 % l'acide phytique d'une farine de blé complet pour empêcher la chélation du zinc (Zn²⁺), du fer (Fe²⁺) et du calcium (Ca²⁺) ?"
+options = [
+  "En cuisant la pâte immédiatement sans fermentation",
+  "Par une fermentation longue au levain naturel (12–18 h à pH 4,2–4,8), qui active les enzymes phytases",
+  "En ajoutant du thé noir très infusé dans la pâte à pain",
+  "En congelant la farine 48 h avant la cuisson à la levure express"
+]
+correct_index = 1
+explanation = "Les phytases du grain et de la flore fermentaire ont besoin de temps, d'humidité et d'un pH acide (4,2–4,8) : le levain long dégrade 60 à 90 % des phytates, contre moins de 15 % pour une levée express à la levure."
+
+[[questions]]
+id = "nutri-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Boire un grand bol de thé noir ou de café pendant un repas de lentilles améliore l'absorption du fer végétal."
+answer = false
+explanation = "Faux ! Les tanins et polyphénols du thé et du café chélatent le fer non-héminique et réduisent son absorption de 50 à 70 %. À l'inverse, c'est la vitamine C (choucroute crue, persil, agrumes, chou) qui réduit Fe³⁺ en Fe²⁺ et multiplie son absorption par 3 à 4."
+
+[[questions]]
+id = "nutri-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Les aiguilles de l'if commun (Taxus baccata) peuvent être utilisées en infusion tiède hivernale comme celles du pin sylvestre pour apporter de la vitamine C."
+answer = false
+explanation = "Faux — DANGER MORTEL ! Toutes les aiguilles, écorces et graines de l'if commun (Taxus baccata) contiennent de la taxine, un alcaloïde cardiotoxique foudroyant. Seules des espèces de pins ou d'épicéas formellement identifiées (aiguilles résineuses, jamais plates et molles sans bandes blanches) s'infusent."
+
+[[questions]]
+id = "nutri-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés de la nixtamalisation sûre d'1 kg de maïs grain sec :"
+steps = [
+  "Peser 1 kg de maïs grain entier sec, 3 L d'eau propre et 10 g (1 %) de chaux éteinte ALIMENTAIRE Ca(OH)₂ dans une marmite en inox (jamais d'aluminium)",
+  "Cuire à frémissement doux (85–95 °C) pendant 35 à 50 min jusqu'à ce que la peau (péricarpe) glisse facilement sous le doigt",
+  "Laisser reposer et tremper 10 à 14 heures (une nuit) hors du feu dans le bain alcalin (nejayote)",
+  "Égoutter et rincer les grains en les frottant sous 2–3 eaux fraîches pour détacher 80–90 % des peaux avant mouture en masa ou séchage"
+]
+explanation = "Pesée exacte en inox (chaux alimentaire Ca(OH)₂ 1 %) → cuisson douce jusqu'au décollement du péricarpe → repos nocturne 10–14 h dans le nejayote → rinçage frotté et transformation en masa !"

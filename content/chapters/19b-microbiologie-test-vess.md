@@ -38,6 +38,11 @@ Mis au point par des agronomes écossais (Ball *et al.*) et utilisé aujourd'hui
 - **Sq4 — Compact (Problématique)** : gros blocs durs > 10 cm à faces lisses, très peu de pores visibles, racines aplaties et déviées à l'horizontale. **Action** : arrêt strict de tout piétinement/motoculteur, décompactage progressif à la grelinette + engrais vert racinaire puissant + 2 à 3 cm de compost mûr (apport unique de restauration).
 - **Sq5 — Très compact / Asphyxié (Urgence)** : bloc massif gris-bleuté (fer réduit Fe²⁺ par manque d'O₂) presque impossible à briser, odeur de vase/soufre, taches rouille (fer réoxydé Fe³⁺ dans les fissures), aucune racine en profondeur. **Action** : drainage indispensable (planches surélevées), couvert pionnier puis culture de surface en lasagne/compost pendant 1 à 2 ans le temps que les vers percent la semelle !
 
+:::attention Deux gestes qui détruisent en une heure la structure et la vie du sol
+- **Passer le motoculteur ou travailler une terre détrempée** : les fraises pulvérisent les hyphes mycorhiziens et lissent une **semelle de labour anaérobie (`Sq4–Sq5`)** en profondeur — réalisez toujours vos tests et passages de grelinette sur **sol frais ressuyé**.
+- **Fétichiser un ratio F:B chiffré** : les valeurs numériques F:B varient fortement selon la méthode de labo (microscopie, PLFA, qPCR) ; pilotez plutôt le **gradient vivant** par le non-travail et la nature de vos paillis (verts vs carbonés/BRF).
+:::
+
 {{figure:microbiologie-sol-vess.webp|Planche 1 — Les outils gratuits du diagnostic vivant du sol : bloc extrait à la bêche montrant grumeaux riches, vers de terre et filaments blancs de mycélium, en contraste avec une motte compactée grise, loupe de terrain et carré de coton à demi digéré (test du slip).|Illustration aquarelle du test bêche VESS, du mycélium fongique et du test du coton enterré}}
 
 {{figure:test-beche-vess-motte-grumeaux.webp|Planche 2 — Le test bêche VESS sur le terrain : prélèvement d'un bloc de 25 cm posé sur un linge propre, puis ouverture délicate à la main pour observer les grumeaux friables, les racines blanches et les galeries de vers.|Illustration naturaliste aquarelle du test bêche VESS montrant des mains examinant un bloc de sol grumeleux}}
@@ -61,10 +66,20 @@ Enfoncez de 5 cm dans le sol une boîte de conserve ouverte des deux côtés (di
 - **45 à 60 minutes** *(25–33 mm/h)* : **infiltration ralentie à surveiller** (début de tassement ou sol argileux déjà saturé : renforcer paillis et couverts racinaires).
 - **> 60 minutes** *(< 25 mm/h ou eau stagnante)* : **infiltration très lente** — risque fort de **croûte de battance ou de semelle compactée** → faites immédiatement un test VESS pour identifier la couche bloquée !
 
+:::terrain Le bilan vivant gratuit en 20 minutes chrono au printemps
+Choisissez une matinée sur sol ressuyé (avril–mai, sol `≥ 12 °C`) pour enchaîner les **trois gestes sur la même planche** : extrayez un bloc **VESS de 25 cm**, enfoncez une **boîte de conserve ouverte** avec `200 mL` d'eau pour chronométrer l'infiltration, et enterrez un carré **100 % coton blanc** à `12 cm` avec un piquet — vous aurez à J+60 un audit complet gratuit de votre structure et de votre biologie !
+:::
+
 ## 4. Le test de stabilité structurale dans un verre d'eau (*slake test*)
 
 Déposez doucement une **motte sèche** de votre potager dans un verre d'eau claire, et dans un second verre une motte sèche d'un champ labouré voisin :
 - La motte pauvre en matière organique et en ciments biologiques **éclate en nuage de boue trouble en 30 secondes** (l'eau chasse l'air brutalement et les grains s'effondrent : c'est exactement ce qui fabrique la croûte de battance sous la pluie !).
 - La motte riche en **humus vivant, polysaccharides microbiens, réseau d'hyphes et fractions organiques associées à la glomaline (GRSP)** **reste entière comme une éponge** et laisse l'eau presque cristalline même après 24 heures ! C'est la plus belle démonstration visuelle de la synergie entre racines, bactéries et champignons du sol.
+
+:::retenir L'essentiel du diagnostic vivant du sol (VESS, F:B & tests terrain)
+- **Gradient Champignons / Bactéries (F:B)** : plutôt bactérien pour choux/épinards, **mixte équilibré** pour le cœur du potager (non-retournement + foin/paille), nettement plus **fongique** (BRF/feuilles) pour petits fruits et arbres.
+- **Test bêche VESS (`Sq1` à `Sq5`)** : ouvrir un bloc de `25 cm` à la main sur sol ressuyé ; viser `Sq1–Sq2` (grumeaux poreux, racines droites, odeur de sous-bois).
+- **Activité & porosité gratuites** : test du coton enterré `60 jours` (dentelle/élastique = haute vie), cylindre `200 mL` (idéal `< 20 min`) et *slake test* dans un verre d'eau (grumeaux soudés par l'humus et la glomaline).
+:::
 
 {{widget:atelier-vess|Simulateur VESS & Ratio F:B : noter votre bloc de terre et choisir votre paillis}}

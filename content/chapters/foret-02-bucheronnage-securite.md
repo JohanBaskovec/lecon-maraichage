@@ -19,6 +19,54 @@ Une chaîne de tronçonneuse tourne à **20 à 25 mètres par seconde** (plus de
 - **Chaussures ou bottes anticoupure coquées (ISO 17249)** : embout acier contre les chutes de bûches + matelas anticoupure sur le coup-de-pied.
 - **Gants forestiers ajustés** (maintien ferme, protection froid/épines) + **trousse de secours accessible** contenant impérativement un **pansement compressif israélien** et un **garrot tourniquet** (savoir le poser avant d'en avoir besoin !).
 
+:::cartes id=gestes-bucheronnage-securite cols=2
+@titre Les 4 gestes vitaux du bûcheronnage sûr et du fendage
+@soustitre Avant le moindre coup de chaîne ou de merlin, ancrez ces quatre automatismes de sécurité qui préviennent 95 % des accidents forestiers.
+
+---
+image: carte-bucheron-epi-complet.webp
+alt: Bûcheron équipé de sa panoplie EPI complète normée : casque forestier à visière grillagée et antibruit, veste haute visibilité, gants ajustés, pantalon anticoupure classe 1 et bottes coquées
+badge: Vital · Avant démarrage
+ton: terracotta
+titre: 1. Panoplie EPI complète normée
+meta: Pantalon classe 1 (20 m/s) · casque EN 397 · garrot
+
+Aucun démarrage sans **pantalon anticoupure classe 1** (fibres longues bloquant le pignon en < 0,1 s), **casque avec visière et coquilles > 105 dB**, **chaussures coquées ISO 17249** et **trousse d'urgence** (pansement compressif + garrot) à portée immédiate. On ne bûcheronne jamais seul hors réseau et jamais par vent soutenu !
+
+---
+image: carte-bucheron-entaille-charniere.webp
+alt: Schéma illustré de la géométrie d'abattage directionnel sur un tronc : entaille ouverte à 45–70°, trait d'abattage légèrement surélevé et charnière régulière intacte de 10 % du diamètre
+badge: Géométrie · Précision
+ton: forest
+titre: 2. Entaille ouverte & charnière intacte
+meta: Profondeur 1/5–1/4 Ø · charnière = 1/10 Ø · jamais sciée
+
+L'entaille directionnelle (angle ouvert **45–70°**, profondeur **1/5 à 1/4 du Ø**) détermine le couloir de chute exact, tandis que le trait d'abattage opposé laisse une **charnière uniforme d'environ 1/10 du diamètre**. Ne sciez **JAMAIS** cette charnière : elle seule retient et guide les tonnes du tronc durant toute sa bascule !
+
+---
+image: carte-bucheron-repli-45.webp
+alt: Vue en plan d'un abattage montrant l'axe de chute vers l'avant et les deux couloirs de repli dégagés à 45° vers l'arrière sur 5 à 7 mètres, loin du cul du tronc
+badge: Survie · Chute
+ton: ochre
+titre: 3. Dégager & emprunter le repli à 45°
+meta: Arrière-gauche ou droite à 45° · recul 5–7 m · œil en l'air
+
+Avant le premier coup de scie, nettoyez deux **couloirs de fuite à 45° vers l'arrière** (jamais pile dans le prolongement arrière où le tronc peut reculer en « coup de bélier » !). Dès que la cime amorce sa chute, coupez les gaz, reculez vite de **5 à 7 m** en diagonale et surveillez jusqu'au bout la retombée des branches mortes (*chicots*).
+
+---
+image: carte-bucheron-fendage-merlin.webp
+alt: Posture ergonomique et sûre de fendage au merlin sur un billot large à hauteur des genoux, pieds très écartés, frappant les fentes naturelles en périphérie d'une grosse bûche
+badge: Ergonomie · Bois sec
+ton: slate
+titre: 4. Fendre sans effort au merlin & coins
+meta: Billot stable · pieds écartés · frapper sur les bords
+
+Travaillez sur un **billot large à hauteur de genou**, pieds bien écartés et dos droit en pliant les genoux en fin de frappe (si le fer rate la bûche, il file vers le sol, jamais vers vos tibias !). Sur une grosse bûche noueuse, attaquez d'abord les **bords extérieurs** ou utilisez **deux coins en acier/aluminium** plutôt que de vous épuiser au centre.
+
+===
+**Interdit absolu sur arbre encroué** (coincé dans un autre arbre) : ne passez jamais dessous, n'abattez jamais l'arbre porteur et ne tronçonnez jamais la base en rondelles ; décrochez-le à distance au **tourne-bille** ou au **treuil Tirfor**.
+:::
+
 ## 2. Physique de l'abattage directionnel : entaille, charnière & repli à 45°
 
 Un arbre qui tombe pèse souvent **500 kg à plusieurs tonnes**. On ne le « pousse » pas à la force des bras : on sculpte dans le bas du tronc une **articulation mécanique précise** qui utilise la gravité pour guider sa chute dans le couloir exact choisi.

@@ -69,6 +69,10 @@ C'est la symbiose parfaite entre **jardin maraîcher** et **mycoculture** : vos 
 4. **Récolter jeune** : dès que les chapeaux bordeaux bombés sortent (printemps et automne), cueillez-les **avant que le voile sous le chapeau ne se déchire complètement** (ils sont alors fermes, sucrés et exempts de vers).
 5. **Perpétuer à l'infini** : chaque automne, ajoutez simplement 5 cm de copeaux frais par-dessus — ou prélevez une pelletée de copeaux blancs colonisés pour ensemencer une nouvelle allée gratuitement ! Et le vieux lit digéré au bout de 3 ans se pelle directement sur vos planches de légumes comme un compost forestier de luxe.
 
+:::terrain Le test de la poignée de copeaux pour multiplier gratuitement vos allées
+Six à huit semaines après l'installation d'une allée de strophaires, soulevez 5 cm de broyat : des **cordons blancs fermes (rhizomorphes)** à bonne odeur de sous-bois confirment la colonisation active. Dès lors, **une seule pelletée de ces copeaux blancs** suffit à inoculer gratuitement une nouvelle allée de 3 m² de copeaux frais de feuillus !
+:::
+
 {{figure:mycoculture-potager-champignons.webp|Planche 1 — Mycoculture low-tech intégrée au potager : bûches de chêne percées et cirées produisant des shiitakés à l'ombre d'un sous-bois, seau percé garni de paille donnant une grappe de pleurotes gris, et allée de copeaux de feuillus colonisée par le strophaire rouge-vin.|Illustration aquarelle combinant bûches de shiitaké, pleurotes sur paille et allée de strophaires sur copeaux}}
 
 ## 3. Méthode n° 2 — Bûches inoculées (shiitaké & pleurote sur bois)
@@ -97,6 +101,20 @@ Pour récolter en **4 à 5 semaines** sans faire bouillir 100 litres d'eau, les 
 - **Règle absolue d'identification** : même en cultivant votre propre mycélium en plein air, **vérifiez toujours les critères mycologiques** de l'espèce attendue (couleur des lames, anneau strié caractéristique du strophaire, odeur agréable) avant de consommer un champignon récolté dehors — d'autres espèces sauvages peuvent pousser spontanément à côté ! Au moindre doute, **ne consommez pas**.
 - **Cuisson à cœur obligatoire (jamais crus !)** : consommez toujours strophaires, pleurotes et surtout **shiitakés bien cuits** (jamais crus en salade ni juste saisis). Le shiitaké cru ou insuffisamment cuit contient du **lentinane** thermolabile responsable de la **dermatite flagellaire au shiitaké** (éruptions cutanées très prurigineuses en coups de fouet 24 à 72 h après ingestion, régulièrement signalée par l'ANSES), et le pleurote cru renferme des protéines hémolytiques détruites par la cuisson.
 - **Allergie aux spores en intérieur** : ne cultivez jamais de grandes quantités de pleurotes dans une chambre ou pièce de vie non ventilée (leurs spores abondantes peuvent irriter les bronches) ; privilégiez toujours un **abri aéré, un appentis ou le plein air**.
+
+:::attention Trois règles de sécurité absolues en mycoculture
+- **Chaux hydratée `CL 90` (`pH 12–12,5`) corrosive** : portez impérativement **lunettes étanches, gants longs nitrile/néoprène et masque FFP2** lors de la pasteurisation alcaline, et manipulez la paille égouttée avec gants propres.
+- **Cuisson à cœur obligatoire (jamais crus !)** : le shiitaké cru ou mi-cuit provoque la **dermatite flagellaire au lentinane** et le pleurote cru contient des protéines hémolytiques thermolabiles.
+- **Vérification mycologique en plein air** : confirmez toujours l'identité exacte de chaque champignon récolté dehors (un sosie sauvage peut apparaître dans les copeaux !), et bannissez les pleurotes en pièce de vie mal ventilée.
+:::
+
 - **Le cadeau final — le substrat mycélié épuisé** : une fois vos seaux de pleurotes épuisés après 3 volées, émiettez le bloc blanc comme **paillis nutritif sur vos planches de tomates, courges ou fraisiers** : les vers de terre en raffolent (le mycélium a déjà prédigéré la lignine en humus riche !) et il fait parfois encore une 4ᵉ volée bonus entre vos légumes !
+
+:::retenir Les 4 clés de la mycoculture potagère low-tech
+- **Bois sains de feuillus uniquement** : bannissez résineux, noyer, robinier et bois traités pour les trois espèces reines.
+- **Strophaire rouge-vin en allées** : lit en lasagne (carton + copeaux frais de feuillus + mycélium), récoltes pendant `2–3 ans` puis compost forestier gratuit.
+- **Shiitaké sur bûches de chêne/charme** : rondins hors sève à écorce intacte, trous scellés à la cire, `9–14 mois` d'incubation à l'ombre puis **bain froid 24 h** pour déclencher les volées pendant `4–6 ans`.
+- **Pleurotes sur paille à la chaux froide (`CL 90`)** : fructification en `4–6 semaines` en abri aéré, cuisson à cœur obligatoire et recyclage du bloc épuisé en paillis vivant.
+:::
 
 {{widget:atelier-champignons|Atelier mycoculture : réussir strophaires, pleurotes et shiitakés}}

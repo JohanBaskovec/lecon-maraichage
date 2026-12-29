@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 30.6 — Maçonnerie à la chaux & couverture/zinguerie"
+intro = "Huit questions pratiques sur la chimie des chaux CL/NHL, l'enduit en 3 couches, la dalle perspirante, la sécurité en toiture, les solins et la pose de gouttières."
+
+[[questions]]
+id = "atel6-q1"
+kind = "choice"
+image = "maconnerie-chaux-couverture-zinguerie.webp"
+prompt = "En observant cette mise en œuvre mur/toiture, quel couple d'éléments protège durablement un mur ancien en pierre contre l'eau de pluie tout en le laissant évacuer sa vapeur ?"
+options = [
+  "Un crépi ciment Portland imperméable + une gouttière posée strictement horizontale sans crapaudine",
+  "Un enduit en 3 couches à la chaux naturelle pure (NHL / CL) + une couverture ventilée sur contre-liteaux avec solin en deux pièces et gouttière réglée à 3–5 mm/m",
+  "Une peinture acrylique étanche + un simple cordon de silicone entre les tuiles et le mur",
+  "Une chaux bâtarde NHL-Z chargée en ciment + un toit sans écran ni ventilation sous liteaux"
+]
+correct_index = 1
+explanation = "La chaux naturelle pure (sans ciment) laisse migrer la vapeur d'eau sans emprisonner l'humidité, tandis qu'une couverture ventilée, un vrai solin mécanique (porte-solin + bavette) et une gouttière bien pentée (3–5 mm/m) éloignent efficacement les eaux de ruissellement."
+
+[[questions]]
+id = "atel6-q2"
+kind = "choice"
+prompt = "Quelle est la différence fondamentale entre une chaux aérienne (CL 90) et une chaux hydraulique naturelle (NHL 2 / NHL 3,5 / NHL 5) ?"
+options = [
+  "La CL 90 prend uniquement au contact du CO₂ de l'air (carbonatation lente, souplesse et perspirance maximales), tandis que la NHL fait d'abord une prise hydraulique à l'eau puis une carbonatation lente",
+  "La CL 90 contient 50 % de ciment Portland alors que la NHL n'en contient pas",
+  "La NHL 3,5 s'utilise exclusivement pour les badigeons intérieurs et jamais en maçonnerie humide",
+  "La CL 90 durcit sous l'eau en moins de deux heures"
+]
+correct_index = 0
+explanation = "Issu d'un calcaire très pur, le Ca(OH)₂ de la CL 90 durcit lentement en recaptant le CO₂ de l'air (→ CaCO₃). Les chaux NHL, issues de calcaires naturellement argileux, font d'abord une prise hydraulique à l'eau puis achèvent leur durcissement par carbonatation."
+
+[[questions]]
+id = "atel6-q3"
+kind = "choice"
+prompt = "Lors d'un enduit traditionnel à la chaux en 3 couches (gobetis → corps d'enduit → finition), pourquoi est-il impératif de mouiller abondamment le mur la veille puis de réhumidifier avant application ?"
+options = [
+  "Pour rendre la chaux moins caustique afin de pouvoir travailler sans lunettes",
+  "Parce qu'un mur sec aspire brutalement l'eau du mortier (« grillage » de la chaux), empêchant sa prise et provoquant décollement et farinage",
+  "Pour faire mousser le sable fin 0/2 mm à la surface",
+  "Uniquement pour nettoyer la truelle pendant la pose"
+]
+correct_index = 1
+explanation = "Sans mouillage à refus la veille (support humide à cœur mais non ruisselant), la pierre sèche pompe l'eau de gâchage en quelques minutes : le mortier grille, ne fait pas sa prise et tombe en poudre."
+
+[[questions]]
+id = "atel6-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Dans une dalle perspirante à la chaux NHL 3,5 coulée sur hérisson ventilé, il faut impérativement poser un treillis soudé en acier pour renforcer la dalle comme dans le béton de ciment."
+answer = false
+explanation = "Faux ! Contrairement au ciment qui passive durablement le fer, la chaux perméable à l'air et à l'humidité fait rouiller l'acier : la rouille gonfle et finit par fissurer et faire éclater la dalle ! On n'arme pas à l'acier (ou l'on fibre au bambou/fibres naturelles)."
+
+[[questions]]
+id = "atel6-q5"
+kind = "choice"
+prompt = "Quel risque sanitaire immédiat exige le port de lunettes fermées et de gants étanches (nitrile/néoprène) dès qu'on gâche ou projette un mortier à la chaux ?"
+options = [
+  "Un risque de gelure instantanée par réaction endothermique",
+  "Des brûlures chimiques graves des yeux (risque de cécité) et de la peau liées à la forte alcalinité (pH ≈ 12,5) de la chaux humide",
+  "Un dégagement de monoxyde de carbone (CO) toxique lors du mélange avec le sable",
+  "Aucun risque particulier, la chaux naturelle étant neutre comme l'argile"
+]
+correct_index = 1
+explanation = "La chaux éteinte mouillée affiche un pH d'environ 12,5 : une projection dans l'œil provoque une brûlure cornéenne grave ! Lunettes fermées, gants étanches et rince-œil immédiat (15 min d'eau claire) sont indispensables."
+
+[[questions]]
+id = "atel6-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour remplacer une tuile ou vérifier un solin, on peut marcher directement sur une toiture voisine en plaques ondulées de fibrociment ancien en marchant sur le sommet des ondes."
+answer = false
+explanation = "Faux et mortellement dangereux ! Le fibrociment vieilli casse net sans prévenir sous le poids d'un homme (chute traversante), et avant juillet 1997 il contient très souvent de l'amiante. On ne marche JAMAIS sur du fibrociment ni sur un toit mouillé ou moussu."
+
+[[questions]]
+id = "atel6-q7"
+kind = "choice"
+prompt = "Vous posez une gouttière demi-ronde de 10 mètres de long le long d'une façade de 70 m² de toiture en plan. Quels réglages assurent un écoulement fiable et durable ?"
+options = [
+  "Développé 33 cm (descente Ø 80–100 mm), pente de 3 à 5 mm/m (soit 3 à 5 cm de dénivelé sur 10 m), crochets tous les 40–50 cm, jeu de dilatation et crapaudine sur la naissance",
+  "Pose rigoureusement horizontale (0 mm/m) pour l'esthétique, crochets tous les 1,5 m et aucune grille sur la naissance",
+  "Pente très raide de 30 mm/m (30 cm sur 10 m) pour chasser les feuilles par-dessus la naissance",
+  "Développé 16 cm avec tuyau de descente Ø 40 mm collé rigidement entre deux murs"
+]
+correct_index = 0
+explanation = "Pour 50–100 m² de toiture, un développé 33 cm (descente Ø 80–100 mm), une pente régulière de 3 à 5 mm/m, un bon soutien par crochets (40–50 cm), la liberté de dilatation et une crapaudine anti-feuilles assurent évacuation et longévité."
+
+[[questions]]
+id = "atel6-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre exact d'application les 4 étapes d'un enduit traditionnel à la chaux sur un vieux mur en pierre :"
+steps = [
+  "Piquer les anciens ciments, brosser les joints et mouiller le mur à refus la veille (puis réhumidifier légèrement avant pose)",
+  "Projeter énergiquement un gobetis d'accroche fluide et rugueux (3–5 mm, dosage riche 1 vol. NHL 3,5 : 1,5–2 vol. sable 0/4 mm) sans le lisser",
+  "Appliquer et dresser le corps d'enduit (10–20 mm, 1 vol. NHL 3,5 ou NHL 2 : 2,5 vol. sable 0/4 mm) puis griffer légèrement et laisser tirer 7 à 15 jours",
+  "Poser la couche de finition souple et fine (5–7 mm, dosage maigre 1 vol. CL 90 ou NHL 2 : 3 vol. sable fin 0/2 mm) puis talocher ou serrer"
+]
+explanation = "On respecte toujours la règle de dégressivité mécanique et granulométrique : support propre et saturé d'eau → gobetis fort et grossier → corps d'enduit dressé → finition plus souple et plus fine."

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 520px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 520px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="520">
+<svg viewBox="0 0 1140 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="520" fill="url(#paper-bg)"/>
+  
+  <!-- Left: 5 Rustic Poultry Roles & Key Sanitary Rule -->
+  <rect x="18" y="18" width="600" height="484" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="318" y="46" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#26482B">5 volailles rustiques : fonctions écologiques comparées</text>
+
+  <rect x="36" y="64" width="564" height="68" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="52" y="88" class="serif" font-size="14.5" font-weight="700" fill="#26482B">Oie fermière (herbivore 80 %)</text><text x="330" y="88" class="sans" font-size="12.5" font-weight="700" fill="#2F5938">100–200 m²/oie · Garde</text>
+  <text x="52" y="112" class="sans" font-size="12.3" fill="#2D241C">Tonte verger &amp; désherbage sélectif (graminées) · Bassin profond pour tête/narines</text>
+
+  <rect x="36" y="142" width="564" height="68" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="52" y="166" class="serif" font-size="14.5" font-weight="700" fill="#7D2919">Dinde rustique (anti-insectes)</text><text x="330" y="166" class="sans" font-size="12.5" font-weight="700" fill="#A63F2B">⚠ Séparer des poules !</text>
+  <text x="52" y="190" class="sans" font-size="12.3" fill="#2D241C">Dévore sauterelles/limaces · Fragile humidité avant « crise du rouge » (8–10 sem.) · Histomonose</text>
+
+  <rect x="36" y="220" width="564" height="68" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+  <text x="52" y="244" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">Pintade (chasseuse de tiques)</text><text x="330" y="244" class="sans" font-size="12.5" font-weight="700" fill="#7A4F10">Alarme sonore · Vole haut</text>
+  <text x="52" y="268" class="sans" font-size="12.3" fill="#2D241C">Nettoie tiques, doryphores &amp; guêpes en verger · Bruyante (éloigner voisins proches)</text>
+
+  <rect x="36" y="298" width="564" height="68" rx="8" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.4"/>
+  <text x="52" y="322" class="serif" font-size="14.5" font-weight="700" fill="#25435A">Caille du Japon (micro-surface)</text><text x="330" y="322" class="sans" font-size="12.5" font-weight="700" fill="#25435A">Ponte dès 6–7 sem. · Discret</text>
+  <text x="52" y="346" class="sans" font-size="12.3" fill="#2D241C">1–2 m² au sol (volière basse toit souple anti-choc d'envol) · 250–300 œufs/an</text>
+
+  <rect x="36" y="376" width="564" height="68" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.4"/>
+  <text x="52" y="400" class="serif" font-size="14.5" font-weight="700" fill="#2D241C">Pigeon de colombier</text><text x="330" y="400" class="sans" font-size="12.5" font-weight="700" fill="#5D4F42">Colombine ultra-riche N-P-K</text>
+  <text x="52" y="424" class="sans" font-size="12.3" fill="#2D241C">Couple monogame fidèle · Fiente brûlante (3–4 % N) → composter obligatoirement !</text>
+
+  <text x="318" y="476" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#7D2919">⚠ Règle sanitaire : ne JAMAIS élever dindes sur un parcours de poules (histomonose mortelle)</text>
+
+  <!-- Right: Herding Dog vs Livestock Guardian Dog -->
+  <rect x="636" y="18" width="486" height="484" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="879" y="46" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2D241C">Chien de conduite vs Chien de protection</text>
+
+  <rect x="656" y="68" width="446" height="196" rx="10" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.6"/>
+  <text x="879" y="96" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#25435A">Chien de conduite (Border Collie, Berger Pyrénées)</text>
+  <text x="676" y="126" class="sans" font-size="13" font-weight="700" fill="#25435A">• Rôle :</text><text x="772" y="126" class="sans" font-size="12.8">déplacer, trier, rentrer le troupeau</text>
+  <text x="676" y="152" class="sans" font-size="13" font-weight="700" fill="#25435A">• Instinct :</text><text x="772" y="152" class="sans" font-size="12.8">prédation canalisée (œil, poursuite, blocage)</text>
+  <text x="676" y="178" class="sans" font-size="13" font-weight="700" fill="#25435A">• Lien :</text><text x="772" y="178" class="sans" font-size="12.8">travaille AU COMMANDEMENT avec le berger</text>
+  <text x="676" y="204" class="sans" font-size="13" font-weight="700" fill="#7D2919">• Limite :</text><text x="772" y="204" class="sans" font-size="12.8">ne vit PAS seul dans le parc (stress troupeau)</text>
+  <text x="676" y="234" class="sans" font-size="12.2" fill="#5D4F42">Éducation quotidienne indispensable (sinon morsures/course)</text>
+
+  <rect x="656" y="282" width="446" height="204" rx="10" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.6"/>
+  <text x="879" y="310" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#26482B">Chien de protection (Patou / Montagne des Pyrénées)</text>
+  <text x="676" y="340" class="sans" font-size="13" font-weight="700" fill="#26482B">• Rôle :</text><text x="772" y="340" class="sans" font-size="12.8">dissuader renards, chiens errants &amp; loups 24 h/24</text>
+  <text x="676" y="366" class="sans" font-size="13" font-weight="700" fill="#26482B">• Imprégnation :</text><text x="795" y="366" class="sans" font-size="12.8">dès 8 semaines AU MILIEU des brebis/volailles</text>
+  <text x="676" y="392" class="sans" font-size="13" font-weight="700" fill="#26482B">• Comportement :</text><text x="795" y="392" class="sans" font-size="12.8">autonome, calme, s'interpose par aboiement</text>
+  <text x="676" y="420" class="sans" font-size="13" font-weight="700" fill="#A63F2B">• Responsabilité :</text><text x="795" y="420" class="sans" font-size="12.8">clôture sûre + panneaux randonneurs + RC</text>
+  <text x="676" y="450" class="sans" font-size="12.2" fill="#5D4F42">Budget réel : 800–1 200 €/an (alimentation + vétérinaire) · 18–24 mois maturité</text>
+
+</svg>
+</body>
+</html>

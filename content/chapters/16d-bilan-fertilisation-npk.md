@@ -48,6 +48,12 @@ Quand le bilan montre un déficit ciblé (par exemple **−60 kg N/ha** sur des 
 | **Patentkali (sulfate naturel K+Mg)** / **Consoude (K seul)** | **0–0–30 + 10 % MgO** *(Patentkali, soit 6 % Mg)* ; consoude riche en K mais **pauvre en Mg** (~0,2–0,3 % MS) | Rapide (K soluble naturel) | Fruits charnus et sucrés (tomates, melons, courges) et racines (carottes, pommes de terre) **sans monter le pH** (contrairement à la cendre !). Utilisez le **Patentkali** si un apport de Mg est aussi requis ; la **consoude** en paillis/purin apporte du K végétal mais ne corrige pas une carence en Mg. |
 | **Calcaire broyé** *(CaCO₃)* / **dolomie naturelle** *(CaMg(CO₃)₂)* | CaO (+ MgO pour la dolomie) | Progressive | **Uniquement sur sol acide (pH < 6,0)** confirmé par analyse de sol ! Jamais en sol calcaire *(et jamais de chaux caustique, interdite en AB ; préférez le calcaire terrestre broyé aux amendements marins issus d'algues calcaires à croissance très lente)*. |
 
+:::attention Trois pièges agronomiques et sanitaires de la fertilisation organique
+- **Surcharge chronique en phosphore (`P₂O₅`)** : couvrir 100 % de l'azote au compost bloque les mycorhizes ainsi que l'assimilation du zinc et du fer — limitez le compost à `0,4–0,7 cm/an` et complétez en azote sans phosphore (plumes, corne).
+- **Toxicité mortelle du tourteau de ricin** : très dangereux par ingestion (souvent fatal aux chiens !) — incorporez-le légèrement dans la terre et stockez-le strictement hors de portée des animaux.
+- **Blocage du magnésium (`K₂O / MgO > 2,5`)** : ne corrigez pas au Patentkali (ratio 3,0 !) mais avec une source de Mg sans potassium autorisée en AB (**kiésérite** ou **epsomite naturelle**).
+:::
+
 {{figure:amendements-plumes-compost-cendres.webp|Planche 2 — Panorama des amendements organiques et minéraux autorisés en bio : compost mûr en pelle bois, plumes/corne broyée riches en azote, cendre tamisée, poudre de basalte et coquilles calcaires broyées.|Planche naturaliste aquarelle de cinq amendements organiques et minéraux disposés dans des bols en bois et céramique}}
 
 ## 3. Lire et utiliser son analyse de sol tous les 4 ans
@@ -56,6 +62,17 @@ Faites réaliser une **analyse de sol agronomique complète** (pH eau, matière 
 - **Si P₂O₅ est déjà « élevé » ou « très élevé »** : réduisez le compost à **≤ 0,4 cm/an** (voire zéro sur un an), passez aux **paillis végétaux + engrais verts légumineux**, et utilisez uniquement des compléments azotés **quasi sans phosphore** (**farine de plumes, corne broyée ou sang desséché** — évitez les tourteaux végétaux comme le ricin ou la luzerne, plus riches en P₂O₅).
 - **Si le rapport K₂O / MgO dépasse 2,5** : attention au blocage du magnésium par excès de potassium (jaunissement internervaire des vieilles feuilles de tomates !) → corrigez avec une source de magnésium **sans potassium** autorisée en AB : **kiésérite naturelle** (25–27 % MgO) ou **sel d'Epsom (epsomite) d'origine naturelle certifiée AB** (16 % MgO — le sulfate de magnésium de synthèse étant interdit en bio). Attention : le **Patentkali** (0–0–30 + **10 % MgO**, soit 6 % de Mg élémentaire) affiche lui-même un rapport K₂O/MgO de **3,0** — il n'abaisse donc pas un rapport K₂O/MgO > 2,5 et ne s'utilise que lorsqu'un apport de potassium est **aussi** nécessaire !
 - **Si la MO est < 2,5 %** : priorité absolue au carbone stable (compost mûr + BRF automnal + engrais verts riches en graminées).
+
+:::terrain Réussir son prélèvement d'analyse de sol tous les 4–5 ans
+Hors période d'épandage récent (automne ou fin d'hiver), prélevez **10 à 15 petites carottes sur 0–20 cm** réparties en « W » sur vos planches cultivées (sans bordures ni anciens tas de fumier), mélangez-les dans un seau propre et envoyez `500 g` au laboratoire agricole. Convertissez ensuite aisément chaque dose : **`100 kg/ha = 10 g/m²`** !
+:::
+
+:::retenir L'essentiel d'un bilan organique N · P · K équilibré
+- **Compost sobre = humus, pas tout-azote** : dose d'entretien **`0,4–0,7 cm/an`** (`2–4 kg/m²`) pour éviter la surcharge en phosphore (`P₂O₅`) anti-mycorhizes.
+- **Soustraire les fournitures gratuites** : chaque `1 %` de MO minéralise **`17–22 kg N/ha/an`**, et un engrais vert légumineux restitue **`+40 à +80 kg N/ha`**.
+- **Compléments ciblés selon cinétique** : farine de plumes/sang (rapide) ou corne broyée (lente) pour l'azote **sans phosphore** ; consoude ou Patentkali pour le potassium sans monter le pH.
+- **Piloter par analyse tous les 4–5 ans** : surveiller `P₂O₅`, taux de MO (`> 2,5 %`) et rapport `K₂O / MgO` (`≤ 2,5`).
+:::
 
 ## Atelier interactif : calculateur de bilan organique N · P · K
 

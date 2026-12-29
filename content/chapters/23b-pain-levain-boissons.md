@@ -26,6 +26,54 @@ Un **levain naturel** n'est pas une simple « levure artisanale » : c'est un **
    - **Pointage** : 3 à 5 h à 20–24 °C (ou **pointage lent au froid 12–16 h à 4 °C** pour développer les arômes et s'organiser sans stress).
    - **Façonnage, apprêt et cuisson vapeur** : façonnez en boule ou bâtard, laissez détendre (apprêt 1–2 h à 22 °C ou une nuit à 4 °C en banneton), **grignez** d'un coup de lame franc à 45° pour diriger l'expansion, puis enfournez à **230–250 °C** avec **vapeur** — la **cocotte en fonte préchauffée couvercle fermé 20 min** (puis 20–25 min découvert) reproduit à la perfection la buée d'un four à bois paysan !
 
+:::cartes id=gestes-pain-levain cols=2
+@titre Les 4 gestes du pain au levain naturel sans pétrin
+@soustitre Quatre repères visuels et tactiles simples suffisent pour obtenir une mie alvéolée, digeste et une croûte chantante dans un simple four domestique.
+
+---
+image: carte-levain-rafraichi-bulles.webp
+alt: Bocal en verre gradué contenant un levain naturel actif ayant doublé de volume, au dôme bombé rempli de fines bulles régulières et à l'odeur lactée douce
+badge: Étape 1 · Ferment
+ton: ochre
+titre: 1. Rafraîchi & pic d'activité du levain
+meta: Ratio 1:1:1 · 4–6 h à 22–26 °C · volume ×2 à ×2,5
+
+Rafraîchissez votre levain chef avec eau peu chlorée et farine T65–T80 (ou seigle) **4 à 6 heures avant pétrissage**. Utilisez-le exactement à son **pic de pousse** — surface légèrement bombée, réseau dense de bulles visibles contre le verre et parfum lacté doux (ni trop acide ni retombé) !
+
+---
+image: carte-levain-autolyse-rabats.webp
+alt: Mains mouillées réalisant un rabat doux en étirant et repliant une pâte au levain souple et lisse dans un saladier en terre cuite sans pétrissage mécanique
+badge: Étape 2 · Gluten
+ton: forest
+titre: 2. Autolyse & rabats doux en saladier
+meta: Hydratation 68–75 % · 3–4 rabats toutes les 30–45 min
+
+Après **30–45 min d'autolyse** (farine + eau seules) puis ajout du levain et du sel (1,8–2 %), remplacez le pétrin brutal par **3 à 4 séries de rabats doux** à mains humides : on étire un bord de la pâte vers le haut puis on le replie au centre. La pâte devient soyeuse et structurée sans oxyder les arômes du blé.
+
+---
+image: carte-levain-faconnage-banneton.webp
+alt: Façonnage en tension d'un pâton en bâtard sur plan de travail légèrement fariné avant dépôt soudure vers le haut dans un banneton en rotin garni d'une toile de lin
+badge: Étape 3 · Tension
+ton: slate
+titre: 3. Façonnage en tension & apprêt en banneton
+meta: Clef vers le haut · 1–2 h à 22 °C ou 12 h à 4 °C
+
+Rabattez le pâton en enveloppe puis roulez-le délicatement pour créer une **peau externe tendue** (sans déchirer ni dégazer brutalement la mie !). Déposez-le **soudure (« clef ») vers le haut** dans un banneton fariné ; un apprêt lent au froid (**12–16 h à 4 °C**) facilite grandement la grigne et développe les arômes.
+
+---
+image: carte-levain-grigne-cuisson.webp
+alt: Coup de lame franc tenu à 45° sur un pâton sorti du banneton suivi d'une cuisson en cocotte fonte brûlante couvercle fermé donnant une belle grigne dorée
+badge: Étape 4 · Four
+ton: terracotta
+titre: 4. Grigne à 45° & cuisson vapeur en cocotte
+meta: Lame inclinée 45° · 240 °C · 20 min couvert + 20–25 min découvert
+
+D'un geste rapide et assuré, incisez la surface sur **1 cm de profondeur** avec une lame inclinée à **45°** (jamais perpendiculaire !) pour diriger l'expansion au four. Enfournez dans une **cocotte en fonte préchauffée couvercle fermé 20 min** (la vapeur bloque le croûtage précoce et fait gonfler le pain), puis découvrez 20–25 min et **laissez ressuer 2 h** sur grille avant de trancher !
+
+===
+**Règle des pourcentages boulangers** : exprimez toujours tout par rapport à **100 % de farine** (ex. 500 g farine + 70 % eau = 350 g + 20 % levain = 100 g + 1,9 % sel = 9,5 g) afin d'adapter instantanément la recette à n'importe quelle farine ancienne.
+:::
+
 ## 2. Meunerie maison et comportement technologique des céréales
 
 Un grain entier stocké au sec à l'abri des rongeurs conserve ses qualités nutritives des années, alors qu'une farine complète fraîchement moulue commence à **oxyder les lipides polyinsaturés de son germe** dès quelques jours à quelques semaines (rancissement et perte de vitamines E/B). Disposer d'un **moulin manuel à meules de pierre** (granit, corindon-céramique) ou à cônes d'acier permet de **moudre exactement au besoin** une farine vivante et parfumée.

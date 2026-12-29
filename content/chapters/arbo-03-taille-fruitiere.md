@@ -17,6 +17,54 @@ C'est cette découverte scientifique — popularisée en France par l'agronome J
 **Plus vous taillez court un arbre vigoureux en hiver, plus il repousse fort en bois stérile au printemps !** Pourquoi ? Parce que son système racinaire reste intact et pousse toute sa sève printanière dans deux fois moins de bourgeons restants. À l'inverse, une taille douce en hiver — ou une **taille en vert** (en juin–août, quand les feuilles ont déjà consommé les réserves) — calme naturellement un arbre trop fougueux.
 :::
 
+:::cartes id=gestes-taille-fruitiere cols=2
+@titre Les 4 gestes visuels clés de la taille fruitière douce
+@soustitre Avant d'ouvrir le sécateur, quatre repères anatomiques et physiologiques suffisent à guider 90 % de vos interventions au verger.
+
+---
+image: carte-taille-oeil-bois-vs-bouton.webp
+alt: Comparaison botanique rapprochée d'un œil à bois fin et pointu contre un gros bouton à fleur arrondi et duveteux sur un rameau de pommier en hiver
+badge: Geste 1 · Lecture
+ton: forest
+titre: 1. Œil à bois vs bouton à fleur
+meta: Hiver · déc.–févr. · pépins & noyaux
+
+L'**œil à bois** est petit, pointu et plaqué contre l'écorce (futur rameau feuillé), alors que le **bouton à fleur** est gros, dodu, arrondi et souvent duveteux (future récolte). Taillez toujours au-dessus d'un œil à bois tourné vers l'**extérieur** pour ouvrir le cœur de l'arbre sans sacrifier vos lambourdes ni vos brindilles couronnées.
+
+---
+image: carte-taille-coupe-bourrelet.webp
+alt: Coupe nette d'une branche fruitière juste à l'extérieur du bourrelet cicatriciel sans laisser de chicot ni blesser la ride d'écorce
+badge: Geste 2 · Coupe
+ton: slate
+titre: 2. Couper juste au bourrelet cicatriciel
+meta: Sécateur désinfecté · zéro chicot · zéro mastic
+
+Ne coupez jamais à ras du tronc (plaie géante qui ne se referme pas) ni en laissant un **chicot** mort de 3 cm (porte d'entrée des chancres et champignons). Placez la lame juste à l'extérieur du **bourrelet cicatriciel** légèrement renflé à la base de la branche : le cambium recouvrira proprement la plaie à l'air libre.
+
+---
+image: carte-taille-arcure-branche.webp
+alt: Rameau vigoureux de pommier arqué doucement vers l'horizontale à l'aide d'une ficelle souple lestée pour freiner la sève et induire les bourgeons à fleurs
+badge: Geste 3 · Sève
+ton: ochre
+titre: 3. L'arcure douce plutôt que la coupe sévère
+meta: Angle 45–90° · mise à fruits rapide · zéro gourmand
+
+Un rameau vertical file en bois stérile ; incliné entre **45° et l'horizontale** à l'aide d'un lien souple ou d'un petit poids, sa circulation de sève ralentit et ses yeux latéraux se transforment en **boutons à fleur**. C'est le levier roi pour calmer un jeune arbre fougueux sans provoquer une forêt de gourmands.
+
+---
+image: carte-taille-eclaircissage-juin.webp
+alt: Main éclaircissant un bouquet de jeunes pommes vertes en juin au sécateur fin pour ne laisser qu'un à deux beaux fruits espacés tous les 12 à 15 cm
+badge: Geste 4 · Récolte
+ton: terracotta
+titre: 4. Éclaircissage raisonné de juin
+meta: Mi-juin · 1–2 fruits/bouquet · espace 12–15 cm
+
+Après la chute physiologique naturelle de juin, supprimez au sécateur fin les fruits véreux, mal formés ou collés entre eux afin de ne garder que **1 à 2 fruits par bouquet**, espacés de **12 à 15 cm**. Ce geste simple double le calibre, limite la **moniliose** et brise le cycle d'**alternance** (une année pleine, une année vide).
+
+===
+**Règle d'or de saison** : taillez les **pépins** (pommier, poirier) en repos hivernal hors gel, et intervenez le moins possible sur les **noyaux** (cerisier, prunier, abricotier, pêcher), de préférence **en vert** (juin–août) pour éviter la gommose.
+:::
+
 ## 2. Lire son arbre avant de couper : les 7 organes clés à reconnaître
 
 Avant d'ouvrir votre sécateur, approchez-vous de vos rameaux entre décembre et février et apprenez à distinguer **ce qui fabrique des feuilles** de **ce qui prépare votre récolte**.

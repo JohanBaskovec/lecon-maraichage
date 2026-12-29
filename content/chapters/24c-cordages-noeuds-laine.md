@@ -40,6 +40,54 @@ Inutile d'apprendre cent nœuds marins : **huit nœuds maîtrisés les yeux ferm
 | **7. Brêlage carré** | Assemblage bois à 90° | Construire une étagère, un châssis, un séchoir ou une claie avec des perches | Démarre par un cabestan, alterne tours dessus/dessous puis se verrouille par **2–3 tours de frappe** serrés entre les perches |
 | **8. Brêlage diagonal / en trépied** | Assemblage en X ou trépied | Monter un **trépied de cuisson**, un tipi à haricots grimpants ou un abri sans clou | Le brêlage en trépied (en « 8 » autour de 3 perches parallèles) se tend automatiquement quand on écarte les pieds ! |
 
+:::cartes id=gestes-noeuds-essentiels cols=2
+@titre Les 4 nœuds réflexes à connaître les yeux fermés
+@soustitre Quatre nœuds complémentaires (boucle fixe, amarrage sur perche, tension réglable et raccord) qui couvrent 90 % des chantiers au potager et en campement.
+
+---
+image: carte-noeud-chaise.webp
+alt: Schéma illustré du nœud de chaise (bowline) montrant la boucle fixe non coulissante, le « puits », le tour derrière le dormant et le retour
+badge: Boucle fixe
+ton: forest
+titre: 1. Nœud de chaise (bowline)
+meta: Ne glisse pas · ne se bloque jamais sous charge
+
+Formez une petite boucle (« le puits »), passez le brin libre par-dessous, faites le tour derrière le dormant puis redescendez dans le puits. Sa boucle fixe ne serre jamais l'objet entouré et **se défait d'un simple mouvement du pouce** même après avoir tracté une lourde charge.
+
+---
+image: carte-noeud-cabestan.webp
+alt: Illustration technique d'un nœud de cabestan serré autour d'une perche en bois avec ses deux tours croisés sous le brin central
+badge: Amarrage perche
+ton: ochre
+titre: 2. Nœud de cabestan
+meta: Départ de brêlage · réglage instantané
+
+Enroulez deux demi-tours croisés autour d'un piquet ou d'une perche en coinçant le second tour sous le croisement central. Ultra-rapide pour démarrer un **brêlage carré** ou tendre une ligne entre deux piquets ; ajoutez une simple demi-clé de sécurité si la tension relâche régulièrement.
+
+---
+image: carte-noeud-tendeur-tarp.webp
+alt: Illustration d'un nœud de tendeur (taut-line hitch) sur hauban de bâche montrant la boucle coulissante bloquée par deux tours internes et un tour externe
+badge: Tension réglable
+ton: slate
+titre: 3. Nœud de tendeur (taut-line hitch)
+meta: Coulisse à la main · se bloque sous tension
+
+Faites deux tours vers l'intérieur autour du dormant puis un troisième tour à l'extérieur avant de serrer. Ce nœud autobloquant glisse librement lorsque vous le saisissez pour ajuster la longueur, puis **se verrouille aussitôt que le vent tire sur la bâche ou le hauban**.
+
+---
+image: carte-noeud-pecheur-double.webp
+alt: Illustration d'un nœud de pêcheur double reliant deux cordes bout à bout par deux demi-nœuds doubles venant buter face à face
+badge: Raccord sûr
+ton: terracotta
+titre: 4. Nœud de pêcheur double
+meta: Bout à bout · tient même sur corde glissante
+
+Chevauchez les deux extrémités sur 25 cm et nouez sur chaque brin un **demi-nœud double** autour de l'autre corde, puis tirez les dormants pour faire coulisser et buter les deux nœuds l'un contre l'autre. Raccord quasi indéfaisable pour allonger une cordelette, un cordeau ou un lien végétal.
+
+===
+**Entraînement express** : gardez un bout de corde de 1,5 m (Ø 6–8 mm) près du bureau ou dans la poche et répétez ces 4 nœuds cinq fois de suite jusqu'à les exécuter dans le noir ou sous la pluie.
+:::
+
 ## 3. Travailler la laine brute : science des écailles, filage et feutrage
 
 En prolongement du [Ch. 25.3](/cours/producteurs-lait-et-laine), une brebis tondue au printemps donne 1,5 à 4 kg de laine brute en suint. Pour la transformer sans la gâcher, il suffit de comprendre son anatomie microscopique : **chaque fibre de laine est constituée de kératine recouverte de minuscules écailles imbriquées comme les tuiles d'un toit**.

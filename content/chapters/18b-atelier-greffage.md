@@ -32,6 +32,10 @@ C'est la méthode professionnelle la plus rapide, la plus propre et la plus fiab
 3. **Glisser la pince silicone** à moitié sur la coupe oblique du porte-greffe, puis **couper le greffon exactement au même angle de 45°** (au diamètre identique) et l'insérer dans la pince jusqu'à ce que les **deux biseaux se plaquent à 100 % sans aucun jour d'air** !
 4. **Enfermer dans l'enceinte sous 60 secondes** : le greffon est désormais privé de racines ! Si vous le laissez 10 minutes à l'air sec du salon, il flétrit irrémédiablement. Placez chaque plant aussitôt dans l'enceinte humide ombragée.
 
+:::terrain Le secret pro des diamètres parfaits et du chrono 60 secondes
+Semez toujours **deux petites séries de porte-greffes espacées de 4 jours** afin d'avoir à coup sûr des tiges de diamètre exactement identique (`1,5–2,2 mm`) à vos greffons le jour J. Travaillez tôt le matin à l'ombre fraîche, pré-humidifiez votre caisse de cicatrisation avant de sortir la lame, et glissez chaque plant greffé à l'abri **en moins d'une minute**.
+:::
+
 {{figure:atelier-greffage-confinement.webp|Planche 1 — Poste de greffage maraîcher : deux plants de tomates de même diamètre prêts à greffer, lame de rasoir neuve, coupelle de pinces en silicone, brumisateur en verre et mini-enceinte de cicatrisation garnie de buée douce sur lit de sable humide.|Illustration aquarelle d'un établi de greffage potager avec pinces silicone et enceinte de cicatrisation}}
 
 {{figure:greffe-biseau-clip-silicone-main.webp|Planche 2 — Les trois temps du greffage en biseau japonais (*tube grafting*) : coupe nette à 45° à la lame de rasoir sur tige de même diamètre, assemblage bord à bord du greffon sur le porte-greffe, et maintien par clip silicone avant mise en confinement.|Planche botanique aquarelle en trois gestes du greffage de tomate en biseau au clip silicone}}
@@ -52,6 +56,19 @@ La réussite du greffage ne se joue pas tant au couteau que dans **la gestion mi
 1. **Enterrer le point de greffe à la plantation !** C'est l'erreur n° 1 de ceux qui ont l'habitude d'enterrer profondément les tiges de tomates franches. Si le point de greffe touche la terre ou le paillis humide, le **greffon émet ses propres racines adventives** dans le sol : il court-circuite complètement le porte-greffe… et perd instantanément sa résistance aux maladies du sol ! **Maintenez toujours le point de greffe au moins 3 à 5 cm au-dessus du sol et du paillis !**
 2. **Laisser pousser un gourmand issu du porte-greffe** : toute pousse apparaissant **sous le bourrelet de greffe** (au niveau des cotylédons du porte-greffe) doit être pincée dès son apparition, sinon ce porte-greffe ultra-vigoureux étouffe votre variété savoureuse et produit de minuscules fruits insipides.
 
+:::attention Trois règles critiques pour ne pas annuler tout le bénéfice du greffage
+- **Ne JAMAIS enterrer le point de greffe** : gardez le bourrelet **3 à 5 cm au-dessus du sol et du paillis**, sinon le greffon s'affranchit par racines adventives et perd sa résistance aux maladies du sol !
+- **Supprimer tout rejet sous la greffe** : un gourmand du porte-greffe prend vite le dessus et étouffe votre variété.
+- **Vigilance virale (`ToBRFV` / `TMV`)** : l'alcool à 70° n'inactive pas les Tobamovirus — utilisez une **lame jetable neuve par lot** (ou un protocole virucide homologué) et lavez-vous les mains entre variétés.
+:::
+
 > **Pour les Cucurbitacées (melon, concombre sur courge)** : la méthode la plus facile pour débuter est le **greffage par approche en languette** (*tongue approach grafting*) : on ne coupe pas tout de suite les deux plantes ! On les plante côte à côte dans le même godet, on incise une petite languette oblique sur chaque tige pour les emboîter ensemble tenues par une pince pendant 7 jours (chacune gardant ses propres racines pendant la soudure !), puis on coupe le bas du melon et la tête de la courge une fois la cicatrice solide. Taux de réussite proche de **95 % même sans enceinte sophistiquée** !
+
+:::retenir L'essentiel du greffage potager réussi (85–95 % de reprise)
+- **Compatibilité & diamètres égaux (`1,5–2,2 mm`)** : tomate/aubergine sur porte-greffe tomate (ou *S. torvum* pour l'aubergine) ; melon/concombre sur courge hybride *maxima × moschata* (ou approche en languette).
+- **Coupe franche à 45°** à la lame neuve, biseaux plaqués bord à bord dans une pince silicone calibrée et **mise en enceinte sous 60 secondes**.
+- **Confinement progressif sur 7 jours** : J1–J2 à `95–98 % HR` dans l'obscurité (`23–25 °C`), J3–J4 lumière diffuse douce, J5–J6 ouverture graduée jusqu'au retour en pépinière.
+- **Plantation vigilante** : point de greffe **3–5 cm hors sol/paillis** et suppression systématique des gourmands du porte-greffe.
+:::
 
 {{widget:atelier-greffage|Atelier greffage : maîtriser la coupe à 45° et l'enceinte de cicatrisation}}

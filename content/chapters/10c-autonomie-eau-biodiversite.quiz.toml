@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 10.3 — Autonomie en eau, biodiversité et cohabitation faune"
-intro = "Cinq questions pour dimensionner votre récupération d'eau de pluie et cohabiter efficacement avec la faune du jardin."
+intro = "Huit questions pratiques pour dimensionner votre récupération d'eau de pluie, calibrer vos nichoirs et abris à auxiliaires et cohabiter sans poison avec la faune du jardin."
 
 [[questions]]
 id = "aut-q1"
@@ -61,3 +61,41 @@ options = [
 ]
 correct_index = 0
 explanation = "Quelques rameaux croisés ou un grillage posé à plat rendent le grattage impossible sans bloquer ni la lumière ni la pluie ; dès que les feuilles couvrent le rang, le problème disparaît."
+
+[[questions]]
+id = "aut-q6"
+kind = "choice"
+prompt = "Pour accueillir efficacement mésanges bleues, mésanges charbonnières, osmies pollinisatrices et hérissons, quelles cotes calibrées devez-vous respecter ?"
+options = [
+  "Trou de 60 mm pour toutes les mésanges, tubes de 25 mm pour les osmies et clôture hermétique jusqu'au sol",
+  "Trou Ø 28 mm (mésange bleue) et Ø 32 mm (mésange charbonnière), tiges/trous lisses Ø 6–8 mm (osmies) et passages 13 × 13 cm sous les clôtures (hérisson)",
+  "Nichoir orienté plein Ouest à 50 cm du sol et hôtel à insectes géant posé en plein vent sans abri de pluie",
+  "Trou de 15 mm pour les mésanges et gîte à chauves-souris orienté plein Nord en plein courant d'air"
+]
+correct_index = 1
+explanation = "La précision des ouvertures conditionne la colonisation et la sécurité : Ø 28 mm pour la mésange bleue, Ø 32 mm pour la charbonnière (sans perchoir, orienté Est/Sud-Est), Ø 6–8 mm sans échardes pour les osmies, fente 1,5–2 cm au Sud pour les chauves-souris et passage 13 × 13 cm pour les hérissons."
+
+[[questions]]
+id = "aut-q7"
+kind = "choice"
+prompt = "À quoi sert un séparateur de « première chasse » (first-flush) monté en amont d'une grande cuve d'eau de pluie alimentant un goutte-à-goutte ?"
+options = [
+  "À chauffer l'eau de pluie à 30 °C avant son arrivée au jardin",
+  "À dériver les 1 à 2 premiers millimètres d'averse chargés de poussières, pollens et fientes de toiture avant que l'eau plus claire n'entre dans la cuve",
+  "À rendre l'eau de pluie immédiatement potable pour la cuisine et la lactofermentation",
+  "À augmenter la pression gravitaire de 2 bars sans surélever la cuve"
+]
+correct_index = 1
+explanation = "Après plusieurs jours secs, le premier millimètre de pluie rince toute la saleté accumulée sur les tuiles. Le tube de première chasse piège ce premier flux sale, gardant l'eau de la cuve claire et limitant l'encrassement des goutteurs."
+
+[[questions]]
+id = "aut-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre exact ces 4 étapes d'un piégeage mécanique raisonné du campagnol terrestre (type Topcat ou piège-pince) sans poison :"
+steps = [
+  "Confirmer qu'il s'agit bien d'un campagnol (tas aplatis mêlés d'herbe, racines rongées) et non d'une taupe carnivore",
+  "Ouvrir un tronçon de galerie sur 10 cm et vérifier qu'elle est rebouchée en 2 à 4 heures (preuve de galerie active)",
+  "Enfiler des gants frottés de terre, installer le piège bien aligné dans la galerie nettoyée et couvrir l'ouverture contre la lumière",
+  "Relever le piège toutes les 24 heures puis le déplacer dès que la galerie reste calme 48 heures, tout en installant paniers grillagés 13 mm et perchoirs à rapaces"
+]
+explanation = "Identification sans erreur → test de galerie active → pose propre sans odeur humaine ni lumière → suivi quotidien combiné aux protections durables (grillage maille 13 mm et accueil des rapaces/belettes)."

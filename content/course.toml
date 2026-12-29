@@ -860,6 +860,33 @@ summary = "Choisir des variétés adaptées à son climat, absorber les aléas m
       "Posez le bocal sur une assiette à 18–22 °C sans l'ouvrir pendant 10 jours, puis goûtez votre première conserve vivante !",
     ]
 
+
+  [[modules.chapters]]
+  slug = "adaptation-changement-climatique-invasives"
+  number = "10.5"
+  title = "Adaptation au changement climatique (2030–2050) & nouveaux bioagresseurs"
+  subtitle = "Analogues climatiques (+2 à +3 °C), baisse des heures de froid, gels tardifs, ombrage 30–50 %, arbres d'avenir et gestion des ravageurs émergents (punaise diabolique, suzukii, frelon)."
+  published = true
+  file = "chapters/10e-adaptation-changement-climatique.md"
+  quiz = "chapters/10e-adaptation-changement-climatique.quiz.toml"
+  cover_image = "climat-futur-analogues-invasives.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-climat-2050"
+    title = "Simulateur d'analogue climatique 2050 & alertes invasives"
+    script = "widget-climat-2050.js"
+
+    [modules.chapters.mission]
+    title = "Réaliser votre diagnostic microclimatique 2050 & veille bioagresseurs"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Identifiez dans le simulateur du chapitre la ville française qui correspond à votre climat probable en 2050 (+2,5 °C) et notez son impact sur vos futurs fruitiers (heures de froid).",
+      "Repérez au jardin la zone la plus exposée au soleil brûlant d'après-midi (Ouest/Sud-Ouest) et prévoyez un ombrage amovible (voile 30–40 % ou haie caduque).",
+      "Inspectez le revers de 10 feuilles de tomates, courges ou fruitiers pour repérer d'éventuelles pontes de punaise diabolique ou symptômes de ravageurs émergents.",
+    ]
+
 [[modules]]
 id = "premiere-saison-micro-maraichage"
 number = 11
@@ -916,6 +943,59 @@ summary = "Vivre une première année complète sur 4 planches (ratés réels et
       "Mesurez vos planches actuelles : pouvez-vous harmoniser largeur (75–80 cm) et longueur pour rendre filets, voiles et arrosage 100 % interchangeables ?",
       "Si vous envisagez un agrandissement (> 200 m²), notez les 10 points en zigzag où prélever vos carottes de terre (0–20 cm) pour une analyse labo pH / MO / C/N / CEC.",
       "Passez enfin au simulateur « 12 mois au potager » (/defi) pour tester l'ensemble de vos réflexes sur une saison complète !",
+    ]
+
+
+  [[modules.chapters]]
+  slug = "design-global-terrain-masterplan-flux"
+  number = "11.3"
+  title = "Concevoir son terrain de A à Z : masterplan, zonage 0–5 & gestion des flux"
+  subtitle = "Échelle de permanence de Yeomans, cartes publiques (Géoportail, BRGM, Géorisques), soleil, vent, eau gravitaire, circulation et phasage budgétaire sur 5 ans."
+  published = true
+  file = "chapters/11c-design-global-terrain.md"
+  quiz = "chapters/11c-design-global-terrain.quiz.toml"
+  cover_image = "design-masterplan-ferme-zonage.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-design-masterplan"
+    title = "Auditeur de Masterplan & calculateur de flux annuels"
+    script = "widget-design-masterplan.js"
+
+    [modules.chapters.mission]
+    title = "Tracer le croquis de zonage et de flux de votre terrain"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Consultez votre parcelle sur Géoportail (vue aérienne + courbes de niveau) et notez l'orientation Sud, le sens du vent dominant et le point bas sujet aux poches de gel.",
+      "Mesurez au pas la distance réelle entre la porte de cuisine/hangar, le point d'eau, le compost et vos planches quotidiennes (Zone 1 idéale < 25 m).",
+      "Listez 3 déplacements répétitifs à raccourcir dès cette année avant d'investir dans tout gros aménagement.",
+    ]
+
+  [[modules.chapters]]
+  slug = "jardinage-adapte-pmr-seniors-enfants"
+  number = "11.4"
+  title = "Potager inclusif : seniors, dos fragile, PMR & jardin pédagogique avec les enfants"
+  subtitle = "Cotes ergonomiques exactes (tables PMR 75–85 cm, allées 120–150 cm, substrats allégés), outillage sans flexion, bacs d'école et sécurité botanique enfants."
+  published = true
+  file = "chapters/11d-jardinage-adapte-pmr-enfants.md"
+  quiz = "chapters/11d-jardinage-adapte-pmr-enfants.quiz.toml"
+  cover_image = "potager-adapte-pmr-enfants.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-jardin-adapte"
+    title = "Configurateur de potager inclusif (cotes PMR & enfants)"
+    script = "widget-jardin-adapte.js"
+
+    [modules.chapters.mission]
+    title = "Réaliser un audit ergonomique de votre potager ou concevoir un bac adapté"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Mesurez la largeur de votre allée principale et repérez les 2 gestes les plus fatigants pour le dos ou les genoux (port d'arrosoirs, désherbage bas, accès aux robinets).",
+      "Testez le configurateur du chapitre pour dimensionner soit une table de culture ergonomique (75–85 cm, dégagement 70 cm), soit un carré pédagogique enfants sans plantes toxiques.",
+      "Installez un point d'assise stable ou un tuyau léger/enrouleur pour supprimer au moins un port de charge lourde.",
     ]
 
 [[modules]]
@@ -1248,6 +1328,33 @@ summary = "Récolter frais en plein janvier sans chauffage grâce à la période
       "Notez J0, J3 (mise en lumière et observation des poils absorbants sains) et J7 (coupe à sec 1 cm au-dessus du substrat) dans votre carnet.",
     ]
 
+
+  [[modules.chapters]]
+  slug = "serre-bioclimatique-adossee-walipini"
+  number = "14.5"
+  title = "Serre bioclimatique adossée, masse thermique & vérité sur le Walipini"
+  subtitle = "Angle solaire d'hiver, mur Nord isolé et réfléchissant, stockage thermique en eau (200–400 L/m²), aération naturelle et drainage impératif des serres semi-enterrées."
+  published = true
+  file = "chapters/14e-serre-bioclimatique-walipini.md"
+  quiz = "chapters/14e-serre-bioclimatique-walipini.quiz.toml"
+  cover_image = "serre-bioclimatique-adossee-walipini.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-serre-bioclimatique"
+    title = "Calculateur de serre bioclimatique, masse thermique & Walipini"
+    script = "widget-serre-bioclimatique.js"
+
+    [modules.chapters.mission]
+    title = "Vérifier les masques solaires d'hiver et la masse thermique d'un futur abri"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Depuis l'emplacement envisagé d'une serre ou d'un châssis, regardez plein Sud à ~20° au-dessus de l'horizon pour vérifier qu'aucun bâtiment ou conifère ne bloque le soleil de décembre.",
+      "Estimez la surface de vitrage Sud et calculez dans l'atelier le volume de bidons d'eau noirs (200–400 L/m²) nécessaire pour tamponner les nuits glaciales.",
+      "Vérifiez la pente naturelle et le drainage du sol après une grosse pluie avant toute idée de serre semi-enterrée.",
+    ]
+
 [[modules]]
 id = "semences-multiplication-agroforesterie"
 number = 15
@@ -1356,6 +1463,33 @@ summary = "Cloner gratuitement vivaces, aromatiques et petits fruits, produire d
       "Au printemps, pincez l'apex de vos jeunes plants de zinnias, cosmos ou dahlias à 15–25 cm juste au-dessus d'une paire de feuilles pour déclencher 4 à 8 longues tiges florales.",
       "À la belle saison, récoltez par temps sec (fin de matinée pour PPAM ; à l'aube en seau d'eau fraîche sans feuilles immergées pour fleurs coupées) un premier lot de verveine, mélisse, thym ou camomille.",
       "Étalez en couche fine unique à l'obscurité totale et ventilée (25–35 °C) jusqu'au test du craquement sec, puis rangez en feuilles entières dans un bocal hermétique étiqueté à l'abri de la lumière.",
+    ]
+
+
+  [[modules.chapters]]
+  slug = "genetique-potagere-selection-paysanne"
+  number = "15.5"
+  title = "Génétique potagère, dé-hybridation F1 → F7 & sélection paysanne (landraces)"
+  subtitle = "Lois de Mendel au potager, pollinisation manuelle contrôlée, stabilisation F1→F7, populations diversifiées (grex/landraces) et effectifs anti-consanguinité."
+  published = true
+  file = "chapters/15e-genetique-selection-paysanne.md"
+  quiz = "chapters/15e-genetique-selection-paysanne.quiz.toml"
+  cover_image = "genetique-pollinisation-selection-paysanne.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-genetique-paysanne"
+    title = "Laboratoire de génétique potagère : Punnett, F1→F7 & landraces"
+    script = "widget-genetique-paysanne.js"
+
+    [modules.chapters.mission]
+    title = "Sélectionner vos 3 meilleurs pieds porte-graines selon des critères objectifs"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Choisissez une culture en cours (tomate, haricot, laitue ou courge) et identifiez son régime de pollinisation (autogame ou allogame) dans l'atelier.",
+      "Marquez au raphia les 3 plantes les plus vigoureuses, précoces et saines — jamais les derniers fruits rachitiques de fin de saison.",
+      "Notez dans votre carnet la variété, le nombre de porte-graines et la date prévue de récolte à maturité physiologique complète.",
     ]
 
 [[modules]]
@@ -1573,6 +1707,33 @@ summary = "Concevoir, planter, tailler, greffer, protéger naturellement et valo
       "Étiquetez espèce et date de mise au froid dans votre carnet pour planifier le contrôle tous les 15 jours et le repiquage printanier.",
     ]
 
+
+  [[modules.chapters]]
+  slug = "agrumes-olivier-fruitiers-subtropicaux"
+  number = "16.9"
+  title = "Agrumes rustiques, olivier, orangerie froide & fruitiers subtropicaux"
+  subtitle = "Porte-greffes résistants au froid (Poncirus, Citrumelo), hivernage en serre froide 2–10 °C, taille gobelet et désamérisation des olives, feijoa, asiminier et kaki."
+  published = true
+  file = "chapters/arbo-09-agrumes-olivier-subtropicaux.md"
+  quiz = "chapters/arbo-09-agrumes-olivier-subtropicaux.quiz.toml"
+  cover_image = "agrumes-olivier-orangerie-froide.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-agrumes-olivier"
+    title = "Guide & calculateur Agrumes, Olivier & Saumure d'olives"
+    script = "widget-agrumes-olivier.js"
+
+    [modules.chapters.mission]
+    title = "Vérifier votre zone de rusticité et préparer l'emplacement d'un agrume ou olivier"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Entrez votre température minimale hivernale dans l'atelier pour sélectionner les espèces et porte-greffes viables (Poncirus trifoliata, Yuzu, feijoa, asiminier, kaki ou olivier rustique).",
+      "Si vous cultivez déjà un agrume en pot, vérifiez que le substrat draine vite (30 % pouzzolane/écorces) et qu'il passe l'hiver dans un local lumineux non chauffé (2–10 °C).",
+      "Inspectez le dessous des feuilles et les tiges pour détecter d'éventuelles cochenilles avant toute rentrée d'automne.",
+    ]
+
 [[modules]]
 id = "cultures-vivrieres-autonomie-calorique"
 number = 17
@@ -1683,6 +1844,33 @@ summary = "Passer du potager de légumes frais au vrai socle nourricier : bilan 
       "Cherchez l'adresse du moulin à huile artisanal ou associatif le plus proche de chez vous (pour presser un jour vos noix, noisettes ou olives sans investir seul dans une grosse machine).",
     ]
 
+
+  [[modules.chapters]]
+  slug = "nutrition-hivernale-antinutriments-nixtamalisation"
+  number = "17.5"
+  title = "Nutrition de l'autonomie hivernale, antinutriments & nixtamalisation"
+  subtitle = "Complémentation protéique, neutralisation de l'acide phytique (trempage, levain, germination), nixtamalisation du maïs (vitamine B3) et couverture vitamines C, D, B12, iode, oméga-3."
+  published = true
+  file = "chapters/vivrier-05-nutrition-antinutriments-nixtamalisation.md"
+  quiz = "chapters/vivrier-05-nutrition-antinutriments-nixtamalisation.quiz.toml"
+  cover_image = "nutrition-hivernale-nixtamalisation-mais.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-nutrition-autonomie"
+    title = "Auditeur nutritionnel d'hiver & calculateur de nixtamalisation"
+    script = "widget-nutrition-autonomie.js"
+
+    [modules.chapters.mission]
+    title = "Auditer vos 6 micronutriments d'hiver et lancer un trempage anti-phytates"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Passez votre panier d'hiver habituel dans l'auditeur nutritionnel du chapitre pour vérifier vos sources réelles de vitamines C, D, B12, iode, oméga-3 et calcium.",
+      "Mettez à tremper 200 g de légumineuses sèches (lentilles, pois chiches ou haricots) pendant 12–24 h avec une cuillère de jus de citron ou petit-lait, puis rincez avant cuisson.",
+      "Planifiez 2 cultures hivernales riches en vitamine C (chou frisé, mâche, persil sous châssis ou bocal de choucroute crue).",
+    ]
+
 [[modules]]
 id = "climats-extremes-perpetuels-mycoculture"
 number = 18
@@ -1791,6 +1979,59 @@ summary = "Implanter des légumes vivaces pour 15 ans, maîtriser le dry-farming
       "Repérez une allée ombragée de 2 à 4 m² ou un coin frais côté Nord abrité du vent sec.",
       "Identifiez une source locale de copeaux de feuillus frais (sans résineux ni noyer !) ou de paille bio non traitée.",
       "Notez dans votre carnet la règle d'or d'hygiène : toujours vérifier l'identification mycologique avant consommation et recycler les blocs épuisés en paillis nutritif sur vos planches.",
+    ]
+
+
+  [[modules.chapters]]
+  slug = "potager-littoral-embruns-cultures-aquatiques"
+  number = "18.5"
+  title = "Potager littoral face aux embruns & cultures aquatiques comestibles"
+  subtitle = "Haies brise-vent halotolérantes, gestion du sel et sols sableux côtiers, cressonnière gravitaire (sécurité douve du foie), azolla fixatrice d'azote, lotus et châtaigne d'eau."
+  published = true
+  file = "chapters/17e-littoral-cultures-aquatiques.md"
+  quiz = "chapters/17e-littoral-cultures-aquatiques.quiz.toml"
+  cover_image = "potager-littoral-cressonniere-azolla.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-littoral-aquatique"
+    title = "Planificateur Littoral & Bassin comestible"
+    script = "widget-littoral-aquatique.js"
+
+    [modules.chapters.mission]
+    title = "Évaluer votre exposition aux vents salins ou concevoir un bac aquatique sûr"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Notez la direction dominante des vents hivernaux sur votre parcelle et identifiez 3 arbustes brise-vent perméables adaptés (argousier, éléagnus, tamaris ou noisetier).",
+      "Si vous disposez d'un point d'eau ou d'un demi-tonneau étanche, testez dans l'atelier la faisabilité d'un bassin d'azolla (engrais vert azoté) ou de cresson protégé des ruminants.",
+      "Vérifiez que toute eau stagnante accueille des prédateurs de larves de moustiques ou reste couverte/renouvelée.",
+    ]
+
+  [[modules.chapters]]
+  slug = "cultures-specialisees-lin-houblon-safran-truffe"
+  number = "18.6"
+  title = "Cultures spécialisées : lin textile, houblon, safran & sol truffier"
+  subtitle = "De l'arrachage au teillage du lin, conduite d'une houblonnière sur fils (pieds femelles), cycle inversé du safran (Crocus sativus) et réalités agronomiques de la truffe noire."
+  published = true
+  file = "chapters/17f-cultures-specialisees-lin-houblon-safran.md"
+  quiz = "chapters/17f-cultures-specialisees-lin-houblon-safran.quiz.toml"
+  cover_image = "lin-textile-houblon-safran-truffe.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-cultures-specialisees"
+    title = "Calculateur lin textile, houblon, safran & sol truffier"
+    script = "widget-cultures-specialisees.js"
+
+    [modules.chapters.mission]
+    title = "Tester l'effervescence calcaire de votre sol et dimensionner une micro-parcelle d'essai"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Versez quelques gouttes de vinaigre blanc sur une poignée de terre sèche : une forte effervescence signale un sol calcaire (pH > 7,5, favorable au safran et au chêne truffier).",
+      "Simulez dans l'atelier le rendement réaliste sur 10 m² de lin textile, 2 pieds femelles de houblon ou 50 bulbes de safran.",
+      "Notez la fenêtre exacte de plantation (juillet-août pour les bulbes de safran, mars-avril pour lin et houblon).",
     ]
 
 [[modules]]
@@ -2207,6 +2448,59 @@ summary = "Sécuriser son accès à la terre (SAFER, bail rural, BRE, GFA, 7 aud
       "Dessinez sur une feuille le circuit de « marche en avant » (dans l'espace ou dans le temps) de votre coin lavage/cuisine pour éliminer tout croisement entre légumes terreux et bocaux propres.",
     ]
 
+
+  [[modules.chapters]]
+  slug = "tresorerie-bfr-comptabilite-aides-retraite"
+  number = "22.4"
+  title = "Pilotage financier, trésorerie (BFR), comptabilité réelle, aides (DJA/PCAE/PAC) & retraite ATEXA"
+  subtitle = "Anticiper le creux de trésorerie d'avril-mai, lire EBE et revenu disponible, comparer micro-BA et réel, mobiliser DJA/PCAE et préparer sa protection MSA/ATEXA."
+  published = true
+  file = "chapters/foncier-04-tresorerie-comptabilite-aides-retraite.md"
+  quiz = "chapters/foncier-04-tresorerie-comptabilite-aides-retraite.quiz.toml"
+  cover_image = "tresorerie-bfr-comptabilite-ferme.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-tresorerie-bfr"
+    title = "Simulateur de trésorerie mensuelle (BFR), EBE & seuil de rentabilité"
+    script = "widget-tresorerie-bfr.js"
+
+    [modules.chapters.mission]
+    title = "Chiffrer votre creux de trésorerie de printemps (BFR) et vos charges fixes annuelles"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Listez vos 5 plus grosses factures payées entre janvier et mai (semences, terreau, bâches, assurance, MSA/fermage) et additionnez-les.",
+      "Paramétrez le simulateur du chapitre avec votre surface et vos objectifs de CA pour repérer le mois critique de trésorerie et le matelas minimum de départ.",
+      "Notez 2 contacts locaux indispensables (Chambre d'agriculture / ADEAR / CERFRANCE ou comptable agricole) pour valider votre régime fiscal (micro-BA vs réel).",
+    ]
+
+  [[modules.chapters]]
+  slug = "commercialisation-marche-amap-main-doeuvre"
+  number = "22.5"
+  title = "Commercialisation concrète (étal, AMAP, chefs) & main-d'œuvre légale (TESA, WWOOFing)"
+  subtitle = "Scénographie d'étal sans invendus, contrat AMAP équilibré, fiches restaurateurs et cadre légal strict de l'entraide, du WWOOFing, des stages et de l'embauche TESA."
+  published = true
+  file = "chapters/foncier-05-commercialisation-amap-main-doeuvre.md"
+  quiz = "chapters/foncier-05-commercialisation-amap-main-doeuvre.quiz.toml"
+  cover_image = "etal-marche-amap-equipe-ferme.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-vente-main-doeuvre"
+    title = "Configurateur de mix commercial & auditeur légal de main-d'œuvre"
+    script = "widget-vente-main-doeuvre.js"
+
+    [modules.chapters.mission]
+    title = "Cartographier vos 3 débouchés locaux et vérifier votre cadre légal d'équipe"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Recensez dans un rayon de 25 km : 1 marché porteur, 1 AMAP ou groupement de paniers, et 2 magasins bio/restaurateurs potentiels.",
+      "Testez votre répartition idéale dans le configurateur de mix commercial pour comparer chiffre d'affaires horaire et temps passé en vente.",
+      "Passez dans l'auditeur légal toute aide extérieure envisagée (ami, WWOOFer, saisonnier, voisin agriculteur) pour garantir 0 risque de travail dissimulé.",
+    ]
+
 [[modules]]
 id = "infrastructures-autonomie-conserves"
 number = 23
@@ -2315,6 +2609,33 @@ summary = "Autoconstruire chenille maraîchère, table de lavage et chambre froi
       "Utilisez le formulateur du chapitre pour choisir une première préparation adaptée à votre matériel (kéfir d'eau 1 L, tofu maison 250 g de soja sec ou miso doux de pois chiches avec koji prêt à l'emploi).",
       "Préparez et contrôlez vos deux verrous de sécurité clés avant de démarrer : thermomètre fiable (75–80 °C tofu ou 30–32 °C tempeh) et bouteilles rondes épaisses résistantes à la pression pour toute F2 pétillante.",
       "Consignez dans votre carnet la date, la température ambiante, le taux de sel/sucre/coagulant et vos observations sensorielles (odeur, texture, pH) pour affiner la tournée suivante.",
+    ]
+
+
+  [[modules.chapters]]
+  slug = "cuisine-autonomie-four-pain-fumage-shoyu"
+  number = "23.5"
+  title = "Cuisine d'autonomie : four à pain à chaleur tombante, fumage à froid, shoyu & maltage"
+  subtitle = "Chauffer et enchaîner 5 fournées dans un four à bois, réussir un fumage à froid (< 25 °C, zéro goudrons HAP), préparer koji/shoyu/miso et malter ses grains."
+  published = true
+  file = "chapters/transfo-05-cuisine-four-pain-fumage-shoyu.md"
+  quiz = "chapters/transfo-05-cuisine-four-pain-fumage-shoyu.quiz.toml"
+  cover_image = "four-a-pain-fumoir-shoyu-autonomie.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-four-fumage-cuisine"
+    title = "Pilote de four à pain & calculateur fumage / shoyu / maltage"
+    script = "widget-four-fumage-cuisine.js"
+
+    [modules.chapters.mission]
+    title = "Planifier une séquence « 1 chauffe, 4 usages » et vérifier votre bois de fumage"
+    duration = "15 min"
+    log_action = "recolte"
+    log_crop = ""
+    steps = [
+      "Utilisez le pilote de four à pain du chapitre pour ordonner une journée de cuisson à chaleur tombante (du pain à 240 °C jusqu'au séchage de fruits à 70 °C).",
+      "Si vous envisagez le fumage, vérifiez votre stock de sciure/copeaux : uniquement bois feuillus non traités (hêtre, chêne, fruitiers), zéro résineux ni palette.",
+      "Notez les températures et taux de sel critiques (2–3 % pour salaison sèche, < 25 °C pour fumage à froid) sur une étiquette collée dans l'atelier cuisine.",
     ]
 
 [[modules]]
@@ -2720,6 +3041,59 @@ summary = "Fumiers et laine brute, basse-cour, producteurs de lait et de laine, 
       "Si vous détenez déjà ruches, volailles, ruminants ou équidés, vérifiez que vos déclarations réglementaires (déclaration annuelle NAPI pour les ruches, recensement annuel EDE pour ovins/caprins, déclaration en mairie Cerfa 15472 pour les volailles, lieu de détention SIRE/IFCE pour les équidés) et votre registre d'élevage sont à jour.",
     ]
 
+
+  [[modules.chapters]]
+  slug = "volailles-rustiques-oies-dindes-chiens-protection"
+  number = "25.11"
+  title = "Volailles rustiques (oies, dindes, pintades, cailles) & chiens de protection / conduite"
+  subtitle = "Oies désherbeuses en verger, pintades anti-tiques, isolement sanitaire des dindes (histomonose), cailles/pigeons et choix raisonné entre Border Collie et Patou."
+  published = true
+  file = "chapters/elevage-11-volailles-rustiques-chiens-protection.md"
+  quiz = "chapters/elevage-11-volailles-rustiques-chiens-protection.quiz.toml"
+  cover_image = "volailles-rustiques-oies-patou.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-volailles-protection"
+    title = "Sélecteur de volailles rustiques & évaluateur de chien de travail"
+    script = "widget-volailles-protection.js"
+
+    [modules.chapters.mission]
+    title = "Auditer votre verger ou pâture pour une volaille rustique et les risques prédateurs"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Comparez dans le sélecteur du chapitre la niche écologique des oies (herbe/verger), pintades (tiques/alerte), dindes (à isoler strictement des poules) et cailles.",
+      "Faites le tour de votre clôture actuelle en vérifiant les points d'entrée du renard (bas de grillage) et la proximité du voisinage (bruit des pintades/oies).",
+      "Si vous élevez des ovins/caprins en zone à prédateurs, testez l'évaluateur chien de conduite vs chien de protection avant toute adoption.",
+    ]
+
+  [[modules.chapters]]
+  slug = "peche-eau-douce-gestion-poisson"
+  number = "25.12"
+  title = "Pêche durable en eau douce, biologie piscicole & préparation sûre du poisson"
+  subtitle = "Zonation écologique des rivières (Huet), réglementation 1ʳᵉ/2ᵉ catégorie et mailles légales, gestion d'étang, abattage ikejime, saignée et sécurité antiparasitaire."
+  published = true
+  file = "chapters/elevage-12-peche-eau-douce-gestion-poisson.md"
+  quiz = "chapters/elevage-12-peche-eau-douce-gestion-poisson.quiz.toml"
+  cover_image = "peche-eau-douce-poissons-preparation.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-peche-poisson"
+    title = "Guide réglementaire de pêche & protocole ikejime / sécurité sanitaire"
+    script = "widget-peche-poisson.js"
+
+    [modules.chapters.mission]
+    title = "Identifier la catégorie piscicole et les règles sanitaires de votre rivière locale"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Identifiez sur la carte de la Fédération départementale de pêche si votre cours d'eau local est en 1ʳᵉ catégorie (salmonidés) ou 2ᵉ catégorie (cyprinidés/carnassiers) et vérifiez les éventuels arrêtés PCB/PFAS.",
+      "Mémorisez dans l'atelier l'ordre exact post-capture : abattage rapide (ikejime) → saignée immédiate → refroidissement sur glace → éviscération propre.",
+      "Notez les deux barrières antiparasitaires absolues avant consommation (cuisson ≥ 63 °C à cœur ou congélation −20 °C pendant 7 jours).",
+    ]
+
 [[modules]]
 id = "autonomie-feu-energie-eau"
 number = 26
@@ -2993,6 +3367,33 @@ summary = "Faire sa crème, son beurre et ses fromages, maîtriser le pain au le
       "Si vous envisagez un jour de distiller des hydrolats, notez les coordonnées de votre bureau de Douanes (DGDDI) et la règle du ratio 1:1 + conservation au réfrigérateur (4–6 °C) en verre teinté stérile.",
     ]
 
+
+  [[modules.chapters]]
+  slug = "herboristerie-galenique-droguerie-naturelle"
+  number = "27.7"
+  title = "Herboristerie galénique rigoureuse (teintures, oxymels, interactions) & droguerie maison"
+  subtitle = "Solvants d'extraction (eau, alcool, huile, vinaigre/miel), vigilance interactions CYP450, et chimie rigoureuse des 6 bases ménagères sûres (zéro mélange toxique)."
+  published = true
+  file = "chapters/cueillette-07-herboristerie-galenique-droguerie.md"
+  quiz = "chapters/cueillette-07-herboristerie-galenique-droguerie.quiz.toml"
+  cover_image = "herboristerie-galenique-droguerie-naturelle.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-herboristerie-droguerie"
+    title = "Formulateur galénique & guide chimique des 6 bases de droguerie"
+    script = "widget-herboristerie-droguerie.js"
+
+    [modules.chapters.mission]
+    title = "Sécuriser votre placard de droguerie et préparer une étiquette galénique complète"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Triez votre placard ménager pour ranger à part les produits acides (vinaigre, acide citrique) et basiques (bicarbonate, cristaux de soude, percarbonate) — et bannissez tout mélange avec de l'eau de Javel.",
+      "Simulez dans le formulateur du chapitre une préparation simple (oxymel au thym ou macérât de calendula) en vérifiant les contre-indications éventuelles.",
+      "Étiquetez systématiquement vos bocaux avec : nom latin, partie utilisée, solvant, date exacte et usage (externe/interne).",
+    ]
+
 [[modules]]
 id = "artisanat-vannerie-outils-materiaux"
 number = 28
@@ -3128,6 +3529,33 @@ summary = "Tresser ses propres paniers en osier et plessis, tailler ses manches 
       "Inspectez vos vestes, pantalons de jardin et bottes : choisissez une pièce fatiguée (bouton lâche, genou aminci, zip qui s'ouvre ou cuir sec) avant qu'elle ne devienne irréparable.",
       "Exécutez le geste adapté : pose d'un bouton avec allumette + queue de fil, lecture du numéro au dos d'un curseur de zip à remplacer, ou brossage + séchage loin du radiateur + fine couche de baume cire/suif sur vos chaussures cuir.",
       "Rassemblez dans une petite boîte d'atelier vos essentiels : aiguilles Jeans 100/16, fil polyester fort, bloc de cire d'abeille, alêne + fil poissé et quelques chutes de denim solide.",
+    ]
+
+
+  [[modules.chapters]]
+  slug = "atelier-bois-manuel-affutage-metal-froid"
+  number = "28.6"
+  title = "Atelier bois manuel (rabot, scies, affûtage) & travail du métal à froid (taraudage, rivets)"
+  subtitle = "Régler un rabot métallique, affûter au micro-biseau 25°/30°, tracer et couper droit à la scie japonaise, percer/tarauder l'acier ISO, riveter et braser proprement."
+  published = true
+  file = "chapters/artisanat-06-atelier-bois-manuel-metal-froid.md"
+  quiz = "chapters/artisanat-06-atelier-bois-manuel-metal-froid.quiz.toml"
+  cover_image = "atelier-bois-rabot-metal-taraudage.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-bois-metal"
+    title = "Calculateur d'atelier Bois & Métal : taraudage ISO, perçage & affûtage"
+    script = "widget-bois-metal.js"
+
+    [modules.chapters.mission]
+    title = "Affûter au micro-biseau un ciseau à bois ou vérifier un perçage métrique ISO"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Inspectez la planche (face plane) et le tranchant d'un ciseau à bois ou fer de rabot : passez-le à plat puis au micro-biseau 30° sur pierre humide jusqu'au morfil, puis démorfilez proprement.",
+      "Notez dans l'atelier les 3 diamètres de perçage avant taraudage les plus utiles au jardin (M6 → 5,0 mm, M8 → 6,8 mm, M10 → 8,5 mm).",
+      "Huilez légèrement vos lames et mèches acier après essuyage pour éviter toute rouille d'atelier.",
     ]
 
 [[modules]]
@@ -3455,6 +3883,59 @@ summary = "Acquérir les bases techniques qui rendent autonome à la ferme comme
       "Si le bâtiment date d'avant 1997 (amiante) ou d'avant 1949 (plomb), notez les matériaux suspects (fibro-ciment, vieilles peintures) à faire diagnostiquer avant toute démolition ou ponçage.",
     ]
 
+
+  [[modules.chapters]]
+  slug = "maconnerie-chaux-couverture-zinguerie"
+  number = "30.6"
+  title = "Maçonnerie traditionnelle à la chaux, enduits 3 couches & entretien couverture / zinguerie"
+  subtitle = "Chaux CL 90 vs NHL 2/3,5/5, enduit perspirant en 3 passes (jamais de ciment sur bâti ancien !), pureau, remplacement de tuile/ardoise, solin et pose de gouttière."
+  published = true
+  file = "chapters/atelier-06-maconnerie-chaux-couverture-zinguerie.md"
+  quiz = "chapters/atelier-06-maconnerie-chaux-couverture-zinguerie.quiz.toml"
+  cover_image = "maconnerie-chaux-couverture-zinguerie.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-chaux-couverture"
+    title = "Doseur d'enduits à la chaux & calculateur de gouttière zinc/PVC"
+    script = "widget-chaux-couverture.js"
+
+    [modules.chapters.mission]
+    title = "Inspecter depuis le sol les points faibles de votre toiture et bas de murs"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Faites le tour de la maison et des dépendances (aux jumelles si besoin, sans monter imprudemment) pour repérer toute tuile glissée, mousse épaisse, solin fissuré ou gouttière débordante.",
+      "Observez le pied des murs anciens : recherchez tout enduit ciment soufflé par l'humidité capillaire à remplacer à terme par un mortier perspirant à la chaux NHL 3,5.",
+      "Calculez dans l'atelier la section de gouttière et la pente (5 mm/m) adaptées à votre toiture.",
+    ]
+
+  [[modules.chapters]]
+  slug = "electronique-pratique-soudure-batteries-bms"
+  number = "30.7"
+  title = "Électronique pratique de réparation, soudure à l'étain & sécurité des batteries LiFePO₄ / BMS"
+  subtitle = "Diagnostic pas-à-pas au multimètre, soudure propre et dessoudage, condensateurs/fusibles, équilibrage BMS et règles vitales anti-incendie sur batteries lithium."
+  published = true
+  file = "chapters/atelier-07-electronique-pratique-reparation-batteries.md"
+  quiz = "chapters/atelier-07-electronique-pratique-reparation-batteries.quiz.toml"
+  cover_image = "electronique-reparation-soudure-bms.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-electronique-bms"
+    title = "Arbre de diagnostic de panne & simulateur batteries Li-ion / LiFePO₄"
+    script = "widget-electronique-bms.js"
+
+    [modules.chapters.mission]
+    title = "Tester un câble/fusible hors tension au multimètre et sécuriser vos batteries"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Appareil débranché, réglez votre multimètre en mode continuité (bip) et testez un cordon ou un fusible suspect pour vous familiariser avec la détection d'une coupure.",
+      "Vérifiez que toutes vos batteries d'outils et stations lithium sont stockées hors gel (> 5 °C avant toute charge) et loin de matériaux inflammables.",
+      "Écartez immédiatement vers un point de collecte dédié toute batterie gonflée, percée ou ayant subi un choc violent.",
+    ]
+
 [[modules]]
 id = "sante-terrain-ergonomie-secours"
 number = 31
@@ -3564,6 +4045,33 @@ summary = "Préserver votre outil le plus irremplaçable — votre corps — sur
       "Rédigez une fiche papier (glissée dans votre sac de secours) regroupant : numéros familiaux importants, un contact proche hors département, votre point de ralliement, l'emplacement des coupures eau/gaz/électricité et les fréquences France Inter / ICI.",
       "Placez 2 à 4 bouteilles d'eau remplies aux 4/5 dans les espaces vides de votre congélateur (inertie gratuite + réserve d'eau en cas de panne) et vérifiez les piles de votre lampe frontale, radio FM et détecteur CO.",
       "Vérifiez votre stock tampon d'eau potable 72 h (3 L/personne/jour) et identifiez 1 ou 2 voisins âgés ou isolés auprès de qui prendre des nouvelles en cas de tempête.",
+    ]
+
+
+  [[modules.chapters]]
+  slug = "securite-incendie-ramonage-old-inondations"
+  number = "31.5"
+  title = "Sécurité incendie domestique (DTU 24.1), ramonage, feux de forêt (OLD 50 m) & inondations"
+  subtitle = "Distances au feu et faîtage +40 cm, bois sec < 20 % anti-bistre, détecteurs DAAF/CO, Obligations Légales de Débroussaillement 50 m et réflexes vitaux crue/feu."
+  published = true
+  file = "chapters/secours-05-incendie-ramonage-old-inondations.md"
+  quiz = "chapters/secours-05-incendie-ramonage-old-inondations.quiz.toml"
+  cover_image = "securite-incendie-ramonage-old-coupe-feu.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-incendie-old"
+    title = "Auditeur Sécurité Incendie, Fumisterie DTU 24.1, OLD & Inondation"
+    script = "widget-incendie-old.js"
+
+    [modules.chapters.mission]
+    title = "Effectuer votre contrôle annuel fumisterie, détecteurs DAAF/CO et bande 0–10 m"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Appuyez sur le bouton test de chaque détecteur de fumée (DAAF) et de monoxyde de carbone (CO EN 50291) et vérifiez la date du dernier certificat de ramonage mécanique.",
+      "Contrôlez qu'aucun tas de bois, mobilier ou matériau combustible ne touche le conduit de fumée ni ne s'appuie contre les façades (zone critique 0–10 m anti-brandons).",
+      "Passez votre habitation dans l'auditeur sécurité du chapitre (fumisterie, OLD 50 m et risque inondation Géorisques).",
     ]
 
 [[modules]]

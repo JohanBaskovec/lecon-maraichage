@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 25.6 — Traction animale maraîchère"
-intro = "Cinq questions sur les outils modernes, les surfaces cohérentes et les contraintes réelles 365 jours par an d'un âne ou d'un cheval de trait."
+intro = "Huit questions pratiques sur la biomécanique du collier, les porte-outils modernes, les tournières, le dressage, l'alimentation et les contraintes réelles 365 jours par an d'un âne ou d'un cheval de trait."
 
 [[questions]]
 id = "trac-q1"
@@ -60,3 +60,36 @@ steps = [
   "Passage du dentiste équin et contrôle des vaccins (annuel)"
 ]
 explanation = "Un équidé demande une vigilance quotidienne, un parage toutes les 6–8 semaines, un suivi parasitaire par coproscopie (évitant les vermifuges aveugles nocifs au sol) et un bilan dentaire annuel."
+
+[[questions]]
+id = "trac-q6"
+kind = "choice"
+prompt = "Quelle largeur minimale de tournière (bande enherbée de demi-tour) faut-il aménager en bout des planches maraîchères pour manœuvrer proprement un cheval de trait avec son porte-outils ?"
+options = [
+  "1 mètre suffit largement pour tourner sur place",
+  "4 à 6 mètres minimum (4 m pour un âne/porte-outils court, 5–6 m pour un cheval de trait) sur des planches longues d'au moins 30 m",
+  "15 mètres obligatoires de béton lisse",
+  "Aucune tournière : il faut toujours travailler en marche arrière"
+]
+correct_index = 1
+explanation = "Sans 4 à 6 mètres de tournière en bout de planche (et des longueurs ≥ 30 m), l'équidé ne peut pas pivoter en douceur, ce qui écrase les bordures de culture et fait perdre un temps considérable."
+
+[[questions]]
+id = "trac-q7"
+kind = "choice"
+prompt = "Quelle est la différence biomécanique entre un collier d'épaule ajusté et une bricole souple, et comment vérifie-t-on rapidement l'ajustement d'un collier avant d'atteler ?"
+options = [
+  "La bricole convient aux gros travaux lourds et le collier uniquement à la promenade",
+  "Le collier répartit les efforts soutenus sur toute l'épaule (contrairement à la bricole réservée aux travaux légers < 35–40 kgf) ; on doit passer les doigts à plat sur les côtés et une main verticale (3–4 doigts) sous la gorge",
+  "Un collier doit être aussi serré que possible jusqu'à comprimer la gorge",
+  "On utilise un collier taille unique identique pour un âne et un Comtois de 750 kg"
+]
+correct_index = 1
+explanation = "Le collier ajusté sur mesure est indispensable aux travaux agricoles soutenus (buttage, cultivateur, charrette). Le test des doigts à plat sur les côtés et d'une main verticale sous la gorge évite étouffement et blessures d'épaule."
+
+[[questions]]
+id = "trac-q8"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un âne ou un cheval de trait rustique au repos doit recevoir chaque jour plusieurs kilos de céréales et de l'herbe printanière grasse à volonté pour rester en pleine forme."
+answer = false
+explanation = "Faux ! La base alimentaire reste le fourrage fibreux (foin) ; les céréales sont réservées aux jours de gros effort. L'excès d'herbe grasse printanière ou d'amidon au repos provoque une fourbure aiguë (inflammation gravissime des pieds), surtout chez l'âne !"

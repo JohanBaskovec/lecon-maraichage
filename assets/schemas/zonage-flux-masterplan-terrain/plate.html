@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1120px; height: 560px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1120px; height: 560px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1120" data-height="560">
+<svg viewBox="0 0 1120 560" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="560" fill="url(#paper-bg)"/>
+  
+  <!-- Concentric Zones 0-5 diagram on Left -->
+  <rect x="18" y="18" width="560" height="524" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <!-- Outer to inner rings -->
+  <ellipse cx="298" cy="282" rx="255" ry="238" fill="#E3ECE3" stroke="#2F5938" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <ellipse cx="298" cy="288" rx="212" ry="194" fill="#EDF3EC" stroke="#4F7D57" stroke-width="1.5"/>
+  <ellipse cx="298" cy="296" rx="166" ry="148" fill="#F8F1DE" stroke="#B67A22" stroke-width="1.6"/>
+  <ellipse cx="298" cy="306" rx="116" ry="102" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.8"/>
+  <circle cx="298" cy="316" r="52" fill="#2D241C"/>
+  <text x="298" y="311" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#FAF7F0">ZONE 0</text>
+  <text x="298" y="331" text-anchor="middle" class="sans" font-size="12.5" fill="#E8DCC8">Habitat · Eau</text>
+
+  <text x="298" y="232" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7D2919">ZONE 1 · 1–2× / jour</text>
+  <text x="298" y="249" text-anchor="middle" class="sans" font-size="12" fill="#5C3B31">Pépinière · Aromatiques · Serre · Compost</text>
+
+  <text x="298" y="176" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">ZONE 2 · 2–3× / semaine</text>
+  <text x="298" y="193" text-anchor="middle" class="sans" font-size="12" fill="#5C4422">Planches potagères · Poulailler · Lavage</text>
+
+  <text x="298" y="122" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">ZONE 3 · Hebdo / Mensuel</text>
+  <text x="298" y="139" text-anchor="middle" class="sans" font-size="12" fill="#2F5938">Verger · Vivrier · Prairies · Mare</text>
+
+  <text x="298" y="72" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">ZONES 4–5 · Taillis, Trognes &amp; Réserve sauvage</text>
+
+  <!-- Wind & Sun sectors -->
+  <path d="M 65 82 L 122 128" stroke="#3B5F7A" stroke-width="2.6" marker-end="url(#arr-slate)"/>
+  <text x="48" y="68" class="sans" font-size="12.5" font-weight="700" fill="#25435A">Vent Nord/Ouest → Haie</text>
+  <circle cx="298" cy="500" r="14" fill="#D6A148" stroke="#B67A22" stroke-width="2"/>
+  <text x="322" y="505" class="sans" font-size="13" font-weight="700" fill="#7A4F10">SUD · Soleil d'hiver dégagé</text>
+
+  <!-- Right: Yeomans Scale of Permanence & Path widths -->
+  <rect x="596" y="18" width="506" height="318" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="849" y="45" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2D241C">Échelle de permanence (ordre d'implantation)</text>
+  <!-- 8 stepped bars -->
+  <rect x="618" y="60" width="462" height="26" rx="5" fill="#3B5F7A"/><text x="630" y="78" class="sans" font-size="13" font-weight="700" fill="#FFF">1. Climat &amp; exposition solaire (immuable)</text>
+  <rect x="618" y="92" width="424" height="26" rx="5" fill="#4E738E"/><text x="630" y="110" class="sans" font-size="13" font-weight="700" fill="#FFF">2. Relief &amp; topographie (IGN · Géoportail)</text>
+  <rect x="618" y="124" width="386" height="26" rx="5" fill="#2F5938"/><text x="630" y="142" class="sans" font-size="13" font-weight="700" fill="#FFF">3. Eau : stockage, noues, mares, drainage</text>
+  <rect x="618" y="156" width="348" height="26" rx="5" fill="#4F7D57"/><text x="630" y="174" class="sans" font-size="13" font-weight="700" fill="#FFF">4. Accès, chemins &amp; largeurs de passage</text>
+  <rect x="618" y="188" width="310" height="26" rx="5" fill="#7B8C52"/><text x="630" y="206" class="sans" font-size="13" font-weight="700" fill="#FFF">5. Arbres, haies brise-vent &amp; verger</text>
+  <rect x="618" y="220" width="272" height="26" rx="5" fill="#B67A22"/><text x="630" y="238" class="sans" font-size="13" font-weight="700" fill="#FFF">6. Bâtiments, serres &amp; station lavage</text>
+  <rect x="618" y="252" width="234" height="26" rx="5" fill="#C48F44"/><text x="630" y="270" class="sans" font-size="13" font-weight="700" fill="#FFF">7. Clôtures &amp; découpage parcelles</text>
+  <rect x="618" y="284" width="196" height="26" rx="5" fill="#A63F2B"/><text x="630" y="302" class="sans" font-size="13" font-weight="700" fill="#FFF">8. Sol &amp; planches (modulable)</text>
+
+  <!-- Bottom Right: Circulation widths & Public maps -->
+  <rect x="596" y="352" width="506" height="190" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="849" y="378" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Largeurs d'allées &amp; Cartes gratuites avant travaux</text>
+  <!-- 3 gauge bars -->
+  <rect x="618" y="394" width="144" height="58" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="690" y="416" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#26482B">1,00 m</text>
+  <text x="690" y="436" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">Brouette / chariot</text>
+
+  <rect x="776" y="394" width="148" height="58" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="850" y="416" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7A4F10">2,50 m</text>
+  <text x="850" y="436" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">Remorque / livraison</text>
+
+  <rect x="938" y="394" width="144" height="58" rx="7" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="1010" y="416" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#25435A">3,50 m</text>
+  <text x="1010" y="436" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">Tracteur / secours</text>
+
+  <rect x="618" y="468" width="464" height="58" rx="7" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.3"/>
+  <text x="850" y="491" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#2D241C">4 couches publiques à superposer AVANT le premier piquet :</text>
+  <text x="850" y="512" text-anchor="middle" class="sans" font-size="12.5" fill="#5D4F42">Géoportail (IGN + Cadastre) · InfoTerre (BRGM géologie) · Géorisques (PPRI &amp; RGA)</text>
+
+</svg>
+</body>
+</html>

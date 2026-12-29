@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 520px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 520px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="520">
+<svg viewBox="0 0 1140 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="520" fill="url(#paper-bg)"/>
+  
+  <!-- Left: Galenical Solvents Polarity Matrix -->
+  <rect x="18" y="18" width="548" height="484" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="292" y="46" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#26482B">Galénique : quel solvant extrait quels principes actifs ?</text>
+
+  <rect x="38" y="66" width="508" height="74" rx="8" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.4"/>
+  <text x="54" y="90" class="serif" font-size="14.5" font-weight="700" fill="#25435A">Macération eau froide (6–12 h)</text><text x="360" y="90" class="sans" font-size="12.5" font-weight="700" fill="#3B5F7A">Mucilages (mauve, guimauve)</text>
+  <text x="54" y="114" class="sans" font-size="12.3" fill="#2D241C">Préserve les polysaccharides apaisants que l'eau bouillante dénature</text>
+
+  <rect x="38" y="150" width="508" height="74" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="54" y="174" class="serif" font-size="14.5" font-weight="700" fill="#26482B">Infusion 85–90 °C (couvert 10 min)</text><text x="360" y="174" class="sans" font-size="12.5" font-weight="700" fill="#2F5938">Fleurs &amp; feuilles aromatiques</text>
+  <text x="54" y="198" class="sans" font-size="12.3" fill="#2D241C">Extrait flavonoïdes, acides phénoliques ; le couvercle retient les arômes volatils</text>
+
+  <rect x="38" y="234" width="508" height="74" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+  <text x="54" y="258" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">Décoction (frémir 10–15 min)</text><text x="360" y="258" class="sans" font-size="12.5" font-weight="700" fill="#7A4F10">Racines, écorces &amp; graines</text>
+  <text x="54" y="282" class="sans" font-size="12.3" fill="#2D241C">Éclate les parois ligneuses (bardane, pissenlit, saule, prêle siliceuse)</text>
+
+  <rect x="38" y="318" width="508" height="80" rx="8" fill="#F5EFE3" stroke="#7B5B3B" stroke-width="1.4"/>
+  <text x="54" y="342" class="serif" font-size="14.5" font-weight="700" fill="#5D4126">Teinture mère (alcool 45–70°) &amp; Oxymel</text><text x="382" y="342" class="sans" font-size="12.5" font-weight="700" fill="#7B5B3B">Ratio 1:5 sec / 1:2 frais</text>
+  <text x="54" y="366" class="sans" font-size="12.3" fill="#2D241C">Alcool extrait résines/alcaloïdes (garde 3–5 ans) · Oxymel (vinaigre+miel) = sans alcool</text>
+  <text x="54" y="386" class="sans" font-size="12" fill="#5D4F42">Macérat huileux : caroténoïdes &amp; liposolubles (souci/calendula, millepertuis externe)</text>
+
+  <rect x="38" y="410" width="508" height="76" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.6"/>
+  <text x="292" y="434" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7D2919">⚠ 3 Interactions majeures (« Naturel ≠ Inoffensif »)</text>
+  <text x="292" y="456" text-anchor="middle" class="sans" font-size="12.2" fill="#2D241C">Millepertuis (inducteur CYP450 → annule pilule/anticoagulants) · Consoude (EXTERNE seul,</text>
+  <text x="292" y="474" text-anchor="middle" class="sans" font-size="12.2" fill="#7D2919">alcaloïdes hépatotoxiques) · Reine-des-prés / Saule (salicylates : prudence anticoagulants)</text>
+
+  <!-- Right: 6 Household Chemistry Bases on pH Scale (2 -> 12) -->
+  <rect x="584" y="18" width="538" height="484" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="853" y="46" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2D241C">Droguerie sobre : les 6 bases minérales sur l'échelle pH</text>
+
+  <!-- pH gradient bar -->
+  <rect x="614" y="72" width="160" height="24" rx="5" fill="#D97A64"/>
+  <rect x="774" y="72" width="120" height="24" fill="#E8DCC0"/>
+  <rect x="894" y="72" width="198" height="24" rx="5" fill="#5B85A6"/>
+  <text x="694" y="89" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFF">ACIDES (pH 2–3) · Anticalcaire</text>
+  <text x="834" y="89" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#2D241C">Neutre 7</text>
+  <text x="993" y="89" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFF">BASES (pH 8–11,5) · Dégraissants</text>
+
+  <!-- 6 cards 2x3 -->
+  <rect x="614" y="114" width="232" height="84" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="630" y="138" class="serif" font-size="14" font-weight="700" fill="#7D2919">1 · Vinaigre (CH₃COOH)</text>
+  <text x="630" y="158" class="sans" font-size="12">pH ~2,5 · Détartre, adoucit linge</text>
+  <text x="630" y="178" class="sans" font-size="11.8" fill="#7D2919">✗ Pierre calcaire / joints ciment</text>
+
+  <rect x="860" y="114" width="232" height="84" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="876" y="138" class="serif" font-size="14" font-weight="700" fill="#7D2919">2 · Acide citrique</text>
+  <text x="876" y="158" class="sans" font-size="12">pH ~2,2 · Inodore, bouilloire</text>
+  <text x="876" y="178" class="sans" font-size="11.8" fill="#5D4F42">Détartrant puissant (2 c.à.s./L)</text>
+
+  <rect x="614" y="210" width="232" height="84" rx="8" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="630" y="234" class="serif" font-size="14" font-weight="700" fill="#25435A">3 · Bicarbonate (NaHCO₃)</text>
+  <text x="630" y="254" class="sans" font-size="12">pH ~8,3 · Abrasif doux, anti-odeur</text>
+  <text x="630" y="274" class="sans" font-size="11.8" fill="#25435A">Non caustique (main nue OK)</text>
+
+  <rect x="860" y="210" width="232" height="84" rx="8" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="876" y="234" class="serif" font-size="14" font-weight="700" fill="#25435A">4 · Cristaux soude (Na₂CO₃)</text>
+  <text x="876" y="254" class="sans" font-size="12">pH ~11,5 · Gros dégraissage</text>
+  <text x="876" y="274" class="sans" font-size="11.8" fill="#7D2919">⚠ Gants ! Irritant peau/alu</text>
+
+  <rect x="614" y="306" width="232" height="84" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="630" y="330" class="serif" font-size="14" font-weight="700" fill="#26482B">5 · Percarbonate de sodium</text>
+  <text x="630" y="350" class="sans" font-size="12">Libère H₂O₂ dès 40 °C (détache)</text>
+  <text x="630" y="370" class="sans" font-size="11.8" fill="#2F5938">Blanchit &amp; désinfecte linge</text>
+
+  <rect x="860" y="306" width="232" height="84" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="876" y="330" class="serif" font-size="14" font-weight="700" fill="#7A4F10">6 · Savon noir potassique</text>
+  <text x="876" y="350" class="sans" font-size="12">Tensioactif naturel (sols, vaisselle)</text>
+  <text x="876" y="370" class="sans" font-size="11.8" fill="#5C4422">pH ~9–10 · Doux bois &amp; tomettes</text>
+
+  <!-- Chemical incompatibility warnings -->
+  <rect x="614" y="406" width="478" height="80" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.8"/>
+  <text x="853" y="430" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7D2919">✗ 2 Mélanges interdits ou inutiles</text>
+  <text x="853" y="452" text-anchor="middle" class="sans" font-size="12.3" fill="#2D241C">Vinaigre + Bicarbonate → s'annulent en eau + CO₂ (zéro super-nettoyant !)</text>
+  <text x="853" y="472" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#A63F2B">☠ Eau de Javel + Vinaigre / Acide → GAZ CHLORE (Cl₂) MORTEL !</text>
+
+</svg>
+</body>
+</html>

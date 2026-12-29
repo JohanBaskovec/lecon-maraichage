@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 14.5 — Serres bioclimatiques passives, vitrages, GAHT & vérité sur le Walipini"
+intro = "Huit questions pratiques sur la physique du rayonnement solaire d'hiver, le comparatif verre/polycarbonate/PE, le dimensionnement de la masse thermique, l'échangeur air-sol (GAHT) et les limites réelles du Walipini en Europe."
+
+[[questions]]
+id = "serrebio-q1"
+kind = "choice"
+image = "serre-bioclimatique-adossee-walipini.webp"
+prompt = "En comparant la serre adossée bioclimatique à la serre classique quatre faces vitrées, quel ensemble de dispositifs explique son bien meilleur bilan nocturne en hiver ?"
+options = [
+  "Une face Nord vitrée au maximum et une toiture quasi plate à 10°",
+  "Un mur et demi-toit Nord isolés (R ≥ 3), un vitrage Sud fortement incliné (55–65°), une jupe d'isolation périphérique enterrée et une masse thermique sombre (eau/maçonnerie) frappée par le soleil d'hiver",
+  "L'absence totale d'ouvrants de ventilation toute l'année",
+  "Un film polyéthylène simple peau sans aucune masse thermique"
+]
+correct_index = 1
+explanation = "La face Nord ne reçoit jamais de soleil direct en hiver mais génère la moitié des pertes d'une serre classique. L'isoler (R ≥ 3), incliner le vitrage Sud à 55–65°, isoler le périmètre du sol sur 60 cm et placer une masse thermique sombre au soleil d'hiver transforment le bilan nocturne."
+
+[[questions]]
+id = "serrebio-q2"
+kind = "choice"
+prompt = "À 48° de latitude Nord en France (Paris, Strasbourg, Rennes), quelle est la hauteur approximative du soleil au solstice d'hiver (21 décembre), et quel angle d'inclinaison du vitrage Sud maximise la captation hivernale ?"
+options = [
+  "Soleil à 50° → vitrage Sud incliné à 20°",
+  "Soleil à ~18,5° → vitrage Sud incliné à 58–63° (environ latitude + 12 à 15°)",
+  "Soleil à 5° → vitrage strictement horizontal (0°)",
+  "Soleil à 70° → vitrage orienté plein Nord"
+]
+correct_index = 1
+explanation = "Au solstice d'hiver, h = 66,56° − latitude (soit ~18,5° à 48° N). Un vitrage Sud incliné entre 55° et 65° capte au mieux ces rayons rasants sans les réfléchir tout en rejetant une partie du soleil brûlant de juin."
+
+[[questions]]
+id = "serrebio-q3"
+kind = "choice"
+prompt = "Parmi ces matériaux de couverture, lequel divise par environ 2,5 à 3 les pertes thermiques nocturnes par rapport au verre simple 4 mm (U ≈ 5,8 W/m²·K), tout en résistant remarquablement à la grêle ?"
+options = [
+  "Le film polyéthylène simple peau 200 µm (U ≈ 6,2 W/m²·K)",
+  "Le verre horticole recuit 3 mm",
+  "Le polycarbonate alvéolaire 16 mm (U ≈ 2,0–2,3 W/m²·K), posé face anti-UV à l'extérieur",
+  "Un simple filet d'ombrage tricoté 35 %"
+]
+correct_index = 2
+explanation = "Le polycarbonate alvéolaire 16 mm offre un coefficient U de 2,0 à 2,3 W/(m²·K) (contre 5,8 pour le verre simple 4 mm et > 6 pour le film PE simple), résiste à la grêle et pèse 4 fois moins que le verre — au prix d'une transmission PAR un peu moindre (62–72 % vs 88–91 %)."
+
+[[questions]]
+id = "serrebio-q4"
+kind = "choice"
+prompt = "À volume égal, quelle masse thermique stocke environ DEUX FOIS plus d'énergie chaleur pour un même écart de température (≈ 1,16 kWh par m³ et par °C) ?"
+options = [
+  "La pierre sèche ou le béton (≈ 0,58 kWh/m³·K)",
+  "L'eau (fûts ou cuves sombres exposés au soleil d'hiver)",
+  "La paille sèche",
+  "Le gravier sec non compacté"
+]
+correct_index = 1
+explanation = "L'eau possède une capacité thermique volumique exceptionnelle (4,18 kJ/L·K ≈ 1,16 Wh/L·K), environ deux fois supérieure à la pierre ou au béton. 1 000 L d'eau qui montent de +8 °C le jour restituent ≈ 9,3 kWh la nuit !"
+
+[[questions]]
+id = "serrebio-q5"
+kind = "choice"
+prompt = "Quelle est la principale raison physique pour laquelle un Walipini classique (fosse rectangulaire de 2 m de profondeur en terrain plat) échoue souvent en France métropolitaine (45–50° N) ?"
+options = [
+  "La terre française est incapable de faire pousser des salades en dessous du niveau du sol",
+  "Le soleil d'hiver trop bas (16–23°) laisse tout le fond de la fosse dans l'ombre portée du bord Sud (~6 m d'ombre pour 2 m de profondeur), aggravé par les infiltrations d'eau/drainage et une forte condensation",
+  "Les plantes refusent de faire la photosynthèse sous 100 m d'altitude",
+  "Le polycarbonate ne transmet aucune lumière sous le niveau du terrain naturel"
+]
+correct_index = 1
+explanation = "Inventé en Bolivie (16° S, soleil d'hiver à 50° et climat sec), le Walipini creusé en terrain plat à 48° N projette plus de 6 m d'ombre hivernale dans une fosse de 2 m, capte les eaux de ruissellement et favorise Botrytis par stagnation d'air humide. En France, il faut s'encastrer dans un coteau pentu plein Sud (sortie de plain-pied) !"
+
+[[questions]]
+id = "serrebio-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Sur une serre bioclimatique bien isolée au Nord, on peut réduire les ouvrants de ventilation à 5 % de la surface au sol car la chaleur ne pose jamais problème."
+answer = false
+explanation = "Faux ! Plus une serre est isolée et performante en hiver, plus elle surchauffe rapidement dès les premiers beaux jours de mars–avril. Il faut prévoir au moins 20 à 25 % de la surface au sol en ouvrants hauts et bas (idéalement avec vérins automatiques à cire)."
+
+[[questions]]
+id = "serrebio-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Dans un échangeur air-sol (GAHT / puits canadien sous serre), il est indispensable de donner une pente continue ≥ 2 % aux tuyaux vers un point de drainage car le refroidissement de l'air chaud humide génère plusieurs litres de condensats par jour."
+answer = true
+explanation = "Vrai ! L'air chaud et humide aspiré au faîtage condense abondamment en circulant dans le sol plus frais. Sans pente ≥ 2 % et évacuation des condensats en point bas, les gaines se remplissent d'eau stagnante et de moisissures."
+
+[[questions]]
+id = "serrebio-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre logique ces 4 étapes clés de conception d'une serre bioclimatique passive réussie en climat tempéré :"
+steps = [
+  "Vérifier l'absence de masque hivernal au Sud (16–23° de hauteur solaire) et l'orientation Est–Ouest hors cuvette inondable",
+  "Isoler le périmètre du sol sur 60 cm de profondeur ainsi que le mur et le demi-toit Nord (R ≥ 3, intérieur peint en blanc mat en partie haute)",
+  "Poser le vitrage Sud incliné à 55–65° (verre trempé 4 mm ou polycarbonate 16 mm face anti-UV dehors) avec ≥ 20 % d'ouvrants haut/bas automatisés",
+  "Installer contre le mur Nord, au soleil direct d'hiver et sur isolant, 50 à 100 L d'eau sombre par m² de vitrage Sud"
+]
+explanation = "Site ensoleillé en hiver et drainé → isolation périmétrique et face Nord → enveloppe Sud inclinée et largement ventilée → masse thermique d'eau correctement dimensionnée : c'est la séquence gagnante du hors-gel passif."

@@ -256,6 +256,164 @@
       </div>
     </section>
 
+    <!-- Ma Grainothèque personnelle -->
+    <section class="dash-section" id="seedbank-section" aria-labelledby="dash-seedbank-heading">
+      <div class="dash-section-head">
+        <div>
+          <h2 id="dash-seedbank-heading">Ma Grainothèque personnelle (lots &amp; faculté germinative)</h2>
+          <p class="section-desc">Suivez vos sachets et graines maison : l'outil calcule l'expiration probable selon la longévité biologique de chaque espèce (Ch. 10.1 &amp; 15.5) et vous signale les lots à tester sur essuie-tout.</p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm no-print" id="export-seedbank-csv-btn">Exporter grainothèque (.csv)</button>
+      </div>
+      <div class="garden-profile-card">
+        <form id="seedbank-form" class="log-form-grid no-print">
+          <div class="field">
+            <label for="sb-species">Espèce</label>
+            <select id="sb-species" class="season-select">
+              <option value="tomate">Tomate (5–6 ans)</option>
+              <option value="courge">Courge / Courgette (5–6 ans)</option>
+              <option value="chou">Chou / Radis / Navet (4–5 ans)</option>
+              <option value="haricot">Haricot / Pois / Fève (3–4 ans)</option>
+              <option value="laitue">Laitue / Mâche / Épinard (3–4 ans)</option>
+              <option value="carotte">Carotte / Persil / Céleri (3 ans)</option>
+              <option value="oignon">Oignon / Poireau (1–2 ans)</option>
+              <option value="panais">Panais (1–2 ans)</option>
+              <option value="aromatique">Aromatique / Fleur (2–3 ans)</option>
+              <option value="autre">Autre espèce (3 ans)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sb-variety">Variété &amp; origine</label>
+            <input id="sb-variety" type="text" maxlength="120" placeholder="Ex. Cœur de Bœuf (récolte maison)" required>
+          </div>
+          <div class="field">
+            <label for="sb-year">Année récolte / achat</label>
+            <input id="sb-year" type="number" min="2015" max="2035" value="2026" required>
+          </div>
+          <div class="field">
+            <label for="sb-germ">Test germination (%)</label>
+            <input id="sb-germ" type="number" min="0" max="100" placeholder="ex. 85">
+          </div>
+          <div class="field log-note-field">
+            <label for="sb-notes">Notes (isolation, quantité, emplacement bocal)</label>
+            <input id="sb-notes" type="text" maxlength="200" placeholder="Ex. Bocal silice cave, ~40 graines, F4 en sélection">
+          </div>
+          <div class="log-submit-wrap">
+            <button type="submit" class="btn btn-primary">Ajouter le lot</button>
+          </div>
+        </form>
+        <div class="log-filter-row no-print">
+          <div class="choice-pills" role="group" aria-label="Filtrer la grainothèque">
+            <button type="button" class="pill-btn is-active" data-sb-filter="all" aria-pressed="true">Tous les lots</button>
+            <button type="button" class="pill-btn" data-sb-filter="alert" aria-pressed="false">⚠ À tester / renouveler</button>
+          </div>
+          <span class="plan-saved-note" id="sb-summary" aria-live="polite"></span>
+        </div>
+        <div id="seedbank-list" class="garden-logs-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Mon Carnet de Verger -->
+    <section class="dash-section" id="orchard-section" aria-labelledby="dash-orchard-heading">
+      <div class="dash-section-head">
+        <div>
+          <h2 id="dash-orchard-heading">Mon Carnet de Verger (arbres, porte-greffes, tailles &amp; récoltes)</h2>
+          <p class="section-desc">Archivez chaque arbre fruitier, agrume ou cep de vigne avec son porte-greffe (impossible à deviner 5 ans après la plantation !), sa date de taille et ses rendements.</p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm no-print" id="export-orchard-csv-btn">Exporter verger (.csv)</button>
+      </div>
+      <div class="garden-profile-card">
+        <form id="orchard-form" class="log-form-grid no-print">
+          <div class="field">
+            <label for="or-species">Espèce</label>
+            <select id="or-species" class="season-select">
+              <option value="Pommier">Pommier</option>
+              <option value="Poirier">Poirier</option>
+              <option value="Prunier">Prunier / Mirabellier</option>
+              <option value="Cerisier">Cerisier</option>
+              <option value="Pêcher">Pêcher / Abricotier</option>
+              <option value="Figuier">Figuier / Grenadier</option>
+              <option value="Agrume">Agrume / Yuzu / Olivier</option>
+              <option value="Vigne">Vigne (PIWI / table)</option>
+              <option value="Coques">Noyer / Châtaignier / Noisetier / Amandier</option>
+              <option value="Petits fruits">Petits fruits / Lianes</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="or-variety">Variété</label>
+            <input id="or-variety" type="text" maxlength="100" placeholder="Ex. Reine des Reinettes" required>
+          </div>
+          <div class="field">
+            <label for="or-rootstock">Porte-greffe / forme</label>
+            <input id="or-rootstock" type="text" maxlength="80" placeholder="Ex. MM106 · demi-tige">
+          </div>
+          <div class="field">
+            <label for="or-year">Année plantation</label>
+            <input id="or-year" type="number" min="1950" max="2035" value="2026" required>
+          </div>
+          <div class="field log-note-field">
+            <label for="or-notes">Zone, pollinisateur, dernière taille / récolte</label>
+            <input id="or-notes" type="text" maxlength="240" placeholder="Ex. Zone 3 Nord, pollinisé par Cox, taillé février 2026">
+          </div>
+          <div class="log-submit-wrap">
+            <button type="submit" class="btn btn-primary">Ajouter au verger</button>
+          </div>
+        </form>
+        <p class="plan-saved-note" id="or-summary" aria-live="polite" style="margin:.6rem 0;"></p>
+        <div id="orchard-list" class="garden-logs-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Tableau de bord « Mon Projet d'Autonomie » -->
+    <section class="dash-section" id="autonomy-section" aria-labelledby="dash-autonomy-heading">
+      <div class="dash-section-head">
+        <div>
+          <h2 id="dash-autonomy-heading">Tableau de bord « Mon Projet d'Autonomie »</h2>
+          <p class="section-desc">Évaluez de façon lucide et chiffrée votre niveau d'autonomie sur 6 piliers (légumes, fruits, eau, énergie/chaleur, basse-cour/ruches et réserves cellier) et identifiez vos 3 prochains leviers rentables.</p>
+        </div>
+      </div>
+      <div class="garden-profile-card">
+        <div class="garden-form-grid" id="autonomy-inputs">
+          <div class="field">
+            <label for="au-people">Personnes au foyer</label>
+            <input id="au-people" type="number" min="1" max="15" value="2">
+          </div>
+          <div class="field">
+            <label for="au-veg-m2">Potager cultivé (m² nets)</label>
+            <input id="au-veg-m2" type="number" min="0" max="5000" step="5" value="40">
+          </div>
+          <div class="field">
+            <label for="au-trees">Arbres fruitiers / ceps productifs</label>
+            <input id="au-trees" type="number" min="0" max="200" value="4">
+          </div>
+          <div class="field">
+            <label for="au-water-l">Stockage eau de pluie (Litres)</label>
+            <input id="au-water-l" type="number" min="0" max="100000" step="250" value="1000">
+          </div>
+          <div class="field">
+            <label for="au-wood">Bois sec / solaire (0 = aucun → 100 = complet)</label>
+            <input id="au-wood" type="range" min="0" max="100" step="5" value="30">
+          </div>
+          <div class="field">
+            <label for="au-pantry">Réserves cellier &amp; conserves (semaines)</label>
+            <input id="au-pantry" type="number" min="0" max="52" value="4">
+          </div>
+        </div>
+        <div id="autonomy-output" aria-live="polite" style="margin-top:1rem;"></div>
+      </div>
+    </section>
+
+    <!-- Mode Flashcards d'Identification Visuelle -->
+    <section class="dash-section no-print" id="flashcards-section" aria-labelledby="dash-flashcards-heading">
+      <div class="dash-section-head">
+        <div>
+          <h2 id="dash-flashcards-heading">Flashcards d'Identification Visuelle (5 répertoires &amp; SOS)</h2>
+          <p class="section-desc">Entraînez votre œil sans texte sur les 325 planches naturalistes du cours — y compris le mode vital <strong>« ☠ Spécial Toxiques &amp; Mortels »</strong> (plantes mortelles + champignons mortels).</p>
+        </div>
+      </div>
+      <div class="garden-profile-card" id="flashcards-mount"></div>
+    </section>
+
     <!-- Révision express transversale (persisted SRS mastery) -->
     <section class="dash-section no-print" aria-labelledby="dash-express-heading">
       <div class="dash-section-head">
@@ -350,7 +508,7 @@
       <div class="backup-bar" id="carnet-backup-bar">
         <div>
           <h2 id="dash-backup-heading">Mode hors ligne &amp; Sauvegarde JSON</h2>
-          <p class="section-desc">Téléchargez les {{ published_count }} chapitres dans cet appareil pour consulter le cours sans réseau au jardin, ou exportez/importez votre carnet complet.</p>
+          <p class="section-desc">Téléchargez les {{ published_count }} chapitres dans cet appareil pour consulter le cours sans réseau au jardin, ou exportez/importez votre carnet complet (y compris grainothèque, verger et projet d'autonomie).</p>
         </div>
         <div class="backup-actions">
           <button type="button" class="btn btn-primary btn-sm" id="offline-download-btn">Mettre le cours hors ligne</button>
@@ -368,6 +526,11 @@
     <script type="application/json" id="garden-profile-data">{{ garden_profile_json|safe }}</script>
     <script type="application/json" id="garden-logs-data">{{ garden_logs_json|safe }}</script>
     <script type="application/json" id="dashboard-crops-data">{{ crops_json|safe }}</script>
+    <script type="application/json" id="dashboard-fruits-data">{{ fruits_json|safe }}</script>
+    <script type="application/json" id="dashboard-animals-data">{{ animals_json|safe }}</script>
+    <script type="application/json" id="dashboard-wild-plants-data">{{ wild_plants_json|safe }}</script>
+    <script type="application/json" id="dashboard-mushrooms-data">{{ mushrooms_json|safe }}</script>
+    <script type="application/json" id="dashboard-diagnostics-data">{{ diagnostics_json|safe }}</script>
     <script type="application/json" id="offline-urls-data">{{ offline_urls_json|safe }}</script>
   </div>
 </section>

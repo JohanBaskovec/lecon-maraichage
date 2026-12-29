@@ -10,6 +10,11 @@ Avant même de parler d'arrosage, votre premier réservoir d'eau n'est pas une c
 - **La noue d'infiltration** (*swale* en anglais) : sur terrain légèrement en pente, un fossé peu profond (30 cm) creusé **strictement à l'horizontale le long d'une courbe de niveau** (même altitude partout) intercepte les pluies d'orage d'automne et d'hiver. Au lieu de ruisseler vers la route en emportant la terre fine, l'eau stagne 12 à 24 heures dans la noue, s'infiltre lentement et forme une lentille humide souterraine qui nourrit les arbres fruitiers et planches situés juste en aval. *(Indispensable : prévoyez toujours un **trop-plein stabilisé** enherbé ou empierré pour évacuer les pluies extrêmes sans ravinement, et **ne creusez jamais de noue sur pente forte > 12–15 % ni sur argile imperméable ou marne instable**, où l'accumulation d'eau risque l'asphyxie ou un glissement de terrain !)*
 - **Planches creusées (en bassin) vs planches surélevées** : en région humide on surélève les planches pour évacuer l'eau ; en climat aride, on fait l'inverse ! On cultive **à plat ou en cuvette légèrement encaissée de 5 à 8 cm** (*waffle gardens* du peuple Zuñi du Nouveau-Mexique) bordée d'un bourrelet de terre : la moindre pluie de 10 mm reste intégralement piégée au pied des cultures.
 
+:::attention Deux erreurs aggravantes en climat chaud et sec
+- **Creuser une noue sans précaution** : ne tracez jamais de noue sur pente forte (`> 12–15 %`) ni sur argile lourde ou marne instable (risque d'asphyxie racinaire ou de glissement), et prévoyez toujours un **trop-plein stabilisé**.
+- **Laisser un sol sombre ou une bâche noire à nu au soleil** : la surface grimpe à **55–65 °C**, brûle les collets et stérilise les vers de terre — coiffez toujours d'un **paillis clair** (paille dorée, foin blond).
+:::
+
 {{schema:maraichage-xeric}}
 
 ## 2. Le *dry-farming* (culture sans arrosage d'été) : le mode d'emploi réel
@@ -27,6 +32,10 @@ Le *dry-farming* n'a rien de magique : il ne fonctionne **que** si trois conditi
    - soit un **paillis organique épais et clair** de **12 à 15 cm** (paille de blé, foin pâle, broyat clair) qui renvoie le soleil (fort **albédo**, c'est-à-dire pouvoir réfléchissant) et garde le sol 8 à 12 °C plus frais ;
    - soit, en *dry-farming* pur sans paillis (quand on manque de paille), un **binage superficiel très fin sur 3 cm** (*dust mulch*) qui casse les micro-tuyaux capillaires juste sous la croûte.
 5. **Accepter un rendement un peu moindre… pour un goût extraordinaire !** Une tomate conduite en sec donne 20 à 30 % de kilos en moins qu'une tomate irriguée, mais sa concentration en sucres (mesurée en **degrés Brix**) et en arômes explose, et le mildiou disparaît totalement.
+
+:::terrain Le test du doigt à 15 cm avant de céder à l'arrosoir
+En plein mois de juillet par 35 °C, une tomate peut légèrement fléchir ses feuilles à 15 h par simple défense stomatique : **ne l'arrosez pas aussitôt !** Revenez à **7 h le lendemain matin** et enfoncez la main sous les `12–15 cm` de paille claire ; si la terre est fraîche et que les feuilles se sont redressées d'elles-mêmes, vos racines plongent déjà sur la réserve profonde.
+:::
 
 {{figure:jardin-sec-mediterraneen.webp|Planche 1 — Potager méditerranéen résilient : noue d'infiltration en amont, oyas en terre cuite enterrées entre tomates et courges paillées de paille claire, voile d'ombrage tendu sur arceaux et haie brise-vent d'aromatiques (romarin, lavande, figuier).|Illustration aquarelle d'un potager en climat chaud et sec avec noue, oyas, paillage clair et ombrière}}
 
@@ -62,5 +71,12 @@ En Provence, Languedoc, Corse ou vallée du Rhône, vouloir copier le calendrier
 3. **Pailler clair et épais** (12–15 cm de paille blonde), jamais de paillis noir nu en plein été.
 4. **Arroser peu souvent mais profondément** à l'aube (ou via oyas / goutte-à-goutte sous paille) pour envoyer les racines à 80 cm.
 5. **Calendrier inversé** : récolter un maximum d'octobre à juin, puis basculer sur tétragone, pourpier, aubergine, niébé, patate douce et tomates en sec.
+
+:::retenir L'essentiel du maraîchage en climat chaud et sec
+- **Stocker la pluie d'hiver** : humus vivant (`4–6 % MO`), planches légèrement encaissées et noue horizontale sur pente douce (`< 12 %`).
+- **Forcer les racines en profondeur** : plantation profonde, 3 gros arrosages de sevrage ou irrigation chirurgicale (oyas, goutte-à-goutte sous `12–15 cm` de paillis clair).
+- **Couper vent et soleil brûlant** : haie brise-vent semi-perméable (`10×` sa hauteur) et ombrière `30–40 %` pour stopper la coulure florale au-dessus de `32–34 °C`.
+- **Inverser le calendrier** : produire l'essentiel des verdures d'octobre à juin et miser l'été sur les thermophiles (aubergine, gombo, niébé, tétragone, pourpier).
+:::
 
 {{widget:atelier-xeric|Atelier climat chaud & sec : 5 décisions anti-canicule et dry-farming}}

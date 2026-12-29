@@ -1,5 +1,5 @@
-# Répertoire des 36 plantes sauvages comestibles & utiles — L'Atelier du Sol Vivant
-# Source unique de vérité pour /plantes-sauvages, la recherche globale et les liens avec les Modules 19, 22, 23 & 24.
+# Répertoire des 51 plantes sauvages comestibles, utiles, toxiques & invasives — L'Atelier du Sol Vivant
+# Source unique de vérité pour /plantes-sauvages, la recherche globale et les liens avec les Modules 10, 20 & 27.
 
 # ---------- 1. Feuilles & légumes sauvages (12 espèces) ----------
 
@@ -910,3 +910,293 @@ safety_warning = "Riche en acide oxalique (comme l'oseille et les feuilles de rh
 chapter_slug = "plantes-bio-indicatrices-atlas"
 chapter_number = "20.1"
 aliases = ["rumex", "patience sauvage", "patience crépue"]
+
+# ---------- 5. Toxiques & invasives (à connaître — 12 espèces) ----------
+
+[[wild_plants]]
+slug = "grande-cigue"
+name = "Grande ciguë (Ciguë tachetée)"
+latin_name = "Conium maculatum"
+family = "Apiacées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ MORTELLE — alcaloïdes neurotoxiques (coniine) ; ne jamais cueillir"
+difficulty = "vigilance"
+image = "sauvage-grande-cigue.webp"
+harvest_months = [4, 5, 6, 7, 8, 9]
+flower_months = [6, 7, 8]
+parts_used = "AUCUNE — plante mortelle dans toutes ses parties (feuilles, tige, racines, graines)"
+habitat = "Fossés humides, talus, bords de chemins, décombres, haies et friches riches en nitrates"
+identification = "Grande tige creuse, parfaitement LISSE (sans poils) et typiquement TACHÉE DE POURPRE-ROUGEÂTRE à la base ; grandes feuilles très finement découpées rappelant le persil ou le cerfeuil ; odeur fétide caractéristique d'urine de souris au froissement ; ombelles de petites fleurs blanches."
+uses = "Plante mortelle historique (poison de Socrate) contenant de la coniine, un alcaloïde paralysant progressivement les muscles jusqu'à l'arrêt respiratoire en pleine conscience. Aucun usage alimentaire ou médicinal maison."
+preparation = "Aucune consommation ni manipulation à mains nues. En présence au bord du potager, arracher avec des gants épais avant la montée à graines et évacuer sans mettre au compost comestible ; bien se laver les mains après contact."
+toxic_lookalikes = ["Carotte sauvage (Daucus carota — tige velue non tachée, forte odeur de carotte)", "Cerfeuil sauvage / Persil plat (feuilles parfumées, tige jamais tachée de pourpre)", "Angélique / Berce commune (feuilles beaucoup plus larges et parfumées)"]
+safety_warning = "CONFUSION MORTELLE classique chez les débutants en Apiacées ! Quelques grammes de feuilles ou graines suffisent à tuer un adulte. Règle absolue : ne cueillez JAMAIS d'Apiacée sauvage blanche sans maîtrise botanique parfaite (vérifiez toujours poils, taches pourpres et odeur)."
+chapter_slug = "cueillette-sauvage-plantes-utiles"
+chapter_number = "27.4"
+aliases = ["ciguë", "grande ciguë", "cigue", "conium", "apiacée mortelle"]
+
+[[wild_plants]]
+slug = "colchique-automne"
+name = "Colchique d'automne (Safran des prés)"
+latin_name = "Colchicum autumnale"
+family = "Colchicacées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ MORTEL — colchicine ; sosie printanier meurtrier de l'ail des ours"
+difficulty = "vigilance"
+image = "sauvage-colchique-automne.webp"
+harvest_months = [3, 4, 5, 9, 10]
+flower_months = [9, 10]
+parts_used = "AUCUNE — toute la plante (feuilles printanières, bulbe, capsule et fleur d'automne) est mortelle"
+habitat = "Prairies humides, lisières et sous-bois frais — exactement les mêmes milieux que l'ail des ours !"
+identification = "Au printemps (mars–mai), rosette dressée de 3 à 5 feuilles épaisses, charnues, rigides et luisantes SANS pétiole distinct (emboîtées à la base autour d'une capsule de graines verte centrale) et SANS aucune odeur d'ail ; en automne (sept.–oct.), fleur solitaire mauve-rose sans feuilles à 6 étamines (contre 3 chez le vrai crocus safran)."
+uses = "Toute la plante renferme de la colchicine, poison cellulaire bloquant la division cellulaire (mitose) et provoquant une défaillance multiviscérale retardée souvent fatale, sans antidote spécifique en dehors des soins intensifs précoces."
+preparation = "Aucune consommation : réflexe vital de sécurité lors de chaque cueillette printanière d'ail des ours. Ne jamais faucher de bouquets en masse ; vérifier chaque feuille une par une (pétiole individuel + odeur franche d'ail sur doigts propres)."
+toxic_lookalikes = ["Ail des ours (Allium ursinum — chaque feuille souple a son propre pétiole fin + forte odeur d'ail)", "Crocus à safran (Crocus sativus — 3 étamines rouges seulement, contre 6 étamines jaunes chez le colchique !)", "Poireau sauvage"]
+safety_warning = "CAUSE N° 1 D'INTOXICATIONS MORTELLES en cueillette d'ail des ours en France et en Europe ! Quelques feuilles dans un pesto ou une salade suffisent à tuer un adulte (et la cuisson NE détruit PAS la colchicine !). En cas de doute après ingestion : Centre Antipoison / 15 immédiatement."
+chapter_slug = "cueillette-sauvage-plantes-utiles"
+chapter_number = "27.4"
+aliases = ["colchique", "colchique d'automne", "safran des prés", "colchicine", "sosie ail des ours"]
+
+[[wild_plants]]
+slug = "muguet-de-mai"
+name = "Muguet de mai (Lis des vallées)"
+latin_name = "Convallaria majalis"
+family = "Asparagacées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ MORTEL — hétérosides cardiotoniques (convallatoxine) ; eau du vase toxique"
+difficulty = "vigilance"
+image = "sauvage-muguet-mai.webp"
+harvest_months = [3, 4, 5, 6, 7, 8]
+flower_months = [4, 5]
+parts_used = "AUCUNE — feuilles, fleurs blanches, baies rouges d'été et même l'eau du vase sont hautement toxiques"
+habitat = "Sous-bois frais de feuillus (hêtraies, chênaies), lisières ombragées et jardins (souvent en mélange avec l'ail des ours)"
+identification = "Toujours 2 (parfois 3) feuilles ovales coriaces, fermes et luisantes s'ENGAINANT l'une dans l'autre à la base (sans pétiole libre individuel), à nervures parallèles et SANS aucune odeur d'ail ; hampe florale latérale portant des clochettes blanches très parfumées, suivies de baies rouge vif en été."
+uses = "Contient plus de vingt hétérosides cardiotoniques (dont la convallatoxine) ralentissant puis perturbant gravement le rythme cardiaque (bradycardie, arythmies, arrêt cardiaque). Aucun usage domestique."
+preparation = "Aucune consommation. Ne jamais poser de brins de muguet à portée des jeunes enfants ni des animaux domestiques, et jeter immédiatement l'eau des vases hors d'accès (elle concentre les toxines hydrosolubles !)."
+toxic_lookalikes = ["Ail des ours (Allium ursinum — feuilles souples mates dessous à pétiole fin individuel + odeur d'ail puissante)"]
+safety_warning = "CONFUSION MORTELLE fréquente avec l'ail des ours en avril–mai ! Attention : après avoir cueilli quelques feuilles d'ail des ours, vos doigts sentent l'ail et peuvent masquer l'absence d'odeur d'une feuille de muguet glissée dans la poignée. Règle d'or : vérifiez la base engainante de CHAQUE feuille !"
+chapter_slug = "cueillette-sauvage-plantes-utiles"
+chapter_number = "27.4"
+aliases = ["muguet", "muguet de mai", "convallaria", "sosie ail des ours"]
+
+[[wild_plants]]
+slug = "datura-stramoine"
+name = "Datura stramoine (Pomme épineuse)"
+latin_name = "Datura stramonium"
+family = "Solanacées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ MORTEL — alcaloïdes tropaniques (atropine, scopolamine) ; adventice dangereuse"
+difficulty = "vigilance"
+image = "sauvage-datura-stramoine.webp"
+harvest_months = [6, 7, 8, 9, 10]
+flower_months = [6, 7, 8, 9, 10]
+parts_used = "AUCUNE — plante entière (graines, feuilles, fleurs, sève) gravement toxique et hallucinogène"
+habitat = "Sols chauds, remués et riches en azote : potagers, champs de maïs/sarrasin/haricots, friches, remblais et bords de rivières"
+identification = "Plante annuelle buissonnante (0,5 à 1,5 m) à tige robuste ramifiée en fourche ; grandes feuilles ovales-triangulaires profondément dentées à odeur âcre désagréable ; grandes fleurs blanches (ou violacées) dressées en TROMPETTE plissée ; fruit très reconnaissable en BOGUE OVALE ÉPINEUSE (comme un petit marron vert) remplie de centaines de graines noires réniformes."
+uses = "Très riche en atropine, hyoscyamine et scopolamine provoquant un syndrome anticholinergique grave (mydriase, sécheresse extrême, tachycardie, délire hallucinatoire violent, hyperthermie, coma et arrêt respiratoire). Risque agricole réel : ses graines contaminent parfois des lots de farine de sarrasin ou de haricots verts récoltés mécaniquement !"
+preparation = "Arrachage SYSTÉMATIQUE avec gants au potager et en bordure de parcelles AVANT la floraison et la fructification (une seule plante produit des milliers de graines viables plus de 20 ans dans le sol !). Ne jamais laisser de bogues mûrir dans un compost."
+toxic_lookalikes = ["Jeunes feuilles parfois confondues au potager avec tétragone, épinard, chénopode blanc ou amarante", "Graines noires contaminant parfois des récoltes de sarrasin, maïs ou haricots"]
+safety_warning = "DANGER GRAVE AU JARDIN ET CHEZ LES ENFANTS ! Les jeunes pousses de datura lèvent spontanément dans les potagers amendés au fumier/compost chaud. Apprenez à reconnaître son feuillage dès le stade 4 feuilles pour l'arracher avec des gants avant tout risque de confusion avec des légumes-feuilles."
+chapter_slug = "cueillette-sauvage-plantes-utiles"
+chapter_number = "27.4"
+aliases = ["datura", "stramoine", "pomme épineuse", "herbe du diable"]
+
+[[wild_plants]]
+slug = "belladone"
+name = "Belladone (Cerise du diable)"
+latin_name = "Atropa belladonna"
+family = "Solanacées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ MORTELLE — atropine ; 2 à 5 baies peuvent tuer un enfant"
+difficulty = "vigilance"
+image = "sauvage-belladone.webp"
+harvest_months = [7, 8, 9, 10]
+flower_months = [6, 7, 8]
+parts_used = "AUCUNE — baies noires sucrées, feuilles et racines sont toutes mortelles"
+habitat = "Clairières forestières calcaires, coupes de bois, lisières ombragées et talus frais en collines et moyennes montagnes"
+identification = "Grande plante vivace buissonnante (0,8 à 1,5 m) à feuilles ovales entières disposées par paires inégales (une grande et une petite) ; fleurs solitaires pendantes en clochette brun-violacé terne ; BAIES NOIRES BRILLANTES de la taille d'une petite cerise, posées solitaires sur un GRAND CALICE VERT ÉTOILÉ à 5 pointes persistant."
+uses = "Concentrée en atropine et scopolamine (d'où le nom « bella donna », autrefois utilisée pour dilater les pupilles). Provoque délire, tachycardie sévère, paralysie respiratoire et mort. Le piège dramatique : ses baies ont une saveur douceâtre qui n'alerte pas les enfants !"
+preparation = "Aucune consommation ni manipulation à mains nues. Sensibiliser impérativement les enfants dès le plus jeune âge à ne JAMAIS manger une baie noire solitaire posée sur une étoile verte en forêt."
+toxic_lookalikes = ["Myrtille sauvage (petit sous-arbrisseau < 40 cm, baies bleu-noir pruineuses à petite couronne, sans grand calice étoilé)", "Cassis / Cerise noire / Groseille noire (toujours en grappes ou sur arbre, jamais sur un calice étoilé en cloche)"]
+safety_warning = "EXTRÊMEMENT MORTELLE CHEZ L'ENFANT : l'ingestion de seulement 2 à 5 baies chez un jeune enfant (et 10 à 15 chez un adulte) peut être fatale ! En cas d'ingestion suspecte, appelez immédiatement le 15 / 112 ou un Centre Antipoison sans attendre les symptômes."
+chapter_slug = "cueillette-sauvage-plantes-utiles"
+chapter_number = "27.4"
+aliases = ["belladone", "atropa", "cerise du diable", "baie noire mortelle"]
+
+[[wild_plants]]
+slug = "digitale-pourpre"
+name = "Digitale pourpre (Gant de Notre-Dame)"
+latin_name = "Digitalis purpurea"
+family = "Plantaginacées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ MORTELLE — digitoxine cardiotoxique ; rosette confondue avec la consoude"
+difficulty = "vigilance"
+image = "sauvage-digitale-pourpre.webp"
+harvest_months = [3, 4, 5, 6, 7, 8]
+flower_months = [5, 6, 7, 8]
+parts_used = "AUCUNE — plante entière (rosette printanière, fleurs, graines) mortelle même sèche ou infusée"
+habitat = "Sols acides siliceux (granite, grès, schiste) : clairières, coupes forestières, landes, talus et lisières"
+identification = "En 1ʳᵉ année et au printemps, grande rosette basale de feuilles ovales allongées, molles, finement DUVETEUSES-VELOUTÉES dessous, à bords crénelés et réseau de nervures très gaufré en relief (jamais parallèles !) ; en 2ᵉ année, haute hampe (0,8 à 1,5 m) de fleurs pendantes en doigts de gant rose-pourpre tachetées de blanc et pourpre à l'intérieur."
+uses = "Contient des hétérosides cardiotoniques puissants (digitoxine, gitoxine) à marge thérapeutique infime : quelques grammes de feuilles provoquent nausées, troubles visuels (halos jaunes-verts), bloc auriculo-ventriculaire et arrêt cardiaque."
+preparation = "Aucune préparation domestique (ni tisane, ni beignet, ni cataplasme interne). Ne jamais cueillir de consoude ou de bourrache au printemps sans vérifier formellement la floraison ou les critères tactiles de la feuille !"
+toxic_lookalikes = ["Consoude officinale (Symphytum officinale — tige ailée et poils rêches/piquants au toucher, alors que la digitale est douce et veloutée comme du feutre !)", "Bourrache officinale (poils très raides piquants et odeur nette de concombre)", "Plantain (nervures strictement parallèles)"]
+safety_warning = "CONFUSION MORTELLE classique au printemps avant floraison : des feuilles de digitale cueillies par erreur à la place de la consoude ou de la bourrache pour des tisanes ou beignets provoquent régulièrement des décès. La chaleur de la cuisson ou de l'infusion NE détruit PAS la digitoxine !"
+chapter_slug = "cueillette-sauvage-plantes-utiles"
+chapter_number = "27.4"
+aliases = ["digitale", "digitale pourpre", "digitalis", "sosie consoude"]
+
+[[wild_plants]]
+slug = "aconit-napel"
+name = "Aconit napel (Casque de Jupiter)"
+latin_name = "Aconitum napellus"
+family = "Renonculacées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ PLANTE LA PLUS TOXIQUE D'EUROPE — aconitine foudroyante"
+difficulty = "vigilance"
+image = "sauvage-aconit-napel.webp"
+harvest_months = [5, 6, 7, 8, 9]
+flower_months = [6, 7, 8, 9]
+parts_used = "AUCUNE — racine, tige, feuilles, fleurs et pollen extrêmement mortels ; éviter même le contact prolongé !"
+habitat = "Prairies humides d'altitude, mégaphorbiaies, bords de torrents en montagne (600–2 200 m), parfois parcs et jardins anciens"
+identification = "Plante vivace dressée (0,6 à 1,5 m) à racine tubéreuse en forme de petit navet brun ; feuilles vert foncé luisant très profondément découpées en 5 à 7 lobes étroits en éventail ; grappe terminale spectaculaire de fleurs bleu-violet intense en forme de CASQUE arrondi (plus large que haut)."
+uses = "L'aconitine qu'elle renferme est l'un des poisons végétaux les plus rapides et puissants au monde (dose mortelle humaine estimée à 2 à 5 mg, soit moins de 2 à 4 g de racine fraîche !) : picotements buccaux immédiats, paralysie nerveuse, troubles cardiaques foudroyants et mort en quelques heures."
+preparation = "Aucune cueillette, aucun contact prolongé à mains nues (l'aconitine peut traverser une peau fine ou micro-lésée !) : ne pas laisser les enfants cueillir ses fleurs bleues en bouquet de montagne."
+toxic_lookalikes = ["Jeunes rosettes printanières parfois confondues avec céleri sauvage, livèche ou panais", "Racine tubéreuse parfois confondue avec du raifort ou du navet sauvage !"]
+safety_warning = "DANGER ABSOLU : l'aconit napel est considérée comme la plante sauvage la plus toxique d'Europe. Il n'existe aucun antidote spécifique. Règle absolue : admirez-la des yeux uniquement, sans jamais la cueillir ni la planter dans un jardin fréquenté par des enfants ou des animaux."
+chapter_slug = "cueillette-sauvage-plantes-utiles"
+chapter_number = "27.4"
+aliases = ["aconit", "aconit napel", "casque de jupiter", "aconitine"]
+
+[[wild_plants]]
+slug = "if-commun"
+name = "If commun (If à baies)"
+latin_name = "Taxus baccata"
+family = "Taxacées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ MORTEL — taxine (aiguilles, écorce, GRAINE dans l'arille) ; mortel pour le bétail"
+difficulty = "vigilance"
+image = "sauvage-if-commun.webp"
+harvest_months = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+flower_months = [3, 4]
+parts_used = "AUCUNE en pratique (la graine noire au cœur de l'arille rouge, les aiguilles et le bois sont mortels !)"
+habitat = "Forêts fraîches, coteaux calcaires, parcs, cimetières et haies taillées (très répandu en ornementation)"
+identification = "Conifère persistant à écorce brun-rouge s'exfoliant en plaques ; aiguilles plates, souples, vert très sombre dessus et vert pâle jaunâtre dessous (SANS les 2 bandes blanches nettes du sapin !), disposées sur deux rangs en peigne ; en automne, « fausses baies » (arilles) en coupe charnue ROUGE VIF ouverte au sommet laissant voir une GRAINE NOIRE dure."
+uses = "Toute la plante (aiguilles fraîches ou sèches, écorce, bois et GRAINE noire) contient de la taxine, alcaloïde cardiotoxique foudroyant. Seule la chair mucilagineuse rouge de l'arille ne contient pas de taxine — mais croquer ou avaler la graine qu'elle renferme libère le poison !"
+preparation = "Aucune consommation (ne jamais jouer à sucer les arilles avec des enfants !). **Alerte élevage majeure** : ne jetez JAMAIS de tailles de haies d'if dans un pré ou près d'un enclos — une poignée d'aiguilles fanées tue un cheval en moins d'une heure et empoisonne mortellement bovins, moutons et chèvres !"
+toxic_lookalikes = ["Sapin pectiné (Abies alba — 2 bandes blanches très nettes sous chaque aiguille, cônes dressés)", "Épicéa commun (aiguilles piquantes en brosse tout autour du rameau)"]
+safety_warning = "MORTEL POUR L'HUMAIN ET LE BÉTAIL TOUTE L'ANNÉE ! Même sèches après taille de haie, les aiguilles conservent intacte leur toxicité mortelle (une des principales causes d'intoxication foudroyante chez les chevaux et chèvres en ferme). Évacuez toute taille d'if hors de portée des animaux et ne l'utilisez pas en BRF potager."
+chapter_slug = "cueillette-sauvage-plantes-utiles"
+chapter_number = "27.4"
+aliases = ["if", "if commun", "taxus", "taxine", "poison chevaux"]
+
+[[wild_plants]]
+slug = "berce-du-caucase"
+name = "Berce du Caucase (Berce géante)"
+latin_name = "Heracleum mantegazzianum"
+family = "Apiacées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ TOXIQUE PHOTOTOXIQUE & INVASIVE — brûlures graves au soleil par simple contact"
+difficulty = "vigilance"
+image = "sauvage-berce-caucase.webp"
+harvest_months = [4, 5, 6, 7, 8, 9]
+flower_months = [6, 7, 8]
+parts_used = "Arrachage sécurisé et signalement uniquement (espèce exotique envahissante réglementée UE)"
+habitat = "Berges de rivières, fossés frais, friches humides, bords de routes et prairies abandonnées (surtout moitié Nord/Est de la France)"
+identification = "Apiacée GÉANTE atteignant **2 à 4 mètres de haut** ; tige creuse très épaisse (5 à 10 cm de diamètre) couverte de **taches pourpres et de poils raides** ; feuilles gigantesques (jusqu'à 1,5 à 3 m !) très profondément découpées à dents acérées ; immenses ombelles blanches de **30 à 50 cm de diamètre**."
+uses = "Sa sève limpide est chargée de **furanocoumarines phototoxiques** : au contact de la peau puis sous l'effet des rayons UV du soleil (même par temps nuageux !), elle déclenche en 24–48 h de graves **phytophotodermatoses** (cloquages et brûlures au 2ᵉ voire 3ᵉ degré laissant des cicatrices pigmentées pendant des années, risque de cécité si projection oculaire !)."
+preparation = "NE JAMAIS DÉBROUSSAILLER AU FIL (projections de sève catastrophiques !). Pour éliminer un jeune foyer isolé : intervenir **par temps couvert ou au crépuscule**, en tenue intégrale étanche (combinaison, gants néoprène longs, lunettes/visière), couper la racine pivotante à 15 cm sous terre à la bêche et détruire les ombelles avant graines. En cas de contact : laver immédiatement à l'eau froide + savon et **protéger strictement la peau du soleil pendant au moins 48–72 h** !"
+toxic_lookalikes = ["Berce commune (Heracleum sphondylium — espèce indigène comestible mais taille modeste 0,8–1,5 m, ombelles < 20 cm, tige sans taches pourpres ; contient aussi un peu de furanocoumarines dans sa sève !)", "Angélique officinale / Grande berce"]
+safety_warning = "ESPÈCE EXOTIQUE ENVAHISSANTE RÉGLEMENTÉE (interdiction de plantation, transport et vente). Signalez les foyers aux services municipaux ou au Conservatoire Botanique National. Ne touchez jamais sa sève et consultez un médecin en cas de projection aux yeux ou de brûlure étendue."
+chapter_slug = "adaptation-changement-climatique-invasives"
+chapter_number = "10.5"
+aliases = ["berce du caucase", "berce géante", "heracleum", "phototoxique", "brûlure sève"]
+
+[[wild_plants]]
+slug = "sureau-yeble"
+name = "Sureau yèble (Hièble, Petit sureau)"
+latin_name = "Sambucus ebulus"
+family = "Viburnacées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ TOXIQUE — confusion fréquente avec le sureau noir (baies tournées vers le haut)"
+difficulty = "vigilance"
+image = "sauvage-sureau-yeble.webp"
+harvest_months = [6, 7, 8, 9, 10]
+flower_months = [6, 7, 8]
+parts_used = "AUCUNE — baies, feuilles et rhizomes sont toxiques (troubles digestifs et neurologiques graves)"
+habitat = "Talus, bords de routes, fossés, lisières ensoleillées et friches sur sols argilo-calcaires riches"
+identification = "Plante **100 % HERBACÉE** (0,8 à 1,8 m) à tiges vertes annuelles qui meurent chaque hiver (jamais de tronc ligneux !), poussant en colonies denses ; fleurs blanches à **étamines pourpre-rosé** groupées en corymbes toujours **DRESSÉS VERS LE CIEL** ; grappes de baies noires brillantes restant **DRESSÉES VERS LE HAUT** ; odeur fétide désagréable (amande amère / caoutchouc brûlé) au froissement."
+uses = "Contient des hétérosides cyanogénétiques et des lectines/composés purgatifs puissants provoquant vomissements violents, diarrhées sanglantes, vertiges et risque d'intoxication grave, en particulier chez l'enfant ou en jus/sirop maison préparé par confusion avec le sureau noir."
+preparation = "Aucune consommation (même cuit !). Vérifiez systématiquement les 3 critères opposés avant chaque récolte de fleurs ou baies de sureau : bois ligneux + odeur agréable + grappes pendantes = sureau noir ; tige herbacée verte + odeur fétide + grappes dressées vers le ciel = sureau yèble toxique !"
+toxic_lookalikes = ["Sureau noir (Sambucus nigra — véritable arbuste/arbre à écorce liégeuse ligneuse persistant l'hiver, étamines jaunes, grappes de baies PENDANTES vers le sol, comestible cuit)"]
+safety_warning = "SOSIE TOXIQUE N° 1 DU SUREAU NOIR ! La différence est pourtant infaillible : « le sureau noir baisse la tête (baies pendantes sur du bois), le yèble regarde le ciel (baies dressées sur une herbe qui disparaît l'hiver) ». Ne récoltez jamais un sureau herbacé de bord de talus."
+chapter_slug = "cueillette-sauvage-plantes-utiles"
+chapter_number = "27.4"
+aliases = ["sureau yèble", "yèble", "hièble", "sureau herbacé", "sosie sureau noir"]
+
+[[wild_plants]]
+slug = "ambroisie-armoise"
+name = "Ambroisie à feuilles d'armoise"
+latin_name = "Ambrosia artemisiifolia"
+family = "Astéracées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ INVASIVE & ALLERGISANTE RÉGLEMENTÉE — arrachage obligatoire avant floraison"
+difficulty = "vigilance"
+image = "sauvage-ambroisie.webp"
+harvest_months = [5, 6, 7, 8, 9, 10]
+flower_months = [8, 9, 10]
+parts_used = "Arrachage précoce et signalement obligatoire uniquement (aucun usage)"
+habitat = "Sols nus remaniés, chantiers, bords de routes, cultures de printemps (tournesol, maïs, soja), jardins et friches"
+identification = "Plante annuelle buissonnante (0,3 à 1,5 m) à tige velue souvent rougeâtre ; feuilles très découpées **VERTES DES DEUX FACES** (JAMAIS blanches-argentées dessous, contrairement à l'armoise commune !) et quasi **INODORES** au froissement ; longs épis terminaux dressés de petites fleurs vert-jaunâtre libérant des milliards de grains de pollen dès août."
+uses = "Enjeu majeur de santé publique : son pollen microscopique (pic mi-août à fin septembre) est extrêmement allergisant (quelques grains/m³ suffisent à déclencher rhinite sévère, conjonctivite, urticaire et asthme grave chez 10 à 20 % des populations exposées). C'est aussi une adventice redoutable des cultures d'été."
+preparation = "**Arrachez les pieds AVANT fin juillet (avant l'émission du pollen !)** avec des gants (et un masque FFP2 si floraison déjà commencée !). Avant floraison, les pieds arrachés peuvent sécher sur place au soleil ; **en graines, ne jamais composter** (incinération/filière déchets verts dédiée selon arrêté préfectoral). Couvrez les sols nus par un paillage ou un engrais vert dense : l'ambroisie déteste la concurrence !"
+toxic_lookalikes = ["Armoise commune (Artemisia vulgaris — dessous des feuilles BLANC ARGENTÉ et forte odeur aromatique au froissement !)", "Jeunes plantules parfois confondues avec œillet d'Inde (tagète) ou carotte"]
+safety_warning = "PLANTE RÉGLEMENTÉE PAR LE CODE DE LA SANTÉ PUBLIQUE (obligation légale de destruction dans de nombreux départements !). Signalez tout foyer observé sur la plateforme nationale officielle **signalement-ambroisie.atlasante.fr** avant la montée en fleurs."
+chapter_slug = "adaptation-changement-climatique-invasives"
+chapter_number = "10.5"
+aliases = ["ambroisie", "ambrosia", "pollen allergisant", "sosie armoise"]
+
+[[wild_plants]]
+slug = "renouee-du-japon"
+name = "Renouée du Japon"
+latin_name = "Reynoutria japonica"
+family = "Polygonacées"
+category = "toxiques-et-invasives"
+category_label = "Toxiques & invasives (à connaître)"
+edibility = "toxique"
+edibility_label = "☠ INVASIVE MAJEURE — ne jamais broyer, composter ni transporter de fragments"
+difficulty = "vigilance"
+image = "sauvage-renouee-japon.webp"
+harvest_months = [3, 4, 5, 6, 7, 8, 9, 10]
+flower_months = [8, 9, 10]
+parts_used = "Gestion / confinement strict sur place uniquement (JAMAIS de transport de tiges ou rhizomes !)"
+habitat = "Berges de cours d'eau, talus humides, remblais, friches ferroviaires et terrains remaniés"
+identification = "Massifs très denses (2 à 3 m de haut) de **tiges creuses articulées façon bambou**, vertes tachées de pourpre ; grandes feuilles ovales-triangulaires (10–15 cm) à base nettement tronquée droite, disposées en **zigzag** le long des rameaux ; panicules plumeuses de petites fleurs blanc-crème en fin d'été ; rhizomes ligneux souterrains orange à la cassure descendant à **plus de 2 mètres de profondeur**."
+uses = "Classée parmi les espèces exotiques envahissantes les plus destructrices d'Europe : ses massifs étouffent totalement la flore indigène des berges, accélèrent l'érosion hivernale des rivières lorsque les tiges meurent, et ses rhizomes puissants soulèvent enrobés et maçonneries légères. *(Même si ses très jeunes pousses sont parfois évoquées en cuisine façon rhubarbe, sa forte teneur en acide oxalique et surtout le risque écologique catastrophique de dissémination imposent la plus grande prudence !)*"
+preparation = "**INTERDICTION ABSOLUE de passer la motobineuse, le gyrobroyeur, de mettre les tiges au compost ou de déplacer de la terre contaminée** : un fragment de rhizome ou de tige de **1 cm (quelques grammes !)** suffit à créer une nouvelle colonie ! Sur un petit foyer isolé au jardin : **fauches répétées toutes les 3 semaines pendant 3 à 5 ans** (en laissant sécher les tiges sur une bâche étanche hors sol pour qu'elles meurent totalement), ou bâchage géotextile anti-rhizome haute résistance + plantations d'arbres d'ombrage très concurrentiels (saules)."
+toxic_lookalikes = ["Bambou ornemental (feuilles fines allongées persistantes, tige non tachetée de pourpre)", "Rhubarbe (jeunes pétioles rouges en rosette basale, sans tige creuse articulée)"]
+safety_warning = "VIGILANCE ÉCOLOGIQUE ET FONCIÈRE MAXIMALE : ne prélevez, ne transportez et ne jetez JAMAIS un seul morceau de renouée du Japon en déchetterie ordinaire ou en bord de rivière ! De plus, elle bioaccumule fortement les métaux lourds dans les sols pollués (friches, remblais) et reste riche en acide oxalique."
+chapter_slug = "vaincre-adventices-vivaces"
+chapter_number = "20.3"
+aliases = ["renouée", "renouée du japon", "reynoutria", "fallopia japonica", "bambou invasif"]

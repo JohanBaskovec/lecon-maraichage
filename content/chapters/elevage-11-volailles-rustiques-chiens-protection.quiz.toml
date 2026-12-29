@@ -1,0 +1,95 @@
+title = "Contrôle du chapitre 25.11 — Volailles rustiques (oies, dindes, pintades, cailles, pigeons) & chiens de travail"
+intro = "Huit questions pratiques pour choisir vos volailles rustiques selon leurs fonctions agroécologiques, éviter les pièges sanitaires majeurs et distinguer chien de conduite et chien de protection."
+
+[[questions]]
+id = "elev11-q1"
+kind = "choice"
+image = "volailles-rustiques-oies-patou.webp"
+prompt = "Pourquoi l'oie fermière est-elle une volaille unique pour entretenir un verger ou désherber sélectivement des rangs de fraisiers (hors floraison/fructification) ?"
+options = [
+  "Parce qu'elle se nourrit uniquement d'insectes souterrains en labourant la terre avec ses pattes",
+  "Parce que c'est la seule volaille vraiment herbivore (75–85 % d'herbe dans sa ration) qui broute proprement les graminées sans gratter le sol ni déterrer les paillis",
+  "Parce qu'elle ne nécessite jamais d'eau de boisson ni d'abri nocturne contre le renard",
+  "Parce qu'elle pond 300 œufs par an toute l'année, même en plein hiver"
+]
+correct_index = 1
+explanation = "Avec son gésier puissant et ses longs cæcums, l'oie tire jusqu'à 80 % de son alimentation de l'herbe fraîche. Elle coupe net les graminées (chiendent, pâturin) sans gratter le sol comme les poules ; il faut juste la sortir des fraisiers dès la floraison et lui fournir un abreuvoir profond pour rincer ses narines/yeux."
+
+[[questions]]
+id = "elev11-q2"
+kind = "choice"
+prompt = "Pourquoi est-il strictement interdit sur le plan sanitaire d'élever des dindes rustiques sur le même parcours que des poules (ou sur un parcours occupé par des poules depuis moins de 24–36 mois) ?"
+options = [
+  "Parce que les dindes mangent tous les œufs des poules",
+  "À cause de l'histomonose (maladie de la tête noire) : les poules hébergent souvent sans symptômes le parasite Histomonas meleagridis, qui provoque une nécrose mortelle du foie chez la dinde (50–90 % de mortalité)",
+  "Parce que les poules empêchent les dindes de franchir la crise du rouge à 2 semaines",
+  "Parce que la loi française interdit de posséder plus d'une espèce de volaille par ferme"
+]
+correct_index = 1
+explanation = "Histomonas meleagridis (transmis via les œufs du ver Heterakis et les vers de terre persistant 2 à 4 ans dans le sol) est bénin chez la poule mais foudroyant chez la dinde (fientes jaune soufre, nécrose hépatique), sans traitement curatif autorisé en Europe."
+
+[[questions]]
+id = "elev11-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : La « crise du rouge » chez le dindonneau (vers 8–10 semaines) marque la fin de sa période de forte fragilité au froid et à l'humidité, lorsque les caroncules rouges apparaissent sur la tête et le cou."
+answer = true
+explanation = "Vrai ! Avant 8–10 semaines, les dindonneaux craignent mortellement la rosée froide, l'humidité et les courants d'air (et exigent 26–28 % de protéines). Une fois la crise du rouge passée, la dinde rustique devient extrêmement robuste."
+
+[[questions]]
+id = "elev11-q4"
+kind = "choice"
+prompt = "Quelle espèce rustique est la plus redoutable chasseuse de tiques et de doryphores sur une ferme rurale isolée, tout en étant fortement déconseillée en lotissement à cause de ses cris stridents et de son vol puissant ?"
+options = [
+  "La caille du Japon",
+  "La pintade fermière",
+  "Le pigeon Texan",
+  "La poule soie naine"
+]
+correct_index = 1
+explanation = "La pintade fermière est l'auxiliaire n° 1 contre les tiques et doryphores, tout en grattant peu les paillis. En revanche, ses cris d'alerte stridents la rendent incompatible avec un voisinage proche, et elle doit être fixée 3 semaines en volière close pour ne pas s'envoler durablement."
+
+[[questions]]
+id = "elev11-q5"
+kind = "choice"
+prompt = "Quelle caractéristique de construction est vitale dans une volière basse destinée à des cailles du Japon (Coturnix japonica) ?"
+options = [
+  "Installer des perchoirs en bois à 1,50 m de hauteur",
+  "Poser un plafond bas (40–45 cm max) souple (filet tendu ou mousse) pour éviter qu'elles ne se brisent la nuque lors de leur envol vertical réflexe, ainsi qu'un grillage fin ≤ 10×10 mm anti-rats/belettes",
+  "Creuser une mare profonde de 1 mètre pour la baignade quotidienne",
+  "Ne jamais mettre de cachettes ni de sable afin de les garder calmes"
+]
+correct_index = 1
+explanation = "Effrayée, la caille décolle à la verticale comme une fusée : un toit rigide à mi-hauteur est souvent mortel ! Un plafond bas souple (40–45 cm) ou très haut (≥ 1,80 m) avec cachettes, bain de poussière et maille ≤ 10 mm garantit leur sécurité."
+
+[[questions]]
+id = "elev11-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : La colombine (fiente de pigeon) est tellement douce qu'il est conseillé de l'épandre fraîche directement au pied des jeunes semis de laitues."
+answer = false
+explanation = "Faux ! La colombine est l'un des engrais animaux les plus concentrés (3–5 % d'azote N, riche en acide urique) : fraîche, elle brûle les racines et pose un risque sanitaire. Elle doit IMPÉRATIVEMENT être mélangée à 3–4 volumes de carbone et compostée à chaud pendant 4 à 6 mois."
+
+[[questions]]
+id = "elev11-q7"
+kind = "choice"
+image = "volailles-rustiques-oies-patou.webp"
+prompt = "Quelle différence fondamentale sépare un chien de CONDUITE (Border Collie) d'un chien de PROTECTION de troupeau (Montagne des Pyrénées / Patou) ?"
+options = [
+  "Aucune : les deux races peuvent indifféremment rassembler les brebis au sifflet et vivre seuls la nuit contre les loups",
+  "Le chien de conduite utilise un instinct de prédation canalisé sous ordres humains pour déplacer le troupeau ; le chien de protection inhibe toute prédation, s'imprègne dès 8–10 semaines au troupeau et le défend en autonomie 24 h/24",
+  "Le chien de protection bénéficie d'une immunité juridique totale en cas de morsure d'un randonneur",
+  "Le chien de protection coûte moins de 200 €/an et convient parfaitement sur 500 m² en lotissement"
+]
+correct_index = 1
+explanation = "Ce sont deux sélections génétiques opposées ! Le CPT vit 24 h/24 avec le troupeau dès 8–10 semaines, agit en autonomie (efficacité vers 18–24 mois), coûte 1 200–1 800 €/an et engage la pleine responsabilité civile de son propriétaire (art. 1243 Code civil)."
+
+[[questions]]
+id = "elev11-q8"
+kind = "order"
+prompt = "Classez dans le bon ordre chronologique les 4 étapes clés pour réussir la mise en place d'un chien de protection de troupeau (CPT) :"
+steps = [
+  "Vérifier l'adéquation du site (surface ≥ 1 ha, voisinage éloigné, clôtures fiables, extension RC Pro agricole et budget 1 200–1 800 €/an)",
+  "Choisir un chiot issu d'une vraie lignée de travail (parents vivant au troupeau) et l'introduire dès 8–10 semaines en parc fermé avec quelques brebis calmes",
+  "Encadrer strictement son adolescence (6–18 mois) pour corriger tout jeu brutal, travailler sa socialisation calme aux promeneurs et poser les panneaux de signalisation",
+  "Le laisser exercer sa pleine autonomie dissuasive au troupeau à sa maturité comportementale (18–24 mois)"
+]
+explanation = "Un chien de protection fiable ne s'improvise pas : lignée de travail, imprégnation précoce au troupeau (pas sur le canapé !), surveillance patiente de l'adolescence et prévention juridique/randonneurs sont indissociables."

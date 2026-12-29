@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 530px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 530px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="530">
+<svg viewBox="0 0 1140 530" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="530" fill="url(#paper-bg)"/>
+  
+  <!-- Left: Wood-fired Bread Oven Proportions (63% rule) + Descending Temperature Curve -->
+  <rect x="18" y="18" width="560" height="494" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <!-- Oven cross-section top half -->
+  <path d="M 62 214 A 120 112 0 0 1 302 214 Z" fill="#C49A6C" stroke="#5D4126" stroke-width="2.5"/>
+  <path d="M 88 214 A 94 86 0 0 1 276 214 Z" fill="#FAF0D9" stroke="#8C6239" stroke-width="2"/>
+  <!-- Door height 63% of dome height -->
+  <path d="M 276 214 L 326 214 L 326 160 A 26 26 0 0 0 276 160 Z" fill="#EFE5D6" stroke="#5D4126" stroke-width="2"/>
+  <!-- Flue outside door -->
+  <rect x="294" y="76" width="24" height="68" fill="#8C7A64" stroke="#2D241C" stroke-width="1.8"/>
+  <!-- Sole + insulation -->
+  <rect x="52" y="214" width="286" height="18" fill="#A63F2B" stroke="#5D4126" stroke-width="1.5"/>
+  <rect x="52" y="232" width="286" height="20" fill="#B8C4B8" stroke="#5D4F42" stroke-width="1.3"/>
+  <!-- Dimensions -->
+  <line x1="182" y1="128" x2="182" y2="214" stroke="#A63F2B" stroke-width="2" marker-start="url(#arr-terra)" marker-end="url(#arr-terra)"/>
+  <text x="174" y="176" text-anchor="end" class="serif" font-size="14" font-weight="700" fill="#7D2919">H voûte</text>
+  <line x1="340" y1="160" x2="340" y2="214" stroke="#2F5938" stroke-width="2" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+  <text x="348" y="191" class="serif" font-size="14" font-weight="700" fill="#26482B">Porte = 63 % H</text>
+  <text x="348" y="209" class="sans" font-size="12" fill="#2F5938">(tirage optimal !)</text>
+  <text x="458" y="114" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#5D4F42">Pyrolyse blanche</text>
+  <text x="458" y="132" text-anchor="middle" class="sans" font-size="12" fill="#A63F2B">≈ 350–400 °C</text>
+  <text x="195" y="246" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#2D241C">Isolant sous sole (vermiculite / verre cellulaire)</text>
+
+  <!-- Descending heat curve bottom half -->
+  <text x="298" y="284" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Chaleur tombante : 5 fournées pour 1 seule chauffe</text>
+  <line x1="62" y1="462" x2="554" y2="462" stroke="#8C7A64" stroke-width="1.6"/>
+  <line x1="62" y1="304" x2="62" y2="462" stroke="#8C7A64" stroke-width="1.6"/>
+  <path d="M 74 316 C 140 342, 230 374, 340 402 C 420 422, 490 438, 540 448" fill="none" stroke="#A63F2B" stroke-width="3.2"/>
+  <circle cx="88" cy="322" r="5" fill="#A63F2B"/><text x="98" y="316" class="sans" font-size="12" font-weight="700" fill="#7D2919">350 °C Pizzas</text>
+  <circle cx="195" cy="360" r="5" fill="#B67A22"/><text x="206" y="352" class="sans" font-size="12" font-weight="700" fill="#7A4F10">250 °C Pains</text>
+  <circle cx="305" cy="392" r="5" fill="#B67A22"/><text x="315" y="384" class="sans" font-size="12" font-weight="700" fill="#7A4F10">190 °C Tartes</text>
+  <circle cx="415" cy="422" r="5" fill="#2F5938"/><text x="415" y="408" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#26482B">140 °C Rôtis</text>
+  <circle cx="520" cy="444" r="5" fill="#3B5F7A"/><text x="508" y="484" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#25435A">70 °C Séchage fruits</text>
+  <text x="120" y="484" class="sans" font-size="12" fill="#5D4F42">t = 0 h (décendrage)</text>
+  <text x="310" y="484" class="sans" font-size="12" fill="#5D4F42">+2 h → +6 h</text>
+
+  <!-- Right: Cold Smoker Architecture + Shoyu/Malt/Coffee -->
+  <rect x="596" y="18" width="526" height="278" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="859" y="46" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#25435A">Fumage sûr : froid (&lt; 25 °C) vs chaud (60–85 °C)</text>
+  <!-- Remote firebox -->
+  <rect x="620" y="176" width="96" height="72" rx="6" fill="#C86752" stroke="#7D2919" stroke-width="2"/>
+  <text x="668" y="206" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#FFF">Boîte à feu</text>
+  <text x="668" y="226" text-anchor="middle" class="sans" font-size="11.5" fill="#FAF0D9">Sciure hêtre</text>
+  <!-- Cooling pipe 1.5-2m -->
+  <path d="M 716 204 L 832 178" stroke="#5D4F42" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 716 204 L 832 178" stroke="#D5CAB7" stroke-width="6" stroke-linecap="round"/>
+  <text x="774" y="164" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#25435A">Tuyau 1,5–2 m</text>
+  <text x="774" y="222" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">Refroidit + piège HAP</text>
+  <!-- Smoking chamber -->
+  <rect x="832" y="84" width="120" height="164" rx="6" fill="#EFE5D6" stroke="#5D4126" stroke-width="2"/>
+  <line x1="846" y1="114" x2="938" y2="114" stroke="#5D4126" stroke-width="2.5"/>
+  <ellipse cx="876" cy="144" rx="14" ry="26" fill="#A63F2B" opacity="0.85"/>
+  <ellipse cx="912" cy="144" rx="14" ry="26" fill="#C48F44" opacity="0.85"/>
+  <text x="892" y="202" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">15–22 °C</text>
+  <text x="892" y="222" text-anchor="middle" class="sans" font-size="11.5" fill="#2F5938">Fumée bleue fine</text>
+  <!-- Top exhaust -->
+  <path d="M 892 84 L 892 58" stroke="#6A8FA8" stroke-width="2.5" marker-end="url(#arr-slate)"/>
+  <!-- Rules beside smoker -->
+  <text x="968" y="106" class="sans" font-size="12.5" font-weight="700" fill="#2F5938">✓ Bois feuillus secs</text>
+  <text x="968" y="124" class="sans" font-size="11.8">Hêtre, chêne, fruitiers</text>
+  <text x="968" y="152" class="sans" font-size="12.5" font-weight="700" fill="#A63F2B">✗ JAMAIS résineux</text>
+  <text x="968" y="170" class="sans" font-size="11.8">Ni bois peint / palette</text>
+  <text x="968" y="198" class="sans" font-size="12.5" font-weight="700" fill="#7A4F10">✓ Salage + séchage</text>
+  <text x="968" y="216" class="sans" font-size="11.8">Pellicule sèche avant</text>
+  <text x="968" y="244" class="sans" font-size="12" font-weight="700" fill="#25435A">✗ Fumée noire = HAP</text>
+
+  <!-- Bottom Right: Pantry alchemy -->
+  <rect x="596" y="312" width="526" height="200" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="859" y="340" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Alchimie du garde-manger autonome</text>
+  <rect x="614" y="356" width="156" height="138" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="692" y="380" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7A4F10">Shoyu paysan</text>
+  <text x="692" y="402" text-anchor="middle" class="sans" font-size="12">Soja/pois + blé grillé</text>
+  <text x="692" y="422" text-anchor="middle" class="sans" font-size="12">+ Koji + saumure</text>
+  <text x="692" y="442" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#7A4F10">16–18 % sel</text>
+  <text x="692" y="464" text-anchor="middle" class="sans" font-size="12">6–12 mois → pressage</text>
+
+  <rect x="782" y="356" width="156" height="138" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="860" y="380" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">Maltage maison</text>
+  <text x="860" y="402" text-anchor="middle" class="sans" font-size="12">1. Trempage 24–48 h</text>
+  <text x="860" y="422" text-anchor="middle" class="sans" font-size="12">2. Germination 4–5 j</text>
+  <text x="860" y="442" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#2F5938">Amylases actives</text>
+  <text x="860" y="464" text-anchor="middle" class="sans" font-size="12">3. Touraillage 50–80 °C</text>
+
+  <rect x="950" y="356" width="154" height="138" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="1027" y="380" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7D2919">Boissons locales</text>
+  <text x="1027" y="402" text-anchor="middle" class="sans" font-size="12">« Café » : chicorée,</text>
+  <text x="1027" y="422" text-anchor="middle" class="sans" font-size="12">orge, glands torréfiés</text>
+  <text x="1027" y="444" text-anchor="middle" class="sans" font-size="12">« Thé » : feuilles ronce</text>
+  <text x="1027" y="464" text-anchor="middle" class="sans" font-size="12">ou épilobe oxydées</text>
+
+</svg>
+</body>
+</html>

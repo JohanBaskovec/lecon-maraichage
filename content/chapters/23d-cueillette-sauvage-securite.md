@@ -14,6 +14,54 @@ Une identification fiable ne repose **jamais** sur un « air de famille » ni su
 N'essayez jamais de « goûter un petit bout pour vérifier » : certaines toxines végétales (colchicine, coniine, digitaline, œnanthotoxine) agissent à très faible dose, parfois avec un délai de plusieurs heures avant les symptômes graves. Cueillez toujours **feuille par feuille** (jamais par poignées à l'aveugle dans un tapis mêlé d'autres espèces !) et commencez par maîtriser parfaitement 5 à 10 espèces faciles sans aucun sosie dangereux.
 :::
 
+:::cartes id=gestes-cueillette-confusions cols=2
+@titre Les 4 repères visuels vitaux de la cueillette sûre
+@soustitre Trois duos de confusions mortelles à reconnaître au premier coup d'œil sur le terrain, plus le geste exact de lessivage des glands de chêne.
+
+---
+image: carte-cueillette-ail-vs-colchique.webp
+alt: Comparaison botanique côte à côte entre l'ail des ours (feuille souple à pétiole fin individuel et odeur d'ail) et ses sosies mortels sans pétiole ni odeur d'ail, le colchique d'automne et le muguet
+badge: Danger mortel · Printemps
+ton: terracotta
+titre: 1. Ail des ours vs Colchique & Muguet
+meta: Mars–mai · feuille par feuille · pétiole + odeur d'ail
+
+Chaque feuille d'**ail des ours** possède son **pétiole fin individuel**, une face inférieure mate et une franche **odeur d'ail** au froissement. Le **colchique** (feuilles épaisses sans pétiole en cornet, colchicine mortelle) et le **muguet** (2 feuilles coriaces engainantes) n'ont aucune odeur d'ail : lavez vos mains régulièrement car l'odeur d'ail sur les doigts peut masquer un intrus mortel !
+
+---
+image: carte-cueillette-sureau-noir-vs-yeble.webp
+alt: Comparaison visuelle entre le sureau noir arbustif à écorce ligneuse et grappes de baies pendantes vers le sol et le sureau yèble herbacé toxique aux grappes dressées vers le ciel
+badge: Confusion fréquente
+ton: ochre
+titre: 2. Sureau noir vs Sureau yèble (toxique)
+meta: Bois + baies pendantes = noir · herbe + dressées = yèble
+
+Retenez ce moyen mnémotechnique infaillible : **le sureau noir baisse la tête** (arbuste/arbre **ligneux** à écorce liégeuse, étamines jaunes, grappes de baies **pendantes** — toujours à consommer **cuites** !), tandis que **le sureau yèble regarde le ciel** (tiges 100 % **herbacées** mourant l'hiver, odeur fétide, baies **dressées vers le haut**, toxique même cuit).
+
+---
+image: carte-cueillette-apiacees-cigue.webp
+alt: Détail rapproché de la grande ciguë mortelle montrant sa tige creuse parfaitement glabre tachée de pourpre-rougeâtre et ses feuilles finement découpées face aux critères de vigilance des Apiacées
+badge: Danger mortel · Apiacées
+ton: slate
+titre: 3. Apiacées : repérer la grande ciguë
+meta: Tige lisse tachée de pourpre · odeur urine de souris
+
+La **grande ciguë** (*Conium maculatum*, coniine mortelle) se trahit par sa **tige glabre (sans poils) maculée de taches pourpres** à la base et son odeur fétide d'**urine de souris** au froissement. Pour un débutant, appliquez la règle absolue de sécurité : **ne cueillez aucune Apiacée à fleurs blanches** sans identification complète sur tige, feuilles, bractées et odeur !
+
+---
+image: carte-cueillette-glands-lessivage.webp
+alt: Atelier de valorisation des glands de chêne décortiqués puis lessivés en plusieurs bains d'eau chaude renouvelés jusqu'à disparition de la teinte brune amère des tanins
+badge: Geste vivrier · Automne
+ton: forest
+titre: 4. Lessiver les tanins des glands de chêne
+meta: Décortiqués + peau brune retirée · 3–5 bains · eau claire
+
+Les glands crus sont astringents et toxiques à forte dose à cause de leurs **tanins hydrosolubles**. Décortiquez-les, retirez la fine pellicule brune, puis **lessivez-les** soit à chaud (3 à 5 bains d'eau bouillante renouvelée — en plongeant les glands dans l'eau **déjà bouillante** !), soit à froid (eau changée chaque jour 5–8 jours) jusqu'à ce que l'eau reste limpide et la saveur parfaitement douce.
+
+===
+**Règle des 3 critères + sécurité sanitaire** : croisez toujours **feuille + tige/pétiole + fleur/odeur**, consultez le [répertoire complet des plantes sauvages & toxiques](/plantes-sauvages), et **cuisez > 65 °C** les cueillettes basses en zone d'échinococcose alvéolaire !
+:::
+
 ## 2. Les 4 confusions mortelles majeures en France
 
 Avant de cueillir quoi que ce soit hors de votre potager, gravez dans votre mémoire ces **quatre pièges botaniques classiques** :

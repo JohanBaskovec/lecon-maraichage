@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 31.5 — Sécurité incendie, ramonage, OLD & inondations"
+intro = "Huit questions vitales sur la fumisterie DTU 24.1, le ramonage mécanique, le monoxyde de carbone, les classes d'extincteurs, le débroussaillement OLD 50 m et la sécurité face aux crues."
+
+[[questions]]
+id = "sec5-q1"
+kind = "choice"
+image = "securite-incendie-ramonage-old-coupe-feu.webp"
+prompt = "En observant cette maison rurale protégée contre le risque incendie, quel ensemble d'aménagements correspond aux normes DTU 24.1 et OLD ?"
+options = [
+  "Conduit arrêté sous le faîtage, haie de thuyas collée à la façade et tas de bois empilé contre le mur Sud",
+  "Conduit de fumée isolé dépassant le faîtage d'au moins 40 cm, détecteurs fumée (EN 14604) et CO (EN 50291), tas de bois écarté à > 10 m et ceinture débroussaillée OLD de 50 m",
+  "Tuyau simple paroi à 5 cm d'une poutre bois et bûche chimique de ramonage sans jamais passer le hérisson",
+  "Aérations ouvertes sans grillage et arbres formant une voûte continue au-dessus du toit"
+]
+correct_index = 1
+explanation = "Le dépassement de 40 cm au-dessus du faîtage (DTU 24.1), la double détection fumée/CO, l'éloignement des combustibles lourds (> 10 m) et la zone OLD débroussaillée sur 50 m protègent la maison contre le feu intérieur comme extérieur."
+
+[[questions]]
+id = "sec5-q2"
+kind = "choice"
+prompt = "Selon la norme NF DTU 24.1, quelle distance minimale de sécurité doit séparer un conduit de raccordement SIMPLE PAROI de Ø 150 mm (sans écran thermique ventilé) de tout matériau combustible (poutre, lambris, placo non M0/A1) ?"
+options = [
+  "8 cm, comme un conduit isolé double paroi",
+  "15 cm (1 × le diamètre)",
+  "45 cm (règle de 3 × le diamètre nominal, avec un minimum absolu de 37,5 cm)",
+  "Aucune distance si le bois est peint"
+]
+correct_index = 2
+explanation = "Un conduit simple paroi rayonne une forte chaleur : le DTU 24.1 impose 3 × le diamètre nominal (min. 37,5 cm), soit 45 cm pour un Ø 150 mm (contre généralement 8 cm pour un conduit isolé double paroi G80)."
+
+[[questions]]
+id = "sec5-q3"
+kind = "boolean"
+prompt = "Vrai ou Faux : Brûler deux « bûches ramoneuses » chimiques par hiver remplace légalement le ramonage mécanique au hérisson par un professionnel et couvre la maison auprès de l'assurance."
+answer = false
+explanation = "Faux ! Une bûche chimique ne décroche ni le bistre épais ni les nids d'oiseaux, ne vérifie pas l'étanchéité du conduit et n'a aucune valeur légale ni d'assurance. Seul le ramonage mécanique (hérisson nylon sur inox, acier sur brique) avec certificat est reconnu."
+
+[[questions]]
+id = "sec5-q4"
+kind = "choice"
+prompt = "Une poêle ou une friteuse pleine d'huile de cuisson s'enflamme brusquement sur la cuisinière (feu de classe F). Quel geste est sûr et quel geste est mortellement dangereux ?"
+options = [
+  "Jeter aussitôt un grand seau d'eau froide sur les flammes pour les refroidir",
+  "Couper la source de chaleur et étouffer immédiatement la flamme avec un couvercle métallique ou une couverture anti-feu (EN 1869) — JAMAIS d'eau (risque de boule de feu explosive !)",
+  "Souffler très fort puis courir dehors avec la poêle en flammes à bout de bras",
+  "Utiliser un aspirateur de chantier pour aspirer la fumée"
+]
+correct_index = 1
+explanation = "L'eau plus dense coule au fond de l'huile à > 300 °C, se vaporise instantanément (volume × 1 700) et projette une boule de feu dans toute la pièce ! On coupe le feu et on étouffe sous couvercle ou couverture anti-feu."
+
+[[questions]]
+id = "sec5-q5"
+kind = "choice"
+prompt = "Dans un conduit tubé en inox, quelle combinaison d'habitudes provoque la formation rapide de bistre inflammable — et quel réflexe est interdit si un feu de cheminée éclate ?"
+options = [
+  "Brûler du bois sec (< 20 %) à feu vif ; en cas de feu, appeler le 18",
+  "Brûler du bois humide (> 20 %) au ralenti (« feu couvé ») ; en cas de feu de cheminée, ne JAMAIS verser d'eau dans le foyer ou le conduit (explosion de vapeur qui éclate le boisseau !)",
+  "Utiliser un hérisson nylon lors du ramonage ; en cas de feu, fermer les arrivées d'air",
+  "Avoir une prise d'air extérieure dédiée sur le poêle"
+]
+correct_index = 1
+explanation = "Bois humide + feu couvé refroidissent les fumées et condensent les goudrons en bistre inflammable vers 400 °C. Si le conduit s'embrase, on ferme l'air, on évacue et on appelle le 18/112 — JAMAIS d'eau dedans !"
+
+[[questions]]
+id = "sec5-q6"
+kind = "choice"
+prompt = "En zone exposée aux feux de forêt soumise à l'Obligation Légale de Débroussaillement (OLD), que devez-vous faire autour de votre maison — et comment réagir si un feu arrive déjà sur la route enfumée ?"
+options = [
+  "Débroussailler 50 m autour des bâtiments + 10 m des voies d'accès (couper continuités horizontale et verticale, élaguer à 2 m, écarter tas de bois et cyprès > 10 m) ; si la route est enfumée, se CONFINER dans la maison maçonnée volets fermés plutôt que fuir en voiture !",
+  "Couper uniquement les herbes à 2 m de la porte et garder la voiture prête pour traverser le mur de fumée au dernier moment",
+  "Planter une haie dense de thuyas et cyprès collée aux façades pour faire écran coupe-vent",
+  "Laisser les bouches d'aération grandes ouvertes sans grillage pour évacuer la chaleur"
+]
+correct_index = 0
+explanation = "L'OLD (50 m autour du bâti + 10 m des accès, houppiers espacés de 3 m, élagage 2 m, zéro tas de bois/résineux à < 10 m, grillage anti-brandons ≤ 2 mm) protège le bâti. Si le feu est déjà là, la voiture dans la fumée est un piège mortel : on se confine en maison maçonnée !"
+
+[[questions]]
+id = "sec5-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Lors d'une crue éclair, un gros SUV ou un utilitaire lourd peut traverser sans risque une route recouverte de 40 cm d'eau en mouvement rapide."
+answer = false
+explanation = "Faux et mortel ! Dès 30 cm d'eau en mouvement, même une voiture lourde flotte, perd toute adhérence et se fait emporter (première cause de décès lors des crues en France). On ne traverse JAMAIS une route inondée, ni à pied ni en voiture !"
+
+[[questions]]
+id = "sec5-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre logique les 4 étapes annuelles de sécurisation d'une maison rurale contre l'incendie, le CO et les feux de végétation :"
+steps = [
+  "Vérifier son exposition officielle (Géorisques, PPRI, zone OLD) et mettre en conformité distances au feu DTU 24.1, arrivée d'air frais et grillages anti-brandons (≤ 2 mm)",
+  "Réaliser au printemps le débroussaillement OLD (50 m bâti + 10 m accès, élagage 2 m) et écarter tas de bois et haies résineuses à > 10 m des murs",
+  "Vider les gouttières avant l'été, vérifier les extincteurs (ABF / couverture anti-feu) et stocker du bois sec (≤ 20 % d'humidité, 18–24 mois de séchage)",
+  "Faire effectuer le ramonage mécanique certifié avant la saison de chauffe (hérisson nylon sur inox) et tester les détecteurs de fumée (EN 14604) et de CO (EN 50291)"
+]
+explanation = "Connaître ses risques réglementaires, préparer la ceinture extérieure au printemps, sécuriser combustibles et moyens d'extinction avant l'été, puis ramoner et tester DAAF/CO avant l'hiver assurent une protection complète toute l'année."

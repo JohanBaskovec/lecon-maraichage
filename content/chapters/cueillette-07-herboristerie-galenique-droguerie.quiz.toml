@@ -1,0 +1,95 @@
+title = "Contrôle du chapitre 27.7 — Herboristerie galénique, interactions pharmacologiques & droguerie chimique maison"
+intro = "Huit questions rigoureuses pour choisir le bon solvant d'extraction végétale, prévenir les interactions médicamenteuses graves et utiliser les 6 bases de droguerie sans neutralisation ni danger chimique."
+
+[[questions]]
+id = "cueil7-q1"
+kind = "choice"
+image = "herboristerie-galenique-droguerie-naturelle.webp"
+prompt = "Pourquoi la teinture mère hydro-alcoolique (éthanol alimentaire + eau) extrait-elle et conserve-t-elle des principes actifs qu'une simple tisane à l'eau chaude ne récupère pas ?"
+options = [
+  "Parce que l'alcool dissout mieux les mucilages purs que l'eau froide",
+  "Parce que l'éthanol (C₂H₅OH) est un solvant amphiphile capable de dissoudre à la fois les molécules polaires et les composés peu solubles dans l'eau (résines, terpènes, certains alcaloïdes), tout en assurant une conservation de 3 à 5 ans dès 30°",
+  "Parce que la teinture mère doit toujours être préparée avec de l'alcool ménager dénaturé à 90°",
+  "Parce que l'alcool détruit systématiquement toute toxicité des plantes médicinales"
+]
+correct_index = 1
+explanation = "La molécule d'éthanol (alimentaire non dénaturé uniquement !) possède une extrémité polaire (−OH) et une chaîne apolaire : elle offre le spectre d'extraction le plus large (ratios classiques 1:5 plante sèche ou 1:2 plante fraîche) et protège l'extrait pendant 3 à 5 ans en verre ambré."
+
+[[questions]]
+id = "cueil7-q2"
+kind = "choice"
+prompt = "Quelle méthode d'extraction aqueuse est la plus adaptée pour extraire les mucilages adoucissants de la racine de guimauve (Althaea officinalis) ou des fleurs de mauve sans les dégrader ?"
+options = [
+  "Une ébullition vigoureuse de 45 minutes à découvert",
+  "Une macération dans l'eau froide (15–20 °C) pendant 4 à 12 heures",
+  "Une macération dans de l'alcool pur à 90°",
+  "Une distillation à la vapeur sous haute pression"
+]
+correct_index = 1
+explanation = "Les mucilages sont des polysaccharides hydrosolubles fragiles qui se dégradent ou gélifient mal à ébullition et précipitent dans l'alcool fort : la macération aqueuse à froid (4–12 h) est la galénique idéale."
+
+[[questions]]
+id = "cueil7-q3"
+kind = "choice"
+prompt = "Pourquoi le millepertuis perforé (Hypericum perforatum) pris par voie interne représente-t-il un danger pharmacologique majeur pour les personnes sous traitement médical ?"
+options = [
+  "Il provoque uniquement une légère somnolence sans aucune interaction médicamenteuse",
+  "C'est un puissant inducteur enzymatique hépatique (CYP450) capable d'accélérer l'élimination et d'annuler l'efficacité de médicaments vitaux : pilule contraceptive, anticoagulants oraux, antirejets de greffe, antirétroviraux…",
+  "Il contient de la caféine à haute dose interdite en France",
+  "Il transforme le vinaigre de cidre en acide chlorhydrique dans l'estomac"
+]
+correct_index = 1
+explanation = "L'hyperforine du millepertuis active fortement les cytochromes hépatiques (CYP3A4/CYP2C9) et la P-gp : elle peut entraîner des grossesses sous pilule, un rejet de greffe ou des thromboses sous anticoagulants ! De plus, l'hypéricine est photosensibilisante."
+
+[[questions]]
+id = "cueil7-q4"
+kind = "choice"
+prompt = "Quelle règle stricte de sécurité s'applique à la consoude officinale (Symphytum officinale) et à la bourrache (Borago officinalis) en raison de leurs alcaloïdes pyrrolizidiniques (AP) ?"
+options = [
+  "Les consommer chaque matin en tisane prolongée pour renforcer le foie",
+  "Usage STRICTEMENT EXTERNE (cataplasme/macérât court) sur peau INTACTE uniquement — jamais en tisane, jamais en teinture interne ni sur plaie ouverte, à cause de leur hépatotoxicité et cancérogénicité !",
+  "Les réserver exclusivement aux femmes enceintes et aux nourrissons",
+  "Les faire bouillir 5 minutes suffit à rendre les alcaloïdes totalement inoffensifs par voie interne"
+]
+correct_index = 1
+explanation = "Les alcaloïdes pyrrolizidiniques insaturés de la consoude et de la bourrache sont toxiques pour le foie (maladie veino-occlusive) et ne sont pas détruits par l'infusion : usage externe court sur peau intacte exclusivement !"
+
+[[questions]]
+id = "cueil7-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un oxymel maison (macération de plantes dans du vinaigre de cidre et du miel cru) constitue un remède sans alcool idéal pour un nourrisson de 8 mois."
+answer = false
+explanation = "Faux ! Même si l'oxymel ne contient pas d'alcool, il contient du MIEL — qui est STRICTEMENT INTERDIT chez tout enfant de moins d'un an en raison du risque grave de botulisme infantile (spores de Clostridium botulinum)."
+
+[[questions]]
+id = "cueil7-q6"
+kind = "choice"
+image = "herboristerie-galenique-droguerie-naturelle.webp"
+prompt = "Que se passe-t-il chimiquement lorsque vous mélangez du vinaigre blanc (CH₃COOH) et du bicarbonate de sodium (NaHCO₃) dans un flacon pulvérisateur pour préparer un spray nettoyant ?"
+options = [
+  "On crée un super-dégraissant alcalin trois fois plus puissant que les cristaux de soude",
+  "L'acide et la base se neutralisent en dégageant du CO₂ gazeux : il ne reste dans le flacon que de l'eau contenant de l'acétate de sodium peu actif, ayant perdu à la fois le pouvoir détartrant du vinaigre et l'action du bicarbonate",
+  "On fabrique automatiquement du percarbonate de sodium blanchissant",
+  "On obtient du savon noir potassique pur"
+]
+correct_index = 1
+explanation = "CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂ ↑ : c'est une simple neutralisation acide-base ! En droguerie rationnelle, on travaille en deux temps séparés : dégraisser en milieu basique (savon noir / cristaux de soude), rincer, puis détartrer séparément en milieu acide (vinaigre / acide citrique)."
+
+[[questions]]
+id = "cueil7-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Mélanger de l'eau de Javel (NaClO) avec du vinaigre blanc, de l'acide citrique ou un détartrant WC acide provoque un dégagement immédiat de dichlore gazeux (Cl₂), potentiellement mortel par œdème pulmonaire."
+answer = true
+explanation = "Vrai ! NaClO + acide libère instantanément du dichlore (Cl₂), gaz jaune-vert suffocant et corrosif pour les poumons. Ne mélangez JAMAIS la Javel avec aucun acide (ni ammoniaque, ni eau chaude) — ou remplacez-la par le percarbonate de sodium sans chlore !"
+
+[[questions]]
+id = "cueil7-q8"
+kind = "order"
+prompt = "Classez ces 4 bases de droguerie ménagère du pH le plus ACIDE (le plus bas) au pH le plus BASIQUE / alcalin (le plus élevé) :"
+steps = [
+  "Acide citrique en solution (C₆H₈O₇, pH ≈ 2,0–2,5 — détartrant puissant sans odeur)",
+  "Vinaigre blanc ménager 8–10° (CH₃COOH, pH ≈ 2,4–2,8 — détartrant courant)",
+  "Bicarbonate de sodium (NaHCO₃, pH ≈ 8,3–8,5 — abrasif très doux et désodorisant)",
+  "Cristaux de soude (Na₂CO₃, pH ≈ 11,2–11,5 — dégraissant fort, port de gants recommandé)"
+]
+explanation = "Connaître l'échelle de pH permet de choisir l'outil exact sans gaspiller ni abîmer : les acides (pH 2–3) dissolvent le tartre calcaire CaCO₃ ; les bases (pH 8,5–11,5) dégraissent, désodorisent et saponifient les graisses cuites."

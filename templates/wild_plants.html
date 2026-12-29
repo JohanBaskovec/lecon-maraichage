@@ -4,10 +4,10 @@
 <section class="section crops-page wild-plants-page" id="wild-plants-root">
   <div class="container">
     <header class="page-intro">
-      <p class="eyebrow">Cueillette prudente &amp; ethnobotanique • Alimentation, soin &amp; artisanat</p>
-      <h1>Répertoire des {{ wild_plants.len() }} plantes sauvages comestibles &amp; utiles</h1>
+      <p class="eyebrow">Cueillette prudente &amp; ethnobotanique • Alimentation, soin, artisanat &amp; vigilance toxiques</p>
+      <h1>Répertoire des {{ wild_plants.len() }} plantes sauvages comestibles, utiles, toxiques &amp; invasives</h1>
       <p class="section-desc">
-        Feuilles et légumes sauvages, baies et glands, plantes de soin domestique, vannerie, cordage, feu, lessive et teintures végétales : critères d'identification botanique précis, calendrier de récolte, sosies toxiques à connaître et précautions sanitaires.
+        Feuilles et légumes sauvages, baies et glands, plantes de soin domestique, vannerie, feu, lessive, teintures végétales — ainsi que les <strong>12 espèces toxiques, mortelles ou invasives</strong> majeures à savoir reconnaître pour cueillir et jardiner en toute sécurité.
       </p>
     </header>
 
@@ -21,7 +21,7 @@
           <p class="climate-kicker">Assistant de terrain • Cueillir au bon mois et sans risque</p>
           <h2 id="wild-guide-title">Quelle plante sauvage chercher ce mois-ci ?</h2>
           <p class="companion-matrix-sub">
-            Choisissez le mois, votre usage (cuisine, baume, vannerie, feu/lessive) et votre niveau de prudence pour obtenir immédiatement une liste ciblée.
+            Choisissez le mois, votre usage (cuisine, baume, vannerie, feu/lessive ou révision des toxiques/invasives) et votre niveau de prudence pour obtenir immédiatement une liste ciblée.
           </p>
         </div>
         <div class="choice-pills companion-presets" role="group" aria-label="Exemples rapides de recherche">
@@ -31,6 +31,7 @@
           <button type="button" class="pill-btn" data-wild-preset="all,soin,all">Tisanes &amp; baumes</button>
           <button type="button" class="pill-btn" data-wild-preset="all,vannerie,all">Vannerie &amp; cordage</button>
           <button type="button" class="pill-btn" data-wild-preset="all,feu-lessive,all">Feu, lessive &amp; teinture</button>
+          <button type="button" class="pill-btn" data-wild-preset="all,toxiques,all">☠ Réviser les 12 toxiques / invasives</button>
         </div>
       </div>
 
@@ -61,6 +62,7 @@
             <option value="soin">Soin domestique, tisanes &amp; baumes</option>
             <option value="vannerie">Vannerie, plessis &amp; cordage</option>
             <option value="feu-lessive">Feu, lessive, polissage &amp; teinture</option>
+            <option value="toxiques">☠ Reconnaître les plantes toxiques &amp; invasives</option>
           </select>
         </label>
         <label class="lab-field">
@@ -78,7 +80,7 @@
     <div class="crops-toolbar">
       <label class="glossary-search-wrap">
         <span class="sr-only">Rechercher une plante sauvage, un usage ou un sosie toxique</span>
-        <input type="search" id="wild-search" class="glossary-search" placeholder="Chercher une plante, un usage ou un sosie toxique (ex. ortie, ail des ours, muguet, vannerie, lessive, gland, feu…)" autocomplete="off">
+        <input type="search" id="wild-search" class="glossary-search" placeholder="Chercher une plante, un usage ou un sosie toxique (ex. ortie, ail des ours, ciguë, colchique, digitale, berce, ambroisie, renouée…)" autocomplete="off">
       </label>
 
       <div class="crops-filter-row">
@@ -88,6 +90,7 @@
           <button type="button" class="pill-btn" aria-pressed="false" data-wild-cat="fleurs-fruits-graines">Fleurs, baies &amp; noix</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-wild-cat="medicinal-soin">Soin, tisanes &amp; baumes</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-wild-cat="utilitaire-artisanat">Vannerie, feu &amp; artisanat</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-cat="toxiques-et-invasives">☠ Toxiques &amp; invasives (12)</button>
         </div>
 
         <div class="choice-pills" role="group" aria-label="Filtrer par statut de consommation">
@@ -95,6 +98,7 @@
           <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="comestible">Comestible direct</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="cuisson-obligatoire">Cuisson / lessivage requis</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="externe-utilitaire">Usage externe / artisanal</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="toxique">☠ Toxique / Invasive</button>
         </div>
 
         <div class="choice-pills" role="group" aria-label="Filtrer par niveau d'identification">
@@ -111,7 +115,7 @@
     <div class="crops-grid" id="wild-grid">
       {% for p in wild_plants %}
       <article
-        class="crop-card wild-card"
+        class="crop-card wild-card {% if p.edibility == "toxique" %}is-toxic-card{% endif %}"
         id="sauvage-{{ p.slug }}"
         data-wild-slug="{{ p.slug }}"
         data-category="{{ p.category }}"
@@ -128,8 +132,8 @@
           <div>
             <div class="animal-pill-row">
               <span class="crop-family-pill">{{ p.category_label }}</span>
-              <span class="wild-edibility-pill {% if p.edibility == "comestible" %}is-edible{% else if p.edibility == "cuisson-obligatoire" %}is-cook{% else %}is-external{% endif %}">
-                {% if p.edibility == "comestible" %}Comestible{% else if p.edibility == "cuisson-obligatoire" %}Cuisson / traitement{% else %}Externe / utilitaire{% endif %}
+              <span class="wild-edibility-pill {% if p.edibility == "comestible" %}is-edible{% else if p.edibility == "cuisson-obligatoire" %}is-cook{% else if p.edibility == "toxique" %}is-toxic{% else %}is-external{% endif %}">
+                {% if p.edibility == "comestible" %}Comestible{% else if p.edibility == "cuisson-obligatoire" %}Cuisson / traitement{% else if p.edibility == "toxique" %}{% if p.slug == "berce-du-caucase" || p.slug == "ambroisie-armoise" || p.slug == "renouee-du-japon" %}☠ Invasive / Toxique{% else %}☠ Toxique / Mortelle{% endif %}{% else %}Externe / utilitaire{% endif %}
               </span>
             </div>
             <h2>{{ p.name }}</h2>
@@ -142,28 +146,28 @@
 
         <p class="crop-mode"><strong>Statut :</strong> {{ p.edibility_label }}</p>
 
-        <div class="crop-calendar-strip" data-wild-cal="{{ p.slug }}" aria-label="Calendrier annuel de récolte et de floraison">
+        <div class="crop-calendar-strip" data-wild-cal="{{ p.slug }}" aria-label="Calendrier annuel de présence, récolte et floraison">
           <div class="crop-cal-legend">
-            <span><i class="cal-dot is-harvest"></i> Récolte optimale</span>
+            <span><i class="cal-dot is-harvest"></i> {% if p.edibility == "toxique" %}Risque / présence maximale{% else %}Récolte optimale{% endif %}</span>
             <span><i class="cal-dot is-sow"></i> Floraison / repérage</span>
           </div>
           <div class="crop-months-bar" data-wild-months-bar="{{ p.slug }}"></div>
         </div>
 
         <dl class="crop-specs">
-          <div class="spec-wide"><dt>Parties utilisées</dt><dd>{{ p.parts_used }}</dd></div>
+          <div class="spec-wide"><dt>{% if p.edibility == "toxique" %}Usage / gestion{% else %}Parties utilisées{% endif %}</dt><dd>{{ p.parts_used }}</dd></div>
           <div class="spec-wide"><dt>Milieu / habitat</dt><dd>{{ p.habitat }}</dd></div>
         </dl>
 
         <div class="crop-notes">
           <p><strong>Identification (3 critères) :</strong> {{ p.identification_html|safe }}</p>
-          <p><strong>Usages concrets :</strong> {{ p.uses_html|safe }}</p>
-          <p><strong>Préparation &amp; récolte :</strong> {{ p.preparation_html|safe }}</p>
+          <p><strong>{% if p.edibility == "toxique" %}Danger &amp; enjeux :{% else %}Usages concrets :{% endif %}</strong> {{ p.uses_html|safe }}</p>
+          <p><strong>{% if p.edibility == "toxique" %}Conduite à tenir &amp; gestion :{% else %}Préparation &amp; récolte :{% endif %}</strong> {{ p.preparation_html|safe }}</p>
         </div>
 
         <div class="crop-companions">
           <div class="comp-no">
-            <strong>Sosies &amp; confusions :</strong> {% for item in p.toxic_lookalikes %}{% if !loop.first %} · {% endif %}{{ item }}{% endfor %}
+            <strong>{% if p.edibility == "toxique" %}Comestibles souvent confondus :{% else %}Sosies &amp; confusions :{% endif %}</strong> {% for item in p.toxic_lookalikes %}{% if !loop.first %} · {% endif %}{{ item }}{% endfor %}
           </div>
           <div class="wild-safety-note">
             <strong>Sécurité &amp; précautions :</strong> {{ p.safety_warning_html|safe }}

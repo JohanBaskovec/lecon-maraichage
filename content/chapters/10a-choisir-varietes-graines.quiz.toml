@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 10.1 — Variétés, panier de graines et faculté germinative"
-intro = "Cinq questions pour choisir des semences adaptées à votre climat et éviter les semis perdus."
+intro = "Huit questions pratiques pour choisir des semences adaptées à votre climat, décoder les codes de résistances génétiques, conserver vos sachets et éviter les semis perdus."
 
 [[questions]]
 id = "var-q1"
@@ -60,3 +60,36 @@ steps = [
   "Compter les graines germées sur 10 pour décider : semis normal (≥ 8), plus dense (5–7) ou renouvellement (< 5)"
 ]
 explanation = "Simple, gratuit et rigoureux : compter sur 10 graines donne immédiatement le pourcentage germinatif réel avant d'engager une planche entière."
+
+[[questions]]
+id = "var-q6"
+kind = "choice"
+prompt = "Sur une fiche catalogue de laitues d'hiver ou de tomates bio, que signifient les codes « HR: Bl:16–37 » et « IR: Pi » ?"
+options = [
+  "L'altitude minimale de culture et la profondeur de semis en millimètres",
+  "Une résistance élevée (HR) aux races 16 à 37 du mildiou de la laitue (Bremia lactucae) et une résistance intermédiaire (IR) au mildiou de la tomate (Phytophthora infestans)",
+  "Un traitement chimique obligatoire à appliquer deux fois par mois",
+  "La date limite de consommation des légumes après récolte"
+]
+correct_index = 1
+explanation = "HR (High Resistance) et IR (Intermediate Resistance) précisent le niveau de défense génétique face à un pathogène codé (Bl = Bremia de la laitue, Pi = Phytophthora infestans, Fol = fusariose, Px = oïdium)."
+
+[[questions]]
+id = "var-q7"
+kind = "choice"
+prompt = "Selon la règle de Harrington sur la conservation des semences, quel lieu domestique préserve le mieux la durée de vie de vos sachets (jusqu'à 7–10 ans pour tomates et courges) ?"
+options = [
+  "Dans une serre chaude en plein été à 42 °C et 75 % d'humidité",
+  "Dans un bocal hermétique avec sachet dessiccant (silice/riz sec) placé au frais et à l'ombre (10–15 °C, 30–40 % HR : somme T°F + HR% < 100)",
+  "Dans un tiroir ouvert juste au-dessus du four ou d'un radiateur",
+  "Directement au congélateur sur des graines maison encore humides à 12 % d'eau"
+]
+correct_index = 1
+explanation = "La chaleur et l'humidité accélèrent la respiration et la mort de l'embryon : chaque baisse de 5 °C double environ la longévité de la graine ! Un bocal hermétique sec et frais (10–15 °C) est idéal, alors que congeler une graine mal séchée fait éclater ses cellules."
+
+[[questions]]
+id = "var-q8"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour éviter la pénurie en début d'été puis l'avalanche impossible à cuisiner en août, il vaut mieux combiner pour chaque grande culture des variétés précoces, de mi-saison et tardives de garde."
+answer = true
+explanation = "Vrai ! Associer par exemple tomates hâtives (Stupice) + mi-saison (Noire de Crimée) + cerises tardives, ou pommes de terre primeurs + conservation anti-mildiou (Sarpo Mira/Alouette), lisse les récoltes sur toute l'année."

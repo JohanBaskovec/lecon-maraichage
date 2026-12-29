@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 520px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 520px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="520">
+<svg viewBox="0 0 1140 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="520" fill="url(#paper-bg)"/>
+  
+  <!-- Top: Huet River Zonation (Mountain -> Plain) -->
+  <rect x="18" y="18" width="1104" height="236" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="570" y="44" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#25435A">Zonation écologique des rivières (Huet) &amp; Catégories légales</text>
+  <!-- Sloping river profile -->
+  <path d="M 48 86 L 280 128 L 560 158 L 840 176 L 1094 188 L 1094 216 L 48 216 Z" fill="#C4DCEB" stroke="#3B5F7A" stroke-width="2"/>
+  <line x1="300" y1="62" x2="300" y2="236" stroke="#8C7A64" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <line x1="570" y1="62" x2="570" y2="236" stroke="#A63F2B" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="840" y1="62" x2="840" y2="236" stroke="#8C7A64" stroke-width="1.3" stroke-dasharray="4 4"/>
+
+  <text x="174" y="78" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#25435A">Zone à Truite (1ʳᵉ cat.)</text>
+  <text x="174" y="100" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">Eau froide &lt; 18 °C · O₂ max</text>
+  <text x="174" y="198" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#1E3B52">Truite fario · Chabot</text>
+
+  <text x="435" y="78" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#25435A">Zone à Ombre (1ʳᵉ cat.)</text>
+  <text x="435" y="100" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">Courant vif · Graviers</text>
+  <text x="435" y="198" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#1E3B52">Ombre · Vairon · Truite</text>
+
+  <text x="705" y="78" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">Zone à Barbeau (2ᵉ cat.)</text>
+  <text x="705" y="100" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">Pente douce · 18–22 °C</text>
+  <text x="705" y="198" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#26482B">Perche · Chevesne · Brochet</text>
+
+  <text x="967" y="78" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">Zone à Brème / Étang (2ᵉ)</text>
+  <text x="967" y="100" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">Eau lente/calme · 20–26 °C</text>
+  <text x="967" y="198" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#7A4F10">Gardon · Tanche · Carpe · Sandre</text>
+  <text x="570" y="246" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#A63F2B">Limite 1ʳᵉ / 2ᵉ catégorie (dates d'ouverture &amp; mailles strictes · carte FNPF obligatoire)</text>
+
+  <!-- Bottom Left: 4-step Clean Fish Handling (Ikejime & Gutting) -->
+  <rect x="18" y="270" width="600" height="232" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="318" y="298" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#26482B">Chaîne qualité &amp; respect (de la capture à l'assiette)</text>
+  <rect x="36" y="316" width="132" height="164" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="102" y="340" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">1 · Assommer</text>
+  <text x="102" y="366" text-anchor="middle" class="sans" font-size="12">Coup sec nuque</text>
+  <text x="102" y="386" text-anchor="middle" class="sans" font-size="12">ou ikejime</text>
+  <text x="102" y="408" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#2F5938">Zéro agonie</text>
+  <text x="102" y="428" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">(pas d'acide lactique)</text>
+
+  <rect x="180" y="316" width="132" height="164" rx="8" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="246" y="340" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#25435A">2 · Saigner</text>
+  <text x="246" y="366" text-anchor="middle" class="sans" font-size="12">Inciser arcs</text>
+  <text x="246" y="386" text-anchor="middle" class="sans" font-size="12">branchiaux</text>
+  <text x="246" y="408" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#25435A">Chair blanche</text>
+  <text x="246" y="428" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">et goût très fin</text>
+
+  <rect x="324" y="316" width="132" height="164" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="390" y="340" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7A4F10">3 · Éviscérer</text>
+  <text x="390" y="366" text-anchor="middle" class="sans" font-size="12">De l'anus à</text>
+  <text x="390" y="386" text-anchor="middle" class="sans" font-size="12">la gorge sans</text>
+  <text x="390" y="408" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#A63F2B">percer le fiel !</text>
+  <text x="390" y="428" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">Gratter rein/arête</text>
+
+  <rect x="468" y="316" width="132" height="164" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.3"/>
+  <text x="534" y="340" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#2D241C">4 · Froid 0–2 °C</text>
+  <text x="534" y="366" text-anchor="middle" class="sans" font-size="12">Glacière immédiate</text>
+  <text x="534" y="386" text-anchor="middle" class="sans" font-size="12">Consommer 24–48 h</text>
+  <text x="534" y="408" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#2F5938">ou fumage /</text>
+  <text x="534" y="428" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">stérilisation 115 °C</text>
+
+  <!-- Bottom Right: Sanitary Rules (Parasites & PCB) -->
+  <rect x="636" y="270" width="486" height="232" rx="12" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.6"/>
+  <text x="879" y="298" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7D2919">⚠ 3 règles sanitaires vitales en eau douce</text>
+  <text x="658" y="334" class="sans" font-size="13" font-weight="700" fill="#7D2919">1 · Parasites (ténia Diphyllobothrium)</text>
+  <text x="674" y="354" class="sans" font-size="12.5" fill="#2D241C">Cuisson à cœur ≥ 63 °C OU congélation ≥ 24 h à −20 °C avant cru/fumé froid.</text>
+  <text x="658" y="386" class="sans" font-size="13" font-weight="700" fill="#7D2919">2 · Polluants (PCB / Mercure)</text>
+  <text x="674" y="406" class="sans" font-size="12.5" fill="#2D241C">Vérifier arrêtés préfectoraux (grands fleuves) ; préférer jeunes poissons.</text>
+  <text x="658" y="438" class="sans" font-size="13" font-weight="700" fill="#26482B">3 · Écrevisses américaines invasives</text>
+  <text x="674" y="458" class="sans" font-size="12.5" fill="#2D241C">Pêche à la balance utile &amp; autorisée — châtrer et cuire sur place (interdit transport vivant).</text>
+  <text x="658" y="486" class="sans" font-size="12" font-weight="700" fill="#5D4F42">Conserves poisson = pH &gt; 4,6 → autoclave 115–121 °C obligatoire (anti-botulisme).</text>
+
+</svg>
+</body>
+</html>

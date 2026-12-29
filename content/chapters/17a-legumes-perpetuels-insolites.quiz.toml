@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 18.1 — Légumes perpétuels & insolites"
-intro = "Cinq questions pour implanter asperges, artichauts, choux Daubenton, patates douces et topinambours durablement."
+intro = "Huit questions pratiques pour implanter asperges, artichauts, rhubarbe, choux Daubenton, patates douces, yacons, chayottes et topinambours durablement."
 
 [[questions]]
 id = "per-q1"
@@ -61,3 +61,36 @@ kind = "boolean"
 prompt = "Vrai ou Faux : Le chou perpétuel Daubenton se multiplie très facilement par simple bouturage d'un rameau latéral en terre humide et produit des feuilles tendres même au cœur de l'hiver."
 answer = true
 explanation = "Vrai ! Contrairement aux choux annuels, le chou Daubenton ne fleurit presque jamais et se clone en 15 jours par simple bouture de tige."
+
+[[questions]]
+id = "per-q6"
+kind = "choice"
+prompt = "Après la récolte de la patate douce (avant les nuits < 10 °C), quelle étape post-récolte est indispensable pour cicatriser la peau, développer sa saveur sucrée et la conserver 6 mois ?"
+options = [
+  "La laver à grande eau glacée puis la stocker immédiatement au réfrigérateur à 4 °C",
+  "Un « curing » en chaleur humide pendant 7 à 10 jours à 26–30 °C et 85–90 % d'humidité, suivi d'un stockage à 13–15 °C (jamais < 10 °C)",
+  "La laisser sécher en plein vent sec à 5 °C pendant 3 semaines",
+  "La blanchir 5 minutes à l'eau bouillante avant de la mettre en cave"
+]
+correct_index = 1
+explanation = "Le curing (26–30 °C, 85–90 % HR pendant 7–10 j) subérise la peau fragile et convertit une partie de l'amidon en sucres. Ensuite, la patate douce se garde 6 mois à 13–15 °C : sous 10 °C, le froid la fait brunir et pourrir."
+
+[[questions]]
+id = "per-q7"
+kind = "choice"
+prompt = "Pour multiplier la poire de terre (Yacon, Smallanthus sonchifolius) d'une année sur l'autre, quel organe précis faut-il impérativement hiverner hors gel ?"
+options = [
+  "Les grosses racines tubérisées comestibles au goût de poire, qui émettent des bourgeons au printemps",
+  "La souche mère centrale (couronne de rhizomes portant les bourgeons roses), car les racines comestibles ne portent aucun bourgeon",
+  "Les graines récoltées sur les fleurs en juin",
+  "Des boutures de feuilles séchées à l'automne"
+]
+correct_index = 1
+explanation = "Chez le yacon, les grosses racines sucrées consommées en cuisine sont dépourvues de bourgeons et ne peuvent pas repousser : il faut hiverner hors gel (5–8 °C en sable à peine humide) la souche mère centrale à bourgeons roses, puis la diviser au printemps."
+
+[[questions]]
+id = "per-q8"
+kind = "boolean"
+prompt = "Vrai ou Faux : Chez la rhubarbe (Rheum rhabarbarum), les grandes feuilles vertes (limbes) peuvent se cuisiner exactement comme des épinards."
+answer = false
+explanation = "Faux ! Seuls les pétioles (tiges) se consomment : les limbes verts de rhubarbe sont toxiques en raison de leur forte teneur en acide oxalique et sels d'oxalate. On les coupe au jardin pour les utiliser en paillis ou au compost."

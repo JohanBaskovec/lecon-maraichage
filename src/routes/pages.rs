@@ -3,7 +3,7 @@ use crate::auth::current_user;
 use crate::content::{
     escape_json_for_script, AnimalEntry, ChapterPage, ClimateZone, CropEntry, DiagnosticCase,
     DiagnosticCategory, FruitEntry, GlossaryEntry, LexiconMatcher, MemoSheet, ModuleView,
-    MonthGuide, QuizQuestion, WildPlantEntry,
+    MonthGuide, MushroomEntry, QuizQuestion, WildPlantEntry,
 };
 use crate::db::{ChallengeSummary, GardenProfile, User, UserProgress};
 use crate::AppState;
@@ -30,6 +30,7 @@ pub struct AssetLinks {
     pub page_fruits_js: String,
     pub page_animals_js: String,
     pub page_wild_plants_js: String,
+    pub page_mushrooms_js: String,
     pub page_diagnostic_js: String,
     pub page_sheets_js: String,
     pub page_agenda_js: String,
@@ -53,6 +54,7 @@ impl AssetLinks {
             page_fruits_js: asset_url("js/page-fruits.js"),
             page_animals_js: asset_url("js/page-animals.js"),
             page_wild_plants_js: asset_url("js/page-wild-plants.js"),
+            page_mushrooms_js: asset_url("js/page-mushrooms.js"),
             page_diagnostic_js: asset_url("js/page-diagnostic.js"),
             page_sheets_js: asset_url("js/page-sheets.js"),
             page_agenda_js: asset_url("js/page-agenda.js"),
@@ -182,6 +184,11 @@ struct DashboardTemplate<'a> {
     climates: &'a [ClimateZone],
     crops: &'a [CropEntry],
     crops_json: &'a str,
+    fruits_json: &'a str,
+    animals_json: &'a str,
+    wild_plants_json: &'a str,
+    mushrooms_json: &'a str,
+    diagnostics_json: &'a str,
 }
 
 #[derive(Template)]
@@ -276,6 +283,21 @@ struct WildPlantsTemplate<'a> {
 }
 
 #[derive(Template)]
+#[template(path = "mushrooms.html")]
+struct MushroomsTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
+    mushrooms: &'a [MushroomEntry],
+    mushrooms_json: &'a str,
+}
+
+#[derive(Template)]
 #[template(path = "agenda.html")]
 struct AgendaTemplate<'a> {
     page_title: &'a str,
@@ -364,6 +386,11 @@ struct BasesSciencesTemplate<'a> {
     thermique_img_url: String,
     calories_img_url: String,
     conservation_img_url: String,
+    biologie_img_url: String,
+    genetique_img_url: String,
+    cycles_cn_img_url: String,
+    mecanique_img_url: String,
+    hydraulique_img_url: String,
     glossary_count: usize,
 }
 
@@ -388,6 +415,16 @@ struct PremiersGestesTemplate<'a> {
     pincer_img_url: String,
     terreau_img_url: String,
     demarrer_img_url: String,
+    bourgeon_img_url: String,
+    pralinage_img_url: String,
+    affutage_img_url: String,
+    battage_faux_img_url: String,
+    noeuds_img_url: String,
+    scie_img_url: String,
+    vat_img_url: String,
+    percer_img_url: String,
+    etancheite_img_url: String,
+    port_charge_img_url: String,
 }
 
 #[derive(Template)]
@@ -682,7 +719,7 @@ pub async fn crops(State(state): State<AppState>, jar: CookieJar) -> Response {
     let canonical_url = abs_url(&state.config.site_origin, "/legumes");
     render_template(CropsTemplate {
         page_title: "Répertoire des légumes — L'Atelier du Sol Vivant",
-        meta_description: "Quarante-huit fiches culturales illustrées du semis à la conservation, filtrables par mois, famille botanique, difficulté et zone climatique.",
+        meta_description: "Soixante-dix fiches culturales illustrées du semis à la conservation (légumes, aromatiques, céréales, oléagineux et plantes textiles), filtrables par mois, famille et climat.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -701,7 +738,7 @@ pub async fn fruits(State(state): State<AppState>, jar: CookieJar) -> Response {
     let canonical_url = abs_url(&state.config.site_origin, "/fruits");
     render_template(FruitsTemplate {
         page_title: "Répertoire des fruits & du verger — L'Atelier du Sol Vivant",
-        meta_description: "Quarante fiches arboricoles et fruitières illustrées : petits fruits, lianes, arbres à pépins, noyaux, méditerranéens, agrumes et fruits à coque.",
+        meta_description: "Quarante-six fiches arboricoles et fruitières illustrées : petits fruits, lianes, arbres à pépins, noyaux, méditerranéens, agrumes, subtropicaux et fruits à coque.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -720,7 +757,7 @@ pub async fn animals(State(state): State<AppState>, jar: CookieJar) -> Response 
     let canonical_url = abs_url(&state.config.site_origin, "/animaux");
     render_template(AnimalsTemplate {
         page_title: "Répertoire des animaux — L'Atelier du Sol Vivant",
-        meta_description: "Vingt-quatre fiches naturalistes illustrées : basse-cour, ruminants, traction animale, pollinisateurs et faune sauvage alliée du potager bio.",
+        meta_description: "Cinquante-quatre fiches naturalistes illustrées : basse-cour, ruminants, chiens de troupeau, poissons, pollinisateurs, rapaces, auxiliaires, tiques et ravageurs.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -736,8 +773,8 @@ pub async fn wild_plants(State(state): State<AppState>, jar: CookieJar) -> Respo
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     let canonical_url = abs_url(&state.config.site_origin, "/plantes-sauvages");
     render_template(WildPlantsTemplate {
-        page_title: "Répertoire des plantes sauvages comestibles & utiles — L'Atelier du Sol Vivant",
-        meta_description: "Trente-six fiches botaniques illustrées à l'aquarelle : plantes sauvages comestibles, baumes, vannerie, cordage, feu, lessive, teinture et sosies toxiques à éviter.",
+        page_title: "Répertoire des plantes sauvages, utiles & toxiques — L'Atelier du Sol Vivant",
+        meta_description: "Cinquante-et-une fiches botaniques illustrées : plantes sauvages comestibles, baumes, vannerie, cordage, feu, lessive et 12 plantes toxiques mortelles ou invasives à reconnaître.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -749,12 +786,29 @@ pub async fn wild_plants(State(state): State<AppState>, jar: CookieJar) -> Respo
     })
 }
 
+pub async fn mushrooms(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let canonical_url = abs_url(&state.config.site_origin, "/champignons");
+    render_template(MushroomsTemplate {
+        page_title: "Atlas des champignons (comestibles, cultivés & mortels) — L'Atelier du Sol Vivant",
+        meta_description: "Vingt-huit fiches mycologiques illustrées : comestibles sûrs pour débuter, champignons cultivables au potager, espèces d'experts et 8 champignons toxiques ou mortels majeurs.",
+        canonical_url,
+        og_image: abs_url(&state.config.site_origin, "/static/img/champignon-cepe-de-bordeaux.webp"),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "champignons",
+        user,
+        mushrooms: &state.catalog.mushrooms,
+        mushrooms_json: &state.catalog.mushrooms_json,
+    })
+}
+
 pub async fn diagnostic(State(state): State<AppState>, jar: CookieJar) -> Response {
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     let canonical_url = abs_url(&state.config.site_origin, "/diagnostic");
     render_template(DiagnosticTemplate {
-        page_title: "SOS Potager : Diagnostic terrain — L'Atelier du Sol Vivant",
-        meta_description: "Identifiez rapidement maladies, ravageurs, troubles physiologiques et alliés du potager bio grâce à l'assistant guidé et aux planches illustrées.",
+        page_title: "SOS Potager & Ferme : Diagnostic terrain — L'Atelier du Sol Vivant",
+        meta_description: "Identifiez rapidement maladies, ravageurs, carences, troubles d'élevage/ruches et problèmes de sol ou compost grâce à l'assistant guidé et aux 76 planches illustrées.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -771,8 +825,8 @@ pub async fn sheets(State(state): State<AppState>, jar: CookieJar) -> Response {
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     let canonical_url = abs_url(&state.config.site_origin, "/fiches");
     render_template(SheetsTemplate {
-        page_title: "Fiches mémo imprimables — L'Atelier du Sol Vivant",
-        meta_description: "Douze antisèches imprimables de maraîchage bio : 7 familles, semis des 48 cultures, paillis, calendrier climatique, diagnostic, bio-indicatrices, VESS, greffage, PNPP, NPK et pH 4,6.",
+        page_title: "30 fiches mémo imprimables A4 — L'Atelier du Sol Vivant",
+        meta_description: "Trente antisèches imprimables A4 couvrant les 32 modules : maraîchage bio, climat 2050, génétique, verger, vivrier, trésorerie BFR, élevage, pêche, galénique, chaux, BMS et incendie/OLD.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -918,8 +972,8 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
     let canonical_url = abs_url(&state.config.site_origin, "/carnet");
 
     render_template(DashboardTemplate {
-        page_title: "Carnet de bord — L'Atelier du Sol Vivant",
-        meta_description: "Suivez vos chapitres lus, configurez votre profil potager, tenez votre journal de terrain, lancez une révision express et exportez vos données.",
+        page_title: "Carnet de bord, Grainothèque & Flashcards — L'Atelier du Sol Vivant",
+        meta_description: "Suivez vos 150 chapitres, tenez votre grainothèque personnelle et votre carnet de verger, pilotez votre projet d'autonomie et entraînez-vous aux flashcards visuelles.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -944,6 +998,11 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
         climates: &state.catalog.climates,
         crops: &state.catalog.crops,
         crops_json: &state.catalog.crops_json,
+        fruits_json: &state.catalog.fruits_json,
+        animals_json: &state.catalog.animals_json,
+        wild_plants_json: &state.catalog.wild_plants_json,
+        mushrooms_json: &state.catalog.mushrooms_json,
+        diagnostics_json: &state.catalog.diagnostics_json,
     })
 }
 
@@ -990,8 +1049,8 @@ pub async fn challenge(State(state): State<AppState>, jar: CookieJar) -> Respons
     );
     let canonical_url = abs_url(&state.config.site_origin, "/defi");
     render_template(ChallengeTemplate {
-        page_title: "Défi « 12 mois au potager » — L'Atelier du Sol Vivant",
-        meta_description: "Simulateur agronomique de synthèse sur 12 mois : gérez la santé du sol, la réserve d'eau, la biodiversité et vos récoltes face aux aléas climatiques.",
+        page_title: "Simulateur « Défi » (4 scénarios) — L'Atelier du Sol Vivant",
+        meta_description: "Quatre scénarios de synthèse : 12 mois au potager, micro-ferme autonome, maraîchage pro (trésorerie BFR) et 15 jours hors-réseau en gestion de crise.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, "/static/img/chronique-quatre-planches.webp"),
         json_ld: String::new(),
@@ -1007,8 +1066,8 @@ pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Re
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     let canonical_url = abs_url(&state.config.site_origin, "/bases-sciences");
     let tmpl = BasesSciencesTemplate {
-        page_title: "Bases de physique-chimie du jardinier — L'Atelier du Sol Vivant",
-        meta_description: "Rappel illustré et accessible sans prérequis : 11 planches dédiées (ions, pH, humus, roche-mère, molécules végétales, capillarité/osmose, conversions, électricité DC/AC, thermique du bâti, calories vivrières et sécurité pH 4,6/Aw).",
+        page_title: "Bases de sciences du jardinier & de l'autonomie (16 planches) — L'Atelier du Sol Vivant",
+        meta_description: "Rappel illustré sans prérequis en 16 planches : physique-chimie, ions, pH, humus, eau, électricité, thermique, calories, sécurité pH 4,6, biologie cellulaire, génétique de Mendel, cycles C/N, mécanique simple et hydraulique.",
         canonical_url,
         og_image: abs_url(
             &state.config.site_origin,
@@ -1029,6 +1088,11 @@ pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Re
         thermique_img_url: asset_url("img/science-thermique-paroi.webp"),
         calories_img_url: asset_url("img/science-calories-alimentation.webp"),
         conservation_img_url: asset_url("img/science-conservation-ph-aw.webp"),
+        biologie_img_url: asset_url("img/science-biologie-cellule-microbes.webp"),
+        genetique_img_url: asset_url("img/science-genetique-mendel.webp"),
+        cycles_cn_img_url: asset_url("img/science-cycles-carbone-azote.webp"),
+        mecanique_img_url: asset_url("img/science-mecanique-leviers-poulies.webp"),
+        hydraulique_img_url: asset_url("img/science-hydraulique-pression-pertes.webp"),
         glossary_count: state.catalog.glossary.len(),
     };
     match tmpl.render() {
@@ -1039,6 +1103,7 @@ pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Re
                 &state.catalog.fruits,
                 &state.catalog.animals,
                 &state.catalog.wild_plants,
+                &state.catalog.mushrooms,
             );
             Html(matcher.annotate_html(&html, None)).into_response()
         }
@@ -1057,8 +1122,8 @@ pub async fn premiers_gestes(State(state): State<AppState>, jar: CookieJar) -> R
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     let canonical_url = abs_url(&state.config.site_origin, "/premiers-gestes");
     render_template(PremiersGestesTemplate {
-        page_title: "Les 10 gestes fondamentaux & Guide d'achat Jour 1 — L'Atelier du Sol Vivant",
-        meta_description: "Guide illustré sans prérequis pour débuter son potager bio : 10 planches dédiées (semer, plomber, éclaircir, repiquer, sol ressuyé, sarcler, butter, pincer, terreau, démarrer petit), pièges de jardinerie et budgets Année 1.",
+        page_title: "Les 20 gestes fondamentaux (Potager, Verger & Atelier) & Guide Jour 1 — L'Atelier du Sol Vivant",
+        meta_description: "Guide illustré sans prérequis en 20 planches : 10 gestes du potager bio + 10 gestes essentiels du verger et de l'atelier (taille, pralinage, affûtage, faux, nœuds, coupe droite, VAT multimètre, perçage, étanchéité et port de charge).",
         canonical_url,
         og_image: abs_url(
             &state.config.site_origin,
@@ -1078,6 +1143,16 @@ pub async fn premiers_gestes(State(state): State<AppState>, jar: CookieJar) -> R
         pincer_img_url: asset_url("img/geste-pincer-gourmand.webp"),
         terreau_img_url: asset_url("img/geste-terreau-semis-vs-universel.webp"),
         demarrer_img_url: asset_url("img/geste-demarrer-petit-planches.webp"),
+        bourgeon_img_url: asset_url("img/geste-coupe-bourgeon-exterieur.webp"),
+        pralinage_img_url: asset_url("img/geste-pralinage-racines.webp"),
+        affutage_img_url: asset_url("img/geste-affutage-pierre-eau.webp"),
+        battage_faux_img_url: asset_url("img/geste-battage-faux-enclumette.webp"),
+        noeuds_img_url: asset_url("img/geste-noeud-chaise-cabestan.webp"),
+        scie_img_url: asset_url("img/geste-scie-coupe-droite.webp"),
+        vat_img_url: asset_url("img/geste-vat-multimetre.webp"),
+        percer_img_url: asset_url("img/geste-percer-cheviller.webp"),
+        etancheite_img_url: asset_url("img/geste-etancheite-filasse-ptfe.webp"),
+        port_charge_img_url: asset_url("img/geste-port-charge-dos-droit.webp"),
     })
 }
 
@@ -1092,8 +1167,8 @@ pub async fn exam(State(state): State<AppState>, jar: CookieJar) -> Response {
     );
     let canonical_url = abs_url(&state.config.site_origin, "/examen");
     render_template(ExamTemplate {
-        page_title: "Grand Examen Final « Maître du Sol Vivant » — L'Atelier du Sol Vivant",
-        meta_description: "Évaluez votre maîtrise des 32 modules de maraîchage biologique, verger, vivrier, élevage et autonomie sur 32 questions équilibrées et générez votre diplôme imprimable au format A4.",
+        page_title: "Grand Examen Final & Diplômes de Spécialité — L'Atelier du Sol Vivant",
+        meta_description: "Évaluez votre maîtrise des 32 modules et 150 chapitres : mode Express (32 q.), Grand Examen Encyclopédique (64 q.) et 5 diplômes de cycle de spécialité imprimables A4.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -1171,7 +1246,7 @@ pub async fn ateliers(State(state): State<AppState>, jar: CookieJar) -> Response
 
     render_template(AteliersTemplate {
         page_title: "Tous les ateliers & calculateurs interactifs — L'Atelier du Sol Vivant",
-        meta_description: "Index complet et filtrable des 140 ateliers pratiques, simulateurs et calculateurs agronomiques, arboricoles, d'élevage, d'habitat et d'autonomie du cours.",
+        meta_description: "Index complet et filtrable des 159 ateliers pratiques, simulateurs et calculateurs agronomiques, arboricoles, financiers, d'élevage, d'habitat et de sécurité du cours.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -1190,7 +1265,7 @@ pub async fn ressources(State(state): State<AppState>, jar: CookieJar) -> Respon
     let canonical_url = abs_url(&state.config.site_origin, "/ressources");
     render_template(RessourcesTemplate {
         page_title: "Bibliographie, sources scientifiques & réseaux terrain — L'Atelier du Sol Vivant",
-        meta_description: "Ouvrages fondateurs (Coleman, Fortier, Dowding, Leclerc, Soltner), instituts de recherche (INRAE, ITAB, FiBL, GRAB) et réseaux terrain (RENETA, MSV, Atelier Paysan).",
+        meta_description: "Ouvrages fondateurs (Coleman, Fortier, Dowding, Leclerc, Soltner, Lofthouse), instituts de recherche (INRAE, ITAB, FiBL, GRAB) et portails publics (Géoportail, BRGM, Géorisques, FNPF, ADEME).",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -1232,6 +1307,7 @@ pub async fn sitemap_xml(State(state): State<AppState>) -> Response {
         ("/fruits", "0.9"),
         ("/animaux", "0.9"),
         ("/plantes-sauvages", "0.9"),
+        ("/champignons", "0.9"),
         ("/diagnostic", "0.9"),
         ("/bases-sciences", "0.85"),
         ("/glossaire", "0.8"),

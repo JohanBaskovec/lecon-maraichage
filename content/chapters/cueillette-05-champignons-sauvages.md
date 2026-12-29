@@ -34,6 +34,54 @@ Le champignon cueilli n'est que le « fruit » (**carpophore**) d'un vaste **myc
 
 {{schema:champignons-surs-vs-mortels}}
 
+:::cartes id=gestes-mycologie-securite cols=2
+@titre Les 4 réflexes visuels qui écartent 95 % des confusions mortelles
+@soustitre Quatre contrôles anatomiques simples à réaliser systématiquement sur le terrain et à la maison avant toute cuisson.
+
+---
+image: carte-myco-amanite-volve-anneau.webp
+alt: Illustration naturaliste montrant la base entière d'une amanite phalloïde déterrée avec sa volve en sac, son anneau et ses lames blanches libres
+badge: Danger mortel
+ton: terracotta
+titre: 1. Dépister le trio Amanite (base entière !)
+meta: Volve en sac · anneau · lames blanches
+
+Soulevez toujours le pied entier dans la mousse sans jamais le couper au ras du sol : la présence d'une **volve en sac** à la base, d'un **anneau** et de **lames blanches libres** signe la famille des amanites mortelles. Un seul chapeau d'amanite phalloïde ou vireuse suffit à provoquer une hépatite fulminante après 6 à 24 h de latence silencieuse.
+
+---
+image: carte-myco-morille-vs-gyromitre.webp
+alt: Comparaison en coupe verticale d'une vraie morille alvéolée entièrement creuse et d'un gyromitre fausse-morille au chapeau cérébriforme plein
+badge: Sosie printanier
+ton: ochre
+titre: 2. Morille creuse vs Gyromitre mortel
+meta: Coupe verticale · cuisson 15–20 min obligatoire
+
+Fendez systématiquement le champignon en deux dans la longueur : la **vraie morille** porte des alvéoles régulières en nid d'abeille et un intérieur **100 % creux** (à cuire impérativement 15–20 min contre les hémolysines !). Le **gyromitre** (*Gyromitra esculenta*, mortel par gyromitrine) exhibe un chapeau brun-rouge plissé façon cervelle et une chair interne cloisonnée.
+
+---
+image: carte-myco-girolle-vs-clitocybe.webp
+alt: Comparaison sous le chapeau entre les plis épais fourchus décurrents d'une vraie girolle au sol et les vraies lames fines serrées du clitocybe de l'olivier sur souche
+badge: Plis ≠ lames
+ton: forest
+titre: 3. Girolle (plis) vs Clitocybe (lames)
+meta: Au sol · plis fourchus · jamais en touffe sur bois
+
+Retournez toujours vos girolles : la **vraie girolle** pousse au sol et présente des **plis épais, fourchus et décurrents** faisant corps avec la chair. Son sosie toxique sévère, le **clitocybe de l'olivier** (*Omphalotus olearius*), pousse en touffe orangée sur souches ou racines de bois et porte de **vraies lames fines et serrées**.
+
+---
+image: carte-myco-sporee-papier.webp
+alt: Réalisation d'une sporée de champignon en posant un chapeau mûr sous un verre sur une feuille mi-blanche mi-noire pour lire la couleur des spores
+badge: Test de sporée
+ton: slate
+titre: 4. Lire la sporée sur feuille bicolore
+meta: 4 à 8 h sous verre · feuille mi-blanche / mi-noire
+
+Posez un chapeau mûr face fertile en bas sous un verre sur une feuille **mi-blanche / mi-noire** pendant 4 à 8 h : la couleur exacte de la poussière de spores tranche les doutes critiques. Une sporée **rose saumonée** démasque immédiatement l'entolome livide, et une sporée **ocre-rouille** le cortinaire mortel !
+
+===
+**Règle d'or avant la poêle** : au moindre doute sur un seul exemplaire, isolez-le à part du panier d'osier, faites-le valider par une société mycologique ou un pharmacien formé, et photographiez votre panier étalé avant cuisson.
+:::
+
 ## 3. Les 6 groupes comestibles les plus sûrs pour débuter
 
 | Espèce socle | Critères anatomiques fiables | Arbres / milieu | Vigilance ou sosie à éliminer |

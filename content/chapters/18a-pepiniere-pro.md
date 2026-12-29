@@ -28,6 +28,12 @@ Deux unités simples permettent de ne plus jamais rater son éclairage artificie
    - **Jamais 24 h/24 !** Les tomates et solanacées ont impérativement besoin d'au moins **6 à 8 heures de nuit noire** : un éclairage continu désynchronise leur horloge circadienne, surcharge les feuilles en amidon et endommage le photosystème II (répression du gène *CAB-13* / antennes LHCII), provoquant des chloroses et nécroses foliaires sévères.
    - **La loi du carré inverse (l'erreur classique)** : pour une source lumineuse ponctuelle (ampoule ou spot LED), si vous l'éloignez de 20 cm à 60 cm (×3), la lumière reçue par le plant n'est pas divisée par 3… elle est divisée par **9** (et chute encore d'un facteur 3 à 5 avec une longue rampe linéaire) ! Gardez toujours vos barres LED suspendues par chaînette à **15–25 cm** de la cime des feuilles et remontez-les chaque semaine.
 
+:::attention Trois causes d'échec immédiat en pépinière chauffée
+- **Garder 24–26 °C après la levée** : sans soleil d'été, la chaleur de fond fait filer les tiges en 48 h — coupez ou baissez le thermostat dès l'ouverture des cotylédons !
+- **Éclairer 24 h/24** : les Solanacées exigent **6 à 8 h de nuit noire** pour éviter chloroses et nécroses foliaires.
+- **Placer la lampe LED trop haut (`> 40–50 cm`)** : l'intensité lumineuse s'effondre avec la distance ; maintenez toujours vos barres à **15–25 cm** des têtes.
+:::
+
 {{figure:pepiniere-pro-led-plaques.webp|Planche 1 — Banc de pépinière maraîchère : mottes pressées de laitues et plaques alvéolées de poireaux et tomates posées sur table chauffante garnie de sable fin, sous rampe LED blanc neutre suspendue à bonne distance.|Illustration aquarelle d'un banc de pépinière professionnel avec mottes pressées, plaques alvéolées et rampe LED}}
 
 ## 3. Plaques alvéolées, mottes pressées ou godets : quel contenant choisir ?
@@ -49,11 +55,22 @@ Chaque contenant possède un rôle précis en pépinière (voir aussi [Chapitre 
 - **Fertigation bio si les cotylédons jaunissent** : au bout de 4 semaines en petite alvéole, les réserves s'épuisent. Un arrosage hebdomadaire avec un véritable **engrais organique liquide azoté autorisé en AB** (vinasse de betterave ou hydrolysat de protéines dosé selon l'étiquette) corrige efficacement la faim d'azote et redonne un vert soutenu. *(À noter : les biostimulants comme un extrait d'algues, un jus de lombricompost dilué à 10 % ou un purin d'ortie dilué à 5 % — ~20 à 40 mg N/L — soutiennent la vie racinaire mais sont beaucoup trop pauvres en azote pour corriger seuls une vraie carence azotée en alvéole !)*
 - **Le brossage mécanique (thigmomorphogenèse)** : passer doucement la main ou un tube léger sur la cime des jeunes tomates 15 fois chaque matin (ou faire souffler un petit ventilateur oscillant 15 min/heure) simule le vent ! En réaction à ce contact mécanique (**thigmomorphogenèse**, pilotée par les **jasmonates** et l'**éthylène**), la plante renforce ses parois cellulaires (lignine), réduit sa hauteur de **−20 à −30 %** et épaissit sa tige de **+5 à +15 %**, ce qui la rend nettement plus trapue !
 
+:::terrain Le rituel matinal de 30 secondes pour des plants trapus et sains
+Chaque matin en pépinière : (1) passez délicatement la main **15 fois sur la cime** de vos tomates/choux pour simuler le vent ; (2) arrosez uniquement par **sub-irrigation (`2 cm` d'eau tiède à `18 °C` pendant 10 min, puis égouttage)** afin de garder la surface sèche contre fonte des semis et sciarides ; (3) remontez votre rampe LED pour rester à `15–25 cm` des têtes.
+:::
+
 ## 5. Éradiquer les sciarides (mouches du terreau) sans chimie
 
 Ces minuscules moucherons noirs de 2–3 mm qui volettent autour des semis ne sont pas anodins : leurs **larves blanches translucides à tête noire** vivent dans le terreau détrempé et grignotent les fines radicelles des jeunes plants jusqu'à les tuer !
 1. **Assécher la surface entre deux arrosages** : les sciarides ne pondent que dans un terreau constamment humide en surface — privilégiez la **sub-irrigation** et saupoudrez **3 mm de vermiculite, perlite ou sable de rivière lavé sec** sur le dessus des pots (barrière sèche impossible à traverser pour les femelles !).
 2. **Pièges englués jaunes** au ras des plaques pour capturer les adultes dès le premier jour (uniquement en pépinière intérieure/serre fermée — jamais dehors où ils piégeraient les auxiliaires !).
 3. **Arme biologique imparable en cas d'invasion** : un arrosage aux **nématodes auxiliaires *Steinernema feltiae*** (vers microscopiques totalement inoffensifs pour plantes, humains et vers de terre, qui parasitent 95 % des larves de sciarides en 48 h dans un terreau à 15–22 °C — c'est la solution biologique autorisée et disponible en France ; à noter que si la bactérie ***Bacillus thuringiensis* subsp. *israelensis* (Bti)** — et jamais le Btk des chenilles ! — est bien approuvée comme substance active phytosanitaire au niveau européen [souche AM65-52, Règlement UE 2023/999] et utilisée contre les sciarides dans plusieurs pays, elle ne dispose pas d'AMM/EAJ phytosanitaire en **France**, où elle est réservée à l'usage biocide anti-moustiques TP18).
+
+:::retenir Les 4 piliers d'une pépinière professionnelle sans filage
+- **Chaleur pilotée à la sonde** : chauffer le terreau par le bas (`25–28 °C` aubergine/poivron, `22–25 °C` tomate, `16–20 °C` laitue) puis **baisser aussitôt dès la levée**.
+- **Lumière calibrée (DLI)** : viser **`10–14 mol/m²/j`** (`~220 µmol/m²/s` × `15–16 h`, LED blanc neutre à **`15–25 cm`** des têtes) avec **`6–8 h` de nuit noire**.
+- **Contenant & nutrition** : mottes pressées (cernage aérien) ou godets carrés anti-chignon, terreau semis pauvre puis rempotage riche, sub-irrigation tiède et fertigation liquide AB si jaunissement.
+- **Anti-sciarides bio** : surface asséchée sous `3 mm` de sable/perlite sec, pièges jaunes en serre fermée et nématodes ***Steinernema feltiae***.
+:::
 
 {{widget:atelier-pepiniere-pro|Calculateur de pépinière pro : volume de terreau, températures et DLI LED}}

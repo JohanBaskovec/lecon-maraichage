@@ -14,6 +14,54 @@ La matière grasse laitière a une densité inférieure (~0,92) à celle de la p
 - **Pourquoi le lait UHT ou pasteurisé homogénéisé du commerce ne crème pas** : l'homogénéisation industrielle force le lait à très haute pression (150–200 bars) à travers une buse microscopique. Les globules gras sont pulvérisés sous **1 µm** et recouverts de caséines, ce qui ralentit leur remontée d'un facteur 10 à 20 : la crème reste bloquée en suspension stable. Pour faire sa crème et son beurre maison, il faut **impérativement du lait cru fermier ou du lait pasteurisé entier non homogénéisé**.
 - **Écrémage naturel vs écrémeuse centrifuge** : l'écrémage par gravité laisse environ 0,5 à 1 % de matière grasse dans le lait écrémé (idéal pour un fromage blanc savoureux ou la cuisine). À partir de 15 à 20 L de lait par semaine, une **écrémeuse centrifuge** (manuelle à manivelle ou électrique) exploite la force centrifuge pour extraire quasi toute la matière grasse (lait écrémé < 0,1 % MG) en quelques minutes et permet de régler la richesse de la crème (35 à 45 % MG).
 
+:::cartes id=gestes-laiterie-fromage cols=2
+@titre Les 4 gestes fondamentaux de la laiterie fermière
+@soustitre Du lait cru non homogénéisé jusqu'au beurre lavé et au fromage moulé : température exacte, douceur du geste et hygiène irréprochable commandent tout.
+
+---
+image: carte-lait-ecremage-naturel.webp
+alt: Terrine large en grès contenant du lait cru frais reposé au froid dont on prélève délicatement la couche dorée de crème de surface avec une louche plate perforée
+badge: Étape 1 · Gravité
+ton: ochre
+titre: 1. Écrémage naturel au froid
+meta: Lait non homogénéisé · 12–24 h à 4–8 °C · ~10 % crème
+
+Dans une **terrine large et peu profonde**, les globules gras (moins denses que le lactosérum) remontent naturellement en surface en **12 à 24 h au frais**. Prélevez doucement la couche de crème avec une **écrémorette** plate sans brasser le lait écrémé dessous, qui servira aussitôt pour des fromages blancs ou la cuisine.
+
+---
+image: carte-lait-barattage-beurre.webp
+alt: Baratte fermière en verre ouverte laissant apparaître la séparation soudaine des grains de beurre jaune d'or nageant dans le babeurre blanc laiteux, suivie du lavage à l'eau glacée
+badge: Étape 2 · Inversion
+ton: terracotta
+titre: 2. Barattage à température précise
+meta: Crème maturée 12–14 °C · grains taille pois · lavage glacé
+
+Après maturation lactique (12–24 h à 18–20 °C), rafraîchissez impérativement la crème à **12–14 °C** (en été 10–12 °C) : trop chaude, le beurre devient pommade ; trop froide, il refuse de prendre ! Stoppez dès l'apparition de **grains jaune d'or** nageant dans le babeurre, puis **lavez 3 fois à l'eau très froide** jusqu'à eau limpide pour éviter le rancissement.
+
+---
+image: carte-lait-caillage-tranchage.webp
+alt: Tranchage doux en cubes réguliers d'un caillé de lait blanc brillant dans une bassine inox à l'aide d'un grand couteau propre, laissant perler un sérum jaune-vert limpide
+badge: Étape 3 · Coagulation
+ton: forest
+titre: 3. Caillage & tranchage du caillé
+meta: Ferments + présure · 20–32 °C · coupure franche
+
+Un bon caillé offre une **cassure nette** laissant suinter un **sérum jaune-vert translucide** (pas laiteux !). Pour un **fromage frais lactique**, on moule directement sans trancher afin de garder l'humidité ; pour une **tomme pressée**, on tranche délicatement en cubes réguliers (noisette à grain de riz) pour expulser le lactosérum sans casser les protéines.
+
+---
+image: carte-lait-egouttage-moulage.webp
+alt: Moulage à la louche d'un caillé lactique dans des faisselles perforées posées sur grille d'égouttage, puis salage fin et retournement propre
+badge: Étape 4 · Affinage
+ton: slate
+titre: 4. Moulage, égouttage & salage
+meta: Faisselles propres · 12–24 h · sel 1,5–2 % · cave fraîche
+
+Déposez le caillé par fines couches à la louche dans des **faisselles perforées** (ou une toile étamine bouillie) pour ne pas emprisonner de poches de sérum acide. Retournez délicatement après quelques heures, salez au **sel fin non iodé** (~1,5–2 % du poids égoutté) qui règle l'activité de l'eau et la flore de croûte, puis consommez frais ou affinez en cave humide (10–13 °C, 80–85 % HR).
+
+===
+**Hygiène laitière non négociable** : utilisez du matériel **inox ou verre parfaitement lavé et ébouillanté**, refroidissez le lait rapidement après traite et gardez en tête que le **lait cru** est déconseillé aux femmes enceintes, jeunes enfants (< 5 ans) et personnes immunodéprimées.
+:::
+
 ## 2. Maturation de la crème et physique du barattage du beurre
 
 On peut baratter de la crème douce fraîchement écrémée (beurre de crème douce, très fin et neutre), mais la grande tradition fermière passe par une **maturation biologique** avant le barattage.

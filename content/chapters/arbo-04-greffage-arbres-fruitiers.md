@@ -57,6 +57,54 @@ Le secret absolu est le **décalage végétatif** : **le porte-greffe doit être
 
 Quatre techniques éprouvées suffisent pour couvrir **100 % des situations** au verger, du petit semis d'un an au vieux pommier centenaire.
 
+:::cartes id=gestes-greffage-ligneux cols=2
+@titre Les 4 grandes greffes fruitières : repères visuels et diamètres
+@soustitre Choisissez la technique selon la saison et le diamètre du porte-greffe, en alignant toujours les couches vertes de cambium.
+
+---
+image: carte-greffe-fente-simple.webp
+alt: Illustration botanique d'une greffe en fente simple montrant le greffon taillé en double biseau inséré dans la fente du porte-greffe avec alignement précis des cambiums
+badge: Débutant · Printemps
+ton: forest
+titre: 1. Greffe en fente (simple ou double)
+meta: Févr.–avr. · porte-greffe Ø 1,5–5 cm · bois dormant
+
+La plus tolérante pour démarrer : on fend verticalement le porte-greffe sur **3–4 cm** et on y glisse un greffon taillé en double biseau plat. Alignez avec rigueur la fine couche vert pomme du **cambium** (pas l'écorce externe plus épaisse !), ligaturez ferme puis mastiquez toutes les coupes.
+
+---
+image: carte-greffe-couronne.webp
+alt: Illustration d'une greffe en couronne sur gros tronc fruitier avec greffons taillés en biseau simple glissés entre bois et écorce décollée par la sève
+badge: Surgreffage · Sève
+ton: ochre
+titre: 2. Greffe en couronne (gros sujets)
+meta: Avr.–mai · porte-greffe Ø 4–15 cm · écorce qui se décolle
+
+Idéale pour **surgreffer un vieil arbre** ou un franc trop gros pour être fendu : on profite de la pleine montée de sève printanière pour soulever l'écorce sans la fendre et glisser 2 à 4 greffons en biseau simple contre l'aubier. Le contact cambial est maximal et la reprise spectaculaire avec un greffon resté bien dormant au frais.
+
+---
+image: carte-greffe-anglaise-compliquee.webp
+alt: Détail anatomique d'une greffe anglaise compliquée montrant les deux biseaux longs identiques fendus en languette qui s'emboîtent solidement l'un dans l'autre
+badge: Pépinière · Précision
+ton: slate
+titre: 3. Greffe anglaise compliquée
+meta: Mars–avr. · même Ø (6–15 mm) · soudure ultra-solide
+
+Technique reine des pépiniéristes lorsque porte-greffe et greffon ont exactement le **même diamètre** : on coupe deux biseaux longs identiques (**3–4 cm**) fendus d'une encoche au tiers supérieur qui s'emboîtent en **languettes autobloquantes**. Elle multiplie la surface de contact cambial et forme un bourrelet quasi invisible.
+
+---
+image: carte-greffe-ecusson-ete.webp
+alt: Greffe en écusson à œil dormant en août montrant l'incision en T sur l'écorce du porte-greffe et l'insertion d'un seul bourgeon ligaturé œil libre
+badge: Été · Œil dormant
+ton: terracotta
+titre: 4. Greffe en écusson à œil dormant
+meta: Juil.–sept. · 1 seul bourgeon · pêcher, cerisier, rosiers
+
+Indispensable pour les **fruits à noyaux** (pêcher, abricotier, cerisier) qui réussissent mal en fente : on glisse un seul bourgeon prélevé avec une fine écaille d'écorce dans une incision en **« T »** pratiquée sur un jeune porte-greffe en sève. L'écusson se soude en 3 semaines sans débourrer, passe l'hiver en dormance et démarre en flèche au printemps suivant.
+
+===
+**Règle absolue du greffeur** : utilisez toujours une **lame rasoir désinfectée** à l'alcool à 70°, respectez le **décalage végétatif** (porte-greffe réveillé, greffon dormant pour les greffes de printemps) et étiquetez durablement chaque arbre !
+:::
+
 ### 1. La greffe en fente (simple ou double) — *Février à avril*
 *La plus simple et la plus tolérante pour débuter* (pommier, poirier, prunier ; porte-greffe de **1,5 à 5 cm de diamètre**).
 

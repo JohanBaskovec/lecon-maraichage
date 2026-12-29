@@ -34,6 +34,10 @@ Sous serre, l'ennemi n° 1 n'est pas le froid, mais **la condensation (> 85 % d'
   2. **Arrosez exclusivement le matin au pied** (goutte-à-goutte ou arrosoir sans pomme), jamais le soir : la surface du sol doit être sèche avant la tombée de la nuit.
   3. **Refermez 1 heure avant le coucher du soleil** au printemps et en automne pour emprisonner les dernières calories dans le sol.
 
+:::terrain La routine météo de 2 minutes qui sauve 90 % des cultures sous tunnel
+Suspendez un **thermomètre-hygromètre mini-maxi** au centre du tunnel à hauteur des têtes de plants (à l'ombre d'un petit carton blanc). Entre mars et mai, ouvrez dès **8 h–9 h** pour faire chuter l'hygrométrie sous **75 %**, arrosez au pied le matin, et refermez **1 h avant le coucher du soleil** pour charger la masse thermique du sol pour la nuit.
+:::
+
 {{figure:serre-tunnel-aeration.webp|Planche 2 — Pilotage d'une serre froide : côtés relevés par manivelle pour une ventilation douce, tomates palissées en hauteur sur ficelles, goutte-à-goutte au pied sur paillis clair, et petits arceaux prêts pour la double couverture hivernale P17.|Illustration aquarelle d'un intérieur de serre tunnel maraîchère aérée avec côtés relevés et culture de tomates sur ficelles}}
 
 ## 3. Survivre aux canicules (> 32–35 °C) : sauver la pollinisation
@@ -46,6 +50,12 @@ Dès que la température sous tunnel atteint **32 à 35 °C** pendant plusieurs 
 1. **Ombrage par l'EXTÉRIEUR** : posez un filet d'ombrage 35–45 % *au-dessus* de la bâche (jamais à l'intérieur : une fois le rayonnement solaire passé dans la serre, la chaleur y reste piégée !) ou pulvérisez du **blanc horticole d'ombrage** (craie formulée avec un liant naturel — le blanc de Meudon pur sans liant est lessivé dès le premier orage ; **ne jamais utiliser de chaux** vive ou éteinte : par carbonatation à l'air, elle forme une croûte calcaire tenace qui ne part pas aux pluies d'automne et opacifie durablement la serre, tandis que sa causticité attaque les traitements de surface du film PE — les stabilisants UV HALS étant surtout dégradés par les produits soufrés ou chlorés) en juin — il abaisse la température de **5 à 7 °C** et s'estompe naturellement avec les pluies d'automne.
 2. **Ouverture intégrale 24 h/24** de fin mai à mi-septembre (pignons + côtés relevés nuit et jour dès que les nuits dépassent 13 °C).
 3. **Paillage clair (paille de blé) + brumisation ponctuelle des allées** à midi lors des pics > 38 °C pour faire baisser la température par évaporation (sans mouiller le feuillage !).
+
+:::attention Canicule sous tunnel : trois erreurs fatales à éviter en été
+- **Ombrer par l'INTÉRIEUR** : une fois les rayons entrés sous la bâche, la chaleur reste piégée dedans — posez toujours filet d'ombrage (`35–45 %`) ou blanc horticole **à l'extérieur**.
+- **Appliquer de la chaux vive ou éteinte sur la bâche** : la carbonatation crée une croûte calcaire permanente qui ne part plus aux pluies d'automne et attaque le traitement de surface du film PE.
+- **Laisser monter la serre au-dessus de 35 °C** : le pollen de tomate devient stérile (coulure florale) et les fruits exposés subissent brûlures solaires et cul noir.
+:::
 
 ## 4. Le piège silencieux au bout de 3 ans : la salinisation du sol de serre
 
@@ -60,6 +70,13 @@ Regardez attentivement la surface d'un sol de serre après trois ou quatre saiso
 2. **Semer un engrais vert pompe à sels** (seigle, avoine ou moutarde) pendant 8–10 semaines en automne–hiver si la serre n'est pas occupée à 100 % : ses racines réorganisent les minéraux en matière organique vivante.
 3. **Dosez sobrement le compost sous tunnel** : la chaleur double la vitesse de minéralisation ! **0,5 à 1 cm de compost mûr par an** (jusqu'à 1,5 cm max en sol pauvre) suffisent largement (au lieu de 3–4 cm), complétés par des paillis carbonés (foin, paille).
 4. **Appliquez une vraie rotation sous serre** : n'enchaînez pas 5 ans de tomates sur la même planche ! Alternez **planche A (Solanacées : tomates, poivrons ou aubergines)** → **planche B (Cucurbitacées : concombres, melons ou courgettes précoces)** → **planche C (autres familles : haricots à rames précoces, basilic, céleri ou salades d'été)** → puis une **culture hivernale de feuilles/racines** (épinards, mâche, radis, navets primeurs) partout entre octobre et avril !
+
+:::retenir Les 4 piliers du pilotage d'une serre froide durable
+- **Aération & hygrométrie** : ouvrir dès **8 h–9 h**, arroser au pied le matin et relever les côtés dès que le tunnel dépasse `8–10 m` (anti-botrytis et cladosporiose).
+- **Antigel passif** : la bâche seule gagne à peine `0–2 °C` par nuit claire, mais **tunnel + arceaux P17/P30** offre **+3 à +5 °C** sans électricité.
+- **Canicule (`> 32–35 °C`)** : ombrage **par l'extérieur** uniquement (`35–45 %` ou blanc horticole sans chaux) et ouverture 24 h/24 l'été.
+- **Anti-salinisation** : compost sobre (`0,5–1 cm/an`), vraie rotation et **lessivage hivernal lent de 100–150 L/m²** d'eau de pluie !
+:::
 
 ## Atelier interactif : pilotage du microclimat d'une serre froide
 

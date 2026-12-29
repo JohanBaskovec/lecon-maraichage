@@ -10,6 +10,11 @@ Vous semez un sachet de laitues flambant neuf le 15 juillet, vous arrosez tous l
   2. **Astuce du « coup de froid » (*priming*)** : en pleine canicule, placez les graines sur un essuie-tout humide **24 heures dans le bac à légumes du réfrigérateur (5–6 °C)** juste avant le semis du soir — la germination démarre en 48 heures !
   3. **Choix variétal impératif** : abandonnez les laitues de printemps (*Appia*, *Reine de Mai*) dès mai et basculez sur des **batavias, romaines et laitues d'été** (*Reine des Glaces*, *Blonde de Paris*, *Grenobloise*, *Sucrine*, *Feuille de chêne blonde*) associées à un **voile d'ombrage 30–50 %** en juillet–août.
 
+:::attention Deux erreurs qui ruinent vos salades estivales et vos chicorées
+- **Semer des laitues au soleil par > 25 °C** : même arrosées deux fois par jour, elles restent bloquées en thermodormance — faites toujours germer 72 h au frais (`16–20 °C`) ou après 24 h de *priming* au réfrigérateur !
+- **Lier ou coiffer une chicorée humide** : la moindre rosée enfermée sous un lien ou un pot en terre cuite déclenche en 48 h la pourriture molle du cœur ; blanchissez uniquement l'après-midi sur feuillage 100 % sec.
+:::
+
 ## 2. L'art des séries successives : 12 salades toutes les 3 semaines
 
 En maraîchage bio-intensif, on ne sème **jamais** un grand carré de 50 salades d'un seul coup : on travaille par **séries rapprochées** calibrées sur la consommation réelle du foyer (par exemple **8 à 12 plants toutes les 2 à 3 semaines**).
@@ -37,6 +42,10 @@ Trop souvent boudées car jugées amères, les **chicorées** (semées en juin�
 - Dix à quinze jours avant récolte, **par journée parfaitement sèche** (jamais sur rosée, sinon le cœur pourrit !), liez délicatement les feuilles extérieures avec un brin de raphia OU coiffez la plante d'un **pot en terre cuite retourné** (trou du fond bouché par un caillou).
 - Privées de lumière, les feuilles du cœur arrêtent de synthétiser chlorophylle et lactucopicrine (amertume) : en 12 jours, le cœur devient jaune crème, ultra-tendre et doux !
 
+:::terrain Le rituel hebdomadaire des salades sans trou ni gaspillage
+Gardez en permanence **une petite plaque de 12 godets ou mini-mottes** en pépinière à l'ombre légère : dès que vous récoltez trois laitues, repiquez trois jeunes plants dans les trous libérés et resemez 12 graines toutes les deux à trois semaines. Cueillez toujours mesclun et laitues **tôt le matin à la fraîche** (tissus gorgés d'eau et croquants, conservation doublée au frais).
+:::
+
 ## 4. Physiologie des Légumineuses (Fabacées) : optimiser la fixation gratuite d'azote
 
 Haricots verts, haricots à rames, petits pois, pois gourmands (mangetout), fèves — et même lentilles ou pois chiches en climat sec — sont les **seules cultures légumières quasi autonomes en azote** grâce à leur symbiose bactérienne. Attention toutefois au bilan réel : récoltées **en vert** (haricots verts, pois mangetout, fèves fraîches) avec restitution sur place des fanes et racines, elles laissent un **modeste bonus d'azote** à la culture suivante ; en revanche, récoltées **en grains secs** (haricots secs, lentilles, pois chiches), **70 à 85 % de l'azote fixé est exporté dans les graines** riches en protéines, laissant un bilan azoté net proche de zéro. Pour un véritable enrichissement massif du sol (+40 à +80 kg N/ha), c'est un **engrais vert de légumineuses détruit à la floraison** qui joue ce rôle !
@@ -51,6 +60,12 @@ Arrachez une racine d'un pied de haricot ou de fève au moment de la floraison e
 2. **Température de sol stricte pour le haricot** : **≥ 15 °C** dans le sol (20 °C idéal). En sol froid et humide (10–12 °C), les graines pourrissent ou se font dévorer par la **mouche des semis** (*Delia platura*) avant même de sortir ! Privilégiez **2 à 3 séries décalées** (mi-mai, mi-juin, mi-juillet) de 2 m de rang plutôt qu'un semis géant impossible à cueillir d'un coup.
 3. **Haricots à rames vs nains** : sur la même surface au sol, un haricot à rames palissé sur tipi ou filet à 2 m de haut produit **2 à 3 fois plus longtemps et deux fois plus de kilos au m²** que le nain, et se cueille debout sans mal de dos ! En revanche, le nain produit plus tôt (55 j vs 70 j) : combinez **1 série de nains en mai + 1 rang à rames en juin** pour une abondance continue jusqu'en octobre !
 4. **Règle de fin de cycle (indispensable pour le bonus azoté !)** : coupez les tiges au ras du sol en laissant les racines en terre **ET laissez les fanes coupées en paillis sur la planche** (environ **70 % de l'azote résiduel** se trouve dans les parties aériennes, et non uniquement dans les racines !). Après une récolte en vert dont les fanes restent sur place, enchaînez avec une culture exigeante (choux d'automne, épinards ou tomates au printemps suivant) qui valorisera cet apport.
+
+:::retenir L'essentiel des salades en continu & légumineuses
+- **Thermodormance (`> 24–25 °C`)** : levez vos laitues d'été 72 h au frais (`16–20 °C`) ou après 24 h de *priming* au frigo, et passez en batavias/romaines d'été.
+- **Séries courtes & mesclun** : semez **8–12 plants toutes les 2–3 semaines** et coupez le mesclun à **2,5–3 cm** au-dessus du cœur pour 3–4 repousses.
+- **Fabacées actives** : zéro compost avant haricots/pois, sol `≥ 15 °C` pour le haricot, nodosités **rose vif** (léghémoglobine fixant `N₂`), et **restitution sur place des racines + fanes** après récolte en vert !
+:::
 
 ## Atelier interactif : générateur de séries successives (salades & haricots)
 

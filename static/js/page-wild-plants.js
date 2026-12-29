@@ -4,6 +4,7 @@ import { MONTHS_FULL, MONTHS_SHORT, norm } from "./agronomy-math.js";
 const GOAL_CHECK = {
   all: () => true,
   cuisine: (p) =>
+    p.edibility !== "toxique" &&
     p.edibility !== "externe-utilitaire" &&
     (p.category === "comestible-feuilles" ||
       p.category === "fleurs-fruits-graines" ||
@@ -12,17 +13,20 @@ const GOAL_CHECK = {
       p.slug === "thym-serpolet" ||
       p.slug === "noyer-commun"),
   soin: (p) =>
-    p.category === "medicinal-soin" ||
-    p.slug === "plantain-lanceole" ||
-    p.slug === "tilleul" ||
-    p.slug === "paquerette" ||
-    p.slug === "reine-des-pres" ||
-    p.slug === "aubepine",
+    p.edibility !== "toxique" &&
+    (p.category === "medicinal-soin" ||
+      p.slug === "plantain-lanceole" ||
+      p.slug === "tilleul" ||
+      p.slug === "paquerette" ||
+      p.slug === "reine-des-pres" ||
+      p.slug === "aubepine"),
   vannerie: (p) =>
+    p.edibility !== "toxique" &&
     ["saule-osier", "noisetier-sauvage", "ronce-commune", "clematite-vigne-blanche", "ortie-dioique", "tilleul"].includes(
       p.slug
     ),
   "feu-lessive": (p) =>
+    p.edibility !== "toxique" &&
     [
       "amadouvier",
       "bouleau-verruqueux",
@@ -36,6 +40,7 @@ const GOAL_CHECK = {
       "prele-des-champs",
       "ortie-dioique",
     ].includes(p.slug),
+  toxiques: (p) => p.category === "toxiques-et-invasives" || p.edibility === "toxique",
 };
 
 const GOAL_ADVICE = {
@@ -48,6 +53,8 @@ const GOAL_ADVICE = {
     "Coupez osier, noisetier, ronce et clématite en repos végétatif (novembre à février hors gel), puis laissez sécher avant trempage pour éviter que le panier ne prenne du jeu.",
   "feu-lessive":
     "Privilégiez toujours le bois mort sec (lierre, clématite, saule, amadouvier) et les pellicules externes déjà décollées du bouleau sans jamais blesser un arbre vivant.",
+  toxiques:
+    "Mémorisez ces 12 espèces toxiques, mortelles ou invasives AVANT toute cueillette : plusieurs (colchique, muguet, grande ciguë, digitale, sureau yèble) poussent dans les mêmes milieux que leurs sosies comestibles ! En cas d'ingestion suspecte, appelez immédiatement un Centre Antipoison (ou le 15 / 112) en conservant un échantillon.",
 };
 
 function initWildPlantsDirectory() {
@@ -87,12 +94,13 @@ function initWildPlantsDirectory() {
 
     const harvestSet = new Set(plant.harvest_months || []);
     const flowerSet = new Set(plant.flower_months || []);
+    const harvestTitle = plant.edibility === "toxique" ? "Risque / présence maximale" : "Récolte optimale";
 
     bar.innerHTML = MONTHS_SHORT.map((letter, idx) => {
       const m = idx + 1;
       const isNow = m === currentMonth;
       const marks = [];
-      if (harvestSet.has(m)) marks.push('<i class="cal-dot is-harvest" title="Récolte optimale"></i>');
+      if (harvestSet.has(m)) marks.push(`<i class="cal-dot is-harvest" title="${harvestTitle}"></i>`);
       if (flowerSet.has(m)) marks.push('<i class="cal-dot is-sow" title="Floraison / repérage"></i>');
       return `<span class="crop-m-cell ${isNow ? "is-now" : ""}" title="${MONTHS_FULL[idx]}"><em>${letter}</em><span class="crop-m-dots">${marks.join("")}</span></span>`;
     }).join("");
@@ -193,30 +201,41 @@ function initWildPlantsDirectory() {
     const matching = plants.filter((p) => {
       const mOk = monthNum === null || (p.harvest_months || []).includes(monthNum);
       const gOk = goalFn(p);
-      const sOk = safety === "all" || p.difficulty === "facile";
+      // Sécurité absolue : ne jamais proposer de plante toxique en mode « Débutant sûr » (sauf révision explicite des toxiques)
+      const sOk =
+        goal === "toxiques"
+          ? true
+          : safety === "all"
+            ? true
+            : p.difficulty === "facile" && p.edibility !== "toxique";
       return mOk && gOk && sOk;
     });
 
-    const edibleList = matching.filter((p) => p.edibility !== "externe-utilitaire");
+    const edibleList = matching.filter((p) => p.edibility === "comestible" || p.edibility === "cuisson-obligatoire");
     const utilList = matching.filter((p) => p.edibility === "externe-utilitaire");
+    const toxicList = matching.filter((p) => p.edibility === "toxique");
 
-    const chipsHtml = (list) =>
+    const chipsHtml = (list, isToxic = false) =>
       list
         .map(
           (p) =>
-            `<a class="animal-rec-chip" href="#sauvage-${escapeHtml(p.slug)}">${escapeHtml(
-              p.name.replace(/\s*\([^)]*\)/g, "")
-            )}${p.difficulty === "vigilance" ? " ⚠" : ""}</a>`
+            `<a class="animal-rec-chip${isToxic ? " wild-edibility-pill is-toxic" : ""}" href="#sauvage-${escapeHtml(p.slug)}">${
+              isToxic ? "☠ " : ""
+            }${escapeHtml(p.name.replace(/\s*\([^)]*\)/g, ""))}${!isToxic && p.difficulty === "vigilance" ? " ⚠" : ""}</a>`
         )
         .join("");
 
     const monthLabel = monthNum ? `en ${MONTHS_FULL[monthNum - 1].toLowerCase()}` : "sur l'ensemble de l'année";
+    const headlineText =
+      goal === "toxiques"
+        ? `${matching.length} plante${matching.length > 1 ? "s" : ""} toxique${matching.length > 1 ? "s" : ""} / invasive${matching.length > 1 ? "s" : ""} à savoir identifier ${monthLabel}`
+        : `${matching.length} espèce${matching.length > 1 ? "s" : ""} ${matching.length > 1 ? "repérées" : "repérée"} ${monthLabel}`;
 
     guideOut.innerHTML = `
       <div class="animal-guide-result">
         <div class="animal-guide-top">
-          <strong>${matching.length} espèce${matching.length > 1 ? "s" : ""} disponible${matching.length > 1 ? "s" : ""} ${escapeHtml(monthLabel)}</strong>
-          <button type="button" class="btn-secondary btn-sm" id="wild-guide-reset-btn">Afficher les 36 fiches</button>
+          <strong>${escapeHtml(headlineText)}</strong>
+          <button type="button" class="btn-secondary btn-sm" id="wild-guide-reset-btn">Afficher les ${plants.length} fiches</button>
         </div>
         <p class="animal-guide-advice">${escapeHtml(GOAL_ADVICE[goal] || "")}</p>
         ${
@@ -229,6 +248,10 @@ function initWildPlantsDirectory() {
               }${
                 utilList.length
                   ? `<div class="animal-rec-group"><span class="animal-rec-label">Plantes utilitaires / usage externe uniquement (${utilList.length}) :</span><div class="animal-rec-chips">${chipsHtml(utilList)}</div></div>`
+                  : ""
+              }${
+                toxicList.length
+                  ? `<div class="animal-rec-group"><span class="animal-rec-label" style="color:#a62b22;">Plantes toxiques / invasives à savoir identifier (${toxicList.length}) :</span><div class="animal-rec-chips">${chipsHtml(toxicList, true)}</div></div>`
                   : ""
               }`
         }

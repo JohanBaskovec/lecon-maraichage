@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1100px; height: 520px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1100px; height: 520px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1100" data-height="520">
+<svg viewBox="0 0 1100 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="520" fill="url(#paper-bg)"/>
+  
+  <!-- Left: Cross-section of PMR wheelchair raised table bed with exact dimensions -->
+  <rect x="18" y="18" width="600" height="484" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <!-- Ground line -->
+  <line x1="42" y1="430" x2="594" y2="430" stroke="#7B5B3B" stroke-width="3"/>
+  <rect x="42" y="430" width="552" height="24" fill="#E8DCC8"/>
+  <text x="318" y="447" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#5D4F42">Sol stabilisé PMR : largeur ≥ 120–140 cm · pente ≤ 5 % · rotation 150 cm</text>
+
+  <!-- Raised table bed -->
+  <rect x="255" y="162" width="230" height="106" rx="4" fill="#C49A6C" stroke="#5D4126" stroke-width="2.2"/>
+  <!-- Soil inside -->
+  <rect x="266" y="176" width="208" height="80" fill="#6E5038"/>
+  <!-- Drainage layer -->
+  <rect x="266" y="242" width="208" height="14" fill="#A9A295"/>
+  <!-- Plants growing -->
+  <path d="M 310 176 C 300 142, 325 135, 330 176 M 325 176 C 335 140, 352 145, 345 176" fill="#4F7D57" stroke="#2F5938" stroke-width="1.6"/>
+  <path d="M 390 176 C 380 132, 415 128, 420 176 M 410 176 C 425 138, 442 148, 430 176" fill="#6A9C68" stroke="#2F5938" stroke-width="1.6"/>
+  <!-- Legs inset so knees fit underneath! -->
+  <rect x="330" y="268" width="22" height="162" fill="#A67C52" stroke="#5D4126" stroke-width="2"/>
+  <rect x="455" y="268" width="22" height="162" fill="#A67C52" stroke="#5D4126" stroke-width="2"/>
+
+  <!-- Wheelchair stylized silhouette approaching from left -->
+  <circle cx="155" cy="368" r="58" fill="none" stroke="#3B5F7A" stroke-width="5"/>
+  <circle cx="155" cy="368" r="46" fill="none" stroke="#6A8FA8" stroke-width="1.6"/>
+  <circle cx="242" cy="412" r="16" fill="none" stroke="#3B5F7A" stroke-width="4"/>
+  <!-- Seat & knees sliding under table -->
+  <polyline points="125,220 138,312 248,312 262,390" fill="none" stroke="#2D241C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Reach arm over soil -->
+  <path d="M 145 245 L 222 210 L 325 162" fill="none" stroke="#2F5938" stroke-width="3.5" stroke-dasharray="6 3" marker-end="url(#arr-green)"/>
+
+  <!-- Exact Dimension Rulers -->
+  <!-- Height 80-85 cm -->
+  <line x1="518" y1="162" x2="518" y2="430" stroke="#2F5938" stroke-width="2" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+  <rect x="526" y="264" width="82" height="44" rx="6" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="567" y="283" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">75–85 cm</text>
+  <text x="567" y="300" text-anchor="middle" class="sans" font-size="11.5" fill="#2F5938">Hauteur</text>
+
+  <!-- Knee clearance >= 65-70 cm -->
+  <line x1="278" y1="268" x2="278" y2="430" stroke="#3B5F7A" stroke-width="2" marker-start="url(#arr-slate)" marker-end="url(#arr-slate)"/>
+  <rect x="284" y="328" width="126" height="44" rx="6" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="347" y="347" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#25435A">≥ 67–70 cm</text>
+  <text x="347" y="364" text-anchor="middle" class="sans" font-size="11.5" fill="#3B5F7A">Passage genoux</text>
+
+  <!-- Soil depth 25-35 cm -->
+  <line x1="238" y1="162" x2="238" y2="268" stroke="#B67A22" stroke-width="2" marker-start="url(#arr-ochre)" marker-end="url(#arr-ochre)"/>
+  <rect x="64" y="138" width="166" height="44" rx="6" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="147" y="157" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#7A4F10">Profondeur 25–35 cm</text>
+  <text x="147" y="174" text-anchor="middle" class="sans" font-size="11.5" fill="#5C4422">Substrat allégé drainant</text>
+
+  <!-- Reach <= 60 cm / 120 cm -->
+  <line x1="255" y1="92" x2="485" y2="92" stroke="#2D241C" stroke-width="2" marker-start="url(#arr-ink)" marker-end="url(#arr-ink)"/>
+  <rect x="266" y="42" width="212" height="42" rx="6" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.3"/>
+  <text x="372" y="61" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#2D241C">Portée ≤ 60 cm / côté</text>
+  <text x="372" y="77" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">(120 cm si accès 2 côtés)</text>
+
+  <!-- Right: Children age progression & Ornamental toxic alerts -->
+  <rect x="636" y="18" width="446" height="260" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="859" y="46" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#26482B">Jardiner avec les enfants par âge</text>
+  <rect x="656" y="64" width="406" height="60" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="672" y="87" class="serif" font-size="14.5" font-weight="700" fill="#26482B">3–5 ans · Sensoriel &amp; rapide (15 min)</text>
+  <text x="672" y="109" class="sans" font-size="12.5" fill="#2D241C">Grosses graines (haricot, radis 18 j, tournesol), arrosoir 1 L</text>
+
+  <rect x="656" y="136" width="406" height="60" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="672" y="159" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">6–9 ans · Carré personnel 1 m²</text>
+  <text x="672" y="181" class="sans" font-size="12.5" fill="#2D241C">Semis en ligne, observation insectes/vers, récolte autonome</text>
+
+  <rect x="656" y="208" width="406" height="58" rx="8" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="672" y="231" class="serif" font-size="14.5" font-weight="700" fill="#25435A">10–14 ans · Expériences &amp; low-tech</text>
+  <text x="672" y="252" class="sans" font-size="12.5" fill="#2D241C">Test du bocal, demi-planche témoin, bouturage, semis godets</text>
+
+  <rect x="636" y="294" width="446" height="208" rx="12" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.6"/>
+  <text x="859" y="324" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#7D2919">⚠ 6 ornementales toxiques à écarter</text>
+  <text x="662" y="354" class="sans" font-size="13.5" font-weight="700" fill="#7D2919">• Laurier-rose</text><text x="795" y="354" class="sans" font-size="13" fill="#2D241C">Cardiotoxique (1 feuille dangereuse)</text>
+  <text x="662" y="382" class="sans" font-size="13.5" font-weight="700" fill="#7D2919">• If commun</text><text x="795" y="382" class="sans" font-size="13" fill="#2D241C">Graine rouge mortelle (taxine)</text>
+  <text x="662" y="410" class="sans" font-size="13.5" font-weight="700" fill="#7D2919">• Muguet / Digitale</text><text x="795" y="410" class="sans" font-size="13" fill="#2D241C">Baies rouges &amp; feuilles toxiques</text>
+  <text x="662" y="438" class="sans" font-size="13.5" font-weight="700" fill="#7D2919">• Datura / Ricin</text><text x="795" y="438" class="sans" font-size="13" fill="#2D241C">Graines mortelles (scopolamine/ricine)</text>
+  <text x="662" y="466" class="sans" font-size="13.5" font-weight="700" fill="#7D2919">• Pomme de terre</text><text x="795" y="466" class="sans" font-size="13" fill="#2D241C">Baies vertes aériennes toxiques</text>
+  <text x="859" y="492" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#7D2919">Centre antipoison : 15 ou 01 40 05 48 48</text>
+
+</svg>
+</body>
+</html>

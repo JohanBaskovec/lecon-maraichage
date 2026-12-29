@@ -39,6 +39,12 @@ C'est l'erreur n° 1 qui détruit les plus belles récoltes d'épinards, de mâc
 - Si vous cueillez, piétinez ou même frottez les feuilles à 8 h du matin par −2 °C, les microcristaux de glace **perforent les membranes cellulaires**. Au dégel de midi, toute la zone touchée devient noire, molle et pourrit en 48 heures !
 - **Le geste juste** : laissez la plante dégeler **lentement et naturellement** au soleil de fin de matinée (11 h–14 h). L'eau retourne doucement dans les cellules intactes, la feuille retrouve toute sa turgescence, et vous pouvez cueillir proprement.
 
+:::attention Trois interdits d'hiver qui tuent des légumes pourtant rustiques à −12 °C
+- **Ne jamais frôler, piétiner ni récolter un feuillage givré** : les cristaux de glace intercellulaires perforent les membranes au moindre pli, faisant noircir et pourrir toute la plante au dégel !
+- **Zéro engrais azoté à l'automne** : un excès d'azote tardif gorge les tissus d'eau et divise par deux leur résistance au gel.
+- **Ne jamais oublier un voile P17/P30 collé sur feuillage humide par temps doux** (`8–12 °C`) : aérez dès que le gel passe, sinon botrytis et limaces ravagent les rosettes.
+:::
+
 ## 4. Les 10 champions du potager d'hiver (sans chauffage)
 
 Voici les dix cultures les plus fiables pour récolter de novembre à mars en France métropolitaine, classées avec leur **date butoir de semis** (pour atteindre 80 % de taille avant Perséphone en climat tempéré) et leur rusticité réelle :
@@ -66,6 +72,17 @@ Voici les dix cultures les plus fiables pour récolter de novembre à mars en Fr
 2. **Réussir la levée dans un sol encore brûlant (août)** : en août, la terre peut dépasser 28 °C (thermodormance des épinards, mâches et laitues !). Semez en fin de journée, plombez bien le sillon, arrosez à l'eau fraîche et posez **une toile de jute humide ou un voile d'ombrage** pendant 5 à 7 jours jusqu'à la levée. Retirez-le aussitôt dès les premières pousses !
 3. **Aérer impérativement sous voile P17/P30** : ne laissez jamais un voile posé directement sur des feuilles mouillées pendant trois semaines de pluie douce (10 °C) : c'est le paradis des limaces et du botrytis. Utilisez de petits **arceaux métalliques** (hauteur 50 cm) et ne rabattez le voile que lors des coups de froid annoncés (< −2 °C) ou des nuits gélives.
 4. **Ne jamais fertiliser à l'azote en automne** : un excès d'azote tardif fabrique des tissus gorgés d'eau, tendres et **extrêmement sensibles au gel**. En hiver, on veut une croissance lente, compacte et riche en matière sèche.
+
+:::terrain Le réflexe du 15 août qui remplit les paniers de janvier
+Bloquez un rappel ferme au **15 août** dans votre carnet : libérez deux planches d'été, passez un coup léger de grelinette et semez en fin de soirée mâche, épinards d'hiver, claytone et roquette sous **toile de jute humide** (retirée dès la levée à J+5). Fin novembre, déroulez **20 cm de feuilles mortes** sur carottes et panais pour pouvoir les arracher mains nues même par −8 °C !
+:::
+
+:::retenir Les 4 lois d'or du potager d'hiver sans chauffage
+- **Période de Perséphone (`< 10 h` de jour)** : les légumes doivent atteindre **75–90 % de leur taille adulte AVANT début novembre** (semis clés entre juin et mi-septembre).
+- **Cryoprotection sucrée** : le froid enrichit la sève en sucres solubles (**+30 à +60 %** sur panais, carottes, poireaux, épinards et mâches après gelées).
+- **Attendre le dégel complet** : ne touchez jamais une feuille givrée avant 11 h–14 h et ne fertilisez pas à l'azote à l'automne.
+- **Double protection passive** : arceaux + voile P17/P30 aéré hors gel, et paillage 20 cm anti-gel sur racines de garde.
+:::
 
 ## Atelier interactif : calculateur Perséphone & dates butoirs d'hiver
 

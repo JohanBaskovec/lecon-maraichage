@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 11.3 — Design global du lieu (Masterplan), zonage, flux & cartes IGN/BRGM"
+intro = "Huit questions pratiques sur l'échelle de permanence de Yeomans, le zonage 0 à 5, le dimensionnement des allées, l'ombre hivernale des arbres et la lecture des cartes publiques gratuites en France."
+
+[[questions]]
+id = "masterplan-q1"
+kind = "choice"
+image = "design-masterplan-ferme-zonage.webp"
+prompt = "Sur le plan de masse d'un domaine autonome organisé selon les zones 0 à 5, quels éléments doivent impérativement être placés en zone 1 (au plus près de la maison / zone 0) pour économiser des centaines de kilomètres par an ?"
+options = [
+  "Le taillis de bois de chauffage, la zone sauvage et le verger haute-tige",
+  "Les aromatiques, salades, la pépinière / serre à semis, le compost domestique et un point d'eau proche",
+  "Les céréales plein champ et les pâturages tournants",
+  "Le dépôt de grumes et la mare de rétention la plus éloignée"
+]
+correct_index = 1
+explanation = "La zone 1 rassemble tout ce qui demande 1 à 4 passages quotidiens (aromatiques, semis, serre primeurs, compost de cuisine, eau). Placer ces pôles loin de la porte entraîne 300 à 500 km de marche inutile par an et moins d'observation."
+
+[[questions]]
+id = "masterplan-q2"
+kind = "order"
+prompt = "Replacez dans l'ordre exact de l'échelle de permanence de Yeomans (du plus difficile à modifier au plus évolutif) ces 4 grandes étapes de conception d'un terrain :"
+steps = [
+  "Analyser le climat et la topographie (soleil d'hiver, vents dominants, pentes et points bas gélifs)",
+  "Concevoir la gestion de l'eau (captages toitures, citernes en point haut, noues, mares et drainage)",
+  "Tracer les accès et chemins calibrés puis planter les haies brise-vent et arbres structurants",
+  "Installer les clôtures modulables puis aménager les planches permanentes et rotations culturales"
+]
+explanation = "L'échelle de Yeomans va toujours du plus permanent au plus modifiable : Climat → Topographie → Eau → Accès → Arbres → Bâtiments → Clôtures → Sol. Cela évite d'inonder un chemin ou de planter un arbre sur un futur accès remorque."
+
+[[questions]]
+id = "masterplan-q3"
+kind = "choice"
+prompt = "À 47° de latitude Nord en France, quelle longueur d'ombre approximative vers le Nord projette un arbre ou un bâtiment de 10 m de haut au solstice d'hiver (soleil à ~19,5° à midi solaire) ?"
+options = [
+  "Environ 5 mètres",
+  "Environ 10 mètres",
+  "Environ 28 mètres (presque 3 fois sa hauteur !)",
+  "Aucune ombre n'est projetée vers le Nord en hiver"
+]
+correct_index = 2
+explanation = "Au solstice d'hiver en France métropolitaine, le soleil culmine autour de 18 à 23° : 10 / tan(19,5°) ≈ 28 m ! Planter de grands arbres au Sud d'une serre ou d'un potager hivernal prive donc la parcelle de soleil de novembre à février."
+
+[[questions]]
+id = "masterplan-q4"
+kind = "choice"
+prompt = "Quelles largeurs utiles et pentes maximales confortables faut-il prévoir pour une allée principale à brouette chargée et pour un accès voiture + remorque ?"
+options = [
+  "0,50 m pour la brouette (pente 20 %) et 1,50 m pour la remorque",
+  "1,00 à 1,20 m pour la brouette (pente ≤ 5 %) et 2,20 à 2,50 m pour une remorque (pente ≤ 8 %, avec aire de retournement)",
+  "3,50 m obligatoires partout, y compris entre chaque planche de légumes",
+  "0,80 m pour un tracteur agricole et 0,20 m entre planches"
+]
+correct_index = 1
+explanation = "On calibre chaque voie à son usage maximal réel : 0,35–0,45 m entre planches, 1,0–1,2 m (pente ≤ 5 %) pour brouette chargée, 2,2–2,5 m pour remorque/micro-tracteur et 3,5–4,0 m (hauteur libre ≥ 4 m) pour un tracteur ou une livraison."
+
+[[questions]]
+id = "masterplan-q5"
+kind = "choice"
+prompt = "Quel portail cartographique public gratuit français permet de vérifier simultanément les risques d'inondation (PPRI) et l'aléa de Retrait-Gonflement des Argiles (RGA) qui fissure citernes en béton et serres en verre ?"
+options = [
+  "Géorisques (georisques.gouv.fr)",
+  "Uniquement un géomètre-expert payant",
+  "La carte routière papier Michelin",
+  "Le registre des marques de l'INPI"
+]
+correct_index = 0
+explanation = "Géorisques centralise gratuitement les cartes d'inondation (PPRI/ZIP), de Retrait-Gonflement des Argiles (RGA), de feux de forêt (OLD), de mouvements de terrain et de radon — indispensable avant d'implanter serres, bâtiments ou citernes."
+
+[[questions]]
+id = "masterplan-q6"
+kind = "choice"
+prompt = "Pourquoi la fonction « Remonter le temps » (photos aériennes historiques 1950–2025) sur Géoportail (IGN) est-elle précieuse avant de concevoir son terrain ?"
+options = [
+  "Elle indique le cours officiel du blé bio en 1960",
+  "Elle révèle d'anciens remblais, mares comblées, vieux vergers arrachés, cours d'eau busés ou friches industrielles invisibles aujourd'hui sous la pelouse",
+  "Elle donne directement le pH du sol à 0,1 unité près",
+  "Elle remplace la déclaration préalable en mairie"
+]
+correct_index = 1
+explanation = "L'historique photographique IGN (combiné à InfoTerre BRGM / BASIAS) dévoile la mémoire cachée du terrain : zones remblayées, anciennes mares où l'eau reviendra en hiver, anciens vergers ou activités polluantes passées."
+
+[[questions]]
+id = "masterplan-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour arroser le potager par gravité sans pompe électrique, il vaut mieux placer la réserve principale d'eau au point le plus bas de la parcelle."
+answer = false
+explanation = "Faux ! Chaque mètre de dénivelé au-dessus des planches offre 0,1 bar de pression gratuite. Il faut donc stocker l'eau principale le plus haut possible (cuves alimentées par la toiture haute ou mare haute) et réserver le point bas à la mare écologique de trop-plein."
+
+[[questions]]
+id = "masterplan-q8"
+kind = "boolean"
+prompt = "Vrai ou Faux : Sur un terrain en pente supérieure à 6 %, tracer un chemin d'accès tout droit dans le sens de la plus grande pente est déconseillé car les ornières concentrent le ruissellement et créent des ravines."
+answer = true
+explanation = "Vrai ! Un chemin droit dans la pente se transforme vite en torrent lors des orages. On préfère suivre une ligne de crête bien ressuyée ou couper la pente en biais avec des rigoles transversales (cassis) rejetant l'eau vers le verger ou une noue."

@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 25.1 — Fumiers, laine & amendements animaux"
-intro = "Cinq questions pour distinguer les six fumiers, valoriser la laine brute et déjouer les pièges sanitaires et chimiques."
+intro = "Huit questions pratiques pour comparer les 7 fumiers (N-P-K-Ca-Mg et C/N), valoriser laine brute et corne broyée et déjouer les pièges sanitaires et chimiques."
 
 [[questions]]
 id = "fum-q1"
@@ -60,3 +60,36 @@ steps = [
   "Fientes de volailles fraîches (très concentrées en ammoniac et phosphore)"
 ]
 explanation = "La laine libère son azote très progressivement ; le fumier bovin composté est doux et humifère ; cheval et mouton frais fermentent fort ; les fientes fraîches de volailles brûlent immédiatement les racines si elles ne sont pas compostées."
+
+[[questions]]
+id = "fum-q6"
+kind = "choice"
+prompt = "Pour hygiéniser proprement un fumier par compostage thermophile (protocole ITAB / NF U 44-051) et sécuriser les récoltes de légumes consommés crus en contact avec la terre, quels repères faut-il respecter ?"
+options = [
+  "Laisser le fumier sécher 5 jours au soleil puis récolter les radis 15 jours après",
+  "Atteindre 55–65 °C au cœur pendant au moins 14 jours avec au moins 3 retournements, et respecter un délai de 120 jours avant récolte des légumes crus au sol (90 jours hors sol) pour tout fumier non thermiquement certifié",
+  "Mélanger le fumier frais dans un seau d'eau tiède 48 h pour faire un purin désinfectant",
+  "Épandre uniquement en plein mois de juillet juste avant de semer les carottes"
+]
+correct_index = 1
+explanation = "La montée thermophile (55–65 °C ≥ 14 j avec ≥ 3 retournements) détruit pathogènes et graines d'adventices. À défaut de suivi thermique certifié, la règle des 120 jours (légumes crus au sol) / 90 jours (fruits hors sol) sécurise la récolte."
+
+[[questions]]
+id = "fum-q7"
+kind = "choice"
+prompt = "Quelles précautions majeures s'imposent lorsqu'on manipule et valorise de la colombine (fientes sèches de pigeon, C/N ~6–8) ou des fientes de volailles sèches ?"
+options = [
+  "Les épandre fraîches à raison de 5 kg/m² avant un semis de carottes sans aucune protection",
+  "Porter un masque FFP2 et des gants (risque fongique respiratoire), ne jamais préparer de « purin » frais et les composter à chaud diluées dans 2 à 3 volumes de carbone avant usage à faible dose (0,2–0,4 kg/m²)",
+  "Les utiliser uniquement en paillage pur autour des fraisiers en fleur",
+  "Les mélanger avec du lisier de porc frais pour abaisser leur pH"
+]
+correct_index = 1
+explanation = "La colombine (30–45 kg N/t) et les fientes de volailles sont ultra-concentrées et leurs poussières sèches peuvent transmettre des champignons respiratoires : masque FFP2, zéro purin frais, et compostage carboné à chaud obligatoire."
+
+[[questions]]
+id = "fum-q8"
+kind = "boolean"
+prompt = "Vrai ou Faux : Sur un potager recevant déjà du compost chaque année et présentant une faim d'azote passagère après paillage de BRF, la corne broyée (12–14 % N, libération 1–4 mois) permet d'apporter de l'azote progressif sans surcharger le sol en phosphore."
+answer = true
+explanation = "Vrai ! Contrairement aux fientes de volailles ou à la poudre d'os très riches en phosphore, la corne broyée et les plumes hydrolysées apportent quasi exclusivement de l'azote organique progressif (50–100 g/m²)."

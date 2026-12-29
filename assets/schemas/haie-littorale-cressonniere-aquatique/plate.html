@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 520px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 520px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="520">
+<svg viewBox="0 0 1140 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="520" fill="url(#paper-bg)"/>
+  
+  <!-- Left: Coastal double windbreak & salt spray physics -->
+  <rect x="18" y="18" width="548" height="484" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="292" y="46" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#25435A">Littoral : double haie tampon anti-embruns salins</text>
+  <!-- Sea on left -->
+  <rect x="34" y="348" width="90" height="72" fill="#8BB2CC"/>
+  <path d="M 34 348 Q 56 336 78 348 T 124 348" fill="none" stroke="#25435A" stroke-width="2.5"/>
+  <text x="79" y="388" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#FFF">Mer / NaCl</text>
+  <!-- Sandy ground -->
+  <rect x="124" y="348" width="424" height="72" fill="#E8DCC0"/>
+  <line x1="124" y1="348" x2="548" y2="348" stroke="#B67A22" stroke-width="2"/>
+  <!-- Salt wind arrows -->
+  <path d="M 46 250 L 145 250" stroke="#3B5F7A" stroke-width="3" marker-end="url(#arr-slate)"/>
+  <path d="M 46 290 L 145 290" stroke="#3B5F7A" stroke-width="3" marker-end="url(#arr-slate)"/>
+  <text x="90" y="236" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#25435A">Embruns salés</text>
+  <!-- Front line hedge (Tamaris / Argousier) -->
+  <ellipse cx="176" cy="276" rx="34" ry="74" fill="#8CA891" stroke="#2F5938" stroke-width="2"/>
+  <text x="176" y="188" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#26482B">1ʳᵉ ligne (H)</text>
+  <text x="176" y="206" text-anchor="middle" class="sans" font-size="11.5" fill="#2D241C">Tamaris · Argousier</text>
+  <!-- Second line hedge (Eléagnus / Atriplex) -->
+  <ellipse cx="256" cy="250" rx="36" ry="98" fill="#5D8764" stroke="#2F5938" stroke-width="2"/>
+  <text x="256" y="136" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#26482B">2ᵉ ligne (1,5 H)</text>
+  <text x="256" y="154" text-anchor="middle" class="sans" font-size="11.5" fill="#2D241C">Éléagnus · Atriplex</text>
+  <!-- Calm lifted wind stream -->
+  <path d="M 185 215 C 240 135, 340 130, 520 185" fill="none" stroke="#6A8FA8" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arr-slate)"/>
+  <!-- Sheltered zone 10xH -->
+  <rect x="308" y="328" width="224" height="20" rx="4" fill="#6E5038"/>
+  <path d="M 335 328 Q 345 292 365 328 M 395 328 Q 410 282 430 328 M 465 328 Q 480 296 498 328" fill="#4F7D57" stroke="#2F5938" stroke-width="1.8"/>
+  <line x1="296" y1="378" x2="538" y2="378" stroke="#2F5938" stroke-width="2" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+  <text x="417" y="400" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#26482B">Zone abritée (10–15 × H)</text>
+
+  <rect x="36" y="434" width="512" height="54" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="292" y="456" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#26482B">Champions côtiers : Chou marin (Crambe), Artichaut, Asperge, Betterave, Figuier</text>
+  <text x="292" y="476" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">Algues / goémon : dessaler sous 2–3 pluies avant paillage (riche K⁺, oligo, iode).</text>
+
+  <!-- Right: Spring-fed watercress bed & Azolla safety -->
+  <rect x="584" y="18" width="538" height="484" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="853" y="46" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#26482B">Cressonnière sécurisée &amp; Bassin à Azolla</text>
+  <!-- Cross section of terraced watercress bed -->
+  <rect x="610" y="128" width="126" height="90" rx="8" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.8"/>
+  <text x="673" y="160" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#25435A">Source / Eau</text>
+  <text x="673" y="180" text-anchor="middle" class="sans" font-size="12" fill="#2F5938">✓ Hors pâture !</text>
+  <text x="673" y="198" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">10–14 °C stable</text>
+
+  <path d="M 738 178 L 784 178" stroke="#3B5F7A" stroke-width="3" marker-end="url(#arr-slate)"/>
+
+  <!-- Watercress shallow basin -->
+  <rect x="788" y="156" width="218" height="96" fill="#B8D5E8" stroke="#3B5F7A" stroke-width="2"/>
+  <rect x="790" y="214" width="214" height="36" fill="#8C7A64"/>
+  <path d="M 812 214 C 808 166, 835 160, 845 190 C 860 155, 890 165, 895 195 C 915 158, 945 162, 955 192 C 970 168, 990 172, 994 214"
+        fill="#4F7D57" stroke="#2F5938" stroke-width="1.8"/>
+  <text x="897" y="146" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#26482B">Cresson (eau 5–10 cm courante)</text>
+  <text x="897" y="237" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFF">Gravier + compost mûr (10 cm)</text>
+
+  <path d="M 1008 200 L 1054 200 L 1054 246" fill="none" stroke="#3B5F7A" stroke-width="2.6" marker-end="url(#arr-slate)"/>
+  <text x="1062" y="226" class="sans" font-size="11.5" font-weight="700" fill="#25435A">Trop-plein</text>
+
+  <!-- Liver fluke warning -->
+  <rect x="610" y="274" width="486" height="96" rx="9" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.6"/>
+  <text x="853" y="300" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7D2919">⚠ Règle sanitaire absolue : Douve du foie (Fasciola hepatica)</text>
+  <text x="853" y="324" text-anchor="middle" class="sans" font-size="12.8" fill="#2D241C">JAMAIS de cresson sauvage cru issu de ruisseaux traversant des prés</text>
+  <text x="853" y="344" text-anchor="middle" class="sans" font-size="12.8" fill="#7D2919">à moutons/bovins (limnée → métacercaires). Cuire > 65 °C ou bac clos eau potable !</text>
+
+  <!-- Azolla box -->
+  <rect x="610" y="384" width="486" height="104" rx="9" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="853" y="408" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#26482B">Azolla (fougère + cyanobactérie Anabaena) : bassin CLOS</text>
+  <text x="853" y="432" text-anchor="middle" class="sans" font-size="12.8" fill="#2D241C">Double sa masse en 3–5 j · Fixe N₂ de l'air (4–5 % N sec, 25 % protéines)</text>
+  <text x="853" y="454" text-anchor="middle" class="sans" font-size="12.5" fill="#2F5938">✓ Paillis azoté gratuit + aliment canards/poules · ✗ Ne JAMAIS relâcher en rivière !</text>
+  <text x="853" y="476" text-anchor="middle" class="sans" font-size="12" fill="#5D4F42">Autres berges : Raifort, Menthe aquatique, Châtaigne d'eau (Trapa natans)</text>
+
+</svg>
+</body>
+</html>

@@ -43,6 +43,54 @@ Un panier rond traditionnel en osier se monte de bas en haut en six séquences m
 5. **La clôture (les parois du panier)** : montez les flancs au **point croisé** (clôture simple) ou en **clôture à brins suivis** (*clôture à la française* : un brin par montant, chaque brin passe devant 1 ou 2 montants puis derrière 1 montant, en progressant en spirale). Comme un brin d'osier est conique (plus épais au « pied » qu'à la « cime »), veillez à monter horizontalement en pratiquant soit le **pied-sur-pied / cime-sur-cime** (raccords cohérents), soit une alternance maîtrisée gros bout / fin bout pour éviter qu'un côté du panier ne penche !
 6. **La bordure roulée et la pose de l'anse** : trempez les sommets des montants si nécessaire, puis rabattez-les dans une **bordure roulée** classique (par exemple **à 3 brins : derrière 1, devant 2**, puis finitions rentrées à l'intérieur) qui emprisonne solidement la clôture. Pour une **anse de récolte solide**, taillez en biseau une forte tige d'osier de 2 ans ou de noisetier souple, enfoncez chaque extrémité profondément dans la paroi (jusqu'à la torche !) de part et d'autre du panier, puis enroulez 4 à 6 brins fins d'osier en spirale serrée tout le long de l'arceau et bloquez les bouts en « oreilles » sous la bordure.
 
+:::cartes id=gestes-vannerie-panier cols=2
+@titre Les 4 gestes clés du panier rond en osier
+@soustitre Du fond croisé jusqu'à l'anse solidement ancrée : quatre verrouillages mécaniques qui tiennent vingt ans sans un seul clou.
+
+---
+image: carte-vannerie-fond-croise.webp
+alt: Illustration naturaliste d'une croisée d'osier 4×4 fendue au centre et tressée en étoile en donnant une courbure en cul de bouteille
+badge: Étape 1 · Fond
+ton: forest
+titre: 1. Croisée & fond bombé « cul de bouteille »
+meta: Croisée 3×3 ou 4×4 · bombé dedans, creux dessous
+
+Fendez au couteau 3 ou 4 gros brins au milieu, glissez les brins croisés à 90° puis liez par deux tours avant d'écarter les rayons en étoile. Tressez serré en donnant une légère courbure **bombée vers l'intérieur** (creuse dessous) : seul l'anneau externe touche terre et le panier reste parfaitement stable.
+
+---
+image: carte-vannerie-piquage-montants.webp
+alt: Piquage des montants taillés en biseau au poinçon autour du fond d'osier puis pincement doux à la base au sécateur pour les relever à 90°
+badge: Étape 2 · Montants
+ton: ochre
+titre: 2. Piquage au poinçon & relevage à 90°
+meta: 24 à 32 montants · biseau long · pincement doux
+
+Taillez les gros bouts en long biseau et enfoncez deux montants de part et d'autre de chaque rayon à l'aide du poinçon. Avant de les relever à la verticale, **pincez délicatement la base au sécateur** sans couper les fibres pour plier net à 90° sans casser, puis rassemblez les sommets en gerbe.
+
+---
+image: carte-vannerie-cloture-torche.webp
+alt: Tressage d'une torche à trois brins à la base des parois suivie de la clôture horizontale tassée régulièrement au battoir de vannier
+badge: Étape 3 · Parois
+ton: slate
+titre: 3. Torche de base & clôture tassée au battoir
+meta: 2–3 rangs de torche · pied-sur-pied · tassement ferme
+
+Montez 2 à 3 rangs de **torche à 3 brins** pour figer l'écartement des montants et verrouiller la jonction fond-paroi. Poursuivez la clôture en veillant à rester horizontal (raccords pied-sur-pied / cime-sur-cime pour compenser la conicité de l'osier) et tassez chaque tour au battoir pour chasser tout jeu futur.
+
+---
+image: carte-vannerie-bordure-anse.webp
+alt: Finition d'un panier en osier par une bordure roulée à trois brins et pose d'une anse robuste enfoncée jusqu'à la torche puis ligaturée en spirale
+badge: Étape 4 · Finition
+ton: terracotta
+titre: 4. Bordure roulée & anse ancrée à cœur
+meta: Derrière 1, devant 2 · anse jusqu'à la torche
+
+Réhumidifiez les pointes puis rabattez les montants dans une **bordure roulée** serrée (derrière 1, devant 2) qui emprisonne la clôture. Pour une anse porteuse de récolte, enfoncez les bouts biseautés d'un arceau souple **profondément jusqu'à la torche**, puis habillez-le de 4 à 6 brins fins serrés en spirale bloqués sous la bordure.
+
+===
+**Secret anti-casse** : travaillez toujours un osier séché 3–6 mois, réhydraté à l'eau froide puis mis en moite 12–24 h sous toile humide ; coupez chaque bout intérieur en biseau appuyé contre un montant.
+:::
+
 :::attention Trois erreurs qui font casser l'osier ou vriller le panier
 - **Tresser un osier sec ou mal ressuyé** : si le brin craque au pliage, ne forcez jamais — remettez la botte sous toile humide quelques heures (ou pulvérisez les pointes sèches pendant le travail).
 - **Oublier de tasser au battoir** : frappez régulièrement le dessus de la clôture avec une planchette ou un petit marteau de vannier pour chasser les vides entre les rangs ; un panier mal tassé s'affaisse dès la première récolte lourde de courges ou de pommes de terre.

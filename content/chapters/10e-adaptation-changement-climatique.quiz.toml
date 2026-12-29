@@ -1,0 +1,95 @@
+title = "Contrôle du chapitre 10.5 — Adaptation au climat 2050 (+2 à +4 °C) & espèces invasives émergentes"
+intro = "Huit questions pratiques sur les analogues climatiques, les heures de froid des fruitiers, les sols-éponges, l'ombrage agroforestier et la gestion réaliste des ravageurs et plantes invasives."
+
+[[questions]]
+id = "clim2050-q1"
+kind = "choice"
+image = "climat-futur-analogues-invasives.webp"
+prompt = "En observant l'aménagement d'un jardin-verger adapté au climat 2050, quelle combinaison d'éléments agit le plus efficacement pour abaisser de 8 à 12 °C la température du sol et réduire l'évapotranspiration de 20 à 35 % ?"
+options = [
+  "Un sol travaillé finement à nu chaque semaine sous une bâche plastique noire",
+  "L'association d'une haie brise-vent perméable, d'arbres/voiles d'ombrage tamisant le soleil de l'après-midi, de noues d'infiltration et d'un paillis organique clair épais (10–15 cm)",
+  "Un arrosage quotidien par aspersion en plein midi à 14 h",
+  "La plantation exclusive de pommiers sur porte-greffe nanisant M9 en plein vent"
+]
+correct_index = 1
+explanation = "La haie brise-vent perméable (porosité 40–50 %) réduit l'évapotranspiration de 20 à 35 % jusqu'à 10–12 fois sa hauteur, tandis qu'un paillis clair réfléchissant et l'ombrage agroforestier ou en filet (30–40 %) gardent la terre 8 à 12 °C plus fraîche et les fleurs fertiles."
+
+[[questions]]
+id = "clim2050-q2"
+kind = "choice"
+prompt = "Pourquoi des hivers nettement plus doux (+2,7 à +4 °C) posent-ils un DOUBLE problème physiologique aux arbres fruitiers tempérés classiques (pommier, cerisier, cassissier, abricotier) ?"
+options = [
+  "Les arbres ont besoin de neige obligatoire sur leurs branches pour absorber du CO₂",
+  "La baisse des heures de froid (0–7,2 °C) empêche de bien lever la dormance (débourrement erratique), tandis que les redoux de février réveillent les bourgeons 2–3 semaines plus tôt et les exposent aux gelées tardives de printemps",
+  "La chaleur hivernale transforme directement l'azote du sol en cuivre toxique",
+  "Les racines cessent définitivement de pousser au-dessus de 5 °C"
+]
+correct_index = 1
+explanation = "Les rosacées tempérées exigent un quota d'heures de froid entre 0 et 7,2 °C pour sortir proprement d'endodormance, puis un cumul de chaleur pour débourrer : des hivers doux perturbent la floraison des plus exigeantes tout en avançant la floraison des précoces face aux gelées d'avril."
+
+[[questions]]
+id = "clim2050-q3"
+kind = "choice"
+prompt = "Quel gain approximatif de réserve utile en eau obtient-on dans les 30 premiers centimètres du sol lorsqu'on augmente son taux de matière organique (humus) de +1 % ?"
+options = [
+  "Environ 1 à 2 litres par m²",
+  "Environ 15 à 20 litres par m² (soit 150 à 200 m³ par hectare)",
+  "Environ 200 litres par m²",
+  "Aucun gain, seul le sable retient l'eau utile"
+]
+correct_index = 1
+explanation = "Chaque +1 % de matière organique dans les 30 premiers centimètres retient environ 15 à 20 L d'eau utile par m² (150 à 200 m³/ha) tout en multipliant la vitesse d'infiltration lors des orages violents."
+
+[[questions]]
+id = "clim2050-q4"
+kind = "choice"
+image = "ravageurs-emergents-invasives.webp"
+prompt = "Sur la planche d'espèces envahissantes, quel critère anatomique précis permet de distinguer le scarabée japonais (Popillia japonica) de notre hanneton des jardins autochtone, et quelle mesure est STRICTEMENT déconseillée au potager ?"
+options = [
+  "Il porte 2 anneaux blancs sur les antennes ; il faut l'arroser au purin d'ortie",
+  "Il porte un thorax vert métallique, des élytres cuivrés et 5 touffes de poils blancs de chaque côté de l'abdomen (+ 2 à l'arrière) ; il faut le signaler (FREDON/SRAL) et NE PAS poser de piège à phéromones dans un petit jardin",
+  "Il possède une épine ventrale rouge ; il faut labourer le gazon en juillet",
+  "Il est entièrement noir avec une ligne blanche sur le thorax ; il faut combler la mare"
+]
+correct_index = 1
+explanation = "Les 5 paires de touffes blanches latérales + 2 postérieures identifient formellement Popillia japonica (organisme de quarantaine prioritaire à signaler). Les pièges à phéromones attirent les adultes sur 150–250 m et aggravent les dégâts sur place."
+
+[[questions]]
+id = "clim2050-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour éradiquer rapidement un massif de renouée du Japon (Reynoutria japonica), le plus efficace est de broyer les tiges à la débroussailleuse puis de passer un coup de motoculteur et de composter les résidus."
+answer = false
+explanation = "Faux ! C'est la pire erreur possible : un simple fragment de tige ou de rhizome de 1 cm (0,7 g) suffit à régénérer un nouveau massif. Il faut au contraire éviter tout broyage/travail du sol et épuiser les rhizomes par bâchage opaque débordant sur 3–5 ans ou fauche manuelle répétée sans dispersion."
+
+[[questions]]
+id = "clim2050-q6"
+kind = "choice"
+prompt = "Quelle combinaison de cultures vivrières et fruitières est la mieux adaptée à un jardin évoluant vers un climat chaud et sec (+3 à +4 °C) avec des étés peu arrosés ?"
+options = [
+  "Cassissier en plein soleil, céleri-rave non paillé et pommier sur porte-greffe nanisant M9",
+  "Figuier bifère, kaki (plaqueminier), grenadier, amandier tardif sur GF677, associés au sorgho (C₄), pois chiche et niébé",
+  "Myrtillier en sol calcaire sec, épinard semé le 10 juillet en plein soleil et maïs sans irrigation",
+  "Caroubier planté en Lorraine et framboisier remontant sans filet ni paillage"
+]
+correct_index = 1
+explanation = "Figuier, kaki, grenadier et amandier à floraison tardive (sur porte-greffe profond GF677 ou franc) ont de faibles besoins en froid et tolèrent bien la chaleur sèche ; côté vivriers, le sorgho en C₄ (−30 à −40 % d'eau vs maïs), le pois chiche et le niébé excellent sous forte chaleur."
+
+[[questions]]
+id = "clim2050-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour éviter la prolifération du moustique tigre (Aedes albopictus), il faut impérativement assécher sa mare écologique alors qu'on peut laisser les soucoupes d'eau sous les pots de fleurs."
+answer = false
+explanation = "Faux, c'est exactement l'inverse ! Le moustique tigre colonise les petits gîtes d'eau stagnante sans prédateurs (soucoupes, arrosoirs, bâches, cuves ouvertes), tandis qu'une mare naturelle équilibrée héberge libellules, notonectes et tritons qui dévorent les larves de moustiques."
+
+[[questions]]
+id = "clim2050-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre logique ces 4 étapes d'adaptation progressive d'un jardin-verger au climat 2050 :"
+steps = [
+  "Identifier son analogue climatique (+2 à +4 °C), sécuriser le paillage clair épais et supprimer les micro-gîtes d'eau stagnante",
+  "Planter en priorité la haie brise-vent perméable et les arbres fruitiers d'avenir (règle des 3 tiers, porte-greffes vigoureux profonds)",
+  "Augmenter le stockage intersaisonnier d'eau de pluie (cuves moustiquairées et noues) et basculer vers un calendrier potager à deux saisons (printemps tôt + automne-hiver)",
+  "Installer des filets calibrés (ombrage 35 % et maille fine 0,8–1 mm) et sélectionner ses semences les plus sobres en réseau local"
+]
+explanation = "On commence par diagnostiquer son analogue et couvrir le sol, on plante vite les ligneux (qui mettent des années à pousser), on structure la réserve d'eau et le calendrier à deux saisons, puis on affine la protection par filets et la sélection locale."

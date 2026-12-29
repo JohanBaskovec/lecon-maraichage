@@ -425,3 +425,100 @@ rows = [
 ]
 tip_label = "Conformité légale & pacte écrit"
 tip = "Deux clés évitent 90 % des drames en autonomie rurale : anticiper les cadres légaux incontournables (SPANC avant tout chantier d'eau usée, Douanes pour tout alambic) et formaliser par écrit les règles d'argent, de travail et de sortie avant de lancer un projet collectif."
+
+[[sheets]]
+number = 25
+id = "fiche-25"
+title = "Climat 2050, Masterplan 0–5, Serre bioclimatique & Potager PMR"
+search_summary = "analogues climatiques 2050 heures froid ombrage 30 50 masterplan zonage 0 5 yeomans geoportail brgm table pmr 75 85 cm serre bioclimatique walipini"
+kind = "table"
+columns = ["Domaine & Chapitre", "Repères chiffrés & cotes exactes", "Erreur critique à éviter"]
+rows = [
+  ["Climat 2050 & invasives (Ch. 10.5)", "Analogues : +2 à +3 °C (~250–400 km au Sud) · Ombrage d'été : voile 30–40 % (solanacées/laitues) · Ravageurs : filets ≤ 0,8 mm (D. suzukii), pièges sélectifs frelon", "Planter des pommiers très exigeants en heures de froid (> 1 000 h < 7,2 °C) en plaine chaude ou choisir des variétés à floraison ultra-précoce exposée aux gels tardifs."],
+  ["Masterplan & zonage 0–5 (Ch. 11.3)", "Zone 1 (0–25 m) : pépinière, eau, compost, planches quotidiennes · Zone 2 : garde/poules · Zone 3 : verger/vivrier · Cartes : Géoportail, BRGM (argiles RGA), Géorisques (PPRI)", "Construire ou planter avant d'avoir observé le terrain 4 saisons (vents dominants, poches de gel en bas-fond, ruissellement d'orage) : l'eau et les accès se pensent avant les clôtures."],
+  ["Potager inclusif PMR & enfants (Ch. 11.4)", "Table PMR : hauteur 75–85 cm, dégagement genoux 70 cm, profondeur substrat 30–35 cm, portée max 60–65 cm · Allées stabilisées 120–150 cm (rotation Ø 150 cm) · Bac enfants : 30–40 cm", "Remplir une table surélevée de terre argileuse lourde (surcharge > 500 kg/m² + asphyxie) ou planter ricin, digitale, datura, muguet ou if près d'un carré pédagogique enfants."],
+  ["Serre bioclimatique & Walipini (Ch. 14.5)", "Vitrage plein Sud incliné 45–60° (soleil d'hiver 20–25°) · Mur Nord isolé R ≥ 4 peint en blanc · Masse thermique : 200–400 L d'eau/m² vitré · Ouvrants ≥ 15–20 % surface sol", "Creuser un Walipini en sol argileux plat ou nappe haute sans drainage gravitaire périmétrique : vous obtenez une piscine glaciale, humide et improductive en 1 hiver."],
+]
+tip_label = "Ordre d'or de conception"
+tip = "Observez toujours selon l'échelle de permanence de Yeomans : climat → relief → eau → accès → arbres/haies → bâtiments → clôtures → sol. Un mètre gagné en Zone 1 économise des dizaines de kilomètres de brouette par an."
+
+[[sheets]]
+number = 26
+id = "fiche-26"
+title = "Génétique paysanne (F1→F7), Agrumes/Olivier, Littoral & Cultures spécialisées"
+search_summary = "mendel punnett dehybridation f1 f7 landrace grex poncirus citrumelo orangerie froide olivier saumure littoral halophyte cresson douve azolla lin rouissage houblon safran truffe"
+kind = "table"
+columns = ["Domaine & Chapitre", "Repères agronomiques & seuils exacts", "Point de vigilance majeur"]
+rows = [
+  ["Génétique & sélection paysanne (Ch. 15.5)", "Dé-hybridation autogames (tomate, haricot) : F1 → F7 (> 97 % fixe) · Effectif anti-consanguinité : 5–20 pieds (autogames) vs 40–200 pieds (allogames : maïs, courges, choux)", "Récolter ses graines sur un seul pied de courge ou de maïs (dépression de consanguinité rapide) ou sur les derniers fruits malades de fin d'automne."],
+  ["Agrumes, olivier & subtropicaux (Ch. 16.9)", "Porte-greffes froids : Poncirus trifoliata (−15 °C), Citrumelo 4475 (−12 °C) · Orangerie froide : 2–10 °C lumineuse · Substrat : 30 % pouzzolane/écorces · Olives : saumure 8–10 %", "Hiverner un citronnier dans un salon chauffé à 20 °C et sec (chute totale des feuilles + cochenilles) ou planter un olivier en terre argileuse gorgée d'eau l'hiver."],
+  ["Potager littoral & aquatique (Ch. 18.5)", "Haie filtrante halotolérante (argousier, tamaris, griselinia, atriplex) · Cresson de fontaine : eau courante 8–15 °C, clôture anti-bétail · Azolla : fixation N₂ gratuite (paillis riche)", "Cueillir du cresson ou une Apiacée sauvage en ruisseau pâturé : risque de douve du foie (Fasciola hepatica — cuire !) et confusion mortelle avec l'œnanthe safranée."],
+  ["Lin, houblon, safran & truffe (Ch. 18.6)", "Lin textile : semis dense 1 800 gr./m², arrachage, rouissage 4–6 sem., teillage · Houblon : pieds femelles, 3–4 lianes/fil 5 m · Safran : plantation juil.–août, récolte oct., sol drainant", "Laisser un pied mâle de houblon polliniser la houblonnière (cônes pleins de graines amères) ou arroser les bulbes de safran en plein repos sec estival (pourriture)."],
+]
+tip_label = "Adaptation locale & patience"
+tip = "En arboriculture subtropicale comme en sélection paysanne, le porte-greffe, le drainage hivernal et la diversité génétique (populations / landraces) pèsent plus lourd que n'importe quel engrais."
+
+[[sheets]]
+number = 27
+id = "fiche-27"
+title = "Trésorerie maraîchère (BFR), EBE, Aides (DJA/PCAE), Vente & Main-d'œuvre"
+search_summary = "tresorerie bfr creux printemps ebe micro-ba reel dja pcae msa atexa amap marche etal restaurateurs entraide wwoofing stage tesa travail dissimule"
+kind = "table"
+columns = ["Pilotage & Chapitre", "Ratios & obligations clés (France)", "Piège financier ou juridique fatal"]
+rows = [
+  ["BFR & trésorerie mensuelle (Ch. 22.4)", "60–70 % des achats sortent de janv. à mai (semences, terreau, bâches, MSA) · Matelas BFR recommandé : 6 à 12 mois de charges fixes avant démarrage · Formule : CA − charges = EBE", "Confondre chiffre d'affaires encaissé en août et revenu net : sans provision MSA/impôts ni matelas BFR, une ferme rentable tombe en cessation de paiement en avril."],
+  ["Comptabilité, aides & retraite (Ch. 22.4)", "Micro-BA (abattement 87 %, plafond légal) vs Réel (amortissements + déduction charges réelles) · Aides : DJA (< 40 ans, PPP/PE), PCAE investissements · Cotisant solidaire vs Chef MSA/ATEXA", "Négliger son statut social (cotisant solidaire ne valide PAS de trimestres de retraite agricole) ou investir à crédit avant d'avoir validé 2 saisons de débouchés réels."],
+  ["Mix commercial & étal (Ch. 22.5)", "Équilibre résilient : 2–3 canaux (ex. 40 % AMAP préfinancée + 40 % marché/magasin + 20 % chefs) · Affichage obligatoire : prix/kg TTC, origine France, catégorie, label AB certifié", "Tout miser sur un seul gros client ou un seul marché météo-dépendant, ou exposer ses légumes au soleil direct (perte fraîcheur et 15–25 % de démarque)."],
+  ["Main-d'œuvre légale (Ch. 22.5)", "Embauche rapide : TESA (MSA, CDD ≤ 3 mois) · Stage : convention tripartite signée · Entraide (art. L325-1) : strictement réciproque entre agriculteurs · WWOOFing : zéro lien de subordination", "Faire récolter ou vendre sur un marché des bénévoles/WWOOFers en horaires imposés : requalification en travail dissimulé (lourdes sanctions URSSAF/MSA et pénales)."],
+]
+tip_label = "Règle d'or de pérennité"
+tip = "Suivez votre solde bancaire mois par mois sur un tableau 12 colonnes (entrées / sorties réelles + provisions MSA) et déclarez systématiquement toute main-d'œuvre productive en TESA avant la première heure de travail."
+
+[[sheets]]
+number = 28
+id = "fiche-28"
+title = "Nutrition d'hiver, Nixtamalisation, Four à pain, Fumage, Volailles & Pêche"
+search_summary = "nutrition hiver vitamine c d b12 iode omega 3 acide phytique nixtamalisation chaux cendre four pain chaleur tombante fumage froid hap oies dindes histomonose pintades patou peche ikejime parasites"
+kind = "table"
+columns = ["Savoir-faire & Chapitre", "Paramètres techniques & barèmes exacts", "Règle sanitaire impérative"]
+rows = [
+  ["Nutrition & nixtamalisation (Ch. 17.5)", "Phytates : trempage acide 12–24 h, germination, levain long · Maïs grain : cuisson 1 % chaux alimentaire Ca(OH)₂ ou cendre tamisée (pH 11–12) → libère vitamine B3 (niacine) & Ca", "Surveiller les 6 points aveugles d'hiver : vit. C (choucroute crue, choux), vit. D, vit. B12 (produits animaux ou complément), iode (algues/sel iodé), oméga-3 (lin/noix) et fer."],
+  ["Four à pain & fumage à froid (Ch. 23.5)", "Four bois (chaleur tombante) : 320 °C pizzas → 240 °C pain → 180 °C rôtis → 80 °C séchage · Fumage froid : < 25 °C (sciure pure feuillus : hêtre/chêne/fruitiers), sel 2–3 % + pellicule sèche", "Ne JAMAIS fumer au bois résineux, peint ou de palette (goudrons et HAP cancérigènes), et maintenir strictement la température < 25 °C en fumage à froid."],
+  ["Volailles rustiques & chiens (Ch. 25.11)", "Oies : désherbage verger (herbivores) · Pintades : alerte + anti-tiques · Dindes : parcours 100 % séparé des poules (histomonose mortelle) · Chien protection (Patou) ≠ conduite (Border)", "Ne jamais adopter un chien de protection sur un petit jardin clôturé sans troupeau ni travail réel, et poser la signalétique réglementaire sur les parcours pâturés."],
+  ["Pêche eau douce & poisson (Ch. 25.12)", "1ʳᵉ cat. (salmonidés, eau fraîche oxygénée) vs 2ᵉ cat. (cyprinidés/carnassiers) · Carte FNPF + tailles légales · Post-capture : ikejime → saignée immédiate → glace → éviscération", "Parasites (Anisakis, Diphyllobothrium) : cuisson ≥ 63 °C à cœur OU congélation −20 °C pendant ≥ 7 jours avant cru/fumé à froid ; vérifier arrêtés préfectoraux PCB/PFAS."],
+]
+tip_label = "Qualité & chaîne du froid"
+tip = "De la farine au poisson d'eau douce, la biochimie du froid, du sel et des fermentations décide tout : un poisson saigné sur glace ou un pain au levain long change radicalement de valeur nutritionnelle et sanitaire."
+
+[[sheets]]
+number = 29
+id = "fiche-29"
+title = "Herboristerie galénique, Droguerie chimique sûre & Atelier Bois / Métal"
+search_summary = "galenique teinture mere 1 5 oxymel macerat huileux cyp450 millepertuis droguerie vinaigre acide citrique bicarbonate percarbonate javel dichlore rabot affutage 25 30 taraudage iso metal"
+kind = "table"
+columns = ["Discipline & Chapitre", "Formules, ratios & cotes d'atelier", "Danger chimique ou mécanique absolu"]
+rows = [
+  ["Herboristerie galénique (Ch. 27.7)", "Infusion (fleurs/feuilles, 5–10 min couvert) · Décoction (racines/écorces, 10–15 min) · Teinture mère : plante sèche 1:5 alcool 45–60° (3–4 sem.) · Oxymel : 2/3 miel + 1/3 vinaigre cidre", "Interactions médicamenteuses majeures (ex. millepertuis inducteur CYP450 réduisant pilule, anticoagulants, antidépresseurs) : toujours vérifier avec médecin/pharmacien !"],
+  ["Les 6 bases de droguerie (Ch. 27.7)", "Acides (détartrer) : acide citrique (pH 2), vinaigre (pH 2,5) · Bases (dégraisser) : bicarbonate (pH 8,3), savon noir (pH 10), percarbonate (actif ≥ 40–60 °C), cristaux de soude (pH 11)", "JAMAIS mélanger eau de Javel + vinaigre/acide (dégagement mortel de dichlore Cl₂ !). Mélanger vinaigre + bicarbonate les neutralise mutuellement en eau salée + CO₂."],
+  ["Atelier bois manuel & affûtage (Ch. 28.6)", "Ciseau / fer de rabot : planche parfaitement plate + biseau primaire 25° + micro-biseau 30° (pierres 1 000 → 4 000–8 000) + démorfilage · Scie japonaise : coupe en tirant (trait fin)", "Toujours serrer la pièce à l'établi/presse et garder les DEUX mains derrière le tranchant du ciseau à bois (première cause de coupure grave en menuiserie manuelle)."],
+  ["Métal à froid & taraudage ISO (Ch. 28.6)", "Avant-trou taraudage ISO = Ø nominal − pas : M5 → 4,2 mm · M6 → 5,0 mm · M8 → 6,8 mm · M10 → 8,5 mm · Perçage acier : vitesse LENTE + huile de coupe · Taraud : +1/2 tour / −1/4 tour", "Percer l'acier à haute vitesse à sec brûle instantanément le foret HSS ; forcer un taraud sans reculer casse l'outil dans le trou (impossible à repercer)."],
+]
+tip_label = "Étiquetage & précision"
+tip = "En galénique comme en droguerie, zéro flacon anonyme (nom, date, pH/solvant, usage). À l'atelier, un outil bien affûté au micro-biseau coupe sans effort… et glisse beaucoup moins qu'un outil émoussé."
+
+[[sheets]]
+number = 30
+id = "fiche-30"
+title = "Maçonnerie Chaux & Toiture, Électronique/BMS & Sécurité Incendie / OLD"
+search_summary = "chaux aerienne cl 90 nhl 3 5 enduit 3 couches gobetis pureau solin gouttiere 5 mm m multimetre soudure etain bms lifepo4 lithium plating dtu 24 1 faitage 40 cm ramonage bistre old 50 m inondation 30 cm"
+kind = "table"
+columns = ["Bâti & Sécurité (Chapitre)", "Normes, dosages & seuils vitaux", "Ligne rouge à ne jamais franchir"]
+rows = [
+  ["Maçonnerie chaux & toiture (Ch. 30.6)", "Enduit perspirant 3 couches sur pierre : Gobetis NHL 3,5 (1 vol./2 sable) → Corps d'enduit (1/2,5–3) → Finition CL 90 ou NHL 2 (1/3) · Gouttière : pente 5 mm/m · Solin zinc engravé", "Ne JAMAIS enduire un mur ancien en pierre/terre au ciment Portland étanche (bloque l'évaporation et pourrit le mur par remontées capillaires) ; zéro montée sur toit humide sans harnais."],
+  ["Électronique & batteries BMS (Ch. 30.7)", "Dépannage : 1. Débrancher · 2. Continuité/fusible/câble · 3. Condensateurs gonflés · 4. Soudure brillante concave (350 °C) · LiFePO₄ : BMS équilibré, charge STRICTEMENT > 0 °C (stockage 40–60 %)", "Ne JAMAIS ouvrir un micro-ondes ou bloc secteur sous tension (condensateurs haute tension mortels) ni charger une batterie lithium gelée (lithium plating → incendie)."],
+  ["Fumisterie DTU 24.1 & ramonage (Ch. 31.5)", "Conduit simple paroi : distance feu ≥ 3×Ø (≥ 37,5 cm) · Isolé double paroi : ≥ 8 cm · Débouché ≥ +40 cm au-dessus faîtage · Bois sec < 20 % · Ramonage mécanique 1–2×/an + DAAF + CO EN 50291", "Une bûche chimique ne remplace JAMAIS un ramonage mécanique au hérisson : le bistre (bois humide / feu couvé) provoque des feux de cheminée à > 1 000 °C."],
+  ["Feux de forêt OLD 50 m & crue (Ch. 31.5)", "OLD : débroussaillement 50 m autour bâtis + 10 m voies d'accès · Zone 0–10 m : zéro tas bois ni haie cyprès · Houppiers espacés ≥ 3 m, élagage bas 2 m · Crue : couper courant/gaz, monter à l'étage", "Feu approchant : confiner en maison en dur (sauf ordre précoce), ne JAMAIS fuir en voiture dans la fumée. Crue : 30 cm d'eau en mouvement suffisent à emporter une voiture !"],
+]
+tip_label = "Les 3 chiffres qui sauvent des vies"
+tip = "Retenez ces trois repères absolus : +40 cm au-dessus du faîtage et bois < 20 % pour le poêle ; 0 °C minimum pour charger toute batterie lithium ; 30 cm d'eau courante = danger mortel en voiture."
+

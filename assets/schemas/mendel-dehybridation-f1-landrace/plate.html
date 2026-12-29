@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 540px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 540px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="540">
+<svg viewBox="0 0 1140 540" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="540" fill="url(#paper-bg)"/>
+  
+  <!-- Left: Punnett Square F1 x F1 -> F2 (3:1) -->
+  <rect x="18" y="18" width="440" height="504" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="238" y="48" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2D241C">Croisement F1 (Rr) × F1 (Rr) → F2</text>
+  <!-- Headers -->
+  <text x="210" y="92" text-anchor="middle" class="serif" font-size="18" font-weight="700" fill="#A63F2B">R</text>
+  <text x="342" y="92" text-anchor="middle" class="serif" font-size="18" font-weight="700" fill="#B67A22">r</text>
+  <text x="114" y="168" text-anchor="middle" class="serif" font-size="18" font-weight="700" fill="#A63F2B">R</text>
+  <text x="114" y="298" text-anchor="middle" class="serif" font-size="18" font-weight="700" fill="#B67A22">r</text>
+  <!-- 2x2 grid -->
+  <rect x="144" y="106" width="132" height="126" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.8"/>
+  <circle cx="210" cy="150" r="24" fill="#B8422E"/>
+  <text x="210" y="156" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#FFF">RR</text>
+  <text x="210" y="200" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#7D2919">Rouge fixe</text>
+  <text x="210" y="218" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">Homozygote (25 %)</text>
+
+  <rect x="284" y="106" width="132" height="126" rx="8" fill="#F7E9E5" stroke="#C86752" stroke-width="1.5"/>
+  <circle cx="350" cy="150" r="24" fill="#C95944"/>
+  <text x="350" y="156" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#FFF">Rr</text>
+  <text x="350" y="200" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#7D2919">Rouge instable</text>
+  <text x="350" y="218" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">Hétérozygote (25 %)</text>
+
+  <rect x="144" y="240" width="132" height="126" rx="8" fill="#F7E9E5" stroke="#C86752" stroke-width="1.5"/>
+  <circle cx="210" cy="284" r="24" fill="#C95944"/>
+  <text x="210" y="290" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#FFF">Rr</text>
+  <text x="210" y="334" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#7D2919">Rouge instable</text>
+  <text x="210" y="352" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">Hétérozygote (25 %)</text>
+
+  <rect x="284" y="240" width="132" height="126" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.8"/>
+  <circle cx="350" cy="284" r="24" fill="#D9A33A"/>
+  <text x="350" y="290" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#2D241C">rr</text>
+  <text x="350" y="334" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#7A4F10">Jaune fixe !</text>
+  <text x="350" y="352" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42">Récessif pur (25 %)</text>
+
+  <rect x="44" y="388" width="388" height="114" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="238" y="414" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#26482B">Loi 3 : 1 en F2 — Dé-hybridation F1 → F7</text>
+  <text x="238" y="438" text-anchor="middle" class="sans" font-size="12.8" fill="#2D241C">Chaque autofécondation divise par 2 l'hétérozygotie :</text>
+  <text x="238" y="460" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#2F5938">F1: 0 % fixe · F2: 50 % · F4: 87,5 % · F7: 98,4 % fixe !</text>
+  <text x="238" y="484" text-anchor="middle" class="sans" font-size="12" fill="#5D4F42">Un trait récessif (rr) est déjà 100 % fixé dès F2.</text>
+
+  <!-- Right Top: Homozygosity fixation curve F1 to F8 -->
+  <rect x="476" y="18" width="646" height="252" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="799" y="45" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Courbe de fixation d'une variété (autogame F1 → F8)</text>
+  <line x1="534" y1="220" x2="1084" y2="220" stroke="#8C7A64" stroke-width="1.6"/>
+  <line x1="534" y1="68" x2="534" y2="220" stroke="#8C7A64" stroke-width="1.6"/>
+  <text x="524" y="74" text-anchor="end" class="sans" font-size="11.5">100 %</text>
+  <text x="524" y="148" text-anchor="end" class="sans" font-size="11.5">50 %</text>
+  <text x="524" y="222" text-anchor="end" class="sans" font-size="11.5">0 %</text>
+  <!-- 95% threshold -->
+  <line x1="534" y1="76" x2="1084" y2="76" stroke="#2F5938" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="1080" y="100" text-anchor="end" class="sans" font-size="11.5" font-weight="700" fill="#2F5938">Variété stabilisée (&gt; 97 %)</text>
+  <!-- Curve points: F1(0), F2(50), F3(75), F4(87.5), F5(93.75), F6(96.9), F7(98.4), F8(99.2) -->
+  <polyline points="554,220 626,144 698,106 770,87 842,78 914,73 986,70 1058,69" fill="none" stroke="#2F5938" stroke-width="3.2"/>
+  <circle cx="554" cy="220" r="5" fill="#A63F2B"/><text x="554" y="242" text-anchor="middle" class="sans" font-size="12" font-weight="700">F1</text>
+  <circle cx="626" cy="144" r="5" fill="#B67A22"/><text x="626" y="242" text-anchor="middle" class="sans" font-size="12" font-weight="700">F2</text>
+  <circle cx="698" cy="106" r="5" fill="#B67A22"/><text x="698" y="242" text-anchor="middle" class="sans" font-size="12" font-weight="700">F3</text>
+  <circle cx="770" cy="87" r="5" fill="#4F7D57"/><text x="770" y="242" text-anchor="middle" class="sans" font-size="12" font-weight="700">F4</text>
+  <circle cx="842" cy="78" r="5" fill="#4F7D57"/><text x="842" y="242" text-anchor="middle" class="sans" font-size="12" font-weight="700">F5</text>
+  <circle cx="914" cy="73" r="5" fill="#2F5938"/><text x="914" y="242" text-anchor="middle" class="sans" font-size="12" font-weight="700">F6</text>
+  <circle cx="986" cy="70" r="5.5" fill="#2F5938"/><text x="986" y="242" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#2F5938">F7 ✓</text>
+  <circle cx="1058" cy="69" r="5" fill="#2F5938"/><text x="1058" y="242" text-anchor="middle" class="sans" font-size="12" font-weight="700">F8</text>
+  <text x="646" y="164" class="sans" font-size="11.5" font-weight="700" fill="#A63F2B">Explosion diversité</text>
+
+  <!-- Right Bottom: Minimum Population Size Ne anti-inbreeding -->
+  <rect x="476" y="286" width="646" height="236" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="799" y="314" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Effectif minimal (Ne) anti-consanguinité par biologie florale</text>
+  <rect x="498" y="332" width="190" height="170" rx="9" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="593" y="356" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#26482B">Autogames strictes</text>
+  <text x="593" y="384" text-anchor="middle" class="serif" font-size="24" font-weight="700" fill="#2F5938">10–20 pieds</text>
+  <text x="593" y="414" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Tomate · Pois · Haricot</text>
+  <text x="593" y="434" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Laitue · Blé · Orge</text>
+  <text x="593" y="468" text-anchor="middle" class="sans" font-size="12" fill="#2F5938">Faible dépression génétique</text>
+
+  <rect x="704" y="332" width="190" height="170" rx="9" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+  <text x="799" y="356" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7A4F10">Semi-allogames</text>
+  <text x="799" y="384" text-anchor="middle" class="serif" font-size="24" font-weight="700" fill="#B67A22">20–50 pieds</text>
+  <text x="799" y="414" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Poivron · Aubergine</text>
+  <text x="799" y="434" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Fève · Courges (6–20)</text>
+  <text x="799" y="468" text-anchor="middle" class="sans" font-size="12" fill="#7A4F10">Mélanger graines de tous</text>
+
+  <rect x="910" y="332" width="190" height="170" rx="9" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="1005" y="356" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#7D2919">Allogames strictes</text>
+  <text x="1005" y="384" text-anchor="middle" class="serif" font-size="24" font-weight="700" fill="#A63F2B">80–200 pieds</text>
+  <text x="1005" y="414" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Maïs · Choux · Carotte</text>
+  <text x="1005" y="434" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Oignon · Betterave · Seigle</text>
+  <text x="1005" y="468" text-anchor="middle" class="sans" font-size="12" fill="#7D2919">⚠ Dégénérescence rapide !</text>
+
+</svg>
+</body>
+</html>

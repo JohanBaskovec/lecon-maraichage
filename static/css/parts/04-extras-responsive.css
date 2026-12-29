@@ -488,6 +488,11 @@ figure.has-zoom-hint:hover .zoom-hint {
   color: var(--forest-deep);
 }
 
+.glossary-popover-badge.badge-kind-mushroom {
+  background: rgba(122, 79, 18, 0.14);
+  color: #6b420f;
+}
+
 .glossary-popover-depth {
   font-size: 0.74rem;
   font-weight: 600;

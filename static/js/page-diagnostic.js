@@ -10,6 +10,10 @@ const PLANT_GROUPS = [
   { id: "legumineuses", label: "Haricot, petit pois, fève" },
   { id: "petits-fruits", label: "Fraisier, framboisier, petits fruits" },
   { id: "verger-fruitiers", label: "Arbres fruitiers (pommier, poirier, pêcher, cerisier…)" },
+  { id: "vigne", label: "Vigne (feuilles, grappes, sarments)" },
+  { id: "elevage-animaux", label: "Basse-cour, lapins & ruminants (poules, chèvres, brebis…)" },
+  { id: "ruches-abeilles", label: "Ruches & abeilles (couvain, varroa, frelon)" },
+  { id: "sol-compost", label: "Sol, planches & tas de compost" },
   { id: "toutes", label: "Je ne sais pas / plusieurs plantes / un insecte" },
 ];
 
@@ -19,6 +23,8 @@ const ZONE_LABELS = {
   "jeunes-plants": "Jeunes plants, semis ou racines",
   animaux: "Insecte ou petite bête observée",
   verger: "Arbres fruitiers & petits fruits (cloque, tavelure, carpocapse, momies…)",
+  elevage: "Élevage, basse-cour & ruches",
+  "sol-compost": "Sol, compost & déséquilibres agronomiques",
 };
 
 function initDiagnosticPage() {

@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 25.5 — Abeilles, miel, cire & pollinisateurs"
-intro = "Cinq questions sur l'équilibre entre abeilles domestiques et sauvages, les produits de la ruche et la santé des colonies."
+intro = "Huit questions pratiques sur l'équilibre entre abeilles domestiques et sauvages, la biologie de la colonie, les modèles de ruches, le calendrier apicole, les produits et la santé du couvain."
 
 [[questions]]
 id = "api-q1"
@@ -60,3 +60,36 @@ steps = [
   "Suivre la pression Varroa et récolter uniquement le surplus operculé dans la hausse"
 ]
 explanation = "On se forme d'abord, on prépare l'environnement et le voisinage, on déclare obligatoirement son rucher (NAPI), puis on assure le suivi sanitaire Varroa avant toute récolte mesurée dans la hausse."
+
+[[questions]]
+id = "api-q6"
+kind = "choice"
+prompt = "En plein hiver (janvier), si une pesée rapide révèle que votre ruche manque dangereusement de réserves, quel type de nourrissement d'urgence devez-vous EXCLUSIVEMENT utiliser ?"
+options = [
+  "Un sirop très liquide 50/50 versé en grande quantité pour stimuler la ponte",
+  "Une pâte candi solide posée directement au-dessus de la grappe (sans apporter d'humidité froide), alors que le sirop 70/30 est réservé à septembre",
+  "Du miel acheté en grande surface mélangé à de l'eau froide",
+  "Ouvrir toute la ruche par 4 °C pour retirer les cadres vides"
+]
+correct_index = 1
+explanation = "En hiver, un sirop liquide refroidit la colonie et déclenche la dysenterie : seule la pâte candi solide convient de novembre à mars (et ne jamais utiliser de miel d'origine inconnue à cause des spores de loque américaine !)."
+
+[[questions]]
+id = "api-q7"
+kind = "choice"
+prompt = "Lors d'une visite de ruche, vous observez un couvain clairsemé avec des opercules sombres, affaissés et percés, une odeur de colle forte et une larve brun café qui file sur plus de 2 cm au bout d'une allumette. Que suspectez-vous et quelle est votre obligation ?"
+options = [
+  "Un simple couvain plâtré bénin sans aucune précaution particulière",
+  "Une loque américaine (Paenibacillus larvae), maladie réglementée à déclaration obligatoire auprès de la DDPP/GDS dont les spores résistent plusieurs décennies",
+  "Un manque normal de pollen en fin d'hiver",
+  "Une attaque de frelon asiatique dans le corps de ruche"
+]
+correct_index = 1
+explanation = "Le test de l'allumette filant (> 2 cm) sur larves brun café sous opercules affaissés/percés signe la loque américaine, une maladie bactérienne réglementée à déclaration obligatoire."
+
+[[questions]]
+id = "api-q8"
+kind = "boolean"
+prompt = "Vrai ou Faux : Le miel brut bio de son propre rucher peut être donné sans danger sur la tétine ou dans le biberon d'un nourrisson de 6 mois pour soulager un rhume."
+answer = false
+explanation = "Faux — INTERDICTION ABSOLUE (ANSES / OMS) ! Aucun miel (même bio, local ou cuit) ne doit être donné à un enfant de moins d'un an en raison du risque de botulisme infantile par germination de spores de Clostridium botulinum."

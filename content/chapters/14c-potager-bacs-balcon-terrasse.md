@@ -12,6 +12,11 @@ En pleine terre, les racines peuvent descendre chercher la fraîcheur et l'eau c
     2. Positionnez toujours les bacs profonds **le long du mur porteur de l'immeuble**, jamais en bout de porte-à-faux près du garde-corps.
     3. Vérifiez toujours le poids **arrosé** (bac + substrat saturé + plante adulte) avant d'installer un grand bac.
 
+:::attention Sécurité structurelle : ne surchargez JAMAIS un balcon ou une toiture-terrasse !
+- Un balcon résidentiel standard supporte **350 kg/m² tout compris** (bacs gorgés d'eau + mobilier + occupants), et certaines **toitures-terrasses privées sur dalle portée** ne sont calculées qu'à **150 kg/m²** !
+- Ne remplissez jamais un grand bac de terre de jardin franche (`1,5–1,7 kg/L` saturée) : utilisez un **substrat allégé (`≈ 0,70 kg/L`)** et plaquez toujours vos plus gros bacs **contre le mur porteur**, jamais en bout de porte-à-faux.
+:::
+
 ## 2. Anatomie d'un bac potager vivant & profondeurs minimales
 
 La profondeur du bac fixe mathématiquement ce qui va prospérer ou végéter :
@@ -28,6 +33,10 @@ La profondeur du bac fixe mathématiquement ce qui va prospérer ou végéter :
 2. **Trous de drainage généreux (Ø 15 mm tous les 20 cm)** : **zéro drainage = asphyxie racinaire garantie** dès le premier orage ! Ne bouchez jamais un bac avec une soucoupe pleine d'eau stagnante.
 3. **Simple grille fine ou carré de géotextile sur les trous (et NON un lit de billes d'argile !)** : contrairement à une idée reçue tenace, placer 4 cm de billes d'argile ou de graviers au fond d'un bac **n'améliore pas le drainage — c'est l'inverse** ! La discontinuité texturale entre un substrat fin et une couche grossière crée une **nappe perchée** (*perched water table*) : l'eau ne descend dans les billes que lorsque la base du terreau est totalement saturée, ce qui **remonte la zone saturée plus près des racines** et réduit la profondeur utile du bac. Couvrez simplement les trous d'une grille fine ou d'un morceau de géotextile perméable pour retenir le substrat, et assurez le drainage grâce à un **substrat homogène et poreux sur toute la hauteur** (incluant 20 % de perlite — ou de pouzzolane fine en rez-de-jardin — bien mélangée).
 4. **Paillage fin de surface (3 cm)** : paillettes de chanvre, lin, cosses de sarrasin ou feuilles broyées — indispensable pour diviser l'évaporation estivale par deux et empêcher la croûte de battance.
+
+:::terrain Montage express d'un bac durable sans « nappe perchée »
+Oubliez le lit de billes d'argile au fond : percez des trous **Ø 15 mm tous les 20 cm**, posez juste une **grille fine ou un carré de géotextile** dessus, remplissez sur toute la hauteur de votre mélange homogène (`50 %` terreau fibreux / `30 %` compost mûr / `20 %` perlite), puis surélevez le bac sur **cales de 2–3 cm** et testez l'humidité au doigt à 5 cm avant chaque arrosage.
+:::
 
 ## 3. La recette du substrat vivant allégé & la nutrition en bac
 
@@ -59,6 +68,13 @@ En plein été, un pot de tomates en plein soleil réclame parfois un arrosage *
 - **Plein Sud / Sud-Ouest (> 6 h de soleil direct)** : tomates cerises ou naines compactes (*Sweet Million*, *Dwarf Arctic Rose*), poivrons/piments, aubergine mini, courgette non coureuse, haricots nains ou à rames sur treillis, basilic, thym, romarin. *Attention : prévoir un voile d'ombrage léger lors des canicules > 35 °C.*
 - **Est ou Ouest (3 à 5 h de soleil/jour)** : radis 18 jours, laitues à couper & mesclun, épinards, betteraves rondes, carottes courtes, petits pois nains, fraisiers remontants, persil, ciboulette, haricots nains.
 - **Nord / cour ombragée (< 3 h de soleil direct)** : oubliez les tomates, mais récoltez abondamment **menthe (seule en pot !), ciboulette, persil, coriandre, cerfeuil, oseille, mâche, claytone de Cuba, roquette et jeune mesclun** !
+
+:::retenir Les 4 clés d'un potager productif et sûr sur balcon
+- **Charge & sécurité** : viser un **substrat vivant allégé (`≈ 0,70 kg/L` mouillé)** et respecter la limite **350 kg/m²** (ou `150 kg/m²` en toiture-terrasse privée), bacs lourds contre le mur porteur.
+- **Profondeur adaptée** : `15–20 cm` (radis/mesclun), `25–30 cm` (laitues/haricots/carottes courtes), `40–50 cm` (tomates compactes/poivrons/courgettes).
+- **Substrat 50 / 30 / 20 sans billes au fond** : `50 %` terreau fibreux + `30 %` compost mûr + `20 %` perlite sur grille fine (évite la nappe perchée), surfaçages mensuels.
+- **Autonomie hydrique** : paillage fin `3 cm` + **oyas enterrées** (`4–7 j`) ou **bac à réserve capillaire** (`7–12 j`).
+:::
 
 ## Atelier interactif : calculateur de bac vivant (volume, poids kg/m² & substrat)
 

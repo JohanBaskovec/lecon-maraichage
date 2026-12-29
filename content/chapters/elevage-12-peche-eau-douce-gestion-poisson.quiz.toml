@@ -1,0 +1,95 @@
+title = "Contrôle du chapitre 25.12 — Pêche durable en eau douce, biologie piscicole & sécurité sanitaire du poisson"
+intro = "Huit questions pratiques pour comprendre la zonation des rivières, respecter la réglementation française, pratiquer l'ikejime et éviter les risques parasitaires et sanitaires."
+
+[[questions]]
+id = "elev12-q1"
+kind = "choice"
+image = "peche-eau-douce-poissons-preparation.webp"
+prompt = "Selon la zonation écologique de Huet et la physique de l'eau, pourquoi faut-il cesser de pêcher la truite fario dès que la température d'une rivière atteint 19–20 °C en été ?"
+options = [
+  "Parce que les truites migrent automatiquement vers la mer dès que l'eau dépasse 18 °C",
+  "Parce que la solubilité du dioxygène (O₂) chute quand l'eau se réchauffe tandis que le métabolisme du poisson accélère : un combat sur ligne en eau chaude provoque une hypoxie et une acidose souvent mortelles, même si on la relâche",
+  "Parce que les hameçons sans ardillon ne fonctionnent plus au-dessus de 20 °C",
+  "Parce que la pêche de la truite ferme officiellement le 15 juin partout en France"
+]
+correct_index = 1
+explanation = "Une eau à 10 °C dissout ~11,3 mg/L de O₂ contre seulement ~7,8 mg/L à 28 °C. Au-delà de 19–20 °C, la truite fario est déjà en stress respiratoire sévère : la pêcher en canicule ou étiage la condamne souvent même en no-kill."
+
+[[questions]]
+id = "elev12-q2"
+kind = "choice"
+prompt = "En France, sur un cours d'eau public de 2ᵉ catégorie piscicole, quelle règle générale s'applique à la pêche du brochet entre le dernier dimanche de janvier et le dernier samedi d'avril ?"
+options = [
+  "La pêche du brochet aux leurres reste autorisée toute l'année avec 4 lignes",
+  "La pêche du brochet (et des carnassiers aux leurres/vifs/cuillers) est strictement FERMÉE durant cette période afin de protéger sa reproduction (fraie)",
+  "Seule la pêche à la main et au filet est autorisée durant l'hiver",
+  "La carte de pêche AAPPMA n'est pas obligatoire en 2ᵉ catégorie"
+]
+correct_index = 1
+explanation = "En 2ᵉ catégorie, la pêche du brochet (et généralement des techniques carnassiers) ferme du dernier dimanche de janvier au dernier samedi d'avril pour protéger la fraie. La carte de pêche FNPF/AAPPMA est obligatoire toute l'année en eaux libres."
+
+[[questions]]
+id = "elev12-q3"
+kind = "choice"
+prompt = "Quelle précaution légale STRICTEMENT OBLIGATOIRE s'applique lorsque vous pêchez des écrevisses américaines invasives (ex. écrevisse de Louisiane ou signal) à la balance en 2ᵉ catégorie ?"
+options = [
+  "Les relâcher vivantes dans un étang voisin pour diversifier la faune",
+  "Ne JAMAIS les transporter vivantes hors de la berge : les tuer et châtrer sur place (retrait de la nageoire caudale centrale et de l'intestin) avant le transport",
+  "Ne garder que les individus mesurant plus de 25 cm et les déclarer en mairie",
+  "Ne pêcher qu'avec une seule balance par pêcheur pendant le mois d'août uniquement"
+]
+correct_index = 1
+explanation = "Les écrevisses exotiques envahissantes propagent la peste de l'écrevisse qui tue nos espèces indigènes protégées. Leur capture à la balance (jusqu'à 6 balances) est utile et libre en 2ᵉ catégorie, mais leur transport VIVANT est strictement interdit (art. L432-10 Code env.)."
+
+[[questions]]
+id = "elev12-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un pêcheur amateur titulaire de sa carte FNPF a le droit de vendre ses surplus de perches ou de truites sauvages sur son étal de marché ou à un restaurateur local."
+answer = false
+explanation = "Faux ! L'article L436-15 du Code de l'environnement interdit formellement la vente du produit de la pêche de loisir (seuls les pêcheurs professionnels titulaires d'une licence pro ou les pisciculteurs déclarés peuvent commercialiser du poisson)."
+
+[[questions]]
+id = "elev12-q5"
+kind = "choice"
+image = "peche-eau-douce-poissons-preparation.webp"
+prompt = "Lors de l'éviscération d'un poisson d'eau douce, quel petit organe ne faut-il JAMAIS percer avec la pointe du couteau sous peine de rendre la chair très amère ?"
+options = [
+  "La vessie natatoire",
+  "La vésicule biliaire (le fiel, petite poche verdâtre collée au foie)",
+  "La nageoire adipeuse",
+  "Les opercules osseux"
+]
+correct_index = 1
+explanation = "La vésicule biliaire (fiel) contient une bile extrêmement amère : si on la crève au vidage, elle imprègne aussitôt les filets. Pensez aussi à bien gratter les reins (veine sombre collée sous l'arête dorsale)."
+
+[[questions]]
+id = "elev12-q6"
+kind = "choice"
+prompt = "Vous souhaitez préparer un gravlax (poisson cru salé-sucré) ou un ceviche au citron à partir de filets de perche ou de truite d'eau douce. Quelle mesure sanitaire est OBLIGATOIRE contre le ténia du poisson (Dibothriocephalus latus) ?"
+options = [
+  "Rincer simplement les filets au jus de citron frais pendant 30 minutes",
+  "Congeler le poisson à cœur à −20 °C pendant au moins 24 heures (48–72 h dans un congélateur domestique ****) avant la préparation crue ou fumée à froid",
+  "Laisser reposer le poisson 48 heures à température ambiante dans du gros sel",
+  "Aucun traitement n'est nécessaire car les parasites n'existent qu'en eau de mer"
+]
+correct_index = 1
+explanation = "Ni le citron, ni le vinaigre, ni le sel du gravlax, ni le fumage à froid (< 60 °C) ne tuent les larves de Dibothriocephalus latus ! Seule une cuisson complète à cœur (≥ 63–65 °C) ou une congélation assainissante à −20 °C (≥ 24 h à cœur, soit 48–72 h au congélateur domestique) protège efficacement."
+
+[[questions]]
+id = "elev12-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour conserver durablement à température ambiante des bocaux de rillettes de gardon ou de brochet, une simple pasteurisation au bain-marie à 100 °C est insuffisante : il faut impérativement stériliser sous pression à l'autoclave (≥ 115–121 °C) contre le risque de botulisme."
+answer = true
+explanation = "Vrai ! La chair de poisson a un pH élevé (≈ 6,2–6,6, bien au-dessus du seuil acide pH 4,5) : les spores de Clostridium botulinum survivent à 100 °C et exigent une stérilisation sous pression à l'autoclave (≥ 115–121 °C) pour toute conserve longue durée."
+
+[[questions]]
+id = "elev12-q8"
+kind = "order"
+prompt = "Classez dans le bon ordre les 4 étapes du protocole éthique ikejime et de chaîne du froid dès la capture d'un poisson maillé destiné à la table :"
+steps = [
+  "Assommage net et immédiat juste derrière les yeux (perte de conscience instantanée, zéro asphyxie prolongée)",
+  "Saignée rapide par section des arcs branchiaux dans l'eau froide pendant 2 à 3 minutes pour vider le sang hors des muscles",
+  "Refroidissement immédiat entre 0 et +2 °C dans une glacière garnie de glace (sans macération dans l'eau de fonte tiède)",
+  "Éviscération propre au retour sans percer le fiel, retrait de la veine rénale dorsale, rinçage à l'eau potable et cuisson à cœur (ou congélation −20 °C si cru)"
+]
+explanation = "L'ikejime suivi d'une saignée et d'un refroidissement immédiat à 0–2 °C respecte l'animal, évite l'accumulation d'acide lactique et offre une chair blanche, ferme et irréprochable sur le plan sanitaire."

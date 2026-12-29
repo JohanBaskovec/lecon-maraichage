@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 23.2 — Eau hors-réseau, phytoépuration & plastique"
-intro = "Cinq questions sur le pompage solaire gravitaire, la phytoépuration et la réduction lucide des plastiques."
+intro = "Huit questions pratiques sur le dimensionnement du pompage solaire gravitaire (HMT), la phytoépuration des eaux de lavage, les UV, la filière ADIVALOR et la réduction lucide des plastiques."
 
 [[questions]]
 id = "hor-q1"
@@ -62,3 +62,35 @@ kind = "boolean"
 prompt = "Vrai ou Faux : Avant d'envoyer l'eau de lavage des légumes dans un bassin de phytoépuration planté de graviers, il est indispensable d'installer un premier bac de décantation pour retenir la terre lourde et le sable."
 answer = true
 explanation = "Vrai ! Sans décantation préalable, la boue colmate rapidement les pores entre les graviers et bloque la circulation de l'eau — la terre décantée retourne en plus gratuitement au compost !"
+
+[[questions]]
+id = "hor-q6"
+kind = "choice"
+prompt = "Dans un pompage solaire au fil du soleil SANS batterie, quel appareil intermédiaire faut-il obligatoirement placer entre le panneau photovoltaïque et la pompe DC 24/48 V ?"
+options = [
+  "Un simple régulateur de charge de batterie 12 V standard",
+  "Un contrôleur de pompage solaire dédié (MPPT pompe ou Linear Current Booster / LCB), couplé à une sécurité manque d'eau et un flotteur haut",
+  "Un onduleur de maison 230 V branché directement sans régulation",
+  "Une simple prise mécanique programmable"
+]
+correct_index = 1
+explanation = "Un régulateur de charge classique ne fonctionne pas sans batterie ; seul un contrôleur MPPT pompe / LCB adapte tension et intensité pour démarrer la pompe DC dès un faible ensoleillement, avec coupure automatique par flotteur."
+
+[[questions]]
+id = "hor-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Brûler dans un coin du terrain une vieille bâche de serre ou un film d'occultation déchiré est une méthode autorisée et propre pour éviter les microplastiques dans le sol."
+answer = false
+explanation = "Faux ! Le brûlage à l'air libre des plastiques est strictement illégal et libère des dioxines, furanes et HAP hautement toxiques. On retire les films avant qu'ils ne se délitent et on les oriente vers la filière de recyclage dédiée (ADIVALOR / déchetterie)."
+
+[[questions]]
+id = "hor-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre logique du soleil jusqu'aux racines les 4 maillons d'une boucle d'irrigation hors-réseau au fil du soleil :"
+steps = [
+  "Panneau solaire (100–300 Wc) + contrôleur dédié MPPT pompe / LCB (sans batterie)",
+  "Pompe DC 24/48 V protégée par une sonde manque d'eau dans la citerne basse",
+  "Château d'eau gravitaire (1–3 m³ sur socle massif ou point haut) équipé d'un flotteur d'arrêt haut",
+  "Tuyau principal PEHD gros diamètre (Ø 25–32 mm) + filtre 130 µm + gaines basse pression gravitaires"
+]
+explanation = "Soleil + contrôleur MPPT pompe → pompe DC protégée à sec → cuve haute gravitaire à flotteur → distribution basse pression en gros diamètre !"

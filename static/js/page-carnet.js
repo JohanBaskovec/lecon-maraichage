@@ -893,12 +893,15 @@ function initCarnetBackup() {
       }
 
       const payload = {
-        version: 2,
+        version: 3,
         app: "atelier-du-sol-vivant",
         exported_at: new Date().toISOString(),
         progress,
         garden_profile: gardenProfile,
         garden_logs: gardenLogs,
+        seedbank: loadJsonLocal(SEEDBANK_KEY, []),
+        orchard: loadJsonLocal(ORCHARD_KEY, []),
+        autonomy_project: loadJsonLocal(AUTONOMY_KEY, null),
       };
       const blob = new Blob([JSON.stringify(payload, null, 2)], {
         type: "application/json;charset=utf-8",
@@ -912,7 +915,7 @@ function initCarnetBackup() {
       a.click();
       a.remove();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
-      setStatus("✓ Sauvegarde JSON complète téléchargée (progression, profil & journal).");
+      setStatus("✓ Sauvegarde JSON complète téléchargée (progression, profil, journal, grainothèque & verger).");
     } catch {
       setStatus("Impossible de générer la sauvegarde JSON.");
     } finally {
@@ -923,8 +926,8 @@ function initCarnetBackup() {
   importInput.addEventListener("change", async () => {
     const file = importInput.files?.[0];
     if (!file) return;
-    if (file.size > 512 * 1024) {
-      setStatus("Fichier trop volumineux (maximum 512 Ko).");
+    if (file.size > 1024 * 1024) {
+      setStatus("Fichier trop volumineux (maximum 1 Mo).");
       importInput.value = "";
       return;
     }
@@ -935,7 +938,7 @@ function initCarnetBackup() {
       if (
         !data ||
         typeof data !== "object" ||
-        (!data.progress && !data.garden_profile && !Array.isArray(data.garden_logs))
+        (!data.progress && !data.garden_profile && !Array.isArray(data.garden_logs) && !Array.isArray(data.seedbank) && !Array.isArray(data.orchard))
       ) {
         setStatus("Fichier JSON non reconnu : aucun carnet ni profil potager trouvé.");
         importInput.value = "";
@@ -1085,6 +1088,16 @@ function initCarnetBackup() {
         }
       }
 
+      if (Array.isArray(data.seedbank)) {
+        saveJsonLocal(SEEDBANK_KEY, data.seedbank.slice(0, 300));
+      }
+      if (Array.isArray(data.orchard)) {
+        saveJsonLocal(ORCHARD_KEY, data.orchard.slice(0, 200));
+      }
+      if (data.autonomy_project && typeof data.autonomy_project === "object") {
+        saveJsonLocal(AUTONOMY_KEY, data.autonomy_project);
+      }
+
       setStatus("✓ Sauvegarde importée ! Actualisation du carnet…");
       setTimeout(() => window.location.reload(), 650);
     } catch {
@@ -1110,7 +1123,6 @@ function initCompletionCertificate() {
     }
   };
   printCertBtn?.addEventListener("click", () => window.print());
-  // Check after app.js anonymous hydration finishes
   setTimeout(check, 50);
   check();
 }
@@ -1244,11 +1256,632 @@ function initPlotPlanner() {
   render();
 }
 
+/* ---------- 9. Shared LocalStorage Helpers + CSV Export ---------- */
+
+const SEEDBANK_KEY = "maraichage_seedbank_v1";
+const ORCHARD_KEY = "maraichage_orchard_v1";
+const AUTONOMY_KEY = "maraichage_autonomy_v1";
+const FLASHCARD_MASTERED_KEY = "maraichage_flashcards_mastered_v1";
+
+function loadJsonLocal(key, fallback) {
+  try {
+    const v = JSON.parse(localStorage.getItem(key) || "null");
+    return v === null ? fallback : v;
+  } catch {
+    return fallback;
+  }
+}
+
+function saveJsonLocal(key, value) {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+  } catch {}
+}
+
+function downloadCsv(filename, headers, rows) {
+  const esc = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const lines = [headers.map(esc).join(";"), ...rows.map((r) => r.map(esc).join(";"))];
+  const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+/* ---------- 10. Ma Grainothèque Personnelle ---------- */
+
+const SEED_LONGEVITY = {
+  tomate: { label: "Tomate", years: 5 },
+  courge: { label: "Courge / Courgette", years: 5 },
+  chou: { label: "Chou / Radis / Navet", years: 4 },
+  haricot: { label: "Haricot / Pois / Fève", years: 4 },
+  laitue: { label: "Laitue / Mâche / Épinard", years: 3 },
+  carotte: { label: "Carotte / Persil / Céleri", years: 3 },
+  oignon: { label: "Oignon / Poireau", years: 2 },
+  panais: { label: "Panais", years: 1 },
+  aromatique: { label: "Aromatique / Fleur", years: 2 },
+  autre: { label: "Autre espèce", years: 3 },
+};
+
+function initSeedBank() {
+  const form = document.getElementById("seedbank-form");
+  const listEl = document.getElementById("seedbank-list");
+  const summaryEl = document.getElementById("sb-summary");
+  const exportBtn = document.getElementById("export-seedbank-csv-btn");
+  if (!form || !listEl) return;
+
+  const currentYear = new Date().getFullYear();
+  let filter = "all";
+  let items = loadJsonLocal(SEEDBANK_KEY, []);
+  if (!Array.isArray(items)) items = [];
+
+  function evaluateLot(lot) {
+    const info = SEED_LONGEVITY[lot.species] || SEED_LONGEVITY.autre;
+    const age = Math.max(0, currentYear - (Number(lot.year) || currentYear));
+    const germ = lot.germ !== "" && lot.germ !== null && lot.germ !== undefined ? Number(lot.germ) : null;
+    if ((germ !== null && germ < 50) || age > info.years) {
+      return { status: "expired", badge: "✗ À renouveler / tester", cls: "tag-warn" };
+    }
+    if ((germ !== null && germ < 75) || age >= info.years) {
+      return { status: "test", badge: "⚠ Test essuie-tout conseillé", cls: "tag-warn" };
+    }
+    return { status: "ok", badge: `✓ Viable (~${Math.max(1, info.years - age)} an${info.years - age > 1 ? "s" : ""})`, cls: "tag-ok" };
+  }
+
+  function render() {
+    const alertsCount = items.filter((l) => evaluateLot(l).status !== "ok").length;
+    if (summaryEl) {
+      summaryEl.textContent = `${items.length} lot${items.length > 1 ? "s" : ""} en grainothèque · ${alertsCount} à tester ou renouveler`;
+    }
+    const visible = items.filter((l) => filter === "all" || evaluateLot(l).status !== "ok");
+    if (visible.length === 0) {
+      listEl.innerHTML = `<p class="empty-state">${
+        items.length === 0
+          ? "Votre grainothèque est vide. Ajoutez vos sachets et graines maison ci-dessus pour suivre leur durée germinative."
+          : "Aucun lot en alerte : toutes vos semences sont dans leur fenêtre de viabilité !"
+      }</p>`;
+      return;
+    }
+    listEl.innerHTML = visible
+      .map((lot) => {
+        const info = SEED_LONGEVITY[lot.species] || SEED_LONGEVITY.autre;
+        const ev = evaluateLot(lot);
+        const germTxt = lot.germ !== "" && lot.germ !== null && lot.germ !== undefined ? ` · Germination : ${lot.germ} %` : "";
+        return `
+          <article class="log-entry-row">
+            <div>
+              <span class="tag ${ev.cls}">${escapeHtml(ev.badge)}</span>
+              <strong>${escapeHtml(info.label)} — ${escapeHtml(lot.variety)}</strong>
+              <span class="dash-mod-sub">Récolte/achat ${escapeHtml(lot.year)}${escapeHtml(germTxt)}${lot.notes ? ` · ${escapeHtml(lot.notes)}` : ""}</span>
+            </div>
+            <button type="button" class="btn-link no-print" data-sb-del="${escapeHtml(lot.id)}">Supprimer</button>
+          </article>
+        `;
+      })
+      .join("");
+
+    listEl.querySelectorAll("[data-sb-del]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        items = items.filter((x) => String(x.id) !== String(btn.dataset.sbDel));
+        saveJsonLocal(SEEDBANK_KEY, items);
+        render();
+      });
+    });
+  }
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const species = document.getElementById("sb-species")?.value || "autre";
+    const variety = (document.getElementById("sb-variety")?.value || "").trim();
+    const year = Number(document.getElementById("sb-year")?.value) || currentYear;
+    const germRaw = (document.getElementById("sb-germ")?.value || "").trim();
+    const notes = (document.getElementById("sb-notes")?.value || "").trim();
+    if (!variety) return;
+    items.unshift({
+      id: `sb-${Date.now()}-${Math.floor(Math.random() * 1000)}`,
+      species,
+      variety,
+      year,
+      germ: germRaw === "" ? "" : Math.max(0, Math.min(100, Number(germRaw) || 0)),
+      notes,
+    });
+    saveJsonLocal(SEEDBANK_KEY, items.slice(0, 300));
+    form.reset();
+    const yEl = document.getElementById("sb-year");
+    if (yEl) yEl.value = String(currentYear);
+    render();
+  });
+
+  document.querySelectorAll("[data-sb-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      filter = btn.dataset.sbFilter || "all";
+      document.querySelectorAll("[data-sb-filter]").forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      render();
+    });
+  });
+
+  exportBtn?.addEventListener("click", () => {
+    downloadCsv(
+      `grainotheque-${new Date().toISOString().slice(0, 10)}.csv`,
+      ["Espece", "Variete", "Annee", "Germination_pct", "Statut", "Notes"],
+      items.map((l) => [
+        (SEED_LONGEVITY[l.species] || SEED_LONGEVITY.autre).label,
+        l.variety,
+        l.year,
+        l.germ,
+        evaluateLot(l).badge,
+        l.notes,
+      ])
+    );
+  });
+
+  render();
+}
+
+/* ---------- 11. Mon Carnet de Verger ---------- */
+
+function initOrchardLog() {
+  const form = document.getElementById("orchard-form");
+  const listEl = document.getElementById("orchard-list");
+  const summaryEl = document.getElementById("or-summary");
+  const exportBtn = document.getElementById("export-orchard-csv-btn");
+  if (!form || !listEl) return;
+
+  const currentYear = new Date().getFullYear();
+  let trees = loadJsonLocal(ORCHARD_KEY, []);
+  if (!Array.isArray(trees)) trees = [];
+
+  function render() {
+    if (summaryEl) {
+      const m = new Date().getMonth() + 1;
+      const tip =
+        m <= 2 || m === 12
+          ? "Saison hivernale : taille pépins hors gel, prélèvement de greffons dormants et pralinage des plantations racines nues."
+          : m <= 4
+            ? "Printemps : greffes ligneuses (fente/couronne/anglaise), taille tardive vigne et surveillance gelées radiatives."
+            : m <= 8
+              ? "Été : éclaircissage des fruits, taille en vert des noyaux, greffe en écusson (juillet–août) et arrosage jeunes arbres."
+              : "Automne : récoltes de garde, récolte olives/safran, retrait des fruits momifiés et plantations Sainte-Catherine.";
+      summaryEl.textContent = `${trees.length} sujet${trees.length > 1 ? "s" : ""} enregistré${trees.length > 1 ? "s" : ""} · Repère du mois : ${tip}`;
+    }
+
+    if (trees.length === 0) {
+      listEl.innerHTML = `<p class="empty-state">Aucun arbre ou cep enregistré. Notez vos variétés et porte-greffes ci-dessus dès la plantation pour ne jamais les perdre.</p>`;
+      return;
+    }
+
+    listEl.innerHTML = trees
+      .map((t) => {
+        const age = Math.max(0, currentYear - (Number(t.year) || currentYear));
+        return `
+          <article class="log-entry-row">
+            <div>
+              <span class="tag tag-ok">${escapeHtml(t.species)}</span>
+              <strong>${escapeHtml(t.variety)}</strong>
+              <span class="dash-mod-sub">Porte-greffe : ${escapeHtml(t.rootstock || "non précisé")} · Planté en ${escapeHtml(t.year)} (${age} an${age > 1 ? "s" : ""})${t.notes ? ` · ${escapeHtml(t.notes)}` : ""}</span>
+            </div>
+            <button type="button" class="btn-link no-print" data-or-del="${escapeHtml(t.id)}">Supprimer</button>
+          </article>
+        `;
+      })
+      .join("");
+
+    listEl.querySelectorAll("[data-or-del]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        trees = trees.filter((x) => String(x.id) !== String(btn.dataset.orDel));
+        saveJsonLocal(ORCHARD_KEY, trees);
+        render();
+      });
+    });
+  }
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const species = document.getElementById("or-species")?.value || "Pommier";
+    const variety = (document.getElementById("or-variety")?.value || "").trim();
+    const rootstock = (document.getElementById("or-rootstock")?.value || "").trim();
+    const year = Number(document.getElementById("or-year")?.value) || currentYear;
+    const notes = (document.getElementById("or-notes")?.value || "").trim();
+    if (!variety) return;
+    trees.unshift({
+      id: `or-${Date.now()}-${Math.floor(Math.random() * 1000)}`,
+      species,
+      variety,
+      rootstock,
+      year,
+      notes,
+    });
+    saveJsonLocal(ORCHARD_KEY, trees.slice(0, 200));
+    form.reset();
+    const yEl = document.getElementById("or-year");
+    if (yEl) yEl.value = String(currentYear);
+    render();
+  });
+
+  exportBtn?.addEventListener("click", () => {
+    downloadCsv(
+      `carnet-verger-${new Date().toISOString().slice(0, 10)}.csv`,
+      ["Espece", "Variete", "Porte_greffe", "Annee_plantation", "Notes"],
+      trees.map((t) => [t.species, t.variety, t.rootstock, t.year, t.notes])
+    );
+  });
+
+  render();
+}
+
+/* ---------- 12. Tableau de bord « Mon Projet d'Autonomie » ---------- */
+
+function initAutonomyDashboard() {
+  const out = document.getElementById("autonomy-output");
+  const peopleEl = document.getElementById("au-people");
+  const vegEl = document.getElementById("au-veg-m2");
+  const treesEl = document.getElementById("au-trees");
+  const waterEl = document.getElementById("au-water-l");
+  const woodEl = document.getElementById("au-wood");
+  const pantryEl = document.getElementById("au-pantry");
+  if (!out || !peopleEl) return;
+
+  const saved = loadJsonLocal(AUTONOMY_KEY, null);
+  if (saved && typeof saved === "object") {
+    if (saved.people) peopleEl.value = String(saved.people);
+    if (saved.vegM2 !== undefined) vegEl.value = String(saved.vegM2);
+    if (saved.trees !== undefined) treesEl.value = String(saved.trees);
+    if (saved.waterL !== undefined) waterEl.value = String(saved.waterL);
+    if (saved.energyPct !== undefined) woodEl.value = String(saved.energyPct);
+    if (saved.pantryWeeks !== undefined) pantryEl.value = String(saved.pantryWeeks);
+  }
+
+  function render() {
+    const people = Math.max(1, Number(peopleEl.value) || 2);
+    const vegM2 = Math.max(0, Number(vegEl.value) || 0);
+    const trees = Math.max(0, Number(treesEl.value) || 0);
+    const waterL = Math.max(0, Number(waterEl.value) || 0);
+    const energyPct = Math.max(0, Math.min(100, Number(woodEl.value) || 0));
+    const pantryWeeks = Math.max(0, Number(pantryEl.value) || 0);
+
+    saveJsonLocal(AUTONOMY_KEY, { people, vegM2, trees, waterL, energyPct, pantryWeeks });
+
+    // Realistic agronomic benchmarks (Ch. 17.1 & 32.2):
+    // ~50 m² net/person covers ~100% fresh vegetables; ~4 mature fruit trees/person covers fresh/stored fruit;
+    // ~60 L/m² rainfall buffer for summer watering; ~12 weeks pantry = strong seasonal buffer.
+    const vegPct = Math.min(100, Math.round((vegM2 / (people * 50)) * 100));
+    const fruitPct = Math.min(100, Math.round((trees / (people * 4)) * 100));
+    const targetWater = Math.max(1000, vegM2 * 60);
+    const waterPct = Math.min(100, Math.round((waterL / targetWater) * 100));
+    const pantryPct = Math.min(100, Math.round((pantryWeeks / 12) * 100));
+    const globalPct = Math.round(vegPct * 0.28 + fruitPct * 0.17 + waterPct * 0.2 + energyPct * 0.18 + pantryPct * 0.17);
+
+    const actions = [];
+    if (waterPct < 60) {
+      actions.push({
+        label: `Augmenter le stockage d'eau de pluie vers ${fmtFr(targetWater, 0)} L + paillage 10 cm`,
+        href: "/cours/autonomie-eau-biodiversite",
+        ch: "Ch. 10.3 & 26.3",
+      });
+    }
+    if (vegPct < 60) {
+      actions.push({
+        label: `Étendre ou intensifier vers ~${people * 50} m² nets (cultures d'hiver sous tunnel + garde)`,
+        href: "/cours/maraichage-hiver-persephone",
+        ch: "Ch. 14.1 & 17.1",
+      });
+    }
+    if (pantryPct < 50) {
+      actions.push({
+        label: "Sécuriser 6 à 12 semaines de réserves sèches/lactofermentées + nutrition hivernale",
+        href: "/cours/nutrition-hivernale-antinutriments-nixtamalisation",
+        ch: "Ch. 10.4 & 17.5",
+      });
+    }
+    if (fruitPct < 50) {
+      actions.push({
+        label: "Planter dès cet automne des fruitiers résistants & petits fruits adaptés au climat 2050",
+        href: "/cours/adaptation-changement-climatique-invasives",
+        ch: "Ch. 10.5 & 16.1",
+      });
+    }
+    if (energyPct < 45) {
+      actions.push({
+        label: "Consolider sobriété thermique, bois sec (< 20 %), DTU 24.1 et secours LiFePO₄",
+        href: "/cours/securite-incendie-ramonage-old-inondations",
+        ch: "Ch. 26.1 & 31.5",
+      });
+    }
+
+    out.innerHTML = `
+      <div class="calc-kpi-grid">
+        <div class="calc-kpi"><span class="calc-kpi-label">Légumes frais</span><strong>${vegPct} %</strong></div>
+        <div class="calc-kpi"><span class="calc-kpi-label">Fruits &amp; verger</span><strong>${fruitPct} %</strong></div>
+        <div class="calc-kpi"><span class="calc-kpi-label">Eau d'arrosage</span><strong>${waterPct} %</strong></div>
+        <div class="calc-kpi"><span class="calc-kpi-label">Chaleur / Énergie</span><strong>${energyPct} %</strong></div>
+        <div class="calc-kpi"><span class="calc-kpi-label">Cellier (${pantryWeeks} sem.)</span><strong>${pantryPct} %</strong></div>
+        <div class="calc-kpi"><span class="calc-kpi-label">Indice global réaliste</span><strong>${globalPct} %</strong></div>
+      </div>
+      <div class="lab-diagnosis ${globalPct >= 65 ? "is-ok" : "is-warn"}" style="margin-top:.8rem;">
+        <p style="margin:0 0 .4rem;"><strong>Priorités les plus rentables pour votre lieu (${people} pers.) :</strong></p>
+        ${
+          actions.length > 0
+            ? `<ul style="margin:0;padding-left:1.2rem;">${actions
+                .slice(0, 3)
+                .map((a) => `<li>${escapeHtml(a.label)} — <a href="${a.href}">${escapeHtml(a.ch)} →</a></li>`)
+                .join("")}</ul>`
+            : `<p style="margin:0;">Équilibre remarquable sur tous les piliers ! Pensez à la mutualisation d'outils et à l'entraide de voisinage (<a href="/cours/vie-collective-ecolieux-gouvernance">Ch. 32.3 →</a>).</p>`
+        }
+      </div>
+    `;
+  }
+
+  [peopleEl, vegEl, treesEl, waterEl, woodEl, pantryEl].forEach((el) => el?.addEventListener("input", render));
+  render();
+}
+
+/* ---------- 13. Mode Flashcards d'Identification Visuelle ---------- */
+
+function initVisualFlashcards() {
+  const mount = document.getElementById("flashcards-mount");
+  if (!mount) return;
+
+  const parseEl = (id) => {
+    try {
+      const parsed = JSON.parse(document.getElementById(id)?.textContent || "[]");
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  };
+
+  const cards = [];
+  for (const c of parseEl("dashboard-crops-data")) {
+    if (!c.image_url) continue;
+    cards.push({
+      id: `crop:${c.slug}`,
+      deck: "crops",
+      toxic: false,
+      badge: `Légume · ${c.family}`,
+      hint: `Mode : ${c.mode}`,
+      title: c.name,
+      sub: `${c.family} · Espacement ${c.spacing}`,
+      detail: c.key_gesture,
+      warning: c.main_issue,
+      image: c.image_url,
+      url: `/legumes#legume-${c.slug}`,
+    });
+  }
+  for (const f of parseEl("dashboard-fruits-data")) {
+    if (!f.image_url) continue;
+    cards.push({
+      id: `fruit:${f.slug}`,
+      deck: "fruits",
+      toxic: false,
+      badge: `Fruit · ${f.category_label}`,
+      hint: `Rusticité : ${f.hardiness_label} · ${f.pollination_label}`,
+      title: f.name,
+      sub: `${f.latin_name} · ${f.family}`,
+      detail: f.key_gesture,
+      warning: f.main_issue,
+      image: f.image_url,
+      url: `/fruits#fruit-${f.slug}`,
+    });
+  }
+  for (const a of parseEl("dashboard-animals-data")) {
+    if (!a.image_url) continue;
+    cards.push({
+      id: `animal:${a.slug}`,
+      deck: "animals",
+      toxic: false,
+      badge: `Animal · ${a.category_label}`,
+      hint: `Échelle : ${a.scale_label}`,
+      title: a.name,
+      sub: `${a.latin_name}`,
+      detail: a.role_summary,
+      warning: a.vigilance,
+      image: a.image_url,
+      url: `/animaux#animal-${a.slug}`,
+    });
+  }
+  for (const w of parseEl("dashboard-wild-plants-data")) {
+    if (!w.image_url) continue;
+    const isTox = w.edibility === "toxique" || w.category === "toxiques-et-invasives";
+    cards.push({
+      id: `wild:${w.slug}`,
+      deck: "wild",
+      toxic: isTox,
+      badge: isTox ? "☠ Plante toxique / invasive" : `Plante sauvage · ${w.category_label}`,
+      hint: `Milieu : ${w.habitat}`,
+      title: w.name,
+      sub: `${w.latin_name} · ${w.edibility_label}`,
+      detail: w.identification,
+      warning: w.safety_warning,
+      image: w.image_url,
+      url: `/plantes-sauvages#sauvage-${w.slug}`,
+    });
+  }
+  for (const m of parseEl("dashboard-mushrooms-data")) {
+    if (!m.image_url) continue;
+    const isTox = m.edibility === "toxique-mortel" || m.category === "toxiques-mortels";
+    cards.push({
+      id: `mush:${m.slug}`,
+      deck: "mushrooms",
+      toxic: isTox,
+      badge: isTox ? "☠ Champignon toxique / mortel" : `Champignon · ${m.category_label}`,
+      hint: `Sous le chapeau : ${m.hymenium_label} · Sporée : ${m.spore_color}`,
+      title: m.name,
+      sub: `${m.latin_name} · ${m.edibility_label}`,
+      detail: m.identification,
+      warning: m.safety_warning,
+      image: m.image_url,
+      url: `/champignons#champignon-${m.slug}`,
+    });
+  }
+  for (const d of parseEl("dashboard-diagnostics-data")) {
+    if (!d.image_url) continue;
+    cards.push({
+      id: `diag:${d.id}`,
+      deck: "diagnostics",
+      toxic: false,
+      badge: `SOS Diagnostic · ${d.kind_label}`,
+      hint: `Symptôme : ${d.symptom}`,
+      title: d.diagnosis,
+      sub: d.kind_label,
+      detail: d.action_now,
+      warning: d.prevention,
+      image: d.image_url,
+      url: `/diagnostic#cas-${d.id}`,
+    });
+  }
+
+  if (cards.length === 0) return;
+
+  let mastered = new Set(loadJsonLocal(FLASHCARD_MASTERED_KEY, []));
+  let activeDeck = "toxic";
+  let revealed = false;
+  let current = null;
+
+  const DECKS = [
+    { id: "toxic", label: `☠ Toxiques & Mortels (${cards.filter((c) => c.toxic).length})` },
+    { id: "mushrooms", label: `Champignons (${cards.filter((c) => c.deck === "mushrooms").length})` },
+    { id: "wild", label: `Plantes sauvages (${cards.filter((c) => c.deck === "wild").length})` },
+    { id: "diagnostics", label: `SOS Diagnostics (${cards.filter((c) => c.deck === "diagnostics").length})` },
+    { id: "crops", label: `Légumes (${cards.filter((c) => c.deck === "crops").length})` },
+    { id: "fruits", label: `Fruits (${cards.filter((c) => c.deck === "fruits").length})` },
+    { id: "animals", label: `Animaux (${cards.filter((c) => c.deck === "animals").length})` },
+    { id: "all", label: `Toutes (${cards.length})` },
+  ];
+
+  function poolForDeck(deckId) {
+    if (deckId === "all") return cards;
+    if (deckId === "toxic") return cards.filter((c) => c.toxic);
+    return cards.filter((c) => c.deck === deckId);
+  }
+
+  function pickNext() {
+    const pool = poolForDeck(activeDeck);
+    if (pool.length === 0) {
+      current = null;
+      return;
+    }
+    const unmastered = pool.filter((c) => !mastered.has(c.id) && (!current || c.id !== current.id));
+    const source = unmastered.length > 0 ? unmastered : pool.filter((c) => !current || c.id !== current.id);
+    const list = source.length > 0 ? source : pool;
+    current = list[Math.floor(Math.random() * list.length)];
+    revealed = false;
+  }
+
+  function render() {
+    const pool = poolForDeck(activeDeck);
+    const masteredInPool = pool.filter((c) => mastered.has(c.id)).length;
+    if (!current || !pool.some((c) => c.id === current.id)) {
+      pickNext();
+    }
+
+    mount.innerHTML = `
+      <div class="choice-pills" role="group" aria-label="Choisir une famille de flashcards" style="margin-bottom:.85rem;">
+        ${DECKS.map(
+          (d) =>
+            `<button type="button" class="pill-btn ${d.id === activeDeck ? "is-active" : ""}" data-fc-deck="${d.id}" aria-pressed="${d.id === activeDeck ? "true" : "false"}">${escapeHtml(d.label)}</button>`
+        ).join("")}
+      </div>
+      <p class="plan-saved-note" style="margin:0 0 .85rem;">
+        Maîtrisées dans ce paquet : <strong>${masteredInPool} / ${pool.length}</strong>
+        ${masteredInPool > 0 ? ` · <button type="button" class="btn-link" id="fc-reset-deck">Réinitialiser ce paquet</button>` : ""}
+      </p>
+      ${
+        current
+          ? `<div class="flashcard-stage ${current.toxic && revealed ? "is-toxic-reveal" : ""}">
+               <div class="flashcard-media">
+                 <img src="${escapeHtml(current.image)}" alt="Planche d'identification à reconnaître" loading="lazy">
+               </div>
+               <div class="flashcard-body">
+                 <span class="tag ${current.toxic && revealed ? "tag-warn" : "tag-muted"}">${escapeHtml(revealed ? current.badge : "Quelle espèce ou quel diagnostic ?")}</span>
+                 <p class="flashcard-hint"><strong>Indice terrain :</strong> ${escapeHtml(current.hint)}</p>
+                 ${
+                   !revealed
+                     ? `<div class="lab-actions-row">
+                          <button type="button" class="btn btn-primary" id="fc-reveal-btn">Révéler la réponse</button>
+                          <button type="button" class="btn btn-secondary" id="fc-skip-btn">Autre planche →</button>
+                        </div>`
+                     : `<div class="flashcard-answer">
+                          <h3 style="margin:.4rem 0 .2rem;">${escapeHtml(current.title)}</h3>
+                          <p class="animal-latin" style="margin:0 0 .5rem;"><em>${escapeHtml(current.sub)}</em></p>
+                          <p style="margin:0 0 .45rem;"><strong>Critère / geste clé :</strong> ${escapeHtml(current.detail)}</p>
+                          ${current.warning ? `<p style="margin:0 0 .7rem;font-size:.9rem;color:var(--ink-soft);"><strong>Vigilance :</strong> ${escapeHtml(current.warning)}</p>` : ""}
+                          <div class="lab-actions-row">
+                            <button type="button" class="btn btn-primary" id="fc-ok-btn">✓ Je reconnais sans hésiter</button>
+                            <button type="button" class="btn btn-secondary" id="fc-again-btn">↻ À revoir plus tard</button>
+                            <a class="btn btn-secondary btn-sm" href="${escapeHtml(current.url)}">Ouvrir la fiche →</a>
+                          </div>
+                        </div>`
+                 }
+               </div>
+             </div>`
+          : `<p class="empty-state">Aucune planche disponible pour ce filtre.</p>`
+      }
+    `;
+
+    mount.querySelectorAll("[data-fc-deck]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeDeck = btn.dataset.fcDeck;
+        pickNext();
+        render();
+      });
+    });
+
+    mount.querySelector("#fc-reset-deck")?.addEventListener("click", () => {
+      for (const c of pool) mastered.delete(c.id);
+      saveJsonLocal(FLASHCARD_MASTERED_KEY, Array.from(mastered));
+      pickNext();
+      render();
+    });
+
+    mount.querySelector("#fc-reveal-btn")?.addEventListener("click", () => {
+      revealed = true;
+      render();
+    });
+
+    mount.querySelector("#fc-skip-btn")?.addEventListener("click", () => {
+      pickNext();
+      render();
+    });
+
+    mount.querySelector("#fc-ok-btn")?.addEventListener("click", () => {
+      if (current) {
+        mastered.add(current.id);
+        saveJsonLocal(FLASHCARD_MASTERED_KEY, Array.from(mastered));
+      }
+      pickNext();
+      render();
+    });
+
+    mount.querySelector("#fc-again-btn")?.addEventListener("click", () => {
+      if (current) {
+        mastered.delete(current.id);
+        saveJsonLocal(FLASHCARD_MASTERED_KEY, Array.from(mastered));
+      }
+      pickNext();
+      render();
+    });
+  }
+
+  render();
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initGardenProfileDashboard();
   initBedCalculatorAndShoppingList();
   initPlotPlanner();
   initGardenJournal();
+  initSeedBank();
+  initOrchardLog();
+  initAutonomyDashboard();
+  initVisualFlashcards();
   initExpressReview();
   initOfflineDownload();
   initCarnetBackup();

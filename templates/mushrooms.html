@@ -1,0 +1,180 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section crops-page wild-plants-page mushrooms-page" id="mushrooms-root">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">Atlas mycologique de terrain • Cueillette prudente, culture low-tech &amp; toxicologie</p>
+      <h1>Atlas des {{ mushrooms.len() }} champignons : comestibles, cultivés &amp; sosies mortels</h1>
+      <p class="section-desc">
+        Les grands comestibles sûrs pour débuter, les 6 espèces cultivables au potager ou sur bûches, les comestibles exigeant une vigilance d'expert et les <strong>8 espèces toxiques ou mortelles majeures</strong> en France — avec anatomie de l'hyménium, couleur de sporée, confusions critiques et règles sanitaires.
+      </p>
+    </header>
+
+    <div class="wild-safety-banner" role="note" aria-label="Règles vitales de sécurité mycologique">
+      <strong>Les 5 lois non négociables de la mycologie :</strong> (1) Ne consommez <em>jamais</em> un champignon identifié par une application smartphone ; (2) Déterrez toujours le pied <strong>entier</strong> (la volve en sac de l'amanite phalloïde est souvent enterrée) ; (3) Séparez les inconnus dans un sac à part et faites contrôler votre panier par un <strong>pharmacien ou une société mycologique</strong> ; (4) Cuisez <strong>tous</strong> les champignons sauvages à cœur (≥ 15 min) ; (5) En cas de doute après ingestion → <strong>15 (SAMU) / Centre Antipoison</strong> en gardant les épluchures !
+    </div>
+
+    <section class="companion-matrix-card" id="mush-guide-card" aria-labelledby="mush-guide-title">
+      <div class="companion-matrix-head">
+        <div>
+          <p class="climate-kicker">Assistant mycologique • Filtrer par anatomie, saison et niveau</p>
+          <h2 id="mush-guide-title">Identifier &amp; filtrer un champignon de terrain</h2>
+          <p class="companion-matrix-sub">
+            Observez sous le chapeau (tubes, plis, aiguillons, lames, alvéoles ou lisse), choisissez le mois et vérifiez immédiatement les espèces correspondantes et leurs sosies toxiques.
+          </p>
+        </div>
+        <div class="choice-pills companion-presets" role="group" aria-label="Exemples rapides">
+          <button type="button" class="pill-btn" data-mush-preset="all,debutant-sur">Débutant : espèces sûres</button>
+          <button type="button" class="pill-btn" data-mush-preset="all,cultives">Cultiver au potager</button>
+          <button type="button" class="pill-btn" data-mush-preset="all,mortels">☠ Les 8 toxiques / mortels</button>
+          <button type="button" class="pill-btn" data-mush-preset="tubes,all">Mousse / Tubes (Bolets)</button>
+          <button type="button" class="pill-btn" data-mush-preset="lames,all">Lames (haute vigilance)</button>
+        </div>
+      </div>
+
+      <div class="companion-selects wild-guide-selects">
+        <label class="lab-field">
+          <span>Sous le chapeau (hyménium)</span>
+          <select id="mush-guide-hym" class="season-select">
+            <option value="all" selected>Tous les types d'hyménium</option>
+            <option value="tubes">Tubes &amp; pores (mousse — bolets)</option>
+            <option value="plis">Plis épais fourchus (girolles)</option>
+            <option value="aiguillons">Aiguillons / petites dents (hydnes)</option>
+            <option value="lisse">Lisse / creux / plissé (trompettes, gyromitre)</option>
+            <option value="alveoles">Alvéoles en nid d'abeille (morilles)</option>
+            <option value="lames">Vraies lames (vigilance maximale !)</option>
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Objectif / sécurité</span>
+          <select id="mush-guide-mode" class="season-select">
+            <option value="all" selected>Tout l'atlas (y compris mortels)</option>
+            <option value="debutant-sur">Débutant sûr (sans sosie mortel)</option>
+            <option value="cultives">Culture maison (BRF, paille, bûches)</option>
+            <option value="mortels">☠ Réviser les espèces toxiques / mortelles</option>
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Mois de poussée</span>
+          <select id="mush-guide-month" class="season-select">
+            <option value="all" selected>Toute l'année</option>
+            <option value="1">Janvier</option>
+            <option value="2">Février</option>
+            <option value="3">Mars</option>
+            <option value="4">Avril</option>
+            <option value="5">Mai</option>
+            <option value="6">Juin</option>
+            <option value="7">Juillet</option>
+            <option value="8">Août</option>
+            <option value="9">Septembre</option>
+            <option value="10">Octobre</option>
+            <option value="11">Novembre</option>
+            <option value="12">Décembre</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="companion-output" id="mush-guide-output" aria-live="polite"></div>
+    </section>
+
+    <div class="crops-toolbar">
+      <label class="glossary-search-wrap">
+        <span class="sr-only">Rechercher un champignon, une sporée, un arbre hôte ou un sosie</span>
+        <input type="search" id="mush-search" class="glossary-search" placeholder="Chercher une espèce, une couleur de sporée ou un sosie (ex. cèpe, amanite, volve, cortine, shiitaké, morille…)" autocomplete="off">
+      </label>
+
+      <div class="crops-filter-row">
+        <div class="choice-pills" role="group" aria-label="Filtrer par catégorie">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-mush-cat="all">Toutes catégories</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-mush-cat="comestibles-surs">Comestibles sûrs</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-mush-cat="cultives">Cultivés au potager</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-mush-cat="comestibles-vigilance">⚠ Comestibles experts</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-mush-cat="toxiques-mortels">☠ Toxiques &amp; mortels</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par comestibilité">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-mush-edibility="all">Tous statuts</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-mush-edibility="comestible">Comestible (cuit)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-mush-edibility="cuisson-obligatoire">Toxique cru · cuisson stricte</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-mush-edibility="toxique-mortel">☠ Toxique / Mortel</button>
+        </div>
+      </div>
+
+      <p class="glossary-count" id="mush-count" aria-live="polite">{{ mushrooms.len() }} fiches affichées</p>
+    </div>
+
+    <div class="crops-grid" id="mush-grid">
+      {% for m in mushrooms %}
+      <article
+        class="crop-card wild-card mush-card {% if m.edibility == "toxique-mortel" %}is-toxic-card{% endif %}"
+        id="champignon-{{ m.slug }}"
+        data-mush-slug="{{ m.slug }}"
+        data-category="{{ m.category }}"
+        data-edibility="{{ m.edibility }}"
+        data-difficulty="{{ m.difficulty }}"
+        data-hymenium="{{ m.hymenium }}"
+        data-search="{{ m.name }} {{ m.latin_name }} {{ m.family }} {{ m.category_label }} {{ m.edibility_label }} {{ m.hymenium_label }} {{ m.spore_color }} {{ m.habitat }} {{ m.identification }} {{ m.cooking_notes }} {{ m.safety_warning }} {% for lk in m.toxic_lookalikes %}{{ lk }} {% endfor %}"
+      >
+        {% if !m.image_url.is_empty() %}
+        <div class="crop-card-thumb">
+          <img src="{{ m.image_url }}" alt="Planche mycologique naturaliste : {{ m.name }} ({{ m.latin_name }})" loading="lazy" decoding="async">
+        </div>
+        {% endif %}
+        <header class="crop-card-head">
+          <div>
+            <div class="animal-pill-row">
+              <span class="crop-family-pill">{{ m.category_label }}</span>
+              <span class="wild-edibility-pill {% if m.edibility == "comestible" %}is-edible{% else if m.edibility == "cuisson-obligatoire" %}is-cook{% else %}is-toxic{% endif %}">
+                {% if m.edibility == "comestible" %}Comestible (cuit){% else if m.edibility == "cuisson-obligatoire" %}Toxique cru · cuire à cœur{% else %}☠ Toxique / Mortel{% endif %}
+              </span>
+            </div>
+            <h2>{{ m.name }}</h2>
+            <p class="animal-latin"><em>{{ m.latin_name }}</em> · {{ m.family }}</p>
+          </div>
+          <span class="crop-diff-badge {% if m.difficulty == "facile" %}is-easy{% else if m.difficulty == "intermediaire" %}is-mid{% else %}is-adv{% endif %}">
+            {% if m.difficulty == "facile" %}Débutant{% else if m.difficulty == "intermediaire" %}Intermédiaire{% else %}⚠ Vigilance{% endif %}
+          </span>
+        </header>
+
+        <p class="crop-mode"><strong>Statut :</strong> {{ m.edibility_label }}</p>
+
+        <div class="crop-calendar-strip" data-mush-cal="{{ m.slug }}" aria-label="Saison de poussée">
+          <div class="crop-cal-legend">
+            <span><i class="cal-dot is-harvest"></i> Période principale de poussée</span>
+          </div>
+          <div class="crop-months-bar" data-mush-months-bar="{{ m.slug }}"></div>
+        </div>
+
+        <dl class="crop-specs">
+          <div class="spec-wide"><dt>Dessous du chapeau</dt><dd>{{ m.hymenium_label }}</dd></div>
+          <div><dt>Sporée</dt><dd>{{ m.spore_color }}</dd></div>
+          <div class="spec-wide"><dt>Habitat &amp; substrat</dt><dd>{{ m.habitat }}</dd></div>
+        </dl>
+
+        <div class="crop-notes">
+          <p><strong>Critères d'identification :</strong> {{ m.identification_html|safe }}</p>
+          <p><strong>Cuisine / culture :</strong> {{ m.cooking_notes_html|safe }}</p>
+          <p class="wild-lookalikes"><strong>Confusions &amp; sosies :</strong> {% for lk in m.toxic_lookalikes %}{% if !loop.first %} · {% endif %}{{ lk }}{% endfor %}</p>
+          <p class="wild-safety-note"><strong>Sécurité :</strong> {{ m.safety_warning_html|safe }}</p>
+        </div>
+
+        <footer class="crop-card-foot">
+          <a class="btn btn-secondary btn-sm" href="/cours/{{ m.chapter_slug }}">Approfondir (Ch. {{ m.chapter_number }}) →</a>
+        </footer>
+      </article>
+      {% endfor %}
+    </div>
+
+    <div class="empty-state" id="mush-empty" hidden>
+      <p>Aucun champignon ne correspond à ce filtre.</p>
+      <button type="button" class="btn btn-secondary" id="mush-reset">Afficher les {{ mushrooms.len() }} champignons</button>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="mushrooms-data">{{ mushrooms_json|safe }}</script>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_mushrooms_js }}"></script>
+{% endblock %}

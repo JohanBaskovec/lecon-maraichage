@@ -5661,3 +5661,666 @@ definition = "Mode de gouvernance partagée très utilisé dans les fermes colle
 chapter_number = "32.3"
 chapter_slug = "vie-collective-ecolieux-gouvernance-partage"
 aliases = ["sociocratie", "décision par consentement", "élection sans candidat"]
+
+# ---------- 60 nouvelles notions (vague encyclopédique 2026 : climat 2050, design, PMR, génétique, agrumes, littoral, spécialisées, nutrition, trésorerie, élevage, pêche, mycologie, galénique, bois/métal, chaux, électronique & incendie) ----------
+
+[[entries]]
+slug = "analogue-climatique"
+image = "glossaire-analogue-climatique.webp"
+term = "Analogue climatique"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Région dont le climat historique (normale 1971–2000) correspond au climat attendu sur votre terrain à l'horizon 2035–2050 (+2 à +4 °C) : par exemple Lyon vers Avignon ou Lille vers Tours/Bordeaux. Permet de choisir dès aujourd'hui des arbres fruitiers, porte-greffes et calendriers adaptés pour les 50 prochaines années."
+chapter_number = "10.5"
+chapter_slug = "adaptation-changement-climatique-invasives"
+aliases = ["analogue climatique", "TRACC", "climat 2050"]
+
+[[entries]]
+slug = "echelle-de-permanence"
+image = "glossaire-echelle-de-permanence.webp"
+term = "Échelle de permanence (Yeomans)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Hiérarchie de conception d'un terrain formulée par P. A. Yeomans, classant les éléments du plus difficile à modifier au plus souple : 1. Climat → 2. Topographie → 3. Eau → 4. Accès → 5. Arbres → 6. Bâtiments → 7. Clôtures → 8. Sol. Évite d'implanter un arbre ou une serre sur un futur passage ou un couloir d'eau."
+chapter_number = "11.3"
+chapter_slug = "design-global-terrain-masterplan-flux"
+aliases = ["échelle de permanence", "Yeomans", "masterplan"]
+
+[[entries]]
+slug = "zonage-terrain"
+image = "glossaire-zonage-terrain.webp"
+term = "Zonage (Zones 0 à 5)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Organisation spatiale d'un lieu selon la fréquence réelle de visite humaine : Zone 0 (maison), Zone 1 (passages quotidiens : aromates, pépinière, serre, compost), Zone 2 (planches principales, basse-cour), Zone 3 (verger, vivriers), Zone 4 (bois-énergie) et Zone 5 (refuge sauvage libre). Économise 300 à 500 km de marche inutile par an."
+chapter_number = "11.3"
+chapter_slug = "design-global-terrain-masterplan-flux"
+aliases = ["zonage", "zones 0 à 5", "zone 1"]
+
+[[entries]]
+slug = "retrait-gonflement-argiles-rga"
+image = "glossaire-retrait-gonflement-argiles-rga.webp"
+term = "RGA (Retrait-gonflement des argiles)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Phénomène géotechnique propre aux sols riches en argiles gonflantes (smectites) qui se rétractent fortement en sécheresse (crevasses) puis gonflent à la réhumidification hivernale, fissurant fondations, citernes béton et serres en verre. L'aléa RGA se vérifie gratuitement sur le portail public Géorisques."
+chapter_number = "11.3"
+chapter_slug = "design-global-terrain-masterplan-flux"
+aliases = ["RGA", "retrait-gonflement des argiles", "argiles gonflantes"]
+
+[[entries]]
+slug = "ppri-inondation"
+image = "glossaire-ppri-inondation.webp"
+term = "PPRI (Plan de Prévention du Risque Inondation)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Document réglementaire français consultable gratuitement sur Géorisques qui cartographie les zones inondables (rouge = inconstructible, bleu = prescriptions strictes). Indispensable avant tout achat de terrain ou implantation de serre, poulailler, stockage ou habitation en fond de vallée."
+chapter_number = "11.3"
+chapter_slug = "design-global-terrain-masterplan-flux"
+aliases = ["PPRI", "zone inondable", "Géorisques"]
+
+[[entries]]
+slug = "ergonomie-pmr-table-culture"
+image = "glossaire-ergonomie-pmr-table-culture.webp"
+term = "Ergonomie PMR (table de culture)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Cotes biomécaniques rendant le potager accessible en fauteuil roulant ou sans flexion dorsale : hauteur supérieure 75–85 cm (cible 80 cm), dégagement genoux ≥ 65–70 cm, profondeur de substrat allégé 25–35 cm, portée de bras ≤ 60 cm par côté (bac ≤ 120 cm des deux côtés) et allée stabilisée ≥ 120–140 cm (pente ≤ 5 %, aire de rotation Ø 150 cm)."
+chapter_number = "11.4"
+chapter_slug = "jardinage-adapte-pmr-seniors-enfants"
+aliases = ["PMR", "table de culture PMR", "potager adapté"]
+
+[[entries]]
+slug = "walipini"
+image = "glossaire-walipini.webp"
+term = "Walipini (serre semi-enterrée)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Serre creusée d'origine bolivienne (16° Sud, soleil d'hiver haut à 50°, climat sec). En Europe tempérée (43–51° Nord, soleil d'hiver ras à 16–23°), une fosse de 2 m en terrain plat échoue presque toujours par ombre portée (> 6 m), eau souterraine et condensation : elle ne fonctionne qu'encastrée dans un coteau pentu plein Sud avec sortie de plain-pied et drainage gravitaire."
+chapter_number = "14.5"
+chapter_slug = "serre-bioclimatique-adossee-walipini"
+aliases = ["walipini", "serre enterrée", "serre semi-enterrée"]
+
+[[entries]]
+slug = "masse-thermique-serre"
+image = "glossaire-masse-thermique-serre.webp"
+term = "Masse thermique (serre bioclimatique)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Matériau sombre à forte capacité calorifique exposé au soleil direct d'hiver contre le mur Nord isolé d'une serre passive pour restituer la chaleur la nuit. L'eau stocke ≈ 1,16 kWh/(m³·K) — deux fois plus que la pierre ou le béton (≈ 0,58) : prévoir 50 à 100 L d'eau sombre par m² de vitrage Sud (1 000 L montant de +8 °C restituent ≈ 9,3 kWh)."
+chapter_number = "14.5"
+chapter_slug = "serre-bioclimatique-adossee-walipini"
+aliases = ["masse thermique", "fûts d'eau serre", "serre passive"]
+
+[[entries]]
+slug = "allele-homozygote-heterozygote"
+image = "glossaire-allele-homozygote-heterozygote.webp"
+term = "Allèle, homozygote & hétérozygote"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Un allèle est une version d'un gène (ex. rouge R dominant vs jaune r récessif chez la tomate). Une plante diploïde porte deux copies : si elles sont identiques (RR ou rr), elle est homozygote (variété fixée reproductible fidèlement par graine) ; si elles diffèrent (Rr), elle est hétérozygote (hybride dont la descendance se recombine selon Mendel)."
+chapter_number = "15.5"
+chapter_slug = "genetique-potagere-selection-paysanne"
+aliases = ["allèle", "homozygote", "hétérozygote", "phénotype", "génotype"]
+
+[[entries]]
+slug = "heterosis-vigueur-hybride"
+image = "glossaire-heterosis-vigueur-hybride.webp"
+term = "Hétérosis (Vigueur hybride)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Surcroît de vigueur, de précocité et d'homogénéité observé en première génération (F1) lors du croisement de deux lignées parentales génétiquement distinctes : les allèles performants d'un parent masquent les faiblesses récessives de l'autre. Cet effet diminue en F2 lors de la recombinaison mendélienne."
+chapter_number = "15.5"
+chapter_slug = "genetique-potagere-selection-paysanne"
+aliases = ["hétérosis", "vigueur hybride"]
+
+[[entries]]
+slug = "de-hybridation-f1-f7"
+image = "glossaire-de-hybridation-f1-f7.webp"
+term = "Dé-hybridation (F1 → F7)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Processus de sélection paysanne consistant à ressemer les graines fertiles d'un hybride F1 (explosion de diversité en F2 : ratio 3:1 ou 9:3:3:1), puis à autoféconder et sélectionner ses meilleurs pieds génération après génération. Chez une autogame (tomate, haricot), l'homozygotie progresse selon 1 − (1/2)^(n−1) pour atteindre 98,4 % (variété fixée) dès la F7."
+chapter_number = "15.5"
+chapter_slug = "genetique-potagere-selection-paysanne"
+aliases = ["dé-hybridation", "fixation F7", "F2"]
+
+[[entries]]
+slug = "landrace-grex"
+image = "glossaire-landrace-grex.webp"
+term = "Landrace & Grex"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Un grex est un creuset génétique obtenu en croisant librement 5 à 20 variétés d'une même espèce. Cultivé plusieurs saisons sans béquilles (zéro fongicide, arrosage sobre) en ne gardant que les survivantes les plus goûteuses, il évolue en landrace : une population paysanne diversifiée, résiliente et finement adaptée à votre sol et votre microclimat."
+chapter_number = "15.5"
+chapter_slug = "genetique-potagere-selection-paysanne"
+aliases = ["landrace", "grex", "population paysanne", "Lofthouse"]
+
+[[entries]]
+slug = "depression-consanguinite"
+image = "glossaire-depression-consanguinite.webp"
+term = "Dépression de consanguinité (Effectif Ne)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Perte de vigueur, de germination et de fertilité qui survient chez les plantes allogames (maïs, choux, oignons, carottes) lorsque les semences proviennent de trop peu de porte-graines (mise en double d'allèles récessifs délétères). Pour l'éviter, respecter l'effectif minimal Ne : 10–20 pieds en autogames, 60–100 en choux/carottes et 150–200 en maïs."
+chapter_number = "15.5"
+chapter_slug = "genetique-potagere-selection-paysanne"
+aliases = ["dépression de consanguinité", "effectif Ne", "consanguinité"]
+
+[[entries]]
+slug = "poncirus-trifoliata"
+image = "glossaire-poncirus-trifoliata.webp"
+term = "Poncirus trifoliata (porte-greffe agrumes)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Agrume caduc épineux originaire de Chine, rustique jusqu'à −20 °C, utilisé comme porte-greffe n° 1 des agrumes de pleine terre en climat tempéré (yuzu, satsuma, kumquat, citronnier Meyer). Il induit une vraie dormance hivernale (+2 à +4 °C de gain de rusticité) et une mise à fruit précoce, mais redoute les sols calcaires chlorosants (pH > 7,2)."
+chapter_number = "16.9"
+chapter_slug = "agrumes-olivier-fruitiers-subtropicaux"
+aliases = ["Poncirus", "citronnier épineux", "Citrumelo 4475", "Flying Dragon"]
+
+[[entries]]
+slug = "orangerie-froide"
+image = "glossaire-orangerie-froide.webp"
+term = "Orangerie froide (hivernage agrumes)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Abri très lumineux maintenu hors-gel mais FRAIS (idéalement +2 à +8 °C, jamais > 12 °C) pour hiverner agrumes en pot et subtropicaux sans chute massive de feuilles. Un salon chauffé à 20 °C en hiver sec tue les agrumes par décalage entre transpiration foliaire élevée et manque de lumière hivernale."
+chapter_number = "16.9"
+chapter_slug = "agrumes-olivier-fruitiers-subtropicaux"
+aliases = ["orangerie froide", "hivernage agrumes"]
+
+[[entries]]
+slug = "nixtamalisation"
+image = "glossaire-nixtamalisation.webp"
+term = "Nixtamalisation (maïs à la chaux / cendre)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Procédé millénaire mésoaméricain consistant à cuire puis faire tremper 12–16 h les grains secs de maïs dans une eau alcaline (1 à 2 % de chaux alimentaire Ca(OH)₂ ou lessive de cendre de bois, pH ≈ 11–12). Cette réaction dissout le péricarpe, dégrade l'acide phytique, réduit les mycotoxines (fumonisines) et libère la vitamine B3 (niacine) liée !"
+chapter_number = "17.5"
+chapter_slug = "nutrition-hivernale-antinutriments-nixtamalisation"
+aliases = ["nixtamal", "nixtamalisation", "masa", "chaux alimentaire"]
+
+[[entries]]
+slug = "pellagre-niacine-b3"
+image = "glossaire-pellagre-niacine-b3.webp"
+term = "Pellagre (carence en vitamine B3 / niacine)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie carentielle grave (dermatite, diarrhée, troubles neurologiques) survenant lors d'une alimentation reposant massivement sur du maïs non nixtamalisé : dans le grain brut, la vitamine B3 (niacine) est chimiquement liée (niacytine) et inassimilable. La nixtamalisation alcaline et la diversification (légumineuses, œufs, levain) la préviennent totalement."
+chapter_number = "17.5"
+chapter_slug = "nutrition-hivernale-antinutriments-nixtamalisation"
+aliases = ["pellagre", "niacine", "vitamine B3", "niacytine"]
+
+[[entries]]
+slug = "halophyte"
+image = "glossaire-halophyte.webp"
+term = "Halophyte (plante tolérante au sel)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Plante adaptée aux sols ou embruns salés (NaCl) grâce à des feuilles charnues succulentes, une cuticule cireuse ou des glandes à sel : criste marine, salicorne, arroche maritime, bette maritime (ancêtre de nos blettes et betteraves) et chou marin (Crambe maritima). Précieuse dans les potagers littoraux exposés au vent marin."
+chapter_number = "18.5"
+chapter_slug = "potager-littoral-embruns-cultures-aquatiques"
+aliases = ["halophyte", "halophytes", "criste marine", "salicorne"]
+
+[[entries]]
+slug = "cressonniere-gravitaire"
+image = "glossaire-cressonniere-gravitaire.webp"
+term = "Cressonnière gravitaire (eau courante)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Fosse étroite en légère pente (0,2–0,5 %) alimentée en continu par une eau de source ou de forage propre, fraîche (10–13 °C) et oxygénée sur 5–10 cm de profondeur pour cultiver le cresson de fontaine (Nasturtium officinale). Le renouvellement permanent de l'eau et l'exclusion stricte des ruminants en amont garantissent sa sécurité sanitaire."
+chapter_number = "18.5"
+chapter_slug = "potager-littoral-embruns-cultures-aquatiques"
+aliases = ["cressonnière", "cresson de fontaine", "fosse à cresson"]
+
+[[entries]]
+slug = "douve-du-foie-fasciola"
+image = "glossaire-douve-du-foie-fasciola.webp"
+term = "Douve du foie (Fasciola hepatica)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Ver plat parasite (trématode) dont le cycle passe par les ruminants (ovins/bovins) puis un petit escargot aquatique (limnée), avant de s'enkyster sur les plantes immergées (cresson sauvage, pissenlit de prairie humide). Le lavage ou le vinaigre NE détruisent PAS les kystes : ne jamais manger CRU de cresson sauvage hors cressonnière sécurisée (cuisson ≥ 70 °C obligatoire)."
+chapter_number = "18.5"
+chapter_slug = "potager-littoral-embruns-cultures-aquatiques"
+aliases = ["douve du foie", "Fasciola hepatica", "distomatose", "limnée"]
+
+[[entries]]
+slug = "azolla-filiculoides"
+image = "glossaire-azolla-filiculoides.webp"
+term = "Azolla (fougère aquatique symbiotique)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Minuscule fougère flottante vivant en symbiose avec la cyanobactérie Anabaena azollae, capable de fixer directement l'azote de l'air (N₂) et de doubler sa biomasse en 3 à 5 jours ! Excellente comme engrais vert/paillis azoté ou aliment protéique pour volailles en bassin clos, mais espèce exotique invasive : ne JAMAIS la rejeter dans un cours d'eau naturel."
+chapter_number = "18.5"
+chapter_slug = "potager-littoral-embruns-cultures-aquatiques"
+aliases = ["azolla", "Azolla filiculoides", "Anabaena azollae"]
+
+[[entries]]
+slug = "rouissage-teillage-lin"
+image = "glossaire-rouissage-teillage-lin.webp"
+term = "Rouissage & teillage (lin textile)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Deux étapes clés transformant la tige de lin en fil textile : le rouissage (à terre sous rosée/pluie 3–6 semaines, en retournant les andains) laisse champignons et bactéries dissoudre les pectines collant les fibres au bois interne ; le teillage (broyage puis battage mécanique) sépare ensuite la filasse longue de l'anas (paille ligneuse) et de l'étoupe."
+chapter_number = "18.6"
+chapter_slug = "cultures-specialisees-lin-houblon-safran-truffe"
+aliases = ["rouissage", "teillage", "filasse", "lin textile"]
+
+[[entries]]
+slug = "lupuline-houblon"
+image = "glossaire-lupuline-houblon.webp"
+term = "Lupuline (houblon)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Poudre résineuse jaune doré sécrétée par les glandes situées à la base des bractées des cônes femelles non fécondés du houblon (Humulus lupulus). Concentrant acides alpha (amertume, conservateur naturel) et huiles essentielles aromatiques, elle signe la maturité de récolte (août–septembre, cônes papyracés collants aux doigts)."
+chapter_number = "18.6"
+chapter_slug = "cultures-specialisees-lin-houblon-safran-truffe"
+aliases = ["lupuline", "acides alpha", "cône de houblon"]
+
+[[entries]]
+slug = "corme-safran"
+image = "glossaire-corme-safran.webp"
+term = "Corme (bulbe plein du safran)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Organe souterrain plein (tige renflée entourée de tuniques fibreuses, distinct d'un bulbe à écailles comme l'oignon) par lequel se multiplie le crocus à safran (Crocus sativus, espèce triploïde stérile ne produisant jamais de graines). Il se plante en été (juillet–août), fleurit en octobre (3 stigmates rouges par fleur) et se divise tous les 3–4 ans."
+chapter_number = "18.6"
+chapter_slug = "cultures-specialisees-lin-houblon-safran-truffe"
+aliases = ["corme", "cormes", "Crocus sativus", "safran"]
+
+[[entries]]
+slug = "sol-truffier-brule"
+image = "glossaire-sol-truffier-brule.webp"
+term = "Sol truffier & brûlé (Tuber melanosporum)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Anneau de terre quasi dénudé d'herbe (« brûlé ») qui apparaît au bout de 4 à 7 ans autour d'un chêne ou noisetier mycorhizé : le mycélium de la truffe noire émet des composés allélopathiques freinant la flore concurrente. Exige un sol calcaire très drainant (pH 7,5–8,2), caillouteux, aéré et ensoleillé, et 7 à 12 ans de patience."
+chapter_number = "18.6"
+chapter_slug = "cultures-specialisees-lin-houblon-safran-truffe"
+aliases = ["brûlé truffier", "sol truffier", "Tuber melanosporum", "trufficulture"]
+
+[[entries]]
+slug = "bfr-tresorerie"
+image = "glossaire-bfr-tresorerie.webp"
+term = "BFR (Besoin en Fonds de Roulement)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Trésorerie d'avance indispensable pour payer les dépenses qui tombent AVANT les recettes (semences, terreau, compost, assurances, gasoil entre janvier et mai en maraîchage). Beaucoup de fermes rentables sur le papier échouent faute de BFR ; les abonnements AMAP prépayés réduisent fortement ce creux printanier."
+chapter_number = "22.4"
+chapter_slug = "tresorerie-bfr-comptabilite-aides-retraite"
+aliases = ["BFR", "besoin en fonds de roulement", "fonds de roulement"]
+
+[[entries]]
+slug = "ebe-excedent-brut"
+image = "glossaire-ebe-excedent-brut.webp"
+term = "EBE (Excédent Brut d'Exploitation)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Indicateur clé de santé économique d'une ferme : EBE = Chiffre d'affaires + aides d'exploitation − achats − charges externes − impôts/taxes − salaires et cotisations MSA. L'EBE doit suffire à couvrir trois postes : les annuités d'emprunts, les prélèvements privés (votre revenu de vie !) et l'autofinancement des remplacements."
+chapter_number = "22.4"
+chapter_slug = "tresorerie-bfr-comptabilite-aides-retraite"
+aliases = ["EBE", "excédent brut d'exploitation", "revenu disponible"]
+
+[[entries]]
+slug = "pcae-aide-investissement"
+image = "glossaire-pcae-aide-investissement.webp"
+term = "PCAE (Plan de Compétitivité et d'Adaptation)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Dispositif public cofinancé par les Régions et l'Union européenne (FEADER) subventionnant 25 à 50 % d'investissements productifs ou agroécologiques (serres, irrigation économe, chambre froide, matériel de désherbage mécanique). Règle impérative : ne JAMAIS signer de devis ni acheter le matériel avant le dépôt du dossier et l'accusé de réception !"
+chapter_number = "22.4"
+chapter_slug = "tresorerie-bfr-comptabilite-aides-retraite"
+aliases = ["PCAE", "FEADER", "aide investissement agricole"]
+
+[[entries]]
+slug = "atexa-accident-agricole"
+image = "glossaire-atexa-accident-agricole.webp"
+term = "ATEXA (Assurance accidents agricoles)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Régime obligatoire géré par la MSA couvrant les chefs d'exploitation agricole contre les accidents du travail et maladies professionnelles (frais de soins, indemnités journalières après carence, rente d'invalidité). En complément d'une prévoyance privée, elle sécurise le maraîcher face aux risques physiques (dos, outils, chaleur)."
+chapter_number = "22.4"
+chapter_slug = "tresorerie-bfr-comptabilite-aides-retraite"
+aliases = ["ATEXA", "accident du travail agricole"]
+
+[[entries]]
+slug = "tesa-emploi-agricole"
+image = "glossaire-tesa-emploi-agricole.webp"
+term = "TESA (Titre Emploi Simplifié Agricole)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Service en ligne gratuit de la MSA permettant à un exploitant agricole d'embaucher légalement un salarié saisonnier (CDD ≤ 3 mois, ex. pic de récolte d'été) en un seul formulaire qui génère automatiquement la DPAE, le contrat de travail, le bulletin de paie et la déclaration sociale — zéro travail dissimulé et zéro comptable requis."
+chapter_number = "22.5"
+chapter_slug = "commercialisation-marche-amap-main-doeuvre"
+aliases = ["TESA", "TESA simplifié", "embauche saisonnier"]
+
+[[entries]]
+slug = "mercuriale-vente-directe"
+image = "glossaire-mercuriale-vente-directe.webp"
+term = "Mercuriale (repères de prix agricoles)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Relevé périodique des prix moyens pratiqués par espèce et par circuit (vente directe, gros bio, Rungis, RNM FranceAgriMer, réseaux GAB/CIVAM). Sert de boussole objective pour afficher un tarif rémunérateur cohérent avec le marché bio local sans brader son travail ni se couper de sa clientèle."
+chapter_number = "22.5"
+chapter_slug = "commercialisation-marche-amap-main-doeuvre"
+aliases = ["mercuriale", "RNM", "prix de vente bio"]
+
+[[entries]]
+slug = "chaleur-tombante-four"
+image = "glossaire-chaleur-tombante-four.webp"
+term = "Chaleur tombante (four à pain en terre/brique)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Mode de cuisson traditionnel d'un four à bois à forte masse réfractaire : après la chauffe (voûte blanche par pyrolyse à ~450 °C) puis le retrait des braises, la température décroît lentement pendant 24 h, permettant d'enchaîner sans bois supplémentaire pizzas (350 °C), pains (240 °C), gratins/rôtis (180 °C), brioches (150 °C) puis séchage de fruits/herbes (70–90 °C)."
+chapter_number = "23.5"
+chapter_slug = "cuisine-autonomie-four-pain-fumage-shoyu"
+aliases = ["chaleur tombante", "four à pain", "pyrolyse voûte"]
+
+[[entries]]
+slug = "fumage-a-froid"
+image = "glossaire-fumage-a-froid.webp"
+term = "Fumage à froid (≤ 25 °C)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Conservation aromatique lente d'aliments préalablement salés puis séchés (formation d'une « pellicule » légèrement collante en surface indispensable à l'adhésion des arômes) dans une fumée fine de feuillus durs (hêtre, chêne, fruitiers) maintenue sous 25 °C (idéal 18–22 °C) pour ne jamais cuire les protéines ni fondre les graisses."
+chapter_number = "23.5"
+chapter_slug = "cuisine-autonomie-four-pain-fumage-shoyu"
+aliases = ["fumage à froid", "pellicule fumage", "fumoir"]
+
+[[entries]]
+slug = "hap-hydrocarbures-fumage"
+image = "glossaire-hap-hydrocarbures-fumage.webp"
+term = "HAP (Hydrocarbures aromatiques polycycliques)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Composés cancérigènes (dont le benzo[a]pyrène) formés lors d'une combustion trop chaude (> 400 °C), mal oxygénée, de bois résineux/écorces ou lorsque des graisses tombent sur des braises. On les minimise drastiquement par un fumage à froid indirect (< 25 °C) sur sciure sèche de feuillus durs sans écorce ni résineux, avec fumée bleutée fine jamais noire."
+chapter_number = "23.5"
+chapter_slug = "cuisine-autonomie-four-pain-fumage-shoyu"
+aliases = ["HAP", "benzo[a]pyrène", "fumée toxique"]
+
+[[entries]]
+slug = "shoyu-tamari"
+image = "glossaire-shoyu-tamari.webp"
+term = "Shoyu & Tamari (fermentation longue)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Sauces fermentées riches en acides aminés (umami) obtenues en deux étapes : croissance du champignon koji (Aspergillus oryzae) sur soja + blé grillé (shoyu) ou soja quasi pur sans gluten (tamari), suivie d'une fermentation en saumure (moromi, 15–18 % sel) durant 12 à 24 mois sous l'action de bactéries lactiques et levures halotolérantes."
+chapter_number = "23.5"
+chapter_slug = "cuisine-autonomie-four-pain-fumage-shoyu"
+aliases = ["shoyu", "tamari", "moromi", "sauce soja artisanale"]
+
+[[entries]]
+slug = "maltage-diastase"
+image = "glossaire-maltage-diastase.webp"
+term = "Maltage & diastases (amylases)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Germination contrôlée de céréales (orge, blé, seigle) stoppée par touraillage (séchage doux) qui synthétise des enzymes appelées diastases (α- et β-amylases). Lors du brassage à 62–68 °C, ces enzymes découpent l'amidon du grain en sucres fermentescibles (maltose) utilisés pour la bière paysanne, le vinaigre de malt ou le pain."
+chapter_number = "23.5"
+chapter_slug = "cuisine-autonomie-four-pain-fumage-shoyu"
+aliases = ["maltage", "diastase", "amylase", "touraillage"]
+
+[[entries]]
+slug = "histomonose-dinde"
+image = "glossaire-histomonose-dinde.webp"
+term = "Histomonose (maladie de la tête noire)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Maladie parasitaire souvent mortelle chez le dindonneau (lésions du foie et des cæcums, diarrhée jaune soufre) causée par le protozoaire Histomonas meleagridis, transmis par les œufs du ver intestinal Heterakis dont les poules sont porteuses saines. Règle absolue d'élevage : séparer strictement dindes et poules (y compris parcours sur 2–3 ans) !"
+chapter_number = "25.11"
+chapter_slug = "volailles-rustiques-oies-dindes-chiens-protection"
+aliases = ["histomonose", "maladie de la tête noire", "Histomonas meleagridis"]
+
+[[entries]]
+slug = "chien-protection-troupeau-cpt"
+image = "glossaire-chien-protection-troupeau-cpt.webp"
+term = "Chien de protection de troupeau (CPT)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Chien de lignée spécialisée (Montagne des Pyrénées « Patou », Berger d'Anatolie, Maremme) imprégné au troupeau dès 8 semaines pour dissuader seul 24 h/24 loups, renards et chiens divagants. À ne jamais confondre avec un chien de conduite (Border Collie) guidé à la voix : le CPT vit en permanence au pré avec ses protégés et exige signalétique et socialisation."
+chapter_number = "25.11"
+chapter_slug = "volailles-rustiques-oies-dindes-chiens-protection"
+aliases = ["CPT", "chien de protection", "Patou", "chien de conduite"]
+
+[[entries]]
+slug = "zonation-de-huet"
+image = "glossaire-zonation-de-huet.webp"
+term = "Zonation de Huet (zones piscicoles)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Classification écologique longitudinale d'un cours d'eau de la source vers l'estuaire selon sa pente, sa température et son oxygène dissous (O₂) : 1. Zone à truite (torrent froid très oxygéné) → 2. Zone à ombre → 3. Zone à barbeau → 4. Zone à brème (rivière lente, chaude et profonde). Guide la gestion piscicole et la pêche durable."
+chapter_number = "25.12"
+chapter_slug = "peche-eau-douce-gestion-poisson"
+aliases = ["zonation de Huet", "zone à truite", "zone à brème", "catégorie piscicole"]
+
+[[entries]]
+slug = "ikejime"
+image = "glossaire-ikejime.webp"
+term = "Ikejime (abattage éthique du poisson)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Technique japonaise d'abattage instantané du poisson destiné à la table : destruction immédiate du cerveau (poinçon), saignée aux branchies, passage éventuel d'une tige dans la moelle épinière puis refroidissement immédiat sur glace. Supprime la souffrance et l'accumulation d'acide lactique, préservant fermeté et fraîcheur de la chair 2 à 3 fois plus longtemps."
+chapter_number = "25.12"
+chapter_slug = "peche-eau-douce-gestion-poisson"
+aliases = ["ikejime", "ikéjimé", "abattage poisson"]
+
+[[entries]]
+slug = "anisakis-diphyllobothrium"
+image = "glossaire-anisakis-diphyllobothrium.webp"
+term = "Anisakis & Diphyllobothrium (parasites poissons)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Vers parasites présents respectivement chez les poissons marins (nématode Anisakis) et certains poissons d'eau douce (ténia Diphyllobothrium latum, brochet, perche, truite). Le sel, le vinaigre et le citron NE les tuent PAS : seule une cuisson à cœur ≥ 63 °C ou une congélation assainissante (≤ −20 °C pendant ≥ 24 h à 7 j selon épaisseur/congélateur domestique) garantit la sécurité."
+chapter_number = "25.12"
+chapter_slug = "peche-eau-douce-gestion-poisson"
+aliases = ["Anisakis", "Diphyllobothrium", "parasites poisson cru"]
+
+[[entries]]
+slug = "cortine-champignon"
+image = "glossaire-cortine-champignon.webp"
+term = "Cortine (voile filamenteux mycologique)"
+category_key = "botanique"
+category_label = "Botanique & Graines"
+definition = "Voile partiel très fin ressemblant à des fils de toile d'araignée reliant la marge du chapeau au pied chez les jeunes cortinaires (Cortinarius). Chez l'adulte, elle disparaît en laissant souvent une zone annulaire teintée de rouille par les spores. Caractère d'identification majeur permettant d'écarter des espèces mortelles (cortinaire couleur de rocou)."
+chapter_number = "27.5"
+chapter_slug = "champignons-sauvages-securite-mycologique"
+aliases = ["cortine", "cortinaires", "voile filamenteux"]
+
+[[entries]]
+slug = "orellanine"
+image = "glossaire-orellanine.webp"
+term = "Orellanine (toxine néphrotoxique des cortinaires)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Toxine thermostable mortelle présente chez certains cortinaires roux (Cortinarius rubellus, C. orellanus) qui détruit irréversiblement les reins (syndrome orellanien). Piège redoutable : les premiers symptômes (soif intense, troubles rénaux) n'apparaissent parfois que 3 à 14 JOURS après le repas ! Ne jamais consommer de cortinaires."
+chapter_number = "27.5"
+chapter_slug = "champignons-sauvages-securite-mycologique"
+aliases = ["orellanine", "syndrome orellanien", "cortinaire mortel"]
+
+[[entries]]
+slug = "gyromitrine"
+image = "glossaire-gyromitrine.webp"
+term = "Gyromitrine (toxine volatile des gyromitres)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Toxine présente dans la fausse morille (Gyromitra esculenta), hydrolysée dans l'organisme en monométhylhydrazine (MMH), poison violent du foie, du système nerveux et des globules rouges. Même séchée ou cuite (vapeurs toxiques !), la gyromitre reste dangereuse et interdite à la vente : distinguer impérativement son chapeau cérébriforme brun-rouge des alvéoles régulières de la vraie morille."
+chapter_number = "27.5"
+chapter_slug = "champignons-sauvages-securite-mycologique"
+aliases = ["gyromitrine", "fausse morille", "Gyromitra esculenta", "MMH"]
+
+[[entries]]
+slug = "teinture-mere"
+image = "glossaire-teinture-mere.webp"
+term = "Teinture mère (macération hydro-alcoolique)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Extrait liquide concentré obtenu par macération (3 à 6 semaines à l'abri de la lumière) de plante fraîche (ratio typique 1:2 à 1:5) ou sèche (1:5) dans un alcool alimentaire titrant 40 à 70 % vol. selon les molécules ciblées (alcaloïdes/résines = degré élevé ; tanins/flavonoïdes = degré moyen). Conservation 3 à 5 ans en flacon ambré."
+chapter_number = "27.7"
+chapter_slug = "herboristerie-galenique-droguerie-naturelle"
+aliases = ["teinture mère", "teinture hydro-alcoolique", "macérat alcoolique"]
+
+[[entries]]
+slug = "oxymel"
+image = "glossaire-oxymel.webp"
+term = "Oxymel (macérat vinaigre & miel)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Préparation galénique sans alcool associant vinaigre de cidre non pasteurisé et miel brut (ratio classique 1:1 à 1:2) dans lesquels macèrent des plantes aromatiques ou minéralisantes (thym, ail, romarin, sauge, sureau) pendant 2 à 4 semaines. L'acide acétique extrait minéraux et alcaloïdes tandis que le miel conserve et adoucit."
+chapter_number = "27.7"
+chapter_slug = "herboristerie-galenique-droguerie-naturelle"
+aliases = ["oxymel", "vinaigre de miel", "extrait sans alcool"]
+
+[[entries]]
+slug = "cytochrome-p450"
+image = "glossaire-cytochrome-p450.webp"
+term = "Cytochrome P450 (CYP450 — interactions plantes)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Famille d'enzymes hépatiques qui dégradent la majorité des médicaments. Certaines plantes « naturelles » activent (inducteurs : millepertuis!) ou bloquent (inhibiteurs : pamplemousse, curcuma concentré) les CYP450, pouvant annuler un traitement vital (pilule, anticoagulant, immunosuppresseur) ou provoquer un surdosage : toujours vérifier avec un pharmacien/médecin."
+chapter_number = "27.7"
+chapter_slug = "herboristerie-galenique-droguerie-naturelle"
+aliases = ["CYP450", "cytochrome P450", "interaction plante médicament", "millepertuis"]
+
+[[entries]]
+slug = "percarbonate-de-sodium"
+image = "glossaire-percarbonate-de-sodium.webp"
+term = "Percarbonate de sodium (oxygène actif)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Sel minéral écologique (2 Na₂CO₃·3 H₂O₂) qui se dissocie dans l'eau chaude (≥ 40–60 °C) en cristaux de soude (dégraissants) et eau oxygénée libérant de l'oxygène actif (blanchissant, détachant, désinfectant doux) sans chlore ni résidus persistants. Ne jamais mélanger avec du vinaigre ni de l'eau de Javel."
+chapter_number = "27.7"
+chapter_slug = "herboristerie-galenique-droguerie-naturelle"
+aliases = ["percarbonate", "percarbonate de sodium", "eau oxygénée solide"]
+
+[[entries]]
+slug = "micro-biseau-affutage"
+image = "glossaire-micro-biseau-affutage.webp"
+term = "Micro-biseau (affûtage de précision)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Biseau secondaire minuscule (0,3 à 0,5 mm de large) formé sur le fil d'un fer de rabot ou d'un ciseau à bois en relevant l'angle d'affûtage de +2 à +5° (ex. biseau primaire à 25° + micro-biseau final à 30°) sur une pierre très fine (grain 3 000–8 000). Divise le temps d'affûtage par dix et renforce la tenue du tranchant."
+chapter_number = "28.6"
+chapter_slug = "atelier-bois-manuel-affutage-metal-froid"
+aliases = ["micro-biseau", "affûtage ciseau bois", "pierre fine"]
+
+[[entries]]
+slug = "taraudage-iso"
+image = "glossaire-taraudage-iso.webp"
+term = "Taraudage métrique ISO (filetage interne)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Usinage d'un filet interne dans un trou pré-percé à l'aide d'un jeu de 3 tarauds (ébaucheur, intermédiaire, finisseur) et d'huile de coupe, en revenant d'un quart de tour en arrière à chaque demi-tour pour briser le copeau. Règle de pré-perçage ISO : Ø foret = Ø nominal − pas (ex. pour M8 pas 1,25 mm → percer à Ø 6,75 ou 6,8 mm)."
+chapter_number = "28.6"
+chapter_slug = "atelier-bois-manuel-affutage-metal-froid"
+aliases = ["taraudage", "taraud", "perçage M6 M8", "filetage ISO"]
+
+[[entries]]
+slug = "chaux-aerienne-cl90"
+image = "glossaire-chaux-aerienne-cl90.webp"
+term = "Chaux aérienne (CL 90 — carbonatation)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Chaux grasse très pure (Ca(OH)₂ ≥ 90 %) qui durcit uniquement au contact du dioxyde de carbone de l'air (carbonatation : Ca(OH)₂ + CO₂ → CaCO₃ + H₂O) sur plusieurs semaines à mois. Très blanche, souple et hautement perméable à la vapeur d'eau : idéale pour badigeons, enduits de finition intérieurs et maçonnerie de pierre tendre hors forte humidité."
+chapter_number = "30.6"
+chapter_slug = "maconnerie-chaux-couverture-zinguerie"
+aliases = ["chaux aérienne", "CL 90", "chaux grasse", "carbonatation"]
+
+[[entries]]
+slug = "chaux-hydraulique-nhl"
+image = "glossaire-chaux-hydraulique-nhl.webp"
+term = "Chaux hydraulique naturelle (NHL 2 / 3,5 / 5)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Chaux issue de calcaire légèrement argileux qui fait d'abord une prise hydraulique rapide au contact de l'eau (silicates/aluminates), puis une prise aérienne au CO₂. Classée par résistance mécanique (MPa) : NHL 2 (supports tendres, torchis/chanvre), NHL 3,5 (polyvalente : pierres, enduits extérieurs), NHL 5 (soubassements humides, fondations, dalles respirantes)."
+chapter_number = "30.6"
+chapter_slug = "maconnerie-chaux-couverture-zinguerie"
+aliases = ["chaux hydraulique", "NHL 2", "NHL 3.5", "NHL 5"]
+
+[[entries]]
+slug = "gobetis-enduit-chaux"
+image = "glossaire-gobetis-enduit-chaux.webp"
+term = "Gobetis (couche d'accroche d'enduit chaux)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Première des 3 couches d'un enduit traditionnel à la chaux (gobetis → corps d'enduit → finition) : mortier fluide et fortement dosé en liant (ex. 1 vol. chaux NHL 3,5 pour 2 vol. sable grossier 0/4) jeté vigoureusement à la truelle sur 3–5 mm d'épaisseur sur mur humidifié pour créer une rugosité d'accroche durable sans jamais le lisser."
+chapter_number = "30.6"
+chapter_slug = "maconnerie-chaux-couverture-zinguerie"
+aliases = ["gobetis", "enduit 3 couches", "corps d'enduit"]
+
+[[entries]]
+slug = "pureau-solin-couverture"
+image = "glossaire-pureau-solin-couverture.webp"
+term = "Pureau & solin (couverture et zinguerie)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Deux repères vitaux d'étanchéité de toiture : le pureau est la partie visible d'une tuile ou ardoise exposée à la pluie (fixant l'écartement des liteaux selon la pente et le recouvrement anti-infiltration) ; le solin est le raccord étanche façonné (zinc/plomb + bande porte-solin gravée dans le mur) empêchant l'eau de couler entre le toit et un mur ou une cheminée."
+chapter_number = "30.6"
+chapter_slug = "maconnerie-chaux-couverture-zinguerie"
+aliases = ["pureau", "solin", "zinguerie", "recouvrement tuiles"]
+
+[[entries]]
+slug = "bms-batterie"
+image = "glossaire-bms-batterie.webp"
+term = "BMS (Battery Management System)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Carte électronique de sécurité indispensable sur toute batterie lithium (LiFePO₄ ou Li-ion) qui surveille en permanence chaque cellule en série et coupe automatiquement le circuit en cas de surtension, décharge profonde, court-circuit, surcharge ou température extrême (charge interdite sous 0 °C !), tout en assurant l'équilibrage des cellules."
+chapter_number = "30.7"
+chapter_slug = "electronique-pratique-soudure-batteries-bms"
+aliases = ["BMS", "équilibrage cellules", "protection LiFePO4"]
+
+[[entries]]
+slug = "lithium-plating"
+image = "glossaire-lithium-plating.webp"
+term = "Lithium plating (dépôt métallique au froid)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Dégradation irréversible survenant lorsqu'on CHARGE une batterie lithium (LiFePO₄ ou Li-ion) à une température inférieure à 0 °C : au lieu de s'insérer dans l'anode en graphite, les ions Li⁺ se déposent en lithium métallique (dendrites), détruisant définitivement la capacité et créant un risque de court-circuit interne. Seule la décharge reste tolérée au froid."
+chapter_number = "30.7"
+chapter_slug = "electronique-pratique-soudure-batteries-bms"
+aliases = ["lithium plating", "dendrites lithium", "charge sous zéro"]
+
+[[entries]]
+slug = "soudure-seche-electronique"
+image = "glossaire-soudure-seche-electronique.webp"
+term = "Soudure sèche / froide (électronique)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Défaut n° 1 de brasure à l'étain sur circuit imprimé causé par un fer trop froid, un composant bougé pendant la solidification ou une pastille oxydée : le joint paraît terne, granuleux ou en boule au lieu d'un cône lisse et brillant, provoquant pannes intermittentes et échauffements. Se répare en réchauffant proprement avec du flux décapant et de l'étain frais."
+chapter_number = "30.7"
+chapter_slug = "electronique-pratique-soudure-batteries-bms"
+aliases = ["soudure sèche", "soudure froide", "brasure étain"]
+
+[[entries]]
+slug = "dtu-24-1-fumisterie"
+image = "glossaire-dtu-24-1-fumisterie.webp"
+term = "DTU 24.1 (norme fumisterie & sécurité feu)"
+category_key = "gestes"
+category_label = "Outils & Gestes"
+definition = "Norme française encadrant la conception et la pose des conduits de fumée (poêles, inserts, cheminées) : distances de sécurité strictes aux matériaux combustibles (souvent 3× le diamètre du conduit simple paroi ou 8 cm minimum en conduit isolé certifié), dépassement du faîtage de ≥ 40 cm (zone 1), interdiction de réduire le diamètre et ramonage obligatoire."
+chapter_number = "31.5"
+chapter_slug = "securite-incendie-ramonage-old-inondations"
+aliases = ["DTU 24.1", "fumisterie", "distance sécurité conduit"]
+
+[[entries]]
+slug = "bistre-cheminee"
+image = "glossaire-bistre-cheminee.webp"
+term = "Bistre (goudron inflammable de conduit)"
+category_key = "sol"
+category_label = "Sol & Chimie"
+definition = "Croûte noire brillante, dure et hautement inflammable de goudrons condensés dans un conduit de cheminée lorsque l'on brûle du bois humide (> 20 % HR) ou que l'on fait tourner un poêle « au ralenti » (feu couvé manquant d'O₂). Cause n° 1 des feux de cheminée (> 1 000 °C) : le simple ramonage hérisson ne suffit pas, seul un débistrage mécanique pro l'enlève."
+chapter_number = "31.5"
+chapter_slug = "securite-incendie-ramonage-old-inondations"
+aliases = ["bistre", "débistrage", "feu de cheminée", "feu couvé"]
+
+[[entries]]
+slug = "old-debroussaillement"
+image = "glossaire-old-debroussaillement.webp"
+term = "OLD (Obligations Légales de Débroussaillement)"
+category_key = "ecologie"
+category_label = "Écologie, Eau & Santé"
+definition = "Réglementation française imposant aux propriétaires situés en zone exposée aux feux de forêt (et à moins de 200 m des massifs) de couper la continuité végétale sur un rayon de 50 m autour des constructions et sur 10 m de part et d'autre des voies d'accès privées : taille des branches basses, espacement des houppiers, zéro bois stocké contre la façade."
+chapter_number = "31.5"
+chapter_slug = "securite-incendie-ramonage-old-inondations"
+aliases = ["OLD", "débroussaillement obligatoire", "rayon 50 m incendie"]
+

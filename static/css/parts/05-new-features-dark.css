@@ -3735,6 +3735,28 @@ html[data-theme="dark"] .bac-crop-art img {
   border: 1px solid var(--terracotta-border, #d8a69a);
 }
 
+.wild-edibility-pill.is-toxic {
+  background: #fde8e6;
+  color: #8c1d18;
+  border: 1px solid #d97a73;
+}
+
+.crop-card.is-toxic-card {
+  border-color: #d97a73;
+  box-shadow: inset 0 4px 0 #a62b22, var(--shadow-card);
+}
+
+[data-theme="dark"] .wild-edibility-pill.is-toxic {
+  background: rgba(196, 56, 46, 0.25);
+  color: #ffb8b2;
+  border-color: rgba(235, 114, 105, 0.55);
+}
+
+[data-theme="dark"] .crop-card.is-toxic-card {
+  border-color: rgba(235, 114, 105, 0.6);
+  box-shadow: inset 0 4px 0 #d6453b, var(--shadow-card);
+}
+
 .wild-safety-note {
   margin-top: 0.55rem;
   padding-top: 0.5rem;
@@ -3743,7 +3765,8 @@ html[data-theme="dark"] .bac-crop-art img {
   color: var(--ink-soft);
 }
 
-.wild-card.is-hash-highlight {
+.wild-card.is-hash-highlight,
+.mush-card.is-hash-highlight {
   box-shadow: 0 0 0 3px var(--forest-border), var(--shadow-hover);
   border-color: var(--forest);
 }
@@ -3751,6 +3774,16 @@ html[data-theme="dark"] .bac-crop-art img {
 .search-kind-badge.kind-sauvage {
   background: var(--forest-tint);
   color: var(--forest-deep);
+}
+
+.search-kind-badge.kind-champignon {
+  background: #f3e8d8;
+  color: #6b420f;
+}
+
+[data-theme="dark"] .search-kind-badge.kind-champignon {
+  background: rgba(182, 122, 34, 0.24);
+  color: #f3c882;
 }
 
 /* ---------- Fruits Directory (/fruits) ---------- */
@@ -4183,7 +4216,71 @@ html[data-theme="dark"] .vcard-art img {
   mix-blend-mode: multiply;
 }
 
+/* ---------- Carnet Visual Flashcards & Persistent Field Lists ---------- */
 
+.log-entry-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm, 8px);
+  background: var(--surface, #fffdf8);
+}
 
+.log-entry-row > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.6rem;
+}
 
+.flashcard-stage {
+  display: grid;
+  grid-template-columns: minmax(220px, 340px) 1fr;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md, 12px);
+  background: var(--paper-alt, #faf7f0);
+}
 
+.flashcard-stage.is-toxic-reveal {
+  border-color: #d97a73;
+  box-shadow: inset 4px 0 0 #a62b22;
+}
+
+.flashcard-media {
+  background: #faf7f0;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm, 8px);
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.flashcard-media img {
+  display: block;
+  width: 100%;
+  max-height: 260px;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+
+.flashcard-hint {
+  margin: 0.55rem 0 0.85rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 720px) {
+  .flashcard-stage {
+    grid-template-columns: 1fr;
+  }
+}
+
+html[data-theme="dark"] .log-entry-row,
+html[data-theme="dark"] .flashcard-stage {
+  background: var(--surface);
+}

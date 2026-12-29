@@ -21,6 +21,10 @@ Toute plante vivace, même équipée d'un rhizome de 2 m de profondeur, obéit �
 3. **Occultation opaque longue (bâche d'ensilage noire 150 µm)** : un simple carton de 4 semaines tue les annuelles mais ne chatouille même pas le liseron ni le chiendent ! Pour épuiser les vivaces par occultation, il faut une **bâche 100 % opaque bien lestée** laissée en place **4 à 6 mois en période chaude** (d'avril à septembre, quand la chaleur pousse les rhizomes à germer dans le noir et à s'épuiser en tiges blanches stériles !).
 4. **Concurrence racinaire et ombrage dense (étouffement biologique)** : après extraction ou occultation, ne laissez jamais la terre nue ! Semez immédiatement des cultures couvrantes ultra-rapides : **sarrasin** (germe en 4 jours, couvre à 100 % en 3 semaines et libère des composés allélopathiques qui freinent le chiendent !), **seigle + vesce** en hiver, ou **courges coureuses + pommes de terre sous foin** dont le feuillage dense prive le sol de lumière.
 
+:::terrain La règle pratique des « 10 minutes tous les 10 jours »
+Contre le liseron ou le chardon installés, la régularité bat toujours la force brute : faites un tour de **10 minutes tous les 10 à 14 jours** pour tirer chaque jeune repousse **avant sa 4ᵉ feuille** (elle vient d'épuiser le rhizome sans avoir encore pu le recharger !), puis semez aussitôt un couvert dense de **sarrasin** ou paillez épais dès qu'une zone se libère.
+:::
+
 {{figure:adventices-vivaces-racines.webp|Planche 1 — Coupe souterraine comparée de quatre adventices vivaces coriaces : liseron des champs (racines drageonnantes blanches profondes), chiendent rampant (rhizomes souterrains pointus), chardon des champs (réseau drageonnant profond) et oxalis/souchet (chapelets de bulbilles et tubercules).|Illustration aquarelle en coupe des racines et rhizomes du liseron, chiendent, chardon, oxalis et souchet}}
 
 ## 3. Fiches tactiques espèce par espèce : les 7 vivaces redoutées
@@ -42,5 +46,17 @@ Toute plante vivace, même équipée d'un rhizome de 2 m de profondeur, obéit �
 Une seule négligence suffit à réinfester tout votre potager propre : **ne mettez jamais de rhizomes/racines frais (chiendent, liseron, prêle), de bulbilles d'oxalis, de tubercules de souchet ni de hampes montées en graines (rumex, chardon) dans un compost domestique froid !** Distinguez bien deux protocoles d'élimination :
 - **Pour les rhizomes et racines charnues (chiendent, liseron, prêle)** : **noyez-les 3 semaines dans un bidon d'eau fermé** (macération anaérobie qui les fait pourrir intégralement ; l'eau filtrée peut ensuite arroser les bordures) **OU** laissez-les **sécher intégralement au soleil pendant 10 jours sur une tôle ou une dalle** jusqu'à ce qu'ils deviennent cassants comme de la paille avant compostage.
 - **Pour les hampes montées en graines (rumex, chardon), bulbilles dormantes d'oxalis et tubercules de souchet** : **attention**, ni la noyade de 3 semaines ni surtout le séchage au soleil (qui *conserve* au contraire les graines sèches !) ne les détruisent de façon fiable ! Évacuez-les en **déchetterie / filière de compostage industriel à haute température** (ou détruisez-les hors parcelle, sans jamais les réintégrer au compost familial).
+
+:::attention Deux erreurs qui réinfestent tout un potager pour dix ans
+- **Passer la motobineuse sur chiendent, liseron ou souchet** : chaque fragment de `5 cm` génère une nouvelle plante et multiplie le foyer par 5 à 20 en quinze jours !
+- **Jeter racines fraîches, bulbilles ou hampes grainées au compost froid** : noyez 3 semaines (ou séchez 10 j sur tôle) les rhizomes de chiendent/liseron, mais **évacuez hors parcelle** (déchèterie industrielle) graines de rumex/chardon, bulbilles d'oxalis et tubercules de souchet !
+:::
+
+:::retenir Les 4 armes non chimiques contre les adventices vivaces
+- **Zéro fragmentation mécanique** : fourche-bêche ou grelinette uniquement, sur sol frais ressuyé (extraction entière du chiendent `0–15 cm` et des `15–20 cm` de collet du rumex).
+- **Épuisement par privation de lumière** : tirer les jeunes repousses tous les `10–14 jours` avant `4 feuilles`, ou couper le chardon au **stade bouton floral fermé**.
+- **Occultation opaque longue** : bâche noire `150 µm` bien lestée pendant **`4 à 6 mois` en saison chaude** (jamais un simple carton 4 semaines !).
+- **Concurrence couvrante immédiate** : enchaîner aussitôt avec **sarrasin**, seigle/vesce ou courges coureuses pour priver le sol de lumière.
+:::
 
 {{widget:atelier-vivaces-adventices|Atelier désherbage écologique : choisir la tactique par adventice vivace}}

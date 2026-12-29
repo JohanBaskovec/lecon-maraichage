@@ -1,0 +1,95 @@
+title = "Contrôle du chapitre 22.4 — Trésorerie (BFR), comptabilité, aides (DJA/PCAE/PAC) & retraite MSA"
+intro = "Huit questions pratiques pour maîtriser le creux de trésorerie printanier, distinguer EBE et revenu disponible, choisir le bon régime fiscal, solliciter les aides sans piège et sécuriser sa protection sociale agricole."
+
+[[questions]]
+id = "fonc4-q1"
+kind = "choice"
+image = "tresorerie-bfr-comptabilite-ferme.webp"
+prompt = "Pourquoi une micro-ferme maraîchère pourtant rentable sur l'ensemble de l'année risque-t-elle un grave découvert bancaire entre février et mai ?"
+options = [
+  "Parce que les légumes d'été sont vendus à perte sur tous les marchés",
+  "À cause du BFR saisonnier : 60 à 75 % des achats d'intrants (semences, terreau, bâches) et les charges fixes tombent entre janvier et avril alors que le gros des ventes n'arrive qu'à partir de mai–juin",
+  "Parce que les banques interdisent aux agriculteurs de déposer des espèces avant juillet",
+  "Parce que la TVA sur les légumes frais passe à 20 % au printemps"
+]
+correct_index = 1
+explanation = "C'est le mécanisme classique du Besoin en Fonds de Roulement (BFR) en maraîchage : les décaissements d'intrants et charges fixes précèdent de 4 à 5 mois le pic d'encaissements estival. Sans réserve liquide de départ ou préfinancement AMAP, la trésorerie plonge au printemps."
+
+[[questions]]
+id = "fonc4-q2"
+kind = "choice"
+image = "tresorerie-bfr-comptabilite-ferme.webp"
+prompt = "Dans la lecture d'un bilan agricole, quelle affirmation explique pourquoi le revenu disponible (trésorerie) diffère souvent du bénéfice comptable fiscal ?"
+options = [
+  "Les ventes en espèces ne sont jamais comptées dans le chiffre d'affaires",
+  "Les amortissements sont déduits du bénéfice fiscal sans sortie de trésorerie immédiate, tandis que le remboursement du capital d'emprunt sort du compte bancaire sans être une charge déductible",
+  "Les charges fixes ne figurent pas dans le compte de résultat au réel",
+  "Le chiffre d'affaires HT est toujours égal au revenu net disponible de l'exploitant"
+]
+correct_index = 1
+explanation = "En comptabilité au réel, seuls les intérêts d'emprunt et les amortissements sont des charges déductibles ; le remboursement du capital bancaire sort réellement de la banque sans diminuer le bénéfice imposable. D'où l'importance de calculer le Revenu disponible = EBE − Annuités − Autofinancement."
+
+[[questions]]
+id = "fonc4-q3"
+kind = "choice"
+prompt = "En phase de démarrage avec de gros investissements (serres, chambre froide, irrigation à 20 % de TVA), pourquoi le régime Réel Simplifié couplé à la TVA agricole (RSA) est-il souvent plus avantageux que le Micro-BA en franchise de TVA ?"
+options = [
+  "Parce que le Micro-BA interdit de vendre sur les marchés de plein vent",
+  "Parce que le réel permet de déduire toutes les charges et amortissements exacts (et reporter les déficits), et le RSA TVA permet de récupérer la TVA à 20 % sur les investissements alors que les légumes sont vendus à 5,5 %",
+  "Parce que le régime réel dispense totalement de cotisations MSA pendant 10 ans",
+  "Parce que le Micro-BA est réservé uniquement aux exploitations de plus de 50 hectares"
+]
+correct_index = 1
+explanation = "En Micro-BA, l'abattement forfaitaire de 87 % impose un bénéfice même si vos charges réelles + amortissements dépassent vos ventes ! Au réel avec RSA TVA, vous déduisez vos coûts réels et récupérez un crédit de TVA appréciable grâce à l'écart entre 20 % sur les achats d'équipement et 5,5 % sur les légumes."
+
+[[questions]]
+id = "fonc4-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour obtenir une subvention d'investissement PCAE (cofinancée FEADER/Région), il est impératif de ne signer aucun devis et de ne verser aucun acompte avant d'avoir reçu l'accusé de réception officiel d'éligibilité du dossier."
+answer = true
+explanation = "Vrai ! C'est la règle absolue des aides européennes FEADER/PCAE : tout commencement d'exécution (signature d'un bon de commande ou versement d'un acompte) avant l'accusé de réception rend juridiquement la dépense inéligible."
+
+[[questions]]
+id = "fonc4-q5"
+kind = "choice"
+prompt = "Quelle est la réalité financière des aides PAC découplées (DPB + écorégime) pour une micro-ferme maraîchère biologique de 0,6 hectare ?"
+options = [
+  "Elles financent environ la moitié du revenu annuel du maraîcher (12 000 €/an)",
+  "Elles sont calibrées à l'hectare (~220–350 €/ha/an), donc quasi nulles sur 0,6 ha (< 200 €/an, souvent sous le seuil minimal de déclenchement) : la ferme doit être 100 % autonome sans compter sur la PAC",
+  "Elles versent automatiquement 5 000 € par tunnel de maraîchage installé",
+  "Elles remplacent intégralement les cotisations de retraite MSA"
+]
+correct_index = 1
+explanation = "La PAC étant calculée à la surface, une micro-ferme de moins d'un hectare perçoit une somme négligeable (voire nulle sous les planchers administratifs). Son équilibre doit reposer sur la vente directe et la valeur ajoutée au m²."
+
+[[questions]]
+id = "fonc4-q6"
+kind = "choice"
+prompt = "À quoi expose concrètement le « mur MSA de l'année 3 » chez un exploitant agricole nouvellement installé ?"
+options = [
+  "À la perte automatique de la certification Agriculture Biologique au bout de 36 mois",
+  "À un fort rattrapage de cotisations lorsque la MSA passe des forfaits provisoires très bas des années 1–2 aux appels calculés sur le premier vrai bénéfice déclaré",
+  "À l'interdiction de conserver son statut de chef d'exploitation après 3 ans",
+  "À la suppression de la prise en charge des soins médicaux par l'AMEXA"
+]
+correct_index = 1
+explanation = "Les deux premières années sont appelées sur une assiette forfaitaire faible. En année 3, la régularisation sur revenus réels s'ajoute aux appels de l'année en cours : d'où le réflexe vital de provisionner 20 à 25 % de sa marge chaque mois sur un compte séparé."
+
+[[questions]]
+id = "fonc4-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Le statut de « cotisant solidaire » MSA permet de valider ses 4 trimestres de retraite agricole par an et d'ouvrir droit aux indemnités journalières maladie au même titre qu'un chef d'exploitation."
+answer = false
+explanation = "Faux ! Le cotisant solidaire paie des cotisations de solidarité (~16–20 %) qui n'ouvrent AUCUN droit à la retraite agricole ni aux indemnités journalières maladie. Ce statut ne convient que comme tremplin temporaire ou en complément d'une autre activité salariée validant déjà vos droits."
+
+[[questions]]
+id = "fonc4-q8"
+kind = "order"
+prompt = "Classez dans l'ordre exact la cascade de calcul permettant de passer du Chiffre d'affaires HT au Revenu disponible réel du maraîcher :"
+steps = [
+  "Chiffre d'affaires HT moins Charges opérationnelles directes (semences, terreau, emballages) = Marge brute",
+  "Marge brute moins Charges de structure fixes (fermage, assurances, énergie, comptable) et cotisations MSA = EBE (Excédent Brut d'Exploitation)",
+  "EBE moins Annuités bancaires réelles (capital + intérêts) et autofinancement courant = Revenu disponible annuel",
+  "Revenu disponible annuel divisé par le nombre total d'heures réellement travaillées = Revenu net horaire réel"
+]
+explanation = "Cette cascade montre immédiatement si la ferme génère assez d'EBE pour honorer ses emprunts, maintenir l'outil et rémunérer dignement chaque heure réellement travaillée."

@@ -18,6 +18,12 @@ C'est une bactérie très courante dans la **terre du potager** (donc potentiell
 > 1. **Sans véritable *pressure canner* (si vous n'avez qu'un stérilisateur bain-marie à 100 °C ou une Cocotte-Minute de cuisine, non validée pour la stérilisation de bocaux)** : réservez les bocaux maison aux **tomates acidifiées**, **pickles au vinaigre** et **confitures**, et conservez haricots verts, pois, carottes et ratatouilles par **congélation blanchie**, **lacto-fermentation** ou **déshydratation** !
 > 2. **À l'ouverture de tout bocal maison** : vérifiez le **« plop » du vide d'air** (si le couvercle est bombé, se dévisse sans effort, mousse ou sent mauvais → **jetez immédiatement sans même goûter !**). En cas du moindre doute sur la stérilisation d'un bocal, **jetez-le sans jamais le goûter !** Par précaution supplémentaire sur tout légume peu acide en conserve maison d'apparence parfaitement saine, une **ébullition franche de 10 minutes dans la casserole avant dégustation** détruit toute éventuelle toxine botulique (thermolabile à 85–100 °C).
 
+:::attention Sécurité vitale anti-botulisme : la ligne rouge absolue du `pH 4,6`
+- **JAMAIS de légumes peu acides (`pH > 4,6` : haricots, pois, carottes, soupes) au bain-marie à 100 °C ni en Cocotte-Minute domestique** : seul un véritable *pressure canner* à `116–121 °C` purgé 10 min sur barème validé détruit les spores de *Clostridium botulinum*.
+- **Aucune recette autoclave domestique validée** pour courgettes, aubergines, purées denses ni ratatouilles huilées (préférez congélation blanchie, déshydratation ou pickles acidifiés).
+- **Couvercle bombé, sans « plop » ou douteux = poubelle immédiate sans goûter** (la toxine botulique est souvent inodore !).
+:::
+
 {{schema:conserves-securite}}
 
 ## 2. La déshydratation solaire & électrique : concentrer les saveurs sans frigo
@@ -29,6 +35,10 @@ Retirer l'eau d'un légume jusqu'à **moins de 8–10 % d'humidité résiduelle*
   2. **Circulation d'air constante (tirage)** : un **séchoir solaire indirect** (un capteur solaire incliné peint en noir qui chauffe l'air avant qu'il ne traverse par convection naturelle des claies grillagées **à l'ombre** à l'intérieur d'un caisson bois ventilé) préserve les couleurs et les vitamines **beaucoup mieux** que le séchage direct en plein soleil (qui oxyde et brunit les légumes) !
   3. **Épaisseur uniforme** : tranchez vos légumes à la mandoline à **4–5 mm** (tomates cerises coupées en deux, face coupée vers le haut, légèrement salées pour accélérer l'exsudation).
 - **Test de fin de séchage (zéro moisissure en bocal !)** : laissez refroidir 15 minutes un échantillon, pliez-le : les légumes doivent être **cassants** (haricots, courgettes, champignons) ou **souples comme du cuir sec sans aucune trace humide à la coupe** (tomates). Conditionnez en bocal hermétique et secouez chaque jour pendant 5 jours : si la moindre buée apparaît sur le verre, repassez 2 heures au séchoir !
+
+:::terrain Le test du « bocal secoué 5 jours » et du choc glacé sans faute
+Après séchage solaire, mettez vos pétales refroidis en bocal hermétique et secouez-le **une fois par jour pendant 5 jours** : la moindre condensation sur la paroi impose 2 h de séchage supplémentaire pour zéro moisissure sur 2 ans ! En congélation, gardez un grand saladier d'**eau glacée** juste à côté de la casserole pour plonger les légumes blanchis (sans sel) le même temps exact dès la sortie.
+:::
 
 {{figure:conserves-sterilisation-sechage.webp|Planche 1 — Garde-manger artisanal du maraîcher : bocaux à joint de coulis de tomates, haricots verts et pickles au vinaigre, stérilisateur autoclave à manomètre, claie bois de séchoir solaire garnie de tomates, courgettes et herbes, et panier de récolte fraîche.|Illustration aquarelle de conserves en bocaux, autoclave, claie de séchage solaire et légumes frais}}
 
@@ -69,5 +79,12 @@ Contrairement à la lactofermentation (qui repose sur le sel et les bactéries v
 | **Aromatiques & champignons** | **Séchage ventilé à l'ombre** : **30–38 °C max** pour les aromatiques ; **50–55 °C** pour les champignons | Beurre/huile congelés en glaçons (basilic, persil, coriandre) |
 | **Courges & patates douces** | **Curing** puis garde à **12–15 °C** (au sec 55–70 % HR pour courges ; **13–15 °C · 85–90 % HR** pour patates douces ; 6 à 9 mois sans frigo !) | Soupe de courge congelée |
 | **Oignons de garde & ail** | **Séchage/curing** puis stockage très sec et ventilé : **oignons à 0–4 °C** ; **ail à 0 °C au sec** (6–9 mois) ou à **16–20 °C ambiant sec** (4–6 mois) — **jamais entre 5 et 15 °C**, plage où l'ail et l'oignon germent vite ! | Oignons émincés congelés crus ou pickles |
+
+:::retenir Les 4 règles d'or des conserves longue durée sûres
+- **Seuil `pH 4,6` (anti-botulisme)** : bain-marie `100 °C` uniquement sur aliments acides (pickles, confitures, **tomates acidifiées au jus de citron en bouteille standardisé 5 %**) ; légumes peu acides uniquement au ***pressure canner* (`116–121 °C` purgé `10 min`)** sur barème validé.
+- **Déshydratation solaire indirecte** : `30–38 °C` aromatiques, `50–55 °C` légumes/champignons en tranches `4–5 mm`, jusqu'à `< 8–10 %` d'humidité vérifiée sur 5 jours.
+- **Congélation blanchie** : **1 min 30 à 4 min** à l'eau bouillante **non salée** → bain d'eau glacée immédiat → séchage sur torchon → congélation à plat (`10–12 mois` à `−18 °C`).
+- **Pickles au vinaigre (`pH 3,2–3,8`)** : acidité respectée selon les barèmes validés, garde `2–3 mois` au frigo ou `1 an` au placard après bain-marie `100 °C`.
+:::
 
 {{widget:atelier-conserves|Atelier conservation sûre : seuil du pH 4,6, séchage solaire et blanchiment}}

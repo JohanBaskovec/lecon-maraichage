@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 15.3 — Agroforesterie, verger-potager & bandes fleuries"
-intro = "Cinq questions pour intégrer fruitiers, haies comestibles et fleurs auxiliaires au cœur des planches maraîchères."
+intro = "Huit questions pratiques pour intégrer fruitiers, distances de porte-greffes, cernage racinaire, haies comestibles et fleurs auxiliaires sur 10 mois au cœur des planches maraîchères."
 
 [[questions]]
 id = "agr-q1"
@@ -61,3 +61,41 @@ kind = "boolean"
 prompt = "Vrai ou Faux : Une ligne d'arbres fruitiers orientée Nord–Sud répartit son ombre tour à tour à l'Ouest le matin et à l'Est l'après-midi, offrant une fraîcheur tamisée sans jamais condamner une planche à l'ombre permanente."
 answer = true
 explanation = "Vrai ! L'axe Nord–Sud suit le balayage du soleil et transforme la haie fruitière en parasol dynamique parfaitement compatible avec le maraîchage."
+
+[[questions]]
+id = "agr-q6"
+kind = "choice"
+prompt = "Dans une bande fleurie continue de 10 mois (février à novembre), quelles plantes assurent les deux extrémités les plus critiques du calendrier (tout début de printemps et fin d'automne) ?"
+options = [
+  "Uniquement des œillets d'Inde et des zinnias semés en mai",
+  "Hellébore, cornouiller mâle et saule marsault dès février–mars ; lierre grimpant, asters vivaces et phacélie tardive en septembre–novembre",
+  "Des thuyas persistants et du gazon tondu ras toute l'année",
+  "Des tomates et des courgettes uniquement"
+]
+correct_index = 1
+explanation = "Les reines de bourdons sortent d'hibernation dès février–mars (hellébore, saule, cornouiller mâle) et font leurs ultimes réserves vitales sur le lierre grimpant et les asters en octobre–novembre."
+
+[[questions]]
+id = "agr-q7"
+kind = "choice"
+prompt = "À quoi sert le cernage racinaire hivernal initial (coupe à la bêche ou sous-soleuse sur 30–35 cm en limite de bande tampon les 3–4 premières années) le long d'arbres vigoureux bordant des planches ?"
+options = [
+  "À tuer définitivement l'arbre pour le remplacer par des tomates",
+  "À couper les racines traçantes superficielles côté légumes afin de forcer l'arbre à enraciner en profondeur (> 50 cm), limitant la concurrence en surface et créant un filet de sécurité minéral",
+  "À empêcher les mycorhizes de s'installer dans le sol",
+  "À augmenter la largeur d'ombre projetée sur le potager"
+]
+correct_index = 1
+explanation = "En limitant les racines traçantes de surface côté légumes durant la jeunesse d'arbres vigoureux, le cernage pousse leurs racines vers les couches profondes, réduisant la compétition directe pour l'eau et les nutriments des légumes."
+
+[[questions]]
+id = "agr-q8"
+kind = "order"
+prompt = "Classez ces quatre porte-greffes de pommiers du PLUS compact (le plus proche possible des planches) au PLUS vigoureux (à réserver à la bordure Nord ou aux très grandes parcelles) :"
+steps = [
+  "M9 (nanisant strict : 2–2,5 m, tuteurage permanent, distance 1ʳᵉ planche 1,2–1,5 m)",
+  "M26 (semi-nanisant : 2,5–3,5 m, bon ancrage familial, distance 1,5–2 m)",
+  "MM106 (semi-vigoureux : 4–5 m en libre ou 2,5 m en espalier strict, distance 2–2,5 m en libre)",
+  "Franc de semis haute tige (7–10 m, distance ≥ 4–5 m, écart 18–25 m entre lignes)"
+]
+explanation = "Du plus nanisant au plus vigoureux : M9 → M26 → MM106 → Franc. Adapter le porte-greffe à la taille de la parcelle évite 90 % des échecs agroforestiers !"

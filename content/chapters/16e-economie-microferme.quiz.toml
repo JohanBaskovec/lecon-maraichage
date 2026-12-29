@@ -1,5 +1,5 @@
 title = "Contrôle du chapitre 21.5 — Installer sa micro-ferme & viabilité économique"
-intro = "Cinq questions pour évaluer la marge horaire, les circuits de vente, la surface réaliste et prévenir le burn-out."
+intro = "Huit questions pratiques pour évaluer la marge horaire par culture, bâtir un budget d'installation sobre, organiser la semaine maraîchère et prévenir le burn-out."
 
 [[questions]]
 id = "eco-q1"
@@ -61,3 +61,41 @@ kind = "boolean"
 prompt = "Vrai ou Faux : Un « Espace-Test Agricole » (couveuse maraîchère) permet de tester grandeur nature son projet pendant 1 à 3 ans sur un terrain déjà équipé en serres et irrigation, sans risquer son patrimoine personnel."
 answer = true
 explanation = "Vrai ! Le réseau RENETA en France accompagne chaque année des centaines de porteurs de projets en couveuse agricole avant leur installation définitive."
+
+[[questions]]
+id = "eco-q6"
+kind = "choice"
+prompt = "Dans un prévisionnel réaliste de micro-ferme (visant 45 000 € de CA en année 3), quelle part du chiffre d'affaires de croisière est-il prudent de budgéter en Année 1 ?"
+options = [
+  "100 % dès la première saison grâce au travail manuel intensif",
+  "50 à 65 % en Année 1 (puis 75 à 85 % en Année 2), en sécurisant un fonds de roulement de départ",
+  "130 % car les sols neufs produisent toujours davantage que les sols mûrs",
+  "Moins de 10 %, aucune vente n'étant possible avant la troisième année"
+]
+correct_index = 1
+explanation = "Sol en construction, courbe d'apprentissage et clientèle à fidéliser font que le CA réel plafonne souvent à 50–65 % en An 1 et 75–85 % en An 2 : ne jamais bâtir un emprunt bancaire sur le CA de croisière dès la première année !"
+
+[[questions]]
+id = "eco-q7"
+kind = "choice"
+prompt = "Parmi ces postes lors de la recherche d'un terrain pour un budget sobre (15 000 à 35 000 €), quel imprévu oublié avant signature du bail peut à lui seul faire exploser le budget initial de +8 000 à +18 000 € ?"
+options = [
+  "L'achat de trois grelinettes et d'une balance de marché",
+  "L'absence de point d'eau fonctionnel obligeant à réaliser un forage agricole neuf",
+  "L'achat de graines potagères biologiques pour la première année",
+  "La fabrication de tables de lavage sur tréteaux"
+]
+correct_index = 1
+explanation = "L'accès sécurisé à l'eau (débit estival réel, puits existant, réseau agricole) est le critère n° 1 avant de signer : devoir financer un forage neuf (8 000–18 000 €) double parfois un budget d'installation sobre !"
+
+[[questions]]
+id = "eco-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre le plus sécurisant ces 4 étapes du parcours d'installation en micro-ferme maraîchère en France :"
+steps = [
+  "Réaliser au moins une saison complète (avril → octobre) comme salarié ou stagiaire sur une micro-ferme rentable",
+  "Obtenir un diplôme agricole (ex. BPREA Maraîchage Bio) pour la Capacité Professionnelle et les aides/foncier",
+  "Tester son plan de culture, ses prix et sa résistance physique 1 à 3 ans en Espace-Test Agricole (RENETA)",
+  "S'installer sur son bail/foncier avec budget sobre (15–35 k€), irrigation + lavage dès le Jour 1 et certification AB"
+]
+explanation = "Saison réelle salariée → BPREA → test sans risque financier en couveuse RENETA → installation sobre et équipée en irrigation/lavage : ce parcours divise drastiquement les échecs et burn-out."

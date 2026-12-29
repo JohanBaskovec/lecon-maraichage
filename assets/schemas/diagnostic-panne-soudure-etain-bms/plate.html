@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 530px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 530px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="530">
+<svg viewBox="0 0 1140 530" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="530" fill="url(#paper-bg)"/>
+  
+  <!-- Left: Soldering Joint Quality + 5-step Fault Diagnosis -->
+  <rect x="18" y="18" width="548" height="494" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="292" y="46" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2D241C">Soudure à l'étain propre (320–360 °C) &amp; Dépannage</text>
+
+  <!-- 3 Solder Joint Profiles -->
+  <rect x="38" y="68" width="160" height="148" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.6"/>
+  <rect x="58" y="152" width="120" height="16" fill="#4F7D57"/>
+  <rect x="114" y="96" width="8" height="62" fill="#8C7A64"/>
+  <path d="M 88 152 Q 112 146 114 114 L 122 114 Q 124 146 148 152 Z" fill="#A6B4BE" stroke="#2D241C" stroke-width="1.5"/>
+  <text x="118" y="188" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">✓ Volcan concave</text>
+  <text x="118" y="206" text-anchor="middle" class="sans" font-size="11.5" fill="#2F5938">Brillant, mouillé 100 %</text>
+
+  <rect x="212" y="68" width="160" height="148" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <rect x="232" y="152" width="120" height="16" fill="#4F7D57"/>
+  <rect x="288" y="96" width="8" height="62" fill="#8C7A64"/>
+  <circle cx="292" cy="134" r="20" fill="#8D9399" stroke="#2D241C" stroke-width="1.5"/>
+  <text x="292" y="188" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7D2919">✗ Boule froide</text>
+  <text x="292" y="206" text-anchor="middle" class="sans" font-size="11.5" fill="#A63F2B">Pastille non chauffée</text>
+
+  <rect x="386" y="68" width="160" height="148" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+  <rect x="406" y="152" width="120" height="16" fill="#4F7D57"/>
+  <rect x="462" y="96" width="8" height="62" fill="#8C7A64"/>
+  <path d="M 454 152 L 462 142 L 470 142 L 478 152 Z" fill="#A6B4BE" stroke="#2D241C" stroke-width="1.3"/>
+  <text x="466" y="188" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7A4F10">✗ Manque étain</text>
+  <text x="466" y="206" text-anchor="middle" class="sans" font-size="11.5" fill="#5C4422">Contact fragile/fissure</text>
+
+  <!-- 80% fault hierarchy -->
+  <rect x="38" y="232" width="508" height="260" rx="10" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.4"/>
+  <text x="292" y="258" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Ordre de diagnostic (80 % des pannes résolues en 15 min)</text>
+  <text x="58" y="288" class="sans" font-size="13" font-weight="700" fill="#A63F2B">0 · SÉCURITÉ :</text><text x="172" y="288" class="sans" font-size="12.5">Débrancher 230 V + décharger gros condensateurs HT !</text>
+  <text x="58" y="320" class="sans" font-size="13" font-weight="700" fill="#2F5938">1 · Câble &amp; Prise :</text><text x="192" y="320" class="sans" font-size="12.5">Test continuité (bip Ω) en pliant au presse-étoupe</text>
+  <text x="58" y="352" class="sans" font-size="13" font-weight="700" fill="#2F5938">2 · Fusible / Interr. :</text><text x="192" y="352" class="sans" font-size="12.5">Fusible verre, fusible thermique (bouilloire/grille-pain)</text>
+  <text x="58" y="384" class="sans" font-size="13" font-weight="700" fill="#25435A">3 · Visuel carte :</text><text x="192" y="384" class="sans" font-size="12.5">Condensateur bombé sur le dessus · soudure fissurée</text>
+  <text x="58" y="416" class="sans" font-size="13" font-weight="700" fill="#7A4F10">4 · Moteur / Balais :</text><text x="192" y="416" class="sans" font-size="12.5">Charbons usés (&lt; 6 mm) sur perceuse, meuleuse, lave-linge</text>
+  <text x="58" y="448" class="sans" font-size="13" font-weight="700" fill="#2D241C">5 · Résistance :</text><text x="192" y="448" class="sans" font-size="12.5">Mesure Ω (ex. 2 000 W / 230 V ≈ 26 Ω · ∞ = coupée)</text>
+  <text x="292" y="478" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#7D2919">☠ Ne JAMAIS ouvrir un four micro-ondes (condensateur 2 000 V mortel !)</text>
+
+  <!-- Right: LiFePO4 vs Li-ion NMC Voltage Windows & BMS -->
+  <rect x="584" y="18" width="538" height="494" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="853" y="46" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#25435A">Batteries LiFePO₄ vs Li-ion NMC : tensions &amp; rôle BMS</text>
+
+  <!-- Voltage scale bars per cell -->
+  <text x="614" y="84" class="serif" font-size="14.5" font-weight="700" fill="#26482B">LiFePO₄ (solaire / van · 3 000–6 000 cycles · zéro emballement)</text>
+  <rect x="614" y="96" width="84" height="36" rx="4" fill="#A63F2B"/><text x="656" y="119" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFF">&lt; 2,5 V</text>
+  <rect x="700" y="96" width="290" height="36" rx="4" fill="#2F5938"/><text x="845" y="119" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#FFF">Zone utile : 3,0 → 3,45 V (nom. 3,2 V)</text>
+  <rect x="992" y="96" width="100" height="36" rx="4" fill="#A63F2B"/><text x="1042" y="119" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFF">&gt; 3,65 V</text>
+
+  <text x="614" y="164" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">Li-ion NMC (outils portatifs / VAE · 500–1 000 cycles)</text>
+  <rect x="614" y="176" width="84" height="36" rx="4" fill="#A63F2B"/><text x="656" y="199" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFF">&lt; 3,0 V</text>
+  <rect x="700" y="176" width="290" height="36" rx="4" fill="#B67A22"/><text x="845" y="199" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#FFF">Zone utile : 3,2 → 4,15 V (nom. 3,6–3,7 V)</text>
+  <rect x="992" y="176" width="100" height="36" rx="4" fill="#A63F2B"/><text x="1042" y="199" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFF">&gt; 4,20 V</text>
+
+  <!-- BMS Diagram -->
+  <rect x="614" y="232" width="478" height="156" rx="10" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.6"/>
+  <text x="853" y="258" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#25435A">Les 4 protections vitales du BMS (Battery Management System)</text>
+  <text x="634" y="286" class="sans" font-size="12.8" font-weight="700" fill="#26482B">1 · Coupure surtension / sous-tension</text><text x="886" y="286" class="sans" font-size="12.2">Cellule par cellule !</text>
+  <text x="634" y="314" class="sans" font-size="12.8" font-weight="700" fill="#25435A">2 · Équilibrage (balancing)</text><text x="886" y="314" class="sans" font-size="12.2">Aligne toutes les cellules S</text>
+  <text x="634" y="342" class="sans" font-size="12.8" font-weight="700" fill="#A63F2B">3 · Coupure charge &lt; 0 °C (surtout LiFePO₄)</text><text x="928" y="342" class="sans" font-size="12.2">Anti-lithium plating !</text>
+  <text x="634" y="370" class="sans" font-size="12.8" font-weight="700" fill="#7A4F10">4 · Coupure court-circuit / surintensité</text><text x="896" y="370" class="sans" font-size="12.2">+ fusible principal ANL</text>
+
+  <rect x="614" y="404" width="478" height="88" rx="9" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.6"/>
+  <text x="853" y="428" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7D2919">Stockage longue durée &amp; batterie gonflée</text>
+  <text x="853" y="452" text-anchor="middle" class="sans" font-size="12.5" fill="#2D241C">Stocker entre 40 % et 60 % SoC au frais (10–20 °C), jamais à 100 % ni 0 %</text>
+  <text x="853" y="474" text-anchor="middle" class="sans" font-size="12.3" font-weight="700" fill="#A63F2B">Batterie gonflée = NE PAS PERCER ni charger → bac de sable + déchèterie !</text>
+
+</svg>
+</body>
+</html>

@@ -84,6 +84,10 @@ C'est l'arme la plus sous-estimée des jardiniers amateurs et la plus rentable d
 - **Maille 1,3 × 1,3 mm** : stoppe les plus gros ravageurs (**piéride du chou**, **noctuelles** et **punaises**), tout en laissant beaucoup mieux circuler l'air en été !
 - **Règle d'or de pose** : poser le filet **dès le jour du semis ou de la plantation** (avant la première ponte !) et **lester intégralement les bords** au sol (sacs de sable, terre, briques) — un seul interstice de 3 cm suffit aux mouches pour entrer et se retrouver enfermées avec vos légumes sans prédateurs ! *(Pour les cultures qui ont besoin des abeilles — courgettes, melons, concombres — retirez le filet dès la première fleur ouverte !)*
 
+:::terrain Le réflexe « soir frais & zéro fuite » du jardinier en biocontrôle
+Sur choux, carottes et poireaux, tendez votre filet **maille `0,8 × 0,8 mm`** dès le jour du semis en enterrant ou lestant tout le pourtour sans laisser le moindre jour. Et si vous devez pulvériser (`Btk`, bicarbonate de potassium ou savon noir localisé), faites-le **exclusivement le soir sous `22 °C`** : abeilles rentrées, zéro brûlure solaire et bactéries `Btk` protégées des UV toute la nuit !
+:::
+
 {{figure:argile-kaolinite-pulverisateur-filet.webp|Planche 2 — Boîte à outils du biocontrôle physique et naturel : bol d'argile kaolinite blanche fine, pulvérisateur à main déposant un léger film protecteur sur jeunes courges, filet anti-insectes sur arceaux et coccinelle auxiliaire.|Illustration aquarelle des outils de biocontrôle : argile kaolinite, pulvérisateur en laiton, filet fin et coccinelle}}
 
 ## 4. Les micro-organismes ciblés et la vérité honnête sur cuivre & soufre
@@ -104,10 +108,23 @@ En agriculture biologique certifiée, certains produits d'origine naturelle rest
 - **Pyrèthre naturel & spinosad** : bien qu'issus de fleurs ou bactéries, ce sont des **insecticides neurotoxiques à large spectre** qui tuent aussi abeilles, syrphes et coccinelles ! À éviter au jardin vivant.
 - **Soufre mouillable** : efficace contre l'oïdium, mais provoque de graves **brûlures foliaires** au-dessus de 25–28 °C et ne s'utilise jamais sur cucurbitacées sensibles ni à moins de **21 à 30 jours** d'une huile (minérale ou végétale). Préférez le **bicarbonate de potassium** (formulation de biocontrôle AMM/EAJ prête à l'emploi, **sans ajouter de savon noir**) ou, en substance de base, le **bicarbonate de sodium** à dose modérée.
 
+:::attention « Naturel » ne signifie JAMAIS « sans danger » : quatre interdits !
+- **Bouillie bordelaise (cuivre)** : métal lourd non biodégradable qui intoxique durablement vers de terre et mycorhizes (inutile sur tomates abritées et aérées).
+- **Pyrèthre naturel & spinosad** : neurotoxiques à large spectre tuant aussi abeilles, syrphes et coccinelles !
+- **Mélanges brûlants** : ne jamais ajouter de savon noir au bicarbonate de potassium (`KHCO₃`), ne jamais pulvériser du purin d'ortie pur ni du soufre au-dessus de `25–28 °C`, et porter un **masque FFP2** lors de la pesée d'argile kaolinite.
+:::
+
 ## 5. Résumé : la pyramide de décision avant de sortir le pulvérisateur
 1. **D'abord observer** : y a-t-il déjà des coccinelles, syrphes ou momies dorées de pucerons ? Si oui, **rangez le pulvérisateur** et laissez-les travailler 7 jours !
 2. **Privilégier le physique** : filet anti-insectes posé au semis, ramassage manuel des premiers doryphores/chenilles, jet d'eau frais sous les pucerons, ombrière + kaolinite.
 3. **Agir au bon créneau** : toujours le **soir à la fraîche (< 22 °C)** (hors butinage des abeilles, zéro évaporation éclair, protection des UV pour le Bt).
 4. **Ne jamais traiter « par habitude »** : chaque passage inutile coûte du temps et perturbe l'équilibre vivant de votre parcelle.
+
+:::retenir L'essentiel du biocontrôle fondé sur les preuves
+- **Observer d'abord** : si coccinelles, syrphes ou momies de pucerons sont déjà présents, laissez les auxiliaires agir **7 jours**.
+- **Barrières physiques en priorité** : filets anti-insectes calibrés (`0,4–1,3 mm`) posés dès le semis et lestés, et argile **kaolinite** (`30–50 g/L`, −5 °C sur feuilles/fruits).
+- **Préparations validées au bon créneau** : décoction de prêle bouillie `30 min` (préventif doux), **`KHCO₃`** (`3–5 g/L` sans savon) sur oïdium, **`Btk`** le soir anti-UV sur jeunes chenilles et nématodes ***Steinernema*** sur sol humide.
+- **Zéro résidu persistant** : bannissez bouillie bordelaise, pyrèthre et spinosad au jardin vivant.
+:::
 
 {{widget:atelier-pnpp|Atelier biocontrôle & PNPP : choisir le bon levier prouvé sans chimie}}

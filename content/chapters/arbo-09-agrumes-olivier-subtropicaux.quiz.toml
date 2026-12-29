@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 16.9 — Agrumes, olivier paysan & subtropicaux rustiques"
+intro = "Huit questions pratiques sur les porte-greffes d'agrumes, l'orangerie froide, la chlorose ferrique, la mouche de l'olive, la désamérisation naturelle et les subtropicaux rustiques."
+
+[[questions]]
+id = "agru-q1"
+kind = "choice"
+image = "agrumes-olivier-orangerie-froide.webp"
+prompt = "En observant les quatre familles présentées sur cette planche (agrumes rustiques en pot, olivier, feijoa et asiminier), lequel de ces arbres est capable de supporter des hivers jusqu'à −25 °C en pleine terre tout en donnant des fruits au goût de mangue-banane ?"
+options = [
+  "Le citronnier 4 saisons greffé sur Citrus macrophylla",
+  "L'olivier cultivé en terre argileuse humide",
+  "L'asiminier (Asimina triloba, « pawpaw »), à condition de planter 2 variétés greffées et d'ombrager les jeunes plants 2 à 3 ans",
+  "L'avocatier mexicain de zone 9a"
+]
+correct_index = 2
+explanation = "Originaire des sous-bois nord-américains, l'asiminier (Asimina triloba) est d'une rusticité exceptionnelle (−25 °C) et donne des fruits tropicaux sans maladie. Il exige deux variétés greffées pour la pollinisation et un ombrage protecteur durant ses 2 à 3 premiers étés."
+
+[[questions]]
+id = "agru-q2"
+kind = "choice"
+prompt = "Quel porte-greffe d'agrume confère la meilleure rusticité hivernale (jusqu'à −12 / −15 °C sur yuzu, Satsuma ou Citrus ichangensis) en induisant un vrai repos hivernal, et quelle est sa limite principale ?"
+options = [
+  "Citrus macrophylla, qui résiste à −15 °C mais craint la chaleur d'été",
+  "Poncirus trifoliata (caduc), qui pousse la rusticité au maximum mais supporte mal les sols calcaires (chlorose ferrique dès > 7 % de calcaire actif)",
+  "Le bigaradier (Citrus aurantium), qui tolère −18 °C mais ne supporte aucun calcaire",
+  "Un semis de pépin de citron du supermarché, toujours plus rustique qu'un arbre greffé"
+]
+correct_index = 1
+explanation = "Poncirus trifoliata est un agrume caduc rustique à −20 °C : il met le greffon en dormance profonde en hiver. En contrepartie, il redoute le calcaire actif et demande un sol neutre à légèrement acide (pH 5,5–6,8)."
+
+[[questions]]
+id = "agru-q3"
+kind = "choice"
+prompt = "Pourquoi un citronnier en pot rentré l'hiver dans un salon chauffé à 20–22 °C derrière une fenêtre finit-il presque toujours par perdre toutes ses feuilles et dépérir ?"
+options = [
+  "Parce que le citronnier a besoin de gelées à −5 °C pour survivre",
+  "Parce qu'à 20 °C en air sec avec très peu de lumière hivernale, sa respiration dépasse sa photosynthèse, ses racines s'asphyxient et les cochenilles explosent ; il lui faut une orangerie froide lumineuse à +5 / +10 °C",
+  "Parce que les agrumes ne supportent pas le gaz carbonique intérieur",
+  "Parce qu'il faudrait le tailler à ras chaque automne avant de le rentrer"
+]
+correct_index = 1
+explanation = "Dans un salon chauffé en hiver, la chaleur maintient une forte respiration cellulaire alors que l'éclairement derrière une vitre (500–1 500 lux) ne permet pas une photosynthèse suffisante. L'orangerie froide lumineuse (+5 à +10 °C) met l'arbre en semi-repos salvateur."
+
+[[questions]]
+id = "agru-q4"
+kind = "choice"
+prompt = "Les jeunes feuilles de votre agrume en pot deviennent jaune citron vif tout en gardant des nervures bien vertes. Quel est le diagnostic et le premier levier préventif ?"
+options = [
+  "Une brûlure par excès d'eau de pluie : arroser désormais à l'eau calcaire chaude",
+  "Une chlorose ferrique causée par un pH trop élevé / eau calcaire bloquant le fer soluble (Fe²⁺) : passer à l'eau de pluie, substrat drainant pH 6–6,5 et chélate de fer EDDHA en urgence",
+  "Une attaque de mouche de l'olive : pulvériser de l'argile kaolin",
+  "Un manque de chaux agricole : saupoudrer de la cendre de bois sur le pot"
+]
+correct_index = 1
+explanation = "L'eau calcaire riche en bicarbonates (HCO₃⁻) élève le pH du pot au-delà de 7,5, ce qui précipite le fer en forme insoluble. L'eau de pluie (jamais d'eau adoucie au sodium), un substrat légèrement acide et du chélate de fer EDDHA corrigent le problème."
+
+[[questions]]
+id = "agru-q5"
+kind = "choice"
+prompt = "Quelle combinaison biologique protège efficacement les olives contre la mouche de l'olive (Bactrocera oleae) sans insecticide chimique ?"
+options = [
+  "Des pulvérisations hebdomadaires de soude caustique diluée",
+  "Une barrière minérale d'argile kaolin (30–50 g/L) renouvelée après fortes pluies + un piégeage massif dès début juin (bouteilles au phosphate diammonique 40 g/L)",
+  "Un arrosage massif du feuillage tous les soirs d'été",
+  "L'arrêt total de la taille pendant dix ans pour cacher les olives dans l'ombre"
+]
+correct_index = 1
+explanation = "Le film blanc d'argile kaolinite calcinée désoriente visuellement la mouche et bloque la ponte, tandis que le piégeage massif précoce au phosphate diammonique capture les adultes dès juin avant l'infestation des fruits."
+
+[[questions]]
+id = "agru-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour que les olives de table préparées en saumure lactofermentée naturelle se conservent de manière sûre sans soude caustique, il suffit de les stocker dans de l'eau claire non salée après les avoir rincées."
+answer = false
+explanation = "Faux ! L'eau pure ne bloque ni les altérations ni Clostridium botulinum. La conservation sûre exige une saumure correctement dosée (8 à 10 % NaCl en fermentation directe, ou 6 à 8 % après désamérisation à l'eau ou à la cendre), une immersion totale et une acidification lactique (pH < 4,2)."
+
+[[questions]]
+id = "agru-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Tous les kakis (Diospyros kaki) sont immangeables fermes et doivent obligatoirement blettir après les gelées pour perdre leur astringence."
+answer = false
+explanation = "Faux ! Seules les variétés astringentes (Rojo Brillante, Tipo, Muscat, Hachiya) doivent blettir. Les variétés non-astringentes de type PCNA (Fuyu, Jiro, Hana Fuyu) se croquent fermes comme une pomme dès la récolte."
+
+[[questions]]
+id = "agru-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés pour réussir des olives vertes cassées désamérisées naturellement (sans soude caustique) :"
+steps = [
+  "Récolter des olives vertes fermes et 100 % saines (non piquées par la mouche) en fin septembre ou octobre",
+  "Fendre chaque olive d'un coup de maillet sans casser le noyau (ou inciser la chair) pour accélérer l'extraction de l'oleuropéine",
+  "Baigner les olives dans l'eau fraîche changée chaque jour pendant 8 à 12 jours en goûtant jusqu'à disparition de l'amertume excessive",
+  "Transvaser les olives en bocal immergées dans une saumure non chlorée à 6–8 % de sel marin (60–80 g/L) avec aromates et stocker au frais"
+]
+explanation = "Tri sanitaire strict → fendage sans briser le noyau → bains d'eau renouvelée quotidiennement (8–12 j) → conservation sûre en saumure aromatisée à 60–80 g/L au frais !"

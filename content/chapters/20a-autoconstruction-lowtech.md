@@ -11,6 +11,10 @@ Popularisée par Eliot Coleman et les micro-fermes bio nord-américaines puis fr
 - **Film thermique 200 µm** maintenu par **cordes croisées sur piquets latéraux** (et NON enterré !) : pour aérer l'été, il suffit de relever la bâche à hauteur de taille entre les cordes en 2 minutes — aucune manivelle chère à entretenir !
 - **Pignons amovibles** : deux simples triangles de filet brise-vent ou bâche pincée sur deux piquets. En cas de tempête annoncée (> 90 km/h), on replie la bâche au sol en 10 minutes.
 
+:::terrain Deux réflexes terrain qui font durer vos ouvrages autoconstruits dix ans
+Sur votre **chenille maraîchère**, vérifiez la tension des cordes croisées avant chaque coup de vent et n'hésitez jamais à replier la bâche au sol en 10 minutes dès une alerte `> 90 km/h`. Sur votre **table de lavage**, réglez impérativement la hauteur au **pli du poignet bras ballant (`88–95 cm`)** sous un auvent ombragé pour sauver vos lombaires et la fraîcheur des salades !
+:::
+
 {{figure:autoconstruction-abris-froid.webp|Planche 1 — Trois infrastructures low-tech clés d'un grand potager ou d'une micro-ferme : chenille maraîchère légère sur planches permanentes, table de lavage à claire-voie à hauteur ergonomique et petite chambre froide autoconstruite en bois isolé.|Illustration aquarelle combinant chenille maraîchère, table de lavage et chambre froide artisanale}}
 
 ## 2. La table de lavage ergonomique à claire-voie (et l'essoreuse à salades maison)
@@ -23,6 +27,12 @@ Récolter et préparer 40 paniers ou 20 kg de légumes par semaine plié en deux
 - **Principe de fonctionnement** : vous posez vos bottes de radis, carottes, poireaux ou navets directement sur la grille, un coup de **douchette à gâchette** (pression modérée pour ne pas meurtrir les peaux !) fait tomber terre et eau **à travers la grille** vers une goulotte inclinée qui file vers un bac de décantation puis vers votre **bassin de phytoépuration** (voir [Chapitre 23.2](/cours/eau-hors-reseau-plastiques)) !
 - **Ombrage obligatoire** : installez toujours votre poste de lavage **sous un auvent ou une tonnelle à l'ombre** : laver des laitues en plein soleil les fait faner en 15 minutes !
 - **L'essoreuse à salades de micro-ferme** : utilisez impérativement une **essoreuse professionnelle apte au contact alimentaire** (**manuelle de 20–25 L** ou **électrique en inox/PEHD, entièrement démontable et facile à désinfecter**), qui sèche rapidement le mesclun sans meurtrissure et multiplie sa conservation par **3**. *(⚠️ Sécurité sanitaire : **ne détournez jamais un lave-linge domestique d'occasion** pour des salades crues prêtes à consommer ! Sa cuve externe inaccessible et ses joints piègent résidus de lessive et biofilms de **Listeria**, en totale non-conformité avec le Paquet Hygiène CE 852/2004.)*
+
+:::attention Trois interdits sanitaires et techniques en autoconstruction maraîchère
+- **Zéro grillage galvanisé ni bois traité** sur la table de lavage : le zinc s'oxyde au contact des légumes humides ; utilisez bois durable nu, inox `304/316` ou caillebotis alimentaire `PEHD/PP`.
+- **Zéro lave-linge reconverti en essoreuse** : cuve inaccessible, résidus de lessive et biofilms de *Listeria* incompatibles avec le contact alimentaire.
+- **Pare-vapeur côté CHAUD (extérieur) en chambre froide** : posé côté froid, la vapeur extérieure condense dans l'isolant et le détrempe — et ne descendez jamais tomates, courges, concombres ou patates douces à `4 °C` !
+:::
 
 {{figure:tunnel-chenille-arceaux-table-lavage.webp|Planche 2 — Deux chantiers d'autoconstruction low-tech accessibles en un week-end : chenille maraîchère en arceaux souples haubanés sur planches permanentes et table de lavage ergonomique en bois à plateau grillagé.|Illustration aquarelle d'un tunnel chenille autoconstruit et d'une table de lavage maraîchère grillagée}}
 
@@ -46,5 +56,11 @@ Un **climatiseur de fenêtre à commande numérique** — ou un **split mural v�
 | **Gestion de l'humidité & deux zones** | Un climatiseur déshumidifie l'air vers **65–80 % HR** : stockez feuilles et racines en **caisses fermées, sacs doublés ou sous bâche plastique micro-perforée** pour maintenir **90–95 % HR** autour des légumes. Et **ne mettez jamais tomates, courges, basilic, patates douces, concombres ni aubergines à 4 °C** (gardez concombres, aubergines et courges en cellier frais à **10–12 °C**, tomates, basilic et patates douces à **12–15 °C** — **13–15 °C · 85–90 % HR** pour la patate douce —, et les **haricots verts à 5–7 °C · 95 % HR** !). | La chambre froide à 4 °C est réservée aux **légumes-feuilles, racines, choux, poireaux, petits pois et petits fruits** protégés du dessèchement ventilé. |
 
 > **Alternative ultra-low-tech sans électricité (pour jardin familial)** : un **silo ou grand fût alimentaire enterré à 1 m** à l'ombre au nord (coiffé d'un couvercle isolé de 15 cm de liège/paille) maintient naturellement **5 à 10 °C en hiver et au printemps (octobre–avril)**, mais se réchauffe à **15–18 °C en été** (la profondeur d'amortissement thermique du sol étant d'environ 2,2 m, seule une **cave profonde enterrée ≥ 2 m** reste à **10–12 °C** toute l'année !). Idéal pour pommes de terre, betteraves, carottes, céleris-raves et bocaux sans 1 watt d'électricité — **sans jamais y mêler de poires (qui demandent −1 à 0 °C) ni de pommes (0 à 3 °C)** : leur **éthylène** rend les carottes amères (isocoumarine) et perturbe les pommes de terre *(une exposition continue à l'éthylène freine paradoxalement leur germination mais accélère leur respiration et enrichit les tubercules en sucres réducteurs qui brunissent à la cuisson ; seule une exposition brève ou intermittente lève prématurément leur dormance !)* !
+
+:::retenir L'essentiel des 3 infrastructures low-tech d'une micro-ferme
+- **Chenille maraîchère (`4–4,5 m`)** : mobile pour casser les maladies, film `200 µm` tenu par cordes croisées (aération en 2 min, repli tempête en 10 min) pour `4–5×` moins cher.
+- **Poste lavage ergonomique & sain** : table à claire-voie en bois durable / inox alimentaire réglée à **hauteur de poignet (`88–95 cm`)** à l'ombre + essoreuse alimentaire démontable.
+- **Chambre froide basse conso (type *CoolBot*)** : isolation continue **6 faces (`R ≥ 4,5`)**, **pare-vapeur côté chaud**, joints étanches + caisses fermées (`90–95 % HR`) à `3–4 °C` pour feuilles/racines, et cellier séparé `10–15 °C` pour tomates, courges et patates douces !
+:::
 
 {{widget:atelier-lowtech|Atelier low-tech : abris mobiles, table de lavage et chambre froide}}

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 520px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 520px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="520">
+<svg viewBox="0 0 1140 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F1E6"/>
+    </radialGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="520" fill="url(#paper-bg)"/>
+  
+  <!-- Top: Flax textile chain (6 steps) -->
+  <rect x="18" y="18" width="1104" height="176" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="570" y="46" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#25435A">Lin textile : de la graine à la filasse (6 étapes manuelles)</text>
+
+  <rect x="38" y="64" width="156" height="110" rx="8" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="116" y="88" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#25435A">1 · Semis dense</text>
+  <text x="116" y="112" text-anchor="middle" class="sans" font-size="12.5" font-weight="700">1 800 gr./m²</text>
+  <text x="116" y="132" text-anchor="middle" class="sans" font-size="11.8" fill="#5D4F42">Avril · Tiges fines</text>
+  <text x="116" y="150" text-anchor="middle" class="sans" font-size="11.8" fill="#5D4F42">sans ramification</text>
+  <line x1="196" y1="118" x2="216" y2="118" stroke="#3B5F7A" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <rect x="220" y="64" width="156" height="110" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="298" y="88" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">2 · Arrachage</text>
+  <text x="298" y="112" text-anchor="middle" class="sans" font-size="12.5" font-weight="700">100 jours (juil.)</text>
+  <text x="298" y="132" text-anchor="middle" class="sans" font-size="11.8" fill="#7D2919">✗ Jamais faucher !</text>
+  <text x="298" y="150" text-anchor="middle" class="sans" font-size="11.8" fill="#5D4F42">Garde 100 % fibre</text>
+  <line x1="378" y1="118" x2="398" y2="118" stroke="#2F5938" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <rect x="402" y="64" width="156" height="110" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="480" y="88" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7A4F10">3 · Rouissage</text>
+  <text x="480" y="112" text-anchor="middle" class="sans" font-size="12.5" font-weight="700">3–6 sem. rosée</text>
+  <text x="480" y="132" text-anchor="middle" class="sans" font-size="11.8" fill="#5D4F42">Microbes digèrent</text>
+  <text x="480" y="150" text-anchor="middle" class="sans" font-size="11.8" fill="#5D4F42">la pectine-colle</text>
+  <line x1="560" y1="118" x2="580" y2="118" stroke="#B67A22" stroke-width="2" marker-end="url(#arr-ochre)"/>
+
+  <rect x="584" y="64" width="156" height="110" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.3"/>
+  <text x="662" y="88" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#2D241C">4 · Broyage</text>
+  <text x="662" y="112" text-anchor="middle" class="sans" font-size="12.5" font-weight="700">Broie en bois</text>
+  <text x="662" y="132" text-anchor="middle" class="sans" font-size="11.8" fill="#5D4F42">Casse le cœur</text>
+  <text x="662" y="150" text-anchor="middle" class="sans" font-size="11.8" fill="#5D4F42">ligneux (anas)</text>
+  <line x1="742" y1="118" x2="762" y2="118" stroke="#2D241C" stroke-width="2" marker-end="url(#arr-ink)"/>
+
+  <rect x="766" y="64" width="156" height="110" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.3"/>
+  <text x="844" y="88" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#2D241C">5 · Teillage</text>
+  <text x="844" y="112" text-anchor="middle" class="sans" font-size="12.5" font-weight="700">Couteau bois</text>
+  <text x="844" y="132" text-anchor="middle" class="sans" font-size="11.8" fill="#5D4F42">Élimine l'anas</text>
+  <text x="844" y="150" text-anchor="middle" class="sans" font-size="11.8" fill="#5D4F42">(paillis / chaux)</text>
+  <line x1="924" y1="118" x2="944" y2="118" stroke="#2D241C" stroke-width="2" marker-end="url(#arr-ink)"/>
+
+  <rect x="948" y="64" width="154" height="110" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.6"/>
+  <text x="1025" y="88" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">6 · Sérançage</text>
+  <text x="1025" y="112" text-anchor="middle" class="sans" font-size="12.5" font-weight="700">Peignes à clous</text>
+  <text x="1025" y="132" text-anchor="middle" class="sans" font-size="11.8" fill="#2F5938">Longue filasse →</text>
+  <text x="1025" y="150" text-anchor="middle" class="sans" font-size="11.8" fill="#2F5938">fuseau / rouet</text>
+
+  <!-- Bottom: 3 Specialty Crops Technical Cards -->
+  <rect x="18" y="210" width="356" height="292" rx="12" fill="#FFFDF8" stroke="#2F5938" stroke-width="1.5"/>
+  <text x="196" y="240" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#26482B">Houblonnière (Humulus lupulus)</text>
+  <text x="40" y="274" class="sans" font-size="13" font-weight="700" fill="#2F5938">• Plante dioïque :</text><text x="165" y="274" class="sans" font-size="12.8">pieds FEMELLES seuls !</text>
+  <text x="40" y="304" class="sans" font-size="13" font-weight="700" fill="#2D241C">• Palissage :</text><text x="165" y="304" class="sans" font-size="12.8">fil 4–6 m (sens horaire)</text>
+  <text x="40" y="334" class="sans" font-size="13" font-weight="700" fill="#2D241C">• Conduite :</text><text x="165" y="334" class="sans" font-size="12.8">3–4 lianes / pied</text>
+  <text x="40" y="364" class="sans" font-size="13" font-weight="700" fill="#2D241C">• Récolte :</text><text x="165" y="364" class="sans" font-size="12.8">fin août – sept (lupuline)</text>
+  <text x="40" y="394" class="sans" font-size="13" font-weight="700" fill="#7A4F10">• Séchage :</text><text x="165" y="394" class="sans" font-size="12.8">40–45 °C max (8–10 % H₂O)</text>
+  <rect x="38" y="422" width="316" height="62" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="196" y="446" text-anchor="middle" class="sans" font-size="12.8" font-weight="700" fill="#26482B">1 pied adulte = 0,5 à 1,2 kg cônes secs</text>
+  <text x="196" y="468" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">= 10 à 20 brassins de 20 L de bière !</text>
+
+  <rect x="392" y="210" width="356" height="292" rx="12" fill="#FFFDF8" stroke="#A63F2B" stroke-width="1.5"/>
+  <text x="570" y="240" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#7D2919">Safran (Crocus sativus · cycle inversé)</text>
+  <text x="414" y="274" class="sans" font-size="13" font-weight="700" fill="#A63F2B">• Été (juin–août) :</text><text x="546" y="274" class="sans" font-size="12.8">repos sec (plantation)</text>
+  <text x="414" y="304" class="sans" font-size="13" font-weight="700" fill="#A63F2B">• Octobre :</text><text x="546" y="304" class="sans" font-size="12.8">floraison éclair 2–3 sem.</text>
+  <text x="414" y="334" class="sans" font-size="13" font-weight="700" fill="#2D241C">• Hiver → mai :</text><text x="546" y="334" class="sans" font-size="12.8">feuilles chargent bulbes</text>
+  <text x="414" y="364" class="sans" font-size="13" font-weight="700" fill="#2D241C">• Profondeur :</text><text x="546" y="364" class="sans" font-size="12.8">15 cm · sol drainant sec</text>
+  <text x="414" y="394" class="sans" font-size="13" font-weight="700" fill="#7A4F10">• Séchage :</text><text x="546" y="394" class="sans" font-size="12.8">45–50 °C (perte 80 % poids)</text>
+  <rect x="412" y="422" width="316" height="62" rx="7" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.2"/>
+  <text x="570" y="446" text-anchor="middle" class="sans" font-size="12.8" font-weight="700" fill="#7D2919">150 à 200 fleurs = 1 g de safran sec</text>
+  <text x="570" y="468" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">Cueillette à l'aube · maturation 1 mois</text>
+
+  <rect x="766" y="210" width="356" height="292" rx="12" fill="#FFFDF8" stroke="#B67A22" stroke-width="1.5"/>
+  <text x="944" y="240" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#7A4F10">Truffe noire (Tuber melanosporum)</text>
+  <text x="788" y="274" class="sans" font-size="13" font-weight="700" fill="#7A4F10">• Sol imposé :</text><text x="916" y="274" class="sans" font-size="12.8">calcaire pH 7,5–8,3 aéré</text>
+  <text x="788" y="304" class="sans" font-size="13" font-weight="700" fill="#2D241C">• Plants :</text><text x="916" y="304" class="sans" font-size="12.8">certifiés INRAE/CTIFL</text>
+  <text x="788" y="334" class="sans" font-size="13" font-weight="700" fill="#2D241C">• Arbres hôtes :</text><text x="916" y="334" class="sans" font-size="12.8">chêne pubescent / vert</text>
+  <text x="788" y="364" class="sans" font-size="13" font-weight="700" fill="#A63F2B">• Patience :</text><text x="916" y="364" class="sans" font-size="12.8">7 à 12 ans · 30–50 % producteurs</text>
+  <text x="788" y="394" class="sans" font-size="13" font-weight="700" fill="#2D241C">• Chanvre légal :</text><text x="916" y="394" class="sans" font-size="12.8">&lt; 0,3 % THC (catalogue UE)</text>
+  <rect x="786" y="422" width="316" height="62" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="944" y="446" text-anchor="middle" class="sans" font-size="12.8" font-weight="700" fill="#7A4F10">Réalité : jamais de miracle sans sol adapté</text>
+  <text x="944" y="468" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">Arrosage estival ciblé + travail superficiel</text>
+
+</svg>
+</body>
+</html>

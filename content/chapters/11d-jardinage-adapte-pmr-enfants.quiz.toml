@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 11.4 — Potager adapté (dos fragile, senior, PMR) & jardiner avec les enfants"
+intro = "Huit questions pratiques sur les cotes biomécaniques des tables de culture PMR, l'accessibilité des allées, les outils ergonomiques, la pédagogie par âge et la prévention des plantes toxiques."
+
+[[questions]]
+id = "adapte-q1"
+kind = "choice"
+image = "potager-adapte-pmr-enfants.webp"
+prompt = "Quelles dimensions précises permettent à une personne en fauteuil roulant (PMR) de jardiner confortablement de face sur une table de culture surélevée accessible des deux côtés ?"
+options = [
+  "Hauteur 110 cm, bac plein jusqu'au sol (sans espace sous la table), largeur 180 cm",
+  "Hauteur supérieure 75–85 cm, dégagement genoux sous le bac ≥ 65–70 cm, profondeur de terre 25–35 cm et largeur maximale 110–120 cm (portée ≤ 60 cm par côté)",
+  "Hauteur 45 cm, profondeur de terre 10 cm et largeur 200 cm",
+  "Hauteur 95 cm, dégagement genoux 40 cm et largeur 160 cm"
+]
+correct_index = 1
+explanation = "Pour passer les genoux et accoudoirs sous la table sans forcer sur les épaules, on vise 75–85 cm de haut (cible 80 cm), ≥ 65–70 cm de vide dessous, 25–35 cm de substrat et une portée de bras maximale de 60 cm (soit 120 cm max accessible des deux côtés)."
+
+[[questions]]
+id = "adapte-q2"
+kind = "choice"
+prompt = "Quel revêtement et quelles caractéristiques géométriques conviennent à une allée de potager réellement accessible en fauteuil roulant (PMR) ?"
+options = [
+  "Largeur 80 cm, pente 12 %, gravier roulé libre sur 10 cm d'épaisseur",
+  "Largeur ≥ 120–140 cm, pente longitudinale ≤ 5 %, dévers transversal ≤ 2 %, aire de rotation de 150 cm et gravier stabilisé en dalles nid d'abeille ou platelage bois",
+  "Largeur 100 cm, écorces de pin meubles sur 15 cm et dévers de 8 %",
+  "Largeur 60 cm en terre battue arrosée quotidiennement"
+]
+correct_index = 1
+explanation = "Le gravier libre bloque les petites roues avant et un dévers > 2 % fait dériver le fauteuil. Il faut ≥ 120–140 cm de large, ≤ 5 % de pente, ≤ 2 % de dévers, une aire de rotation de 150 cm et un sol roulant (dalles nid d'abeille, platelage bois ou stabilisé compacté)."
+
+[[questions]]
+id = "adapte-q3"
+kind = "choice"
+prompt = "Pour soulager les mains arthrosiques et supprimer le portage lourd au potager, quel trio d'équipements est le plus efficace ?"
+options = [
+  "Un arrosoir métallique de 14 L, une bêche lourde et un sécateur classique dur",
+  "Des outils à poignée en T / repose-avant-bras, un sécateur à crémaillère (−50 % d'effort) et un robinet à levier à 85 cm relié à un tuyau léger ou goutte-à-goutte/oyas",
+  "Une motobineuse thermique et deux seaux de 15 L portés à bout de bras",
+  "Uniquement des mini-outils de plage en plastique souple"
+]
+correct_index = 1
+explanation = "Les poignées en T alignent le poignet, le sécateur à crémaillère coupe en plusieurs temps en divisant l'effort par deux, et un robinet à levier à 85 cm + enrouleur/oyas/goutte-à-goutte suppriment totalement le portage de 11 kg en porte-à-faux."
+
+[[questions]]
+id = "adapte-q4"
+kind = "choice"
+prompt = "Parmi ces plantes ornementales très courantes, laquelle produit des graines marbrées ressemblant à de jolis haricots mais contenant une toxine extrêmement létale (ricine), imposant son interdiction absolue près des jeunes enfants ?"
+options = [
+  "La capucine (Tropaeolum majus)",
+  "Le tournesol (Helianthus annuus)",
+  "Le ricin (Ricinus communis)",
+  "Le souci officinal (Calendula officinalis)"
+]
+correct_index = 2
+explanation = "Le ricin contient de la ricine concentrée dans ses graines marbrées très attractives pour les enfants : quelques graines mâchées suffisent à provoquer une intoxication mortelle. Laurier-rose, if, datura, muguet et digitale sont également à écarter des zones enfants."
+
+[[questions]]
+id = "adapte-q5"
+kind = "boolean"
+prompt = "Vrai ou Faux : Chez l'if commun (Taxus baccata), la pulpe rouge charnue (arille) est sucrée mais la graine noire située au centre ainsi que les aiguilles contiennent de la taxine mortelle."
+answer = true
+explanation = "Vrai ! C'est précisément ce qui rend l'if si dangereux pour les jeunes enfants : attirés par la fausse baie rouge vif sucrée, ils risquent de croquer la graine noire hautement cardiotoxique qui s'y trouve."
+
+[[questions]]
+id = "adapte-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Si un enfant vient d'avaler une feuille ou une baie potentiellement toxique au jardin, le premier réflexe à avoir est de le faire vomir et de lui faire boire un grand verre de lait."
+answer = false
+explanation = "Faux ! Il ne faut NI faire vomir ni donner de lait (les graisses peuvent accélérer l'absorption de certaines toxines). Il faut retirer les débris de la bouche, rincer à l'eau claire, garder un échantillon/photo de la plante et appeler aussitôt le Centre Antipoison (01 45 42 59 59) ou le 15/112."
+
+[[questions]]
+id = "adapte-q7"
+kind = "choice"
+prompt = "Pour réussir un atelier jardinage avec des enfants de 3 à 5 ans sans les décourager, quelle approche fonctionne le mieux ?"
+options = [
+  "Une séance théorique de 2 heures sur la chimie du sol suivie d'un semis de poireaux à récolter dans 8 mois",
+  "Des séances courtes (15–20 min) avec de grosses graines faciles à pincer (haricots, pois, tournesol, radis 18 jours) et des récoltes gourmandes immédiates (fraises, tomates cerises)",
+  "Leur confier uniquement le désherbage intensif de 30 m² de chiendent",
+  "Interdire tout contact avec la terre et les vers de terre"
+]
+correct_index = 1
+explanation = "Entre 3 et 5 ans, la motricité fine et la patience sont encore courtes : 15–20 minutes, grosses graines manipulables, arrosoir léger de 1,5–2 L, radis rapides (18–21 jours) et cueillette gourmande créent immédiatement l'envie de revenir."
+
+[[questions]]
+id = "adapte-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre logique ces 4 étapes clés pour créer un jardin pédagogique ou partagé inclusif qui survive à son premier été :"
+steps = [
+  "Faire l'inventaire des plantes toxiques existantes et implanter allées stabilisées (≥ 120 cm), tables PMR (80 cm), carré enfants et point d'eau à levier",
+  "Remplir les tables d'un substrat allégé drainant + paillis fin et équiper un cabanon sécurisé avec outils ergonomiques adaptés",
+  "Planifier le calendrier sur des récoltes rapides avant fin juin ou après septembre (radis, pois, fraises, courges) adaptées aux âges des participants",
+  "Mettre en place dès mai un planning d'arrosage tournant pour juillet–août complété par paillis épais et oyas/goutte-à-goutte"
+]
+explanation = "Sécurité et accessibilité dès le plan initial → substrat léger et outillage rangé → calendrier adapté aux rythmes scolaires/estivaux → organisation anti-abandon de juillet–août : c'est la recette des jardins collectifs qui durent 10 ans."
