@@ -235,14 +235,14 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "quatre-saisons-et-graines",
             "simulateur-abris",
-            "data-diagram-id=\"abris-thermiques\"",
+            "data-cards-id=\"abris-thermiques\"",
             "abris-saison-froide.webp",
             "widget-abris.js",
         ),
         (
             "petits-fruits-et-vivaces",
             "atelier-vivaces",
-            "data-diagram-id=\"petits-fruits-taille\"",
+            "data-cards-id=\"petits-fruits-taille\"",
             "petits-fruits-vivaces.webp",
             "widget-vivaces.js",
         ),
@@ -305,7 +305,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "engrais-verts-couverts-vegetaux",
             "atelier-engrais-verts",
-            "data-diagram-id=\"destruction-engrais-verts\"",
+            "data-cards-id=\"destruction-engrais-verts\"",
             "engrais-verts-biomax.webp",
             "widget-engrais-verts.js",
         ),
@@ -326,7 +326,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "maitrise-solanacees",
             "atelier-solanacees",
-            "data-diagram-id=\"greffage-tomate\"",
+            "data-cards-id=\"greffage-tomate\"",
             "greffage-solanacees-clayettes.webp",
             "widget-solanacees.js",
         ),
@@ -431,7 +431,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "mecanisation-automatisation-couts",
             "atelier-mecanisation",
-            "data-diagram-id=\"mecanisation-echelles\"",
+            "data-cards-id=\"mecanisation-echelles\"",
             "outils-batterie-porte-outils.webp",
             "widget-mecanisation.js",
         ),
@@ -459,7 +459,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "mycoculture-potager-champignons",
             "atelier-champignons",
-            "data-diagram-id=\"mycoculture-potager\"",
+            "data-cards-id=\"mycoculture-potager\"",
             "mycoculture-potager-champignons.webp",
             "widget-champignons.js",
         ),
@@ -480,7 +480,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "biocontrole-pnpp-preuves",
             "atelier-pnpp",
-            "data-diagram-id=\"pnpp-biocontrole\"",
+            "data-cards-id=\"pnpp-biocontrole\"",
             "biocontrole-pnpp-jardin.webp",
             "widget-pnpp.js",
         ),
@@ -1125,6 +1125,10 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     // Glossary, crops, diagnostics, calendar & sheets integrity loaded from TOML
     let catalog = CourseCatalog::load().expect("catalog");
     assert!(catalog.glossary.len() >= 520);
+    assert!(
+        catalog.glossary.iter().all(|e| !e.image.is_empty()),
+        "expected 100% of glossary entries to have an illustration"
+    );
     assert_eq!(catalog.crops.len(), 60);
     assert_eq!(catalog.diagnostics_cases.len(), 56);
     assert_eq!(catalog.calendar_months.len(), 12);
@@ -2049,9 +2053,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (1009 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (1063 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 1009, "expected 1009 botanical WebP plates");
+    assert_eq!(all_webps.len(), 1063, "expected 1063 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),

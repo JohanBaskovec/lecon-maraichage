@@ -87,7 +87,57 @@ Pourquoi un plant d'aubergine ou de tomate greffé coûte-t-il trois fois plus c
 3. **Vigueur & rendement** : un système racinaire deux fois plus profond absorbe mieux eau et minéraux — conduisez impérativement vos plants greffés **sur 2 tiges** pour équilibrer cette vigueur !
 4. **Attention au repiquage d'un plant greffé** : contrairement à un plant franc de pied qu'on enterre profondément, **le point de greffe doit impérativement rester à 3–5 cm AU-DESSUS du sol !** Si le greffon touche la terre humide, il émet ses propres racines et perd toute protection contre les maladies du sol.
 
-{{schema:greffage-tomate}}
+:::cartes id=greffage-tomate cols=2
+@titre Greffage de la tomate en biseau à clip (4 étapes)
+@soustitre Souder une variété gustative sur un porte-greffe vigoureux et résistant aux maladies telluriques en 7 jours.
+
+---
+image: carte-greffe-tom-1-biseau.webp
+alt: Illustration aquarelle de la coupe nette en biseau à 45° sur tiges de porte-greffe et de greffon de tomate de même diamètre
+badge: Étape 1 · Jour 0
+ton: ochre
+titre: 1. Même diamètre & coupe nette à 45°
+meta: Tiges 1,8–2,5 mm · lame neuve désinfectée
+
+- **Synchroniser les semis** : semer le porte-greffe hybride (*Maxifort*, *Arnold*) **3 à 5 jours avant** le greffon de tomate *(et l'inverse pour l'**aubergine** : semer l'aubergine **7 à 14 jours avant** le porte-greffe tomate)*.
+- **Coupe propre** : trancher nettement les deux tiges **en biseau à 45°** sous les cotylédons (ou juste au-dessus sur le porte-greffe en retirant ses bourgeons axillaires pour éviter tout rejet).
+
+---
+image: carte-greffe-tom-2-clip.webp
+alt: Illustration aquarelle de l'assemblage des deux tiges en biseau maintenues en contact exact par un clip silicone transparent
+badge: Étape 2 · Jour 0
+ton: forest
+titre: 2. Assemblage dans un clip silicone
+meta: Clip Ø 2 mm · contact exact des vaisseaux
+
+- **Emboîtement** : enfiler le clip silicone fendu à mi-hauteur du porte-greffe puis glisser le biseau du greffon bien face à face, sans poche d'air.
+- **Anatomie** : l'alignement précis des tissus conducteurs (**xylème / phloème**) et du cambium garantit la soudure.
+
+---
+image: carte-greffe-tom-3-enceinte.webp
+alt: Illustration aquarelle d'un jeune plant greffé placé sous enceinte transparente humide et ombragée pendant la cicatrisation
+badge: Étape 3 · Jours 1–4
+ton: slate
+titre: 3. Enceinte de cicatrisation confinée
+meta: 95 % HR · 22–24 °C · pénombre 48 h
+
+- **Confinement immédiat** : placer aussitôt les plants en boîte transparente brumisée à **95 % d'humidité** et **22–24 °C** pour stopper la transpiration avant le raccordement vasculaire.
+- **Lumière** : **pénombre / obscurité les 48 premières heures** (J1–J2), puis **lumière douce diffuse** sans soleil direct (J3–J4).
+
+---
+image: carte-greffe-tom-4-acclimatation.webp
+alt: Illustration aquarelle d'un plant de tomate greffé soudé et acclimaté repiqué avec le bourrelet de greffe bien au-dessus du sol
+badge: Étape 4 · Jours 5–7
+ton: terracotta
+titre: 4. Acclimatation & plantation hors sol
+meta: Sevrage 3 j · point de greffe 3–5 cm hors sol
+
+- **Acclimatation (J5–J7)** : entrouvrir progressivement l'enceinte et rétablir la lumière sur **3 jours** — au 7ᵉ jour, les vaisseaux sont soudés et le clip s'écarte seul avec la croissance.
+- **Repiquage vital** : laisser **toujours le point de greffe 3 à 5 cm AU-DESSUS du sol** (si le greffon s'enracine en terre, toute protection contre les maladies du sol est perdue) et conduire sur **2 tiges**.
+
+===
+**Les 4 bénéfices mesurés** : résistance aux maladies telluriques (verticilliose, fusariose, nématodes, racines liégeuses), activité racinaire dès 10–12 °C au printemps, vigueur doublée et rendements accrus sous tunnel.
+:::
 
 ### Réussir ses propres greffes en biseau (à clip silicone)
 1. Semez porte-greffe et greffon de façon à obtenir des tiges du **même diamètre (1,8 à 2,5 mm)** le jour J : pour la **tomate** sur porte-greffe hybride (*Maxifort*, *Arnold*), semez le porte-greffe **3 à 5 jours avant** le greffon ; pour l'**aubergine** greffée sur porte-greffe tomate (croissance plus lente au départ), faites l'**inverse** en semant l'aubergine **7 à 14 jours avant** le porte-greffe !

@@ -6,7 +6,57 @@ La réponse agronomique n'est ni « zéro moteur par dogme », ni « tout mécan
 
 La règle d'or économique en maraîchage est simple : **un moteur ne se rentabilise que s'il remplace un goulot d'étranglement réel** (transport de compost, broyage de couverts, préparation rapide de dizaines de planches, récolte de pommes de terre), et non une tâche déjà rapide à la main.
 
-{{schema:mecanisation-echelles}}
+:::cartes id=mecanisation-echelles cols=2
+@titre Les 4 paliers de mécanisation selon la surface et l'impact sol
+@soustitre Un moteur ne se rentabilise que sur un vrai goulot d'étranglement — jamais au prix de la compaction ou de la destruction des grumeaux.
+
+---
+image: carte-meca-manuel.webp
+alt: Illustration aquarelle des outils manuels de précision : grelinette sans barreau intermédiaire, houe maraîchère et semoir manuel
+badge: Palier 1 · < 1 500 m²
+ton: forest
+titre: 1. Manuel de précision
+meta: 600–3 500 € · < 100 €/an · 0 % compaction
+
+- **Équipement pertinent** : **grelinette**, **houe maraîchère**, semoir manuel de précision (*Jang* / *Terradonis*), presse-mottes et brouette 2 roues.
+- **Verdict** : **imbattable sous 1 500 m²** — zéro panne, silence total, respect intégral du sol vivant et amortissement dès la première saison.
+
+---
+image: carte-meca-batterie.webp
+alt: Illustration aquarelle d'outils maraîchers sur batterie silencieux : brouette électrique assistée, débroussailleuse et broyeur compact près d'une serre
+badge: Palier 2 · 0,05–0,35 ha
+ton: ochre
+titre: 2. Électrique léger sur batterie
+meta: 1 500–5 500 € · 150–350 €/an · zéro gaz en serre
+
+- **Équipement pertinent** : **brouette électrique assistée**, broyeur de branches (BRF), débroussailleuse/taille-haie et pulvérisateur dorsal sur **une seule plateforme 36–58 V** (rechargeable au solaire).
+- **Verdict** : **meilleur rapport confort / prix** — supprime la pénibilité (pentes, compost, tunnels fermés sans échappement) sans tasser les planches ; louer ou partager en CUMA les gros engins ponctuels.
+
+---
+image: carte-meca-herse.webp
+alt: Illustration aquarelle d'un motoculteur porte-outils équipé d'une herse rotative superficielle à dents verticales travaillant sur 3 cm
+badge: Palier 3 · 0,3–1 ha
+ton: slate
+titre: 3. Porte-outils à herse superficielle
+meta: 4 500–12 000 € · 400–900 €/an · dents verticales 2–5 cm
+
+- **Équipement pertinent** : cellule porte-outils (*BCS*, *Grillo*, *Ferrari*) avec **herse rotative à dents verticales** (affine le lit de semence sur **2–5 cm** sans retourner) et **broyeur à fléaux** (hache les couverts en surface).
+- **Ligne rouge sol vivant** : **bannir la fraise rotative rapide (rotavator)** qui pulvérise les grumeaux, crée une semelle imperméable et multiplie par 5 les rhizomes ([Ch. 20.3](/cours/vaincre-adventices-vivaces)).
+
+---
+image: carte-meca-ctf.webp
+alt: Illustration aquarelle d'un petit tracteur maraîcher en voies fixes CTF roulant strictement dans les passe-pieds enherbés sans tasser la planche
+badge: Palier 4 · > 1 ha
+ton: terracotta
+titre: 4. Tracteur en voies fixes (CTF)
+meta: 20 000–75 000 € · 2 000–5 500 €/an · roues hors planches
+
+- **Voies fixes (*Controlled Traffic Farming*)** : tracteur 25–55 ch à voie standardisée (1,20 m ou 1,50–1,80 m) roulant **exclusivement dans les passe-pieds** avec pneus radiaux basse pression (0,8–1,0 bar, jamais sur sol mouillé : **70–80 % de la compaction survient dès le 1ᵉʳ passage**).
+- **Seuil économique** : indispensable au-delà de **1–1,5 ha** (manutention palettes/compost, pommes de terre, courges, décompacteur droit), mais surdimensionné et ruineux sur 2 000 m² (~460 €/mois de coût complet).
+
+===
+**Avant d'investir** : rapportez le coût annuel complet aux heures réellement économisées, pensez **location ou CUMA** pour les travaux rares, et priorisez d'abord les automatisations sobres à fort ROI (**vérin thermique à cire 0 W**, programmateur goutte-à-goutte, tensiomètre).
+:::
 
 | Palier & surface cultivée | Équipement pertinent | Budget d'achat indicatif | Coût annuel (entretien + énergie) | Verdict agronomique & économique |
 | --- | --- | --- | --- | --- |

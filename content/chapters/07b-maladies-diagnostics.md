@@ -84,7 +84,61 @@ La bouillie bordelaise agit **uniquement en préventif** (le cuivre forme un fil
 Toute pulvérisation foliaire (savon potassique AMM/EAJ, bicarbonate, décoction) doit être faite **tôt le matin ou en fin de soirée**, sur une plante bien hydratée et à l'abri du soleil direct, sous peine de provoquer des brûlures foliaires plus graves que la maladie elle-même.
 :::
 
-{{schema:cle-maladies-foliaires}}
+:::cartes id=cle-maladies-foliaires cols=2
+@titre Clé diagnostique : 3 grandes maladies foliaires vs troubles physiologiques (0 microbe)
+@soustitre Identifier avec certitude l'agent en cause avant toute action — la moitié des symptômes n'ont aucun microbe !
+
+---
+image: carte-maladie-mildiou.webp
+alt: Feuille de tomate atteinte de mildiou montrant des taches irrégulières brun-olive et une foliole retournée couverte d'un fin duvet blanc au revers
+badge: Oomycète · Fulgurant
+ton: terracotta
+titre: 1. Mildiou (Phytophthora infestans)
+meta: Taches olive/brun-noir + duvet blanc au revers
+
+- **Signes** : taches huileuses irrégulières sur tomate/pomme de terre, **fin duvet blanc-gris au revers** par temps humide, plages brunes sur tiges et fruits marbrés fermes.
+- **Déclencheur** : **eau liquide obligatoire** sur la feuille (**10–15 °C** zoospores mobiles en quelques heures ; **18–24 °C** tube germinatif en 6–12 h). Évolution fulgurante en **3–5 jours**.
+- **Parade** : toit parapluie ouvert, arrosage au pied, espacement 60–70 cm, évacuation des foyers au sec, zéro repousse de pomme de terre et variétés tolérantes.
+
+---
+image: carte-maladie-alternariose.webp
+alt: Feuille de tomate présentant des taches rondes brunes à anneaux concentriques en cible cerclées d'un halo jaune, sans duvet blanc
+badge: Champignon · Lent
+ton: ochre
+titre: 2. Alternariose (Alternaria solani)
+meta: Taches rondes en cible + halo jaune · 0 duvet
+
+- **Signes** : taches rondes brun foncé parcourues d'**anneaux concentriques en « cible »** cerclées d'un **halo jaune vif**, **jamais de duvet blanc au revers**.
+- **Départ** : feuilles âgées les plus basses dès mi-juillet, à partir d'éclaboussures de terre contenant des débris contaminés.
+- **Parade** : progression lente — **ne pas arracher le pied !** Couper les feuilles basses tachées par temps sec, pailler épais et respecter une rotation de 4 ans.
+
+---
+image: carte-maladie-oidium.webp
+alt: Feuille de courgette couverte sur sa face supérieure d'un feutrage blanc farineux caractéristique de l'oïdium
+badge: Champignon · Fin d'été
+ton: slate
+titre: 3. Oïdium (Podosphaera xanthii, Erysiphe)
+meta: Feutrage blanc farineux sur la face supérieure
+
+- **Signes** : poudre blanche farineuse posée sur le **dessus** des feuilles (courgettes, courges, concombres, melon, pois).
+- **Biologie clé** : contrairement au mildiou, **l'eau liquide inhibe ses spores** ! Favorisé par l'alternance jours chauds secs / nuits fraîches humides et le **stress hydrique aux racines**.
+- **Parade** : toléré en fin d'été tant que le cœur produit des feuilles vertes — arrosage régulier au pied sous paillis (soutiens préventifs : petit-lait ou **bicarbonate de potassium** AMM/EAJ à 3–5 g/L, jamais au soleil et sans savon noir).
+
+---
+image: carte-maladie-cul-noir.webp
+alt: Deux tomates présentant des troubles physiologiques non infectieux : nécrose apicale noire ferme dite cul noir et éclatement concentrique de la peau
+badge: 0 microbe
+ton: forest
+titre: 4. Troubles physiologiques (cul noir, éclatement, montaison)
+meta: Mécaniques ou hydriques · zéro fongicide utile
+
+- **« Cul noir » (nécrose apicale)** : plaque noire sèche et enfoncée au bout du fruit — transport du calcium (`Ca²⁺`) dans le xylème bloqué par des **arrosages en dents de scie** (même en sol riche en calcium).
+- **Éclatement & montaison** : peau fendue en cercles/étoiles après une grosse pluie sur fruits secs ; montaison précoce des laitues sous jours longs (> 14 h) et chaleur (> 25–28 °C).
+- **Parade** : paillis épais + arrosages réguliers et constants (les bouquets suivants seront parfaitement sains).
+
+===
+**Réflexe d'or** : brisez **un seul côté du triangle de la maladie** (aération, paillis anti-éclaboussures, variétés rustiques, zéro excès d'azote) avant toute pulvérisation — et ne pulvérisez jamais en plein soleil ni sur plante assoiffée.
+:::
 
 ## Atelier pratique : diagnostiquez la plante sans vous tromper
 

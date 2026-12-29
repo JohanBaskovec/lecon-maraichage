@@ -14,7 +14,46 @@ Pas besoin de salle blanche ni d'autoclave de laboratoire pour débuter ! Trois 
 
 > **Attention aux essences toxiques ou antifongiques** : n'utilisez **jamais** de bois de **résineux** (pin, sapin, épicéa, thuya, cèdre — leurs résines bloquent le mycélium !), de **noyer** (juglone) ni de **robinier faux-acacia** (bois trop imputrescible) pour ces trois espèces. Utilisez exclusivement des **feuillus sains**, jamais de bois traité, peint ou déjà moisi !
 
-{{schema:mycoculture-potager}}
+:::cartes id=mycoculture-potager cols=3
+@titre Trois voies low-tech de mycoculture potagère
+@soustitre Transformer les allées ombragées, bûches de feuillus et bottes de paille en récoltes de champignons et en humus forestier noir.
+
+---
+image: carte-myco-strophaire.webp
+alt: Illustration aquarelle de strophaires rouge-vin fructifiant dans une allée ombragée de copeaux de feuillus entre deux planches potagères
+badge: Débutant inratable
+ton: terracotta
+titre: 1. Strophaire rouge-vin en allées
+meta: Copeaux de feuillus · 3–6 mois · produit 2–3 ans
+
+- **Lit en lasagne (avril–mai ou sept.–oct.)** : carton brun trempé + **8 cm de copeaux frais de feuillus** + mycélium sur sciure (1 kg / 3–4 m²) + **8–10 cm de copeaux humides** + 3 cm de paille.
+- **Récolte & humus** : cueillir jeune avant déchirure complète du voile ; recharger 5 cm de copeaux chaque automne et épandre le vieux lit digéré (après 3 ans) sur vos planches.
+
+---
+image: carte-myco-shiitake.webp
+alt: Illustration aquarelle de bûches de chêne ombragées inoculées aux chevilles cirées portant une volée de shiitakés
+badge: 4 à 6 ans de récoltes
+ton: ochre
+titre: 2. Shiitaké sur bûches de chêne
+meta: Incubation 9–14 mois · choc thermique 24 h
+
+- **Inoculation** : rondins hors sève (reposés 2–6 sem. max, Ø 10–15 cm, écorce intacte) de **chêne, charme, châtaignier ou hêtre** ; percer en quinconce (35–45 trous/m), poser les chevilles mycéliées et **sceller à la cire fondue**.
+- **Bain froid déclencheur** : une fois les extrémités blanchies, immerger **24 h dans l'eau froide (10–14 °C)** et taper les bouts pour lancer une volée 7–10 j plus tard (8 sem. de repos entre bains).
+
+---
+image: carte-myco-pleurote.webp
+alt: Illustration aquarelle d'un seau perforé garni de paille pasteurisée recouvert de bouquets charnus de pleurotes gris
+badge: Express 4–6 sem.
+ton: forest
+titre: 3. Pleurotes sur paille à la chaux froide
+meta: Seau percé · pH 12–12,5 (16 h) · 3–4 volées
+
+- **Pasteurisation alcaline à froid** : tremper 16 h la paille hachée dans **2–4 g/L de chaux aérienne éteinte pure CL90** (`Ca(OH)₂`, < 5 % MgO, jamais dolomitique) — **lunettes étanches, gants longs et masque FFP2 obligatoires (corrosif)** — puis inoculer à 10 % de mycélium sur grains.
+- **Fructification** : 2–3 sem. en pénombre (18–22 °C) puis lumière diffuse fraîche (12–18 °C, 80–85 % HR) en **abri aéré** (spores irritantes en intérieur) ; substrat épuisé = paillis nutritif.
+
+===
+**Sécurité mycologique** : **zéro résineux, noyer ou robinier** ; vérifier toujours les critères d'identification avant de manger un champignon cultivé dehors ; **cuisson à cœur obligatoire** (jamais crus — dermatite flagellaire au lentinane sur shiitaké cru et protéines hémolytiques sur pleurote cru).
+:::
 
 ## 2. Méthode n° 1 — Cultiver le strophaire dans les allées du potager (le niveau débutant inratable)
 

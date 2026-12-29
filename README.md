@@ -2,7 +2,7 @@
 
 Cours encyclopédique de maraîchage biologique à la main, pensé pour accompagner un lecteur **de débutant absolu jusqu'au maraîcher bio-intensif autonome**, sans aucune machine lourde.
 
-Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **131 chapitres Markdown (32 modules, 5 cycles, ~281 000 mots)**, les **131 contrôles de connaissances TOML (655 questions)**, les **124 planches didactiques annotées** et **20+ jeux de cartes visuelles responsives (`:::cartes`)**, les **140 ateliers/calculateurs JavaScript interactifs** (accessibles par chapitre ou via `/ateliers`, plus le simulateur `/defi` à 2 scénarios, le plan parcellaire rotatif sur 4 ans et le **Grand Examen Final `/examen`** avec diplôme A4 imprimable) et les **1 009 planches illustrées WebP** (`rust-embed`, planches sur l'ensemble des 131 chapitres, répertoires légumes, fruits, animaux & plantes sauvages, diagnostics potager & verger, glossaire illustré à 93,5 % et ateliers interactifs), avec base SQLite intégrée (`rusqlite`).
+Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **131 chapitres Markdown (32 modules, 5 cycles, ~285 000 mots)**, les **131 contrôles de connaissances TOML (655 questions)**, les **116 planches didactiques annotées** et **53 jeux de cartes visuelles responsives (`:::cartes`)**, les **140 ateliers/calculateurs JavaScript interactifs** (accessibles par chapitre ou via `/ateliers`, plus le simulateur `/defi` à 2 scénarios, le plan parcellaire rotatif sur 4 ans et le **Grand Examen Final `/examen`** avec diplôme A4 imprimable) et les **1 063 planches illustrées WebP** (`rust-embed`, planches sur l'ensemble des 131 chapitres, répertoires légumes, fruits, animaux & plantes sauvages, diagnostics potager & verger, glossaire **100 % illustré** et ateliers interactifs), avec base SQLite intégrée (`rusqlite`).
 
 ## Lancer en local
 
@@ -33,7 +33,7 @@ node --test tests/js/agronomy.test.mjs
 ## Structure du contenu
 
 - `content/course.toml` : plan complet des **32 modules (5 cycles)**, **131 chapitres** (`published = true`), **131 missions terrain (15–30 min)** et **140 ateliers/calculateurs** (`script`).
-- `content/glossary.toml` : glossaire scientifique de **520 termes** (486 illustrés = **93,5 %**, filtrables sur 4 catégories canoniques ; alimente `/glossaire` et les infobulles illustrées en ligne avec gestion des pluriels et acronymes scientifiques).
+- `content/glossary.toml` : glossaire scientifique de **520 termes (100 % illustrés — 520 / 520 planches WebP)**, filtrables sur 4 catégories canoniques ; alimente `/glossaire` et les infobulles illustrées en ligne avec gestion des pluriels et acronymes scientifiques.
 - `content/crops.toml` : répertoire des **60 légumes, vivaces, aromatiques, céréales & oléagineux** avec portraits botaniques dédiés (`/legumes`) et des 4 zones climatiques (décalages printemps et automne séparés).
 - `content/fruits.toml` : répertoire des **40 fruits & arbres fruitiers** (petits fruits, lianes, pépins, noyaux, méditerranéens, agrumes et fruits à coque) avec portraits aquarelles dédiés, sélecteur de verger et liens directs vers le module Arboriculture (`/fruits`).
 - `content/animals.toml` : répertoire des **42 animaux du potager & de la micro-ferme** (basse-cour, porc plein air, étang, ruminants, traction, pollinisateurs, auxiliaires, faune sauvage et visiteurs à surveiller) avec portraits aquarelles dédiés (`/animaux`).
@@ -47,8 +47,8 @@ node --test tests/js/agronomy.test.mjs
 - `/carnet` : suivi de progression, profil de sol, **plan parcellaire interactif sur 4 ans** avec détection des conflits de rotation, journal de terrain et révision express SRS.
 - `content/chapters/*.md` : chapitres en Markdown enrichi de directives (validées strictement au démarrage) :
   - `{{figure:fichier.webp|Légende|Texte alternatif}}`
-  - `{{svg:identifiant}}` / `{{schema:identifiant}}` (**124 planches didactiques annotées** enregistrées dans `src/diagrams.rs`)
-  - `:::cartes id=... cols=2|3` (jeux de cartes visuelles responsives HTML + vignettes aquarelles)
+  - `{{svg:identifiant}}` / `{{schema:identifiant}}` (**116 planches didactiques annotées** enregistrées dans `src/diagrams.rs`)
+  - `:::cartes id=... cols=2|3` (**53 jeux de cartes visuelles responsives** HTML + vignettes aquarelles)
   - `{{widget:identifiant|Titre}}` (modules ES dans `static/js/`)
   - `:::retenir Titre` / `:::terrain Titre` / `:::attention Titre` ... `:::`
 - `content/chapters/*.quiz.toml` : contrôles de connaissances (`choice`, `boolean`, `order`) avec **655 questions**.

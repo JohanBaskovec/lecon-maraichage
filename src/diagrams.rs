@@ -82,20 +82,6 @@ const DIAGRAMS: &[DiagramPlate] = &[
         alt: "Calendrier aquarelle illustré de mars à novembre pour 8 légumes faciles (radis, laitue, petit pois, carotte, haricot nain, courgette, épinard, mâche) distinguant fenêtres de semis/plantation et récoltes autour de la ligne des dernières gelées de mi-mai.",
     },
     DiagramPlate {
-        id: "abris-thermiques",
-        file: "schema-abris-thermiques.webp",
-        title: "Gains thermiques comparés du voile P17, du mini-tunnel nantais et du châssis froid",
-        caption: "Schéma 8.2 — Trois abris passifs sans chauffage : plus l'abri piège l'air et le rayonnement infrarouge, plus la protection nocturne augmente — et plus l'aération matinale devient vitale au soleil.",
-        alt: "Planche aquarelle comparant 3 abris froids : 1. Voile P17 sur arceaux (+1 à +2 °C en simple épaisseur, +2 à +3 °C en double ou P30, perméable, faible risque de surchauffe), 2. Mini-tunnel nantais (fort réchauffement de l'air le jour ; la nuit 0 à +2 °C en PE standard par nuit claire calme, davantage avec film thermique EVA ou P17 interne ; ouvrir dès 15 °C au soleil), 3. Châssis froid vitré (+2 à +3 °C la nuit grâce au verre opaque aux infrarouges longs, et +10 à +20 °C fermé en plein soleil : aération matinale indispensable).",
-    },
-    DiagramPlate {
-        id: "petits-fruits-taille",
-        file: "schema-petits-fruits-taille.webp",
-        title: "Taille des framboisiers non remontants et remontants en deux gestes simples",
-        caption: "Schéma 9.1 — Reconnaître d'un coup d'œil quelle canne tailler en hiver selon le type de framboisier.",
-        alt: "Planche botanique aquarelle comparant la taille hivernale du framboisier non remontant (couper à ras les vieilles cannes sèches de 2 ans, conserver les jeunes cannes d'un an brun clair souples et vivantes) et du framboisier remontant (raccourcir le sommet ayant fructifié en automne pour récolter dès juin sur les bourgeons du bas).",
-    },
-    DiagramPlate {
         id: "mythes-vs-science",
         file: "schema-mythes-vs-science.webp",
         title: "Méthode de la demi-planche témoin pour tester une pratique au jardin",
@@ -136,20 +122,6 @@ const DIAGRAMS: &[DiagramPlate] = &[
         title: "Lire les 4 indicateurs clés d'une analyse de sol en maraîchage",
         caption: "Schéma 11.2 — pH, matière organique (MO %), rapport C/N et CEC racontent l'état de fertilité réel d'une parcelle avant de s'installer ou d'agrandir.",
         alt: "Planche aquarelle graduée présentant quatre jauges agronomiques : pH eau (optimal 6,2–7,0 ; acide < 5,8 ; calcaire > 7,8 risque chlorose), matière organique (idéal potager 4–8 %), rapport C/N du sol (équilibré 9–12 ; > 14 faim d'azote) et CEC du complexe argilo-humique en méq/100 g (faible < 10 sable, moyenne 10–20, élevée > 20 argile + humus).",
-    },
-    DiagramPlate {
-        id: "destruction-engrais-verts",
-        file: "schema-destruction-engrais-verts.webp",
-        title: "Les 4 méthodes manuelles pour détruire un engrais vert sans labour",
-        caption: "Schéma 12.1 — Gel hivernal sur couvert gélif, fauchage ras à la floraison, occultation à la bâche 3–4 semaines et roulage à la planche : quatre voies sans motoculteur.",
-        alt: "Planche didactique aquarelle en 4 volets comparant la destruction d'un engrais vert sans retournement : 1. par le gel hivernal (moutarde, phacélie, sarrasin), 2. fauchage au ras à la floraison avant la montée en graines, 3. occultation à la bâche opaque pendant 3 à 4 semaines, et 4. roulage à la planche pour coucher les tiges à plat.",
-    },
-    DiagramPlate {
-        id: "greffage-tomate",
-        file: "schema-greffage-tomate.webp",
-        title: "Greffage de la tomate en biseau à clip (4 étapes)",
-        caption: "Schéma 13.2 — Même diamètre de tige, coupe nette à 45°, clip de greffage et cicatrisation 7 jours (4 j confinés + 3 j d'acclimatation) ; à la plantation, laissez toujours le point de greffe 3 à 5 cm au-dessus du sol.",
-        alt: "Planche technique aquarelle en 4 étapes du greffage de la tomate à clip : 1. porte-greffe vigoureux et greffon gustatif de même diamètre, 2. coupe nette à 45° à la lame désinfectée (tiges 2 mm), 3. assemblage exact des vaisseaux maintenu par clip de greffage, et 4. 4 jours de confinement à 95 % d'humidité et 22–24 °C (pénombre 48 h puis lumière douce diffuse) suivis de 3 jours d'acclimatation progressive.",
     },
     DiagramPlate {
         id: "cycle-alliacees",
@@ -271,13 +243,6 @@ const DIAGRAMS: &[DiagramPlate] = &[
         alt: "Planche aquarelle de physique du froid en montagne : coupe de versant illustrant l'écoulement d'air froid en bas de pente (poche à gel), le mur capteur thermique (+3 à +5 °C la nuit), le châssis/serre adossée passive, les planches en courbes de niveau (terre sombre, paillis posé tard) et les variétés ultra-hâtives (55–70 j).",
     },
     DiagramPlate {
-        id: "mycoculture-potager",
-        file: "schema-mycoculture-potager.webp",
-        title: "Trois voies low-tech de mycoculture potagère (strophaire, pleurote, shiitaké)",
-        caption: "Schéma 18.4 — Allées en copeaux de feuillus pour le strophaire, paille pasteurisée à la chaux hydratée froide (gants et lunettes obligatoires) pour les pleurotes, bûches de chêne cirées et bain froid pour les shiitakés.",
-        alt: "Planche didactique aquarelle en 3 panneaux : 1. Strophaire rouge-vin en allées de copeaux de feuillus ; 2. Pleurotes sur paille pasteurisée (bain chaud ou chaux) en seau percé (incubation 3–4 sem., 3 à 4 volées) ; 3. Shiitaké sur bûches de chêne fraîchement coupées inoculées par chevilles mycéliées et cirées (production 4 à 6 ans).",
-    },
-    DiagramPlate {
         id: "pepiniere-pro",
         file: "schema-pepiniere-pro.webp",
         title: "Pépinière professionnelle : table chauffante, cernage aérien des mottes et dose de lumière DLI",
@@ -290,13 +255,6 @@ const DIAGRAMS: &[DiagramPlate] = &[
         title: "Greffage potager en biseau à 45° et conduite de l'enceinte de cicatrisation (4 étapes)",
         caption: "Schéma 19.2 — Synchroniser les diamètres, couper à 45°, aligner les cambiums dans une pince silicone, puis confiner 4 jours à 95 % d'humidité (pénombre 48 h puis lumière douce diffuse Jours 3–4) avant acclimatation.",
         alt: "Planche botanique aquarelle des 4 étapes du greffage potager : 1. Coupe à 45° du porte-greffe et du greffon, 2. Contact cambium maintenu par pince silicone, 3. Enceinte de cicatrisation Jours 1 à 4 (95 % humidité, 24 °C : pénombre J1–2 puis lumière douce diffuse J3–4), 4. Acclimatation progressive Jours 5 à 7.",
-    },
-    DiagramPlate {
-        id: "pnpp-biocontrole",
-        file: "schema-pnpp-biocontrole.webp",
-        title: "Biocontrôle fondé sur les preuves : les quatre leviers validés sans chimie",
-        caption: "Schéma 19.3 — Barrières physiques (filets, argile kaolinite), substances de base et biocontrôle (prêle, bicarbonate), micro-organismes ciblés (Btk) et auxiliaires vivants.",
-        alt: "Planche aquarelle en 4 médaillons du biocontrôle validé : 1. Barrières physiques (filet anti-insectes sur Brassica oleracea et argile kaolinite), 2. Substances de base et biocontrôle (prêle Equisetum arvense et bicarbonate de potassium), 3. Micro-organismes ciblés (Bacillus thuringiensis contre chenilles), 4. Macro-organismes auxiliaires (chrysopes, syrphes, coccinelles).",
     },
     DiagramPlate {
         id: "bio-indicatrices",
@@ -339,13 +297,6 @@ const DIAGRAMS: &[DiagramPlate] = &[
         title: "Sécurité sanitaire des conserves maison : la ligne rouge du pH 4,6 anti-botulisme",
         caption: "Schéma 23.3 — Aliments acides (pH < 4,6 : bain-marie 100 °C suffisant) vs légumes peu acides (pH ≥ 4,6 : autoclave 116–121 °C obligatoire), séchage < 10 % d'eau et blanchiment avant congélation.",
         alt: "Planche aquarelle de sécurité alimentaire centrée sur une échelle de pH graduée marquée au seuil critique pH 4,6 : à gauche aliments acides (tomates acidifiées, choucroute lactofermentée, cornichons au vinaigre) pasteurisés au bain-marie 100 °C (les spores bactériennes restant inhibées par l'acidité pH < 4,6) ; à droite légumes peu acides (haricots verts, petits pois, carottes, betteraves) stérilisés à l'autoclave à 116–121 °C ; en bas déshydratation < 10 % eau et blanchiment avant congélation.",
-    },
-    DiagramPlate {
-        id: "mecanisation-echelles",
-        file: "schema-mecanisation-echelles.webp",
-        title: "Les quatre paliers de mécanisation maraîchère selon la surface et l'impact sur le sol vivant",
-        caption: "Schéma 21.6 — Du manuel pur (< 1 500 m²) aux outils sur batterie (0,1–0,35 ha), au porte-outils à herse rotative superficielle 3 cm (0,3–1 ha) jusqu'au tracteur en voies fixes (> 1 ha, roues uniquement dans les passe-pieds).",
-        alt: "Planche didactique Deyrolle aquarelle comparant quatre niveaux de mécanisation maraîchère : 1. Manuel (< 1 500 m²) avec grelinette et houe maraîchère, 2. Batterie (0,1–0,35 ha) avec brouette électrique et broyeur, 3. Porte-outils (0,3–1 ha) avec herse rotative superficielle 3 cm, 4. Tracteur voies fixes (> 1 ha) roulant uniquement dans les passe-pieds enherbés sans tasser la planche.",
     },
     DiagramPlate {
         id: "bioessai-fumier-securite",
@@ -395,13 +346,6 @@ const DIAGRAMS: &[DiagramPlate] = &[
         title: "Physique du gel en pente : l'air froid coule comme de l'eau (gelée radiative)",
         caption: "Schéma 1.8 — Par nuit claire sans vent, l'air refroidi plus dense glisse le long de la pente : la mi-pente Sud/Sud-Est reste hors gel (ceinture thermique), tandis qu'un mur ou une haie pleine en aval crée une poche de gel juste en amont, comme le fond de cuvette.",
         alt: "Coupe paysagère d'un coteau annotée montrant l'écoulement gravitaire de l'air froid dense par nuit claire sans vent : 1. Sommet/crête exposé au vent froid et sec ; 2. Mi-pente Sud/Sud-Est idéale en ceinture thermique (+1 à +2 °C) où les planches potagères restent hors gel ; 3. Piège d'un mur plein ou d'une haie étanche en aval qui bloque l'air froid et crée une poche de givre contre sa face amont ; 4. Fond de cuvette près du ruisseau (−2 à −4 °C, givre blanc) à éviter. Rappel en pied de planche : un mur plein exposé sud AU-DESSUS du potager (nord) restitue +2 à +4 °C la nuit, jamais en barrage en aval.",
-    },
-    DiagramPlate {
-        id: "cle-maladies-foliaires",
-        file: "schema-cle-maladies-foliaires.webp",
-        title: "Clé diagnostique : 3 grandes maladies foliaires vs troubles physiologiques (0 microbe)",
-        caption: "Schéma 7.3 — Distinguer au premier coup d'œil mildiou (oomycète, duvet blanc au revers, eau liquide), alternariose (cibles concentriques + halo jaune, zéro duvet), oïdium (poudre blanche dessus, eau liquide inhibitrice) et troubles physiologiques non infectieux (cul noir Ca²⁺, éclatement, montaison).",
-        alt: "Clé diagnostique botanique en 4 colonnes : 1. Mildiou (Phytophthora infestans, oomycète, taches olive/brun-noir + duvet blanc au revers, déclenché par eau liquide à 10–15 °C zoospores ou 18–24 °C en 6–12 h, fulgurant en 3–5 j) ; 2. Alternariose (Alternaria solani, champignon, taches rondes en cible à anneaux concentriques + halo jaune sur feuilles basses sans duvet au revers, progression lente) ; 3. Oïdium (Podosphaera xanthii / Erysiphe, champignon, feutrage blanc farineux sur la face supérieure, spores inhibées par eau liquide, favorisé par stress hydrique, soutiens petit-lait ou bicarbonate de potassium AMM/EAJ) ; 4. Troubles physiologiques sans microbe (nécrose apicale cul noir par transport Ca²⁺ bloqué en arrosage irrégulier, éclatement après à-coup hydrique, montaison — zéro fongicide utile).",
     },
     DiagramPlate {
         id: "composteur-domestique-guide",

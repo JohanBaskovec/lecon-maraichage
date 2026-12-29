@@ -9,7 +9,57 @@ La protection intégrée n'intervient qu'après la **prophylaxie** (sol vivant, 
 3. **Micro-organismes ciblés** : bactéries ou champignons vivants qui n'attaquent qu'une seule famille de ravageurs (comme *Bacillus thuringiensis*).
 4. **Macro-organismes auxiliaires** : larves de coccinelles, chrysopes, nématodes *Steinernema* ou guêpes parasitoïdes *Encarsia* (en serre).
 
-{{schema:pnpp-biocontrole}}
+:::cartes id=pnpp-biocontrole cols=2
+@titre Biocontrôle fondé sur les preuves : les 4 leviers validés
+@soustitre Après prophylaxie et observation des auxiliaires, quatre outils prouvés au mode d'action précis et sans chimie de synthèse.
+
+---
+image: carte-bio-filets.webp
+alt: Illustration aquarelle d'un filet anti-insectes à maille fine tendu sur arceaux et soigneusement lesté au sol au-dessus de choux et carottes
+badge: 99 % d'efficacité
+ton: forest
+titre: 1. Filets anti-insectes calibrés
+meta: Zéro résidu · pose au semis · bords lestés
+
+- **Maille adaptée** : **0,4–0,6 mm** (altises ; ≤ 0,35 mm aleurodes), **0,8 × 0,8 mm** (mouche de la carotte, teigne/mineuse du poireau, piéride) ou **1,3 × 1,3 mm** (piéride, noctuelles, punaises par temps chaud).
+- **Pose étanche** : installer **dès le semis ou la plantation** et lester totalement les bords au sol ; retirer dès la 1ʳᵉ fleur sur cucurbitacées nécessitant les abeilles.
+
+---
+image: carte-bio-kaolin.webp
+alt: Illustration aquarelle d'un film minéral protecteur d'argile kaolinite blanche pulvérisé sur feuilles et tomates contre soleil et mouches
+badge: Bouclier minéral
+ton: slate
+titre: 2. Argile kaolinite blanche
+meta: 30–50 g/L · −5 °C sur feuilles/fruits · FFP2
+
+- **Double action** : pellicule blanche micro-poreuse perturbant la reconnaissance visuelle/tactile des insectes (mouches, psylles, altises, pucerons) et réfléchissant UV et proche infrarouge contre les coups de soleil.
+- **Précautions** : porter un **masque anti-poussières FFP2** à la pesée, agiter en continu (buse large), renouveler après > 20 mm de pluie ; simple rinçage à l'eau avant cuisine.
+
+---
+image: carte-bio-prele-bicarb.webp
+alt: Illustration aquarelle de prêle des champs siliceuse en décoction et de cristaux de bicarbonate de potassium contre l'oïdium
+badge: Substances & AMM
+ton: ochre
+titre: 3. Prêle siliceuse & bicarbonate de K
+meta: Préventif foliaire & oïdium · le soir < 25 °C
+
+- **Décoction de prêle** (*Equisetum arvense*, substance de base UE) : **200 g sèche** (ou 1 kg fraîche) / 10 L, **ébullition 30 min** (solubilise l'acide orthosilicique) puis dilution à **10 %** ; éliciteur préventif doux (zéro effet curatif).
+- **Bicarbonate de potassium** (`KHCO₃`, biocontrôle AMM/EAJ) : **3–5 g/L sans ajouter de savon noir** (pH 8,5–9 + choc osmotique anti-oïdium), pulvérisé le soir ; préférable au `NaHCO₃` (sodium) et au soufre (> 25 °C).
+
+---
+image: carte-bio-btk-nematodes.webp
+alt: Illustration aquarelle d'une chenille de piéride sur feuille de chou traitée au Btk le soir et d'un arrosage aux nématodes auxiliaires au sol
+badge: Ciblage biologique
+ton: terracotta
+titre: 4. Micro-organismes Btk & nématodes
+meta: Ultra-sélectif · le soir anti-UV · sol ≥ 10 °C
+
+- ***Bacillus thuringiensis* subsp. *kurstaki* (Btk)** : cristal protéique sélectif sur **jeunes chenilles** (piéride, noctuelle, pyrale), sans danger pour abeilles et coccinelles ; appliquer **au coucher du soleil** (détruit par les UV en 24–48 h).
+- **Nématodes auxiliaires** (à l'arrosoir sur sol humide) : *Steinernema feltiae* (sciarides, mouche des semis), *S. carpocapsae* (carpocapse, courtilières, vers gris) et *Phasmarhabditis hermaphrodita* (limaces souterraines, sol ≥ 10 °C).
+
+===
+**Pyramide de décision & macro-auxiliaires** : vérifiez d'abord la présence de **coccinelles, chrysopes et syrphes** (laissez-les agir 7 j avant tout traitement !), pulvérisez toujours le **soir (< 22 °C)** hors butinage, et écartez au jardin vivant **bouillie bordelaise** (cuivre accumulatif), **pyrèthre** et **spinosad** (neurotoxiques non sélectifs).
+:::
 
 ## 2. Substances de base, PNPP & biocontrôle courant : dosages réels, modes d'action et limites
 

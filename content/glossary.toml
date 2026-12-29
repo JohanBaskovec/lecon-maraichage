@@ -2041,6 +2041,7 @@ aliases = ["planches permanentes"]
 
 [[entries]]
 slug = "annuelle"
+image = "glossaire-annuelle.webp"
 term = "Plante annuelle (vs vivace)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
@@ -2126,6 +2127,7 @@ chapter_slug = "le-sol-vivant"
 
 [[entries]]
 slug = "port-determine-indetermine"
+image = "glossaire-port-determine-indetermine.webp"
 term = "Port déterminé vs indéterminé"
 category_key = "botanique"
 category_label = "Botanique & Graines"
@@ -2142,7 +2144,7 @@ category_label = "Botanique & Graines"
 definition = "Plante choisie pour la vigueur, la nanisation (ex. pommier M9) ou la résistance racinaire aux maladies telluriques (ex. hybrides interspécifiques F1 Solanum lycopersicum × S. habrochaites comme Maxifort/Arnold pour la tomate), sur laquelle on greffe la variété fruitière ou légumière."
 chapter_number = "13.1"
 chapter_slug = "maitrise-solanacees"
-image = "schema-greffage-tomate.webp"
+image = "carte-greffe-tom-2-clip.webp"
 aliases = ["porte-greffes"]
 
 [[entries]]
@@ -2202,6 +2204,7 @@ aliases = ["mottes pressées", "motte pressée"]
 
 [[entries]]
 slug = "presure"
+image = "glossaire-presure.webp"
 term = "Présure (coagulation du lait)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
@@ -2351,6 +2354,7 @@ aliases = ["rhizomes"]
 
 [[entries]]
 slug = "rhizosphere"
+image = "glossaire-rhizosphere.webp"
 term = "Rhizosphère"
 category_key = "sol"
 category_label = "Sol & Chimie"
@@ -2887,6 +2891,7 @@ aliases = ["variétés populations", "semences reproductibles", "variété popul
 
 [[entries]]
 slug = "remontant"
+image = "glossaire-remontant.webp"
 term = "Variété remontante"
 category_key = "botanique"
 category_label = "Botanique & Graines"
@@ -2957,7 +2962,7 @@ category_label = "Sol & Chimie"
 definition = "Organisation parcellaire mécanisée où les roues du tracteur (équipées de pneus basse pression < 1 bar) roulent toute l'année exactement dans les mêmes passe-pieds, sans jamais tasser la zone cultivée des planches permanentes."
 chapter_number = "21.6"
 chapter_slug = "mecanisation-automatisation-couts"
-image = "schema-mecanisation-echelles.webp"
+image = "carte-meca-ctf.webp"
 aliases = ["Controlled Traffic Farming", "voies fixes", "CTF"]
 
 [[entries]]
@@ -3557,6 +3562,7 @@ aliases = ["terreau plantation", "terreau de plantation", "terreau de rempotage"
 
 [[entries]]
 slug = "toile-de-jute"
+image = "glossaire-toile-de-jute.webp"
 term = "Toile de jute"
 category_key = "gestes"
 category_label = "Outils & Gestes"
@@ -4721,7 +4727,7 @@ category_label = "Outils & Gestes"
 definition = "Appareil de chauffage au bois à combustion très vive et propre (700–900 °C) dont les fumées parcourent un long circuit interne dans 1 à 4 tonnes de briques réfractaires, stéatite ou bauge avant de sortir tièdes : 1 à 2 flambées courtes par jour restituent une chaleur rayonnante douce pendant 12 à 24 h."
 chapter_number = "26.3"
 chapter_slug = "solaire-thermique-poele-masse-biogaz"
-image = ""
+image = "glossaire-poele-de-masse.webp"
 aliases = ["poêle de masse", "Rocket Mass Heater", "PdM"]
 
 [[entries]]
@@ -4756,7 +4762,7 @@ category_label = "Botanique & Graines"
 definition = "Système racinaire ligneux sélectionné qui commande la taille adulte de l'arbre fruitier, sa précocité de mise à fruits et son adaptation au sol (calcaire actif, humidité, sécheresse) : par exemple M9 (nanisant 2–3 m) vs MM106 (4–5 m) vs franc (8 m) sur pommier, ou GF 677 sur pêcher en sol calcaire."
 chapter_number = "16.1"
 chapter_slug = "verger-porte-greffes-pollinisation"
-image = ""
+image = "glossaire-porte-greffe-arboricole.webp"
 aliases = ["porte-greffe fruitier", "porte-greffe arboricole", "MM106", "GF 677", "franc de semis"]
 
 [[entries]]
@@ -4789,7 +4795,7 @@ category_label = "Outils & Gestes"
 definition = "Trempage des racines d'un arbre ou arbuste à racines nues juste avant plantation dans une boue onctueuse (1/3 terre argileuse + 1/3 compost mûr ou bouse fraîche + 1/3 eau) afin d'enrober les radicelles, éviter leur dessèchement à l'air et assurer un contact intime immédiat avec la terre."
 chapter_number = "16.2"
 chapter_slug = "plantation-arbres-fruitiers-jeunes"
-image = ""
+image = "glossaire-pralinage-racines.webp"
 aliases = ["pralinage", "pralin", "praliner"]
 
 [[entries]]
@@ -5158,7 +5164,7 @@ category_label = "Outils & Gestes"
 definition = "Martelage régulier à froid du bord fin d'une lame de faux autrichienne en acier doux sur une petite enclumette (ou enclume à capuchon) afin d'étirer et écrouir le métal en un fil rasoir de quelques dixièmes de millimètre, ensuite simplement ravivé sur le terrain avec une pierre à eau."
 chapter_number = "24.3"
 chapter_slug = "fauchage-faux-foin-plessage-haie"
-image = ""
+image = "glossaire-battage-faux-enclumette.webp"
 aliases = ["battage de la faux", "enclumette", "battre la faux"]
 
 [[entries]]
@@ -5169,7 +5175,7 @@ category_label = "Outils & Gestes"
 definition = "Technique paysanne hivernale consistant à entailler obliquement à la serpe les jeunes tiges d'une haie champêtre (noisetier, charme, aubépine, saule) sur les 2/3 à 3/4 de leur épaisseur sans rompre la bande d'écorce/aubier, puis à les coucher à 30–45° et les tresser entre pieux pour former une clôture vivante qui repousse dru."
 chapter_number = "24.3"
 chapter_slug = "fauchage-faux-foin-plessage-haie"
-image = ""
+image = "glossaire-plessage-haie-vive.webp"
 aliases = ["plessage", "haie plessée", "plesser"]
 
 [[entries]]
@@ -5180,7 +5186,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Conception hydrologique paysagère (P. A. Yeomans) aménageant des baissières (fossés végétalisés en très faible pente de 0,3–0,5 %, et non strictement plats) ou un sous-solage orienté pour conduire lentement l'eau de pluie des vallons humides vers les crêtes plus sèches, stockant l'eau dans le sol et limitant l'érosion."
 chapter_number = "24.4"
 chapter_slug = "hydrologie-keyline-mares-sources"
-image = ""
+image = "glossaire-baissiere-keyline.webp"
 aliases = ["Keyline", "baissière", "ligne clé", "Keyline Design"]
 
 [[entries]]
@@ -5191,7 +5197,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Système symbiotique en circuit fermé associant élevage de poissons (carpes, truites, tilapias) et culture de légumes hors-sol : les bactéries nitrifiantes (Nitrosomonas, Nitrobacter) du biofiltre transforment l'ammoniac toxique des poissons en nitrates assimilés par les plantes, qui renvoient une eau purifiée au bassin. Très dépendant d'une pompe électrique continue."
 chapter_number = "25.4"
 chapter_slug = "porc-plein-air-pisciculture-aquaponie"
-image = ""
+image = "glossaire-aquaponie.webp"
 aliases = ["aquaponie", "nitrification aquaponique"]
 
 [[entries]]
@@ -5213,7 +5219,7 @@ category_label = "Outils & Gestes"
 definition = "Soin régulier (2 à 3 fois par an chez les ovins et caprins) consistant à tailler à la reinette ou au sécateur spécifique l'excès de corne repliée sous les onglons qui ne s'use pas assez en prairie molle, prévenant ainsi les boiteries et l'infection douloureuse du piétin."
 chapter_number = "25.7"
 chapter_slug = "sante-animale-soins-parasites-varroa"
-image = ""
+image = "glossaire-parage-onglons.webp"
 aliases = ["parage des onglons", "piétin", "parage"]
 
 [[entries]]
@@ -5235,7 +5241,7 @@ category_label = "Outils & Gestes"
 definition = "Stabilisation imputrescible d'une peau animale en cuir ou fourrure : le tannage végétal utilise des tanins d'écorces (chêne, châtaignier, mimosa) donnant un cuir durable résistant à l'eau mais lent (semaines/mois) ; le mégissage à l'alun de potassium + sel est rapide et souple pour les fourrures (lapin, mouton) mais redoute le lavage à l'eau."
 chapter_number = "25.8"
 chapter_slug = "abattage-salaison-charcuterie-tannage"
-image = ""
+image = "glossaire-tannage-vegetal-alun.webp"
 aliases = ["tannage végétal", "tannage à l'alun", "mégissage"]
 
 [[entries]]
@@ -5268,7 +5274,7 @@ category_label = "Outils & Gestes"
 definition = "Réservoir sous pression contenant une membrane souple (vessie) entourée d'un matelas d'air comprimé, couplé à une pompe et un pressostat : il fournit une pression régulière au robinet (2–3,5 bars) et évite les démarrages incessants qui grillent le moteur de la pompe. Sa pression d'air à vide se règle 0,2 bar sous la pression d'enclenchement."
 chapter_number = "30.2"
 chapter_slug = "plomberie-hydraulique-raccords-pompes"
-image = ""
+image = "glossaire-ballon-surpresseur-vessie.webp"
 aliases = ["ballon surpresseur", "ballon à vessie", "pressostat"]
 
 [[entries]]
@@ -5290,7 +5296,7 @@ category_label = "Outils & Gestes"
 definition = "Procédé de soudage électrique polyvalent à l'électrode enrobée (Manual Metal Arc) très utile en atelier rural pour réparer outils, châssis et portails en acier, même en extérieur venté. L'enrobage fond en formant un laitier protecteur à piquer au marteau après refroidissement ; masque filtrant adapté, gants cuir et aération sont obligatoires."
 chapter_number = "30.4"
 chapter_slug = "mecanique-legere-moteurs-velo-soudure"
-image = ""
+image = "glossaire-soudure-arc-mma.webp"
 aliases = ["soudure à l'arc", "soudure MMA", "électrode enrobée", "laitier soudure"]
 
 [[entries]]
@@ -5301,7 +5307,7 @@ category_label = "Sol & Chimie"
 definition = "Dans un mur ancien en pierre ou terre sans coupure de capillarité, l'eau du sol remonte par capillarité en transportant des sels minéraux (nitrates, sulfates) qui cristallisent en efflorescences blanches poudreuses (salpêtre) à l'évaporation. Un enduit ciment ou une peinture étanche aggrave le problème en faisant monter l'eau plus haut ; drainage et enduit à la chaux permettent au mur de sécher."
 chapter_number = "30.5"
 chapter_slug = "renovation-ecologique-bati-ancien"
-image = ""
+image = "glossaire-salpetre-remontees-capillaires.webp"
 aliases = ["salpêtre", "remontées capillaires", "chaux NHL"]
 
 [[entries]]
@@ -5323,7 +5329,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Infection bactérienne (Borrelia) transmise par piqûre de tique (Ixodes ricinus), particulièrement en lisière boisée et herbes hautes. Le retrait précoce au tire-tique (< 12–24 h, sans huile ni alcool) réduit fortement le risque ; l'apparition dans les 3 à 30 jours d'une plaque rouge qui s'élargit en anneau (érythème migrant) impose une consultation médicale rapide pour antibiothérapie."
 chapter_number = "31.2"
 chapter_slug = "risques-biologiques-tiques-tetanos-plantes"
-image = ""
+image = "glossaire-maladie-lyme-erytheme-migrant.webp"
 aliases = ["maladie de Lyme", "érythème migrant", "tire-tique", "Borrelia"]
 
 [[entries]]
@@ -5356,7 +5362,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Réaction cutanée sévère (rougeurs, cloques douloureuses apparaissant 24 à 48 h après) déclenchée lorsque la sève de certaines plantes contenant des furocoumarines (berce du Caucase, berce commune, panais, figuier, rue officinale) touche la peau puis est exposée aux rayons UV. En cas de contact : laver immédiatement à l'eau et au savon et couvrir la zone à l'abri du soleil pendant 48 h."
 chapter_number = "31.2"
 chapter_slug = "risques-biologiques-tiques-tetanos-plantes"
-image = ""
+image = "glossaire-phototoxicite-vegetale.webp"
 aliases = ["phototoxicité", "furocoumarines", "berce du Caucase"]
 
 [[entries]]
@@ -5504,6 +5510,7 @@ aliases = ["colostrum", "immunoglobulines IgG"]
 
 [[entries]]
 slug = "dystocie-mise-bas"
+image = "glossaire-dystocie-mise-bas.webp"
 term = "Dystocie (mise bas difficile)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
@@ -5514,6 +5521,7 @@ aliases = ["dystocie", "mise bas difficile"]
 
 [[entries]]
 slug = "essaimage-division-ruche"
+image = "glossaire-essaimage-division-ruche.webp"
 term = "Essaimage naturel & division de ruche"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
@@ -5524,6 +5532,7 @@ aliases = ["essaimage", "division de ruche", "cellule royale", "essaim artificie
 
 [[entries]]
 slug = "hymenium-champignon"
+image = "glossaire-hymenium-champignon.webp"
 term = "Hyménium (lames, tubes, plis & aiguillons)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
@@ -5534,6 +5543,7 @@ aliases = ["hyménium", "lames champignon", "tubes champignon"]
 
 [[entries]]
 slug = "volve-anneau-sporee"
+image = "glossaire-volve-anneau-sporee.webp"
 term = "Volve, anneau & sporée"
 category_key = "botanique"
 category_label = "Botanique & Graines"
@@ -5544,6 +5554,7 @@ aliases = ["volve", "sporée", "anneau champignon"]
 
 [[entries]]
 slug = "syndrome-phalloidien"
+image = "glossaire-syndrome-phalloidien.webp"
 term = "Syndrome phalloïdien (intoxication mortelle)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
@@ -5554,6 +5565,7 @@ aliases = ["syndrome phalloïdien", "amanite phalloïde", "amatoxines"]
 
 [[entries]]
 slug = "hydrolat-entrainement-vapeur"
+image = "glossaire-hydrolat-entrainement-vapeur.webp"
 term = "Hydrolat (eau florale) & entraînement à la vapeur"
 category_key = "gestes"
 category_label = "Outils & Gestes"
@@ -5564,6 +5576,7 @@ aliases = ["hydrolat", "eau florale", "entraînement à la vapeur", "essencier"]
 
 [[entries]]
 slug = "alambic-douanes"
+image = "glossaire-alambic-douanes.webp"
 term = "Alambic & réglementation des Douanes"
 category_key = "gestes"
 category_label = "Outils & Gestes"
@@ -5574,6 +5587,7 @@ aliases = ["alambic", "cucurbite", "serpentin réfrigérant"]
 
 [[entries]]
 slug = "seve-de-bouleau"
+image = "glossaire-seve-de-bouleau.webp"
 term = "Sève de bouleau (récolte de montée de sève)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
@@ -5584,6 +5598,7 @@ aliases = ["sève de bouleau", "montée de sève"]
 
 [[entries]]
 slug = "toile-ciree-waxed-canvas"
+image = "glossaire-toile-ciree-waxed-canvas.webp"
 term = "Toile cirée artisanale (Waxed Canvas)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
@@ -5594,6 +5609,7 @@ aliases = ["toile cirée", "waxed canvas", "coton ciré"]
 
 [[entries]]
 slug = "point-sellier-cuir"
+image = "glossaire-point-sellier-cuir.webp"
 term = "Point sellier (couture main du cuir)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
@@ -5604,6 +5620,7 @@ aliases = ["point sellier", "alène losange", "fil poissé"]
 
 [[entries]]
 slug = "filtre-plante-de-roseaux"
+image = "glossaire-filtre-plante-de-roseaux.webp"
 term = "Filtre planté de roseaux (phytoépuration)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
@@ -5614,6 +5631,7 @@ aliases = ["filtre planté de roseaux", "phytoépuration", "Phragmites australis
 
 [[entries]]
 slug = "bac-a-graisse-eaux-grises"
+image = "glossaire-bac-a-graisse-eaux-grises.webp"
 term = "Bac à graisse & dégrilleur (eaux grises)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
@@ -5624,6 +5642,7 @@ aliases = ["bac à graisse", "eaux grises", "dégrilleur"]
 
 [[entries]]
 slug = "radio-pmr446-lora"
+image = "glossaire-radio-pmr446-lora.webp"
 term = "Radio PMR446 & réseau maillé LoRa"
 category_key = "gestes"
 category_label = "Outils & Gestes"
@@ -5634,6 +5653,7 @@ aliases = ["PMR446", "radio PMR446", "LoRa", "Meshtastic"]
 
 [[entries]]
 slug = "sociocratie-consentement"
+image = "glossaire-sociocratie-consentement.webp"
 term = "Sociocratie & décision par consentement"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
