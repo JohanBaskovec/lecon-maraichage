@@ -2059,7 +2059,7 @@ fn render_chapter_markdown(
                 post_replacements.push((
                     format!("<p>{token}</p>"),
                     format!(
-                        "<aside class=\"callout {kind_class}\"><div class=\"callout-title\"><span class=\"callout-icon\" aria-hidden=\"true\">{icon}</span> {}</div><div class=\"callout-body\">{inner_html}</div></aside>",
+                        "<aside class=\"callout {kind_class}\"><div class=\"callout-title\"><span class=\"callout-icon\" aria-hidden=\"true\">{icon}</span> <span class=\"callout-title-text\">{}</span></div><div class=\"callout-body\">{inner_html}</div></aside>",
                         escape_html(heading)
                     ),
                 ));
@@ -3764,5 +3764,35 @@ mod tests {
         assert!(out.contains("data-ref-slug=\"ph-du-sol\">pH</button>"));
         assert!(out.contains("philo"));
         assert!(!out.contains("data-ref-slug=\"ph-du-sol\">philo"));
+    }
+
+    #[test]
+    fn callout_title_wraps_text_for_inline_glossary_terms() {
+        let md = ":::attention Attention à la putréfaction (fermentation putride) !\nCorps.\n:::\n";
+        let (html, _, _, _) =
+            render_chapter_markdown(md, "test-chap", &HashSet::new()).expect("render");
+        assert!(html.contains(
+            "<div class=\"callout-title\"><span class=\"callout-icon\" aria-hidden=\"true\">⚠</span> <span class=\"callout-title-text\">Attention à la putréfaction (fermentation putride) !</span></div>"
+        ));
+
+        let glossary = vec![GlossaryEntry {
+            slug: "fermentation".into(),
+            term: "Fermentation".into(),
+            category_key: "sol".into(),
+            category_label: "Sol".into(),
+            definition: "Transformation microbienne.".into(),
+            chapter_number: "9.3".into(),
+            chapter_slug: "mythes-et-science-potager".into(),
+            image: String::new(),
+            image_url: String::new(),
+            aliases: vec![],
+            initial_letter: "F".into(),
+            definition_html: String::new(),
+        }];
+        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[]);
+        let annotated = matcher.annotate_html(&html, None);
+        assert!(annotated.contains(
+            "<span class=\"callout-title-text\">Attention à la putréfaction (<button type=\"button\" class=\"glossary-inline-term glossary-kind-glossary\" data-ref-kind=\"glossary\" data-ref-slug=\"fermentation\">fermentation</button> putride) !</span></div>"
+        ));
     }
 }

@@ -958,8 +958,16 @@ code {
   font-size: 1.08rem;
   margin-bottom: 0.45rem;
   display: flex;
-  align-items: center;
+  align-items: baseline;
   gap: 0.45rem;
+}
+
+.callout-icon {
+  flex-shrink: 0;
+}
+
+.callout-title-text {
+  min-width: 0;
 }
 
 .callout-retenir .callout-title { color: var(--forest-deep); }

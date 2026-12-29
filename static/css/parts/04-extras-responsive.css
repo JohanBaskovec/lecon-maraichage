@@ -374,6 +374,8 @@ figure.has-zoom-hint:hover .zoom-hint {
 /* ---------- Inline Glossary Tooltips ---------- */
 
 .glossary-inline-term {
+  display: inline;
+  text-align: inherit;
   appearance: none;
   background: transparent;
   border: 0;
