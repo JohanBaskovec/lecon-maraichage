@@ -4,7 +4,7 @@
 
 ## 1. Cadre légal & éthique de l'abattage en France : ce qui est autorisé… et interdit !
 
-En France, le **Code rural et de la pêche maritime (art. R. 214-70 et R. 214-73)** et le **Règlement européen CE 1099/2009** tracent une frontière juridique nette entre **autoconsommation familiale stricte** et **commercialisation** (complément direct du [Ch. 25.9](/cours/reglementation-elevage-sanitaire)) :
+En France, le **Code rural et de la pêche maritime (art. R. 214-70 et R. 214-73)** et le **Règlement européen CE 1099/2009** tracent une frontière juridique nette entre **autoconsommation familiale stricte** et **commercialisation** (complément direct du [Ch. 25.10](/cours/reglementation-elevage-sanitaire)) :
 
 | Espèces | Autoconsommation stricte du foyer familial | Vente directe OU don à un tiers hors foyer |
 | --- | --- | --- |

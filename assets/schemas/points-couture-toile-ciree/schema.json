@@ -1,0 +1,66 @@
+{
+  "schema_id": "points-couture-toile-ciree",
+  "base_image": "base.webp",
+  "plate_html": "plate.html",
+  "width": 1160,
+  "height": 600,
+  "labels": [
+    {
+      "text": "Pièce +3–4 cm · Sashiko ✓",
+      "sub": "Aiguille Jeans 100/16 · tension répartie",
+      "tone": "good",
+      "box": [16, 18, 232, 46],
+      "target": [195, 188]
+    },
+    {
+      "text": "Bouton à queue de fil",
+      "sub": "2–3 mm de jeu (allumette)",
+      "tone": "neutral",
+      "box": [16, 498, 176, 46],
+      "target": [132, 418]
+    },
+    {
+      "text": "Curseur zip (n° au dos)",
+      "sub": "Remplacé en 5 min !",
+      "tone": "water",
+      "box": [202, 498, 180, 46],
+      "target": [296, 418]
+    },
+    {
+      "text": "Toile cirée (Waxed canvas)",
+      "sub": "Coton/lin 300–450 g/m² · bain-marie strict",
+      "tone": "ochre",
+      "box": [424, 18, 316, 54],
+      "target": [582, 176]
+    },
+    {
+      "text": "Imprégnation à chaud → déperlant ✓",
+      "sub": "Sèche-cheveux · ✗ lavage machine/eau chaude",
+      "tone": "good",
+      "box": [444, 498, 276, 46],
+      "target": [582, 405]
+    },
+    {
+      "text": "Point sellier (2 aiguilles en « 8 ») ✓",
+      "sub": "Alêne 45° · fil poissé 4× · indézippable",
+      "tone": "good",
+      "box": [794, 18, 346, 46],
+      "target": [928, 175]
+    },
+    {
+      "text": "Cuir : ✗ radiateur/poêle",
+      "sub": "Journal froissé 18–22 °C · baume cire/suif",
+      "tone": "alert",
+      "box": [786, 492, 186, 58],
+      "target": [884, 398]
+    },
+    {
+      "text": "Laine : champignon",
+      "sub": "Tissage chaîne/trame souple & plat",
+      "tone": "neutral",
+      "box": [982, 492, 164, 58],
+      "target": [1048, 412]
+    }
+  ],
+  "arrows": []
+}

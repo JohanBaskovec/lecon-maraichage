@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 28.5 — Couture utilitaire, toile cirée, entretien du cuir & laine"
+intro = "Cinq questions pratiques pour faire durer vêtements de travail, fermetures éclair, toiles cirées, bottes en cuir et lainages pendant 10 à 15 ans."
+
+[[questions]]
+id = "cout-q1"
+kind = "choice"
+image = "couture-utilitaire-cuir-toile-ciree.webp"
+prompt = "Pour réparer durablement un genou de pantalon de travail ou un accroc dans une toile épaisse, pourquoi faut-il poser une pièce dépassant de 3–4 cm fixée au point de reprise / sashiko plutôt que recoudre simplement les bords de la déchirure ensemble ?"
+options = [
+  "Uniquement pour des raisons esthétiques",
+  "Parce que les fibres autour d'un accroc sont déjà affaiblies : une pièce large solidarisée par des lignes de reprise répartit la tension mécanique sur du tissu sain bien au-delà de la déchirure",
+  "Parce qu'une pièce thermocollante seule sans couture tient définitivement au lavage à 60 °C",
+  "Parce qu'une aiguille 70/10 fine suffit toujours sur 4 couches de denim"
+]
+correct_index = 1
+explanation = "Recoudre bord à bord concentre toute la traction sur des fils déjà usés qui cèdent 1 cm plus loin. Une pièce large dépassant de 3–4 cm ancrée au point sashiko ou à la machine (aiguille Jeans 100/16–110/18 + fil fort) répartit durablement l'effort."
+
+[[questions]]
+id = "cout-q2"
+kind = "choice"
+prompt = "Sur une veste de travail ou un sac, la fermeture éclair se rouvre systématiquement juste derrière le passage du curseur, alors que les dents semblent intactes. Quel est le réflexe le plus efficace ?"
+options = [
+  "Jeter la veste ou découdre immédiatement toute la fermeture éclair complète",
+  "Vérifier le curseur légèrement écarté : le resserrer très délicatement (~0,5 mm) ou remplacer uniquement le curseur en lisant son numéro au dos (ex. 5, 5C, 5V)",
+  "Huiler abondamment les dents avec de l'huile de lin cuite",
+  "Passer la veste au sèche-linge très chaud pour rétrécir le ruban"
+]
+correct_index = 1
+explanation = "Dans 80 % des cas, les dents sont intactes et seul le curseur s'est élargi par usure. Remplacer le curseur par un modèle de même calibre (en créant une nouvelle butée cousue au sommet) sauve la veste en 5 minutes pour ~2 € !"
+
+[[questions]]
+id = "cout-q3"
+kind = "choice"
+image = "couture-utilitaire-cuir-toile-ciree.webp"
+prompt = "Pourquoi le point sellier à la main (2 aiguilles à bout rond sur un seul fil poissé) est-il bien plus durable qu'une couture machine pour les étuis d'outils, courroies et sangles en cuir ?"
+options = [
+  "Parce qu'il utilise deux fois moins de fil",
+  "Parce que les deux extrémités du fil se croisent en « 8 » verrouillé dans chaque trou d'alêne : même si un point est tranché par une ronce, les points voisins restent solidement bloqués sans jamais se dézipper",
+  "Parce qu'il permet de coller le cuir sans percer aucun trou",
+  "Uniquement parce que le fil de coton fin du grenier est plus solide à la main"
+]
+correct_index = 1
+explanation = "À la différence du point noué machine (qui peut se défaire en chaîne dès qu'une boucle casse), chaque point sellier est mécaniquement indépendant et verrouillé dans le cuir."
+
+[[questions]]
+id = "cout-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour sécher rapidement des chaussures de travail en cuir trempées par la pluie, le meilleur geste est de les coller toute la nuit contre un radiateur ou devant le poêle à bois."
+answer = false
+explanation = "Faux — c'est l'erreur n° 1 qui détruit le cuir ! Au-dessus de 40–45 °C, les fibres de collagène mouillées se rétractent, durcissent et craquent définitivement. On brosse la boue, on bourre de papier journal froissé (changé après 3–4 h) et on sèche lentement à 18–22 °C loin de toute chaleur avant de nourrir au baume cire/suif."
+
+[[questions]]
+id = "cout-q5"
+kind = "order"
+prompt = "Replacez dans l'ordre exact et sûr les 4 étapes de fabrication d'un tablier en toile cirée maison (waxed canvas) :"
+steps = [
+  "Choisir une toile 100 % coton ou lin lourde à tissage serré (300–450 g/m²), lavée sans adoucissant et parfaitement sèche",
+  "Faire fondre cire d'abeille + huile de lin (ou colophane) STRICTEMENT au bain-marie doux (75–85 °C, zéro flamme directe !)",
+  "Appliquer en couches fines et régulières au pinceau puis imprégner au cœur des fibres au sèche-cheveux chaud ou fer tiède sous papier sulfurisé",
+  "Laisser durcir 24–72 h à l'air libre (chiffons d'huile de lin étendus à plat dehors !), et entretenir ensuite uniquement à la brosse et à l'eau froide sans machine"
+]
+explanation = "Tissu serré sans adoucissant, fonte sécurisée au bain-marie, imprégnation thermique fine et séchage sécurisé des chiffons d'huile de lin garantissent une toile imperméable, souple et durable."

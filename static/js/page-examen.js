@@ -189,7 +189,7 @@ function formatTodayFr(isoDate) {
           <p class="diploma-lead">Décerné avec honneur à</p>
           <p class="diploma-recipient" id="diploma-recipient-display">${escapeHtml(displayName)}</p>
           <p class="diploma-body">
-            Pour avoir validé avec succès le Grand Examen Final couvrant les <strong>32 modules</strong> et <strong>121 chapitres</strong> du programme : pédologie vivante, botanique, semis &amp; pépinière, arboriculture fruitière bio, cultures vivrières &amp; autonomie calorique, greffage, biocontrôle fondé sur les preuves, micro-ferme, foncier &amp; droit rural, forêt &amp; hydrologie, élevage paysan, sécurité alimentaire, savoir-faire d'autonomie, habitat autonome, atelier pratique et premiers secours ruraux.
+            Pour avoir validé avec succès le Grand Examen Final couvrant les <strong>32 modules</strong> et <strong>131 chapitres</strong> du programme : pédologie vivante, botanique, semis &amp; pépinière, arboriculture &amp; viticulture bio, jardin-forêt, cultures vivrières &amp; autonomie calorique, greffage, biocontrôle fondé sur les preuves, micro-ferme, foncier &amp; droit rural, forêt, clôtures &amp; hydrologie, élevage paysan &amp; reproduction, cueillette &amp; mycologie sûre, artisanat utilitaire, habitat autonome &amp; phytoépuration, atelier pratique, résilience de crise et vie collective.
           </p>
           <div class="diploma-meta">
             <div><span>Score obtenu</span><strong>${score} / ${total} (${pct} %)</strong></div>

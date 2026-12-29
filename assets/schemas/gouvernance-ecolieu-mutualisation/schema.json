@@ -1,0 +1,52 @@
+{
+  "schema_id": "gouvernance-ecolieu-mutualisation",
+  "base_image": "base.webp",
+  "plate_html": "plate.html",
+  "width": 1160,
+  "height": 600,
+  "labels": [
+    {
+      "text": "Usage & activités (GAEC / SCIC / 1901)",
+      "sub": "Bail rural ou convention · résilient si départ ✓",
+      "tone": "good",
+      "box": [16, 18, 352, 54],
+      "target": [192, 178]
+    },
+    {
+      "text": "Foncier protégé (GFA / SCI / Coop. ALUR)",
+      "sub": "✗ Indivision art. 815 · anti-spéculation 20–30 ans",
+      "tone": "alert",
+      "box": [16, 494, 352, 58],
+      "target": [192, 412]
+    },
+    {
+      "text": "Logements 100 % privés",
+      "sub": "Intimité protégée · porte fermée souveraine",
+      "tone": "water",
+      "box": [408, 18, 344, 50],
+      "target": [498, 192]
+    },
+    {
+      "text": "Communs mutualisés (CUMA / atelier)",
+      "sub": "Pressoir, four à pain, broyeur · travail invisible reconnu",
+      "tone": "ochre",
+      "box": [408, 494, 344, 58],
+      "target": [585, 395]
+    },
+    {
+      "text": "Décision par consentement ✓",
+      "sub": "« Assez sûr pour essayer ? » · cercles mandatés",
+      "tone": "good",
+      "box": [794, 18, 350, 54],
+      "target": [969, 205]
+    },
+    {
+      "text": "Charte écrite AVANT d'acheter",
+      "sub": "Essai 6–12 mois · clause de sortie · médiateur",
+      "tone": "ink",
+      "box": [794, 494, 350, 58],
+      "target": [969, 395]
+    }
+  ],
+  "arrows": []
+}

@@ -34,7 +34,49 @@ Contrairement aux poules, le **canard coureur indien** (*Anas platyrhynchos*) po
   - *Oies* : excellentes tondeuses herbivores (80 % herbe !), gardiennes bruyantes, mais déjections abondantes et agressivité possible au printemps.
   - *Cailles* : toutes petites, silencieuses **uniquement si l'on ne garde que des femelles** *(les mâles chantent fort jour et nuit !)*, adaptées aux petits jardins en volière couverte, 250–300 petits œufs/an, mais très sensibles aux courants d'air et durée de vie courte (2–3 ans).
 
-{{schema:basse-cour-synergies}}
+:::cartes id=basse-cour-synergies cols=3
+@titre Basse-cour & potager : 3 espèces complémentaires
+@soustitre Poules en tracteur mobile, canards coureurs anti-limaces et lapins herbivores : atouts terrain, surfaces minimales et règles sanitaires.
+
+---
+image: carte-bc-poules.webp
+alt: Illustration aquarelle d'un tracteur à poules mobile en bois et grillage nettoyant une planche après récolte
+badge: Œufs & nettoyage
+ton: terracotta
+titre: 1. Poules pondeuses (tracteur mobile)
+meta: 150–200 œufs/an (rustiques) · ≥ 15 m²/poule
+
+- **Synergie potager** : jamais libres en planches actives (détruisent semis et paillis), mais redoutables en **tracteur mobile** 3–5 j après récolte (résidus, taupins, limaces, graines).
+- **Conduite** : **110–130 g/j d'aliment équilibré** (40–60 €/poule/an) + coquilles d'huîtres + grit ; poulailler ventilé en hauteur, **grillage soudé ≤ 19 mm enterré sur 40 cm** anti-renard, suivi fissures anti-poux rouges.
+- **Fumier** : fientes très azotées (`C/N 7–10`) à **composter 6 mois** avant épandage.
+
+---
+image: carte-bc-canards.webp
+alt: Illustration aquarelle de deux canards coureurs indiens mangeant des limaces près d'un bassin d'eau sur caillebotis et graviers
+badge: Anti-limaces
+ton: slate
+titre: 2. Canards coureurs indiens
+meta: ≥ 35 m²/canard · bassin 15–20 cm renouvelé / jour
+
+- **Synergie potager** : pattes palmées qui **ne grattent pas les paillis** ; excellents chasseurs de limaces et escargots dans choux, poireaux, fraisiers et verger *(protéger les tout jeunes semis tendres)*.
+- **Besoins vitaux** : **point d'eau profond de 15–20 cm renouvelé chaque jour** sur caillebotis et graviers drainants (rinçage des narines + anti-boue), groupe équilibré (**1 mâle pour 3–5 femelles** ou femelles seules).
+- **Biodiversité** : **jamais d'accès aux mares naturelles à amphibiens** (dévorent têtards, tritons et grenouilles).
+
+---
+image: carte-bc-lapins.webp
+alt: Illustration aquarelle d'un clapier mobile en bois sur prairie avec un lapin fermier broutant trèfle et pissenlits
+badge: 100 % herbivore
+ton: forest
+titre: 3. Lapin fermier en clapier mobile
+meta: Foin & fanes · vaccin trivalent Myxo + VHD1/VHD2
+
+- **Synergie potager** : 100 % herbivore (foin de qualité, herbe pâturée/fauchée fraîche donnée aussitôt, fanes de carotte/radis/pissenlit) ; le **clapier mobile déplacé chaque jour** tond, fertilise et freine la coccidiose.
+- **Sécurité vitale** : **JAMAIS de tontes de tondeuse** ni d'herbe en tas (fermentation et entérotoxémie mortelles), abri frais (< 28 °C), **vaccination annuelle trivalente (myxomatose + VHD1 + VHD2)**.
+- **Fumier** : crottes sèches = **fumier froid** utilisable en surface (vivaces/légumes cuits, [Ch. 25.1](/cours/fumiers-et-amendements-animaux)) ; litière urinée à composter.
+
+===
+**Engagement 365 j/an** : toute basse-cour implique des soins quotidiens (relais vacances obligatoire), des protections anti-prédateurs rigoureuses et le respect de la réglementation sanitaire et d'abattage ([Ch. 25.10](/cours/reglementation-elevage-sanitaire)).
+:::
 
 :::attention Bilan honnête : bénéfices vs inconvénients de la basse-cour
 | Espèce | Bénéfices majeurs | Inconvénients & contraintes réelles |
@@ -42,7 +84,7 @@ Contrairement aux poules, le **canard coureur indien** (*Anas platyrhynchos*) po
 | **Poules pondeuses** | Œufs quotidiens, recyclage déchets, nettoyage planches en tracteur mobile | Détruisent le potager si libres ; coût grain bio (40–60 €/poule/an) ; soins **365 j/an** (vacances = relais obligatoire) ; rats attirés par les mangeoires ouvertes |
 | **Canards coureurs** | Régulent massivement limaces sans gratter les paillis | Eau propre quotidienne obligatoire ; boue autour du bassin ; mangent jeunes semis tendres ; ponte plus saisonnière |
 | **Lapins** | 100 % herbivores (foin/fanes), silencieux, fumier froid direct | Maladies virales rapides (VHD/myxomatose) ; sensibles à la chaleur (> 28 °C) ; abattage familial émotionnellement exigeant |
-| **Poulets / oies viande** | Viande locale traçable et élevée en plein air | Rentabilité faible en tout petit nombre ; réglementation stricte sur l'abattage (voir [Ch. 25.9](/cours/reglementation-elevage-sanitaire)) |
+| **Poulets / oies viande** | Viande locale traçable et élevée en plein air | Rentabilité faible en tout petit nombre ; réglementation stricte sur l'abattage (voir [Ch. 25.10](/cours/reglementation-elevage-sanitaire)) |
 :::
 
 ## Atelier pratique : dimensionner sa basse-cour (œufs, fumier, surface & budget réel)

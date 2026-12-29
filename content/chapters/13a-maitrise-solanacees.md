@@ -25,7 +25,49 @@ Au [chapitre 6.2](/cours/tuteurage-taille-irrigation), nous avons vu la différe
 - **Conduite sur 2 tiges (en Y)** : on conserve uniquement le gourmand très vigoureux situé **juste sous le premier bouquet floral** et on le palisse sur une seconde ficelle en V. **Avantages :** rendement total par pied augmenté de **+30 à +40 %**, feuillage légèrement plus protecteur contre les coups de soleil en climat chaud, et **environ 30 % de plants en moins à acheter/greffer** à l'espacement de 65–70 cm (jusqu'à 40–50 % en passant à 80–90 cm sur porte-greffe très vigoureux).
 - **Taille minimale sur tomates cerises** : les tomates cerises (*Miel du Mexique*, *Sungold*, *Black Cherry*) supportent très bien 3 à 4 tiges montées en cage grillagée si elles disposent d'un mètre carré aéré et ensoleillé.
 
-{{schema:conduite-tomate-architectures}}
+:::cartes id=conduite-tomate-architectures cols=3
+@titre Conduite de la tomate : 3 architectures comparées
+@soustitre Adapter la taille et le palissage au port variétal, au climat et à la vigueur du plant (franc de pied vs greffé).
+
+---
+image: carte-tomate-1-tige.webp
+alt: Illustration aquarelle d'un pied de tomate indéterminée conduit sur une tige verticale unique le long d'une ficelle
+badge: Précocité +10 j
+ton: forest
+titre: 1. Indéterminée sur 1 tige
+meta: 45–50 cm sur le rang · ficelle ou tuteur
+
+- **Geste** : pincer tous les gourmands axillaires dès **3–5 cm** le matin (ils cassent net) et enrouler la tige unique sur ficelle.
+- **Atouts** : **+10 jours de précocité**, gros calibre, aération maximale anti-mildiou — idéale en climat frais/océanique ou sous tunnel à forte densité.
+- **Suivi d'été** : effeuiller progressivement les **30 cm bas** sous le 1ᵉʳ bouquet mûrissant et **étêter vers le 15–20 août** à 2 feuilles au-dessus du dernier bouquet noué.
+
+---
+image: carte-tomate-2-tiges.webp
+alt: Illustration aquarelle d'un pied de tomate indéterminée conduit en Y sur deux tiges palissées sur deux ficelles en V
+badge: +30 à +40 % / pied
+ton: ochre
+titre: 2. Indéterminée sur 2 tiges (en Y)
+meta: 65–70 cm (80–90 cm greffé) · 2 ficelles en V
+
+- **Geste** : conserver uniquement le gourmand vigoureux né **juste sous le 1ᵉʳ bouquet floral** et palisser les deux bras en V.
+- **Atouts** : **+30 à +40 % de rendement/pied**, feuillage plus protecteur contre les coups de soleil en été chaud, et **−30 % de plants** à acheter ou greffer (jusqu'à −40–50 % à 80–90 cm).
+- **Obligatoire sur greffés** : canalise la vigueur du porte-greffe *(laisser le point de greffe 3–5 cm au-dessus du sol)*.
+
+---
+image: carte-tomate-determinee.webp
+alt: Illustration aquarelle d'une tomate à port déterminé buissonnant compact soutenue dans une cage circulaire sans taille
+badge: Zéro taille
+ton: terracotta
+titre: 3. Port déterminé en cage
+meta: Buisson compact · récolte groupée 4–6 sem.
+
+- **Geste** : **ne jamais tailler** les gourmands — chaque rameau s'arrête naturellement sur un bouquet floral, tailler amputerait la récolte.
+- **Support** : une simple **cage grillagée** ou 3–4 piquets reliés soutient les branches chargées hors du sol humide.
+- **Tomates cerises** : même à port indéterminé (*Sungold*, *Miel du Mexique*), elles supportent bien **3 à 4 tiges en cage** si elles disposent d'1 m² aéré.
+
+===
+**Règle commune** : ne dénudez **jamais** totalement les grappes au soleil — les feuilles adjacentes alimentent les fruits en sucres et préviennent les brûlures solaires.
+:::
 
 :::retenir L'étêtage de fin d'été : un geste méconnu qui fait gagner des kilos de fruits mûrs
 En climat tempéré ou continental, toute fleur de tomate ouverte après le **15–20 août** n'aura plus assez de degrés-jours pour mûrir avant les gelées d'octobre. **Pincez la tête de la tige principale deux feuilles au-dessus du dernier bouquet déjà noué** fin août : toute la sève élaborée se concentre sur le grossissement et la teneur en sucre des derniers fruits !

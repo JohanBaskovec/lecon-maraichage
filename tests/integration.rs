@@ -78,7 +78,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(html.contains("application/ld+json"));
     assert!(html.contains("/manifest.webmanifest"));
     assert!(html.contains("Aller au contenu principal"));
-    assert!(html.contains("121 chapitres complets"));
+    assert!(html.contains("131 chapitres complets"));
     assert!(html.contains("<script type=\"importmap\">"));
     assert!(html.contains("href=\"/ce-mois\""));
     assert!(html.contains("href=\"/premiers-gestes\""));
@@ -207,7 +207,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "tuteurage-taille-irrigation",
             "atelier-taille",
-            "data-diagram-id=\"taille-et-irrigation\"",
+            "data-cards-id=\"taille-et-irrigation\"",
             "tuteurage-taille-tomate.webp",
             "widget-taille.js",
         ),
@@ -249,7 +249,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "mottes-pressees-et-pepiniere",
             "simulateur-mottes",
-            "data-diagram-id=\"motte-pressee-air-pruning\"",
+            "data-cards-id=\"motte-pressee-air-pruning\"",
             "presse-mottes-semis.webp",
             "widget-mottes.js",
         ),
@@ -270,7 +270,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "aleas-climatiques-resilience",
             "atelier-climat",
-            "data-diagram-id=\"reflexes-aleas\"",
+            "data-cards-id=\"reflexes-aleas\"",
             "voile-ombrage-canicule.webp",
             "widget-climat.js",
         ),
@@ -312,14 +312,14 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         (
             "compostage-avance-brf-bokashi",
             "atelier-compost-pro",
-            "data-diagram-id=\"voies-compostage\"",
+            "data-cards-id=\"voies-compostage\"",
             "bokashi-lombricompost-brf.webp",
             "widget-compost-pro.js",
         ),
         (
             "rehabiliter-sols-difficiles",
             "atelier-sols-difficiles",
-            "data-diagram-id=\"sols-difficiles\"",
+            "data-cards-id=\"sols-difficiles\"",
             "sol-remblai-renaissance.webp",
             "widget-sols-difficiles.js",
         ),
@@ -1018,6 +1018,76 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
             "premiers-secours-trousse-rurale.webp",
             "widget-premiers-secours.js",
         ),
+        (
+            "viticulture-bio-vigne-vinification",
+            "atelier-vigne-vinification",
+            "data-diagram-id=\"taille-guyot-royat-vinification\"",
+            "vigne-bio-taille-vendange.webp",
+            "widget-vigne-vinification.js",
+        ),
+        (
+            "jardin-foret-pepiniere-arbres-stratification",
+            "atelier-jardin-foret",
+            "data-diagram-id=\"jardin-foret-strates-cepee\"",
+            "jardin-foret-sept-strates.webp",
+            "widget-jardin-foret.js",
+        ),
+        (
+            "clotures-electriques-terrassement-chemins",
+            "atelier-clotures-terrain",
+            "data-diagram-id=\"cloture-electrique-prise-terre\"",
+            "cloture-electrique-piquet-angle.webp",
+            "widget-clotures-terrain.js",
+        ),
+        (
+            "reproduction-elevage-couvaison-essaimage",
+            "atelier-reproduction-elevage",
+            "data-diagram-id=\"couvaison-mirage-colostrum-essaim\"",
+            "reproduction-couvaison-essaim.webp",
+            "widget-reproduction-elevage.js",
+        ),
+        (
+            "champignons-sauvages-securite-mycologique",
+            "atelier-champignons-sauvages",
+            "data-diagram-id=\"champignons-surs-vs-mortels\"",
+            "champignons-sauvages-anatomie.webp",
+            "widget-champignons-sauvages.js",
+        ),
+        (
+            "distillation-hydrolats-seves-sucres-sel",
+            "atelier-hydrolats-seves",
+            "data-diagram-id=\"distillation-hydrolat-seves-sel\"",
+            "alambic-hydrolat-seve-bouleau.webp",
+            "widget-hydrolats-seves.js",
+        ),
+        (
+            "couture-utilitaire-reparation-cuir-textiles",
+            "atelier-couture-cuir",
+            "data-diagram-id=\"points-couture-toile-ciree\"",
+            "couture-utilitaire-cuir-toile-ciree.webp",
+            "widget-couture-cuir.js",
+        ),
+        (
+            "phytoepuration-habitat-eaux-grises-spanc",
+            "atelier-phytoepuration-maison",
+            "data-diagram-id=\"filtre-plante-roseaux-habitat\"",
+            "phytoepuration-habitat-roseaux.webp",
+            "widget-phytoepuration-maison.js",
+        ),
+        (
+            "resilience-coupures-crise-radio-autonomie",
+            "atelier-resilience-crise",
+            "data-diagram-id=\"plan-autonomie-coupure-72h-15j\"",
+            "resilience-crise-radio-kit72h.webp",
+            "widget-resilience-crise.js",
+        ),
+        (
+            "vie-collective-ecolieux-gouvernance-partage",
+            "atelier-vie-collective",
+            "data-diagram-id=\"gouvernance-ecolieu-mutualisation\"",
+            "vie-collective-ecolieu-atelier.webp",
+            "widget-vie-collective.js",
+        ),
     ];
     for (slug, widget_id, diagram_attr, plate, script_name) in m22_25_chapters {
         let res = app
@@ -1054,11 +1124,11 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
 
     // Glossary, crops, diagnostics, calendar & sheets integrity loaded from TOML
     let catalog = CourseCatalog::load().expect("catalog");
-    assert!(catalog.glossary.len() >= 490);
+    assert!(catalog.glossary.len() >= 520);
     assert_eq!(catalog.crops.len(), 60);
     assert_eq!(catalog.diagnostics_cases.len(), 56);
     assert_eq!(catalog.calendar_months.len(), 12);
-    assert_eq!(catalog.sheets.len(), 22);
+    assert_eq!(catalog.sheets.len(), 24);
     assert_eq!(catalog.climates.len(), 4);
     let mut seen_slugs = HashSet::new();
     for entry in &catalog.glossary {
@@ -1232,6 +1302,8 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(sheets.contains("id=\"fiche-12\""));
     assert!(sheets.contains("id=\"fiche-22\""));
     assert!(sheets.contains("data-print-sheet=\"fiche-22\""));
+    assert!(sheets.contains("id=\"fiche-24\""));
+    assert!(sheets.contains("data-print-sheet=\"fiche-24\""));
     assert!(sheets.contains("id=\"print-sheets-btn\""));
     assert!(!sheets.contains("onclick="));
 
@@ -1487,6 +1559,11 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(sci_html.contains("/static/img/science-capillarite-osmose.webp?v="));
     assert!(sci_html.contains("/static/img/schema-unites-jardinier.webp?v="));
     assert!(sci_html.contains("id=\"unites-conversions\""));
+    assert!(sci_html.contains("id=\"cat-energie-habitat\""));
+    assert!(sci_html.contains("/static/img/science-electricite-energie.webp?v="));
+    assert!(sci_html.contains("/static/img/science-thermique-paroi.webp?v="));
+    assert!(sci_html.contains("/static/img/science-calories-alimentation.webp?v="));
+    assert!(sci_html.contains("/static/img/science-conservation-ph-aw.webp?v="));
     assert!(sci_html.contains("glossary-inline-term"));
     assert!(sci_html.contains("data-ref-slug=\"ion\""));
     assert!(sci_html.contains("data-ref-slug=\"mineral\""));
@@ -1972,9 +2049,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (852 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (1009 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 852, "expected 852 botanical WebP plates");
+    assert_eq!(all_webps.len(), 1009, "expected 1009 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
@@ -2348,7 +2425,7 @@ async fn auth_account_session_rotation_and_progress_sync_flow() {
     let dash = body_text(res).await;
     assert!(dash.contains("Bonjour Camille Jardin"));
     assert!(dash.contains("Atelier pratique"));
-    assert!(dash.contains("2 / 121"));
+    assert!(dash.contains("2 / 131"));
     assert!(dash.contains("5 / 5"));
     assert!(dash.contains("Mon Potager"));
     assert!(dash.contains("id=\"revision-bank\""));
@@ -2997,7 +3074,7 @@ async fn recovery_code_missions_and_challenge_flow() {
         .unwrap(),
     )
     .await;
-    assert!(dash_html.contains("1 / 121"));
+    assert!(dash_html.contains("1 / 131"));
     assert!(dash_html.contains("89 / 100"));
 }
 
@@ -3272,7 +3349,7 @@ async fn new_directory_pages_cycles_nav_and_companion_matrix() {
         .unwrap();
     assert_eq!(ateliers_res.status(), StatusCode::OK);
     let ateliers_html = body_text(ateliers_res).await;
-    assert!(ateliers_html.contains("Les 130 ateliers"));
+    assert!(ateliers_html.contains("Les 140 ateliers"));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-demarrage\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-autopsie-semis\""));
     assert!(ateliers_html.contains("data-exercise-id=\"atelier-plants-recolte\""));

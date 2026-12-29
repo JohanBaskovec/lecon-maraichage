@@ -37,6 +37,30 @@ const SOILS = {
   sableux: { label: "Sol sableux (filtrant & rapide)", soilBonus: -4, waterBonus: -6 },
 };
 
+const SCENARIOS = {
+  potager: {
+    label: "Potager — 4 planches permanentes (12,8 m²)",
+    shortLabel: "Potager 4 planches",
+    desc: "Vous disposez de <strong>4 planches permanentes (12,8 m²)</strong>, d'un cabanon et de vos six outils manuels. Prenez une décision par mois et voyez comment réagissent votre sol, votre eau, vos auxiliaires et votre panier.",
+    cover: "/static/img/chronique-quatre-planches.webp",
+    coverAlt: "Quatre planches permanentes en plein été",
+    harvestMax: 55,
+    harvestLow: 38,
+    summaryUnit: "de légumes bio sur vos 4 planches",
+  },
+  microferme: {
+    label: "Micro-ferme autonome — Potager, verger, élevage, eau & énergie",
+    shortLabel: "Micro-ferme autonome",
+    desc: "Pilotez une <strong>micro-ferme autonome complète</strong> de janvier à décembre : verger &amp; vigne PIWI, basse-cour &amp; ruches, potager vivrier, clôtures, bois de chauffe, phytoépuration, solaire autonome, conserves sûres et résilience hivernale.",
+    cover: "/static/img/verger-potager-bande-fleurie.webp",
+    coverAlt: "Micro-ferme autonome combinant verger, potager et haies nourricières",
+    harvestMax: 72.5,
+    harvestLow: 48,
+    summaryUnit: "de productions vivrières (potager, verger, œufs, miel & réserves)",
+  },
+};
+
+
 function clamp(v, min, max) {
   return Math.max(min, Math.min(max, v));
 }
@@ -421,6 +445,402 @@ function buildTurns(climateKey, soilKey, seedRoll) {
   ];
 }
 
+// Scénario 2 du simulateur 12 mois : « 12 mois en micro-ferme autonome »
+// Même signature et même structure de retour que buildTurns(climateKey, soilKey, seedRoll)
+// dans static/js/page-challenge.js (choix index 0 = meilleur choix avant mélange shuffleArray).
+
+function buildFarmTurns(climateKey, soilKey, seedRoll) {
+  const isArgile = soilKey === "argileux";
+  const isSable = soilKey === "sableux";
+  const isMed = climateKey === "mediterraneen";
+  const isCont = climateKey === "continental";
+  const isOcean = climateKey === "oceanique";
+  const frostOrStorm = seedRoll % 2 === 0;
+
+  return [
+    {
+      month: "Janvier",
+      season: "Hiver",
+      image: "/static/img/foret-trognes-taillis-piquets.webp",
+      title: "Taille d'hiver du verger & bois de chauffe hors sève",
+      event: isCont
+        ? "Le thermomètre affiche −6 °C le matin et le bois de chauffage fond vite. Vos pommiers et votre taillis de châtaigniers attendent l'entretien hivernal."
+        : "Vos pommiers sont au repos végétatif et vous devez sécuriser 4 stères de bois de chauffe + des piquets durables pour vos clôtures.",
+      choices: [
+        {
+          label:
+            "Attendre une journée hors gel pour tailler en douceur les pommiers (bois mort + éclaircie aérée), prélever 4 greffons dormants au sable frais et couper le bois en taillis hors sève (séchage 2 ans sous chapeau)",
+          effects: { soil: 5, water: 2, bio: 6, harvest: 2.5 },
+          lesson:
+            "Démarrage de pro (Ch. 16.3, 16.4 & 24.1) : la taille des pépins hors gel cicatrise proprement sans geler les tissus, et le bois coupé hors sève puis séché 2 ans (< 20 % HR) chauffe deux fois mieux sans encrasser le conduit.",
+        },
+        {
+          label:
+            "Rabattre sévèrement tous les pommiers ET les cerisiers à −5 °C pour les rajeunir vite, puis brûler immédiatement les bûches fraîchement coupées",
+          effects: { soil: -2, water: 0, bio: -4, harvest: -1 },
+          lesson:
+            "Triple erreur (Ch. 16.3 & 26.2) : tailler en plein gel nécrose le cambium, les fruitiers à noyaux (cerisier) se taillent en vert en été contre la gommose, et le bois vert (> 40 % HR) goudronne le conduit avec un rendement désastreux.",
+        },
+        {
+          label:
+            "Couper à blanc toute la haie bocagère et laisser les pommiers envahis de vieux bois mort et de momies sèches",
+          effects: { soil: -5, water: -4, bio: -10, harvest: 0 },
+          lesson:
+            "Raser la haie supprime brise-vent et auxiliaires (Ch. 15.3 & 24.3), et laisser les momies dans les branches relance la moniliose dès le printemps (Ch. 16.5).",
+        },
+      ],
+    },
+    {
+      month: "Février",
+      season: "Fin d'hiver",
+      image: "/static/img/plantation-arbre-racines-nues.webp",
+      title: "Plantation de fruitiers racines nues & préparation des clôtures",
+      event: isArgile
+        ? "Vos 4 jeunes pommiers et 2 ceps de vigne PIWI arrivent en racines nues, mais votre sol argileux reste lourd après les pluies d'hiver."
+        : "Vos 4 jeunes arbres fruitiers et 2 ceps de vigne PIWI arrivent en racines nues ; il faut aussi clôturer le futur parc de la basse-cour.",
+      choices: [
+        {
+          label: isArgile
+            ? "Attendre le ressuyage, planter sur petite butte drainante après pralinage (point de greffe 5 cm au-dessus du sol) + poser des jambes de force aux angles et 3 piquets de terre pour la clôture"
+            : "Habiller et praliner les racines, planter hors gel avec le point de greffe bien dégagé au-dessus du sol + ancrer les jambes de force et 3 piquets de terre pour la clôture électrique",
+          effects: { soil: 6, water: 4, bio: 5, harvest: 3 },
+          lesson:
+            "Impeccable (Ch. 16.2, 16.7 & 24.5) : un point de greffe enterré affranchit le greffon (l'arbre perd la vigueur maîtrisée du porte-greffe !), et une bonne prise de terre garantit 90 % de l'efficacité de la clôture.",
+        },
+        {
+          label:
+            "Planter profond jusqu'à enterrer le bourrelet de greffe pour mieux tenir l'arbre au vent, et planter un seul piquet rouillé de 40 cm pour la terre de l'électrificateur",
+          effects: { soil: -3, water: -2, bio: -1, harvest: 0.5 },
+          lesson:
+            "Piège classique (Ch. 16.2 & 24.5) : enterrer la greffe provoque l'affranchissement et la pourriture du collet, et une prise de terre courte ou rouillée rend la clôture presque inopérante.",
+        },
+        {
+          label:
+            "Laisser les racines nues à l'air libre 3 jours au soleil avant de les enfouir dans une boue collante avec 10 kg de fumier frais au fond du trou",
+          effects: { soil: -6, water: -2, bio: -3, harvest: -1 },
+          lesson:
+            "Les radicelles sèchent en quelques heures à l'air libre et le fumier frais au fond du trou fermente en anaérobiose en brûlant les racines (Ch. 16.2 & 25.1).",
+        },
+      ],
+    },
+    {
+      month: "Mars",
+      season: "Début de printemps",
+      image: "/static/img/taille-fruitiere-bourgeons.webp",
+      title: "Cloque du pêcher, taille Guyot de la vigne & semis vivriers",
+      event:
+        "Les bourgeons des pêchers gonflent avec la douceur humide, vos vignes PIWI doivent être taillées et la planche vivrière est prête pour lentilles et pois chiches.",
+      choices: [
+        {
+          label:
+            "Tailler la vigne tard (Guyot simple : 1 baguette + 1 courson) pour décaler le débourrement, protéger le pêcher au stade bourgeon gonflé avant l'éclatement et semer lentilles + engrais vert sur sol ressuyé",
+          effects: { soil: 8, water: 3, bio: 5, harvest: 5 },
+          lesson:
+            "Synchronisation parfaite (Ch. 16.5, 16.7 & 17.3) : contre la cloque du pêcher, seule l'intervention préventive avant l'ouverture des feuilles est efficace ; la taille tardive de la vigne réduit aussi le risque de gel printanier.",
+        },
+        {
+          label:
+            "Attendre fin avril que les feuilles du pêcher soient toutes boursouflées et rouges pour pulvériser trois doses successives de bouillie bordelaise",
+          effects: { soil: -8, water: -2, bio: -10, harvest: 1 },
+          lesson:
+            "Inutile et polluant (Ch. 16.5) : une fois la feuille infectée par la cloque, le cuivre ne guérit plus rien et s'accumule durablement dans la vie microbienne du sol !",
+        },
+        {
+          label:
+            "Passer le motoculteur profond sur toute la parcelle vivrière encore humide et supprimer tous les coursons de rappel sur la vigne",
+          effects: { soil: -11, water: -5, bio: -6, harvest: 0.5 },
+          lesson:
+            "Le motoculteur en sol humide crée une semelle de labour imperméable (Ch. 1.2 & 12.1), et supprimer le courson à 2 yeux empêche de renouveler la baguette fruitière l'an prochain (Ch. 16.7).",
+        },
+      ],
+    },
+    {
+      month: "Avril",
+      season: "Printemps",
+      image: "/static/img/poulailler-bioclimatique-hygiene.webp",
+      title: "Couvaison à la basse-cour, faux-semis & vigilance gelée fruitière",
+      event: frostOrStorm
+        ? "Une gelée tardive (−2 °C) menace les fleurs d'abricotiers et de jeunes plants ; au poulailler, votre poule rousse couve 9 œufs depuis 7 jours."
+        : "Votre poule couve 9 œufs depuis 7 jours, les adventices lèvent sur les futures planches de carottes et les premiers pucerons arrivent au verger.",
+      choices: [
+        {
+          label:
+            "Mirer les œufs à la lampe LED à J7 (retirer les œufs clairs), pailler l'abri ventilé sans courants d'air, pratiquer le faux-semis au potager et poser un voile P17 sur les jeunes plants/fruitiers nains",
+          effects: { soil: 6, water: 3, bio: 7, harvest: 5.5 },
+          lesson:
+            "Maîtrise multi-ateliers (Ch. 3.3, 10.2 & 25.9) : le mirage à J7 évite qu'un œuf clair ou mort n'explose et ne contamine la couvée, tandis que faux-semis et P17 sécurisent le printemps.",
+        },
+        {
+          label:
+            "Ne jamais mirer les œufs, fermer hermétiquement toutes les aérations du poulailler « pour garder le chaud » et désherber au désherbant total autour des fruitiers",
+          effects: { soil: -6, water: -2, bio: -12, harvest: 1.5 },
+          lesson:
+            "Un poulailler non ventilé accumule ammoniac et humidité (maladies respiratoires, Ch. 25.2 & 25.7), et les herbicides détruisent les mycorhizes du verger (Ch. 16.2).",
+        },
+        {
+          label:
+            "Lâcher les 8 poules directement dans le potager fraîchement semé de carottes et salades pour « manger les limaces »",
+          effects: { soil: -2, water: 0, bio: 1, harvest: -1.5 },
+          lesson:
+            "Les poules grattent tous les semis fins en 10 minutes ! On les cantonne aux planches en repos d'hiver ou sous le verger via un tracteur à poules mobile (Ch. 25.2).",
+        },
+      ],
+    },
+    {
+      month: "Mai",
+      season: "Plein printemps",
+      image: "/static/img/apiculture-ruche-produits-potager.webp",
+      title: "Fièvre d'essaimage au rucher & semis vivriers de chaleur",
+      event:
+        "Vos deux ruches Dadant débordent d'abeilles et vous repérez 6 cellules royales en bas de cadres. En parallèle, le sol atteint 15 °C pour maïs grain, tournesol, haricots secs et tomates.",
+      choices: [
+        {
+          label:
+            "Réaliser une division préventive en ruchette (cadres de couvain + provisions + cellule royale) ou donner de l'espace par une hausse, éclaircir les jeunes pommes et semer maïs/haricots secs/tournesol + pailler 10 cm",
+          effects: { soil: 6, water: 7, bio: 10, harvest: 7 },
+          lesson:
+            "Excellente conduite (Ch. 16.3, 17.2 & 25.9) : anticiper l'essaimage renouvelle votre cheptel sans perdre la miellée, l'éclaircissage supprime l'alternance fruitière et les cultures vivrières de mai démarrent vite en sol chaud.",
+        },
+        {
+          label:
+            "Détruire toutes les cellules royales sans agrandir la ruche, puis pulvériser un insecticide au jardin en pleine floraison du trèfle",
+          effects: { soil: 0, water: -2, bio: -18, harvest: 2.5 },
+          lesson:
+            "Catastrophe apicole (Ch. 7.1 & 25.5) : écraser les cellules sans donner d'espace ne stoppe pas l'essaimage, et tout insecticide en période de butinage décime vos abeilles et pollinisateurs sauvages !",
+        },
+        {
+          label:
+            "Semer le maïs grain sur un seul rang isolé de 10 m et laisser 5 pommes serrées par bouquet sur les jeunes pommiers",
+          effects: { soil: 0, water: -2, bio: 0, harvest: 2 },
+          lesson:
+            "Le maïs se pollinise par le vent et doit se semer en bloc (≥ 4 rangs) pour bien remplir les épis (Ch. 17.2), et des bouquets non éclaircis cassent les branches et épuisent l'arbre (Ch. 16.3).",
+        },
+      ],
+    },
+    {
+      month: "Juin",
+      season: "Début d'été",
+      image: "/static/img/sante-verger-maladies-pieges.webp",
+      title: "Carpocapse au verger, poux rouges au poulailler & fauchage du foin",
+      event:
+        "Les premières petites pommes chutent véreuses (carpocapse), vous observez des grappes gris-rouge sous les perchoirs du poulailler le soir, et la prairie est prête à faucher.",
+      choices: [
+        {
+          label:
+            "Ramasser les fruits véreux tombés + poser des bandes pièges en carton ondulé sur les troncs, traiter les recoins du poulailler (nettoyage thermique + terre de diatomée + perchoirs isolés) et sécher le foin à < 15 % HR avant stockage",
+          effects: { soil: 5, water: 5, bio: 9, harvest: 7.5 },
+          lesson:
+            "Trois réflexes sanitaires décisifs (Ch. 16.5, 24.3 & 25.7) : les bandes pièges brisent le cycle du carpocapse, traquer les poux rouges dans leurs caches nocturnes sauve les poules de l'anémie, et un foin sec évite tout risque d'auto-combustion.",
+        },
+        {
+          label:
+            "Rentrer le foin encore légèrement vert et humide en gros tas serré dans la grange avant l'orage, et ignorer les taches grisâtres sous les perchoirs",
+          effects: { soil: 0, water: 0, bio: -8, harvest: 2 },
+          lesson:
+            "Double danger grave (Ch. 24.3 & 25.7) : un foin stocké à > 20 % d'humidité fermente jusqu'à 70–80 °C et peut déclencher un incendie de grange, tandis que les poux rouges épuisent et tuent les poules en quelques semaines.",
+        },
+        {
+          label:
+            "Laisser les fruits véreux pourrir au pied des pommiers pour « faire de l'engrais » et faucher la prairie en plein midi sous 30 °C avec une faux émoussée",
+          effects: { soil: -1, water: -2, bio: -5, harvest: 2.5 },
+          lesson:
+            "Les fruits véreux au sol relâchent la génération suivante de carpocapse (Ch. 16.5), et la faux se bat à l'enclumette puis coupe net à la rosée du matin (Ch. 24.3).",
+        },
+      ],
+    },
+    {
+      month: "Juillet",
+      season: "Plein été",
+      image: "/static/img/autonomie-solaire-eau-maison.webp",
+      title: isMed
+        ? "Canicule (39 °C), pompe solaire 12 V & survie de la basse-cour"
+        : "Pic d'été : autonomie eau, pompe solaire 12 V & conduite des cultures",
+      event: isSable
+        ? "Votre sol sableux sèche à vue d'œil. Vous devez raccorder une pompe 12 V (600 W sur 10 m) sur votre batterie solaire et sécuriser eau + ombre pour potager et volailles."
+        : "Vague de chaleur estivale ! Votre pompe solaire 12 V (600 W à 8 m de la batterie) doit alimenter la cuve tampon ; les poules halètent et les légumes-fruits réclament un arrosage précis.",
+      choices: [
+        {
+          label:
+            "Câbler la pompe en forte section cuivre (50 A en 12 V → chute < 3 % + fusible au + batterie), arroser profond tôt le matin au pied sur 12 cm de paillis + oyas et garantir ombre dense + eau fraîche 2×/jour aux volailles",
+          effects: { soil: 7, water: 12, bio: 6, harvest: 9 },
+          lesson:
+            "Physique et agronomie réunies (Ch. 6.1, 25.2 & 30.1) : P = U × I implique 50 A pour 600 W en 12 V (un fil trop fin chauffe et fait décrocher la pompe), et paillis + arrosage matinal profond divisent par deux la consommation d'eau.",
+        },
+        {
+          label:
+            "Brancher la pompe 12 V de 600 W avec une vieille rallonge 1,5 mm² sans fusible et arroser tout le potager au jet à 14 h en plein soleil",
+          effects: { soil: -4, water: -15, bio: -3, harvest: 3.5 },
+          lesson:
+            "Risque d'incendie électrique + gaspillage d'eau (Ch. 30.1 & 6.1) : 50 A dans du 1,5 mm² fait fondre l'isolant (chute de tension énorme et échauffement R × I²), et arroser à 14 h évapore la moitié de l'eau.",
+        },
+        {
+          label:
+            "Laisser la cuve d'eau des poules en plein soleil toute la semaine et dénuder les grappes de tomates pour accélérer le mûrissement",
+          effects: { soil: -2, water: -6, bio: -6, harvest: 3 },
+          lesson:
+            "Des poules sans ombre ni eau fraîche meurent vite de coup de chaleur (Ch. 25.2), et dénuder les tomates cause des brûlures solaires et coupe leur apport en sucres (Ch. 6.2).",
+        },
+      ],
+    },
+    {
+      month: "Août",
+      season: "Fin d'été",
+      image: "/static/img/cereales-moisson-vannage.webp",
+      title: "Moisson du blé, traitement anti-Varroa & semis d'hiver",
+      event: isOcean
+        ? "Entre deux averses, le blé est mûr, les hausses de miel viennent d'être retirées et le comptage sur lange graissé révèle 4 varroas/jour !"
+        : "Votre parcelle de blé/sarrasin est dorée à point, vous venez de récolter les hausses de miel, et le suivi sur lange graissé montre un pic de Varroa.",
+      choices: [
+        {
+          label:
+            "Moissonner par temps sec (grain dur à l'ongle), battre/vanner et stocker en fûts hermétiques, lancer aussitôt le traitement AMM anti-Varroa post-récolte (thymol/bandes) et semer navets/radis d'automne",
+          effects: { soil: 5, water: 4, bio: 10, harvest: 8.5 },
+          lesson:
+            "Timing vital (Ch. 17.2 & 25.7) : traiter le Varroa dès août protège les abeilles d'hiver qui doivent vivre 6 mois, et un grain rentré bien sec (< 14 % HR) se garde plusieurs années sans moisir.",
+        },
+        {
+          label:
+            "Reporter le traitement anti-Varroa à novembre « pour voir si la ruche résiste seule » et stocker le blé humide en sac plastique fermé",
+          effects: { soil: 0, water: 0, bio: -16, harvest: 1.5 },
+          lesson:
+            "Perte quasi certaine de la colonie et de la moisson (Ch. 25.7 & 17.2) : attendre novembre condamne la génération d'abeilles d'hiver, et le grain humide développe vite moisissures et mycotoxines.",
+        },
+        {
+          label:
+            "Traiter les ruches pendant que les hausses de miel à consommer sont encore posées dessus et oublier tous les semis d'automne-hiver au potager",
+          effects: { soil: -2, water: 0, bio: -4, harvest: 2 },
+          lesson:
+            "On ne traite JAMAIS contre le Varroa avec les hausses de récolte en place (contamination du miel, Ch. 25.7), et août est le mois décisif du potager d'hiver (Ch. 14.1).",
+        },
+      ],
+    },
+    {
+      month: "Septembre",
+      season: "Début d'automne",
+      image: "/static/img/conserves-sterilisation-sechage.webp",
+      title: "Conserves sûres (seuil pH 4,6), haricots secs & engrais verts",
+      event:
+        "Abondance totale : 25 kg de haricots verts, carottes, tomates et 6 kg de haricots secs ! Vous voulez tout mettre en réserve pour l'hiver sans aucun risque sanitaire.",
+      choices: [
+        {
+          label:
+            "Autoclave 116–121 °C obligatoire (ou lactofermentation/congélation) pour haricots verts et carottes (pH > 4,6), bain-marie 100 °C uniquement pour tomates acidifiées (pH < 4,6), passage 72 h au congélateur (−18 °C) pour les haricots secs anti-bruches et semis d'engrais verts",
+          effects: { soil: 8, water: 4, bio: 5, harvest: 8.5 },
+          lesson:
+            "Sécurité alimentaire exemplaire (Ch. 17.3, 23.3 & 12.1) : au-dessus de pH 4,6, les spores de Clostridium botulinum survivent à 100 °C (autoclave indispensable !) ; 48–72 h à −18 °C neutralisent les œufs de bruches dans les grains secs.",
+        },
+        {
+          label:
+            "Stériliser les bocaux de haricots verts et carottes au simple bain-marie à 100 °C pendant 1 h 30 sans acidifier, et ranger les haricots secs directement en bocal tiède",
+          effects: { soil: 0, water: 0, bio: 0, harvest: -2 },
+          lesson:
+            "DANGER BOTULIQUE MAJEUR (Ch. 23.3) : 100 °C ne détruit pas les spores botuliques en milieu peu acide (pH > 4,6) ! Et sans congélation préventive, les bruches perforent toute la récolte de haricots secs en 2 mois (Ch. 17.3).",
+        },
+        {
+          label:
+            "Tout congeler dans trois vieux congélateurs gourmands sur votre petite batterie solaire et laisser les planches libérées nues jusqu'en avril",
+          effects: { soil: -8, water: -4, bio: -4, harvest: 3 },
+          lesson:
+            "En autonomie énergétique, le froid électrique est le premier gouffre à kWh (Ch. 29.5 & 23.3) : privilégiez lactofermentation, séchage, cave fraîche et bocaux sûrs, et couvrez toujours vos planches d'engrais verts.",
+        },
+      ],
+    },
+    {
+      month: "Octobre",
+      season: "Automne",
+      image: "/static/img/pressoir-jus-cidre-fruitier.webp",
+      title: "Vendanges, pressage du jus/cidre & stockage d'automne",
+      event:
+        "Vos pommiers ploient sous les fruits, vos ceps PIWI sont mûrs et les potimarrons doivent être rentrés avant la première gelée nocturne.",
+      choices: [
+        {
+          label:
+            "Cueillir les pommes de garde sans chocs (pédoncule intact) pour le fruitier frais, presser le surplus en jus pasteurisé à 78–80 °C ou cidre, pratiquer un ouillage régulier sur le vin en dame-jeanne et affiner les courges 15 j au chaud",
+          effects: { soil: 3, water: 2, bio: 4, harvest: 9 },
+          lesson:
+            "Zéro gaspillage de la récolte (Ch. 16.6, 16.7 & 10.4) : une pasteurisation juste (78–80 °C) conserve arômes et jus 1–2 ans sans goût de cuit, et l'ouillage à ras bord empêche le vin de tourner au vinaigre.",
+        },
+        {
+          label:
+            "Faire bouillir le jus de pomme 30 minutes à gros bouillons, laisser la dame-jeanne de vin à moitié vide sous un bouchon lâche et stocker les pommes avec les pommes de terre",
+          effects: { soil: 0, water: 0, bio: 0, harvest: 2.5 },
+          lesson:
+            "Le jus bouilli perd ses arômes, l'air en dame-jeanne déclenche la piqûre acétique (Ch. 16.7), et l'éthylène dégagé par les pommes fait germer les pommes de terre prématurément (Ch. 10.4 & 16.6) !",
+        },
+        {
+          label:
+            "Secouer violemment les pommiers à la perche pour tout ramasser au sol en une heure et stocker les fruits meurtris en tas au fruitier",
+          effects: { soil: 0, water: 0, bio: -2, harvest: 1.5 },
+          lesson:
+            "Un seul fruit meurtri ou tombé pourrit en quelques jours et contamine toute la clayette : les fruits tombés vont au pressage immédiat, jamais en garde (Ch. 16.6).",
+        },
+      ],
+    },
+    {
+      month: "Novembre",
+      season: "Fin d'automne",
+      image: "/static/img/mare-naturelle-baissiere-source.webp",
+      title: "Prophylaxie verger, pépinière froide & mise hors gel eau/solaire",
+      event:
+        "Les feuilles tombent, les premiers gels arrivent. Vous préparez vos jeunes porte-greffes, vos réseaux d'eau et votre parc de batteries LiFePO₄ dans l'atelier non chauffé.",
+      choices: [
+        {
+          label:
+            "Retirer les momies de moniliose et broyer les feuilles tavelées, stratifier pépins et noyaux en sable humide grillagé dehors, vidanger/isoler les tuyaux extérieurs et placer les batteries LiFePO₄ dans un caisson isolé hors gel (> 0 °C en charge)",
+          effects: { soil: 9, water: 8, bio: 8, harvest: 3.5 },
+          lesson:
+            "Anticipation sans faille (Ch. 16.5, 16.8, 29.5 & 30.2) : charger une batterie LiFePO₄ sous 0 °C détruit irréversiblement ses cellules, la prophylaxie foliaire coupe la tavelure de 80 %, et la stratification froide lève la dormance gratuitement.",
+        },
+        {
+          label:
+            "Laisser la batterie LiFePO₄ en charge à −5 °C dans un abri ouvert, laisser les tuyaux PEHD aériens pleins d'eau et laisser les pépins de pomme au sec à 20 °C dans un tiroir",
+          effects: { soil: 0, water: -12, bio: -2, harvest: 0.5 },
+          lesson:
+            "Triple casse hivernale (Ch. 29.5, 30.2 & 16.8) : gel des conduites, dégradation irréversible du LiFePO₄ en charge négative, et dormance non levée sur pépins restés au chaud sec !",
+        },
+        {
+          label:
+            "Brûler toutes les feuilles mortes saines du jardin et vider la mare naturelle pour « nettoyer la vase » en plein automne",
+          effects: { soil: -8, water: -6, bio: -14, harvest: 0.5 },
+          lesson:
+            "Brûler des déchets verts est interdit et prive le sol d'humus, et vider une mare en automne détruit tritons, grenouilles et larves de libellules entrés en hivernage (Ch. 10.3 & 24.4).",
+        },
+      ],
+    },
+    {
+      month: "Décembre",
+      season: "Bilan & Entraide",
+      image: "/static/img/autonomie-realiste-atelier-collectif.webp",
+      title: "Hivernage apicole, bilan calorique & entraide locale",
+      event:
+        "Les colonies d'abeilles sont enfin hors couvain après trois semaines de froid. L'hiver invite à faire le bilan de votre micro-ferme : charge de travail, calories produites et projet de pressoir partagé avec trois voisins.",
+      choices: [
+        {
+          label:
+            "Appliquer le traitement hivernal AMM à l'acide oxalique hors couvain, dresser le bilan temps/calories/sol de l'année et formaliser par écrit (règles d'usage, budget, sortie) l'achat collectif du pressoir avec les voisins",
+          effects: { soil: 6, water: 4, bio: 9, harvest: 3.5 },
+          lesson:
+            "Sagesse de l'autonomie réaliste (Ch. 25.7, 17.1 & 32.2–32.3) : l'acide oxalique hors couvain élimine > 90 % des derniers varroas, et la vraie résilience repose sur des outils mutualisés avec des règles claires plutôt que l'isolement épuisant !",
+        },
+        {
+          label:
+            "Ouvrir longuement les ruches à 2 °C pour inspecter chaque cadre de fond en comble, puis vouloir devenir 100 % autonome tout seul en achetant seul tracteur, moulin, pressoir et scierie",
+          effects: { soil: 0, water: 0, bio: -12, harvest: 0.5 },
+          lesson:
+            "Ouvrir une grappe d'abeilles par grand froid peut la tuer en une heure (Ch. 25.5), et le mythe de l'autarcie solitaire mène droit au surinvestissement et à l'épuisement (Ch. 32.2).",
+        },
+        {
+          label:
+            "Lancer un achat collectif de matériel et de terrain entre amis sur une simple poignée de main, sans écrit ni clause de sortie, en promettant de tout régler « à l'amiable »",
+          effects: { soil: 2, water: 2, bio: 2, harvest: 1 },
+          lesson:
+            "Les meilleures amitiés s'abîment quand l'argent et le travail ne sont pas clarifiés avant de s'engager : statuts clairs, gouvernance par consentement et clause de sortie écrite protègent le collectif (Ch. 32.3).",
+        },
+      ],
+    },
+  ];
+}
+
 function badgeForScore(score) {
   if (score >= 85) return "Maître du Sol Vivant";
   if (score >= 70) return "Maraîcher Autonome";
@@ -428,12 +848,12 @@ function badgeForScore(score) {
   return "Première Saison d'Apprentissage";
 }
 
-function computeFinalResult(state) {
+function computeFinalResult(state, harvestMax = 55) {
   const soilScore = clamp(state.soil, 0, 100);
   const waterScore = clamp(state.water, 0, 100);
   const bioScore = clamp(state.bio, 0, 100);
   const harvestKg = Math.max(0, Number(state.harvest.toFixed(1)));
-  const harvestScore = clamp(Math.round((harvestKg / 55) * 100), 0, 100);
+  const harvestScore = clamp(Math.round((harvestKg / harvestMax) * 100), 0, 100);
 
   const totalScore = clamp(
     Math.round(soilScore * 0.3 + waterScore * 0.2 + bioScore * 0.2 + harvestScore * 0.3),
@@ -514,6 +934,7 @@ function initChallenge() {
 
   let selectedClimate = CLIMATES[localProfile?.climate_zone] ? localProfile.climate_zone : "tempere";
   let selectedSoil = SOILS[localProfile?.soil_type] ? localProfile.soil_type : "franc";
+  let selectedScenario = "potager";
 
   let phase = "setup"; // "setup" | "playing" | "summary"
   let turns = [];
@@ -529,7 +950,8 @@ function initChallenge() {
     const cl = CLIMATES[selectedClimate] || CLIMATES.tempere;
     const so = SOILS[selectedSoil] || SOILS.franc;
     const seedRoll = Math.floor(Math.random() * 1000);
-    turns = buildTurns(selectedClimate, selectedSoil, seedRoll).map((t) => ({
+    const builder = selectedScenario === "microferme" ? buildFarmTurns : buildTurns;
+    turns = builder(selectedClimate, selectedSoil, seedRoll).map((t) => ({
       ...t,
       choices: shuffleArray(t.choices.map((c, idx) => ({ ...c, good: idx === 0 }))),
     }));
@@ -556,7 +978,8 @@ function initChallenge() {
   }
 
   function renderGauges() {
-    const harvestPct = clamp(Math.round((state.harvest / 55) * 100), 0, 100);
+    const sc = SCENARIOS[selectedScenario] || SCENARIOS.potager;
+    const harvestPct = clamp(Math.round((state.harvest / sc.harvestMax) * 100), 0, 100);
     return `
       <div class="challenge-gauges" aria-label="Indicateurs du potager">
         <div class="gauge-card">
@@ -592,14 +1015,36 @@ function initChallenge() {
   }
 
   function renderSetup() {
+    const sc = SCENARIOS[selectedScenario] || SCENARIOS.potager;
     mount.innerHTML = `
       <div class="challenge-setup-card">
         <div class="challenge-setup-grid">
           <div>
-            <h2>Configurez votre parcelle de départ</h2>
-            <p>Vous disposez de <strong>4 planches permanentes (12,8 m²)</strong>, d'un cabanon et de vos six outils manuels. Prenez une décision par mois et voyez comment réagissent votre sol, votre eau, vos auxiliaires et votre panier.</p>
+            <h2>Configurez votre scénario et votre terrain</h2>
+            <div class="lab-pill-row" role="group" aria-label="Choix du scénario" style="display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0 1rem;">
+              ${Object.entries(SCENARIOS)
+                .map(
+                  ([k, v]) =>
+                    `<button type="button" class="pill-btn ${k === selectedScenario ? "is-active" : ""}" data-scenario="${k}" aria-pressed="${k === selectedScenario ? "true" : "false"}">${escapeHtml(v.shortLabel)}</button>`
+                )
+                .join("")}
+            </div>
+            <p>${sc.desc}</p>
 
             <div class="challenge-selectors">
+              <label class="lab-field">
+                <span>Scénario</span>
+                <select id="chall-scenario" class="season-select">
+                  ${Object.entries(SCENARIOS)
+                    .map(
+                      ([k, v]) =>
+                        `<option value="${k}" ${k === selectedScenario ? "selected" : ""}>${escapeHtml(
+                          v.label
+                        )}</option>`
+                    )
+                    .join("")}
+                </select>
+              </label>
               <label class="lab-field">
                 <span>Zone climatique</span>
                 <select id="chall-climate" class="season-select">
@@ -642,12 +1087,22 @@ function initChallenge() {
           </div>
 
           <figure class="plate-figure challenge-cover">
-            <img src="/static/img/chronique-quatre-planches.webp" alt="Quatre planches permanentes en plein été" loading="eager">
+            <img src="${escapeHtml(sc.cover)}" alt="${escapeHtml(sc.coverAlt)}" loading="eager">
           </figure>
         </div>
       </div>
     `;
 
+    mount.querySelectorAll("[data-scenario]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectedScenario = btn.dataset.scenario;
+        render();
+      });
+    });
+    mount.querySelector("#chall-scenario")?.addEventListener("change", (e) => {
+      selectedScenario = e.target.value;
+      render();
+    });
     mount.querySelector("#chall-climate")?.addEventListener("change", (e) => {
       selectedClimate = e.target.value;
     });
@@ -666,7 +1121,7 @@ function initChallenge() {
         <span class="challenge-month-pill">Mois ${turnIndex + 1} / 12 · <strong>${escapeHtml(
       turn.month
     )}</strong> (${escapeHtml(turn.season)})</span>
-        <span class="challenge-context-tag">${escapeHtml(CLIMATES[selectedClimate].label)} · ${escapeHtml(
+        <span class="challenge-context-tag">${escapeHtml((SCENARIOS[selectedScenario] || SCENARIOS.potager).shortLabel)} · ${escapeHtml(CLIMATES[selectedClimate].label)} · ${escapeHtml(
       SOILS[selectedSoil].label
     )}</span>
       </div>
@@ -757,7 +1212,8 @@ function initChallenge() {
         lastDelta = null;
         render();
       } else {
-        finalResult = computeFinalResult(state);
+        const scNow = SCENARIOS[selectedScenario] || SCENARIOS.potager;
+        finalResult = computeFinalResult(state, scNow.harvestMax);
         lastDelta = null;
         phase = "summary";
         saving = true;
@@ -770,6 +1226,7 @@ function initChallenge() {
   }
 
   function renderSummary() {
+    const sc = SCENARIOS[selectedScenario] || SCENARIOS.potager;
     const r = finalResult;
     const advice = [];
     if (r.soilScore < 70) {
@@ -793,7 +1250,7 @@ function initChallenge() {
         label: "Revoir Ch. 7.1 & 10.3",
       });
     }
-    if (r.harvestKg < 38) {
+    if (r.harvestKg < sc.harvestLow) {
       advice.push({
         text: "Optimiser les relais de saison et la gestion des vacances pour remplir davantage le panier",
         href: "/cours/chronique-premiere-saison",
@@ -803,7 +1260,7 @@ function initChallenge() {
 
     mount.innerHTML = `
       <section class="challenge-summary-card">
-        <p class="eyebrow">Bilan annuel • ${escapeHtml(CLIMATES[selectedClimate].label)}</p>
+        <p class="eyebrow">Bilan annuel • ${escapeHtml(sc.shortLabel)} • ${escapeHtml(CLIMATES[selectedClimate].label)}</p>
         <div class="challenge-score-hero">
           <div class="challenge-score-circle">
             <strong>${r.totalScore}</strong>
@@ -812,7 +1269,7 @@ function initChallenge() {
           <div>
             <h2>${escapeHtml(r.badge)}</h2>
             <p>
-              Vous avez récolté <strong>${r.harvestKg} kg</strong> de légumes bio sur vos 4 planches, avec un sol à <strong>${r.soilScore}/100</strong>, une autonomie hydrique à <strong>${r.waterScore}/100</strong> et une biodiversité à <strong>${r.bioScore}/100</strong>.
+              Vous avez récolté <strong>${r.harvestKg} kg</strong> ${escapeHtml(sc.summaryUnit)}, avec un sol à <strong>${r.soilScore}/100</strong>, une autonomie hydrique à <strong>${r.waterScore}/100</strong> et une biodiversité à <strong>${r.bioScore}/100</strong>.
             </p>
             <p class="plan-saved-note">
               ${
@@ -866,7 +1323,7 @@ function initChallenge() {
 
         <div class="lab-actions-row">
           <button type="button" class="btn btn-primary" id="chall-replay-btn">Rejouer une nouvelle saison</button>
-          <button type="button" class="btn btn-secondary" id="chall-reconfig-btn">Changer de climat / sol</button>
+          <button type="button" class="btn btn-secondary" id="chall-reconfig-btn">Changer de scénario / climat / sol</button>
           <a class="btn btn-secondary" href="/carnet">Retour au carnet de bord</a>
         </div>
       </section>

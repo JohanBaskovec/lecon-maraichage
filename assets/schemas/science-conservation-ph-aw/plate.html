@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1344px; height: 756px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1344px; height: 756px;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(255,253,248,0.75) 0%, transparent 65%),
+    #FAF7F0;
+}
+.art { position: absolute; mix-blend-mode: multiply; object-fit: contain; z-index: 2; pointer-events: none; }
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; z-index: 1; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <!-- Clean watercolor subjects in the 3 zones (z-index:2 + multiply pops vibrantly!) -->
+  <img class="art" src="{{IMG:lacto.webp}}"  style="left:48px;  top:278px; width:374px; height:238px;" alt="" />
+  <img class="art" src="{{IMG:bean.webp}}"   style="left:466px; top:276px; width:166px; height:228px;" alt="" />
+  <img class="art" src="{{IMG:carrot.webp}}" style="left:608px; top:284px; width:146px; height:218px;" alt="" />
+  <img class="art" src="{{IMG:ham.webp}}"    style="left:1012px; top:274px; width:236px; height:294px;" alt="" />
+
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="phBar" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#2F5938"/>
+        <stop offset="47%" stop-color="#6E9E5A"/>
+        <stop offset="52%" stop-color="#D78E39"/>
+        <stop offset="62%" stop-color="#C7543A"/>
+        <stop offset="100%" stop-color="#8B2218"/>
+      </linearGradient>
+      <linearGradient id="awBar" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#2F5938"/>
+        <stop offset="55%" stop-color="#6E9E5A"/>
+        <stop offset="72%" stop-color="#D49A3E"/>
+        <stop offset="100%" stop-color="#A63F2B"/>
+      </linearGradient>
+      <linearGradient id="steelPot" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#9CA6AE"/>
+        <stop offset="35%" stop-color="#DDE2E6"/>
+        <stop offset="75%" stop-color="#A3AEB6"/>
+        <stop offset="100%" stop-color="#76818A"/>
+      </linearGradient>
+    </defs>
+
+    <!-- TOP: pH SCALE BAR (pH 2.0 to 7.0 -> x=56 to x=896, span 840px, 168px per pH unit) -->
+    <!-- pH 4.6 -> x = 56 + (4.6 - 2.0) * 168 = 56 + 436.8 = 493 -->
+    <text x="476" y="40" text-anchor="middle" class="serif" font-size="24" font-weight="700" fill="#2D241C">Verrou 1 — L'échelle du pH &amp; le seuil botulisme (pH 4,6)</text>
+
+    <rect x="56" y="64" width="840" height="28" rx="14" fill="url(#phBar)" stroke="#4A3E32" stroke-width="1.5"/>
+
+    <!-- Ticks pH 2 to 7 -->
+    <g stroke="#2D241C" stroke-width="1.6" class="sans" font-size="13" font-weight="700" fill="#2D241C" text-anchor="middle">
+      <line x1="56" y1="92" x2="56" y2="102"/><text x="56" y="118">pH 2</text>
+      <line x1="224" y1="92" x2="224" y2="102"/><text x="224" y="118">pH 3</text>
+      <line x1="392" y1="92" x2="392" y2="102"/><text x="392" y="118">pH 4</text>
+      <line x1="560" y1="92" x2="560" y2="102"/><text x="560" y="118">pH 5</text>
+      <line x1="728" y1="92" x2="728" y2="102"/><text x="728" y="118">pH 6</text>
+      <line x1="896" y1="92" x2="896" y2="102"/><text x="896" y="118">pH 7</text>
+    </g>
+
+    <!-- Bold critical barrier at pH 4,6 (x=493) -->
+    <line x1="493" y1="54" x2="493" y2="128" stroke="#8B2218" stroke-width="4"/>
+    <rect x="376" y="128" width="234" height="36" rx="8" fill="#8B2218"/>
+    <text x="493" y="151" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="#FFFDF8">⚠ SEUIL CRITIQUE : pH 4,6</text>
+
+    <!-- Divider separating pH world (left 2 cols) from Aw world (right col) -->
+    <line x1="932" y1="24" x2="932" y2="732" stroke="#CBBBA2" stroke-width="1.8" stroke-dasharray="6 5"/>
+
+    <!-- RIGHT TOP: Verrou 2 — Activité de l'eau (Aw) -->
+    <text x="1136" y="40" text-anchor="middle" class="serif" font-size="24" font-weight="700" fill="#2D241C">Verrou 2 — Activité de l'eau (Aw)</text>
+    <rect x="962" y="64" width="348" height="28" rx="14" fill="url(#awBar)" stroke="#4A3E32" stroke-width="1.5"/>
+    <!-- Aw scale 0.50 to 1.00 (x=962 to 1310, span 348px -> 0.50 unit -> 0.70=1101, 0.90=1240) -->
+    <g stroke="#2D241C" stroke-width="1.6" class="sans" font-size="12.5" font-weight="700" fill="#2D241C" text-anchor="middle">
+      <line x1="962" y1="92" x2="962" y2="102"/><text x="968" y="118">0,50</text>
+      <line x1="1101" y1="92" x2="1101" y2="102"/><text x="1101" y="118">0,70</text>
+      <line x1="1240" y1="92" x2="1240" y2="102"/><text x="1240" y="118" fill="#8B2218">0,90</text>
+      <line x1="1310" y1="92" x2="1310" y2="102"/><text x="1302" y="118">1,00</text>
+    </g>
+    <line x1="1240" y1="54" x2="1240" y2="102" stroke="#8B2218" stroke-width="3.6"/>
+    <rect x="962" y="128" width="348" height="36" rx="8" fill="#EDF4EE" stroke="#2F5938" stroke-width="1.5"/>
+    <text x="1136" y="151" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#2F5938">Aw &lt; 0,90 : botulisme bloqué · &lt; 0,70 : sec stable</text>
+
+    <!-- =============================================================== -->
+    <!-- CARD 1 (LEFT): pH < 4,6 — ACIDE -> BAIN-MARIE 100 °C SÛR -->
+    <!-- =============================================================== -->
+    <rect x="34" y="182" width="404" height="546" rx="14" fill="#EDF4EE" fill-opacity="0.52" stroke="#2F5938" stroke-width="2"/>
+    <rect x="52" y="198" width="368" height="56" rx="9" fill="#2F5938"/>
+    <text x="236" y="222" text-anchor="middle" class="serif" font-size="20" font-weight="700" fill="#FFFDF8">Aliments acides (pH &lt; 4,6)</text>
+    <text x="236" y="244" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#E6F3E7">✓ Bain-marie 100 °C sûr (ou cru fermenté)</text>
+
+    <!-- Mini enamel pot icon + text below lacto jars -->
+    <g transform="translate(56, 530)">
+      <!-- Enamel pot vector -->
+      <rect x="8" y="28" width="76" height="54" rx="8" fill="#5A7C96" stroke="#2B3D4A" stroke-width="2"/>
+      <ellipse cx="46" cy="28" rx="38" ry="8" fill="#7EA0BA" stroke="#2B3D4A" stroke-width="1.8"/>
+      <path d="M 0 38 C -8 38, -8 50, 8 50" fill="none" stroke="#2B3D4A" stroke-width="2.4"/>
+      <path d="M 92 38 C 100 38, 100 50, 84 50" fill="none" stroke="#2B3D4A" stroke-width="2.4"/>
+      <path d="M 28 16 Q 24 6, 30 0 M 46 14 Q 42 4, 48 -2 M 64 16 Q 60 6, 66 0" fill="none" stroke="#7A8A96" stroke-width="2" stroke-linecap="round"/>
+      <text x="46" y="61" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FFFDF8">100 °C</text>
+
+      <text x="108" y="26" class="sans" font-size="14.5" font-weight="700" fill="#2F5938">Spores inactives en milieu acide</text>
+      <text x="108" y="48" class="sans" font-size="13.5" fill="#2D241C">• Lactofermentation (pH 3,5–4,2)</text>
+      <text x="108" y="68" class="sans" font-size="13.5" fill="#2D241C">• Pickles au vinaigre (≥ 5 % acétique)</text>
+      <text x="108" y="88" class="sans" font-size="13.5" fill="#2D241C">• Fruits acides &amp; tomates acidifiées</text>
+      <text x="108" y="108" class="sans" font-size="12.5" font-style="italic" fill="#5D4F42">(+ 1 c. à s. jus de citron / bocal 500 mL)</text>
+    </g>
+
+    <rect x="52" y="656" width="368" height="54" rx="8" fill="#FFFDF8" stroke="#6E9972" stroke-width="1.4"/>
+    <text x="236" y="679" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#2F5938">Clostridium botulinum NE PEUT PAS germer</text>
+    <text x="236" y="699" text-anchor="middle" class="sans" font-size="12.5" fill="#46392E">ni produire sa toxine lorsque le pH reste sous 4,6</text>
+
+    <!-- =============================================================== -->
+    <!-- CARD 2 (CENTER): pH > 4,6 — PEU ACIDE -> AUTOCLAVE 116–121 °C -->
+    <!-- =============================================================== -->
+    <rect x="458" y="182" width="448" height="546" rx="14" fill="#FDF1ED" fill-opacity="0.58" stroke="#A63F2B" stroke-width="2"/>
+    <rect x="476" y="198" width="412" height="56" rx="9" fill="#A63F2B"/>
+    <text x="682" y="222" text-anchor="middle" class="serif" font-size="20" font-weight="700" fill="#FFFDF8">Aliments peu acides (pH &gt; 4,6)</text>
+    <text x="682" y="244" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FDECE7">⚠ Autoclave 116–121 °C OBLIGATOIRE</text>
+
+    <!-- Heavy Stainless Steel Pressure Canner (Autoclave) drawn cleanly beside beans & carrots -->
+    <g transform="translate(756, 304)">
+      <!-- Body -->
+      <rect x="14" y="48" width="110" height="106" rx="10" fill="url(#steelPot)" stroke="#3D464D" stroke-width="2.2"/>
+      <!-- Clamped heavy lid -->
+      <path d="M 10 48 Q 69 26, 128 48 Z" fill="#CBD3D9" stroke="#3D464D" stroke-width="2.2"/>
+      <rect x="8" y="45" width="122" height="10" rx="4" fill="#7D8890" stroke="#3D464D" stroke-width="1.8"/>
+      <!-- Clamps -->
+      <rect x="16" y="42" width="10" height="18" rx="2" fill="#3D464D"/>
+      <rect x="112" y="42" width="10" height="18" rx="2" fill="#3D464D"/>
+      <!-- Handles -->
+      <rect x="-2" y="66" width="16" height="12" rx="4" fill="#3D464D"/>
+      <rect x="124" y="66" width="16" height="12" rx="4" fill="#3D464D"/>
+      <!-- Pressure gauge + weight -->
+      <line x1="69" y1="36" x2="69" y2="18" stroke="#3D464D" stroke-width="3"/>
+      <circle cx="69" cy="10" r="16" fill="#FFFDF8" stroke="#3D464D" stroke-width="2.2"/>
+      <path d="M 69 10 L 79 4" stroke="#A63F2B" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="69" cy="10" r="2.5" fill="#2D241C"/>
+      <rect x="94" y="24" width="14" height="14" rx="2" fill="#5D4F42" stroke="#2D241C" stroke-width="1.5"/>
+      <!-- Temp label on canner -->
+      <rect x="24" y="84" width="90" height="44" rx="6" fill="#8B2218"/>
+      <text x="69" y="103" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FFFDF8">116–121 °C</text>
+      <text x="69" y="120" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FDECE7">sous pression</text>
+    </g>
+
+    <g transform="translate(480, 526)">
+      <text x="0" y="20" class="sans" font-size="15" font-weight="700" fill="#8C3B2B">✗ 100 °C (bain-marie) NE DÉTRUIT PAS LES SPORES !</text>
+      <text x="0" y="44" class="sans" font-size="13.5" fill="#2D241C">• Haricots verts, petits pois, carottes, courges (pH 5,2–6,5)</text>
+      <text x="0" y="65" class="sans" font-size="13.5" fill="#2D241C">• Viandes, poissons, soupes, champignons, plats cuisinés</text>
+      <text x="0" y="86" class="sans" font-size="13.5" font-weight="700" fill="#2D241C">• Alternatives sûres sans autoclave : congélation (−18 °C),</text>
+      <text x="12" y="105" class="sans" font-size="13.5" font-weight="700" fill="#2F5938">lactofermentation ou séchage complet</text>
+    </g>
+
+    <rect x="476" y="656" width="412" height="54" rx="8" fill="#FFFDF8" stroke="#C97B6C" stroke-width="1.4"/>
+    <text x="682" y="679" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#8C3B2B">Toxine botulique : inodore, sans goût, mortelle</text>
+    <text x="682" y="699" text-anchor="middle" class="sans" font-size="12.5" fill="#46392E">Bocal qui fait « pschitt » à l'ouverture sans vide ou couvercle bombé = jeter !</text>
+
+    <!-- =============================================================== -->
+    <!-- CARD 3 (RIGHT): Aw < 0,90 — SÉCHAGE & SALAISON SÈCHE -->
+    <!-- =============================================================== -->
+    <rect x="954" y="182" width="356" height="546" rx="14" fill="#FBF3E2" fill-opacity="0.58" stroke="#B67A22" stroke-width="2"/>
+    <rect x="970" y="198" width="324" height="56" rx="9" fill="#B67A22"/>
+    <text x="1132" y="222" text-anchor="middle" class="serif" font-size="20" font-weight="700" fill="#FFFDF8">Retirer ou lier l'eau libre</text>
+    <text x="1132" y="244" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FFFDF8">Séchage &amp; salaison (Aw &lt; 0,90)</text>
+
+    <!-- Aw concrete benchmarks -->
+    <g transform="translate(972, 576)">
+      <text x="0" y="16" class="sans" font-size="13.5" fill="#2D241C"><tspan font-weight="700" fill="#8C3B2B">0,98</tspan> · Légumes &amp; viandes frais (périssables)</text>
+      <text x="0" y="38" class="sans" font-size="13.5" fill="#2D241C"><tspan font-weight="700" fill="#B67A22">0,88–0,90</tspan> · Salaison sèche (perte 35 % poids)</text>
+      <text x="0" y="60" class="sans" font-size="13.5" fill="#2D241C"><tspan font-weight="700" fill="#2F5938">0,75–0,82</tspan> · Confiture ≥ 55 % sucre</text>
+      <text x="0" y="82" class="sans" font-size="13.5" fill="#2D241C"><tspan font-weight="700" fill="#2F5938">&lt; 0,65</tspan> · Fruits/herbes séchés, grains secs</text>
+    </g>
+
+    <rect x="970" y="672" width="324" height="40" rx="8" fill="#FFFDF8" stroke="#C9A255" stroke-width="1.4"/>
+    <text x="1132" y="697" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#7A4F10">Sans eau libre, aucun microbe ne se multiplie</text>
+  </svg>
+</div>
+</body>
+</html>

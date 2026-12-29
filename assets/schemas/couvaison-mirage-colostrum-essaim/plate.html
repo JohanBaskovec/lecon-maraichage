@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 590px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate { position: relative; width: 1160px; height: 590px; background: #FAF7F0; }
+svg.scene { position: absolute; inset: 0; width: 1160px; height: 590px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1160" data-height="590">
+<div class="plate">
+  <svg class="scene" viewBox="0 0 1160 590" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="eggGlowJ7" cx="50%" cy="55%" r="55%">
+        <stop offset="0%" stop-color="#FDE39C"/>
+        <stop offset="65%" stop-color="#E8A955"/>
+        <stop offset="100%" stop-color="#B86B2B"/>
+      </radialGradient>
+      <radialGradient id="eggGlowJ14" cx="50%" cy="40%" r="58%">
+        <stop offset="0%" stop-color="#F7DC94"/>
+        <stop offset="48%" stop-color="#9E5E36"/>
+        <stop offset="100%" stop-color="#4A2E1E"/>
+      </radialGradient>
+      <radialGradient id="eggClear" cx="50%" cy="52%" r="55%">
+        <stop offset="0%" stop-color="#FFF5CC"/>
+        <stop offset="75%" stop-color="#F3D68A"/>
+        <stop offset="100%" stop-color="#D7AE5E"/>
+      </radialGradient>
+      <linearGradient id="woodFrame" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#DFC496"/>
+        <stop offset="100%" stop-color="#B6915E"/>
+      </linearGradient>
+      <linearGradient id="waxComb" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#F4D37B"/>
+        <stop offset="55%" stop-color="#DFA546"/>
+        <stop offset="100%" stop-color="#B97B27"/>
+      </linearGradient>
+      <pattern id="hexComb" width="12" height="10.4" patternUnits="userSpaceOnUse">
+        <path d="M 3 0 L 9 0 L 12 5.2 L 9 10.4 L 3 10.4 L 0 5.2 Z" fill="none" stroke="#8C591A" stroke-width="0.65" opacity="0.45"/>
+      </pattern>
+    </defs>
+
+    <!-- Subtle vertical dividers separating the 3 livestock domains -->
+    <line x1="382" y1="16" x2="382" y2="574" stroke="#D2C6B2" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <line x1="774" y1="16" x2="774" y2="574" stroke="#D2C6B2" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+    <!-- =============================================================== -->
+    <!-- PANEL 1 : INCUBATION & MIRAGE (J7 / J14 vs CLAIR / ANNEAU ROUGE) -->
+    <!-- =============================================================== -->
+    <!-- Top label -->
+    <rect x="16" y="14" width="350" height="46" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.6"/>
+    <text x="191" y="34" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#26482B">Mirage LED · 37,7 °C · 45–50 % HR</text>
+    <text x="191" y="52" text-anchor="middle" class="sans" font-size="12.5" fill="#2F5938">Poule 21 j · retournement 3–5×/j</text>
+
+    <!-- Egg 1: J7 Living embryo (spider web vessels) -->
+    <g transform="translate(108,186)">
+      <!-- Subtle dark candling backdrop oval -->
+      <ellipse cx="0" cy="4" rx="68" ry="86" fill="#3B2E26" opacity="0.12"/>
+      <!-- Egg shape (blunt end UP) -->
+      <path d="M 0 -76 C 44 -76 58 -24 54 18 C 50 58 26 78 0 78 C -26 78 -50 58 -54 18 C -58 -24 -44 -76 0 -76 Z" fill="url(#eggGlowJ7)" stroke="#2D241C" stroke-width="2"/>
+      <!-- Air cell (chambre à air) at blunt top -->
+      <path d="M -32 -52 Q 0 -38 32 -52 C 24 -68 12 -75 0 -75 C -12 -75 -24 -68 -32 -52 Z" fill="#FFF9E6" opacity="0.82" stroke="#8C6D46" stroke-width="1" stroke-dasharray="3 2"/>
+      <!-- Spider-web blood vessels radiating from embryo -->
+      <g stroke="#9E2A1E" stroke-width="1.6" fill="none" stroke-linecap="round">
+        <path d="M -2 -2 Q -22 -14 -38 -4 M -22 -14 Q -28 -26 -22 -34"/>
+        <path d="M -2 -2 Q 20 -18 38 -8 M 20 -18 Q 26 -30 18 -38"/>
+        <path d="M -2 -2 Q -26 14 -40 30 M -20 12 Q -14 28 -22 44"/>
+        <path d="M -2 -2 Q 24 12 40 28 M 18 14 Q 24 34 12 48"/>
+        <path d="M -2 -2 Q 2 24 -4 52"/>
+      </g>
+      <!-- Tiny dark mobile embryo dot -->
+      <ellipse cx="-2" cy="-2" rx="6.5" ry="5" fill="#4B1914"/>
+      <circle cx="-4" cy="-3" r="2" fill="#1F0A08"/>
+    </g>
+    <rect x="30" y="274" width="156" height="42" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.5"/>
+    <text x="108" y="293" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">✓ J7 : Vivant</text>
+    <text x="108" y="309" text-anchor="middle" class="sans" font-size="12" fill="#2F5938">Toile d'araignée</text>
+
+    <!-- Egg 2: J14 Developed dark mass + large air sac -->
+    <g transform="translate(278,186)">
+      <ellipse cx="0" cy="4" rx="64" ry="82" fill="#3B2E26" opacity="0.12"/>
+      <path d="M 0 -74 C 42 -74 55 -22 52 18 C 48 56 24 76 0 76 C -24 76 -48 56 -52 18 C -55 -22 -42 -74 0 -74 Z" fill="url(#eggGlowJ14)" stroke="#2D241C" stroke-width="2"/>
+      <!-- Large expanded air sac -->
+      <path d="M -39 -36 Q 0 -22 39 -36 C 32 -60 16 -73 0 -73 C -16 -73 -32 -60 -39 -36 Z" fill="#FFF9E6" opacity="0.9" stroke="#8C6D46" stroke-width="1.1"/>
+      <!-- Dark embryo silhouette filling lower 2/3 -->
+      <path d="M -44 6 C -42 46 -22 72 0 72 C 22 72 42 46 44 6 Q 16 -12 -14 -8 Q -38 -6 -44 6 Z" fill="#3A2216" opacity="0.78"/>
+    </g>
+    <rect x="202" y="274" width="156" height="42" rx="7" fill="#EDF3EC" stroke="#4B7650" stroke-width="1.5"/>
+    <text x="280" y="293" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">✓ J14 : Plein</text>
+    <text x="280" y="309" text-anchor="middle" class="sans" font-size="12" fill="#3B593F">2/3 sombre · poche air</text>
+
+    <!-- Bottom row of Panel 1: 2 rejected eggs -->
+    <!-- Clear infertile egg -->
+    <g transform="translate(106,406)">
+      <path d="M 0 -52 C 30 -52 38 -16 36 12 C 34 39 18 54 0 54 C -18 54 -34 39 -36 12 C -38 -16 -30 -52 0 -52 Z" fill="url(#eggClear)" stroke="#2D241C" stroke-width="1.8"/>
+      <ellipse cx="0" cy="4" rx="16" ry="14" fill="#E8B949" opacity="0.45"/>
+    </g>
+    <rect x="24" y="468" width="164" height="42" rx="7" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.4"/>
+    <text x="106" y="487" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#2D241C">✗ Œuf clair</text>
+    <text x="106" y="503" text-anchor="middle" class="sans" font-size="11.8" fill="#5A4B3C">Non fécondé → retirer</text>
+
+    <!-- Blood ring egg -->
+    <g transform="translate(278,406)">
+      <path d="M 0 -52 C 30 -52 38 -16 36 12 C 34 39 18 54 0 54 C -18 54 -34 39 -36 12 C -38 -16 -30 -52 0 -52 Z" fill="url(#eggClear)" stroke="#2D241C" stroke-width="1.8"/>
+      <ellipse cx="0" cy="2" rx="26" ry="20" fill="none" stroke="#A63F2B" stroke-width="3.2" opacity="0.9"/>
+    </g>
+    <rect x="196" y="468" width="168" height="42" rx="7" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.5"/>
+    <text x="280" y="487" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#8C3B2B">✗ Anneau rouge</text>
+    <text x="280" y="503" text-anchor="middle" class="sans" font-size="11.8" fill="#7F2A1B">Mortalité → retirer !</text>
+
+    <!-- Lockdown rule pill -->
+    <rect x="16" y="526" width="350" height="48" rx="8" fill="#FBF3E2" stroke="#BC852E" stroke-width="1.5"/>
+    <text x="191" y="547" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7A4F10">J18 Lockdown : 65–70 % HR</text>
+    <text x="191" y="565" text-anchor="middle" class="sans" font-size="12.2" fill="#5C4422">STOP retournement · ne plus ouvrir !</text>
+
+    <!-- =============================================================== -->
+    <!-- PANEL 2 : COLOSTRUM GUT-CLOSURE CURVE (0–24 H)                  -->
+    <!-- =============================================================== -->
+    <rect x="398" y="14" width="360" height="46" rx="8" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.7"/>
+    <text x="578" y="34" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#8C3B2B">Colostrum : fermeture intestinale (IgG)</text>
+    <text x="578" y="52" text-anchor="middle" class="sans" font-size="12.5" fill="#7F2A1B">0 anticorps à la naissance (agneau · chevreau · veau)</text>
+
+    <!-- Graph plot box: x=454..746 (w=292), y=104..416 (h=312) -->
+    <!-- Colored time zones -->
+    <!-- 0-6 h optimal green zone: x=454..527 (6/24 * 292 = 73) -->
+    <rect x="454" y="104" width="73" height="312" fill="#EDF3EC"/>
+    <!-- 6-12 h amber decline zone: x=527..600 -->
+    <rect x="527" y="104" width="73" height="312" fill="#FBF3E2" opacity="0.72"/>
+    <!-- 12-24 h danger terracotta zone: x=600..746 -->
+    <rect x="600" y="104" width="146" height="312" fill="#FDF1ED" opacity="0.82"/>
+
+    <!-- Horizontal grid lines (25%, 50%, 75%, 100%) -->
+    <g stroke="#D9CEBC" stroke-width="1" stroke-dasharray="4 4">
+      <line x1="454" y1="104" x2="746" y2="104"/>
+      <line x1="454" y1="182" x2="746" y2="182"/>
+      <line x1="454" y1="260" x2="746" y2="260"/>
+      <line x1="454" y1="338" x2="746" y2="338"/>
+    </g>
+    <!-- Vertical hour ticks -->
+    <g stroke="#D9CEBC" stroke-width="1">
+      <line x1="527" y1="104" x2="527" y2="416"/>
+      <line x1="600" y1="104" x2="600" y2="416"/>
+      <line x1="673" y1="104" x2="673" y2="416"/>
+      <line x1="746" y1="104" x2="746" y2="416"/>
+    </g>
+
+    <!-- Axes -->
+    <line x1="454" y1="92" x2="454" y2="416" stroke="#2D241C" stroke-width="2"/>
+    <line x1="454" y1="416" x2="754" y2="416" stroke="#2D241C" stroke-width="2"/>
+    <polygon points="454,84 449,95 459,95" fill="#2D241C"/>
+    <polygon points="762,416 751,411 751,421" fill="#2D241C"/>
+
+    <!-- Y-axis labels -->
+    <g class="sans" font-size="12" fill="#5A4B3C" text-anchor="end">
+      <text x="447" y="108">100 %</text>
+      <text x="447" y="186">75 %</text>
+      <text x="447" y="264">50 %</text>
+      <text x="447" y="342">25 %</text>
+      <text x="447" y="420">0 %</text>
+    </g>
+    <text x="408" y="260" text-anchor="middle" transform="rotate(-90 408 260)" class="sans" font-size="12.8" font-weight="700" fill="#2D241C">Absorption intestinale des IgG</text>
+
+    <!-- X-axis labels -->
+    <g class="sans" font-size="12.5" font-weight="600" fill="#2D241C" text-anchor="middle">
+      <text x="454" y="436">0 h</text>
+      <text x="527" y="436" fill="#26482B">6 h</text>
+      <text x="600" y="436" fill="#7A4F10">12 h</text>
+      <text x="673" y="436" fill="#8C3B2B">18 h</text>
+      <text x="746" y="436" fill="#8C3B2B">24 h</text>
+    </g>
+    <text x="600" y="456" text-anchor="middle" class="sans" font-size="12.5" fill="#5A4B3C">Heures après la mise bas</text>
+
+    <!-- IgG absorption physiological decay curve -->
+    <!-- Points: 0h->100%(454,104), 2h->95%(478,120), 6h->76%(527,179), 12h->44%(600,279), 18h->14%(673,372), 24h->2%(746,410) -->
+    <path d="M 454 104 C 482 108 504 138 527 179 C 554 224 574 248 600 279 C 626 312 648 352 673 372 C 698 392 722 405 746 410" fill="none" stroke="#A63F2B" stroke-width="3.6" stroke-linecap="round"/>
+
+    <!-- Plotted milestone dots -->
+    <circle cx="478" cy="120" r="5" fill="#2F5938" stroke="#FAF7F0" stroke-width="1.5"/>
+    <circle cx="527" cy="179" r="5" fill="#2F5938" stroke="#FAF7F0" stroke-width="1.5"/>
+    <circle cx="600" cy="279" r="5" fill="#B67A22" stroke="#FAF7F0" stroke-width="1.5"/>
+    <circle cx="746" cy="410" r="5" fill="#A63F2B" stroke="#FAF7F0" stroke-width="1.5"/>
+
+    <!-- In-graph spatial callouts (zero overlaps with curve!) -->
+    <rect x="546" y="88" width="194" height="50" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.5"/>
+    <text x="643" y="109" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">✓ Fenêtre vitale &lt; 6 h</text>
+    <text x="643" y="128" text-anchor="middle" class="sans" font-size="12.2" fill="#2F5938">1ʳᵉ tétée &lt; 2 h · ~10 % PV</text>
+    <line x1="546" y1="114" x2="484" y2="120" stroke="#2F5938" stroke-width="1.6"/>
+
+    <rect x="614" y="218" width="126" height="44" rx="7" fill="#FBF3E2" stroke="#BC852E" stroke-width="1.4"/>
+    <text x="677" y="237" text-anchor="middle" class="sans" font-size="12.2" font-weight="700" fill="#7A4F10">12 h : −55 %</text>
+    <text x="677" y="253" text-anchor="middle" class="sans" font-size="11.5" fill="#5C4422">Chute rapide</text>
+    <line x1="634" y1="262" x2="606" y2="276" stroke="#B67A22" stroke-width="1.5"/>
+
+    <rect x="648" y="286" width="104" height="44" rx="7" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.5"/>
+    <text x="700" y="305" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#8C3B2B">✗ Clos à 24 h</text>
+    <text x="700" y="322" text-anchor="middle" class="sans" font-size="11.4" fill="#7F2A1B">IgG bloqués</text>
+    <line x1="726" y1="330" x2="744" y2="404" stroke="#A63F2B" stroke-width="1.5"/>
+
+    <!-- Bottom spatial callout strip (compact, zero prose box) -->
+    <rect x="398" y="486" width="174" height="88" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.4"/>
+    <g transform="translate(410,502)">
+      <rect x="4" y="12" width="22" height="38" rx="4" fill="#9E5722" stroke="#2D241C" stroke-width="1.5"/>
+      <rect x="9" y="3" width="12" height="10" rx="2" fill="#2D241C"/>
+      <rect x="7" y="21" width="16" height="15" rx="2" fill="#FAF7F0"/>
+      <text x="15" y="32" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#8C3B2B">I₂</text>
+    </g>
+    <text x="450" y="514" class="serif" font-size="14" font-weight="700" fill="#2D241C">Cordon à l'iode</text>
+    <text x="450" y="534" class="sans" font-size="12" fill="#4B3E31">Trempage 10 %</text>
+    <text x="450" y="553" class="sans" font-size="11.8" fill="#5A4B3C">Secours ≤ 45 °C</text>
+
+    <rect x="582" y="486" width="176" height="88" rx="8" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.5"/>
+    <text x="670" y="512" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#8C3B2B">⚠ Dystocie</text>
+    <text x="670" y="534" text-anchor="middle" class="sans" font-size="12.2" fill="#7F2A1B">Efforts &gt; 45–60 min</text>
+    <text x="670" y="554" text-anchor="middle" class="sans" font-size="12.2" font-weight="700" fill="#8C3B2B">→ Vétérinaire !</text>
+
+    <!-- =============================================================== -->
+    <!-- PANEL 3 : BEEHIVE DIVISION (5-FRAME BALANCE + QUEEN CELLS)      -->
+    <!-- =============================================================== -->
+    <rect x="790" y="14" width="354" height="46" rx="8" fill="#FBF3E2" stroke="#BC852E" stroke-width="1.6"/>
+    <text x="967" y="34" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">Division en ruchette (3 + 2 cadres)</text>
+    <text x="967" y="52" text-anchor="middle" class="sans" font-size="12.5" fill="#5C4422">Sans la vieille reine · + jeunes nourrices</text>
+
+    <!-- Top-down schematic of 6-frame nuc box -->
+    <rect x="812" y="78" width="310" height="82" rx="6" fill="#EFE4CC" stroke="#5A422C" stroke-width="2"/>
+    <!-- 6 vertical frames inside nuc box -->
+    <!-- F1: Miel/Pollen -->
+    <rect x="826" y="88" width="36" height="62" rx="3" fill="#E8BD52" stroke="#7A5012" stroke-width="1.4"/>
+    <text x="844" y="124" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#4E3108">Miel</text>
+    <!-- F2: Couvain -->
+    <rect x="874" y="88" width="36" height="62" rx="3" fill="#C97E36" stroke="#6B3C12" stroke-width="1.4"/>
+    <text x="892" y="124" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF9EC">Couv.</text>
+    <!-- F3: Couvain + œufs < 3j (highlighted!) -->
+    <rect x="922" y="88" width="44" height="62" rx="3" fill="#A63F2B" stroke="#4D1A11" stroke-width="1.8"/>
+    <text x="944" y="116" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#FFF9EC">Œufs</text>
+    <text x="944" y="132" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFE8B5">&lt; 3 j !</text>
+    <!-- F4: Couvain -->
+    <rect x="978" y="88" width="36" height="62" rx="3" fill="#C97E36" stroke="#6B3C12" stroke-width="1.4"/>
+    <text x="996" y="124" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF9EC">Couv.</text>
+    <!-- F5: Miel/Pollen -->
+    <rect x="1026" y="88" width="36" height="62" rx="3" fill="#E8BD52" stroke="#7A5012" stroke-width="1.4"/>
+    <text x="1044" y="124" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#4E3108">Miel</text>
+    <!-- F6: Partition / ciré -->
+    <rect x="1074" y="88" width="34" height="62" rx="3" fill="#FAF7F0" stroke="#8C7A64" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <text x="1091" y="123" text-anchor="middle" class="sans" font-size="10.5" fill="#5A4B3C">Ciré</text>
+
+    <!-- Bracket under 3 brood frames -->
+    <path d="M 874 166 L 874 174 L 1014 174 L 1014 166" fill="none" stroke="#8C3B2B" stroke-width="1.5"/>
+    <text x="944" y="191" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#8C3B2B">3 couvain (œufs &lt; 3 j) + 2 provisions</text>
+
+    <!-- Detailed brood frame with hanging peanut-shaped queen cells -->
+    <g transform="translate(816,214)">
+      <!-- Top bar with ears -->
+      <rect x="-12" y="0" width="326" height="14" rx="3" fill="url(#woodFrame)" stroke="#2D241C" stroke-width="1.7"/>
+      <!-- Outer wooden frame rectangle -->
+      <rect x="8" y="14" width="286" height="186" fill="url(#waxComb)" stroke="#2D241C" stroke-width="1.8"/>
+      <!-- Hexagonal comb pattern -->
+      <rect x="16" y="22" width="270" height="170" fill="url(#hexComb)"/>
+      <!-- Inner wooden frame borders -->
+      <rect x="8" y="14" width="10" height="186" fill="url(#woodFrame)" stroke="#2D241C" stroke-width="1.2"/>
+      <rect x="284" y="14" width="10" height="186" fill="url(#woodFrame)" stroke="#2D241C" stroke-width="1.2"/>
+      <rect x="8" y="190" width="286" height="10" fill="url(#woodFrame)" stroke="#2D241C" stroke-width="1.2"/>
+
+      <!-- Capped honey crown arch at top -->
+      <path d="M 19 20 L 283 20 L 283 78 Q 225 46 151 46 Q 77 46 19 78 Z" fill="#F8E29B" opacity="0.88" stroke="#A67626" stroke-width="1.1"/>
+      <text x="151" y="38" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#6E4A10">Couronne de miel operculé</text>
+
+      <!-- Pollen band -->
+      <path d="M 19 78 Q 77 46 151 46 Q 225 46 283 78 L 283 92 Q 225 62 151 62 Q 77 62 19 92 Z" fill="#E39A38" opacity="0.65"/>
+
+      <!-- Compact worker brood oval center -->
+      <ellipse cx="151" cy="128" rx="92" ry="48" fill="#C47C34" opacity="0.65" stroke="#7A4514" stroke-width="1.1"/>
+      <text x="151" y="132" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#462508">Couvain (œufs &amp; larves &lt; 3 j)</text>
+
+      <!-- 3 prominent downward-hanging peanut-shaped QUEEN CELLS along lower comb edge! -->
+      <!-- Queen cell 1 -->
+      <g transform="translate(88,186)">
+        <path d="M -9 -6 C -11 10 -10 26 0 36 C 10 26 11 10 9 -6 Z" fill="#E6B357" stroke="#2D241C" stroke-width="1.7"/>
+        <path d="M -5 4 Q 0 8 5 4 M -6 14 Q 0 18 6 14 M -4 24 Q 0 27 4 24" fill="none" stroke="#7A4F10" stroke-width="1"/>
+      </g>
+      <!-- Queen cell 2 (center, largest) -->
+      <g transform="translate(152,188)">
+        <path d="M -10 -6 C -12 12 -11 30 0 42 C 11 30 12 12 10 -6 Z" fill="#E8B85C" stroke="#2D241C" stroke-width="1.8"/>
+        <path d="M -6 4 Q 0 8 6 4 M -7 15 Q 0 19 7 15 M -6 25 Q 0 29 6 25 M -3 33 Q 0 35 3 33" fill="none" stroke="#7A4F10" stroke-width="1"/>
+      </g>
+      <!-- Queen cell 3 -->
+      <g transform="translate(216,186)">
+        <path d="M -9 -6 C -11 10 -10 24 0 34 C 10 24 11 10 9 -6 Z" fill="#E6B357" stroke="#2D241C" stroke-width="1.7"/>
+        <path d="M -5 4 Q 0 8 5 4 M -6 14 Q 0 18 6 14 M -4 23 Q 0 26 4 23" fill="none" stroke="#7A4F10" stroke-width="1"/>
+      </g>
+
+      <!-- Tiny worker honeybee tending cells -->
+      <g transform="translate(248,146) rotate(-25)">
+        <ellipse cx="0" cy="0" rx="9" ry="5" fill="#E3AA3F" stroke="#2D241C" stroke-width="1.2"/>
+        <line x1="-3" y1="-4.5" x2="-3" y2="4.5" stroke="#2D241C" stroke-width="1.6"/>
+        <line x1="2" y1="-4.5" x2="2" y2="4.5" stroke="#2D241C" stroke-width="1.6"/>
+        <circle cx="-10" cy="0" r="3.2" fill="#2D241C"/>
+        <ellipse cx="-1" cy="-6" rx="6" ry="2.6" fill="#FFFFFF" opacity="0.72" stroke="#5A4B3C" stroke-width="0.8"/>
+      </g>
+    </g>
+
+    <!-- Queen cells pointer badge -->
+    <rect x="810" y="468" width="314" height="44" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.6"/>
+    <text x="967" y="487" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">✓ Cellules royales (en cacahuète)</text>
+    <text x="967" y="504" text-anchor="middle" class="sans" font-size="12" fill="#2F5938">Gelée royale exclusive → éclosion J16</text>
+    <line x1="968" y1="468" x2="968" y2="444" stroke="#2F5938" stroke-width="1.7"/>
+    <circle cx="968" cy="444" r="3.8" fill="#2F5938"/>
+
+    <!-- Bottom bee timeline -->
+    <rect x="790" y="526" width="354" height="48" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.4"/>
+    <text x="967" y="547" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#2D241C">J0 Division → J16 Reine → J21–28 Vol</text>
+    <text x="967" y="565" text-anchor="middle" class="sans" font-size="12.2" fill="#2F5938">Contrôle calme de la ponte à 3–4 semaines ✓</text>
+  </svg>
+</div>
+</body>
+</html>

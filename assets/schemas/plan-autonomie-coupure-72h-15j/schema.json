@@ -1,0 +1,52 @@
+{
+  "schema_id": "plan-autonomie-coupure-72h-15j",
+  "base_image": "base.webp",
+  "plate_html": "plate.html",
+  "width": 1160,
+  "height": 600,
+  "labels": [
+    {
+      "text": "Eau : 3 L/pers./j · Frigo → Bocaux",
+      "sub": "Congélateur plein fermé 36–48 h · 15 j médocs",
+      "tone": "water",
+      "box": [14, 18, 234, 54],
+      "target": [215, 195]
+    },
+    {
+      "text": "Intérieur sûr : Poêle + LiFePO₄ ✓",
+      "sub": "Détecteur CO EN 50291 · Radio FM · PMR446",
+      "tone": "good",
+      "box": [336, 18, 266, 54],
+      "target": [486, 210]
+    },
+    {
+      "text": "✗ JAMAIS de câble mâle-mâle !",
+      "sub": "Danger 20 000 V Enedis · rallonge ou inverseur I-0-II",
+      "tone": "alert",
+      "box": [320, 498, 290, 54],
+      "target": [545, 412]
+    },
+    {
+      "text": "⚠ Groupe électrogène : DEHORS > 6 m",
+      "sub": "CO mortel · cycles 2 h matin + 2 h soir",
+      "tone": "alert",
+      "box": [810, 18, 334, 54],
+      "target": [882, 292]
+    },
+    {
+      "text": "Sac étanche & Alerte crues",
+      "sub": "Papiers, espèces · ✗ route inondée (30 cm)",
+      "tone": "ochre",
+      "box": [14, 498, 276, 54],
+      "target": [188, 412]
+    },
+    {
+      "text": "Solidarité de voisinage ✓",
+      "sub": "Visiter voisins âgés ou isolés",
+      "tone": "good",
+      "box": [854, 498, 290, 54],
+      "target": [1018, 395]
+    }
+  ],
+  "arrows": []
+}

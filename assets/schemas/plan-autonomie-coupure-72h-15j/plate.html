@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1160px; height: 600px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1160px; height: 600px;
+  background: radial-gradient(ellipse at 50% 48%, rgba(255,253,248,0.68) 0%, rgba(242,235,220,0.42) 100%), #FAF7F0;
+}
+.art {
+  position: absolute; left: 42px; top: 18px;
+  width: 1076px; height: 564px;
+  object-fit: contain; mix-blend-mode: multiply;
+}
+svg.overlay { position: absolute; inset: 0; width: 1160px; height: 600px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1160" data-height="600">
+<div class="plate">
+  <img class="art" src="{{IMG:base.webp}}" alt="" />
+  <svg class="overlay" viewBox="0 0 1160 600" xmlns="http://www.w3.org/2000/svg">
+    <!-- Left indoor: Water, Freezer & Meds -->
+    <g>
+      <rect x="14" y="16" width="246" height="54" rx="6" fill="rgba(238,243,250,0.96)" stroke="#366294" stroke-width="1.2"/>
+      <text x="137" y="36" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#2A466D">Eau : 3 L/pers./j · Frigo → Bocaux</text>
+      <text x="137" y="52" text-anchor="middle" class="sans" font-size="12.2" fill="#2A466D">Congélateur plein fermé : 36–48 h</text>
+      <text x="137" y="65" text-anchor="middle" class="sans" font-size="12" fill="#2A466D">15 j d'avance médicaments vitaux</text>
+      <line x1="168" y1="70" x2="215" y2="342" stroke="#366294" stroke-width="1.5"/>
+      <circle cx="215" cy="342" r="3.8" fill="#366294"/>
+    </g>
+
+    <!-- Center indoor: Wood stove CO detector + LiFePO4 + Radio/PMR446 -->
+    <g>
+      <rect x="336" y="16" width="278" height="54" rx="6" fill="rgba(238,244,236,0.96)" stroke="#3D6B44" stroke-width="1.2"/>
+      <text x="475" y="36" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#284A2E">Intérieur sûr : Poêle + LiFePO₄ ✓</text>
+      <text x="475" y="52" text-anchor="middle" class="sans" font-size="12.2" fill="#3B593F">Détecteur CO (EN 50291) · 0 fumée</text>
+      <text x="475" y="65" text-anchor="middle" class="sans" font-size="12" fill="#3B593F">Radio FM (France Inter/ICI) · PMR446</text>
+      <line x1="528" y1="70" x2="548" y2="296" stroke="#3D6B44" stroke-width="1.5"/>
+      <circle cx="548" cy="296" r="3.8" fill="#3D6B44"/>
+    </g>
+
+    <!-- Center bottom: NO backfeeding / suicide cord -->
+    <g>
+      <rect x="320" y="514" width="290" height="56" rx="6" fill="rgba(253,241,237,0.96)" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="465" y="534" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#8C3B2B">✗ JAMAIS de câble mâle-mâle !</text>
+      <text x="465" y="550" text-anchor="middle" class="sans" font-size="12.2" fill="#7F2A1B">Danger mortel (20 000 V Enedis)</text>
+      <text x="465" y="563" text-anchor="middle" class="sans" font-size="12" fill="#3B593F">Rallonge directe ou inverseur I-0-II ✓</text>
+      <line x1="498" y1="514" x2="572" y2="386" stroke="#A63F2B" stroke-width="1.5"/>
+      <circle cx="572" cy="386" r="3.8" fill="#A63F2B"/>
+    </g>
+
+    <!-- Right outdoor: Generator > 6 m CO alert -->
+    <g>
+      <rect x="810" y="16" width="334" height="54" rx="6" fill="rgba(253,241,237,0.96)" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="977" y="36" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#8C3B2B">⚠ Groupe électrogène : DEHORS &gt; 6 m</text>
+      <text x="977" y="52" text-anchor="middle" class="sans" font-size="12.2" fill="#7F2A1B">CO mortel (✗ garage, cave, barbecue dedans)</text>
+      <text x="977" y="65" text-anchor="middle" class="sans" font-size="12" fill="#5A4B3C">Cycles 2 h matin + 2 h soir (−80 % essence)</text>
+      <line x1="910" y1="70" x2="824" y2="334" stroke="#A63F2B" stroke-width="1.5"/>
+      <circle cx="824" cy="334" r="3.8" fill="#A63F2B"/>
+    </g>
+
+    <!-- Bottom left: Grab bag & Flood 30 cm -->
+    <g>
+      <rect x="14" y="514" width="286" height="56" rx="6" fill="rgba(251,243,226,0.96)" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="157" y="534" text-anchor="middle" class="serif" font-size="14.2" font-weight="700" fill="#7A4F10">Sac étanche &amp; Alerte crues</text>
+      <text x="157" y="550" text-anchor="middle" class="sans" font-size="12.1" fill="#5C4422">Papiers, espèces, frontale, fiche numéros</text>
+      <text x="157" y="563" text-anchor="middle" class="sans" font-size="12" fill="#8C3B2B">✗ Route inondée (30 cm = voiture emportée)</text>
+      <line x1="238" y1="514" x2="332" y2="452" stroke="#B67A22" stroke-width="1.5"/>
+      <circle cx="332" cy="452" r="3.8" fill="#B67A22"/>
+    </g>
+
+    <!-- Bottom right: Neighbor solidarity -->
+    <g>
+      <rect x="854" y="514" width="290" height="56" rx="6" fill="rgba(238,244,236,0.96)" stroke="#3D6B44" stroke-width="1.2"/>
+      <text x="999" y="534" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#284A2E">Solidarité de voisinage ✓</text>
+      <text x="999" y="550" text-anchor="middle" class="sans" font-size="12.2" fill="#3B593F">Visiter voisins âgés ou isolés</text>
+      <text x="999" y="563" text-anchor="middle" class="sans" font-size="12" fill="#3B593F">Eau, charge, entraide locale</text>
+      <line x1="1032" y1="514" x2="1032" y2="242" stroke="#3D6B44" stroke-width="1.5"/>
+      <circle cx="1032" cy="242" r="3.8" fill="#3D6B44"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

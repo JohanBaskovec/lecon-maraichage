@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1344px; height: 756px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1344px; height: 756px;
+  background:
+    radial-gradient(ellipse at 22% 20%, rgba(255,253,248,0.75) 0%, transparent 55%),
+    radial-gradient(ellipse at 82% 78%, rgba(182,122,34,0.06) 0%, transparent 55%),
+    #FAF7F0;
+}
+.art { position: absolute; mix-blend-mode: multiply; object-fit: contain; }
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <!-- Watercolor solar panel & LiFePO4 battery block -->
+  <img class="art" src="{{IMG:panel.webp}}" style="left:46px; top:168px; width:262px; height:228px;" alt="" />
+  <img class="art" src="{{IMG:battery.webp}}" style="left:368px; top:188px; width:196px; height:196px;" alt="" />
+
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="lampGlow" cx="50%" cy="48%" r="50%">
+        <stop offset="0%" stop-color="#F6D072" stop-opacity="0.72"/>
+        <stop offset="55%" stop-color="#E7B347" stop-opacity="0.22"/>
+        <stop offset="100%" stop-color="#FAF7F0" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="copperGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#D98B56"/>
+        <stop offset="45%" stop-color="#B76030"/>
+        <stop offset="100%" stop-color="#7F3C1A"/>
+      </linearGradient>
+      <linearGradient id="sheathRed" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#C65A42"/>
+        <stop offset="100%" stop-color="#8B301E"/>
+      </linearGradient>
+      <linearGradient id="sheathSlate" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#5A7C96"/>
+        <stop offset="100%" stop-color="#2E4B61"/>
+      </linearGradient>
+      <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <path d="M0,1 L9,5 L0,9 z" fill="#2F5938"/>
+      </marker>
+      <marker id="arrO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <path d="M0,1 L9,5 L0,9 z" fill="#B67A22"/>
+      </marker>
+    </defs>
+
+    <!-- Subtle Deyrolle hairlines separating left circuit from right cable physics -->
+    <line x1="760" y1="38" x2="760" y2="718" stroke="#D3C7B4" stroke-width="1.4" stroke-dasharray="5 5"/>
+
+    <!-- LEFT SECTION HEADER -->
+    <text x="386" y="48" text-anchor="middle" class="serif" font-size="25" font-weight="700" fill="#2D241C">Puissance (W) vs Énergie (Wh)</text>
+    <text x="386" y="73" text-anchor="middle" class="serif" font-style="italic" font-size="16" fill="#5D4F42">Débit instantané (P) × durée (t) = volume stocké ou consommé (E)</text>
+
+    <!-- Sun rays above solar panel -->
+    <g stroke="#C88D2A" stroke-width="2" stroke-linecap="round" opacity="0.85">
+      <circle cx="96" cy="126" r="19" fill="#F2CA66" stroke="#B67A22" stroke-width="1.8"/>
+      <line x1="122" y1="138" x2="152" y2="162"/>
+      <line x1="112" y1="150" x2="136" y2="176"/>
+      <line x1="128" y1="124" x2="162" y2="140"/>
+    </g>
+    <text x="195" y="132" class="sans" font-size="14" font-weight="700" fill="#8C5B12">Rayonnement solaire</text>
+    <text x="195" y="150" class="sans" font-size="13" fill="#5D4F42">ex. panneau 100 W crête</text>
+
+    <!-- Arrow Panel -> Battery -->
+    <path d="M 304 282 L 358 282" stroke="#2F5938" stroke-width="3" marker-end="url(#arrG)"/>
+    <text x="331" y="268" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#2F5938">Charge</text>
+
+    <!-- Arrow Battery -> Lamp -->
+    <path d="M 556 270 C 578 270, 582 260, 608 260" fill="none" stroke="#B67A22" stroke-width="3" marker-end="url(#arrO)"/>
+
+    <!-- Hand-styled watercolor vector Workshop Lamp -->
+    <g transform="translate(612, 166)">
+      <circle cx="62" cy="96" r="68" fill="url(#lampGlow)"/>
+      <!-- Brass socket & cord -->
+      <line x1="62" y1="4" x2="62" y2="34" stroke="#3E3228" stroke-width="3"/>
+      <rect x="47" y="34" width="30" height="24" rx="4" fill="#C79E54" stroke="#4A3A28" stroke-width="1.8"/>
+      <line x1="47" y1="43" x2="77" y2="43" stroke="#6E5324" stroke-width="1.3"/>
+      <line x1="47" y1="50" x2="77" y2="50" stroke="#6E5324" stroke-width="1.3"/>
+      <!-- Glass bulb -->
+      <path d="M 48 58 C 28 70, 26 112, 46 128 C 55 135, 69 135, 78 128 C 98 112, 96 70, 76 58 Z"
+            fill="#FFF3C4" fill-opacity="0.72" stroke="#5A4630" stroke-width="2"/>
+      <!-- Filament -->
+      <path d="M 54 64 L 54 96 L 62 88 L 70 96 L 70 64" fill="none" stroke="#C76A1A" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Delicate light rays -->
+      <g stroke="#C88D2A" stroke-width="1.8" stroke-linecap="round">
+        <line x1="12" y1="92" x2="22" y2="92"/>
+        <line x1="102" y1="92" x2="112" y2="92"/>
+        <line x1="20" y1="126" x2="29" y2="118"/>
+        <line x1="104" y1="126" x2="95" y2="118"/>
+        <line x1="62" y1="142" x2="62" y2="154"/>
+      </g>
+    </g>
+
+    <!-- Spatial component labels under left chain -->
+    <text x="176" y="422" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#2D241C">Panneau solaire</text>
+    <text x="176" y="443" text-anchor="middle" class="sans" font-size="13.5" fill="#5D4F42">Produit une puissance (W)</text>
+
+    <text x="466" y="422" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#2D241C">Batterie 12 V · 100 Ah</text>
+    <text x="466" y="443" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#2F5938">Stocke 1 200 Wh (1,2 kWh)</text>
+
+    <text x="674" y="346" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#2D241C">Lampe LED 10 W</text>
+    <text x="674" y="367" text-anchor="middle" class="sans" font-size="13.5" fill="#7A4F10">× 5 h = 50 Wh</text>
+
+    <!-- 3 Fundamental Law Cards on lower-left -->
+    <g transform="translate(36, 482)">
+      <rect x="0" y="0" width="222" height="114" rx="10" fill="#FFFDF8" stroke="#3B5F7A" stroke-width="1.8"/>
+      <text x="111" y="29" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" letter-spacing="0.6" fill="#3B5F7A">PUISSANCE (WATTS)</text>
+      <text x="111" y="64" text-anchor="middle" class="serif" font-size="30" font-weight="700" fill="#2D241C">P = U × I</text>
+      <text x="111" y="92" text-anchor="middle" class="sans" font-size="13" fill="#5D4F42">Volts (pression) × Ampères (débit)</text>
+    </g>
+
+    <g transform="translate(274, 482)">
+      <rect x="0" y="0" width="222" height="114" rx="10" fill="#FFFDF8" stroke="#2F5938" stroke-width="1.8"/>
+      <text x="111" y="29" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" letter-spacing="0.6" fill="#2F5938">ÉNERGIE (Wh / kWh)</text>
+      <text x="111" y="64" text-anchor="middle" class="serif" font-size="30" font-weight="700" fill="#2D241C">E = P × t</text>
+      <text x="111" y="92" text-anchor="middle" class="sans" font-size="13" fill="#5D4F42">1 000 Wh = 1 kWh (durée en h)</text>
+    </g>
+
+    <g transform="translate(512, 482)">
+      <rect x="0" y="0" width="222" height="114" rx="10" fill="#FFFDF8" stroke="#A63F2B" stroke-width="1.8"/>
+      <text x="111" y="29" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" letter-spacing="0.6" fill="#A63F2B">LOI D'OHM &amp; PERTES</text>
+      <text x="111" y="64" text-anchor="middle" class="serif" font-size="30" font-weight="700" fill="#2D241C">U = R × I</text>
+      <text x="111" y="92" text-anchor="middle" class="sans" font-size="13" fill="#8C3B2B">Chaleur perdue : P = R × I²</text>
+    </g>
+
+    <!-- Bottom water analogy pill -->
+    <rect x="36" y="622" width="698" height="84" rx="10" fill="#F2ECE0" stroke="#CBBBA2" stroke-width="1.4"/>
+    <text x="385" y="652" text-anchor="middle" class="serif" font-size="17" font-weight="700" fill="#2D241C">L'analogie hydraulique imparable</text>
+    <text x="385" y="677" text-anchor="middle" class="sans" font-size="14.5" fill="#46392E">Tension <tspan font-weight="700" fill="#3B5F7A">U (V)</tspan> = pression d'eau · Intensité <tspan font-weight="700" fill="#A63F2B">I (A)</tspan> = débit dans le tuyau · Énergie <tspan font-weight="700" fill="#2F5938">E (Wh)</tspan> = litres stockés</text>
+    <text x="385" y="697" text-anchor="middle" class="sans" font-size="13" fill="#685848">À puissance égale, diviser la tension par 19 (230 V → 12 V) multiplie le courant I par 19 — et les pertes R×I² par 360 !</text>
+
+    <!-- RIGHT SECTION: 12 V vs 230 V Cable Comparison -->
+    <text x="1052" y="48" text-anchor="middle" class="serif" font-size="25" font-weight="700" fill="#2D241C">Même puissance : 1 000 W</text>
+    <text x="1052" y="73" text-anchor="middle" class="serif" font-style="italic" font-size="16" fill="#5D4F42">Pourquoi la basse tension DC exige de gros câbles</text>
+
+    <!-- TOP CARD: 12 V DC = 83 A -->
+    <g transform="translate(790, 108)">
+      <rect x="0" y="0" width="522" height="276" rx="12" fill="#FDF3EE" stroke="#A63F2B" stroke-width="2"/>
+      <rect x="18" y="16" width="174" height="30" rx="15" fill="#A63F2B"/>
+      <text x="105" y="36" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FFFDF8">BASSE TENSION · 12 V DC</text>
+      <text x="502" y="37" text-anchor="end" class="serif" font-size="22" font-weight="700" fill="#8C3B2B">I = 1 000 / 12 = 83,3 A</text>
+
+      <!-- Thick copper cable drawing + cross section -->
+      <!-- Outer red sheath -->
+      <rect x="30" y="92" width="230" height="68" rx="10" fill="url(#sheathRed)" stroke="#5A1E12" stroke-width="2"/>
+      <!-- Stripped braided copper core -->
+      <rect x="260" y="102" width="84" height="48" fill="url(#copperGrad)" stroke="#5A2810" stroke-width="1.8"/>
+      <g stroke="#F0B98B" stroke-width="1.4" opacity="0.65">
+        <line x1="264" y1="112" x2="340" y2="112"/>
+        <line x1="264" y1="122" x2="340" y2="122"/>
+        <line x1="264" y1="132" x2="340" y2="132"/>
+        <line x1="264" y1="142" x2="340" y2="142"/>
+      </g>
+      <!-- End cross-section circle (huge!) -->
+      <circle cx="426" cy="126" r="46" fill="#A63F2B" stroke="#5A1E12" stroke-width="2.2"/>
+      <circle cx="426" cy="126" r="33" fill="#C9733F" stroke="#5A2810" stroke-width="1.8"/>
+      <!-- Individual copper strands -->
+      <g fill="#E4A26F" stroke="#7A3C18" stroke-width="0.8">
+        <circle cx="426" cy="126" r="5.5"/><circle cx="412" cy="126" r="5.5"/><circle cx="440" cy="126" r="5.5"/>
+        <circle cx="419" cy="114" r="5.5"/><circle cx="433" cy="114" r="5.5"/>
+        <circle cx="419" cy="138" r="5.5"/><circle cx="433" cy="138" r="5.5"/>
+        <circle cx="404" cy="116" r="4.8"/><circle cx="448" cy="116" r="4.8"/>
+        <circle cx="404" cy="136" r="4.8"/><circle cx="448" cy="136" r="4.8"/>
+        <circle cx="426" cy="103" r="4.8"/><circle cx="426" cy="149" r="4.8"/>
+      </g>
+      <text x="426" y="196" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#8C3B2B">Section 25 à 35 mm²</text>
+
+      <!-- Annotation text -->
+      <text x="30" y="196" class="sans" font-size="14.5" font-weight="700" fill="#2D241C">Courant énorme (83 A) → gros câble obligatoire</text>
+      <text x="30" y="220" class="sans" font-size="13.5" fill="#5D4F42">• Chute de tension cible &lt; 3 % (sinon l'appareil coupe)</text>
+      <text x="30" y="241" class="sans" font-size="13.5" fill="#5D4F42">• Longueur courte (&lt; 3 m) + fusible au plus près de la borne +</text>
+      <text x="30" y="262" class="sans" font-size="13.5" font-weight="700" fill="#A63F2B">⚠ En 1,5 mm², 83 A ferait fondre la gaine en quelques secondes !</text>
+    </g>
+
+    <!-- BOTTOM CARD: 230 V AC = 4,3 A -->
+    <g transform="translate(790, 412)">
+      <rect x="0" y="0" width="522" height="294" rx="12" fill="#EEF4EF" stroke="#2F5938" stroke-width="2"/>
+      <rect x="18" y="16" width="212" height="30" rx="15" fill="#2F5938"/>
+      <text x="124" y="36" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#FFFDF8">SECTEUR / ONDULEUR · 230 V</text>
+      <text x="502" y="37" text-anchor="end" class="serif" font-size="22" font-weight="700" fill="#2F5938">I = 1 000 / 230 = 4,3 A</text>
+
+      <!-- Thin wire drawing (same physical scale relative to 35mm2!) -->
+      <rect x="30" y="102" width="230" height="16" rx="4" fill="url(#sheathSlate)" stroke="#1E3545" stroke-width="1.6"/>
+      <rect x="260" y="106" width="76" height="8" fill="url(#copperGrad)" stroke="#5A2810" stroke-width="1.2"/>
+
+      <!-- End cross-section circle (tiny, scaled cleanly!) -->
+      <circle cx="426" cy="110" r="14" fill="#3B5F7A" stroke="#1E3545" stroke-width="1.8"/>
+      <circle cx="426" cy="110" r="7.5" fill="#D4844C" stroke="#5A2810" stroke-width="1.4"/>
+      <text x="426" y="148" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#2F5938">Simple fil 1,5 mm²</text>
+
+      <text x="30" y="152" class="sans" font-size="14.5" font-weight="700" fill="#2D241C">Courant 19× plus faible → fil fin suffisant</text>
+      <text x="30" y="177" class="sans" font-size="13.5" fill="#46392E">• Pertes en ligne (R × I²) presque négligeables sur 20–30 m</text>
+      <text x="30" y="198" class="sans" font-size="13.5" fill="#46392E">• Protection obligatoire : disjoncteur + différentiel 30 mA + terre</text>
+
+      <!-- 48V sweet spot callout -->
+      <rect x="18" y="218" width="486" height="58" rx="8" fill="#FFFDF8" stroke="#6E9972" stroke-width="1.4"/>
+      <text x="261" y="242" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#2F5938">✓ Compromis d'or en habitat solaire autonome : le 48 V DC</text>
+      <text x="261" y="263" text-anchor="middle" class="sans" font-size="12.2" fill="#46392E">1 000 W en 48 V = 20,8 A (4× moins qu'en 12 V → câbles raisonnables &amp; tension sûre)</text>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

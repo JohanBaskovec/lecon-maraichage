@@ -56,7 +56,7 @@ Vouloir tout lancer en un printemps mène droit à la saturation. Étaler vos ch
 
 ### Année 3 — Pérennité, vivaces & cercle d'entraide local
 - **Verger-potager & vivaces** : planter petits fruits, aromatiques et légumes perpétuels ([Ch. 9.1](/cours/petits-fruits-et-vivaces)) et récolter ses premières **graines reproductibles** ([Ch. 8.2](/cours/quatre-saisons-et-graines)).
-- **Petit élevage choisi** : uniquement si votre présence est assurée **365 j/an** (ou avec un voisin de confiance pour les remplacements) et toutes démarches légales validées ([Ch. 25.9](/cours/reglementation-elevage-sanitaire)).
+- **Petit élevage choisi** : uniquement si votre présence est assurée **365 j/an** (ou avec un voisin de confiance pour les remplacements) et toutes démarches légales validées ([Ch. 25.10](/cours/reglementation-elevage-sanitaire)).
 - **Bâti & sobriété énergétique** : participer à un chantier de **terre crue** ou de **four à pain partagé**, installer un petit **kit solaire 12 V** sobre (éclairage et recharge — [Ch. 26.2](/cours/cuisson-sobre-froid-et-bois-energie) ; pompage au fil du soleil — [Ch. 23.2](/cours/eau-hors-reseau-plastiques)) et, si le terrain s'y prête, des **toilettes sèches** avec compostage dédié sur 2 ans minimum ([Ch. 26.4](/cours/eau-potable-filtration-puits-sanitaire)).
 - **Le multiplicateur décisif — le réseau d'entraide** : rejoignez ou créez un petit cercle local (voisins, association, **CUMA** ou atelier partagé) pour **mutualiser les achats coûteux qui ne servent que 3 jours par an** (autoclave, pressoir à pommes, broyeur de végétaux, remorque, four à pain) et échanger surplus, plants, graines et journées de chantier.
 
@@ -76,7 +76,7 @@ L'autonomie ne s'improvise jamais au détriment de la vie humaine, de la santé 
 5. **Parasitoses de cueillette (échinococcose & douve)** : en zone d'endémie (renards/chiens), **cuisez à ≥ 60–70 °C** les baies et plantes basses cueillies sous 50 cm (ni le lavage à l'eau ni la congélation domestique à −18 °C ne détruisent les œufs d'*Echinococcus multilocularis* !). Ne consommez jamais cru du cresson sauvage issu d'eaux fréquentées par des ruminants (grande douve du foie).
 6. **Flamme invisible de l'alcool (éthanol)** : en plein jour, la flamme d'un réchaud à alcool est presque invisible → **ne rechargez jamais un brûleur encore chaud** et ne versez jamais d'alcool sur des braises.
 7. **Monoxyde de carbone (CO)** : gaz incolore, inodore et mortel en combustion incomplète (bois humide, tirage obstrué, brasero/groupe électrogène en local fermé) → ramonage réglementaire, arrivée d'air neuf non bouchée et **détecteur de CO** fonctionnel dans les pièces chauffées au bois.
-8. **Déclarations d'élevage & hygiène animale** : déclaration obligatoire dès le **1ᵉʳ animal** (NAPI ruches, mairie/biosécurité volailles plein air, EDE/bouclage/vétérinaire sanitaire ruminants, SIRE équidés) ; abattage familial strictement réservé au foyer (**zéro vente ni don gratuit**) et respect du bien-être animal ([Ch. 25.9](/cours/reglementation-elevage-sanitaire)).
+8. **Déclarations d'élevage & hygiène animale** : déclaration obligatoire dès le **1ᵉʳ animal** (NAPI ruches, mairie/biosécurité volailles plein air, EDE/bouclage/vétérinaire sanitaire ruminants, SIRE équidés) ; abattage familial strictement réservé au foyer (**zéro vente ni don gratuit**) et respect du bien-être animal ([Ch. 25.10](/cours/reglementation-elevage-sanitaire)).
 :::
 
 ## Atelier final : planificateur d'autonomie réaliste sur 3 ans

@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 31.4 — Résilience aux coupures longues & gestion de crise (72 h → 15 j)"
+intro = "Cinq questions essentielles pour protéger sereinement son foyer face à une coupure réseau, une tempête ou une crue : eau, monoxyde de carbone, congélateur, électricité de secours et radio."
+
+[[questions]]
+id = "crise-q1"
+kind = "choice"
+image = "resilience-crise-radio-kit72h.webp"
+prompt = "Lors d'une coupure électrique prolongée après une tempête hivernale, quelle précaution vitale concerne un groupe électrogène thermique ?"
+options = [
+  "Le placer dans le garage porte entrebâillée pour le protéger de la pluie, et le raccorder à une prise murale avec une rallonge mâle-mâle",
+  "Le faire tourner STRICTEMENT dehors à plus de 6 m de toute fenêtre/VMC (risque mortel CO), par cycles intermittents (ex. 2 h matin/soir), en branchant les appareils sur rallonges dédiées ou via un inverseur de source certifié — JAMAIS sur une prise murale",
+  "Le laisser tourner 24 h/24 dans la véranda pour économiser les démarrages",
+  "Un groupe récent inverter ne produit quasiment pas de monoxyde de carbone (CO)"
+]
+correct_index = 1
+explanation = "Deux règles de vie ou de mort : (1) tout moteur thermique produit du CO inodore et mortel → strictement dehors à > 6 m des ouvertures ; (2) jamais de câble mâle-mâle sur prise murale (électrocution + remontée 20 000 V pouvant tuer les techniciens Enedis) !"
+
+[[questions]]
+id = "crise-q2"
+kind = "choice"
+prompt = "En cas de panne d'électricité, comment maximiser l'autonomie d'un congélateur coffre et dans quel ordre consommer les aliments sans risque sanitaire ?"
+options = [
+  "Ouvrir le congélateur toutes les 2 heures pour vérifier la température, puis recongeler la viande décongelée quand le courant revient",
+  "Garder le congélateur strictement fermé et plein (bouteilles d'eau gelées dans les vides → 36–48 h), consommer d'abord le frigo (4–6 h), puis cuire/stériliser ce qui dégèle encore < 4 °C, puis vivre sur les bocaux et denrées sèches",
+  "Transférer immédiatement tout le contenu du congélateur dans le réfrigérateur",
+  "Un congélateur à moitié vide tient toujours deux fois plus longtemps qu'un congélateur plein"
+]
+correct_index = 1
+explanation = "Grâce à la chaleur latente de la glace (334 kJ/kg), un congélateur coffre plein gardé fermé tient 36–48 h (contre 18–24 h à moitié vide). On ne recongèle jamais un produit cru décongelé."
+
+[[questions]]
+id = "crise-q3"
+kind = "choice"
+image = "resilience-crise-radio-kit72h.webp"
+prompt = "Pour un foyer de 4 personnes souhaitant prévoir calmement son besoin minimal en eau potable (boisson + cuisine sobre) sur 72 h puis sur 15 jours, quels sont les bons ordres de grandeur ?"
+options = [
+  "1 L/personne/jour → 12 L pour 72 h et 60 L pour 15 jours",
+  "3 L/personne/jour → 36 L pour 72 h et 180 L pour 15 jours (via stock tampon + potabilisation fiable), plus eau non potable pour l'hygiène",
+  "10 L/personne/jour uniquement en bouteilles d'eau gazeuse",
+  "L'eau du robinet coule toujours indéfiniment sans électricité"
+]
+correct_index = 1
+explanation = "Le repère de la Sécurité civile est de 3 L/personne/jour d'eau potable (boisson + cuisine) : 4 × 3 × 3 = 36 L sur 72 h et 4 × 3 × 15 = 180 L sur 15 jours, sécurisés par un stock tampon rotatif + une chaîne de filtration/ébullition fiable."
+
+[[questions]]
+id = "crise-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Lors d'une inondation, une voiture moderne lourde peut traverser sans danger une route recouverte de 40 cm d'eau en mouvement."
+answer = false
+explanation = "Faux — c'est la 1ʳᵉ cause de mortalité lors des crues en France ! Dès 30 cm d'eau en mouvement, une voiture perd son adhérence, flotte et est emportée. On ne s'engage JAMAIS sur une route inondée et on ne descend jamais dans un sous-sol inondé."
+
+[[questions]]
+id = "crise-q5"
+kind = "order"
+prompt = "Ordonnez ces 4 priorités concrètes dans les premières heures d'une tempête ou coupure électrique générale de longue durée :"
+steps = [
+  "Sécuriser immédiatement les personnes et couper les risques (rester à l'abri, zéro câble tombé, détecteur CO actif, vérifier vannes si besoin)",
+  "Écouter les consignes officielles sur la radio FM à piles/dynamo (France Inter / ICI) et contacter les proches sur le créneau convenu (PMR446 / contact hors département)",
+  "Protéger la chaîne du froid (ne plus ouvrir le congélateur, consommer d'abord les denrées fragiles du réfrigérateur) et organiser la ration d'eau potable (3 L/p/j)",
+  "Prendre des nouvelles des voisins âgés, isolés ou vulnérables dès que les conditions extérieures sont sûres"
+]
+explanation = "Sécurité immédiate → information officielle radio → protection froid/eau → entraide de voisinage : quatre réflexes calmes et efficaces."

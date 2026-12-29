@@ -1,0 +1,62 @@
+title = "Contrôle du chapitre 32.3 — Vie collective, écolieux, gouvernance partagée & transmission"
+intro = "Cinq questions finales pour éviter les pièges classiques des collectifs et bâtir une mutualisation, un habitat participatif ou un écolieu qui dure 20 ans."
+
+[[questions]]
+id = "coll-q1"
+kind = "choice"
+image = "vie-collective-ecolieu-atelier.webp"
+prompt = "En France, pourquoi est-il très risqué d'acheter un terrain ou un écolieu à plusieurs amis en simple « indivision » sans société dédiée ?"
+options = [
+  "Parce que l'indivision est interdite par les notaires en zone rurale",
+  "Parce que selon l'article 815 du Code civil (« nul ne peut être contraint à demeurer dans l'indivision »), une seule personne en conflit peut provoquer la vente forcée de tout le lieu !",
+  "Parce que l'indivision interdit de planter un potager collectif",
+  "Uniquement parce que les frais de notaire sont triplés"
+]
+correct_index = 1
+explanation = "En indivision nue, un seul indivisaire peut demander le partage judiciaire et forcer la vente du bien. Une SCI/GFA à statuts bien rédigés ou une coopérative d'habitants protège le collectif et encadre proprement les entrées et sorties."
+
+[[questions]]
+id = "coll-q2"
+kind = "choice"
+prompt = "En gouvernance partagée (sociocratie), quelle question guide la « décision par consentement » — et pourquoi évite-t-elle à la fois les blocages de l'unanimité et les frustrations du vote majoritaire ?"
+options = [
+  "« Est-ce que tout le monde adore 100 % cette proposition ? »",
+  "« Cette proposition est-elle suffisamment sûre pour être essayée sur une durée définie — ou y a-t-il une objection raisonnée montrant qu'elle met en danger le projet ? »",
+  "« Qui a investi le plus d'argent pour trancher rapidement ? »",
+  "« Tirons au sort pour éviter tout débat ! »"
+]
+correct_index = 1
+explanation = "Le consentement distingue une préférence personnelle (qui ne bloque pas) d'une objection argumentée pointant un vrai risque (qui sert à améliorer la proposition), le tout testé sur une durée définie !"
+
+[[questions]]
+id = "coll-q3"
+kind = "choice"
+image = "vie-collective-ecolieu-atelier.webp"
+prompt = "Dans un écolieu ou une ferme collective, quel est l'intérêt stratégique de SÉPARER juridiquement le foncier (terres/murs en GFA, SCI ou coopérative) de l'exploitation agricole ou économique (GAEC, SCIC) ?"
+options = [
+  "Supprimer toute comptabilité sur la ferme",
+  "Si une activité économique s'arrête ou qu'un associé quitte la ferme, les terres et les logements restent protégés et peuvent accueillir un nouvel exploitant sans mettre tout le lieu en faillite",
+  "Éviter d'avoir besoin d'une charte ou d'un règlement intérieur",
+  "Permettre à chaque associé de revendre sa parcelle séparément au prix fort"
+]
+correct_index = 1
+explanation = "Séparer le foncier (structure patrimoniale stable et anti-spéculative) de l'usage/exploitation protège l'outil de travail et l'habitat face aux aléas économiques et aux évolutions de vie."
+
+[[questions]]
+id = "coll-q4"
+kind = "boolean"
+prompt = "Vrai ou Faux : Dans un collectif d'amis soudés, il vaut mieux ne pas écrire de « clause de sortie » ni imposer de période d'essai aux nouveaux membres, car cela montrerait un manque de confiance."
+answer = false
+explanation = "Faux ! C'est exactement l'inverse : écrire la clause de sortie (valorisation encadrée + délai de remboursement soutenable) et prévoir une période d'essai de 6–12 mois quand tout le monde s'entend bien protège l'amitié et évite la faillite du groupe si la vie d'un membre évolue."
+
+[[questions]]
+id = "coll-q5"
+kind = "order"
+prompt = "Placez dans l'ordre le plus sage et progressif ces 4 étapes pour construire un projet collectif rural qui tienne 20 ans :"
+steps = [
+  "Tester concrètement le travail ensemble sur des chantiers, entraide de voisinage ou mutualisation d'outils (CUMA / association 1901) avant d'engager de grosses sommes",
+  "Rédiger à froid la charte complète (vision, frontière privé/collectif, argent, travail visible ET invisible, accueil, clause de sortie) et choisir le statut juridique adapté",
+  "Séparer foncier et usage, adopter une gouvernance par consentement en cercles à mandats clairs et intégrer tout nouvel arrivant via une période d'essai de 6–12 mois",
+  "Entretenir la santé humaine du groupe (tours de météo, médiateur externe prévu à l'avance) et préparer la transmission anti-spéculative aux générations suivantes"
+]
+explanation = "Tester à petite échelle → écrire les règles avant d'acheter → bâtir une charpente juridique et humaine saine → soigner les liens et la transmission : c'est la recette des écolieux qui fêtent leurs 20 ans !"

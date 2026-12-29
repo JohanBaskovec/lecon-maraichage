@@ -2,7 +2,58 @@ Un potager ne se déroule jamais dans une météo moyenne de manuel : gelée noi
 
 La résilience d'un maraîcher sur sol vivant ne consiste pas à « contrôler » la météo, mais à **absorber les chocs sans paniquer** grâce à trois leviers : un sol éponge riche en humus, des protections mécaniques simples prêtes en cinq minutes, et les bons réflexes après l'incident.
 
-{{schema:reflexes-aleas}}
+:::cartes id=reflexes-aleas cols=2
+@titre Les 4 réflexes face aux aléas climatiques
+@soustitre Face aux extrêmes météorologiques, l'anticipation mécanique (voile, ombrage, abri) et le calme après l'événement sauvent l'essentiel de la saison.
+
+---
+image: carte-alea-canicule.webp
+alt: Planche de légumes paillée protégée par un voile d'ombrage tendu sur arceaux et arrosée au pied à l'arrosoir au crépuscule
+badge: > 34–35 °C
+ton: ochre
+titre: 1. Canicule & coulure thermique
+meta: Voile d'ombrage 30–50 % · paillis 10–12 cm
+
+- **Protéger pollen & feuilles** : au-delà de 32–35 °C, les stomates ferment et le pollen de tomate/haricot stérilise — un voile d'ombrage léger (30–50 % sur arceaux) abaisse la température foliaire de **4 à 6 °C**.
+- **Garder le sol frais** : paillis renforcé à **10–12 cm** (terre à 20–23 °C au lieu de 45 °C) + arrosage copieux au pied **le soir ou très tôt le matin**.
+- **À éviter** : zéro taille ni repiquage durant le pic ; évaluer la soif des courges à **7 h du matin**, jamais à 15 h.
+
+---
+image: carte-alea-gel.webp
+alt: Double voile d'hivernage P17 tendu sur arceaux et lesté de pierres au-dessus de jeunes plants sur un sol sombre humide entouré de givre matinal
+badge: −1 à −2 °C
+ton: slate
+titre: 2. Gelée tardive de printemps
+meta: Double voile P17 posé la veille à 18 h · sol humide
+
+- **Pose préventive** : déployez un **double voile P17 sur arceaux** (+2 à +3 °C) bien lesté jusqu'au sol, **sans toucher** le feuillage humide (le contact gelé brûle les feuilles).
+- **Inertie thermique** : un sol légèrement humide (arrosé en début d'après-midi la veille) emmagasine et restitue bien plus de chaleur nocturne qu'une terre sèche.
+- **En cas de gel** : ombrez dès l'aube pour éviter un dégel brutal et attendez 5–7 j (pommes de terre et tomates repartent souvent ; haricots et courgettes noircis sont à ressemer).
+
+---
+image: carte-alea-grele.webp
+alt: Mains taillant proprement au sécateur une tige cassée par la grêle tout en laissant les feuilles vertes trouées, à côté d'un semis express de radis
+badge: Calme 48 h
+ton: terracotta
+titre: 3. Orage de grêle
+meta: Séchage 24–48 h · taille propre · zéro azote rapide
+
+- **Attendre 24–48 h** : laissez le soleil sécher les plaies avant de manipuler les cultures (travailler mouillé propage champignons et bactéries).
+- **Taille calme** : supprimez au sécateur désinfecté les seules tiges brisées et fruits fendus ; **laissez toutes les feuilles vertes même trouées** (elles photosynthétisent pour cicatriser) et n'apportez **aucun engrais azoté rapide**.
+- **Plan de secours express** : ressemez aussitôt des cycles courts (radis, laitues à couper en 3–5 sem. ; haricots nains jusqu'à mi-juillet ; courgettes jusqu'à fin juin).
+
+---
+image: carte-alea-pluie.webp
+alt: Bottes posées strictement sur un passe-pieds en broyat à côté de planches couvertes et de tomates maintenues au sec sous un abri parapluie ouvert sur les côtés
+badge: Sol saturé
+ton: forest
+titre: 4. Pluies continues & excès d'eau
+meta: Zéro piétinement · passe-pieds broyat · abri parapluie
+
+- **Préserver la structure** : **interdiction absolue** de marcher ou passer la grelinette sur un sol saturé non ressuyé — circulez uniquement dans vos passe-pieds couverts de broyat.
+- **Aérer les collets** : écartez temporairement le paillis détrempé sur **5 cm** autour des tiges contre limaces et pourriture grise (*Botrytis*).
+- **Bouclier mildiou** : installez un **abri parapluie ouvert** sur les 4 côtés au-dessus des tomates (et des planches légèrement bombées 15–20 cm si le terrain stagne chaque hiver).
+:::
 
 ## 1. Canicule (> 35 °C) : protéger la photosynthèse et le pollen
 

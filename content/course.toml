@@ -1361,7 +1361,7 @@ summary = "Cloner gratuitement vivaces, aromatiques et petits fruits, produire d
 [[modules]]
 id = "arboriculture-verger-bio"
 number = 16
-title = "Arboriculture fruitière & verger bio complet"
+title = "Arboriculture fruitière, vigne bio, jardin-forêt & pépinière"
 summary = "Concevoir, planter, tailler, greffer, protéger naturellement et valoriser un verger biologique durable — du choix du porte-greffe jusqu'au fruitier, au jus pasteurisé et au cidre fermier."
 
   [[modules.chapters]]
@@ -1518,6 +1518,59 @@ summary = "Concevoir, planter, tailler, greffer, protéger naturellement et valo
       "Mesurez température et hygrométrie de votre local le plus frais hors gel (objectif fruitier : 2–6 °C, 85–90 % HR) et vérifiez que les pommes/poires sont séparées des pommes de terre et carottes (éthylène).",
       "Simulez dans le calculateur du chapitre votre récolte attendue (kg de fruits → litres de jus pasteurisé à 78–80 °C, ou cidre suivi au densimètre avec prise de mousse sûre à 4–5 g/L).",
       "Mémorisez la double règle de sécurité alimentaire : zéro fruit pourri au pressage (patuline thermostable) et pasteurisation ou réfrigération obligatoire pour toute confiture allégée en sucre.",
+    ]
+
+
+  [[modules.chapters]]
+  slug = "viticulture-bio-vigne-vinification"
+  number = "16.7"
+  title = "Viticulture bio & vinification paysanne : cépages résistants PIWI, tailles Guyot/Royat & vin maison"
+  subtitle = "Choisir des cépages PIWI sans cuivre ni soufre, maîtriser palissage, tailles Guyot et Cordon de Royat, taille en vert, maturité Brix et vinification propre sans piqûre acétique."
+  published = true
+  file = "chapters/arbo-07-vigne-bio-vinification.md"
+  quiz = "chapters/arbo-07-vigne-bio-vinification.quiz.toml"
+  cover_image = "vigne-bio-taille-vendange.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-vigne-vinification"
+    title = "Calculateur vigne & vinification maison : rendement, °Brix/ABV, taille & anti-piqûre acétique"
+    script = "widget-vigne-vinification.js"
+
+    [modules.chapters.mission]
+    title = "Choisir 2 cépages PIWI adaptés à votre climat et tracer votre palissage"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Relevez l'exposition la plus ensoleillée et ventilée de votre terrain (plein Sud ou Sud-Est) ainsi que le caractère calcaire ou non du sol (test vinaigre) pour sélectionner le porte-greffe adapté (SO4, 3309C ou Fercal).",
+      "Choisissez 1 cépage de table PIWI (ex. Muscat Bleu) et 1 cépage de cuve précoce adapté à votre région (Solaris, Johanniter, Souvignier Gris, Regent, Floréal ou Artaban) et décidez de la conduite : Cordon de Royat contre mur/pergola ou Guyot simple en rang.",
+      "Si vous possédez déjà un cep, observez sans couper les sarments aoûtés d'1 an (seul bois fructifère !) et repérez votre future baguette de 6–8 yeux et votre courson bas de remplacement à 2 yeux.",
+    ]
+
+  [[modules.chapters]]
+  slug = "jardin-foret-pepiniere-arbres-stratification"
+  number = "16.8"
+  title = "Jardin-forêt comestible (7 strates) & pépinière d'arbres maison : stratification froide, porte-greffes & cépée"
+  subtitle = "Concevoir un jardin-forêt tempéré lumineux à 20 ans (guildes et fixateurs d'azote), lever la dormance par stratification froide, semer ses porte-greffes francs et marcotter en cépée."
+  published = true
+  file = "chapters/arbo-08-jardin-foret-pepiniere.md"
+  quiz = "chapters/arbo-08-jardin-foret-pepiniere.quiz.toml"
+  cover_image = "jardin-foret-sept-strates.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-jardin-foret"
+    title = "Planificateur jardin-forêt (7 strates & guildes) & pépinière (stratification froide & cépée)"
+    script = "widget-jardin-foret.js"
+
+    [modules.chapters.mission]
+    title = "Lancer un premier pot de stratification froide protégé des rongeurs et dessiner une clairière à 20 ans"
+    duration = "20 min"
+    log_action = "semis"
+    log_crop = ""
+    steps = [
+      "Tracez sur une feuille la silhouette à 20 ans de 2 ou 3 arbres majeurs espacés à 1,2–1,5 × leur couronne adulte (les plus hauts au Nord) afin de ménager une vraie clairière ensoleillée au Sud.",
+      "Récupérez 10 pépins de pomme ou noyaux sains bien lavés (jamais desséchés) et placez-les dans un mélange 50 % sable + 50 % vermiculite humide essoré (zéro goutte) entre 2 et 5 °C — soit en pot extérieur fermé DESSUS ET DESSOUS par du grillage maille ≤ 6 mm, soit au bac à légumes du réfrigérateur.",
+      "Étiquetez espèce et date de mise au froid dans votre carnet pour planifier le contrôle tous les 15 jours et le repiquage printanier.",
     ]
 
 [[modules]]
@@ -2267,7 +2320,7 @@ summary = "Autoconstruire chenille maraîchère, table de lavage et chambre froi
 [[modules]]
 id = "foret-haies-prairies-hydrologie"
 number = 24
-title = "Forêt paysanne, haies vives, prairies & hydrologie du terrain"
+title = "Forêt paysanne, haies vives, hydrologie & clôtures durables"
 summary = "Gérer durablement un petit bois et des arbres têtards (trognes), bûcheronner en sécurité, faucher silencieusement à la faux autrichienne, plesser une haie vive, infiltrer l'eau et bâtir une mare écologique."
 
   [[modules.chapters]]
@@ -2372,6 +2425,33 @@ summary = "Gérer durablement un petit bois et des arbres têtards (trognes), b�
       "Lors de la prochaine forte pluie, sortez 10 minutes observer où l'eau ruisselle vite, où elle stagne et où un trop-plein naturel pourrait s'écouler sans jamais gêner un voisin en aval.",
       "Faites le test du boudin sur une poignée de sous-sol humide (sous la couche d'humus) pour savoir si votre terre est assez argileuse (≥ 30 %) ou nécessiterait de la bentonite/EPDM pour une mare.",
       "Tracez une courbe de niveau d'essai de 6 m à l'aide d'un niveau en A étalonné (méthode du retournement à 180°) ou d'un niveau à eau transparent.",
+    ]
+
+
+  [[modules.chapters]]
+  slug = "clotures-electriques-terrassement-chemins"
+  number = "24.5"
+  title = "Clôtures durables, clôture électrique (prise de terre), portails & aménagement du terrain"
+  subtitle = "Poser des piquets d'angle et jambes de force qui ne bougent pas en 20 ans, maîtriser la physique de la clôture électrique (joules, terre, testeur), choisir ses grillages et empierrer un chemin."
+  published = true
+  file = "chapters/foret-05-clotures-amenagement.md"
+  quiz = "chapters/foret-05-clotures-amenagement.quiz.toml"
+  cover_image = "cloture-electrique-piquet-angle.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-clotures-terrain"
+    title = "Dimensionneur clôtures durables, électrificateur (Joules/terre) & grillages par espèce"
+    script = "widget-clotures-terrain.js"
+
+    [modules.chapters.mission]
+    title = "Auditer vos angles de clôture, tester une prise de terre ou repérer une zone boueuse à empierrer"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Inspectez vos clôtures ou portails existants : repérez tout piquet d'angle qui penche (manque de jambe de force / portique en H) et vérifiez que la diagonale de vos portails monte bien du coin bas côté gonds vers le coin haut côté serrure.",
+      "Si vous avez une clôture électrique, vérifiez l'état des piquets de terre (galvanisés d'1 m en sol humide, jamais de fer rouillé !) et dégagez toute herbe haute touchant le fil bas.",
+      "Repérez le principal passage boueux hivernal de votre terrain et estimez sa surface pour prévoir décaissement, géotextile séparateur et grave concassée 0/31,5 avec bombement central.",
     ]
 
 [[modules]]
@@ -2589,8 +2669,34 @@ summary = "Fumiers et laine brute, basse-cour, producteurs de lait et de laine, 
     ]
 
   [[modules.chapters]]
-  slug = "reglementation-elevage-sanitaire"
+  slug = "reproduction-elevage-couvaison-essaimage"
   number = "25.9"
+  title = "Reproduction en élevage & renouvellement du cheptel : couvaison/mirage, mise bas/colostrum & essaims/reines"
+  subtitle = "Renouveler sereinement sa basse-cour (poule couveuse vs incubateur, mirage à J7), accompagner une mise bas sans panique (colostrum vital < 6 h, dystocie) et diviser une ruche."
+  published = true
+  file = "chapters/elevage-09-reproduction-cheptel.md"
+  quiz = "chapters/elevage-09-reproduction-cheptel.quiz.toml"
+  cover_image = "reproduction-couvaison-essaim.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-reproduction-elevage"
+    title = "Calendrier & guide de reproduction : incubation/mirage, gestation/colostrum & essaims"
+    script = "widget-reproduction-elevage.js"
+
+    [modules.chapters.mission]
+    title = "Préparer votre kit naissance / couvaison et planifier le renouvellement génétique sur 2 ans"
+    duration = "15 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Préparez et vérifiez votre trousse de naissance ou d'incubation selon votre cheptel (lampe LED froide + thermomètre indépendant + panneau radiant pour la basse-cour ; ou teinture d'iode + lubrifiant + numéro du vétérinaire affiché + colostrum de secours pour ruminants).",
+      "Calculez dans l'atelier du chapitre les dates jalons exactes de votre prochaine couvée, mise bas ou division d'essaim printanière et reportez-les sur votre calendrier.",
+      "Notez dans votre carnet l'origine de vos reproducteurs mâles actuels et fixez la date de renouvellement/échange hors lignée à 2 ans pour éviter toute consanguinité.",
+    ]
+
+  [[modules.chapters]]
+  slug = "reglementation-elevage-sanitaire"
+  number = "25.10"
   title = "Réglementation, bien-être animal & vente de produits animaux en France"
   subtitle = "Déclarations obligatoires dès le 1ᵉʳ animal (NAPI, EDE, SIRE, biosécurité), règles sanitaires œufs/lait/viande/miel, PLU et bien-être."
   published = true
@@ -2727,7 +2833,7 @@ summary = "Maîtriser allumage du feu et réchauds autonomes, cuisson sobre et b
 [[modules]]
 id = "savoir-faire-alimentaires-savonnerie"
 number = 27
-title = "Laiterie maison, levain, savonnerie & cueillette sauvage"
+title = "Laiterie, levain, savonnerie, cueillette, champignons & hydrolats"
 summary = "Faire sa crème, son beurre et ses fromages, maîtriser le pain au levain et le vinaigre, formuler un savon à froid en toute sécurité et cueillir les plantes sauvages sans confusion."
 
   [[modules.chapters]]
@@ -2834,10 +2940,63 @@ summary = "Faire sa crème, son beurre et ses fromages, maîtriser le pain au le
       "Vérifiez que la station est propre (loin des routes, champs traités et déjections) et appliquez la cuisson > 65 °C si vous êtes en zone d'échinococcose.",
     ]
 
+
+  [[modules.chapters]]
+  slug = "champignons-sauvages-securite-mycologique"
+  number = "27.5"
+  title = "Cueillette des champignons sauvages & sécurité mycologique : anatomie, espèces sûres & confusions mortelles"
+  subtitle = "Lire lames, tubes, plis, volve et sporée ; maîtriser 6 espèces socles sûres (cèpes, girolles, trompettes, pieds-de-mouton…) face aux 5 syndromes mortels et aux règles d'or de cuisson."
+  published = true
+  file = "chapters/cueillette-05-champignons-sauvages.md"
+  quiz = "chapters/cueillette-05-champignons-sauvages.quiz.toml"
+  cover_image = "champignons-sauvages-anatomie.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-champignons-sauvages"
+    title = "Atelier de sécurité mycologique : 6 dilemmes de terrain & dépistage des sosies mortels"
+    script = "widget-champignons-sauvages.js"
+
+    [modules.chapters.mission]
+    title = "Préparer votre kit mycologique sûr et réaliser une première sporée d'observation (sans manger)"
+    duration = "20 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Préparez votre panier en osier aéré (bannissez tout sac plastique !), votre couteau-brosse, notez le numéro du Centre Antipoison dans votre téléphone et repérez la société mycologique la plus proche de chez vous.",
+      "Lors d'une balade en forêt ou sur un champignon de jardin, observez sans rien consommer : type d'hyménium (tubes, plis, aiguillons ou lames), arbre partenaire, présence éventuelle d'anneau et de volve en soulevant délicatement la base entière du pied.",
+      "Réalisez une première sporée pédagogique chez vous (chapeau mature posé 6 h sous un verre à cheval sur une feuille mi-blanche / mi-noire) et notez la couleur exacte des spores dans votre carnet.",
+    ]
+
+  [[modules.chapters]]
+  slug = "distillation-hydrolats-seves-sucres-sel"
+  number = "27.6"
+  title = "Distillation douce (hydrolats & cadre légal Douanes), sèves d'arbres, sucres locaux & gestion du sel"
+  subtitle = "Physique de l'entraînement à la vapeur, déclaration obligatoire d'alambic en France, récolte respectueuse de la sève de bouleau, sirops naturels et réalisme stratégique du sel."
+  published = true
+  file = "chapters/cueillette-06-hydrolats-seves-sucres.md"
+  quiz = "chapters/cueillette-06-hydrolats-seves-sucres.quiz.toml"
+  cover_image = "alambic-hydrolat-seve-bouleau.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-hydrolats-seves"
+    title = "Calculateur Hydrolats, sèves d'arbres, sirops locaux & réserve stratégique de sel"
+    script = "widget-hydrolats-seves.js"
+
+    [modules.chapters.mission]
+    title = "Auditer votre réserve de sel marin non iodé et repérer vos ressources locales (verger, bouleaux)"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Vérifiez l'étiquette de votre sel de cuisine et de conserve : assurez-vous de disposer d'au moins 2–3 kg/personne de sel marin pur non iodé sans anti-agglomérant (E535/E536) conservé bien au sec en bocal ou seau PEHD hermétique.",
+      "Utilisez le calculateur du chapitre pour comparer l'énergie bois nécessaire entre sirop de pommes (7 L → 1 L) et sève d'érable (60–80 L → 1 L) et repérez un pressoir ou apiculteur local autour de vous.",
+      "Si vous envisagez un jour de distiller des hydrolats, notez les coordonnées de votre bureau de Douanes (DGDDI) et la règle du ratio 1:1 + conservation au réfrigérateur (4–6 °C) en verre teinté stérile.",
+    ]
+
 [[modules]]
 id = "artisanat-vannerie-outils-materiaux"
 number = 28
-title = "Vannerie, outils maison, cordages, laine & terre crue"
+title = "Vannerie, bois vert, forge, textiles/cuir & terre crue"
 summary = "Tresser ses propres paniers en osier et plessis, tailler ses manches en bois vert, s'initier à la forge low-tech, fabriquer cordes et fils de laine, bâtir en terre crue et cuire ses oyas."
 
   [[modules.chapters]]
@@ -2944,10 +3103,37 @@ summary = "Tresser ses propres paniers en osier et plessis, tailler ses manches 
       "Notez ce ratio dans votre carnet : vous connaîtrez exactement la formulation gratuite de votre terrain pour un futur enduit, muret en bauge ou four à pain !",
     ]
 
+
+  [[modules.chapters]]
+  slug = "couture-utilitaire-reparation-cuir-textiles"
+  number = "28.5"
+  title = "Couture utilitaire, réparation de vêtements & cuir, toile cirée (waxed canvas), tricot & tissage"
+  subtitle = "Faire durer ses vêtements de travail et ses bottes 15 ans : machine mécanique robuste, reprises solides, toile cirée maison à la cire d'abeille, entretien du cuir et bases du tricot/tissage."
+  published = true
+  file = "chapters/artisanat-05-couture-cuir-textiles.md"
+  quiz = "chapters/artisanat-05-couture-cuir-textiles.quiz.toml"
+  cover_image = "couture-utilitaire-cuir-toile-ciree.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-couture-cuir"
+    title = "Assistant Couture utilitaire, entretien du cuir & formulateur de toile cirée (waxed canvas)"
+    script = "widget-couture-cuir.js"
+
+    [modules.chapters.mission]
+    title = "Réaliser une réparation durable (bouton à queue, curseur zip ou entretien d'une paire de bottes cuir)"
+    duration = "20 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Inspectez vos vestes, pantalons de jardin et bottes : choisissez une pièce fatiguée (bouton lâche, genou aminci, zip qui s'ouvre ou cuir sec) avant qu'elle ne devienne irréparable.",
+      "Exécutez le geste adapté : pose d'un bouton avec allumette + queue de fil, lecture du numéro au dos d'un curseur de zip à remplacer, ou brossage + séchage loin du radiateur + fine couche de baume cire/suif sur vos chaussures cuir.",
+      "Rassemblez dans une petite boîte d'atelier vos essentiels : aiguilles Jeans 100/16, fil polyester fort, bloc de cire d'abeille, alêne + fil poissé et quelques chutes de denim solide.",
+    ]
+
 [[modules]]
 id = "habitat-autonome-construction-reseaux"
 number = 29
-title = "Habitat autonome, construction & réseaux (de la tente à la maison)"
+title = "Habitat autonome, construction, réseaux & phytoépuration"
 summary = "Comparer tous les habitats (tente, van, roulotte, tiny house, cabane, maison passive), maîtriser les techniques et matériaux de construction, la réglementation française, la viabilisation, l'autonomie eau/électricité, le chauffage et le stockage alimentaire."
 
   [[modules.chapters]]
@@ -3106,6 +3292,33 @@ summary = "Comparer tous les habitats (tente, van, roulotte, tiny house, cabane,
       "Si vous utilisez un poêle, chaudière ou chauffage mobile, vérifiez la date de validité et les piles de votre détecteur CO et votre prochain ramonage.",
     ]
 
+
+  [[modules.chapters]]
+  slug = "phytoepuration-habitat-eaux-grises-spanc"
+  number = "29.7"
+  title = "Phytoépuration complète de l'habitat : filtres plantés de roseaux, bac à graisse, eaux grises & SPANC"
+  subtitle = "Concevoir, dimensionner et entretenir un assainissement écologique agréé (eaux grises + toilettes sèches ou eaux totales), éviter le colmatage et réussir son contrôle SPANC."
+  published = true
+  file = "chapters/habitat-07-phytoepuration-eaux-grises.md"
+  quiz = "chapters/habitat-07-phytoepuration-eaux-grises.quiz.toml"
+  cover_image = "phytoepuration-habitat-roseaux.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-phytoepuration-maison"
+    title = "Dimensionneur Phytoépuration de l'habitat : surfaces m²/EH, graviers, alternance & dossier SPANC"
+    script = "widget-phytoepuration-maison.js"
+
+    [modules.chapters.mission]
+    title = "Auditer votre assainissement actuel (ou futur site) et vérifier vos produits ménagers"
+    duration = "15 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Comptez le nombre de pièces principales (EH réglementaire) de votre logement et testez dans le dimensionneur la différence de surface entre eaux grises + toilettes sèches et eaux totales.",
+      "Vérifiez sur votre terrain le dénivelé naturel entre la sortie d'évacuation maison et la zone basse disponible (≥ 1,5 m = fonctionnement gravitaire 0 W par chasse à auget) et vérifiez que les eaux pluviales sont bien séparées.",
+      "Inspectez vos placards sous évier et salle de bain : bannissez lingettes, eau de Javel concentrée, huiles de friture et déboucheurs chimiques des canalisations.",
+    ]
+
 [[modules]]
 id = "atelier-bricolage-renovation"
 number = 30
@@ -3245,7 +3458,7 @@ summary = "Acquérir les bases techniques qui rendent autonome à la ferme comme
 [[modules]]
 id = "sante-terrain-ergonomie-secours"
 number = 31
-title = "Santé au terrain, ergonomie du corps & premiers secours ruraux"
+title = "Santé au terrain, ergonomie, premiers secours & résilience de crise"
 summary = "Préserver votre outil le plus irremplaçable — votre corps — sur trente ans : biomécanique lombaire et prévention des TMS, prévention médicale calme des risques biologiques de campagne et gestes vitaux de premiers secours avant l'arrivée du 15 / 112."
 
   [[modules.chapters]]
@@ -3326,10 +3539,37 @@ summary = "Préserver votre outil le plus irremplaçable — votre corps — sur
       "Renseignez-vous sur la prochaine session de formation PSC (Premiers Secours Citoyen) près de chez vous (Croix-Rouge, Protection Civile ou sapeurs-pompiers).",
     ]
 
+
+  [[modules.chapters]]
+  slug = "resilience-coupures-crise-radio-autonomie"
+  number = "31.4"
+  title = "Résilience aux coupures longues & gestion de crise (72 h → 15 j) : congélateur, eau, radio PMR446 & plan familial"
+  subtitle = "Rester calme, lucide et utile face à une coupure réseau, tempête, inondation ou sécheresse : sauver ses réserves, éclairer/communiquer sans réseau (radio, PMR446, LoRa) et bâtir un plan réaliste."
+  published = true
+  file = "chapters/secours-04-resilience-coupures-crise.md"
+  quiz = "chapters/secours-04-resilience-coupures-crise.quiz.toml"
+  cover_image = "resilience-crise-radio-kit72h.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-resilience-crise"
+    title = "Auditeur de résilience 72 h → 15 j : eau potable, congélateur, secours électrique & plan de crise"
+    script = "widget-resilience-crise.js"
+
+    [modules.chapters.mission]
+    title = "Préparer votre fiche familiale de crise papier et optimiser votre congélateur"
+    duration = "20 min"
+    log_action = "soin"
+    log_crop = ""
+    steps = [
+      "Rédigez une fiche papier (glissée dans votre sac de secours) regroupant : numéros familiaux importants, un contact proche hors département, votre point de ralliement, l'emplacement des coupures eau/gaz/électricité et les fréquences France Inter / ICI.",
+      "Placez 2 à 4 bouteilles d'eau remplies aux 4/5 dans les espaces vides de votre congélateur (inertie gratuite + réserve d'eau en cas de panne) et vérifiez les piles de votre lampe frontale, radio FM et détecteur CO.",
+      "Vérifiez votre stock tampon d'eau potable 72 h (3 L/personne/jour) et identifiez 1 ou 2 voisins âgés ou isolés auprès de qui prendre des nouvelles en cas de tempête.",
+    ]
+
 [[modules]]
 id = "meteo-orientation-autonomie-realiste"
 number = 32
-title = "Météo de terrain, orientation & autonomie réaliste"
+title = "Météo de terrain, orientation, autonomie réaliste & vie collective"
 summary = "Lire les nuages et la pression barométrique, s'orienter au soleil et aux étoiles sans GPS, puis bâtir une feuille de route d'autonomie réaliste, sûre et collective sur 3 ans."
 
   [[modules.chapters]]
@@ -3382,4 +3622,30 @@ summary = "Lire les nuages et la pression barométrique, s'orienter au soleil et
       "Utilisez le planificateur du chapitre avec votre temps libre réel par semaine (sans surestimer vos soirées ni vos week-ends).",
       "Inscrivez dans votre carnet vos 3 chantiers prioritaires de l'Année 1 à fort levier et grand plaisir (ex. eau de pluie, levain, marmite norvégienne, savon ou potager paillé).",
       "Listez 2 équipements ou savoir-faire que vous choisissez volontairement de mutualiser autour de vous (autoclave, pressoir, broyeur, moulin, atelier bois/forge ou voisins jardiniers).",
+    ]
+
+  [[modules.chapters]]
+  slug = "vie-collective-ecolieux-gouvernance-partage"
+  number = "32.3"
+  title = "Vie collective, écolieux, gouvernance partagée & transmission : statuts, sociocratie, charte & mutualisation"
+  subtitle = "Pourquoi l'autarcie solitaire échoue et comment réussir un projet collectif sur 20 ans : statuts juridiques, décision par consentement, règles d'argent et de sortie, prévention des conflits et entraide."
+  published = true
+  file = "chapters/collectif-03-ecolieux-gouvernance.md"
+  quiz = "chapters/collectif-03-ecolieux-gouvernance.quiz.toml"
+  cover_image = "vie-collective-ecolieu-atelier.webp"
+
+    [[modules.chapters.exercises]]
+    id = "atelier-vie-collective"
+    title = "Concepteur de projet collectif & mutualisation : statuts juridiques, gouvernance & audit de charte"
+    script = "widget-vie-collective.js"
+
+    [modules.chapters.mission]
+    title = "Identifier votre premier pas concret d'entraide ou rédiger l'ébauche de vos 6 clauses clés"
+    duration = "20 min"
+    log_action = "observation"
+    log_crop = ""
+    steps = [
+      "Situez honnêtement votre envie actuelle sur l'échelle des 4 niveaux de collectif (entraide voisinage, atelier/CUMA mutualisé, habitat participatif ou écolieu) et vérifiez votre besoin personnel d'espace privé.",
+      "Si vous visez un niveau 1 ou 2 : proposez cette semaine à 2 ou 3 voisins un premier partage concret (relais poulailler/arrosage, achat groupé de broyat/graines ou prêt d'un outil coûteux).",
+      "Si vous mûrissez un projet d'habitat participatif ou d'écolieu : ouvrez un carnet et notez vos lignes non négociables sur les 6 clauses (privé/collectif, argent, travail invisible, essai 6–12 mois, clause de sortie et transmission).",
     ]

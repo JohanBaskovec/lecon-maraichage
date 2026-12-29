@@ -1,6 +1,6 @@
 Vous avez envie de faire pousser vos premiers légumes sains, mais vous ne savez pas par quel bout attraper le sujet — ni même si « c'est la bonne saison » pour commencer ? Bonne nouvelle : **ce manuel a été pensé pour partir de zéro**, sans motoculteur, sans produits chimiques de synthèse, et sans avoir besoin d'un diplôme d'agronomie.
 
-Avant de plonger dès le chapitre suivant dans les secrets scientifiques du sol vivant, prenons dix minutes pour poser votre **boussole** : quelle est notre approche, que faire **dès cette semaine** selon le mois où vous ouvrez ce cours, combien de temps y consacrer réellement sans vous décourager, et comment naviguer sereinement dans les 26 modules.
+Avant de plonger dès le chapitre suivant dans les secrets scientifiques du sol vivant, prenons dix minutes pour poser votre **boussole** : quelle est notre approche, que faire **dès cette semaine** selon le mois où vous ouvrez ce cours, combien de temps y consacrer réellement sans vous décourager, et comment naviguer sereinement dans les 32 modules.
 
 {{figure:bien-demarrer-potager.webp|Planche 1 — L'esprit du maraîchage bio manuel sur sol vivant : quelques planches permanentes paillées et jamais piétinées, un composteur à mi-ombre, un récupérateur d'eau proche, un simple carnet d'observations et le plaisir de récolter dès la première saison.|Illustration aquarelle d'un premier potager bio manuel composé de trois planches paillées, un composteur en bois, un tonneau d'eau de pluie, un panier de radis et carottes et un carnet d'observation}}
 

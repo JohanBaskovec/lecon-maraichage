@@ -385,3 +385,43 @@ rows = [
 ]
 tip_label = "Les 3 numéros & la règle d'or d'urgence"
 tip = "En Europe : 15 (SAMU), 18 (Pompiers), 112 (Urgences européennes, accessible même hors réseau de votre opérateur) et 114 (SMS pour sourds/malentendants). En cas de plaie grave, choc allergique ou accident de machine : protégez la zone, alertez immédiatement et ne laissez jamais la victime seule."
+
+# Fiches terrain A4 complémentaires (23 & 24) — L'Atelier du Sol Vivant
+
+[[sheets]]
+number = 23
+id = "fiche-23"
+title = "Vigne bio, jardin-forêt, pépinière d'arbres, reproduction élevage & champignons sauvages"
+search_summary = "Vigne bio cépages PIWI taille Guyot Royat ouillage vinification, jardin-forêt 7 strates actinorhizes Frankia, pépinière stratification froide marcottage en cépée, couvaison mirage oeufs colostrum dystocie essaimage ruche, champignons sauvages amanite phalloïde cortinaire galère cuisson"
+kind = "table"
+columns = ["Domaine", "Repère technique / Chiffre clé", "Sécurité ou règle d'or à respecter"]
+rows = [
+  ["Vigne bio & cépages PIWI", "Cépages résistants mildiou/oïdium (Solaris, Muscaris, Johanniter, Souvignier gris, Prior, Artaban) · Taille Guyot simple : 1 baguette (6–8 yeux) + 1 courson (2 yeux) ou cordon de Royat", "Tailler tard (fév.–mars) en zone gélive pour retarder le débourrement ; préférer les cépages PIWI pour éviter les pulvérisations répétées de cuivre."],
+  ["Vinification naturelle & ouillage", "Fermentation alcoolique 18–25 °C · Soutirage fin de fermentation · Ouillage hebdomadaire (remplir dame-jeanne/fût à ras bord) + bonde hydraulique", "L'air (O₂) déclenche la piqûre acétique (bactéries Acetobacter → vinaigre) et l'oxydation ; ventiler impérativement tout chai/cave (CO₂ de fermentation asphyxiant !)."],
+  ["Jardin-forêt (7 strates) & azote", "7 strates : canopée, arbres bas, arbustes, herbacées, couvre-sol, rhizosphère (racines), lianes · Fixateurs d'azote actinorhiziens (Frankia) : aulne, éléagnus, argousier + Fabacées ligneuses", "Respecter la lumière réelle sous climat tempéré (espacer la canopée pour garder 40–50 % d'éclairement au sol) et ne pas planter de noyer (juglone) contre les fruitiers sensibles."],
+  ["Pépinière maison & stratification", "Stratification froide humide : 2–5 °C pendant 60–120 j dans sable humide (grillage anti-rongeurs) pour lever la dormance · Marcottage en cépée : butter la souche mère pour cloner les porte-greffes", "Ne jamais noyer le sable (pourriture anaérobie) ni laisser dessécher ; étiqueter de façon indélébile (zinc/crayon gras) chaque variété et porte-greffe."],
+  ["Couvaison & mirage des œufs", "Durées : poule 21 j · cane 28 j · oie 30 j · caille 17 j · Couveuse : 37,7 °C, 45–55 % HR puis 65 % HR les 3 derniers jours · Mirage à la lampe LED à J7 et J14", "Écarter aussitôt tout œuf clair ou embryon mort (« anneau de sang ») au mirage : un œuf pourri peut éclater et contaminer toute la couvée."],
+  ["Mises bas, colostrum & essaimage", "Colostrum maternel vital dans les 2–6 premières heures (anticorps IgG) · Dystocie : > 30–60 min d'efforts sans progression → vétérinaire · Ruche : division/essaim artificiel dès cellules royales operculées", "Ne jamais tirer brutalement un petit mal présenté (risque de déchirure mortelle) ; laisser un couloir de ventilation et vérifier la présence de la reine avant toute division."],
+  ["Champignons sauvages (mycologie)", "Espèces sûres débutant (tubes/plis/aiguillons) : cèpe de Bordeaux, girolle, trompette-de-la-mort, pied-de-mouton · Mortels absolus : amanite phalloïde (lames blanches + anneau + volve), cortinaire couleur de rocou, galère marginée", "Tolérance zéro : cueillir entier (pied + volve visible), panier osier aéré (jamais de sac plastique), contrôle pharmacien/société mycologique, cuisson à cœur ≥ 15–20 min obligatoire (morilles, bolets, girolles)."],
+]
+tip_label = "Tolérance zéro en mycologie & biosécurité"
+tip = "Ne vous fiez JAMAIS uniquement à une application photo pour manger un champignon : une seule amanite phalloïde dans un panier empoisonne tout le repas (syndrome phalloïdien mortel à retardement 6–24 h après ingestion). En cas de doute ou de symptôme digestif retardé, appelez immédiatement le 15 ou le Centre Antipoison en gardant les restes."
+
+[[sheets]]
+number = 24
+id = "fiche-24"
+title = "Hydrolats & Douanes, couture/cuir, clôtures électriques, phytoépuration SPANC, crise 72 h–15 j & collectif"
+search_summary = "Hydrolat entraînement vapeur règle 1:1 alambic Douanes sève bouleau, couture utilitaire toile cirée waxed canvas point sellier cuir, clôture électrique jambe de force prise de terre 3 piquets électrificateur joules, phytoépuration filtre planté roseaux bac à graisse SPANC, coupure crise 72 h 15 j radio PMR446 LoRa, écolieu sociocratie consentement clause de sortie"
+kind = "table"
+columns = ["Autonomie / Collectif", "Norme / Dimensionnement exact", "Cadre légal ou règle de sécurité"]
+rows = [
+  ["Hydrolats & alambic (Douanes)", "Entraînement à la vapeur d'eau (plante sur grille, jamais bouillie) · Règle 1:1 : 1 kg plante fraîche → 1 L d'hydrolat · Conservation au frais (4–12 °C) en flacon opaque", "Détention d'un alambic strictement encadrée par les Douanes (autorisation/déclaration préalable obligatoire en France) ; interdiction formelle de distiller de l'alcool hors statut légal."],
+  ["Sèves, sucres & sel naturel", "Sève de bouleau (fin fév.–mars) : 1 perçage Ø 6–8 mm sur 3–4 cm sur arbre mature (Ø > 25 cm), ≤ 5 L/arbre, rebouchage au tourillon bois · Conservation fraîche 3–5 j ou lactofermentée", "Ne jamais saigner un jeune arbre ni multiplier les trous sur un même tronc ; l'évaporation en sirop demande 40 L (érable) à 100 L (bouleau) de sève pour 1 L."],
+  ["Couture utilitaire, toile cirée & cuir", "Toile cirée (waxed canvas) : coton serré ≥ 300 g/m² imprégné cire d'abeille + huile de lin ou paraffine à chaud · Cuir tannage végétal : point sellier 2 aiguilles + fil de lin poissé", "Le point sellier croise deux fils indépendants dans chaque trou : même si un fil s'use ou casse, la couture ne se défait pas (contrairement au point machine)."],
+  ["Clôtures électriques & terrassement", "Jambe de force solidement calée à chaque angle/portail · Prise de terre : 3 piquets galvanisés ≥ 1 m espacés de 3 m en sol humide · Électrificateur : 1–2 J (bovins/chevaux), 3–5 J (ovins/caprins/sangliers) · Ligne ≥ 4 000 V", "90 % des pannes viennent d'une mauvaise prise de terre ou d'herbes touchant le fil bas : contrôler au voltmètre de clôture et signaler par panneaux jaunes en bordure de voie publique."],
+  ["Phytoépuration & contrôle SPANC", "Filtre planté de roseaux (Phragmites australis) à 2 étages (1er vertical + 2e horizontal) : 1,5 à 2,5 m²/EH · Bac à graisses / dégrilleur en amont sur eaux grises · Entretien : faucardage annuel en fin d'hiver", "Tout assainissement non collectif (ANC) exige un dossier d'étude de sol et la validation préalable + contrôle de conformité du SPANC (mairie/intercommunalité) avant travaux."],
+  ["Résilience coupures (72 h – 15 j) & radio", "Eau potable : 3 L/pers./j + filtre gravitaire 0,2 µm · Congélateur plein fermé : tient 24–48 h sans ouvrir · Radio hors réseau : PMR446 sans licence (0,5 W, 1–5 km) + balises LoRa/Meshtastic basse conso + radio FM/AM piles", "Zéro groupe électrogène, brasero ou réchaud gaz/bois non raccordé en intérieur (monoxyde de carbone CO mortel) ; toujours garder un détecteur CO sur piles et des bougies sécurisées."],
+  ["Vie collective, écolieux & sociocratie", "Gouvernance par consentement (sociocratie) : une proposition passe s'il n'y a aucune objection raisonnée et argumentée · Élection sans candidat · Cercles autonomes à double lien", "Règle vitale avant tout achat commun : rédiger statuts (SCI/SCIA/coopérative), pacte d'associés, budget d'entretien, charte de médiation et CLAUSE DE SORTIE chiffrée devant notaire."],
+]
+tip_label = "Conformité légale & pacte écrit"
+tip = "Deux clés évitent 90 % des drames en autonomie rurale : anticiper les cadres légaux incontournables (SPANC avant tout chantier d'eau usée, Douanes pour tout alambic) et formaliser par écrit les règles d'argent, de travail et de sortie avant de lancer un projet collectif."

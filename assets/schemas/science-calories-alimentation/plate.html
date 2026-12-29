@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1344px; height: 756px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.plate {
+  position: relative; width: 1344px; height: 756px;
+  background:
+    radial-gradient(ellipse at 50% 35%, rgba(255,253,248,0.75) 0%, transparent 65%),
+    #FAF7F0;
+}
+.art { position: absolute; mix-blend-mode: multiply; object-fit: contain; }
+svg.overlay { position: absolute; inset: 0; width: 1344px; height: 756px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style></head>
+<body data-width="1344" data-height="756">
+<div class="plate">
+  <!-- 5 Watercolor Botanical Crop Groups aligned cleanly under the 5 chart bars -->
+  <img class="art" src="{{IMG:tubers.webp}}"  style="left:118px; top:480px; width:196px; height:164px;" alt="" />
+  <img class="art" src="{{IMG:cereals.webp}}" style="left:368px; top:480px; width:188px; height:164px;" alt="" />
+  <img class="art" src="{{IMG:nuts.webp}}"    style="left:612px; top:486px; width:184px; height:152px;" alt="" />
+  <img class="art" src="{{IMG:beans.webp}}"   style="left:852px; top:488px; width:186px; height:148px;" alt="" />
+  <img class="art" src="{{IMG:leafy.webp}}"   style="left:1096px; top:478px; width:188px; height:168px;" alt="" />
+
+  <svg class="overlay" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg">
+    <!-- Top concise title line + daily adult benchmark -->
+    <text x="672" y="42" text-anchor="middle" class="serif" font-size="27" font-weight="700" fill="#2D241C">Densité calorique réelle par m² cultivé (kcal / m² / récolte)</text>
+    <text x="672" y="67" text-anchor="middle" class="serif" font-style="italic" font-size="16" fill="#5D4F42">Comparaison face au besoin énergétique quotidien d'un adulte actif (~2 300 kcal / jour)</text>
+
+    <!-- Chart coordinate system:
+         Y baseline (0 kcal) = y=462
+         Top (2 600 kcal) = y=98  -> scale: 364 px / 2600 kcal = 0.14 px/kcal
+         1000 kcal = 140 px -> y=322
+         2000 kcal = 280 px -> y=182
+         2300 kcal = 322 px -> y=140  (ADULT DAILY BENCHMARK!)
+         500 kcal = 70 px -> y=392
+         1500 kcal = 210 px -> y=252
+         2500 kcal = 350 px -> y=112
+    -->
+    <line x1="98" y1="462" x2="1308" y2="462" stroke="#7A6A57" stroke-width="2"/>
+    <line x1="98" y1="462" x2="98" y2="96" stroke="#7A6A57" stroke-width="2"/>
+    <polygon points="98,88 92,100 104,100" fill="#7A6A57"/>
+    <text x="90" y="92" text-anchor="end" class="sans" font-size="13.5" font-weight="700" fill="#5D4F42">kcal / m²</text>
+
+    <!-- Grid lines -->
+    <g stroke="#E3D9C7" stroke-width="1.1" stroke-dasharray="5 5">
+      <line x1="98" y1="392" x2="1306" y2="392"/>
+      <line x1="98" y1="322" x2="1306" y2="322"/>
+      <line x1="98" y1="252" x2="1306" y2="252"/>
+      <line x1="98" y1="182" x2="1306" y2="182"/>
+      <line x1="98" y1="112" x2="1306" y2="112"/>
+    </g>
+    <g class="sans" font-size="13" font-weight="600" fill="#685848" text-anchor="end">
+      <text x="88" y="466">0</text>
+      <text x="88" y="396">500</text>
+      <text x="88" y="326">1 000</text>
+      <text x="88" y="256">1 500</text>
+      <text x="88" y="186">2 000</text>
+      <text x="88" y="116">2 500</text>
+    </g>
+
+    <!-- ADULT DAILY NEED BENCHMARK LINE AT 2 300 kcal (y=140) -->
+    <line x1="98" y1="140" x2="1306" y2="140" stroke="#A63F2B" stroke-width="2.6" stroke-dasharray="10 6"/>
+    <rect x="860" y="110" width="438" height="44" rx="8" fill="#FDF1ED" stroke="#A63F2B" stroke-width="1.8"/>
+    <text x="1079" y="130" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="#8C3B2B">REPÈRE : 1 adulte = ~2 300 kcal / jour</text>
+    <text x="1079" y="147" text-anchor="middle" class="sans" font-size="12.5" fill="#5D4F42">(soit ~840 000 kcal / an · 1 kcal = 4,184 kJ)</text>
+
+    <!-- 1. TUBERCULES (x=216) ~2 200 kcal/m² -> height=308 -> y=154 -->
+    <g>
+      <rect x="156" y="154" width="120" height="308" rx="6" fill="#467A4D" fill-opacity="0.82" stroke="#284A2E" stroke-width="2.2"/>
+      <rect x="130" y="90" width="172" height="52" rx="8" fill="#E8F3E9" stroke="#2F5938" stroke-width="1.6"/>
+      <text x="216" y="113" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#1F4425">~2 200 kcal/m²</text>
+      <text x="216" y="133" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#2F5938">≈ 1 jour adulte / m² !</text>
+      <text x="216" y="668" text-anchor="middle" class="serif" font-size="18.5" font-weight="700" fill="#284A2E">Tubercules</text>
+      <text x="216" y="690" text-anchor="middle" class="sans" font-size="13.5" fill="#46392E">Pomme de terre · Patate douce</text>
+      <text x="216" y="710" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#2F5938">Amidon · ~380 m²/an/pers.</text>
+    </g>
+
+    <!-- 2. CÉRÉALES (x=462) ~1 500 kcal/m² -> height=210 -> y=252 -->
+    <g>
+      <rect x="402" y="252" width="120" height="210" rx="6" fill="#D5A64A" fill-opacity="0.84" stroke="#966914" stroke-width="2.2"/>
+      <rect x="376" y="188" width="172" height="52" rx="8" fill="#FBF3E2" stroke="#B67A22" stroke-width="1.6"/>
+      <text x="462" y="211" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#7A4F10">~1 500 kcal/m²</text>
+      <text x="462" y="231" text-anchor="middle" class="sans" font-size="12.5" fill="#5D4F42">Glucides secs (garde 2+ ans)</text>
+      <text x="462" y="668" text-anchor="middle" class="serif" font-size="18.5" font-weight="700" fill="#2D241C">Céréales</text>
+      <text x="462" y="690" text-anchor="middle" class="sans" font-size="13.5" fill="#46392E">Blé · Seigle · Maïs grain</text>
+      <text x="462" y="710" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#7A4F10">4 kcal/g · zéro énergie stockage</text>
+    </g>
+
+    <!-- 3. NOIX & OLÉAGINEUX (x=704) ~1 150 kcal/m² -> height=161 -> y=301 -->
+    <g>
+      <rect x="644" y="301" width="120" height="161" rx="6" fill="#B27D52" fill-opacity="0.84" stroke="#784C28" stroke-width="2.2"/>
+      <rect x="616" y="237" width="176" height="52" rx="8" fill="#F7EFE7" stroke="#A66D40" stroke-width="1.6"/>
+      <text x="704" y="260" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#734119">~1 150 kcal/m²</text>
+      <text x="704" y="280" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#734119">Lipides concentrés : 9 kcal/g</text>
+      <text x="704" y="668" text-anchor="middle" class="serif" font-size="18.5" font-weight="700" fill="#2D241C">Noix &amp; oléagineux</text>
+      <text x="704" y="690" text-anchor="middle" class="sans" font-size="13.5" fill="#46392E">Noix · Noisettes · Châtaignes</text>
+      <text x="704" y="710" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#734119">Arbres vivaces · zéro labour</text>
+    </g>
+
+    <!-- 4. LÉGUMINEUSES SÈCHES (x=946) ~700 kcal/m² -> height=98 -> y=364 -->
+    <g>
+      <rect x="886" y="364" width="120" height="98" rx="6" fill="#6F9A76" fill-opacity="0.84" stroke="#3B6843" stroke-width="2.2"/>
+      <rect x="858" y="300" width="176" height="52" rx="8" fill="#EDF4EE" stroke="#5A8B62" stroke-width="1.6"/>
+      <text x="946" y="323" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#284A2E">~700 kcal/m²</text>
+      <text x="946" y="343" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#2F5938">★ 40–55 g protéines / m²</text>
+      <text x="946" y="668" text-anchor="middle" class="serif" font-size="18.5" font-weight="700" fill="#2D241C">Légumineuses sèches</text>
+      <text x="946" y="690" text-anchor="middle" class="sans" font-size="13.5" fill="#46392E">Haricots secs · Lentilles · Pois</text>
+      <text x="946" y="710" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#2F5938">Protéines (4 kcal/g) + fixe N₂</text>
+    </g>
+
+    <!-- 5. LÉGUMES-FEUILLES (x=1190) ~200 kcal/m² -> height=28 -> y=434 -->
+    <g>
+      <rect x="1130" y="434" width="120" height="28" rx="5" fill="#D57B69" fill-opacity="0.86" stroke="#A63F2B" stroke-width="2.2"/>
+      <rect x="1096" y="366" width="188" height="56" rx="8" fill="#FDF1ED" stroke="#C97B6C" stroke-width="1.6"/>
+      <text x="1190" y="389" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#8C3B2B">~200 kcal/m²</text>
+      <text x="1190" y="409" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#8C3B2B">⚠ 11× moins que la patate !</text>
+      <text x="1190" y="668" text-anchor="middle" class="serif" font-size="18.5" font-weight="700" fill="#8C3B2B">Légumes-feuilles</text>
+      <text x="1190" y="690" text-anchor="middle" class="sans" font-size="13.5" fill="#46392E">Laitues · Épinards · Radis</text>
+      <text x="1190" y="710" text-anchor="middle" class="sans" font-size="13" fill="#685848">94 % d'eau · vitamines &amp; fibres</text>
+    </g>
+
+    <!-- Bottom macro-nutrient pill -->
+    <rect x="106" y="724" width="1192" height="26" rx="6" fill="#F2ECE0"/>
+    <text x="702" y="741" text-anchor="middle" class="sans" font-size="13" fill="#46392E">
+      <tspan font-weight="700" fill="#2D241C">Énergie des nutriments :</tspan>  Glucides = <tspan font-weight="700" fill="#7A4F10">4 kcal/g</tspan>  ·  Protéines = <tspan font-weight="700" fill="#2F5938">4 kcal/g</tspan>  ·  Lipides (huiles, noix) = <tspan font-weight="700" fill="#A63F2B">9 kcal/g</tspan>  ·  Eau &amp; minéraux = <tspan font-weight="700">0 kcal</tspan>
+    </text>
+  </svg>
+</div>
+</body>
+</html>
