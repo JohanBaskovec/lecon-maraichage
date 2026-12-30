@@ -225,7 +225,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calculateur scientifique SAF • Chapitre 27.3</p>
+          <p class="lab-kicker">Calculateur scientifique SAF • Chapitre 29.5</p>
           <h3>Saponification à froid : masses exactes de soude (NaOH), SAP, surgraissage &amp; eau</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

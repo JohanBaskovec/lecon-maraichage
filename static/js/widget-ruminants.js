@@ -107,7 +107,7 @@ if (host) {
       alerts.push("Urgence ovins — CUIVRE LÉTAL : ne donnez jamais de pierre à lécher pour bovins/caprins ni d'herbe sous bouillie bordelaise aux moutons (intoxication mortelle au cuivre).");
     }
     alerts.push("Urgences létales au jardin : évitez trèfle/luzerne jeunes et mouillés (météorisation), pain/grains/fruits tombés en excès (acidose/entérotoxémie) et toute taille d'if, laurier-cerise, rhododendron ou thuya.");
-    alerts.push("Déclaration obligatoire dès le 1ᵉʳ animal à l'EDE (bouclage auriculaire + registre d'élevage — voir Ch. 25.10).");
+    alerts.push("Déclaration obligatoire dès le 1ᵉʳ animal à l'EDE (bouclage auriculaire + registre d'élevage — voir Ch. 23.4).");
 
     return { sp, totalUgb, neededM2, milkYear, cheeseKg, woolKg, woolMulchM2, hayKg, dailyMin, alerts, verdict };
   }
@@ -175,7 +175,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur ruminants • Chapitre 25.3</p>
+          <p class="lab-kicker">Simulateur ruminants • Chapitre 21.5</p>
           <h3>Simulateur ruminants : lait, laine &amp; autonomie en herbe (UGB)</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

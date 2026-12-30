@@ -108,7 +108,7 @@ Pour un panier de récolte robuste sans encore maîtriser la croisée ni la bord
 
 ### Planter sa propre mini-oseraie de 10 m²
 Inutile de posséder une rivière pour récolter 200 à 400 beaux brins d'osier chaque hiver : une bande de **10 m²** en sol frais (ou près d'une sortie de trop-plein de cuve de pluie) suffit largement !
-- **Bouturage d'hiver (janvier à mars)** : suivez le principe du bouturage ligneux ([Ch. 15.1](/cours/multiplication-vegetative-bouturage) et [la fiche Saule & osier](/plantes-sauvages#sauvage-saule-osier)). Coupez des **plançons (boutures)** de 25–30 cm dans des tiges d'un an de *Salix viminalis* ou *S. purpurea*, en respectant strictement le **sens de pousse** (bourgeons tournés vers le haut).
+- **Bouturage d'hiver (janvier à mars)** : suivez le principe du bouturage ligneux ([Ch. 12.2](/cours/multiplication-vegetative-bouturage) et [la fiche Saule & osier](/plantes-sauvages#sauvage-saule-osier)). Coupez des **plançons (boutures)** de 25–30 cm dans des tiges d'un an de *Salix viminalis* ou *S. purpurea*, en respectant strictement le **sens de pousse** (bourgeons tournés vers le haut).
 - **Plantation serrée** : enfoncez les boutures aux trois quarts dans un sol désherbé et paillé (écartement serré de **20 × 40 cm** : cette densité force les pousses à monter droites vers la lumière sans se ramifier !). Comptez environ 100 à 125 boutures pour 10 m².
 - **Conduite en « cépée »** : récoltez intégralement à ras chaque hiver dès la 2ᵉ année. Au bout de 3 ans, une oseraie de 10 m² bien arrosée l'été de plantation produit **5 à 8 kg d'osier sec par an** — de quoi tresser 4 à 6 paniers durables chaque hiver.
 

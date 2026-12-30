@@ -336,7 +336,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Arboriculture méditerranéenne &amp; orangerie • Chapitre 16.9</p>
+        <p class="lab-kicker">Arboriculture méditerranéenne &amp; orangerie • Chapitre 16.10</p>
         <h3>Guide Agrumes, Olivier &amp; Doseur de saumure naturelle d'olives</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

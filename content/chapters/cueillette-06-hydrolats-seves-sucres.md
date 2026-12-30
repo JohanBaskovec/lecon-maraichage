@@ -1,4 +1,4 @@
-Entre la cueillette sauvage ([Ch. 27.4](/cours/cueillette-sauvage-plantes-utiles)), la ruche ([Ch. 25.5](/cours/apiculture-abeilles-miel-cire)) et la lactofermentation ([Ch. 10.4](/cours/conservation-lactofermentation)), quatre savoir-faire discrets méritent un éclairage rigoureux par la physique, le droit français et le bon sens énergétique : **la distillation douce des hydrolats**, **la récolte respectueuse des sèves d'arbres**, **les sucrants locaux réalistes** et **la gestion stratégique du sel (`NaCl`)**.
+Entre la cueillette sauvage ([Ch. 29.1](/cours/cueillette-sauvage-plantes-utiles)), la ruche ([Ch. 22.4](/cours/apiculture-abeilles-miel-cire)) et la lactofermentation ([Ch. 27.1](/cours/conservation-lactofermentation)), quatre savoir-faire discrets méritent un éclairage rigoureux par la physique, le droit français et le bon sens énergétique : **la distillation douce des hydrolats**, **la récolte respectueuse des sèves d'arbres**, **les sucrants locaux réalistes** et **la gestion stratégique du sel (`NaCl`)**.
 
 {{figure:alambic-hydrolat-seve-bouleau.webp|Planche 1 — Quatre ressources complémentaires de la ferme vivante : alambic en cuivre à entraînement vapeur et récipient recueillant l'hydrolat aromatique de lavande, bouleau mature entaillé proprement pour sa sève printanière, bocal de sirop concentré de pommes et pot de gros sel gris marin non iodé.|Illustration naturaliste d'un alambic à hydrolat, d'un bouleau entaillé pour sa sève, d'un bocal de sirop de pommes et d'un pot de gros sel gris}}
 
@@ -58,15 +58,15 @@ En plaine, la fenêtre s'ouvre entre **fin février et fin mars** (2–3 semaine
 Si l'**érable à sucre** nord-américain titre 2–2,5 % de sucre (**~40 L de sève → 1 L de sirop** à 66 °Brix), nos **érables européens** (sycomore, plane) titrent souvent **1–1,5 %** (**60 à 100 L → 1 L de sirop** !). Évaporer 1 L d'eau exigeant `0,63 kWh` de chaleur latente, sur un foyer à bois extérieur (~20 % de rendement), vous brûlez **45 à 90 kg de bois sec fendu pour 1 seul litre de sirop !**
 
 :::terrain Le bon verdict sur le sirop d'érable maison
-Faire un petit bocal de sirop en extérieur sur un réchaud-fusée ([Ch. 26.1](/cours/faire-un-feu-et-rechauds)) est un merveilleux atelier patrimonial — jamais une filière calorique rationnelle sous notre climat !
+Faire un petit bocal de sirop en extérieur sur un réchaud-fusée ([Ch. 32.1](/cours/faire-un-feu-et-rechauds)) est un merveilleux atelier patrimonial — jamais une filière calorique rationnelle sous notre climat !
 :::
 
 ## 3. Sucrants locaux réalistes : comparer sans illusions
 
 | Sucrant local | Matière première & sucres | Énergie de transformation | Conservation & verdict |
 | --- | --- | --- | --- |
-| **Miel local** ([Ch. 25.5](/cours/apiculture-abeilles-miel-cire)) | Nectar concentré par les abeilles (< 18 % d'eau) | **Zéro bois de chauffe** (évaporation par les abeilles !) | Quasi infinie (`Aw < 0,60`). *Jamais aux nourrissons de moins de 1 an !* **N° 1 incontesté.** |
-| **Sirop de fruits réduits** (*sirop de Liège* pommes/poires, *raisiné*) | Jus de pommes/poires (12–15 %) ou moût de raisin (16–20 %) | **Modérée** : **6 à 8 L de jus → 1 L** (6× moins de bois que la sève !) | **1–2 ans** en bocaux chauds (acidité `pH 3,3–3,9` protectrice, [Ch. 23.3](/cours/transformation-conservation-complete)). **Excellent levier pour valoriser un verger.** |
+| **Miel local** ([Ch. 22.4](/cours/apiculture-abeilles-miel-cire)) | Nectar concentré par les abeilles (< 18 % d'eau) | **Zéro bois de chauffe** (évaporation par les abeilles !) | Quasi infinie (`Aw < 0,60`). *Jamais aux nourrissons de moins de 1 an !* **N° 1 incontesté.** |
+| **Sirop de fruits réduits** (*sirop de Liège* pommes/poires, *raisiné*) | Jus de pommes/poires (12–15 %) ou moût de raisin (16–20 %) | **Modérée** : **6 à 8 L de jus → 1 L** (6× moins de bois que la sève !) | **1–2 ans** en bocaux chauds (acidité `pH 3,3–3,9` protectrice, [Ch. 27.3](/cours/transformation-conservation-complete)). **Excellent levier pour valoriser un verger.** |
 | **Sirop de betterave sucrière** (*Beta vulgaris*) | Racine (16–20 % saccharose) | **Lourde** : lavage, râpage, cuisson, pressage et réduction (10 kg → ~1 kg de mélasse sombre). | Goût terreux marqué ; obtenir du sucre blanc cristallisé chez soi est quasiment impossible (chaulage + carbonatation industriels). **Curiosité automnale.** |
 | **Sirop de malt d'orge** | Orge germée (amidon → maltose par **amylases** à 62–65 °C) | **Moyenne** : maltage + empâtage précis + filtration + réduction. | Pouvoir sucrant doux (~35 % du saccharose), notes de caramel grillé. **Artisanat complémentaire.** |
 
@@ -74,16 +74,16 @@ Faire un petit bocal de sirop en extérieur sur un réchaud-fusée ([Ch. 26.1](/
 
 À plus de 30 km de la mer, un minéral minuscule échappe presque totalement à l'autoproduction : le **chlorure de sodium (`NaCl`)** — pourtant irremplaçable sur **cinq fronts vitaux** :
 1. **Physiologie humaine & animale** : `Na⁺` et `Cl⁻` régulent l'influx nerveux, l'équilibre hydrique et l'acidité gastrique (`HCl`) (~2–5 g/j/adulte ; pierres à lécher pour les ruminants).
-2. **Lactofermentation** ([Ch. 10.4](/cours/conservation-lactofermentation)) : 2–3 % de sel non iodé conservent les légumes tout l'hiver sans électricité.
-3. **Fromagerie & beurre** ([Ch. 27.1](/cours/beurre-creme-fromages-maison)) : égouttage du caillé, croûtage et sélection de la flore.
-4. **Salaison & charcuterie sèche** ([Ch. 25.8](/cours/abattage-salaison-charcuterie-tannage)) : 2,8–3,5 % de sel exact (`Aw < 0,90`).
-5. **Stabilisation des peaux avant tannage** ([Ch. 25.8](/cours/abattage-salaison-charcuterie-tannage)) : le sel fin sec stoppe la putréfaction en 48 h.
+2. **Lactofermentation** ([Ch. 27.1](/cours/conservation-lactofermentation)) : 2–3 % de sel non iodé conservent les légumes tout l'hiver sans électricité.
+3. **Fromagerie & beurre** ([Ch. 28.1](/cours/beurre-creme-fromages-maison)) : égouttage du caillé, croûtage et sélection de la flore.
+4. **Salaison & charcuterie sèche** ([Ch. 23.3](/cours/abattage-salaison-charcuterie-tannage)) : 2,8–3,5 % de sel exact (`Aw < 0,90`).
+5. **Stabilisation des peaux avant tannage** ([Ch. 23.3](/cours/abattage-salaison-charcuterie-tannage)) : le sel fin sec stoppe la putréfaction en 48 h.
 
 ### Pourquoi les « substituts maison » échouent
 Évaporer de l'eau de mer (~35 g/L) sur un feu de bois brûlerait ~50–80 kg de bois par kilo de sel ! Quant au « sel de cendres » de plantes, il contient surtout du **carbonate de potassium (`K₂CO₃`)**, très alcalin et presque sans sodium : **il ne remplace pas `NaCl` physiologiquement et fait rater les lactofermentations !**
 
 ### La réserve stratégique la moins chère et la plus durable du garde-manger
-Conformément au réalisme du [Ch. 32.2](/cours/autonomie-realiste-bilan-collectif), un kilo de sel marin pur coûte **0,60 à 1,50 €** et se conserve **littéralement à l'infini** :
+Conformément au réalisme du [Ch. 36.1](/cours/autonomie-realiste-bilan-collectif), un kilo de sel marin pur coûte **0,60 à 1,50 €** et se conserve **littéralement à l'infini** :
 - **Quantité réaliste** : **2 à 3 kg par personne et par an** (cuisine, lactofermentations et fromages ; ajoutez **+5–10 kg/an** pour les salaisons de viande et les peaux). Un sac de 25 kg couvre 2 à 3 ans de besoins pour une famille !
 - **Qualité universelle** : stockez du **sel marin 100 % pur, non iodé et sans antiagglomérant (`E535/E536`)** (60 % de gros sel gris + 40 % de sel marin fin), adapté à toutes les fermentations. *(Gardez un petit pot de sel iodé au quotidien ou consommez algues, poissons, œufs et laitages pour couvrir vos apports en iode thyroïdien.)*
 - **Stockage au sec** : le sel marin étant hygroscopique en cave humide, transvasez-le dans des **seaux alimentaires PEHD hermétiques** ou de grands bocaux posés hors sol.

@@ -168,7 +168,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-risques-terrain",
   exerciseId: "atelier-risques-terrain",
-  kicker: "Risques biologiques ruraux • Chapitre 31.2",
+  kicker: "Risques biologiques ruraux • Chapitre 35.2",
   heading: "6 situations réelles du terrain : quel est le réflexe médical juste ?",
   tablistLabel: "Situations de risques biologiques",
   tabPrefix: "Cas",

@@ -125,7 +125,7 @@ const CONTAINERS = {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calculateur de pépinière professionnelle • Chapitre 19.1</p>
+          <p class="lab-kicker">Calculateur de pépinière professionnelle • Chapitre 11.2</p>
           <h3>Dimensionner vos semis, votre terreau et votre dose de lumière (DLI)</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-pep-badge aria-live="polite">

@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-bouturage",
   exerciseId: "atelier-bouturage",
-  kicker: "Atelier multiplication végétative • Chapitre 15.1",
+  kicker: "Atelier multiplication végétative • Chapitre 12.2",
   heading: "Choisir le geste exact de bouturage, marcottage ou division",
   tablistLabel: "Choisir un cas de multiplication végétative",
   tabPrefix: "Cas",

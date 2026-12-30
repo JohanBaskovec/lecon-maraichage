@@ -31,7 +31,7 @@ En agronomie biologique, un bilan de fertilisation repose sur une soustraction t
 ### Étage 2 — Les deux fournitures gratuites du sol vivant
 Avant d'acheter le moindre sac d'engrais organique, comptabilisez toujours ce que votre sol vivant produit gratuitement chaque année :
 1. **Minéralisation naturelle de l'humus** : chaque point (%) de matière organique (MO) dans un sol vivant tempéré libère environ **17 à 22 kg d'azote/ha/an** (1,7 à 2,2 g N/m²). Un sol vivant à **4 % de MO** fournit donc déjà gratuitement **70 à 90 kg N/ha/an** (et jusqu'à **120–150 kg N/ha** sous serre chaude où les microbes tournent à plein régime !).
-2. **Restitution d'un engrais vert biomax avec légumineuses** (vesce, trèfle incarnat, féverole — voir [Chapitre 12.1](/cours/engrais-verts-couverts-vegetaux)) : une belle biomasse restituée en surface fournit **+40 à +80 kg N/ha** disponibles dès le printemps, ainsi que du potassium recyclé des couches profondes !
+2. **Restitution d'un engrais vert biomax avec légumineuses** (vesce, trèfle incarnat, féverole — voir [Chapitre 9.1](/cours/engrais-verts-couverts-vegetaux)) : une belle biomasse restituée en surface fournit **+40 à +80 kg N/ha** disponibles dès le printemps, ainsi que du potassium recyclé des couches profondes !
 
 ### Étage 3 — Les compléments organiques ciblés et leurs cinétiques de libération
 
@@ -58,7 +58,7 @@ Quand le bilan montre un déficit ciblé (par exemple **−60 kg N/ha** sur des 
 
 ## 3. Lire et utiliser son analyse de sol tous les 4 ans
 
-Faites réaliser une **analyse de sol agronomique complète** (pH eau, matière organique %, rapport C/N, CEC, P₂O₅ Olsen, K₂O, MgO, CaO et calcaire actif — environ 70 à 120 € en laboratoire agricole, voir [Chapitre 11.2](/cours/passer-au-micro-maraichage)) tous les **4 à 5 ans** :
+Faites réaliser une **analyse de sol agronomique complète** (pH eau, matière organique %, rapport C/N, CEC, P₂O₅ Olsen, K₂O, MgO, CaO et calcaire actif — environ 70 à 120 € en laboratoire agricole, voir [Chapitre 24.1](/cours/passer-au-micro-maraichage)) tous les **4 à 5 ans** :
 - **Si P₂O₅ est déjà « élevé » ou « très élevé »** : réduisez le compost à **≤ 0,4 cm/an** (voire zéro sur un an), passez aux **paillis végétaux et engrais verts légumineux**, et utilisez uniquement des compléments azotés **quasi sans phosphore** (**farine de plumes, corne broyée ou sang desséché** — évitez les tourteaux végétaux comme le ricin ou la luzerne, plus riches en P₂O₅).
 - **Si le rapport K₂O / MgO dépasse 2,5** : attention au blocage du magnésium par excès de potassium (jaunissement internervaire des vieilles feuilles de tomates) : corrigez avec une source de magnésium **sans potassium** autorisée en AB : **kiesérite naturelle** (25–27 % MgO) ou **sel d'Epsom (epsomite) d'origine naturelle certifiée AB** (16 % MgO — le sulfate de magnésium de synthèse étant interdit en bio). Attention : le **Patentkali** (0–0–30 + **10 % MgO**, soit 6 % de Mg élémentaire) affiche lui-même un rapport K₂O/MgO de **3,0** — il n'abaisse donc pas un rapport K₂O/MgO > 2,5 et ne s'utilise que lorsqu'un apport de potassium est **aussi** nécessaire !
 - **Si la MO est < 2,5 %** : priorité absolue au carbone stable (compost mûr, BRF automnal et engrais verts riches en graminées).

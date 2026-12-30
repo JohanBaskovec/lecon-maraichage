@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-microferme",
   exerciseId: "atelier-microferme",
-  kicker: "Atelier micro-maraîchage • Chapitre 11.2",
+  kicker: "Atelier micro-maraîchage • Chapitre 24.1",
   heading: "5 études de cas : analyses de sol & changement d'échelle",
   tablistLabel: "Choisir une étude de cas",
   tabPrefix: "Cas",

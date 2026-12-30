@@ -13,7 +13,7 @@ Le bois ne pourrit **jamais** tout seul : il est dégradé par des champignons l
 3. **Choisissez l'essence adaptée à la classe d'emploi (norme NF EN 335)** :
    - **Douglas hors aubier (cœur rose-orangé), mélèze, châtaignier, cèdre rouge** : naturellement durables en **classe 3** (exposés à la pluie en extérieur, hors contact sol). Idéaux pour les poteaux sur pieds galvanisés, la charpente apparente et les bardages — sans sels de cuivre ni biocides !
    - **Chêne de cœur** : superbe durabilité structurelle (classe 3.2), très résistant mécaniquement (poteaux, linteaux, chevilles), mais très riche en tanins (voir la règle sur la visserie inox plus bas !).
-   - **Robinier faux-acacia** : la seule essence européenne naturellement **classe 4** (contact permanent avec le sol — parfait pour piquets bruts ou pieux, voir [Ch. 28.2](/cours/bois-vert-outils-manches-forge)).
+   - **Robinier faux-acacia** : la seule essence européenne naturellement **classe 4** (contact permanent avec le sol — parfait pour piquets bruts ou pieux, voir [Ch. 30.2](/cours/bois-vert-outils-manches-forge)).
    - **Épicéa / sapin / pin non traité** : réservés aux pièces **strictement abritées** sous toit (chevrons, pannes, ossature intérieure sèche — classe 2).
 
 ## 2. La triangulation (contreventement) : la loi géométrique anti-effondrement
@@ -92,7 +92,7 @@ Ne noyez **jamais** un poteau bois dans la terre ni directement dans le béton p
 
 ## 4. Règles de portée pratiques (solives, chevrons) & ancrage au vent
 
-Sans remplacer une note de calcul d'ingénieur pour une maison d'habitation ([Ch. 29.2](/cours/techniques-construction-et-materiaux)), quelques **ordres de grandeur fiables** évitent de sous-dimensionner un petit abri, une mezzanine légère ou une toiture de cabanon :
+Sans remplacer une note de calcul d'ingénieur pour une maison d'habitation ([Ch. 33.5](/cours/techniques-construction-et-materiaux)), quelques **ordres de grandeur fiables** évitent de sous-dimensionner un petit abri, une mezzanine légère ou une toiture de cabanon :
 
 - **La physique de la hauteur (`I = b × h³ / 12`)** : la rigidité d'une poutre en flexion dépend du **cube de sa hauteur `h`** ! Une solive posée **sur chant** (debout : 63 × 175 mm) est **presque 8 fois plus rigide** que la même pièce posée à plat (175 × 63 mm) ! On pose donc **toujours** chevrons, pannes et solives **sur chant** (la plus grande dimension verticale).
 - **Repère rapide de hauteur selon la portée libre `L`** (pour bois résineux C18/C24 en petite charpente de toiture courante hors forte neige alpine, entraxe 50–60 cm) :

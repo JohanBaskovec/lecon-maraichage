@@ -174,7 +174,7 @@ Versez doucement dans la cuvette pour plaquer intimement la terre contre les rad
 :::
 
 :::attention Alerte gelée tardive d'avril–mai : le réflexe express du soir !
-Vous avez repiqué vos tomates ou courgettes et la météo annonce une **nuit claire sans vent sous +3 °C** (soit souvent **−1 à 0 °C au ras du sol** par rayonnement, vu au [chapitre 1.5](/cours/observer-son-terrain)) ? Pas de panique : posez le soir un **voile de forçage P17** sur arceaux (+1 à +2 °C en simple épaisseur) ou une **cloche de récupération** (grand pot retourné, bidon d'eau coupé) sur chaque plant frileux — et pensez impérativement à **retirer toute cloche étanche dès le lendemain matin** avant que le soleil ne cuise le feuillage ([chapitres 8.2](/cours/quatre-saisons-et-graines) et [10.2](/cours/aleas-climatiques-resilience)) !
+Vous avez repiqué vos tomates ou courgettes et la météo annonce une **nuit claire sans vent sous +3 °C** (soit souvent **−1 à 0 °C au ras du sol** par rayonnement, vu au [chapitre 1.5](/cours/observer-son-terrain)) ? Pas de panique : posez le soir un **voile de forçage P17** sur arceaux (+1 à +2 °C en simple épaisseur) ou une **cloche de récupération** (grand pot retourné, bidon d'eau coupé) sur chaque plant frileux — et pensez impérativement à **retirer toute cloche étanche dès le lendemain matin** avant que le soleil ne cuise le feuillage ([chapitres 8.3](/cours/quatre-saisons-et-graines) et [14.1](/cours/aleas-climatiques-resilience)) !
 :::
 
 ### Quelle profondeur selon le légume ?

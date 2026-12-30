@@ -234,7 +234,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Réparation textile &amp; cuir • Chapitre 28.5</p>
+        <p class="lab-kicker">Réparation textile &amp; cuir • Chapitre 30.5</p>
         <h3>Assistant Couture utilitaire, cuir &amp; formulateur de toile cirée (waxed canvas)</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

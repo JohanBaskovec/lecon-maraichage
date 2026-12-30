@@ -192,7 +192,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Comparateur d'habitats • Chapitre 29.1</p>
+        <p class="lab-kicker">Comparateur d'habitats • Chapitre 33.1</p>
         <h3>Trouver l'habitat cohérent avec votre budget, votre climat et votre mobilité</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

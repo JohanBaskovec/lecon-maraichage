@@ -140,7 +140,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Clôtures &amp; aménagement • Chapitre 24.5</p>
+        <p class="lab-kicker">Clôtures &amp; aménagement • Chapitre 19.5</p>
         <h3>Dimensionneur de clôture mécanique &amp; électrique (joules, terre &amp; piquets)</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

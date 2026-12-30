@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 586px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 586px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="586">
+<svg viewBox="0 0 1140 586" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="soil-cut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A7B59"/>
+      <stop offset="100%" stop-color="#6B5036"/>
+    </linearGradient>
+    <pattern id="mesh04" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M 6 0 L 0 0 0 6" fill="none" stroke="#2F5938" stroke-width="1.15"/>
+    </pattern>
+    <pattern id="mesh08" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#3B5F7A" stroke-width="1.35"/>
+    </pattern>
+    <clipPath id="lens1"><circle cx="436" cy="402" r="56"/></clipPath>
+    <clipPath id="lens2"><circle cx="604" cy="402" r="56"/></clipPath>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="586" fill="url(#paper-bg)"/>
+
+  <!-- ======================================================================= -->
+  <!-- TOP PANEL: FRISE 4 SAISONS DES CHOUX + FENÊTRE CHOUX CHINOIS            -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="14" width="1112" height="236" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Calendrier 4 saisons des Brassicacées &amp; fenêtre stricte des choux chinois</text>
+
+  <!-- Legend top-right -->
+  <circle cx="776" cy="33" r="5" fill="#B67A22"/>
+  <text x="786" y="37" class="sans" font-size="11.5" fill="#5D4F42">Semis</text>
+  <rect x="836" y="27" width="22" height="11" rx="4" fill="#2F5938"/>
+  <text x="864" y="37" class="sans" font-size="11.5" fill="#5D4F42">Récolte</text>
+  <rect x="926" y="27" width="22" height="11" rx="4" fill="#3B5F7A" opacity="0.7"/>
+  <text x="954" y="37" class="sans" font-size="11.5" fill="#5D4F42">Hivernage au champ</text>
+
+  <!-- Month grid: x = 224 .. 1106 (12 months × 73.5 px) -->
+  <!-- Season background tints -->
+  <rect x="224" y="48" width="147" height="186" fill="#E7EFF4" opacity="0.38"/>
+  <rect x="371" y="48" width="220.5" height="186" fill="#EDF3EC" opacity="0.38"/>
+  <rect x="591.5" y="48" width="220.5" height="186" fill="#FAF0D9" opacity="0.48"/>
+  <rect x="812" y="48" width="220.5" height="186" fill="#F5E9DC" opacity="0.38"/>
+  <rect x="1032.5" y="48" width="73.5" height="186" fill="#E7EFF4" opacity="0.38"/>
+
+  <!-- Strict July-Aug highlight band for Chinese cabbages -->
+  <rect x="701.7" y="196" width="110.3" height="36" rx="4" fill="#2F5938" opacity="0.14" stroke="#2F5938" stroke-width="1.3" stroke-dasharray="4 2"/>
+
+  <!-- Vertical month dividers -->
+  <g stroke="#DED4C2" stroke-width="1">
+    <line x1="224" y1="48" x2="224" y2="234"/>
+    <line x1="297.5" y1="48" x2="297.5" y2="234"/>
+    <line x1="371" y1="48" x2="371" y2="234"/>
+    <line x1="444.5" y1="48" x2="444.5" y2="234"/>
+    <line x1="518" y1="48" x2="518" y2="234"/>
+    <line x1="591.5" y1="48" x2="591.5" y2="234"/>
+    <line x1="665" y1="48" x2="665" y2="234"/>
+    <line x1="738.5" y1="48" x2="738.5" y2="234"/>
+    <line x1="812" y1="48" x2="812" y2="234"/>
+    <line x1="885.5" y1="48" x2="885.5" y2="234"/>
+    <line x1="959" y1="48" x2="959" y2="234"/>
+    <line x1="1032.5" y1="48" x2="1032.5" y2="234"/>
+    <line x1="1106" y1="48" x2="1106" y2="234"/>
+  </g>
+  <!-- Month headers -->
+  <g class="sans" font-size="11.5" font-weight="700" fill="#5D4F42" text-anchor="middle">
+    <text x="260.7" y="63">Jan</text><text x="334.2" y="63">Fév</text>
+    <text x="407.7" y="63">Mar</text><text x="481.2" y="63">Avr</text>
+    <text x="554.7" y="63">Mai</text><text x="628.2" y="63">Juin</text>
+    <text x="701.7" y="63" fill="#7A4F10">Juil</text><text x="775.2" y="63" fill="#7A4F10">Août</text>
+    <text x="848.7" y="63">Sep</text><text x="922.2" y="63">Oct</text>
+    <text x="995.7" y="63">Nov</text><text x="1069.2" y="63">Déc</text>
+  </g>
+  <line x1="30" y1="70" x2="1106" y2="70" stroke="#D5CAB7" stroke-width="1.2"/>
+
+  <!-- Row 1: Cabus & rouges (y=86) -->
+  <text x="32" y="90" class="sans" font-size="12.2" font-weight="700" fill="#2D241C">Cabus &amp; rouges</text>
+  <line x1="316" y1="86" x2="430" y2="86" stroke="#B67A22" stroke-width="3"/>
+  <circle cx="316" cy="86" r="4.5" fill="#B67A22"/>
+  <rect x="592" y="77" width="142" height="17" rx="5" fill="#4E7C56"/>
+  <text x="663" y="89" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">Précoces</text>
+  <circle cx="480" cy="86" r="4.5" fill="#B67A22"/>
+  <rect x="886" y="77" width="214" height="17" rx="5" fill="#2F5938"/>
+  <text x="993" y="89" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">Garde (cave 4–6 mois)</text>
+
+  <!-- Row 2: Milan & Kale (y=114) -->
+  <text x="32" y="118" class="sans" font-size="12.2" font-weight="700" fill="#2D241C">Milan &amp; Kale (−15 °C)</text>
+  <line x1="468" y1="114" x2="628" y2="114" stroke="#B67A22" stroke-width="3"/>
+  <circle cx="468" cy="114" r="4.5" fill="#B67A22"/>
+  <rect x="226" y="105" width="216" height="17" rx="5" fill="#2F5938"/>
+  <text x="334" y="117" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">Récolte hiver → avril</text>
+  <rect x="922" y="105" width="182" height="17" rx="5" fill="#2F5938"/>
+  <text x="1013" y="117" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">Récolte nov.–déc.</text>
+
+  <!-- Row 3: Brocoli Purple Sprouting (y=142) -->
+  <text x="32" y="146" class="sans" font-size="12.2" font-weight="700" fill="#25435A">Brocoli Purple Sprout.</text>
+  <circle cx="554" cy="142" r="4.5" fill="#B67A22"/>
+  <line x1="554" y1="142" x2="646" y2="142" stroke="#B67A22" stroke-width="3"/>
+  <rect x="812" y="134" width="292" height="15" rx="4" fill="#3B5F7A" opacity="0.58"/>
+  <text x="958" y="145" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#FFF">Hivernage &amp; vernalisation</text>
+  <rect x="298" y="133" width="216" height="17" rx="5" fill="#2F5938"/>
+  <text x="406" y="145" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">Soudure jets violets (fév–avr)</text>
+
+  <!-- Row 4: Chou de Bruxelles & Chou-rave (y=170) -->
+  <text x="32" y="174" class="sans" font-size="12.2" font-weight="700" fill="#2D241C">Bruxelles &amp; Chou-rave</text>
+  <circle cx="408" cy="170" r="4.5" fill="#B67A22"/>
+  <rect x="520" y="161" width="380" height="17" rx="5" fill="#6F9459"/>
+  <text x="710" y="173" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">Chou-rave en mini-séries / 3 sem. (Ø 7–10 cm)</text>
+  <rect x="959" y="161" width="145" height="17" rx="5" fill="#2F5938"/>
+  <text x="1031" y="173" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">Bruxelles (étêté)</text>
+  <rect x="226" y="161" width="142" height="17" rx="5" fill="#2F5938"/>
+  <text x="297" y="173" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">Bruxelles jan–fév</text>
+
+  <!-- Row 5: CHOUX CHINOIS (Pe-tsaï & Pak-choï) (y=214) -->
+  <text x="32" y="213" class="serif" font-size="13" font-weight="700" fill="#7D2919">Choux chinois</text>
+  <text x="32" y="227" class="sans" font-size="10.8" fill="#5D4F42">(Pe-tsaï · Pak-choï)</text>
+  <!-- Forbidden spring zone -->
+  <rect x="374" y="201" width="286" height="24" rx="5" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="517" y="217" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7D2919">✗ INTERDIT printemps : jours longs → montaison !</text>
+  <!-- Strict sowing window mid-July to end Aug -->
+  <rect x="703" y="201" width="108" height="24" rx="5" fill="#B67A22"/>
+  <text x="757" y="217" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF">SEMIS STRICT ↓</text>
+  <!-- Harvest Sept-Nov -->
+  <rect x="822" y="201" width="210" height="24" rx="5" fill="#2F5938"/>
+  <text x="927" y="217" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#FFF">✓ Cœurs tendres (jours décroissants)</text>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM-LEFT: COLLERETTE MOUCHE DU CHOU + COMPARAISON MAILLES            -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="264" width="684" height="308" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="288" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">2. Barrières physiques : collerette anti-mouche &amp; calibres de mailles</text>
+
+  <!-- Left sub-panel: Cabbage collar cutaway (x=28..354, y=302..556) -->
+  <rect x="28" y="302" width="322" height="254" rx="9" fill="#FAF6EC" stroke="#DFD4C0" stroke-width="1.2"/>
+  <!-- Soil cutaway -->
+  <rect x="30" y="458" width="318" height="96" rx="4" fill="url(#soil-cut)"/>
+  <line x1="30" y1="458" x2="348" y2="458" stroke="#4D3724" stroke-width="2"/>
+
+  <!-- Young cabbage plant planted DEEP up to cotyledons -->
+  <g transform="translate(188,458)">
+    <!-- Roots + adventitious stem roots -->
+    <path d="M 0 0 L 0 58 M 0 14 C -14 22, -24 34, -34 46 M 0 18 C 16 26, 26 38, 36 48 M 0 34 C -12 42, -20 54, -26 64 M 0 36 C 14 44, 22 56, 28 66"
+          fill="none" stroke="#E5D5BC" stroke-width="2" stroke-linecap="round"/>
+    <!-- Adventitious rootlets along buried stem -->
+    <path d="M -5 8 L -18 12 M 5 8 L 18 12 M -5 22 L -20 26 M 5 22 L 20 26" stroke="#EFE4D2" stroke-width="1.4"/>
+    <!-- Stem -->
+    <rect x="-6" y="-26" width="12" height="54" rx="4" fill="#6F9459" stroke="#2F5938" stroke-width="1.4"/>
+    <!-- Cotyledons right at surface -->
+    <path d="M -6 -10 Q -24 -16 -22 -4 Q -14 0 -6 -4" fill="#7CA063" stroke="#2F5938" stroke-width="1.2"/>
+    <path d="M 6 -10 Q 24 -16 22 -4 Q 14 0 6 -4" fill="#7CA063" stroke="#2F5938" stroke-width="1.2"/>
+    <!-- True cabbage leaves -->
+    <path d="M -4 -22 C -36 -30, -54 -64, -36 -82 C -18 -96, -2 -62, -2 -24 Z" fill="#5A8759" stroke="#26482B" stroke-width="1.5"/>
+    <path d="M 4 -22 C 36 -30, 54 -64, 36 -82 C 18 -96, 2 -62, 2 -24 Z" fill="#4D794C" stroke="#26482B" stroke-width="1.5"/>
+    <path d="M 0 -24 C -18 -56, -12 -94, 0 -98 C 12 -94, 18 -56, 0 -24 Z" fill="#6D9B6A" stroke="#26482B" stroke-width="1.5"/>
+    <!-- Midribs -->
+    <path d="M -3 -26 Q -24 -52 -32 -74 M 3 -26 Q 24 -52 32 -74 M 0 -26 L 0 -88" fill="none" stroke="#DCEAD8" stroke-width="1.2" opacity="0.7"/>
+  </g>
+
+  <!-- Flat collar disc pressed flush on soil (Ø 12–15 cm) -->
+  <ellipse cx="188" cy="458" rx="76" ry="12" fill="#D8B37C" stroke="#7A4F10" stroke-width="1.8"/>
+  <line x1="114" y1="458" x2="181" y2="458" stroke="#7A4F10" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <!-- Collar diameter ruler -->
+  <line x1="112" y1="484" x2="264" y2="484" stroke="#FAF7F0" stroke-width="1.6"/>
+  <line x1="112" y1="478" x2="112" y2="490" stroke="#FAF7F0" stroke-width="1.6"/>
+  <line x1="264" y1="478" x2="264" y2="490" stroke="#FAF7F0" stroke-width="1.6"/>
+  <rect x="134" y="475" width="108" height="19" rx="4" fill="#7A4F10"/>
+  <text x="188" y="488" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF">Collerette Ø 12–15 cm</text>
+
+  <!-- Delia radicum fly blocked above collar -->
+  <g transform="translate(86,418)">
+    <ellipse cx="0" cy="0" rx="10" ry="4.8" fill="#4A4139"/>
+    <ellipse cx="-5" cy="-6" rx="8" ry="3.2" transform="rotate(-22 -5 -6)" fill="#E4EDF2" stroke="#3B5F7A" stroke-width="0.9"/>
+    <ellipse cx="6" cy="-6" rx="8" ry="3.2" transform="rotate(22 6 -6)" fill="#E4EDF2" stroke="#3B5F7A" stroke-width="0.9"/>
+  </g>
+  <path d="M 98 424 Q 124 434 134 448" fill="none" stroke="#A63F2B" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-terra)"/>
+  <!-- Red X block -->
+  <circle cx="136" cy="451" r="8" fill="#A63F2B"/>
+  <text x="136" y="455" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF">✗</text>
+
+  <!-- Labels in collar diagram -->
+  <rect x="36" y="312" width="112" height="52" rx="6" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.2"/>
+  <text x="92" y="330" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#7D2919">Mouche du chou</text>
+  <text x="92" y="344" text-anchor="middle" class="sans" font-size="10.2" font-style="italic" fill="#7D2919">Delia radicum</text>
+  <text x="92" y="358" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">Ponte bloquée !</text>
+  <line x1="88" y1="364" x2="86" y2="408" stroke="#A63F2B" stroke-width="1.3"/>
+
+  <rect x="234" y="312" width="108" height="44" rx="6" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="288" y="330" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#26482B">Repiqué profond</text>
+  <text x="288" y="346" text-anchor="middle" class="sans" font-size="10.5" fill="#2F5938">jusqu'aux cotylédons</text>
+
+  <text x="188" y="534" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#FAF7F0">Carton épais / géotextile fendu plaqué au sol</text>
+  <text x="188" y="548" text-anchor="middle" class="sans" font-size="10.2" fill="#F2E7D5">Œufs desséchés ou dévorés par les carabes</text>
+
+  <!-- Right sub-panel: Visual mesh comparison (x=364..684) -->
+  <!-- Lens 1: 0.4–0.6 mm -->
+  <circle cx="436" cy="402" r="56" fill="#EDF3EC" stroke="#2F5938" stroke-width="2.6"/>
+  <rect x="380" y="346" width="112" height="112" fill="url(#mesh04)" clip-path="url(#lens1)"/>
+  <!-- Flea beetle (Altise 2 mm) blocked cleanly on top of dense mesh -->
+  <g transform="translate(436,402)">
+    <ellipse cx="0" cy="0" rx="11" ry="15" fill="#20312C" stroke="#FAF7F0" stroke-width="1.5"/>
+    <circle cx="0" cy="-16" r="5.5" fill="#20312C" stroke="#FAF7F0" stroke-width="1.2"/>
+    <line x1="-11" y1="-4" x2="-19" y2="-10" stroke="#20312C" stroke-width="2"/>
+    <line x1="11" y1="-4" x2="19" y2="-10" stroke="#20312C" stroke-width="2"/>
+    <path d="M -9 8 Q -20 14 -16 22 M 9 8 Q 20 14 16 22" fill="none" stroke="#20312C" stroke-width="2.5"/>
+  </g>
+  <rect x="372" y="304" width="128" height="32" rx="6" fill="#2F5938"/>
+  <text x="436" y="324" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#FFF">Maille 0,4–0,6 mm</text>
+  <text x="436" y="476" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#26482B">✓ Stoppe les ALTISES</text>
+  <text x="436" y="492" text-anchor="middle" class="sans" font-size="10.8" fill="#5D4F42">Semis · radis · choux chinois</text>
+  <text x="436" y="506" text-anchor="middle" class="sans" font-size="10.5" fill="#7A4F10">Arceaux hauts (80–100 cm)</text>
+
+  <!-- Lens 2: 0.8 mm -->
+  <circle cx="604" cy="402" r="56" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="2.6"/>
+  <rect x="548" y="346" width="112" height="112" fill="url(#mesh08)" clip-path="url(#lens2)"/>
+  <!-- Pieris butterfly silhouette blocked on 0.8 mm mesh -->
+  <g transform="translate(604,398)">
+    <path d="M -2 0 C -18 -26, -40 -20, -34 2 C -28 18, -10 14, -2 4 Z" fill="#FFFDF8" stroke="#2D241C" stroke-width="1.4"/>
+    <path d="M 2 0 C 18 -26, 40 -20, 34 2 C 28 18, 10 14, 2 4 Z" fill="#FFFDF8" stroke="#2D241C" stroke-width="1.4"/>
+    <circle cx="-18" cy="-4" r="3" fill="#2D241C"/><circle cx="18" cy="-4" r="3" fill="#2D241C"/>
+    <rect x="-2.5" y="-12" width="5" height="24" rx="2.5" fill="#2D241C"/>
+    <!-- Tiny flea beetle slipping through hole corner -->
+    <circle cx="30" cy="30" r="4.5" fill="#A63F2B" stroke="#FFF" stroke-width="1"/>
+  </g>
+  <rect x="540" y="304" width="128" height="32" rx="6" fill="#3B5F7A"/>
+  <text x="604" y="324" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#FFF">Maille 0,8 mm</text>
+  <text x="604" y="476" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#25435A">✓ Piérides · Mouche</text>
+  <text x="604" y="492" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#A63F2B">✗ Altises passent !</text>
+  <text x="604" y="506" text-anchor="middle" class="sans" font-size="10.5" fill="#5D4F42">Plus aéré sur choux adultes</text>
+
+  <!-- Bottom note under meshes -->
+  <rect x="364" y="520" width="320" height="36" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="524" y="535" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7A4F10">Secours chenilles L1–L2 : Btk le soir (anti-UV)</text>
+  <text x="524" y="549" text-anchor="middle" class="sans" font-size="10.5" fill="#5D4F42">Aleurodes franchissent 0,4 mm → rompre le pont vert au printemps</text>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM-RIGHT: ÉCHELLE pH ≥ 7,2 ANTI-HERNIE                              -->
+  <!-- ======================================================================= -->
+  <rect x="712" y="264" width="414" height="308" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="730" y="288" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">3. Échelle pH anti-hernie (Plasmodiophora)</text>
+
+  <!-- Two visual root comparisons above the pH bar -->
+  <!-- Left: Diseased clubroot galls (pH < 6.2) -->
+  <rect x="730" y="302" width="180" height="106" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="820" y="320" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#7D2919">pH &lt; 6,2 + sol noyé</text>
+  <!-- Drawn swollen clubroot galls -->
+  <g transform="translate(820,342)">
+    <rect x="-4" y="-12" width="8" height="14" fill="#6F9459"/>
+    <path d="M -2 2 C -18 8, -26 24, -14 34 C -6 40, -2 26, 0 22 C 2 28, 12 42, 22 32 C 30 24, 18 8, 2 2 Z" fill="#C48F68" stroke="#7D2919" stroke-width="1.6"/>
+    <ellipse cx="-16" cy="24" rx="9" ry="7" fill="#B67855" stroke="#7D2919" stroke-width="1.3"/>
+    <ellipse cx="14" cy="26" rx="10" ry="7" fill="#B67855" stroke="#7D2919" stroke-width="1.3"/>
+    <ellipse cx="0" cy="34" rx="8" ry="6" fill="#B67855" stroke="#7D2919" stroke-width="1.3"/>
+  </g>
+  <text x="820" y="399" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#7D2919">Galles bosselées → flétrit à midi</text>
+
+  <!-- Right: Healthy fibrous root (pH >= 7.2) -->
+  <rect x="926" y="302" width="182" height="106" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="1017" y="320" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#26482B">pH ≥ 7,2 + drainage</text>
+  <!-- Drawn healthy fibrous root -->
+  <g transform="translate(1017,342)">
+    <rect x="-4" y="-12" width="8" height="14" fill="#6F9459"/>
+    <path d="M 0 2 L 0 42 M 0 8 C -14 14, -22 24, -28 36 M 0 10 C 14 16, 22 26, 28 36 M 0 20 C -10 26, -16 34, -20 42 M 0 22 C 10 28, 16 36, 20 42 M -14 20 L -22 24 M 14 20 L 22 24"
+          fill="none" stroke="#6B5036" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <text x="1017" y="399" text-anchor="middle" class="sans" font-size="10.1" font-weight="700" fill="#26482B">✓ Zoospores bloquées · racines saines</text>
+
+  <!-- Graduated pH bar: 5.0 to 8.2 across x = 732..1106 (374 px -> 116.875 px per pH unit) -->
+  <!-- pH 5.0 = 732 | 6.2 = 872 | 7.2 = 989 | 7.8 = 1059 | 8.2 = 1106 -->
+  <rect x="732" y="424" width="140" height="28" rx="4" fill="#A63F2B"/>
+  <rect x="872" y="424" width="117" height="28" fill="#D6A148"/>
+  <rect x="989" y="424" width="70" height="28" fill="#2F5938"/>
+  <rect x="1059" y="424" width="47" height="28" rx="4" fill="#8C5A3C"/>
+
+  <text x="802" y="442" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#FFF">DANGER HERNIE</text>
+  <text x="930" y="442" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#2D241C">Risque modéré</text>
+  <text x="1024" y="442" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#FFF">✓ CIBLE</text>
+  <text x="1082" y="442" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#FFF">Bore ✗</text>
+
+  <!-- pH tick marks & labels -->
+  <g stroke="#2D241C" stroke-width="1.3">
+    <line x1="732" y1="452" x2="732" y2="459"/>
+    <line x1="872" y1="452" x2="872" y2="459"/>
+    <line x1="989" y1="418" x2="989" y2="462" stroke="#26482B" stroke-width="2.4"/>
+    <line x1="1059" y1="452" x2="1059" y2="459"/>
+    <line x1="1106" y1="452" x2="1106" y2="459"/>
+  </g>
+  <g class="sans" font-size="11" fill="#5D4F42" text-anchor="middle">
+    <text x="732" y="472">5,0</text>
+    <text x="872" y="472" font-weight="700" fill="#7D2919">6,2</text>
+    <text x="989" y="474" font-weight="700" fill="#26482B">pH ≥ 7,2</text>
+    <text x="1059" y="472" font-weight="700" fill="#7A4F10">7,8</text>
+    <text x="1102" y="472">8,2</text>
+  </g>
+
+  <!-- Protocol summary box -->
+  <rect x="730" y="486" width="378" height="72" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.2"/>
+  <text x="744" y="505" class="sans" font-size="11.5" fill="#2D241C"><tspan font-weight="700" fill="#26482B">• Amendement :</tspan> CaCO₃ / dolomie doux + planche bombée 15–20 cm</text>
+  <text x="744" y="525" class="sans" font-size="11.5" fill="#2D241C"><tspan font-weight="700" fill="#7D2919">• Spores 10–15 ans :</tspan> rotation <tspan font-weight="700">7–10 ans</tspan> (sans moutarde/radis !)</text>
+  <text x="744" y="545" class="sans" font-size="11.5" fill="#2D241C"><tspan font-weight="700" fill="#25435A">• Outils / semelles :</tspan> Javel <tspan font-weight="700">1–2 %</tspan> (15 min) — alcool 70° inefficace !</text>
+</svg>
+</body>
+</html>

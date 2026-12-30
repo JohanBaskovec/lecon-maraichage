@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-post-recolte",
   exerciseId: "atelier-post-recolte",
-  kicker: "Atelier post-récolte • Chapitre 21.3",
+  kicker: "Atelier post-récolte • Chapitre 24.6",
   heading: "Maîtriser cueillette, hydrocooling, stockage et éthylène",
   tablistLabel: "Choisir un cas post-récolte",
   tabPrefix: "Cas",

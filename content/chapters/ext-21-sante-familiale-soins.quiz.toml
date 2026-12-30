@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 35.4 — Santé familiale courante & soins ruraux d'attente"
+intro = "Huit questions pratiques sur le soin propre des plaies, les bandelettes Steri-Strip, les critères d'Ottawa pour entorses, la fièvre et la recette exacte de la SRO OMS, ainsi que les dangers majeurs de l'automédication."
+
+[[questions]]
+id = "soin-q1"
+kind = "choice"
+image = "soins-familiaux-plaie-sro-trousse.webp"
+prompt = "En observant le matériel de soins courants sur cette planche (sérum physiologique, compresses stériles, Steri-Strip, thermomètre et ingrédients SRO), quel geste constitue l'étape la PLUS efficace pour éliminer ~95 % des bactéries d'une plaie courante ?"
+options = [
+  "Verser généreusement de l'alcool à 70° et de l'eau oxygénée sur la plaie ouverte",
+  "Tamponner au coton hydrophile imbibé de mercurochrome ou d'éosine rouge",
+  "Effectuer un lavage des mains puis une irrigation mécanique abondante au sérum physiologique ou à l'eau potable tiède + savon doux (avec compresse stérile)",
+  "Fermer immédiatement toute plaie souillée de terre avec des Steri-Strip sans la rincer"
+]
+correct_index = 2
+explanation = "L'irrigation mécanique abondante à l'eau potable + savon doux ou au sérum physiologique retire ~95 % des bactéries et débris sans détruire les cellules saines (contrairement à l'alcool à 70° et à l'eau oxygénée, cytotoxiques)."
+
+[[questions]]
+id = "soin-q2"
+kind = "choice"
+prompt = "Dans quel cas précis la pose d'attente de bandelettes adhésives (Steri-Strip) est-elle autorisée à la maison ?"
+options = [
+  "Sur une morsure de chien ou de chat nettoyée rapidement",
+  "UNIQUEMENT sur une coupure franche, superficielle, parfaitement propre, à bords nets, de moins de 6 heures, hors visage, main, articulation et morsure",
+  "Sur une plaie profonde de tronçonneuse datant de 24 heures",
+  "Sur toute plaie de jardin souillée de terre tant qu'on met de la pommade dessus"
+]
+correct_index = 1
+explanation = "Les Steri-Strip ne s'emploient que sur une coupure franche, superficielle, propre, à bords nets, < 6 h et hors zones à risque (visage, main, articulation, morsure ou plaie souillée → consultation médicale)."
+
+[[questions]]
+id = "soin-q3"
+kind = "choice"
+prompt = "Après une torsion de cheville dans le jardin, quel signe clinique (critères d'Ottawa) impose obligatoirement une consultation médicale avec radiographie pour éliminer une fracture ?"
+options = [
+  "L'apparition d'une légère courbature dans le mollet le surlendemain",
+  "L'incapacité de faire 4 pas consécutifs en appui, OU une douleur osseuse directe à la palpation sur une malléole, l'os naviculaire ou la base du 5ᵉ métatarsien",
+  "Uniquement si la chaussure est déchirée",
+  "Seulement si la douleur dure plus de trois semaines"
+]
+correct_index = 1
+explanation = "Selon les critères cliniques validés d'Ottawa, l'incapacité à effectuer 4 pas en appui ou une douleur osseuse directe sur les malléoles (6 derniers cm), l'os naviculaire ou la base du 5ᵉ métatarsien impose une radiographie."
+
+[[questions]]
+id = "soin-q4"
+kind = "choice"
+prompt = "En cas de gastro-entérite en zone rurale lorsque la pharmacie est fermée, quelle est la recette EXACTE de la Solution de Réhydratation Orale (SRO) OMS d'urgence pour 1 litre d'eau potable sûre (adulte/grand enfant) ?"
+options = [
+  "1 L d'eau + 2 cuillères à soupe de sel + 1 cuillère à café de sucre",
+  "1 L d'eau potable sûre + 6 cuillères à café rases de sucre (~25–30 g) + 1/2 cuillère à café rase de sel fin (~2,5–3 g), sans JAMAIS surdoser le sel (et sachets pharmacie prioritaires pour les bébés !)",
+  "1 L de soda sucré dégazé pur sans sel",
+  "1 L d'eau de pluie non bouillie + 4 cuillères à café bombées de gros sel"
+]
+correct_index = 1
+explanation = "La formule OMS d'urgence est 1 L d'eau sûre + 6 c. à café rases de sucre + 1/2 c. à café rase de sel fin (jamais plus salé que des larmes : un excès de sel est dangereux !). Pour les nourrissons, les sachets calibrés de pharmacie restent impératifs."
+
+[[questions]]
+id = "soin-q5"
+kind = "choice"
+prompt = "Pourquoi les anti-inflammatoires non stéroïdiens (AINS : ibuprofène, kétoprofène...) sont-ils STRICTEMENT DÉCONSEILLÉS voire interdits devant une plaie infectée, une varicelle, une angine ou une fièvre bactérienne suspectée ?"
+options = [
+  "Parce qu'ils colorent les dents de façon permanente",
+  "Parce qu'ils masquent les symptômes et bloquent la défense immunitaire locale, avec un risque grave d'aggravation foudroyante en fasciite nécrosante ou sepsis",
+  "Parce qu'ils n'ont aucun effet sur la douleur",
+  "Uniquement parce qu'ils rendent somnolent au volant"
+]
+correct_index = 1
+explanation = "Les AINS (ibuprofène, kétoprofène) aggravent dangereusement les infections cutanées, la varicelle, les angines ou infections dentaires en favorisant les fasciites nécrosantes et sepsis graves (alertes officielles ANSM)."
+
+[[questions]]
+id = "soin-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un nourrisson de moins de 3 mois qui présente une fièvre ≥ 38 °C constitue une urgence médicale immédiate (urgences pédiatriques / appel 15), même s'il semble calme."
+answer = true
+explanation = "Vrai ! Avant 3 mois, une fièvre ≥ 38 °C peut révéler une infection bactérienne grave rapidement évolutive et impose une évaluation médicale immédiate aux urgences ou via le 15."
+
+[[questions]]
+id = "soin-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour faire baisser rapidement une fièvre à 39,5 °C chez un enfant, le meilleur réflexe consiste à le plonger dans un bain d'eau froide ou à lui faire des frictions à l'alcool."
+answer = false
+explanation = "Faux et dangereux ! Les bains froids provoquent frissons, vasoconstriction et choc thermique, et les frictions à l'alcool exposent à une intoxication alcoolique grave par voie cutanée et respiratoire. On découvre légèrement l'enfant, on l'hydrate et on garde la pièce à ~19 °C."
+
+[[questions]]
+id = "soin-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique correct ces 4 étapes du soin propre d'une petite coupure de jardin souillée de terre :"
+steps = [
+  "Se laver soigneusement les mains au savon (30 s) et mettre des gants propres si l'on soigne autrui",
+  "Irriguer abondamment la plaie à l'eau potable tiède + savon doux ou au sérum physiologique avec compresse stérile pour évacuer 95 % des bactéries et la terre",
+  "Appliquer un antiseptique aqueux incolore (type chlorhexidine) après rinçage du savon, puis protéger d'un pansement stérile (sans fermer une plaie souillée par Steri-Strip)",
+  "Vérifier la date du dernier rappel tétanos (DTP) et surveiller les 5 signes d'infection les jours suivants (en traçant au stylo toute rougeur suspecte)"
+]
+explanation = "Mains propres → irrigation mécanique abondante (le geste clé) → antiseptique aqueux incolore + pansement sans enfermer la souillure → contrôle du vaccin tétanos et surveillance des 5 signes d'infection."

@@ -8,11 +8,11 @@ Tous les fumiers ne se valent pas ! En agronomie, on distingue les **fumiers « 
 
 ### Composition moyenne N–P–K–Ca–Mg et C/N des 7 grands fumiers (valeurs en kg/tonne brute)
 
-Les chiffres ci-dessous (références agronomiques COMIFER / ITAB, variables selon la proportion de paille et l'humidité) permettent d'éviter aussi bien les carences que les surcharges en phosphore ([Ch. 21.4](/cours/bilan-fertilisation-organique-pro)) :
+Les chiffres ci-dessous (références agronomiques COMIFER / ITAB, variables selon la proportion de paille et l'humidité) permettent d'éviter aussi bien les carences que les surcharges en phosphore ([Ch. 24.5](/cours/bilan-fertilisation-organique-pro)) :
 
 | Source animale | Type et C/N | N total (kg/t) | P₂O₅ (kg/t) | K₂O (kg/t) | CaO / MgO (kg/t) | Dose compostée / m² | Usage idéal et vigilances clés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Cheval** *(pailleux)* | Chaud · **20–25** | **5 à 7** | 2,5 à 3,5 | 6 à 8 | 5 / 1,5 | **3 à 4 kg/m²** | Idéal pour les **couches chaudes** ([Ch. 9.2](/cours/mottes-pressees-et-pepiniere)) et les sols argileux lourds ; beaucoup de graines d'herbes (composter à ≥ 55 °C !) ; vigilance sur les **vermifuges** et les **herbicides du foin**. |
+| **Cheval** *(pailleux)* | Chaud · **20–25** | **5 à 7** | 2,5 à 3,5 | 6 à 8 | 5 / 1,5 | **3 à 4 kg/m²** | Idéal pour les **couches chaudes** ([Ch. 11.1](/cours/mottes-pressees-et-pepiniere)) et les sols argileux lourds ; beaucoup de graines d'herbes (composter à ≥ 55 °C !) ; vigilance sur les **vermifuges** et les **herbicides du foin**. |
 | **Bovin (vache)** | Froid · **18–22** | **4,5 à 6** | 2 à 3 | 6 à 8 | 4,5 / 1,5 | **3 à 5 kg/m²** | Très humifère, doux, durable ; structure remarquablement les sols sableux ou secs ; effet « coup de fouet » moindre au printemps. |
 | **Ovin / Caprin** *(mouton, chèvre)* | Chaud, sec · **15–20** | **7 à 10** | 3,5 à 5 | **10 à 14** | 8 / 2,5 | **2 à 3 kg/m²** | Très riche en **potassium (K)** et en calcium : excellent pour les légumes-fruits (tomates, courges, pommes de terre) et le verger ; composter avant tout contact racinaire. |
 | **Volailles / Poules** *(fientes sur litière)* | Très chaud · **7–10** | **15 à 28** | **14 à 24** | 10 à 16 | **25–40** / 4 | **0,5 à 1 kg/m²** *(composté !)* | Très concentré en N, P et Ca : **brûle si frais** (ammoniac) ; diluer dans un compost carboné (paille ou feuilles) et **composter à chaud (≥ 55 °C)** ; risque d'excès de phosphore si répété chaque année. |
@@ -26,7 +26,7 @@ N'apportez **jamais** de fumier frais (ni même demi-mûr) avant de semer **caro
 
 ## Les autres produits animaux utiles au potager bio
 
-Au-delà des fumiers, plusieurs coproduits d'élevage autorisés en agriculture biologique comblent finement un besoin ciblé — notamment lorsqu'un sol déjà riche en compost n'a besoin que d'azote sans surcharge en phosphore ([Ch. 21.4](/cours/bilan-fertilisation-organique-pro)) :
+Au-delà des fumiers, plusieurs coproduits d'élevage autorisés en agriculture biologique comblent finement un besoin ciblé — notamment lorsqu'un sol déjà riche en compost n'a besoin que d'azote sans surcharge en phosphore ([Ch. 24.5](/cours/bilan-fertilisation-organique-pro)) :
 
 | Coproduit animal bio | Teneur indicative | Vitesse de libération | Dose terrain | Atout majeur et précaution |
 | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Récupérer gratuitement une remorque de fumier dans un centre équestre ou une 
 
 ### 1. Composter proprement un fumier : C/N, montée à 60 °C et zéro lessivage
 
-Composter un fumier ne consiste pas à l'oublier en tas sous la pluie pendant deux ans — un tas exposé aux averses hivernales perd **40 à 70 % de son potassium (K⁺) et de son azote soluble (NO₃⁻, NH₄⁺)** par ruissellement brunâtre (jus qui pollue aussi les nappes !). Voici le protocole d'hygiénisation et de maturation inspiré des référentiels **ITAB / norme NF U 44-051** ([Ch. 12.2](/cours/compostage-avance-brf-bokashi)) :
+Composter un fumier ne consiste pas à l'oublier en tas sous la pluie pendant deux ans — un tas exposé aux averses hivernales perd **40 à 70 % de son potassium (K⁺) et de son azote soluble (NO₃⁻, NH₄⁺)** par ruissellement brunâtre (jus qui pollue aussi les nappes !). Voici le protocole d'hygiénisation et de maturation inspiré des référentiels **ITAB / norme NF U 44-051** ([Ch. 9.2](/cours/compostage-avance-brf-bokashi)) :
 1. **Corriger le rapport C/N dès la mise en tas** : un fumier de cheval ou de bovin bien paillé démarre déjà près de l'optimum (C/N 20–25). À l'inverse, des **fientes de volailles (C/N 7–10)** ou de la **colombine (C/N 6–8)** dégagent une forte odeur d'ammoniac (NH₃, perte d'azote gazeux !) si elles ne sont pas immédiatement mélangées à **2 à 3 volumes de matières brunes carbonées** (paille broyée, feuilles mortes, BRF fin ou carton brut déchiqueté) pour remonter vers un C/N de 25–30.
 2. **Volume minimal et humidité maîtrisée** : formez un tas d'au moins **1 m³** (en dessous, la chaleur s'échappe trop vite pour hygiéniser) humidifié au test de l'éponge essorée (humide à cœur, sans goutter au poing serré).
 3. **Montée thermophile (55–65 °C) et 3 retournements** : en 4 à 7 jours, le cœur grimpe à **55–65 °C** grâce aux bactéries thermophiles. Maintenez cette plage pendant **au moins 14 jours cumulés** en pratiquant **au minimum 3 retournements** (par exemple à J+7, J+21 et J+40) qui ramènent systématiquement les bordures froides vers le centre brûlant. Cette phase détruit les bactéries pathogènes (*E. coli*, *Salmonella*, *Listeria*), les œufs d'helminthes **et** la majorité des graines d'adventices du fumier de cheval ! Sans thermomètre à sonde, laissez mûrir **9 à 12 mois** avec 2 à 3 retournements.

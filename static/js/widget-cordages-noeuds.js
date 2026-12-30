@@ -380,7 +380,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Atelier Fibres, Nœuds &amp; Laine • Chapitre 28.3</p>
+          <p class="lab-kicker">Atelier Fibres, Nœuds &amp; Laine • Chapitre 30.4</p>
           <h3>Choisir le bon nœud, maîtriser la laine &amp; doser le mordançage</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

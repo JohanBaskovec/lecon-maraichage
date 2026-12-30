@@ -129,7 +129,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Formulateur biomax • Chapitre 12.1</p>
+          <p class="lab-kicker">Formulateur biomax • Chapitre 9.1</p>
           <h3>Concevoir votre couvert végétal &amp; sa destruction manuelle</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

@@ -121,7 +121,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Comparateur traction • Chapitre 25.6</p>
+          <p class="lab-kicker">Comparateur traction • Chapitre 21.7</p>
           <h3>Comparateur : traction animale, manuel, batterie ou tracteur</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

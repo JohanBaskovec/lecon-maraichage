@@ -170,7 +170,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Assistant urbanisme • Chapitre 29.3</p>
+        <p class="lab-kicker">Assistant urbanisme • Chapitre 33.2</p>
         <h3>Vérifier les démarches légales selon votre zone PLU, habitat et surface</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

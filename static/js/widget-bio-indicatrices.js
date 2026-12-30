@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-bio-indicatrices",
   exerciseId: "atelier-bio-indicatrices",
-  kicker: "Atlas pratique • Chapitre 20.1",
+  kicker: "Atlas pratique • Chapitre 9.5",
   heading: "Lire la flore bio-indicatrice avec rigueur scientifique",
   tablistLabel: "Choisir un relevé floristique",
   tabPrefix: "Relevé",

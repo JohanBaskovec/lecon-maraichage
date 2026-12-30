@@ -89,8 +89,8 @@ Les trois premières années déterminent si votre jeune arbre végète ou prend
 :::terrain Chronologie simplifiée des 5 premières années
 - **Année 1 (novembre à mars)** : plantation à racines nues, pralinage, bourrelet hors sol, tuteur côté vent, rond paillé de 1 m et suppression des fruits.
 - **Années 1–2 (été)** : 20 à 30 L d'eau tous les 10 à 15 jours par temps sec, surveillance des pucerons cendrés sur les pousses terminales, retrait des rejets sous le point de greffe (drageons).
-- **Années 2–3 (taille d'hiver et taille en vert)** : choix des 3 à 4 charpentières bien équilibrées (ou conduite en axe libre, [Ch. 16.3](/cours/taille-fruitiere-pepins-et-noyaux)), contrôle de l'attache du tuteur, premières petites récoltes en 3ᵉ année.
-- **Années 4–5** : retrait du tuteur (hors porte-greffes nains), sevrage progressif de l'arrosage, entrée en pleine fructification régulière et mise en place des nichoirs à mésanges ([Ch. 16.5](/cours/sante-verger-bio-maladies-ravageurs)).
+- **Années 2–3 (taille d'hiver et taille en vert)** : choix des 3 à 4 charpentières bien équilibrées (ou conduite en axe libre, [Ch. 16.5](/cours/taille-fruitiere-pepins-et-noyaux)), contrôle de l'attache du tuteur, premières petites récoltes en 3ᵉ année.
+- **Années 4–5** : retrait du tuteur (hors porte-greffes nains), sevrage progressif de l'arrosage, entrée en pleine fructification régulière et mise en place des nichoirs à mésanges ([Ch. 16.7](/cours/sante-verger-bio-maladies-ravageurs)).
 :::
 
 :::retenir Les 5 règles d'or de la plantation réussie

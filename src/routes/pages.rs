@@ -3,7 +3,7 @@ use crate::auth::current_user;
 use crate::content::{
     escape_json_for_script, AnimalEntry, ChapterPage, ClimateZone, CropEntry, DiagnosticCase,
     DiagnosticCategory, FruitEntry, GlossaryEntry, MemoSheet, ModuleView, MonthGuide,
-    MushroomEntry, QuizQuestion, WildPlantEntry,
+    MushroomEntry, QuizQuestion, TreeEntry, WildPlantEntry,
 };
 use crate::db::{ChallengeSummary, GardenProfile, User, UserProgress};
 use crate::AppState;
@@ -31,6 +31,7 @@ pub struct AssetLinks {
     pub page_animals_js: String,
     pub page_wild_plants_js: String,
     pub page_mushrooms_js: String,
+    pub page_trees_js: String,
     pub page_diagnostic_js: String,
     pub page_sheets_js: String,
     pub page_agenda_js: String,
@@ -55,6 +56,7 @@ impl AssetLinks {
             page_animals_js: asset_url("js/page-animals.js"),
             page_wild_plants_js: asset_url("js/page-wild-plants.js"),
             page_mushrooms_js: asset_url("js/page-mushrooms.js"),
+            page_trees_js: asset_url("js/page-trees.js"),
             page_diagnostic_js: asset_url("js/page-diagnostic.js"),
             page_sheets_js: asset_url("js/page-sheets.js"),
             page_agenda_js: asset_url("js/page-agenda.js"),
@@ -188,6 +190,7 @@ struct DashboardTemplate<'a> {
     animals_json: &'a str,
     wild_plants_json: &'a str,
     mushrooms_json: &'a str,
+    trees_json: &'a str,
     diagnostics_json: &'a str,
 }
 
@@ -295,6 +298,21 @@ struct MushroomsTemplate<'a> {
     user: Option<User>,
     mushrooms: &'a [MushroomEntry],
     mushrooms_json: &'a str,
+}
+
+#[derive(Template)]
+#[template(path = "trees.html")]
+struct TreesTemplate<'a> {
+    page_title: &'a str,
+    meta_description: &'a str,
+    canonical_url: String,
+    og_image: String,
+    json_ld: String,
+    assets: AssetLinks,
+    active_nav: &'a str,
+    user: Option<User>,
+    trees: &'a [TreeEntry],
+    trees_json: &'a str,
 }
 
 #[derive(Template)]
@@ -803,12 +821,29 @@ pub async fn mushrooms(State(state): State<AppState>, jar: CookieJar) -> Respons
     })
 }
 
+pub async fn trees(State(state): State<AppState>, jar: CookieJar) -> Response {
+    let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let canonical_url = abs_url(&state.config.site_origin, "/arbres");
+    render_template(TreesTemplate {
+        page_title: "Atlas des 30 arbres utiles, haies vives & bois de ferme — L'Atelier du Sol Vivant",
+        meta_description: "Trente essences forestières et agroforestières illustrées : piquets classe 4, bois de chauffage (PCI), trognes fourragères, haies brise-vent fixatrices d'azote et espèces toxiques ou invasives.",
+        canonical_url,
+        og_image: abs_url(&state.config.site_origin, "/static/img/arbre-chene-pedoncule-sessile.webp"),
+        json_ld: String::new(),
+        assets: AssetLinks::current(),
+        active_nav: "arbres",
+        user,
+        trees: &state.catalog.trees,
+        trees_json: &state.catalog.trees_json,
+    })
+}
+
 pub async fn diagnostic(State(state): State<AppState>, jar: CookieJar) -> Response {
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     let canonical_url = abs_url(&state.config.site_origin, "/diagnostic");
     render_template(DiagnosticTemplate {
         page_title: "SOS Potager & Ferme : Diagnostic terrain — L'Atelier du Sol Vivant",
-        meta_description: "Identifiez rapidement maladies, ravageurs, carences, troubles d'élevage/ruches et problèmes de sol ou compost grâce à l'assistant guidé et aux 76 planches illustrées.",
+        meta_description: "Identifiez rapidement maladies, ravageurs, carences, troubles d'élevage/ruches, incidents de conserves/fermentations et pannes d'habitat/énergie grâce à l'assistant guidé et aux 90 planches illustrées.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -1006,6 +1041,7 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
         animals_json: &state.catalog.animals_json,
         wild_plants_json: &state.catalog.wild_plants_json,
         mushrooms_json: &state.catalog.mushrooms_json,
+        trees_json: &state.catalog.trees_json,
         diagnostics_json: &state.catalog.diagnostics_json,
     })
 }
@@ -1302,6 +1338,7 @@ pub async fn sitemap_xml(State(state): State<AppState>) -> Response {
         ("/animaux", "0.9"),
         ("/plantes-sauvages", "0.9"),
         ("/champignons", "0.9"),
+        ("/arbres", "0.9"),
         ("/diagnostic", "0.9"),
         ("/bases-sciences", "0.85"),
         ("/glossaire", "0.8"),

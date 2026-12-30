@@ -273,7 +273,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Concepteur eau &amp; sanitaire • Chapitre 26.4</p>
+          <p class="lab-kicker">Concepteur eau &amp; sanitaire • Chapitre 31.1</p>
           <h3>Concepteur Eau potable &amp; Puits : chaîne de filtration, diagnostic contaminants &amp; pompe</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

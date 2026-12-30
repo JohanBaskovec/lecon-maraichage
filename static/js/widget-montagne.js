@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-montagne",
   exerciseId: "atelier-montagne",
-  kicker: "Atelier montagne & climat froid • Chapitre 18.3",
+  kicker: "Atelier montagne & climat froid • Chapitre 14.3",
   heading: "Déjouer le gel et prolonger la saison en altitude",
   tablistLabel: "Choisir un scénario d'altitude",
   tabPrefix: "Cas",

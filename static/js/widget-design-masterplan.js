@@ -200,7 +200,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Conception globale &amp; flux • Chapitre 11.3</p>
+        <p class="lab-kicker">Conception globale &amp; flux • Chapitre 20.1</p>
         <h3>Auditeur de plan directeur : distances, kilomètres annuels, zonage &amp; cartes IGN/BRGM</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 586px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 586px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="586">
+<svg viewBox="0 0 1140 586" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="spiru-water" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A7A68"/>
+      <stop offset="100%" stop-color="#1A5448"/>
+    </linearGradient>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-mint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B8F0DC"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="586" fill="url(#paper-bg)"/>
+
+  <!-- ======================================================================= -->
+  <!-- CIRCULAR FLOW ARROWS CONNECTING ALL 4 UNITS TO CENTRAL FARM HUB         -->
+  <!-- ======================================================================= -->
+  <!-- Central open space: x=456..684 (width 228 px), hub circle cx=570, cy=293, R=76 (x=494..646, y=217..369) -->
+  <ellipse cx="570" cy="293" rx="134" ry="126" fill="none" stroke="#D5CAB7" stroke-width="1.8" stroke-dasharray="6 5"/>
+
+  <!-- Top-Left (BSF) <-> Central Hub via spacious upper corridor -->
+  <path d="M 540 218 C 524 152, 496 122, 460 118" fill="none" stroke="#2F5938" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <path d="M 458 186 C 492 192, 514 212, 526 232" fill="none" stroke="#B67A22" stroke-width="2.8" marker-end="url(#arr-ochre)"/>
+
+  <!-- Top-Right (Spiruline) -> Central Hub -->
+  <path d="M 682 186 C 648 192, 626 212, 614 232" fill="none" stroke="#3B5F7A" stroke-width="2.8" marker-end="url(#arr-slate)"/>
+  <path d="M 600 218 C 616 152, 644 122, 680 118" fill="none" stroke="#3B5F7A" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-slate)"/>
+
+  <!-- Bottom-Left (Lombriculture) <-> Central Hub via spacious lower corridor -->
+  <path d="M 526 356 C 514 378, 492 396, 460 402" fill="none" stroke="#B67A22" stroke-width="2.8" marker-end="url(#arr-ochre)"/>
+  <path d="M 458 468 C 498 462, 526 432, 542 369" fill="none" stroke="#2F5938" stroke-width="2.8" marker-end="url(#arr-green)"/>
+
+  <!-- Bottom-Right (Escargots) <-> Central Hub -->
+  <path d="M 614 356 C 626 378, 648 396, 680 402" fill="none" stroke="#2F5938" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <path d="M 682 468 C 642 462, 614 432, 598 369" fill="none" stroke="#B67A22" stroke-width="2.8" marker-end="url(#arr-ochre)"/>
+
+  <!-- ======================================================================= -->
+  <!-- QUADRANT 1 (TOP-LEFT): DIGESTEUR BSF (RAMPE 38° + PROTÉINES + FRASS)    -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="14" width="440" height="270" rx="11" fill="#FFFDF8" stroke="#B67A22" stroke-width="1.6"/>
+  <text x="32" y="38" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">1. Mouche soldat noire (BSF · Hermetia illucens)</text>
+
+  <!-- Cutaway BSF Digester with 38° self-harvesting ramp & harvest bucket -->
+  <g transform="translate(26,52)">
+    <!-- Opaque ventilated bin body -->
+    <rect x="0" y="18" width="206" height="118" rx="6" fill="#EDE4D2" stroke="#5A422C" stroke-width="2"/>
+    <!-- Lid with vent + dry egg-laying cardboard slats -->
+    <rect x="-4" y="10" width="214" height="12" rx="4" fill="#6E5842" stroke="#2D241C" stroke-width="1.4"/>
+    <rect x="24" y="24" width="44" height="14" rx="2" fill="#D8B37C" stroke="#7A4F10" stroke-width="1"/>
+    <text x="46" y="34" text-anchor="middle" class="sans" font-size="8.8" font-weight="700" fill="#2D241C">Ponte sèche</text>
+    <!-- Moist vegetable substrate (65-75% HR) -->
+    <path d="M 4 86 Q 48 80 90 88 L 118 120 L 4 120 Z" fill="#8B6B4A"/>
+    <!-- Drained false bottom + tap -->
+    <line x1="4" y1="120" x2="202" y2="120" stroke="#3B5F7A" stroke-width="2" stroke-dasharray="4 2"/>
+    <rect x="4" y="122" width="198" height="12" fill="#D4E2EC"/>
+    <path d="M 22 134 L 22 148 L 34 148" fill="none" stroke="#3B5F7A" stroke-width="2.5"/>
+    <text x="86" y="131" text-anchor="middle" class="sans" font-size="9.2" font-weight="700" fill="#25435A">Fond drainé · 65–75 % HR</text>
+
+    <!-- TEXTURED 38° SELF-HARVEST RAMP! -->
+    <line x1="90" y1="118" x2="198" y2="38" stroke="#5A422C" stroke-width="6" stroke-linecap="round"/>
+    <line x1="90" y1="118" x2="198" y2="38" stroke="#D8B37C" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <!-- Angle arc 38° -->
+    <path d="M 130 118 A 40 40 0 0 0 122 95" fill="none" stroke="#A63F2B" stroke-width="2"/>
+    <text x="146" y="112" class="sans" font-size="11" font-weight="700" fill="#7D2919">38°</text>
+
+    <!-- Pre-pupae crawling up the 38° ramp & dropping into dry collection bucket! -->
+    <g fill="#3A291E">
+      <ellipse cx="132" cy="84" rx="5.5" ry="2.6" transform="rotate(-36 132 84)"/>
+      <ellipse cx="160" cy="64" rx="5.5" ry="2.6" transform="rotate(-36 160 64)"/>
+      <ellipse cx="186" cy="46" rx="5.5" ry="2.6" transform="rotate(-36 186 46)"/>
+    </g>
+    <!-- Slotted exit pipe + dry harvest bucket cleanly spaced before ochre card -->
+    <path d="M 200 38 L 236 38 L 236 62" fill="none" stroke="#4D5B66" stroke-width="5.5" stroke-linejoin="round"/>
+    <polygon points="218,74 254,74 248,124 224,124" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.8"/>
+    <ellipse cx="236" cy="114" rx="9" ry="5.5" fill="#4A3424"/>
+    <text x="236" y="140" text-anchor="middle" class="sans" font-size="9.6" font-weight="700" fill="#7A4F10">Auto-récolte</text>
+  </g>
+
+  <!-- Right data box in BSF quadrant -->
+  <rect x="298" y="54" width="144" height="148" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="370" y="72" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7A4F10">25–30 °C · mai–oct.</text>
+  <text x="370" y="90" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#2D241C">10 kg végétaux →</text>
+  <text x="370" y="106" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#26482B">1,2–1,8 kg larves</text>
+  <text x="370" y="121" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C">~40 % prot. · Ca/P 3:1</text>
+  <text x="370" y="135" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">15–25 g/poule/j · poissons</text>
+  <line x1="310" y1="145" x2="430" y2="145" stroke="#DFC9A0"/>
+  <text x="370" y="161" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#26482B">+ 2,5–3 kg Frass</text>
+  <text x="370" y="175" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Chitine → compost 4–6 sem.</text>
+  <text x="370" y="191" text-anchor="middle" class="sans" font-size="9.6" fill="#2F5938">Adulte ne mange/pique pas</text>
+
+  <!-- EU Law strip at bottom of BSF -->
+  <rect x="28" y="214" width="414" height="58" rx="7" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="235" y="232" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">⚠ Règlement UE (CE 1069/2009) : végétaux PROPRES uniquement !</text>
+  <text x="235" y="248" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C">Écarts légumes/fruits, drêches, son · <tspan font-weight="700" fill="#7D2919">✗ Zéro viande, restes carnés ou fumier</tspan></text>
+  <text x="235" y="263" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Cycle complet 35–45 j · peptides antimicrobiens bloquant la mouche domestique</text>
+
+  <!-- ======================================================================= -->
+  <!-- QUADRANT 2 (TOP-RIGHT): BASSIN SPIRULINE (pH 10,5 / 28 °C / 40 µm)      -->
+  <!-- ======================================================================= -->
+  <rect x="686" y="14" width="440" height="270" rx="11" fill="#FFFDF8" stroke="#3B5F7A" stroke-width="1.6"/>
+  <text x="704" y="38" class="serif" font-size="15.5" font-weight="700" fill="#25435A">2. Spiruline (Arthrospira platensis) : bassin sous serre</text>
+
+  <!-- Drawn oval raceway pond + greenhouse arch + paddle wheel + 40 µm sieve -->
+  <g transform="translate(704,54)">
+    <!-- Passive solar greenhouse arch over basin -->
+    <path d="M 4 72 C 4 0, 230 0, 230 72" fill="#E7EFF4" fill-opacity="0.35" stroke="#3B5F7A" stroke-width="1.8" stroke-dasharray="5 3"/>
+    <text x="117" y="16" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#25435A">Serre solaire passive + ombrage 40 %</text>
+
+    <!-- Raceway oval basin (15-25 cm shallow depth) -->
+    <rect x="12" y="42" width="208" height="72" rx="36" fill="url(#spiru-water)" stroke="#163F36" stroke-width="2.2"/>
+    <!-- Central divider wall (cloison centrale) -->
+    <line x1="60" y1="78" x2="174" y2="78" stroke="#E7EFF4" stroke-width="4" stroke-linecap="round"/>
+    <!-- Gentle laminar circulation arrows with high-contrast mint arrowheads -->
+    <path d="M 78 58 L 154 58" fill="none" stroke="#B8F0DC" stroke-width="2.2" marker-end="url(#arr-mint)"/>
+    <path d="M 154 98 L 78 98" fill="none" stroke="#B8F0DC" stroke-width="2.2" marker-end="url(#arr-mint)"/>
+    <!-- Slow paddle wheel (roue à aubes lente) -->
+    <g transform="translate(64,58)" stroke="#FAF0D9" stroke-width="2">
+      <circle cx="0" cy="0" r="10" fill="none"/>
+      <line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/>
+    </g>
+    <text x="116" y="128" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#25435A">Profondeur 15–25 cm · Roue à aubes lente</text>
+    <text x="116" y="142" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">(zéro turbine rapide = cisaille filaments !)</text>
+
+    <!-- 40 µm nylon harvest sieve + closed-loop return arrow -->
+    <g transform="translate(244,46)">
+      <polygon points="0,12 66,12 56,42 10,42" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.8"/>
+      <line x1="10" y1="30" x2="56" y2="30" stroke="#2F5938" stroke-width="2" stroke-dasharray="2 2"/>
+      <text x="33" y="8" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#26482B">Tamis 40 µm</text>
+      <text x="33" y="25" text-anchor="middle" class="sans" font-size="9.4" font-weight="700" fill="#1A5448">Pâte 20 % MS</text>
+      <!-- Return filtrate arrow back to pond -->
+      <path d="M 33 44 L 33 58 L -22 58" fill="none" stroke="#3B5F7A" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+      <text x="33" y="72" text-anchor="middle" class="sans" font-size="9.2" fill="#25435A">Filtrat alcalin</text>
+      <text x="33" y="83" text-anchor="middle" class="sans" font-size="9.2" fill="#25435A">en circuit fermé</text>
+    </g>
+  </g>
+
+  <!-- Parameters pills on right / bottom of Spirulina panel -->
+  <rect x="704" y="206" width="128" height="66" rx="7" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="768" y="224" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#25435A">pH 10,0–11,2</text>
+  <text x="768" y="240" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C">NaHCO₃ 8–16 g/L</text>
+  <text x="768" y="254" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#26482B">Barrière pathogènes</text>
+  <text x="768" y="266" text-anchor="middle" class="sans" font-size="9.4" fill="#5D4F42">Opt. 28 °C (25–35 °C)</text>
+
+  <rect x="840" y="206" width="128" height="66" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="904" y="224" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#26482B">5–10 g/m²/j</text>
+  <text x="904" y="240" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#2D241C">55–68 % protéines</text>
+  <text x="904" y="254" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Séchage 40–45 °C</text>
+  <text x="904" y="266" text-anchor="middle" class="sans" font-size="9.4" fill="#7A4F10">Avr.–oct. (zéro chauff.)</text>
+
+  <rect x="976" y="206" width="136" height="66" rx="7" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="1044" y="223" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#7D2919">⚠ Sécurité stricte</text>
+  <text x="1044" y="238" text-anchor="middle" class="sans" font-size="9.6" fill="#2D241C">Souche certifiée +</text>
+  <text x="1044" y="251" text-anchor="middle" class="sans" font-size="9.6" fill="#2D241C">microscope (zéro</text>
+  <text x="1044" y="264" text-anchor="middle" class="sans" font-size="9.6" font-weight="700" fill="#7D2919">microcystines/métaux)</text>
+
+  <!-- ======================================================================= -->
+  <!-- QUADRANT 3 (BOTTOM-LEFT): LOMBRICULTURE & LOMBRITHÉ OXYGÉNÉ (AACT)      -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="302" width="440" height="270" rx="11" fill="#FFFDF8" stroke="#2F5938" stroke-width="1.6"/>
+  <text x="32" y="326" class="serif" font-size="15.5" font-weight="700" fill="#26482B">3. Lombriculture (Eisenia) &amp; Lombrithé oxygéné (AACT)</text>
+
+  <!-- Left cutaway: Shaded Worm Bed (CFT) -->
+  <g transform="translate(30,340)">
+    <rect x="0" y="14" width="176" height="104" rx="6" fill="#8C6B43" stroke="#4D3724" stroke-width="1.8"/>
+    <!-- Top fresh pre-composted manure + cardboard layer -->
+    <rect x="4" y="18" width="168" height="28" fill="#B59164"/>
+    <text x="88" y="36" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#2D241C">Fumier pré-composté + carton</text>
+    <!-- Active Eisenia worms layer -->
+    <rect x="4" y="46" width="168" height="36" fill="#5A422C"/>
+    <g fill="none" stroke="#DF6E52" stroke-width="2.4" stroke-linecap="round">
+      <path d="M 22 60 Q 34 52 46 62 Q 58 70 68 60"/>
+      <path d="M 86 58 Q 98 68 112 58 Q 124 50 138 62"/>
+      <path d="M 42 74 Q 56 66 72 74 M 114 74 Q 130 66 150 74"/>
+    </g>
+    <!-- Bottom mature vermicompost harvested through grid -->
+    <rect x="4" y="82" width="168" height="32" fill="#3B2B1E"/>
+    <text x="88" y="102" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#F2E7D5">Lombricompost mûr</text>
+    <text x="88" y="132" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#26482B">18–25 °C · 75–80 % HR</text>
+    <text x="88" y="146" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">150–300 g vers/m²/sem. (60 % prot.)</text>
+  </g>
+
+  <!-- Arrow worm bed -> AACT brewer -->
+  <line x1="210" y1="406" x2="240" y2="406" stroke="#2F5938" stroke-width="2.4" marker-end="url(#arr-green)"/>
+
+  <!-- Right cutaway: True Oxygenated AACT Brewer (20 L bucket + air pump) -->
+  <g transform="translate(246,340)">
+    <!-- 20 L bucket filled with aerated water -->
+    <polygon points="10,20 156,20 144,120 22,120" fill="#D4E8E0" stroke="#2F5938" stroke-width="2"/>
+    <!-- Suspended 400 µm mesh tea bag with 1-2 L vermicompost -->
+    <rect x="52" y="26" width="62" height="44" rx="8" fill="#6B5036" stroke="#2D241C" stroke-width="1.4" stroke-dasharray="3 2"/>
+    <text x="83" y="45" text-anchor="middle" class="sans" font-size="9.4" font-weight="700" fill="#FFF">1–2 L</text>
+    <text x="83" y="59" text-anchor="middle" class="sans" font-size="8.8" fill="#FAF0D9">filet 400 µm</text>
+    <!-- Air pump line + rising O2 bubbles -->
+    <path d="M 164 4 L 164 108 L 83 108" fill="none" stroke="#3B5F7A" stroke-width="2.4"/>
+    <rect x="148" y="0" width="38" height="16" rx="3" fill="#3B5F7A"/>
+    <text x="167" y="11" text-anchor="middle" class="sans" font-size="8.5" font-weight="700" fill="#FFF">Air O₂</text>
+    <!-- Rising air bubbles -->
+    <g fill="#FFFDF8" stroke="#3B5F7A" stroke-width="1">
+      <circle cx="70" cy="96" r="3.5"/><circle cx="88" cy="90" r="4"/><circle cx="102" cy="98" r="3"/>
+      <circle cx="60" cy="80" r="3"/><circle cx="110" cy="78" r="3.8"/><circle cx="42" cy="64" r="3.5"/>
+      <circle cx="122" cy="60" r="3.5"/><circle cx="38" cy="42" r="3"/><circle cx="128" cy="40" r="3"/>
+    </g>
+    <text x="83" y="133" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#25435A">AACT · 18–24 h · O₂ &gt; 6 mg/L</text>
+    <text x="83" y="147" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#26482B">Utiliser &lt; 4 h (odeur sous-bois)</text>
+  </g>
+
+  <!-- Critical distinction strip at bottom of Lombriculture -->
+  <rect x="28" y="502" width="414" height="56" rx="7" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.2"/>
+  <text x="235" y="520" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#7D2919">⚠ AACT ≠ jus de percolation de robinet (souvent anaérobie : 1/10ᵉ au sol seul)</text>
+  <text x="235" y="537" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C"><tspan font-weight="700" fill="#7D2919">Zéro fumier traité à l'ivermectine</tspan> (mortel pour Eisenia) · bulleur ≥ 15–20 L/min + 20 mL mélasse</text>
+  <text x="235" y="551" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Inoculation racinaire semis/repiquage · vers vivants pour volailles et poissons</text>
+
+  <!-- ======================================================================= -->
+  <!-- QUADRANT 4 (BOTTOM-RIGHT): PARC ESCARGOTS (HELIX ASPERSA) + CaCO3       -->
+  <!-- ======================================================================= -->
+  <rect x="686" y="302" width="440" height="270" rx="11" fill="#FFFDF8" stroke="#8C7A64" stroke-width="1.6"/>
+  <text x="704" y="326" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">4. Parc escargots (Helix aspersa) : clôture &amp; CaCO₃</text>
+
+  <!-- Cutaway escape-proof snail pen -->
+  <g transform="translate(704,344)">
+    <!-- Ground + buried 15 cm anti-rodent skirt -->
+    <rect x="0" y="108" width="256" height="36" rx="4" fill="#8B6B4A"/>
+    <!-- Left & right smooth walls (50-60 cm) buried 15 cm + inward double lip + 6-9V electric wire -->
+    <path d="M 22 126 L 22 34 L 38 42" fill="none" stroke="#4D5B66" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 234 126 L 234 34 L 218 42" fill="none" stroke="#4D5B66" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- 6-9 V double deterrent wire / copper strip -->
+    <line x1="25" y1="54" x2="25" y2="66" stroke="#B67A22" stroke-width="3.5"/>
+    <line x1="231" y1="54" x2="231" y2="66" stroke="#B67A22" stroke-width="3.5"/>
+    <!-- Top bird net -->
+    <line x1="22" y1="30" x2="234" y2="30" stroke="#3B5F7A" stroke-width="1.6" stroke-dasharray="4 3"/>
+
+    <!-- Evening fine mist droplets -->
+    <g stroke="#3B5F7A" stroke-width="1.4" stroke-linecap="round">
+      <line x1="68" y1="42" x2="64" y2="54"/><line x1="94" y1="40" x2="90" y2="52"/>
+      <line x1="126" y1="42" x2="122" y2="54"/><line x1="158" y1="40" x2="154" y2="52"/>
+    </g>
+    <text x="128" y="23" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#25435A">Filet anti-oiseaux + brumisation soir (80–90 % HR)</text>
+
+    <!-- Forage cover (clover, rape, cabbage) -->
+    <path d="M 32 108 Q 48 80 68 108 Q 84 78 106 108" fill="#4F7D57" stroke="#26482B" stroke-width="1.2"/>
+    <!-- Inclined 45° wooden shelter plank with snails resting underneath -->
+    <line x1="116" y1="108" x2="168" y2="62" stroke="#9A7248" stroke-width="7" stroke-linecap="round"/>
+    <!-- Stylized snails tucked under plank -->
+    <g fill="#7A5A35" stroke="#2D241C" stroke-width="1">
+      <circle cx="144" cy="94" r="6"/><circle cx="162" cy="80" r="6"/>
+    </g>
+    <!-- Bowl of CaCO3 (mandatory calcium!) -->
+    <path d="M 184 108 L 190 96 L 222 96 L 228 108 Z" fill="#FFFDF8" stroke="#5D4F42" stroke-width="1.4"/>
+    <ellipse cx="206" cy="96" rx="14" ry="4" fill="#EFECE4" stroke="#8C7A64" stroke-width="1"/>
+    <text x="206" y="88" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#2D241C">CaCO₃</text>
+
+    <text x="128" y="130" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#FAF7F0">Paroi 50–60 cm (enterrée 15 cm) · fil 6–9 V / cuivre ≥ 4 cm</text>
+  </g>
+
+  <!-- Right spec box in Snail panel -->
+  <rect x="968" y="344" width="144" height="146" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="1040" y="362" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#7A4F10">Calcaire vital !</text>
+  <text x="1040" y="378" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#2D241C">Coquille = 30 % CaCO₃</text>
+  <text x="1040" y="393" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Craie / lithothamne /</text>
+  <text x="1040" y="406" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">coquilles d'œufs</text>
+  <line x1="980" y1="416" x2="1100" y2="416" stroke="#DFC9A0"/>
+  <text x="1040" y="432" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#26482B">15–22 °C · avr.–sept.</text>
+  <text x="1040" y="448" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#2D241C">75–85 bordés / m²</text>
+  <text x="1040" y="463" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">(~1 kg vif/m²/an)</text>
+  <text x="1040" y="479" text-anchor="middle" class="sans" font-size="9.6" fill="#2F5938">Trèfle · colza · chou</text>
+
+  <!-- Purging & legal rule strip at bottom of Snail panel -->
+  <rect x="704" y="502" width="408" height="56" rx="7" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.2"/>
+  <text x="908" y="520" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#2D241C">Récolte bordés → <tspan fill="#7D2919">jeûne/purgation 5–7 j</tspan> (caisse grillagée) → <tspan fill="#26482B">cuisson ≥ 1 h</tspan></text>
+  <text x="908" y="537" text-anchor="middle" class="sans" font-size="10.2" fill="#7D2919">Naissains Petit-Gris / Gros-Gris · ✗ Jamais de ramassage d'Helix pomatia !</text>
+  <text x="908" y="551" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Planches inclinées 45° (abris diurnes frais) · zéro excès de densité</text>
+
+  <!-- ======================================================================= -->
+  <!-- CENTRAL HUB MEDALLION (R=76): ZERO COLLISION WITH ANY FLOW PILL!        -->
+  <!-- ======================================================================= -->
+  <circle cx="570" cy="293" r="76" fill="#2D241C" stroke="#B67A22" stroke-width="3.2"/>
+  <circle cx="570" cy="293" r="69" fill="#FAF7F0" stroke="#D5CAB7" stroke-width="1.2"/>
+  <text x="570" y="261" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#26482B">Micro-ferme</text>
+  <text x="570" y="278" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#2D241C">circulaire</text>
+  <line x1="526" y1="288" x2="614" y2="288" stroke="#D5CAB7" stroke-width="1.2"/>
+  <text x="570" y="304" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#2F5938">Potager vivant</text>
+  <text x="570" y="319" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#7A4F10">Basse-cour · Étang</text>
+  <text x="570" y="334" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#25435A">Table familiale</text>
+  <text x="570" y="348" text-anchor="middle" class="sans" font-size="9.2" fill="#5D4F42">(flux fermés C·N·P)</text>
+
+  <!-- Crisp floating flow badges positioned cleanly in spacious UPPER & LOWER central corridors -->
+  <!-- Upper corridor (y=26..182, x=460..680) -->
+  <rect x="466" y="76" width="100" height="32" rx="6" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="516" y="90" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#26482B">← Biodéchets</text>
+  <text x="516" y="102" text-anchor="middle" class="sans" font-size="9.2" fill="#2F5938">végétaux propres</text>
+
+  <rect x="574" y="76" width="100" height="32" rx="6" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.2"/>
+  <text x="624" y="90" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#25435A">Soleil + sels →</text>
+  <text x="624" y="102" text-anchor="middle" class="sans" font-size="9.2" fill="#3B5F7A">NaHCO₃ · circuit clos</text>
+
+  <rect x="466" y="152" width="100" height="32" rx="6" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="516" y="166" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#7A4F10">Larves + Frass</text>
+  <text x="516" y="178" text-anchor="middle" class="sans" font-size="9.2" fill="#5D4F42">→ Volailles / sol</text>
+
+  <rect x="574" y="152" width="100" height="32" rx="6" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.2"/>
+  <text x="624" y="166" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#25435A">← Spiruline</text>
+  <text x="624" y="178" text-anchor="middle" class="sans" font-size="9.2" fill="#26482B">55–68 % protéines</text>
+
+  <!-- Lower corridor (y=402..526, x=460..680) -->
+  <rect x="466" y="402" width="100" height="32" rx="6" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="516" y="416" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#7A4F10">← Fumier mûr</text>
+  <text x="516" y="428" text-anchor="middle" class="sans" font-size="9.2" fill="#5D4F42">+ carton humide</text>
+
+  <rect x="574" y="402" width="100" height="32" rx="6" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="624" y="416" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#26482B">Trèfle + CaCO₃ →</text>
+  <text x="624" y="428" text-anchor="middle" class="sans" font-size="9.2" fill="#2F5938">coquilles broyées</text>
+
+  <rect x="466" y="476" width="100" height="32" rx="6" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="516" y="490" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#26482B">Vers + AACT →</text>
+  <text x="516" y="502" text-anchor="middle" class="sans" font-size="9.2" fill="#5D4F42">sol vivant / poules</text>
+
+  <rect x="574" y="476" width="100" height="32" rx="6" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="624" y="490" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#7A4F10">← Chair maigre</text>
+  <text x="624" y="502" text-anchor="middle" class="sans" font-size="9.2" fill="#5D4F42">15 % prot. · &lt; 2 % lip.</text>
+</svg>
+</body>
+</html>

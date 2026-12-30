@@ -2491,7 +2491,28 @@ html[data-theme="dark"] .nav-dropdown-menu a[aria-current="page"] {
   }
 }
 
-/* ===== Homepage 3-Cycle Filter & Banners ===== */
+/* ===== Homepage 7-Cycle & Profile Pathway Filter ===== */
+.profile-pathway-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 0.75rem;
+  padding: 0.7rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.pathway-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--forest);
+  margin-right: 0.25rem;
+}
+.pathway-status {
+  margin: -0.9rem 0 1.4rem;
+  font-size: 0.92rem;
+}
 .cycle-filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -3785,6 +3806,16 @@ html[data-theme="dark"] .bac-crop-art img {
 [data-theme="dark"] .search-kind-badge.kind-champignon {
   background: rgba(182, 122, 34, 0.24);
   color: #f3c882;
+}
+
+.search-kind-badge.kind-arbre {
+  background: #e1efe5;
+  color: #214e2e;
+}
+
+[data-theme="dark"] .search-kind-badge.kind-arbre {
+  background: rgba(58, 122, 76, 0.26);
+  color: #9ed9ad;
 }
 
 /* ---------- Fruits Directory (/fruits) ---------- */

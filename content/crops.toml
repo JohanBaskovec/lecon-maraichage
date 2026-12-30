@@ -346,7 +346,7 @@ main_issue = "Attention aux graines maison hybridées avec une coloquinte (cucur
 harvest_tip = "Récoltez AVANT la première gelée quand le pédoncule devient liégeux et sec, en gardant 4–5 cm de tige."
 storage_tip = "Affinez 10–15 j au chaud (20–25 °C) puis stockez à 12–16 °C au sec (4 à 8 mois !)."
 chapter_slug = "quatre-saisons-et-graines"
-chapter_number = "8.2"
+chapter_number = "8.3"
 
 [[crops]]
 slug = "tomate"
@@ -709,7 +709,7 @@ main_issue = "Oïdium en automne trop serré → semez clair en lignes pour fair
 harvest_tip = "Coupez au couteau juste au-dessus du collet (hors période de gel) ; la rosette repousse souvent une seconde fois."
 storage_tip = "3–5 jours au réfrigérateur ; se conserve vivante au jardin tout l'hiver sous voile P17."
 chapter_slug = "quatre-saisons-et-graines"
-chapter_number = "8.2"
+chapter_number = "8.3"
 
 [[crops]]
 slug = "oignon"
@@ -808,7 +808,7 @@ main_issue = "Teigne et mouche mineuse du poireau → filet anti-insectes maille
 harvest_tip = "Se récolte tout l'hiver au fur et à mesure des besoins ; paillage au pied pour garder le sol souple lors des gelées."
 storage_tip = "Reste vivant en terre tout l'hiver ou en jauge de sable."
 chapter_slug = "maitrise-racines-alliacees"
-chapter_number = "13.2"
+chapter_number = "10.2"
 
 [[crops]]
 slug = "chou-pomme-kale"
@@ -874,7 +874,7 @@ main_issue = "Piéride du chou et altises → filet anti-insectes sur arceaux d�
 harvest_tip = "Coupez la pomme centrale tant que les boutons sont bien serrés et verts (avant les fleurs jaunes) : des dizaines de jets latéraux repoussent ensuite !"
 storage_tip = "3–5 jours au bac à légumes."
 chapter_slug = "mottes-pressees-et-pepiniere"
-chapter_number = "9.2"
+chapter_number = "11.1"
 
 [[crops]]
 slug = "navet"
@@ -940,7 +940,7 @@ main_issue = "Pourriture grise (Botrytis) par temps humide et limaces → pailla
 harvest_tip = "Cueillez entièrement rouges le matin avec leur petit calice vert (le fruit ne mûrit plus une fois cueilli)."
 storage_tip = "1–2 jours à température fraîche (ne laver qu'au moment de manger)."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[crops]]
 slug = "framboisier"
@@ -973,7 +973,7 @@ main_issue = "Dessèchement des racines superficielles en été → paillage per
 harvest_tip = "Récoltez dès que le fruit se détache tout seul du réceptacle blanc sans tirer."
 storage_tip = "24–48 h au frais ; se congèlent à plat ou en coulis sans aucune perte."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[crops]]
 slug = "basilic-annuelles"
@@ -1006,7 +1006,7 @@ main_issue = "Coup de froid nocturne (< 8 °C) et limaces → attendez les nuits
 harvest_tip = "Cueillez feuille par feuille ou par extrémité de tige ; idéal juste avant de servir."
 storage_tip = "Frais (jamais au réfrigérateur, où il noircit), en pesto consommé rapidement, ou ciselé congelé dans des glaçons d'huile à −18 °C (ne jamais conserver d'herbes fraîches dans l'huile à température ambiante : risque de botulisme)."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[crops]]
 slug = "persil-ciboulette"
@@ -1039,7 +1039,7 @@ main_issue = "Levée lente du persil → faites tremper les graines 24 h avant d
 harvest_tip = "Coupez les tiges extérieures à 2 cm du sol ; les fleurs violettes de ciboulette sont comestibles et attirent les pollinisateurs."
 storage_tip = "Frais dans un verre d'eau ou ciselé au congélateur."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[crops]]
 slug = "aromatiques-vivaces"
@@ -1072,7 +1072,7 @@ main_issue = "Pourriture des racines en hiver dans l'argile → plantez sur peti
 harvest_tip = "Récoltez le matin par temps sec juste avant la floraison pour une concentration maximale d'huiles essentielles."
 storage_tip = "Frais toute l'année au jardin, ou séchés en petits bouquets suspendus à l'ombre."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[crops]]
 slug = "rhubarbe-vivaces"
@@ -1105,7 +1105,7 @@ main_issue = "Sécheresse estivale → paillage épais organique permanent et ar
 harvest_tip = "Arrachez le pétiole en le tordant à la base (ne coupez pas au couteau pour éviter la pourriture de la souche)."
 storage_tip = "3–5 jours au frais ; se compote et se congèle en tronçons."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[crops]]
 slug = "celeri"
@@ -1138,7 +1138,7 @@ main_issue = "Septoriose (taches brunes sur feuilles) → aération, arrosage au
 harvest_tip = "Récoltez avant les fortes gelées (−4 °C) en coupant les feuilles à 2 cm du collet pour le stockage."
 storage_tip = "3 à 5 mois en cave fraîche ou silo de sable humide (2–6 °C)."
 chapter_slug = "maitrise-racines-alliacees"
-chapter_number = "13.2"
+chapter_number = "10.2"
 
 [[crops]]
 slug = "chou-fleur"
@@ -1171,7 +1171,7 @@ main_issue = "Piéride, altise et hernie du chou → filet anti-insectes dès la
 harvest_tip = "Coupez au couteau dès que la pomme est bien serrée et ferme, avant que les fleurettes ne s'écartent (« grainage »)."
 storage_tip = "7–10 jours au frais (4 °C) ; se blanchit 3 min avant congélation ou se met en pickles."
 chapter_slug = "maitrise-cucurbitacees-brassicacees"
-chapter_number = "13.3"
+chapter_number = "10.4"
 
 [[crops]]
 slug = "chou-bruxelles"
@@ -1204,7 +1204,7 @@ main_issue = "Aleurodes (mouches blanches) et pucerons cendrés → filet anti-i
 harvest_tip = "Cueillez du bas vers le haut au fur et à mesure, surtout après les premières gelées qui transforment l'amidon en sucres doux !"
 storage_tip = "Se conserve sur pied tout l'hiver au jardin ; 10 jours au réfrigérateur."
 chapter_slug = "maraichage-hiver-persephone"
-chapter_number = "14.1"
+chapter_number = "13.1"
 
 [[crops]]
 slug = "melon"
@@ -1237,7 +1237,7 @@ main_issue = "Oïdium (poudre blanche) et coulure par temps froid → arrosage s
 harvest_tip = "Récoltez quand une petite fente circulaire apparaît autour du pédoncule, que la feuille voisine jaunit et que le parfum devient puissant."
 storage_tip = "3–6 jours en pièce fraîche (10–12 °C) pour préserver ses arômes."
 chapter_slug = "maitrise-cucurbitacees-brassicacees"
-chapter_number = "13.3"
+chapter_number = "10.4"
 
 [[crops]]
 slug = "patate-douce"
@@ -1369,7 +1369,7 @@ main_issue = "Pourriture du cœur si liée mouillée → ne jamais attacher une 
 harvest_tip = "Coupez au collet le matin ; les scaroles d'automne résistent nettement mieux au froid que les laitues."
 storage_tip = "5–8 jours au réfrigérateur en bac à légumes légèrement humide."
 chapter_slug = "maitrise-feuilles-legumineuses"
-chapter_number = "13.4"
+chapter_number = "10.6"
 
 [[crops]]
 slug = "cassis-groseillier"
@@ -1402,7 +1402,7 @@ main_issue = "Pucerons jaunes cloquants (feuilles boursouflées rouges au printe
 harvest_tip = "Cueillez les grappes entières à pleine maturité sucrée (fin juin–juillet) pour éviter d'écraser les baies."
 storage_tip = "3–5 jours au frais ; se congèlent à plat à merveille, ou en gelées et sirops."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[crops]]
 slug = "mais-doux"
@@ -1567,7 +1567,7 @@ main_issue = "Presque aucun ravageur ni maladie en hiver (parfois quelques limac
 harvest_tip = "Tout se mange cru en salade croquante et juteuse : feuilles en cœur, coupes rondes et petites fleurs blanches riches en vitamine C !"
 storage_tip = "4–6 jours en boîte fraîche au réfrigérateur (cueillez hors gel !)."
 chapter_slug = "maraichage-hiver-persephone"
-chapter_number = "14.1"
+chapter_number = "13.1"
 
 [[crops]]
 slug = "tetragone"
@@ -1600,7 +1600,7 @@ main_issue = "Zéro maladie et quasi zéro ravageur — le remplaçant parfait d
 harvest_tip = "Récoltez les 10 derniers centimètres tendres de chaque tige ; blanchissez 2 min puis poêlez ou cuisinez exactement comme l'épinard."
 storage_tip = "3–4 jours au frais ; se blanchit 2 min et se congèle très bien."
 chapter_slug = "maraichage-climat-chaud-sec"
-chapter_number = "18.2"
+chapter_number = "14.2"
 
 [[crops]]
 slug = "pois-chiche-lentille"
@@ -1633,7 +1633,7 @@ main_issue = "Bruche des légumineuses en stockage → passez les grains bien se
 harvest_tip = "Coupez les touffes au ras du sol (laissez les racines azotées en terre !) quand 80 % des gousses sont sèches et dorées, terminez le séchage 5 jours sous abri aéré puis battez dans un sac et vannez au vent."
 storage_tip = "1 à 2 ans en bocal en verre hermétique au sec après passage préventif au congélateur."
 chapter_slug = "maraichage-climat-chaud-sec"
-chapter_number = "18.2"
+chapter_number = "14.2"
 
 # 12 nouvelles fiches culturales ajoutées au répertoire /legumes
 
@@ -1668,7 +1668,7 @@ main_issue = "Altises sur jeunes plants et boule devenue ligneuse → filet fin 
 harvest_tip = "Coupez à ras du sol dès 7–9 cm de diamètre (variétés hâtives : 60 j) : plus gros, il devient vite fibreux sauf variétés géantes de garde (« Superschmelz »)."
 storage_tip = "1 à 2 semaines au bac à légumes sans les feuilles ; les variétés d'automne (« Superschmelz », « Azur Star ») tiennent 2–3 mois en cave fraîche ou en silo de sable."
 chapter_slug = "maitrise-cucurbitacees-brassicacees"
-chapter_number = "13.3"
+chapter_number = "10.4"
 
 [[crops]]
 slug = "radis-noir"
@@ -1701,7 +1701,7 @@ main_issue = "Altises estivales et vers de la mouche du chou dans la racine → 
 harvest_tip = "Arrachez en octobre–novembre avant les fortes gelées (−5 °C) en soulevant délicatement à la fourche-bêche pour ne pas briser la longue racine du daïkon."
 storage_tip = "Coupez les fanes à 1 cm du collet sans blesser la peau : se conserve 3 à 5 mois en caisse de sable légèrement humide en cave fraîche (1–5 °C) ou lactofermenté en rondelles."
 chapter_slug = "maitrise-racines-alliacees"
-chapter_number = "13.2"
+chapter_number = "10.2"
 
 [[crops]]
 slug = "rutabaga"
@@ -1734,7 +1734,7 @@ main_issue = "Carence en bore (« cœur brun » liégeux en sol trop sec ou trop
 harvest_tip = "Récoltez au fur et à mesure tout l'hiver sous paillis de feuilles mortes (il résiste jusqu'à −10 °C en terre) dès 10–12 cm de diamètre pour une chair douce et fondante."
 storage_tip = "Reste au champ sous 15 cm de paille/feuilles jusqu'en mars ou se garde 4 à 5 mois en cave froide humide (1–4 °C, 90 % HR) dans du sable."
 chapter_slug = "maraichage-hiver-persephone"
-chapter_number = "14.1"
+chapter_number = "13.1"
 
 [[crops]]
 slug = "cardon"
@@ -1767,7 +1767,7 @@ main_issue = "Puceron noir au cœur des feuilles et pourriture pendant le blanch
 harvest_tip = "Coupez la touffe au ras du sol juste avant les premières gelées (−2 °C) après 2 à 3 semaines d'étiolement : les côtes internes sont alors blanc ivoire, tendres et peu amères."
 storage_tip = "Se conserve 3 à 5 semaines arraché avec sa motte et jaugé debout dans du sable sec en cave hors gel et obscure, ou en bocaux autoclavés."
 chapter_slug = "maitrise-feuilles-legumineuses"
-chapter_number = "13.4"
+chapter_number = "10.6"
 
 [[crops]]
 slug = "salsifis"
@@ -1800,7 +1800,7 @@ main_issue = "Rouille blanche (pustules crayeuses sur feuilles en fin d'été) e
 harvest_tip = "Totalement rustique (−15 °C) : récoltez d'octobre à mars au gré des besoins (la scorsonère, vivace, peut même rester 2 ans en terre pour grossir encore). Épluchez sous l'eau vinaigrée contre le latex."
 storage_tip = "Le meilleur stockage reste la pleine terre sous paillis de feuilles pour garder le sol non gelé ; 2 à 3 mois en silo de sable humide en cave froide si arraché."
 chapter_slug = "maitrise-racines-alliacees"
-chapter_number = "13.2"
+chapter_number = "10.2"
 
 [[crops]]
 slug = "chayotte"
@@ -1932,7 +1932,7 @@ main_issue = "Rouille de la menthe (pustules orangées en été trop confiné) e
 harvest_tip = "Cueillez les jeunes rameaux le matin après évaporation de la rosée, juste avant l'ouverture complète des fleurs : c'est le pic maximal d'huiles essentielles aromatiques."
 storage_tip = "Séchage rapide à l'ombre et au courant d'air (≤ 35–38 °C, jamais au plein soleil qui détruit les terpènes), puis conservation 12 mois en bocaux opaques hermétiques."
 chapter_slug = "fleurs-coupees-bio-et-ppam"
-chapter_number = "15.4"
+chapter_number = "18.4"
 
 [[crops]]
 slug = "estragon-cerfeuil"
@@ -1965,7 +1965,7 @@ main_issue = "Montée à graine express du cerfeuil en été chaud et pourriture
 harvest_tip = "Prélevez l'estragon et le cerfeuil brin par brin aux ciseaux selon les besoins (la saveur du cerfeuil disparaît au séchage) ; coupez la sarriette en début de floraison pour la sécher."
 storage_tip = "Cerfeuil : frais ou haché congelé en glaçons (jamais séché) ; estragon : congelé ou macéré dans du vinaigre de cidre ; sarriette : séchée à l'ombre 12 mois en bocal."
 chapter_slug = "fleurs-coupees-bio-et-ppam"
-chapter_number = "15.4"
+chapter_number = "18.4"
 
 [[crops]]
 slug = "ble-sarrasin"
@@ -2064,7 +2064,7 @@ main_issue = "Froid printanier bloquant la reprise, défaut de pollinisation et 
 harvest_tip = "Trois signes sûrs de maturité : la petite vrille située juste en face du pédoncule est complètement sèche et brune, la tache de contact au sol vire du blanc au jaune crème beurre, et le fruit rend un son sourd et creux quand on le toque."
 storage_tip = "Entière au frais (10–15 °C) : 2 à 3 semaines ; entamée au réfrigérateur : 3–4 jours filmée."
 chapter_slug = "maitrise-cucurbitacees-brassicacees"
-chapter_number = "13.3"
+chapter_number = "10.4"
 
 [[crops]]
 slug = "chou-chinois"
@@ -2097,7 +2097,7 @@ main_issue = "Altises criblant les jeunes feuilles par temps sec, limaces et mon
 harvest_tip = "Coupez la pomme de Pe-tsaï au ras du sol dès qu'elle est ferme (65–75 j) ; pour le Pak-choï, cueillez soit entier (45–55 j), soit feuille par feuille en préservant le cœur."
 storage_tip = "1 à 2 semaines au bac à légumes humide (Pe-tsaï jusqu'à 4–6 semaines en cave fraîche à 2–4 °C) ; légume roi de la lactofermentation en kimchi !"
 chapter_slug = "maitrise-feuilles-legumineuses"
-chapter_number = "13.4"
+chapter_number = "10.6"
 
 [[crops]]
 slug = "gombo"
@@ -2130,7 +2130,7 @@ main_issue = "Froid printanier (fonte/stagnation), pucerons et poils légèremen
 harvest_tip = "Coupez le pédoncule au sécateur lorsque la pointe de la gousse plie et casse net facilement (6–9 cm) ; les grandes fleurs jaune pâle à cœur pourpre sont aussi spectaculaires et comestibles !"
 storage_tip = "Très fragile au froid : consommez sous 2–4 jours (gardé à 8–10 °C, jamais < 5 °C sinon il noircit), congelez blanchi 3 min, séchez en rondelles ou mettez en pickles au vinaigre."
 chapter_slug = "maraichage-climat-chaud-sec"
-chapter_number = "18.2"
+chapter_number = "14.2"
 
 [[crops]]
 slug = "cresson"
@@ -2163,7 +2163,7 @@ main_issue = "Douve du foie sur cresson sauvage non contrôlé, jaunissement en 
 harvest_tip = "Coupez les tiges tendres du cresson de fontaine aux ciseaux 3–4 cm au-dessus de l'eau (avant floraison) pour provoquer de nouvelles repousses 8 à 10 mois par an ; coupez l'alénois dès 6–8 cm de haut."
 storage_tip = "Consommez ultra-frais (2–4 jours au réfrigérateur dans un linge humide ou un verre d'eau) ; hyper-riche en vitamines C, K et provitamine A au cœur de l'hiver."
 chapter_slug = "potager-littoral-embruns-cultures-aquatiques"
-chapter_number = "18.5"
+chapter_number = "14.4"
 
 [[crops]]
 slug = "raifort"
@@ -2295,7 +2295,7 @@ main_issue = "Maturité tardive au Nord de la Loire et branches cassées par le 
 harvest_tip = "Attendez que l'enveloppe (calice) sèche en papier beige clair et que le fruit se détache facilement (ou tombe sur un paillis propre) : la baie doit être d'un beau jaune-orangé brillant et sucrée-acidulée."
 storage_tip = "Conservation exceptionnelle ! Laissées dans leur lampion sec en cagette aérée au frais (10–15 °C), les baies mûres se conservent 1 à 2 mois sans pourrir ; délicieuses fraîches, séchées comme des raisins secs ou en confiture."
 chapter_slug = "maitrise-solanacees"
-chapter_number = "13.1"
+chapter_number = "10.1"
 
 [[crops]]
 slug = "seigle-avoine-mais"
@@ -2361,4 +2361,4 @@ main_issue = "Fusariose du lin en rotation trop courte (< 6 ans), altises/mélig
 harvest_tip = "Lin textile : arrachez quand le tiers bas des tiges jaunit ; égrugez les capsules pour les graines avant rouissage. Colza : coupez les siliques dès qu'elles jaunissent (avant éclatement) et battez sur bâche."
 storage_tip = "Paille de lin rouie et filasse au sec absolu : se gardent indéfiniment ; graines de lin oléagineux (< 8 % d'humidité) : 1–2 ans en bocal sombre (moudre juste avant le repas pour préserver les oméga-3 ; l'huile de lin rancit très vite et se garde au réfrigérateur 1–2 mois max)."
 chapter_slug = "cultures-specialisees-lin-houblon-safran-truffe"
-chapter_number = "18.6"
+chapter_number = "18.5"

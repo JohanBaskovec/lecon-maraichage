@@ -178,7 +178,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Pilotage financier &amp; BFR • Chapitre 22.4</p>
+        <p class="lab-kicker">Pilotage financier &amp; BFR • Chapitre 26.6</p>
         <h3>Simulateur de trésorerie mensuelle (BFR), EBE &amp; seuil de rentabilité sur 12 mois</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

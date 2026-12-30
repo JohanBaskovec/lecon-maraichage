@@ -8,7 +8,7 @@ Ce premier chapitre d'arboriculture fruitière vous donne toutes les clés botan
 
 Si vous semez un pépin de pomme *Reine des Reinettes* ou un noyau de cerise *Burlat*, vous obtiendrez un arbre parfaitement vigoureux… mais **presque jamais la variété mangée**. Chez la plupart des arbres fruitiers (pommier, poirier, cerisier, prunier), la reproduction sexuée recombine à chaque fleur des milliers de gènes issus des deux parents (hétérozygotie). Sur dix mille pépins semés, un seul donnera peut-être un fruit savoureux ; les autres donneront des arbres tardifs, parfois peu productifs, aux petits fruits âpres.
 
-Pour reproduire fidèlement une variété savoureuse tout en choisissant des racines sur mesure, l'arboriculture assemble **deux plantes distinctes soudées par greffage** ([Ch. 16.4](/cours/greffage-ligneux-arbres-fruitiers)) :
+Pour reproduire fidèlement une variété savoureuse tout en choisissant des racines sur mesure, l'arboriculture assemble **deux plantes distinctes soudées par greffage** ([Ch. 16.6](/cours/greffage-ligneux-arbres-fruitiers)) :
 
 - **En bas, le porte-greffe (système racinaire et base du tronc)** : il dicte **la hauteur finale de l'arbre**, sa vitesse d'entrée en production, sa longévité, son besoin éventuel de tuteurage permanent, sa résistance à la sécheresse, à l'asphyxie hivernale et au calcaire actif.
 - **En haut, le greffon (la variété fruitière)** : il détermine **la saveur, le calibre, la couleur, la date de récolte, l'aptitude à la conservation** et une large part de la sensibilité aux maladies foliaires (tavelure, oïdium, cloque).
@@ -62,7 +62,7 @@ Les racines des porte-greffes sensibles (**cognassier, franc de pêcher, merisie
 
 Les racines d'arbres fruitiers respirent **24 h sur 24** (`O₂` → `CO₂`). En sol argileux compact gorgé d'eau tout l'hiver, l'oxygène disparaît en quelques jours : les radicelles s'asphyxient et l'agent pathogène opportuniste *Phytophthora* attaque le collet. Si votre parcelle reste trempée l'hiver :
 - **Évitez absolument** le pêcher sur franc ou sur GF 677, le cerisier sur Sainte-Lucie et le pommier sur MM106 en bas de pente humide.
-- **Privilégiez** le prunier **Myrobolan** ou **Saint-Julien**, le cognassier, le pommier sur **franc** ou **MM111**, et plantez **sur une légère butte surélevée de 20 à 25 cm** ([Ch. 16.2](/cours/plantation-arbres-fruitiers-jeunes)).
+- **Privilégiez** le prunier **Myrobolan** ou **Saint-Julien**, le cognassier, le pommier sur **franc** ou **MM111**, et plantez **sur une légère butte surélevée de 20 à 25 cm** ([Ch. 16.4](/cours/plantation-arbres-fruitiers-jeunes)).
 
 ## 4. Pollinisation croisée : éviter un verger fleuri mais stérile
 
@@ -87,7 +87,7 @@ Deux pommiers plantés côte à côte ne se pollinisent pas si l'un fleurit déb
 - **Groupe C (mi-tardive)** : par exemple *Golden Delicious*, *Ariane*, *Elstar*, *Patte de Loup*, *Reinette Clochard* (fin avril).
 - **Groupe D (tardive)** : par exemple *Florina*, *Court-Pendu Gris*, *Faro* (début mai — variétés précieuses dans les fonds de vallée sujets aux gelées tardives !).
 
-**Règle simple** : associez deux variétés du **même groupe** ou de **groupes immédiatement voisins** (A et B, B et C, C et D), jamais A et D. Pensez aussi aux **pollinisateurs sauvages** : les **osmies rousses** (*Osmia bicornis*) et les **bourdons** travaillent dès **8 à 10 °C** sous la bruine, là où l'abeille domestique reste frileusement dans sa ruche en dessous de 12 à 14 °C ! Une bande fleurie précoce (pissenlits, saule marsault, romarin) et des tiges creuses en bordure de verger ([Ch. 15.3](/cours/agroforesterie-verger-potager)) doublent littéralement votre nouaison lors d'un printemps frais.
+**Règle simple** : associez deux variétés du **même groupe** ou de **groupes immédiatement voisins** (A et B, B et C, C et D), jamais A et D. Pensez aussi aux **pollinisateurs sauvages** : les **osmies rousses** (*Osmia bicornis*) et les **bourdons** travaillent dès **8 à 10 °C** sous la bruine, là où l'abeille domestique reste frileusement dans sa ruche en dessous de 12 à 14 °C ! Une bande fleurie précoce (pissenlits, saule marsault, romarin) et des tiges creuses en bordure de verger ([Ch. 18.3](/cours/agroforesterie-verger-potager)) doublent littéralement votre nouaison lors d'un printemps frais.
 
 ## 5. Les heures de froid : pourquoi un pommier ne fructifie pas sous les tropiques
 
@@ -111,7 +111,7 @@ En verger biologique, **la génétique fait 70 % du travail sanitaire**. Planter
 - **Pommiers robustes et savoureux** : *Topaz* (croquante, acidulée, dotée du gène de résistance à la tavelure *Rvi6* et de bonne conservation), *Santana* (peu allergène, résistante à la tavelure), *Ariane*, *Florina*, *Patte de Loup* (variété ancienne rustique à chair fine), *Belle de Boskoop* (triploïde, excellente cuite comme crue l'hiver), *Court-Pendu Gris* (floraison très tardive évitant les gelées).
 - **Poiriers fiables en bio** : *Conférence* (très productive, partiellement parthénocarpique en cas de gel), *Louise Bonne d'Avranches*, *Doyenné du Comice* (saveur remarquable, sol riche), *Harrow Sweet* (très tolérante au feu bactérien et au psylle).
 - **Pêchers tolérants à la cloque** : *Avalon Pride*, *Bénédicte*, *Revita*, *Pêche de vigne* (semis locaux rustiques — jamais invulnérables à 100 %, mais capables de repartir sous une pression bien moindre).
-- **Cerisiers précoces** : variétés véritablement hâtives (*Burlat*, *Early Lory*, *Bigarreau Moreau*), mûres fin mai ou tout début juin, **avant le pic d'émergence de la mouche de la cerise** ([Ch. 16.5](/cours/sante-verger-bio-maladies-ravageurs)).
+- **Cerisiers précoces** : variétés véritablement hâtives (*Burlat*, *Early Lory*, *Bigarreau Moreau*), mûres fin mai ou tout début juin, **avant le pic d'émergence de la mouche de la cerise** ([Ch. 16.7](/cours/sante-verger-bio-maladies-ravageurs)).
 - **Pruniers faciles** : *Mirabelle de Nancy*, *Quetsche d'Alsace*, *Reine-Claude Dorée* (à polliniser par *Reine-Claude d'Oullins* ou *Mirabelle de Nancy*).
 
 :::retenir Les 5 règles d'or avant d'acheter un arbre fruitier

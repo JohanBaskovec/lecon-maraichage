@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 19.6 — Coexistence faune sauvage & défense des cultures"
+intro = "Huit questions pratiques sur le diagnostic des indices de terrain (sanglier, chevreuil, lapin, campagnol vs taupe, prédateurs), les défenses mécaniques réellement efficaces et le cadre légal français."
+
+[[questions]]
+id = "faun-q1"
+kind = "choice"
+image = "faune-sauvage-protections-cultures.webp"
+prompt = "En observant les quatre défenses respectueuses de la biodiversité illustrées sur cette planche (clôture électrique basse 3 fils, corset grillagé rigide autour d'un jeune fruitier, perchoir à rapaces en T et piège mécanique en galerie), laquelle protège spécifiquement les jeunes troncs contre les frottis et l'abroutissement du chevreuil ?"
+options = [
+  "La clôture électrique basse 3 fils tendue à 20 / 40 / 60 cm",
+  "Le corset cylindrique en grillage soudé rigide de 1,50 m de hauteur ancré sur 2 à 3 piquets robustes",
+  "Le perchoir en T de 3 m destiné aux buses et faucons crécerelles",
+  "Le piège tubulaire mécanique posé dans une galerie horizontale"
+]
+correct_index = 1
+explanation = "Le chevreuil franchit facilement une clôture basse et frotte ses bois entre 30 et 90 cm de hauteur tout en abroutissant jusqu'à 1,20 m : seul un corset grillagé rigide de 1,50 m de haut (Ø 35–45 cm) solidement ancré sur 2 à 3 piquets protège efficacement un jeune fruitier."
+
+[[questions]]
+id = "faun-q2"
+kind = "choice"
+prompt = "Au potager, vos carottes et un jeune pommier flétrissent brusquement et s'arrachent sans effort avec la racine taillée en pointe de crayon, près de tumulus bas, aplatis et excentrés par rapport à une galerie oblique. Quelle espèce est responsable et quelle erreur faut-il éviter ?"
+options = [
+  "La taupe d'Europe (Talpa europaea), qu'il faut immédiatement empoisonner aux anticoagulants",
+  "Le campagnol terrestre (Arvicola amphibius), rongeur herbivore à combattre par grillage maille ≤ 13 mm, piégeage mécanique sélectif (Topcat/Putange) et perchoirs à rapaces — sans jamais utiliser d'anticoagulants ni accuser la taupe insectivore",
+  "Le blaireau européen, qu'il faut capturer en cage-piège pour le relâcher à 20 km",
+  "Le hérisson d'Europe, grand amateur de racines de pommiers"
+]
+correct_index = 1
+explanation = "Les tumulus aplatis excentrés mêlés de débris végétaux et les racines taillées en pointe de crayon signent le campagnol terrestre (Arvicola amphibius). La taupe fait des taupinières coniques centrées et est strictement insectivore (elle ne mange jamais les racines !)."
+
+[[questions]]
+id = "faun-q3"
+kind = "choice"
+prompt = "Vous découvrez en hiver que les jeunes pousses basses de vos fruitiers et vos choux ont été sectionnés par une coupe parfaitement nette en biseau à 45°, comme au sécateur, jusqu'à 55 cm du sol, avec des crottes rondes fibreuses déposées en petits tas. Quel animal est passé ?"
+options = [
+  "Un chevreuil (qui laisse pourtant toujours une extrémité effilochée faute d'incisives supérieures)",
+  "Un sanglier en train de faire des boutis",
+  "Un lapin de garenne (ou un lièvre), dont les incisives supérieures et inférieures tranchantes coupent net en biseau à 45°",
+  "Un pigeon ramier (qui ne laisse pourtant que la nervure centrale des feuilles de choux)"
+]
+correct_index = 2
+explanation = "Contrairement aux cervidés (chevreuil, cerf) qui pincent et effilochent les pousses faute d'incisives supérieures, les lagomorphes (lapin de garenne, lièvre) possèdent des incisives tranchantes en haut et en bas qui produisent une coupe nette en biseau à 45°."
+
+[[questions]]
+id = "faun-q4"
+kind = "choice"
+prompt = "Quelles caractéristiques techniques sont indispensables pour qu'une clôture électrique basse anti-sanglier arrête réellement une compagnie affamée ?"
+options = [
+  "Un seul fil fin à 90 cm de haut, un petit poste de 0,3 Joule et un vieux fer à béton rouillé de 40 cm comme prise de terre",
+  "2 à 3 fils bas (20 / 40 / 60 cm), un électrificateur puissant ≥ 3–5 Joules délivrés (≥ 4 500–5 000 V), au moins 3 piquets de terre galvanisés de 1 m espacés de 3 m (< 300 V sous court-circuit) et un fauchage régulier sous le fil bas",
+  "Du fil barbelé électrifié branché sur deux électrificateurs simultanés pour doubler la tension",
+  "Un cordon plastique non conducteur enduit d'huile de cade et accompagné d'une borne à ultrasons"
+]
+correct_index = 1
+explanation = "Pour dissuader le sanglier, il faut frapper le groin bas (fils à 20/40/60 cm) avec une tension ferme (≥ 4 500–5 000 V), un électrificateur ≥ 3–5 J délivrés, une prise de terre impeccable (≥ 3 piquets galvanisés espacés de 3 m) et zéro herbe mouillée touchant le fil bas. Le barbelé électrifié est strictement interdit."
+
+[[questions]]
+id = "faun-q5"
+kind = "choice"
+prompt = "En France, quelle affirmation décrit EXACTEMENT le cadre légal des dégâts de faune sauvage et des espèces protégées ?"
+options = [
+  "Sur un terrain privé clos, le propriétaire est libre de détruire tout animal sauvage qui mange ses récoltes",
+  "Les espèces protégées (Art. L.411-1 : hérisson, rapaces, chauves-souris) sont strictement intouchables (jusqu'à 3 ans de prison et 150 000 € d'amende), et les dégâts agricoles de grand gibier font l'objet d'une déclaration d'indemnisation auprès de la Fédération Départementale des Chasseurs (FDC)",
+  "La FDC indemnise automatiquement les pelouses et potagers d'agrément des particuliers dès le premier trou de sanglier",
+  "Les rapaces diurnes comme la buse variable sont classés ESOD partout en France dès qu'ils survolent un poulailler"
+]
+correct_index = 1
+explanation = "L'article L.411-1 et l'article L.415-3 du Code de l'environnement protègent strictement hérissons, rapaces, chauves-souris, amphibiens et reptiles (jusqu'à 3 ans / 150 000 €). L'indemnisation FDC (Art. L.426-1) concerne les dégâts agricoles de grand gibier sur récoltes et prairies (hors jardins d'agrément)."
+
+[[questions]]
+id = "faun-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Poser un filet anti-oiseaux fin de manière lâche directement sur les fraisiers jusqu'au sol, ou placer des appâts anticoagulants dans les galeries de campagnols, constituent des pratiques sûres et sans danger pour les auxiliaires du jardin."
+answer = false
+explanation = "Faux ! Un filet fin lâche traînant au sol étrangle hérissons, couleuvres et petits oiseaux (il doit toujours être tendu sur arceaux rigides), et les anticoagulants tuent par empoisonnement secondaire les chouettes, buses, faucons crécerelles et renards — aggravant ensuite les pullulations de rongeurs."
+
+[[questions]]
+id = "faun-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Lorsque le renard ou la fouine figurent sur la liste départementale des ESOD (Espèces Susceptibles d'Occasionner des Dégâts), tout particulier peut librement poser une cage-piège ou un collet dans son jardin sans formation ni déclaration."
+answer = false
+explanation = "Faux ! Le piégeage des espèces ESOD/gibier est strictement réservé aux piégeurs titulaires d'un agrément préfectoral (après formation), avec déclaration préalable en mairie, marquage des pièges et relève chaque matin dans les 2 h après le lever du soleil. Seul le piégeage mécanique des petits rongeurs fouisseurs/commensaux (campagnols, taupes, rats) échappe à cet agrément."
+
+[[questions]]
+id = "faun-q8"
+kind = "order"
+prompt = "Replacez dans le bon ordre chronologique ces 4 actions face à des dégâts récurrents de sangliers sur une parcelle agricole ou maraîchère :"
+steps = [
+  "Diagnostiquer précisément les indices sur place (boutis profonds, empreintes à gardes) et photographier la parcelle sans effacer ni labourer les traces",
+  "Déclarer rapidement les dégâts agricoles par écrit à la Fédération Départementale des Chasseurs (FDC) pour obtenir la visite d'un estimateur agréé (et se renseigner sur un prêt de clôture)",
+  "Installer préventivement une clôture électrique basse 3 fils (20 / 40 / 60 cm) avec électrificateur ≥ 3–5 J délivrés et au moins 3 piquets de terre galvanisés espacés de 3 m",
+  "Faucher régulièrement la végétation sous le fil à 20 cm et vérifier chaque semaine au voltmètre que la tension reste ≥ 4 500–5 000 V"
+]
+explanation = "Diagnostic sans détruire les preuves → déclaration rapide à la FDC pour constat contradictoire → pose rigoureuse de la clôture électrique basse 3 fils + prise de terre → entretien mécanique sous le fil bas et contrôle hebdomadaire au voltmètre !"

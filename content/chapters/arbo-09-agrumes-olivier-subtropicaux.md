@@ -4,7 +4,7 @@ Cueillir ses propres citrons en plein hiver, récolter un panier d'olives que l'
 
 ## 1. Agrumes : la rusticité réelle dépend avant tout du porte-greffe
 
-La première erreur lors de l'achat d'un agrume consiste à ne regarder que le nom de l'espèce ou de la variété (citronnier, mandarinier, kumquat) sans vérifier son **porte-greffe** ([Ch. 16.1](/cours/verger-porte-greffes-pollinisation) et [Ch. 16.4](/cours/greffage-ligneux-arbres-fruitiers)). Chez les *Citrus*, le porte-greffe gouverne l'adaptation au sol et la vigueur, mais surtout l'entrée en **dormance hivernale**, qui fait gagner **4 à 7 °C de rusticité réelle**.
+La première erreur lors de l'achat d'un agrume consiste à ne regarder que le nom de l'espèce ou de la variété (citronnier, mandarinier, kumquat) sans vérifier son **porte-greffe** ([Ch. 16.3](/cours/verger-porte-greffes-pollinisation) et [Ch. 16.6](/cours/greffage-ligneux-arbres-fruitiers)). Chez les *Citrus*, le porte-greffe gouverne l'adaptation au sol et la vigueur, mais surtout l'entrée en **dormance hivernale**, qui fait gagner **4 à 7 °C de rusticité réelle**.
 
 Deux types de gel ne produisent pas non plus les mêmes dégâts : un **gel radiatif bref** (`−8 °C` à l'aube par air sec, suivi d'un dégel diurne au soleil) passe bien sur un arbre aoûté, tandis qu'un **gel advectif prolongé** (`−7 °C` durant 72 h avec un vent sec du nord-est) dessèche les feuilles persistantes et fend les écorces. Avant toute plantation en pleine terre, identifiez vos microclimats abrités — un mur orienté au sud ou au sud-est restitue `+2` à `+4 °C` la nuit ([Ch. 1.5](/cours/observer-son-terrain)).
 
@@ -94,7 +94,7 @@ Avec le réchauffement climatique, des oliviers (*Olea europaea*) rustiques fruc
 
 ### Taille en gobelet aéré sur bois de 1 à 2 ans
 
-L'olivier **fructifie sur les rameaux d'un an** bien exposés au soleil ([Ch. 16.3](/cours/taille-fruitiere-pepins-et-noyaux)). Un arbre trop dense ne porte plus que sur sa couronne externe et attrape le champignon de l'**œil de paon** (*Spilocaea oleagina*, taches rondes en cible faisant tomber les feuilles). Taillez en **mars-avril** (hors gel et par temps sec) selon la conduite en **gobelet ouvert** sur 3 ou 4 charpentières :
+L'olivier **fructifie sur les rameaux d'un an** bien exposés au soleil ([Ch. 16.5](/cours/taille-fruitiere-pepins-et-noyaux)). Un arbre trop dense ne porte plus que sur sa couronne externe et attrape le champignon de l'**œil de paon** (*Spilocaea oleagina*, taches rondes en cible faisant tomber les feuilles). Taillez en **mars-avril** (hors gel et par temps sec) selon la conduite en **gobelet ouvert** sur 3 ou 4 charpentières :
 1. **Ouvrez le cœur** : supprimez les branches croisées ou rentrantes (« un oiseau doit pouvoir traverser la ramure sans toucher une branche »).
 2. **Supprimez les rejets de souche et gourmands verticaux** qui consomment la sève sans fructifier.
 3. **Renouvelez les branches retombantes** ayant déjà fructifié en les rabattant sur un jeune rameau vigoureux tourné vers l'extérieur, afin de garder la récolte accessible (`2,5–3,5 m`) et de limiter l'alternance.
@@ -117,12 +117,12 @@ Fraîchement cueillie, l'olive renferme `1 à 3 %` d'**oleuropéine**, un polyph
 | **Olives noires au sel sec** | Noires bien mûres (novembre-décembre) | Alterner olives saines et **gros sel sec (`15–20 %` du poids)** dans un panier percé laissant s'égoutter le jus noir amer ; brasser tous les 2 à 3 jours durant **4 à 6 semaines**, rincer rapidement, sécher 24 h et huiler. | **5 à 7 semaines** | Très basse activité de l'eau (`a_w`) : se conservent plusieurs mois au frais. |
 
 :::terrain Contrôle sanitaire de vos bocaux d'olives lactofermentées
-Des bulles de `CO₂` au démarrage et un léger voile blanc de levures (*kahm*) restent bénins tant que l'odeur demeure fraîche et lactique. En revanche, une saumure sous-dosée (`< 6 %`), des olives dépassant à l'air ou une odeur putride imposent de jeter le bocal. Ne stockez jamais d'olives désamérisées dans l'eau pure non salée : transférez-les toujours en saumure dosée (`6–10 %`) et acidifiée ([Ch. 23.3](/cours/transformation-conservation-complete)).
+Des bulles de `CO₂` au démarrage et un léger voile blanc de levures (*kahm*) restent bénins tant que l'odeur demeure fraîche et lactique. En revanche, une saumure sous-dosée (`< 6 %`), des olives dépassant à l'air ou une odeur putride imposent de jeter le bocal. Ne stockez jamais d'olives désamérisées dans l'eau pure non salée : transférez-les toujours en saumure dosée (`6–10 %`) et acidifiée ([Ch. 27.3](/cours/transformation-conservation-complete)).
 :::
 
 ## 4. Subtropicaux rustiques en France : 6 fruitiers sans traitement
 
-Pour élargir les récoltes d'août à décembre avec une **pression sanitaire quasi nulle** (zéro cuivre, zéro soufre, [Ch. 16.5](/cours/sante-verger-bio-maladies-ravageurs) et [Ch. 16.8](/cours/jardin-foret-pepiniere-arbres-stratification)), six fruitiers d'origines variées surclassent souvent les pommiers et les pêchers en autonomie :
+Pour élargir les récoltes d'août à décembre avec une **pression sanitaire quasi nulle** (zéro cuivre, zéro soufre, [Ch. 16.7](/cours/sante-verger-bio-maladies-ravageurs) et [Ch. 16.11](/cours/jardin-foret-pepiniere-arbres-stratification)), six fruitiers d'origines variées surclassent souvent les pommiers et les pêchers en autonomie :
 
 | Espèce | Rusticité adulte | Pollinisation | Récolte | Conduite et cultivars clés |
 | --- | --- | --- | --- | --- |

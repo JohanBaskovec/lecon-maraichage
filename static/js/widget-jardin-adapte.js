@@ -181,7 +181,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Potager adapté &amp; inclusif • Chapitre 11.4</p>
+        <p class="lab-kicker">Potager adapté &amp; inclusif • Chapitre 8.5</p>
         <h3>Configurateur de potager pour tous : cotes exactes, substrat, outils &amp; sécurité</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

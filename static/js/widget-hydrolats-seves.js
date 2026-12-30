@@ -274,7 +274,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Distillation, sèves &amp; garde-manger • Chapitre 27.6</p>
+        <p class="lab-kicker">Distillation, sèves &amp; garde-manger • Chapitre 29.3</p>
         <h3>Calculateur Hydrolats, sèves d'arbres, sirops locaux &amp; réserve de sel</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

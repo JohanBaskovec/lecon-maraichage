@@ -227,7 +227,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Vente directe &amp; droit du travail • Chapitre 22.5</p>
+        <p class="lab-kicker">Vente directe &amp; droit du travail • Chapitre 26.7</p>
         <h3>Configurateur de mix commercial &amp; auditeur légal de main-d'œuvre agricole</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

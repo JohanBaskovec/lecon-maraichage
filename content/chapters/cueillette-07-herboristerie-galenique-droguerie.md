@@ -1,4 +1,4 @@
-Entre les recettes virales approximatives et les placards débordant de flacons industriels coûteux, il existe une voie exigeante et lumineuse : l'**herboristerie galénique fondée sur la chimie des solvants** et la **droguerie ménagère raisonnée**. Pourquoi l'eau chaude n'extrait-elle pas toutes les molécules actives d'une plante ? Pourquoi mélanger vinaigre blanc et bicarbonate dans un spray fabrique-t-il de l'eau salée inefficace — tandis que mélanger vinaigre et eau de Javel libère un gaz de combat mortel ? Dans la suite directe de la cueillette botanique sûre ([Ch. 27.4](/cours/cueillette-sauvage-plantes-utiles)), de la distillation ([Ch. 27.6](/cours/distillation-hydrolats-seves-sucres-sel)) et de la savonnerie ([Ch. 27.3](/cours/savonnerie-menage-cire-plantes)), ce chapitre vous donne les lois chimiques exactes pour préparer des extraits végétaux efficaces, prévenir les **interactions médicamenteuses réelles** et entretenir toute la maison avec **six bases brutes universelles**.
+Entre les recettes virales approximatives et les placards débordant de flacons industriels coûteux, il existe une voie exigeante et lumineuse : l'**herboristerie galénique fondée sur la chimie des solvants** et la **droguerie ménagère raisonnée**. Pourquoi l'eau chaude n'extrait-elle pas toutes les molécules actives d'une plante ? Pourquoi mélanger vinaigre blanc et bicarbonate dans un spray fabrique-t-il de l'eau salée inefficace — tandis que mélanger vinaigre et eau de Javel libère un gaz de combat mortel ? Dans la suite directe de la cueillette botanique sûre ([Ch. 29.1](/cours/cueillette-sauvage-plantes-utiles)), de la distillation ([Ch. 29.3](/cours/distillation-hydrolats-seves-sucres-sel)) et de la savonnerie ([Ch. 29.5](/cours/savonnerie-menage-cire-plantes)), ce chapitre vous donne les lois chimiques exactes pour préparer des extraits végétaux efficaces, prévenir les **interactions médicamenteuses réelles** et entretenir toute la maison avec **six bases brutes universelles**.
 
 {{figure:herboristerie-galenique-droguerie-naturelle.webp|Planche 1 — Flacons de teinture mère en verre ambré, bocal d'oxymel au miel et vinaigre, mortier d'herboriste et les six bases minérales de droguerie naturelle|Flacons de teinture mère en verre ambré, bocal d'oxymel au miel et vinaigre, mortier d'herboriste et les six bases minérales de droguerie naturelle}}
 
@@ -30,7 +30,7 @@ L'éthanol alimentaire non dénaturé (`C₂H₅OH` — **jamais d'alcool modifi
 Macérez 3 à 6 semaines à 18–22 °C à l'obscurité (plante toujours immergée, agitation quotidienne), filtrez finement en pressant le marc, transvasez en **flacon compte-gouttes en verre ambré** et collez une étiquette complète : *nom français + latin*, *partie*, *ratio (`1:5` sèche ou `1:2` fraîche)*, *degré alcoolique*, *date* et *usage interne/externe*.
 :::
 
-*Rappel légal France* : ces préparations sont destinées au **seul usage familial**. La commercialisation de plantes médicinales hors de la liste des **148 plantes libérées** (décret n° 2008-841) relève du **monopole pharmaceutique (art. L. 4211-1 du Code de la santé publique)**, et toute allégation thérapeutique (*« guérit / soigne »*) est strictement interdite sur un produit alimentaire ou cosmétique ([Ch. 22.3](/cours/prix-vente-directe-etiquetage-haccp)).
+*Rappel légal France* : ces préparations sont destinées au **seul usage familial**. La commercialisation de plantes médicinales hors de la liste des **148 plantes libérées** (décret n° 2008-841) relève du **monopole pharmaceutique (art. L. 4211-1 du Code de la santé publique)**, et toute allégation thérapeutique (*« guérit / soigne »*) est strictement interdite sur un produit alimentaire ou cosmétique ([Ch. 26.5](/cours/prix-vente-directe-etiquetage-haccp)).
 
 {{schema:extractions-galeniques-droguerie-chimie}}
 
@@ -45,17 +45,17 @@ Les plantes synthétisent des molécules puissantes (aspirine, morphine et digox
 | **Consoude officinale & Bourrache** | **Alcaloïdes pyrrolizidiniques (`AP`)** | **Hépatotoxiques et cancérogènes par effet cumulatif** (maladie veino-occlusive du foie) ! | **USAGE EXTERNE STRICT sur peau INTACTE uniquement** (≤ 4–6 sem./an) : **JAMAIS en tisane, en teinture interne ni sur plaie ouverte** ; usage proscrit pendant la grossesse et chez l'enfant ! |
 | **Réglisse** (*Glycyrrhiza glabra*) | Glycyrrhizine | Inhibe la `11β-HSD2` rénale → rétention de sodium, **hypokaliémie et hypertension** | Contre-indiquée en cas d'hypertension artérielle (HTA), de prise de diurétiques ou de corticoïdes, ou de troubles cardiaques. |
 | **Sauge officinale** (*Salvia officinalis*) | Thuyone + phyto-œstrogènes | Neurotoxicité et convulsions à forte dose (teinture/HE), action hormonale | Cures courtes ; proscrite en cas de grossesse, d'épilepsie ou de cancers hormonodépendants. |
-| **Huiles essentielles (`HE`)** ([Ch. 27.6](/cours/distillation-hydrolats-seves-sucres-sel)) | Terpènes, cétones, phénols, menthol/cinéole | Concentrés 50–100× : risque de **spasme laryngé**, de convulsions et de brûlures | Toujours diluer ; prudence ou contre-indication pendant la grossesse et l'allaitement, chez l'enfant < 6 ans (< 3 ans : contre-indication absolue) et en cas d'épilepsie. |
+| **Huiles essentielles (`HE`)** ([Ch. 29.3](/cours/distillation-hydrolats-seves-sucres-sel)) | Terpènes, cétones, phénols, menthol/cinéole | Concentrés 50–100× : risque de **spasme laryngé**, de convulsions et de brûlures | Toujours diluer ; prudence ou contre-indication pendant la grossesse et l'allaitement, chez l'enfant < 6 ans (< 3 ans : contre-indication absolue) et en cas d'épilepsie. |
 
 :::attention Sécurité pharmacologique : les 3 réflexes incontournables
-1. **Certitude botanique à 100 %** (zéro confusion digitale/consoude ou colchique/ail des ours — [Ch. 27.4](/cours/cueillette-sauvage-plantes-utiles)).
+1. **Certitude botanique à 100 %** (zéro confusion digitale/consoude ou colchique/ail des ours — [Ch. 29.1](/cours/cueillette-sauvage-plantes-utiles)).
 2. **Enfants < 1 an : JAMAIS DE MIEL** (ni pur, ni en oxymel, ni en sirop) en raison du risque grave de **botulisme infantile** (*Clostridium botulinum*).
 3. **En cas de traitement médical en cours : avis médical ou pharmaceutique obligatoire** avant tout extrait concentré (millepertuis, saule, reine-des-prés, réglisse…).
 :::
 
 ## 3. Droguerie sobre : les 6 produits bruts qui remplacent tout le placard
 
-En maîtrisant l'**échelle de pH (0 acide → 14 basique)** et le rôle des tensioactifs (en lien avec la saponification du [Ch. 27.3](/cours/savonnerie-menage-cire-plantes)), **six produits bruts biodégradables et peu coûteux** couvrent 100 % de l'entretien domestique :
+En maîtrisant l'**échelle de pH (0 acide → 14 basique)** et le rôle des tensioactifs (en lien avec la saponification du [Ch. 29.5](/cours/savonnerie-menage-cire-plantes)), **six produits bruts biodégradables et peu coûteux** couvrent 100 % de l'entretien domestique :
 
 | Produit brut | Formule chimique | pH | Action chimique clé | Usages rois | Surfaces INTERDITES |
 | --- | --- | :---: | --- | --- | --- |

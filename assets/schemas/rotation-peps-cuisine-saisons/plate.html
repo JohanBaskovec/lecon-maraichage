@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1180px; height: 590px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1180px; height: 590px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1180" data-height="590">
+<svg viewBox="0 0 1180 590" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="harvest-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B67A22" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#B67A22" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="energy-save" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2F5938" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2F5938" stop-opacity="0.04"/>
+    </linearGradient>
+    <pattern id="wool-pat" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 2 6 Q 6 1, 10 6 Q 6 11, 2 6 Z" fill="none" stroke="#B67A22" stroke-width="0.9" opacity="0.5"/>
+    </pattern>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+
+  <rect width="1180" height="590" fill="url(#paper-bg)"/>
+
+  <!-- ==================== LEFT PANEL: FLUX GARDE-MANGER 12 MOIS & PEPS ==================== -->
+  <g transform="translate(14, 14)">
+    <rect x="0" y="0" width="664" height="562" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.4"/>
+
+    <!-- TOP HALF: 12-Month Harvest Peak & Soudure Curve -->
+    <text x="18" y="26" class="serif" font-size="16" font-weight="700" fill="#2D241C">Flux du garde-manger sur 12 mois : pic d'été &amp; soudure de printemps</text>
+
+    <!-- Plot area: x=54..638 (width 584 -> ~53px/month across 12 months), y=46..234 -->
+    <!-- Shaded Soudure Mars-Mai (x=160..286) -->
+    <rect x="150" y="46" width="128" height="186" fill="#F9EAE5" fill-opacity="0.72"/>
+    <text x="214" y="64" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7D2919">SOUDURE</text>
+    <text x="214" y="78" text-anchor="middle" class="sans" font-size="10.2" fill="#A63F2B">Mars–Mai</text>
+
+    <!-- Shaded Peak Harvest Août-Sept (x=416..518) -->
+    <rect x="412" y="46" width="114" height="186" fill="#FBF2DE" fill-opacity="0.8"/>
+    <text x="469" y="59" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7A4F10">PIC RÉCOLTES</text>
+    <text x="469" y="72" text-anchor="middle" class="sans" font-size="10.2" fill="#B67A22">Août–Sept.</text>
+
+    <!-- Axes -->
+    <line x1="54" y1="232" x2="640" y2="232" stroke="#5D4F42" stroke-width="1.5"/>
+    <line x1="54" y1="44" x2="54" y2="232" stroke="#5D4F42" stroke-width="1.5"/>
+    <text x="46" y="62" text-anchor="end" class="sans" font-size="10.5" fill="#5D4F42">Max</text>
+    <text x="46" y="142" text-anchor="end" class="sans" font-size="10.5" fill="#5D4F42">Moy</text>
+    <text x="46" y="230" text-anchor="end" class="sans" font-size="10.5" fill="#5D4F42">Bas</text>
+
+    <!-- Harvest inflow curve (ochre, peaks cleanly below Août-Sept label) -->
+    <path d="M 60 220 C 110 220, 160 218, 214 214 C 266 206, 314 176, 364 136 C 414 96, 444 82, 469 82 C 498 82, 534 122, 578 178 C 604 206, 622 216, 636 218 L 636 232 L 60 232 Z"
+          fill="url(#harvest-fill)"/>
+    <path d="M 60 220 C 110 220, 160 218, 214 214 C 266 206, 314 176, 364 136 C 414 96, 444 82, 469 82 C 498 82, 534 122, 578 178 C 604 206, 622 216, 636 218"
+          fill="none" stroke="#B67A22" stroke-width="3"/>
+
+    <!-- Pantry stock level curve (slate-blue, full Oct-Nov, depleting through winter to minimum Apr-May) -->
+    <path d="M 60 116 C 112 138, 160 166, 214 190 C 246 202, 276 204, 314 194 C 360 180, 408 148, 469 106 C 514 82, 550 84, 588 96 C 612 104, 626 110, 636 116"
+          fill="none" stroke="#3B5F7A" stroke-width="2.8" stroke-dasharray="7 4"/>
+
+    <!-- Month labels along X-axis -->
+    <g class="sans" font-size="10.8" font-weight="600" fill="#5D4F42" text-anchor="middle">
+      <text x="68" y="248">Jan</text><text x="119" y="248">Fév</text>
+      <text x="170" y="248" fill="#A63F2B" font-weight="700">Mar</text><text x="221" y="248" fill="#A63F2B" font-weight="700">Avr</text>
+      <text x="272" y="248" fill="#A63F2B" font-weight="700">Mai</text><text x="323" y="248">Juin</text>
+      <text x="374" y="248">Juil</text><text x="425" y="248" fill="#7A4F10" font-weight="700">Août</text>
+      <text x="476" y="248" fill="#7A4F10" font-weight="700">Sept</text><text x="527" y="248">Oct</text>
+      <text x="578" y="248">Nov</text><text x="628" y="248">Déc</text>
+    </g>
+
+    <!-- Legend pills & Soudure / Pic callouts -->
+    <rect x="64" y="90" width="212" height="44" rx="6" fill="#FFFDF8" fill-opacity="0.93" stroke="#A63F2B" stroke-width="1"/>
+    <text x="74" y="107" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">5 piliers soudure (Mars–Mai) :</text>
+    <text x="74" y="124" class="sans" font-size="10.3" fill="#2D241C">Germées · lacto · racines · secs · sauvages</text>
+
+    <rect x="506" y="138" width="142" height="46" rx="6" fill="#FFFDF8" fill-opacity="0.93" stroke="#B67A22" stroke-width="1"/>
+    <text x="577" y="154" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#7A4F10">Soupapes d'août :</text>
+    <text x="577" y="168" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C">Congel. tampon · lacto</text>
+    <text x="577" y="180" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C">séchage · troc 20 %</text>
+
+    <!-- Curve key -->
+    <g transform="translate(64, 260)" class="sans" font-size="11" font-weight="700">
+      <line x1="0" y1="6" x2="22" y2="6" stroke="#B67A22" stroke-width="3"/>
+      <text x="28" y="10" fill="#7A4F10">Flux récoltes fraîches</text>
+      <line x1="176" y1="6" x2="198" y2="6" stroke="#3B5F7A" stroke-width="2.8" stroke-dasharray="6 3"/>
+      <text x="204" y="10" fill="#244258">Niveau stock garde-manger</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="18" y1="284" x2="646" y2="284" stroke="#E0D6C5" stroke-width="1.4"/>
+
+    <!-- BOTTOM HALF: ÉTAGÈRE PEPS / FIFO -->
+    <text x="18" y="308" class="serif" font-size="16" font-weight="700" fill="#214228">Étagère PEPS / FIFO (prof. 25–35 cm · 2 rangées max)</text>
+
+    <!-- Perspective pantry shelf drawing -->
+    <g transform="translate(22, 326)">
+      <!-- Shelf planks -->
+      <rect x="78" y="106" width="464" height="14" rx="2" fill="#B58D5B" stroke="#5A4230" stroke-width="1.4"/>
+      <rect x="94" y="120" width="12" height="20" fill="#8C6239"/>
+      <rect x="514" y="120" width="12" height="20" fill="#8C6239"/>
+
+      <!-- 5 Jars progressing from oldest (left/front -> SORTIE) to newest (right/back -> ENTRÉE) -->
+      <!-- Jar 1: oldest (red-tinted urgent exit) -->
+      <g transform="translate(104, 34)">
+        <rect x="6" y="10" width="54" height="62" rx="7" fill="#F9EAE5" stroke="#A63F2B" stroke-width="1.8"/>
+        <rect x="12" y="2" width="42" height="10" rx="2" fill="#A63F2B"/>
+        <rect x="12" y="26" width="42" height="28" rx="2" fill="#FFFDF8" stroke="#A63F2B" stroke-width="0.9"/>
+        <text x="33" y="38" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#7D2919">09/2025</text>
+        <text x="33" y="50" text-anchor="middle" class="sans" font-size="8.8" fill="#A63F2B">PRIORITÉ</text>
+      </g>
+      <!-- Jar 2 -->
+      <g transform="translate(188, 34)">
+        <rect x="6" y="10" width="54" height="62" rx="7" fill="#FBF2DE" stroke="#B67A22" stroke-width="1.5"/>
+        <rect x="12" y="2" width="42" height="10" rx="2" fill="#B67A22"/>
+        <rect x="12" y="26" width="42" height="28" rx="2" fill="#FFFDF8" stroke="#B67A22" stroke-width="0.9"/>
+        <text x="33" y="38" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#7A4F10">11/2025</text>
+        <text x="33" y="50" text-anchor="middle" class="sans" font-size="8.8" fill="#5D4F42">Haricots</text>
+      </g>
+      <!-- Jar 3 -->
+      <g transform="translate(272, 34)">
+        <rect x="6" y="10" width="54" height="62" rx="7" fill="#EDF4EE" stroke="#2F5938" stroke-width="1.4"/>
+        <rect x="12" y="2" width="42" height="10" rx="2" fill="#5A8556"/>
+        <rect x="12" y="26" width="42" height="28" rx="2" fill="#FFFDF8" stroke="#2F5938" stroke-width="0.9"/>
+        <text x="33" y="38" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#214228">06/2026</text>
+        <text x="33" y="50" text-anchor="middle" class="sans" font-size="8.8" fill="#5D4F42">Lentilles</text>
+      </g>
+      <!-- Jar 4 -->
+      <g transform="translate(356, 34)">
+        <rect x="6" y="10" width="54" height="62" rx="7" fill="#EDF4EE" stroke="#2F5938" stroke-width="1.4"/>
+        <rect x="12" y="2" width="42" height="10" rx="2" fill="#2F5938"/>
+        <rect x="12" y="26" width="42" height="28" rx="2" fill="#FFFDF8" stroke="#2F5938" stroke-width="0.9"/>
+        <text x="33" y="38" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#214228">08/2026</text>
+        <text x="33" y="50" text-anchor="middle" class="sans" font-size="8.8" fill="#5D4F42">Coulis</text>
+      </g>
+      <!-- Jar 5: brand new entry (right/back) -->
+      <g transform="translate(440, 34)">
+        <rect x="6" y="10" width="54" height="62" rx="7" fill="#E3F0E5" stroke="#2F5938" stroke-width="1.8"/>
+        <rect x="12" y="2" width="42" height="10" rx="2" fill="#214228"/>
+        <rect x="12" y="26" width="42" height="28" rx="2" fill="#FFFDF8" stroke="#2F5938" stroke-width="0.9"/>
+        <text x="33" y="38" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#214228">09/2026</text>
+        <text x="33" y="50" text-anchor="middle" class="sans" font-size="8.6" fill="#2F5938">NOUVEAU</text>
+      </g>
+
+      <!-- Big FIFO directional arrows -->
+      <!-- ENTRY arrow (right -> left) -->
+      <path d="M 594 70 L 516 70" stroke="#2F5938" stroke-width="4" marker-end="url(#arr-green)"/>
+      <text x="562" y="42" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#214228">ENTRÉE</text>
+      <text x="562" y="56" text-anchor="middle" class="sans" font-size="10.2" fill="#2F5938">Arrière / droite</text>
+
+      <!-- EXIT arrow (left) -->
+      <path d="M 96 70 L 18 70" stroke="#A63F2B" stroke-width="4" marker-end="url(#arr-terra)"/>
+      <text x="52" y="42" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#7D2919">SORTIE</text>
+      <text x="52" y="56" text-anchor="middle" class="sans" font-size="10.2" fill="#A63F2B">Devant / gauche</text>
+
+      <!-- Top continuous shift arrow -->
+      <path d="M 468 18 L 154 18" stroke="#3B5F7A" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arr-slate)"/>
+      <rect x="216" y="4" width="192" height="22" rx="11" fill="#EBF2F7" stroke="#3B5F7A" stroke-width="1"/>
+      <text x="312" y="19" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#244258">Premier Entré → Premier Sorti</text>
+    </g>
+
+    <!-- Bottom anti-pest & shelf-life pills -->
+    <g transform="translate(18, 480)">
+      <rect x="0" y="0" width="628" height="66" rx="8" fill="#EAF3EB" stroke="#2F5938" stroke-width="1.2"/>
+      <text x="314" y="20" text-anchor="middle" class="sans" font-size="11.6" font-weight="700" fill="#214228">Rotations types : Grains 2–5 ans · Conserves 12–24 m · Légumineuses 12–18 m · Farine moulue 1–3 m</text>
+      <text x="314" y="39" text-anchor="middle" class="sans" font-size="11.2" fill="#2D241C"><tspan font-weight="700" fill="#244258">Anti-mites / bruches :</tspan> 72 h à −18 °C (sac clos) → verre hermétique · Étiquette : Produit + Mois/Année + Lot</text>
+      <text x="314" y="56" text-anchor="middle" class="sans" font-size="10.8" fill="#5D4F42">Inventaire 20 min / trimestre (évite 15–30 % de pertes) · Bocal bombé = jeter sans goûter !</text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT PANEL: CYCLE THERMIQUE MARMITE NORVÉGIENNE ==================== -->
+  <g transform="translate(692, 14)">
+    <rect x="0" y="0" width="474" height="562" rx="12" fill="#FFFDF8" stroke="#2F5938" stroke-width="1.5"/>
+    <text x="18" y="26" class="serif" font-size="16" font-weight="700" fill="#214228">Cycle thermique : marmite norvégienne (0 W)</text>
+    <rect x="358" y="10" width="102" height="24" rx="12" fill="#2F5938"/>
+    <text x="409" y="26" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#FFFDF8">−70 % énergie</text>
+
+    <!-- Shaded active cooking window (85-98 °C) -->
+    <rect x="54" y="87.4" width="396" height="54.6" fill="#E3F0E5" fill-opacity="0.72"/>
+    <text x="148" y="135" class="sans" font-size="10.2" font-weight="700" fill="#214228">Zone cuisson pectines (85–98 °C)</text>
+
+    <!-- Phase 1 fire highlight (0 -> 15 min) -->
+    <rect x="54" y="54" width="82" height="218" fill="#FDF2EE" fill-opacity="0.8"/>
+
+    <!-- Horizontal guide lines -->
+    <g stroke="#E3D9C8" stroke-width="1">
+      <line x1="54" y1="79" x2="450" y2="79"/>
+      <line x1="54" y1="142" x2="450" y2="142"/>
+      <line x1="54" y1="184" x2="450" y2="184"/>
+      <line x1="54" y1="247" x2="450" y2="247"/>
+    </g>
+    <!-- Axes -->
+    <line x1="54" y1="272" x2="450" y2="272" stroke="#5D4F42" stroke-width="1.5"/>
+    <line x1="54" y1="50" x2="54" y2="272" stroke="#5D4F42" stroke-width="1.5"/>
+
+    <!-- Y-axis temperature ticks -->
+    <g class="sans" font-size="11" font-weight="700" text-anchor="end">
+      <text x="47" y="83" fill="#A63F2B">100 °C</text>
+      <text x="47" y="146" fill="#2F5938">85 °C</text>
+      <text x="47" y="188" fill="#7A4F10">75 °C</text>
+      <text x="47" y="251" fill="#5D4F42">60 °C</text>
+    </g>
+    <!-- X-axis time ticks -->
+    <g class="sans" font-size="10.8" font-weight="600" fill="#5D4F42" text-anchor="middle">
+      <text x="54" y="287">0</text>
+      <text x="136" y="287" fill="#A63F2B" font-weight="700">15 min</text>
+      <text x="214" y="287">1 h</text>
+      <text x="292" y="287">2 h</text>
+      <text x="370" y="287">3 h</text>
+      <text x="446" y="287">4 h</text>
+    </g>
+
+    <!-- Classical continuous fire dashed reference at 100 °C -->
+    <line x1="136" y1="79" x2="446" y2="79" stroke="#C98A7A" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="300" y="72" text-anchor="middle" class="sans" font-size="10.5" fill="#A63F2B">Feu continu classique (vapeur perdue = 2 260 kJ/L)</text>
+
+    <!-- Saved energy green shaded area under haybox curve (15 min -> 4h) -->
+    <path d="M 136 79 C 200 94, 310 116, 446 138 L 446 272 L 136 272 Z" fill="url(#energy-save)"/>
+
+    <!-- Actual curve: Phase 1 rapid boil to 100 °C + 10-15 min flat plateau (red) -->
+    <path d="M 54 252 L 82 79 L 136 79" fill="none" stroke="#A63F2B" stroke-width="3.6" stroke-linejoin="round"/>
+    <!-- Phase 2 slow passive drop 0 W (-3 to -5 °C/h: 99 -> 85 °C over 3.75 h) (green) -->
+    <path d="M 136 79 C 200 94, 310 116, 446 138" fill="none" stroke="#2F5938" stroke-width="3.6" stroke-linecap="round"/>
+
+    <!-- Transition dot at 15 min -->
+    <circle cx="136" cy="79" r="5.5" fill="#2F5938" stroke="#FFFDF8" stroke-width="2"/>
+    <line x1="136" y1="54" x2="136" y2="272" stroke="#2F5938" stroke-width="1.3" stroke-dasharray="3 3"/>
+
+    <!-- Phase 1 & Phase 2 callouts -->
+    <rect x="148" y="152" width="292" height="58" rx="7" fill="#FDF2EE" stroke="#A63F2B" stroke-width="1.3"/>
+    <text x="294" y="170" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#7D2919">⚠ VERROU ANTI-LECTINES (haricots secs)</text>
+    <text x="294" y="186" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C">10–15 min d'ébullition franche à 100 °C obligatoires !</text>
+    <text x="294" y="201" text-anchor="middle" class="sans" font-size="10.2" fill="#A63F2B">(Un mijotage direct à 75–85 °C multiplie leur toxicité ×5)</text>
+    <line x1="148" y1="168" x2="110" y2="83" stroke="#A63F2B" stroke-width="1.3"/>
+
+    <rect x="196" y="220" width="244" height="40" rx="6" fill="#EAF3EB" stroke="#2F5938" stroke-width="1.1"/>
+    <text x="318" y="237" text-anchor="middle" class="sans" font-size="11.4" font-weight="700" fill="#214228">Phase 0 W : −3 à −5 °C / h (3–4 h)</text>
+    <text x="318" y="253" text-anchor="middle" class="sans" font-size="10.4" fill="#2D241C">Amidon gélatinise dès 65–75 °C · Zéro fond brûlé</text>
+
+    <!-- BOTTOM CUTAWAY DRAWING: HAYBOX + CAST-IRON POT (wider, zero text overflow!) -->
+    <g transform="translate(14, 302)">
+      <rect x="0" y="0" width="446" height="176" rx="10" fill="#FAF7F0" stroke="#C4B69F" stroke-width="1.2"/>
+
+      <!-- Outer insulated box / basket (shifted cleanly left) -->
+      <rect x="16" y="18" width="176" height="122" rx="11" fill="#E8D8BC" stroke="#5A4230" stroke-width="2"/>
+      <!-- Insulation fill (8-12 cm wool / cork / straw, no air gap) -->
+      <rect x="24" y="26" width="160" height="106" rx="7" fill="#F5E7C6"/>
+      <rect x="24" y="26" width="160" height="106" rx="7" fill="url(#wool-pat)"/>
+      <!-- Top insulated pillow lid -->
+      <rect x="28" y="30" width="152" height="20" rx="5" fill="#DFC99B" stroke="#8C6D46" stroke-width="1.2"/>
+
+      <!-- Cast-iron pot nestled tightly inside (filled 2/3-3/4, closed lid) -->
+      <rect x="58" y="56" width="92" height="56" rx="5" fill="#42474C" stroke="#2D241C" stroke-width="1.8"/>
+      <!-- Pot handles -->
+      <rect x="49" y="64" width="9" height="8" rx="2" fill="#2D241C"/>
+      <rect x="150" y="64" width="9" height="8" rx="2" fill="#2D241C"/>
+      <!-- Pot lid closed tight -->
+      <path d="M 55 56 Q 104 48, 153 56 Z" fill="#5A6066" stroke="#2D241C" stroke-width="1.6"/>
+      <circle cx="104" cy="49" r="3.8" fill="#2D241C"/>
+      <!-- Simmering beans/water inside -->
+      <rect x="64" y="74" width="80" height="32" rx="2" fill="#C97F4B"/>
+      <text x="104" y="94" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#FFFDF8">2/3–3/4 plein</text>
+
+      <!-- Insulation label cleanly below basket -->
+      <text x="104" y="159" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#7A4F10">8–12 cm isolant (zéro lame d'air)</text>
+
+      <!-- Right callout specs (x=208..436 -> generous fit inside 446!) -->
+      <text x="208" y="28" class="serif" font-size="13.5" font-weight="700" fill="#214228">Protocole complet (légumineuses)</text>
+      <text x="208" y="49" class="sans" font-size="11.2" font-weight="700" fill="#2D241C">1. Trempage 12–24 h</text>
+      <text x="218" y="64" class="sans" font-size="10.4" fill="#5D4F42">Eau jetée + rinçage (α-galactosides)</text>
+      <text x="208" y="84" class="sans" font-size="11.2" font-weight="700" fill="#A63F2B">2. Ébullition 10–15 min (100 °C)</text>
+      <text x="218" y="99" class="sans" font-size="10.4" fill="#5D4F42">Cocotte lourde, transfert SANS ouvrir</text>
+      <text x="208" y="119" class="sans" font-size="11.2" font-weight="700" fill="#2F5938">3. Finition 0 W : 2 h 30–4 h</text>
+      <text x="218" y="134" class="sans" font-size="10.4" fill="#5D4F42">Laine, liège, paille ou coussins secs</text>
+      <text x="208" y="158" class="sans" font-size="10.6" font-weight="700" fill="#244258">NaHCO₃ ≤ 1–2 g/L (préserve vit. B₁)</text>
+    </g>
+
+    <!-- Bottom quick timings strip -->
+    <rect x="22" y="488" width="430" height="58" rx="8" fill="#FBF2DE" stroke="#B67A22" stroke-width="1.2"/>
+    <text x="237" y="507" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7A4F10">Repères 0 W : Lentilles 5 min + 35 min · Riz / avoine 8 min + 1 h</text>
+    <text x="237" y="524" text-anchor="middle" class="sans" font-size="11.2" fill="#2D241C">Blé / épeautre 10 min + 2 h · Pois chiches 15 min + 3 h 30–4 h 30</text>
+    <text x="237" y="540" text-anchor="middle" class="sans" font-size="10.5" fill="#5D4F42">Acide (tomate, citron) et sel uniquement EN FIN de cuisson</text>
+  </g>
+</svg>
+</body>
+</html>

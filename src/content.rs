@@ -396,6 +396,48 @@ pub struct MushroomEntry {
 }
 
 #[derive(Debug, Clone, Deserialize)]
+struct TreesManifest {
+    pub trees: Vec<TreeEntry>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct TreeEntry {
+    pub slug: String,
+    pub name: String,
+    pub latin_name: String,
+    pub family: String,
+    pub category: String,
+    pub category_label: String,
+    pub durability_class: String,
+    pub durability_label: String,
+    pub pci_label: String,
+    pub height_label: String,
+    pub hardiness_label: String,
+    pub soil_climate: String,
+    #[serde(default)]
+    pub image: String,
+    #[serde(default)]
+    pub image_url: String,
+    pub uses: Vec<String>,
+    pub identification: String,
+    pub management: String,
+    pub ecological_role: String,
+    pub safety_warning: String,
+    pub chapter_slug: String,
+    pub chapter_number: String,
+    #[serde(default)]
+    pub aliases: Vec<String>,
+    #[serde(skip)]
+    pub identification_html: String,
+    #[serde(skip)]
+    pub management_html: String,
+    #[serde(skip)]
+    pub ecological_role_html: String,
+    #[serde(skip)]
+    pub safety_warning_html: String,
+}
+
+#[derive(Debug, Clone, Deserialize)]
 struct DiagnosticsManifest {
     pub categories: Vec<DiagnosticCategory>,
     pub cases: Vec<DiagnosticCase>,
@@ -640,6 +682,7 @@ pub struct CourseCatalog {
     pub animals: Vec<AnimalEntry>,
     pub wild_plants: Vec<WildPlantEntry>,
     pub mushrooms: Vec<MushroomEntry>,
+    pub trees: Vec<TreeEntry>,
     pub climates: Vec<ClimateZone>,
     pub diagnostics_categories: Vec<DiagnosticCategory>,
     pub diagnostics_cases: Vec<DiagnosticCase>,
@@ -654,6 +697,7 @@ pub struct CourseCatalog {
     pub animals_json: String,
     pub wild_plants_json: String,
     pub mushrooms_json: String,
+    pub trees_json: String,
     pub climates_json: String,
     pub calendar_json: String,
     pub diagnostics_json: String,
@@ -723,6 +767,14 @@ impl CourseCatalog {
         let mushrooms_manifest: MushroomsManifest = toml::from_str(raw_mushrooms)
             .map_err(|e| format!("Erreur de parsing dans content/mushrooms.toml: {e}"))?;
         let mut mushrooms = mushrooms_manifest.mushrooms;
+
+        let raw_trees = CONTENT_DIR
+            .get_file("trees.toml")
+            .and_then(|f| f.contents_utf8())
+            .ok_or("content/trees.toml introuvable")?;
+        let trees_manifest: TreesManifest = toml::from_str(raw_trees)
+            .map_err(|e| format!("Erreur de parsing dans content/trees.toml: {e}"))?;
+        let mut trees = trees_manifest.trees;
 
         let raw_diagnostics = CONTENT_DIR
             .get_file("diagnostics.toml")
@@ -843,7 +895,7 @@ impl CourseCatalog {
         }
         glossary.sort_by_key(|g| slugify(&g.term));
 
-        // Build unified lexicon matcher across glossary, crops, fruits, animals, wild plants, and mushrooms.
+        // Build unified lexicon matcher across glossary, crops, fruits, animals, wild plants, mushrooms, and trees.
         let lexicon_matcher = LexiconMatcher::new(
             &glossary,
             &crops,
@@ -851,6 +903,7 @@ impl CourseCatalog {
             &animals,
             &wild_plants,
             &mushrooms,
+            &trees,
         );
 
         // Annotate glossary definitions with clickable links to other glossary terms, plants, and animals.
@@ -1259,6 +1312,38 @@ impl CourseCatalog {
                 lexicon_matcher.annotate_html(&escape_html(&m.safety_warning), ex);
         }
 
+        let mut seen_tree_slugs = HashSet::new();
+        for t in &mut trees {
+            if !seen_tree_slugs.insert(t.slug.clone()) {
+                return Err(format!("Slug d'arbre dupliqué : {}", t.slug));
+            }
+            if !valid_chapters.contains(&t.chapter_slug) {
+                return Err(format!(
+                    "Fiche arbre '{}' pointe vers un chapitre invalide : {}",
+                    t.name, t.chapter_slug
+                ));
+            }
+            if !t.image.is_empty() {
+                let img_path = format!("img/{}", t.image);
+                if !asset_exists(&img_path) {
+                    return Err(format!(
+                        "Illustration introuvable pour l'arbre '{}' : static/{img_path}",
+                        t.name
+                    ));
+                }
+                t.image_url = asset_url(&img_path);
+                referenced_images.insert(t.image.clone());
+            }
+            let ex = Some(("tree", t.slug.as_str()));
+            t.identification_html =
+                lexicon_matcher.annotate_html(&escape_html(&t.identification), ex);
+            t.management_html = lexicon_matcher.annotate_html(&escape_html(&t.management), ex);
+            t.ecological_role_html =
+                lexicon_matcher.annotate_html(&escape_html(&t.ecological_role), ex);
+            t.safety_warning_html =
+                lexicon_matcher.annotate_html(&escape_html(&t.safety_warning), ex);
+        }
+
         let mut seen_diag_cats = HashSet::new();
         for cat in &diagnostics_categories {
             if !seen_diag_cats.insert(cat.id.as_str()) {
@@ -1338,6 +1423,7 @@ impl CourseCatalog {
             animals: &seen_animal_slugs,
             wild_plants: &seen_wild_slugs,
             mushrooms: &seen_mush_slugs,
+            trees: &seen_tree_slugs,
             diagnostics: &seen_diag_cases,
             sheets: &seen_sheet_ids,
         };
@@ -1525,6 +1611,16 @@ impl CourseCatalog {
                 "keywords": format!("{} {} {} {} {} {} {} {}", m.latin_name, m.family, m.category_label, m.hymenium_label, m.spore_color, m.identification, m.toxic_lookalikes.join(" "), m.safety_warning),
             }));
         }
+        for t in &trees {
+            search_items.push(serde_json::json!({
+                "kind": "arbre",
+                "badge": format!("Arbre · {}", t.category_label),
+                "title": t.name,
+                "snippet": format!("{} · {} — {}", t.durability_label, t.pci_label, t.uses.join(" · ")),
+                "url": format!("/arbres#arbre-{}", t.slug),
+                "keywords": format!("{} {} {} {} {} {} {} {} {}", t.latin_name, t.family, t.category_label, t.durability_label, t.soil_climate, t.uses.join(" "), t.identification, t.management, t.safety_warning),
+            }));
+        }
         for s in &sheets {
             search_items.push(serde_json::json!({
                 "kind": "fiche",
@@ -1582,18 +1678,18 @@ impl CourseCatalog {
         search_items.push(serde_json::json!({
             "kind": "atelier",
             "badge": "Certification A4",
-            "title": "Grand Examen Final (32/64 q.) & 5 Diplômes de Spécialité",
-            "snippet": "Mode Express 32 questions, Grand Examen Encyclopédique 64 questions et 5 diplômes de spécialité par cycle imprimables au format A4.",
+            "title": "Grand Examen Final (36/72 q.) & 7 Diplômes de Spécialité",
+            "snippet": "Mode Express 36 questions, Grand Examen Encyclopédique 72 questions et 7 diplômes de spécialité par cycle imprimables au format A4.",
             "url": "/examen",
-            "keywords": "examen diplome certificat evaluation 32 64 questions specialite cycle maitre sol vivant",
+            "keywords": "examen diplome certificat evaluation 36 72 questions specialite cycle maitre sol vivant",
         }));
         search_items.push(serde_json::json!({
             "kind": "atelier",
             "badge": "Répertoire pratique",
-            "title": "Les 159 ateliers & calculateurs interactifs",
-            "snippet": "Simulateurs, diagnostics guidés, calculateurs d'arrosage, NPK, génétique, BFR, four à pain, galénique, chaux, BMS et incendie/OLD.",
+            "title": "Les 180 ateliers & calculateurs interactifs",
+            "snippet": "Simulateurs, diagnostics guidés, calculateurs d'arrosage, NPK, génétique, serre, pâturage, outillage, silos, BFR, four à pain, galénique, chaux, remorque et santé rurale.",
             "url": "/ateliers",
-            "keywords": "ateliers interactifs simulateurs calculateurs exercices pratiques autonomie savon levain feu eau bfr genetique chaux bms",
+            "keywords": "ateliers interactifs simulateurs calculateurs exercices pratiques autonomie savon levain feu eau bfr genetique chaux bms remorque serre paturage",
         }));
         search_items.push(serde_json::json!({
             "kind": "atelier",
@@ -1616,6 +1712,7 @@ impl CourseCatalog {
             "/animaux".into(),
             "/plantes-sauvages".into(),
             "/champignons".into(),
+            "/arbres".into(),
             "/diagnostic".into(),
             "/glossaire".into(),
             "/fiches".into(),
@@ -1638,6 +1735,7 @@ impl CourseCatalog {
             asset_url("js/page-animals.js"),
             asset_url("js/page-wild-plants.js"),
             asset_url("js/page-mushrooms.js"),
+            asset_url("js/page-trees.js"),
             asset_url("js/page-diagnostic.js"),
             asset_url("js/page-sheets.js"),
             asset_url("js/page-agenda.js"),
@@ -1670,6 +1768,7 @@ impl CourseCatalog {
             &animals,
             &wild_plants,
             &mushrooms,
+            &trees,
         );
         let crops_json =
             escape_json_for_script(&serde_json::to_string(&crops).unwrap_or_else(|_| "[]".into()));
@@ -1684,6 +1783,8 @@ impl CourseCatalog {
         let mushrooms_json = escape_json_for_script(
             &serde_json::to_string(&mushrooms).unwrap_or_else(|_| "[]".into()),
         );
+        let trees_json =
+            escape_json_for_script(&serde_json::to_string(&trees).unwrap_or_else(|_| "[]".into()));
         let climates_json = escape_json_for_script(
             &serde_json::to_string(&climates).unwrap_or_else(|_| "[]".into()),
         );
@@ -1709,6 +1810,7 @@ impl CourseCatalog {
             animals,
             wild_plants,
             mushrooms,
+            trees,
             climates,
             diagnostics_categories,
             diagnostics_cases,
@@ -1723,6 +1825,7 @@ impl CourseCatalog {
             animals_json,
             wild_plants_json,
             mushrooms_json,
+            trees_json,
             climates_json,
             calendar_json,
             diagnostics_json,
@@ -1747,6 +1850,7 @@ struct LinkValidationTargets<'a> {
     animals: &'a HashSet<String>,
     wild_plants: &'a HashSet<String>,
     mushrooms: &'a HashSet<String>,
+    trees: &'a HashSet<String>,
     diagnostics: &'a HashSet<String>,
     sheets: &'a HashSet<&'a str>,
 }
@@ -1832,6 +1936,16 @@ fn validate_internal_markdown_links(
                     if !targets.mushrooms.contains(slug) {
                         return Err(format!(
                             "Lien champignon cassé dans le chapitre {chapter_slug} : {target}"
+                        ));
+                    }
+                }
+            }
+        } else if path_no_query == "/arbres" {
+            if let Some(f) = frag {
+                if let Some(slug) = f.strip_prefix("arbre-") {
+                    if !targets.trees.contains(slug) {
+                        return Err(format!(
+                            "Lien arbre cassé dans le chapitre {chapter_slug} : {target}"
                         ));
                     }
                 }
@@ -2403,11 +2517,12 @@ impl LexiconMatcher {
         animals: &[AnimalEntry],
         wild_plants: &[WildPlantEntry],
         mushrooms: &[MushroomEntry],
+        trees: &[TreeEntry],
     ) -> Self {
         let mut by_first_word: HashMap<String, Vec<CompiledLexiconRule>> = HashMap::new();
         let mut seen_keys: HashSet<(String, String, String)> = HashSet::new();
 
-        // Priority order on exact same pattern length: glossary (0) < wild_plant (1) < mushroom (2) < animal (3) < crop (4) < fruit (5)
+        // Priority order on exact same pattern length: glossary (0) < wild_plant (1) < mushroom (2) < tree (2) < animal (3) < crop (4) < fruit (5)
         for g in glossary {
             let base = g.term.split('(').next().unwrap_or(&g.term).trim();
             add_pattern_to_index(
@@ -2453,6 +2568,12 @@ impl LexiconMatcher {
                     &m.slug,
                     2,
                 );
+            }
+        }
+
+        for t in trees {
+            for pat in tree_patterns(t) {
+                add_pattern_to_index(&mut by_first_word, &mut seen_keys, &pat, "tree", &t.slug, 2);
             }
         }
 
@@ -3412,6 +3533,20 @@ fn mushroom_patterns(m: &MushroomEntry) -> Vec<String> {
     out
 }
 
+fn tree_patterns(t: &TreeEntry) -> Vec<String> {
+    let mut out: Vec<String> = t
+        .aliases
+        .iter()
+        .filter(|a| a.trim().chars().count() >= 4)
+        .cloned()
+        .collect();
+    let base = t.name.split('(').next().unwrap_or(&t.name).trim();
+    if !base.contains('&') && base.chars().count() >= 4 {
+        out.push(base.to_string());
+    }
+    out
+}
+
 fn crop_category_fr(cat: &str) -> &'static str {
     match cat {
         "racine" => "Légume-racine ou tubercule",
@@ -3473,6 +3608,20 @@ fn build_mushroom_summary_text(m: &MushroomEntry) -> String {
     )
 }
 
+fn build_tree_summary_text(t: &TreeEntry) -> String {
+    format!(
+        "Arbre / essence ({}, famille des {}) — {} · {}. Usages : {}. Conduite : {} Sécurité : {}",
+        t.latin_name,
+        t.family,
+        t.durability_label,
+        t.pci_label,
+        t.uses.join(", "),
+        t.management,
+        t.safety_warning
+    )
+}
+
+#[allow(clippy::too_many_arguments)]
 fn build_lexicon_index_json(
     matcher: &LexiconMatcher,
     glossary: &[GlossaryEntry],
@@ -3481,6 +3630,7 @@ fn build_lexicon_index_json(
     animals: &[AnimalEntry],
     wild_plants: &[WildPlantEntry],
     mushrooms: &[MushroomEntry],
+    trees: &[TreeEntry],
 ) -> String {
     let mut map = serde_json::Map::new();
 
@@ -3607,6 +3757,27 @@ fn build_lexicon_index_json(
                 "detail_label": "Voir la fiche champignon →",
                 "chapter_slug": m.chapter_slug,
                 "chapter_number": m.chapter_number,
+            }),
+        );
+    }
+
+    for t in trees {
+        let key = format!("tree:{}", t.slug);
+        let summary_raw = build_tree_summary_text(t);
+        let body_html = matcher.annotate_html(&escape_html(&summary_raw), Some(("tree", &t.slug)));
+        map.insert(
+            key,
+            serde_json::json!({
+                "kind": "tree",
+                "kind_label": format!("Arbre · {}", t.category_label),
+                "slug": t.slug,
+                "title": t.name,
+                "image_url": t.image_url,
+                "body_html": body_html,
+                "detail_url": format!("/arbres#arbre-{}", t.slug),
+                "detail_label": "Voir la fiche arbre →",
+                "chapter_slug": t.chapter_slug,
+                "chapter_number": t.chapter_number,
             }),
         );
     }
@@ -3849,7 +4020,7 @@ mod tests {
                 definition_html: String::new(),
             },
         ];
-        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[], &[]);
+        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[], &[], &[]);
         let html = "<p>La faim d\u{2019}azote et les mycorhizes aident la plante quand le pH est neutre (pas le philo). Plus loin, les mycorhizes reviennent quand vous occultez et repiquez une planche occultée.</p>";
         let out = matcher.annotate_html(html, None);
         assert!(out.contains("data-ref-kind=\"glossary\" data-ref-slug=\"faim-d-azote\">faim d\u{2019}azote</button>"));
@@ -3927,7 +4098,7 @@ mod tests {
                 definition_html: String::new(),
             },
         ];
-        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[], &[]);
+        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[], &[], &[]);
         let slash = matcher.annotate_html("<p>plants/bulbes et un C/N équilibré.</p>", None);
         assert!(slash.contains("data-ref-slug=\"plant\">plants</button>"));
         assert!(slash.contains("data-ref-slug=\"bulbe\">bulbes</button>"));
@@ -3987,7 +4158,7 @@ mod tests {
                 definition_html: String::new(),
             },
         ];
-        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[], &[]);
+        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[], &[], &[]);
         let out = matcher.annotate_html(
             "<p>Le fer et l'eau, les eaux de pluie, pas le philo, avec un pH neutre.</p>",
             None,
@@ -4023,7 +4194,7 @@ mod tests {
             initial_letter: "F".into(),
             definition_html: String::new(),
         }];
-        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[], &[]);
+        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[], &[], &[]);
         let annotated = matcher.annotate_html(&html, None);
         assert!(annotated.contains(
             "<span class=\"callout-title-text\">Attention à la putréfaction (<button type=\"button\" class=\"glossary-inline-term glossary-kind-glossary\" data-ref-kind=\"glossary\" data-ref-slug=\"fermentation\">fermentation</button> putride) !</span></div>"
@@ -4054,7 +4225,7 @@ mod tests {
             mk("chlorure", "Chlorure", &["Cl⁻"]),
             mk("compost", "Compost", &[]),
         ];
-        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[], &[]);
+        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[], &[], &[]);
         let html = "<header><p>Compost</p></header><nav>Compost</nav><main><p>La borne positive, une pince à sertir, une butte de culture, un CA de 40 k€, 25 cL d'eau, chaux CL 90, mais on peut borner, butter, pincer, Ca et du compost.</p></main><footer><p>Compost</p></footer>";
         let out = matcher.annotate_html(html, None);
         assert!(out.contains("<header><p>Compost</p></header>"));

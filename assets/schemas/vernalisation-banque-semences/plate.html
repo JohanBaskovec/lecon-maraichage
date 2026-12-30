@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 576px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 576px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="576">
+<svg viewBox="0 0 1140 576" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="carrot-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DF7C3B"/>
+      <stop offset="100%" stop-color="#B85322"/>
+    </linearGradient>
+    <linearGradient id="sand-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E4D2AF"/>
+      <stop offset="100%" stop-color="#CBB38A"/>
+    </linearGradient>
+    <linearGradient id="glass-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E7EFF4" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D4E2EC" stop-opacity="0.65"/>
+    </linearGradient>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="576" fill="url(#paper-bg)"/>
+
+  <!-- ======================================================================= -->
+  <!-- TOP PANEL: FRISE CYCLE BISANNUEL (AN 1 -> HIVERNAGE 1-4°C -> AN 2)      -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="14" width="1112" height="202" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Cycle bisannuel &amp; vernalisation (carotte, betterave, navet, oignon, chou)</text>
+
+  <!-- Phase 1: An 1 (x=30..346) -->
+  <rect x="30" y="50" width="316" height="152" rx="9" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="188" y="70" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">AN 1 · Croissance &amp; tri (mai–oct.)</text>
+  <!-- Drawn carrot with intact 2–3 cm petiole cut line -->
+  <g transform="translate(74,136)">
+    <!-- Cut foliage above dashed line -->
+    <path d="M -5 -26 Q -14 -42 -18 -46 M 0 -26 L 0 -50 M 5 -26 Q 14 -42 18 -46" fill="none" stroke="#9DB59B" stroke-width="2" stroke-dasharray="3 2"/>
+    <!-- Kept 2-3 cm petioles -->
+    <path d="M -4 -10 L -6 -26 M 0 -10 L 0 -26 M 4 -10 L 6 -26" stroke="#2F5938" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Cut line -->
+    <line x1="-22" y1="-26" x2="22" y2="-26" stroke="#A63F2B" stroke-width="1.6" stroke-dasharray="4 2"/>
+    <text x="26" y="-22" class="sans" font-size="10" font-weight="700" fill="#7D2919">✂ 2–3 cm</text>
+    <!-- Carrot conical taproot -->
+    <path d="M -12 -10 C -13 12, -7 38, 0 54 C 7 38, 13 12, 12 -10 Z" fill="url(#carrot-grad)" stroke="#7D3B16" stroke-width="1.4"/>
+    <circle cx="0" cy="-10" r="3.5" fill="#2F5938"/>
+  </g>
+  <g class="sans" font-size="11.4" fill="#2D241C">
+    <text x="164" y="96" font-weight="700" fill="#26482B">• Stade adulte requis</text>
+    <text x="170" y="112" font-size="10.6" fill="#5D4F42">(réserves racine / bulbe)</text>
+    <text x="164" y="134" font-weight="700" fill="#26482B">• Tri sans blessure</text>
+    <text x="170" y="150" font-size="10.6" fill="#5D4F42">Écarter fourchus / montés</text>
+    <text x="164" y="172" font-weight="700" fill="#7D2919">• Protéger le cœur !</text>
+    <text x="170" y="188" font-size="10.6" fill="#5D4F42">Marge +30 % en cave</text>
+  </g>
+
+  <!-- Arrow Phase 1 -> Phase 2 -->
+  <line x1="350" y1="126" x2="386" y2="126" stroke="#3B5F7A" stroke-width="2.6" marker-end="url(#arr-slate)"/>
+
+  <!-- Phase 2: Hivernage & Vernalisation (x=392..740) -->
+  <rect x="392" y="50" width="348" height="152" rx="9" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.5"/>
+  <text x="566" y="70" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#25435A">HIVER · Vernalisation 1–4 °C (6–12 sem.)</text>
+  <!-- Drawn wooden crate filled with sand and spaced carrots -->
+  <g transform="translate(410,88)">
+    <!-- Crate -->
+    <rect x="0" y="24" width="132" height="72" rx="4" fill="#B59164" stroke="#5A422C" stroke-width="1.6"/>
+    <!-- Sand interior cutaway -->
+    <rect x="6" y="32" width="120" height="58" fill="url(#sand-grad)"/>
+    <!-- 3 spaced carrots upright in sand (NOT touching) -->
+    <g transform="translate(28,34)">
+      <path d="M -2 0 L -3 -11 M 0 0 L 0 -12 M 2 0 L 3 -11" stroke="#2F5938" stroke-width="2"/>
+      <path d="M -8 0 C -8 18, -4 38, 0 48 C 4 38, 8 18, 8 0 Z" fill="url(#carrot-grad)" stroke="#7D3B16" stroke-width="1.1"/>
+    </g>
+    <g transform="translate(66,34)">
+      <path d="M -2 0 L -3 -11 M 0 0 L 0 -12 M 2 0 L 3 -11" stroke="#2F5938" stroke-width="2"/>
+      <path d="M -8 0 C -8 18, -4 38, 0 48 C 4 38, 8 18, 8 0 Z" fill="url(#carrot-grad)" stroke="#7D3B16" stroke-width="1.1"/>
+    </g>
+    <g transform="translate(104,34)">
+      <path d="M -2 0 L -3 -11 M 0 0 L 0 -12 M 2 0 L 3 -11" stroke="#2F5938" stroke-width="2"/>
+      <path d="M -8 0 C -8 18, -4 38, 0 48 C 4 38, 8 18, 8 0 Z" fill="url(#carrot-grad)" stroke="#7D3B16" stroke-width="1.1"/>
+    </g>
+    <text x="66" y="108" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#25435A">Sable frais 85–90 % HR (espacées)</text>
+  </g>
+  <g class="sans" font-size="11.2" fill="#2D241C">
+    <text x="556" y="96" font-weight="700" fill="#25435A">• Froid doux 0–8 °C</text>
+    <text x="562" y="111" font-size="10.6" fill="#5D4F42">Opt. 2–5 °C (lève blocage FLC)</text>
+    <text x="556" y="131" font-weight="700" fill="#2D241C">• Oignon : au SEC 1–5 °C</text>
+    <text x="562" y="146" font-size="10.6" fill="#5D4F42">Chou : jauge inclinée 45° Nord</text>
+    <rect x="554" y="158" width="176" height="34" rx="5" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.1"/>
+    <text x="642" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7D2919">⚠ &gt; 25–30 °C sortie hiver</text>
+    <text x="642" y="186" text-anchor="middle" font-size="10.2" fill="#7D2919">= dévernalisation (zéro fleur)</text>
+  </g>
+
+  <!-- Arrow Phase 2 -> Phase 3 -->
+  <line x1="744" y1="126" x2="780" y2="126" stroke="#B67A22" stroke-width="2.6" marker-end="url(#arr-ochre)"/>
+
+  <!-- Phase 3: An 2 Floraison & Graines (x=786..1110) -->
+  <rect x="786" y="50" width="324" height="152" rx="9" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+  <text x="948" y="70" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7A4F10">AN 2 · Montaison &amp; graines (avr.–sept.)</text>
+  <!-- Drawn bolting carrot umbel under isolation arch -->
+  <g transform="translate(838,162)">
+    <!-- Isolation arch -->
+    <path d="M -36 24 C -36 -88, 36 -88, 36 24" fill="none" stroke="#3B5F7A" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <!-- Ground line -->
+    <line x1="-40" y1="24" x2="40" y2="24" stroke="#7B5B3B" stroke-width="2"/>
+    <!-- Stem + umbel -->
+    <line x1="0" y1="24" x2="0" y2="-46" stroke="#2F5938" stroke-width="2.8"/>
+    <path d="M 0 -22 L -16 -36 M 0 -22 L 16 -36 M 0 -46 L -12 -58 M 0 -46 L 0 -62 M 0 -46 L 12 -58" stroke="#2F5938" stroke-width="1.5"/>
+    <!-- Primary umbel -->
+    <ellipse cx="0" cy="-62" rx="18" ry="6" fill="#FFFDF8" stroke="#B67A22" stroke-width="1.4"/>
+    <ellipse cx="-18" cy="-38" rx="10" ry="4" fill="#FFFDF8" stroke="#B67A22" stroke-width="1.1"/>
+    <ellipse cx="18" cy="-38" rx="10" ry="4" fill="#FFFDF8" stroke="#B67A22" stroke-width="1.1"/>
+    <text x="0" y="36" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#25435A">Cage ≤ 1 mm</text>
+  </g>
+  <g class="sans" font-size="11.2" fill="#2D241C">
+    <text x="894" y="96" font-weight="700" fill="#7A4F10">• Effectif anti-consanguinité</text>
+    <text x="900" y="111" font-size="10.6" fill="#5D4F42">20–40 pieds min. (60–80 durable)</text>
+    <text x="894" y="131" font-weight="700" fill="#7D2919">• Isolement anti-croisements</text>
+    <text x="900" y="146" font-size="10.6" fill="#5D4F42">Carotte sauv. 1 km · Blette 1,5–3 km</text>
+    <text x="894" y="166" font-weight="700" fill="#26482B">• Ombelles 1ʳᵉˢ &amp; 2ᵈᵉˢ</text>
+    <text x="900" y="181" font-size="10.6" fill="#5D4F42">Séchage &lt; 30 °C · battage &amp; vannage</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM-LEFT: COURBE LOI DE HARRINGTON                                   -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="230" width="606" height="332" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="254" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">2. Loi de Harrington : longévité ×2 par −5 °C ou −1 % H₂O</text>
+
+  <!-- Plot coordinates: X: 25°C (x=96) down to 0°C (x=476) [76 px per 5°C step!], then dashed to -18°C (x=576) -->
+  <!-- Y: log2 multiplier: ×1 (y=484), ×2 (y=452), ×4 (y=420), ×8 (y=388), ×16 (y=356), ×32 (y=324), ×64 (y=292) [32 px per doubling!] -->
+  <!-- Horizontal gridlines -->
+  <g stroke="#E7DEC9" stroke-width="1">
+    <line x1="96" y1="292" x2="588" y2="292"/>
+    <line x1="96" y1="324" x2="588" y2="324"/>
+    <line x1="96" y1="356" x2="588" y2="356"/>
+    <line x1="96" y1="388" x2="588" y2="388"/>
+    <line x1="96" y1="420" x2="588" y2="420"/>
+    <line x1="96" y1="452" x2="588" y2="452"/>
+  </g>
+  <!-- Vertical gridlines -->
+  <g stroke="#ECE4D3" stroke-width="1">
+    <line x1="172" y1="282" x2="172" y2="484"/>
+    <line x1="248" y1="282" x2="248" y2="484"/>
+    <line x1="324" y1="282" x2="324" y2="484"/>
+    <line x1="400" y1="282" x2="400" y2="484"/>
+    <line x1="476" y1="282" x2="476" y2="484"/>
+  </g>
+  <!-- Shaded optimal cold-storage zone (0..10 °C) -->
+  <rect x="324" y="282" width="152" height="202" fill="#EDF3EC" opacity="0.5"/>
+  <!-- Shaded freezer zone -->
+  <rect x="476" y="282" width="112" height="202" fill="#E7EFF4" opacity="0.55"/>
+
+  <!-- Axes -->
+  <line x1="96" y1="278" x2="96" y2="484" stroke="#5D4F42" stroke-width="1.8"/>
+  <line x1="96" y1="484" x2="594" y2="484" stroke="#5D4F42" stroke-width="1.8"/>
+
+  <!-- Y axis labels (log2 scale of relative longevity) -->
+  <g class="sans" font-size="11" fill="#5D4F42" text-anchor="end">
+    <text x="88" y="296" font-weight="700" fill="#26482B">×64</text>
+    <text x="88" y="328" font-weight="700" fill="#26482B">×32</text>
+    <text x="88" y="360">×16</text>
+    <text x="88" y="392">×8</text>
+    <text x="88" y="424">×4</text>
+    <text x="88" y="456">×2</text>
+    <text x="88" y="488">×1</text>
+  </g>
+  <text x="40" y="388" text-anchor="middle" transform="rotate(-90 40 388)" class="sans" font-size="11.5" font-weight="700" fill="#5D4F42">Multiplicateur de longévité (échelle ×2)</text>
+
+  <!-- X axis labels (cooling from left to right) -->
+  <g class="sans" font-size="11" fill="#5D4F42" text-anchor="middle">
+    <text x="96" y="501">25 °C</text>
+    <text x="172" y="501" font-weight="700" fill="#7D2919">20 °C</text>
+    <text x="248" y="501">15 °C</text>
+    <text x="324" y="501">10 °C</text>
+    <text x="400" y="501" font-weight="700" fill="#26482B">5 °C</text>
+    <text x="476" y="501" font-weight="700" fill="#25435A">0 °C</text>
+    <text x="548" y="501" font-weight="700" fill="#25435A">−18 °C</text>
+  </g>
+  <text x="342" y="518" text-anchor="middle" class="sans" font-size="11" fill="#5D4F42">← Plus chaud (dégradation rapide) · Température de stockage · Plus froid →</text>
+
+  <!-- 3 Parallel Harrington curves on log2 scale (every -5°C = +32px up, every -1% H2O = +32px up!) -->
+  <!-- Reference: 20°C (x=172) & 10% H2O = ×1 (y=484) -->
+  <!-- Curve A: 10% H2O (terracotta) : (172,484) -> (248,452) -> (324,420) -> (400,388) -> (476,356) -->
+  <polyline points="172,484 248,452 324,420 400,388 476,356" fill="none" stroke="#A63F2B" stroke-width="2.8"/>
+  <circle cx="172" cy="484" r="5" fill="#A63F2B" stroke="#FFFDF8" stroke-width="1.5"/>
+  <!-- Curve B: 8% H2O (ochre, +2 doublings = +64px) : (96,452) -> (172,420) -> (248,388) -> (324,356) -> (400,324) -> (476,292) -->
+  <polyline points="96,452 172,420 248,388 324,356 400,324 476,292" fill="none" stroke="#B67A22" stroke-width="2.8"/>
+  <!-- Curve C: 6% H2O silicagel (forest green, +4 doublings = +128px) : (96,388) -> (172,356) -> (248,324) -> (324,292) -> (400,276 clamped peak) -->
+  <polyline points="96,388 172,356 248,324 324,292 400,276" fill="none" stroke="#2F5938" stroke-width="3.2"/>
+  <line x1="400" y1="276" x2="548" y2="276" stroke="#2F5938" stroke-width="2.8" stroke-dasharray="6 4"/>
+  <circle cx="400" cy="276" r="5.5" fill="#2F5938" stroke="#FFFDF8" stroke-width="1.5"/>
+  <circle cx="548" cy="276" r="5.5" fill="#3B5F7A" stroke="#FFFDF8" stroke-width="1.5"/>
+
+  <!-- Direct curve tags -->
+  <rect x="104" y="348" width="90" height="20" rx="4" fill="#EDF3EC" stroke="#2F5938" stroke-width="1"/>
+  <text x="149" y="362" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#26482B">6 % H₂O (sec)</text>
+
+  <rect x="256" y="358" width="76" height="19" rx="4" fill="#FAF0D9" stroke="#B67A22" stroke-width="1"/>
+  <text x="294" y="371" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7A4F10">8 % H₂O</text>
+
+  <rect x="380" y="388" width="92" height="20" rx="4" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1"/>
+  <text x="426" y="402" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">10 % H₂O (air)</text>
+
+  <!-- Annotated concrete examples -->
+  <rect x="190" y="456" width="166" height="24" rx="5" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1"/>
+  <text x="273" y="472" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#7D2919">Placard 20 °C : poireau 1–2 ans</text>
+
+  <rect x="342" y="286" width="128" height="34" rx="5" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="406" y="300" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#26482B">5 °C / 6 % H₂O</text>
+  <text x="406" y="314" text-anchor="middle" class="sans" font-size="10" fill="#2F5938">Poireau 8–12 ans !</text>
+
+  <rect x="486" y="294" width="96" height="46" rx="5" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.2"/>
+  <text x="534" y="310" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#25435A">Congélateur</text>
+  <text x="534" y="324" text-anchor="middle" class="sans" font-size="10.2" fill="#25435A">15–30 ans</text>
+  <text x="534" y="336" text-anchor="middle" class="sans" font-size="9.6" font-weight="700" fill="#2F5938">(si &lt; 7 % H₂O)</text>
+
+  <!-- Rule of 100 footer bar -->
+  <rect x="32" y="527" width="570" height="25" rx="6" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.1"/>
+  <text x="317" y="544" text-anchor="middle" class="sans" font-size="11.2" fill="#2D241C"><tspan font-weight="700" fill="#7A4F10">Règle « Somme &lt; 100 » :</tspan> (T_°C × 1,8 + 32) + HR_% &lt; 100 · ex. 10 °C + 30 % HR = <tspan font-weight="700" fill="#26482B">80 ✓</tspan></text>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM-RIGHT: BOCAL SILICAGEL 1:1 -> CONGÉLATION -18 °C                 -->
+  <!-- ======================================================================= -->
+  <rect x="634" y="230" width="492" height="332" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="652" y="254" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">3. Dessiccation au silicagel (1:1) avant −18 °C</text>
+
+  <!-- Cutaway Hermetic Glass Jar (x=664..840, y=288..490) -->
+  <g transform="translate(748,396)">
+    <!-- Rubber gasket + lid -->
+    <rect x="-56" y="-108" width="112" height="14" rx="4" fill="#9B8E80" stroke="#2D241C" stroke-width="1.5"/>
+    <rect x="-60" y="-95" width="120" height="9" rx="3" fill="#C9593B" stroke="#7D2919" stroke-width="1.3"/>
+    <!-- Jar glass body -->
+    <path d="M -54 -86 L -54 -72 C -72 -62, -74 -48, -74 -30 L -74 72 C -74 86, -64 94, -50 94 L 50 94 C 64 94, 74 86, 74 72 L 74 -30 C 74 -48, 72 -62, 54 -72 L 54 -86 Z"
+          fill="url(#glass-grad)" stroke="#3B5F7A" stroke-width="2"/>
+    <!-- Silica gel beads in bottom half (ratio 1:1) -->
+    <path d="M -70 20 L 70 20 L 70 72 C 70 83, 62 90, 50 90 L -50 90 C -62 90, -70 83, -70 72 Z" fill="#F2B44B" opacity="0.88"/>
+    <!-- Individual orange silica beads -->
+    <g fill="#D97B24" stroke="#8C4E12" stroke-width="0.6">
+      <circle cx="-54" cy="34" r="5"/><circle cx="-38" cy="32" r="5"/><circle cx="-22" cy="35" r="5"/>
+      <circle cx="-6" cy="32" r="5"/><circle cx="10" cy="35" r="5"/><circle cx="26" cy="32" r="5"/>
+      <circle cx="42" cy="35" r="5"/><circle cx="56" cy="33" r="5"/>
+      <circle cx="-46" cy="48" r="5"/><circle cx="-28" cy="50" r="5"/><circle cx="-12" cy="47" r="5"/>
+      <circle cx="4" cy="50" r="5"/><circle cx="20" cy="47" r="5"/><circle cx="36" cy="50" r="5"/>
+      <circle cx="52" cy="48" r="5"/>
+      <circle cx="-54" cy="64" r="5"/><circle cx="-36" cy="66" r="5"/><circle cx="-18" cy="63" r="5"/>
+      <circle cx="0" cy="66" r="5"/><circle cx="18" cy="63" r="5"/><circle cx="36" cy="66" r="5"/>
+      <circle cx="54" cy="64" r="5"/>
+      <circle cx="-44" cy="79" r="5"/><circle cx="-24" cy="80" r="5"/><circle cx="-4" cy="79" r="5"/>
+      <circle cx="16" cy="80" r="5"/><circle cx="36" cy="79" r="5"/>
+    </g>
+    <!-- Breathable Kraft seed envelopes on top -->
+    <rect x="-54" y="-50" width="66" height="58" rx="3" transform="rotate(-8 -21 -21)" fill="#E6D2B1" stroke="#7A5A35" stroke-width="1.3"/>
+    <rect x="-8" y="-56" width="66" height="62" rx="3" transform="rotate(6 25 -25)" fill="#EFE0C6" stroke="#7A5A35" stroke-width="1.3"/>
+    <text x="25" y="-30" text-anchor="middle" class="serif" font-size="10.5" font-weight="700" fill="#2D241C">Graines</text>
+    <text x="25" y="-16" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">papier kraft</text>
+    <!-- Moisture migration arrows DOWN into silica gel -->
+    <line x1="-22" y1="-2" x2="-22" y2="18" stroke="#3B5F7A" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+    <line x1="22" y1="-2" x2="22" y2="18" stroke="#3B5F7A" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+    <text x="0" y="10" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#25435A">H₂O ↓</text>
+  </g>
+
+  <!-- Jar annotations -->
+  <text x="748" y="280" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7D2919">Joint caoutchouc hermétique</text>
+  <rect x="652" y="498" width="192" height="52" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="748" y="516" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#7A4F10">Ratio massique 1:1 · 5–10 j</text>
+  <text x="748" y="531" text-anchor="middle" class="sans" font-size="10.5" fill="#2D241C">Silicagel orange → vert (sans cobalt)</text>
+  <text x="748" y="544" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">Régénération four : 110–120 °C (1–2 h)</text>
+
+  <!-- Flow arrow to Freezer (-18 °C) -->
+  <line x1="830" y1="382" x2="884" y2="382" stroke="#2F5938" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <rect x="826" y="348" width="60" height="24" rx="5" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="856" y="364" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#26482B">5–7 % H₂O</text>
+
+  <!-- Freezer chamber (-18 °C) -->
+  <rect x="892" y="274" width="218" height="164" rx="10" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.8"/>
+  <rect x="904" y="284" width="194" height="28" rx="6" fill="#3B5F7A"/>
+  <text x="1001" y="303" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#FFF">Congélation −18 °C</text>
+
+  <!-- Safe sealed glass tube -->
+  <g transform="translate(944,358)">
+    <rect x="-14" y="-26" width="28" height="52" rx="6" fill="#FFFDF8" stroke="#2F5938" stroke-width="1.8"/>
+    <rect x="-16" y="-32" width="32" height="8" rx="2" fill="#2F5938"/>
+    <circle cx="-4" cy="8" r="2.2" fill="#7A4F10"/><circle cx="4" cy="10" r="2.2" fill="#7A4F10"/>
+    <circle cx="0" cy="16" r="2.2" fill="#7A4F10"/><circle cx="-6" cy="17" r="2.2" fill="#7A4F10"/>
+    <circle cx="6" cy="17" r="2.2" fill="#7A4F10"/>
+  </g>
+  <text x="1032" y="336" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#26482B">✓ Flacon étanche</text>
+  <text x="1032" y="352" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C">Verre à joint ou</text>
+  <text x="1032" y="366" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C">sachet alu soudé</text>
+  <text x="1032" y="384" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#25435A">15–30 ans !</text>
+
+  <text x="1001" y="414" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#25435A">Réchauffer 24 h bocal FERMÉ</text>
+  <text x="1001" y="428" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">avant ouverture (zéro condensation)</text>
+
+  <!-- Ice crystal lethal warning below freezer -->
+  <rect x="892" y="448" width="218" height="102" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="1001" y="468" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7D2919">✗ DANGER &gt; 10 % H₂O</text>
+  <!-- Drawn jagged ice crystal icon -->
+  <g transform="translate(924,508)" stroke="#3B5F7A" stroke-width="1.8">
+    <line x1="0" y1="-16" x2="0" y2="16"/>
+    <line x1="-14" y1="-8" x2="14" y2="8"/>
+    <line x1="-14" y1="8" x2="14" y2="-8"/>
+    <circle cx="0" cy="0" r="4" fill="#A63F2B" stroke="none"/>
+  </g>
+  <text x="950" y="492" class="sans" font-size="11" font-weight="700" fill="#7D2919">Cristaux de glace</text>
+  <text x="950" y="507" class="sans" font-size="10.5" fill="#2D241C">Déchirent les cellules</text>
+  <text x="950" y="522" class="sans" font-size="10.5" fill="#2D241C">→ 70–100 % embryons</text>
+  <text x="950" y="537" class="sans" font-size="10.5" font-weight="700" fill="#7D2919">tués au congélateur !</text>
+</svg>
+</body>
+</html>

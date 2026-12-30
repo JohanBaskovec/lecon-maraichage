@@ -39,7 +39,7 @@ companions_reason = "En strate basse au pied d'arbustes fruitiers ou en bordure 
 avoid = ["Sol calcaire sec", "Précédent pomme de terre ou tomate"]
 avoid_reason = "Les Solanacées partagent la verticilliose (champignon du sol qui flétrit les racines) ; le calcaire excessif bloque l'absorption du fer."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[fruits]]
 slug = "framboisier"
@@ -77,7 +77,7 @@ companions_reason = "Partage exactement la même ambiance de lisière forestièr
 avoid = ["Sol argileux gorgé d'eau en hiver", "Plein cagnard non paillé"]
 avoid_reason = "L'eau stagnante asphyxie ses racines fines (pourriture racinaire à Phytophthora) et la chaleur sèche sans paillage stoppe net la seconde fructification d'automne."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[fruits]]
 slug = "cassis-groseillier"
@@ -115,7 +115,7 @@ companions_reason = "Certaines variétés de cassis comme « Noir de Bourgogne �
 avoid = ["Plein Sud contre un mur brûlant", "Taille en boule à la cisaille"]
 avoid_reason = "La taille en boule densifie l'extérieur, étouffe l'intérieur et favorise l'oïdium : il faut toujours éclaircir par la base."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[fruits]]
 slug = "groseillier-maquereau"
@@ -153,7 +153,7 @@ companions_reason = "S'intègre idéalement en bordure de bande vivace avec les 
 avoid = ["Zone humide confinée sans courant d'air"]
 avoid_reason = "L'air stagnant et l'excès d'engrais azoté déclenchent immédiatement l'oïdium (feutrage blanc puis brun sur les jeunes baies)."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[fruits]]
 slug = "casseille"
@@ -191,7 +191,7 @@ companions_reason = "Forme une haie fruitière basse vigoureuse et sans épines 
 avoid = ["Petit pot étroit (< 40 L)"]
 avoid_reason = "Son système racinaire puissant et sa vigueur arbustive la rendent vite à l'étroit en petit contenant."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[fruits]]
 slug = "mure-sans-epines"
@@ -229,7 +229,7 @@ companions_reason = "Valorise brillamment un grillage ou une clôture ensoleill�
 avoid = ["Laisser les pointes toucher le sol"]
 avoid_reason = "Chaque extrémité de tige qui touche la terre s'enracine par marcottage naturel en quelques semaines et colonise rapidement l'allée."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[fruits]]
 slug = "myrtillier"
@@ -267,7 +267,7 @@ companions_reason = "Associer deux variétés à floraisons synchrones (ex. « B
 avoid = ["Terre calcaire", "Eau du robinet dure", "Cendre de bois"]
 avoid_reason = "La cendre de bois et le calcaire alcalinisent fortement le sol, empêchant les mycorhizes éricoïdes d'absorber le fer et l'azote ammoniacal."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[fruits]]
 slug = "baie-de-mai"
@@ -305,7 +305,7 @@ companions_reason = "Sa floraison ultra-précoce (février–mars) sauve les pre
 avoid = ["Plantation d'un sujet unique isolé", "Climat méditerranéen très doux l'hiver"]
 avoid_reason = "Sans partenaire compatible, la pollinisation échoue ; il a aussi besoin d'un vrai froid hivernal pour bien débourrer."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[fruits]]
 slug = "amelanchier"
@@ -343,7 +343,7 @@ companions_reason = "Pilier magnifique d'une haie fruitière brise-vent à l'abr
 avoid = ["Sol marécageux constamment détrempé"]
 avoid_reason = "L'asphyxie racinaire prolongée en hiver affaiblit l'arbuste et favorise les maladies cryptogamiques."
 chapter_slug = "agroforesterie-verger-potager"
-chapter_number = "15.3"
+chapter_number = "18.3"
 
 [[fruits]]
 slug = "sureau-noir"
@@ -381,7 +381,7 @@ companions_reason = "Indispensable en haie brise-vent agroforestière : croissan
 avoid = ["Consommation des baies crues, des baies vertes, des feuilles ou des tiges", "Confondre avec le sureau yèble (herbacé toxique à grappes dressées)"]
 avoid_reason = "Les feuilles, tiges, écorces et baies vertes immatures sont toxiques et ne doivent jamais être consommées (même cuites) ; seules les baies parfaitement mûres noires, égrenées et cuites à ébullition (10–15 min pour inactiver la sambunigrine), sont comestibles. Le sureau noir est toujours ligneux avec grappes retombantes."
 chapter_slug = "agroforesterie-verger-potager"
-chapter_number = "15.3"
+chapter_number = "18.3"
 
 [[fruits]]
 slug = "argousier"
@@ -419,7 +419,7 @@ companions_reason = "Ses racines abritent la bactérie Frankia qui fixe l'azote 
 avoid = ["Ombre dense", "Sol argileux asphyxiant", "Planter uniquement des pieds femelles"]
 avoid_reason = "Strictement héliophile et dioïque : sans pied mâle (sauf rare variété autofertile comme « Friesdorfer Orange »), aucune baie ne se forme."
 chapter_slug = "agroforesterie-verger-potager"
-chapter_number = "15.3"
+chapter_number = "18.3"
 
 [[fruits]]
 slug = "aronia"
@@ -457,7 +457,7 @@ companions_reason = "S'associe sans concurrence à tous les arbustes de haie fru
 avoid = ["Cueillir trop tôt en août"]
 avoid_reason = "Récoltées avant maturité complète, les baies sont très riches en tanins râpeux ; deux semaines de patience sur l'arbuste doublent le sucre."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[fruits]]
 slug = "goji"
@@ -495,7 +495,7 @@ companions_reason = "Partage exactement les mêmes exigences de soleil ardent et
 avoid = ["Sol argileux détrempé", "Engrais azoté excessif"]
 avoid_reason = "Un sol trop riche pousse le goji à faire des lianes géantes de 3 m sans fleurs ni fruits."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 # ---------- 2. Lianes & fruitiers grimpants (3 espèces) ----------
 
@@ -535,7 +535,7 @@ companions_reason = "Sur une pergola exposée Sud, elle crée une ombre d'été 
 avoid = ["Excès de compost ou de fumier", "Exposition Nord humide"]
 avoid_reason = "Trop d'azote produit des pampres géants sensibles au mildiou et fait couler les fleurs ; à l'ombre, les grains restent acides."
 chapter_slug = "taille-fruitiere-pepins-et-noyaux"
-chapter_number = "16.3"
+chapter_number = "16.5"
 
 [[fruits]]
 slug = "kiwi-kiwai"
@@ -573,7 +573,7 @@ companions_reason = "Aime exactement les mêmes sols humifères non calcaires qu
 avoid = ["Treillage fragile en bois fin", "Taille tardive en mars", "Terrain calcaire sec"]
 avoid_reason = "Le poids d'un kiwi adulte chargé de 40 kg de fruits brise un grillage léger ; taillé à la montée de sève en mars, il s'épuise en pleurs continus."
 chapter_slug = "taille-fruitiere-pepins-et-noyaux"
-chapter_number = "16.3"
+chapter_number = "16.5"
 
 [[fruits]]
 slug = "passiflore"
@@ -611,7 +611,7 @@ companions_reason = "Partage le même microclimat chaud de terrasse abritée ou 
 avoid = ["Courants d'air glacials", "Hivernage dans une pièce chauffée à 22 °C"]
 avoid_reason = "En intérieur chaud et sec l'hiver, elle s'étiole et attire aussitôt cochenilles et acariens."
 chapter_slug = "multiplication-vegetative-bouturage"
-chapter_number = "15.1"
+chapter_number = "12.2"
 
 # ---------- 3. Arbres à pépins (5 espèces) ----------
 
@@ -651,7 +651,7 @@ companions_reason = "Un pommier a besoin d'un second pommier (ou d'un pommier d'
 avoid = ["Planter un seul pommier triploïde (ex. Boskoop, Gravenstein) sans 2 pollinisateurs", "Enterrer le bourrelet de greffe"]
 avoid_reason = "Une variété triploïde a un pollen stérile ; enterrer le point de greffe fait affranchir le greffon qui perd l'effet nanisant du porte-greffe."
 chapter_slug = "verger-porte-greffes-pollinisation"
-chapter_number = "16.1"
+chapter_number = "16.3"
 
 [[fruits]]
 slug = "poirier"
@@ -689,7 +689,7 @@ companions_reason = "Associez deux variétés à floraison synchrone (ex. « Wil
 avoid = ["Genévrier sabine (Juniperus sabina) à proximité", "Laisser mûrir les poires jusqu'à ramollissement sur l'arbre"]
 avoid_reason = "Le genévrier ornemental est l'hôte hivernal obligatoire de la rouille grillagée ; une poire mûrie sur branche devient farineuse et pourrit de l'intérieur."
 chapter_slug = "verger-porte-greffes-pollinisation"
-chapter_number = "16.1"
+chapter_number = "16.3"
 
 [[fruits]]
 slug = "cognassier"
@@ -727,7 +727,7 @@ companions_reason = "Sa floraison tardive (mai) échappe presque toujours aux ge
 avoid = ["Taille courte sévère des extrémités", "Sol crayeux très calcaire"]
 avoid_reason = "Raccourcir tous les bouts de rameaux supprime littéralement la récolte de l'année."
 chapter_slug = "verger-porte-greffes-pollinisation"
-chapter_number = "16.1"
+chapter_number = "16.3"
 
 [[fruits]]
 slug = "neflier"
@@ -765,7 +765,7 @@ companions_reason = "Prolonge la saison des récoltes jusqu'à Noël tout en off
 avoid = ["Manger la nèfle dure avant blettissement"]
 avoid_reason = "Tant qu'elle est ferme, sa chair est bourrée de tanins âpres ; le blettissement enzymatique dégrade les pectines et polymérise les tanins astringents, rendant la pulpe douce et fondante."
 chapter_slug = "plantation-arbres-fruitiers-jeunes"
-chapter_number = "16.2"
+chapter_number = "16.4"
 
 [[fruits]]
 slug = "nashi"
@@ -803,7 +803,7 @@ companions_reason = "Planter deux variétés (« Hosui » + « Shinseiki » ou u
 avoid = ["Négliger l'éclaircissage de juin", "Récolter en vrac dans un seau dur"]
 avoid_reason = "La peau fine du nashi marque au moindre choc : récoltez toujours délicatement dans un panier tapissé de tissu."
 chapter_slug = "verger-porte-greffes-pollinisation"
-chapter_number = "16.1"
+chapter_number = "16.3"
 
 # ---------- 4. Arbres à noyaux (4 espèces) ----------
 
@@ -843,7 +843,7 @@ companions_reason = "Pour un arbre unique, choisissez une variété autofertile 
 avoid = ["Taille hivernale sévère", "Sol lourd humide en hiver"]
 avoid_reason = "Les arbres à noyaux cicatrisent mal en dormance froide : les grosses plaies d'hiver suintent la gomme et ouvrent la porte aux bactérioses."
 chapter_slug = "taille-fruitiere-pepins-et-noyaux"
-chapter_number = "16.3"
+chapter_number = "16.5"
 
 [[fruits]]
 slug = "prunier"
@@ -881,7 +881,7 @@ companions_reason = "Mirabelle de Nancy et Reine-Claude d'Oullins sont autoferti
 avoid = ["Grosse taille d'hiver", "Laisser des fruits momifiés accrochés tout l'hiver"]
 avoid_reason = "Chaque fruit momifié libère au printemps des millions de spores de moniliose qui contaminent les nouvelles fleurs."
 chapter_slug = "taille-fruitiere-pepins-et-noyaux"
-chapter_number = "16.3"
+chapter_number = "16.5"
 
 [[fruits]]
 slug = "pecher"
@@ -919,7 +919,7 @@ companions_reason = "Forme un duo estival parfait avec la vigne et l'abricotier 
 avoid = ["Fond de vallée gélif (trou à gel)", "Sol argileux gorgé d'eau"]
 avoid_reason = "Sa floraison précoce (mars) craint les gelées blanches de bas-fonds et ses racines pourrissent vite dans l'eau stagnante."
 chapter_slug = "sante-verger-bio-maladies-ravageurs"
-chapter_number = "16.5"
+chapter_number = "16.7"
 
 [[fruits]]
 slug = "abricotier"
@@ -957,7 +957,7 @@ companions_reason = "S'épanouit dans le secteur sec, ensoleillé et drainant du
 avoid = ["Taille en plein hiver pluvieux", "Terrain argileux lourd qui retient l'eau"]
 avoid_reason = "L'asphyxie racinaire hivernale et les plaies de taille froides déclenchent l'apoplexie brutale de l'arbre."
 chapter_slug = "taille-fruitiere-pepins-et-noyaux"
-chapter_number = "16.3"
+chapter_number = "16.5"
 
 # ---------- 5. Méditerranéens, insolites & rustiques (8 espèces) ----------
 
@@ -997,7 +997,7 @@ companions_reason = "En climat doux ou adossé à un mur Sud en climat tempéré
 avoid = ["Planter collé aux fondations ou canalisations d'eau", "Variétés très tardives au Nord de la Loire"]
 avoid_reason = "Ses racines puissantes cherchent l'humidité dans les joints fissurés ; une variété tardive du Midi n'a pas assez de chaleur pour mûrir ses figues d'automne au Nord."
 chapter_slug = "plantation-arbres-fruitiers-jeunes"
-chapter_number = "16.2"
+chapter_number = "16.4"
 
 [[fruits]]
 slug = "plaqueminier-kaki"
@@ -1035,7 +1035,7 @@ companions_reason = "Offre des récoltes fraîches en novembre–décembre quand
 avoid = ["Couloir de grand vent non protégé", "Stress hydrique brutal en juin"]
 avoid_reason = "Son bois cassant souffre des rafales lorsqu'il est chargé de dizaines de kilos de fruits ; la sécheresse précoce accentue la chute des jeunes kakis."
 chapter_slug = "maraichage-climat-chaud-sec"
-chapter_number = "18.2"
+chapter_number = "14.2"
 
 [[fruits]]
 slug = "grenadier"
@@ -1073,7 +1073,7 @@ companions_reason = "L'archétype du verger sec méditerranéen sans intrants ; 
 avoid = ["Été court et frais (climat montagnard)", "Arrosage excessif juste avant récolte"]
 avoid_reason = "Sans cumul de chaleur estivale suffisant, les fruits restent petits et acides ; un excès d'eau en octobre fait fendre l'écorce."
 chapter_slug = "plantation-arbres-fruitiers-jeunes"
-chapter_number = "16.2"
+chapter_number = "16.4"
 
 [[fruits]]
 slug = "asiminier"
@@ -1111,7 +1111,7 @@ companions_reason = "Planter deux cultivars greffés (« Prima 1216 » + « Over
 avoid = ["Transplantation à racines nues", "Plein soleil sans ombrage les 2 premières années", "Consommer la peau ou les graines"]
 avoid_reason = "La racine pivotante supporte mal le dérangement ; seule la chair crémeuse se consomme (peau et graines contiennent des acétogénines toxiques et émétiques)."
 chapter_slug = "verger-porte-greffes-pollinisation"
-chapter_number = "16.1"
+chapter_number = "16.3"
 
 [[fruits]]
 slug = "feijoa"
@@ -1149,7 +1149,7 @@ companions_reason = "Brise-vent persistant et fleuri idéal sur la façade atlan
 avoid = ["Climat continental très froid (< −12 °C)", "Cueillir les fruits verts encore durs sur l'arbre"]
 avoid_reason = "Cueillis trop tôt avant leur chute naturelle, ils restent acides et peu parfumés."
 chapter_slug = "plantation-arbres-fruitiers-jeunes"
-chapter_number = "16.2"
+chapter_number = "16.4"
 
 [[fruits]]
 slug = "olivier"
@@ -1187,7 +1187,7 @@ companions_reason = "S'associe admirablement aux aromatiques ligneuses (thym, ro
 avoid = ["Sol argileux gorgé d'eau l'hiver", "Arrosage automatique de pelouse au pied"]
 avoid_reason = "L'humidité constante au collet asphyxie les racines et déclenche pourridié et œil de paon."
 chapter_slug = "taille-fruitiere-pepins-et-noyaux"
-chapter_number = "16.3"
+chapter_number = "16.5"
 
 [[fruits]]
 slug = "murier-arbre"
@@ -1225,7 +1225,7 @@ companions_reason = "Arbre d'ombre estivale idéal au bord d'une basse-cour : le
 avoid = ["Planter au-dessus d'une terrasse en pierre claire ou d'une allée de garage", "Taille de printemps en montée de sève"]
 avoid_reason = "Le jus pourpre de Morus nigra tache durablement les dalles claires (préférez Morus alba près d'un passage) ; les coupes printanières provoquent des pleurs importants."
 chapter_slug = "plantation-arbres-fruitiers-jeunes"
-chapter_number = "16.2"
+chapter_number = "16.4"
 
 [[fruits]]
 slug = "jujubier"
@@ -1263,7 +1263,7 @@ companions_reason = "Parfait dans un verger sec à faible arrosage ; sa floraiso
 avoid = ["Exposition ombragée ou fraîche", "Sol humide mal drainé"]
 avoid_reason = "À l'ombre ou en climat sans chaleur estivale, il fleurit mais noue peu de fruits."
 chapter_slug = "plantation-arbres-fruitiers-jeunes"
-chapter_number = "16.2"
+chapter_number = "16.4"
 
 # ---------- 6. Agrumes (en pot ou climat doux) (3 espèces) ----------
 
@@ -1303,7 +1303,7 @@ companions_reason = "Regrouper ses agrumes en pots sur une terrasse ensoleillée
 avoid = ["Intérieur chauffé l'hiver", "Soucoupe remplie d'eau stagnante", "Eau calcaire pure"]
 avoid_reason = "La chaleur sèche d'appartement fait chuter le feuillage et exploser cochenilles et acariens ; les racines pourrissent immédiatement dans l'eau stagnante."
 chapter_slug = "potager-bacs-balcon-terrasse"
-chapter_number = "14.3"
+chapter_number = "8.4"
 
 [[fruits]]
 slug = "yuzu-mandarinier"
@@ -1341,7 +1341,7 @@ companions_reason = "Associés en zone abritée ou sur terrasse, ils permettent 
 avoid = ["Porte-greffe Macrophylla ou Volkameriana (gélifs dès −4 °C)", "Sol calcaire humide en hiver"]
 avoid_reason = "Sur un porte-greffe de jardinerie sensible (Macrophylla, Volkameriana), c'est le porte-greffe qui gèle au collet dès −4 à −5 °C, tuant l'arbre entier malgré la rusticité naturelle du greffon."
 chapter_slug = "potager-bacs-balcon-terrasse"
-chapter_number = "14.3"
+chapter_number = "8.4"
 
 [[fruits]]
 slug = "kumquat"
@@ -1379,7 +1379,7 @@ companions_reason = "S'installe facilement sur un balcon ou une terrasse ensolei
 avoid = ["Pièce surchauffée au-dessus d'un radiateur", "Eau stagnante dans la soucoupe"]
 avoid_reason = "Même règle d'or que tous les agrumes : racines aérées et fraîcheur lumineuse en hiver."
 chapter_slug = "potager-bacs-balcon-terrasse"
-chapter_number = "14.3"
+chapter_number = "8.4"
 
 # ---------- 7. Fruits à coque (4 espèces) ----------
 
@@ -1419,7 +1419,7 @@ companions_reason = "S'intègre en haie brise-vent côté Nord/Ouest du verger-p
 avoid = ["Un seul noisetier totalement isolé loin de tout autre Corylus", "Stockage en sac plastique fermé avant séchage complet"]
 avoid_reason = "Le noisetier est génétiquement auto-incompatible (son propre pollen ne féconde pas ses fleurs) et souvent dichogame (floraison mâle et femelle décalée) ; l'humidité enfermée fait moisir l'amandon."
 chapter_slug = "verger-porte-greffes-pollinisation"
-chapter_number = "16.1"
+chapter_number = "16.3"
 
 [[fruits]]
 slug = "noyer"
@@ -1457,7 +1457,7 @@ companions_reason = "Un noyer s'installe en arbre isolé de prairie pâturée (m
 avoid = ["Planter près des planches de tomates, pommes de terre, pommiers ou petits fruits sensibles", "Taille hivernale"]
 avoid_reason = "Ses racines et sa litière fraîche libèrent de la juglone (moins concentrée que chez le noyer noir Juglans nigra, mais cumulée à l'ombre dense et à la concurrence racinaire sous sa couronne) qui freine les Solanacées et plusieurs Rosacées ; en hiver, les grosses coupes saignent abondamment et ne cicatrisent pas."
 chapter_slug = "plantation-arbres-fruitiers-jeunes"
-chapter_number = "16.2"
+chapter_number = "16.4"
 
 [[fruits]]
 slug = "chataignier"
@@ -1495,7 +1495,7 @@ companions_reason = "Partage exactement les mêmes sols acides de lande et de fo
 avoid = ["Sol calcaire (pH > 6,8)", "Sol argileux engorgé d'eau (maladie de l'encre)"]
 avoid_reason = "Espèce strictement calcifuge : le calcaire actif bloque son alimentation minérale et l'eau stagnante déclenche l'oomycète Phytophthora (maladie de l'encre)."
 chapter_slug = "greffage-ligneux-arbres-fruitiers"
-chapter_number = "16.4"
+chapter_number = "16.6"
 
 [[fruits]]
 slug = "amandier"
@@ -1533,7 +1533,7 @@ companions_reason = "Pilier incontournable du verger sec sur sol calcaire ; sa f
 avoid = ["Terrain argileux humide en hiver", "Variété à floraison très précoce (février) en climat froid"]
 avoid_reason = "L'humidité stagnante fait pourrir le système racinaire et les fleurs de février gèlent au premier coup de froid."
 chapter_slug = "verger-porte-greffes-pollinisation"
-chapter_number = "16.1"
+chapter_number = "16.3"
 
 [[fruits]]
 slug = "pacanier"
@@ -1571,7 +1571,7 @@ companions_reason = "Superbe arbre de verger-prairie ou de lisière agroforesti�
 avoid = ["Planter un seul arbre isolé (production quasi nulle)", "Variétés du Sud des États-Unis (trop tardives pour la France)", "Sol superficiel sec ou très calcaire"]
 avoid_reason = "Un arbre isolé ne se pollinise presque jamais faute de synchronisation mâle/femelle, et une variété tardive gèle avant que le cerneau ne se remplisse."
 chapter_slug = "verger-porte-greffes-pollinisation"
-chapter_number = "16.1"
+chapter_number = "16.3"
 
 [[fruits]]
 slug = "pistachier"
@@ -1609,7 +1609,7 @@ companions_reason = "Forme avec l'amandier et l'olivier le trio royal des verger
 avoid = ["Sol argileux gorgé d'eau l'hiver", "Climat océanique humide et frais l'été", "Oublier le pied mâle synchronisé"]
 avoid_reason = "L'humidité hivernale tue les racines et les pluies estivales favorisent les champignons (Botryosphaeria, Alternaria) tout en empêchant la maturation des fruits."
 chapter_slug = "agrumes-olivier-fruitiers-subtropicaux"
-chapter_number = "16.9"
+chapter_number = "16.10"
 
 [[fruits]]
 slug = "cornouiller-male"
@@ -1647,7 +1647,7 @@ companions_reason = "Sa floraison explosive de février–mars sauve les reines 
 avoid = ["Sol marécageux en permanence", "Manger les baies vertes ou immatures (très astringentes)"]
 avoid_reason = "Supporte la sécheresse et le calcaire mais redoute l'asphyxie racinaire prolongée."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[fruits]]
 slug = "cormier-alisier"
@@ -1685,7 +1685,7 @@ companions_reason = "Piliers majeurs du jardin-forêt et des haies bocagères r�
 avoid = ["Petit potager de 100 m² (envergure finale trop vaste)", "Sol marécageux acide asphyxiant"]
 avoid_reason = "Leur grand développement et leur patience les destinent aux grands terrains, haies hautes et jardins-forêts."
 chapter_slug = "jardin-foret-pepiniere-arbres-stratification"
-chapter_number = "16.8"
+chapter_number = "16.11"
 
 [[fruits]]
 slug = "bibacier"
@@ -1723,7 +1723,7 @@ companions_reason = "Comble le creux fruitier de fin avril à début juin avant 
 avoid = ["Climat continental à hivers rigoureux (< −5 °C réguliers) si on vise les fruits", "Manger ou broyer les noyaux (toxiques !)"]
 avoid_reason = "L'arbre reste superbe en feuillage ornemental jusqu'à −12 °C, mais ses grappes de fleurs automnales gèlent dès −3 °C."
 chapter_slug = "agrumes-olivier-fruitiers-subtropicaux"
-chapter_number = "16.9"
+chapter_number = "16.10"
 
 [[fruits]]
 slug = "canneberge"
@@ -1761,4 +1761,4 @@ companions_reason = "Forme un couvre-sol vivant parfait au pied des myrtilliers 
 avoid = ["Eau d'arrosage calcaire", "Sol neutre ou calcaire (pH > 5,5)", "Cendre de bois ou fumier frais alcalin"]
 avoid_reason = "Comme le myrtillier, ses racines sans poils absorbants dépendent de mycorhizes éricoïdes strictement acidophiles qui meurent dès que le pH dépasse 5,5–6,0."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"

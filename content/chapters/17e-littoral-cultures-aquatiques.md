@@ -12,7 +12,7 @@ Jardiner à moins de `5 km` de la mer (et surtout dans la bande des `500 m` expo
 
 ### Amender un sol sableux côtier sans voir son paillis s'envoler
 
-La priorité absolue sur sable littoral est d'augmenter la **rétention en eau et en cations** par des apports réguliers de **compost mûr** (`3–5 cm/an`), de **BRF précomposté**, de **fumier composté** et d'**algues dessalées**. Contre le vent, abandonnez la paille légère (qui part chez le voisin au premier coup de galerne) : préférez des **paillis lourds** (broyat de bois humide, feuilles tassées sous filet léger ou branchages, tontes préfanées plaquées au sol, galets autour des vivaces) et arrosez au pied sous couvert végétal ([Ch. 18.2](/cours/maraichage-climat-chaud-sec)).
+La priorité absolue sur sable littoral est d'augmenter la **rétention en eau et en cations** par des apports réguliers de **compost mûr** (`3–5 cm/an`), de **BRF précomposté**, de **fumier composté** et d'**algues dessalées**. Contre le vent, abandonnez la paille légère (qui part chez le voisin au premier coup de galerne) : préférez des **paillis lourds** (broyat de bois humide, feuilles tassées sous filet léger ou branchages, tontes préfanées plaquées au sol, galets autour des vivaces) et arrosez au pied sous couvert végétal ([Ch. 14.2](/cours/maraichage-climat-chaud-sec)).
 
 ## 2. Architecture de la double haie brise-vent perméable anti-embruns
 
@@ -56,7 +56,7 @@ Les espèces littorales sauvages et leurs descendantes domestiquées possèdent 
 
 ## 5. Cultures aquatiques et zones humides comestibles : cressonnière, berges et azolla
 
-Un filet de source, un trop-plein de cuve ou une petite mare bien conçue ([Ch. 24.4](/cours/hydrologie-keyline-mares-sources)) ouvrent un second monde agricole à très haut rendement en protéines, amidon et vitamine C, sans aucun arrosage estival.
+Un filet de source, un trop-plein de cuve ou une petite mare bien conçue ([Ch. 19.4](/cours/hydrologie-keyline-mares-sources)) ouvrent un second monde agricole à très haut rendement en protéines, amidon et vitamine C, sans aucun arrosage estival.
 
 ### Concevoir une cressonnière familiale sûre (*Nasturtium officinale*)
 
@@ -89,7 +89,7 @@ La petite fougère flottante ***Azolla filiculoides*** est l'une des symbioses l
 
 En autonomie paysanne, deux valorisations majeures justifient un bassin dédié de `2 à 10 m²` :
 1. **Engrais vert flottant continu** : récoltez `25 à 40 %` de la surface chaque semaine à l'épuisette. Égouttée, la biomasse affiche un rapport **`C/N ≈ 10–12`** (`4–5 %` d'azote sur matière sèche) : déposée en fin paillis au pied des légumes gourmands ou brassée au compost, elle fournit un engrais azoté gratuit 100 % renouvelable.
-2. **Complément protéique pour la basse-cour** : avec **`20 à 30 %` de protéines brutes sur matière sèche** (riches en lysine et caroténoïdes), l'azolla fraîche rincée est dévorée par les **canards, oies et poules** (en complément jusqu'à `15–20 %` de la ration sèche, [Ch. 25.2](/cours/basse-cour-oeufs-et-viande)) et les poissons herbivores ([Ch. 25.4](/cours/porc-plein-air-pisciculture-aquaponie)).
+2. **Complément protéique pour la basse-cour** : avec **`20 à 30 %` de protéines brutes sur matière sèche** (riches en lysine et caroténoïdes), l'azolla fraîche rincée est dévorée par les **canards, oies et poules** (en complément jusqu'à `15–20 %` de la ration sèche, [Ch. 21.3](/cours/basse-cour-oeufs-et-viande)) et les poissons herbivores ([Ch. 22.1](/cours/porc-plein-air-pisciculture-aquaponie)).
 
 :::attention Vigilance écologique absolue : Azolla filiculoides est une espèce potentiellement invasive !
 Dans les rivières lentes, canaux et mares naturelles, *Azolla filiculoides* forme un tapis épais hermétique qui bloque la lumière, provoque l'**anoxie** (effondrement de l'`O₂` dissous) et étouffe poissons, amphibiens et plantes indigènes. **Protocole strict obligatoire** : cultivez l'azolla **uniquement en bac ou bassin artificiel clos sans trop-plein connecté au réseau hydrographique**, récoltez chaque semaine pour éviter l'asphyxie du bassin et ne videz jamais d'eau contenant des frondes dans un fossé ou un cours d'eau !

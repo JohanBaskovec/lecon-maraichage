@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 586px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 586px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="586">
+<svg viewBox="0 0 1140 586" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="sky-trop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF5F7"/>
+      <stop offset="100%" stop-color="#FAF7F0"/>
+    </linearGradient>
+    <linearGradient id="ferralsol" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A85A3A"/>
+      <stop offset="50%" stop-color="#96492B"/>
+      <stop offset="100%" stop-color="#76361D"/>
+    </linearGradient>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="586" fill="url(#paper-bg)"/>
+
+  <!-- ======================================================================= -->
+  <!-- LEFT PANEL: COUPE VERTICALE DES 5 STRATES + FERRALSOL & BIOCHAR         -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="14" width="722" height="558" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <rect x="26" y="46" width="698" height="398" rx="6" fill="url(#sky-trop)"/>
+  <text x="32" y="37" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Architecture en 5 strates du jardin créole &amp; sol vivant sur ferralsol</text>
+
+  <!-- Vertical height ruler on far left (x=54, ground y=444, top y=76) -->
+  <g stroke="#5D4F42" stroke-width="1.4">
+    <line x1="60" y1="76" x2="60" y2="444"/>
+    <line x1="54" y1="76" x2="66" y2="76"/>
+    <line x1="54" y1="192" x2="66" y2="192"/>
+    <line x1="54" y1="274" x2="66" y2="274"/>
+    <line x1="54" y1="364" x2="66" y2="364"/>
+    <line x1="54" y1="416" x2="66" y2="416"/>
+    <line x1="54" y1="444" x2="66" y2="444"/>
+  </g>
+  <g class="sans" font-size="10.2" font-weight="700" fill="#5D4F42" text-anchor="end">
+    <text x="52" y="80">15 m</text>
+    <text x="52" y="196">5 m</text>
+    <text x="52" y="278">3 m</text>
+    <text x="52" y="368">1,5 m</text>
+    <text x="52" y="419">0,4 m</text>
+    <text x="52" y="447">0 m</text>
+  </g>
+
+  <!-- Horizontal subtle stratum guide bands -->
+  <g stroke="#D5CAB7" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="66" y1="192" x2="720" y2="192"/>
+    <line x1="66" y1="274" x2="720" y2="274"/>
+    <line x1="66" y1="364" x2="720" y2="364"/>
+    <line x1="66" y1="416" x2="720" y2="416"/>
+  </g>
+
+  <!-- Tropical sun + rain filtered by canopy -->
+  <circle cx="672" cy="70" r="17" fill="#E8B84B" stroke="#B67A22" stroke-width="1.8"/>
+  <g stroke="#D6A148" stroke-width="1.8" stroke-dasharray="6 4" opacity="0.85">
+    <line x1="652" y1="82" x2="544" y2="196"/>
+    <line x1="664" y1="89" x2="606" y2="238"/>
+  </g>
+  <rect x="596" y="96" width="122" height="32" rx="5" fill="#FFFDF8" fill-opacity="0.92" stroke="#D6A148" stroke-width="1"/>
+  <text x="657" y="110" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#7A4F10">50–60 % lumière</text>
+  <text x="657" y="123" text-anchor="middle" class="sans" font-size="9.5" fill="#25435A">Orage brisé (0 % battance)</text>
+
+  <!-- SUBSOIL FERRALSOL BASE DRAWN FIRST SO UNDERGROUND TUBERS SHOW ON TOP! -->
+  <rect x="26" y="444" width="698" height="114" rx="5" fill="url(#ferralsol)"/>
+  <!-- Thick organic mulch blanket right on top of ferralsol -->
+  <rect x="26" y="441" width="698" height="11" fill="#C9A875" stroke="#6E4E34" stroke-width="1.1"/>
+  <!-- Biochar black flecks charged with nutrients inside topsoil -->
+  <g fill="#221D1A">
+    <rect x="92" y="458" width="6" height="4" rx="1"/><rect x="138" y="466" width="7" height="4" rx="1"/>
+    <rect x="236" y="460" width="6" height="4" rx="1"/><rect x="284" y="470" width="7" height="4" rx="1"/>
+    <rect x="380" y="462" width="6" height="4" rx="1"/><rect x="488" y="468" width="7" height="4" rx="1"/>
+    <rect x="574" y="458" width="6" height="4" rx="1"/><rect x="656" y="466" width="7" height="4" rx="1"/>
+  </g>
+
+  <!-- STRATE 1: CANOPÉE FILTRANTE (Arbre à pain / Manguier — left-center) -->
+  <g>
+    <!-- Trunk -->
+    <path d="M 150 444 L 154 220 C 154 195, 130 165, 118 145 M 164 444 L 160 220 C 160 195, 188 165, 206 148" fill="none" stroke="#6E4E34" stroke-width="14" stroke-linecap="round"/>
+    <rect x="148" y="218" width="18" height="226" fill="#7D5A3D" stroke="#4D3724" stroke-width="1.4"/>
+    <!-- Spreading filtering canopy -->
+    <path d="M 74 166 C 68 106, 128 70, 186 76 C 240 66, 304 94, 294 152 C 284 188, 224 192, 166 184 C 118 192, 78 188, 74 166 Z" fill="#2F5938" opacity="0.86" stroke="#1E3C24" stroke-width="1.8"/>
+    <ellipse cx="146" cy="128" rx="46" ry="26" fill="#47754E" opacity="0.55"/>
+    <ellipse cx="228" cy="134" rx="42" ry="24" fill="#47754E" opacity="0.55"/>
+    <!-- Breadfruits hanging -->
+    <circle cx="136" cy="166" r="7.5" fill="#9EB556" stroke="#26482B" stroke-width="1.1"/>
+    <circle cx="212" cy="168" r="7.5" fill="#9EB556" stroke="#26482B" stroke-width="1.1"/>
+  </g>
+
+  <!-- STRATE 2: ARBUSTES & GÉANTES (Bananier mère+fille+petite-fille & Pois d'Angole) -->
+  <g transform="translate(274,444)">
+    <!-- Banana pseudo-stems (mère + fille + petite-fille) -->
+    <rect x="-12" y="-176" width="18" height="176" rx="4" fill="#6F9459" stroke="#26482B" stroke-width="1.4"/>
+    <rect x="10" y="-114" width="12" height="114" rx="3" fill="#81A669" stroke="#26482B" stroke-width="1.2"/>
+    <rect x="25" y="-56" width="8" height="56" rx="2" fill="#96B87D" stroke="#26482B" stroke-width="1"/>
+    <!-- Broad banana leaves -->
+    <path d="M -4 -172 C -54 -216, -90 -196, -82 -164 C -62 -168, -28 -166, -4 -168 Z" fill="#4F7D57" stroke="#26482B" stroke-width="1.4"/>
+    <path d="M 2 -172 C 44 -226, 92 -214, 96 -178 C 68 -178, 30 -170, 2 -168 Z" fill="#5E8C62" stroke="#26482B" stroke-width="1.4"/>
+    <path d="M -2 -174 C -18 -232, 24 -244, 48 -216 C 34 -202, 16 -184, -2 -174 Z" fill="#3E6B46" stroke="#26482B" stroke-width="1.4"/>
+    <!-- Hanging banana bunch -->
+    <path d="M 4 -164 Q 24 -152 24 -128" fill="none" stroke="#6B5036" stroke-width="2.6"/>
+    <ellipse cx="24" cy="-120" rx="9" ry="15" fill="#D8B342" stroke="#7A4F10" stroke-width="1.2"/>
+  </g>
+  <!-- Pois d'Angole (Cajanus cajan N2 fixer) -->
+  <g transform="translate(364,444)">
+    <line x1="0" y1="0" x2="0" y2="-130" stroke="#7A5A3A" stroke-width="4"/>
+    <ellipse cx="0" cy="-136" rx="34" ry="38" fill="#5E8B55" stroke="#26482B" stroke-width="1.4"/>
+    <circle cx="-10" cy="-124" r="3.5" fill="#E8B84B"/><circle cx="12" cy="-146" r="3.5" fill="#E8B84B"/>
+    <text x="0" y="-133" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFFDF8">N₂</text>
+  </g>
+
+  <!-- STRATE 3: LIANES & TREILLES (Igname sur tuteur 3 m + Christophine) -->
+  <g transform="translate(446,444)">
+    <!-- Mound (billon 40 cm) -->
+    <path d="M -28 0 Q 0 -22 28 0 Z" fill="#8C593A" stroke="#5A3720" stroke-width="1.3"/>
+    <!-- 3m bamboo stake -->
+    <line x1="0" y1="-12" x2="0" y2="-186" stroke="#9B7E52" stroke-width="4.5"/>
+    <!-- Spiraling yam vine + heart leaves -->
+    <path d="M -6 -16 Q 16 -46 -12 -78 Q 16 -110 -12 -142 Q 14 -168 0 -184" fill="none" stroke="#2F5938" stroke-width="2.8"/>
+    <g fill="#4F7D57" stroke="#26482B" stroke-width="1">
+      <circle cx="-14" cy="-76" r="6"/><circle cx="14" cy="-108" r="6"/><circle cx="-13" cy="-140" r="6"/><circle cx="12" cy="-164" r="6"/>
+    </g>
+    <!-- Underground yam tuber clearly visible in ferralsol! -->
+    <ellipse cx="0" cy="28" rx="13" ry="18" fill="#E5BA8C" stroke="#5A3720" stroke-width="1.5"/>
+  </g>
+
+  <!-- STRATE 4: RACINES & MARAÎCHAGE (Manioc 45° + Taro/Dachine + Gombo) -->
+  <g transform="translate(534,444)">
+    <!-- Manioc branching stems & palmate leaves -->
+    <path d="M 0 0 L -8 -78 M 0 0 L 10 -74 M -8 -44 L -26 -64 M 10 -46 L 26 -66" fill="none" stroke="#7A5E42" stroke-width="3.6" stroke-linecap="round"/>
+    <g fill="#3E6E47" stroke="#1E3C24" stroke-width="1">
+      <circle cx="-26" cy="-68" r="11"/><circle cx="-8" cy="-84" r="12"/><circle cx="12" cy="-80" r="12"/><circle cx="28" cy="-70" r="11"/>
+    </g>
+    <!-- Manioc radiating tuberous roots underground -->
+    <ellipse cx="-20" cy="24" rx="15" ry="6" transform="rotate(-24 -20 24)" fill="#F0CAA0" stroke="#6B4316" stroke-width="1.4"/>
+    <ellipse cx="0" cy="30" rx="16" ry="6.5" fill="#F0CAA0" stroke="#6B4316" stroke-width="1.4"/>
+    <ellipse cx="22" cy="24" rx="15" ry="6" transform="rotate(24 22 24)" fill="#F0CAA0" stroke="#6B4316" stroke-width="1.4"/>
+  </g>
+  <!-- Taro / Dachine big heart leaves -->
+  <g transform="translate(612,444)">
+    <path d="M -2 0 L -16 -54 M 2 0 L 14 -60" stroke="#4F7D57" stroke-width="3.2"/>
+    <path d="M -16 -54 C -36 -66, -30 -84, -14 -72 C -4 -82, 0 -64, -16 -54 Z" fill="#5A8B5E" stroke="#26482B" stroke-width="1.3"/>
+    <path d="M 14 -60 C -4 -72, 2 -90, 18 -78 C 30 -86, 34 -68, 14 -60 Z" fill="#47754E" stroke="#26482B" stroke-width="1.3"/>
+    <ellipse cx="0" cy="24" rx="11" ry="13" fill="#D5B095" stroke="#5A3720" stroke-width="1.4"/>
+  </g>
+
+  <!-- STRATE 5: COUVRE-SOL & BRÈDES (Patate douce carpet + Gingembre/Curcuma) -->
+  <path d="M 70 444 Q 112 424 148 442 Q 196 420 246 442 Q 308 422 368 442 Q 434 422 496 442 Q 560 422 624 442 Q 668 424 714 444 Z"
+        fill="#6D9B59" stroke="#2F5938" stroke-width="1.4" opacity="0.88"/>
+  <!-- Sweet potato tubers under mat -->
+  <ellipse cx="196" cy="468" rx="15" ry="7" fill="#DF7858" stroke="#5A2212" stroke-width="1.3"/>
+  <ellipse cx="326" cy="468" rx="14" ry="6.5" fill="#F0AA4E" stroke="#6B4316" stroke-width="1.3"/>
+
+  <!-- Recycling cycle arrows & text inside soil -->
+  <path d="M 274 446 C 258 492, 338 504, 360 462" fill="none" stroke="#F6D074" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arr-ochre)"/>
+  <text x="375" y="514" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#FAF7F0">Ferralsol acide (pH 4,5–5,5 · kaolinite 1:1) · Minéralisation ×3 à ×4</text>
+  <text x="375" y="534" text-anchor="middle" class="sans" font-size="11.5" fill="#FBEBD2">Paillis continu (bananier 70 % K) + patate douce + <tspan font-weight="700" fill="#F8D277">biochar chargé</tspan> → fixe la CEC, −4 à −6 °C au sol, bloque le lessivage</text>
+  <text x="375" y="550" text-anchor="middle" class="sans" font-size="10.8" fill="#F5D9C4">Sécurité cyclones : tubercules souterrains (igname, manioc, taro, patate douce) intacts après ouragan !</text>
+
+  <!-- 5 STRATA SPATIAL CALLOUT BADGES (cleanly stacked on right/clear zones) -->
+  <rect x="312" y="60" width="276" height="36" rx="6" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="450" y="76" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#26482B">1. Canopée filtrante (6–15 m)</text>
+  <text x="450" y="90" text-anchor="middle" class="sans" font-size="10.4" fill="#2F5938">Arbre à pain (100–200 kg/an) · manguier · avocatier</text>
+  <line x1="312" y1="78" x2="278" y2="108" stroke="#2F5938" stroke-width="1.4"/>
+
+  <rect x="376" y="138" width="234" height="36" rx="6" fill="#EDF3EC" stroke="#4F7D57" stroke-width="1.2"/>
+  <text x="493" y="154" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#26482B">2. Arbustes &amp; géantes (2–5 m)</text>
+  <text x="493" y="168" text-anchor="middle" class="sans" font-size="10.3" fill="#2F5938">Bananier (3 stipes) · papayer · pois d'Angole N₂</text>
+  <line x1="376" y1="158" x2="348" y2="210" stroke="#4F7D57" stroke-width="1.3"/>
+
+  <rect x="488" y="218" width="224" height="36" rx="6" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.2"/>
+  <text x="600" y="234" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#25435A">3. Lianes &amp; treilles (1,5–4 m)</text>
+  <text x="600" y="248" text-anchor="middle" class="sans" font-size="10.3" fill="#25435A">Igname (billon 40 cm) · christophine · maracudja</text>
+  <line x1="488" y1="238" x2="452" y2="286" stroke="#3B5F7A" stroke-width="1.3"/>
+
+  <rect x="526" y="294" width="188" height="36" rx="6" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="620" y="310" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#7A4F10">4. Racines &amp; légumes (0,4–1,5 m)</text>
+  <text x="620" y="324" text-anchor="middle" class="sans" font-size="10.3" fill="#5D4F42">Manioc · taro/dachine · gombo · piments</text>
+  <line x1="572" y1="330" x2="554" y2="362" stroke="#B67A22" stroke-width="1.3"/>
+
+  <rect x="76" y="376" width="166" height="34" rx="6" fill="#FFFDF8" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="159" y="391" text-anchor="middle" class="serif" font-size="12" font-weight="700" fill="#26482B">5. Couvre-sol (0–0,4 m)</text>
+  <text x="159" y="404" text-anchor="middle" class="sans" font-size="10" fill="#2F5938">Patate douce · brèdes · curcuma</text>
+
+  <!-- ======================================================================= -->
+  <!-- TOP-RIGHT PANEL: COMPARATIF SOL NU VS TRIO PAILLIS + BIOCHAR            -->
+  <!-- ======================================================================= -->
+  <rect x="750" y="14" width="376" height="206" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="768" y="37" class="serif" font-size="15" font-weight="700" fill="#2D241C">2. Ferralsol : pourquoi le trio paillis + biochar</text>
+
+  <!-- Column A: Bare tropical soil -->
+  <rect x="768" y="50" width="164" height="156" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="850" y="69" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7D2919">✗ Sol nu tropical</text>
+  <!-- Rain/sun beating bare red crust -->
+  <rect x="782" y="106" width="136" height="44" rx="4" fill="#A65233"/>
+  <line x1="782" y1="106" x2="918" y2="106" stroke="#5A2816" stroke-width="3"/>
+  <path d="M 810 78 L 810 100 M 850 78 L 850 100 M 890 78 L 890 100" stroke="#A63F2B" stroke-width="2" marker-end="url(#arr-terra)"/>
+  <text x="850" y="125" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#FFF">Croûte de battance</text>
+  <text x="850" y="141" text-anchor="middle" class="sans" font-size="9.8" fill="#FBE8E2">Lessivage Ca²⁺, K⁺, NO₃⁻</text>
+  <text x="850" y="170" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#7D2919">Humus brûlé (×3–4)</text>
+  <text x="850" y="186" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">CEC effondrée en 1 an</text>
+  <text x="850" y="199" text-anchor="middle" class="sans" font-size="10" fill="#7D2919">Sol &gt; 40 °C au soleil</text>
+
+  <!-- Column B: Mulch + living cover + biochar -->
+  <rect x="944" y="50" width="166" height="156" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="1027" y="69" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#26482B">✓ Trio sol vivant</text>
+  <!-- Protected soil column -->
+  <rect x="958" y="92" width="138" height="11" rx="3" fill="#4F7D57"/>
+  <rect x="958" y="103" width="138" height="11" fill="#C9A875"/>
+  <rect x="958" y="114" width="138" height="36" rx="4" fill="#8C4B2D"/>
+  <!-- Biochar dots holding ions -->
+  <g fill="#221D1A">
+    <circle cx="980" cy="126" r="3"/><circle cx="1010" cy="134" r="3.2"/><circle cx="1044" cy="125" r="3"/><circle cx="1074" cy="135" r="3.2"/>
+  </g>
+  <text x="1027" y="87" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#26482B">Patate douce + paillis</text>
+  <text x="1027" y="143" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#F8D277">Biochar = éponge CEC</text>
+  <text x="1027" y="170" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#26482B">Sol −4 à −6 °C frais</text>
+  <text x="1027" y="186" text-anchor="middle" class="sans" font-size="10.2" fill="#2F5938">Zéro battance · vie active</text>
+  <text x="1027" y="199" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">Carbone stable siècles</text>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM-RIGHT PANEL: SÉCURITÉ MANIOC AMER (LINAMARINE -> HCN)            -->
+  <!-- ======================================================================= -->
+  <rect x="750" y="232" width="376" height="340" rx="11" fill="#FDF2EE" stroke="#A63F2B" stroke-width="1.8"/>
+  <rect x="764" y="244" width="348" height="30" rx="6" fill="#A63F2B"/>
+  <text x="938" y="264" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#FFF">⚠ Sécurité vitale : détoxication manioc amer</text>
+
+  <!-- Chemical mechanism banner -->
+  <rect x="764" y="282" width="348" height="44" rx="6" fill="#FFFDF8" stroke="#A63F2B" stroke-width="1.2"/>
+  <text x="938" y="299" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7D2919">Linamarine + linamarase → HCN (acide cyanhydrique)</text>
+  <text x="938" y="316" text-anchor="middle" class="sans" font-size="10.6" fill="#2D241C">Manioc amer : 100 à &gt; 400 mg HCN/kg · <tspan font-weight="700" fill="#7D2919">Bouillir seul = MORTEL !</tspan></text>
+
+  <!-- 4 mandatory sequential steps -->
+  <!-- Step 1 -->
+  <rect x="764" y="336" width="166" height="62" rx="7" fill="#FFFDF8" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="847" y="354" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#7A4F10">1. Épluchage épais</text>
+  <text x="847" y="371" text-anchor="middle" class="sans" font-size="10.4" fill="#2D241C">Retirer écorce + couche</text>
+  <text x="847" y="385" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#7D2919">rosée interne toxique</text>
+
+  <line x1="932" y1="367" x2="942" y2="367" stroke="#A63F2B" stroke-width="2" marker-end="url(#arr-terra)"/>
+
+  <!-- Step 2 -->
+  <rect x="946" y="336" width="166" height="62" rx="7" fill="#FFFDF8" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="1029" y="354" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#7A4F10">2. Râpage fin</text>
+  <text x="1029" y="371" text-anchor="middle" class="sans" font-size="10.4" fill="#2D241C">Brise 100 % des cellules</text>
+  <text x="1029" y="385" text-anchor="middle" class="sans" font-size="10.4" fill="#5D4F42">→ hydrolyse linamarine</text>
+
+  <!-- Step 2 -> 3 arrow -->
+  <line x1="1029" y1="400" x2="1029" y2="412" stroke="#A63F2B" stroke-width="2" marker-end="url(#arr-terra)"/>
+
+  <!-- Step 3 (right-bottom or left-bottom flowing cleanly) -->
+  <rect x="764" y="416" width="166" height="68" rx="7" fill="#FFFDF8" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="847" y="434" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#26482B">4. Grillage &gt; 100 °C</text>
+  <text x="847" y="451" text-anchor="middle" class="sans" font-size="10.4" fill="#2D241C">Platine couac / cassave</text>
+  <text x="847" y="465" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#26482B">Volatilise 100 % HCN ↑</text>
+  <text x="847" y="478" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">(ébullition HCN = 26 °C)</text>
+
+  <line x1="944" y1="450" x2="934" y2="450" stroke="#2F5938" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <rect x="946" y="416" width="166" height="68" rx="7" fill="#FFFDF8" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="1029" y="434" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#25435A">3. Ferment. + pressage</text>
+  <text x="1029" y="451" text-anchor="middle" class="sans" font-size="10.4" fill="#2D241C">24–72 h + couleuvre</text>
+  <text x="1029" y="465" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#7D2919">Évacuer le jus toxique !</text>
+  <text x="1029" y="478" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">(jamais boire cru)</text>
+
+  <!-- Extra tropical safety strip (Taro + Chlordecone) -->
+  <rect x="764" y="494" width="348" height="66" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="776" y="512" class="sans" font-size="10.8" fill="#2D241C"><tspan font-weight="700" fill="#7D2919">• Manioc doux (&lt; 50 mg/kg) :</tspan> épluchage épais + bouilli à cœur (jamais cru)</text>
+  <text x="776" y="530" class="sans" font-size="10.8" fill="#2D241C"><tspan font-weight="700" fill="#7A4F10">• Taro / dachine :</tspan> cuisson à cœur obligatoire (oxalates irritants)</text>
+  <text x="776" y="548" class="sans" font-size="10.8" fill="#2D241C"><tspan font-weight="700" fill="#25435A">• Antilles (chlordécone) :</tspan> test JAFA gratuit → racines hors-sol si pollué</text>
+</svg>
+</body>
+</html>

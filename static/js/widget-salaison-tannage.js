@@ -165,7 +165,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Salaison, légalité &amp; tannage • Chapitre 25.8</p>
+        <p class="lab-kicker">Salaison, légalité &amp; tannage • Chapitre 23.3</p>
         <h3>Calculateur de salaison sèche (sel, perte de poids, Aw), abattage légal &amp; tannage</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

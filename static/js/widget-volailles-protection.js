@@ -215,7 +215,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Basse-cour diversifiée &amp; protection • Chapitre 25.11</p>
+        <p class="lab-kicker">Basse-cour diversifiée &amp; protection • Chapitre 21.4</p>
         <h3>Sélecteur de volailles rustiques &amp; évaluateur de chien de travail</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

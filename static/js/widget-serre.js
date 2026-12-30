@@ -119,7 +119,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur serre froide • Chapitre 14.2</p>
+          <p class="lab-kicker">Simulateur serre froide • Chapitre 13.2</p>
           <h3>Pilotez l'aération, l'ombrage et la double couverture (${solved.size}/${SCENARIOS.length} validé${solved.size > 1 ? "s" : ""})</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">

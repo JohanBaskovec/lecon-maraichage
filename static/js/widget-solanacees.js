@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-solanacees",
   exerciseId: "atelier-solanacees",
-  kicker: "Atelier Solanacées • Chapitre 13.1",
+  kicker: "Atelier Solanacées • Chapitre 10.1",
   heading: "5 décisions clés sur tomates, poivrons, aubergines & pommes de terre",
   tablistLabel: "Choisir une décision sur les Solanacées",
   tabPrefix: "Cas",

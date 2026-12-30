@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 576px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 576px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="576">
+<svg viewBox="0 0 1140 576" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="soil-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9B7B58"/>
+      <stop offset="100%" stop-color="#6F5338"/>
+    </linearGradient>
+    <linearGradient id="bulb-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E9BE6B"/>
+      <stop offset="60%" stop-color="#C88B38"/>
+      <stop offset="100%" stop-color="#996120"/>
+    </linearGradient>
+    <linearGradient id="garlic-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="65%" stop-color="#EDE2D0"/>
+      <stop offset="100%" stop-color="#C6A89D"/>
+    </linearGradient>
+    <pattern id="mesh08" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M 6 0 L 0 0 0 6" fill="none" stroke="#3B5F7A" stroke-width="0.65" opacity="0.52"/>
+    </pattern>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="576" fill="url(#paper-bg)"/>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 1 (TOP-LEFT): PHOTOPÉRIODE > 14 H & BULBAISON OIGNON              -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="14" width="566" height="270" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Photopériode &gt; 14 h : horloge de bulbaison (oignon)</text>
+
+  <!-- Chart area: x=68..410, y=56..234 -->
+  <!-- Shaded bulbaison zone above 14h (y=56..118) -->
+  <rect x="68" y="56" width="342" height="62" fill="#FAF0D9" opacity="0.72"/>
+  <text x="239" y="72" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#7A4F10">ZONE DE BULBAISON (&gt; 14 h · arrêt nouvelles feuilles)</text>
+
+  <!-- Gridlines -->
+  <g stroke="#E6DEC8" stroke-width="1">
+    <line x1="68" y1="86" x2="410" y2="86"/>
+    <line x1="68" y1="150" x2="410" y2="150"/>
+    <line x1="68" y1="182" x2="410" y2="182"/>
+    <line x1="68" y1="214" x2="410" y2="214"/>
+  </g>
+  <!-- 14h threshold dashed line -->
+  <line x1="68" y1="118" x2="410" y2="118" stroke="#B67A22" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- Axes -->
+  <line x1="68" y1="54" x2="68" y2="234" stroke="#5D4F42" stroke-width="1.6"/>
+  <line x1="68" y1="234" x2="414" y2="234" stroke="#5D4F42" stroke-width="1.6"/>
+
+  <!-- Y axis labels -->
+  <text x="61" y="90" text-anchor="end" class="sans" font-size="11" fill="#5D4F42">15 h</text>
+  <text x="61" y="122" text-anchor="end" class="sans" font-size="11.5" font-weight="700" fill="#B67A22">14 h</text>
+  <text x="61" y="154" text-anchor="end" class="sans" font-size="11" fill="#5D4F42">13 h</text>
+  <text x="61" y="186" text-anchor="end" class="sans" font-size="11" fill="#5D4F42">12 h</text>
+  <text x="61" y="218" text-anchor="end" class="sans" font-size="11" fill="#5D4F42">11 h</text>
+
+  <!-- X axis month ticks & labels (Fév=82, Mar=128, Avr=174, Mai=220, Juin=266, Juil=312, Août=358, Sep=400) -->
+  <g class="sans" font-size="11" fill="#5D4F42" text-anchor="middle">
+    <text x="84" y="250">Fév</text>
+    <text x="130" y="250">Mar</text>
+    <text x="176" y="250">Avr</text>
+    <text x="222" y="250">Mai</text>
+    <text x="268" y="250" font-weight="700" fill="#7A4F10">21 juin</text>
+    <text x="314" y="250">Juil</text>
+    <text x="360" y="250">Août</text>
+    <text x="402" y="250">Sep</text>
+  </g>
+  <!-- Solstice vertical marker -->
+  <line x1="268" y1="68" x2="268" y2="234" stroke="#B67A22" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+  <!-- Daylight photoperiod curve (~46°N) -->
+  <path d="M 80 226 C 118 206, 152 174, 198 134 C 224 106, 246 78, 268 78 C 290 78, 314 104, 344 138 C 368 166, 386 190, 404 206"
+        fill="none" stroke="#B67A22" stroke-width="3"/>
+
+  <!-- Threshold intersection point (early May ~14h) -->
+  <circle cx="209" cy="118" r="5" fill="#B67A22" stroke="#FFFDF8" stroke-width="1.5"/>
+
+  <!-- Early sowing growth bar (Fév -> Juin = 10-12 leaves) -->
+  <line x1="84" y1="205" x2="264" y2="205" stroke="#2F5938" stroke-width="3.2" marker-end="url(#arr-green)"/>
+  <circle cx="84" cy="205" r="4" fill="#2F5938"/>
+  <rect x="86" y="185" width="144" height="17" rx="4" fill="#EDF3EC"/>
+  <text x="158" y="197" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#26482B">Semis fév. → 10–12 feuilles</text>
+
+  <!-- Late sowing growth bar (fin avril -> Juin = 3-4 leaves) -->
+  <line x1="184" y1="224" x2="264" y2="224" stroke="#A63F2B" stroke-width="2.6" marker-end="url(#arr-terra)"/>
+  <circle cx="184" cy="224" r="3.6" fill="#A63F2B"/>
+  <rect x="190" y="209" width="128" height="13" rx="3" fill="#F7E9E5"/>
+  <text x="254" y="219" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#7D2919">Semis fin avr. → 3–4 f.</text>
+
+  <!-- Right comparison silhouettes of resulting bulbs (x=422..568) -->
+  <rect x="424" y="54" width="144" height="106" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <!-- Large onion vector -->
+  <g transform="translate(462,126)">
+    <path d="M -5 -26 Q -12 -52 -16 -60 M 0 -28 Q 0 -56 2 -64 M 5 -26 Q 12 -52 17 -58" fill="none" stroke="#2F5938" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="0" cy="0" rx="22" ry="19" fill="url(#bulb-gold)" stroke="#6B4316" stroke-width="1.4"/>
+    <path d="M -9 -17 Q -4 0 -9 17 M 0 -19 L 0 19 M 9 -17 Q 4 0 9 17" fill="none" stroke="#7A4F10" stroke-width="0.9" opacity="0.55"/>
+    <path d="M -5 19 L -7 26 M 0 19 L 0 27 M 5 19 L 7 26" stroke="#8C7A64" stroke-width="1.1"/>
+  </g>
+  <text x="526" y="88" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#26482B">180–250 g</text>
+  <text x="526" y="106" text-anchor="middle" class="sans" font-size="11.2" fill="#2F5938">10–12 tuniques</text>
+  <text x="526" y="122" text-anchor="middle" class="sans" font-size="11" fill="#5D4F42">Multi-semis</text>
+  <text x="526" y="137" text-anchor="middle" class="sans" font-size="11" fill="#5D4F42">4–6 gr./motte</text>
+
+  <rect x="424" y="170" width="144" height="80" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <!-- Small onion vector -->
+  <g transform="translate(462,222)">
+    <path d="M -3 -12 Q -6 -28 -8 -34 M 2 -12 Q 5 -28 8 -33" fill="none" stroke="#5A7A4B" stroke-width="1.7" stroke-linecap="round"/>
+    <ellipse cx="0" cy="0" rx="11" ry="9.5" fill="url(#bulb-gold)" stroke="#6B4316" stroke-width="1.2"/>
+    <path d="M -3 9.5 L -4 14 M 0 9.5 L 0 15 M 3 9.5 L 4 14" stroke="#8C7A64" stroke-width="1"/>
+  </g>
+  <text x="524" y="198" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7D2919">40–60 g ✗</text>
+  <text x="524" y="216" text-anchor="middle" class="sans" font-size="11" fill="#7D2919">Bulbe minuscule</text>
+  <text x="524" y="232" text-anchor="middle" class="sans" font-size="10.8" fill="#5D4F42">(semis trop tardif)</text>
+
+  <text x="297" y="272" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#5D4F42">Chaque feuille formée avant le 21 juin devient une tunique charnue du bulbe</text>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 2 (TOP-RIGHT): CALIBRAGE BULBILLE 10–16 MM VS > 18 MM             -->
+  <!-- ======================================================================= -->
+  <rect x="594" y="14" width="532" height="270" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="612" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">2. Calibrage des bulbilles : garde vs vernalisation</text>
+
+  <!-- Left zone: 10–16 mm GOOD -->
+  <rect x="612" y="52" width="242" height="172" rx="9" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="733" y="73" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">✓ Calibre 10–16 mm</text>
+
+  <!-- Small bulbille + caliper dimension -->
+  <g transform="translate(662,130)">
+    <path d="M 0 -22 C 8 -14, 13 -4, 13 6 C 13 15, 7 20, 0 20 C -7 20, -13 15, -13 6 C -13 -4, -8 -14, 0 -22 Z" fill="url(#bulb-gold)" stroke="#6B4316" stroke-width="1.4"/>
+    <path d="M -4 -12 Q -2 4 -4 18 M 4 -12 Q 2 4 4 18" fill="none" stroke="#7A4F10" stroke-width="0.8" opacity="0.6"/>
+    <!-- Caliper ruler below -->
+    <line x1="-13" y1="29" x2="13" y2="29" stroke="#2F5938" stroke-width="1.6"/>
+    <line x1="-13" y1="23" x2="-13" y2="35" stroke="#2F5938" stroke-width="1.6"/>
+    <line x1="13" y1="23" x2="13" y2="35" stroke="#2F5938" stroke-width="1.6"/>
+    <text x="0" y="48" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#26482B">Ø 10–16 mm</text>
+  </g>
+
+  <!-- Arrow to healthy bulb -->
+  <line x1="690" y1="134" x2="736" y2="134" stroke="#2F5938" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <text x="713" y="124" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#2F5938">Pas de</text>
+  <text x="713" y="149" text-anchor="middle" class="sans" font-size="10.2" fill="#2F5938">montaison</text>
+
+  <!-- Healthy storage bulb -->
+  <g transform="translate(794,142)">
+    <path d="M -4 -20 Q -9 -40 -12 -46 M 0 -22 L 1 -50 M 4 -20 Q 10 -38 13 -44" fill="none" stroke="#2F5938" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="0" cy="0" rx="23" ry="19" fill="url(#bulb-gold)" stroke="#6B4316" stroke-width="1.4"/>
+    <text x="0" y="34" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#26482B">Bulbe de garde</text>
+    <text x="0" y="48" text-anchor="middle" class="sans" font-size="10.8" fill="#5D4F42">5–7 mois · collet fin</text>
+  </g>
+
+  <!-- Right zone: > 18 mm VERNALIZATION -->
+  <rect x="866" y="52" width="244" height="172" rx="9" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="988" y="73" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7D2919">✗ Calibre &gt; 18–20 mm</text>
+
+  <!-- Oversized bulbille + caliper -->
+  <g transform="translate(914,128)">
+    <path d="M 0 -29 C 12 -18, 20 -5, 20 8 C 20 20, 11 26, 0 26 C -11 26, -20 20, -20 8 C -20 -5, -12 -18, 0 -29 Z" fill="url(#bulb-gold)" stroke="#7D2919" stroke-width="1.6"/>
+    <path d="M -7 -16 Q -3 5 -7 23 M 0 -24 L 0 25 M 7 -16 Q 3 5 7 23" fill="none" stroke="#7A4F10" stroke-width="0.9" opacity="0.6"/>
+    <!-- Caliper ruler -->
+    <line x1="-20" y1="34" x2="20" y2="34" stroke="#A63F2B" stroke-width="1.6"/>
+    <line x1="-20" y1="28" x2="-20" y2="40" stroke="#A63F2B" stroke-width="1.6"/>
+    <line x1="20" y1="28" x2="20" y2="40" stroke="#A63F2B" stroke-width="1.6"/>
+    <text x="0" y="53" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#7D2919">Ø &gt; 18 mm</text>
+  </g>
+
+  <!-- Cold vernalisation arrow -->
+  <line x1="946" y1="134" x2="996" y2="134" stroke="#3B5F7A" stroke-width="2.2" marker-end="url(#arr-slate)"/>
+  <rect x="945" y="106" width="50" height="20" rx="4" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1"/>
+  <text x="970" y="120" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#25435A">2–10 °C</text>
+  <text x="970" y="150" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#7D2919">Vernalisé !</text>
+
+  <!-- Bolting onion with flower umbel -->
+  <g transform="translate(1048,144)">
+    <!-- Rigid hollow stalk -->
+    <path d="M -3 -12 L -2 -56 L 2 -56 L 3 -12 Z" fill="#6E8F58" stroke="#2F5938" stroke-width="1.1"/>
+    <!-- Spherical flower umbel -->
+    <circle cx="0" cy="-60" r="11" fill="#F6EFE1" stroke="#A63F2B" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+    <circle cx="0" cy="-60" r="5" fill="#E6B8A8"/>
+    <!-- Hollowed split bulb -->
+    <ellipse cx="0" cy="0" rx="18" ry="15" fill="url(#bulb-gold)" stroke="#7D2919" stroke-width="1.3"/>
+    <line x1="0" y1="-14" x2="0" y2="14" stroke="#7D2919" stroke-width="2.4"/>
+    <text x="0" y="31" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7D2919">Hampe dure</text>
+    <text x="0" y="45" text-anchor="middle" class="sans" font-size="10.6" fill="#5D4F42">Garde impossible</text>
+  </g>
+
+  <!-- Bottom rule bar in Panel 2 -->
+  <rect x="612" y="234" width="498" height="38" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="861" y="250" text-anchor="middle" class="sans" font-size="11.2" fill="#2D241C"><tspan font-weight="700" fill="#7A4F10">Astuce pro :</tspan> consommer les gros bulbilles (&gt; 18 mm) en frais de mai</text>
+  <text x="861" y="265" text-anchor="middle" class="sans" font-size="10.8" fill="#5D4F42">ou privilégier le <tspan font-weight="700" fill="#26482B">multi-semis en mini-mottes</tspan> (&lt; 1 % de montaison)</text>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 3 (BOTTOM-LEFT): COUPE FILET 0,8 MM SANS CONTACT ANTI-PHYTOMYZA   -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="296" width="566" height="266" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="320" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">3. Filet anti-mineuse (0,8 mm) : zéro contact sur le feuillage</text>
+
+  <!-- Soil cutaway -->
+  <rect x="28" y="468" width="352" height="54" rx="4" fill="url(#soil-grad)"/>
+  <line x1="28" y1="468" x2="380" y2="468" stroke="#4D3724" stroke-width="2"/>
+  <!-- 80 cm raised bed profile -->
+  <path d="M 88 468 L 100 452 L 308 452 L 320 468 Z" fill="#8B6B4A" stroke="#4D3724" stroke-width="1.5"/>
+
+  <!-- 3 rows of leeks planted deep in V-furrows -->
+  <g id="leek-row">
+    <!-- Leek 1 -->
+    <g transform="translate(144,452)">
+      <rect x="-5" y="-12" width="10" height="32" rx="3" fill="#F6F1E6" stroke="#8C7A64" stroke-width="1"/>
+      <path d="M -4 -12 Q -14 -42 -22 -52 M -2 -12 Q -6 -48 -10 -62 M 2 -12 Q 6 -50 11 -62 M 4 -12 Q 16 -40 24 -50" fill="none" stroke="#2F5938" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M -4 20 L -7 29 M 0 20 L 0 31 M 4 20 L 7 29" stroke="#D8CBB8" stroke-width="1.1"/>
+    </g>
+    <!-- Leek 2 -->
+    <g transform="translate(204,452)">
+      <rect x="-5" y="-12" width="10" height="32" rx="3" fill="#F6F1E6" stroke="#8C7A64" stroke-width="1"/>
+      <path d="M -4 -12 Q -15 -42 -23 -53 M -1 -12 Q -6 -48 -9 -64 M 2 -12 Q 6 -48 10 -63 M 4 -12 Q 15 -40 23 -51" fill="none" stroke="#2F5938" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M -4 20 L -7 29 M 0 20 L 0 31 M 4 20 L 7 29" stroke="#D8CBB8" stroke-width="1.1"/>
+    </g>
+    <!-- Leek 3 -->
+    <g transform="translate(264,452)">
+      <rect x="-5" y="-12" width="10" height="32" rx="3" fill="#F6F1E6" stroke="#8C7A64" stroke-width="1"/>
+      <path d="M -4 -12 Q -14 -42 -22 -52 M -2 -12 Q -5 -48 -9 -62 M 2 -12 Q 7 -48 11 -62 M 4 -12 Q 15 -40 23 -50" fill="none" stroke="#2F5938" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M -4 20 L -7 29 M 0 20 L 0 31 M 4 20 L 7 29" stroke="#D8CBB8" stroke-width="1.1"/>
+    </g>
+  </g>
+
+  <!-- High hoop arch (70-90 cm) + taut 0.8 mm mesh net -->
+  <path d="M 74 468 C 74 342, 334 342, 334 468" fill="url(#mesh08)" stroke="#3B5F7A" stroke-width="3"/>
+  <path d="M 80 468 C 80 350, 328 350, 328 468" fill="none" stroke="#7A8690" stroke-width="2.2" stroke-dasharray="5 3"/>
+
+  <!-- Sandbags / weights hermetically sealing both sides -->
+  <rect x="46" y="456" width="32" height="12" rx="5" fill="#B67A22" stroke="#6B4316" stroke-width="1.2"/>
+  <rect x="330" y="456" width="32" height="12" rx="5" fill="#B67A22" stroke="#6B4316" stroke-width="1.2"/>
+  <text x="62" y="485" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FAF7F0">Lest</text>
+  <text x="346" y="485" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FAF7F0">Lest</text>
+
+  <!-- Vertical clearance double-arrow between leaf tips (y=388) and mesh arch (y=346) -->
+  <line x1="204" y1="350" x2="204" y2="386" stroke="#2F5938" stroke-width="2.2" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+  <rect x="114" y="325" width="180" height="22" rx="5" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="204" y="340" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#26482B">✓ Espace libre (zéro contact)</text>
+
+  <!-- Height ruler left of arch (70–90 cm) -->
+  <line x1="48" y1="346" x2="48" y2="466" stroke="#3B5F7A" stroke-width="1.5"/>
+  <line x1="43" y1="346" x2="53" y2="346" stroke="#3B5F7A" stroke-width="1.5"/>
+  <line x1="43" y1="466" x2="53" y2="466" stroke="#3B5F7A" stroke-width="1.5"/>
+  <rect x="28" y="392" width="44" height="28" rx="4" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1"/>
+  <text x="50" y="405" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#25435A">70–90</text>
+  <text x="50" y="416" text-anchor="middle" class="sans" font-size="10" fill="#25435A">cm</text>
+
+  <!-- Bed width ruler inside soil -->
+  <line x1="100" y1="504" x2="308" y2="504" stroke="#FAF7F0" stroke-width="1.6"/>
+  <line x1="100" y1="498" x2="100" y2="510" stroke="#FAF7F0" stroke-width="1.6"/>
+  <line x1="308" y1="498" x2="308" y2="510" stroke="#FAF7F0" stroke-width="1.6"/>
+  <text x="204" y="500" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#FAF7F0">Planche 80 cm · 3 rangs · filet ≥ 2,20 m</text>
+
+  <!-- Right inset of Panel 3: DANGER contact + Phytomyza fly + 2 flights -->
+  <rect x="394" y="334" width="172" height="128" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="480" y="352" text-anchor="middle" class="serif" font-size="12.8" font-weight="700" fill="#7D2919">✗ Contact = ponte !</text>
+  <!-- Zoom of mesh touched by leaf + fly ovipositing -->
+  <line x1="406" y1="384" x2="554" y2="384" stroke="#3B5F7A" stroke-width="2" stroke-dasharray="5 3"/>
+  <path d="M 434 424 Q 468 394 480 385 Q 492 394 526 424 Z" fill="#4F7D57" stroke="#2F5938" stroke-width="1.4"/>
+  <!-- Stylized Phytomyza fly sitting on mesh -->
+  <g transform="translate(480,374)">
+    <ellipse cx="0" cy="0" rx="9" ry="4.5" fill="#2D241C"/>
+    <ellipse cx="-6" cy="-5" rx="7" ry="3" transform="rotate(-24 -6 -5)" fill="#DCE7EE" stroke="#3B5F7A" stroke-width="0.9" opacity="0.85"/>
+    <ellipse cx="6" cy="-5" rx="7" ry="3" transform="rotate(24 6 -5)" fill="#DCE7EE" stroke="#3B5F7A" stroke-width="0.9" opacity="0.85"/>
+    <line x1="0" y1="4" x2="0" y2="14" stroke="#A63F2B" stroke-width="1.8"/>
+    <!-- Dotted white puncture line on leaf -->
+    <circle cx="-11" cy="28" r="1.8" fill="#FFFDF8"/>
+    <circle cx="-4" cy="23" r="1.8" fill="#FFFDF8"/>
+    <circle cx="3" cy="21" r="1.8" fill="#FFFDF8"/>
+    <circle cx="10" cy="26" r="1.8" fill="#FFFDF8"/>
+  </g>
+  <text x="480" y="439" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" font-style="italic" fill="#7D2919">Phytomyza gymnostoma</text>
+  <text x="480" y="454" text-anchor="middle" class="sans" font-size="10" fill="#2D241C">Piqûres en pointillés → pupes</text>
+
+  <!-- 2 flights timeline badge -->
+  <rect x="394" y="472" width="172" height="50" rx="7" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.2"/>
+  <text x="480" y="490" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#25435A">2 vols (aucun curatif !)</text>
+  <text x="480" y="505" text-anchor="middle" class="sans" font-size="10.6" fill="#2D241C">1. Mars–mai (pépinière)</text>
+  <text x="480" y="518" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#7D2919">2. Fin août → fin nov.</text>
+
+  <text x="297" y="548" text-anchor="middle" class="sans" font-size="11.5" fill="#5D4F42"><tspan font-weight="700" fill="#2D241C">Maille 0,8 mm</tspan> stoppe mineuse + teigne · Thrips passe → fraîcheur &amp; bassinages matinaux</text>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 4 (BOTTOM-RIGHT): BARÈME STOCKAGE OPPOSÉ OIGNON VS AIL            -->
+  <!-- ======================================================================= -->
+  <rect x="594" y="296" width="532" height="266" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="612" y="320" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">4. Paradoxe thermique de stockage : oignon ≠ ail</text>
+
+  <!-- Shared Temperature Ruler (-2 °C to 22 °C) mapped x = 716 .. 1100 (16 px per °C; 0 °C = 748) -->
+  <!-- Ticks at -2, 0, 4, 10, 15, 18, 22 -->
+  <g stroke="#8C7A64" stroke-width="1.2">
+    <line x1="716" y1="340" x2="1100" y2="340"/>
+    <line x1="748" y1="335" x2="748" y2="496" stroke-dasharray="3 3" opacity="0.5"/>
+    <line x1="812" y1="335" x2="812" y2="496" stroke-dasharray="3 3" opacity="0.5"/>
+    <line x1="908" y1="335" x2="908" y2="496" stroke-dasharray="3 3" opacity="0.5"/>
+    <line x1="988" y1="335" x2="988" y2="496" stroke-dasharray="3 3" opacity="0.5"/>
+    <line x1="1036" y1="335" x2="1036" y2="496" stroke-dasharray="3 3" opacity="0.5"/>
+  </g>
+  <g class="sans" font-size="11" font-weight="700" fill="#5D4F42" text-anchor="middle">
+    <text x="748" y="333">0 °C</text>
+    <text x="812" y="333">4 °C</text>
+    <text x="908" y="333">10 °C</text>
+    <text x="988" y="333">15 °C</text>
+    <text x="1036" y="333">18 °C</text>
+    <text x="1096" y="333">22 °C</text>
+  </g>
+
+  <!-- TRACK 1: OIGNON & ÉCHALOTE (y=354..414) -->
+  <g transform="translate(658,384)">
+    <ellipse cx="0" cy="0" rx="14" ry="12" fill="url(#bulb-gold)" stroke="#6B4316" stroke-width="1.3"/>
+    <text x="0" y="25" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#2D241C">Oignon &amp;</text>
+    <text x="0" y="38" text-anchor="middle" class="sans" font-size="11" fill="#5D4F42">échalote</text>
+  </g>
+  <!-- Background neutral track -->
+  <rect x="716" y="356" width="384" height="52" rx="6" fill="#F2ECE0" stroke="#D5CAB7" stroke-width="1"/>
+  <!-- Freeze zone <0 -->
+  <rect x="716" y="356" width="32" height="52" rx="6" fill="#D4E2EC"/>
+  <text x="732" y="386" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#25435A">Gel</text>
+  <!-- OPTIMAL 0–4 °C (x=748..812) -->
+  <rect x="748" y="356" width="64" height="52" rx="5" fill="#2F5938"/>
+  <text x="780" y="378" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFF">✓ OPTI</text>
+  <text x="780" y="395" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#E3EFE4">0–4 °C</text>
+  <!-- DANGER GERMINATION 10–15 °C (x=908..988) -->
+  <rect x="908" y="356" width="80" height="52" rx="5" fill="#A63F2B"/>
+  <text x="948" y="378" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF">✗ GERME</text>
+  <text x="948" y="395" text-anchor="middle" class="sans" font-size="10.8" fill="#FCE9E5">10–15 °C</text>
+  <!-- Note right of onion track -->
+  <text x="1044" y="378" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#26482B">65–70 % HR</text>
+  <text x="1044" y="394" text-anchor="middle" class="sans" font-size="10.5" fill="#5D4F42">Garde 6–9 mois</text>
+
+  <!-- TRACK 2: AIL (y=438..498) -->
+  <g transform="translate(658,466)">
+    <!-- Garlic bulb silhouette -->
+    <path d="M 0 -14 C 10 -10, 15 -2, 14 7 C 13 13, 6 15, 0 15 C -6 15, -13 13, -14 7 C -15 -2, -10 -10, 0 -14 Z" fill="url(#garlic-grad)" stroke="#7A6558" stroke-width="1.3"/>
+    <path d="M -5 -10 Q -6 2 -4 14 M 5 -10 Q 6 2 4 14" fill="none" stroke="#9B8678" stroke-width="0.9"/>
+    <text x="0" y="28" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#2D241C">Ail</text>
+    <text x="0" y="40" text-anchor="middle" class="sans" font-size="10.5" fill="#5D4F42">(blanc/rose)</text>
+  </g>
+  <!-- Background neutral track -->
+  <rect x="716" y="438" width="384" height="52" rx="6" fill="#F2ECE0" stroke="#D5CAB7" stroke-width="1"/>
+  <!-- Pro cold room -1..0 °C -->
+  <rect x="726" y="438" width="22" height="52" rx="4" fill="#3B5F7A"/>
+  <text x="737" y="468" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="#FFF">Pro</text>
+  <!-- DANGER GERMINATION 4–10 °C (x=812..908) -->
+  <rect x="812" y="438" width="96" height="52" rx="5" fill="#A63F2B"/>
+  <text x="860" y="460" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF">✗ GERME !</text>
+  <text x="860" y="477" text-anchor="middle" class="sans" font-size="10.8" fill="#FCE9E5">4–10 °C (froid)</text>
+  <!-- OPTIMAL 15–18 °C (x=988..1036) -->
+  <rect x="988" y="438" width="60" height="52" rx="5" fill="#2F5938"/>
+  <text x="1018" y="460" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#FFF">✓ OPTI</text>
+  <text x="1018" y="477" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#E3EFE4">15–18 °C</text>
+  <!-- Note right of garlic track -->
+  <text x="1074" y="460" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#26482B">Sec</text>
+  <text x="1074" y="474" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">8–10 m.</text>
+  <text x="1074" y="486" text-anchor="middle" class="sans" font-size="9.5" fill="#5D4F42">(rose)</text>
+
+  <!-- Inversion label cleanly centered in middle gap -->
+  <rect x="822" y="414" width="174" height="18" rx="4" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1"/>
+  <text x="909" y="427" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#7D2919">⚠ Ne jamais stocker ensemble !</text>
+
+  <!-- Bottom curing strip -->
+  <rect x="612" y="512" width="498" height="38" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="861" y="528" text-anchor="middle" class="sans" font-size="11" fill="#2D241C"><tspan font-weight="700" fill="#7A4F10">Curing obligatoire :</tspan> sevrage 3 sem. → tombaison naturelle → <tspan font-weight="700">10–15 j à l'ombre ventilée</tspan></text>
+  <text x="861" y="543" text-anchor="middle" class="sans" font-size="10.5" fill="#5D4F42">Claies ajourées à 20–25 °C · fin quand les tuniques crissent et le collet pincé est sec et scellé</text>
+</svg>
+</body>
+</html>

@@ -145,7 +145,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Plomberie &amp; hydraulique • Chapitre 30.2</p>
+        <p class="lab-kicker">Plomberie &amp; hydraulique • Chapitre 34.3</p>
         <h3>Assistant tuyaux, correspondance des filetages &amp; réglage de surpresseur</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

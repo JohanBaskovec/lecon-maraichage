@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 22.5 — Conduite du rucher : récolte, extraction, cire & frelon asiatique"
+intro = "Huit questions pratiques sur la visite de printemps, le réfractomètre et l'extraction du miel, la cire d'opercules, la lutte sélective contre le frelon asiatique, la loque américaine et la préparation d'hivernage."
+
+[[questions]]
+id = "ruch-q1"
+kind = "choice"
+image = "rucher-extraction-miel-cire.webp"
+prompt = "Sur cette planche de conduite annuelle et de miellerie, quel dispositif grillagé fixé devant l'entrée de la ruche Dadant (mailles exactes de 5,5–6 mm) protège les butineuses du vol stationnaire paralysant du frelon asiatique d'août à novembre ?"
+options = [
+  "Un piège bouteille en plastique rempli de sirop pur",
+  "Une muselière d'entrée grillagée (maille 5,5–6 mm) laissant décoller les abeilles librement tout en tenant les frelons à distance",
+  "Un réducteur d'entrée hermétique bloquant complètement les sorties pendant 3 mois",
+  "Une grille à reine de 4,2 mm posée verticalement à la sortie du toit"
+]
+correct_index = 1
+explanation = "La muselière grillagée (maille 5,5–6 mm) éloigne les frelons asiatiques de la planche d'envol et permet aux butineuses d'entrer et sortir par toutes les faces de la cage, levant aussitôt le stress de paralysie qui empêchait la ponte des abeilles d'hiver."
+
+[[questions]]
+id = "ruch-q2"
+kind = "choice"
+prompt = "Quels sont les DEUX critères de maturité indispensables à vérifier avant d'extraire des cadres de hausse afin d'éviter la fermentation du miel en pot ?"
+options = [
+  "Des cadres operculés à 25 % et un taux d'humidité supérieur à 22 %",
+  "Une odeur de fumée froide et une température extérieure inférieure à 10 °C",
+  "Une operculation d'au moins 75–80 % des alvéoles ET une mesure au réfractomètre inférieure à 18 % d'humidité",
+  "La présence de couvain dans la hausse et un séchage au four à 80 °C"
+]
+correct_index = 2
+explanation = "Un miel dépassant 18,5–19 % d'humidité risque de fermenter sous l'action des levures osmophiles (Zygosaccharomyces), produisant alcool et CO₂. Le double contrôle — ≥ 75–80 % d'operculation ET < 18 % au réfractomètre — est la règle d'or d'une miellerie propre."
+
+[[questions]]
+id = "ruch-q3"
+kind = "choice"
+prompt = "Quelle source de cire du rucher est la plus pure pour le gaufrage en circuit fermé, les baumes ou l'entretien des outils, et quel appareil permet de la fondre sans électricité ?"
+options = [
+  "La cire d'opercules de hausses (fraîchement bâtie, quasi exempte de résidus lipophiles), fondue entre 62 et 65 °C dans un cérificateur solaire",
+  "Les très vieux cadres noirs du corps de ruche fondus directement dans une casserole sur flamme vive à 150 °C",
+  "La propolis raclée sur le plancher fondue à l'eau calcaire bouillante",
+  "Les débris de cire mélangés au miel non mûr en fin d'hiver"
+]
+correct_index = 0
+explanation = "Contrairement aux vieux cadres de corps qui accumulent pesticides et acaricides lipophiles, la cire d'opercules (~10–15 g/kg de miel) est la plus pure du rucher. Le cérificateur solaire (70–95 °C l'été) la fond proprement sans électricité ni danger d'incendie (jamais de cire sur flamme vive !)."
+
+[[questions]]
+id = "ruch-q4"
+kind = "choice"
+prompt = "Lors d'une visite de contrôle du couvain, vous observez des opercules affaissés, sombres et percés, une odeur de colle forte, et le test de l'allumette étire un filament brun gluant de 2 à 4 cm. Quel est le diagnostic et l'action légale immédiate ?"
+options = [
+  "Simple couvain refroidi : il suffit de permuter ces cadres avec une ruche forte voisine",
+  "Loque américaine (Paenibacillus larvae) — danger sanitaire de catégorie 1 à DÉCLARATION OBLIGATOIRE immédiate à la DDPP et au GDSA, fermeture contre le pillage et zéro échange de cadres !",
+  "Loque européenne bénigne à traiter aussitôt avec des antibiotiques dans du sirop",
+  "Couvain bourdonneux normal de fin de printemps"
+]
+correct_index = 1
+explanation = "Le filament gluant brun-café > 2 cm au test de l'allumette et l'odeur de colle signent la loque américaine (spores viables > 40 ans). C'est un danger sanitaire de catégorie 1 à déclaration obligatoire (DDPP/GDSA) ; les antibiotiques sont interdits en UE et il ne faut jamais échanger de cadres entre ruches."
+
+[[questions]]
+id = "ruch-q5"
+kind = "choice"
+prompt = "En lutte raisonnée contre le frelon asiatique (Vespa velutina), pourquoi bannit-on les pièges bouteilles sucrés et comment calibre-t-on un piégeage de printemps réellement sélectif ?"
+options = [
+  "Parce que les bouteilles attirent uniquement les souris ; il faut piéger de juillet à décembre avec du miel pur",
+  "Parce que le frelon asiatique ne consomme aucun sucre au printemps",
+  "Parce qu'il suffit de détruire soi-même les nids secondaires à l'échelle sans protection",
+  "Parce que les bouteilles sucrées tuent 95–99 % d'insectes utiles ; on utilise uniquement des pièges sélectifs calibrés (entrée 5–6 mm + grilles d'évasion 4 mm, appât bière/vin blanc/sirop sans noyade) de mars à mai uniquement"
+]
+correct_index = 3
+explanation = "Les pièges bouteilles non sélectifs massacrent 95–99 % de pollinisateurs et auxiliaires (dont le précieux frelon européen Vespa crabro). Le piégeage sélectif calibré (5–6 mm en entrée, 4 mm en sortie) se limite strictement de mars à mai, relayé dès fin juillet par les muselières (5,5–6 mm) et le signalement des nids."
+
+[[questions]]
+id = "ruch-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Si la pesée d'une ruche Dadant 10 cadres en novembre montre un déficit de réserves hivernales (< 15 kg de miel net), il faut distribuer du sirop liquide 50/50 pour aider la grappe à passer l'hiver."
+answer = false
+explanation = "Faux ! Dès novembre et tout l'hiver, on ne donne JAMAIS de sirop liquide : les abeilles ne peuvent ni l'évaporer ni sortir se vider, ce qui provoque condensation mortelle et dysenterie. Seul un pain de pâte candi solide posé au-dessus de la grappe convient en hiver (le sirop lourd 70/30 se donne uniquement en septembre au-dessus de 12–15 °C)."
+
+[[questions]]
+id = "ruch-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Lors de la préparation d'hivernage, isoler le toit de la ruche (ex. 30 mm de liège ou fibre de bois) sert surtout à empêcher la condensation froide de dégouliner sur la grappe d'abeilles."
+answer = true
+explanation = "Vrai ! Une colonie bien nourrie et saine résiste aisément à −15 °C au sec, mais périt rapidement sous l'humidité froide qui condense contre une tôle glacée et retombe sur la grappe. Un isolant sous le toit + une pente de 2–3 % vers l'avant règlent ce problème."
+
+[[questions]]
+id = "ruch-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés d'une récolte et mise en pots propre en miellerie :"
+steps = [
+  "Vérifier ≥ 75–80 % d'operculation et < 18 % d'humidité au réfractomètre, puis poser un chasse-abeilles 24–48 h avant de retirer la hausse",
+  "Désoperculer les cadres (couteau/herse) et extraire le miel à l'extracteur centrifuge (vitesse progressive, cadres équilibrés)",
+  "Filtrer aussitôt le miel sur un double tamis inox (maille grossière + maille fine 400–600 µm)",
+  "Laisser reposer 5 à 10 jours en maturateur inox à 20–25 °C, écumer les bulles/cires en surface, puis mettre en pots secs par le robinet bas"
+]
+explanation = "Contrôle maturité + chasse-abeilles → désoperculation + extraction centrifuge → double tamisage inox → maturation 5–10 j + écumage + mise en pots propre !"

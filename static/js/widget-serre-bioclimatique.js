@@ -212,7 +212,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Thermique &amp; architecture solaire • Chapitre 14.5</p>
+        <p class="lab-kicker">Thermique &amp; architecture solaire • Chapitre 13.4</p>
         <h3>Calculateur de serre bioclimatique : angle solaire, pertes W/K, masse &amp; verdict Walipini</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

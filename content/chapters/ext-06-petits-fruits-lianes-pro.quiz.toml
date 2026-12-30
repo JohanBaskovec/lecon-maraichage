@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 16.2 — Petits fruits & lianes pro : taille, myrtillier & kiwi"
+intro = "Huit questions expertes sur l'âge du bois fructifère (1 an vs 2–3 ans), la taille de rajeunissement, le palissage sur 3 fils, le substrat acide du myrtillier, la dioïcité du kiwi et de l'argousier, le figuier bifère et le bouturage ligneux."
+
+[[questions]]
+id = "pfpro-q1"
+kind = "choice"
+image = "petits-fruits-lianes-palissage.webp"
+prompt = "En observant les quatre conduites expertes de cette planche (cassissier renouvelé, mûrier palissé sur fils, myrtillier sur paillis d'écorces et kiwi sur pergola en T), quelle exigence stricte conditionne la survie du myrtillier arbustif (Vaccinium corymbosum) en terrain neutre ou calcaire ?"
+options = [
+  "Un sol calcaire basique (pH 7,8) enrichi chaque hiver de cendre de bois",
+  "Une fosse isolée latéralement ou un grand bac (80–120 L) rempli d'un substrat acide à pH 4,5–5,2 (écorces de pin compostées + sciure de résineux + terre de bruyère) arrosé EXCLUSIVEMENT à l'eau de pluie",
+  "Une plantation en plein soleil sans aucun paillage avec arrosage à l'eau du robinet",
+  "Un bêchage profond annuel autour des racines pour aérer la terre"
+]
+correct_index = 1
+explanation = "Le myrtillier dépend de mycorhizes éricoïdes strictement acidophiles (pH 4,5–5,2). L'eau du robinet calcaire (bicarbonates HCO₃⁻) ou la terre du jardin déclenchent une chlorose ferrique mortelle en moins de deux ans."
+
+[[questions]]
+id = "pfpro-q2"
+kind = "choice"
+prompt = "Quelle distinction physiologique guide la taille hivernale du cassissier (Ribes nigrum) par rapport aux groseilliers à grappes et à maquereau ?"
+options = [
+  "Il faut tailler tous les petits fruits en boule rase au taille-haie chaque printemps",
+  "Le cassissier fructifie surtout sur le bois jeune de 1 an (suppression annuelle à la base d'un tiers des plus vieilles tiges > 3–4 ans), tandis que les groseilliers fructifient surtout sur bois de 2–3 ans en gobelet aéré anti-oïdium",
+  "Le cassissier fructifie uniquement sur les vieilles branches de plus de 8 ans",
+  "Aucun des deux ne se taille jamais au cours de sa vie"
+]
+correct_index = 1
+explanation = "Sur cassissier, la taille de rajeunissement élimine chaque hiver les 3–4 plus vieilles branches (> 3–4 ans) au ras du sol pour renouveler le bois productif d'1 an et chasser la sésie. Les groseilliers se conduisent en gobelet aéré sur bois de 2–3 ans."
+
+[[questions]]
+id = "pfpro-q3"
+kind = "choice"
+prompt = "Sur des framboisiers remontants (ex. Polka, Heritage, Himbo Top), quel avantage majeur offre la conduite professionnelle en « coupe rase intégrale » en février ?"
+options = [
+  "Multiplier par trois le temps de taille manuelle chaque hiver",
+  "Diviser le temps de taille par 5, briser les foyers hivernaux de maladies de cannes et obtenir une unique grosse récolte d'automne (dès mi-août) plus précoce et propre",
+  "Transformer le framboisier remontant en arbre de 4 mètres",
+  "Supprimer définitivement la récolte d'automne pour ne garder que juin"
+]
+correct_index = 1
+explanation = "Couper 100 % des cannes à 5 cm du sol en février sur un remontant sacrifie la petite récolte de juin mais simplifie radicalement l'entretien, casse les cycles de maladies/ravageurs et avance une grosse récolte d'automne saine."
+
+[[questions]]
+id = "pfpro-q4"
+kind = "choice"
+prompt = "Comment réussir la pollinisation, le palissage et la taille hivernale d'une pergola de kiwis (Actinidia deliciosa, ex. Hayward) ?"
+options = [
+  "Planter un seul pied femelle sur un simple tuteur à tomates et le tailler en avril en pleine montée de sève",
+  "Associer 1 pied mâle de floraison synchrone (ex. Tomuri) pour 3–6 femelles, monter une pergola lourde en T à 5 fils (calibrée 250 kg) et tailler en hiver AVANT mars en gardant des sarments d'1 an à 8–12 yeux",
+  "Planter uniquement des pieds mâles en sol calcaire à pH 8,2",
+  "Couper tous les bras charpentiers au ras du sol chaque automne"
+]
+correct_index = 1
+explanation = "Le kiwi est dioïque (1 mâle synchrone pour 3–6 femelles), très lourd (pergola en T 5 fils) et pleure abondamment s'il est taillé dès mars. La taille d'hiver avant fin février conserve des sarments d'1 an à 8–12 yeux (les 3–4 premiers yeux étant souvent stériles)."
+
+[[questions]]
+id = "pfpro-q5"
+kind = "choice"
+prompt = "Quelle précaution capitale impose la taille hivernale d'un figuier BIFÈRE (ex. Madeleine des Deux Saisons, Goutte d'Or, Brown Turkey) par opposition à un figuier unifère ?"
+options = [
+  "Rabattre court l'extrémité de tous les rameaux d'1 an chaque mois de janvier",
+  "Ne jamais rabattre l'extrémité des rameaux d'1 an en hiver, car elle porte les embryons des figues-fleurs de juillet",
+  "Installer obligatoirement une colonie de guêpes Blastophaga sous serre chauffée",
+  "Arracher l'arbre tous les 3 ans pour le remplacer"
+]
+correct_index = 1
+explanation = "Sur un figuier bifère, les figues-fleurs de juillet hivernent à l'état d'embryons à la pointe des rameaux d'1 an : rabattre ces pointes en hiver supprime 100 % de la première récolte !"
+
+[[questions]]
+id = "pfpro-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour réussir le myrtillier arbustif dans un jardin calcaire (pH 7,8), il suffit de mélanger 50 % de terre de bruyère avec 50 % de terre du jardin dans un trou classique et d'arroser à l'eau du robinet."
+answer = false
+explanation = "Faux ! Les remontées latérales de calcaire et les bicarbonates de l'eau du robinet font remonter le pH au-dessus de 5,8 en moins d'un an, provoquant une chlorose ferrique létale. Il faut une fosse isolée latéralement (ou grand bac 80–120 L) et de l'eau de pluie exclusivement."
+
+[[questions]]
+id = "pfpro-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : L'argousier (Hippophae rhamnoides) est un arbuste dioïque fixateur d'azote atmosphérique (via Frankia) pollinisé par le vent, ce qui impose de planter le pied mâle au vent dominant des pieds femelles."
+answer = true
+explanation = "Vrai ! L'argousier enrichit le sol en azote grâce à sa symbiose avec Frankia ; son pollen étant transporté par le vent (anémophilie), le pied mâle (1 pour 4–6 femelles) doit être placé au vent dominant."
+
+[[questions]]
+id = "pfpro-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique les 4 étapes du bouturage ligneux de bois sec du cassissier en novembre :"
+steps = [
+  "Prélever en novembre (après chute des feuilles, hors gel) des rameaux sains d'1 an de diamètre crayon (7–10 mm)",
+  "Couper des tronçons de 20–25 cm : coupe droite juste sous un œil à la base et coupe en biseau au-dessus d'un œil au sommet",
+  "Enfoncer aux deux tiers en tranchée drainante (50 % sable + 50 % terreau à mi-ombre) en gardant tous les bourgeons enterrés pour former une touffe",
+  "Arroser, pailler et laisser s'enraciner toute la saison avant transplantation définitive l'automne suivant"
+]
+explanation = "Prélèvement en dormance (novembre) → coupe droite bas / biseau haut (20–25 cm) → plantation aux 2/3 en tranchée drainante (tous les yeux gardés sur cassissier) → enracinement et plantation définitive l'automne suivant !"

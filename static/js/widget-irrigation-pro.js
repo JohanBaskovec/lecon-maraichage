@@ -123,7 +123,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calculateur hydraulique • Chapitre 21.2</p>
+          <p class="lab-kicker">Calculateur hydraulique • Chapitre 24.4</p>
           <h3>Calibrez votre secteur d'irrigation &amp; sa durée exacte en minutes</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

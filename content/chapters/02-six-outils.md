@@ -297,7 +297,7 @@ meta: Résiste à la pluie et aux UV toute la saison
 L'encre des feutres s'efface au soleil en trois semaines, alors que le **graphite** reste lisible jusqu'à la récolte (complétez avec un panier ajouré et un couteau de récolte).
 
 ===
-**Potager uniquement sur balcon ou en bacs ?** Oubliez grelinette, râteau et brouette : **3 petits outils suffisent** — un **transplantoir** solide en acier, un **arrosoir de 5 L à pomme fine** et un **sécateur *by-pass*** (plus une petite griffe à main — voir [chapitre 14.3](/cours/potager-bacs-balcon-terrasse)).
+**Potager uniquement sur balcon ou en bacs ?** Oubliez grelinette, râteau et brouette : **3 petits outils suffisent** — un **transplantoir** solide en acier, un **arrosoir de 5 L à pomme fine** et un **sécateur *by-pass*** (plus une petite griffe à main — voir [chapitre 8.4](/cours/potager-bacs-balcon-terrasse)).
 :::
 
 :::attention Confort et sécurité dès la première séance

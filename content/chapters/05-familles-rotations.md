@@ -48,7 +48,7 @@ titre: Légumes-fruits (très gourmands)
 meta: Compost mûr : 1,5 à 2 cm au printemps
 
 - **Familles** : **Solanacées**, **Cucurbitacées**, maïs doux *(si vous cultivez du **céleri**, une Apiacée très gourmande, placez-le sur une sous-parcelle qui accueillera des bulbes / Allioïdées plutôt que des carottes ou panais en Année 2 afin de ne jamais faire suivre deux Apiacées)*.
-- **Compost** : **1,5 à 2 cm de compost mûr** en surface au printemps *(dose sobre qui, répartie sur le cycle de 4 ans, maintient la moyenne autour de 0,5–0,75 cm/an et évite la surcharge progressive en phosphore — voir [chapitre 21.4](/cours/bilan-fertilisation-organique-pro))*.
+- **Compost** : **1,5 à 2 cm de compost mûr** en surface au printemps *(dose sobre qui, répartie sur le cycle de 4 ans, maintient la moyenne autour de 0,5–0,75 cm/an et évite la surcharge progressive en phosphore — voir [chapitre 24.5](/cours/bilan-fertilisation-organique-pro))*.
 
 ---
 image: carte-rotation-annee-2.webp

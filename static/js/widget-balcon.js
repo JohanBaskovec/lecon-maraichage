@@ -148,7 +148,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calculateur de bac vivant • Chapitre 14.3</p>
+          <p class="lab-kicker">Calculateur de bac vivant • Chapitre 8.4</p>
           <h3>Dimensionnez volume, charge mouillée (kg/m²) &amp; recette de substrat</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

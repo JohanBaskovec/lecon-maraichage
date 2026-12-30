@@ -172,7 +172,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Électricité pratique • Chapitre 30.1</p>
+        <p class="lab-kicker">Électricité pratique • Chapitre 34.1</p>
         <h3>Calculateur AC / DC : intensité, section de câble cuivre &amp; protection</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

@@ -15,7 +15,7 @@ En électricité domestique 230 V, le corps humain peut subir une fibrillation c
 
 ## 2. Comprendre vraiment l'électricité : l'analogie de l'eau et deux formules clés
 
-Imaginez un réseau d'arrosage sous pression au jardin ([Ch. 30.2](/cours/plomberie-hydraulique-raccords-pompes)) :
+Imaginez un réseau d'arrosage sous pression au jardin ([Ch. 34.3](/cours/plomberie-hydraulique-raccords-pompes)) :
 
 - **La tension `U` (en volts, V)** correspond à la **pression** de l'eau dans le tuyau. C'est la force qui pousse les électrons (12 V dans une voiture ou un cabanon, 230 V dans une maison en France).
 - **L'intensité `I` (en ampères, A)** correspond au **débit** d'eau qui passe réellement dans le tuyau chaque seconde. C'est l'intensité `I` qui fait chauffer les câbles par frottement interne (effet Joule) !
@@ -27,7 +27,7 @@ De ces quatre grandeurs découlent les deux lois qui expliquent 100 % des dimens
 - **Loi de la puissance : `P = U × I`** (donc **`I = P / U`**).
 - **Loi d'Ohm : `U = R × I`** — et la puissance dissipée en chaleur inutile dans un câble vaut **`P_perdue = R × I²`** !
 
-Regardez ce carré sur l'intensité (`I²`) : il explique immédiatement **le piège numéro 1 des installations solaires et des vans aménagés** ([Ch. 29.5](/cours/produire-eau-electricite-autonomie)). Pour alimenter un appareil de **1 000 W** (une petite bouilloire, une pompe de forage ou un convertisseur) :
+Regardez ce carré sur l'intensité (`I²`) : il explique immédiatement **le piège numéro 1 des installations solaires et des vans aménagés** ([Ch. 32.4](/cours/produire-eau-electricite-autonomie)). Pour alimenter un appareil de **1 000 W** (une petite bouilloire, une pompe de forage ou un convertisseur) :
 
 - En **230 V AC** : `I = 1 000 / 230 ≈ 4,3 A`. Un simple fil de **1,5 mm²** ou **2,5 mm²** suffit largement sans tiédir.
 - En **48 V DC** : `I = 1 000 / 48 ≈ 20,8 A`. Il faut déjà du **6 à 10 mm²** selon la longueur.
@@ -36,7 +36,7 @@ Regardez ce carré sur l'intensité (`I²`) : il explique immédiatement **le pi
 
 ## 3. Les bases pratiques de la norme NF C 15-100 en 230 V domestique
 
-En France, toute installation domestique 230 V AC obéit à la norme **NF C 15-100** (vérifiée par le **Consuel** sur une construction neuve ou une rénovation totale, voir [Ch. 29.4](/cours/se-raccorder-eau-electricite-assainissement)). Même si vous ne réalisez que des vérifications ou de petites réparations (remplacer une prise, ajouter un circuit d'atelier), quatre piliers ne souffrent aucune approximation :
+En France, toute installation domestique 230 V AC obéit à la norme **NF C 15-100** (vérifiée par le **Consuel** sur une construction neuve ou une rénovation totale, voir [Ch. 33.3](/cours/se-raccorder-eau-electricite-assainissement)). Même si vous ne réalisez que des vérifications ou de petites réparations (remplacer une prise, ajouter un circuit d'atelier), quatre piliers ne souffrent aucune approximation :
 
 ### A. Le code couleur strict des conducteurs
 - **Bleu clair** : **exclusivement le Neutre (N)**. On n'utilise jamais un fil bleu comme phase ou retour de lampe !

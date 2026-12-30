@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 10.5 — Maîtrise des Brassicacées : choux 4 saisons, filets & hernie"
+intro = "Huit questions pratiques sur le calendrier 4 saisons des choux, le blanchiment et l'étêtage, la nutrition (N, Ca, S, bore), les mailles anti-insectes calibrées et la prophylaxie de la hernie."
+
+[[questions]]
+id = "brass-q1"
+kind = "choice"
+image = "brassicacees-choux-diversite.webp"
+prompt = "En observant les six Brassicacées réunies sur cette planche (chou de Milan, brocoli à jets, chou de Bruxelles, chou kale, chou-rave et pak-choï), laquelle doit impérativement être semée en jours décroissants (mi-juillet à fin août) sous peine de monter immédiatement en fleur au printemps ?"
+options = [
+  "Le chou de Milan d'hiver",
+  "Le chou kale frisé",
+  "Le chou-rave de printemps",
+  "Le pak-choï (avec le pe-tsaï, choux chinois Brassica rapa), hypersensible au froid printanier couplé aux jours longs"
+]
+correct_index = 3
+explanation = "Les choux chinois (Pe-tsaï et Pak-choï) montent quasi systématiquement à graines dès mai–juin s'ils subissent fraîcheur printanière (< 12 °C) et jours longs (> 14 h) ; semés de mi-juillet à fin août, ils forment des cœurs tendres sans montaison."
+
+[[questions]]
+id = "brass-q2"
+kind = "choice"
+prompt = "Quelle différence agronomique majeure sépare le brocoli calabrais du brocoli à jets hivernant (Purple Sprouting) ?"
+options = [
+  "Le Purple Sprouting se récolte en 45 jours en plein été alors que le calabrais exige deux hivers",
+  "Le calabrais forme une pomme centrale suivie de jets latéraux en été–automne, tandis que le Purple Sprouting (semé en mai–juin) hiverne sans pomme, subit sa vernalisation et produit des jets violets de février à avril",
+  "Le brocoli calabrais ne supporte pas le soleil alors que le Purple Sprouting est une plante tropicale gélive à +5 °C",
+  "Il s'agit exactement de la même variété récoltée à deux stades différents"
+]
+correct_index = 1
+explanation = "Le calabrais assure l'été et l'automne (tête centrale + repousses latérales sur 6–8 semaines), tandis que le Purple Sprouting (rustique à −10/−12 °C) comble le creux de soudure de février à avril après vernalisation hivernale."
+
+[[questions]]
+id = "brass-q3"
+kind = "choice"
+prompt = "Quelle stratégie physique est exactement calibrée pour bloquer à la fois les altises (Phyllotreta spp.) sur jeunes plants/choux chinois ET la mouche du chou (Delia radicum) / piérides ?"
+options = [
+  "Maille ultra-fine 0,4–0,6 mm hermétique contre les altises (qui traversent le 0,8 mm), et filet 0,8 mm accompagné d'une collerette de collet (Ø 12–15 cm) contre mouche du chou, piérides et noctuelles",
+  "Un simple filet anti-oiseaux à maille de 15 mm tendu à 1 m du sol",
+  "Des pulvérisations hebdomadaires de bouillie bordelaise en plein midi",
+  "Une maille 0,8 mm posée uniquement à partir du mois d'octobre"
+]
+correct_index = 0
+explanation = "Les minuscules altises (1,5–3 mm) franchissent la maille 0,8 mm et exigent 0,4–0,6 mm + fraîcheur de surface. Le 0,8 mm bloque piérides, noctuelles et mouche du chou (complété au collet par une collerette empêchant la ponte au sol)."
+
+[[questions]]
+id = "brass-q4"
+kind = "choice"
+prompt = "Sur un brocoli ou un chou-fleur cultivé en sol sec, très calcaire ou fraîchement chaulé, la tige centrale devient creuse et brunie à l'intérieur (hollow stem). Quelle en est la cause principale et la prévention adaptée ?"
+options = [
+  "Un excès d'eau hivernale ; il faut stopper tout arrosage et doubler le chaulage",
+  "Une attaque de piéride adulte ; il faut saupoudrer de la cendre chaude",
+  "Une carence en bore (B), aggravée par le stress hydrique et un pH trop élevé ou un chaulage brutal ; prévention par compost mûr, paillage humide continu et chaulage doux anticipé 6 mois avant plantation",
+  "Une mutation génétique irréversible de toutes les variétés bio"
+]
+correct_index = 2
+explanation = "Le bore se bloque en sol sec, fortement calcaire (> 7,8) ou fraîchement chaulé, provoquant tige creuse (brocoli/chou-fleur) ou cœur liégeux (chou-rave). Compost mûr, humidité constante et chaulage anticipé l'évitent sans risque de toxicité."
+
+[[questions]]
+id = "brass-q5"
+kind = "choice"
+prompt = "Quels sont les quatre verrous prophylactiques obligatoires face à la hernie du chou (Plasmodiophora brassicae), dont les spores survivent 10 à 15 ans dans le sol ?"
+options = [
+  "Acidifier le sol à pH 5,5, garder la planche détrempée, composter les racines malades et rincer les outils à l'eau claire",
+  "Maintenir un pH ≥ 7,2, assurer un drainage impeccable, respecter une rotation stricte de 4 ans (7–10 ans si parcelle contaminée, y compris moutarde engrais vert et crucifères adventices) et évacuer les pieds atteints hors compost avec désinfection des outils à la Javel 1–2 %",
+  "Semer de la moutarde blanche tous les automnes pour nettoyer la parcelle",
+  "Planter uniquement des plants achetés à racines nues et pulvériser du Btk au sol"
+]
+correct_index = 1
+explanation = "Les zoospores de Plasmodiophora brassicae nagent dans l'eau libre en sol acide (< 6,2) : pH ≥ 7,2, drainage, rotation 4 ans (7–10 ans si foyer, sans moutarde ni sanve/bourse-à-pasteur), zéro compostage des racines et désinfection à l'eau de Javel 1–2 % sont incontournables."
+
+[[questions]]
+id = "brass-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un filet à maille fine de 0,4 mm bloque à 100 % les aleurodes du chou (Aleyrodes proletella), et un passage d'alcool à 70° suffit pour désinfecter une bêche contaminée par la hernie du chou."
+answer = false
+explanation = "Faux sur les deux points ! Les minuscules aleurodes franchissent même la maille 0,4 mm (gestion par rupture du pont vert au printemps), et l'alcool à 70° ne détruit pas les spores de repos de la hernie : seule l'eau de Javel diluée à 1–2 % de chlore actif (10–15 min après brossage) est efficace."
+
+[[questions]]
+id = "brass-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour obtenir des choux de Bruxelles serrés et homogènes tout le long de la tige, il faut planter dans un sol bien ferme (tassé au pied) puis pincer le bourgeon terminal (étêtage) fin août à mi-septembre."
+answer = true
+explanation = "Vrai ! Un sol trop meuble donne des pommes lâches et ouvertes, et l'étêtage (4–6 semaines avant récolte groupée) redirige uniformément la sève vers les bourgeons axillaires, dont le goût s'adoucit ensuite aux premières gelées."
+
+[[questions]]
+id = "brass-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 gestes techniques clés d'une culture professionnelle de chou-fleur ou chou pommé sans pesticide :"
+steps = [
+  "Vérifier la rotation (≥ 4 ans sans Brassicacée ni moutarde) et le pH (6,8–7,5, chaulage doux 6 mois avant si acide), puis apporter 3–5 kg/m² de compost mûr",
+  "Repiquer de jeunes plants sains en mottes profondément jusqu'aux cotylédons en bornant fermement, puis poser aussitôt collerette de collet et/ou filet calibré",
+  "Maintenir un paillage frais de 8–10 cm avec arrosage régulier au pied (anti-tipburn et anti-tige creuse/bore) et surveiller le revers des feuilles (Btk le soir sur jeunes chenilles L1–L2 si brèche)",
+  "Appliquer le geste de finition avant récolte (blanchiment de la pomme du chou-fleur en repliant 2 feuilles extérieures dès la taille d'une orange, ou récolte avant éclatement)"
+]
+explanation = "Préparation rotation/pH/compost → repiquage profond borné + exclusion physique immédiate → paillage/eau régulière (Ca & B) + vigilance chenilles → finition (blanchiment) et récolte au bon stade !"

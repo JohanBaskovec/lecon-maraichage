@@ -181,7 +181,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Fermentations &amp; protéines • Chapitre 23.4</p>
+        <p class="lab-kicker">Fermentations &amp; protéines • Chapitre 27.4</p>
         <h3>Formulateur de tournée : masses exactes, sel/coagulant, températures &amp; contrôles de sécurité</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

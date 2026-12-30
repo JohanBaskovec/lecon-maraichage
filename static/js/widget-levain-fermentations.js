@@ -55,7 +55,7 @@ if (host) {
           alerts.push("Température excessive (> 32 °C) : risque d'évaporation de l'alcool et de stress des bactéries acétiques.");
         }
         alerts.push("Fermentation STRICTEMENT AÉROBIE (C₂H₅OH + O₂ → CH₃COOH + H₂O) : bocal large couvert d'un linge respirant anti-drosophiles, JAMAIS hermétique !");
-        alerts.push("Sécurité pickles (Ch. 23.3) : un vinaigre artisanal titre souvent < 5 % d'acidité → pour les pickles conservés hors réfrigérateur, utilisez un vinaigre titré à ≥ 5–8 %.");
+        alerts.push("Sécurité pickles (Ch. 27.3) : un vinaigre artisanal titre souvent < 5 % d'acidité → pour les pickles conservés hors réfrigérateur, utilisez un vinaigre titré à ≥ 5–8 %.");
         return {
           kpis: [
             { label: "Base alcoolisée (5–8°)", val: `${qty} L`, sub: "Cidre ou vin non sulfité (zéro SO₂)" },
@@ -122,7 +122,7 @@ if (host) {
           verdict = "warn";
           alerts.push("Plage idéale des levures œnologiques : 18 à 22 °C (trop froid = arrêt de fermentation ; trop chaud = faux goûts alcoolisés).");
         }
-        alerts.push("Fermentation ANAÉROBIE stricte en dame-jeanne munie d'un barboteur (lien Ch. 25.5).");
+        alerts.push("Fermentation ANAÉROBIE stricte en dame-jeanne munie d'un barboteur (lien Ch. 22.4).");
         alerts.push("Le miel est pauvre en azote assimilable : ajoutez une petite poignée de raisins secs bio ou un peu de pollen/nutriment levurien pour une fermentation propre.");
         return {
           kpis: [
@@ -451,7 +451,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Calculateur Boulangerie &amp; Fermentations • Chapitre 27.2</p>
+        <p class="lab-kicker">Calculateur Boulangerie &amp; Fermentations • Chapitre 28.2</p>
         <h3>Pain au levain (pourcentages boulangers), vinaigre, boissons &amp; fumage</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 586px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 586px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="586">
+<svg viewBox="0 0 1140 586" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="soil-deep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A7C59"/>
+      <stop offset="100%" stop-color="#694E35"/>
+    </linearGradient>
+    <linearGradient id="tunnel-air" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EBF3F7" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FAF6EC" stop-opacity="0.25"/>
+    </linearGradient>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="586" fill="url(#paper-bg)"/>
+
+  <!-- ======================================================================= -->
+  <!-- LEFT PANEL: COUPE TECHNIQUE TUNNEL MARAÎCHER (ANCRAGE + OUVRANT + FIL)  -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="14" width="684" height="558" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Coupe technique : ancrage 40×40 cm, ouvrant latéral &amp; palissage</text>
+
+  <!-- Soil base cutaway (y=444..558) -->
+  <rect x="28" y="444" width="656" height="114" rx="5" fill="url(#soil-deep)"/>
+  <line x1="28" y1="444" x2="684" y2="444" stroke="#4D3724" stroke-width="2"/>
+
+  <!-- Tunnel interior translucent fill -->
+  <path d="M 118 444 L 118 290 C 118 118, 594 118, 594 290 L 594 444 Z" fill="url(#tunnel-air)"/>
+
+  <!-- LEFT FOOTING: TRANCHÉE D'ENTERREMENT 40×40 CM -->
+  <path d="M 60 444 L 60 510 L 126 510 L 126 444 Z" fill="#C4AD8D" stroke="#5A422C" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <!-- EVA film plunging into trench with outward L-return -->
+  <path d="M 116 444 L 116 504 L 68 504" fill="none" stroke="#3B5F7A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Hoop base plate inside trench -->
+  <line x1="118" y1="444" x2="118" y2="496" stroke="#5D6B75" stroke-width="5"/>
+  <line x1="106" y1="496" x2="130" y2="496" stroke="#2D241C" stroke-width="4"/>
+  <!-- Trench dimensions -->
+  <line x1="60" y1="522" x2="126" y2="522" stroke="#FAF7F0" stroke-width="1.5"/>
+  <line x1="60" y1="517" x2="60" y2="527" stroke="#FAF7F0" stroke-width="1.5"/>
+  <line x1="126" y1="517" x2="126" y2="527" stroke="#FAF7F0" stroke-width="1.5"/>
+  <line x1="48" y1="444" x2="48" y2="510" stroke="#FAF7F0" stroke-width="1.5"/>
+  <line x1="43" y1="444" x2="53" y2="444" stroke="#FAF7F0" stroke-width="1.5"/>
+  <line x1="43" y1="510" x2="53" y2="510" stroke="#FAF7F0" stroke-width="1.5"/>
+  <text x="93" y="542" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#FAF7F0">Tranchée 40×40 cm</text>
+  <text x="93" y="554" text-anchor="middle" class="sans" font-size="10" fill="#E8DCC8">Lest 300–500 kg/ml</text>
+
+  <!-- RIGHT FOOTING: OUVRANT LATÉRAL À MANIVELLE + VRILLE HÉLICOÏDALE -->
+  <!-- Helical anchor screw (60-80 cm) -->
+  <line x1="594" y1="444" x2="594" y2="522" stroke="#5D6B75" stroke-width="4.5"/>
+  <path d="M 584 484 L 604 490 M 584 498 L 604 504 M 586 512 L 602 518" stroke="#2D241C" stroke-width="2.5"/>
+  <!-- Buried 50 cm low skirt (jupe basse) -->
+  <path d="M 596 444 L 596 492 L 626 492" fill="none" stroke="#3B5F7A" stroke-width="3.2"/>
+  <line x1="596" y1="398" x2="596" y2="444" stroke="#3B5F7A" stroke-width="3.5"/>
+  <!-- Rolled-up curtain tube (manivelle) at y=318 -->
+  <circle cx="598" cy="318" r="10" fill="#D4E2EC" stroke="#25435A" stroke-width="2"/>
+  <circle cx="598" cy="318" r="3.5" fill="#25435A"/>
+  <!-- Crank handle -->
+  <path d="M 608 318 L 624 318 L 624 334 L 634 334" fill="none" stroke="#A63F2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Airflow arrows entering open side -->
+  <path d="M 642 362 L 566 362" fill="none" stroke="#3B5F7A" stroke-width="2.4" stroke-dasharray="5 3" marker-end="url(#arr-slate)"/>
+  <path d="M 642 382 L 566 382" fill="none" stroke="#3B5F7A" stroke-width="2.4" stroke-dasharray="5 3" marker-end="url(#arr-slate)"/>
+  <text x="594" y="542" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#FAF7F0">Vrille 60–80 cm</text>
+  <text x="594" y="554" text-anchor="middle" class="sans" font-size="10" fill="#E8DCC8">+ jupe basse 50 cm</text>
+
+  <!-- MAIN GALVANIZED HOOP ARCH + WHITE FOAM THERMAL TAPE + EVA FILM -->
+  <!-- Steel hoop -->
+  <path d="M 118 444 L 118 290 C 118 124, 594 124, 594 290 L 594 444" fill="none" stroke="#6E7C86" stroke-width="7"/>
+  <!-- White thermal foam strip on back of arch -->
+  <path d="M 114 290 C 114 119, 598 119, 598 290" fill="none" stroke="#FFFFFF" stroke-width="3.2"/>
+  <!-- Outer EVA 200 µm film -->
+  <path d="M 112 444 L 112 290 C 112 114, 600 114, 600 290 L 600 318" fill="none" stroke="#3B5F7A" stroke-width="2.8"/>
+
+  <!-- HORIZONTAL CROP BAR (BARRE DE CULTURE) AT 2,10 m -->
+  <line x1="146" y1="228" x2="566" y2="228" stroke="#4D5B66" stroke-width="4.5"/>
+  <!-- Diagonal bracing indicator -->
+  <line x1="146" y1="228" x2="210" y2="176" stroke="#7A8891" stroke-width="2" stroke-dasharray="4 2"/>
+  <line x1="566" y1="228" x2="502" y2="176" stroke="#7A8891" stroke-width="2" stroke-dasharray="4 2"/>
+
+  <!-- 3 PERMANENT 80 CM BEDS + WALKWAYS (inside x=118..594 -> width 476 px) -->
+  <!-- Bed 1: x=154..254 | Path: 254..306 | Bed 2: x=306..406 | Path: 406..458 | Bed 3: x=458..558 -->
+  <path d="M 154 444 L 160 430 L 248 430 L 254 444 Z" fill="#7D5E40" stroke="#4D3724" stroke-width="1.3"/>
+  <path d="M 306 444 L 312 430 L 400 430 L 406 444 Z" fill="#7D5E40" stroke="#4D3724" stroke-width="1.3"/>
+  <path d="M 458 444 L 464 430 L 552 430 L 558 444 Z" fill="#7D5E40" stroke="#4D3724" stroke-width="1.3"/>
+
+  <!-- Bed & walkway dimensions -->
+  <g stroke="#FAF7F0" stroke-width="1.3">
+    <line x1="154" y1="464" x2="254" y2="464"/>
+    <line x1="306" y1="464" x2="406" y2="464"/>
+    <line x1="458" y1="464" x2="558" y2="464"/>
+  </g>
+  <g class="sans" font-size="11" font-weight="700" fill="#FAF7F0" text-anchor="middle">
+    <text x="204" y="480">Planche A · 80 cm</text>
+    <text x="280" y="468" font-size="9.8" fill="#E8DCC8">35–40</text>
+    <text x="356" y="480">Planche B · 80 cm</text>
+    <text x="432" y="468" font-size="9.8" fill="#E8DCC8">35–40</text>
+    <text x="508" y="480">Planche C · 80 cm</text>
+  </g>
+  <text x="356" y="502" text-anchor="middle" class="sans" font-size="11" fill="#F2E7D5">Tunnel 4 m = 3 planches 80 cm (4 rangs palissables) · 6 m = 5 planches</text>
+
+  <!-- 4 PALISSAGE WIRES + ROLLERHOOKS + TOMATO PLANTS WITH LAYERING -->
+  <!-- Overhead steel wires dots on crop bar at x=226, 330, 382, 486 -->
+  <g>
+    <!-- Wire 1 (Bed A inner) -->
+    <circle cx="226" cy="228" r="4" fill="#A63F2B"/>
+    <rect x="218" y="232" width="16" height="10" rx="3" fill="#B67A22" stroke="#2D241C" stroke-width="1"/>
+    <line x1="226" y1="242" x2="226" y2="430" stroke="#B67A22" stroke-width="1.6"/>
+    <!-- Tomato plant 1 -->
+    <path d="M 192 430 Q 214 426 224 404 L 226 266" fill="none" stroke="#2F5938" stroke-width="3.2" stroke-linecap="round"/>
+    <g fill="#4F7D57" stroke="#26482B" stroke-width="1">
+      <ellipse cx="212" cy="364" rx="14" ry="5" transform="rotate(-18 212 364)"/>
+      <ellipse cx="240" cy="340" rx="14" ry="5" transform="rotate(18 240 340)"/>
+      <ellipse cx="212" cy="312" rx="14" ry="5" transform="rotate(-18 212 312)"/>
+      <ellipse cx="238" cy="288" rx="12" ry="4.5" transform="rotate(15 238 288)"/>
+    </g>
+    <circle cx="218" cy="382" r="5" fill="#C4492D"/><circle cx="233" cy="374" r="5" fill="#C4492D"/>
+    <circle cx="220" cy="348" r="4.5" fill="#D47438"/>
+
+    <!-- Wire 2 & 3 (Bed B double row) -->
+    <circle cx="330" cy="228" r="4" fill="#A63F2B"/>
+    <rect x="322" y="232" width="16" height="10" rx="3" fill="#B67A22" stroke="#2D241C" stroke-width="1"/>
+    <line x1="330" y1="242" x2="330" y2="430" stroke="#B67A22" stroke-width="1.6"/>
+    <path d="M 314 430 Q 324 424 330 404 L 330 264" fill="none" stroke="#2F5938" stroke-width="3.2" stroke-linecap="round"/>
+    <g fill="#4F7D57" stroke="#26482B" stroke-width="1">
+      <ellipse cx="316" cy="356" rx="13" ry="4.5" transform="rotate(-15 316 356)"/>
+      <ellipse cx="342" cy="326" rx="13" ry="4.5" transform="rotate(15 342 326)"/>
+      <ellipse cx="318" cy="296" rx="12" ry="4.5" transform="rotate(-15 318 296)"/>
+    </g>
+    <circle cx="322" cy="376" r="4.8" fill="#C4492D"/><circle cx="336" cy="368" r="4.8" fill="#C4492D"/>
+
+    <circle cx="382" cy="228" r="4" fill="#A63F2B"/>
+    <rect x="374" y="232" width="16" height="10" rx="3" fill="#B67A22" stroke="#2D241C" stroke-width="1"/>
+    <line x1="382" y1="242" x2="382" y2="430" stroke="#B67A22" stroke-width="1.6"/>
+    <path d="M 366 430 Q 376 424 382 404 L 382 264" fill="none" stroke="#2F5938" stroke-width="3.2" stroke-linecap="round"/>
+    <g fill="#4F7D57" stroke="#26482B" stroke-width="1">
+      <ellipse cx="396" cy="356" rx="13" ry="4.5" transform="rotate(15 396 356)"/>
+      <ellipse cx="370" cy="326" rx="13" ry="4.5" transform="rotate(-15 370 326)"/>
+      <ellipse cx="394" cy="296" rx="12" ry="4.5" transform="rotate(15 394 296)"/>
+    </g>
+    <circle cx="376" cy="376" r="4.8" fill="#C4492D"/><circle cx="390" cy="368" r="4.8" fill="#C4492D"/>
+
+    <!-- Wire 4 (Bed C inner) -->
+    <circle cx="486" cy="228" r="4" fill="#A63F2B"/>
+    <rect x="478" y="232" width="16" height="10" rx="3" fill="#B67A22" stroke="#2D241C" stroke-width="1"/>
+    <line x1="486" y1="242" x2="486" y2="430" stroke="#B67A22" stroke-width="1.6"/>
+    <path d="M 518 430 Q 496 426 488 404 L 486 266" fill="none" stroke="#2F5938" stroke-width="3.2" stroke-linecap="round"/>
+    <g fill="#4F7D57" stroke="#26482B" stroke-width="1">
+      <ellipse cx="472" cy="360" rx="14" ry="5" transform="rotate(-18 472 360)"/>
+      <ellipse cx="500" cy="332" rx="14" ry="5" transform="rotate(18 500 332)"/>
+      <ellipse cx="474" cy="300" rx="12" ry="4.5" transform="rotate(-15 474 300)"/>
+    </g>
+    <circle cx="494" cy="378" r="5" fill="#C4492D"/><circle cx="478" cy="382" r="4.8" fill="#C4492D"/>
+  </g>
+
+  <!-- Spatial callout tags around tunnel -->
+  <!-- Top crest: Mousse + EVA -->
+  <rect x="200" y="54" width="312" height="44" rx="7" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.4"/>
+  <text x="356" y="73" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#25435A">Film PE EVA 200 µm + mousse blanche arceau</text>
+  <text x="356" y="90" text-anchor="middle" class="sans" font-size="11" fill="#25435A">Isole l'acier à 65 °C l'été · Durée 6–8 ans</text>
+  <line x1="356" y1="98" x2="356" y2="158" stroke="#3B5F7A" stroke-width="1.6"/>
+  <circle cx="356" cy="158" r="3.8" fill="#3B5F7A"/>
+
+  <!-- Left upper callout: Fil indépendant + crochet bobine -->
+  <rect x="26" y="128" width="166" height="62" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="109" y="146" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7A4F10">Fil Ø 3 mm indépendant</text>
+  <text x="109" y="162" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C">Ancré hors pignon (8–12 kg/ml)</text>
+  <text x="109" y="178" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7A4F10">+ Crochet bobine (10–15 m)</text>
+  <polyline points="192,162 214,228 226,236" fill="none" stroke="#B67A22" stroke-width="1.6"/>
+  <circle cx="226" cy="236" r="3.6" fill="#B67A22"/>
+
+  <!-- Height 2.10 m indicator cleanly positioned below crop bar -->
+  <line x1="142" y1="228" x2="142" y2="442" stroke="#5D4F42" stroke-width="1.3" stroke-dasharray="3 2"/>
+  <rect x="122" y="254" width="42" height="18" rx="4" fill="#FFFDF8" stroke="#8C7A64" stroke-width="1"/>
+  <text x="143" y="267" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#2D241C">2,10 m</text>
+
+  <!-- Layering callout -->
+  <rect x="26" y="294" width="144" height="52" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="98" y="312" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#26482B">Couchage (layering)</text>
+  <text x="98" y="327" text-anchor="middle" class="sans" font-size="10.4" fill="#2F5938">Décaler 40–50 cm · tige</text>
+  <text x="98" y="340" text-anchor="middle" class="sans" font-size="10.4" fill="#2F5938">effeuillée en bas (8–12 kg)</text>
+  <polyline points="150,346 174,412 192,426" fill="none" stroke="#2F5938" stroke-width="1.5"/>
+  <circle cx="192" cy="426" r="3.5" fill="#2F5938"/>
+
+  <!-- Right callout: Ouvrant à manivelle -->
+  <rect x="526" y="130" width="158" height="62" rx="7" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="605" y="148" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#25435A">Ouvrant à manivelle</text>
+  <text x="605" y="164" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C">Tube Ø 25–32 mm auto-</text>
+  <text x="605" y="179" text-anchor="middle" class="sans" font-size="10.8" fill="#25435A">bloquant dès L ≥ 8–10 m</text>
+  <line x1="605" y1="192" x2="605" y2="306" stroke="#3B5F7A" stroke-width="1.5"/>
+  <circle cx="605" cy="306" r="3.5" fill="#3B5F7A"/>
+
+  <!-- ======================================================================= -->
+  <!-- TOP-RIGHT PANEL: ZOOM FILM EVA 200 µm ANTI-GOUTTE + FENÊTRE POSE        -->
+  <!-- ======================================================================= -->
+  <rect x="712" y="14" width="414" height="248" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="730" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">2. Sens du film EVA 200 µm &amp; pose thermique</text>
+
+  <!-- Curved macro cross-section of EVA film -->
+  <path d="M 736 146 Q 918 76 1102 146" fill="none" stroke="#3B5F7A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 736 146 Q 918 76 1102 146" fill="none" stroke="#B7D5EA" stroke-width="4" stroke-linecap="round"/>
+  <!-- Hydrophilic water sheet sliding along inner face -->
+  <path d="M 744 152 Q 918 85 1094 152" fill="none" stroke="#2F5938" stroke-width="2.6" stroke-dasharray="7 3" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+
+  <!-- Outside sun rays -->
+  <line x1="800" y1="54" x2="818" y2="96" stroke="#B67A22" stroke-width="2" marker-end="url(#arr-ochre)"/>
+  <line x1="838" y1="50" x2="848" y2="92" stroke="#B67A22" stroke-width="2" marker-end="url(#arr-ochre)"/>
+  <text x="878" y="66" class="sans" font-size="11" font-weight="700" fill="#7A4F10">EXTÉRIEUR · Diffusant 85–88 %</text>
+  <text x="878" y="81" class="sans" font-size="10.4" fill="#5D4F42">Freine les IR nocturnes (+1 à +2 °C)</text>
+
+  <!-- Inside labels -->
+  <rect x="794" y="128" width="248" height="36" rx="6" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="918" y="144" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#26482B">✓ FACE ANTI-GOUTTE À L'INTÉRIEUR</text>
+  <text x="918" y="158" text-anchor="middle" class="sans" font-size="10.4" fill="#2F5938">Film d'eau glissant le long des arceaux (zéro botrytis)</text>
+
+  <!-- Wrong side warning mini note -->
+  <text x="918" y="182" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">✗ Si inversée : gouttes froides sur laitues + −15 % lumière</text>
+
+  <!-- Temperature installation gauge -->
+  <rect x="730" y="196" width="114" height="34" rx="5" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.2"/>
+  <text x="787" y="211" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#7D2919">✗ &lt; 10 °C (3 °C)</text>
+  <text x="787" y="224" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Poches / bat l'été</text>
+
+  <rect x="850" y="194" width="138" height="38" rx="6" fill="#2F5938"/>
+  <text x="919" y="211" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFF">✓ POSE 15–22 °C</text>
+  <text x="919" y="225" text-anchor="middle" class="sans" font-size="10.2" fill="#E3EFE4">Vent &lt; 10 km/h</text>
+
+  <rect x="994" y="196" width="114" height="34" rx="5" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.2"/>
+  <text x="1051" y="211" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#7D2919">✗ &gt; 30 °C (35 °C)</text>
+  <text x="1051" y="224" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Arrache au gel !</text>
+
+  <text x="918" y="250" text-anchor="middle" class="sans" font-size="10.5" fill="#5D4F42">Réparation : arrondir pointes + ruban EVA anti-UV 2 faces · Zéro soufre/chlore</text>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM-RIGHT PANEL: 3 PLANCHES 80 CM × 4 SÉRIES/AN                      -->
+  <!-- ======================================================================= -->
+  <rect x="712" y="276" width="414" height="296" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="730" y="300" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">3. Rotation 3 planches (80 cm) · 4 séries / an</text>
+
+  <!-- Season column headers -->
+  <rect x="730" y="312" width="378" height="24" rx="5" fill="#EFE7D8"/>
+  <text x="760" y="328" text-anchor="middle" class="sans" font-size="10.8" font-weight="700">Planche</text>
+  <text x="836" y="328" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#25435A">1. Hiver</text>
+  <text x="912" y="328" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#26482B">2. Primeur</text>
+  <text x="996" y="328" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#7D2919">3. Été (5–6 m.)</text>
+  <text x="1072" y="328" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#7A4F10">4. Aut./Hiv.</text>
+
+  <!-- Row A -->
+  <rect x="730" y="342" width="60" height="44" rx="5" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.2"/>
+  <text x="760" y="361" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7D2919">Pl. A</text>
+  <text x="760" y="376" text-anchor="middle" class="sans" font-size="9.5" fill="#7D2919">Solanacées</text>
+  <rect x="796" y="342" width="76" height="44" rx="5" fill="#E7EFF4"/><text x="834" y="361" text-anchor="middle" class="sans" font-size="10.5" font-weight="700">Épinard</text><text x="834" y="376" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">Mâche (P17)</text>
+  <rect x="876" y="342" width="72" height="44" rx="5" fill="#EDF3EC"/><text x="912" y="361" text-anchor="middle" class="sans" font-size="10.5" font-weight="700">Radis</text><text x="912" y="376" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">25–35 j</text>
+  <rect x="952" y="342" width="84" height="44" rx="5" fill="#A63F2B"/><text x="994" y="361" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#FFF">Tomates</text><text x="994" y="376" text-anchor="middle" class="sans" font-size="9.8" fill="#FCE9E5">palissées</text>
+  <rect x="1040" y="342" width="68" height="44" rx="5" fill="#FAF0D9"/><text x="1074" y="361" text-anchor="middle" class="sans" font-size="10.5" font-weight="700">Salades</text><text x="1074" y="376" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Claytone</text>
+
+  <!-- Row B -->
+  <rect x="730" y="394" width="60" height="44" rx="5" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="760" y="413" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7A4F10">Pl. B</text>
+  <text x="760" y="428" text-anchor="middle" class="sans" font-size="9.5" fill="#7A4F10">Cucurbit.</text>
+  <rect x="796" y="394" width="76" height="44" rx="5" fill="#E7EFF4"/><text x="834" y="413" text-anchor="middle" class="sans" font-size="10.5" font-weight="700">Laitues</text><text x="834" y="428" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">Roquette</text>
+  <rect x="876" y="394" width="72" height="44" rx="5" fill="#EDF3EC"/><text x="912" y="413" text-anchor="middle" class="sans" font-size="10.5" font-weight="700">Carottes</text><text x="912" y="428" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">primeurs</text>
+  <rect x="952" y="394" width="84" height="44" rx="5" fill="#B67A22"/><text x="994" y="413" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#FFF">Concombre</text><text x="994" y="428" text-anchor="middle" class="sans" font-size="9.8" fill="#FAF0D9">Melon</text>
+  <rect x="1040" y="394" width="68" height="44" rx="5" fill="#FAF0D9"/><text x="1074" y="413" text-anchor="middle" class="sans" font-size="10.5" font-weight="700">Épinards</text><text x="1074" y="428" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Navets</text>
+
+  <!-- Row C -->
+  <rect x="730" y="446" width="60" height="44" rx="5" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="760" y="465" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#26482B">Pl. C</text>
+  <text x="760" y="480" text-anchor="middle" class="sans" font-size="9.5" fill="#26482B">Légum./Rac.</text>
+  <rect x="796" y="446" width="76" height="44" rx="5" fill="#E7EFF4"/><text x="834" y="465" text-anchor="middle" class="sans" font-size="10.5" font-weight="700">Oignons</text><text x="834" y="480" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">blancs</text>
+  <rect x="876" y="446" width="72" height="44" rx="5" fill="#2F5938"/><text x="912" y="465" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">Haricots</text><text x="912" y="480" text-anchor="middle" class="sans" font-size="9.8" fill="#E3EFE4">fixe N₂</text>
+  <rect x="952" y="446" width="84" height="44" rx="5" fill="#4F7D57"/><text x="994" y="465" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">Fenouil</text><text x="994" y="480" text-anchor="middle" class="sans" font-size="9.8" fill="#E3EFE4">Céleri</text>
+  <rect x="1040" y="446" width="68" height="44" rx="5" fill="#FAF0D9"/><text x="1074" y="465" text-anchor="middle" class="sans" font-size="10.5" font-weight="700">Engrais</text><text x="1074" y="480" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">vert</text>
+
+  <!-- Annual shift cycle badge -->
+  <rect x="730" y="498" width="378" height="62" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.2"/>
+  <text x="919" y="516" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#26482B">Décalage annuel A → B → C → A (3 ans entre Solanacées)</text>
+  <text x="919" y="534" text-anchor="middle" class="sans" font-size="11" fill="#2D241C"><tspan font-weight="700" fill="#25435A">Lessivage hiver :</tspan> 100–150 L/m² eau de pluie · Compost 0,5–1 cm/an</text>
+  <text x="919" y="550" text-anchor="middle" class="sans" font-size="10.6" fill="#5D4F42"><tspan font-weight="700" fill="#7D2919">Solarisation :</tspan> impasse seule (sol saturé d'eau, PE 40 µm, 4–6 sem.)</text>
+</svg>
+</body>
+</html>

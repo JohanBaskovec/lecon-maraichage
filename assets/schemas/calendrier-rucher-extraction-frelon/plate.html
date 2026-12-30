@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1180px; height: 610px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1180px; height: 610px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1180" data-height="610">
+<svg viewBox="0 0 1180 610" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <pattern id="comb-pat" width="12" height="10.4" patternUnits="userSpaceOnUse">
+      <path d="M 3 0 L 9 0 L 12 5.2 L 9 10.4 L 3 10.4 L 0 5.2 Z" fill="none" stroke="#D9BE84" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+  </defs>
+
+  <rect width="1180" height="610" fill="url(#paper-bg)"/>
+
+  <!-- ================= LEFT PANEL: 12-MONTH APIARY WHEEL ================= -->
+  <rect x="14" y="14" width="618" height="582" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.4"/>
+
+  <!-- Seasonal outer arcs (R=174 to R=132, center 318,308) -->
+  <!-- Hiver: Nov-Fév (210° -> -30° = 120° arc) -->
+  <path d="M 167.3 221 A 174 174 0 0 1 468.7 221 L 432.3 242 A 132 132 0 0 0 203.7 242 Z" fill="#DFEAF2" stroke="#3B5F7A" stroke-width="1.3"/>
+  <!-- Printemps: Mar-Juin (-30° -> 90° = 120° arc) -->
+  <path d="M 468.7 221 A 174 174 0 0 1 318 482 L 318 440 A 132 132 0 0 0 432.3 242 Z" fill="#E3EFE4" stroke="#2F5938" stroke-width="1.3"/>
+  <!-- Été: Juil-Août (90° -> 150° = 60° arc) -->
+  <path d="M 318 482 A 174 174 0 0 1 167.3 395 L 203.7 374 A 132 132 0 0 0 318 440 Z" fill="#FBF0D6" stroke="#B67A22" stroke-width="1.3"/>
+  <!-- Automne: Sept-Oct (150° -> 210° = 60° arc) -->
+  <path d="M 167.3 395 A 174 174 0 0 1 167.3 221 L 203.7 242 A 132 132 0 0 0 203.7 374 Z" fill="#F8E7E1" stroke="#A63F2B" stroke-width="1.3"/>
+
+  <!-- Inner brood / population dynamics ring (R=132 down to R=88) -->
+  <circle cx="318" cy="308" r="132" fill="#FAF7F0" stroke="#CBBBA2" stroke-width="1.2"/>
+  <!-- Population polar blob peaking in Mai-Juin (30°-90°) -->
+  <path d="M 318 228
+           C 345 228, 376 238, 398 258
+           C 425 282, 438 318, 428 358
+           C 418 396, 382 426, 336 428
+           C 288 430, 248 408, 228 372
+           C 212 344, 214 300, 232 270
+           C 250 240, 286 228, 318 228 Z"
+        fill="#F5E3B3" fill-opacity="0.58" stroke="#B67A22" stroke-width="1.3" stroke-dasharray="4 3"/>
+
+  <!-- Radial month divider spokes (R=132 -> R=174) -->
+  <g stroke="#B8AA95" stroke-width="1">
+    <line x1="318" y1="134" x2="318" y2="176"/>
+    <line x1="405" y1="157.3" x2="384" y2="193.7"/>
+    <line x1="468.7" y1="221" x2="432.3" y2="242"/>
+    <line x1="492" y1="308" x2="450" y2="308"/>
+    <line x1="468.7" y1="395" x2="432.3" y2="374"/>
+    <line x1="405" y1="458.7" x2="384" y2="422.3"/>
+    <line x1="318" y1="482" x2="318" y2="440"/>
+    <line x1="231" y1="458.7" x2="252" y2="422.3"/>
+    <line x1="167.3" y1="395" x2="203.7" y2="374"/>
+    <line x1="144" y1="308" x2="186" y2="308"/>
+    <line x1="167.3" y1="221" x2="203.7" y2="242"/>
+    <line x1="231" y1="157.3" x2="252" y2="193.7"/>
+  </g>
+
+  <!-- Month abbreviations -->
+  <g class="sans" font-size="11.5" font-weight="700" text-anchor="middle">
+    <text x="357.6" y="164" fill="#244258">JAN</text>
+    <text x="426.2" y="203.5" fill="#244258">FÉV</text>
+    <text x="465.8" y="272" fill="#214228">MAR</text>
+    <text x="465.8" y="351.5" fill="#214228">AVR</text>
+    <text x="426.2" y="420" fill="#214228">MAI</text>
+    <text x="357.6" y="459.5" fill="#214228">JUIN</text>
+    <text x="278.4" y="459.5" fill="#7A4F10">JUIL</text>
+    <text x="209.8" y="420" fill="#7A4F10">AOÛT</text>
+    <text x="170.2" y="351.5" fill="#7D2919">SEPT</text>
+    <text x="170.2" y="272" fill="#7D2919">OCT</text>
+    <text x="209.8" y="203.5" fill="#244258">NOV</text>
+    <text x="278.4" y="164" fill="#244258">DÉC</text>
+  </g>
+
+  <!-- Center medallion with stylized Dadant hive & core stats -->
+  <circle cx="318" cy="308" r="76" fill="url(#comb-pat)" stroke="#B67A22" stroke-width="1.5"/>
+  <circle cx="318" cy="308" r="76" fill="#FFFDF8" fill-opacity="0.72"/>
+  <!-- Mini Dadant hive icon -->
+  <g transform="translate(290, 248)">
+    <rect x="0" y="0" width="56" height="9" rx="2" fill="#7E8A94" stroke="#2D241C" stroke-width="1.2"/>
+    <rect x="4" y="9" width="48" height="14" fill="#F2D79A" stroke="#2D241C" stroke-width="1.1"/>
+    <line x1="4" y1="23" x2="52" y2="23" stroke="#A63F2B" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <rect x="4" y="24" width="48" height="24" fill="#E3C48A" stroke="#2D241C" stroke-width="1.1"/>
+    <rect x="18" y="42" width="20" height="6" fill="#2D241C"/>
+    <line x1="0" y1="48" x2="56" y2="48" stroke="#2D241C" stroke-width="1.5"/>
+  </g>
+  <text x="318" y="314" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#2D241C">Cycle 12 mois</text>
+  <text x="318" y="331" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#2F5938">6–8 visites / an</text>
+  <text x="318" y="346" text-anchor="middle" class="sans" font-size="11" fill="#5D4F42">Couvain : 34–35 °C</text>
+  <text x="318" y="361" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#7A4F10">Pic 50 000 abeilles</text>
+
+  <!-- Clockwise direction arrow hint -->
+  <path d="M 332 124 A 184 184 0 0 1 392 139" fill="none" stroke="#3B5F7A" stroke-width="1.5" marker-end="url(#arr-ink)"/>
+
+  <!-- 6 ANCHORED SEASONAL CALLOUTS AROUND THE WHEEL -->
+  <!-- 1. Hiver Jan-Fév (top right) -->
+  <g>
+    <rect x="380" y="26" width="236" height="66" rx="8" fill="#EBF2F7" stroke="#3B5F7A" stroke-width="1.3"/>
+    <text x="498" y="46" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#244258">Janv.–Fév. · Grappe calme</text>
+    <text x="498" y="64" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#7D2919">✗ Zéro ouverture sous 12 °C</text>
+    <text x="498" y="81" text-anchor="middle" class="sans" font-size="11.5" fill="#2D241C">Sous-peser · candi solide si urgence</text>
+    <line x1="430" y1="92" x2="395" y2="145" stroke="#3B5F7A" stroke-width="1.5"/>
+    <circle cx="395" cy="145" r="3.5" fill="#3B5F7A"/>
+  </g>
+
+  <!-- 2. Printemps Mars-Avril (mid right) -->
+  <g>
+    <rect x="498" y="242" width="124" height="104" rx="8" fill="#EAF3EB" stroke="#2F5938" stroke-width="1.3"/>
+    <text x="560" y="261" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#214228">Mars–Avril</text>
+    <text x="560" y="279" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#2F5938">Visite ≥ 15 °C</text>
+    <text x="560" y="295" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C">Couvain compact,</text>
+    <text x="560" y="310" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C">1–2 cires neuves,</text>
+    <text x="560" y="325" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#214228">pose hausse +</text>
+    <text x="560" y="339" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#214228">GAR 4,2 mm</text>
+    <line x1="498" y1="308" x2="486" y2="308" stroke="#2F5938" stroke-width="1.6"/>
+    <circle cx="486" cy="308" r="3.5" fill="#2F5938"/>
+  </g>
+
+  <!-- 3. Mai-Juin (bottom right) -->
+  <g>
+    <rect x="380" y="514" width="236" height="68" rx="8" fill="#EAF3EB" stroke="#2F5938" stroke-width="1.3"/>
+    <text x="498" y="534" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#214228">Mai–Juin · Miellées &amp; essaimage</text>
+    <text x="498" y="552" text-anchor="middle" class="sans" font-size="11.5" fill="#2D241C">2ᵉ hausse à 2/3 pleine ou division</text>
+    <text x="498" y="570" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#7A4F10">Arrêt pièges frelon dès fin mai !</text>
+    <line x1="436" y1="514" x2="395" y2="466" stroke="#2F5938" stroke-width="1.5"/>
+    <circle cx="395" cy="466" r="3.5" fill="#2F5938"/>
+  </g>
+
+  <!-- 4. Juillet-Août (bottom left) -->
+  <g>
+    <rect x="26" y="502" width="268" height="80" rx="8" fill="#FBF2DE" stroke="#B67A22" stroke-width="1.4"/>
+    <text x="160" y="522" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#7A4F10">Juil.–Août · Récolte &amp; Varroa</text>
+    <text x="160" y="540" text-anchor="middle" class="sans" font-size="11.6" font-weight="700" fill="#2D241C">Réfractomètre &lt; 18 % H₂O · chasse-abeilles</text>
+    <text x="160" y="557" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#A63F2B">Traitement Varroa AMM dès mi-août !</text>
+    <text x="160" y="573" text-anchor="middle" class="sans" font-size="11" fill="#5D4F42">Pose muselières anti-frelon (5,5–6 mm)</text>
+    <line x1="226" y1="502" x2="246" y2="466" stroke="#B67A22" stroke-width="1.5"/>
+    <circle cx="246" cy="466" r="3.5" fill="#B67A22"/>
+  </g>
+
+  <!-- 5. Septembre-Octobre (mid left) -->
+  <g>
+    <rect x="20" y="242" width="118" height="114" rx="8" fill="#F9EAE5" stroke="#A63F2B" stroke-width="1.3"/>
+    <text x="79" y="261" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7D2919">Sept.–Oct.</text>
+    <text x="79" y="279" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#A63F2B">Pesée 15–20 kg</text>
+    <text x="79" y="295" text-anchor="middle" class="sans" font-size="10.5" fill="#2D241C">(≥ 32–36 kg total)</text>
+    <text x="79" y="311" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C">Sirop 70/30 sept.</text>
+    <text x="79" y="327" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C">Porte anti-souris</text>
+    <text x="79" y="344" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">Déclaration NAPI</text>
+    <line x1="138" y1="308" x2="150" y2="308" stroke="#A63F2B" stroke-width="1.6"/>
+    <circle cx="150" cy="308" r="3.5" fill="#A63F2B"/>
+  </g>
+
+  <!-- 6. Novembre-Décembre (top left) -->
+  <g>
+    <rect x="26" y="26" width="246" height="66" rx="8" fill="#EBF2F7" stroke="#3B5F7A" stroke-width="1.3"/>
+    <text x="149" y="46" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#244258">Nov.–Déc. · Hivernage sec</text>
+    <text x="149" y="64" text-anchor="middle" class="sans" font-size="11.5" fill="#2D241C">Toit isolé 30 mm (anti-condensation)</text>
+    <text x="149" y="81" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#244258">Acide oxalique AMM hors couvain (déc.)</text>
+    <line x1="205" y1="92" x2="241" y2="145" stroke="#3B5F7A" stroke-width="1.5"/>
+    <circle cx="241" cy="145" r="3.5" fill="#3B5F7A"/>
+  </g>
+
+  <!-- ================= RIGHT COLUMN: 3 SPATIAL TECHNICAL MODULES ================= -->
+
+  <!-- MODULE 1: RÉFRACTOMÈTRE & EXTRACTION / MATURATION -->
+  <g transform="translate(646, 14)">
+    <rect x="0" y="0" width="520" height="184" rx="12" fill="#FFFDF8" stroke="#B67A22" stroke-width="1.5"/>
+    <text x="18" y="26" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">Récolte &amp; miellerie : double verrou &amp; maturation</text>
+
+    <!-- Refractometer scale bar -->
+    <text x="18" y="50" class="sans" font-size="11.8" font-weight="700" fill="#2D241C">Réfractomètre (% H₂O) :</text>
+    <rect x="164" y="36" width="126" height="20" rx="4" fill="#2F5938"/>
+    <text x="227" y="50" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFDF8">≤ 17,5 % · Garde longue</text>
+    <rect x="292" y="36" width="84" height="20" rx="4" fill="#B67A22"/>
+    <text x="334" y="50" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFDF8">17,6–18 %</text>
+    <rect x="378" y="36" width="126" height="20" rx="4" fill="#A63F2B"/>
+    <text x="441" y="50" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFDF8">&gt; 18,5 % Fermentation!</text>
+
+    <!-- 4-step extraction chain with visual mini-icons -->
+    <g transform="translate(16, 72)">
+      <!-- Step 1 -->
+      <rect x="0" y="0" width="110" height="96" rx="8" fill="#FBF2DE" stroke="#B67A22" stroke-width="1.2"/>
+      <rect x="36" y="10" width="38" height="24" rx="2" fill="url(#comb-pat)" stroke="#7A4F10" stroke-width="1.2"/>
+      <text x="55" y="52" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#7A4F10">1. Operculé</text>
+      <text x="55" y="68" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#2D241C">≥ 75–80 %</text>
+      <text x="55" y="84" text-anchor="middle" class="sans" font-size="10.5" fill="#5D4F42">+ réfracto &lt; 18 %</text>
+
+      <line x1="112" y1="48" x2="124" y2="48" stroke="#B67A22" stroke-width="1.8" marker-end="url(#arr-ochre)"/>
+
+      <!-- Step 2 -->
+      <rect x="128" y="0" width="110" height="96" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.2"/>
+      <!-- Centrifuge icon -->
+      <circle cx="183" cy="22" r="12" fill="#FFFDF8" stroke="#2D241C" stroke-width="1.2"/>
+      <path d="M 177 22 A 6 6 0 0 1 189 22" fill="none" stroke="#B67A22" stroke-width="1.6"/>
+      <line x1="183" y1="10" x2="183" y2="34" stroke="#8C7A64" stroke-width="1"/>
+      <text x="183" y="52" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#2D241C">2. Extraction</text>
+      <text x="183" y="68" text-anchor="middle" class="sans" font-size="10.8" fill="#5D4F42">Désoperculation</text>
+      <text x="183" y="84" text-anchor="middle" class="sans" font-size="10.8" fill="#5D4F42">centrifuge 22–26 °C</text>
+
+      <line x1="240" y1="48" x2="252" y2="48" stroke="#B67A22" stroke-width="1.8" marker-end="url(#arr-ochre)"/>
+
+      <!-- Step 3 -->
+      <rect x="256" y="0" width="110" height="96" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.2"/>
+      <!-- Double sieve icon -->
+      <rect x="293" y="12" width="36" height="8" rx="2" fill="#E8E1D3" stroke="#2D241C" stroke-width="1.1"/>
+      <rect x="297" y="23" width="28" height="8" rx="2" fill="#D5CAB7" stroke="#2D241C" stroke-width="1.1"/>
+      <text x="311" y="52" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#2D241C">3. 2 Tamis</text>
+      <text x="311" y="68" text-anchor="middle" class="sans" font-size="10.8" fill="#5D4F42">1,5 mm + 500 µm</text>
+      <text x="311" y="84" text-anchor="middle" class="sans" font-size="10.5" fill="#2F5938">Garde le pollen ✓</text>
+
+      <line x1="368" y1="48" x2="380" y2="48" stroke="#B67A22" stroke-width="1.8" marker-end="url(#arr-ochre)"/>
+
+      <!-- Step 4 -->
+      <rect x="384" y="0" width="104" height="96" rx="8" fill="#EDF4EE" stroke="#2F5938" stroke-width="1.3"/>
+      <!-- Maturateur icon -->
+      <rect x="421" y="10" width="30" height="25" rx="2" fill="#E6B954" stroke="#2D241C" stroke-width="1.2"/>
+      <rect x="421" y="10" width="30" height="6" rx="1" fill="#FFFDF8"/>
+      <text x="436" y="52" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#214228">4. Maturation</text>
+      <text x="436" y="68" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#2F5938">5–10 jours</text>
+      <text x="436" y="84" text-anchor="middle" class="sans" font-size="10.5" fill="#5D4F42">Écumage → pots</text>
+    </g>
+  </g>
+
+  <!-- MODULE 2: LUTTE SÉLECTIVE FRELON ASIATIQUE -->
+  <g transform="translate(646, 210)">
+    <rect x="0" y="0" width="520" height="202" rx="12" fill="#FFFDF8" stroke="#2F5938" stroke-width="1.5"/>
+    <text x="18" y="26" class="serif" font-size="15.5" font-weight="700" fill="#214228">Lutte sélective frelon asiatique (Vespa velutina)</text>
+
+    <!-- Left sub-diagram: Mars-Mai selective trap -->
+    <g transform="translate(16, 40)">
+      <rect x="0" y="0" width="238" height="114" rx="8" fill="#EAF3EB" stroke="#2F5938" stroke-width="1.2"/>
+      <text x="119" y="19" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#214228">MARS–MAI UNIQUEMENT · Fondatrices</text>
+      <!-- Selective trap schematic -->
+      <rect x="16" y="32" width="56" height="58" rx="6" fill="#FFFDF8" stroke="#2D241C" stroke-width="1.3"/>
+      <!-- Calibrated entry cone 5-6mm -->
+      <polygon points="16,46 34,53 34,60 16,67" fill="#FBF0D6" stroke="#B67A22" stroke-width="1.1"/>
+      <!-- Escape grid 4mm -->
+      <line x1="72" y1="38" x2="72" y2="62" stroke="#2F5938" stroke-width="2.5" stroke-dasharray="2 2"/>
+      <!-- Sponge bottom (no drowning) -->
+      <rect x="20" y="76" width="48" height="10" rx="2" fill="#D5B580"/>
+      <!-- Annotations -->
+      <text x="82" y="47" class="sans" font-size="11.2" font-weight="700" fill="#7A4F10">Entrée 5–6 mm</text>
+      <text x="82" y="61" class="sans" font-size="10.8" fill="#5D4F42">(bloque frelon europ.)</text>
+      <text x="82" y="78" class="sans" font-size="11.2" font-weight="700" fill="#2F5938">Évasion 4 mm</text>
+      <text x="82" y="92" class="sans" font-size="10.8" fill="#5D4F42">Éponge sans noyade</text>
+      <text x="119" y="108" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#7D2919">Retrait impératif fin mai !</text>
+    </g>
+
+    <!-- Right sub-diagram: Juil-Nov hive muzzle -->
+    <g transform="translate(266, 40)">
+      <rect x="0" y="0" width="238" height="114" rx="8" fill="#FBF2DE" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="119" y="19" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#7A4F10">FIN JUIL.–NOV. · Muselière d'entrée</text>
+      <!-- Hive front + wire mesh muzzle box -->
+      <rect x="14" y="34" width="24" height="58" fill="#E3C48A" stroke="#2D241C" stroke-width="1.2"/>
+      <rect x="38" y="42" width="44" height="44" fill="#FFFDF8" fill-opacity="0.7" stroke="#2D241C" stroke-width="1.3"/>
+      <!-- 5.5-6mm mesh lines -->
+      <g stroke="#5D4F42" stroke-width="0.9">
+        <line x1="49" y1="42" x2="49" y2="86"/>
+        <line x1="60" y1="42" x2="60" y2="86"/>
+        <line x1="71" y1="42" x2="71" y2="86"/>
+        <line x1="38" y1="53" x2="82" y2="53"/>
+        <line x1="38" y1="64" x2="82" y2="64"/>
+        <line x1="38" y1="75" x2="82" y2="75"/>
+      </g>
+      <!-- Bee flying out freely -->
+      <path d="M 38 66 Q 58 55 88 38" fill="none" stroke="#2F5938" stroke-width="1.7" marker-end="url(#arr-green)"/>
+      <!-- Hornet blocked -->
+      <circle cx="96" cy="70" r="6" fill="#2D241C"/>
+      <circle cx="98" cy="70" r="2.2" fill="#E59A24"/>
+      <line x1="87" y1="64" x2="87" y2="78" stroke="#A63F2B" stroke-width="2.2"/>
+      <text x="110" y="48" class="sans" font-size="11.2" font-weight="700" fill="#2F5938">Maille 5,5–6 mm</text>
+      <text x="110" y="63" class="sans" font-size="10.8" fill="#2D241C">Abeilles passent ✓</text>
+      <text x="110" y="79" class="sans" font-size="10.8" font-weight="700" fill="#A63F2B">Frelon tenu loin ✗</text>
+      <text x="110" y="95" class="sans" font-size="10.5" fill="#5D4F42">+ signaler nids MNHN</text>
+    </g>
+
+    <!-- Bottom anti-bottle-trap warning pill -->
+    <rect x="16" y="164" width="488" height="26" rx="6" fill="#F9EAE5" stroke="#A63F2B" stroke-width="1.1"/>
+    <text x="260" y="181" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#7D2919">✗ ZÉRO piège bouteille non sélectif : 95–99 % d'insectes utiles noyés !</text>
+  </g>
+
+  <!-- MODULE 3: TEST DE L'ALLUMETTE — LOQUE AMÉRICAINE -->
+  <g transform="translate(646, 424)">
+    <rect x="0" y="0" width="520" height="172" rx="12" fill="#FDF3F0" stroke="#A63F2B" stroke-width="1.8"/>
+    <text x="18" y="25" class="serif" font-size="15.5" font-weight="700" fill="#7D2919">Dépistage loque américaine : test de l'allumette</text>
+
+    <!-- Cross-section drawing of sunken perforated brood cell + matchstick pulling viscous filament -->
+    <g transform="translate(18, 40)">
+      <rect x="0" y="0" width="218" height="116" rx="8" fill="#FFFDF8" stroke="#D5B8AE" stroke-width="1.2"/>
+      <!-- Wax cells -->
+      <path d="M 16 88 L 16 40 L 50 40 L 50 88 Z" fill="#F5E3B3" stroke="#7A4F10" stroke-width="1.2"/>
+      <path d="M 50 88 L 50 40 L 88 40 L 88 88 Z" fill="#DFC086" stroke="#7A4F10" stroke-width="1.3"/>
+      <path d="M 88 88 L 88 40 L 122 40 L 122 88 Z" fill="#F5E3B3" stroke="#7A4F10" stroke-width="1.2"/>
+      <!-- Healthy flat cap left & right -->
+      <path d="M 16 40 Q 33 35 50 40" fill="#E6C987" stroke="#7A4F10" stroke-width="1.2"/>
+      <path d="M 88 40 Q 105 35 122 40" fill="#E6C987" stroke="#7A4F10" stroke-width="1.2"/>
+      <!-- Sunken dark perforated cap center -->
+      <path d="M 50 40 Q 69 49 88 40" fill="#6E4E37" stroke="#2D241C" stroke-width="1.3"/>
+      <circle cx="69" cy="45" r="4" fill="#2D241C"/>
+      <!-- Brown ropy viscous filament stretching 2-4 cm to matchstick -->
+      <path d="M 67 66 Q 74 44 96 30 Q 112 22 128 19" fill="none" stroke="#6E3B1F" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 69 66 Q 76 46 98 32 Q 113 24 128 20" fill="none" stroke="#A66037" stroke-width="1.4" stroke-linecap="round"/>
+      <!-- Matchstick -->
+      <line x1="126" y1="18" x2="188" y2="11" stroke="#D9B886" stroke-width="5" stroke-linecap="round"/>
+      <line x1="126" y1="18" x2="188" y2="11" stroke="#8C6D46" stroke-width="1"/>
+      <ellipse cx="189" cy="11" rx="5" ry="3.5" fill="#A63F2B"/>
+      <!-- Dimension callout 2-4 cm -->
+      <line x1="74" y1="22" x2="122" y2="12" stroke="#A63F2B" stroke-width="1.1" stroke-dasharray="2 2"/>
+      <text x="166" y="45" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#7D2919">Filament gluant</text>
+      <text x="166" y="60" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#A63F2B">brun 2–4 cm !</text>
+      <text x="166" y="76" text-anchor="middle" class="sans" font-size="10.5" fill="#5D4F42">Odeur colle forte</text>
+      <text x="109" y="106" text-anchor="middle" class="sans" font-size="10.5" fill="#2D241C">Opercules affaissés, sombres &amp; percés</text>
+    </g>
+
+    <!-- Right urgent action card -->
+    <g transform="translate(248, 40)">
+      <rect x="0" y="0" width="256" height="58" rx="8" fill="#A63F2B"/>
+      <text x="128" y="21" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#FFFDF8">DANGER CATÉGORIE 1</text>
+      <text x="128" y="39" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FBF2DE">Déclaration obligatoire DDPP</text>
+      <text x="128" y="53" text-anchor="middle" class="sans" font-size="10.5" fill="#F9EAE5">Spores viables &gt; 40 ans · Antibiotiques interdits</text>
+
+      <rect x="0" y="66" width="256" height="50" rx="8" fill="#FFFDF8" stroke="#C98A7A" stroke-width="1.2"/>
+      <text x="12" y="85" class="sans" font-size="11.2" font-weight="700" fill="#7D2919">• Fermer la ruche <tspan font-weight="400" fill="#2D241C">(anti-pillage 3 km)</tspan></text>
+      <text x="12" y="103" class="sans" font-size="11" fill="#2D241C">• Loque europ. : masse granuleuse <tspan font-weight="700" fill="#2F5938">NON filante</tspan></text>
+    </g>
+  </g>
+</svg>
+</body>
+</html>

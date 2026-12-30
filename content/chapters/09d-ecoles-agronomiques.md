@@ -1,6 +1,6 @@
 Dès que l'on s'intéresse à l'agriculture écologique ou au potager autonome, on se retrouve rapidement plongé dans une véritable guerre de chapelles. D'un côté, des vidéos promettent l'abondance sans effort grâce aux buttes de permaculture ; de l'autre, des maraîchers jurent par le couvert massif du MSV, des micro-fermes vantent les planches standardisées du bio-intensif, des viticulteurs défendent la biodynamie, des pionniers taillent des forêts syntropiques… tandis que des start-up urbaines présentent l'hydroponie comme l'unique avenir alimentaire.
 
-Comment s'y retrouver sans tomber ni dans la naïveté ni dans le cynisme ? En prolongeant la démarche critique du [chapitre 9.3](/cours/mythes-et-science-potager) : **aucune école n'est une religion, et toutes obéissent aux mêmes lois de la physique, de la chimie et de l'écologie**. La photosynthèse, le bilan hydrique, le rapport carbone/azote (C/N), l'activité mycorhizienne et le temps de travail permettent de trier calmement, pour chacune des six grandes approches contemporaines, ce qui est **scientifiquement démontré**, ce qui est **empiriquement fertile**, et ce qui relève du **dogme ou du marketing**.
+Comment s'y retrouver sans tomber ni dans la naïveté ni dans le cynisme ? En prolongeant la démarche critique du [chapitre 15.1](/cours/mythes-et-science-potager) : **aucune école n'est une religion, et toutes obéissent aux mêmes lois de la physique, de la chimie et de l'écologie**. La photosynthèse, le bilan hydrique, le rapport carbone/azote (C/N), l'activité mycorhizienne et le temps de travail permettent de trier calmement, pour chacune des six grandes approches contemporaines, ce qui est **scientifiquement démontré**, ce qui est **empiriquement fertile**, et ce qui relève du **dogme ou du marketing**.
 
 {{figure:ecoles-agronomiques-comparatif.webp|Planche 1 — Dialogue concret entre plusieurs écoles sur une même parcelle : haie arborée et broyat inspirés de la syntropie au fond, planches permanentes serrées du bio-intensif à gauche, planche sous paillage épais vivant façon MSV (mycorhizes et vers de terre en coupe) à droite, et compostage soigné en bordure.|Illustration aquarelle naturaliste réunissant dans un même jardin une haie fruitière étagée, des planches maraîchères bio-intensives, une planche fortement paillée en sol vivant avec coupe de racines et vers de terre, et un composteur en bois}}
 
@@ -16,7 +16,7 @@ Née en Australie en 1978 sous l'impulsion de l'écologue **Bill Mollison** et d
 
 ### Ce qui dérive vers le dogme ou l'erreur agronomique
 
-- **L'amalgame « permaculture = buttes hautes (*Hügelkultur*) »** : comme démontré au [chapitre 9.3](/cours/mythes-et-science-potager), une butte pentue de 70 cm augmente la surface exposée au soleil et au vent, s'assèche plus vite en été et ruisselle à l'arrosage. Hors sol marécageux gorgé d'eau l'hiver, la planche plate paillée surpasse la butte.
+- **L'amalgame « permaculture = buttes hautes (*Hügelkultur*) »** : comme démontré au [chapitre 15.1](/cours/mythes-et-science-potager), une butte pentue de 70 cm augmente la surface exposée au soleil et au vent, s'assèche plus vite en été et ruisselle à l'arrosage. Hors sol marécageux gorgé d'eau l'hiver, la planche plate paillée surpasse la butte.
 - **Le mythe du « potager sans travail »** : un écosystème annuel très productif (légumes-fruits, racines, salades) est maintenu artificiellement en début de succession écologique. Il exige toujours semis, repiquages, gestion de l'eau, récoltes et observations fines.
 - **Les tableaux rigides de « compagnonnage magique »** : associer des strates hautes et basses ainsi que des fleurs mellifères fonctionne très bien écologiquement, mais la plupart des tableaux « aime / n'aime pas » recopiés sur Internet manquent de validation expérimentale reproductible.
 
@@ -33,7 +33,7 @@ Développée dès les années 1980 à Bahia (Brésil) par le chercheur et agricu
 ### Adaptation réaliste au climat tempéré européen
 
 Sous climat tropical humide (25–30 °C toute l'année, 1 800 mm de pluie), un bananier ou un eucalyptus pousse de 4 m par an. En France métropolitaine, l'hiver froid et la lumière basse imposent d'adapter strictement le modèle :
-- **Écarter davantage les lignes d'arbres** (4 à 8 m entre rangées arborées orientées nord-sud, voir le [chapitre 15.3](/cours/agroforesterie-verger-potager)) pour ne pas priver les légumes annuels de soleil printanier.
+- **Écarter davantage les lignes d'arbres** (4 à 8 m entre rangées arborées orientées nord-sud, voir le [chapitre 18.3](/cours/agroforesterie-verger-potager)) pour ne pas priver les légumes annuels de soleil printanier.
 - **Choisir des ligneux tempérés à fort rejet de souche** : saule (*Salix*), aulne glutineux (*Alnus*, fixateur d'azote atmosphérique par symbiose avec la bactérie *Frankia*), sureau, noisetier, peuplier, combinés à la consoude Bocking 14 ou au miscanthus stérile.
 - **Accepter un temps de montée en puissance de 3 à 5 ans** avant que la biomasse produite sur place ne suffise à couvrir tout le sol.
 
@@ -44,14 +44,14 @@ Formalisé en France à partir des années 2010 autour d'un réseau d'agriculteu
 ### Ce qui fonctionne remarquablement bien
 
 - **Zéro travail mécanique du sol** : sans labour ni motoculteur, les réseaux mycéliens mycorhiziens, les galeries verticales des vers de terre anéciques (*Lumbricus terrestris*) et les agrégats cimentés par la glomaline restent intacts. La capacité d'infiltration de l'eau peut être multipliée par 3 à 5 en quelques années.
-- **Apports carbonés massifs en surface** : foin, paille, broyat de bois (BRF), feuilles mortes ou couverts végétaux détruits à plat (voir le [chapitre 12.1](/cours/engrais-verts-couverts-vegetaux)) forment un manteau de 10 à 25 cm qui coupe l'évaporation, bloque la levée des adventices et nourrit la chaîne trophique par le haut.
+- **Apports carbonés massifs en surface** : foin, paille, broyat de bois (BRF), feuilles mortes ou couverts végétaux détruits à plat (voir le [chapitre 9.1](/cours/engrais-verts-couverts-vegetaux)) forment un manteau de 10 à 25 cm qui coupe l'évaporation, bloque la levée des adventices et nourrit la chaîne trophique par le haut.
 - **Résilience hydrique et portance** : en été caniculaire comme après un orage de 60 mm, un sol MSV reste frais, grumeleux et praticable sans battance ni croûte.
 
 ### Les vraies limites de terrain (à anticiper pour ne pas échouer)
 
 - **Le retard de réchauffement printanier** : une épaisse couverture claire de paille réfléchit le rayonnement solaire (albédo élevé) et isole la terre. En mars–avril, le sol sous paillis épais peut rester **2 à 4 °C plus froid** qu'une planche nue ou sous compost noir, retardant levées et plantations précoces. Parade : écarter le paillis 10 jours avant le semis ou utiliser une bâche d'occultation noire au dégel.
 - **La pression des limaces et campagnols** : au printemps, par temps doux et pluvieux (climat océanique), le paillis humide offre gîte et couvert aux limaces grises (*Deroceras reticulatum*) et aux rongeurs. Le MSV impose souvent de privilégier les **plants repiqués** (mottes pressées vigoureuses) plutôt que les semis directs fragiles.
-- **La faim d'azote temporaire et le « transfert de fertilité »** : un matériau très carboné (C/N > 60 comme la paille ou le broyat pur) mal piloté peut immobiliser l'azote minéral en surface (voir le [chapitre 12.2](/cours/compostage-avance-brf-bokashi)). Surtout, importer chaque année 100 à 200 m³/ha de foin, paille ou broyat revient à **prélever de la fertilité sur 5 à 10 hectares extérieurs** pour enrichir 1 hectare de maraîchage : vertueux lorsqu'on valorise des déchets verts locaux gratuits (élagage urbain, tontes, refus de foin), mais non généralisable sans engrais verts produits *in situ*.
+- **La faim d'azote temporaire et le « transfert de fertilité »** : un matériau très carboné (C/N > 60 comme la paille ou le broyat pur) mal piloté peut immobiliser l'azote minéral en surface (voir le [chapitre 9.2](/cours/compostage-avance-brf-bokashi)). Surtout, importer chaque année 100 à 200 m³/ha de foin, paille ou broyat revient à **prélever de la fertilité sur 5 à 10 hectares extérieurs** pour enrichir 1 hectare de maraîchage : vertueux lorsqu'on valorise des déchets verts locaux gratuits (élagage urbain, tontes, refus de foin), mais non généralisable sans engrais verts produits *in situ*.
 
 ## 4. Le maraîchage bio-intensif : planches standardisées, précision et rentabilité
 
@@ -59,8 +59,8 @@ Héritier direct des **maraîchers parisiens du XIXᵉ siècle** (qui nourrissai
 
 ### Ses atouts mesurables
 
-- **Standardisation absolue** : toutes les planches permanentes font exactement 75 ou 80 cm de large et la même longueur (15, 25 ou 30 m), séparées par des passe-pieds étroits (30–40 cm). Filets anti-insectes, voiles P17, bâches d'occultation et rampes d'irrigation deviennent 100 % interchangeables (voir le [chapitre 11.2](/cours/passer-au-micro-maraichage)).
-- **Enchaînement de 2 à 4 récoltes par planche et par an** : grâce aux plants élevés en pépinière (mottes pressées, [chapitre 9.2](/cours/mottes-pressees-et-pepiniere)), la planche est occupée dès le jour J par un plant déjà fort, qui ferme vite le rang et étouffe les mauvaises herbes.
+- **Standardisation absolue** : toutes les planches permanentes font exactement 75 ou 80 cm de large et la même longueur (15, 25 ou 30 m), séparées par des passe-pieds étroits (30–40 cm). Filets anti-insectes, voiles P17, bâches d'occultation et rampes d'irrigation deviennent 100 % interchangeables (voir le [chapitre 24.1](/cours/passer-au-micro-maraichage)).
+- **Enchaînement de 2 à 4 récoltes par planche et par an** : grâce aux plants élevés en pépinière (mottes pressées, [chapitre 11.1](/cours/mottes-pressees-et-pepiniere)), la planche est occupée dès le jour J par un plant déjà fort, qui ferme vite le rang et étouffe les mauvaises herbes.
 - **Réchauffement rapide et propreté** : le lit de compost mûr sombre en surface (2 à 5 cm en *No-Dig*) absorbe la chaleur printanière, permet des semis directs très précis au semoir manuel et limite drastiquement les refuges à limaces.
 - **Viabilité économique prouvée** : c'est l'école qui affiche aujourd'hui les meilleurs résultats documentés en chiffre d'affaires par mètre carré et en revenu horaire sur micro-ferme manuelle.
 
@@ -87,7 +87,7 @@ Dans le célèbre **essai DOK** mené en Suisse depuis 1978 par le FiBL et Agros
 
 La biodynamie ajoute à cette excellente base agronomique des pratiques spécifiques issues de l'anthroposophie :
 - **Les préparations 500 (bouse de corne)** — environ 100 g de bouse fermentée dans une corne de vache enterrée l'hiver, brassée en vortex (« dynamisée ») 1 heure dans 30 à 50 L d'eau pour 1 hectare — et **501 (silice de corne)** (environ 4 g/ha pulvérisés en brouillard), ainsi que les préparations de compost 502 à 507.
-- **Le calendrier sidéral des constellations** (Maria Thun), déjà analysé au [chapitre 9.3](/cours/mythes-et-science-potager).
+- **Le calendrier sidéral des constellations** (Maria Thun), déjà analysé au [chapitre 15.1](/cours/mythes-et-science-potager).
 
 À ce jour, les synthèses rigoureuses qui isolent **l'effet propre des préparations homéopathiques** face à un **témoin bio identique recevant le même compost** (notamment la revue critique de **Linda Chalker-Scott, 2013**, *HortTechnology*, et les essais factoriels en double aveugle) ne mettent en évidence **aucun effet agronomique reproductible ni mécanisme physico-chimique démontré** imputable aux préparations 500 et 501, à la corne ou aux positions planétaires. Quant à l'argument « ça marche chez moi », il illustre parfaitement l'absence de demi-planche témoin : un jardinier qui soigne son compost, paille sa terre et observe ses plants chaque matin obtient de magnifiques légumes avec ou sans dynamisation !
 
@@ -102,7 +102,7 @@ L'hydroponie cultive les plantes sans terre : les racines baignent dans une solu
 ### Des avantages physiques réels dans des niches précises
 
 - **Économie d'eau spectaculaire en circuit fermé** : l'eau qui n'est pas absorbée par les racines est recirculée sans aucune perte par percolation profonde ni évaporation du sol. La consommation hydrique chute de **70 à 90 %** par rapport à une culture de plein champ mal paillée — un atout notable en zone hyper-aride ou désertique.
-- **Vitesse et propreté sanitaire** : en contrôlant précisément la conductivité électrique (EC), le pH (5,5–6,2), l'oxygène dissous (O₂) et l'éclairage LED, on récolte une laitue en 28–35 jours, sans aucun risque de métaux lourds sur un toit urbain pollué (voir le [chapitre 12.4](/cours/sols-urbains-pollution-metaux-lourds)).
+- **Vitesse et propreté sanitaire** : en contrôlant précisément la conductivité électrique (EC), le pH (5,5–6,2), l'oxygène dissous (O₂) et l'éclairage LED, on récolte une laitue en 28–35 jours, sans aucun risque de métaux lourds sur un toit urbain pollué (voir le [chapitre 9.4](/cours/sols-urbains-pollution-metaux-lourds)).
 
 ### Les angles morts écologiques et énergétiques majeurs
 

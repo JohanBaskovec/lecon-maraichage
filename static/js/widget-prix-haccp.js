@@ -126,7 +126,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Gestion &amp; conformité • Chapitre 22.3</p>
+        <p class="lab-kicker">Gestion &amp; conformité • Chapitre 26.5</p>
         <h3>Calculer son vrai prix de revient &amp; générer sa liste de contrôle étiquetage / HACCP</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

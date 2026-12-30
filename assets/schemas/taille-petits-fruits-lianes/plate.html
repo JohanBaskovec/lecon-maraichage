@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 586px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 586px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="586">
+<svg viewBox="0 0 1140 586" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="soil-std" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A7C59"/>
+      <stop offset="100%" stop-color="#6B5036"/>
+    </linearGradient>
+    <linearGradient id="soil-calc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D8CEBC"/>
+      <stop offset="100%" stop-color="#B8AA92"/>
+    </linearGradient>
+    <linearGradient id="acid-mix" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6A4A32"/>
+      <stop offset="100%" stop-color="#4A3221"/>
+    </linearGradient>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="586" fill="url(#paper-bg)"/>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 1 (TOP-LEFT): CASSISSIER (BOIS > 3 ANS SUPPRIMÉ À RAS)            -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="14" width="548" height="272" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="37" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Cassissier (Ribes nigrum) : rajeunissement hivernal</text>
+
+  <!-- Soil + BRF mulch -->
+  <rect x="28" y="232" width="330" height="42" rx="4" fill="url(#soil-std)"/>
+  <rect x="28" y="224" width="330" height="9" fill="#B89464" stroke="#6E4E34" stroke-width="1"/>
+  <text x="193" y="258" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#FAF7F0">Souche enterrée +5–8 cm · Paillis BRF 8–10 cm</text>
+
+  <!-- Multi-stem bush centered at x=190, y=226 -->
+  <g transform="translate(190,226)">
+    <!-- OLD WOOD > 3-4 years (dark thick gnarled branches with RED cut bars at base!) -->
+    <path d="M -8 0 C -26 -46, -54 -96, -72 -134 M -44 -78 L -78 -98" fill="none" stroke="#453428" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M 10 0 C 30 -52, 58 -102, 76 -138 M 46 -80 L 82 -96" fill="none" stroke="#453428" stroke-width="7.5" stroke-linecap="round"/>
+    <!-- Red cut marks at ground level -->
+    <line x1="-24" y1="-10" x2="2" y2="-20" stroke="#A63F2B" stroke-width="3.2"/>
+    <line x1="2" y1="-20" x2="26" y2="-10" stroke="#A63F2B" stroke-width="3.2"/>
+    <circle cx="-13" cy="-15" r="7" fill="#A63F2B"/>
+    <text x="-13" y="-11" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#FFF">✂</text>
+    <circle cx="15" cy="-15" r="7" fill="#A63F2B"/>
+    <text x="15" y="-11" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#FFF">✂</text>
+
+    <!-- 2-YEAR WOOD (medium ochre-olive) -->
+    <path d="M -4 0 C -14 -54, -26 -108, -34 -152" fill="none" stroke="#8C7343" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 5 0 C 16 -54, 28 -108, 36 -150" fill="none" stroke="#8C7343" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- 1-YEAR VIGOROUS SHOOTS N-1 (bright green, most fertile, plump flower buds!) -->
+    <path d="M -12 0 C -44 -40, -82 -76, -110 -122" fill="none" stroke="#2F5938" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M -2 0 C -4 -58, -8 -116, -6 -160" fill="none" stroke="#2F5938" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 4 0 C 8 -58, 12 -116, 14 -158" fill="none" stroke="#2F5938" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 14 0 C 46 -40, 82 -76, 108 -120" fill="none" stroke="#2F5938" stroke-width="4.2" stroke-linecap="round"/>
+
+    <!-- Plump fruit buds along 1-year wood -->
+    <g fill="#6B3C73" stroke="#FAF7F0" stroke-width="0.6">
+      <circle cx="-74" cy="-84" r="3.4"/><circle cx="-94" cy="-104" r="3.4"/>
+      <circle cx="-7" cy="-98" r="3.4"/><circle cx="-7" cy="-130" r="3.4"/>
+      <circle cx="11" cy="-96" r="3.4"/><circle cx="13" cy="-128" r="3.4"/>
+      <circle cx="76" cy="-84" r="3.4"/><circle cx="94" cy="-102" r="3.4"/>
+    </g>
+  </g>
+
+  <!-- Right legend / rules for Panel 1 -->
+  <rect x="370" y="54" width="178" height="62" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="459" y="72" text-anchor="middle" class="serif" font-size="12.8" font-weight="700" fill="#26482B">✓ Bois d'1 an (N−1)</text>
+  <text x="459" y="88" text-anchor="middle" class="sans" font-size="10.8" fill="#2F5938">Écorce claire = le plus fertile</text>
+  <text x="459" y="103" text-anchor="middle" class="sans" font-size="10.4" fill="#5D4F42">Touffe : 10–12 tiges échelonnées</text>
+
+  <rect x="370" y="126" width="178" height="72" rx="7" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="459" y="144" text-anchor="middle" class="serif" font-size="12.8" font-weight="700" fill="#7D2919">✂ Supprimer &gt; 3–4 ans</text>
+  <text x="459" y="160" text-anchor="middle" class="sans" font-size="10.6" fill="#2D241C">Couper à ras 3–4 vieilles tiges</text>
+  <text x="459" y="174" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#7D2919">sombres / hiver (1/3 du bois)</text>
+  <text x="459" y="188" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">Élimine aussi la sésie (moelle noire)</text>
+
+  <rect x="370" y="208" width="178" height="62" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="459" y="226" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#7A4F10">Groseillier / Casseille :</text>
+  <text x="459" y="241" text-anchor="middle" class="sans" font-size="10.4" fill="#2D241C">Fructifie sur bois 2–3 ans</text>
+  <text x="459" y="256" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">Gobelet aéré (anti-oïdium)</text>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 2 (TOP-RIGHT): MÛRIER SANS ÉPINES SUR 3 FILS EN ÉVENTAIL          -->
+  <!-- ======================================================================= -->
+  <rect x="578" y="14" width="548" height="272" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="596" y="37" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">2. Mûrier sans épines : éventail alterné sur 3 fils</text>
+
+  <!-- Soil line -->
+  <rect x="594" y="232" width="516" height="42" rx="4" fill="url(#soil-std)"/>
+  <line x1="594" y1="232" x2="1110" y2="232" stroke="#4D3724" stroke-width="2"/>
+
+  <!-- Two acacia posts (left x=646, right x=1064) buried deep -->
+  <rect x="640" y="64" width="14" height="202" rx="2" fill="#A68258" stroke="#4D3724" stroke-width="1.5"/>
+  <rect x="1056" y="64" width="14" height="202" rx="2" fill="#A68258" stroke="#4D3724" stroke-width="1.5"/>
+
+  <!-- 3 Horizontal galvanized wires at 0.60 m (y=182), 1.20 m (y=130), 1.80 m (y=78) -->
+  <g stroke="#5D6B75" stroke-width="2.2">
+    <line x1="654" y1="78" x2="1056" y2="78"/>
+    <line x1="654" y1="130" x2="1056" y2="130"/>
+    <line x1="654" y1="182" x2="1056" y2="182"/>
+  </g>
+  <!-- Wire height labels on left -->
+  <g class="sans" font-size="10.8" font-weight="700" fill="#25435A" text-anchor="end">
+    <text x="634" y="82">1,80 m</text>
+    <text x="634" y="134">1,20 m</text>
+    <text x="634" y="186">0,60 m</text>
+  </g>
+
+  <!-- Central rootstock at x=855, y=232 -->
+  <!-- LEFT SIDE: 2ND-YEAR FRUITING CANES (dark woody + blackberries) -->
+  <g fill="none" stroke="#6E4438" stroke-width="4" stroke-linecap="round">
+    <path d="M 852 232 C 838 190, 790 182, 678 182"/>
+    <path d="M 852 232 C 840 164, 800 130, 678 130"/>
+    <path d="M 852 232 C 844 132, 816 78, 678 78"/>
+  </g>
+  <!-- Blackberries along left canes -->
+  <g fill="#2B1C2F" stroke="#FAF7F0" stroke-width="0.6">
+    <circle cx="716" cy="86" r="4.5"/><circle cx="758" cy="84" r="4.5"/><circle cx="800" cy="88" r="4.5"/>
+    <circle cx="704" cy="138" r="4.5"/><circle cx="748" cy="136" r="4.5"/><circle cx="792" cy="138" r="4.5"/>
+    <circle cx="712" cy="190" r="4.5"/><circle cx="760" cy="190" r="4.5"/>
+  </g>
+  <!-- Red cut indicator on left fruiting side -->
+  <circle cx="826" cy="218" r="9" fill="#A63F2B"/>
+  <text x="826" y="222" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF">✂</text>
+
+  <!-- RIGHT SIDE: 1ST-YEAR FRESH GREEN SHOOTS FOR NEXT YEAR (N+1) -->
+  <g fill="none" stroke="#2F5938" stroke-width="4" stroke-linecap="round">
+    <path d="M 858 232 C 872 190, 920 182, 1034 182"/>
+    <path d="M 858 232 C 870 164, 910 130, 1034 130"/>
+    <path d="M 858 232 C 866 132, 894 78, 1034 78"/>
+  </g>
+  <!-- Fresh green leaves on right canes -->
+  <g fill="#5A8B5E" stroke="#26482B" stroke-width="0.9">
+    <ellipse cx="932" cy="76" rx="8" ry="4"/><ellipse cx="984" cy="76" rx="8" ry="4"/>
+    <ellipse cx="944" cy="128" rx="8" ry="4"/><ellipse cx="998" cy="128" rx="8" ry="4"/>
+    <ellipse cx="950" cy="180" rx="8" ry="4"/><ellipse cx="1004" cy="180" rx="8" ry="4"/>
+  </g>
+
+  <!-- Left / Right side badges -->
+  <rect x="668" y="46" width="166" height="24" rx="5" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.2"/>
+  <text x="751" y="62" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#7D2919">Cannes 2ᵉ an (fruits → ✂)</text>
+
+  <rect x="876" y="46" width="166" height="24" rx="5" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="959" y="62" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#26482B">Pousses de l'année (N+1)</text>
+
+  <text x="855" y="257" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#FAF7F0">Piquets acacia Ø 10–12 cm (espacés 3 m) · Coupe rase côté gauche après récolte · 6–12 kg/pied</text>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 3 (BOTTOM-LEFT): MYRTILLIER EN FOSSE ISOLÉE ACIDE pH 4,5–5,2      -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="300" width="548" height="272" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="323" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">3. Myrtillier : fosse isolée acide (pH 4,5–5,2) + eau de pluie</text>
+
+  <!-- Surrounding alkaline garden soil -->
+  <rect x="28" y="424" width="354" height="136" rx="5" fill="url(#soil-calc)" stroke="#9C8E78" stroke-width="1.2"/>
+  <text x="64" y="476" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#5D4F42">Sol jardin</text>
+  <text x="64" y="490" text-anchor="middle" class="sans" font-size="10" fill="#7D2919">calcaire</text>
+  <text x="64" y="504" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">pH &gt; 6,5</text>
+
+  <text x="346" y="476" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#5D4F42">Sol jardin</text>
+  <text x="346" y="490" text-anchor="middle" class="sans" font-size="10" fill="#7D2919">calcaire</text>
+
+  <!-- Excavated pit (x=104..306, y=424..534) -->
+  <!-- Acid organic substrate fill -->
+  <rect x="108" y="428" width="194" height="82" fill="url(#acid-mix)"/>
+  <!-- Pine bark mulch layer (8-10 cm) -->
+  <rect x="106" y="418" width="198" height="12" rx="3" fill="#8C5332" stroke="#4D2B17" stroke-width="1"/>
+  <!-- OPEN drained bottom: 10 cm siliceous pozzolan gravel -->
+  <rect x="108" y="510" width="194" height="22" fill="#8E857B" stroke="#5A524B" stroke-width="1"/>
+  <g fill="#5C534B">
+    <circle cx="126" cy="521" r="4"/><circle cx="152" cy="520" r="4.5"/><circle cx="180" cy="522" r="4"/>
+    <circle cx="208" cy="520" r="4.5"/><circle cx="236" cy="522" r="4"/><circle cx="264" cy="520" r="4.5"/><circle cx="288" cy="521" r="4"/>
+  </g>
+  <!-- IMPERMEABLE SIDE LINER WALLS ONLY (thick blue-slate vertical barrier) -->
+  <line x1="106" y1="422" x2="106" y2="532" stroke="#25435A" stroke-width="5.5"/>
+  <line x1="304" y1="422" x2="304" y2="532" stroke="#25435A" stroke-width="5.5"/>
+  <!-- Drainage arrows flanking clean pill through open bottom -->
+  <line x1="126" y1="534" x2="126" y2="554" stroke="#3B5F7A" stroke-width="2" marker-end="url(#arr-slate)"/>
+  <line x1="284" y1="534" x2="284" y2="554" stroke="#3B5F7A" stroke-width="2" marker-end="url(#arr-slate)"/>
+  <rect x="142" y="537" width="126" height="19" rx="4" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1"/>
+  <text x="205" y="550" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#25435A">Fond OUVERT drainé</text>
+
+  <!-- Blueberry bush + shallow ericoid root mat (0-30 cm) -->
+  <g transform="translate(205,420)">
+    <!-- Dense shallow fibrous roots (0-30 cm) -->
+    <path d="M 0 2 C -24 14, -48 22, -74 28 M 0 2 C -16 20, -34 34, -56 44 M 0 2 C 24 14, 48 22, 74 28 M 0 2 C 16 20, 34 34, 56 44 M 0 2 L 0 42"
+          fill="none" stroke="#E6D2B8" stroke-width="1.8"/>
+    <!-- Shrub branches -->
+    <path d="M -4 0 L -22 -48 M 0 0 L -4 -60 M 4 0 L 20 -52 M 2 -14 L 36 -38 M -2 -16 L -36 -34" stroke="#5D4230" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Foliage + blue berries -->
+    <ellipse cx="-24" cy="-46" rx="22" ry="16" fill="#4F7D57" opacity="0.9"/>
+    <ellipse cx="22" cy="-48" rx="22" ry="16" fill="#3F6E48" opacity="0.9"/>
+    <ellipse cx="0" cy="-60" rx="24" ry="17" fill="#5E8E64" opacity="0.9"/>
+    <g fill="#2F4D7D" stroke="#FAF7F0" stroke-width="0.6">
+      <circle cx="-18" cy="-42" r="4"/><circle cx="-10" cy="-38" r="4"/>
+      <circle cx="14" cy="-44" r="4"/><circle cx="22" cy="-40" r="4"/>
+      <circle cx="0" cy="-54" r="4"/>
+    </g>
+  </g>
+
+  <!-- Rainwater cloud icon above bush (ONLY rainwater!) -->
+  <g transform="translate(88,354)">
+    <path d="M -22 6 C -30 6, -32 -6, -20 -8 C -16 -18, 2 -20, 8 -10 C 20 -12, 28 -2, 22 6 Z" fill="#D4E2EC" stroke="#3B5F7A" stroke-width="1.4"/>
+    <line x1="-10" y1="12" x2="-14" y2="22" stroke="#3B5F7A" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="2" y1="12" x2="-2" y2="22" stroke="#3B5F7A" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="14" y1="12" x2="10" y2="22" stroke="#3B5F7A" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <text x="88" y="394" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#25435A">✓ Eau de PLUIE</text>
+  <text x="88" y="407" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#7D2919">✗ Zéro robinet</text>
+
+  <!-- Pit dimensions text inside substrate -->
+  <text x="205" y="476" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#FAF7F0">Fosse 80–100 × 45–50 cm</text>
+  <text x="205" y="491" text-anchor="middle" class="sans" font-size="9.8" fill="#F2DEC6">40 % écorces pin + 30 % sciure</text>
+  <text x="205" y="503" text-anchor="middle" class="sans" font-size="9.8" fill="#F2DEC6">+ 30 % terre bruyère (sans tourbe)</text>
+
+  <!-- Right callout cards for Panel 3 -->
+  <rect x="392" y="338" width="158" height="68" rx="7" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="471" y="356" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#25435A">Film latéral étanche</text>
+  <text x="471" y="372" text-anchor="middle" class="sans" font-size="10.4" fill="#2D241C">Bloque les remontées</text>
+  <text x="471" y="386" text-anchor="middle" class="sans" font-size="10.4" fill="#2D241C">calcaires · Fond ouvert</text>
+  <text x="471" y="400" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#25435A">pouzzolane siliceuse</text>
+
+  <rect x="392" y="416" width="158" height="68" rx="7" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="471" y="434" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#7D2919">✗ 4 erreurs fatales</text>
+  <text x="471" y="449" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C">1. Eau calcaire (HCO₃⁻)</text>
+  <text x="471" y="463" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C">2. Mélange terre jardin</text>
+  <text x="471" y="477" text-anchor="middle" class="sans" font-size="10.2" fill="#7D2919">3. Cendre · 4. Motte sèche</text>
+
+  <rect x="392" y="494" width="158" height="64" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="471" y="512" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#26482B">2–3 variétés synchrones</text>
+  <text x="471" y="527" text-anchor="middle" class="sans" font-size="10.2" fill="#2F5938">+30 à +50 % récolte</text>
+  <text x="471" y="542" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">Bac 80–120 L si pH &gt; 7,5</text>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 4 (BOTTOM-RIGHT): KIWI — PERGOLA EN T 5 FILS + 1 ♂ / 4 ♀          -->
+  <!-- ======================================================================= -->
+  <rect x="578" y="300" width="548" height="272" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="596" y="323" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">4. Kiwi / Kiwaï : pergola en T (5 fils) &amp; pollinisation 1 ♂ / 4 ♀</text>
+
+  <!-- Left half of Panel 4: Structural End-View of Heavy T-Pergola (x=594..882) -->
+  <rect x="594" y="510" width="290" height="48" rx="4" fill="url(#soil-std)"/>
+  <line x1="594" y1="510" x2="884" y2="510" stroke="#4D3724" stroke-width="2"/>
+
+  <!-- Heavy acacia T-post centered at x=740 (shifted down 14 px for clean header clearance!) -->
+  <rect x="731" y="390" width="18" height="160" rx="2" fill="#A68258" stroke="#4D3724" stroke-width="1.8"/>
+  <!-- Crossbar (1,60 m wide) -->
+  <rect x="628" y="382" width="224" height="13" rx="3" fill="#B59164" stroke="#4D3724" stroke-width="1.6"/>
+  <!-- Diagonal struts supporting crossbar -->
+  <line x1="731" y1="430" x2="674" y2="395" stroke="#8C6B43" stroke-width="5.5"/>
+  <line x1="749" y1="430" x2="806" y2="395" stroke="#8C6B43" stroke-width="5.5"/>
+
+  <!-- 5 steel wire anchors Ø 3 mm across T-bar -->
+  <g fill="#25435A" stroke="#FAF7F0" stroke-width="1">
+    <circle cx="638" cy="382" r="4.5"/>
+    <circle cx="689" cy="382" r="4.5"/>
+    <circle cx="740" cy="382" r="5" fill="#A63F2B"/>
+    <circle cx="791" cy="382" r="4.5"/>
+    <circle cx="842" cy="382" r="4.5"/>
+  </g>
+  <rect x="596" y="336" width="286" height="20" rx="5" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1"/>
+  <text x="739" y="350" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#25435A">Traverse 1,50–1,80 m · 5 fils Ø 3 mm (charge 250 kg)</text>
+
+  <!-- Kiwi vine trunk climbing center post and draping fruiting shoots across lateral wires -->
+  <path d="M 724 510 C 718 472, 728 428, 738 380" fill="none" stroke="#6E4E34" stroke-width="5"/>
+  <!-- Green fruiting canopy curving out over all 5 wires -->
+  <path d="M 740 380 C 708 372, 660 374, 624 402 M 740 380 C 772 372, 820 374, 856 402" fill="none" stroke="#2F5938" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#5A8B5E" stroke="#26482B" stroke-width="1">
+    <ellipse cx="660" cy="376" rx="14" ry="7"/><ellipse cx="704" cy="372" rx="15" ry="7"/>
+    <ellipse cx="776" cy="372" rx="15" ry="7"/><ellipse cx="820" cy="376" rx="14" ry="7"/>
+  </g>
+  <!-- Hanging kiwis under canopy -->
+  <g fill="#9A7643" stroke="#5A422C" stroke-width="1">
+    <ellipse cx="654" cy="404" rx="5.5" ry="8"/><ellipse cx="688" cy="402" rx="5.5" ry="8"/>
+    <ellipse cx="792" cy="402" rx="5.5" ry="8"/><ellipse cx="826" cy="404" rx="5.5" ry="8"/>
+  </g>
+
+  <!-- Height & buried depth rulers -->
+  <line x1="606" y1="382" x2="606" y2="510" stroke="#5D4F42" stroke-width="1.4"/>
+  <line x1="601" y1="382" x2="611" y2="382" stroke="#5D4F42" stroke-width="1.4"/>
+  <line x1="601" y1="510" x2="611" y2="510" stroke="#5D4F42" stroke-width="1.4"/>
+  <text x="612" y="454" class="sans" font-size="10.2" font-weight="700" fill="#2D241C">1,95 m</text>
+  <text x="802" y="534" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#FAF7F0">Scellé 70–80 cm · sol pH 5,5–6,8</text>
+  <text x="802" y="549" text-anchor="middle" class="sans" font-size="9.8" fill="#E8DCC8">(non calcaire · anti-chlorose)</text>
+
+  <!-- Right half of Panel 4: Dioecious 1 ♂ / 4 ♀ top-down plan + pruning rule -->
+  <rect x="896" y="338" width="214" height="122" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="1003" y="356" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#26482B">Dioïque : 1 mâle / 3–6 femelles</text>
+  <!-- 1 male center + 4 females around (< 10-15 m) -->
+  <g transform="translate(1003,404)">
+    <!-- Pollen dashed lines -->
+    <line x1="0" y1="0" x2="-58" y2="-22" stroke="#B67A22" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <line x1="0" y1="0" x2="58" y2="-22" stroke="#B67A22" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <line x1="0" y1="0" x2="-58" y2="24" stroke="#B67A22" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <line x1="0" y1="0" x2="58" y2="24" stroke="#B67A22" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <!-- Male center -->
+    <circle cx="0" cy="0" r="16" fill="#B67A22" stroke="#7A4F10" stroke-width="1.6"/>
+    <text x="0" y="5" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFF">1 ♂</text>
+    <!-- 4 Females -->
+    <circle cx="-62" cy="-22" r="14" fill="#2F5938"/><text x="-62" y="-17" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFF">♀</text>
+    <circle cx="62" cy="-22" r="14" fill="#2F5938"/><text x="62" y="-17" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFF">♀</text>
+    <circle cx="-62" cy="24" r="14" fill="#2F5938"/><text x="-62" y="29" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFF">♀</text>
+    <circle cx="62" cy="24" r="14" fill="#2F5938"/><text x="62" y="29" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFF">♀</text>
+  </g>
+  <text x="1003" y="451" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#5D4F42">Floraison synchrone · &lt; 10–15 m</text>
+
+  <!-- Pruning calendar alert -->
+  <rect x="896" y="468" width="214" height="90" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="1003" y="486" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#7D2919">✂ Taille d'hiver AVANT MARS</text>
+  <text x="1003" y="502" text-anchor="middle" class="sans" font-size="10.4" fill="#2D241C">Déc.–mi-fév. (sinon pleurs de sève !)</text>
+  <text x="1003" y="518" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#26482B">Sarments 1 an à 8–12 yeux</text>
+  <text x="1003" y="534" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">En vert : 3–5 f. après dernier fruit</text>
+  <text x="1003" y="549" text-anchor="middle" class="sans" font-size="10" fill="#7D2919">Alcool 70° sécateur (anti-PSA)</text>
+</svg>
+</body>
+</html>

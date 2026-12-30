@@ -9,7 +9,7 @@ Sur un sachet de graines, la mention la plus structurante est rarement la photo 
 | Critère | Variété population (reproductible) | Hybride F1 (première génération) |
 | :--- | :--- | :--- |
 | **Principe** | **Population diversifiée** (chez les allogames) ou **lignée fixée** (chez les autogames), sélectionnée sur plusieurs générations. | Croisement contrôlé de deux lignées pures parentales (parfois assisté, jamais transgénique OGM en jardinage). |
-| **Récolte de graines** | **Fidèle** (surtout sur autogames : tomate, haricot, pois, laitue — [Ch. 15.2](/cours/produire-semences-paysannes)). | **Non fidèle** : la génération F2 éclate en plantes hétérogènes aux traits imprévisibles. |
+| **Récolte de graines** | **Fidèle** (surtout sur autogames : tomate, haricot, pois, laitue — [Ch. 12.3](/cours/produire-semences-paysannes)). | **Non fidèle** : la génération F2 éclate en plantes hétérogènes aux traits imprévisibles. |
 | **Homogénéité** | Récolte légèrement étalée (un atout au potager familial !). | Maturité très groupée, calibrage uniforme (utile en vente professionnelle). |
 | **Résistances et vigueur** | Grande diversité génétique, adaptation progressive à votre terroir. | Vigueur hybride (*hétérosis*) et résistances empilées ciblées (mildiou, *Bremia*, oïdium). |
 | **Coût du sachet** | Modéré (3 à 4 € pour 50 à 500 graines, plusieurs saisons). | Plus élevé (4 à 8 €), souvent très peu de graines (10 à 20 graines de tomate ou de courgette). |

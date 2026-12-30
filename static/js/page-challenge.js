@@ -128,19 +128,19 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             : "Composer un panier sobre de 8 sachets bio reproductibles adaptés à mes 4 groupes de rotation + test des vieux sachets",
           effects: { soil: 4, water: 2, bio: 5, harvest: 2 },
           lesson:
-            "Excellent départ (Ch. 10.1 & 5.1) : un panier sobre, des variétés adaptées au climat et un test germinatif évitent les semis perdus et le découragement.",
+            "Excellent départ (Ch. 12.1 & 5.1) : un panier sobre, des variétés adaptées au climat et un test germinatif évitent les semis perdus et le découragement.",
         },
         {
           label: "Acheter 25 sachets variés (y compris variétés tardives exotiques) sans plan de rotation précis",
           effects: { soil: -3, water: -2, bio: 0, harvest: 0.5 },
           lesson:
-            "Piège classique d'année 1 : trop d'espèces dispersent votre attention et les variétés trop tardives peinent à mûrir avant l'automne (Ch. 10.1).",
+            "Piège classique d'année 1 : trop d'espèces dispersent votre attention et les variétés trop tardives peinent à mûrir avant l'automne (Ch. 12.1).",
         },
         {
           label: "Ressemer uniquement un vieux sachet de panais de 4 ans et des graines récupérées sur une courge achetée au marché",
           effects: { soil: 0, water: 0, bio: -2, harvest: -1 },
           lesson:
-            "Double risque : le panais ne germe plus passé 2 ans, et une courge allogame non certifiée peut s'être hybridée avec une coloquinte amère (Ch. 8.2 & 10.1).",
+            "Double risque : le panais ne germe plus passé 2 ans, et une courge allogame non certifiée peut s'être hybridée avec une coloquinte amère (Ch. 8.3 & 12.1).",
         },
       ],
     },
@@ -156,7 +156,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Affûter le sarcloir à 25–30° et le sécateur à 20–25° (biseau extérieur seul), installer une cuve opaque sur le cabanon et préparer un châssis lumineux pour les mottes",
           effects: { soil: 3, water: 12, bio: 2, harvest: 2.5 },
           lesson:
-            "Anticiper la récupération d'eau de pluie avant le printemps et affûter ses outils fait gagner des heures et sécurise tout l'été (Ch. 2.2 & 10.3).",
+            "Anticiper la récupération d'eau de pluie avant le printemps et affûter ses outils fait gagner des heures et sécurise tout l'été (Ch. 2.2 & 20.2).",
         },
         {
           label: "Semer mes tomates dès le 10 février dans le salon chauffé à 22 °C, loin de la fenêtre",
@@ -195,7 +195,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             : "Apporter 8 cm de fumier frais sur les 4 planches, y compris celle des carottes et oignons",
           effects: { soil: -12, water: -4, bio: -5, harvest: 1 },
           lesson: isArgile
-            ? "Travailler une argile collante détruit la structure poreuse pour des mois (Ch. 1.2 & 10.2)."
+            ? "Travailler une argile collante détruit la structure poreuse pour des mois (Ch. 1.2 & 14.1)."
             : "Le fumier frais fait fourcher les carottes et pourrir les oignons ; on réserve le compost mûr aux légumes-fruits (Ch. 4.1).",
         },
         {
@@ -218,13 +218,13 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Pratiquer un faux-semis (scalpage à 2 cm au fil blanc) avant les carottes + repiquer des laitues en mottes vigoureuses (collet dégagé, arrosage le matin)",
           effects: { soil: 6, water: 2, bio: 6, harvest: 5.5 },
           lesson:
-            "Double coup de maître ! Le faux-semis divise le désherbage des carottes par 5 (Ch. 3.3), et des plants vigoureux au collet sec résistent bien aux limaces (Ch. 11.1).",
+            "Double coup de maître ! Le faux-semis divise le désherbage des carottes par 5 (Ch. 3.3), et des plants vigoureux au collet sec résistent bien aux limaces (Ch. 8.2).",
         },
         {
           label: "Semer les carottes directement dans les herbes levées et saupoudrer du marc de café pur partout contre les limaces",
           effects: { soil: -2, water: -2, bio: -1, harvest: 1.5 },
           lesson:
-            "Les adventices étouffent vite les carottes lentes (15–21 j), et la caféine du marc frais inhibe la germination sans bloquer les limaces sous la pluie (Ch. 9.3).",
+            "Les adventices étouffent vite les carottes lentes (15–21 j), et la caféine du marc frais inhibe la germination sans bloquer les limaces sous la pluie (Ch. 15.1).",
         },
         {
           label: "Épandre des granulés anti-limaces chimiques au métaldéhyde sur tout le potager",
@@ -249,7 +249,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Attendre le passage du coup de froid (ou poser un double voile P17 sur arceaux sans toucher les feuilles), puis planter à 60 cm d'écart avec tige de tomate enterrée",
           effects: { soil: 4, water: 2, bio: 4, harvest: 7 },
           lesson:
-            "Gestion impeccable ! Le double P17 sur arceaux gagne +2 à +3 °C, et espacer les tomates à 60 cm prévient le mildiou tout l'été (Ch. 6.2 & 10.2).",
+            "Gestion impeccable ! Le double P17 sur arceaux gagne +2 à +3 °C, et espacer les tomates à 60 cm prévient le mildiou tout l'été (Ch. 6.2 & 14.1).",
         },
         {
           label: isMed
@@ -257,8 +257,8 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             : "Planter dès le 2 mai très serré (12 tomates sur 4 m) sans protection pour gagner deux semaines",
           effects: { soil: -2, water: -4, bio: -2, harvest: 1 },
           lesson: isMed
-            ? "Double pénalité : le choc thermique (+1 °C) bloque la reprise des jeunes plants frileux, et des tomates serrées à 30 cm s'étouffent dans l'humidité estivale (Ch. 7.2 & 11.1)."
-            : "Double pénalité : le gel tardif brûle les jeunes tiges, et des tomates serrées à 30 cm s'étouffent dans l'humidité estivale (Ch. 7.2 & 11.1).",
+            ? "Double pénalité : le choc thermique (+1 °C) bloque la reprise des jeunes plants frileux, et des tomates serrées à 30 cm s'étouffent dans l'humidité estivale (Ch. 7.2 & 8.2)."
+            : "Double pénalité : le gel tardif brûle les jeunes tiges, et des tomates serrées à 30 cm s'étouffent dans l'humidité estivale (Ch. 7.2 & 8.2).",
         },
         {
           label: isMed
@@ -266,8 +266,8 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             : "Poser une bâche plastique directement collée sur les jeunes feuilles la veille du gel",
           effects: { soil: 0, water: 0, bio: 0, harvest: 2.5 },
           lesson: isMed
-            ? "Le plastique humide collé au feuillage favorise la condensation glacée et le refroidissement radiatif : utilisez toujours un voile P17 respirant sur arceaux (Ch. 10.2)."
-            : "Le plastique humide posé contre les feuilles gèle les tissus par conduction : utilisez toujours un voile P17 respirant sur arceaux (Ch. 10.2).",
+            ? "Le plastique humide collé au feuillage favorise la condensation glacée et le refroidissement radiatif : utilisez toujours un voile P17 respirant sur arceaux (Ch. 14.1)."
+            : "Le plastique humide posé contre les feuilles gèle les tissus par conduction : utilisez toujours un voile P17 respirant sur arceaux (Ch. 14.1).",
         },
       ],
     },
@@ -317,7 +317,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           effects: { soil: 6, water: 8, bio: 5, harvest: 9.5 },
           lesson: isOcean
             ? "Vous avez brisé le microclimat favorable aux spores aéroportées du mildiou (Phytophthora) et aux éclaboussures telluriques (alternariose/septoriose) sans une goutte de cuivre (Ch. 7.2) !"
-            : "Parfait ! L'ombrage fait chuter la température foliaire de 5 °C, évite la coulure thermique et stoppe le cul noir lié aux à-coups d'eau (Ch. 10.2 & 7.2).",
+            : "Parfait ! L'ombrage fait chuter la température foliaire de 5 °C, évite la coulure thermique et stoppe le cul noir lié aux à-coups d'eau (Ch. 14.1 & 7.2).",
         },
         {
           label: "Arroser abondamment tout le feuillage au jet à 14 h en plein soleil pour rafraîchir le potager",
@@ -350,14 +350,14 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             : "Récolter à blanc courgettes/haricots/tomates mûres, renforcer le paillis à 12 cm, arroser profondément, remplir les oyas et offrir les récoltes à un voisin",
           effects: { soil: 5, water: 8, bio: 4, harvest: 8.5 },
           lesson: hailEvent
-            ? "Exemplaire (Ch. 10.2 & 11.1) ! Les feuilles trouées continuent la photosynthèse, récolter à blanc maintient la floraison, et le trio paillis + oyas + voisin sauve les vacances."
-            : "Exemplaire (Ch. 11.1) ! Récolter à blanc maintient la floraison pendant votre absence, et le trio paillis épais + oyas + voisin sauve les vacances.",
+            ? "Exemplaire (Ch. 14.1 & 8.2) ! Les feuilles trouées continuent la photosynthèse, récolter à blanc maintient la floraison, et le trio paillis + oyas + voisin sauve les vacances."
+            : "Exemplaire (Ch. 8.2) ! Récolter à blanc maintient la floraison pendant votre absence, et le trio paillis épais + oyas + voisin sauve les vacances.",
         },
         {
           label: "Semer une grande planche de carottes juste avant de partir et laisser les courgettes grossir sur pied",
           effects: { soil: -1, water: -6, bio: 0, harvest: 2 },
           lesson:
-            "Un semis frais grille en 48 h sans brumisation, et des courgettes de 3 kg envoient un signal hormonal stoppant toute nouvelle fleur (Ch. 11.1) !",
+            "Un semis frais grille en 48 h sans brumisation, et des courgettes de 3 kg envoient un signal hormonal stoppant toute nouvelle fleur (Ch. 8.2) !",
         },
         {
           label: hailEvent
@@ -365,8 +365,8 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             : "Retirer le paillage pour que la pluie pénètre mieux et apporter une forte dose d'engrais azoté rapide avant de partir",
           effects: { soil: -3, water: -4, bio: -3, harvest: 1.5 },
           lesson: hailEvent
-            ? "Défolier affaiblit la cicatrisation et un excès d'azote rapide sur plaies produit des tissus tendres vulnérables aux champignons opportunistes (Ch. 10.2)."
-            : "Retirer le paillis accélère le dessèchement du sol en plein été, et un excès d'azote rapide sans suivi d'arrosage stresse les plantes et attire les pucerons (Ch. 6.1 & 11.1).",
+            ? "Défolier affaiblit la cicatrisation et un excès d'azote rapide sur plaies produit des tissus tendres vulnérables aux champignons opportunistes (Ch. 14.1)."
+            : "Retirer le paillis accélère le dessèchement du sol en plein été, et un excès d'azote rapide sans suivi d'arrosage stresse les plantes et attire les pucerons (Ch. 6.1 & 8.2).",
         },
       ],
     },
@@ -382,19 +382,19 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Couper les haricots au ras du sol (nodosités en terre), semer mâche & épinards sur sol ferme, engrais vert sur P2 et piégeage mécanique / perchoir rapace (0 poison) contre le campagnol",
           effects: { soil: 9, water: 4, bio: 10, harvest: 6 },
           lesson:
-            "Maîtrise totale ! Vous gardez l'azote des Fabacées, préparez vos récoltes d'hiver dès septembre et régulez le campagnol sans empoisonner chouettes ni chats (Ch. 8.1 & 10.3).",
+            "Maîtrise totale ! Vous gardez l'azote des Fabacées, préparez vos récoltes d'hiver dès septembre et régulez le campagnol sans empoisonner chouettes ni chats (Ch. 8.1 & 20.2).",
         },
         {
           label: "Bêcher profond la planche de haricots et laisser les 2 planches vides nues jusqu'en mars",
           effects: { soil: -10, water: -5, bio: -5, harvest: 1 },
           lesson:
-            "Double perte : vous ratez mâche et épinards d'hiver et vous exposez la terre nue au lessivage des pluies d'automne (Ch. 8.1 & 11.1).",
+            "Double perte : vous ratez mâche et épinards d'hiver et vous exposez la terre nue au lessivage des pluies d'automne (Ch. 8.1 & 8.2).",
         },
         {
           label: "Déposer des appâts anticoagulants dans les galeries de campagnols pour aller vite",
           effects: { soil: -2, water: 0, bio: -18, harvest: 3 },
           lesson:
-            "Les anticoagulants provoquent l'empoisonnement secondaire des rapaces, renards, chats et hérissons — vos meilleurs alliés durables contre les rongeurs (Ch. 10.3) !",
+            "Les anticoagulants provoquent l'empoisonnement secondaire des rapaces, renards, chats et hérissons — vos meilleurs alliés durables contre les rongeurs (Ch. 20.2) !",
         },
       ],
     },
@@ -410,19 +410,19 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Affiner les courges 15 j au chaud puis stocker à 14 °C au sec, ranger carottes en sable frais (3 °C) et lancer 3 bocaux de chou/carottes lactofermentés (sel 2–3 %)",
           effects: { soil: 3, water: 2, bio: 2, harvest: 9 },
           lesson:
-            "Zéro gaspillage et zéro électricité ! Chaque famille a son climat de garde, et la lactofermentation (pH < 4,5) préserve vitamines et croquant pour tout l'hiver (Ch. 10.4).",
+            "Zéro gaspillage et zéro électricité ! Chaque famille a son climat de garde, et la lactofermentation (pH < 4,5) préserve vitamines et croquant pour tout l'hiver (Ch. 27.1).",
         },
         {
           label: "Entasser courges, oignons et carottes ensemble dans une cave froide et très humide à 3 °C",
           effects: { soil: 0, water: 0, bio: 0, harvest: 3 },
           lesson:
-            "Courges et oignons pourrissent à l'humidité ! Séparez toujours les courges (12–16 °C sec), les oignons (0–4 °C / hors gel très sec) et les racines (cave fraîche humide 1–5 °C ; Ch. 10.4).",
+            "Courges et oignons pourrissent à l'humidité ! Séparez toujours les courges (12–16 °C sec), les oignons (0–4 °C / hors gel très sec) et les racines (cave fraîche humide 1–5 °C ; Ch. 27.1).",
         },
         {
           label: "Laisser les potimarrons dehors jusqu'aux premières gelées de novembre pour qu'ils grossissent encore",
           effects: { soil: 0, water: 0, bio: 0, harvest: 1 },
           lesson:
-            "Un seul coup de gel détruit les cellules de l'écorce des courges : elles pourrissent ensuite en moins de 15 jours (Ch. 10.2 & 10.4).",
+            "Un seul coup de gel détruit les cellules de l'écorce des courges : elles pourrissent ensuite en moins de 15 jours (Ch. 14.1 & 27.1).",
         },
       ],
     },
@@ -438,19 +438,19 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Étaler 1 cm de compost mûr + 10 cm de feuilles mortes sur les planches libres, poser un voile P17 sur la mâche, vidanger la cuve hors gel et laisser une bordure sauvage pour les auxiliaires",
           effects: { soil: 10, water: 6, bio: 10, harvest: 3.5 },
           lesson:
-            "L'hiver prépare le printemps ! Sol protégé du lessivage, cuve sauvée du gel, récoltes d'hiver assurées et gîte préservé pour coccinelles et carabes (Ch. 8.2 & 10.3).",
+            "L'hiver prépare le printemps ! Sol protégé du lessivage, cuve sauvée du gel, récoltes d'hiver assurées et gîte préservé pour coccinelles et carabes (Ch. 8.3 & 20.2).",
         },
         {
           label: "Tout nettoyer au cordeau (tiges sèches, tas de feuilles, herbes de bordure) et laisser la cuve pleine d'eau robinet fermé",
           effects: { soil: -6, water: -10, bio: -10, harvest: 1.5 },
           lesson:
-            "Un jardin stérile prive les auxiliaires d'abri hivernal, et l'eau qui gèle dans une cuve pleine éclate vannes et parois (Ch. 10.3).",
+            "Un jardin stérile prive les auxiliaires d'abri hivernal, et l'eau qui gèle dans une cuve pleine éclate vannes et parois (Ch. 20.2).",
         },
         {
           label: "Enfouir profondément 15 cm de broyat de bois frais dans la terre des futures planches de printemps",
           effects: { soil: -6, water: 2, bio: 0, harvest: 1 },
           lesson:
-            "Le bois frais (BRF) se pose toujours en surface, jamais enfoui : mélangé à la terre, son C/N élevé déclenche une faim d'azote au printemps (Ch. 6.1 & 12.2) !",
+            "Le bois frais (BRF) se pose toujours en surface, jamais enfoui : mélangé à la terre, son C/N élevé déclenche une faim d'azote au printemps (Ch. 6.1 & 9.2) !",
         },
       ],
     },
@@ -466,7 +466,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Consigner le bilan dans mon carnet, faire tourner les 4 groupes d'un cran, et prévoir une petite mare ou une analyse de sol si j'agrandis au printemps",
           effects: { soil: 6, water: 4, bio: 8, harvest: 3 },
           lesson:
-            "Boucle parfaite ! Votre carnet d'année 1 + la rotation sur 4 ans + une approche mesurée construisent un sol toujours plus fertile chaque année (Ch. 11.1 & 11.2).",
+            "Boucle parfaite ! Votre carnet d'année 1 + la rotation sur 4 ans + une approche mesurée construisent un sol toujours plus fertile chaque année (Ch. 8.2 & 24.1).",
         },
         {
           label: "Replanter tomates et pommes de terre exactement sur la même planche l'an prochain puisque les tuteurs y sont déjà",
@@ -478,7 +478,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Passer directement de 12 m² à 400 m² en mars prochain sans standardiser ni outils adaptés",
           effects: { soil: -2, water: -4, bio: 0, harvest: 1 },
           lesson:
-            "Pour changer d'échelle sans s'épuiser, on grandit par paliers avec planches standardisées (80 cm), houe maraîchère et analyse de sol (Ch. 11.2).",
+            "Pour changer d'échelle sans s'épuiser, on grandit par paliers avec planches standardisées (80 cm), houe maraîchère et analyse de sol (Ch. 24.1).",
         },
       ],
     },
@@ -512,21 +512,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Attendre une journée hors gel pour tailler en douceur les pommiers (bois mort + éclaircie aérée), prélever 4 greffons dormants au sable frais et couper le bois en taillis hors sève (séchage 2 ans sous chapeau)",
           effects: { soil: 5, water: 2, bio: 6, harvest: 2.5 },
           lesson:
-            "Démarrage de pro (Ch. 16.3, 16.4 & 24.1) : la taille des pépins hors gel cicatrise proprement sans geler les tissus, et le bois coupé hors sève puis séché 2 ans (< 20 % d'humidité) chauffe deux fois mieux sans encrasser le conduit.",
+            "Démarrage de pro (Ch. 16.5, 16.6 & 19.1) : la taille des pépins hors gel cicatrise proprement sans geler les tissus, et le bois coupé hors sève puis séché 2 ans (< 20 % d'humidité) chauffe deux fois mieux sans encrasser le conduit.",
         },
         {
           label:
             "Rabattre sévèrement tous les pommiers ET les cerisiers à −5 °C pour les rajeunir vite, puis brûler immédiatement les bûches fraîchement coupées",
           effects: { soil: -2, water: 0, bio: -4, harvest: -1 },
           lesson:
-            "Triple erreur (Ch. 16.3 & 26.2) : tailler en plein gel nécrose le cambium, les fruitiers à noyaux (cerisier) se taillent en vert en été contre la gommose, et le bois vert (> 40 % d'humidité) goudronne le conduit avec un rendement désastreux.",
+            "Triple erreur (Ch. 16.5 & 32.2) : tailler en plein gel nécrose le cambium, les fruitiers à noyaux (cerisier) se taillent en vert en été contre la gommose, et le bois vert (> 40 % d'humidité) goudronne le conduit avec un rendement désastreux.",
         },
         {
           label:
             "Couper à blanc toute la haie bocagère et laisser les pommiers envahis de vieux bois mort et de momies sèches",
           effects: { soil: -5, water: -4, bio: -10, harvest: 0 },
           lesson:
-            "Raser la haie supprime brise-vent et auxiliaires (Ch. 15.3 & 24.3), et laisser les momies dans les branches relance la moniliose dès le printemps (Ch. 16.5).",
+            "Raser la haie supprime brise-vent et auxiliaires (Ch. 18.3 & 19.3), et laisser les momies dans les branches relance la moniliose dès le printemps (Ch. 16.7).",
         },
       ],
     },
@@ -545,21 +545,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             : "Habiller et praliner les racines, planter hors gel avec le point de greffe bien dégagé au-dessus du sol + ancrer les jambes de force et 3 piquets de terre pour la clôture électrique",
           effects: { soil: 6, water: 4, bio: 5, harvest: 3 },
           lesson:
-            "Impeccable (Ch. 16.2, 16.7 & 24.5) : un point de greffe enterré affranchit le greffon (l'arbre perd la vigueur maîtrisée du porte-greffe !), et une bonne prise de terre garantit 90 % de l'efficacité de la clôture.",
+            "Impeccable (Ch. 16.4, 16.9 & 19.5) : un point de greffe enterré affranchit le greffon (l'arbre perd la vigueur maîtrisée du porte-greffe !), et une bonne prise de terre garantit 90 % de l'efficacité de la clôture.",
         },
         {
           label:
             "Planter profond jusqu'à enterrer le bourrelet de greffe pour mieux tenir l'arbre au vent, et planter un seul piquet rouillé de 40 cm pour la terre de l'électrificateur",
           effects: { soil: -3, water: -2, bio: -1, harvest: 0.5 },
           lesson:
-            "Piège classique (Ch. 16.2 & 24.5) : enterrer la greffe provoque l'affranchissement et la pourriture du collet, et une prise de terre courte ou rouillée rend la clôture presque inopérante.",
+            "Piège classique (Ch. 16.4 & 19.5) : enterrer la greffe provoque l'affranchissement et la pourriture du collet, et une prise de terre courte ou rouillée rend la clôture presque inopérante.",
         },
         {
           label:
             "Laisser les racines nues à l'air libre 3 jours au soleil avant de les enfouir dans une boue collante avec 10 kg de fumier frais au fond du trou",
           effects: { soil: -6, water: -2, bio: -3, harvest: -1 },
           lesson:
-            "Les radicelles sèchent en quelques heures à l'air libre et le fumier frais au fond du trou fermente en anaérobiose en brûlant les racines (Ch. 16.2 & 25.1).",
+            "Les radicelles sèchent en quelques heures à l'air libre et le fumier frais au fond du trou fermente en anaérobiose en brûlant les racines (Ch. 16.4 & 21.1).",
         },
       ],
     },
@@ -576,21 +576,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Tailler la vigne tard (Guyot simple : 1 baguette + 1 courson) pour décaler le débourrement, protéger le pêcher au stade bourgeon gonflé avant l'éclatement et semer lentilles + engrais vert sur sol ressuyé",
           effects: { soil: 8, water: 3, bio: 5, harvest: 5 },
           lesson:
-            "Synchronisation parfaite (Ch. 16.5, 16.7 & 17.3) : contre la cloque du pêcher, seule l'intervention préventive avant l'ouverture des feuilles est efficace ; la taille tardive de la vigne réduit aussi le risque de gel printanier.",
+            "Synchronisation parfaite (Ch. 16.7, 16.9 & 17.3) : contre la cloque du pêcher, seule l'intervention préventive avant l'ouverture des feuilles est efficace ; la taille tardive de la vigne réduit aussi le risque de gel printanier.",
         },
         {
           label:
             "Attendre fin avril que les feuilles du pêcher soient toutes boursouflées et rouges pour pulvériser trois doses successives de bouillie bordelaise",
           effects: { soil: -8, water: -2, bio: -10, harvest: 1 },
           lesson:
-            "Inutile et polluant (Ch. 16.5) : une fois la feuille infectée par la cloque, le cuivre ne guérit plus rien et s'accumule durablement dans la vie microbienne du sol !",
+            "Inutile et polluant (Ch. 16.7) : une fois la feuille infectée par la cloque, le cuivre ne guérit plus rien et s'accumule durablement dans la vie microbienne du sol !",
         },
         {
           label:
             "Passer le motoculteur profond sur toute la parcelle vivrière encore humide et supprimer tous les coursons de rappel sur la vigne",
           effects: { soil: -11, water: -5, bio: -6, harvest: 0.5 },
           lesson:
-            "Le motoculteur en sol humide crée une semelle de labour imperméable (Ch. 1.2 & 12.1), et supprimer le courson à 2 yeux empêche de renouveler la baguette fruitière l'an prochain (Ch. 16.7).",
+            "Le motoculteur en sol humide crée une semelle de labour imperméable (Ch. 1.2 & 9.1), et supprimer le courson à 2 yeux empêche de renouveler la baguette fruitière l'an prochain (Ch. 16.9).",
         },
       ],
     },
@@ -608,21 +608,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Mirer les œufs à la lampe LED à J7 (retirer les œufs clairs), pailler l'abri ventilé sans courants d'air, pratiquer le faux-semis au potager et poser un voile P17 sur les jeunes plants/fruitiers nains",
           effects: { soil: 6, water: 3, bio: 7, harvest: 5.5 },
           lesson:
-            "Maîtrise multi-ateliers (Ch. 3.3, 10.2 & 25.9) : le mirage à J7 évite qu'un œuf clair ou mort n'explose et ne contamine la couvée, tandis que faux-semis et P17 sécurisent le printemps.",
+            "Maîtrise multi-ateliers (Ch. 3.3, 14.1 & 23.2) : le mirage à J7 évite qu'un œuf clair ou mort n'explose et ne contamine la couvée, tandis que faux-semis et P17 sécurisent le printemps.",
         },
         {
           label:
             "Ne jamais mirer les œufs, fermer hermétiquement toutes les aérations du poulailler « pour garder le chaud » et désherber au désherbant total autour des fruitiers",
           effects: { soil: -6, water: -2, bio: -12, harvest: 1.5 },
           lesson:
-            "Un poulailler non ventilé accumule ammoniac et humidité (maladies respiratoires, Ch. 25.2 & 25.7), et les herbicides détruisent les mycorhizes du verger (Ch. 16.2).",
+            "Un poulailler non ventilé accumule ammoniac et humidité (maladies respiratoires, Ch. 21.3 & 23.1), et les herbicides détruisent les mycorhizes du verger (Ch. 16.4).",
         },
         {
           label:
             "Lâcher les 8 poules directement dans le potager fraîchement semé de carottes et salades pour « manger les limaces »",
           effects: { soil: -2, water: 0, bio: 1, harvest: -1.5 },
           lesson:
-            "Les poules grattent tous les semis fins en 10 minutes ! On les cantonne aux planches en repos d'hiver ou sous le verger via un tracteur à poules mobile (Ch. 25.2).",
+            "Les poules grattent tous les semis fins en 10 minutes ! On les cantonne aux planches en repos d'hiver ou sous le verger via un tracteur à poules mobile (Ch. 21.3).",
         },
       ],
     },
@@ -639,21 +639,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Réaliser une division préventive en ruchette (cadres de couvain + provisions + cellule royale) ou donner de l'espace par une hausse, éclaircir les jeunes pommes et semer maïs/haricots secs/tournesol + pailler 10 cm",
           effects: { soil: 6, water: 7, bio: 10, harvest: 7 },
           lesson:
-            "Excellente conduite (Ch. 16.3, 17.2 & 25.9) : anticiper l'essaimage renouvelle votre cheptel sans perdre la miellée, l'éclaircissage supprime l'alternance fruitière et les cultures vivrières de mai démarrent vite en sol chaud.",
+            "Excellente conduite (Ch. 16.5, 17.2 & 23.2) : anticiper l'essaimage renouvelle votre cheptel sans perdre la miellée, l'éclaircissage supprime l'alternance fruitière et les cultures vivrières de mai démarrent vite en sol chaud.",
         },
         {
           label:
             "Détruire toutes les cellules royales sans agrandir la ruche, puis pulvériser un insecticide au jardin en pleine floraison du trèfle",
           effects: { soil: 0, water: -2, bio: -18, harvest: 2.5 },
           lesson:
-            "Catastrophe apicole (Ch. 7.1 & 25.5) : écraser les cellules sans donner d'espace ne stoppe pas l'essaimage, et tout insecticide en période de butinage décime vos abeilles et pollinisateurs sauvages !",
+            "Catastrophe apicole (Ch. 7.1 & 22.4) : écraser les cellules sans donner d'espace ne stoppe pas l'essaimage, et tout insecticide en période de butinage décime vos abeilles et pollinisateurs sauvages !",
         },
         {
           label:
             "Semer le maïs grain sur un seul rang isolé de 10 m et laisser 5 pommes serrées par bouquet sur les jeunes pommiers",
           effects: { soil: 0, water: -2, bio: 0, harvest: 2 },
           lesson:
-            "Le maïs se pollinise par le vent et doit se semer en bloc (≥ 4 rangs) pour bien remplir les épis (Ch. 17.2), et des bouquets non éclaircis cassent les branches et épuisent l'arbre (Ch. 16.3).",
+            "Le maïs se pollinise par le vent et doit se semer en bloc (≥ 4 rangs) pour bien remplir les épis (Ch. 17.2), et des bouquets non éclaircis cassent les branches et épuisent l'arbre (Ch. 16.5).",
         },
       ],
     },
@@ -670,21 +670,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Ramasser les fruits véreux tombés + poser des bandes pièges en carton ondulé sur les troncs, traiter les recoins du poulailler (nettoyage thermique + terre de diatomée + perchoirs isolés) et sécher le foin à < 15 % d'humidité avant stockage",
           effects: { soil: 5, water: 5, bio: 9, harvest: 7.5 },
           lesson:
-            "Trois réflexes sanitaires décisifs (Ch. 16.5, 24.3 & 25.7) : les bandes pièges brisent le cycle du carpocapse, traquer les poux rouges dans leurs caches nocturnes sauve les poules de l'anémie, et un foin sec évite tout risque d'auto-combustion.",
+            "Trois réflexes sanitaires décisifs (Ch. 16.7, 19.3 & 23.1) : les bandes pièges brisent le cycle du carpocapse, traquer les poux rouges dans leurs caches nocturnes sauve les poules de l'anémie, et un foin sec évite tout risque d'auto-combustion.",
         },
         {
           label:
             "Rentrer le foin encore légèrement vert et humide en gros tas serré dans la grange avant l'orage, et ignorer les taches grisâtres sous les perchoirs",
           effects: { soil: 0, water: 0, bio: -8, harvest: 2 },
           lesson:
-            "Double danger grave (Ch. 24.3 & 25.7) : un foin stocké à > 20 % d'humidité fermente jusqu'à 70–80 °C et peut déclencher un incendie de grange, tandis que les poux rouges épuisent et tuent les poules en quelques semaines.",
+            "Double danger grave (Ch. 19.3 & 23.1) : un foin stocké à > 20 % d'humidité fermente jusqu'à 70–80 °C et peut déclencher un incendie de grange, tandis que les poux rouges épuisent et tuent les poules en quelques semaines.",
         },
         {
           label:
             "Laisser les fruits véreux pourrir au pied des pommiers pour « faire de l'engrais » et faucher la prairie en plein midi sous 30 °C avec une faux émoussée",
           effects: { soil: -1, water: -2, bio: -5, harvest: 2.5 },
           lesson:
-            "Les fruits véreux au sol relâchent la génération suivante de carpocapse (Ch. 16.5), et la faux se bat à l'enclumette puis coupe net à la rosée du matin (Ch. 24.3).",
+            "Les fruits véreux au sol relâchent la génération suivante de carpocapse (Ch. 16.7), et la faux se bat à l'enclumette puis coupe net à la rosée du matin (Ch. 19.3).",
         },
       ],
     },
@@ -704,21 +704,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Câbler la pompe en forte section cuivre (50 A en 12 V → chute < 3 % + fusible au + batterie), arroser profond tôt le matin au pied sur 12 cm de paillis + oyas et garantir ombre dense + eau fraîche 2×/jour aux volailles",
           effects: { soil: 7, water: 12, bio: 6, harvest: 9 },
           lesson:
-            "Physique et agronomie réunies (Ch. 6.1, 25.2 & 30.1) : P = U × I implique 50 A pour 600 W en 12 V (un fil trop fin chauffe et fait décrocher la pompe), et paillis + arrosage matinal profond divisent par deux la consommation d'eau.",
+            "Physique et agronomie réunies (Ch. 6.1, 21.3 & 34.1) : P = U × I implique 50 A pour 600 W en 12 V (un fil trop fin chauffe et fait décrocher la pompe), et paillis + arrosage matinal profond divisent par deux la consommation d'eau.",
         },
         {
           label:
             "Brancher la pompe 12 V de 600 W avec une vieille rallonge 1,5 mm² sans fusible et arroser tout le potager au jet à 14 h en plein soleil",
           effects: { soil: -4, water: -15, bio: -3, harvest: 3.5 },
           lesson:
-            "Risque d'incendie électrique + gaspillage d'eau (Ch. 30.1 & 6.1) : 50 A dans du 1,5 mm² fait fondre l'isolant (chute de tension énorme et échauffement R × I²), et arroser à 14 h évapore la moitié de l'eau.",
+            "Risque d'incendie électrique + gaspillage d'eau (Ch. 34.1 & 6.1) : 50 A dans du 1,5 mm² fait fondre l'isolant (chute de tension énorme et échauffement R × I²), et arroser à 14 h évapore la moitié de l'eau.",
         },
         {
           label:
             "Laisser la cuve d'eau des poules en plein soleil toute la semaine et dénuder les grappes de tomates pour accélérer le mûrissement",
           effects: { soil: -2, water: -6, bio: -6, harvest: 3 },
           lesson:
-            "Des poules sans ombre ni eau fraîche meurent vite de coup de chaleur (Ch. 25.2), et dénuder les tomates cause des brûlures solaires et coupe leur apport en sucres (Ch. 6.2).",
+            "Des poules sans ombre ni eau fraîche meurent vite de coup de chaleur (Ch. 21.3), et dénuder les tomates cause des brûlures solaires et coupe leur apport en sucres (Ch. 6.2).",
         },
       ],
     },
@@ -736,21 +736,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Moissonner par temps sec (grain dur à l'ongle), battre/vanner et stocker en fûts hermétiques, lancer aussitôt le traitement AMM anti-Varroa post-récolte (thymol/bandes) et semer navets/radis d'automne",
           effects: { soil: 5, water: 4, bio: 10, harvest: 8.5 },
           lesson:
-            "Timing vital (Ch. 17.2 & 25.7) : traiter le Varroa dès août protège les abeilles d'hiver qui doivent vivre 6 mois, et un grain rentré bien sec (< 14 % d'humidité) se garde plusieurs années sans moisir.",
+            "Timing vital (Ch. 17.2 & 23.1) : traiter le Varroa dès août protège les abeilles d'hiver qui doivent vivre 6 mois, et un grain rentré bien sec (< 14 % d'humidité) se garde plusieurs années sans moisir.",
         },
         {
           label:
             "Reporter le traitement anti-Varroa à novembre « pour voir si la ruche résiste seule » et stocker le blé humide en sac plastique fermé",
           effects: { soil: 0, water: 0, bio: -16, harvest: 1.5 },
           lesson:
-            "Perte quasi certaine de la colonie et de la moisson (Ch. 25.7 & 17.2) : attendre novembre condamne la génération d'abeilles d'hiver, et le grain humide développe vite moisissures et mycotoxines.",
+            "Perte quasi certaine de la colonie et de la moisson (Ch. 23.1 & 17.2) : attendre novembre condamne la génération d'abeilles d'hiver, et le grain humide développe vite moisissures et mycotoxines.",
         },
         {
           label:
             "Traiter les ruches pendant que les hausses de miel à consommer sont encore posées dessus et oublier tous les semis d'automne-hiver au potager",
           effects: { soil: -2, water: 0, bio: -4, harvest: 2 },
           lesson:
-            "On ne traite JAMAIS contre le Varroa avec les hausses de récolte en place (contamination du miel, Ch. 25.7), et août est le mois décisif du potager d'hiver (Ch. 14.1).",
+            "On ne traite JAMAIS contre le Varroa avec les hausses de récolte en place (contamination du miel, Ch. 23.1), et août est le mois décisif du potager d'hiver (Ch. 13.1).",
         },
       ],
     },
@@ -767,21 +767,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Autoclave 116–121 °C obligatoire (ou lactofermentation/congélation) pour haricots verts et carottes (pH > 4,6), bain-marie 100 °C uniquement pour tomates acidifiées (pH < 4,6), passage 72 h au congélateur (−18 °C) pour les haricots secs anti-bruches et semis d'engrais verts",
           effects: { soil: 8, water: 4, bio: 5, harvest: 8.5 },
           lesson:
-            "Sécurité alimentaire exemplaire (Ch. 17.3, 23.3 & 12.1) : au-dessus de pH 4,6, les spores de Clostridium botulinum survivent à 100 °C (autoclave indispensable !) ; 48–72 h à −18 °C neutralisent les œufs de bruches dans les grains secs.",
+            "Sécurité alimentaire exemplaire (Ch. 17.3, 27.3 & 9.1) : au-dessus de pH 4,6, les spores de Clostridium botulinum survivent à 100 °C (autoclave indispensable !) ; 48–72 h à −18 °C neutralisent les œufs de bruches dans les grains secs.",
         },
         {
           label:
             "Stériliser les bocaux de haricots verts et carottes au simple bain-marie à 100 °C pendant 1 h 30 sans acidifier, et ranger les haricots secs directement en bocal tiède",
           effects: { soil: 0, water: 0, bio: 0, harvest: -2 },
           lesson:
-            "DANGER BOTULIQUE MAJEUR (Ch. 23.3) : 100 °C ne détruit pas les spores botuliques en milieu peu acide (pH > 4,6) ! Et sans congélation préventive, les bruches perforent toute la récolte de haricots secs en 2 mois (Ch. 17.3).",
+            "DANGER BOTULIQUE MAJEUR (Ch. 27.3) : 100 °C ne détruit pas les spores botuliques en milieu peu acide (pH > 4,6) ! Et sans congélation préventive, les bruches perforent toute la récolte de haricots secs en 2 mois (Ch. 17.3).",
         },
         {
           label:
             "Tout congeler dans trois vieux congélateurs gourmands sur votre petite batterie solaire et laisser les planches libérées nues jusqu'en avril",
           effects: { soil: -8, water: -4, bio: -4, harvest: 3 },
           lesson:
-            "En autonomie énergétique, le froid électrique est le premier gouffre à kWh (Ch. 29.5 & 23.3) : privilégiez lactofermentation, séchage, cave fraîche et bocaux sûrs, et couvrez toujours vos planches d'engrais verts.",
+            "En autonomie énergétique, le froid électrique est le premier gouffre à kWh (Ch. 32.4 & 27.3) : privilégiez lactofermentation, séchage, cave fraîche et bocaux sûrs, et couvrez toujours vos planches d'engrais verts.",
         },
       ],
     },
@@ -798,21 +798,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Cueillir les pommes de garde sans chocs (pédoncule intact) pour le fruitier frais, presser le surplus en jus pasteurisé à 78–80 °C ou cidre, pratiquer un ouillage régulier sur le vin en dame-jeanne et affiner les courges 15 j au chaud",
           effects: { soil: 3, water: 2, bio: 4, harvest: 9 },
           lesson:
-            "Zéro gaspillage de la récolte (Ch. 16.6, 16.7 & 10.4) : une pasteurisation juste (78–80 °C) conserve arômes et jus 1–2 ans sans goût de cuit, et l'ouillage à ras bord empêche le vin de tourner au vinaigre.",
+            "Zéro gaspillage de la récolte (Ch. 16.8, 16.9 & 27.1) : une pasteurisation juste (78–80 °C) conserve arômes et jus 1–2 ans sans goût de cuit, et l'ouillage à ras bord empêche le vin de tourner au vinaigre.",
         },
         {
           label:
             "Faire bouillir le jus de pomme 30 minutes à gros bouillons, laisser la dame-jeanne de vin à moitié vide sous un bouchon lâche et stocker les pommes avec les pommes de terre",
           effects: { soil: 0, water: 0, bio: 0, harvest: 2.5 },
           lesson:
-            "Le jus bouilli perd ses arômes, l'air en dame-jeanne déclenche la piqûre acétique (Ch. 16.7), et l'éthylène dégagé par les pommes fait germer les pommes de terre prématurément (Ch. 10.4 & 16.6) !",
+            "Le jus bouilli perd ses arômes, l'air en dame-jeanne déclenche la piqûre acétique (Ch. 16.9), et l'éthylène dégagé par les pommes fait germer les pommes de terre prématurément (Ch. 27.1 & 16.8) !",
         },
         {
           label:
             "Secouer violemment les pommiers à la perche pour tout ramasser au sol en une heure et stocker les fruits meurtris en tas au fruitier",
           effects: { soil: 0, water: 0, bio: -2, harvest: 1.5 },
           lesson:
-            "Un seul fruit meurtri ou tombé pourrit en quelques jours et contamine toute la clayette : les fruits tombés vont au pressage immédiat, jamais en garde (Ch. 16.6).",
+            "Un seul fruit meurtri ou tombé pourrit en quelques jours et contamine toute la clayette : les fruits tombés vont au pressage immédiat, jamais en garde (Ch. 16.8).",
         },
       ],
     },
@@ -829,21 +829,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Retirer les momies de moniliose et broyer les feuilles tavelées, stratifier pépins et noyaux en sable humide grillagé dehors, vidanger/isoler les tuyaux extérieurs et placer les batteries LiFePO₄ dans un caisson isolé hors gel (> 0 °C en charge)",
           effects: { soil: 9, water: 8, bio: 8, harvest: 3.5 },
           lesson:
-            "Anticipation sans faille (Ch. 16.5, 16.8, 29.5 & 30.2) : charger une batterie LiFePO₄ sous 0 °C détruit irréversiblement ses cellules, la prophylaxie foliaire coupe la tavelure de 80 %, et la stratification froide lève la dormance gratuitement.",
+            "Anticipation sans faille (Ch. 16.7, 16.11, 32.4 & 34.3) : charger une batterie LiFePO₄ sous 0 °C détruit irréversiblement ses cellules, la prophylaxie foliaire coupe la tavelure de 80 %, et la stratification froide lève la dormance gratuitement.",
         },
         {
           label:
             "Laisser la batterie LiFePO₄ en charge à −5 °C dans un abri ouvert, laisser les tuyaux PEHD aériens pleins d'eau et laisser les pépins de pomme au sec à 20 °C dans un tiroir",
           effects: { soil: 0, water: -12, bio: -2, harvest: 0.5 },
           lesson:
-            "Triple casse hivernale (Ch. 29.5, 30.2 & 16.8) : gel des conduites, dégradation irréversible du LiFePO₄ en charge négative, et dormance non levée sur pépins restés au chaud sec !",
+            "Triple casse hivernale (Ch. 32.4, 34.3 & 16.11) : gel des conduites, dégradation irréversible du LiFePO₄ en charge négative, et dormance non levée sur pépins restés au chaud sec !",
         },
         {
           label:
             "Brûler toutes les feuilles mortes saines du jardin et vider la mare naturelle pour « nettoyer la vase » en plein automne",
           effects: { soil: -8, water: -6, bio: -14, harvest: 0.5 },
           lesson:
-            "Brûler des déchets verts est interdit et prive le sol d'humus, et vider une mare en automne détruit tritons, grenouilles et larves de libellules entrés en hivernage (Ch. 10.3 & 24.4).",
+            "Brûler des déchets verts est interdit et prive le sol d'humus, et vider une mare en automne détruit tritons, grenouilles et larves de libellules entrés en hivernage (Ch. 20.2 & 19.4).",
         },
       ],
     },
@@ -860,21 +860,21 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Appliquer le traitement hivernal AMM à l'acide oxalique hors couvain, dresser le bilan temps/calories/sol de l'année et formaliser par écrit (règles d'usage, budget, sortie) l'achat collectif du pressoir avec les voisins",
           effects: { soil: 6, water: 4, bio: 9, harvest: 3.5 },
           lesson:
-            "Sagesse de l'autonomie réaliste (Ch. 25.7, 17.1 & 32.2–32.3) : l'acide oxalique hors couvain élimine > 90 % des derniers varroas, et la vraie résilience repose sur des outils mutualisés avec des règles claires plutôt que l'isolement épuisant !",
+            "Sagesse de l'autonomie réaliste (Ch. 23.1, 17.1 & 36.1–36.2) : l'acide oxalique hors couvain élimine > 90 % des derniers varroas, et la vraie résilience repose sur des outils mutualisés avec des règles claires plutôt que l'isolement épuisant !",
         },
         {
           label:
             "Ouvrir longuement les ruches à 2 °C pour inspecter chaque cadre de fond en comble, puis vouloir devenir 100 % autonome tout seul en achetant seul tracteur, moulin, pressoir et scierie",
           effects: { soil: 0, water: 0, bio: -12, harvest: 0.5 },
           lesson:
-            "Ouvrir une grappe d'abeilles par grand froid peut la tuer en une heure (Ch. 25.5), et le mythe de l'autarcie solitaire mène droit au surinvestissement et à l'épuisement (Ch. 32.2).",
+            "Ouvrir une grappe d'abeilles par grand froid peut la tuer en une heure (Ch. 22.4), et le mythe de l'autarcie solitaire mène droit au surinvestissement et à l'épuisement (Ch. 36.1).",
         },
         {
           label:
             "Lancer un achat collectif de matériel et de terrain entre amis sur une simple poignée de main, sans écrit ni clause de sortie, en promettant de tout régler « à l'amiable »",
           effects: { soil: 2, water: 2, bio: 2, harvest: 1 },
           lesson:
-            "Les meilleures amitiés s'abîment quand l'argent et le travail ne sont pas clarifiés avant de s'engager : statuts clairs, gouvernance par consentement et clause de sortie écrite protègent le collectif (Ch. 32.3).",
+            "Les meilleures amitiés s'abîment quand l'argent et le travail ne sont pas clarifiés avant de s'engager : statuts clairs, gouvernance par consentement et clause de sortie écrite protègent le collectif (Ch. 36.2).",
         },
       ],
     },
@@ -898,21 +898,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Construire un plan de trésorerie mensuel sur 12 mois avec un matelas BFR couvrant 6 mois de charges fixes et comparer micro-BA vs réel avec un comptable agricole avant tout crédit",
           effects: { soil: 10, water: 5, bio: 6, harvest: 1.5 },
           lesson:
-            "Réflexe vital (Ch. 22.4) : 60 à 70 % des dépenses sortent avant juin. Sans matelas BFR dédié ni simulation fiscale (amortissements au réel vs abattement micro-BA), même une ferme rentable casse sa trésorerie au printemps.",
+            "Réflexe vital (Ch. 26.6) : 60 à 70 % des dépenses sortent avant juin. Sans matelas BFR dédié ni simulation fiscale (amortissements au réel vs abattement micro-BA), même une ferme rentable casse sa trésorerie au printemps.",
         },
         {
           label:
             "Utiliser toute votre épargne disponible pour acheter du matériel neuf flambant neuf en janvier en comptant sur les ventes de mai pour payer la MSA",
           effects: { soil: -14, water: 0, bio: 0, harvest: 0.5 },
           lesson:
-            "Piège classique d'installation (Ch. 22.4) : immobiliser son fonds de roulement en matériel neuf avant la saison crée une impasse de trésorerie dès avril-mai.",
+            "Piège classique d'installation (Ch. 26.6) : immobiliser son fonds de roulement en matériel neuf avant la saison crée une impasse de trésorerie dès avril-mai.",
         },
         {
           label:
             "Démarrer en cotisant solidaire sans suivre vos heures ni vos factures, en pensant voir le résultat en fin d'année",
           effects: { soil: -6, water: -2, bio: -8, harvest: 0.5 },
           lesson:
-            "Attention : le cotisant solidaire ne valide pas de trimestres de retraite agricole et l'absence de tableau mensuel masque les cultures déficitaires (Ch. 22.4).",
+            "Attention : le cotisant solidaire ne valide pas de trimestres de retraite agricole et l'absence de tableau mensuel masque les cultures déficitaires (Ch. 26.6).",
         },
       ],
     },
@@ -929,21 +929,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Grouper les commandes de terreau bio et graines avec deux fermes voisines, isoler la table de germination (nappe chauffante ciblée + double voile P17) et caler les séries sur un diagramme de Gantt",
           effects: { soil: 8, water: 8, bio: 5, harvest: 1.5 },
           lesson:
-            "Maîtrise bio-intensive (Ch. 14.5 & 21.1) : chauffer uniquement la zone racinaire sous double couverture réduit la facture énergétique de 70 % et la commande groupée allège le BFR.",
+            "Maîtrise bio-intensive (Ch. 13.4 & 24.2) : chauffer uniquement la zone racinaire sous double couverture réduit la facture énergétique de 70 % et la commande groupée allège le BFR.",
         },
         {
           label:
             "Chauffer tout le tunnel de 200 m² à 18 °C au canon à air chaud pendant 6 semaines",
           effects: { soil: -12, water: 2, bio: -2, harvest: 1 },
           lesson:
-            "Gouffre financier et écologique : chauffer un tunnel simple paroi en février engloutit la marge nette des primeurs (Ch. 14.2 & 14.5).",
+            "Gouffre financier et écologique : chauffer un tunnel simple paroi en février engloutit la marge nette des primeurs (Ch. 13.2 & 13.4).",
         },
         {
           label:
             "Acheter tous vos 8 000 plants prêts en jardinerie grand public au prix fort sans plan de séries",
           effects: { soil: -10, water: -3, bio: 0, harvest: 1 },
           lesson:
-            "Sur une micro-ferme, acheter en jardinerie multiplie par 4 à 6 le coût des plants et vous prive de variétés pro résistantes (Ch. 19.1).",
+            "Sur une micro-ferme, acheter en jardinerie multiplie par 4 à 6 le coût des plants et vous prive de variétés pro résistantes (Ch. 11.2).",
         },
       ],
     },
@@ -960,21 +960,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Signer un contrat AMAP équilibré (35 paniers préfinancés en 3 chèques trimestriels) couvrant ~40 % du CA, tout en gardant un marché hebdomadaire pour la liberté de gamme",
           effects: { soil: 12, water: 4, bio: 6, harvest: 3.0 },
           lesson:
-            "Stratégie d'or (Ch. 22.4–22.5) : le préfinancement AMAP lisse exactement le creux de BFR du printemps, tandis que le marché valorise les surplus d'été à plein tarif.",
+            "Stratégie d'or (Ch. 26.6–26.7) : le préfinancement AMAP lisse exactement le creux de BFR du printemps, tandis que le marché valorise les surplus d'été à plein tarif.",
         },
         {
           label:
             "Refuser l'AMAP et tout miser sur un seul marché de plein vent du samedi matin",
           effects: { soil: -6, water: 0, bio: -2, harvest: 1.5 },
           lesson:
-            "Dépendance risquée (Ch. 22.5) : un seul orage ou week-end prolongé peut faire chuter vos ventes de 50 % avec des légumes frais périssables sur les bras.",
+            "Dépendance risquée (Ch. 26.7) : un seul orage ou week-end prolongé peut faire chuter vos ventes de 50 % avec des légumes frais périssables sur les bras.",
         },
         {
           label:
             "Brader vos paniers à 8 € pour attirer vite 80 adhérents sans calculer votre coût de revient horaire",
           effects: { soil: -10, water: 0, bio: -6, harvest: 2.0 },
           lesson:
-            "Piège classique : plus de volume sous-facturé vous fait travailler 65 h/semaine pour un revenu négatif ! (Ch. 21.5 & 22.3).",
+            "Piège classique : plus de volume sous-facturé vous fait travailler 65 h/semaine pour un revenu négatif ! (Ch. 26.3 & 26.5).",
         },
       ],
     },
@@ -991,21 +991,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Privilégier des faux-semis rigoureux + filets anti-insectes sur planches standardisées (80 cm) et n'engager les travaux PCAE qu'après réception de l'accusé d'éligibilité officiel",
           effects: { soil: 8, water: 10, bio: 5, harvest: 3.0 },
           lesson:
-            "Double sans-faute (Ch. 3.3 & 22.4) : démarrer un chantier avant l'accord écrit annule la subvention PCAE/DJA, et le faux-semis économise 50 h de désherbage manuel en mai.",
+            "Double sans-faute (Ch. 3.3 & 26.6) : démarrer un chantier avant l'accord écrit annule la subvention PCAE/DJA, et le faux-semis économise 50 h de désherbage manuel en mai.",
         },
         {
           label:
             "Acheter la serre tout de suite sur facture avant l'accord du dossier PCAE et négliger les faux-semis",
           effects: { soil: -12, water: -8, bio: -4, harvest: 1.5 },
           lesson:
-            "Erreur administrative fréquente : tout commencement d'exécution avant accusé officiel rend la dépense inéligible à la subvention (Ch. 22.4).",
+            "Erreur administrative fréquente : tout commencement d'exécution avant accusé officiel rend la dépense inéligible à la subvention (Ch. 26.6).",
         },
         {
           label:
             "Abandonner la standardisation des planches pour cultiver des largeurs différentes à chaque série",
           effects: { soil: -2, water: -8, bio: -4, harvest: 1.5 },
           lesson:
-            "Sans largeur standard (75–80 cm), ni bâches, ni arceaux, ni filets, ni semoir ne s'adaptent d'une planche à l'autre : perte énorme de temps ! (Ch. 21.1).",
+            "Sans largeur standard (75–80 cm), ni bâches, ni arceaux, ni filets, ni semoir ne s'adaptent d'une planche à l'autre : perte énorme de temps ! (Ch. 24.2).",
         },
       ],
     },
@@ -1022,21 +1022,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Embaucher un saisonnier en 5 minutes via le TESA (MSA, déclaratif simplifié) ou un stagiaire avec convention tripartite officielle, en réservant le WWOOFing au partage non productif",
           effects: { soil: 4, water: 6, bio: 14, harvest: 4.0 },
           lesson:
-            "Conformité absolue (Ch. 22.5) : le TESA sécurise immédiatement contrat, fiche de paie et couverture ATEXA. Faire travailler un WWOOFer sur un marché ou en horaires imposés est du travail dissimulé !",
+            "Conformité absolue (Ch. 26.7) : le TESA sécurise immédiatement contrat, fiche de paie et couverture ATEXA. Faire travailler un WWOOFer sur un marché ou en horaires imposés est du travail dissimulé !",
         },
         {
           label:
             "Faire récolter 40 h/semaine et tenir l'étal du marché par deux WWOOFers contre le gîte et le couvert",
           effects: { soil: -8, water: 2, bio: -18, harvest: 3.0 },
           lesson:
-            "Risque pénal et URSSAF/MSA majeur (Ch. 22.5) : en cas d'accident ou de contrôle, la requalification en travail dissimulé coûte des dizaines de milliers d'euros et engage votre responsabilité pénale.",
+            "Risque pénal et URSSAF/MSA majeur (Ch. 26.7) : en cas d'accident ou de contrôle, la requalification en travail dissimulé coûte des dizaines de milliers d'euros et engage votre responsabilité pénale.",
         },
         {
           label:
             "Travailler seul 85 heures par semaine sans dormir en laissant les adventices envahir la moitié des planches",
           effects: { soil: -4, water: -8, bio: -12, harvest: 2.0 },
           lesson:
-            "Voie royale vers l'épuisement et les pertes de récoltes : payer 2 semaines de TESA sur les pics rapporte bien plus que son coût en CA sauvé (Ch. 21.5 & 22.5).",
+            "Voie royale vers l'épuisement et les pertes de récoltes : payer 2 semaines de TESA sur les pics rapporte bien plus que son coût en CA sauvé (Ch. 26.3 & 26.7).",
         },
       ],
     },
@@ -1053,21 +1053,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Récolter à l'aube, laver à l'eau potable en 3 bacs cascades (marche en avant), stocker au frais hors soleil, incliner vos caisses sur un étal abondant avec prix/kg + origine France + AB lisibles",
           effects: { soil: 8, water: 6, bio: 8, harvest: 5.5 },
           lesson:
-            "Standard pro (Ch. 21.3 & 22.5) : une récolte fraîche à l'aube divise la respiration Q₁₀ par 3, l'eau potable respecte l'hygiène HACCP et un étal incliné lisible augmente le panier moyen de +20 à +30 % !",
+            "Standard pro (Ch. 24.6 & 26.7) : une récolte fraîche à l'aube divise la respiration Q₁₀ par 3, l'eau potable respecte l'hygiène HACCP et un étal incliné lisible augmente le panier moyen de +20 à +30 % !",
         },
         {
           label:
             "Laver les salades dans une cuve d'eau de pluie stagnante et exposer les bottes de radis en plein soleil sans affichage du prix au kilo",
           effects: { soil: -6, water: -4, bio: -12, harvest: 2.5 },
           lesson:
-            "Double faute grave (Ch. 21.3 & 22.3) : l'eau de lavage des légumes consommés crus DOIT être potable, et l'absence de prix au kilo/origine expose à une amende DGCCRF.",
+            "Double faute grave (Ch. 24.6 & 26.5) : l'eau de lavage des légumes consommés crus DOIT être potable, et l'absence de prix au kilo/origine expose à une amende DGCCRF.",
         },
         {
           label:
             "Tout cueillir à 14 h en plein cagnard pour éviter de se lever tôt",
           effects: { soil: -4, water: -4, bio: -2, harvest: 3.0 },
           lesson:
-            "Un mesclun cueilli à 30 °C fane en 2 heures sur l'étal : jusqu'à 25 % de démarque sèche perdue ! (Ch. 21.3).",
+            "Un mesclun cueilli à 30 °C fane en 2 heures sur l'étal : jusqu'à 25 % de démarque sèche perdue ! (Ch. 24.6).",
         },
       ],
     },
@@ -1084,21 +1084,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Poser un filet d'ombrage 35 % (ou blanchiment chaux) sur la serre, arroser tôt le matin sous paillis épais et protéger les cultures sensibles par filets insect-proof sans insecticide",
           effects: { soil: 5, water: 12, bio: 8, harvest: 6.0 },
           lesson:
-            "Adaptation climat 2050 (Ch. 10.5 & 14.2) : l'ombrage 30–40 % abaisse la température foliaire de 5–8 °C (sauvant la nouaison des tomates), et les filets bloquent les punaises tout en préservant les auxiliaires.",
+            "Adaptation climat 2050 (Ch. 14.6 & 13.2) : l'ombrage 30–40 % abaisse la température foliaire de 5–8 °C (sauvant la nouaison des tomates), et les filets bloquent les punaises tout en préservant les auxiliaires.",
         },
         {
           label:
             "Pulvériser un insecticide pyrèthre en plein après-midi sur toutes les fleurs et arroser au jet par-dessus le feuillage à 15 h",
           effects: { soil: -4, water: -10, bio: -12, harvest: 3.0 },
           lesson:
-            "Catastrophe agronomique (Ch. 7.1 & 10.5) : le pyrèthre détruit abeilles, bourdons et punaises prédatrices, et arroser en plein soleil brûle les feuilles et favorise l'oïdium/mildiou.",
+            "Catastrophe agronomique (Ch. 7.1 & 14.6) : le pyrèthre détruit abeilles, bourdons et punaises prédatrices, et arroser en plein soleil brûle les feuilles et favorise l'oïdium/mildiou.",
         },
         {
           label:
             "Fermer les côtés de la serre pour « garder l'humidité » et attendre la pluie",
           effects: { soil: -4, water: -12, bio: -2, harvest: 2.5 },
           lesson:
-            "Sous serre fermée, l'air dépasse 50 °C en 30 minutes : pollen stérilisé à > 32 °C et nécrose apicale généralisée ! (Ch. 14.2).",
+            "Sous serre fermée, l'air dépasse 50 °C en 30 minutes : pollen stérilisé à > 32 °C et nécrose apicale généralisée ! (Ch. 13.2).",
         },
       ],
     },
@@ -1115,21 +1115,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Bloquer impérativement 2 demi-journées en août pour semer épinards, mâche, radis d'hiver, navets, fenouils et laitues d'hivernage sous tunnel, afin d'assurer un CA hivernal régulier",
           effects: { soil: 8, water: 8, bio: 5, harvest: 5.5 },
           lesson:
-            "Secret des maraîchers rentables (Ch. 14.1 & 21.1) : le chiffre d'affaires de novembre à mars se sème entre le 15 juillet et le 15 septembre !",
+            "Secret des maraîchers rentables (Ch. 13.1 & 24.2) : le chiffre d'affaires de novembre à mars se sème entre le 15 juillet et le 15 septembre !",
         },
         {
           label:
             "Ne cultiver que les tomates d'été et attendre mars suivant pour recommencer à semer",
           effects: { soil: -8, water: -4, bio: -2, harvest: 4.5 },
           lesson:
-            "Vous perdez 4 mois de ventes hivernales et risquez de perdre la fidélité de vos clients AMAP et marché au printemps (Ch. 14.1 & 22.5).",
+            "Vous perdez 4 mois de ventes hivernales et risquez de perdre la fidélité de vos clients AMAP et marché au printemps (Ch. 13.1 & 26.7).",
         },
         {
           label:
             "Arracher les tomates encore saines dès le 1er août pour tout remplacer par des radis",
           effects: { soil: -6, water: 0, bio: 0, harvest: 2.5 },
           lesson:
-            "On utilise des planches dédiées ou la rotation des séries précoces (pois/pommes de terre) sans sacrifier le pic de marge des tomates d'août-septembre (Ch. 21.1).",
+            "On utilise des planches dédiées ou la rotation des séries précoces (pois/pommes de terre) sans sacrifier le pic de marge des tomates d'août-septembre (Ch. 24.2).",
         },
       ],
     },
@@ -1146,21 +1146,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Envoyer au chef une mercuriale SMS claire chaque mardi (produits, calibres, prix pro, franco) et transformer les tomates fendues en coulis pasteurisé (pH < 4,3) via un atelier collectif agréé",
           effects: { soil: 9, water: 4, bio: 6, harvest: 5.0 },
           lesson:
-            "Excellence commerciale (Ch. 22.3 & 22.5) : une mercuriale hebdomadaire fiable fidélise les chefs, et la transformation collective valorise 100 % des écarts de tri dans le respect légal HACCP.",
+            "Excellence commerciale (Ch. 26.5 & 26.7) : une mercuriale hebdomadaire fiable fidélise les chefs, et la transformation collective valorise 100 % des écarts de tri dans le respect légal HACCP.",
         },
         {
           label:
             "Vendre des bocaux de ratatouille stérilisés maison dans votre cuisine familiale sans étiquette ni autoclave",
           effects: { soil: -6, water: 0, bio: -12, harvest: 2.5 },
           lesson:
-            "Danger sanitaire (botulisme sur légumes pH > 4,6 sans autoclave) et infraction sanitaire grave en vente au public (Ch. 22.3 & 23.3).",
+            "Danger sanitaire (botulisme sur légumes pH > 4,6 sans autoclave) et infraction sanitaire grave en vente au public (Ch. 26.5 & 27.3).",
         },
         {
           label:
             "Livrer le chef 4 fois par semaine pour 15 € de commande à 25 km de la ferme",
           effects: { soil: -8, water: 0, bio: -4, harvest: 2.5 },
           lesson:
-            "Un franco de livraison minimum (ex. 60–80 €) et un jour fixe de tournée sont indispensables pour que la livraison ne dévore pas votre marge ! (Ch. 22.5).",
+            "Un franco de livraison minimum (ex. 60–80 €) et un jour fixe de tournée sont indispensables pour que la livraison ne dévore pas votre marge ! (Ch. 26.7).",
         },
       ],
     },
@@ -1177,21 +1177,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Affiner les courges 10–15 j au chaud puis stocker à 12–15 °C (séparées des pommes de terre à 5–7 °C), et calculer votre EBE réel en provisionnant MSA + annuités",
           effects: { soil: 10, water: 6, bio: 4, harvest: 4.0 },
           lesson:
-            "Gestion rigoureuse (Ch. 21.3 & 22.4) : respecter les 2 zones thermiques de stockage évite 30 % de pourriture, et provisionner la MSA évite la douche froide de l'année N+1.",
+            "Gestion rigoureuse (Ch. 24.6 & 26.6) : respecter les 2 zones thermiques de stockage évite 30 % de pourriture, et provisionner la MSA évite la douche froide de l'année N+1.",
         },
         {
           label:
             "Entasser courges, pommes de terre et oignons ensemble dans une cave humide à 4 °C",
           effects: { soil: -4, water: -6, bio: 0, harvest: 1.5 },
           lesson:
-            "Les courges pourrissent sous 10 °C et l'humidité fait germer ou moisir les oignons : des semaines de travail perdues ! (Ch. 21.3).",
+            "Les courges pourrissent sous 10 °C et l'humidité fait germer ou moisir les oignons : des semaines de travail perdues ! (Ch. 24.6).",
         },
         {
           label:
             "Dépenser tout le solde du compte bancaire pro en octobre sans garder de provision pour la régularisation MSA et le printemps suivant",
           effects: { soil: -14, water: 0, bio: -4, harvest: 2.0 },
           lesson:
-            "La trésorerie d'octobre n'est PAS un bénéfice net : elle doit financer les 5 mois creux de l'hiver-printemps suivants (Ch. 22.4).",
+            "La trésorerie d'octobre n'est PAS un bénéfice net : elle doit financer les 5 mois creux de l'hiver-printemps suivants (Ch. 26.6).",
         },
       ],
     },
@@ -1208,21 +1208,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Semer seigle/vesce ou pailler de feuilles/compost toutes les planches libres, sécher/plier les bâches à l'abri des rongeurs et affûter/huiler tous les outils manuels",
           effects: { soil: 6, water: 10, bio: 6, harvest: 2.0 },
           lesson:
-            "Capital préservé (Ch. 12.1 & 28.6) : une bâche bien rangée dure 8 ans au lieu de 2, et des sols couverts démarrent plus vite et plus propres au printemps.",
+            "Capital préservé (Ch. 9.1 & 30.3) : une bâche bien rangée dure 8 ans au lieu de 2, et des sols couverts démarrent plus vite et plus propres au printemps.",
         },
         {
           label:
             "Laisser bâches, tuyaux pleins d'eau et outils dehors sous le gel jusqu'en mars",
           effects: { soil: -8, water: -6, bio: -2, harvest: 1.0 },
           lesson:
-            "Tuyaux éclatés par le gel, bâches déchirées aux UV et lames rouillées : des centaines d'euros de charges évitables chaque printemps ! (Ch. 23.2).",
+            "Tuyaux éclatés par le gel, bâches déchirées aux UV et lames rouillées : des centaines d'euros de charges évitables chaque printemps ! (Ch. 25.3).",
         },
         {
           label:
             "Labourer profondément au motoculteur sous la pluie pour « nettoyer » les résidus",
           effects: { soil: -4, water: -12, bio: -6, harvest: 1.0 },
           lesson:
-            "Tassement durable (semelle de labour) et minéralisation brutale de l'humus lessivé par les pluies d'hiver (Ch. 1.2 & 20.2).",
+            "Tassement durable (semelle de labour) et minéralisation brutale de l'humus lessivé par les pluies d'hiver (Ch. 1.2 & 9.6).",
         },
       ],
     },
@@ -1239,21 +1239,21 @@ function buildProBfrTurns(climateKey, soilKey) {
             "Supprimer les 3 cultures les moins rentables à l'heure, sécuriser 5 semaines de congés réels sur l'hiver et ajuster vos prix sur vos coûts de revient réels",
           effects: { soil: 8, water: 6, bio: 10, harvest: 1.5 },
           lesson:
-            "Clef d'une ferme qui dure 20 ans (Ch. 21.5 & 22.4) : une micro-ferme rentable repose sur des choix clairs de gamme, une rémunération horaire mesurée et un vrai repos hivernal !",
+            "Clef d'une ferme qui dure 20 ans (Ch. 26.3 & 26.6) : une micro-ferme rentable repose sur des choix clairs de gamme, une rémunération horaire mesurée et un vrai repos hivernal !",
         },
         {
           label:
             "Ajouter 15 nouvelles espèces complexes l'an prochain tout en travaillant 7 j/7 sans aucun congé hivernal",
           effects: { soil: -4, water: -4, bio: -14, harvest: 1.0 },
           lesson:
-            "Première cause d'abandon en maraîchage au bout de 3 ans : la dispersion et l'épuisement chronique (Ch. 21.5).",
+            "Première cause d'abandon en maraîchage au bout de 3 ans : la dispersion et l'épuisement chronique (Ch. 26.3).",
         },
         {
           label:
             "Ne tenir aucun bilan chiffré et reconduire exactement les mêmes erreurs par habitude",
           effects: { soil: -6, water: -2, bio: -4, harvest: 0.5 },
           lesson:
-            "Sans analyse annuelle (temps, marges, ratés), on répète les mêmes goulets d'étranglement année après année (Ch. 11.1 & 22.4).",
+            "Sans analyse annuelle (temps, marges, ratés), on répète les mêmes goulets d'étranglement année après année (Ch. 8.2 & 26.6).",
         },
       ],
     },
@@ -1275,21 +1275,21 @@ function buildCrise15jTurns() {
             "Laisser le congélateur FERMÉ (couvert d'une couverture isolante : il tient 36–48 h), couper les appareils sensibles au disjoncteur contre la surtension au retour, et sortir la radio FM à piles",
           effects: { soil: 6, water: 10, bio: 8, harvest: 1.2 },
           lesson:
-            "Réflexes parfaits H+2 (Ch. 31.4) : un congélateur coffre plein et fermé garde ses aliments congelés 36–48 h ; ouvrir toutes les 2 heures divise son autonomie par trois.",
+            "Réflexes parfaits H+2 (Ch. 35.6) : un congélateur coffre plein et fermé garde ses aliments congelés 36–48 h ; ouvrir toutes les 2 heures divise son autonomie par trois.",
         },
         {
           label:
             "Ouvrir longuement le congélateur pour tout trier immédiatement et brancher un groupe électrogène dans le garage fermé attenant à la maison",
           effects: { soil: 0, water: -8, bio: -18, harvest: 0.3 },
           lesson:
-            "DANGER MORTEL (Ch. 31.4) : un groupe électrogène même dans un garage ou sous-sol diffuse du monoxyde de carbone (CO) inodore dans toute la maison ! Toujours dehors à > 6 m des ouvertures.",
+            "DANGER MORTEL (Ch. 35.6) : un groupe électrogène même dans un garage ou sous-sol diffuse du monoxyde de carbone (CO) inodore dans toute la maison ! Toujours dehors à > 6 m des ouvertures.",
         },
         {
           label:
             "Prendre la voiture sous la tempête nocturne pour aller voir ce qui se passe au bourg",
           effects: { soil: 0, water: -4, bio: -12, harvest: 0.5 },
           lesson:
-            "Chutes d'arbres, câbles haute tension au sol et routes inondées : rester à l'abri tant que la tempête n'est pas passée (Ch. 31.4–31.5).",
+            "Chutes d'arbres, câbles haute tension au sol et routes inondées : rester à l'abri tant que la tempête n'est pas passée (Ch. 35.6–35.5).",
         },
       ],
     },
@@ -1306,21 +1306,21 @@ function buildCrise15jTurns() {
             "Réserver les jerricans propres à la boisson/cuisine (3 L/p/j), utiliser l'eau de pluie pour les sanitaires, et préparer un filtre gravitaire céramique 0,2 µm + ébullition franche 1 min (ou pastille chlore) pour renouveler l'eau potable",
           effects: { soil: 14, water: 4, bio: 8, harvest: 1.2 },
           lesson:
-            "Protocole sanitaire exact (Ch. 26.4 & 31.4) : l'eau de pluie brute de toiture contient bactéries/fientes ; filtrer puis faire bouillir 1 min à gros bouillons la rend potable sans risque de gastro-entérite.",
+            "Protocole sanitaire exact (Ch. 31.1 & 35.6) : l'eau de pluie brute de toiture contient bactéries/fientes ; filtrer puis faire bouillir 1 min à gros bouillons la rend potable sans risque de gastro-entérite.",
         },
         {
           label:
             "Boire directement l'eau de pluie de la cuve sans filtration ni ébullition en gardant l'eau en bouteille pour la vaisselle",
           effects: { soil: -14, water: 0, bio: -14, harvest: 0.3 },
           lesson:
-            "Risque majeur de diarrhée infectieuse et déshydratation en pleine coupure sans secours rapides (Ch. 26.4).",
+            "Risque majeur de diarrhée infectieuse et déshydratation en pleine coupure sans secours rapides (Ch. 31.1).",
         },
         {
           label:
             "Ajouter une grosse rasade d'eau de Javel parfumée au pif dans un seau d'eau trouble non filtrée",
           effects: { soil: -10, water: 0, bio: -12, harvest: 0.4 },
           lesson:
-            "Double erreur : jamais de Javel parfumée/avec tensioactifs, et le chlore est inactivé par la matière organique d'une eau trouble non filtrée ! (Ch. 26.4).",
+            "Double erreur : jamais de Javel parfumée/avec tensioactifs, et le chlore est inactivé par la matière organique d'une eau trouble non filtrée ! (Ch. 31.1).",
         },
       ],
     },
@@ -1337,21 +1337,21 @@ function buildCrise15jTurns() {
             "Concentrer la vie dans la pièce du poêle (portes fermées, rideaux épais), brûler uniquement du bois sec < 20 % à feu vif en top-down, vérifier l'arrivée d'air frais et le détecteur CO EN 50291",
           effects: { soil: 4, water: 14, bio: 10, harvest: 1.2 },
           lesson:
-            "Chaleur sûre et sobre (Ch. 26.2 & 31.5) : une pièce refuge divise par 3 la consommation de bois, et un feu vif sur bois sec évite bistre et monoxyde de carbone.",
+            "Chaleur sûre et sobre (Ch. 32.2 & 35.5) : une pièce refuge divise par 3 la consommation de bois, et un feu vif sur bois sec évite bistre et monoxyde de carbone.",
         },
         {
           label:
             "Boucher toutes les grilles d'aération de la pièce et faire couver des bûches humides au ralenti toute la nuit",
           effects: { soil: 0, water: -6, bio: -18, harvest: 0.2 },
           lesson:
-            "Combinaison mortelle (Ch. 26.2 & 31.5) : manque d'oxygène + feu couvé = production massive de monoxyde de carbone CO et dépôt rapide de bistre inflammable dans le conduit !",
+            "Combinaison mortelle (Ch. 32.2 & 35.5) : manque d'oxygène + feu couvé = production massive de monoxyde de carbone CO et dépôt rapide de bistre inflammable dans le conduit !",
         },
         {
           label:
             "Allumer un barbecue à charbon de bois dans la cuisine pour réchauffer plus vite",
           effects: { soil: 0, water: -8, bio: -20, harvest: 0.1 },
           lesson:
-            "INTERDICTION ABSOLUE : un brasero ou barbecue intérieur tue une famille en moins d'une heure par intoxication au CO (Ch. 31.4).",
+            "INTERDICTION ABSOLUE : un brasero ou barbecue intérieur tue une famille en moins d'une heure par intoxication au CO (Ch. 35.6).",
         },
       ],
     },
@@ -1368,21 +1368,21 @@ function buildCrise15jTurns() {
             "Refuser catégoriquement le câble mâle-mâle (danger mortel !) : alimenter les appareils essentiels uniquement par rallonge directe dédiée ou via un inverseur de source I-0-II conforme, et recharger la station LiFePO₄ à > 5 °C",
           effects: { soil: 2, water: 12, bio: 12, harvest: 1.2 },
           lesson:
-            "Sécurité électrique vitale (Ch. 30.7 & 31.4) : un câble mâle-mâle réinjecte 20 000 V sur le réseau Enedis (électrocutant les techniciens) et expose à des broches 230 V mortelles ; une LiFePO₄ ne se charge JAMAIS sous 0 °C.",
+            "Sécurité électrique vitale (Ch. 34.2 & 35.6) : un câble mâle-mâle réinjecte 20 000 V sur le réseau Enedis (électrocutant les techniciens) et expose à des broches 230 V mortelles ; une LiFePO₄ ne se charge JAMAIS sous 0 °C.",
         },
         {
           label:
             "Brancher le câble mâle-mâle dans la prise du salon sans couper le disjoncteur général",
           effects: { soil: 0, water: -10, bio: -20, harvest: 0.1 },
           lesson:
-            "Risque d'électrocution mortelle immédiate pour vous et pour les agents Enedis en intervention sur la ligne, plus risque d'incendie au retour du courant (Ch. 31.4).",
+            "Risque d'électrocution mortelle immédiate pour vous et pour les agents Enedis en intervention sur la ligne, plus risque d'incendie au retour du courant (Ch. 35.6).",
         },
         {
           label:
             "Charger la batterie lithium LiFePO₄ dehors dans l'abri gelé à −5 °C avec le panneau solaire",
           effects: { soil: 0, water: -10, bio: -8, harvest: 0.5 },
           lesson:
-            "Charger une cellule LiFePO₄ sous 0 °C provoque un dépôt irréversible de lithium métallique (lithium plating) détruisant la batterie et créant un risque de court-circuit interne (Ch. 30.7).",
+            "Charger une cellule LiFePO₄ sous 0 °C provoque un dépôt irréversible de lithium métallique (lithium plating) détruisant la batterie et créant un risque de court-circuit interne (Ch. 34.2).",
         },
       ],
     },
@@ -1399,21 +1399,21 @@ function buildCrise15jTurns() {
             "Écouter les bulletins officiels (France Inter / radio locale FM), convenir d'un canal et d'horaires fixes en PMR446 avec deux voisins et aller vérifier la chaleur, l'eau et les médicaments de la voisine isolée",
           effects: { soil: 6, water: 6, bio: 12, harvest: 1.2 },
           lesson:
-            "Cœur de la résilience (Ch. 31.4 & 32.2) : l'information vérifiée évite la panique, des rendez-vous radio PMR446 économisent les piles, et l'entraide de voisinage sauve les personnes vulnérables.",
+            "Cœur de la résilience (Ch. 35.6 & 36.1) : l'information vérifiée évite la panique, des rendez-vous radio PMR446 économisent les piles, et l'entraide de voisinage sauve les personnes vulnérables.",
         },
         {
           label:
             "S'enfermer chez soi sans parler à personne en laissant les talkies-walkies allumés en continu jour et nuit",
           effects: { soil: 0, water: -6, bio: -8, harvest: 0.5 },
           lesson:
-            "L'isolement aggrave les risques en cas d'accident domestique, et la veille radio permanente vide vos piles en 24 heures (Ch. 31.4).",
+            "L'isolement aggrave les risques en cas d'accident domestique, et la veille radio permanente vide vos piles en 24 heures (Ch. 35.6).",
         },
         {
           label:
             "Croire une rumeur alarmiste non vérifiée et abandonner sa maison chauffée sur des routes verglacées",
           effects: { soil: -4, water: -8, bio: -10, harvest: 0.4 },
           lesson:
-            "On ne quitte jamais un abri sûr sans consigne officielle préfectorale ou danger immédiat avéré (incendie/crue) (Ch. 31.4–31.5).",
+            "On ne quitte jamais un abri sûr sans consigne officielle préfectorale ou danger immédiat avéré (incendie/crue) (Ch. 35.6–35.5).",
         },
       ],
     },
@@ -1430,14 +1430,14 @@ function buildCrise15jTurns() {
             "Cuisiner aussitôt les denrées encore froides (< 4 °C) pour un repas partagé au hameau, saler/lactofermenter les légumes compatibles et n'appertiser viandes/légumes peu acides (pH ≥ 4,6) QU'à l'autoclave 116–121 °C (sinon consommer sous 48 h)",
           effects: { soil: 8, water: 6, bio: 10, harvest: 1.2 },
           lesson:
-            "Règle sanitaire absolue (Ch. 23.3 & 31.4) : jamais de recongélation d'un produit décongelé, et jamais de bocaux de viande/haricots au simple bain-marie à 100 °C (risque mortel de Clostridium botulinum !).",
+            "Règle sanitaire absolue (Ch. 27.3 & 35.6) : jamais de recongélation d'un produit décongelé, et jamais de bocaux de viande/haricots au simple bain-marie à 100 °C (risque mortel de Clostridium botulinum !).",
         },
         {
           label:
             "Mettre viandes et haricots verts décongelés en bocaux et les bouillir 45 minutes dans une simple marmite d'eau (100 °C) pour les garder 6 mois",
           effects: { soil: -6, water: -4, bio: -18, harvest: 0.2 },
           lesson:
-            "DANGER MORTEL (Ch. 23.3) : les spores de Clostridium botulinum survivent à 100 °C en milieu pH ≥ 4,6 et produisent une neurotoxine mortelle dans le bocal !",
+            "DANGER MORTEL (Ch. 27.3) : les spores de Clostridium botulinum survivent à 100 °C en milieu pH ≥ 4,6 et produisent une neurotoxine mortelle dans le bocal !",
         },
         {
           label:
@@ -1461,21 +1461,21 @@ function buildCrise15jTurns() {
             "Basculer immédiatement sur un seau de toilettes sèches avec sciure/copeaux (compostage dédié 18–24 mois hors potager) et installer un lave-mains gravitaire au savon à la sortie",
           effects: { soil: 14, water: 6, bio: 10, harvest: 1.3 },
           lesson:
-            "Hygiène low-tech impeccable (Ch. 29.5 & 31.4) : zéro litre d'eau gaspillé, zéro odeur grâce à la sciure carbonée et lavage des mains systématique au savon.",
+            "Hygiène low-tech impeccable (Ch. 32.4 & 35.6) : zéro litre d'eau gaspillé, zéro odeur grâce à la sciure carbonée et lavage des mains systématique au savon.",
         },
         {
           label:
             "Utiliser vos jerricans d'eau potable pour tirer la chasse d'eau classique",
           effects: { soil: -16, water: 0, bio: -6, harvest: 0.4 },
           lesson:
-            "Une seule chasse consomme 9 L = 3 jours d'eau de boisson d'un adulte ! (Ch. 29.5).",
+            "Une seule chasse consomme 9 L = 3 jours d'eau de boisson d'un adulte ! (Ch. 32.4).",
         },
         {
           label:
             "Mélanger eau de Javel et vinaigre blanc pour « mieux désinfecter » le seau dans la salle de bain fermée",
           effects: { soil: -6, water: 0, bio: -18, harvest: 0.2 },
           lesson:
-            "DANGER CHIMIQUE MORTEL (Ch. 27.7) : acide + Javel libère du dichlore gazeux (Cl₂) gravement toxique pour les poumons !",
+            "DANGER CHIMIQUE MORTEL (Ch. 29.4) : acide + Javel libère du dichlore gazeux (Cl₂) gravement toxique pour les poumons !",
         },
       ],
     },
@@ -1492,21 +1492,21 @@ function buildCrise15jTurns() {
             "Ne JAMAIS s'engager en voiture ni à pied dans les 35 cm d'eau courante ; couper électricité et gaz, mettre vivres/papiers à l'étage et appeler le 112 si évacuation urgente requise",
           effects: { soil: 6, water: 6, bio: 14, harvest: 1.3 },
           lesson:
-            "Règle vitale anti-crue (Ch. 31.5) : 30 cm d'eau en mouvement suffisent à soulever et emporter une voiture ! On coupe les réseaux, on monte à l'étage et on attend les secours.",
+            "Règle vitale anti-crue (Ch. 35.5) : 30 cm d'eau en mouvement suffisent à soulever et emporter une voiture ! On coupe les réseaux, on monte à l'étage et on attend les secours.",
         },
         {
           label:
             "Tenter de traverser les 35 cm d'eau en voiture utilitaire pour aller chercher du carburant",
           effects: { soil: 0, water: -6, bio: -20, harvest: 0.1 },
           lesson:
-            "Première cause de décès lors des inondations en France : la voiture devient un piège flottant incontrôlable dès 30 cm d'eau rapide (Ch. 31.5).",
+            "Première cause de décès lors des inondations en France : la voiture devient un piège flottant incontrôlable dès 30 cm d'eau rapide (Ch. 35.5).",
         },
         {
           label:
             "Descendre dans la cave inondée sans avoir coupé le tableau électrique pour sauver des bocaux",
           effects: { soil: -2, water: -4, bio: -18, harvest: 0.2 },
           lesson:
-            "Risque mortel d'électrocution et de noyade rapide dans un sous-sol en cours de remplissage (Ch. 31.5).",
+            "Risque mortel d'électrocution et de noyade rapide dans un sous-sol en cours de remplissage (Ch. 35.5).",
         },
       ],
     },
@@ -1523,21 +1523,21 @@ function buildCrise15jTurns() {
             "Appliquer immédiatement la règle 15–15–15 : arroser à l'eau fraîche tempérée (15–20 °C) à 15 cm en amont pendant 15–20 min, retirer bijoux/vêtements non collés sans percer la cloque, couvrir proprement et demander un avis médical (15/112)",
           effects: { soil: 4, water: 2, bio: 14, harvest: 1.3 },
           lesson:
-            "Geste PSC irréprochable (Ch. 31.3) : le refroidissement prolongé à eau tempérée stoppe la brûlure en profondeur ; on ne perce jamais une cloque et on ne met aucun corps gras.",
+            "Geste PSC irréprochable (Ch. 35.3) : le refroidissement prolongé à eau tempérée stoppe la brûlure en profondeur ; on ne perce jamais une cloque et on ne met aucun corps gras.",
         },
         {
           label:
             "Appliquer du beurre, de l'huile essentielle pure et des glaçons directement sur la peau, puis percer la cloque avec une aiguille",
           effects: { soil: 0, water: 0, bio: -16, harvest: 0.3 },
           lesson:
-            "Triplement dangereux (Ch. 31.3) : le gras retient la chaleur et infecte la plaie, la glace nécrose les tissus et percer la cloque ouvre une porte directe aux infections !",
+            "Triplement dangereux (Ch. 35.3) : le gras retient la chaleur et infecte la plaie, la glace nécrose les tissus et percer la cloque ouvre une porte directe aux infections !",
         },
         {
           label:
             "Arracher de force la manche collée à la brûlure puis laisser sécher sans refroidir",
           effects: { soil: 0, water: 0, bio: -14, harvest: 0.4 },
           lesson:
-            "Un tissu collé à une brûlure ne s'arrache jamais (on refroidit à travers et on découpe autour si besoin) (Ch. 31.3).",
+            "Un tissu collé à une brûlure ne s'arrache jamais (on refroidit à travers et on découpe autour si besoin) (Ch. 35.3).",
         },
       ],
     },
@@ -1585,21 +1585,21 @@ function buildCrise15jTurns() {
             "Fermer immédiatement tous les tirages d'air du poêle, éloigner tout combustible du conduit, évacuer et alerter les pompiers (18/112) — SANS JAMAIS jeter un seau d'eau froide dans le foyer ou le conduit !",
           effects: { soil: 4, water: 6, bio: 14, harvest: 1.3 },
           lesson:
-            "Réflexe vital incendie (Ch. 31.5) : de l'eau jetée dans un conduit à 1 000 °C se vaporise instantanément (×1 700 en volume) et fait exploser la maçonnerie de la cheminée !",
+            "Réflexe vital incendie (Ch. 35.5) : de l'eau jetée dans un conduit à 1 000 °C se vaporise instantanément (×1 700 en volume) et fait exploser la maçonnerie de la cheminée !",
         },
         {
           label:
             "Jeter un grand seau d'eau glacée directement sur les braises et dans la buse du poêle",
           effects: { soil: -4, water: -4, bio: -20, harvest: 0.1 },
           lesson:
-            "DANGER D'EXPLOSION DE VAPEUR et d'éclatement du conduit (Ch. 31.5) : toujours couper l'air et appeler le 18/112 !",
+            "DANGER D'EXPLOSION DE VAPEUR et d'éclatement du conduit (Ch. 35.5) : toujours couper l'air et appeler le 18/112 !",
         },
         {
           label:
             "Ouvrir grand la porte du poêle et toutes les fenêtres pour « évacuer la fumée »",
           effects: { soil: 0, water: -6, bio: -16, harvest: 0.2 },
           lesson:
-            "Apporter de l'oxygène attise instantanément le feu de bistre au-delà de 1 200 °C et propage l'incendie à la charpente (Ch. 31.5).",
+            "Apporter de l'oxygène attise instantanément le feu de bistre au-delà de 1 200 °C et propage l'incendie à la charpente (Ch. 35.5).",
         },
       ],
     },
@@ -1616,21 +1616,21 @@ function buildCrise15jTurns() {
             "Réenclencher les circuits progressivement (éviter l'appel de courant simultané), laisser couler l'eau froide quelques minutes (vérifier l'avis mairie de potabilité), recharger les stocks d'eau/piles et noter 3 améliorations en réunion de hameau",
           effects: { soil: 10, water: 10, bio: 10, harvest: 1.3 },
           lesson:
-            "Clôture exemplaire (Ch. 31.4 & 32.2) : remise sous tension progressive, vigilance potabilité de l'eau après remise en pression des conduites et apprentissage collectif rendent tout le hameau plus serein pour l'avenir.",
+            "Clôture exemplaire (Ch. 35.6 & 36.1) : remise sous tension progressive, vigilance potabilité de l'eau après remise en pression des conduites et apprentissage collectif rendent tout le hameau plus serein pour l'avenir.",
         },
         {
           label:
             "Tout réenclencher d'un coup, boire immédiatement l'eau trouble du robinet et ranger le matériel de secours sans le recharger",
           effects: { soil: -8, water: -6, bio: -8, harvest: 0.5 },
           lesson:
-            "Après une coupure longue, l'eau peut être temporairement non potable lors de la remise en pression et des batteries laissées vides se dégradent vite (Ch. 30.7 & 31.4).",
+            "Après une coupure longue, l'eau peut être temporairement non potable lors de la remise en pression et des batteries laissées vides se dégradent vite (Ch. 34.2 & 35.6).",
         },
         {
           label:
             "Vider la cuve de pluie et revendre le poêle à bois en pensant qu'une coupure n'arrivera plus jamais",
           effects: { soil: -6, water: -8, bio: -6, harvest: 0.4 },
           lesson:
-            "Les événements climatiques extrêmes augmentent d'ici 2050 (Ch. 10.5) : entretenir calmement des redondances simples sert toute l'année !",
+            "Les événements climatiques extrêmes augmentent d'ici 2050 (Ch. 14.6) : entretenir calmement des redondances simples sert toute l'année !",
         },
       ],
     },
@@ -2049,21 +2049,21 @@ function initChallenge() {
         advice.push({
           text: "Sécuriser votre matelas BFR de printemps, vos provisions MSA et votre régime fiscal",
           href: "/cours/tresorerie-bfr-comptabilite-aides-retraite",
-          label: "Revoir Ch. 22.4",
+          label: "Revoir Ch. 26.6",
         });
       }
       if (r.waterScore < 70) {
         advice.push({
           text: "Fiabiliser plan de culture 4 saisons, ombrage canicule et conservation post-récolte",
           href: "/cours/plan-culture-annuel-series",
-          label: "Revoir Ch. 21.1 & 21.3",
+          label: "Revoir Ch. 24.2 & 24.6",
         });
       }
       if (r.bioScore < 70) {
         advice.push({
           text: "Sécuriser vos débouchés (AMAP/chefs) et le cadre légal TESA / WWOOFing / HACCP",
           href: "/cours/commercialisation-marche-amap-main-doeuvre",
-          label: "Revoir Ch. 22.5",
+          label: "Revoir Ch. 26.7",
         });
       }
     } else if (selectedScenario === "crise15j") {
@@ -2071,21 +2071,21 @@ function initChallenge() {
         advice.push({
           text: "Consolider votre protocole eau potable (3 L/p/j, filtration 0,2 µm, ébullition) et toilettes sèches",
           href: "/cours/eau-potable-filtration-puits-sanitaire",
-          label: "Revoir Ch. 26.4 & 29.5",
+          label: "Revoir Ch. 31.1 & 32.4",
         });
       }
       if (r.waterScore < 70) {
         advice.push({
           text: "Maîtriser bois sec < 20 %, batteries LiFePO₄ (> 0 °C) et sécurité électrique hors réseau",
           href: "/cours/resilience-coupures-crise-radio-autonomie",
-          label: "Revoir Ch. 30.7 & 31.4",
+          label: "Revoir Ch. 34.2 & 35.6",
         });
       }
       if (r.bioScore < 70) {
         advice.push({
           text: "Revoir les réflexes vitaux anti-CO, feu de cheminée, crue 30 cm, botulisme et gestes PSC",
           href: "/cours/securite-incendie-ramonage-old-inondations",
-          label: "Revoir Ch. 31.3 & 31.5",
+          label: "Revoir Ch. 35.3 & 35.5",
         });
       }
     } else {
@@ -2100,21 +2100,21 @@ function initChallenge() {
         advice.push({
           text: "Sécuriser l'autonomie en eau (paillage 10 cm, cuve de pluie, arrosage profond au pied)",
           href: "/cours/autonomie-eau-biodiversite",
-          label: "Revoir Ch. 6.1 & 10.3",
+          label: "Revoir Ch. 6.1 & 20.2",
         });
       }
       if (r.bioScore < 70) {
         advice.push({
           text: "Protéger vos auxiliaires (zéro insecticide/poison, bordures d'hiver, filets mécaniques)",
           href: "/cours/auxiliaires-et-prevention",
-          label: "Revoir Ch. 7.1 & 10.3",
+          label: "Revoir Ch. 7.1 & 20.2",
         });
       }
       if (r.harvestKg < sc.harvestLow) {
         advice.push({
           text: "Optimiser les relais de saison et la gestion des vacances pour remplir davantage le panier",
           href: "/cours/chronique-premiere-saison",
-          label: "Revoir Ch. 8.1 & 11.1",
+          label: "Revoir Ch. 8.1 & 8.2",
         });
       }
     }

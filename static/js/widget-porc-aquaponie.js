@@ -78,7 +78,7 @@ if (host) {
         warn = true;
         outputVal = "Mare (< 1 000 m²)";
         outputSub = "Trop petit pour une vraie pisciculture";
-        notes.push("Sous 1 000 m², privilégiez une mare écologique SANS poissons (Ch. 24.4) plutôt qu'une pisciculture surpeuplée qui vire à l'eau verte et détruit les amphibiens.");
+        notes.push("Sous 1 000 m², privilégiez une mare écologique SANS poissons (Ch. 19.4) plutôt qu'une pisciculture surpeuplée qui vire à l'eau verte et détruit les amphibiens.");
       } else {
         outputVal = `≈ ${kgYr} kg/an`;
         outputSub = "Charge extensive ~150–300 kg/ha";
@@ -151,7 +151,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Synergies &amp; esprit critique • Chapitre 25.4</p>
+        <p class="lab-kicker">Synergies &amp; esprit critique • Chapitre 22.1</p>
         <h3>Évaluateur réaliste : porc plein air, étang piscicole extensif ou aquaponie</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

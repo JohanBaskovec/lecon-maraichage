@@ -86,7 +86,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-sols-difficiles",
   exerciseId: "atelier-sols-difficiles",
-  kicker: "Atelier réhabilitation • Chapitre 12.3",
+  kicker: "Atelier réhabilitation • Chapitre 9.3",
   heading: "4 terrains « impossibles » : quel protocole choisir ?",
   tablistLabel: "Choisir un terrain difficile",
   tabPrefix: "Terrain",

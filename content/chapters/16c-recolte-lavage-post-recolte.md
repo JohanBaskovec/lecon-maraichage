@@ -10,7 +10,7 @@ Un légume fraîchement cueilli reste un **organisme vivant** qui continue de re
 
 ### Repères de vitesses de récolte et de lavage par légume (réalité de terrain)
 
-Comprendre les temps de récolte réels explique immédiatement pourquoi le poste *récolte et lavage* gouverne la rentabilité et la fatigue d'une micro-ferme ([Ch. 21.5](/cours/installer-microferme-economie)) :
+Comprendre les temps de récolte réels explique immédiatement pourquoi le poste *récolte et lavage* gouverne la rentabilité et la fatigue d'une micro-ferme ([Ch. 26.3](/cours/installer-microferme-economie)) :
 
 | Légume | Rythme réaliste de récolte au champ | Rythme de lavage, parage et bottelage | Geste professionnel qui fait gagner 30 % de temps |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ Comprendre les temps de récolte réels explique immédiatement pourquoi le post
 
 ## 2. Ergonomie de la station de lavage (*wash-pack*) : le flux sans retour arrière
 
-Rien n'épuise plus vite un maraîcher que de laver 50 bottes de carottes courbé au-dessus d'une bassine posée par terre ! Une bonne station de lavage — même rustique sous un simple auvent en bois — suit quatre principes d'ergonomie et d'hygiène alimentaire ([Ch. 31.1](/cours/ergonomie-maraichere-preserver-corps)) :
+Rien n'épuise plus vite un maraîcher que de laver 50 bottes de carottes courbé au-dessus d'une bassine posée par terre ! Une bonne station de lavage — même rustique sous un simple auvent en bois — suit quatre principes d'ergonomie et d'hygiène alimentaire ([Ch. 35.1](/cours/ergonomie-maraichere-preserver-corps)) :
 
 {{figure:station-lavage-recolte.webp|Planche 2 — Station de lavage ergonomique en flux continu : table grillagée à hauteur de hanches pour rincer carottes et radis en bottes sans se baisser, double bac d'hydrocooling à l'eau froide pour les feuilles, essoreuse manuelle, caisses perforées empilées sur chariot roulant et étagères ventilées pour oignons et courges.|Illustration aquarelle d'une station de lavage maraîchère ergonomique sous auvent en bois avec table grillagée, bacs d'eau froide et chariot roulant}}
 
@@ -38,7 +38,7 @@ Rien n'épuise plus vite un maraîcher que de laver 50 bottes de carottes courb�
 4. **Hygiène et eau potable obligatoire** : pour tout légume pouvant être consommé cru (mesclun, laitues, radis, carottes, fraises), **l'eau de lavage final doit être strictement potable** (eau du réseau ou eau de forage contrôlée régulièrement par analyse bactériologique — **n'utilisez jamais d'eau de pluie de toiture** qui contient fientes d'oiseaux et pathogènes !). Renouvelez les bacs dès que l'eau se trouble, nettoyez-les au savon alimentaire chaque semaine et dirigez les eaux terreuses vers un **bac débourbeur** (qui retient la boue à récupérer pour le jardin) avant infiltration vers une haie en aval.
 
 :::terrain Code couleur simple qui évite toute contamination croisée
-Attribuez une couleur fixe à chaque étape : **caisses vertes ou noires** = récolte au champ (autorisées à toucher la terre) ; **caisses blanches ou bleues ajourées** = stockage propre et vente (jamais posées directement dans la boue !). Ce simple réflexe d'hygiène HACCP ([Ch. 22.3](/cours/prix-vente-directe-etiquetage-haccp)) fait gagner 20 minutes de lavage de caisses par marché.
+Attribuez une couleur fixe à chaque étape : **caisses vertes ou noires** = récolte au champ (autorisées à toucher la terre) ; **caisses blanches ou bleues ajourées** = stockage propre et vente (jamais posées directement dans la boue !). Ce simple réflexe d'hygiène HACCP ([Ch. 26.5](/cours/prix-vente-directe-etiquetage-haccp)) fait gagner 20 minutes de lavage de caisses par marché.
 :::
 
 ## 3. L'hydrocooling : la physique des feuilles croquantes pendant 10 jours
@@ -52,7 +52,7 @@ Pourquoi le mesclun et les épinards des meilleurs maraîchers restent-ils ferme
 La vitesse de respiration cellulaire d'un légume récolté obéit approximativement à un coefficient **Q₁₀ ≈ 2,5 à 3** : **chaque fois que la température augmente de +10 °C, le légume respire 2,5 à 3 fois plus vite** (et vieillit d'autant plus vite !). Ainsi, un mesclun ou un brocoli laissé à **24 °C** respire environ **8 à 10 fois plus vite** qu'à **4 °C** : **2 heures passées dans une caisse au soleil à 28 °C amputent autant sa durée de conservation que 20 heures en chambre froide !**
 
 - **L'avantage thermique écrasant de l'eau** : l'eau possède une capacité thermique et une conductivité qui évacuent la chaleur de champ **15 à 20 fois plus vite que l'air d'un réfrigérateur**. En plongeant vos laitues, mescluns, épinards, radis, navets et carottes dans un bain d'**eau potable froide (8 à 12 °C**, refroidie par quelques pains de glace en canicule) pendant **3 à 5 minutes dès le retour du champ**, vous faites tomber instantanément leur température interne et bloquez leur dégradation.
-- **L'étape critique — l'essorage doux (zéro eau libre !)** : une feuille rangée encore ruisselante dans une caisse ou un sac pourrit en 48 heures par macération bactérienne (*Erwinia* / *Pseudomonas*). Passez mesclun, roquette et épinards dans une **essoreuse à salade grande capacité** (20 L manuelle ou essoreuse professionnelle alimentaire électrique en inox — évitez de détourner un lave-linge domestique non conforme au contact alimentaire, [Ch. 23.1](/cours/autoconstruction-abris-chambre-froide)) jusqu'à obtenir des feuilles fraîches et **sèches en surface**, puis stockez en caisse doublée d'un sac alimentaire ou d'un sachet microperforé à **2–4 °C**.
+- **L'étape critique — l'essorage doux (zéro eau libre !)** : une feuille rangée encore ruisselante dans une caisse ou un sac pourrit en 48 heures par macération bactérienne (*Erwinia* / *Pseudomonas*). Passez mesclun, roquette et épinards dans une **essoreuse à salade grande capacité** (20 L manuelle ou essoreuse professionnelle alimentaire électrique en inox — évitez de détourner un lave-linge domestique non conforme au contact alimentaire, [Ch. 25.2](/cours/autoconstruction-abris-chambre-froide)) jusqu'à obtenir des feuilles fraîches et **sèches en surface**, puis stockez en caisse doublée d'un sac alimentaire ou d'un sachet microperforé à **2–4 °C**.
 
 :::attention Les cultures à ne jamais passer en hydrocooling
 Ne plongez **jamais** dans un bain d'eau froide :

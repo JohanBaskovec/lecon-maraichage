@@ -164,7 +164,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Gouvernance &amp; transmission • Chapitre 32.3</p>
+        <p class="lab-kicker">Gouvernance &amp; transmission • Chapitre 36.2</p>
         <h3>Concepteur de projet collectif : statuts, sociocratie &amp; audit anti-rupture</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

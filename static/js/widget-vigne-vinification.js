@@ -166,7 +166,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Viticulture bio &amp; cave • Chapitre 16.7</p>
+        <p class="lab-kicker">Viticulture bio &amp; cave • Chapitre 16.9</p>
         <h3>Calculateur vigne &amp; vinification maison : rendement, °Brix/ABV, taille &amp; anti-piqûre</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

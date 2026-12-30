@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 27.5 — Cuisine quotidienne d'autonomie & garde-manger 12 mois"
+intro = "Huit questions pratiques sur la cuisson sobre des aliments secs (marmite norvégienne et sécurité des lectines), les bouillons zéro déchet, les farines paysannes, la rotation PEPS et la gestion de la soudure."
+
+[[questions]]
+id = "cuis-q1"
+kind = "choice"
+image = "cuisine-garde-manger-reserves-hiver.webp"
+prompt = "En observant cette cuisine d'autonomie (étagère PEPS de bocaux secs et lactofermentés, cocotte en fonte, marmite norvégienne matelassée, moulin à grains et courges d'hiver), quelle économie d'énergie réelle obtient-on en combinant trempage 12–24 h, 10–15 min d'ébullition puis finition passive à 0 W en marmite norvégienne ?"
+options = [
+  "Environ 5 à 10 % seulement, car l'eau refroidit immédiatement sous 60 °C",
+  "Environ 60 à 75 % d'économie d'énergie, car l'amidon gélatinise dès 65–75 °C et les pectines s'attendrissent continûment entre 85 et 98 °C sans feu",
+  "Zéro économie, car la marmite norvégienne oblige à maintenir une résistance électrique de 500 W",
+  "100 % d'économie, car il suffit de mettre des haricots secs froids directement dans le panier isolé sans jamais chauffer"
+]
+correct_index = 1
+explanation = "Une fois la cocotte portée à 98–100 °C pendant 10–15 min puis enfermée sans lame d'air dans un caisson matelassé, la température ne chute que de 3 à 5 °C/h : la cuisson s'achève à 0 W avec 60 à 75 % d'économie de combustible et zéro risque de brûler."
+
+[[questions]]
+id = "cuis-q2"
+kind = "choice"
+prompt = "Quelle règle de sécurité alimentaire est ABSOLUMENT obligatoire avant de mijoter doucement ou de transférer en marmite norvégienne des haricots rouges ou blancs secs (Phaseolus vulgaris) ?"
+options = [
+  "Les faire cuire directement à 80 °C pendant 6 heures sans jamais atteindre l'ébullition",
+  "Les tremper 12–16 h, jeter l'eau de trempage et les rincer, puis les faire BOUILLIR FRANCHEMENT à 100 °C pendant au moins 10 minutes (15 min en altitude > 1 000 m) afin de détruire les lectines (phytohémagglutinine)",
+  "Conserver l'eau de trempage et y ajouter du jus de citron dès la première minute",
+  "Les faire simplement germer 24 h puis les consommer crus en salade"
+]
+correct_index = 1
+explanation = "Les haricots secs (surtout rouges et blancs) contiennent des lectines (phytohémagglutinine) pouvant provoquer une intoxication digestive violente dès 4–5 graines. Une cuisson basse température à 75–85 °C peut même multiplier leur toxicité apparente : 10 min d'ébullition franche à 100 °C sont non négociables."
+
+[[questions]]
+id = "cuis-q3"
+kind = "choice"
+prompt = "Lors de la cuisson des pois chiches ou vieux haricots secs, quel dosage de bicarbonate de sodium (NaHCO₃) est chimiquement optimal et pourquoi ne faut-il jamais en abuser ?"
+options = [
+  "20 g/L (4 cuillères à café/L), car plus le pH est alcalin, plus la vitamine B₁ se multiplie",
+  "1 à 2 g/L maximum (½ cuillère à café rase/L) : ce pH légèrement basique (7,8–8,2) attendrit les pectines en déplaçant les ponts Ca²⁺, tandis qu'un excès détruit la vitamine B₁ (thiamine) et donne un goût savonneux",
+  "Il faut remplacer le bicarbonate par du vinaigre dès le début de cuisson pour attendrir la peau",
+  "Le bicarbonate est strictement interdit en cuisine car il empêche l'eau de bouillir"
+]
+correct_index = 1
+explanation = "À 1–2 g/L max, les ions Na⁺ remplacent les ponts Ca²⁺/Mg²⁺ des pectines et accélèrent fortement l'attendrissement. Au-delà, l'alcalinité élevée dégrade la thiamine (vitamine B₁) et savonne le bouillon. À l'inverse, les acides (tomate, vinaigre) doivent toujours attendre la fin de cuisson."
+
+[[questions]]
+id = "cuis-q4"
+kind = "choice"
+prompt = "Pour préparer un bouillon d'os riche en gélatine et minéraux tout en respectant la sécurité de conservation, quel protocole est exact ?"
+options = [
+  "Faire bouillir violemment 30 minutes puis stériliser les bocaux 20 min au bain-marie à 100 °C",
+  "Couvrir d'eau froide + 1 à 2 c. à soupe de vinaigre de cidre, mijoter très doucement (85–92 °C) pendant 8 à 16 h jusqu'à obtenir une prise en gelée au froid, et conserver au frais (4–5 j), congelé ou stérilisé exclusivement à l'autoclave (116–121 °C)",
+  "Ajouter des épluchures de pommes de terre et des feuilles vertes de tomates puis laisser refroidir 48 h sur le plan de travail",
+  "Cuire uniquement dans du vinaigre pur sans eau"
+]
+correct_index = 1
+explanation = "Le vinaigre de cidre et le frémissement doux de 8 à 16 h hydrolysent le collagène en gélatine et aident à extraire les minéraux. Comme un bouillon d'os a un pH > 4,6 (risque botulique), il ne doit JAMAIS être mis en bocal au simple bain-marie 100 °C : frais court terme, congélation ou autoclave validé 116–121 °C."
+
+[[questions]]
+id = "cuis-q5"
+kind = "choice"
+prompt = "En période de soudure (mars à mai), alors que la cave d'hiver se vide et que les semis de printemps démarrent à peine, quels 5 piliers permettent de maintenir des repas frais, variés et nutritifs ?"
+options = [
+  "Uniquement du pain blanc rassis et de l'eau bouillie",
+  "Les graines germées en bocal (rincées 2×/j), les bocaux lactofermentés, les racines tardives/légumes perpétuels, le socle légumineuses sèches + céréales + œufs de printemps, et les plantes sauvages printanières sûres (ortie, pissenlit, ail des ours validé)",
+  "Des tomates et aubergines cultivées en plein champ non abrité dès mars",
+  "Exclusivement des fruits secs et des confitures sucrées"
+]
+correct_index = 1
+explanation = "La soudure (mars–mai) se franchit avec brio grâce aux graines germées (vitamine C en 4 jours), aux lactofermentés crus, aux racines/perpétuels de fin d'hiver, au retour de la ponte des poules associé aux secs/farines, et aux jeunes pousses sauvages printanières identifiées sur 3 critères croisés."
+
+[[questions]]
+id = "cuis-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour stocker des grains entiers et des légumineuses sèches sur 12 à 36 mois sans risque de mites alimentaires ni de bruches/charançons, un passage préventif de 72 h au congélateur (−18 °C) suivi d'un transvasement en bocal en verre hermétique étiqueté (PEPS) constitue une parade très efficace."
+answer = true
+explanation = "Vrai ! Le séjour de 72 h à −18 °C sur grains parfaitement secs (puis retour à température ambiante sac fermé pour éviter la condensation) détruit œufs et larves invisibles de bruches, charançons et mites, et le verre hermétique empêche toute réinfestation extérieure."
+
+[[questions]]
+id = "cuis-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une farine complète fraîchement moulue sur pierre se conserve aussi longtemps (3 à 5 ans) que les grains entiers non moulus."
+answer = false
+explanation = "Faux ! Une fois le grain écrasé, les lipides du germe s'oxydent rapidement au contact de l'air : une farine complète paysanne perd ses vitamines et commence à rancir en 1 à 3 mois, alors que les céréales en grains entiers stockées au sec obscur se conservent 2 à 5 ans."
+
+[[questions]]
+id = "cuis-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés pour transformer sereinement et en sécurité des haricots rouges secs du garde-manger en un plat sobre en énergie :"
+steps = [
+  "Prélever le bocal le plus ancien (rotation PEPS), faire tremper les haricots 12–16 h dans 3–4 volumes d'eau froide, puis JETER l'eau de trempage et rincer abondamment",
+  "Couvrir d'eau fraîche (avec sarriette/kombu et éventuellement 1 g/L max de NaHCO₃ si vieux haricots) et porter à ÉBULLITION FRANCHE à 100 °C pendant 10–15 min obligatoires (destruction des lectines)",
+  "Transférer aussitôt la cocotte fermée dans la marmite norvégienne matelassée (zéro lame d'air) pour 2 h 30 à 4 h de finition passive à 0 W",
+  "Une fois les haricots parfaitement tendres à cœur, ajouter seulement à la fin le sel et les ingrédients acides (coulis de tomate ou vinaigre)"
+]
+explanation = "Trempage 12–16 h (eau jetée) → ébullition franche 10–15 min à 100 °C contre la phytohémagglutinine → finition 0 W en marmite norvégienne → sel et tomate/acide uniquement en fin de cuisson pour ne pas verrouiller les pectines !"

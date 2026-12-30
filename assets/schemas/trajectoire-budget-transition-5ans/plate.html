@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1180px; height: 590px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1180px; height: 590px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1180" data-height="590">
+<svg viewBox="0 0 1180 590" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="safe-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2F5938" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2F5938" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="danger-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A63F2B" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#A63F2B" stop-opacity="0.22"/>
+    </linearGradient>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+  </defs>
+
+  <rect width="1180" height="590" fill="url(#paper-bg)"/>
+
+  <!-- ==================== LEFT MAIN GRAPH: TRÉSORERIE AN 0 → AN 5 ==================== -->
+  <g transform="translate(14, 14)">
+    <rect x="0" y="0" width="744" height="562" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.4"/>
+    <text x="20" y="28" class="serif" font-size="16.5" font-weight="700" fill="#2D241C">Trajectoire de trésorerie liquide (An 0 → An 5 · repère foyer 2–3 pers.)</text>
+
+    <!-- Chart plot area: x=76..716 (width 640 -> 128px/year), y=56..436 (height 380)
+         Y range: +35 k€ (y=56) down to -15 k€ (y=436) -> 7.6 px per k€
+         +30 k€ = y=94
+         +25 k€ = y=132
+         +20 k€ = y=170
+         +18 k€ = y=185.2
+         +10 k€ = y=246
+           0 k€ = y=322 (zero line!)
+         -10 k€ = y=398
+         -15 k€ = y=436 -->
+
+    <!-- Shaded safety buffer band (18 to 30 k€ = 12 mois charges fixes) -->
+    <rect x="76" y="94" width="640" height="91.2" fill="#E3F0E5" fill-opacity="0.72"/>
+    <text x="708" y="177" text-anchor="end" class="sans" font-size="11.2" font-weight="700" fill="#214228">Matelas tampon 12 mois sanctuarisé (18–30 k€)</text>
+
+    <!-- Shaded danger overdraft band (0 to -15 k€) -->
+    <rect x="76" y="322" width="640" height="114" fill="url(#danger-fill)"/>
+    <text x="708" y="429" text-anchor="end" class="sans" font-size="11.2" font-weight="700" fill="#7D2919">Zone critique : découvert, crédit conso (8–15 %) ou revente à perte</text>
+
+    <!-- Horizontal grid lines -->
+    <g stroke="#E3D9C8" stroke-width="1">
+      <line x1="76" y1="94" x2="716" y2="94"/>
+      <line x1="76" y1="170" x2="716" y2="170"/>
+      <line x1="76" y1="246" x2="716" y2="246"/>
+      <line x1="76" y1="398" x2="716" y2="398"/>
+    </g>
+    <!-- Vertical year grid lines -->
+    <g stroke="#EAE2D3" stroke-width="1" stroke-dasharray="4 4">
+      <line x1="204" y1="56" x2="204" y2="436"/>
+      <line x1="332" y1="56" x2="332" y2="436"/>
+      <line x1="460" y1="56" x2="460" y2="436"/>
+      <line x1="588" y1="56" x2="588" y2="436"/>
+      <line x1="716" y1="56" x2="716" y2="436"/>
+    </g>
+
+    <!-- Bold zero axis line -->
+    <line x1="76" y1="322" x2="716" y2="322" stroke="#A63F2B" stroke-width="2"/>
+    <!-- Left Y axis -->
+    <line x1="76" y1="52" x2="76" y2="438" stroke="#5D4F42" stroke-width="1.6"/>
+
+    <!-- Y-axis tick labels -->
+    <g class="sans" font-size="11.5" font-weight="600" fill="#5D4F42" text-anchor="end">
+      <text x="68" y="60">+35 k€</text>
+      <text x="68" y="98">+30 k€</text>
+      <text x="68" y="174">+20 k€</text>
+      <text x="68" y="250">+10 k€</text>
+      <text x="68" y="326" font-weight="700" fill="#A63F2B">0 €</text>
+      <text x="68" y="402">−10 k€</text>
+    </g>
+
+    <!-- X-axis milestones -->
+    <g class="sans" text-anchor="middle">
+      <text x="76" y="454" font-size="12" font-weight="700" fill="#2D241C">An 0</text>
+      <text x="76" y="468" font-size="10.2" fill="#5D4F42">Prépa &amp; tampon</text>
+
+      <text x="204" y="454" font-size="12" font-weight="700" fill="#2D241C">An 1</text>
+      <text x="204" y="468" font-size="10.2" fill="#5D4F42">Clos &amp; couvert</text>
+
+      <text x="332" y="454" font-size="12" font-weight="700" fill="#2D241C">An 2</text>
+      <text x="332" y="468" font-size="10.2" fill="#5D4F42">Isol. + verger</text>
+
+      <text x="460" y="454" font-size="12" font-weight="700" fill="#2D241C">An 3</text>
+      <text x="460" y="468" font-size="10.2" fill="#5D4F42">Caveau / silos</text>
+
+      <text x="588" y="454" font-size="12" font-weight="700" fill="#2D241C">An 4</text>
+      <text x="588" y="468" font-size="10.2" fill="#5D4F42">Autoprod. mûre</text>
+
+      <text x="716" y="454" font-size="12" font-weight="700" fill="#2D241C">An 5</text>
+      <text x="716" y="468" font-size="10.2" fill="#5D4F42">Croisière / choix</text>
+    </g>
+
+    <!-- CURVE 1 (GREEN SOLID): Pluriactivité 60-80% + matelas 12 mois intact -->
+    <path d="M 76 132 C 132 146, 162 161, 204 159 C 254 157, 290 156, 332 151 C 382 144, 418 137, 460 128 C 510 117, 548 109, 588 102 C 638 92, 676 83, 716 75 L 716 322 L 76 322 Z"
+          fill="url(#safe-fill)"/>
+    <path d="M 76 132 C 132 146, 162 161, 204 159 C 254 157, 290 156, 332 151 C 382 144, 418 137, 460 128 C 510 117, 548 109, 588 102 C 638 92, 676 83, 716 75"
+          fill="none" stroke="#2F5938" stroke-width="3.6" stroke-linecap="round"/>
+    <g fill="#2F5938" stroke="#FFFDF8" stroke-width="2">
+      <circle cx="76" cy="132" r="5"/>
+      <circle cx="204" cy="159" r="5"/>
+      <circle cx="332" cy="151" r="5"/>
+      <circle cx="460" cy="128" r="5"/>
+      <circle cx="588" cy="102" r="5"/>
+      <circle cx="716" cy="75" r="5.5"/>
+    </g>
+
+    <!-- CURVE 2 (RED DASHED): Bascule trop rapide sans revenu extérieur -->
+    <path d="M 76 132 C 122 178, 162 238, 204 276 C 242 310, 276 346, 332 380 C 378 400, 424 405, 476 406"
+          fill="none" stroke="#A63F2B" stroke-width="3.2" stroke-dasharray="8 5" stroke-linecap="round"/>
+    <circle cx="204" cy="276" r="4.5" fill="#A63F2B" stroke="#FFFDF8" stroke-width="1.8"/>
+    <circle cx="258" cy="322" r="6" fill="#A63F2B" stroke="#FFFDF8" stroke-width="2"/>
+    <circle cx="332" cy="380" r="4.5" fill="#A63F2B" stroke="#FFFDF8" stroke-width="1.8"/>
+
+    <!-- Curve annotations -->
+    <g>
+      <rect x="242" y="54" width="298" height="46" rx="7" fill="#EAF3EB" stroke="#2F5938" stroke-width="1.4"/>
+      <text x="391" y="73" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#214228">✓ Pluriactivité 60–80 % + matelas 12 mois</text>
+      <text x="391" y="91" text-anchor="middle" class="sans" font-size="11.2" fill="#2D241C">4 trim. retraite · mutuelle · 1 chantier/an · 0 dette toxique</text>
+      <line x1="391" y1="100" x2="430" y2="132" stroke="#2F5938" stroke-width="1.4"/>
+    </g>
+
+    <g>
+      <rect x="330" y="214" width="368" height="72" rx="7" fill="#FDF2EE" stroke="#A63F2B" stroke-width="1.4"/>
+      <text x="514" y="233" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#7D2919">✗ Bascule trop rapide (0 % revenu + matelas entamé)</text>
+      <text x="514" y="251" text-anchor="middle" class="sans" font-size="11.2" fill="#2D241C">Notaire 7–8 % + dérapage rénovation (+25–100 %) + 5 projets An 1</text>
+      <text x="514" y="269" text-anchor="middle" class="sans" font-size="11.4" font-weight="700" fill="#A63F2B">→ Rupture de trésorerie dès 16–20 mois !</text>
+      <line x1="330" y1="262" x2="264" y2="317" stroke="#A63F2B" stroke-width="1.6" marker-end="url(#arr-terra)"/>
+    </g>
+
+    <!-- Bottom timeline rule bar -->
+    <rect x="18" y="484" width="708" height="62" rx="8" fill="#FBF2DE" stroke="#B67A22" stroke-width="1.2"/>
+    <text x="372" y="505" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#7A4F10">Les 4 blocs incompressibles à chiffrer avant signature (An 0 → An 5)</text>
+    <text x="372" y="524" text-anchor="middle" class="sans" font-size="11.4" fill="#2D241C"><tspan font-weight="700">1.</tspan> Notaire 7–8 % (ancien)  ·  <tspan font-weight="700">2.</tspan> Travaux/SPANC (+20–30 % imprévus)  ·  <tspan font-weight="700">3.</tspan> Équipements étalés (3–12 k€)</text>
+    <text x="372" y="540" text-anchor="middle" class="sans" font-size="11.4" fill="#2D241C"><tspan font-weight="700">4.</tspan> <tspan font-weight="700" fill="#214228">Tampon 12 mois intouchable (18–30 k€)</tspan> + provision entretien bâti <tspan font-weight="700">1–2 %/an</tspan></text>
+  </g>
+
+  <!-- ==================== RIGHT COLUMN: CHARGES FIXES VS ÉCONOMIES ==================== -->
+
+  <!-- TOP-RIGHT: CHARGES FIXES INCOMPRESSIBLES / MOIS -->
+  <g transform="translate(772, 14)">
+    <rect x="0" y="0" width="394" height="312" rx="12" fill="#FFFDF8" stroke="#A63F2B" stroke-width="1.5"/>
+    <text x="18" y="26" class="serif" font-size="15.5" font-weight="700" fill="#7D2919">Charges mensuelles fixes (foyer 2–3 pers.)</text>
+    <text x="18" y="44" class="sans" font-size="11.5" font-weight="700" fill="#2D241C">2 150–2 550 €/mois avec crédit · 1 500–1 900 € sans crédit</text>
+
+    <!-- Horizontal proportional bars (max 650 € = 190 px) -->
+    <g transform="translate(18, 60)" class="sans">
+      <!-- Row 1: Crédit -->
+      <text x="0" y="13" font-size="11.4" font-weight="700" fill="#2D241C">Crédit / logement</text>
+      <rect x="148" y="2" width="190" height="15" rx="3" fill="#A63F2B"/>
+      <text x="344" y="13" font-size="11.4" font-weight="700" fill="#7D2919">650 €</text>
+
+      <!-- Row 2: Alim. complémentaire -->
+      <text x="0" y="40" font-size="11.4" fill="#2D241C">Alim. non produite</text>
+      <rect x="148" y="29" width="123" height="15" rx="3" fill="#C46B53"/>
+      <text x="277" y="40" font-size="11.4" font-weight="700" fill="#2D241C">420 €</text>
+
+      <!-- Row 3: Voiture rurale -->
+      <text x="0" y="67" font-size="11.4" font-weight="700" fill="#7A4F10">Voiture (amortie)</text>
+      <rect x="148" y="56" width="105" height="15" rx="3" fill="#B67A22"/>
+      <text x="259" y="67" font-size="11.4" font-weight="700" fill="#7A4F10">360 €</text>
+
+      <!-- Row 4: Divers / imprévus -->
+      <text x="0" y="94" font-size="11.4" fill="#2D241C">Enfants / imprévus</text>
+      <rect x="148" y="83" width="59" height="15" rx="3" fill="#8C7A64"/>
+      <text x="213" y="94" font-size="11.4" font-weight="700" fill="#2D241C">200 €</text>
+
+      <!-- Row 5: Élec / eau / télécoms -->
+      <text x="0" y="121" font-size="11.4" fill="#2D241C">Élec · eau · télécoms</text>
+      <rect x="148" y="110" width="56" height="15" rx="3" fill="#3B5F7A"/>
+      <text x="210" y="121" font-size="11.4" font-weight="700" fill="#2D241C">190 €</text>
+
+      <!-- Row 6: Foncier / assur. / ramonage -->
+      <text x="0" y="148" font-size="11.4" fill="#2D241C">Foncier &amp; assurances</text>
+      <rect x="148" y="137" width="53" height="15" rx="3" fill="#5D7D96"/>
+      <text x="207" y="148" font-size="11.4" font-weight="700" fill="#2D241C">180 €</text>
+
+      <!-- Row 7: Provision entretien bâti -->
+      <text x="0" y="175" font-size="11.4" font-weight="700" fill="#2D241C">Entretien bâti 1–2 %</text>
+      <rect x="148" y="164" width="53" height="15" rx="3" fill="#8C6239"/>
+      <text x="207" y="175" font-size="11.4" font-weight="700" fill="#2D241C">180 €</text>
+
+      <!-- Row 8: Santé / mutuelle -->
+      <text x="0" y="202" font-size="11.4" fill="#2D241C">Santé / mutuelle</text>
+      <rect x="148" y="191" width="50" height="15" rx="3" fill="#A37A74"/>
+      <text x="204" y="202" font-size="11.4" font-weight="700" fill="#2D241C">170 €</text>
+    </g>
+
+    <rect x="16" y="274" width="362" height="26" rx="6" fill="#FDF2EE" stroke="#A63F2B" stroke-width="1"/>
+    <text x="197" y="291" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#7D2919">⚠ +50 km/j en lieu isolé = 4 200–5 400 €/an (annule le potager !)</text>
+  </g>
+
+  <!-- BOTTOM-RIGHT: ÉCONOMIES NETTES AUTOPRODUCTION (AN 3+) -->
+  <g transform="translate(772, 338)">
+    <rect x="0" y="0" width="394" height="238" rx="12" fill="#FFFDF8" stroke="#2F5938" stroke-width="1.5"/>
+    <text x="18" y="26" class="serif" font-size="15.5" font-weight="700" fill="#214228">Économies nettes réelles (An 3+, intrants déduits)</text>
+    <text x="18" y="44" class="sans" font-size="11.5" font-weight="700" fill="#2F5938">2 500–5 500 €/an (210–460 €/mois) · 400–700 h/an</text>
+
+    <!-- Horizontal proportional bars (max 2350 €/an = 165 px) -->
+    <g transform="translate(18, 60)" class="sans">
+      <text x="0" y="14" font-size="11.5" font-weight="700" fill="#214228">Potager + silos</text>
+      <rect x="122" y="2" width="144" height="17" rx="3" fill="#2F5938"/>
+      <text x="272" y="14" font-size="11.2" font-weight="700" fill="#214228">1 350–2 350 €</text>
+      <text x="126" y="14" font-size="10" fill="#FFFDF8">220–380 h/an</text>
+
+      <text x="0" y="45" font-size="11.5" font-weight="700" fill="#2D241C">Poules · pain · atelier</text>
+      <rect x="122" y="33" width="94" height="17" rx="3" fill="#5A8556"/>
+      <text x="222" y="45" font-size="11.2" font-weight="700" fill="#2D241C">720–1 600 €</text>
+      <text x="126" y="45" font-size="10" fill="#FFFDF8">100–170 h</text>
+
+      <text x="0" y="76" font-size="11.5" font-weight="700" fill="#7A4F10">Bois (6–10 stères)</text>
+      <rect x="122" y="64" width="60" height="17" rx="3" fill="#B67A22"/>
+      <text x="188" y="76" font-size="11.2" font-weight="700" fill="#7A4F10">480–880 € (60–110 h)</text>
+
+      <text x="0" y="107" font-size="11.5" font-weight="700" fill="#3B5F7A">Verger (An 4–6+)</text>
+      <rect x="122" y="95" width="52" height="17" rx="3" fill="#3B5F7A"/>
+      <text x="180" y="107" font-size="11.2" font-weight="700" fill="#244258">390–830 € (40–70 h)</text>
+    </g>
+
+    <!-- Punchline ratio box -->
+    <rect x="16" y="182" width="362" height="44" rx="7" fill="#EAF3EB" stroke="#2F5938" stroke-width="1.2"/>
+    <text x="197" y="200" text-anchor="middle" class="sans" font-size="11.6" font-weight="700" fill="#214228">Valorisation implicite : 5–10 € net/h</text>
+    <text x="197" y="217" text-anchor="middle" class="sans" font-size="11.2" fill="#2D241C">Un 80 % libère ~400 h/an tout en payant 100 % des factures fixes !</text>
+  </g>
+</svg>
+</body>
+</html>

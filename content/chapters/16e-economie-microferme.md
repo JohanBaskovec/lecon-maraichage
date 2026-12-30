@@ -6,7 +6,7 @@ En maraîchage manuel diversifié sur planches permanentes (1 UTH = 1 personne �
 - **Surface cultivée réaliste** : **1 500 à 3 000 m² de planches utiles** (environ 125 à 250 planches de 15 m), incluant **300 à 600 m² de tunnels froids** (les serres génèrent souvent **40 à 50 % du chiffre d'affaires annuel** sur seulement environ 20 % de la surface !).
 - **Chiffre d'affaires (CA) en régime de croisière (années 3 à 5)** : **35 000 à 55 000 € HT / an** pour 1 UTH travaillant environ 40 à 45 h/semaine en moyenne sur 44 semaines (soit environ **18 à 25 € de CA par m² cultivé** — parfois davantage en zone périurbaine à très forte valorisation de mesclun et d'aromatiques).
   - *Attention à la courbe de montée en puissance :* comptez **50 à 65 %** de ce CA en année 1, **75 à 85 %** en année 2, et le plein régime à partir de l'année 3 ! Ne construisez jamais un prévisionnel bancaire sur le CA de croisière dès le premier avril.
-- **Charges opérationnelles, amortissements et cotisations sociales (environ 45 à 55 % du CA)** : semences et plants, terreau et compost, eau et électricité, amortissement des serres et du matériel, assurance, frais de marché et d'emballages, ainsi que les cotisations sociales agricoles (MSA, qui représentent à elles seules environ 35 à 42 % du bénéfice agricole imposable, [Ch. 22.2](/cours/statuts-agricoles-msa-fiscalite-bio)).
+- **Charges opérationnelles, amortissements et cotisations sociales (environ 45 à 55 % du CA)** : semences et plants, terreau et compost, eau et électricité, amortissement des serres et du matériel, assurance, frais de marché et d'emballages, ainsi que les cotisations sociales agricoles (MSA, qui représentent à elles seules environ 35 à 42 % du bénéfice agricole imposable, [Ch. 26.4](/cours/statuts-agricoles-msa-fiscalite-bio)).
 - **Revenu net mensuel réaliste en croisière** : **1 400 à 2 300 € nets / mois** (après charges et cotisations MSA), avec une autonomie alimentaire quasi totale en légumes.
 
 ## 2. L'indicateur roi : la marge horaire par culture (et non le rendement au m²)
@@ -49,7 +49,7 @@ La force immense du maraîchage manuel bio-intensif est son **très faible endet
 | **Station de lavage, caisses et chambre froide** | **2 500 €** *(tables autoconstruites, caisses et chambre froide avec régulateur CoolBot)* | **6 500 €** *(panneaux sandwich d'occasion, essoreuse professionnelle et 150 caisses)* | Indispensable dès le premier jour (40–50 % du temps annuel !). |
 | **Véhicule et matériel de marché** | **2 500 €** *(utilitaire d'occasion, balance et barnum)* | **5 200 €** *(utilitaire fiable, balance homologuée et étal)* | Vérifier le contrôle technique et la charge utile (≥ 600 kg). |
 | **Fonds de roulement (trésorerie année 1)** | **2 000 €** *(semences, compost initial, assurance)* | **3 000 €** *(matelas de trésorerie mars–juin)* | Crucial pour tenir les 3 premiers mois avant les premières recettes ! |
-| **TOTAL ESTIMÉ** | **≈ 15 000 €** | **≈ 35 000 €** | *Hors achat du foncier (privilégiez le bail rural au départ, [Ch. 22.1](/cours/foncier-rural-safer-bail-diagnostics)).* |
+| **TOTAL ESTIMÉ** | **≈ 15 000 €** | **≈ 35 000 €** | *Hors achat du foncier (privilégiez le bail rural au départ, [Ch. 26.1](/cours/foncier-rural-safer-bail-diagnostics)).* |
 
 ## 4. Choisir sa stratégie de commercialisation : trésorerie et marge
 
@@ -83,10 +83,10 @@ Pendant deux semaines en juin et deux semaines en septembre, notez chaque soir e
 :::
 
 ### Les 5 pièges classiques qui usent en 2 ans (et leurs antidotes)
-1. **Le syndrome du catalogue infini** : vouloir cultiver 45 espèces dès la première année → **Antidote : 15 à 20 espèces solides** bien planifiées ([Ch. 21.1](/cours/plan-culture-annuel-series)).
+1. **Le syndrome du catalogue infini** : vouloir cultiver 45 espèces dès la première année → **Antidote : 15 à 20 espèces solides** bien planifiées ([Ch. 24.2](/cours/plan-culture-annuel-series)).
 2. **L'oubli de la coupure hivernale** : vouloir livrer des paniers 52 semaines sur 52 sans pause → **Antidote : bloquer 6 à 8 semaines sans vente (mi-décembre → mi-février)** pour souffler, réparer les outils et concevoir sereinement le plan de culture suivant !
 3. **Sous-investir dans l'irrigation et la station de lavage** : « j'arroserai au tuyau cette année » = +15 h/semaine perdues en juillet → **Antidote : irrigation et table de lavage ergonomique dès le premier jour**.
-4. **Brader ses prix par syndrome de l'imposteur** : vendre des légumes bio cueillis à l'aube au prix de la grande distribution met en péril votre santé et pénalise vos collègues → **Antidote : tarif juste cohérent avec le marché bio local** ([Ch. 22.3](/cours/prix-vente-directe-etiquetage-haccp)).
+4. **Brader ses prix par syndrome de l'imposteur** : vendre des légumes bio cueillis à l'aube au prix de la grande distribution met en péril votre santé et pénalise vos collègues → **Antidote : tarif juste cohérent avec le marché bio local** ([Ch. 26.5](/cours/prix-vente-directe-etiquetage-haccp)).
 5. **L'isolement** : tout porter seul sur ses épaules → **Antidote : intégrer un GIEE, un réseau Maraîchage Sol Vivant (MSV) ou un groupement local de producteurs** pour partager achats de compost et de graines, entraide et coups de main !
 
 :::attention Ne jamais s'endetter sur les chiffres de l'année 3 dès l'année 1 !

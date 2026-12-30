@@ -15,7 +15,7 @@ Un sol fertile est un équilibre subtil entre quatre éléments. Si l'on observa
 - **45 % de matière minérale** : de minuscules morceaux de roche réduits au fil des millénaires en trois tailles différentes — le **sable** (grossier), le **limon** (fin) et l'**argile** (microscopique).
 - **25 % d'air** : indispensable ! Les racines et la majorité des micro-organismes utiles ont besoin de respirer. Un sol tassé ou noyé s'asphyxie vite.
 - **25 % d'eau** : retenue comme dans une éponge à l'intérieur des petits grumeaux de terre.
-- **5 % de matière organique et d'humus** : des débris végétaux (feuilles mortes, racines mortes, **compost** — des déchets végétaux décomposés en terreau noir et stable, dont nous verrons la fabrication complète aux [chapitres 3.2](/cours/reussir-son-compost) et [12.2](/cours/compostage-avance-brf-bokashi)) lentement transformés par la vie du sol en **humus**. Cette matière sombre, stable et souple retient 4 à 5 fois son poids en eau et stocke les minéraux : un petit pourcentage en volume, mais le véritable moteur de la fertilité.
+- **5 % de matière organique et d'humus** : des débris végétaux (feuilles mortes, racines mortes, **compost** — des déchets végétaux décomposés en terreau noir et stable, dont nous verrons la fabrication complète aux [chapitres 3.2](/cours/reussir-son-compost) et [9.2](/cours/compostage-avance-brf-bokashi)) lentement transformés par la vie du sol en **humus**. Cette matière sombre, stable et souple retient 4 à 5 fois son poids en eau et stocke les minéraux : un petit pourcentage en volume, mais le véritable moteur de la fertilité.
 
 :::retenir L'image de l'éponge
 Un bon sol maraîcher ressemble à du **couscous sombre et humide**, ou à une éponge souple. Quand il pleut fort, l'eau pénètre sans former de flaques ; quand le soleil tape, l'éponge garde la fraîcheur plusieurs jours pour les racines.
@@ -31,7 +31,7 @@ Avant d'acheter du compost ou de décider comment arroser, il faut connaître la
 | **Limon** | 0,002 à 0,05 mm | Doux, soyeux comme de la farine humide | Très fertile et agréable à travailler | Forme une croûte dure en surface (« battance ») s'il reste nu sous la pluie |
 | **Argile** | < 0,002 mm | Collant, plastique, forme un boudin qu'on peut plier en anneau | Retient remarquablement bien l'eau et les éléments nutritifs | Lourd, collant quand il est mouillé, dur comme du béton quand il sèche |
 
-Le sol idéal pour le maraîchage s'appelle un **sol limono-sableux** ou **franc** : un mélange équilibré des trois, enrichi en humus. Mais rassurez-vous : **aucun sol n'est perdu**. Qu'il soit trop sableux ou très argileux, des apports réguliers de matière organique (compost mûr et paillage) corrigent les deux extrêmes en liant le sable et en allégeant l'argile (nous approfondirons la réhabilitation des terrains extrêmes au [chapitre 12.3](/cours/rehabiliter-sols-difficiles)).
+Le sol idéal pour le maraîchage s'appelle un **sol limono-sableux** ou **franc** : un mélange équilibré des trois, enrichi en humus. Mais rassurez-vous : **aucun sol n'est perdu**. Qu'il soit trop sableux ou très argileux, des apports réguliers de matière organique (compost mûr et paillage) corrigent les deux extrêmes en liant le sable et en allégeant l'argile (nous approfondirons la réhabilitation des terrains extrêmes au [chapitre 9.3](/cours/rehabiliter-sols-difficiles)).
 
 {{figure:croute-vs-grumeaux.webp|Planche 2 — Effet de la pluie sur deux structures opposées : à gauche, un sol limoneux nu tassé forme une croûte de battance imperméable où l'eau stagne ; à droite, une terre riche en humus protégée par un paillis boit instantanément la pluie jusqu'aux racines.|Comparaison aquarelle en coupe d'une croûte de battance fissurée avec flaques et d'un sol vivant grumeleux paillé}}
 
@@ -138,7 +138,7 @@ ton: ochre
 titre: 1. Sonder la profondeur utile
 meta: Fourche-bêche ou tige en 3 à 4 points après une pluie
 
-- **Moins de 15 à 20 cm** avant de buter sur la roche, des gravats ou un remblai compact : privilégiez d'abord les racines courtes (laitues, radis, épinards, aromatiques) ou montez des **planches surélevées ou des bacs** ([Ch. 12.3](/cours/rehabiliter-sols-difficiles) et [Ch. 14.3](/cours/potager-bacs-balcon-terrasse)).
+- **Moins de 15 à 20 cm** avant de buter sur la roche, des gravats ou un remblai compact : privilégiez d'abord les racines courtes (laitues, radis, épinards, aromatiques) ou montez des **planches surélevées ou des bacs** ([Ch. 9.3](/cours/rehabiliter-sols-difficiles) et [Ch. 8.4](/cours/potager-bacs-balcon-terrasse)).
 - **25 à 30 cm et plus** : profondeur idéale pour tous les légumes, y compris carottes, poireaux et tomates.
 - *Ne jamais forcer sur terre sèche durcie : le sondage ne vaut que sur sol frais !*
 
@@ -153,7 +153,7 @@ meta: Trou de 20–25 cm de profondeur (Ø 15–20 cm), pré-humidifié
 - **Étape clé** : remplissez une **1ʳᵉ fois** et laissez l'eau s'infiltrer *(une terre sèche absorbe vite par capillarité et masque un mauvais drainage)*, puis remplissez une **2ᵉ fois** et chronométrez :
 - **< 1 à 2 h** : bon drainage *(si < 15 à 30 min : sol très filtrant → paillage épais et arrosages fractionnés)*.
 - **2 à 6 h** *(lent jusqu'à 12 h)* : drainage modéré, typique d'un sol limono-argileux frais.
-- **> 12 à 24 h** : sol **hydromorphe** ou tassé (risque d'**asphyxie racinaire**) → évitez les points bas, montez des planches bombées (+15 à 20 cm) et ne travaillez jamais sur terre mouillée *(test calibré au [Ch. 20.2](/cours/microbiologie-sol-test-vess))*.
+- **> 12 à 24 h** : sol **hydromorphe** ou tassé (risque d'**asphyxie racinaire**) → évitez les points bas, montez des planches bombées (+15 à 20 cm) et ne travaillez jamais sur terre mouillée *(test calibré au [Ch. 9.6](/cours/microbiologie-sol-test-vess))*.
 :::
 
 ## Pourquoi ne retourne-t-on pas la terre en maraîchage bio ?
@@ -203,7 +203,7 @@ Un réflexe essentiel du débutant : **ne travaillez jamais un sol détrempé**,
 {{figure:test-boule-main.webp|Planche 4 — Le test de la boule dans la paume : à gauche, une terre gorgée d'eau qui colle et brille (interdit d'y toucher) ; à droite, une terre « ressuyée » qui s'effrite en beaux grumeaux sous le pouce (prête à être aérée).|Illustration aquarelle de deux mains comparant une boule de terre trop mouillée et collante avec une terre ressuyée grumeleuse}}
 
 :::retenir Vous cultivez uniquement en bacs ou sur balcon (ou vous êtes pressé de semer) ?
-- **Balcon & terrasse** : en pot ou en bac hors-sol, **n'utilisez jamais de terre de jardin pure** (elle se tasse en bloc et dépasse vite la charge admissible d'un balcon) — filez directement vers nos mélanges vivants allégés au [chapitre 4.2](/cours/plan-potager-associations-vivaces) et au [chapitre 14.3](/cours/potager-bacs-balcon-terrasse) !
+- **Balcon & terrasse** : en pot ou en bac hors-sol, **n'utilisez jamais de terre de jardin pure** (elle se tasse en bloc et dépasse vite la charge admissible d'un balcon) — filez directement vers nos mélanges vivants allégés au [chapitre 4.2](/cours/plan-potager-associations-vivaces) et au [chapitre 8.4](/cours/potager-bacs-balcon-terrasse) !
 - **En pleine terre** : le chapitre suivant ([1.3 — Chimie & vie du sol](/cours/chimie-vie-du-sol)) soulève le capot scientifique (ions, CAH, pH, mycorhizes). Si vous préférez d'abord agir au jardin et revenir à la chimie plus tard, vous pouvez parfaitement sauter directement à l'observation du terrain ([1.5](/cours/observer-son-terrain)) ou au démarrage express ([3.1](/cours/tracer-une-planche)).
 :::
 

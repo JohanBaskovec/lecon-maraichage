@@ -87,7 +87,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calculateur Perséphone • Chapitre 14.1</p>
+          <p class="lab-kicker">Calculateur Perséphone • Chapitre 13.1</p>
           <h3>Dates butoirs de semis d'hiver avant les jours courts (&lt; 10 h)</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">

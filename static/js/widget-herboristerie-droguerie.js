@@ -359,7 +359,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Galénique végétale &amp; chimie ménagère • Chapitre 27.7</p>
+        <p class="lab-kicker">Galénique végétale &amp; chimie ménagère • Chapitre 29.4</p>
         <h3>Formulateur galénique (interactions) &amp; détecteur chimique des 6 bases</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

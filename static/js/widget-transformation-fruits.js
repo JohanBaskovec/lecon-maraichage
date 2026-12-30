@@ -248,7 +248,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Récolte &amp; transformation • Chapitre 16.6</p>
+        <p class="lab-kicker">Récolte &amp; transformation • Chapitre 16.8</p>
         <h3>Calculateur de récolte : jus pasteurisé, cidre (densité/ABV) &amp; confiture</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

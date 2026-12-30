@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1180px; height: 600px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1180px; height: 600px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1180" data-height="600">
+<svg viewBox="0 0 1180 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="temp-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B5F7A"/>
+      <stop offset="48%" stop-color="#2F5938"/>
+      <stop offset="100%" stop-color="#B67A22"/>
+    </linearGradient>
+    <pattern id="earth-pat" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="6" r="1.2" fill="#7D6246" opacity="0.45"/>
+      <circle cx="14" cy="14" r="1.4" fill="#6B5138" opacity="0.4"/>
+      <line x1="2" y1="16" x2="8" y2="16" stroke="#8C7154" stroke-width="0.9" opacity="0.4"/>
+    </pattern>
+    <pattern id="straw-pat" width="12" height="12" patternUnits="userSpaceOnUse">
+      <line x1="1" y1="11" x2="11" y2="1" stroke="#C49A45" stroke-width="1.4" opacity="0.7"/>
+      <line x1="5" y1="12" x2="12" y2="5" stroke="#A67C2E" stroke-width="1" opacity="0.6"/>
+    </pattern>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+  </defs>
+
+  <rect width="1180" height="600" fill="url(#paper-bg)"/>
+
+  <!-- ==================== TOP: 3 THERMAL/HYGROMETRIC ZONES + C2H4 ETHYLENE ==================== -->
+  <rect x="14" y="14" width="1152" height="292" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.4"/>
+
+  <!-- Continuous temperature gradient thermometer bar across top -->
+  <rect x="32" y="28" width="1116" height="14" rx="7" fill="url(#temp-bar)"/>
+  <g class="sans" font-size="11" font-weight="700" fill="#FFFDF8">
+    <text x="52" y="39">1–4 °C · Froid humide (90 % HR)</text>
+    <text x="588" y="39" text-anchor="middle">5–8 °C · Frais &amp; obscurité totale (85 % HR)</text>
+    <text x="1128" y="39" text-anchor="end">12–15 °C · Tempéré sec (60 % HR)</text>
+  </g>
+
+  <!-- ZONE 1A: FROID HUMIDE LÉGUMES-RACINES (x=32..328) -->
+  <g transform="translate(32, 54)">
+    <rect x="0" y="0" width="286" height="236" rx="10" fill="#EBF2F7" stroke="#3B5F7A" stroke-width="1.5"/>
+    <text x="143" y="24" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#244258">Zone 1 · Froid humide</text>
+    <rect x="38" y="33" width="210" height="22" rx="11" fill="#3B5F7A"/>
+    <text x="143" y="48" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#FFFDF8">1–4 °C  ·  85–95 % HR (sable / caveau)</text>
+
+    <!-- Stylized vector roots & cabbage -->
+    <g transform="translate(24, 68)">
+      <!-- Carrot -->
+      <path d="M 14 8 L 30 8 L 23 48 Q 22 52 21 48 Z" fill="#D97236" stroke="#7D3B19" stroke-width="1.2"/>
+      <path d="M 22 8 L 18 1 M 22 8 L 26 1" stroke="#2F5938" stroke-width="1.5"/>
+      <!-- Beetroot -->
+      <circle cx="62" cy="30" r="15" fill="#8C3040" stroke="#4D1922" stroke-width="1.2"/>
+      <path d="M 62 45 L 62 53 M 62 15 L 58 6 M 62 15 L 66 6" stroke="#4D1922" stroke-width="1.3"/>
+      <!-- Cabbage -->
+      <circle cx="108" cy="28" r="17" fill="#7CA36E" stroke="#2F5938" stroke-width="1.3"/>
+      <path d="M 97 22 Q 108 15 119 24 M 96 34 Q 108 40 120 30" fill="none" stroke="#214228" stroke-width="1"/>
+      <!-- Leek -->
+      <rect x="142" y="16" width="10" height="32" rx="3" fill="#F2EFE4" stroke="#5D4F42" stroke-width="1.1"/>
+      <path d="M 142 16 L 136 2 L 147 14 L 158 2 L 152 16 Z" fill="#4A7A50"/>
+      <!-- Sand box hint -->
+      <rect x="174" y="14" width="66" height="36" rx="4" fill="#DECAA8" stroke="#8C6D46" stroke-width="1.3"/>
+      <text x="207" y="30" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#5A4230">Sable humide</text>
+      <text x="207" y="42" text-anchor="middle" class="sans" font-size="9.5" fill="#5A4230">(sans contact)</text>
+    </g>
+
+    <text x="143" y="146" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#2D241C">Carottes, betteraves, panais,</text>
+    <text x="143" y="163" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">radis noirs, céleris, choux, poireaux</text>
+    <text x="143" y="182" text-anchor="middle" class="sans" font-size="11.2" fill="#244258">Jamais lavées · fanes coupées 1–2 cm</text>
+    <rect x="14" y="194" width="258" height="30" rx="6" fill="#FFFDF8" stroke="#3B5F7A" stroke-width="1"/>
+    <text x="143" y="213" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#244258">Garde : 4–8 mois (flétrit si HR &lt; 85 %)</text>
+  </g>
+
+  <!-- ZONE 1B: LOCAL ÉTANCHE FRUITS (ÉTHYLÈNE C2H4) (x=330..530) -->
+  <g transform="translate(332, 54)">
+    <rect x="0" y="0" width="186" height="236" rx="10" fill="#FDF2EE" stroke="#A63F2B" stroke-width="1.8" stroke-dasharray="6 3"/>
+    <text x="93" y="23" text-anchor="middle" class="serif" font-size="14.5" font-weight="700" fill="#7D2919">Local SÉPARÉ</text>
+    <rect x="20" y="32" width="146" height="22" rx="11" fill="#A63F2B"/>
+    <text x="93" y="47" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#FFFDF8">1–4 °C · Étanche C₂H₄</text>
+
+    <!-- Stylized apple & pear -->
+    <g transform="translate(42, 68)">
+      <!-- Apple -->
+      <path d="M 24 14 C 10 12, 4 28, 12 42 C 18 50, 24 46, 26 46 C 28 46, 34 50, 40 42 C 48 28, 42 12, 28 14 Z" fill="#C94E38" stroke="#7D2919" stroke-width="1.2"/>
+      <path d="M 26 14 Q 27 6 31 4" stroke="#5A4230" stroke-width="1.6" fill="none"/>
+      <!-- Pear -->
+      <path d="M 74 12 C 68 12, 68 24, 62 32 C 58 40, 64 50, 74 50 C 84 50, 90 40, 86 32 C 80 24, 80 12, 74 12 Z" fill="#C4B049" stroke="#6E621E" stroke-width="1.2"/>
+      <path d="M 74 12 L 74 4" stroke="#5A4230" stroke-width="1.6"/>
+    </g>
+
+    <text x="93" y="138" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#7D2919">Pommes, poires, coings</text>
+    <text x="93" y="156" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#A63F2B">Émettent gaz C₂H₄ !</text>
+
+    <!-- Ethylene hazard summary -->
+    <rect x="10" y="168" width="166" height="58" rx="6" fill="#FFFDF8" stroke="#A63F2B" stroke-width="1.1"/>
+    <text x="93" y="185" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">← Carottes : goût amer</text>
+    <text x="93" y="199" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">(synthèse isocoumarine)</text>
+    <text x="93" y="216" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">P. de terre : germent →</text>
+  </g>
+
+  <!-- RED ETHYLENE INCOMPATIBILITY ARROWS crossing left & right with X barriers -->
+  <!-- Left arrow into Zone 1A (below sable box) -->
+  <line x1="336" y1="184" x2="294" y2="184" stroke="#A63F2B" stroke-width="3" marker-end="url(#arr-terra)"/>
+  <circle cx="325" cy="184" r="10" fill="#A63F2B"/>
+  <text x="325" y="188" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFFDF8">✗</text>
+
+  <!-- Right arrow into Zone 2 -->
+  <line x1="514" y1="184" x2="556" y2="184" stroke="#A63F2B" stroke-width="3" marker-end="url(#arr-terra)"/>
+  <circle cx="526" cy="184" r="10" fill="#A63F2B"/>
+  <text x="526" y="188" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFFDF8">✗</text>
+
+  <!-- ZONE 2: FRAIS & OBSCURITÉ TOTALE (x=536..824) -->
+  <g transform="translate(534, 54)">
+    <rect x="0" y="0" width="286" height="236" rx="10" fill="#EDF4EE" stroke="#2F5938" stroke-width="1.5"/>
+    <text x="143" y="24" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#214228">Zone 2 · Frais &amp; obscurité</text>
+    <rect x="34" y="33" width="218" height="22" rx="11" fill="#2F5938"/>
+    <text x="143" y="48" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#FFFDF8">5–8 °C  ·  85 % HR · Noir absolu</text>
+
+    <!-- Stylized potatoes in dark crate (well below header text) -->
+    <g transform="translate(56, 64)">
+      <rect x="0" y="4" width="174" height="54" rx="5" fill="#2D241C"/>
+      <text x="87" y="19" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#FBF2DE">OBSCURITÉ TOTALE</text>
+      <ellipse cx="44" cy="40" rx="19" ry="12" fill="#C9A875" stroke="#7A5B32" stroke-width="1.2"/>
+      <ellipse cx="88" cy="41" rx="21" ry="12" fill="#D4B583" stroke="#7A5B32" stroke-width="1.2"/>
+      <ellipse cx="132" cy="39" rx="18" ry="12" fill="#C49F6B" stroke="#7A5B32" stroke-width="1.2"/>
+      <circle cx="84" cy="39" r="1.4" fill="#5A4230"/><circle cx="95" cy="44" r="1.4" fill="#5A4230"/>
+    </g>
+
+    <text x="143" y="146" text-anchor="middle" class="sans" font-size="12.2" font-weight="700" fill="#2D241C">Pommes de terre de garde</text>
+    <text x="143" y="164" text-anchor="middle" class="sans" font-size="11.2" fill="#214228">Curing préalable : 12–16 °C · 10–14 j</text>
+    <text x="143" y="182" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7D2919">Lumière → solanine toxique !</text>
+    <rect x="14" y="194" width="258" height="30" rx="6" fill="#FFFDF8" stroke="#2F5938" stroke-width="1"/>
+    <text x="143" y="213" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#214228">Garde : 5–8 mois (&lt; 4 °C = sucrage froid)</text>
+  </g>
+
+  <!-- ZONE 3: TEMPÉRÉ SEC (x=836..1148) -->
+  <g transform="translate(836, 54)">
+    <rect x="0" y="0" width="312" height="236" rx="10" fill="#FBF2DE" stroke="#B67A22" stroke-width="1.5"/>
+    <text x="156" y="24" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">Zone 3 · Tempéré sec</text>
+    <rect x="34" y="33" width="244" height="22" rx="11" fill="#B67A22"/>
+    <text x="156" y="48" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#FFFDF8">12–15 °C  ·  50–70 % HR (cellier sec)</text>
+
+    <!-- Stylized winter squash, garlic braid, onion, sweet potato -->
+    <g transform="translate(26, 68)">
+      <!-- Potimarron / squash -->
+      <ellipse cx="34" cy="34" rx="22" ry="17" fill="#D4662A" stroke="#7D3511" stroke-width="1.3"/>
+      <path d="M 34 17 Q 25 34 34 51 M 34 17 Q 43 34 34 51" fill="none" stroke="#9E4618" stroke-width="1.1"/>
+      <path d="M 34 17 L 36 8" stroke="#5A4230" stroke-width="3" stroke-linecap="round"/>
+      <!-- Butternut -->
+      <path d="M 86 14 C 78 14, 78 28, 74 36 C 70 44, 76 52, 86 52 C 96 52, 102 44, 98 36 C 94 28, 94 14, 86 14 Z" fill="#E3B56B" stroke="#8C6226" stroke-width="1.2"/>
+      <!-- Garlic bulb -->
+      <path d="M 134 22 C 122 26, 120 46, 134 48 C 148 46, 146 26, 134 22 Z" fill="#F7F3E8" stroke="#8C7A64" stroke-width="1.2"/>
+      <path d="M 134 22 L 134 10" stroke="#8C7A64" stroke-width="2"/>
+      <!-- Onion -->
+      <circle cx="174" cy="36" r="14" fill="#C98D3E" stroke="#7A4F10" stroke-width="1.2"/>
+      <path d="M 174 22 L 174 12" stroke="#7A4F10" stroke-width="1.6"/>
+      <!-- Sweet potato -->
+      <ellipse cx="228" cy="36" rx="22" ry="11" fill="#B8533B" stroke="#6E2818" stroke-width="1.2" transform="rotate(-12 228 36)"/>
+    </g>
+
+    <text x="156" y="146" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#2D241C">Courges d'hiver, ail, oignons,</text>
+    <text x="156" y="163" text-anchor="middle" class="sans" font-size="12" fill="#2D241C">échalotes &amp; patates douces</text>
+    <text x="156" y="182" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#A63F2B">⚠ Chilling injury sous 10 °C !</text>
+    <rect x="14" y="194" width="284" height="30" rx="6" fill="#FFFDF8" stroke="#B67A22" stroke-width="1"/>
+    <text x="156" y="213" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#7A4F10">Curing : courges 24–28 °C · pat. douce 28–30 °C</text>
+  </g>
+
+  <!-- ==================== BOTTOM-LEFT: COUPE CONVECTION CAVEAU ENTERRÉ ==================== -->
+  <g transform="translate(14, 320)">
+    <rect x="0" y="0" width="698" height="266" rx="12" fill="#FFFDF8" stroke="#3B5F7A" stroke-width="1.5"/>
+    <text x="18" y="26" class="serif" font-size="15.5" font-weight="700" fill="#244258">Coupe du caveau enterré : ventilation convective 0 W &amp; grille ≤ 6 mm</text>
+
+    <!-- Earth mound covering vault (60-80 cm earth) -->
+    <path d="M 24 128 Q 92 78, 174 68 L 434 68 Q 518 78, 578 128 L 578 248 L 24 248 Z" fill="#D9C3A3"/>
+    <path d="M 24 128 Q 92 78, 174 68 L 434 68 Q 518 78, 578 128 L 578 248 L 24 248 Z" fill="url(#earth-pat)"/>
+    <!-- Grass line -->
+    <path d="M 24 128 Q 92 78, 174 68 L 434 68 Q 518 78, 578 128" fill="none" stroke="#4A7A50" stroke-width="4"/>
+    <text x="304" y="61" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#214228">60–80 cm terre végétale (inertie 1,5–2 m : 4–10 °C hiver)</text>
+
+    <!-- Masonry vault shell -->
+    <path d="M 140 232 L 140 132 Q 304 82, 468 132 L 468 232 Z" fill="#FAF7F0" stroke="#6E6254" stroke-width="10"/>
+    <!-- Permeable gravel / packed earth floor -->
+    <rect x="145" y="220" width="318" height="14" fill="#C4B69F" stroke="#5A4230" stroke-width="1.2"/>
+    <text x="304" y="248" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#2D241C">Sol perméable (terre battue / graviers — jamais dalle étanche → 85–95 % HR)</text>
+
+    <!-- Slatted wooden shelves inside vault (raised 25 cm) -->
+    <g stroke="#8C6239" stroke-width="2.5">
+      <line x1="210" y1="220" x2="210" y2="148"/><line x1="274" y1="220" x2="274" y2="148"/>
+      <line x1="206" y1="196" x2="278" y2="196"/><line x1="206" y1="168" x2="278" y2="168"/>
+      <line x1="334" y1="220" x2="334" y2="148"/><line x1="398" y1="220" x2="398" y2="148"/>
+      <line x1="330" y1="196" x2="402" y2="196"/><line x1="330" y1="168" x2="402" y2="168"/>
+    </g>
+    <!-- Crates on shelves -->
+    <rect x="218" y="180" width="48" height="14" rx="2" fill="#DECAA8" stroke="#5A4230" stroke-width="1"/>
+    <rect x="218" y="152" width="48" height="14" rx="2" fill="#DECAA8" stroke="#5A4230" stroke-width="1"/>
+    <rect x="342" y="180" width="48" height="14" rx="2" fill="#DECAA8" stroke="#5A4230" stroke-width="1"/>
+    <rect x="342" y="152" width="48" height="14" rx="2" fill="#DECAA8" stroke="#5A4230" stroke-width="1"/>
+
+    <!-- Cold air intake pipe (LEFT / NORTH, moved cleanly right to x=106) -->
+    <path d="M 106 86 L 106 198 L 166 198" fill="none" stroke="#3B5F7A" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M 106 86 L 106 198 L 166 198" fill="none" stroke="#D9EAF5" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Cold air arrows entering & flowing low -->
+    <path d="M 106 64 L 106 83" stroke="#3B5F7A" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+    <path d="M 168 198 Q 225 206, 290 206" fill="none" stroke="#3B5F7A" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+    <text x="54" y="54" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#244258">Air frais NORD</text>
+    <text x="54" y="68" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">Ø 100–150 mm</text>
+    <text x="54" y="81" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#2F5938">(ouvert la nuit)</text>
+
+    <!-- Warm air / CO2 exhaust chimney (RIGHT HIGH, +1-1.5 m) -->
+    <path d="M 442 126 L 442 40" fill="none" stroke="#A63F2B" stroke-width="10"/>
+    <path d="M 442 126 L 442 40" fill="none" stroke="#F9EAE5" stroke-width="6"/>
+    <!-- Chimney cap -->
+    <path d="M 428 40 L 442 32 L 456 40" fill="#7E8A94" stroke="#2D241C" stroke-width="1.3"/>
+    <!-- Rising warm convection arrows -->
+    <path d="M 314 198 Q 376 178, 434 128" fill="none" stroke="#A63F2B" stroke-width="2.4" stroke-dasharray="5 3" marker-end="url(#arr-terra)"/>
+    <path d="M 442 74 L 442 48" stroke="#A63F2B" stroke-width="2.2" marker-end="url(#arr-terra)"/>
+    <text x="506" y="48" class="sans" font-size="11" font-weight="700" fill="#7D2919">Sortie haute</text>
+    <text x="506" y="62" class="sans" font-size="10.4" fill="#A63F2B">Air chaud + CO₂</text>
+    <text x="506" y="75" class="sans" font-size="10" fill="#5D4F42">Tirage 0 W (+1,5 m)</text>
+
+    <!-- Zoom callout: 6 mm steel mesh anti-rodent -->
+    <g transform="translate(588, 94)">
+      <rect x="0" y="0" width="96" height="140" rx="8" fill="#FDF2EE" stroke="#A63F2B" stroke-width="1.3"/>
+      <text x="48" y="18" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#7D2919">Grille ≤ 6 mm</text>
+      <!-- Mesh grid drawing -->
+      <rect x="20" y="28" width="56" height="56" fill="#FFFDF8" stroke="#2D241C" stroke-width="1.4"/>
+      <g stroke="#5D4F42" stroke-width="1.1">
+        <line x1="34" y1="28" x2="34" y2="84"/><line x1="48" y1="28" x2="48" y2="84"/><line x1="62" y1="28" x2="62" y2="84"/>
+        <line x1="20" y1="42" x2="76" y2="42"/><line x1="20" y1="56" x2="76" y2="56"/><line x1="20" y1="70" x2="76" y2="70"/>
+      </g>
+      <text x="48" y="102" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#2D241C">Acier / inox</text>
+      <text x="48" y="116" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">Bloque souris</text>
+      <text x="48" y="129" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">&amp; rats · Tri 15 j</text>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM-RIGHT: COUPE SILO PLEIN CHAMP ==================== -->
+  <g transform="translate(724, 320)">
+    <rect x="0" y="0" width="442" height="266" rx="12" fill="#FFFDF8" stroke="#B67A22" stroke-width="1.5"/>
+    <text x="18" y="26" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">Silo plein champ 0 W (paille + terre + cheminée)</text>
+
+    <!-- Ground line & peripheral drainage ditches (25-30 cm) -->
+    <path d="M 18 202 L 42 202 L 54 226 L 78 226 L 90 202 L 352 202 L 364 226 L 388 226 L 400 202 L 424 202 L 424 248 L 18 248 Z"
+          fill="#DFCEB4" stroke="#5A4230" stroke-width="1.4"/>
+    <!-- Water in drainage ditches -->
+    <rect x="53" y="217" width="26" height="9" fill="#6D9DC2" fill-opacity="0.7"/>
+    <rect x="363" y="217" width="26" height="9" fill="#6D9DC2" fill-opacity="0.7"/>
+
+    <!-- Outer soil mantle (10-20 cm) -->
+    <path d="M 92 202 L 194 94 L 248 94 L 350 202 Z" fill="#B59976" stroke="#5A4230" stroke-width="1.4"/>
+    <!-- Middle straw layer (20 cm) -->
+    <path d="M 114 202 L 200 112 L 242 112 L 328 202 Z" fill="#F2DC9B"/>
+    <path d="M 114 202 L 200 112 L 242 112 L 328 202 Z" fill="url(#straw-pat)" stroke="#B67A22" stroke-width="1.2"/>
+    <!-- Inner root mound -->
+    <path d="M 140 190 L 206 132 L 236 132 L 302 190 Z" fill="#D98B4E" fill-opacity="0.82" stroke="#7A4F10" stroke-width="1.2"/>
+    <!-- Bottom straw bed (20 cm) + <=6mm wire mesh -->
+    <rect x="134" y="190" width="174" height="12" fill="#F2DC9B" stroke="#B67A22" stroke-width="1"/>
+    <line x1="130" y1="202" x2="312" y2="202" stroke="#2D241C" stroke-width="2" stroke-dasharray="3 2"/>
+
+    <!-- Central braided straw chimney + ridge tile cap -->
+    <rect x="212" y="72" width="18" height="118" rx="3" fill="#E6C36B" stroke="#7A4F10" stroke-width="1.4"/>
+    <path d="M 198 72 Q 221 58, 244 72" fill="none" stroke="#A63F2B" stroke-width="5" stroke-linecap="round"/>
+    <!-- Exhaust arrows -->
+    <path d="M 221 62 L 221 44" stroke="#A63F2B" stroke-width="2" marker-end="url(#arr-terra)"/>
+
+    <!-- Silo spatial callouts -->
+    <text x="312" y="54" class="sans" font-size="11" font-weight="700" fill="#7D2919">Tuile + cheminée paille</text>
+    <text x="312" y="67" class="sans" font-size="10.2" fill="#5D4F42">(évacue CO₂ &amp; vapeur)</text>
+    <line x1="308" y1="58" x2="246" y2="68" stroke="#7D2919" stroke-width="1.1"/>
+
+    <text x="86" y="88" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#5A4230">Terre 10–20 cm</text>
+    <line x1="132" y1="90" x2="178" y2="112" stroke="#5A4230" stroke-width="1.2"/>
+
+    <text x="72" y="128" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#7A4F10">Paille 20 cm</text>
+    <line x1="110" y1="128" x2="162" y2="152" stroke="#B67A22" stroke-width="1.2"/>
+
+    <text x="374" y="122" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2D241C">50–500 kg</text>
+    <text x="374" y="136" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">Racines / Pdt</text>
+    <line x1="336" y1="130" x2="262" y2="162" stroke="#7A4F10" stroke-width="1.2"/>
+
+    <text x="66" y="242" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#244258">Fossé 25–30 cm</text>
+    <text x="221" y="242" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#2D241C">Lit paille 20 cm + grillage ≤ 6 mm</text>
+    <text x="376" y="242" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#244258">Drainage</text>
+  </g>
+</svg>
+</body>
+</html>

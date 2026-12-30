@@ -320,7 +320,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Cultures spécialisées paysannes • Chapitre 18.6</p>
+        <p class="lab-kicker">Cultures spécialisées paysannes • Chapitre 18.5</p>
         <h3>Calculateur Lin textile, Houblonnière, Safran &amp; Audit sol truffier</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

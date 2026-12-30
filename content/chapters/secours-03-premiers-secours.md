@@ -6,7 +6,7 @@
 
 Devant n'importe quel accident à l'atelier ou au champ, la panique pousse à foncer tête baissée — et à créer une **deuxième victime** (électrisée sur le même fil, intoxiquée au même monoxyde de carbone, écrasée sous la même branche). Imposez-vous **3 secondes de pause mentale** pour suivre l'ordre immuable **P · A · S** :
 
-1. **PROTÉGER** : supprimez ou écartez le danger **avant** de toucher la victime (couper le disjoncteur général en cas d'électrisation — voir [Ch. 30.1](/cours/electricite-pratique-tableau-solaire-dc), arrêter la tronçonneuse ou la meuleuse, ouvrir grand les portes si suspicion de gaz/CO, baliser si bord de route).
+1. **PROTÉGER** : supprimez ou écartez le danger **avant** de toucher la victime (couper le disjoncteur général en cas d'électrisation — voir [Ch. 34.1](/cours/electricite-pratique-tableau-solaire-dc), arrêter la tronçonneuse ou la meuleuse, ouvrir grand les portes si suspicion de gaz/CO, baliser si bord de route).
 2. **ALERTER** : connaissez les quatre numéros gratuits d'urgence en France :
    - **15 (SAMU)** : urgences médicales, malaises, plaies graves, brûlures, intoxications, morsures.
    - **18 (sapeurs-pompiers)** : secours à victime, incendies, accidents de chantier, dégagements.
@@ -17,7 +17,7 @@ Devant n'importe quel accident à l'atelier ou au champ, la panique pousse à fo
 
 ## 2. Hémorragie externe grave, coupures d'outils & section de doigt
 
-Faux, sécateur à cliquet, tronçonneuse ([Ch. 24.2](/cours/bucheronnage-securite-abattage-fendage)), meuleuse d'angle, tôle tranchante ou ciseau à bois : une **hémorragie abondante** (sang qui coule en jet ou imbibe un mouchoir en quelques secondes) peut tuer par choc hémorragique en moins de 3 à 5 minutes si l'on attend passivement les secours.
+Faux, sécateur à cliquet, tronçonneuse ([Ch. 19.2](/cours/bucheronnage-securite-abattage-fendage)), meuleuse d'angle, tôle tranchante ou ciseau à bois : une **hémorragie abondante** (sang qui coule en jet ou imbibe un mouchoir en quelques secondes) peut tuer par choc hémorragique en moins de 3 à 5 minutes si l'on attend passivement les secours.
 
 ### A. Le geste n° 1 : la compression manuelle directe FORTE
 1. Protégez si possible vos mains (gants nitrile ou sac plastique propre si sous la main, mais **n'attendez jamais** si le saignement est abondant !).
@@ -36,10 +36,10 @@ On ne pose un **garrot** (idéalement un vrai garrot tourniquet homologué type 
 
 ## 3. Brûlures thermiques (feu, forge, eau bouillante) et brûlures chimiques (soude NaOH !)
 
-À la ferme comme en cuisine ou en savonnerie ([Ch. 27.3](/cours/savonnerie-menage-cire-plantes)), **deux types très différents de brûlures** peuvent survenir — et confondre leur prise en charge aggrave les lésions !
+À la ferme comme en cuisine ou en savonnerie ([Ch. 29.5](/cours/savonnerie-menage-cire-plantes)), **deux types très différents de brûlures** peuvent survenir — et confondre leur prise en charge aggrave les lésions !
 
 ### A. Brûlures thermiques : la règle d'or des « 15 – 15 – 15 »
-Chaleur de poêle, forge ([Ch. 28.2](/cours/bois-vert-outils-manches-forge)), vapeur d'autoclave ou huile brûlante : même après avoir retiré la main du feu, la chaleur accumulée dans la peau continue de « cuire » les tissus en profondeur pendant plusieurs minutes !
+Chaleur de poêle, forge ([Ch. 30.2](/cours/bois-vert-outils-manches-forge)), vapeur d'autoclave ou huile brûlante : même après avoir retiré la main du feu, la chaleur accumulée dans la peau continue de « cuire » les tissus en profondeur pendant plusieurs minutes !
 - **Arrosez IMMÉDIATEMENT à l'eau tempérée (15 à 20 °C)**, à **15 cm au-dessus de la brûlure** (jet doux qui ruisselle, sans frapper violemment la peau fragile), pendant **15 à 20 minutes** (jusqu'à disparition de la douleur — arrêtez avant si la brûlure est très étendue et que la victime frissonne d'hypothermie !).
 - **Retirez tout de suite bagues, montres et vêtements autour**, **SAUF s'ils collent à la peau** (ne tirez jamais un tissu synthétique fondu !).
 - **Les 3 interdits absolus** : **JAMAIS d'eau glacée ni de glaçons** (brûlure par le froid + vasoconstriction), **JAMAIS de beurre, d'huile, de dentifrice ni de pommade grasse** (ils emprisonnent la chaleur et infectent la plaie !), **ne percez JAMAIS les cloques**.
@@ -117,7 +117,7 @@ En automne ou en hiver, des vêtements trempés dans le vent font chuter la temp
 
 ### C. Intoxications (champignons, plantes, monoxyde de carbone, botulisme)
 - En cas d'ingestion suspecte (plante toxique, champignon, produit d'atelier) : appelez le **centre antipoison** (numéro régional 24 h/24, ou **15 / 112** en cas de détresse !), **gardez les restes, l'emballage ou une photo nette**, et **NE FAITES JAMAIS VOMIR** et ne donnez jamais de lait (le lait n'est PAS un antidote et peut même accélérer l'absorption de toxiques liposolubles !).
-- En cas de maux de tête + nausées touchant **plusieurs personnes** dans une maison ou un atelier équipé d'un poêle, d'un brasero ou d'un groupe électrogène → suspectez immédiatement le **monoxyde de carbone (CO)** ([Ch. 29.6](/cours/chauffage-ventilation-stockage-alimentaire)) : ouvrez grand, **sortez tout le monde dehors immédiatement** et appelez le **18 / 112** !
+- En cas de maux de tête + nausées touchant **plusieurs personnes** dans une maison ou un atelier équipé d'un poêle, d'un brasero ou d'un groupe électrogène → suspectez immédiatement le **monoxyde de carbone (CO)** ([Ch. 32.5](/cours/chauffage-ventilation-stockage-alimentaire)) : ouvrez grand, **sortez tout le monde dehors immédiatement** et appelez le **18 / 112** !
 
 ## 5. Contenu réaliste d'une vraie trousse de secours terrain & atelier
 

@@ -274,7 +274,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Culture intérieure 4 saisons • Chapitre 14.4</p>
+        <p class="lab-kicker">Culture intérieure 4 saisons • Chapitre 13.5</p>
         <h3>Planificateur de graines germées &amp; micropousses (densité, cycle &amp; marge)</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 21.2 — Pâturage tournant dynamique, prairies & fourrages d'hiver"
+intro = "Huit questions pratiques sur la courbe de pousse de l'herbe, le chargement en UGB/ha, les règles du pâturage tournant dynamique, la flore multi-espèces, le bilan fourrager hivernal et les arbres fourragers."
+
+[[questions]]
+id = "patur-q1"
+kind = "choice"
+image = "paturage-tournant-paddocks-fourrage.webp"
+prompt = "En observant cette prairie conduite en pâturage tournant dynamique (paddocks séparés par fil électrique mobile, parcelle dense prête à pâturer, parcelle au repos et frêne fourrager en bordure), quelles sont les hauteurs optimales d'ENTRÉE et de SORTIE du troupeau pour maximiser la repousse et limiter l'ingestion de strongles L3 ?"
+options = [
+  "Entrer à 5 cm et sortir à 1 cm (aspect « terrain de golf »)",
+  "Entrer entre 18 et 25 cm (stade feuillu optimal) et sortir impérativement à ≥ 6–8 cm de hauteur résiduelle",
+  "Entrer à 60 cm (herbe montée en graines sèches) et sortir à 2 cm",
+  "Laisser les animaux toute l'année sans fil mobile afin qu'ils choisissent seuls la hauteur"
+]
+correct_index = 1
+explanation = "Entrer à 18–25 cm offre une herbe dense, feuillue et très nutritive ; sortir à ≥ 6–8 cm conserve un talon vert photosynthétique pour une repousse rapide, protège le sol du soleil et évite les 5 premiers centimètres où se concentrent ~80 % des larves infestantes L3 de strongles."
+
+[[questions]]
+id = "patur-q2"
+kind = "choice"
+prompt = "Vous possédez 2 hectares de prairie permanente en climat tempéré moyen (chargement autonome réaliste : 0,6 à 0,9 UGB/ha) et envisagez 1 vache adulte (1 UGB), 4 brebis (0,15 UGB chacune) et 1 âne (0,5 UGB). Quel est votre chargement annuel exact et son diagnostic ?"
+options = [
+  "0,50 UGB/ha — très faible, largement sous-chargé",
+  "1,05 UGB/ha (2,10 UGB / 2 ha) — chargement tendu pour un climat tempéré moyen, exposant au surpâturage estival et à l'achat de foin",
+  "2,10 UGB/ha — parfaitement équilibré en 100 % herbe",
+  "6,00 UGB/ha — impossible à calculer entre espèces différentes"
+]
+correct_index = 1
+explanation = "Total = 1,0 (vache) + 4 × 0,15 (brebis = 0,60) + 0,50 (âne) = 2,10 UGB. Divisé par 2 ha, cela donne 1,05 UGB/ha, au-dessus de la plage autonome (0,6–0,9 UGB/ha) en climat tempéré moyen : il faudra réduire l'effectif, agrandir la surface ou acheter du foin extérieur."
+
+[[questions]]
+id = "patur-q3"
+kind = "choice"
+prompt = "En pâturage tournant dynamique, pourquoi limite-t-on le temps de séjour dans chaque paddock à 2–4 jours maximum, et comment évolue le temps de repos entre le printemps et l'été ?"
+options = [
+  "Pour éviter que les animaux ne rebroutent la jeune repousse qui redémarre dès le 4ᵉ–5ᵉ jour ; le repos passe d'environ 20–25 jours au pic de printemps à 40–60 jours en été sec",
+  "Pour habituer les animaux à sauter par-dessus les clôtures ; le repos est plus long au printemps (60 j) qu'en été (10 j)",
+  "Uniquement pour économiser la batterie de l'électrificateur ; le repos reste fixe à 12 jours toute l'année",
+  "Parce que l'herbe meurt si elle n'est pas piétinée tous les 3 jours"
+]
+correct_index = 0
+explanation = "Un séjour court (2–4 j) empêche le rebroutage de la jeune feuille issue des réserves racinaires. On adapte ensuite le temps de repos à la vitesse de pousse : rapide au printemps (20–25 j, en débrayant des paddocks pour le foin), long en été sec (40–60 j)."
+
+[[questions]]
+id = "patur-q4"
+kind = "choice"
+prompt = "Dans un mélange de prairie multi-espèces résiliente, quel avantage biochimique spécifique apportent le sainfoin (Onobrychis viciifolia) et le lotier corniculé (Lotus corniculatus) par rapport au trèfle blanc pur ?"
+options = [
+  "Ils ne fixent pas l'azote de l'air mais produisent des graines comestibles pour l'humain",
+  "Ils contiennent des tanins condensés qui empêchent la météorisation spumeuse du rumen et exercent un effet freinateur naturel sur les strongles digestifs",
+  "Ils poussent uniquement en hiver sous la neige",
+  "Ils éliminent définitivement le besoin d'eau d'abreuvement pour le troupeau"
+]
+correct_index = 1
+explanation = "Contrairement au trèfle blanc pur ou à la luzerne jeunes et humides (risque de météorisation spumeuse), le sainfoin et le lotier renferment des tanins condensés qui précipitent les protéines moussantes dans le rumen et réduisent la fécondité des parasites gastro-intestinaux."
+
+[[questions]]
+id = "patur-q5"
+kind = "choice"
+prompt = "Pour un hivernage de 150 jours en climat tempéré, combien de foin sec (à 85 % de matière sèche, incluant ~10 % de refus au râtelier) faut-il prévoir approximativement par UGB, et comment doit-on le stocker en extérieur s'il n'y a pas de hangar ?"
+options = [
+  "Environ 500 kg par UGB, posés directement sur la terre sous une bâche plastique noire totalement étanche",
+  "Environ 2,5 à 2,8 tonnes par UGB (16–18 kg brut/j/UGB), stockés hors sol sur palettes sous une bâche agricole respirante (type Toptex) — jamais sous bâche plastique étanche qui condense et fait moisir le foin",
+  "Exactement 10 tonnes de paille pure par UGB, arrosées chaque semaine",
+  "Aucun stock n'est nécessaire : une prairie permanente pousse au même rythme en janvier qu'en mai"
+]
+correct_index = 1
+explanation = "Une UGB consomme ~12–14 kg MS/j, soit ~16–18 kg de foin brut/j avec refus (~2,5–2,8 t sur 150 jours, et 3–3,5 t avec marge sécheresse). Le stockage doit être hors sol (palettes) et respirant (hangar aéré ou bâche géotextile respirante) afin d'éviter condensation et moisissures."
+
+[[questions]]
+id = "patur-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un temps de repos de 25 à 30 jours entre deux passages suffit à lui seul à tuer toutes les larves infestantes (L3) de strongles digestifs dans un paddock de moutons."
+answer = false
+explanation = "Faux ! En climat tempéré, les larves L3 survivent 2 à 6 mois et sont justement très abondantes 3 à 5 semaines après le dépôt des crottes. Pour assainir une parcelle, il faut associer hauteur de sortie ≥ 6–8 cm, fauche à foin, repos estival sec ≥ 60–90 j ou alternance avec des bovins/équidés."
+
+[[questions]]
+id = "patur-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : En période de sécheresse estivale (juillet–août), les arbres fourragers comme le frêne, le mûrier blanc, le saule ou l'orme résistant peuvent fournir un feuillage frais titrant 14 à 22 % de protéines brutes tout en offrant de l'ombre au troupeau."
+answer = true
+explanation = "Vrai ! Leurs racines profondes puisent l'eau bien sous la zone racinaire des graminées : conduits en trognes ou en haies fourragères basses, ils constituent une assurance sécheresse gratuite, riche en protéines, minéraux et tanins (attention toutefois à ne jamais laisser d'équidés ronger l'écorce du robinier)."
+
+[[questions]]
+id = "patur-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre saisonnier logique ces 4 décisions de conduite d'une prairie en pâturage tournant sur 12 paddocks au fil de l'année :"
+steps = [
+  "Avril–mai (pic de pousse) : rotation rapide (repos 20–25 j) sur 7–8 paddocks et débrayage de 4–5 paddocks pour la fauche en foin",
+  "Fin mai – juin : fauche au stade épiaison des paddocks débrayés, fanage soigné (< 15–18 % d'eau) et stockage du foin sec sous abri",
+  "Juillet–août (creux estival) : réintégration des regains fauchés pour allonger le repos à 40–60 j et ouverture des arbres/haies fourragères",
+  "Novembre–février (repos hivernal < 5–6 °C) : arrêt du pâturage sur prairies détrempées et distribution du foin stocké en râtelier"
+]
+explanation = "Débrayage de printemps → fenaison sèche avant floraison avancée → réintégration des regains + arbres fourragers pendant le creux d'été → affouragement hivernal au râtelier en préservant la portance des prairies !"

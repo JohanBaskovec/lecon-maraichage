@@ -46,7 +46,7 @@ Pour offrir des légumes croquants sans jamais être submergé par 200 laitues q
 
 ## 3. Enchaîner 2 à 3 cultures par an sur la même planche (coefficient de rotation)
 
-Sur une planche permanente bien nourrie et libérée proprement (grâce à la culture sur mottes qui fait gagner 3 à 5 semaines d'occupation au champ !), le sol ne reste jamais vide d'avril à octobre. En maraîchage bio-intensif, le **coefficient moyen de rotation** atteint **1,8 à 2,5 cultures/planche/an** en plein champ et **2,5 à 3,2** sous serre froide ([Ch. 14.2](/cours/conduite-serre-froide)) :
+Sur une planche permanente bien nourrie et libérée proprement (grâce à la culture sur mottes qui fait gagner 3 à 5 semaines d'occupation au champ !), le sol ne reste jamais vide d'avril à octobre. En maraîchage bio-intensif, le **coefficient moyen de rotation** atteint **1,8 à 2,5 cultures/planche/an** en plein champ et **2,5 à 3,2** sous serre froide ([Ch. 13.2](/cours/conduite-serre-froide)) :
 
 - **Planche ultra-rapide (3 rotations par an, 3 familles distinctes)** :
   - *Mars → fin avril* (45 jours) : **Radis et navets primeurs** *(Brassicacées)*.
@@ -91,13 +91,13 @@ Que vous nourrissiez votre famille (1 panier/semaine) ou 40 adhérents d'AMAP, u
 
 | Saison | Contenu type d'un panier équilibré (5 à 6 produits) | Point critique à anticiper sur le plan de culture |
 | --- | --- | --- |
-| **Printemps**<br>*(avril–mai : le creux de soudure !)* | 1 laitue + 1 botte radis (250 g) + 400 g épinards + 1 botte oignons nouveaux + 1 botte navets primeurs + persil/ciboulette *(+ 1ʳᵉˢ fraises fin mai)*. | **Période la plus difficile de l'année** : les légumes d'hiver sont finis, ceux d'été ne produisent pas encore ! Elle se prépare **dès août–octobre N−1** (épinards, oignons blancs, laitues d'hiver sous tunnel, [Ch. 14.1](/cours/maraichage-hiver-persephone)). |
+| **Printemps**<br>*(avril–mai : le creux de soudure !)* | 1 laitue + 1 botte radis (250 g) + 400 g épinards + 1 botte oignons nouveaux + 1 botte navets primeurs + persil/ciboulette *(+ 1ʳᵉˢ fraises fin mai)*. | **Période la plus difficile de l'année** : les légumes d'hiver sont finis, ceux d'été ne produisent pas encore ! Elle se prépare **dès août–octobre N−1** (épinards, oignons blancs, laitues d'hiver sous tunnel, [Ch. 13.1](/cours/maraichage-hiver-persephone)). |
 | **Été**<br>*(juin–août)* | 1 salade ou 200 g mesclun + 1 kg tomates + 800 g courgettes/concombres + 500 g haricots verts + 600 g carottes botte + basilic. | Risque de **surcharge horaire de récolte** et de montaison des feuilles : prévoir ombrage 35 % sur salades et 2ᵉ série de courgettes fin juin. |
 | **Automne**<br>*(sept.–nov.)* | 1 scarole/batavia + 1 courge potimarron (1,2 kg) + 700 g carottes + 600 g poireaux + 500 g betteraves/fenouil + 1 chou-fleur ou brocoli. | Semis d'automne impératifs **entre le 15 juillet et le 25 août** (carottes, radis noirs, fenouils, mâche, épinards) alors qu'on est encore débordé par les tomates ! |
 | **Hiver**<br>*(déc.–mars)* | 200 g mâche ou épinards sous tunnel + 1 kg pommes de terre + 800 g carottes/panais + 700 g poireaux + 1 courge Butternut ou chou kale/vert. | Sécuriser **50 % du panier en légumes de garde** stockés (courges, pommes de terre, oignons, betteraves) + **50 % en frais sous tunnel froid** (mâche, claytone, épinards, poireaux). |
 
 :::attention Le piège mortel du mois d'août : rater l'hiver parce qu'on croule sous les tomates !
-En maraîchage, **votre automne, votre hiver et votre printemps suivant se sèment entre le 15 juillet et le 10 septembre** (mâche, épinards, navets, choux chinois, radis d'hiver, laitues d'hiver, oignons blancs). Bloquez ces créneaux de semis en rouge sur votre Gantt dès janvier : un semis de mâche ou d'épinards oublié le 25 août ne se rattrape plus en octobre, car les jours raccourcissent trop vite ([Ch. 14.1](/cours/maraichage-hiver-persephone)).
+En maraîchage, **votre automne, votre hiver et votre printemps suivant se sèment entre le 15 juillet et le 10 septembre** (mâche, épinards, navets, choux chinois, radis d'hiver, laitues d'hiver, oignons blancs). Bloquez ces créneaux de semis en rouge sur votre Gantt dès janvier : un semis de mâche ou d'épinards oublié le 25 août ne se rattrape plus en octobre, car les jours raccourcissent trop vite ([Ch. 13.1](/cours/maraichage-hiver-persephone)).
 :::
 
 :::retenir Les 5 clés d'un plan de culture sans trou ni surmenage

@@ -1,4 +1,4 @@
-title = "Contrôle du chapitre 16.8 — Jardin-forêt (7 strates) & pépinière d'arbres maison"
+title = "Contrôle du chapitre 16.11 — Jardin-forêt (7 strates) & pépinière d'arbres maison"
 intro = "Cinq questions sur la conception lumineuse à 20 ans, les plantes fixatrices d'azote, la physiologie de la stratification froide et le marcottage en cépée."
 
 [[questions]]
@@ -26,7 +26,7 @@ options = [
   "Parce qu'il résiste automatiquement à tous les rongeurs en hiver"
 ]
 correct_index = 1
-explanation = "La fécondation croisée rend chaque pépin génétiquement unique (rarement fidèle au fruit parent), mais produit un porte-greffe franc vigoureux et résilient, base idéale du greffage ligneux (Ch. 16.4)."
+explanation = "La fécondation croisée rend chaque pépin génétiquement unique (rarement fidèle au fruit parent), mais produit un porte-greffe franc vigoureux et résilient, base idéale du greffage ligneux (Ch. 16.6)."
 
 [[questions]]
 id = "jfor-q3"

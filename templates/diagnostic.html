@@ -4,10 +4,10 @@
 <section class="section diagnostic-page" id="diagnostic-root">
   <div class="container">
     <header class="page-intro">
-      <p class="eyebrow">SOS Potager • Assistant guidé &amp; planches illustrées</p>
-      <h1>Identifier un problème (ou un allié) au jardin</h1>
+      <p class="eyebrow">SOS Potager, Ferme &amp; Habitat • 9 catégories • {{ cases.len() }} planches illustrées</p>
+      <h1>Identifier un problème (ou un allié) au jardin, en cuisine ou à l'atelier</h1>
       <p class="section-desc">
-        Suivez l'assistant en 3 clics ou filtrez directement les {{ cases.len() }} fiches illustrées pour distinguer maladie, ravageur, trouble d'arrosage ou auxiliaire précieux.
+        Suivez l'assistant en 3 clics ou filtrez directement les {{ cases.len() }} fiches illustrées pour distinguer maladie, ravageur, trouble d'arrosage/sol, incident de conserve/fermentation, panne d'habitat/énergie ou auxiliaire précieux.
       </p>
     </header>
 
@@ -35,14 +35,14 @@
 
     <div class="glossary-toolbar diag-toolbar">
       <label class="glossary-search-wrap">
-        <span class="sr-only">Rechercher un symptôme, un légume ou un ravageur</span>
-        <input id="diag-search" class="glossary-search" type="search" placeholder="Filtrer par symptôme ou légume (ex. mildiou, doryphore, cul noir, chlorose, campagnol, puceron…)" autocomplete="off">
+        <span class="sr-only">Rechercher un symptôme, un légume, une conserve ou une panne</span>
+        <input id="diag-search" class="glossary-search" type="search" placeholder="Filtrer par symptôme ou panne (ex. mildiou, bocal bombé, levain, salpêtre, bistre, surpresseur, BMS…)" autocomplete="off">
       </label>
       <div class="choice-pills" role="group" aria-label="Filtrer par nature">
         <button type="button" class="pill-btn is-active" data-diag-kind="all" aria-pressed="true">Tous ({{ cases.len() }})</button>
-        <button type="button" class="pill-btn" data-diag-kind="maladie" aria-pressed="false">Maladies</button>
+        <button type="button" class="pill-btn" data-diag-kind="maladie" aria-pressed="false">Maladies &amp; altérations</button>
         <button type="button" class="pill-btn" data-diag-kind="ravageur" aria-pressed="false">Ravageurs</button>
-        <button type="button" class="pill-btn" data-diag-kind="physiologique" aria-pressed="false">Troubles physiologiques</button>
+        <button type="button" class="pill-btn" data-diag-kind="physiologique" aria-pressed="false">Troubles physiques &amp; techniques</button>
         <button type="button" class="pill-btn" data-diag-kind="allie" aria-pressed="false">Alliés à protéger</button>
       </div>
     </div>

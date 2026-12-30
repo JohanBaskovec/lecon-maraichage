@@ -1,4 +1,4 @@
-Le greffage ligneux est l'un des plus beaux gestes d'autonomie de l'arboriculture : avec un simple couteau bien affûté, un brin de raphia et un rameau prélevé en hiver, vous pouvez **sauver la vieille variété de pommier de votre grand-mère**, multiplier vos propres arbres pour quelques euros sur le porte-greffe adapté à votre sol ([Ch. 16.1](/cours/verger-porte-greffes-pollinisation)), ou même greffer **trois variétés de pommier qui se pollinisent entre elles sur un seul arbre**.
+Le greffage ligneux est l'un des plus beaux gestes d'autonomie de l'arboriculture : avec un simple couteau bien affûté, un brin de raphia et un rameau prélevé en hiver, vous pouvez **sauver la vieille variété de pommier de votre grand-mère**, multiplier vos propres arbres pour quelques euros sur le porte-greffe adapté à votre sol ([Ch. 16.3](/cours/verger-porte-greffes-pollinisation)), ou même greffer **trois variétés de pommier qui se pollinisent entre elles sur un seul arbre**.
 
 Contrairement à sa réputation d'art mystérieux, le greffage des arbres fruitiers ne demande aucun don particulier, mais simplement de respecter **trois principes biologiques stricts** : la compatibilité botanique, l'alignement millimétrique du **cambium** et le **décalage végétatif** entre porte-greffe et greffon.
 
@@ -42,7 +42,7 @@ La réussite d'une greffe de printemps se joue dès **janvier–février**, bien
 
 - Choisissez un arbre-mère **sain, productif et exempt de chancres ou de virus**.
 - Prélevez en plein repos végétatif des **rameaux de l'année précédente** (pousses bien droites d'environ **6 à 8 mm de diamètre**, la grosseur d'un crayon, bien aoûtées, orientées au sud ou à l'ouest pour être gorgées de réserves).
-- Vérifiez qu'ils portent uniquement des **yeux à bois** (plats et pointus, [Ch. 16.3](/cours/taille-fruitiere-pepins-et-noyaux)) et non des boutons à fleur — ces derniers épuiseraient le greffon en fleurissant avant que la soudure n'existe.
+- Vérifiez qu'ils portent uniquement des **yeux à bois** (plats et pointus, [Ch. 16.5](/cours/taille-fruitiere-pepins-et-noyaux)) et non des boutons à fleur — ces derniers épuiseraient le greffon en fleurissant avant que la soudure n'existe.
 - **Étiquetez immédiatement** chaque fagot au crayon à papier (l'encre s'efface sous la pluie) sur une étiquette en zinc ou en plastique découpé : *variété, lieu et date*.
 
 ### Pourquoi conserver les greffons au frais ? Le décalage végétatif

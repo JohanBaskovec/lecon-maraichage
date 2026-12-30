@@ -163,7 +163,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Menuiserie &amp; petite charpente • Chapitre 30.3</p>
+        <p class="lab-kicker">Menuiserie &amp; petite charpente • Chapitre 34.4</p>
         <h3>Dimensionneur repère : portée sur chant, pente &amp; liste de contrôle anti-pourriture</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

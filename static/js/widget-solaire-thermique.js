@@ -114,7 +114,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Énergie thermique sobre • Chapitre 26.3</p>
+        <p class="lab-kicker">Énergie thermique sobre • Chapitre 32.3</p>
         <h3>Dimensionner son solaire thermique ECS, son poêle de masse &amp; tester le bilan Jean Pain</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

@@ -44,7 +44,7 @@ Les deux pires erreurs en bac consistent à utiliser **100 % de terre de jardin*
 
 ### La formule d'or légère et vivante (environ 0,70 kg/L une fois mouillé)
 - **50 % de terreau horticole fibreux bio** (idéalement sans tourbe, à base de fibres de bois ou de coco compostées et d'écorces fines) : assure la rétention en eau et la légèreté.
-- **30 % de compost mûr de déchets verts criblé** (ou **15 à 20 % au maximum de lombricompost**, plus concentré en sels, en complétant avec du terreau — voir [Chapitre 12.2](/cours/compostage-avance-brf-bokashi)) : apporte la vie microbienne, l'humus stable et des nutriments libérés progressivement.
+- **30 % de compost mûr de déchets verts criblé** (ou **15 à 20 % au maximum de lombricompost**, plus concentré en sels, en complétant avec du terreau — voir [Chapitre 9.2](/cours/compostage-avance-brf-bokashi)) : apporte la vie microbienne, l'humus stable et des nutriments libérés progressivement.
 - **20 % d'allégeant minéral poreux** (**perlite horticole**, ultra-légère et incompressible sur balcon — à préférer à la vermiculite, qui retient surtout l'eau et finit par se tasser —, ou pouzzolane fine de 3 à 7 mm en rez-de-jardin, plus lourde à environ 1,0 kg/L une fois mouillée) : garantit une aération durable des racines !
 
 ### Entretenir la fertilité sans jamais vider son bac

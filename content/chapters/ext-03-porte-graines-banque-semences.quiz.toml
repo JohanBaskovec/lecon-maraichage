@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 12.4 — Porte-graines bisannuels, vernalisation & banque de semences"
+intro = "Huit questions pratiques sur la vernalisation des bisannuelles, l'hivernage en sable frais, la consanguinité, les croisements sauvages, le gel de silice, la loi de Harrington et la congélation longue durée."
+
+[[questions]]
+id = "banq-q1"
+kind = "choice"
+image = "porte-graines-bisannuels-banque.webp"
+prompt = "En observant cette planche (racines de carotte et betterave préparées pour le sable, ombelles, bocal au gel de silice), quel est le geste décisif lors de la préparation des racines porte-graines avant l'hivernage en sable frais (1–4 °C) ?"
+options = [
+  "Laver soigneusement les racines au jet haute pression et trancher le collet à ras pour éliminer toutes les feuilles",
+  "Arracher avant gel sans blesser, laisser 2–3 cm de pétioles SANS toucher au cœur (bourgeon apical), ne pas laver et ranger sans contact en sable frais (1–4 °C)",
+  "Faire sécher les racines au soleil pendant 15 jours à 35 °C avant de les enfermer dans un sac plastique hermétique",
+  "Choisir uniquement les 2 plus grosses racines géantes et les laisser geler à −10 °C en pleine terre"
+]
+correct_index = 1
+explanation = "Tailler les fanes à 2–3 cm préserve le bourgeon apical d'où partira la hampe florale ; ne pas laver et espacer les racines dans un sable très légèrement humide à 1–4 °C évite les pourritures tout en assurant la vernalisation hivernale."
+
+[[questions]]
+id = "banq-q2"
+kind = "choice"
+prompt = "Quelles conditions thermiques assurent une vernalisation efficace de la plupart des légumes bisannuels potagers (carotte, betterave, chou, oignon, poireau) ?"
+options = [
+  "Un gel intense inférieur à −15 °C pendant 48 heures seulement",
+  "Une exposition prolongée à 0–8 °C (optimum 2–5 °C) pendant 6 à 12 semaines sur des sujets adultes ayant franchi le stade juvénile",
+  "Une température constante de 22–26 °C en serre chauffée tout l'hiver",
+  "Un trempage des graines sèches dans de l'eau bouillante avant le semis"
+]
+correct_index = 1
+explanation = "La vernalisation agit entre 0 et 8 °C durant 6 à 12 semaines sur des plantes adultes : ce froid réprime épigénétiquement les bloqueurs de floraison, tandis qu'un coup de chaud brutal (> 25–30 °C) en sortie d'hiver peut provoquer une dévernalisation."
+
+[[questions]]
+id = "banq-q3"
+kind = "choice"
+prompt = "Pourquoi un lot de graines de carottes récolté à l'air libre au bord d'une campagne donne-t-il souvent dès l'année suivante des racines blanches, ligneuses et fourchues, et comment éviter ce piège ?"
+options = [
+  "À cause d'un manque d'engrais chimique potassique ; il suffit d'arroser au purin d'ortie",
+  "Parce que la carotte sauvage (Daucus carota) appartient à la même espèce et ses caractères dominants contaminent la carotte cultivée sur 800 m–1,5 km ; il faut isoler 30–40 porte-graines sous cage anti-insectes avec pupes de mouches",
+  "Parce que les graines de carotte sont des hybrides F1 stériles qui ne se reproduisent jamais",
+  "Parce qu'il fallait récolter uniquement les petites ombelles tertiaires tardives de septembre"
+]
+correct_index = 1
+explanation = "Carotte cultivée et carotte sauvage (Daucus carota) se croisent librement par les insectes sur 800 m–1,5 km, et les caractères sauvages (racine blanche, lignification, annuallité) dominent. Une cage filet fin avec pupes de mouches vertes sur 30–40 pieds garantit pureté et vigueur."
+
+[[questions]]
+id = "banq-q4"
+kind = "choice"
+prompt = "Quel protocole au gel de silice permet de calibrer des graines préséchées à 5–7 % d'humidité interne en vue d'un stockage longue durée ?"
+options = [
+  "Mélanger 5 g de riz cru ordinaire à 500 g de graines dans un sac en papier ouvert",
+  "Enfermer les graines en sachets papier perméables avec du gel de silice indicateur orange (sans cobalt) selon un ratio massique 1:1 en bocal hermétique pendant 5 à 10 jours",
+  "Passer directement les graines au four à 110 °C pendant 2 heures",
+  "Laisser les graines un mois entier dans un bocal de gel de silice bleu au cobalt pour descendre sous 1 % d'humidité"
+]
+correct_index = 1
+explanation = "Le silicagel orange (régénérable à 110–120 °C) en ratio massique 1:1 dans un bocal hermétique pendant 5–10 jours amène les graines à 5–7 % H₂O sans les cuire ni les ultra-dessécher sous 4 %."
+
+[[questions]]
+id = "banq-q5"
+kind = "choice"
+prompt = "Selon la loi de Harrington (valable entre 5–14 % d'humidité interne et 0–50 °C), que se passe-t-il théoriquement si vous abaissez la température de stockage de 10 °C ET l'humidité interne de 2 % ?"
+options = [
+  "La durée de vie de la semence est simplement doublée (×2)",
+  "La durée de vie théorique est multipliée par 16 (×4 pour −10 °C, multiplié par ×4 pour −2 % d'humidité)",
+  "La durée de vie est réduite de moitié par stress thermique",
+  "Seule la température compte ; l'humidité n'influence pas la conservation"
+]
+correct_index = 1
+explanation = "Chaque palier de −5 °C double la durée de vie (−10 °C → 2 × 2 = ×4) et chaque −1 % d'humidité la double également (−2 % → 2 × 2 = ×4). Les deux facteurs se multiplient : 4 × 4 = ×16 !"
+
+[[questions]]
+id = "banq-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : On peut congeler directement à −18 °C des graines de poireau ou de carotte simplement séchées à l'air libre (11–12 % d'humidité) et ouvrir le flacon encore glacé dès sa sortie du congélateur."
+answer = false
+explanation = "Faux ! Au-dessus de 7 % d'humidité interne, l'eau libre forme des cristaux de glace intracellulaires qui tuent l'embryon à −18 °C ; de plus, ouvrir un flacon froid provoque une condensation immédiate sur les graines (il faut toujours laisser réchauffer 12–24 h flacon FERMÉ)."
+
+[[questions]]
+id = "banq-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Contrairement aux carottes et aux betteraves qui s'hivernent en sable frais légèrement humide, les bulbes d'oignon porte-graines doivent hiverner au sec (1–5 °C, 65–70 % HR) sous peine de pourrir."
+answer = true
+explanation = "Vrai ! Les bulbes d'oignon sont adaptés à une dormance sèche et pourrissent rapidement dans le sable humide ; une clayette fraîche et sèche (1–5 °C) assure simultanément leur garde et leur vernalisation avant replantation en février–mars."
+
+[[questions]]
+id = "banq-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés pour produire et mettre en banque longue durée des semences pures de carotte :"
+steps = [
+  "Sélectionner et arracher 40+ racines saines avant les gelées, tailler les fanes à 2–3 cm sans blesser le cœur et les hiverner en sable frais (1–4 °C)",
+  "Replanter en bloc carré en mars–avril et installer une cage anti-insectes (avec pupes de mouches) contre la carotte sauvage",
+  "Récolter les ombelles primaires et secondaires brunies, ébarber par frottage, tamiser et vanner pour isoler les graines pleines",
+  "Présécher à l'ombre (< 30 °C), dessécher 5–7 jours au gel de silice (ratio 1:1) à 5–7 % H₂O puis sceller en flacon étanche au frais ou à −18 °C"
+]
+explanation = "Hivernage vernalisant en sable frais → replantation en bloc + isolement anti-carotte sauvage → récolte des ombelles primaires/secondaires, ébarbage et vannage → séchage calibré au silicagel (5–7 % H₂O) avant stockage longue durée !"

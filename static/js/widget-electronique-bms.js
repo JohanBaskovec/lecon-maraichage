@@ -308,7 +308,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Électronique &amp; Batteries • Chapitre 30.7</p>
+        <p class="lab-kicker">Électronique &amp; Batteries • Chapitre 34.2</p>
         <h3>Arbre de diagnostic de panne &amp; simulateur sécurité/stockage batteries Li-ion / LiFePO₄</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

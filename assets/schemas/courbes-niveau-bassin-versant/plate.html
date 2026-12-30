@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 586px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 586px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="586">
+<svg viewBox="0 0 1140 586" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="basin-tint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EDF3EC" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#E7EFF4" stop-opacity="0.72"/>
+    </linearGradient>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="586" fill="url(#paper-bg)"/>
+
+  <!-- ======================================================================= -->
+  <!-- LEFT PANEL: CARTE TOPOGRAPHIQUE IGN (COURBES 5 M, RÈGLE V, BASSIN)      -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="14" width="618" height="558" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Courbes de niveau (équid. 5 m), règle du V &amp; bassin versant</text>
+
+  <!-- Map frame (x=28..618, y=50..508) -->
+  <rect x="28" y="50" width="590" height="458" rx="6" fill="#FAF6EA" stroke="#CBBCA4" stroke-width="1.4"/>
+
+  <!-- Shaded Watershed Basin (Bassin versant) enclosed by watershed divide -->
+  <path d="M 326 480 C 242 440, 152 380, 146 276 C 142 184, 198 112, 326 98 C 454 112, 512 186, 504 280 C 496 382, 408 442, 326 480 Z"
+        fill="url(#basin-tint)"/>
+
+  <!-- TOPOGRAPHIC CONTOUR LINES (Bistre IGN style) -->
+  <!-- High ridge top-center ~175m, flanked by left ridge (x~150) & right ridge (x~500), carved by central THALWEG (x~326)! -->
+  <!-- At ridges (x=150 & x=500): curves bulge DOWNHILL (V/U pointing toward bottom = AVAL) -->
+  <!-- At thalweg (x=326): curves indent UPHILL (V pointing toward top = AMONT) -->
+
+  <!-- Master contour 175 m (thick bistre) -->
+  <path d="M 244 102 C 280 78, 372 78, 408 102 C 424 118, 376 130, 326 116 C 276 130, 228 118, 244 102 Z"
+        fill="none" stroke="#8C5F38" stroke-width="2.4"/>
+  <!-- Intermediate 170, 165, 160, 155 m (thin bistre, spaced on top plateau -> steeper on flanks) -->
+  <path d="M 192 126 C 248 94, 404 94, 460 126 C 482 146, 444 168, 396 164 C 362 160, 342 134, 326 130 C 310 134, 290 160, 256 164 C 208 168, 170 146, 192 126 Z"
+        fill="none" stroke="#B68E68" stroke-width="1.15"/>
+  <path d="M 152 162 C 188 122, 246 112, 326 112 C 406 112, 464 122, 500 162 C 516 192, 466 218, 412 204 C 368 192, 344 156, 326 150 C 308 156, 284 192, 240 204 C 186 218, 136 192, 152 162 Z"
+        fill="none" stroke="#B68E68" stroke-width="1.15"/>
+  <path d="M 118 206 C 148 162, 184 252, 242 246 C 286 242, 310 184, 326 174 C 342 184, 366 242, 410 246 C 468 252, 504 162, 534 206"
+        fill="none" stroke="#B68E68" stroke-width="1.15"/>
+  <path d="M 92 252 C 134 294, 190 296, 244 282 C 286 272, 310 214, 326 202 C 342 214, 366 272, 408 282 C 462 296, 518 294, 560 252"
+        fill="none" stroke="#B68E68" stroke-width="1.15"/>
+
+  <!-- Master contour 150 m (thick bistre) -->
+  <path d="M 64 292 C 114 342, 178 344, 242 324 C 286 310, 312 244, 326 232 C 340 244, 366 310, 410 324 C 474 344, 538 342, 588 292"
+        fill="none" stroke="#8C5F38" stroke-width="2.4"/>
+
+  <!-- Intermediate 145, 140, 135, 130 m (TIGHTLY PACKED on right flank = pente raide!) -->
+  <path d="M 52 332 C 108 380, 176 382, 246 358 C 288 344, 312 278, 326 266 C 340 278, 366 340, 412 350 C 478 364, 542 358, 598 312"
+        fill="none" stroke="#B68E68" stroke-width="1.15"/>
+  <path d="M 44 372 C 106 416, 176 416, 250 390 C 290 376, 312 312, 326 300 C 340 312, 368 368, 418 374 C 484 382, 546 372, 606 330"
+        fill="none" stroke="#B68E68" stroke-width="1.15"/>
+  <path d="M 40 414 C 108 450, 178 448, 254 422 C 292 408, 312 348, 326 336 C 340 348, 370 394, 424 398 C 490 402, 552 388, 610 348"
+        fill="none" stroke="#B68E68" stroke-width="1.15"/>
+  <path d="M 40 456 C 114 484, 184 480, 260 454 C 294 442, 314 386, 326 374 C 338 386, 374 422, 432 422 C 496 422, 556 406, 612 368"
+        fill="none" stroke="#B68E68" stroke-width="1.15"/>
+
+  <!-- Master contour 125 m (thick bistre) -->
+  <path d="M 74 498 C 142 504, 204 498, 268 480 C 298 470, 314 426, 326 414 C 338 426, 380 454, 444 452 C 508 450, 566 432, 614 394"
+        fill="none" stroke="#8C5F38" stroke-width="2.4"/>
+
+  <!-- Altitude numbers oriented uphill on master contours -->
+  <g class="sans" font-size="11" font-weight="700" fill="#6B4423">
+    <rect x="311" y="82" width="30" height="14" rx="3" fill="#FAF6EA"/>
+    <text x="326" y="93" text-anchor="middle">175</text>
+    <rect x="206" y="324" width="30" height="14" rx="3" fill="#FAF6EA"/>
+    <text x="221" y="335" text-anchor="middle">150</text>
+    <rect x="446" y="445" width="30" height="14" rx="3" fill="#FAF6EA"/>
+    <text x="461" y="456" text-anchor="middle">125</text>
+  </g>
+
+  <!-- WATERSHED DIVIDE (LIGNE DE PARTAGE DES EAUX) dashed terracotta -->
+  <path d="M 326 480 C 242 440, 152 380, 146 276 C 142 184, 198 104, 326 92 C 454 104, 512 186, 504 280 C 496 382, 408 442, 326 480 Z"
+        fill="none" stroke="#A63F2B" stroke-width="2.6" stroke-dasharray="8 5"/>
+
+  <!-- THALWEG STREAM FLOWING DOWNHILL (BLUE) + PERPENDICULAR RUNOFF ARROWS -->
+  <path d="M 326 146 L 326 472" fill="none" stroke="#3B5F7A" stroke-width="3.2" marker-end="url(#arr-slate)"/>
+  <!-- Perpendicular runoff lines from ridges into thalweg -->
+  <path d="M 218 232 Q 272 260 318 286" fill="none" stroke="#3B5F7A" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-slate)"/>
+  <path d="M 434 232 Q 380 260 334 286" fill="none" stroke="#3B5F7A" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-slate)"/>
+  <path d="M 218 358 Q 270 384 318 408" fill="none" stroke="#3B5F7A" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-slate)"/>
+
+  <!-- Highlighted V-rule indicators -->
+  <!-- V pointing UPHILL in thalweg -->
+  <path d="M 304 260 L 326 232 L 348 260" fill="none" stroke="#25435A" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- U/V pointing DOWNHILL on left ridge -->
+  <path d="M 118 314 L 154 342 L 188 318" fill="none" stroke="#A63F2B" stroke-width="3.2" stroke-linejoin="round"/>
+
+  <!-- Exutoire / Mare pond at bottom of thalweg -->
+  <ellipse cx="326" cy="486" rx="48" ry="14" fill="#4D7E9E" stroke="#25435A" stroke-width="1.8"/>
+  <text x="326" y="490" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#FFF">Exutoire (mare)</text>
+
+  <!-- Map spatial callouts -->
+  <rect x="36" y="58" width="166" height="44" rx="6" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.3"/>
+  <text x="119" y="75" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#25435A">V vers l'AMONT = Thalweg</text>
+  <text x="119" y="92" text-anchor="middle" class="sans" font-size="10.4" fill="#25435A">Eau &amp; air froid s'y concentrent</text>
+  <polyline points="202,80 282,190 318,236" fill="none" stroke="#3B5F7A" stroke-width="1.5"/>
+
+  <rect x="424" y="58" width="184" height="44" rx="6" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.3"/>
+  <text x="516" y="75" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#7D2919">Ligne de partage des eaux</text>
+  <text x="516" y="92" text-anchor="middle" class="sans" font-size="10.4" fill="#7D2919">Suit les crêtes → bassin versant</text>
+  <line x1="470" y1="102" x2="454" y2="146" stroke="#A63F2B" stroke-width="1.5"/>
+
+  <rect x="36" y="392" width="140" height="44" rx="6" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.2"/>
+  <text x="106" y="409" text-anchor="middle" class="serif" font-size="12" font-weight="700" fill="#7D2919">V vers l'AVAL = Crête</text>
+  <text x="106" y="425" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">Les eaux divergent</text>
+  <line x1="126" y1="392" x2="152" y2="346" stroke="#A63F2B" stroke-width="1.4"/>
+
+  <rect x="466" y="370" width="144" height="42" rx="6" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="538" y="387" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7A4F10">Courbes serrées</text>
+  <text x="538" y="402" text-anchor="middle" class="sans" font-size="10.4" fill="#5D4F42">= pente raide !</text>
+
+  <rect x="36" y="198" width="114" height="40" rx="6" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.1"/>
+  <text x="93" y="214" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#26482B">Courbes espacées</text>
+  <text x="93" y="229" text-anchor="middle" class="sans" font-size="10" fill="#2F5938">= pente douce</text>
+
+  <!-- Map legend footer -->
+  <rect x="28" y="516" width="590" height="44" rx="7" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.2"/>
+  <text x="323" y="534" text-anchor="middle" class="sans" font-size="11.2" fill="#2D241C"><tspan font-weight="700">IGN 1:25 000 :</tspan> 1 cm = <tspan font-weight="700" fill="#26482B">250 m</tspan> · Courbe maîtresse = <tspan font-weight="700" fill="#7A4F10">25 m</tspan> (haut des chiffres vers l'amont)</text>
+  <text x="323" y="551" text-anchor="middle" class="sans" font-size="10.8" fill="#25435A"><tspan font-weight="700">Ruissellement orage :</tspan> V (L) = Surface (m²) × Pluie (mm) × C (0,10 prairie · 0,35 argile) → prévoir trop-plein enherbé</text>
+
+  <!-- ======================================================================= -->
+  <!-- TOP-RIGHT PANEL: TRIANGLE CALCUL PENTE % VS DEGRÉS & APTITUDE           -->
+  <!-- ======================================================================= -->
+  <rect x="646" y="14" width="480" height="270" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="664" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">2. Calcul de pente (% ≠ degrés) &amp; aptitude agronomique</text>
+
+  <!-- Right-angle slope triangle graphic (x=668..868 so Δh = 30 m clears Formula box at x=944!) -->
+  <polygon points="668,174 868,174 868,90" fill="#EDF3EC" stroke="#2F5938" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Right angle square -->
+  <polyline points="854,174 854,160 868,160" fill="none" stroke="#2F5938" stroke-width="1.4"/>
+  <!-- Angle arc α -->
+  <path d="M 726 174 A 58 58 0 0 0 721 153" fill="none" stroke="#A63F2B" stroke-width="2.2"/>
+  <text x="738" y="167" class="sans" font-size="11.2" font-weight="700" fill="#7D2919">α = 2,9°</text>
+  <!-- Labels on triangle sides -->
+  <text x="774" y="192" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#2D241C">Distance horizontale D = 600 m (2,4 cm)</text>
+  <text x="875" y="128" class="sans" font-size="11.2" font-weight="700" fill="#26482B">Δh = 30 m</text>
+  <text x="875" y="143" class="sans" font-size="10.2" fill="#5D4F42">(6 × 5 m)</text>
+  <text x="758" y="120" transform="rotate(-22.5 758 120)" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#25435A">Pente = 5,0 %</text>
+
+  <!-- Formula box right of triangle -->
+  <rect x="944" y="54" width="168" height="108" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="1028" y="75" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7A4F10">Formule exacte</text>
+  <text x="1028" y="96" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#2D241C">Pente % = (Δh / D) × 100</text>
+  <text x="1028" y="114" text-anchor="middle" class="sans" font-size="11" fill="#26482B">(30 / 600) × 100 = 5,0 %</text>
+  <line x1="956" y1="124" x2="1100" y2="124" stroke="#DFC9A0"/>
+  <text x="1028" y="140" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#7D2919">Repère : 100 % = 45°</text>
+  <text x="1028" y="154" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">(jamais un mur à 90° !)</text>
+
+  <!-- Slope agronomic aptitude bar (5 classes) -->
+  <text x="664" y="216" class="sans" font-size="11.2" font-weight="700" fill="#5D4F42">Aptitude agronomique des pentes :</text>
+  <g transform="translate(664,224)">
+    <rect x="0" y="0" width="76" height="46" rx="5" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.1"/>
+    <text x="38" y="18" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#25435A">&lt; 2 %</text>
+    <text x="38" y="34" text-anchor="middle" class="sans" font-size="9.6" fill="#2D241C">Planches</text>
+    <text x="38" y="43" text-anchor="middle" class="sans" font-size="9.2" fill="#5D4F42">bombées</text>
+
+    <rect x="82" y="0" width="94" height="46" rx="5" fill="#2F5938"/>
+    <text x="129" y="18" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF">2–5 % ★</text>
+    <text x="129" y="33" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#E3EFE4">Maraîchage</text>
+    <text x="129" y="43" text-anchor="middle" class="sans" font-size="9.2" fill="#E3EFE4">serres · drainé</text>
+
+    <rect x="182" y="0" width="94" height="46" rx="5" fill="#B67A22"/>
+    <text x="229" y="18" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF">5–10 %</text>
+    <text x="229" y="33" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#FFF">Baissières</text>
+    <text x="229" y="43" text-anchor="middle" class="sans" font-size="9.2" fill="#FAF0D9">keyline · verger</text>
+
+    <rect x="282" y="0" width="84" height="46" rx="5" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.1"/>
+    <text x="324" y="18" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#7A4F10">10–25 %</text>
+    <text x="324" y="33" text-anchor="middle" class="sans" font-size="9.6" fill="#2D241C">Terrasses</text>
+    <text x="324" y="43" text-anchor="middle" class="sans" font-size="9.2" fill="#5D4F42">pâture ovins</text>
+
+    <rect x="372" y="0" width="76" height="46" rx="5" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.1"/>
+    <text x="410" y="18" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#7D2919">&gt; 25 %</text>
+    <text x="410" y="33" text-anchor="middle" class="sans" font-size="9.6" font-weight="700" fill="#7D2919">Forêt</text>
+    <text x="410" y="43" text-anchor="middle" class="sans" font-size="9.2" fill="#5D4F42">trognes</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM-RIGHT PANEL: BOUSSOLE, AZIMUT & DÉCLINAISON MAGNÉTIQUE           -->
+  <!-- ======================================================================= -->
+  <rect x="646" y="298" width="480" height="274" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="664" y="322" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">3. Azimut carte vs terrain &amp; déclinaison magnétique</text>
+
+  <!-- Compass dial diagram (center cx=768, cy=442, R=86) -->
+  <g transform="translate(768,442)">
+    <!-- Transparent baseplate tilted toward Azimut 120° -->
+    <g transform="rotate(30)">
+      <rect x="-104" y="-34" width="208" height="68" rx="8" fill="#E7EFF4" fill-opacity="0.45" stroke="#3B5F7A" stroke-width="1.5"/>
+      <!-- Direction of travel arrow toward B -->
+      <line x1="60" y1="0" x2="100" y2="0" stroke="#A63F2B" stroke-width="2.8" marker-end="url(#arr-terra)"/>
+    </g>
+    <!-- Graduated compass housing circle -->
+    <circle cx="0" cy="0" r="66" fill="#FFFDF8" stroke="#2D241C" stroke-width="2"/>
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#D5CAB7" stroke-width="1" stroke-dasharray="3 3"/>
+    <!-- Meridian parallel lines aligned on Ng (vertical) -->
+    <line x1="-22" y1="-50" x2="-22" y2="50" stroke="#C5B9A5" stroke-width="1"/>
+    <line x1="22" y1="-50" x2="22" y2="50" stroke="#C5B9A5" stroke-width="1"/>
+
+    <!-- TRUE NORTH Ng (straight up 0°) -->
+    <line x1="0" y1="0" x2="0" y2="-92" stroke="#2D241C" stroke-width="2" marker-end="url(#arr-ink)"/>
+    <text x="-12" y="-82" text-anchor="end" class="sans" font-size="11.5" font-weight="700" fill="#2D241C">Ng (0°)</text>
+
+    <!-- MAGNETIC NORTH Nm shifted EAST (exaggerated ~18° visually for crisp clarity, labeled +1° à +3° Est) -->
+    <line x1="0" y1="0" x2="28" y2="-88" stroke="#A63F2B" stroke-width="2" stroke-dasharray="5 3"/>
+    <text x="34" y="-82" class="sans" font-size="11.2" font-weight="700" fill="#A63F2B">Nm (+Est)</text>
+    <!-- Declination angle arc between Ng and Nm -->
+    <path d="M 0 -52 A 52 52 0 0 1 16 -49" fill="none" stroke="#B67A22" stroke-width="3"/>
+
+    <!-- Compass needle pointing along Nm -->
+    <g transform="rotate(17.5)">
+      <polygon points="0,-48 -6,0 6,0" fill="#A63F2B"/>
+      <polygon points="0,48 -6,0 6,0" fill="#DCE2E6" stroke="#2D241C" stroke-width="1"/>
+      <circle cx="0" cy="0" r="3.5" fill="#2D241C"/>
+    </g>
+
+    <!-- Target azimuth vector B at 120° (30° below horizontal right) -->
+    <line x1="0" y1="0" x2="88" y2="50" stroke="#2F5938" stroke-width="2.4" marker-end="url(#arr-green)"/>
+    <!-- Azimuth angle arc (0° -> 120°) -->
+    <path d="M 0 -36 A 36 36 0 0 1 31 18" fill="none" stroke="#2F5938" stroke-width="2.4"/>
+    <text x="32" y="-16" class="sans" font-size="10.8" font-weight="700" fill="#26482B">120°</text>
+    <text x="95" y="59" class="serif" font-size="13" font-weight="700" fill="#26482B">B</text>
+
+    <!-- Cardinal markers -->
+    <text x="0" y="62" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#5D4F42">180° S</text>
+    <text x="-59" y="4" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#5D4F42">O</text>
+    <text x="59" y="4" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#5D4F42">E</text>
+  </g>
+
+  <!-- Right conversion & declination guide inside Panel 3 -->
+  <rect x="892" y="340" width="220" height="72" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="1002" y="359" text-anchor="middle" class="serif" font-size="12.8" font-weight="700" fill="#7A4F10">Déclinaison (France 2025–27)</text>
+  <text x="1002" y="376" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#2D241C">+1° Est (Ouest) → +3° Est (Est)</text>
+  <text x="1002" y="393" text-anchor="middle" class="sans" font-size="10.4" fill="#7D2919">L'oublier à 3° = 52 m d'écart / km !</text>
+  <text x="1002" y="406" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Dérive ≈ +0,15 à +0,20°/an Est</text>
+
+  <rect x="892" y="422" width="220" height="76" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="1002" y="440" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#26482B">Carte → Terrain (suivre)</text>
+  <text x="1002" y="458" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2D241C">Az. mag = Az. carte − Décl.</text>
+  <text x="1002" y="475" text-anchor="middle" class="sans" font-size="10.8" fill="#2F5938">Ex. 120° − (+2° Est) = <tspan font-weight="700">118°</tspan></text>
+  <text x="1002" y="490" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">Aligner aiguille rouge dans le « garage »</text>
+
+  <rect x="892" y="508" width="220" height="50" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.2"/>
+  <text x="1002" y="526" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">⚠ Piège fer / smartphone (3–5 m)</text>
+  <text x="1002" y="542" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C">Dévie l'aiguille de 15° à 90° !</text>
+  <text x="1002" y="553" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">Triangulation : 2–3 amers + contre-azimut ±180°</text>
+</svg>
+</body>
+</html>

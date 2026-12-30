@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 14.5 — Maraîchage tropical, jardins créoles & Outre-mer"
+intro = "Huit questions pratiques sur les sols ferrallitiques et andosols, le biochar pré-chargé, les saisons carême/hivernage, l'architecture du jardin créole, la détoxification du manioc amer, la chlordécone et la prophylaxie tropicale."
+
+[[questions]]
+id = "trop-q1"
+kind = "choice"
+image = "jardin-creole-tropical-cultures.webp"
+prompt = "En observant cette planche du jardin créole multi-strates (bananier, papayer, igname, manioc, taro, gombo et christophine), quel double avantage physique majeur offre cette architecture étagée sous les tropiques ?"
+options = [
+  "Permettre un labour profond annuel entre les rangs et chauffer le sol nu à 50 °C",
+  "Casser l'énergie cinétique des pluies tropicales (zéro battance), abaisser la température du sol de 4 à 6 °C, valoriser la lumière sur 5 strates et assurer des récoltes 365 jours par an",
+  "Remplacer totalement le besoin de matière organique par des engrais minéraux solubles",
+  "Empêcher la pollinisation des légumes-fruits par les insectes"
+]
+correct_index = 1
+explanation = "Le jardin créole imite la forêt tropicale : sa canopée filtrante et son paillis vivant protègent la terre contre l'érosion et la surchauffe tout en superposant fruits, lianes, racines vivrières et brèdes sur une petite surface."
+
+[[questions]]
+id = "trop-q2"
+kind = "choice"
+prompt = "Pourquoi un sol ferrallitique (ferralsol/oxisol à argile kaolinite 1:1) perd-il très vite sa fertilité lorsqu'on le laboure et le laisse nu sous climat tropical humide, et quelle est la meilleure parade durable ?"
+options = [
+  "Il devient trop calcaire ; il faut l'acidifier au soufre chaque mois",
+  "Sa CEC minérale est très faible et la matière organique minéralise 3 à 4× plus vite : il faut combiner couverture vivante, paillis permanent épais et biochar pré-chargé au compost (1–2 kg/m²) pour reconstruire la CEC",
+  "Les vers de terre détruisent l'argile ; il faut stériliser le sol à la vapeur",
+  "Les argiles 1:1 retiennent trop d'eau ; il faut enfouir du sable pur"
+]
+correct_index = 1
+explanation = "Sur kaolinite (argile 1:1), 80 à 90 % de la CEC utile repose sur la matière organique, qui disparaît 3 à 4× plus vite à 26–30 °C. Paillis continu, engrais verts tropicaux et biochar pré-chargé recréent durablement le réservoir nutritif."
+
+[[questions]]
+id = "trop-q3"
+kind = "choice"
+prompt = "En plaine tropicale (ex. littoral des Antilles), comment faut-il répartir ses cultures entre le carême (saison sèche fraîche) et l'hivernage (saison des pluies chaude) ?"
+options = [
+  "Installer les laitues et tomates tempérées en plein hivernage sans abri, et les ignames uniquement en carême sec",
+  "Réserver le carême (nuits plus douces, moins de maladies) aux légumes tempérés fins avec paillis clair et ombrière 30–40 %, et l'hivernage aux vivriers tropicaux sur billons drainants de 25–30 cm (ou sous abri parapluie ouvert)",
+  "Arrêter toute culture pendant 6 mois chaque année",
+  "Fermer hermétiquement une serre vitrée européenne pendant l'hivernage"
+]
+correct_index = 1
+explanation = "Le carême offre des nuits plus fraîches et moins de pression bactérienne pour les légumes tempérés ; l'hivernage impose drainage sur billons (25–30 cm), cultures vivrières résilientes (igname, manioc, taro, gombo) et abris parapluie ouverts sur les 4 côtés."
+
+[[questions]]
+id = "trop-q4"
+kind = "choice"
+prompt = "Quelle préparation est ABSOLUMENT obligatoire avant de consommer du manioc amer (Manihot esculenta riche en linamarine), afin d'éviter une intoxication mortelle à l'acide cyanhydrique (HCN) ?"
+options = [
+  "Un simple lavage à l'eau froide suivi d'une dégustation crue en salade",
+  "Une cuisson rapide à l'eau bouillante pendant 10 minutes avec la peau",
+  "Épluchage intégral, râpage fin (libérant la linamarase), fermentation lactique et/ou pressage énergique (couleuvre/matapi) puis séchage et cuisson/grillage complet (> 100 °C)",
+  "Un trempage de 15 minutes dans du vinaigre blanc sans cuisson"
+]
+correct_index = 2
+explanation = "Une simple cuisson à l'eau ne suffit pas sur le manioc amer ! Seule la chaîne complète (épluchage intégral → râpage fin → fermentation/pressage évacuant le jus → séchage et grillage/cuisson > 100 °C) hydrolyse la linamarine et volatilise totalement le HCN."
+
+[[questions]]
+id = "trop-q5"
+kind = "choice"
+prompt = "En Guadeloupe ou en Martinique sur une ancienne zone bananière potentiellement contaminée par la chlordécone, quelle est la conduite sanitaire exacte recommandée ?"
+options = [
+  "Planter librement ignames, dachines et patates douces en pleine terre car les racines n'absorbent pas la chlordécone",
+  "Demander d'abord une analyse de sol gratuite via le dispositif JAFA ; sur parcelle polluée, proscrire les racines/tubercules en pleine terre (les cultiver hors-sol en substrat sain) et privilégier les fruits et légumes aériens",
+  "Ajouter de la chaux vive pour détruire la chlordécone en deux semaines",
+  "Arracher tous les arbres fruitiers (manguiers, avocatiers, bananiers) car leurs fruits concentrent le plus la molécule"
+]
+correct_index = 1
+explanation = "La chlordécone persiste des siècles dans les andosols volcaniques et se transfère fortement aux racines/tubercules en contact avec la terre, très peu aux fruits aériens. L'analyse gratuite JAFA guide le passage des tubercules en bacs hors-sol sains."
+
+[[questions]]
+id = "trop-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Sur un sol ferrallitique pauvre, il faut incorporer du biochar sec brut directement dans le sillon de semis sans jamais le mélanger au préalable avec du compost ou du purin."
+answer = false
+explanation = "Faux ! Le biochar sec brut possède une microporosité très avide qui piège temporairement l'azote disponible et provoque une faim d'azote la première saison. Il doit impérativement être pré-chargé 2 à 4 semaines dans du compost actif, du fumier ou du purin dilué."
+
+[[questions]]
+id = "trop-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Le test du verre d'eau (apparition de fins filaments blancs laiteux s'écoulant d'un tronçon de tige coupée) permet de diagnostiquer le flétrissement bactérien (Ralstonia solanacearum), contre lequel le greffage sur Solanum torvum et les rotations longues sont des parades majeures."
+answer = true
+explanation = "Vrai ! L'exsudat bactérien blanchâtre en filet dans l'eau claire confirme Ralstonia solanacearum. Sans traitement curatif possible, on arrache hors compost, on pratique des rotations de 3–4 ans (avec crotalaire/graminées) et on greffe tomates et aubergines sur Solanum torvum."
+
+[[questions]]
+id = "trop-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique les 4 étapes obligatoires de détoxification traditionnelle du manioc amer (linamarine → HCN) :"
+steps = [
+  "Éplucher intégralement les racines en retirant l'écorce externe et la couche interne très concentrée en linamarine",
+  "Râper finement toute la pulpe pour briser les cellules et mettre en contact la linamarine avec l'enzyme linamarase",
+  "Laisser fermenter (24–72 h) et/ou presser énergiquement la pulpe (couleuvre / matapi) pour évacuer le jus toxique",
+  "Sécher puis cuire / griller complètement la farine sur platine chaude (> 100 °C) afin de volatiliser les derniers résidus de HCN"
+]
+explanation = "Épluchage intégral → râpage fin (hydrolyse enzymatique) → fermentation/pressage (extraction du jus) → séchage et grillage > 100 °C (volatilisation finale du HCN) !"

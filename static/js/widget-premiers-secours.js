@@ -129,7 +129,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Premiers secours ruraux • Chapitre 31.3</p>
+          <p class="lab-kicker">Premiers secours ruraux • Chapitre 35.3</p>
           <h3>Composez votre trousse sur mesure &amp; testez les 5 réflexes vitaux</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">

@@ -1,4 +1,4 @@
-Travailler le bois à la main et le métal à froid offre une liberté d'atelier incomparable : pas de vacarme assourdissant, pas de nuage de poussières ultrafines cancérogènes, aucun besoin de triphasé — et pourtant la capacité d'ajuster une porte de grange, de tailler une mortaise au dixième de millimètre ou d'usiner une patte métallique taraudée sans poste à souder. En prolongement du travail du bois vert ([Ch. 28.2](/cours/bois-vert-outils-manches-forge)), de la petite charpente ([Ch. 30.3](/cours/menuiserie-petite-charpente-toiture)) et de la mécanique générale ([Ch. 30.4](/cours/mecanique-legere-moteurs-velo-soudure)), ce chapitre pose les deux piliers de l'autonomie d'atelier : **maîtriser le tranchant manuel dans le bois** et **usiner proprement le métal à froid**.
+Travailler le bois à la main et le métal à froid offre une liberté d'atelier incomparable : pas de vacarme assourdissant, pas de nuage de poussières ultrafines cancérogènes, aucun besoin de triphasé — et pourtant la capacité d'ajuster une porte de grange, de tailler une mortaise au dixième de millimètre ou d'usiner une patte métallique taraudée sans poste à souder. En prolongement du travail du bois vert ([Ch. 30.2](/cours/bois-vert-outils-manches-forge)), de la petite charpente ([Ch. 34.4](/cours/menuiserie-petite-charpente-toiture)) et de la mécanique générale ([Ch. 34.5](/cours/mecanique-legere-moteurs-velo-soudure)), ce chapitre pose les deux piliers de l'autonomie d'atelier : **maîtriser le tranchant manuel dans le bois** et **usiner proprement le métal à froid**.
 
 {{figure:atelier-bois-rabot-metal-taraudage.webp|Planche 1 — Établi manuel d'atelier : rabot métallique n° 4, ciseaux à bois sur pierre à eau, scie japonaise, étau de mécanicien, tarauds et rivets pop|Illustration naturaliste d'un établi manuel bois et métal avec rabot métallique n° 4, ciseaux à bois sur pierre à eau, scie japonaise ryoba, étau de mécanicien, jeu de tarauds ISO et pince à rivets pop}}
 
@@ -54,7 +54,7 @@ Observez le chant de la planche : poussez le rabot **dans le sens où les fibres
 
 ## 3. Travail du métal à froid : traçage, sciage & perçage maîtrisé
 
-Réparer un gond, fabriquer une patte de serre ou tarauder un support ([Ch. 30.4](/cours/mecanique-legere-moteurs-velo-soudure)) se fait très proprement **à froid**, sur un coin d'établi dédié (séparé du bois) :
+Réparer un gond, fabriquer une patte de serre ou tarauder un support ([Ch. 34.5](/cours/mecanique-legere-moteurs-velo-soudure)) se fait très proprement **à froid**, sur un coin d'établi dédié (séparé du bois) :
 - **Étau de mécanicien** en fonte ou acier forgé (`100–125 mm`), équipé de **mors doux** en aluminium ou en cuivre ;
 - **Scie à métaux bimétal** respectant la **règle des 3 dents minimum** en prise (**18 TPI** — dents par pouce — pour une barre pleine `≥ 4 mm`, **24 TPI** pour des profilés de `2–4 mm`, **32 TPI** pour une tôle ou un tube `< 2 mm`) ;
 - **Limes emmanchées**, nettoyées régulièrement à la carde.

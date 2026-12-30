@@ -236,7 +236,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Milieux spécialisés • Chapitre 18.5</p>
+        <p class="lab-kicker">Milieux spécialisés • Chapitre 14.4</p>
         <h3>Planificateur Potager Littoral &amp; Bassin comestible sécurisé</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

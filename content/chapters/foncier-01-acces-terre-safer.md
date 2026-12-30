@@ -8,7 +8,7 @@ En France métropolitaine, le prix moyen des terres et prés libres (hors vignob
 
 Pour éviter cette disparition des terres nourricières, le **Code rural et de la pêche maritime (CRPM)** repose sur trois garde-fous complémentaires :
 
-- **Le zonage d'urbanisme (PLU)** : les zones agricoles (A) et naturelles (N) interdisent par principe la construction résidentielle ordinaire ([Ch. 29.3](/cours/reglementations-habitat-urbanisme)).
+- **Le zonage d'urbanisme (PLU)** : les zones agricoles (A) et naturelles (N) interdisent par principe la construction résidentielle ordinaire ([Ch. 33.2](/cours/reglementations-habitat-urbanisme)).
 - **Le contrôle des structures** : exploiter des terres au-delà d'un seuil régional (ou sans diplôme agricole dans certains cas) nécessite une autorisation préfectorale d'exploiter pour empêcher la concentration excessive des fermes.
 - **La SAFER et le statut du fermage** : deux outils majeurs que tout futur acquéreur ou locataire doit maîtriser sur le bout des doigts.
 
@@ -28,7 +28,7 @@ Dès qu'un propriétaire vend un terrain agricole (ou un bien bâti à vocation 
 Plutôt que de subir la SAFER, il est vivement conseillé d'aller la rencontrer **avant même d'avoir trouvé votre terrain** ! Lorsque la SAFER acquiert un bien (par préemption ou achat amiable), elle publie un **appel à candidatures** (affichage 15 jours en mairie et sur son site internet). Un comité technique composé d'agriculteurs, de représentants de l'État et de collectivités choisit ensuite le repreneur selon des critères précis :
 
 1. **Priorité à l'installation** d'un porteur de projet agricole viable (en particulier les Jeunes Agriculteurs ou les projets structurés avec parcours à l'installation, diplôme agricole BPREA ou expérience validée).
-2. **Cohérence économique et agroécologique** : un projet maraîcher diversifié en agriculture biologique, chiffré et réaliste ([Ch. 21.5](/cours/installer-microferme-economie)), pèse infiniment plus lourd qu'un projet flou de « terrain de loisir ».
+2. **Cohérence économique et agroécologique** : un projet maraîcher diversifié en agriculture biologique, chiffré et réaliste ([Ch. 26.3](/cours/installer-microferme-economie)), pèse infiniment plus lourd qu'un projet flou de « terrain de loisir ».
 3. **Confortation d'une ferme voisine** : si votre dossier est solide, il peut rivaliser face à un agrandissement voisin, surtout si la collectivité soutient l'alimentation locale.
 
 :::terrain Conseil de terrain : préparer son « dossier foncier » en amont
@@ -84,7 +84,7 @@ Une terre bon marché qui manque d'eau en juillet, repose sur 15 cm de cailloux 
 
 {{schema:parcours-acces-foncier-safer}}
 
-1. **Zonage PLU et certificat d'urbanisme opérationnel (CUb)** : vérifiez la zone exacte (A, N, U, AU) sur le Géoportail de l'urbanisme et demandez un **CUb** (en condition suspensive d'achat) pour savoir quels abris agricoles, serres ou raccordements sont légalement admis ([Ch. 29.3](/cours/reglementations-habitat-urbanisme)).
+1. **Zonage PLU et certificat d'urbanisme opérationnel (CUb)** : vérifiez la zone exacte (A, N, U, AU) sur le Géoportail de l'urbanisme et demandez un **CUb** (en condition suspensive d'achat) pour savoir quels abris agricoles, serres ou raccordements sont légalement admis ([Ch. 33.2](/cours/reglementations-habitat-urbanisme)).
 2. **Accès et servitude de passage** : la parcelle touche-t-elle une voie publique ou un chemin rural carrossable ? Si vous devez traverser la parcelle d'un voisin, une simple « tolérance orale » ne vaut rien : exigez une **servitude de passage notariée** (largeur suffisante pour un utilitaire ou une livraison de compost, avec droit de passage des réseaux si besoin).
 3. **Eau, forage et droit d'eau** : en maraîchage, **pas d'eau l'été = pas de récolte**. Vérifiez le débit réel au mois d'août (un puits plein en mars peut être sec en juillet !), la présence d'un réseau d'irrigation collectif (**ASA**, borne sous pression, coût au m³), la déclaration légale d'un forage existant, ou l'autorisation de prélèvement si un cours d'eau longe la parcelle. Faites analyser la potabilité, la salinité et la dureté calcaire si vous prévoyez le lavage et la transformation.
 4. **Sondage du sol à la tarière (60–80 cm)** : plantez une **tarière à main** (ou creusez 3 à 4 fosses à la bêche) en haut, au milieu et en bas de parcelle ([Ch. 1.2](/cours/le-sol-vivant)). Vérifiez la **profondeur utile** (idéalement ≥ 40–50 cm sans dalle rocheuse), la **texture** (limon, argile, sable), la présence d'une semelle de labour compacte, et guettez les **taches rouille ou gris-bleu** caractéristiques de l'hydromorphie (asphyxie hivernale par eau stagnante).

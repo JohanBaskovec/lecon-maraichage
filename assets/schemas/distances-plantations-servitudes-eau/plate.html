@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1180px; height: 590px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1180px; height: 590px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1180" data-height="590">
+<svg viewBox="0 0 1180 590" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <pattern id="red-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#A63F2B" stroke-width="1.6" opacity="0.28"/>
+    </pattern>
+    <pattern id="soil-pat" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r="1.1" fill="#7D6246" opacity="0.4"/>
+      <circle cx="13" cy="12" r="1.3" fill="#6E553B" opacity="0.35"/>
+      <line x1="2" y1="14" x2="7" y2="14" stroke="#8C7154" stroke-width="0.8" opacity="0.35"/>
+    </pattern>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2D241C"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+  </defs>
+
+  <rect width="1180" height="590" fill="url(#paper-bg)"/>
+
+  <!-- ==================== TOP MAIN SCALED CROSS-SECTION: ART. 671–673 ==================== -->
+  <rect x="14" y="14" width="1152" height="368" rx="12" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.4"/>
+
+  <!-- Scale: x=450 is 0,00 m (Limite séparative). 1,00 m = 175 px -> 0,50 m = 537.5, 2,00 m = 800, 3,50 m = 1062.5 -->
+  <!-- Ground level y=268. Height scale: 2,00 m = 110 px -> y=158 is +2,00 m -->
+
+  <!-- Zone backgrounds above ground -->
+  <!-- Neighbor side (left of x=450) -->
+  <rect x="28" y="34" width="422" height="234" fill="#F4EFE5" fill-opacity="0.55"/>
+  <!-- 0 - 0.50 m forbidden zone (x=450..537.5) -->
+  <rect x="450" y="34" width="87.5" height="234" fill="url(#red-hatch)"/>
+  <!-- 0.50 - 2.00 m max 2m height zone (x=537.5..800) -->
+  <rect x="537.5" y="158" width="262.5" height="110" fill="#FBF2DE" fill-opacity="0.72"/>
+  <!-- > 2.00 m free height zone (x=800..1152) -->
+  <rect x="800" y="34" width="352" height="234" fill="#EAF3EB" fill-opacity="0.55"/>
+
+  <!-- Horizontal 2,00 m ceiling reference line -->
+  <line x1="537.5" y1="158" x2="800" y2="158" stroke="#B67A22" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="450" y1="158" x2="537.5" y2="158" stroke="#C4B69F" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- Soil strata below ground (y=268..334) -->
+  <rect x="28" y="268" width="1124" height="66" fill="#DFCEB4"/>
+  <rect x="28" y="268" width="1124" height="66" fill="url(#soil-pat)"/>
+  <line x1="28" y1="268" x2="1152" y2="268" stroke="#4D3A29" stroke-width="2.4"/>
+
+  <!-- Vertical boundary line (Limite séparative x=450) -->
+  <line x1="450" y1="24" x2="450" y2="334" stroke="#A63F2B" stroke-width="2.4" stroke-dasharray="8 4"/>
+  <!-- Surveyor marker (Borne géomètre OGE) -->
+  <polygon points="438,268 441,250 459,250 462,268" fill="#E9E2D4" stroke="#2D241C" stroke-width="1.6"/>
+  <rect x="441" y="268" width="18" height="20" fill="#CFC4B0" stroke="#2D241C" stroke-width="1.3"/>
+  <circle cx="450" cy="257" r="3" fill="#A63F2B"/>
+
+  <!-- Zone header pills -->
+  <rect x="38" y="26" width="186" height="26" rx="6" fill="#EFEAE0" stroke="#8C7A64" stroke-width="1.1"/>
+  <text x="131" y="43" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#2D241C">FONDS VOISIN</text>
+
+  <rect x="358" y="26" width="184" height="26" rx="6" fill="#A63F2B"/>
+  <text x="450" y="43" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#FFFDF8">LIMITE · Borne OGE (art. 646)</text>
+
+  <rect x="974" y="26" width="170" height="26" rx="6" fill="#2F5938"/>
+  <text x="1059" y="43" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#FFFDF8">VOTRE PARCELLE</text>
+
+  <!-- Shrub / hedge at x=650 (1,15 m from boundary), height <= 2,00 m -->
+  <g>
+    <!-- Trunk & roots -->
+    <rect x="644" y="220" width="12" height="48" rx="2" fill="#6E4E37"/>
+    <path d="M 646 268 Q 630 286 616 292 M 654 268 Q 670 286 686 290 M 650 268 L 650 296" fill="none" stroke="#6E4E37" stroke-width="2"/>
+    <!-- Trimmed flat-top hedge canopy right at H=2,00 m (y=162) -->
+    <path d="M 594 236 C 588 205, 594 170, 610 163 L 690 163 C 706 170, 712 205, 706 236 C 696 246, 604 246, 594 236 Z"
+          fill="#6E9964" stroke="#2F5938" stroke-width="1.6"/>
+    <path d="M 608 178 C 632 172, 668 172, 692 178" fill="none" stroke="#2F5938" stroke-width="1.2" opacity="0.5"/>
+    <!-- Vertical H <= 2,00 m ruler -->
+    <line x1="564" y1="160" x2="564" y2="266" stroke="#B67A22" stroke-width="1.8" marker-start="url(#arr-ink)" marker-end="url(#arr-ink)"/>
+    <rect x="572" y="198" width="90" height="22" rx="4" fill="#FFFDF8" fill-opacity="0.92" stroke="#B67A22" stroke-width="1"/>
+    <text x="617" y="213" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#7A4F10">H ≤ 2,00 m</text>
+  </g>
+
+  <!-- Tall tree at x=870 (2,40 m from boundary, > 2,00 m), height free, with overhanging branch & roots -->
+  <g>
+    <!-- Trunk -->
+    <path d="M 858 268 L 861 146 L 879 146 L 882 268 Z" fill="#6B4C35" stroke="#2D241C" stroke-width="1.3"/>
+    <!-- Tree canopy (> 2 m) -->
+    <path d="M 792 152 C 776 116, 796 62, 848 52 C 888 42, 944 64, 954 112 C 962 150, 934 182, 892 182 C 858 186, 810 180, 792 152 Z"
+          fill="#4A7A50" fill-opacity="0.88" stroke="#214228" stroke-width="1.7"/>
+    <!-- Long overhanging branch reaching left into neighbor's airspace (x=370) -->
+    <path d="M 862 152 C 790 132, 650 116, 450 112 C 415 111, 385 116, 355 126" fill="none" stroke="#6B4C35" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Foliage cluster on overhanging branch over neighbor -->
+    <path d="M 332 126 C 326 106, 354 90, 392 94 C 424 96, 444 108, 438 128 C 428 144, 344 144, 332 126 Z"
+          fill="#5C8E60" fill-opacity="0.88" stroke="#214228" stroke-width="1.4"/>
+    <!-- Falling fruits onto neighbor's ground -->
+    <circle cx="384" cy="146" r="4" fill="#C95A3A"/>
+    <path d="M 384 154 L 384 252" stroke="#B67A22" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="384" cy="263" r="4.5" fill="#C95A3A" stroke="#7D2919" stroke-width="1"/>
+    <circle cx="402" cy="263" r="4.5" fill="#C95A3A" stroke="#7D2919" stroke-width="1"/>
+
+    <!-- Roots spreading underground across x=450 into neighbor's soil -->
+    <g fill="none" stroke="#6B4C35" stroke-width="2.4" stroke-linecap="round">
+      <path d="M 862 268 C 815 288, 690 292, 540 294 C 495 295, 450 296, 396 300"/>
+      <path d="M 870 268 C 845 298, 760 314, 650 314"/>
+      <path d="M 880 268 C 910 292, 950 304, 986 302"/>
+    </g>
+    <!-- Green cut mark right at the boundary on the crossing root -->
+    <circle cx="450" cy="296" r="10" fill="#EAF3EB" stroke="#2F5938" stroke-width="2"/>
+    <path d="M 445 291 L 455 301 M 455 291 L 445 301" stroke="#2F5938" stroke-width="2.2"/>
+  </g>
+
+  <!-- Art. 673 Callout 1: Branches (left top) -->
+  <g transform="translate(36, 68)">
+    <rect x="0" y="0" width="276" height="84" rx="8" fill="#FDF2EE" stroke="#A63F2B" stroke-width="1.5"/>
+    <text x="138" y="20" text-anchor="middle" class="serif" font-size="13.8" font-weight="700" fill="#7D2919">Branches surplombantes (art. 673)</text>
+    <text x="138" y="39" text-anchor="middle" class="sans" font-size="11.6" font-weight="700" fill="#A63F2B">✗ INTERDIT de couper soi-même !</text>
+    <text x="138" y="56" text-anchor="middle" class="sans" font-size="11.2" fill="#2D241C">Exiger l'élagage du voisin (imprescriptible)</text>
+    <text x="138" y="73" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2F5938">✓ Fruits tombés naturellement = au voisin</text>
+  </g>
+  <!-- Global leader line landing squarely on overhanging branch -->
+  <line x1="312" y1="112" x2="352" y2="112" stroke="#A63F2B" stroke-width="1.8"/>
+  <circle cx="352" cy="112" r="4" fill="#A63F2B"/>
+
+  <!-- Art. 673 Callout 2: Roots (left bottom above ground) -->
+  <g transform="translate(36, 174)">
+    <rect x="0" y="0" width="286" height="76" rx="8" fill="#EAF3EB" stroke="#2F5938" stroke-width="1.5"/>
+    <text x="143" y="20" text-anchor="middle" class="serif" font-size="13.8" font-weight="700" fill="#214228">Racines, ronces &amp; brindilles (art. 673)</text>
+    <text x="143" y="39" text-anchor="middle" class="sans" font-size="11.6" font-weight="700" fill="#2F5938">✓ AUTORISÉ de couper soi-même</text>
+    <text x="143" y="56" text-anchor="middle" class="sans" font-size="11.2" fill="#2D241C">exactement jusqu'à la limite séparative</text>
+    <text x="143" y="70" text-anchor="middle" class="sans" font-size="10.4" fill="#5D4F42">(sans pénétrer chez le voisin ni tuer un arbre sain)</text>
+  </g>
+  <!-- Global leader line landing squarely on root cut mark at boundary -->
+  <line x1="322" y1="224" x2="439" y2="294" stroke="#2F5938" stroke-width="1.8" stroke-dasharray="4 3"/>
+
+  <!-- Zone callout boxes (center & right) -->
+  <rect x="456" y="70" width="76" height="78" rx="6" fill="#FFFDF8" fill-opacity="0.93" stroke="#A63F2B" stroke-width="1.2"/>
+  <text x="494" y="88" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#A63F2B">0–0,50 m</text>
+  <text x="494" y="104" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">INTERDIT</text>
+  <text x="494" y="120" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">(sauf espalier</text>
+  <text x="494" y="133" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">sur mur)</text>
+
+  <rect x="556" y="66" width="218" height="74" rx="7" fill="#FFFDF8" fill-opacity="0.95" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="665" y="86" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#7A4F10">Zone 0,50 – 2,00 m (art. 671)</text>
+  <text x="665" y="104" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#2D241C">Hauteur maximale ≤ 2,00 m</text>
+  <text x="665" y="121" text-anchor="middle" class="sans" font-size="10.8" fill="#5D4F42">Mesurée du centre du tronc à la limite</text>
+  <text x="665" y="135" text-anchor="middle" class="sans" font-size="10.4" fill="#5D4F42">(sauf PLU, usage local ou 30 ans)</text>
+
+  <rect x="964" y="70" width="182" height="104" rx="7" fill="#FFFDF8" fill-opacity="0.95" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="1055" y="90" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#214228">Zone &gt; 2,00 m</text>
+  <text x="1055" y="108" text-anchor="middle" class="sans" font-size="11.6" font-weight="700" fill="#2F5938">Hauteur libre (art. 671)</text>
+  <text x="1055" y="126" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C">Fruitiers haute tige,</text>
+  <text x="1055" y="141" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C">noyer, chêne, brise-vent</text>
+  <text x="1055" y="160" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7A4F10">Conseil terrain : 4–6 m</text>
+
+  <!-- Bottom metric scale bar inside top panel (y=342..370) -->
+  <g transform="translate(0, 354)">
+    <line x1="450" y1="0" x2="1135" y2="0" stroke="#2D241C" stroke-width="1.8"/>
+    <!-- Ticks -->
+    <line x1="450" y1="-8" x2="450" y2="8" stroke="#A63F2B" stroke-width="2.2"/>
+    <line x1="537.5" y1="-7" x2="537.5" y2="7" stroke="#A63F2B" stroke-width="1.8"/>
+    <line x1="800" y1="-8" x2="800" y2="8" stroke="#2F5938" stroke-width="2"/>
+    <line x1="870" y1="-6" x2="870" y2="6" stroke="#2F5938" stroke-width="1.5"/>
+    <line x1="1135" y1="-6" x2="1135" y2="6" stroke="#2D241C" stroke-width="1.5"/>
+
+    <text x="450" y="20" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#A63F2B">0,00 m</text>
+    <text x="537.5" y="20" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#A63F2B">0,50 m</text>
+    <text x="800" y="20" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#2F5938">2,00 m</text>
+    <text x="975" y="20" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#214228">&gt; 2,00 m (axe du tronc)</text>
+
+    <text x="220" y="13" text-anchor="middle" class="sans" font-size="10.8" font-style="italic" fill="#5D4F42">Cadastre = fiscal (écart 0,5–3 m) · Seul le PV de bornage OGE fait preuve</text>
+  </g>
+
+  <!-- ==================== BOTTOM-LEFT: RUCHES & ÉCRAN PLEIN (L.211-7) ==================== -->
+  <g transform="translate(14, 396)">
+    <rect x="0" y="0" width="568" height="180" rx="12" fill="#FFFDF8" stroke="#B67A22" stroke-width="1.5"/>
+    <text x="18" y="26" class="serif" font-size="15.5" font-weight="700" fill="#7A4F10">Ruches : dispense de distance derrière écran plein (art. L.211-7)</text>
+
+    <!-- Side profile of screen forcing bees upward -->
+    <line x1="22" y1="146" x2="318" y2="146" stroke="#5A4230" stroke-width="2"/>
+    <!-- Neighbor / path side (left) -->
+    <text x="64" y="164" text-anchor="middle" class="sans" font-size="11" fill="#5D4F42">Voisin / chemin</text>
+    <!-- Solid screen (wall/fence/dense hedge H >= 2,00 m) -->
+    <rect x="136" y="54" width="16" height="92" fill="#8C6239" stroke="#2D241C" stroke-width="1.4"/>
+    <line x1="122" y1="54" x2="122" y2="146" stroke="#B67A22" stroke-width="1.6" marker-start="url(#arr-ink)" marker-end="url(#arr-ink)"/>
+    <text x="115" y="104" text-anchor="end" class="sans" font-size="11.5" font-weight="700" fill="#7A4F10">H ≥ 2,00 m</text>
+    <text x="115" y="118" text-anchor="end" class="sans" font-size="10.2" fill="#5D4F42">Écran plein</text>
+
+    <!-- Dadant hive behind screen -->
+    <g transform="translate(210, 96)">
+      <rect x="0" y="0" width="44" height="8" rx="1" fill="#7E8A94" stroke="#2D241C" stroke-width="1.2"/>
+      <rect x="3" y="8" width="38" height="36" fill="#E6C987" stroke="#2D241C" stroke-width="1.2"/>
+      <rect x="0" y="44" width="44" height="6" fill="#5A4230"/>
+    </g>
+    <!-- Bee flight arc forced above 2 m -->
+    <path d="M 210 132 C 185 118, 174 52, 144 44 C 110 36, 74 44, 42 54" fill="none" stroke="#2F5938" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arr-green)"/>
+    <text x="232" y="164" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#214228">Vol relevé &gt; 2 m ✓</text>
+
+    <!-- Top-down mini plan showing >= 2 m overhang each side -->
+    <g transform="translate(338, 42)">
+      <rect x="0" y="0" width="214" height="122" rx="8" fill="#FBF2DE" stroke="#B67A22" stroke-width="1.2"/>
+      <text x="107" y="18" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7A4F10">Vue de dessus : débord obligatoire</text>
+      <!-- Continuous solid screen bar -->
+      <rect x="20" y="34" width="174" height="9" rx="2" fill="#8C6239" stroke="#2D241C" stroke-width="1"/>
+      <!-- Hive centered behind -->
+      <rect x="88" y="54" width="38" height="22" rx="2" fill="#E6C987" stroke="#2D241C" stroke-width="1.2"/>
+      <text x="107" y="69" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#2D241C">Ruche</text>
+      <!-- 2m overhang brackets -->
+      <line x1="20" y1="64" x2="84" y2="64" stroke="#A63F2B" stroke-width="1.4" marker-start="url(#arr-terra)" marker-end="url(#arr-terra)"/>
+      <text x="52" y="58" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#7D2919">≥ 2 m</text>
+      <line x1="130" y1="64" x2="194" y2="64" stroke="#A63F2B" stroke-width="1.4" marker-start="url(#arr-terra)" marker-end="url(#arr-terra)"/>
+      <text x="162" y="58" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#7D2919">≥ 2 m</text>
+      <text x="107" y="96" text-anchor="middle" class="sans" font-size="10.6" fill="#2D241C">Mur, palissade jointive ou haie dense</text>
+      <text x="107" y="112" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#214228">Déclaration NAPI + RC obligatoires</text>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM-RIGHT: ÉCOULEMENT EAU (ART. 640 & 681) ==================== -->
+  <g transform="translate(598, 396)">
+    <rect x="0" y="0" width="568" height="180" rx="12" fill="#FFFDF8" stroke="#3B5F7A" stroke-width="1.5"/>
+    <text x="18" y="25" class="serif" font-size="15.5" font-weight="700" fill="#244258">Écoulement naturel des eaux &amp; servitudes (art. 640 &amp; 681)</text>
+
+    <!-- Sloped terrain cross-section -->
+    <path d="M 22 86 L 260 116 L 546 144 L 546 168 L 22 168 Z" fill="#DFCEB4" stroke="#5A4230" stroke-width="1.5"/>
+    <!-- Boundary post between upper and lower plots -->
+    <line x1="274" y1="50" x2="274" y2="166" stroke="#A63F2B" stroke-width="1.8" stroke-dasharray="5 3"/>
+
+    <!-- Upper house roof with green infiltration swale -->
+    <rect x="38" y="54" width="66" height="36" fill="#EFE8DC" stroke="#2D241C" stroke-width="1.3"/>
+    <polygon points="32,56 71,36 110,56" fill="#A63F2B" stroke="#2D241C" stroke-width="1.2"/>
+    <!-- Infiltration swale (noue) on own plot -->
+    <path d="M 148 102 Q 168 118 188 106" fill="#A3C7E0" stroke="#3B5F7A" stroke-width="1.5"/>
+    <path d="M 108 56 L 108 92 L 154 104" fill="none" stroke="#3B5F7A" stroke-width="2" marker-end="url(#arr-slate)"/>
+    <text x="168" y="95" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#244258">Noue / cuve ✓</text>
+
+    <!-- Natural diffuse runoff crossing boundary (allowed) -->
+    <path d="M 206 106 L 348 122" fill="none" stroke="#2F5938" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arr-green)"/>
+    <text x="278" y="102" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#214228">Ruissellement naturel ✓</text>
+
+    <!-- Prohibited dam on lower plot shifted slightly right & label to its right -->
+    <rect x="384" y="112" width="12" height="20" fill="#A63F2B" fill-opacity="0.35" stroke="#A63F2B" stroke-width="1.4" stroke-dasharray="2 2"/>
+    <path d="M 382 110 L 398 132 M 398 110 L 382 132" stroke="#A63F2B" stroke-width="2"/>
+    <text x="406" y="124" class="sans" font-size="10.4" font-weight="700" fill="#7D2919">✗ Pas de digue</text>
+
+    <!-- Labels Upper / Lower -->
+    <text x="112" y="158" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2D241C">Fonds supérieur</text>
+    <text x="412" y="158" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2D241C">Fonds inférieur (doit recevoir)</text>
+
+    <!-- Summary rules card right -->
+    <rect x="316" y="34" width="236" height="52" rx="7" fill="#EBF2F7" stroke="#3B5F7A" stroke-width="1.1"/>
+    <text x="326" y="51" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">✗ Interdit d'aggraver <tspan font-weight="400" fill="#2D241C">(gouttières, drains)</tspan></text>
+    <text x="326" y="67" class="sans" font-size="10.6" font-weight="700" fill="#244258">• Cours d'eau / zone humide : <tspan font-weight="400" fill="#2D241C">accord DDT</tspan></text>
+    <text x="326" y="81" class="sans" font-size="10" fill="#5D4F42">  Prélèvement domestique ≤ 1 000 m³/an</text>
+  </g>
+</svg>
+</body>
+</html>

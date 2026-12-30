@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 26.8 — Budget domestique, pluriactivité & transition de vie"
+intro = "Huit questions concrètes sur le coût réel d'une transition rurale sur 5 ans, les économies réelles vs charges incompressibles, la pluriactivité, les 6 pièges financiers et la protection patrimoniale."
+
+[[questions]]
+id = "budg-q1"
+kind = "choice"
+image = "budget-transition-autonomie-plan.webp"
+prompt = "En observant cette planche dédiée à la planification familiale sur 5 ans, quel est le coussin minimal de trésorerie tampon (épargne liquide intouchable hors travaux et hors apport) recommandé avant de lancer une transition rurale ?"
+options = [
+  "1 mois de courses alimentaires, le potager remplaçant le reste dès le premier été",
+  "3 mois de loyer urbain, même en cas de rénovation lourde et de baisse de revenu",
+  "12 mois de charges fixes domestiques conservés sur livrets liquides hors travaux et hors apport",
+  "Aucun matelas liquide : mieux vaut injecter 100 % de son épargne dans l'apport immobilier"
+]
+correct_index = 2
+explanation = "En transition rurale (rénovation, véhicule indispensable, baisse temporaire de revenu), 12 mois de charges fixes sanctuarisés hors travaux évitent la dette toxique ou la vente forcée à perte au premier imprévu."
+
+[[questions]]
+id = "budg-q2"
+kind = "choice"
+prompt = "Dans l'immobilier ancien en France, quels ordres de grandeur faut-il impérativement ajouter au prix affiché d'une maison rurale et à son devis de rénovation ?"
+options = [
+  "2 % de frais de notaire et 0 % de marge d'imprévus travaux",
+  "7 à 8 % de frais de notaire (ancien) + une marge d'imprévus de +20 à +30 % sur le budget travaux",
+  "15 % de frais de notaire fixes et 5 % de marge travaux maximale",
+  "Uniquement les frais de déménagement, les travaux étant compensés par les économies de chauffage dès le mois 1"
+]
+correct_index = 1
+explanation = "Les frais de notaire atteignent 7 à 8 % dans l'ancien (contre 2–3 % dans le neuf), et les surprises de rénovation (toiture, SPANC, électricité, isolation) imposent de prévoir +20 à +30 % d'imprévus et ×2 sur les délais en autoconstruction."
+
+[[questions]]
+id = "budg-q3"
+kind = "choice"
+prompt = "En vitesse de croisière (An 3+), combien un grand potager + verger + bois de chauffage + transformation fait-il RÉELLEMENT économiser par an à un foyer (après intrants), et pour quel volume de travail ?"
+options = [
+  "15 000 à 20 000 €/an pour 2 heures par semaine, ce qui remplace deux salaires",
+  "Environ 2 500 à 5 500 €/an nets d'intrants pour 400 à 700 h/an, sans supprimer les charges fixes monétaires",
+  "Moins de 200 €/an, le potager coûtant toujours plus cher que le supermarché",
+  "Exactement 100 % du budget du foyer, y compris taxe foncière, mutuelle et voiture"
+]
+correct_index = 1
+explanation = "L'autoproduction structurée économise réellement 2 500 à 5 500 €/an (valorisation de 5 à 10 € net/h sur 400–700 h/an), mais ne paie ni la taxe foncière, ni la mutuelle, ni le véhicule rural, ni l'entretien du bâti."
+
+[[questions]]
+id = "budg-q4"
+kind = "choice"
+prompt = "Pourquoi la pluriactivité ou le temps partiel choisi (60–80 %) durant les 3 à 5 premières années sécurise-t-il environ 90 % des transitions rurales ?"
+options = [
+  "Parce qu'il interdit légalement de cultiver plus de 50 m² de potager",
+  "Parce qu'il couvre 100 % des charges incompressibles sans dette toxique, maintient les 4 trimestres de retraite et la mutuelle, libère du temps terrain et protège le couple de la pression financière",
+  "Parce qu'un emploi à 80 % supprime totalement la taxe foncière",
+  "Uniquement pour obtenir gratuitement du matériel agricole neuf"
+]
+correct_index = 1
+explanation = "Garder un socle de revenu à 60–80 % (ou une répartition équilibrée dans le couple) laisse le temps au jardin, au verger et à une éventuelle activité de mûrir tout en préservant droits sociaux, trésorerie et sérénité familiale."
+
+[[questions]]
+id = "budg-q5"
+kind = "choice"
+prompt = "Sur le plan patrimonial et de l'entretien long terme d'une propriété rurale, quelle règle est exacte ?"
+options = [
+  "Une maison payée ne nécessite plus aucun budget d'entretien annuel",
+  "En concubinage ou PACS, le survivant hérite automatiquement de 100 % de la maison sans testament",
+  "Il faut provisionner 1 à 2 % de la valeur du bâti par an pour l'entretien, et sécuriser la détention chez le notaire (convention d'indivision + testament hors mariage, voire SCI pour le bâti / GFA pour les terres)",
+  "Une SCI dispense de toute comptabilité et supprime les droits de notaire"
+]
+correct_index = 2
+explanation = "Provisionner 1 à 2 %/an du bâti absorbe l'usure normale (toit, poêle, fosse, gouttières). Juridiquement, sans testament un partenaire de PACS ou concubin n'hérite pas (et le concubin paie 60 % de droits), d'où l'importance d'un montage notarié adapté (indivision encadrée, SCI, GFA)."
+
+[[questions]]
+id = "budg-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Acheter une maison passoire thermique très peu chère à 35 minutes de tout bourg est presque toujours la stratégie la plus économique sur 5 ans."
+answer = false
+explanation = "Faux ! Entre la rénovation lourde (toiture, isolation, SPANC, chauffage) souvent sous-estimée ×2 et les trajets quotidiens (50 km/j ≈ 4 200–5 400 €/an en coût complet véhicule), une passoire isolée coûte fréquemment bien plus cher sur 5 ans qu'une maison saine proche d'un bourg."
+
+[[questions]]
+id = "budg-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Empiler dès l'Année 1 rénovation lourde, grand potager, poules, chèvres, ruches et création d'entreprise est l'un des six pièges majeurs qui mènent à l'épuisement et aux pertes financières."
+answer = true
+explanation = "Vrai ! La règle de survie est un seul grand chantier par an : sécuriser le clos-couvert, le chauffage et un petit potager (40–80 m²) en An 1 avant d'ajouter verger, stockage puis éventuellement petit élevage."
+
+[[questions]]
+id = "budg-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre logique ces 4 paliers de déploiement réaliste d'une transition de vie vers l'autonomie (An 0 → An 5) :"
+steps = [
+  "An 0 : observer le territoire (voire louer), constituer 12 mois de trésorerie tampon et solder tout crédit consommation",
+  "An 1 : sécuriser clos/couvert/chauffage de la maison, maintenir 80–100 % des revenus et démarrer 4 planches (40–80 m²) + 1 cuve pluie",
+  "An 2–3 : planter le verger, aménager le stockage 0 W, provisionner 1–2 %/an d'entretien bâti et ajuster en pluriactivité 60–80 %",
+  "An 4–5 : récolter les fruits de l'autoproduction mature, consolider le réseau d'entraide et arbitrer chiffres en main l'équilibre pro/perso et la transmission"
+]
+explanation = "An 0 (tampon 12 mois + observation) → An 1 (habitat chauffé + mini-potager + revenus maintenus) → An 2–3 (verger, stockage, entretien 1–2 %, pluriactivité 60–80 %) → An 4–5 (croisière lucide et transmission)."

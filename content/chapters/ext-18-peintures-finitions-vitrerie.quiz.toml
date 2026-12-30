@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 30.7 — Peintures naturelles (suédoise, chaux, huiles) & vitrerie"
+intro = "Huit questions pratiques sur la peinture suédoise à la farine, les badigeons de chaux CL 90, la sécurité vitale des chiffons d'huile de lin et la vitrerie d'atelier (coupe de verre et mastic)."
+
+[[questions]]
+id = "peint-q1"
+kind = "choice"
+image = "peinture-suedoise-badigeon-vitrerie.webp"
+prompt = "En observant cette planche dédiée aux finitions écologiques et à la vitrerie (marmite de peinture suédoise à l'ocre rouge sur bardage, badigeon de chaux aérienne et pose d'une vitre au mastic sur châssis bois), sur quel type de support bois la peinture suédoise adhère-t-elle durablement (8–12 ans au Sud, 15 ans au Nord) sans JAMAIS s'écailler ?"
+options = [
+  "Uniquement sur du bois déjà verni ou recouvert d'une ancienne peinture glycéro brillante",
+  "Sur du bois BRUT SCIÉ non raboté (ou vieux bois grisé brossé), dont les fibres ouvertes permettent l'ancrage mécanique du gel d'amidon, de l'huile de lin et des pigments",
+  "Exclusivement sur des lames de terrasse horizontales piétinées en permanence",
+  "Uniquement sur du bois immergé en permanence dans l'eau"
+]
+correct_index = 1
+explanation = "La peinture suédoise (Falu Rödfärg) est microporeuse et s'ancre mécaniquement dans les fibres ouvertes d'un bois brut scié non raboté : elle laisse respirer le bois, ne cloque jamais et s'érode doucement par farinage avant un simple rafraîchissement au bout de 8 à 15 ans. Sur bois verni, peint ou trop lisse, elle ne tient pas."
+
+[[questions]]
+id = "peint-q2"
+kind = "choice"
+prompt = "Dans la formulation traditionnelle pour 10 L de peinture suédoise (8 L eau + 700 g farine + 2 kg pigments + 0,8–1 L huile de lin), quels rôles précis jouent le sulfate de fer (FeSO₄, 250–300 g) et le savon noir liquide (100 mL) ?"
+options = [
+  "Le sulfate de fer parfume la peinture et le savon noir la rend brillante comme un vernis plastique",
+  "Le sulfate de fer agit comme antifongique/algicide empêchant les moisissures sur l'amidon, et le savon noir émulsionne l'huile de lin dans la phase aqueuse",
+  "Le sulfate de fer sert à décaper le bois et le savon noir remplace totalement l'eau",
+  "Ils sont tous deux facultatifs et ne servent qu'à accélérer l'ébullition"
+]
+correct_index = 1
+explanation = "Le sulfate de fer (FeSO₄) empêche le développement des champignons et mousses sur la trame d'amidon (à remplacer par du sulfate de zinc ZnSO₄ pour les teintes blanches/claires !), tandis que le savon noir (tensioactif potassique) émulsionne durablement l'huile de lin hydrofuge dans le gel aqueux."
+
+[[questions]]
+id = "peint-q3"
+kind = "choice"
+prompt = "Pour réussir un badigeon de chaux aérienne (CL 90) qui ne farine pas et carbonate solidement en calcaire (CaCO₃), quelles deux conditions sont impératives ?"
+options = [
+  "Appliquer sur un mur totalement sec en plein soleil de midi avec 30 % de pigments organiques",
+  "Plafonner les pigments minéraux alcali-résistants à ≤ 8–10 % du poids de chaux (avec fixateur alun, caséine ou huile de lin 2–5 %) ET humidifier abondamment le support la veille en travaillant à l'ombre hors vent",
+  "Mélanger la chaux aérienne CL 90 avec du ciment gris et du bleu de Prusse sur support sec",
+  "Poser une seule couche très épaisse de 5 mm au rouleau mousse sans jamais mouiller le mur"
+]
+correct_index = 1
+explanation = "Au-delà de 8–10 % de pigments, la chaux manque de liant et farine. De plus, sans humidification préalable la veille et protection contre soleil/vent, le mur sec « grille » le badigeon qui sèche sans absorber le CO₂ nécessaire à sa carbonatation lente."
+
+[[questions]]
+id = "peint-q4"
+kind = "choice"
+prompt = "Quel est le DANGER D'INCENDIE VITAL lié à l'utilisation de l'huile de lin sur les boiseries, et quel est l'unique réflexe sûr après essuyage ?"
+options = [
+  "L'huile de lin gèle et fait éclater les seaux métalliques",
+  "L'oxydation siccative de l'huile de lin est EXOTHERMIQUE : des chiffons huilés roulés en boule dans une poubelle peuvent s'auto-enflammer spontanément en 2 à 8 h ; il faut TOUJOURS les étendre à plat dehors jusqu'à durcissement ou les immerger dans un bocal d'eau fermé",
+  "L'huile de lin ne présente aucun danger incendie car elle est d'origine végétale",
+  "Il suffit de rouler les chiffons bien serrés dans un sac plastique fermé avec de la sciure"
+]
+correct_index = 1
+explanation = "En polymérisant au contact de l'oxygène, l'huile de lin dégage de la chaleur. Confinée dans un chiffon en boule ou de la sciure, cette chaleur atteint 180–220 °C et enflamme le coton sans aucune flamme ! Étendez toujours chaque chiffon à plat à l'extérieur ou noyez-le dans un bocal d'eau fermé."
+
+[[questions]]
+id = "peint-q5"
+kind = "choice"
+prompt = "En vitrerie d'atelier, vous récupérez un panneau en verre trempé (Securit, porte de douche ou plateau de table) et souhaitez le recouper à la molette carbure pour un châssis froid potager : que va-t-il se passer ?"
+options = [
+  "Il se coupe encore plus facilement que du verre ordinaire grâce à sa surface dure",
+  "Il est STRICTEMENT INCOUPABLE : ses fortes contraintes internes (peau en compression, cœur en tension) le font exploser instantanément en milliers de petits morceaux dès la première entaille — seul le VERRE RECUIT se coupe à la main !",
+  "Il suffit de le tremper 10 minutes dans l'eau chaude avant de passer la molette",
+  "Il faut passer la molette cinq fois de suite dans la même rayure pour le traverser"
+]
+correct_index = 1
+explanation = "Seul le verre recuit (float / horticole / verre ancien, idéalement 4 mm pour un châssis) peut être coupé à la main à la molette carbure. Le verre trempé (ESG / Securit) explose en mille grains dès qu'on entaille sa couche superficielle sous contrainte."
+
+[[questions]]
+id = "peint-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Lors de la coupe d'un verre recuit à la molette carbure lubrifiée (pétrole ou huile fine), il ne faut jamais repasser une seconde fois dans le même trait : une seule passe continue produisant un « chant » cristallin régulier suffit avant d'ouvrir immédiatement la coupe."
+answer = true
+explanation = "Vrai ! Une seule passe fluide et continue à pression modérée crée une micro-fissure propre qui guide parfaitement la rupture immédiate. Repasser deux fois détruit la molette en carbure de tungstène et provoque des éclats déviés."
+
+[[questions]]
+id = "peint-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Lors de la pose d'un carreau de verre sur un châssis en bois brut au mastic à l'huile de lin, il est préférable de poser le mastic directement sur le bois nu très sec et de couper la vitre au millimètre exact sans aucun jeu de dilatation."
+answer = false
+explanation = "Faux ! Deux erreurs classiques : un bois nu non imprégné d'huile de lin pompe l'huile du mastic neuf qui se fissure et se décolle en quelques mois ; et sans jeu de dilatation de 2–3 mm sur tout le pourtour (vitre 4–6 mm plus courte en largeur et hauteur), le gonflement hivernal du bois fait éclater la vitre !"
+
+[[questions]]
+id = "peint-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés de la pose durable d'un carreau de verre recuit 4 mm sur un châssis bois ancien au mastic à l'huile de lin :"
+steps = [
+  "Curer l'ancien mastic, nettoyer la feuillure puis imprégner impérativement le bois nu d'une couche d'huile de lin",
+  "Couper le verre recuit avec 4–6 mm de jeu total (une seule passe lubrifiée), poser un mince lit de mastic en fond de feuillure, appliquer la vitre et fixer avec des pointes de vitrier glissées à plat",
+  "Garnir la feuillure extérieure de mastic à l'huile de lin et lisser le solin d'un geste continu au couteau de vitrier incliné à 45°",
+  "Laisser le mastic former une peau ferme pendant 15 à 30 jours, puis appliquer la peinture extérieure en débordant de 1 à 2 mm sur le verre pour sceller l'étanchéité"
+]
+explanation = "Imprégnation huile de lin de la feuillure → pose sur lit de mastic + pointes glissées à plat (avec 4–6 mm de jeu) → lissage du solin à 45° → séchage en peau 15–30 j puis peinture débordant de 1–2 mm sur le verre !"

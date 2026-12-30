@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 586px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 586px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="586">
+<svg viewBox="0 0 1140 586" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3B5F7A"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="586" fill="url(#paper-bg)"/>
+
+  <!-- ======================================================================= -->
+  <!-- LEFT PANEL: CYCLE ANNUEL 12 MOIS D'UNE VACHE LAITIÈRE RUSTIQUE          -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="14" width="584" height="558" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Cycle annuel 12 mois : vêlage, traite partagée &amp; tarissement</text>
+
+  <!-- 12-MONTH WHEEL centered at cx=306, cy=302, R_out=166, R_in=98 -->
+  <!-- Coordinates:
+       12h (-90°): out (306,136)   in (306,204)
+        1h (-60°): out (389,158.2) in (355,217.1)
+        2h (-30°): out (449.8,219) in (390.9,253)
+        3h (  0°): out (472,302)   in (404,302)
+        4h ( 30°): out (449.8,385) in (390.9,351)
+        5h ( 60°): out (389,445.8) in (355,386.9)
+        6h ( 90°): out (306,468)   in (306,400)
+        7h (120°): out (223,445.8) in (257,386.9)
+        8h (150°): out (162.2,385) in (221.1,351)
+        9h (180°): out (140,302)   in (208,302)
+       10h (210°): out (162.2,219) in (221.1,253)
+       11h (240°): out (223,158.2) in (257,217.1)
+  -->
+
+  <!-- SECTOR A: M1 VÊLAGE + COLOSTRUM + 15 J MÈRE/VEAU (12h -> 1h, 30°) -->
+  <path d="M 306 136 A 166 166 0 0 1 389 158.2 L 355 217.1 A 98 98 0 0 0 306 204 Z"
+        fill="#A63F2B" stroke="#FFFDF8" stroke-width="2.5"/>
+
+  <!-- SECTOR B: M2 -> M10 TRAITE PARTAGÉE 1×/j VEAU SOUS LA MÈRE (1h -> 10h, 270°) -->
+  <path d="M 389 158.2 A 166 166 0 1 1 162.2 219 L 221.1 253 A 98 98 0 1 0 355 217.1 Z"
+        fill="#2F5938" stroke="#FFFDF8" stroke-width="2.5"/>
+
+  <!-- SECTOR C: M11 -> M12 TARISSEMENT OBLIGATOIRE 2 MOIS (10h -> 12h, 60°) -->
+  <path d="M 162.2 219 A 166 166 0 0 1 306 136 L 306 204 A 98 98 0 0 0 221.1 253 Z"
+        fill="#3B5F7A" stroke="#FFFDF8" stroke-width="2.5"/>
+
+  <!-- Subtle radial month dividers inside ring -->
+  <g stroke="#FFFDF8" stroke-width="1.2" opacity="0.55">
+    <line x1="390.9" y1="253" x2="449.8" y2="219"/>
+    <line x1="404" y1="302" x2="472" y2="302"/>
+    <line x1="390.9" y1="351" x2="449.8" y2="385"/>
+    <line x1="355" y1="386.9" x2="389" y2="445.8"/>
+    <line x1="306" y1="400" x2="306" y2="468"/>
+    <line x1="257" y1="386.9" x2="223" y2="445.8"/>
+    <line x1="221.1" y1="351" x2="162.2" y2="385"/>
+    <line x1="208" y1="302" x2="140" y2="302"/>
+    <line x1="257" y1="217.1" x2="223" y2="158.2"/>
+  </g>
+
+  <!-- Month labels M1..M12 inside ring (at R=134) -->
+  <g class="sans" font-size="11.5" font-weight="700" fill="#FFF" text-anchor="middle">
+    <text x="340" y="177">M1</text>
+    <text x="399" y="211">M2</text>
+    <text x="434" y="272">M3</text>
+    <text x="434" y="340">M4</text>
+    <text x="399" y="399">M5</text>
+    <text x="340" y="434">M6</text>
+    <text x="272" y="434">M7</text>
+    <text x="213" y="399">M8</text>
+    <text x="178" y="340">M9</text>
+    <text x="178" y="272">M10</text>
+    <text x="213" y="211">M11</text>
+    <text x="272" y="177">M12</text>
+  </g>
+
+  <!-- Inner center medallion -->
+  <circle cx="306" cy="302" r="92" fill="#FAF7F0" stroke="#D5CAB7" stroke-width="1.6"/>
+  <text x="306" y="276" text-anchor="middle" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">Cycle 365 j</text>
+  <text x="306" y="296" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#26482B">Traite partagée 1×/j</text>
+  <text x="306" y="313" text-anchor="middle" class="sans" font-size="11" fill="#5D4F42">4–8 L/j (1 100–2 100 L/an)</text>
+  <line x1="242" y1="325" x2="370" y2="325" stroke="#D5CAB7"/>
+  <text x="306" y="342" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7A4F10">Gestation : 283–285 j</text>
+  <text x="306" y="357" text-anchor="middle" class="sans" font-size="10.4" fill="#5D4F42">+ 8–12 t fumier royal/an</text>
+
+  <!-- Clockwise direction arrow outside top-right -->
+  <path d="M 412 152 A 182 182 0 0 1 466 226" fill="none" stroke="#2F5938" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <!-- SPATIAL CALLOUT CARDS AROUND THE WHEEL -->
+  <!-- 1. VÊLAGE + COLOSTRUM (top-right of panel) -->
+  <rect x="330" y="54" width="254" height="72" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.5"/>
+  <text x="457" y="72" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7D2919">M1 · Vêlage &amp; colostrum vital !</text>
+  <text x="457" y="88" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2D241C">4 L &lt; 6 h (dont 2 L &lt; 2 h) → anticorps IgG</text>
+  <text x="457" y="103" text-anchor="middle" class="sans" font-size="10.4" fill="#5D4F42">Mère + veau 24h/24 (10–15 j) · Bouclage EDE &lt; 20 j</text>
+  <text x="457" y="117" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#7D2919">Surveiller hypocalcémie 48 h (Jersiaise !)</text>
+  <line x1="378" y1="126" x2="354" y2="146" stroke="#A63F2B" stroke-width="1.8"/>
+  <circle cx="354" cy="146" r="4" fill="#A63F2B"/>
+
+  <!-- 2. TARISSEMENT 2 MOIS (top-left of panel) -->
+  <rect x="26" y="54" width="246" height="68" rx="8" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.5"/>
+  <text x="149" y="72" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#25435A">M11–M12 · Tarissement (2 mois)</text>
+  <text x="149" y="88" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#2D241C">60 j avant terme · arrêt traite</text>
+  <text x="149" y="103" text-anchor="middle" class="sans" font-size="10.4" fill="#25435A">Foin sec fibreux + eau : régénère le pis</text>
+  <text x="149" y="116" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">&amp; charge le colostrum en immunoglobulines</text>
+  <line x1="196" y1="122" x2="228" y2="154" stroke="#3B5F7A" stroke-width="1.8"/>
+  <circle cx="228" cy="154" r="4" fill="#3B5F7A"/>
+
+  <!-- 3. IA AT M3 (right edge) -->
+  <rect x="478" y="256" width="110" height="66" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="533" y="274" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#7A4F10">M3 · IA ✓</text>
+  <text x="533" y="290" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C">Insémination</text>
+  <text x="533" y="303" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">40–70 € · zéro</text>
+  <text x="533" y="316" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#7D2919">taureau !</text>
+  <line x1="478" y1="294" x2="468" y2="294" stroke="#B67A22" stroke-width="2"/>
+  <circle cx="468" cy="294" r="4.2" fill="#B67A22"/>
+
+  <!-- 4. SEVRAGE VEAU AT M8-M9 (left edge) -->
+  <rect x="24" y="270" width="108" height="66" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.3"/>
+  <text x="78" y="288" text-anchor="middle" class="serif" font-size="12" font-weight="700" fill="#7A4F10">M7–M9</text>
+  <text x="78" y="303" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#2D241C">Sevrage veau</text>
+  <text x="78" y="317" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Débouché prévu</text>
+  <text x="78" y="329" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">dès la saillie</text>
+  <line x1="132" y1="306" x2="142" y2="306" stroke="#B67A22" stroke-width="2"/>
+  <circle cx="142" cy="306" r="4.2" fill="#B67A22"/>
+
+  <!-- 5. TRAITE PARTAGÉE EXPLANATION AT BOTTOM -->
+  <rect x="26" y="486" width="560" height="72" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="306" y="505" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#26482B">Traite partagée « veau sous la mère » (1×/j le matin · M2 → M10)</text>
+  <text x="306" y="523" text-anchor="middle" class="sans" font-size="11" fill="#2D241C">Jour : mère + veau au pré · Nuit : séparation douce 10–12 h (contact nez à nez) → <tspan font-weight="700">1 traite matin (40–55 %)</tspan></text>
+  <text x="306" y="540" text-anchor="middle" class="sans" font-size="10.6" fill="#2F5938">✓ Veau vide le pis → chute des mammites · ✓ Absence ponctuelle possible · 2 premiers jets sur bol noir</text>
+
+  <!-- ======================================================================= -->
+  <!-- TOP-RIGHT PANEL: SÉCURITÉ & CONTENTION (CORNADIS + COULOIR)             -->
+  <!-- ======================================================================= -->
+  <rect x="612" y="14" width="514" height="300" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="630" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">2. Sécurité &amp; contention obligatoire (vue de dessus)</text>
+
+  <!-- Top-down architectural plan of Handling Chute + Auto-locking Headlock (x=630..1110, y=50..236) -->
+  <rect x="630" y="50" width="480" height="186" rx="8" fill="#FAF6EC" stroke="#D5CAB7" stroke-width="1.2"/>
+
+  <!-- Left: Funnel pen leading into narrow chute -->
+  <path d="M 654 74 L 748 106 L 976 106 M 654 216 L 748 184 L 976 184" fill="none" stroke="#4D5B66" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Escape man-passes (passages d'homme 35-40 cm) notched in outer walls -->
+  <line x1="786" y1="106" x2="814" y2="106" stroke="#FAF6EC" stroke-width="7"/>
+  <line x1="786" y1="106" x2="786" y2="90" stroke="#2F5938" stroke-width="3.5"/>
+  <line x1="814" y1="106" x2="814" y2="90" stroke="#2F5938" stroke-width="3.5"/>
+  <text x="800" y="84" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#26482B">Échappatoire 35–40 cm</text>
+
+  <!-- Auto-locking steel headlock (CORNADIS BLOQUANT) at right end x=976 -->
+  <rect x="972" y="96" width="14" height="98" rx="3" fill="#3B5F7A" stroke="#25435A" stroke-width="1.6"/>
+  <line x1="979" y1="128" x2="979" y2="162" stroke="#FAF0D9" stroke-width="4.5"/>
+  <!-- Feed trough beyond cornadis -->
+  <rect x="990" y="106" width="38" height="78" rx="4" fill="#E6D2B1" stroke="#7A5A35" stroke-width="1.4"/>
+  <text x="1009" y="149" text-anchor="middle" transform="rotate(-90 1009 149)" class="sans" font-size="10.5" font-weight="700" fill="#5A422C">Auge / Foin</text>
+
+  <!-- Top-down cow silhouette cleanly inside chute -->
+  <g transform="translate(894,145)">
+    <!-- Blind-spot kick danger wedge behind cow -->
+    <path d="M -56 0 L -116 -26 L -116 26 Z" fill="#A63F2B" opacity="0.22" stroke="#A63F2B" stroke-width="1.3" stroke-dasharray="4 2"/>
+    <text x="-94" y="4" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#7D2919">Angle mort</text>
+    <text x="-94" y="15" text-anchor="middle" class="sans" font-size="9" fill="#7D2919">(coup pied!)</text>
+    <!-- Cow body -->
+    <ellipse cx="0" cy="0" rx="54" ry="26" fill="#E8D8C0" stroke="#2D241C" stroke-width="1.8"/>
+    <!-- Black Bretonne Pie Noir patches -->
+    <path d="M -24 -22 Q 0 -10 -12 18 Q -38 14 -42 -8 Z" fill="#3A312A" opacity="0.78"/>
+    <path d="M 14 -20 Q 34 -12 28 16 Q 10 10 14 -20 Z" fill="#3A312A" opacity="0.78"/>
+    <!-- Head passing through cornadis -->
+    <ellipse cx="64" cy="0" rx="18" ry="12" fill="#3A312A" stroke="#2D241C" stroke-width="1.5"/>
+    <!-- Point of balance line across shoulders -->
+    <line x1="28" y1="-36" x2="28" y2="36" stroke="#B67A22" stroke-width="1.8" stroke-dasharray="3 2"/>
+  </g>
+  <text x="922" y="218" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#7A4F10">Point d'équilibre (épaule)</text>
+
+  <!-- Chute width dimension 65-72 cm -->
+  <line x1="758" y1="108" x2="758" y2="182" stroke="#25435A" stroke-width="1.8"/>
+  <line x1="752" y1="108" x2="764" y2="108" stroke="#25435A" stroke-width="1.8"/>
+  <line x1="752" y1="182" x2="764" y2="182" stroke="#25435A" stroke-width="1.8"/>
+  <rect x="642" y="128" width="106" height="34" rx="5" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.2"/>
+  <text x="695" y="143" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#25435A">Largeur 65–72 cm</text>
+  <text x="695" y="156" text-anchor="middle" class="sans" font-size="9.5" fill="#5D4F42">(anti-retournement)</text>
+
+  <!-- Cornadis callout right -->
+  <rect x="1036" y="70" width="66" height="148" rx="6" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.2"/>
+  <text x="1069" y="96" text-anchor="middle" class="serif" font-size="11.5" font-weight="700" fill="#25435A">Cornadis</text>
+  <text x="1069" y="112" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#2D241C">acier</text>
+  <text x="1069" y="128" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">Soins,</text>
+  <text x="1069" y="141" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">prise de</text>
+  <text x="1069" y="154" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">sang, IA,</text>
+  <text x="1069" y="167" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">traite</text>
+  <text x="1069" y="192" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#26482B">Barrières</text>
+  <text x="1069" y="205" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#26482B">H = 1,40 m</text>
+
+  <!-- 3 Golden safety rules bar -->
+  <rect x="630" y="244" width="480" height="58" rx="8" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="870" y="263" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7D2919">⚠ Zéro exception : 1. Pas de taureau (IA !) · 2. Barrière entre mère vêlée &amp; humain (48–72 h)</text>
+  <text x="870" y="281" text-anchor="middle" class="sans" font-size="10.6" fill="#2D241C">3. Contention installée AVANT l'arrivée · Parage onglons 2×/an en cage pro · Espèce grégaire (≥ 2 bovins)</text>
+  <text x="870" y="295" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">Un bovin « gentil » de 420 kg pèse 6× un humain : un réflexe face à un taon peut être mortel</text>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM-RIGHT PANEL: REPÈRES RACES RUSTIQUES & BESOINS 1–1,5 HA          -->
+  <!-- ======================================================================= -->
+  <rect x="612" y="328" width="514" height="244" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="630" y="352" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">3. Races rustiques (100 % herbe) &amp; dimensionnement réaliste</text>
+
+  <!-- Card 1: Bretonne Pie Noir -->
+  <rect x="630" y="364" width="234" height="114" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="747" y="384" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">Bretonne Pie Noir</text>
+  <text x="644" y="404" class="sans" font-size="11.2" font-weight="700" fill="#2D241C">• Format :</text><text x="712" y="404" class="sans" font-size="11">350–450 kg (1,18 m)</text>
+  <text x="644" y="422" class="sans" font-size="11.2" font-weight="700" fill="#2D241C">• Lait herbe :</text><text x="716" y="422" class="sans" font-size="11">2 000–3 200 L/an</text>
+  <text x="644" y="440" class="sans" font-size="11.2" font-weight="700" fill="#26482B">• Richesse :</text><text x="714" y="440" class="sans" font-size="11" font-weight="700" fill="#26482B">43–46 g/L MG · fromage</text>
+  <text x="644" y="458" class="sans" font-size="10.4" fill="#5D4F42">Ultra-frugale · longévité 12–15 ans</text>
+  <text x="644" y="471" class="sans" font-size="10" fill="#5D4F42">(Dexter encore plus petite : 280–360 kg)</text>
+
+  <!-- Card 2: Jersiaise -->
+  <rect x="876" y="364" width="234" height="114" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+  <text x="993" y="384" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7A4F10">Jersiaise</text>
+  <text x="890" y="404" class="sans" font-size="11.2" font-weight="700" fill="#2D241C">• Format :</text><text x="958" y="404" class="sans" font-size="11">380–450 kg · docile</text>
+  <text x="890" y="422" class="sans" font-size="11.2" font-weight="700" fill="#2D241C">• Lait herbe :</text><text x="962" y="422" class="sans" font-size="11">3 500–5 000 L/an</text>
+  <text x="890" y="440" class="sans" font-size="11.2" font-weight="700" fill="#7A4F10">• Record :</text><text x="952" y="440" class="sans" font-size="11" font-weight="700" fill="#7A4F10">55–60 g/L MG · beurre !</text>
+  <text x="890" y="458" class="sans" font-size="10.4" fill="#5D4F42">15–16 L / kg beurre · vêlage facile</text>
+  <text x="890" y="471" class="sans" font-size="10" font-weight="700" fill="#7D2919">⚠ Taureaux jersiais très dangereux</text>
+
+  <!-- Bottom 4 quantitative resource badges -->
+  <rect x="630" y="490" width="114" height="68" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="687" y="510" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#26482B">1–1,5 ha</text>
+  <text x="687" y="527" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#2D241C">par UGB</text>
+  <text x="687" y="543" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">(2–3 ha pour duo)</text>
+
+  <rect x="752" y="490" width="114" height="68" rx="7" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.2"/>
+  <text x="809" y="510" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#25435A">50–100 L</text>
+  <text x="809" y="527" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#2D241C">eau / jour</text>
+  <text x="809" y="543" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">Zone empierrée</text>
+
+  <rect x="874" y="490" width="114" height="68" rx="7" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="931" y="510" text-anchor="middle" class="serif" font-size="14" font-weight="700" fill="#7A4F10">3–4 t foin</text>
+  <text x="931" y="527" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#2D241C">+ 1–1,5 t paille</text>
+  <text x="931" y="543" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">Abri 6–8 m²/bête</text>
+
+  <rect x="996" y="490" width="114" height="68" rx="7" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.2"/>
+  <text x="1053" y="510" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#2D241C">Loi EDE</text>
+  <text x="1053" y="527" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#7D2919">dès 1 bovin !</text>
+  <text x="1053" y="543" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">Passeport + ASDA</text>
+</svg>
+</body>
+</html>

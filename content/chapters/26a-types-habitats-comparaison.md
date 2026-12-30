@@ -41,7 +41,7 @@ meta: 10 000 € – 65 000 € · 4 à 8 m²
 
 - **Pour qui ?** Nomadisme actif, travail itinérant, escapades longues.
 - **Atouts** : passe presque partout (hauteur < 2 m en petit fourgon), discrétion, autonomie 12 V / eau grise facile à gérer en itinérance.
-- **Limites réelles** : **tôle = pont thermique massif**, condensation sur chaque montant métallique mal traité, **charge utile vite dépassée** (**PTAC limité à 3,5 t** avec le permis B, soit souvent seulement 800 à 1 300 kg d'aménagement et d'affaires !). Si vous ajoutez des **équipements d'habitation fixes et permanents** (assises/table, couchage, rangements et coin cuisson fixe), l'homologation **VASP caravane** est indispensable pour circuler légalement ([Ch. 29.3](/cours/reglementations-habitat-urbanisme)).
+- **Limites réelles** : **tôle = pont thermique massif**, condensation sur chaque montant métallique mal traité, **charge utile vite dépassée** (**PTAC limité à 3,5 t** avec le permis B, soit souvent seulement 800 à 1 300 kg d'aménagement et d'affaires !). Si vous ajoutez des **équipements d'habitation fixes et permanents** (assises/table, couchage, rangements et coin cuisson fixe), l'homologation **VASP caravane** est indispensable pour circuler légalement ([Ch. 33.2](/cours/reglementations-habitat-urbanisme)).
 
 ---
 image: carte-habitat-roulotte.webp
@@ -65,7 +65,7 @@ meta: 25 000 € – 90 000 € · 12 à 25 m²
 
 - **Pour qui ?** Autonomie compacte 4 saisons sans ancrage béton définitif.
 - **Atouts** : véritable maison en **ossature bois** isolée (fibre de bois, laine de mouton ou chanvre), habitable toute l'année, **déplaçable** sur remorque homologuée (**PTAC ≤ 3,5 t**, largeur **≤ 2,55 m**, hauteur pratique **≤ 4,0–4,3 m**, avec **permis BE** et véhicule tracteur adapté).
-- **Limites réelles** : **le piège du poids** ! La remorque nue pèse déjà 550–700 kg : chaque panneau de bois, vitrage double et réserve d'eau réduit la marge légale. Dépasser 3,5 t rend le tractage **illégal** sur la route. De plus, sans **pastille STECAL** (secteur de taille et de capacité d'accueil limitées) ni terrain autorisé, la règle des **3 mois/an** s'applique aussi à elle ([Ch. 29.3](/cours/reglementations-habitat-urbanisme)).
+- **Limites réelles** : **le piège du poids** ! La remorque nue pèse déjà 550–700 kg : chaque panneau de bois, vitrage double et réserve d'eau réduit la marge légale. Dépasser 3,5 t rend le tractage **illégal** sur la route. De plus, sans **pastille STECAL** (secteur de taille et de capacité d'accueil limitées) ni terrain autorisé, la règle des **3 mois/an** s'applique aussi à elle ([Ch. 33.2](/cours/reglementations-habitat-urbanisme)).
 :::
 
 ## 3. Tableau comparatif complet : de la tente à la maison passive
@@ -83,7 +83,7 @@ meta: 25 000 € – 90 000 € · 12 à 25 m²
 | **Maison ossature bois / paille** | 60–130 m² | 90 000 € (auto) – 260 000 € | 5,0–8,0 | Excellent 4 saisons | 60–100+ ans | Très sobre & confortable / chantier long, PC + RE2020 |
 | **Maison maçonnée / pierre / terre** | 70–140 m² | 110 000 € (auto) – 300 000 € | 3,5–6,5 (+ ITE) | Excellent + forte inertie | 80–200+ ans | Durabilité séculaire / énergie grise élevée si béton/ciment |
 
-*(Note : ordres de grandeur hors achat de terrain et hors viabilisation, détaillés aux [Ch. 29.3](/cours/reglementations-habitat-urbanisme) et [Ch. 29.4](/cours/se-raccorder-eau-electricite-assainissement).)*
+*(Note : ordres de grandeur hors achat de terrain et hors viabilisation, détaillés aux [Ch. 33.2](/cours/reglementations-habitat-urbanisme) et [Ch. 33.3](/cours/se-raccorder-eau-electricite-assainissement).)*
 
 ## 4. Habiter en cabane en bois ou en petite maison : l'illusion du « bois isolant »
 
@@ -101,7 +101,7 @@ Plus un logement est petit (tente, van, caravane, tiny house), plus un **dysfonc
 
 Plutôt que de viser immédiatement le projet définitif de votre vie, la stratégie la plus sage consiste souvent à **tester votre mode de vie réel avant d'investir lourdement** :
 - Passer **une semaine d'hiver** (pas seulement d'août !) en van, yourte ou tiny house révèle immédiatement votre tolérance personnelle au froid matinal, aux toilettes sèches, à la vaisselle à l'eau froide et au manque de rangement.
-- Une **cabane atelier bien isolée de 15 à 20 m²** (sur simple déclaration préalable en zone U !) peut servir de camp de base propre et sec pendant la construction d'une maison principale ou le démarrage d'un potager ([Ch. 23.1](/cours/autoconstruction-abris-chambre-froide)).
+- Une **cabane atelier bien isolée de 15 à 20 m²** (sur simple déclaration préalable en zone U !) peut servir de camp de base propre et sec pendant la construction d'une maison principale ou le démarrage d'un potager ([Ch. 25.2](/cours/autoconstruction-abris-chambre-froide)).
 
 :::retenir Les 5 repères clés pour comparer les habitats
 1. **Physique thermique** : `R` freine le froid d'hiver ; **l'inertie** amortit les pics de chaleur d'été et garde la maison chaude après une flambée.

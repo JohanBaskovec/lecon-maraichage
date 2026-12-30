@@ -188,7 +188,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Planificateur de séries • Chapitre 13.4</p>
+          <p class="lab-kicker">Planificateur de séries • Chapitre 10.6</p>
           <h3>Produire des salades &amp; haricots sans trou : 36 semaines de semis pour ~40 semaines de récoltes</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-sal-badge aria-live="polite">

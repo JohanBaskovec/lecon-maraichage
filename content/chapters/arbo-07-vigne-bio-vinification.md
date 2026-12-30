@@ -4,7 +4,7 @@ Cultiver quelques rangs de vigne sans pulvériser ni cuivre ni soufre, puis vini
 
 ## 1. Cépages classiques face aux cépages résistants PIWI et porte-greffes
 
-Planter au jardin un cépage historique de *Vitis vinifera* (Chasselas, Chardonnay, Pinot noir, Cabernet) expose presque toujours à deux envahisseurs nord-américains du XIXᵉ siècle : le **mildiou** (*Plasmopara viticola*, qui grille feuilles et grappes par temps humide) et l'**oïdium** (*Erysiphe necator*, feutrage gris qui fait éclater les baies). Même en viticulture biologique, ils imposent **8 à 15 traitements par an** au cuivre et au soufre — or le cuivre (Cu²⁺) ne se dégrade pas et intoxique durablement vers de terre et mycorhizes ([Ch. 16.5](/cours/sante-verger-bio-maladies-ravageurs)).
+Planter au jardin un cépage historique de *Vitis vinifera* (Chasselas, Chardonnay, Pinot noir, Cabernet) expose presque toujours à deux envahisseurs nord-américains du XIXᵉ siècle : le **mildiou** (*Plasmopara viticola*, qui grille feuilles et grappes par temps humide) et l'**oïdium** (*Erysiphe necator*, feutrage gris qui fait éclater les baies). Même en viticulture biologique, ils imposent **8 à 15 traitements par an** au cuivre et au soufre — or le cuivre (Cu²⁺) ne se dégrade pas et intoxique durablement vers de terre et mycorhizes ([Ch. 16.7](/cours/sante-verger-bio-maladies-ravageurs)).
 
 Les cépages **PIWI** (*Pilzwiderstandsfähige Rebsorten*, « cépages résistants aux champignons ») et les sélections françaises **ResDur** de l'INRAE sont issus de **croisements sexués classiques** (sans OGM) entre *Vitis vinifera* et des vignes sauvages américaines ou asiatiques (*V. amurensis*, *V. rupestris*, *V. rotundifolia*), suivis de rétrocroisements permettant de conserver la finesse aromatique des cépages nobles tout en empilant **plusieurs gènes de résistance durable**. Au jardin, ils se conduisent sans traitement, ou avec 1 à 2 passages préventifs les étés très pluvieux :
 
@@ -20,7 +20,7 @@ Les cépages **PIWI** (*Pilzwiderstandsfähige Rebsorten*, « cépages résistan
 
 ### Phylloxéra et porte-greffes adaptés au sol
 
-Un second ravageur américain reste présent partout dans nos sols : le **phylloxéra** (*Daktulosphaira vitifoliae*), minuscule puceron racinaire qui tue les racines de *Vitis vinifera* en 3 à 5 ans. Sauf en sol 100 % sableux, **plantez toujours des plants greffés sur porte-greffe résistant** ([Ch. 16.1](/cours/verger-porte-greffes-pollinisation) et [Ch. 16.4](/cours/greffage-ligneux-arbres-fruitiers)) :
+Un second ravageur américain reste présent partout dans nos sols : le **phylloxéra** (*Daktulosphaira vitifoliae*), minuscule puceron racinaire qui tue les racines de *Vitis vinifera* en 3 à 5 ans. Sauf en sol 100 % sableux, **plantez toujours des plants greffés sur porte-greffe résistant** ([Ch. 16.3](/cours/verger-porte-greffes-pollinisation) et [Ch. 16.6](/cours/greffage-ligneux-arbres-fruitiers)) :
 - **SO4** : le polyvalent des jardins (vigueur moyenne, bonne reprise, tolère jusqu'à **environ 17 % de calcaire actif**).
 - **3309C** : idéal en **sols profonds drainants peu calcaires** (moins de 11 % de calcaire actif), avec un enracinement plongeant et une belle concentration des jus.
 - **Fercal** : champion absolu des **sols très calcaires chlorosants** (jusqu'à **40 % de calcaire actif** et un indice de pouvoir chlorosant, ou IPC, de 120), où le fer (Fe²⁺) se bloque chez d'autres porte-greffes.
@@ -54,7 +54,7 @@ Entre mai et août, quatre gestes rapides remplacent les fongicides en gardant l
 
 ### Mesurer la maturité avant de vendanger
 
-Ne vendangez jamais au calendrier ! Écrasez 20 baies représentatives et mesurez le jus au **réfractomètre en degrés Brix (°Brix)** ou au **densimètre (mustimètre)** ([Ch. 16.6](/cours/recolte-fruitier-jus-cidre-confitures)) :
+Ne vendangez jamais au calendrier ! Écrasez 20 baies représentatives et mesurez le jus au **réfractomètre en degrés Brix (°Brix)** ou au **densimètre (mustimètre)** ([Ch. 16.8](/cours/recolte-fruitier-jus-cidre-confitures)) :
 - **Cible de vendange** : **19,5 à 23 °Brix** (densité de **1080 à 1095**), soit un titre alcoométrique potentiel d'environ **11,3 à 13,3 % vol.** *(repère : `% vol. ≈ °Brix × 0,58`, soit environ 17 g/L de sucre par degré d'alcool)*.
 - **Pépins mûrs** : croquez deux pépins ; s'ils sont verts et amers, il est encore trop tôt ; s'ils sont **brun noisette et croquants**, la maturité phénolique est atteinte.
 - **Tri sanitaire strict** : récoltez le matin au frais (12 à 16 °C) et écartez toute baie pourrie ou piquée (un seul kilo acétique contamine toute la cuve).
@@ -73,7 +73,7 @@ Les levures (*Saccharomyces cerevisiae*) convertissent le sucre : `C₆H₁₂O�
 
 Dès que la densité se stabilise sous **1000** (soit 0,992 à 0,998 au densimètre, vin sec en 2 à 4 semaines), le coussin de CO₂ disparaît et le vin devient très sensible à l'oxygène :
 1. **Soutirage (*racking*)** : siphonnez le vin clair dans une dame-jeanne propre pour abandonner les **lies grossières** (source d'odeur d'œuf pourri due au sulfure d'hydrogène, H₂S).
-2. **Ouillage à ras bord (règle vitale)** : remplissez chaque bonbonne **jusqu'au goulot (1 à 2 cm sous le bouchon)** ! Si un volume reste incomplet, passez en petits contenants (5 L, bouteilles) ou ajoutez des billes de verre propres. La moindre poche d'air réveille les bactéries aérobies ***Acetobacter*** qui oxydent l'éthanol en acide acétique (`C₂H₅OH + O₂ → CH₃COOH + H₂O`, [Ch. 27.2](/cours/pain-levain-farines-boissons)), provoquant une **piqûre acétique irréversible**.
+2. **Ouillage à ras bord (règle vitale)** : remplissez chaque bonbonne **jusqu'au goulot (1 à 2 cm sous le bouchon)** ! Si un volume reste incomplet, passez en petits contenants (5 L, bouteilles) ou ajoutez des billes de verre propres. La moindre poche d'air réveille les bactéries aérobies ***Acetobacter*** qui oxydent l'éthanol en acide acétique (`C₂H₅OH + O₂ → CH₃COOH + H₂O`, [Ch. 28.2](/cours/pain-levain-farines-boissons)), provoquant une **piqûre acétique irréversible**.
 3. **Élevage au frais (10 à 14 °C)** : 2 à 6 mois, avec un soutirage hivernal de clarification avant la mise en bouteille.
 
 :::terrain Sulfites (SO₂) ou vin sans sulfite ajouté : vérité pratique

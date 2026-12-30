@@ -4,7 +4,7 @@ Même dans une ferme ou un jardin résolument tourné vers les outils manuels, u
 
 ## 1. Petits moteurs 4 temps et 2 temps : ne jamais les confondre !
 
-Tondeuse, broyeur de branches, motopompe, groupe électrogène, débroussailleuse ou tronçonneuse ([Ch. 24.2](/cours/bucheronnage-securite-abattage-fendage)) : tous ces moteurs thermiques appartiennent à **deux familles** dont la lubrification est totalement opposée.
+Tondeuse, broyeur de branches, motopompe, groupe électrogène, débroussailleuse ou tronçonneuse ([Ch. 19.2](/cours/bucheronnage-securite-abattage-fendage)) : tous ces moteurs thermiques appartiennent à **deux familles** dont la lubrification est totalement opposée.
 
 - **Le moteur 4 temps (4T)** — *tondeuse, motopompe, broyeur, groupe électrogène* : il possède un **carter d'huile séparé** en bas du moteur (avec bouchon-jauge) et boit de l'**essence pure** (SP98 idéalement, voir ci-dessous). On vérifie le niveau d'huile **avant chaque grosse session** et on vidange **une fois par an** (ou toutes les 25–50 heures, moteur légèrement tiède pour que l'huile sale coule bien, avec de l'huile moteur adaptée type SAE 30 ou 10W-30/10W-40 — jamais d'huile de voiture au hasard sans vérifier la notice).
 - **Le moteur 2 temps (2T)** — *tronçonneuse, débroussailleuse, taille-haie, souffleur* : il n'a **pas de carter d'huile** (ce qui lui permet de fonctionner tête en bas ou penché sans déjauger !). C'est l'huile **mélangée directement à l'essence** (généralement **2 % d'huile spéciale 2T de synthèse**, soit `100 mL` d'huile pour `5 L` d'essence) qui lubrifie le piston et le vilebrequin à chaque tour.

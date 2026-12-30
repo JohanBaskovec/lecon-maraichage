@@ -296,7 +296,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Botanique du verger • Chapitre 16.1</p>
+        <p class="lab-kicker">Botanique du verger • Chapitre 16.3</p>
         <h3>Sélecteur de porte-greffe &amp; pollinisation : marier espèce, sol et espace</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

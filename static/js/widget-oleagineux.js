@@ -90,7 +90,7 @@ if (host) {
       oilLPerKg: 0.17,
       cakeRatio: 0.80,
       smokeC: 210,
-      use: "Cru, cuisson quotidienne & savonnerie à froid (SAP 0,134, Ch. 27.3)",
+      use: "Cru, cuisson quotidienne & savonnerie à froid (SAP 0,134, Ch. 29.5)",
       storage: "12–18 mois · bidon inox ou verre ambré à 14–18 °C (hors réfrigérateur)",
       cakeUse: "Grignons compostés (attention acidité/polyphénols : composter 6+ mois)",
       pressNote: "Ne se presse pas dans une petite presse à vis sèche (Piteba) : exige un moulin à huile (broyage + malaxage + presse ou décanteur).",

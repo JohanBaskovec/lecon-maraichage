@@ -120,7 +120,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calculateur hydrique • Chapitre 10.3</p>
+          <p class="lab-kicker">Calculateur hydrique • Chapitre 20.2</p>
           <h3>Dimensionner votre cuve d'eau de pluie</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

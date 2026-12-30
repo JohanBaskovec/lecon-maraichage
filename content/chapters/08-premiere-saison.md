@@ -31,7 +31,7 @@ Un calendrier potager n'est jamais identique à Brest, Lyon, Annecy ou Marseille
 | :--- | :--- | :--- | :--- |
 | **Océanique** (Ouest, Nord-Ouest) | Mi-avril à début mai | 1 à 2 semaines plus tôt | Vigilance limaces au printemps et aération des tomates contre le mildiou. |
 | **Tempéré de plaine** (référence du cours) | Mi-mai (*Saints de Glace*) | Repère de base | Paillage dès juin et successions radis → haricots → mâche. |
-| **Continental / Montagne** (Est, > 500 m) | Fin mai à début juin | 2 à 3 semaines plus tard | Voile P17, châssis froid ([chapitre 8.2](/cours/quatre-saisons-et-graines)) et variétés précoces. |
+| **Continental / Montagne** (Est, > 500 m) | Fin mai à début juin | 2 à 3 semaines plus tard | Voile P17, châssis froid ([chapitre 8.3](/cours/quatre-saisons-et-graines)) et variétés précoces. |
 | **Méditerranéen** (Sud, Sud-Est) | Fin mars à mi-avril | 3 à 4 semaines plus tôt | Paillage très épais (10–12 cm) l'été et grande seconde saison de semis d'automne-hiver. |
 
 :::terrain Le repère météo des « Saints de Glace » (11–13 mai)
@@ -80,4 +80,4 @@ Prenez 2 minutes chaque dimanche pour noter dans un petit cahier : la date de ch
 
 {{widget:planificateur-saison|Atelier interactif : planifiez une année de 3 cultures successives sur votre planche}}
 
-Envie d'aller encore plus loin dès votre deuxième saison ? Rendez-vous au **[chapitre 8.2](/cours/quatre-saisons-et-graines)** pour apprendre à **récolter 12 mois sur 12 grâce aux abris simples (voile P17, châssis froid)**, **produire vos propres graines reproductibles** et **passer sereinement à l'échelle** si votre potager grandit !
+Envie d'aller encore plus loin dès votre deuxième saison ? Rendez-vous au **[chapitre 8.3](/cours/quatre-saisons-et-graines)** pour apprendre à **récolter 12 mois sur 12 grâce aux abris simples (voile P17, châssis froid)**, **produire vos propres graines reproductibles** et **passer sereinement à l'échelle** si votre potager grandit !

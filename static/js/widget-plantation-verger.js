@@ -116,7 +116,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Plantation &amp; reprise • Chapitre 16.2</p>
+        <p class="lab-kicker">Plantation &amp; reprise • Chapitre 16.4</p>
         <h3>Planificateur de plantation &amp; calendrier d'arrosage sur 3 ans</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

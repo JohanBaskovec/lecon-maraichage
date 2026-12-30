@@ -130,7 +130,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Statuts &amp; fiscalité • Chapitre 22.2</p>
+        <p class="lab-kicker">Statuts &amp; fiscalité • Chapitre 26.4</p>
         <h3>Simuler son statut MSA, sa base Micro-BA (−87 %) &amp; son parcours Bio</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

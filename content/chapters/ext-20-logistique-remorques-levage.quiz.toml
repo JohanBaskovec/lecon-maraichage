@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 34.6 — Logistique rurale, remorques (PTAC/BE), sanglage & levage"
+intro = "Huit questions pratiques sur les seuils PTAC/PTRA et permis B/B96/BE en France, l'équilibrage anti-lacet sur la boule, les sangles EN 12195-2, le mouflage à poulies, le treuil Tirfor et la sécurité anti-coup de fouet."
+
+[[questions]]
+id = "logi-q1"
+kind = "choice"
+image = "remorque-arrimage-mouflage-levage.webp"
+prompt = "En observant cette planche (remorque équilibrée et sanglée, treuil Tirfor ancré sur arbre avec poutre sur rouleaux, et chèvre trépied à palan), comment doit impérativement être ancré le treuil Tirfor sur un arbre vivant sain ?"
+options = [
+  "En enroulant directement le câble acier nu ou une chaîne à 2 m de haut sur le tronc",
+  "En utilisant une sangle plate textile large (≥ 60–100 mm) placée au ras du sol (pied de tronc le plus solide, bras de levier minimal et protection du cambium)",
+  "En vissant deux tirefonds dans l'écorce du tronc",
+  "En accrochant le crochet directement autour d'une branche latérale"
+]
+correct_index = 1
+explanation = "Ancrer bas (au ras du sol) réduit le bras de levier qui pourrait déraciner l'arbre, et la sangle plate textile large (≥ 60–100 mm) répartit la pression sans cisailler l'écorce ni tuer le cambium vivant."
+
+[[questions]]
+id = "logi-q2"
+kind = "choice"
+prompt = "Votre voiture affiche un PTAC (F.2) de 2 350 kg et un PTRA (F.3) de 3 950 kg. Vous souhaitez tracter une remorque freinée de PTAC (F.2) 1 500 kg. Quel permis est exigé en France ?"
+options = [
+  "Le permis B seul, tant que la remorque roule à vide",
+  "La formation B96 (7 h en auto-école sans examen), car la remorque dépasse 750 kg et la somme des PTAC (2 350 + 1 500 = 3 850 kg) est comprise entre 3 501 et 4 250 kg",
+  "Le permis poids lourd C obligatoire",
+  "Aucun permis spécifique car F.3 est inférieur à 4 000 kg"
+]
+correct_index = 1
+explanation = "Le permis dépend de la SOMME DES PTAC sur cartes grises (même à vide !) : 2 350 + 1 500 = 3 850 kg, soit entre 3 501 et 4 250 kg avec remorque > 750 kg → formation B96 requise (et F.3 = 3 950 kg > 3 500 kg impose 90 km/h max sur autoroute / 80 km/h sur route)."
+
+[[questions]]
+id = "logi-q3"
+kind = "choice"
+prompt = "Quelle répartition de charge sur une remorque provoque le phénomène mortel de mise en lacet (louvoiement), et quelle règle d'or l'évite ?"
+options = [
+  "Une charge trop à l'arrière délestant la boule provoque la mise en lacet ; on la prévient en centrant les charges lourdes légèrement devant l'essieu pour obtenir 5 à 7 % du poids total sur la boule (sans dépasser S)",
+  "Une charge trop basse provoque la mise en lacet ; il faut empiler les objets lourds tout à l'arrière et en hauteur",
+  "Seule la couleur des sangles influence la mise en lacet",
+  "Il faut placer 0 kg exactement sur la boule d'attelage pour soulager les pneus"
+]
+correct_index = 0
+explanation = "Un chargement concentré derrière l'essieu allège ou soulève la boule d'attelage, fait perdre l'adhérence arrière du tracteur et amplifie violemment tout louvoiement. Viser 5 à 7 % du poids réel sur la boule (sans dépasser la charge verticale S) stabilise l'attelage."
+
+[[questions]]
+id = "logi-q4"
+kind = "choice"
+prompt = "Sur l'étiquette bleue d'une sangle à cliquet normée EN 12195-2, que signifient exactement LC et STF, et quel geste est indispensable 10 km après le départ ?"
+options = [
+  "LC = Longueur de Corde, STF = Solidité Tout Format ; aucun contrôle nécessaire après le départ",
+  "LC = Capacité d'arrimage maximale (daN), STF = Force de tension standard exercée par le cliquet (clé en arrimage plaquant) ; contrôler et resserrer impérativement les sangles après 10 km",
+  "LC = Levage Certifié sur grue ; STF = Sangle Tolérant les arêtes vives sans protection",
+  "LC et STF désignent la pression de gonflage des pneus de remorque"
+]
+correct_index = 1
+explanation = "LC (Lashing Capacity) indique la capacité d'arrimage et STF (Standard Tension Force) la force de serrage du cliquet pour écraser la charge (arrimage plaquant). Les vibrations tassant toujours la charge, un contrôle après 10 km est incontournable."
+
+[[questions]]
+id = "logi-q5"
+kind = "choice"
+prompt = "Vous utilisez un mouflage à 4 brins porteurs (4 réas de poulies standard, ~10 % de pertes par frottement par réa) pour lever verticalement une charge de 200 kg sur 2 mètres. Quels sont environ la force réelle à tirer et la longueur de corde nécessaire ?"
+options = [
+  "200 kgf de traction et 0,5 m de corde",
+  "Environ 70 kgf de traction (50 kgf théoriques × 1,40 de frottements) et 8 mètres de corde à avaler (2 m × 4 brins)",
+  "Exactement 20 kgf de traction et 2 mètres de corde",
+  "10 kgf de traction et 1 mètre de corde"
+]
+correct_index = 1
+explanation = "Théoriquement F = 200 / 4 = 50 kgf, mais 4 poulies ajoutent environ +40 % de pertes par frottement (≈ 70 kgf réels), et la longueur de corde à tirer est multipliée par le nombre de brins : 2 m × 4 = 8 m."
+
+[[questions]]
+id = "logi-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une sangle d'arrimage bleue EN 12195-2 de forte capacité (LC = 2 500 daN) peut être utilisée sans danger comme élingue pour soulever et suspendre une poutre lourde au bout d'une chèvre de levage."
+answer = false
+explanation = "Faux ! Les sangles d'arrimage (EN 12195-2, coefficient de sécurité 2) sont STRICTEMENT INTERDITES en levage suspendu. Le levage exige des élingues certifiées EN 1492 (coefficient de sécurité 7) avec CMU gravée."
+
+[[questions]]
+id = "logi-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Lors d'un treuillage au Tirfor sous forte tension, poser une couverture lourde ou un drap lesté au milieu du câble tendu permet d'amortir et de rabattre le câble au sol en cas de rupture (sécurité anti-coup de fouet)."
+answer = true
+explanation = "Vrai ! La masse posée au milieu du câble absorbe une grande partie de l'énergie cinétique de retour en cas de rupture, en complément de l'interdiction absolue de rester dans l'axe du câble ou dans l'angle interne d'une poulie."
+
+[[questions]]
+id = "logi-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre logique ces 4 étapes clés pour charger, sangler et partir en sécurité avec une remorque freinée de 1 200 kg :"
+steps = [
+  "Vérifier sur cartes grises la compatibilité permis (B/B96/BE), PTAC remorque et PTRA (F.3) du tracteur ainsi que la pression des pneus à froid",
+  "Répartir les masses lourdes au centre et légèrement devant l'essieu (centre de gravité bas) afin d'obtenir 5 à 7 % du poids total sur la boule (sans dépasser S)",
+  "Arrimer solidement avec sangles EN 12195-2 (arêtes vives protégées, arrimage direct croisé ou plaquant sur tapis antidérapant) et brins libres rangés",
+  "Contrôler verrouillage de tête, câble de rupture au point fixe, feux et roue jockey relevée, puis revérifier la tension des sangles après 10 km"
+]
+explanation = "On valide toujours la légalité et l'état mécanique avant de charger équilibré devant l'essieu (5–7 % sur boule), d'arrimer avec protections d'arêtes, puis de faire le tour pré-départ et le resserrage à 10 km."

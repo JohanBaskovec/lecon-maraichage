@@ -40,11 +40,11 @@ Changez d'aiguille toutes les 8–10 heures de couture lourde et accordez son ca
 Partez impérativement d'une **toile 100 % coton ou lin lourde à tissage très serré (300–450 g/m²)**, lavée une fois à chaud **sans adoucissant** et bien sèche (une toile lâche fuit toujours !).
 
 :::attention Sécurité incendie : bain-marie STRICT & chiffons d'huile de lin !
-**Ne faites JAMAIS fondre cire, huile ou résine directement sur flamme ou plaque brûlante** (risque d'embrasement brutal !) : travaillez **strictement au bain-marie doux (75–85 °C)**. Et étendez immédiatement tout chiffon imbibé d'**huile de lin à plat dehors** jusqu'à séchage complet contre le risque réel d'**autocombustion** ([Ch. 28.2](/cours/bois-vert-outils-manches-forge)).
+**Ne faites JAMAIS fondre cire, huile ou résine directement sur flamme ou plaque brûlante** (risque d'embrasement brutal !) : travaillez **strictement au bain-marie doux (75–85 °C)**. Et étendez immédiatement tout chiffon imbibé d'**huile de lin à plat dehors** jusqu'à séchage complet contre le risque réel d'**autocombustion** ([Ch. 30.2](/cours/bois-vert-outils-manches-forge)).
 :::
 
 ### Deux recettes éprouvées & pose à chaud
-- **Formule souple 100 % naturelle (tabliers, sacs de récolte, trousses)** : **65 % cire d'abeille pure** ([Ch. 25.5](/cours/apiculture-abeilles-miel-cire)) + **35 % huile de lin cuite sans plomb** (`~90–110 g/m²`).
+- **Formule souple 100 % naturelle (tabliers, sacs de récolte, trousses)** : **65 % cire d'abeille pure** ([Ch. 22.4](/cours/apiculture-abeilles-miel-cire)) + **35 % huile de lin cuite sans plomb** (`~90–110 g/m²`).
 - **Formule « pluie battante » (vestes, guêtres, bâches)** : **50 % cire d'abeille** + **35 % cire dure / paraffine** + **15 % colophane** *(ou variante 100 % sans paraffine : **60 % cire d'abeille + 25 % huile de lin + 15 % colophane**)* (résine de pin pilée qui durcit le film, améliore l'accroche et limite les marques blanches aux plis ; `~110–130 g/m²`).
 - **Imprégnation thermique** : badigeonnez au pinceau en **2 couches fines** sur toile tendue, puis passez un **sèche-cheveux chaud** (ou un vieux fer tiède sur papier sulfurisé) pour que la cire pénètre au cœur du fil par capillarité. Laissez durcir **24 à 72 h**, toile suspendue.
 - **Entretien** : **zéro machine, zéro eau chaude, zéro lessive !** Brossez la boue sèche, rincez à l'éponge froide et retouchez les plis usés tous les 1–2 ans.
@@ -52,19 +52,19 @@ Partez impérativement d'une **toile 100 % coton ou lin lourde à tissage très 
 ## 3. Cuir, chaussures de travail & point sellier (durer 10–15 ans)
 
 ### L'erreur fatale n° 1 : sécher ses bottes près du poêle ou du radiateur
-Le cuir est un réseau de fibres de **collagène tanné** ([Ch. 25.8](/cours/abattage-salaison-charcuterie-tannage)). Mouillé puis chauffé **au-dessus de 40–45 °C**, le collagène se rétracte et craque définitivement !
+Le cuir est un réseau de fibres de **collagène tanné** ([Ch. 23.3](/cours/abattage-salaison-charcuterie-tannage)). Mouillé puis chauffé **au-dessus de 40–45 °C**, le collagène se rétracte et craque définitivement !
 - **Séchage juste** : brossez la boue à l'eau tiède (l'argile sèche pompe la graisse du cuir), retirez les semelles et les lacets, **bourrez l'intérieur de papier journal froissé** (changé après 3–4 h) et laissez sécher lentement à **18–22 °C loin de toute source de chaleur**.
-- **Nourrir sobrement** : toutes les 4–8 semaines en saison humide, massez une fine noisette de **baume maison** (**30 % cire d'abeille + 70 % suif fondu [Ch. 25.8](/cours/abattage-salaison-charcuterie-tannage) ou huile stable**) sur le cuir sec *(évitez la cire lourde sur les chaussures à membrane respirante type Gore-Tex !).*
+- **Nourrir sobrement** : toutes les 4–8 semaines en saison humide, massez une fine noisette de **baume maison** (**30 % cire d'abeille + 70 % suif fondu [Ch. 23.3](/cours/abattage-salaison-charcuterie-tannage) ou huile stable**) sur le cuir sec *(évitez la cire lourde sur les chaussures à membrane respirante type Gore-Tex !).*
 
 ### Le point sellier (*saddle stitch*) à 2 aiguilles : la couture indestructible
-Contrairement au point machine qui se défait d'un seul trait dès qu'une boucle casse, le **point sellier** (étuis d'outils, courroies, sangles en cuir 2–4 mm) utilise **un seul fil de lin ou polyester poissé à la cire** (`0,8–1 mm`, longueur = **4× la couture**) muni de **deux aiguilles à bout rond** passant en sens inverse dans chaque trou d'**alêne losange à 45°** (pas 4–5 mm). Chaque point forme un **« 8 » verrouillé indépendant** : même si une ronce tranche un fil, le reste ne bouge pas ([Ch. 28.3](/cours/cordages-noeuds-laine-textiles)).
+Contrairement au point machine qui se défait d'un seul trait dès qu'une boucle casse, le **point sellier** (étuis d'outils, courroies, sangles en cuir 2–4 mm) utilise **un seul fil de lin ou polyester poissé à la cire** (`0,8–1 mm`, longueur = **4× la couture**) muni de **deux aiguilles à bout rond** passant en sens inverse dans chaque trou d'**alêne losange à 45°** (pas 4–5 mm). Chaque point forme un **« 8 » verrouillé indépendant** : même si une ronce tranche un fil, le reste ne bouge pas ([Ch. 30.4](/cours/cordages-noeuds-laine-textiles)).
 
 ### Réparer proprement une botte en caoutchouc
 Poncez légèrement autour du trou sec (grain 120), dégraissez à l'alcool, appliquez une fine couche de **colle caoutchouc vulcanisante (rustine vélo ou néoprène souple)** sur la botte et sur la rustine aux bords arrondis, attendez **3 à 5 min** jusqu'au séchage au toucher (hors poisse), puis marouflez fortement !
 
 ## 4. De la laine filée au vêtement utile : reprisage, tricot & tissage simple
 
-Dans le prolongement du [Ch. 28.3](/cours/cordages-noeuds-laine-textiles) (lavage sans feutrer, filage, teintures) :
+Dans le prolongement du [Ch. 30.4](/cours/cordages-noeuds-laine-textiles) (lavage sans feutrer, filage, teintures) :
 
 - **Reprisage en tissage sur champignon (*darning*)** : glissez un **champignon en bois** (ou une petite courge ou un bocal lisse) sous un talon de chaussette ou un coude de pull troué, puis posez un fil de contour à 1 cm en zone saine pour bloquer les mailles. Tendez ensuite des fils parallèles (**chaîne**, tous les 2 mm) avec une aiguille à laine à bout rond, puis tissez perpendiculairement (**trame**, 1 dessus / 1 dessous alterné) pour reconstruire une pièce plate, souple et confortable dans la botte !
 
@@ -73,7 +73,7 @@ Dans le prolongement du [Ch. 28.3](/cours/cordages-noeuds-laine-textiles) (lavag
 | **Tricot** (*2 aiguilles ou circulaires*) | Un seul fil bouclé à partir de **2 points de base** (**maille endroit** et **maille envers** → point mousse, jersey, côtes élastiques 1/1 ou 2/2). | **Extensible**, souple, emprisonne beaucoup d'air chaud dans un petit volume. | **Moufles** (bien plus chaudes que des gants !), **mitaines** de taille/récolte (doigts libres, poignets au chaud), bonnets, tours de cou, chaussettes épaisses. |
 | **Tissage simple** (*métier à peigne envergeur / rigid-heddle loom*) | Fils tendus (**chaîne**) séparés en deux nappes alternées (**foule**) par un peigne à fentes/trous, croisés par une **navette** (**trame**). Prise en main en un week-end ! | **Stable, peu extensible**, coupe-vent et très résistant à l'abrasion. | Écharpes chaudes, plaids/couvertures en laine, torchons en lin/chanvre durables, sangles et sacs solides. |
 
-Gardez l'équilibre réaliste du [Ch. 32.2](/cours/autonomie-realiste-bilan-collectif) : tisser intégralement toute sa garde-robe depuis la toison brute demande des centaines d'heures (artisanat-passion admirable, pas un gain de temps). En revanche, **repriser ses pulls et chaussettes, tricoter ses accessoires chauds d'hiver, cirer son tablier et entretenir ses bottes en cuir** offrent un gain financier, thermique et écologique immédiat dès la première saison !
+Gardez l'équilibre réaliste du [Ch. 36.1](/cours/autonomie-realiste-bilan-collectif) : tisser intégralement toute sa garde-robe depuis la toison brute demande des centaines d'heures (artisanat-passion admirable, pas un gain de temps). En revanche, **repriser ses pulls et chaussettes, tricoter ses accessoires chauds d'hiver, cirer son tablier et entretenir ses bottes en cuir** offrent un gain financier, thermique et écologique immédiat dès la première saison !
 
 :::retenir Les 5 règles d'or de la couture utilitaire, du cuir & de la laine
 1. **Machine & aiguilles** : une mécanique ancienne tout métal + l'aiguille adaptée (`90/14` toile, `100/16–110/18` jean) + du fil solide suppriment 90 % des blocages.

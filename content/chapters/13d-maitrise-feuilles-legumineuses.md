@@ -61,10 +61,24 @@ Arrachez une racine d'un pied de haricot ou de fève au moment de la floraison e
 3. **Haricots à rames ou haricots nains** : sur la même surface au sol, un haricot à rames palissé sur un tipi ou un filet de 2 m de haut produit **2 à 3 fois plus longtemps et deux fois plus de kilos au m²** que le haricot nain, et se cueille debout sans mal de dos ! En revanche, le nain produit plus tôt (55 jours contre 70 jours) : combinez **1 série de haricots nains en mai et 1 rang à rames en juin** pour une abondance continue jusqu'en octobre !
 4. **Règle de fin de cycle (indispensable pour le bonus azoté !)** : coupez les tiges au ras du sol en laissant les racines en terre **et laissez les fanes coupées en paillis sur la planche** (environ **70 % de l'azote résiduel** se trouve dans les parties aériennes, et non uniquement dans les racines !). Après une récolte en vert dont les fanes restent sur place, enchaînez avec une culture exigeante (choux d'automne, épinards ou tomates au printemps suivant) qui valorisera cet apport.
 
+## 5. Épinards, blettes, feuilles d'hiver et conduite fine des pois et fèves
+
+Un potager autonome en feuilles ne repose pas uniquement sur la laitue : quatre autres espèces assurent le relais thermique là où la laitue souffre du froid ou de la chaleur.
+
+### Épinard, blette et feuilles d'inter-saison
+- **Épinard (*Spinacia oleracea*)** : plante de **jours courts et frais** (`5–18 °C`) ! Semé trop tard au printemps (après mi-avril), l'allongement du jour au-delà de `14 h` déclenche une montée à graines immédiate. Les deux vraies fenêtres royales sont **fin février–mars** (variétés printemps à résistance mildiou *Peronospora farinosa* : *Géant d'Hiver*, *Matador*, *Space*) et **fin août–septembre** (récolte tout l'automne puis redémarrage explosif en mars !).
+- **Blette / poirée (*Beta vulgaris* var. *cicla*)** : quasi indestructible d'avril à décembre (`−5 °C` sans abri), semée en mini-mottes (1 glomérule éclairci à 1 plant) tous les `35 cm`. Récoltez **feuille par feuille à l'extérieur** (jamais en rasant le cœur !) : 6 pieds suffisent à une famille de 4 personnes pendant 8 mois.
+- **Trio d'hiver et de canicule** : en hiver, **mâche** (*Coquille de Louviers*, *Verte de Cambrai*, semée en août-septembre sur sol ferme non ameubli en profondeur !) et **claytone de Cuba** (pourpier d'hiver, `−10 °C`, 3 à 4 coupes) ; en pleine canicule de juillet-août, **pourpier doré** et **tétragone cornue** prospèrent à `35 °C` quand l'épinard capitule.
+
+### Pois, fèves et haricots : 3 points techniques de maraîcher
+1. **Pois lisses vs pois ridés** : les **pois à grains lisses** (*Petit Provençal*, *Douce Provence*) résistent au froid humide et se sèment dès **février–mars** (ou novembre en climat doux), alors que les **pois à grains ridés** (*Merveille de Kelvedon*, *Téléphone*), beaucoup plus sucrés, pourrissent en sol froid et attendent **avril** (`≥ 10 °C`).
+2. **Fève (*Vicia faba*) et puceron noir (*Aphis fabae*)** : semez-la tôt (**octobre–novembre** au Sud/Ouest ou **février** ailleurs) pour qu'elle fleurisse avant le pic de pucerons de mai. Dès que **6 à 7 étages de fleurs** sont noués, **pincez le sommet tendre des tiges** : vous supprimez la zone préférée des pucerons noirs et vous accélérez le remplissage des gousses !
+3. **Coulure florale du haricot au-delà de `30–32 °C`** : par canicule sèche, le pollen du haricot devient stérile et les fleurs tombent sans former de gousses. Maintenez un sol frais par paillage épais (`8 cm`) et privilégiez un **bref bassinage matinal** ou un voile d'ombrage `35 %` sur la série d'été ; contre la **bruche du haricot** en graine sèche, passez les grains secs `72 h` au congélateur à `−18 °C` ([Ch. 17.3](/cours/legumineuses-seches-garde-bruches)).
+
 :::retenir L'essentiel des salades en continu et des légumineuses
 - **Thermodormance (> 24–25 °C)** : faites lever vos laitues d'été 72 h au frais (16–20 °C) ou après 24 h de prétraitement par le froid (*priming*) au réfrigérateur, et passez aux batavias et aux romaines d'été.
-- **Séries courtes et mesclun** : semez **8 à 12 plants toutes les 2 à 3 semaines** et coupez le mesclun à **2,5–3 cm** au-dessus du cœur pour obtenir 3 à 4 repousses.
-- **Fabacées actives** : zéro compost avant les haricots et les pois, sol ≥ 15 °C pour le haricot, nodosités **rose vif** (léghémoglobine fixant N₂) et **restitution sur place des racines et des fanes** après une récolte en vert !
+- **Séries courtes et relais 4 saisons** : semez **8 à 12 salades toutes les 2 à 3 semaines**, coupez le mesclun à **2,5–3 cm** au-dessus du cœur et utilisez épinards d'automne, blettes, mâche et claytone pour couvrir les 12 mois.
+- **Fabacées actives** : zéro compost avant haricots/pois/fèves, sol ≥ 15 °C pour le haricot, pois lisses au froid vs ridés au doux, pincement des fèves à 6–7 étages, nodosités **rose vif** (léghémoglobine fixant N₂) et **restitution sur place des racines et des fanes** après une récolte en vert !
 :::
 
 ## Atelier interactif : générateur de séries successives (salades et haricots)

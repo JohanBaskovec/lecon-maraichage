@@ -4,7 +4,7 @@ Produire son propre lait, ses yaourts, ses fromages fermiers ou sa laine tout en
 
 ## 1. Les producteurs de lait : chèvre, brebis ou vache rustique ?
 
-Un principe biologique souvent oublié par les néophytes : **aucun mammifère ne produit de lait sans avoir mis bas** ! Produire du lait implique donc chaque année (ou tous les 18–24 mois en lactation longue chez certaines chèvres) une **saillie**, une **gestation**, une **mise bas**, puis la gestion honnête des jeunes nés (chevreaux, agneaux, veaux : garde, vente, ou filière viande en abattoir agréé — [Ch. 25.10](/cours/reglementation-elevage-sanitaire)).
+Un principe biologique souvent oublié par les néophytes : **aucun mammifère ne produit de lait sans avoir mis bas** ! Produire du lait implique donc chaque année (ou tous les 18–24 mois en lactation longue chez certaines chèvres) une **saillie**, une **gestation**, une **mise bas**, puis la gestion honnête des jeunes nés (chevreaux, agneaux, veaux : garde, vente, ou filière viande en abattoir agréé — [Ch. 23.4](/cours/reglementation-elevage-sanitaire)).
 
 | Espèce | Races rustiques adaptées | Production laitière | Surface minimale (par bête) | Bénéfices majeurs | Inconvénients majeurs |
 | --- | --- | --- | --- | --- | --- |
@@ -20,11 +20,11 @@ Un principe biologique souvent oublié par les néophytes : **aucun mammifère n
 
 ## 2. Les producteurs de laine et l'écopâturage en verger-potager
 
-Si vous ne voulez pas l'astreinte quotidienne de la traite, les **moutons rustiques à laine** (Ouessant, Solognot, Landes de Bretagne, **Shropshire** — réputé pour ne presque pas abîmer les écorces d'arbres en verger) ou les **alpagas** assurent un entretien silencieux de vos prairies et vergers-potagers ([Ch. 15.3](/cours/agroforesterie-verger-potager)).
+Si vous ne voulez pas l'astreinte quotidienne de la traite, les **moutons rustiques à laine** (Ouessant, Solognot, Landes de Bretagne, **Shropshire** — réputé pour ne presque pas abîmer les écorces d'arbres en verger) ou les **alpagas** assurent un entretien silencieux de vos prairies et vergers-potagers ([Ch. 18.3](/cours/agroforesterie-verger-potager)).
 
 - **La tonte annuelle (mai–juin)** : elle est **indispensable pour le bien-être animal** (coups de chaleur estivaux et risque mortel de myiases — larves de mouches sous une toison souillée). Faites appel à un tondeur professionnel (5 à 10 €/brebis, ou suivez une formation) : une brebis produit **1,5 à 4 kg de laine brute par an**.
 - **Trois débouchés concrets pour la laine brute** :
-  1. **Paillage horticole au potager** (le plus simple !) : posée brute en collerette autour des jeunes fruitiers, tomates ou courges, elle retient l'eau, bloque les adventices, décourage les limaces et contient 9–12 % d'azote libéré lentement ([Ch. 25.1](/cours/fumiers-et-amendements-animaux)).
+  1. **Paillage horticole au potager** (le plus simple !) : posée brute en collerette autour des jeunes fruitiers, tomates ou courges, elle retient l'eau, bloque les adventices, décourage les limaces et contient 9–12 % d'azote libéré lentement ([Ch. 21.1](/cours/fumiers-et-amendements-animaux)).
   2. **Feutrage artisanal ou isolation low-tech** (après lavage à l'eau chaude et au savon doux sans agiter brutalement pour éviter le feutrage prématuré).
   3. **Filage et tricot** (races à fibre fine : Mérinos, Île-de-France, ou alpaga et lapin angora — travail long de triage, lavage, cardage et filage).
 
@@ -41,6 +41,24 @@ La solution biologique s'appelle le **pâturage tournant dynamique** :
 4. **Protégez impérativement chaque jeune arbre fruitier** avec un corset grillagé rigide solidement tuteuré à 3 piquets (surtout avec des chèvres !).
 
 {{schema:paturage-tournant-dynamique}}
+
+## 4. Conduite concrète des petits ruminants (chèvres & brebis) : abri, traite, onglons et rythme annuel
+
+Si les bovins rustiques font désormais l'objet d'un chapitre complet à part (ainsi que la conduite fine du pâturage tournant et des rations fourragères), réussir au quotidien avec **2 à 6 chèvres ou brebis** tient à quatre savoir-faire pratiques que l'on apprend trop souvent à ses dépens :
+
+### 1) La chèvrerie / bergerie : sèche, lumineuse et ventilée SANS courant d'air
+- **Surface minimale en bâtiment** : comptez **`1,5 à 2 m²` par chèvre ou brebis** (`2,5 m²` avec ses petits) sur **aire paillée accumulée** (repaillée proprement chaque jour pour garder un couchage toujours sec et chaud). Une chèvre déteste littéralement la pluie : un abri ouvert plein Sud ou Sud-Est avec un retour coupe-vent est obligatoire toute l'année.
+- **Ventilation sans courant d'air** : l'air vicié chargé d'ammoniac (`NH₃`) déclenche des **pneumonies mortelles** chez les chevreaux et agneaux, mais un courant d'air glacial au ras du sol les refroidit tout autant. L'entrée d'air doit être haute (au-dessus de `1,80 m`, bardage à claire-voie ou filet brise-vent) et la sortie au faîtage.
+- **Râtelier anti-gaspillage** : ne posez **jamais** le foin par terre ! Une chèvre refuse tout brin piétiné ou souillé (jusqu'à `40 %` de perte). Utilisez un râtelier mural ou une auge-cornadis à hauteur de poitrail, avec planche de récupération dessous, et gardez toujours un bac d'eau propre tiédie l'hiver (une chèvre en lactation boit **`6 à 12 L` d'eau par jour**).
+
+### 2) Protocole rigoureux de traite, prévention des mammites et tarissement
+- **Geste de traite manuelle (sans tirer sur le trayon !)** : pincez la base du trayon entre le pouce et l'index pour emprisonner le lait dans la citerne, puis fermez successivement majeur, annulaire et auriculaire vers le bas pour expulser le jet sans jamais étirer ni irriter le canal du trayon.
+- **Prévention des mammites** : lavez et essuyez les trayons avec une lavette propre à usage unique, **tirez les 2 premiers jets dans un bol à fond noir** (dépistage immédiat de grumeaux = mammite clinique !) et surveillez les mammites subcliniques par un **test CMT** (*California Mastitis Test*) mensuel. Une mamelle chaude, dure, rouge ou douloureuse impose un appel vétérinaire rapide.
+- **Tarissement obligatoire (`6 à 8 semaines` avant la mise bas)** : n'épuisez jamais une laitière ! Arrêtez la traite progressivement (passage à 1 traite/jour, suppression des concentrés, foin sec uniquement) deux mois avant le terme pour permettre au tissu mammaire de se régénérer et de synthétiser un **colostrum riche en immunoglobulines** ([Ch. 23.2](/cours/reproduction-elevage-couvaison-essaimage)).
+
+### 3) Soins des pieds (parage) et calendrier annuel du petit troupeau
+- **Parage des onglons tous les `2 à 4 mois`** : sur prairie souple (sans rochers), la corne pousse en continu et se replie sous la sole, piégeant boue et bactéries anaérobies (*Dichelobacter nodosus*, agent du **piétin**). Asseyez la brebis sur son arrière-train (ou immobilisez la chèvre sur le quai de traite), nettoyez la sole à la curette et taillez la muraille à ras de la sole avec une **rénette ou une cisaille à onglons bien affûtée**, sans jamais faire saigner le tissu rosé vivant.
+- **Rythme des 4 saisons** : **automne** (lutte / saillie en jours décroissants, cure de foin de qualité, rentrée progressive) → **hiver** (gestation, préparation du box de mise bas, contrôle des stocks de foin) → **printemps** (mises bas, colostrum, démarrage traite, sortie progressive à l'herbe + foin anti-météorisation, **tonte des brebis en mai-juin**) → **été** (pâturage tournant, ombre obligatoire, suivi FAMACHA/coproscopie anti-strongles, fenaison).
 
 :::attention Jamais seul, jamais sans foin d'hiver — et 4 urgences mortelles à connaître !
 Chèvres, brebis et vaches sont des **espèces strictement grégaires** : garder un animal isolé génère stress chronique, bêlements incessants et baisse d'immunité (comptez toujours **au minimum 2 à 3 individus**). Par ailleurs, même sur un grand terrain, l'herbe ne pousse presque plus de novembre à mars : prévoyez un **stock de foin sec à l'abri** (environ 1,5 à 2 kg par jour et par chèvre ou brebis, soit ~300–400 kg de foin par hiver et par bête), de l'eau propre hors gel et une **pierre à sel minérale adaptée**. Retenez enfin **quatre dangers aigus mortels au jardin-verger** :

@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 586px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 586px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="586">
+<svg viewBox="0 0 1140 586" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="soil-pasture" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8B6B4A"/>
+      <stop offset="100%" stop-color="#61472E"/>
+    </linearGradient>
+    <pattern id="hay-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#B67A22" stroke-width="2" opacity="0.5"/>
+    </pattern>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B67A22"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="586" fill="url(#paper-bg)"/>
+
+  <!-- ======================================================================= -->
+  <!-- TOP-LEFT PANEL: COURBE SIGMOÏDE HERBE + RÈGLE HAUTEURS & LARVES L3      -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="14" width="632" height="316" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Courbe sigmoïde de repousse (Voisin) &amp; règle des hauteurs</text>
+
+  <!-- Shared Y-axis scale: 0 cm = y286, 30 cm = y76 (7 px per cm!) -->
+  <!-- 5 cm = y251 | 7 cm = y237 | 18 cm = y160 | 25 cm = y111 | 30 cm = y76 -->
+
+  <!-- Horizontal biological height bands across curve area (x=72..446) -->
+  <!-- Strongles L3 danger zone 0–5 cm (y=251..286) -->
+  <rect x="72" y="251" width="374" height="35" fill="#F7E9E5" opacity="0.88"/>
+  <!-- Optimal Flamme de la repousse band 7–25 cm (y=111..237) -->
+  <rect x="72" y="111" width="374" height="126" fill="#EDF3EC" opacity="0.62"/>
+  <!-- Overmature heading zone >25 cm (y=72..111) -->
+  <rect x="72" y="72" width="374" height="39" fill="#FAF0D9" opacity="0.58"/>
+
+  <!-- Horizontal reference dashed lines -->
+  <line x1="72" y1="111" x2="630" y2="111" stroke="#2F5938" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <line x1="72" y1="160" x2="630" y2="160" stroke="#2F5938" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="72" y1="237" x2="630" y2="237" stroke="#B67A22" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <line x1="72" y1="251" x2="630" y2="251" stroke="#A63F2B" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Axes -->
+  <line x1="72" y1="68" x2="72" y2="286" stroke="#5D4F42" stroke-width="1.8"/>
+  <line x1="72" y1="286" x2="450" y2="286" stroke="#5D4F42" stroke-width="1.8"/>
+
+  <!-- Y axis ticks & cm labels -->
+  <g class="sans" font-size="10.8" text-anchor="end">
+    <text x="66" y="80" fill="#5D4F42">30 cm</text>
+    <text x="66" y="115" font-weight="700" fill="#26482B">25 cm</text>
+    <text x="66" y="164" font-weight="700" fill="#26482B">18 cm</text>
+    <text x="66" y="236" font-weight="700" fill="#7A4F10">7 cm</text>
+    <text x="66" y="256" font-weight="700" fill="#7D2919">5 cm</text>
+    <text x="66" y="290" fill="#5D4F42">0 cm</text>
+  </g>
+
+  <!-- X axis rest days (J0=72, J10=152, J20=232, J30=312, J40=392, J45=432) -->
+  <g class="sans" font-size="10.8" fill="#5D4F42" text-anchor="middle">
+    <text x="72" y="302">J0</text>
+    <text x="152" y="302">J10</text>
+    <text x="232" y="302">J20</text>
+    <text x="312" y="302" font-weight="700" fill="#26482B">J30</text>
+    <text x="392" y="302">J40</text>
+    <text x="256" y="319" font-weight="700">Jours de repos entre deux passages</text>
+  </g>
+
+  <!-- SIGMOID REGROWTH CURVE (S-curve: slow start -> explosive surge -> heading plateau) -->
+  <path d="M 74 240 C 118 236, 152 224, 188 184 C 224 144, 258 118, 308 106 C 352 96, 396 86, 442 83"
+        fill="none" stroke="#2F5938" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- Highlight optimal grazing window dot on sigmoid -->
+  <circle cx="272" cy="120" r="6" fill="#2F5938" stroke="#FFFDF8" stroke-width="1.8"/>
+  <circle cx="152" cy="222" r="5" fill="#B67A22" stroke="#FFFDF8" stroke-width="1.5"/>
+
+  <!-- Phase callouts directly on plot -->
+  <rect x="82" y="182" width="106" height="32" rx="5" fill="#FFFDF8" stroke="#B67A22" stroke-width="1.1"/>
+  <text x="135" y="196" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#7A4F10">1. Reprise lente</text>
+  <text x="135" y="209" text-anchor="middle" class="sans" font-size="9.5" fill="#5D4F42">(réserves racinaires)</text>
+
+  <rect x="242" y="140" width="194" height="38" rx="6" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="339" y="156" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#26482B">2. « Flamme de la repousse »</text>
+  <text x="339" y="171" text-anchor="middle" class="sans" font-size="10.4" fill="#2F5938">60–90 kg MS/ha/j · Entrée 18–25 cm ✓</text>
+
+  <text x="358" y="75" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#7A4F10">3. Épiaison · lignine (fauche foin)</text>
+  <text x="256" y="273" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">⚠ 0–5 cm : ~80 % des larves L3 de strongles ! (jamais raser à blanc)</text>
+
+  <!-- RIGHT SUB-PANEL: VISUAL GRASS TUFT RULER ALIGNED TO SAME Y-AXIS (x=462..634) -->
+  <rect x="462" y="286" width="172" height="28" rx="4" fill="url(#soil-pasture)"/>
+  <!-- Lush drawn grass tuft reaching 24 cm (y=118) -->
+  <g transform="translate(514,286)">
+    <!-- Roots -->
+    <path d="M 0 0 L -14 20 M 0 0 L -4 24 M 0 0 L 8 23 M 0 0 L 18 19" stroke="#E5D5BC" stroke-width="1.5"/>
+    <!-- Base stem zone 0-5 cm with tiny L3 strongle worms -->
+    <path d="M -24 0 L -34 -96 M -18 0 L -24 -146 M -10 0 L -14 -168 M -2 0 L -2 -172 M 6 0 L 10 -164 M 14 0 L 22 -148 M 22 0 L 32 -118"
+          fill="none" stroke="#2F5938" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M -14 0 L -38 -126 M 12 0 L 36 -130 M 2 0 L -18 -154 M -4 0 L 18 -158"
+          fill="none" stroke="#5A8B5E" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Tiny red wavy L3 larvae concentrated in bottom 0-5 cm (y=-30..0) -->
+    <path d="M -20 -12 Q -16 -16 -12 -12 M 4 -22 Q 8 -26 12 -22 M -4 -8 Q 0 -12 4 -8 M 14 -14 Q 18 -18 22 -14"
+          fill="none" stroke="#A63F2B" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <!-- Right tags aligned directly to grass heights -->
+  <rect x="550" y="116" width="84" height="38" rx="5" fill="#2F5938"/>
+  <text x="592" y="132" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#FFF">✓ ENTRÉE</text>
+  <text x="592" y="147" text-anchor="middle" class="sans" font-size="10.5" fill="#E3EFE4">18–25 cm</text>
+
+  <rect x="550" y="210" width="84" height="34" rx="5" fill="#B67A22"/>
+  <text x="592" y="224" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">✓ SORTIE</text>
+  <text x="592" y="238" text-anchor="middle" class="sans" font-size="10.2" fill="#FAF0D9">≥ 6–8 cm</text>
+
+  <rect x="550" y="250" width="84" height="32" rx="5" fill="#A63F2B"/>
+  <text x="592" y="264" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#FFF">⚠ Larves L3</text>
+  <text x="592" y="276" text-anchor="middle" class="sans" font-size="9.5" fill="#FCE9E5">0–5 cm</text>
+
+  <!-- ======================================================================= -->
+  <!-- TOP-RIGHT PANEL: PLAN 12 PADDOCKS (3 J SÉJOUR / 33 J REPOS)             -->
+  <!-- ======================================================================= -->
+  <rect x="660" y="14" width="466" height="316" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="678" y="38" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">2. Plan cellulaire : 12 paddocks (3 j séjour / 33 j repos)</text>
+
+  <!-- 12 paddocks arranged around a central access alley + mobile water trough -->
+  <!-- Top row: P1..P6 (x=678..1108, 6 cells × 70 px = 420 + gaps) -->
+  <!-- Wait: 4 columns × 3 rows looks even cleaner & larger! -->
+  <!-- Top bank: P1..P6 (y=56..126), Central Water Alley (y=130..162), Bottom bank: P7..P12 (y=166..236) -->
+  <g transform="translate(678,54)">
+    <!-- Outer perimeter fence -->
+    <rect x="0" y="0" width="430" height="190" rx="6" fill="#FAF6EC" stroke="#5D4F42" stroke-width="1.8"/>
+
+    <!-- TOP BANK: P1..P6 (each 70 × 74) -->
+    <!-- P1: Repos J9 -->
+    <rect x="4" y="4" width="68" height="74" rx="4" fill="#DCE9DA" stroke="#2F5938" stroke-width="1.2" stroke-dasharray="4 2"/>
+    <text x="38" y="30" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#26482B">P1</text>
+    <text x="38" y="48" text-anchor="middle" class="sans" font-size="10" fill="#2F5938">Repos J9</text>
+
+    <!-- P2: Repos J6 -->
+    <rect x="75" y="4" width="68" height="74" rx="4" fill="#E6EFE4" stroke="#2F5938" stroke-width="1.2" stroke-dasharray="4 2"/>
+    <text x="109" y="30" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#26482B">P2</text>
+    <text x="109" y="48" text-anchor="middle" class="sans" font-size="10" fill="#2F5938">Repos J6</text>
+
+    <!-- P3: Sorti hier J3 -->
+    <rect x="146" y="4" width="68" height="74" rx="4" fill="#EFF5EE" stroke="#2F5938" stroke-width="1.2" stroke-dasharray="4 2"/>
+    <text x="180" y="30" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#26482B">P3</text>
+    <text x="180" y="48" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">≥ 7 cm (J3)</text>
+
+    <!-- P4: ACTIVE GRAZING (3 j max!) -->
+    <rect x="217" y="4" width="68" height="74" rx="4" fill="#A63F2B" stroke="#7D2919" stroke-width="2"/>
+    <text x="251" y="28" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#FFF">P4 ★</text>
+    <text x="251" y="45" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#FFF">PÂTURÉ</text>
+    <text x="251" y="60" text-anchor="middle" class="sans" font-size="9.8" fill="#FCE9E5">3 j max !</text>
+
+    <!-- P5: NEXT READY (J33 · 22 cm) -->
+    <rect x="288" y="4" width="68" height="74" rx="4" fill="#2F5938" stroke="#1E3C24" stroke-width="1.8"/>
+    <text x="322" y="28" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#FFF">P5 →</text>
+    <text x="322" y="45" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#E3EFE4">PRÊT J33</text>
+    <text x="322" y="60" text-anchor="middle" class="sans" font-size="9.8" fill="#E3EFE4">20–25 cm</text>
+
+    <!-- P6: Pousse J30 -->
+    <rect x="359" y="4" width="67" height="74" rx="4" fill="#4E7C56" stroke="#26482B" stroke-width="1.2" stroke-dasharray="4 2"/>
+    <text x="392" y="30" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#FFF">P6</text>
+    <text x="392" y="48" text-anchor="middle" class="sans" font-size="10" fill="#E3EFE4">J30</text>
+
+    <!-- Rotation arrow P4 -> P5 -->
+    <path d="M 276 16 Q 290 4 300 16" fill="none" stroke="#FAF0D9" stroke-width="2.4" marker-end="url(#arr-ochre)"/>
+
+    <!-- CENTRAL CORRIDOR + MOBILE WATER TROUGH (y=82..108) -->
+    <rect x="4" y="82" width="422" height="26" rx="4" fill="#E7EFF4" stroke="#3B5F7A" stroke-width="1.2"/>
+    <text x="215" y="99" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#25435A">Allée centrale + tuyau PEHD + abreuvoir mobile (50–100 L/j/UGB)</text>
+
+    <!-- BOTTOM BANK: P12..P7 (P10-P12 detached in spring for HAY MOWING!) -->
+    <rect x="4" y="112" width="68" height="74" rx="4" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+    <rect x="4" y="112" width="68" height="74" rx="4" fill="url(#hay-hatch)"/>
+    <text x="38" y="138" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7A4F10">P12</text>
+    <text x="38" y="156" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#7A4F10">FAUCHE</text>
+    <text x="38" y="170" text-anchor="middle" class="sans" font-size="9.4" fill="#5D4F42">foin mai</text>
+
+    <rect x="75" y="112" width="68" height="74" rx="4" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+    <rect x="75" y="112" width="68" height="74" rx="4" fill="url(#hay-hatch)"/>
+    <text x="109" y="138" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7A4F10">P11</text>
+    <text x="109" y="156" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#7A4F10">FAUCHE</text>
+    <text x="109" y="170" text-anchor="middle" class="sans" font-size="9.4" fill="#5D4F42">foin mai</text>
+
+    <rect x="146" y="112" width="68" height="74" rx="4" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.4"/>
+    <rect x="146" y="112" width="68" height="74" rx="4" fill="url(#hay-hatch)"/>
+    <text x="180" y="138" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7A4F10">P10</text>
+    <text x="180" y="156" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#7A4F10">FAUCHE</text>
+    <text x="180" y="170" text-anchor="middle" class="sans" font-size="9.4" fill="#5D4F42">+ regain</text>
+
+    <!-- P9..P7: active regrowth -->
+    <rect x="217" y="112" width="68" height="74" rx="4" fill="#B6D1B4" stroke="#2F5938" stroke-width="1.2" stroke-dasharray="4 2"/>
+    <text x="251" y="140" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#26482B">P9</text>
+    <text x="251" y="158" text-anchor="middle" class="sans" font-size="10" fill="#26482B">Pousse J18</text>
+
+    <rect x="288" y="112" width="68" height="74" rx="4" fill="#92BB92" stroke="#2F5938" stroke-width="1.2" stroke-dasharray="4 2"/>
+    <text x="322" y="140" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#1E3C24">P8</text>
+    <text x="322" y="158" text-anchor="middle" class="sans" font-size="10" fill="#1E3C24">Pousse J24</text>
+
+    <rect x="359" y="112" width="67" height="74" rx="4" fill="#6F9F72" stroke="#26482B" stroke-width="1.2" stroke-dasharray="4 2"/>
+    <text x="392" y="140" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#FFF">P7</text>
+    <text x="392" y="158" text-anchor="middle" class="sans" font-size="10" fill="#E3EFE4">J27</text>
+  </g>
+
+  <!-- Formula + seasonal rest cadence bar -->
+  <rect x="678" y="254" width="430" height="62" rx="8" fill="#F5EFE3" stroke="#8C7A64" stroke-width="1.2"/>
+  <text x="893" y="273" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#26482B">Formule : N = (Repos / Séjour) + 1 = (33 / 3) + 1 = 12 paddocks</text>
+  <text x="893" y="291" text-anchor="middle" class="sans" font-size="10.8" fill="#2D241C"><tspan font-weight="700">Printemps :</tspan> repos 20–25 j (débrayer 30–45 % pour foin !) · <tspan font-weight="700" fill="#7A4F10">Été :</tspan> 40–60 j</text>
+  <text x="893" y="307" text-anchor="middle" class="sans" font-size="10.4" fill="#5D4F42">Assainissement anti-strongles : fauche + pâturage mixte bovins/ovins</text>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM FULL-WIDTH PANEL: REPÈRES UGB & BILAN FOURRAGER (3–4 T FOIN/UGB) -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="344" width="1112" height="228" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="368" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">3. Équivalences UGB, chargement autonome (100 % herbe) &amp; stock foin d'hiver</text>
+
+  <!-- Left half: Proportional UGB Bar Scale (x=32..576) -->
+  <g transform="translate(32,384)">
+    <!-- 1.0 UGB Vache adulte -->
+    <text x="0" y="18" class="sans" font-size="12" font-weight="700" fill="#2D241C">1 Vache adulte</text>
+    <rect x="144" y="4" width="280" height="22" rx="5" fill="#2F5938"/>
+    <text x="284" y="19" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#FFF">1,00 UGB · 12–14 kg MS/j (rustique ≈ 0,7)</text>
+
+    <!-- 0.8–1.0 UGB Cheval trait -->
+    <text x="0" y="48" class="sans" font-size="12" font-weight="700" fill="#2D241C">1 Cheval de trait</text>
+    <rect x="144" y="34" width="252" height="22" rx="5" fill="#3B5F7A"/>
+    <text x="270" y="49" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF">0,80–1,00 UGB</text>
+
+    <!-- 0.5 UGB Âne -->
+    <text x="0" y="78" class="sans" font-size="12" font-weight="700" fill="#2D241C">1 Âne adulte</text>
+    <rect x="144" y="64" width="140" height="22" rx="5" fill="#B67A22"/>
+    <text x="214" y="79" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF">0,50 UGB</text>
+    <text x="292" y="79" class="sans" font-size="10.5" fill="#7D2919">Foin tardif + paille (anti-fourbure !)</text>
+
+    <!-- 0.15 UGB Brebis / Chèvre -->
+    <text x="0" y="108" class="sans" font-size="12" font-weight="700" fill="#2D241C">1 Brebis / Chèvre</text>
+    <rect x="144" y="94" width="46" height="22" rx="5" fill="#6F9459"/>
+    <text x="167" y="109" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFF">0,15</text>
+    <text x="198" y="109" class="sans" font-size="11" fill="#5D4F42">≈ 6,6 petits ruminants = 1 UGB (270–380 kg foin/hiver)</text>
+
+    <!-- Chargement réaliste pills -->
+    <rect x="0" y="128" width="538" height="44" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+    <text x="269" y="146" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#26482B">Chargement 100 % herbe : 0,5 à 1,2 UGB / ha</text>
+    <text x="269" y="163" text-anchor="middle" class="sans" font-size="10.6" fill="#2D241C">Sec (&lt; 650 mm) : 1,7–2,5 ha/UGB · Tempéré (700–900 mm) : <tspan font-weight="700">1,1–1,6 ha</tspan> · Frais : 0,9–1,1 ha</text>
+  </g>
+
+  <!-- Vertical separator -->
+  <line x1="590" y1="382" x2="590" y2="556" stroke="#D5CAB7" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- Right half: Visual Winter Hay Stack (3–4 t / UGB) + Quality Comparison (x=608..1110) -->
+  <!-- Drawn stack of 10-12 round hay bales -->
+  <g transform="translate(612,386)">
+    <text x="108" y="9" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#7A4F10">Stock hiver : 3 à 4 t foin / UGB</text>
+    <!-- Pyramid of golden round bales -->
+    <g fill="#E6C274" stroke="#8C5F22" stroke-width="1.6">
+      <!-- Bottom row (4 bales) -->
+      <circle cx="38" cy="113" r="21"/><circle cx="84" cy="113" r="21"/><circle cx="130" cy="113" r="21"/><circle cx="176" cy="113" r="21"/>
+      <!-- Middle row (3 bales) -->
+      <circle cx="61" cy="77" r="21"/><circle cx="107" cy="77" r="21"/><circle cx="153" cy="77" r="21"/>
+      <!-- Top row (2 bales) -->
+      <circle cx="84" cy="41" r="19"/><circle cx="130" cy="41" r="19"/>
+    </g>
+    <!-- Spiral swirls inside bales -->
+    <g fill="none" stroke="#9B6E2B" stroke-width="1.1">
+      <circle cx="38" cy="113" r="10"/><circle cx="84" cy="113" r="10"/><circle cx="130" cy="113" r="10"/><circle cx="176" cy="113" r="10"/>
+      <circle cx="61" cy="77" r="10"/><circle cx="107" cy="77" r="10"/><circle cx="153" cy="77" r="10"/>
+      <circle cx="84" cy="41" r="8.5"/><circle cx="130" cy="41" r="8.5"/>
+    </g>
+    <rect x="4" y="138" width="208" height="34" rx="6" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.1"/>
+    <text x="108" y="153" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#7A4F10">16–18 kg brut/j × 150 j = 2,6 t</text>
+    <text x="108" y="166" text-anchor="middle" class="sans" font-size="10" fill="#5D4F42">+ marge sécheresse → 10–14 bottes 300 kg</text>
+  </g>
+
+  <!-- Forage quality horizontal bars right of bales (x=838..1108) -->
+  <g transform="translate(838,386)">
+    <text x="134" y="14" text-anchor="middle" class="serif" font-size="13.5" font-weight="700" fill="#2D241C">Qualité des fourrages secs (UFL / Prot.)</text>
+
+    <!-- Regain -->
+    <text x="0" y="42" class="sans" font-size="11.2" font-weight="700" fill="#26482B">Regain (2ᵉ coupe)</text>
+    <rect x="118" y="30" width="150" height="18" rx="4" fill="#2F5938"/>
+    <text x="193" y="43" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#FFF">0,80 UFL · 15 % prot.</text>
+
+    <!-- Foin précoce -->
+    <text x="0" y="70" class="sans" font-size="11.2" font-weight="700" fill="#2F5938">Foin précoce (mai)</text>
+    <rect x="118" y="58" width="132" height="18" rx="4" fill="#5A8B5E"/>
+    <text x="184" y="71" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#FFF">0,74 UFL · 11 %</text>
+
+    <!-- Foin tardif -->
+    <text x="0" y="98" class="sans" font-size="11.2" font-weight="700" fill="#7A4F10">Foin tardif (juil.)</text>
+    <rect x="118" y="86" width="102" height="18" rx="4" fill="#B67A22"/>
+    <text x="169" y="99" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#FFF">0,60 · 7 %</text>
+
+    <!-- Paille -->
+    <text x="0" y="126" class="sans" font-size="11.2" font-weight="700" fill="#5D4F42">Paille céréales</text>
+    <rect x="118" y="114" width="66" height="18" rx="4" fill="#9E8C76"/>
+    <text x="151" y="127" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#FFF">0,42 · litière</text>
+
+    <!-- Multi-species meadow composition pill -->
+    <rect x="0" y="138" width="268" height="34" rx="6" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.1"/>
+    <text x="134" y="153" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#26482B">Prairie : 60 % graminées · 25 % légum.</text>
+    <text x="134" y="166" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">+ 15 % chicorée/plantain · haies fourragères été</text>
+  </g>
+</svg>
+</body>
+</html>

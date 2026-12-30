@@ -252,7 +252,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Maçonnerie Chaux &amp; Couverture • Chapitre 30.6</p>
+        <p class="lab-kicker">Maçonnerie Chaux &amp; Couverture • Chapitre 33.7</p>
         <h3>Doseur de mortiers/enduits à la chaux &amp; calculateur de gouttière zinc/PVC</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

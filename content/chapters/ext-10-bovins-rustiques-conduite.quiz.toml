@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 21.6 — Bovins rustiques : races, conduite, traite & sécurité"
+intro = "Huit questions pratiques sur les besoins physiques et hydriques des bovins rustiques, le choix de race 100 % herbe, la sécurité et la contention, la traite partagée, le colostrum, le cadre EDE et les synergies."
+
+[[questions]]
+id = "bov-q1"
+kind = "choice"
+image = "bovins-rustiques-prairie-traite.webp"
+prompt = "En observant cette planche (Bretonne Pie Noir et Jersiaise avec veau au pré + cornadis de contention), laquelle de ces deux races laitières rustiques détient le record mondial de richesse en matière grasse (55–60 g/L MG) pour le beurre et la crème, et quel format miniature (350–450 kg) caractérise la Bretonne Pie Noir ?"
+options = [
+  "La Prim'Holstein (750 kg) détient le record à 58 g/L MG et la Bretonne Pie Noir pèse 800 kg",
+  "La Jersiaise produit un lait ultra-riche à 55–60 g/L MG (~15–16 L/kg de beurre), tandis que la Bretonne Pie Noir (350–450 kg) se distingue par sa frugalité et son lait fromager d'exception",
+  "La Highland est la principale race laitière beurrière et la Jersiaise ne produit pas de crème",
+  "Les deux races exigent 10 kg de concentrés de soja par jour pour survivre en prairie"
+]
+correct_index = 1
+explanation = "La Jersiaise (380–450 kg) affiche 55–60 g/L de matière grasse riche en bêta-carotène (beurre jaune d'or), et la Bretonne Pie Noir (350–450 kg, ~1,15–1,20 m) allie format miniature, frugalité extrême et lait fromager à haute teneur en caséine kappa B."
+
+[[questions]]
+id = "bov-q2"
+kind = "choice"
+prompt = "Quels sont les ordres de grandeur RÉALISTES en surface, foin annuel et eau quotidienne pour accueillir 1 seule vache adulte rustique (1 UGB) en autonomie herbagère ?"
+options = [
+  "2 000 m² de pelouse, 400 kg de foin par an et un seau de 10 L d'eau par jour",
+  "1 à 1,5 hectare de prairie permanente, 3 à 4 tonnes de foin sec par an et 50 à 100 L d'eau propre par jour (abreuvoir alimenté hors gel indispensable)",
+  "500 m² de verger, 1 tonne de paille pure et 15 L d'eau par jour",
+  "10 hectares obligatoires et 500 L d'eau par jour"
+]
+correct_index = 1
+explanation = "Un bovin adulte exige 1 à 1,5 ha/UGB (2 à 3 ha pour un duo grégaire !), 3 à 4 t de foin/an (hiver + marge sécheresse) et surtout 50 à 100 L d'eau propre chaque jour en lactation/chaleur."
+
+[[questions]]
+id = "bov-q3"
+kind = "choice"
+prompt = "En conduite laitière familiale, quel est le principal avantage du système « veau sous la mère / traite partagée » (une traite le matin après séparation nocturne du veau) par rapport à la traite complète biquotidienne ?"
+options = [
+  "Il supprime totalement la nécessité de faire vêler la vache pour obtenir du lait",
+  "Il permet de récolter 4 à 8 L/jour en une seule traite matinale (volume gérable pour un foyer), laisse le veau vigoureux vider la mamelle (moins de mammites) et offre une liberté totale en cas d'absence ponctuelle",
+  "Il double la production totale de lait par rapport à deux traites par jour",
+  "Il dispense le veau de boire du colostrum à la naissance"
+]
+correct_index = 1
+explanation = "En laissant le veau avec sa mère le jour et en le séparant la nuit (10–12 h), l'unique traite du matin prélève 40–55 % du lait (volume parfait pour un foyer), le veau vidange ensuite le pis (prévention naturelle des mammites) et supprime la corvée de biberons."
+
+[[questions]]
+id = "bov-q4"
+kind = "choice"
+prompt = "Lors d'un vêlage, pourquoi l'ingestion rapide du colostrum maternel est-elle une question de vie ou de mort pour le veau nouveau-né, et quelle règle chiffrée faut-il respecter ?"
+options = [
+  "Parce que le colostrum sert uniquement à réchauffer l'estomac ; 0,5 L au bout de 48 heures suffit largement",
+  "Parce que le placenta bovin ne transfère aucun anticorps avant la naissance et que la perméabilité intestinale chute vite : le veau doit recevoir 4 L de colostrum dans les 6 premières heures (dont 2 L dans les 2 premières heures)",
+  "Parce que le colostrum remplace la vaccination contre la tuberculose toute sa vie",
+  "Il faut jeter le colostrum et donner aussitôt de l'eau sucrée tiède"
+]
+correct_index = 1
+explanation = "Le veau naît totalement dépourvu d'anticorps (placenta épithéliochorial). Ses entérocytes n'absorbent les immunoglobulines (IgG) que durant les toutes premières heures : 4 L (~10 % du poids vif) dans les 6 premières heures, dont 2 L dans les 2 premières heures, sont vitaux !"
+
+[[questions]]
+id = "bov-q5"
+kind = "choice"
+prompt = "En France, quelles obligations réglementaires et sanitaires s'appliquent DÈS LE PREMIER BOVIN, même en pur élevage familial sans vente ?"
+options = [
+  "Aucune démarche en dessous de 5 vaches tant qu'on ne vend ni lait ni viande",
+  "Déclaration EDE (n° de cheptel) + vétérinaire sanitaire, bouclage des veaux sous 20 jours (2 boucles jaunes), passeport rose + ASDA verte, notification de tout mouvement sous 7 jours et prophylaxie annuelle obligatoire (brucellose, leucose, IBR, tuberculose)",
+  "Uniquement une simple déclaration en mairie une fois tous les 5 ans",
+  "Seulement une puce électronique SIRE comme pour un âne"
+]
+correct_index = 1
+explanation = "Tout détenteur d'au moins 1 bovin en France relève intégralement du suivi EDE/BDNI (bouclage ≤ 20 j, passeport rose + ASDA verte, mouvements ≤ 7 j, registre d'élevage), de la prophylaxie annuelle par un vétérinaire sanitaire et de l'interdiction absolue d'abattage hors abattoir agréé."
+
+[[questions]]
+id = "bov-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une vache rustique élevée depuis petite et très affectueuse peut être soignée et prélevée sans cornadis bloquant, et l'on peut sans risque s'interposer entre une mère fraîchement vêlée et son veau pour lui désinfecter le cordon."
+answer = false
+explanation = "Faux et mortellement dangereux ! Même un bovin doux (350–650 kg) peut blesser gravement ou tuer par simple réflexe, et l'instinct maternel après vêlage est fulgurant. Cornadis bloquant, couloir de contention, barrières solides de 1,40 m et séparation physique entre soi et la mère sont non négociables (tout comme l'absence de taureau en amateur)."
+
+[[questions]]
+id = "bov-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Alterner des bovins et des brebis sur les mêmes prairies en pâturage tournant aide à assainir naturellement les parcelles vis-à-vis des strongles gastro-intestinaux, car les principaux parasites sont largement spécifiques de leur espèce hôte."
+answer = true
+explanation = "Vrai ! Les strongles majeurs des ovins (Haemonchus, Teladorsagia) ne bouclent quasiment pas leur cycle chez les bovins adultes, et inversement (Ostertagia des bovins échoue chez le mouton) : chaque espèce agit comme un « aspirateur biologique » qui détruit les larves L3 de l'autre !"
+
+[[questions]]
+id = "bov-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique exact les 4 étapes clés du cycle annuel de reproduction, vêlage et identification réglementaire d'une vache laitière rustique :"
+steps = [
+  "Insémination artificielle (IA) sécurisée — gestation de 283 à 285 jours (~9,5 mois)",
+  "Tarissement obligatoire 2 mois (60 jours) avant le terme prévu pour régénérer la mamelle et préparer le colostrum",
+  "Vêlage calme, désinfection du cordon ombilical et ingestion impérative de 4 L de colostrum dans les 6 premières heures",
+  "Bouclage officiel EDE (2 boucles jaunes) sous 20 jours après la naissance et notification à l'EDE sous 7 jours (édition passeport rose + ASDA verte)"
+]
+explanation = "IA sécurisée (283–285 j) → tarissement 60 j avant terme → vêlage + 4 L de colostrum en ≤ 6 h → bouclage EDE ≤ 20 j + déclaration ≤ 7 j pour recevoir passeport rose et ASDA verte !"

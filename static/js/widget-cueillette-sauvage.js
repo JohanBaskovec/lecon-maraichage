@@ -173,7 +173,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Atelier anti-confusion • Chapitre 27.4</p>
+          <p class="lab-kicker">Atelier anti-confusion • Chapitre 29.1</p>
           <h3>Identifier les sosies toxiques et appliquer le protocole de sécurité terrain</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">

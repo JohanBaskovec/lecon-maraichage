@@ -355,7 +355,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Cuisine d'autonomie &amp; transformation • Chapitre 23.5</p>
+        <p class="lab-kicker">Cuisine d'autonomie &amp; transformation • Chapitre 28.3</p>
         <h3>Pilote de four à pain (règle 63 %) &amp; calculateur fumage / shoyu / maltage</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

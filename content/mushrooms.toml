@@ -23,7 +23,7 @@ cooking_notes = "Nettoyer à sec au couteau et chiffon humide (ne pas gorger d'e
 toxic_lookalikes = ["Bolet de Satan (Rubroboletus satanas — pores ROUGE VIF, pied réticulé rouge sang, chair bleuissante, TOXIQUE)", "Bolet amer / fiel (Tylopilus felleus — pores rosés à maturité, réseau brun foncé grossier, goût atrocement amer non mortel)"]
 safety_warning = "Règle simple des bolets : écartez systématiquement tout bolet à pores rouges/orangés ou dont la chair bleuit intensément à la coupe, et goûtez puis recrachez une minuscule parcelle en cas de doute sur le bolet amer."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Boletus edulis", "cèpe", "cèpes", "porcini"]
 
 [[mushrooms]]
@@ -47,7 +47,7 @@ cooking_notes = "Retirer la mousse (tubes) des sujets âgés pour éviter une te
 toxic_lookalikes = ["Bolet amer (Tylopilus felleus — pores rosés et réseau brun marqué sur le pied, immangeable mais non mortel)"]
 safety_warning = "Espèce connue pour bioaccumuler davantage certains radioéléments (¹³⁷Cs) dans les rares zones historiques exposées : consommez-le avec modération et variez vos espèces."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Imleria badia", "Xerocomus badius"]
 
 [[mushrooms]]
@@ -71,7 +71,7 @@ cooking_notes = "Nettoyer au pinceau, faire rendre l'eau à sec dans la poêle p
 toxic_lookalikes = ["Clitocybe de l'olivier (Omphalotus olearius — TOXIQUE GRAVE : poussant en TOUFFES sur bois/souches, couleur orange-rouille vif, vraies LAMES fines serrées et non des plis !)", "Fausse girolle (Hygrophoropsis aurantiaca — lames fines fourchues orange vif, chair molle, indigeste)"]
 safety_warning = "Vérifiez toujours 2 critères simultanés : pousse directement AU SOL (jamais en grosse touffe sur une souche !) et possède des PLIS émoussés épais, jamais de vraies lames fines."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Cantharellus cibarius", "chanterelle"]
 
 [[mushrooms]]
@@ -95,7 +95,7 @@ cooking_notes = "Fendre en deux dans la longueur pour chasser terre et petits d�
 toxic_lookalikes = ["Aucun sosie toxique en Europe grâce à sa forme de cornet creux noir sans lames ni pores"]
 safety_warning = "Malgré son nom macabre (lié à sa poussée autour de la Toussaint), c'est l'un des champignons les plus sûrs pour débuter. Évitez simplement les vieux exemplaires détrempés ou moisis."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Craterellus cornucopioides", "corne d'abondance"]
 
 [[mushrooms]]
@@ -119,7 +119,7 @@ cooking_notes = "Gratter les aiguillons des gros exemplaires (qui peuvent deveni
 toxic_lookalikes = ["Aucun sosie mortel : les aiguillons cassants sous un chapeau charnu crème au sol signent sans erreur le genre Hydnum"]
 safety_warning = "Préférez les jeunes spécimens bien fermes : les vieux sujets peuvent causer une amertume prononcée ou une légère indigestion s'ils sont mal cuits."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Hydnum repandum", "hydne sinué"]
 
 [[mushrooms]]
@@ -143,7 +143,7 @@ cooking_notes = "Rejeter le pied trop fibreux (il peut toutefois être séché e
 toxic_lookalikes = ["Petites lépiotes mortelles (Lepiota brunneoincarnata, L. subincarnata — MORTEL : taille < 10 cm, pied non chiné, anneau non coulissant !)", "Chlorophyllum brunneum (ex-Macrolepiota venenata — TOXIQUE : pousse sur compost/serres, chair rougissante, pied lisse non chiné)"]
 safety_warning = "RÈGLE VITALE : ne récoltez JAMAIS de lépiote de moins de 12–15 cm de hauteur ! Exigez à la fois un chapeau > 15 cm, un pied ZÉBRÉ/CHINÉ et un anneau DOUBLE COULISSANT."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Macrolepiota procera", "lépiote élevée"]
 
 [[mushrooms]]
@@ -167,7 +167,7 @@ cooking_notes = "Cuisiner dans les 2 à 4 heures après cueillette, uniquement l
 toxic_lookalikes = ["Coprin noir d'encre (Coprinopsis atramentaria — chapeau gris-brun lisse en cloche, non chevelu ; effet antabuse TOXIQUE si associé à l'alcool juste avant, pendant ou dans les 72 h à 5 jours APRÈS ingestion !)"]
 safety_warning = "Contrairement au coprin noir d'encre, le coprin chevelu ne contient pas de coprine, mais il se dégrade extrêmement vite : ne le stockez jamais au réfrigérateur jusqu'au lendemain."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Coprinus comatus"]
 
 [[mushrooms]]
@@ -191,7 +191,7 @@ cooking_notes = "Parfait poêlé, farci ou en omelette. Écarter les prairies tr
 toxic_lookalikes = ["Amanite vireuse / printanière / phalloïde blanche (MORTEL : lames TOUJOURS BLANCHES et VOLVE EN SAC à la base du pied !)", "Agaric jaunissant (Agaricus xanthodermus — TOXIQUE digestif : base du pied jaunissant VIF instantanément au grattage, forte odeur d'encre/phénol !)"]
 safety_warning = "Deux contrôles obligatoires avant tout agaric : 1) Lames ROSES ou BRUNES (jamais blanches) et zéro volve ; 2) Gratter la base du pied → s'il vire au jaune chrome avec une odeur d'encre, rejetez (agaric jaunissant)."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Agaricus campestris", "agaric champêtre"]
 
 [[mushrooms]]
@@ -215,7 +215,7 @@ cooking_notes = "JAMAIS CRUE ! Faire sécher puis réhydrater (en jetant l'eau d
 toxic_lookalikes = ["Gyromitre fausse morille (Gyromitra esculenta — MORTEL : chapeau brun-rouge CÉRÉBRIFORME à circonvolutions de cerveau, intérieur cloisonné rempli de logettes blanches, pousse sous pins !)", "Verpe de Bohême (Verpa bohemica — chapeau libre fixé seulement au sommet en dé à coudre, toxique si surconsommée)"]
 safety_warning = "Vérifiez impérativement la coupe en deux (100 % creuse + alvéoles en nid d'abeille) et cuisez au minimum 15–20 min bien à cœur : les morilles crues ou trop peu cuites provoquent un syndrome cérébelleux/hémolytique sévère."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Morchella esculenta", "morille"]
 
 [[mushrooms]]
@@ -239,7 +239,7 @@ cooking_notes = "Délicieux grillé au four ou à la poêle avec huile d'olive, 
 toxic_lookalikes = ["Lactaire toisonné / à lait blanc âcre (Lactarius torminosus — TOXIQUE digestif : marge laineuse, lait BLANC très poivré, pousse sous bouleaux !)", "Lactaire sanguin (Lactarius sanguifluus — lait rouge vineux, excellent comestible proche)"]
 safety_warning = "Règle absolue des lactaires orange : seuls les lactaires à lait ORANGE CAROTTE ou ROUGE VINEUX sont comestibles sans risque ; écartez tout lactaire à lait blanc, jaune vif ou poivré."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Lactarius deliciosus", "safrané", "barigoule"]
 
 [[mushrooms]]
@@ -263,7 +263,7 @@ cooking_notes = "Récolter jeune quand le voile vient juste de se déchirer et b
 toxic_lookalikes = ["En culture inoculée sur allées de BRF, vérifiez toujours l'anneau en roue dentée et la sporée violet-noir pour écarter tout champignon sauvage intrus à sporée rouille ou blanche"]
 safety_warning = "N'utilisez jamais de copeaux de résineux (thuya, pin) ni de bois traité/peint. Certaines personnes digèrent mal les exemplaires trop vieux : récoltez-le toujours ferme et cuisez-le 12–15 min."
 chapter_slug = "mycoculture-potager-champignons"
-chapter_number = "18.4"
+chapter_number = "18.2"
 aliases = ["Stropharia rugosoannulata", "wine cap", "king stropharia"]
 
 [[mushrooms]]
@@ -287,7 +287,7 @@ cooking_notes = "Couper le talon coriace, effilocher et saisir vivement à la po
 toxic_lookalikes = ["Pleurote en forme d'oreille (Pleurocybella porrigens — sur CONIFÈRES uniquement, tout blanc mince : déconseillé et toxique chez les insuffisants rénaux)", "Crépidote mou (Crepidotus mollis — petit, gélatineux, sporée brun-ocre)"]
 safety_warning = "Ne récoltez et ne cultivez les pleurotes QUE sur bois de FEUILLUS (jamais de conifères) et évitez les troncs en bordure de routes urbaines."
 chapter_slug = "mycoculture-potager-champignons"
-chapter_number = "18.4"
+chapter_number = "18.2"
 aliases = ["Pleurotus ostreatus", "pleurote"]
 
 [[mushrooms]]
@@ -311,7 +311,7 @@ cooking_notes = "Toujours retirer le pied dur (excellent pour les bouillons) et 
 toxic_lookalikes = ["En culture sur bûches identifiées, ne jamais consommer un champignon intrus différent qui pousserait sur la même bûche (ex. hypholome en touffe à lames vert-jaune amer !)"]
 safety_warning = "DERMATITE FLAGELLÉE AU SHIITAKÉ : le lentinane présent dans le shiitaké CRU ou insuffisamment cuit déclenche parfois chez des sujets sensibles de violentes zébrures rouges prurigineuses 24–48 h après ingestion. Toujours bien cuire à cœur !"
 chapter_slug = "mycoculture-potager-champignons"
-chapter_number = "18.4"
+chapter_number = "18.2"
 aliases = ["Lentinula edodes", "lentin du chêne"]
 
 [[mushrooms]]
@@ -335,7 +335,7 @@ cooking_notes = "Se tranche en médaillons épais et se rôtit à la poêle faç
 toxic_lookalikes = ["Clitocybe blanc toxique en prairie (Clitocybe dealbata — chapeau TOUT BLANC glacé, pied grêle, odeur farineuse, TOXIQUE !)"]
 safety_warning = "En cueillette sauvage dans l'herbe, vérifiez systématiquement la présence du chardon panicaut mort à côté et la couleur brun-noisette du chapeau (écartez tout petit champignon tout blanc des pelouses)."
 chapter_slug = "mycoculture-potager-champignons"
-chapter_number = "18.4"
+chapter_number = "18.2"
 aliases = ["Pleurotus eryngii", "king oyster", "bérigoule"]
 
 [[mushrooms]]
@@ -359,7 +359,7 @@ cooking_notes = "Cueillir les jeunes chapeaux encore fermes (les pieds deviennen
 toxic_lookalikes = ["Galère marginée (Galerina marginata — MORTEL : plus petite, sur CONIFÈRES surtout, chapeau hygrophane miel-ocre, anneau fugace, pied brunâtre fibrilleux !)", "Hypholome en touffe (Hypholoma fasciculare — TOXIQUE : lames jaune-verdâtre, chair amère, pas de véritable anneau membraneux)"]
 safety_warning = "Vérifiez impérativement le substrat (peuplier/saule), la présence de l'anneau membraneux net poudré de brun-tabac et l'absence de teinte vert-jaune dans les lames."
 chapter_slug = "mycoculture-potager-champignons"
-chapter_number = "18.4"
+chapter_number = "18.2"
 aliases = ["Cyclocybe aegerita", "Agrocybe aegerita", "piboulade"]
 
 [[mushrooms]]
@@ -383,7 +383,7 @@ cooking_notes = "Trancher en steaks épais et griller lentement à sec puis au b
 toxic_lookalikes = ["Aucun sosie toxique : sa cascade d'aiguillons blancs est unique au monde"]
 safety_warning = "Espèce rare inscrite sur listes rouges régionales en Europe : ne le cueillez JAMAIS en forêt, cultivez-le exclusivement à partir de mycélium du commerce sur bûches ou sciure !"
 chapter_slug = "mycoculture-potager-champignons"
-chapter_number = "18.4"
+chapter_number = "18.2"
 aliases = ["Hericium erinaceus", "lion's mane", "crinière de lion"]
 
 [[mushrooms]]
@@ -407,7 +407,7 @@ cooking_notes = "Excellente poêlée doucement ; ne cueillez que des sujets déj
 toxic_lookalikes = ["Amanite tue-mouches délavée par la pluie (Amanita muscaria — TOXIQUE : lames, pied et anneau BLANC PUR, base bulbeuse écailleuse sans sac blanc !)", "Amanite phalloïde au stade œuf (MORTEL : ne jamais cueillir un œuf fermé sans le fendre en deux !)"]
 safety_warning = "Réservée aux cueilleurs expérimentés : exigez impérativement des lames et un pied JAUNE BEURRE (jamais blancs) et une marge striée, sans aucun reste de verrues blanches."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Amanita caesarea", "oronge"]
 
 [[mushrooms]]
@@ -431,7 +431,7 @@ cooking_notes = "CUISSON PROLONGÉE OBLIGATOIRE (15–20 min bien à cœur) : cr
 toxic_lookalikes = ["Amanite panthère (Amanita pantherina — TOXIQUE GRAVE : anneau LISSE non strié, chair restant BLANC PUR et immuable, volve en bourrelet net en haut du bulbe, marge du chapeau striée !)"]
 safety_warning = "EXPERTS UNIQUEMENT : vérifiez ensemble les 3 critères (chair qui rougit nettement + anneau strié + absence de bourrelet net à la base). Au moindre doute avec l'amanite panthère, laissez sur place !"
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Amanita rubescens", "golmotte"]
 
 [[mushrooms]]
@@ -455,7 +455,7 @@ cooking_notes = "Ne garder que les très jeunes chapeaux fermes, blanchir 10–1
 toxic_lookalikes = ["Hypholome en touffe (Hypholoma fasciculare — TOXIQUE : lames jaune-vert soufre puis gris-violet, chair très amère, pas d'anneau membraneux)", "Galère marginée (Galerina marginata — MORTEL : sporée ROUILLE, plus petite, pas de sporée blanche !)", "Pholiote écailleuse (Pholiota squarrosa — indigeste, odeur de radis)"]
 safety_warning = "Vigilance double : au verger, c'est un parasite lignivore grave (pourridié) à ne jamais introduire par du BRF contaminé ; en cuisine, elle est toxique crue et provoque parfois des intolérances digestives."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Armillaria mellea", "pourridié"]
 
 [[mushrooms]]
@@ -479,7 +479,7 @@ cooking_notes = "JAMAIS CRU (hémolysines thermolabiles) : cuire impérativement
 toxic_lookalikes = ["Cortinaires violets (Cortinarius violaceus, C. camphoratus, C. purpurascens — certains TOXIQUES : présence de fils de CORTINE en toile d'araignée + sporée BRUN ROUILLE sur le pied !)", "Entolome livide (Entoloma sinuatum — TOXIQUE GRAVE : chapeau ivoire/gris sans teinte violette, odeur de farine fraîche)"]
 safety_warning = "Faites impérativement une sporée sur papier blanc au moindre doute : sporée rose pâle = pied-bleu ; sporée brun-rouille + fils de cortine = cortinaire à rejeter !"
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Lepista nuda", "Collybia nuda", "tricholome nu"]
 
 [[mushrooms]]
@@ -503,7 +503,7 @@ cooking_notes = "☠ STRICTEMENT MORTEL — Les amatoxines résistent à 100 % �
 toxic_lookalikes = ["Peut être confondue par un débutant avec : Rosé des prés (lames roses, pas de volve), Tricholome équestre (lui-même toxique/mortel par rhabdomyolyse, interdit en France depuis 2005 !), Tricholome prétentieux, Russule verdoyante (chair cassante comme de la craie, ni anneau ni volve), ou Oronge au stade œuf !"]
 safety_warning = "URGENCE VITALE : incubation trompeuse de 6 à 24 h avant vomissements/diarrhées, puis fausse accalmie suivie de destruction hépatique. En cas de suspicion d'ingestion → appelez le 15 (SAMU) et le Centre Antipoison immédiatement, conservez les épluchures !"
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Amanita phalloides", "amanite vireuse", "amanite printanière"]
 
 [[mushrooms]]
@@ -527,7 +527,7 @@ cooking_notes = "⚠ TOXIQUE — Contient de l'acide iboténique et du muscimole
 toxic_lookalikes = ["Piège classique après un orage : une amanite tue-mouches lavée sans verrues blanches ressemble à l'amanite des Césars, MAIS ses lames et son pied sont BLANCS (vs jaune d'or chez l'oronge) !"]
 safety_warning = "Provoque délire, agitation, hallucinations, convulsions ou coma (1 à 3 h après ingestion). Espèce mycorhizienne utile à la forêt : admirez-la sans la détruire ni la consommer."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Amanita muscaria", "fausse oronge"]
 
 [[mushrooms]]
@@ -551,7 +551,7 @@ cooking_notes = "⚠ TOXIQUE GRAVE — Beaucoup plus concentrée en acide iboté
 toxic_lookalikes = ["Cause principale d'intoxication chez les amateurs d'Amanite rougissante (golmotte : anneau strié + chair qui rougit + marge non striée) ou de coulemelle mal observée !"]
 safety_warning = "Symptômes neurologiques rapides (30 min à 3 h) : confusion, troubles digestifs, convulsions, coma. Urgence médicale immédiate (15)."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Amanita pantherina"]
 
 [[mushrooms]]
@@ -575,7 +575,7 @@ cooking_notes = "☠ STRICTEMENT MORTEL — L'orellanine résiste à la cuisson 
 toxic_lookalikes = ["Peut piéger un cueilleur distrait cherchant des girolles (mais le cortinaire a de VRAIES LAMES rouille, pas des plis jaunes !) ou chanterelles en tube."]
 safety_warning = "PIÈGE TERRIFIANT : l'orellanine a une incubation de 3 à 17 JOURS avant la défaillance rénale aiguë (souvent dialyse à vie ou greffe) ! Règle absolue : écartez TOUS les cortinaires (lames/sporée rouille + cortine)."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Cortinarius rubellus", "Cortinarius orellanus", "cortinaire des montagnes"]
 
 [[mushrooms]]
@@ -599,7 +599,7 @@ cooking_notes = "⚠ TOXIQUE GRAVE — Responsable d'intoxications collectives s
 toxic_lookalikes = ["Surnommé « le perfide » : souvent confondu avec le Clitocybe nébuleux (lames décurrentes blanc-crème), le Meunier (Clitopilus prunulus — plus petit, lames très décurrentes) ou le Tricholome de la Saint-Georges (printemps !)."]
 safety_warning = "Méfiez-vous de tout gros champignon gris-blanc de forêt de feuillus à odeur de farine et lames jaune-saumon : c'est la première cause d'hospitalisation mycologique grave en France !"
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Entoloma sinuatum", "entolome perfide"]
 
 [[mushrooms]]
@@ -623,7 +623,7 @@ cooking_notes = "☠ STRICTEMENT MORTEL — Autrefois consommé en Europe de l'E
 toxic_lookalikes = ["Parfois confondu à tort avec des lactaires (mais le paxille ne rend JAMAIS de lait !)"]
 safety_warning = "PIÈGE IMMUNITAIRE : vous pouvez en manger plusieurs fois sans symptôme tout en fabriquant des anticorps, jusqu'au repas où une réaction auto-immune brutale détruit les globules rouges (hémolyse mortelle) ! Ne jamais consommer."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Paxillus involutus"]
 
 [[mushrooms]]
@@ -647,7 +647,7 @@ cooking_notes = "☠ INTERDIT À LA VENTE ET À LA CONSOMMATION — La gyromitri
 toxic_lookalikes = ["Confondu chaque printemps avec les vraies morilles (Morchella — alvéoles en nid d'abeille + intérieur 100 % creux d'un seul tenant)."]
 safety_warning = "Même les vapeurs de cuisson ou le séchage ne rendent pas le gyromitre sûr (dose toxique très proche du seuil létal et toxicité cumulative). Ne jamais cueillir pour la table."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Gyromitra esculenta", "fausse morille"]
 
 [[mushrooms]]
@@ -671,5 +671,5 @@ cooking_notes = "☠ STRICTEMENT MORTEL — Contient les mêmes amatoxines therm
 toxic_lookalikes = ["Confusion mortelle classique avec la Pholiote changeante (Kuehneromyces mutabilis — pied méchuleux brun sous l'anneau, odeur douce boisée, pousse en grandes touffes sur feuillus) ou l'Armillaire !"]
 safety_warning = "Les deux espèces (Galère marginée et Pholiote changeante) peuvent pousser CÔTE À CÔTE sur la même souche ! Pour les débutants et intermédiaires : ne cueillez JAMAIS de petits champignons bruns sur bois mort."
 chapter_slug = "champignons-sauvages-securite-mycologique"
-chapter_number = "27.5"
+chapter_number = "29.2"
 aliases = ["Galerina marginata"]

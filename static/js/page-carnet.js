@@ -1750,6 +1750,23 @@ function initVisualFlashcards() {
       url: `/champignons#champignon-${m.slug}`,
     });
   }
+  for (const t of parseEl("dashboard-trees-data")) {
+    if (!t.image_url) continue;
+    const isTox = t.category === "vigilance-toxique" || t.durability_class === "toxique-invasive";
+    cards.push({
+      id: `tree:${t.slug}`,
+      deck: "trees",
+      toxic: isTox,
+      badge: isTox ? "⚠ Essence toxique / invasive" : `Arbre · ${t.category_label}`,
+      hint: `${t.durability_label} · ${t.pci_label}`,
+      title: t.name,
+      sub: `${t.latin_name} · ${t.family}`,
+      detail: t.identification,
+      warning: t.safety_warning,
+      image: t.image_url,
+      url: `/arbres#arbre-${t.slug}`,
+    });
+  }
   for (const d of parseEl("dashboard-diagnostics-data")) {
     if (!d.image_url) continue;
     cards.push({
@@ -1778,6 +1795,7 @@ function initVisualFlashcards() {
     { id: "toxic", label: `☠ Toxiques & Mortels (${cards.filter((c) => c.toxic).length})` },
     { id: "mushrooms", label: `Champignons (${cards.filter((c) => c.deck === "mushrooms").length})` },
     { id: "wild", label: `Plantes sauvages (${cards.filter((c) => c.deck === "wild").length})` },
+    { id: "trees", label: `Arbres & Haies (${cards.filter((c) => c.deck === "trees").length})` },
     { id: "diagnostics", label: `SOS Diagnostics (${cards.filter((c) => c.deck === "diagnostics").length})` },
     { id: "crops", label: `Légumes (${cards.filter((c) => c.deck === "crops").length})` },
     { id: "fruits", label: `Fruits (${cards.filter((c) => c.deck === "fruits").length})` },

@@ -4,7 +4,7 @@ Rénover une vieille maison rurale en pierre, en pisé, en bauge, en brique plei
 
 ## 1. Comment « respire » une vieille maison (avant 1948) : l'équilibre capillaire
 
-Une maison moderne (après 1948–1950) repose sur des semelles béton munies d'une **arase étanche** (bande bitumineuse ou film plastique bloquant l'eau du sol) et de matériaux industriels imperméables. **Une maison ancienne n'a JAMAIS de coupure capillaire sous ses fondations !** Ses murs en pierre calcaire, granit, grès, brique ancienne ou terre crue ([Ch. 28.4](/cours/terre-crue-poterie-pierre-colles)) reposent directement dans la terre — souvent sur une simple tranchée de grosses pierres à 40–60 cm de profondeur.
+Une maison moderne (après 1948–1950) repose sur des semelles béton munies d'une **arase étanche** (bande bitumineuse ou film plastique bloquant l'eau du sol) et de matériaux industriels imperméables. **Une maison ancienne n'a JAMAIS de coupure capillaire sous ses fondations !** Ses murs en pierre calcaire, granit, grès, brique ancienne ou terre crue ([Ch. 30.6](/cours/terre-crue-poterie-pierre-colles)) reposent directement dans la terre — souvent sur une simple tranchée de grosses pierres à 40–60 cm de profondeur.
 
 Comment ces murs ont-ils pu rester secs et sains pendant 200 ans ? Grâce à un **équilibre dynamique permanent** :
 - Par **capillarité** (comme un sucre trempé dans le café), une faible quantité d'eau du sol monte dans le bas du mur (les 20 à 40 premiers centimètres).
@@ -32,7 +32,7 @@ Avant d'acheter un déshumidificateur hors de prix ou de payer des injections de
 
 ## 3. Les vraies solutions écologiques qui sauvent le bâti ancien
 
-Une fois les gouttières réparées et la ventilation assurée ([Ch. 29.6](/cours/chauffage-ventilation-stockage-alimentaire)), quatre gestes de restauration douce rétablissent durablement l'équilibre hydrique :
+Une fois les gouttières réparées et la ventilation assurée ([Ch. 32.5](/cours/chauffage-ventilation-stockage-alimentaire)), quatre gestes de restauration douce rétablissent durablement l'équilibre hydrique :
 
 ### A. Piquer le ciment et rejointer à la chaux naturelle
 Si un mur en pierre ou en terre étouffe sous un crépi ou un soubassement en ciment, le premier geste salvateur consiste à **piquer le ciment** (au burin plat/marteau ou petit perforateur léger en restant doux pour ne pas éclater la pierre), laisser le mur sécher plusieurs mois, puis rejointoyer ou réenduire exclusivement à la **chaux naturelle** :
@@ -52,7 +52,7 @@ Si vous refaites un sol de rez-de-chaussée sur terre-plein humide dans une viei
 3. Un revêtement respirant par-dessus : **terre cuite (tomettes)** posée sur chape chaux-sable, pierre naturelle ou **parquet en bois massif** sur lambourdes ventilées (jamais de lino, PVC ou carrelage grès cérame étanche par-dessus une dalle de chaux, sinon on annule tout le bénéfice !).
 
 ### D. Corriger l'effet « paroi froide » : enduits chaux-chanvre, terre-paille & fibre de bois capillaire
-Un mur en pierre de 50 cm a une faible résistance thermique (`R ≈ 0,3 à 0,4` — voir [Ch. 29.2](/cours/techniques-construction-et-materiaux)), ce qui donne une désagréable sensation de froid rayonnant même quand l'air de la pièce est à 20 °C. Or isoler par l'intérieur avec une laine minérale et un pare-vapeur est délicat sur un vieux mur humide (risque de condensation derrière l'isolant et pourrissement des abouts de solives !).
+Un mur en pierre de 50 cm a une faible résistance thermique (`R ≈ 0,3 à 0,4` — voir [Ch. 33.5](/cours/techniques-construction-et-materiaux)), ce qui donne une désagréable sensation de froid rayonnant même quand l'air de la pièce est à 20 °C. Or isoler par l'intérieur avec une laine minérale et un pare-vapeur est délicat sur un vieux mur humide (risque de condensation derrière l'isolant et pourrissement des abouts de solives !).
 
 Deux stratégies perspirantes fonctionnent remarquablement bien :
 - **La correction thermique en enduit chaux-chanvre (5 à 8 cm) ou terre-paille (8–12 cm)** : sans atteindre le `R = 4` d'un mur neuf, cette couche continue collée **sans lame d'air** au mur en pierre supprime instantanément l'effet paroi froide (la surface du mur passe de 13 °C à 18 °C au toucher !), régule l'humidité de la pièce comme une éponge tampon et évite toute condensation interne grâce à la continuité capillaire.

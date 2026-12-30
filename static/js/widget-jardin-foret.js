@@ -19,7 +19,7 @@ if (host) {
         "Anti-rongeurs : ciboulette, ail perpétuel et narcisses autour de la couronne",
         "Couvre-sol & lisière : fraisiers des bois + groseillier/cassissier côté clairière sud-est",
       ],
-      note: "Rappel génétique : un pépin ne reproduit pas la variété du fruit mais donne un porte-greffe franc robuste à greffer à 1–2 ans (chap. 16.4).",
+      note: "Rappel génétique : un pépin ne reproduit pas la variété du fruit mais donne un porte-greffe franc robuste à greffer à 1–2 ans (chap. 16.5).",
       warn: false,
     },
     prunier_cerisier: {
@@ -198,7 +198,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Jardin-forêt &amp; pépinière • Chapitre 16.8</p>
+        <p class="lab-kicker">Jardin-forêt &amp; pépinière • Chapitre 16.11</p>
         <h3>Planificateur de guildes (7 strates), stratification froide &amp; cépée</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

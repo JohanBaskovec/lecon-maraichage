@@ -252,7 +252,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Climat 2050 &amp; espèces invasives • Chapitre 10.5</p>
+        <p class="lab-kicker">Climat 2050 &amp; espèces invasives • Chapitre 14.6</p>
         <h3>Simulateur d'analogue climatique : heures de froid, arbres d'avenir &amp; vigilance</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

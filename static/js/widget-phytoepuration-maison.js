@@ -133,7 +133,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Assainissement écologique (ANC / SPANC) • Chapitre 29.7</p>
+        <p class="lab-kicker">Assainissement écologique (ANC / SPANC) • Chapitre 31.2</p>
         <h3>Dimensionneur Phytoépuration domestique : surfaces m²/EH, graviers &amp; SPANC</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

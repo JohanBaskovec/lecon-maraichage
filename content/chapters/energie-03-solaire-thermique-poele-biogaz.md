@@ -41,10 +41,10 @@ Chauffer une maison avec un poêle en fonte ordinaire pousse presque toujours à
 
 Le **poêle de masse** (traditionnel finlandais, kachelofen alsacien ou version autoconstruite **Rocket Mass Heater — RMH**) inverse totalement la logique :
 
-1. **Combustion vive à très haute température (800–1 000 °C)** : on brûle pendant **1 h 30 à 2 heures** du bois fendu de petit calibre parfaitement sec (**< 20 % d'humidité** — [Ch. 26.2](/cours/cuisson-sobre-froid-et-bois-energie)) avec un fort apport d'oxygène.
+1. **Combustion vive à très haute température (800–1 000 °C)** : on brûle pendant **1 h 30 à 2 heures** du bois fendu de petit calibre parfaitement sec (**< 20 % d'humidité** — [Ch. 32.2](/cours/cuisson-sobre-froid-et-bois-energie)) avec un fort apport d'oxygène.
 2. **Post-combustion dans une cheminée isolée (*heat riser*)** : dans un Rocket Mass Heater (à chargement vertical en « J » ou à boîte à feu *batch box*), les flammes horizontales s'engouffrent dans un conduit vertical en briques réfractaires légères très isolées. La température y atteint ~900 °C et brûle presque intégralement les gaz de pyrolyse (rendement de combustion **> 85–90 %**, fumée quasi transparente en sortie de toit !).
 3. **Échange et stockage dans 1 à 3 tonnes de masse thermique** : en haut du *heat riser*, les gaz brûlants frappent le sommet d'une cloche métallique (fût d'acier) ou maçonnée, redescendent le long des parois en cédant leur chaleur, puis circulent dans un long **conduit horizontal noyé dans un banc en bauge (terre-sable-paille) ou en briques réfractaires**.
-4. **Restitution douce par rayonnement (12 à 24 h)** : une fois la flambée terminée et le clapet ou l'arrivée d'air géré avec rigueur, les **1 à 3 tonnes de terre** restent tièdes (35–55 °C en surface) et chauffent les corps et les murs par **rayonnement infrarouge** doux et homogène pendant toute la nuit et le lendemain — consommant **2 à 3 fois moins de stères de bois par hiver** qu'un foyer classique ([Ch. 29.6](/cours/chauffage-ventilation-stockage-alimentaire)).
+4. **Restitution douce par rayonnement (12 à 24 h)** : une fois la flambée terminée et le clapet ou l'arrivée d'air géré avec rigueur, les **1 à 3 tonnes de terre** restent tièdes (35–55 °C en surface) et chauffent les corps et les murs par **rayonnement infrarouge** doux et homogène pendant toute la nuit et le lendemain — consommant **2 à 3 fois moins de stères de bois par hiver** qu'un foyer classique ([Ch. 32.5](/cours/chauffage-ventilation-stockage-alimentaire)).
 
 ### Les 5 règles critiques de sécurité (non négociables !)
 
@@ -89,7 +89,7 @@ Dans les années 1970 en Provence, **Jean Pain** a popularisé la récupération
 
 :::terrain Synthèse comparative : où investir votre énergie en priorité ?
 1. **Pour l'eau chaude (avril → octobre, et appoint l'hiver)** : **solaire thermique thermosiphon** (rendement 50–70 %, zéro maintenance lourde, retour rapide).
-2. **Pour le chauffage d'hiver** : **isolation d'abord** ([Ch. 29.6](/cours/chauffage-ventilation-stockage-alimentaire)), puis **poêle de masse / poêle à bûches haute performance** alimenté en bois sec < 20 % d'humidité.
+2. **Pour le chauffage d'hiver** : **isolation d'abord** ([Ch. 32.5](/cours/chauffage-ventilation-stockage-alimentaire)), puis **poêle de masse / poêle à bûches haute performance** alimenté en bois sec < 20 % d'humidité.
 3. **Pour le compost Jean Pain** : uniquement si vous disposez de **> 20 m³ de broyat vert gratuit** et d'un usage basse température continu (serre, lavoir, douches collectives).
 4. **Pour le biogaz domestique** : réservez-le à la pédagogie d'été ou aux projets agricoles collectifs chauffés.
 :::

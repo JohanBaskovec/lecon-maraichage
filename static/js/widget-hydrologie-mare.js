@@ -130,7 +130,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Hydrologie &amp; mares • Chapitre 24.4</p>
+        <p class="lab-kicker">Hydrologie &amp; mares • Chapitre 19.4</p>
         <h3>Concepteur de mare naturelle (volume, bâche EPDM/argile) &amp; sécurité baissière</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

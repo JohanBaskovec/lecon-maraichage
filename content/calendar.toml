@@ -19,7 +19,7 @@ tasks = [
   "[Atelier & gestion] Bouclez votre prévisionnel de trésorerie (creux BFR janvier–mai), affûtez vos ciseaux/rabots (micro-biseau 30°) et vérifiez que vos batteries LiFePO₄ restent stockées hors gel."
 ]
 chapter_slug = "plan-culture-annuel-series"
-chapter_number = "21.1"
+chapter_number = "24.2"
 
 [[months]]
 number = 2
@@ -39,7 +39,7 @@ tasks = [
   "[Atelier & sécurité] Effectuez le débroussaillement hivernal (OLD 50 m) avant la nidification des oiseaux, inspectez l'étanchéité de la toiture et des gouttières, et préparez l'orangerie froide (aération douce dès > 8 °C)."
 ]
 chapter_slug = "mottes-pressees-et-pepiniere"
-chapter_number = "9.2"
+chapter_number = "11.1"
 
 [[months]]
 number = 3
@@ -75,8 +75,8 @@ tasks = [
   "Gardez un voile P17 prêt près des jeunes plants pour contrer les gelées blanches nocturnes.",
   "[Verger & vigne] Surveillez les gelées radiatives sur les fruitiers en fleurs (voile ou aspersion fine) ; en climat froid ou tardif uniquement, intervenez au stade bourgeon gonflé contre la cloque du pêcher (jamais sur feuilles ouvertes).",
   "[Vivrier & forêt] Semez les graines d'arbres sorties de stratification froide en pépinière, paillez les jeunes plantations de haies et surveillez les bourgeons des jeunes arbres face aux rongeurs.",
-  "[Élevage & ruches] Surveillez le démarrage de la fièvre d'essaimage (pose des hausses à temps) et introduisez les ruminants très progressivement à l'herbe jeune riche en trèfle (foin sec le matin contre la météorisation).",
-  "[Verger & atelier] Sortez progressivement les agrumes d'orangerie à mi-ombre hors gel, lancez les enduits/joints à la chaux (température douce 10–25 °C) et préparez vos contrats saisonniers TESA si besoin."
+  "[Élevage & ruches] Surveillez le démarrage de la fièvre d'essaimage (pose des hausses à temps) et introduisez les ruminants très progressivement en pâturage tournant (entrée 15–20 cm, sortie 5–7 cm + foin sec le matin contre la météorisation).",
+  "[Verger & atelier] Sortez progressivement les agrumes d'orangerie à mi-ombre hors gel, tendez une bâche EVA 200 µm de serre par temps calme 15–20 °C, appliquez peinture suédoise ou enduits chaux et préparez vos contrats saisonniers TESA si besoin."
 ]
 chapter_slug = "lire-un-sachet-et-semer"
 chapter_number = "5.1"
@@ -135,7 +135,7 @@ tasks = [
   "Pincez les fleurs du basilic et marcottez les beaux stolons de fraisiers si vous voulez de nouveaux plants gratuits.",
   "[Verger & vigne] Pratiquez la greffe en écusson à œil dormant sur jeunes porte-greffes en sève, arrosez copieusement les fruitiers plantés depuis moins de 3 ans et ramassez les fruits véreux tombés au sol.",
   "[Vivrier & forêt] Moissonnez blé, seigle, épeautre et lentilles par temps sec dès que le grain ne se raye plus à l'ongle, puis battez, vannez et stockez en fûts hermétiques secs.",
-  "[Élevage & ruches] Récoltez les hausses de miel operculé à > 80 %, assurez ombre et eau fraîche renouvelée 2 fois par jour à la basse-cour et maintenez la rotation rapide des parcs de pâturage.",
+  "[Élevage & ruches] Contrôlez la maturité du miel au réfractomètre (< 18 % d'eau, cadres operculés ≥ 75 %) avant extraction, posez les muselières anti-frelon fin juillet et maintenez la rotation rapide des paddocks (avec fourrage ligneux si sécheresse).",
   "[Spécialités & cuisine] Plantez les bulbes de safran (juillet–août) en sol sec drainant, arrachez le lin textile en fin de mois pour le rouissage et profitez des chaleurs pour une fournée au four à pain."
 ]
 chapter_slug = "pailler-et-arroser"
@@ -159,7 +159,7 @@ tasks = [
   "[Climat & génétique] Sélectionnez vos meilleurs porte-graines (effectif minimal anti-consanguinité), surveillez les risques de feux de forêt (OLD) et vérifiez la fraîcheur des eaux de cressonnière/bassin."
 ]
 chapter_slug = "maraichage-hiver-persephone"
-chapter_number = "14.1"
+chapter_number = "13.1"
 
 [[months]]
 number = 9
@@ -172,14 +172,14 @@ tasks = [
   "Terminez les semis d'épinards d'hiver, mâche et laitues d'hivernage, et plantez des aromatiques vivaces (thym, ciboulette, oseille).",
   "Arrachez les pommes de terre de garde par temps sec en ramassant absolument chaque tubercule oublié.",
   "Coupez les haricots au ras du sol (laissez les racines azotées en terre) et récoltez les tomates mûres avant les pluies longues.",
-  "Préparez vos arceaux et voiles P17 pour prolonger salades et courgettes tardives.",
+  "Préparez vos arceaux et voiles P17 pour prolonger salades et courgettes tardives, et couvrez vos poireaux sous filet 0,8 mm contre le 2ᵉ vol de la mineuse.",
   "[Verger & vigne] Vendangez les raisins à maturité (contrôle sucre/acidité, pressurage et démarrage de vinification avec ouillage rigoureux) et cueillez délicatement les pommes/poires de mi-saison.",
   "[Vivrier & forêt] Récoltez haricots secs, pois chiches et tournesols bien secs, passez les légumineuses 48–72 h au congélateur (−18 °C) contre les bruches et séchez noix et noisettes en clayettes aérées.",
   "[Élevage & ruches] Effectuez votre déclaration annuelle NAPI des ruches (ouverte du 1ᵉʳ sept. au 31 déc.), vérifiez les réserves de miel d'hiver et profitez de la repousse d'herbe d'automne en pâturage tournant.",
   "[Sécurité & atelier] Faites ramoner mécaniquement votre conduit de cheminée avant la reprise de chauffe (certificat DTU 24.1), vérifiez le bois sec (< 20 %) et nettoyez gouttières/solins avant les pluies d'automne."
 ]
 chapter_slug = "engrais-verts-couverts-vegetaux"
-chapter_number = "12.1"
+chapter_number = "9.1"
 
 [[months]]
 number = 10
@@ -188,18 +188,18 @@ season = "Automne"
 headline = "Récolter les courges avant le gel, pailler et planter l'ail"
 summary = "Dernier grand virage avant le froid : on met les légumes sensibles à l'abri, on couvre la terre de feuilles mortes et on lance les cultures d'hiver."
 tasks = [
-  "Récoltez potimarrons et courges AVANT la première gelée, affinez-les 10–15 jours au chaud (20–24 °C) puis stockez-les à 12–16 °C.",
+  "Récoltez potimarrons, courges et patates douces AVANT la première gelée, pratiquez un curing subérisé de 10–15 jours au tiède (20–26 °C) puis stockez en zone tempérée sèche (12–16 °C).",
   "Plantez l'ail blanc/violet et les échalotes grises sur sol bien drainé, ainsi que des fèves en climat doux.",
   "Ramassez les feuilles mortes pour couvrir vos planches nues (6–10 cm) et protéger carottes/panais restés en terre.",
-  "Arrachez et mettez en jauge ou en sable les betteraves et carottes de garde si vos hivers sont rigoureux.",
-  "Faites le bilan de la saison dans votre journal de terrain tant que les observations sont fraîches.",
+  "Montez un silo de plein champ paille-terre ou une jauge d'hivernage pour vos racines de garde et vos futurs porte-graines bisannuels (carotte, betterave, chou, poireau), toujours séparés des pommes (éthylène).",
+  "Organisez votre garde-manger en rotation PEPS (FIFO) et faites le bilan de la saison dans votre journal de terrain tant que les observations sont fraîches.",
   "[Verger & vigne] Cueillez les pommes et poires de garde (en gardant le pédoncule intact pour le fruitier frais à 2–6 °C), pressez vos jus (pasteurisés à 78–80 °C) et lancez le cidre artisanal.",
   "[Vivrier & forêt] Semez blé, épeautre et seigle d'automne, récoltez le maïs grain et les châtaignes, et inspectez les jeunes cèpes/girolles en forêt (contrôle mycologique strict, zéro doute).",
   "[Élevage & ruches] Rentrez et bâchez vos stocks de foin/paille au sec, contrôlez l'état corporel des animaux avant l'hiver et posez les grilles anti-souris à l'entrée des ruches.",
   "[Spécialités & olives] Récoltez les fleurs de safran chaque matin dès l'aube, cueillez les olives vertes pour désamérisation en saumure (8–10 %) et rentrez les agrumes sensibles en orangerie froide (2–10 °C)."
 ]
 chapter_slug = "quatre-saisons-et-graines"
-chapter_number = "8.2"
+chapter_number = "8.3"
 
 [[months]]
 number = 11
@@ -219,7 +219,7 @@ tasks = [
   "[Cuisine & autonomie] Profitez des températures fraîches (< 15 °C) pour lancer vos fumages à froid (< 25 °C, sciure de feuillus) et vos fermentations longues (shoyu, miso, choucroute riche en vitamine C)."
 ]
 chapter_slug = "multiplication-vegetative-bouturage"
-chapter_number = "15.1"
+chapter_number = "12.2"
 
 [[months]]
 number = 12
@@ -239,4 +239,4 @@ tasks = [
   "[Nutrition & autonomie] Auditez vos apports micronutritionnels d'hiver (vitamines C, D, B12, iode, oméga-3), pratiquez trempage/levain/nixtamalisation et vérifiez votre sac de résilience en cas de coupure longue."
 ]
 chapter_slug = "conduite-serre-froide"
-chapter_number = "14.2"
+chapter_number = "13.2"

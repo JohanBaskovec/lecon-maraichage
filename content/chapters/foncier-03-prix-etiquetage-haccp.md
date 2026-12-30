@@ -4,7 +4,7 @@ Savoir cultiver des légumes magnifiques sur sol vivant ne suffit malheureusemen
 
 ## 1. Pourquoi tant de maraîchers vendent-ils à perte ?
 
-Quand on démarre un petit potager commercial, la tentation est immense de regarder le prix des carottes ou des tomates en supermarché — ou de calculer uniquement le coût des graines et du terreau — puis de fixer un tarif « gentil » par peur de paraître cher. C'est l'erreur économique numéro un en micro-maraîchage ([Ch. 21.5](/cours/installer-microferme-economie)).
+Quand on démarre un petit potager commercial, la tentation est immense de regarder le prix des carottes ou des tomates en supermarché — ou de calculer uniquement le coût des graines et du terreau — puis de fixer un tarif « gentil » par peur de paraître cher. C'est l'erreur économique numéro un en micro-maraîchage ([Ch. 26.3](/cours/installer-microferme-economie)).
 
 ### Les 4 coûts invisibles systématiquement oubliés
 
@@ -59,7 +59,7 @@ Sur une ardoise ou un écriteau parfaitement lisible et placé devant chaque cai
 - **Variété** lorsqu'une norme de commercialisation spécifique l'exige (notamment pommes, poires, pêches, raisins de table, agrumes, tomates, laitues, fraises, poivrons).
 - **Catégorie de qualité** (*Extra*, *I* ou *II*) pour les espèces soumises à norme spécifique.
 - **Prix de vente TTC au kilogramme** (ou à la pièce / botte uniquement pour les produits où la vente à l'unité est autorisée par la réglementation : salades, choux-fleurs, radis en botte, melons, herbes aromatiques…).
-- Mention **« Agriculture Biologique »** uniquement si vous êtes certifié ([Ch. 22.2](/cours/statuts-agricoles-msa-fiscalite-bio)).
+- Mention **« Agriculture Biologique »** uniquement si vous êtes certifié ([Ch. 26.4](/cours/statuts-agricoles-msa-fiscalite-bio)).
 
 ### B. Produits transformés préemballés (bocaux, confitures, pain, tisanes)
 
@@ -96,9 +96,9 @@ Pour qu'un légume terreux ou un carton d'emballage sale ne contamine jamais un 
 1. **Surfaces lisses, lavables et non poreuses** : tables en inox, sols carrelés ou résine lavable, murs peints en peinture alimentaire lessivable. Bannissez le bois brut fissuré pour la découpe professionnelle (préférez des planches en polyéthylène haute densité faciles à désinfecter).
 2. **Eau potable certifiée** : raccordement au réseau public obligatoire pour le lavage final et la transformation, ou forage privé contrôlé régulièrement par un laboratoire agréé ARS.
 3. **Lave-mains indépendant** : réservé uniquement aux mains (jamais pour laver les carottes !), équipé si possible d'une commande non manuelle (coude, genou ou pédale), savon liquide bactéricide et essuie-mains à usage unique.
-4. **Autocontrôles et points critiques documentés** : un simple classeur (**plan de maîtrise sanitaire — PMS**) regroupant vos relevés de température de chambre froide ou de réfrigérateur (0 à +4 °C), vos barèmes de stérilisation (rappel vital contre *Clostridium botulinum* : pH < 4,5 ou stérilisation sous pression ≥ 115–121 °C à l'autoclave — [Ch. 23.3](/cours/transformation-conservation-complete)), vos contrôles pH et votre plan de nettoyage.
+4. **Autocontrôles et points critiques documentés** : un simple classeur (**plan de maîtrise sanitaire — PMS**) regroupant vos relevés de température de chambre froide ou de réfrigérateur (0 à +4 °C), vos barèmes de stérilisation (rappel vital contre *Clostridium botulinum* : pH < 4,5 ou stérilisation sous pression ≥ 115–121 °C à l'autoclave — [Ch. 27.3](/cours/transformation-conservation-complete)), vos contrôles pH et votre plan de nettoyage.
 5. **Traçabilité amont et aval** : conservez les factures et numéros de lots de vos ingrédients achetés (huile, sucre, vinaigre, épices) et associez-les dans un cahier au numéro de lot de chaque tournée de bocaux.
-6. **Déclaration DDPP** : si vous transformez uniquement des végétaux (légumes, fruits, herbes), vous relevez des contrôles généraux de la DGCCRF et de la DDPP sans agrément lourd ; en revanche, dès que vous manipulez ou vendez **le moindre produit d'origine animale** (œufs, lait, fromage, viande, ou quiche et velouté contenant crème ou beurre), une déclaration **Cerfa 13984** auprès de la **DDPP** devient obligatoire (voire un agrément sanitaire CE hors dérogation vente directe locale — [Ch. 25.10](/cours/reglementation-elevage-sanitaire)).
+6. **Déclaration DDPP** : si vous transformez uniquement des végétaux (légumes, fruits, herbes), vous relevez des contrôles généraux de la DGCCRF et de la DDPP sans agrément lourd ; en revanche, dès que vous manipulez ou vendez **le moindre produit d'origine animale** (œufs, lait, fromage, viande, ou quiche et velouté contenant crème ou beurre), une déclaration **Cerfa 13984** auprès de la **DDPP** devient obligatoire (voire un agrément sanitaire CE hors dérogation vente directe locale — [Ch. 23.4](/cours/reglementation-elevage-sanitaire)).
 
 ## 5. Les 4 assurances indispensables pour dormir tranquille
 

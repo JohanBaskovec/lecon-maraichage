@@ -133,7 +133,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Sécurité civile &amp; sérénité • Chapitre 31.4</p>
+        <p class="lab-kicker">Sécurité civile &amp; sérénité • Chapitre 35.6</p>
         <h3>Auditeur familial de résilience (72 h → 15 jours) : eau, froid, énergie &amp; radio</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

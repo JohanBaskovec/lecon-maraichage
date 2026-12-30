@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 10.3 — Maîtrise des Alliacées : poireaux, oignons, ail & échalotes"
+intro = "Huit questions techniques sur les séries de poireaux, la photopériode et le calibrage des oignons, le besoin de froid de l'ail, le filet anti-mineuse, la pourriture blanche et le paradoxe thermique du stockage."
+
+[[questions]]
+id = "allia-q1"
+kind = "choice"
+image = "alliacees-poireau-oignon-ail.webp"
+prompt = "En observant les quatre cultures d'Allioïdées réunies sur cette planche (poireau d'hiver, oignons en multi-semis, tête d'ail divisée et échalotes au curing), laquelle a un besoin physiologique IMPÉRATIF de froid (< 10 °C pendant 4 à 6 semaines) pour former une tête divisée en caïeux ?"
+options = [
+  "Le poireau d'hiver (Allium porrum)",
+  "L'oignon de garde en multi-semis (Allium cepa)",
+  "L'ail (Allium sativum), qui forme sinon une boule unique non divisée (« ail solo »)",
+  "L'échalote de semis récoltée en été"
+]
+correct_index = 2
+explanation = "À l'inverse du bulbille d'oignon que le froid fait monter à fleur, l'ail exige 4 à 6 semaines cumulées sous 10 °C pour déclencher le caïeutage (division en 8 à 16 gousses)."
+
+[[questions]]
+id = "allia-q2"
+kind = "choice"
+prompt = "D'après les essais comparatifs maraîchers (ITAB, GRAB), quel geste d'habillage et de plantation donne la meilleure reprise et le plus gros calibre de poireaux ?"
+options = [
+  "Raser les racines à 1 cm, couper la moitié des feuilles et tasser fortement la terre sèche autour du cœur",
+  "Conserver environ 80 % du chevelu racinaire (en rafraîchissant seulement les pointes > 6–8 cm), planter au fond d'un sillon de 12–15 cm et borner à l'eau au goulot",
+  "Planter le poireau en surface sur une butte de fumier frais non composté",
+  "Laisser tremper les plants 48 h dans de l'eau tiède avant de les repiquer à 2 cm de profondeur"
+]
+correct_index = 1
+explanation = "Un habillage sévère retarde la reprise de 10 à 15 jours, réduit le calibre et crée des plaies ouvertes. Garder ≈ 80 % des racines et borner au goulot au fond d'un sillon profond optimise la reprise et le futur blanchiment par buttage."
+
+[[questions]]
+id = "allia-q3"
+kind = "choice"
+prompt = "Pourquoi faut-il impérativement obtenir un beau feuillage avant le 21 juin sur les oignons de garde et trier les bulbilles dans le calibre 10–16 mm ?"
+options = [
+  "Parce que la bulbaison démarre dès que les jours dépassent 14–15 h (chaque feuille = une tunique) et que tout bulbille > 18–20 mm soumis au froid printanier vernalise et monte en fleur",
+  "Parce que les oignons européens ne bulbent qu'en jours courts d'hiver (< 10 h) et que les petits bulbilles de 10–16 mm fleurissent plus vite",
+  "Parce que les bulbilles > 18 mm sont toxiques pour le sol vivant",
+  "Parce que le multi-semis ne fonctionne qu'à partir du mois de juin"
+]
+correct_index = 0
+explanation = "Les oignons de garde européens sont des plantes de jours longs (> 14–15 h) : plus il y a de feuilles avant le solstice, plus le bulbe est gros. Quant aux gros bulbilles (> 18–20 mm), ils vernalisent à 2–10 °C et produisent une hampe dure impropre à la garde."
+
+[[questions]]
+id = "allia-q4"
+kind = "choice"
+prompt = "Quelle condition est ABSOLUMENT critique pour qu'un filet anti-insectes à maille 0,8 mm bloque efficacement la mouche mineuse du poireau (Phytomyza gymnostoma) ?"
+options = [
+  "Le poser directement à plat sur le feuillage sans arceaux pour économiser du matériel",
+  "Ne l'installer qu'au mois d'octobre, une fois que les poireaux sont déjà gros",
+  "Le retirer dès la mi-septembre pour laisser entrer les papillons de teigne",
+  "Le tendre sur arceaux hauts (70–90 cm) SANS JAMAIS toucher les feuilles, dès le repiquage (et sur pépinière) et jusqu'aux froids de fin novembre"
+]
+correct_index = 3
+explanation = "Si le filet 0,8 mm touche les pointes des feuilles, Phytomyza gymnostoma pond directement à travers la maille ! Et son second vol d'automne reste très actif tant qu'il fait > 10–12 °C jusqu'en novembre."
+
+[[questions]]
+id = "allia-q5"
+kind = "choice"
+prompt = "Pourquoi ne faut-il pas conserver les oignons/échalotes et l'ail dans le même local à la même température après leur curing de 10–15 jours ?"
+options = [
+  "Parce que les oignons doivent être stockés au chaud humide (22 °C, 90 % HR) et l'ail dans l'eau",
+  "Parce que oignons et échalotes germent vite entre 10 et 15 °C (stockage optimal : 0–4 °C sec), alors que l'ail lève sa dormance entre 4 et 10 °C (stockage optimal domestique : 15–18 °C sec)",
+  "Parce que l'ail gèle dès +8 °C alors que les oignons résistent à −20 °C",
+  "Parce que l'odeur de l'ail dissout les tuniques d'oignons en 48 heures"
+]
+correct_index = 1
+explanation = "Leurs courbes de dormance sont opposées : gardez oignons et échalotes au froid sec hors gel (0–4 °C, 65–70 % HR) et l'ail au tempéré sec ventilé (15–18 °C, 60–70 % HR), hors chambre froide négative pro à −1/0 °C."
+
+[[questions]]
+id = "allia-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Après un foyer avéré de pourriture blanche (Sclerotium cepivorum, reconnaissable au mycélium blanc cotonneux et aux petits sclérotes noirs), une rotation classique de 3 ans suffit pour replanter sereinement de l'ail ou des oignons sur la planche."
+answer = false
+explanation = "Faux ! Les sclérotes noirs de Sclerotium cepivorum survivent 10 à 20 ans dans le sol. Dès contamination, il faut une rotation minimale de 8 à 10 ans sans aucune Alliacée, évacuer les plants malades hors compost et désinfecter outils et semelles."
+
+[[questions]]
+id = "allia-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : L'ail rose planté en sortie d'hiver (février à début mars) supporte mieux les sols limono-argileux humides que l'ail blanc ou violet d'automne et offre une durée de conservation nettement supérieure (8 à 10 mois)."
+answer = true
+explanation = "Vrai ! Planté fin février–début mars sur ados drainant, l'ail rose reçoit assez de fraîcheur printanière (< 10 °C) pour caïeuter tout en évitant les excès d'eau de décembre–janvier, et sa dormance exceptionnelle atteint 8 à 10 mois."
+
+[[questions]]
+id = "allia-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés garantissant une conservation de 6 à 9 mois sur vos oignons de garde :"
+steps = [
+  "Couper totalement l'arrosage dès le début du jaunissement du feuillage (3 semaines avant récolte)",
+  "Attendre 60 à 75 % de tombaison naturelle des fanes (sans coucher brutalement des tiges vertes) puis arracher par temps sec",
+  "Réaliser un séchage ventilé (curing) de 10 à 15 jours en couche fine sur claie à l'ombre jusqu'au collet mince et parcheminé",
+  "Ranger les bulbes sains au frais hors gel (0 à 4 °C), au sec (65–70 % HR) et à l'obscurité ventilée, séparés de l'ail"
+]
+explanation = "Sevrage hydrique J−21 → tombaison naturelle 60–75 % et arrachage au sec → curing 10–15 jours à l'ombre ventilée → stockage sec à 0–4 °C séparé de l'ail (15–18 °C) !"

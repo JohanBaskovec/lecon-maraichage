@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 27.2 — Silos, jauges, caveau enterré & curing sans électricité"
+intro = "Huit questions pratiques sur la physiologie post-récolte (respiration, éthylène, chilling injury), les barèmes exacts de curing, les 4 dispositifs extérieurs et la gestion d'un caveau enterré 0 W."
+
+[[questions]]
+id = "silo-q1"
+kind = "choice"
+image = "silo-jauge-caveau-conservation.webp"
+prompt = "Sur cette planche de stockage hivernal zéro électricité, à quoi sert impérativement la cheminée de paille tressée plantée verticalement au cœur d'un silo de plein champ (paille + terre) ?"
+options = [
+  "À arroser les pommes de terre pendant l'hiver pour qu'elles restent fermes",
+  "À évacuer le dioxyde de carbone (CO₂), la vapeur d'eau et la chaleur respiratoire dégagés par les légumes vivants, afin d'éviter condensation, asphyxie et pourriture",
+  "À faire entrer la lumière du soleil sur les tubercules pour les durcir",
+  "Uniquement à repérer l'emplacement du silo sous la neige"
+]
+correct_index = 1
+explanation = "Les légumes stockés respirent en continu (O₂ consommé, CO₂ + vapeur + chaleur dégagés). Sans cheminée de paille tressée sous tuile (et fossé périphérique anti-eau), le silo s'échauffe, condense et pourrit rapidement."
+
+[[questions]]
+id = "silo-q2"
+kind = "choice"
+prompt = "Pourquoi est-il impératif de séparer physiquement les pommes et poires de garde des carottes et pommes de terre dans une cave ?"
+options = [
+  "Parce que les pommes dégagent de la chaleur au-delà de 30 °C",
+  "Parce que les pommes et poires émettent du gaz éthylène (C₂H₄) qui rend les carottes très amères (synthèse d'isocoumarine) et perturbe la dormance des pommes de terre en accélérant germination et respiration",
+  "Parce que les carottes libèrent de l'ammoniac qui tache la peau des pommes",
+  "Uniquement pour gagner de la place sur les étagères"
+]
+correct_index = 1
+explanation = "L'éthylène (C₂H₄) émis par les fruits climactériques diffuse dans toute une cave commune : il déclenche la synthèse d'isocoumarine amère dans les carottes, fait jaunir les choux et stimule la germination/respiration des pommes de terre."
+
+[[questions]]
+id = "silo-q3"
+kind = "choice"
+prompt = "Quel couple exact (température · hygrométrie · durée) correspond au protocole de curing (cicatrisation subérisée) des pommes de terre puis des patates douces avant stockage ?"
+options = [
+  "Pommes de terre : 2 °C / 40 % HR / 2 jours au soleil ; patates douces : 4 °C / 95 % HR / 15 jours",
+  "Pommes de terre : 12–16 °C / 85–90 % HR / 10–14 jours dans l'OBSCURITÉ totale ; patates douces : 28–30 °C / 85 % HR / 7 jours",
+  "Pommes de terre : 35 °C / 20 % HR / 3 jours ; patates douces : lavage au jet haute pression puis cave à 5 °C",
+  "Aucun curing n'est utile pour ces deux espèces, seule la mise au congélateur fonctionne"
+]
+correct_index = 1
+explanation = "Le curing forme un périderme cicatriciel subérisé sur les micro-blessures : 12–16 °C et 85–90 % HR pendant 10–14 j dans le noir absolu (anti-solanine) pour la pomme de terre, et 28–30 °C / 85 % HR pendant 7 j pour la patate douce."
+
+[[questions]]
+id = "silo-q4"
+kind = "choice"
+prompt = "Dans un système de garde 0 W à 3 zones, quelle affectation thermique et hygrométrique est rigoureusement correcte ?"
+options = [
+  "Courges et patates douces en Zone 1 froide humide (2 °C / 90 % HR) ; carottes au cellier sec (15 °C / 55 % HR)",
+  "Pommes de terre à 1 °C en pleine lumière ; ail et oignons dans le sable humide à 95 % HR",
+  "Zone 1 froid humide (1–4 °C / 85–95 % HR) pour racines/choux (et pommes dans un local séparé) ; Zone 2 frais sombre (5–8 °C / 85 % HR) pour pommes de terre ; Zone 3 tempéré sec (12–15 °C / 50–70 % HR) pour courges, patates douces et ail",
+  "Toutes les récoltes ensemble à 8 °C et 80 % HR dans une même pièce fermée"
+]
+correct_index = 2
+explanation = "Chaque famille a sa physiologie : les courges et patates douces subissent un chilling injury irréversible sous 10 °C, les pommes de terre sucrent sous 4 °C et verdissent (solanine) à la lumière, tandis que les racines flétrissent en air sec."
+
+[[questions]]
+id = "silo-q5"
+kind = "choice"
+prompt = "Pour ventiler, protéger des rongeurs et maintenir sain un caveau enterré (1,5–2 m sous terre) sans électricité, quel trio technique est indispensable ?"
+options = [
+  "Dalle béton étanche sur 100 % du sol, grillage à poule 25 mm et ouverture des aérations en plein après-midi d'été",
+  "Ventilation convective nocturne (entrée basse côté Nord + sortie haute en cheminée), grillages acier maille ≤ 6 mm sur toutes les bouches et tri sanitaire rigoureux tous les 15 jours",
+  "Suppression totale de toute aération, stockage des caisses à même la terre humide et contrôle une fois par an en avril",
+  "Chauffage permanent au radiateur soufflant et éclairage LED 24 h/24"
+]
+correct_index = 1
+explanation = "Le tirage thermique (entrée basse fraîche au Nord → sortie haute), les grillages acier rigides ≤ 6 mm (une souris passe dans 7–8 mm !) et le tri tous les 15 jours forment les trois verrous d'un caveau 0 W durable."
+
+[[questions]]
+id = "silo-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Avant de ranger carottes, betteraves et céleris-raves dans une caisse de sable légèrement humide, il faut impérativement les laver et les brosser vigoureusement à l'eau puis les serrer collés les uns contre les autres."
+answer = false
+explanation = "Faux ! Il ne faut JAMAIS laver les racines destinées au stockage en sable : on retire juste l'excès de terre sèche en douceur, on tord/coupe les fanes à 1–2 cm du collet et on les dispose SANS CONTACT entre racines dans un sable à peine humide (~5–8 %)."
+
+[[questions]]
+id = "silo-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Placer des courges d'hiver (potimarron, Butternut) ou des patates douces dans un caveau humide à 3–4 °C prolonge leur conservation grâce au froid."
+answer = false
+explanation = "Faux ! D'origine tropicale/subtropicale, courges et patates douces subissent sous 10 °C un froid blessant (chilling injury) qui détruit les cellules et provoque une pourriture rapide en quelques semaines : elles exigent un local tempéré sec (12–15 °C)."
+
+[[questions]]
+id = "silo-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés de construction d'un silo de plein champ (paille + terre) pour l'hiver :"
+steps = [
+  "Choisir un point haut drainant, tracer un fossé périphérique de 25–30 cm anti-eau et étaler un lit de paille sèche de 20 cm (sur grillage ≤ 6 mm si rongeurs)",
+  "Monter les légumes intacts et triés en tas conique (60–80 cm de haut max) en plantant au centre une cheminée verticale de paille tressée",
+  "Couvrir le tas de 20 cm de paille longue dressée en chaume pour guider la pluie vers l'extérieur",
+  "Recouvrir progressivement de 10 cm puis 20 cm de terre tassée avant les grands gels, en laissant dépasser la cheminée coiffée d'une tuile"
+]
+explanation = "Drainage + lit de paille 20 cm → tas conique trié + cheminée verticale de paille tressée → manteau 20 cm de paille en chaume → couverture 10 puis 20 cm de terre (cheminée libre sous tuile)."

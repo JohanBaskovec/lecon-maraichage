@@ -27,7 +27,7 @@ titre: 2. Lombricompostage à étages
 meta: Vers Eisenia · 15–25 °C · pH neutre ≈ 7,0
 
 - **Biologie** : vers épigés de litière (*Eisenia fetida* / *E. andrei*) consommant la moitié de leur poids par jour en épluchures + **30 % de carton brun déchiré** (dormance < 5 °C, gel ≤ 0 °C, fuite > 30 °C).
-- **Usages** : turricules ultra-fins riches en acides humiques pour terreau de semis (**15–20 % maximum**, jamais pur) ou légumes en bacs ([Ch. 14.3](/cours/potager-bacs-balcon-terrasse)).
+- **Usages** : turricules ultra-fins riches en acides humiques pour terreau de semis (**15–20 % maximum**, jamais pur) ou légumes en bacs ([Ch. 8.4](/cours/potager-bacs-balcon-terrasse)).
 - **Percolat (« lombrithé »)** : uniquement s'il est inodore, dilué à **1 pour 10** au pied des plantes (jamais sur le feuillage comestible, ni stocké dans un récipient fermé).
 
 ---
@@ -85,7 +85,7 @@ Au-delà de 68–70 °C, la diversité des bactéries thermophiles bénéfiques 
 
 Contrairement aux vers de terre *anéciques* du jardin (qui creusent des galeries verticales profondes et meurent dans un bac fermé), le lombricompostage utilise des **vers épigés de litière** — principalement *Eisenia fetida* ou *Eisenia andrei* — capables de consommer chaque jour **la moitié de leur poids en matière organique prédigérée** !
 
-- **Ce qu'on obtient** : un **lombricompost** (turricules purs) d'une finesse exceptionnelle, de pH neutre (≈ 7,0), extrêmement riche en acides humiques, enzymes et micro-organismes — l'amendement roi pour enrichir un **terreau de semis sans tourbe** (15 à 20 % maximum, jamais pur car trop riche en sels !) ou stimuler la croissance des **légumes en bacs sur balcon** (voir le [chapitre 14.3](/cours/potager-bacs-balcon-terrasse)).
+- **Ce qu'on obtient** : un **lombricompost** (turricules purs) d'une finesse exceptionnelle, de pH neutre (≈ 7,0), extrêmement riche en acides humiques, enzymes et micro-organismes — l'amendement roi pour enrichir un **terreau de semis sans tourbe** (15 à 20 % maximum, jamais pur car trop riche en sels !) ou stimuler la croissance des **légumes en bacs sur balcon** (voir le [chapitre 8.4](/cours/potager-bacs-balcon-terrasse)).
 - **Les 4 règles d'un lombricomposteur sans odeur ni moucherons** :
   1. **Température entre 15 et 25 °C** (sous 5 °C, ils entrent en **dormance** et ne gèlent qu'à **≤ 0 °C** ; au-dessus de 30 °C, ils fuient et meurent vers **35 °C** : placez le bac à l'abri, dans un garage, un cellier ou une cuisine).
   2. **Règle des 30 % de carton brun déchiré** (rouleaux de papier toilette, boîtes à œufs) à chaque apport d'épluchures, qui absorbe l'excès d'humidité et équilibre le rapport C/N.
@@ -94,7 +94,7 @@ Contrairement aux vers de terre *anéciques* du jardin (qui creusent des galerie
 
 ## 3. Le bokashi : valoriser 100 % des restes de cuisine (y compris cuits !)
 
-Mot japonais signifiant *« matière organique fermentée »*, le **bokashi** n'est **pas** un compostage aérobie : c'est exactement la même **lactofermentation anaérobie** que nos bocaux de légumes du [chapitre 10.4](/cours/conservation-lactofermentation), appliquée aux déchets de cuisine !
+Mot japonais signifiant *« matière organique fermentée »*, le **bokashi** n'est **pas** un compostage aérobie : c'est exactement la même **lactofermentation anaérobie** que nos bocaux de légumes du [chapitre 27.1](/cours/conservation-lactofermentation), appliquée aux déchets de cuisine !
 
 ### Pourquoi le bokashi change la donne ?
 - On place dans un seau parfaitement hermétique **tous les déchets alimentaires coupés en petits morceaux** — y compris restes cuits, pain, agrumes, petites quantités de fromage, de viande ou de poisson (impossibles en composteur classique sans attirer les rats !).

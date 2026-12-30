@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 20.3 — Cartographie topographique IGN, cadastre & SIG hors-ligne"
+intro = "Huit questions pratiques sur la lecture des cartes IGN au 1:25 000, le calcul de pente, la distinction crête/thalweg, la boussole avec déclinaison, les portails publics français, QGIS/LIDAR HD et la navigation hors-ligne."
+
+[[questions]]
+id = "carto-q1"
+kind = "choice"
+image = "carte-topographique-ign-boussole.webp"
+prompt = "En observant cette carte topographique IGN au 1:25 000 et cette boussole à plaquette, que représente 1 cm mesuré sur la carte et comment reconnaît-on un thalweg (vallon d'écoulement) sur les courbes de niveau ?"
+options = [
+  "1 cm = 1 000 m, et le V des courbes pointe toujours vers l'aval (vers le bas)",
+  "1 cm = 250 m, et le V (ou U) des courbes de niveau d'un thalweg pointe toujours vers l'AMONT (vers les altitudes les plus élevées)",
+  "1 cm = 25 m, et un thalweg se caractérise uniquement par des courbes très espacées",
+  "1 cm = 500 m, et les chiffres d'altitude des courbes maîtresses ont la tête orientée vers le bas de la pente"
+]
+correct_index = 1
+explanation = "Au 1:25 000, 1 cm = 25 000 cm = 250 m (4 cm = 1 km). Dans un thalweg (ligne de concentration des eaux), le V des courbes pointe toujours vers l'amont (les hautes altitudes), tandis que sur une crête/croupe il pointe vers l'aval."
+
+[[questions]]
+id = "carto-q2"
+kind = "choice"
+prompt = "Sur une carte IGN au 1:25 000 (équidistance des courbes = 5 m), deux points sont séparés de 2,0 cm sur la carte et de 8 intervalles de courbes de niveau. Quelle est la pente exacte de ce versant ?"
+options = [
+  "4,0 % (soit 40 m de dénivelé sur 1 000 m horizontaux)",
+  "8,0 % (soit 40 m de dénivelé sur 500 m horizontaux, idéal pour des baissières ou un verger enherbé)",
+  "20,0 % (soit 40 m de dénivelé sur 200 m horizontaux)",
+  "40,0 % (car 8 × 5 = 40)"
+]
+correct_index = 1
+explanation = "Au 1:25 000, 2,0 cm correspondent à D = 2 × 250 = 500 m horizontaux ; 8 intervalles de 5 m donnent un dénivelé Δh = 40 m. Donc pente (%) = (40 / 500) × 100 = 8,0 % (angle ≈ 4,6°)."
+
+[[questions]]
+id = "carto-q3"
+kind = "choice"
+prompt = "Pour délimiter le bassin versant qui alimentera une future mare (et dimensionner son trop-plein d'orage), comment doit-on tracer son périmètre sur la carte topographique à partir de l'exutoire ?"
+options = [
+  "En traçant simplement un cercle de 100 m de rayon autour de la mare",
+  "En remontant depuis l'exutoire perpendiculairement aux courbes de niveau puis en suivant les lignes de crête (lignes de partage des eaux) qui referment la cuvette amont",
+  "En suivant uniquement les limites fiscales des parcelles cadastrales voisines",
+  "En descendant vers l'aval en suivant le fond du thalweg"
+]
+correct_index = 1
+explanation = "L'eau ruisselle toujours selon la ligne de plus grande pente, perpendiculairement aux courbes de niveau. En remontant orthogonalement aux courbes depuis l'exutoire puis en longeant les lignes de crête, on encadre toute la surface S dont le ruissellement converge vers la mare (Volume = S × Pluie × C)."
+
+[[questions]]
+id = "carto-q4"
+kind = "choice"
+prompt = "Vous mesurez sur votre carte un azimut géographique de 120° pour rejoindre une source. La déclinaison magnétique locale en France est de +2° Est. Quel cap devez-vous suivre à la boussole sur le terrain (et quelle précaution prendre) ?"
+options = [
+  "118° (Azimut magnétique = Azimut carte − Déclinaison Est), en tenant la boussole à plat à plus de 3–5 m de toute clôture métallique, smartphone ou outil ferreux",
+  "122° (en ajoutant la déclinaison Est), tout en posant la boussole directement sur le capot de la voiture pour la stabiliser",
+  "300° (car il faut toujours ajouter 180° avant de partir)",
+  "120° exactement en alignant l'aiguille aimantée dès l'étape sur la carte"
+]
+correct_index = 0
+explanation = "Avec la convention Est positif (+), Azimut carte = Azimut magnétique + Déclinaison, donc Azimut magnétique = 120° − 2° = 118°. Il faut toujours s'éloigner des masses métalliques et électroniques qui dévient fortement l'aiguille."
+
+[[questions]]
+id = "carto-q5"
+kind = "choice"
+prompt = "Avant d'acheter et d'aménager un terrain rural en France, quelle combinaison de portails publics gratuits et d'outils SIG offre l'audit le plus complet ?"
+options = [
+  "Uniquement une vue satellite sur une application routière grand public",
+  "Géoportail + « Remonter le temps » (photos 1950/État-Major), InfoTerre BRGM (géologie & forages BSS), Géorisques (PPRI, RGA, OLD, sites pollués) et QGIS en projection EPSG:2154 avec le MNT LIDAR HD gratuit de l'IGN",
+  "Le seul plan cadastral fiscal, qui renseigne déjà sur la profondeur des nappes, le risque argile et les bornes juridiques",
+  "Un logiciel SIG payant en projection WGS84 degrés pour mesurer les clôtures au centimètre"
+]
+correct_index = 1
+explanation = "Le croisement Géoportail/Remonter le temps + Cadastre + InfoTerre BRGM (roche-mère et Banque du Sous-Sol) + Géorisques (PPRI, RGA, OLD, CASIAS) complété par QGIS en Lambert-93 (EPSG:2154) et le LIDAR HD IGN (courbes à 0,5–1 m) constitue la référence gratuite absolue en France."
+
+[[questions]]
+id = "carto-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Une pente de 100 % correspond à une paroi verticale de 90°, et le plan cadastral téléchargé sur cadastre.gouv.fr vaut preuve juridique définitive de limite de propriété (bornage) face à un voisin."
+answer = false
+explanation = "Faux sur les deux points ! Une pente de 100 % correspond à 45° (1 m vertical pour 1 m horizontal), pas à 90°. De plus, le plan cadastral est un document fiscal pouvant présenter un décalage de plusieurs mètres : seul un bornage contradictoire réalisé par un géomètre-expert fait foi juridiquement."
+
+[[questions]]
+id = "carto-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Sur un smartphone en mode avion, la puce GNSS (GPS/Galileo) continue de fonctionner normalement avec des cartes préalablement téléchargées dans OsmAnd ou Organic Maps, tout en économisant 60 à 70 % de batterie."
+answer = true
+explanation = "Vrai ! Le récepteur GNSS d'un téléphone reçoit passivement les signaux satellites sans besoin de réseau mobile ni de données : le mode avion préserve la batterie en zone blanche (en gardant toutefois un secours papier étanche + boussole et en sachant que la précision reste de 3 à 8 m, insuffisante pour piqueter une pente à 0,5 %)."
+
+[[questions]]
+id = "carto-q8"
+kind = "order"
+prompt = "Replacez dans le bon ordre chronologique les 4 étapes exactes pour relever un azimut sur une carte IGN et le suivre sur le terrain avec une boussole à plaquette :"
+steps = [
+  "Poser le bord long de la plaquette transparente de votre point de départ A vers l'objectif B, avec la flèche de direction pointée vers B",
+  "Tourner le cadran mobile (sans regarder l'aiguille aimantée) pour aligner ses lignes méridiennes parallèles et la flèche rouge (« garage ») vers le Nord de la carte",
+  "Lire l'azimut carte face au repère de lecture et appliquer la correction de déclinaison magnétique si nécessaire (Azimut magnétique = Azimut carte − Déclinaison Est)",
+  "Quitter la carte, tenir la boussole à plat loin de tout métal et pivoter sur soi-même jusqu'à superposer la pointe rouge de l'aiguille dans le « garage », puis suivre la flèche de direction"
+]
+explanation = "Aligner la plaquette de A vers B → orienter le cadran sur le Nord de la carte (sans l'aiguille) → lire et corriger la déclinaison → pivoter sur soi-même pour rentrer l'aiguille rouge dans le « garage » et marcher dans l'axe de la flèche de direction !"

@@ -3,7 +3,7 @@ Semer, repiquer et renouveler des légumes annuels chaque printemps est passionn
 ## 1. La règle d'or d'implantation : hors de la rotation annuelle !
 
 Ne plantez **jamais** une asperge, un artichaut, un chou perpétuel, un raifort ou un topinambour au milieu d'une planche en rotation de 4 ans : vous ne pourriez plus passer la grelinette ni enchaîner vos séries sans détruire leurs racines vivaces !
-- Réservez-leur une **bande dédiée en bordure est, ouest ou en pied de haie ensoleillé** (voir [Chapitre 9.1](/cours/petits-fruits-et-vivaces) et [Chapitre 15.3](/cours/agroforesterie-verger-potager)).
+- Réservez-leur une **bande dédiée en bordure est, ouest ou en pied de haie ensoleillé** (voir [Chapitre 16.1](/cours/petits-fruits-et-vivaces) et [Chapitre 18.3](/cours/agroforesterie-verger-potager)).
 - Préparez le sol **une seule fois très soigneusement** avant plantation : désherbage manuel intégral des vivaces traçantes (chiendent, liseron, chardon), apport de **2 à 3 cm** de compost mûr (jusqu'à 4 cm en sol très pauvre) et **drainage parfait** — la majorité des légumes perpétuels supportent le gel sec, mais pourrissent dans une argile gorgée d'eau en hiver.
 - Pensez à la **longévité et à l'encombrement adulte** : une touffe d'artichaut ou de rhubarbe occupe **1 m²**, un topinambour monte à **2,5–3 m** (placez-le impérativement au nord des planches pour ne jamais ombrer les autres légumes !).
 
@@ -31,7 +31,7 @@ L'asperge est la reine des vivaces potagères : une seule planche de 4 m (10 gri
 ### C. Le chou perpétuel Daubenton (*Brassica oleracea* var. *ramosa*)
 
 Un buisson de chou qui pousse **tout seul toute l'année**, ne fait presque jamais de fleur et fournit des centaines de petites pousses tendres au goût fin de chou-brocoli — **qui résistent jusqu'à −10 °C et restent récoltables même en plein mois de janvier** (la croissance repartant dès les redoux) !
-- **Multiplication éclair** : il se bouture en 15 jours en piquant simplement un jeune rameau latéral de 15 cm (effeuillé sur les deux tiers bas) en terre humide au printemps ou en septembre ([Ch. 15.1](/cours/multiplication-vegetative-bouturage)) !
+- **Multiplication éclair** : il se bouture en 15 jours en piquant simplement un jeune rameau latéral de 15 cm (effeuillé sur les deux tiers bas) en terre humide au printemps ou en septembre ([Ch. 12.2](/cours/multiplication-vegetative-bouturage)) !
 - **Conduite** : 1 pied couvre 1 m² ; prélevez régulièrement les pousses latérales au couteau (ce qui stimule de nouvelles ramifications), posez un filet fin en été en cas de forte pression de piérides ou d'altises et **renouvelez par bouture tous les 4–5 ans** (la souche finit par devenir très ligneuse).
 
 ### D. Poireau perpétuel et céleri perpétuel (livèche)

@@ -4,7 +4,7 @@
 
 ## 1. Cadre légal et éthique de l'abattage en France : ce qui est autorisé… et interdit !
 
-En France, le **Code rural et de la pêche maritime (art. R. 214-70 et R. 214-73)** et le **règlement européen CE 1099/2009** tracent une frontière juridique nette entre **autoconsommation familiale stricte** et **commercialisation** (complément direct du [Ch. 25.10](/cours/reglementation-elevage-sanitaire)) :
+En France, le **Code rural et de la pêche maritime (art. R. 214-70 et R. 214-73)** et le **règlement européen CE 1099/2009** tracent une frontière juridique nette entre **autoconsommation familiale stricte** et **commercialisation** (complément direct du [Ch. 23.4](/cours/reglementation-elevage-sanitaire)) :
 
 | Espèces | Autoconsommation stricte du foyer familial | Vente directe ou don à un tiers hors foyer |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ Soyons 100 % honnêtes face aux discours militants simplistes des deux camps :
 Dans un élevage paysan, la graisse de qualité issue d'animaux élevés à l'herbe et aux glands est un trésor multifonction :
 - **Saindoux** (panne interne et bardière de porc) et **suif** (graisse ferme autour des rognons de bœuf ou de mouton).
 - **Fonte douce sans brûler** : détaillez la graisse bien froide en petits dés (ou passez-la au hachoir), placez-la dans une grande cocotte épaisse avec un tout petit fond d'eau (1 verre pour l'empêcher d'attacher au démarrage, qui s'évaporera complètement) et faites fondre **à feu très doux** (90–115 °C maximum, **jamais de fumée ni de brunissement !**). Lorsque les petits morceaux cellulaires (*grattons* ou *rillons*) flottent dorés et secs, filtrez l'huile limpide à travers un linge fin dans des bocaux propres : en refroidissant, le saindoux et le suif figent en une graisse blanc neige, sans odeur forte, se conservant des mois au frais !
-- **Quatre usages autonomes** : cuisson haute température stable (point de fumée ~190–205 °C), graissage imperméabilisant des cuirs et bottes, fabrication de **bougies rustiques de suif**, et **savon à froid très dur, blanc et très doux** (indice de saponification élevé — voir [Ch. 27.3](/cours/savonnerie-menage-cire-plantes)).
+- **Quatre usages autonomes** : cuisson haute température stable (point de fumée ~190–205 °C), graissage imperméabilisant des cuirs et bottes, fabrication de **bougies rustiques de suif**, et **savon à froid très dur, blanc et très doux** (indice de saponification élevé — voir [Ch. 29.5](/cours/savonnerie-menage-cire-plantes)).
 
 ## 5. Tannage naturel des peaux : chêne ou châtaignier, alun ou graisse
 
@@ -73,7 +73,7 @@ Une peau fraîche contient environ 65 % d'eau et des protéines (collagène) : a
 2. **Zéro stress = pH 5,5–5,7** : un animal stressé épuise son glycogène et donne une viande **DFD** (pH > 6,0) qui ne se conserve pas.
 3. **Physique de la salaison sûre** : froid < 4 °C au salage (**2,8–3,5 % de sel**), séchage lent à **12–15 °C et 75–80 % HR** (anti-croûtage) jusqu'à **−30 à −38 % de perte de poids (Aw < 0,90)**.
 4. **Nitrites sans dogme** : bloquent *Clostridium botulinum* (saucissons et grosses pièces) mais forment des nitrosamines à haute cuisson ; le sans-nitrite sûr exige froid < 4 °C, sel exact, hygiène irréprochable et petites pièces (ou fermentation à pH < 5,3).
-5. **Zéro gaspillage** : fondre doucement **saindoux et suif** (cuisine, bougies, cuir, savon [Ch. 27.3](/cours/savonnerie-menage-cire-plantes)) et stabiliser les peaux au sel fin avant **tannage végétal progressif** (cuir durable) ou **alun ou graisse** (fourrures et peaux souples).
+5. **Zéro gaspillage** : fondre doucement **saindoux et suif** (cuisine, bougies, cuir, savon [Ch. 29.5](/cours/savonnerie-menage-cire-plantes)) et stabiliser les peaux au sel fin avant **tannage végétal progressif** (cuir durable) ou **alun ou graisse** (fourrures et peaux souples).
 :::
 
 ## Atelier pratique : calculateur de salaison sèche, abattage légal et tannage

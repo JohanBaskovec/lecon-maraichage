@@ -4,7 +4,7 @@ La cueillette des champignons sauvages offre de merveilleuses récoltes automnal
 
 ## 1. Les 5 règles absolues de sécurité mycologique
 
-En complément du protocole de cueillette sauvage ([Ch. 27.4](/cours/cueillette-sauvage-plantes-utiles)) et des gestes d'urgence ([Ch. 31.3](/cours/premiers-secours-terrain-atelier-trousse)), gravez ces cinq verrous non négociables :
+En complément du protocole de cueillette sauvage ([Ch. 29.1](/cours/cueillette-sauvage-plantes-utiles)) et des gestes d'urgence ([Ch. 35.3](/cours/premiers-secours-terrain-atelier-trousse)), gravez ces cinq verrous non négociables :
 
 :::attention JAMAIS d'application sur smartphone seule pour valider un champignon comestible !
 L'ANSES et les centres antipoison alertent chaque automne : les applications de reconnaissance photo commettent des erreurs graves sur les champignons (couleurs variables avec la pluie ou l'âge, base du pied et lames masquées sur la photo). Une application ne doit **JAMAIS** décider si un champignon finit dans votre poêle !
@@ -22,7 +22,7 @@ L'ANSES et les centres antipoison alertent chaque automne : les applications de 
 
 ## 2. Anatomie essentielle : lire sous le chapeau, la volve et la sporée
 
-Le champignon cueilli n'est que le « fruit » (**carpophore**) d'un vaste **mycélium** souterrain, souvent en symbiose avec des arbres précis (**mycorhizes** : chêne, hêtre, châtaignier, épicéa — notez toujours l'essence d'arbre ! Pour cultiver sans risque au jardin, voir [Ch. 18.4](/cours/mycoculture-potager-champignons)).
+Le champignon cueilli n'est que le « fruit » (**carpophore**) d'un vaste **mycélium** souterrain, souvent en symbiose avec des arbres précis (**mycorhizes** : chêne, hêtre, châtaignier, épicéa — notez toujours l'essence d'arbre ! Pour cultiver sans risque au jardin, voir [Ch. 18.2](/cours/mycoculture-potager-champignons)).
 
 - **L'hyménium (sous le chapeau) — filtre n° 1** :
   - **Tubes / pores** (éponge détachable) = **Bolets** (zéro espèce mortelle en Europe ; éviter seulement les pores **rouge sang** ou la chair très amère !).

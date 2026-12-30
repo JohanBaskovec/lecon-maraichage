@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 13.3 — Montage de serre tunnel, bâches EVA & rotations sous abri"
+intro = "Huit questions techniques sur l'implantation, le cadre légal, l'ancrage anti-tempête, la pose de la bâche EVA 200 µm, le palissage pro par couchage (layering) et les rotations intensives sous abri."
+
+[[questions]]
+id = "tunn-q1"
+kind = "choice"
+image = "montage-serre-tunnel-bache.webp"
+prompt = "En observant cette coupe technique de serre tunnel (arceaux galvanisés, tranchée d'ancrage, bâche EVA 200 µm, enrouleur latéral et tomates palissées), quelle combinaison garantit une bâche tendue et durable pendant 6 à 8 ans ?"
+options = [
+  "Poser une bâche armée verte par 2 °C sans bande isolante sur arceaux, face anti-goutte à l'extérieur",
+  "Poser un film PE thermique EVA 200 µm par journée calme à 15–22 °C, bande mousse thermique blanche sur les arceaux, face anti-goutte à l'INTÉRIEUR et ancrage solide (tranchée 40×40 cm ou clips + vrilles)",
+  "Poser le film en pleine canicule à 36 °C et le tendre uniquement avec des briques posées au sol",
+  "Laisser le film flotter librement de 10 cm au vent pour qu'il ne craque pas en hiver"
+]
+correct_index = 1
+explanation = "La fenêtre thermique 15–22 °C évite le battement estival (pose trop froide) et l'arrachement hivernal (pose trop chaude) ; la mousse blanche protège le PE de l'acier brûlant à 65 °C, et la face anti-goutte intérieure fait glisser la condensation le long des parois."
+
+[[questions]]
+id = "tunn-q2"
+kind = "choice"
+prompt = "En France (hors secteur protégé ABF ou site classé), quelle formalité d'urbanisme s'applique à une serre tunnel maraîchère indépendante mesurant 2,60 m de haut pour 60 m² d'emprise au sol ?"
+options = [
+  "Aucune formalité, car toutes les serres démontables en plastique sont dispensées quelle que soit leur hauteur",
+  "Une Déclaration préalable (DP) en mairie (art. R.421-9 e : hauteur entre 1,80 m et 4 m, surface ≤ 2 000 m²), en vérifiant le PLU",
+  "Un permis de construire avec recours obligatoire à un architecte",
+  "Une simple déclaration verbale au voisinage sans dossier"
+]
+correct_index = 1
+explanation = "Hors secteur protégé, la dispense ne concerne que les châssis et serres ≤ 1,80 m de haut (R.421-2 g). Entre 1,80 m et 4 m et jusqu'à 2 000 m², une Déclaration préalable (DP, délai 1 mois) est requise (R.421-9 e) ; au-delà de 4 m ou 2 000 m², c'est le permis de construire."
+
+[[questions]]
+id = "tunn-q3"
+kind = "choice"
+prompt = "Dans un secteur très exposé aux vents dominants (mistral, tramontane, littoral), comment faut-il implanter et orienter une serre tunnel ?"
+options = [
+  "Au fond d'une cuvette humide, le grand côté face au vent et collée derrière un mur plein de 3 m",
+  "Hors poches de gel et ombres portées d'hiver, avec un PIGNON face au vent dominant (axe parallèle aux rafales) et, si possible, une haie brise-vent perméable (40–50 % porosité) en amont",
+  "Juste au nord d'une rangée de grands arbres de 12 m pour ombrager la serre en décembre",
+  "Sur une pente de 12 % sans contreventement ni croix aux angles"
+]
+correct_index = 1
+explanation = "Présenter un pignon au vent dominant évite l'effet de voile latéral sur les longs pans, une haie perméable (40–50 %) freine les rafales sans créer les tourbillons d'un mur plein, et éviter bas-fonds et ombres d'hiver protège du gel et du manque de lumière."
+
+[[questions]]
+id = "tunn-q4"
+kind = "choice"
+prompt = "En palissage professionnel de tomates indéterminées sous tunnel (crochets bobines et descente par couchage / layering), quelles deux précautions sont essentielles ?"
+options = [
+  "Accrocher 150 kg de tomates sur un fil fixé uniquement à l'arceau de porte et couper toutes les feuilles de la plante dès juillet",
+  "Ancrer les fils Ø 3 mm sur barres de culture avec ancrages de bout indépendants (charge 8–12 kg/ml), effeuiller le bas en gardant 12–15 feuilles actives au sommet puis dérouler et décaler le crochet de 40–50 cm",
+  "Nouer la ficelle très serrée autour du collet de la tomate et étêter systématiquement chaque pied à 1,50 m en juin",
+  "Effeuiller et ébourgeonner tard le soir juste après un arrosage par aspersion"
+]
+correct_index = 1
+explanation = "Les fils de culture portent 8–12 kg/ml et doivent être ancrés indépendamment aux extrémités pour ne pas plier les pignons. Le couchage (layering) de 40–50 cm après effeuillage bas (en préservant 12–15 feuilles actives) permet de récolter 8–12 kg/pied sur 6–7 mois."
+
+[[questions]]
+id = "tunn-q5"
+kind = "choice"
+prompt = "Lorsqu'on enchaîne 3 à 4 séries de cultures par an sous tunnel sans jamais recevoir de pluie, comment entretenir la fertilité et la santé biologique du sol ?"
+options = [
+  "Apporter 5 cm de fumier frais chaque saison et pratiquer une solarisation à sec tous les étés sans jamais lessiver",
+  "Alterner les familles (Solanacées / Cucurbitacées / Légumineuses-Racines), doser le compost sobrement (0,5–1 cm/an), lessiver 100–150 L/m² d'eau de pluie l'hiver, et réserver la solarisation humide (4–6 sem.) aux impasses sanitaires suivies de réensemencement biologique",
+  "Cultiver exclusivement des tomates sur les mêmes rangs pendant 8 ans pour habituer le sol",
+  "Arroser uniquement avec de l'eau très salée pour désinfecter les racines"
+]
+correct_index = 1
+explanation = "Sans pluie, les sels s'accumulent : compost sobre (0,5–1 cm/an), rotation des familles et lessivage lent de 100–150 L/m² l'hiver gardent un sol équilibré. La solarisation (sol saturé d'eau sous PE fin 30–50 µm) reste un recours exceptionnel suivi d'un réensemencement vivant."
+
+[[questions]]
+id = "tunn-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour qu'une bâche PE thermique EVA 200 µm reste bien tendue toute l'année, l'idéal est de la poser par une matinée glaciale à 3 °C en hiver, face anti-goutte tournée vers l'extérieur pour évacuer la pluie."
+answer = false
+explanation = "Faux sur les deux points ! Posée à 3 °C, la bâche se dilate de 1,5–2 % dès le printemps, forme des poches d'eau et se déchire par battement au vent (il faut bâcher à 15–22 °C) ; et la face anti-goutte doit impérativement être tournée vers l'INTÉRIEUR !"
+
+[[questions]]
+id = "tunn-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Pour réparer proprement un accroc sur une bâche de serre EVA, il faut dégraisser à l'alcool, arrondir les extrémités de la déchirure aux ciseaux et appliquer un ruban adhésif spécifique EVA anti-UV sur les deux faces."
+answer = true
+explanation = "Vrai ! Arrondir les pointes stoppe la propagation de la fente, le dégraissage assure l'adhérence et le ruban EVA anti-UV posé en double face résiste des années là où un scotch standard cuit aux UV en trois semaines."
+
+[[questions]]
+id = "tunn-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés du montage complet d'une serre tunnel maraîchère durable :"
+steps = [
+  "Vérifier le PLU / déposer la DP (1,80–4 m), implanter hors poches de gel et ombres d'hiver puis creuser les tranchées 40×40 cm (ou visser les vrilles)",
+  "Monter les arceaux galvanisés, poser les croix de contreventement aux angles, brider les pignons et coller la bande mousse thermique blanche sur les arceaux",
+  "Par journée calme à 15–22 °C, dérouler la bâche EVA 200 µm face anti-goutte à l'intérieur, enterrer d'abord le côté au vent puis tendre et fixer l'autre côté",
+  "Tendre les fils de palissage Ø 3 mm sur barres de culture (avec ancrages de bout indépendants) et tracer les planches permanentes de 80 cm"
+]
+explanation = "Démarches & terrassement/ancrages → ossature contreventée + bande thermique → bâchage EVA 200 µm à 15–22 °C (face anti-goutte dedans, côté au vent fixé en premier) → fils de palissage ancrés & planches de 80 cm !"

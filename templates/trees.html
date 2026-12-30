@@ -1,0 +1,169 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section crops-page wild-plants-page trees-page" id="trees-root">
+  <div class="container">
+    <header class="page-intro">
+      <p class="eyebrow">Atlas forestier &amp; agroforestier • Bois d'œuvre, chauffage, trognes, haies vives &amp; vigilance</p>
+      <h1>Atlas des {{ trees.len() }} arbres utiles, haies vives &amp; bois de ferme</h1>
+      <p class="section-desc">
+        Trente essences illustrées pour composer une haie brise-vent, choisir un piquet imputrescible classe 4, conduire une trogne fourragère, sécher son bois-énergie (PCI en kWh/stère), fertiliser le sol par fixation d'azote et repérer les essences toxiques ou invasives majeures.
+      </p>
+    </header>
+
+    <div class="wild-safety-banner" role="note" aria-label="Repères essentiels bois et plantations">
+      <strong>Les 4 repères de l'arbre paysan :</strong> (1) Respectez les <strong>distances légales</strong> (art. 671 Code civil : 0,50 m si hauteur ≤ 2 m, 2,00 m au-delà — <a href="/cours/droit-voisinage-bornage-servitudes-eau">Ch. 26.2</a>) ; (2) Pour un piquet en terre sans chimie, purgez l'aubier et choisissez une <strong>classe 4 naturelle</strong> (robinier, châtaignier, chêne) ; (3) Séchez votre bois de chauffage <strong>18 à 24 mois (&lt; 20 % HR)</strong> ; (4) Écartez l'<strong>if commun</strong> (mortel pour les chevaux et l'humain) de tout pâturage !
+    </div>
+
+    <section class="companion-matrix-card" id="tree-guide-card" aria-labelledby="tree-guide-title">
+      <div class="companion-matrix-head">
+        <div>
+          <p class="climate-kicker">Assistant forestier &amp; haie • Choisir la bonne essence selon l'usage</p>
+          <h2 id="tree-guide-title">Sélectionner une essence pour votre terrain</h2>
+          <p class="companion-matrix-sub">
+            Croisez l'usage principal (piquets classe 4, chauffage élite, fourrage d'été, fixateur d'azote, haie défensive, littoral ou toxiques à connaître) et la classe de durabilité naturelle (NF EN 350).
+          </p>
+        </div>
+        <div class="choice-pills companion-presets" role="group" aria-label="Exemples rapides">
+          <button type="button" class="pill-btn" data-tree-preset="classe-4,all">Piquets imputrescibles (Cl. 4)</button>
+          <button type="button" class="pill-btn" data-tree-preset="all,trognes-fourrage">Trognes &amp; fourrage d'été</button>
+          <button type="button" class="pill-btn" data-tree-preset="all,haie-biodiversite">Haie vive &amp; mellifère</button>
+          <button type="button" class="pill-btn" data-tree-preset="all,resineux-littoral">Résineux &amp; embruns</button>
+          <button type="button" class="pill-btn" data-tree-preset="toxique-invasive,all">⚠ Toxiques &amp; invasives</button>
+        </div>
+      </div>
+
+      <div class="companion-selects wild-guide-selects">
+        <label class="lab-field">
+          <span>Durabilité du bois (NF EN 350)</span>
+          <select id="tree-guide-dur" class="season-select">
+            <option value="all" selected>Toutes durabilités</option>
+            <option value="classe-4">Classe 4 naturelle (au contact du sol)</option>
+            <option value="classe-3">Classe 3 (extérieur hors sol / bardage)</option>
+            <option value="classe-1-2">Classes 1–2 (intérieur, chauffage, vannerie, fourrage)</option>
+            <option value="arbuste-haie">Arbuste de haie vive &amp; biodiversité</option>
+            <option value="toxique-invasive">⚠ Espèce toxique ou invasive réglementée</option>
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Rôle principal sur la ferme</span>
+          <select id="tree-guide-cat" class="season-select">
+            <option value="all" selected>Tous les rôles (30 essences)</option>
+            <option value="bois-oeuvre-chauffage">Bois d'œuvre &amp; chauffage</option>
+            <option value="trognes-fourrage">Trognes &amp; fourrage ligneux</option>
+            <option value="haie-biodiversite">Haie vive &amp; biodiversité</option>
+            <option value="resineux-littoral">Résineux &amp; littoral</option>
+            <option value="vigilance-toxique">⚠ Vigilance : toxiques &amp; invasives</option>
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Besoin spécifique</span>
+          <select id="tree-guide-need" class="season-select">
+            <option value="all" selected>Tous usages</option>
+            <option value="piquet">Piquets &amp; clôtures durables</option>
+            <option value="chauffage">Bois de chauffage performant</option>
+            <option value="fourrage">Fourrage ligneux / feuilles</option>
+            <option value="azote">Fixateur d'azote (actinorhizes / nodosités)</option>
+            <option value="humide">Sol humide / berge / ripisylve</option>
+            <option value="sec">Sol sec / calcaire / sécheresse</option>
+            <option value="vannerie">Vannerie, manches &amp; plessage</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="companion-output" id="tree-guide-output" aria-live="polite"></div>
+    </section>
+
+    <div class="crops-toolbar">
+      <label class="glossary-search-wrap">
+        <span class="sr-only">Rechercher un arbre, un usage, un sol ou une classe de bois</span>
+        <input type="search" id="tree-search" class="glossary-search" placeholder="Chercher une essence, un usage ou un sol (ex. robinier, châtaignier, trogne, classe 4, azote, osier, if, aulne…)" autocomplete="off">
+      </label>
+
+      <div class="crops-filter-row">
+        <div class="choice-pills" role="group" aria-label="Filtrer par catégorie">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-tree-cat="all">Toutes catégories</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-cat="bois-oeuvre-chauffage">Bois d'œuvre &amp; chauffage</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-cat="trognes-fourrage">Trognes &amp; fourrage</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-cat="haie-biodiversite">Haie &amp; biodiversité</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-cat="resineux-littoral">Résineux &amp; littoral</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-cat="vigilance-toxique">⚠ Toxiques &amp; invasives</button>
+        </div>
+
+        <div class="choice-pills" role="group" aria-label="Filtrer par durabilité">
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-tree-dur="all">Toutes durabilités</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-dur="classe-4">Classe 4 (sol)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-dur="classe-3">Classe 3 (extérieur)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-dur="classe-1-2">Classes 1–2</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-dur="arbuste-haie">Arbuste de haie</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-dur="toxique-invasive">⚠ Vigilance</button>
+        </div>
+      </div>
+
+      <p class="glossary-count" id="tree-count" aria-live="polite">{{ trees.len() }} essences affichées</p>
+    </div>
+
+    <div class="crops-grid" id="tree-grid">
+      {% for t in trees %}
+      <article
+        class="crop-card wild-card tree-card {% if t.category == "vigilance-toxique" %}is-toxic-card{% endif %}"
+        id="arbre-{{ t.slug }}"
+        data-tree-slug="{{ t.slug }}"
+        data-category="{{ t.category }}"
+        data-durability="{{ t.durability_class }}"
+        data-search="{{ t.name }} {{ t.latin_name }} {{ t.family }} {{ t.category_label }} {{ t.durability_label }} {{ t.pci_label }} {{ t.height_label }} {{ t.hardiness_label }} {{ t.soil_climate }} {{ t.identification }} {{ t.management }} {{ t.ecological_role }} {{ t.safety_warning }} {% for u in t.uses %}{{ u }} {% endfor %} {% for al in t.aliases %}{{ al }} {% endfor %}"
+      >
+        {% if !t.image_url.is_empty() %}
+        <div class="crop-card-thumb">
+          <img src="{{ t.image_url }}" alt="Planche botanique naturaliste : {{ t.name }} ({{ t.latin_name }})" loading="lazy" decoding="async">
+        </div>
+        {% endif %}
+        <header class="crop-card-head">
+          <div>
+            <div class="animal-pill-row">
+              <span class="crop-family-pill">{{ t.category_label }}</span>
+              <span class="wild-edibility-pill {% if t.durability_class == "classe-4" || t.durability_class == "classe-3" %}is-edible{% else if t.durability_class == "toxique-invasive" %}is-toxic{% else %}is-cook{% endif %}">
+                {% if t.durability_class == "classe-4" %}Classe 4 naturelle{% else if t.durability_class == "classe-3" %}Classe 3 extérieur{% else if t.durability_class == "classe-1-2" %}Classes 1–2{% else if t.durability_class == "arbuste-haie" %}Arbuste de haie{% else %}⚠ Toxique / invasive{% endif %}
+              </span>
+            </div>
+            <h2>{{ t.name }}</h2>
+            <p class="animal-latin"><em>{{ t.latin_name }}</em> · {{ t.family }}</p>
+          </div>
+        </header>
+
+        <p class="crop-mode"><strong>Usages clés :</strong> {% for u in t.uses %}{% if !loop.first %} · {% endif %}{{ u }}{% endfor %}</p>
+
+        <dl class="crop-specs">
+          <div class="spec-wide"><dt>Durabilité naturelle</dt><dd>{{ t.durability_label }}</dd></div>
+          <div class="spec-wide"><dt>Pouvoir calorifique (PCI)</dt><dd>{{ t.pci_label }}</dd></div>
+          <div><dt>Port &amp; hauteur</dt><dd>{{ t.height_label }}</dd></div>
+          <div><dt>Rusticité</dt><dd>{{ t.hardiness_label }}</dd></div>
+          <div class="spec-wide"><dt>Sol &amp; climat</dt><dd>{{ t.soil_climate }}</dd></div>
+        </dl>
+
+        <div class="crop-notes">
+          <p><strong>Reconnaissance :</strong> {{ t.identification_html|safe }}</p>
+          <p><strong>Conduite &amp; taille paysanne :</strong> {{ t.management_html|safe }}</p>
+          <p><strong>Rôle écologique :</strong> {{ t.ecological_role_html|safe }}</p>
+          <p class="wild-safety-note"><strong>Vigilance &amp; sécurité :</strong> {{ t.safety_warning_html|safe }}</p>
+        </div>
+
+        <footer class="crop-card-foot">
+          <a class="btn btn-secondary btn-sm" href="/cours/{{ t.chapter_slug }}">Approfondir (Ch. {{ t.chapter_number }}) →</a>
+        </footer>
+      </article>
+      {% endfor %}
+    </div>
+
+    <div class="empty-state" id="tree-empty" hidden>
+      <p>Aucune essence ne correspond à ce filtre.</p>
+      <button type="button" class="btn btn-secondary" id="tree-reset">Afficher les {{ trees.len() }} essences</button>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="trees-data">{{ trees_json|safe }}</script>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ assets.page_trees_js }}"></script>
+{% endblock %}

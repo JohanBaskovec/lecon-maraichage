@@ -57,7 +57,7 @@
       <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
         <a href="/" {% if active_nav == "accueil" %}aria-current="page"{% endif %}>Programme</a>
 
-        <details class="nav-dropdown {% if active_nav == "agenda" || active_nav == "legumes" || active_nav == "fruits" || active_nav == "animaux" || active_nav == "sauvages" || active_nav == "champignons" || active_nav == "diagnostic" || active_nav == "gestes" %}is-active-group{% endif %}">
+        <details class="nav-dropdown {% if active_nav == "agenda" || active_nav == "legumes" || active_nav == "fruits" || active_nav == "animaux" || active_nav == "sauvages" || active_nav == "champignons" || active_nav == "arbres" || active_nav == "diagnostic" || active_nav == "gestes" %}is-active-group{% endif %}">
           <summary>Terrain</summary>
           <div class="nav-dropdown-menu">
             <a href="/ce-mois" {% if active_nav == "agenda" %}aria-current="page"{% endif %}>Ce mois-ci au potager</a>
@@ -66,7 +66,8 @@
             <a href="/animaux" {% if active_nav == "animaux" %}aria-current="page"{% endif %}>Répertoire des 54 animaux</a>
             <a href="/plantes-sauvages" {% if active_nav == "sauvages" %}aria-current="page"{% endif %}>Répertoire des 51 plantes sauvages</a>
             <a href="/champignons" {% if active_nav == "champignons" %}aria-current="page"{% endif %}>Atlas des 28 champignons</a>
-            <a href="/diagnostic" {% if active_nav == "diagnostic" %}aria-current="page"{% endif %}>SOS Diagnostic terrain (76 cas)</a>
+            <a href="/arbres" {% if active_nav == "arbres" %}aria-current="page"{% endif %}>Atlas des 30 arbres &amp; haies</a>
+            <a href="/diagnostic" {% if active_nav == "diagnostic" %}aria-current="page"{% endif %}>SOS Diagnostic terrain (90 cas)</a>
             <a href="/premiers-gestes" {% if active_nav == "gestes" %}aria-current="page"{% endif %}>20 gestes fondamentaux &amp; Jour 1</a>
           </div>
         </details>
@@ -74,10 +75,10 @@
         <details class="nav-dropdown {% if active_nav == "ateliers" || active_nav == "defi" || active_nav == "examen" || active_nav == "fiches" %}is-active-group{% endif %}">
           <summary>Pratique</summary>
           <div class="nav-dropdown-menu">
-            <a href="/ateliers" {% if active_nav == "ateliers" %}aria-current="page"{% endif %}>159 ateliers &amp; calculateurs</a>
+            <a href="/ateliers" {% if active_nav == "ateliers" %}aria-current="page"{% endif %}>180 ateliers &amp; calculateurs</a>
             <a href="/defi" {% if active_nav == "defi" %}aria-current="page"{% endif %}>Simulateur « Défi » (4 scénarios)</a>
             <a href="/examen" {% if active_nav == "examen" %}aria-current="page"{% endif %}>Grand Examen &amp; Diplômes</a>
-            <a href="/fiches" {% if active_nav == "fiches" %}aria-current="page"{% endif %}>30 fiches mémo A4</a>
+            <a href="/fiches" {% if active_nav == "fiches" %}aria-current="page"{% endif %}>36 fiches mémo A4</a>
           </div>
         </details>
 
@@ -85,7 +86,7 @@
           <summary>Savoirs</summary>
           <div class="nav-dropdown-menu">
             <a href="/bases-sciences" {% if active_nav == "sciences" %}aria-current="page"{% endif %}>Bases sciences (16 planches)</a>
-            <a href="/glossaire" {% if active_nav == "glossaire" %}aria-current="page"{% endif %}>Glossaire scientifique illustré</a>
+            <a href="/glossaire" {% if active_nav == "glossaire" %}aria-current="page"{% endif %}>Glossaire scientifique (600 termes)</a>
             <a href="/ressources" {% if active_nav == "ressources" %}aria-current="page"{% endif %}>Bibliographie &amp; ressources</a>
           </div>
         </details>
@@ -124,12 +125,12 @@
     <div class="container footer-inner">
       <div class="footer-col">
         <strong>L'Atelier du Sol Vivant</strong>
-        <p>Cours libre de maraîchage biologique manuel — sans moteur, sans chimie de synthèse, pas à pas.</p>
+        <p>Encyclopédie libre du maraîchage biologique manuel, du verger, de l'élevage et de l'autonomie rurale — sans chimie de synthèse, pas à pas.</p>
       </div>
       <div class="footer-links">
         <a href="/">Programme complet</a>
         <a href="/premiers-gestes">20 gestes fondamentaux</a>
-        <a href="/ateliers">159 ateliers &amp; calculateurs</a>
+        <a href="/ateliers">180 ateliers &amp; calculateurs</a>
         <a href="/bases-sciences">Bases sciences (16 planches)</a>
         <a href="/ce-mois">Ce mois-ci au potager</a>
         <a href="/legumes">Répertoire des légumes</a>
@@ -137,9 +138,10 @@
         <a href="/animaux">Répertoire des animaux</a>
         <a href="/plantes-sauvages">Plantes sauvages &amp; toxiques</a>
         <a href="/champignons">Atlas des champignons</a>
+        <a href="/arbres">Atlas des arbres &amp; haies</a>
         <a href="/diagnostic">SOS Diagnostic terrain</a>
         <a href="/glossaire">Glossaire scientifique</a>
-        <a href="/fiches">30 fiches imprimables</a>
+        <a href="/fiches">36 fiches imprimables</a>
         <a href="/ressources">Bibliographie &amp; sources</a>
         <a href="/defi">Simulateur « Défi »</a>
         <a href="/examen">Examen &amp; diplômes</a>

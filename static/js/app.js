@@ -1571,27 +1571,98 @@ function initNavDropdowns() {
 }
 
 function initHomeCycleFilter() {
-  const btns = Array.from(document.querySelectorAll("[data-cycle-filter]"));
+  const cycleBtns = Array.from(document.querySelectorAll("[data-cycle-filter]"));
+  const profileBtns = Array.from(document.querySelectorAll("[data-profile-filter]"));
   const blocks = Array.from(document.querySelectorAll(".module-block[data-cycle]"));
   const banners = Array.from(document.querySelectorAll("[data-cycle-banner]"));
-  if (!btns.length || !blocks.length) return;
+  const statusEl = document.getElementById("home-filter-status");
+  if (!cycleBtns.length || !blocks.length) return;
 
-  const apply = (cycle) => {
-    btns.forEach((b) => {
-      const active = b.dataset.cycleFilter === cycle;
+  const PROFILE_MAP = {
+    debutant: {
+      label: "Parcours Débutant & Balcon",
+      desc: "L'essentiel sans surcharge pour réussir sa première saison en pleine terre ou sur balcon.",
+      modules: new Set([1, 2, 3, 4, 5, 6, 7, 8, 15]),
+    },
+    familial: {
+      label: "Parcours Grand Potager & Verger familial",
+      desc: "Potager 4 saisons, sols vivants, semences, serre froide, verger bio, conservation, cueillette et basse-cour.",
+      modules: new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 21, 27, 28, 29, 35]),
+    },
+    microferme: {
+      label: "Parcours Projet Micro-ferme bio-intensive",
+      desc: "Maîtrise agronomique complète, planification pro, irrigation, NPK, outillage, mécanisation, foncier, MSA, BFR et commercialisation.",
+      modules: new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20, 24, 25, 26, 34, 35]),
+    },
+    autonomie: {
+      label: "Parcours Autonomie rurale complète",
+      desc: "L'encyclopédie intégrale : vivrier calorique, verger, forêt, élevage, apiculture, conservation, artisanat, habitat, eau, énergie, atelier et collectif.",
+      modules: new Set(Array.from({ length: 36 }, (_, i) => i + 1)),
+    },
+  };
+
+  let activeCycle = "all";
+  let activeProfile = "all";
+
+  const apply = () => {
+    cycleBtns.forEach((b) => {
+      const active = (b.dataset.cycleFilter || "all") === activeCycle;
       b.classList.toggle("is-active", active);
       b.setAttribute("aria-pressed", active ? "true" : "false");
     });
+    profileBtns.forEach((b) => {
+      const active = (b.dataset.profileFilter || "all") === activeProfile;
+      b.classList.toggle("is-active", active);
+      b.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+
+    const profileDef = activeProfile !== "all" ? PROFILE_MAP[activeProfile] : null;
+    const visibleCycles = new Set();
+    let visibleModCount = 0;
+
     blocks.forEach((el) => {
-      el.hidden = cycle !== "all" && el.dataset.cycle !== cycle;
+      const modNum = Number.parseInt(el.dataset.moduleNum || "0", 10);
+      const okCycle = activeCycle === "all" || el.dataset.cycle === activeCycle;
+      const okProfile = !profileDef || profileDef.modules.has(modNum);
+      const show = okCycle && okProfile;
+      el.hidden = !show;
+      if (show) {
+        visibleModCount += 1;
+        visibleCycles.add(el.dataset.cycle);
+      }
     });
+
     banners.forEach((el) => {
-      el.hidden = cycle !== "all" && el.dataset.cycleBanner !== cycle;
+      const c = el.dataset.cycleBanner;
+      el.hidden = !visibleCycles.has(c);
     });
+
+    if (statusEl) {
+      if (profileDef && activeCycle === "all") {
+        statusEl.textContent = `${profileDef.label} : ${visibleModCount} modules sélectionnés — ${profileDef.desc}`;
+        statusEl.hidden = false;
+      } else if (profileDef && activeCycle !== "all") {
+        statusEl.textContent = `${profileDef.label} · Cycle ${activeCycle} : ${visibleModCount} module${visibleModCount > 1 ? "s" : ""} affiché${visibleModCount > 1 ? "s" : ""}.`;
+        statusEl.hidden = false;
+      } else {
+        statusEl.hidden = true;
+      }
+    }
   };
 
-  btns.forEach((btn) => {
-    btn.addEventListener("click", () => apply(btn.dataset.cycleFilter || "all"));
+  cycleBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeCycle = btn.dataset.cycleFilter || "all";
+      apply();
+    });
+  });
+
+  profileBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeProfile = btn.dataset.profileFilter || "all";
+      if (activeProfile !== "all") activeCycle = "all";
+      apply();
+    });
   });
 }
 

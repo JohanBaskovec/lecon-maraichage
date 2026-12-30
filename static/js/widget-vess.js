@@ -90,7 +90,7 @@ const FB_TARGETS = {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur VESS &amp; Ratio F:B • Chapitre 20.2</p>
+          <p class="lab-kicker">Simulateur VESS &amp; Ratio F:B • Chapitre 9.6</p>
           <h3>Calculer votre note bêche VESS (Sq1–Sq5) et votre paillis microbiologique</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">

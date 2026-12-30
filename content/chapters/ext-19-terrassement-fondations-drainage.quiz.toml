@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 33.4 — Terrassement, étude G1/G2, fondations légères & drainage"
+intro = "Huit questions techniques sur les études de sol G1/G2 et le RGA, l'implantation au cordeau et au niveau à eau, les fondations légères, la pose exacte d'un drainage périphérique et la sécurité vitale en tranchée."
+
+[[questions]]
+id = "fond-q1"
+kind = "choice"
+image = "terrassement-fondations-drainage.webp"
+prompt = "En observant cette planche (chaises d'implantation hors emprise, plots/pieux de fondation et coupe de tranchée drainante), où doit impérativement être placé le géotextile anticontaminant dans le drainage périphérique ?"
+options = [
+  "Enroulé serré directement autour du tuyau perforé comme une chaussette",
+  "Uniquement au fond de la tranchée sous la cunette en béton",
+  "Enveloppant l'ensemble du MASSIF DE GRAVIERS lavés 20/40 (en chausson contre les parois de terre, refermé au-dessus) pour éviter le colmatage du tuyau",
+  "Il est inutile si l'on remblaie directement avec la terre argileuse d'excavation"
+]
+correct_index = 2
+explanation = "Le géotextile doit séparer la terre environnante du massif de graviers lavés 20/40 en enveloppant tout le massif (et jamais le tuyau directement, où les fines argileuses créent un biofilm qui colmate les fentes en quelques années)."
+
+[[questions]]
+id = "fond-q2"
+kind = "choice"
+prompt = "Quelle est la différence fondamentale entre une étude de sol G1 (loi ÉLAN) et une étude de sol G2 AVP/PRO ?"
+options = [
+  "L'étude G1 est réservée aux piscines et la G2 aux serres de jardin",
+  "L'étude G1 (obligatoire à la vente en zone RGA moyenne/forte) reste indicative et générale, alors que seule l'étude G2 AVP/PRO dimensionne réellement les fondations et la profondeur d'ancrage d'un bâtiment précis",
+  "L'étude G1 remplace définitivement la G2 dès qu'elle a moins de 5 ans",
+  "L'étude G2 ne concerne que les terrains rocheux en haute montagne"
+]
+correct_index = 1
+explanation = "La mission G1 (PGC) remise lors de la vente informe sur les risques généraux du terrain mais ignore votre projet ; seule la mission G2 AVP/PRO (NF P 94-500) réalise des sondages au droit du bâti et dimensionne les fondations."
+
+[[questions]]
+id = "fond-q3"
+kind = "choice"
+prompt = "Vous implantez au cordeau sur chaises un atelier rectangulaire de 6,00 m × 4,00 m. Après avoir tracé un angle droit en 3-4-5, quel contrôle garantit de façon irréfutable que le tracé n'est pas en parallélogramme ?"
+options = [
+  "Vérifier à l'œil nu depuis un angle que les cordeaux semblent parallèles",
+  "Mesurer uniquement la somme des quatre côtés (périmètre = 20 m)",
+  "Vérifier que les côtés opposés sont égaux ET que les deux diagonales croisées sont strictement égales (d = √(6² + 4²) = 7,211 m à ±5 mm près)",
+  "Planter un piquet directement aux quatre angles exacts de la future fouille"
+]
+correct_index = 2
+explanation = "Quatre côtés égaux deux à deux peuvent former un parallélogramme penché : seule l'égalité rigoureuse des deux diagonales (ici 7,211 m) prouve que les quatre angles sont droits."
+
+[[questions]]
+id = "fond-q4"
+kind = "choice"
+prompt = "Pour drainer durablement autour d'un bâtiment neuf ou d'un atelier, quel type de tuyau et quelle pente de cunette faut-il choisir ?"
+options = [
+  "Un drain agricole annelé souple posé à plat directement sur la terre brute, relié aux gouttières de toiture",
+  "Un tuyau drain rigide perforé à fond plat Ø 100 mm posé sur cunette étanche à pente régulière de 1 à 2 %, enrobé de gravier lavé 20/40 avec regards aux angles et eaux de toiture séparées",
+  "Un tuyau d'arrosage percé à la perceuse, remblayé au tout-venant 0/31,5",
+  "Un tuyau PVC plein sans perforations raccordé directement sur la phytoépuration"
+]
+correct_index = 1
+explanation = "Un vrai drain de bâtiment emploie un tuyau rigide perforé Ø 100 mm (jamais de drain agricole souple qui s'écrase), sur cunette étanche (1–2 %), dans du gravier lavé 20/40 enveloppé de géotextile, avec regards de curage et gouttières impérativement séparées."
+
+[[questions]]
+id = "fond-q5"
+kind = "choice"
+prompt = "Pourquoi est-il strictement interdit de descendre dans une tranchée verticale non blindée dépassant 1,30 m de profondeur (et même 1 m en sol meuble) ?"
+options = [
+  "Parce que le signal GPS ne passe plus au fond de la fouille",
+  "Parce que 1 m³ de terre humide pèse 1,6 à 2 tonnes et qu'un éboulement brutal sans préavis tue par asphyxie mécanique en quelques minutes sans blindage ni talutage",
+  "Parce que le béton ne fait pas prise au-delà de 1,30 m",
+  "Uniquement si la tranchée contient plus de 30 cm d'eau stagnante"
+]
+correct_index = 1
+explanation = "Un mètre cube de terre pèse le poids d'une voiture (1,6 à 2 t). Une paroi verticale peut s'effondrer sans signe avant-coureur : blindage ou talutage large et dépôt des déblais à ≥ 40–60 cm du bord sont des règles de vie ou de mort."
+
+[[questions]]
+id = "fond-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Autour d'une vieille maison en pierre sans semelle béton, il faut creuser la tranchée de drainage au ras du mur et 30 cm plus bas que la base des pierres pour bien assécher les fondations."
+answer = false
+explanation = "Faux et très dangereux ! Creuser au pied et sous la base d'un vieux mur en pierre supprime la butée des terres (déchaussement) et peut provoquer sa fissuration ou son effondrement. On décale toujours le drain de 1 à 1,5 m sans jamais descendre sous la base du mur."
+
+[[questions]]
+id = "fond-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Avant tout coup de godet de mini-pelle, même sur un terrain privé, la déclaration gratuite DT-DICT sur reseaux-et-canalisations.ineris.fr est obligatoire pour éviter de rompre une conduite de gaz ou un câble électrique enterré."
+answer = true
+explanation = "Vrai ! Le guichet unique DT-DICT est gratuit et obligatoire avant tout terrassement afin de localiser gaz, électricité HTA/BT, eau et fibre avant l'ouverture du sol."
+
+[[questions]]
+id = "fond-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique correct ces 4 étapes clés avant de couler des plots béton hors gel pour un atelier bois :"
+steps = [
+  "Consulter Géorisques (aléa RGA), vérifier la profondeur hors-gel locale et déposer la déclaration DT-DICT",
+  "Poser les chaises d'implantation hors emprise (1–1,5 m), tracer l'angle droit 3-4-5, vérifier l'égalité des deux diagonales et reporter le trait de niveau",
+  "Excaver les fouilles jusqu'au bon sol hors gel en retirant toute terre végétale et en sécurisant toute fouille profonde",
+  "Mettre en place les tubes coffrants de niveau (+15–20 cm hors sol) avec armatures, couler le béton dosé à 350 kg/m³ et installer les platines galvanisées"
+]
+explanation = "On vérifie toujours sol/RGA/hors-gel et réseaux (DT-DICT) avant d'implanter précisément hors emprise (chaises + diagonales + niveau), puis d'excaver jusqu'au bon sol et enfin de coffrer, armer et couler les plots."

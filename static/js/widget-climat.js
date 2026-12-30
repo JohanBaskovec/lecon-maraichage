@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-climat",
   exerciseId: "atelier-climat",
-  kicker: "Atelier résilience • Chapitre 10.2",
+  kicker: "Atelier résilience • Chapitre 14.1",
   heading: "5 crises climatiques : quel est le bon réflexe ?",
   tablistLabel: "Choisir une crise climatique",
   tabPrefix: "Crise",

@@ -40,7 +40,7 @@ Creuser **une seule tranchée commune** (entre 60 et 90 cm de large selon les r�
 
 - **Démarche** : déposez votre demande auprès de la **mairie, régie d'eau ou syndicat intercommunal** (délai 1 à 3 mois). Le gestionnaire pose le **compteur dans un regard isolé hors gel** en limite de propriété.
 - **Équipements privés indispensables** dès la sortie du compteur : **vanne d'arrêt générale**, **clapet anti-retour / antipollution** (protège le réseau public contre un reflux accidentel), et **réducteur de pression réglé à ~3 bars** (la pression réseau monte parfois à 5–7 bars, ce qui détruit joints, robinets et chauffe-eau !).
-- **Loi absolue de disconnexion** : si vous disposez aussi d'eau de pluie ([Ch. 26.4](/cours/eau-potable-filtration-puits-sanitaire)) ou d'un puits privé, **aucun raccordement physique direct** (pas même une simple vanne fermée !) ne doit relier les deux réseaux. Séparation totale + signalétique **« Eau non potable »** obligatoire !
+- **Loi absolue de disconnexion** : si vous disposez aussi d'eau de pluie ([Ch. 31.1](/cours/eau-potable-filtration-puits-sanitaire)) ou d'un puits privé, **aucun raccordement physique direct** (pas même une simple vanne fermée !) ne doit relier les deux réseaux. Séparation totale + signalétique **« Eau non potable »** obligatoire !
 
 ## 5. Assainissement : tout-à-l'égout ou filière autonome (`SPANC`)
 
@@ -49,7 +49,7 @@ Creuser **une seule tranchée commune** (entre 60 et 90 cm de large selon les r�
   - **Fosse toutes eaux + épandage souterrain** : simple, zéro électricité, durable (20–30 ans), mais demande **une grande surface plane perméable**.
   - **Filtre compact** (coco, zéolite, laine de roche) : compact, souvent sans électricité, média filtrant à remplacer tous les 10–15 ans.
   - **Micro-station d'épuration** : très compacte, **mais consomme de l'électricité 24 h/24** (compresseur d'aération) et supporte mal les longues absences (les bactéries meurent sans apport !) — peu adaptée aux habitats autonomes intermittents !
-  - **Filtre planté de roseaux agréé** : épuration biologique sans fosse septique classique, **zéro électricité** (si écoulement gravitaire), excellente intégration paysagère et **compatible avec des toilettes sèches** (eaux grises seules), mais exige un **agrément ministériel** et un suivi régulier des roseaux *(à ne pas confondre avec la mini-phytoépuration artisanale d'eau de rinçage de légumes du [Ch. 23.2](/cours/eau-hors-reseau-plastiques))*.
+  - **Filtre planté de roseaux agréé** : épuration biologique sans fosse septique classique, **zéro électricité** (si écoulement gravitaire), excellente intégration paysagère et **compatible avec des toilettes sèches** (eaux grises seules), mais exige un **agrément ministériel** et un suivi régulier des roseaux *(à ne pas confondre avec la mini-phytoépuration artisanale d'eau de rinçage de légumes du [Ch. 25.3](/cours/eau-hors-reseau-plastiques))*.
 
 ## 6. Ordres de grandeur réalistes des coûts de viabilisation
 

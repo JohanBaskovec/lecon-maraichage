@@ -199,7 +199,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Mécanique légère &amp; soudure MMA • Chapitre 30.4</p>
+        <p class="lab-kicker">Mécanique légère &amp; soudure MMA • Chapitre 34.5</p>
         <h3>Réglage de soudure à l'arc (MMA) &amp; diagnostiqueur moteurs / vélo-cargo</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

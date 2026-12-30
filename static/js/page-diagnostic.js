@@ -14,6 +14,8 @@ const PLANT_GROUPS = [
   { id: "elevage-animaux", label: "Basse-cour, lapins & ruminants (poules, chèvres, brebis…)" },
   { id: "ruches-abeilles", label: "Ruches & abeilles (couvain, varroa, frelon)" },
   { id: "sol-compost", label: "Sol, planches & tas de compost" },
+  { id: "conserves-fermentations", label: "Conserves, bocaux, levain, fromages, cidre & séchage" },
+  { id: "habitat-energie-eau", label: "Habitat, poêle à bois, eau/surpresseur, phytoépuration & solaire" },
   { id: "toutes", label: "Je ne sais pas / plusieurs plantes / un insecte" },
 ];
 
@@ -25,6 +27,8 @@ const ZONE_LABELS = {
   verger: "Arbres fruitiers & petits fruits (cloque, tavelure, carpocapse, momies…)",
   elevage: "Élevage, basse-cour & ruches",
   "sol-compost": "Sol, compost & déséquilibres agronomiques",
+  "conserves-fermentations": "Conserves, fermentations, pain, fromagerie & boissons",
+  "habitat-energie-eau": "Habitat, bâti, poêle à bois, eau, phytoépuration & solaire",
 };
 
 function initDiagnosticPage() {

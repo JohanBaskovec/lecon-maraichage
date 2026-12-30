@@ -4,7 +4,7 @@ Là où un verger classique aligne des arbres sur un gazon tondu, un **jardin-fo
 
 ## 1. Le jardin-forêt tempéré en 7 strates et le piège de l'ombre à 10 ans
 
-Codifié en climat tempéré par **Robert Hart** et **Martin Crawford**, le jardin-forêt n'est pas une forêt sombre mais une **clairière comestible structurée en 7 strates** (complétées par le réseau mycélien souterrain, [Ch. 18.4](/cours/mycoculture-potager-champignons)) :
+Codifié en climat tempéré par **Robert Hart** et **Martin Crawford**, le jardin-forêt n'est pas une forêt sombre mais une **clairière comestible structurée en 7 strates** (complétées par le réseau mycélien souterrain, [Ch. 18.2](/cours/mycoculture-potager-champignons)) :
 
 | N° | Strate végétale | Hauteur | Exemples productifs en climat tempéré |
 | --- | --- | --- | --- |
@@ -14,14 +14,14 @@ Codifié en climat tempéré par **Robert Hart** et **Martin Crawford**, le jard
 | **4** | **Herbacées vivaces** | 0,3 à 1,5 m | **Consoude Bocking 14**, rhubarbe, livèche, ciboulette, oseille, mélisse, origan, achillée millefeuille. |
 | **5** | **Couvre-sol** | < 0,3 m | Fraisiers des bois et remontants, **trèfle blanc**, thym serpolet, lierre terrestre, bugle rampante. |
 | **6** | **Racines et bulbes** | Souterraine | Ail des ours (ombre fraîche), poireau perpétuel, topinambour, crosne du Japon, oignon rocambole, raifort. |
-| **7** | **Lianes grimpantes** | Verticale | Vigne PIWI ([Ch. 16.7](/cours/viticulture-bio-vigne-vinification)), kiwaï (*Actinidia arguta*), houblon, ronce sans épines (mûre). |
+| **7** | **Lianes grimpantes** | Verticale | Vigne PIWI ([Ch. 16.9](/cours/viticulture-bio-vigne-vinification)), kiwaï (*Actinidia arguta*), houblon, ronce sans épines (mûre). |
 
 ### L'erreur n° 1 en climat tempéré : planter trop serré la première année
 
 Copier la densité d'un jardin-forêt tropical sous 45 à 50° de latitude nord est la première cause d'échec : ici le soleil reste bas une grande partie de l'année. Si vous plantez vos jeunes arbres tous les 3 à 4 m parce qu'ils semblent minuscules la première année, **leurs couronnes ferment totalement le ciel dès l'année 10**, plongeant arbustes fruitiers, fraisiers et aromatiques dans une ombre froide et stérile.
 
 :::attention Dessinez votre plan pour l'année 20, jamais pour l'année 1
-Trois règles d'espace assurent la lumière pendant 50 ans (voir aussi [Ch. 15.3](/cours/agroforesterie-verger-potager)) :
+Trois règles d'espace assurent la lumière pendant 50 ans (voir aussi [Ch. 18.3](/cours/agroforesterie-verger-potager)) :
 1. **Espacez la canopée de 1,2 à 1,5 fois le diamètre de couronne adulte** (10 à 12 m entre deux hautes-tiges de 8 m ; 5 à 6 m entre deux demi-tiges de 4 m).
 2. **Étagez du nord vers le sud** : grands arbres en brise-vent au **nord**, sous-canopée au centre, arbustes et herbacées héliophiles au **sud**.
 3. **Créez de vraies clairières orientées au sud** (5 à 7 h de soleil direct à maturité). Les 6 premières années, garnissez les espaces temporairement vides avec des légumes annuels, des engrais verts et des petits fruits.
@@ -48,7 +48,7 @@ Un simple carré de **4 à 8 m²** de terre meuble et arrosable suffit à produi
 
 ### Pourquoi semer un pépin donne un porte-greffe franc, et non la variété mère
 
-Nos fruitiers tempérés étant **hétérozygotes** et à fécondation croisée, chaque pépin de pomme ou noyau de cerise porte une **combinaison génétique unique** : il redonnera rarement un fruit identique à son parent *(sauf lignées assez fidèles comme la pêche de vigne)*. **En revanche, c'est un porte-greffe franc exceptionnel** (enracinement pivotant profond, vigueur, longévité, résilience à la sécheresse) qu'il suffira de greffer à l'âge de 1 à 2 ans (calibre d'un crayon, 7 à 10 mm) avec votre variété préférée ([Ch. 16.4](/cours/greffage-ligneux-arbres-fruitiers)).
+Nos fruitiers tempérés étant **hétérozygotes** et à fécondation croisée, chaque pépin de pomme ou noyau de cerise porte une **combinaison génétique unique** : il redonnera rarement un fruit identique à son parent *(sauf lignées assez fidèles comme la pêche de vigne)*. **En revanche, c'est un porte-greffe franc exceptionnel** (enracinement pivotant profond, vigueur, longévité, résilience à la sécheresse) qu'il suffira de greffer à l'âge de 1 à 2 ans (calibre d'un crayon, 7 à 10 mm) avec votre variété préférée ([Ch. 16.6](/cours/greffage-ligneux-arbres-fruitiers)).
 
 ### Protocole exact de stratification froide (2 à 5 °C, 8 à 16 semaines)
 
@@ -74,7 +74,7 @@ Dès mars–avril (ou dès que les premières radicules blanches percent au réf
 
 ## 4. Cloner gratuitement ses porte-greffes nanisants : marcottage en cépée (*stooling*) et bouturage
 
-Pour obtenir gratuitement des porte-greffes semi-nanisants clonaux (**MM106**, **cognassier de Provence BA29**, **prunier Saint-Julien** — [Ch. 16.1](/cours/verger-porte-greffes-pollinisation)), les pépiniéristes pratiquent le **marcottage en cépée (*stooling*)** :
+Pour obtenir gratuitement des porte-greffes semi-nanisants clonaux (**MM106**, **cognassier de Provence BA29**, **prunier Saint-Julien** — [Ch. 16.3](/cours/verger-porte-greffes-pollinisation)), les pépiniéristes pratiquent le **marcottage en cépée (*stooling*)** :
 
 1. **Année 1** : plantez **un seul** porte-greffe certifié non greffé (environ 4 €) en terre fertile et laissez-le s'enraciner un an.
 2. **Hiver de l'année 2 (février–mars)** : **rabattez le tronc à 5–10 cm du sol** pour provoquer au printemps la pousse de **6 à 12 jeunes rejets**.

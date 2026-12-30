@@ -121,7 +121,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Sécurité forestière • Chapitre 24.2</p>
+        <p class="lab-kicker">Sécurité forestière • Chapitre 19.2</p>
         <h3>Calculateur d'entaille, charnière, zone de repli 45° &amp; audit EPI</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

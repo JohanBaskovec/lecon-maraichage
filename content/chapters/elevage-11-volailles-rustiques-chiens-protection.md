@@ -1,10 +1,10 @@
-La basse-cour fermière ne se résume pas à la poule pondeuse ([Ch. 25.2](/cours/basse-cour-oeufs-et-viande)). La tradition paysanne a sélectionné toute une **guilde de volailles rustiques spécialisées** dont chacune assure une mission écologique précise : l'**oie** tond l'herbe sans gratter le sol, la **dinde** et la **pintade** nettoient les parcours des sauterelles, doryphores et tiques, la **caille** produit des œufs en silence sur deux mètres carrés, et le **pigeon** fournit un engrais organique ultra-concentré. À l'échelle d'une ferme pastorale se pose ensuite la question du **chien de travail** — où confondre chien de conduite et chien de protection mène à l'échec technique et aux ennuis juridiques. Ce chapitre détaille la conduite pratique, les alertes sanitaires vitales et le cadre légal français de ces précieux alliés.
+La basse-cour fermière ne se résume pas à la poule pondeuse ([Ch. 21.3](/cours/basse-cour-oeufs-et-viande)). La tradition paysanne a sélectionné toute une **guilde de volailles rustiques spécialisées** dont chacune assure une mission écologique précise : l'**oie** tond l'herbe sans gratter le sol, la **dinde** et la **pintade** nettoient les parcours des sauterelles, doryphores et tiques, la **caille** produit des œufs en silence sur deux mètres carrés, et le **pigeon** fournit un engrais organique ultra-concentré. À l'échelle d'une ferme pastorale se pose ensuite la question du **chien de travail** — où confondre chien de conduite et chien de protection mène à l'échec technique et aux ennuis juridiques. Ce chapitre détaille la conduite pratique, les alertes sanitaires vitales et le cadre légal français de ces précieux alliés.
 
 {{figure:volailles-rustiques-oies-patou.webp|Planche 1 — Oies fermières pâturant un verger, pintades et cailles rustiques, et chien de protection de troupeau (Montagne des Pyrénées) au calme parmi des brebis.|Oies fermières pâturant un verger, pintades, cailles rustiques et chien de protection Montagne des Pyrénées au calme parmi des brebis}}
 
 ## 1. Cinq volailles rustiques complémentaires : vue d'ensemble
 
-Choisissez chaque espèce selon votre **surface réelle, votre voisinage et votre objectif agroécologique**, dans le respect des règles d'enregistrement, de biosécurité aviaire et d'abattage familial ou commercial ([Ch. 25.10](/cours/reglementation-elevage-sanitaire)) :
+Choisissez chaque espèce selon votre **surface réelle, votre voisinage et votre objectif agroécologique**, dans le respect des règles d'enregistrement, de biosécurité aviaire et d'abattage familial ou commercial ([Ch. 23.4](/cours/reglementation-elevage-sanitaire)) :
 
 | Espèce rustique | Régime dominant | Surface / sujet | Fonction agroécologique | Production type | Point de vigilance critique |
 | --- | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Contrairement aux poules qui grattent et dispersent les paillis, l'oie **broute 
 
 ### Eau, logement et reproduction
 
-- **Abreuvoir profond obligatoire** : sans mare ([Ch. 24.4](/cours/hydrologie-keyline-mares-sources)), fournissez un seau ou bac de **15–20 cm de profondeur** renouvelé quotidiennement pour qu'elle **plonge toute la tête** afin de rincer narines et yeux (prévention des sinusites et croûtes oculaires).
+- **Abreuvoir profond obligatoire** : sans mare ([Ch. 19.4](/cours/hydrologie-keyline-mares-sources)), fournissez un seau ou bac de **15–20 cm de profondeur** renouvelé quotidiennement pour qu'elle **plonge toute la tête** afin de rincer narines et yeux (prévention des sinusites et croûtes oculaires).
 - **Gardienne diurne, vulnérable la nuit** : son alarme sonore est remarquable de jour, mais un renard adulte tue une oie au sol la nuit → rentrez-les chaque soir dans un abri sec au sol (sans perchoir, 0,8–1 m²/oie).
 - **Groupes et ponte** : **1 jars pour 3–4 oies**, ponte printanière de février à juin (30–60 gros œufs de 140–180 g/oie, incubation 29–31 jours). Privilégiez les races patrimoniales : **Oie normande** (autosexable), **Oie d'Alsace** ou **Oie de Toulouse sans bavette**.
 

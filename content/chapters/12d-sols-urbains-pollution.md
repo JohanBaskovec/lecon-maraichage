@@ -89,7 +89,7 @@ Regardons les chiffres réels de la chimie du sol — ils sont implacables :
 
 ## 7. Construire un bac hors-sol isolé durable (la vraie solution au-delà des seuils)
 
-Dès que votre analyse dépasse **300 mg/kg de Pb** (ou les seuils critiques en Cd, As ou HAP), ou si vous cultivez des légumes-racines et des salades avec de jeunes enfants sur un sol suspect, la solution la plus fiable, la plus rapide et la plus économique reste le **bac hors-sol physiquement isolé** — qui fonctionne aussi parfaitement sur dalle de béton ou pavés (voir le [chapitre 14.3](/cours/potager-bacs-balcon-terrasse)).
+Dès que votre analyse dépasse **300 mg/kg de Pb** (ou les seuils critiques en Cd, As ou HAP), ou si vous cultivez des légumes-racines et des salades avec de jeunes enfants sur un sol suspect, la solution la plus fiable, la plus rapide et la plus économique reste le **bac hors-sol physiquement isolé** — qui fonctionne aussi parfaitement sur dalle de béton ou pavés (voir le [chapitre 8.4](/cours/potager-bacs-balcon-terrasse)).
 
 {{schema:sols-urbains-metaux-lourds}}
 

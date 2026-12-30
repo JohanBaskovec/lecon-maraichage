@@ -154,7 +154,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Greffage ligneux • Chapitre 16.4</p>
+        <p class="lab-kicker">Greffage ligneux • Chapitre 16.6</p>
         <h3>Sélecteur &amp; calendrier de greffage ligneux : méthode, fenêtre et soins</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

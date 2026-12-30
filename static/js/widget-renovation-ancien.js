@@ -144,7 +144,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Rénovation écologique • Chapitre 30.5</p>
+        <p class="lab-kicker">Rénovation écologique • Chapitre 33.6</p>
         <h3>Diagnostiqueur d'humidité, salpêtre &amp; plan de restauration perspirante</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

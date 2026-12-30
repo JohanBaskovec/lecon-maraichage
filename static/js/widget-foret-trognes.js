@@ -188,7 +188,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Sylviculture &amp; cubage • Chapitre 24.1</p>
+        <p class="lab-kicker">Sylviculture &amp; cubage • Chapitre 19.1</p>
         <h3>Planificateur de petit bois / trognes &amp; convertisseur stère → m³ apparent</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

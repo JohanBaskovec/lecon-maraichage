@@ -493,6 +493,11 @@ figure.has-zoom-hint:hover .zoom-hint {
   color: #6b420f;
 }
 
+.glossary-popover-badge.badge-kind-tree {
+  background: rgba(45, 92, 58, 0.14);
+  color: #214e2e;
+}
+
 .glossary-popover-depth {
   font-size: 0.74rem;
   font-weight: 600;

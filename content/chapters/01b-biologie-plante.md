@@ -88,7 +88,7 @@ meta: Haricot, trèfle, fraisier
 :::terrain Pollinisation : pourquoi vos premières fleurs de courgette tombent sans faire de fruit
 Tous les légumes ne se fécondent pas de la même manière :
 - Les plantes majoritairement **autogames** (haricot, petit pois, laitue, tomate) s'autopollinisent facilement — la tomate étant aidée par les vibrations du vent ou des bourdons.
-- Les plantes **allogames** dépendent du vent ou surtout des **insectes pollinisateurs** (abeilles, bourdons). C'est le cas des **courgettes, courges et concombres de plein champ**, qui sont **monoïques** : un même pied porte séparément des **fleurs mâles** (sur un pédoncule long et fin, riches en pollen) et des **fleurs femelles** (reconnaissables à leur **ovaire infère** déjà renflé en forme de minuscule fruit juste sous les pétales). En début de saison, la plante produit presque toujours **uniquement des fleurs mâles pendant une à deux semaines** pour attirer les pollinisateurs avant d'ouvrir les premières fleurs femelles : c'est parfaitement normal ! *(Nous détaillerons leur conduite au [chapitre 13.3](/cours/maitrise-cucurbitacees-brassicacees).)*
+- Les plantes **allogames** dépendent du vent ou surtout des **insectes pollinisateurs** (abeilles, bourdons). C'est le cas des **courgettes, courges et concombres de plein champ**, qui sont **monoïques** : un même pied porte séparément des **fleurs mâles** (sur un pédoncule long et fin, riches en pollen) et des **fleurs femelles** (reconnaissables à leur **ovaire infère** déjà renflé en forme de minuscule fruit juste sous les pétales). En début de saison, la plante produit presque toujours **uniquement des fleurs mâles pendant une à deux semaines** pour attirer les pollinisateurs avant d'ouvrir les premières fleurs femelles : c'est parfaitement normal ! *(Nous détaillerons leur conduite au [chapitre 10.4](/cours/maitrise-cucurbitacees-brassicacees).)*
 :::
 
 {{schema:fleur-male-femelle-pollinisation}}
@@ -110,7 +110,7 @@ Pour grandir, une plante combine deux flux permanents complémentaires dans sa t
 Deux phénomènes quotidiens, souvent mal compris, expliquent une grande part des accidents de culture :
 
 - **Une plante respire jour et nuit — y compris par ses racines !** Contrairement à une idée reçue, les plantes ne « respirent pas seulement la nuit » : toutes leurs cellules vivantes pratiquent la **respiration cellulaire 24 h/24**, consommant de l'oxygène (`O₂`) et des sucres pour produire l'énergie nécessaire à leur croissance, en rejetant du `CO₂`. En plein jour, la photosynthèse dépasse largement la respiration dans les feuilles vertes (bilan net : entrée de `CO₂`, sortie d'`O₂`). Mais la nuit — et **en permanence dans les racines**, qui vivent dans le noir sans chlorophylle — seule la respiration fonctionne. Voilà pourquoi un sol noyé d'eau ou compacté tue vite les racines par **asphyxie racinaire**, et pourquoi un jeune semis gardé au chaud sans assez de lumière brûle ses réserves et s'épuise.
-- **Transpiration et « faux flétrissement » de midi** : plus de **95 % de l'eau** pompée par les racines ne reste pas dans la plante — elle s'évapore en vapeur d'eau par les stomates (**transpiration**), ce qui tire la sève brute vers le haut et rafraîchit le feuillage. Par un après-midi brûlant et sec (> 30–32 °C), il arrive que la transpiration dépasse temporairement la capacité d'absorption des racines : les grandes feuilles (courgette, courge, blette) perdent un peu de leur **turgescence** et pendent mollement, puis la plante referme partiellement ses stomates et **se redresse toute seule à la fraîcheur du soir** ! Ne cédez jamais à la panique en noyant une planche à 15 h : vérifiez l'humidité du sol au doigt et l'état des feuilles **tôt le lendemain matin** ([chapitre 10.2](/cours/aleas-climatiques-resilience)).
+- **Transpiration et « faux flétrissement » de midi** : plus de **95 % de l'eau** pompée par les racines ne reste pas dans la plante — elle s'évapore en vapeur d'eau par les stomates (**transpiration**), ce qui tire la sève brute vers le haut et rafraîchit le feuillage. Par un après-midi brûlant et sec (> 30–32 °C), il arrive que la transpiration dépasse temporairement la capacité d'absorption des racines : les grandes feuilles (courgette, courge, blette) perdent un peu de leur **turgescence** et pendent mollement, puis la plante referme partiellement ses stomates et **se redresse toute seule à la fraîcheur du soir** ! Ne cédez jamais à la panique en noyant une planche à 15 h : vérifiez l'humidité du sol au doigt et l'état des feuilles **tôt le lendemain matin** ([chapitre 14.1](/cours/aleas-climatiques-resilience)).
 
 ### Le rôle des grands minéraux (et comment lire ses feuilles)
 
@@ -161,7 +161,7 @@ titre: 2. Plante bisannuelle
 meta: Année 1 réserves · hiver froid (0–8 °C) · Année 2 fleurs
 
 - **Exemples** : carotte, betterave, panais, navet, oignon, poireau, chou pommé, persil, céleri.
-- **Conduite** : on récolte l'organe de réserve en 1ʳᵉ année avant la floraison ; pour produire ses graines, il faut laisser passer un hiver ([Ch. 15.2](/cours/produire-semences-paysannes)).
+- **Conduite** : on récolte l'organe de réserve en 1ʳᵉ année avant la floraison ; pour produire ses graines, il faut laisser passer un hiver ([Ch. 12.3](/cours/produire-semences-paysannes)).
 - **Piège** : un coup de froid printanier prolongé sur un jeune plant déclenche une **vernalisation précoce** !
 
 ---
@@ -173,15 +173,15 @@ titre: 3. Plante vivace
 meta: Vit et produit plusieurs années sans ressemer
 
 - **Exemples** : fraisier, framboisier, rhubarbe, asperge, artichaut, ciboulette, thym, romarin, oseille.
-- **Conduite** : à installer en **bordure ou parcelle dédiée**, hors de la rotation annuelle des planches ([Ch. 9.1](/cours/petits-fruits-et-vivaces)).
-- **Atout** : multiplication gratuite par stolons, division de touffe ou boutures ([Ch. 15.1](/cours/multiplication-vegetative-bouturage)).
+- **Conduite** : à installer en **bordure ou parcelle dédiée**, hors de la rotation annuelle des planches ([Ch. 16.1](/cours/petits-fruits-et-vivaces)).
+- **Atout** : multiplication gratuite par stolons, division de touffe ou boutures ([Ch. 12.2](/cours/multiplication-vegetative-bouturage)).
 
 ===
 **Règle de vie commune :** toutes ces plantes **respirent 24 h/24** (y compris par leurs racines dans le noir, d'où l'importance d'un sol aéré) et **transpirent plus de 95 % de l'eau absorbée** par leurs stomates.
 :::
 
 :::retenir Pourquoi une laitue ou un radis « monte en graine » trop tôt ?
-La **montaison précoce** n'est pas une maladie : c'est un réflexe de survie hormonal ! Chez les annuelles de temps frais (laitue, épinard, radis, coriandre), les **jours longs (> 14 h)** combinés à un **coup de chaud** ou un **manque d'eau** poussent la plante à faire vite ses graines avant de mourir (les feuilles deviennent amères). Chez une **bisannuelle** (oignon, betterave, céleri) semée trop tôt, un **coup de froid prolongé au printemps** agit comme un « faux hiver » et peut aussi déclencher une **vernalisation précoce** dès la première année ([chapitre 7.2](/cours/maladies-et-diagnostics) et [chapitre 13.2](/cours/maitrise-racines-alliacees)).
+La **montaison précoce** n'est pas une maladie : c'est un réflexe de survie hormonal ! Chez les annuelles de temps frais (laitue, épinard, radis, coriandre), les **jours longs (> 14 h)** combinés à un **coup de chaud** ou un **manque d'eau** poussent la plante à faire vite ses graines avant de mourir (les feuilles deviennent amères). Chez une **bisannuelle** (oignon, betterave, céleri) semée trop tôt, un **coup de froid prolongé au printemps** agit comme un « faux hiver » et peut aussi déclencher une **vernalisation précoce** dès la première année ([chapitre 7.2](/cours/maladies-et-diagnostics) et [chapitre 10.2](/cours/maitrise-racines-alliacees)).
 :::
 
 ## De quoi est faite une graine (et comment elle germe)

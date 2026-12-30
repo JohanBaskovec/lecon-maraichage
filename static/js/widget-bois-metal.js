@@ -253,7 +253,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Atelier Bois &amp; Métal • Chapitre 28.6</p>
+        <p class="lab-kicker">Atelier Bois &amp; Métal • Chapitre 30.3</p>
         <h3>Calculateur d'atelier : taraudage ISO, vitesse de perçage métal &amp; guide d'affûtage bois</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

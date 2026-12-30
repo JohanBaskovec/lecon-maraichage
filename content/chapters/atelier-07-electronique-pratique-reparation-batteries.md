@@ -1,4 +1,4 @@
-Chaque année en France, des millions de perceuses, bouilloires, chargeurs solaires, aspirateurs, pompes et outils sans fil partent à la benne pour un **cordon coupé à 2 cm de la poignée**, un **fusible thermique à 1 €**, un **condensateur bombé à 0,50 €** ou une **paire de charbons usés à 8 €**. Apprendre à diagnostiquer une panne calmement, à réaliser une soudure à l'étain propre et à gérer en sécurité les batteries modernes (`Li-ion` et `LiFePO₄`) prolonge de dix ans la vie de tout votre matériel tout en évitant deux accidents graves : l'électrocution sur condensateur chargé et l'incendie de batterie lithium. Ce chapitre prolonge les bases électriques du [Ch. 30.1](/cours/electricite-pratique-tableau-solaire-dc) et de la mécanique ([Ch. 30.4](/cours/mecanique-legere-moteurs-velo-soudure)).
+Chaque année en France, des millions de perceuses, bouilloires, chargeurs solaires, aspirateurs, pompes et outils sans fil partent à la benne pour un **cordon coupé à 2 cm de la poignée**, un **fusible thermique à 1 €**, un **condensateur bombé à 0,50 €** ou une **paire de charbons usés à 8 €**. Apprendre à diagnostiquer une panne calmement, à réaliser une soudure à l'étain propre et à gérer en sécurité les batteries modernes (`Li-ion` et `LiFePO₄`) prolonge de dix ans la vie de tout votre matériel tout en évitant deux accidents graves : l'électrocution sur condensateur chargé et l'incendie de batterie lithium. Ce chapitre prolonge les bases électriques du [Ch. 34.1](/cours/electricite-pratique-tableau-solaire-dc) et de la mécanique ([Ch. 34.5](/cours/mecanique-legere-moteurs-velo-soudure)).
 
 {{figure:electronique-reparation-soudure-bms.webp|Planche 1 — Poste de réparation électronique : fer à souder thermostaté, tresse à dessouder, condensateur bombé sur carte, charbons de moteur et pack batterie LiFePO₄ avec BMS|Illustration détaillée d'un poste de dépannage électronique avec fer à souder thermostaté, tresse à dessouder, carte électronique à condensateur bombé, charbons moteur et pack LiFePO₄ avec BMS}}
 
@@ -23,7 +23,7 @@ Ouvrez l'appareil hors tension sous un bon éclairage (loupe ou zoom de smartpho
 
 ### Étape 2 : les 5 contrôles décisifs au multimètre
 
-Un multimètre numérique fiable à 25–40 € (catégorie `CAT III 600 V`, [Ch. 30.1](/cours/electricite-pratique-tableau-solaire-dc)) résout la quasi-totalité des pannes courantes :
+Un multimètre numérique fiable à 25–40 € (catégorie `CAT III 600 V`, [Ch. 34.1](/cours/electricite-pratique-tableau-solaire-dc)) résout la quasi-totalité des pannes courantes :
 
 | Organe testé | Réglage multimètre | Condition du test | Valeur normale ou composant HS |
 | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ Une mauvaise soudure ne tient pas mécaniquement et crée des faux contacts impo
 
 ## 3. Batteries modernes : `Li-ion (NMC/NCA)` et `LiFePO₄`, et rôle vital du BMS
 
-Perceuses, lampes frontales, vélos électriques, stations solaires de secours ([Ch. 30.1](/cours/electricite-pratique-tableau-solaire-dc), [Ch. 31.4](/cours/resilience-coupures-crise-radio-autonomie)) : les batteries au lithium équipent désormais toute la vie quotidienne et l'autonomie énergétique. Or **deux grandes familles chimiques très différentes** coexistent, avec des tensions incompatibles et des niveaux de sécurité radicalement distincts.
+Perceuses, lampes frontales, vélos électriques, stations solaires de secours ([Ch. 34.1](/cours/electricite-pratique-tableau-solaire-dc), [Ch. 35.6](/cours/resilience-coupures-crise-radio-autonomie)) : les batteries au lithium équipent désormais toute la vie quotidienne et l'autonomie énergétique. Or **deux grandes familles chimiques très différentes** coexistent, avec des tensions incompatibles et des niveaux de sécurité radicalement distincts.
 
 ### Tensions exactes par cellule et chimies comparées
 

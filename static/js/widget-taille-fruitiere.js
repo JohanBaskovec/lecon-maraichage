@@ -205,7 +205,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Taille raisonnée • Chapitre 16.3</p>
+          <p class="lab-kicker">Taille raisonnée • Chapitre 16.5</p>
           <h3>Atelier de taille : reconnaître les 6 organes &amp; choisir le bon geste</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : `${sc}/${CASES.length} réussi${sc > 1 ? "s" : ""}`}</span>

@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-cucurb-brass",
   exerciseId: "atelier-cucurb-brass",
-  kicker: "Atelier Cucurbitacées & Brassicacées • Chapitre 13.3",
+  kicker: "Atelier Cucurbitacées & Brassicacées • Chapitre 10.4",
   heading: "5 cas terrain : pollinisation, taille & prophylaxie choux",
   tablistLabel: "Choisir un cas Cucurbitacées et Brassicacées",
   tabPrefix: "Cas",

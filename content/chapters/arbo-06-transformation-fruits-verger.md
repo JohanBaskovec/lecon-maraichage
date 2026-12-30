@@ -17,7 +17,7 @@ Tous les fruits ne mûrissent pas selon les mêmes lois biochimiques. Les botani
 
 Ne tirez jamais un fruit vers le bas ! Prenez la pomme ou la poire au creux de la paume, **soulevez-la doucement vers le ciel en imprimant un quart de tour** (*mouvement de bascule*) :
 1. Si le fruit est mûr, le **pédoncule** se détache net à sa zone d'abscission naturelle. Un fruit sans pédoncule présente une plaie ouverte : il pourrira en une semaine au stockage.
-2. En basculant sans tirer, vous laissez intacte la précieuse **bourse** sur la branche ([Ch. 16.3](/cours/taille-fruitiere-pepins-et-noyaux)), garantissant les fleurs des cinq prochaines années.
+2. En basculant sans tirer, vous laissez intacte la précieuse **bourse** sur la branche ([Ch. 16.5](/cours/taille-fruitiere-pepins-et-noyaux)), garantissant les fleurs des cinq prochaines années.
 3. Déposez délicatement chaque fruit de garde dans un panier doublé de toile — **une chute de 5 cm crée une meurtrissure invisible** qui deviendra une tache de moniliose trois semaines plus tard.
 
 ## 2. Le fruitier traditionnel : garder pommes et poires 4 à 6 mois sans électricité

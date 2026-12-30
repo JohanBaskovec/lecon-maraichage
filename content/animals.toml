@@ -33,7 +33,7 @@ companions_reason = "Un grand verger clôturé permet de faire tourner poules et
 avoid = ["Planches fraîchement semées", "Épluchures salées ou avocat", "Fientes fraîches sur racines"]
 avoid_reason = "Une poule en liberté gratte les jeunes semis jusqu'à 10 cm de profondeur ; les fientes fraîches brûlent les racines par excès d'ammoniac et présentent un risque bactériologique sur légumes crus."
 chapter_slug = "basse-cour-oeufs-et-viande"
-chapter_number = "25.2"
+chapter_number = "21.3"
 
 [[animals]]
 slug = "canard-coureur-indien"
@@ -65,7 +65,7 @@ companions_reason = "Il complète la chasse diurne du carabe doré et la chasse 
 avoid = ["Jeunes semis de laitues non protégés", "Mare naturelle à amphibiens", "Granulés anti-limaces chimiques", "Eau stagnante croupie"]
 avoid_reason = "Il adore les jeunes pousses tendres de salades et fraises mûres s'il reste trop longtemps sur la planche, consomme têtards et jeunes grenouilles si on le laisse accéder à la mare, et le métaldéhyde ou l'excès de phosphate ferrique sont dangereux pour les palmipèdes."
 chapter_slug = "basse-cour-oeufs-et-viande"
-chapter_number = "25.2"
+chapter_number = "21.3"
 
 [[animals]]
 slug = "oie-fermiere"
@@ -97,7 +97,7 @@ companions_reason = "Sous un verger haute-tige, oies et poules valorisent très 
 avoid = ["Potager non clôturé", "Lotissement dense (bruit)", "Jeunes arbres sans protection de tronc"]
 avoid_reason = "Le bec dentelé de l'oie coupe net les légumes-feuilles et les jeunes écorces tendres ; ses cris d'alerte portent loin en zone pavillonnaire."
 chapter_slug = "basse-cour-oeufs-et-viande"
-chapter_number = "25.2"
+chapter_number = "21.3"
 
 [[animals]]
 slug = "caille-japon"
@@ -129,7 +129,7 @@ companions_reason = "Sur un tout petit terrain urbain ou périurbain, cailles (e
 avoid = ["Coexistence directe avec des poules", "Grillage à grosses mailles", "Courants d'air froids"]
 avoid_reason = "Les poules blessent ou tuent les cailles et leur transmettent des parasites ; rats et belettes franchissent les mailles > 15–20 mm, tandis que chats et fouines blessent les oiseaux à travers les grosses mailles ou déchirent un grillage trop fin."
 chapter_slug = "basse-cour-oeufs-et-viande"
-chapter_number = "25.2"
+chapter_number = "21.3"
 
 [[animals]]
 slug = "lapin-fermier"
@@ -161,7 +161,7 @@ companions_reason = "Son fumier pailleux composté est l'un des meilleurs substr
 avoid = ["Tontes de tondeuse (même fraîches ou échauffées)", "Pommes de terre crues ou feuilles de tomate/rhubarbe", "Exposition plein soleil d'été"]
 avoid_reason = "Les Solanacées vertes et la rhubarbe sont toxiques pour le lapin ; la tonte de pelouse hachée finement fermente très vite et provoque une entérotoxémie aiguë."
 chapter_slug = "fumiers-et-amendements-animaux"
-chapter_number = "25.1"
+chapter_number = "21.1"
 
 [[animals]]
 slug = "pigeon-fermier"
@@ -193,7 +193,7 @@ companions_reason = "Mélangée à la paille ou au BRF composté, la colombine f
 avoid = ["Semis de pois/fèves non filetés (si vol libre)", "Application fraîche ou purin cru sur légumes"]
 avoid_reason = "La colombine pure fraîche brûle instantanément radicelles et feuillages par volatilisation ammoniacale et présente un risque sanitaire (Salmonella, pathogènes) sans compostage chaud."
 chapter_slug = "fumiers-et-amendements-animaux"
-chapter_number = "25.1"
+chapter_number = "21.1"
 
 # ---------- 2. Ruminants, prairie & traction (5 espèces) ----------
 
@@ -227,7 +227,7 @@ companions_reason = "La chèvre broute les ligneux hauts (ronces, arbustes) tand
 avoid = ["Jeunes arbres fruitiers non protégés", "If, thuya, laurier-cerise et laurier-rose", "Parcours fixe non tournant"]
 avoid_reason = "L'if est foudroyant même à quelques grammes ; un parc fixe provoque en quelques semaines une infestation parasitaire grave et un surpâturage."
 chapter_slug = "producteurs-lait-et-laine"
-chapter_number = "25.3"
+chapter_number = "21.5"
 
 [[animals]]
 slug = "brebis-mouton"
@@ -259,7 +259,7 @@ companions_reason = "Complémentarité des strates sous verger haute-tige ; l'al
 avoid = ["Bouillie bordelaise sur l'herbe (cuivre)", "Jeunes arbres non manchonnés", "Chiens non surveillés"]
 avoid_reason = "Le mouton accumule le cuivre dans son foie jusqu'à une crise hémolytique mortelle ; un traitement au cuivre au verger interdit le pâturage ovin sous les arbres."
 chapter_slug = "producteurs-lait-et-laine"
-chapter_number = "25.3"
+chapter_number = "21.5"
 
 [[animals]]
 slug = "vache-laitiere"
@@ -291,7 +291,7 @@ companions_reason = "En pâturage tournant (modèle « poules derrière vaches �
 avoid = ["Surfaces < 1 ha", "Absence de stock de foin hivernal", "Proximité immédiate de cours d'eau"]
 avoid_reason = "Sans autonomie fourragère ni aire fumière réglementaire, les coûts d'alimentation et les risques de pollution par jus de fumier deviennent critiques."
 chapter_slug = "producteurs-lait-et-laine"
-chapter_number = "25.3"
+chapter_number = "21.5"
 
 [[animals]]
 slug = "ane-maraicher"
@@ -323,7 +323,7 @@ companions_reason = "Son fumier riche en fibres non digérées nourrit très bie
 avoid = ["Prairie grasse de printemps à volonté", "Travaux lourds en argile trempée", "Achat sans formation d'attelage"]
 avoid_reason = "Un excès de sucres (fructanes) dans l'herbe jeune déclenche une fourbure invalidante ; travailler un sol détrempé lisse et compacte la terre autant qu'un engin."
 chapter_slug = "traction-animale-microferme"
-chapter_number = "25.6"
+chapter_number = "21.7"
 
 [[animals]]
 slug = "cheval-de-trait"
@@ -355,7 +355,7 @@ companions_reason = "Deux équidés s'équilibrent mutuellement au pré ; le fum
 avoid = ["Fumier fraîchement vermifugé (ivermectine)", "Foin poussiéreux ou moisi", "Emprise prairie < 1 ha/cheval"]
 avoid_reason = "Les résidus d'ivermectine tuent les bousiers et freinent la vie du sol ; un foin moisi déclenche rapidement un emphysème respiratoire irréversible."
 chapter_slug = "traction-animale-microferme"
-chapter_number = "25.6"
+chapter_number = "21.7"
 
 # ---------- 3. Pollinisateurs & apiculture (3 espèces) ----------
 
@@ -389,7 +389,7 @@ companions_reason = "À faible densité (1–2 ruches + fleurs abondantes), l'ab
 avoid = ["Surdensité apicole en ville", "Traitements insecticides même bio en journée", "Manque d'eau en été"]
 avoid_reason = "Même le savon noir ou le pyrèthre naturel tuent les butineuses s'ils sont pulvérisés sur fleurs ouvertes ; ne jamais rien traiter pendant la floraison."
 chapter_slug = "apiculture-abeilles-miel-cire"
-chapter_number = "25.5"
+chapter_number = "22.4"
 
 [[animals]]
 slug = "osmie-rousse"
@@ -421,7 +421,7 @@ companions_reason = "Elle assure la relève pollinisatrice très précoce (mars�
 avoid = ["Grands hôtels à insectes surpeuplés", "Tiges fendues ou humides", "Insecticides sur verger"]
 avoid_reason = "Des tiges mal abritées font moisir les réserves de pollen des larves ; un nichoir surdimensionné devient un foyer de parasitisme dès la 2ᵉ année."
 chapter_slug = "agroforesterie-verger-potager"
-chapter_number = "15.3"
+chapter_number = "18.3"
 
 [[animals]]
 slug = "bourdon-terrestre"
@@ -453,7 +453,7 @@ companions_reason = "Un jardin riche en fleurs précoces (consoude, fèves) et e
 avoid = ["Labour profond des bordures", "Ruchettes commerciales jetables en plein air", "Serre hermétiquement fermée"]
 avoid_reason = "Une serre fermée empêche les bourdons d'accéder aux fleurs de tomates et provoque des coups de chaleur dépassant 35 °C qui rendent le pollen stérile."
 chapter_slug = "apiculture-abeilles-miel-cire"
-chapter_number = "25.5"
+chapter_number = "22.4"
 
 # ---------- 4. Auxiliaires du sol & prédateurs d'insectes (6 espèces) ----------
 
@@ -681,7 +681,7 @@ companions_reason = "Haie diversifiée, tas de bois, absence totale de poisons e
 avoid = ["Robot tondeuse la nuit", "Lait de vache et pain", "Granulés anti-limaces", "Filets lâches au ras du sol"]
 avoid_reason = "Les robots tondeuses nocturnes infligent des mutilations mortelles ; le hérisson ne digère pas le lactose du lait de vache."
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 
 [[animals]]
 slug = "crapaud-commun"
@@ -713,7 +713,7 @@ companions_reason = "Un jardin humide mais sain sans poisons ni poissons dans la
 avoid = ["Poissons rouges dans la mare", "Canards dans la mare", "Berges verticales sans rampe de sortie", "Produits chimiques et sel"]
 avoid_reason = "Les poissons rouges et les canards mangent œufs, têtards et jeunes amphibiens ; des parois raides noient les animaux venus boire."
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 
 [[animals]]
 slug = "mesange"
@@ -745,7 +745,7 @@ companions_reason = "Les mésanges travaillent dans les branches le jour, les pe
 avoid = ["Taille des haies entre mars et juillet", "Nourrissage aux graines au printemps", "Chats au pied du nichoir"]
 avoid_reason = "La taille printanière détruit les couvées ; un nichoir accessible à un chat devient un piège mortel (ajoutez un manchon anti-chat ou placez-le sur un tronc dégagé)."
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 
 [[animals]]
 slug = "pipistrelle"
@@ -777,7 +777,7 @@ companions_reason = "Un jardin sombre la nuit avec mare et haies vives combine r
 avoid = ["Éclairage permanent de jardin", "Produits insecticides de charpente", "Suppression des haies"]
 avoid_reason = "La lumière artificielle crée une barrière infranchissable pour la plupart des chiroptères et décime les insectes nocturnes dont ils se nourrissent."
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 
 # ---------- 6. Auxiliaires microscopiques & ravageurs / parasites à connaître (14 espèces déplacées du glossaire) ----------
 
@@ -1009,7 +1009,7 @@ companions_reason = "Pipistrelles en vol nocturne et carabes au sol brisent effi
 avoid = ["Serre confinée surchauffée sans courant d'air", "Éclairage nocturne permanent qui attire les noctuelles et repousse les chauves-souris"]
 avoid_reason = "Chaleur stagnante et air confiné déclenchent l'explosion des aleurodes."
 chapter_slug = "biocontrole-pnpp-preuves"
-chapter_number = "19.3"
+chapter_number = "11.4"
 aliases = ["aleurode", "aleurodes", "mouche blanche", "mouches blanches", "noctuelle", "noctuelles"]
 
 [[animals]]
@@ -1042,7 +1042,7 @@ companions_reason = "Les carabes consomment une partie des œufs et pupes de mou
 avoid = ["Éclaircir les carottes en fin d'après-midi par temps calme", "Laisser les fanes arrachées sur la planche"]
 avoid_reason = "Les composés volatils des fanes froissées guident directement les femelles vers le rang à leur pic d'activité (16 h–20 h)."
 chapter_slug = "maitrise-racines-alliacees"
-chapter_number = "13.2"
+chapter_number = "10.2"
 aliases = ["mouche de la carotte"]
 
 [[animals]]
@@ -1075,7 +1075,7 @@ companions_reason = "Rotation sur 4 ans et auxiliaires limitent les populations 
 avoid = ["Filet posé à même les feuilles de poireau", "Laisser des poireaux infestés monter ou pourrir sur place"]
 avoid_reason = "Les pupes qui hivernent sur place garantissent un vol massif dès le printemps suivant."
 chapter_slug = "maitrise-racines-alliacees"
-chapter_number = "13.2"
+chapter_number = "10.2"
 aliases = ["mineuse du poireau", "mouche mineuse", "teigne du poireau"]
 
 [[animals]]
@@ -1141,7 +1141,7 @@ companions_reason = "Les nématodes auxiliaires Steinernema feltiae parasitent s
 avoid = ["Terreau détrempé en permanence", "Sacs de terreau stockés ouverts sous la pluie"]
 avoid_reason = "Un terreau constamment humide et mal ventilé offre le milieu de ponte idéal aux femelles."
 chapter_slug = "pepiniere-professionnelle-plants"
-chapter_number = "19.1"
+chapter_number = "11.2"
 aliases = ["sciaride", "sciarides", "mouche du terreau", "mouches du terreau"]
 
 [[animals]]
@@ -1174,7 +1174,7 @@ companions_reason = "Haies champêtres, tas de pierres et perchoirs attirent bel
 avoid = ["Poisons anticoagulants", "Fumier frais ou paillis très épais en hiver sans surveillance autour des jeunes troncs"]
 avoid_reason = "Les poisons déciment les prédateurs du campagnol (rapaces, renards) et aggravent les pullulations suivantes."
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 aliases = ["campagnol", "campagnols", "campagnol terrestre", "rat taupier"]
 
 [[animals]]
@@ -1207,7 +1207,7 @@ companions_reason = "La protection ciblée des entrées de ruches préserve les 
 avoid = ["Pièges bouteille sucrés non sélectifs au printemps", "Confondre avec le frelon européen (Vespa crabro)"]
 avoid_reason = "Les pièges non sélectifs capturent 95 à 99 % d'insectes autochtones utiles (syrphes, papillons, abeilles sauvages, frelon européen)."
 chapter_slug = "apiculture-abeilles-miel-cire"
-chapter_number = "25.5"
+chapter_number = "22.4"
 aliases = ["frelon asiatique", "frelons asiatiques", "Vespa velutina"]
 
 [[animals]]
@@ -1240,7 +1240,7 @@ companions_reason = "La lutte raisonnée contre le varroa conditionne directemen
 avoid = ["Laisser une ruche sans suivi varroa toute l'année", "Traiter avec des recettes maison non autorisées pendant la miellée"]
 avoid_reason = "L'absence de suivi entraîne la perte de la colonie et réinfeste les ruchers voisins par pillage."
 chapter_slug = "apiculture-abeilles-miel-cire"
-chapter_number = "25.5"
+chapter_number = "22.4"
 aliases = ["Varroa", "varroa", "varroas", "Varroa destructor"]
 
 [[animals]]
@@ -1341,7 +1341,7 @@ companions_reason = "Complémentarité historique en polyculture : le petit-lait
 avoid = ["Contact avec sangliers sauvages", "Restes de table carnés (eaux grasses)", "Parcelle en pente au-dessus d'un cours d'eau"]
 avoid_reason = "La PPA se transmet par simple contact avec un sanglier ou de la charcuterie contaminée ; un parc fixe retourné à nu sur pente lessive massivement les nitrates vers la rivière."
 chapter_slug = "porc-plein-air-pisciculture-aquaponie"
-chapter_number = "25.4"
+chapter_number = "22.1"
 
 [[animals]]
 slug = "carpe-tanche-etang"
@@ -1373,7 +1373,7 @@ companions_reason = "Dans un système de polyculture intégré bien dimensionné
 avoid = ["Mare écologique à amphibiens (grenouilles, tritons)", "Surnourrissage estival", "Déversement de fumier ou d'herbe tondue dans l'eau"]
 avoid_reason = "Carpes et tanches dévorent œufs et têtards et détruisent les mares à biodiversité ; les matières organiques en décomposition provoquent une chute brutale d'oxygène mortelle pour tout le banc."
 chapter_slug = "porc-plein-air-pisciculture-aquaponie"
-chapter_number = "25.4"
+chapter_number = "22.1"
 
 # ---------- 12 nouvelles fiches animales (volailles rustiques, chiens, auxiliaires, faune alliée, vigilance & pêche) ----------
 
@@ -1407,7 +1407,7 @@ companions_reason = "En verger ou prairie étendue, les dindes partagent bien l'
 avoid = ["Cohabitation ou parcours partagé avec des poules (histomonose mortelle !)", "Parcours humide boueux pour dindonneaux", "Potager non clôturé"]
 avoid_reason = "Les poules transmettent Histomonas meleagridis sans être malades, décimant les dindonneaux ; les jeunes dindes prennent vite froid sous la rosée et les adultes picorent choux et tomates."
 chapter_slug = "volailles-rustiques-oies-dindes-chiens-protection"
-chapter_number = "25.11"
+chapter_number = "21.4"
 aliases = ["dinde", "dindon", "dindes", "dindonneau"]
 
 [[animals]]
@@ -1440,7 +1440,7 @@ companions_reason = "Excellente alarme vivante complétant les oies pour préven
 avoid = ["Voisinage proche / zone urbaine (bruit)", "Lâcher immédiat sans acclimatation au dortoir", "Planches de jeunes semis non protégées"]
 avoid_reason = "Son cri strident crée vite des conflits de voisinage ; non fidélisée à son abri, elle perche dans les arbres et s'éloigne définitivement."
 chapter_slug = "volailles-rustiques-oies-dindes-chiens-protection"
-chapter_number = "25.11"
+chapter_number = "21.4"
 aliases = ["pintade", "pintades", "pintadeau"]
 
 [[animals]]
@@ -1473,7 +1473,7 @@ companions_reason = "Élevé dès chiot avec ses futurs protégés (ovins, capri
 avoid = ["Acheter un Patou comme simple chien de compagnie sans troupeau", "Négliger la signalétique sur chemin passant", "Laisser un chiot sans supervision au milieu d'agneaux ou poussins avant apprentissage du calme"]
 avoid_reason = "Un chien de protection non éduqué ou isolé développe vite de la frustration ou des poursuites de jeu dangereuses pour les jeunes animaux et les promeneurs."
 chapter_slug = "volailles-rustiques-oies-dindes-chiens-protection"
-chapter_number = "25.11"
+chapter_number = "21.4"
 aliases = ["patou", "chien de protection", "border collie", "chien de troupeau", "montagne des pyrenees"]
 
 [[animals]]
@@ -1506,7 +1506,7 @@ companions_reason = "Les larves nourrissent volailles et poissons ; le résidu (
 avoid = ["Noyer le bac sous l'eau sans drainage", "Introduire des restes carnés en élevage pro", "Confondre ses larves grises annelées avec des nuisibles et les détruire"]
 avoid_reason = "Un milieu asphyxié noie la colonie ; ses larves sont inoffensives et repoussent activement les asticots de mouche domestique par des phéromones et leur voracité."
 chapter_slug = "fumiers-et-amendements-animaux"
-chapter_number = "25.1"
+chapter_number = "21.1"
 aliases = ["bsf", "hermetia", "mouche soldat", "larves soldat noire"]
 
 [[animals]]
@@ -1539,7 +1539,7 @@ companions_reason = "Ils occupent des niches complémentaires dans une trame boc
 avoid = ["Appâts empoisonnés anticoagulants contre rongeurs", "Boucher les accès de vieux greniers en période de nidification (mars–septembre)", "Fils tendus peu visibles ou filets lâches"]
 avoid_reason = "L'empoisonnement secondaire par les raticides est l'une des premières causes de mortalité des rapaces ruraux, avec les collisions routières et la fermeture des granges."
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 aliases = ["chouette", "effraie", "buse", "rapace", "rapaces", "faucon"]
 
 [[animals]]
@@ -1572,7 +1572,7 @@ companions_reason = "Ensemble, ils forment une escouade anti-limaces 24 h/24 qui
 avoid = ["Cimenter tous les joints des vieux murs de pierre", "Tondre à ras toute la parcelle", "Tuer un orvet en le confondant avec un serpent"]
 avoid_reason = "L'orvet a des paupières mobiles, un corps lisse cuivré uniforme et aucune dent venimeuse : c'est un lézard apode totalement inoffensif et protégé."
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 aliases = ["lezard", "lézard", "orvet", "orvet fragile", "lezard vert", "lezard des murailles"]
 
 [[animals]]
@@ -1605,7 +1605,7 @@ companions_reason = "La présence de taupes témoigne toujours d'un sol vivant, 
 avoid = ["Pétards, fumigènes, verre pilé ou poisons chimiques", "Confondre taupe et campagnol terrestre", "Répulsifs ultrasons inefficaces"]
 avoid_reason = "Les méthodes violentes polluent le sol, blessent la faune non ciblée et laissent un réseau vide aussitôt recolonisé par une voisine — ou par des campagnols !"
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 aliases = ["taupe", "taupes", "taupiniere", "taupinière"]
 
 [[animals]]
@@ -1638,7 +1638,7 @@ companions_reason = "Les volailles de parcours (surtout pintades) consomment vol
 avoid = ["Appliquer de l'éther, de l'alcool ou de l'huile AVANT d'extraire une tique", "Écraser l'abdomen de la tique avec les ongles", "Jardiner en short dans les fougères/ronces sans inspection au retour"]
 avoid_reason = "Asphyxier ou comprimer une tique fixée la fait régurgiter sa salive et son contenu intestinal directement dans la plaie, augmentant fortement le risque de transmission de Borrelia !"
 chapter_slug = "premiers-secours-terrain-atelier-trousse"
-chapter_number = "31.3"
+chapter_number = "35.3"
 aliases = ["tique", "tiques", "ixodes", "lyme", "tire-tique"]
 
 [[animals]]
@@ -1671,7 +1671,7 @@ companions_reason = "Ils cohabitent naturellement dans les lisières, haies et t
 avoid = ["Poser la main à l'aveugle dans un tas de bois, pierrier ou roncier", "Poser un garrot, inciser ou aspirer une morsure", "Tuer un serpent rencontré au jardin"]
 avoid_reason = "La quasi-totalité des morsures survient en marchant dessus pieds nus ou en attrapant un objet au sol sans regarder ; garrot et incision aggravent gravement la nécrose locale."
 chapter_slug = "premiers-secours-terrain-atelier-trousse"
-chapter_number = "31.3"
+chapter_number = "35.3"
 aliases = ["vipere", "vipère", "couleuvre", "serpent", "serpents", "morsure"]
 
 [[animals]]
@@ -1704,7 +1704,7 @@ companions_reason = "Libellules, notonectes et tritons détruisent les larves da
 avoid = ["Laisser des coupelles pleines d'eau sous les pots", "Récupérateur d'eau de pluie sans moustiquaire fine", "Sprays insecticides anti-moustiques dans les haies"]
 avoid_reason = "Un simple bouchon d'eau oublié 7 jours produit des dizaines d'adultes ; les insecticides adulticides détruisent massivement abeilles, coccinelles et papillons sans supprimer les gîtes."
 chapter_slug = "adaptation-changement-climatique-invasives"
-chapter_number = "10.5"
+chapter_number = "14.6"
 aliases = ["moustique", "moustique tigre", "aedes", "aedes albopictus"]
 
 [[animals]]
@@ -1737,7 +1737,7 @@ companions_reason = "Oiseaux insectivores, araignées, punaises prédatrices et 
 avoid = ["Confondre et écraser les punaises prédatrices utiles ou punaises autochtones", "Traitements insecticides larges détruisant ses parasitoïdes", "Laisser les fentes de serre ouvertes sans filet"]
 avoid_reason = "Les insecticides non sélectifs éliminent Trissolcus japonicus et les araignées alors que de nouvelles punaises volantes recolonisent aussitôt la parcelle."
 chapter_slug = "adaptation-changement-climatique-invasives"
-chapter_number = "10.5"
+chapter_number = "14.6"
 aliases = ["punaise diabolique", "halyomorpha", "halyomorpha halys", "punaise marbree"]
 
 [[animals]]
@@ -1770,6 +1770,6 @@ companions_reason = "Une eau propre, ombragée par les arbres de berge et riche 
 avoid = ["Pêcher sans carte FNPF ou hors période d'ouverture", "Laisser un poisson s'asphyxier lentement hors de l'eau (stress et dégradation de la chair)", "Consommer cru du poisson d'eau douce non congelé ni cuit ≥ 63 °C"]
 avoid_reason = "Le stress prolongé charge les muscles d'acide lactique et altère le goût ; le braconnage et le réchauffement/colmatage des ruisseaux menacent directement les dernières truites sauvages."
 chapter_slug = "peche-eau-douce-gestion-poisson"
-chapter_number = "25.12"
+chapter_number = "22.2"
 aliases = ["truite", "truite fario", "gardon", "poisson eau douce", "peche", "pêche"]
 

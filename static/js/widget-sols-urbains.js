@@ -193,7 +193,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Chimie du sol urbain • Chapitre 12.4</p>
+        <p class="lab-kicker">Chimie du sol urbain • Chapitre 9.4</p>
         <h3>Diagnostiqueur de sol urbain (Pb, Cd, As, pH) &amp; plan de remédiation</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

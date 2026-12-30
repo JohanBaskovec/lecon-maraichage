@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+{{FONTS_CSS}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1140px; height: 586px; overflow: hidden;
+  background: #FAF7F0; color: #2D241C;
+  font-family: 'Source Sans 3', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+svg { display: block; width: 1140px; height: 586px; }
+.serif { font-family: 'Newsreader', Georgia, serif; }
+.sans { font-family: 'Source Sans 3', sans-serif; }
+</style>
+</head>
+<body data-width="1140" data-height="586">
+<svg viewBox="0 0 1140 586" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paper-bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </radialGradient>
+    <linearGradient id="soil-cut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A7C59"/>
+      <stop offset="100%" stop-color="#694E35"/>
+    </linearGradient>
+    <pattern id="wire-mesh" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#4D5B66" stroke-width="0.95"/>
+    </pattern>
+    <pattern id="bird-net" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M 0 0 L 7 7 M 7 0 L 0 7" fill="none" stroke="#3B5F7A" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2F5938"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A63F2B"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="586" fill="url(#paper-bg)"/>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 1 (TOP-LEFT): CLÔTURE BASSE ANTI-SANGLIER 20/40/60 CM + 3 TERRES  -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="14" width="548" height="272" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="37" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">1. Clôture basse anti-sanglier : 3 fils (20/40/60 cm) + 3 terres</text>
+
+  <!-- Soil base (ground y=206) -->
+  <rect x="28" y="206" width="520" height="68" rx="4" fill="url(#soil-cut)"/>
+  <line x1="28" y1="206" x2="548" y2="206" stroke="#3D5931" stroke-width="2.5"/>
+
+  <!-- Height ruler left (0 -> 20 -> 40 -> 60 cm; 1.75 px per cm: 20cm=y171, 40cm=y136, 60cm=y101) -->
+  <g stroke="#2D241C" stroke-width="1.3">
+    <line x1="68" y1="98" x2="68" y2="206"/>
+    <line x1="62" y1="101" x2="74" y2="101"/>
+    <line x1="62" y1="136" x2="74" y2="136"/>
+    <line x1="62" y1="171" x2="74" y2="171"/>
+    <line x1="62" y1="206" x2="74" y2="206"/>
+  </g>
+  <g class="sans" font-size="10.8" font-weight="700" fill="#7D2919" text-anchor="end">
+    <text x="60" y="105">60 cm</text>
+    <text x="60" y="140">40 cm</text>
+    <text x="60" y="175">20 cm</text>
+    <text x="60" y="201" fill="#5D4F42">0 cm</text>
+  </g>
+
+  <!-- Fence posts -->
+  <rect x="82" y="88" width="10" height="148" rx="2" fill="#A68258" stroke="#4D3724" stroke-width="1.3"/>
+  <rect x="286" y="88" width="10" height="148" rx="2" fill="#A68258" stroke="#4D3724" stroke-width="1.3"/>
+
+  <!-- 3 energized red wires at 20, 40, 60 cm -->
+  <line x1="90" y1="101" x2="360" y2="101" stroke="#A63F2B" stroke-width="2.6"/>
+  <line x1="90" y1="136" x2="360" y2="136" stroke="#A63F2B" stroke-width="2.6"/>
+  <line x1="90" y1="171" x2="360" y2="171" stroke="#A63F2B" stroke-width="2.6"/>
+
+  <!-- Wild boar silhouette approaching wire & recoiling at snout -->
+  <g transform="translate(178,154)">
+    <path d="M -52 14 C -56 -12, -32 -32, 0 -30 C 26 -28, 44 -14, 54 -6 L 64 0 L 62 12 L 46 16 C 36 28, 28 36, 26 50 L 18 50 L 18 28 C 2 30, -18 30, -34 26 L -38 50 L -46 50 L -44 26 Z"
+          fill="#5C4D42" stroke="#2D241C" stroke-width="1.6"/>
+    <!-- Tusk & eye -->
+    <path d="M 52 10 Q 58 6 58 1" fill="none" stroke="#FAF7F0" stroke-width="2"/>
+    <circle cx="40" cy="-6" r="2.2" fill="#FAF7F0"/>
+    <!-- Spark at snout hitting 20/40 cm wire -->
+    <g transform="translate(66,-2)" stroke="#B67A22" stroke-width="2">
+      <line x1="-6" y1="-8" x2="0" y2="-2"/><line x1="6" y1="-8" x2="0" y2="-2"/>
+      <line x1="0" y1="-11" x2="0" y2="-4"/><circle cx="0" cy="0" r="3" fill="#E8B84B" stroke="#A63F2B"/>
+    </g>
+  </g>
+  <!-- Short mown grass badge -->
+  <text x="190" y="222" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#FAF7F0">Herbe fauchée ras sous 20 cm</text>
+
+  <!-- Energizer box + 3 ground rods (1 m each, spaced 3 m apart) -->
+  <rect x="352" y="92" width="44" height="48" rx="5" fill="#E7EFF4" stroke="#25435A" stroke-width="1.6"/>
+  <text x="374" y="112" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#25435A">≥ 3–5 J</text>
+  <text x="374" y="126" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#A63F2B">5 000 V</text>
+  <!-- Earth wire down to 3 rods -->
+  <path d="M 386 140 L 386 196 L 414 196 L 414 206 M 414 198 L 466 198 L 518 198" fill="none" stroke="#2F5938" stroke-width="2.2"/>
+  <!-- 3 galvanized rods 1 m -->
+  <rect x="411" y="200" width="6" height="58" rx="1" fill="#DCE2E6" stroke="#2D241C" stroke-width="1.1"/>
+  <rect x="463" y="200" width="6" height="58" rx="1" fill="#DCE2E6" stroke="#2D241C" stroke-width="1.1"/>
+  <rect x="515" y="200" width="6" height="58" rx="1" fill="#DCE2E6" stroke="#2D241C" stroke-width="1.1"/>
+  <!-- Spacing labels -->
+  <text x="440" y="191" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#26482B">3 m</text>
+  <text x="492" y="191" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#26482B">3 m</text>
+  <text x="534" y="234" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#FAF7F0">1 m</text>
+  <text x="466" y="268" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#FAF7F0">3 piquets terre galva · &lt; 300 V</text>
+
+  <!-- Voltage & legal pill top-right inside Panel 1 -->
+  <rect x="106" y="50" width="236" height="28" rx="5" fill="#F7E9E5" stroke="#A63F2B" stroke-width="1.2"/>
+  <text x="224" y="68" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#7D2919">≥ 4 500–5 000 V réels sur 500 Ω (0 barbelé !)</text>
+
+  <rect x="406" y="50" width="142" height="106" rx="7" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.2"/>
+  <text x="477" y="68" text-anchor="middle" class="serif" font-size="12" font-weight="700" fill="#26482B">Pose préventive</text>
+  <text x="477" y="85" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C">Avant 1ᵉʳ boutis !</text>
+  <text x="477" y="102" text-anchor="middle" class="sans" font-size="10.2" fill="#2D241C">Fil acier Ø 2,0 mm</text>
+  <text x="477" y="118" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">(&lt; 0,05 Ω/m)</text>
+  <text x="477" y="138" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#7A4F10">Panneaux jaunes</text>
+  <text x="477" y="150" text-anchor="middle" class="sans" font-size="9.6" fill="#5D4F42">sur voie publique</text>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 2 (TOP-RIGHT): CORSET ANTI-CHEVREUIL 1,50 M                       -->
+  <!-- ======================================================================= -->
+  <rect x="578" y="14" width="548" height="272" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="596" y="37" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">2. Corset rigide anti-chevreuil (1,50 m) &amp; garde lapin</text>
+
+  <!-- Soil line (y=236) -->
+  <rect x="594" y="236" width="320" height="38" rx="4" fill="url(#soil-cut)"/>
+  <line x1="594" y1="236" x2="914" y2="236" stroke="#3D5931" stroke-width="2.2"/>
+
+  <!-- Height ruler left (0 -> 1.50 m : 0.60m=y180, 1.50m=y94) -->
+  <g stroke="#2D241C" stroke-width="1.3">
+    <line x1="646" y1="94" x2="646" y2="236"/>
+    <line x1="640" y1="94" x2="652" y2="94"/>
+    <line x1="640" y1="180" x2="652" y2="180"/>
+    <line x1="640" y1="236" x2="652" y2="236"/>
+  </g>
+  <g class="sans" font-size="10.8" font-weight="700" fill="#2D241C" text-anchor="end">
+    <text x="636" y="98" fill="#26482B">1,50 m</text>
+    <text x="636" y="184" fill="#7A4F10">0,60 m</text>
+    <text x="636" y="231" fill="#5D4F42">0 m</text>
+  </g>
+
+  <!-- Young fruit tree inside rigid cylinder (center x=756, cleanly below title!) -->
+  <g transform="translate(756,236)">
+    <!-- Trunk + young crown above 1.50 m -->
+    <rect x="-5" y="-154" width="10" height="154" fill="#7D5A3D" stroke="#4D3724" stroke-width="1.3"/>
+    <path d="M 0 -146 L -32 -166 M 0 -150 L 30 -168 M 0 -152 L 0 -174" stroke="#5A422C" stroke-width="3"/>
+    <ellipse cx="-24" cy="-164" rx="20" ry="12" fill="#4F7D57" opacity="0.9"/>
+    <ellipse cx="24" cy="-166" rx="20" ry="12" fill="#4F7D57" opacity="0.9"/>
+    <ellipse cx="0" cy="-172" rx="24" ry="13" fill="#5E8E64" opacity="0.9"/>
+  </g>
+
+  <!-- Rigid welded wire cylinder Ø 40 cm (x=722..790, y=94..236) -->
+  <rect x="722" y="94" width="68" height="142" rx="3" fill="url(#wire-mesh)" stroke="#3B5F7A" stroke-width="2.2"/>
+  <!-- Fine anti-rabbit sleeve at bottom 0.60 m (y=180..236) -->
+  <rect x="728" y="180" width="56" height="56" fill="#B67A22" opacity="0.22" stroke="#B67A22" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <!-- 2 external acacia stakes bracing the corset -->
+  <rect x="712" y="90" width="10" height="176" rx="2" fill="#A68258" stroke="#4D3724" stroke-width="1.4"/>
+  <rect x="790" y="90" width="10" height="176" rx="2" fill="#A68258" stroke="#4D3724" stroke-width="1.4"/>
+
+  <!-- Width dimension Ø 35-45 cm -->
+  <line x1="722" y1="254" x2="790" y2="254" stroke="#FAF7F0" stroke-width="1.5"/>
+  <text x="756" y="268" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FAF7F0">Ø 35–45 cm · 2–3 piquets</text>
+
+  <!-- Roe deer head stopped outside corset -->
+  <g transform="translate(856,144)">
+    <path d="M 30 92 L 22 44 C 14 26, 2 14, -18 8 L -34 14 L -32 22 L -14 24 C -4 34, 4 54, 8 92 Z" fill="#B88E63" stroke="#5A422C" stroke-width="1.5"/>
+    <!-- Antlers (frottis danger) -->
+    <path d="M -8 6 L -12 -14 M -10 -5 L -2 -10 M -2 6 L 4 -12" fill="none" stroke="#5A422C" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-16" cy="14" r="2" fill="#2D241C"/>
+    <!-- Blocked sign -->
+    <circle cx="-44" cy="16" r="9" fill="#A63F2B"/>
+    <text x="-44" y="20" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF">✗</text>
+  </g>
+
+  <!-- Right spec cards inside Panel 2 -->
+  <rect x="928" y="54" width="184" height="104" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.3"/>
+  <text x="1020" y="73" text-anchor="middle" class="serif" font-size="12.8" font-weight="700" fill="#26482B">Corset soudé rigide</text>
+  <text x="1020" y="90" text-anchor="middle" class="sans" font-size="10.6" fill="#2D241C">H = <tspan font-weight="700">1,50 m</tspan> (1,80 m cerf)</text>
+  <text x="1020" y="106" text-anchor="middle" class="sans" font-size="10.6" fill="#2D241C">Fil ≥ 1,8–2 mm · 50×50</text>
+  <text x="1020" y="122" text-anchor="middle" class="sans" font-size="10.4" fill="#2F5938">Maintenu 5 à 8 ans</text>
+  <text x="1020" y="138" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#7D2919">✗ Gaines souples = cassées</text>
+  <text x="1020" y="151" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">par frottis de bois (mars–juil.)</text>
+
+  <rect x="928" y="168" width="184" height="104" rx="8" fill="#FAF0D9" stroke="#B67A22" stroke-width="1.2"/>
+  <text x="1020" y="186" text-anchor="middle" class="serif" font-size="12.5" font-weight="700" fill="#7A4F10">Diagnostic des coupes</text>
+  <text x="1020" y="204" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#2D241C">• Chevreuil : coupe</text>
+  <text x="1020" y="218" text-anchor="middle" class="sans" font-size="10.4" fill="#7D2919">pincée / effilochée</text>
+  <text x="1020" y="236" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#2D241C">• Lapin / Lièvre : biseau</text>
+  <text x="1020" y="250" text-anchor="middle" class="sans" font-size="10.4" fill="#25435A">net à 45° (sécateur) · ≤ 60 cm</text>
+  <text x="1020" y="264" text-anchor="middle" class="sans" font-size="9.8" fill="#5D4F42">Grillage ≤ 25 mm + retour L 20 cm</text>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 3 (BOTTOM-LEFT): TUMULUS CAMPAGNOL EXCENTRÉ VS TAUPINIÈRE CONIQUE -->
+  <!-- ======================================================================= -->
+  <rect x="14" y="300" width="548" height="272" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="32" y="323" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">3. Diagnostic souterrain : campagnol terrestre ≠ taupe</text>
+
+  <!-- Left cutaway: Campagnol terrestre (Arvicola amphibius) -->
+  <rect x="28" y="336" width="254" height="222" rx="8" fill="#FDF2EE" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="155" y="354" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7D2919">Campagnol (Arvicola amphibius)</text>
+  <!-- Soil cutaway -->
+  <rect x="34" y="424" width="242" height="94" rx="4" fill="url(#soil-cut)"/>
+  <line x1="34" y1="424" x2="276" y2="424" stroke="#3D5931" stroke-width="2.2"/>
+  <!-- Flat, low, OFF-CENTER mound with grass wisps -->
+  <path d="M 60 424 Q 98 402 150 412 Q 168 416 176 424 Z" fill="#8C6A48" stroke="#4D3724" stroke-width="1.4"/>
+  <!-- Grass wisps mixed in mound -->
+  <path d="M 86 410 L 82 400 M 112 408 L 116 398 M 136 412 L 142 402" stroke="#4F7D57" stroke-width="1.6"/>
+  <!-- OBLIQUE tunnel emerging off-center -->
+  <path d="M 150 418 C 166 436, 178 462, 166 482 C 148 492, 92 490, 56 484" fill="none" stroke="#3D2B1C" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 150 418 C 166 436, 178 462, 166 482 C 148 492, 92 490, 56 484" fill="none" stroke="#5A422C" stroke-width="10" stroke-linecap="round"/>
+  <!-- Gnawed root carved to a PENCIL POINT on right -->
+  <g transform="translate(232,424)">
+    <rect x="-5" y="-44" width="10" height="44" fill="#6E4E34"/>
+    <path d="M -5 0 L -5 36 L 0 54 L 5 36 L 5 0 Z" fill="#D8B37C" stroke="#7D2919" stroke-width="1.5"/>
+    <text x="0" y="72" text-anchor="middle" class="sans" font-size="9.6" font-weight="700" fill="#FAF7F0">Pointe crayon !</text>
+  </g>
+  <text x="114" y="392" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#7D2919">Tumulus aplati EXCENTRÉ</text>
+  <text x="114" y="472" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#FAF7F0">Galerie oblique Ø 5–8 cm</text>
+  <text x="155" y="534" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#7D2919">Maille ≤ 13 mm · Topcat/Putange · Rapaces</text>
+  <text x="155" y="549" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#A63F2B">✗ ZÉRO anticoagulant (tue chouettes/buses !)</text>
+
+  <!-- Right cutaway: Taupe (Talpa europaea) -->
+  <rect x="294" y="336" width="254" height="222" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="421" y="354" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#26482B">Taupe (Talpa europaea) · ALLIÉE</text>
+  <!-- Soil cutaway -->
+  <rect x="300" y="424" width="242" height="94" rx="4" fill="url(#soil-cut)"/>
+  <line x1="300" y1="424" x2="542" y2="424" stroke="#3D5931" stroke-width="2.2"/>
+  <!-- High symmetrical CONICAL CENTERED molehill of pure fine earth -->
+  <path d="M 374 424 Q 402 384 421 380 Q 440 384 468 424 Z" fill="#755538" stroke="#4D3724" stroke-width="1.5"/>
+  <!-- VERTICAL chimney directly centered underneath -->
+  <path d="M 421 416 L 421 486 M 332 486 L 512 486" fill="none" stroke="#3D2B1C" stroke-width="13" stroke-linecap="round"/>
+  <path d="M 421 416 L 421 486 M 332 486 L 512 486" fill="none" stroke="#5A422C" stroke-width="9" stroke-linecap="round"/>
+  <!-- Intact roots untouched -->
+  <g transform="translate(342,424)">
+    <path d="M 0 0 L 0 38 M 0 12 L -12 28 M 0 14 L 12 28" stroke="#E6D2B8" stroke-width="1.8"/>
+    <path d="M 0 0 L -8 -24 M 0 0 L 8 -24" stroke="#2F5938" stroke-width="2.5"/>
+  </g>
+  <text x="421" y="373" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#26482B">Taupinière CONIQUE CENTRÉE</text>
+  <text x="468" y="458" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#FAF7F0">Cheminée verticale</text>
+  <text x="421" y="534" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#26482B">✓ Insectivore stricte (vers blancs, taupins)</text>
+  <text x="421" y="549" text-anchor="middle" class="sans" font-size="10.2" fill="#2F5938">Zéro racine mangée · terre fine à semis !</text>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL 4 (BOTTOM-RIGHT): FILET TENDU SANS POCHE VS FILET LÂCHE MORTEL    -->
+  <!-- ======================================================================= -->
+  <rect x="578" y="300" width="548" height="272" rx="11" fill="#FFFDF8" stroke="#D5CAB7" stroke-width="1.5"/>
+  <text x="596" y="323" class="serif" font-size="15.5" font-weight="700" fill="#2D241C">4. Filets anti-oiseaux : tendu sans poche (sécurité faune)</text>
+
+  <!-- Left: CONFORME taut drum-tight net -->
+  <rect x="594" y="336" width="254" height="222" rx="8" fill="#EDF3EC" stroke="#2F5938" stroke-width="1.4"/>
+  <text x="721" y="355" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#26482B">✓ TENDU comme un tambour</text>
+  <text x="721" y="376" text-anchor="middle" class="sans" font-size="10.6" font-weight="700" fill="#26482B">Maille ≤ 15–20 mm tendue</text>
+  <text x="721" y="391" text-anchor="middle" class="sans" font-size="10.2" fill="#2F5938">Arceaux rigides · zéro pli</text>
+
+  <!-- Ground + crops inside -->
+  <rect x="606" y="486" width="230" height="24" rx="3" fill="url(#soil-cut)"/>
+  <g fill="#4F7D57" stroke="#26482B" stroke-width="1.1">
+    <ellipse cx="678" cy="474" rx="18" ry="12"/><ellipse cx="721" cy="474" rx="18" ry="12"/><ellipse cx="764" cy="474" rx="18" ry="12"/>
+  </g>
+  <!-- Rigid arch + taut net pinned under wooden battens -->
+  <path d="M 632 486 C 632 394, 810 394, 810 486" fill="url(#bird-net)" stroke="#2F5938" stroke-width="3"/>
+  <!-- Wooden battens (tasseaux) pinning net flush -->
+  <rect x="614" y="478" width="26" height="8" rx="2" fill="#9A7248" stroke="#4D3724" stroke-width="1.2"/>
+  <rect x="802" y="478" width="26" height="8" rx="2" fill="#9A7248" stroke="#4D3724" stroke-width="1.2"/>
+  <text x="721" y="528" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#26482B">Bords plaqués sous tasseaux</text>
+  <text x="721" y="544" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">Hérissons &amp; passereaux passent sains</text>
+
+  <!-- Right: PIÈGE MORTEL sagging net -->
+  <rect x="860" y="336" width="252" height="222" rx="8" fill="#FDF2EE" stroke="#A63F2B" stroke-width="1.4"/>
+  <text x="986" y="355" text-anchor="middle" class="serif" font-size="13" font-weight="700" fill="#7D2919">✗ FILET LÂCHE = piège mortel</text>
+
+  <!-- Ground + crops -->
+  <rect x="872" y="486" width="228" height="24" rx="3" fill="url(#soil-cut)"/>
+  <g fill="#4F7D57" stroke="#26482B" stroke-width="1.1">
+    <ellipse cx="944" cy="474" rx="16" ry="11"/><ellipse cx="986" cy="474" rx="16" ry="11"/><ellipse cx="1028" cy="474" rx="16" ry="11"/>
+  </g>
+  <!-- Sagging floppy net trailing on the ground forming deadly pocket -->
+  <path d="M 880 484 Q 896 474 912 486 Q 926 420 960 442 Q 986 456 1014 434 Q 1044 416 1054 486 Q 1076 472 1094 486"
+        fill="none" stroke="#A63F2B" stroke-width="3" stroke-dasharray="5 2"/>
+  <!-- Red danger highlight on pooling pocket -->
+  <ellipse cx="898" cy="480" rx="22" ry="11" fill="#A63F2B" opacity="0.24" stroke="#A63F2B" stroke-width="1.5"/>
+  <!-- Stylized hedgehog trapped warning icon -->
+  <ellipse cx="898" cy="481" rx="10" ry="6.5" fill="#5A422C"/>
+  <text x="902" y="462" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#7D2919">⚠ Poche au sol !</text>
+
+  <text x="986" y="410" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#7D2919">Étrangle hérissons,</text>
+  <text x="986" y="424" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#7D2919">couleuvres &amp; oiseaux !</text>
+  <text x="986" y="528" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#7D2919">Espèces protégées (Art. L.411-1)</text>
+  <text x="986" y="544" text-anchor="middle" class="sans" font-size="10.2" fill="#5D4F42">Ronde hebdo · semis pois/fèves en godets</text>
+</svg>
+</body>
+</html>

@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "panier-graines",
   exerciseId: "panier-graines",
-  kicker: "Atelier semences • Chapitre 10.1",
+  kicker: "Atelier semences • Chapitre 12.1",
   heading: "5 décisions variétales & tests germinatifs",
   tablistLabel: "Choisir un scénario de semences",
   tabPrefix: "Cas",

@@ -99,7 +99,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Configurateur semencier • Chapitre 15.2</p>
+          <p class="lab-kicker">Configurateur semencier • Chapitre 12.3</p>
           <h3>Isolement, population minimale &amp; protocole par espèce (${visited.size}/${SPECIES.length} consultée${visited.size > 1 ? "s" : ""})</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">

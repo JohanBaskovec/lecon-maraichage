@@ -1,4 +1,4 @@
-Chaque année en France, des micro-fermes techniquement brillantes — légumes somptueux, clientèle fidèle, chiffre d'affaires honorable — mettent la clé sous la porte au mois d'avril ou s'épuisent en trois ans sans jamais dégager de revenu décent. La cause est rarement agronomique : elle est presque toujours **financière et sociale**. Confondre chiffre d'affaires et salaire, engloutir toute son épargne dans le matériel avant le creux de trésorerie printanier, compter sur la PAC sur un demi-hectare, ou négliger la protection sociale MSA et la retraite agricole constituent les angles morts les plus coûteux de l'installation. Dans le prolongement de l'économie d'installation ([Ch. 21.5](/cours/installer-microferme-economie)), des statuts ([Ch. 22.2](/cours/statuts-agricoles-msa-fiscalite-bio)) et du calcul du prix de revient ([Ch. 22.3](/cours/prix-vente-directe-etiquetage-haccp)), ce chapitre vous donne un vrai **tableau de bord de pilotage paysan**.
+Chaque année en France, des micro-fermes techniquement brillantes — légumes somptueux, clientèle fidèle, chiffre d'affaires honorable — mettent la clé sous la porte au mois d'avril ou s'épuisent en trois ans sans jamais dégager de revenu décent. La cause est rarement agronomique : elle est presque toujours **financière et sociale**. Confondre chiffre d'affaires et salaire, engloutir toute son épargne dans le matériel avant le creux de trésorerie printanier, compter sur la PAC sur un demi-hectare, ou négliger la protection sociale MSA et la retraite agricole constituent les angles morts les plus coûteux de l'installation. Dans le prolongement de l'économie d'installation ([Ch. 26.3](/cours/installer-microferme-economie)), des statuts ([Ch. 26.4](/cours/statuts-agricoles-msa-fiscalite-bio)) et du calcul du prix de revient ([Ch. 26.5](/cours/prix-vente-directe-etiquetage-haccp)), ce chapitre vous donne un vrai **tableau de bord de pilotage paysan**.
 
 {{figure:tresorerie-bfr-comptabilite-ferme.webp|Planche 1 — Bureau paysan de gestion : cahier de trésorerie mensuelle, factures de semences, calendrier de récoltes et calcul de marge horaire|Bureau paysan de gestion avec cahier de trésorerie mensuelle, factures de semences, calendrier de récoltes et calcul de marge horaire}}
 
@@ -74,7 +74,7 @@ Pour couvrir 10 400 € de charges fixes + 7 200 € de MSA + 5 250 € d'annuit
 
 ## 3. Micro-BA ou comptabilité au réel ? Piloter avec une AGC
 
-En **bénéfices agricoles (BA)** ([Ch. 22.2](/cours/statuts-agricoles-msa-fiscalite-bio)), comparez les deux régimes avant de choisir :
+En **bénéfices agricoles (BA)** ([Ch. 26.4](/cours/statuts-agricoles-msa-fiscalite-bio)), comparez les deux régimes avant de choisir :
 
 | Critère | Micro-BA | Réel simplifié (BA réel) |
 | --- | --- | --- |
@@ -118,7 +118,7 @@ En agriculture, **votre corps est le premier capital de la ferme**. Ignorer la m
 
 ### Cotisations MSA et « mur de l'année 3 »
 
-Affilié comme **chef d'exploitation** (≥ 1 SMA ou ≥ 1 200 h/an, [Ch. 22.2](/cours/statuts-agricoles-msa-fiscalite-bio)), vous cotisez sur vos revenus agricoles (moyenne triennale ou option N−1) : maladie (AMEXA), vieillesse (AVI/AVA et RCO), accidents du travail (ATEXA, forfait de ~450–550 €/an), CSG/CRDS (~9,7 %) et formation professionnelle (VIVEA). Durant les deux premières années, les appels sont calculés sur un **forfait provisoire bas** (encore réduit par l'**exonération JA dégressive sur 5 ans** : 65 %, 55 %, 35 %, 25 %, 15 % hors CSG/ATEXA). En année 3, lorsque le vrai bénéfice tombe, la MSA appelle à la fois **l'année courante ET la régularisation des années 1 et 2** : sans provision mensuelle de 20 à 25 %, la facture peut frôler 8 000 à 10 000 € d'un coup !
+Affilié comme **chef d'exploitation** (≥ 1 SMA ou ≥ 1 200 h/an, [Ch. 26.4](/cours/statuts-agricoles-msa-fiscalite-bio)), vous cotisez sur vos revenus agricoles (moyenne triennale ou option N−1) : maladie (AMEXA), vieillesse (AVI/AVA et RCO), accidents du travail (ATEXA, forfait de ~450–550 €/an), CSG/CRDS (~9,7 %) et formation professionnelle (VIVEA). Durant les deux premières années, les appels sont calculés sur un **forfait provisoire bas** (encore réduit par l'**exonération JA dégressive sur 5 ans** : 65 %, 55 %, 35 %, 25 %, 15 % hors CSG/ATEXA). En année 3, lorsque le vrai bénéfice tombe, la MSA appelle à la fois **l'année courante ET la régularisation des années 1 et 2** : sans provision mensuelle de 20 à 25 %, la facture peut frôler 8 000 à 10 000 € d'un coup !
 
 ### Accident du travail (ATEXA), maladie (AMEXA) et prévoyance vitale
 
@@ -135,7 +135,7 @@ La pension d'un chef d'exploitation repose sur deux étages :
 1. **Retraite de base MSA** : part forfaitaire (proportionnelle aux trimestres validés sur 172 pour le taux plein) et part proportionnelle en points (basculant progressivement vers le calcul sur les **25 meilleures années** depuis 2026, aligné sur le régime général).
 2. **Retraite complémentaire obligatoire (RCO)** en points (minimum 100 points/an au seuil minimal), complétée pour une carrière complète à taux plein par les mécanismes de revalorisation visant un plancher proche de **85 % du SMIC net agricole**.
 
-**Évitez deux pièges majeurs** : ne stagnez jamais en **cotisant solidaire** (vous cotisez à hauteur de ~16–20 % sans valider **aucun trimestre de retraite ni ouvrir droit aux indemnités journalières maladie**, [Ch. 22.2](/cours/statuts-agricoles-msa-fiscalite-bio)) et n'écrasez pas artificiellement votre bénéfice à 0 € pendant vingt ans — un revenu honnête déclaré protège vos points de retraite et votre capacité d'emprunt (que vous pouvez compléter au réel par un **PER agricole** déductible).
+**Évitez deux pièges majeurs** : ne stagnez jamais en **cotisant solidaire** (vous cotisez à hauteur de ~16–20 % sans valider **aucun trimestre de retraite ni ouvrir droit aux indemnités journalières maladie**, [Ch. 26.4](/cours/statuts-agricoles-msa-fiscalite-bio)) et n'écrasez pas artificiellement votre bénéfice à 0 € pendant vingt ans — un revenu honnête déclaré protège vos points de retraite et votre capacité d'emprunt (que vous pouvez compléter au réel par un **PER agricole** déductible).
 
 :::retenir Les 5 réflexes financiers d'une ferme durable
 1. **Sanctuarisez votre BFR** : gardez **8 000 à 12 000 € liquides** au 1ᵉʳ janvier et lissez vos rentrées via l'AMAP (25–50 % du CA) et les légumes de garde.

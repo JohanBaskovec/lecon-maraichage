@@ -173,7 +173,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Sécurité mycologique • Chapitre 27.5</p>
+          <p class="lab-kicker">Sécurité mycologique • Chapitre 29.2</p>
           <h3>Dépister les sosies mortels et appliquer les règles vitales de cueillette</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">

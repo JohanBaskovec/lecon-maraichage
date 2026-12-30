@@ -1,4 +1,4 @@
-title = "Contrôle du chapitre 24.4 — Hydrologie régénérative, mare naturelle & captage de source"
+title = "Contrôle du chapitre 19.4 — Hydrologie régénérative, mare naturelle & captage de source"
 intro = "Cinq questions essentielles pour infiltrer l'eau sans risque géotechnique, bâtir une mare vivante sans moustiques et capter proprement une source."
 
 [[questions]]
@@ -47,7 +47,7 @@ id = "for4-q4"
 kind = "boolean"
 prompt = "Vrai ou Faux : L'eau limpide et fraîche qui sort directement d'un captage de source gravitaire en campagne est automatiquement potable sans analyse ni traitement."
 answer = false
-explanation = "Faux ! Même parfaitement claire, une source peu profonde peut être contaminée par des bactéries fécales (E. coli), des parasites (Cryptosporidium, Giardia) ou des nitrates agricoles : analyse et traitement adapté sont indispensables avant consommation (Ch. 26.4)."
+explanation = "Faux ! Même parfaitement claire, une source peu profonde peut être contaminée par des bactéries fécales (E. coli), des parasites (Cryptosporidium, Giardia) ou des nitrates agricoles : analyse et traitement adapté sont indispensables avant consommation (Ch. 31.1)."
 
 [[questions]]
 id = "for4-q5"

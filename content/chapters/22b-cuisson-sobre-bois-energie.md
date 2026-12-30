@@ -21,7 +21,7 @@ En cuisine traditionnelle, nous gaspillons une énergie considérable à mainten
 
 ### Le four à pain en terre-paille : inertie et rayonnement infrarouge
 
-Complément idéal en autonomie villageoise ou familiale, le **four à pain en terre-paille** stocke la chaleur d'une flambée vive dans la masse de sa voûte en argile-sable (isolée par un manteau terre-paille), puis cuit **à chaleur tombante par rayonnement infrarouge** après retrait des braises : pizzas et pains vers 230–250 °C, plats mijotés vers 160 °C, puis séchage de fruits et légumes vers 60–70 °C *(principes de la bauge et de la terre-paille présentés au [Ch. 28.4](/cours/terre-crue-poterie-pierre-colles))*.
+Complément idéal en autonomie villageoise ou familiale, le **four à pain en terre-paille** stocke la chaleur d'une flambée vive dans la masse de sa voûte en argile-sable (isolée par un manteau terre-paille), puis cuit **à chaleur tombante par rayonnement infrarouge** après retrait des braises : pizzas et pains vers 230–250 °C, plats mijotés vers 160 °C, puis séchage de fruits et légumes vers 60–70 °C *(principes de la bauge et de la terre-paille présentés au [Ch. 30.6](/cours/terre-crue-poterie-pierre-colles))*.
 
 ## 2. Bois de chauffage : pourquoi le bois humide divise la chaleur par deux
 
@@ -51,7 +51,7 @@ Pourquoi perd-on près de la moitié de l'énergie ? D'abord parce qu'un kilogra
 Produire du charbon de bois — ou du **biochar** pour le potager — repose sur une **pyrolyse à 450–650 °C en quasi-absence de dioxygène O₂** : on chasse l'eau et les composés volatils du bois sans laisser le squelette carboné se transformer en cendre.
 
 - **La fosse conique Kon-Tiki** : plutôt qu'une meule fumeuse, creusez un simple cône en terre (ou utilisez un cône métallique en tôle) d'environ 1 à 1,5 m de diamètre pour 60–80 cm de profondeur. Allumez un petit feu vif de bois sec au fond, puis ajoutez de fines couches de rameaux et de bûchettes sèches dès que la couche précédente commence à blanchir légèrement de cendre. La géométrie conique crée un **vortex de flammes au sommet** qui brûle presque toutes les fumées et consomme tout l'O₂ entrant, protégeant la couche de charbon qui s'accumule dessous. Dès la dernière charge pyrolysée (fin des flammes jaunes), **éteignez immédiatement à l'eau** (ou en étouffant sous une couche de terre humide) : un arrosage rapide fissure la microporosité du charbon et stoppe sa combustion en cendres.
-- **Trois débouchés concrets** : combustible à haute température pour la **forge** *(voir [Ch. 28.2](/cours/bois-vert-outils-manches-forge))*, média de filtration d'eau, et **amendement du sol (biochar)** capable de stocker du carbone stable pendant des siècles tout en hébergeant eau et micro-organismes.
+- **Trois débouchés concrets** : combustible à haute température pour la **forge** *(voir [Ch. 30.2](/cours/bois-vert-outils-manches-forge))*, média de filtration d'eau, et **amendement du sol (biochar)** capable de stocker du carbone stable pendant des siècles tout en hébergeant eau et micro-organismes.
 
 :::attention Règle agronomique cruciale : ne jamais incorporer de biochar brut au potager !
 Fraîchement éteint, le biochar présente une surface microporeuse vierge à forte capacité d'adsorption : enfoui tel quel sur une planche de légumes, il **capte d'abord les nitrates et minéraux disponibles**, provoquant une **faim d'azote** qui freine vos cultures la première année ! **Chargez toujours votre biochar avant épandage** : concassez-le en grains de 2 à 10 mm, puis incorporez-le à **5–10 % dans un compost actif** pendant quelques semaines, ou faites-le tremper 1 à 2 semaines dans de l'**urine diluée** ou un **purin d'ortie ou de consoude** bien aéré.
@@ -63,7 +63,7 @@ Le **Zeer pot** (ou réfrigérateur du désert) associe deux pots en **terre cui
 
 **Honnêteté physique indispensable** : la performance d'un Zeer pot dépend entièrement de l'**humidité relative (HR) de l'air ambiant** :
 - Par **air chaud et sec (< 35–40 % HR)** avec une bonne ventilation à l'ombre (été méditerranéen, régions arides), l'évaporation est intense et le gain atteint réellement **−8 à −12 °C** par rapport à l'air extérieur (de quoi conserver tomates, courgettes et légumes-feuilles plusieurs jours sans électricité).
-- Par **air humide (> 70 % HR)** — climat océanique pluvieux, orageux ou local fermé sans courant d'air —, l'air est déjà presque saturé de vapeur d'eau : l'évaporation s'arrête et le refroidissement chute à **1 ou 2 °C**, avec un fort risque de moisissures ! Dans les climats humides ou tempérés frais, préférez l'inertie du sol d'un **caveau enterré** ([Ch. 23.1](/cours/autoconstruction-abris-chambre-froide)).
+- Par **air humide (> 70 % HR)** — climat océanique pluvieux, orageux ou local fermé sans courant d'air —, l'air est déjà presque saturé de vapeur d'eau : l'évaporation s'arrête et le refroidissement chute à **1 ou 2 °C**, avec un fort risque de moisissures ! Dans les climats humides ou tempérés frais, préférez l'inertie du sol d'un **caveau enterré** ([Ch. 25.2](/cours/autoconstruction-abris-chambre-froide)).
 
 ## 5. Petit kit solaire 12 V autonome : bases électriques et sécurité
 

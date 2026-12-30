@@ -45,6 +45,18 @@ label = "Sol, compost & déséquilibres"
 icon = "🪱"
 summary = "Compost malodorant anaérobie, faim d'azote sous BRF, croûte de battance, semelle de labour hydromorphe et blocage calcaire."
 
+[[categories]]
+id = "conserves-fermentations"
+label = "Conserves, fermentations & laiterie"
+icon = "🫙"
+summary = "Bocal bombé (risque botulisme), voile blanc en lactofermentation, levain bloqué, fromage gonflé ou amer, confiture liquide, fruits séchés humides et cidre piqué."
+
+[[categories]]
+id = "habitat-energie-eau"
+label = "Habitat, eau, poêle & énergie"
+icon = "🏠"
+summary = "Salpêtre et remontées capillaires, bistre et poêle qui refoule, surpresseur en cycles courts, phytoépuration colmatée, batterie LiFePO₄ coupée, condensation toiture et chute solaire."
+
 # ---------- VERGER & PETITS FRUITS (9 fiches) ----------
 
 # ---------- FEUILLES ----------
@@ -225,7 +237,7 @@ cause = "Humidité stagnante, fruits posés directement sur la terre mouillée o
 action_now = "Retirez délicatement les fruits et feuilles moisis (sans secouer les spores), aérez les touffes et glissez de la paille sèche sous les grappes."
 prevention = "Paillage propre sous les fraisiers, arrosage matinal strictement au pied et aération généreuse sous tunnel/châssis."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[cases]]
 id = "coulure-fleurs"
@@ -273,7 +285,7 @@ cause = "Croisement involontaire par les abeilles avec une coloquinte ornemental
 action_now = "La cucurbitacine N'EST PAS détruite par la cuisson ! Ne consommez JAMAIS un fruit de Cucurbitacée au goût amer (risque d'intoxication digestive sérieuse). Jetez le fruit et arrachez le plant."
 prevention = "Achetez des graines certifiées pour les courges et courgettes ; réservez vos graines maison aux autogames (tomates, haricots, pois, laitues)."
 chapter_slug = "quatre-saisons-et-graines"
-chapter_number = "8.2"
+chapter_number = "8.3"
 
 # ---------- JEUNES PLANTS, RACINES & SEMIS ----------
 
@@ -371,7 +383,7 @@ cause = "Contrairement à la taupe (insectivore utile !), le campagnol est herbi
 action_now = "Repérez les galeries actives (trous ronds sans monticule ou petits tumulus aplatis avec herbes) et utilisez un piégeage mécanique ciblé (type Topcat/pince) sans aucun poison."
 prevention = "Installez des perchoirs à rapaces (buse, crécerelle), favorisez les prédateurs (renards, belettes) et le piégeage mécanique précoce, et posez un grillage galvanisé enterré (maille ≤ 13 mm) sous les bacs ou autour des jeunes fruitiers et cultures sensibles."
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 
 # ---------- ANIMAUX & INSECTES ----------
 
@@ -469,7 +481,7 @@ cause = "Impact mécanique de grêlons sur les limbes tendres et les apex."
 action_now = "Attendez 24–48 h que le soleil sèche les plaies, coupez proprement les tiges nettement brisées (en gardant les feuilles trouées encore vertes), n'apportez aucun engrais azoté et ressemez vite des cycles courts sur les vides."
 prevention = "Les filets anti-insectes (0,8 mm) ou filets d'ombrage posés sur arceaux amortissent très efficacement les petits et moyens grêlons."
 chapter_slug = "aleas-climatiques-resilience"
-chapter_number = "10.2"
+chapter_number = "14.1"
 
 [[cases]]
 id = "gelee-tardive-feuilles"
@@ -485,7 +497,7 @@ cause = "Gel extracellulaire déshydratant brutalement les cellules (et gel intr
 action_now = "N'arrachez rien tout de suite ! Ombrez les plants pendant la matinée pour éviter un dégel trop brutal au soleil et patientez 5 à 7 jours : beaucoup de plants repartent des bourgeons bas."
 prevention = "Double voile P17 tendu sur arceaux dès 18 h la veille (sans toucher les feuilles), bords bien lestés au sol, et respect de la date locale de fin des gelées."
 chapter_slug = "aleas-climatiques-resilience"
-chapter_number = "10.2"
+chapter_number = "14.1"
 
 [[cases]]
 id = "oiseaux-semis"
@@ -501,7 +513,7 @@ cause = "Les merles cherchent des vers sous le paillis frais et les pigeons/moin
 action_now = "Posez immédiatement un filet léger à mailles serrées (≤ 15 mm ou filet 0,8 mm) bien tendu sur arceaux jusqu'à ce que les plants atteignent 15 cm."
 prevention = "Protégez systématiquement les semis de pois dès le jour du semis et réservez un petit abreuvoir ou tas de feuilles en bordure pour les merles, précieux alliés contre les larves le reste de l'année."
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 
 
 # ---------- CAS AVANCÉS (SOLS, SERRES, FAMILLES, HIVER, BACS) ----------
@@ -520,7 +532,7 @@ cause = "Protiste du sol favorisé par un sol acide (pH < 6,2), mal drainé et d
 action_now = "Arrachez et évacuez les plants malades hors du compost (ne jamais composter à froid !), brossez et lavez toute la terre collée aux outils loin des planches, puis désinfectez le métal parfaitement propre (eau de Javel à 1–2 % de chlore actif — soit Javel ménagère 2,6 % diluée au plus à 1:1 — pendant 15–20 min, ou vapeur ; l'alcool à 70 % est inefficace sur les spores de repos)."
 prevention = "Rotation longue de 7 à 10 ans sans aucune Brassicacée (ni radis, moutarde ni adventices de la famille), amendement calcaire broyé ou dolomie pour viser pH ≥ 7,2–7,4 sur parcelle atteinte, et planches surélevées bien drainées."
 chapter_slug = "maitrise-cucurbitacees-brassicacees"
-chapter_number = "13.3"
+chapter_number = "10.4"
 
 [[cases]]
 id = "carence-bore-brocoli"
@@ -536,7 +548,7 @@ cause = "Manque de disponibilité du bore lors d'à-coups de sécheresse, ou blo
 action_now = "Régularisez immédiatement l'arrosage sous paillis (le bore circule avec l'eau du sol) et récoltez les têtes déjà formées."
 prevention = "Maintenez un sol frais riche en humus stable (compost mûr diversifié ; calcaire broyé doux uniquement si pH nettement acide) et évitez tout surchaulage ou excès de cendre."
 chapter_slug = "maitrise-cucurbitacees-brassicacees"
-chapter_number = "13.3"
+chapter_number = "10.4"
 
 [[cases]]
 id = "cladosporiose-serre"
@@ -552,7 +564,7 @@ cause = "Hygrométrie confinée supérieure à 85 % sous tunnel mal ventilé ou 
 action_now = "Ouvrez immédiatement portes et ouvrants latéraux 24 h/24 dès que les nuits dépassent 13 °C, retirez doucement les feuilles basses très touchées et arrosez uniquement le matin au pied."
 prevention = "Ventilation matinale rigoureuse dès que l'air intérieur se réchauffe (hors gel), espacement aéré (60 cm), paillage sec et choix de variétés tolérantes sous serre."
 chapter_slug = "conduite-serre-froide"
-chapter_number = "14.2"
+chapter_number = "13.2"
 
 [[cases]]
 id = "salinisation-sol-serre"
@@ -568,7 +580,7 @@ cause = "En l'absence de pluie hivernale sous tunnel, l'évaporation fait remont
 action_now = "Pratiquez un grand lessivage hivernal lent à l'eau de pluie (100 à 150 L/m² en 4 à 6 passages lents, jusqu'à 200 L/m² si croûte marquée) entre deux cultures et stoppez tout apport d'engrais concentré."
 prevention = "Dosez sobrement le compost sous serre (0,5–1 cm/an en entretien, 1–2 cm max avant cultures exigeantes), semez un engrais vert « pompe à sels » en automne-hiver et découvrez ou lessivez le tunnel périodiquement."
 chapter_slug = "conduite-serre-froide"
-chapter_number = "14.2"
+chapter_number = "13.2"
 
 [[cases]]
 id = "rouille-poireau"
@@ -584,7 +596,7 @@ cause = "Humidité prolongée sur le feuillage (rosées d'automne, densité trop
 action_now = "Pas de panique : le fût blanc reste parfaitement comestible ! Coupez les feuilles extérieures les plus atteintes au sec et consommez les pieds touchés en priorité."
 prevention = "Respectez l'espacement (12–15 cm entre pieds), évitez tout excès d'azote, arrosez uniquement au pied le matin et privilégiez les variétés d'hiver rustiques (ex. Bleu de Solaize)."
 chapter_slug = "maitrise-racines-alliacees"
-chapter_number = "13.2"
+chapter_number = "10.2"
 
 [[cases]]
 id = "thermodormance-laitue"
@@ -600,7 +612,7 @@ cause = "Au-delà de 24–25 °C dans le sol, la graine de laitue entre volontai
 action_now = "Relancez votre semis en mini-mottes/godets à l'ombre fraîche (16–20 °C, garage lumineux ou côté Nord) pendant 72 h, ou placez les graines 24 h sur essuie-tout humide au réfrigérateur avant le semis du soir."
 prevention = "Utilisez des batavias et romaines d'été résistantes à la montaison (« Reine des Glaces », « Grenobloise ») et posez un voile d'ombrage temporaire jusqu'à la levée."
 chapter_slug = "maitrise-feuilles-legumineuses"
-chapter_number = "13.4"
+chapter_number = "10.6"
 
 [[cases]]
 id = "asphyxie-bac-balcon"
@@ -616,7 +628,7 @@ cause = "Trous de drainage bouchés ou absents, soucoupe laissée pleine d'eau s
 action_now = "Videz immédiatement la soucoupe, surélevez le bac sur des cales (2–3 cm), débouchez ou percez des trous Ø 15 mm et laissez ressuyer avant de reprendre des arrosages modérés."
 prevention = "Montez chaque bac avec cales, trous Ø 15 mm protégés par une simple grille fine ou un tesson (sans couche épaisse de billes d'argile qui crée une nappe perchée), et un substrat homogène bien drainant (50 % terreau fibreux, 30 % compost mûr, 20 % perlite légère sur balcon — la pouzzolane, plus lourde, reste réservée aux terrasses sur sol porteur)."
 chapter_slug = "potager-bacs-balcon-terrasse"
-chapter_number = "14.3"
+chapter_number = "8.4"
 
 [[cases]]
 id = "gel-feuillage-recolte"
@@ -632,7 +644,7 @@ cause = "Lorsque les feuilles rustiques sont gelées, la glace se forme dans les
 action_now = "Retirez proprement les feuilles noircies une fois la plante totalement dégelée en milieu de journée ; le cœur sain repartira."
 prevention = "Règle absolue en hiver : ne jamais toucher, marcher sur ni récolter un feuillage tant qu'il est gelé — toujours attendre le dégel complet naturel (11 h–14 h) !"
 chapter_slug = "maraichage-hiver-persephone"
-chapter_number = "14.1"
+chapter_number = "13.1"
 
 [[cases]]
 id = "sciarides-pepiniere"
@@ -648,7 +660,7 @@ cause = "Surface du terreau maintenue constamment détrempée par des arrosages 
 action_now = "Laissez sécher la croûte de surface, passez à la sub-irrigation (arrosage par le bas), saupoudrez 3 mm de sable fin sec ou vermiculite sur les godets, posez un piège jaune en intérieur et arrosez aux nématodes auxiliaires Steinernema feltiae en cas de forte attaque."
 prevention = "Sub-irrigation systématique, substrat bien drainé sans excès d'eau stagnante et couverture minérale sèche (vermiculite/sable) dès le semis."
 chapter_slug = "pepiniere-professionnelle-plants"
-chapter_number = "19.1"
+chapter_number = "11.2"
 
 [[cases]]
 id = "coup-de-soleil-tomates"
@@ -664,7 +676,7 @@ cause = "Effeuillage excessif exposant brutalement des fruits verts au rayonneme
 action_now = "Tendez une ombrière claire 30–40 % au-dessus de la planche, gardez le feuillage sain au-dessus des grappes et appliquez le matin une fine pellicule d'argile kaolinite blanche (40 g/L — portez un masque FFP2 lors de la pesée de la poudre) sur les fruits exposés."
 prevention = "Ne jamais effeuiller au-dessus des grappes en période chaude, installer une ombrière dès juin dans le Sud et pailler épais avec un paillis clair."
 chapter_slug = "maraichage-climat-chaud-sec"
-chapter_number = "18.2"
+chapter_number = "14.2"
 
 [[cases]]
 id = "adventices-vivaces-rhizomes"
@@ -680,7 +692,7 @@ cause = "Les fraises rotatives (motobineuse) découpent les rhizomes (chiendent,
 action_now = "Rangez définitivement la motobineuse ! Sur sol ressuyé, extrayez les rhizomes superficiels (chiendent, 0–15 cm) entiers à la fourche-bêche (séchage à mort sur dalle ou noyade 3 semaines, jamais au compost froid !) ; pour les racines traçantes profondes (liseron des champs, chardon), ne creusez pas en vain : épuisez-les en arrachant chaque repousse avant 4 feuilles, en coupant le chardon au stade bouton floral fermé, ou sous bâche opaque 4–6 mois en été."
 prevention = "Non-travail mécanique, couverts étouffants denses (sarrasin, courges), coupe du chardon au stade bouton floral fermé et hygiène stricte du compost."
 chapter_slug = "vaincre-adventices-vivaces"
-chapter_number = "20.3"
+chapter_number = "9.7"
 
 [[cases]]
 id = "asphyxie-sol-vess"
@@ -696,7 +708,7 @@ cause = "Piétinement sur terre humide, passages de motoculteur répétés créa
 action_now = "Arrêtez tout piétinement en traçant des planches permanentes légèrement surélevées (15 cm), décompactez doucement à la grelinette sur sol ressuyé et semez un engrais vert pivotant (radis fourrager + féverole) recouvert de 2 à 3 cm de compost mûr."
 prevention = "Ne jamais travailler un sol boueux, pailler en continu pour nourrir vers anéciques, racines et champignons mycorhiziens stabilisant les agrégats, et contrôler chaque printemps par un test bêche VESS."
 chapter_slug = "microbiologie-sol-test-vess"
-chapter_number = "20.2"
+chapter_number = "9.6"
 
 [[cases]]
 id = "cloque-pecher"
@@ -712,7 +724,7 @@ cause = "Champignon hivernant sous les écailles des bourgeons qui infecte les j
 action_now = "Inutile de pulvériser du cuivre sur feuilles déjà cloquées (phytotoxique sur pêcher en végétation !). Retirez manuellement les feuilles les plus atteintes si l'arbre est jeune, arrosez et nourrissez au compost pour soutenir la seconde pousse saine de juin."
 prevention = "Choisissez des variétés tolérantes (« Avalon Pride », « Amsden », « Pêche de vigne »), installez l'arbre en situation ventilée ou sous auvent de mur sud, et appliquez préventivement une pulvérisation de prêle ou — uniquement en dernier recours au strict stade bourgeon gonflé / pointe verte (avant ouverture) — un cuivre très faiblement dosé."
 chapter_slug = "sante-verger-bio-maladies-ravageurs"
-chapter_number = "16.5"
+chapter_number = "16.7"
 
 [[cases]]
 id = "tavelure-pommier-poirier"
@@ -728,7 +740,7 @@ cause = "Le champignon hiverne sur les feuilles mortes tombées au sol et projet
 action_now = "En saison, aucun traitement curatif n'efface les taches déjà apparues (un soufre mouillable bio ou bicarbonate de potassium commercial autorisé peut seulement freiner les contaminations secondaires avant pluie). Les fruits légèrement tavelés restent parfaitement comestibles (en jus, compotes ou épluchés)."
 prevention = "Prophylaxie décisive en automne : ramassez, broyez à la tondeuse ou passez un voile d'azote/compost sur les feuilles mortes tombées sous l'arbre pour accélérer leur digestion par les vers de terre (baisse de 80 % de l'inoculum !). Taillez en couronne aérée et plantez des variétés résistantes (« Topaz », « Ariane », « Florina », « Initial »)."
 chapter_slug = "sante-verger-bio-maladies-ravageurs"
-chapter_number = "16.5"
+chapter_number = "16.7"
 
 [[cases]]
 id = "moniliose-momies-verger"
@@ -744,7 +756,7 @@ cause = "Champignon opportuniste pénétrant par toute blessure de l'épiderme (
 action_now = "Retirez immédiatement et évacuez (hors du compost froid) tout fruit touché ou momifié, ainsi que les petits rameaux desséchés en coupant 10 cm dans le bois sain et en désinfectant le sécateur à l'alcool à 70°."
 prevention = "Éclaircissez impérativement les fruits en juin (jamais deux fruits qui se touchent !), aérez la ramure par la taille et effectuez une inspection hivernale systématique pour décrocher 100 % des momies avant février."
 chapter_slug = "sante-verger-bio-maladies-ravageurs"
-chapter_number = "16.5"
+chapter_number = "16.7"
 
 [[cases]]
 id = "chancre-europeen-bacterien"
@@ -760,7 +772,7 @@ cause = "Entrée par plaies de taille mal placées, cicatrices foliaires à la c
 action_now = "Sur jeune rameau : supprimez toute la branche atteinte 15–20 cm sous la lésion par temps sec. Sur grosse charpentière : curetez proprement les bords nécrosés jusqu'au bois vert sain avec un couteau désinfecté à l'alcool, sans appliquer de mastic étanche humide (laissez sécher à l'air ou passez une fine argile/lait de chaux)."
 prevention = "Plantez en sol bien drainé (butte si argile froide), taillez les fruitiers à noyau uniquement en été/fin de récolte par temps sec (jamais en hiver pluvieux !), désinfectez les outils entre arbres et évitez les grosses coupes > 5 cm."
 chapter_slug = "sante-verger-bio-maladies-ravageurs"
-chapter_number = "16.5"
+chapter_number = "16.7"
 
 [[cases]]
 id = "rouille-grillagee-poirier"
@@ -776,7 +788,7 @@ cause = "Champignon à cycle obligatoirement alterné entre deux hôtes : les sp
 action_now = "Une attaque modérée (< 30 % des feuilles) reste surtout esthétique et n'empêche pas la récolte ; évitez de paniquer. Retirez les feuilles très atteintes sur un jeune arbre et soutenez sa vigueur (paillis + arrosage raisonné)."
 prevention = "Ne plantez jamais de genévrier ornemental (sabine) à proximité d'un verger (le genévrier commun sauvage Juniperus communis est très peu concerné). Privilégiez une conduite aérée et des décoctions préventives de prêle en avril–mai lors de la période de vol des spores."
 chapter_slug = "sante-verger-bio-maladies-ravageurs"
-chapter_number = "16.5"
+chapter_number = "16.7"
 
 [[cases]]
 id = "carpocapse-pomme-poire"
@@ -792,7 +804,7 @@ cause = "Petit papillon crépusculaire pondant dès que la température du soir 
 action_now = "Ramassez chaque semaine tous les fruits tombés véreux (ne les laissez pas au sol ni au compost froid : donnez-les aux poules ou transformez-les) afin que la chenille ne quitte pas le fruit pour boucler la génération suivante."
 prevention = "Combinez 4 leviers bio : bandes de carton ondulé autour du tronc de juin à octobre (brûler ou détruire les cocons cachés dedans en novembre), nichoirs à mésanges et chauves-souris, filets Alt'Carpo sur formes basses, et, en cas de forte pression, le virus de la granulose (CpGV) ou les nématodes Steinernema carpocapsae sur le tronc en automne."
 chapter_slug = "sante-verger-bio-maladies-ravageurs"
-chapter_number = "16.5"
+chapter_number = "16.7"
 
 [[cases]]
 id = "puceron-lanigere-pommier"
@@ -808,7 +820,7 @@ cause = "Puceron brun-pourpre sécrétant une cire blanche protectrice qui colon
 action_now = "Sur petits arbres, brossez énergiquement les colonies au pinceau raide imbibé d'eau + savon noir (3–5 %) ou d'alcool ménager dilué à 50 % pour dissoudre le bouclier cireux et écraser les colonies."
 prevention = "Favorisez ses deux redoutables ennemis naturels : le perce-oreille (posez des pots de terre cuite retournés et remplis de paille dans la ramure !) et la micro-guêpe parasitoïde Aphelinus mali ; évitez les excès d'azote qui produisent trop de gourmands tendres."
 chapter_slug = "sante-verger-bio-maladies-ravageurs"
-chapter_number = "16.5"
+chapter_number = "16.7"
 
 [[cases]]
 id = "mouche-cerise-suzukii"
@@ -824,7 +836,7 @@ cause = "Rhagoletis pond 1 œuf par cerise juste au changement de couleur (jaune
 action_now = "Récoltez tous les 1 à 2 jours dès maturité sans laisser aucun fruit trop mûr ou tombé au sol ; placez immédiatement les fruits douteux au réfrigérateur (2–4 °C stoppe le développement larvaire) ou en confiture/sirop."
 prevention = "Plantez des cerisiers précoces (« Burlat », récolte avant le pic de mouche), posez un filet anti-insectes maille 0,8 mm (ou bâche au sol sous le cerisier d'avril à juin pour bloquer l'émergence), laissez les poules gratter sous l'arbre en hiver, et placez des pièges de suivi vinaigre de cidre + vin rouge (en périphérie, jamais dans le buisson pour ne pas attirer sur les fruits)."
 chapter_slug = "sante-verger-bio-maladies-ravageurs"
-chapter_number = "16.5"
+chapter_number = "16.7"
 
 [[cases]]
 id = "chlorose-ferrique-verger"
@@ -840,7 +852,7 @@ cause = "Un excès de calcaire actif (pH > 7,5–7,8), aggravé par un sol argil
 action_now = "Ne jetez jamais de cendre de bois au pied de l'arbre ! Décompactez doucement la surface hors racines superficielles, apportez du compost de feuilles mortes acides/BRF et, sur cas sévère, un chélate de fer EDDHA (seul stable à pH > 7,5, autorisé en bio)."
 prevention = "Choisissez impérativement dès la plantation un porte-greffe tolérant au calcaire actif : poirier franc (Pyrus communis) ou Pyrodwarf plutôt que cognassier ; pêcher sur GF 677 ou prunier Saint-Julien ; entretenez un épais paillis fongique (BRF + feuilles) qui favorise les mycorhizes mobilisatrices de fer."
 chapter_slug = "verger-porte-greffes-pollinisation"
-chapter_number = "16.1"
+chapter_number = "16.3"
 
 # ---------- RAVAGEURS ÉMERGENTS & SOL AU POTAGER (7 fiches) ----------
 
@@ -858,7 +870,7 @@ cause = "Ces punaises phytophages percent les fruits avec leur rostre pour aspir
 action_now = "Collecte manuelle à la fraîche le matin (elles sont engourdies avant 9 h : secouez les grappes au-dessus d'un seau d'eau savonneuse) et écrasement des pontes géométriques en « petits tonnelets » collés sous les feuilles."
 prevention = "Posez un filet anti-insectes sur les cultures très sensibles en cas de forte pression, implantez des bandes fleuries d'Apiacées pour attirer les micro-guêpes oophages (Trissolcus) et mouches tachinaires parasites, et utilisez des rangs-pièges de moutarde ou soja à inspecter."
 chapter_slug = "biocontrole-pnpp-preuves"
-chapter_number = "19.3"
+chapter_number = "11.4"
 
 [[cases]]
 id = "araignee-rouge-serre"
@@ -874,7 +886,7 @@ cause = "Acarien minuscule (visible à la loupe ×10) qui explose dès que l'air
 action_now = "Baissez immédiatement la température et remontez l'humidité de l'air (ombrage 30–40 %, bassinage des allées le matin, douche fraîche sous le revers des feuilles sur concombre/haricot hors plein soleil ; jamais de mouillage tardif sur tomate)."
 prevention = "Aérez largement la serre, blanchissez la toiture en juin, évitez tout excès d'azote, et en cas de début de foyer en serre lâchez précocement son prédateur spécifique Phytoseiulus persimilis (acarien auxiliaire redoutable)."
 chapter_slug = "conduite-serre-froide"
-chapter_number = "14.2"
+chapter_number = "13.2"
 
 [[cases]]
 id = "tuta-absoluta-tomate"
@@ -890,7 +902,7 @@ cause = "Minuscule papillon nocturne gris-brun (6–7 mm) très actif sous abri 
 action_now = "Supprimez et évacuez immédiatement en sac fermé (jamais au compost !) chaque foliole minée et fruit percé ; installez un piège delta à phéromones + bac d'eau huileuse sous lampe pour piégeage massif des mâles, et pulvérisez du Bacillus thuringiensis kurstaki (Btk) le soir dès l'éclosion des larves (avant qu'elles n'entrent dans la feuille)."
 prevention = "Posez des filets anti-insectes (maille ≤ 0,8 mm) aux ouvrants de serre, favorisez la punaise prédatrice Macrolophus pygmaeus sur plantes-banques (souci, inule visqueuse) et respectez un vide sanitaire strict sans Solanacées en hiver."
 chapter_slug = "biocontrole-pnpp-preuves"
-chapter_number = "19.3"
+chapter_number = "11.4"
 
 [[cases]]
 id = "thrips-poireau-oignon"
@@ -906,7 +918,7 @@ cause = "Insecte minuscule très fin (1–1,5 mm) aux ailes frangées qui râpe 
 action_now = "Rétablissez la fraîcheur par des arrosages par aspersion fine le matin (les thrips détestent l'eau et l'humidité fraîche) et posez des plaques engluées bleues (couleur qui attire spécifiquement les thrips sans trop piéger les abeilles)."
 prevention = "Maintenez un paillage frais autour des Alliacées, associez-les à des bandes fleuries hébergeant punaises Orius et chrysopes, et éliminez les résidus d'oignons/poireaux attaqués en fin de culture (rotation 3–4 ans)."
 chapter_slug = "maitrise-racines-alliacees"
-chapter_number = "13.2"
+chapter_number = "10.2"
 
 [[cases]]
 id = "ver-blanc-hanneton"
@@ -922,7 +934,7 @@ cause = "La larve de hanneton vit 3 ans sous terre en dévorant les racines viva
 action_now = "Dès qu'une laitue fane sans raison, fouillez immédiatement les 5–10 premiers centimètres autour de sa racine pour capturer la larve (test infaillible : sur une surface plane, le hanneton rampe sur ses pattes, la cétoine rampe sur le dos !)."
 prevention = "Accueillez ses grands prédateurs (hérissons, merles, taupes, poules en automne sur planches vides) ; en cas d'infestation avérée de hannetons sur fraisiers, appliquez des nématodes auxiliaires Heterorhabditis bacteriophora en août–septembre sur sol humide > 14 °C."
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 
 [[cases]]
 id = "courtiliere-galeries"
@@ -938,7 +950,7 @@ cause = "Gros insecte fouisseur de 4–5 cm muni de puissantes pattes avant en p
 action_now = "Piégeage doux sans poison : enterrez à ras du sol dans le passage d'une galerie un bocal lisse (ou une boîte remplie d'un peu d'eau ou de fumier chaud attractif en automne) pour capturer et relâcher l'insecte loin du potager (espèce en déclin dans de nombreuses régions)."
 prevention = "Évitez l'excès de fumier frais enfoui en surface qui l'attire pour hiverner, arrosez de façon mesurée et appliquez si nécessaire des nématodes spécifiques Steinernema carpocapsae au printemps (mai–juin, sol > 15 °C)."
 chapter_slug = "autonomie-eau-biodiversite"
-chapter_number = "10.3"
+chapter_number = "20.2"
 
 [[cases]]
 id = "nematodes-galles-racines"
@@ -954,7 +966,7 @@ cause = "Vers microscopiques du sol (< 1 mm) qui pénètrent dans les racines, d
 action_now = "Arrachez soigneusement les racines très gallées en fin de culture et évacuez-les hors du compost froid (elles libèrent des milliers d'œufs) ; ne déplacez pas la terre contaminée sur vos outils ou bottes vers d'autres planches."
 prevention = "Combinez rotation longue (4 ans hors Solanacées/Cucurbitacées), plantation de tomates greffées sur porte-greffes résistants (résistance génétique Mi), culture d'engrais verts nématicides (œillet d'Inde Tagetes patula en semis dense pendant 3 mois, moutarde brune ou sorgho fourrager broyé), apports massifs de compost mûr et solarisation estivale 4–6 semaines sous serre si attaque grave."
 chapter_slug = "maitrise-solanacees"
-chapter_number = "13.1"
+chapter_number = "10.1"
 
 # ---------- VIGNE, PETITS FRUITS, CARENCES & RACINES (8 fiches) ----------
 
@@ -972,7 +984,7 @@ cause = "Oomycète hivernant sur les feuilles mortes au sol : ses spores sont pr
 action_now = "Ébourgeonnez les pousses basses au sol, relevez et palissez en mur fin bien aéré, effeuillez modérément la zone des grappes côté soleil levant (Est) pour accélérer le séchage de la rosée, et éliminez les grappes entièrement grillées."
 prevention = "Au jardin bio, la parade durable n° 1 consiste à planter des cépages résistants PIWI / INRAE ResDur (Muscat Bleu, Solaris, Johanniter, Souvignier Gris, Regent, Floréal, Artaban) qui se passent de cuivre (Cu²⁺ toxique pour les vers et mycorhizes)."
 chapter_slug = "viticulture-bio-vigne-vinification"
-chapter_number = "16.7"
+chapter_number = "16.9"
 
 [[cases]]
 id = "oidium-vigne"
@@ -988,7 +1000,7 @@ cause = "Champignon aimant la chaleur douce (20–28 °C), le temps lourd ombrag
 action_now = "Aérez immédiatement le feuillage (ébourgeonnage, relevage, effeuillage côté Est) ; sur cépages classiques sensibles en tout début d'attaque, un poudrage ou une pulvérisation de soufre mouillable (strictement hors forte chaleur < 25 °C pour éviter les brûlures) ou de bicarbonate de potassium homologué freine la progression."
 prevention = "Choisissez des cépages résistants PIWI / ResDur, évitez tout excès d'azote qui produit un feuillage mou et touffu, et pratiquez systématiquement les travaux en vert (palissage fin et rognage) de mai à juillet."
 chapter_slug = "viticulture-bio-vigne-vinification"
-chapter_number = "16.7"
+chapter_number = "16.9"
 
 [[cases]]
 id = "black-rot-vigne"
@@ -1004,7 +1016,7 @@ cause = "Champignon se conservant tout l'hiver sur les baies momifiées restées
 action_now = "Retirez et détruisez immédiatement (hors compost froid !) chaque grappe et baie momifiée avant qu'elle ne dissémine de nouvelles spores ; aérez la zone des grappes."
 prevention = "Prophylaxie hivernale absolue : ne laissez JAMAIS une seule momie ni vrille porteuse sur le cep ou au sol à la taille d'hiver, et évitez la proximité de vignes abandonnées en friche (foyers majeurs)."
 chapter_slug = "viticulture-bio-vigne-vinification"
-chapter_number = "16.7"
+chapter_number = "16.9"
 
 [[cases]]
 id = "oidium-groseillier"
@@ -1020,7 +1032,7 @@ cause = "Champignon favorisé par les étés chauds et humides, les plantations 
 action_now = "Coupez et évacuez (hors compost) les extrémités de jeunes pousses feutrées ; les baies légèrement tachées restent comestibles une fois frottées et cuites en confiture."
 prevention = "Taillez chaque hiver en « gobelet aéré » en supprimant le vieux bois > 4 ans au centre du buisson, espacez de 1,20–1,50 m en situation ventilée et privilégiez des variétés résistantes (ex. groseilliers à maquereau « Invicta », « Captivator », « Hinnonmäki »)."
 chapter_slug = "petits-fruits-et-vivaces"
-chapter_number = "9.1"
+chapter_number = "16.1"
 
 [[cases]]
 id = "drosophile-petits-fruits"
@@ -1036,7 +1048,7 @@ cause = "Mouche invasive asiatique dont la femelle possède un ovipositeur en sc
 action_now = "Récoltez impérativement tous les 1 à 2 jours sans laisser un seul fruit mûr ou tombé au sol ; enfermez tous les fruits piqués 48 h au soleil dans un sac noir fermé (> 45 °C détruit 100 % des larves) avant de composter."
 prevention = "La parade fiable à > 90 % est le filet anti-insectes maille très fine ≤ 0,8 × 0,8 mm posé dès la véraison (après pollinisation !), combiné à une taille aérée laissant entrer le soleil sec qu'elle fuit."
 chapter_slug = "adaptation-changement-climatique-invasives"
-chapter_number = "10.5"
+chapter_number = "14.6"
 
 [[cases]]
 id = "carence-potassium"
@@ -1052,7 +1064,7 @@ cause = "Le potassium est mobile : la plante le retire des vieilles feuilles pou
 action_now = "Apportez en surface un amendement potassique organique naturel : compost mûr de végétaux/consoude, fumier ovin composté, patentkali (sulfate de potassium magnésien autorisé en bio, 20–30 g/m²) ou une pincée mesurée de cendre de bois non traité (≤ 50 g/m²/an, uniquement si pH < 7,2 !)."
 prevention = "Maintenez un sol riche en humus (complexe argilo-humique retenant K⁺), paillis de consoude/foin et arrosage régulier (un sol trop sec empêche l'absorption racinaire du potassium)."
 chapter_slug = "bilan-fertilisation-organique-pro"
-chapter_number = "21.4"
+chapter_number = "24.5"
 
 [[cases]]
 id = "carence-phosphore"
@@ -1068,7 +1080,7 @@ cause = "Le phosphore est très peu mobile dans le sol : lors d'un printemps fro
 action_now = "Ne saturez pas le sol d'engrais phosphaté avant d'avoir vérifié la température : réchauffez la terre (voile P17, châssis, paillis clair posé seulement après réchauffement) ; dès que le sol dépasse 15 °C, la couleur verte normale revient souvent seule en 10 jours !"
 prevention = "Préservez les champignons mycorhiziens (zéro retournement, zéro fongicide cuivré au sol), maintenez le pH entre 6,2 et 7,2 et apportez du compost mûr équilibré (en évitant les excès qui bloquent les mycorhizes)."
 chapter_slug = "bilan-fertilisation-organique-pro"
-chapter_number = "21.4"
+chapter_number = "24.5"
 
 [[cases]]
 id = "pourridie-racines"
@@ -1084,7 +1096,7 @@ cause = "Champignon lignivore présent sur de vieilles souches ou racines mortes
 action_now = "Aucun traitement bio ne guérit un arbre fortement ceinturé au collet : arrachez l'arbre mort en retirant le maximum de grosses racines et de débris ligneux (évacuez hors du terrain ou brûlez si autorisé ; jamais au broyat BRF !), et laissez la fosse ouverte au soleil plusieurs mois."
 prevention = "Ne replantez JAMAIS un jeune fruitier à l'emplacement exact d'une vieille souche morte sans avoir extrait les racines et laissé reposer 3–4 ans (ou semé une prairie), drainez les sols hydromorphes et évitez d'enterrer le point de greffe ou le collet."
 chapter_slug = "sante-verger-bio-maladies-ravageurs"
-chapter_number = "16.5"
+chapter_number = "16.7"
 
 # ---------- ÉLEVAGE, BASSE-COUR & RUCHES (7 fiches) ----------
 
@@ -1102,7 +1114,7 @@ cause = "Acariens nocturnes qui vivent cachés le jour dans les fissures du bois
 action_now = "Videz intégralement la litière (évacuez en sac fermé), nettoyez à l'eau chaude/savon noir puis passez au nettoyeur vapeur ou décapeur thermique les fentes (hors présence des poules !), badigeonnez au blanc de chaux et saupoudrez de terre de diatomée amorphe (non calcinée, port de masque FFP2 !) dans les recoins et le bain de poussière."
 prevention = "Concevez des perchoirs démontables montés sur pieds huilés (coupelles d'huile végétale faisant barrière anti-ascension), supprimez les recoins doubles en bois brut, offrez un bac de cendre/sable sec en permanence et inspectez le dessous des perchoirs chaque semaine de mai à septembre."
 chapter_slug = "basse-cour-oeufs-et-viande"
-chapter_number = "25.2"
+chapter_number = "21.3"
 
 [[cases]]
 id = "gale-pattes-volailles"
@@ -1118,7 +1130,7 @@ cause = "Acarien microscopique contagieux qui creuse des galeries sous les écai
 action_now = "Ramollissez doucement les pattes dans un bain tiède savonneux sans arracher les croûtes (saignement douloureux), séchez, puis badigeonnez généreusement de vaseline ou d'huile végétale + huile de cade vraie diluée (5–10 % max, jamais pure sur peau fissurée !) tous les 3–4 jours pendant 3 semaines afin d'asphyxier les acariens. En cas d'infection ou boiterie sévère, consultez un vétérinaire."
 prevention = "Quarantaine systématique de 15 jours pour toute nouvelle poule, litière sèche et propre, désinfection/huilage régulier des perchoirs en bois où l'acarien passe d'une patte à l'autre."
 chapter_slug = "basse-cour-oeufs-et-viande"
-chapter_number = "25.2"
+chapter_number = "21.3"
 
 [[cases]]
 id = "coccidiose-basse-cour"
@@ -1134,7 +1146,7 @@ cause = "Protozoaires intestinaux dont les oocystes sporulent massivement dans l
 action_now = "Isolez immédiatement les sujets atteints au chaud et au sec, changez intégralement la litière et contactez rapidement un VÉTÉRINAIRE pour un diagnostic (coproscopie) et un traitement anticoccidien ciblé adapté (l'évolution peut être mortelle en 48 h chez les jeunes !)."
 prevention = "Hygiène sèche absolue : abreuvoirs surélevés anti-éclaboussures, faible densité, rotation des parcours, nettoyage complet à la vapeur (les oocystes résistent à l'eau de Javel !) et plantes riches en tanins/thym en soutien alimentaire chez le lapin (noisetier, ronce, thym)."
 chapter_slug = "basse-cour-oeufs-et-viande"
-chapter_number = "25.2"
+chapter_number = "21.3"
 
 [[cases]]
 id = "meteorisation-ruminants"
@@ -1150,7 +1162,7 @@ cause = "Accumulation rapide de gaz de fermentation (souvent sous forme de mouss
 action_now = "URGENCE VÉTÉRINAIRE IMMÉDIATE ! Appelez le vétérinaire sans attendre, retirez l'animal du pâturage, faites-le marcher doucement sur une pente (tête vers le haut) pour aider l'éructation et placez un bâton propre en travers de la bouche pour stimuler la salivation — ne pratiquez JAMAIS de ponction au trocart sans formation ni instruction vétérinaire."
 prevention = "Ne lâchez JAMAIS des ruminants affamés sur une prairie jeune de trèfle ou luzerne couverte de rosée : distribuez toujours du foin sec fibreux AVANT la sortie au pré, avancez le fil électrique progressivement et bannissez totalement les tontes de pelouse fermentées."
 chapter_slug = "producteurs-lait-et-laine"
-chapter_number = "25.3"
+chapter_number = "21.5"
 
 [[cases]]
 id = "varroase-abeille"
@@ -1166,7 +1178,7 @@ cause = "Acarien parasite se reproduisant dans les cellules de couvain operculé
 action_now = "Mesurez immédiatement l'infestation (comptage de chutes naturelles sur lange graissé ou test au sucre glace sur 300 abeilles) et appliquez sans tarder un traitement disposant d'une AMM (Autorisation de Mise sur le Marché) adapté au bio (lanières/gel à base de thymol, acide formique ou acide oxalique hors couvain selon saison et température, strictement hors période de hausses à miel !)."
 prevention = "Suivi régulier dès juillet, traitement systématique de fin de miellée (août) + contrôle hivernal hors couvain, piégeage biologique par retrait de cadre à mâles au printemps et renouvellement régulier des vieilles cires."
 chapter_slug = "apiculture-abeilles-miel-cire"
-chapter_number = "25.5"
+chapter_number = "22.4"
 
 [[cases]]
 id = "couvain-platre-loque"
@@ -1182,7 +1194,7 @@ cause = "Deux maladies bien distinctes : le couvain plâtré est un champignon b
 action_now = "Si le test de l'allumette file brun (suspicion de loque américaine) : stoppez les manipulations, désinfectez aussitôt lève-cadres et gants, ne déplacez AUCUN cadre ni ruche et DÉCLAREZ OBLIGATOIREMENT la suspicion au GDS apicole / vétérinaire sanitaire / DDPP (maladie réglementée). Pour un simple couvain plâtré : resserrez la colonie sur partitions au sec et au soleil."
 prevention = "Renouvelez 2 à 3 vieux cadres de corps par an, n'achetez jamais de cires ou cadres bâtis d'origine inconnue, ne nourrissez JAMAIS avec du miel du commerce (vecteur de spores de loque !) et maintenez des ruches sèches, surélevées et ensoleillées."
 chapter_slug = "apiculture-abeilles-miel-cire"
-chapter_number = "25.5"
+chapter_number = "22.4"
 
 [[cases]]
 id = "frelon-asiatique-ruche"
@@ -1198,7 +1210,7 @@ cause = "De fin juillet à novembre, les colonies de frelons asiatiques élèven
 action_now = "Installez immédiatement des muselières grillagées devant les entrées (maille 5,5 mm laissant passer les abeilles mais tenant le frelon à distance) et/ou une harpe électrique sélective entre deux ruches ; n'utilisez que des pièges sélectifs calibrés (jamais de bouteilles non sélectives !) au pied du rucher attaqué."
 prevention = "Repérez et signalez les nids à la mairie / FREDON / GDS pour destruction professionnelle, regroupez vos ruches en colonies fortes bien provisionnées, réduisez les entrées dès fin août et favorisez les poules sous le rucher (qui gobent parfois les frelons tombés)."
 chapter_slug = "apiculture-abeilles-miel-cire"
-chapter_number = "25.5"
+chapter_number = "22.4"
 
 # ---------- SOL, COMPOST & DÉSÉQUILIBRES AGRONOMIQUES (5 fiches) ----------
 
@@ -1232,7 +1244,7 @@ cause = "Le bois raméal fragmenté possède un rapport C/N élevé (~50–80) :
 action_now = "Ne retirez pas le BRF : arrosez avec un apport azoté organique doux en surface — 1 à 2 cm de compost mûr tamisé, tontes séchées fines, corne broyée (50–80 g/m²) ou sang séché (30 g/m² max) — pour nourrir la culture en attendant la restitution d'azote."
 prevention = "Épandez toujours le BRF frais en AUTOMNE (octobre–novembre) sur 2–3 cm en surface (ou pré-compostez-le 3 à 6 mois) afin que la phase d'immobilisation se déroule pendant l'hiver, ou semez en 1ʳᵉ année des légumineuses (pois, fèves, haricots) qui fixent leur propre N₂ !"
 chapter_slug = "compostage-avance-brf-bokashi"
-chapter_number = "12.2"
+chapter_number = "9.2"
 
 [[cases]]
 id = "croute-battance"
@@ -1248,7 +1260,7 @@ cause = "Les gouttes de pluie (énergie cinétique) détruisent les agrégats fr
 action_now = "Avant la levée, brisez délicatement la croûte en surface au râteau à dents fines ou à la griffe sans toucher les graines, maintenez humide par arrosage en pluie très fine (pomme orientée vers le haut) ou couvrez temporairement d'une toile de jute humide jusqu'à l'émergence."
 prevention = "Ne laissez jamais un sol limoneux nu sous les pluies d'hiver : couvrez en permanence (engrais verts, paillis, feuilles), remontez le taux d'humus (+ compost mûr/BRF qui colle les agrégats) et semez vos carottes dans un sillon recouvert de 1 cm de compost tamisé qui ne bat jamais !"
 chapter_slug = "rehabiliter-sols-difficiles"
-chapter_number = "12.3"
+chapter_number = "9.3"
 
 [[cases]]
 id = "semelle-hydromorphie"
@@ -1264,7 +1276,7 @@ cause = "Passages répétés d'engins lourds (tracteur, motoculteur/fraise rotat
 action_now = "N'intervenez JAMAIS sur sol détrempé ! Attendez le ressuyage (« terre qui ne colle plus aux bottes »), fissurez en profondeur sans retourner à la grelinette ou fourche-bêche sur planches permanentes surélevées (+15–20 cm) et creusez une noue ou rigole de déviation en amont."
 prevention = "Bannissez définitivement fraise rotative et piétinement des planches, puis semez des engrais verts à puissantes racines pivotantes (radis fourrager daikon, féverole, moutarde, luzerne) qui perforent biologiquement la semelle et laissent des drains verticaux durables."
 chapter_slug = "microbiologie-sol-test-vess"
-chapter_number = "20.2"
+chapter_number = "9.6"
 
 [[cases]]
 id = "blocage-calcaire-chaulage"
@@ -1280,5 +1292,234 @@ cause = "Au-delà de pH 7,6–7,8 (sol naturellement très calcaire OU surdosage
 action_now = "Stoppez immédiatement TOUT apport de cendres de bois, chaux ou lithothamne ! En urgence sur petits fruits/fruitiers très chlorosés, un apport ponctuel de chélate de fer EDDHA (seule forme stable à pH > 7,5) ou de compost acide en surface soulage la plante."
 prevention = "Faites le test du vinaigre avant de chauler (si la terre mousse, zéro chaux !), limitez la cendre à 50–70 g/m²/an max uniquement en sol acide, enrichissez en humus tampon (compost de feuilles de chêne/hêtre, BRF) et choisissez des porte-greffes tolérants au calcaire (GF 677, Fercal, franc)."
 chapter_slug = "rehabiliter-sols-difficiles"
-chapter_number = "12.3"
+chapter_number = "9.3"
+
+# ---------- CONSERVES, FERMENTATIONS & LAITERIE (7 fiches) ----------
+
+[[cases]]
+id = "bocal-bombe-botulisme"
+category = "conserves-fermentations"
+plants = ["conserves-fermentations"]
+image = "diag-bocal-bombe-botulisme.webp"
+quick_check = "Couvercle bombé, joint décollé sans vide, bulles ou sifflement vers l'extérieur dans une conserve appertisée peu acide (haricots, courges, viandes, pâtés, pH ≥ 4,6) ?"
+symptom = "Couvercle de conserve bombé ou dévissé spontanément, liquide trouble ou pétillant, odeur anormale (ou parfois aucune odeur !)"
+kind = "maladie"
+kind_label = "Danger vital (toxine botulique)"
+diagnosis = "Suspicion de botulisme / défaut de stérilisation (Clostridium botulinum)"
+cause = "Les spores thermorésistantes de Clostridium botulinum survivent à 100 °C (bain-marie simple) dans les aliments peu acides (pH ≥ 4,6 : haricots verts, carottes, courges, champignons, viandes, pâtés) et produisent une neurotoxine mortelle sans forcément modifier l'odeur."
+action_now = "NE GOÛTEZ JAMAIS, même une pointe de couteau ! N'ouvrez pas en cuisine, jetez le bocal entier (ou videz dans un sac double étanche hors de portée des animaux/poules — les volailles y sont aussi mortellement sensibles !), lavez plan de travail et mains à l'eau savonneuse."
+prevention = "Pour tout aliment de pH ≥ 4,6, utilisez EXCLUSIVEMENT un autoclave / stérilisateur sous pression à 116–121 °C selon un barème validé, ou choisissez la lactofermentation (pH < 4,0), la congélation ou le séchage. Contrôlez toujours le vide (clic concave) avant stockage et avant ouverture."
+chapter_slug = "transformation-conservation-complete"
+chapter_number = "27.3"
+
+[[cases]]
+id = "voile-blanc-lactofermentation"
+category = "conserves-fermentations"
+plants = ["conserves-fermentations"]
+image = "diag-voile-blanc-lactofermentation.webp"
+quick_check = "Fin voile blanc-crème plat ou fripé à la surface de la saumure (odeur de levure/pain) vs taches poilues vertes, bleues, noires ou roses ?"
+symptom = "Pellicule blanche mate en surface d'un bocal de légumes lactofermentés (choucroute, carottes, haricots, pickles)"
+kind = "physiologique"
+kind_label = "Levure de surface (levure Kahm)"
+diagnosis = "Voile de levure Kahm (bénin mais à retirer) vs moisissure vraie (à jeter)"
+cause = "Entrée d'oxygène en surface (légume qui flotte hors saumure, bocal trop peu rempli, température > 24 °C ou salage trop faible < 2 %) permettant à des levures aérobies inoffensives (Kahm) de coloniser l'interface air-liquide."
+action_now = "Si le voile est blanc-crème plat sans poils et que l'odeur reste fraîche/acidulée : écumez proprement la surface, vérifiez que le pH est ≤ 4,2, replacez un poids propre pour immerger 100 % des légumes et consommez rapidement. En présence de moisissure poilue (verte, bleue, noire, rose) ou d'odeur putride : jetez tout le bocal !"
+prevention = "Respectez un salage de 2 à 3 % du poids (sel non iodé ni fluoré), tassez fermement sous un poids en verre/pierre pour immerger totalement les légumes, laissez seulement 2 cm d'espace libre et fermez un bocal à joint caoutchouc (qui purge le CO₂ sans faire entrer l'air)."
+chapter_slug = "conservation-lactofermentation"
+chapter_number = "27.1"
+
+[[cases]]
+id = "levain-bloque-trop-acide"
+category = "conserves-fermentations"
+plants = ["conserves-fermentations"]
+image = "diag-levain-bloque-trop-acide.webp"
+quick_check = "Levain liquide en surface (liquide gris/brun « hooch »), odeur piquante d'acétone/vinaigre et pâte qui ne double plus en 4–6 h ?"
+symptom = "Levain naturel atone, liquide foncé surnageant, odeur très acide ou solvant, pain plat à mie dense et acide"
+kind = "physiologique"
+kind_label = "Déséquilibre microbiologique"
+diagnosis = "Levain affamé, trop acide ou bloqué par le froid / l'eau chlorée"
+cause = "Rafraîchis trop espacés à chaud (> 26 °C) accumulant l'acide acétique qui inhibe les levures sauvages, eau du robinet trop chlorée, farine blanche raffinée trop pauvre en minéraux/microflore ou pièce trop fraîche (< 18 °C)."
+action_now = "Écartez le liquide gris de surface, ne gardez qu'une petite cuillère de cœur sain (10–15 g) et enchaînez 2 à 3 rafraîchis rapprochés à fort ratio 1:3:3 ou 1:4:4 (farine T80/T110 bio + eau filtrée/reposée à 24–26 °C) : la flore levurienne repart vigoureusement dès le 2ᵉ rafraîchi."
+prevention = "Rafraîchissez toujours au pic (dôme bombé, odeur lactée/fruitée), utilisez de la farine bio semi-complète/seigle non traitée et de l'eau déchlorée (carafe ouverte 12 h), et conservez au frais (4–8 °C) entre deux fournées."
+chapter_slug = "pain-levain-farines-boissons"
+chapter_number = "28.2"
+
+[[cases]]
+id = "fromage-gonfle-amer"
+category = "conserves-fermentations"
+plants = ["conserves-fermentations"]
+image = "diag-fromage-gonfle-amer.webp"
+quick_check = "Tomme ou lactique criblé de petits trous en éponge dès 48 h (gonflement précoce) ou pâte fissurée après plusieurs semaines avec odeur rance/amère ?"
+symptom = "Fromage maison qui gonfle en dôme, pâte spongieuse pleine de petits yeux irréguliers ou croûte visqueuse amère"
+kind = "maladie"
+kind_label = "Contamination laitière (coliformes / butyriques)"
+diagnosis = "Gonflement précoce (coliformes) ou tardif (Clostridium butyriques) / défaut d'égouttage"
+cause = "Un gonflement dès 24–72 h signe une contamination par coliformes (traite peu hygiénique, matériel mal ébouillanté, lait refroidi trop lentement) ou levures ; un gonflement tardif (3–8 semaines) évoque des spores butyriques (ensilage) ; l'amertume vient souvent d'un excès de présure, de sel insuffisant ou d'un caillé trop humide."
+action_now = "Un fromage gonflé précocement avec odeur fécale, putride ou croûte gluante suspecte ne se consomme PAS (risque pathogènes sur lait cru, surtout femmes enceintes/enfants). Vérifiez la propreté de toute la chaîne (pis, seau inox, thermomètre, moules ébouillantés) avant la fabrication suivante."
+prevention = "Traite propre (lavage/essuyage individuel du pis, premiers jets écartés), refroidissement rapide du lait, ensemencement rapide avec ferments lactiques actifs (acidification franche bloquant les indésirables), dosage exact de présure et cave ventilée à 10–13 °C / 80–85 % HR."
+chapter_slug = "beurre-creme-fromages-maison"
+chapter_number = "28.1"
+
+[[cases]]
+id = "confiture-liquide-moisie"
+category = "conserves-fermentations"
+plants = ["conserves-fermentations"]
+image = "diag-confiture-liquide-moisie.webp"
+quick_check = "Confiture restée sirupeuse après refroidissement (test assiette froide) ou tache de moisissure verte en surface d'un pot allégé en sucre ?"
+symptom = "Confiture qui ne prend pas en gelée ou apparition de moisissures en surface après quelques semaines de garde"
+kind = "physiologique"
+kind_label = "Défaut pectine / activité de l'eau (Aw)"
+diagnosis = "Équilibre sucre–pectine–acidité rompu (ou sous-sucre sans stérilisation)"
+cause = "La gélification exige la triade pectine + acidité (pH ~3,0–3,4) + sucre (~60–65 % extrait sec final). Les fruits pauvres en pectine (fraise, cerise, poire, pêche) trop mûrs restent liquides ; les confitures allégées (< 55 % sucre) gardent une activité de l'eau (Aw) suffisante pour laisser germer les moisissures si elles ne sont pas pasteurisées."
+action_now = "Confiture liquide saine : recuisez brièvement 5–8 min avec du jus de citron (acidité) et de la pomme râpée ou pectine naturelle jusqu'à 105 °C (test de la goutte figée sur assiette glacée). Confiture moisie : jetez le pot entier (les mycotoxines diffusent bien au-delà de la tache visible dans un gel humide !)."
+prevention = "Mélangez fruits mûrs et 20 % légèrement fermes (riches en pectine), ajoutez 1 citron pour 1 kg de fruits doux, remplissez à ras bord des pots ébouillantés brûlants ; pour les préparations allégées en sucre, pasteurisez 20 min à 85–90 °C ou conservez au frais/congélateur."
+chapter_slug = "recolte-fruitier-jus-cidre-confitures"
+chapter_number = "16.8"
+
+[[cases]]
+id = "fruits-seches-reprise-humidite"
+category = "conserves-fermentations"
+plants = ["conserves-fermentations"]
+image = "diag-fruits-seches-reprise-humidite.webp"
+quick_check = "Buée sur la paroi interne du bocal, tranches collées en bloc mou ou odeur fermentée quelques jours après la mise en bocal ?"
+symptom = "Condensation dans un bocal de fruits, légumes ou champignons déshydratés, ramollissement et départ de moisissure"
+kind = "physiologique"
+kind_label = "Défaut de séchage / conditionnement"
+diagnosis = "Reprise d'humidité (séchage incomplet au cœur ou mise en bocal trop chaude)"
+cause = "Les tranches épaisses paraissent sèches en surface mais conservent de l'humidité au cœur qui migre ensuite en bocal fermé ; ou bien les fruits ont été enfermés encore tièdes (condensation immédiate) ou dans un bocal non hermétique dans une pièce humide."
+action_now = "Si aucune moisissure ni odeur fermentée n'est apparue : étalez immédiatement sur grilles et relancez le déshydrateur (50–55 °C, 3–6 h) jusqu'à texture souple-cuir sans aucune goutte à la pression (cassant pour herbes/champignons/légumes). En cas de moisissure visible : jetez le lot."
+prevention = "Coupez en tranches uniformes de 3–5 mm, laissez refroidir 100 % avant mise en bocal, puis pratiquez le conditionnement 7 jours : secouez le bocal chaque jour et remettez au séchoir dès la moindre buée. Stockez en bocal verre à joint étanche à l'abri de la lumière."
+chapter_slug = "transformation-conservation-complete"
+chapter_number = "27.3"
+
+[[cases]]
+id = "cidre-vin-pique-vinaigre"
+category = "conserves-fermentations"
+plants = ["conserves-fermentations"]
+image = "diag-cidre-vin-pique-vinaigre.webp"
+quick_check = "Voile fin en surface de la dame-jeanne à moitié pleine + odeur piquante d'acide acétique / colle (acétate d'éthyle) ?"
+symptom = "Cidre, poiré ou vin artisanal qui prend un goût aigre de vinaigre et perd son fruité en cuve ou en bouteille"
+kind = "maladie"
+kind_label = "Altération bactérienne (acétification)"
+diagnosis = "Piqûre acétique (bactéries Acetobacter en présence d'oxygène)"
+cause = "Les bactéries acétiques (Acetobacter), strictement aérobies, transforment l'éthanol en acide acétique dès que le liquide reste exposé à l'air (dame-jeanne non ouillée / trop d'espace vide, barboteur à sec, température > 18 °C ou mouches du vinaigre drosophiles vectrices)."
+action_now = "Un cidre ou vin franchement piqué ne redevient jamais un bon vin : ne cherchez pas à le masquer chimiquement ! Valorisez-le intelligemment en excellent vinaigre de cidre ou de vin maison (transvasé en vinaigrier large aéré à 20–25 °C) et désinfectez soigneusement la dame-jeanne à l'eau chaude + percarbonate."
+prevention = "Dès la fin de fermentation tumultueuse, pratiquez l'ouillage strict (cuve ou dame-jeanne remplie jusqu'au goulot, zéro vide d'air), maintenez le barboteur toujours rempli d'eau/alcool, soutirez proprement au frais (10–14 °C) et éliminez les fruits blessés/pourris au pressurage."
+chapter_slug = "viticulture-bio-vigne-vinification"
+chapter_number = "16.9"
+
+# ---------- HABITAT, EAU, POÊLE & ÉNERGIE (7 fiches) ----------
+
+[[cases]]
+id = "salpetre-remontees-capillaires"
+category = "habitat-energie-eau"
+plants = ["habitat-energie-eau"]
+image = "diag-salpetre-remontees-capillaires.webp"
+quick_check = "Poudre blanche cristalline (efflorescences) et peinture/enduit ciment qui cloque en bas d'un mur ancien (0 à 1,20 m du sol) ?"
+symptom = "Cloquage d'enduit au pied des murs anciens en pierre/terre, auréoles humides permanentes et dépôts blancs duveteux (salpêtre)"
+kind = "physiologique"
+kind_label = "Pathologie du bâti ancien"
+diagnosis = "Remontées capillaires aggravées par un enduit étanche (ciment / placo) ou un mauvais drainage"
+cause = "Un mur ancien sans coupure de capillarité évacue naturellement l'humidité du sol par évaporation : dès qu'on le bloque avec du ciment extérieur, une peinture acrylique étanche, une dalle béton collée au mur ou un terrain en pente vers la façade, l'eau remonte plus haut et dépose les nitrates/sels minéraux (salpêtre) en séchant."
+action_now = "Contrôlez d'abord l'extérieur : débouchez et éloignez les descentes de gouttières, décaissez la terre accumulée contre la façade et créez une pente sortante. À l'intérieur, brossez à sec le salpêtre (sans rincer à grande eau) et évitez tout cache-misère étanche."
+prevention = "Piquez impérativement les enduits ciment étanches sur bâti ancien pour les remplacer par un enduit perspirant à la chaux en 3 couches (NHL 3,5 → CL 90), posez un drain périphérique ventilé à bonne distance de la semelle si le sol est saturé, et ventilez la pièce."
+chapter_slug = "maconnerie-chaux-couverture-zinguerie"
+chapter_number = "33.7"
+
+[[cases]]
+id = "bistre-refoulement-poele"
+category = "habitat-energie-eau"
+plants = ["habitat-energie-eau"]
+image = "diag-bistre-refoulement-poele.webp"
+quick_check = "Vitre du poêle noircie en quelques heures, fumée qui refoule à l'allumage et dépôt noir brillant dur/goudronneux dans le conduit ?"
+symptom = "Poêle à bois qui fume dans la pièce, mauvais tirage, odeur âcre de goudron froid et croûte noire brillante (bistre) dans le tuyau"
+kind = "physiologique"
+kind_label = "Risque incendie majeur (feu de cheminée)"
+diagnosis = "Bistrage du conduit (bois humide / feu couvé) & défaut de tirage"
+cause = "Brûler du bois insuffisamment sec (> 20 % d'humidité) ou fermer l'arrivée d'air (« feu couvé » de nuit) fait chuter la température des fumées sous 110 °C : les goudrons condensent sur la paroi froide du conduit en bistre ultra-inflammable, obstruant le passage (aggravé si conduit non isolé ou trop court sous le faîtage)."
+action_now = "En cas de grondement sourd, étincelles ou rougeoiement du tuyau (feu de cheminée) : appelez immédiatement le 18 / 112, fermez les arrivées d'air du poêle sans jamais jeter d'eau dedans ! Hors urgence, stoppez le chauffage jusqu'à débistrage mécanique professionnel et contrôle d'intégrité du conduit."
+prevention = "Brûlez EXCLUSIVEMENT du bois fendu sec < 20 % d'humidité (vérifié au testeur à pointes sur bûche fraîchement fendue), allumez en top-down avec flammes vives (jamais de feu couvé !), vérifiez la sortie +40 cm au-dessus du faîtage (DTU 24.1) et faites ramoner mécaniquement 2 fois/an."
+chapter_slug = "securite-incendie-ramonage-old-inondations"
+chapter_number = "35.5"
+
+[[cases]]
+id = "surpresseur-cycles-courts"
+category = "habitat-energie-eau"
+plants = ["habitat-energie-eau"]
+image = "diag-surpresseur-cycles-courts.webp"
+quick_check = "La pompe du surpresseur démarre et s'arrête toutes les 2 à 5 secondes dès qu'un robinet coule, avec aiguille du manomètre qui saute ?"
+symptom = "Démarrages/arrêts incessants (« mitraillette ») d'une pompe surpresseur d'eau de pluie ou de puits, pression instable"
+kind = "physiologique"
+kind_label = "Panne hydraulique (ballon à vessie)"
+diagnosis = "Ballon surpresseur dégonflé ou vessie EPDM percée"
+cause = "Le coussin d'air comprimé autour de la vessie sert d'amortisseur hydraulique : si la pression d'air est tombée à zéro (fuite valve Schrader) ou si la vessie interne est crevée, le ballon est 100 % plein d'eau incompressible et la pompe redémarre au moindre verre d'eau, risquant de griller le moteur."
+action_now = "Coupez le disjoncteur de la pompe, ouvrez un robinet pour vider la pression d'eau à 0 bar, puis appuyez 1 seconde sur l'obus de la valve air (type pneu vélo) : si de l'eau gicle, la vessie est percée (à remplacer). Si seul de l'air sort, regonflez à 0,2 bar EN DESSOUS de la pression d'enclenchement (ex. 1,6 bar pour un démarrage à 1,8 bar)."
+prevention = "Vérifiez la pression d'air du ballon à vide tous les 6 mois, installez un clapet anti-retour fiable et un pré-filtre à tamis en aspiration pour protéger la vessie du sable, et surdimensionnez légèrement le volume utile du ballon (50–100 L) pour espacer les démarrages."
+chapter_slug = "plomberie-hydraulique-raccords-pompes"
+chapter_number = "34.3"
+
+[[cases]]
+id = "phytoepuration-colmatee-odeurs"
+category = "habitat-energie-eau"
+plants = ["habitat-energie-eau"]
+image = "diag-phytoepuration-colmatee-odeurs.webp"
+quick_check = "Eau qui stagne en flaque sombre à la surface du bassin planté de roseaux avec odeur d'œuf pourri (H₂S) et végétaux qui jaunissent ?"
+symptom = "Engorgement permanent d'un filtre planté (phytoépuration), croûte grasse imperméable en surface et odeurs nauséabondes"
+kind = "physiologique"
+kind_label = "Colmatage anaérobie (assainissement)"
+diagnosis = "Colmatage de filtre planté (absence d'alternance, graisses ou défaut de chasse)"
+cause = "Une phytoépuration fonctionne par alternance de bâchées oxygénées et de phases de repos : l'oubli de basculer les vannes entre les casiers (tous les 3,5 à 7 jours), des huiles de friture/graisses ou lingettes jetées à l'évier, ou une chasse mécanique bloquée saturent les graviers en milieu anaérobie."
+action_now = "Basculez immédiatement l'alimentation sur le casier de repos sec, laissez le casier engorgé s'égoutter et s'aérer 2 à 3 semaines (les boues se minéralisent vite à l'air), vérifiez le bon déclenchement de la chasse au regard répartiteur et désherbez manuellement les adventices étouffant les roseaux."
+prevention = "Alternez religieusement les casiers chaque semaine, essuyez poêles et plats gras au papier avant lavage (zéro huile/peinture/Javel dans l'évier !), fauchez les parties sèches des roseaux en fin d'hiver (février–mars) et curez le compost de surface tous les 8–12 ans."
+chapter_slug = "phytoepuration-habitat-eaux-grises-spanc"
+chapter_number = "31.2"
+
+[[cases]]
+id = "batterie-lifepo4-coupure-bms"
+category = "habitat-energie-eau"
+plants = ["habitat-energie-eau"]
+image = "diag-batterie-lifepo4-coupure-bms.webp"
+quick_check = "Tension brutalement à 0 V aux bornes d'une batterie solaire LiFePO₄ par matin de gel (< 0 °C) ou après une décharge profonde ?"
+symptom = "Coupure totale d'alimentation DC sur installation solaire autonome avec batterie lithium LiFePO₄ pourtant récente"
+kind = "physiologique"
+kind_label = "Protection électronique (BMS)"
+diagnosis = "Mise en sécurité du BMS (charge sous 0 °C ou sous-tension / déséquilibre cellule)"
+cause = "Le BMS (Battery Management System) coupe volontairement le circuit pour sauver la batterie face à trois dangers : charge sous 0 °C (risque irréversible de dépôt de lithium métallique), décharge profonde d'une cellule sous 2,5 V, ou fort déséquilibre de tension entre cellules."
+action_now = "Ne court-circuitez JAMAIS le BMS et ne forcez pas une charge sur cellule gelée ! Si le local est sous 0 °C, réchauffez doucement la batterie au-dessus de +5 °C avant toute recharge ; si c'est une coupure basse tension, débranchez les charges et appliquez une charge douce réveil (chargeur LiFePO₄ adapté) puis vérifiez la tension de chaque cellule."
+prevention = "Placez toujours les batteries LiFePO₄ dans un local isolé hors-gel (+5 à +25 °C), paramétrez le régulateur solaire MPPT et le convertisseur pour couper dès 15–20 % de réserve (avant le seuil BMS), et laissez réaliser un équilibrage complet (absorption) chaque semaine."
+chapter_slug = "electronique-pratique-soudure-batteries-bms"
+chapter_number = "34.2"
+
+[[cases]]
+id = "condensation-toiture-tole"
+category = "habitat-energie-eau"
+plants = ["habitat-energie-eau"]
+image = "diag-condensation-toiture-tole.webp"
+quick_check = "Gouttelettes abondantes qui ruissellent sous une toiture en bac acier ou tôle galvanisée par matin clair et frais, même SANS pluie ?"
+symptom = "Pluie intérieure sous la tôle d'un atelier, poulailler ou abri bois, charpente humide et outils qui rouillent"
+kind = "physiologique"
+kind_label = "Physique du point de rosée"
+diagnosis = "Condensation sous toiture métallique non ventilée (pont thermique nocturne)"
+cause = "Par nuit claire, le métal rayonne vers le ciel et descend sous la température de l'air ambiant (refroidissement radiatif) : la vapeur d'eau intérieure (respiration animale, bois frais, terre humide) atteint son point de rosée au contact de la face froide de la tôle et ruisselle en gouttes."
+action_now = "Ne colmatez surtout pas les entrées d'air (cela aggraverait le phénomène !). Ouvrez au contraire une ventilation haute au faîtage et basse à l'égout pour balayer la vapeur d'eau et protégez temporairement les stockages sensibles (foin, outils, bois sec)."
+prevention = "Lors de la pose d'un abri en bac acier, choisissez une tôle avec feutre régulateur anti-condensation intégré OU posez un écran de sous-toiture HPV tendu sur contre-lattage ménageant une lame d'air ventilée continue (≥ 4 cm) de l'égout au faîtage ; dans un bâtiment isolé, posez un pare-vapeur continu côté chaud."
+chapter_slug = "menuiserie-petite-charpente-toiture"
+chapter_number = "34.4"
+
+[[cases]]
+id = "chute-production-panneau-solaire"
+category = "habitat-energie-eau"
+plants = ["habitat-energie-eau"]
+image = "diag-chute-production-panneau-solaire.webp"
+quick_check = "Puissance solaire divisée par 2 ou 3 en plein soleil alors qu'une simple ombre (cheminée, branche, fiente) barre un coin d'un panneau en série ?"
+symptom = "Production photovoltaïque anormalement faible par grand soleil, régulateur MPPT bloqué bas ou connecteur MC4 chaud"
+kind = "physiologique"
+kind_label = "Défaut électrique / ombrage solaire"
+diagnosis = "Effet goulot d'ombrage sur chaîne série (string), encrassement ou faux contact MC4"
+cause = "Sur des panneaux câblés en série, une seule cellule ombragée (cheminée, arbre qui a poussé, feuille collée, fiente) limite le courant de toute la sous-chaîne et déclenche les diodes bypass (jusqu'à −33 à −70 % de puissance !) ; un connecteur MC4 oxydé/mal serti ou un fusible DC grillé provoque aussi une chute brutale et un échauffement dangereux."
+action_now = "Observez les ombres portées à 10 h, 13 h et 16 h, nettoyez doucement la vitre à l'eau claire tiède (matin frais, zéro choc thermique ni détergent abrasif) et mesurez au multimètre (après coupure sectionneur DC) la tension à vide (Voc) de chaque panneau pour isoler le défaut."
+prevention = "Supprimez toute ombre portée sur le champ solaire (élagage hivernal), câblez en parallèle (ou sur deux entrées MPPT distinctes) les panneaux exposés à des ombres différentes, vérifiez le sertissage des connecteurs MC4 de même marque et inspectez les serrages au bornier une fois par an."
+chapter_slug = "electricite-pratique-tableau-solaire-dc"
+chapter_number = "34.1"
+
 

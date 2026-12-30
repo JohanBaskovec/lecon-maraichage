@@ -212,7 +212,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Sécurité Incendie, OLD &amp; Crues • Chapitre 31.5</p>
+        <p class="lab-kicker">Sécurité Incendie, OLD &amp; Crues • Chapitre 35.5</p>
         <h3>Auditeur Sécurité Incendie, Fumisterie DTU 24.1, Zone OLD &amp; Inondation</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

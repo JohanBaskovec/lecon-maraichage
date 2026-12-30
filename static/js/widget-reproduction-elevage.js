@@ -78,7 +78,7 @@ if (host) {
         { day: 145, label: "Début de la fenêtre d'agnelage (J145–J152) : surveiller le pis tendu et l'isolement" },
         { day: 150, label: "Agnelage prévu : COLOSTRUM VITAL < 2–6 h (~10 % PV sur 12 h) + trempage du cordon à l'iode ! Alerte vétérinaire si les efforts dépassent 45–60 min !" },
       ],
-      genetics: "Changer ou échanger le bélier tous les 2 ans (éviter la saillie père × filles) ; noter les naissances et boucles EDE (Ch. 25.10).",
+      genetics: "Changer ou échanger le bélier tous les 2 ans (éviter la saillie père × filles) ; noter les naissances et boucles EDE (Ch. 23.4).",
     },
     chevre: {
       label: "Chèvre (gestation — 150 jours / ~5 mois)",
@@ -100,7 +100,7 @@ if (host) {
       milestones: [
         { day: 223, label: "Tarissement obligatoire (~60 jours avant vêlage) pour régénérer la mamelle et préparer le colostrum" },
         { day: 278, label: "Début de surveillance rapprochée (J278–J288) : relâchement des ligaments sacro-sciatiques" },
-        { day: 283, label: "Vêlage prévu : COLOSTRUM VITAL < 2–6 h (2–4 L au 1ᵉʳ repas !) + iode sur le cordon + identification par boucle EDE sous 20 jours (Ch. 25.10)" },
+        { day: 283, label: "Vêlage prévu : COLOSTRUM VITAL < 2–6 h (2–4 L au 1ᵉʳ repas !) + iode sur le cordon + identification par boucle EDE sous 20 jours (Ch. 23.4)" },
       ],
       genetics: "Utiliser un taureau (ou insémination) à facilité de naissance éprouvée (surtout sur génisses) et hors consanguinité.",
     },
@@ -115,7 +115,7 @@ if (host) {
         { day: 22, label: "Fenêtre de vol nuptial (J21–J28) par beau temps : fécondation en vol par 10–15 faux-bourdons" },
         { day: 28, label: "1ʳᵉ visite calme (3–4 semaines après division) : vérifier les premiers œufs uniques bien centrés au fond des cellules !" },
       ],
-      genetics: "Élever sur vos colonies les plus douces, rustiques et tolérantes au Varroa ; déclarer toute nouvelle ruche au NAPI (Ch. 25.10).",
+      genetics: "Élever sur vos colonies les plus douces, rustiques et tolérantes au Varroa ; déclarer toute nouvelle ruche au NAPI (Ch. 23.4).",
     },
   };
 
@@ -199,7 +199,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Reproduction &amp; renouvellement • Chapitre 25.9</p>
+        <p class="lab-kicker">Reproduction &amp; renouvellement • Chapitre 23.2</p>
         <h3>Calendrier d'incubation, mirage, mise bas / colostrum &amp; division d'essaim</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

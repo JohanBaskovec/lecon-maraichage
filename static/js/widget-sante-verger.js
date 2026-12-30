@@ -97,7 +97,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Santé du verger bio • Chapitre 16.5</p>
+          <p class="lab-kicker">Santé du verger bio • Chapitre 16.7</p>
           <h3>Clinique &amp; calendrier prophylactique des 6 menaces majeures</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : `${visited.size}/3 fiche${visited.size > 1 ? "s" : ""} explorée${visited.size > 1 ? "s" : ""}`}</span>

@@ -208,7 +208,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Prévention &amp; triage sanitaire • Chapitre 25.7</p>
+        <p class="lab-kicker">Prévention &amp; triage sanitaire • Chapitre 23.1</p>
         <h3>Guide interactif de triage : basse-cour, ruminants, lapins &amp; lutte anti-Varroa</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

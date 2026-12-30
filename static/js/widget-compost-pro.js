@@ -108,7 +108,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Formulateur C/N • Chapitre 12.2</p>
+          <p class="lab-kicker">Formulateur C/N • Chapitre 9.2</p>
           <h3>Composer un tas thermophile (méthode Berkeley)</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

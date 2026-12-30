@@ -416,7 +416,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Génétique &amp; sélection paysanne • Chapitre 15.5</p>
+        <p class="lab-kicker">Génétique &amp; sélection paysanne • Chapitre 12.5</p>
         <h3>Laboratoire génétique : Punnett, dé-hybridation F1→F7 &amp; effectif anti-consanguinité</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

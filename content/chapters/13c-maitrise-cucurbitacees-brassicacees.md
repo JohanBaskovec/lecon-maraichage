@@ -54,8 +54,24 @@ Ce protiste du sol provoque des **galles énormes et bosselées sur les racines*
 {{figure:brassicacees-filet-protection.webp|Planche 2 — Protection physique sans pesticide des Brassicacées : planche permanente de choux, brocolis et chou kale abritée dès le repiquage sous des arceaux tendus d'un filet anti-insectes (maille de 0,8 mm contre les piérides, les noctuelles et les mouches du chou ; 0,4 à 0,6 mm contre les petites altises).|Illustration naturaliste aquarelle d'une planche de choux et brocolis protégée sous arceaux par un filet fin anti-insectes}}
 
 :::retenir Rappel crucial pour les choux-fleurs : le blanchiment de la pomme
-Dès que la pomme blanche du chou-fleur atteint la taille d'une orange, **cassez ou repliez deux grandes feuilles extérieures par-dessus le cœur** : protégée des rayons UV, elle reste d'un blanc nacré, douce et tendre au lieu de jaunir et de devenir amère.
+Dès que la pomme blanche du chou-fleur atteint la taille d'une orange, **cassez ou repliez deux grandes feuilles extérieures par-dessus le cœur** : protégée des rayons UV, elle reste d'un blanc nacré, douce et tendre au lieu de jaunir et de devenir amère. *(Pour toute la conduite pro des choux d'hiver, choux de Bruxelles, choux chinois, mouche du chou et calendriers de séries, reportez-vous au chapitre dédié aux Brassicacées professionnelles.)*
 :::
+
+## 4. Aller plus loin sur les Cucurbitacées : les 4 espèces de courges, pastèque, maturité et *curing*
+
+Maîtriser les Cucurbitacées jusqu'au stockage de 8 mois sans perte suppose de distinguer leurs quatre espèces botaniques cultivées (ce qui détermine à la fois leurs besoins thermiques, leur goût, leur durée de garde et les risques d'hybridation si vous récoltez vos graines !) :
+
+| Espèce botanique | Exemples phares | Pédoncule typique | Durée de garde | Exigence thermique |
+| --- | --- | --- | --- | --- |
+| ***Cucurbita pepo*** | Courgette, pâtisson, courge spaghetti, *Delicata*, *Acorn* | Dur, anguleux (5 côtes), piquant | Courte (1–3 mois, sauf *Sweet Dumpling* 4 mois) | Très tolérante (dès `16–18 °C`) |
+| ***Cucurbita maxima*** | Potimarron (*Red Kuri*), potiron *Rouge Vif*, *Bleue de Hongrie*, *Marina di Chioggia* | **Gros, cylindrique, tendre et liégeux** | Longue (4–7 mois) | Moyenne (`18–22 °C`) |
+| ***Cucurbita moschata*** | *Butternut* (Doubeurre), *Musquée de Provence*, *Longue de Nice*, *Sucrine du Berry* | **Dur, à 5 faces, s'évasant en trompette** sur le fruit | **Exceptionnelle (6–10 mois !)** | Chaleureuse (`22–26 °C`, cycle `110–130 j`) |
+| ***Cucurbita ficifolia*** | Courge de Siam (cheveux d'ange), porte-greffe ultra-vigoureux | Fin, dur, fibreux, graines noires | **Record (12–24 mois !)** | Rustique et très vigoureuse |
+
+### Concombre sous serre, pastèque et récolte de longue garde
+- **Concombres parthénocarpiques sous abri** : sous serre tunnel (peu d'insectes pollinisateurs), privilégiez des variétés **gynoïques parthénocarpiques** (100 % fleurs femelles fructifiant sans fécondation : zéro graine, zéro amertume) — mais ne les mélangez jamais avec un concombre classique pollinisé, sinon les fruits fécondés deviennent renflés en massue et amers !
+- **Pastèque (*Citrullus lanatus*) en climat tempéré** : choisissez des variétés précoces à petits fruits (`2–4 kg`, cycle `75–85 j` : *Sugar Baby*, *Janosik*, *Crimson Sweet* en sol chaud), sur **film noir ou paillis sombre au printemps** puis paille sèche en été. **Signe absolu de maturité** (elle ne mûrit plus après cueillette !) : la **vrille située au même nœud que le pédoncule** est totalement sèche et brune, la tache au sol vire du blanc au **jaune beurre**, et le fruit sonne sourd et creux.
+- **Indice de maturité et *curing* des courges de garde** : récoltez avant la première gelée blanche (`0 °C` suffit à ruiner l'épiderme !), quand l'ongle ne marque plus la peau et que le pédoncule devient sec et liégeux. **Ne portez jamais une courge par son pédoncule** (la moindre fissure ouvre la porte aux pourritures *Didymella* / *Fusarium* !) : coupez net au sécateur en laissant **`3 à 5 cm` de pédoncule**, puis pratiquez un ***curing* de 10 à 14 jours à `24–28 °C`** (serre ventilée ou pièce chaude sèche) pour subériser l'épiderme et convertir l'amidon en sucres, avant stockage à **`12–15 °C` au sec (`50–70 %` HR)** — **jamais en cave froide humide à `4 °C`**, où les courges subissent des dégâts de froid (*chilling injury*) et pourrissent en 3 semaines !
 
 ## Atelier interactif : pollinisation, taille et prophylaxie des Cucurbitacées et des Brassicacées
 

@@ -244,7 +244,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Esprit critique &amp; agronomie • Chapitre 9.4</p>
+        <p class="lab-kicker">Esprit critique &amp; agronomie • Chapitre 15.2</p>
         <h3>Comparateur scientifique des 6 écoles &amp; conseiller hybride</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

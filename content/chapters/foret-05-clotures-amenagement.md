@@ -12,7 +12,7 @@ Un grillage noué tendu sur 50 m exerce **300 à 600 kg de traction horizontale 
 
 ### Essences de classe 4 naturelle et pose sans béton
 
-Oubliez le pin traité en autoclave (qui pourrit au collet en 6–8 ans) au profit de bois locaux imputrescibles ([Ch. 24.1](/cours/sylviculture-paysanne-trognes-bois)) : **robinier faux-acacia** (**20 à 35 ans** en terre) et **châtaignier fendu** (**12 à 18 ans**). **Écorcez toujours** les piquets (l'écorce retient humidité et larves) et enfoncez-les au **tiers de leur longueur** (60–80 cm sous terre pour 1,80–2,20 m ; espacement de 2,5–3,5 m pour du grillage, 4–6 m en électrique seul). **Ne coulez jamais de béton autour d'un piquet en bois** : le retrait crée une cuvette d'eau au collet qui le fait pourrir deux fois plus vite — **calez avec du gravier concassé et des pierres damées** pour drainer !
+Oubliez le pin traité en autoclave (qui pourrit au collet en 6–8 ans) au profit de bois locaux imputrescibles ([Ch. 19.1](/cours/sylviculture-paysanne-trognes-bois)) : **robinier faux-acacia** (**20 à 35 ans** en terre) et **châtaignier fendu** (**12 à 18 ans**). **Écorcez toujours** les piquets (l'écorce retient humidité et larves) et enfoncez-les au **tiers de leur longueur** (60–80 cm sous terre pour 1,80–2,20 m ; espacement de 2,5–3,5 m pour du grillage, 4–6 m en électrique seul). **Ne coulez jamais de béton autour d'un piquet en bois** : le retrait crée une cuvette d'eau au collet qui le fait pourrir deux fois plus vite — **calez avec du gravier concassé et des pierres damées** pour drainer !
 
 ### Choisir son grillage selon l'espèce ou le prédateur
 
@@ -49,7 +49,7 @@ Comparez toujours l'**énergie délivrée (joules réels sur 500 Ω)**, jamais l
 - **Moutons et chèvres** *(laine isolante, animaux têtus)* : **≥ 4 000–5 000 V** minimum (filet de 90–108 cm ou 4–5 fils à 20, 40, 65, 90 et 115 cm, ≥ 1,5–3 J délivrés).
 - **Sangliers et renards** *(soies épaisses, forte pression)* : **≥ 4 500–5 000 V** minimum (fils bas à **20, 45 et 70 cm** pour les sangliers ; **15, 35 et 60 cm** pour les renards).
 
-Entretenez impérativement l'herbe sous le fil bas (à la faux, [Ch. 24.3](/cours/fauchage-faux-foin-plessage-haie)) : l'**herbe mouillée** crée une fuite permanente à la terre qui effondre la tension ! Utilisez de vrais isolateurs traités anti-UV (jamais de tuyau fendu), installez un **parafoudre** (avec terre séparée à > 10 m de la maison) sur les postes secteur, et dimensionnez un poste **solaire** avec batterie 12 V et panneau de 15–30 W orienté plein sud à 45° pour l'hiver.
+Entretenez impérativement l'herbe sous le fil bas (à la faux, [Ch. 19.3](/cours/fauchage-faux-foin-plessage-haie)) : l'**herbe mouillée** crée une fuite permanente à la terre qui effondre la tension ! Utilisez de vrais isolateurs traités anti-UV (jamais de tuyau fendu), installez un **parafoudre** (avec terre séparée à > 10 m de la maison) sur les postes secteur, et dimensionnez un poste **solaire** avec batterie 12 V et panneau de 15–30 W orienté plein sud à 45° pour l'hiver.
 
 ### Choisir le bon conducteur et diagnostiquer une perte de tension en 5 minutes
 
@@ -71,7 +71,7 @@ Déverser du gravier directement sur l'argile boueuse ne dure qu'un hiver : sous
 1. **Décaissement (15–25 cm)** : retirez toute la terre végétale molle (récupérée pour le potager !) jusqu'au sol minéral ferme.
 2. **Géotextile séparateur (≥ 150–200 g/m²)** : laisse passer l'eau mais bloque définitivement la remontée d'argile dans l'empierrement.
 3. **Grave concassée anguleuse 0/31,5 (12–20 cm)** : compactée à la plaque vibrante (ou à la dame manuelle), les arêtes vives se bloquent en dalle perméable *(jamais de galet rond roulé qui fuit sous les pieds !)*. Finition optionnelle en concassé 0/10 (3 cm).
-4. **Bombement central (3–4 %) et fossé de dérivation** : un profil bombé évite les flaques destructrices et renvoie l'eau vers un accotement enherbé ou un **fossé de dérivation à faible pente (< 1–2 %)** qui dirige calmement le ruissellement vers une haie ou une mare sans déclencher d'érosion en aval ([Ch. 24.4](/cours/hydrologie-keyline-mares-sources)).
+4. **Bombement central (3–4 %) et fossé de dérivation** : un profil bombé évite les flaques destructrices et renvoie l'eau vers un accotement enherbé ou un **fossé de dérivation à faible pente (< 1–2 %)** qui dirige calmement le ruissellement vers une haie ou une mare sans déclencher d'érosion en aval ([Ch. 19.4](/cours/hydrologie-keyline-mares-sources)).
 
 :::terrain Allées piétonnes et de brouette au potager à petit budget
 Hors passage de véhicule, 10–15 cm de **plaquettes forestières grossières sur géotextile ou cartons épais** créent une allée propre, perméable et antidérapante à recharger tous les 3 ans.

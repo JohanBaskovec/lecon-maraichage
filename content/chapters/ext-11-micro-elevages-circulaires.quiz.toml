@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 22.3 — Micro-élevages circulaires : BSF, escargots, lombriculture & spiruline"
+intro = "Huit questions pratiques sur la biologie et le cadre UE de la mouche soldat noire, le parc et le calcium des escargots, la différence entre lombrithé oxygéné et jus de percolation, et la conduite sûre de la spiruline artisanale."
+
+[[questions]]
+id = "microel-q1"
+kind = "choice"
+image = "micro-elevages-bsf-escargots-spiruline.webp"
+prompt = "En observant les quatre micro-élevages circulaires illustrés sur cette planche, lequel repose sur une rampe inclinée à 35–40° permettant aux pré-nymphes de s'auto-récolter spontanément pour fournir ~40 % de protéines et un rapport Ca/P optimal aux volailles et poissons ?"
+options = [
+  "Le bassin de spiruline alcalophile sous serre",
+  "Le parc d'héliciculture sous planches inclinées",
+  "Le digesteur à mouche soldat noire (Hermetia illucens, BSF)",
+  "Le lombricomposteur à flux continu d'Eisenia fetida"
+]
+correct_index = 2
+explanation = "Au stade pré-nymphe, les larves de mouche soldat noire vident leur tube digestif et migrent instinctivement hors du substrat humide en grimpant la rampe à 35–40° vers un seau sec, offrant ~40 % de protéines, ~30 % de lipides et un rapport Ca/P de 2,5:1 à 4:1 idéal pour les poules et poissons."
+
+[[questions]]
+id = "microel-q2"
+kind = "choice"
+prompt = "Dans l'Union européenne (règlement CE 1069/2009), quel substrat est légalement autorisé pour nourrir des larves de mouche soldat noire (BSF) destinées à des animaux de rente dont les produits (œufs, viande, poisson) sont vendus ?"
+options = [
+  "Des restes d'abattoir, de viande et de poisson mélangés à du fumier de porc",
+  "Uniquement des substrats végétaux propres de qualité alimentaire ou agricole (écarts de triage fruits/légumes sains, drêches de brasserie, son, issues de céréales)",
+  "N'importe quel contenu de poubelle ménagère car les larves stérilisent tous les prions",
+  "Exclusivement de la sciure de résineux sèche sans humidité"
+]
+correct_index = 1
+explanation = "En UE, les insectes d'élevage sont des animaux d'élevage : le règlement CE 1069/2009 interdit strictement de les nourrir avec des déchets de cuisine carnés, des sous-produits d'abattoir ou du fumier/lisier pour alimenter des animaux mis sur le marché. Seuls des substrats végétaux propres sont autorisés."
+
+[[questions]]
+id = "microel-q3"
+kind = "choice"
+prompt = "En héliciculture familiale (Helix aspersa Petit-Gris ou Gros-Gris), quel complément minéral est absolument indispensable en permanence dans le parc pour éviter les coquilles molles et le cannibalisme coquillier ?"
+options = [
+  "Du carbonate de calcium (CaCO₃ : craie broyée, lithothamne ou coquilles d'œufs finement pulvérisées)",
+  "Du chlorure de sodium (sel de cuisine pur) saupoudré sur les abris",
+  "De la fleur de soufre pour acidifier le sol sous pH 5,0",
+  "Du sulfate de cuivre pur répandu sur le trèfle"
+]
+correct_index = 0
+explanation = "La coquille représente 25 à 35 % du poids sec de l'escargot : sans apport constant de carbonate de calcium assimilable (CaCO₃), la croissance s'arrête, les coquilles restent cassantes et les escargots râpent celles de leurs congénères. Le sel et le cuivre leur sont au contraire mortels ou fortement répulsifs."
+
+[[questions]]
+id = "microel-q4"
+kind = "choice"
+prompt = "Quelle est la différence agronomique essentielle entre le jus de percolation (robinet inférieur d'un lombricomposteur) et un véritable lombrithé oxygéné (AACT) ?"
+options = [
+  "Il n'existe aucune différence : le jus du robinet peut être pulvérisé pur sur les salades juste avant récolte",
+  "Le jus de percolation est plus riche en oxygène dissous que le lombrithé bullé",
+  "Le jus de percolation est un lixiviat souvent pauvre en oxygène (à utiliser uniquement dilué 1:10 au sol), tandis que le vrai lombrithé est brassé activement 18–24 h par un bulleur puissant (O₂ > 6 mg/L) et employé dans les 4 heures",
+  "Le lombrithé oxygéné se conserve 2 ans en bidon fermé hermétiquement au soleil"
+]
+correct_index = 2
+explanation = "Le lixiviat qui s'égoutte d'un lombricomposteur est souvent hypoxique et s'emploie uniquement dilué au 1/10ᵉ au pied des plantes. Le vrai lombrithé oxygéné (AACT) multiplie une flore aérobie par bullage intense pendant 18–24 h et doit être utilisé dans les 4 h suivant l'arrêt du bulleur (odeur de sous-bois frais)."
+
+[[questions]]
+id = "microel-q5"
+kind = "choice"
+prompt = "Comment la culture artisanale de spiruline (Arthrospira platensis) en bassin ouvert sous serre évite-t-elle d'être envahie par la plupart des algues concurrentes et bactéries pathogènes ?"
+options = [
+  "En ajoutant de l'eau de Javel chaque matin avant la récolte",
+  "En maintenant un milieu alcalin et salin à pH 10,0–11,2 (tamponné au bicarbonate de soude NaHCO₃), entre 25 et 35 °C, avec un brassage doux et une souche certifiée contrôlée au microscope",
+  "En acidifiant l'eau à pH 3,5 avec du vinaigre blanc et en chauffant à 55 °C",
+  "En cultivant dans un bassin profond de 2 m sans aucune agitation"
+]
+correct_index = 1
+explanation = "Arthrospira platensis est une cyanobactérie alcalophile : le pH 10,0–11,2 obtenu au bicarbonate de soude bloque la grande majorité des contaminants. On veille en plus à utiliser une souche certifiée contrôlée au microscope (risque microcystines si chute de pH) et des intrants purs sans métaux lourds."
+
+[[questions]]
+id = "microel-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : La mouche soldat noire adulte (Hermetia illucens) ne possède pas de pièces buccales fonctionnelles ; elle ne mange pas, ne pique pas et ne transmet pas de maladies."
+answer = true
+explanation = "Vrai ! Contrairement à la mouche domestique, la mouche soldat noire adulte vit 5 à 8 jours uniquement sur ses réserves larvaires : elle ne se nourrit pas sur les aliments, ne pique pas et n'envahit pas les maisons."
+
+[[questions]]
+id = "microel-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : En climat tempéré français, il est écologiquement et économiquement pertinent de chauffer électriquement un bassin de spiruline à 28 °C tout l'hiver (de novembre à mars) afin de récolter 12 mois sur 12."
+answer = false
+explanation = "Faux ! Maintenir un bassin à 25–35 °C en hiver en France consommerait des milliers de kWh électriques pour quelques kilos de poudre sèche. La spiruline artisanale est une culture strictement saisonnière (avril/mai à septembre/octobre) sous serre solaire passive, avec hivernage d'une petite culture mère."
+
+[[questions]]
+id = "microel-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés de la récolte et transformation hygiénique de la spiruline artisanale :"
+steps = [
+  "Contrôler la densité au disque de Secchi (2–3 cm) et l'aspect des spirales au microscope, puis récolter le matin",
+  "Filtrer la culture sur un tamis nylon alimentaire de 30–50 µm en renvoyant le filtrat alcalin dans le bassin",
+  "Presser doucement la biomasse verte en pâte (~20 % MS) puis l'extruder en fins spaghettis de 1–2 mm sur claies inox",
+  "Sécher rapidement au déshydrateur ventilé à 40–45 °C (4–6 h, jamais > 55 °C) jusqu'à < 7–8 % d'humidité et stocker à l'abri de la lumière"
+]
+explanation = "Contrôle Secchi/microscope le matin → filtration sur tamis 30–50 µm (circuit fermé du filtrat) → pressage doux et extrusion en spaghettis → séchage doux ventilé à 40–45 °C pour préserver phycocyanine et nutriments."

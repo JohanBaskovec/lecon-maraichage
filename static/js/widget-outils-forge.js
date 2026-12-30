@@ -371,7 +371,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Atelier Bois Vert &amp; Forge • Chapitre 28.2</p>
+          <p class="lab-kicker">Atelier Bois Vert &amp; Forge • Chapitre 30.2</p>
           <h3>Choix d'essence, fil du bois &amp; simulateur thermique trempe / revenu</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

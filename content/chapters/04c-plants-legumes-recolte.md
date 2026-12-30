@@ -56,7 +56,7 @@ meta: Mars–avril (sol ≥ 8–10 °C, hors fortes gelées)
 
 - **Pré-germination** : 3 à 4 semaines en clayette à la **lumière fraîche (10–15 °C)** pour obtenir des **germes courts (1–2 cm), trapus et vert-violacé** *(éviter les longs germes blancs cassants qui filent dans le noir)*.
 - **Plantation** : **plants certifiés bio** uniquement (jamais de pommes de terre alimentaires de supermarché), **germes vers le haut à 10–12 cm**, tous les **35–40 cm** (2 rangs sur 80 cm).
-- **Soin** : compost mûr bienvenu, **jamais de fumier frais** (gale commune, *Streptomyces scabiei*) ; **buttez** dès 20 cm de feuillage ([chapitres 6.2](/cours/tuteurage-taille-irrigation) & [13.1](/cours/maitrise-solanacees)).
+- **Soin** : compost mûr bienvenu, **jamais de fumier frais** (gale commune, *Streptomyces scabiei*) ; **buttez** dès 20 cm de feuillage ([chapitres 6.2](/cours/tuteurage-taille-irrigation) & [10.1](/cours/maitrise-solanacees)).
 
 ---
 image: carte-tubercule-ail.webp
@@ -79,7 +79,7 @@ titre: 3. Oignon & échalote
 meta: Mars–avril (février–mars en climat doux ; octobre–novembre pour l'échalote grise)
 
 - **Plantation** : enfoncez **pointe affleurant tout juste la surface (0,5 à 1 cm au maximum)**, tous les **10–12 cm** (15–18 cm pour l'échalote), 3–4 rangs sur 80 cm *(l'**échalote grise**, Allium oschaninii, se plante à l'automne)*.
-- **Triez vos calibres** : gardez les **petits calibres fermes (10–16 mm)** pour la garde ! Les gros (**> 18–20 mm**) vernalisent au froid printanier et montent en fleurs ([chapitre 13.2](/cours/maitrise-racines-alliacees) — mangez-les en oignons frais).
+- **Triez vos calibres** : gardez les **petits calibres fermes (10–16 mm)** pour la garde ! Les gros (**> 18–20 mm**) vernalisent au froid printanier et montent en fleurs ([chapitre 10.2](/cours/maitrise-racines-alliacees) — mangez-les en oignons frais).
 - **Sol & eau** : **zéro compost frais ni fumier**, stoppez l'arrosage dès que le feuillage jaunit et se couche.
 :::
 

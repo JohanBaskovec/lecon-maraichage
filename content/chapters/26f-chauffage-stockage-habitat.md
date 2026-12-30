@@ -29,7 +29,7 @@ ton: terracotta
 titre: 1. Poêle à bois bûches (étanche)
 meta: Rendement 70–85 % · 100 % sans électricité
 
-- **Atouts** : fonctionne **sans électricité**, fiable, prix accessible (1 500–4 500 € posé), combustible local à condition de brûler du **bois sec (`H < 20 %`)** ([Ch. 26.2](/cours/cuisson-sobre-froid-et-bois-energie)).
+- **Atouts** : fonctionne **sans électricité**, fiable, prix accessible (1 500–4 500 € posé), combustible local à condition de brûler du **bois sec (`H < 20 %`)** ([Ch. 32.2](/cours/cuisson-sobre-froid-et-bois-energie)).
 - **Limite clé** : chaleur **convective rapide** — tendance à surchauffer les petits espaces puis à refroidir dès que le feu meurt (ne faites jamais « couver » le feu la nuit : goudron/bistre + pollution **`PM₂,₅`** + risque d'incendie !).
 - **En tiny house / roulotte** : choisir un **mini-poêle étanche (2–4 kW)** à prise d'air extérieure dédiée.
 
@@ -76,18 +76,18 @@ meta: COP 3,0–4,5 · très faible corvée
 - **Maison passive (90 m², ~15 kWh/m²)** : **~1 stère/an** (et **2 à 3 stères/an** pour une maison neuve RE2020 ~45 kWh/m², bois feuillu dur sec `H < 20 %`).
 - **Maison isolée des années 1990–2005 (100 m², ~95 kWh/m²)** : **5 à 7 stères/an**.
 - **Ancienne maison mal isolée (100 m², ~190 kWh/m²)** : **10 à 15+ stères/an** *(preuve chiffrée que l'isolation paie chaque hiver !)*
-- Rappel essentiel du [Ch. 26.2](/cours/cuisson-sobre-froid-et-bois-energie) : fendez vos bûches dès l'abattage, séchez **18–24 mois** sur palettes **ventilées** et couvertes **uniquement sur le dessus**, et pratiquez l'allumage **par le haut (*top-down*)** + **1 à 2 ramonages mécaniques par an** (minimum 1/an au niveau national depuis le décret n° 2023-641, et **2/an** dont 1 en période de chauffe dans de nombreux départements — vérifiez l'arrêté local et votre assurance !).
+- Rappel essentiel du [Ch. 32.2](/cours/cuisson-sobre-froid-et-bois-energie) : fendez vos bûches dès l'abattage, séchez **18–24 mois** sur palettes **ventilées** et couvertes **uniquement sur le dessus**, et pratiquez l'allumage **par le haut (*top-down*)** + **1 à 2 ramonages mécaniques par an** (minimum 1/an au niveau national depuis le décret n° 2023-641, et **2/an** dont 1 en période de chauffe dans de nombreux départements — vérifiez l'arrêté local et votre assurance !).
 
 ## 3. Stocker la nourriture à l'échelle de l'habitat : les 4 zones thermiques
 
-Conserver des mois de nourriture sans remplir deux congélateurs gourmands en électricité (surtout précieux en site isolé !) repose sur **quatre zones complémentaires**, en écho aux techniques de bocaux, lactofermentation et stérilisation sûre des [Ch. 10.4](/cours/conservation-lactofermentation) et [Ch. 23.3](/cours/transformation-conservation-complete) :
+Conserver des mois de nourriture sans remplir deux congélateurs gourmands en électricité (surtout précieux en site isolé !) repose sur **quatre zones complémentaires**, en écho aux techniques de bocaux, lactofermentation et stérilisation sûre des [Ch. 27.1](/cours/conservation-lactofermentation) et [Ch. 27.3](/cours/transformation-conservation-complete) :
 
 | Zone de stockage | Température & HR cibles | Comment l'aménager ? | Ce qu'on y stocke sans perte |
 | --- | --- | --- | --- |
 | **1. Cave / caveau enterré** | **10 – 12 °C** · 80–90 % HR | Enterré **≥ 2 m** (ou adossé au nord sous terre, aération douce + grille anti-rongeurs) — **0 W !** | Carottes/betteraves en sable légèrement humide, pommes de terre (au noir !), bocaux stérilisés, lactofermentations, vin/cidre *(jamais de pommes/poires mêlées aux carottes : l'**éthylène** rend les carottes amères !)* |
 | **2. Cellier frais & sec** | **12 – 16 °C** · 55–70 % HR | Pièce orientée au nord, peu chauffée, ventilée, à l'abri du gel et de la lumière directe | **Courges d'hiver**, **ail**, oignons et échalotes (au sec ventilé), **conserves**, huiles fermées, sirops, vinaigre |
 | **3. Placard sec anti-nuisibles** | **15 – 20 °C** · < 60 % HR | **Bocaux en verre, boîtes en métal ou seaux PEHD alimentaires étanches** *(zéro carton ni sachet fin !)* | **Céréales** (blé, riz, avoine), **légumineuses** (lentilles, pois chiches, haricots secs), farines (rotation rapide < 6 mois), pâtes, sel, sucre |
-| **4. Froid actif sobre** | **2 – 4 °C** (réfrigérateur) / **−18 °C** | **Frigo-coffre** (congélateur coffre converti sur thermostat ou modèle marin 12/24 V à ouverture par le haut : l'air froid, plus dense, reste au fond → **−40 à −60 % d'électricité** par rapport à une porte verticale !), ou chambre froide ([Ch. 23.1](/cours/autoconstruction-abris-chambre-froide)) | Produits laitiers, restes cuits, légumes-feuilles très frais, viandes et poissons |
+| **4. Froid actif sobre** | **2 – 4 °C** (réfrigérateur) / **−18 °C** | **Frigo-coffre** (congélateur coffre converti sur thermostat ou modèle marin 12/24 V à ouverture par le haut : l'air froid, plus dense, reste au fond → **−40 à −60 % d'électricité** par rapport à une porte verticale !), ou chambre froide ([Ch. 25.2](/cours/autoconstruction-abris-chambre-froide)) | Produits laitiers, restes cuits, légumes-feuilles très frais, viandes et poissons |
 
 ### Quatre règles pratiques de garde-manger longue durée
 1. **Règle d'or `PEPS` / `FIFO`** (*Premier Entré, Premier Sorti*) : inscrivez toujours la date au marqueur et rangez les nouveaux achats/bocaux **au fond**, pour consommer systématiquement les plus anciens en premier.

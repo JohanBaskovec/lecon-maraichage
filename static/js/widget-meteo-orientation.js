@@ -309,7 +309,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Atelier de terrain • Chapitre 32.1</p>
+          <p class="lab-kicker">Atelier de terrain • Chapitre 20.4</p>
           <h3>Lire nuages/baromètre &amp; calculer le Sud solaire en France</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

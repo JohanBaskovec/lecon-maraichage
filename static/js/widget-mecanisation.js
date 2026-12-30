@@ -189,7 +189,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur d'équipement &amp; rentabilité • Chapitre 21.6</p>
+          <p class="lab-kicker">Simulateur d'équipement &amp; rentabilité • Chapitre 25.1</p>
           <h3>Calibrez votre niveau de mécanisation et d'automatisation</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

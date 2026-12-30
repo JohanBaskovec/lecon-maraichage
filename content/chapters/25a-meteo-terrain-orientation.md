@@ -42,7 +42,7 @@ Beaucoup de jardiniers s'étonnent de retrouver leurs pommes de terre ou leurs j
 Le **point de rosée** est la température à laquelle l'air ambiant doit refroidir (à pression atmosphérique et teneur en vapeur d'eau constantes) pour atteindre 100 % d'humidité relative et condenser sa vapeur d'eau en rosée (ou en **gelée blanche / givre** sous 0 °C).
 
 - **Repère pratique en fin d'après-midi** : lors d'une nuit radiative calme, la température nocturne descend vite jusqu'au point de rosée, puis la condensation libère de la chaleur latente qui freine nettement la chute thermique.
-- **Règle de vigilance** : si, vers 18–19 h par ciel clair et vent nul, l'air est sec avec un **point de rosée ≤ 0 °C** (ex. 8 °C et 45 % d'humidité relative → point de rosée à −3 °C), le risque de gel au ras du sol avant l'aube est **très élevé**. Posez un voile d'hivernage P17 (double épaisseur si besoin) dès la fin d'après-midi pour piéger la chaleur encore stockée dans le sol ([Ch. 8.2](/cours/quatre-saisons-et-graines)).
+- **Règle de vigilance** : si, vers 18–19 h par ciel clair et vent nul, l'air est sec avec un **point de rosée ≤ 0 °C** (ex. 8 °C et 45 % d'humidité relative → point de rosée à −3 °C), le risque de gel au ras du sol avant l'aube est **très élevé**. Posez un voile d'hivernage P17 (double épaisseur si besoin) dès la fin d'après-midi pour piéger la chaleur encore stockée dans le sol ([Ch. 8.3](/cours/quatre-saisons-et-graines)).
 
 ### L'effet de foehn en montagne et en piémont
 
@@ -50,12 +50,12 @@ Lorsqu'une masse d'air humide aborde un massif montagneux (Vosges, Pyrénées, A
 
 ## 3. Dictons météo au tamis scientifique
 
-Comme pour les croyances lunaires ([Ch. 9.3](/cours/mythes-et-science-potager)), les dictons paysans mêlent des observations physiques remarquables et des confusions entre corrélation et causalité :
+Comme pour les croyances lunaires ([Ch. 15.1](/cours/mythes-et-science-potager)), les dictons paysans mêlent des observations physiques remarquables et des confusions entre corrélation et causalité :
 
 | Dicton traditionnel | Verdict scientifique | Explication physique réelle |
 | --- | --- | --- |
 | **« Rouge le soir, espoir ; rouge le matin, pluie en chemin »** | **Fondé** *(aux latitudes tempérées)* | Par la **diffusion de Rayleigh**, le Soleil bas sur l'horizon traverse une grande épaisseur d'atmosphère : les longueurs d'onde bleues sont diffusées et seules les rouges atteignent nos yeux. En Europe, les perturbations circulent majoritairement d'**Ouest en Est**. Un ciel rouge au coucher (à l'Ouest) traverse un air sec et poussiéreux sous hautes pressions qui arrive vers nous ; un ciel rouge au lever (à l'Est) signifie que l'air sec est déjà parti à l'Est et que les rayons rasants éclairent par-dessous des nuages humides arrivant de l'Ouest. |
-| **« La lune rousse gèle et brûle les bourgeons »** | **Faux** *(confusion corrélation / causalité)* | La Lune ne réfléchit qu'une infime fraction de lumière solaire et ne produit aucun rayonnement refroidissant ! Si les jeunes pousses gèlent les nuits où la pleine lune d'avril-mai est bien visible, c'est uniquement parce que le **ciel est parfaitement dégagé** — condition directe d'une **gelée radiative** ([Ch. 9.3](/cours/mythes-et-science-potager)). |
+| **« La lune rousse gèle et brûle les bourgeons »** | **Faux** *(confusion corrélation / causalité)* | La Lune ne réfléchit qu'une infime fraction de lumière solaire et ne produit aucun rayonnement refroidissant ! Si les jeunes pousses gèlent les nuits où la pleine lune d'avril-mai est bien visible, c'est uniquement parce que le **ciel est parfaitement dégagé** — condition directe d'une **gelée radiative** ([Ch. 15.1](/cours/mythes-et-science-potager)). |
 | **« Les Saints de Glace (11–13 mai) apportent toujours le gel »** | **Statistiquement non significatif** | Les longues séries climatologiques de Météo-France ne montrent aucun pic systématique de froid calé sur les 11, 12 et 13 mai. Ces dates restent un simple **repère mnémotechnique pratique** de fin statistique des gelées tardives en plaine dans la moitié Nord avant de repiquer tomates, haricots et courges ([Ch. 8.1](/cours/calendrier-premiere-saison)). |
 
 ## 4. S'orienter sur le terrain sans GPS ni boussole

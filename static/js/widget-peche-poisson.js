@@ -259,7 +259,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Pêche durable &amp; sécurité alimentaire • Chapitre 25.12</p>
+        <p class="lab-kicker">Pêche durable &amp; sécurité alimentaire • Chapitre 22.2</p>
         <h3>Guide réglementaire de pêche en eau douce &amp; protocole ikejime / sanitaire</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

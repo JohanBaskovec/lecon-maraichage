@@ -106,7 +106,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-agroforesterie",
   exerciseId: "atelier-agroforesterie",
-  kicker: "Atelier agroforesterie • Chapitre 15.3",
+  kicker: "Atelier agroforesterie • Chapitre 18.3",
   heading: "Concevoir un verger-potager productif et résilient",
   tablistLabel: "Choisir un cas d'agroforesterie",
   tabPrefix: "Cas",

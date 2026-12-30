@@ -80,7 +80,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Assistant réglementaire • Chapitre 25.10</p>
+          <p class="lab-kicker">Assistant réglementaire • Chapitre 23.4</p>
           <h3>Assistant réglementaire &amp; sanitaire (France)</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : "Liste de contrôle interactive"}</span>

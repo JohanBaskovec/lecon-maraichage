@@ -131,7 +131,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Biomécanique &amp; ergonomie • Chapitre 31.1</p>
+        <p class="lab-kicker">Biomécanique &amp; ergonomie • Chapitre 35.1</p>
         <h3>Simulateur lombaire L5–S1 &amp; calcul de vos hauteurs d'outils / établi</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

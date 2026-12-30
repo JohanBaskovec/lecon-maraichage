@@ -98,7 +98,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur apicole • Chapitre 25.5</p>
+          <p class="lab-kicker">Simulateur apicole • Chapitre 22.4</p>
           <h3>Évaluateur d'implantation apicole &amp; équilibre pollinisateurs</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

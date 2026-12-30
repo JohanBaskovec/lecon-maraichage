@@ -17,14 +17,14 @@ image = "sauvage-ortie-dioique.webp"
 harvest_months = [3, 4, 5, 6, 9, 10]
 flower_months = [6, 7, 8, 9]
 parts_used = "Jeunes sommités (4 à 6 feuilles tendres), graines vertes, tiges mûres d'automne (fibres)"
-habitat = "Sols frais, humifères et riches en azote : lisières, haies, bords de chemins, friches (Ch. 20.1)"
+habitat = "Sols frais, humifères et riches en azote : lisières, haies, bords de chemins, friches (Ch. 9.5)"
 identification = "Tige dressée de section carrée ; feuilles opposées, ovales-cordées, fortement dentées et couvertes de poils urticants siliceux ; petites fleurs verdâtres en grappes pendantes."
 uses = "Cuisine très nutritive (protéines, fer, calcium, vitamine C : soupe, pesto, quiche, tisane), extrait fermenté biostimulant (traces d'azote et de fer), teinture végétale vert-olive et cordage solide (fibres libériennes des tiges d'automne)."
 preparation = "Cueillir avec des gants les 4 à 6 dernières feuilles avant floraison. La cuisson, le séchage complet ou le mixage fin brisent et neutralisent les poils urticants (histamine, acétylcholine, sérotonine et acides oxalique/tartrique). Pour le cordage : récolter en août–octobre et écorcer la tige."
 toxic_lookalikes = ["Lamier blanc (non toxique, fleurs blanches, non urticant)", "Ortie brûlante (Urtica urens, annuelle, également comestible)"]
 safety_warning = "Plante très sûre pour débuter. Éviter les stations situées au bord de routes, sur gravats ou fumiers frais (l'ortie accumule facilement les nitrates). En fin de saison, les feuilles âgées deviennent riches en cystolithes calcaires irritants : privilégier les jeunes pousses."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "pissenlit"
@@ -47,7 +47,7 @@ preparation = "Laver soigneusement les feuilles en plusieurs eaux. Pour la racin
 toxic_lookalikes = ["Porcelle enracinée & Liondent (tiges pleines/poilues, également comestibles)", "Laitue vireuse (tige feuillée ramifiée, très amère, à éviter)"]
 safety_warning = "Une des meilleures plantes pour débutants (aucun sosie mortel). Par précaution sanitaire contre l'échinococcose alvéolaire dans les régions concernées (Est/Nord-Est), cuire les feuilles cueillies dans des prairies fréquentées par les renards."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "plantain-lanceole"
@@ -63,14 +63,14 @@ image = "sauvage-plantain-lanceole.webp"
 harvest_months = [3, 4, 5, 6, 7, 8, 9, 10]
 flower_months = [4, 5, 6, 7, 8, 9]
 parts_used = "Jeunes feuilles tendres, jeunes épis floraux verts, graines (mucilage)"
-habitat = "Prairies, chemins tassés, pelouses, bordures de potager (bio-indicateur de sol compacté, Ch. 20.1)"
+habitat = "Prairies, chemins tassés, pelouses, bordures de potager (bio-indicateur de sol compacté, Ch. 9.5)"
 identification = "Rosette basale de feuilles à 3 à 7 nervures parallèles très marquées (allongées pour P. lanceolata, larges ovales pour P. major) ; hampe florale nue terminée par un épi brun-vert entouré d'étamines pâles."
 uses = "Jeunes feuilles fines en salade ou poêlées (saveur proche du champignon de Paris sur les jeunes boutons !), cataplasme d'urgence broyé sur piqûres d'ortie ou d'insecte, macérat huileux apaisant et sirop adoucissant (mucilages)."
 preparation = "Cueillir les feuilles tendres du cœur de la rosette (les vieilles feuilles deviennent fibreuses). Sur une piqûre : mâcher ou froisser vigoureusement 2 feuilles propres jusqu'au suc vert et appliquer sur la peau."
 toxic_lookalikes = ["Digitale pourpre (feuilles molles veloutées à nervures en réseau réticulé, jamais parallèles — MORTELLE !)"]
 safety_warning = "Toujours vérifier les nervures strictement parallèles qui se rejoignent à la pointe et à la base (elles se détachent en filaments élastiques quand on déchire la feuille) : cela élimine instantanément tout risque de confusion avec la digitale."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "ail-des-ours"
@@ -93,7 +93,7 @@ preparation = "Cueillir feuille par feuille en vérifiant chaque pétiole et l'o
 toxic_lookalikes = ["Muguet de mai (Convallaria majalis — MORTEL)", "Colchique d'automne (Colchicum autumnale — MORTEL)", "Arum tacheté (Arum maculatum — TOXIQUE)"]
 safety_warning = "CONFUSIONS MORTELLES FRÉQUENTES chaque printemps ! Muguet (2 feuilles coriaces engainant la tige, sans odeur d'ail) et colchique (feuilles charnues rigides sans pétiole en rosette dressée, sans odeur) poussent dans les MÊMES sous-bois. Ne jamais faucher par poignées."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "alliaire-officinale"
@@ -116,7 +116,7 @@ preparation = "Utiliser de préférence crue ou ajoutée hors du feu en fin de c
 toxic_lookalikes = ["Aucun sosie mortel si l'on vérifie à la fois les fleurs blanches à 4 pétales en croix et l'odeur d'ail franche"]
 safety_warning = "Beaucoup plus sûre que l'ail des ours pour les débutants ! Comme toute Brassicacée sauvage, consommer en quantités culinaires raisonnables."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "chenopode-blanc"
@@ -132,14 +132,14 @@ image = "sauvage-chenopode-blanc.webp"
 harvest_months = [5, 6, 7, 8, 9]
 flower_months = [7, 8, 9, 10]
 parts_used = "Jeunes pousses et feuilles tendres, sommités en boutons, graines (proches du quinoa)"
-habitat = "Sols travaillés, potagers, tas de compost, friches riches en azote (Ch. 20.1)"
+habitat = "Sols travaillés, potagers, tas de compost, friches riches en azote (Ch. 9.5)"
 identification = "Tige dressée striée parfois teintée de rouge aux nœuds ; feuilles alternes losangiques dentées, vert-gris, couvertes d'une fine poudre farineuse blanc-argenté surtout au cœur des jeunes pousses ; glomérules de minuscules fleurs vertes."
 uses = "Excellent légume-feuille d'été remplaçant l'épinard quand celui-ci monte en graines (tombée à la poêle, tartes, soupes) ; graines abondantes en automne, parentes botaniques directes du quinoa."
 preparation = "Rincer et cuire quelques minutes à l'eau ou à la vapeur (jeter l'eau de cuisson si vous en mangez de grandes portions, ce qui réduit l'acide oxalique et les saponines). Pour les graines : vanner puis rincer longuement avant cuisson."
 toxic_lookalikes = ["Morelle noire (Solanum nigrum — fleurs blanches à anthères jaunes et baies rondes vertes puis noires, TOXIQUE ; jamais de poudre farineuse !)", "Datura stramoine (feuilles fétides, grandes fleurs blanches en trompette — MORTEL)"]
 safety_warning = "Riche en acide oxalique (comme l'épinard ou la blette) et accumulateur de nitrates sur sols surfertilisés : consommer cuit, avec modération en cas d'antécédents de calculs rénaux oxaliques."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "stellaire-moyenne"
@@ -155,14 +155,14 @@ image = "sauvage-stellaire-moyenne.webp"
 harvest_months = [1, 2, 3, 4, 5, 10, 11, 12]
 flower_months = [1, 2, 3, 4, 5, 6, 9, 10, 11, 12]
 parts_used = "Tiges tendres, feuilles et fleurs blanches"
-habitat = "Potagers équilibrés, sols frais et fertiles, vergers, de l'automne au printemps (Ch. 20.1)"
+habitat = "Potagers équilibrés, sols frais et fertiles, vergers, de l'automne au printemps (Ch. 9.5)"
 identification = "Tige rampante tendre portant UNE SEULE ligne longitudinale de fins poils blancs qui change de côté à chaque nœud ; feuilles opposées ovales pointues ; minuscules fleurs blanches à 5 pétales profondément fendus en 2 (donnant l'aspect de 10 pétales)."
 uses = "Salade d'hiver croquante à saveur douce de maïs jeune ou de petit pois, pesto vert, ajout minute dans une soupe ; très appréciée aussi par les poules."
 preparation = "Couper les sommités tendres aux ciseaux, rincer à l'eau fraîche et les consommer crues ou juste tombées. Les tiges plus âgées ont un petit filament central élastique que l'on peut hacher finement."
 toxic_lookalikes = ["Mouron rouge / bleu (Lysimachia arvensis — tige carrée glabre, fleurs orange-rouge ou bleues, TOXIQUE)", "Euphorbe réveil-matin (latex blanc irritant à la cassure — TOXIQUE)"]
 safety_warning = "Vérifiez toujours la fleur blanche étoilée ET la ligne unique de poils blancs sur une tige ronde sans latex : cela la distingue à 100 % du mouron rouge (fleurs orange/bleues, toxique) et des euphorbes (latex blanc)."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "berce-commune"
@@ -185,7 +185,7 @@ preparation = "Cueillir avec des gants, à l'ombre ou le soir, en évitant tout 
 toxic_lookalikes = ["Berce du Caucase (Heracleum mantegazzianum — géante 2 à 5 m, taches pourpres, brûlures graves !)", "Grande ciguë (Conium maculatum — tige GLABRE tachée de pourpre, feuilles finement découpées, odeur d'urine — MORTELLE !)", "Panais sauvage (sève également phototoxique)"]
 safety_warning = "RÉSERVÉE AUX CUEILLEURS EXPÉRIMENTÉS : 1) Famille des Apiacées comportant des espèces mortelles ; 2) Contient des furanocoumarines phototoxiques (phytophotodermatite = cloques et brûlures si la sève touche la peau puis les UV du soleil) ; ne JAMAIS toucher la berce du Caucase géante."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "egopode-podagraire"
@@ -208,7 +208,7 @@ preparation = "Cueillir les très jeunes feuilles tendres vert clair avant la fl
 toxic_lookalikes = ["Ciguës (Conium maculatum, Aethusa cynapium, Cicuta virosa — feuilles très finement découpées, jamais 3×3 larges folioles, odeur désagréable — MORTELLES)"]
 safety_warning = "Comme toute Apiacée, n'effectuer la cueillette qu'après avoir vérifié formellement le pétiole triangulaire en gouttière, l'architecture 3×3 des folioles larges et l'odeur nette de carotte/persil."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "petite-oseille"
@@ -224,14 +224,14 @@ image = "sauvage-petite-oseille.webp"
 harvest_months = [3, 4, 5, 6, 9, 10]
 flower_months = [5, 6, 7, 8]
 parts_used = "Jeunes feuilles acidulées"
-habitat = "Sols acides, siliceux ou sableux, landes, prairies pauvres et clairières (bio-indicatrice de sol acide, Ch. 20.1)"
+habitat = "Sols acides, siliceux ou sableux, landes, prairies pauvres et clairières (bio-indicatrice de sol acide, Ch. 9.5)"
 identification = "Petite vivace (10–30 cm) à feuilles en fer de hallebarde (hastées) munies de deux oreillettes basales pointant vers l'extérieur ; tiges grêles rougeâtres portant des panicules de minuscules fleurs rouge-rouille ; goût citronné vif."
 uses = "Touche acidulée remarquable dans une salade, une sauce au yaourt, avec du poisson ou des pommes de terre, en soupe légère."
 preparation = "Rincer et parsemer fraîche ou ajouter en toute fin de cuisson (elle fond immédiatement et prend une teinte kaki). Associer à un aliment riche en calcium (crème, fromage) qui fixe une partie des oxalates dans le tube digestif."
 toxic_lookalikes = ["Arum tacheté (grandes feuilles triangulaires coriaces luisantes à nervures ramifiées, saveur brûlante — TOXIQUE)"]
 safety_warning = "Riche en acide oxalique : consommer uniquement comme condiment/touche acidulée (quelques feuilles) ; la plante est déconseillée en quantité importante aux personnes sujettes aux calculs rénaux d'oxalate de calcium ou à la goutte."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "pourpier-maraicher"
@@ -254,7 +254,7 @@ preparation = "Cueillir les pousses tendres en fin de matinée (taux d'acide mal
 toxic_lookalikes = ["Euphorbe prostrée / couchée (Euphorbia maculata / prostrata — tiges fines exsudant un LATEX BLANC irritant à la cassure, feuilles minces souvent tachées de pourpre — TOXIQUE !)"]
 safety_warning = "Toujours casser une tige pour vérifier l'ABSENCE totale de latex blanc (le pourpier a une sève aqueuse transparente, jamais laiteuse) : cela élimine immédiatement toute euphorbe rampante. À modérer en cas de calculs rénaux oxaliques."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "lierre-terrestre"
@@ -277,7 +277,7 @@ preparation = "Employer avec légèreté comme une herbe aromatique (son goût r
 toxic_lookalikes = ["Lierre grimpant (Hedera helix — n'a RIEN à voir : liane ligneuse à feuilles coriaces triangulaires/lobées alternes, zéro odeur mentholée — TOXIQUE !)", "Bugle rampante (non toxique, feuilles allongées non crénelées)"]
 safety_warning = "Ne jamais confondre le nom commun « lierre terrestre » (Lamiacée basse, tige carrée aromatique, comestible) avec le « lierre grimpant » (Araliacée ligneuse toxique à l'ingestion !). Déconseillé à haute dose chez la femme enceinte (présence de pulégone en traces)."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 # ---------- 2. Fleurs, fruits, noix & graines sauvages (10 espèces) ----------
 
@@ -302,7 +302,7 @@ preparation = "Fleurs : secouer délicatement sans laver (pour garder le pollen)
 toxic_lookalikes = ["Sureau yèble (Sambucus ebulus — plante HERBACÉE non ligneuse disparaissant l'hiver, 7 à 11 folioles étroites, baies DRESSÉES vers le ciel, odeur fétide — TOXIQUE !)", "Sureau à grappes (Sambucus racemosa — moelle brunâtre, baies rouges — graines toxiques)"]
 safety_warning = "DEUX RÈGLES VITALES : 1) Toujours vérifier qu'il s'agit d'un arbuste LIGNEUX à baies PENDANTES (jamais le sureau yèble herbacé à baies dressées) ; 2) Ne JAMAIS manger les baies crues, ni les feuilles/écorce/graines (contiennent de la sambunigrine, glycoside cyanogène provoquant vomissements et diarrhées)."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "ronce-commune"
@@ -325,7 +325,7 @@ preparation = "Cueillir les mûres en hauteur (> 50 cm du sol, hors portée des 
 toxic_lookalikes = ["Aucun sosie toxique en Europe pour les mûres noires composées de drupéoles sur tiges à aiguillons"]
 safety_warning = "En zone d'échinococcose alvéolaire, cueillir impérativement au-dessus de 50 cm du sol ou cuire en confiture/coulis (> 65 °C)."
 chapter_slug = "vannerie-osier-paniers-plessis"
-chapter_number = "28.1"
+chapter_number = "30.1"
 
 [[wild_plants]]
 slug = "eglantier"
@@ -348,7 +348,7 @@ preparation = "Attendre qu'ils ramollissent après les premières gelées (octob
 toxic_lookalikes = ["Autres rosiers sauvages (tous comestibles de la même manière)"]
 safety_warning = "Les poils rigides entourant les graines à l'intérieur du fruit (« poil à gratter ») sont fortement irritants pour la bouche et le tube digestif : toujours épépiner et filtrer très finement avant consommation."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "aubepine"
@@ -371,7 +371,7 @@ preparation = "Récolter les fleurs au début de leur éclosion et sécher rapid
 toxic_lookalikes = ["Pyracantha / Cotonéaster (ornementaux à feuilles entières non lobées, à éviter)", "Prunellier (épines, fleurs avant les feuilles, baies bleu-noir pruinées : comestible après gel)"]
 safety_warning = "Ne jamais croquer ni broyer les noyaux des cenelles (traces de composés cyanogènes comme dans tous les noyaux de Rosacées). Demander un avis médical avant un usage médicinal régulier en cas de traitement cardiaque."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "noisetier-sauvage"
@@ -394,7 +394,7 @@ preparation = "Récolter les noisettes dès qu'elles brunissent et se détachent
 toxic_lookalikes = ["Charme commun (feuilles allongées nervurées en accordéon, fruits ailés — bois excellent en chauffage/maillets, non toxique)"]
 safety_warning = "Plante sans toxicité (hormis allergie connue aux fruits à coque ou au pollen de bétulacées). Ne coupez jamais toute une cépée sauvage : éclaircissez au plus 1/3 des tiges pour stimuler la repousse."
 chapter_slug = "vannerie-osier-paniers-plessis"
-chapter_number = "28.1"
+chapter_number = "30.1"
 
 [[wild_plants]]
 slug = "chene-glands"
@@ -417,7 +417,7 @@ preparation = "Trier les glands lourds sans trous, décortiquer et ôter la fine
 toxic_lookalikes = ["Marronnier d'Inde (Aesculus hippocastanum — feuilles palmées, bogue piquante, marron rond très brillant — TOXIQUE !)"]
 safety_warning = "Les glands crus sont très riches en tanins hydrolysables astringents et irritants (voire néphrotoxiques à forte dose) : ne JAMAIS consommer sans lessivage complet vérifié au goût (zéro âpreté). Ne jamais confondre avec le marron d'Inde toxique."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "tilleul"
@@ -433,14 +433,14 @@ image = "sauvage-tilleul.webp"
 harvest_months = [4, 5, 6, 7]
 flower_months = [6, 7]
 parts_used = "Jeunes feuilles tendres, inflorescences avec bractée ailée, liber (écorce interne) des rameaux coupés, bois tendre (sculpture & feu par friction)"
-habitat = "Forêts fraîches, parcs, allées, bocages (arbre mellifère majeur pour les abeilles, Ch. 25.5)"
+habitat = "Forêts fraîches, parcs, allées, bocages (arbre mellifère majeur pour les abeilles, Ch. 22.4)"
 identification = "Grand arbre à feuilles en cœur asymétrique finement dentées ; fleurs jaune-crème très parfumées portées par une bractée oblongue vert pâle en forme d'aile."
 uses = "Jeunes feuilles translucides en salade de printemps (douces et mucilagineuses), fleurs séchées en tisane calmante classique ; liber roui à l'eau donnant un des meilleurs cordages sauvages d'Europe ; bois excellent pour cuillères et planchette de feu à l'archet !"
 preparation = "Cueillir les fleurs juste ouvertes par temps sec et sécher à l'ombre. Pour le liber : prélever uniquement sur des branches déjà taillées ou tombées au printemps, écorcer et rouir 3 à 4 semaines dans l'eau pour séparer les rubans souples."
 toxic_lookalikes = ["Aucun sosie toxique pour les feuilles en cœur et fleurs à bractée ailée"]
 safety_warning = "Ne pas confondre avec le tilleul argenté (Tilia tomentosa, dessous des feuilles blanc feutré), moins apprécié en tisane. Ne jamais écorcer un arbre vivant sur pied : utiliser uniquement des branches de taille."
 chapter_slug = "cordages-noeuds-laine-textiles"
-chapter_number = "28.3"
+chapter_number = "30.4"
 
 [[wild_plants]]
 slug = "paquerette"
@@ -463,7 +463,7 @@ preparation = "Cueillir les fleurs épanouies en milieu de journée par temps se
 toxic_lookalikes = ["Grande marguerite (Leucanthemum vulgare — tige haute feuillée, également comestible jeune)", "Anthémis / camomilles (feuilles très finement découpées, jamais en spatule)"]
 safety_warning = "Plante très sûre pour initier petits et grands. Précaution habituelle chez les personnes allergiques aux Astéracées."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "violette-odorante"
@@ -486,7 +486,7 @@ preparation = "Cueillir les fleurs fraîchement ouvertes le matin. Ne pas les fa
 toxic_lookalikes = ["Violettes sauvages inodores (Viola reichenbachiana, V. riviniana — comestibles mais sans parfum)", "Ficaire (Ficaria verna — fleurs JAUNES luisantes, feuilles charnues, TOXIQUE crue)"]
 safety_warning = "Consommer uniquement les fleurs et les feuilles : le rhizome/racine contient des saponines émétiques (provoquant nausées et vomissements) et ne doit pas être consommé."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "reine-des-pres"
@@ -509,7 +509,7 @@ preparation = "Récolter les bouquets quand les 2/3 des fleurs sont ouvertes, s�
 toxic_lookalikes = ["Apiacées des zones humides comme l'œnanthe safranée (Oenanthe crocata — ombelles régulières en parapluie, feuilles glabres divisées type persil, zéro parfum d'amande — MORTELLE !)"]
 safety_warning = "Contient des dérivés salicylés : STRICTEMENT contre-indiquée en cas d'allergie à l'aspirine, de prise d'anticoagulants, d'ulcère gastrique ou chez la femme enceinte et le jeune enfant. Vérifier les feuilles duveteuses dessous et la grande foliole terminale trilobée (jamais d'ombelle régulière)."
 chapter_slug = "savonnerie-menage-cire-plantes"
-chapter_number = "27.3"
+chapter_number = "29.5"
 
 # ---------- 3. Plantes de soin domestique, tisanes & baumes (8 espèces) ----------
 
@@ -534,7 +534,7 @@ preparation = "Sécher les sommités fleuries en bouquets suspendus à l'ombre. 
 toxic_lookalikes = ["Grande ciguë (tige creuse glabre tachée de pourpre, fleurs en ombelles lâches et non en capitules serrés, odeur fétide — MORTELLE !)"]
 safety_warning = "Contient des lactones sesquiterpéniques (allergies possibles chez les personnes sensibles aux Astéracées) et des traces de thuyone : déconseillée pendant la grossesse et à doses élevées prolongées. Vérifier l'odeur aromatique camphrée et les vrais petits capitules de marguerite miniature."
 chapter_slug = "savonnerie-menage-cire-plantes"
-chapter_number = "27.3"
+chapter_number = "29.5"
 
 [[wild_plants]]
 slug = "millepertuis-perfore"
@@ -557,7 +557,7 @@ preparation = "Remplir un bocal de sommités fleuries légèrement fanées (24 h
 toxic_lookalikes = ["Séneçon de Jacob (Jacobaea vulgaris — fleurs composées, feuilles très découpées, pas de tige à 2 arêtes ni de points translucides — HÉPATOTOXIQUE !)"]
 safety_warning = "DEUX PRÉCAUTIONS PHARMACOLOGIQUES MAJEURES : 1) En usage cutané, l'hypéricine est fortement PHOTOSENSIBILISANTE (ne JAMAIS s'exposer au soleil dans les 12–24 h après application !). 2) En usage interne, le millepertuis est un puissant inducteur des enzymes CYP450 et de la P-gp qui ANNIHILE l'efficacité de nombreux médicaments vitaux (contraception orale, anticoagulants, immunosuppresseurs, antiépileptiques, certains tricycliques), et expose à un risque grave de syndrome sérotoninergique avec les antidépresseurs (ISRS, IRSNa, IMAO) : ne jamais ingérer sans avis médical ou pharmaceutique."
 chapter_slug = "savonnerie-menage-cire-plantes"
-chapter_number = "27.3"
+chapter_number = "29.5"
 
 [[wild_plants]]
 slug = "camomille-matricaire"
@@ -580,7 +580,7 @@ preparation = "Couper un capitule en deux dans la hauteur pour confirmer le réc
 toxic_lookalikes = ["Camomille puante (Anthemis cotula — réceptacle PLEIN avec paillettes, odeur désagréable, irritante)", "Matricaire inodore (Tripleurospermum inodorum — réceptacle plein, sans parfum)"]
 safety_warning = "Test infaillible : odeur douce de pomme + cœur jaune conique CREUX lorsqu'on le fend à l'ongle. Précaution en cas d'allergie connue aux Astéracées."
 chapter_slug = "savonnerie-menage-cire-plantes"
-chapter_number = "27.3"
+chapter_number = "29.5"
 
 [[wild_plants]]
 slug = "consoude-officinale"
@@ -598,12 +598,12 @@ flower_months = [5, 6, 7, 8]
 parts_used = "Feuilles (paillage, extrait fermenté à ratio K/N élevé, cataplasme externe), racine (baume externe sur peau intacte)"
 habitat = "Fossés humides, bords de rivières, prairies fraîches, haies humides (et cultivée en bordure de potager)"
 identification = "Grande vivace (0,6–1,2 m) à tige ailée et hérissée de poils raides ; grandes feuilles lancéolées rugueuses décurrentes le long de la tige ; fleurs en clochettes tubulaires violettes, roses ou crème groupées en cymes enroulées en crosse de scorpion."
-uses = "Au potager : championne absolue du paillage riche en potassium (et extrait fermenté biostimulant à ratio K/N favorable — Ch. 9.3). En soin domestique : baume ou cataplasme externe riche en allantoïne sur contusions/entorses légères (peau FERMÉE uniquement)."
+uses = "Au potager : championne absolue du paillage riche en potassium (et extrait fermenté biostimulant à ratio K/N favorable — Ch. 15.1). En soin domestique : baume ou cataplasme externe riche en allantoïne sur contusions/entorses légères (peau FERMÉE uniquement)."
 preparation = "Pour le baume externe : faire sécher soigneusement feuilles ou racines finement tranchées avant macération huileuse (3 semaines), filtrer puis épaissir avec 12 % de cire d'abeille."
 toxic_lookalikes = ["Digitale pourpre (Digitalis purpurea — feuilles douces veloutées non décurrentes sur la tige, grandes fleurs en doigts de gant en grappe dressée — MORTELLE !)"]
 safety_warning = "INTERDITE EN USAGE INTERNE (ne jamais manger ni boire en tisane) : la consoude contient des alcaloïdes pyrrolizidiniques hépatotoxiques et cancérogènes. Même en usage externe, n'appliquer que sur peau INTACTE (jamais sur plaie ouverte), sur de courtes périodes, et éviter chez la femme enceinte ou l'enfant."
 chapter_slug = "savonnerie-menage-cire-plantes"
-chapter_number = "27.3"
+chapter_number = "29.5"
 
 [[wild_plants]]
 slug = "mauve-sylvestre"
@@ -626,7 +626,7 @@ preparation = "Sécher les fleurs rapidement à l'ombre (elles virent au bleu-vi
 toxic_lookalikes = ["Toutes les mauves sauvages européennes (Malva neglecta, M. moschata, Althaea) sont comestibles et dépourvues de toxicité"]
 safety_warning = "Une des plantes sauvages les plus sûres et les plus douces. Comme pour toute plante riche en mucilages, espacer d'au moins 2 h la prise de médicaments oraux (les mucilages peuvent ralentir leur absorption)."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "souci-calendula"
@@ -644,12 +644,12 @@ flower_months = [5, 6, 7, 8, 9, 10, 11]
 parts_used = "Capitules fleuris entiers (pour macérat) et pétales orange vif (cuisine)"
 habitat = "Subspontané dans les potagers, friches ensoleillées, bords de cultures (se ressème tout seul !)"
 identification = "Tiges tendres légèrement velues et résineuses ; feuilles oblongues vert tendre ; grands capitules jaune d'or à orange vif ; graines caractéristiques courbées en croissant ou chenille côtelée."
-uses = "Plante reine des baumes familiaux (macérat huileux + cire d'abeille pour mains gercées du jardinier, irritations, lèvres sèches — Ch. 27.3), pétales comestibles (« safran du pauvre ») en salades ou avec du riz, et fleur compagne d'auxiliaires au potager."
+uses = "Plante reine des baumes familiaux (macérat huileux + cire d'abeille pour mains gercées du jardinier, irritations, lèvres sèches — Ch. 29.5), pétales comestibles (« safran du pauvre ») en salades ou avec du riz, et fleur compagne d'auxiliaires au potager."
 preparation = "Cueillir les capitules bien ouverts par midi ensoleillé et les faire sécher complètement à l'ombre sur claie (une fleur encore humide fait moisir le macérat huileux !)."
 toxic_lookalikes = ["Souci des champs (Calendula arvensis — fleurs plus petites, mêmes usages)", "Œillet d'Inde (Tagetes — feuilles très découpées, odeur forte spécifique)"]
 safety_warning = "Très grande tolérance cutanée (même chez les enfants). Seule précaution : allergie rare aux Astéracées."
 chapter_slug = "savonnerie-menage-cire-plantes"
-chapter_number = "27.3"
+chapter_number = "29.5"
 
 [[wild_plants]]
 slug = "thym-serpolet"
@@ -672,7 +672,7 @@ preparation = "Couper délicatement les sommités fleuries aux ciseaux sans JAMA
 toxic_lookalikes = ["Origan sauvage (Origanum vulgare — plus grand, également comestible)", "Aucun sosie toxique avec ce parfum franc de thym"]
 safety_warning = "En tisane et cuisine, aucune toxicité aux doses habituelles (contrairement à l'huile essentielle concentrée de thym à thymol qui est dermocaustique et réservée à un usage très encadré)."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 
 [[wild_plants]]
 slug = "prele-des-champs"
@@ -688,14 +688,14 @@ image = "sauvage-prele-des-champs.webp"
 harvest_months = [5, 6, 7, 8, 9]
 flower_months = [3, 4]
 parts_used = "Tiges stériles vertes d'été riches en silice (décoction préventive élicitrice, papier de verre naturel)"
-habitat = "Sols humides, argileux, hydromorphes ou profonds : talus, fossés, bords de cours d'eau (Ch. 20.1)"
+habitat = "Sols humides, argileux, hydromorphes ou profonds : talus, fossés, bords de cours d'eau (Ch. 9.5)"
 identification = "Deux tiges distinctes : 1) tige fertile brun-beige non ramifiée à cône de spores au printemps ; 2) tige stérile verte d'été, articulée et creuse, à verticilles de fins rameaux dressés vers le haut dont le premier entre-nœud est PLUS LONG que la gaine de la tige principale."
-uses = "Décoction de prêle validée comme substance de base européenne / PNPP (éliciteur préventif doux renforçant les parois foliaires contre les maladies cryptogamiques — Ch. 19.3) ; tiges séchées utilisées comme abrasif naturel très fin pour polir le bois vert, l'osier ou l'étain !"
-preparation = "Pour la décoction potagère (Ch. 19.3) : 100 g de prêle fraîche (ou 20 g sèche) trempés 24 h dans 1 L d'eau de pluie puis bouillis 20–30 min, filtrés et dilués à 10–20 %. Pour polir le bois : frotter avec une poignée de tiges sèches humectées."
+uses = "Décoction de prêle validée comme substance de base européenne / PNPP (éliciteur préventif doux renforçant les parois foliaires contre les maladies cryptogamiques — Ch. 11.4) ; tiges séchées utilisées comme abrasif naturel très fin pour polir le bois vert, l'osier ou l'étain !"
+preparation = "Pour la décoction potagère (Ch. 11.4) : 100 g de prêle fraîche (ou 20 g sèche) trempés 24 h dans 1 L d'eau de pluie puis bouillis 20–30 min, filtrés et dilués à 10–20 %. Pour polir le bois : frotter avec une poignée de tiges sèches humectées."
 toxic_lookalikes = ["Prêle des marais (Equisetum palustre — premier entre-nœud des rameaux PLUS COURT que la gaine de la tige, verte à dents noires bordées de blanc, contient de la palustrine — TOXIQUE !)"]
 safety_warning = "Vigilance botanique indispensable contre la prêle des marais toxique (vérifier la longueur du 1ᵉʳ article des rameaux). En usage interne (tisane), la prêle contient de la thiaminase (détruisant la vitamine B1) et est déconseillée en cures longues, en cas d'insuffisance rénale/cardiaque ou de grossesse."
 chapter_slug = "biocontrole-pnpp-preuves"
-chapter_number = "19.3"
+chapter_number = "11.4"
 
 # ---------- 4. Plantes utilitaires & artisanat : vannerie, feu, lessive, teinture (6 espèces) ----------
 
@@ -715,12 +715,12 @@ flower_months = [3, 4]
 parts_used = "Brins droits d'un an (osier), jeunes rameaux (eau de bouturage), bois sec tendre (feu par friction)"
 habitat = "Berges de rivières, fossés humides, sols frais profonds ; se cultive très facilement en mini-oseraie par bouturage hivernal"
 identification = "Arbuste ou arbre des milieux frais à longs rameaux souples olive, jaunes ou rougeâtres ; feuilles très longues et étroites vert foncé dessus et argentées soyeuses dessous ; chatons argentés précoces très mellifères dès mars."
-uses = "Matériau roi de la vannerie paysanne (paniers de récolte, claies, plessis vivants — Ch. 28.1), bois idéal pour planchette et drille de feu par friction (Ch. 26.1), eau de saule riche en auxines/acide salicylique pour bouturage (Ch. 15.1), et floraison vitale pour les abeilles en sortie d'hiver."
+uses = "Matériau roi de la vannerie paysanne (paniers de récolte, claies, plessis vivants — Ch. 30.1), bois idéal pour planchette et drille de feu par friction (Ch. 32.1), eau de saule riche en auxines/acide salicylique pour bouturage (Ch. 12.2), et floraison vitale pour les abeilles en sortie d'hiver."
 preparation = "Récolter les brins de l'année en hiver (novembre–février) hors gel, trier par taille, sécher 3 à 6 mois à l'abri puis tremper 5 à 12 jours en eau froide + 24 h de ressuyage sous toile humide avant de tresser."
 toxic_lookalikes = ["Aucun sosie toxique (ne pas confondre avec le laurier-rose ornemental méditerranéen Nerium oleander, feuilles coriaces par 3, MORTEL !)"]
 safety_warning = "L'écorce contient de la salicine (précurseur de l'acide salicylique) : ne jamais utiliser en interne en cas d'allergie à l'aspirine ou de traitement anticoagulant."
 chapter_slug = "vannerie-osier-paniers-plessis"
-chapter_number = "28.1"
+chapter_number = "30.1"
 
 [[wild_plants]]
 slug = "lierre-grimpant"
@@ -738,12 +738,12 @@ flower_months = [9, 10, 11]
 parts_used = "Feuilles sombres matures (lessive végétale aux saponines), bois mort bien sec (excellent bois de friction à l'archet)"
 habitat = "Sous-bois, murs, troncs d'arbres (il ne parasite pas l'arbre !), talus partout en Europe"
 identification = "Liane ligneuse persistante s'accrochant par des crampons ; dimorphisme foliaire typique : feuilles juvéniles coriaces à 3–5 lobes vert foncé nervuré de blanc, feuilles adultes (rameaux fleuris) entières en losange ; ombelles automnales jaune-vert puis baies bleu-noir en hiver."
-uses = "Lessive écologique gratuite aux saponines (pour linge courant moyennement sale — Ch. 27.3), bois mort sec classé parmi les meilleurs d'Europe pour allumer un feu par friction (Ch. 26.1), et ultime source de nectar/pollen indispensable aux abeilles en octobre–novembre !"
+uses = "Lessive écologique gratuite aux saponines (pour linge courant moyennement sale — Ch. 29.5), bois mort sec classé parmi les meilleurs d'Europe pour allumer un feu par friction (Ch. 32.1), et ultime source de nectar/pollen indispensable aux abeilles en octobre–novembre !"
 preparation = "Lessive : hacher grossièrement 50–80 g de feuilles propres (sans baies), faire bouillir 15 min dans 1 L d'eau, laisser macérer 12–24 h, filtrer finement et conserver 2 à 3 semaines au frais dans un flacon CLAIREMENT ÉTIQUETÉ « LESSIVE — NE PAS BOIRE »."
 toxic_lookalikes = ["Ne jamais confondre le nom avec le lierre terrestre (Glechoma hederacea, petite Lamiacée comestible)"]
 safety_warning = "PLANTE TOXIQUE À L'INGESTION (surtout les baies, mais aussi les feuilles riches en hédéracosides/saponines) et parfois irritante pour les peaux sensibles à la coupe fraîche : porter des gants, ne JAMAIS ingérer et ranger la lessive hors de portée des enfants."
 chapter_slug = "savonnerie-menage-cire-plantes"
-chapter_number = "27.3"
+chapter_number = "29.5"
 
 [[wild_plants]]
 slug = "bouleau-verruqueux"
@@ -761,12 +761,12 @@ flower_months = [4, 5]
 parts_used = "Fines pellicules d'écorce externe qui se détachent seules (allume-feu), bois de taille (sculpture, chauffage), jeunes feuilles (teinture jaune-vert), sève de printemps"
 habitat = "Bois clairs, landes, friches acides ou sableuses, lisières lumineuses"
 identification = "Arbre pionnier élégant à écorce blanc-argenté se détachant en fines bandes papyracées horizontales marquées de lenticelles noires ; fins rameaux retombants parsemés de petites verrues résineuses ; feuilles triangulaires doublement dentées."
-uses = "L'écorce externe fine riche en bétuline s'enflamme même mouillée d'une simple étincelle (meilleur allume-feu naturel d'Europe, Ch. 26.1) ; distillation sèche en brai de bouleau (colle préhistorique) ; bois blanc homogène parfait pour sculpter cuillères et bols ; teinture végétale ; récolte très modérée de sève en mars."
+uses = "L'écorce externe fine riche en bétuline s'enflamme même mouillée d'une simple étincelle (meilleur allume-feu naturel d'Europe, Ch. 32.1) ; distillation sèche en brai de bouleau (colle préhistorique) ; bois blanc homogène parfait pour sculpter cuillères et bols ; teinture végétale ; récolte très modérée de sève en mars."
 preparation = "Allume-feu : prélever UNIQUEMENT les fines lamelles papyracées externes déjà décollées ou sur bois mort (NE JAMAIS entailler l'écorce interne vivante jusqu'au cambium, ce qui condamne l'arbre !). Gratter légèrement au couteau pour obtenir une fine peluche inflammable."
 toxic_lookalikes = ["Aucun sosie toxique"]
 safety_warning = "Respect vital de l'arbre : ne jamais cercler ni peler en profondeur un bouleau vivant. Si vous récoltez un peu de sève en mars, percer petit (6–8 mm sur 2–3 cm), limiter à quelques litres sur un arbre adulte sain et reboucher soigneusement avec une cheville de bois propre."
 chapter_slug = "faire-un-feu-et-rechauds"
-chapter_number = "26.1"
+chapter_number = "32.1"
 
 [[wild_plants]]
 slug = "clematite-vigne-blanche"
@@ -784,12 +784,12 @@ flower_months = [6, 7, 8]
 parts_used = "Longues lianes souples (vannerie sauvage, paniers, liens), bois sec et écorce interne fibreuse (feu par friction + nid d'amadou)"
 habitat = "Haies calcaires, lisières forestières, talus, buissons qu'elle escalade"
 identification = "Grande liane ligneuse grisâtre à écorce fibreuse se détachant en lanières ; feuilles opposées composées de 3 à 5 folioles aux pétioles volubiles ; fleurs blanc-crème à 4 sépales pétaloïdes ; fruits très visibles tout l'hiver en touffes plumeuses blanc-argenté (« barbe de vieillard »)."
-uses = "Liane fantastique et gratuite pour la vannerie sauvage (paniers sur arceaux, couronnes, tressages rustiques — Ch. 28.1), l'un des meilleurs bois d'Europe pour la friction à l'archet ou à la drille à main, et écorce sèche ébouriffée parfaite en nid d'amadou (Ch. 26.1)."
+uses = "Liane fantastique et gratuite pour la vannerie sauvage (paniers sur arceaux, couronnes, tressages rustiques — Ch. 30.1), l'un des meilleurs bois d'Europe pour la friction à l'archet ou à la drille à main, et écorce sèche ébouriffée parfaite en nid d'amadou (Ch. 32.1)."
 preparation = "Récolter les longues tiges souples d'automne-hiver avec des gants, ôter les nœuds secondaires, les tresser fraîches ou les faire tremper après séchage."
 toxic_lookalikes = ["Vigne sauvage (vrilles vraies opposées aux feuilles, pas de fruits plumeux)"]
 safety_warning = "PLANTE TOXIQUE ET VÉSICANTE CRUE (contient de la protoanémonine irritante pour la peau et les muqueuses, d'où le nom « herbe aux gueux ») : NE PAS INGÉRER et porter des gants pour couper et manipuler les lianes fraîches."
 chapter_slug = "vannerie-osier-paniers-plessis"
-chapter_number = "28.1"
+chapter_number = "30.1"
 
 [[wild_plants]]
 slug = "noyer-commun"
@@ -807,12 +807,12 @@ flower_months = [4, 5]
 parts_used = "Cerneaux de noix (alimentation & huile), brou charnu vert/noir (teinture directe sans mordant & teinte bois)"
 habitat = "Vergers, haies, bords de chemins, cours de fermes en sols profonds"
 identification = "Grand arbre à écorce gris clair fissurée ; grandes feuilles composées de 5 à 9 folioles ovales à bord entier très aromatiques ; noix entourées d'une enveloppe charnue verte (le brou) qui noircit à maturité en tachant fortement les doigts."
-uses = "Noix très énergétiques et huile de noix maison ; le brou de noix (riche en juglone et tanins) donne une superbe teinture marron-chocolat grand teint sur laine/lin SANS mordant (Ch. 28.3) et une teinte bois écologique traditionnelle ; bois précieux pour manches et ébénisterie."
+uses = "Noix très énergétiques et huile de noix maison ; le brou de noix (riche en juglone et tanins) donne une superbe teinture marron-chocolat grand teint sur laine/lin SANS mordant (Ch. 30.4) et une teinte bois écologique traditionnelle ; bois précieux pour manches et ébénisterie."
 preparation = "Teinture au brou : ramasser les brous tombés au sol en automne (porter des gants !), faire macérer 48 h dans l'eau puis frémir 45 min, filtrer et plonger la fibre mouillée 1 h à 70–80 °C. Sécher les noix sur claie ventilée."
 toxic_lookalikes = ["Frêne (folioles dentées, fruits en samares ailées, pas d'odeur résineuse)"]
-safety_warning = "Les feuilles et le brou contiennent de la juglone (allélopathie : éviter de mettre des copeaux ou de grandes quantités de feuilles fraîches de noyer en paillis direct sur tomates ou mycoculture — Ch. 18.4). Porter des gants pour manipuler le brou."
+safety_warning = "Les feuilles et le brou contiennent de la juglone (allélopathie : éviter de mettre des copeaux ou de grandes quantités de feuilles fraîches de noyer en paillis direct sur tomates ou mycoculture — Ch. 18.2). Porter des gants pour manipuler le brou."
 chapter_slug = "cordages-noeuds-laine-textiles"
-chapter_number = "28.3"
+chapter_number = "30.4"
 
 [[wild_plants]]
 slug = "amadouvier"
@@ -830,12 +830,12 @@ flower_months = [4, 5, 9, 10]
 parts_used = "Couche intermédiaire fibreuse brun-cannelle (trama = amadou)"
 habitat = "Troncs morts ou dépérissants de hêtres et bouleaux en forêts tempérées (champignon pérenne en console)"
 identification = "Polypore dur en forme de sabot de cheval (10–40 cm), gris cendré à zones concentriques ; en coupe verticale, présente 3 couches nettes : croûte externe dure, chair fibreuse veloutée brun-cannelle (l'amadou) au milieu, et tubes stratifiés dessous."
-uses = "Le plus célèbre capteur d'étincelles de la préhistoire (retrouvé dans la trousse d'Ötzi, ~3 300 av. J.-C., soit il y a ~5 300 ans !) : préparé correctement, il s'embrase à la moindre étincelle de silex/marcassite ou silex/acier et tient une braise lente des heures (Ch. 26.1)."
+uses = "Le plus célèbre capteur d'étincelles de la préhistoire (retrouvé dans la trousse d'Ötzi, ~3 300 av. J.-C., soit il y a ~5 300 ans !) : préparé correctement, il s'embrase à la moindre étincelle de silex/marcassite ou silex/acier et tient une braise lente des heures (Ch. 32.1)."
 preparation = "Récolter sur bois mort sans endommager les arbres sains. Ôter au couteau la croûte dure supérieure et les tubes inférieurs pour ne garder que la trama cannelle. Faire bouillir 1 à 2 h dans une lessive de cendre de bois (K₂CO₃) puis rincer, battre au maillet pour assouplir et sécher complètement : le feutre obtenu prend l'étincelle instantanément !"
 toxic_lookalikes = ["Polypore marginé (Fomitopsis pinicola — sur résineux, marge rougeâtre résineuse)", "Phellin / faux amadouvier (chair beaucoup plus dure et ligneuse)"]
 safety_warning = "Champignon non toxique mais immangeable (consistance ligneuse). Une fois allumé, l'amadou se consume très lentement sans flamme : éteindre soigneusement dans une boîte métallique étanche (étouffement) pour éviter tout départ de feu."
 chapter_slug = "faire-un-feu-et-rechauds"
-chapter_number = "26.1"
+chapter_number = "32.1"
 
 # ---------- 5. Adventices vivaces & bio-indicatrices incontournables du potager (3 espèces) ----------
 
@@ -853,14 +853,14 @@ image = "sauvage-chiendent-rampant.webp"
 harvest_months = [3, 4, 5, 9, 10, 11]
 flower_months = [6, 7, 8]
 parts_used = "Rhizomes blancs souterrains (nettoyés et séchés pour infusion) ; plante entière comme bio-indicatrice"
-habitat = "Sols lourds, compactés, tassés ou travaillés au motoculteur, bordures de potager et vieilles prairies (Ch. 20.1 & 20.3)"
+habitat = "Sols lourds, compactés, tassés ou travaillés au motoculteur, bordures de potager et vieilles prairies (Ch. 9.5 & 9.7)"
 identification = "Graminée vivace à feuilles vert glauque légèrement rugueuses munies de deux petites oreillettes embrassant la tige ; épi aplati ressemblant à un fin épi de blé ; longs rhizomes souterrains blanc ivoire articulés, rigides et très pointus à leur extrémité."
 uses = "Au potager, le chiendent est l'adventice vivace type qu'il ne faut JAMAIS hacher au motoculteur (chaque fragment de 2 cm redonne un pied !). En herboristerie traditionnelle, ses rhizomes lavés, séchés et bouillis donnent une tisane douce, légèrement sucrée et diurétique (riche en triticine et en silice)."
 preparation = "Pour le jardin : extraire délicatement les rhizomes entiers à la fourche-bêche en terre ressuyée sans les briser, ou pratiquer une occultation longue (4 à 8 mois sous bâche opaque) ; ne jamais jeter les rhizomes frais dans un compost froid. Pour la tisane : laver, couper en tronçons, faire bouillir 1 min, jeter cette première eau (amertume), puis décoction 10 min."
 toxic_lookalikes = ["Ivraie vivace (Lolium perenne, sans rhizomes blancs traçants)", "Chiendent pied-de-poule (Cynodon dactylon, épis en doigts rayonnants, également non toxique)"]
 safety_warning = "Plante non toxique. Au potager, tout travail rotatif (motobineuse) la multiplie par dix : séchez les rhizomes arrachés plusieurs semaines au soleil sur du béton avant de les composter ou de les brûler."
 chapter_slug = "vaincre-adventices-vivaces"
-chapter_number = "20.3"
+chapter_number = "9.7"
 aliases = ["chiendent", "chiendent rampant", "chiendent officinal"]
 
 [[wild_plants]]
@@ -877,14 +877,14 @@ image = "sauvage-liseron-des-champs.webp"
 harvest_months = [5, 6, 7, 8, 9, 10]
 flower_months = [5, 6, 7, 8, 9]
 parts_used = "Longues tiges volubiles souples (liens de jardin éphémères) ; observation bio-indicatrice"
-habitat = "Sols compactés, riches en azote ou ayant reçu des excès de matière organique mal décomposée (Ch. 20.1 & 20.3)"
+habitat = "Sols compactés, riches en azote ou ayant reçu des excès de matière organique mal décomposée (Ch. 9.5 & 9.7)"
 identification = "Tiges rampantes ou grimpantes s'enroulant toujours en spirale dans le sens inverse des aiguilles d'une montre ; feuilles alternes en fer de lance (hastées) ; fleurs en entonnoir (trompette) blanches ou rayées de rose pâle s'ouvrant le matin."
 uses = "Bio-indicateur précieux d'un sol tassé et saturé en nitrates ou en matière organique mal aérée. Ses longues tiges flexibles servent parfois de liens rapides sur le terrain ; ses fleurs nourrissent syrphes et petits pollinisateurs."
 preparation = "Au potager, ne jamais passer la motobineuse (chaque morceau de rhizome blanc régénère un pied depuis 1 à 2 m de profondeur !). Épuiser les réserves en arrachant les repousses toutes les 2 semaines avant qu'elles n'atteignent 4–5 feuilles, puis couvrir par un engrais vert dense ou une occultation longue."
 toxic_lookalikes = ["Renouée liseron (Fallopia convolvulus, annuelle à petites fleurs verdâtres discrètes sans corolle en entonnoir)", "Tamier commun / Taminier / Herbe aux femmes battues (Dioscorea communis, baies rouges — TOXIQUE)"]
 safety_warning = "NE PAS CONSOMMER : toute la plante (et surtout les rhizomes) contient des résines purgatives irritantes (convolvuline, jalapine) et des alcaloïdes tropaniques. Ne jamais mettre ses racines vivantes au compost domestique."
 chapter_slug = "vaincre-adventices-vivaces"
-chapter_number = "20.3"
+chapter_number = "9.7"
 aliases = ["liseron", "liserons", "liseron des champs", "liseron des haies"]
 
 [[wild_plants]]
@@ -901,14 +901,14 @@ image = "sauvage-rumex-patience.webp"
 harvest_months = [3, 4, 5, 9, 10]
 flower_months = [5, 6, 7, 8]
 parts_used = "Très jeunes feuilles tendres du cœur (en faible quantité, cuites), tiges à frotter sur piqûres d'ortie, graines sèches"
-habitat = "Sols compactés, lourds, argileux, humides ou hydromorphes, prairies surpâturées et bordures de potager (Ch. 20.1)"
+habitat = "Sols compactés, lourds, argileux, humides ou hydromorphes, prairies surpâturées et bordures de potager (Ch. 9.5)"
 identification = "Grande rosette basale de feuilles allongées (bord ondulé chez R. crispus, très larges et arrondies chez R. obtusifolius) souvent nervurées de rougeâtre ; puissante racine pivotante jaune-brun très profonde ; haute hampe dressée couverte de milliers de petits fruits ailés brun-rouille en été."
 uses = "Bio-indicateur classique d'un sol tassé, engorgé ou manquant d'aération. Ses toutes jeunes pousses printanières, blanchies à l'eau bouillante, se cuisinent comme des épinards acidulés ; froissée sur la peau, sa feuille fraîche apaise aussi une piqûre d'ortie (comme le plantain)."
 preparation = "Au jardin, empêchez absolument la montée à graines (un seul pied produit jusqu'à 40 000 graines viables pendant des décennies !) et extrayez le haut de la racine pivotante sur 15–20 cm à la fourche-bêche en sol humide, ou coupez régulièrement au collet pour l'épuiser. En cuisine, blanchir les jeunes feuilles et jeter l'eau de cuisson."
 toxic_lookalikes = ["Arum tacheté (jeunes feuilles en flèche tachées de noir, TOXIQUE)", "Colchique (feuilles charnues à nervures parallèles, MORTEL)"]
 safety_warning = "Riche en acide oxalique (comme l'oseille et les feuilles de rhubarbe) : consommer uniquement très jeune, cuit en jetant l'eau de cuisson, et toujours en petite quantité (à éviter en cas de calculs rénaux ou d'arthrite)."
 chapter_slug = "plantes-bio-indicatrices-atlas"
-chapter_number = "20.1"
+chapter_number = "9.5"
 aliases = ["rumex", "patience sauvage", "patience crépue"]
 
 # ---------- 5. Toxiques & invasives (à connaître — 12 espèces) ----------
@@ -934,7 +934,7 @@ preparation = "Aucune consommation ni manipulation à mains nues. En présence a
 toxic_lookalikes = ["Carotte sauvage (Daucus carota — tige velue non tachée, forte odeur de carotte)", "Cerfeuil sauvage / Persil plat (feuilles parfumées, tige jamais tachée de pourpre)", "Angélique / Berce commune (feuilles beaucoup plus larges et parfumées)"]
 safety_warning = "CONFUSION MORTELLE classique chez les débutants en Apiacées ! Quelques grammes de feuilles ou graines suffisent à tuer un adulte. Règle absolue : ne cueillez JAMAIS d'Apiacée sauvage blanche sans maîtrise botanique parfaite (vérifiez toujours poils, taches pourpres et odeur)."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 aliases = ["ciguë", "grande ciguë", "cigue", "conium", "apiacée mortelle"]
 
 [[wild_plants]]
@@ -958,7 +958,7 @@ preparation = "Aucune consommation : réflexe vital de sécurité lors de chaque
 toxic_lookalikes = ["Ail des ours (Allium ursinum — chaque feuille souple a son propre pétiole fin + forte odeur d'ail)", "Crocus à safran (Crocus sativus — 3 étamines jaunes + 3 stigmates rouge vif seulement, contre 6 étamines chez le colchique !)", "Poireau sauvage"]
 safety_warning = "CAUSE N° 1 D'INTOXICATIONS MORTELLES en cueillette d'ail des ours en France et en Europe ! Quelques feuilles dans un pesto ou une salade suffisent à tuer un adulte (et la cuisson NE détruit PAS la colchicine !). En cas de doute après ingestion : appelez immédiatement le Centre Antipoison ou le 15."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 aliases = ["colchique", "colchique d'automne", "safran des prés", "colchicine", "sosie ail des ours"]
 
 [[wild_plants]]
@@ -982,7 +982,7 @@ preparation = "Aucune consommation. Ne jamais poser de brins de muguet à porté
 toxic_lookalikes = ["Ail des ours (Allium ursinum — feuilles souples mates dessous à pétiole fin individuel + odeur d'ail puissante)"]
 safety_warning = "CONFUSION MORTELLE fréquente avec l'ail des ours en avril–mai ! Attention : après avoir cueilli quelques feuilles d'ail des ours, vos doigts sentent l'ail et peuvent masquer l'absence d'odeur d'une feuille de muguet glissée dans la poignée. Règle d'or : vérifiez la base engainante de CHAQUE feuille !"
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 aliases = ["muguet", "muguet de mai", "convallaria", "sosie ail des ours"]
 
 [[wild_plants]]
@@ -1006,7 +1006,7 @@ preparation = "Arrachage SYSTÉMATIQUE avec gants au potager et en bordure de pa
 toxic_lookalikes = ["Jeunes feuilles parfois confondues au potager avec tétragone, épinard, chénopode blanc ou amarante", "Graines noires contaminant parfois des récoltes de sarrasin, maïs ou haricots"]
 safety_warning = "DANGER GRAVE AU JARDIN ET CHEZ LES ENFANTS ! Les jeunes pousses de datura lèvent spontanément dans les potagers amendés au fumier/compost chaud. Apprenez à reconnaître son feuillage dès le stade 4 feuilles pour l'arracher avec des gants avant tout risque de confusion avec des légumes-feuilles."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 aliases = ["datura", "stramoine", "pomme épineuse", "herbe du diable"]
 
 [[wild_plants]]
@@ -1030,7 +1030,7 @@ preparation = "Aucune consommation ni manipulation à mains nues. Sensibiliser i
 toxic_lookalikes = ["Myrtille sauvage (petit sous-arbrisseau < 40 cm, baies bleu-noir pruineuses à petite couronne, sans grand calice étoilé)", "Cassis / Cerise noire / Groseille noire (toujours en grappes ou sur arbre, jamais sur un calice étoilé en cloche)"]
 safety_warning = "EXTRÊMEMENT MORTELLE CHEZ L'ENFANT : l'ingestion de seulement 2 à 5 baies chez un jeune enfant (et 10 à 15 chez un adulte) peut être fatale ! En cas d'ingestion suspecte, appelez immédiatement le 15 / 112 ou un Centre Antipoison sans attendre les symptômes."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 aliases = ["belladone", "atropa", "cerise du diable", "baie noire mortelle"]
 
 [[wild_plants]]
@@ -1054,7 +1054,7 @@ preparation = "Aucune préparation domestique (ni tisane, ni beignet, ni catapla
 toxic_lookalikes = ["Consoude officinale (Symphytum officinale — tige ailée et poils rêches/piquants au toucher, alors que la digitale est douce et veloutée comme du feutre !)", "Bourrache officinale (poils très raides piquants et odeur nette de concombre)", "Plantain (nervures strictement parallèles)"]
 safety_warning = "CONFUSION MORTELLE classique au printemps avant floraison : des feuilles de digitale cueillies par erreur à la place de la consoude ou de la bourrache pour des tisanes ou beignets provoquent régulièrement des décès. La chaleur de la cuisson ou de l'infusion NE détruit PAS la digitoxine !"
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 aliases = ["digitale", "digitale pourpre", "digitalis", "sosie consoude"]
 
 [[wild_plants]]
@@ -1078,7 +1078,7 @@ preparation = "Aucune cueillette, aucun contact prolongé à mains nues (l'aconi
 toxic_lookalikes = ["Jeunes rosettes printanières parfois confondues avec du céleri sauvage, de la livèche ou du panais", "Racine tubéreuse parfois confondue avec du raifort ou du navet sauvage !"]
 safety_warning = "DANGER ABSOLU : l'aconit napel est considéré comme la plante sauvage la plus toxique d'Europe. Il n'existe aucun antidote spécifique. Règle absolue : admirez-le des yeux uniquement, sans jamais le cueillir ni le planter dans un jardin fréquenté par des enfants ou des animaux."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 aliases = ["aconit", "aconit napel", "casque de jupiter", "aconitine"]
 
 [[wild_plants]]
@@ -1102,7 +1102,7 @@ preparation = "Aucune consommation (ne jamais jouer à sucer les arilles avec de
 toxic_lookalikes = ["Sapin pectiné (Abies alba — 2 bandes blanches très nettes sous chaque aiguille, cônes dressés)", "Épicéa commun (aiguilles piquantes en brosse tout autour du rameau)"]
 safety_warning = "MORTEL POUR L'HUMAIN ET LE BÉTAIL TOUTE L'ANNÉE ! Même sèches après taille de haie, les aiguilles conservent intacte leur toxicité mortelle (une des principales causes d'intoxication foudroyante chez les chevaux et chèvres en ferme). Évacuez toute taille d'if hors de portée des animaux et ne l'utilisez pas en BRF potager."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 aliases = ["if", "if commun", "taxus", "taxine", "poison chevaux"]
 
 [[wild_plants]]
@@ -1126,7 +1126,7 @@ preparation = "NE JAMAIS DÉBROUSSAILLER AU FIL (projections de sève catastroph
 toxic_lookalikes = ["Berce commune (Heracleum sphondylium — espèce indigène comestible mais taille modeste 0,8–1,5 m, ombelles < 20 cm, tige sans taches pourpres ; contient aussi un peu de furanocoumarines dans sa sève !)", "Angélique officinale / Grande berce"]
 safety_warning = "ESPÈCE EXOTIQUE ENVAHISSANTE RÉGLEMENTÉE (interdiction de plantation, transport et vente). Signalez les foyers aux services municipaux ou au Conservatoire botanique national. Ne touchez jamais sa sève et consultez un médecin en cas de projection aux yeux ou de brûlure étendue."
 chapter_slug = "adaptation-changement-climatique-invasives"
-chapter_number = "10.5"
+chapter_number = "14.6"
 aliases = ["berce du caucase", "berce géante", "heracleum", "phototoxique", "brûlure sève"]
 
 [[wild_plants]]
@@ -1150,7 +1150,7 @@ preparation = "Aucune consommation (même cuit !). Vérifiez systématiquement l
 toxic_lookalikes = ["Sureau noir (Sambucus nigra — véritable arbuste/arbre à écorce liégeuse ligneuse persistant l'hiver, étamines jaunes, grappes de baies PENDANTES vers le sol, comestible cuit)"]
 safety_warning = "SOSIE TOXIQUE N° 1 DU SUREAU NOIR ! La différence est pourtant infaillible : « le sureau noir baisse la tête (baies pendantes sur du bois), le yèble regarde le ciel (baies dressées sur une herbe qui disparaît l'hiver) ». Ne récoltez jamais un sureau herbacé de bord de talus."
 chapter_slug = "cueillette-sauvage-plantes-utiles"
-chapter_number = "27.4"
+chapter_number = "29.1"
 aliases = ["sureau yèble", "yèble", "hièble", "sureau herbacé", "sosie sureau noir"]
 
 [[wild_plants]]
@@ -1174,7 +1174,7 @@ preparation = "Arrachez les pieds AVANT fin juillet (avant l'émission du pollen
 toxic_lookalikes = ["Armoise commune (Artemisia vulgaris — dessous des feuilles BLANC ARGENTÉ et forte odeur aromatique au froissement !)", "Jeunes plantules parfois confondues avec œillet d'Inde (tagète) ou carotte"]
 safety_warning = "PLANTE RÉGLEMENTÉE PAR LE CODE DE LA SANTÉ PUBLIQUE (obligation légale de destruction dans de nombreux départements !). Signalez tout foyer observé sur la plateforme nationale officielle signalement-ambroisie.atlasante.fr avant la montée en fleurs."
 chapter_slug = "adaptation-changement-climatique-invasives"
-chapter_number = "10.5"
+chapter_number = "14.6"
 aliases = ["ambroisie", "ambrosia", "pollen allergisant", "sosie armoise"]
 
 [[wild_plants]]
@@ -1198,5 +1198,5 @@ preparation = "INTERDICTION ABSOLUE de passer la motobineuse, le gyrobroyeur, de
 toxic_lookalikes = ["Bambou ornemental (feuilles fines allongées persistantes, tige non tachetée de pourpre)", "Rhubarbe (jeunes pétioles rouges en rosette basale, sans tige creuse articulée)"]
 safety_warning = "VIGILANCE ÉCOLOGIQUE ET FONCIÈRE MAXIMALE : ne prélevez, ne transportez et ne jetez JAMAIS un seul morceau de renouée du Japon en déchetterie ordinaire ou en bord de rivière ! De plus, elle bioaccumule fortement les métaux lourds dans les sols pollués (friches, remblais) et reste riche en acide oxalique."
 chapter_slug = "vaincre-adventices-vivaces"
-chapter_number = "20.3"
+chapter_number = "9.7"
 aliases = ["renouée", "renouée du japon", "reynoutria", "fallopia japonica", "bambou invasif"]

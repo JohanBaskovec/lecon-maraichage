@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 24.3 — Outillage bio-intensif : houe, semoir JP-1, pyrodésherbeur & bâches"
+intro = "Huit questions pratiques sur les réglages et outils de la houe maraîchère, le calibrage du semoir Jang JP-1, la physique et sécurité du pyrodésherbeur, et le protocole des bâches d'ensilage 150 µm."
+
+[[questions]]
+id = "outpro-q1"
+kind = "choice"
+image = "outillage-bio-intensif-houe-semoir.webp"
+prompt = "En observant l'arsenal bio-intensif illustré sur cette planche (houe maraîchère, semoir de précision, grelinette large, râteau-rayonneur et bâche d'occultation), quel outil de la houe maraîchère est le plus adapté pour scalper les adventices au stade « fil blanc » à 1,5–2 cm sans remonter de graines dormantes ?"
+options = [
+  "Les disques butteurs orientés vers le rang à 10 cm de profondeur",
+  "La lame oscillante (étrier 125–250 mm), travaillant à plat à 1,5–2 cm en va-et-vient sur sol ressuyé",
+  "Le rayonneur en V poussé le plus profondément possible",
+  "Une fraise rotative rapide portée sur le châssis"
+]
+correct_index = 1
+explanation = "La lame oscillante (125–250 mm) montée bien à plat à 1,5–2 cm tranche les radicelles au stade fil blanc/cotylédons sans bouleverser les couches profondes ni réveiller la banque de graines dormantes."
+
+[[questions]]
+id = "outpro-q2"
+kind = "choice"
+prompt = "Sur une houe maraîchère (pousse-pousse), quelle différence distingue un châssis à double roue d'un châssis à roue simple, et à quelle hauteur doit-on régler les manches ?"
+options = [
+  "La double roue chevauche le rang pour désherber les deux côtés de la culture dès la levée (avant 20–25 cm de haut), et les manches se règlent à hauteur du bassin/pli de l'aine pour pousser dos droit avec les jambes",
+  "La double roue sert uniquement à tasser le compost et les manches doivent arriver au-dessus des épaules",
+  "La roue simple est interdite en maraîchage biologique et les manches doivent toucher les genoux",
+  "Les deux modèles ont exactement le même encombrement quelle que soit la hauteur des cultures"
+]
+correct_index = 0
+explanation = "La configuration double roue encadre une jeune ligne de semis (carottes, radis, oignons) avec une grande stabilité jusqu'à ~20–25 cm de hauteur ; régler les manches à hauteur du bassin permet de pousser avec le poids du corps sans fatiguer ni les épaules ni les lombaires."
+
+[[questions]]
+id = "outpro-q3"
+kind = "choice"
+prompt = "Avant de semer une planche de carottes ou de radis avec un semoir manuel de précision (Jang JP-1), quelles sont les DEUX conditions impératives pour éviter les manques, les doubles et les bourrages ?"
+options = [
+  "Semer sur un paillis de paille fraîche de 15 cm et sur terre bien détrempée après l'orage",
+  "Calibrer d'abord rouleau alvéolé et pignons sur 1 m sur une table/carton, et intervenir sur un lit de semence fin, plan, ressuyé et sans résidus grossiers",
+  "Remplir la trémie d'eau tiède pour alourdir les graines et retirer la roue arrière plombeuse",
+  "Utiliser toujours le même rouleau universel quelle que soit l'espèce semée"
+]
+correct_index = 1
+explanation = "Un test à blanc de 1 m sur une table vérifie en 3 minutes la densité exacte et l'absence de cassure de graines ; sur la planche, un lit de semence fin, ressuyé et libre de pailles longues évite tout bourrage du soc."
+
+[[questions]]
+id = "outpro-q4"
+kind = "choice"
+prompt = "Quel est le principe biologique exact du pyrodésherbeur à flamme et comment vérifie-t-on immédiatement sur le terrain que la vitesse de passage est bien réglée ?"
+options = [
+  "Il faut carboniser complètement les plantes jusqu'à les réduire en cendres noires pour stériliser le sol sur 5 cm",
+  "Un choc thermique bref à 70–80 °C fait éclater les cellules (JAMAIS carboniser) ; au test du pouce, une empreinte vert foncé mate reste marquée sur la feuille pincée",
+  "Il sert uniquement à réchauffer le sol gelé en janvier pour accélérer la levée des tomates",
+  "Il est spécialement conçu pour éradiquer définitivement le chiendent et le liseron en un seul passage"
+]
+correct_index = 1
+explanation = "Un passage rapide à 70–80 °C éclate les membranes cellulaires (empreinte vert foncé visible au pincement) et tue les jeunes dicotylédones en 24–48 h sans gaspiller de propane ni détruire la vie du sol. Il reste en revanche peu efficace sur les graminées et inefficace sur les vivaces profondes."
+
+[[questions]]
+id = "outpro-q5"
+kind = "choice"
+prompt = "En inter-culture rapide estivale (2 à 4 semaines) avec une bâche d'ensilage 150 µm noir/blanc lestée de sacs de sable, quel geste clé juste AVANT la pose décuple son efficacité sur les adventices et les résidus ?"
+options = [
+  "Labourer la planche sur 30 cm et la laisser complètement sèche sous la bâche",
+  "Faucher ras les résidus puis ARROSER copieusement (10–15 mm) avant de plaquer la bâche, afin de déclencher la germination à l'obscurité et d'activer les vers de terre",
+  "Lester la bâche avec de vieux pneus usagés et la plier en plein soleil toute l'année",
+  "Percer la bâche de centaines de trous pour laisser entrer la lumière"
+]
+correct_index = 1
+explanation = "Sans eau, les graines d'adventices restent dormantes et les vers de terre inactifs ! L'arrosage avant bâchage déclenche la germination des adventices qui meurent étiolées sous l'obscurité totale, tout en favorisant la digestion des résidus. Pliée à l'ombre, une bâche 150 µm dure 8 à 12 ans."
+
+[[questions]]
+id = "outpro-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Par période de sécheresse, de vent soutenu ou d'arrêté préfectoral de risque incendie, on peut quand même utiliser un pyrodésherbeur à flamme entre deux planches paillées à la paille sèche tant qu'on garde un petit seau d'eau à 10 mètres."
+answer = false
+explanation = "Faux ! L'utilisation d'un pyrodésherbeur à flamme est STRICTEMENT INTERDITE par sécheresse, vent soutenu ou arrêté préfectoral de risque incendie, et jamais à proximité de paillis secs, de bâches plastiques, de tuyaux T-Tape ou de haies sèches où une braise peut couver avant d'embraser la parcelle."
+
+[[questions]]
+id = "outpro-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Tracer 3 à 6 rangs parfaitement parallèles en un seul passage avec un râteau-rayonneur de planche (75–80 cm) rend ensuite le sarclage à la houe maraîchère beaucoup plus rapide et sûr."
+answer = true
+explanation = "Vrai ! Le parallélisme strict des lignes (calé sur la largeur standard de la planche de 75–80 cm) permet de pousser la houe maraîchère à allure régulière sans risquer de trancher la culture."
+
+[[questions]]
+id = "outpro-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique exact les 4 étapes du protocole de pré-levée de carotte au pyrodésherbeur avec vitre témoin :"
+steps = [
+  "Affiner et ressuyer le lit de semence, puis semer les carottes au semoir de précision calibré et arroser",
+  "Poser aussitôt une vitre ou plaque transparente (30 × 40 cm) sur un morceau de rang pour accélérer localement la levée de 2 à 4 jours",
+  "Surveiller la vitre chaque jour dès J+7 jusqu'à l'apparition des tout premiers cotylédons de carotte sous la plaque",
+  "Retirer la vitre et passer immédiatement le pyrodésherbeur sur toute la planche (choc thermique 70–80 °C) avant que les carottes hors vitre ne percent le sol"
+]
+explanation = "Lit de semence fin + semis → pose immédiate de la vitre témoin → détection des tout premiers cotylédons avancés sous la vitre → retrait et passage rapide du pyrodésherbeur le jour même avant la levée générale !"

@@ -48,7 +48,7 @@ Si vous vivez ou voyagez dans une camionnette aménagée, **deux codes distincts
 
 :::attention Les 4 angles morts juridiques à anticiper avant de construire
 1. **Absence d'assurance décennale** : si vous construisez vous-même et **revendez la maison dans les 10 ans**, vous restez personnellement **responsable des vices graves** (fissures structurelles, étanchéité) pendant 10 ans vis-à-vis de l'acheteur ! L'assurance **dommages-ouvrage** est quasi impossible à obtenir sans artisans assurés.
-2. **Consuel obligatoire** : pour tout raccordement neuf au réseau électrique Enedis, un certificat de conformité **Consuel** (norme **NF C 15-100**) est exigé avant la mise sous tension ([Ch. 29.4](/cours/se-raccorder-eau-electricite-assainissement)).
+2. **Consuel obligatoire** : pour tout raccordement neuf au réseau électrique Enedis, un certificat de conformité **Consuel** (norme **NF C 15-100**) est exigé avant la mise sous tension ([Ch. 33.3](/cours/se-raccorder-eau-electricite-assainissement)).
 3. **SPANC obligatoire** : hors tout-à-l'égout, toute maison habitée doit posséder un **assainissement non collectif (ANC)** contrôlé et validé par le **SPANC** (fosse toutes eaux, filtre compact ou filtre planté **agréé** — les toilettes sèches seules sont autorisées par l'arrêté du 7 septembre 2009, mais les **eaux grises** de douche et de cuisine exigent toujours une filière agréée !).
 4. **Règlements locaux** : lotissement, copropriété ou commune peuvent être **plus stricts** que la loi nationale (interdiction de bardage bois nu, toiture zinc interdite, hauteur limitée…).
 :::

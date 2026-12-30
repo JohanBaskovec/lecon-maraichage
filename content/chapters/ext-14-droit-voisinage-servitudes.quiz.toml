@@ -1,0 +1,94 @@
+title = "Contrôle du chapitre 26.2 — Droit rural du voisinage, bornage, servitudes & eau"
+intro = "Huit questions pratiques sur la valeur du cadastre et du bornage, les distances légales de plantation (art. 671–673), les servitudes foncières, les droits d'eau ruraux, les ruches et les assurances."
+
+[[questions]]
+id = "vois-q1"
+kind = "choice"
+image = "bornage-servitudes-distances-terrain.webp"
+prompt = "En observant cette parcelle rurale illustrée (borne d'angle, haie taillée, grand arbre, servitude de passage, ruisseau et ruches derrière écran de 2 m), quelles sont les distances légales nationales de plantation (art. 671 du Code civil, hors usage local ou PLU particulier) mesurées depuis le centre du tronc jusqu'à la limite séparative ?"
+options = [
+  "0,20 m pour toutes les plantes quelle que soit leur hauteur",
+  "≥ 0,50 m de la limite pour les plantations ≤ 2,00 m de hauteur, et ≥ 2,00 m de la limite pour tout arbre ou haie dépassant 2,00 m",
+  "≥ 5,00 m obligatoires pour toute haie même taillée à 1,20 m",
+  "Aucune distance n'existe en zone rurale agricole"
+]
+correct_index = 1
+explanation = "L'article 671 du Code civil fixe ≥ 0,50 m de la limite séparative (depuis le centre du tronc) pour les plantations ≤ 2 m de hauteur, et ≥ 2,00 m pour celles > 2 m, sauf règlement local (PLU, lotissement), usage constant reconnu ou prescription trentenaire."
+
+[[questions]]
+id = "vois-q2"
+kind = "choice"
+prompt = "Vous souhaitez poser une clôture définitive et planter un verger en bordure de votre nouvelle parcelle rurale. Quelle est la valeur juridique du plan cadastral pour connaître la limite exacte ?"
+options = [
+  "Le cadastre fait foi au centimètre près devant tous les tribunaux",
+  "Le cadastre est un document fiscal NON probant des limites exactes ; seul un bornage amiable (géomètre-expert inscrit à l'OGE + PV signé par les riverains) ou judiciaire (art. 646) fixe définitivement la limite",
+  "Une capture d'écran satellite suffit à remplacer un géomètre-expert",
+  "Le voisin n'a jamais le droit de demander un bornage si une haie existe déjà"
+]
+correct_index = 1
+explanation = "Le cadastre est établi à des fins fiscales et comporte souvent 0,50 m à plusieurs mètres d'imprécision en campagne. Seul un géomètre-expert inscrit à l'OGE (bornage amiable avec PV signé, ou bornage judiciaire art. 646) établit une limite juridique définitive."
+
+[[questions]]
+id = "vois-q3"
+kind = "choice"
+prompt = "Les branches et les racines du vieux noyer de votre voisin avancent largement au-dessus et au-dessous de vos planches potagères. Selon l'article 673 du Code civil, que pouvez-vous faire légalement vous-même sans accord écrit ni décision du juge ?"
+options = [
+  "Tronçonner vous-même toutes les branches qui dépassent au-dessus de votre jardin et cueillir les noix dans l'arbre",
+  "Couper vous-même uniquement les RACINES, ronces et brindilles jusqu'à la limite séparative (et ramasser les fruits tombés naturellement), mais JAMAIS couper vous-même les branches surplombantes sans son accord ou décision de justice",
+  "Abattre l'arbre entier s'il a moins de 30 ans",
+  "Rien du tout, même pour les ronces qui envahissent votre terrain"
+]
+correct_index = 1
+explanation = "Distinction fondamentale de l'art. 673 : vous avez le droit imprescriptible de contraindre le voisin à élaguer ses branches, mais interdiction de les couper vous-même ! En revanche, vous pouvez couper les racines, ronces et brindilles à la limite et ramasser les fruits tombés naturellement au sol."
+
+[[questions]]
+id = "vois-q4"
+kind = "choice"
+prompt = "Un petit ruisseau non domanial longe votre parcelle rurale. Quels sont exactement vos droits et obligations de propriétaire riverain ?"
+options = [
+  "Vous êtes propriétaire de toute l'eau qui passe et pouvez la détourner ou buser le ruisseau à la mini-pelle librement",
+  "Vous devez entretenir régulièrement les berges et enlever les embâcles (L.215-14), pouvez prélever en usage domestique (< 1 000 m³/an hors arrêtés sécheresse et en respectant le débit biologique), mais tout busage, digue, dérivation ou mare > 1 000 m² relève de la Loi sur l'eau (dossier IOTA auprès de la DDT)",
+  "Vous n'avez aucun droit d'entretien ni aucun prélèvement possible même à l'arrosoir",
+  "La mairie est toujours seule responsable du nettoyage de tous les petits ruisseaux privés"
+]
+correct_index = 1
+explanation = "Le lit appartient au riverain jusqu'à la ligne médiane, mais l'eau est patrimoine commun : entretien régulier obligatoire (embâcles, ripisylve sélective), prélèvement domestique encadré (< 1 000 m³/an, respect du débit biologique et des arrêtés sécheresse) et dossier IOTA obligatoire à la DDT avant toute intervention lourde dans le cours d'eau ou une zone humide."
+
+[[questions]]
+id = "vois-q5"
+kind = "choice"
+prompt = "Comment l'article L.211-7 du Code rural permet-il d'installer légalement des ruches sur un terrain rural ou familial sans respecter les distances habituelles de l'arrêté préfectoral (souvent 10–20 m des limites voisines) ?"
+options = [
+  "En peignant les ruches en vert foncé et en ne les déclarant pas",
+  "En les isolant des propriétés voisines ou chemins publics par un mur, une palissade en planches jointes ou une haie pleine continue d'au moins 2,00 m de haut s'étendant sur au moins 2,00 m de chaque côté de la ruche",
+  "En limitant la taille du rucher à 10 ruches posées à ras de la clôture grillagée",
+  "En récoltant le miel uniquement de nuit"
+]
+correct_index = 1
+explanation = "L'art. L.211-7 supprime les prescriptions de distance lorsqu'un écran continu (mur, palissade jointe ou haie pleine) d'au moins 2 m de haut et débordant de 2 m de chaque côté force les abeilles à s'élever immédiatement au-dessus des passants. La déclaration annuelle (NAPI) et la RC apicole restent obligatoires dès la 1ʳᵉ ruche !"
+
+[[questions]]
+id = "vois-q6"
+kind = "boolean"
+prompt = "Vrai ou Faux : Grâce à l'article 1253 du Code civil (2024) et au « patrimoine sensoriel des campagnes », un nouvel arrivant qui installe un tas de fumier mal géré à 5 mètres des fenêtres d'un voisin déjà présent est totalement protégé contre toute action pour trouble anormal de voisinage."
+answer = false
+explanation = "Faux ! L'exonération d'antériorité de l'art. 1253 ne protège qu'une activité PRÉEXISTANTE exercée conformément aux règlements (comme le Règlement Sanitaire Départemental, qui impose souvent 35–50 m pour un tas de fumier) et sans nuisance évitable nouvelle."
+
+[[questions]]
+id = "vois-q7"
+kind = "boolean"
+prompt = "Vrai ou Faux : Un particulier qui réalise lui-même le gros œuvre et la toiture de sa maison en autoconstruction sans assurance Dommages-Ouvrage reste personnellement tenu de la garantie décennale pendant 10 ans envers son acheteur s'il revend le bien avant ce délai."
+answer = true
+explanation = "Vrai ! En vertu de l'article 1792-1 du Code civil, toute personne qui vend après achèvement un ouvrage qu'elle a construit ou fait construire est réputée constructeur et engage personnellement sa responsabilité décennale pendant 10 ans ; l'absence d'assurance DO est mentionnée dans l'acte notarié."
+
+[[questions]]
+id = "vois-q8"
+kind = "order"
+prompt = "Replacez dans l'ordre chronologique recommandé les 4 vérifications juridiques à mener avant d'acheter un terrain rural pour y bâtir une serre et planter un verger :"
+steps = [
+  "Consulter l'acte de propriété du vendeur et demander un état hypothécaire au Service de Publicité Foncière (SPF) pour détecter toute servitude de passage ou de canalisation",
+  "Vérifier en mairie le PLU, les usages locaux de distances de plantation et sur la carte DDT la présence d'un cours d'eau ou d'une zone humide soumise à IOTA",
+  "Retrouver les bornes existantes ou faire réaliser un bornage amiable par un géomètre-expert OGE avec procès-verbal signé par les riverains",
+  "Déclarer explicitement le numéro cadastral et la surface de la parcelle à votre assureur (RC propriétaire foncier) avant le premier chantier ou la première plantation"
+]
+explanation = "Acte notarié + SPF (servitudes) → mairie/PLU/DDT (règles locales et eau) → bornage amiable OGE avant clôtures/verger → déclaration cadastrale exacte à l'assureur en RC propriétaire !"

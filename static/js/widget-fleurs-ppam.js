@@ -242,7 +242,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Fleurs locales &amp; herboristerie • Chapitre 15.4</p>
+        <p class="lab-kicker">Fleurs locales &amp; herboristerie • Chapitre 18.4</p>
         <h3>Planificateur fleurs coupées bio, tinctoriales &amp; PPAM</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

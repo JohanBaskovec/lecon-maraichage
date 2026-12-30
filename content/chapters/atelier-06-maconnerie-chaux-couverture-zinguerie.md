@@ -1,4 +1,4 @@
-Un dicton ancien des bâtisseurs ruraux résume tout l'entretien d'une maison : *« De bonnes bottes et un bon chapeau font durer les murs trois cents ans. »* Les « bottes », ce sont les soubassements et les enduits perspirants à la **chaux naturelle** ; le « chapeau », c'est une **couverture saine, ses solins étanches et ses gouttières dégagées**. En complément de la physique capillaire du bâti ancien ([Ch. 30.5](/cours/renovation-ecologique-bati-ancien)), de la terre crue ([Ch. 28.4](/cours/terre-crue-poterie-pierre-colles)) et de la petite charpente ([Ch. 30.3](/cours/menuiserie-petite-charpente-toiture)), ce chapitre vous donne la chimie exacte de la chaux, les dosages d'un enduit en trois couches et d'une dalle perspirante, puis les règles de couverture et de zinguerie pour garder toute habitation durablement au sec.
+Un dicton ancien des bâtisseurs ruraux résume tout l'entretien d'une maison : *« De bonnes bottes et un bon chapeau font durer les murs trois cents ans. »* Les « bottes », ce sont les soubassements et les enduits perspirants à la **chaux naturelle** ; le « chapeau », c'est une **couverture saine, ses solins étanches et ses gouttières dégagées**. En complément de la physique capillaire du bâti ancien ([Ch. 33.6](/cours/renovation-ecologique-bati-ancien)), de la terre crue ([Ch. 30.6](/cours/terre-crue-poterie-pierre-colles)) et de la petite charpente ([Ch. 34.4](/cours/menuiserie-petite-charpente-toiture)), ce chapitre vous donne la chimie exacte de la chaux, les dosages d'un enduit en trois couches et d'une dalle perspirante, puis les règles de couverture et de zinguerie pour garder toute habitation durablement au sec.
 
 {{figure:maconnerie-chaux-couverture-zinguerie.webp|Planche 1 — Maçonnerie et couverture : application d'un enduit à la chaux à la truelle, tuiles mécaniques sur liteaux, solin en zinc et gouttière demi-ronde|Illustration technique d'un mur en pierre enduit à la chaux à la truelle sous une couverture en tuiles mécaniques sur liteaux avec solin en zinc et gouttière demi-ronde}}
 
@@ -23,7 +23,7 @@ La norme **EN 459-1** distingue les chaux selon leur teneur naturelle en argiles
 | **Hydraulique `NHL 3,5`** | Calcaire argileux (10–15 %). Prise hydraulique franche en 12–24 h puis air. | Bonne (`3,5–10 MPa`). | **Élevée**. | **Standard polyvalent** : gobetis, corps d'enduit, pierres dures, dalles chaux. |
 | **Hydraulique `NHL 5`** | Calcaire très argileux (15–20 %). Prise rapide et dure. | Forte (`5–15 MPa`). | Moyenne. | Soubassements très humides, dalles sollicitées, granit/basalte. |
 
-**Piège des fausses « chaux » chargées en ciment** : fuyez les sacs marqués **`NHL-Z`**, **`HL`** ou **`FL` (bâtardes / formulées)** — ils contiennent 20 à 50 % de clinker ciment qui bloque la vapeur et déclenche salpêtre et fissures ([Ch. 30.5](/cours/renovation-ecologique-bati-ancien)). Exigez exclusivement une chaux pure : **`CL 90`** ou **`NHL 2 / 3,5 / 5`** !
+**Piège des fausses « chaux » chargées en ciment** : fuyez les sacs marqués **`NHL-Z`**, **`HL`** ou **`FL` (bâtardes / formulées)** — ils contiennent 20 à 50 % de clinker ciment qui bloque la vapeur et déclenche salpêtre et fissures ([Ch. 33.6](/cours/renovation-ecologique-bati-ancien)). Exigez exclusivement une chaux pure : **`CL 90`** ou **`NHL 2 / 3,5 / 5`** !
 
 ## 2. L'enduit traditionnel en 3 couches (DTU 26.1)
 
@@ -37,12 +37,12 @@ On dose en **volumes égaux** (seaux de 10 L ; un sac de `25 kg` vaut ~`28 L` en
 *Cure et badigeon à la chaux (`CL 90`)* : pendant les **48 à 72 heures** suivant la pose, protégez l'enduit frais du vent sec et du plein soleil (bâche micro-perforée ou fine brumisation d'eau le soir) afin d'éviter le faïençage. Pour rafraîchir et désinfecter naturellement une façade, un cellier ou un poulailler sans bloquer la vapeur, un **badigeon traditionnel** se prépare avec **1 volume de chaux aérienne `CL 90` en pâte (ou poudre trempée 24 h) pour 1,5 à 2 volumes d'eau**, additionné si besoin d'une poignée de fixateur naturel (huile de lin cuite à `2–3 %` ou caséine/alun) et appliqué en deux couches croisées à la brosse à badigeon sur mur préalablement humidifié.
 
 :::attention Causticité de la chaux (`pH ≈ 12,5`) : protection yeux & peau obligatoire !
-Mouillée, la chaux est une base forte (`pH 12,5`) : une projection de gobetis dans l'œil cause une **brûlure cornéenne grave** ! Portez impérativement **lunettes fermées**, **gants étanches nitrile/néoprène** (jamais de tissu mouillé), manches longues et **masque FFP2** au versement des sacs secs. Gardez toujours un rince-œil ou un tuyau d'eau claire à portée (rinçage immédiat **15 min** avant d'appeler le 15 en cas d'accident, [Ch. 31.3](/cours/premiers-secours-terrain-atelier-trousse)).
+Mouillée, la chaux est une base forte (`pH 12,5`) : une projection de gobetis dans l'œil cause une **brûlure cornéenne grave** ! Portez impérativement **lunettes fermées**, **gants étanches nitrile/néoprène** (jamais de tissu mouillé), manches longues et **masque FFP2** au versement des sacs secs. Gardez toujours un rince-œil ou un tuyau d'eau claire à portée (rinçage immédiat **15 min** avant d'appeler le 15 en cas d'accident, [Ch. 35.3](/cours/premiers-secours-terrain-atelier-trousse)).
 :::
 
 ## 3. Dalle perspirante à la chaux sur hérisson ventilé
 
-Contrairement à une dalle ciment + polyane qui renvoie l'eau dans les vieux murs ([Ch. 30.5](/cours/renovation-ecologique-bati-ancien)), la dalle de chaux coupe la remontée liquide tout en laissant respirer le sol :
+Contrairement à une dalle ciment + polyane qui renvoie l'eau dans les vieux murs ([Ch. 33.6](/cours/renovation-ecologique-bati-ancien)), la dalle de chaux coupe la remontée liquide tout en laissant respirer le sol :
 1. **Hérisson ventilé (`15–25 cm`)** : graviers ou galets roulés lavés **`20/40`** (zéro sable fin pour casser la capillarité), traversés de drains d'aération grillagés sortant en façade + géotextile perméable.
 2. **Dalle de chaux (`10–15 cm`)** : **`250–300 kg` de `NHL 3,5` (ou `NHL 5`) par m³** (~1 vol. chaux : 2,5–3 vol. granulats capillaires/isolants : sable/gravier lavé, **pouzzolane, billes d'argile expansée ou liège**).
 3. **ZÉRO treillis métallique acier !** La chaux laisse passer air et humidité : l'acier y rouille, gonfle et fait éclater la dalle (armez avec du bambou ou des fibres naturelles si besoin).
@@ -52,7 +52,7 @@ Contrairement à une dalle ciment + polyane qui renvoie l'eau dans les vieux mur
 
 ## 4. Anatomie d'une couverture traditionnelle & sécurité hauteur
 
-Une toiture conforme (**DTU série 40**, lien [Ch. 30.3](/cours/menuiserie-petite-charpente-toiture)) empile quatre strates au-dessus des **chevrons** :
+Une toiture conforme (**DTU série 40**, lien [Ch. 34.4](/cours/menuiserie-petite-charpente-toiture)) empile quatre strates au-dessus des **chevrons** :
 1. **Écran de sous-toiture `HPV`** (`Sd ≤ 0,10 m`, recouvrement 10–20 cm du bas vers le haut) contre neige poudreuse et fuites accidentelles.
 2. **Contre-liteaux (`≥ 20–24 mm`)** : créent la **lame d'air ventilée continue** égout → faîtage (évacue condensation et surchauffe d'été).
 3. **Liteaux horizontaux** espacés au **pureau** (longueur visible de chaque tuile, ajustée selon pente et exposition pour garantir un recouvrement étanche).
@@ -68,7 +68,7 @@ Une toiture conforme (**DTU série 40**, lien [Ch. 30.3](/cours/menuiserie-petit
 :::attention Sécurité travail en hauteur & toitures strictement interdites !
 Les chutes de toiture sont l'une des **premières causes de décès en bricolage** :
 - **Jamais sur un toit mouillé, givré, venteux ou moussu** (glissant comme du verglas !).
-- **Jamais un pied sur du fibrociment ondulé ni sur une plaque translucide vieillie** : rupture brutale sous le poids d'un adulte + **risque amiante** avant juillet 1997 ([Ch. 30.5](/cours/renovation-ecologique-bati-ancien) : zéro perçage, zéro nettoyeur haute pression !).
+- **Jamais un pied sur du fibrociment ondulé ni sur une plaque translucide vieillie** : rupture brutale sous le poids d'un adulte + **risque amiante** avant juillet 1997 ([Ch. 33.6](/cours/renovation-ecologique-bati-ancien) : zéro perçage, zéro nettoyeur haute pression !).
 - **Équipement impératif** : échelle d'accès dépassant l'égout de **1 m** et attachée en tête, **échelle de toit à crochets** appuyée sur le faîtage, et **harnais antichute** sur ancrage fiable au-delà de `3 m` ou sur forte pente. Au moindre doute, appelez un couvreur !
 :::
 

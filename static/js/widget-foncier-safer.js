@@ -135,7 +135,7 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Foncier &amp; droit rural • Chapitre 22.1</p>
+        <p class="lab-kicker">Foncier &amp; droit rural • Chapitre 26.1</p>
         <h3>Choisir son montage foncier (SAFER, bail rural, BRE, GFA) &amp; auditer la parcelle</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>

@@ -126,7 +126,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-imprevus",
   exerciseId: "atelier-imprevus",
-  kicker: "Atelier fil rouge • Chapitre 11.1",
+  kicker: "Atelier fil rouge • Chapitre 8.2",
   heading: "6 imprévus d'une première saison sur 4 planches",
   tablistLabel: "Choisir un imprévu saisonnier",
   tabPrefix: "Imprévu",

@@ -28,7 +28,7 @@ Contrairement aux poules, le **canard coureur indien** (*Anas platyrhynchos*) po
 
 ## 3. Lapins et basse-cour « viande » : autonomie, réalisme et éthique
 
-- **Le lapin fermier** : seul animal de basse-cour **100 % herbivore** capable de produire de la viande — et un **fumier froid en crottes sèches utilisable en surface autour des vivaces et des légumes cuits** (voir [Ch. 25.1](/cours/fumiers-et-amendements-animaux)) — presque entièrement à partir de **foin de qualité**, de **fanes du potager** (carotte, radis, pissenlit, plantain, feuilles de chou en petite dose) et d'**herbe pâturée ou coupée à la faux ou à la cisaille sèche et distribuée aussitôt** (introduite progressivement, ou préfanée en couche très fine et aérée). **Ne donnez jamais de tontes de tondeuse à gazon ni d'herbe coupée laissée en tas** : elles chauffent, fermentent en quelques heures et provoquent des **météorisations et entérotoxémies mortelles** ! En **clapier mobile sur herbe** (déplacé chaque jour), il tond, fertilise et limite la coccidiose — mais reste vulnérable aux virus mortels **myxomatose, VHD1 et VHD2** (**vaccination annuelle trivalente myxomatose + VHD1 + VHD2** vivement conseillée, les anciens vaccins VHD1 ne protégeant pas contre VHD2 !).
+- **Le lapin fermier** : seul animal de basse-cour **100 % herbivore** capable de produire de la viande — et un **fumier froid en crottes sèches utilisable en surface autour des vivaces et des légumes cuits** (voir [Ch. 21.1](/cours/fumiers-et-amendements-animaux)) — presque entièrement à partir de **foin de qualité**, de **fanes du potager** (carotte, radis, pissenlit, plantain, feuilles de chou en petite dose) et d'**herbe pâturée ou coupée à la faux ou à la cisaille sèche et distribuée aussitôt** (introduite progressivement, ou préfanée en couche très fine et aérée). **Ne donnez jamais de tontes de tondeuse à gazon ni d'herbe coupée laissée en tas** : elles chauffent, fermentent en quelques heures et provoquent des **météorisations et entérotoxémies mortelles** ! En **clapier mobile sur herbe** (déplacé chaque jour), il tond, fertilise et limite la coccidiose — mais reste vulnérable aux virus mortels **myxomatose, VHD1 et VHD2** (**vaccination annuelle trivalente myxomatose + VHD1 + VHD2** vivement conseillée, les anciens vaccins VHD1 ne protégeant pas contre VHD2 !).
 - **Poulets de chair, oies et cailles** :
   - *Poulets fermiers* : 100 à 120 jours d'élevage sur parcours herbeux en races rustiques (Cou-nu, Bresse, Sussex) ; attention, le coût du grain bio atteint vite **10 à 15 € par poulet** avant même la main-d'œuvre.
   - *Oies* : excellentes tondeuses herbivores (80 % d'herbe !), gardiennes bruyantes, mais déjections abondantes et agressivité possible au printemps.
@@ -72,10 +72,10 @@ meta: Foin & fanes · vaccin trivalent Myxo + VHD1/VHD2
 
 - **Synergie potager** : 100 % herbivore (foin de qualité, herbe pâturée ou fauchée fraîche donnée aussitôt, fanes de carotte, radis ou pissenlit) ; le **clapier mobile déplacé chaque jour** tond, fertilise et freine la coccidiose.
 - **Sécurité vitale** : **jamais de tontes de tondeuse** ni d'herbe en tas (fermentation et entérotoxémie mortelles), abri frais (< 28 °C), **vaccination annuelle trivalente (myxomatose + VHD1 + VHD2)**.
-- **Fumier** : crottes sèches = **fumier froid** utilisable en surface (vivaces et légumes cuits, [Ch. 25.1](/cours/fumiers-et-amendements-animaux)) ; litière urinée à composter.
+- **Fumier** : crottes sèches = **fumier froid** utilisable en surface (vivaces et légumes cuits, [Ch. 21.1](/cours/fumiers-et-amendements-animaux)) ; litière urinée à composter.
 
 ===
-**Engagement 365 jours par an** : toute basse-cour implique des soins quotidiens (relais vacances obligatoire), des protections anti-prédateurs rigoureuses et le respect de la réglementation sanitaire et d'abattage ([Ch. 25.10](/cours/reglementation-elevage-sanitaire)).
+**Engagement 365 jours par an** : toute basse-cour implique des soins quotidiens (relais vacances obligatoire), des protections anti-prédateurs rigoureuses et le respect de la réglementation sanitaire et d'abattage ([Ch. 23.4](/cours/reglementation-elevage-sanitaire)).
 :::
 
 :::attention Bilan honnête : bénéfices et inconvénients de la basse-cour
@@ -84,7 +84,7 @@ meta: Foin & fanes · vaccin trivalent Myxo + VHD1/VHD2
 | **Poules pondeuses** | Œufs quotidiens, recyclage des déchets, nettoyage des planches en tracteur mobile | Détruisent le potager si elles sont libres ; coût du grain bio (40–60 €/poule/an) ; soins **365 jours par an** (vacances = relais obligatoire) ; rats attirés par les mangeoires ouvertes |
 | **Canards coureurs** | Régulent massivement les limaces sans gratter les paillis | Eau propre quotidienne obligatoire ; boue autour du bassin ; mangent les jeunes semis tendres ; ponte plus saisonnière |
 | **Lapins** | 100 % herbivores (foin et fanes), silencieux, fumier froid direct | Maladies virales rapides (VHD et myxomatose) ; sensibles à la chaleur (> 28 °C) ; abattage familial émotionnellement exigeant |
-| **Poulets et oies de chair** | Viande locale traçable et élevée en plein air | Rentabilité faible en tout petit nombre ; réglementation stricte sur l'abattage (voir [Ch. 25.10](/cours/reglementation-elevage-sanitaire)) |
+| **Poulets et oies de chair** | Viande locale traçable et élevée en plein air | Rentabilité faible en tout petit nombre ; réglementation stricte sur l'abattage (voir [Ch. 23.4](/cours/reglementation-elevage-sanitaire)) |
 :::
 
 ## Atelier pratique : dimensionner sa basse-cour (œufs, fumier, surface et budget réel)

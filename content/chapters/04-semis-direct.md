@@ -50,7 +50,7 @@ meta: La fiche technique complète du semis
 
 :::retenir Où se procurer de bonnes graines bio la première année ?
 Inutile de vous perdre devant un rayon de grande surface surchauffé ! Quatre circuits fiables garantissent des semences fraîches et vigoureuses :
-- **Les artisans semenciers bio et paysans** (vente directe en ligne ou en magasin bio) : lots récents, taux de germination testés et variétés reproductibles goûteuses *(nous détaillons le choix des variétés au [chapitre 10.1](/cours/choisir-varietes-et-graines))*.
+- **Les artisans semenciers bio et paysans** (vente directe en ligne ou en magasin bio) : lots récents, taux de germination testés et variétés reproductibles goûteuses *(nous détaillons le choix des variétés au [chapitre 12.1](/cours/choisir-varietes-et-graines))*.
 - **Les grainothèques municipales** (souvent installées gratuitement dans les médiathèques) et les **trocs de graines locaux** : idéal pour démarrer à budget zéro avec des variétés déjà adaptées à votre climat !
 - **Trois vérifications rapides sur le sachet** : présence du logo **AB** (agriculture biologique), mention **reproductible / population** (hors F1) et **date limite d'utilisation ou année de conditionnement** récente (primordial pour carottes, panais et oignons).
 :::

@@ -59,7 +59,7 @@ Plutôt que de vous en remettre au hasard des abeilles, vous pouvez croiser dél
 
 ### Protocole 1 : pollinisation manuelle des courges (*Cucurbita*)
 
-Rappel botanique essentiel ([Ch. 15.2](/cours/produire-semences-paysannes)) : les courges cultivées appartiennent surtout à **trois espèces distinctes** qui ne se croisent presque pas entre elles — ***C. pepo*** (courgettes, pâtissons, courges spaghettis, citrouilles), ***C. maxima*** (potimarrons, potirons, kabocha, *Bleu de Hongrie*) et ***C. moschata*** (*Butternut*, *Musquée de Provence*, *Longue de Nice*). Les croisements réussissent aisément **à l'intérieur d'une même espèce** :
+Rappel botanique essentiel ([Ch. 12.3](/cours/produire-semences-paysannes)) : les courges cultivées appartiennent surtout à **trois espèces distinctes** qui ne se croisent presque pas entre elles — ***C. pepo*** (courgettes, pâtissons, courges spaghettis, citrouilles), ***C. maxima*** (potimarrons, potirons, kabocha, *Bleu de Hongrie*) et ***C. moschata*** (*Butternut*, *Musquée de Provence*, *Longue de Nice*). Les croisements réussissent aisément **à l'intérieur d'une même espèce** :
 
 1. **La veille au soir (18 h à 20 h)** : repérez sur vos deux variétés parentales des boutons floraux prêts à s'ouvrir le lendemain matin (pétales gonflés virant au jaune vif). Choisissez **une fleur femelle** sur la variété mère (reconnaissable au **mini-fruit renflé** sous le bouton) et **2 à 3 fleurs mâles** sur la variété père (pédoncule fin et droit sans renflement). Fermez délicatement la pointe de leurs pétales avec un morceau de **ruban de masquage en papier** (ou une pince à linge légère) pour empêcher les bourdons d'entrer à l'aube.
 2. **Le lendemain tôt le matin (6 h 30 à 9 h)** : le pollen de courge perd vite sa viabilité sous l'effet de la chaleur ! Cueillez les fleurs mâles ligaturées et retirez leurs pétales pour dégager la colonne d'étamines couverte de pollen jaune.
@@ -88,7 +88,7 @@ Stabiliser une lignée pure en F7 est gratifiant, mais demande sept ans et produ
 2. **Appliquer une sélection environnementale franche (« sans béquille »)** : semez abondamment directement dans votre sol réel, **sans fongicides, sans engrais solubles et avec un arrosage minimal** (voire sans aucun arrosage après la reprise sur les courges *C. maxima* ou les melons si tel est votre objectif). Acceptez que 30 à 60 % des plants les plus fragiles échouent ou ne fructifient pas : c'est votre climat qui trie à votre place.
 3. **Ressemer uniquement les gagnants savoureux** : parmi les survivants productifs, goûtez chaque fruit et ne conservez les graines que des plus savoureux, en mélangeant celles d'au moins 15 à 30 individus.
 
-En **3 à 5 saisons**, le résultat surprend tous les jardiniers qui tentent l'expérience : votre population n'est pas uniforme visuellement (épis de maïs multicolores, courges de formes variées), mais elle germe en sol frais, résiste mieux aux à-coups météorologiques et s'adapte en continu aux aléas climatiques ([Ch. 10.2](/cours/aleas-climatiques-resilience)) car sa richesse génétique reste ouverte !
+En **3 à 5 saisons**, le résultat surprend tous les jardiniers qui tentent l'expérience : votre population n'est pas uniforme visuellement (épis de maïs multicolores, courges de formes variées), mais elle germe en sol frais, résiste mieux aux à-coups météorologiques et s'adapte en continu aux aléas climatiques ([Ch. 14.1](/cours/aleas-climatiques-resilience)) car sa richesse génétique reste ouverte !
 
 ## 5. Génétique des populations : éviter la consanguinité et animer une grainothèque
 
@@ -115,7 +115,7 @@ Pour qu'une grainothèque reste fiable et de bonne qualité (et évite les vieil
 
 :::attention Rappel de sécurité et cadre légal des semences en France
 - **Danger des courges amères (cucurbitacines)** : ne déposez jamais en grainothèque des graines de *Cucurbita pepo* (courgettes, pâtissons, citrouilles) issues de pollinisation libre si des coloquintes ornementales poussent à moins de 500 m : le croisement produit des fruits toxiques très amers !
-- **Cadre légal** : en France et en Europe, produire, échanger ou donner gratuitement ses semences reproductibles entre jardiniers amateurs (grainothèques, trocs) est parfaitement libre ; la vente professionnelle de semences reste encadrée par la réglementation semencière (Catalogue officiel, ou semences paysannes cédées à des utilisateurs non professionnels, [Ch. 15.2](/cours/produire-semences-paysannes)).
+- **Cadre légal** : en France et en Europe, produire, échanger ou donner gratuitement ses semences reproductibles entre jardiniers amateurs (grainothèques, trocs) est parfaitement libre ; la vente professionnelle de semences reste encadrée par la réglementation semencière (Catalogue officiel, ou semences paysannes cédées à des utilisateurs non professionnels, [Ch. 12.3](/cours/produire-semences-paysannes)).
 :::
 
 :::retenir Les 5 clés du jardinier sélectionneur
