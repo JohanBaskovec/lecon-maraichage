@@ -136,7 +136,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-vivaces",
   exerciseId: "atelier-vivaces",
-  kicker: "Atelier pratique • Module 9",
+  kicker: "Atelier pratique • Chapitre 16.1",
   heading: "5 décisions d'expert sur les petits fruits et vivaces",
   tablistLabel: "Choisir un cas vivace",
   tabPrefix: "Cas",

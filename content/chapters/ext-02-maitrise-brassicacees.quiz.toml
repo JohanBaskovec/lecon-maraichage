@@ -13,7 +13,7 @@ options = [
   "Le pak-choï (avec le pe-tsaï, choux chinois Brassica rapa), hypersensible au froid printanier couplé aux jours longs"
 ]
 correct_index = 3
-explanation = "Les choux chinois (Pe-tsaï et Pak-choï) montent quasi systématiquement à graines dès mai–juin s'ils subissent fraîcheur printanière (< 12 °C) et jours longs (> 14 h) ; semés de mi-juillet à fin août, ils forment des cœurs tendres sans montaison."
+explanation = "Les choux chinois (Pe-tsaï et Pak-choï) montent quasi systématiquement en graine dès mai–juin s'ils subissent fraîcheur printanière (< 12 °C) et jours longs (> 14 h) ; semés de mi-juillet à fin août, ils forment des cœurs tendres sans montaison."
 
 [[questions]]
 id = "brass-q2"

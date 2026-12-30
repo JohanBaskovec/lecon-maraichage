@@ -15,7 +15,7 @@ if (host) {
     {
       q: "2. Plafond de sécurité du paracétamol en automédication (adulte > 50 kg vs enfant) :",
       options: [
-        { label: "Adulte ≤ 3 g/24 h (max 1 g/prise, espacé 4–6 h ; 4 g uniquement sur avis médical) · Enfant 60 mg/kg/j en 4 prises — vérifier les médicaments combinés !", ok: true },
+        { label: "Adulte ≤ 3 g/24 h (max 1 g/prise, espacé d'au moins 6 h ; 4 g uniquement sur avis médical) · Enfant 60 mg/kg/j en 4 prises — vérifier les médicaments combinés !", ok: true },
         { label: "Adulte jusqu'à 6 g/24 h sans danger tant que la douleur persiste", ok: false },
       ],
       tip: "Le surdosage en paracétamol est la 1ʳᵉ cause d'hépatite fulminante médicamenteuse : ne jamais dépasser le plafond ni cumuler avec un sachet anti-rhume contenant déjà du paracétamol.",
@@ -59,7 +59,7 @@ if (host) {
 
   const quizAnswers = new Map();
   let done = isExerciseCompletedLocal("atelier-soins-courants");
-  let interactions = 0;
+  let toolInteractions = 0;
 
   function checkQuizGood() {
     let good = 0;
@@ -70,10 +70,11 @@ if (host) {
     return good;
   }
 
-  function markInteracted() {
-    interactions += 1;
+  function markInteracted(source = "tool") {
+    if (source === "tool") toolInteractions += 1;
     const good = checkQuizGood();
-    if (!done && (interactions >= 3 || (quizAnswers.size === REFLEX_QUIZ.length && good >= 4))) {
+    const quizPassed = quizAnswers.size === REFLEX_QUIZ.length && good >= 4;
+    if (!done && (quizPassed || (source === "tool" && toolInteractions >= 3))) {
       done = true;
       recordExerciseComplete("atelier-soins-courants", {
         tab: state.tab,
@@ -144,6 +145,11 @@ if (host) {
     }
 
     if (state.tetanus === "doute") {
+      if (cls === "is-ok") {
+        orient = "Soins locaux possibles + CONSULTATION SOUS 24–48 H (vérification / rappel tétanos DTP)";
+      } else {
+        orient += " + vérification / rappel tétanos (DTP)";
+      }
       cls = "is-warn";
       steps.push("⚠ VACCIN TÉTANOS (DTP) NON À JOUR OU INCERTAIN : consultez un médecin ou les urgences dans les 24–48 h (rappel DTP ± immunoglobulines selon souillure) !");
     } else {
@@ -160,7 +166,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Orientation médicale</span>
           <strong class="calc-kpi-val">${cls === "is-warn" ? "Médecin / Urgences" : "Soins propres + suivi"}</strong>
-          <small>En cas d'hémorragie massive ou doute : 15 / 112</small>
+          <small>En cas d'hémorragie massive ou doute : 15 / 18 / 112</small>
         </div>
       </div>
 
@@ -251,8 +257,14 @@ if (host) {
               <div class="choice-pills">
                 ${step.options
                   .map((opt, oi) => {
-                    const cls = picked === oi ? (opt.ok ? "is-active" : "") : "";
-                    return `<button type="button" class="pill-btn ${cls}" data-qidx="${idx}" data-qopt="${oi}">${escapeHtml(opt.label)}</button>`;
+                    const isPicked = picked === oi;
+                    const cls = isPicked && opt.ok ? "is-active" : "";
+                    const wrongStyle =
+                      isPicked && !opt.ok
+                        ? ' style="border-color:#c62828;background:rgba(198,40,40,0.14);color:inherit;font-weight:700;"'
+                        : "";
+                    const prefix = isPicked ? (opt.ok ? "✓ " : "✗ ") : "";
+                    return `<button type="button" class="pill-btn ${cls}"${wrongStyle} aria-pressed="${isPicked ? "true" : "false"}" data-qidx="${idx}" data-qopt="${oi}">${prefix}${escapeHtml(opt.label)}</button>`;
                   })
                   .join("")}
               </div>
@@ -275,7 +287,7 @@ if (host) {
     if (answered === 0) return "";
     return `
       <div class="lab-diagnosis ${good >= 4 ? "is-ok" : "is-warn"}" style="margin-top:0.85rem;" aria-live="polite">
-        <p style="margin:0;"><strong>Score réflexes sûrs : ${good} / ${REFLEX_QUIZ.length}</strong> (${answered}/${REFLEX_QUIZ.length} répondues). Rappel numéros gratuits : <strong>15</strong> (SAMU) · <strong>112</strong> (urgence UE) · <strong>114</strong> (SMS/visio sourds &amp; malentendants) · <strong>Centre Antipoison</strong> (24 h/24, ne jamais faire vomir !).</p>
+        <p style="margin:0;"><strong>Score réflexes sûrs : ${good} / ${REFLEX_QUIZ.length}</strong> (${answered}/${REFLEX_QUIZ.length} répondues). Rappel numéros : <strong>15</strong> (SAMU) · <strong>18</strong> (pompiers) · <strong>112</strong> (urgence UE) · <strong>114</strong> (SMS/visio sourds &amp; malentendants) · <strong>Centre Antipoison régional (CAPTV)</strong> (numéro à 10 chiffres 24 h/24 sur centres-antipoison.net — ne jamais faire vomir !).</p>
       </div>
     `;
   }
@@ -318,7 +330,7 @@ if (host) {
     ctrl.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
-        markInteracted();
+        markInteracted("tool");
         updateResults();
       });
     });
@@ -326,7 +338,7 @@ if (host) {
     ctrl.querySelectorAll("[data-vol]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.sroVolumeL = Number(btn.dataset.vol);
-        markInteracted();
+        markInteracted("tool");
         renderControls();
       });
     });
@@ -336,7 +348,7 @@ if (host) {
         const idx = Number(btn.dataset.qidx);
         const opt = Number(btn.dataset.qopt);
         quizAnswers.set(idx, opt);
-        markInteracted();
+        markInteracted("quiz");
         renderControls();
       });
     });
@@ -366,7 +378,7 @@ if (host) {
   host.querySelectorAll("[data-tab]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.tab = btn.dataset.tab;
-      markInteracted();
+      markInteracted("tab");
       renderControls();
     });
   });

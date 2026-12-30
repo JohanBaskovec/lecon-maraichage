@@ -122,17 +122,18 @@ if (host) {
       };
     }
 
+    const fmtDistM = (m) => (m < 100 ? m.toFixed(1).replace(".", ",") : String(Math.round(m)));
     const distStr =
       horizM >= 1000
         ? `${(horizM / 1000).toFixed(2).replace(".", ",")} km (${Math.round(horizM)} m)`
-        : `${Math.round(horizM)} m`;
+        : `${fmtDistM(horizM)} m`;
 
     return `
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Distance horizontale réelle (1:${scale.toLocaleString("fr-FR")})</span>
           <strong class="calc-kpi-val">${distStr}</strong>
-          <small>Distance réelle inclinée au sol : ${Math.round(slopeDistM)} m</small>
+          <small>Distance réelle inclinée au sol : ${fmtDistM(slopeDistM)} m</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Pente calculée (% et angle °)</span>
@@ -148,7 +149,7 @@ if (host) {
 
       <div class="lab-diagnosis ${verdict.cls}" style="margin-top:0.85rem;" aria-live="polite">
         <p style="margin:0 0 0.45rem 0;"><strong>${escapeHtml(verdict.title)} :</strong> ${escapeHtml(verdict.text)}</p>
-        <p style="margin:0;"><strong>Formule vérifiée :</strong> pente = (${state.elevM} m / ${Math.round(horizM)} m) × 100 = <strong>${pct.toFixed(1).replace(".", ",")} %</strong>. Pour piqueter un ouvrage hydraulique (baissière à 0–0,5 %) sur le terrain, utilisez un niveau à eau ou un niveau optique (jamais le seul GPS smartphone).</p>
+        <p style="margin:0;"><strong>Formule vérifiée :</strong> pente = (${state.elevM} m / ${fmtDistM(horizM)} m) × 100 = <strong>${pct.toFixed(1).replace(".", ",")} %</strong>. Pour piqueter un ouvrage hydraulique (baissière à 0–0,5 %) sur le terrain, utilisez un niveau à eau ou un niveau optique (jamais le seul GPS smartphone).</p>
       </div>
     `;
   }
@@ -197,7 +198,7 @@ if (host) {
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Pluie totale reçue sur le bassin</span>
-          <strong class="calc-kpi-val">${totalM3.toFixed(0)} m³</strong>
+          <strong class="calc-kpi-val">${totalM3 < 10 ? totalM3.toFixed(1).replace(".", ",") : totalM3.toFixed(0)} m³</strong>
           <small>${Math.round(totalL).toLocaleString("fr-FR")} L pour ${state.rainMm} mm de pluie</small>
         </div>
         <div class="calc-kpi">
@@ -235,7 +236,7 @@ if (host) {
           <input type="range" min="0" max="359" step="1" value="${state.azDeg}" data-r="azDeg" />
         </label>
         <label class="lab-field">
-          <span>Déclinaison magnétique locale (France métro ≈ +1° à +3° Est) : <strong data-v-declDeg>${declSign}</strong></span>
+          <span>Déclinaison magnétique locale (France métro ≈ 0° à +4° Est) : <strong data-v-declDeg>${declSign}</strong></span>
           <input type="range" min="-15" max="15" step="0.5" value="${state.declDeg}" data-r="declDeg" />
         </label>
         <label class="lab-field">
@@ -266,7 +267,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Contre-azimut (± 180° · retour / triangulation)</span>
           <strong class="calc-kpi-val">${backAz.toFixed(1).replace(".", ",")}° (${toCardinal(backAz)})</strong>
-          <small>Droite depuis l'amer vers vous sur la carte</small>
+          <small>${isToField ? "Cap boussole de retour vers votre point de départ" : "Droite depuis l'amer vers vous sur la carte"}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Erreur latérale évitée sur ${state.walkM} m</span>

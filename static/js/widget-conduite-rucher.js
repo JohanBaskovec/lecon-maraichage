@@ -45,10 +45,10 @@ if (host) {
     if (pct <= 18.0) {
       return {
         status: "ok",
-        label: "Récoltable (< 18 % — à suivre)",
+        label: "Récoltable (≤ 18 % — à suivre)",
         short: "Stocker au frais (< 15 °C) et consommer dans l'année",
         detail:
-          "Sous le verrou des 18 % : récoltable proprement. Travaillez en miellerie sèche (< 55 % HR), couvrez immédiatement les hausses et stockez les pots au frais (< 15 °C) pour bloquer les levures osmophiles.",
+          "Au seuil ou sous le verrou des 18 % : récoltable proprement. Travaillez en miellerie sèche (< 55 % HR), couvrez immédiatement les hausses et stockez les pots au frais (< 15 °C) pour bloquer les levures osmophiles.",
       };
     }
     if (pct <= 19.0) {
@@ -84,6 +84,9 @@ if (host) {
       };
     }
     const deficit = Math.max(1, 16 - netReserves);
+    // 1 kg de sirop 70/30 (densité ~1,35) = 0,70 kg de sucre ≈ 0,85 kg de réserves operculées
+    const syrupKg = Math.round(deficit * 1.17);
+    const syrupL = fmt(syrupKg / 1.35, 1);
     if (netReserves >= 11) {
       return {
         status: "warn",
@@ -91,7 +94,7 @@ if (host) {
         title: `Réserves un peu justes (≈ ${netReserves} kg nets · manque ~${deficit} kg)`,
         advice: isColdSeason
           ? `⚠ Déficit tardif (~${deficit} kg) : en octobre tardif ou dès novembre, JAMAIS de sirop liquide (humidité et dysenterie mortelles !) — préparez ${Math.ceil(deficit / 2.5)} pain(s) de pâte candi solide (2,5 kg) à poser directement sur la grappe dès que le poids baisse, + isolant toit et porte anti-souris.`
-          : `⚠ Déficit modéré (~${deficit} kg) : en septembre (T > 12–15 °C), distribuez ~${Math.round(deficit * 1.15)} L de sirop lourd 70/30 le soir au nourrisseur couvre-cadres pour éviter le pillage, puis posez la porte anti-souris.`,
+          : `⚠ Déficit modéré (~${deficit} kg) : en septembre (T > 12–15 °C), distribuez ~${syrupKg} kg (~${syrupL} L) de sirop lourd 70/30 le soir au nourrisseur couvre-cadres pour éviter le pillage, puis posez la porte anti-souris.`,
       };
     }
     return {
@@ -100,7 +103,7 @@ if (host) {
       title: `ALERTE FAMINE HIVERNALE (≈ ${netReserves} kg nets · manque ~${deficit} kg !)`,
       advice: isColdSeason
         ? `⛔ URGENCE : colonie vouée à la famine avant mars ! Posez immédiatement un pain de pâte candi solide directement sur les têtes de cadres au-dessus de la grappe (JAMAIS de sirop liquide par temps froid !), renouvelez dès consommation, réduisez l'entrée (porte anti-souris) et isolez le toit.`
-        : `⛔ URGENCE RÉSERVES : vérifiez l'absence de pillage ou de Varroa massif, complétez sans attendre en septembre par apports fractionnés le soir de sirop lourd 70/30 (~${Math.round(deficit * 1.15)} L au total), puis contrôlez à nouveau au peson avant mi-octobre.`,
+        : `⛔ URGENCE RÉSERVES : vérifiez l'absence de pillage ou de Varroa massif, complétez sans attendre en septembre par apports fractionnés le soir de sirop lourd 70/30 (~${syrupKg} kg, soit ~${syrupL} L au total), puis contrôlez à nouveau au peson avant mi-octobre.`,
     };
   }
 
@@ -119,7 +122,7 @@ if (host) {
         hornetTask:
           pressure === "faible"
             ? `Frelon asiatique (${pTxt}) : surveillance visuelle au rucher ; pas de piégeage systématique nécessaire si aucun nid connu à proximité (préservez les insectes locaux !).`
-            : `Frelon asiatique (${pTxt}) : fenêtre UNIQUE (mars–mai) pour poser des pièges SÉLECTIFS calibrés (entrées 5–6 mm + grilles d'évasion 4 mm + appât bière brune / vin blanc sec / sirop cassis sans noyade). Bannissez les bouteilles sucrées (95 % d'insectes utiles tués !) et RETIREZ tout piège dès fin mai.`,
+            : `Frelon asiatique (${pTxt}) : fenêtre UNIQUE (mars–mai) pour poser des pièges SÉLECTIFS calibrés (entrées 8–8,5 mm bloquant le frelon européen + grilles d'évasion 5–5,5 mm laissant fuir abeilles et petits insectes + appât bière brune / vin blanc sec / sirop cassis sans noyade). Bannissez les bouteilles sucrées (95 % d'insectes utiles tués !) et RETIREZ tout piège dès fin mai.`,
         warn: pressure === "forte",
       };
     }
@@ -138,7 +141,7 @@ if (host) {
           "Récolte d'été au chasse-abeilles (24–48 h avant, zéro couvain en hausse), extraction équilibrée, double tamisage, maturation 5–10 j. Traitement VARROA à AMM impératif dès le retrait des hausses (mi-août au plus tard) pour sauver les abeilles d'hiver !",
         hornetTask:
           pressure === "forte"
-            ? "Frelon asiatique (pression FORTE) : pose IMMÉDIATE des muselières d'entrée grillagées (maille 5,5–6 mm) + harpe électrique basse tension (fils 22–24 mm) si > 10 frelons/ruche ! Repérez les directions de vol et signalez tout nid (FGDON/FREDON/MNHN)."
+            ? "Frelon asiatique (pression FORTE) : pose IMMÉDIATE des muselières d'entrée grillagées (maille 5,5–6 mm) + harpe électrique (alimentée en 12 V, impulsion haute tension faible intensité, fils espacés de 22–24 mm) si > 10 frelons/ruche ! Repérez les directions de vol et signalez tout nid (FGDON/FREDON/MNHN)."
             : `Frelon asiatique (${pTxt}) : préparez et posez les muselières d'entrée grillagées (maille 5,5–6 mm) dès les premiers vols stationnaires pour éviter la paralysie des butineuses ; signalez tout nid repéré.`,
         warn: pressure !== "faible",
       };
@@ -169,7 +172,7 @@ if (host) {
       seasonTask:
         "Repos hivernal absolu : n'ouvrez JAMAIS sous 12 °C ! Seule intervention : traitement de finition à l'acide oxalique à AMM hors couvain en décembre (Ch. 23.1), et pose silencieuse d'un pain de candi si la pesée indique une famine imminente.",
       hornetTask:
-        "Frelon asiatique : les colonies meurent naturellement au gel ; les nids vides ne sont jamais réutilisés l'année suivante. Profitez de l'hiver pour entretenir vos muselières et calibrer vos pièges sélectifs (5–6 mm / 4 mm) pour mars.",
+        "Frelon asiatique : les colonies meurent naturellement au gel ; les nids vides ne sont jamais réutilisés l'année suivante. Profitez de l'hiver pour entretenir vos muselières et calibrer vos pièges sélectifs (entrée 8–8,5 mm / évasion 5–5,5 mm) pour mars.",
       warn: false,
     };
   }

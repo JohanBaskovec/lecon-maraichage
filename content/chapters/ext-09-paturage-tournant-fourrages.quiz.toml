@@ -60,12 +60,12 @@ kind = "choice"
 prompt = "Pour un hivernage de 150 jours en climat tempéré, combien de foin sec (à 85 % de matière sèche, incluant ~10 % de refus au râtelier) faut-il prévoir approximativement par UGB, et comment doit-on le stocker en extérieur s'il n'y a pas de hangar ?"
 options = [
   "Environ 500 kg par UGB, posés directement sur la terre sous une bâche plastique noire totalement étanche",
-  "Environ 2,5 à 2,8 tonnes par UGB (16–18 kg brut/j/UGB), stockés hors sol sur palettes sous une bâche agricole respirante (type Toptex) — jamais sous bâche plastique étanche qui condense et fait moisir le foin",
+  "Environ 2,4 à 2,7 tonnes par UGB (16–18 kg brut/j/UGB), stockés hors sol sur palettes sous une bâche agricole respirante (type Toptex) — jamais sous bâche plastique étanche qui condense et fait moisir le foin",
   "Exactement 10 tonnes de paille pure par UGB, arrosées chaque semaine",
   "Aucun stock n'est nécessaire : une prairie permanente pousse au même rythme en janvier qu'en mai"
 ]
 correct_index = 1
-explanation = "Une UGB consomme ~12–14 kg MS/j, soit ~16–18 kg de foin brut/j avec refus (~2,5–2,8 t sur 150 jours, et 3–3,5 t avec marge sécheresse). Le stockage doit être hors sol (palettes) et respirant (hangar aéré ou bâche géotextile respirante) afin d'éviter condensation et moisissures."
+explanation = "Une UGB consomme ~12–14 kg MS/j, soit ~16–18 kg de foin brut/j avec refus (~2,4–2,7 t sur 150 jours, et 3–3,5 t avec marge sécheresse). Le stockage doit être hors sol (palettes) et respirant (hangar aéré ou bâche géotextile respirante) afin d'éviter condensation et moisissures."
 
 [[questions]]
 id = "patur-q6"

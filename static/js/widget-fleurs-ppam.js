@@ -113,7 +113,7 @@ if (host) {
       dryRatio: 7.5,
       dryTemp: "Séchoir obscur · 25–30 °C · 5–7 j (cœur charnu long à sécher !)",
       vaseOrDry: "Bocal ambré hermétique (vérifier cœur bien cassant)",
-      usage: "Triple usage : pétales en tisane colorée, macérat huileux peau (chap. 27) et teinture jaune d'or.",
+      usage: "Triple usage : pétales en tisane colorée, macérat huileux peau (Ch. 29.4–29.5) et teinture jaune d'or.",
       legal: "Fleurs/pétales inscrits aux 148 plantes libérées — usage alimentaire ou cosmétique déclaré selon réglementation.",
     },
     lavande: {

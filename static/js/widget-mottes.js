@@ -122,7 +122,7 @@ function mountMottesLab() {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur pépinière • Module 9</p>
+          <p class="lab-kicker">Simulateur pépinière • Chapitre 11.1</p>
           <h3>Formuler ses mottes sans tourbe &amp; viser la fenêtre de couche chaude</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>

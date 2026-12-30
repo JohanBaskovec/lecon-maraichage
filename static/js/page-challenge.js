@@ -195,7 +195,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
             : "Apporter 8 cm de fumier frais sur les 4 planches, y compris celle des carottes et oignons",
           effects: { soil: -12, water: -4, bio: -5, harvest: 1 },
           lesson: isArgile
-            ? "Travailler une argile collante détruit la structure poreuse pour des mois (Ch. 1.2 & 14.1)."
+            ? "Travailler une argile collante détruit la structure poreuse pour des mois (Ch. 1.2 & 9.3)."
             : "Le fumier frais fait fourcher les carottes et pourrir les oignons ; on réserve le compost mûr aux légumes-fruits (Ch. 4.1).",
         },
         {
@@ -829,14 +829,14 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Retirer les momies de moniliose et broyer les feuilles tavelées, stratifier pépins et noyaux en sable humide grillagé dehors, vidanger/isoler les tuyaux extérieurs et placer les batteries LiFePO₄ dans un caisson isolé hors gel (> 0 °C en charge)",
           effects: { soil: 9, water: 8, bio: 8, harvest: 3.5 },
           lesson:
-            "Anticipation sans faille (Ch. 16.7, 16.11, 32.4 & 34.3) : charger une batterie LiFePO₄ sous 0 °C détruit irréversiblement ses cellules, la prophylaxie foliaire coupe la tavelure de 80 %, et la stratification froide lève la dormance gratuitement.",
+            "Anticipation sans faille (Ch. 16.7, 16.11, 32.4, 34.2 & 34.3) : charger une batterie LiFePO₄ sous 0 °C détruit irréversiblement ses cellules, la prophylaxie foliaire coupe la tavelure de 80 %, et la stratification froide lève la dormance gratuitement.",
         },
         {
           label:
             "Laisser la batterie LiFePO₄ en charge à −5 °C dans un abri ouvert, laisser les tuyaux PEHD aériens pleins d'eau et laisser les pépins de pomme au sec à 20 °C dans un tiroir",
           effects: { soil: 0, water: -12, bio: -2, harvest: 0.5 },
           lesson:
-            "Triple casse hivernale (Ch. 32.4, 34.3 & 16.11) : gel des conduites, dégradation irréversible du LiFePO₄ en charge négative, et dormance non levée sur pépins restés au chaud sec !",
+            "Triple casse hivernale (Ch. 32.4, 34.2, 34.3 & 16.11) : gel des conduites, dégradation irréversible du LiFePO₄ en charge négative, et dormance non levée sur pépins restés au chaud sec !",
         },
         {
           label:

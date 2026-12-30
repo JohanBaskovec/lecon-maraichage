@@ -30,7 +30,7 @@ Tout projet herbager commence par le **chargement annuel en UGB/ha**. L'**Unité
 
 - **1 vache adulte** = **`1,0 UGB`** *(une petite rustique comme la Bretonne Pie Noir ou la Dexter équivaut en pratique à `0,65–0,80 UGB`, mais compter `1,0 UGB` sécurise les années sèches)*.
 - **1 jeune bovin (`1–2 ans`)** = **`0,6 UGB`** ; **1 cheval de trait** = **`0,8–1,0 UGB`**.
-- **1 brebis ou 1 chèvre adulte** = **`0,15 UGB`** (~`6,6` petits ruminants = `1 UGB`).
+- **1 brebis ou 1 chèvre adulte** = **`0,15 UGB`** (~`6,7` petits ruminants = `1 UGB`).
 - **1 âne adulte** = **`0,5 UGB`** *(très frugal : l'herbe grasse de printemps l'expose à la **fourbure** !)*.
 
 En conduite **100 % herbe** (sans engrais minéraux ni achats massifs d'aliments), un **chargement réaliste** se situe entre **`0,5 et 1,2 UGB/ha`** selon sol et pluviométrie :
@@ -41,7 +41,7 @@ En conduite **100 % herbe** (sans engrais minéraux ni achats massifs d'aliments
 | **Moyen / tempéré** | `700–900 mm/an`, sol limoneux ou argilo-limoneux classique | `5,5–7,5 t MS/ha/an` | **`0,6–0,9 UGB/ha`** | `1,1–1,6 ha` |
 | **Frais / bien arrosé** | `> 950 mm/an` bien répartis (océanique, piémont), sol profond | `8–10,5 t MS/ha/an` | **`0,9–1,2 UGB/ha`** | `0,85–1,1 ha` |
 
-**Chargement annuel vs instantané :** une ferme à `0,8 UGB/ha` (`1,6 UGB` sur `2 ha`) rassemble le troupeau sur un seul paddock de `1 650 m²` pendant 3 jours, soit près de **`10 UGB/ha` instantanés** ! Cette densité brève impose un broutage homogène sans tri, répartit les déjections et libère `11/12ᵉ` de la surface pour la repousse.
+**Chargement annuel vs instantané :** une ferme à `0,8 UGB/ha` (`1,6 UGB` sur `2 ha`) rassemble le troupeau sur un seul paddock de `1 650 m²` pendant 3 jours, soit près de **`10 UGB/ha` instantanés** ! Cette densité brève impose un broutage homogène sans tri, répartit les déjections et libère `11/12ᵉˢ` de la surface pour la repousse.
 
 ## 3. Architecture du pâturage tournant dynamique (cellulaire)
 
@@ -54,7 +54,7 @@ Le **pâturage tournant dynamique** ajuste les changements de parcelle à la **v
 Une **clôture périphérique fixe** sécurise le contour (prise de terre soignée — [Ch. 19.5](/cours/clotures-electriques-terrassement-chemins)). À l'intérieur, divisez la prairie en **`8 à 16 paddocks`** par **piquets fibre de verre/plastique** (`6–10 m`) et **fils polyfil mobiles** sur enrouleurs (1 fil à `80–90 cm` pour bovins dressés ; 2–3 fils à `30/60/90 cm` ou filets électrifiés tendus pour ovins/caprins — vigilance avec les chèvres cornues !).
 
 - **Eau centralisée** : tracez vos paddocks **en étoile autour d'un abreuvoir central stabilisé**, ou le long d'un **couloir de circulation** équipé d'un tuyau PEHD à raccords rapides pour déplacer un bac à flotteur en `2 minutes`.
-- **Nombre de paddocks** : **`N = (Temps de repos / Temps de séjour) + 1`**. Avec **`12 paddocks`** et **`3 jours`** de séjour, vous obtenez `33 j` de repos en cycle complet ; en avril–mai, vous tournez sur `8 paddocks` (`21–24 j` de repos) et **débrayez 4 paddocks pour le foin**, puis les réintégrez en juillet pour atteindre `45–55 j` de repos !
+- **Nombre de paddocks** : **`N = (Temps de repos / Temps de séjour) + 1`**. Avec **`12 paddocks`** et **`3 jours`** de séjour, vous obtenez `33 j` de repos en cycle complet ; en avril–mai, vous tournez sur `8 paddocks` (`21 j` de repos) et **débrayez 4 paddocks pour le foin**, puis vous les réintégrez en juillet tout en ralentissant la rotation (séjour porté à `4–5 j` en période sèche sans repousse rapide, ou journées d'appoint en foin/arbres fourragers) pour atteindre `45–55 j` de repos !
 
 ### Les quatre règles de pilotage
 
@@ -88,8 +88,8 @@ Pendant les **`120 à 180 jours`** sans pousse hivernale (`110–120 j` littoral
 ### Du besoin en `kg MS` au tonnage de foin et aux bottes
 
 L'herbe fraîche titre `15–20 % MS` (`80–85 %` d'eau), alors qu'un **foin sec de garde** titre **`85 % MS`** (`≤ 15–18 %` d'humidité — [Ch. 19.3](/cours/fauchage-faux-foin-plessage-haie)). Un ruminant ingère **`2,2 à 2,8 %` de son poids vif en MS/jour** :
-- **1 UGB (vache adulte)** : **`12–14 kg MS/j`** → `14–16,5 kg` ingérés + `~10 %` de refus au râtelier = **`16–18 kg` de foin brut/j/UGB**. Sur `150 j` d'hiver : **`2,5 à 2,8 t/UGB`** (et **`3,0–3,5 t/UGB`** avec `30–40 j` de sécurité sécheresse).
-- **1 brebis ou 1 chèvre (`0,15 UGB`)** : **`1,8–2,3 kg` de foin brut/j**, soit **`270–380 kg`** par hiver de 150 j.
+- **1 UGB (vache adulte)** : **`12–14 kg MS/j`** → `14–16,5 kg` ingérés + `~10 %` de refus au râtelier = **`16–18 kg` de foin brut/j/UGB**. Sur `150 j` d'hiver : **`2,4 à 2,7 t/UGB`** (et **`3,0–3,5 t/UGB`** avec `30–40 j` de sécurité sécheresse).
+- **1 brebis ou 1 chèvre (`0,15 UGB`)** : **`1,8–2,3 kg` de foin brut/j**, soit **`270–345 kg`** par hiver de 150 j.
 - **1 âne (`0,5 UGB`)** : **`4,5–6 kg`/j** composés pour **moitié de foin tardif fibreux et moitié de paille propre** (orge/avoine), jamais de foin riche à volonté (fourbure).
 - **Équivalences bottes** : **`1 tonne` = ~`4 bottes rondes`** (`220–320 kg`, moy. `250 kg`, `100–160 €/t`, accès carrossable requis) ou **~`55 petites bottes carrées`** (`15–20 kg`, moy. `18 kg`, maniables à la main mais `200–300 €/t`).
 

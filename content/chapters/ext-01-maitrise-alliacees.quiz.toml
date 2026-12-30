@@ -13,7 +13,7 @@ options = [
   "L'échalote de semis récoltée en été"
 ]
 correct_index = 2
-explanation = "À l'inverse du bulbille d'oignon que le froid fait monter à fleur, l'ail exige 4 à 6 semaines cumulées sous 10 °C pour déclencher le caïeutage (division en 8 à 16 gousses)."
+explanation = "À l'inverse de la bulbille d'oignon que le froid fait monter à fleur, l'ail exige 4 à 6 semaines cumulées sous 10 °C pour déclencher le caïeutage (division en 8 à 16 gousses)."
 
 [[questions]]
 id = "allia-q2"
@@ -33,13 +33,13 @@ id = "allia-q3"
 kind = "choice"
 prompt = "Pourquoi faut-il impérativement obtenir un beau feuillage avant le 21 juin sur les oignons de garde et trier les bulbilles dans le calibre 10–16 mm ?"
 options = [
-  "Parce que la bulbaison démarre dès que les jours dépassent 14–15 h (chaque feuille = une tunique) et que tout bulbille > 18–20 mm soumis au froid printanier vernalise et monte en fleur",
-  "Parce que les oignons européens ne bulbent qu'en jours courts d'hiver (< 10 h) et que les petits bulbilles de 10–16 mm fleurissent plus vite",
+  "Parce que la bulbaison démarre dès que les jours dépassent 14–15 h (chaque feuille = une tunique) et que toute bulbille > 18–20 mm soumise au froid printanier vernalise et monte en fleur",
+  "Parce que les oignons européens ne bulbent qu'en jours courts d'hiver (< 10 h) et que les petites bulbilles de 10–16 mm fleurissent plus vite",
   "Parce que les bulbilles > 18 mm sont toxiques pour le sol vivant",
   "Parce que le multi-semis ne fonctionne qu'à partir du mois de juin"
 ]
 correct_index = 0
-explanation = "Les oignons de garde européens sont des plantes de jours longs (> 14–15 h) : plus il y a de feuilles avant le solstice, plus le bulbe est gros. Quant aux gros bulbilles (> 18–20 mm), ils vernalisent à 2–10 °C et produisent une hampe dure impropre à la garde."
+explanation = "Les oignons de garde européens sont des plantes de jours longs (> 14–15 h) : plus il y a de feuilles avant le solstice, plus le bulbe est gros. Quant aux grosses bulbilles (> 18–20 mm), elles vernalisent à 2–10 °C et produisent une hampe dure impropre à la garde."
 
 [[questions]]
 id = "allia-q4"
@@ -60,7 +60,7 @@ kind = "choice"
 prompt = "Pourquoi ne faut-il pas conserver les oignons/échalotes et l'ail dans le même local à la même température après leur curing de 10–15 jours ?"
 options = [
   "Parce que les oignons doivent être stockés au chaud humide (22 °C, 90 % HR) et l'ail dans l'eau",
-  "Parce que oignons et échalotes germent vite entre 10 et 15 °C (stockage optimal : 0–4 °C sec), alors que l'ail lève sa dormance entre 4 et 10 °C (stockage optimal domestique : 15–18 °C sec)",
+  "Parce que les oignons et les échalotes germent vite entre 10 et 15 °C (stockage optimal : 0–4 °C sec), alors que l'ail lève sa dormance entre 4 et 10 °C (stockage optimal domestique : 15–18 °C sec)",
   "Parce que l'ail gèle dès +8 °C alors que les oignons résistent à −20 °C",
   "Parce que l'odeur de l'ail dissout les tuniques d'oignons en 48 heures"
 ]

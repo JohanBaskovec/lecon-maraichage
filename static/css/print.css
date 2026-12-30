@@ -19,7 +19,11 @@
 .zoom-hint,
 .search-backdrop,
 .glossary-popover,
-.sync-callout {
+.sync-callout,
+.crops-toolbar,
+.companion-matrix-card,
+.profile-pathway-bar,
+.cycle-filter-bar {
   display: none !important;
 }
 

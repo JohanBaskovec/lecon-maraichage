@@ -251,27 +251,37 @@ if (host) {
     const vArea = host.querySelector("[data-v-areaM2]");
     if (vArea) vArea.textContent = `${state.areaM2} m²`;
 
+    const fmtUnit = (label, n) => {
+      if (n <= 1) return label;
+      if (label === "m linéaire") return "m linéaires";
+      if (label === "pied palissé") return "pieds palissés";
+      return `${label}s`;
+    };
+
     let totalUnits = Math.max(1, Math.floor(state.areaM2 / sp.m2PerUnit));
     let productiveUnits = totalUnits;
     let ratioHeadline = "";
     let ratioSub = "";
 
     if (sp.dioecious) {
+      const minPairArea = Math.round(sp.m2PerUnit * 2);
+      const tightArea = state.areaM2 < minPairArea;
       if (totalUnits < 2) totalUnits = 2; // Minimum 1 male + 1 female
       const males = Math.max(1, Math.ceil(totalUnits / (sp.ratioMaxFemPerMale + 1)));
       const females = Math.max(1, totalUnits - males);
       productiveUnits = females;
-      ratioHeadline = `${males} mâle + ${females} femelle${females > 1 ? "s" : ""}`;
-      ratioSub =
-        state.species === "kiwi"
+      ratioHeadline = `${males} mâle${males > 1 ? "s" : ""} + ${females} femelle${females > 1 ? "s" : ""}`;
+      ratioSub = tightArea
+        ? `⚠ Surface serrée (${state.areaM2} m² < ${minPairArea} m² conseillés pour 1 mâle + 1 femelle${state.species === "kiwi" ? " — sinon autofertile Jenny/Issaï" : ""})`
+        : state.species === "kiwi"
           ? "Ratio 1 mâle : 3–6 femelles (floraison synchrone)"
           : "Ratio 1 mâle : 4–6 femelles (mâle au vent dominant)";
     } else if (state.species === "myrtillier" || state.species === "cassis") {
       const varMin = totalUnits >= 2 ? "≥ 2 variétés croisées" : "Ajoutez 1 variété (+2 m²)";
-      ratioHeadline = `${totalUnits} ${sp.unitLabel}${totalUnits > 1 ? "s" : ""}`;
+      ratioHeadline = `${totalUnits} ${fmtUnit(sp.unitLabel, totalUnits)}`;
       ratioSub = varMin;
     } else {
-      ratioHeadline = `${totalUnits} ${sp.unitLabel}${totalUnits > 1 && !sp.unitLabel.includes("m ") ? "s" : ""}`;
+      ratioHeadline = `${totalUnits} ${fmtUnit(sp.unitLabel, totalUnits)}`;
       ratioSub = `Sur ${state.areaM2} m² (autofertile)`;
     }
 
@@ -296,7 +306,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Rendement adulte estimé (an 4+)</span>
           <strong class="calc-kpi-val">${yieldMin}–${yieldMax} kg/an</strong>
-          <small>Pour ${productiveUnits} ${sp.dioecious ? "pied" + (productiveUnits > 1 ? "s femelles" : " femelle") : sp.unitLabel + (productiveUnits > 1 && !sp.unitLabel.includes("m ") ? "s" : "")} bien conduits</small>
+          <small>Pour ${productiveUnits} ${sp.dioecious ? "pied" + (productiveUnits > 1 ? "s femelles" : " femelle") : fmtUnit(sp.unitLabel, productiveUnits)} bien conduits</small>
         </div>
       </div>
 

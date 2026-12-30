@@ -85,19 +85,84 @@ function initTreesDirectory() {
   const outEl = document.getElementById("tree-guide-output");
   const presetBtns = Array.from(root.querySelectorAll("[data-tree-preset]"));
 
+  const NEED_SLUGS = {
+    piquet: new Set([
+      "robinier-faux-acacia",
+      "chataignier-commun",
+      "chene-pedoncule-sessile",
+    ]),
+    chauffage: new Set([
+      "charme-commun",
+      "chene-pedoncule-sessile",
+      "robinier-faux-acacia",
+      "hetre-commun",
+      "frene-commun",
+      "erable-champetre",
+      "chataignier-commun",
+      "bouleau-verruqueux",
+      "aubepine-monogyne",
+      "prunellier-epine-noire",
+    ]),
+    fourrage: new Set([
+      "frene-commun",
+      "murier-blanc-fourrager",
+      "orme-champetre",
+      "saule-blanc-osier",
+      "tilleul-petites-feuilles",
+      "peuplier-noir-tremble",
+      "erable-champetre",
+    ]),
+    azote: new Set([
+      "aulne-glutineux",
+      "eleagnus-chalef",
+      "argousier-littoral",
+      "robinier-faux-acacia",
+    ]),
+    humide: new Set([
+      "aulne-glutineux",
+      "saule-blanc-osier",
+      "frene-commun",
+      "peuplier-noir-tremble",
+      "chene-pedoncule-sessile",
+    ]),
+    sec: new Set([
+      "robinier-faux-acacia",
+      "murier-blanc-fourrager",
+      "cormier-alisier",
+      "erable-champetre",
+      "aubepine-monogyne",
+      "prunellier-epine-noire",
+      "cornouiller-male-sanguin",
+      "eleagnus-chalef",
+      "argousier-littoral",
+      "pin-sylvestre",
+      "tamaris-halotolerant",
+      "chene-pedoncule-sessile",
+    ]),
+    vannerie: new Set([
+      "saule-blanc-osier",
+      "noisetier-commun-haie",
+      "frene-commun",
+      "cormier-alisier",
+      "cornouiller-male-sanguin",
+      "aubepine-monogyne",
+      "erable-champetre",
+      "orme-champetre",
+      "charme-commun",
+      "chataignier-commun",
+      "murier-blanc-fourrager",
+      "hetre-commun",
+      "tilleul-petites-feuilles",
+    ]),
+  };
+
   function matchesNeed(t, need) {
     if (need === "all") return true;
-    const blob = norm(
-      `${t.uses?.join(" ") || ""} ${t.soil_climate || ""} ${t.ecological_role || ""} ${t.management || ""} ${t.pci_label || ""}`
-    );
-    if (need === "piquet") return blob.includes("piquet") || t.durability_class === "classe-4";
-    if (need === "chauffage") return blob.includes("chauffage") || blob.includes("2 0") || blob.includes("2 1") || blob.includes("2 2");
-    if (need === "fourrage") return blob.includes("fourrag");
-    if (need === "azote") return blob.includes("azote") || blob.includes("frankia") || blob.includes("nodosit");
-    if (need === "humide") return blob.includes("humide") || blob.includes("berge") || blob.includes("ripisylve") || blob.includes("hydromorph");
-    if (need === "sec") return blob.includes("sec") || blob.includes("secheresse") || blob.includes("calcaire");
-    if (need === "vannerie") return blob.includes("vannerie") || blob.includes("osier") || blob.includes("manche") || blob.includes("plessage");
-    return true;
+    if (t.category === "vigilance-toxique" || t.durability_class === "toxique-invasive") {
+      return false;
+    }
+    const allowed = NEED_SLUGS[need];
+    return allowed ? allowed.has(t.slug) : true;
   }
 
   function renderGuide() {
@@ -114,33 +179,47 @@ function initTreesDirectory() {
     });
 
     if (!matched.length) {
-      outEl.innerHTML = `<p class="muted">Aucune essence ne combine exactement ces critères. Assouplissez un filtre pour élargir les options adaptées à votre sol.</p>`;
+      outEl.innerHTML = `<div class="animal-guide-result"><p class="muted">Aucune essence ne combine exactement ces critères. Assouplissez un filtre pour élargir les options adaptées à votre sol.</p></div>`;
       return;
     }
 
-    const pills = matched
-      .map((t) => {
-        const cls =
-          t.category === "vigilance-toxique"
-            ? "badge-danger"
-            : t.durability_class === "classe-4"
-              ? "badge-info"
-              : "";
-        return `<a class="pill-link ${cls}" href="#arbre-${escapeHtml(t.slug)}">${escapeHtml(t.name)}</a>`;
-      })
-      .join(" ");
+    const safeList = matched.filter((t) => t.category !== "vigilance-toxique");
+    const toxicList = matched.filter((t) => t.category === "vigilance-toxique");
+
+    const chipsHtml = (list, isToxic = false) =>
+      list
+        .map(
+          (t) =>
+            `<a class="animal-rec-chip${isToxic ? " wild-edibility-pill is-toxic" : ""}" href="#arbre-${escapeHtml(t.slug)}">${
+              isToxic ? "⚠ " : ""
+            }${escapeHtml(t.name)}</a>`
+        )
+        .join("");
 
     const tip =
       dur === "toxique-invasive" || cat === "vigilance-toxique"
         ? "⚠ L'if commun (Taxus baccata) est foudroyant pour les chevaux et l'humain (50–100 g d'aiguilles suffisent), et l'ailante glanduleux est une espèce exotique envahissante à ne jamais planter ni couper sans protocole adapté."
-        : dur === "classe-4"
-          ? "✓ Les 3 champions de classe 4 naturelle (robinier, châtaignier, chêne) tiennent 15 à 40 ans en terre sans aucun traitement chimique — à condition de fendre le bois et d'ôter l'aubier !"
-          : "✓ Plantez toujours vos jeunes arbres en racines nues de novembre à février (hors gel), avec pralinage, paillage épais et protection anti-chevreuil (≥ 1,20 m).";
+        : dur === "classe-4" || need === "piquet"
+          ? "✓ Pour des piquets au sol durables 15 à 40 ans sans traitement chimique : le robinier faux-acacia (seule essence européenne classe 4 naturelle NF EN 335 / durabilité 1), ainsi que le châtaignier et le chêne (durabilité 2, usage sol traditionnel) — toujours fendus et purgés de leur aubier !"
+          : "✓ Plantez vos jeunes arbres en racines nues de novembre à février (hors gel), avec pralinage, paillage épais et corset rigide anti-chevreuil (hauteur ≥ 1,50 m).";
 
     outEl.innerHTML = `
-      <p><strong>${matched.length} essence${matched.length > 1 ? "s" : ""} correspondante${matched.length > 1 ? "s" : ""} :</strong></p>
-      <div class="pill-links-row">${pills}</div>
-      <p class="small-note">${escapeHtml(tip)}</p>
+      <div class="animal-guide-result">
+        <div class="animal-guide-top">
+          <strong>${matched.length} essence${matched.length > 1 ? "s" : ""} correspondante${matched.length > 1 ? "s" : ""}</strong>
+        </div>
+        <p class="animal-guide-advice">${escapeHtml(tip)}</p>
+        ${
+          safeList.length
+            ? `<div class="animal-rec-group"><span class="animal-rec-label">Essences recommandées (${safeList.length}) :</span><div class="animal-rec-chips">${chipsHtml(safeList)}</div></div>`
+            : ""
+        }
+        ${
+          toxicList.length
+            ? `<div class="animal-rec-group"><span class="animal-rec-label">⚠ Vigilance — toxiques ou invasives (${toxicList.length}) :</span><div class="animal-rec-chips">${chipsHtml(toxicList, true)}</div></div>`
+            : ""
+        }
+      </div>
     `;
   }
 
@@ -150,8 +229,8 @@ function initTreesDirectory() {
     const target = document.getElementById(hash.slice(1));
     if (!target) return;
     if (target.hidden) resetFilters();
-    cards.forEach((c) => c.classList.remove("is-highlighted"));
-    target.classList.add("is-highlighted");
+    cards.forEach((c) => c.classList.remove("is-hash-highlight"));
+    target.classList.add("is-hash-highlight");
     target.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
@@ -170,8 +249,8 @@ function initTreesDirectory() {
     const target = document.getElementById(targetId);
     if (target && target.hidden) resetFilters();
     if (target) {
-      cards.forEach((c) => c.classList.remove("is-highlighted"));
-      target.classList.add("is-highlighted");
+      cards.forEach((c) => c.classList.remove("is-hash-highlight"));
+      target.classList.add("is-hash-highlight");
     }
   });
 

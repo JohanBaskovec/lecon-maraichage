@@ -1,5 +1,5 @@
 # Répertoire des 51 plantes sauvages comestibles, utiles, toxiques & invasives — L'Atelier du Sol Vivant
-# Source unique de vérité pour /plantes-sauvages, la recherche globale et les liens avec les Modules 10, 20 & 27.
+# Source unique de vérité pour /plantes-sauvages, la recherche globale et les liens avec les Modules 9, 29, 30 & 32.
 
 # ---------- 1. Feuilles & légumes sauvages (12 espèces) ----------
 
@@ -911,7 +911,7 @@ chapter_slug = "plantes-bio-indicatrices-atlas"
 chapter_number = "9.5"
 aliases = ["rumex", "patience sauvage", "patience crépue"]
 
-# ---------- 5. Toxiques & invasives (à connaître — 12 espèces) ----------
+# ---------- 6. Toxiques & invasives (à connaître — 12 espèces) ----------
 
 [[wild_plants]]
 slug = "grande-cigue"

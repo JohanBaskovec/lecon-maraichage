@@ -122,20 +122,20 @@ svg { display: block; width: 1180px; height: 630px; }
       <text x="107" y="114" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#7D2919">MORTEL !</text>
       <text x="107" y="159" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#7D2919">1 m³ terre humide = 1,6–2 t</text>
 
-      <!-- Safe sloped >= 45° or shored trench -->
+      <!-- Safe sloped <= 45° or shored trench -->
       <rect x="226" y="0" width="234" height="172" rx="8" fill="#EAF3EB" stroke="#2F5938" stroke-width="1.3"/>
-      <text x="343" y="18" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#214228">✓ Talutage ≥ 45° ou blindage</text>
-      <!-- Earth cutaway with 45° sloped sides + spoil pile >= 50 cm back -->
+      <text x="343" y="18" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#214228">✓ Talutage ≤ 45° ou blindage</text>
+      <!-- Earth cutaway with <= 45° sloped sides + spoil pile >= 50 cm back -->
       <path d="M 238 56 L 274 56 L 320 132 L 366 132 L 412 56 L 448 56 L 448 144 L 238 144 Z" fill="#C9A882" stroke="#5A4230" stroke-width="1.4"/>
       <!-- Spoil mound safely set back >= 50 cm -->
       <path d="M 238 56 Q 250 38, 262 56 Z" fill="#A68762" stroke="#5A4230" stroke-width="1"/>
-      <!-- Angle 45° arc -->
+      <!-- Angle <= 45° arc -->
       <path d="M 294 56 A 20 20 0 0 1 288 70" fill="none" stroke="#2F5938" stroke-width="1.8"/>
-      <text x="304" y="72" class="sans" font-size="10.5" font-weight="700" fill="#214228">≥ 45°</text>
+      <text x="304" y="72" class="sans" font-size="10.5" font-weight="700" fill="#214228">≤ 45°</text>
       <!-- Escape ladder protruding +1m -->
       <line x1="358" y1="132" x2="386" y2="34" stroke="#5A4230" stroke-width="2"/>
       <line x1="364" y1="132" x2="392" y2="34" stroke="#5A4230" stroke-width="2"/>
-      <text x="343" y="159" text-anchor="middle" class="sans" font-size="10.3" font-weight="700" fill="#214228">Déblais ≥ 50 cm · Échelle · DT-DICT avant fouille</text>
+      <text x="343" y="159" text-anchor="middle" class="sans" font-size="9.7" font-weight="700" fill="#214228">Déblais ≥ 50 cm · Échelle · DT-DICT avant</text>
     </g>
 
     <!-- Right: Hors-gel France & G2 depth bar -->
@@ -192,12 +192,13 @@ svg { display: block; width: 1180px; height: 630px; }
     <text x="144" y="142" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#5D4F42">Soubassement</text>
     <text x="144" y="342" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2D241C">Semelle filante armée</text>
 
-    <!-- Hors-gel depth vertical ruler left of wall -->
-    <line x1="44" y1="96" x2="44" y2="274" stroke="#3B5F7A" stroke-width="2" marker-start="url(#arr-blue)" marker-end="url(#arr-blue)"/>
-    <rect x="24" y="160" width="66" height="52" rx="5" fill="#EBF2F7" stroke="#3B5F7A" stroke-width="1.2"/>
-    <text x="57" y="178" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#244258">Hors-gel</text>
-    <text x="57" y="193" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#3B5F7A">60–90 cm</text>
-    <text x="57" y="206" text-anchor="middle" class="sans" font-size="9.5" fill="#7D2919">(RGA ≥ 80–120)</text>
+    <!-- Hors-gel depth vertical ruler left of wall (split cleanly around label box) -->
+    <line x1="56" y1="96" x2="56" y2="156" stroke="#3B5F7A" stroke-width="2" marker-start="url(#arr-blue)"/>
+    <line x1="56" y1="214" x2="56" y2="274" stroke="#3B5F7A" stroke-width="2" marker-end="url(#arr-blue)"/>
+    <rect x="20" y="156" width="72" height="58" rx="5" fill="#EBF2F7" stroke="#3B5F7A" stroke-width="1.2"/>
+    <text x="56" y="174" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#244258">Hors-gel</text>
+    <text x="56" y="189" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#3B5F7A">60–90 cm</text>
+    <text x="56" y="205" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="#7D2919">RGA 80–120 cm</text>
 
     <!-- Separate solid rainwater pipe from roof gutter (NEVER into perforated drain!) -->
     <circle cx="242" cy="144" r="14" fill="#A65E38" stroke="#2D241C" stroke-width="1.8"/>
@@ -293,7 +294,7 @@ svg { display: block; width: 1180px; height: 630px; }
 
       <text x="121" y="132" text-anchor="middle" class="sans" font-size="10.8" font-weight="700" fill="#7D2919">« Drain chaussette » :</text>
       <text x="121" y="147" text-anchor="middle" class="sans" font-size="10.4" fill="#2D241C">Les fines argileuses créent un</text>
-      <text x="121" y="161" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#A63F2B">biofilm → colmatage 100 % en 3 ans!</text>
+      <text x="121" y="161" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#A63F2B">biofilm → colmatage 100 % en 3 ans !</text>
 
       <!-- Inspection manhole (regard) & light foundations reminder -->
       <rect x="0" y="184" width="242" height="148" rx="10" fill="#EAF3EB" stroke="#2F5938" stroke-width="1.3"/>

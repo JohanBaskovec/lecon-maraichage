@@ -131,7 +131,7 @@ if (host) {
     },
     {
       id: "chkEde",
-      label: "N° cheptel EDE + vétérinaire sanitaire + bouclage ≤ 20 j + passeport rose/ASDA + mouvements ≤ 7 j + prophylaxie annuelle",
+      label: "N° cheptel EDE + vétérinaire sanitaire + bouclage ≤ 20 j + passeport rose (incluant ASDA) + mouvements ≤ 7 j + prophylaxie réglementaire",
     },
   ];
 
@@ -174,7 +174,8 @@ if (host) {
     const waterMin = b.waterMinL * s.count;
     const waterMax = b.waterMaxL * s.count;
     const manureT = b.manureT * s.count;
-    const gardenM2 = Math.round((manureT * 1000) / 3.5); // ~3,5 kg composted manure/m²
+    const compostT = manureT * 0.55; // ~45 % de perte de masse au compostage
+    const gardenM2 = Math.round((compostT * 1000) / 3.5); // ~3,5 kg de compost mûr/m²
 
     let milkYearL = 0;
     let milkDayL = 0;
@@ -216,9 +217,9 @@ if (host) {
     }
     alerts.push(b.note);
     if (b.dairy) {
-      alerts.push("Calendrier vital : gestation 283–285 j · tarissement obligatoire 60 j (2 mois) avant terme · 4 L de colostrum dans les 6 premières heures (dont 2 L dans les 2 premières heures).");
+      alerts.push("Calendrier vital : gestation 283–285 j · tarissement obligatoire 60 j (2 mois) avant terme · ~10 % du poids de naissance en colostrum (2–3 L pour un petit veau rustique, jusqu'à 4 L en grand gabarit) dans les 6 premières heures.");
     } else {
-      alerts.push("Vêlage plein air : surveillez à distance sans jamais vous interposer entre la mère et le veau nouveau-né, et vérifiez que le veau tète son colostrum (4 L en ≤ 6 h).");
+      alerts.push("Vêlage plein air : surveillez à distance sans jamais vous interposer entre la mère et le veau nouveau-né, et vérifiez que le veau tète son colostrum (~10 % du poids de naissance en ≤ 6 h).");
     }
     alerts.push("Rappel légal France : l'abattage hors abattoir agréé est strictement interdit pour tout bovin, même en autoconsommation familiale.");
 
@@ -232,6 +233,7 @@ if (host) {
       waterMin,
       waterMax,
       manureT,
+      compostT,
       gardenM2,
       milkYearL,
       milkDayL,
@@ -314,8 +316,8 @@ if (host) {
           </div>
           ${milkCard}
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Fumier bovin compostable (aire paillée)</span>
-            <strong class="calc-kpi-val">~${fmt(r.manureT, 1)} t / an</strong>
+            <span class="calc-kpi-label">Fumier bovin → compost mûr (aire paillée)</span>
+            <strong class="calc-kpi-val">~${fmt(r.manureT, 1)} t → ${fmt(r.compostT, 1)} t mûr</strong>
             <small>Nourrit ~${r.gardenM2.toLocaleString("fr-FR")} m² de potager bio-intensif (à 3,5 kg/m²)</small>
           </div>
         </div>
@@ -361,7 +363,7 @@ if (host) {
       </label>
     </div>
 
-    <div style="margin:0.85rem 0 0.35rem;padding:0.75rem 0.9rem;border-radius:var(--radius-sm);border:1px solid var(--rule);background:var(--surface-alt, rgba(0,0,0,0.02));">
+    <div style="margin:0.85rem 0 0.35rem;padding:0.75rem 0.9rem;border-radius:var(--radius-sm);border:1px solid var(--rule);background:var(--paper-warm);">
       <p style="margin:0 0 0.45rem 0;font-size:0.88rem;font-weight:700;">Checklist Contention, Sécurité &amp; Cadre EDE (obligatoire avant l'arrivée) :</p>
       <div style="display:flex;flex-direction:column;gap:0.38rem;">
         ${CHECKLIST.map(

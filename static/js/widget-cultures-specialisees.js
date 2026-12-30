@@ -240,12 +240,12 @@ if (host) {
     else issues.push("⚠ Précédent forestier récent : sol déjà colonisé par d'autres champignons ectomycorhiziens concurrents (risque élevé d'échec).");
 
     const verdict = disqualified
-      ? { cls: "is-warn", title: "Terrain NON adapté à la truffe noire (critère éliminatoire)", text: "N'engagez pas d'argent dans des plants truffiers sur ce sol : un pH hors plage (< 7,2 ou > 8,5) ou un sol hydromorphe est rédhibitoire malgré les autres critères. Orientez-vous vers des champignons cultivés sûrs (shiitakés, strophaires, chap. 18.4) ou un verger classique !" }
+      ? { cls: "is-warn", title: "Terrain NON adapté à la truffe noire (critère éliminatoire)", text: "N'engagez pas d'argent dans des plants truffiers sur ce sol : un pH hors plage (< 7,2 ou > 8,5) ou un sol hydromorphe est rédhibitoire malgré les autres critères. Orientez-vous vers des champignons cultivés sûrs (shiitakés, strophaires, chap. 18.2) ou un verger classique !" }
       : score >= 8
       ? { cls: "is-ok", title: "Terrain compatible (score " + score + "/10)", text: "Votre profil répond aux exigences strictes de Tuber melanosporum. Faites confirmer le calcaire actif par analyse de laboratoire, achetez UNIQUEMENT des plants certifiés CTIFL/INRAE, comptez 7–12 ans d'attente et un rendement réaliste moyen de 10–30 kg/ha/an (30–50 % d'arbres producteurs)." }
       : score >= 5
       ? { cls: "is-warn", title: "Terrain fragile / risqué (score " + score + "/10)", text: "Plusieurs facteurs limitent fortement la réussite. Ne plantez pas à grande échelle sans analyse pédologique complète (pH, calcaire actif, texture, C/N) et sans solution d'arrosage estival." }
-      : { cls: "is-warn", title: "Terrain NON adapté à la truffe noire (score " + score + "/10)", text: "N'engagez pas d'argent dans des plants truffiers sur ce sol : 90 % des échecs viennent d'un sol trop acide, trop lourd ou déjà forestier. Orientez-vous vers des champignons cultivés sûrs (shiitakés, strophaires, chap. 18.4) ou un verger classique !" };
+      : { cls: "is-warn", title: "Terrain NON adapté à la truffe noire (score " + score + "/10)", text: "N'engagez pas d'argent dans des plants truffiers sur ce sol : 90 % des échecs viennent d'un sol trop acide, trop lourd ou déjà forestier. Orientez-vous vers des champignons cultivés sûrs (shiitakés, strophaires, chap. 18.2) ou un verger classique !" };
 
     return `
       <div class="lab-diagnosis ${verdict.cls}" style="margin-top:0.9rem;" aria-live="polite">

@@ -39,7 +39,7 @@ options = [
   "Parce qu'il fallait récolter uniquement les petites ombelles tertiaires tardives de septembre"
 ]
 correct_index = 1
-explanation = "Carotte cultivée et carotte sauvage (Daucus carota) se croisent librement par les insectes sur 800 m–1,5 km, et les caractères sauvages (racine blanche, lignification, annuallité) dominent. Une cage filet fin avec pupes de mouches vertes sur 30–40 pieds garantit pureté et vigueur."
+explanation = "Carotte cultivée et carotte sauvage (Daucus carota) se croisent librement par les insectes sur 800 m–1,5 km, et les caractères sauvages (racine blanche, lignification, annualité) dominent. Une cage filet fin avec pupes de mouches vertes sur 30–40 pieds garantit pureté et vigueur."
 
 [[questions]]
 id = "banq-q4"
@@ -79,7 +79,7 @@ id = "banq-q7"
 kind = "boolean"
 prompt = "Vrai ou Faux : Contrairement aux carottes et aux betteraves qui s'hivernent en sable frais légèrement humide, les bulbes d'oignon porte-graines doivent hiverner au sec (1–5 °C, 65–70 % HR) sous peine de pourrir."
 answer = true
-explanation = "Vrai ! Les bulbes d'oignon sont adaptés à une dormance sèche et pourrissent rapidement dans le sable humide ; une clayette fraîche et sèche (1–5 °C) assure simultanément leur garde et leur vernalisation avant replantation en février–mars."
+explanation = "Vrai ! Les bulbes d'oignon sont adaptés à une dormance sèche et pourrissent rapidement dans le sable humide ; une clayette fraîche et sèche (1–5 °C) assure leur garde sans pourriture ni germination précoce, puis la vernalisation s'achève entre 5 et 12 °C en fin d'hiver ou en pleine terre après replantation en février–mars."
 
 [[questions]]
 id = "banq-q8"

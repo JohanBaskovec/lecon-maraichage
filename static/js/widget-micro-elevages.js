@@ -91,7 +91,13 @@ if (host) {
     // Complément raisonnable : 20 g frais / poule / jour = 140 g / poule / semaine (5-15 % ration)
     const hensMin = Math.max(0, Math.floor(larvaeMinG / 150));
     const hensMax = Math.max(0, Math.round(larvaeMaxG / 130));
-    const frassKg = +(state.bsfWasteKg * 0.27).toFixed(1);
+    const hensLabel =
+      hensMax === 0
+        ? "0 poule (trop froid)"
+        : hensMin === hensMax
+        ? `${hensMax} poule${hensMax > 1 ? "s" : ""}`
+        : `${hensMin}–${hensMax} poule${hensMax > 1 ? "s" : ""}`;
+    const frassKg = +(state.bsfWasteKg * 0.27 * thermalFactor).toFixed(1);
 
     const legalAlert = state.bsfSubstrate === "carne";
     const diagCls = legalAlert || tempWarn ? "is-warn" : "is-ok";
@@ -105,7 +111,7 @@ if (host) {
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Poules pondeuses complémentées</span>
-          <strong class="calc-kpi-val">${hensMin}–${hensMax} poules</strong>
+          <strong class="calc-kpi-val">${hensLabel}</strong>
           <small>À raison de 15–25 g frais/poule/j (5–15 % ration max)</small>
         </div>
         <div class="calc-kpi">
@@ -118,8 +124,8 @@ if (host) {
       <div class="lab-diagnosis ${diagCls}" style="margin-top:0.85rem;" aria-live="polite">
         ${
           legalAlert
-            ? `<p style="margin:0 0 0.45rem 0;"><strong>⛔ ALERTE RÉGLEMENTAIRE UE (CE 1069/2009) :</strong> il est <strong>strictement interdit</strong> en Union européenne de nourrir des insectes destinés à des animaux de rente vendus/cédés avec de la viande, du poisson, des restes de table carnés ou du fumier ! Même en autoconsommation familiale stricte, utilisez uniquement des <strong>substrats végétaux propres</strong> pour éviter odeurs, rongeurs et risques sanitaires.</p>`
-            : `<p style="margin:0 0 0.45rem 0;"><strong>Conformité UE (CE 1069/2009) :</strong> ✓ Substrats végétaux propres conformes. Maintenez 65–75 % d'humidité (drainage de fond ouvert) et une rampe inclinée à <strong>35–40°</strong>.</p>`
+            ? `<p style="margin:0 0 0.45rem 0;"><strong>⛔ ALERTE RÉGLEMENTAIRE UE (CE 1069/2009) :</strong> il est <strong>strictement interdit</strong> en Union européenne de nourrir des insectes d'élevage destinés à des animaux de rente avec des déchets de cuisine/table (même végétaux), viande, poisson ou fumier ! Utilisez uniquement des <strong>matières premières végétales propres</strong> (écarts de tri, drêches, son) pour éviter odeurs, rongeurs et risques sanitaires.</p>`
+            : `<p style="margin:0 0 0.45rem 0;"><strong>Conformité UE (CE 1069/2009) :</strong> ✓ Substrats végétaux propres (hors déchets de table/cuisine) conformes. Maintenez 65–75 % d'humidité (drainage de fond ouvert) et une rampe inclinée à <strong>35–40°</strong>.</p>`
         }
         <p style="margin:0;">${escapeHtml(tempMsg)}</p>
       </div>
@@ -135,7 +141,7 @@ if (host) {
           <input type="range" min="2" max="30" step="1" value="${state.snailM2}" data-r="snailM2" />
         </label>
         <label class="lab-field">
-          <span>Sous-espèce élevée (<em>Helix aspersa</em>)</span>
+          <span>Sous-espèce élevée (<em>Cornu aspersum</em>, ex-<em>Helix aspersa</em>)</span>
           <select class="season-select" data-s="snailSpecies">
             <option value="petit-gris" ${state.snailSpecies === "petit-gris" ? "selected" : ""}>Petit-Gris (8–12 g · 100 sujets/m² · rustique)</option>
             <option value="gros-gris" ${state.snailSpecies === "gros-gris" ? "selected" : ""}>Gros-Gris (18–25 g · 70 sujets/m² · rapide)</option>
@@ -302,7 +308,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Fenêtre solaire productive</span>
           <strong class="calc-kpi-val">${fmt(z.months)} mois/an</strong>
-          <small>Eau 25–35 °C sous serre ventilée (pH 10,0–11,2 · tamis 30–50 µm)</small>
+          <small>Eau 25–35 °C sous serre ventilée (pH 9,5–10,8, opt. 9,5–10,5 · tamis 30–50 µm)</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Spiruline sèche récoltée / jour</span>

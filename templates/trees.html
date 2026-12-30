@@ -7,12 +7,12 @@
       <p class="eyebrow">Atlas forestier &amp; agroforestier • Bois d'œuvre, chauffage, trognes, haies vives &amp; vigilance</p>
       <h1>Atlas des {{ trees.len() }} arbres utiles, haies vives &amp; bois de ferme</h1>
       <p class="section-desc">
-        Trente essences illustrées pour composer une haie brise-vent, choisir un piquet imputrescible classe 4, conduire une trogne fourragère, sécher son bois-énergie (PCI en kWh/stère), fertiliser le sol par fixation d'azote et repérer les essences toxiques ou invasives majeures.
+        Trente essences illustrées pour composer une haie brise-vent, choisir un piquet très durable au sol (robinier classe 4, châtaignier, chêne), conduire une trogne fourragère, sécher son bois-énergie (PCI en kWh/stère), fertiliser le sol par fixation d'azote et repérer les essences toxiques ou invasives majeures.
       </p>
     </header>
 
     <div class="wild-safety-banner" role="note" aria-label="Repères essentiels bois et plantations">
-      <strong>Les 4 repères de l'arbre paysan :</strong> (1) Respectez les <strong>distances légales</strong> (art. 671 Code civil : 0,50 m si hauteur ≤ 2 m, 2,00 m au-delà — <a href="/cours/droit-voisinage-bornage-servitudes-eau">Ch. 26.2</a>) ; (2) Pour un piquet en terre sans chimie, purgez l'aubier et choisissez une <strong>classe 4 naturelle</strong> (robinier, châtaignier, chêne) ; (3) Séchez votre bois de chauffage <strong>18 à 24 mois (&lt; 20 % HR)</strong> ; (4) Écartez l'<strong>if commun</strong> (mortel pour les chevaux et l'humain) de tout pâturage !
+      <strong>Les 4 repères de l'arbre paysan :</strong> (1) Respectez les <strong>distances légales</strong> (art. 671 Code civil : 0,50 m si hauteur ≤ 2 m, 2,00 m au-delà — <a href="/cours/droit-voisinage-bornage-servitudes-eau">Ch. 26.2</a>) ; (2) Pour un piquet en terre sans chimie, purgez l'aubier et choisissez un <strong>duramen très durable au sol</strong> (robinier classe 4 naturelle, châtaignier, chêne) ; (3) Séchez votre bois de chauffage <strong>18 à 24 mois (&lt; 20 % d'humidité)</strong> ; (4) Écartez l'<strong>if commun</strong> (mortel pour les chevaux et l'humain) de tout pâturage !
     </div>
 
     <section class="companion-matrix-card" id="tree-guide-card" aria-labelledby="tree-guide-title">
@@ -21,24 +21,24 @@
           <p class="climate-kicker">Assistant forestier &amp; haie • Choisir la bonne essence selon l'usage</p>
           <h2 id="tree-guide-title">Sélectionner une essence pour votre terrain</h2>
           <p class="companion-matrix-sub">
-            Croisez l'usage principal (piquets classe 4, chauffage élite, fourrage d'été, fixateur d'azote, haie défensive, littoral ou toxiques à connaître) et la classe de durabilité naturelle (NF EN 350).
+            Croisez l'usage principal (piquets au sol, chauffage élite, fourrage d'été, fixateur d'azote, haie défensive, littoral ou toxiques à connaître) et la classe d'emploi / durabilité naturelle (NF EN 335 / NF EN 350).
           </p>
         </div>
         <div class="choice-pills companion-presets" role="group" aria-label="Exemples rapides">
-          <button type="button" class="pill-btn" data-tree-preset="classe-4,all">Piquets imputrescibles (Cl. 4)</button>
-          <button type="button" class="pill-btn" data-tree-preset="all,trognes-fourrage">Trognes &amp; fourrage d'été</button>
-          <button type="button" class="pill-btn" data-tree-preset="all,haie-biodiversite">Haie vive &amp; mellifère</button>
-          <button type="button" class="pill-btn" data-tree-preset="all,resineux-littoral">Résineux &amp; embruns</button>
-          <button type="button" class="pill-btn" data-tree-preset="toxique-invasive,all">⚠ Toxiques &amp; invasives</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-preset="classe-4,all">Piquets imputrescibles (au sol)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-preset="all,trognes-fourrage">Trognes &amp; fourrage d'été</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-preset="all,haie-biodiversite">Haie vive &amp; mellifère</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-preset="all,resineux-littoral">Résineux &amp; embruns</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-preset="toxique-invasive,all">⚠ Toxiques &amp; invasives</button>
         </div>
       </div>
 
       <div class="companion-selects wild-guide-selects">
         <label class="lab-field">
-          <span>Durabilité du bois (NF EN 350)</span>
+          <span>Durabilité du bois (NF EN 335 / 350)</span>
           <select id="tree-guide-dur" class="season-select">
             <option value="all" selected>Toutes durabilités</option>
-            <option value="classe-4">Classe 4 naturelle (au contact du sol)</option>
+            <option value="classe-4">Piquets au sol (robinier cl. 4, chêne, châtaignier)</option>
             <option value="classe-3">Classe 3 (extérieur hors sol / bardage)</option>
             <option value="classe-1-2">Classes 1–2 (intérieur, chauffage, vannerie, fourrage)</option>
             <option value="arbuste-haie">Arbuste de haie vive &amp; biodiversité</option>
@@ -92,7 +92,7 @@
 
         <div class="choice-pills" role="group" aria-label="Filtrer par durabilité">
           <button type="button" class="pill-btn is-active" aria-pressed="true" data-tree-dur="all">Toutes durabilités</button>
-          <button type="button" class="pill-btn" aria-pressed="false" data-tree-dur="classe-4">Classe 4 (sol)</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-tree-dur="classe-4">Piquets au sol (dur. 1–2)</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-tree-dur="classe-3">Classe 3 (extérieur)</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-tree-dur="classe-1-2">Classes 1–2</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-tree-dur="arbuste-haie">Arbuste de haie</button>
@@ -123,7 +123,7 @@
             <div class="animal-pill-row">
               <span class="crop-family-pill">{{ t.category_label }}</span>
               <span class="wild-edibility-pill {% if t.durability_class == "classe-4" || t.durability_class == "classe-3" %}is-edible{% else if t.durability_class == "toxique-invasive" %}is-toxic{% else %}is-cook{% endif %}">
-                {% if t.durability_class == "classe-4" %}Classe 4 naturelle{% else if t.durability_class == "classe-3" %}Classe 3 extérieur{% else if t.durability_class == "classe-1-2" %}Classes 1–2{% else if t.durability_class == "arbuste-haie" %}Arbuste de haie{% else %}⚠ Toxique / invasive{% endif %}
+                {% if t.slug == "robinier-faux-acacia" %}Classe 4 naturelle{% else if t.durability_class == "classe-4" %}Durable au sol (cl. 3.2 / dur. 2){% else if t.durability_class == "classe-3" %}Classe 3 extérieur{% else if t.durability_class == "classe-1-2" %}Classes 1–2{% else if t.durability_class == "arbuste-haie" %}Arbuste de haie{% else %}⚠ Toxique / invasive{% endif %}
               </span>
             </div>
             <h2>{{ t.name }}</h2>

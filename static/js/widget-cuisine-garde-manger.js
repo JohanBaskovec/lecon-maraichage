@@ -203,7 +203,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Racines, tubercules &amp; courges d'hiver</span>
           <strong class="calc-kpi-val">${racines} kg + ${courges} kg</strong>
-          <small>${racines} kg cave 4–8 °C (pdt/carottes/oignons) · ${courges} kg cellier sec 12–16 °C</small>
+          <small>${racines} kg racines/pdt/oignons (zones distinctes, Ch. 27.2) · ${courges} kg cellier sec 12–15 °C</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Bocaux stérilisés &amp; lactofermentés</span>
@@ -258,7 +258,13 @@ if (host) {
   function renderMarmiteResults() {
     const item = DRY_FOODS[state.foodKey] || DRY_FOODS.haricots_rouges;
     const isHighAlt = state.altitudeM >= 1000;
-    const boilMin = isHighAlt ? item.boilMinHigh : item.boilMinLow;
+    const isVeryHighAlt = state.altitudeM >= 1500;
+    const boilTempC = Math.round(100 - state.altitudeM / 300);
+    const boilMin = isVeryHighAlt && item.lectinAlert
+      ? 25
+      : isHighAlt
+      ? item.boilMinHigh
+      : item.boilMinLow;
     const waterL = +((state.dryGrams / 1000) * item.waterRatio).toFixed(2);
     const cookedKg = +((state.dryGrams * 2.2) / 1000).toFixed(2);
     const bicarbMaxG = item.bicarbOk ? +(waterL * 1.5).toFixed(1) : 0;
@@ -279,8 +285,13 @@ if (host) {
         : `${item.hayboxMin} à ${item.hayboxMax} min`;
 
     const diagClass = item.lectinAlert ? "is-warn" : "is-ok";
+    const altLectinNote = isVeryHighAlt
+      ? ` À ${state.altitudeM} m, l'eau bout à ~${boilTempC} °C : prolongez à <strong>20–30 min</strong> d'ébullition franche ou utilisez un <strong>autocuiseur</strong> (> 100 °C).`
+      : isHighAlt
+      ? ` À ${state.altitudeM} m, l'eau bout à ~${boilTempC} °C : prolongez bien à <strong>${boilMin} min</strong> d'ébullition franche.`
+      : "";
     const alertHtml = item.lectinAlert
-      ? `<p style="margin:0 0 0.5rem 0;"><strong>⛔ ALERTE SÉCURITÉ LECTINES (phytohémagglutinine) :</strong> les haricots rouges, blancs et noirs secs exigent impérativement <strong>${boilMin} minutes d'ÉBULLITION FRANCHE à 100 °C</strong> (après trempage 12–16 h et eau de trempage JETÉE) AVANT tout transfert en marmite norvégienne ! Ne lancez JAMAIS un mijotage à 75–85 °C sans cette ébullition préalable.</p>`
+      ? `<p style="margin:0 0 0.5rem 0;"><strong>⛔ ALERTE SÉCURITÉ LECTINES (phytohémagglutinine) :</strong> les haricots rouges, blancs et noirs secs exigent impérativement <strong>${boilMin} minutes d'ÉBULLITION FRANCHE (à ~${boilTempC} °C)</strong> (après trempage 12–16 h et eau de trempage JETÉE) AVANT tout transfert en marmite norvégienne !${altLectinNote} Ne lancez JAMAIS un mijotage à 75–85 °C sans cette ébullition préalable.</p>`
       : "";
 
     return `
@@ -291,9 +302,9 @@ if (host) {
           <small>Eau de cuisson fraîche : ≈ ${fmt(waterL)} L (rendement ≈ ${fmt(cookedKg)} kg cuits)</small>
         </div>
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Ébullition franche active (${isHighAlt ? "altitude ≥ 1 000 m" : "plaine"})</span>
-          <strong class="calc-kpi-val">${boilMin} min à 100 °C</strong>
-          <small>Cocotte fermée · ${item.lectinAlert ? "OBLIGATOIRE anti-lectines !" : "Accumulation inertie thermique"}</small>
+          <span class="calc-kpi-label">Ébullition franche active (${isVeryHighAlt ? "haute altitude ≥ 1 500 m" : isHighAlt ? "altitude ≥ 1 000 m" : "plaine"})</span>
+          <strong class="calc-kpi-val">${boilMin} min à ~${boilTempC} °C</strong>
+          <small>${isVeryHighAlt && item.lectinAlert ? "Ou autocuiseur (> 100 °C) · OBLIGATOIRE anti-lectines !" : `Cocotte fermée · ${item.lectinAlert ? "OBLIGATOIRE anti-lectines !" : "Accumulation inertie thermique"}`}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Finition passive 0 W en marmite norvégienne</span>

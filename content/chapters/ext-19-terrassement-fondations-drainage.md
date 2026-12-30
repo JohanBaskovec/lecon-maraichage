@@ -31,7 +31,7 @@ Lorsque l'eau libre d'un sol fin gèle, son volume augmente de **`~9 %`** et for
 - **Plaine océanique et littoral Sud (`< 200 m`)** : **`50 à 60 cm`**.
 - **Intérieur tempéré, Bassin parisien, Centre, Sud-Ouest** : **`60 à 75 cm`**.
 - **Est continental (Alsace, Lorraine, Franche-Comté, Bourgogne)** : **`80 à 90 cm`**.
-- **Montagne (`> 600 m`)** : **`90 à 120 cm+`** (règle pratique : ajouter **`+5 cm` par tranche de `200 m`** d'altitude au-dessus de `200 m`).
+- **Montagne (`> 600 m`)** : **`90 à 120 cm+`** (règle pratique : ajouter **`+5 cm` par tranche de `200 m`** d'altitude au-dessus de `200 m` à la profondeur de base régionale de la carte hors-gel DTU 13.1).
 
 ## 2. Implantation précise au cordeau : chaises, équerre 3-4-5 et niveau à eau
 
@@ -61,7 +61,7 @@ Pour un abri, une serre bois, un atelier ou un habitat léger démontable, coule
 
 | Système de fondation | Ouvrages adaptés | Ancrage & mise en œuvre | Points forts | Limites & vigilance |
 | --- | --- | --- | --- | --- |
-| **Plots béton armé coffrés en tube carton** | Ossature bois, atelier, terrasse, abri, garage bois. | Hors gel (`60–100 cm`), tube `Ø 200–300 mm` dépassant de `+15–20 cm` hors sol, armature 4 HA10, béton `350 kg/m³` + platine galvanisée réglable. | Très sobre en béton (`Ø 25 cm × 80 cm = 39 L`, soit `~2,2` sacs de `35 kg`), garde le bois hors rejaillissements, coupe la capillarité. | Exige un solivage porteur dimensionné ; approfondir ou élargir le pied en argile RGA. |
+| **Plots béton armé coffrés en tube carton** | Ossature bois, atelier, terrasse, abri, garage bois. | Hors gel (`60–100 cm`), tube `Ø 200–300 mm` dépassant de `+15–20 cm` hors sol, armature 4 HA10, béton `350 kg/m³` + platine galvanisée réglable. | Très sobre en béton (`Ø 25 cm × 80 cm = 39 L`, soit `~2,2` sacs de `35 kg` de béton prêt à l'emploi), garde le bois hors rejaillissements, coupe la capillarité. | Exige un solivage porteur dimensionné ; approfondir ou élargir le pied en argile RGA. |
 | **Pieux vissés acier galvanisé** | Ossature bois, serre, terrasse, habitat léger réversible, terrain en pente. | Vissage mécanique `80 cm` à `2,50 m+` jusqu'au refus porteur. | **Zéro béton, zéro déblai**, pose rapide, **100 % réversible**, **portance contrôlée en direct par test de couple (`N·m`)**. | Bloqués sur roche dure ou gros blocs (pré-forage) ; exiger vraie galvanisation à chaud (`≥ 70 µm`). |
 | **Hérisson `20/40` compacté + plots / pneus terre damée** | Yourte, serre, abri léger, plateforme drainante ventilée. | Décapage total de la terre végétale (`25–35 cm`), géotextile, concassé anguleux `20/40` compacté par passes de `15 cm`, plots ou pneus remplis de terre-gravier damée à la masse + bande EPDM. | Ultra-drainant, économique, sans camion toupie, répartit bien les charges sur sol moyen. | **Non ancré hors gel profond** (structure souple uniquement) ; jamais sous un mur maçonné rigide ! |
 | **Semelles filantes armées** | Maison pérenne, murs en parpaing, brique, pierre ou terre porteuse. | Hors gel (`60–120 cm`), largeur `40–60 cm`, béton C25/30 vibré + armatures continues avec équerres d'angle (recouvrement `≥ 50 × Ø`). | Reprend de fortes charges linéaires continues et rigidifie le soubassement en zone RGA. | Forte empreinte ciment, irréversible, nécessite étude G2 en zone argileuse. |
@@ -94,11 +94,11 @@ Un drainage périphérique intercepte les eaux souterraines avant qu'elles n'exe
 
 ### Déclaration obligatoire gratuite DT-DICT avant le premier coup de godet
 
-Avant toute fouille — y compris sur **terrain privé** ([Ch. 33.3](/cours/se-raccorder-eau-electricite-assainissement)) — déposez gratuitement une **DT-DICT** sur **`reseaux-et-canalisations.ineris.fr`** (`7–9 jours ouvrés` de réponse dématérialisée). Arracher une conduite **gaz** crée un nuage explosif ; toucher un câble **électricité HTA (`20 000 V`)** ou basse tension tue net (même en sautant de la cabine par tension de pas !). À moins de `1,50 m` d'un réseau sensible repéré, l'approche finale se fait **exclusivement à la main (pelle plate)**.
+Avant toute fouille — y compris sur **terrain privé** ([Ch. 33.3](/cours/se-raccorder-eau-electricite-assainissement)) — déposez gratuitement une **DT-DICT** sur **`reseaux-et-canalisations.ineris.fr`** (`7 jours` pour une DICT, `9 jours` pour une DT ou DT-DICT conjointe en dématérialisé, **jours fériés non compris** — art. R.554-22 et R.554-26). Arracher une conduite **gaz** crée un nuage explosif ; toucher un câble **électricité HTA (`20 000 V`)** ou basse tension tue net (même en sautant de la cabine par tension de pas !). À moins de `1,50 m` d'un réseau sensible repéré, l'approche finale se fait **exclusivement à la main (pelle plate)**.
 
 :::attention DANGER MORTEL : éboulement de tranchée au-delà de 1,30 m !
 **Un mètre cube (`1 m³`) de terre humide pèse `1,6 à 2 tonnes` — le poids d'une voiture !** Une paroi verticale qui paraît ferme au creusement peut céder **sans aucun bruit** une heure plus tard (vibration, séchage, poche d'eau). Enseveli au thorax, un adulte meurt par **asphyxie mécanique** en quelques minutes avant que quiconque puisse pelleter deux tonnes de terre.
-- **Dès `1,30 m` de profondeur** (et dès `1,00 m` en sol sableux, remblayé ou détrempé), **interdiction absolue de descendre** sans **blindage étayé** ou **talutage large (`≥ 45°`, jusqu'à `1:1,5` en sol meuble)**.
+- **Dès `1,30 m` de profondeur** (et dès `1,00 m` en sol sableux, remblayé ou détrempé), **interdiction absolue de descendre** sans **blindage étayé** ou **talutage large (`≤ 45°` par rapport à l'horizontale en sol ferme, abaissé à `≤ 33°` soit `1:1,5` en sol meuble)**.
 - Déposez toujours les déblais à **`≥ 40–60 cm` du bord** (zéro surcharge en tête de talus) et laissez une **échelle** dépassant de `1 m` pour évacuer aussitôt.
 :::
 
@@ -109,7 +109,7 @@ Calibre idéal en auto-construction (passe les portails, chenilles caoutchouc, f
 2. **Stabilité en pente** : circulez **dans l'axe de la pente** (jamais en dévers brutal !), bras replié bas, et appuyez la **lame côté aval** pour stabiliser l'engin au travail.
 3. **Arceau ROPS + ceinture bouclée** : en cas de basculement latéral (pivot d'une charge lourde à bras tendu), ne sautez jamais — la ceinture vous garde dans le volume protégé.
 4. **Verrouillage d'attache-rapide** contrôlé visuellement et par appui ferme au sol après chaque changement de godet.
-5. **Jamais de levage improvisé aux dents du godet** ni de passage de charge au-dessus d'une personne (pour le levage sécurisé et les CMU, voir le chapitre dédié à la logistique rurale et au levage manuel).
+5. **Jamais de levage improvisé aux dents du godet** ni de passage de charge au-dessus d'une personne (pour le levage sécurisé et les CMU, voir [Ch. 34.6](/cours/logistique-remorques-attelage-levage)).
 
 :::retenir Les 5 règles d'or du terrassement, des fondations et du drainage
 1. **Lire le sol avant de creuser** : aléa **RGA sur Géorisques**, distinction **G1** (vente, indicative) vs **G2 AVP/PRO** (dimensionnement réel des fondations), et ancrage **hors-gel** (`50–60 cm` plaine/Sud → `80–100 cm+` Est/montagne).

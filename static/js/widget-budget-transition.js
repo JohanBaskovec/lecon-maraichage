@@ -35,15 +35,6 @@ if (host) {
   // Montée en puissance réaliste de l'autoproduction An 1 -> An 5
   const RAMP = [0.4, 0.65, 0.85, 0.95, 1.0];
 
-  const state = {
-    household: 2,
-    fixedMonthly: 2100,
-    incomeMonthly: 2400,
-    autoLevel: "avance",
-    savings: 55000,
-    worksBudget: 25000,
-  };
-
   const PRESETS = {
     securise: {
       household: 2,
@@ -71,11 +62,14 @@ if (host) {
     },
   };
 
+  const state = { ...PRESETS.securise };
+
   let done = isExerciseCompletedLocal("atelier-budget-transition");
   let interactions = 0;
 
   function fmtEur(n) {
-    return `${Math.round(n).toLocaleString("fr-FR").replace("-", "−")} €`;
+    const rounded = Math.round(n) || 0;
+    return `${rounded.toLocaleString("fr-FR").replace("-", "−")} €`;
   }
 
   function markInteracted() {
@@ -142,15 +136,15 @@ if (host) {
     const alerts = [];
     if (bufferMonths < 0) {
       alerts.push(
-        `Épargne insuffisante pour les travaux : avec +25 % d'imprévus (${fmtEur(worksReal)}), il manque ${fmtEur(Math.abs(postWorksCash))} avant même le coussin de sécurité !`
+        `Épargne insuffisante pour les travaux et équipements An 1 : avec +25 % d'imprévus (${fmtEur(worksReal)}) + ${fmtEur(equipYearly[0])} d'équipements An 1, il manque ${fmtEur(Math.abs(postWorksCash))} avant même le coussin de sécurité !`
       );
     } else if (bufferMonths < 6) {
       alerts.push(
-        `Coussin critique (${bufferMonths.toFixed(1).replace(".", ",")} mois après travaux) : très loin du seuil vital de 12 mois (${fmtEur(state.fixedMonthly * 12)}). Différez une tranche de travaux ou augmentez votre épargne An 0.`
+        `Coussin critique (${bufferMonths.toFixed(1).replace(".", ",")} mois après travaux et équipements An 1) : très loin du seuil vital de 12 mois (${fmtEur(state.fixedMonthly * 12)}). Différez une tranche de travaux ou augmentez votre épargne An 0.`
       );
     } else if (bufferMonths < 12) {
       alerts.push(
-        `Coussin inférieur à 12 mois (${bufferMonths.toFixed(1).replace(".", ",")} mois après travaux +25 % imprévus) : sécurisez ${fmtEur(state.fixedMonthly * 12 - postWorksCash)} supplémentaires ou étalez les finitions sur An 2–3.`
+        `Coussin inférieur à 12 mois (${bufferMonths.toFixed(1).replace(".", ",")} mois après travaux +25 % imprévus et équipements An 1) : sécurisez ${fmtEur(state.fixedMonthly * 12 - postWorksCash)} supplémentaires ou étalez les finitions sur An 2–3.`
       );
     }
 
@@ -191,6 +185,7 @@ if (host) {
       hoursWeekPeak,
       eurPerHour,
       worksReal,
+      equipY1: equipYearly[0],
       postWorksCash,
       bufferMonths,
       years,
@@ -228,11 +223,11 @@ if (host) {
         const pct = Math.min(100, Math.round((Math.abs(y.cash) / maxAbs) * 100));
         const isNeg = y.cash < 0;
         const isLow = !isNeg && y.cash < state.fixedMonthly * 12;
-        const barColor = isNeg ? "#b91c1c" : isLow ? "#b45309" : "var(--forest)";
-        const kVal = (Math.round(y.cash / 100) / 10).toString().replace(".", ",").replace("-", "−");
+        const barColor = isNeg ? "var(--terracotta)" : isLow ? "var(--ochre)" : "var(--forest)";
+        const kVal = ((Math.round(y.cash / 100) / 10) || 0).toString().replace(".", ",").replace("-", "−");
         return `
           <div style="display:flex;flex-direction:column;align-items:center;gap:0.25rem;min-width:0;">
-            <span style="font-size:0.76rem;font-weight:700;color:${isNeg ? "#b91c1c" : "var(--ink)"};white-space:nowrap;">${kVal} k€</span>
+            <span style="font-size:0.76rem;font-weight:700;color:${isNeg ? "var(--terracotta)" : "var(--ink)"};white-space:nowrap;">${kVal} k€</span>
             <div style="height:90px;width:100%;display:flex;align-items:flex-end;justify-content:center;background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:4px;">
               <div style="width:72%;height:${Math.max(8, pct)}%;background:${barColor};border-radius:4px;opacity:0.88;transition:height 0.15s ease;"></div>
             </div>
@@ -248,13 +243,13 @@ if (host) {
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Solde mensuel réel (croisière An 3–5)</span>
-            <strong class="calc-kpi-val" style="color:${r.monthlyBalanceCruise < 0 ? "#b91c1c" : "var(--forest-deep)"};">${r.monthlyBalanceCruise >= 0 ? "+" : ""}${fmtEur(r.monthlyBalanceCruise)}/mois</strong>
+            <strong class="calc-kpi-val" style="color:${r.monthlyBalanceCruise < 0 ? "var(--terracotta)" : "var(--forest-deep)"};">${r.monthlyBalanceCruise >= 0 ? "+" : ""}${fmtEur(r.monthlyBalanceCruise)}/mois</strong>
             <small>An 1 (autoproduction 40 %) : ${r.monthlyBalanceY1 >= 0 ? "+" : ""}${fmtEur(r.monthlyBalanceY1)}/mois</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Coussin sécurité après travaux (+25 %)</span>
-            <strong class="calc-kpi-val" style="color:${r.bufferMonths < 12 ? "#b91c1c" : "var(--forest-deep)"};">${r.bufferMonths.toFixed(1).replace(".", ",")} mois</strong>
-            <small>Objectif vital : ≥ 12 mois (${fmtEur(state.fixedMonthly * 12)}) · Travaux réels : ${fmtEur(r.worksReal)}</small>
+            <span class="calc-kpi-label">Coussin sécurité après travaux (+25 %) &amp; équip. An 1</span>
+            <strong class="calc-kpi-val" style="color:${r.bufferMonths < 12 ? "var(--terracotta)" : "var(--forest-deep)"};">${r.bufferMonths.toFixed(1).replace(".", ",")} mois</strong>
+            <small>Objectif vital : ≥ 12 mois (${fmtEur(state.fixedMonthly * 12)}) · Travaux ${fmtEur(r.worksReal)} + équip. An 1 ${fmtEur(r.equipY1)}</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Économies nettes d'autoproduction</span>

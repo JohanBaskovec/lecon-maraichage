@@ -12,7 +12,7 @@ if (host) {
       note: "Finition couvrante veloutée idéale en 2 couches fines croisées sur enduits chaux, pierre ou terre.",
     },
     eau_forte: {
-      label: "Eau forte (semi-transparente / patinée)",
+      label: "Eau-forte (semi-transparente / patinée)",
       m2PerL: 8.0,
       waterPerKgLime: 3.0,
       yieldLPerKgLime: 3.5,
@@ -52,7 +52,7 @@ if (host) {
     recuit: {
       label: "Verre recuit (float, verre horticole, vitre ancienne)",
       cuttable: true,
-      verdict: "✓ COUPABLE À LA MAIN (molette carbure lubrifiée)",
+      verdict: "✓ DÉCOUPABLE À LA MAIN (molette carbure lubrifiée)",
       cls: "is-ok",
       detail:
         "Refroidi lentement sans contrainte interne : c'est le SEUL verre qui se coupe proprement en une passe continue au « chant » régulier puis rupture immédiate.",
@@ -60,7 +60,7 @@ if (host) {
     trempe: {
       label: "Verre trempé (Securit, ESG, porte de douche, table, frigo)",
       cuttable: false,
-      verdict: "⛔ STRICTEMENT INCOUPABLE — RISQUE D'EXPLOSION !",
+      verdict: "⛔ STRICTEMENT INDÉCOUPABLE — RISQUE D'EXPLOSION !",
       cls: "is-warn",
       detail:
         "Sa peau en compression et son cœur en tension le font EXPLOSER instantanément en milliers de grains dès le premier coup de molette ou de foret ! Ne tentez jamais de le recouper (récupérez-le uniquement tel quel si ses dimensions correspondent).",
@@ -68,7 +68,7 @@ if (host) {
     feuillete: {
       label: "Verre feuilleté (33.2 / 44.2 — deux verres + film PVB)",
       cuttable: false,
-      verdict: "⚠ NON COUPABLE EN UNE PASSE SIMPLE (film PVB central)",
+      verdict: "⚠ NON DÉCOUPABLE EN UNE PASSE SIMPLE (film PVB central)",
       cls: "is-warn",
       detail:
         "Exige deux coupes recto-verso parfaitement superposées, rupture des deux faces puis chauffe/coupe du film plastique PVB. Délicat en atelier amateur : privilégiez le verre recuit 4 mm pour châssis et fenêtres !",
@@ -197,7 +197,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Pigments ocres/terres + ${escapeHtml(sulfateLabel)}</span>
           <strong class="calc-kpi-val">${pigmentG} g · ${sulfateG} g</strong>
-          <small>Cuire 15 min après ajout (gants + masque poussières à la pesée)</small>
+          <small>Cuire 15 min après ajout (gants + lunettes + masque poussières à la pesée)</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Huile de lin + Savon noir liquide</span>
@@ -256,6 +256,12 @@ if (host) {
   function renderChauxResults() {
     const lt = LIME_TYPES[state.limeType] || LIME_TYPES.badigeon;
     const fx = LIME_FIXERS[state.limeFixer] || LIME_FIXERS.alun;
+    const fixerShortLabel =
+      state.limeFixer === "alun"
+        ? "sel d'alun"
+        : state.limeFixer === "caseine"
+        ? "caséine"
+        : "huile de lin";
     const totalM2 = state.limeM2 * state.limeCoats;
     const mixLiters = +(totalM2 / lt.m2PerL).toFixed(1);
     const limeKg = +(mixLiters / lt.yieldLPerKgLime).toFixed(2);
@@ -286,7 +292,7 @@ if (host) {
           <small>Plafond absolu anti-farinage : <strong>≤ ${pigmentMaxG} g</strong> (8–10 % max)</small>
         </div>
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Fixateur naturel (${state.limeFixer === "huile_lin" ? "huile de lin" : state.limeFixer})</span>
+          <span class="calc-kpi-label">Fixateur naturel (${fixerShortLabel})</span>
           <strong class="calc-kpi-val">${fixerQty} ${escapeHtml(fx.unit)}</strong>
           <small>${state.limeFixer === "huile_lin" ? `+ ${Math.round(limeKg * 10)} mL savon noir émulsifiant` : "Anti-poudrage / accroche renforcée"}</small>
         </div>
@@ -373,7 +379,7 @@ if (host) {
 
       <div class="lab-diagnosis is-warn" style="margin-top:0.85rem;" aria-live="polite">
         <p style="margin:0 0 0.45rem 0;"><strong>Protocole :</strong> ${escapeHtml(protocol)}</p>
-        <p style="margin:0;"><strong>🔥 SÉCURITÉ INCENDIE VITALE (auto-inflammation exothermique) :</strong> ne jetez JAMAIS un chiffon ou papier imbibé d'huile de lin en boule dans une poubelle (embrasement spontané en 2 à 8 h !). <strong>Étendez-le immédiatement à plat dehors (24–48 h) OU immergez-le totalement dans un bocal d'eau fermé !</strong></p>
+        <p style="margin:0;"><strong>🔥 SÉCURITÉ INCENDIE VITALE (auto-inflammation exothermique) :</strong> ne jetez JAMAIS un chiffon ou papier imbibé d'huile de lin en boule dans une poubelle (embrasement spontané en 2 à 8 h !). <strong>Étendez-le immédiatement à plat dehors (24–48 h) OU immergez-le totalement dans un récipient métallique fermé rempli d'eau !</strong></p>
       </div>
     `;
   }

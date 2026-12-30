@@ -126,7 +126,7 @@ const CASES = [
 mountCaseQuizWidget({
   widgetId: "atelier-mythes",
   exerciseId: "atelier-mythes",
-  kicker: "Atelier esprit critique • Module 9",
+  kicker: "Atelier esprit critique • Chapitre 15.1",
   heading: "6 affirmations de jardinage : Science ou Mythe ?",
   tablistLabel: "Choisir une affirmation",
   tabPrefix: "Cas",

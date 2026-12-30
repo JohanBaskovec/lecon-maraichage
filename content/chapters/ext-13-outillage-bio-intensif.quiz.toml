@@ -47,7 +47,7 @@ kind = "choice"
 prompt = "Quel est le principe biologique exact du pyrodésherbeur à flamme et comment vérifie-t-on immédiatement sur le terrain que la vitesse de passage est bien réglée ?"
 options = [
   "Il faut carboniser complètement les plantes jusqu'à les réduire en cendres noires pour stériliser le sol sur 5 cm",
-  "Un choc thermique bref à 70–80 °C fait éclater les cellules (JAMAIS carboniser) ; au test du pouce, une empreinte vert foncé mate reste marquée sur la feuille pincée",
+  "Un choc thermique bref à 70–80 °C fait éclater les cellules (JAMAIS carboniser) ; au test du pouce, une empreinte vert foncé luisante (humide) reste marquée sur la feuille pincée",
   "Il sert uniquement à réchauffer le sol gelé en janvier pour accélérer la levée des tomates",
   "Il est spécialement conçu pour éradiquer définitivement le chiendent et le liseron en un seul passage"
 ]

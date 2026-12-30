@@ -1,5 +1,5 @@
-title = "Contrôle du chapitre 20.3 — Cartographie topographique IGN, cadastre & SIG hors-ligne"
-intro = "Huit questions pratiques sur la lecture des cartes IGN au 1:25 000, le calcul de pente, la distinction crête/thalweg, la boussole avec déclinaison, les portails publics français, QGIS/LIDAR HD et la navigation hors-ligne."
+title = "Contrôle du chapitre 20.3 — Cartographie topographique IGN, cadastre & SIG hors ligne"
+intro = "Huit questions pratiques sur la lecture des cartes IGN au 1:25 000, le calcul de pente, la distinction crête/thalweg, la boussole avec déclinaison, les portails publics français, QGIS/LIDAR HD et la navigation hors ligne."
 
 [[questions]]
 id = "carto-q1"

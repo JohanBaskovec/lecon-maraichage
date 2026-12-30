@@ -4196,3 +4196,112 @@ async fn course_integrity_quiz_ids_glossary_aliases_and_bases_sciences_chrome() 
         );
     }
 }
+
+#[tokio::test]
+async fn audit_regression_36_modules_ateliers_diagrams_arbres_and_no_stale_counts() {
+    let catalog = CourseCatalog::load().expect("load embedded course");
+
+    // 1. All 156 diagrams must have unique "Schéma X.Y..." prefixes (no duplicate numbering)
+    let mut seen_prefixes = std::collections::HashMap::<String, &str>::new();
+    for plate in maraichage::diagrams::all_diagrams() {
+        let prefix = plate
+            .caption
+            .split('—')
+            .next()
+            .unwrap_or(plate.caption)
+            .trim()
+            .to_string();
+        assert!(
+            prefix.starts_with("Schéma "),
+            "Diagram '{}' caption must start with 'Schéma ': {}",
+            plate.id,
+            plate.caption
+        );
+        if let Some(prev_id) = seen_prefixes.insert(prefix.clone(), plate.id) {
+            panic!(
+                "Duplicate diagram prefix '{}' shared by '{}' and '{}'",
+                prefix, prev_id, plate.id
+            );
+        }
+    }
+    assert_eq!(
+        seen_prefixes.len(),
+        maraichage::diagrams::all_diagrams().len()
+    );
+
+    // 2. /arbres returns 200 OK with all 30 trees and coherent durability wording
+    let app = test_app();
+    let arbres_res = app
+        .clone()
+        .oneshot(Request::get("/arbres").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(arbres_res.status(), StatusCode::OK);
+    let arbres_html = body_text(arbres_res).await;
+    assert_eq!(catalog.trees.len(), 30, "expected 30 trees in trees.toml");
+    for tree in &catalog.trees {
+        assert!(
+            arbres_html.contains(&format!("id=\"arbre-{}\"", tree.slug)),
+            "/arbres missing tree card for {}",
+            tree.slug
+        );
+    }
+
+    // 3. /ateliers maps all 36 modules to their proper theme buckets (no M28-36 stuck in "pro")
+    let ateliers_res = app
+        .clone()
+        .oneshot(Request::get("/ateliers").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(ateliers_res.status(), StatusCode::OK);
+    let ateliers_html = body_text(ateliers_res).await;
+    assert_eq!(catalog.modules.len(), 36, "expected 36 modules");
+    for (exercise_id, expected_theme) in [
+        ("test-bocal", "sol"),
+        ("atelier-banque-semences", "semis"),
+        ("atelier-cartographie-ign", "eau"),
+        ("atelier-brassicacees-pro", "plan"),
+        ("atelier-faune-defense", "verger"),
+        ("atelier-conduite-rucher", "animaux"),
+        ("atelier-budget-transition", "pro"),
+        ("atelier-peintures-vitrerie", "autonomie"),
+        ("atelier-soins-courants", "habitat"),
+        ("atelier-bilan-autonomie", "autonomie"),
+    ] {
+        let marker = format!("data-exercise-id=\"{exercise_id}\"");
+        let pos = ateliers_html
+            .find(&marker)
+            .unwrap_or_else(|| panic!("/ateliers missing workshop card for {exercise_id}"));
+        let snippet = &ateliers_html[pos..(pos + 160).min(ateliers_html.len())];
+        assert!(
+            snippet.contains(&format!("data-theme=\"{expected_theme}\"")),
+            "workshop {exercise_id} expected data-theme=\"{expected_theme}\", got: {snippet}"
+        );
+    }
+
+    // 4. Key rendered pages contain zero stale pre-refonte counts
+    for path in [
+        "/",
+        "/ateliers",
+        "/arbres",
+        "/carnet",
+        "/fiches",
+        "/examen",
+        "/ressources",
+        "/bases-sciences",
+    ] {
+        let res = app
+            .clone()
+            .oneshot(Request::get(path).body(Body::empty()).unwrap())
+            .await
+            .unwrap();
+        assert_eq!(res.status(), StatusCode::OK, "page {path} failed");
+        let html = body_text(res).await;
+        for stale in ["150 chapitres", "32 modules", "30 fiches", "159 ateliers"] {
+            assert!(
+                !html.contains(stale),
+                "page {path} still contains stale count '{stale}'"
+            );
+        }
+    }
+}

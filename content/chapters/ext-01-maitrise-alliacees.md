@@ -18,8 +18,8 @@ Pour récolter des poireaux frais de **juillet à fin avril** sans creux ni surp
 
 | Série | Variétés de référence | Semis pépinière | Repiquage (`Ø 5–7 mm`) | Récolte | Rusticité & profil |
 | --- | --- | --- | --- | --- | --- |
-| **Été (primeur)** | *Gros Jaune du Poitou*, *Electra*, *King Richard* | Fin janv. – fév. (abri `16–20 °C`) | Mi-avril – mai | Juillet – sept. | Croissance rapide, fût long tendre, gélif (`−2 °C`). |
-| **Automne** | *Carentan 2*, *Malabare*, *Monstrueux d'Elbeuf* | Mars – début avril (châssis froid) | Juin | Oct. – déc. | Gros calibre, rendement élevé, tient à `−6 °C`. |
+| **Été (primeur)** | *Gros Jaune du Poitou*, *Columbus*, *King Richard* | Fin janv. – fév. (abri `16–20 °C`) | Mi-avril – mai | Juillet – sept. | Croissance rapide, fût long tendre, gélif (`−2 °C`). |
+| **Automne** | *Carentan 2*, *Electra*, *Malabare*, *Monstrueux d'Elbeuf* | Mars – début avril (châssis froid) | Juin | Oct. – déc. | Gros calibre, rendement élevé, tient à `−6 °C`. |
 | **Hiver (garde)** | *Bleu de Solaise*, *Saint-Victor*, *Bandit*, *Blaugrüner Winter* | Avril – début mai (pleine terre sous filet) | Fin juin – juillet | Déc. – avril | Feuillage bleu pruineux, rustique à **`−12/−15 °C`**, tardif à monter. |
 
 ### Semis en pépinière et fin du mythe de l'habillage sévère
@@ -49,11 +49,11 @@ Les variétés européennes de garde sont des oignons de **jours longs** (*Long 
 | Critère technique | **Multi-semis en mini-mottes** (méthode pro) | **Bulbilles calibrées (`10–16 mm`)** | **Oignons blancs / d'automne** |
 | --- | --- | --- | --- |
 | **Implantation** | Semis **fév.–début mars** (`16–20 °C`), **`4–6 graines`/motte de `4 cm`** ; repiquage en touffe fin mars–avril à `25 × 25 cm` (3 rangs/80 cm). | Plantation **fin fév.–début avril**, pointe affleurante à `10–12 cm` sur 3–4 rangs (`20–25 cm`). | Semis **mi-août–mi-sept.** (*Senshyu Yellow*, *Blanc de Paris*), hivernage en place (`8–10 cm`). |
-| **Montée à fleur** | **Quasi nulle (`< 1 %`)** : les plantules n'atteignent pas la taille critique sensible au froid printanier. | **Élevée si `> 18–20 mm`** : les gros bulbilles vernalisent à `2–10 °C` → hampe florale dure, garde impossible ! | Faible si semé **après mi-août** (semé en juillet, le plant vernalise l'hiver). |
+| **Montée à fleur** | **Quasi nulle (`< 1 %`)** : les plantules n'atteignent pas la taille critique sensible au froid printanier. | **Élevée si `> 18–20 mm`** : les grosses bulbilles vernalisent à `2–10 °C` → hampe florale dure, garde impossible ! | Faible si semé **après mi-août** (semé en juillet, le plant vernalise l'hiver). |
 | **Coût & sanitaire** | **5 à 8× moins cher**, vaste choix (*Sturon*, *Jaune Paille des Vertus*, *Red Baron*, *Roscoff*), zéro sclérote importé. | Pose rapide, mais choix réduit (*Stuttgarter*, *Sturon*, *Centurion*) et risque sanitaire hors lot certifié. | Soudure fraîche précieuse dès **mai–juin**. |
 | **Récolte & garde** | Juil.–août · **Très longue (`6–9 mois`)**. | Juillet · **Bonne (`5–7 mois`)**. | Mai–juin · Courte (`1–2 mois`). |
 
-**Calibrage anti-vernalisation :** bisannuel, tout bulbille dépassant **`18–20 mm`** s'induit à fleur sous le froid printanier (`2–10 °C`). Triez impérativement vos lots : réservez les **petits calibres fermes (`10–16 mm`)** à la garde (ou optez pour des bulbilles bio traités thermiquement à l'étuve) et consommez les gros (`> 18 mm`) en oignons frais de mai.
+**Calibrage anti-vernalisation :** l'oignon étant bisannuel, toute bulbille dépassant **`18–20 mm`** s'induit à fleur sous le froid printanier (`2–10 °C`). Triez impérativement vos lots : réservez les **petits calibres fermes (`10–16 mm`)** à la garde (ou optez pour des bulbilles bio traitées thermiquement à l'étuve) et consommez les grosses (`> 18 mm`) en oignons frais de mai.
 
 :::terrain Pourquoi le multi-semis en touffe transforme la planche de 80 cm
 Ne séparez jamais les `4 à 5` plants d'une mini-motte ! Repiqués en bouquet tous les `25 × 25 cm` (`12 touffes/mètre linéaire` en 3 rangs = `48 à 60` bulbes/mètre linéaire), les oignons s'écartent naturellement en surface en grossissant. Dès fin juin, prélevez en tournant le plus gros bulbe de chaque touffe pour la cuisine : les voisins occupent aussitôt l'espace et atteignent `120–180 g` en août, avec un désherbage divisé par deux !
@@ -63,10 +63,10 @@ Ne séparez jamais les `4 à 5` plants d'une mini-motte ! Repiqués en bouquet t
 
 ### L'ail (*Allium sativum*) : l'exigence inverse de l'oignon
 
-À l'inverse du bulbille d'oignon, **l'ail exige du froid** — **`4 à 6 semaines` cumulées sous `10 °C`** (`0–8 °C` optimal) — pour diviser son caïeu en une tête de `8 à 16 gousses` (**caïeutage**). Planté trop tard en avril sans froid, il produit une boule ronde non divisée (« ail solo »).
+À l'inverse de la bulbille d'oignon, **l'ail exige du froid** — **`4 à 6 semaines` cumulées sous `10 °C`** (`0–8 °C` optimal) — pour diviser son caïeu en une tête de `8 à 16 gousses` (**caïeutage**). Planté trop tard en avril sans froid, il produit une boule ronde non divisée (« ail solo »).
 
-- **Ail blanc et violet (automne : octobre à décembre)** : *Thermidrôme*, *Messidrôme* (blancs), *Germidour* (violet précoce), types tressables (*softneck*). Récoltés dès **juin**, ils se conservent **`4 à 6 mois`** et exigent un sol très drainant.
-- **Ail rose (printemps : février à début mars)** : *Printanor*, *Flavor*, *Cledor* (*softneck*) ou *Rose de Lautrec* (*hardneck* à hampe florale). Planté en sortie d'hiver, il reçoit assez de fraîcheur pour caïeuter tout en **esquivant les excès d'eau hivernaux en sol argileux** ! Récolté en **juillet**, il affiche une dormance record de **`8 à 10 mois`**.
+- **Ail blanc et violet (automne : octobre à décembre)** : *Thermidrome*, *Messidrome* (blancs), *Germidour* (violet précoce), types tressables (*softneck*). Récoltés dès **juin**, ils se conservent **`4 à 6 mois`** et exigent un sol très drainant.
+- **Ail rose (printemps : février à début mars)** : *Printanor*, *Flavor*, *Cledor* (*softneck*) ; ou type *Rose de Lautrec* (*hardneck* à hampe florale, planté dès décembre–février). Planté en sortie d'hiver, il reçoit assez de fraîcheur pour caïeuter tout en **esquivant les excès d'eau hivernaux en sol argileux** ! Récolté en **juillet**, il affiche une dormance record de **`8 à 10 mois`**.
 
 **Conduite pro :** utilisez exclusivement des **semences certifiées sans virus ni nématodes** (*Ditylenchus dipsaci* — jamais d'ail de supermarché traité anti-germinatif) ; plantez uniquement les **gros caïeux périphériques** (`> 4–5 g`) pointe vers le haut à `2–3 cm`, sur **ados drainant de `10–15 cm`** en sol argileux (`12–15 × 25 cm`, 3 rangs/planche `80 cm` = `20–24 caïeux/mètre linéaire`). Sur les variétés *hardneck*, coupez la **hampe florale** dès qu'elle fait une boucle en mai–juin (`+15 à +25 %` de calibre et légume fin gratuit !).
 
@@ -121,7 +121,7 @@ La durée de garde se joue dans les **15 jours autour de la récolte** et dans u
 
 :::retenir Les 5 clés professionnelles des Allioïdées
 1. **Poireaux en 3 séries sans habillage excessif** : enchaînez été, automne et hiver ; gardez `~80 %` des racines, plantez en sillon de `12–15 cm`, bornez à l'eau et buttez `2–3` fois en automne.
-2. **Oignons : photopériode `> 14 h` et bulbilles `10–16 mm`** : obtenez `10–12 feuilles` avant le 21 juin par **multi-semis** dès février (`4–6 graines/motte`, zéro montée) ou avec des **bulbilles triés `10–16 mm`** (écartez `> 18 mm`).
+2. **Oignons : photopériode `> 14 h` et bulbilles `10–16 mm`** : obtenez `10–12 feuilles` avant le 21 juin par **multi-semis** dès février (`4–6 graines/motte`, zéro montée) ou avec des **bulbilles triées `10–16 mm`** (écartez `> 18 mm`).
 3. **Ail : besoin de froid inverse** : `4–6 semaines < 10 °C` pour caïeuter ; plantez ail blanc/violet en oct.–déc. et ail rose (longue garde) en fév.–début mars sur ados drainants, avec caïeux certifiés sains.
 4. **Forteresse sanitaire** : **filet `0,8 mm` tendu sur arceaux hauts SANS toucher les feuilles** du repiquage à fin novembre contre mineuse et teigne ; **rotation `8–10 ans`** et zéro compostage face à *Sclerotium cepivorum*.
 5. ***Curing* `10–15 jours` et deux locaux séparés** : séchez à l'ombre ventilée jusqu'au collet parcheminé, puis stockez **oignons/échalotes à `0–4 °C` sec** mais **l'ail à `15–18 °C` sec** !

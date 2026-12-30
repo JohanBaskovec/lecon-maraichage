@@ -16,7 +16,7 @@ if (host) {
     magret_froid: {
       label: "Magret / poitrine / jambon (fumage à froid < 25 °C)",
       mode: "Froid strict (15–22 °C maximum)",
-      salt: "Salage sec 2,8–3,2 % au frais (selon épaisseur, chap. 25.8) + séchage préalable.",
+      salt: "Salage sec 2,8–3,2 % au frais (selon épaisseur, chap. 23.3) + séchage préalable.",
       pellicle: "Séchage 24–48 h à 10–12 °C (70–75 % HR) : indispensable pour éviter le goût acide.",
       wood: "Hêtre, chêne bien sec ou cerisier/prunier en sciure fine non traitée.",
       cycles: "2 à 4 passes de 4–6 h espacées de 12–24 h d'aération, puis affinage 2–3 semaines à 10–14 °C.",

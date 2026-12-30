@@ -95,26 +95,26 @@ if (host) {
       hrMax: 85,
       ethyleneEmitter: false,
       ethyleneSensitivity: "gout_dur",
-      chillingUnder10: true,
+      chillingThreshold: 12,
       sweeteningUnder4: false,
       darkRequired: false,
     },
     oignons_echalotes: {
       name: "Oignons de garde & échalotes",
-      zoneLabel: "Zone 3 — Sec (frais sec 1–5 °C ou tempéré sec 10–14 °C)",
-      tRange: "1–5 °C ou 10–14 °C",
+      zoneLabel: "Froid sec (0–4 °C optimal ; 3–5 mois en cellier tempéré)",
+      tRange: "0–4 °C (ou 10–14 °C courte garde)",
       hrRange: "55–65 % HR (impérativement SEC)",
       light: "Obscurité ou pénombre très aérée",
       curing: "20–28 °C · sec (< 60 % HR) très ventilé · 10–15 jours (jusqu'à 21 j gros oignons) à l'ombre jusqu'à collet fin comme du papier.",
       outdoor: "Jamais enterrés ! En tresses, filets ou claies ajourées sous grenier/appentis sec hors gel (ou cellier sec).",
       durationIdeal: "6–9 mois",
       tMin: 0,
-      tMax: 15,
+      tMax: 5,
       hrMin: 45,
       hrMax: 70,
       ethyleneEmitter: false,
       ethyleneSensitivity: false,
-      chillingUnder10: false,
+      chillingThreshold: null,
       sweeteningUnder4: false,
       darkRequired: false,
     },
@@ -133,7 +133,7 @@ if (host) {
       hrMax: 68,
       ethyleneEmitter: false,
       ethyleneSensitivity: false,
-      chillingUnder10: false,
+      chillingThreshold: null,
       sweeteningUnder4: false,
       darkRequired: false,
     },
@@ -152,7 +152,7 @@ if (host) {
       hrMax: 95,
       ethyleneEmitter: true,
       ethyleneSensitivity: false,
-      chillingUnder10: false,
+      chillingThreshold: null,
       sweeteningUnder4: false,
       darkRequired: false,
     },
@@ -171,7 +171,7 @@ if (host) {
       hrMax: 98,
       ethyleneEmitter: false,
       ethyleneSensitivity: "jaunissement",
-      chillingUnder10: false,
+      chillingThreshold: null,
       sweeteningUnder4: false,
       darkRequired: false,
     },
@@ -190,7 +190,7 @@ if (host) {
       hrMax: 98,
       ethyleneEmitter: false,
       ethyleneSensitivity: "jaunissement",
-      chillingUnder10: false,
+      chillingThreshold: null,
       sweeteningUnder4: false,
       darkRequired: false,
     },
@@ -257,13 +257,14 @@ if (host) {
     const issues = [];
     let status = "ok"; // ok | warn | bad
     let duration = c.durationIdeal;
+    const chillLimit = c.chillingThreshold ?? (c.chillingUnder10 ? 10 : null);
 
     if (roomKey === "jardin_sans_cave") {
-      if (c.chillingUnder10) {
+      if (chillLimit !== null) {
         status = "bad";
         duration = "2–4 semaines (CHILLING INJURY / gel !)";
         issues.push(
-          `⛔ ${c.name} : impossible en silo ou jardin froid (< 10 °C → chilling injury et pourriture rapide). Gardez-les impérativement en intérieur tempéré sec (12–15 °C) !`
+          `⛔ ${c.name} : impossible en silo ou jardin froid (< ${chillLimit} °C → chilling injury et pourriture rapide). Gardez-les impérativement en intérieur tempéré (12–15 °C) !`
         );
       } else if (cropKey === "oignons_echalotes" || cropKey === "ail") {
         status = "warn";
@@ -284,11 +285,11 @@ if (host) {
     }
 
     // Locaux intérieurs
-    if (c.chillingUnder10 && rm.t < 10) {
+    if (chillLimit !== null && rm.t < chillLimit) {
       status = "bad";
       duration = "2–5 semaines (CHILLING INJURY !)";
       issues.push(
-        `⛔ CHILLING INJURY sur ${c.name} : sous 10 °C (ici ~${rm.t} °C), les membranes cellulaires se détruisent → taches déprimées, pourriture rapide et cœur dur à la cuisson (patate douce). Déplacez impérativement en Zone 3 (12–15 °C) !`
+        `⛔ CHILLING INJURY sur ${c.name} : sous ${chillLimit} °C (ici ~${rm.t} °C), les membranes cellulaires se détruisent → taches déprimées, pourriture rapide et cœur dur à la cuisson (patate douce). Déplacez impérativement en Zone 3 (12–15 °C) !`
       );
     }
 
@@ -314,21 +315,32 @@ if (host) {
       } else {
         duration = "1–2 mois sans caisse de sable humide";
       }
+      const altAdvice =
+        cropKey === "pommes_de_terre"
+          ? `Placez-les en ${c.zoneLabel} (${c.tRange}) à l'obscurité totale.`
+          : `Placez-les en ${c.zoneLabel} (${c.tRange}) ou en caisse de sable légèrement humide.`;
       issues.push(
-        `⚠ Air trop sec${rm.t > c.tMax + 4 ? " et trop chaud" : ""} pour ${c.name} (~${rm.t} °C / ${rm.hr} % HR vs idéal ${c.tRange} · ${c.hrRange}) : flétrissement rapide${cropKey === "pommes_de_terre" ? " et germination" : ""}. Placez-les en Zone 1 (${c.tRange}) ou en caisse de sable légèrement humide.`
+        `⚠ Air trop sec${rm.t > c.tMax + 4 ? " et trop chaud" : ""} pour ${c.name} (~${rm.t} °C / ${rm.hr} % HR vs idéal ${c.tRange} · ${c.hrRange}) : flétrissement rapide${cropKey === "pommes_de_terre" ? " et germination" : ""}. ${altAdvice}`
       );
-    } else if (rm.t > c.tMax + 3 && !c.chillingUnder10) {
+    } else if (rm.t > c.tMax + 3 && chillLimit === null) {
       if (status === "ok") status = "warn";
-      duration = "1–3 mois (respiration accélérée)";
-      issues.push(
-        `⚠ Température trop élevée pour ${c.name} (~${rm.t} °C vs idéal ${c.tRange}) : la loi Q₁₀ accélère respiration, perte d'eau et germination.`
-      );
+      if (cropKey === "oignons_echalotes") {
+        duration = "3–5 mois (germination plus rapide au tempéré)";
+        issues.push(
+          `⚠ Compromis tempéré pour ${c.name} (~${rm.t} °C) : la garde au sec fonctionne sur 3–5 mois, mais la germination repart plus vite qu'au froid sec (0–4 °C / 65 % HR, où ils tiennent 6–9 mois — Ch. 10.3).`
+        );
+      } else {
+        duration = "1–3 mois (respiration accélérée)";
+        issues.push(
+          `⚠ Température trop élevée pour ${c.name} (~${rm.t} °C vs idéal ${c.tRange}) : la loi Q₁₀ accélère respiration, perte d'eau et germination.`
+        );
+      }
     }
 
     return { status, duration, issues };
   }
 
-  function evaluatePair(k1, k2, roomKey) {
+  function evaluatePair(k1, k2, roomKey, e1Status, e2Status) {
     const rm = ROOMS[roomKey];
     const alerts = [];
     let hasCritical = false;
@@ -377,7 +389,7 @@ if (host) {
           `⛔ INCOMPATIBILITÉ DE ZONES dans un local unique : ${c1.name} (${c1.tRange} · ${c1.hrRange}) et ${c2.name} (${c2.tRange} · ${c2.hrRange}) ne peuvent pas partager la même pièce sans sacrifier l'une des deux récoltes.`
         );
       }
-    } else {
+    } else if (e1Status !== "bad" || e2Status !== "bad") {
       alerts.push(
         `✓ En extérieur sans cave, chaque dispositif (silo paille-terre, tambour inox, jauge 45°, caisse sable) forme un compartiment indépendant — zéro risque de contamination croisée par l'éthylène entre dispositifs séparés !`
       );
@@ -388,7 +400,12 @@ if (host) {
 
   function renderCropCard(titleTag, cropKey, roomKey, evalRes) {
     const c = CROPS[cropKey];
-    const color = evalRes.status === "bad" ? "#b91c1c" : evalRes.status === "warn" ? "#b45309" : "var(--forest-deep)";
+    const color =
+      evalRes.status === "bad"
+        ? "var(--terracotta)"
+        : evalRes.status === "warn"
+          ? "var(--ochre)"
+          : "var(--forest-deep)";
     const statusTxt =
       evalRes.status === "bad" ? "⛔ Local inadapté" : evalRes.status === "warn" ? "⚠ Compromis risqué" : "✓ Local adapté";
 
@@ -426,7 +443,7 @@ if (host) {
     const e1 = evaluateCropInRoom(state.crop1, state.room);
     const has2 = state.crop2 !== "aucune";
     const e2 = has2 ? evaluateCropInRoom(state.crop2, state.room) : null;
-    const pair = evaluatePair(state.crop1, state.crop2, state.room);
+    const pair = evaluatePair(state.crop1, state.crop2, state.room, e1.status, e2 ? e2.status : null);
 
     const allIssues = [...pair.alerts, ...e1.issues, ...(e2 ? e2.issues : [])];
     const isCritical =

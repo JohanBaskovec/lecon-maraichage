@@ -8,13 +8,13 @@ Confondre poids à vide, PTAC et PTRA expose non seulement à une amende et à l
 
 ### Décrypter la carte grise (`F.2`, `F.3`, `G.1`) et les 3 seuils remorque
 
-- **`G.1`** : **poids à vide national** du véhicule en ordre de marche.
+- **`G.1`** : **poids à vide national** du véhicule en ordre de marche (hors conducteur ; la case `G` inclut le forfait conducteur de `75 kg`).
 - **`F.2`** : **PTAC** (Poids Total Autorisé en Charge / MMA), masse maximale autorisée du véhicule seul (ou de la remorque seule) sur la balance.
 - **`F.3`** : **PTRA** (Poids Total Roulant Autorisé), masse réelle maximale cumulée de l'**ensemble véhicule chargé + remorque chargée**. Hors report de charge expressément autorisé par le constructeur, la masse tractable maximale vaut **`F.3 − F.2`** du tracteur.
 
 Trois seuils de PTAC (`F.2`) gouvernent l'équipement de la remorque :
 1. **`≤ 500 kg`** : pas de carte grise propre ; **même plaque d'immatriculation** que le véhicule tracteur (généralement couverte en RC par l'assurance auto — à confirmer sur votre contrat).
-2. **`> 500 kg`** : **carte grise propre, immatriculation propre et assurance dédiée** obligatoires.
+2. **`> 500 kg`** : **carte grise propre, immatriculation propre** et déclaration obligatoire à l'assureur (contrat d'assurance dédié systématique au-delà de `750 kg`).
 3. **`> 750 kg`** (ou PTAC remorque `>` moitié du `G.1` tracteur) : **freinage par inertie obligatoire + câble de rupture** relié à un **point fixe du châssis ou anneau dédié** (jamais posé lâchement autour d'une boule amovible !). Sous `750 kg` non freiné, ajoutez une chaîne ou un câble de sécurité secondaire.
 
 ### Permis B, formation B96 ou permis BE : le tableau exact
@@ -69,7 +69,7 @@ Toute sangle polyester conforme porte une **étiquette bleue** (sans étiquette 
 
 - **Arrimage plaquant (frottement)** : la sangle écrase la charge sur le plateau (angle le plus vertical possible, `60–90°`). Sur plancher nu glissant (`μ ≈ 0,2`), son efficacité est faible ; glisser des **tapis antidérapants caoutchouc** (`μ ≈ 0,6`) la triple !
 - **Arrimage direct croisé / diagonal** : indispensable pour charges lourdes, rondes (grumes, cuves) ou roulantes (mini-pelle, motoculteur), en reliant directement les points d'ancrage au châssis (2 sangles retenant vers l'arrière contre le `0,8 g` de freinage + 2 vers l'avant) et en calant en butée avant.
-- **4 gestes pros** : **protégez toujours les arêtes vives** (cornières, caoutchouc, tuyau fendu — une tôle vibrante coupe une sangle en `20 km`), **zéro nœud** (divise la résistance par 2), **`2 à 3` tours maxi** sur l'axe du cliquet avec brin libre rangé, et **contrôle obligatoire de tension après `10 km`** (tassement du chargement).
+- **4 gestes pros** : **protégez toujours les arêtes vives** (cornières, caoutchouc, tuyau fendu — une tôle vibrante coupe une sangle en `20 km`), **zéro nœud** (divise la résistance par 2), **`2 à 3` tours** sur l'axe du cliquet (`1,5` tour mini, `3` tours maxi selon EN 12195-2) avec brin libre rangé, et **contrôle obligatoire de tension après `10 km`** (tassement du chargement).
 
 {{schema:equilibrage-remorque-mouflage-poulies}}
 
@@ -101,9 +101,9 @@ Un câble acier tendu à `1,5 t` stocke une énergie élastique létale : s'il r
 :::
 
 :::retenir Les 5 règles d'or de la logistique rurale et du levage manuel
-1. **Carte grise & permis** : `F.2` = PTAC, `F.3` = PTRA, `G.1` = vide ; `≤ 500 kg` (plaque tracteur), `> 500 kg` (carte grise propre), `> 750 kg` (frein + câble de rupture). **Permis B** (remorque `≤ 750 kg` ou somme PTAC `≤ 3 500 kg`), **B96** (`7 h` sans examen, `3 501–4 250 kg`), **BE** au-delà — sans dépasser `F.3` (et `90/80 km/h` dès `F.3 > 3 500 kg`).
+1. **Carte grise & permis** : `F.2` = PTAC, `F.3` = PTRA, `G.1` = vide ; `≤ 500 kg` (plaque tracteur), `> 500 kg` (carte grise propre), `> 750 kg` (frein + câble de rupture). **Permis B** (remorque `≤ 750 kg` ou somme PTAC `≤ 3 500 kg`), **B96** (`7 h` sans examen, `3 501–4 250 kg`), **BE** au-delà (jusqu'à `7 000 kg` et remorque `≤ 3 500 kg`) — sans dépasser `F.3` (et `90/80 km/h` dès `F.3 > 3 500 kg`).
 2. **Anti-lacet** : charges lourdes **devant l'essieu**, **`5 à 7 %` du poids total sur la boule** (`40–75 kg`, `≤ S`), pression pneus contrôlée et feux/câble vérifiés.
-3. **Arrimage EN 12195-2** : lire **`LC`** et **`STF`** sur l'étiquette bleue, protéger les **arêtes vives**, préférer tapis antidérapant + **arrimage direct croisé** (`0,8 g` au freinage), zéro nœud, et **resangler après `10 km`**.
+3. **Arrimage EN 12195-2** : lire **`LC`** et **`STF`** sur l'étiquette bleue, protéger les **arêtes vives**, préférer tapis antidérapant + **arrimage direct croisé** (`0,8 g` au freinage), zéro nœud, et **ressangler après `10 km`**.
 4. **Levage sans engin** : `F = P / n` en théorie mais **`+10 %` de frottement par réa** et `n ×` la corde ; **Tirfor** ancré bas sur arbre par **sangle large** (protection cambium), **chèvre trépied** à pieds liés et **rouleaux bois dur**.
 5. **Sécurité anti-coup de fouet** : couverture lestée sur câble tendu, personne dans l'axe ni l'angle de poulie, jamais sous charge suspendue et respect strict de la **CMU**.
 :::

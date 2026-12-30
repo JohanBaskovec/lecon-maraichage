@@ -210,8 +210,8 @@ if (host) {
     const humidFactor = Math.pow(2, 10 - effH);
     const rawFactor = tempFactor * humidFactor * (T <= -15 ? 2.5 : T < 0 ? 1.4 : 1);
 
-    const freezeKill = T <= 0 && H >= 7.0;
-    const freezeBorder = T <= 0 && H >= 6.5 && H < 7.0;
+    const freezeKill = T < 0 && H >= 7.0;
+    const freezeBorder = T < 0 && H >= 6.5 && H < 7.0;
     const tooDry = H < 5.0;
     const tooWet = H > 12.0;
 
@@ -224,7 +224,7 @@ if (host) {
       verdictCls = "is-warn";
       diagMsg = `⛔ DANGER LÉTAL DE CONGÉLATION : à ${fmtTemp(T)} avec ${fmtDec(H, 1)} % d'humidité interne (≥ 7 %), l'eau libre intracellulaire forme des cristaux de glace qui déchirent les membranes et tuent 70 à 100 % des embryons ! Séchez d'abord les graines à 5–6 % au gel de silice (ratio 1:1) avant toute mise sous 0 °C.`;
     } else if (tooWet) {
-      estYears = Math.max(0.2, +(prof.base20_10 * rawFactor).toFixed(1));
+      estYears = Math.min(2.0, Math.max(0.2, +(prof.base20_10 * humidFactor * Math.min(2, tempFactor)).toFixed(1)));
       verdictCls = "is-warn";
       diagMsg = `⚠ Humidité interne critique (${fmtDec(H, 1)} % > 12 %) : risque élevé de moisissures de stockage, d'échauffement respiratoire et de chute rapide du taux de germination. Passez immédiatement au préséchage (< 30 °C) puis au gel de silice.`;
     } else if (tooDry) {

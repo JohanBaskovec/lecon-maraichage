@@ -26,7 +26,7 @@ options = [
   "Une simple déclaration verbale au voisinage sans dossier"
 ]
 correct_index = 1
-explanation = "Hors secteur protégé, la dispense ne concerne que les châssis et serres ≤ 1,80 m de haut (R.421-2 g). Entre 1,80 m et 4 m et jusqu'à 2 000 m², une Déclaration préalable (DP, délai 1 mois) est requise (R.421-9 e) ; au-delà de 4 m ou 2 000 m², c'est le permis de construire."
+explanation = "Hors secteur protégé, la dispense concerne les châssis/serres ≤ 1,80 m de haut (R.421-2 g) et les constructions ≤ 5 m² (R.421-2 a). Entre 1,80 m et 4 m et de > 5 à 2 000 m², une Déclaration préalable (DP, délai 1 mois) est requise (R.421-9 e) ; au-delà de 4 m ou 2 000 m², c'est le permis de construire."
 
 [[questions]]
 id = "tunn-q3"

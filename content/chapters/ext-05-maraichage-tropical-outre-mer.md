@@ -23,7 +23,7 @@ En climat tempéré, un compost met 12 à 24 mois à minéraliser. À `26–30 �
 La parade s'inspire des **« Terra Preta » d'Amazonie** :
 1. **Paillis permanent épais (`10–15 cm`)** : combinez des matériaux ligneux à décomposition lente (feuilles de bananier, broyat de gliricidia ou pois d'Angole, bagasse compostée, tiges de vétiver) avec des apports verts réguliers pour entretenir une litière continue.
 2. **Couvertures vivantes et légumineuses tropicales** : entre deux récoltes, semez des fixateurs d'azote (`80–180 kg N/ha`) — **pois mascate** (*Mucuna pruriens*), **crotalaire** (*Crotalaria juncea* / *spectabilis*, aussi nématicide), **pois sabre** (*Canavalia ensiformis*), **lablab** (*Lablab purpureus*) ou, sous fruitiers, le tapis pérenne d'**arachide fourragère** (*Arachis pintoi*).
-3. **Biochar pré-chargé (la CEC durable)** : issu de la pyrolyse de coques de coco, bambou ou tailles ligneuses ([Ch. 32.2](/cours/cuisson-sobre-froid-et-bois-energie)), le **biochar** est un carbone stable sur plusieurs siècles (`200–400 m²/g` de microporosité) qui retient eau et nutriments contre le lessivage et tamponne l'acidité. **Règle absolue** : n'incorporez **jamais de biochar sec brut** (il piègerait l'azote et provoquerait une faim d'azote !). **Chargez-le `2 à 4 semaines`** dans du compost actif (`10–15 %` en volume), du fumier ou du purin dilué avant épandage (`1 à 2 kg/m²` sur ferralsol).
+3. **Biochar pré-chargé (la CEC durable)** : issu de la pyrolyse de coques de coco, bambou ou tailles ligneuses ([Ch. 32.2](/cours/cuisson-sobre-froid-et-bois-energie)), le **biochar** est un carbone stable sur plusieurs siècles (`200–400 m²/g` de microporosité) qui retient eau et nutriments contre le lessivage et tamponne l'acidité. **Règle absolue** : n'incorporez **jamais de biochar sec brut** (il piégerait l'azote et provoquerait une faim d'azote !). **Chargez-le `2 à 4 semaines`** dans du compost actif (`10–15 %` en volume), du fumier ou du purin dilué avant épandage (`1 à 2 kg/m²` sur ferralsol).
 
 *Chaulage mesuré :* sous `pH 5,2`, un apport fractionné de **dolomie** (`100–200 g/m²`) neutralise la toxicité de `Al³⁺`. Ne dépassez jamais **`pH 6,2–6,5`** sur ferralsol, sous peine de bloquer fer, zinc et manganèse !
 
@@ -34,13 +34,13 @@ Aux tropiques, la durée du jour varie peu (`11–13 h`) : c'est le **régime de
 | Saison tropicale | Période typique | Conditions physiques | Priorités culturales & techniques |
 | --- | --- | --- | --- |
 | **Carême / Saison sèche fraîche** | Antilles : **déc.–mai** · Réunion / Mayotte / Nouvelle-Calédonie : **mai–oct.** · Sahel/Soudan : **nov.–avril** | Pluies espacées, alizés, nuits plus douces (`18–22 °C`), hygrométrie modérée (`60–75 %`). | **Saison reine des légumes tempérés fins** : laitues, tomates, carottes, haricots verts, radis, choux, fraises. **Gestes clés** : paillis clair épais, goutte-à-goutte/oyas ([Ch. 14.2](/cours/maraichage-climat-chaud-sec)), ombrière `30–40 %`. |
-| **Hivernage / Saison des pluies chaude** | Antilles : **juin–nov.** · Réunion / Mayotte / Nouvelle-Calédonie : **nov.–avril** · Afrique humide : **mai–oct.** | Averses torrentielles (`50–150 mm/24 h`), nuits chaudes (`24–27 °C`), hygrométrie `80–95 %`, lessivage, **cyclones**. | **Saison des vivriers tropicaux** : igname, manioc, taro, patate douce, gombo, haricot kilomètre, piment, giraumon, brèdes. **Gestes clés** : **billons drainants de `25–30 cm`** en courbes de niveau, zéro sol nu, abri parapluie ouvert. |
+| **Hivernage / Saison des pluies chaude** | Antilles : **juin–nov.** · Réunion / Mayotte / Nouvelle-Calédonie : **nov.–avril** · Afrique de l'Ouest soudano-sahélienne : **mai–oct.** *(bimodal en Afrique équatoriale)* | Averses torrentielles (`50–150 mm/24 h`), nuits chaudes (`24–27 °C`), hygrométrie `80–95 %`, lessivage, **cyclones**. | **Saison des vivriers tropicaux** : igname, manioc, taro, patate douce, gombo, haricot kilomètre, piment, giraumon, brèdes. **Gestes clés** : **billons drainants de `25–30 cm`** en courbes de niveau, zéro sol nu, abri parapluie ouvert. |
 
 ### Légumes tempérés en altitude et abri « parapluie »
 
 Lorsque les nuits dépassent **`24–25 °C`**, le pollen de tomate avorte (coulure), la laitue monte en graine amère et les bactérioses flambent. Trois leviers contournent cet obstacle :
 - **Gradient d'altitude (`−0,65 °C` par `100 m`)** : dès `500–800 m` (Hauts de La Réunion, Cilaos, mornes antillais, hauts plateaux africains), les nuits à `12–18 °C` autorisent carottes, choux, pommes de terre, lentilles, pois et fraises quasi toute l'année.
-- **Variétés tropicalisées** : tomate *Caraïbo* (INRAE Antilles) ou *Heatmaster*, laitue *Minette*, **haricot kilomètre** (*Vigna unguiculata* subsp. *sesquipedalis*, remplaçant idéal du haricot vert en hivernage), chou *pak choï* et épinard de Malabar (*Basella alba*).
+- **Variétés tropicalisées** : tomate *Caraïbo* (INRAE Antilles) ou *Heatmaster*, laitue *Minette*, **haricot kilomètre** (*Vigna unguiculata* subsp. *sesquipedalis*, remplaçant idéal du haricot vert en hivernage), chou *pak-choï* et épinard de Malabar (*Basella alba*).
 - **Abri « parapluie » ventilé** : jamais de serre fermée (fournaise à `50 °C` !). Montez un toit bâché anti-UV (`≥ 2,5 m` de haut) **totalement ouvert sur les 4 côtés** : les feuillages restent au sec sous l'orage tout en bénéficiant des alizés.
 
 ### Résilience face aux cyclones
@@ -67,7 +67,7 @@ Né de la rencontre des savoirs amérindiens, africains, européens et asiatique
 :::terrain 4 gestes terrain sur les piliers vivriers créoles
 - **Igname** : élevez un **billon meuble de `40 cm`** enrichi en compost et biochar chargé, plantez un morceau de tête (`150–250 g`, cicatrice séchée 48 h à la cendre) au début des pluies avec tuteur de `2,5–3 m`. Récolte à `8–10 mois` au jaunissement des feuilles.
 - **Manioc** : plantez des **boutures ligneuses de `20–25 cm`** (5–7 nœuds) inclinées à `45°`, yeux vers le haut, à `1 × 1 m` en sol drainant. Tolère ferralsols pauvres et sécheresse ; conservation vivante en terre de `9 à 18 mois`.
-- **Bananier (règle « mère + fille + petite-fille »)** : ne gardez que **3 stipes échelonnés par touffe** (porteur du régime + rejet moyen + jeune œilleton) pour obtenir de gros régimes. Tronçonnez le faux-tronc récolté au pied : il restitue jusqu'à `70 %` de son potassium et de son eau !
+- **Bananier (règle « mère + fille + petite-fille »)** : ne gardez que **3 pseudo-troncs (faux-troncs) échelonnés par touffe** (porteur du régime + rejet moyen + jeune œilleton) pour obtenir de gros régimes. Tronçonnez le faux-tronc récolté au pied : il restitue jusqu'à `70 %` de son potassium et de son eau !
 - **Christophine (chouchou)** : plantez le **fruit entier légèrement germé** incliné en sol frais humifère sous une treille solide (`2 m`) à mi-ombre ventilée.
 :::
 
@@ -97,10 +97,11 @@ Utilisée dans les bananeraies industrielles jusqu'en **1993**, la **chlordécon
 
 | Sensibilité à la chlordécone | Cultures concernées | Conduite obligatoire en zone à risque |
 | --- | --- | --- |
-| **Très sensible (fort transfert sol → plante)** | **Racines et tubercules en pleine terre** (igname, dachine/taro, patate douce, manioc, radis, carotte), **cucurbitacées rampantes** (concombre, giraumon) et **volailles/œufs** sur terre nue polluée. | **PROSCRITS en pleine terre contaminée !** Cultivez impérativement vos racines **hors-sol en bacs/sacs géotextiles isolés** garnis de substrat sain certifié. |
+| **Très sensible (fort transfert sol → plante)** | **Racines et tubercules en pleine terre** (igname, dachine/taro, patate douce, manioc, radis, carotte) et **volailles/œufs** sur terre nue polluée. | **PROSCRITS en pleine terre contaminée !** Cultivez impérativement vos racines **hors-sol en bacs/sacs géotextiles isolés** garnis de substrat sain certifié. |
+| **Sensibilité intermédiaire** *(transfert systémique, même palissées !)* | **Cucurbitacées** (concombre, courgette, giraumon, melon, pastèque) et certains **légumes-feuilles** (laitue, cive). *(Exception : la christophine transfère très peu.)* | À **proscrire** dès que le seuil de contamination du sol dépasse les recommandations JAFA (palisser ne protège pas du transfert par la sève !) ; privilégier le hors-sol sain. |
 | **Peu à très peu sensible** | **Cultures aériennes** : tomate, piment, poivron, aubergine, gombo, haricot, pois d'Angole, christophine sur treille, banane, papaye, mangue, avocat, agrumes, ananas. | **Cultures sûres** sur sols faiblement à moyennement contaminés (selon les seuils de votre analyse) ; lavage et épluchage systématiques. |
 
-**Premier réflexe aux Antilles :** demandez une **analyse de sol gratuite** auprès du programme public **JAFA (Jardins Familiaux — ARS / IREPS)** avant de planter la moindre racine !
+**Premier réflexe aux Antilles :** demandez une **analyse de sol gratuite** auprès du programme public **JAFA (Jardins Familiaux — ARS / Promotion Santé, ex-IREPS)** avant de planter la moindre racine !
 
 ## 5. Santé des cultures tropicales : *Ralstonia*, mouches des fruits, fourmis manioc et nématodes
 

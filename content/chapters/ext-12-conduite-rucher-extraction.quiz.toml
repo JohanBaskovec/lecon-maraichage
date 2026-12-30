@@ -47,12 +47,12 @@ kind = "choice"
 prompt = "Lors d'une visite de contrôle du couvain, vous observez des opercules affaissés, sombres et percés, une odeur de colle forte, et le test de l'allumette étire un filament brun gluant de 2 à 4 cm. Quel est le diagnostic et l'action légale immédiate ?"
 options = [
   "Simple couvain refroidi : il suffit de permuter ces cadres avec une ruche forte voisine",
-  "Loque américaine (Paenibacillus larvae) — danger sanitaire de catégorie 1 à DÉCLARATION OBLIGATOIRE immédiate à la DDPP et au GDSA, fermeture contre le pillage et zéro échange de cadres !",
+  "Loque américaine (Paenibacillus larvae) — maladie réglementée (catégories D et E, LSA) à DÉCLARATION OBLIGATOIRE immédiate à la DDPP et au GDSA, fermeture contre le pillage et zéro échange de cadres !",
   "Loque européenne bénigne à traiter aussitôt avec des antibiotiques dans du sirop",
   "Couvain bourdonneux normal de fin de printemps"
 ]
 correct_index = 1
-explanation = "Le filament gluant brun-café > 2 cm au test de l'allumette et l'odeur de colle signent la loque américaine (spores viables > 40 ans). C'est un danger sanitaire de catégorie 1 à déclaration obligatoire (DDPP/GDSA) ; les antibiotiques sont interdits en UE et il ne faut jamais échanger de cadres entre ruches."
+explanation = "Le filament gluant brun-café > 2 cm au test de l'allumette et l'odeur de colle signent la loque américaine (spores viables > 40 ans). C'est une maladie réglementée de catégories D et E (Loi de Santé Animale) à déclaration obligatoire (DDPP/GDSA) ; les antibiotiques sont interdits en UE et il ne faut jamais échanger de cadres entre ruches."
 
 [[questions]]
 id = "ruch-q5"
@@ -62,10 +62,10 @@ options = [
   "Parce que les bouteilles attirent uniquement les souris ; il faut piéger de juillet à décembre avec du miel pur",
   "Parce que le frelon asiatique ne consomme aucun sucre au printemps",
   "Parce qu'il suffit de détruire soi-même les nids secondaires à l'échelle sans protection",
-  "Parce que les bouteilles sucrées tuent 95–99 % d'insectes utiles ; on utilise uniquement des pièges sélectifs calibrés (entrée 5–6 mm + grilles d'évasion 4 mm, appât bière/vin blanc/sirop sans noyade) de mars à mai uniquement"
+  "Parce que les bouteilles sucrées tuent 95–99 % d'insectes utiles ; on utilise uniquement des pièges sélectifs calibrés (entrée 8–8,5 mm + grilles d'évasion 5–5,5 mm, appât bière/vin blanc/sirop sans noyade) de mars à mai uniquement"
 ]
 correct_index = 3
-explanation = "Les pièges bouteilles non sélectifs massacrent 95–99 % de pollinisateurs et auxiliaires (dont le précieux frelon européen Vespa crabro). Le piégeage sélectif calibré (5–6 mm en entrée, 4 mm en sortie) se limite strictement de mars à mai, relayé dès fin juillet par les muselières (5,5–6 mm) et le signalement des nids."
+explanation = "Les pièges bouteilles non sélectifs massacrent 95–99 % de pollinisateurs et auxiliaires (dont le précieux frelon européen Vespa crabro). Le piégeage sélectif calibré (8–8,5 mm en entrée, 5–5,5 mm en sortie) se limite strictement de mars à mai, relayé dès fin juillet par les muselières (5,5–6 mm) et le signalement des nids."
 
 [[questions]]
 id = "ruch-q6"

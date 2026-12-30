@@ -26,12 +26,12 @@ options = [
   "Exclusivement de la sciure de résineux sèche sans humidité"
 ]
 correct_index = 1
-explanation = "En UE, les insectes d'élevage sont des animaux d'élevage : le règlement CE 1069/2009 interdit strictement de les nourrir avec des déchets de cuisine carnés, des sous-produits d'abattoir ou du fumier/lisier pour alimenter des animaux mis sur le marché. Seuls des substrats végétaux propres sont autorisés."
+explanation = "En UE, les insectes d'élevage sont des animaux d'élevage : le règlement CE 1069/2009 interdit strictement de les nourrir avec des déchets de cuisine et de table (même végétaux), des sous-produits d'abattoir ou du fumier/lisier pour alimenter des animaux mis sur le marché. Seuls des substrats végétaux propres pré-consommation sont autorisés (et les insectes restent interdits pour les ruminants)."
 
 [[questions]]
 id = "microel-q3"
 kind = "choice"
-prompt = "En héliciculture familiale (Helix aspersa Petit-Gris ou Gros-Gris), quel complément minéral est absolument indispensable en permanence dans le parc pour éviter les coquilles molles et le cannibalisme coquillier ?"
+prompt = "En héliciculture familiale (Cornu aspersum / Helix aspersa Petit-Gris ou Gros-Gris), quel complément minéral est absolument indispensable en permanence dans le parc pour éviter les coquilles molles et le cannibalisme coquillier ?"
 options = [
   "Du carbonate de calcium (CaCO₃ : craie broyée, lithothamne ou coquilles d'œufs finement pulvérisées)",
   "Du chlorure de sodium (sel de cuisine pur) saupoudré sur les abris",
@@ -60,19 +60,19 @@ kind = "choice"
 prompt = "Comment la culture artisanale de spiruline (Arthrospira platensis) en bassin ouvert sous serre évite-t-elle d'être envahie par la plupart des algues concurrentes et bactéries pathogènes ?"
 options = [
   "En ajoutant de l'eau de Javel chaque matin avant la récolte",
-  "En maintenant un milieu alcalin et salin à pH 10,0–11,2 (tamponné au bicarbonate de soude NaHCO₃), entre 25 et 35 °C, avec un brassage doux et une souche certifiée contrôlée au microscope",
+  "En maintenant un milieu alcalin et salin à pH 9,5–10,8 (tampon bicarbonate NaHCO₃ élevé par la photosynthèse), entre 25 et 35 °C, avec un brassage doux et une souche certifiée contrôlée au microscope",
   "En acidifiant l'eau à pH 3,5 avec du vinaigre blanc et en chauffant à 55 °C",
   "En cultivant dans un bassin profond de 2 m sans aucune agitation"
 ]
 correct_index = 1
-explanation = "Arthrospira platensis est une cyanobactérie alcalophile : le pH 10,0–11,2 obtenu au bicarbonate de soude bloque la grande majorité des contaminants. On veille en plus à utiliser une souche certifiée contrôlée au microscope (risque microcystines si chute de pH) et des intrants purs sans métaux lourds."
+explanation = "Arthrospira platensis est une cyanobactérie alcalophile : le milieu tamponné au bicarbonate (NaHCO₃) porté à pH 9,5–10,8 (optimum 9,5–10,5) par la photosynthèse bloque la grande majorité des contaminants. On veille en plus à utiliser une souche certifiée contrôlée au microscope (risque microcystines si chute sous pH 9,5) et des intrants purs sans métaux lourds."
 
 [[questions]]
 id = "microel-q6"
 kind = "boolean"
-prompt = "Vrai ou Faux : La mouche soldat noire adulte (Hermetia illucens) ne possède pas de pièces buccales fonctionnelles ; elle ne mange pas, ne pique pas et ne transmet pas de maladies."
+prompt = "Vrai ou Faux : La mouche soldat noire adulte (Hermetia illucens) n'a pas besoin de nourriture solide (elle vit sur ses réserves larvaires et boit tout au plus de l'eau/rosée), ne pique pas et ne transmet pas de maladies."
 answer = true
-explanation = "Vrai ! Contrairement à la mouche domestique, la mouche soldat noire adulte vit 5 à 8 jours uniquement sur ses réserves larvaires : elle ne se nourrit pas sur les aliments, ne pique pas et n'envahit pas les maisons."
+explanation = "Vrai ! Contrairement à la mouche domestique, la mouche soldat noire adulte vit 5 à 8 jours sur ses réserves larvaires (sans pièces buccales piqueuses ni broyeuses) : elle ne se nourrit pas sur les aliments, ne pique pas et n'envahit pas les maisons."
 
 [[questions]]
 id = "microel-q7"

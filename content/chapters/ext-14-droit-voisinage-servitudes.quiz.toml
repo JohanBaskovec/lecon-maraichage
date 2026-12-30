@@ -47,12 +47,12 @@ kind = "choice"
 prompt = "Un petit ruisseau non domanial longe votre parcelle rurale. Quels sont exactement vos droits et obligations de propriétaire riverain ?"
 options = [
   "Vous êtes propriétaire de toute l'eau qui passe et pouvez la détourner ou buser le ruisseau à la mini-pelle librement",
-  "Vous devez entretenir régulièrement les berges et enlever les embâcles (L.215-14), pouvez prélever en usage domestique (< 1 000 m³/an hors arrêtés sécheresse et en respectant le débit biologique), mais tout busage, digue, dérivation ou mare > 1 000 m² relève de la Loi sur l'eau (dossier IOTA auprès de la DDT)",
+  "Vous devez entretenir régulièrement les berges et enlever les embâcles (L.215-14), pouvez prélever en usage domestique (≤ 1 000 m³/an hors arrêtés sécheresse et en respectant le débit biologique), mais tout busage, digue, dérivation ou mare > 1 000 m² relève de la Loi sur l'eau (dossier IOTA auprès de la DDT)",
   "Vous n'avez aucun droit d'entretien ni aucun prélèvement possible même à l'arrosoir",
   "La mairie est toujours seule responsable du nettoyage de tous les petits ruisseaux privés"
 ]
 correct_index = 1
-explanation = "Le lit appartient au riverain jusqu'à la ligne médiane, mais l'eau est patrimoine commun : entretien régulier obligatoire (embâcles, ripisylve sélective), prélèvement domestique encadré (< 1 000 m³/an, respect du débit biologique et des arrêtés sécheresse) et dossier IOTA obligatoire à la DDT avant toute intervention lourde dans le cours d'eau ou une zone humide."
+explanation = "Le lit appartient au riverain jusqu'à la ligne médiane, mais l'eau est patrimoine commun : entretien régulier obligatoire (embâcles, ripisylve sélective), prélèvement domestique encadré (≤ 1 000 m³/an, respect du débit biologique et des arrêtés sécheresse) et dossier IOTA obligatoire à la DDT avant toute intervention lourde dans le cours d'eau ou une zone humide."
 
 [[questions]]
 id = "vois-q5"
@@ -65,7 +65,7 @@ options = [
   "En récoltant le miel uniquement de nuit"
 ]
 correct_index = 1
-explanation = "L'art. L.211-7 supprime les prescriptions de distance lorsqu'un écran continu (mur, palissade jointe ou haie pleine) d'au moins 2 m de haut et débordant de 2 m de chaque côté force les abeilles à s'élever immédiatement au-dessus des passants. La déclaration annuelle (NAPI) et la RC apicole restent obligatoires dès la 1ʳᵉ ruche !"
+explanation = "L'art. L.211-7 supprime les prescriptions de distance lorsqu'un écran continu (mur, palissade jointe ou haie pleine) d'au moins 2 m de haut et débordant de 2 m de chaque côté force les abeilles à s'élever immédiatement au-dessus des passants. La déclaration annuelle (NAPI) reste obligatoire dès la 1ʳᵉ ruche, et une assurance RC apicole est vivement recommandée (art. 1243 C. civ.) !"
 
 [[questions]]
 id = "vois-q6"

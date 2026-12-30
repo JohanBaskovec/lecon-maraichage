@@ -47,12 +47,12 @@ kind = "choice"
 prompt = "Lors d'un vêlage, pourquoi l'ingestion rapide du colostrum maternel est-elle une question de vie ou de mort pour le veau nouveau-né, et quelle règle chiffrée faut-il respecter ?"
 options = [
   "Parce que le colostrum sert uniquement à réchauffer l'estomac ; 0,5 L au bout de 48 heures suffit largement",
-  "Parce que le placenta bovin ne transfère aucun anticorps avant la naissance et que la perméabilité intestinale chute vite : le veau doit recevoir 4 L de colostrum dans les 6 premières heures (dont 2 L dans les 2 premières heures)",
+  "Parce que le placenta bovin ne transfère aucun anticorps avant la naissance et que la perméabilité intestinale chute vite : le veau doit recevoir ~10 % de son poids vif de colostrum dans les 6 premières heures (2–3 L pour une petite race rustique, jusqu'à 4 L en format standard, dont la moitié dans les 2 premières heures)",
   "Parce que le colostrum remplace la vaccination contre la tuberculose toute sa vie",
   "Il faut jeter le colostrum et donner aussitôt de l'eau sucrée tiède"
 ]
 correct_index = 1
-explanation = "Le veau naît totalement dépourvu d'anticorps (placenta épithéliochorial). Ses entérocytes n'absorbent les immunoglobulines (IgG) que durant les toutes premières heures : 4 L (~10 % du poids vif) dans les 6 premières heures, dont 2 L dans les 2 premières heures, sont vitaux !"
+explanation = "Le veau naît totalement dépourvu d'anticorps (placenta épithéliochorial). Ses entérocytes n'absorbent les immunoglobulines (IgG) que durant les toutes premières heures : ~10 % du poids vif (2–3 L pour un veau rustique de 20–30 kg, jusqu'à 4 L pour un veau de 40 kg) dans les 6 premières heures, dont la moitié en ≤ 2 h, sont vitaux !"
 
 [[questions]]
 id = "bov-q5"
@@ -60,12 +60,12 @@ kind = "choice"
 prompt = "En France, quelles obligations réglementaires et sanitaires s'appliquent DÈS LE PREMIER BOVIN, même en pur élevage familial sans vente ?"
 options = [
   "Aucune démarche en dessous de 5 vaches tant qu'on ne vend ni lait ni viande",
-  "Déclaration EDE (n° de cheptel) + vétérinaire sanitaire, bouclage des veaux sous 20 jours (2 boucles jaunes), passeport rose + ASDA verte, notification de tout mouvement sous 7 jours et prophylaxie annuelle obligatoire (brucellose, leucose, IBR, tuberculose)",
+  "Déclaration EDE (n° de cheptel) + vétérinaire sanitaire, bouclage des veaux sous 20 jours (2 boucles jaunes), passeport rose avec ASDA, notification de tout mouvement sous 7 jours et prophylaxie réglementaire obligatoire (brucellose, IBR, leucose tous les 5 ans, tuberculose selon zone, BVD)",
   "Uniquement une simple déclaration en mairie une fois tous les 5 ans",
   "Seulement une puce électronique SIRE comme pour un âne"
 ]
 correct_index = 1
-explanation = "Tout détenteur d'au moins 1 bovin en France relève intégralement du suivi EDE/BDNI (bouclage ≤ 20 j, passeport rose + ASDA verte, mouvements ≤ 7 j, registre d'élevage), de la prophylaxie annuelle par un vétérinaire sanitaire et de l'interdiction absolue d'abattage hors abattoir agréé."
+explanation = "Tout détenteur d'au moins 1 bovin en France relève intégralement du suivi EDE/BDNI (bouclage ≤ 20 j, passeport rose intégrant l'ASDA, mouvements ≤ 7 j, registre d'élevage), de la prophylaxie réglementaire par un vétérinaire sanitaire (annuelle ou pluriannuelle selon la maladie et la zone) et de l'interdiction absolue d'abattage hors abattoir agréé."
 
 [[questions]]
 id = "bov-q6"
@@ -88,7 +88,7 @@ prompt = "Replacez dans l'ordre chronologique exact les 4 étapes clés du cycle
 steps = [
   "Insémination artificielle (IA) sécurisée — gestation de 283 à 285 jours (~9,5 mois)",
   "Tarissement obligatoire 2 mois (60 jours) avant le terme prévu pour régénérer la mamelle et préparer le colostrum",
-  "Vêlage calme, désinfection du cordon ombilical et ingestion impérative de 4 L de colostrum dans les 6 premières heures",
-  "Bouclage officiel EDE (2 boucles jaunes) sous 20 jours après la naissance et notification à l'EDE sous 7 jours (édition passeport rose + ASDA verte)"
+  "Vêlage calme, désinfection du cordon ombilical et ingestion impérative de ~10 % du poids vif en colostrum (2–3 L petite race, jusqu'à 4 L standard) dans les 6 premières heures",
+  "Bouclage officiel EDE (2 boucles jaunes) sous 20 jours après la naissance et notification à l'EDE sous 7 jours (édition du passeport rose intégrant l'ASDA)"
 ]
-explanation = "IA sécurisée (283–285 j) → tarissement 60 j avant terme → vêlage + 4 L de colostrum en ≤ 6 h → bouclage EDE ≤ 20 j + déclaration ≤ 7 j pour recevoir passeport rose et ASDA verte !"
+explanation = "IA sécurisée (283–285 j) → tarissement 60 j avant terme → vêlage + colostrum vital (~10 % du poids vif en ≤ 6 h) → bouclage EDE ≤ 20 j + déclaration ≤ 7 j pour recevoir le passeport rose avec ASDA !"

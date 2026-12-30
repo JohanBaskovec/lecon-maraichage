@@ -518,9 +518,19 @@ struct NotFoundTemplate<'a> {
 
 pub async fn index(State(state): State<AppState>, jar: CookieJar) -> Response {
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
+    let published_set: HashSet<&str> = state
+        .catalog
+        .published_order
+        .iter()
+        .map(String::as_str)
+        .collect();
     let read_set: HashSet<String> = match user.as_ref() {
         Some(u) => match state.db.get_user_progress_async(u.id).await {
-            Ok(p) => p.read_chapters.into_iter().collect(),
+            Ok(p) => p
+                .read_chapters
+                .into_iter()
+                .filter(|slug| published_set.contains(slug.as_str()))
+                .collect(),
             Err(e) => {
                 tracing::error!("get_user_progress error on index: {e}");
                 HashSet::new()
@@ -860,8 +870,8 @@ pub async fn sheets(State(state): State<AppState>, jar: CookieJar) -> Response {
     let user = current_user(&jar, &state.db, state.config.secure_cookie).await;
     let canonical_url = abs_url(&state.config.site_origin, "/fiches");
     render_template(SheetsTemplate {
-        page_title: "30 fiches mémo imprimables A4 — L'Atelier du Sol Vivant",
-        meta_description: "Trente antisèches imprimables A4 couvrant les 32 modules : maraîchage bio, climat 2050, génétique, verger, vivrier, trésorerie BFR, élevage, pêche, galénique, chaux, BMS et incendie/OLD.",
+        page_title: "36 fiches mémo imprimables A4 — L'Atelier du Sol Vivant",
+        meta_description: "Trente-six antisèches imprimables A4 couvrant les 36 modules : maraîchage bio, climat 2050, génétique, verger, vivrier, trésorerie BFR, élevage, pêche, galénique, chaux, BMS et incendie/OLD.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -1012,7 +1022,7 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
 
     render_template(DashboardTemplate {
         page_title: "Carnet de bord, Grainothèque & Flashcards — L'Atelier du Sol Vivant",
-        meta_description: "Suivez vos 150 chapitres, tenez votre grainothèque personnelle et votre carnet de verger, pilotez votre projet d'autonomie et entraînez-vous aux flashcards visuelles.",
+        meta_description: "Suivez vos 171 chapitres, tenez votre grainothèque personnelle et votre carnet de verger, pilotez votre projet d'autonomie et entraînez-vous aux flashcards visuelles.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -1198,7 +1208,7 @@ pub async fn exam(State(state): State<AppState>, jar: CookieJar) -> Response {
     let canonical_url = abs_url(&state.config.site_origin, "/examen");
     render_template(ExamTemplate {
         page_title: "Grand Examen Final & Diplômes de Spécialité — L'Atelier du Sol Vivant",
-        meta_description: "Évaluez votre maîtrise des 32 modules et 150 chapitres : mode Express (32 q.), Grand Examen Encyclopédique (64 q.) et 5 diplômes de cycle de spécialité imprimables A4.",
+        meta_description: "Évaluez votre maîtrise des 36 modules et 171 chapitres : mode Express (36 q.), Grand Examen Encyclopédique (72 q.) et 7 diplômes de cycle de spécialité imprimables A4.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),
@@ -1212,14 +1222,15 @@ pub async fn exam(State(state): State<AppState>, jar: CookieJar) -> Response {
 
 fn atelier_theme_for_module(module_number: usize) -> (&'static str, &'static str) {
     match module_number {
-        1 | 3 | 12 | 20 => ("sol", "Sol, Compost & Chimie"),
-        5 | 9 | 15 | 19 => ("semis", "Semis, Plants & Greffage"),
-        6 | 10 | 14 | 18 => ("eau", "Eau, Climat & Abris"),
-        2 | 4 | 7 | 8 | 13 => ("plan", "Outils, Plan & Santé"),
-        16 | 17 | 24 => ("verger", "Verger, Vivrier & Forêt"),
-        25 => ("animaux", "Animaux & Élevage"),
-        26..=28 | 32 => ("autonomie", "Autonomie & Savoir-Faire"),
-        29..=31 => ("habitat", "Habitat, Atelier & Sécurité"),
+        1 | 3 | 9 => ("sol", "Sol, Compost & Chimie"),
+        5 | 11 | 12 => ("semis", "Semis, Plants & Greffage"),
+        6 | 13 | 14 | 20 => ("eau", "Eau, Climat & Abris"),
+        2 | 4 | 7 | 8 | 10 | 15 => ("plan", "Outils, Plan & Santé"),
+        16..=19 => ("verger", "Verger, Vivrier & Forêt"),
+        21..=23 => ("animaux", "Animaux & Élevage"),
+        24..=27 => ("pro", "Micro-ferme, Foncier & Conserves"),
+        28..=32 | 36 => ("autonomie", "Autonomie & Savoir-faire"),
+        33..=35 => ("habitat", "Habitat, Atelier & Sécurité"),
         _ => ("pro", "Micro-ferme, Foncier & Conserves"),
     }
 }
@@ -1276,7 +1287,7 @@ pub async fn ateliers(State(state): State<AppState>, jar: CookieJar) -> Response
 
     render_template(AteliersTemplate {
         page_title: "Tous les ateliers & calculateurs interactifs — L'Atelier du Sol Vivant",
-        meta_description: "Index complet et filtrable des 159 ateliers pratiques, simulateurs et calculateurs agronomiques, arboricoles, financiers, d'élevage, d'habitat et de sécurité du cours.",
+        meta_description: "Index complet et filtrable des 180 ateliers pratiques, simulateurs et calculateurs agronomiques, arboricoles, financiers, d'élevage, d'habitat et de sécurité du cours.",
         canonical_url,
         og_image: abs_url(&state.config.site_origin, DEFAULT_OG_PATH),
         json_ld: String::new(),

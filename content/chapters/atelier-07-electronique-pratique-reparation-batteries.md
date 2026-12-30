@@ -31,7 +31,7 @@ Un multimètre numérique fiable à 25–40 € (catégorie `CAT III 600 V`, [Ch
 | **Résistance chauffante** (bouilloire, four, lave-linge) | Ohmmètre (`Ω`) puis calibre `MΩ` | **Hors tension**, au moins une cosse débranchée. | `R ≈ U² / P` (par ex. `2 000 W` sous `230 V` → `≈ 26 Ω`). `OL` = résistance coupée. Entre broches et masse/terre : doit afficher `OL` infini (sinon fuite à la terre faisant sauter le différentiel `30 mA` !). |
 | **Charbons (balais moteur)** (perceuse, meuleuse, lave-linge) | Contrôle visuel + continuité collecteur | **Hors tension**, capots porte-balais ouverts. | Longueur graphite `> 6 mm`, coulissant librement sous ressort. Usés (`< 5 mm`) ou bloqués → étincelles bleues, moteur muet ou intermittent ; remplacer la paire (`5–12 €`) ! |
 | **Alimentation DC / bloc secteur** | Voltmètre continu (`V=`) | Sous tension (côté basse tension uniquement). | Tension conforme à l'étiquette (`5 V`, `12 V`, `24 V` à `±5 %`). `0 V` ou tension instable = bloc ou condensateur secondaire HS. |
-| **Diode / pont redresseur** | Test diode (`→\|+`) | **Hors tension**, idéalement une patte dessoudée. | `0,5–0,7 V` en sens passant (`0,2–0,4 V` pour une diode Schottky) et `OL` en sens inverse. `0,00 V` dans les deux sens = diode en **court-circuit** ! |
+| **Diode / pont redresseur** | Test diode (`▸┃+`) | **Hors tension**, idéalement une patte dessoudée. | `0,5–0,7 V` en sens passant (`0,2–0,4 V` pour une diode Schottky) et `OL` en sens inverse. `0,00 V` dans les deux sens = diode en **court-circuit** ! |
 
 ## 2. Soudure à l'étain propre : réussir un brasage électronique durable
 

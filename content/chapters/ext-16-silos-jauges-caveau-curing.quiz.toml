@@ -52,7 +52,7 @@ options = [
   "Toutes les récoltes ensemble à 8 °C et 80 % HR dans une même pièce fermée"
 ]
 correct_index = 2
-explanation = "Chaque famille a sa physiologie : les courges et patates douces subissent un chilling injury irréversible sous 10 °C, les pommes de terre sucrent sous 4 °C et verdissent (solanine) à la lumière, tandis que les racines flétrissent en air sec."
+explanation = "Chaque famille a sa physiologie : les courges (sous 10 °C) et les patates douces (sous 12 °C) subissent un chilling injury irréversible, les pommes de terre sucrent sous 4 °C et verdissent (solanine) à la lumière, tandis que les racines flétrissent en air sec."
 
 [[questions]]
 id = "silo-q5"
@@ -79,7 +79,7 @@ id = "silo-q7"
 kind = "boolean"
 prompt = "Vrai ou Faux : Placer des courges d'hiver (potimarron, Butternut) ou des patates douces dans un caveau humide à 3–4 °C prolonge leur conservation grâce au froid."
 answer = false
-explanation = "Faux ! D'origine tropicale/subtropicale, courges et patates douces subissent sous 10 °C un froid blessant (chilling injury) qui détruit les cellules et provoque une pourriture rapide en quelques semaines : elles exigent un local tempéré sec (12–15 °C)."
+explanation = "Faux ! D'origine tropicale/subtropicale, les courges (sous 10 °C) et les patates douces (sous 12 °C) subissent un froid blessant (chilling injury) qui détruit les cellules et provoque une pourriture rapide en quelques semaines : elles exigent un local tempéré (12–15 °C)."
 
 [[questions]]
 id = "silo-q8"

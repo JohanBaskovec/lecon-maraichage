@@ -47,12 +47,12 @@ kind = "choice"
 prompt = "Quel est le DANGER D'INCENDIE VITAL lié à l'utilisation de l'huile de lin sur les boiseries, et quel est l'unique réflexe sûr après essuyage ?"
 options = [
   "L'huile de lin gèle et fait éclater les seaux métalliques",
-  "L'oxydation siccative de l'huile de lin est EXOTHERMIQUE : des chiffons huilés roulés en boule dans une poubelle peuvent s'auto-enflammer spontanément en 2 à 8 h ; il faut TOUJOURS les étendre à plat dehors jusqu'à durcissement ou les immerger dans un bocal d'eau fermé",
+  "L'oxydation siccative de l'huile de lin est EXOTHERMIQUE : des chiffons huilés roulés en boule dans une poubelle peuvent s'auto-enflammer spontanément en 2 à 8 h ; il faut TOUJOURS les étendre à plat dehors jusqu'à durcissement ou les immerger dans un récipient métallique fermé rempli d'eau",
   "L'huile de lin ne présente aucun danger incendie car elle est d'origine végétale",
   "Il suffit de rouler les chiffons bien serrés dans un sac plastique fermé avec de la sciure"
 ]
 correct_index = 1
-explanation = "En polymérisant au contact de l'oxygène, l'huile de lin dégage de la chaleur. Confinée dans un chiffon en boule ou de la sciure, cette chaleur atteint 180–220 °C et enflamme le coton sans aucune flamme ! Étendez toujours chaque chiffon à plat à l'extérieur ou noyez-le dans un bocal d'eau fermé."
+explanation = "En polymérisant au contact de l'oxygène, l'huile de lin dégage de la chaleur. Confinée dans un chiffon en boule ou de la sciure, cette chaleur atteint 180–220 °C et enflamme le coton sans aucune flamme ! Étendez toujours chaque chiffon à plat à l'extérieur ou noyez-le dans un récipient métallique fermé rempli d'eau."
 
 [[questions]]
 id = "peint-q5"
@@ -60,7 +60,7 @@ kind = "choice"
 prompt = "En vitrerie d'atelier, vous récupérez un panneau en verre trempé (Securit, porte de douche ou plateau de table) et souhaitez le recouper à la molette carbure pour un châssis froid potager : que va-t-il se passer ?"
 options = [
   "Il se coupe encore plus facilement que du verre ordinaire grâce à sa surface dure",
-  "Il est STRICTEMENT INCOUPABLE : ses fortes contraintes internes (peau en compression, cœur en tension) le font exploser instantanément en milliers de petits morceaux dès la première entaille — seul le VERRE RECUIT se coupe à la main !",
+  "Il est STRICTEMENT INDÉCOUPABLE : ses fortes contraintes internes (peau en compression, cœur en tension) le font exploser instantanément en milliers de petits morceaux dès la première entaille — seul le VERRE RECUIT se coupe à la main !",
   "Il suffit de le tremper 10 minutes dans l'eau chaude avant de passer la molette",
   "Il faut passer la molette cinq fois de suite dans la même rayure pour le traverser"
 ]

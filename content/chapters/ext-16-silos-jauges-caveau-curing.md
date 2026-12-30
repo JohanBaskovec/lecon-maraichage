@@ -11,21 +11,21 @@ Un tubercule, un bulbe ou une racine récoltée n'est pas inerte : c'est un **or
 ### Respiration aérobie, chaleur dégagée et confinement
 
 Pour survivre tout l'hiver sur ses réserves, chaque légume consomme du **dioxygène (`O₂`)** et rejette du **dioxyde de carbone (`CO₂`)**, de la **vapeur d'eau (`H₂O`)** et de la **chaleur métabolique**.
-- **Loi thermique (`Q₁₀`)** : la vitesse de respiration **double à triple tous les `+10 °C`**. À `16 °C`, une pomme de terre ou une carotte épuise ses réserves, flétrit et germe trois à cinq fois plus vite qu'à `4–6 °C`.
+- **Loi thermique (`Q₁₀`)** : la vitesse de respiration **double à triple tous les `+10 °C`**. À `16 °C`, une pomme de terre ou une carotte épuise ses réserves, flétrit et germe deux à trois fois plus vite qu'à `4–6 °C` (et jusqu'à quatre à cinq fois plus vite à `20 °C`).
 - **Risque d'asphyxie** : dans un tas clos sans aération, `CO₂`, vapeur et chaleur s'accumulent → condensation en eau libre, pourritures molles (*Erwinia*, *Botrytis*, *Sclerotinia*) et fermentation anaérobie si `O₂ < 2–3 %` (cœur noir de la pomme de terre). **Tout stockage 0 W doit donc évacuer sa chaleur et son `CO₂`.**
 
 ### Transpiration, *chilling injury* et gaz éthylène (`C₂H₄`)
 
 Trois mécanismes expliquent 90 % des pertes domestiques :
 1. **Exigences hydriques opposées** : racines à peau fine (carottes, betteraves, panais, céleris) et choux flétrissent vite sous `85 % HR`, tandis qu'oignons, ail et courges moisissent dès que l'humidité dépasse `70 % HR`.
-2. **Froid blessant (*chilling injury*) et sucrage au froid** : d'origine tropicale, **courges d'hiver et patates douces** subissent des lésions cellulaires irréversibles **sous `10 °C`** (taches déprimées, pourriture rapide, cœur dur à la cuisson pour la patate douce). Pour la **pomme de terre**, descendre sous `4 °C` convertit son amidon en sucres réducteurs (**sucrage au froid** : goût douceâtre et brunissement à la cuisson).
+2. **Froid blessant (*chilling injury*) et sucrage au froid** : d'origine tropicale, **courges d'hiver** (sous **`10 °C`**) et **patates douces** (sous **`12 °C`**) subissent des lésions cellulaires irréversibles (taches déprimées, pourriture rapide, cœur dur à la cuisson pour la patate douce). Pour la **pomme de terre**, descendre sous `4 °C` convertit son amidon en sucres réducteurs (**sucrage au froid** : goût douceâtre et brunissement à la cuisson).
 3. **Le gaz éthylène (`C₂H₄`) — séparation obligatoire !** Les fruits climactériques (**pommes, poires, coings**) dégagent en continu de l'**éthylène (`C₂H₄`)**, phytohormone volatile qui contamine toute cave partagée :
    - Sur les **carottes** (et panais), `C₂H₄` déclenche la synthèse d'**isocoumarine** (*6-méthoxymelléine*) → goût intensément **amer et savonneux** même sur une racine intacte !
    - Sur les **pommes de terre**, l'éthylène dérègle la dormance, accélère la respiration et, en exposition fluctuante de cave, **fait germer prématurément les tubercules**.
    - Sur les **choux et poireaux**, il accélère le jaunissement et la chute des feuilles.
    - **Règle absolue** : placez pommes et poires dans un **local ou compartiment étanche à l'air et ventilé séparément** des légumes-racines et tubercules !
 
-**Avant même le *curing*, le choix variétal et le jour de récolte font la moitié de la garde :** seules les **variétés de conservation tardives** tiennent l'hiver (pommes de terre à chair ferme tardive ou de garde comme *Sarpo Mira*, *Désirée* ou *Bintje* plutôt que des primeurs ; carottes *Colmar à cœur rouge* ou *Flakkée* ; oignons *Sturon* ou *Jaune Paille des Vertus* ; courges *Butternut*, *Longue de Nice* ou *Bleu de Hongrie* plutôt que *Spaghetti*). Récoltez toujours par **temps sec sur sol ressuyé**, avant les premières gelées (sauf panais, choux et poireaux), sans jamais cogner, jeter ni laisser une récolte en plein soleil : chaque meurtrissure est un foyer de pourriture différée, et tout légume abîmé part en cuisine ou en lactofermentation dès la première semaine !
+**Avant même le *curing*, le choix variétal et le jour de récolte font la moitié de la garde :** seules les **variétés de conservation tardives** tiennent l'hiver (pommes de terre de garde tardives comme *Sarpo Mira*, *Désirée* ou *Bintje*, ou variétés à chair ferme de bonne garde comme *Nicola* ou *Allians*, plutôt que des primeurs ; carottes *Colmar à cœur rouge* ou *Flakkée* ; oignons *Sturon* ou *Jaune Paille des Vertus* ; courges *Butternut*, *Longue de Nice* ou *Bleu de Hongrie* plutôt que *Spaghetti*). Récoltez toujours par **temps sec sur sol ressuyé**, avant les premières gelées (sauf panais, choux et poireaux), sans jamais cogner, jeter ni laisser une récolte en plein soleil : chaque meurtrissure est un foyer de pourriture différée, et tout légume abîmé part en cuisine ou en lactofermentation dès la première semaine !
 
 ## 2. Le *curing* (cicatrisation subérisée) : l'étape qui triple la garde
 
@@ -107,12 +107,12 @@ Quatre règles conditionnent sa réussite :
 | --- | --- | --- | --- | --- |
 | **Zone 1 — Froid humide** *(caveau, silo, sable)* | **`1–4 °C`** · **`85–95 % HR`** | Pénombre / noir · air calme | **Carottes, betteraves, panais, radis noirs, céleris-raves, choux, poireaux.** *(Pommes `1–4 °C` et poires `0–2 °C` uniquement en **local séparé étanche à l'éthylène** !)* | **4–8 mois** |
 | **Zone 2 — Frais modéré & obscurité totale** | **`5–8 °C`** · **`85 % HR`** | **Obscurité TOTALE** *(anti-solanine)* | **Pommes de terre de garde** après *curing* `10–14 j`, loin de tout fruit. | **5–8 mois** |
-| **Zone 3 — Tempéré sec** *(cellier, placard sec)* | **`12–15 °C`** · **`50–70 % HR`** | Aéré, hors soleil direct | **Courges d'hiver** (`10–15 °C`), **patates douces** (`13–15 °C`, `75–85 % HR` sans condensation), **ail** (`12–16 °C`), **oignons/échalotes** *(au sec `< 65 % HR`, frais `1–5 °C` ou tempéré `10–14 °C`)*. | **4–9 mois** |
+| **Zone 3 — Tempéré sec** *(cellier, placard sec)* | **`12–15 °C`** · **`50–70 % HR`** | Aéré, hors soleil direct | **Courges d'hiver** (`10–15 °C`), **patates douces** (`13–15 °C`, `75–85 % HR` sans condensation), **ail** (`12–16 °C`), **oignons/échalotes** *(idéalement au froid sec `0–4 °C / 65 % HR` pour `6–9 mois`, [Ch. 10.3](/cours/maitrise-alliacees-pro) ; en cellier tempéré `10–15 °C`, germination plus rapide : `3–5 mois` max)*. | **4–9 mois** |
 
 :::attention Quatre dangers sanitaires, toxicologiques et chantier
 1. **Solanine des pommes de terre verdies** : à la lumière, le tubercule synthétise **solanine et chaconine** (toxiques, thermostables à la cuisson) → **obscurité absolue obligatoire**, jetez tout tubercule franchement vert ou amer.
-2. **Éthylène (`C₂H₄`) et *chilling injury*** : jamais pommes/poires avec carottes (isocoumarine amère) ou pommes de terre (germination), et jamais courges ni patates douces sous `10 °C`.
-3. **Sécurité de chantier du caveau** : ne descendez **jamais** dans une excavation non blindée `> 1,3 m` (éboulement mortel, [Ch. 31.1](/cours/eau-potable-filtration-puits-sanitaire)), et faites toujours calculer la voûte ou dalle (`80 cm` de terre humide pèsent **`1 300–1 600 kg/m²`** !).
+2. **Éthylène (`C₂H₄`) et *chilling injury*** : jamais pommes/poires avec carottes (isocoumarine amère) ou pommes de terre (germination), et jamais courges sous `10 °C` ni patates douces sous `12 °C`.
+3. **Sécurité de chantier du caveau** : ne descendez **jamais** dans une excavation non blindée `> 1,3 m` (éboulement mortel, [Ch. 33.4](/cours/terrassement-fondations-drainage-chantier) et [Ch. 31.1](/cours/eau-potable-filtration-puits-sanitaire)), et faites toujours calculer la voûte ou dalle (`80 cm` de terre humide pèsent **`1 300–1 600 kg/m²`** !).
 4. **Confinement `CO₂`** : maintenez toujours les conduits d'aération ouverts avant de travailler longuement dans un grand caveau chargé de récoltes.
 :::
 

@@ -110,7 +110,7 @@ if (host) {
     const height = +Math.min(3.7, Math.max(2.1, 1.35 + 0.25 * W)).toFixed(2);
     // Developed arch perimeter over hoop (straight low walls + arch curve ≈ 1.48 × W)
     const archDev = +(W * 1.48).toFixed(2);
-    const nbArches = Math.floor(L / state.spacing) + 1;
+    const nbArches = Math.ceil(L / state.spacing) + 1;
 
     // Sheet dimensions:
     // - Buried trench 40×40 cm: +0.85 m margin on EACH side (+1.70 m total width)
@@ -126,7 +126,7 @@ if (host) {
     const totalFilmM2 = Math.ceil(roofArea + sideVentsArea + gablesArea);
 
     const foamTapeM = Math.ceil(nbArches * archDev);
-    const trenchLenM = state.anchorType === "tranchee" ? L * 2 : L * 2; // buried skirt also needs small trench for bottom apron
+    const trenchLenM = L * 2; // les deux longueurs latérales (tranchée principale ou jupe enterrée)
     const trenchVolM3 = state.anchorType === "tranchee" ? +(L * 2 * 0.4 * 0.4).toFixed(1) : +(L * 2 * 0.25 * 0.25).toFixed(1);
     const anchorsCount = nbArches * 2;
 
@@ -269,9 +269,13 @@ if (host) {
         </label>
         <label class="lab-field">
           <span>Mode de conduite sur le rang</span>
-          <select class="season-select" data-s="conduite">
-            <option value="1tige" ${state.conduite === "1tige" ? "selected" : ""}>1 tige / pied (écart 40 cm · 1 crochet/pied)</option>
-            <option value="2tiges" ${state.conduite === "2tiges" ? "selected" : ""}>2 tiges en V / pied (écart 55 cm · 2 crochets/pied)</option>
+          <select class="season-select" data-s="conduite" ${state.cropType === "concombre" ? "disabled" : ""}>
+            ${
+              state.cropType === "concombre"
+                ? `<option value="1tige" selected>1 tige unique (parapluie ou descente douce · écart 50 cm)</option>`
+                : `<option value="1tige" ${state.conduite === "1tige" ? "selected" : ""}>1 tige / pied (écart 40 cm · 1 crochet/pied)</option>
+                   <option value="2tiges" ${state.conduite === "2tiges" ? "selected" : ""}>2 tiges en V / pied (écart 55 cm · 2 crochets/pied)</option>`
+            }
           </select>
         </label>
       </div>
@@ -286,9 +290,15 @@ if (host) {
     const hooks = state.cropType === "tomate" && state.conduite === "2tiges" ? totalPlants * 2 : totalPlants;
     const wireLenM = Math.ceil(g.trellisRows * (g.L + 2.5)); // +2.5 m per row for independent end anchors
     const peakLoadKg = Math.round(g.trellisRows * g.bedLen * (state.cropType === "tomate" ? 10 : 7.5));
-    const yieldMin = state.cropType === "tomate" ? Math.round(totalPlants * 7.5) : Math.round(totalPlants * 18);
-    const yieldMax = state.cropType === "tomate" ? Math.round(totalPlants * 11.5) : Math.round(totalPlants * 28);
-    const weeklyMin = Math.max(10, Math.round((totalPlants / 60) * 20));
+    const yieldMin =
+      state.cropType === "tomate"
+        ? Math.round(totalPlants * (state.conduite === "2tiges" ? 10.5 : 7.5))
+        : Math.round(totalPlants * 18);
+    const yieldMax =
+      state.cropType === "tomate"
+        ? Math.round(totalPlants * (state.conduite === "2tiges" ? 15.5 : 11.5))
+        : Math.round(totalPlants * 28);
+    const weeklyMin = Math.max(10, Math.round((hooks / 60) * 20));
 
     return `
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
@@ -344,13 +354,17 @@ if (host) {
     const key = state.intensity === "4series" ? "s4" : "s3";
     const leachLiters = Math.round(g.usableM2 * 120); // 120 L/m² avg (100–150 L/m²)
     const compostLiters = Math.round(g.usableM2 * 8); // 0.8 cm = 8 L/m²
+    const twoBedNote =
+      g.nbBeds <= 2
+        ? `<p style="margin:0 0 0.45rem 0;"><strong>Tunnel étroit (${g.nbBeds} planches) :</strong> divisez vos 2 planches en <strong>3 ou 4 zones longitudinales</strong> (ex. demi-planches) pour conserver une vraie rotation triennale A → B → C sans ramener de Solanacées trop tôt au même endroit.</p>`
+        : "";
 
     return `
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Planches de 80 cm à faire tourner</span>
           <strong class="calc-kpi-val">${g.nbBeds} planches (${fmt(g.usableM2, 1)} m²)</strong>
-          <small>Rotation annuelle A → B → C (≥ 3 ans entre Solanacées)</small>
+          <small>${g.nbBeds <= 2 ? "Découper en 3 zones longitudinales A → B → C" : "Rotation annuelle A → B → C (≥ 3 ans entre Solanacées)"}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Lessivage hivernal des sels</span>
@@ -365,6 +379,7 @@ if (host) {
       </div>
 
       <div class="lab-diagnosis is-ok" style="margin-top:0.85rem;" aria-live="polite">
+        ${twoBedNote}
         ${plan.beds
           .map(
             (b) =>
@@ -417,7 +432,8 @@ if (host) {
         const key = sel.dataset.s;
         state[key] = key === "spacing" ? Number(sel.value) : sel.value;
         markInteracted();
-        updateResults();
+        if (key === "cropType") renderControls();
+        else updateResults();
       });
     });
 

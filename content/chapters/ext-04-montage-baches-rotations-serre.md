@@ -19,9 +19,9 @@ Vérifiez toujours votre **PLU** (reculs aux limites séparatives, zone A/N/U, p
 
 | Hauteur au-dessus du sol | Surface au sol | Formalité d'urbanisme | Remarque pratique |
 | --- | --- | --- | --- |
-| **`≤ 1,80 m`** | Toute surface | **Dispense totale** (art. `R.421-2 g`) | Respect du PLU et des limites obligatoire. |
-| **`> 1,80 m` et `≤ 4,00 m`** | **`≤ 2 000 m²`** | **Déclaration préalable (DP)** (art. `R.421-9 e`) | Cerfa en mairie (`1 mois` d'instruction) — cas de presque tous les tunnels. |
-| **`> 4,00 m`** ou **`> 2 000 m²`** | Au-delà des seuils | **Permis de construire (PC)** (art. `R.421-1`) | Taxe d'aménagement exonérée pour serres de production agricole. |
+| **`≤ 1,80 m`** *(ou `≤ 12 m` si `≤ 5 m²`)* | Toute surface *(ou **`≤ 5 m²`**)* | **Dispense totale** (art. `R.421-2 g` / `R.421-2 a`) | Respect du PLU et des limites séparatives obligatoire. |
+| **`> 1,80 m` et `≤ 4,00 m`** | **`> 5 m²` et `≤ 2 000 m²`** *(même unité foncière)* | **Déclaration préalable (DP)** (art. `R.421-9 e`) | Cerfa en mairie (`1 mois` d'instruction) — cas de presque tous les tunnels. |
+| **`> 4,00 m`** | **`> 2 000 m²`** *(ou toute surface si `> 4 m`)* | **Permis de construire (PC)** (art. `R.421-1`) | Taxe d'aménagement exonérée de plein droit pour serres de production agricole (CGI art. `1635 quater D`) ; potentiellement due par un particulier `> 5 m²` (sauf exonération communale `≤ 20 m²`). |
 
 ## 2. Ossature, ancrage anti-tempête et pose de la bâche EVA `200 µm`
 
@@ -30,7 +30,7 @@ Vérifiez toujours votre **PLU** (reculs aux limites séparatives, zone A/N/U, p
 Privilégiez des arceaux en **acier galvanisé Sendzimir** (`Ø 32 mm × 1,5 mm` sur `3–4,5 m` de large ; **`Ø 40–60 mm × 1,5–2 mm`** sur `6–9,3 m`), espacés de **`1,50–2,00 m`** (**`1,00–1,50 m`** au-dessus de `500 m` d'altitude contre la neige ou en zone très ventée). Posez impérativement des **croix de contreventement** (jambes de force diagonales aux quatre coins) et des pignons solidement bridés : sans contreventement longitudinal, une rafale frontale couche l'armature en accordéon !
 
 Deux systèmes d'ancrage anti-tempête font référence :
-1. **Tranchée d'enterrement de bâche (`40 × 40 cm`)** : économique et ultra-solide sur sol profond. Creusez `40 cm` de large × `40 cm` de profondeur le long des deux pieds droits, posez les pieds d'arceaux sur platines au fond, descendez le film avec un retour en `L` vers l'extérieur, puis rebouchez et **tassez au pied** en plusieurs passes (`300–500 kg/ml` de lest !).
+1. **Tranchée d'enterrement de bâche (`40 × 40 cm`)** : économique et ultra-solide sur sol profond. Creusez `40 cm` de large × `40 cm` de profondeur le long des deux pieds droits, posez les pieds d'arceaux sur platines au fond, descendez le film avec un retour en `L` vers l'extérieur, puis rebouchez et **tassez au pied** en plusieurs passes (`~250 kg/ml` par tranchée, soit `~500 kg/ml` de tunnel sur les deux côtés !).
 2. **Amarres / vrilles hélicoïdales (`60–80 cm`) + clips** : indispensable sur **sol caillouteux**, en serre mobile ou avec des **ouvrants latéraux à enroulement** (car la bâche de toit s'arrête clipsée à `1,20–1,50 m` de haut et n'est plus enterrée !).
 
 ### Choisir le film : PE thermique EVA `200 µm`, diffusant vs cristal et sens anti-goutte
@@ -63,7 +63,7 @@ Bannissez les bâches « armées » vertes de jardinerie (délitage en `2–3 an
 
 ## 3. Palissage pro sous abri : fil de fer, crochets bobines & *layering*
 
-Sous tunnel, un rang de tomates indéterminées conduit sur `6–7` mois forme des tiges de **`4 à 6 m`** et pèse **`8 à 12 kg/ml`** (`100 à 150 kg` par rang de `12 m` ! — bien au-delà d'un simple tuteur de plein air, [Ch. 6.2](/cours/tuteurage-taille-irrigation)).
+Sous tunnel, un rang de tomates indéterminées conduit sur `6–7` mois forme des tiges de **`4 à 6 m`** et pèse en pleine charge (feuillage + fruits sur pied) **`15 à 25 kg/ml`** (`180 à 300 kg` par rang de `12 m` ! — bien au-delà d'un simple tuteur de plein air, [Ch. 6.2](/cours/tuteurage-taille-irrigation)).
 
 ### Tendre les fils de fer sans plier la serre
 
@@ -74,7 +74,7 @@ Sous tunnel, un rang de tomates indéterminées conduit sur `6–7` mois forme d
 
 1. **Installation** : suspendez au fil un **crochet métallique à bobine (`10–15 m` de ficelle** polypropylène UV ou chanvre épais ; évitez le sisal fin qui pourrit avant septembre). Attachez la base au pied par un **clip tomate** sous une feuille robuste ou un piquet-épingle en terre (jamais un nœud serré !).
 2. **Conduite 1 ou 2 tiges** : conduisez sur **1 tige** tous les `35–40 cm` (ou **2 tiges en V** tous les `50–60 cm`), ébourgeonnez chaque semaine ([Ch. 10.1](/cours/maitrise-solanacees)) et enroulez l'apex dans le sens horaire (ou posez un clip tous les `30 cm`).
-3. **Effeuillage et descente (*layering*)** : dès que la tête approche le fil (`20 cm`), **effeuillez le bas de la tige** jusqu'au premier bouquet en récolte (laissez toujours **`12–15` feuilles actives** au sommet !), déroulez **`40–50 cm` de ficelle** et **décalez le crochet de `40–50 cm` latéralement**. La tige nue se couche en douceur au sol (idéalement sur supports bas ou paillis sec), toujours dans le même sens, puis tourne autour d'un arceau-guide en bout de rang : rendement de **`8 à 12 kg/pied`** sur `6–7` mois !
+3. **Effeuillage et descente (*layering*)** : dès que la tête approche le fil (`20 cm`), **effeuillez le bas de la tige** jusqu'au premier bouquet en récolte (laissez toujours **`12–15` feuilles actives** au sommet !), déroulez **`40–50 cm` de ficelle** et **décalez le crochet de `40–50 cm` latéralement**. La tige nue se couche en douceur au sol (idéalement sur supports bas ou paillis sec), toujours dans le même sens, puis tourne autour d'un arceau-guide en bout de rang : rendement cumulé de **`8 à 12 kg/pied`** sur `6–7` mois !
 4. **Concombres palissés** : supprimez fleurs et gourmands sur les **`40` premiers centimètres**, puis montez au fil et conduisez en **parapluie** (`2` rameaux latéraux descendants) ou par descente douce.
 
 :::terrain Le rituel hebdomadaire du vendredi matin (`20 min` pour `60` pieds)
@@ -93,13 +93,13 @@ Gardez les standards ergonomiques de **planches de `80 cm`** et passe-pieds de `
 
 ### Enchaîner `3 à 4` séries/an sans casser la rotation
 
-Associez **1 culture d'été exigeante (`5–6` mois)** avec **`2 à 3` cultures courtes fraîches (`40–90 j`)**, et décalez les trois groupes de planches chaque année (`A → B → C → A`, soit `3 ans` de délai entre Solanacées) :
+Associez **1 culture d'été exigeante (`4–5` mois)** avec **`2 à 3` cultures courtes fraîches (`35–90 j`)** sur un cycle exact de `12 mois`, et décalez les trois groupes de planches chaque année (`A → B → C → A`, soit `3 ans` de délai entre Solanacées) :
 
-| Planche *(rotation annuelle)* | Série 1 — Hiver *(oct–fév)* | Série 2 — Primeur *(fév–avr)* | Série 3 — Été *(avr/mai–sept/oct)* | Série 4 — Automne/hiver *(oct–fév)* |
+| Planche *(rotation annuelle)* | Série 1 — Hiver *(nov–fév)* | Série 2 — Primeur *(fév–avr)* | Série 3 — Été *(avr/mai–août/sept)* | Série 4 — Automne rapide *(sept–nov)* |
 | --- | --- | --- | --- | --- |
-| **Planche A** *(Solanacées)* | **Épinard d'hiver** / **Mâche** *(voile P17)* | **Radis ronds** (`25–35 j`) ou **Navet primeur** (`50 j`) | **Tomates palissées** *(+ basilic/laitues en mai au pied)* | **Salades d'hiver** / **Claytone** |
-| **Planche B** *(Cucurbitacées)* | **Laitues d'hiver** / **Roquette** | **Carottes primeurs** ou **Mesclun asiatique** | **Concombres palissés** *(ou Melons / Courgettes)* | **Épinards** / **Mâche** / **Navets** |
-| **Planche C** *(Légumineuses & Racines)* | **Oignons blancs botte** / **Poireaux** | **Haricots verts précoces** *(fixation `N₂`, avr–juil)* | **Fenouil** / **Céleri** ou **Haricots tardifs** | **Engrais vert** *(seigle/avoine)* ou **Salades** |
+| **Planche A** *(Solanacées)* | **Épinard d'hiver** / **Mâche** *(voile P17)* | **Radis ronds** (`25–35 j`) ou **Navet primeur** (`50 j`) | **Tomates palissées** *(+ basilic/laitues en mai au pied)* | **Roquette** / **Laitues d'automne** / **Claytone** |
+| **Planche B** *(Cucurbitacées)* | **Laitues d'hiver** / **Claytone** | **Carottes primeurs** ou **Mesclun asiatique** | **Concombres palissés** *(ou Melons / Courgettes)* | **Épinards d'automne** / **Radis** / **Navets** |
+| **Planche C** *(Légumineuses & Racines)* | **Mâche** / **Oignons blancs d'hiver** *(semis sept.)* | **Pois mange-tout précoces** ou **Radis–Carottes** | **Haricots verts** *(fixation `N₂`, avr/mai–août)* | **Fenouil d'automne** ou **Engrais vert** *(seigle/avoine)* |
 
 ### Lessivage des sels & solarisation raisonnée : garder un sol vivant
 
@@ -108,10 +108,10 @@ Associez **1 culture d'été exigeante (`5–6` mois)** avec **`2 à 3` cultures
 3. **Réensemencement biologique immédiat** : la solarisation épargne des bactéries sporulantes (*Bacillus*) mais **appauvrit mycorhizes et vers de surface**. Limitez-la au strict nécessaire (au plus tous les `4–5` ans) et relancez aussitôt la vie du sol par un **compost mûr vivant**, un paillis organique et un engrais vert d'automne !
 
 :::retenir Les 5 clés d'une serre tunnel durable et productive 12 mois sur 12
-1. **Implantation & cadre légal** : hors poches de gel et ombres d'hiver (`25–30 m` au sud d'un arbre de `10 m`), pignon face au vent dominant ; **dispense `≤ 1,80 m`**, **DP `1,80–4 m` (`≤ 2 000 m²`)**, vérifier le PLU.
+1. **Implantation & cadre légal** : hors poches de gel et ombres d'hiver (`25–30 m` au sud d'un arbre de `10 m`), pignon face au vent dominant ; **dispense `≤ 1,80 m` ou `≤ 5 m²`**, **DP `1,80–4 m` (`> 5` à `≤ 2 000 m²`)**, vérifier le PLU.
 2. **Ancrage & film EVA `200 µm`** : croix de contreventement aux coins, **tranchée `40×40 cm`** (ou vrilles hélicoïdales + clips si ouvrants latéraux), film **EVA `200 µm` diffusant** (`6–8 ans`), **face anti-goutte intérieure** et mousse blanche sur arceaux.
 3. **Pose à `15–22 °C` & entretien** : jamais à `3 °C` (battement estival) ni `35 °C` (arrachement au gel) ; ouvrants à manivelle dès `8–10 m`, réparations double face au **ruban EVA anti-UV** et filets grêle/ombrage à l'extérieur.
-4. **Palissage pro & *layering*** : fils `Ø 3 mm` sur barres de culture (ancrés indépendamment contre `8–12 kg/ml`), **crochets bobines** et **descente par couchage** (`40–50 cm`) pour `8–12 kg/pied`.
+4. **Palissage pro & *layering*** : fils `Ø 3 mm` sur barres de culture (ancrés indépendamment contre `15–25 kg/ml`), **crochets bobines** et **descente par couchage** (`40–50 cm`) pour `8–12 kg/pied` cumulés.
 5. **Rotations `3–4` séries/an & sol sain** : alternez Solanacées, Cucurbitacées et Légumineuses/Racines sur planches de `80 cm`, lessivez **`100–150 L/m²`** l'hiver et réservez la **solarisation humide (`4–6 sem.`)** aux impasses suivies de réensemencement biologique.
 :::
 

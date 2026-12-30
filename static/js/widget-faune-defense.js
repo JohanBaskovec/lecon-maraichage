@@ -68,10 +68,10 @@ if (host) {
       label: "Volailles disparues la nuit sous un grillage creusé/déchiré (plumes coupées net) OU tuées sur place avec fente de 5 cm et œufs volés",
       species: "Renard roux (grillage creusé/déchiré, proies emportées) ou Fouine (fente de 4–5 cm, tuerie sur place, œufs volés)",
       priority: "Critique (sécurité basse-cour)",
-      legalPro: "Renard et fouine peuvent être classés ESOD groupe 2 selon les départements, mais leur piégeage est strictement réservé aux piégeurs agréés avec déclaration en mairie et relève matinale < 2 h après le lever du soleil. Interdiction de capturer pour relâcher ailleurs !",
-      legalPerso: "Même en département ESOD, un particulier non agréé n'a PAS le droit de poser une cage-piège ni un collet dehors ! Sécurisez physiquement le poulailler et le parcours.",
+      legalPro: "Renard et fouine peuvent être classés ESOD groupe 2 selon les départements : collets et pièges tuants sont strictement réservés aux piégeurs agréés avec déclaration en mairie (les boîtes-pièges de cat. 1 hors bâtiments exigent aussi déclaration en mairie et relève < 2 h après le lever du soleil). Interdiction de capturer pour relâcher ailleurs !",
+      legalPerso: "Même en département ESOD, un particulier non agréé n'a PAS le droit de poser un collet ou piège tuant (et une boîte-piège cat. 1 hors bâtiments exige une déclaration préalable en mairie et ne peut jamais servir à déplacer/relâcher l'animal). Sécurisez physiquement le poulailler et le parcours.",
       parade: "Poulailler clos en dur verrouillé chaque soir (trappe automatique vérifiée, zéro ouverture > 3 cm sous toiture contre la fouine). Parcours en grillage soudé rigide (fil ≥ 1,4–1,6 mm, maille ≤ 25×25 mm, hauteur 1,80 m) enterré sur 40 cm ou rabattu en L de 50 cm au sol vers l'extérieur + 2 fils électriques extérieurs à 15 et 35 cm.",
-      avoid: "Éviter le grillage hexagonal fin « à poules » (déchiré aux dents par un renard en 2 minutes), les pièges illégaux sans agrément, les poisons et la destruction de blaireaux ou rapaces protégés.",
+      avoid: "Éviter le grillage hexagonal fin « à poules » (déchiré aux dents par un renard en 2 minutes), les pièges illégaux sans agrément ni déclaration, les poisons et la destruction illégale de blaireaux (gibier) ou de rapaces (strictement protégés).",
       cls: "is-warn",
     },
   };

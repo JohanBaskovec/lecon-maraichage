@@ -55,7 +55,7 @@ if (host) {
     },
     radis: {
       label: "Radis rond / Navet",
-      seeder: "Jang JP-1 · rouleau F-24 ou MJ-24 (ou Six-Row pour radis très denses) · espacement 2,5–4 cm (radis) / 5–7 cm (navet) · prof. 1–1,5 cm",
+      seeder: "Jang JP-1 · rouleau F-24 ou MJ-24 (radis) / X-24, XY-24 ou Y-24 (navet) · espacement 2,5–4 cm (radis) / 5–7 cm (navet) · prof. 1–1,5 cm",
       calibrate: "Cible sur 1 m de table : 25–35 graines (radis) ou 15–20 graines (navet).",
       wheelConfig: "Double roue à la levée ou roue simple avec lame oscillante 125 mm ; cycle court (25–40 j) très sensible à un bon faux-semis.",
     },
@@ -156,12 +156,12 @@ if (host) {
       const price = state.mode === "neuf" ? t.costNew : t.costShared;
       const checked = state.selected[t.id] ? "checked" : "";
       return `
-        <label style="display:flex;align-items:flex-start;gap:0.55rem;padding:0.55rem 0.7rem;border:1px solid var(--border, #d8d2c5);border-radius:8px;background:var(--surface, #fffdf9);cursor:pointer;">
+        <label style="display:flex;align-items:flex-start;gap:0.55rem;padding:0.55rem 0.7rem;border:1px solid var(--rule);border-radius:8px;background:var(--paper);cursor:pointer;">
           <input type="checkbox" data-tool="${t.id}" ${checked} style="margin-top:0.2rem;" />
           <span style="font-size:0.9rem;line-height:1.35;">
             <strong>${escapeHtml(t.label)}</strong>
-            <span style="color:var(--muted, #5c6257);"> — ~${price} €</span><br />
-            <small style="color:var(--muted, #5c6257);">${escapeHtml(t.note)}</small>
+            <span style="color:var(--ink-muted);"> — ~${price} €</span><br />
+            <small style="color:var(--ink-muted);">${escapeHtml(t.note)}</small>
           </span>
         </label>
       `;
@@ -194,10 +194,11 @@ if (host) {
   function renderBudgetResults() {
     const picked = TOOLS.filter((t) => state.selected[t.id]);
     const totalCost = picked.reduce((acc, t) => acc + (state.mode === "neuf" ? t.costNew : t.costShared), 0);
-    // Mild diminishing/scaling factor so estimates stay realistic across 100-4000 m²
+    // Smooth, monotonic diminishing marginal savings above 1 500 m²
     const scale = state.areaM2 / 100;
+    const effectiveScale = scale <= 15 ? scale : 15 + (scale - 15) * 0.8;
     const hoursSaved = Math.round(
-      picked.reduce((acc, t) => acc + t.hoursPer100m2 * scale * (state.areaM2 > 1500 ? 0.85 : 1), 0)
+      picked.reduce((acc, t) => acc + t.hoursPer100m2 * effectiveScale, 0)
     );
     const annualValue = hoursSaved * state.hourlyVal;
     const roiSeasons = annualValue > 0 ? +(totalCost / annualValue).toFixed(1) : 0;
@@ -214,7 +215,7 @@ if (host) {
       diagClass = "is-warn";
       diagTitle = "Suréquipement probable sous 250 m²";
       diagText = "Sous 250 m², une bâche d'ensilage 150 µm + un bon sarcloir oscillant ou une houe maraîchère simple suffisent déjà largement. Pour un semoir Jang JP-1 ou un pyrodésherbeur, privilégiez l'achat partagé entre voisins/CUMA !";
-    } else if (roiSeasons <= 2.2) {
+    } else if (roiSeasons <= 2.0) {
       diagClass = "is-ok";
       diagTitle = "Investissement très vite amorti (≤ 2 saisons !)";
       diagText = `Sur ${state.areaM2} m² en planches standardisées (75–80 cm), cette panoplie économise environ ${hoursSaved} h de tâches répétitives par saison sans jamais compacter le sol vivant — et dure 10 à 25 ans avec un entretien simple.`;

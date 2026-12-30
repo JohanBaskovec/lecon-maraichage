@@ -43,7 +43,7 @@ Référence mondiale du micro-maraîchage (distribué en Europe notamment via *T
 | Culture | Rouleau Jang typique | Espacement visé sur le rang | Profondeur | Rangs / planche `75–80 cm` |
 | --- | --- | --- | --- | --- |
 | **Carotte (graine nue)** | **`X-24`** ou **`XY-24`** | `1,5–2,5 cm` (`40–65` graines/m) | `0,5–1 cm` | `4–5` rangs |
-| **Radis rond / Navet** | **`F-24`** ou **`MJ-24`** | `2,5–4 cm` (radis) / `5–7 cm` (navet) | `1–1,5 cm` | `5–6` (radis) / `4` (navet) |
+| **Radis rond / Navet** | **`F-24`** / **`MJ-24`** (radis) · **`X-24`** / **`XY-24`** / **`Y-24`** (navet) | `2,5–4 cm` (radis) / `5–7 cm` (navet) | `1–1,5 cm` | `5–6` (radis) / `4` (navet) |
 | **Épinard** | **`MJ-12`** ou **`LJ-12`** | `3–5 cm` (pousses) / `7–10 cm` (pieds) | `1,5–2 cm` | `4–5` rangs |
 | **Betterave / Blette** | **`LJ-12`** ou **`MJ-12`** | `8–12 cm` (betterave) / `20–25 cm` (blette) | `1,5–2 cm` | `3–4` rangs |
 | **Haricot nain / Pois** | **`BL-6`** ou **`L-6`** | `5–8 cm` | `3–4 cm` | `2–3` rangs |
@@ -80,7 +80,7 @@ Sur les cultures à levée lente (**carotte** `12–18 j`, **panais** `18–25 j
 
 - **Principe biologique** : porter une jeune plantule dicotylédone (stade cotylédons–2 feuilles) à **`70–80 °C` pendant `0,1–0,5 s`** (marche à `2,5–4 km/h`) dilate l'eau intracellulaire, dénature les protéines et **éclate les parois et membranes cellulaires**. La plantule se dessèche et meurt en `24–48 h`. **Carboniser ou noircir la plante est une erreur** : vous gaspillez 3 à 5 fois plus de gaz et chauffez inutilement la microfaune de surface (un passage correct n'élève le sol que de `2–4 °C` sur le premier millimètre).
 - **Test de l'empreinte de pouce** : 10 secondes après passage, pincez une feuille traitée entre pouce et index :
-  - **Empreinte vert foncé mate et luisante** = **réglage parfait** (cellules éclatées) ;
+  - **Empreinte vert foncé luisante (humide)** = **réglage parfait** (cellules éclatées) ;
   - **Feuille ferme vert clair** = passage trop rapide ;
   - **Feuille brune ou noircie** = beaucoup trop lent !
 
@@ -120,7 +120,7 @@ En inter-culture estivale, la **bâche d'ensilage agricole bicouche `150 µm` (n
 
 ### Amortissement dès `250–400 m²` et leviers collectifs
 
-Sur **`400 m²`** de planches permanentes conduites en 2–3 rotations par an, le noyau de départ (**bâches `150 µm` + houe maraîchère + râteau-rayonneur + grelinette large**, `900–1 300 €` neuf ou `550–750 €` mutualisé) libère **`60 à 110 heures` par saison** : à `15 €/h`, l'ensemble s'amortit en **1 à 2 saisons** pour une durée de vie de `10 à 25 ans` !
+Sur **`500 m²`** de planches permanentes conduites en 2–3 rotations par an, le noyau de départ (**bâches `150 µm` + houe maraîchère + râteau-rayonneur + grelinette large**, `900–1 300 €` neuf ou `550–750 €` mutualisé) libère **`60 à 110 heures` par saison** : à `15 €/h`, l'ensemble s'amortit en **1 à 2 saisons** pour une durée de vie de `10 à 25 ans` !
 
 1. **Échelonnez vos achats** : bâches `150 µm` + houe maraîchère (an 1), râteau-rayonneur, puis semoir JP-1 et pyrodésherbeur une fois vos planches et séries stabilisées ([Ch. 24.2](/cours/plan-culture-annuel-series)).
 2. **Partagez en voisinage ou CUMA** : un JP-1 ne sert que `30–60 min`/semaine ; acheté à trois voisins ou en **CUMA** ([Ch. 36.2](/cours/vie-collective-ecolieux-gouvernance-partage)), son coût tombe autour de `220 €/pers.`.

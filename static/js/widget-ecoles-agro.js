@@ -143,7 +143,7 @@ if (host) {
         primary: "Hydroponie douce (ou micropousses sur substrat)",
         secondary: "Bacs vivants Bio-intensif sur balcon",
         advice:
-          "Sans sol disponible, les bacs profonds de terreau vivant (chap. 14.3) et les micropousses sur substrat (chap. 14.4) offrent bien plus de résilience qu'une hydroponie 100 % dépendante d'une pompe électrique.",
+          "Sans sol disponible, les bacs profonds de terreau vivant (chap. 8.4) et les micropousses sur substrat (chap. 13.5) offrent bien plus de résilience qu'une hydroponie 100 % dépendante d'une pompe électrique.",
       };
     }
     if (state.surface === "domaine" || state.goal === "regeneration") {

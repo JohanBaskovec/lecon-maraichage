@@ -78,7 +78,7 @@ if (host) {
 
     // Winter dry matter (MS) & hay tonnage (85 % MS + ~10 % rack refusal)
     const dailyMsKg = ruminantUgb * 13.0 + s.donkeys * 4.3;
-    const dailyHayKg = ruminantUgb * 16.8 + s.donkeys * 5.0;
+    const dailyHayKg = ruminantUgb * 16.8 + s.donkeys * 5.56;
     const totalMsKg = Math.round(dailyMsKg * s.winterDays);
     const totalHayKg = Math.round(dailyHayKg * s.winterDays);
     const totalHayTons = totalHayKg / 1000;

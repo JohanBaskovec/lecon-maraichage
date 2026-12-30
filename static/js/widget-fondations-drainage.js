@@ -130,7 +130,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Plots béton (grille ${cols} × ${rows} · +20 cm hors sol)</span>
           <strong class="calc-kpi-val">${count} plots · ${volTotalM3} m³</strong>
-          <small>≈ ${volTotalL} L (+10 % marge) ≈ ${bags35} sacs de 35 kg · entraxe ${stepL} × ${stepW} m</small>
+          <small>≈ ${volTotalL} L (+10 % marge) ≈ ${bags35} sacs de 35 kg (béton prêt à l'emploi) · entraxe ${stepL} × ${stepW} m</small>
         </div>`;
     }
 
@@ -163,7 +163,7 @@ if (host) {
     return `
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Diagonale exacte d'équerrage (${L} × ${W} m)</span>
+          <span class="calc-kpi-label">Diagonale exacte d'équerrage (${L.toFixed(1).replace(".", ",")} × ${W.toFixed(1).replace(".", ",")} m)</span>
           <strong class="calc-kpi-val">${diagM.toFixed(3).replace(".", ",")} m</strong>
           <small>${diagMm.toLocaleString("fr-FR")} mm · Surface ${(L * W).toFixed(1).replace(".", ",")} m² · Chaises à +1,2 m hors emprise</small>
         </div>
@@ -238,15 +238,15 @@ if (host) {
     }
 
     if (state.trenchDepthM > 1.3) {
-      errors.push(`⛔ DANGER MORTEL D'ÉBOULEMENT (${state.trenchDepthM.toFixed(2).replace(".", ",")} m > 1,30 m) : 1 m³ de terre pèse 1,6 à 2 tonnes ! Descente INTERDITE sans blindage étayé ou talutage large ≥ 45° + déblais reculés à ≥ 50 cm du bord.`);
+      errors.push(`⛔ DANGER MORTEL D'ÉBOULEMENT (${state.trenchDepthM.toFixed(2).replace(".", ",")} m > 1,30 m) : 1 m³ de terre pèse 1,6 à 2 tonnes ! Descente INTERDITE sans blindage étayé ou talutage large ≤ 45° (≤ 33° / 1:1,5 en sol meuble ou humide) + déblais reculés à ≥ 50 cm du bord.`);
     } else if (state.trenchDepthM >= 1.0) {
-      okPoints.push(`⚠ Tranchée de ${state.trenchDepthM.toFixed(2).replace(".", ",")} m : en sol sableux, remblayé ou détrempé, talutez ou blindez dès 1,00 m et gardez les déblais à ≥ 50 cm du bord.`);
+      okPoints.push(`⚠ Tranchée de ${state.trenchDepthM.toFixed(2).replace(".", ",")} m : en sol sableux, remblayé ou détrempé, talutez (≤ 33–45°) ou blindez dès 1,00 m et gardez les déblais à ≥ 50 cm du bord.`);
     } else {
       okPoints.push(`✓ Profondeur modérée (${state.trenchDepthM.toFixed(2).replace(".", ",")} m) : déposez tout de même les déblais à ≥ 40–50 cm du bord de fouille.`);
     }
 
     if (state.wallType === "ancien") {
-      errors.push("⚠ VIGILANCE BÂTI ANCIEN EN PIERRE : NE JAMAIS creuser au pied ni sous la base du mur (risque de déchaussement et d'effondrement) ! Décalez la tranchée de 1,00 à 1,50 m du mur et ne posez aucun film étanche/bitume contre la pierre à la chaux.");
+      okPoints.push("⚠ VIGILANCE BÂTI ANCIEN EN PIERRE : NE JAMAIS creuser au pied ni sous la base du mur (risque de déchaussement et d'effondrement) ! Décalez impérativement la tranchée de 1,00 à 1,50 m du mur et ne posez aucun film étanche/bitume contre la pierre à la chaux.");
     } else {
       okPoints.push("✓ Bâti neuf béton : fil d'eau du drain au niveau (jamais plus bas) de la sous-face de semelle, décalé de 1,5–2 m si sol RGA fort.");
     }
@@ -267,8 +267,8 @@ if (host) {
 
     if (state.slopePct < 1.0) {
       errors.push(`✗ Pente insuffisante (${state.slopePct.toFixed(1).replace(".", ",")} %) : risque de stagnation et d'envasement. Réglez la cunette étanche entre 1 % et 2 % (1 à 2 cm/m).`);
-    } else if (state.slopePct > 2.5) {
-      okPoints.push(`⚠ Pente forte (${state.slopePct.toFixed(1).replace(".", ",")} %) : privilégiez 1 à 2 % sur cunette étanche et prévoyez des regards de visite aux angles + exutoire gravitaire séparé des gouttières.`);
+    } else if (state.slopePct > 2.0) {
+      okPoints.push(`⚠ Pente forte (${state.slopePct.toFixed(1).replace(".", ",")} % > 2 %) : privilégiez 1 à 2 % sur cunette étanche et prévoyez des regards de visite aux angles + exutoire gravitaire séparé des gouttières.`);
     } else {
       okPoints.push(`✓ Cunette étanche à ${state.slopePct.toFixed(1).replace(".", ",")} % (plage idéale 1–2 %) + regards aux angles + exutoire libre avec grille anti-rongeurs (gouttières séparées !).`);
     }

@@ -19,7 +19,7 @@ if (host) {
         "Anti-rongeurs : ciboulette, ail perpétuel et narcisses autour de la couronne",
         "Couvre-sol & lisière : fraisiers des bois + groseillier/cassissier côté clairière sud-est",
       ],
-      note: "Rappel génétique : un pépin ne reproduit pas la variété du fruit mais donne un porte-greffe franc robuste à greffer à 1–2 ans (chap. 16.5).",
+      note: "Rappel génétique : un pépin ne reproduit pas la variété du fruit mais donne un porte-greffe franc robuste à greffer à 1–2 ans (chap. 16.6).",
       warn: false,
     },
     prunier_cerisier: {

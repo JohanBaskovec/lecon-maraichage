@@ -215,29 +215,42 @@ if (host) {
     let meshSub = `2,40 m × ${fmt(netLen)} m sur arceaux hauts`;
     let pestPlan = "";
 
-    if (state.pest === "altises" || c.forceFineMesh) {
+    if (state.pest === "altises") {
       meshVal = "0,4–0,6 mm";
       meshSub = `Maille fine anti-altises · 2,40 m × ${fmt(netLen)} m`;
       pestPlan =
         "Altises (Phyllotreta) : elles traversent le 0,8 mm ! Posez une maille ultra-fine 0,4–0,6 mm hermétique dès le semis/repiquage + bassinages matinaux légers (fraîcheur de surface). Sur arceaux hauts (80–100 cm) contre la surchauffe estivale.";
-      if (c.colleretteHelpful && state.pest === "mouche") {
-        pestPlan += " Ajoutez une collerette de collet (Ø 12–15 cm).";
-      }
     } else if (state.pest === "mouche") {
-      meshVal = "0,8 mm + Collerette";
-      meshSub = `Disque Ø 12–15 cm au collet + filet 2,40 × ${fmt(netLen)} m`;
+      meshVal = c.forceFineMesh ? "0,4–0,6 mm + Collerette" : "0,8 mm + Collerette";
+      meshSub = c.forceFineMesh
+        ? `Maille fine anti-altises (culture très sensible) + disque collet · 2,40 × ${fmt(netLen)} m`
+        : `Disque Ø 12–15 cm au collet + filet 2,40 × ${fmt(netLen)} m`;
       pestPlan =
-        "Mouche du chou (Delia radicum) : posez dès le repiquage une collerette de collet fendue (Ø 12–15 cm en carton épais, géotextile ou caoutchouc plaquée à plat autour de la tige) ET/OU un filet 0,8 mm bien lesté au sol.";
+        "Mouche du chou (Delia radicum) : posez dès le repiquage une collerette de collet fendue (Ø 12–15 cm en carton épais, géotextile ou caoutchouc plaquée à plat autour de la tige) ET/OU un filet bien lesté au sol.";
+      if (c.forceFineMesh) {
+        pestPlan +=
+          " Culture très sensible aux altises : optez d'emblée pour la maille fine 0,4–0,6 mm qui bloque à la fois la mouche du chou et les altises.";
+      }
     } else if (state.pest === "pierides") {
-      meshVal = "0,8 mm (+ Btk secours)";
-      meshSub = `2,40 m × ${fmt(netLen)} m · 100 % anti-papillons`;
+      meshVal = c.forceFineMesh ? "0,4–0,6 mm (+ Btk secours)" : "0,8 mm (+ Btk secours)";
+      meshSub = c.forceFineMesh
+        ? `Maille fine polyvalente (piérides + altises) · 2,40 × ${fmt(netLen)} m`
+        : `2,40 m × ${fmt(netLen)} m · 100 % anti-papillons`;
       pestPlan =
-        "Piérides & noctuelle : le filet 0,8 mm sur arceaux fermés bloque 100 % des pontes. En cas de brèche ou hors filet : inspectez le revers des feuilles chaque semaine et pulvérisez Bacillus thuringiensis (Btk) le SOIR (sensible aux UV) sur jeunes chenilles L1–L2.";
+        "Piérides & noctuelle : le filet sur arceaux fermés bloque 100 % des pontes. En cas de brèche ou hors filet : inspectez le revers des feuilles chaque semaine et pulvérisez Bacillus thuringiensis (Btk) le SOIR (sensible aux UV) sur jeunes chenilles L1–L2.";
+      if (c.forceFineMesh) {
+        pestPlan +=
+          " Culture très attractive pour les altises : préférez directement la maille 0,4–0,6 mm plutôt que 0,8 mm.";
+      }
     } else {
-      meshVal = "Pont vert + Auxiliaires";
+      meshVal = c.forceFineMesh ? "Pont vert + Auxiliaires (0,4–0,6 mm altises)" : "Pont vert + Auxiliaires";
       meshSub = `Aleurodes passent sous 0,4 mm !`;
       pestPlan =
         "Pucerons cendrés & aleurodes : les aleurodes franchissent même la maille 0,4 mm ! Stratégie pro : rompez le pont vert au printemps (arrachez les vieux choux hivernés avant d'implanter les nouvelles séries loin d'eux), évitez l'excès d'azote, implantez des bandes fleuries (syrphes, coccinelles, Diaeretiella) et utilisez le jet d'eau/savon noir le soir sur foyer de pucerons localisé.";
+      if (c.forceFineMesh) {
+        pestPlan +=
+          " Attention : si vous protégez aussi contre les altises avec un filet 0,4–0,6 mm, vérifiez l'absence d'aleurodes piégés dessous (ils passent la maille alors que leurs prédateurs restent dehors).";
+      }
     }
 
     // 3. Hernie & Bore audit

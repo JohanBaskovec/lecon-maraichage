@@ -195,7 +195,7 @@ export function formatGardenLogsCsv(logs, cropMap = {}) {
 }
 
 /**
- * Rainwater harvesting & summer autonomy sizing helper (Ch. 10.3).
+ * Rainwater harvesting & summer autonomy sizing helper (Ch. 20.2).
  * `roofAreaM2` is the projected horizontal roof footprint (surface projetée au sol).
  * Yield coefficient defaults to 0.85 for pitched tile/metal roofs.
  */
@@ -265,7 +265,7 @@ export function computeRainwaterTank({
 }
 
 /**
- * Lactofermentation salt calculator (Ch. 10.4).
+ * Lactofermentation salt calculator (Ch. 27.1).
  * - mode "dry": 2% of vegetable weight in grams (20 g / kg)
  * - mode "brine": 4% of potable water volume in grams (40 g / L, yielding ~2% at equilibrium with vegetables; pro method: 2% of total vegetables + water mass)
  */
@@ -290,8 +290,8 @@ export function computeBrineSalt(mode, amount) {
 }
 
 /**
- * Balcony / terrace planter box volume, wet load (kg/m²), and 50/30/20 living substrate calculator (Ch. 14.3).
- * No clay-ball drainage layer (perched water table physics — Ch. 9.3 & 14.3): perforated bottom + geotextile only.
+ * Balcony / terrace planter box volume, wet load (kg/m²), and 50/30/20 living substrate calculator (Ch. 8.4).
+ * No clay-ball drainage layer (perched water table physics — Ch. 15.1 & 8.4): perforated bottom + geotextile only.
  */
 export function computeBalconyBox({
   lengthCm = 100,
@@ -336,7 +336,7 @@ export function computeBalconyBox({
 }
 
 /**
- * Technical drip (T-Tape) & micro-sprinkler hydraulic runtime calculator (Ch. 16.2).
+ * Technical drip (T-Tape) & micro-sprinkler hydraulic runtime calculator (Ch. 24.4).
  * Reference crop coefficient Kc = 1.0 (full canopy; seedbeds under micro-sprinklers typically need Kc ≈ 0.5).
  * Under full canopy, organic mulch reduces total ETc by ~20% (FAO-56 dual-Kc model).
  */
@@ -399,7 +399,7 @@ export function computeIrrigationMinutes({
 }
 
 /**
- * Organic NPK balance helper (g/m², where 10 g/m² = 100 kg/ha) (Ch. 16.4).
+ * Organic NPK balance helper (g/m², where 10 g/m² = 100 kg/ha) (Ch. 24.5).
  * Mature compost ITAB/COMIFER Year-1 available estimates (~10-12% N mineralization):
  *   0.8 g N/kg, 2.5 g P₂O₅/kg available, 6.0 g K₂O/kg.
  * Horn/feather meal (~13% N, ~75-80% Year-1 availability): 0.10 g N/g.

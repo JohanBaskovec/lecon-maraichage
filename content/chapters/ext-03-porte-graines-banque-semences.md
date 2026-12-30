@@ -20,7 +20,7 @@ Deux verrous physiologiques commandent la réussite :
 | **Betterave** (*Beta vulgaris*) | `2–7 °C` · `8–12 sem.` | `−3 à −5 °C` | Arrachage + **sable frais (`1–4 °C`)** |
 | **Navet** (*Brassica rapa*) | `1–6 °C` · `6–8 sem.` | `−5 à −8 °C` | Arrachage + **sable frais** (ou en place climat doux) |
 | **Céleri-rave** (*Apium graveolens*) | `2–8 °C` · `6–10 sem.` | `−2 à −3 °C` | Arrachage + **jauge sable hors gel (`1–3 °C`)** |
-| **Oignon** (*Allium cepa*) | `2–8 °C` · `8–12 sem.` | `−5 à −8 °C` | Stockage **au sec en clayette (`1–5 °C`, `65 % HR`)** |
+| **Oignon** (*Allium cepa*) | `5–12 °C` *(opt. `8–10 °C`)* · `6–10 sem.` | `−5 à −8 °C` | Stockage **au sec en clayette (`1–5 °C`, `65 % HR`)** *(vernalisation fin d'hiver/replantation)* |
 | **Poireau** (*Allium ampeloprasum*) | `1–7 °C` · `8–10 sem.` | `−12 à −15 °C` | **En place** ou regroupé en bloc |
 | **Chou pommé** (*Brassica oleracea*) | `1–7 °C` · `8–12 sem.` | `−6 à −10 °C` | **En place** (climat doux) ou **jauge inclinée** abritée |
 
@@ -32,7 +32,7 @@ Hiverner ses porte-graines opère une **double sélection** : morphologique à l
 
 ### Racines gélives : carotte, betterave, navet et céleri-rave (sable frais `1–4 °C`)
 
-Hors littoral sans gel, laisser ces racines en terre les expose au gel du collet et aux **campagnols** ([Ch. 10.2](/cours/maitrise-racines-alliacees)). Voici le protocole qui assure `85–95 %` de reprise :
+Hors littoral sans gel, laisser ces racines en terre les expose au gel du collet et aux **campagnols** ([Ch. 19.6](/cours/faune-sauvage-defense-cultures)). Voici le protocole qui assure `85–95 %` de reprise :
 
 1. **Arrachage avant gel (`< −3 °C`, fin octobre–novembre)** : soulevez à la fourche-bêche par journée sèche, sans jamais piquer ni écorcher l'épiderme (toute blessure favorise *Sclerotinia* et la pourriture molle *Pectobacterium*).
 2. **Tri strict** : écartez tout sujet monté en année 1, fourchu, fendu, malade ou hors-type. Privilégiez des racines **moyennes à belles, très conformes** (les sujets géants se fendent et pourrissent plus vite).
@@ -46,7 +46,7 @@ Hors littoral sans gel, laisser ces racines en terre les expose au gel du collet
 
 ### Poireau, oignon et chou : hivernage en place, au sec ou en jauge abritée
 
-- **Oignon** : un bulbe **pourrit dans le sable humide** ! Après séchage estival jusqu'à fermeture du collet, conservez vos meilleurs bulbes **au sec** sur clayettes fraîches (**`1–5 °C`, `65–70 % HR`**), puis replantez en **février–mars** (`30 × 50 cm`), pointe tout juste affleurante.
+- **Oignon** : un bulbe **pourrit dans le sable humide** ! Après séchage estival jusqu'à fermeture du collet, conservez vos meilleurs bulbes **au sec** sur clayettes fraîches (**`1–5 °C`, `65–70 % HR`** : garde sans pourriture ni germination prématurée), puis replantez en **février–mars** (`30 × 50 cm`), pointe tout juste affleurante (la vernalisation s'achève vers `5–12 °C` en fin d'hiver ou au champ).
 - **Poireau** : rustique à `−12 / −15 °C`, il hiverne **en place** ; regroupez les plus beaux fûts sains en bloc dense (`25 × 40 cm`) en automne ou fin d'hiver, feuillage raccourci d'un tiers.
 - **Chou (*Brassica oleracea*)** : en hiver doux (`> −6 °C`), hivernage en place sous paillis sec ou tunnel aéré. En climat froid (`< −8 °C`), arrachez avec la motte et mettez en **jauge inclinée** dans une tranchée de `25 cm`, **pommes penchées à `45°` vers le nord** (l'eau ne stagne jamais dans le cœur !), protégées de paille sèche et d'un châssis ventilé. En mars, replantez droit (`60 × 70 cm`) et incisez en **croix peu profonde (`2 cm`)** le sommet des pommes serrées pour libérer la hampe florale.
 
@@ -56,7 +56,7 @@ Entre novembre et juin, les pertes hivernales (pourriture, rongeurs, sujets non 
 
 ## 3. Tailles minimales de population, isolements et croisements sauvages
 
-Presque toutes les bisannuelles sont des **allogames strictes** (auto-incompatibilité chez les choux et navets, protandrie chez la carotte et l'oignon). Récolter sur `2` ou `3` pieds accumule les allèles récessifs défavorables et déclenche en deux générations une **dépression de consanguinité** (racines chétives, faible levée, stérilité — voir [génétique potagère et sélection paysanne](/cours/genetique-potagere-selection-paysanne)).
+Presque toutes les bisannuelles sont **fortement allogames** (auto-incompatibilité stricte chez les choux et navets, protandrie chez la carotte et l'oignon). Récolter sur `2` ou `3` pieds accumule les allèles récessifs défavorables et déclenche en deux générations une **dépression de consanguinité** (racines chétives, faible levée, stérilité — voir [génétique potagère et sélection paysanne](/cours/genetique-potagere-selection-paysanne)).
 
 - **Seuil familial minimal (`20–40` pieds)** : suffisant pour carotte (`30–40`), chou, oignon, poireau, navet et céleri-rave (`20–40`), en mélangeant équitablement les graines de tous les pieds et en échangeant un lot tous les `3–4` cycles.
 - **Seuil de conservation durable (`40–80` pieds, `80–100` pour la betterave anémophile)** : standard des micro-fermes semencières et des grainothèques de sauvegarde.
@@ -66,7 +66,7 @@ Presque toutes les bisannuelles sont des **allogames strictes** (auto-incompatib
 | **Carotte** (*Daucus carota*) | `30–40` / `60–80` | Insectes · **`800 m – 1,5 km`** | **Carotte sauvage (*Daucus carota*)** omniprésente ! |
 | **Betterave** (*Beta vulgaris*) | `40` / `80–100` | **Vent** · **`1,5 – 3 km`** | **Blette (poirée)**, betterave fourragère/sucrière |
 | **Choux** (*Brassica oleracea*) | `20–40` / `60–80` | Insectes · **`800 m – 1,5 km`** | **Tous les *B. oleracea*** (cabus, kale, brocoli, chou-fleur, Bruxelles) |
-| **Navet** (*Brassica rapa*) | `20–40` / `60–80` | Insectes · **`800 m – 1,5 km`** | Chou chinois (*pak choï*, *pe-tsaï*), navette sauvage |
+| **Navet** (*Brassica rapa*) | `20–40` / `60–80` | Insectes · **`800 m – 1,5 km`** | Chou chinois (*pak-choï*, *pe-tsaï*), navette sauvage |
 | **Oignon** (*Allium cepa*) | `20–40` / `50–80` | Insectes · **`500 m – 1 km`** | Échalote, tous les oignons (ne croise pas le poireau) |
 | **Poireau** (*Allium ampeloprasum*) | `20–40` / `50–80` | Insectes · **`500 m – 1 km`** | Poireau perpétuel, ail éléphant (ne croise pas l'oignon) |
 | **Céleri-rave** (*Apium graveolens*) | `20–30` / `40–60` | Insectes · **`500 m – 1 km`** | Céleri branche, céleri à couper, ache sauvage |
@@ -109,7 +109,7 @@ Formulée par **James F. Harrington** pour les **semences orthodoxes** (tous les
 
 Ces gains se **multiplient** (`2^((T_réf − T) / 5) × 2^(H_réf − H)`). Passer de `20 °C / 10 % H₂O` à **`5 °C / 6 % H₂O`** (`−15 °C` → `×8` ; `−4 %` → `×16`) fait passer concrètement un poireau ou un oignon de **`1–2 ans` à `8–12 ans`**, une carotte de **`3 ans` à `12–20 ans`**, et un chou ou une tomate à **`15–25 ans`** !
 
-> **Contrôle « Somme < 100 »** : `(T_°C × 1,8 + 32) + HR_% < 100`. Un placard à `22 °C / 60 % HR` score `131,6` (vieillissement rapide) ; un bocal frais à `10 °C / 30 % HR` score `80 < 100`.
+> **Contrôle « Somme < 100 »** : `(T °C × 1,8 + 32) + HR % < 100`. Un placard à `22 °C / 60 % HR` score `131,6` (vieillissement rapide) ; un bocal frais à `10 °C / 30 % HR` score `80 < 100`.
 
 ## 5. Congélation longue durée (`−18 °C`) et grainothèque vivante
 
@@ -129,11 +129,11 @@ Une banque utile reste **vivante et co-évolutive** avec votre climat :
 - **Grainothèque collective fiable** : variétés populations uniquement (pas de F1), effectif de porte-graines et isolement mentionnés sur chaque sachet, et répartition des bisannuelles entre jardiniers.
 
 :::retenir Les 5 clés des porte-graines bisannuels et de la banque de semences
-1. **Vernalisation** : sujets adultes soumis à **`0–8 °C` sur `6–12 semaines`**, sans coup de chaud `> 25–30 °C` qui dévernalise.
+1. **Vernalisation** : sujets adultes soumis à **`0–8 °C` sur `6–12 semaines`** (`5–12 °C` pour l'oignon), sans coup de chaud `> 25–30 °C` qui dévernalise.
 2. **Hivernage (`+30 %` de marge)** : carotte, betterave, navet, céleri-rave arrachés avant gel, **fanes taillées à `2–3 cm` sans blesser le cœur**, non lavés en **sable frais (`1–4 °C`)**, replantés en bloc en mars ; oignon **au sec (`1–5 °C`)** ; poireau en place ; chou en place ou en **jauge inclinée**.
 3. **Population & isolement** : **`20–40` porte-graines minimum** contre la consanguinité ; protection stricte contre la **carotte sauvage (*Daucus carota*)** (cage anti-insectes + mouches) et betterave × blette (`1,5–3 km`).
 4. **Silicagel (`5–7 % H₂O`) & Harrington** : séchage `5–10 jours` au silicagel orange (**ratio `1:1`**) ; chaque **`−5 °C`** ou **`−1 %` d'humidité** double la durée de vie.
-5. **Congélation `−18 °C` & grainothèque vivante** : uniquement sur graines **`< 7 % H₂O`**, flacon étanche, décongélation **fermé `12–24 h`**, séparation active/sauvegarde et tests de germination réguliers (régénération sous `75–80 %`).
+5. **Congélation `−18 °C` & grainothèque vivante** : uniquement sur graines **`< 7 % H₂O`**, flacon étanche, décongélation **flacon fermé (`12–24 h`)**, séparation active/sauvegarde et tests de germination réguliers (régénération sous `75–80 %`).
 :::
 
 ## Atelier pratique : calculateur porte-graines bisannuels, loi de Harrington & séchage silicagel

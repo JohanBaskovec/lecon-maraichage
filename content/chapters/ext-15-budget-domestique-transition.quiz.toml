@@ -34,12 +34,12 @@ kind = "choice"
 prompt = "En vitesse de croisière (An 3+), combien un grand potager + verger + bois de chauffage + transformation fait-il RÉELLEMENT économiser par an à un foyer (après intrants), et pour quel volume de travail ?"
 options = [
   "15 000 à 20 000 €/an pour 2 heures par semaine, ce qui remplace deux salaires",
-  "Environ 2 500 à 5 500 €/an nets d'intrants pour 400 à 700 h/an, sans supprimer les charges fixes monétaires",
+  "Environ 2 940 à 5 660 €/an nets d'intrants pour 420 à 730 h/an, sans supprimer les charges fixes monétaires",
   "Moins de 200 €/an, le potager coûtant toujours plus cher que le supermarché",
   "Exactement 100 % du budget du foyer, y compris taxe foncière, mutuelle et voiture"
 ]
 correct_index = 1
-explanation = "L'autoproduction structurée économise réellement 2 500 à 5 500 €/an (valorisation de 5 à 10 € net/h sur 400–700 h/an), mais ne paie ni la taxe foncière, ni la mutuelle, ni le véhicule rural, ni l'entretien du bâti."
+explanation = "L'autoproduction structurée économise réellement 2 940 à 5 660 €/an (valorisation de 5 à 10 € net/h sur 420–730 h/an), mais ne paie ni la taxe foncière, ni la mutuelle, ni le véhicule rural, ni l'entretien du bâti."
 
 [[questions]]
 id = "budg-q4"
@@ -72,7 +72,7 @@ id = "budg-q6"
 kind = "boolean"
 prompt = "Vrai ou Faux : Acheter une maison passoire thermique très peu chère à 35 minutes de tout bourg est presque toujours la stratégie la plus économique sur 5 ans."
 answer = false
-explanation = "Faux ! Entre la rénovation lourde (toiture, isolation, SPANC, chauffage) souvent sous-estimée ×2 et les trajets quotidiens (50 km/j ≈ 4 200–5 400 €/an en coût complet véhicule), une passoire isolée coûte fréquemment bien plus cher sur 5 ans qu'une maison saine proche d'un bourg."
+explanation = "Faux ! Entre la rénovation lourde (toiture, isolation, SPANC, chauffage) souvent sous-estimée ×2 et les trajets quotidiens (50 km/jour ouvré ≈ 12 000 km/an, soit 4 200–5 400 €/an en coût complet véhicule), une passoire isolée coûte fréquemment bien plus cher sur 5 ans qu'une maison saine proche d'un bourg."
 
 [[questions]]
 id = "budg-q7"

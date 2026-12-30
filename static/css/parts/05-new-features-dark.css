@@ -2499,8 +2499,8 @@ html[data-theme="dark"] .nav-dropdown-menu a[aria-current="page"] {
   gap: 0.45rem;
   margin: 0 0 0.75rem;
   padding: 0.7rem 0.9rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
+  background: var(--card);
+  border: 1px solid var(--rule);
   border-radius: var(--radius-md);
 }
 .pathway-label {
@@ -3765,7 +3765,7 @@ html[data-theme="dark"] .bac-crop-art img {
 
 .crop-card.is-toxic-card {
   border-color: #d97a73;
-  box-shadow: inset 0 4px 0 #a62b22, var(--shadow-card);
+  box-shadow: inset 0 4px 0 #a62b22, var(--shadow-soft);
 }
 
 [data-theme="dark"] .wild-edibility-pill.is-toxic {
@@ -3776,19 +3776,20 @@ html[data-theme="dark"] .bac-crop-art img {
 
 [data-theme="dark"] .crop-card.is-toxic-card {
   border-color: rgba(235, 114, 105, 0.6);
-  box-shadow: inset 0 4px 0 #d6453b, var(--shadow-card);
+  box-shadow: inset 0 4px 0 #d6453b, var(--shadow-soft);
 }
 
 .wild-safety-note {
   margin-top: 0.55rem;
   padding-top: 0.5rem;
-  border-top: 1px dashed var(--line);
+  border-top: 1px dashed var(--rule);
   font-size: 0.88rem;
   color: var(--ink-soft);
 }
 
 .wild-card.is-hash-highlight,
-.mush-card.is-hash-highlight {
+.mush-card.is-hash-highlight,
+.tree-card.is-hash-highlight {
   box-shadow: 0 0 0 3px var(--forest-border), var(--shadow-hover);
   border-color: var(--forest);
 }
@@ -4312,7 +4313,26 @@ html[data-theme="dark"] .vcard-art img {
   }
 }
 
+.muted {
+  color: var(--ink-soft);
+}
+
 html[data-theme="dark"] .log-entry-row,
 html[data-theme="dark"] .flashcard-stage {
-  background: var(--surface);
+  background: var(--card);
+}
+
+html[data-theme="dark"] .glossary-popover-badge.badge-kind-animal {
+  background: rgba(210, 108, 86, 0.24);
+  color: #f3b5a7;
+}
+
+html[data-theme="dark"] .glossary-popover-badge.badge-kind-mushroom {
+  background: rgba(182, 122, 34, 0.24);
+  color: #f3c882;
+}
+
+html[data-theme="dark"] .glossary-popover-badge.badge-kind-tree {
+  background: rgba(58, 122, 76, 0.26);
+  color: #9ed9ad;
 }

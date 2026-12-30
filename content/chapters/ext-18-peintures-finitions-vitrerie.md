@@ -4,7 +4,7 @@ Construire un poulailler, un bardage d'abri à bois, un châssis froid ou restau
 
 ## 1. La peinture suédoise (peinture à la farine cuite / *Falu Rödfärg*) : un bouclier bois à 2 €/L
 
-Née au XVIᵉ siècle autour des mines de Falun en Suède, la **peinture suédoise** (ou peinture à la farine cuite) reste la protection la plus économique et la plus durable qui existe pour les bardages, cabanons, clôtures et ruches en bois brut.
+Née au XVIᵉ siècle autour des mines de Falun en Suède, la **peinture suédoise** (ou peinture à la farine cuite) reste la protection la plus économique et la plus durable qui existe pour les bardages, cabanons, clôtures et l'extérieur des ruches en bois brut *(de préférence sans sulfate métallique sur les ruches)*.
 
 ### Chimie de l'émulsion : gel d'amidon, huile de lin, savon noir et sulfate de fer (`FeSO₄`)
 
@@ -26,21 +26,21 @@ Dans une grande marmite dédiée (`15–20 L`, hors usage alimentaire), respecte
 | **Huile de lin** (sans siccatif plomb) | **`800 mL–1 L`** (`≈ 850 g`) | Hydrofugation souple et perspirante. | `4–6 €` |
 | **Savon noir liquide pur** | **`100 mL`** (`10 cL`) | Émulsifiant liant l'huile de lin au gel aqueux. | `1 €` |
 
-**Cuisson (`45 min`) :** (1) portez `7 L` d'eau au frémissement et délayez la farine dans `1 L` d'eau froide ; (2) versez en fouettant et cuisez **`15 min`** à feu doux-moyen ; (3) incorporez pigments + sulfate de fer (gants et masque poussières à la pesée !) et cuisez encore **`15 min`** en raclant le fond ; (4) ajoutez l'huile de lin pour **`10–15 min`** ; (5) **coupez le feu**, versez le savon noir et battez énergiquement jusqu'à disparition complète des gouttelettes d'huile. La peinture se garde `1–2 semaines` en seau fermé au frais.
+**Cuisson (`45 min`) :** (1) portez `7 L` d'eau au frémissement et délayez la farine dans `1 L` d'eau froide ; (2) versez en fouettant et cuisez **`15 min`** à feu doux-moyen ; (3) incorporez pigments + sulfate de fer (**gants, lunettes de protection et masque poussières** à la pesée — `FeSO₄` / `ZnSO₄` irritent fortement les yeux — et ne rejetez jamais les eaux de rinçage au sol ni au ruisseau !) et cuisez encore **`15 min`** en raclant le fond ; (4) ajoutez l'huile de lin pour **`10–15 min`** ; (5) **coupez le feu**, versez le savon noir et battez énergiquement jusqu'à disparition complète des gouttelettes d'huile. La peinture se garde `1–2 semaines` en seau fermé au frais.
 
 ### Support impératif : bois brut scié non raboté (pourquoi elle ne s'écaille JAMAIS)
 
 - **Sur bois brut scié non raboté** (douglas, mélèze, épicéa, pin, châtaignier bruts de scierie ou vieux bois grisé brossé) : la peinture s'ancre mécaniquement dans les fibres ouvertes, laisse respirer le bois et **ne cloque ni ne s'écaille JAMAIS** ! Elle tient **`8 à 12 ans` au Sud/Ouest** et **`15 ans` au Nord/Est**, en s'érodant doucement par farinage. Pour rénover, un simple **brossage sec** suivi d'une nouvelle couche suffit — zéro décapage !
 - **Pourquoi elle échoue sur bois peint, verni, lasuré ou raboté très lisse** : le film fermé ou les pores glacés empêchent tout ancrage mécanique ; la couche farine ou décolle aux premières pluies. Sur bois raboté neuf, laissez griser `6–12 mois` dehors (ou poncez au gros grain `40–60`) avant d'appliquer **2 couches** (1ʳᵉ diluée à `10–15 %` d'eau chaude, 2ᵉ pure `24–48 h` après), par temps doux (`10–25 °C`), hors plein soleil et hors gel, uniquement sur parois verticales/inclinées (jamais sur terrasse piétinée).
 
-## 2. Badigeons, eaux fortes et laits de chaux aérienne (`CL 90`)
+## 2. Badigeons, eaux-fortes et laits de chaux aérienne (`CL 90`)
 
 Sur murs en pierre, enduits chaux ([Ch. 33.7](/cours/maconnerie-chaux-couverture-zinguerie)), terre crue ([Ch. 30.6](/cours/terre-crue-poterie-pierre-colles)), caves ou poulaillers, la **chaux aérienne éteinte (`CL 90-S`)** ou en pâte (`Ca(OH)₂`) carbonate lentement au contact du `CO₂` en présence d'humidité pour reformer du calcaire microcristallin (`Ca(OH)₂ + CO₂ → CaCO₃ + H₂O`). Perspirante, lumineuse et antiseptique (`pH ≈ 12,4` à la pose : **gants étanches et lunettes obligatoires !**), elle se décline en trois dilutions :
 
 | Formulation `CL 90` | Dilution eau / chaux poudre `CL 90` *(ou pâte)* | Rendement / couche | Aspect et usages |
 | --- | --- | --- | --- |
 | **Badigeon couvrant** | `1 kg` `CL 90` pour **`1,5–2 L` d'eau** *(1 vol. pâte : 1–1,5 vol. eau)* | `5–7 m²/L` (`2` couches) | Mat velouté couvrant ; murs intérieurs et façades enduites chaux. |
-| **Eau forte** | `1 kg` `CL 90` pour **`2,5–3,5 L` d'eau** *(1 vol. pâte : 2–3 vol. eau)* | `7–9 m²/L` (`2` couches) | Semi-transparente ; révèle les nuances et patines du support. |
+| **Eau-forte** | `1 kg` `CL 90` pour **`2,5–3,5 L` d'eau** *(1 vol. pâte : 2–3 vol. eau)* | `7–9 m²/L` (`2` couches) | Semi-transparente ; révèle les nuances et patines du support. |
 | **Lait de chaux / chaulage** | `1 kg` `CL 90` pour **`4–5 L` d'eau** *(1 vol. pâte : 4–5 vol. eau)* | `9–12 m²/L` (`1–2` couches) | Voile lumineux ou chaulage assainissant de caves, granges et poulaillers. |
 
 ### Pigments alcali-résistants (`≤ 8–10 %`), fixateurs et humidification la veille
@@ -68,7 +68,7 @@ Pour établis, manches d'outils ([Ch. 2.2](/cours/affuter-et-entretenir), [Ch. 3
 
 :::attention DANGER D'INCENDIE VITAL : auto-inflammation exothermique des chiffons d'huile de lin !
 La siccativation de l'huile de lin (ou huile dure/tung) est une **oxydation exothermique**. Dans un chiffon roulé en boule ou mêlé à de la sciure, la chaleur piégée atteint **`180–220 °C` en `2 à 8 heures`** et déclenche un **embrasement spontané sans flamme ni étincelle !**
-**Réflexe absolu :** ne jetez JAMAIS un chiffon huilé en boule ; **étendez-le à plat dehors (`24–48 h`) jusqu'à durcissement complet, OU immergez-le dans un bocal d'eau fermé !**
+**Réflexe absolu :** ne jetez JAMAIS un chiffon huilé en boule ; **étendez-le à plat dehors (`24–48 h` pour une huile siccativée, plusieurs jours pour une huile crue) jusqu'à durcissement complet, OU immergez-le dans un récipient métallique fermé rempli d'eau !**
 :::
 
 ## 5. Vitrerie pratique d'atelier : châssis froids, serres vitrées et fenêtres anciennes
@@ -77,11 +77,11 @@ Couper et poser soi-même une vitre entretient à coût minime châssis froids (
 
 ### Distinguer les 3 types de verre AVANT de toucher une molette
 
-| Type de verre | Reconnaissance & structure | Coupable à la main ? | Comportement & usage |
+| Type de verre | Reconnaissance & structure | Découpable à la main ? | Comportement & usage |
 | --- | --- | --- | --- |
-| **Verre recuit** (*float*, horticole, ancien `3–6 mm`) | Refroidi lentement sans contraintes internes ; aucun marquage. | **OUI — LE SEUL coupable à la main !** | Éclats coupants (gants + lunettes). Privilégier **`4 mm`** (`3 mm` fragile à la grêle). |
-| **Verre trempé** (*Securit*, douche, table, vitre auto, frigo) | Peau en compression, cœur en tension (`ESG`, `TEMPERED`, bords polis). | **NON — STRICTEMENT INCOUPABLE !** | **Explose instantanément en mille morceaux** si entaillé ou percé ! |
-| **Verre feuilleté** (`33.2`, `44.2`, pare-brise) | 2 feuilles recuites collées sur film **PVB**. | **Non en une passe** (double coupe recto-verso + découpe PVB). | Reste en place étoilé ; réserver le verre recuit `4 mm` aux châssis. |
+| **Verre recuit** (*float*, horticole, ancien `3–6 mm`) | Refroidi lentement sans contraintes internes ; aucun marquage. | **OUI — LE SEUL découpable à la main !** | Éclats coupants (gants + lunettes). Privilégier **`4 mm`** (`3 mm` fragile à la grêle). |
+| **Verre trempé** (*Securit*, douche, table, vitre auto, frigo) | Peau en compression, cœur en tension (`ESG`, `TEMPERED`, bords polis). | **NON — STRICTEMENT INDÉCOUPABLE !** | **Explose instantanément en mille morceaux** si entaillé ou percé ! |
+| **Verre feuilleté** (`33.2`, `44.2`, pare-brise) | 2 feuilles recuites collées sur film **PVB**. | **Non en une passe** (double coupe recto-verso + découpe PVB). | Reste en place étoilé ; réserver le verre recuit `4 mm` aux petits châssis potagers bas *(en toiture, verrière ou porte vitrée, le DTU 39 impose un vitrage de sécurité feuilleté ou trempé)*. |
 
 ### Le geste exact de coupe à la molette carbure
 
@@ -92,7 +92,7 @@ Couper et poser soi-même une vitre entretient à coût minime châssis froids (
 
 ### Pose en feuillure au mastic à l'huile de lin
 
-1. **Feuillure propre et imprégnée** : curez l'ancien mastic, brossez et **imprégnez impérativement le bois nu d'huile de lin** (sinon le bois sec pompe l'huile du mastic neuf qui craquelle en un an !).
+1. **Feuillure propre et imprégnée** : curez l'ancien mastic, brossez et **imprégnez impérativement le bois nu d'huile de lin** (sinon le bois sec pompe l'huile du mastic neuf qui craquelle en un an !). *(⚠️ **Bâti ancien avant 1949 / juillet 1997** : méfiez-vous des anciennes peintures au **plomb** — zéro ponçage à sec ni décapeur `> 350 °C` — et des vieux mastics de vitrier susceptibles de contenir de l'**amiante** : zéro curage ni brossage à sec, voir [Ch. 33.6](/cours/renovation-ecologique-bati-ancien).)*
 2. **Jeu de dilatation (`2–3 mm`/côté)** : coupez la vitre **`4–6 mm` plus courte** en largeur et hauteur (gonflement hivernal du bois + dilatation du verre).
 3. **Lit de mastic, pointes & lissage à `45°`** : posez un fin cordon de **mastic à l'huile de lin** (`~85 %` craie/blanc de Meudon + `15 %` huile de lin) en fond de feuillure (`2 mm`), plaquez la vitre, fixez par **pointes de vitrier** tous les `15–20 cm` glissées **parallèlement au verre**, garnissez et **lissez au couteau de vitrier à `45°`** sans dépasser la feuillure intérieure.
 4. **Séchage en peau (`15–30 jours`) & peinture** : attendez **`15–30 j`** qu'une peau ferme apparaisse, puis peignez en **débordant de `1–2 mm` sur le verre** pour sceller l'étanchéité.
@@ -103,9 +103,9 @@ Contre `140–220 €` de lasure pétrochimique à poncer au bout de `4–5 ans`
 
 :::retenir Les 5 règles d'or des peintures naturelles et de la vitrerie d'atelier
 1. **Peinture suédoise (`10 L` ≈ `35–40 m²`, `15–25 €`)** : `8 L` eau + `700 g` farine + `2 kg` ocres/terres + `250–300 g` **`FeSO₄`** (`ZnSO₄` pour blanc) + `0,8–1 L` huile de lin + `100 mL` savon noir ; **bois brut scié non raboté uniquement** (`8–12 ans` Sud, `15 ans` Nord, zéro écaillement).
-2. **Badigeons, eaux fortes et laits de chaux (`CL 90`)** : pigments alcali-résistants **`≤ 8–10 %`**, fixateur (alun, caséine ou huile de lin `2–5 %`), **humidification la veille** et pose à l'ombre hors vent.
+2. **Badigeons, eaux-fortes et laits de chaux (`CL 90`)** : pigments alcali-résistants **`≤ 8–10 %`**, fixateur (alun, caséine ou huile de lin `2–5 %`), **humidification la veille** et pose à l'ombre hors vent.
 3. **Peintures intérieures zéro COV** : **argile** (régulation hygrométrique mate) et **caséine** (fromage blanc `0 %` + `CL 90`, lessivable).
-4. **Huiles, brou de noix, goudron de pin & SÉCURITÉ INCENDIE** : passes dégressives essuyées à `20–30 min`, goudron de pin en milieu humide, et **JAMAIS de chiffons d'huile de lin en boule** (auto-inflammation !) — étendre à plat dehors ou immerger dans un bocal d'eau fermé.
+4. **Huiles, brou de noix, goudron de pin & SÉCURITÉ INCENDIE** : passes dégressives essuyées à `20–30 min`, goudron de pin en milieu humide, et **JAMAIS de chiffons d'huile de lin en boule** (auto-inflammation !) — étendre à plat dehors ou immerger dans un récipient métallique fermé rempli d'eau.
 5. **Vitrerie sûre** : seul le **verre recuit** (`4 mm`) se coupe à la main (**trempé = explosion !**). Molette carbure lubrifiée, **1 passe continue au « chant »** sans jamais repasser deux fois, jeu **`4–6 mm`**, feuillure huilée, mastic à **`45°`** et peinture à **`15–30 j`** débordant de `1–2 mm` sur le verre.
 :::
 

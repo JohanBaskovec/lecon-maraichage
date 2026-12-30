@@ -74,7 +74,7 @@ if (host) {
       needMin: 0.75,
       needMax: 1.0,
       budget: "110 à 165 €",
-      extraNote: "Prévoyez 5 à 10 min/jour d'arrosage lors des coups de chaud et privilégiez des bacs ≥ 30 cm de profondeur (chap. 14.3).",
+      extraNote: "Prévoyez 5 à 10 min/jour d'arrosage lors des coups de chaud et privilégiez des bacs ≥ 30 cm de profondeur (chap. 8.4).",
     },
     jardin: {
       label: "Premier jardin (15–30 m² · 2–4 planches)",

@@ -109,7 +109,7 @@ if (host) {
     if (protCovPct >= state.targetPct * 0.85) {
       alerts.push(`Protéines bien couvertes (~${Math.round(protCovPct)} % du besoin annuel, soit ${totalProtKg.toFixed(1).replace(".", ",")} kg/an). Associez céréales + légumineuses sèches au menu pour un profil complet d'acides aminés.`);
     } else {
-      alerts.push(`Protéines un peu justes (~${Math.round(protCovPct)} % du besoin annuel) : renforcez la part de haricots secs, lentilles, pois chiches ou œufs (chap. 25.2).`);
+      alerts.push(`Protéines un peu justes (~${Math.round(protCovPct)} % du besoin annuel) : renforcez la part de haricots secs, lentilles, pois chiches ou œufs (chap. 21.3).`);
     }
 
     return {

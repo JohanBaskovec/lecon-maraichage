@@ -77,9 +77,9 @@ explanation = "Faux ! Un filet fin lâche traînant au sol étrangle hérissons,
 [[questions]]
 id = "faun-q7"
 kind = "boolean"
-prompt = "Vrai ou Faux : Lorsque le renard ou la fouine figurent sur la liste départementale des ESOD (Espèces Susceptibles d'Occasionner des Dégâts), tout particulier peut librement poser une cage-piège ou un collet dans son jardin sans formation ni déclaration."
+prompt = "Vrai ou Faux : Lorsque le renard ou la fouine figurent sur la liste départementale des ESOD (Espèces Susceptibles d'Occasionner des Dégâts), tout particulier peut librement poser un collet ou piéger en plein champ sans formation ni déclaration."
 answer = false
-explanation = "Faux ! Le piégeage des espèces ESOD/gibier est strictement réservé aux piégeurs titulaires d'un agrément préfectoral (après formation), avec déclaration préalable en mairie, marquage des pièges et relève chaque matin dans les 2 h après le lever du soleil. Seul le piégeage mécanique des petits rongeurs fouisseurs/commensaux (campagnols, taupes, rats) échappe à cet agrément."
+explanation = "Faux ! Poser des collets (cat. 3) ou piéger des ESOD/gibier en plein champ est strictement réservé aux piégeurs titulaires d'un agrément préfectoral (après formation), avec déclaration préalable en mairie, marquage des pièges et relève chaque matin (dans les 2 h après le lever du soleil pour les cat. 3 et 4). Seuls les petits rongeurs/taupes, les boîtes-pièges cat. 1 dans les bâtiments, cours, jardins et enclos attenants à l'habitation (art. 5 arrêté 29/01/2007) et les cages cat. 1 pour ragondin/rat musqué échappent à cet agrément."
 
 [[questions]]
 id = "faun-q8"

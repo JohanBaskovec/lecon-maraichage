@@ -188,7 +188,7 @@ season = "Automne"
 headline = "Récolter les courges avant le gel, pailler et planter l'ail"
 summary = "Dernier grand virage avant le froid : on met les légumes sensibles à l'abri, on couvre la terre de feuilles mortes et on lance les cultures d'hiver."
 tasks = [
-  "Récoltez potimarrons, courges et patates douces AVANT la première gelée, pratiquez un curing subérisé de 10–15 jours au tiède (20–26 °C) puis stockez en zone tempérée sèche (12–16 °C).",
+  "Récoltez potimarrons, courges et patates douces AVANT la première gelée, pratiquez le curing subérisé (courges : 10–15 jours au tiède sec 20–26 °C ; patates douces : 7 jours au chaud humide 28–30 °C / 85–90 % HR) puis stockez en zone tempérée (12–15 °C).",
   "Plantez l'ail blanc/violet et les échalotes grises sur sol bien drainé, ainsi que des fèves en climat doux.",
   "Ramassez les feuilles mortes pour couvrir vos planches nues (6–10 cm) et protéger carottes/panais restés en terre.",
   "Montez un silo de plein champ paille-terre ou une jauge d'hivernage pour vos racines de garde et vos futurs porte-graines bisannuels (carotte, betterave, chou, poireau), toujours séparés des pommes (éthylène).",

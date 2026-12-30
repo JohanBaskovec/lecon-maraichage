@@ -4530,7 +4530,7 @@ aliases = ["germination épigée", "épigée"]
 
 # 76 nouvelles entrées scientifiques et techniques ajoutées à /glossaire
 
-# ---------- HABITAT, CONSTRUCTION & ÉNERGIE (M29 & M26.3 — 20 termes) ----------
+# ---------- HABITAT, CONSTRUCTION & ÉNERGIE (M31–M33 — 20 termes) ----------
 
 [[entries]]
 slug = "conductivite-thermique-lambda"
@@ -6343,7 +6343,7 @@ image = "glossaire-semoir-precision-manuel.webp"
 term = "Semoir de précision manuel (rouleau alvéolé)"
 category_key = "gestes"
 category_label = "Outils & Gestes"
-definition = "Semoir maraîcher poussé à la main (type Jang JP-1 ou Six-Row) équipé d'un rouleau distributeur calibré au diamètre exact de chaque graine (carotte, radis, épinard, navet) et d'une roue plombeuse : il dépose les semences à écartement et profondeur réguliers, divisant par 5 le temps de semis et supprimant presque tout éclaircissage."
+definition = "Semoir maraîcher poussé à la main (type Jang JP-1 ou Terradonis JPH) équipé d'un rouleau distributeur calibré au diamètre exact de chaque graine (carotte, radis, épinard, navet) et d'une roue plombeuse : il dépose les semences à écartement et profondeur réguliers, divisant par 5 le temps de semis et supprimant presque tout éclaircissage."
 chapter_number = "24.3"
 chapter_slug = "outillage-bio-intensif-manuel"
 aliases = ["semoir de précision", "semoir JP-1", "Jang JP-1", "rouleau alvéolé"]
@@ -6453,7 +6453,7 @@ image = "micro-elevages-bsf-escargots-spiruline.webp"
 term = "Mouche soldat noire (BSF — Hermetia illucens)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
-definition = "Diptère inoffensif (l'adulte ne pique pas et ne se nourrit pas) dont les larves voraces convertissent rapidement les biodéchets végétaux à 25–30 °C en biomasse riche en protéines (~40 % MS) et lipides pour volailles ou poissons, tout en produisant un amendement organique sec appelé frass ; les prépupes montent d'elles-mêmes une rampe d'auto-récolte."
+definition = "Diptère inoffensif (l'adulte ne pique pas et n'a pas besoin de nourriture solide) dont les larves voraces convertissent rapidement les biodéchets végétaux à 25–30 °C en biomasse riche en protéines (~40 % MS) et lipides pour volailles ou poissons, tout en produisant un amendement organique sec appelé frass ; les prépupes montent d'elles-mêmes une rampe d'auto-récolte."
 chapter_number = "22.3"
 chapter_slug = "micro-elevages-bsf-escargots-spiruline"
 aliases = ["mouche soldat noire", "Hermetia illucens", "BSF", "frass"]
@@ -6475,7 +6475,7 @@ image = "faune-sauvage-protections-cultures.webp"
 term = "ESOD (Espèces Susceptibles d'Occasionner des Dégâts)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
-definition = "Statut juridique français encadrant strictement la régulation administrative de certaines espèces animales sauvages (distinct des espèces protégées strictement intouchables comme le blaireau hors période ou les rapaces) : en maraîchage et élevage bio, la priorité reste toujours la prévention mécanique et électrique graduée (clôture anti-sanglier, bavette anti-renard, manchon anti-chevreuil)."
+definition = "Statut juridique français encadrant strictement la régulation administrative de certaines espèces animales sauvages (distinct des espèces protégées strictement intouchables comme les rapaces, le hérisson d'Europe, les chauves-souris ou l'écureuil roux) : en maraîchage et élevage bio, la priorité reste toujours la prévention mécanique et électrique graduée (clôture anti-sanglier, bavette anti-renard, manchon anti-chevreuil)."
 chapter_number = "19.6"
 chapter_slug = "faune-sauvage-defense-cultures"
 aliases = ["ESOD", "dégâts faune sauvage", "clôture anti-sanglier"]

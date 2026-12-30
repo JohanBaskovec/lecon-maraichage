@@ -1578,7 +1578,7 @@ function initAutonomyDashboard() {
 
     saveJsonLocal(AUTONOMY_KEY, { people, vegM2, trees, waterL, energyPct, pantryWeeks });
 
-    // Realistic agronomic benchmarks (Ch. 17.1 & 32.2):
+    // Realistic agronomic benchmarks (Ch. 17.1 & 36.1):
     // ~50 m² net/person covers ~100% fresh vegetables; ~4 mature fruit trees/person covers fresh/stored fruit;
     // ~60 L/m² rainfall buffer for summer watering; ~12 weeks pantry = strong seasonal buffer.
     const vegPct = Math.min(100, Math.round((vegM2 / (people * 50)) * 100));
@@ -1593,35 +1593,35 @@ function initAutonomyDashboard() {
       actions.push({
         label: `Augmenter le stockage d'eau de pluie vers ${fmtFr(targetWater, 0)} L + paillage 10 cm`,
         href: "/cours/autonomie-eau-biodiversite",
-        ch: "Ch. 10.3 & 26.4",
+        ch: "Ch. 20.2 & 31.1",
       });
     }
     if (vegPct < 60) {
       actions.push({
         label: `Étendre ou intensifier vers ~${people * 50} m² nets (cultures d'hiver sous tunnel + garde)`,
         href: "/cours/maraichage-hiver-persephone",
-        ch: "Ch. 14.1 & 17.1",
+        ch: "Ch. 13.1 & 17.1",
       });
     }
     if (pantryPct < 50) {
       actions.push({
         label: "Sécuriser 6 à 12 semaines de réserves sèches/lactofermentées + nutrition hivernale",
         href: "/cours/nutrition-hivernale-antinutriments-nixtamalisation",
-        ch: "Ch. 10.4 & 17.5",
+        ch: "Ch. 27.1 & 17.5",
       });
     }
     if (fruitPct < 50) {
       actions.push({
         label: "Planter dès cet automne des fruitiers résistants & petits fruits adaptés au climat 2050",
         href: "/cours/adaptation-changement-climatique-invasives",
-        ch: "Ch. 10.5 & 16.1",
+        ch: "Ch. 14.6 & 16.1",
       });
     }
     if (energyPct < 45) {
       actions.push({
         label: "Consolider sobriété thermique, bois sec (< 20 %), DTU 24.1 et secours LiFePO₄",
         href: "/cours/securite-incendie-ramonage-old-inondations",
-        ch: "Ch. 26.2 & 31.5",
+        ch: "Ch. 32.2 & 35.5",
       });
     }
 
@@ -1642,7 +1642,7 @@ function initAutonomyDashboard() {
                 .slice(0, 3)
                 .map((a) => `<li>${escapeHtml(a.label)} — <a href="${a.href}">${escapeHtml(a.ch)} →</a></li>`)
                 .join("")}</ul>`
-            : `<p style="margin:0;">Équilibre remarquable sur tous les piliers ! Pensez à la mutualisation d'outils et à l'entraide de voisinage (<a href="/cours/vie-collective-ecolieux-gouvernance-partage">Ch. 32.3 →</a>).</p>`
+            : `<p style="margin:0;">Équilibre remarquable sur tous les piliers ! Pensez à la mutualisation d'outils et à l'entraide de voisinage (<a href="/cours/vie-collective-ecolieux-gouvernance-partage">Ch. 36.2 →</a>).</p>`
         }
       </div>
     `;

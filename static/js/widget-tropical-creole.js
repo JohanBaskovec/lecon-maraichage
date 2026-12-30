@@ -115,7 +115,7 @@ if (host) {
     const mulchMinKg = Math.round(state.areaM2 * 10 * z.mulchFactor);
     const mulchMaxKg = Math.round(state.areaM2 * 15 * z.mulchFactor);
     const biocharKg = Math.round(state.areaM2 * s.biocharKgM2);
-    const compostChargeL = Math.round(biocharKg * 12); // ~10-15% biochar by volume in compost
+    const compostChargeL = Math.round(biocharKg * 25); // ~1 kg biochar ≈ 3,5 L → 10–15 % en volume dans le compost
     const treesCount = Math.max(1, Math.round(state.areaM2 / 45));
     const bananaClumps = Math.max(2, Math.round(state.areaM2 / 25));
     const tuberM2 = Math.round(state.areaM2 * 0.45);
@@ -127,12 +127,14 @@ if (host) {
         : "Calendrier Hivernage / Saison des pluies chaude";
     const hydroKpi =
       state.season === "hivernage"
-        ? { val: "Billons 25–30 cm", sub: "Drainage en courbes de niveau + abri parapluie ouvert" }
+        ? state.zone === "sec"
+          ? { val: "Noues & paillis 12 cm", sub: "Capter chaque averse d'infiltration + implantation vivriers" }
+          : { val: "Billons 25–30 cm", sub: "Drainage en courbes de niveau + abri parapluie ouvert" }
         : { val: "Paillis 12–15 cm", sub: "Ombrière 30–40 % + goutte-à-goutte / oyas" };
 
     const chlordeconeHtml = s.chlordeconeWarn
-      ? `<p style="margin:0 0 0.45rem 0;"><strong>⛔ Alerte Chlordécone (Antilles — Guadeloupe &amp; Martinique) :</strong> sur andosol volcanique en ancienne zone bananière, demandez impérativement une <strong>analyse de sol gratuite JAFA (ARS/IREPS)</strong> avant de planter igname, dachine, manioc ou patate douce ! En parcelle contaminée, cultivez les <strong>tubercules hors-sol en bacs sains</strong> et réservez la pleine terre aux <strong>fruits et légumes aériens</strong>.</p>`
-      : `<p style="margin:0 0 0.45rem 0;"><strong>Vigilance Chlordécone (si Antilles) :</strong> même hors zone bananière historique, vérifiez la cartographie locale et utilisez le programme gratuit <strong>JAFA</strong> en cas de doute sur l'historique agricole du terrain.</p>`;
+      ? `<p style="margin:0 0 0.45rem 0;"><strong>⛔ Alerte Chlordécone (Antilles — Guadeloupe &amp; Martinique) :</strong> sur andosol volcanique en ancienne zone bananière, demandez impérativement une <strong>analyse de sol gratuite JAFA (ARS / Promotion Santé, ex-IREPS)</strong> avant de planter igname, dachine, manioc ou patate douce ! En parcelle contaminée, cultivez <strong>tubercules et racines hors-sol en bacs sains</strong>, évitez aussi les <strong>cucurbitacées et légumes-feuilles (sensibilité intermédiaire)</strong> en pleine terre, et réservez le sol aux <strong>fruits et légumes-fruits aériens</strong> (tomate, piment, gombo, agrumes, bananes).</p>`
+      : `<p style="margin:0 0 0.45rem 0;"><strong>Vigilance Chlordécone (si Antilles) :</strong> même hors zone bananière historique, vérifiez la cartographie locale et utilisez le programme gratuit <strong>JAFA (ARS / Promotion Santé)</strong> en cas de doute sur l'historique agricole du terrain.</p>`;
 
     const res = host.querySelector("[data-results]");
     if (!res) return;

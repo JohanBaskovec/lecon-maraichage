@@ -125,7 +125,7 @@ const EXAM_TRACKS = [
 ];
 
 const TRACK_BY_ID = Object.fromEntries(EXAM_TRACKS.map((t) => [t.id, t]));
-const passScoreFor = (total) => Math.ceil(Math.max(1, Number(total) || 32) * 0.8);
+const passScoreFor = (total) => Math.ceil(Math.max(1, Number(total) || 36) * 0.8);
 
 function shuffle(arr) {
   const copy = arr.slice();
@@ -166,7 +166,7 @@ function pickBalancedExamQuestions(bank, track) {
   const target = Math.min(track.length, eligible.length);
   const modules = Array.from(queues.keys()).sort((a, b) => a - b);
 
-  // Round 1 (+ Round 2 for 64q): cover every target module evenly first
+  // Round 1 (+ Round 2 for 72q): cover every target module evenly first
   const minRounds = target >= modules.length * 2 ? 2 : 1;
   for (let r = 0; r < minRounds; r++) {
     for (const mod of modules) {

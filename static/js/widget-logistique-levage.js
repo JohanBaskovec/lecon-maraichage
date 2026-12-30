@@ -101,6 +101,9 @@ if (host) {
     if (state.trailerRealKg > state.trailerPtac) {
       alerts.push(`⛔ SURCHARGE REMORQUE : masse réelle (${state.trailerRealKg.toLocaleString("fr-FR")} kg) > PTAC remorque (${state.trailerPtac.toLocaleString("fr-FR")} kg) ! Déchargez avant de rouler.`);
     }
+    if (state.trailerRealKg > Math.round(state.carRealKg * 1.3)) {
+      alerts.push(`⛔ RAPPORT DE MASSE ILLÉGAL (art. R.312-3 Code de la route) : la masse réelle de la remorque (${state.trailerRealKg.toLocaleString("fr-FR")} kg) dépasse 1,3 × la masse réelle du véhicule tracteur (${Math.round(state.carRealKg * 1.3).toLocaleString("fr-FR")} kg max) ! Risque majeur de mise en portefeuille / perte de contrôle.`);
+    }
     if (sumReal > state.carPtra) {
       alerts.push(`⛔ DÉPASSEMENT DU PTRA (F.3) : ensemble réel = ${sumReal.toLocaleString("fr-FR")} kg > F.3 (${state.carPtra.toLocaleString("fr-FR")} kg) ! Circulation illégale et dangereuse (freinage/refroidissement).`);
     } else if (state.trailerRealKg > maxTowNoTransfer) {
@@ -112,7 +115,7 @@ if (host) {
     if (state.trailerPtac <= 500) {
       infos.push("Remorque ≤ 500 kg : pas de carte grise propre, même plaque d'immatriculation que le tracteur, pas de frein obligatoire (chaîne/câble de sécurité recommandé).");
     } else if (state.trailerPtac <= 750) {
-      infos.push("Remorque > 500 kg et ≤ 750 kg : CARTE GRISE PROPRE, immatriculation propre et assurance dédiée obligatoires (freinage obligatoire seulement si PTAC > moitié du poids à vide G.1 du tracteur).");
+      infos.push("Remorque > 500 kg et ≤ 750 kg : CARTE GRISE PROPRE et immatriculation propre obligatoires ; vérifiez l'extension d'assurance (contrat séparé souvent exigé au-delà de 750 kg). Freinage obligatoire seulement si PTAC > moitié du poids à vide (G.1) du tracteur.");
     } else {
       infos.push("Remorque > 750 kg : CARTE GRISE PROPRE, assurance dédiée, FREINAGE par inertie et CÂBLE DE RUPTURE relié à un point fixe du véhicule OBLIGATOIRES !");
     }

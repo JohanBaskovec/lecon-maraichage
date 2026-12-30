@@ -1,6 +1,6 @@
 Avant de planter un verger, de creuser une mare, de tracer une baissière ou de signer un compromis d'achat rural ([Ch. 26.1](/cours/foncier-rural-safer-bail-diagnostics)), une compétence évite dix ans d'erreurs coûteuses : **savoir lire le relief, le cadastre et les données cartographiques publiques**. Une parcelle qui paraît « presque plate » à l'œil nu peut afficher une pente de `6 %` capable d'éroder un sol nu au premier orage, occuper un thalweg gélif, recouvrir une ancienne mare comblée dans les années 1960 ou se trouver en zone d'aléa fort argiles.
 
-De la **carte topographique IGN au 1:25 000** et de la **boussole à plaquette** — fiables sans réseau ni batterie — aux **portails publics français gratuits**, à **QGIS** enrichi du **LIDAR HD IGN** et aux outils **100 % hors-ligne** sur le terrain, voici la boîte à outils complète du cartographe paysan.
+De la **carte topographique IGN au 1:25 000** et de la **boussole à plaquette** — fiables sans réseau ni batterie — aux **portails publics français gratuits**, à **QGIS** enrichi du **LIDAR HD IGN** et aux outils **100 % hors ligne** sur le terrain, voici la boîte à outils complète du cartographe paysan.
 
 {{figure:carte-topographique-ign-boussole.webp|Planche 1 — Outils du cartographe paysan : extrait de carte topographique à courbes de niveau montrant crêtes et thalwegs, boussole à plaquette transparente alignée sur le Nord, règle-rapporteur et carnet de relevés de pente|Illustration naturaliste aquarelle d'une carte topographique avec courbes de niveau, boussole à plaquette transparente et carnet de terrain}}
 
@@ -70,7 +70,7 @@ Complément indispensable de l'orientation solaire et stellaire ([orientation sa
 
 ### 2.2. Déclinaison magnétique et triangulation simple
 
-L'écart angulaire entre le Nord géographique (carte) et le Nord magnétique (aiguille) s'appelle la **déclinaison magnétique**. En France métropolitaine (2025–2027), elle est faible et **orientée à l'Est** : **`+1° Est`** (Bretagne) à **`+3° Est`** (Alsace, Alpes, Corse), dérivant d'environ `+0,15° à +0,20°/an` vers l'Est *(elle atteint `10°–20°` ailleurs dans le monde)*.
+L'écart angulaire entre le Nord géographique (carte) et le Nord magnétique (aiguille) s'appelle la **déclinaison magnétique**. En France métropolitaine (2025–2027), elle reste faible, allant d'environ **`0°`** (pointe bretonne, autour de `−0,5°` à `0°`) à **`+4° Est`** (Alsace, Alpes, Corse), en dérivant d'environ `+0,15° à +0,20°/an` vers l'Est *(elle atteint `10°–20°` ailleurs dans le monde)*.
 - **Formule exacte (Est `+`, Ouest `−`)** : **`Azimut carte = Azimut magnétique + Déclinaison`**, donc pour passer de la **carte au terrain** : **`Azimut magnétique = Azimut carte − Déclinaison`** (ex. `120°` carte avec `+2° Est` → suivre **`118°`** à la boussole). À `3°`, l'oublier décale votre arrivée de **`52 m` par kilomètre** !
 - **Piège métallique** : clôture fer, smartphone, sécateur, montre aimantée ou voiture dévient l'aiguille de **`15° à 90°`** — tenez-vous toujours à `3–5 m` de tout métal.
 - **Triangulation (relèvement)** : visez **2 ou 3 amers** identifiés sur carte (clocher, château d'eau, sommet, écartés de `60°–120°`), convertissez en azimut carte (`+ Déclinaison`), calculez le **contre-azimut** (`± 180°`) et tracez les droites depuis chaque amer : leur intersection (« chapeau ») donne votre position !
@@ -100,12 +100,12 @@ Dès que votre terrain dépasse quelques milliers de mètres carrés, **QGIS** (
    - **`Raster → Extraction → Courbes de niveau`** à équidistance **`0,5 m` ou `1 m`** (au lieu de `5 m` sur la carte papier !) pour tracer baissières, mares et micro-thalwegs ;
    - **`Raster → Analyse → Ombrage` (*Hillshade*)** et **`Pente`** pour révéler anciens talus, murets enfouis et rigoles invisibles sur photo aérienne.
 4. **Numérisez vos couches en GeoPackage (`.gpkg`)** : créez une couche **Polygones** (blocs de planches, vergers, parcs avec calcul automatique des surfaces), une couche **Lignes** (clôtures, tuyaux PEHD, chemins avec longueurs automatiques) et une couche **Points** (arbres avec variété/porte-greffe, vannes, sondages de sol).
-5. **Exportez pour le terrain** : imprimez un plan PDF à l'échelle **`1:500` ou `1:1 000`** (avec barre d'échelle et flèche Nord) et exportez vos repères en **`.gpx`** pour votre téléphone hors-ligne.
+5. **Exportez pour le terrain** : imprimez un plan PDF à l'échelle **`1:500` ou `1:1 000`** (avec barre d'échelle et flèche Nord) et exportez vos repères en **`.gpx`** pour votre téléphone hors ligne.
 
-## 5. Usage terrain 100 % hors-ligne et résilience papier
+## 5. Usage terrain 100 % hors ligne et résilience papier
 
 En zone blanche ou lors d'une panne réseau ([Ch. 35.6](/cours/resilience-coupures-crise-radio-autonomie)), une panoplie cartographique fiable associe logiciel libre et secours papier :
-- **OsmAnd** (très complet : cartes OpenStreetMap hors-ligne, courbes de niveau, cartes de pentes, import/enregistrement natif de fichiers **GPX**) et **Organic Maps** (léger, rapide, sans pistage, idéal en secours). Téléchargez toujours votre région en Wi-Fi **avant** de partir !
+- **OsmAnd** (très complet : cartes OpenStreetMap hors ligne, courbes de niveau, cartes de pentes, import/enregistrement natif de fichiers **GPX**) et **Organic Maps** (léger, rapide, sans pistage, idéal en secours). Téléchargez toujours votre région en Wi-Fi **avant** de partir !
 - **Précision réelle du GPS smartphone (`3 à 8 m`)** : même en captant GPS + Galileo + GLONASS, un téléphone offre `3–8 m` de précision horizontale en champ libre (`10–25 m` sous forêt humide ou vallée encaissée). Parfait pour cartographier une parcelle ou retrouver une source ; **insuffisant pour implanter une borne ou la pente de `0,5 %` d'une baissière** (qui se piquette au niveau à eau transparent, optique ou laser).
 - **Autonomie et secours papier** : activez le **mode avion** sur le terrain — la puce GNSS est un récepteur passif qui fonctionne parfaitement en mode avion en économisant **`60–70 %` de batterie** ! Emportez une batterie externe et **toujours une sauvegarde papier imprimée** (carte IGN `1:25 000` ou plan QGIS `1:1 000`) en **porte-carte étanche** avec votre boussole à plaquette.
 
@@ -113,15 +113,15 @@ En zone blanche ou lors d'une panne réseau ([Ch. 35.6](/cours/resilience-coupur
 1. **15 min sur Géoportail + « Remonter le temps »** : comparez l'orthophoto actuelle, le cadastre et les courbes de niveau avec les **photos de 1950–1965** et la carte d'État-Major (anciennes mares, haies, sources, remblais).
 2. **10 min sur Cadastre + Géorisques** : relevez les numéros de parcelles et vérifiez les 4 points de vigilance (**PPRI inondation**, **RGA argiles**, **OLD `50 m` incendie** et **CASIAS/BASOL pollution**).
 3. **10 min sur InfoTerre BRGM** : identifiez la roche-mère et consultez les forages voisins dans la **Banque du Sous-Sol (BSS)** pour estimer la profondeur de la nappe.
-4. **10 min de préparation hors-ligne** : chargez la région dans **OsmAnd / Organic Maps**, importez votre contour **GPX** (ou extrait LIDAR HD QGIS) et imprimez un plan papier A4 en pochette étanche avec la boussole.
+4. **10 min de préparation hors ligne** : chargez la région dans **OsmAnd / Organic Maps**, importez votre contour **GPX** (ou extrait LIDAR HD QGIS) et imprimez un plan papier A4 en pochette étanche avec la boussole.
 :::
 
-:::retenir Les 5 clés de la cartographie paysanne IGN, cadastre & hors-ligne
+:::retenir Les 5 clés de la cartographie paysanne IGN, cadastre & hors ligne
 1. **IGN `1:25 000` & pente exacte** : `1 cm = 250 m`, équidistance `5 m` (plaine) ou `10 m` (montagne), **`pente (%) = (Δh / D) × 100`** (`100 % = 45°`, jamais `90°` !).
 2. **Crête, thalweg & bassin versant** : dans un **thalweg**, le V des courbes pointe vers l'**AMONT** ; sur une **crête**, vers l'**AVAL**. Remontez perpendiculairement aux courbes puis suivez les crêtes pour tracer un bassin versant (`Volume = S × Pluie × C`).
-3. **Boussole & déclinaison** : plaquette de `A` vers `B`, cadran aligné sur le Nord carte sans l'aiguille, puis **`Azimut magnétique = Azimut carte − Déclinaison Est`** (`+1° à +3°` en France métropolitaine), toujours à `3–5 m` de tout métal.
+3. **Boussole & déclinaison** : plaquette de `A` vers `B`, cadran aligné sur le Nord carte sans l'aiguille, puis **`Azimut magnétique = Azimut carte − Déclinaison Est`** (`0° à +4° Est` en France métropolitaine), toujours à `3–5 m` de tout métal.
 4. **Quatuor public gratuit** : **Géoportail / Remonter le temps** (historique 1950 + RPG), **Cadastre** (fiscal ≠ bornage géomètre !), **InfoTerre BRGM** (géologie + BSS) et **Géorisques** (PPRI, RGA, OLD, sites pollués).
-5. **QGIS (`EPSG:2154`) + LIDAR HD + hors-ligne** : extrayez gratuitement des courbes à `0,5–1 m` depuis le MNT LIDAR HD IGN, exportez en **GPX** dans **OsmAnd / Organic Maps** (mode avion) et gardez toujours un **secours papier étanche + boussole**.
+5. **QGIS (`EPSG:2154`) + LIDAR HD + hors ligne** : extrayez gratuitement des courbes à `0,5–1 m` depuis le MNT LIDAR HD IGN, exportez en **GPX** dans **OsmAnd / Organic Maps** (mode avion) et gardez toujours un **secours papier étanche + boussole**.
 :::
 
 ## Atelier pratique : calculateur topographique (échelle IGN, pente %, bassin versant & azimut)

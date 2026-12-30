@@ -2,7 +2,7 @@
 
 Cours encyclopédique de maraîchage biologique à la main, pensé pour accompagner un lecteur **de débutant absolu jusqu'au maraîcher bio-intensif autonome**, sans aucune machine lourde.
 
-Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **171 chapitres Markdown (36 modules, 7 cycles, ~434 000 mots)**, les **171 contrôles de connaissances TOML (1 011 questions)**, les **157 planches didactiques annotées** et **65 jeux de cartes visuelles responsives (`:::cartes`)**, les **180 ateliers/calculateurs JavaScript interactifs** (accessibles par chapitre ou via `/ateliers`, plus le simulateur `/defi` à **4 scénarios**, les **9 parcours diplômants** sur `/examen` avec diplôme A4 imprimable, et le `/carnet` enrichi de 4 outils de terrain + flashcards visuelles) et **1 405 planches illustrées WebP** (`rust-embed`, planches sur l'ensemble des 171 chapitres, **6 répertoires / atlas illustrés**, 90 diagnostics, glossaire **100 % illustré** de 600 termes, 16 planches sciences et 20 gestes fondamentaux), avec base SQLite intégrée (`rusqlite`).
+Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **171 chapitres Markdown (36 modules, 7 cycles, ~434 000 mots)**, les **171 contrôles de connaissances TOML (1 011 questions)**, les **156 planches didactiques annotées** et **65 jeux de cartes visuelles responsives (`:::cartes`)**, les **180 ateliers/calculateurs JavaScript interactifs** (accessibles par chapitre ou via `/ateliers`, plus le simulateur `/defi` à **4 scénarios**, les **9 parcours diplômants** sur `/examen` avec diplôme A4 imprimable, et le `/carnet` enrichi de 4 outils de terrain + flashcards visuelles) et **1 405 planches illustrées WebP** (`rust-embed`, planches sur l'ensemble des 171 chapitres, **6 répertoires / atlas illustrés**, 90 diagnostics, glossaire **100 % illustré** de 600 termes, 16 planches sciences et 20 gestes fondamentaux), avec base SQLite intégrée (`rusqlite`).
 
 ## Lancer en local
 
@@ -51,7 +51,7 @@ node --test tests/js/agronomy.test.mjs
 - `/carnet` : suivi de progression, profil de sol, **plan parcellaire interactif sur 4 ans** avec détection des conflits de rotation, journal de terrain, révision express SRS, et **4 outils interactifs** : **Grainothèque** (inventaire & germination des semences), **Carnet de Verger** (suivi des arbres, tailles et porte-greffes), **Projet d'Autonomie** (feuille de route chiffrée) et **Flashcards Visuelles** (reconnaissance illustrée incluant les 30 arbres).
 - `content/chapters/*.md` : chapitres en Markdown enrichi de directives (validées strictement au démarrage) :
   - `{{figure:fichier.webp|Légende|Texte alternatif}}`
-  - `{{svg:identifiant}}` / `{{schema:identifiant}}` (**157 planches didactiques annotées** enregistrées dans `src/diagrams.rs`)
+  - `{{svg:identifiant}}` / `{{schema:identifiant}}` (**156 planches didactiques annotées** enregistrées dans `src/diagrams.rs`)
   - `:::cartes id=... cols=2|3` (**65 jeux de cartes visuelles responsives** HTML + vignettes aquarelles)
   - `{{widget:identifiant|Titre}}` (modules ES dans `static/js/`)
   - `:::retenir Titre` / `:::terrain Titre` / `:::attention Titre` ... `:::`

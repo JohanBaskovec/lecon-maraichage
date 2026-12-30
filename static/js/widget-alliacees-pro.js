@@ -379,6 +379,10 @@ if (host) {
         storageOk = true;
         storageBadge = "OPTIMAL (ail sec)";
         storageAdvice = `✓ Parfait pour l'ail (${state.storageTemp} °C) : hors de sa zone de vernalisation/germination (4–10 °C), en local sec (60–70 % HR) et ventilé, votre ail se conservera ${cfg.guardMonths}.`;
+      } else if (state.storageTemp >= 12 && state.storageTemp <= 13) {
+        storageOk = true;
+        storageBadge = "Limite fraîche (12–13 °C)";
+        storageAdvice = `Acceptable si parfaitement sec (60–65 % HR) et ventilé, mais la moindre baisse sous 11 °C déclenche la germination : idéalement, montez l'ail vers 15–18 °C sec.`;
       } else if (state.storageTemp >= 4 && state.storageTemp <= 11) {
         storageOk = false;
         storageBadge = "⛔ GERMINATION RAPIDE";
@@ -400,18 +404,18 @@ if (host) {
         storageOk = true;
         storageBadge = "OPTIMAL (0–4 °C sec)";
         storageAdvice = `✓ Idéal pour oignons et échalotes (${state.storageTemp} °C) : dormance bloquée durablement (${cfg.guardMonths}), à condition impérative d'un local SEC (65–70 % HR) et ventilé (jamais en cave humide !).`;
-      } else if (state.storageTemp >= 9 && state.storageTemp <= 16) {
+      } else if (state.storageTemp >= 10 && state.storageTemp <= 15) {
         storageOk = false;
         storageBadge = "⛔ PIC DE GERMINATION";
         storageAdvice = `⛔ DANGER GERMINATION : entre 10 et 15 °C, oignons et échalotes atteignent leur pic de levée de dormance ! Déplacez-les vers un local plus frais hors gel (0–4 °C sec) et séparez-les de l'ail (qui aime 15–18 °C).`;
-      } else if (state.storageTemp > 5 && state.storageTemp < 9) {
+      } else if (state.storageTemp > 5 && state.storageTemp < 10) {
         storageOk = true;
         storageBadge = "Correct (un peu doux)";
         storageAdvice = `Acceptable à court/moyen terme si très sec (65 % HR), mais la garde sera nettement prolongée entre 0 et 4 °C sec.`;
       } else {
         storageOk = false;
-        storageBadge = "Trop chaud (> 16 °C)";
-        storageAdvice = `⚠ Au-dessus de 16 °C, la respiration augmente et les bulbes ramollissent plus vite. Visez un local sec hors gel à 0–4 °C.`;
+        storageBadge = "Trop chaud (> 15 °C)";
+        storageAdvice = `⚠ Au-dessus de 15–16 °C, la respiration augmente et les bulbes ramollissent ou germent plus vite. Visez un local sec hors gel à 0–4 °C.`;
       }
     }
 

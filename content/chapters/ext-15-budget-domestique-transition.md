@@ -39,16 +39,16 @@ Pour un foyer de **2 à 4 personnes** (en valeur de remplacement bio/locale, **a
 | **Verger familial & petits fruits** *(An 4–6+)* | `10–20` arbres | `450–950 €` | `60–120 €` | **`390–830 €`** | `40–70 h` |
 | **Bois de chauffage** *(affouage / parcelle)* | `6–10` stères | `600–1 100 €` | `120–220 €` | **`480–880 €`** | `60–110 h` |
 | **Basse-cour (4–6 poules), pain, savon, atelier** | Routine foyer | `1 150–2 450 €` | `430–850 €` | **`720–1 600 €`** | `100–170 h` |
-| **TOTAL foyer autonome structuré** | **Ensemble complet** | **`3 800–7 300 €`** | **`860–1 640 €`** | **`2 500–5 500 €/an`** | **`400–700 h/an`** |
+| **TOTAL foyer autonome structuré** | **Ensemble complet** | **`3 800–7 300 €`** | **`860–1 640 €`** | **`2 940–5 660 €/an`** | **`420–730 h/an`** |
 
 Deux chiffres sont essentiels à retenir :
-- Un grand potager + verger + bois + transformation fait réellement économiser **`2 500 à 5 500 €/an`** (`210 à 460 €/mois` nets d'impôts), soit un gain concret très appréciable.
-- Mais cet ensemble demande **`400 à 700 h/an`** (`8–14 h/semaine` lissées, avec pics de **`16–24 h/semaine`** de mai à août), soit une valorisation horaire implicite de **`5 à 10 € net/h`**. C'est magnifique comme choix de vie ; c'est insuffisant pour remplacer un revenu monétaire.
+- Un grand potager + verger + bois + transformation fait réellement économiser **`2 940 à 5 660 €/an`** (`~245 à 470 €/mois` nets d'impôts), soit un gain concret très appréciable.
+- Mais cet ensemble demande **`420 à 730 h/an`** (`8–14 h/semaine` lissées, avec pics de **`16–24 h/semaine`** de mai à août), soit une valorisation horaire implicite de **`5 à 10 € net/h`**. C'est magnifique comme choix de vie ; c'est insuffisant pour remplacer un revenu monétaire.
 
 ### Les charges incompressibles qui demeurent chaque mois
 
 Même avec un garde-manger plein de courges, de pommes de terre et de bocaux, un foyer rural paie chaque mois :
-- **Logement et fiscalité** : mensualité de prêt (ou loyer), **taxe foncière** (`800–2 200 €/an`), assurance habitation/dépendances (`450–900 €/an`), ramonage obligatoire `2×/an` (`150–250 €`).
+- **Logement et fiscalité** : mensualité de prêt (ou loyer), **taxe foncière** (`800–2 200 €/an`), assurance habitation/dépendances (`450–900 €/an`), ramonage obligatoire `1 à 2×/an` selon arrêté local/assurance (décret 2023-641 : `100–250 €`).
 - **Santé et mutuelle** : sans mutuelle d'entreprise cofinancée à 50 %, une complémentaire familiale coûte vite **`100 à 280 €/mois`**, sans compter les restes à charge **dentaires ou optiques**.
 - **Véhicule rural** : carburant, assurance, entretien, contrôle technique et **provision de remplacement** représentent en réalité **`280 à 450 €/mois`** par voiture (`15 000 km/an`).
 - **Électricité, eau, télécoms & achats courants** : abonnements et base électrique (`80–180 €/mois`), internet/téléphone (`40–80 €/mois`), alimentation non produite (huiles, céréales, sel, produits laitiers/viande locale : `250–550 €/mois`), vêtements, scolarité.
@@ -68,7 +68,7 @@ Conserver un emploi salarié à `3–4 jours/semaine`, du télétravail hybride,
 1. **Zéro pression de survie sur les premières récoltes** : en An 1–2, le potager n'atteint que `40–70 %` de son rendement, le verger attend `4–6 ans` et une activité locale demande `2–3 ans` pour décoller. Un revenu couvrant les charges fixes transforme un aléa climatique en simple apprentissage.
 2. **Protection contre la dette toxique** : les équipements et finitions sont financés par **autofinancement progressif** sans emprunt consommation ni découvert chronique.
 3. **Droits sociaux et retraite préservés** : un mi-temps ou `60–80 %` valide les **4 trimestres de retraite annuels** (`600 × SMIC horaire brut/an` suffisent), conserve la **mutuelle employeur**, les indemnités journalières maladie/accident et une crédibilité bancaire intacte.
-4. **Temps libéré à haute valeur** : passer de `100 %` à `80 %` libère **~50 journées complètes par an** (`~400 heures`), soit le volume exact nécessaire pour conduire potager, bois et travaux sans se tuer à la tâche.
+4. **Temps libéré à haute valeur** : passer de `100 %` à `80 %` libère **~45 journées complètes par an** (`~320 à 360 heures`), soit l'essentiel du volume nécessaire pour conduire potager, bois et travaux sans se tuer à la tâche.
 5. **Bouclier pour le couple et la famille** : stress financier chronique, chantier sans fin et travail `7 j/7` sont les deux grandes causes de rupture en transition rurale. Un socle financier prévisible protège la santé mentale, les vacances et la vie familiale.
 
 {{schema:trajectoire-budget-transition-5ans}}
@@ -87,7 +87,7 @@ Conserver un emploi salarié à `3–4 jours/semaine`, du télétravail hybride,
 | **6. S'isoler sans réseau d'entraide** | Tout acheter neuf seul (broyeur, remorque, autoclave, pressoir : `+6 000 €`) et payer plein tarif chaque dépannage ou garde. | Intégrez un territoire vivant : **voisins, ateliers partagés, associations ou CUMA** divisent les achats ponctuels et sécurisent les coups durs. |
 
 :::attention Le piège silencieux des kilomètres ruraux
-Un lieu isolé ajoutant seulement `50 km/jour` de trajets courants (`12 000 km/an`) coûte réellement **`4 200 à 5 400 €/an`** à un coût complet amorti de **`0,35–0,45 €/km`** — soit **l'intégralité des économies générées par un grand potager, un verger et le bois de chauffage réunis !** Testez toujours vos trajets réels en hiver avant de signer.
+Un lieu isolé ajoutant seulement `50 km/jour ouvré` (`~240 j/an`, soit `12 000 km/an`) de trajets courants coûte réellement **`4 200 à 5 400 €/an`** à un coût complet amorti de **`0,35–0,45 €/km`** — soit **l'intégralité des économies générées par un grand potager, un verger et le bois de chauffage réunis !** Testez toujours vos trajets réels en hiver avant de signer.
 :::
 
 ## 5. Déploiement par paliers (An 0 → An 5) & protection patrimoniale
@@ -100,7 +100,7 @@ Une transition durable se conduit par paliers annuels précis :
 | **An 1** *(sécurisation)* | **Clos, couvert, chauffage sûr, électricité, eau chaude et une pièce finie** avant l'hiver. | Observer soleil/vent/gel sur 4 saisons ; **`4` planches (`40–80 m²`)**, compost, `1` cuve pluie. | Garder **`80–100 %`** de revenus extérieurs (ou `80 % + 50 %`). Zéro équipement superflu. |
 | **An 2** *(fondations)* | Terminer isolation et pièces utiles ; stocker bois sec (`2 ans` d'avance). | **Planter verger et haies** dès l'automne ; étendre potager à `120–160 m²`. | Pluriactivité **`70–80 %`**, ouvrir la provision entretien **`1–2 %/an`**, préserver le tampon. |
 | **An 3** *(autonomie)* | Aménager **caveau/cellier 0 W** et petit atelier bois/métal. | Potager `180–250 m²`, silos/bocaux d'hiver, éventuellement `4–6` poules avec relais voisins. | Ajuster le temps partiel (`60–80 %`) ou tester une activité complémentaire sans dette lourde. |
-| **An 4–5** *(croisière)* | Maison sobre, confortable et entretenue sans urgence. | Autoproduction mature (`2 500–5 500 €/an`), premières récoltes du verger, réseau local solide. | Arbitrer chiffres en main entre pluriactivité durable et bascule partielle vers une activité rurale. |
+| **An 4–5** *(croisière)* | Maison sobre, confortable et entretenue sans urgence. | Autoproduction mature (`2 940–5 660 €/an`), premières récoltes du verger, réseau local solide. | Arbitrer chiffres en main entre pluriactivité durable et bascule partielle vers une activité rurale. |
 
 ### Bases de protection patrimoniale et de transmission familiale
 
@@ -112,7 +112,7 @@ Investir ses économies et des milliers d'heures de travail dans un lieu exige u
 
 :::retenir Les 5 lois d'airain d'une transition budgétaire réussie
 1. **Chiffrez 5 ans complets avant signature** : bien + **`7–8 %` de notaire** + travaux majorés de **`+20 à +30 %`** + équipements étalés (`3 000–12 000 €`) + **trésorerie tampon intouchable de `12 mois` de charges fixes**.
-2. **Ne confondez pas économies et revenu** : potager + verger + bois économisent **`2 500–5 500 €/an`** (pour `400–700 h/an`), mais les charges fixes (foncier, assurances, mutuelle, voiture, entretien bâti `1–2 %/an`) tombent chaque mois.
+2. **Ne confondez pas économies et revenu** : potager + verger + bois économisent **`2 940–5 660 €/an`** (pour `420–730 h/an`), mais les charges fixes (foncier, assurances, mutuelle, voiture, entretien bâti `1–2 %/an`) tombent chaque mois.
 3. **Appuyez-vous sur la pluriactivité (`60–80 %`)** les 3 à 5 premières années : elle sécurise 90 % des transitions, évite la dette toxique, maintient retraite/santé et protège le couple.
 4. **Avancez par paliers (An 0 → An 5)** : un gros chantier par an, jamais une passoire thermique isolée, et un réseau d'entraide local pour mutualiser le matériel coûteux.
 5. **Sécurisez le patrimoine et les proches** : quotes-parts claires, testament obligatoire hors mariage, arbitrage indivision / SCI / GFA avec un notaire et assurance décès/invalidité calibrée.

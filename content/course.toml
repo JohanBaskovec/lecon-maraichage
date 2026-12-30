@@ -851,7 +851,7 @@ summary = "Maîtriser les couverts biomax, le compostage Berkeley, le bokashi et
     steps = [
       "Parcourez votre potager (ou future parcelle) en distinguant les zones hautes/sèches des zones basses/humides.",
       "Notez dans votre journal les 3 à 5 plantes spontanées réellement DOMINANTES (jamais une plante isolée !) en vous aidant de l'Atlas du chapitre.",
-      "Formulez une hypothèse terrain (ex. tassement, hydromorphie, acidité ou bel équilibre) à confirmer au chapitre 20.2 avec votre bêche.",
+      "Formulez une hypothèse terrain (ex. tassement, hydromorphie, acidité ou bel équilibre) à confirmer au chapitre 9.6 avec votre bêche.",
     ]
 
   [[modules.chapters]]
@@ -987,7 +987,7 @@ summary = "Passer au niveau expert famille par famille : Solanacées, Ombellifè
     steps = [
       "Notez dans votre carnet les planches ayant porté ail, oignon, poireau ou échalote au cours des 4 dernières années pour garantir un délai minimal de 4 à 5 ans contre la pourriture blanche (Sclerotium cepivorum).",
       "Inspectez le calibre de vos bulbilles d'oignon ou plants de poireau (idéalement 14–21 mm pour l'oignon, diamètre d'un crayon pour le poireau) afin d'éviter la montaison prématurée.",
-      "Préparez un filet anti-insectes maille 0,8 mm sur arceaux pour couvrir vos poireaux et ciboules dès les vols de mars-avril et septembre-octobre de la mouche mineuse.",
+      "Préparez un filet anti-insectes maille 0,8 mm sur arceaux pour couvrir vos poireaux et ciboules dès les vols de mars–avril et septembre–octobre de la mouche mineuse.",
     ]
 
   [[modules.chapters]]
@@ -2392,7 +2392,7 @@ summary = "Gérer un bois et des trognes, bûcheronner en sécurité, faucher à
     log_crop = ""
     steps = [
       "Parcourez la bordure de votre jardin, verger ou poulailler en cherchant coulées sous clôture, empreintes dans la terre humide, frottis sur jeunes troncs ou galeries de campagnols.",
-      "Vérifiez que les jeunes arbres fruitiers disposent d'un manchon rigide ou d'un corsage grillagé d'au moins 1,20 m (chevreuil) et 50 cm maille fine (lièvre/lapin).",
+      "Vérifiez que les jeunes arbres fruitiers disposent d'un manchon rigide ou d'un corset grillagé de 1,50 m (chevreuil) et 50 cm maille fine (lièvre/lapin).",
       "Inspectez le bas du grillage du poulailler (enterrement 30 cm ou bavette anti-renard) et notez le point prioritaire à sécuriser dans votre carnet.",
     ]
 
@@ -2400,7 +2400,7 @@ summary = "Gérer un bois et des trognes, bûcheronner en sécurité, faucher à
 id = "design-cartographie-meteo"
 number = 20
 title = "Design global du terrain, eau, cartographie IGN & météo de terrain"
-summary = "Concevoir son masterplan en zones 0–5, dimensionner la récupération d'eau et la biodiversité fonctionnelle, lire cartes topographiques IGN/SIG hors-ligne et interpréter le ciel."
+summary = "Concevoir son masterplan en zones 0–5, dimensionner la récupération d'eau et la biodiversité fonctionnelle, lire cartes topographiques IGN/SIG hors ligne et interpréter le ciel."
 
   [[modules.chapters]]
   slug = "design-global-terrain-masterplan-flux"
@@ -2457,8 +2457,8 @@ summary = "Concevoir son masterplan en zones 0–5, dimensionner la récupérati
   [[modules.chapters]]
   slug = "cartographie-ign-topographie-hors-ligne"
   number = "20.3"
-  title = "Cartographie topographique IGN, cadastre & SIG hors-ligne"
-  subtitle = "Lire une carte IGN 1:25 000, courbes de niveau, équidistance, thalwegs et crêtes, calcul de pente %, délimitation d'un bassin versant, cadastre/Géoportail, azimut à la boussole et cartes hors-ligne (QGIS, OsmAnd)."
+  title = "Cartographie topographique IGN, cadastre & SIG hors ligne"
+  subtitle = "Lire une carte IGN 1:25 000, courbes de niveau, équidistance, thalwegs et crêtes, calcul de pente %, délimitation d'un bassin versant, cadastre/Géoportail, azimut à la boussole et cartes hors ligne (QGIS, OsmAnd)."
   published = true
   file = "chapters/ext-08-cartographie-ign-topographie.md"
   quiz = "chapters/ext-08-cartographie-ign-topographie.quiz.toml"
@@ -2477,7 +2477,7 @@ summary = "Concevoir son masterplan en zones 0–5, dimensionner la récupérati
     steps = [
       "Ouvrez la carte topographique IGN (Géoportail) centrée sur votre commune ou terrain et activez les calques Parcelles cadastrales + Courbes de niveau.",
       "Mesurez le dénivelé entre le point haut et le point bas de votre terrain, calculez la pente en % (dénivelé / distance × 100) et repérez l'axe naturel d'écoulement des eaux de pluie (thalweg).",
-      "Téléchargez la carte hors-ligne de votre département sur votre téléphone (OsmAnd / Organic Maps) et conservez une impression papier A4 annotée dans votre classeur de terrain.",
+      "Téléchargez la carte hors ligne de votre département sur votre téléphone (OsmAnd / Organic Maps) et conservez une impression papier A4 annotée dans votre classeur de terrain.",
     ]
 
   [[modules.chapters]]
@@ -3326,7 +3326,7 @@ summary = "Sécuriser la terre (SAFER, bail rural), maîtriser le droit de voisi
   slug = "tresorerie-bfr-comptabilite-aides-retraite"
   number = "26.6"
   title = "Pilotage financier, trésorerie (BFR), comptabilité réelle, aides (DJA/PCAE/PAC) & retraite ATEXA"
-  subtitle = "Anticiper le creux de trésorerie d'avril-mai, lire EBE et revenu disponible, comparer micro-BA et réel, mobiliser DJA/PCAE et préparer sa protection MSA/ATEXA."
+  subtitle = "Anticiper le creux de trésorerie d'avril–mai, lire EBE et revenu disponible, comparer micro-BA et réel, mobiliser DJA/PCAE et préparer sa protection MSA/ATEXA."
   published = true
   file = "chapters/foncier-04-tresorerie-comptabilite-aides-retraite.md"
   quiz = "chapters/foncier-04-tresorerie-comptabilite-aides-retraite.quiz.toml"
@@ -3454,7 +3454,7 @@ summary = "Réunir toutes les méthodes sûres de conservation (lactofermentatio
     log_crop = ""
     steps = [
       "Placez un petit thermo-hygromètre 24 h dans votre cave, garage, cellier nord et pièce tempérée pour classer chaque lieu (froid humide 1–4 °C, frais sec 6–10 °C, tempéré sec 12–16 °C).",
-      "Séparez immédiatement les forts producteurs d'éthylène (pommes, poires, coings) des légumes racines et pommes de terre qui germent ou deviennent amers à leur contact.",
+      "Séparez immédiatement les forts producteurs d'éthylène (pommes, poires, coings) des carottes (qui deviennent amères) et des pommes de terre (altération de la garde ou levée de dormance).",
       "Installez une caisse de sable légèrement humide (ou prévoyez une mini-jauge extérieure) pour conserver vos prochaines carottes, betteraves et radis noirs sans réfrigérateur.",
     ]
 
@@ -3939,9 +3939,9 @@ summary = "Fabriquer et réparer soi-même paniers en osier, manches en frêne e
     log_action = "soin"
     log_crop = ""
     steps = [
-      "Choisissez une chute de bois brut (ou un volet/châssis de serre à entretenir) et identifiez son état : bois brut absorbant (idéal pour peinture suédoise) ou bois déjà peint/raboté (huile/lin ou ponçage préalable).",
+      "Choisissez une chute de bois brut (ou un volet/châssis de serre à entretenir) et identifiez son état : bois brut absorbant (idéal pour peinture suédoise) ou bois déjà peint/raboté (huile de lin ou ponçage préalable).",
       "Calculez les quantités exactes dans le formulateur interactif pour une petite gâchée test (1 L de badigeon ou 2 L de peinture suédoise) avant de préparer un grand volume.",
-      "Appliquez la règle vitale anti-autocombustion : étalez à plat dehors ou immergez dans un bocal d'eau métallique fermé tout chiffon imbibé d'huile de lin (jamais en boule dans une poubelle !).",
+      "Appliquez la règle vitale anti-autocombustion : étalez à plat dehors ou immergez dans un récipient métallique fermé rempli d'eau tout chiffon imbibé d'huile de lin (jamais en boule dans une poubelle !).",
     ]
 
 [[modules]]
@@ -4485,7 +4485,7 @@ summary = "Acquérir l'autonomie technique complète : électricité 230 V et so
     steps = [
       "Relevez les lignes F.2 (PTAC véhicule), F.3 (PTRA) et G.1 (poids à vide) sur votre certificat d'immatriculation et calculez dans l'atelier la remorque maximale autorisée avec votre permis.",
       "Vérifiez vos sangles à cliquet (étiquette bleue EN 12195-2, absence d'entailles sur les bords, bon verrouillage du cliquet) et la pression des pneus de remorque.",
-      "Exercez-vous à vide au nœud de camionneur (auto-bloquant et dénouable facilement) ainsi qu'au contrôle de la charge en flèche avant de prendre la route.",
+      "Exercez-vous à vide au nœud de camionneur (démultiplicateur 3:1 verrouillé par deux demi-clés gansées et dénouable facilement) ainsi qu'au contrôle de la charge en flèche avant de prendre la route.",
     ]
 
 [[modules]]

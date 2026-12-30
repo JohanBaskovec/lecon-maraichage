@@ -32,7 +32,7 @@ if (host) {
       correct: 1,
       ref: "Code civil, art. 646 · Monopole OGE",
       feedback:
-        "Exact ! Le cadastre est un document fiscal souvent imprécis de 0,50 m à plusieurs mètres en zone rurale ; il ne prouve pas les limites de propriété. Seul un géomètre-expert inscrit à l'OGE peut établir un procès-verbal de bornage amiable signé (à publier au SPF), ou intervenir en expertise judiciaire (art. 646) après tentative de conciliation.",
+        "Exact ! Le cadastre est un document fiscal souvent imprécis de 0,50 m à plusieurs mètres en zone rurale ; il ne prouve pas les limites de propriété. Seul un géomètre-expert inscrit à l'OGE peut établir un procès-verbal de bornage amiable signé (déjà opposable aux signataires et archivé sur Géofoncier ; publication optionnelle au SPF via notaire), ou intervenir en expertise judiciaire (art. 646) après tentative de conciliation.",
     },
     {
       id: "eau",
@@ -41,13 +41,13 @@ if (host) {
         "Un ruisseau permanent non domanial borde votre potager de 600 m². Des branches mortes bloquent l'écoulement après une tempête, vous voulez pomper ~120 m³/an pour le jardin, et buser 15 m du ruisseau à la mini-pelle pour garer une remorque.",
       options: [
         "Comme le lit m'appartient jusqu'au milieu, je peux tout faire librement : enlever les branches, pomper sans limite même en sécheresse et buser 15 m.",
-        "Je dois enlever les embâcles (entretien obligatoire L.215-14) et peux prélever en usage domestique (< 1 000 m³/an, hors arrêtés sécheresse et en respectant le débit biologique), mais INTERDICTION de buser le cours d'eau sans dossier Loi sur l'eau (IOTA) auprès de la DDT !",
+        "Je dois enlever les embâcles (entretien obligatoire L.215-14) et peux prélever en usage domestique (≤ 1 000 m³/an, hors arrêtés sécheresse et en respectant le débit biologique), mais INTERDICTION de buser le cours d'eau sans dossier Loi sur l'eau (IOTA) auprès de la DDT !",
         "Je n'ai pas le droit de toucher aux branches tombées dans le ruisseau ni de prélever un seul arrosoir.",
       ],
       correct: 1,
       ref: "Code env., art. L.215-14, R.214-1 (IOTA) & R.214-5",
       feedback:
-        "Exact ! L'eau courante est patrimoine commun de la nation : le riverain a l'obligation d'entretien courant (retrait des embâcles, élagage sélectif sans raser la berge), un droit d'usage domestique < 1 000 m³/an soumis au débit biologique et aux arrêtés sécheresse, mais tout busage, digue, dérivation ou remblai de zone humide sans dossier IOTA auprès de la DDT est un délit contrôlé par l'OFB.",
+        "Exact ! L'eau courante est patrimoine commun de la nation : le riverain a l'obligation d'entretien courant (retrait des embâcles, élagage sélectif sans raser la berge), un droit d'usage domestique ≤ 1 000 m³/an soumis au débit biologique et aux arrêtés sécheresse, mais tout busage, digue, dérivation ou remblai de zone humide sans dossier IOTA auprès de la DDT est un délit contrôlé par l'OFB.",
     },
     {
       id: "ruches",
@@ -56,13 +56,13 @@ if (host) {
         "L'arrêté préfectoral de votre département fixe une distance de 20 m entre les ruches et les propriétés voisines. Votre terrain fait 25 m de large et vous souhaitez poser 3 ruches à 5 m de la clôture du voisin.",
       options: [
         "C'est totalement impossible : avec un terrain de 25 m de large, aucune ruche ne peut jamais être installée légalement.",
-        "Je peux installer les ruches à 5 m à condition d'interposer un mur, une palissade en planches jointes ou une haie pleine continue d'au moins 2,00 m de haut débordant d'au moins 2,00 m de chaque côté des ruches (art. L.211-7), plus déclaration annuelle NAPI et RC apicole.",
+        "Je peux installer les ruches à 5 m à condition d'interposer un mur, une palissade en planches jointes ou une haie pleine continue d'au moins 2,00 m de haut débordant d'au moins 2,00 m de chaque côté des ruches (art. L.211-7), plus déclaration annuelle NAPI obligatoire et RC apicole conseillée.",
         "Il suffit de poser un simple grillage à moutons de 1,20 m devant les ruches et de prévenir oralement le voisin.",
       ],
       correct: 1,
       ref: "Code rural, art. L.211-6 & L.211-7",
       feedback:
-        "Exact ! L'article L.211-7 supprime toute prescription de distance dès qu'un écran continu (mur, palissade jointe ou haie vive/sèche pleine) d'au moins 2 m de haut et s'étendant sur au moins 2 m de chaque côté force les abeilles à prendre de l'altitude dès l'envol. N'oubliez pas la déclaration annuelle obligatoire (1ᵉʳ sept.–31 déc.) et la RC apicole !",
+        "Exact ! L'article L.211-7 supprime toute prescription de distance dès qu'un écran continu (mur, palissade jointe ou haie vive/sèche pleine) d'au moins 2 m de haut et s'étendant sur au moins 2 m de chaque côté force les abeilles à prendre de l'altitude dès l'envol. N'oubliez pas la déclaration annuelle NAPI obligatoire (1ᵉʳ sept.–31 déc.) et une assurance RC apicole vivement conseillée (art. 1243 C. civ.) !",
     },
     {
       id: "enclave",
@@ -119,7 +119,7 @@ if (host) {
           <input type="range" min="0.5" max="12.0" step="0.5" value="${state.heightM}" data-r="heightM" />
         </label>
         <label class="lab-field">
-          <span>Ancienneté depuis le dépassement de 2,00 m : <strong data-v-yearsOver2m>${state.yearsOver2m} an${state.yearsOver2m > 1 ? "s" : ""}</strong></span>
+          <span>Ancienneté (depuis dépassement de 2 m, ou plantation si &lt; 0,50 m) : <strong data-v-yearsOver2m>${state.yearsOver2m} an${state.yearsOver2m > 1 ? "s" : ""}</strong></span>
           <input type="range" min="0" max="35" step="1" value="${state.yearsOver2m}" data-r="yearsOver2m" />
         </label>
         <label class="lab-field">
@@ -151,19 +151,22 @@ if (host) {
     } else if (hasPrescription) {
       cls = "is-warn";
       status = "NON CONFORME mais PRESCRIPTION TRENTENAIRE possible (art. 672)";
-      detail = `Si vous pouvez prouver que l'arbre dépasse 2,00 m depuis au moins 30 ans sans contestation (photos datées, témoignages), le voisin ne peut plus exiger son arrachage ni son rabattage. Attention : l'obligation de couper les branches surplombantes reste IMPRESCRIPTIBLE (art. 673), et si l'arbre meurt vous ne pourrez pas en replanter un au même endroit !`;
+      detail =
+        state.distM < 0.5 && state.heightM <= 2.0
+          ? `À moins de 0,50 m de la limite (hauteur ≤ 2 m), la prescription trentenaire court dès la date de plantation : si vous prouvez 30 ans sans contestation, le voisin ne peut plus exiger l'arrachage. Attention : l'obligation de couper les branches surplombantes reste IMPRESCRIPTIBLE (art. 673), et aucun remplacement au même endroit n'est autorisé si le végétal meurt !`
+          : `Si vous pouvez prouver que l'arbre dépasse 2,00 m depuis au moins 30 ans sans contestation (photos datées, témoignages), le voisin ne peut plus exiger son arrachage ni son rabattage. Attention : l'obligation de couper les branches surplombantes reste IMPRESCRIPTIBLE (art. 673), et si l'arbre meurt vous ne pourrez pas en replanter un au même endroit !`;
     } else {
       cls = "is-warn";
       status = "NON CONFORME à l'art. 671 du Code civil";
       detail =
         state.distM < 0.5
-          ? `À ${state.distM.toFixed(2).replace(".", ",")} m (< 0,50 m), le voisin peut exiger l'ARRACHAGE complet (sauf espalier adossé à un mur ne dépassant pas la crête, titre écrit ou prescription 30 ans).`
+          ? `À ${state.distM.toFixed(2).replace(".", ",")} m (< 0,50 m), le voisin peut exiger l'ARRACHAGE complet (sauf espalier adossé à un mur ne dépassant pas la crête, titre écrit ou prescription 30 ans depuis la plantation).`
           : `À ${state.distM.toFixed(2).replace(".", ",")} m (entre 0,50 m et 2,00 m), la plantation doit impérativement être maintenue à ≤ 2,00 m de hauteur ! À ${state.heightM.toFixed(1).replace(".", ",")} m, le voisin peut exiger le rabattage à 2,00 m.`;
     }
 
     const hiveText =
       state.beehiveScreen === "plein2m"
-        ? "✓ Exemption art. L.211-7 valide : aucune distance préfectorale minimale requise derrière un écran continu ≥ 2 m de haut débordant ≥ 2 m de chaque côté (déclaration NAPI + RC apicole obligatoires)."
+        ? "✓ Exemption art. L.211-7 valide : aucune distance préfectorale minimale requise derrière un écran continu ≥ 2 m de haut débordant ≥ 2 m de chaque côté (déclaration NAPI obligatoire, RC apicole vivement conseillée)."
         : "⚠ Sans écran plein de ≥ 2 m, vous DEVEZ respecter les distances de l'arrêté préfectoral de votre département (souvent 10–20 m des voisins/voies publiques et 50–100 m des écoles/hôpitaux).";
 
     return `
@@ -226,6 +229,11 @@ if (host) {
       })
       .join("");
 
+    const scoreNote =
+      totalAnswered > 0
+        ? `Score cas pratiques : ${totalCorrect}/${totalAnswered} résolu${totalCorrect > 1 ? "s" : ""}`
+        : `Aucun cas encore répondu (0/${CASES.length})`;
+
     const feedbackHtml =
       picked !== undefined
         ? `
@@ -234,10 +242,10 @@ if (host) {
             <p style="margin:0;">${escapeHtml(current.feedback)}</p>
           </div>
         `
-        : `<p class="lab-meta" style="margin-top:0.6rem;">Choisissez la bonne réponse juridique ci-dessus pour afficher l'article de loi et le protocole terrain. (Score cas pratiques : ${totalCorrect}/${totalAnswered} résolu${totalAnswered > 1 ? "s" : ""})</p>`;
+        : `<p class="lab-meta" style="margin-top:0.6rem;">Choisissez la bonne réponse juridique ci-dessus pour afficher l'article de loi et le protocole terrain. (${scoreNote})</p>`;
 
     return `
-      <div style="padding:0.85rem 1rem;border:1px solid var(--border, #d8d2c5);border-radius:10px;background:var(--surface, #fffdf9);">
+      <div style="padding:0.85rem 1rem;border:1px solid var(--rule);border-radius:10px;background:var(--paper);">
         <p style="margin:0 0 0.5rem 0;"><strong>Situation :</strong> ${escapeHtml(current.situation)}</p>
         <div class="quiz-options">${optionsHtml}</div>
       </div>
