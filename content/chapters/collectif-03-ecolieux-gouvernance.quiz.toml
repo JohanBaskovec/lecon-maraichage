@@ -8,7 +8,7 @@ image = "vie-collective-ecolieu-atelier.webp"
 prompt = "En France, pourquoi est-il très risqué d'acheter un terrain ou un écolieu à plusieurs amis en simple « indivision » sans société dédiée ?"
 options = [
   "Parce que l'indivision est interdite par les notaires en zone rurale",
-  "Parce que selon l'article 815 du Code civil (« nul ne peut être contraint à demeurer dans l'indivision »), une seule personne en conflit peut provoquer la vente forcée de tout le lieu !",
+  "Parce que selon l'article 815 du Code civil (« nul ne peut être contraint à demeurer dans l'indivision »), une seule personne en conflit peut provoquer la vente forcée de tout le lieu",
   "Parce que l'indivision interdit de planter un potager collectif",
   "Uniquement parce que les frais de notaire sont triplés"
 ]
@@ -35,7 +35,7 @@ image = "vie-collective-ecolieu-atelier.webp"
 prompt = "Dans un écolieu ou une ferme collective, quel est l'intérêt stratégique de SÉPARER juridiquement le foncier (terres/murs en GFA, SCI ou coopérative) de l'exploitation agricole ou économique (GAEC, SCIC) ?"
 options = [
   "Supprimer toute comptabilité sur la ferme",
-  "Si une activité économique s'arrête ou qu'un associé quitte la ferme, les terres et les logements restent protégés et peuvent accueillir un nouvel exploitant sans mettre tout le lieu en faillite",
+  "Protéger les terres et les logements si une activité économique s'arrête ou qu'un associé quitte la ferme, afin de pouvoir accueillir un nouvel exploitant sans mettre tout le lieu en faillite",
   "Éviter d'avoir besoin d'une charte ou d'un règlement intérieur",
   "Permettre à chaque associé de revendre sa parcelle séparément au prix fort"
 ]

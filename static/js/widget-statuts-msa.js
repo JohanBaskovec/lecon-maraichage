@@ -38,7 +38,7 @@ if (host) {
       tier = "Chef d'exploitation MSA";
       tierDetail = "Seuil AMA franchi (≥ 1 SMA, ≥ 1 200 h/an ou revenu ≥ 800 SMIC).";
       notes.push("Droits complets MSA : maladie, retraite agricole, indemnités journalières, formation VIVEA et accès potentiel aux aides (PAC / DJA).");
-      notes.push("Budgetez les assiettes minimales de cotisations MSA (~3 000–4 500 €/an en vitesse de croisière sur faible revenu, allégements JA possibles).");
+      notes.push("Budgétez les assiettes minimales de cotisations MSA (~3 000–4 500 €/an en vitesse de croisière sur faible revenu, allégements JA possibles).");
     } else {
       tier = "Cotisant solidaire MSA";
       tierDetail = "Entre ¼ et < 1 SMA (ou 150–1 199 h/an) — idéal en pluriactivité ou montée en charge.";
@@ -54,7 +54,7 @@ if (host) {
     }
 
     if (state.revenueEur < 46000) {
-      notes.push("TVA agricole (< 46 000 €) : non assujetti obligatoire (RFA possible), mais l'option volontaire RSA est intéressante si vous achetez des serres/matériel (TVA 20 % récupérable vs légumes vendus à 5,5 %).");
+      notes.push("TVA agricole (< 46 000 €) : non assujetti obligatoire (RFA possible), mais l'option volontaire RSA est intéressante si vous achetez des serres/matériel (TVA 20 % récupérable contre des légumes vendus à 5,5 %).");
     } else {
       notes.push("TVA agricole (≥ 46 000 € sur 2 ans) : assujettissement obligatoire au Régime Simplifié Agricole (RSA).");
     }
@@ -63,7 +63,7 @@ if (host) {
     if (state.bio === "ab") {
       notes.push("Certification AB / Eurofeuille : notification Agence Bio + Organisme Certificateur (~400–900 €/an) + 2 ans de conversion en maraîchage annuel (mention « en conversion » dès 12 mois) + cahier d'enregistrement. Pensez au crédit d'impôt bio !");
     } else if (state.bio === "spg") {
-      notes.push("SPG Nature & Progrès : contrôle participatif par pairs + consommateurs (~150–300 €/an). Attention : sans double certification AB, la loi interdit d'écrire le mot « bio » sur vos étiquettes.");
+      notes.push("SPG Nature & Progrès : contrôle participatif par des pairs et des consommateurs (~150–300 €/an). Attention : sans double certification AB, la loi interdit d'écrire le mot « bio » sur vos étiquettes.");
     } else {
       notes.push("Sans certification AB : interdiction légale stricte d'utiliser les mots « bio », « biologique », « éco » ou « organique » sur votre étal ou vos bocaux.");
     }

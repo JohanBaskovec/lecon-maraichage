@@ -32,7 +32,7 @@ explanation = "En hiver, les vivaces sont naturellement en dormance : elles ne t
 [[questions]]
 kind = "boolean"
 id = "planche-q3"
-prompt = "Vrai ou faux : en fin de culture, il faut systématiquement arracher toutes les racines saines des légumes terminés et affiner la terre en poussière très fine au râteau."
+prompt = "Vrai ou Faux : En fin de culture, il faut systématiquement arracher toutes les racines saines des légumes terminés et affiner la terre en poussière très fine au râteau."
 answer = false
 explanation = "Faux ! Couper les tiges saines au ras du sol au sécateur laisse les racines nourrir les vers et champignons tout en laissant des galeries gratuites ; et affiner en poussière fine provoque une croûte de battance dure dès la première pluie (on garde toujours de petits grumeaux)."
 
@@ -55,7 +55,7 @@ id = "planche-q5"
 prompt = "Remettez dans l'ordre les 4 étapes pour créer une planche permanente sur une pelouse sans motoculteur :"
 steps = [
   "Tondre l'herbe très ras puis arroser copieusement la zone",
-  "Poser cartons sans scotch et paillage (ou bâche opaque) jusqu'à décomposition de l'herbe",
+  "Poser des cartons sans ruban adhésif et un paillage (ou bâche opaque) jusqu'à décomposition de l'herbe",
   "Délimiter la planche de 80 cm au cordeau et pailler les passe-pieds autour",
   "Étaler 3 à 5 cm de compost mûr sur la planche (à la création) et aérer sans retourner à la grelinette"
 ]

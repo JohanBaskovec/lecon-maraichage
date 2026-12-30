@@ -209,7 +209,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Tuyau de descente &amp; crochets</span>
             <strong class="calc-kpi-val">${escapeHtml(pipe)}</strong>
-            <small>≈ ${hooks} crochets (entraxe 45 cm max)</small>
+            <small>≈ ${hooks} crochets (entraxe 45 cm maximum)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Dénivelé total (pente 3–5 mm/m)</span>
@@ -221,7 +221,7 @@ if (host) {
         <div class="lab-diagnosis ${needsExpJoint || state.roofM2 > 100 ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
           <p style="margin:0 0 0.4rem 0;"><strong>Dilatation thermique estimée (ΔT 30 °C) :</strong> ≈ <strong>${expansionMm} mm</strong> sur ${state.gutterLen} m.${needsExpJoint ? " <strong>Joint de dilatation obligatoire</strong> au-delà de 10–12 m en zinc soudé !" : " Laissez les extrémités libres de coulisser (raccords à bague souple en PVC)."}</p>
           <p style="margin:0 0 0.4rem 0;"><strong>Récupération d'eau de pluie :</strong> installez une <strong>crapaudine</strong> dans la naissance pour stopper feuilles et mousses avant la descente.</p>
-          <p style="margin:0;"><strong>Sécurité hauteur :</strong> échelle attachée dépassant l'égout de 1 m, zéro pied sur toit humide/moussu ou fibrociment (risque chute + amiante avant 1997).</p>
+          <p style="margin:0;"><strong>Sécurité hauteur :</strong> échelle attachée dépassant l'égout de 1 m, zéro pied sur toit humide/moussu ou fibrociment (risque de chute + amiante avant 1997).</p>
         </div>
       `;
 

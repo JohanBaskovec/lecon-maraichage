@@ -40,7 +40,7 @@ options = [
   "La mâche, la roquette, le mesclun essoré et les jeunes pousses d'épinard en caisses perforées."
 ]
 correct_index = 1
-explanation = "Les cultures tropicales/chaleur (tomate, basilic, patate douce, courge, aubergine) subissent des lésions cellulaires irréversibles sous 10–12 °C !"
+explanation = "Les cultures tropicales ou exigeantes en chaleur (tomate, basilic, patate douce, courge, aubergine) subissent des lésions cellulaires irréversibles sous 10–12 °C !"
 
 [[questions]]
 id = "low-q4"

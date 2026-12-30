@@ -13,7 +13,7 @@ options = [
   "Un simple fil électrique à 50 cm de haut suffit en bordure de forêt"
 ]
 correct_index = 1
-explanation = "La biosécurité porcine est tolérance zéro en France : EDE dès 1 porc, double barrière anti-sangliers, zéro déchets de cuisine carnés (vecteur majeur de la PPA), et analyse trichine indispensable sur porc plein air !"
+explanation = "La biosécurité porcine est tolérance zéro en France : EDE dès 1 porc, double barrière anti-sangliers, zéro déchet de cuisine carné (vecteur majeur de la PPA), et analyse trichine indispensable sur porc plein air !"
 
 [[questions]]
 id = "elev4-q2"

@@ -47,7 +47,7 @@ options = [
   "Pour limiter la hauteur à un mètre et renforcer la résistance des racines au froid."
 ]
 correct_index = 0
-explanation = "Toute fleur formée après le 20 août manque de chaleur automnale : étêter la tête redirige les sucres vers les grappes déjà formées."
+explanation = "Toute fleur formée après le 20 août manque de chaleur automnale : étêter le plant redirige les sucres vers les grappes déjà formées."
 
 [[questions]]
 id = "sola-q5"

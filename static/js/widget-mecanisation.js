@@ -65,8 +65,8 @@ if (host) {
       hoursSaved = Math.round(145 + (s.areaM2 / 1000) * 28 + (s.slope === "pente" ? 45 : 0));
       equipment = [
         "Houe maraîchère, semoir manuel de précision et grelinette 5 dents",
-        "Brouette assistée sur batterie (indispensable en pente ou pour le compost) + pulvérisateur batterie",
-        "Location ponctuelle (2 j/an) ou partage voisinage pour le gros broyeur BRF",
+        "Brouette assistée sur batterie (indispensable en pente ou pour le compost) + pulvérisateur sur batterie",
+        "Location ponctuelle (2 jours/an) ou partage entre voisins pour le gros broyeur BRF",
       ];
     }
 
@@ -109,7 +109,7 @@ if (host) {
       verdict = "warn";
       msg = `Investissement lourd pour cette surface (${costFmt} € par heure économisée) : privilégiez la location ponctuelle, l'occasion révisée ou la mutualisation en CUMA avant d'acheter neuf.`;
     } else if (tierKey === "tracteur") {
-      msg = `Sur ${(s.areaM2 / 10000).toFixed(2).replace(".", ",")} ha, le tracteur en voies fixes est cohérent (~${costFmt} €/h gagnée) à condition stricte de ne jamais rouler sur les planches ni sur sol humide.`;
+      msg = `Sur ${(s.areaM2 / 10000).toFixed(2).replace(".", ",")} ha, le tracteur en voies fixes est cohérent (~${costFmt} € par heure gagnée) à condition stricte de ne jamais rouler sur les planches ni sur sol humide.`;
     }
 
     return {
@@ -153,12 +153,12 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Palier recommandé</span>
             <strong class="calc-kpi-val" style="font-size:1.05rem;">${escapeHtml(r.tierName)}</strong>
-            <small>Préservation sol : ${r.soilScore}/100</small>
+            <small>Préservation du sol : ${r.soilScore}/100</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Investissement / Coût annuel complet</span>
             <strong class="calc-kpi-val">${r.totalCapex.toLocaleString("fr-FR")} €</strong>
-            <small>~${r.annualFullCost.toLocaleString("fr-FR")} € / an (amort. ${r.amortYears} ans + entretien)</small>
+            <small>~${r.annualFullCost.toLocaleString("fr-FR")} € / an (amortissement ${r.amortYears} ans + entretien)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Temps économisé / Ratio</span>
@@ -189,7 +189,7 @@ if (host) {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Simulateur d'équipement &amp; ROI • Chapitre 21.6</p>
+          <p class="lab-kicker">Simulateur d'équipement &amp; rentabilité • Chapitre 21.6</p>
           <h3>Calibrez votre niveau de mécanisation et d'automatisation</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
@@ -228,7 +228,7 @@ if (host) {
       <div class="lab-checks-row" style="display:flex;flex-wrap:wrap;gap:0.75rem 1.25rem;margin:0.85rem 0 1rem;">
         <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.95rem;cursor:pointer;">
           <input type="checkbox" data-c="hasWaxVents" ${state.hasWaxVents ? "checked" : ""} />
-          <span>Ouvrants auto (vérins cire / thermostat)</span>
+          <span>Ouvrants automatiques (vérins à cire / thermostat)</span>
         </label>
         <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.95rem;cursor:pointer;">
           <input type="checkbox" data-c="hasAutoIrrigation" ${state.hasAutoIrrigation ? "checked" : ""} />
@@ -236,7 +236,7 @@ if (host) {
         </label>
         <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.95rem;cursor:pointer;">
           <input type="checkbox" data-c="hasTensiometer" ${state.hasTensiometer ? "checked" : ""} />
-          <span>Tensiomètre sol (zéro surarrosage)</span>
+          <span>Tensiomètre de sol (zéro surarrosage)</span>
         </label>
       </div>
 

@@ -1,4 +1,4 @@
-title = "Contrôle du chapitre 22.5 — Commercialisation (étal, AMAP, chefs) & main-d'œuvre légale (Entraide, WWOOFing, TESA)"
+title = "Contrôle du chapitre 22.5 — Commercialisation (étal, AMAP, chefs) & main-d'œuvre légale (entraide, WWOOFing, TESA)"
 intro = "Huit questions concrètes pour optimiser la rentabilité de vos débouchés directs, pérenniser une AMAP et recruter ou collaborer en toute conformité juridique."
 
 [[questions]]
@@ -32,7 +32,7 @@ explanation = "Une vraie AMAP repose sur un contrat direct producteur–mangeur 
 [[questions]]
 id = "fonc5-q3"
 kind = "choice"
-prompt = "Quel est le délai légal maximal de paiement autorisé par le Code de commerce (art. L443-1) lorsqu'un maraîcher vend des légumes frais périssables à un restaurateur ?"
+prompt = "Quel est le délai légal maximal de paiement autorisé par le Code de commerce (art. L. 443-1) lorsqu'un maraîcher vend des légumes frais périssables à un restaurateur ?"
 options = [
   "90 jours fin de mois",
   "30 jours après la fin de la décade de livraison",
@@ -40,12 +40,12 @@ options = [
   "Aucun délai légal n'existe pour les denrées agricoles"
 ]
 correct_index = 1
-explanation = "Pour les produits alimentaires périssables (légumes frais), l'article L443-1 du Code de commerce plafonne strictement le délai de paiement à 30 jours après la fin de la décade de livraison."
+explanation = "Pour les produits alimentaires périssables (légumes frais), l'article L. 443-1 du Code de commerce plafonne strictement le délai de paiement à 30 jours après la fin de la décade de livraison."
 
 [[questions]]
 id = "fonc5-q4"
 kind = "choice"
-prompt = "Qui peut légalement bénéficier du cadre de l'entraide agricole défini par l'article L325-1 du Code rural ?"
+prompt = "Qui peut légalement bénéficier du cadre de l'entraide agricole défini par l'article L. 325-1 du Code rural ?"
 options = [
   "Tout ami, voisin salarié de bureau ou client de l'AMAP venu donner un coup de main régulier contre des paniers de légumes",
   "Uniquement des agriculteurs chefs d'exploitation entre eux, dans le cadre d'échanges gratuits et réciproques de travail ou de matériel",
@@ -53,7 +53,7 @@ options = [
   "Les stagiaires sans convention pendant les vacances scolaires"
 ]
 correct_index = 1
-explanation = "L'entraide agricole (art. L325-1 à L325-3 CRPM) est STRICTEMENT réservée aux agriculteurs entre eux, à titre gratuit et réciproque. Un non-agriculteur rémunéré en légumes ou travaillant régulièrement sous vos ordres n'entre jamais dans ce cadre !"
+explanation = "L'entraide agricole (art. L. 325-1 à L. 325-3 CRPM) est STRICTEMENT réservée aux agriculteurs entre eux, à titre gratuit et réciproque. Un non-agriculteur rémunéré en légumes ou travaillant régulièrement sous vos ordres n'entre jamais dans ce cadre !"
 
 [[questions]]
 id = "fonc5-q5"
@@ -90,6 +90,6 @@ steps = [
   "Créer son compte employeur sur le portail MSA et préparer le Registre Unique du Personnel ainsi que le DUERP",
   "Saisir le volet embauche TESA en ligne (avec option TO-DE) AVANT la première minute de travail et faire signer le contrat généré",
   "Réaliser un briefing clair des standards de récolte/ergonomie au champ et noter précisément les heures effectuées chaque jour",
-  "Déclarer les heures en fin de mois/contrat sur le portail TESA pour éditer automatiquement la fiche de paie (dont 10 % congés payés), le certificat de travail et l'attestation France Travail"
+  "Déclarer les heures en fin de mois/contrat sur le portail TESA pour éditer automatiquement la fiche de paie (dont 10 % de congés payés), le certificat de travail et l'attestation France Travail"
 ]
 explanation = "La règle absolue est que la déclaration TESA (valant DPAE) soit toujours enregistrée AVANT la prise de poste — jamais après coup ni pour une « journée d'essai gratuite » !"

@@ -112,7 +112,7 @@ const CASES = [
       "Vos fraisiers arrivent en année 3 et émettent de longues tiges rampantes portant de petites rosettes de feuilles.",
     options: [
       {
-        label: "Poser 2 ou 3 stolons vigoureux sur des petits godets de terreau, attendre 3 semaines qu'ils s'enracinent, puis couper le lien au pied mère",
+        label: "Poser 2 ou 3 stolons vigoureux sur des petits godets de terreau, attendre 3 semaines qu'ils s'enracinent, puis couper le lien au pied-mère",
         ok: true,
         feedback:
           "Super ! Vous obtenez des plants gratuits, vigoureux et déjà adaptés à votre jardin pour créer la nouvelle planche d'année 4.",
@@ -127,7 +127,7 @@ const CASES = [
         label: "Laisser tous les stolons envahir toute la planche sans jamais éclaircir pendant 6 ans",
         ok: false,
         feedback:
-          "Un tapis trop dense épuise le pied mère, bloque l'air et favorise la pourriture grise : mieux vaut sélectionner les plus beaux stolons et renouveler ailleurs.",
+          "Un tapis trop dense épuise le pied-mère, bloque l'air et favorise la pourriture grise : mieux vaut sélectionner les plus beaux stolons et renouveler ailleurs.",
       },
     ],
   },
@@ -144,6 +144,6 @@ mountCaseQuizWidget({
   resetLabel: "Recommencer les 5 cas",
   minPassScore: 4,
   passMessage: "Bravo ! Vos planches vivaces produiront fidèlement pendant des années.",
-  failMessage: "Relisez les feedbacks et retentez pour décrocher au moins 4/5 !",
+  failMessage: "Relisez les explications et retentez pour décrocher au moins 4/5 !",
   cases: CASES,
 });

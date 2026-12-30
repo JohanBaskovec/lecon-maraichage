@@ -281,7 +281,7 @@ if (host) {
               🌡 Sol : ${escapeHtml(m.tempDelta)}
             </span>
             <span style="padding:0.14rem 0.48rem;border-radius:999px;background:var(--paper-warm);color:var(--ink-soft);font-weight:600;">
-              💧 Évap. réduite : ${escapeHtml(m.waterSaved)}
+              💧 Évaporation réduite : ${escapeHtml(m.waterSaved)}
             </span>
           </div>
         </button>
@@ -312,7 +312,7 @@ if (host) {
           <h3>Bar à paillis : choisissez le bon manteau selon la saison &amp; la culture</h3>
         </div>
         <span class="lab-badge ${completed ? "is-done" : ""}" aria-live="polite">
-          ${completed ? `✓ Validé (${solvedCount}/${SCENARIOS.length})` : `${solvedCount} / ${SCENARIOS.length} réussis (≥ ${MIN_PASS} requis)`}
+          ${completed ? `✓ Validé (${solvedCount}/${SCENARIOS.length})` : `${solvedCount} / ${SCENARIOS.length} réussi${solvedCount > 1 ? "s" : ""} (≥ ${MIN_PASS} requis)`}
         </span>
       </div>
 
@@ -357,7 +357,7 @@ if (host) {
                 <small>${escapeHtml(pickedMulch.profile)}</small>
               </div>
               <div class="calc-kpi">
-                <span class="calc-kpi-label">Effet température sol</span>
+                <span class="calc-kpi-label">Effet sur la température du sol</span>
                 <strong class="calc-kpi-val">${escapeHtml(pickedMulch.tempDelta)}</strong>
                 <small>${pickedMulch.id === "sol-nu" ? "Par rapport à un sol paillé au printemps" : "Par rapport à un sol nu"}</small>
               </div>

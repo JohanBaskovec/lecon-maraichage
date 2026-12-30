@@ -18,7 +18,7 @@ explanation = "La standardisation géométrique est la clé du maraîchage sur p
 [[questions]]
 id = "mic-q2"
 kind = "choice"
-prompt = "Une analyse de sol de votre future parcelle de 400 m² indique : pH = 6,6 ; Matière Organique (MO) = 1,6 % ; CEC = 7 meq/100 g (sol sableux). Quelle est la priorité agronomique n° 1 ?"
+prompt = "Une analyse de sol de votre future parcelle de 400 m² indique : pH = 6,6 ; matière organique (MO) = 1,6 % ; CEC = 7 meq/100 g (sol sableux). Quelle est la priorité agronomique n° 1 ?"
 options = [
   "Chauler à 300 g/m² afin de remonter le pH au-dessus de 7,5 et d'améliorer la rétention des minéraux.",
   "Bâtir l'humus par des apports fractionnés de compost mûr et d'engrais verts, le pH étant déjà bon.",

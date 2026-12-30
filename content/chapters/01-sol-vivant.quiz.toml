@@ -32,7 +32,7 @@ explanation = "Selon la loi de Stokes, la sédimentation classe les particules s
 kind = "boolean"
 id = "sol-q3"
 image = "test-boule-main.webp"
-prompt = "Vrai ou faux : travailler une terre argileuse juste après une grosse pluie facilite l'aération et améliore sa structure."
+prompt = "Vrai ou Faux : Travailler une terre argileuse juste après une grosse pluie facilite l'aération et améliore sa structure."
 answer = false
 explanation = "Faux ! Travailler une terre gorgée d'eau (surtout argileuse) lisse et compacte les agrégats, formant des mottes dures comme de la brique en séchant. On attend toujours que le sol soit « ressuyé » (la boule s'effrite sous le pouce)."
 

@@ -10,7 +10,7 @@ if (host) {
     {
       id: "argileux",
       label: "Sol argileux lourd",
-      hint: "Terre dense et collante : privilégiez un bon bras de levier (4 dents max) pour préserver le dos et l'acier.",
+      hint: "Terre dense et collante : privilégiez un bon bras de levier (4 dents maximum) pour préserver le dos et l'acier.",
     },
     {
       id: "franc",
@@ -80,7 +80,7 @@ if (host) {
     },
     {
       id: "arrosoir",
-      name: "Arrosoir 11 L à pomme fine orientée haut",
+      name: "Arrosoir 11 L à pomme fine orientée vers le haut",
       price: 22,
       gestures: ["arroser"],
       tag: "Arrosage doux",
@@ -103,7 +103,7 @@ if (host) {
       name: "Cordeau maison (2 piquets + ficelle)",
       price: 0,
       gestures: ["aligner"],
-      tag: "0 € · Récup' maline",
+      tag: "0 € · Récupération astucieuse",
       tone: "good",
       desc: "Deux bâtons de noisetier et une ficelle de chanvre tendue : des rangs droits facilitent ensuite tout le sarclage !",
       icon: toolThumb("glossaire-cordeau.webp", "Cordeau de jardin"),
@@ -136,14 +136,14 @@ if (host) {
     },
     {
       id: "kit_plastique",
-      name: "Kit 3 mini-outils plastique fragile",
+      name: "Lot de 3 mini-outils en plastique fragile",
       price: 14,
       gestures: [],
       tag: "Piège qualité",
       tone: "trap",
       trap: true,
       trapMsg:
-        "Kit plastique premier prix : casse dès le premier caillou ou terre sèche, et oblige à jardiner courbé ou à genoux — une fausse économie.",
+        "Lot en plastique premier prix : casse dès le premier caillou ou sur terre sèche, et oblige à jardiner courbé ou à genoux — une fausse économie.",
       desc: "Manches courts et plastique cassant : inconfortable pour le dos et vite à la poubelle.",
       icon: toolThumb("glossaire-transplantoir.webp", "Petits outils à main"),
     },
@@ -155,7 +155,7 @@ if (host) {
       tag: "Bonus optionnel",
       tone: "bonus",
       bonus: true,
-      desc: "Pratique pour récolter et tailler, mais non indispensable Jour 1 si votre panier frôle déjà les 180 €.",
+      desc: "Pratique pour récolter et tailler, mais non indispensable dès le jour 1 si votre panier frôle déjà les 180 €.",
       icon: toolThumb("glossaire-secateur.webp", "Sécateur de jardin"),
     },
   ];
@@ -373,7 +373,7 @@ if (host) {
     if (clayMismatch) {
       alerts.push({
         level: "warn",
-        text: "Alerte compatibilité sol argileux : la grelinette 5 dents large demande trop d'effort en terre lourde et risque de plier ou de fatiguer le dos. Passez sur la grelinette 4 dents (75 €) !",
+        text: "Alerte compatibilité sol argileux : la grelinette 5 dents large demande trop d'effort en terre lourde et risque de plier ou de fatiguer le dos. Optez pour la grelinette 4 dents (75 €) !",
       });
     }
     if (duplicateGrelinette) {

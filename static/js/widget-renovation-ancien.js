@@ -17,7 +17,7 @@ if (host) {
     terre_crue: {
       label: "Terre crue (pisé, bauge, colombage torchis)",
       lime: "Enduit terre-sable ou chaux aérienne CL 90 très souple (le ciment décolle en plaques et fait fondre le pied de mur !).",
-      insulation: "Enduit terre-paille (8–12 cm) ou béton de chanvre banché — toujours avec bonnes bottes pierre + grand débord de toit.",
+      insulation: "Enduit terre-paille (8–12 cm) ou béton de chanvre banché — toujours avec de bonnes bottes en pierre + grand débord de toit.",
     },
     brique_ancienne: {
       label: "Brique pleine ancienne (avant 1948)",
@@ -35,7 +35,7 @@ if (host) {
     placo_pse: {
       label: "Doublage placo + polystyrène (PSE) ou lambris fermé",
       danger: true,
-      action: "Démonter le doublage étanche : l'humidité piégée derrière provoque moisissures invisibles, salpêtre et pourrissement des têtes de poutres (risque mérule en zone confinée !).",
+      action: "Démonter le doublage étanche : l'humidité piégée derrière provoque moisissures invisibles, salpêtre et pourrissement des têtes de poutres (risque de mérule en zone confinée !).",
     },
     peinture_etanche: {
       label: "Peinture plastique / glycéro / hydrofuge filmogène",
@@ -57,7 +57,7 @@ if (host) {
         "1. Réparez gouttières, descentes d'eau et contre-pentes extérieures (éloigner la pluie de 1 m).",
         "2. Piquez les enduits ciment bas et supprimez les revêtements étanches.",
         "3. Si un drain est nécessaire : posez-le gravitairement SANS JAMAIS creuser plus bas que l'assise des fondations !",
-        "4. Laissez sécher puis rejointer/enduire à la chaux naturelle pure + correction chaux-chanvre.",
+        "4. Laissez sécher puis rejointoyez/enduisez à la chaux naturelle pure + correction chaux-chanvre.",
       ],
       forbidden: "Injections de résine à l'aveugle, enduit hydrofuge ciment ou cache-misère en lambris PVC.",
     },
@@ -76,7 +76,7 @@ if (host) {
       cause: "Faible résistance thermique de la pierre massive (R ≈ 0,3–0,4) générant un fort rayonnement froid vers les occupants.",
       protocol: [
         "1. Vérifiez l'absence d'infiltrations et de ciment existant.",
-        "2. Appliquez 5–8 cm d'enduit chaux-chanvre (ou 8–12 cm terre-paille) en contact intime sans lame d'air, ou 10–14 cm de fibre de bois capillaire.",
+        "2. Appliquez 5–8 cm d'enduit chaux-chanvre (ou 8–12 cm de terre-paille) en contact intime sans lame d'air, ou 10–14 cm de fibre de bois capillaire.",
         "3. Privilégiez d'abord l'isolation des combles (R ≥ 8–10) : 30 % des pertes de chaleur !",
       ],
       forbidden: "Doublage placo + polystyrène ou laine minérale derrière une lame d'air froide non ventilée.",
@@ -85,7 +85,7 @@ if (host) {
       label: "Odeur de champignon / bois sombres près des appuis de poutres",
       cause: "Risque de pourriture fongique (voire mérule si confinement + humidité > 20 %) ou xylophages (vrillette/capricorne) dans les têtes de solives.",
       protocol: [
-        "1. Ouvrez et ventilez immédiatement la zone confinée ; stoppez toute source d'eau (fuite toit/gouttière/ciment).",
+        "1. Ouvrez et ventilez immédiatement la zone confinée ; stoppez toute source d'eau (fuite de toit ou de gouttière, ciment).",
         "2. Sondez la profondeur des bois au poinçon ; en cas de mycélium blanc cotonneux (mérule), faites diagnostiquer sans délai.",
         "3. Libérez les têtes de poutres de tout ciment (scellement à la chaux ou sabot ventilé).",
       ],
@@ -118,7 +118,7 @@ if (host) {
       out.innerHTML = `
         <div class="lab-diagnosis ${c.danger ? "is-warn" : "is-ok"}" aria-live="polite">
           <p><strong>Cause physique probable :</strong> ${escapeHtml(s.cause)}</p>
-          <p style="margin-top:0.45rem;"><strong>Diagnostic revêtement actuel :</strong> ${escapeHtml(c.action)}</p>
+          <p style="margin-top:0.45rem;"><strong>Diagnostic du revêtement actuel :</strong> ${escapeHtml(c.action)}</p>
         </div>
         <div class="lab-diagnosis is-ok" style="margin-top:0.75rem;">
           <p><strong>Plan de restauration perspirante (${escapeHtml(w.label)}) :</strong></p>

@@ -82,7 +82,7 @@ if (host) {
     } else if (!isAC && I >= 60) {
       isWarn = true;
       alerts.push(
-        `Fort courant continu (${fmt(I, 1)} A) : risque majeur d'échauffement sur bornes mal serties ! Utilisez des cosses cuivre serties à la pince hexagonale, un fusible ANL / MEGA ${protectionA} A à < 15 cm du (+) batterie et envisagez du 24 V ou 48 V.`
+        `Fort courant continu (${fmt(I, 1)} A) : risque majeur d'échauffement sur bornes mal serties ! Utilisez des cosses cuivre serties à la pince hexagonale, un fusible ANL / MEGA ${protectionA} A à moins de 15 cm du (+) batterie et envisagez du 24 V ou 48 V.`
       );
     } else if (isAC) {
       alerts.push(
@@ -90,7 +90,7 @@ if (host) {
       );
     } else {
       alerts.push(
-        `Circuit ${state.voltage} V DC sain : câble cuivre multibrin ${chosen.mm2.toString().replace(".", ",")} mm² protégé par un fusible DC ${protectionA} A (ATO/MIDI/ANL) à < 15 cm de la borne (+) batterie + coupe-circuit DC.`
+        `Circuit ${state.voltage} V DC sain : câble cuivre multibrin ${chosen.mm2.toString().replace(".", ",")} mm² protégé par un fusible DC ${protectionA} A (ATO/MIDI/ANL) à moins de 15 cm de la borne (+) batterie + coupe-circuit DC.`
       );
     }
 
@@ -134,12 +134,12 @@ if (host) {
             <small>Sous ${state.voltage} V ${r.isAC ? "AC" : "DC"}</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Section cuivre min.</span>
+            <span class="calc-kpi-label">Section cuivre minimale</span>
             <strong class="calc-kpi-val">${r.chosen.mm2.toString().replace(".", ",")} mm²</strong>
             <small>Calcul brut : ${fmt(r.rawS, 1)} mm² (ΔU ≤ ${state.maxDropPct} %)</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">${r.isAC ? "Disjoncteur max" : "Fusible DC (+)"}</span>
+            <span class="calc-kpi-label">${r.isAC ? "Disjoncteur maximal" : "Fusible DC (+)"}</span>
             <strong class="calc-kpi-val">${r.protectionA} A</strong>
             <small>Chute réelle : ${fmt(r.realDropPct, 2)} %</small>
           </div>

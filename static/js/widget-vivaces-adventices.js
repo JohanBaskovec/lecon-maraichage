@@ -51,7 +51,7 @@ const CASES = [
         label: "Couper toutes les tiges à ras du sol dès aujourd'hui (stade bouton fermé = réserves racinaires au plus bas) et répéter sur chaque repousse avant floraison",
         ok: true,
         feedback:
-          "Timing parfait ! Couper au stade bouton fermé frappe le chardon juste après son plus gros investissement énergétique et empêche toute dissémination de graines.",
+          "Moment idéal ! Couper au stade bouton fermé frappe le chardon juste après son plus gros investissement énergétique et empêche toute dissémination de graines.",
       },
       {
         label: "Attendre fin juillet que les fleurs s'ouvrent et fassent du duvet blanc avant de tondre",
@@ -97,7 +97,7 @@ const CASES = [
         label: "Tenter de creuser une tranchée de 2 mètres de profondeur à la pioche pour retirer chaque rhizome noir",
         ok: false,
         feedback:
-          "Épuisant et inutile : le moindre fragment de rhizome restant à 1,5 m repartira, alors que l'ombrage + drainage la calment sans détruire votre sol !",
+          "Épuisant et inutile : le moindre fragment de rhizome restant à 1,5 m repartira, alors que l'ombrage et le drainage la calment sans détruire votre sol !",
       },
     ],
   },

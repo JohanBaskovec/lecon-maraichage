@@ -5,7 +5,7 @@ intro = "Cinq questions clés pour diagnostiquer les parasites de la basse-cour,
 id = "elev7-q1"
 kind = "choice"
 image = "sante-animale-soins-varroa.webp"
-prompt = "Vos poules ont la crête pâle et refusent de rentrer au poulailler le soir, mais vous ne voyez aucun parasite sur elles en plein jour. Quel test simple faire en priorité ?"
+prompt = "Vos poules ont la crête pâle et refusent de rentrer au poulailler le soir, mais vous ne voyez aucun parasite sur elles en plein jour. Quel test simple faut-il faire en priorité ?"
 options = [
   "Donner un antibiotique à large spectre dans l'eau sans examen",
   "Frotter une feuille blanche sous les perchoirs la nuit à la lampe torche pour détecter les poux rouges (acariens nocturnes cachés le jour dans les fentes du bois)",
@@ -22,7 +22,7 @@ prompt = "Quel geste de prévention simple évite quasiment à 100 % la météor
 options = [
   "Les lâcher à jeun dès l'aube dans la luzerne couverte de rosée",
   "Leur donner du pain sec ou un seau de blé juste avant la pâture",
-  "Distribuer toujours du bon foin sec AVANT la sortie sur trèfle ou luzerne jeune humide et opérer des transitions lentes sur 10–15 jours",
+  "Toujours distribuer du bon foin sec AVANT la sortie sur trèfle ou luzerne jeune humide et opérer des transitions lentes sur 10–15 jours",
   "Supprimer complètement l'eau de boisson avant la mise à l'herbe"
 ]
 correct_index = 2

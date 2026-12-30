@@ -219,7 +219,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-economie-microferme.webp",
         title: "Repères économiques, marge horaire et circuits de vente d'une micro-ferme bio-intensive",
         caption: "Schéma 21.5 — Sur 1 500 à 3 000 m² manuels, la viabilité dépend d'abord de la marge horaire par culture, des tunnels froids, de l'ergonomie et d'une vraie coupure hivernale.",
-        alt: "Planche infographique aquarelle en 3 volets : repères de surface (2 000 m², 35–55 paniers/sem., 35–55 k€ CA, 40–45 h/sem.), classement des marges horaires par culture (mesclun/radis/herbes très élevée jusqu'à pommes de terre/courges faible), et comparaison des circuits courts (AMAP, marché plein vent, vente à la ferme).",
+        alt: "Planche infographique aquarelle en 3 volets : repères de surface (2 000 m², 35–55 paniers par semaine, 35–55 k€ de chiffre d'affaires, 40–45 h par semaine), classement des marges horaires par culture (mesclun/radis/herbes très élevée jusqu'à pommes de terre/courges faible), et comparaison des circuits courts (AMAP, marché plein vent, vente à la ferme).",
     },
     DiagramPlate {
         id: "legumes-perpetuels",
@@ -266,7 +266,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
     DiagramPlate {
         id: "test-vess-microbio",
         file: "schema-test-vess-microbio.webp",
-        title: "Échelle du test bêche VESS (Sq1 à Sq5) et gradient microbiologique Champignons / Bactéries (ratio F:B)",
+        title: "Échelle du test bêche VESS (Sq1 à Sq5) et gradient microbiologique champignons / bactéries (ratio F:B)",
         caption: "Schéma 20.2 — Comparer un bloc grumeleux aéré (Sq1) à un bloc compacté asphyxié (Sq5), et adapter ses apports carbonés ou azotés à la dynamique microbienne du sol.",
         alt: "Planche aquarelle en 2 niveaux : en haut les scores du test bêche VESS (Sq1 grumeleux idéal, Sq3 mottes fermes, Sq5 compacté asphyxié) ; en bas le gradient écologique des sols plutôt bactériens (annuelles pionnières, choux, épinards, betteraves) vers des sols mixtes équilibrés (majorité des légumes) jusqu'aux sols plus fongiques (petits fruits, arbres).",
     },
@@ -287,7 +287,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
     DiagramPlate {
         id: "eau-hors-reseau",
         file: "schema-eau-hors-reseau.webp",
-        title: "Boucle d'eau hors-réseau : récupération pluie, pompe solaire 12 V, château d'eau gravitaire et phytoépuration",
+        title: "Boucle d'eau hors réseau : récupération pluie, pompe solaire 12 V, château d'eau gravitaire et phytoépuration",
         caption: "Schéma 23.2 — Stocker l'énergie solaire en hauteur (2 m = 0,2 bar gravitaire, zéro batterie) et épurer l'eau de lavage des légumes dans un lit planté de roseaux et d'iris.",
         alt: "Schéma technique et botanique aquarelle en 4 étapes : 1. Récupération pluie + filtre à feuilles vers citerne, 2. Panneau et pompe solaire 12 V sans batterie, 3. Château d'eau à 2 m (0,2 bar gravitaire) alimentant goutte-à-goutte basse pression et table de lavage, 4. Bassin de phytoépuration à graviers planté de roseaux et d'iris jaunes.",
     },
@@ -331,7 +331,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-reglementation-elevage-arbre.webp",
         title: "Réglementation élevage en France : déclarations dès le 1ᵉʳ animal & vente directe",
         caption: "Schéma 25.10 — Synthèse réglementaire par filière (abeilles, volailles/œufs UE 2022/2258, ruminants/porcs et lait cru Paquet Hygiène CE 852/853-2004, équidés/lapins et abattage Art. R. 214-70 / R. 214-73) + socle commun (fumier ≥ 35 m cours d'eau, PLU, bien-être Art. 515-14 C. civ.).",
-        alt: "Arbre décisionnel réglementaire en 4 colonnes : 1. Abeilles et miel (NAPI dès la 1ʳᵉ ruche, déclaration sept.–déc., écran ≥ 2 m Art. L. 211-7, zéro miel < 1 an ; vente directe SIRET, miellerie, étiquetage complet) ; 2. Volailles et œufs (mairie Cerfa 15472 ≤ 50 plein air, influenza aviaire, prophylaxie Salmonella obligatoire ≥ 250 pondeuses, ne jamais laver les œufs ; vente UE 2022/2258 DCR ≤ 28 j, dispense centre ≤ 250, marquage coquille dispensé ≤ 250 à la ferme mais obligatoire 51–250 sur marché local) ; 3. Ruminants et porcs (EDE + identification boucles/tatouage + registre dès le 1ᵉʳ animal, vétérinaire sanitaire obligatoire dès 1 bovin, ovin ou caprin et dès 1 porc reprod. ou 2 porcs charcutiers, prophylaxie brucellose dès 6 ovins/caprins > 6 mois et dès le 1ᵉʳ animal en cas de vente laitière ; lait cru/fromages DDPP, autorisation préfectorale lait cru liquide, Paquet Hygiène CE 852/853-2004, PMS et labo) ; 4. Équidés et lapins (puce + SIRE + lieu de détention IFCE dès le 1ᵉʳ équidé, véto ≥ 3 ; abattage familial Art. R. 214-70 / R. 214-73 interdit bovins/équidés, 0 vente/don, étourdissement CE 1099/2009 ; vente abattoir agréé ou EANA < 25 000 éq.-poulets/an). Socle commun : stockage fumier ≥ 35 m cours d'eau/puits (RSD), PLU et bien-être animal.",
+        alt: "Arbre décisionnel réglementaire en 4 colonnes : 1. Abeilles et miel (NAPI dès la 1ʳᵉ ruche, déclaration sept.–déc., écran ≥ 2 m Art. L. 211-7, zéro miel < 1 an ; vente directe SIRET, miellerie, étiquetage complet) ; 2. Volailles et œufs (mairie Cerfa 15472 ≤ 50 plein air, influenza aviaire, prophylaxie Salmonella obligatoire ≥ 250 pondeuses, ne jamais laver les œufs ; vente UE 2022/2258 DCR ≤ 28 j, dispense centre ≤ 250, marquage coquille dispensé ≤ 250 à la ferme mais obligatoire 51–250 sur marché local) ; 3. Ruminants et porcs (EDE + identification boucles/tatouage + registre dès le 1ᵉʳ animal, vétérinaire sanitaire obligatoire dès 1 bovin, ovin ou caprin et dès 1 porc reproducteur ou 2 porcs charcutiers, prophylaxie brucellose dès 6 ovins/caprins > 6 mois et dès le 1ᵉʳ animal en cas de vente laitière ; lait cru/fromages DDPP, autorisation préfectorale lait cru liquide, Paquet Hygiène CE 852/853-2004, PMS et laboratoire) ; 4. Équidés et lapins (puce + SIRE + lieu de détention IFCE dès le 1ᵉʳ équidé, vétérinaire sanitaire ≥ 3 ; abattage familial Art. R. 214-70 / R. 214-73 interdit bovins/équidés, 0 vente/don, étourdissement CE 1099/2009 ; vente abattoir agréé ou EANA < 25 000 équivalents-poulets/an). Socle commun : stockage fumier ≥ 35 m cours d'eau/puits (RSD), PLU et bien-être animal.",
     },
     DiagramPlate {
         id: "test-bocal-textures",
@@ -380,7 +380,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-zones-climatiques-france.webp",
         title: "Les 4 grands climats de France (dernières gelées) et concurrence racinaire des arbres",
         caption: "Schéma 1.6 — Situer sa fenêtre habituelle de dernières gelées selon sa région et garder 3 à 5 m de distance face aux racines superficielles d'un grand arbre.",
-        alt: "Planche en deux volets : à gauche, carte aquarelle de France métropolitaine et Corse présentant les 4 grandes zones climatiques et leurs dates habituelles de dernières gelées (Océanique mi-avril à début mai ; Tempéré de plaine mi-mai aux Saints de Glace ; Continental et Montagne fin mai à début juin ; Méditerranéen fin mars à mi-avril) ; à droite, coupe d'un grand arbre feuillu montrant ses racines absorbantes dans les 30 premiers cm s'étendant sur 1,5 à 2 fois la largeur de la couronne, avec une marge de sécurité de 3 à 5 m avant les planches potagères.",
+        alt: "Planche en deux volets : à gauche, carte aquarelle de France métropolitaine et Corse présentant les 4 grandes zones climatiques et leurs dates habituelles de dernières gelées (Océanique mi-avril à début mai ; Tempéré de plaine mi-mai aux saints de glace ; Continental et Montagne fin mai à début juin ; Méditerranéen fin mars à mi-avril) ; à droite, coupe d'un grand arbre feuillu montrant ses racines absorbantes dans les 30 premiers cm s'étendant sur 1,5 à 2 fois la largeur de la couronne, avec une marge de sécurité de 3 à 5 m avant les planches potagères.",
     },
     DiagramPlate {
         id: "meteo-jardinier-gel-pluie",
@@ -470,7 +470,7 @@ const DIAGRAMS: &[DiagramPlate] = &[
         id: "meteo-nuages-orientation",
         file: "schema-meteo-nuages-orientation.webp",
         title: "Météo de terrain & orientation sans GPS ni électronique",
-        caption: "Schéma 32.1 — Décrypter cirrus, cumulus et cumulonimbus, suivre les chutes rapides du baromètre, tracer un axe Est-Ouest au bâton d'ombre et pointer l'Étoile Polaire.",
+        caption: "Schéma 32.1 — Décrypter cirrus, cumulus et cumulonimbus, suivre les chutes rapides du baromètre, tracer un axe Est-Ouest au bâton d'ombre et pointer l'Étoile polaire.",
         alt: "Planche didactique aquarelle de météo et orientation : 1. Étages de nuages (cirrus annonciateurs d'un front à 24–36 h, cumulus de beau temps, cumulonimbus à enclume d'orage et de grêle) ; 2. Baromètre (chute > 4 hPa en 3 h = perturbation) et gelée radiative par nuit claire calme + explication Rayleigh de « rouge le soir » ; 3. Bâton d'ombre Ouest→Est en 30 min et montre corrigée de l'heure légale (−2 h été / −1 h hiver) ; 4. Grande Ourse (5×) vers Polaris et démystification de la mousse au Nord.",
     },
     DiagramPlate {
@@ -506,14 +506,14 @@ const DIAGRAMS: &[DiagramPlate] = &[
         file: "schema-viabilisation-tranchee-reseaux.webp",
         title: "Coupe d'une tranchée de viabilisation (VRD) et codes couleur",
         caption: "Schéma 29.4 — Organisation d'une tranchée technique : gaines TPC normalisées (rouge électricité, vert télécom, bleu eau potable hors gel, marron eaux usées à 2 % de pente sous l'eau potable), lit de sable et grillage avertisseur.",
-        alt: "Coupe technique aquarelle d'une tranchée de viabilisation de 80 à 120 cm de profondeur montrant le grillage avertisseur à 20–30 cm au-dessus des réseaux, le lit de sable ou gravillon fin (10 cm dessous, 15–20 cm dessus), la gaine rouge électrique (prof. ≥ 50 cm / 85 cm carrossable), la gaine verte télécom/fibre (écart ≥ 20 cm de l'électricité), la gaine bleue eau potable hors gel (80 cm à 1,00 m, PEHD alimentaire) et le tuyau marron eaux usées (pente 2 %, PVC CR8, toujours sous l'eau potable).",
+        alt: "Coupe technique aquarelle d'une tranchée de viabilisation de 80 à 120 cm de profondeur montrant le grillage avertisseur à 20–30 cm au-dessus des réseaux, le lit de sable ou gravillon fin (10 cm dessous, 15–20 cm dessus), la gaine rouge électrique (profondeur ≥ 50 cm / 85 cm carrossable), la gaine verte télécom/fibre (écart ≥ 20 cm de l'électricité), la gaine bleue eau potable hors gel (80 cm à 1,00 m, PEHD alimentaire) et le tuyau marron eaux usées (pente 2 %, PVC CR8, toujours sous l'eau potable).",
     },
     DiagramPlate {
         id: "systeme-solaire-48v-maison",
         file: "schema-systeme-solaire-48v-maison.webp",
         title: "Architecture solaire autonome (12 V / 24 V / 48 V) et saisonnalité",
-        caption: "Schéma 29.5 — Chaîne électrique hors-réseau complète (panneaux PV → coffret DC → MPPT → batteries LiFePO₄/BMS → convertisseur pur sinus → tableau AC 30 mA → terre ≤ 100 Ω) et chute hivernale de production (÷ 4 à 6 en décembre).",
-        alt: "Planche technique aquarelle de gauche à droite reliant en courant continu (DC, câbles forte section + fusibles à < 15 cm du positif batterie) les panneaux photovoltaïques orientés Sud (inclinaison latitude +10–15°, 48 V recommandé ≥ 3 kW), le coffret DC (sectionneur + parafoudre), le régulateur MPPT (+15 à 30 %), le parc LiFePO₄ + BMS (80 % DoD, pas de charge < 0 °C) et le convertisseur pur sinus 230 V, puis en courant alternatif (AC) le tableau NF C 15-100 avec différentiel 30 mA (liaison neutre-terre) relié à une prise de terre ≤ 100 Ω. En bas, graphique mensuel montrant une production passant d'environ 5 kWh/kWc·j en été à environ 1 kWh/kWc·j en décembre.",
+        caption: "Schéma 29.5 — Chaîne électrique hors réseau complète (panneaux PV → coffret DC → MPPT → batteries LiFePO₄/BMS → convertisseur pur sinus → tableau AC 30 mA → terre ≤ 100 Ω) et chute hivernale de production (÷ 4 à 6 en décembre).",
+        alt: "Planche technique aquarelle de gauche à droite reliant en courant continu (DC, câbles forte section + fusibles à < 15 cm du positif batterie) les panneaux photovoltaïques orientés Sud (inclinaison latitude +10–15°, 48 V recommandé ≥ 3 kW), le coffret DC (sectionneur + parafoudre), le régulateur MPPT (+15 à 30 %), le parc LiFePO₄ + BMS (80 % DoD, interdiction de charge sous 0 °C) et le convertisseur pur sinus 230 V, puis en courant alternatif (AC) le tableau NF C 15-100 avec différentiel 30 mA (liaison neutre-terre) relié à une prise de terre ≤ 100 Ω. En bas, graphique mensuel montrant une production passant d'environ 5 kWh/kWc·j en été à environ 1 kWh/kWc·j en décembre.",
     },
     DiagramPlate {
         id: "maison-bioclimatique-stockage",
@@ -639,7 +639,7 @@ DiagramPlate {
         file: "schema-marche-avant-haccp-prix.webp",
         title: "La marche en avant HACCP dans un atelier fermier de lavage, transformation et vente directe",
         caption: "Schéma 22.3 — Du quai sale (légumes terreux et déchets) jusqu'au comptoir de vente directe (étiquetage INCO et balance homologuée), les flux avancent en sens unique sans jamais se croiser.",
-        alt: "Coupe isométrique aquarelle annotée d'un atelier fermier organisé en marche en avant de gauche à droite : 1. Zone sale (entrée récolte brute terreuse, bac de lavage grossier, déchets compost jamais mélangés au côté propre) ; 2. Préparation propre (table inox, surfaces lavables, eau potable, lave-mains indépendant) ; 3. Cuisson et stérilisation (points critiques HACCP : barèmes température et pH, numéro de lot, Plan de Maîtrise Sanitaire, chambre froide 0 à +4 °C avec relevé quotidien) ; 4. Vente directe au comptoir (étiquetage INCO avec allergènes en gras et DDM/DLC, origine France, prix de revient complet et balance homologuée CE+M à vignette verte).",
+        alt: "Coupe isométrique aquarelle annotée d'un atelier fermier organisé en marche en avant de gauche à droite : 1. Zone sale (entrée récolte brute terreuse, bac de lavage grossier, déchets compost jamais mélangés au côté propre) ; 2. Préparation propre (table inox, surfaces lavables, eau potable, lave-mains indépendant) ; 3. Cuisson et stérilisation (points critiques HACCP : barèmes température et pH, numéro de lot, plan de maîtrise sanitaire, chambre froide 0 à +4 °C avec relevé quotidien) ; 4. Vente directe au comptoir (étiquetage INCO avec allergènes en gras et DDM/DLC, origine France, prix de revient complet et balance homologuée CE+M à vignette verte).",
     },
     DiagramPlate {
         id: "spectre-fermentations-maison",
@@ -655,11 +655,11 @@ DiagramPlate {
         caption: "Schéma 26.3 — Deux moteurs thermiques passifs sans pompe électrique : convection naturelle vers un ballon surélevé (solaire ECS, rendement 50–70 %) et post-combustion à 800–1 000 °C accumulée dans 1 à 3 tonnes de terre (Rocket Mass Heater).",
         alt: "Coupe architecturale aquarelle annotée d'une maison sobre illustrant deux systèmes thermiques : à gauche, un capteur solaire thermique Sud incliné à 55–65° (rendement 50–70 %) relié en thermosiphon à un ballon surélevé (> 55 °C avec serpentin glycolé, dénivelé Δh ≥ 30–50 cm, fluide chaud moins dense montant et froid plus dense redescendant sans pompe) ; à droite, un Rocket Mass Heater alimenté par une prise d'air extérieure sous plancher (bois sec < 20 % et détecteur CO EN 50291), foyer horizontal, cheminée interne isolée heat riser à 800–1 000 °C sous fût étanche, conduit horizontal noyé dans un banc d'inertie en terre de 1 à 3 tonnes rayonnant 12 à 24 h (2–3× moins de bois), et conduit vertical isolé conforme DTU 24.1 évacuant les fumées au-dessus de 100–120 °C pour éviter le bistre.",
     },
-DiagramPlate {
+    DiagramPlate {
         id: "cycle-trogne-taillis-bois",
         file: "schema-cycle-trogne-taillis-bois.webp",
         title: "Cycle d'une trogne (arbre têtard), piquets durables classe 4, BRF & cubage stère/m³",
-        caption: "Schéma 24.1 — Une trogne formée à 1,8–2,2 m (hors dent du bétail) produit en continu bois de feu, fourrage d'été, BRF (< 7 cm) et cavités biodiversité ; à droite, piquets imputrescibles classe 4 et équivalence légale 1 stère = 1,00 m³ (1 m) = 0,70 m³ (33 cm).",
+        caption: "Schéma 24.1 — Une trogne formée à 1,8–2,2 m (hors dent du bétail) produit en continu bois de feu, fourrage d'été, BRF (< 7 cm) et cavités pour la biodiversité ; à droite, piquets imputrescibles classe 4 et équivalence légale 1 stère = 1,00 m³ (1 m) = 0,70 m³ (33 cm).",
         alt: "Planche didactique aquarelle d'une trogne de frêne et de ses productions : tête de trogne recépée hors sève à 1,8–2,2 m au-dessus d'un mouton, perches récoltées tous les 5 à 9 ans (bois de feu et fourrage d'été), tronc creux vivant abritant chouettes et insectes, fagot de rameaux < 7 cm pour BRF riche en champignons, piquets de classe 4 naturelle (robinier faux-acacia et châtaignier, 15 à 40 ans en terre), et comparaison de deux tas équivalents à 1 stère : bûches de 1 m (1,00 m³ apparent) face aux bûches de 33 cm (0,70 m³ apparent car moins de vides).",
     },
     DiagramPlate {
@@ -704,7 +704,7 @@ DiagramPlate {
         caption: "Schéma 25.8 — À gauche, salage exact au froid < 4 °C (2,8–3,5 % sel non iodé) et séchage lent à 12–15 °C / 75–80 % HR jusqu'à −30 à −38 % de poids (Aw < 0,90, zéro croûtage) ; à droite, écharnage sur chevalet puis bains de tanins d'écorce de chêne progressifs (faible → fort) pour un cuir durable.",
         alt: "Planche technique aquarelle en deux volets : à gauche (salaison sèche), coupe d'une pièce de porc salée suspendue montrant le salage strict sous 4 °C (anti-botulisme), le sel fin non iodé pesé à 2,8–3,5 %, le cœur ferme atteignant Aw < 0,90 après −30 à −38 % de perte de poids sans croûtage, et l'hygromètre de cave indiquant 12–15 °C et 75–80 % HR ; à droite (tannage végétal), 1. écharnage de la peau salée sur chevalet au couteau courbe, 2. premier bain faible de tanins ouvrant les pores sans brûler la surface, 3. progression vers le bain fort d'écorces de chêne ou châtaignier, et 4. cuir végétal fini durable et résistant à l'eau.",
     },
-DiagramPlate {
+    DiagramPlate {
         id: "tableau-electrique-chute-dc",
         file: "schema-tableau-electrique-chute-dc.webp",
         title: "Électricité pratique : tableau domestique 230 V AC (NF C 15-100) et sécurité solaire DC (12/24/48 V)",
@@ -778,8 +778,8 @@ DiagramPlate {
         id: "couvaison-mirage-colostrum-essaim",
         file: "schema-couvaison-mirage-colostrum-essaim.webp",
         title: "Trois repères vitaux de reproduction : mirage J7/J14, courbe colostrum 0–24 h et division d'essaim",
-        caption: "Schéma 25.10 — De gauche à droite : mirage des œufs à J7 et J14 (toile d'araignée vs œuf clair ou anneau rouge, lockdown J18), courbe de fermeture intestinale au colostrum entre 0 et 24 h (+ iode et alerte dystocie), et division de ruche en 3 cadres de couvain + 2 de provisions avec cellules royales.",
-        alt: "Planche didactique Deyrolle en trois panneaux : à gauche, mirage LED à 37,7 °C / 45–50 % HR comparant un œuf vivant à J7 (réseau vasculaire en toile d'araignée) et J14 (2/3 sombre + poche d'air) face à un œuf clair non fécondé et un anneau rouge de mortalité précoce avant le lockdown J18 à 65–70 % HR ; au centre, graphique de l'absorption intestinale des immunoglobulines IgG du colostrum de 0 à 24 heures après naissance (fenêtre vitale < 6 h, chute de 55 % à 12 h, fermeture quasi totale à 24 h), accompagné du trempage ombilical à l'iode 10 % et de l'alerte dystocie > 45–60 min ; à droite, équilibre d'une division en ruchette 6 cadres (3 cadres de couvain dont œufs/larves < 3 j + 2 cadres de provisions) et cadre de couvain portant trois cellules royales pendantes en cacahuète (éclosion J16, vol nuptial J21–28, ponte contrôlée à 3–4 semaines).",
+        caption: "Schéma 25.9 — De gauche à droite : mirage des œufs à J7 et J14 (toile d'araignée vs œuf clair ou anneau rouge, verrouillage d'éclosion à J18), courbe de fermeture intestinale au colostrum entre 0 et 24 h (+ iode et alerte dystocie), et division de ruche en 3 cadres de couvain + 2 de provisions avec cellules royales.",
+        alt: "Planche didactique Deyrolle en trois panneaux : à gauche, mirage LED à 37,7 °C / 45–50 % HR comparant un œuf vivant à J7 (réseau vasculaire en toile d'araignée) et J14 (2/3 sombre + poche d'air) face à un œuf clair non fécondé et un anneau rouge de mortalité précoce avant le verrouillage d'éclosion (lockdown) à J18 à 65–70 % HR ; au centre, graphique de l'absorption intestinale des immunoglobulines IgG du colostrum de 0 à 24 heures après naissance (fenêtre vitale < 6 h, chute de 55 % à 12 h, fermeture quasi totale à 24 h), accompagné du trempage ombilical à l'iode 10 % et de l'alerte dystocie > 45–60 min ; à droite, équilibre d'une division en ruchette 6 cadres (3 cadres de couvain dont œufs/larves < 3 j + 2 cadres de provisions) et cadre de couvain portant trois cellules royales pendantes en cacahuète (éclosion J16, vol nuptial J21–28, ponte contrôlée à 3–4 semaines).",
     },
     DiagramPlate {
         id: "champignons-surs-vs-mortels",
@@ -792,7 +792,7 @@ DiagramPlate {
         id: "points-couture-toile-ciree",
         file: "schema-points-couture-toile-ciree.webp",
         title: "Couture utilitaire (sashiko, bouton, zip), toile cirée maison (waxed canvas), point sellier & reprisage laine",
-        caption: "Schéma 28.5 — À gauche, pièce renforcée (+3–4 cm) au point sashiko, bouton à queue de fil et remplacement de curseur zip ; au centre, toile coton/lin serrée imprégnée à chaud au bain-marie (cire d'abeille + huile de lin) ; à droite, point sellier indézippable à 2 aiguilles, séchage doux du cuir loin des radiateurs et reprisage de laine sur champignon.",
+        caption: "Schéma 28.5 — À gauche, pièce renforcée (+3–4 cm) au point sashiko, bouton à queue de fil et remplacement de curseur zip ; au centre, toile coton/lin serrée imprégnée à chaud au bain-marie (cire d'abeille + huile de lin) ; à droite, point sellier indécousable à 2 aiguilles, séchage doux du cuir loin des radiateurs et reprisage de laine sur champignon.",
         alt: "Planche technique aquarelle en trois volets : à gauche, genou de pantalon denim réparé avec une pièce dépassant de 3–4 cm ancrée au point sashiko (aiguille Jeans 100/16), bouton cousu avec queue de fil de 2–3 mm sur allumette et curseur de fermeture éclair numéroté remplacé en 5 minutes ; au centre, toile coton/lin serrée (300–450 g/m²) enduite au pinceau d'un mélange 65 % cire d'abeille + 35 % huile de lin fondu strictement au bain-marie puis imprégné au sèche-cheveux (déperlant, jamais lavé à chaud, chiffons d'huile de lin séchés à plat dehors) ; à droite, cuir épais cousu au point sellier en 8 à deux aiguilles bout rond et fil poissé (4× longueur), botte en cuir bourrée de papier journal séchant à 18–22 °C loin du radiateur/poêle (baume 30 % cire + 70 % suif) et chaussette en laine reprisée en tissage chaîne/trame sur champignon bois.",
     },
     DiagramPlate {
@@ -806,7 +806,7 @@ DiagramPlate {
         id: "plan-autonomie-coupure-72h-15j",
         file: "schema-plan-autonomie-coupure-72h-15j.webp",
         title: "Plan domestique de résilience aux coupures longues (72 h → 15 j) : eau, froid, CO, secours électrique & radio",
-        caption: "Schéma 31.4 — À l'intérieur : eau potable (3 L/p/j), congélateur plein fermé (36–48 h), 15 j de médicaments vitaux, poêle ramoné + détecteur CO, station LiFePO₄ et radio FM / PMR446 (zéro câble mâle-mâle !) ; dehors : groupe électrogène à > 6 m des ouvertures, sac étanche (zéro route inondée 30 cm) et entraide de voisinage.",
+        caption: "Schéma 31.4 — À l'intérieur : eau potable (3 L/pers./j), congélateur plein fermé (36–48 h), 15 j de médicaments vitaux, poêle ramoné + détecteur CO, station LiFePO₄ et radio FM / PMR446 (zéro câble mâle-mâle !) ; dehors : groupe électrogène à > 6 m des ouvertures, sac étanche (zéro route inondée 30 cm) et entraide de voisinage.",
         alt: "Coupe didactique aquarelle d'une maison rurale et de sa cour en gestion calme de coupure prolongée : dans la cuisine/cellier, jerricans d'eau potable (3 L/pers./j), congélateur coffre plein fermé garni de bouteilles gelées (36–48 h) avant passage aux bocaux et stock médical de 15 jours ; dans le séjour, poêle à bois ramoné avec détecteur CO EN 50291 à piles, station électrique portable LiFePO₄ (utilisable dedans sans fumée), radio FM à dynamo (France Inter / ICI), talkies-walkies PMR446 et alerte rouge barrant un câble mâle-mâle sur prise murale (danger mortel 20 000 V Enedis, rallonge directe ou inverseur de source I-0-II uniquement) ; à l'extérieur, groupe électrogène placé à plus de 6 m des fenêtres tournant 2 h matin et 2 h soir contre le monoxyde de carbone, sac étanche d'évacuation avec rappel interdiction de rouler dans 30 cm d'eau, et chemin d'entraide vers les voisins isolés.",
     },
     DiagramPlate {
@@ -840,7 +840,7 @@ DiagramPlate {
     DiagramPlate {
         id: "zonage-flux-masterplan-terrain",
         file: "schema-zonage-flux-masterplan-terrain.webp",
-        title: "Masterplan de terrain en zones 0 à 5, circulation des flux et lecture des cartes publiques",
+        title: "Plan d'aménagement (masterplan) en zones 0 à 5, circulation des flux et lecture des cartes publiques",
         caption: "Schéma 11.3 — Placer la serre à plants, l'eau, le compost et les cultures quotidiennes en Zone 1 (0–25 m) divise par 3 à 5 les kilomètres parcourus sur une saison tout en protégeant l'implantation contre vent dominant, gel de bas-fond et crues.",
         alt: "Plan masse didactique d'un terrain rural structuré en zones concentriques 0 à 5 autour de la maison et du hangar : Zone 1 (pépinière, planches primeurs, point d'eau, compost), Zone 2 (planches de garde, petits fruits, poulailler), Zone 3 (verger, vivrier, prairies), Zones 4–5 (bois de chauffage et réserve sauvage), complété par les flèches de vents dominants, d'écoulement gravitaire d'eau et le rappel des couches publiques Géoportail / BRGM / Géorisques.",
     },
@@ -869,7 +869,7 @@ DiagramPlate {
         id: "conduite-agrumes-olivier-orangerie",
         file: "schema-conduite-agrumes-olivier-orangerie.webp",
         title: "Conduite des agrumes sur Poncirus / citrumelo en orangerie froide et taille gobelet de l'olivier",
-        caption: "Schéma 16.9 — En climat frais, un agrume greffé sur Poncirus trifoliata ou Citrumelo 4475 hiverne sainement en serre lumineuse hors gel (2–10 °C, jamais dans un salon chauffé à 20 °C !) ; l'olivier rustique demande un sol hyper drainant et une taille gobelet aérée.",
+        caption: "Schéma 16.9 — En climat frais, un agrume greffé sur Poncirus trifoliata ou Citrumelo 4475 hiverne sainement en serre lumineuse hors gel (2–10 °C, jamais dans un salon chauffé à 20 °C !) ; l'olivier rustique demande un sol très drainant et une taille gobelet aérée.",
         alt: "Planche arboricole en deux volets : à gauche, coupe d'une orangerie froide lumineuse (2–10 °C, substrat drainant 30 % pouzzolane, agrume greffé haut sur Poncirus trifoliata ou Yuzu) face au piège du chauffage intérieur sec (chute de feuilles et cochenilles) ; à droite, silhouette d'un olivier en gobelet aéré sur sol drainant avec cycle bisannuel des rameaux fructifères et principe de désamérisation des olives en saumure à 8–10 %.",
     },
     DiagramPlate {
@@ -896,9 +896,9 @@ DiagramPlate {
     DiagramPlate {
         id: "courbe-tresorerie-bfr-maraicher",
         file: "schema-courbe-tresorerie-bfr-maraicher.webp",
-        title: "Courbe annuelle de trésorerie maraîchère, creux de BFR de printemps et cascade EBE → Revenu disponible",
+        title: "Courbe annuelle de trésorerie maraîchère, creux de BFR de printemps et cascade EBE → revenu disponible",
         caption: "Schéma 22.4 — En maraîchage bio diversifié, 60 à 70 % des charges sortent entre janvier et mai alors que les recettes explosent entre juin et octobre : sans matelas de BFR dédié, une ferme pourtant rentable fait faillite au mois de mai.",
-        alt: "Graphique financier sur 12 mois comparant les décaissements précoces (semences, terreau, bâches, MSA, matériel en hiver-printemps) et les encaissements décalés d'été-automne, mettant en évidence le creux critique de Besoin en Fonds de Roulement (BFR) d'avril-mai, complété par la cascade comptable Chiffre d'Affaires → Valeur Ajoutée → EBE → Annuités/MSA → Revenu disponible net.",
+        alt: "Graphique financier sur 12 mois comparant les décaissements précoces (semences, terreau, bâches, MSA, matériel en hiver-printemps) et les encaissements décalés d'été-automne, mettant en évidence le creux critique de Besoin en fonds de roulement (BFR) d'avril-mai, complété par la cascade comptable Chiffre d'affaires → Valeur ajoutée → EBE → Annuités/MSA → Revenu disponible net.",
     },
     DiagramPlate {
         id: "circuits-vente-cadre-legal-travail",
@@ -932,7 +932,7 @@ DiagramPlate {
         id: "extractions-galeniques-droguerie-chimie",
         file: "schema-extractions-galeniques-droguerie-chimie.webp",
         title: "Choix du solvant en herboristerie galénique (eau, alcool, huile, vinaigre) et chimie des 6 bases de droguerie",
-        caption: "Schéma 27.7 — Chaque solvant extrait une famille précise de principes actifs (infusion/décoction, teinture mère hydro-alcoolique 1:5, macérât huileux, oxymel) avec vigilance interactions médicamenteuses (millepertuis/CYP450) ; en droguerie, ne jamais mélanger acides et bases ni Javel + vinaigre (dichlore Cl₂ mortel).",
+        caption: "Schéma 27.7 — Chaque solvant extrait une famille précise de principes actifs (infusion/décoction, teinture mère hydro-alcoolique 1:5, macérat huileux, oxymel) avec vigilance interactions médicamenteuses (millepertuis/CYP450) ; en droguerie, ne jamais mélanger acides et bases ni Javel + vinaigre (dichlore Cl₂ mortel).",
         alt: "Planche de chimie domestique et galénique : à gauche, comparaison des 4 solvants d'extraction végétale (eau, alcool 40–70°, huile végétale, vinaigre/miel oxymel) et encadré vigilance interactions CYP450/anticoagulants ; à droite, échelle de pH des 6 bases de droguerie naturelle (acide citrique pH 2, vinaigre pH 2,5, bicarbonate pH 8,3, savon noir pH 10, cristaux de soude pH 11, percarbonate pH 10,5 actif dès 40–60 °C) avec symbole de danger mortel sur le mélange Javel + acide.",
     },
     DiagramPlate {
@@ -954,13 +954,13 @@ DiagramPlate {
         file: "schema-diagnostic-panne-soudure-etain-bms.webp",
         title: "Chaîne de diagnostic électrique au multimètre, soudure à l'étain réussie et seuils de sécurité d'un pack LiFePO₄ avec BMS",
         caption: "Schéma 30.7 — 80 % des pannes domestiques se résolvent par une méthode logique (alimentation → fusible/continuité hors tension → condensateur gonflé → soudure sèche) ; sur batterie lithium, le BMS protège tension/courant et interdit toute charge sous 0 °C (risque de lithium plating).",
-        alt: "Planche d'électronique pratique en trois zones : arbre de diagnostic pas-à-pas au multimètre (test hors tension en mode continuité/ohm avant tension), comparaison microscopique d'une bonne soudure étain brillante en volcan concave face à une soudure froide en boule, et schéma d'un pack 4S LiFePO₄ (12,8 V) relié à son BMS équilibrant les cellules avec alerte rouge sur la charge sous 0 °C et le risque d'emballement thermique des cellules Li-ion endommagées.",
+        alt: "Planche d'électronique pratique en trois zones : arbre de diagnostic pas à pas au multimètre (test hors tension en mode continuité/ohm avant tension), comparaison microscopique d'une bonne soudure étain brillante en volcan concave face à une soudure froide en boule, et schéma d'un pack 4S LiFePO₄ (12,8 V) relié à son BMS équilibrant les cellules avec alerte rouge sur la charge sous 0 °C et le risque d'emballement thermique des cellules Li-ion endommagées.",
     },
     DiagramPlate {
         id: "fumisterie-dtu241-zone-old-50m",
         file: "schema-fumisterie-dtu241-zone-old-50m.webp",
         title: "Conformité fumisterie DTU 24.1 (distances au feu, faîtage +40 cm) et zone de défense feux de forêt OLD 50 m",
         caption: "Schéma 31.5 — À gauche, respecter les distances de sécurité (3×Ø en simple paroi, ≥ 8 cm en conduit isolé, +40 cm au-dessus du faîtage), le bois < 20 % et le ramonage mécanique ; à droite, appliquer le débroussaillement OLD 50 m et la règle vitale des 30 cm d'eau en inondation.",
-        alt: "Planche de sécurité rurale en deux volets : à gauche, coupe d'un poêle à bois conforme au DTU 24.1 montrant l'arrivée d'air frais, la distance au feu de 3×Ø (≥ 37,5 cm) sur conduit simple paroi, la traversée de plancher par plaque coupe-feu ventilée, le conduit isolé double paroi (≥ 8 cm des combustibles) dépassant de ≥ 40 cm le faîtage, le ramonage mécanique au hérisson et les détecteurs DAAF + CO ; à droite, plan concentrique des Obligations Légales de Débroussaillement (rayon 50 m, zone 0–10 m sans combustible, houppiers espacés ≥ 3 m) et réflexes vitaux incendie/inondation.",
+        alt: "Planche de sécurité rurale en deux volets : à gauche, coupe d'un poêle à bois conforme au DTU 24.1 montrant l'arrivée d'air frais, la distance au feu de 3×Ø (≥ 37,5 cm) sur conduit simple paroi, la traversée de plancher par plaque coupe-feu ventilée, le conduit isolé double paroi (≥ 8 cm des combustibles) dépassant de ≥ 40 cm le faîtage, le ramonage mécanique au hérisson et les détecteurs DAAF + CO ; à droite, plan concentrique des obligations légales de débroussaillement (rayon 50 m, zone 0–10 m sans combustible, houppiers espacés ≥ 3 m) et réflexes vitaux incendie/inondation.",
     },
 ];

@@ -48,13 +48,13 @@ const CASES = [
       "La saison sans gel ne dure que 110 jours. Quelle stratégie choisissez-vous ?",
     options: [
       {
-        label: "Variétés ultra-précoces (Stupice, Glacier, Bloody Butcher : 55–65 j), conduites sous serre renforcée ou devant un mur Sud, et étêtage dès le 12 août",
+        label: "Variétés ultra-précoces (Stupice, Glacier, Bloody Butcher : 55–65 jours), conduites sous serre renforcée ou devant un mur Sud, et étêtage dès le 12 août",
         ok: true,
         feedback:
           "Stratégie gagnante ! Les variétés précoces + chaleur d'abri + pincement d'août concentrent toute la sève sur des grappes qui mûrissent avant les premiers gels.",
       },
       {
-        label: "Semer directement en pleine terre plein vent des tomates géantes tardives (95 j) et ne jamais les tailler",
+        label: "Semer directement en pleine terre plein vent des tomates géantes tardives (95 jours) et ne jamais les tailler",
         ok: false,
         feedback:
           "À 950 m en plein vent, une variété de 95 jours gèlera entièrement couverte de tomates vertes !",

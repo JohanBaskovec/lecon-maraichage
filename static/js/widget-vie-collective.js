@@ -14,7 +14,7 @@ if (host) {
     cuma_atelier: {
       label: "Niveau 2 — Atelier / pressoir / CUMA mutualisé",
       legal: "Association loi 1901 ou CUMA",
-      legalSub: "Partage matériel coûteux (autoclave, broyeur, pressoir)",
+      legalSub: "Partage de matériel coûteux (autoclave, broyeur, pressoir)",
       gov: "Collégiale + règlement d'usage",
       govSub: "Charte d'entretien, carnet de prêt & cotisation",
     },
@@ -28,9 +28,9 @@ if (host) {
     ecolieu_ferme: {
       label: "Niveau 4 — Écolieu / ferme collective",
       legal: "GFA / Foncière + GAEC ou SCIC séparés",
-      legalSub: "Séparation stricte foncier vs exploitation !",
+      legalSub: "Séparation stricte entre foncier et exploitation !",
       gov: "Consentement + cercles + médiateur",
-      govSub: "Séparer décisions ferme, bâti et vie quotidienne",
+      govSub: "Séparer les décisions ferme, bâti et vie quotidienne",
     },
   };
 
@@ -87,7 +87,7 @@ if (host) {
       redFlags.length === 0
         ? "Solide (cap 20 ans ✓)"
         : redFlags.some((f) => f.includes("ALERTE ROUGE"))
-          ? "ALERTE ROUGE — Risque rupture"
+          ? "ALERTE ROUGE — Risque de rupture"
           : "À consolider avant achat";
 
     return {
@@ -97,7 +97,7 @@ if (host) {
       gov: s.gov,
       govSub: s.govSub,
       score,
-      scoreSub: redFlags.length === 0 ? "0 drapeau rouge détecté" : `${redFlags.length} point(s) critique(s) à corriger`,
+      scoreSub: redFlags.length === 0 ? "0 drapeau rouge détecté" : `${redFlags.length} point${redFlags.length > 1 ? "s" : ""} critique${redFlags.length > 1 ? "s" : ""} à corriger`,
       items: [...redFlags, ...strengths],
     };
   }
@@ -125,7 +125,7 @@ if (host) {
             <small>${escapeHtml(r.govSub)}</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Audit robustesse 20 ans</span>
+            <span class="calc-kpi-label">Audit de robustesse à 20 ans</span>
             <strong class="calc-kpi-val">${escapeHtml(r.score)}</strong>
             <small>${escapeHtml(r.scoreSub)}</small>
           </div>

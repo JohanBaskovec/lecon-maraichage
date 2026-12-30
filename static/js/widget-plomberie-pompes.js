@@ -28,7 +28,7 @@ if (host) {
     cuivre: {
       label: "Cuivre rigide ou recuit",
       bestFor: "Apparent durable, chaufferie, sortie de pompe, zones exposées à la chaleur ou au soleil",
-      fittings: "Brasage (tendre ou fort) ou raccords bicones/olive démontables.",
+      fittings: "Brasage (tendre ou fort) ou raccords bicônes/olive démontables.",
       sealing: "Filasse + pâte sur filetages laiton ; joint plat sur raccords union.",
       caution: "Éviter le contact direct cuivre + acier galvanisé (corrosion galvanique) ; éclate vite si non purgé au gel !",
     },
@@ -57,12 +57,12 @@ if (host) {
     mitraillette: {
       label: "La pompe claque toutes les 2 s (« mitraillette »)",
       warn: true,
-      diag: "URGENT (risque de griller le moteur !) : le coussin d'air du ballon est vide ou la vessie EPDM est percée. Coupez la pompe, ouvrez un robinet jusqu'à 0 bar, testez la valve Schrader (si de l'eau sort → remplacer la vessie ; sinon regonfler exactement à P_encl. − 0,2 bar).",
+      diag: "URGENT (risque de griller le moteur !) : le coussin d'air du ballon est vide ou la vessie EPDM est percée. Coupez la pompe, ouvrez un robinet jusqu'à 0 bar, testez la valve Schrader (si de l'eau sort → remplacer la vessie ; sinon regonfler exactement à la pression d'enclenchement − 0,2 bar).",
     },
     desamorce: {
       label: "La pompe tourne mais n'aspire plus / se désamorce",
       warn: true,
-      diag: "Vérifiez 3 points : (1) hauteur verticale eau → pompe ≤ 7 m (limite physique !), (2) étanchéité parfaite des raccords d'aspiration (micro-prise d'air) et tuyau rigide anti-écrasement, (3) crépine + clapet anti-retour propre et immergé ≥ 20 cm au-dessus de la boue.",
+      diag: "Vérifiez 3 points : (1) hauteur verticale eau → pompe ≤ 7 m (limite physique !), (2) étanchéité parfaite des raccords d'aspiration (micro-prise d'air) et tuyau rigide anti-écrasement, (3) crépine et clapet anti-retour propres et immergés ≥ 20 cm au-dessus de la boue.",
     },
   };
 
@@ -101,16 +101,16 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Filetage sélectionné</span>
             <strong class="calc-kpi-val">${escapeHtml(t.fr)} = ${escapeHtml(t.bsp)}</strong>
-            <small>Ø ext. mâle ${escapeHtml(t.od)} · ${escapeHtml(t.use)}</small>
+            <small>Ø extérieur mâle ${escapeHtml(t.od)} · ${escapeHtml(t.use)}</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Pré-gonflage vessie (à 0 bar)</span>
+            <span class="calc-kpi-label">Prégonflage de la vessie (à 0 bar)</span>
             <strong class="calc-kpi-val">${fmt(bladderAir)} bar</strong>
-            <small>Formule : P_encl. (${fmt(state.cutInBar)}) − 0,2 bar</small>
+            <small>Formule : P<sub>enclenchement</sub> (${fmt(state.cutInBar)}) − 0,2 bar</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Aspiration pompe surface</span>
-            <strong class="calc-kpi-val">≤ 7,0 m max</strong>
+            <span class="calc-kpi-label">Aspiration pompe de surface</span>
+            <strong class="calc-kpi-val">≤ 7,0 m maximum</strong>
             <small>Au-delà : pompe immergée obligatoire</small>
           </div>
         </div>
@@ -164,11 +164,11 @@ if (host) {
         </select>
       </label>
       <label class="lab-field">
-        <span>Pression d'enclenchement pompe : <strong data-v-cutin></strong></span>
+        <span>Pression d'enclenchement de la pompe : <strong data-v-cutin></strong></span>
         <input type="range" min="1.0" max="3.0" step="0.1" value="${state.cutInBar}" data-r="cutInBar" />
       </label>
       <label class="lab-field">
-        <span>Symptôme surpresseur</span>
+        <span>Symptôme du surpresseur</span>
         <select class="season-select" data-s="symptom">
           ${Object.entries(SYMPTOMS).map(([k, v]) => `<option value="${k}" ${state.symptom === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`).join("")}
         </select>

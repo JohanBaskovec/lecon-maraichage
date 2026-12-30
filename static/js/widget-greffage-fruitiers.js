@@ -45,7 +45,7 @@ if (host) {
       if (state.diam === "gros") {
         ok = false;
         method = "Attendre avril–mai → Greffe en couronne (ou écusson sur rejet jeune)";
-        harvestWindow = "Greffons prélevés en janv.–fév. (frigo 2–4 °C) pour couronne au printemps.";
+        harvestWindow = "Greffons prélevés en janv.–févr. (réfrigérateur 2–4 °C) pour couronne au printemps.";
         cambiumRule = "L'écorce d'un gros tronc est trop épaisse pour un écusson en T : préférez surgreffer en couronne au printemps ou poser un écusson sur un jeune rameau de l'année.";
         care = "Si vous greffez en écusson sur un jeune rejet fin, faites le test du pétiole à J+15 puis rabattez au printemps suivant.";
       } else {
@@ -60,12 +60,12 @@ if (host) {
     } else if (state.season === "printemps") {
       if (state.diam === "gros" || state.diam === "moyen") {
         method = "Greffe en couronne (2 à 4 greffons autour)";
-        harvestWindow = "Greffons prélevés en dormance (janv.–fév.) et gardés à 2–4 °C (décalage végétatif indispensable !).";
+        harvestWindow = "Greffons prélevés en dormance (janv.–févr.) et gardés à 2–4 °C (décalage végétatif indispensable !).";
         cambiumRule = "Pratiquée UNIQUEMENT quand l'écorce se décolle sans déchirer : le biseau plat unique du greffon glisse entre l'écorce soulevée et l'aubier, en plein cambium.";
         care = "Laissez une branche « tire-sève » plus bas, mastiquez bien la coupe sciée, supprimez les drageons sous la greffe et posez un perchoir anti-oiseaux !";
       } else {
         method = "Greffe anglaise compliquée (ou écusson en juillet)";
-        harvestWindow = "Greffons prélevés en janv.–fév. (dormants au frigo 2–4 °C, loin des pommes !).";
+        harvestWindow = "Greffons prélevés en janv.–févr. (dormants au réfrigérateur à 2–4 °C, loin des pommes !).";
         cambiumRule = "Biseaux longs identiques (3–4× Ø) + languettes emboîtées : les lignes vertes du cambium se touchent tout autour.";
         care = "Ligature serrée Flexiband/raphia, mastic sur la pointe uniquement, retrait avant étranglement dès 15–20 cm de pousse.";
       }
@@ -77,18 +77,18 @@ if (host) {
       // Fin hiver (fév-avr)
       if (state.diam === "fin") {
         method = "Greffe anglaise compliquée (whip-and-tongue)";
-        harvestWindow = "Greffons prélevés en janv.–fév. et conservés au frais (2–4 °C) pour le décalage végétatif.";
+        harvestWindow = "Greffons prélevés en janv.–févr. et conservés au frais (2–4 °C) pour le décalage végétatif.";
         cambiumRule = "Diamètres égaux : les deux anneaux verts de cambium s'épousent sur presque tout le périmètre grâce aux languettes emboîtées.";
         care = "Meilleure solidité mécanique ! Supprimez tous les bourgeons sous la greffe chaque semaine et détachez le lien non élastique dès 15–20 cm.";
       } else if (state.diam === "moyen") {
         method = "Greffe en fente (simple ou double)";
-        harvestWindow = "Greffons prélevés en janv.–fév. (grosseur d'un crayon, yeux à bois uniquement), conservés à 2–4 °C.";
+        harvestWindow = "Greffons prélevés en janv.–févr. (grosseur d'un crayon, yeux à bois uniquement), conservés à 2–4 °C.";
         cambiumRule = "ATTENTION ÉPAISSEUR D'ÉCORCE : rentrez le greffon de 1–2 mm vers l'intérieur si l'écorce du porte-greffe est plus épaisse, afin d'aligner les deux lignes VERTES du cambium !";
         care = "Ligature solide, mastic sur la fente et le sommet du greffon (sans bavure dans la soudure !), éborgnage des drageons et perchoir à oiseaux.";
       } else {
         ok = false;
         method = "Éviter la fente sur gros tronc → Attendre avril–mai (Greffe en couronne)";
-        harvestWindow = "Prélevez vos greffons dès maintenant (janv.–fév.) et conservez-les en dormance à 2–4 °C jusqu'en avril–mai !";
+        harvestWindow = "Prélevez vos greffons dès maintenant (janv.–févr.) et conservez-les en dormance à 2–4 °C jusqu'en avril–mai !";
         cambiumRule = "Fendre une branche > 5 cm blesse profondément le cœur du bois : la greffe en couronne dès que l'écorce décolle (avril–mai) cicatrise beaucoup mieux.";
         care = "Gardez un tire-sève en dessous et posez 2 à 4 greffons autour de la coupe.";
       }

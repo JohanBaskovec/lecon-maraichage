@@ -6,7 +6,7 @@ if (host) {
   const SMOKE_PROFILES = {
     saumon_froid: {
       label: "Saumon / truite (fumage à froid < 25 °C)",
-      mode: "Froid strict (18–24 °C max)",
+      mode: "Froid strict (18–24 °C maximum)",
       salt: "Salage sec 2,8–3 % (ou 2/3 sel + 1/3 sucre) 8–12 h au frais (< 4 °C), rinçage rapide.",
       pellicle: "Séchage ventilé 12–18 h à 8–12 °C jusqu'à surface mate légèrement collante.",
       wood: "Aulne (référence poisson), hêtre ou pommier — JAMAIS de résineux !",
@@ -15,8 +15,8 @@ if (host) {
     },
     magret_froid: {
       label: "Magret / poitrine / jambon (fumage à froid < 25 °C)",
-      mode: "Froid strict (15–22 °C max)",
-      salt: "Salage sec 2,8–3,2 % au frais (selon épaisseur, Ch. 25.8) + séchage préalable.",
+      mode: "Froid strict (15–22 °C maximum)",
+      salt: "Salage sec 2,8–3,2 % au frais (selon épaisseur, chap. 25.8) + séchage préalable.",
       pellicle: "Séchage 24–48 h à 10–12 °C (70–75 % HR) : indispensable pour éviter le goût acide.",
       wood: "Hêtre, chêne bien sec ou cerisier/prunier en sciure fine non traitée.",
       cycles: "2 à 4 passes de 4–6 h espacées de 12–24 h d'aération, puis affinage 2–3 semaines à 10–14 °C.",
@@ -26,7 +26,7 @@ if (host) {
       label: "Fromage pâte pressée (fumage à froid < 20 °C)",
       mode: "Très froid (< 20 °C impératif !)",
       salt: "Fromage déjà salé et affiné (surface sèche).",
-      pellicle: "Ressuyer 2–4 h hors frigo à 12 °C pour éviter toute condensation.",
+      pellicle: "Ressuyer 2–4 h hors réfrigérateur à 12 °C pour éviter toute condensation.",
       wood: "Pommier, cerisier ou hêtre très léger (fumée bleue fine).",
       cycles: "1 seul passage court de 2 à 4 h, puis repos 5–10 jours emballé au frais pour adoucir la fumée.",
       safety: "Au-dessus de 22 °C le fromage transpire son gras et prend un goût âcre.",
@@ -38,7 +38,7 @@ if (host) {
       pellicle: "Séchage 2–6 h au frais ventilé avant enfumage.",
       wood: "Hêtre, aulne ou fruitiers en copeaux secs + lèchefrite obligatoire.",
       cycles: "1 h 30 à 3 h 30 jusqu'à température à cœur sûre (≥ 63 °C poisson, ≥ 74 °C volaille !).",
-      safety: "Produit cuit humide : conservation COURTE au frigo (< 4 °C, 3–5 jours max) !",
+      safety: "Produit cuit humide : conservation COURTE au réfrigérateur (< 4 °C, 3–5 jours maximum) !",
     },
   };
 
@@ -49,7 +49,7 @@ if (host) {
       dry2: "65–70 °C (3–4 h)",
       cure: "80–85 °C pendant 1 h 30 – 2 h",
       enzymes: "Maximales (100 % du grain d'un brassin possible)",
-      notes: "Notes céréales fraîches, miel léger ; dégermer les radicelles sèches amères.",
+      notes: "Notes de céréales fraîches, miel léger ; dégermer les radicelles sèches amères.",
     },
     munich: {
       label: "Malt ambré / Munich (biscuité, enzymatique)",
@@ -57,14 +57,14 @@ if (host) {
       dry2: "70–80 °C (3–4 h)",
       cure: "100–110 °C pendant 1 h 30 – 2 h",
       enzymes: "Moyennes à bonnes (jusqu'à 50–80 % du brassin)",
-      notes: "Arômes pain grillé, croûte de pain, noisette douce (réaction de Maillard).",
+      notes: "Arômes de pain grillé, croûte de pain, noisette douce (réaction de Maillard).",
     },
     chocolat: {
       label: "Malt chocolat / torréfié (aromatique, sans enzyme)",
       dry1: "Partir d'un malt pâle DÉJÀ sec",
       dry2: "Montée progressive à 140–160 °C en remuant",
       cure: "175–200 °C pendant 25–45 min (surveiller couleur !)",
-      enzymes: "Nulles (utiliser en appoint : 3 à 10 % max d'un brassin)",
+      enzymes: "Nulles (utiliser en appoint : 3 à 10 % maximum d'un brassin)",
       notes: "Cacao, café torréfié (ou pur pour café d'orge sans caféine !).",
     },
   };
@@ -209,7 +209,7 @@ if (host) {
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Saumure moromi (17 % NaCl)</span>
-          <strong class="calc-kpi-val">${waterL.toFixed(2).replace(".", ",")} L + ${saltG} g sel</strong>
+          <strong class="calc-kpi-val">${waterL.toFixed(2).replace(".", ",")} L + ${saltG} g de sel</strong>
           <small>Eau non chlorée · jarre grès/verre ≥ ${jarL} L</small>
         </div>
         <div class="calc-kpi">
@@ -259,7 +259,7 @@ if (host) {
           <small>${escapeHtml(ms.enzymes)}</small>
         </div>
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Stop germination exact</span>
+          <span class="calc-kpi-label">Arrêt de germination exact</span>
           <strong class="calc-kpi-val">Plumule 75–100 %</strong>
           <small>4–5 j à 15–18 °C (après 48 h trempage 8 h/8 h)</small>
         </div>
@@ -278,7 +278,7 @@ if (host) {
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Cuisine d'autonomie &amp; transformation • Chapitre 23.5</p>
-          <h3>Pilote de Four à pain (règle 63 %) &amp; Calculateur Fumage / Shoyu / Maltage</h3>
+          <h3>Pilote de four à pain (règle 63 %) &amp; calculateur fumage / shoyu / maltage</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : "Atelier 4-en-1"}</span>
       </div>

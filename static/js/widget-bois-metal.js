@@ -20,7 +20,7 @@ if (host) {
       label: "Aluminium (alliages courants)",
       vc: 70,
       bit: "Foret HSS affûté vif (118°)",
-      lube: "Alcool à brûler ou pétrole lampant (empêche le collage d'alu dans les goujures).",
+      lube: "Alcool à brûler ou pétrole lampant (empêche le collage d'aluminium dans les goujures).",
       tip: "Bonne vitesse, dégagement fréquent des copeaux pour éviter le bourrage.",
     },
     laiton: {
@@ -51,7 +51,7 @@ if (host) {
       label: "Ciseau à bois (travail courant : résineux & feuillus)",
       primary: "25°",
       micro: "30°",
-      stones: "Planche plane une fois → biseau 25° (grain 400) → morfil au grain 1 000 → micro-biseau 30° aux grains 3 000 → 6 000 + cuir pâte verte.",
+      stones: "Planche aplanie une fois → biseau 25° (grain 400) → morfil au grain 1 000 → micro-biseau 30° aux grains 3 000 → 6 000 + cuir pâte verte.",
       note: "60 secondes suffisent au quotidien en ne retouchant que le micro-biseau à 30° !",
     },
     ciseau_dur: {
@@ -59,7 +59,7 @@ if (host) {
       primary: "25°–28°",
       micro: "32°–35°",
       stones: "Biseau plus obtus pour éviter l'ébréchure sous le maillet : grain 1 000 → micro-biseau 33° au grain 3 000–6 000 + cuir.",
-      note: "Frappez toujours au maillet bois, jamais au marteau métallique sur un manche bois.",
+      note: "Frappez toujours au maillet en bois, jamais au marteau métallique sur un manche en bois.",
     },
     rabot_n4: {
       label: "Fer de rabot métallique n° 4 / n° 5 (lissage & finition)",
@@ -155,7 +155,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Clé &amp; couple indicatif (classe 8.8)</span>
             <strong class="calc-kpi-val">${escapeHtml(th.wrench)}</strong>
-            <small>Serrage ~ ${escapeHtml(th.torqueSteel)} · ${escapeHtml(th.use)}</small>
+            <small>Serrage ≈ ${escapeHtml(th.torqueSteel)} · ${escapeHtml(th.use)}</small>
           </div>
         </div>
 
@@ -203,7 +203,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Biseau primaire</span>
             <strong class="calc-kpi-val">${escapeHtml(wt.primary)}</strong>
-            <small>Dégagement matière (pierre 320–400)</small>
+            <small>Dégagement de matière (pierre 320–400)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Micro-biseau secondaire</span>
@@ -213,14 +213,14 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Contrôle final</span>
             <strong class="calc-kpi-val">0 morfil</strong>
-            <small>Test net dans bois de bout résineux</small>
+            <small>Coupe nette dans du bois de bout résineux</small>
           </div>
         </div>
 
         <div class="lab-diagnosis is-ok" style="margin-top:0.85rem;" aria-live="polite">
           <p style="margin:0 0 0.45rem 0;"><strong>Séquence de pierres :</strong> ${escapeHtml(wt.stones)}</p>
           <p style="margin:0 0 0.45rem 0;"><strong>Conseil d'établi :</strong> ${escapeHtml(wt.note)}</p>
-          <p style="margin:0;"><strong>Rappel vital :</strong> aplanissez régulièrement vos pierres à eau avant séance, ne soulevez jamais la planche (dos plat) lors du retrait du morfil, et rabotez toujours <strong>en montant le fil du bois</strong>.</p>
+          <p style="margin:0;"><strong>Rappel vital :</strong> aplanissez régulièrement vos pierres à eau avant la séance, ne soulevez jamais la planche (dos plat) lors du retrait du morfil, et rabotez toujours <strong>en montant le fil du bois</strong>.</p>
         </div>
       `;
 

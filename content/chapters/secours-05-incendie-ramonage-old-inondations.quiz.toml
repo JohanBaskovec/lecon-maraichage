@@ -46,7 +46,7 @@ options = [
   "Utiliser un aspirateur de chantier pour aspirer la fumée"
 ]
 correct_index = 1
-explanation = "L'eau plus dense coule au fond de l'huile à > 300 °C, se vaporise instantanément (volume × 1 700) et projette une boule de feu dans toute la pièce ! On coupe le feu et on étouffe sous couvercle ou couverture anti-feu."
+explanation = "L'eau, plus dense, coule au fond de l'huile à > 300 °C, se vaporise instantanément (volume × 1 700) et projette une boule de feu dans toute la pièce ! On coupe le feu et on étouffe sous couvercle ou couverture anti-feu."
 
 [[questions]]
 id = "sec5-q5"
@@ -64,9 +64,9 @@ explanation = "Bois humide + feu couvé refroidissent les fumées et condensent 
 [[questions]]
 id = "sec5-q6"
 kind = "choice"
-prompt = "En zone exposée aux feux de forêt soumise à l'Obligation Légale de Débroussaillement (OLD), que devez-vous faire autour de votre maison — et comment réagir si un feu arrive déjà sur la route enfumée ?"
+prompt = "En zone exposée aux feux de forêt soumise à l'obligation légale de débroussaillement (OLD), que devez-vous faire autour de votre maison — et comment réagir si un feu arrive déjà sur la route enfumée ?"
 options = [
-  "Débroussailler 50 m autour des bâtiments + 10 m des voies d'accès (couper continuités horizontale et verticale, élaguer à 2 m, écarter tas de bois et cyprès > 10 m) ; si la route est enfumée, se CONFINER dans la maison maçonnée volets fermés plutôt que fuir en voiture !",
+  "Débroussailler 50 m autour des bâtiments + 10 m des voies d'accès (couper continuités horizontale et verticale, élaguer à 2 m, écarter tas de bois et cyprès > 10 m) ; si la route est enfumée, se CONFINER dans la maison maçonnée volets fermés plutôt que fuir en voiture",
   "Couper uniquement les herbes à 2 m de la porte et garder la voiture prête pour traverser le mur de fumée au dernier moment",
   "Planter une haie dense de thuyas et cyprès collée aux façades pour faire écran coupe-vent",
   "Laisser les bouches d'aération grandes ouvertes sans grillage pour évacuer la chaleur"

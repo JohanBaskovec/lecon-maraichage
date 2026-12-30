@@ -51,7 +51,7 @@ if (host) {
         : `${r.bedsNeeded} planche${r.bedsNeeded > 1 ? "s" : ""} de ${state.bedLength} m`;
     }
     const vBaskets = host.querySelector("[data-v-baskets]");
-    if (vBaskets) vBaskets.textContent = `${state.baskets} panier${state.baskets > 1 ? "s" : ""} / sem.`;
+    if (vBaskets) vBaskets.textContent = `${state.baskets} panier${state.baskets > 1 ? "s" : ""} / semaine`;
     const vBed = host.querySelector("[data-v-bedLength]");
     if (vBed) vBed.textContent = `${state.bedLength} m`;
     const vMargin = host.querySelector("[data-v-marginPct]");
@@ -76,7 +76,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Production annuelle estimée</span>
           <strong class="calc-kpi-val">~${r.totalKg.toLocaleString("fr-FR")} kg</strong>
-          <small>≈ ${String(r.kgPerBasketWeek).replace(".", ",")} kg/panier/sem. (36 sem.) · ${r.totalPlugs.toLocaleString("fr-FR")} mottes (+${state.marginPct} %)</small>
+          <small>≈ ${String(r.kgPerBasketWeek).replace(".", ",")} kg/panier/semaine (36 semaines) · ${r.totalPlugs.toLocaleString("fr-FR")} mottes (+${state.marginPct} %)</small>
         </div>
       </div>
 
@@ -89,7 +89,7 @@ if (host) {
               <th>Longueur / série</th>
               <th>Total annuel</th>
               <th>Mottes pépinière (+${state.marginPct} %)</th>
-              <th>Récolte est.</th>
+              <th>Récolte estimée</th>
             </tr>
           </thead>
           <tbody>
@@ -132,7 +132,7 @@ if (host) {
 
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>Objectif hebdomadaire : <strong data-v-baskets>${state.baskets} panier${state.baskets > 1 ? "s" : ""} / sem.</strong></span>
+          <span>Objectif hebdomadaire : <strong data-v-baskets>${state.baskets} panier${state.baskets > 1 ? "s" : ""} / semaine</strong></span>
           <input type="range" min="1" max="50" step="1" value="${state.baskets}" data-r="baskets" />
         </label>
         <label class="lab-field">
@@ -145,7 +145,7 @@ if (host) {
           </select>
         </label>
         <label class="lab-field">
-          <span>Marge sécurité pépinière : <strong data-v-marginPct>+${state.marginPct} %</strong></span>
+          <span>Marge de sécurité pépinière : <strong data-v-marginPct>+${state.marginPct} %</strong></span>
           <input type="range" min="10" max="25" step="5" value="${state.marginPct}" data-r="marginPct" />
         </label>
         <label class="lab-field">

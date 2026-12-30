@@ -52,7 +52,7 @@ options = [
   "Le souci officinal (Calendula officinalis)"
 ]
 correct_index = 2
-explanation = "Le ricin contient de la ricine concentrée dans ses graines marbrées très attractives pour les enfants : quelques graines mâchées suffisent à provoquer une intoxication mortelle. Laurier-rose, if, datura, muguet et digitale sont également à écarter des zones enfants."
+explanation = "Le ricin contient de la ricine concentrée dans ses graines marbrées très attractives pour les enfants : quelques graines mâchées suffisent à provoquer une intoxication mortelle. Laurier-rose, if, datura, muguet et digitale sont également à écarter des zones fréquentées par les enfants."
 
 [[questions]]
 id = "adapte-q5"

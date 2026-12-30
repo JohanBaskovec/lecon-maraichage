@@ -71,7 +71,7 @@ summary = "Posez votre boussole selon la saison et votre temps libre, puis déco
 
     [[modules.chapters.exercises]]
     id = "atelier-cah-ph"
-    title = "Laboratoire du Complexe Argilo-Humique (CAH) & du pH"
+    title = "Laboratoire du complexe argilo-humique (CAH) & du pH"
     script = "widget-cah-ph.js"
 
     [modules.chapters.mission]
@@ -142,7 +142,7 @@ summary = "Posez votre boussole selon la saison et votre temps libre, puis déco
     log_action = "observation"
     log_crop = ""
     steps = [
-      "Repérez le plein Sud (boussole de téléphone ou soleil à midi solaire) et notez les murs, haies ou arbres qui portent ombre le matin et le soir.",
+      "Repérez le plein Sud (boussole de téléphone ou soleil à midi solaire) et notez les murs, haies ou arbres qui portent de l'ombre le matin et le soir.",
       "Identifiez le sens du vent dominant (souvent Ouest/Sud-Ouest ou Nord-Est) et l'éventuel point bas où l'air froid ou l'eau stagne.",
       "Esquissez la zone la plus lumineuse (6 h+ de soleil) pour vos futures planches d'été et notez votre zone climatique dans le carnet.",
     ]
@@ -264,7 +264,7 @@ summary = "Dessiner des planches de 75 à 80 cm qu'on ne piétine plus jamais, f
     log_crop = ""
     steps = [
       "Choisissez un emplacement à mi-ombre directement sur terre nue (ou vérifiez votre bac actuel : odeur de sous-bois frais et humidité d'éponge essorée).",
-      "Préparez juste à côté une réserve de matière brune sèche (sac de feuilles mortes, cartons bruns déchirés sans scotch ou broyat fin).",
+      "Préparez juste à côté une réserve de matière brune sèche (sac de feuilles mortes, cartons bruns déchirés sans ruban adhésif ou broyat fin).",
       "Recouvrez votre prochain seau d'épluchures d'un à deux seaux de matière brune sèche et brassez légèrement la couche supérieure à la fourche.",
     ]
 
@@ -366,7 +366,7 @@ summary = "Avant de semer la première graine, classez vos légumes par grandes 
 id = "semis-et-plants"
 number = 5
 title = "Graines, semis, plants bio, bulbes & premières récoltes"
-summary = "Lire un sachet bio, réussir semis directs et godets, reconnaître ses jeunes pousses, planter plants bio, bulbes et tubercules, protéger les 15 premiers jours et cueillir au bon geste."
+summary = "Lire un sachet bio, réussir semis directs et godets, reconnaître ses jeunes pousses, installer ses plants bio, bulbes et tubercules, protéger les 15 premiers jours et cueillir avec le bon geste."
 
   [[modules.chapters]]
   slug = "lire-un-sachet-et-semer"
@@ -931,7 +931,7 @@ summary = "Vivre une première année complète sur 4 planches (ratés réels et
 
     [[modules.chapters.exercises]]
     id = "atelier-microferme"
-    title = "Atelier micro-maraîchage : analyse de sol labo & changement d'échelle"
+    title = "Atelier micro-maraîchage : analyse de sol en laboratoire & changement d'échelle"
     script = "widget-microferme.js"
 
     [modules.chapters.mission]
@@ -941,7 +941,7 @@ summary = "Vivre une première année complète sur 4 planches (ratés réels et
     log_crop = ""
     steps = [
       "Mesurez vos planches actuelles : pouvez-vous harmoniser largeur (75–80 cm) et longueur pour rendre filets, voiles et arrosage 100 % interchangeables ?",
-      "Si vous envisagez un agrandissement (> 200 m²), notez les 10 points en zigzag où prélever vos carottes de terre (0–20 cm) pour une analyse labo pH / MO / C/N / CEC.",
+      "Si vous envisagez un agrandissement (> 200 m²), notez les 10 points en zigzag où prélever vos carottes de terre (0–20 cm) pour une analyse en laboratoire (pH / MO / C/N / CEC).",
       "Passez enfin au simulateur « 12 mois au potager » (/defi) pour tester l'ensemble de vos réflexes sur une saison complète !",
     ]
 
@@ -958,7 +958,7 @@ summary = "Vivre une première année complète sur 4 planches (ratés réels et
 
     [[modules.chapters.exercises]]
     id = "atelier-design-masterplan"
-    title = "Auditeur de Masterplan & calculateur de flux annuels"
+    title = "Auditeur de masterplan & calculateur de flux annuels"
     script = "widget-design-masterplan.js"
 
     [modules.chapters.mission]
@@ -1002,7 +1002,7 @@ summary = "Vivre une première année complète sur 4 planches (ratés réels et
 id = "sol-vivant-niveau-2"
 number = 12
 title = "Sol vivant niveau 2 : engrais verts, composts avancés, sols difficiles & sols urbains"
-summary = "Couvrir et nourrir le sol par des engrais verts biomax détruits à la main, maîtriser compostage chaud Berkeley, lombricompost, bokashi et BRF, réhabiliter les terrains ingrats et sécuriser un sol urbain face aux métaux lourds."
+summary = "Couvrir et nourrir le sol par des engrais verts biomax détruits à la main, maîtriser le compostage chaud Berkeley, lombricompost, bokashi et BRF, réhabiliter les terrains ingrats et sécuriser un sol urbain face aux métaux lourds."
 
   [[modules.chapters]]
   slug = "engrais-verts-couverts-vegetaux"
@@ -1026,7 +1026,7 @@ summary = "Couvrir et nourrir le sol par des engrais verts biomax détruits à l
     log_crop = ""
     steps = [
       "Choisissez une planche qui restera libre au moins 6 à 8 semaines (fin d'été ou automne) et ratissez grossièrement les résidus secs.",
-      "Semez à la volée un mélange adapté à votre fenêtre (ex. moutarde + phacélie gélive en fin août, ou seigle + vesce en octobre) puis griffez légèrement sur 1–2 cm.",
+      "Semez à la volée un mélange adapté à votre fenêtre (ex. moutarde + phacélie gélive fin août, ou seigle + vesce en octobre) puis griffez légèrement sur 1–2 cm.",
       "Notez dès aujourd'hui dans votre journal la fenêtre de destruction (à la pleine floraison / anthèse, avant toute formation de graines viables).",
     ]
 
@@ -1126,7 +1126,7 @@ summary = "Passer des généralités à la conduite agronomique fine de chaque f
 
     [[modules.chapters.exercises]]
     id = "atelier-solanacees"
-    title = "Atelier Solanacées : 5 décisions pros sur tomates, poivrons & pommes de terre"
+    title = "Atelier Solanacées : 5 décisions pro sur tomates, poivrons & pommes de terre"
     script = "widget-solanacees.js"
 
     [modules.chapters.mission]
@@ -1455,7 +1455,7 @@ summary = "Cloner gratuitement vivaces, aromatiques et petits fruits, produire d
     script = "widget-fleurs-ppam.js"
 
     [modules.chapters.mission]
-    title = "Installer une claie de séchage obscur ou pratiquer un pincement sur vos fleurs coupées"
+    title = "Installer une claie de séchage à l'obscurité ou pratiquer un pincement sur vos fleurs coupées"
     duration = "15 min"
     log_action = "recolte"
     log_crop = ""
@@ -1502,7 +1502,7 @@ summary = "Concevoir, planter, tailler, greffer, protéger naturellement et valo
   slug = "verger-porte-greffes-pollinisation"
   number = "16.1"
   title = "Botanique du verger : porte-greffes, pollinisation croisée, heures de froid & choix des variétés"
-  subtitle = "Marier le bon porte-greffe à son sol (M9, M106, Franc, cognassier, Myrobolan, Ste-Lucie), éviter les arbres stériles, comprendre les heures de froid et choisir des variétés résistantes."
+  subtitle = "Marier le bon porte-greffe à son sol (M9, M106, Franc, cognassier, Myrobolan, Sainte-Lucie), éviter les arbres stériles, comprendre les heures de froid et choisir des variétés résistantes."
   published = true
   file = "chapters/arbo-01-porte-greffes-pollinisation.md"
   quiz = "chapters/arbo-01-porte-greffes-pollinisation.quiz.toml"
@@ -1625,7 +1625,7 @@ summary = "Concevoir, planter, tailler, greffer, protéger naturellement et valo
     steps = [
       "Inspectez vos arbres fruitiers pour retirer 100 % des fruits momifiés (moniliose) et repérer tout foyer hivernal (feuilles mortes sous pommiers à broyer/composter ou plaies chancreuses).",
       "Préparez un nichoir à mésanges (trou 28–32 mm, orienté Est/Sud-Est) ou un pot en terre cuite garni de paille suspendu à l'envers contre le tronc pour les perce-oreilles.",
-      "Notez dans votre agenda les deux rendez-vous clés de prévention sans chimie : prêle/abri au gonflement des bourgeons du pêcher (fév.–mars) et bande de carton ondulé anti-carpocapse (juin–nov.).",
+      "Notez dans votre agenda les deux rendez-vous clés de prévention sans chimie : prêle/abri au gonflement des bourgeons du pêcher (févr.–mars) et bande de carton ondulé anti-carpocapse (juin–nov.).",
     ]
 
   [[modules.chapters]]
@@ -1678,7 +1678,7 @@ summary = "Concevoir, planter, tailler, greffer, protéger naturellement et valo
     steps = [
       "Relevez l'exposition la plus ensoleillée et ventilée de votre terrain (plein Sud ou Sud-Est) ainsi que le caractère calcaire ou non du sol (test vinaigre) pour sélectionner le porte-greffe adapté (SO4, 3309C ou Fercal).",
       "Choisissez 1 cépage de table PIWI (ex. Muscat Bleu) et 1 cépage de cuve précoce adapté à votre région (Solaris, Johanniter, Souvignier Gris, Regent, Floréal ou Artaban) et décidez de la conduite : Cordon de Royat contre mur/pergola ou Guyot simple en rang.",
-      "Si vous possédez déjà un cep, observez sans couper les sarments aoûtés d'1 an (seul bois fructifère !) et repérez votre future baguette de 6–8 yeux et votre courson bas de remplacement à 2 yeux.",
+      "Si vous possédez déjà un cep, observez sans couper les sarments aoûtés d'un an (seul bois fructifère !) et repérez votre future baguette de 6–8 yeux et votre courson bas de remplacement à 2 yeux.",
     ]
 
   [[modules.chapters]]
@@ -1703,7 +1703,7 @@ summary = "Concevoir, planter, tailler, greffer, protéger naturellement et valo
     log_crop = ""
     steps = [
       "Tracez sur une feuille la silhouette à 20 ans de 2 ou 3 arbres majeurs espacés à 1,2–1,5 × leur couronne adulte (les plus hauts au Nord) afin de ménager une vraie clairière ensoleillée au Sud.",
-      "Récupérez 10 pépins de pomme ou noyaux sains bien lavés (jamais desséchés) et placez-les dans un mélange 50 % sable + 50 % vermiculite humide essoré (zéro goutte) entre 2 et 5 °C — soit en pot extérieur fermé DESSUS ET DESSOUS par du grillage maille ≤ 6 mm, soit au bac à légumes du réfrigérateur.",
+      "Récupérez 10 pépins de pomme ou noyaux sains bien lavés (jamais desséchés) et placez-les dans un mélange 50 % sable + 50 % vermiculite humide et essoré (zéro goutte) entre 2 et 5 °C — soit en pot extérieur fermé DESSUS ET DESSOUS par du grillage maille ≤ 6 mm, soit au bac à légumes du réfrigérateur.",
       "Étiquetez espèce et date de mise au froid dans votre carnet pour planifier le contrôle tous les 15 jours et le repiquage printanier.",
     ]
 
@@ -1849,7 +1849,7 @@ summary = "Passer du potager de légumes frais au vrai socle nourricier : bilan 
   slug = "nutrition-hivernale-antinutriments-nixtamalisation"
   number = "17.5"
   title = "Nutrition de l'autonomie hivernale, antinutriments & nixtamalisation"
-  subtitle = "Complémentation protéique, neutralisation de l'acide phytique (trempage, levain, germination), nixtamalisation du maïs (vitamine B3) et couverture vitamines C, D, B12, iode, oméga-3."
+  subtitle = "Complémentation protéique, neutralisation de l'acide phytique (trempage, levain, germination), nixtamalisation du maïs (vitamine B₃) et couverture en vitamines C, D, B₁₂, iode et oméga-3."
   published = true
   file = "chapters/vivrier-05-nutrition-antinutriments-nixtamalisation.md"
   quiz = "chapters/vivrier-05-nutrition-antinutriments-nixtamalisation.quiz.toml"
@@ -1866,7 +1866,7 @@ summary = "Passer du potager de légumes frais au vrai socle nourricier : bilan 
     log_action = "observation"
     log_crop = ""
     steps = [
-      "Passez votre panier d'hiver habituel dans l'auditeur nutritionnel du chapitre pour vérifier vos sources réelles de vitamines C, D, B12, iode, oméga-3 et calcium.",
+      "Passez votre panier d'hiver habituel dans l'auditeur nutritionnel du chapitre pour vérifier vos sources réelles de vitamines C, D, B₁₂, iode, oméga-3 et calcium.",
       "Mettez à tremper 200 g de légumineuses sèches (lentilles, pois chiches ou haricots) pendant 12–24 h avec une cuillère de jus de citron ou petit-lait, puis rincez avant cuisson.",
       "Planifiez 2 cultures hivernales riches en vitamine C (chou frisé, mâche, persil sous châssis ou bocal de choucroute crue).",
     ]
@@ -1994,7 +1994,7 @@ summary = "Implanter des légumes vivaces pour 15 ans, maîtriser le dry-farming
 
     [[modules.chapters.exercises]]
     id = "atelier-littoral-aquatique"
-    title = "Planificateur Littoral & Bassin comestible"
+    title = "Planificateur littoral & bassin comestible"
     script = "widget-littoral-aquatique.js"
 
     [modules.chapters.mission]
@@ -2147,7 +2147,7 @@ summary = "Lire la flore spontanée avec rigueur scientifique, diagnostiquer la 
     steps = [
       "Parcourez votre potager (ou future parcelle) en distinguant les zones hautes/sèches des zones basses/humides.",
       "Notez dans votre journal les 3 à 5 plantes spontanées réellement DOMINANTES (jamais une plante isolée !) en vous aidant de l'Atlas du chapitre.",
-      "Formulez une hypothèse terrain (ex. tassement, hydromorphie, acidité ou bel équilibre) à confirmer au chapitre 19.2 avec votre bêche.",
+      "Formulez une hypothèse terrain (ex. tassement, hydromorphie, acidité ou bel équilibre) à confirmer au chapitre 20.2 avec votre bêche.",
     ]
 
   [[modules.chapters]]
@@ -2282,7 +2282,7 @@ summary = "Passer du grand potager passionné à la maîtrise professionnelle co
     log_crop = ""
     steps = [
       "Rehaussez votre bac ou grille de rinçage sur des tréteaux à hauteur de hanches (~90 cm) pour ne plus jamais laver vos légumes dos courbé.",
-      "Vérifiez vos rangements à la maison ou au local : tomates, concombres et basilic hors du frigo (10–14 °C), courgettes et poivrons en zone fraîche (7–10 °C), haricots verts à 5–7 °C, courges et ail au sec tempéré (12–16 °C / 15–18 °C), oignons et échalotes au sec frais (0–4 °C ou cellier sec < 8 °C), et fruits climactériques (pommes, tomates) éloignés des salades et carottes (éthylène) !",
+      "Vérifiez vos rangements à la maison ou au local : tomates, concombres et basilic hors du réfrigérateur (10–14 °C), courgettes et poivrons en zone fraîche (7–10 °C), haricots verts à 5–7 °C, courges et ail au sec tempéré (12–16 °C / 15–18 °C), oignons et échalotes au sec frais (0–4 °C ou cellier sec < 8 °C), et fruits climactériques (pommes, tomates) éloignés des salades et carottes (éthylène) !",
       "Testez lors de votre prochaine cueillette de feuilles un bain d'eau fraîche de 3 minutes suivi d'un essorage doux : comparez la fraîcheur à J+5.",
     ]
 
@@ -2309,7 +2309,7 @@ summary = "Passer du grand potager passionné à la maîtrise professionnelle co
     steps = [
       "Choisissez votre planche la plus gourmande de l'année (tomates, choux ou poireaux) et simulez son équilibre N–P–K dans le calculateur du chapitre.",
       "Plafonnez votre compost mûr à une dose d'entretien sobre (0,4–0,7 cm/an = 2–4 kg/m²) et compensez l'azote par un précédent engrais vert ou un léger apport ciblé sans phosphore.",
-      "Si votre potager reçoit du compost depuis plus de 4 ans, planifiez une analyse de sol labo (pH, MO, P₂O₅ Olsen, K₂O, MgO) pour piloter à vue claire.",
+      "Si votre potager reçoit du compost depuis plus de 4 ans, planifiez une analyse de sol en laboratoire (pH, MO, P₂O₅ Olsen, K₂O, MgO) pour piloter à vue claire.",
     ]
 
   [[modules.chapters]]
@@ -2360,7 +2360,7 @@ summary = "Passer du grand potager passionné à la maîtrise professionnelle co
     log_crop = ""
     steps = [
       "Listez les deux tâches les plus pénibles ou chronophages de votre jardin/parcelle (ex. transport de compost en pente, ouverture de châssis, arrosage d'été ou broyage de branches).",
-      "Calculez le coût annuel complet (prix ÷ durée de vie + entretien) rapporté aux heures réellement gagnées, et vérifiez si une location ponctuelle ou un partage en CUMA/voisinage revient moins cher.",
+      "Calculez le coût annuel complet (prix ÷ durée de vie + entretien) rapporté aux heures réellement gagnées, et vérifiez si une location ponctuelle ou un partage en CUMA ou entre voisins revient moins cher.",
       "Avant tout achat motorisé, vérifiez qu'il préserve la structure de vos planches (zéro fraise profonde, pneus basse pression hors planches ou outils sur batterie en serre).",
     ]
 
@@ -2368,7 +2368,7 @@ summary = "Passer du grand potager passionné à la maîtrise professionnelle co
 id = "foncier-droit-rural-statuts"
 number = 22
 title = "Foncier, droit rural, statuts & gestion d'une activité agricole"
-summary = "Sécuriser son accès à la terre (SAFER, bail rural, BRE, GFA, 7 audits avant signature), choisir son statut MSA et sa fiscalité micro-BA/Bio, fixer un prix rentable et maîtriser étiquetage INCO, HACCP et assurances."
+summary = "Sécuriser son accès à la terre (SAFER, bail rural, BRE, GFA, 7 audits avant signature), choisir son statut MSA et sa fiscalité micro-BA/Bio, fixer un prix rentable et maîtriser l'étiquetage INCO, HACCP et assurances."
 
   [[modules.chapters]]
   slug = "foncier-rural-safer-bail-diagnostics"
@@ -2391,7 +2391,7 @@ summary = "Sécuriser son accès à la terre (SAFER, bail rural, BRE, GFA, 7 aud
     log_action = "observation"
     log_crop = ""
     steps = [
-      "Consultez une parcelle cible (ou votre terrain actuel) sur le Géoportail de l'urbanisme (zonage PLU : U, AU, A, N) et sur Géorisques (PPRI inondation, anciens sites BASIAS, argiles).",
+      "Consultez une parcelle cible (ou votre terrain actuel) sur le Géoportail de l'urbanisme (zonage PLU : U, AU, A, N) et sur Géorisques (PPRI inondation, anciens sites CASIAS/ex-BASIAS, argiles).",
       "Listez les 7 vérifications terrain à emporter lors de votre prochaine visite (accès/servitude notariée, débit d'eau au mois d'août, sondages à la tarière sur 60 cm, microclimat/gel, dérives voisines et destination légale du bâti).",
       "Si vous préparez une installation agricole, notez les coordonnées de votre SAFER départementale, d'un Espace-Test RENETA proche et de Terre de Liens dans votre Carnet de bord (/carnet).",
     ]
@@ -2408,17 +2408,17 @@ summary = "Sécuriser son accès à la terre (SAFER, bail rural, BRE, GFA, 7 aud
 
     [[modules.chapters.exercises]]
     id = "atelier-statuts-msa"
-    title = "Simulateur Statuts agricoles : seuils MSA, base micro-BA (87 %) & parcours Bio"
+    title = "Simulateur statuts agricoles : seuils MSA, base micro-BA (87 %) & parcours Bio"
     script = "widget-statuts-msa.js"
 
     [modules.chapters.mission]
-    title = "Vérifier la SMA maraîchage de votre département et simuler votre palier MSA / Micro-BA"
+    title = "Vérifier la SMA maraîchage de votre département et simuler votre palier MSA / micro-BA"
     duration = "20 min"
     log_action = "observation"
     log_crop = ""
     steps = [
       "Recherchez l'arrêté préfectoral de la SMA (Surface Minimale d'Assujettissement) pour le maraîchage plein champ et sous abris auprès de la MSA de votre département.",
-      "Testez dans le simulateur du chapitre votre scénario réaliste d'Année 1 (surface, heures/an, CA visé) pour comparer cotisant solidaire vs chef d'exploitation et chiffrer votre base imposable Micro-BA (13 % du CA).",
+      "Testez dans le simulateur du chapitre votre scénario réaliste d'Année 1 (surface, heures/an, CA visé) pour comparer cotisant solidaire vs chef d'exploitation et chiffrer votre base imposable micro-BA (13 % du CA).",
       "Si vous envisagez la vente en Bio, notez la date limite d'engagement auprès de l'Agence Bio et demandez 2 devis comparatifs à des organismes certificateurs agréés (ou renseignez-vous sur Nature & Progrès).",
     ]
 
@@ -2505,7 +2505,7 @@ summary = "Sécuriser son accès à la terre (SAFER, bail rural, BRE, GFA, 7 aud
 id = "infrastructures-autonomie-conserves"
 number = 23
 title = "Infrastructures low-tech, autonomie hors-réseau & transformation complète"
-summary = "Autoconstruire chenille maraîchère, table de lavage et chambre froide économe, irriguer au solaire par gravité avec phytoépuration, sécuriser ses conserves (pH 4,6) et maîtriser fermentations avancées (miso, tempeh, tofu, kéfir, bière)."
+summary = "Autoconstruire une chenille maraîchère, table de lavage et chambre froide économe, irriguer au solaire par gravité avec phytoépuration, sécuriser ses conserves (pH 4,6) et maîtriser les fermentations avancées (miso, tempeh, tofu, kéfir, bière)."
 
   [[modules.chapters]]
   slug = "autoconstruction-abris-chambre-froide"
@@ -2616,7 +2616,7 @@ summary = "Autoconstruire chenille maraîchère, table de lavage et chambre froi
   slug = "cuisine-autonomie-four-pain-fumage-shoyu"
   number = "23.5"
   title = "Cuisine d'autonomie : four à pain à chaleur tombante, fumage à froid, shoyu & maltage"
-  subtitle = "Chauffer et enchaîner 5 fournées dans un four à bois, réussir un fumage à froid (< 25 °C, zéro goudrons HAP), préparer koji/shoyu/miso et malter ses grains."
+  subtitle = "Chauffer et enchaîner 5 fournées dans un four à bois, réussir un fumage à froid (< 25 °C, zéro goudron HAP), préparer koji/shoyu/miso et malter ses grains."
   published = true
   file = "chapters/transfo-05-cuisine-four-pain-fumage-shoyu.md"
   quiz = "chapters/transfo-05-cuisine-four-pain-fumage-shoyu.quiz.toml"
@@ -2761,7 +2761,7 @@ summary = "Gérer durablement un petit bois et des arbres têtards (trognes), b�
 
     [[modules.chapters.exercises]]
     id = "atelier-clotures-terrain"
-    title = "Dimensionneur clôtures durables, électrificateur (Joules/terre) & grillages par espèce"
+    title = "Dimensionneur clôtures durables, électrificateur (joules/terre) & grillages par espèce"
     script = "widget-clotures-terrain.js"
 
     [modules.chapters.mission]
@@ -2771,7 +2771,7 @@ summary = "Gérer durablement un petit bois et des arbres têtards (trognes), b�
     log_crop = ""
     steps = [
       "Inspectez vos clôtures ou portails existants : repérez tout piquet d'angle qui penche (manque de jambe de force / portique en H) et vérifiez que la diagonale de vos portails monte bien du coin bas côté gonds vers le coin haut côté serrure.",
-      "Si vous avez une clôture électrique, vérifiez l'état des piquets de terre (galvanisés d'1 m en sol humide, jamais de fer rouillé !) et dégagez toute herbe haute touchant le fil bas.",
+      "Si vous avez une clôture électrique, vérifiez l'état des piquets de terre (galvanisés de 1 m en sol humide, jamais de fer rouillé !) et dégagez toute herbe haute touchant le fil bas.",
       "Repérez le principal passage boueux hivernal de votre terrain et estimez sa surface pour prévoir décaissement, géotextile séparateur et grave concassée 0/31,5 avec bombement central.",
     ]
 
@@ -2785,7 +2785,7 @@ summary = "Fumiers et laine brute, basse-cour, producteurs de lait et de laine, 
   slug = "fumiers-et-amendements-animaux"
   number = "25.1"
   title = "Fumiers, fientes, laine & amendements animaux : nourrir le sol sans risque"
-  subtitle = "Comparer les 6 fumiers, valoriser la laine brute en paillage, respecter les délais sanitaires (90–120 j) et déjouer ivermectine et herbicides persistants."
+  subtitle = "Comparer les 7 fumiers, valoriser la laine brute en paillage, respecter les délais sanitaires (90–120 j) et déjouer ivermectine et herbicides persistants."
   published = true
   file = "chapters/21a-fumiers-amendements-animaux.md"
   quiz = "chapters/21a-fumiers-amendements-animaux.quiz.toml"
@@ -2802,7 +2802,7 @@ summary = "Fumiers et laine brute, basse-cour, producteurs de lait et de laine, 
     log_action = "semis"
     log_crop = "haricot-vert"
     steps = [
-      "Identifiez une ferme bio ou écurie locale et demandez la date du dernier vermifuge et l'origine du foin.",
+      "Identifiez une ferme bio ou une écurie locale et demandez la date du dernier vermifuge et l'origine du foin.",
       "Préparez 2 godets témoins (terre seule) et 2 godets 50/50 (terre + fumier récupéré) et semez 2 haricots dans chaque.",
       "Observez les premières feuilles trifoliées au bout de 14 à 21 jours : feuilles normales = feu vert ; feuilles recroquevillées = aminopyralide, ne pas épandre au potager.",
     ]
@@ -2880,7 +2880,7 @@ summary = "Fumiers et laine brute, basse-cour, producteurs de lait et de laine, 
     log_action = "observation"
     log_crop = ""
     steps = [
-      "Listez les co-produits gratuits réellement disponibles chez vous ou dans votre voisinage (petit-lait, chênes/châtaigniers, surplus maraîchers, eau courante fraîche < 18 °C).",
+      "Listez les coproduits gratuits réellement disponibles chez vous ou dans votre voisinage (petit-lait, chênes/châtaigniers, surplus maraîchers, eau courante fraîche < 18 °C).",
       "Testez votre projet dans l'évaluateur du chapitre en renseignant honnêtement votre surface et la fiabilité de votre électricité (secours 24 h/24 ou non).",
       "Notez les démarches obligatoires avant tout achat d'animal : EDE + double clôture anti-sangliers PPA + analyse trichine pour le porc, ou vérification Loi sur l'Eau pour un étang.",
     ]
@@ -2959,7 +2959,7 @@ summary = "Fumiers et laine brute, basse-cour, producteurs de lait et de laine, 
     log_crop = ""
     steps = [
       "Inscrivez en évidence dans votre carnet et près de l'abri le numéro de votre vétérinaire sanitaire (et d'astreinte d'urgence) ainsi que celui du GDS départemental.",
-      "Vérifiez vos points critiques de prévention : test feuille blanche sous les perchoirs la nuit (poux rouges), état sec de la litière, longueur des onglons si vous avez des chèvres/brebis, ou pose du lange graissé si vous avez des ruches.",
+      "Vérifiez vos points critiques de prévention : test de la feuille blanche sous les perchoirs la nuit (poux rouges), état sec de la litière, longueur des onglons si vous avez des chèvres/brebis, ou pose du lange graissé si vous avez des ruches.",
       "Assurez-vous que vos volailles disposent en permanence d'un bain de poussière sec (terre fine + cendre tamisée) à l'abri de la pluie.",
     ]
 
@@ -3031,7 +3031,7 @@ summary = "Fumiers et laine brute, basse-cour, producteurs de lait et de laine, 
     script = "widget-reglementation-animaux.js"
 
     [modules.chapters.mission]
-    title = "Constituer son classeur sanitaire et vérifier son PLU communal"
+    title = "Constituer votre classeur sanitaire et vérifier votre PLU communal"
     duration = "25 min"
     log_action = "observation"
     log_crop = ""
@@ -3098,7 +3098,7 @@ summary = "Fumiers et laine brute, basse-cour, producteurs de lait et de laine, 
 id = "autonomie-feu-energie-eau"
 number = 26
 title = "Feu, énergie sobre & eau potable hors-réseau"
-summary = "Maîtriser allumage du feu et réchauds autonomes, cuisson sobre et biochar, solaire thermique ECS, poêle de masse / Rocket Mass Heater et vérité sur le biogaz, puis potabiliser l'eau et sécuriser un puits."
+summary = "Maîtriser l'allumage du feu et les réchauds autonomes, cuisson sobre et biochar, solaire thermique ECS, poêle de masse / Rocket Mass Heater et vérité sur le biogaz, puis potabiliser l'eau et sécuriser un puits."
 
   [[modules.chapters]]
   slug = "faire-un-feu-et-rechauds"
@@ -3149,7 +3149,7 @@ summary = "Maîtriser allumage du feu et réchauds autonomes, cuisson sobre et b
     steps = [
       "Faites bouillir 5 minutes une casserole de riz, lentilles ou soupe dans une marmite fermée par son couvercle.",
       "Enveloppez immédiatement la casserole brûlante dans deux couvertures en laine épaisses au fond d'un panier ou d'un carton bien calé (zéro circulation d'air) et laissez cuire passivement 30 à 45 minutes sans aucun feu.",
-      "Si vous stockez du bois de chauffage, vérifiez qu'il est fendu, surélevé du sol, ventilé sur les côtés et couvert uniquement sur le dessus (visée < 20 % d'humidité).",
+      "Si vous stockez du bois de chauffage, vérifiez qu'il est fendu, surélevé du sol, ventilé sur les côtés et couvert uniquement sur le dessus (objectif < 20 % d'humidité).",
     ]
 
   [[modules.chapters]]
@@ -3274,7 +3274,7 @@ summary = "Faire sa crème, son beurre et ses fromages, maîtriser le pain au le
 
     [[modules.chapters.exercises]]
     id = "atelier-savonnerie"
-    title = "Calculateur scientifique de Saponification à froid (SAF) : masses NaOH, SAP, surgraissage & eau"
+    title = "Calculateur scientifique de saponification à froid (SAF) : masses NaOH, SAP, surgraissage & eau"
     script = "widget-savonnerie.js"
 
     [modules.chapters.mission]
@@ -3309,7 +3309,7 @@ summary = "Faire sa crème, son beurre et ses fromages, maîtriser le pain au le
     log_action = "observation"
     log_crop = ""
     steps = [
-      "Ouvrez le Répertoire des 36 plantes sauvages (/plantes-sauvages) en mode « Débutant sûr » pour le mois en cours.",
+      "Ouvrez le Répertoire des 51 plantes sauvages (/plantes-sauvages) en mode « Débutant sûr » pour le mois en cours.",
       "Repérez sur le terrain 3 espèces faciles sans sosie mortel (ex. ortie dioïque, pissenlit, plantain lancéolé ou stellaire moyenne) en validant au moins 3 critères botaniques sur chaque plante avant de cueillir.",
       "Vérifiez que la station est propre (loin des routes, champs traités et déjections) et appliquez la cuisson > 65 °C si vous êtes en zone d'échinococcose.",
     ]
@@ -3362,7 +3362,7 @@ summary = "Faire sa crème, son beurre et ses fromages, maîtriser le pain au le
     log_action = "observation"
     log_crop = ""
     steps = [
-      "Vérifiez l'étiquette de votre sel de cuisine et de conserve : assurez-vous de disposer d'au moins 2–3 kg/personne de sel marin pur non iodé sans anti-agglomérant (E535/E536) conservé bien au sec en bocal ou seau PEHD hermétique.",
+      "Vérifiez l'étiquette de votre sel de cuisine et de conserve : assurez-vous de disposer d'au moins 2–3 kg/personne de sel marin pur non iodé sans antiagglomérant (E535/E536) conservé bien au sec en bocal ou seau PEHD hermétique.",
       "Utilisez le calculateur du chapitre pour comparer l'énergie bois nécessaire entre sirop de pommes (7 L → 1 L) et sève d'érable (60–80 L → 1 L) et repérez un pressoir ou apiculteur local autour de vous.",
       "Si vous envisagez un jour de distiller des hydrolats, notez les coordonnées de votre bureau de Douanes (DGDDI) et la règle du ratio 1:1 + conservation au réfrigérateur (4–6 °C) en verre teinté stérile.",
     ]
@@ -3372,7 +3372,7 @@ summary = "Faire sa crème, son beurre et ses fromages, maîtriser le pain au le
   slug = "herboristerie-galenique-droguerie-naturelle"
   number = "27.7"
   title = "Herboristerie galénique rigoureuse (teintures, oxymels, interactions) & droguerie maison"
-  subtitle = "Solvants d'extraction (eau, alcool, huile, vinaigre/miel), vigilance interactions CYP450, et chimie rigoureuse des 6 bases ménagères sûres (zéro mélange toxique)."
+  subtitle = "Solvants d'extraction (eau, alcool, huile, vinaigre/miel), vigilance sur les interactions CYP450, et chimie rigoureuse des 6 bases ménagères sûres (zéro mélange toxique)."
   published = true
   file = "chapters/cueillette-07-herboristerie-galenique-droguerie.md"
   quiz = "chapters/cueillette-07-herboristerie-galenique-droguerie.quiz.toml"
@@ -3390,7 +3390,7 @@ summary = "Faire sa crème, son beurre et ses fromages, maîtriser le pain au le
     log_crop = ""
     steps = [
       "Triez votre placard ménager pour ranger à part les produits acides (vinaigre, acide citrique) et basiques (bicarbonate, cristaux de soude, percarbonate) — et bannissez tout mélange avec de l'eau de Javel.",
-      "Simulez dans le formulateur du chapitre une préparation simple (oxymel au thym ou macérât de calendula) en vérifiant les contre-indications éventuelles.",
+      "Simulez dans le formulateur du chapitre une préparation simple (oxymel au thym ou macérat de calendula) en vérifiant les contre-indications éventuelles.",
       "Étiquetez systématiquement vos bocaux avec : nom latin, partie utilisée, solvant, date exacte et usage (externe/interne).",
     ]
 
@@ -3412,7 +3412,7 @@ summary = "Tresser ses propres paniers en osier et plessis, tailler ses manches 
 
     [[modules.chapters.exercises]]
     id = "atelier-vannerie"
-    title = "Planificateur de Vannerie : essence, temps de trempage, nombre de brins & bordure"
+    title = "Planificateur de vannerie : essence, temps de trempage, nombre de brins & bordure"
     script = "widget-vannerie.js"
 
     [modules.chapters.mission]
@@ -3521,13 +3521,13 @@ summary = "Tresser ses propres paniers en osier et plessis, tailler ses manches 
     script = "widget-couture-cuir.js"
 
     [modules.chapters.mission]
-    title = "Réaliser une réparation durable (bouton à queue, curseur zip ou entretien d'une paire de bottes cuir)"
+    title = "Réaliser une réparation durable (bouton à queue, curseur zip ou entretien d'une paire de bottes en cuir)"
     duration = "20 min"
     log_action = "soin"
     log_crop = ""
     steps = [
       "Inspectez vos vestes, pantalons de jardin et bottes : choisissez une pièce fatiguée (bouton lâche, genou aminci, zip qui s'ouvre ou cuir sec) avant qu'elle ne devienne irréparable.",
-      "Exécutez le geste adapté : pose d'un bouton avec allumette + queue de fil, lecture du numéro au dos d'un curseur de zip à remplacer, ou brossage + séchage loin du radiateur + fine couche de baume cire/suif sur vos chaussures cuir.",
+      "Exécutez le geste adapté : pose d'un bouton avec allumette + queue de fil, lecture du numéro au dos d'un curseur de zip à remplacer, ou brossage + séchage loin du radiateur + fine couche de baume cire/suif sur vos chaussures en cuir.",
       "Rassemblez dans une petite boîte d'atelier vos essentiels : aiguilles Jeans 100/16, fil polyester fort, bloc de cire d'abeille, alêne + fil poissé et quelques chutes de denim solide.",
     ]
 
@@ -3555,7 +3555,7 @@ summary = "Tresser ses propres paniers en osier et plessis, tailler ses manches 
     steps = [
       "Inspectez la planche (face plane) et le tranchant d'un ciseau à bois ou fer de rabot : passez-le à plat puis au micro-biseau 30° sur pierre humide jusqu'au morfil, puis démorfilez proprement.",
       "Notez dans l'atelier les 3 diamètres de perçage avant taraudage les plus utiles au jardin (M6 → 5,0 mm, M8 → 6,8 mm, M10 → 8,5 mm).",
-      "Huilez légèrement vos lames et mèches acier après essuyage pour éviter toute rouille d'atelier.",
+      "Huilez légèrement vos lames et mèches en acier après essuyage pour éviter toute rouille d'atelier.",
     ]
 
 [[modules]]
@@ -3586,7 +3586,7 @@ summary = "Comparer tous les habitats (tente, van, roulotte, tiny house, cabane,
     log_crop = ""
     steps = [
       "Utilisez le comparateur du chapitre avec votre budget réel hors terrain et votre besoin hivernal 4 saisons.",
-      "Repérez les ponts thermiques ou zones froides (vitres, tôle, angle nord) où la condensation apparaît en premier l'hiver.",
+      "Repérez les ponts thermiques ou zones froides (vitres, tôle, angle Nord) où la condensation apparaît en premier l'hiver.",
       "Si vous envisagez un habitat mobile ou léger, vérifiez la présence permanente d'aérations haute/basse et d'un détecteur CO certifié EN 50291-1/-2.",
     ]
 
@@ -3672,7 +3672,7 @@ summary = "Comparer tous les habitats (tente, van, roulotte, tiny house, cabane,
   slug = "produire-eau-electricite-autonomie"
   number = "29.5"
   title = "Produire son eau et son électricité soi-même : solaire, micro-éolien, hydro & eau autonome"
-  subtitle = "Bilan Wh/j sans effet Joule sur batterie, tensions 12/24/48 V, chute hivernale (÷ 4–6 en déc.), inclinaison lat. +10–15°, LiFePO₄ (> 0 °C en charge), réalités du micro-éolien (P ∝ v³) et pico-hydro, citernes 10–20 m³ et UV-C."
+  subtitle = "Bilan Wh/j sans effet Joule sur batterie, tensions 12/24/48 V, chute hivernale (÷ 4–6 en décembre), inclinaison latitude +10–15°, LiFePO₄ (> 0 °C en charge), réalités du micro-éolien (P ∝ v³) et pico-hydro, citernes 10–20 m³ et UV-C."
   published = true
   file = "chapters/26e-produire-eau-electricite-autonomie.md"
   quiz = "chapters/26e-produire-eau-electricite-autonomie.quiz.toml"
@@ -3717,7 +3717,7 @@ summary = "Comparer tous les habitats (tente, van, roulotte, tiny house, cabane,
     steps = [
       "Relevez la température de votre coin le plus frais (cave, cellier, placard Nord) et séparez nettement les fruits émetteurs d'éthylène (pommes/poires) des légumes-racines.",
       "Transvasez un paquet ouvert de farine, riz ou légumineuses dans un bocal verre hermétique daté (rotation PEPS/FIFO anti-mites et rongeurs).",
-      "Si vous utilisez un poêle, chaudière ou chauffage mobile, vérifiez la date de validité et les piles de votre détecteur CO et votre prochain ramonage.",
+      "Si vous utilisez un poêle, une chaudière ou un chauffage mobile, vérifiez la date de validité et les piles de votre détecteur CO et votre prochain ramonage.",
     ]
 
 
@@ -3743,8 +3743,8 @@ summary = "Comparer tous les habitats (tente, van, roulotte, tiny house, cabane,
     log_crop = ""
     steps = [
       "Comptez le nombre de pièces principales (EH réglementaire) de votre logement et testez dans le dimensionneur la différence de surface entre eaux grises + toilettes sèches et eaux totales.",
-      "Vérifiez sur votre terrain le dénivelé naturel entre la sortie d'évacuation maison et la zone basse disponible (≥ 1,5 m = fonctionnement gravitaire 0 W par chasse à auget) et vérifiez que les eaux pluviales sont bien séparées.",
-      "Inspectez vos placards sous évier et salle de bain : bannissez lingettes, eau de Javel concentrée, huiles de friture et déboucheurs chimiques des canalisations.",
+      "Vérifiez sur votre terrain le dénivelé naturel entre la sortie d'évacuation de la maison et la zone basse disponible (≥ 1,5 m = fonctionnement gravitaire 0 W par chasse à auget) et vérifiez que les eaux pluviales sont bien séparées.",
+      "Inspectez vos placards sous évier et salle de bains : bannissez lingettes, eau de Javel concentrée, huiles de friture et déboucheurs chimiques des canalisations.",
     ]
 
 [[modules]]
@@ -3791,7 +3791,7 @@ summary = "Acquérir les bases techniques qui rendent autonome à la ferme comme
 
     [[modules.chapters.exercises]]
     id = "atelier-plomberie-pompes"
-    title = "Assistant plomberie & surpresseur : choix tuyaux, filetages et réglage de vessie"
+    title = "Assistant plomberie & surpresseur : choix des tuyaux, filetages et réglage de vessie"
     script = "widget-plomberie-pompes.js"
 
     [modules.chapters.mission]
@@ -3801,8 +3801,8 @@ summary = "Acquérir les bases techniques qui rendent autonome à la ferme comme
     log_crop = ""
     steps = [
       "Repérez la vanne d'arrêt intérieure qui alimente vos robinets extérieurs et vérifiez la présence d'une vanne de purge au point le plus bas avant l'hiver.",
-      "Identifiez le diamètre de votre nez de robinet extérieur (généralement 20/27 = 3/4\") et les types de tuyaux en place chez vous (PEHD, multicouche, cuivre, PVC).",
-      "Si vous utilisez un surpresseur, notez sa pression d'enclenchement au manomètre et programmez un contrôle annuel de la vessie à 0 bar (P_encl. − 0,2 bar).",
+      "Identifiez le diamètre de votre nez de robinet extérieur (généralement 20/27 = 3/4″) et les types de tuyaux en place chez vous (PEHD, multicouche, cuivre, PVC).",
+      "Si vous utilisez un surpresseur, notez sa pression d'enclenchement au manomètre et programmez un contrôle annuel de la vessie à 0 bar (pression d'enclenchement − 0,2 bar).",
     ]
 
   [[modules.chapters]]
@@ -3843,7 +3843,7 @@ summary = "Acquérir les bases techniques qui rendent autonome à la ferme comme
 
     [[modules.chapters.exercises]]
     id = "atelier-mecanique-soudure"
-    title = "Atelier mécanique & soudure MMA : diagnostic pannes et réglages d'électrode"
+    title = "Atelier mécanique & soudure MMA : diagnostic de pannes et réglages d'électrode"
     script = "widget-mecanique-soudure.js"
 
     [modules.chapters.mission]
@@ -3879,8 +3879,8 @@ summary = "Acquérir les bases techniques qui rendent autonome à la ferme comme
     log_crop = ""
     steps = [
       "Faites le tour extérieur de votre maison ou dépendance ancienne après une pluie : vérifiez gouttières, descentes d'eau, contre-pentes de terre et présence éventuelle de soubassements en ciment gris.",
-      "Sur un mur humide ou taché, scotchez hermétiquement un carré de papier aluminium (30 × 30 cm) pendant 48 h pour distinguer condensation intérieure (face pièce) et humidité venue du mur (face mur).",
-      "Si le bâtiment date d'avant 1997 (amiante) ou d'avant 1949 (plomb), notez les matériaux suspects (fibro-ciment, vieilles peintures) à faire diagnostiquer avant toute démolition ou ponçage.",
+      "Sur un mur humide ou taché, fixez hermétiquement au ruban adhésif un carré de papier aluminium (30 × 30 cm) pendant 48 h pour distinguer condensation intérieure (face pièce) et humidité venue du mur (face mur).",
+      "Si le bâtiment date d'avant 1997 (amiante) ou d'avant 1949 (plomb), notez les matériaux suspects (fibrociment, vieilles peintures) à faire diagnostiquer avant toute démolition ou ponçage.",
     ]
 
 
@@ -3896,7 +3896,7 @@ summary = "Acquérir les bases techniques qui rendent autonome à la ferme comme
 
     [[modules.chapters.exercises]]
     id = "atelier-chaux-couverture"
-    title = "Doseur d'enduits à la chaux & calculateur de gouttière zinc/PVC"
+    title = "Doseur d'enduits à la chaux & calculateur de gouttière en zinc/PVC"
     script = "widget-chaux-couverture.js"
 
     [modules.chapters.mission]
@@ -3914,7 +3914,7 @@ summary = "Acquérir les bases techniques qui rendent autonome à la ferme comme
   slug = "electronique-pratique-soudure-batteries-bms"
   number = "30.7"
   title = "Électronique pratique de réparation, soudure à l'étain & sécurité des batteries LiFePO₄ / BMS"
-  subtitle = "Diagnostic pas-à-pas au multimètre, soudure propre et dessoudage, condensateurs/fusibles, équilibrage BMS et règles vitales anti-incendie sur batteries lithium."
+  subtitle = "Diagnostic pas à pas au multimètre, soudure propre et dessoudage, condensateurs/fusibles, équilibrage BMS et règles vitales anti-incendie sur batteries lithium."
   published = true
   file = "chapters/atelier-07-electronique-pratique-reparation-batteries.md"
   quiz = "chapters/atelier-07-electronique-pratique-reparation-batteries.quiz.toml"
@@ -3940,7 +3940,7 @@ summary = "Acquérir les bases techniques qui rendent autonome à la ferme comme
 id = "sante-terrain-ergonomie-secours"
 number = 31
 title = "Santé au terrain, ergonomie, premiers secours & résilience de crise"
-summary = "Préserver votre outil le plus irremplaçable — votre corps — sur trente ans : biomécanique lombaire et prévention des TMS, prévention médicale calme des risques biologiques de campagne et gestes vitaux de premiers secours avant l'arrivée du 15 / 112."
+summary = "Préserver votre outil le plus irremplaçable — votre corps — sur trente ans : biomécanique lombaire et prévention des TMS, approche médicale sereine des risques biologiques de campagne et gestes vitaux de premiers secours avant l'arrivée du 15 / 112."
 
   [[modules.chapters]]
   slug = "ergonomie-maraichere-preserver-corps"
@@ -4016,7 +4016,7 @@ summary = "Préserver votre outil le plus irremplaçable — votre corps — sur
     log_crop = ""
     steps = [
       "Rédigez une fiche plastifiée placée bien en vue dans l'atelier (et enregistrée sur votre téléphone) avec : adresse exacte, lieu-dit, code d'accès, coordonnées GPS précises et numéros 15 / 18 / 112 / 114 / Centre Antipoison.",
-      "Ouvrez votre trousse de secours actuelle, retirez les produits périmés et complétez les essentiels générés par l'atelier (compresses stériles, sérum physiologique, ciseaux bouts ronds, gants nitrile, tire-tiques, garrot homologué si tronçonneuse/meuleuse).",
+      "Ouvrez votre trousse de secours actuelle, retirez les produits périmés et complétez les essentiels générés par l'atelier (compresses stériles, sérum physiologique, ciseaux à bouts ronds, gants nitrile, tire-tiques, garrot homologué si tronçonneuse/meuleuse).",
       "Renseignez-vous sur la prochaine session de formation PSC (Premiers Secours Citoyen) près de chez vous (Croix-Rouge, Protection Civile ou sapeurs-pompiers).",
     ]
 
@@ -4060,7 +4060,7 @@ summary = "Préserver votre outil le plus irremplaçable — votre corps — sur
 
     [[modules.chapters.exercises]]
     id = "atelier-incendie-old"
-    title = "Auditeur Sécurité Incendie, Fumisterie DTU 24.1, OLD & Inondation"
+    title = "Auditeur sécurité incendie, fumisterie DTU 24.1, OLD & inondation"
     script = "widget-incendie-old.js"
 
     [modules.chapters.mission]
@@ -4084,7 +4084,7 @@ summary = "Lire les nuages et la pression barométrique, s'orienter au soleil et
   slug = "meteo-terrain-orientation-sans-gps"
   number = "32.1"
   title = "Lire le ciel, la météo de terrain & s'orienter sans GPS ni réseau"
-  subtitle = "Baromètre (> 4 hPa/3 h), atlas des nuages (cirrus, cumulus, cumulonimbus), gelée radiative et point de rosée, dictons passés au tamis scientifique (Rayleigh), bâton d'ombre, montre et Étoile Polaire."
+  subtitle = "Baromètre (> 4 hPa/3 h), atlas des nuages (cirrus, cumulus, cumulonimbus), gelée radiative et point de rosée, dictons passés au tamis scientifique (Rayleigh), bâton d'ombre, montre et Étoile polaire."
   published = true
   file = "chapters/25a-meteo-terrain-orientation.md"
   quiz = "chapters/25a-meteo-terrain-orientation.quiz.toml"
@@ -4118,7 +4118,7 @@ summary = "Lire les nuages et la pression barométrique, s'orienter au soleil et
 
     [[modules.chapters.exercises]]
     id = "atelier-bilan-autonomie"
-    title = "Planificateur d'Autonomie réaliste sur 3 ans : temps hebdo, priorités à fort levier & entraide"
+    title = "Planificateur d'autonomie réaliste sur 3 ans : temps hebdomadaire, priorités à fort levier & entraide"
     script = "widget-bilan-autonomie.js"
 
     [modules.chapters.mission]

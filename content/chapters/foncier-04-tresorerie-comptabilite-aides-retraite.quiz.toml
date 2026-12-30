@@ -27,20 +27,20 @@ options = [
   "Le chiffre d'affaires HT est toujours égal au revenu net disponible de l'exploitant"
 ]
 correct_index = 1
-explanation = "En comptabilité au réel, seuls les intérêts d'emprunt et les amortissements sont des charges déductibles ; le remboursement du capital bancaire sort réellement de la banque sans diminuer le bénéfice imposable. D'où l'importance de calculer le Revenu disponible = EBE − Annuités − Autofinancement."
+explanation = "En comptabilité au réel, seuls les intérêts d'emprunt et les amortissements sont des charges déductibles ; le remboursement du capital bancaire sort réellement de la banque sans diminuer le bénéfice imposable. D'où l'importance de calculer le revenu disponible = EBE − annuités − autofinancement."
 
 [[questions]]
 id = "fonc4-q3"
 kind = "choice"
-prompt = "En phase de démarrage avec de gros investissements (serres, chambre froide, irrigation à 20 % de TVA), pourquoi le régime Réel Simplifié couplé à la TVA agricole (RSA) est-il souvent plus avantageux que le Micro-BA en franchise de TVA ?"
+prompt = "En phase de démarrage avec de gros investissements (serres, chambre froide, irrigation à 20 % de TVA), pourquoi le régime réel simplifié couplé à la TVA agricole (RSA) est-il souvent plus avantageux que le micro-BA en franchise de TVA ?"
 options = [
-  "Parce que le Micro-BA interdit de vendre sur les marchés de plein vent",
+  "Parce que le micro-BA interdit de vendre sur les marchés de plein vent",
   "Parce que le réel permet de déduire toutes les charges et amortissements exacts (et reporter les déficits), et le RSA TVA permet de récupérer la TVA à 20 % sur les investissements alors que les légumes sont vendus à 5,5 %",
   "Parce que le régime réel dispense totalement de cotisations MSA pendant 10 ans",
-  "Parce que le Micro-BA est réservé uniquement aux exploitations de plus de 50 hectares"
+  "Parce que le micro-BA est réservé uniquement aux exploitations de plus de 50 hectares"
 ]
 correct_index = 1
-explanation = "En Micro-BA, l'abattement forfaitaire de 87 % impose un bénéfice même si vos charges réelles + amortissements dépassent vos ventes ! Au réel avec RSA TVA, vous déduisez vos coûts réels et récupérez un crédit de TVA appréciable grâce à l'écart entre 20 % sur les achats d'équipement et 5,5 % sur les légumes."
+explanation = "En micro-BA, l'abattement forfaitaire de 87 % impose un bénéfice même si vos charges réelles + amortissements dépassent vos ventes ! Au réel avec RSA TVA, vous déduisez vos coûts réels et récupérez un crédit de TVA appréciable grâce à l'écart entre 20 % sur les achats d'équipement et 5,5 % sur les légumes."
 
 [[questions]]
 id = "fonc4-q4"
@@ -85,11 +85,11 @@ explanation = "Faux ! Le cotisant solidaire paie des cotisations de solidarité 
 [[questions]]
 id = "fonc4-q8"
 kind = "order"
-prompt = "Classez dans l'ordre exact la cascade de calcul permettant de passer du Chiffre d'affaires HT au Revenu disponible réel du maraîcher :"
+prompt = "Classez dans l'ordre exact la cascade de calcul permettant de passer du chiffre d'affaires HT au revenu disponible réel du maraîcher :"
 steps = [
-  "Chiffre d'affaires HT moins Charges opérationnelles directes (semences, terreau, emballages) = Marge brute",
-  "Marge brute moins Charges de structure fixes (fermage, assurances, énergie, comptable) et cotisations MSA = EBE (Excédent Brut d'Exploitation)",
-  "EBE moins Annuités bancaires réelles (capital + intérêts) et autofinancement courant = Revenu disponible annuel",
-  "Revenu disponible annuel divisé par le nombre total d'heures réellement travaillées = Revenu net horaire réel"
+  "Chiffre d'affaires HT moins charges opérationnelles directes (semences, terreau, emballages) = marge brute",
+  "Marge brute moins charges de structure fixes (fermage, assurances, énergie, comptable) et cotisations MSA = EBE (excédent brut d'exploitation)",
+  "EBE moins annuités bancaires réelles (capital + intérêts) et autofinancement courant = revenu disponible annuel",
+  "Revenu disponible annuel divisé par le nombre total d'heures réellement travaillées = revenu net horaire réel"
 ]
 explanation = "Cette cascade montre immédiatement si la ferme génère assez d'EBE pour honorer ses emprunts, maintenir l'outil et rémunérer dignement chaque heure réellement travaillée."

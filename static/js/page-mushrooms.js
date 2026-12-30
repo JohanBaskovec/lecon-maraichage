@@ -136,7 +136,7 @@ function initMushroomsDirectory() {
 
     const tip =
       hym === "lames"
-        ? "⚠ Les espèces à VRAIES LAMES concentrent la quasi-totalité des empoisonnements mortels (amanites, cortinaires, galère, entolome, paxille). Contrôlez toujours pied entier (volve), anneau et couleur de sporée !"
+        ? "⚠ Les espèces à VRAIES LAMES concentrent la quasi-totalité des empoisonnements mortels (amanites, cortinaires, galère, entolome, paxille). Contrôlez toujours le pied entier (volve), l'anneau et la couleur de la sporée !"
         : mode === "mortels"
           ? "☠ Connaître parfaitement ces 8 espèces mortelles ou graves (amanites, cortinaire, entolome, paxille, gyromitre, galère) est le meilleur vaccin du cueilleur !"
           : "✓ Croisez toujours habitat (arbre hôte), dessous du chapeau, odeur et couleur de sporée — et faites contrôler vos premières cueillettes en pharmacie.";

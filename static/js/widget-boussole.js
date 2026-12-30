@@ -42,7 +42,7 @@ const CONFIGS = [
     shadedRange: null,
     title: "Ensoleillement maximal (~10 h 30 de soleil)",
     desc: "Lumière maximale du matin au soir, parfait pour la photosynthèse — pensez simplement à pailler généreusement et à planter une haie brise-vent côté vent dominant.",
-    crops: "Tous les légumes-fruits et racines ; ajoutez un peu d'ombre (sous des haricots rames par exemple) pour les salades en juillet-août.",
+    crops: "Tous les légumes-fruits et racines ; ajoutez un peu d'ombre (sous des haricots à rames par exemple) pour les salades en juillet-août.",
     good: true,
   },
 ];
@@ -121,7 +121,7 @@ function renderCompassSvg(cfg, hour) {
   }
 
   return `
-    <svg viewBox="0 0 260 240" width="240" height="222" role="img" aria-label="Carte solaire du jardin à ${hour}h">
+    <svg viewBox="0 0 260 240" width="240" height="222" role="img" aria-label="Carte solaire du jardin à ${hour} h">
       <!-- Compass ground -->
       <rect x="8" y="8" width="244" height="224" rx="12" fill="#F5F1E6" stroke="#D8CCB8" stroke-width="1.5"/>
       <!-- Cardinal points -->

@@ -147,7 +147,7 @@ if (host) {
 
     const alerts = [];
     let verdict = "ok";
-    alerts.push(`Calculs de base : P = U × I, E = ${dailyWh} Wh/j → en 12 V avec ${s.autonomyDays} j d'autonomie (${s.batteryType === "lifepo4" ? "LiFePO₄ 80 % DoD, 3 000+ cycles" : "Plomb AGM/Gel 50 % DoD max, 400–800 cycles"}), il faut ~${battAh} Ah (panneau calibré sur ${s.sunHoursEq.toFixed(1).replace(".", ",")} h eq. plein soleil/j).`);
+    alerts.push(`Calculs de base : P = U × I, E = ${dailyWh} Wh/j → en 12 V avec ${s.autonomyDays} j d'autonomie (${s.batteryType === "lifepo4" ? "LiFePO₄ 80 % DoD, 3 000+ cycles" : "Plomb AGM/Gel 50 % DoD maximum, 400–800 cycles"}), il faut ~${battAh} Ah (panneau calibré sur ${s.sunHoursEq.toFixed(1).replace(".", ",")} h équivalent plein soleil/j).`);
     if (s.controller === "pwm" && panelWc > 100) {
       verdict = "warn";
       alerts.push(`Panneau de ${panelWc} Wc avec régulateur PWM : vous perdez 15 à 30 % de production ! Passez en régulateur MPPT au-dessus de 100 Wc.`);
@@ -155,7 +155,7 @@ if (host) {
     if (s.batteryType === "agm" && dailyWh > 250) {
       alerts.push("Conseil longévité : avec cette consommation, une batterie LiFePO₄ (80 % DoD) évite de surdimensionner le poids du plomb et dure 4 à 6× plus longtemps.");
     }
-    alerts.push(`SÉCURITÉ INCENDIE OBLIGATOIRE : posez un fusible de ~${fuseA} A à moins de 15 cm de la borne (+) de la batterie (calibré sur le max entre charges actives et courant de charge PV), avec câbles de section adaptée, et branchez toujours la batterie AVANT le panneau solaire.`);
+    alerts.push(`SÉCURITÉ INCENDIE OBLIGATOIRE : posez un fusible de ~${fuseA} A à moins de 15 cm de la borne (+) de la batterie (calibré sur le maximum entre charges actives et courant de charge PV), avec câbles de section adaptée, et branchez toujours la batterie AVANT le panneau solaire.`);
     if (s.batteryType === "lifepo4") {
       alerts.push("Attention hiver (LiFePO₄) : ne rechargez jamais une batterie LiFePO₄ sous 0 °C (placage irréversible du lithium — choisissez un BMS à coupure basse température ou une batterie auto-chauffante).");
     }
@@ -291,13 +291,13 @@ if (host) {
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Calculateur sobriété énergétique • Chapitre 26.2</p>
-          <h3>Calculateur Énergie sobre : bois sec vs vert, marmite norvégienne &amp; kit solaire 12 V</h3>
+          <h3>Calculateur Énergie sobre : bois sec ou vert, marmite norvégienne &amp; kit solaire 12 V</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
 
       <div class="lab-tabs" role="tablist" aria-label="Onglets du calculateur énergie sobre" style="margin-bottom:0.9rem;">
-        <button type="button" class="pill-btn is-active" role="tab" aria-selected="true" data-tab-btn="bois">1. Bois sec vs bois vert</button>
+        <button type="button" class="pill-btn is-active" role="tab" aria-selected="true" data-tab-btn="bois">1. Bois sec ou bois vert</button>
         <button type="button" class="pill-btn" role="tab" aria-selected="false" data-tab-btn="cuisson">2. Marmite norvégienne &amp; Zeer pot</button>
         <button type="button" class="pill-btn" role="tab" aria-selected="false" data-tab-btn="solaire">3. Kit solaire 12 V</button>
       </div>
@@ -376,7 +376,7 @@ if (host) {
             <span>Technologie batterie 12 V</span>
             <select class="season-select" data-s="batteryType">
               <option value="lifepo4" ${state.batteryType === "lifepo4" ? "selected" : ""}>LiFePO₄ (80 % DoD, 3 000+ cycles)</option>
-              <option value="agm" ${state.batteryType === "agm" ? "selected" : ""}>Plomb-acide AGM / Gel (50 % DoD max)</option>
+              <option value="agm" ${state.batteryType === "agm" ? "selected" : ""}>Plomb-acide AGM / Gel (50 % DoD maximum)</option>
             </select>
           </label>
           <label class="lab-field">

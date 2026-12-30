@@ -31,7 +31,7 @@ explanation = "Les légumes à longue racine pivotante (carotte, panais, radis, 
 [[questions]]
 kind = "boolean"
 id = "god-q3"
-prompt = "Vrai ou faux : au moment de planter une tomate au jardin, il est bénéfique d'enterrer une partie de sa tige après avoir retiré les feuilles basses."
+prompt = "Vrai ou Faux : Au moment de planter une tomate au jardin, il est bénéfique d'enterrer une partie de sa tige après avoir retiré les feuilles basses."
 answer = true
 explanation = "Vrai ! La tige de la tomate produit de vigoureuses racines adventives tout le long de la partie enterrée, ce qui la rend bien plus résistante à la sécheresse. À l'inverse, pour une laitue on laisse la motte légèrement surélevée (collet hors sol de 5 à 10 mm) et pour une courge on laisse le collet strictement affleurer !"
 
@@ -59,4 +59,4 @@ steps = [
   "Endurcir progressivement dehors sur une semaine, d'abord à mi-ombre puis au soleil doux",
   "Planter la motte humide à la bonne profondeur selon l'espèce, borner et arroser"
 ]
-explanation = "Chaud pour germer → Frais et très lumineux pour rester trapu (avec rempotage si plus de 4 semaines) → Endurcissage progressif 7 jours → Plantation à la profondeur adaptée à chaque espèce (profonde pour tomate/chou, collet affleurant pour la courge, motte légèrement surélevée et collet hors sol pour la laitue) !"
+explanation = "Chaud pour germer → frais et très lumineux pour rester trapu (avec rempotage si plus de 4 semaines) → endurcissage progressif 7 jours → plantation à la profondeur adaptée à chaque espèce (profonde pour tomate/chou, collet affleurant pour la courge, motte légèrement surélevée et collet hors sol pour la laitue) !"

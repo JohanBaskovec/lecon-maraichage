@@ -32,7 +32,7 @@ explanation = "La glomaline enrobe et cimente durablement argiles, limons et mat
 [[questions]]
 id = "ves-q3"
 kind = "choice"
-prompt = "Pourquoi un passage annuel de motoculteur favorise-t-il une hyper-dominance bactérienne et l'explosion des adventices annuelles pionnières ?"
+prompt = "Pourquoi un passage annuel de motoculteur favorise-t-il une hyperdominance bactérienne et l'explosion des adventices annuelles pionnières ?"
 options = [
   "Parce que le brassage détruit les mycorhizes en abaissant brutalement le pH sous le seuil de 5.",
   "Parce que les fraises pulvérisent les longs hyphes fongiques tout en stimulant les bactéries rapides.",

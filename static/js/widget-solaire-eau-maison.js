@@ -13,8 +13,8 @@ if (host) {
   const PROFILES = {
     van: { label: "Van / tiny ultra-sobre", baseWh: 700, roofM2: 6, people: 1 },
     tiny: { label: "Tiny house / roulotte 4 saisons", baseWh: 1800, roofM2: 18, people: 2 },
-    maison_sobre: { label: "Maison autonome sobre (2–3 pers.)", baseWh: 3800, roofM2: 80, people: 2 },
-    famille: { label: "Grande maison sobre (4 pers.)", baseWh: 5500, roofM2: 110, people: 4 },
+    maison_sobre: { label: "Maison autonome sobre (2–3 personnes)", baseWh: 3800, roofM2: 80, people: 2 },
+    famille: { label: "Grande maison sobre (4 personnes)", baseWh: 5500, roofM2: 110, people: 4 },
   };
 
   const state = {
@@ -82,10 +82,10 @@ if (host) {
       const el = host.querySelector(sel);
       if (el) el.textContent = txt;
     };
-    setTxt("[data-v-dailyWh]", `${state.dailyWh.toLocaleString("fr-FR")} Wh/j`);
-    setTxt("[data-v-autonomyDays]", `${state.autonomyDays} j`);
+    setTxt("[data-v-dailyWh]", `${state.dailyWh.toLocaleString("fr-FR")} Wh/jour`);
+    setTxt("[data-v-autonomyDays]", `${state.autonomyDays} jour${state.autonomyDays > 1 ? "s" : ""}`);
     setTxt("[data-v-roofM2]", `${state.roofM2} m²`);
-    setTxt("[data-v-people]", `${state.people} pers.`);
+    setTxt("[data-v-people]", `${state.people} personne${state.people > 1 ? "s" : ""}`);
 
     const r = compute();
     const out = host.querySelector("[data-output]");
@@ -93,12 +93,12 @@ if (host) {
       out.innerHTML = `
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Champ PV (été vs déc.)</span>
+            <span class="calc-kpi-label">Champ PV (été / décembre)</span>
             <strong class="calc-kpi-val">${(r.pvSummerWc / 1000).toFixed(1).replace(".", ",")} / ${(r.pvWinterWc / 1000).toFixed(1).replace(".", ",")} kWc</strong>
-            <small>Tension système : <strong>${r.volt} V</strong></small>
+            <small>Tension du système : <strong>${r.volt} V</strong></small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Batterie LiFePO₄ (${state.autonomyDays} j)</span>
+            <span class="calc-kpi-label">Batterie LiFePO₄ (${state.autonomyDays} jour${state.autonomyDays > 1 ? "s" : ""})</span>
             <strong class="calc-kpi-val">${r.battKwh.toString().replace(".", ",")} kWh</strong>
             <small>≈ ${r.battAh} Ah en ${r.volt} V (80 % DoD)</small>
           </div>
@@ -151,7 +151,7 @@ if (host) {
         <input type="range" min="400" max="8000" step="100" value="${state.dailyWh}" data-r="dailyWh" />
       </label>
       <label class="lab-field">
-        <span>Autonomie batterie : <strong data-v-autonomyDays></strong></span>
+        <span>Autonomie de la batterie : <strong data-v-autonomyDays></strong></span>
         <input type="range" min="1" max="5" step="1" value="${state.autonomyDays}" data-r="autonomyDays" />
       </label>
       <label class="lab-field">
@@ -165,7 +165,7 @@ if (host) {
     </div>
     <label style="display:inline-flex;align-items:center;gap:0.5rem;margin-top:0.65rem;font-size:0.92rem;cursor:pointer;">
       <input type="checkbox" data-c="dryToilets" checked />
-      <span>Toilettes sèches installées (~55 L/pers./j au lieu de ~110 L)</span>
+      <span>Toilettes sèches installées (~55 L/pers./jour au lieu de ~110 L)</span>
     </label>
     <div data-output style="margin-top:0.9rem;"></div>
   `;

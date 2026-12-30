@@ -46,7 +46,7 @@ explanation = "Connaître les trois espèces (maxima, moschata, pepo) élimine l
 id = "semp-q4"
 kind = "choice"
 image = "porte-graines-vannage.webp"
-prompt = "Quel est le risque si vous laissez fleurir des carottes potagères dans une campagne où poussent de nombreuses carottes sauvages (Daucus carota) aux bords des chemins ?"
+prompt = "Quel est le risque si vous laissez fleurir des carottes potagères dans une campagne où poussent de nombreuses carottes sauvages (Daucus carota) au bord des chemins ?"
 options = [
   "Aucun risque génétique : la carotte sauvage appartient à une autre espèce et ne se croise pas.",
   "Elles s'hybrident via les insectes, donnant ensuite des racines blanches, dures et fourchues.",

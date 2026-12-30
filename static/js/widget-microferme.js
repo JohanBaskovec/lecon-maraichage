@@ -3,12 +3,12 @@ import { mountCaseQuizWidget } from "./widget-common.js";
 const CASES = [
   {
     id: "mic-1",
-    title: "Bulletin labo A : pH = 6,6 · MO = 1,5 % · C/N = 10 · CEC = 7 cmol⁺/kg",
+    title: "Bulletin de laboratoire A : pH = 6,6 · MO = 1,5 % · C/N = 10 · CEC = 7 cmol⁺/kg",
     scene:
       "Vous reprenez 400 m² d'une ancienne parcelle céréalière sableuse. Le pH et le C/N sont bons, mais la matière organique et la CEC sont très basses.",
     options: [
       {
-        label: "Priorité humus : apports fractionnés et raisonnés de compost mûr (0,5–1 cm deux fois par an, soit 1–2 cm/an max) + engrais verts denses et paillis carbonés pendant 2–3 ans, sans chauler",
+        label: "Priorité humus : apports fractionnés et raisonnés de compost mûr (0,5–1 cm deux fois par an, soit 1–2 cm/an maximum) + engrais verts denses et paillis carbonés pendant 2–3 ans, sans chauler",
         ok: true,
         feedback:
           "Diagnostic exact ! En sol sableux (CEC = 7 cmol⁺/kg), fractionner des doses modérées + engrais verts/paillis fait remonter la MO % et la CEC durablement sans lessiver ni saturer le sol en phosphore.",
@@ -23,7 +23,7 @@ const CASES = [
   },
   {
     id: "mic-2",
-    title: "Bulletin labo B : pH = 8,1 · MO = 4,8 % · C/N = 10 · CEC = 22 cmol⁺/kg",
+    title: "Bulletin de laboratoire B : pH = 8,1 · MO = 4,8 % · C/N = 10 · CEC = 22 cmol⁺/kg",
     scene:
       "Sol argilo-calcaire profond. Vos jeunes haricots et fraisiers présentent des feuilles jaunissantes aux nervures restées bien vertes.",
     options: [
@@ -43,7 +43,7 @@ const CASES = [
   },
   {
     id: "mic-3",
-    title: "Bulletin labo C : pH = 6,5 · MO = 11,8 % · C/N = 11 · P très élevé",
+    title: "Bulletin de laboratoire C : pH = 6,5 · MO = 11,8 % · C/N = 11 · P très élevé",
     scene:
       "Après 6 ans de maraîchage intensif avec 5 cm de compost chaque année sur 300 m², la MO atteint près de 12 % avec un fort excès de phosphore.",
     options: [
@@ -63,9 +63,9 @@ const CASES = [
   },
   {
     id: "mic-4",
-    title: "Bulletin labo D : pH = 6,3 · MO = 4,2 % · C/N = 16,5",
+    title: "Bulletin de laboratoire D : pH = 6,3 · MO = 4,2 % · C/N = 16,5",
     scene:
-      "Suite à un enfouissement massif de broyat de bois frais par l'ancien occupant, vos jeunes choux et laitues jaunissent et stagnent.",
+      "À la suite d'un enfouissement massif de broyat de bois frais par l'ancien occupant, vos jeunes choux et laitues jaunissent et stagnent.",
     options: [
       {
         label: "Faim d'azote classique (C/N > 14) : j'apporte un peu de compost mûr en surface et je démarre la parcelle avec des légumineuses (pois, haricots, fèves)",
@@ -114,7 +114,7 @@ mountCaseQuizWidget({
   resetLabel: "Recommencer les 5 cas",
   minPassScore: 4,
   passMessage: (score, total) =>
-    `Maîtrise complète (${score}/${total}) ! Vous lisez un bulletin de sol et pilotez une micro-parcelle comme un pro.`,
+    `Maîtrise complète (${score}/${total}) ! Vous lisez un bulletin de sol et pilotez une micro-parcelle comme un professionnel.`,
   failMessage: (score, total, min) =>
     `${score}/${total} — relisez les seuils pH, MO %, C/N et CEC pour atteindre ${min}/${total}.`,
   cases: CASES,

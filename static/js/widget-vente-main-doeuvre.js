@@ -5,11 +5,11 @@ const host = document.querySelector('[data-widget="atelier-vente-main-doeuvre"]'
 if (host) {
   const LEGAL_CASES = {
     entraide_ok: {
-      label: "Voisin maraîcher (chef d'exploitation) — échange 1 j bâchage contre 1 j récolte",
+      label: "Voisin maraîcher (chef d'exploitation) — échange 1 jour de bâchage contre 1 jour de récolte",
       status: "ok",
       verdict: "✓ 100 % CONFORME — Entraide agricole légale (art. L325-1 à L325-3 CRPM)",
       details:
-        "Les deux parties sont chefs d'exploitation agricole, l'aide est strictement gratuite (aucune facture) et réciproque sur l'année. Chacun reste couvert par son ATEXA ; pensez à vérifier votre clause RC Pro exploitation pour le matériel prêté.",
+        "Les deux parties sont chefs d'exploitation agricole, l'aide est strictement gratuite (aucune facture) et réciproque sur l'année. Chacun reste couvert par son ATEXA ; pensez à vérifier votre clause RC professionnelle d'exploitation pour le matériel prêté.",
       action: "Conseil pratique : tenez un petit carnet des journées échangées (date, tâche) pour justifier la réciprocité.",
     },
     ami_panier: {
@@ -25,7 +25,7 @@ if (host) {
       status: "warn",
       verdict: "⚠ ILLÉGAL — Salariat dissimulé (subordination + rémunération en nature)",
       details:
-        "Gîte + repas = rémunération en nature ; horaires obligatoires + tâches productives remplaçant un poste = lien de subordination. En cas de contrôle MSA/Inspection du travail ou d'accident, sanctions lourdes (redressement +40 %, perte aides DJA/PCAE, jusqu'à 45 000 € d'amende).",
+        "Gîte + repas = rémunération en nature ; horaires obligatoires + tâches productives remplaçant un poste = lien de subordination. En cas de contrôle MSA/Inspection du travail ou d'accident, sanctions lourdes (redressement +40 %, perte des aides DJA/PCAE, jusqu'à 45 000 € d'amende).",
       action: "Solution conforme : réservez le WWOOFing au pur échange culturel/pédagogique sans horaire ni rendement imposé, et utilisez le TESA MSA pour tout besoin productif réel.",
     },
     tesa_tode: {
@@ -33,7 +33,7 @@ if (host) {
       status: "ok",
       verdict: "✓ 100 % CONFORME & ÉCONOMIQUE — TESA simplifié + TO-DE",
       details:
-        "Un seul formulaire en ligne remplace 11 démarches (DPAE, contrat, bulletin de paie, DSN, attestation France Travail). L'exonération TO-DE supprime quasi toutes les cotisations patronales jusqu'à 1,25 SMIC (≤ 119 j/an/salarié).",
+        "Un seul formulaire en ligne remplace 11 démarches (DPAE, contrat, bulletin de paie, DSN, attestation France Travail). L'exonération TO-DE supprime quasi toutes les cotisations patronales jusqu'à 1,25 SMIC (≤ 119 jours/an/salarié).",
       action: "Réflexe vital : saisissez la déclaration TESA la VEILLE de l'embauche (jamais après prise de poste), inscrivez-le au Registre Unique du Personnel et prévoyez la santé au travail MSA.",
     },
     stage_long: {
@@ -142,13 +142,13 @@ if (host) {
       const el = host.querySelector(`[data-v-${k}]`);
       if (el) el.textContent = val;
     };
-    setTxt("marcheEur", `${state.marcheEur} €/sem`);
-    setTxt("amapPaniers", `${state.amapPaniers} paniers`);
+    setTxt("marcheEur", `${state.marcheEur} €/semaine`);
+    setTxt("amapPaniers", `${state.amapPaniers} panier${state.amapPaniers > 1 ? "s" : ""}`);
     setTxt("amapPrix", `${state.amapPrix} €`);
-    setTxt("restauEur", `${state.restauEur} €/sem`);
-    setTxt("fermeEur", `${state.fermeEur} €/sem`);
+    setTxt("restauEur", `${state.restauEur} €/semaine`);
+    setTxt("fermeEur", `${state.fermeEur} €/semaine`);
     setTxt("tesaDays", `${state.tesaDays} jours`);
-    setTxt("tesaHoursDay", `${state.tesaHoursDay} h/jour`);
+    setTxt("tesaHoursDay", `${state.tesaHoursDay.toString().replace(".", ",")} h/jour`);
 
     const m = computeMix();
     const mixOut = host.querySelector("[data-out-mix]");
@@ -158,17 +158,17 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Recettes nettes / semaine</span>
             <strong class="calc-kpi-val">${Math.round(m.totalNetWeek).toLocaleString("fr-FR")} €</strong>
-            <small>≈ ${Math.round(m.annualNet).toLocaleString("fr-FR")} € / an (base 36 sem.)</small>
+            <small>≈ ${Math.round(m.annualNet).toLocaleString("fr-FR")} € / an (base 36 semaines)</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Temps de vente hebdo</span>
-            <strong class="calc-kpi-val">${m.totalHours.toFixed(1).replace(".", ",")} h/sem</strong>
+            <span class="calc-kpi-label">Temps de vente hebdomadaire</span>
+            <strong class="calc-kpi-val">${m.totalHours.toFixed(1).replace(".", ",")} h/semaine</strong>
             <small>${Math.round(m.caPerHour)} € nets / heure de vente</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Part AMAP prépayée (zéro perte)</span>
             <strong class="calc-kpi-val">${m.amapShare} %</strong>
-            <small>${m.amapEur.toLocaleString("fr-FR")} €/sem sécurisés</small>
+            <small>${m.amapEur.toLocaleString("fr-FR")} €/semaine sécurisés</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Pertes &amp; frais de place</span>
@@ -205,8 +205,8 @@ if (host) {
           <div class="calc-kpi-grid">
             <div class="calc-kpi">
               <span class="calc-kpi-label">Volume horaire déclaré</span>
-              <strong class="calc-kpi-val">${totalTesaH} h</strong>
-              <small>${state.tesaDays} j × ${state.tesaHoursDay} h (limite TO-DE : 119 j/an)</small>
+              <strong class="calc-kpi-val">${totalTesaH.toString().replace(".", ",")} h</strong>
+              <small>${state.tesaDays} jours × ${state.tesaHoursDay.toString().replace(".", ",")} h (limite TO-DE : 119 jours/an)</small>
             </div>
             <div class="calc-kpi">
               <span class="calc-kpi-label">Coût total employeur (avec TO-DE)</span>
@@ -244,7 +244,7 @@ if (host) {
           <input type="range" min="0" max="1800" step="50" value="${state.marcheEur}" data-r="marcheEur" />
         </label>
         <label class="lab-field">
-          <span>Nombre de paniers AMAP / sem : <strong data-v-amapPaniers></strong></span>
+          <span>Nombre de paniers AMAP / semaine : <strong data-v-amapPaniers></strong></span>
           <input type="range" min="0" max="80" step="5" value="${state.amapPaniers}" data-r="amapPaniers" />
         </label>
         <label class="lab-field">
@@ -274,7 +274,7 @@ if (host) {
           </select>
         </label>
         <label class="lab-field">
-          <span>Durée CDD saisonnier TESA : <strong data-v-tesaDays></strong></span>
+          <span>Durée du CDD saisonnier TESA : <strong data-v-tesaDays></strong></span>
           <input type="range" min="2" max="65" step="1" value="${state.tesaDays}" data-r="tesaDays" />
         </label>
         <label class="lab-field">

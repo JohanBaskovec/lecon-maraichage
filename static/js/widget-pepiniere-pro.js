@@ -2,10 +2,10 @@ import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./
 
 const CROPS = {
   tomate: {
-    label: "Tomate (godet 7×7 ou 9×9)",
+    label: "Tomate (godet 7 × 7 ou 9 × 9 cm)",
     germC: "22–25 °C",
     growC: "18–20 °C jour / 14 °C nuit",
-    weeks: "6–7 sem.",
+    weeks: "6–7 semaines",
     dliMin: 12,
     defaultContainer: "godet7",
   },
@@ -13,7 +13,7 @@ const CROPS = {
     label: "Aubergine / Poivron (chaleur élevée)",
     germC: "26–28 °C",
     growC: "20–22 °C jour / 16 °C nuit",
-    weeks: "8–9 sem.",
+    weeks: "8–9 semaines",
     dliMin: 12,
     defaultContainer: "godet7",
   },
@@ -21,7 +21,7 @@ const CROPS = {
     label: "Laitue / Chicorée (motte pressée)",
     germC: "16–20 °C (bloque > 25 °C !)",
     growC: "14–18 °C jour / 8–10 °C nuit",
-    weeks: "4 sem.",
+    weeks: "4 semaines",
     dliMin: 10,
     defaultContainer: "motte4",
   },
@@ -29,7 +29,7 @@ const CROPS = {
     label: "Choux / Blettes / Betteraves",
     germC: "18–22 °C",
     growC: "15–18 °C jour / 8–10 °C nuit",
-    weeks: "4–5 sem.",
+    weeks: "4–5 semaines",
     dliMin: 10,
     defaultContainer: "plaque104",
   },
@@ -37,7 +37,7 @@ const CROPS = {
     label: "Courgette / Melon / Concombre",
     germC: "24–26 °C",
     growC: "18–21 °C jour / 14 °C nuit",
-    weeks: "3–4 sem. max",
+    weeks: "3–4 semaines maximum",
     dliMin: 12,
     defaultContainer: "godet9",
   },
@@ -78,7 +78,7 @@ const CONTAINERS = {
       dliMsg = `Photopériode trop longue (${state.hours} h) : laissez au moins 6–8 h de nuit noire pour éviter le stress foliaire et la chlorose !`;
     } else if (dli < crop.dliMin) {
       dliStatus = "is-warn";
-      dliMsg = `DLI insuffisant (${String(dli).replace(".", ",")} mol/m²/j < ${crop.dliMin}) : risque élevé de filage ! Rapprochez la rampe LED à 15–20 cm (augmente le PPFD) ou passez à 15–16 h/j.`;
+      dliMsg = `DLI insuffisant (${String(dli).replace(".", ",")} mol/m²/j < ${crop.dliMin}) : risque élevé de filage ! Rapprochez la rampe LED à 15–20 cm (augmente le PPFD) ou passez à 15–16 h/jour.`;
     }
 
     const badge = host.querySelector("[data-pep-badge]");
@@ -104,7 +104,7 @@ const CONTAINERS = {
         <div class="calc-kpi"><span>Plaques / caisses</span><strong>${trays}</strong></div>
         <div class="calc-kpi"><span>Germination (terreau)</span><strong>${escapeHtml(crop.germC)}</strong></div>
         <div class="calc-kpi"><span>Après levée</span><strong>${escapeHtml(crop.growC)}</strong></div>
-        <div class="calc-kpi"><span>Durée pépinière</span><strong>${escapeHtml(crop.weeks)}</strong></div>
+        <div class="calc-kpi"><span>Durée en pépinière</span><strong>${escapeHtml(crop.weeks)}</strong></div>
         <div class="calc-kpi"><span>DLI calculé</span><strong>${String(dli).replace(".", ",")} mol/m²/j</strong></div>
       `;
     }
@@ -125,7 +125,7 @@ const CONTAINERS = {
     host.innerHTML = `
       <div class="lab-header">
         <div>
-          <p class="lab-kicker">Calculateur de pépinière pro • Chapitre 19.1</p>
+          <p class="lab-kicker">Calculateur de pépinière professionnelle • Chapitre 19.1</p>
           <h3>Dimensionner vos semis, votre terreau et votre dose de lumière (DLI)</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-pep-badge aria-live="polite">
@@ -218,8 +218,8 @@ const CONTAINERS = {
           diag.className = "lab-diagnosis is-warn";
           diag.innerHTML =
             state.hours > 18
-              ? `<p>Réduisez la photopériode à 18 h/j maximum (idéalement 14–16 h/j) : au-delà, les plants manquent de nuit réparatrice et risquent une chlorose foliaire (désynchronisation circadienne et surcharge en amidon).</p>`
-              : `<p>Ajustez d'abord le PPFD (≥ ${minPpfd16} µmol/m²/s pour 16 h/j) afin d'atteindre un DLI sain d'au moins ${crop.dliMin} mol/m²/j avant de valider !</p>`;
+              ? `<p>Réduisez la photopériode à 18 h/jour maximum (idéalement 14–16 h/jour) : au-delà, les plants manquent de nuit réparatrice et risquent une chlorose foliaire (désynchronisation circadienne et surcharge en amidon).</p>`
+              : `<p>Ajustez d'abord le PPFD (≥ ${minPpfd16} µmol/m²/s pour 16 h/jour) afin d'atteindre un DLI sain d'au moins ${crop.dliMin} mol/m²/j avant de valider !</p>`;
         }
       }
     });

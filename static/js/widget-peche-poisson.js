@@ -19,14 +19,14 @@ if (host) {
       label: "Truite fario (Salmo trutta)",
       zone: "Zone à truite / ombre (eaux fraîches < 18 °C, O₂ > 9 mg/L)",
       mesh: "23 cm (souvent 20 cm en altitude ou 25–30 cm en rivières riches — vérifier arrêté préfectoral)",
-      gear: "Cuiller simple sans ardillon, mouche ou ver naturel (1 ligne max en 1ʳᵉ cat., zéro asticot/amorçage).",
+      gear: "Cuiller simple sans ardillon, mouche ou ver naturel (1 ligne maximum en 1ʳᵉ catégorie, zéro asticot/amorçage).",
       parasiteRisk: "Modéré à élevé (Diphyllobothrium en lacs/rivières).",
       pcbNote: "Faible en ruisseaux de tête de bassin propres.",
     },
     brochet: {
       label: "Brochet (Esox lucius)",
       zone: "Zones à barbeau et brème (herbiers calmes, bras morts, étangs)",
-      mesh: "60 cm en 2ᵉ cat. (souvent fenêtre de capture 60–80 cm et quota 2/jour — vérifier arrêté préfectoral)",
+      mesh: "60 cm en 2ᵉ catégorie (souvent fenêtre de capture 60–80 cm et quota 2/jour — vérifier arrêté préfectoral)",
       gear: "Leurres à hameçons simples sans ardillon + bas de ligne FLUOROCARBONE ≥ 70/100ᵉ ou ACIER OBLIGATOIRE anti-coupe !",
       parasiteRisk: "ÉLEVÉ (hôte classique du ténia du poisson Dibothriocephalus latus).",
       pcbNote: "Grand prédateur : vérifier arrêtés préfectoraux PCB/mercure ; limiter chez femmes enceintes et jeunes enfants (ANSES).",
@@ -34,7 +34,7 @@ if (host) {
     sandre: {
       label: "Sandre (Sander lucioperca)",
       zone: "Zone à brème (grands cours d'eau lents, lacs de barrage, fonds durs)",
-      mesh: "50 cm en 2ᵉ cat. (vérifier fermeture spécifique locale en avril–mai pour protéger la garde des nids !)",
+      mesh: "50 cm en 2ᵉ catégorie (vérifier fermeture spécifique locale en avril–mai pour protéger la garde des nids !)",
       gear: "Leurres souples près du fond, hameçons simples, décrochage rapide (sensible à la décompression en grande profondeur).",
       parasiteRisk: "Modéré à élevé.",
       pcbNote: "Prédateur de fond : consulter les arrêtés PCB/PFAS sur les grands fleuves.",
@@ -43,7 +43,7 @@ if (host) {
       label: "Perche commune (Perca fluviatilis)",
       zone: "Zones à barbeau et brème (bordures, pontons, bois noyés)",
       mesh: "Pas de maille nationale générale (éthique conseillée : conserver uniquement ≥ 20–25 cm).",
-      gear: "Petite cuiller n° 1–2, mini-leurre souple ou ver au bouchon (hors période fermeture carnassiers pour les leurres en 2ᵉ cat.).",
+      gear: "Petite cuiller n° 1–2, mini-leurre souple ou ver au bouchon (hors période fermeture carnassiers pour les leurres en 2ᵉ catégorie).",
       parasiteRisk: "TRÈS ÉLEVÉ pour le ténia du poisson en consommation crue !",
       pcbNote: "Généralement faible chez les jeunes sujets hors secteurs pollués.",
     },
@@ -59,7 +59,7 @@ if (host) {
       label: "Écrevisse américaine invasive — EEE (Louisiane, Signal, Américaine)",
       zone: "2ᵉ catégorie, fossés, étangs, rivières de plaine (NE JAMAIS confondre avec l'écrevisse indigène à pattes blanches protégée !)",
       mesh: "Aucune taille minimale, aucun quota maximal (espèce exotique envahissante à réguler !).",
-      gear: "Jusqu'à 6 balances (Ø ≤ 30 cm, maille ≥ 10 mm) appâtées poisson/foie. TRANSPORT VIVANT STRICTEMENT INTERDIT : châtrer sur place !",
+      gear: "Jusqu'à 6 balances (Ø ≤ 30 cm, maille ≥ 10 mm) appâtées au poisson ou au foie. TRANSPORT VIVANT STRICTEMENT INTERDIT : châtrer sur place !",
       parasiteRisk: "Cuisson bouillante 4–5 min indispensable (jamais cru !).",
       pcbNote: "Vérifier la qualité d'eau locale (éviter fossés de drainage industriel/routier).",
     },
@@ -110,7 +110,7 @@ if (host) {
     } else if (state.water === "cat1") {
       const cat1Open = m >= 2 && m <= 8; // Mars (2e samedi) à Septembre (3e dimanche)
       if (!cat1Open) {
-        openStatus = "FERMÉ (1ʳᵉ CAT.)";
+        openStatus = "FERMÉ (1ʳᵉ CATÉGORIE)";
         openTone = "warn";
         openDetail =
           "La 1ʳᵉ catégorie piscicole est fermée de fin septembre à mi-mars pour protéger la reproduction hivernale des salmonidés (truite fario).";
@@ -118,23 +118,23 @@ if (host) {
         openStatus = "OUVERT — VIGILANCE CANICULE";
         openTone = "warn";
         openDetail =
-          "Ouvert réglementairement (2ᵉ samedi de mars → 3ᵉ dimanche de septembre, 1 ligne max, carte AAPPMA obligatoire). MAIS en juillet–août, mesurez la température : dès 19–20 °C ou étiage sévère, cessez la pêche de la truite (stress hypoxique mortel !).";
+          "Ouvert réglementairement (2ᵉ samedi de mars → 3ᵉ dimanche de septembre, 1 ligne maximum, carte AAPPMA obligatoire). MAIS en juillet–août, mesurez la température : dès 19–20 °C ou étiage sévère, cessez la pêche de la truite (stress hypoxique mortel !).";
       } else if (state.species === "ecrevisse") {
         openStatus = "OUVERT (VÉRIFIER ARRÊTÉ)";
         openTone = "ok";
         openDetail =
           "En 1ʳᵉ catégorie, la pêche aux balances des écrevisses invasives suit les dates d'ouverture de la 1ʳᵉ catégorie (mars–septembre) et exige toujours le châtrage/mise à mort sur place (transport vivant interdit).";
       } else {
-        openStatus = "OUVERT (1 LIGNE MAX)";
+        openStatus = "OUVERT (1 LIGNE MAXIMUM)";
         openTone = "ok";
         openDetail =
-          "Ouvert en 1ʳᵉ catégorie (2ᵉ samedi de mars → 3ᵉ dimanche de septembre) avec 1 seule ligne et carte AAPPMA. Vérifiez toujours les arrêtés préfectoraux locaux (dates exactes du samedi d'ouverture et parcours no-kill).";
+          "Ouvert en 1ʳᵉ catégorie (2ᵉ samedi de mars → 3ᵉ dimanche de septembre) avec 1 seule ligne et carte AAPPMA. Vérifiez toujours les arrêtés préfectoraux locaux (dates exactes du samedi d'ouverture et parcours sans tuer / no-kill).";
       }
     } else {
       // 2e catégorie
       if (state.species === "truite") {
         if (m >= 2 && m <= 8) {
-          openStatus = m === 6 || m === 7 ? "OUVERT — VIGILANCE CHALEUR" : "OUVERT (MARS → SEPT.)";
+          openStatus = m === 6 || m === 7 ? "OUVERT — VIGILANCE CHALEUR" : "OUVERT (MARS → SEPTEMBRE)";
           openTone = m === 6 || m === 7 ? "warn" : "ok";
           openDetail =
             "Même en 2ᵉ catégorie, la truite suit les dates d'ouverture de la 1ʳᵉ catégorie (2ᵉ samedi de mars → 3ᵉ dimanche de septembre). Carte AAPPMA obligatoire.";
@@ -152,10 +152,10 @@ if (host) {
           openDetail =
             "Période nationale de fermeture du brochet (du dernier dimanche de janvier au dernier samedi d'avril) pour protéger la fraie ! Les techniques aux leurres, vifs, cuillers et poissons morts sont interdites en 2ᵉ catégorie durant cette fenêtre (et certains départements prolongent pour le sandre en mai).";
         } else {
-          openStatus = "OUVERT (2ᵉ CAT.)";
+          openStatus = "OUVERT (2ᵉ CATÉGORIE)";
           openTone = "ok";
           openDetail =
-            "Ouvert en 2ᵉ catégorie (du dernier samedi d'avril au dernier dimanche de janvier, jusqu'à 4 lignes, carte AAPPMA obligatoire). Rappel : vente du poisson de loisir strictement interdite (art. L436-15 Code env.).";
+            "Ouvert en 2ᵉ catégorie (du dernier samedi d'avril au dernier dimanche de janvier, jusqu'à 4 lignes, carte AAPPMA obligatoire). Rappel : vente du poisson de loisir strictement interdite (art. L436-15 du Code de l'environnement).";
         }
       } else if (state.species === "perche") {
         if (m === 1 || m === 2 || m === 3) {
@@ -164,7 +164,7 @@ if (host) {
           openDetail =
             "Pendant la fermeture du brochet (février–avril), la perche reste pêchable uniquement au ver de terre au flotteur : tous les leurres, cuillers et vifs sont interdits !";
         } else {
-          openStatus = "OUVERT (2ᵉ CAT.)";
+          openStatus = "OUVERT (2ᵉ CATÉGORIE)";
           openTone = "ok";
           openDetail = "Ouvert en 2ᵉ catégorie avec carte AAPPMA (jusqu'à 4 lignes). Préférez des sujets ≥ 20–25 cm.";
         }
@@ -185,7 +185,7 @@ if (host) {
     let safetyTone = "ok";
     let safetyTitle = "Cuisson complète à cœur (≥ 63–65 °C) : verrou parasitaire validé";
     let safetyMsg =
-      "Videz dès le retour sans percer le fiel (poche verte collée au foie), grattez les reins sous l'arête dorsale, maintenez à 0–2 °C (< 48 h) et cuisez à cœur jusqu'à chair opaque. " +
+      "Videz dès le retour sans percer le fiel (poche verte collée au foie), grattez les reins sous l'arête dorsale, maintenez à 0–2 °C (< 48 h) et cuisez à cœur jusqu'à ce que la chair soit opaque. " +
       sp.pcbNote;
 
     if (state.prep === "cru") {
@@ -195,7 +195,7 @@ if (host) {
         safetyMsg =
           "Les écrevisses d'eau douce ne se consomment JAMAIS crues (risque parasitaire et bactérien grave) : châtrez sur place, rincez et plongez 4 à 5 minutes dans un court-bouillon à gros bouillons.";
       } else {
-        safetyTitle = "⚠ CONGÉLATION OBLIGATOIRE À −20 °C (≥ 24 h à cœur / 48–72 h congélateur domestique)";
+        safetyTitle = "⚠ CONGÉLATION OBLIGATOIRE À −20 °C (≥ 24 h à cœur / 48–72 h en congélateur domestique)";
         safetyMsg = `Risque parasitaire (${sp.parasiteRisk}) : le citron, le sel du gravlax et le fumage à froid (< 60 °C) NE TUENT PAS les larves de ténia du poisson (Dibothriocephalus latus). La congélation assainissante à −20 °C est strictement obligatoire avant toute consommation crue ! ${sp.pcbNote}`;
       }
     } else if (state.prep === "bocal") {

@@ -71,7 +71,7 @@ const CASES = [
         label: "Je récolte tout à blanc (même les petites courgettes), je paille à 12 cm, j'arrose profond, je reporte le semis au retour et je propose au voisin de cueillir !",
         ok: true,
         feedback:
-          "Check-list parfaite ! Vos plantes ne bloquent pas leur floraison, ne sèchent pas, et aucun semis fragile ne grille pendant votre absence.",
+          "Liste de contrôle parfaite ! Vos plantes ne bloquent pas leur floraison, ne sèchent pas, et aucun semis fragile ne grille pendant votre absence.",
       },
       {
         label: "Je sème mes carottes juste avant de partir et je laisse les courgettes grossir sur pied",

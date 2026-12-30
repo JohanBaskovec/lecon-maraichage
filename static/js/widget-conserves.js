@@ -31,7 +31,7 @@ const CASES = [
         label: "Ajouter 1 c. à soupe de jus de citron du commerce (acidité standardisée 5 %) ou 1/4 c. à café d'acide citrique par bocal de 500 mL pour garantir pH < 4,3, puis stériliser 40 min à 100 °C",
         ok: true,
         feedback:
-          "Réflexe de pro ! Certaines tomates anciennes très mûres frôlent pH 4,7 : le jus de citron du commerce standardisé à 5 % (ou l'acide citrique) garantit la zone acide sûre (< 4,6), contrairement au citron frais d'acidité variable !",
+          "Réflexe de professionnel ! Certaines tomates anciennes très mûres frôlent pH 4,7 : le jus de citron du commerce standardisé à 5 % (ou l'acide citrique) garantit la zone acide sûre (< 4,6), contrairement au citron frais d'acidité variable !",
       },
       {
         label: "Mélanger 50 % d'oignons, d'aubergines et d'huile d'olive sans acidifier et ne chauffer qu'à 75 °C",
@@ -68,7 +68,7 @@ const CASES = [
       "Vous voulez des pickles 100 % sûrs et bien croquants à offrir ou déguster cet hiver.",
     options: [
       {
-        label: "Utiliser au moins 50 % de vinaigre à ≥ 5 % d'acidité + 50 % d'eau + sel/épices (pH final ≈ 3,5), puis conserver au frigo ou traiter 10–15 min au bain-marie à 100 °C (ou pasteurisation douce 30 min strictement à 82–85 °C pour les cornichons/concombres)",
+        label: "Utiliser au moins 50 % de vinaigre à ≥ 5 % d'acidité + 50 % d'eau + sel/épices (pH final ≈ 3,5), puis conserver au réfrigérateur ou traiter 10–15 min au bain-marie à 100 °C (ou pasteurisation douce 30 min strictement à 82–85 °C pour les cornichons/concombres)",
         ok: true,
         feedback:
           "Recette infaillible ! Le pH acide (< 4,0) verrouille toute sécurité sanitaire ; traiter 10–15 min au bain-marie à 100 °C (ou pasteurisation douce 30 min strictement à 82–85 °C pour les cornichons/concombres) garantit la conservation et préserve le croquant.",
@@ -117,5 +117,5 @@ mountCaseQuizWidget({
   passMessage: (score, total) =>
     `${score}/${total} : vous maîtrisez la règle vitale du pH 4,6, le séchage solaire, le blanchiment et les pickles !`,
   failMessage: (score, total, min) =>
-    `${score}/${total} — visez ${min}/${total} en révisant le seuil du pH 4,6 (autoclave vs bain-marie) et le réflexe face à un bocal suspect.`,
+    `${score}/${total} — visez ${min}/${total} en révisant le seuil du pH 4,6 (autoclave ou bain-marie) et le réflexe face à un bocal suspect.`,
 });

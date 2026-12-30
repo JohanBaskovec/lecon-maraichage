@@ -1,4 +1,4 @@
-Pourquoi ne sème-t-on pas les tomates, aubergines ou poivrons directement en pleine terre en mars ? Tout simplement parce qu'en mars, **la terre dehors est encore à 7 °C et risque de geler**, alors qu'une graine de tomate ne germe pas sous 10 °C et lève idéalement entre **20 et 24 °C** (min. 15–16 °C, optimum **24–28 °C** pour poivrons et aubergines) et demande 2 mois de croissance avant d'être assez forte pour affronter le jardin ! Quant aux **choux d'été** — pourtant rustiques et capables de germer dès 7–10 °C —, les démarrer en godets à l'abri protège leurs jeunes pousses des altises et limaces tout en libérant les planches.
+Pourquoi ne sème-t-on pas les tomates, aubergines ou poivrons directement en pleine terre en mars ? Tout simplement parce qu'en mars, **la terre dehors est encore à 7 °C et risque de geler**. Or une graine de tomate ne germe pas sous 10 °C et lève idéalement entre **20 et 24 °C** (minimum 15–16 °C et optimum **24–28 °C** pour les poivrons et aubergines), avant de demander deux mois de croissance pour être assez forte face au jardin ! Quant aux **choux d'été** — pourtant rustiques et capables de germer dès 7–10 °C —, les démarrer en godets à l'abri protège leurs jeunes pousses des altises et des limaces tout en libérant les planches.
 
 Élever ses propres plants en **godets** à l'abri (rebord de fenêtre lumineux, véranda ou petit **châssis froid** — un coffre vitré ou translucide non chauffé qui protège les plants du vent et gagne quelques degrés au soleil) vous offre **4 à 6 semaines d'avance** sur la saison, un choix infini de variétés paysannes goûteuses, et des plants parfaitement acclimatés à votre jardin.
 
@@ -18,8 +18,8 @@ N'utilisez jamais de terre de jardin lourde seule dans un petit godet : enfermé
 {{figure:semis-godets-terreau.webp|Planche 1 — Une caissette de semis en godets réussie : terreau de semis fin et aéré, plants de tomates et de laitues bien espacés portant leurs premières vraies feuilles, petit plantoir de repiquage et arrosoir à pomme fine.|Illustration aquarelle d'une caissette en bois de godets en terre cuite avec jeunes plants de tomates et laitues, plantoir et arrosoir}}
 
 Trois réflexes qui changent tout dès le premier jour :
-1. **Humidifiez le terreau AVANT de remplir les godets** (il doit avoir la consistance d'une éponge essorée) : un terreau sec en sac est hydrophobe et laisse les graines flotter.
-2. **Semez 2 graines par godet** (à 2–3× leur épaisseur), puis **éclaircissez** dès l'apparition des 2 cotylédons en coupant aux ciseaux la plus faible pour n'en garder qu'une seule !
+1. **Humidifiez le terreau avant de remplir les godets** (il doit avoir la consistance d'une éponge essorée) : un terreau sec en sac est hydrophobe et laisse les graines flotter.
+2. **Semez 2 graines par godet** (à 2 ou 3 fois leur épaisseur), puis **éclaircissez** dès l'apparition des 2 cotylédons en coupant aux ciseaux la plus faible pour n'en garder qu'une seule !
 3. **Arrosez par capillarité (par le bas) et testez au poids** : posez vos godets 10 minutes dans un plateau contenant 2 cm d'eau, puis **égouttez-les soigneusement** (ne laissez jamais un godet tremper dans l'eau stagnante toute la nuit, sous peine d'asphyxier les racines !). Entre deux arrosages, utilisez le **test du poids** : soulevez un godet dans votre main — s'il est encore lourd, n'arrosez pas ; s'il devient très léger, c'est le moment. L'arrosage par le bas évite de coucher les jeunes tiges et limite la **fonte des semis** (maladie provoquée par des **oomycètes** comme *Pythium* ainsi que des **champignons** comme *Rhizoctonia*, qui font plier la tige au ras du terreau humide).
 
 ## Le piège numéro 1 du débutant : le « filage » (et sa physique lumineuse)
@@ -32,21 +32,21 @@ Pourquoi la plante fait-elle cela ? Parce qu'elle combine deux capteurs biologiq
 
 {{figure:plant-trapu-vs-file.webp|Planche 2 — À gauche, un plant de tomate trapu idéal (élevé en pleine lumière fraîche à 15–18 °C) : tige épaisse et velue, feuilles vert foncé très rapprochées. À droite, un plant « filé » (trop chaud et pas assez de lumière) : tige longue, pâle, fragile et penchée.|Comparaison aquarelle d'un jeune plant de tomate trapu et vigoureux face à un plant étiolé qui a filé}}
 
-:::retenir La règle d'or anti-filage : Chaud pour germer, Frais & Lumineux dès que ça sort !
-- **Avant la levée** : **20–24 °C** (5–8 jours) pour tomates, courges et basilic ; **24–28 °C** (et **10 à 21 jours** de patience !) pour les poivrons et aubergines. La plupart des graines germent dans le noir, mais **le basilic et la laitue** apprécient une légère lumière en surface (recouvrez-les à peine d'1 à 2 mm ; rappelez-vous aussi que la laitue se bloque en **thermodormance au-dessus de 25–28 °C**, parfois dès **22–25 °C** selon les variétés).
-- **Dès la minute où la petite boucle verte perce le terreau** : déplacez immédiatement les godets dans l'endroit **le plus lumineux possible** et abaissez la température selon l'espèce : **15–18 °C** pour les **tomates** (et 12–16 °C pour choux et laitues, qui peuvent sortir la journée sous châssis dès ≥ 12 °C), mais maintenez **18–22 °C** (20–24 °C pour le **basilic**) pour les **poivrons, aubergines et basilic**, qui bloquent leur croissance dès 12–15 °C !
+:::retenir La règle d'or anti-filage : chaud pour germer, frais et lumineux dès la levée !
+- **Avant la levée** : **20–24 °C** (5 à 8 jours) pour tomates, courges et basilic ; **24–28 °C** (et **10 à 21 jours** de patience !) pour les poivrons et aubergines. La plupart des graines germent dans le noir, mais **le basilic et la laitue** apprécient une légère lumière en surface (recouvrez-les à peine d'1 à 2 mm ; rappelez-vous aussi que la laitue se bloque en **thermodormance au-dessus de 25–28 °C**, parfois dès **22–25 °C** selon les variétés).
+- **Dès la minute où la petite boucle verte perce le terreau** : déplacez immédiatement les godets dans l'endroit **le plus lumineux possible** et abaissez la température selon l'espèce : **15–18 °C** pour les **tomates**, et **12–16 °C** pour les choux et laitues (qui peuvent sortir la journée sous châssis dès 12 °C). En revanche, maintenez **18–22 °C** pour les **poivrons et aubergines**, et **20–24 °C** pour le **basilic**, car ces plantes bloquent leur croissance dès 12–15 °C !
 :::
 
 :::attention Châssis froid ou mini-serre au soleil : aérez tous les matins !
 Sous une vitre ou un couvercle transparent en plein soleil de printemps, la température peut bondir au-delà de **35 à 40 °C en moins de 30 minutes** — de quoi cuire toute une caissette de semis en une seule matinée ! Dès qu'un rayon de soleil apparaît, entrouvrez toujours le châssis ou retirez le couvercle de votre mini-serre.
 :::
 
-## Le rempotage (*potting up*) — ou l'option maline des plants bio en année 1
+## Le rempotage (*potting up*) — ou l'option judicieuse des plants bio en année 1
 
 Le terreau spécial semis est volontairement **pauvre en nutriments** pour ne pas brûler les toutes jeunes radicelles. Si vos plants (tomates, aubergines, poivrons, choux) doivent attendre **plus de 4 semaines** avant d'aller au jardin, ils finissent par épuiser ce petit garde-manger et jaunissent.
 
 - **Quand rempoter ?** Dès que le plant porte **2 à 4 vraies feuilles** (ou que des racines blanches apparaissent sous le pot), transférez-le délicatement dans un **godet plus grand (9 à 10 cm)** rempli d'un **terreau bio de rempotage ou de plantation** plus riche en compost. Pour les tomates, profitez-en pour enterrer la tige jusqu'aux cotylédons !
-- **Pas de fenêtre plein sud ?** Rassurez-vous : en première année, **acheter 6 à 10 plants bio robustes** (tomates, courgettes, aubergines) chez un maraîcher local ou en pépinière bio est un choix parfaitement malin et économique — nous détaillons exactement comment les inspecter et les choisir au [chapitre 5.3](/cours/plants-legumes-premieres-recoltes) ! Vous réservez vos propres semis en godets aux cultures faciles (laitues, courges, basilic) en attendant d'installer un châssis dehors.
+- **Pas de fenêtre plein sud ?** Rassurez-vous : en première année, **acheter 6 à 10 plants bio robustes** (tomates, courgettes, aubergines) chez un maraîcher local ou en pépinière bio est un choix très judicieux et économique — nous détaillons exactement comment les inspecter et les choisir au [chapitre 5.3](/cours/plants-legumes-premieres-recoltes) ! Vous réservez vos propres semis en godets aux cultures faciles (laitues, courges, basilic) en attendant d'installer un châssis dehors.
 
 ## L'endurcissage : 7 jours d'entraînement avant le grand saut
 
@@ -147,7 +147,7 @@ image: carte-repiquage-4-tuteur.webp
 alt: Main enfonçant un tuteur en bambou à côté du trou de plantation avant d'y poser la motte de tomate
 badge: Geste 4
 ton: forest
-titre: 4. Poser le tuteur AVANT de planter
+titre: 4. Poser le tuteur avant de planter
 meta: À 5–8 cm du trou · zéro racine percée
 
 Pour tomates, pois ou haricots à rames, plantez le tuteur **avant** de poser la motte *(attache souple et taille au [chapitre 6.2](/cours/tuteurage-taille-irrigation))*.
@@ -181,7 +181,7 @@ Vous avez repiqué vos tomates ou courgettes et la météo annonce une **nuit cl
 
 | Légume | Profondeur de plantation | Pourquoi ? |
 | :--- | :--- | :--- |
-| **Tomate** | **Profonde** (retirer les 2 feuilles basses et enterrer la tige sur 10–15 cm, ou couchée) | Sa tige produit de vigoureuses **racines adventives** qui doublent son ancrage et sa résistance au sec |
+| **Tomate** | **Profonde** (retirer les 2 feuilles basses et enterrer la tige sur 10–15 cm, ou couchée) | Sa tige produit de vigoureuses **racines adventives** qui doublent son ancrage et sa résistance à la sécheresse |
 | **Chou** | **Jusqu'aux premières vraies feuilles** | Stabilise ce légume lourd contre le vent et stimule l'enracinement du collet |
 | **Laitue** | **Motte légèrement surélevée (+0,5 à 1 cm)** : le **collet** (base de la rosette) reste nettement **hors sol** | Si le cœur ou le collet s'enfonce après tassement de la terre, l'humidité déclenche pourriture grise (*Botrytis*) et sclérotiniose en quelques jours |
 | **Courgette, courge, basilic** | **Collet** (jonction entre racines et tige) **strictement affleurant** au ras du sol | Enterrer le collet favorise la pourriture de la tige à la base |

@@ -21,12 +21,12 @@ kind = "choice"
 prompt = "Sur quel type de bois apparaissent les grappes de raisin de l'année, et comment organise-t-on une taille Guyot simple en hiver ?"
 options = [
   "Sur les jeunes gourmands qui percent directement sur le vieux tronc nu",
-  "Uniquement sur les rameaux verts de l'année issus de bourgeons portés par du bois d'1 an : en Guyot simple, on garde 1 baguette horizontale de 6–8 yeux + 1 courson de remplacement à 2 yeux",
+  "Uniquement sur les rameaux verts de l'année issus de bourgeons portés par du bois d'un an : en Guyot simple, on garde 1 baguette horizontale de 6–8 yeux + 1 courson de remplacement à 2 yeux",
   "Uniquement sur le bois de 4 ans taillé à 1 mètre de haut",
   "En coupant toute la vigne à ras du sol chaque hiver comme un framboisier non remontant"
 ]
 correct_index = 1
-explanation = "La vigne ne fructifie que sur les pousses de l'année issues du bois de l'année précédente (bois d'1 an sur bois de 2 ans). La taille Guyot simple associe une baguette pliée à l'horizontale (6–8 yeux) pour la récolte et un courson bas à 2 yeux pour préparer le bois de l'an prochain."
+explanation = "La vigne ne fructifie que sur les pousses de l'année issues du bois de l'année précédente (bois d'un an sur bois de 2 ans). La taille Guyot simple associe une baguette pliée à l'horizontale (6–8 yeux) pour la récolte et un courson bas à 2 yeux pour préparer le bois de l'an prochain."
 
 [[questions]]
 id = "vigne-q3"

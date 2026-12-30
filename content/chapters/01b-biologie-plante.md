@@ -57,8 +57,8 @@ Chaque organe de la plante remplit une fonction précise et coordonnée. Observo
 
 - **Les racines et les poils absorbants** : les grosses racines ancrent solidement la plante dans la terre, mais ce sont les millions de minuscules **poils absorbants** situés près de leurs extrémités (souvent prolongés par les mycorhizes) qui boivent l'eau et les ions minéraux dissous. Chez les légumineuses (haricots, pois, fèves), de petites boules beiges appelées **nodosités** hébergent des bactéries (*Rhizobium*) capables de capter directement l'azote de l'air !
 - **La tige** : c'est à la fois la charpente et le réseau d'autoroutes de la plante, parcouru par deux types de tubes microscopiques — le **xylème** (qui fait monter l'eau et les minéraux) et le **phloème** (qui assure un transport **bidirectionnel**, des feuilles productrices vers tous les organes demandeurs, aussi bien vers le haut que vers le bas).
-- **Les feuilles et leurs stomates** : ce sont les panneaux solaires de la plante. Leur couleur verte vient de la **chlorophylle**, un pigment qui capte l'énergie lumineuse. Situées surtout sur la face inférieure des feuilles — **mais souvent aussi sur le dessus** chez de nombreux légumes (feuilles *amphistomatiques*) —, des milliers de minuscules bouches réglables appelées **stomates** s'ouvrent pour laisser entrer le `CO₂` et relâcher l'oxygène (`O₂`) ainsi que la vapeur d'eau.
-- **Les fleurs, puis les fruits et les graines** : une fois pollinisée puis fécondée (par autopollinisation, par le vent ou par les insectes), l'ovaire de la fleur se transforme en fruit (gousse, tomate, courgette) chargé de protéger les graines qui assureront la génération suivante.
+- **Les feuilles et leurs stomates** : ce sont les panneaux solaires de la plante. Leur couleur verte vient de la **chlorophylle**, un pigment qui capte l'énergie lumineuse. Sur la face inférieure des feuilles — et souvent aussi sur leur face supérieure chez de nombreux légumes (feuilles *amphistomatiques*) — s'ouvrent des milliers de minuscules orifices réglables appelés **stomates**, qui laissent entrer le `CO₂` et relâchent l'oxygène (`O₂`) ainsi que la vapeur d'eau.
+- **Les fleurs, puis les fruits et les graines** : une fois la fleur pollinisée puis fécondée (par autopollinisation, par le vent ou par les insectes), son ovaire se transforme en fruit (gousse, tomate, courgette) chargé de protéger les graines qui assureront la génération suivante.
 
 :::cartes id=feuille-morphologie cols=2
 @titre Reconnaître une feuille simple et une feuille trifoliée
@@ -101,7 +101,7 @@ Pour grandir, une plante combine deux flux permanents complémentaires dans sa t
 
 1. **La sève brute monte** par le **xylème** : portée par l'évaporation douce au niveau des feuilles (comme une paille qui aspire l'eau en continu), elle achemine l'eau et les minéraux du sol jusqu'au feuillage.
 2. **La photosynthèse tourne dans les feuilles** : grâce à l'énergie du soleil captée par la chlorophylle, les cellules assemblent le **CO₂ de l'air** et l'**eau** en sucres riches en énergie (**glucose**), tout en libérant de l'**oxygène (O₂)**.
-3. **La sève élaborée circule dans les deux sens** par le **phloème** : riche surtout en **saccharose** (le principal sucre transporté, issu du glucose), ce sirop nourricier part des organes « sources » (les feuilles matures) vers tous les organes « puits » qui construisent de nouvelles cellules — aussi bien **vers le haut** (jeunes pousses, bourgeons, fleurs, fruits) que **vers le bas** (racines, réserves… et jusqu'à 20 % en exsudats offerts aux champignons et bactéries du sol !).
+3. **La sève élaborée circule dans les deux sens** par le **phloème** : riche surtout en **saccharose** (le principal sucre transporté, issu du glucose), ce sirop nourricier part des organes « sources » (les feuilles matures) vers tous les organes « puits » en construction — aussi bien **vers le haut** (jeunes pousses, bourgeons, fleurs, fruits) que **vers le bas** (racines, réserves… sans compter jusqu'à 20 % cédés en exsudats aux champignons et bactéries du sol !).
 
 {{svg:photosynthese-seve}}
 
@@ -120,7 +120,7 @@ Savoir à quoi sert chaque minéral aide à comprendre ce que vos plantes essaie
 | :--- | :--- | :--- |
 | **Azote (N)** | Fabrique les protéines et la chlorophylle ; moteur de la croissance des **feuilles** | Feuilles anciennes qui pâlissent puis jaunissent uniformément ; croissance lente |
 | **Phosphore (P)** | Transfert d'énergie cellulaire ; essentiel aux **racines**, aux **fleurs** et aux graines | Feuillage vert très sombre tirant vers le violacé ; peu de fleurs |
-| **Potassium (K)** | Ouverture des stomates, transport des sucres, qualité des **fruits** et résistance au sec/froid | Bords des vieilles feuilles qui jaunissent puis brunissent comme brûlés |
+| **Potassium (K)** | Ouverture des stomates, transport des sucres, qualité des **fruits** et résistance à la sécheresse et au froid | Bords des vieilles feuilles qui jaunissent puis brunissent comme brûlés |
 | **Calcium (Ca)** | Solidifie les parois des cellules végétales (le « ciment » cellulaire) | Extrémités jeunes déformées ; « cul noir » sur les tomates en cas d'arrosage irrégulier |
 | **Magnésium (Mg)** | Atome central de la molécule de **chlorophylle** | Jaunissement entre les nervures vertes sur les feuilles âgées |
 
@@ -148,9 +148,9 @@ ton: ochre
 titre: 1. Plante annuelle
 meta: Graine → feuilles → fleurs → graines en 1 an
 
-- **Exemples** : radis, laitue, épinard, haricot, petit pois, courgette *(plus tomate, poivron et aubergine, vivaces tropicales cultivées en annuelles car tuées par le gel)*.
+- **Exemples** : radis, laitue, épinard, haricot, petit pois, courgette *(ainsi que la tomate, le poivron et l'aubergine, vivaces tropicales cultivées comme annuelles sous nos climats car tuées par le gel)*.
 - **Conduite** : on récolte feuilles, racines ou fruits dans l'année.
-- **Piège** : laitue, épinard, radis et coriandre montent vite en fleurs dès que les jours dépassent 14 h et chauffent (feuilles amères, [Ch. 7.2](/cours/maladies-et-diagnostics)).
+- **Piège** : laitue, épinard, radis et coriandre montent vite en fleurs dès que les jours dépassent 14 h et se réchauffent (feuilles amères, [Ch. 7.2](/cours/maladies-et-diagnostics)).
 
 ---
 image: carte-cycle-bisannuelle.webp
@@ -158,7 +158,7 @@ alt: Illustration aquarelle d'une carotte bisannuelle montrant la racine de prem
 badge: 2 saisons · vernalisation
 ton: terracotta
 titre: 2. Plante bisannuelle
-meta: An 1 réserves · hiver froid (0–8 °C) · An 2 fleurs
+meta: Année 1 réserves · hiver froid (0–8 °C) · Année 2 fleurs
 
 - **Exemples** : carotte, betterave, panais, navet, oignon, poireau, chou pommé, persil, céleri.
 - **Conduite** : on récolte l'organe de réserve en 1ʳᵉ année avant la floraison ; pour produire ses graines, il faut laisser passer un hiver ([Ch. 15.2](/cours/produire-semences-paysannes)).
@@ -167,7 +167,7 @@ meta: An 1 réserves · hiver froid (0–8 °C) · An 2 fleurs
 ---
 image: carte-cycle-vivace.webp
 alt: Illustration aquarelle de plantes vivaces potagères : fraisier à stolons, touffe de ciboulette fleurie et rameau de romarin
-badge: 3 à 15 ans+
+badge: 3 à 15 ans et plus
 ton: forest
 titre: 3. Plante vivace
 meta: Vit et produit plusieurs années sans ressemer
@@ -177,7 +177,7 @@ meta: Vit et produit plusieurs années sans ressemer
 - **Atout** : multiplication gratuite par stolons, division de touffe ou boutures ([Ch. 15.1](/cours/multiplication-vegetative-bouturage)).
 
 ===
-**Règle de vie commune :** toutes ces plantes **respirent 24 h/24** (y compris par leurs racines dans le noir, d'où l'importance d'un sol aéré) et **transpirent > 95 % de l'eau absorbée** par leurs stomates.
+**Règle de vie commune :** toutes ces plantes **respirent 24 h/24** (y compris par leurs racines dans le noir, d'où l'importance d'un sol aéré) et **transpirent plus de 95 % de l'eau absorbée** par leurs stomates.
 :::
 
 :::retenir Pourquoi une laitue ou un radis « monte en graine » trop tôt ?
@@ -186,7 +186,7 @@ La **montaison précoce** n'est pas une maladie : c'est un réflexe de survie ho
 
 ## De quoi est faite une graine (et comment elle germe)
 
-Une graine sèche dans son sachet semble complètement endormie : elle est en **quiescence** (une vie ralentie réversible, avec moins de 10 % d'eau), prête à repartir dès qu'elle retrouve eau, air et chaleur. Ce repos simple se distingue de la véritable **dormance physiologique** (que nous verrons au [chapitre 3.3](/cours/faux-semis) sur les graines d'adventices du sol), où des verrous internes empêchent la germination même en présence d'eau tant qu'un signal précis (lumière, froid hivernal…) n'a pas levé le blocage.
+Une graine sèche dans son sachet semble complètement endormie : elle est en **quiescence** (une vie ralentie réversible, avec moins de 10 % d'eau), prête à repartir dès qu'elle retrouve eau, air et chaleur. Ce repos simple se distingue de la véritable **dormance physiologique** (que nous verrons au [chapitre 3.3](/cours/faux-semis) avec les graines d'adventices du sol) : dans ce cas, des verrous internes empêchent la germination même en présence d'eau tant qu'un signal précis (lumière, froid hivernal…) n'a pas levé le blocage.
 
 Pourtant, si vous ouvrez un haricot préalablement trempé une nuit dans l'eau, vous verrez à l'œil nu que la graine contient déjà **une plante miniature complète accompagnée de son sac à dos de nourriture** :
 
@@ -194,7 +194,7 @@ Pourtant, si vous ouvrez un haricot préalablement trempé une nuit dans l'eau, 
 
 1. **Le tégument** : l'enveloppe extérieure coriace qui protège l'embryon contre les chocs, la dessiccation et les micro-organismes (champignons, bactéries).
 2. **L'embryon** : la future plante miniature, qui comprend quatre pièces — la **radicule** (future racine), la **tigelle** (future base de la tige, sous les cotylédons), la **gemmule** (le bourgeon terminal qui donnera la tige feuillée et les premières vraies feuilles) et les **cotylédons** (qui font bien partie intégrante de l'embryon).
-3. **Les réserves nutritives (cotylédons ou albumen)** : gorgées d'amidon, de protéines et de lipides, elles sont stockées soit directement dans les **cotylédons** de l'embryon — deux gros cotylédons charnus chez le haricot, le pois ou la courge, ou de petits cotylédons riches en huiles chez le radis et les choux —, soit dans un tissu nutritif distinct entourant l'embryon appelé **albumen** (carotte, tomate, poireau, oignon). Elles nourrissent le bébé plant dans l'obscurité totale du sol jusqu'à ce qu'il perce la surface et déploie ses premières feuilles vertes au soleil.
+3. **Les réserves nutritives (cotylédons ou albumen)** : gorgées d'amidon, de protéines et de lipides, elles sont stockées soit directement dans les **cotylédons** de l'embryon — deux gros cotylédons charnus chez le haricot, le pois ou la courge, ou de petits cotylédons riches en huiles chez le radis et les choux —, soit dans un tissu nutritif distinct entourant l'embryon appelé **albumen** (carotte, tomate, poireau, oignon). Elles nourrissent la jeune plantule dans l'obscurité totale du sol jusqu'à ce qu'elle perce la surface et déploie ses premières feuilles vertes au soleil.
 
 {{figure:germination-graine-haricot.webp|Planche 4 — De la graine ouverte à la jeune plantule : (1) coupe montrant tégument, cotylédons et axe embryonnaire (radicule, tigelle, gemmule) ; (2) sortie de la radicule vers le bas ; (3) levée de la tigelle en crosse à travers la terre ; (4) ouverture des deux cotylédons et déploiement des premières vraies feuilles nervurées.|Planche naturaliste montrant en quatre étapes la coupe d'une graine de haricot et sa germination progressive}}
 
@@ -205,14 +205,14 @@ Pour réveiller une graine, il faut réunir **trois facteurs simultanément** �
 - **De l'eau** : elle pénètre dans la graine (notamment par le minuscule *micropyle* et à travers le tégument), la fait gonfler (imbibition) et active les enzymes qui mobilisent les réserves (amidon, lipides, protéines) en énergie et briques utilisables.
 - **De l'oxygène** : la graine respire très intensément pour germer ! Dans une terre compactée ou noyée d'eau, elle s'asphyxie et pourrit.
 - **Une température de sol adaptée** : il faut distinguer le **seuil minimal** (en dessous duquel la graine ne démarre pas ou pourrit) de la **température optimale** (où la levée est rapide et homogène) :
-  - **Épinard** : min. **2–4 °C** / opt. **15–21 °C** *(germination freinée au-dessus de 25 °C)*
-  - **Pois, radis** : min. **4–5 °C** / opt. **20–24 °C** *(lèvent déjà bien dès 12–18 °C au printemps, plage idéale pour la culture)*
-  - **Laitue** : min. **2–4 °C** / opt. **15–20 °C** *(risque de thermodormance au-dessus de 22–25 °C)*
-  - **Carotte** : min. **4–5 °C** *(pratique 7–8 °C)* / opt. **20–25 °C**
-  - **Haricot** : min. **12–15 °C** *(pratique ≥ 15 °C)* / opt. **22–26 °C**
-  - **Courge** : min. **15–16 °C** / opt. **25–30 °C**
-  - **Tomate** : min. **10 °C** *(pratique 12–15 °C)* / opt. **20–24 °C**
-  - **Aubergine, poivron** : min. **15–16 °C** / opt. **24–28 °C**
+  - **Épinard** : minimum **2–4 °C** / optimum **15–21 °C** *(germination freinée au-dessus de 25 °C)*
+  - **Pois, radis** : minimum **4–5 °C** / optimum **20–24 °C** *(lèvent déjà bien dès 12–18 °C au printemps, plage idéale pour la culture)*
+  - **Laitue** : minimum **2–4 °C** / optimum **15–20 °C** *(risque de thermodormance au-dessus de 22–25 °C)*
+  - **Carotte** : minimum **4–5 °C** *(en pratique 7–8 °C)* / optimum **20–25 °C**
+  - **Haricot** : minimum **12–15 °C** *(en pratique ≥ 15 °C)* / optimum **22–26 °C**
+  - **Courge** : minimum **15–16 °C** / optimum **25–30 °C**
+  - **Tomate** : minimum **10 °C** *(en pratique 12–15 °C)* / optimum **20–24 °C**
+  - **Aubergine, poivron** : minimum **15–16 °C** / optimum **24–28 °C**
 
 :::retenir Pourquoi ne faut-il jamais enterrer trop profond une petite graine ?
 Le volume des **réserves nutritives** (stockées dans les cotylédons chez le haricot ou la courge, et dans l'albumen chez la carotte ou la tomate) est proportionnel à la taille de la graine ! Une grosse graine de haricot ou de courge a assez d'énergie pour traverser 3 à 4 cm de terre. Une minuscule graine de laitue ou de carotte n'a qu'une infime réserve : enterrée à 4 cm, elle épuise tout son stock dans le noir et meurt avant d'atteindre la lumière. D'où la règle d'or du maraîcher : **semer à une profondeur de 2 à 3 fois l'épaisseur de la graine**.

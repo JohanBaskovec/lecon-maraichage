@@ -47,7 +47,7 @@ id = "met-q4"
 kind = "boolean"
 prompt = "Vrai ou Faux : Dans l'hémisphère Nord, observer la face des troncs d'arbres couverte de mousse est une méthode fiable pour repérer le Nord géographique."
 answer = false
-explanation = "Faux ! Les mousses poussent simplement du côté le plus humide et le plus ombragé du tronc : souvent face aux vents pluvieux dominants (Ouest / Sud-Ouest en France) ou à l'ombre d'un arbre voisin. Utilisez plutôt le bâton d'ombre, la montre en heure solaire ou l'Étoile Polaire."
+explanation = "Faux ! Les mousses poussent simplement du côté le plus humide et le plus ombragé du tronc : souvent face aux vents pluvieux dominants (Ouest / Sud-Ouest en France) ou à l'ombre d'un arbre voisin. Utilisez plutôt le bâton d'ombre, la montre en heure solaire ou l'Étoile polaire."
 
 [[questions]]
 id = "met-q5"

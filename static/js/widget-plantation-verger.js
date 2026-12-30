@@ -24,7 +24,7 @@ if (host) {
 
   const WILDLIFE = {
     faible: { label: "Jardin clos / faible pression", guard: "Manchon léger 60 cm recommandé par précaution contre chats/tondeuse." },
-    campagnols: { label: "Campagnols terrestres & lapins", guard: "Panier enterré grillage galvanisé maille 13 mm (non plastifié !) + manchon anti-lapins 60 cm." },
+    campagnols: { label: "Campagnols terrestres & lapins", guard: "Panier enterré en grillage galvanisé maille 13 mm (non plastifié !) + manchon anti-lapins 60 cm." },
     chevreuils: { label: "Campagnols + chevreuils (zone ouverte)", guard: "Panier enterré maille 13 mm + corset rigide 3 piquets + grillage 1,50 m de haut (Ø 60 cm) contre frottis de bois." },
   };
 
@@ -55,7 +55,7 @@ if (host) {
         : `Habillage doux des seules pointes cassées + pralinage (1/3 argile + 1/3 compost mûr/bouse + 1/3 eau) avant mise en terre.`,
       `${f.stake} — lien large en huit, vérifié chaque printemps.`,
       `Plombage immédiat : 15 à 20 L d'eau dans la cuvette le jour J, même sous une grosse pluie !`,
-      `Rond sans herbe ${mulchDiameter} (carton + 12–15 cm BRF/paille), en laissant 10 cm de terre nue autour du collet.`,
+      `Rond sans herbe ${mulchDiameter} (carton + 12–15 cm de BRF/paille), en laissant 10 cm de terre nue autour du collet.`,
       `Protection faune : ${w.guard}`,
       `Zéro fruit en An 1 et An 2 : pincez les petits fruits après floraison pour bâtir un enracinement profond !`,
     ];
@@ -67,7 +67,7 @@ if (host) {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
-      badge.textContent = done ? "✓ Atelier validé" : "Planificateur plantation";
+      badge.textContent = done ? "✓ Atelier validé" : "Planificateur de plantation";
     }
     const r = compute();
     const out = host.querySelector("[data-output]");
@@ -81,12 +81,12 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Arrosage été · An 1</span>
-            <strong class="calc-kpi-val">${r.doseL} L / ${r.freqY1} j</strong>
+            <strong class="calc-kpi-val">${r.doseL} L / ${r.freqY1} jours</strong>
             <small>Par temps sec (${escapeHtml(r.months)})</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Arrosage An 2–3 &amp; paillis</span>
-            <strong class="calc-kpi-val">${r.doseL} L / ${r.freqY23} j</strong>
+            <strong class="calc-kpi-val">${r.doseL} L / ${r.freqY23} jours</strong>
             <small>Rond nu paillé ${escapeHtml(r.mulchDiameter)}</small>
           </div>
         </div>
@@ -141,7 +141,7 @@ if (host) {
         </select>
       </label>
       <label class="lab-field">
-        <span>Pression faune sauvage</span>
+        <span>Pression de la faune sauvage</span>
         <select class="season-select" data-s="wildlife">
           ${Object.entries(WILDLIFE).map(([k, v]) => `<option value="${k}" ${state.wildlife === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`).join("")}
         </select>

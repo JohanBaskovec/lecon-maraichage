@@ -269,7 +269,7 @@ if (host) {
             <div class="calc-kpi">
               <span class="calc-kpi-label">Heure solaire locale</span>
               <strong class="calc-kpi-val">${escapeHtml(sun.solarStr)}</strong>
-              <small>Décalage total vs montre (${escapeHtml(sun.city.label)}) : ${escapeHtml(sun.offStr)}</small>
+              <small>Décalage total par rapport à la montre (${escapeHtml(sun.city.label)}) : ${escapeHtml(sun.offStr)}</small>
             </div>
             <div class="calc-kpi">
               <span class="calc-kpi-label">Repère bissectrice (Sud)</span>
@@ -285,7 +285,7 @@ if (host) {
 
           <div class="lab-diagnosis ${sun.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;" aria-live="polite">
             <div style="flex:1 1 240px;">
-              <p style="margin:0 0 0.45rem;"><strong>Mode opératoire à ${escapeHtml(sun.legalStr)} légales :</strong></p>
+              <p style="margin:0 0 0.45rem;"><strong>Mode opératoire à ${escapeHtml(sun.legalStr)} (heure légale) :</strong></p>
               <ul style="margin:0;padding-left:1.2rem;">
                 <li>Réglez mentalement la petite aiguille (en orange) sur <strong>${escapeHtml(sun.solarStr)}</strong> et pointez-la vers le Soleil.</li>
                 <li>La flèche verte (bissectrice entre l'aiguille solaire et le <strong>12</strong>) indique le <strong>Sud vrai</strong>.</li>
@@ -354,8 +354,8 @@ if (host) {
           <label class="lab-field">
             <span>Saison / heure légale française</span>
             <select class="season-select" data-n="seasonOffset">
-              <option value="2" ${state.seasonOffset === 2 ? "selected" : ""}>Heure d'été (fin mars → fin oct., UTC+2 : −2 h)</option>
-              <option value="1" ${state.seasonOffset === 1 ? "selected" : ""}>Heure d'hiver (fin oct. → fin mars, UTC+1 : −1 h)</option>
+              <option value="2" ${state.seasonOffset === 2 ? "selected" : ""}>Heure d'été (fin mars → fin octobre, UTC+2 : −2 h)</option>
+              <option value="1" ${state.seasonOffset === 1 ? "selected" : ""}>Heure d'hiver (fin octobre → fin mars, UTC+1 : −1 h)</option>
             </select>
           </label>
           <label class="lab-field">

@@ -7,7 +7,7 @@ if (host) {
     porc: {
       label: "Porc rustique plein air (Gascon, Noir de Bigorre, Basque)",
       minAreaM2: 500,
-      energy: "Très faible (électrificateur clôture ~2–5 W solaire)",
+      energy: "Très faible (électrificateur de clôture ~2–5 W solaire)",
       reglement: "Déclaration EDE obligatoire dès 1 porc, double clôture anti-sangliers (biosécurité PPA), interdiction stricte des eaux grasses contenant viande/charcuterie, abattoir + dépistage obligatoire de la trichine.",
     },
     etang: {
@@ -19,7 +19,7 @@ if (host) {
     aquaponie: {
       label: "Aquaponie en serre (circuit fermé poissons + salades/herbes)",
       minAreaM2: 15,
-      energy: "Critique 24 h/24 (pompe eau + bulleur O₂ continu)",
+      energy: "Critique 24 h/24 (pompe à eau + bulleur O₂ continu)",
       reglement: "Déclaration sanitaire si vente de poissons ; autonomie alimentaire limitée si l'on achète des granulés piscicoles (farines de poisson).",
     },
   };
@@ -31,7 +31,7 @@ if (host) {
   };
 
   const FEED = {
-    petit_lait_glands: { label: "Petit-lait de fromagerie, surplus courges/patates cuites, glands" },
+    petit_lait_glands: { label: "Petit-lait de fromagerie, surplus de courges et pommes de terre cuites, glands" },
     eau_naturelle: { label: "Étang argileux existant / eau vive fraîche (< 18 °C)" },
     granules: { label: "Aliment complet acheté (céréales ou granulés poisson)" },
   };
@@ -67,7 +67,7 @@ if (host) {
         notes.push(
           state.feed === "petit_lait_glands"
             ? "Synergie royale : le petit-lait, les courges, pommes de terre cuites (jamais crues !) et le panage sous chênes/châtaigniers couvrent une grande part de la ration et donnent une viande exceptionnelle."
-            : "Sans co-produits gratuits (petit-lait, glands, surplus maraîchers), l'achat intégral d'aliment bio pèse lourdement sur le budget."
+            : "Sans coproduits gratuits (petit-lait, glands, surplus maraîchers), l'achat intégral d'aliment bio pèse lourdement sur le budget."
         );
       }
       notes.push(`Cadre sanitaire impératif : ${s.reglement}`);
@@ -77,7 +77,7 @@ if (host) {
       if (state.areaM2 < 1000) {
         warn = true;
         outputVal = "Mare (< 1 000 m²)";
-        outputSub = "Trop petit pour vraie pisciculture";
+        outputSub = "Trop petit pour une vraie pisciculture";
         notes.push("Sous 1 000 m², privilégiez une mare écologique SANS poissons (Ch. 24.4) plutôt qu'une pisciculture surpeuplée qui vire à l'eau verte et détruit les amphibiens.");
       } else {
         outputVal = `≈ ${kgYr} kg/an`;
@@ -122,12 +122,12 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Dépendance énergétique</span>
-            <strong class="calc-kpi-val">${state.sys === "etang" ? "0 W ✓" : state.sys === "porc" ? "Très faible ✓" : "Critique 24/7 ⚠"}</strong>
+            <strong class="calc-kpi-val">${state.sys === "etang" ? "0 W ✓" : state.sys === "porc" ? "Très faible ✓" : "Critique 24 h/24 ⚠"}</strong>
             <small>${escapeHtml(r.energy)}</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Autonomie alimentaire</span>
-            <strong class="calc-kpi-val">${state.sys === "etang" ? "Élevée" : state.sys === "porc" ? "Forte si co-produits" : "Partielle (granulés)"}</strong>
+            <strong class="calc-kpi-val">${state.sys === "etang" ? "Élevée" : state.sys === "porc" ? "Forte si coproduits" : "Partielle (granulés)"}</strong>
             <small>Sans promesses irréalistes</small>
           </div>
         </div>

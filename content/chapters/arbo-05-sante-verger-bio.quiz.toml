@@ -12,7 +12,7 @@ options = [
   "Badigeonner les feuilles avec du blanc arboricole (lait de chaux)"
 ]
 correct_index = 1
-explanation = "Taphrina deformans n'infecte le pêcher que pendant la courte fenêtre froide et pluvieuse du gonflement des bourgeons (fév.–mars). En mai, le cuivre est inutile et brûle le feuillage ; l'arbre se refait une seconde feuillaison saine avec la chaleur."
+explanation = "Taphrina deformans n'infecte le pêcher que pendant la courte fenêtre froide et pluvieuse du gonflement des bourgeons (févr.–mars). En mai, le cuivre est inutile et brûle le feuillage ; l'arbre se refait une seconde feuillaison saine avec la chaleur."
 
 [[questions]]
 id = "arbo5-q2"

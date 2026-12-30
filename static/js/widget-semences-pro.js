@@ -43,7 +43,7 @@ if (host) {
     {
       id: "courge",
       name: "Courge / Courgette (Cucurbita)",
-      level: "Intermédiaire • Allogame insectes",
+      level: "Intermédiaire • Allogame (insectes)",
       pollination: "Allogame stricte par abeilles & bourdons",
       isolation: "500 m à 1 km entre variétés de la MÊME espèce (C. pepo et C. maxima ne se croisent pas entre elles, mais C. moschata peut occasionnellement se croiser avec C. maxima) OU pollinisation manuelle au ruban",
       minPlants: "6 à 12 plants (ou 1 à 3 pieds en pollinisation manuelle soignée)",
@@ -80,8 +80,8 @@ if (host) {
       id: "poireau",
       name: "Poireau & Oignon (Allium)",
       level: "Expert • Bisannuelle",
-      pollination: "Allogame insectes (abeilles, bourdons)",
-      isolation: "500 m à 1 km entre variétés de la même espèce (poireau ne croise pas avec oignon)",
+      pollination: "Allogame par insectes (abeilles, bourdons)",
+      isolation: "500 m à 1 km entre variétés de la même espèce (le poireau ne se croise pas avec l'oignon)",
       minPlants: "20 à 40 porte-graines",
       cycle: "Bisannuelle",
       method: "Couper les boules florales dès que les capsules noires s'ouvrent, finir de sécher sur drap 2 semaines, battre et vanner.",
@@ -100,7 +100,7 @@ if (host) {
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Configurateur semencier • Chapitre 15.2</p>
-          <h3>Isolement, population minimale &amp; protocole par espèce (${visited.size}/${SPECIES.length} consultées)</h3>
+          <h3>Isolement, population minimale &amp; protocole par espèce (${visited.size}/${SPECIES.length} consultée${visited.size > 1 ? "s" : ""})</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
           ${done ? "✓ Protocole validé" : escapeHtml(sp.level)}

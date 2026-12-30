@@ -5,7 +5,7 @@ const host = document.querySelector('[data-widget="atelier-terre-crue-colles"]')
 if (host) {
   const EARTH_USES = {
     torchis: {
-      label: "Torchis sur clayonnage bois (remplissage isolant)",
+      label: "Torchis sur clayonnage en bois (remplissage isolant)",
       idealClayMin: 18,
       idealClayMax: 30,
       fiberNote: "Beaucoup de paille longue ou chanvre (~25–35 kg/m³)",
@@ -37,7 +37,7 @@ if (host) {
   const GLUES = {
     brai: {
       label: "Colle de résine de pin (brai thermoplastique)",
-      bestFor: "Emmanchement petit outil, réparation étanche extérieure, colmatage bois/pierre/cuir",
+      bestFor: "Emmanchement de petit outil, réparation étanche extérieure, colmatage bois/pierre/cuir",
       waterResist: "Très haute (étanche)",
       mechanism: "Thermoplastique réversible à chaud : résine (70 %) + charbon de bois pilé anti-fragilité (20 %) + cire d'abeille plastifiante (10 %).",
       safety: "Faire fondre à feu très doux ou au bain-marie loin des flammes vives (vapeurs de résine inflammables !).",
@@ -86,7 +86,7 @@ if (host) {
         alerts.push(`Pour la poterie au colombin, une terre brute < ${u.idealClayMin} % d'argile manque de plasticité : pratiquez la lévigation puis réincorporez 15–25 % de dégraissant fin (chamotte ou sable fin).`);
       } else if (s.clayPct > u.idealClayMax) {
         verdict = "warn";
-        shrinkRisk = "Élevé (risque fissures / casse à la cuisson)";
+        shrinkRisk = "Élevé (risque de fissures / casse à la cuisson)";
         const addDeg = Math.round(((s.clayPct - 78) / 78) * 100);
         correction = `Ajoutez ~${Math.max(15, Math.min(25, addDeg))} % de chamotte ou sable fin`;
         alerts.push("Argile très pure (> 85 %) : ajoutez impérativement 15–25 % de dégraissant (sable fin tamisé ou terre cuite pilée / chamotte) pour absorber les chocs thermiques.");
@@ -105,14 +105,14 @@ if (host) {
         verdict = "warn";
         shrinkRisk = "Faible retrait, mais mélange friable";
         correction = `Enrichissez en argile (+${Math.round((u.idealClayMin - s.clayPct) * 1.4)} L d'argile / 100 L de terre)`;
-        alerts.push(`Terre trop maigre (${s.clayPct} % d'argile vs ${u.idealClayMin}–${u.idealClayMax} % visés) : manque de cohésion mécanique. Ajoutez une terre plus argileuse et vérifiez avec le test de la pastille sèche.`);
+        alerts.push(`Terre trop maigre (${s.clayPct} % d'argile contre ${u.idealClayMin}–${u.idealClayMax} % visés) : manque de cohésion mécanique. Ajoutez une terre plus argileuse et vérifiez avec le test de la pastille sèche.`);
       } else if (s.clayPct > u.idealClayMax) {
         verdict = "warn";
         shrinkRisk = "Élevé (fissuration au retrait !)";
         const targetMid = (u.idealClayMin + u.idealClayMax) / 2;
         const sandToAddL = Math.round(((s.clayPct / targetMid) - 1) * 100);
         correction = `Dégraissez avec ~${sandToAddL} L de sable grossier / 100 L de terre`;
-        alerts.push(`Terre trop argileuse (${s.clayPct} % vs ${u.idealClayMin}–${u.idealClayMax} % visés) : risque fort de fissures au séchage ! Ajoutez ~${sandToAddL} L de sable grossier (0–4 mm) par 100 L de terre + fibres végétales.`);
+        alerts.push(`Terre trop argileuse (${s.clayPct} % contre ${u.idealClayMin}–${u.idealClayMax} % visés) : risque fort de fissures au séchage ! Ajoutez ~${sandToAddL} L de sable grossier (0–4 mm) par 100 L de terre + fibres végétales.`);
       } else {
         correction = "Dosage argile/sable optimal : ajoutez les fibres végétales";
         alerts.push("Excellente fenêtre granulométrique ! Validez toujours sur place par le test de la pastille sèche (zéro fissure) et le test de chute de la boule.");
@@ -120,7 +120,7 @@ if (host) {
 
       if (!s.hasBoots) {
         verdict = "warn";
-        alerts.push("Manque « de bonnes bottes » : un mur en terre posé directement sur sol humide s'érode par remontées capillaires. Construisez un soubassement pierre/drain de 30–50 cm (chaux NHL).");
+        alerts.push("Manque « de bonnes bottes » : un mur en terre posé directement sur sol humide s'érode par remontées capillaires. Construisez un soubassement en pierre/drain de 30–50 cm (chaux NHL).");
       }
       if (!s.hasHat) {
         verdict = "warn";
@@ -141,18 +141,18 @@ if (host) {
       const resin = Math.round(w * 0.7);
       const charcoal = Math.round(w * 0.2);
       const wax = w - resin - charcoal;
-      formulaKpi = `${resin} g résine • ${charcoal} g charbon • ${wax} g cire`;
+      formulaKpi = `${resin} g de résine • ${charcoal} g de charbon • ${wax} g de cire`;
       formulaSub = "Ratio classique 70 % / 20 % / 10 % (total " + w + " g)";
     } else if (s.glueType === "caseine") {
       const curd = Math.round(w * 0.88);
       const lime = Math.max(5, w - curd);
       const milkMl = Math.round(curd * 5.5);
-      formulaKpi = `${curd} g caillé pressé + ${lime} g chaux Ca(OH)₂`;
-      formulaSub = `Issu d'environ ~${milkMl} mL de lait écrémé caillé au vinaigre`;
+      formulaKpi = `${curd} g de caillé pressé + ${lime} g de chaux Ca(OH)₂`;
+      formulaSub = `Issu d'environ ${milkMl} mL de lait écrémé caillé au vinaigre`;
     } else {
       const flour = Math.round(w * 0.22);
       const water = w - flour;
-      formulaKpi = `${flour} g farine + ${water} mL d'eau`;
+      formulaKpi = `${flour} g de farine + ${water} mL d'eau`;
       formulaSub = "Chauffer en remuant à 65–75 °C (gélatinisation de l'amidon)";
     }
 
@@ -190,7 +190,7 @@ if (host) {
               : `
             <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.94rem;cursor:pointer;">
               <input type="checkbox" data-c="hasBoots" ${state.hasBoots ? "checked" : ""} />
-              <span>De bonnes bottes (soubassement pierre/drain 30–50 cm)</span>
+              <span>De bonnes bottes (soubassement en pierre/drain 30–50 cm)</span>
             </label>
             <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.94rem;cursor:pointer;">
               <input type="checkbox" data-c="hasHat" ${state.hasHat ? "checked" : ""} />

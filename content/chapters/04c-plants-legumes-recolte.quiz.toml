@@ -18,7 +18,7 @@ explanation = "Un plant trapu de 15–20 cm sans fleurs ni chignon racinaire rep
 [[questions]]
 kind = "boolean"
 id = "plr-q2"
-prompt = "Vrai ou faux : pour récolter davantage de haricots verts et de courgettes, il vaut mieux laisser quelques gros fruits mûrir complètement sur le pied."
+prompt = "Vrai ou Faux : Pour récolter davantage de haricots verts et de courgettes, il vaut mieux laisser quelques gros fruits mûrir complètement sur le pied."
 answer = false
 explanation = "Faux ! Dès qu'une courgette ou un haricot mûrit ses graines, la plante considère sa reproduction accomplie et ralentit ou stoppe la production de nouvelles fleurs. Cueillir jeune tous les 2–3 jours relance au contraire la floraison."
 

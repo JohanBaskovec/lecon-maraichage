@@ -82,18 +82,18 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Besoin d'été (${areaFr} m²)</span>
-            <strong class="calc-kpi-val">${r.weeklyNeedL.toLocaleString("fr-FR")} L / sem.</strong>
+            <strong class="calc-kpi-val">${r.weeklyNeedL.toLocaleString("fr-FR")} L / semaine</strong>
             <small>${r.summerNeed12WeeksL.toLocaleString("fr-FR")} L sur 12 semaines</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Autonomie sèche (${r.tankOversized ? "stock réel" : "cuve pleine"})</span>
-            <strong class="calc-kpi-val">${weeksFr} sem.</strong>
+            <strong class="calc-kpi-val">${weeksFr} ${r.dryWeeks >= 2 ? "semaines" : "semaine"}</strong>
             <small>Couverture estivale estimée : ${r.coveragePct} %</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">${r.roofLimited ? "Cuve max remplissable (toit limitant)" : "Cuve conseillée (5 sem. sans pluie)"}</span>
+            <span class="calc-kpi-label">${r.roofLimited ? "Cuve maximale remplissable (toit limitant)" : "Cuve conseillée (5 semaines sans pluie)"}</span>
             <strong class="calc-kpi-val">${r.recommendedTankL.toLocaleString("fr-FR")} L</strong>
-            <small>${r.roofLimited ? `Besoin 5 sem. : ${r.rawRecommendedTankL.toLocaleString("fr-FR")} L` : "Cuve opaque + filtre crapaudine"}</small>
+            <small>${r.roofLimited ? `Besoin 5 semaines : ${r.rawRecommendedTankL.toLocaleString("fr-FR")} L` : "Cuve opaque + filtre crapaudine"}</small>
           </div>
         </div>
 

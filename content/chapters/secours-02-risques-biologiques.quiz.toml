@@ -32,7 +32,7 @@ explanation = "L'hantavirus se contracte par inhalation des poussières contamin
 [[questions]]
 id = "sec2-q3"
 kind = "choice"
-prompt = "Un voisin se fait mordre à la cheville par une vipère en déplaçant un tas de pierres. Quelle conduite adopter immédiatement ?"
+prompt = "Un voisin se fait mordre à la cheville par une vipère en déplaçant un tas de pierres. Quelle conduite faut-il adopter immédiatement ?"
 options = [
   "Poser un garrot serré au-dessus du genou, inciser la plaie et utiliser une pompe Aspivenin",
   "Faire courir la victime jusqu'à la voiture pour éliminer le venin par la transpiration",

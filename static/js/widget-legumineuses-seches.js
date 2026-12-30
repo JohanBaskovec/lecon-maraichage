@@ -56,7 +56,7 @@ if (host) {
       nFixGm2: 10,
       bruchidRisk: "Très élevé sur la fève (bruche Bruchus rufimanus) — gel −18 °C dès séchage !",
       cooking: "Trempage 12 h ; la peau épaisse des vieilles fèves s'enlève facilement après trempage ou en purée.",
-      tip: "Fixation record d'azote atmosphérique (~100 kg N/ha équiv.) ! Tolère −5 °C : parfait pour occuper une planche tôt au printemps.",
+      tip: "Fixation record d'azote atmosphérique (environ 100 kg N/ha équivalent) ! Tolère −5 °C : parfait pour occuper une planche tôt au printemps.",
       warn: false,
     },
     soja: {
@@ -97,7 +97,7 @@ if (host) {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
-      badge.textContent = done ? "✓ Atelier validé" : "Planificateur secs";
+      badge.textContent = done ? "✓ Atelier validé" : "Planificateur légumineuses sèches";
     }
     const vArea = host.querySelector("[data-v-areaM2]");
     if (vArea) vArea.textContent = `${state.areaM2} m²`;
@@ -110,7 +110,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Récolte de grains secs</span>
             <strong class="calc-kpi-val">≈ ${r.dryKg.toFixed(1).replace(".", ",")} kg</strong>
-            <small>≈ ${r.jars1L} bocaux de 1 L · ${r.portions} portions</small>
+            <small>≈ ${r.jars1L} ${r.jars1L > 1 ? "bocaux" : "bocal"} de 1 L · ${r.portions} portions</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Protéines végétales pures</span>
@@ -120,7 +120,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Azote N₂ fixé (0 engrais)</span>
             <strong class="calc-kpi-val">≈ ${Math.round(r.nFixedG)} g N</strong>
-            <small>Équiv. ${r.leg.nFixGm2 * 10} kg N/ha (Rhizobium)</small>
+            <small>Équivalent ${r.leg.nFixGm2 * 10} kg N/ha (Rhizobium)</small>
           </div>
         </div>
         <div class="lab-diagnosis ${r.leg.warn ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">

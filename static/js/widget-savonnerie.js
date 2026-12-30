@@ -9,8 +9,8 @@ if (host) {
     { key: "karite", label: "Beurre de karité", sap: 0.128, max: 500, step: 10, role: "Onctuosité & dureté" },
     { key: "colza", label: "Huile de colza (00)", sap: 0.133, max: 400, step: 10, role: "Locale & douce (limiter ≤ 20 %)" },
     { key: "tournesol", label: "Huile de tournesol", sap: 0.134, max: 400, step: 10, role: "Préférer oléique (limiter ≤ 20 %)" },
-    { key: "ricin", label: "Huile de ricin", sap: 0.128, max: 150, step: 5, role: "Booste la mousse (5–8 % max)" },
-    { key: "cire", label: "Cire d'abeille", sap: 0.069, max: 80, step: 5, role: "Durcit (2–4 % max, trace rapide)" },
+    { key: "ricin", label: "Huile de ricin", sap: 0.128, max: 150, step: 5, role: "Renforce la mousse (5–8 % maximum)" },
+    { key: "cire", label: "Cire d'abeille", sap: 0.069, max: 80, step: 5, role: "Durcit (2–4 % maximum, trace rapide)" },
   ];
 
   const PRESETS = {
@@ -84,11 +84,11 @@ if (host) {
 
     if (totalOilsG < 100) {
       verdict = "warn";
-      alerts.push("Ajoutez au moins 200 à 500 g d'huiles au total pour limiter les erreurs relatives de pesée de la soude (précision balance).");
+      alerts.push("Ajoutez au moins 200 à 500 g d'huiles au total pour limiter les erreurs relatives de pesée de la soude (précision de la balance).");
     }
     if (s.superfat < 5) {
       verdict = "warn";
-      alerts.push(`Surgraissage faible (${s.superfat} %) : formule destinée à un usage MÉNAGER (vaisselle, détachant linge) — trop décapante pour le corps ! Pour la peau, réglez 5 à 8 %.`);
+      alerts.push(`Surgraissage faible (${s.superfat} %) : formule destinée à un usage MÉNAGER (vaisselle, détachant du linge) — trop décapante pour le corps ! Pour la peau, réglez 5 à 8 %.`);
     } else if (s.superfat > 10) {
       alerts.push(`Surgraissage très élevé (${s.superfat} %) : savon très doux mais plus mou et moins moussant (rallongez la cure à 6 semaines).`);
     }
@@ -113,8 +113,8 @@ if (host) {
       alerts.push(`Lessive de soude très concentrée (${lyeConcPct.toFixed(1).replace(".", ",")} %) : augmentez légèrement le taux d'eau vers 30–34 % pour travailler sereinement.`);
     }
 
-    alerts.push("Protocole sécurité absolu : lunettes fermées + gants nitrile, verser TOUJOURS la soude (NaOH) dans l'eau froide, matériel inox/verre/PEHD uniquement — JAMAIS d'aluminium (dégagement d'hydrogène H₂ !).");
-    alerts.push("Cure obligatoire : 4 à 6 semaines en local sec ventilé avant usage (contrôle pH final ~9–10 ; ne jamais substituer une huile sans recalculer le SAP).");
+    alerts.push("Protocole de sécurité absolu : lunettes fermées + gants nitrile, verser TOUJOURS la soude (NaOH) dans l'eau froide, matériel inox/verre/PEHD uniquement — JAMAIS d'aluminium (dégagement d'hydrogène H₂ !).");
+    alerts.push("Cure obligatoire : 4 à 6 semaines en local sec ventilé avant usage (contrôle du pH final ~9–10 ; ne jamais substituer une huile sans recalculer le SAP).");
 
     return {
       totalOilsG,
@@ -183,12 +183,12 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Eau froide (pour lessive NaOH)</span>
             <strong class="calc-kpi-val">${fmt1(r.waterG)} g</strong>
-            <small>Concentration lessive : ${fmt1(r.lyeConcPct)} % NaOH</small>
+            <small>Concentration de la lessive : ${fmt1(r.lyeConcPct)} % NaOH</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Masse totale huiles / pâte</span>
+            <span class="calc-kpi-label">Masse totale d'huiles / pâte</span>
             <strong class="calc-kpi-val">${r.totalOilsG.toLocaleString("fr-FR")} g → ${Math.round(r.batchRawG).toLocaleString("fr-FR")} g</strong>
-            <small>≈ ${r.bars100g} pain(s) de ~100 g après cure (4–6 sem.)</small>
+            <small>≈ ${r.bars100g} pain${r.bars100g > 1 ? "s" : ""} de ~100 g après cure (4–6 semaines)</small>
           </div>
         </div>
 

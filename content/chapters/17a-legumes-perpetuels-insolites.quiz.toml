@@ -93,4 +93,4 @@ id = "per-q8"
 kind = "boolean"
 prompt = "Vrai ou Faux : Chez la rhubarbe (Rheum rhabarbarum), les grandes feuilles vertes (limbes) peuvent se cuisiner exactement comme des épinards."
 answer = false
-explanation = "Faux ! Seuls les pétioles (tiges) se consomment : les limbes verts de rhubarbe sont toxiques en raison de leur forte teneur en acide oxalique et sels d'oxalate. On les coupe au jardin pour les utiliser en paillis ou au compost."
+explanation = "Faux ! Seuls les pétioles (côtes) se consomment : les limbes verts de rhubarbe sont toxiques en raison de leur forte teneur en acide oxalique et sels d'oxalate. On les coupe au jardin pour les utiliser en paillis ou au compost."

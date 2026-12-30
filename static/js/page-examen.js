@@ -75,13 +75,13 @@ const EXAM_TRACKS = [
     shortLabel: "Spé. Cueillette & Artisanat (20 q.)",
     title: "Diplôme de Spécialité — Cueillette, Cuisine & Artisanat Rural",
     diplomaTitle: "Diplôme de Spécialité",
-    diplomaSubtitle: "« Spécialiste Savoir-Faire, Conserves & Artisanat »",
+    diplomaSubtitle: "« Spécialiste Savoir-faire, Conserves & Artisanat »",
     length: 20,
     modules: [10, 23, 27, 28],
     badge: "Transformation & Mains",
     desc: "Lactofermentation, stérilisation pH 4,6, four à pain, fumage, laiterie, levain, cueillette sauvage, mycologie sûre, herboristerie galénique, vannerie, couture, bois & métal.",
     diplomaBody:
-      "Pour avoir validé la spécialité <strong>Savoir-Faire Alimentaires, Cueillette &amp; Artisanat</strong> (Modules 10, 23, 27 et 28) : sécurité pH 4,6, fermentations, four à bois et fumage à froid, fromagerie, levain, botanique et mycologie sûres, galénique, droguerie chimique, vannerie, couture/cuir et atelier bois/métal manuel.",
+      "Pour avoir validé la spécialité <strong>Savoir-faire Alimentaires, Cueillette &amp; Artisanat</strong> (Modules 10, 23, 27 et 28) : sécurité pH 4,6, fermentations, four à bois et fumage à froid, fromagerie, levain, botanique et mycologie sûres, galénique, droguerie chimique, vannerie, couture/cuir et atelier bois/métal manuel.",
   },
   {
     id: "spec-habitat",
@@ -94,7 +94,7 @@ const EXAM_TRACKS = [
     badge: "Cycle 5 · Bâti & Résilience",
     desc: "Feu & bois sec, solaire DC/AC, eau/phytoépuration, écoconstruction, chaux & couverture, électronique & BMS LiFePO₄, DTU 24.1, OLD 50 m, secours PSC et collectif.",
     diplomaBody:
-      "Pour avoir validé la spécialité <strong>Habitat Autonome, Atelier &amp; Sécurité Rurale</strong> (Modules 26 et 29 à 32) : énergie sobre, hydraulique, phytoépuration, isolation perspirante, maçonnerie chaux et toiture, réparation électronique et sécurité LiFePO₄/BMS, fumisterie DTU 24.1, défense feux de forêt OLD, premiers secours et résilience collective.",
+      "Pour avoir validé la spécialité <strong>Habitat Autonome, Atelier &amp; Sécurité Rurale</strong> (Modules 26 et 29 à 32) : énergie sobre, hydraulique, phytoépuration, isolation perspirante, maçonnerie à la chaux et toiture, réparation électronique et sécurité LiFePO₄/BMS, fumisterie DTU 24.1, défense contre les feux de forêt (OLD), premiers secours et résilience collective.",
   },
 ];
 
@@ -554,7 +554,7 @@ function formatTodayFr(isoDate) {
             <h2>${escapeHtml(getMention(score, total))}</h2>
             <p>${
               passed
-                ? `Bravo ! Vous avez validé ${track.diplomaSubtitle}. Personnalisez votre nom ci-dessous et imprimez ou enregistrez votre diplôme A4.`
+                ? `Bravo ! Vous avez obtenu le titre ${track.diplomaSubtitle}. Personnalisez votre nom ci-dessous et imprimez ou enregistrez votre diplôme A4.`
                 : `Vous avez obtenu ${score} / ${total}. Le diplôme est débloqué à partir de ${passThreshold} / ${total} (80 %). Révisez les chapitres signalés ci-dessous puis retentez votre chance !`
             }</p>
           </div>

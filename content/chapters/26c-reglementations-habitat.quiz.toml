@@ -13,7 +13,7 @@ options = [
   "La facture d'eau de l'ancien propriétaire uniquement"
 ]
 correct_index = 1
-explanation = "Le CUb engage juridiquement la commune sur le zonage, les servitudes et l'état des équipements publics (eau, élec, assainissement) — indispensable avant tout achat !"
+explanation = "Le CUb engage juridiquement la commune sur le zonage, les servitudes et l'état des équipements publics (eau, électricité, assainissement) — indispensable avant tout achat !"
 
 [[questions]]
 id = "reg-q2"

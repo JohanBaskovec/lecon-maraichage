@@ -55,7 +55,7 @@ kind = "order"
 prompt = "Classez dans l'ordre logique les 4 étapes sécurisées pour accéder à une parcelle maraîchère viable en France :"
 steps = [
   "Clarifier son projet (surface, budget, statut) et prendre contact avec la SAFER, Terre de Liens ou un Espace-Test",
-  "Auditer le terrain sur place : PLU/CUb, servitude d'accès, débit d'eau d'été, sondage sol à la tarière et Géorisques/BASIAS",
+  "Auditer le terrain sur place : PLU/CUb, servitude d'accès, débit d'eau d'été, sondage sol à la tarière et Géorisques / CASIAS (ex-BASIAS)",
   "Sécuriser l'engagement par écrit : bail rural/BRE avec état des lieux, ou compromis avec conditions suspensives (CUb, eau, SAFER)",
   "N'engager les investissements lourds (serres, irrigation, verger) qu'une fois l'acte définitif ou le bail rural signé"
 ]

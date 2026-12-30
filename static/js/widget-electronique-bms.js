@@ -25,7 +25,7 @@ if (host) {
       safety: "Ne jamais lancer un essai moteur capot ouvert sous 230 V ; remonter entièrement le boîtier avant branchement.",
     },
     no_heat: {
-      label: "Bouilloire / cafetière / four / fer : voyant ou ventilo OK mais ne chauffe plus",
+      label: "Bouilloire / cafetière / four / fer : voyant ou ventilateur actif mais ne chauffe plus",
       steps: [
         "1. Débrancher du 230 V et laisser refroidir complètement.",
         "2. Tester la continuité du fusible thermique (cylindre pointu 150–240 °C) et du thermostat Klixon : OL = coupé !",
@@ -38,9 +38,9 @@ if (host) {
       label: "Chargeur / TV / carte électronique : clignote, redémarre en boucle ou grésille",
       steps: [
         "1. Débrancher du 230 V, attendre et contrôler au voltmètre DC que le gros condensateur primaire (325 V) est tombé sous 5 V.",
-        "2. Examiner chaque condensateur électrolytique du secondaire : dessus métallique bombé ou trace brunâtre = HS !",
+        "2. Examiner chaque condensateur électrolytique du secondaire : dessus métallique bombé ou trace brunâtre = hors service !",
         "3. Examiner les soudures à la loupe autour des transformateurs, régulateurs et connecteurs (soudure sèche en anneau fissuré).",
-        "4. Remplacer les condensateurs fatigués par même capacité (µF), tension ≥ V, bonne polarité et qualité 105 °C Low ESR.",
+        "4. Remplacer les condensateurs fatigués par un modèle de même capacité (µF), tension ≥ V, bonne polarité et qualité 105 °C Low ESR.",
       ],
       safety: "Aérer pendant la soudure (340–350 °C sans plomb Sn99Cu1), chauffer pastille + patte simultanément, jamais de flux acide de plomberie !",
     },
@@ -147,7 +147,7 @@ if (host) {
       } else if (vCell < ch.vMin) {
         status = "danger";
         bmsState = "COUPURE DÉCHARGE PROFONDE (UVP) !";
-        alerts.push(`Tension critique (${vCell.toFixed(2).replace(".", ",")} V/cell < ${String(ch.vMin).replace(".", ",")} V) : dégradation chimique imminente. Si < 2,0 V, ne jamais forcer une charge rapide !`);
+        alerts.push(`Tension critique (${vCell.toFixed(2).replace(".", ",")} V/cellule < ${String(ch.vMin).replace(".", ",")} V) : dégradation chimique imminente. Si < 2,0 V, ne jamais forcer une charge rapide !`);
       } else if (vCell < ch.vLowWarn) {
         status = "warn";
         bmsState = "Batterie quasi vide — Recharger vite";
@@ -157,7 +157,7 @@ if (host) {
       if (state.tempC <= 0) {
         status = status === "danger" ? "danger" : "warn";
         bmsState = status === "danger" ? bmsState : "BLOCAGE CHARGE GEL (≤ 0 °C) !";
-        alerts.push(`⚠ ALERTE LITHIUM PLATING (${state.tempC} °C) : CHARGE STRICTEMENT INTERDITE sous 0 °C ! Déposez la batterie hors gel (> 5 °C) avant toute recharge (décharge modérée seule tolérée).`);
+        alerts.push(`⚠ ALERTE PLACAGE DU LITHIUM (LITHIUM PLATING, ${state.tempC} °C) : CHARGE STRICTEMENT INTERDITE sous 0 °C ! Déposez la batterie hors gel (> 5 °C) avant toute recharge (décharge modérée seule tolérée).`);
       } else if (state.tempC >= 45) {
         status = status === "danger" ? "danger" : "warn";
         alerts.push(`Température élevée (${state.tempC} °C) : vieillissement accéléré ; laissez refroidir avant charge et vérifiez la coupure thermique du BMS.`);
@@ -181,7 +181,7 @@ if (host) {
             <span>Configuration série (nS)</span>
             <select class="season-select" data-s="series">
               ${ch.sOptions
-                .map((s) => `<option value="${s}" ${state.series === s ? "selected" : ""}>${s}S (nominal ${(s * ch.vNom).toFixed(1).replace(".", ",")} V · max ${(s * ch.vMax).toFixed(1).replace(".", ",")} V)</option>`)
+                .map((s) => `<option value="${s}" ${state.series === s ? "selected" : ""}>${s}S (nominal ${(s * ch.vNom).toFixed(1).replace(".", ",")} V · maximum ${(s * ch.vMax).toFixed(1).replace(".", ",")} V)</option>`)
                 .join("")}
             </select>
           </label>
@@ -199,7 +199,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Tension moyenne / cellule</span>
             <strong class="calc-kpi-val ${status === "danger" ? "is-danger" : ""}">${vCell.toFixed(2).replace(".", ",")} V</strong>
-            <small>Plage sûre : ${String(ch.vMin).replace(".", ",")}–${String(ch.vMax).replace(".", ",")} V (pack ${String(nomPackV).replace(".", ",")} V / max ${String(fullPackV).replace(".", ",")} V)</small>
+            <small>Plage sûre : ${String(ch.vMin).replace(".", ",")}–${String(ch.vMax).replace(".", ",")} V (pack ${String(nomPackV).replace(".", ",")} V / maximum ${String(fullPackV).replace(".", ",")} V)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">État de charge estimé (SoC)</span>

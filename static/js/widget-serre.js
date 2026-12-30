@@ -120,7 +120,7 @@ if (host) {
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Simulateur serre froide • Chapitre 14.2</p>
-          <h3>Pilotez l'aération, l'ombrage et la double couverture (${solved.size}/${SCENARIOS.length} validés)</h3>
+          <h3>Pilotez l'aération, l'ombrage et la double couverture (${solved.size}/${SCENARIOS.length} validé${solved.size > 1 ? "s" : ""})</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
           ${done ? "✓ Pilote de serre validé" : `Scénario ${idx + 1}/${SCENARIOS.length}`}
@@ -144,7 +144,7 @@ if (host) {
 
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>Ouverture portes &amp; latéraux</span>
+          <span>Ouverture des portes &amp; latéraux</span>
           <select class="season-select" data-c="vents">
             <option value="closed" ${cfg.vents === "closed" ? "selected" : ""}>Fermé 24 h/24</option>
             <option value="day" ${cfg.vents === "day" ? "selected" : ""}>Ouvert le matin (8 h 30), fermé 1 h avant la nuit</option>
@@ -181,12 +181,12 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Hygrométrie interne</span>
           <strong class="calc-kpi-val">${res.hr} % HR</strong>
-          <small>${res.hr > 85 ? "⚠ Risque botrytis / clado" : res.hr < 38 ? "⚠ Air brûlant / VPD excessif" : "Air sain & équilibré"}</small>
+          <small>${res.hr > 85 ? "⚠ Risque botrytis / cladosporiose" : res.hr < 38 ? "⚠ Air brûlant / VPD excessif" : "Air sain & équilibré"}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Verdict agronomique</span>
           <strong class="calc-kpi-val">${res.ok ? "✓ Optimal" : "À ajuster"}</strong>
-          <small>${solved.size}/${SCENARIOS.length} scénarios maîtrisés</small>
+          <small>${solved.size}/${SCENARIOS.length} scénario${solved.size > 1 ? "s" : ""} maîtrisé${solved.size > 1 ? "s" : ""}</small>
         </div>
       </div>
 

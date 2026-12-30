@@ -40,7 +40,7 @@ options = [
   "Faire coaguler le lait de soja comme le chlorure de magnésium"
 ]
 correct_index = 1
-explanation = "Le koji agit comme une usine enzymatique : ses amylases libèrent des sucres doux et ses protéases découpent les protéines en acides aminés libres (dont le glutamate, responsable de l'umami), tandis que le sel (5–13 % selon durée) sécurise l'affinage."
+explanation = "Le koji agit comme une usine enzymatique : ses amylases libèrent des sucres doux et ses protéases découpent les protéines en acides aminés libres (dont le glutamate, responsable de l'umami), tandis que le sel (5–13 % selon la durée) sécurise l'affinage."
 
 [[questions]]
 id = "ferm4-q4"

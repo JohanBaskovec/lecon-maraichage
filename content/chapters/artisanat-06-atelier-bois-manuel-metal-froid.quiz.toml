@@ -34,12 +34,12 @@ kind = "choice"
 prompt = "Vous devez tarauder un filetage métrique standard M8 (pas de 1,25 mm) dans un fer plat en acier doux. Quel diamètre de foret de pré-perçage devez-vous choisir ?"
 options = [
   "8,0 mm exactement, comme le diamètre nominal",
-  "6,8 mm (selon la règle D_foret = D_nominal − pas = 8 − 1,25 = 6,75 mm, arrondi à 6,8 mm)",
+  "6,8 mm (selon la règle Ø foret = Ø nominal − pas = 8 − 1,25 = 6,75 mm, arrondi à 6,8 mm)",
   "5,0 mm pour que les filets soient très profonds",
   "7,5 mm afin que le taraud tourne librement sans effort"
 ]
 correct_index = 1
-explanation = "Pour un filetage métrique ISO standard, D_foret ≈ D_nominal − pas. Pour M8×1,25, on perce à 6,8 mm (et 5,0 mm pour M6×1,0 ; 8,5 mm pour M10×1,5). Trop petit casse le taraud, trop grand fragilise le filet."
+explanation = "Pour un filetage métrique ISO standard, Ø foret ≈ Ø nominal − pas. Pour M8×1,25, on perce à 6,8 mm (et 5,0 mm pour M6×1,0 ; 8,5 mm pour M10×1,5). Trop petit casse le taraud, trop grand fragilise le filet."
 
 [[questions]]
 id = "art6-q4"
@@ -52,7 +52,7 @@ options = [
   "Tenir la tôle inox fermement dans sa main gantée de cuir pour sentir la chauffe"
 ]
 correct_index = 1
-explanation = "Selon N = 1000 × Vc / (π × D), un foret Ø 10 mm dans l'inox (Vc ≈ 10 m/min) doit tourner autour de 320 tr/min ! Aller trop vite brûle le foret, et patiner sans couper provoque l'écrouissage instantané de l'inox."
+explanation = "Selon N = 1 000 × Vc / (π × D), un foret Ø 10 mm dans l'inox (Vc ≈ 10 m/min) doit tourner autour de 320 tr/min ! Aller trop vite brûle le foret, et patiner sans couper provoque l'écrouissage instantané de l'inox."
 
 [[questions]]
 id = "art6-q5"
@@ -86,9 +86,9 @@ id = "art6-q8"
 kind = "order"
 prompt = "Replacez dans l'ordre chronologique exact les 4 étapes d'un taraudage manuel réussi dans une barre d'acier :"
 steps = [
-  "Tracer au marqueur et à la pointe à tracer, frapper un coup de pointeau net, puis percer d'équerre au diamètre D_nominal − pas avec huile de coupe",
+  "Tracer au marqueur et à la pointe à tracer, frapper un coup de pointeau net, puis percer d'équerre au diamètre Ø nominal − pas avec huile de coupe",
   "Chanfreiner l'entrée du trou à 45° pour faciliter le guidage et lubrifier généreusement le taraud n° 1 (ébaucheur) monté sur tourne-à-gauche",
-  "Amorcer parfaitement perpendiculaire (vérification à l'équerre dans deux plans) et tarauder par séquences d'1/2 tour avant puis 1/4 de tour arrière pour briser chaque copeau",
+  "Amorcer parfaitement perpendiculaire (vérification à l'équerre dans deux plans) et tarauder par séquences d'un demi-tour avant puis d'un quart de tour arrière pour briser chaque copeau",
   "Évacuer les copeaux puis passer successivement les tarauds n° 2 (intermédiaire) et n° 3 (finisseur) sans jamais forcer"
 ]
 explanation = "Le pré-perçage exact, le chanfrein d'entrée, l'alignement d'équerre et surtout le bris de copeau régulier (1/4 à 1/2 tour en arrière) garantissent un filetage net sans jamais casser le taraud dans la pièce."

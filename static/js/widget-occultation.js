@@ -31,12 +31,12 @@ if (host) {
   const METHODS = [
     {
       id: "carton_paille",
-      label: "Carton brun mouillé + 15 cm paille/compost",
+      label: "Carton brun mouillé + 15 cm de paille/compost",
       tag: "Organique & nourrissant",
     },
     {
       id: "bache_noire",
-      label: "Bâche ensilage noire opaque lestée",
+      label: "Bâche d'ensilage noire opaque lestée",
       tag: "Occultation totale",
     },
     {
@@ -260,7 +260,7 @@ if (host) {
         wormsState: ratio < 0.4 ? "En hausse (remontée)" : "Forte (travail en cours)",
         wormsTone: "ok",
         ready: false,
-        readyLabel: `⏳ Trop tôt (+${missing} sem.)`,
+        readyLabel: `⏳ Trop tôt (+${missing} semaine${missing > 1 ? "s" : ""})`,
         readyTone: "warn",
         progress: ratio,
         humusLevel: 0.25 + ratio * 0.55,
@@ -288,8 +288,8 @@ if (host) {
       wormCount: isSummerPlastic ? 5 : 9,
       verdictTone: "is-ok",
       msg: sc.hasRhizomes
-        ? `Défi 2 réussi ! Après ${w} semaines sous bâche ensilage opaque en saison chaude sur sol humide et ras, les rhizomes superficiels du chiendent rampant (5–15 cm) ont épuisé leurs réserves. Sous plastique noir en plein été, les vers descendent au frais en profondeur ; dès la bâche retirée avec 1 à 2 cm de compost mûr et un paillis frais, ils remontent vite ! Pour le liseron des champs (racines traçantes très profondes), tirez régulièrement les rares repousses à la main (ou prolongez 12–24 mois sur foyer très dense).`
-        : `Défi 1 réussi ! En ${w} semaines (${s.method === "carton_paille" ? "carton mouillé digéré sur place + paille/compost, plus long en sol frais car le paillis isole du soleil" : "bâche ensilage opaque qui réchauffe le sol au printemps"} sur pelouse tondue et arrosée), les vers de terre ont aéré et digéré le gazon en un lit sombre et grumeleux, sans motoculteur (extrayez simplement les rares pivots profonds de pissenlit s'il en reste).`,
+        ? `Défi 2 réussi ! Après ${w} semaines sous bâche d'ensilage opaque en saison chaude sur sol humide et ras, les rhizomes superficiels du chiendent rampant (5–15 cm) ont épuisé leurs réserves. Sous plastique noir en plein été, les vers descendent au frais en profondeur ; dès la bâche retirée avec 1 à 2 cm de compost mûr et un paillis frais, ils remontent vite ! Pour le liseron des champs (racines traçantes très profondes), tirez régulièrement les rares repousses à la main (ou prolongez 12–24 mois sur foyer très dense).`
+        : `Défi 1 réussi ! En ${w} semaines (${s.method === "carton_paille" ? "carton mouillé digéré sur place + paille/compost, plus long en sol frais car le paillis isole du soleil" : "bâche d'ensilage opaque qui réchauffe le sol au printemps"} sur pelouse tondue et arrosée), les vers de terre ont aéré et digéré le gazon en un lit sombre et grumeleux, sans motoculteur (extrayez simplement les rares pivots profonds de pissenlit s'il en reste).`,
     };
   }
 
@@ -297,7 +297,7 @@ if (host) {
     carton_paille: {
       file: "occultation-carton-paille.webp",
       alt: "Planche aquarelle montrant l'occultation par carton brun mouillé couvert de paille et compost",
-      caption: "Carton brun mouillé + 15 cm paille & compost",
+      caption: "Carton brun mouillé + 15 cm de paille & compost",
     },
     carton_sec: {
       file: "occultation-carton-paille.webp",
@@ -306,8 +306,8 @@ if (host) {
     },
     bache_noire: {
       file: "liseron-chiendent-bache-occultation.webp",
-      alt: "Planche aquarelle montrant une bâche ensilage noire opaque lestée étouffant chiendent et liseron",
-      caption: "Bâche ensilage noire 100 % opaque + sacs de lest",
+      alt: "Planche aquarelle montrant une bâche d'ensilage noire opaque lestée étouffant chiendent et liseron",
+      caption: "Bâche d'ensilage noire 100 % opaque + sacs de lest",
     },
     motoculteur: {
       file: "glossaire-motoculteur.webp",

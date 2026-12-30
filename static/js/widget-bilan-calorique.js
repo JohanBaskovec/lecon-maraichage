@@ -101,7 +101,7 @@ if (host) {
     }
 
     if (fatCovPct < state.targetPct * 0.65) {
-      alerts.push(`Goulot d'étranglement lipidique : la fraction produite ne couvre que ${Math.round(fatCovPct)} % des lipides annuels du foyer (contre ${state.targetPct} % des calories). Plantez noyers/noisetiers ou prévoyez des huiles pressées locales (Ch. 17.4).`);
+      alerts.push(`Goulot d'étranglement lipidique : la fraction produite ne couvre que ${Math.round(fatCovPct)} % des lipides annuels du foyer (contre ${state.targetPct} % des calories). Plantez noyers/noisetiers ou prévoyez des huiles pressées locales (chap. 17.4).`);
     } else {
       alerts.push(`Apport lipidique cohérent : ~${Math.round(fatCovPct)} % des besoins annuels en matières grasses couverts grâce aux oléagineux/arbres.`);
     }
@@ -109,7 +109,7 @@ if (host) {
     if (protCovPct >= state.targetPct * 0.85) {
       alerts.push(`Protéines bien couvertes (~${Math.round(protCovPct)} % du besoin annuel, soit ${totalProtKg.toFixed(1).replace(".", ",")} kg/an). Associez céréales + légumineuses sèches au menu pour un profil complet d'acides aminés.`);
     } else {
-      alerts.push(`Protéines un peu justes (~${Math.round(protCovPct)} % du besoin annuel) : renforcez la part de haricots secs, lentilles, pois chiches ou œufs (Ch. 25.2).`);
+      alerts.push(`Protéines un peu justes (~${Math.round(protCovPct)} % du besoin annuel) : renforcez la part de haricots secs, lentilles, pois chiches ou œufs (chap. 25.2).`);
     }
 
     return {
@@ -152,7 +152,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Surface cultivée nette</span>
             <strong class="calc-kpi-val">${fmtInt(r.totalM2)} m²</strong>
-            <small>≈ ${fmtInt(r.m2PerAdultEq)} m² / équiv. adulte</small>
+            <small>≈ ${fmtInt(r.m2PerAdultEq)} m² / équivalent adulte</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Énergie annuelle produite</span>
@@ -162,7 +162,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Équilibre produit (G / P / L)</span>
             <strong class="calc-kpi-val">${Math.round(r.carbShareProduced)} / ${Math.round(r.protShareProduced)} / ${Math.round(r.fatShareProduced)} %</strong>
-            <small>Prot. ${Math.round(r.protCovPct)} % · Lip. ${Math.round(r.fatCovPct)} % du besoin</small>
+            <small>Protéines ${Math.round(r.protCovPct)} % · Lipides ${Math.round(r.fatCovPct)} % du besoin</small>
           </div>
         </div>
         <div style="margin-top:0.85rem;padding:0.75rem 0.95rem;border-radius:10px;background:rgba(120,100,70,0.07);">
@@ -215,7 +215,7 @@ if (host) {
         <input type="range" min="10" max="100" step="5" value="${state.targetPct}" data-r="targetPct" />
       </label>
       <label class="lab-field">
-        <span>Assiette / mix vivrier</span>
+        <span>Assiette / répartition vivrière</span>
         <select class="season-select" data-s="mix">
           ${Object.entries(MIXES).map(([k, v]) => `<option value="${k}" ${state.mix === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`).join("")}
         </select>

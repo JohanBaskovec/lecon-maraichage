@@ -4,11 +4,11 @@ Entre un jardinier passionné qui « voit en mars ce qu'il a envie de semer » e
 
 En maraîchage sur petite surface (méthode Jean-Martin Fortier / Eliot Coleman / ferme du Bec Hellouin), on ne travaille **jamais** avec des carrés de tailles aléatoires :
 - **Largeur unique : 80 cm** (ou 75 cm) de terre cultivée, encadrée de passe-pieds permanents de 30 à 35 cm (soit un entraxe de `1,10 à 1,15 m` pour tous vos outils sur roues, semoirs et arceaux).
-- **Longueur standardisée** sur toute la parcelle (ou par bloc homogène) : **10 m, 15 m ou 30 m** (une planche de 80 cm × 15 m = **12 m² cultivés nets** ; 80 cm × 30 m = **24 m² cultivés nets**, et 1 mètre linéaire = `0,80 m²` net, soit `× 1,25` pour passer du `kg/ml` au `kg/m²` !).
+- **Longueur standardisée** sur toute la parcelle (ou par bloc homogène) : **10 m, 15 m ou 30 m** (une planche de 80 cm × 15 m représente **12 m² cultivés nets** ; 80 cm × 30 m représentent **24 m² cultivés nets**, et 1 mètre linéaire correspond à `0,80 m²` net, soit un facteur `× 1,25` pour passer du `kg/ml` au `kg/m²` !).
 - **Pourquoi cette standardisation divise-t-elle votre charge mentale par trois ?**
   - Toutes vos bâches d'occultation, voiles P17, filets anti-insectes, tuyaux goutte-à-goutte et arceaux ont **exactement la même longueur** : on les déplace d'une planche à l'autre en 2 minutes sans jamais rien recouper !
-  - Vos calculs de compost, de semences et de nombre de mottes deviennent instantanés (ex. : *1 planche de 15 m = 135 laitues à 3 rangs = 1,5 plaque de 104 alvéoles avec +15 % de marge pépinière*).
-  - **Réserve de sécurité indispensable (« planches joker »)** : bloquez toujours **8 à 10 % de vos planches libres** sur le papier (ex. 3 planches sur 30) comme tampon. Si un printemps pluvieux retarde la récolte d'une série de carottes de 15 jours, vos mottes de laitues ou courgettes prêtes à planter ont aussitôt une terre disponible sans bloquer tout l'effet domino de la ferme !
+  - Vos calculs de compost, de semences et de nombre de mottes deviennent instantanés (par exemple : *1 planche de 15 m accueille 135 laitues sur 3 rangs, soit 1,5 plaque de 104 alvéoles avec +15 % de marge en pépinière*).
+  - **Réserve de sécurité indispensable (« planches joker »)** : bloquez toujours **8 à 10 % de vos planches libres** sur le papier (par exemple 3 planches sur 30) comme tampon. Si un printemps pluvieux retarde la récolte d'une série de carottes de 15 jours, vos mottes de laitues ou de courgettes prêtes à planter ont aussitôt une terre disponible sans bloquer tout l'effet domino de la ferme !
 
 ## 2. Construire un plan de culture « à rebours » (depuis le panier jusqu'au semis)
 
@@ -17,30 +17,30 @@ Un plan de culture professionnel ne part **jamais** de la graine : il part toujo
 ### Méthodologie complète du diagramme de Gantt (les 4 temps d'une série)
 
 Chaque ligne de votre tableur (une **série** de culture) se décompose en **quatre durées exactes** qu'il faut distinguer soigneusement pour ne jamais créer de conflit de planche :
-1. **Durée en pépinière (`JPEP`)** : temps passé en plaque alvéolée ou mini-mottes sous serre pépinière (`21 à 28 j` pour laitue/courgette/concombre, `35 à 42 j` pour chou/fenouil/betterave, `45 à 60 j` pour tomate/poivron/oignon/poireau). **Pendant ces 3 à 8 semaines, la planche au champ reste libre pour la culture précédente !**
-2. **Durée au champ avant 1ʳᵉ récolte (`JTP` — *Days To Maturity*)** : temps entre la plantation (ou le semis direct) et la toute première cueillette (`25 j` pour un radis de printemps, `35–40 j` pour une laitue en motte, `75–90 j` pour une carotte).
-3. **Fenêtre de récolte (`JREC`)** : durée pendant laquelle la culture reste en terre pour être cueillie (`7–14 j` pour radis et laitues, `30–45 j` pour haricots ou épinards, `90–120 j` pour tomates et courgettes). C'est l'erreur classique des débutants : oublier d'additionner `JREC` dans le Gantt fait planifier la culture suivante **avant** que la planche ne soit récoltée !
-4. **Délai de transition (`3 à 7 j`)** : nettoyage des résidus, décompactage léger à la grelinette, apport de compost mûr ou occultation flash de 5 jours avant replantation.
+1. **Durée en pépinière (`JPEP`)** : temps passé en plaque alvéolée ou mini-mottes sous serre pépinière (`21 à 28 jours` pour laitue, courgette et concombre, `35 à 42 jours` pour chou, fenouil et betterave, `45 à 60 jours` pour tomate, poivron, oignon et poireau). **Pendant ces 3 à 8 semaines, la planche au champ reste libre pour la culture précédente !**
+2. **Durée au champ avant 1ʳᵉ récolte (`JTP` — *Days To Maturity*)** : temps entre la plantation (ou le semis direct) et la toute première cueillette (`25 jours` pour un radis de printemps, `35 à 40 jours` pour une laitue en motte, `75 à 90 jours` pour une carotte).
+3. **Fenêtre de récolte (`JREC`)** : durée pendant laquelle la culture reste en terre pour être cueillie (`7 à 14 jours` pour radis et laitues, `30 à 45 jours` pour haricots ou épinards, `90 à 120 jours` pour tomates et courgettes). C'est l'erreur classique des débutants : oublier d'additionner `JREC` dans le Gantt fait planifier la culture suivante **avant** que la planche ne soit récoltée !
+4. **Délai de transition (`3 à 7 jours`)** : nettoyage des résidus, décompactage léger à la grelinette, apport de compost mûr ou occultation flash de 5 jours avant replantation.
 
 ### Les 5 colonnes obligatoires de votre tableur (ou cahier de culture)
 
-1. **Objectif de récolte par semaine** (ex. : 25 paniers × 1 laitue + 1 botte de radis + 500 g de carottes + 400 g de tomates).
-2. **Mètres linéaires nécessaires par série** = `(Objectif hebdo × nombre de semaines couvertes par la série) ÷ rendement réaliste au mètre linéaire`.
+1. **Objectif de récolte par semaine** (par exemple : 25 paniers comprenant chacun 1 laitue, 1 botte de radis, 500 g de carottes et 400 g de tomates).
+2. **Mètres linéaires nécessaires par série** = `(Objectif hebdomadaire × nombre de semaines couvertes par la série) ÷ rendement réaliste au mètre linéaire`.
 3. **Dates clés (rétro-planning)** :
-   - Date de 1ʳᵉ récolte souhaitée **−** `JTP` = **Date de plantation / semis direct**.
-   - Date de plantation **−** `JPEP` = **Date de semis en plaque / mottes**.
-   - Date de 1ʳᵉ récolte **+** `JREC` **+** `4 j` = **Date de libération réelle de la planche**.
+   - Date de 1ʳᵉ récolte souhaitée **−** `JTP` = **Date de plantation ou de semis direct**.
+   - Date de plantation **−** `JPEP` = **Date de semis en plaque ou en mottes**.
+   - Date de 1ʳᵉ récolte **+** `JREC` **+** `4 jours` = **Date de libération réelle de la planche**.
 4. **Nombre de plants à semer en pépinière = Besoin réel × 1,15 à 1,20 (+15 à 20 % de marge de sécurité !)** : ne semez jamais le compte pile ! Entre les graines non germées, une fonte ponctuelle ou une limace nocturne, ces 15–20 % de réserve coûtent quelques centimes de terreau et sauvent 100 % de la productivité d'une planche.
 5. **Affectation sur une planche (diagramme de Gantt annuel)** : attribuez un numéro de planche en vérifiant qu'aucune barre ne se chevauche et qu'aucune famille botanique ne se succède immédiatement ([Ch. 4.1](/cours/grandes-familles-legumes)).
 
 ### Cadence des séries échelonnées (supprimer pics et pénuries)
 
 Pour offrir des légumes croquants sans jamais être submergé par 200 laitues qui montent toutes la même semaine, appliquez des **intervalles d'échelonnement calibrés** :
-- **Radis & mesclun / roquette** : 1 nouvelle série tous les **10 à 14 jours** (mars–juin puis août–octobre).
-- **Laitues pommées & batavias** : 1 série tous les **14 jours** (avec changement de variété selon saison : printemps, résistante à la montaison d'été, puis d'automne/hiver).
-- **Haricots verts nains & fenouils** : 1 série tous les **21 jours** (mi-mai à fin juillet).
-- **Carottes, betteraves & navets** : 1 série tous les **25 à 30 jours** (mars à fin juillet, la dernière série fournissant la garde d'hiver).
-- **Courgettes** : **2 à 3 séries décalées** (plantation fin avril sous abri ou mi-mai dehors, puis une 2ᵉ série fin juin qui prend le relais saine et vigoureuse quand la 1ʳᵉ s'épuise sous l'oïdium en août !).
+- **Radis, mesclun et roquette** : une nouvelle série tous les **10 à 14 jours** (de mars à juin, puis d'août à octobre).
+- **Laitues pommées et batavias** : une série tous les **14 jours** (en adaptant la variété à la saison : printemps, résistante à la montaison d'été, puis automne et hiver).
+- **Haricots verts nains et fenouils** : une série tous les **21 jours** (de mi-mai à fin juillet).
+- **Carottes, betteraves et navets** : une série tous les **25 à 30 jours** (de mars à fin juillet, la dernière série fournissant la garde d'hiver).
+- **Courgettes** : **2 à 3 séries décalées** (plantation fin avril sous abri ou mi-mai dehors, puis une deuxième série fin juin qui prend le relais saine et vigoureuse quand la première s'épuise sous l'oïdium en août !).
 
 {{schema:plan-culture-gantt}}
 
@@ -48,20 +48,20 @@ Pour offrir des légumes croquants sans jamais être submergé par 200 laitues q
 
 Sur une planche permanente bien nourrie et libérée proprement (grâce à la culture sur mottes qui fait gagner 3 à 5 semaines d'occupation au champ !), le sol ne reste jamais vide d'avril à octobre. En maraîchage bio-intensif, le **coefficient moyen de rotation** atteint **1,8 à 2,5 cultures/planche/an** en plein champ et **2,5 à 3,2** sous serre froide ([Ch. 14.2](/cours/conduite-serre-froide)) :
 
-- **Planche ultra-rapide (3 rotations / an, 3 familles distinctes)** :
-  - *Mars → fin avril* (45 j) : **Radis & navets primeurs** *(Brassicacées)*.
-  - *Début mai → fin juillet* (80 j) : **Haricots verts** *(Fabacées)* — ou 2 séries de laitues pommées ou à couper *(Astéracées — en évitant un mesclun contenant roquette ou moutardes asiatiques, qui sont aussi des Brassicacées)*.
-  - *Fin août → décembre* (110 j) : **Mâche** *(Caprifoliacées)* ou **épinards d'hiver** *(Amaranthacées)* — **sans jamais répéter la famille du printemps** (pas de radis noir après radis/navet, ni d'épinard d'hiver après épinard de printemps !).
-- **Planche d'été gourmande (2 rotations + engrais vert)** :
-  - *Mars → mi-mai* (55 j) : **Laitues primeurs ou radis** (récoltés juste avant la plantation des légumes d'été !).
-  - *Mi-mai → début octobre* (140 j) : **Tomates, poivrons ou aubergines** (avec basilic au pied).
-  - *Octobre → mars* : **Engrais vert hivernal rustique** (**seigle + vesce d'hiver**, ou avoine/féverole d'hiver) ou compost + paillage — *la phacélie, gélive, se sème plus tôt (fin août–septembre) en interculture d'automne.*
-- **Planche longue (1 culture principale + interculture)** :
-  - *Mars → fin mai* (75 j) : **Petits pois / pois gourmands** (qui fixent de l'azote gratuit !).
-  - *Juin → février* (210 j) : **Poireaux d'hiver ou choux de Bruxelles / kale** qui profitent directement de l'azote laissé par les pois !
+- **Planche ultra-rapide (3 rotations par an, 3 familles distinctes)** :
+  - *Mars → fin avril* (45 jours) : **Radis et navets primeurs** *(Brassicacées)*.
+  - *Début mai → fin juillet* (80 jours) : **Haricots verts** *(Fabacées)* — ou 2 séries de laitues pommées ou à couper *(Astéracées — en évitant un mesclun contenant roquette ou moutardes asiatiques, qui sont aussi des Brassicacées)*.
+  - *Fin août → décembre* (110 jours) : **Mâche** *(Caprifoliacées)* ou **épinards d'hiver** *(Amaranthacées)* — **sans jamais répéter la famille du printemps** (pas de radis noir après radis ou navet, ni d'épinard d'hiver après épinard de printemps !).
+- **Planche d'été gourmande (2 rotations et engrais vert)** :
+  - *Mars → mi-mai* (55 jours) : **Laitues primeurs ou radis** (récoltés juste avant la plantation des légumes d'été !).
+  - *Mi-mai → début octobre* (140 jours) : **Tomates, poivrons ou aubergines** (avec basilic au pied).
+  - *Octobre → mars* : **Engrais vert hivernal rustique** (**seigle et vesce d'hiver**, ou avoine et féverole d'hiver) ou compost et paillage — *la phacélie, gélive, se sème plus tôt (fin août–septembre) en interculture d'automne.*
+- **Planche longue (1 culture principale et interculture)** :
+  - *Mars → fin mai* (75 jours) : **Petits pois / pois gourmands** (qui fixent de l'azote gratuit !).
+  - *Juin → février* (210 jours) : **Poireaux d'hiver ou choux de Bruxelles / kale** qui profitent directement de l'azote laissé par les pois !
 
 :::terrain La règle du « zéro trou de transition » (le secret du maraîcher organisé)
-Quand vous récoltez la dernière laitue d'une planche le mardi matin, la plaque de mottes de la culture suivante doit déjà attendre dehors sur la table d'endurcissage ! Un coup de râteau/grelinette, 1 cm de compost mûr si besoin, et la nouvelle série est plantée le mercredi : la planche ne reste jamais en friche trois semaines à fabriquer des adventices. Si aucun plant n'est prêt, posez immédiatement une bâche d'occultation noire ou un engrais vert express (moutarde/sarrasin en été).
+Quand vous récoltez la dernière laitue d'une planche le mardi matin, la plaque de mottes de la culture suivante doit déjà attendre dehors sur la table d'endurcissage ! Un coup de râteau ou de grelinette, 1 cm de compost mûr si besoin, et la nouvelle série est plantée le mercredi : la planche ne reste jamais en friche trois semaines à fabriquer des adventices. Si aucun plant n'est prêt, posez immédiatement une bâche d'occultation noire ou un engrais vert express (moutarde ou sarrasin en été).
 :::
 
 {{figure:plan-culture-tableur-planches.webp|Planche 1 — Du cahier de culture au champ : tableur de planification en barres de Gantt, plaques de mottes prêtes en avance pour supprimer les temps morts, piquets de repérage numérotés et cagette équilibrée issue des planches standardisées de 80 cm.|Illustration aquarelle d'une table de planification maraîchère avec carnet de barres de culture, plaque de plants et cagette de récolte devant des planches permanentes}}

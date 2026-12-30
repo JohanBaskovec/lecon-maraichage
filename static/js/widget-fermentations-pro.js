@@ -35,26 +35,26 @@ if (host) {
       const nigariG = Math.round(q * 0.018 * 10) / 10;
       const lemonMl = Math.round(q * 0.12);
       const yieldG = Math.round(q * 1.45);
-      temp = "Cuisson 100 °C → Coag. 75–80 °C";
+      temp = "Cuisson 100 °C → Coagulation 75–80 °C";
       duration = "Trempage 12–16 h + 45 min";
-      keyRatio = `${nigariG.toString().replace(".", ",")} g nigari (MgCl₂) · ou ${lemonMl} mL citron`;
+      keyRatio = `${nigariG.toString().replace(".", ",")} g de nigari (MgCl₂) · ou ${lemonMl} mL de citron`;
       weights.push(`Soja jaune sec bio : ${q} g (trempé 12–16 h) + ${waterL.toFixed(1).replace(".", ",")} L d'eau totale pour broyage/extraction.`);
       weights.push(`Coagulant : ${nigariG.toString().replace(".", ",")} g de nigari (MgCl₂) dilués dans ${Math.round(q * 0.3)} mL d'eau tiède — ou ${lemonMl} mL de jus de citron/vinaigre.`);
       weights.push(`Rendement estimé : ~${yieldG} g de tofu ferme (+ ~${Math.round(q * 1.1)} g d'okara valorisable en cuisine).`);
       safety.push("Faire bouillir le lait de soja 10 à 15 min impérativement pour détruire les facteurs antitrypsiques et déplier les protéines.");
-      safety.push("Coaguler hors du feu entre 75 et 80 °C, reposer 12–15 min sans remuer puis presser ; conserver au frais dans l'eau renouvelée (4–5 j max).");
+      safety.push("Coaguler hors du feu entre 75 et 80 °C, reposer 12–15 min sans remuer puis presser ; conserver au frais dans l'eau renouvelée (4–5 j maximum).");
     } else if (state.recipe === "tempeh") {
       const cookedG = Math.round(q * 2.1);
       const vinegarMl = Math.round((cookedG / 1000) * 20);
       const starterG = Math.max(1.5, Math.round((cookedG / 1000) * 2.5 * 10) / 10);
       temp = "30–32 °C (attention surchauffe > 38 °C)";
       duration = "36 à 48 h (aérobie)";
-      keyRatio = `${vinegarMl} mL vinaigre + ${starterG.toString().replace(".", ",")} g ragi`;
+      keyRatio = `${vinegarMl} mL de vinaigre + ${starterG.toString().replace(".", ",")} g de ragi`;
       weights.push(`Légumineuses sèches (soja, pois chiches ou lupin) : ${q} g → ~${cookedG} g cuites al dente et intégralement décortiquées.`);
       weights.push(`Acidification : ${vinegarMl} mL de vinaigre (5 %) sur graines refroidies (< 35 °C) et parfaitement séchées en surface.`);
-      weights.push(`Inoculum : ${starterG.toString().replace(".", ",")} g de ferment Rhizopus oligosporus (ragi tempeh), en galettes de 2–3 cm max dans sacs perforés tous les 2 cm.`);
+      weights.push(`Inoculum : ${starterG.toString().replace(".", ",")} g de ferment Rhizopus oligosporus (ragi tempeh), en galettes de 2–3 cm maximum dans sacs perforés tous les 2 cm.`);
       safety.push("Couper/baisser le chauffage vers 18–24 h : la thermogenèse du mycélium peut faire grimper le cœur au-dessus de 40 °C.");
-      safety.push("✓ Bon : feutre blanc cotonneux ferme, odeur champignon (légères taches gris-noir = sporulation normale). ✗ JETER si odeur d'ammoniaque, texture gluante ou taches roses/vertes/orange ! Toujours cuire avant consommation.");
+      safety.push("✓ Bon : feutre blanc cotonneux ferme, odeur de champignon (légères taches gris-noir = sporulation normale). ✗ JETER si odeur d'ammoniaque, texture gluante ou taches roses/vertes/orange ! Toujours cuire avant consommation.");
     } else if (state.recipe === "miso_doux" || state.recipe === "miso_garde") {
       const isLong = state.recipe === "miso_garde";
       const cookedLegG = Math.round(q * 2.2);
@@ -65,7 +65,7 @@ if (host) {
       const totalG = baseMass + saltG;
       temp = "15–22 °C (cave / placard stable)";
       duration = isLong ? "12 à 18 mois" : "2 à 4 mois";
-      keyRatio = `${Math.round(saltPct * 100)} % sel marin (${saltG} g) · lest ~${(totalG / 1000).toFixed(1).replace(".", ",")} kg`;
+      keyRatio = `${Math.round(saltPct * 100)} % de sel marin (${saltG} g) · lest ~${(totalG / 1000).toFixed(1).replace(".", ",")} kg`;
       weights.push(`Légumineuses sèches (pois chiches, fèves, haricots ou soja) : ${q} g → ~${cookedLegG} g cuites très tendres et écrasées.`);
       weights.push(`Koji (riz ou orge ensemencé d'Aspergillus oryzae) : ${kojiG} g.`);
       weights.push(`Sel marin non iodé : ${saltG} g (${Math.round(saltPct * 100)} % de la masse) + un peu d'eau de cuisson si pâte trop sèche.`);
@@ -77,7 +77,7 @@ if (host) {
       const grainsG = q * 40;
       temp = "20–25 °C (pH final < 4,2)";
       duration = "F1 : 24–48 h · F2 : 24–48 h";
-      keyRatio = `${sugarG} g sucre (5 %) + ${grainsG} g grains`;
+      keyRatio = `${sugarG} g de sucre (5 %) + ${grainsG} g de grains`;
       weights.push(`Eau non chlorée et minéralisée : ${q} L (le calcium nourrit les grains — éviter l'eau osmosée pure).`);
       weights.push(`Sucre (blond/canne) : ${sugarG} g · Grains de kéfir (tibicos) : ${grainsG} g · ${q} rondelle(s) de citron bio + ${q} figue(s) sèche(s).`);
       safety.push("⚠ F2 uniquement en bouteilles rondes épaisses résistantes à la pression (bouchon mécanique bière/limonade — JAMAIS bouteille carrée ni verre fin !).");
@@ -88,9 +88,9 @@ if (host) {
       const starterMl = q * 150;
       temp = "20–26 °C (aérobie sous tissu)";
       duration = "F1 : 7–14 jours · F2 : 2–4 jours";
-      keyRatio = `${sugarG} g sucre (7 %) + ${starterMl} mL starter acide`;
+      keyRatio = `${sugarG} g de sucre (7 %) + ${starterMl} mL de ferment acide`;
       weights.push(`Eau infusée : ${q} L + ${teaG} g de vrai thé noir/vert (sans huiles essentielles) + ${sugarG} g de sucre dissous.`);
-      weights.push(`Refroidir sous 28 °C, puis ajouter impérativement ${starterMl} mL de kombucha mature (15 % starter pour pH initial < 4,5) + 1 mère SCOBY.`);
+      weights.push(`Refroidir sous 28 °C, puis ajouter impérativement ${starterMl} mL de kombucha mature (15 % de ferment pour pH initial < 4,5) + 1 mère SCOBY.`);
       safety.push("Couvrir d'un linge respirant maintenu à l'élastique (les bactéries acétiques exigent O₂) ; pH cible final 2,8–3,5.");
       safety.push("✗ Toute moisissure sèche/poilue (verte, bleue, noire) en surface = tout jeter (mère + liquide). ⚠ F2 en bouteille pression uniquement ; alcool résiduel 0,5–2 % vol.");
     } else {
@@ -99,12 +99,12 @@ if (host) {
       const mashWaterL = Math.round(q * 1.35 * 10) / 10;
       const hopsG = Math.round(q * 2.5);
       const primeSugarG = q * 6;
-      temp = "Empâtage 65–68 °C · Ferm. 18–22 °C";
-      duration = "Brassage 4 h · Ferm. 2–3 sem.";
-      keyRatio = `${maltKg.toString().replace(".", ",")} kg malt · resucrage strict ${primeSugarG} g (6 g/L)`;
+      temp = "Empâtage 65–68 °C · Fermentation 18–22 °C";
+      duration = "Brassage 4 h · Fermentation 2–3 semaines";
+      keyRatio = `${maltKg.toString().replace(".", ",")} kg de malt · resucrage strict ${primeSugarG} g (6 g/L)`;
       weights.push(`Malt d'orge concassé (Pale/Pilsner) : ${maltKg.toString().replace(".", ",")} kg dans ~${mashWaterL.toString().replace(".", ",")} L d'eau (méthode BIAB, empâtage 60 min à 65–68 °C).`);
       weights.push(`Houblon : ~${hopsG} g au total (ex. 60 % à 60 min d'ébullition pour amertume/antisepsie, 40 % à 10 min pour arômes).`);
-      weights.push(`Levure de bière (Saccharomyces cerevisiae) : 1 sachet réhydraté après refroidissement rapide < 25 °C · Resucrage à l'embouteillage : strictement ${primeSugarG} g de sucre (6 g/L max).`);
+      weights.push(`Levure de bière (Saccharomyces cerevisiae) : 1 sachet réhydraté après refroidissement rapide < 25 °C · Resucrage à l'embouteillage : strictement ${primeSugarG} g de sucre (6 g/L maximum).`);
       safety.push("Ne jamais dépasser 75 °C à l'empâtage (dénaturation des amylases) et refroidir vite sous 25 °C avant d'ensemencer sous barboteur.");
       safety.push("⚠ Vérifier une densité stable 3 jours avant d'embouteiller et ne jamais dépasser 6–7 g/L de sucre (risque d'explosion). Brassage domestique sans vente uniquement ; l'abus d'alcool est dangereux pour la santé.");
     }
@@ -182,7 +182,7 @@ if (host) {
     <div class="lab-header">
       <div>
         <p class="lab-kicker">Fermentations &amp; protéines • Chapitre 23.4</p>
-        <h3>Formulateur de tournée : masses exactes, sel/coagulant, T° &amp; contrôles sécurité</h3>
+        <h3>Formulateur de tournée : masses exactes, sel/coagulant, températures &amp; contrôles de sécurité</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>
     </div>

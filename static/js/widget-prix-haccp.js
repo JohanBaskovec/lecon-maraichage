@@ -39,9 +39,9 @@ if (host) {
       checklist.push("Balance homologuée métrologie légale (classe III, CE + M) avec vignette verte vérifiée tous les 2 ans.");
       checklist.push("Marché de plein vent : attestation MSA (ou carte de commerçant ambulant obligatoire dès le moindre achat-revente).");
     } else {
-      checklist.push("8 mentions obligatoires INCO : dénomination exacte, liste ingrédients ordre décroissant, quantité nette (+ poids net égoutté si liquide), nom & adresse du producteur, conditions de conservation, numéro de lot (ex. L260814).");
+      checklist.push("8 mentions obligatoires INCO : dénomination exacte, liste des ingrédients par ordre décroissant, quantité nette (+ poids net égoutté si liquide), nom & adresse du producteur, conditions de conservation, numéro de lot (ex. L260814).");
       if (state.hasAllergens) {
-        checklist.push("⚠ Allergène(s) présent(s) : mettre obligatoirement en GRAS (ou MAJUSCULES/souligné) tout ingrédient issu des 14 allergènes majeurs (céleri, moutarde, gluten, soja, lait, œufs, fruits à coque, sésame, sulfites…).");
+        checklist.push("⚠ Présence d'allergène majeur : mettre obligatoirement en GRAS (ou MAJUSCULES/souligné) tout ingrédient issu des 14 allergènes majeurs (céleri, moutarde, gluten, soja, lait, œufs, fruits à coque, sésame, sulfites…).");
       } else {
         checklist.push("Vérifier l'absence totale des 14 allergènes majeurs (y compris épices composées, moutarde, céleri ou traces contaminantes).");
       }
@@ -51,7 +51,7 @@ if (host) {
         checklist.push("Date : DLC impérative (« À consommer jusqu'au JJ/MM/AAAA ») + respect strict de la chaîne du froid (0 à +4 °C, relevé quotidien dans le PMS).");
       }
       if (state.directLocalOnly) {
-        checklist.push("Tableau nutritionnel : exemption artisanale INCO (Annexe V pt 19) en vente directe locale, UNIQUEMENT si aucune allégation (« sans sucre », « riche en… ») ne figure sur l'étiquette.");
+        checklist.push("Tableau nutritionnel : exemption artisanale INCO (Annexe V, point 19) en vente directe locale, UNIQUEMENT si aucune allégation (« sans sucre », « riche en… ») ne figure sur l'étiquette.");
       } else {
         checklist.push("Vente hors circuit artisanal local / grande distribution : tableau nutritionnel complet (énergie, glucides, lipides, protéines, sel) obligatoire.");
       }
@@ -59,7 +59,7 @@ if (host) {
         checklist.push("⚠ Ingrédient d'origine animale : déclaration obligatoire DDPP (Cerfa 13984) + respect strict des dérogations vente directe (ou agrément sanitaire CE).");
       }
     }
-    checklist.push("Hygiène & assurance : marche en avant (espace ou temps), eau potable, traçabilité des lots et contrat RC Pro / Exploitation actif.");
+    checklist.push("Hygiène & assurance : marche en avant (espace ou temps), eau potable, traçabilité des lots et contrat RC professionnelle / Exploitation actif.");
 
     return { prod, soldUnits, totalCost, breakEven, recommendedMin, recommendedMax, checklist };
   }
@@ -102,7 +102,7 @@ if (host) {
           </div>
         </div>
         <div class="lab-diagnosis ${state.productType === "contient_animal" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
-          <strong>Check-list légale (étiquetage INCO, DGCCRF &amp; HACCP) :</strong>
+          <strong>Liste de contrôle légale (étiquetage INCO, DGCCRF &amp; HACCP) :</strong>
           <ul style="margin:0.45rem 0 0;padding-left:1.2rem;">
             ${r.checklist.map((c) => `<li>${escapeHtml(c)}</li>`).join("")}
           </ul>
@@ -127,7 +127,7 @@ if (host) {
     <div class="lab-header">
       <div>
         <p class="lab-kicker">Gestion &amp; conformité • Chapitre 22.3</p>
-        <h3>Calculer son vrai prix de revient &amp; générer sa check-list étiquetage / HACCP</h3>
+        <h3>Calculer son vrai prix de revient &amp; générer sa liste de contrôle étiquetage / HACCP</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>
     </div>

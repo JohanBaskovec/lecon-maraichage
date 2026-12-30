@@ -103,7 +103,7 @@ function initAgendaPage() {
       }
       if (chapterLinkEl) {
         chapterLinkEl.href = `/cours/${encodeURIComponent(guide.chapter_slug)}`;
-        chapterLinkEl.textContent = `Lire le Chapitre ${guide.chapter_number} →`;
+        chapterLinkEl.textContent = `Lire le chapitre ${guide.chapter_number} →`;
       }
     }
 

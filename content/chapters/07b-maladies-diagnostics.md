@@ -24,10 +24,10 @@ Avant toute action, il faut identifier précisément l'adversaire : un remède c
 
 ### Deux autres maladies clés à connaître dès le départ
 
-- **La fonte des semis** (vue au [Chapitre 5.2](/cours/semis-en-godets)) : oomycètes/champignons du sol (*Pythium*, *Rhizoctonia*) qui étranglent la jeune tige au ras d'un terreau trop détrempé, froid et mal aéré. Prévention : terreau neuf de semis, arrosage par le bas sans eau stagnante, lumière et aération.
-- **La hernie du chou (*Plasmodiophora brassicae*)** : en sol acide (**pH < 6,2**) et lourd, ce protiste parasite tellurique provoque d'énormes renflements difformes sur les racines des Brassicacées, empêchant la plante de boire (elle fane en plein soleil même sur sol humide). Ses spores de repos survivent **10 à 20 ans dans le sol** : la prévention repose sur une **rotation très longue (7 à 10 ans)**, la suppression des crucifères adventices (sanve, bourse-à-pasteur), un bon drainage, un chaulage visant un **pH ≥ 7,2–7,4** et la désinfection des outils à l'eau de Javel diluée (1–2 % chlore actif ; l'alcool à 70° est inefficace sur ses spores).
+- **La fonte des semis** (vue au [chapitre 5.2](/cours/semis-en-godets)) : oomycètes et champignons du sol (*Pythium*, *Rhizoctonia*) qui étranglent la jeune tige au ras d'un terreau trop détrempé, froid et mal aéré. Prévention : terreau neuf de semis, arrosage par le bas sans eau stagnante, lumière et aération.
+- **La hernie du chou (*Plasmodiophora brassicae*)** : en sol acide (**pH < 6,2**) et lourd, ce protiste parasite tellurique provoque d'énormes renflements difformes sur les racines des Brassicacées, empêchant la plante de boire (elle fane en plein soleil même sur sol humide). Ses spores de repos survivent **10 à 20 ans dans le sol** : la prévention repose sur une **rotation très longue (7 à 10 ans)**, la suppression des crucifères adventices (sanve, bourse-à-pasteur), un bon drainage, un chaulage visant un **pH ≥ 7,2–7,4** et la désinfection des outils à l'eau de Javel diluée (1 à 2 % de chlore actif ; l'alcool à 70° est inefficace sur ses spores).
 
-## Les troubles physiologiques : quand il n'y a AUCUN microbe !
+## Les troubles physiologiques : quand il n'y a aucun microbe !
 
 C'est la plus grande surprise — et le plus grand soulagement — des jardiniers débutants : plusieurs symptômes spectaculaires sont purement **mécaniques ou nutritifs**. Aucun traitement fongicide n'y changera rien !
 
@@ -45,7 +45,7 @@ Après une période sèche, une grosse pluie ou un arrosage massif fait affluer 
 
 ### La montaison précoce (laitues, épinards, radis, coriandre)
 
-Votre laitue s'allonge soudain en tour fleurie au lieu de pommer et ses feuilles deviennent amères ? Ce n'est ni un parasite ni une « mauvaise graine » : c'est un signal hormonal déclenché par les **jours longs (> 14 h)**, un **coup de chaud (> 25–28 °C)** ou un **manque d'eau**. Choisissez des variétés d'été résistantes à la montaison (ex. batavia, romaine), semez à mi-ombre légère en juillet-août et gardez le sol frais.
+Votre laitue s'allonge soudain en tour fleurie au lieu de pommer et ses feuilles deviennent amères ? Ce n'est ni un parasite ni une « mauvaise graine » : c'est un signal hormonal déclenché par les **jours longs (> 14 h)**, un **coup de chaud (> 25–28 °C)** ou un **manque d'eau**. Choisissez des variétés d'été résistantes à la montaison (comme la batavia ou la romaine), semez à mi-ombre légère en juillet-août et gardez le sol frais.
 
 {{figure:troubles-physiologiques-tomate.webp|Planche 2 — Trois troubles non infectieux fréquents : à gauche, nécrose apicale (« cul noir ») par irrégularité d'arrosage bloquant le calcium ; au centre, éclatement concentrique après un à-coup hydrique ; à droite, montaison précoce d'une laitue sous stress thermique.|Illustration naturaliste montrant le cul noir de la tomate, l'éclatement des fruits et la montaison précoce de la laitue}}
 
@@ -58,10 +58,10 @@ En agronomie, une maladie infectieuse ne peut exploser que si **trois conditions
 
 Brisez **un seul côté de ce triangle** et la maladie reste anecdotique :
 
-- **Gardez le feuillage au sec** : arrosage strictement au pied ([Chapitre 6.1](/cours/pailler-et-arroser)), espacement généreux (60–70 cm entre tomates), effeuillage des 30 cm du bas, paillage anti-éclaboussures — et, en région pluvieuse, un simple **toit parapluie ouvert sur les côtés** au-dessus des tomates (ventilation maximale + zéro pluie sur les feuilles = quasi zéro mildiou sans aucun traitement !).
+- **Gardez le feuillage au sec** : arrosage strictement au pied ([chapitre 6.1](/cours/pailler-et-arroser)), espacement généreux (60–70 cm entre tomates), effeuillage des 30 cm du bas, paillage anti-éclaboussures — et, en région pluvieuse, un simple **toit parapluie ouvert sur les côtés** au-dessus des tomates (ventilation maximale + zéro pluie sur les feuilles = quasi zéro mildiou sans aucun traitement !).
 - **Évacuez les foyers tôt** : coupez les premières feuilles tachées par temps sec dans un panier (ne les jetez jamais au pied des plantes ni dans un composteur froid). Ramassez tous les tubercules de pommes de terre en fin de saison pour supprimer les repousses porteuses de mildiou au printemps suivant.
 - **Évitez l'excès d'azote** : une plante sur-engraissée aux engrais azotés rapides (sang séché, guano, fumier frais) fabrique des parois cellulaires fines gorgées d'eau, très vulnérables aux spores.
-- **Choisissez des variétés résistantes ou tolérantes** : certains hybrides F1 sélectionnés pour leurs gènes de résistance (*Ph-2*/*Ph-3*, ex. *Philovita*, *Crimson Crush*, *Defiant*) ou des variétés reproductibles tolérantes (comme la tomate cerise *Miel du Mexique*) résistent nettement mieux au mildiou en climat humide.
+- **Choisissez des variétés résistantes ou tolérantes** : certains hybrides F1 sélectionnés pour leurs gènes de résistance (*Ph-2* / *Ph-3*, par exemple *Philovita*, *Crimson Crush*, *Defiant*) ou des variétés reproductibles tolérantes (comme la tomate cerise *Miel du Mexique*) résistent nettement mieux au mildiou en climat humide.
 
 {{svg:triangle-maladie}}
 
@@ -73,19 +73,19 @@ Même en agriculture biologique, **« autorisé en bio » ne signifie pas « san
 
 ### La bouillie bordelaise (sulfate de cuivre neutralisé à la chaux) : dernier recours très encadré
 
-La bouillie bordelaise agit **uniquement en préventif** (le cuivre forme un film qui empêche les spores de mildiou de germer, il ne guérit jamais une tache existante). Son grand défaut écologique est simple : le **cuivre (Cu²⁺) est un métal lourd qui ne se biodégrade jamais**. Entraîné au sol par la pluie (et très toxique pour la vie aquatique en cas de ruissellement), il se fixe à l'humus et à l'argile et s'accumule durablement dans les premiers centimètres du sol, où il devient toxique pour les **vers de terre**, les **champignons mycorhiziens** et la vie microbienne que nous chérissons depuis les [Chapitres 1.2](/cours/le-sol-vivant) et [1.3](/cours/chimie-vie-du-sol) ! En Europe, son usage agricole (bio comme conventionnel) est d'ailleurs strictement plafonné à **28 kg de cuivre métal/ha sur 7 ans** (soit **4 kg/ha/an en moyenne**, Règlement UE 2018/1981), et au jardin amateur en France seules les spécialités portant une **AMM avec mention EAJ** sont autorisées dans le strict respect des doses d'étiquette. En jardin manuel, un abri parapluie, l'espacement et des variétés tolérantes évitent dans la grande majorité des cas d'y recourir.
+La bouillie bordelaise agit **uniquement en préventif** (le cuivre forme un film qui empêche les spores de mildiou de germer, il ne guérit jamais une tache existante). Son grand défaut écologique est simple : le **cuivre (Cu²⁺) est un métal lourd qui ne se biodégrade jamais**. Entraîné au sol par la pluie (et très toxique pour la vie aquatique en cas de ruissellement), il se fixe à l'humus et à l'argile et s'accumule durablement dans les premiers centimètres du sol, où il devient toxique pour les **vers de terre**, les **champignons mycorhiziens** et la vie microbienne que nous chérissons depuis les [chapitres 1.2](/cours/le-sol-vivant) et [1.3](/cours/chimie-vie-du-sol) ! En Europe, son usage agricole (bio comme conventionnel) est d'ailleurs strictement plafonné à **28 kg de cuivre métal/ha sur 7 ans** (soit **4 kg par hectare et par an en moyenne**, Règlement UE 2018/1981), et au jardin amateur en France seules les spécialités portant une **AMM avec mention EAJ** sont autorisées dans le strict respect des doses d'étiquette. En jardin manuel, un abri parapluie, l'espacement et des variétés tolérantes évitent dans la grande majorité des cas d'y recourir.
 
 ### Les soutiens doux (préventifs, sans métaux lourds)
 
 - **Décoction de prêle des champs** : pulvérisée en préventif (diluée à 10–20 %), elle agit surtout comme un léger **stimulateur des défenses naturelles (éliciteur)** de la plante, plutôt qu'en renforçant mécaniquement la cuticule cireuse par pénétration foliaire de silice.
-- **Bicarbonate de potassium** (spécialité de biocontrôle soumise à AMM / mention EAJ en France, préférable au bicarbonate de soude dont le sodium `Na⁺` dégrade la structure du sol) : respectez la dose d'étiquette (~3–5 g/L, jamais au soleil) **sans ajouter de savon noir** — les spécialités commerciales contiennent déjà des mouillants et le mélange brûle le feuillage ! Par choc osmotique et hausse du pH de surface, il freine efficacement un début d'oïdium sur courges.
+- **Bicarbonate de potassium** (spécialité de biocontrôle soumise à AMM / mention EAJ en France, préférable au bicarbonate de soude dont le sodium `Na⁺` dégrade la structure du sol) : respectez la dose d'étiquette (environ 3 à 5 g/L, jamais au soleil) **sans ajouter de savon noir** — les spécialités commerciales contiennent déjà des mouillants et le mélange brûle le feuillage ! Par choc osmotique et hausse du pH de surface, il freine efficacement un début d'oïdium sur courges.
 
 :::attention Jamais de traitement en plein soleil ni sur plante assoiffée
 Toute pulvérisation foliaire (savon potassique AMM/EAJ, bicarbonate, décoction) doit être faite **tôt le matin ou en fin de soirée**, sur une plante bien hydratée et à l'abri du soleil direct, sous peine de provoquer des brûlures foliaires plus graves que la maladie elle-même.
 :::
 
 :::cartes id=cle-maladies-foliaires cols=2
-@titre Clé diagnostique : 3 grandes maladies foliaires vs troubles physiologiques (0 microbe)
+@titre Clé diagnostique : 3 grandes maladies foliaires et troubles physiologiques (0 microbe)
 @soustitre Identifier avec certitude l'agent en cause avant toute action — la moitié des symptômes n'ont aucun microbe !
 
 ---
@@ -96,8 +96,8 @@ ton: terracotta
 titre: 1. Mildiou (Phytophthora infestans)
 meta: Taches olive/brun-noir + duvet blanc au revers
 
-- **Signes** : taches huileuses irrégulières sur tomate/pomme de terre, **fin duvet blanc-gris au revers** par temps humide, plages brunes sur tiges et fruits marbrés fermes.
-- **Déclencheur** : **eau liquide obligatoire** sur la feuille (**10–15 °C** zoospores mobiles en quelques heures ; **18–24 °C** tube germinatif en 6–12 h). Évolution fulgurante en **3–5 jours**.
+- **Signes** : taches huileuses irrégulières sur tomate ou pomme de terre, **fin duvet blanc-gris au revers** par temps humide, plages brunes sur tiges et fruits marbrés fermes.
+- **Déclencheur** : **eau liquide obligatoire** sur la feuille — entre **10 et 15 °C**, zoospores mobiles en quelques heures ; entre **18 et 24 °C**, tube germinatif en 6 à 12 h. Évolution fulgurante en **3 à 5 jours**.
 - **Parade** : toit parapluie ouvert, arrosage au pied, espacement 60–70 cm, évacuation des foyers au sec, zéro repousse de pomme de terre et variétés tolérantes.
 
 ---
@@ -133,7 +133,7 @@ titre: 4. Troubles physiologiques (cul noir, éclatement, montaison)
 meta: Mécaniques ou hydriques · zéro fongicide utile
 
 - **« Cul noir » (nécrose apicale)** : plaque noire sèche et enfoncée au bout du fruit — transport du calcium (`Ca²⁺`) dans le xylème bloqué par des **arrosages en dents de scie** (même en sol riche en calcium).
-- **Éclatement & montaison** : peau fendue en cercles/étoiles après une grosse pluie sur fruits secs ; montaison précoce des laitues sous jours longs (> 14 h) et chaleur (> 25–28 °C).
+- **Éclatement & montaison** : peau fendue en cercles ou en étoile après une grosse pluie sur fruits secs ; montaison précoce des laitues sous jours longs (> 14 h) et chaleur (> 25–28 °C).
 - **Parade** : paillis épais + arrosages réguliers et constants (les bouquets suivants seront parfaitement sains).
 
 ===

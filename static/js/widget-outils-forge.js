@@ -19,7 +19,7 @@ if (host) {
 
   const STEELS = {
     fer_doux: { label: "Fer doux / fer à béton (< 0,25 % C)", hardenable: false, spark: "Longs jets orange droits, peu ramifiés" },
-    ressort: { label: "Lame de ressort auto (~0,6 % C)", hardenable: true, spark: "Gerbe brillante avec nombreuses étoiles" },
+    ressort: { label: "Lame de ressort automobile (~0,6 % C)", hardenable: true, spark: "Gerbe brillante avec nombreuses étoiles" },
     lime: { label: "Vieille lime (~1,0–1,2 % C)", hardenable: true, spark: "Gerbe courte, très dense en étoiles lumineuses" },
   };
 
@@ -59,7 +59,7 @@ if (host) {
   function temperColorInfo(t) {
     if (t === 0) return "Aucun revenu (martensite brute)";
     if (t < 185) return "Trop bas (< 185 °C) — contraintes encore fortes";
-    if (t <= 215) return "Jaune très pâle à jaune paille clair (dureté max, tranchant fin)";
+    if (t <= 215) return "Jaune très pâle à jaune paille clair (dureté maximale, tranchant fin)";
     if (t <= 225) return "Jaune paille soutenu (intermédiaire : un peu doux pour couteau fin, trop dur pour choc)";
     if (t <= 255) return "Jaune foncé à brun-bronze (ténacité élevée, binettes/hachettes)";
     if (t <= 290) return "Pourpre / violet à bleu (260–290 °C — burins, merlins, chocs forts)";
@@ -118,7 +118,7 @@ if (host) {
       verdict = "warn";
       resultLabel = "Ne prend PAS la trempe";
       resultSub = "Carbone < 0,3 % : reste mou après trempe";
-      alerts.push("Fer doux (< 0,3 % C) : impossible d'obtenir de la martensite trempée. Utilisez une vieille lime ou une lame de ressort auto (vérifiable au test d'étincelles en étoiles).");
+      alerts.push("Fer doux (< 0,3 % C) : impossible d'obtenir de la martensite trempée. Utilisez une vieille lime ou une lame de ressort automobile (vérifiable au test d'étincelles en étoiles).");
     } else {
       if (s.quenchTempC > 1150) {
         verdict = "warn";
@@ -322,7 +322,7 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Blocage d'emmanchement</span>
-            <strong class="calc-kpi-val">Coin bois dur sec</strong>
+            <strong class="calc-kpi-val">Coin en bois dur sec</strong>
             <small>Chêne/robinier + huile de lin (sans vernis)</small>
           </div>
         </div>

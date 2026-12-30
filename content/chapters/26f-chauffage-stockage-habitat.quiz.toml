@@ -32,7 +32,7 @@ explanation = "La combustion propre à haute température suivie de l'accumulati
 [[questions]]
 id = "chf-q3"
 kind = "choice"
-prompt = "Pourquoi un frigo-coffre (ou un congélateur coffre converti sur thermostat) consomme-t-il souvent 40 à 60 % d'électricité en moins qu'un réfrigérateur à porte verticale en site isolé ?"
+prompt = "Pourquoi un réfrigérateur coffre (ou un congélateur coffre converti sur thermostat) consomme-t-il souvent 40 à 60 % d'électricité en moins qu'un réfrigérateur à porte verticale en site isolé ?"
 options = [
   "Parce qu'il est rempli de gaz carbonique",
   "Parce que l'air froid, plus dense que l'air chaud, reste piégé au fond du coffre à l'ouverture du couvercle supérieur",
@@ -40,7 +40,7 @@ options = [
   "Parce qu'il tourne uniquement la nuit"
 ]
 correct_index = 1
-explanation = "Dans un frigo vertical, tout l'air froid « tombe » par terre à chaque ouverture de porte. Un coffre (ou un frigo marin 12/24 V sur-isolé) préserve précieusement le froid stocké."
+explanation = "Dans un réfrigérateur vertical, tout l'air froid « tombe » par terre à chaque ouverture de porte. Un coffre (ou un réfrigérateur marin 12/24 V surisolé) préserve précieusement le froid stocké."
 
 [[questions]]
 id = "chf-q4"

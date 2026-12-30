@@ -45,7 +45,7 @@
           <select id="animal-guide-goal" class="season-select">
             <option value="all" selected>Tous les rôles (vue globale)</option>
             <option value="anti-limaces">Anti-limaces &amp; escargots</option>
-            <option value="anti-ravageurs">Régulation pucerons, chenilles &amp; moustiques</option>
+            <option value="anti-ravageurs">Régulation des pucerons, chenilles &amp; moustiques</option>
             <option value="pollinisation">Pollinisation des légumes &amp; fruitiers</option>
             <option value="production">Œufs, lait, miel &amp; laine</option>
             <option value="fertilite">Fumier, laine &amp; fertilité du sol</option>
@@ -144,7 +144,7 @@
         </div>
 
         <dl class="crop-specs">
-          <div><dt>Terrain min.</dt><dd>{{ a.scale_label }}</dd></div>
+          <div><dt>Terrain minimum</dt><dd>{{ a.scale_label }}</dd></div>
           <div><dt>Vie sociale</dt><dd>{{ a.social_need }}</dd></div>
           <div><dt>Espace requis</dt><dd>{{ a.space_need }}</dd></div>
           <div><dt>Alimentation</dt><dd>{{ a.diet }}</dd></div>
@@ -171,7 +171,7 @@
           </div>
         </div>
 
-        <a class="glossary-link" href="/cours/{{ a.chapter_slug }}">Approfondir au Chapitre {{ a.chapter_number }} →</a>
+        <a class="glossary-link" href="/cours/{{ a.chapter_slug }}">Approfondir au chapitre {{ a.chapter_number }} →</a>
       </article>
       {% endfor %}
     </div>

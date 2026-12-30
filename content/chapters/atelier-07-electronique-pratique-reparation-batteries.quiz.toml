@@ -79,7 +79,7 @@ id = "atel7-q7"
 kind = "boolean"
 prompt = "Vrai ou Faux : Si une batterie Li-ion souple (pouch) de powerbank ou de téléphone est gonflée comme un coussin, on peut la percer délicatement dehors avec une aiguille pour faire sortir le gaz puis la recharger."
 answer = false
-explanation = "Faux et extrêmement dangereux ! Percer une cellule lithium gonflée provoque un court-circuit interne immédiat, un jet de gaz inflammables/toxiques et un incendie violent. On ne la perce, n'écrase et ne recharge JAMAIS : on l'isole dehors dans un récipient ininflammable (sable sec) avant dépôt en filière batteries agréée."
+explanation = "Faux et extrêmement dangereux ! Percer une cellule lithium gonflée provoque un court-circuit interne immédiat, un jet de gaz inflammables/toxiques et un incendie violent. On ne la perce, ne l'écrase et ne la recharge JAMAIS : on l'isole dehors dans un récipient ininflammable (sable sec) avant dépôt en filière batteries agréée."
 
 [[questions]]
 id = "atel7-q8"

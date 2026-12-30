@@ -22,7 +22,7 @@ image = "legume-oignon.webp"
 prompt = "En juin, la moitié de vos oignons plantés au printemps à partir de grosses bulbilles (22 mm) émettent brusquement une haute tige florale creuse. Quelle en est la cause biologique ?"
 options = [
   "Un stress hydrique prolongé au printemps, qui déclenche une floraison de survie prématurée.",
-  "La vernalisation : des bulbilles trop grosses (> 18 mm) exposées au froid printanier s'induisent en fleur.",
+  "La vernalisation : des bulbilles trop grosses (> 18 mm) exposées au froid printanier subissent une induction florale et montent à graines.",
   "Un excès d'azote minéral en début de culture, qui privilégie la hampe florale au détriment du bulbe.",
   "Une plantation trop superficielle exposant le collet au rayonnement solaire dès le mois d'avril."
 ]

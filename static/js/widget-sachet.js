@@ -95,7 +95,7 @@ function mountSachetWidget() {
           <h3>Réglez votre semis d'après le sachet</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" id="sachet-badge" aria-live="polite">
-          ${done ? "✓ Atelier validé" : `${solved.size} / ${PACKETS.length} réussis (3 pour valider)`}
+          ${done ? "✓ Atelier validé" : `${solved.size} / ${PACKETS.length} réussi${solved.size > 1 ? "s" : ""} (3 pour valider)`}
         </span>
       </div>
 
@@ -116,7 +116,7 @@ function mountSachetWidget() {
           <dl class="packet-specs">
             <div><dt>Graine</dt><dd>${escapeHtml(p.seedSize)}</dd></div>
             <div><dt>Période</dt><dd>${escapeHtml(p.windowText)}</dd></div>
-            <div><dt>Sol mini</dt><dd>${escapeHtml(p.tempMin)}</dd></div>
+            <div><dt>Sol minimum</dt><dd>${escapeHtml(p.tempMin)}</dd></div>
             <div><dt>Cycle</dt><dd>${escapeHtml(p.harvest)}</dd></div>
           </dl>
         </div>
@@ -227,7 +227,7 @@ function mountSachetWidget() {
           badge.classList.toggle("is-done", done);
           badge.textContent = done
             ? "✓ Atelier validé"
-            : `${solved.size} / ${PACKETS.length} réussis (3 pour valider)`;
+            : `${solved.size} / ${PACKETS.length} réussi${solved.size > 1 ? "s" : ""} (3 pour valider)`;
         }
         const activeBtn = host.querySelector(`[data-packet-idx="${activeIdx}"]`);
         if (activeBtn && !activeBtn.textContent.trim().startsWith("✓")) {

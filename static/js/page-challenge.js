@@ -84,9 +84,9 @@ const SCENARIOS = {
     gauges: ["Trésorerie & BFR", "Sol & itinéraires", "Équipe & légalité", "Chiffre d'affaires"],
   },
   crise15j: {
-    label: "15 jours hors-réseau — Gestion de crise & coupure longue (J1 → J15)",
-    shortLabel: "15 j hors-réseau (Crise)",
-    desc: "Une tempête hivernale coupe <strong>électricité, eau courante et télécoms pour 15 jours</strong>. Gérez sereinement eau potable (3 L/p/j), congélateur, poêle &amp; détecteur CO, batteries LiFePO₄, radio PMR446, alerte crue, premiers secours et entraide de hameau.",
+    label: "15 jours hors réseau — Gestion de crise & coupure longue (J1 → J15)",
+    shortLabel: "15 j hors réseau (Crise)",
+    desc: "Une tempête hivernale coupe <strong>électricité, eau courante et télécoms pour 15 jours</strong>. Gérez sereinement eau potable (3 L/pers./j), congélateur, poêle &amp; détecteur CO, batteries LiFePO₄, radio PMR446, alerte crue, premiers secours et entraide de hameau.",
     cover: "/static/img/securite-incendie-ramonage-old-coupe-feu.webp",
     coverAlt: "Maison rurale résiliente équipée pour une coupure prolongée",
     harvestMax: 15,
@@ -236,7 +236,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
     },
     {
       month: "Mai",
-      season: "Saints de Glace",
+      season: "Saints de glace",
       image: "/static/img/abris-saison-froide.webp",
       title: isMed
         ? "Coup de frais nocturne (+1 °C) & plantation des frileuses"
@@ -323,7 +323,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Arroser abondamment tout le feuillage au jet à 14 h en plein soleil pour rafraîchir le potager",
           effects: { soil: -3, water: -16, bio: -2, harvest: 4.5 },
           lesson:
-            "Arroser en plein cagnard évapore près de la moitié de l'eau avant qu'elle n'atteigne les racines et favorise les maladies foliaires (mildiou aéroporté sur feuilles humides et éclaboussures d'alternariose) (Ch. 6.1).",
+            "Arroser en plein cagnard évapore près de la moitié de l'eau avant qu'elle n'atteigne les racines et favorise les maladies foliaires (mildiou aéroporté sur feuilles humides et éclaboussures d'alternariose ; Ch. 6.1).",
         },
         {
           label: "Retirer toutes les feuilles autour des grappes de tomates pour que le soleil tape fort sur les fruits",
@@ -335,7 +335,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
     },
     {
       month: "Août",
-      season: "Été & Vacances",
+      season: "Été & vacances",
       image: hailEvent ? "/static/img/grele-plantes-secours.webp" : "/static/img/vacances-ete-potager.webp",
       title: hailEvent
         ? "Orage de grêle surprise puis départ en vacances (12 jours)"
@@ -402,7 +402,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
       month: "Octobre",
       season: "Automne",
       image: "/static/img/lactofermentation-bocaux.webp",
-      title: "Abondance de courges, choux et carottes : zéro-gaspi !",
+      title: "Abondance de courges, choux et carottes : zéro gaspillage !",
       event:
         "Avant les premières gelées, vous récoltez potimarrons, choux pommés, carottes et les dernières tomates encore vertes.",
       choices: [
@@ -416,7 +416,7 @@ function buildTurns(climateKey, soilKey, seedRoll) {
           label: "Entasser courges, oignons et carottes ensemble dans une cave froide et très humide à 3 °C",
           effects: { soil: 0, water: 0, bio: 0, harvest: 3 },
           lesson:
-            "Courges et oignons pourrissent à l'humidité ! Séparez toujours les courges (12–16 °C sec), les oignons (0–4 °C / hors gel très sec) et les racines (cave fraîche humide 1–5 °C) (Ch. 10.4).",
+            "Courges et oignons pourrissent à l'humidité ! Séparez toujours les courges (12–16 °C sec), les oignons (0–4 °C / hors gel très sec) et les racines (cave fraîche humide 1–5 °C ; Ch. 10.4).",
         },
         {
           label: "Laisser les potimarrons dehors jusqu'aux premières gelées de novembre pour qu'ils grossissent encore",
@@ -456,9 +456,9 @@ function buildTurns(climateKey, soilKey, seedRoll) {
     },
     {
       month: "Décembre",
-      season: "Bilan & Cap Année 2",
+      season: "Bilan & cap sur l'année 2",
       image: "/static/img/schema-analyse-sol-labo.webp",
-      title: "Récoltes d'hiver, bilan du carnet et rotation Année 2",
+      title: "Récoltes d'hiver, bilan du carnet et rotation de l'année 2",
       event:
         "Vous récoltez vos derniers poireaux, carottes sous feuilles et mâche sous P17. C'est le moment de faire le bilan et d'envisager l'année 2.",
       choices: [
@@ -512,14 +512,14 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Attendre une journée hors gel pour tailler en douceur les pommiers (bois mort + éclaircie aérée), prélever 4 greffons dormants au sable frais et couper le bois en taillis hors sève (séchage 2 ans sous chapeau)",
           effects: { soil: 5, water: 2, bio: 6, harvest: 2.5 },
           lesson:
-            "Démarrage de pro (Ch. 16.3, 16.4 & 24.1) : la taille des pépins hors gel cicatrise proprement sans geler les tissus, et le bois coupé hors sève puis séché 2 ans (< 20 % HR) chauffe deux fois mieux sans encrasser le conduit.",
+            "Démarrage de pro (Ch. 16.3, 16.4 & 24.1) : la taille des pépins hors gel cicatrise proprement sans geler les tissus, et le bois coupé hors sève puis séché 2 ans (< 20 % d'humidité) chauffe deux fois mieux sans encrasser le conduit.",
         },
         {
           label:
             "Rabattre sévèrement tous les pommiers ET les cerisiers à −5 °C pour les rajeunir vite, puis brûler immédiatement les bûches fraîchement coupées",
           effects: { soil: -2, water: 0, bio: -4, harvest: -1 },
           lesson:
-            "Triple erreur (Ch. 16.3 & 26.2) : tailler en plein gel nécrose le cambium, les fruitiers à noyaux (cerisier) se taillent en vert en été contre la gommose, et le bois vert (> 40 % HR) goudronne le conduit avec un rendement désastreux.",
+            "Triple erreur (Ch. 16.3 & 26.2) : tailler en plein gel nécrose le cambium, les fruitiers à noyaux (cerisier) se taillent en vert en été contre la gommose, et le bois vert (> 40 % d'humidité) goudronne le conduit avec un rendement désastreux.",
         },
         {
           label:
@@ -667,7 +667,7 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
       choices: [
         {
           label:
-            "Ramasser les fruits véreux tombés + poser des bandes pièges en carton ondulé sur les troncs, traiter les recoins du poulailler (nettoyage thermique + terre de diatomée + perchoirs isolés) et sécher le foin à < 15 % HR avant stockage",
+            "Ramasser les fruits véreux tombés + poser des bandes pièges en carton ondulé sur les troncs, traiter les recoins du poulailler (nettoyage thermique + terre de diatomée + perchoirs isolés) et sécher le foin à < 15 % d'humidité avant stockage",
           effects: { soil: 5, water: 5, bio: 9, harvest: 7.5 },
           lesson:
             "Trois réflexes sanitaires décisifs (Ch. 16.5, 24.3 & 25.7) : les bandes pièges brisent le cycle du carpocapse, traquer les poux rouges dans leurs caches nocturnes sauve les poules de l'anémie, et un foin sec évite tout risque d'auto-combustion.",
@@ -736,7 +736,7 @@ function buildFarmTurns(climateKey, soilKey, seedRoll) {
             "Moissonner par temps sec (grain dur à l'ongle), battre/vanner et stocker en fûts hermétiques, lancer aussitôt le traitement AMM anti-Varroa post-récolte (thymol/bandes) et semer navets/radis d'automne",
           effects: { soil: 5, water: 4, bio: 10, harvest: 8.5 },
           lesson:
-            "Timing vital (Ch. 17.2 & 25.7) : traiter le Varroa dès août protège les abeilles d'hiver qui doivent vivre 6 mois, et un grain rentré bien sec (< 14 % HR) se garde plusieurs années sans moisir.",
+            "Timing vital (Ch. 17.2 & 25.7) : traiter le Varroa dès août protège les abeilles d'hiver qui doivent vivre 6 mois, et un grain rentré bien sec (< 14 % d'humidité) se garde plusieurs années sans moisir.",
         },
         {
           label:

@@ -115,11 +115,11 @@ if (host) {
   ];
 
   const MEMO = {
-    pommier: { label: "Pommier", season: "Hiver hors gel (janv.–mars) + léger en vert si trop vigoureux", organs: "Lambourdes, bourses, dards, brindilles couronnées", form: "Axe libre / Solaxe, gobelet ou espalier", thin: "Juin : 1–2 fruits / bouquet tous les 12–15 cm" },
-    poirier: { label: "Poirier", season: "Hiver hors gel (janv.–mars)", organs: "Lambourdes, bourses, dards, brindilles couronnées", form: "Axe libre, gobelet ou palmette/espalier", thin: "Juin : 1–2 poires / bouquet tous les 15 cm" },
+    pommier: { label: "Pommier", season: "Hiver hors gel (janvier–mars) + léger en vert si trop vigoureux", organs: "Lambourdes, bourses, dards, brindilles couronnées", form: "Axe libre / Solaxe, gobelet ou espalier", thin: "Juin : 1–2 fruits / bouquet tous les 12–15 cm" },
+    poirier: { label: "Poirier", season: "Hiver hors gel (janvier–mars)", organs: "Lambourdes, bourses, dards, brindilles couronnées", form: "Axe libre, gobelet ou palmette/espalier", thin: "Juin : 1–2 poires / bouquet tous les 15 cm" },
     pecher: { label: "Pêcher", season: "Fin d'hiver / bouton rose (mars–avril) + vert", organs: "Rameaux mixtes (triplets sur bois d'un an uniquement)", form: "Gobelet très aéré ou espalier abrité", thin: "Fin mai–juin : 1 pêche tous les 15–20 cm" },
-    cerisier: { label: "Cerisier", season: "Taille minimale — EN VERT après récolte (juin–juil.)", organs: "Bouquets de mai (intouchables !)", form: "Gobelet libre ou demi-tige", thin: "Aucun éclaircissage nécessaire" },
-    prunier: { label: "Prunier", season: "Taille minimale — EN VERT après récolte (juil.–août)", organs: "Bouquets de mai et courts rameaux", form: "Gobelet aéré ou demi-tige", thin: "Uniquement sur très gros pruniers japonais (8–10 cm)" },
+    cerisier: { label: "Cerisier", season: "Taille minimale — EN VERT après récolte (juin–juillet)", organs: "Bouquets de mai (intouchables !)", form: "Gobelet libre ou demi-tige", thin: "Aucun éclaircissage nécessaire" },
+    prunier: { label: "Prunier", season: "Taille minimale — EN VERT après récolte (juillet–août)", organs: "Bouquets de mai et courts rameaux", form: "Gobelet aéré ou demi-tige", thin: "Uniquement sur très gros pruniers japonais (8–10 cm)" },
     figuier: { label: "Figuier", season: "Après les fortes gelées (mars–avril), très légère", organs: "Pointe du bois N−1 (figues-fleurs) + bois de l'année (automne)", form: "Cépée ou gobelet bas", thin: "Aucun éclaircissage nécessaire" },
   };
 
@@ -169,7 +169,7 @@ if (host) {
           <div class="lab-actions-row" style="margin-top:0.75rem;">
             ${current < CASES.length - 1 ? `<button type="button" class="btn btn-primary" data-next="1">Cas suivant →</button>` : ""}
             ${allDone ? `<button type="button" class="btn btn-ghost" data-reset="1">Recommencer les 6 cas</button>` : ""}
-            <span class="lab-meta">Score : <strong>${sc} / ${CASES.length}</strong> (valide dès 4/6)</span>
+            <span class="lab-meta">Score : <strong>${sc} / ${CASES.length}</strong> (validé dès 4/6)</span>
           </div>
         </div>
       `;
@@ -208,11 +208,11 @@ if (host) {
           <p class="lab-kicker">Taille raisonnée • Chapitre 16.3</p>
           <h3>Atelier de taille : reconnaître les 6 organes &amp; choisir le bon geste</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : `${sc}/${CASES.length} réussis`}</span>
+        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : `${sc}/${CASES.length} réussi${sc > 1 ? "s" : ""}`}</span>
       </div>
       <div class="lab-tabs" style="margin-bottom:0.85rem;">
         <button type="button" class="btn ${mode === "trainer" ? "btn-primary" : "btn-ghost"}" data-mode="trainer">1. Entraînement 6 espèces (${sc}/6)</button>
-        <button type="button" class="btn ${mode === "memo" ? "btn-primary" : "btn-ghost"}" data-mode="memo">2. Mémo pépins vs noyaux</button>
+        <button type="button" class="btn ${mode === "memo" ? "btn-primary" : "btn-ghost"}" data-mode="memo">2. Mémo pépins / noyaux</button>
       </div>
       ${bodyHtml}
     `;

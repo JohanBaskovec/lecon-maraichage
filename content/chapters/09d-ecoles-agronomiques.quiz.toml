@@ -46,7 +46,7 @@ id = "ecoles-q4"
 kind = "boolean"
 prompt = "Vrai ou Faux : L'hydroponie en circuit fermé économise 70 à 90 % d'eau par rapport au plein champ, mais elle ne construit aucun sol vivant et reste entièrement vulnérable à une panne électrique ou d'approvisionnement en sels minéraux."
 answer = true
-explanation = "Vrai ! L'hydroponie brille sur le recyclage hydrique en milieu clos, mais elle dépend d'électricité continue, d'engrais minéraux solubles et d'infrastructures plastiques, sans séquestrer de carbone ni nourrir d'écosystème du sol (ce qui exclut d'ailleurs la certification bio européenne)."
+explanation = "Vrai ! L'hydroponie brille sur le recyclage hydrique en milieu clos, mais elle dépend d'une alimentation électrique continue, d'engrais minéraux solubles et d'infrastructures plastiques, sans séquestrer de carbone ni nourrir d'écosystème du sol (ce qui exclut d'ailleurs la certification bio européenne)."
 
 [[questions]]
 id = "ecoles-q5"

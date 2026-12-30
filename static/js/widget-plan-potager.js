@@ -124,7 +124,7 @@ function evaluateLayout(beds, weedStrategy) {
   if (!hasFlowers) {
     issues.push("Ajoutez une bordure basse de laitues, aromatiques et fleurs auxiliaires (au Sud).");
   } else if (beds[3] === "laitues-fleurs") {
-    bonuses.push("Bordure fleurie et aromatiques au Sud : idéal pour les pollinisateurs et syrphes.");
+    bonuses.push("Bordure fleurie et aromatiques au Sud : idéal pour les pollinisateurs et les syrphes.");
   }
 
   const weedObj = WEED_STRATEGIES.find((w) => w.id === weedStrategy) || WEED_STRATEGIES[0];
@@ -167,7 +167,7 @@ function mountPlanPotagerWidget() {
     const slotLabels = [
       { title: "Planche 1 — Tout au Nord", hint: "Idéal pour les cultures hautes (1,5–2 m)" },
       { title: "Planche 2 — Centre-Nord", hint: "Strate moyenne, bien ventilée" },
-      { title: "Planche 3 — Centre-Sud", hint: "Strate moyenne, éloignée des tomates si pommes de terre" },
+      { title: "Planche 3 — Centre-Sud", hint: "Strate moyenne, éloignée des tomates en cas de pommes de terre" },
       { title: "Planche 4 — Bordure Sud", hint: "Plein soleil rasant : légumes bas, aromatiques et fleurs" },
     ];
 
@@ -243,7 +243,7 @@ function mountPlanPotagerWidget() {
           <strong>${!res.blightConflict ? "✓ Séparées" : "✗ Risque mildiou"}</strong>
         </div>
         <div class="kpi-card ${res.weedOk ? "is-good" : "is-bad"}">
-          <span>Gestion chiendent</span>
+          <span>Gestion du chiendent</span>
           <strong>${res.weedOk ? "✓ Rhizomes entiers" : "✗ Repousse"}</strong>
         </div>
       </div>

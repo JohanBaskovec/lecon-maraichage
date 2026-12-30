@@ -35,8 +35,8 @@ if (host) {
     pecher: {
       label: "Pêcher / Abricotier",
       chilling: "400–800 h (0–7 °C)",
-      varieties: "Pêchers tolérants cloque : Avalon Pride, Bénédicte, Revita · Abricotiers : Bergeron, Polonais",
-      pollination: "Majoritairement autofertiles (un seul arbre fructifie), mais attention aux gelées tardives de printemps : privilégier floraisons tardives en vallée froide !",
+      varieties: "Pêchers tolérants à la cloque : Avalon Pride, Bénédicte, Revita · Abricotiers : Bergeron, Polonais",
+      pollination: "Majoritairement autofertiles (un seul arbre fructifie), mais attention aux gelées tardives de printemps : privilégier des floraisons tardives en vallée froide !",
       supportsTriploid: false,
     },
   };
@@ -243,7 +243,7 @@ if (host) {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
-      badge.textContent = done ? "✓ Atelier validé" : "Sélecteur verger";
+      badge.textContent = done ? "✓ Atelier validé" : "Sélecteur de verger";
     }
     const triWrap = host.querySelector("[data-tri-wrap]");
     if (triWrap) {
@@ -297,7 +297,7 @@ if (host) {
     <div class="lab-header">
       <div>
         <p class="lab-kicker">Botanique du verger • Chapitre 16.1</p>
-        <h3>Sélecteur porte-greffe &amp; pollinisation : marier espèce, sol et espace</h3>
+        <h3>Sélecteur de porte-greffe &amp; pollinisation : marier espèce, sol et espace</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>
     </div>

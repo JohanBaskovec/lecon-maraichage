@@ -8,12 +8,12 @@ image = "plomberie-raccords-surpresseur.webp"
 prompt = "Votre pompe de surpresseur se déclenche puis s'arrête toutes les deux secondes (« effet mitraillette ») dès qu'un robinet s'ouvre. Quelle est la cause la plus fréquente et comment la régler ?"
 options = [
   "Le tuyau d'aspiration est trop gros ; il faut réduire son diamètre à 10 mm",
-  "Le coussin d'air du ballon à vessie s'est dégonflé (ou la vessie est percée) : couper la pompe, vider le circuit à 0 bar robinet ouvert, puis regonfler la valve d'air à P_enclenchement − 0,2 bar",
+  "Le coussin d'air du ballon à vessie s'est dégonflé (ou la vessie est percée) : couper la pompe, vider le circuit à 0 bar robinet ouvert, puis regonfler la valve d'air à pression d'enclenchement − 0,2 bar",
   "Il faut gonfler la valve d'air à 6 bars pendant que la pompe tourne à pleine pression",
   "C'est un fonctionnement tout à fait normal qui prolonge la durée de vie du moteur"
 ]
 correct_index = 1
-explanation = "Sans coussin d'air correctement pré-gonflé, l'eau incompressible chute instantanément en pression et fait claquer la pompe des dizaines de fois par minute, risquant de griller le moteur. On règle toujours la pression d'air circuit vidé à 0 bar et hors tension, à P_enclenchement − 0,2 bar !"
+explanation = "Sans coussin d'air correctement pré-gonflé, l'eau incompressible chute instantanément en pression et fait claquer la pompe des dizaines de fois par minute, risquant de griller le moteur. On règle toujours la pression d'air circuit vidé à 0 bar et hors tension, à pression d'enclenchement − 0,2 bar !"
 
 [[questions]]
 id = "atel2-q2"

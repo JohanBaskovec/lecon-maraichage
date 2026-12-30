@@ -31,10 +31,10 @@ if (host) {
         "Vous cherchez de la carotte sauvage ou du cerfeuil des bois. Vous tombez sur une grande Apiacée de 1,5 m à feuilles très découpées, tige lisse (glabre) tachée de pourpre vers la base et odeur désagréable évoquant l'urine de souris.",
       options: [
         {
-          label: "Ne surtout pas toucher ni cueillir : ces critères correspondent à la Grande ciguë (Conium maculatum), plante mortelle riche en coniine — on ne cueille aucune Apiacée sans maîtrise botanique complète.",
+          label: "Ne surtout pas toucher ni cueillir : ces critères correspondent à la grande ciguë (Conium maculatum), plante mortelle riche en coniine — on ne cueille aucune Apiacée sans maîtrise botanique complète.",
           ok: true,
           feedback:
-            "Parfait ! Tige glabre maculée de pourpre + odeur d'urine de souris = Grande ciguë mortelle. De même, en bord de ruisseau/fossé humide, méfiez-vous de l'œnanthe safranée (œnanthotoxine foudroyante).",
+            "Parfait ! Tige glabre maculée de pourpre + odeur d'urine de souris = grande ciguë mortelle. De même, en bord de ruisseau/fossé humide, méfiez-vous de l'œnanthe safranée (œnanthotoxine foudroyante).",
         },
         {
           label: "Goûter un tout petit morceau de tige pour vérifier si ça a un goût de carotte ou de persil.",
@@ -71,7 +71,7 @@ if (host) {
         "Vous voulez ramasser de la consoude pour un baume externe ou de la bourrache pour le jardin. Vous trouvez une rosette de feuilles ovales, molles, très veloutées/cotonneuses au toucher (non râpeuses), à nervures finement gaufrées (réticulées) en dessous.",
       options: [
         {
-          label: "Ne pas cueillir : des feuilles molles veloutées à nervures réticulées non décurrentes évoquent la Digitale pourpre (Digitalis purpurea), plante mortelle contenant de la digitaline.",
+          label: "Ne pas cueillir : des feuilles molles veloutées à nervures réticulées non décurrentes évoquent la digitale pourpre (Digitalis purpurea), plante mortelle contenant de la digitaline.",
           ok: true,
           feedback:
             "Excellente vigilance ! Consoude et bourrache ont un toucher râpeux/hérissé (poils raides) et des feuilles décurrentes sur la tige pour la consoude. En cas de doute hors floraison, on s'abstient toujours face au risque de digitale !",
@@ -91,7 +91,7 @@ if (host) {
         "Lors d'une balade dans l'Est de la France, vous trouvez des mûres poussant à 30 cm du sol et une belle touffe de cresson sauvage dans un ruisseau traversant un pré à moutons.",
       options: [
         {
-          label: "Cuire à > 60–70 °C les mûres basses (en gelée/coulis) et le cresson sauvage (en soupe) afin de détruire respectivement les œufs d'échinococcose alvéolaire et les larves de douve du foie.",
+          label: "Cuire à plus de 60–70 °C les mûres basses (en gelée/coulis) et le cresson sauvage (en soupe) afin de détruire respectivement les œufs d'échinococcose alvéolaire et les larves de douve du foie.",
           ok: true,
           feedback:
             "Protocole sanitaire 100 % validé ! La cuisson > 60–70 °C détruit à la fois les œufs d'Echinococcus multilocularis (que le lavage et la congélation à −18 °C ne neutralisent pas !) et les métacercaires de la douve du foie (Fasciola hepatica).",

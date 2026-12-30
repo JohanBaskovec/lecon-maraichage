@@ -15,7 +15,7 @@ if (host) {
       label: "Tendre une bâche d'abri, un hauban ou un cordeau réglable",
       knot: "Nœud de tendeur (taut-line hitch)",
       category: "Boucle réglable bloquante",
-      why: "Coulisse librement à la main pour ajuster la tension (utile quand la corde détend à la pluie), puis se bloque automatiquement dès que la corde tire.",
+      why: "Coulisse librement à la main pour ajuster la tension (utile quand la corde se détend à la pluie), puis se bloque automatiquement dès que la corde tire.",
       mistake: "Oublier le deuxième tour interne : sans friction suffisante, le nœud glisse sous les rafales de vent.",
     },
     amarrer_piquet: {
@@ -186,7 +186,7 @@ if (host) {
         <div class="lab-checks-row" style="margin:0.75rem 0 1rem;">
           <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.94rem;cursor:pointer;">
             <input type="checkbox" data-c="useIron" ${state.useIron ? "checked" : ""} />
-            <span>Ajouter un nuanceur au sulfate de fer FeSO₄ (1–2 % max) en fin de bain</span>
+            <span>Ajouter un nuanceur au sulfate de fer FeSO₄ (1–2 % maximum) en fin de bain</span>
           </label>
         </div>
       `;
@@ -265,7 +265,7 @@ if (host) {
           alerts.push("Eau trop froide (< 45 °C) : la lanoline (suint) ne fond pas bien ; visez 50–60 °C.");
         } else if (state.waterTempC > 65) {
           verdict = "warn";
-          scalesState = "Écailles très ouvertes (risque feutrage)";
+          scalesState = "Écailles très ouvertes (risque de feutrage)";
           alerts.push("Eau trop chaude (> 65 °C) : la kératine gonfle et risque de feutrer au moindre mouvement ! Restez entre 50 et 60 °C.");
         }
         if (state.agitation === "forte") {
@@ -339,7 +339,7 @@ if (host) {
       }
       if (state.fiberType === "laine" && state.useIron) {
         verdict = "warn";
-        alerts.push(`Sulfate de fer FeSO₄ (${ironG} g max, soit ~1,5 %) : ne dépassez jamais 2 % sur laine, car le fer oxyde et rend la fibre sèche et cassante.`);
+        alerts.push(`Sulfate de fer FeSO₄ (${ironG} g maximum, soit ~1,5 %) : ne dépassez jamais 2 % sur laine, car le fer oxyde et rend la fibre sèche et cassante.`);
       }
       alerts.push(`Température maximale du bain de teinture : ${p.tempMaxC} °C (ne jamais faire bouillir la laine).`);
 
@@ -353,12 +353,12 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Plante tinctoriale sèche</span>
             <strong class="calc-kpi-val">~${plantG} g</strong>
-            <small>${state.useIron ? `+ ${ironG} g FeSO₄ max en nuanceur` : "Sans nuanceur fer"}</small>
+            <small>${state.useIron ? `+ ${ironG} g FeSO₄ maximum en nuanceur` : "Sans nuanceur au fer"}</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Teinte attendue</span>
             <strong class="calc-kpi-val">${escapeHtml(color)}</strong>
-            <small>Bain max ${p.tempMaxC} °C pour ${w} g de fibre</small>
+            <small>Bain maximal ${p.tempMaxC} °C pour ${w} g de fibre</small>
           </div>
         </div>
         <div class="lab-diagnosis ${verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
@@ -388,7 +388,7 @@ if (host) {
 
       <div class="lab-tabs" style="margin-bottom:0.85rem;">
         <button type="button" class="pill-btn is-active" data-tab="noeuds">1. Sélecteur de nœuds</button>
-        <button type="button" class="pill-btn" data-tab="laine">2. Laine : filer vs feutrer</button>
+        <button type="button" class="pill-btn" data-tab="laine">2. Laine : filer ou feutrer</button>
         <button type="button" class="pill-btn" data-tab="teinture">3. Doseur teinture &amp; alun</button>
       </div>
 

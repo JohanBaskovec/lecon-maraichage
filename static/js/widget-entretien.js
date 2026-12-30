@@ -131,7 +131,7 @@ const CASES = [
         label: "Le jeter au tas de compost potager",
         ok: false,
         feedback:
-          "Un chiffon imbibé d'huile de lin ne va jamais au compost (ni en tas humide) : faites-le polymériser bien à plat dehors sur une pierre ou du métal avant de le jeter, ou immergez-le en boîte métallique fermée remplie d'eau jusqu'à la déchèterie.",
+          "Un chiffon imbibé d'huile de lin ne va jamais au compost (ni en tas humide) : faites-le polymériser bien à plat dehors sur une pierre ou du métal avant de le jeter, ou immergez-le en boîte métallique fermée remplie d'eau jusqu'à la déchetterie.",
       },
     ],
   },

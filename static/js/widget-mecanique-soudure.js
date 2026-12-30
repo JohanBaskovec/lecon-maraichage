@@ -13,7 +13,7 @@ if (host) {
     pas_etincelle: {
       label: "Moteur 4T sans étincelle à la bougie",
       cause: "Coupe-circuit sur OFF, sécurité manque d'huile enclenchée, antiparasite débranché ou bougie claquée.",
-      fix: "Vérifiez le niveau d'huile carter (beaucoup de moteurs 4T coupent l'allumage si l'huile est trop basse !), contrôlez l'interrupteur ON/OFF et essayez une bougie neuve.",
+      fix: "Vérifiez le niveau d'huile du carter (beaucoup de moteurs 4T coupent l'allumage si l'huile est trop basse !), contrôlez l'interrupteur ON/OFF et essayez une bougie neuve.",
       prevent: "Contrôle visuel du niveau d'huile avant chaque grosse séance + vidange annuelle.",
     },
     fumee_noire: {
@@ -31,7 +31,7 @@ if (host) {
     moteur_2t_melange: {
       label: "Tronçonneuse / débroussailleuse 2T : quel carburant ?",
       cause: "Un 2T n'a pas de carter d'huile : l'essence pure le serre en moins de 2 minutes !",
-      fix: "Mélange strict à 2 % d'huile 2T synthèse (100 ml pour 5 L) consommé sous 30 jours, ou idéalement essence alkylate 2T prête à l'emploi (se conserve 3–5 ans, beaucoup moins toxique).",
+      fix: "Mélange strict à 2 % d'huile 2T de synthèse (100 mL pour 5 L) consommé sous 30 jours, ou idéalement essence alkylate 2T prête à l'emploi (se conserve 3–5 ans, beaucoup moins toxique).",
       prevent: "Deux jerricans de couleurs différentes étiquetés en gros caractères indélébiles.",
     },
   };
@@ -83,7 +83,7 @@ if (host) {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
-      badge.textContent = done ? "✓ Atelier validé" : "Atelier méca & MMA";
+      badge.textContent = done ? "✓ Atelier validé" : "Atelier mécanique & MMA";
     }
 
     host.querySelectorAll("[data-mode]").forEach((btn) => {
@@ -131,7 +131,7 @@ if (host) {
           <ul style="margin:0;padding-left:1.2rem;">
             ${isGalva ? `<li><strong>ALERTE FUMÉES TOXIQUES (fièvre des fondeurs) :</strong> ne soudez JAMAIS d'acier galvanisé en local clos ! Meulez le zinc sur 3 cm autour du joint, travaillez dehors vent dans le dos (ou aspiration + masque P3).</li>` : ""}
             <li><strong>Conseil technique :</strong> ${escapeHtml(m.note)}</li>
-            <li><strong>Sécurité obligatoire :</strong> cagoule auto DIN 9–13, gants cuir + vêtements 100 % coton (zéro synthétique !), périmètre feu dégagé 10 m, JAMAIS de soudure sur un fût ou réservoir fermé !</li>
+            <li><strong>Sécurité obligatoire :</strong> cagoule automatique DIN 9–13, gants en cuir + vêtements 100 % coton (zéro synthétique !), périmètre feu dégagé sur 10 m, JAMAIS de soudure sur un fût ou réservoir fermé !</li>
           </ul>
         </div>
       `;

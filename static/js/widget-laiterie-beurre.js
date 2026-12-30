@@ -196,7 +196,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Option Ghee (clarifié)</span>
             <strong class="calc-kpi-val">${gheeLabel}</strong>
-            <small>~99 % MG • garde hors frigo • fumée ~230–250 °C</small>
+            <small>~99 % MG • se garde hors réfrigérateur • fumée ~230–250 °C</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Option Fromage entier</span>

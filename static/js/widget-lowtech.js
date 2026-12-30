@@ -91,7 +91,7 @@ const CASES = [
         label: "Enterrer un grand fût alimentaire ou aménager un silo/caveau enterré à l'ombre côté Nord avec couvercle isolé (paille/liège) et grille anti-rongeurs",
         ok: true,
         feedback:
-          "Génie low-tech ! La terre profonde tamponne naturellement le gel et maintient 8–10 °C humide gratuitement tout l'hiver.",
+          "Génie low-tech ! La terre profonde tamponne naturellement le gel et maintient 8–10 °C et une bonne humidité gratuitement tout l'hiver.",
       },
       {
         label: "Entreposer toutes les racines en cagettes dans un grenier sec sous les tuiles",
@@ -115,7 +115,7 @@ mountCaseQuizWidget({
   minPassScore: 4,
   cases: CASES,
   passMessage: (score, total) =>
-    `${score}/${total} : vous savez bâtir des infrastructures durables, sobres et ergonomiques pour une fraction du prix pro !`,
+    `${score}/${total} : vous savez bâtir des infrastructures durables, sobres et ergonomiques pour une fraction du prix professionnel !`,
   failMessage: (score, total, min) =>
     `${score}/${total} — visez ${min}/${total} en révisant l'isolation des 6 faces, la sonde antigivre et la zone à 13 °C pour tomates/courges.`,
 });

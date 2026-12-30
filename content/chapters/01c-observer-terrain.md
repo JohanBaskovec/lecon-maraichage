@@ -21,7 +21,7 @@ Un **mur en pierre ou en brique exposé au sud** absorbe la chaleur du soleil to
 :::attention Les deux revers d'un mur plein sud
 Cette chaleur gratuite s'accompagne de deux points de vigilance :
 - **L'effet parapluie (*ombre pluviométrique*)** : le mur intercepte une grande partie des pluies poussées par le vent. La terre juste au pied d'un mur reste souvent **très sèche** et réclame un paillage épais ainsi que des arrosages plus attentifs.
-- **Les coups de chaud estivaux** : lors des canicules, la température contre la pierre en plein après-midi dépasse facilement **35 °C**, ce qui fait avorter les fleurs de tomates (coulure) et brûle les jeunes feuilles. Décaler la planche de 40 à 50 cm du mur ou poser un voile d'ombrage en juillet-août résout le problème.
+- **Les coups de chaud estivaux** : lors des canicules, la température contre la pierre en plein après-midi dépasse facilement **35 °C**, ce qui fait avorter les fleurs de tomates (coulure) et brûle les jeunes feuilles. Écarter la planche de 40 à 50 cm du mur ou poser un voile d'ombrage en juillet-août résout le problème.
 :::
 
 Essayez l'atelier ci-dessous pour visualiser comment la course du soleil et un obstacle (arbre, haie ou mur) créent des zones chaudes et des zones fraîches tout au long de la journée :
@@ -30,7 +30,7 @@ Essayez l'atelier ci-dessous pour visualiser comment la course du soleil et un o
 
 ## Connaître sa zone climatique et ses dates de gelées
 
-Avant même d'ouvrir votre premier sachet de graines, situez votre terrain dans son grand climat régional : la date de la **dernière gelée de printemps** (et de la première d'automne) fixe le vrai départ de votre saison pour les légumes frileux (tomate, courgette, courge, haricot, basilic, qui gèlent dès 0 °C), alors que les légumes **rustiques** (radis, petit pois, fève, épinard, laitue, carotte, oignon, chou) se sèment dès mars–avril sur sol ressuyé.
+Avant même d'ouvrir votre premier sachet de graines, situez votre terrain dans son grand climat régional. La date de la **dernière gelée de printemps** (et celle de la première d'automne) fixe le vrai départ de votre saison pour les légumes frileux (tomate, courgette, courge, haricot, basilic, qui gèlent dès 0 °C). À l'inverse, les légumes **rustiques** (radis, petit pois, fève, épinard, laitue, carotte, oignon, chou) se sèment dès mars–avril sur sol ressuyé.
 
 | Grande zone climatique | Dernières gelées habituelles | Repère pratique |
 | :--- | :--- | :--- |
@@ -47,7 +47,7 @@ Avant même d'ouvrir votre premier sachet de graines, situez votre terrain dans 
 
 Une application météo classique parle pour les promeneurs ; au potager, quatre détails physiques font toute la différence entre un semis réussi et une mauvaise surprise :
 
-1. **Température de l'air ≠ température du sol** : au printemps, l'air peut grimper à 20 °C dès avril alors que la terre à 10 cm de profondeur stagne encore à **9–11 °C** (inertie thermique de l'eau contenue dans le sol, soit 2 à 3 semaines de retard). Or c'est la **température de la terre** qui décide si vos haricots ou courges germent ou pourrissent ! Un simple **thermomètre de sol** (8–12 €) ou les repères naturels de votre quartier (*phénologie* : floraison du forsythia ≈ sols réchauffés vers 8–10 °C pour radis/pois/carottes ; début de floraison du lilas ≈ 10–12 °C pour les pommes de terre de saison ; fin du lilas / floraison du robinier ≈ 12–15 °C pour les premiers haricots) sont plus fiables qu'une date fixe.
+1. **Température de l'air ≠ température du sol** : au printemps, l'air peut grimper à 20 °C dès avril alors que la terre, à 10 cm de profondeur, stagne encore à **9–11 °C** en raison de l'inertie thermique de l'eau qu'elle contient (soit 2 à 3 semaines de retard). Or c'est la **température de la terre** qui décide si vos haricots ou vos courges germent ou pourrissent ! Un simple **thermomètre de sol** (8 à 12 €) ou les repères naturels de votre quartier (*phénologie*) sont bien plus fiables qu'une date fixe : la floraison du forsythia correspond à un sol réchauffé vers 8–10 °C (radis, pois, carottes), le début de floraison du lilas à 10–12 °C (pommes de terre de saison), et la fin du lilas ou la floraison du robinier à 12–15 °C (premiers haricots).
 2. **Le piège du « +2 °C annoncé » (gelée radiative au ras du sol)** : les stations météo mesurent la température **sous abri à 1,5 m du sol**. Par **nuit claire sans nuages et sans vent**, la surface de la terre rayonne sa chaleur vers le ciel et se refroidit de **2 à 4 °C de plus** que l'air à hauteur d'homme : un « +2 °C » sur votre téléphone au lever du jour signifie souvent **−1 à −2 °C sur vos jeunes feuilles** (gel blanc) ! À l'inverse, une nuit couverte et venteuse à +2 °C ne gèle presque jamais au sol.
 3. **Mesurer la vraie pluie au pluviomètre** : une « matinée pluvieuse » fine ne dépose parfois que **2 à 4 mm** — à peine de quoi mouiller les feuilles sans atteindre les racines. Un simple **pluviomètre gradué** planté au potager (5 €) donne la vérité immédiate : rappelez-vous que **1 mm de pluie = 1 litre d'eau par m²** ; il faut **10 à 15 mm** pour remplacer un vrai arrosage d'été !
 4. **Le duo vent sec + plein soleil** : un vent desséchant à 25 km/h double l'évaporation de surface et peut sécher un semis de carottes en 3 heures, même à 18 °C.
@@ -67,13 +67,13 @@ Voici un phénomène physique que presque tous les débutants ignorent : **l'air
 
 ## Le vent : pourquoi une haie vive bat toujours un mur plein
 
-Un vent régulier n'abîme pas seulement les tiges : il **assèche le sol et les feuilles** en permanence (en chassant la fine couche d'air humide qui protège les stomates, ce qui force la plante à transpirer beaucoup plus ou à fermer ses stomates et arrêter sa photosynthèse !).
+Un vent régulier n'abîme pas seulement les tiges : il **assèche le sol et les feuilles** en permanence en chassant la fine couche d'air humide qui protège les stomates, ce qui force la plante à transpirer davantage — ou à refermer ses stomates, mettant ainsi la photosynthèse à l'arrêt.
 
-Pourtant, bloquer le vent avec un mur plein ou une palissade étanche est une fausse bonne idée : l'air bloqué franchit l'obstacle en accélérant puis retombe **immédiatement derrière le mur en tourbillons violents** (zone courte et agitée de **2 à 5 fois la hauteur du mur**, où les rabattements cassent les plants avant que le vent ne retrouve vite toute sa vitesse).
+Pourtant, bloquer le vent avec un mur plein ou une palissade étanche est une fausse bonne idée : l'air bloqué franchit l'obstacle en accélérant puis retombe **immédiatement derrière le mur en tourbillons violents** sur une bande courte et agitée de **2 à 5 fois la hauteur du mur**, où les rabattements cassent les plants avant que le vent ne retrouve aussitôt toute sa vitesse.
 
 {{svg:haie-brise-vent}}
 
-Une **haie vive champêtre** (noisetier, aubépine, sureau, charme, petits fruits…) perméable à environ 50 % laisse filtrer une partie de l'air tout en brisant son énergie sans créer de remous. Résultat : une zone calme protégée sur **10 à 15 fois la hauteur de la haie** (environ 10 à 12× en pratique selon sa densité), moins d'arrosage en été, et un refuge précieux pour les oiseaux, coccinelles et pollinisateurs.
+Une **haie vive champêtre** (noisetier, aubépine, sureau, charme, petits fruits…) perméable à environ 50 % laisse filtrer une partie de l'air tout en brisant son énergie sans créer de remous. Résultat : une zone calme protégée sur **10 à 15 fois la hauteur de la haie** (environ 10 à 12 fois en pratique selon sa densité), moins d'arrosage en été, et un refuge précieux pour les oiseaux, coccinelles et pollinisateurs.
 
 ## Arbres, haies et concurrence racinaire : garder ses distances
 
@@ -94,16 +94,16 @@ Trois critères très concrets font la différence entre un potager abandonné e
 
 ### Qualité de l'eau d'arrosage : eau de pluie, robinet ou puits ?
 
-Pas de panique si vous n'avez encore qu'un robinet extérieur en Année 1 : **vos légumes pousseront très bien**, à condition de connaître trois nuances physiques simples :
+Pas de panique si vous n'avez encore qu'un robinet extérieur la première année : **vos légumes pousseront très bien**, à condition de connaître trois nuances physiques simples :
 
 - **L'eau de pluie (idéale)** : douce (non calcaire), à température ambiante dans une cuve ombragée et gratuite — parfaite pour les semis, les godets, les plantes acidophiles (myrtillier) et les cultures sensibles au calcaire (fraisier). **Précaution sanitaire indispensable contre le moustique tigre (*Aedes albopictus*)** : équipez toujours votre récupérateur d'un **collecteur filtrant sur la gouttière**, d'un **couvercle parfaitement étanche** et d'une **moustiquaire fine** sur l'arrivée d'eau comme sur le trop-plein, et videz régulièrement les soucoupes d'eau stagnante !
-- **L'eau du robinet (tout à fait utilisable)** : le **chlore libre** ajouté en réseau potable est très faiblement dosé et se dissipe vite au contact de l'air et de la matière organique du sol (les micro-organismes d'un sol vivant ne meurent pas à cause d'un arrosage au robinet !). Deux vraies précautions seulement : si votre eau est **très calcaire**, privilégiez l'eau de pluie pour les **bacs et godets** (où le calcaire s'accumule vite et remonte le pH) ; et en plein été, évitez le **choc thermique** d'une eau glacée à 10–12 °C directement sur les racines chaudes en remplissant un grand bac ou vos arrosoirs quelques heures à l'avance *(si votre réseau utilise des chloramines, moins volatiles que le chlore libre, cela reste sans danger pour le sol plein champ)*.
-- **L'eau de puits ou de forage** : très économique mais souvent **très froide (10–13 °C)** et parfois riche en fer ou en calcaire — faites-la toujours transiter par une cuve tampon au soleil/mi-ombre pour la tempérer avant d'arroser vos courgettes et tomates !
+- **L'eau du robinet (tout à fait utilisable)** : le **chlore libre** ajouté en réseau potable est très faiblement dosé et se dissipe vite au contact de l'air et de la matière organique du sol — les micro-organismes d'un sol vivant ne meurent pas d'un arrosage au robinet ! (Si votre réseau utilise des chloramines, moins volatiles que le chlore libre, cela reste également sans danger en pleine terre.) Deux précautions seulement : si votre eau est **très calcaire**, privilégiez l'eau de pluie pour les **bacs et godets**, où le calcaire s'accumule vite et fait grimper le pH ; en plein été, évitez le **choc thermique** d'une eau glacée à 10–12 °C directement sur les racines chaudes en remplissant un grand bac ou vos arrosoirs quelques heures à l'avance.
+- **L'eau de puits ou de forage** : très économique mais souvent **très froide (10–13 °C)** et parfois riche en fer ou en calcaire — faites-la toujours transiter par une cuve tampon au soleil ou à mi-ombre pour la tempérer avant d'arroser vos courgettes et tomates !
 
 :::attention Trois vérifications oubliées avant de planter le premier piquet
 - **Réseaux enterrés et assainissement** : vérifiez l'emplacement des conduites d'eau, gaines électriques et surtout d'une éventuelle **fosse septique et de son champ d'épandage** (ne cultivez jamais de légumes comestibles au-dessus d'un épandage d'assainissement individuel, pour des raisons sanitaires et pour ne pas endommager les drains).
-- **Historique du terrain** : ancien remblai de chantier, bord de route très fréquentée ou ancien bâti industriel → faites analyser les éléments traces métalliques avant de manger des légumes-racines et feuilles ([chapitre 1.3](/cours/chimie-vie-du-sol)).
-- **Logistique dès le Jour 1** : réservez un passage dégagé pour la **brouette** et un petit coin discret à **mi-ombre** pour votre futur composteur et le stockage de paille ou feuilles mortes.
+- **Historique du terrain** : sur un ancien remblai de chantier, en bord de route très fréquentée ou près d'un ancien bâti industriel, faites analyser les éléments traces métalliques avant de consommer des légumes-racines et des légumes-feuilles ([chapitre 1.3](/cours/chimie-vie-du-sol)).
+- **Logistique dès le Jour 1** : réservez un passage dégagé pour la **brouette** et un petit coin discret à **mi-ombre** pour votre futur composteur et le stockage de paille ou de feuilles mortes.
 :::
 
 {{schema:carte-observation-terrain}}
@@ -112,7 +112,7 @@ Pas de panique si vous n'avez encore qu'un robinet extérieur en Année 1 : **vo
 Choisissez une journée ensoleillée cette semaine et jetez un œil à votre terrain à **9 h, 13 h et 17 h**. Notez simplement sur une feuille :
 - Quelles zones reçoivent du soleil aux trois moments ? → Futur emplacement des légumes-fruits (tomates, courges, haricots).
 - Quelles zones ont 3 à 5 h de soleil ? → Idéal pour les salades, épinards et herbes aromatiques.
-- D'où vient le vent principal, où se trouvent les grands arbres/haies et où l'eau de pluie forme-t-elle des flaques après une grosse averse ?
+- D'où vient le vent principal, où se trouvent les grands arbres et haies, et où l'eau de pluie forme-t-elle des flaques après une grosse averse ?
 - Quelle est votre **zone climatique** (et votre altitude) pour calibrer vos dates de gelées dans le [Carnet](/carnet) ?
 :::
 

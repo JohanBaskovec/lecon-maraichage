@@ -256,7 +256,7 @@ if (host) {
       const openWoodG = Math.round((usefulKj / STOVES.feu_ouvert.eff) / 14.4);
       const savedPct = s.stove === "feu_ouvert" ? 0 : Math.round((1 - woodG / openWoodG) * 100);
       fuelAmountLabel = `~${woodG.toLocaleString("fr-FR")} g de bois sec`;
-      fuelSub = savedPct > 0 ? `Économie de ${savedPct} % vs feu ouvert (~${openWoodG} g)` : "Référence feu ouvert (pertes ~86 %)";
+      fuelSub = savedPct > 0 ? `Économie de ${savedPct} % par rapport au feu ouvert (~${openWoodG} g)` : "Référence feu ouvert (pertes ~86 %)";
     } else {
       // Ethanol 90° v/v (~86 % m/m, densité ~0,83 g/mL) : ~0,715 g d'éthanol pur/mL × 26,8 kJ/g ≈ 19,2 kJ/mL
       const ml = Math.round(inputKj / 19.2);
@@ -274,7 +274,7 @@ if (host) {
       verdict = "warn";
       alerts.push("ALERTE CODE FORESTIER : il est interdit d'allumer ou de porter du feu à moins de 200 m des bois, forêts, landes et garrigues (hors aménagements autorisés / arrêtés préfectoraux sécheresse).");
     } else {
-      alerts.push("Hors zone forestière (< 200 m interdit) : vérifiez les arrêtés préfectoraux, dégagez le sol jusqu'à la terre minérale et noyez les cendres à cœur avant départ.");
+      alerts.push("Hors zone forestière (< 200 m interdit) : vérifiez les arrêtés préfectoraux, dégagez le sol jusqu'à la terre minérale et noyez les cendres à cœur avant le départ.");
     }
 
     return { st, usefulKj: Math.round(usefulKj), fuelAmountLabel, fuelSub, alerts, verdict };

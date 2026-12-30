@@ -143,7 +143,7 @@
         <div class="starter-list-box" id="starter-list-box">
           <div class="bed-calc-head">
             <div>
-              <h3>Liste de courses de démarrage (auto-calculée)</h3>
+              <h3>Liste de courses de démarrage (calculée automatiquement)</h3>
               <p class="bed-calc-sub">Compost, paillis, filets/voiles P17 et sachets de graines calculés pour votre surface.</p>
             </div>
             <button type="button" class="btn btn-secondary btn-sm no-print" id="copy-starter-list-btn">Copier la liste</button>
@@ -163,7 +163,7 @@
           <p class="section-desc">Attribuez une famille botanique à chaque planche pour les 4 prochaines années : l'outil détecte automatiquement les répétitions de familles et conflits de rotation.</p>
         </div>
         <div class="plot-planner-actions no-print">
-          <button type="button" class="btn btn-secondary btn-sm" id="plot-autofill-btn">Auto-remplir rotation 4 ans</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="plot-autofill-btn">Pré-remplir la rotation 4 ans</button>
           <button type="button" class="btn btn-secondary btn-sm" id="plot-add-bed-btn">+ Planche</button>
           <button type="button" class="btn btn-secondary btn-sm" id="plot-rem-bed-btn">− Planche</button>
         </div>
@@ -260,10 +260,10 @@
     <section class="dash-section" id="seedbank-section" aria-labelledby="dash-seedbank-heading">
       <div class="dash-section-head">
         <div>
-          <h2 id="dash-seedbank-heading">Ma Grainothèque personnelle (lots &amp; faculté germinative)</h2>
+          <h2 id="dash-seedbank-heading">Ma grainothèque personnelle (lots &amp; faculté germinative)</h2>
           <p class="section-desc">Suivez vos sachets et graines maison : l'outil calcule l'expiration probable selon la longévité biologique de chaque espèce (Ch. 10.1 &amp; 15.5) et vous signale les lots à tester sur essuie-tout.</p>
         </div>
-        <button type="button" class="btn btn-secondary btn-sm no-print" id="export-seedbank-csv-btn">Exporter grainothèque (.csv)</button>
+        <button type="button" class="btn btn-secondary btn-sm no-print" id="export-seedbank-csv-btn">Exporter la grainothèque (.csv)</button>
       </div>
       <div class="garden-profile-card">
         <form id="seedbank-form" class="log-form-grid no-print">
@@ -287,15 +287,15 @@
             <input id="sb-variety" type="text" maxlength="120" placeholder="Ex. Cœur de Bœuf (récolte maison)" required>
           </div>
           <div class="field">
-            <label for="sb-year">Année récolte / achat</label>
+            <label for="sb-year">Année de récolte / d'achat</label>
             <input id="sb-year" type="number" min="2015" max="2035" value="2026" required>
           </div>
           <div class="field">
-            <label for="sb-germ">Test germination (%)</label>
+            <label for="sb-germ">Test de germination (%)</label>
             <input id="sb-germ" type="number" min="0" max="100" placeholder="ex. 85">
           </div>
           <div class="field log-note-field">
-            <label for="sb-notes">Notes (isolation, quantité, emplacement bocal)</label>
+            <label for="sb-notes">Notes (isolement, quantité, emplacement du bocal)</label>
             <input id="sb-notes" type="text" maxlength="200" placeholder="Ex. Bocal silice cave, ~40 graines, F4 en sélection">
           </div>
           <div class="log-submit-wrap">
@@ -317,10 +317,10 @@
     <section class="dash-section" id="orchard-section" aria-labelledby="dash-orchard-heading">
       <div class="dash-section-head">
         <div>
-          <h2 id="dash-orchard-heading">Mon Carnet de Verger (arbres, porte-greffes, tailles &amp; récoltes)</h2>
+          <h2 id="dash-orchard-heading">Mon carnet de verger (arbres, porte-greffes, tailles &amp; récoltes)</h2>
           <p class="section-desc">Archivez chaque arbre fruitier, agrume ou cep de vigne avec son porte-greffe (impossible à deviner 5 ans après la plantation !), sa date de taille et ses rendements.</p>
         </div>
-        <button type="button" class="btn btn-secondary btn-sm no-print" id="export-orchard-csv-btn">Exporter verger (.csv)</button>
+        <button type="button" class="btn btn-secondary btn-sm no-print" id="export-orchard-csv-btn">Exporter le verger (.csv)</button>
       </div>
       <div class="garden-profile-card">
         <form id="orchard-form" class="log-form-grid no-print">
@@ -348,7 +348,7 @@
             <input id="or-rootstock" type="text" maxlength="80" placeholder="Ex. MM106 · demi-tige">
           </div>
           <div class="field">
-            <label for="or-year">Année plantation</label>
+            <label for="or-year">Année de plantation</label>
             <input id="or-year" type="number" min="1950" max="2035" value="2026" required>
           </div>
           <div class="field log-note-field">
@@ -368,8 +368,8 @@
     <section class="dash-section" id="autonomy-section" aria-labelledby="dash-autonomy-heading">
       <div class="dash-section-head">
         <div>
-          <h2 id="dash-autonomy-heading">Tableau de bord « Mon Projet d'Autonomie »</h2>
-          <p class="section-desc">Évaluez de façon lucide et chiffrée votre niveau d'autonomie sur 6 piliers (légumes, fruits, eau, énergie/chaleur, basse-cour/ruches et réserves cellier) et identifiez vos 3 prochains leviers rentables.</p>
+          <h2 id="dash-autonomy-heading">Tableau de bord « Mon projet d'autonomie »</h2>
+          <p class="section-desc">Évaluez de façon lucide et chiffrée votre niveau d'autonomie sur 6 piliers (légumes, fruits, eau, énergie/chaleur, basse-cour/ruches et réserves du cellier) et identifiez vos 3 prochains leviers rentables.</p>
         </div>
       </div>
       <div class="garden-profile-card">
@@ -387,7 +387,7 @@
             <input id="au-trees" type="number" min="0" max="200" value="4">
           </div>
           <div class="field">
-            <label for="au-water-l">Stockage eau de pluie (Litres)</label>
+            <label for="au-water-l">Stockage d'eau de pluie (litres)</label>
             <input id="au-water-l" type="number" min="0" max="100000" step="250" value="1000">
           </div>
           <div class="field">
@@ -395,7 +395,7 @@
             <input id="au-wood" type="range" min="0" max="100" step="5" value="30">
           </div>
           <div class="field">
-            <label for="au-pantry">Réserves cellier &amp; conserves (semaines)</label>
+            <label for="au-pantry">Réserves de cellier &amp; conserves (semaines)</label>
             <input id="au-pantry" type="number" min="0" max="52" value="4">
           </div>
         </div>
@@ -407,8 +407,8 @@
     <section class="dash-section no-print" id="flashcards-section" aria-labelledby="dash-flashcards-heading">
       <div class="dash-section-head">
         <div>
-          <h2 id="dash-flashcards-heading">Flashcards d'Identification Visuelle (5 répertoires &amp; SOS)</h2>
-          <p class="section-desc">Entraînez votre œil sans texte sur les 325 planches naturalistes du cours — y compris le mode vital <strong>« ☠ Spécial Toxiques &amp; Mortels »</strong> (plantes mortelles + champignons mortels).</p>
+          <h2 id="dash-flashcards-heading">Flashcards d'identification visuelle (5 répertoires &amp; SOS)</h2>
+          <p class="section-desc">Entraînez votre œil sans texte sur les 325 planches naturalistes du cours — y compris le mode vital <strong>« ☠ Spécial toxiques &amp; mortels »</strong> (plantes mortelles + champignons mortels).</p>
         </div>
       </div>
       <div class="garden-profile-card" id="flashcards-mount"></div>
@@ -507,8 +507,8 @@
     <section class="dash-section no-print" aria-labelledby="dash-backup-heading">
       <div class="backup-bar" id="carnet-backup-bar">
         <div>
-          <h2 id="dash-backup-heading">Mode hors ligne &amp; Sauvegarde JSON</h2>
-          <p class="section-desc">Téléchargez les {{ published_count }} chapitres dans cet appareil pour consulter le cours sans réseau au jardin, ou exportez/importez votre carnet complet (y compris grainothèque, verger et projet d'autonomie).</p>
+          <h2 id="dash-backup-heading">Mode hors ligne &amp; sauvegarde JSON</h2>
+          <p class="section-desc">Téléchargez les {{ published_count }} chapitres sur cet appareil pour consulter le cours sans réseau au jardin, ou exportez/importez votre carnet complet (y compris grainothèque, verger et projet d'autonomie).</p>
         </div>
         <div class="backup-actions">
           <button type="button" class="btn btn-primary btn-sm" id="offline-download-btn">Mettre le cours hors ligne</button>

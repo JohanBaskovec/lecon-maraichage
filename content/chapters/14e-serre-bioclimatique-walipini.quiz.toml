@@ -44,7 +44,7 @@ explanation = "Le polycarbonate alvéolaire 16 mm offre un coefficient U de 2,0 
 [[questions]]
 id = "serrebio-q4"
 kind = "choice"
-prompt = "À volume égal, quelle masse thermique stocke environ DEUX FOIS plus d'énergie chaleur pour un même écart de température (≈ 1,16 kWh par m³ et par °C) ?"
+prompt = "À volume égal, quelle masse thermique stocke environ DEUX FOIS plus d'énergie thermique pour un même écart de température (≈ 1,16 kWh par m³ et par °C) ?"
 options = [
   "La pierre sèche ou le béton (≈ 0,58 kWh/m³·K)",
   "L'eau (fûts ou cuves sombres exposés au soleil d'hiver)",

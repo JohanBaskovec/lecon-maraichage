@@ -4,7 +4,7 @@ const host = document.querySelector('[data-widget="atelier-micropousses"]');
 
 if (host) {
   const MODES = {
-    tray1020: { label: "Plateau pro 1020 (50 × 25 cm)", unit: "plateau(x) 1020", scale: 1.0, isJar: false, subCost: 1.35 },
+    tray1020: { label: "Plateau professionnel 1020 (50 × 25 cm)", unit: "plateau(x) 1020", scale: 1.0, isJar: false, subCost: 1.35 },
     home: { label: "Barquette maison (20 × 15 cm)", unit: "barquette(s)", scale: 0.24, isJar: false, subCost: 0.35 },
     jar: { label: "Bocal germoir 750 mL (eau seule)", unit: "bocal(aux)", scale: 1.0, isJar: true, subCost: 0.05 },
   };
@@ -40,7 +40,7 @@ if (host) {
       yield1020: 440,
       yieldJar: 0,
       seedCostKg: 14,
-      notes: "Champion rendement & marge pro (goût noisette croquant). Lest de 3 kg indispensable pendant 4 j pour décoller les coques noires.",
+      notes: "Champion en rendement et marge professionnelle (goût noisette croquant). Lest de 3 kg indispensable pendant 4 jours pour décoller les coques noires.",
     },
     pois: {
       label: "Pois fourrager / mange-tout (vrilles)",
@@ -116,7 +116,7 @@ if (host) {
       yield1020: 190,
       yieldJar: 140,
       seedCostKg: 24,
-      notes: "Star incontournable du bocal germoir : rendement volumique énorme (×9), rinçage 2×/j et égouttage strict à 45°.",
+      notes: "Star incontournable du bocal germoir : rendement volumique énorme (×9), rinçage 2×/jour et égouttage strict à 45°.",
     },
     lentille: {
       label: "Lentille verte / corail",
@@ -132,7 +132,7 @@ if (host) {
       yield1020: 360,
       yieldJar: 190,
       seedCostKg: 8,
-      notes: "Ultra-économique et rapide en bocal (3–4 j dès que la radicule atteint 1–2 cm). À ne pas confondre avec les haricots Phaseolus toxiques crus !",
+      notes: "Ultra-économique et rapide en bocal (3–4 jours dès que la radicule atteint 1–2 cm). À ne pas confondre avec les haricots Phaseolus toxiques crus !",
     },
     fenugrec: {
       label: "Fenugrec",
@@ -182,7 +182,21 @@ if (host) {
     }
 
     const vCount = host.querySelector("[data-v-count]");
-    if (vCount) vCount.textContent = `${state.count} ${MODES[state.mode].unit}`;
+    if (vCount) {
+      const unitLabel =
+        state.mode === "tray1020"
+          ? state.count > 1
+            ? "plateaux 1020"
+            : "plateau 1020"
+          : state.mode === "home"
+            ? state.count > 1
+              ? "barquettes"
+              : "barquette"
+            : state.count > 1
+              ? "bocaux"
+              : "bocal";
+      vCount.textContent = `${state.count} ${unitLabel}`;
+    }
     const vPrice = host.querySelector("[data-v-price]");
     if (vPrice) {
       vPrice.textContent =
@@ -232,7 +246,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Trempage &amp; Obscurité</span>
           <strong class="calc-kpi-val">${soakH > 0 ? `${soakH} h` : "0 h (à sec)"}</strong>
-          <small>${m.isJar ? "Rinçage 2×/j + égouttage 45°" : `Obscurité lestée : J1 → J${blackout}`}</small>
+          <small>${m.isJar ? "Rinçage 2×/jour + égouttage 45°" : `Obscurité lestée : J1 → J${blackout}`}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Récolte attendue (J${harvestDay})</span>
@@ -250,8 +264,8 @@ if (host) {
         <p><strong>Repère technique (${escapeHtml(sp.label)}) :</strong> ${escapeHtml(sp.notes)}</p>
         <p style="margin-top:0.35rem;">${
           m.isJar
-            ? `<strong>Calendrier bocal :</strong> J0 trempage ${soakH} h à l'eau potable fraîche → J1 à J${harvestDay} rincer 2×/jour et égoutter à 45° sans eau stagnante → consommer entier (racine comprise) sous 2–4 j au frais.`
-            : `<strong>Calendrier plateau :</strong> ${soakH > 0 ? `J0 trempage ${soakH} h → ` : ""}J1–J${blackout} obscurité lestée (2–4 kg sur 2–3 cm de substrat) → J${blackout + 1}–J${harvestDay} lumière 14–16 h/j (DLI 6–12 mol/m²/j, arrosage par le bas) → coupe à sec 1 cm au-dessus du substrat à J${harvestDay}.`
+            ? `<strong>Calendrier bocal :</strong> J0 trempage ${soakH} h à l'eau potable fraîche → J1 à J${harvestDay} rincer 2×/jour et égoutter à 45° sans eau stagnante → consommer entier (racine comprise) sous 2–4 jours au frais.`
+            : `<strong>Calendrier plateau :</strong> ${soakH > 0 ? `J0 trempage ${soakH} h → ` : ""}J1–J${blackout} obscurité lestée (2–4 kg sur 2–3 cm de substrat) → J${blackout + 1}–J${harvestDay} lumière 14–16 h/jour (DLI 6–12 mol/m²/j, arrosage par le bas) → coupe à sec 1 cm au-dessus du substrat à J${harvestDay}.`
         }</p>
       </div>
     `;

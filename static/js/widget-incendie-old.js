@@ -7,7 +7,7 @@ if (host) {
     {
       id: "dtu_dist",
       group: "Fumisterie DTU 24.1",
-      label: "Conduit conforme DTU 24.1 (simple paroi ≥ 3×D min 37,5 cm, isolé ≥ 8 cm, +40 cm au-dessus du faîtage)",
+      label: "Conduit conforme DTU 24.1 (simple paroi ≥ 3×D, minimum 37,5 cm, isolé ≥ 8 cm, +40 cm au-dessus du faîtage)",
       critical: true,
       points: 18,
       fix: "Faire contrôler d'urgence l'écart au feu, la traversée de plancher ventilée (plaque coupe-feu + coquille A1/M0) et le dépassement de 40 cm au faîtage par un fumiste RGE Qualibois.",
@@ -47,10 +47,10 @@ if (host) {
     {
       id: "wood_dist",
       group: "Feux de forêt & OLD",
-      label: "Tas de bois bûches, gaz et haies résineuses (cyprès/thuyas) écartés à > 10 m des façades & gouttières vidées",
+      label: "Tas de bois bûches, gaz et haies résineuses (cyprès/thuyas) écartés à plus de 10 m des façades & gouttières vidées",
       critical: false,
       points: 12,
-      fix: "Déplacer tout tas de bois ou réserve de carburant à > 10 m des murs avant l'été et vider les aiguilles/feuilles sèches des gouttières.",
+      fix: "Déplacer tout tas de bois ou réserve de carburant à plus de 10 m des murs avant l'été et vider les aiguilles/feuilles sèches des gouttières.",
     },
     {
       id: "ppri_ready",

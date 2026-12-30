@@ -258,7 +258,7 @@ function initAnimalsDirectory() {
                   : ""
               }${
                 farmList.length
-                  ? `<div class="animal-rec-group"><span class="animal-rec-label">Élevages adaptés (${farmList.length}) :</span><div class="animal-rec-chips">${chipsHtml(farmList)}</div></div>`
+                  ? `<div class="animal-rec-group"><span class="animal-rec-label">${farmList.length > 1 ? "Élevages adaptés" : "Élevage adapté"} (${farmList.length}) :</span><div class="animal-rec-chips">${chipsHtml(farmList)}</div></div>`
                   : `<p class="animal-guide-note">Aucun élevage domestique requis pour cet objectif sur cette surface : la faune sauvage alliée suffit à elle seule !</p>`
               }`
         }

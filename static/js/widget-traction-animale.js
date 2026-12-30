@@ -28,7 +28,7 @@ if (host) {
     } else if (!s.wantsDailyCare) {
       recommendation = s.vegAreaM2 >= 10000 ? "Tracteur CTF / CUMA ou prestataire traction animale" : "Porte-outils + batterie (ou prestataire traction animale)";
       annualCost = s.vegAreaM2 >= 10000 ? 4800 : Math.max(1400, contractorCost);
-      notes.push("Sans envie durable d'assurer les soins 365 j/an, ne prenez jamais d'équidé : recourez plutôt à un prestataire local en traction animale.");
+      notes.push("Sans envie durable d'assurer les soins 365 jours/an, ne prenez jamais d'équidé : recourez plutôt à un prestataire local en traction animale.");
     } else if (s.pastureM2 < 8000) {
       verdict = "warn";
       recommendation = "Prestataire traction animale (prairie insuffisante pour détenir un équidé)";
@@ -89,12 +89,12 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Option la plus cohérente</span>
             <strong class="calc-kpi-val" style="font-size:1rem;">${escapeHtml(r.recommendation)}</strong>
-            <small>Basé sur surface, prairie et charge 365 j/an</small>
+            <small>Basé sur surface, prairie et charge 365 jours/an</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Coût annuel estimé</span>
             <strong class="calc-kpi-val">~${r.annualCost.toLocaleString("fr-FR")} € / an</strong>
-            <small>Foin, parage/maréchal, véto, assurance ou matériel</small>
+            <small>Foin, parage/maréchal, vétérinaire, assurance ou matériel</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Fumier pailleux produit</span>
@@ -122,7 +122,7 @@ if (host) {
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Comparateur traction • Chapitre 25.6</p>
-          <h3>Comparateur Traction animale vs Manuel / Batterie / Tracteur</h3>
+          <h3>Comparateur : traction animale, manuel, batterie ou tracteur</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>
@@ -149,7 +149,7 @@ if (host) {
       <div class="lab-checks-row" style="margin:0.75rem 0 1rem;">
         <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.94rem;cursor:pointer;">
           <input type="checkbox" data-c="wantsDailyCare" ${state.wantsDailyCare ? "checked" : ""} />
-          <span>Prêt à assurer soins, eau, foin et surveillance 365 j/an (avec relais vacances)</span>
+          <span>Prêt à assurer soins, eau, foin et surveillance 365 jours/an (avec relais vacances)</span>
         </label>
       </div>
 

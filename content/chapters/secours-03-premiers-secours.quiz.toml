@@ -9,7 +9,7 @@ prompt = "Lors d'une fabrication de savon à froid, une éclaboussure de lessive
 options = [
   "Verser aussitôt du vinaigre blanc pur sur la peau pour « neutraliser » chimiquement la soude",
   "Essuyer rapidement au chiffon sec puis appliquer de l'huile d'olive ou du beurre",
-  "Rincer immédiatement et abondamment sous l'eau courante pendant au moins 20 à 30 minutes (en ôtant les vêtements imbibés sous l'eau) et appeler le 15 / 112 si étendu ou projection oculaire — JAMAIS de vinaigre !",
+  "Rincer immédiatement et abondamment sous l'eau courante pendant au moins 20 à 30 minutes (en ôtant les vêtements imbibés sous l'eau) et appeler le 15 / 112 si étendu ou projection oculaire — JAMAIS de vinaigre",
   "Attendre 10 minutes pour voir si la peau rougit avant de rincer"
 ]
 correct_index = 2

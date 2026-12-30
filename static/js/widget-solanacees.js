@@ -3,9 +3,9 @@ import { mountCaseQuizWidget } from "./widget-common.js";
 const CASES = [
   {
     id: "sola-1",
-    title: "1er mars : semis de poivrons et d'aubergines à 19 °C",
+    title: "1ᵉʳ mars : semis de poivrons et d'aubergines à 19 °C",
     scene:
-      "Deux semaines après le semis sur le rebord de fenêtre à 19 °C, vos tomates ont toutes levé en 7 jours, mais pas un seul poivron ni aubergine ne pointe.",
+      "Deux semaines après le semis sur le rebord de fenêtre à 19 °C, vos tomates ont toutes levé en 7 jours, mais aucun poivron ni aucune aubergine ne pointe.",
     options: [
       {
         label: "Monter le substrat à 25–28 °C constants (tapis chauffant ou dessus de box/chaudière) jusqu'à la levée, puis passer immédiatement au frais lumineux (18–20 °C)",
@@ -31,7 +31,7 @@ const CASES = [
         label: "Je maintiens impérativement le point de greffe à 4–5 cm AU-DESSUS du sol et je conduis le pied sur 2 tiges espacées à 65 cm",
         ok: true,
         feedback:
-          "Geste pro ! Enterrer la greffe ferait raciner le greffon sensible au-dessus du porte-greffe, et la conduite en Y valorise la puissance racinaire sans excès de feuillage.",
+          "Geste d'expert ! Enterrer la greffe ferait raciner le greffon sensible au-dessus du porte-greffe, et la conduite en Y valorise la puissance racinaire sans excès de feuillage.",
       },
       {
         label: "J'enterre la tige 10 cm au-dessus du point de greffe comme une tomate normale",
@@ -51,7 +51,7 @@ const CASES = [
         label: "Je pince (étête) la tige principale deux feuilles au-dessus du dernier bouquet déjà noué pour concentrer les sucres avant octobre",
         ok: true,
         feedback:
-          "Parfait ! Les fleurs fin août n'auront pas assez de chaleur automnale pour mûrir ; étêter accélère le mûrissement et la teneur en sucre des derniers bouquets.",
+          "Parfait ! Les fleurs de fin août n'auront pas assez de chaleur automnale pour mûrir ; étêter accélère le mûrissement et la teneur en sucre des derniers bouquets.",
       },
       {
         label: "Je coupe toutes les feuilles du bas jusqu'au sommet et je laisse la tête pousser jusqu'à 3 m",
@@ -63,7 +63,7 @@ const CASES = [
   },
   {
     id: "sola-4",
-    title: "Pré-germination des pommes de terre en mars",
+    title: "Prégermination des pommes de terre en mars",
     scene:
       "Vous préparez vos plants bio 5 semaines avant la plantation pour gagner en précocité face au mildiou d'été.",
     options: [
@@ -107,13 +107,13 @@ mountCaseQuizWidget({
   widgetId: "atelier-solanacees",
   exerciseId: "atelier-solanacees",
   kicker: "Atelier Solanacées • Chapitre 13.1",
-  heading: "5 décisions pro sur tomates, poivrons, aubergines & pommes de terre",
-  tablistLabel: "Choisir une décision Solanacées",
+  heading: "5 décisions clés sur tomates, poivrons, aubergines & pommes de terre",
+  tablistLabel: "Choisir une décision sur les Solanacées",
   tabPrefix: "Cas",
   nextLabel: "Cas suivant →",
   resetLabel: "Recommencer les 5 cas",
   minPassScore: 4,
   passMessage: (s, t) => `Bravo (${s}/${t}) ! Vous pilotez vos Solanacées comme un maraîcher aguerri.`,
-  failMessage: (s, t, m) => `${s}/${t} — revoyez thermique, greffage et pré-germination pour atteindre ${m}/${t}.`,
+  failMessage: (s, t, m) => `${s}/${t} — revoyez la thermique, le greffage et la prégermination pour atteindre ${m}/${t}.`,
   cases: CASES,
 });

@@ -86,18 +86,18 @@ function simulateWeek(mulch, water, time) {
       "Combinaison championne ! Sous 8 cm de paillis, l'arrosage copieux au pied le matin garde la terre fraîche (22 °C), pousse les racines en profondeur, économise l'eau (16 L/m² seulement) et laisse le feuillage parfaitement sec contre le mildiou et l'alternariose.";
   } else if (time === "soir" && water === "profond" && mulch === "epais") {
     summary =
-      "Presque parfait ! Le paillis de 8 cm et l'arrosage copieux au pied sont idéaux, mais arroser à 21 h entretient une humidité nocturne qui favorise les limaces et les maladies cryptogamiques (mildiou — un oomycète — et alternariose). Passez au matin tôt (7 h) !";
+      "Presque parfait ! Le paillis de 8 cm et l'arrosage copieux au pied sont idéaux, mais arroser à 21 h entretient une humidité nocturne qui favorise les limaces et les maladies cryptogamiques (mildiou — un oomycète — et alternariose). Arrosez tôt le matin (7 h) !";
   } else if (mildewLevel !== "ok") {
     summary =
-      "Alerte maladies & limaces : mouiller les feuilles favorise les spores aéroportées du mildiou, tandis que les éclaboussures de sol nu projettent alternariose et septoriose et que l'humidité du soir attire les limaces. Préférez le matin tôt, au pied sur sol paillé !";
+      "Alerte maladies & limaces : mouiller les feuilles favorise les spores aéroportées du mildiou, tandis que les éclaboussures de sol nu projettent alternariose et septoriose et que l'humidité du soir attire les limaces. Préférez tôt le matin, au pied sur sol paillé !";
   } else if (mulch !== "epais") {
     summary =
       "Votre sol chauffe trop et s'évapore vite ! Posez un vrai tapis de 8 cm de foin ou de paille pour protéger la réserve d'eau et les racines.";
   } else if (time === "midi") {
     summary =
       water === "profond" && mulch === "epais"
-        ? "Sous 8 cm de paillis au pied, la perte immédiate reste bien moindre qu'en aspersion sur sol nu (jusqu'à 40 %), mais arroser le matin tôt (7 h) reste optimal pour limiter l'évaporation et hydrater la plante avant les heures chaudes !"
-        : "Arroser à 14 h en plein soleil (surtout sur sol nu ou en pluie fine) évapore jusqu'à 40 % de votre eau avant même qu'elle n'atteigne les racines. Essayez le matin tôt !";
+        ? "Sous 8 cm de paillis au pied, la perte immédiate reste bien moindre qu'en aspersion sur sol nu (jusqu'à 40 %), mais arroser tôt le matin (7 h) reste optimal pour limiter l'évaporation et hydrater la plante avant les heures chaudes !"
+        : "Arroser à 14 h en plein soleil (surtout sur sol nu ou en pluie fine) évapore jusqu'à 40 % de votre eau avant même qu'elle n'atteigne les racines. Essayez tôt le matin !";
   } else {
     summary =
       "Les petits arrosages quotidiens consomment davantage d'eau tout en gardant les racines prisonnières des premiers centimètres. Espacez et versez copieusement au pied pour les faire plonger !";
@@ -203,7 +203,7 @@ function mountArrosageWidget() {
 
       <p class="lab-intro">
         <strong>Objectif :</strong> après 7 jours de soleil d'été, obtenez une humidité du sol <strong>≥ 65 %</strong>,
-        une température <strong>≤ 25 °C</strong>, des racines profondes (<strong>≥ 18 cm</strong>), un risque mildiou <strong>faible</strong>, une consommation <strong>≤ 20 L/m²</strong> et un arrosage au <strong>matin tôt</strong>.
+        une température <strong>≤ 25 °C</strong>, des racines profondes (<strong>≥ 18 cm</strong>), un risque mildiou <strong>faible</strong>, une consommation <strong>≤ 20 L/m²</strong> et un arrosage <strong>tôt le matin</strong>.
       </p>
 
       <div class="water-sim-grid">
@@ -252,7 +252,7 @@ function mountArrosageWidget() {
 
       <div class="kpi-strip">
         <div class="kpi-card ${res.soilTemp <= 25 ? "is-good" : "is-bad"}">
-          <span>Temp. du sol</span>
+          <span>Température du sol</span>
           <strong>${res.soilTemp} °C</strong>
         </div>
         <div class="kpi-card ${res.moisture >= 65 ? "is-good" : "is-bad"}">
@@ -269,7 +269,7 @@ function mountArrosageWidget() {
         </div>
         <div class="kpi-card ${time === "matin" ? "is-good" : "is-bad"}">
           <span>Horaire</span>
-          <strong>${time === "matin" ? "Matin tôt" : time === "midi" ? "14 h (évap.)" : "21 h (humide)"}</strong>
+          <strong>${time === "matin" ? "Tôt le matin" : time === "midi" ? "14 h (évaporation)" : "21 h (humide)"}</strong>
         </div>
       </div>
 

@@ -9,7 +9,7 @@ if (host) {
       pci: 2150,
       durClass: "Classe 4 naturelle (25–40 ans en terre)",
       yieldFactor: 1.05,
-      brfNote: "Très riche mais épines : idéal surtout en piquets imputrescibles et bois de feu très dense.",
+      brfNote: "Très calorifique mais épineux : idéal surtout en piquets imputrescibles et bois de feu très dense.",
       trogneOk: true,
     },
     chataignier: {
@@ -122,7 +122,7 @@ if (host) {
     }
 
     notes.push(`Piège du cubage : ${annualSteres.toFixed(1).replace(".", ",")} stères recoupés en ${state.logLen} cm occupent exactement ${apparentM3.toFixed(2).replace(".", ",")} m³ apparents rangés (facteur × ${lf.factor.toFixed(2).replace(".", ",")}), car des bûches plus courtes laissent moins de vides entre elles.`);
-    notes.push(`Durabilité piquets en terre : ${sp.durClass}. ${sp.brfNote}`);
+    notes.push(`Durabilité des piquets en terre : ${sp.durClass}. ${sp.brfNote}`);
 
     return { annualSteres, apparentM3, annualBrfM3, kwhPerYear, notes, warn: state.mode === "trognes" && !sp.trogneOk };
   }
@@ -165,7 +165,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">BRF valorisable / an</span>
             <strong class="calc-kpi-val">≈ ${r.annualBrfM3.toFixed(1).replace(".", ",")} m³</strong>
-            <small>Rameaux &lt; 7 cm (paillis ~${Math.round(r.annualBrfM3 * 25)} m² sur 4 cm)</small>
+            <small>Rameaux &lt; 7 cm (paillis pour ~${Math.round(r.annualBrfM3 * 25)} m² sur 4 cm)</small>
           </div>
         </div>
         <div class="lab-diagnosis ${r.warn ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
@@ -189,7 +189,7 @@ if (host) {
     <div class="lab-header">
       <div>
         <p class="lab-kicker">Sylviculture &amp; cubage • Chapitre 24.1</p>
-        <h3>Planificateur petit bois / trognes &amp; convertisseur stère → m³ apparent</h3>
+        <h3>Planificateur de petit bois / trognes &amp; convertisseur stère → m³ apparent</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>
     </div>

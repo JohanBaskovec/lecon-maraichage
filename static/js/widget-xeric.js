@@ -11,7 +11,7 @@ const CASES = [
         label: "Tendre une ombrière blanche/verte 35 % à 2 m de haut, vérifier les 12 cm de paille claire au sol et pulvériser un fin film d'argile kaolin calciné le matin (masque FFP2 à la pesée de la poudre)",
         ok: true,
         feedback:
-          "Réflexe pro ! L'ombrière abaisse la température foliaire de 5–6 °C (relançant la pollinisation) et le kaolin calciné réfléchit UV, lumière excédentaire et proche infrarouge pour protéger les fruits sans bloquer la photosynthèse.",
+          "Réflexe d'expert ! L'ombrière abaisse la température foliaire de 5–6 °C (relançant la pollinisation) et le kaolin calciné réfléchit UV, lumière excédentaire et proche infrarouge pour protéger les fruits sans bloquer la photosynthèse.",
       },
       {
         label: "Effeuiller totalement les pieds de tomates pour les « aérer » et arroser les feuilles à 15 h en plein soleil",
@@ -43,7 +43,7 @@ const CASES = [
   },
   {
     id: "xer-3",
-    title: "Sevrer vos tomates et courges en dry-farming sur sol profond argilo-limoneux",
+    title: "Sevrer vos tomates et courges en culture sans arrosage (dry-farming) sur sol profond argilo-limoneux",
     scene:
       "Votre sol profond de 90 cm a reçu 550 mm de pluie cet hiver. Vous venez de planter vos tomates fin avril.",
     options: [
@@ -54,7 +54,7 @@ const CASES = [
           "Parfait ! Les racines colonisent alors jusqu'à 1 m de profondeur, accédant à la réserve hivernale et produisant des tomates d'un goût exceptionnel.",
       },
       {
-        label: "Arroser 1 L chaque soir tout le mois de mai puis arrêter brutalement le 1er juillet",
+        label: "Arroser 1 L chaque soir tout le mois de mai puis arrêter brutalement le 1ᵉʳ juillet",
         ok: false,
         feedback:
           "Des petits arrosages quotidiens gardent toutes les racines dans les 10 premiers centimètres : au premier arrêt en juillet, les pieds flétrissent immédiatement !",
@@ -77,7 +77,7 @@ const CASES = [
         label: "Ressemer de l'épinard géant d'hiver et de la mâche en plein soleil sans ombrage",
         ok: false,
         feedback:
-          "Au-dessus de 25 °C, les graines d'épinard et de mâche entrent en thermo-dormance et refusent tout simplement de germer !",
+          "Au-dessus de 25 °C, les graines d'épinard et de mâche entrent en thermodormance et refusent tout simplement de germer !",
       },
     ],
   },
@@ -108,14 +108,14 @@ mountCaseQuizWidget({
   exerciseId: "atelier-xeric",
   kicker: "Atelier climat chaud & sec • Chapitre 18.2",
   heading: "Concevoir un potager résilient sous canicule et sécheresse",
-  tablistLabel: "Choisir un scénario climat sec",
+  tablistLabel: "Choisir un scénario en climat sec",
   tabPrefix: "Cas",
   nextLabel: "Cas suivant →",
   resetLabel: "Recommencer les 5 cas",
   minPassScore: 4,
   cases: CASES,
   passMessage: (score, total) =>
-    `${score}/${total} : vous maîtrisez l'hydrologie de sol, le dry-farming et les parades anti-canicule !`,
+    `${score}/${total} : vous maîtrisez l'hydrologie du sol, la culture sans arrosage (dry-farming) et les parades anti-canicule !`,
   failMessage: (score, total, min) =>
     `${score}/${total} — visez ${min}/${total} en révisant l'albédo du paillis clair, le sevrage racinaire profond et le rôle des haies semi-perméables.`,
 });

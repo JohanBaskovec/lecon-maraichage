@@ -45,7 +45,7 @@ explanation = "Plus de 85 % des plantes terrestres forment des mycorhizes, mais 
 [[questions]]
 kind = "boolean"
 id = "chimie-q4"
-prompt = "Vrai ou faux : faire tremper ses laitues et fraises crues dans de l'eau avec un peu de vinaigre blanc détruit efficacement les œufs d'échinocoque et les oocystes de toxoplasmose."
+prompt = "Vrai ou Faux : Faire tremper ses laitues et fraises crues dans de l'eau avec un peu de vinaigre blanc détruit efficacement les œufs d'échinocoque et les oocystes de toxoplasmose."
 answer = false
 explanation = "Faux ! Le vinaigre blanc dilué ne détruit ni les œufs d'échinocoque ni les oocystes de Toxoplasma. Le geste qui protège vraiment pour les légumes crus est un frottement mécanique soigneux suivi de plusieurs rinçages abondants à l'eau courante (seule la cuisson > 60–70 °C les inactive)."
 

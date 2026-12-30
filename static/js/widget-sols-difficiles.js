@@ -8,7 +8,7 @@ const CASES = [
       "L'eau stagne en flaques après chaque pluie et la terre sèche en croûte dure comme du ciment. Vous démarrez en automne.",
     options: [
       {
-        label: "Planches permanentes 80 cm (zéro piétinement), grelinette douce sur sol ressuyé, 3–4 cm de compost mûr + couvert radis fourrager/féverole, puis pionnières (courges, pommes de terre, haricots)",
+        label: "Planches permanentes de 80 cm (zéro piétinement), grelinette douce sur sol ressuyé, 3–4 cm de compost mûr + couvert de radis fourrager/féverole, puis cultures pionnières (courges, pommes de terre, haricots)",
         ok: true,
         feedback:
           "Plan 24 mois parfait ! En 2 saisons, les racines pivotantes, les vers et l'humus reconstruisent un horizon vivant sans acheter 20 tonnes de terre.",
@@ -37,7 +37,7 @@ const CASES = [
         label: "Épandre de la cendre de bois et verser du vinaigre blanc chaque semaine",
         ok: false,
         feedback:
-          "La cendre est ultra-alcaline (aggrave la chlorose !) et le vinaigre est neutralisé en 48 h par le pouvoir tampon du calcaire.",
+          "La cendre est ultra-alcaline (elle aggrave la chlorose !) et le vinaigre est neutralisé en 48 h par le pouvoir tampon du calcaire.",
       },
     ],
   },
@@ -68,7 +68,7 @@ const CASES = [
       "Votre terrain est lumineux le matin mais passe à l'ombre d'un immeuble dès 12 h 30. Que cultiver pour récolter abondamment ?",
     options: [
       {
-        label: "Miser sur feuilles, racines courtes et petits fruits de sous-bois (laitues, épinards, mâche, blettes, kale, radis, persil, groseilliers) + paillis clair réfléchissant",
+        label: "Miser sur les feuilles, racines courtes et petits fruits de sous-bois (laitues, épinards, mâche, blettes, kale, radis, persil, groseilliers) + paillis clair réfléchissant",
         ok: true,
         feedback:
           "Stratégie 100 % réaliste ! Ces cultures excellent à 3–4 h de soleil direct et les salades y résistent même mieux à la chaleur estivale.",
@@ -96,6 +96,6 @@ mountCaseQuizWidget({
   passMessage: (score, total) =>
     `Solide (${score}/${total}) ! Aucun remblai, pH extrême ou cour ombragée ne vous arrêtera.`,
   failMessage: (score, total, min) =>
-    `${score}/${total} — relisez les seuils de pH, remblai et mi-ombre pour atteindre ${min}/${total}.`,
+    `${score}/${total} — relisez les protocoles pour pH extrêmes, remblais et mi-ombre pour atteindre ${min}/${total}.`,
   cases: CASES,
 });

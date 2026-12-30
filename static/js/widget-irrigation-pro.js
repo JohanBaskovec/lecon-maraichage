@@ -17,8 +17,8 @@ if (host) {
   let done = isExerciseCompletedLocal("atelier-irrigation-pro");
 
   const MODES = {
-    ttape20: { label: "Gaine T-Tape 20 cm (5 L/h/m · 0,55–0,8 bar)", lhPerM: 5.0, isSprinkler: false, pressure: "0,55 à 0,8 bar (max 1,0 bar, régulateur obligatoire)" },
-    ttape30: { label: "Gaine T-Tape 30 cm (3,3 L/h/m · 0,55–0,8 bar)", lhPerM: 3.3, isSprinkler: false, pressure: "0,55 à 0,8 bar (max 1,0 bar, régulateur obligatoire)" },
+    ttape20: { label: "Gaine T-Tape 20 cm (5 L/h/m · 0,55–0,8 bar)", lhPerM: 5.0, isSprinkler: false, pressure: "0,55 à 0,8 bar (maximum 1,0 bar, régulateur obligatoire)" },
+    ttape30: { label: "Gaine T-Tape 30 cm (3,3 L/h/m · 0,55–0,8 bar)", lhPerM: 3.3, isSprinkler: false, pressure: "0,55 à 0,8 bar (maximum 1,0 bar, régulateur obligatoire)" },
     microasp: { label: "Micro-asperseurs semis (12 mm/h · 2–2,5 bars)", mmPerH: 12.0, isSprinkler: true, pressure: "2,0 à 2,5 bars (sans réducteur 1 bar)" },
   };
 
@@ -79,7 +79,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Durée d'ouverture de la vanne</span>
             <strong class="calc-kpi-val">${r.minutes} min</strong>
-            <small>Dose brute ${String(r.targetMm).replace(".", ",")} mm (eff. ${effPct} % · ${r.totalLiters.toLocaleString("fr-FR")} L)</small>
+            <small>Dose brute ${String(r.targetMm).replace(".", ",")} mm (efficience ${effPct} % · ${r.totalLiters.toLocaleString("fr-FR")} L)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Pluviométrie du réseau</span>
@@ -93,7 +93,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Débit instantané appelé</span>
             <strong class="calc-kpi-val ${r.flowOk ? "" : "is-danger"}">${r.zoneFlowLh.toLocaleString("fr-FR")} L/h</strong>
-            <small>Capacité utile : ${r.usableFlow.toLocaleString("fr-FR")} L/h (${r.flowOk ? "OK" : "Surcharge !"})</small>
+            <small>Capacité utile : ${r.usableFlow.toLocaleString("fr-FR")} L/h (${r.flowOk ? "conforme" : "Surcharge !"})</small>
           </div>
         </div>
 

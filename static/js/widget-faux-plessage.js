@@ -8,14 +8,14 @@ if (host) {
       label: "Foin nutritif pour bétail (chevaux, moutons, chèvres)",
       window: "Fin mai – mi-juin (stade épiaison / début floraison)",
       yieldKgM2: 0.45,
-      blade: "Lame herbe 65–75 cm, battue finement à l'enclumette",
+      blade: "Lame à herbe 65–75 cm, battue finement à l'enclumette",
       note: "Faucher dès l'aube à la rosée : la plante gorgée de sève se coupe sans effort. Faner 3 à 4 jours secs en retournant délicatement sans briser les feuilles de trèfle (les plus riches en protéines !).",
     },
     paillis: {
       label: "Paillis gratuit pour le potager (foin / herbe longue)",
       window: "Fin mai (avant graines mûres) OU coupe d'automne",
       yieldKgM2: 0.5,
-      blade: "Lame polyvalente 60–65 cm, affilée à la pierre humide tous les 10–15 min",
+      blade: "Lame polyvalente 60–65 cm, affilée à la pierre humide toutes les 10–15 min",
       note: "Contrairement à la débroussailleuse qui hache en bouillie, la faux dépose de longs brins propres qui forment un matelas aéré parfait pour étouffer les adventices sur les planches.",
     },
     biodiversite: {
@@ -112,7 +112,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Temps à la faux (à la rosée)</span>
             <strong class="calc-kpi-val">≈ ${r.mowHours.toFixed(1).replace(".", ",")} h</strong>
-            <small>≈ ${r.dryHayKg} kg de foin/paillis sec (0 L essence)</small>
+            <small>≈ ${r.dryHayKg} kg de foin/paillis sec (0 L d'essence)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Sécurité stockage du foin</span>

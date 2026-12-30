@@ -15,7 +15,7 @@ if (host) {
       dryRatio: null,
       dryTemp: "Conditionnement eau fraîche 4–12 h",
       vaseOrDry: "Tenue en vase : 8–12 jours (zéro feuille immergée)",
-      usage: "Bouquets frais d'été & d'automne (cut-and-come-again très productif).",
+      usage: "Bouquets frais d'été & d'automne (à coupes répétées très productif).",
       legal: "Fleur coupée : vente directe libre, aucun monopole pharmaceutique.",
     },
     cosmos: {
@@ -34,7 +34,7 @@ if (host) {
     },
     dahlia: {
       cat: "fleur",
-      label: "Dahlia (types ball / pompon)",
+      label: "Dahlia (types boule / pompon)",
       latin: "Dahlia pinnata",
       harvestStage: "Fleur ouverte à 80–90 % (ne s'ouvre plus après la coupe)",
       pinch: "Oui, pincer à 25–30 cm pour obtenir 6–8 longues tiges droites",
@@ -69,7 +69,7 @@ if (host) {
       yieldPerM: 0.9,
       yieldUnit: "kg frais / m linéaire",
       dryRatio: 5.5,
-      dryTemp: "Séchoir obscur · 25–30 °C max · 3–4 j (citral très volatil !)",
+      dryTemp: "Séchoir obscur · 25–30 °C maximum · 3–4 j (citral très volatil !)",
       vaseOrDry: "Bocal ambré hermétique en feuilles entières (12 mois)",
       usage: "Tisane parfumée très recherchée, sirops et infusions glacées.",
       legal: "Inscrite aux 148 plantes libérées (décret 2008-841, feuilles) — vente en tisane alimentaire sans allégation médicale.",
@@ -79,7 +79,7 @@ if (host) {
       label: "Mélisse officinale",
       latin: "Melissa officinalis",
       harvestStage: "Juste AVANT la floraison, temps sec sans écraser les feuilles (noircissent vite)",
-      pinch: "Rabattre après la 1re coupe pour déclencher une 2ᵉ pousse tendre",
+      pinch: "Rabattre après la 1ʳᵉ coupe pour déclencher une 2ᵉ pousse tendre",
       yieldPerM: 1.4,
       yieldUnit: "kg frais / m linéaire",
       dryRatio: 6.0,
@@ -113,7 +113,7 @@ if (host) {
       dryRatio: 7.5,
       dryTemp: "Séchoir obscur · 25–30 °C · 5–7 j (cœur charnu long à sécher !)",
       vaseOrDry: "Bocal ambré hermétique (vérifier cœur bien cassant)",
-      usage: "Triple usage : pétales en tisane colorée, macérat huileux peau (ch. 27) et teinture jaune d'or.",
+      usage: "Triple usage : pétales en tisane colorée, macérat huileux peau (chap. 27) et teinture jaune d'or.",
       legal: "Fleurs/pétales inscrits aux 148 plantes libérées — usage alimentaire ou cosmétique déclaré selon réglementation.",
     },
     lavande: {
@@ -255,7 +255,7 @@ if (host) {
           <optgroup label="Fleurs coupées bio (Slow Flowers)">
             <option value="zinnia">Zinnia (Benary's Giant)</option>
             <option value="cosmos">Cosmos (bipinnatus / sulfureux)</option>
-            <option value="dahlia">Dahlia (ball / pompon)</option>
+            <option value="dahlia">Dahlia (boule / pompon)</option>
             <option value="immortelle">Immortelle à bractées (bouquets secs)</option>
           </optgroup>
           <optgroup label="PPAM (tisanes &amp; macérats)">
@@ -272,7 +272,7 @@ if (host) {
         </select>
       </label>
       <label class="lab-field">
-        <span>Longueur de planche (larg. 80 cm) : <strong data-v-meters></strong></span>
+        <span>Longueur de planche (largeur 80 cm) : <strong data-v-meters></strong></span>
         <input type="range" min="1" max="30" step="1" value="${state.meters}" data-r="meters" />
       </label>
     </div>

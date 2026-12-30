@@ -105,7 +105,7 @@ function mountMottesLab() {
           <p><strong>2. Pressage :</strong> ${r.waterOk ? "✓" : "⚠"} ${escapeHtml(r.waterMsg)}</p>
         </div>
         <div class="lab-diagnosis ${r.hotbedOk ? "is-ok" : "is-warn"}" style="margin-top:0.75rem" aria-live="polite">
-          <p><strong>3. Couche chaude (sonde terreau : ${r.tempSoil} °C) :</strong> ${r.hotbedOk ? "✓" : "⚠"} ${escapeHtml(r.hotbedMsg)}</p>
+          <p><strong>3. Couche chaude (sonde dans le terreau : ${r.tempSoil} °C) :</strong> ${r.hotbedOk ? "✓" : "⚠"} ${escapeHtml(r.hotbedMsg)}</p>
         </div>
         <div class="lab-feedback ${r.allGood ? "is-ok" : "is-warn"}" style="margin-top:0.75rem" role="status">
           ${
@@ -134,7 +134,7 @@ function mountMottesLab() {
 
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>Terreau fin sans tourbe (fibres bois/coco) : <strong data-v-fiber></strong></span>
+          <span>Terreau fin sans tourbe (fibres de bois/coco) : <strong data-v-fiber></strong></span>
           <input type="range" id="mot-fiber" min="20" max="85" step="5" value="${fiberPct}">
         </label>
         <label class="lab-field">

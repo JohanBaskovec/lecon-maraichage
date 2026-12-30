@@ -24,7 +24,7 @@ if (host) {
       minSpace: 0,
       needs365: false,
       poolFactor: 0.85,
-      step: "Cuve eau de pluie + filtration, pain au levain hebdo & marmite norvégienne",
+      step: "Cuve eau de pluie + filtration, pain au levain hebdomadaire & marmite norvégienne",
     },
     {
       id: "conserves",
@@ -143,7 +143,7 @@ if (host) {
         warnings.push(`Présence incompatible pour « ${p.label} » : un élevage impose une astreinte 365 j/an (ne prenez pas d'animaux sans présence continue ou voisin formé).`);
       }
       if (p.id === "autarcie_lourde") {
-        warnings.push("Piège de l'autarcie solitaire : une vache laitière seule (1–1,5 ha + 2 traites/j), la forge lourde ou le filage intégral explosent votre budget temps (> 15–20 h/sem. à eux seuls). Mieux vaut acheter le lait cru à un voisin éleveur et pratiquer ces arts en atelier collectif !");
+        warnings.push("Piège de l'autarcie solitaire : une vache laitière seule (1–1,5 ha + 2 traites/jour), la forge lourde ou le filage intégral explosent votre budget temps (> 15–20 h/semaine à eux seuls). Mieux vaut acheter le lait cru à un voisin éleveur et pratiquer ces arts en atelier collectif !");
       }
     });
 
@@ -153,11 +153,11 @@ if (host) {
     if (chosen.length === 0) {
       warnings.push("Cochez au moins deux piliers ci-dessus pour bâtir votre feuille de route sur 3 ans.");
     } else if (loadRatio > 1.15) {
-      warnings.push(`Surcharge hebdomadaire (${effectiveHours.toFixed(1).replace(".", ",")} h/sem. estimées vs ${s.weeklyBudget} h disponibles) : étalez davantage vos chantiers ou décochez un poste lourd pour éviter le burn-out !`);
+      warnings.push(`Surcharge hebdomadaire (${effectiveHours.toFixed(1).replace(".", ",")} h/semaine estimées contre ${s.weeklyBudget} h disponibles) : étalez davantage vos chantiers ou décochez un poste lourd pour éviter l'épuisement !`);
     }
 
     if (s.pooling) {
-      tips.push(`Entraide & mutualisation activées : partager four à pain, autoclave, pressoir, broyeur et surplus économise ~${savedHours.toFixed(1).replace(".", ",")} h/sem. et divise l'investissement matériel.`);
+      tips.push(`Entraide & mutualisation activées : partager four à pain, autoclave, pressoir, broyeur et surplus économise environ ${savedHours.toFixed(1).replace(".", ",")} h/semaine et divise l'investissement matériel.`);
     } else {
       tips.push("Activer un petit cercle d'entraide local (4–5 voisins, CUMA ou atelier partagé) réduit la charge et sécurise vos remplacements de vacances.");
     }
@@ -210,7 +210,7 @@ if (host) {
     }
 
     const vBudget = host.querySelector("[data-v-weeklyBudget]");
-    if (vBudget) vBudget.textContent = `${state.weeklyBudget} h / sem.`;
+    if (vBudget) vBudget.textContent = `${state.weeklyBudget} h / semaine`;
 
     const poolBtn = host.querySelector('[data-action="toggle-pooling"]');
     if (poolBtn) {
@@ -237,7 +237,7 @@ if (host) {
       out.innerHTML = `
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Charge estimée vs temps libre</span>
+            <span class="calc-kpi-label">Charge estimée face au temps libre</span>
             <strong class="calc-kpi-val ${overloadClass}">${r.effectiveHours.toFixed(1).replace(".", ",")} h / ${state.weeklyBudget} h</strong>
             <small>${r.loadRatio > 1.15 ? "Budget temps dépassé : allégez votre plan !" : "Rythme soutenable sur la durée"}</small>
           </div>
@@ -248,7 +248,7 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Gain de la mutualisation</span>
-            <strong class="calc-kpi-val">${state.pooling ? `−${r.savedHours.toFixed(1).replace(".", ",")} h / sem.` : "0 h (en solitaire)"}</strong>
+            <strong class="calc-kpi-val">${state.pooling ? `−${r.savedHours.toFixed(1).replace(".", ",")} h / semaine` : "0 h (en solitaire)"}</strong>
             <small>${state.pooling ? "Réseau local + prêt de gros outils" : "Activez l'entraide pour alléger la charge"}</small>
           </div>
         </div>
@@ -280,7 +280,7 @@ if (host) {
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Planificateur bilan • Chapitre 32.2</p>
-          <h3>Planificateur d'Autonomie réaliste sur 3 ans</h3>
+          <h3>Planificateur d'autonomie réaliste sur 3 ans</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>

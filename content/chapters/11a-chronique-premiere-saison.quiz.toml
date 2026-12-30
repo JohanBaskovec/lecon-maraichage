@@ -67,7 +67,7 @@ kind = "choice"
 prompt = "Lors de votre bilan d'hiver pour préparer l'Année 2, quel groupe de cultures installez-vous idéalement sur l'ancienne Planche 2 (qui a porté petits pois puis haricots verts en Année 1) ?"
 options = [
   "De nouveau des petits pois et des haricots verts pour les habituer à la planche",
-  "Les légumes Fruits / Gourmands (tomates, courgettes), qui profitent directement de l'azote fixé par les légumineuses et d'un apport de 1,5–2 cm de compost mûr",
+  "Les légumes-fruits gourmands (tomates, courgettes), qui profitent directement de l'azote fixé par les légumineuses et d'un apport de 1,5–2 cm de compost mûr",
   "Des carottes dans 5 cm de fumier frais",
   "Rien du tout pendant 12 mois"
 ]

@@ -21,7 +21,7 @@ const SPRING_CROPS = [
     family: "Amaranthacées (ex-Chénopodiacées)",
     frostSafe: true,
     kg: 2.8,
-    note: "Aime la fraîcheur de mars-avril, récolte rapide avant les chaleurs.",
+    note: "Aime la fraîcheur de mars–avril, récolte rapide avant les chaleurs.",
   },
   {
     id: "pois",
@@ -207,7 +207,7 @@ function mountSaisonWidget() {
         </div>
 
         <div class="season-slot">
-          <p class="season-slot-head">3. Automne-Hiver <span>Fin août–sept. → hiver</span></p>
+          <p class="season-slot-head">3. Automne-Hiver <span>Fin août–septembre → hiver</span></p>
           <select id="sel-autumn" class="season-select" aria-label="Culture d'automne-hiver">
             ${AUTUMN_CROPS.map(
               (c) => `<option value="${c.id}" ${c.id === autumnId ? "selected" : ""}>${c.name} (${c.family})</option>`

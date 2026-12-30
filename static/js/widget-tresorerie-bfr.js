@@ -3,7 +3,8 @@ import { escapeHtml, isExerciseCompletedLocal, recordExerciseComplete } from "./
 const host = document.querySelector('[data-widget="atelier-tresorerie-bfr"]');
 
 if (host) {
-  const MONTHS = ["Jan", "Fév", "Mar", "Avr", "Mai", "Jun", "Jul", "Aoû", "Sep", "Oct", "Nov", "Déc"];
+  const MONTHS = ["Janv.", "Fév.", "Mars", "Avr.", "Mai", "Juin", "Juil.", "Août", "Sept.", "Oct.", "Nov.", "Déc."];
+  const MONTHS_FULL = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
   // Saisonnalité ventes directes hors AMAP (total = 1.00)
   const DIRECT_WEIGHTS = [0.02, 0.02, 0.03, 0.06, 0.11, 0.15, 0.16, 0.15, 0.12, 0.09, 0.05, 0.04];
   // Saisonnalité prépaiements AMAP (échéances trimestrielles / lissées, total = 1.00)
@@ -25,7 +26,7 @@ if (host) {
   let interactions = 0;
 
   function fmtEur(n) {
-    return `${Math.round(n).toLocaleString("fr-FR")} €`;
+    return `${Math.round(n).toLocaleString("fr-FR").replace("-", "−")} €`;
   }
 
   function compute() {
@@ -37,7 +38,7 @@ if (host) {
 
     let cum = state.startCash;
     let minCash = cum;
-    let minMonth = MONTHS[0];
+    let minMonth = MONTHS_FULL[0];
     let maxCash = cum;
     const series = [];
 
@@ -49,7 +50,7 @@ if (host) {
       cum += net;
       if (cum < minCash) {
         minCash = cum;
-        minMonth = MONTHS[i];
+        minMonth = MONTHS_FULL[i];
       }
       if (cum > maxCash) maxCash = cum;
       series.push({ month: MONTHS[i], inflow, outflow, net, cum });
@@ -60,10 +61,11 @@ if (host) {
     const netHourly = disposable / state.hoursYear;
     const breakEvenCa = (state.fixedAndMsa + state.loanAnnuity + state.privateDrawMonth * 12) / (1 - varRate);
     const bfrGap = minCash < 0 ? Math.abs(minCash) : 0;
+    const deMonth = /^[aeiouyâàéèêëîïôùûü]/i.test(minMonth) ? `d'${minMonth}` : `de ${minMonth}`;
 
     let diagClass = "is-ok";
     let diagTitle = "Trésorerie sécurisée toute l'année";
-    let diagMsg = `Votre réserve de départ (${fmtEur(state.startCash)}) et votre part AMAP (${state.amapPct} %) suffisent à absorber le creux de ${minMonth} (point bas : ${fmtEur(minCash)}).`;
+    let diagMsg = `Votre réserve de départ (${fmtEur(state.startCash)}) et votre part AMAP (${state.amapPct} %) suffisent à absorber le creux ${deMonth} (point bas : ${fmtEur(minCash)}).`;
 
     if (minCash < 0) {
       diagClass = "is-warn";
@@ -119,7 +121,7 @@ if (host) {
         const barColor = isNeg ? "#b91c1c" : "var(--forest)";
         return `
           <div style="display:flex;flex-direction:column;align-items:center;gap:0.25rem;min-width:0;">
-            <span style="font-size:0.72rem;font-weight:700;color:${isNeg ? "#b91c1c" : "var(--ink)"};white-space:nowrap;">${Math.round(m.cum / 100) / 10}k</span>
+            <span style="font-size:0.72rem;font-weight:700;color:${isNeg ? "#b91c1c" : "var(--ink)"};white-space:nowrap;">${(Math.round(m.cum / 100) / 10).toString().replace(".", ",").replace("-", "−")}k</span>
             <div style="height:86px;width:100%;display:flex;align-items:flex-end;justify-content:center;background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:3px;">
               <div style="width:100%;height:${Math.max(8, pct)}%;background:${barColor};border-radius:4px;opacity:${isNeg ? "0.9" : "0.85"};transition:height 0.15s ease;"></div>
             </div>

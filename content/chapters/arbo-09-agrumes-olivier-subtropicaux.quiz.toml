@@ -79,14 +79,14 @@ id = "agru-q7"
 kind = "boolean"
 prompt = "Vrai ou Faux : Tous les kakis (Diospyros kaki) sont immangeables fermes et doivent obligatoirement blettir après les gelées pour perdre leur astringence."
 answer = false
-explanation = "Faux ! Seules les variétés astringentes (Rojo Brillante, Tipo, Muscat, Hachiya) doivent blettir. Les variétés non-astringentes de type PCNA (Fuyu, Jiro, Hana Fuyu) se croquent fermes comme une pomme dès la récolte."
+explanation = "Faux ! Seules les variétés astringentes (Rojo Brillante, Tipo, Muscat, Hachiya) doivent blettir. Les variétés non astringentes de type PCNA (Fuyu, Jiro, Hana Fuyu) se croquent fermes comme une pomme dès la récolte."
 
 [[questions]]
 id = "agru-q8"
 kind = "order"
 prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés pour réussir des olives vertes cassées désamérisées naturellement (sans soude caustique) :"
 steps = [
-  "Récolter des olives vertes fermes et 100 % saines (non piquées par la mouche) en fin septembre ou octobre",
+  "Récolter des olives vertes fermes et 100 % saines (non piquées par la mouche) fin septembre ou en octobre",
   "Fendre chaque olive d'un coup de maillet sans casser le noyau (ou inciser la chair) pour accélérer l'extraction de l'oleuropéine",
   "Baigner les olives dans l'eau fraîche changée chaque jour pendant 8 à 12 jours en goûtant jusqu'à disparition de l'amertume excessive",
   "Transvaser les olives en bocal immergées dans une saumure non chlorée à 6–8 % de sel marin (60–80 g/L) avec aromates et stocker au frais"

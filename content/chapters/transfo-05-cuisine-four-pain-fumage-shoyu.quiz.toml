@@ -13,7 +13,7 @@ options = [
   "La proportion de porte n'a aucune influence sur le tirage"
 ]
 correct_index = 1
-explanation = "La règle des 63 % (h_porte = 0,63 × H_voûte) organise une circulation fluide : air frais entrant par le bas de la porte, fumées chaudes sortant par le haut tout en retenant une poche thermique sous le dôme."
+explanation = "La règle des 63 % (hauteur de porte = 0,63 × hauteur de voûte) organise une circulation fluide : air frais entrant par le bas de la porte, fumées chaudes sortant par le haut tout en retenant une poche thermique sous le dôme."
 
 [[questions]]
 id = "four-q2"
@@ -72,7 +72,7 @@ id = "four-q6"
 kind = "boolean"
 prompt = "Vrai ou Faux : Des confits ou rillettes recouverts d'une couche de graisse dans un bocal contenant encore des poches de jus aqueux se conservent 2 ans sans risque à température ambiante sans stérilisation à l'autoclave."
 answer = false
-explanation = "Faux ! Des poches d'eau/gelée non acides (pH > 4,6) isolées de l'oxygène sous graisse à température ambiante créent un terrain favorable à Clostridium botulinum. Sans autoclave (116–121 °C), éliminez le jus aqueux et gardez strictement au réfrigérateur (< 4 °C, 2–4 sem.) ou au congélateur."
+explanation = "Faux ! Des poches d'eau/gelée non acides (pH > 4,6) isolées de l'oxygène sous graisse à température ambiante créent un terrain favorable à Clostridium botulinum. Sans autoclave (116–121 °C), éliminez le jus aqueux et gardez strictement au réfrigérateur (< 4 °C, 2–4 semaines) ou au congélateur."
 
 [[questions]]
 id = "four-q7"

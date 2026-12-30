@@ -13,7 +13,7 @@ options = [
   "Une chaux bâtarde NHL-Z chargée en ciment + un toit sans écran ni ventilation sous liteaux"
 ]
 correct_index = 1
-explanation = "La chaux naturelle pure (sans ciment) laisse migrer la vapeur d'eau sans emprisonner l'humidité, tandis qu'une couverture ventilée, un vrai solin mécanique (porte-solin + bavette) et une gouttière bien pentée (3–5 mm/m) éloignent efficacement les eaux de ruissellement."
+explanation = "La chaux naturelle pure (sans ciment) laisse migrer la vapeur d'eau sans emprisonner l'humidité, tandis qu'une couverture ventilée, un vrai solin mécanique (porte-solin + bavette) et une gouttière bien inclinée (3–5 mm/m) éloignent efficacement les eaux de ruissellement."
 
 [[questions]]
 id = "atel6-q2"

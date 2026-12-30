@@ -10,7 +10,7 @@ if (host) {
       hedge2: "Pin maritime, Chêne vert ou Cyprès de Lambert en retrait (3–5 m).",
       crops: "Chou marin (Crambe maritima), Criste marine (plants pépinière), Betterave maritime, Arroche, Asperge, Artichaut (en zone calme).",
       avoid: "Évitez en zone exposée : haricots, fraisiers, carottes, laitues tendres (à garder strictement dans le cœur abrité ou sous tunnel !).",
-      mulch: "Paillis LOURD obligatoire (broyat bois humide, goémon dessalé sous 2–3 pluies, galets) ; jamais de paille sèche non lestée.",
+      mulch: "Paillis LOURD obligatoire (broyat de bois humide, goémon dessalé sous 2–3 pluies, galets) ; jamais de paille sèche non lestée.",
     },
     proche_cote: {
       label: "Bande côtière (500 m à 3 km, vent régulier & embruns de tempête)",
@@ -165,14 +165,14 @@ if (host) {
           <small>${w.cressonSafe ? "Eau protégée des ruminants" : "Risque Fasciola hepatica / eau chaude"}</small>
         </div>
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Récolte Azolla (mai–sept., 20–28 °C)</span>
-          <strong class="calc-kpi-val">${weeklyFreshMin.toFixed(1).replace(".", ",")}–${weeklyFreshMax.toFixed(1).replace(".", ",")} kg/sem.</strong>
-          <small>Biomasse fraîche (C/N ≈ 10–12 · 20–30 % prot. MS)</small>
+          <span class="calc-kpi-label">Récolte d'Azolla (mai–septembre, 20–28 °C)</span>
+          <strong class="calc-kpi-val">${weeklyFreshMin.toFixed(1).replace(".", ",")}–${weeklyFreshMax.toFixed(1).replace(".", ",")} kg/semaine</strong>
+          <small>Biomasse fraîche (C/N ≈ 10–12 · 20–30 % de protéines sur MS)</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Complément volailles estimé</span>
           <strong class="calc-kpi-val">≈ ${hensFed} canards/poules</strong>
-          <small>En complément vert (15–20 % ration)</small>
+          <small>En complément vert (15–20 % de la ration)</small>
         </div>
       </div>
 

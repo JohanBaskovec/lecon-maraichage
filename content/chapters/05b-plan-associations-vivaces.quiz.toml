@@ -32,7 +32,7 @@ explanation = "C'est une complémentarité temporelle : le radis germe vite (3�
 kind = "boolean"
 id = "plan-q3"
 image = "vivaces-racines-potager.webp"
-prompt = "Vrai ou faux : passer un motoculteur à fraises rotatives est la meilleure méthode rapide pour éliminer définitivement le chiendent et le liseron."
+prompt = "Vrai ou Faux : Passer un motoculteur à fraises rotatives est la meilleure méthode rapide pour éliminer définitivement le chiendent et le liseron."
 answer = false
 explanation = "Faux ! Les lames découpent les rhizomes du chiendent et les racines du liseron en dizaines de tronçons, et chaque morceau muni d'un bourgeon redonne un nouveau plant. On extrait entier à la grelinette/fourche (chiendent) ou on épuise sans lumière (liseron)."
 

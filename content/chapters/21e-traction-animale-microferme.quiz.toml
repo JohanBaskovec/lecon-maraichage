@@ -59,7 +59,7 @@ steps = [
   "Coproscopie parasitaire raisonnée (2 à 4 fois par an)",
   "Passage du dentiste équin et contrôle des vaccins (annuel)"
 ]
-explanation = "Un équidé demande une vigilance quotidienne, un parage toutes les 6–8 semaines, un suivi parasitaire par coproscopie (évitant les vermifuges aveugles nocifs au sol) et un bilan dentaire annuel."
+explanation = "Un équidé demande une vigilance quotidienne, un parage toutes les 6–8 semaines, un suivi parasitaire par coproscopie (évitant les vermifuges aveugles nocifs pour le sol) et un bilan dentaire annuel."
 
 [[questions]]
 id = "trac-q6"
@@ -82,7 +82,7 @@ options = [
   "La bricole convient aux gros travaux lourds et le collier uniquement à la promenade",
   "Le collier répartit les efforts soutenus sur toute l'épaule (contrairement à la bricole réservée aux travaux légers < 35–40 kgf) ; on doit passer les doigts à plat sur les côtés et une main verticale (3–4 doigts) sous la gorge",
   "Un collier doit être aussi serré que possible jusqu'à comprimer la gorge",
-  "On utilise un collier taille unique identique pour un âne et un Comtois de 750 kg"
+  "On utilise un collier taille unique identique pour un âne et un comtois de 750 kg"
 ]
 correct_index = 1
 explanation = "Le collier ajusté sur mesure est indispensable aux travaux agricoles soutenus (buttage, cultivateur, charrette). Le test des doigts à plat sur les côtés et d'une main verticale sous la gorge évite étouffement et blessures d'épaule."

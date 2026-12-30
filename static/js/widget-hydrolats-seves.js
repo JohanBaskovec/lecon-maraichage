@@ -13,7 +13,7 @@ if (host) {
       step: 1,
     },
     seve_bouleau: {
-      label: "Sève de bouleau fraîche (fin fév.–mars)",
+      label: "Sève de bouleau fraîche (fin févr.–mars)",
       unit: "bouleaux adultes (Ø > 25 cm)",
       defaultQty: 2,
       min: 1,
@@ -82,7 +82,7 @@ if (host) {
         kpi1Val: `≈ ${fmt(hydroL, 1)} L`,
         kpi1Sub: `Trace d'HE en surface : ~${Math.round(heMl)} mL (1 L d'HE exige 50–300 kg !)`,
         kpi2Label: "Conditionnement & conservation",
-        kpi2Val: "6–12 mois au frigo",
+        kpi2Val: "6–12 mois au réfrigérateur",
         kpi2Sub: "Verre teinté stérile rempli à ras (4–6 °C)",
         kpi3Label: "Cadre légal France (DGDDI)",
         kpi3Val: "Déclaration Douanes",
@@ -102,10 +102,10 @@ if (host) {
         ok: true,
         kpi1Label: "Récolte respectueuse (16 j)",
         kpi1Val: `≈ ${seasonL} L / saison`,
-        kpi1Sub: `Soit ~${fmt(dailyL, 1)} L/j max pour ${q} arbre(s) adulte(s)`,
+        kpi1Sub: `Soit ~${fmt(dailyL, 1)} L/j maximum pour ${q} arbre(s) adulte(s)`,
         kpi2Label: "Perçage non traumatisant",
         kpi2Val: "1 trou Ø 6–8 mm",
-        kpi2Sub: "Profondeur 3–4 cm max · rebouchage cheville bois",
+        kpi2Sub: "Profondeur 3–4 cm maximum · rebouchage cheville bois",
         kpi3Label: "Conservation fraîche",
         kpi3Val: "3–5 j à 4 °C",
         kpi3Sub: "Ou lactofermentation douce naturelle",
@@ -125,12 +125,12 @@ if (host) {
         kpi1Label: "Sirop obtenu (érable européen)",
         kpi1Val: `≈ ${fmt(syrupL, 2)} L`,
         kpi1Sub: `Ratio ~60–70 L de sève → 1 L (40 L sur érable à sucre)`,
-        kpi2Label: "Bois sec consommé (foyer ext.)",
+        kpi2Label: "Bois sec consommé (foyer extérieur)",
         kpi2Val: `≈ ${woodKg} kg`,
         kpi2Sub: "Chaleur latente 0,63 kWh/L · rendement ~20 %",
         kpi3Label: "Verdict énergétique",
         kpi3Val: "Loisir / patrimoine",
-        kpi3Sub: "Très énergivore vs miel ou jus de pommes",
+        kpi3Sub: "Très énergivore face au miel ou au jus de pommes",
         notes: [
           `Évaporer ${q} L de sève d'érable européen (1–1,5 % sucre) donne seulement ~${fmt(syrupL, 2)} L de sirop pour ~${woodKg} kg de bois sec fendu !`,
           "Travaillez toujours en extérieur sous auvent ventilé (évaporation massive d'humidité qui ruinerait les plafonds d'une cuisine !) et filtrez à chaud avant mise en bocal stérile.",
@@ -194,7 +194,7 @@ if (host) {
       ok: true,
       kpi1Label: `Stock conseillé (${q} an${q > 1 ? "s" : ""})`,
       kpi1Val: `${totalKg} kg de sel pur`,
-      kpi1Sub: `≈ ${fmt(annualKg, 1)} kg/an pour ${h} pers. (${intense ? "conserves + salaisons" : "cuisine + lactofermentation"})`,
+      kpi1Sub: `≈ ${fmt(annualKg, 1)} kg/an pour ${h} personne${h > 1 ? "s" : ""} (${intense ? "conserves + salaisons" : "cuisine + lactofermentation"})`,
       kpi2Label: "Budget & contenant",
       kpi2Val: `≈ ${costEur} € · ${buckets} seau${buckets > 1 ? "x" : ""}`,
       kpi2Sub: "Seaux PEHD alimentaires hermétiques hors sol",
@@ -231,7 +231,7 @@ if (host) {
     const vQty = host.querySelector("[data-v-qty]");
     if (vQty) vQty.textContent = `${state.qty} ${PROCESSES[state.process].unit}`;
     const vH = host.querySelector("[data-v-household]");
-    if (vH) vH.textContent = `${state.household} pers.`;
+    if (vH) vH.textContent = `${state.household} personne${state.household > 1 ? "s" : ""}`;
 
     const r = compute();
     const out = host.querySelector("[data-output]");
@@ -297,7 +297,7 @@ if (host) {
         <input type="range" min="1" max="8" step="1" value="${state.household}" data-r="household" />
       </label>
       <label class="lab-field">
-        <span>Intensité transformations (sel)</span>
+        <span>Intensité des transformations (sel)</span>
         <select class="season-select" data-s="preserving">
           <option value="standard" selected>Cuisine + lactofermentation courante</option>
           <option value="intense">Intense (fromages, salaisons, peaux)</option>

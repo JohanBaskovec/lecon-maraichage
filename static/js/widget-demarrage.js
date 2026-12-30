@@ -16,13 +16,13 @@ if (host) {
         "Semez déjà fèves, mâche et épinards d'hiver, et plantez l'ail ainsi que vos premiers petits fruits (fraisiers, framboisiers).",
       ],
       chapters: [
-        { label: "Ch. 1.2 — Sol vivant & tests", href: "/cours/le-sol-vivant" },
-        { label: "Ch. 1.5 — Observer son terrain", href: "/cours/observer-son-terrain" },
-        { label: "Ch. 3.1 — Occultation & planches", href: "/cours/tracer-une-planche" },
+        { label: "Chap. 1.2 — Sol vivant & tests", href: "/cours/le-sol-vivant" },
+        { label: "Chap. 1.5 — Observer son terrain", href: "/cours/observer-son-terrain" },
+        { label: "Chap. 3.1 — Occultation & planches", href: "/cours/tracer-une-planche" },
       ],
     },
     hiver: {
-      label: "Hiver (déc. – fév.)",
+      label: "Hiver (déc. – févr.)",
       badge: "Préparation calme",
       headline: "Profitez du repos hivernal pour observer, chiner vos outils et commander vos 6–8 sachets bio.",
       actions: [
@@ -31,9 +31,9 @@ if (host) {
         "Évitez de toucher une terre gelée ou détrempée ; posez éventuellement une occultation hors gel.",
       ],
       chapters: [
-        { label: "Ch. 1.5 — Observer son terrain", href: "/cours/observer-son-terrain" },
-        { label: "Ch. 2.1 — Les 6 outils manuels", href: "/cours/les-six-outils-manuels" },
-        { label: "Ch. 4.1 — Familles & rotations", href: "/cours/grandes-familles-legumes" },
+        { label: "Chap. 1.5 — Observer son terrain", href: "/cours/observer-son-terrain" },
+        { label: "Chap. 2.1 — Les 6 outils manuels", href: "/cours/les-six-outils-manuels" },
+        { label: "Chap. 4.1 — Familles & rotations", href: "/cours/grandes-familles-legumes" },
       ],
     },
     printemps: {
@@ -47,8 +47,8 @@ if (host) {
       ],
       chapters: [
         { label: "Premiers gestes & Jour 1", href: "/premiers-gestes" },
-        { label: "Ch. 3.1 — Démarrage express", href: "/cours/tracer-une-planche" },
-        { label: "Ch. 5.1 — Semis direct", href: "/cours/lire-un-sachet-et-semer" },
+        { label: "Chap. 3.1 — Démarrage express", href: "/cours/tracer-une-planche" },
+        { label: "Chap. 5.1 — Semis direct", href: "/cours/lire-un-sachet-et-semer" },
       ],
     },
     ete: {
@@ -61,9 +61,9 @@ if (host) {
         "Priorité absolue au paillage épais (8–10 cm) et aux arrosages le matin au pied pour limiter l'évaporation.",
       ],
       chapters: [
-        { label: "Ch. 3.1 — Occultation rapide", href: "/cours/tracer-une-planche" },
-        { label: "Ch. 6.1 — Paillage & arrosage", href: "/cours/pailler-et-arroser" },
-        { label: "Ch. 8.1 — Calendrier annuel", href: "/cours/calendrier-premiere-saison" },
+        { label: "Chap. 3.1 — Occultation rapide", href: "/cours/tracer-une-planche" },
+        { label: "Chap. 6.1 — Paillage & arrosage", href: "/cours/pailler-et-arroser" },
+        { label: "Chap. 8.1 — Calendrier annuel", href: "/cours/calendrier-premiere-saison" },
       ],
     },
   };
@@ -74,7 +74,7 @@ if (host) {
       needMin: 0.75,
       needMax: 1.0,
       budget: "110 à 165 €",
-      extraNote: "Prévoyez 5 à 10 min/jour d'arrosage lors des coups de chaud et privilégiez des bacs ≥ 30 cm de profondeur (Ch. 14.3).",
+      extraNote: "Prévoyez 5 à 10 min/jour d'arrosage lors des coups de chaud et privilégiez des bacs ≥ 30 cm de profondeur (chap. 14.3).",
     },
     jardin: {
       label: "Premier jardin (15–30 m² · 2–4 planches)",
@@ -125,7 +125,7 @@ if (host) {
           feedback: "C'est la cause n° 1 de découragement en juin : 100 m² demandent 4 à 6 h/semaine en pic de printemps-été.",
         },
         {
-          label: "Démarrer proprement sur 2 à 3 planches permanentes (15–20 m²) et agrandir en Année 2 une fois les gestes rodés",
+          label: "Démarrer proprement sur 2 à 3 planches permanentes (15–20 m²) et agrandir en année 2 une fois les gestes rodés",
           ok: true,
           feedback: "Bravo ! 2 à 3 planches bien paillées et suivies régulièrement produisent bien plus que 100 m² envahis d'adventices.",
         },
@@ -170,7 +170,7 @@ if (host) {
     return {
       tone: "ok",
       title: "✓ Équilibre surface / temps parfaitement réaliste",
-      text: `Avec ${tm.label}, vous êtes à l'aise pour suivre ${sp.label.toLowerCase()} (besoin réel : ${sp.needMin.toString().replace(".", ",")} à ${sp.needMax.toString().replace(".", ",")} h/sem. en pic printemps-été, divisé par 3 en automne-hiver). Budget indicatif An 1 : ${sp.budget}.`,
+      text: `Avec ${tm.label}, vous êtes à l'aise pour suivre ${sp.label.toLowerCase()} (besoin réel : ${sp.needMin.toString().replace(".", ",")} à ${sp.needMax.toString().replace(".", ",")} h/semaine en pic printemps-été, divisé par 3 en automne-hiver). Budget indicatif année 1 : ${sp.budget}.`,
     };
   }
 
@@ -194,7 +194,7 @@ if (host) {
 
         <div class="lab-grid" style="display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-bottom:1.1rem;">
           <div>
-            <p style="font-weight:700;margin-bottom:0.45rem;">1. Quelle saison sommes-nous ?</p>
+            <p style="font-weight:700;margin-bottom:0.45rem;">1. En quelle saison sommes-nous ?</p>
             <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">
               ${Object.entries(SEASONS)
                 .map(

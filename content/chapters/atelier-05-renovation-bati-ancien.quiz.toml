@@ -45,9 +45,9 @@ explanation = "Les fondations anciennes sont souvent peu profondes (40–50 cm) 
 [[questions]]
 id = "atel5-q4"
 kind = "boolean"
-prompt = "Vrai ou Faux : Pour nettoyer ou ajuster de vieilles plaques ondulées grises en fibro-ciment d'un hangar des années 1970, on peut les décaper au nettoyeur haute pression et les couper à la meuleuse en portant un simple mouchoir."
+prompt = "Vrai ou Faux : Pour nettoyer ou ajuster de vieilles plaques ondulées grises en fibrociment d'un hangar des années 1970, on peut les décaper au nettoyeur haute pression et les couper à la meuleuse en portant un simple mouchoir."
 answer = false
-explanation = "Faux et gravement dangereux ! Le fibro-ciment antérieur à juillet 1997 contient très souvent de l'amiante : scier, meuler ou passer au nettoyeur haute pression libère des millions de fibres cancérogènes invisibles. Il faut un diagnostic avant travaux et une filière de dépose agréée (de même, zéro ponçage à sec sur les peintures au plomb d'avant 1949 !)."
+explanation = "Faux et gravement dangereux ! Le fibrociment antérieur à juillet 1997 contient très souvent de l'amiante : scier, meuler ou passer au nettoyeur haute pression libère des millions de fibres cancérogènes invisibles. Il faut un diagnostic avant travaux et une filière de dépose agréée (de même, zéro ponçage à sec sur les peintures au plomb d'avant 1949 !)."
 
 [[questions]]
 id = "atel5-q5"

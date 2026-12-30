@@ -7,10 +7,10 @@ L'électricité impressionne souvent les débutants — et c'est une **excellent
 En électricité domestique 230 V, le corps humain peut subir une fibrillation cardiaque mortelle dès **30 à 50 milliampères (0,03 à 0,05 A)** qui traversent le thorax — bien moins que ce que consomme une simple ampoule LED ! En courant continu basse tension (12 / 24 / 48 V), le risque d'électrocution est très faible, **mais le risque d'incendie et de brûlure par arc électrique est énorme** : une batterie LiFePO₄ ou plomb de 100 Ah en court-circuit peut débiter plus de **1 000 ampères**, faire fondre instantanément une bague en métal ou une clé plate tombée sur les bornes et enflammer l'atelier en quelques secondes.
 
 :::attention Protocole vital avant TOUTE intervention (même pour changer une prise)
-1. **Coupez le disjoncteur général d'abonné** (ou le disjoncteur de la ligne + l'interrupteur différentiel, idéalement le général en cas de doute) et **verrouillez/signalez** la coupure (post-it ou cadenas de consignation) pour que personne ne réenclenche pendant que vous avez les mains dans les fils.
+1. **Coupez le disjoncteur général d'abonné** (ou le disjoncteur de la ligne + l'interrupteur différentiel, idéalement le général en cas de doute) et **verrouillez ou signalez** la coupure (étiquette d'avertissement ou cadenas de consignation) pour que personne ne réenclenche pendant que vous avez les mains dans les fils.
 2. **Réalisez une VAT (Vérification d'Absence de Tension)** : mesurez avec un **vérificateur d'absence de tension** ou un multimètre réglé sur **V~ (AC ≥ 600 V)** entre Phase et Neutre, Phase et Terre, puis Neutre et Terre. Vérifiez votre appareil juste avant et juste après sur une prise connue sous tension (*test sur source sûre*), afin d'être certain que ses piles ou ses cordons ne sont pas défaillants !
 3. **Ne vous fiez JAMAIS à un tournevis testeur lumineux** (peu fiable, peut indiquer une tension fantôme ou rester éteint si vos semelles sont très isolantes) ni à la simple position d'un interrupteur mural.
-4. **En 12/24/48 V DC** : retirez alliances, montre métallique et bracelets, coupez le coupe-circuit batterie, utilisez des outils à manche isolé (ou entourés de scotch isolant) et débranchez toujours la borne **négative (−)** en premier (et rebranchez-la en dernier) pour éviter tout court-circuit accidentel contre la carrosserie ou un châssis métallique.
+4. **En 12/24/48 V DC** : retirez alliances, montre métallique et bracelets, coupez le coupe-circuit batterie, utilisez des outils à manche isolé (ou entourés de ruban isolant) et débranchez toujours la borne **négative (−)** en premier (et rebranchez-la en dernier) pour éviter tout court-circuit accidentel contre la carrosserie ou un châssis métallique.
 :::
 
 ## 2. Comprendre vraiment l'électricité : l'analogie de l'eau et deux formules clés
@@ -36,18 +36,18 @@ Regardez ce carré sur l'intensité (`I²`) : il explique immédiatement **le pi
 
 ## 3. Les bases pratiques de la norme NF C 15-100 en 230 V domestique
 
-En France, toute installation domestique 230 V AC obéit à la norme **NF C 15-100** (vérifiée par le **Consuel** sur une construction neuve ou une rénovation totale, voir [Ch. 29.4](/cours/se-raccorder-eau-electricite-assainissement)). Même si vous ne réalisez que des vérifications ou de petites réparations (remplacer une prise, rajouter un circuit d'atelier), quatre piliers ne souffrent aucune approximation :
+En France, toute installation domestique 230 V AC obéit à la norme **NF C 15-100** (vérifiée par le **Consuel** sur une construction neuve ou une rénovation totale, voir [Ch. 29.4](/cours/se-raccorder-eau-electricite-assainissement)). Même si vous ne réalisez que des vérifications ou de petites réparations (remplacer une prise, ajouter un circuit d'atelier), quatre piliers ne souffrent aucune approximation :
 
 ### A. Le code couleur strict des conducteurs
 - **Bleu clair** : **exclusivement le Neutre (N)**. On n'utilise jamais un fil bleu comme phase ou retour de lampe !
-- **Vert / Jaune** : **exclusivement la Terre (PE — conducteur de protection)**. Il est strictement interdit de le réutiliser pour transporter du courant, même avec un bout de scotch coloré.
+- **Vert / Jaune** : **exclusivement la Terre (PE — conducteur de protection)**. Il est strictement interdit de le réutiliser pour transporter du courant, même avec un bout de ruban adhésif coloré.
 - **Rouge, marron ou noir** (et violet/orange pour les navettes d'interrupteurs) : **la Phase (L)**, le conducteur « actif » à 230 V par rapport à la terre.
 
 ### B. Différentiel 30 mA contre disjoncteur divisionnaire : deux rôles distincts
 Beaucoup confondent les deux appareils côte à côte dans le tableau :
 - **L'interrupteur différentiel 30 mA** protège **les humains** contre l'électrocution. Il compare en permanence le courant qui part par la phase et celui qui revient par le neutre. Si une différence de **30 mA** (0,03 A) apparaît — signe qu'une fuite s'échappe vers la terre, peut-être à travers votre corps ou la carcasse métallique d'un lave-linge défectueux — il coupe tout en quelques millisecondes !
   - **Type AC** : circuits ordinaires (éclairages, prises classiques, chauffage électrique).
-  - **Type A** : obligatoire sur les circuits pouvant générer des fuites à composante continue (**plaques de cuisson, lave-linge, borne de recharge véhicule électrique**, et recommandé sur les sorties d'onduleurs solaires).
+  - **Type A** : obligatoire sur les circuits pouvant générer des fuites à composante continue (**plaques de cuisson, lave-linge, borne de recharge de véhicule électrique**, et recommandé sur les sorties d'onduleurs solaires).
   - Testez le bouton **« T »** de chaque différentiel une à deux fois par an pour éviter le grippage mécanique !
 - **Le disjoncteur divisionnaire (10 A, 16 A, 20 A, 32 A)** protège **les câbles contre l'incendie** (surcharges et courts-circuits), **pas les personnes**. Son calibre maximal est dicté par la section du fil en cuivre qu'il protège :
 
@@ -70,7 +70,7 @@ Beaucoup confondent les deux appareils côte à côte dans le tableau :
 Dans un atelier hors-réseau, une serre autonome ou un van aménagé, on manipule des tensions basses mais des **courants forts**. Une installation DC sûre et efficace repose sur quatre règles de mécanique électrique :
 
 ### A. Calculer la chute de tension (`ΔU ≤ 3 %`) et la section de câble
-Tout câble oppose une résistance proportionnelle à sa longueur **aller-retour** (`2 × L`, car le courant part par le `+` et revient par le `−` !) et inversement proportionnelle à sa section `S` (en mm²). La résistivité du cuivre vaut `ρ ≈ 0,018 Ω·mm²/m` (jusqu'à `0,021` câble chaud). La formule exacte de la section minimale de cuivre pour limiter la chute de tension à `ΔU` volts est :
+Tout câble oppose une résistance proportionnelle à sa longueur **aller-retour** (`2 × L`, car le courant part par le `+` et revient par le `−` !) et inversement proportionnelle à sa section `S` (en mm²). La résistivité du cuivre vaut `ρ ≈ 0,018 Ω·mm²/m` (jusqu'à `0,021` lorsque le câble est chaud). La formule exacte de la section minimale de cuivre pour limiter la chute de tension à `ΔU` volts est :
 
 **`S (mm²) = (2 × ρ × L × I) / ΔU`**
 
@@ -82,19 +82,19 @@ Prenons un exemple réel d'atelier : vous alimentez une petite pompe d'irrigatio
 ### B. Fusibles DC, coupe-circuit et sertissage propre
 1. **Un fusible sur CHAQUE départ positif (+), au plus près de la borne batterie (< 15 cm)** : le fusible protège **le câble** (son calibre en ampères doit être légèrement supérieur au courant normal de l'appareil, mais **inférieur** à l'intensité maximale admissible par le câble !). Utilisez de vrais fusibles DC prévus pour couper un arc continu : **fusibles plats auto (ATO/MIDI)** jusqu'à 40–100 A, **fusibles ANL / MEGA / Class-T** au-delà (surtout sur batteries lithium LiFePO₄ à très fort courant de court-circuit). **N'utilisez jamais un disjoncteur AC 230 V ordinaire en DC haute intensité** : contrairement au courant alternatif qui passe par zéro 100 fois par seconde, un arc continu ne s'éteint pas tout seul et soude les contacts !
 2. **Un coupe-circuit rotatif DC** sur le positif principal pour isoler la batterie lors de tout bricolage ou hivernage.
-3. **Câble souple multibrin en cuivre étamé** (type H07V-K ou câble solaire/marine) + **cosses serties à la vraie pince à sertir** (hexagonale pour fortes sections ≥ 10 mm², ou pince à cliquet isolée) protégées par de la **gaine thermorétractable**. Ne soudez pas à l'étain un gros câble de puissance soumis aux vibrations : l'étain rigidifie les brins qui cassent par fatigue et peut fondre en cas d'échauffement !
+3. **Câble souple multibrins en cuivre étamé** (type H07V-K ou câble solaire/marine) + **cosses serties à la vraie pince à sertir** (hexagonale pour fortes sections ≥ 10 mm², ou pince à cliquet isolée) protégées par de la **gaine thermorétractable**. Ne soudez pas à l'étain un gros câble de puissance soumis aux vibrations : l'étain rigidifie les brins qui cassent par fatigue et peut fondre en cas d'échauffement !
 
 ## 5. Utiliser un multimètre sans le griller (et diagnostiquer 80 % des pannes)
 
 Un multimètre numérique de catégorie **CAT III 600 V** (25–45 €) remplace des heures de tâtonnement. Il suffit de maîtriser **trois positions** sur la molette centrale — en gardant toujours le cordon noir dans **`COM`** et le cordon rouge dans **`V / Ω`** (laissez la prise `10 A` tranquille tant que vous débutez, c'est là qu'on grille le fusible interne par erreur !) :
 
-1. **Tension continue (`V⎓` ou `V DC`, calibre 20 V ou 200 V)** : se mesure **en parallèle**, circuit sous tension. Permet de lire l'état d'une batterie 12 V au repos (plomb-acide : ~12,7 V pleine, ~12,0 V déchargée à ~50 %, < 11,8 V souffrance ; LiFePO₄ : ~13,3 V au repos, chute brutale sous 12,0 V), de vérifier qu'un panneau solaire débite ou qu'un chargeur monte bien vers 14,2–14,4 V.
+1. **Tension continue (`V⎓` ou `V DC`, calibre 20 V ou 200 V)** : se mesure **en parallèle**, circuit sous tension. Permet de lire l'état d'une batterie 12 V au repos (plomb-acide : ~12,7 V pleine, ~12,0 V déchargée à ~50 %, < 11,8 V en souffrance ; LiFePO₄ : ~13,3 V au repos, chute brutale sous 12,0 V), de vérifier qu'un panneau solaire débite ou qu'un chargeur monte bien vers 14,2–14,4 V.
 2. **Tension alternative (`V~` ou `V AC`, calibre 600 V)** : se mesure **en parallèle**, pour contrôler une prise murale (~230 V entre phase et neutre, ~230 V entre phase et terre, ~0 à 2 V entre neutre et terre) ou effectuer un contrôle d'absence de tension après coupure.
-3. **Continuité (« bip » sonore) & Résistance (`Ω`)** : **EXCLUSIVEMENT HORS TENSION** (batterie débranchée ou disjoncteur coupé !). Le mode continuité envoie un minuscule courant depuis la pile 9 V du multimètre : s'il bippe (`~0 Ω`), le conducteur est continu (fusible intact, interrupteur fermé, fil non coupé). Si l'écran affiche **`OL`** (*Over Limit*), le circuit est ouvert (fusible grillé, fil rompu, mauvais contact).
+3. **Continuité (« bip » sonore) & Résistance (`Ω`)** : **EXCLUSIVEMENT HORS TENSION** (batterie débranchée ou disjoncteur coupé !). Le mode continuité envoie un minuscule courant depuis la pile 9 V du multimètre : s'il bipe (`~0 Ω`), le conducteur est continu (fusible intact, interrupteur fermé, fil non coupé). Si l'écran affiche **`OL`** (*Over Limit*), le circuit est ouvert (fusible grillé, fil rompu, mauvais contact).
 
 :::terrain Réflexe de dépannage en 3 minutes quand une prise ou une pompe ne marche plus
 1. **Regardez le tableau** : un seul disjoncteur abaissé = surcharge ou court-circuit sur cette ligne ; l'interrupteur différentiel 30 mA abaissé = fuite à la terre sur un appareil (débranchez tout sur la rangée, réarmez, puis rebranchez un appareil à la fois pour trouver le coupable !).
-2. **Mesurez la tension aux bornes de la source** (batterie ou sortie disjoncteur) : si 0 V en amont, le problème vient de l'alimentation ou d'un fusible amont.
+2. **Mesurez la tension aux bornes de la source** (batterie ou sortie disjoncteur) : si vous mesurez 0 V en amont, le problème vient de l'alimentation ou d'un fusible amont.
 3. **Suivez la tension étape par étape** jusqu'à l'appareil (ou coupez le courant et testez les fusibles/interrupteurs au « bip » de continuité) : la panne se trouve toujours entre le dernier point où la tension est bonne et le premier point où elle disparaît !
 :::
 

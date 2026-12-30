@@ -143,7 +143,7 @@ if (host) {
         primary: "Hydroponie douce (ou micropousses sur substrat)",
         secondary: "Bacs vivants Bio-intensif sur balcon",
         advice:
-          "Sans sol disponible, les bacs profonds de terreau vivant (ch. 14.3) et les micropousses sur substrat (ch. 14.4) offrent bien plus de résilience qu'une hydroponie 100 % dépendante d'une pompe électrique.",
+          "Sans sol disponible, les bacs profonds de terreau vivant (chap. 14.3) et les micropousses sur substrat (chap. 14.4) offrent bien plus de résilience qu'une hydroponie 100 % dépendante d'une pompe électrique.",
       };
     }
     if (state.surface === "domaine" || state.goal === "regeneration") {
@@ -170,7 +170,7 @@ if (host) {
       advice:
         state.climate === "sec"
           ? "En climat sec, oubliez les hautes buttes : tracez des planches plates (ou légèrement creusées) près de la maison (Zone 1), démarrez sur compost mûr puis couvrez de 10 cm de paillis (MSV) avant les chaleurs."
-          : "Le combo gagnant au potager familial : organisation en zones (permaculture), planches permanentes plates de 80 cm sans labour (bio-intensif), paillage ajusté à la température du sol (MSV) et essais en demi-planche témoin.",
+          : "La combinaison gagnante au potager familial : organisation en zones (permaculture), planches permanentes plates de 80 cm sans labour (bio-intensif), paillage ajusté à la température du sol (MSV) et essais en demi-planche témoin.",
     };
   }
 

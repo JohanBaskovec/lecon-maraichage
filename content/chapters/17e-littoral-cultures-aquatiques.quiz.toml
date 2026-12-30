@@ -35,7 +35,7 @@ prompt = "Quelle précaution agronomique et réglementaire faut-il respecter pou
 options = [
   "Arracher les algues vivantes sur les rochers des réserves naturelles et les enfouir fraîches sur les semis",
   "Prélever modérément des algues d'épave hors zones protégées (sans racler la laisse de mer) puis les dessaler dehors sous 2 à 3 bonnes pluies avant de les utiliser en paillis fin ou au compost",
-  "Les laver à l'eau de javel puis les brûler",
+  "Les laver à l'eau de Javel puis les brûler",
   "Les utiliser pures en couche de 40 cm sur les semis de carottes sans dessalage"
 ]
 correct_index = 1
@@ -60,7 +60,7 @@ kind = "choice"
 prompt = "Pourquoi la fougère aquatique Azolla filiculoides est-elle si précieuse en autonomie, et quelle règle écologique stricte s'impose pour sa culture ?"
 options = [
   "Elle produit des tubercules comestibles de 2 kg et doit être semée dans toutes les rivières locales",
-  "Sa symbiose avec la cyanobactérie Anabaena azollae fixe l'azote atmosphérique (engrais vert C/N ≈ 10–12 et 20–30 % protéines pour volailles), mais c'est une espèce potentiellement INVASIVE à cultiver STRICTEMENT en bassin artificiel clos sans fuite vers le réseau hydrographique",
+  "Sa symbiose avec la cyanobactérie Anabaena azollae fixe l'azote atmosphérique (engrais vert C/N ≈ 10–12 et 20–30 % de protéines pour volailles), mais c'est une espèce potentiellement INVASIVE à cultiver STRICTEMENT en bassin artificiel clos sans fuite vers le réseau hydrographique",
   "Elle désalinise l'eau de mer en 24 heures",
   "Elle remplace la vitamine B₁₂ humaine"
 ]

@@ -108,7 +108,7 @@ if (host) {
     } else {
       alerts.push(`Salaison (${c.label}) : pesez exactement ${saltG} g de sel fin non iodé pour ${state.weightKg.toFixed(1).replace(".", ",")} kg de viande (salage au froid < 4 °C). ${c.note}`);
     }
-    alerts.push(`Séchage sûr (Aw < 0,90) : pesez la pièce chaque semaine jusqu'à atteindre ${targetLowG}–${targetHighG} g (−${c.lossMin} à −${c.lossMax} % de perte, env. ${c.dryTime}) à 12–15 °C et 75–80 % HR (trop sec < 65 % HR = croûtage qui piège l'humidité au cœur !).`);
+    alerts.push(`Séchage sûr (Aw < 0,90) : pesez la pièce chaque semaine jusqu'à atteindre ${targetLowG}–${targetHighG} g (−${c.lossMin} à −${c.lossMax} % de perte, environ ${c.dryTime}) à 12–15 °C et 75–80 % HR (trop sec < 65 % HR = croûtage qui piège l'humidité au cœur !).`);
     alerts.push(`Rappel légal France (${leg.label}) : ${leg.rule}`);
     alerts.push(`Tannage naturel (${hd.method}) : ${hd.note}`);
 
@@ -119,7 +119,7 @@ if (host) {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
-      badge.textContent = done ? "✓ Atelier validé" : "Calculateur salaison & peaux";
+      badge.textContent = done ? "✓ Atelier validé" : "Calculateur de salaison & peaux";
     }
     host.querySelector("[data-v-weightKg]").textContent = `${state.weightKg.toFixed(1).replace(".", ",")} kg`;
     host.querySelector("[data-v-saltPct]").textContent = `${state.saltPct.toFixed(1).replace(".", ",")} %`;
@@ -135,12 +135,12 @@ if (host) {
             <small>Salage strict &lt; 4 °C (${state.saltPct.toFixed(1).replace(".", ",")} %)</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Poids cible fin séchage</span>
+            <span class="calc-kpi-label">Poids cible en fin de séchage</span>
             <strong class="calc-kpi-val">${r.targetLowG}–${r.targetHighG} g</strong>
             <small>Perte −${r.c.lossMin} à −${r.c.lossMax} % (Aw &lt; 0,90)</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Cave &amp; tannage peau</span>
+            <span class="calc-kpi-label">Cave &amp; tannage de la peau</span>
             <strong class="calc-kpi-val">12–15 °C · 75–80 % HR</strong>
             <small>${escapeHtml(r.hd.waterproof)}</small>
           </div>
@@ -186,7 +186,7 @@ if (host) {
         <input type="range" min="2.2" max="4.0" step="0.1" value="${state.saltPct}" data-r="saltPct" />
       </label>
       <label class="lab-field">
-        <span>Vérification légale abattage (France)</span>
+        <span>Vérification légale de l'abattage (France)</span>
         <select class="season-select" data-s="legalSp">
           ${Object.entries(LEGAL_SPECIES).map(([k, v]) => `<option value="${k}" ${state.legalSp === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`).join("")}
         </select>

@@ -42,7 +42,7 @@ prompt = "Quelle espèce rustique est la plus redoutable chasseuse de tiques et 
 options = [
   "La caille du Japon",
   "La pintade fermière",
-  "Le pigeon Texan",
+  "Le pigeon texan",
   "La poule soie naine"
 ]
 correct_index = 1
@@ -54,7 +54,7 @@ kind = "choice"
 prompt = "Quelle caractéristique de construction est vitale dans une volière basse destinée à des cailles du Japon (Coturnix japonica) ?"
 options = [
   "Installer des perchoirs en bois à 1,50 m de hauteur",
-  "Poser un plafond bas (40–45 cm max) souple (filet tendu ou mousse) pour éviter qu'elles ne se brisent la nuque lors de leur envol vertical réflexe, ainsi qu'un grillage fin ≤ 10×10 mm anti-rats/belettes",
+  "Poser un plafond bas (40–45 cm max) souple (filet tendu ou mousse) pour éviter qu'elles ne se brisent la nuque lors de leur envol vertical réflexe, ainsi qu'un grillage fin ≤ 10 × 10 mm anti-rats/belettes",
   "Creuser une mare profonde de 1 mètre pour la baignade quotidienne",
   "Ne jamais mettre de cachettes ni de sable afin de les garder calmes"
 ]
@@ -92,4 +92,4 @@ steps = [
   "Encadrer strictement son adolescence (6–18 mois) pour corriger tout jeu brutal, travailler sa socialisation calme aux promeneurs et poser les panneaux de signalisation",
   "Le laisser exercer sa pleine autonomie dissuasive au troupeau à sa maturité comportementale (18–24 mois)"
 ]
-explanation = "Un chien de protection fiable ne s'improvise pas : lignée de travail, imprégnation précoce au troupeau (pas sur le canapé !), surveillance patiente de l'adolescence et prévention juridique/randonneurs sont indissociables."
+explanation = "Un chien de protection fiable ne s'improvise pas : lignée de travail, imprégnation précoce au troupeau (pas sur le canapé !), surveillance patiente de l'adolescence et prévention juridique et information des randonneurs sont indissociables."

@@ -54,7 +54,7 @@ id = "arbo4-q5"
 kind = "order"
 prompt = "Replacez ces 4 étapes essentielles d'une greffe de printemps (fente ou anglaise) dans le bon ordre :"
 steps = [
-  "Prélever en janv.–fév. un rameau d'un an sain à yeux à bois et le conserver en dormance à 2–4 °C",
+  "Prélever en janv.–févr. un rameau d'un an sain à yeux à bois et le conserver en dormance à 2–4 °C",
   "Tailler nettement au greffoir désinfecté (sans toucher le bois aux doigts) et aligner rigoureusement les cambiums",
   "Ligaturer serré (raphia/Flexiband) puis protéger les plaies externes et la pointe au mastic sans en faire entrer dans la soudure",
   "Supprimer chaque semaine les drageons du porte-greffe, poser un perchoir anti-oiseaux et détacher la ligature avant étranglement"

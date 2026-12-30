@@ -62,7 +62,7 @@ if (host) {
       teaser: "Organe souterrain rond et sucré (racine/hypocotyle) au feuillage à nervures pourpres.",
       family: "amaranthacees",
       rotationClue:
-        "Même famille que l'épinard et la blette (ex-Chénopodiacées) : besoins moyens, à placer ensemble en Année 3 pour ne faire revenir les Amaranthacées qu'une fois tous les 4 ans.",
+        "Même famille que l'épinard et la blette (ex-Chénopodiacées) : besoins moyens, à placer ensemble en année 3 pour ne faire revenir les Amaranthacées qu'une fois tous les 4 ans.",
     },
     {
       id: "feve",
@@ -125,7 +125,7 @@ if (host) {
       teaser: "Touffe de bulbes cuivrés récoltés au cœur de l'été.",
       family: "alliacees",
       rotationClue:
-        "Même famille que l'ail, l'oignon et le poireau : aime les sols sobres sans fumier ni compost frais (qui favorisent les pourritures du collet et la mouche de l'oignon) — idéale en Année 2 après une culture gourmande.",
+        "Même famille que l'ail, l'oignon et le poireau : aime les sols sobres sans fumier ni compost frais (qui favorisent les pourritures du collet et la mouche de l'oignon) — idéale en année 2 après une culture gourmande.",
     },
   ];
 
@@ -257,7 +257,7 @@ if (host) {
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Jeu de tri express • Chapitre 4.1</p>
-          <h3>Bilan botanique : ${score} / ${total} légumes bien classés</h3>
+          <h3>Bilan botanique : ${score} / ${total} légume${score > 1 ? "s" : ""} bien classé${score > 1 ? "s" : ""}</h3>
         </div>
         <span class="lab-badge ${completed ? "is-done" : ""}" aria-live="polite">
           ${completed ? "✓ Familles maîtrisées" : `${MIN_PASS} / ${total} requis`}
@@ -273,7 +273,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Meilleure série</span>
           <strong class="calc-kpi-val">🔥 ${bestStreak}</strong>
-          <small>Bonnes réponses d'affilée</small>
+          <small>Bonne${bestStreak > 1 ? "s" : ""} réponse${bestStreak > 1 ? "s" : ""} d'affilée</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Statut rotation</span>

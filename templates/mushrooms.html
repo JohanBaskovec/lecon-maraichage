@@ -12,7 +12,7 @@
     </header>
 
     <div class="wild-safety-banner" role="note" aria-label="Règles vitales de sécurité mycologique">
-      <strong>Les 5 lois non négociables de la mycologie :</strong> (1) Ne consommez <em>jamais</em> un champignon identifié par une application smartphone ; (2) Déterrez toujours le pied <strong>entier</strong> (la volve en sac de l'amanite phalloïde est souvent enterrée) ; (3) Séparez les inconnus dans un sac à part et faites contrôler votre panier par un <strong>pharmacien ou une société mycologique</strong> ; (4) Cuisez <strong>tous</strong> les champignons sauvages à cœur (≥ 15 min) ; (5) En cas de doute après ingestion → <strong>15 (SAMU) / Centre Antipoison</strong> en gardant les épluchures !
+      <strong>Les 5 lois non négociables de la mycologie :</strong> (1) Ne consommez <em>jamais</em> un champignon identifié par une application mobile ; (2) Déterrez toujours le pied <strong>entier</strong> (la volve en sac de l'amanite phalloïde est souvent enterrée) ; (3) Séparez les inconnus dans un sac à part et faites contrôler votre panier par un <strong>pharmacien ou une société mycologique</strong> ; (4) Cuisez <strong>tous</strong> les champignons sauvages à cœur (≥ 15 min) ; (5) En cas de doute après ingestion → <strong>15 (SAMU) / Centre Antipoison</strong> en gardant les épluchures !
     </div>
 
     <section class="companion-matrix-card" id="mush-guide-card" aria-labelledby="mush-guide-title">
@@ -28,7 +28,7 @@
           <button type="button" class="pill-btn" data-mush-preset="all,debutant-sur">Débutant : espèces sûres</button>
           <button type="button" class="pill-btn" data-mush-preset="all,cultives">Cultiver au potager</button>
           <button type="button" class="pill-btn" data-mush-preset="all,mortels">☠ Les 8 toxiques / mortels</button>
-          <button type="button" class="pill-btn" data-mush-preset="tubes,all">Mousse / Tubes (Bolets)</button>
+          <button type="button" class="pill-btn" data-mush-preset="tubes,all">Mousse / Tubes (bolets)</button>
           <button type="button" class="pill-btn" data-mush-preset="lames,all">Lames (haute vigilance)</button>
         </div>
       </div>
@@ -89,15 +89,15 @@
           <button type="button" class="pill-btn is-active" aria-pressed="true" data-mush-cat="all">Toutes catégories</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-mush-cat="comestibles-surs">Comestibles sûrs</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-mush-cat="cultives">Cultivés au potager</button>
-          <button type="button" class="pill-btn" aria-pressed="false" data-mush-cat="comestibles-vigilance">⚠ Comestibles experts</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-mush-cat="comestibles-vigilance">⚠ Comestibles délicats</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-mush-cat="toxiques-mortels">☠ Toxiques &amp; mortels</button>
         </div>
 
         <div class="choice-pills" role="group" aria-label="Filtrer par comestibilité">
-          <button type="button" class="pill-btn is-active" aria-pressed="true" data-mush-edibility="all">Tous statuts</button>
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-mush-edibility="all">Tous les statuts</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-mush-edibility="comestible">Comestible (cuit)</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-mush-edibility="cuisson-obligatoire">Toxique cru · cuisson stricte</button>
-          <button type="button" class="pill-btn" aria-pressed="false" data-mush-edibility="toxique-mortel">☠ Toxique / Mortel</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-mush-edibility="toxique-mortel">☠ Toxique / mortel</button>
         </div>
       </div>
 
@@ -126,7 +126,7 @@
             <div class="animal-pill-row">
               <span class="crop-family-pill">{{ m.category_label }}</span>
               <span class="wild-edibility-pill {% if m.edibility == "comestible" %}is-edible{% else if m.edibility == "cuisson-obligatoire" %}is-cook{% else %}is-toxic{% endif %}">
-                {% if m.edibility == "comestible" %}Comestible (cuit){% else if m.edibility == "cuisson-obligatoire" %}Toxique cru · cuire à cœur{% else %}☠ Toxique / Mortel{% endif %}
+                {% if m.edibility == "comestible" %}Comestible (cuit){% else if m.edibility == "cuisson-obligatoire" %}Toxique cru · cuire à cœur{% else %}☠ Toxique / mortel{% endif %}
               </span>
             </div>
             <h2>{{ m.name }}</h2>

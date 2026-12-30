@@ -48,7 +48,7 @@ const CASES = [
       "Après 2 ans de non-travail du sol et de compost de surface, un fin tapis vert pomme à minuscules fleurs blanches en étoile couvre vos planches libres.",
     options: [
       {
-        label: "Se réjouir : le mouron blanc est le marqueur d'un sol vivant, meuble et équilibré ! Un simple coup de sarcloir superficiel avant graines suffit (ou on le mange en salade, sans jamais le confondre avec le mouron rouge/bleu toxique)",
+        label: "Se réjouir : le mouron blanc est le marqueur d'un sol vivant, meuble et équilibré ! Un simple coup de sarcloir superficiel avant la montée en graines suffit (ou on le mange en salade, sans jamais le confondre avec le mouron rouge/bleu toxique)",
         ok: true,
         feedback:
           "Bravo ! Le mouron blanc (Stellaria media, fleurs blanches) est l'indicateur n° 1 de réussite du maraîchage sur sol vivant — très facile à désherber et comestible cru (attention : ne jamais confondre avec le mouron rouge ou bleu, Lysimachia arvensis, qui est toxique !).",

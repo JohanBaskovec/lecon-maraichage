@@ -21,7 +21,7 @@ kind = "choice"
 image = "oleagineux-presse-huile.webp"
 prompt = "Que se passe-t-il dans une presse à huile à vis sans fin si les graines (tournesol, cameline) sont pressées trop humides (> 12 % H₂O) ou au contraire beaucoup trop sèches (< 5 % H₂O) ?"
 options = [
-  "Trop humide : elles forment une pâte sans libérer d'huile ; trop sèches : la friction bloque net la vis — la fenêtre idéale est de 7 à 9 % d'humidité",
+  "Trop humides : elles forment une pâte sans libérer d'huile ; trop sèches : la friction bloque net la vis — la fenêtre idéale est de 7 à 9 % d'humidité",
   "L'humidité des graines n'a aucune influence sur une presse mécanique",
   "Plus la graine est humide, plus le rendement en huile pure augmente",
   "Il faut toujours faire bouillir les graines dans l'eau juste avant pressage"
@@ -35,12 +35,12 @@ kind = "choice"
 prompt = "Laquelle de ces affirmations sur les acides gras, la cuisson et le rancissement est scientifiquement exacte ?"
 options = [
   "Les huiles riches en oméga-3 (cameline, noix) sont les plus stables à la friture",
-  "Lumière UV + O₂ + chaleur oxydent vite les doubles liaisons des poly-insaturés (oméga-3) : cameline et noix s'utilisent STRICTEMENT à cru et se gardent en verre ambré au frigo, tandis qu'olive et tournesol oléique supportent la cuisson",
+  "Lumière UV + O₂ + chaleur oxydent vite les doubles liaisons des polyinsaturés (oméga-3) : cameline et noix s'utilisent STRICTEMENT à cru et se gardent en verre ambré au réfrigérateur, tandis qu'olive et tournesol oléique supportent la cuisson",
   "Conserver une huile de cameline en bouteille transparente près de la cuisinière prolonge sa durée de vie",
   "Toutes les huiles végétales ont le même point de fumée de 220 °C"
 ]
 correct_index = 1
-explanation = "Les acides gras poly-insaturés (oméga-3 de la cameline et de la noix) s'oxydent très vite sous lumière, O₂ et chaleur : cru uniquement, flacon ambré au frigo. Les mono-insaturés (olive, tournesol oléique) résistent à la cuisson."
+explanation = "Les acides gras polyinsaturés (oméga-3 de la cameline et de la noix) s'oxydent très vite sous lumière, O₂ et chaleur : cru uniquement, flacon ambré au réfrigérateur. Les monoinsaturés (olive, tournesol oléique) résistent à la cuisson."
 
 [[questions]]
 id = "viv4-q4"
@@ -57,6 +57,6 @@ steps = [
   "Sécher et cribler soigneusement les graines ou cerneaux vers 7–9 % d'humidité (zéro caillou)",
   "Presser à froid à la vis sans fin (buse légèrement préchauffée, huile < 45 °C) ou au moulin collectif",
   "Laisser décanter l'huile brute 7 à 15 jours au frais et à l'obscurité sans filtrer à chaud",
-  "Soutirer l'huile limpide en petits flacons de verre ambré remplis à ras bord (frigo pour oméga-3)"
+  "Soutirer l'huile limpide en petits flacons de verre ambré remplis à ras bord (au réfrigérateur pour les oméga-3)"
 ]
 explanation = "Criblage et humidité 7–9 % → pressage à froid → décantation patiente 7–15 j par gravité → soutirage en verre ambré à l'abri de la lumière et de l'oxygène."

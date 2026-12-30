@@ -55,7 +55,7 @@ kind = "order"
 prompt = "Replacez ces 4 couches d'une tranchée d'électricité/eau dans l'ordre du FOND vers la SURFACE :"
 steps = [
   "Lit de sable / gravillon fin (10 cm) au fond de la tranchée",
-  "Pose des gaines TPC / PEHD espacées (≥ 20 cm entre élec et télécom)",
+  "Pose des gaines TPC / PEHD espacées (≥ 20 cm entre électricité et télécom)",
   "Enrobage de sable (15 cm au-dessus des gaines) sans cailloux coupants",
   "Grillage avertisseur de couleur (20–30 cm au-dessus des réseaux) puis remblaiement"
 ]

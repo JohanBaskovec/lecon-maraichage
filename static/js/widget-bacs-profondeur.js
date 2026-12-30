@@ -445,7 +445,7 @@ if (host) {
       if (current.balconyOverload) {
         validateMsg = {
           ok: false,
-          text: `Attention sécurité : à ${current.loadKgM2} kg/m², ce bac dépasse les 350 kg/m² (Eurocode 1) tolérés sur un balcon moderne standard. Ramenez la profondeur à 35 cm max ou décochez l'option balcon pour un jardin en pleine terre.`,
+          text: `Attention sécurité : à ${current.loadKgM2} kg/m², ce bac dépasse les 350 kg/m² (Eurocode 1) tolérés sur un balcon moderne standard. Ramenez la profondeur à 35 cm maximum ou décochez l'option balcon pour un jardin en pleine terre.`,
         };
         updateLiveSlots();
         return;

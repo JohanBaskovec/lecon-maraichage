@@ -30,7 +30,7 @@ meta: 3 vérifications en un coup d'œil
 
 - **1. Espèce & variété** : vérifiez la **précocité** (hâtive, d'été, d'hiver) — une laitue de printemps monte vite en graines en juillet.
 - **2. Label Bio (`AB`)** : garantit des semences issues de plantes cultivées sans pesticides de synthèse ni enrobage chimique.
-- **3. Reproductible vs hybride F1** : un **hybride F1 n'est pas un OGM** (croisement dirigé vigoureux en An 1, mais non fidèle si vous récoltez ses graines). Privilégiez les **semences paysannes / reproductibles** qui s'adaptent peu à peu à votre terroir.
+- **3. Reproductible ou hybride F1** : un **hybride F1 n'est pas un OGM** (croisement dirigé vigoureux la première année, mais non fidèle si vous récoltez ses graines). Privilégiez les **semences paysannes reproductibles** qui s'adaptent peu à peu à votre terroir.
 
 ---
 image: carte-sachet-verso.webp
@@ -40,19 +40,19 @@ ton: ochre
 titre: Verso : calendrier, profondeur & fraîcheur
 meta: La fiche technique complète du semis
 
-- **4. Fenêtre de semis** : adaptez au climat et à la **température du sol** — dès mars pour les rustiques (radis, pois, épinard, carotte), après les dernières gelées (sol ≥ 15 °C : mi-avril sur littoral doux, mi-mai en plaine, fin mai en montagne/Est) pour les frileux (haricots, courges).
-- **5. Profondeur, espacement & levée** : profondeur **2 à 3× l'épaisseur de la graine** *(laitue à **1–2 mm** à peine, et **thermodormance** au-delà de 25–28 °C, parfois dès 22–25 °C)* ; levée en **3–5 j** (radis), **8–10 j** (haricot) ou **14–21 j** (carotte, persil — ne relâchez pas l'arrosage !).
+- **4. Fenêtre de semis** : adaptez au climat et à la **température du sol** — dès mars pour les rustiques (radis, pois, épinard, carotte), après les dernières gelées (sol ≥ 15 °C : mi-avril sur littoral doux, mi-mai en plaine, fin mai en montagne et dans l'Est) pour les frileux (haricots, courges).
+- **5. Profondeur, espacement & levée** : profondeur **2 à 3 fois l'épaisseur de la graine** *(laitue à **1–2 mm** à peine, et **thermodormance** au-delà de 25–28 °C, parfois dès 22–25 °C)* ; levée en **3 à 5 jours** (radis), **8 à 10 jours** (haricot) ou **14 à 21 jours** (carotte, persil — ne relâchez pas l'arrosage !).
 - **6. Lot & validité** : vérifiez la date de conditionnement (primordiale pour panais, oignon, carotte et persil).
 
 ===
-**Astuce anti-oubli** : notez au **crayon à papier graphite** sur une étiquette bois la variété et la date du semis dès la fermeture du sillon (le feutre s'efface au soleil en 3 semaines ; le graphite résiste toute la saison).
+**Astuce anti-oubli** : notez au **crayon à papier graphite** sur une étiquette en bois la variété et la date du semis dès la fermeture du sillon (le feutre s'efface au soleil en 3 semaines ; le graphite résiste toute la saison).
 :::
 
-:::retenir Où se procurer de bonnes graines bio en Année 1 ?
+:::retenir Où se procurer de bonnes graines bio la première année ?
 Inutile de vous perdre devant un rayon de grande surface surchauffé ! Quatre circuits fiables garantissent des semences fraîches et vigoureuses :
 - **Les artisans semenciers bio et paysans** (vente directe en ligne ou en magasin bio) : lots récents, taux de germination testés et variétés reproductibles goûteuses *(nous détaillons le choix des variétés au [chapitre 10.1](/cours/choisir-varietes-et-graines))*.
 - **Les grainothèques municipales** (souvent installées gratuitement dans les médiathèques) et les **trocs de graines locaux** : idéal pour démarrer à budget zéro avec des variétés déjà adaptées à votre climat !
-- **Trois vérifications rapides sur le sachet** : présence du logo **AB** (Agriculture Biologique), mention **reproductible / population** (hors F1) et **date limite d'utilisation ou année de conditionnement** récente (primordial pour carottes, panais et oignons).
+- **Trois vérifications rapides sur le sachet** : présence du logo **AB** (agriculture biologique), mention **reproductible / population** (hors F1) et **date limite d'utilisation ou année de conditionnement** récente (primordial pour carottes, panais et oignons).
 :::
 
 :::terrain Conserver ses sachets entamés (et tester de vieilles graines)
@@ -80,7 +80,7 @@ Une fois les graines recouvertes de terre fine, **tassez légèrement le rang av
 - En pressant doucement, vous créez un **contact intime terre-graine** et rétablissez des pores microscopiques qui font remonter l'humidité des profondeurs vers la graine par **capillarité** (comme un morceau de sucre qui boit le café !).
 - **Attention en sol argileux ou limoneux battant** : un plombage trop énergique forme une **croûte dure** que les jeunes germes ne percent plus ! Dans ces terres, recouvrez les graines fines (carottes, radis, laitues) d'un fin voile de **compost tamisé ou de terreau de semis** plutôt que de terre lourde, et tassez très légèrement.
 
-### 5. Arroser en pluie fine — et ne JAMAIS laisser sécher pendant la levée
+### 5. Arroser en pluie fine — et ne jamais laisser sécher pendant la levée
 Arrosez immédiatement avec la pomme fine orientée **vers le haut**. Tant que la graine n'est pas sortie, la surface du sol doit rester **constamment fraîche** : si une graine de carotte qui vient juste de sortir sa minuscule radicule sèche ne serait-ce qu'un après-midi brûlant, elle meurt instantanément.
 
 **L'astuce infaillible pour réussir les carottes** : posez directement sur le rang semé et arrosé une bande de **toile de jute humide** (ou une vieille planche de bois légère) et arrosez à travers la toile. Elle bloque le soleil et le vent, garde une fraîcheur constante pendant 10 à 15 jours et empêche la battance — soulevez-la chaque jour **dès le 6ᵉ–7ᵉ jour** (les carottes lèvent plus vite en sol chaud) et **retirez-la dès que les premiers germes blancs pointent** !
@@ -101,7 +101,7 @@ ton: ochre
 titre: 1. Carotte
 meta: 2 fines aiguilles linéaires opposées
 
-Très étroites et allongées, vite suivies au centre par la 1ʳᵉ vraie feuille finement découpée (levée lente : 14–21 j).
+Très étroites et allongées, vite suivies au centre par la 1ʳᵉ vraie feuille finement découpée (levée lente : 14 à 21 jours).
 
 ---
 image: carte-cotyledon-radis.webp
@@ -121,7 +121,7 @@ ton: forest
 titre: 3. Laitue
 meta: 2 petites palettes ovales-spatulées
 
-Vert tendre, à sommet bien arrondi, soulevées juste au ras du sol (levée en 5–10 j).
+Vert tendre, à sommet bien arrondi, soulevées juste au ras du sol (levée en 5 à 10 jours).
 
 ---
 image: carte-cotyledon-betterave.webp
@@ -168,7 +168,7 @@ image: carte-cotyledon-oignon.webp
 alt: Jeune pousse d'oignon formant un seul brin cylindrique vert plié en crosse portant la graine noire au bout
 badge: Amaryllidacées
 ton: slate
-titre: 8. Oignon & poireau (monocot.)
+titre: 8. Oignon & poireau (monocotylédones)
 meta: 1 seul brin cylindrique plié en crosse
 
 Sort en épingle à cheveux avant de se redresser, portant souvent encore la petite graine noire au sommet !
@@ -180,7 +180,7 @@ Sort en épingle à cheveux avant de se redresser, portant souvent encore la pet
 :::retenir L'éclaircissage : un mal nécessaire (et la précaution mouche de la carotte)
 Même en semant soigneusement, les petites graines (radis, carottes, navets, betteraves) lèvent souvent un peu trop serrées. Dès que les plants ont **2 à 4 vraies feuilles**, il faut **éclaircir** : retirez les plants en trop pour laisser l'espacement final entre deux légumes. Faites-le sur terre humide ou coupez aux ciseaux au ras du sol pour ne pas déraciner le voisin. Les jeunes pousses éclaircies de **radis, betteraves, laitues et navets** se mangent délicieusement en salade !
 
-**Précaution indispensable pour les carottes** : l'odeur aromatique (composés volatils) dégagée par les fanes froissées attire la **mouche de la carotte** (*Chamaepsila rosae*, ex-*Psila rosae*), dont le **pic de vol et de ponte a lieu en fin d'après-midi / soirée calme (16 h–20 h)** et dont la larve creuse des galeries dans les racines. Éclaircissez toujours vos carottes **tôt le matin ou par temps frais, couvert et légèrement venteux** (jamais en soirée calme !), **évacuez immédiatement les fanes arrachées loin de la planche** (au compost fermé), puis **arrosez légèrement le rang** pour refermer la terre autour des collets et masquer les odeurs — et protégez idéalement sous filet maille 0,8 mm.
+**Précaution indispensable pour les carottes** : l'odeur aromatique (composés volatils) dégagée par les fanes froissées attire la **mouche de la carotte** (*Chamaepsila rosae*, ex-*Psila rosae*), dont le **pic de vol et de ponte a lieu en fin d'après-midi ou en soirée calme (16 h–20 h)** et dont la larve creuse des galeries dans les racines. Éclaircissez toujours vos carottes **tôt le matin ou par temps frais, couvert et légèrement venteux** (jamais en soirée calme !), **évacuez immédiatement les fanes arrachées loin de la planche** (au compost fermé), puis **arrosez légèrement le rang** pour refermer la terre autour des collets et masquer les odeurs — et protégez idéalement sous filet maille 0,8 mm.
 :::
 
 {{figure:eclaircissage-carottes.webp|Planche 4 — L'éclaircissage délicat aux ciseaux : couper les jeunes pousses de carottes en excès au ras de la terre préserve intactes les fines racines des plants voisins que vous gardez.|Illustration aquarelle d'une main éclaircissant un rang de jeunes carottes avec de petits ciseaux en acier}}
@@ -195,7 +195,7 @@ Voici un aide-mémoire prêt à l'emploi pour organiser vos premiers semis direc
 | **Laitue** | 1 à 2 mm | 25 à 30 cm | **3 rangs** (en quinconce) | 5 à 10 jours |
 | **Carotte** | 0,5 cm | 3 à 4 cm | **3 à 4 rangs** (tous les 20 cm) | 14 à 21 jours |
 | **Betterave** | 1,5 à 2 cm | 10 à 15 cm | **3 rangs** (tous les 25 cm) | 7 à 12 jours |
-| **Épinard / Mâche** | 0,5 à 1 cm | 5 à 8 cm | **4 rangs** (tous les 18–20 cm) | 6–10 j (épinard) / 10–20 j (mâche) |
+| **Épinard / Mâche** | 0,5 à 1 cm | 5 à 8 cm | **4 rangs** (tous les 18–20 cm) | 6 à 10 jours (épinard) / 10 à 20 jours (mâche) |
 | **Petit pois** | 2 à 3 cm | 3 à 5 cm | **2 rangs** (espacés de 40 cm) | 8 à 12 jours |
 | **Haricot nain** | 2,5 à 3 cm | 5 à 8 cm (ou **poquet** — petit trou regroupant 4–5 graines — tous les 35 cm) | **2 rangs** (espacés de 40 cm) | 8 à 10 jours |
 | **Courgette / Courge** | 2 à 3 cm | 80 à 100 cm | **1 rang central** | 6 à 10 jours |
@@ -212,8 +212,8 @@ ton: ochre
 titre: Courgette, courge & tomate
 meta: Sur le rang : 80–100 cm (tomate 50–70 cm)
 
-- **Profondeur** : 2–3 cm (semis courgette/courge).
-- **Levée** : 6–10 jours ; un seul rang centré laisse la place au grand feuillage couvre-sol.
+- **Profondeur** : 2 à 3 cm (semis courgette et courge).
+- **Levée** : 6 à 10 jours ; un seul rang centré laisse la place au grand feuillage couvre-sol.
 
 ---
 image: carte-espacement-2-rangs.webp
@@ -223,8 +223,8 @@ ton: forest
 titre: Haricot nain & petit pois
 meta: 2 rangs espacés de 40 cm
 
-- **Haricot** : 5–8 cm sur le rang (ou poquet 4–5 graines / 35 cm), prof. 2,5–3 cm.
-- **Petit pois** : 3–5 cm sur le rang, prof. 2–3 cm (levée 8–12 j).
+- **Haricot** : 5 à 8 cm sur le rang (ou poquet de 4–5 graines tous les 35 cm), profondeur 2,5 à 3 cm.
+- **Petit pois** : 3 à 5 cm sur le rang, profondeur 2 à 3 cm (levée en 8 à 12 jours).
 
 ---
 image: carte-espacement-3-rangs.webp
@@ -234,8 +234,8 @@ ton: forest
 titre: Laitue & betterave
 meta: 3 rangs espacés de 25 cm (en quinconce)
 
-- **Laitue** : 25–30 cm en quinconce, prof. **1–2 mm**.
-- **Betterave** : 10–15 cm sur le rang, prof. 1,5–2 cm (levée 7–12 j).
+- **Laitue** : 25 à 30 cm en quinconce, profondeur **1 à 2 mm**.
+- **Betterave** : 10 à 15 cm sur le rang, profondeur 1,5 à 2 cm (levée en 7 à 12 jours).
 
 ---
 image: carte-espacement-4-rangs.webp
@@ -245,8 +245,8 @@ ton: terracotta
 titre: Carotte, radis, épinard & mâche
 meta: 4 rangs espacés de 18–20 cm (radis 4–5 rangs)
 
-- **Carotte** : 3–4 cm sur le rang, prof. 0,5 cm (levée 14–21 j, toile de jute humide + filet 0,8 mm).
-- **Radis** : 2–3 cm (prof. 1 cm) ; **épinard / mâche** : 5–8 cm (prof. 0,5–1 cm).
+- **Carotte** : 3 à 4 cm sur le rang, profondeur 0,5 cm (levée en 14 à 21 jours, toile de jute humide et filet 0,8 mm).
+- **Radis** : 2 à 3 cm (profondeur 1 cm) ; **épinard et mâche** : 5 à 8 cm (profondeur 0,5 à 1 cm).
 
 ===
 **Pourquoi 80 cm ?** On atteint le centre depuis chaque passe-pieds (35–40 cm) sans jamais marcher sur la terre, et tous vos voiles P17 et filets sur arceaux (largeur 2 m) deviennent interchangeables !
@@ -273,7 +273,7 @@ titre: 1. Graine intacte & sèche
 meta: Manque d'eau, mauvais plombage ou semis trop profond
 
 - **Ce que vous observez** : graine dure intacte ou minuscule radicule sèche morte en chemin.
-- **Réflexe correctif** : semez à **2–3× l'épaisseur**, plombez doucement et gardez la surface fraîche en continu (toile de jute humide sur carottes ; *laitue > 25 °C = thermodormance*).
+- **Réflexe correctif** : semez à **2 à 3 fois l'épaisseur**, plombez doucement et gardez la surface fraîche en continu (toile de jute humide sur carottes ; *laitue > 25 °C = thermodormance*).
 
 ---
 image: carte-autopsie-pourrie.webp
@@ -281,7 +281,7 @@ alt: Coupe de sol froid et gorgé d'eau montrant une graine gonflée et pourrie
 badge: Cas 2
 ton: slate
 titre: 2. Gonflée & pourrie
-meta: Sol trop froid et/ou noyé (asphyxie)
+meta: Sol trop froid ou noyé (asphyxie)
 
 - **Ce que vous observez** : graine molle, grisâtre, qui s'écrase en bouillie dans la terre froide (classique sur haricots ou courges sous 15 °C).
 - **Réflexe correctif** : vérifiez la **température du sol** (≥ 15 °C pour haricot et courge) et semez uniquement sur terre ressuyée.
@@ -292,10 +292,10 @@ alt: Coupe de sol craquelé par une croûte de battance bloquant un germe pâle 
 badge: Cas 3
 ton: terracotta
 titre: 3. Germe tordu sous croûte
-meta: Croûte de battance imperméable (sol limoneux/argileux)
+meta: Croûte de battance imperméable (sol limoneux ou argileux)
 
 - **Ce que vous observez** : croûte dure en surface, jeunes pousses pâles repliées en Z dessous.
-- **Réflexe correctif** : refermez les sillons fins avec un **voile de compost tamisé** (ou terreau de semis), arrosez pomme fine vers le haut et gardez de petits grumeaux.
+- **Réflexe correctif** : refermez les sillons fins avec un **voile de compost tamisé** (ou terreau de semis), arrosez avec la pomme fine tournée vers le haut et gardez de petits grumeaux.
 
 ---
 image: carte-autopsie-predateurs.webp
@@ -305,14 +305,14 @@ ton: terracotta
 titre: 4. Sillon vide ou rasé
 meta: Oiseaux, mulots, fourmis ou limaces !
 
-- **Ce que vous observez** : terre grattée, graines disparues ou cotylédons rasés en une nuit + traces de mucus.
-- **Réflexe correctif** : posez aussitôt **branchages ou filet léger** (oiseaux/chats) et planche-piège ou sortie lampe frontale (voir le kit de survie au [chapitre 5.3](/cours/plants-legumes-premieres-recoltes)).
+- **Ce que vous observez** : terre grattée, graines disparues ou cotylédons rasés en une nuit avec traces de mucus.
+- **Réflexe correctif** : posez aussitôt **branchages ou filet léger** (contre les oiseaux et les chats) et planche-piège ou ramassage à la lampe frontale (voir le kit de survie au [chapitre 5.3](/cours/plants-legumes-premieres-recoltes)).
 :::
 
 {{widget:atelier-autopsie-semis|Enquête au sillon : pourquoi ce semis n'a-t-il pas levé ?}}
 
 ## Atelier interactif : décryptez le sachet et semez sans erreur
 
-Mettez vos connaissances en pratique sur 4 sachets de légumes incontournables (Radis, Carotte, Haricot nain et Courge) : choisissez le bon mois, la bonne profondeur et le bon espacement pour réussir les 4 missions !
+Mettez vos connaissances en pratique sur 4 sachets de légumes incontournables (radis, carotte, haricot nain et courge) : choisissez le bon mois, la bonne profondeur et le bon espacement pour réussir les 4 missions !
 
 {{widget:sachet-graines|Atelier interactif : décrypter un sachet et régler son semis}}

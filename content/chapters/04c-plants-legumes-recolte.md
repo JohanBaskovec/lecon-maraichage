@@ -1,4 +1,4 @@
-Vous savez désormais réussir vos semis directs et vos godets — mais en première année, il est tout aussi malin d'**acheter quelques plants bio prêts à planter** (tomates, courgettes, aubergines, aromatiques) chez un maraîcher local, de miser sur des **légumes « victoire garantie »**, de protéger vos jeunes pousses durant les **15 premiers jours critiques**, puis de **cueillir au bon geste** pour prolonger vos récoltes des semaines durant !
+Vous savez désormais réussir vos semis directs et vos godets — mais en première année, il est tout aussi judicieux d'**acheter quelques plants bio prêts à planter** (tomates, courgettes, aubergines, aromatiques) chez un maraîcher local, de miser sur des **légumes « victoire garantie »**, de protéger vos jeunes pousses durant les **15 premiers jours critiques**, puis de **cueillir au bon geste** pour prolonger vos récoltes des semaines durant !
 
 {{figure:choisir-plants-premiere-recolte.webp|Planche 1 — Les quatre piliers d'un premier mois réussi : choisir des plants bio trapus au marché, miser sur un panier de légumes faciles, protéger les jeunes levées des limaces et récolter au petit matin dans un panier ajouré.|Illustration aquarelle d'un panier de premiers légumes bio (radis, laitue, haricots, courgette) à côté de deux jeunes plants de tomate trapus en godets de terre cuite}}
 
@@ -30,7 +30,7 @@ ton: terracotta
 titre: Plant stressé, filé ou bloqué
 meta: Signes de faim, d'étroitesse ou de parasites
 
-- **Fleurs / fruit prématurés** : signe de stress dans un pot trop étroit — un plant plus jeune et non fleuri le rattrapera en 3 semaines !
+- **Fleurs ou fruits prématurés** : signe de stress dans un pot trop étroit — un plant plus jeune et non fleuri le rattrapera en 3 semaines !
 - **Revers des feuilles infesté** : retournez toujours une feuille pour vérifier l'absence de **pucerons**, d'**aleurodes** (mouches blanches) ou de taches brunes.
 - **Tige fine pâle & chignon brun** : plant filé sous serre chaude et racines brunes en spirale serrée.
 
@@ -54,9 +54,9 @@ ton: ochre
 titre: 1. Pomme de terre (*Solanum tuberosum*)
 meta: Mars–avril (sol ≥ 8–10 °C, hors fortes gelées)
 
-- **Pré-germination** : 3–4 sem. en clayette à la **lumière fraîche (10–15 °C)** pour obtenir des **germes courts (1–2 cm), trapus et vert-violacé** *(éviter les longs germes blancs cassants qui filent dans le noir)*.
-- **Plantation** : **plants certifiés bio** uniquement (jamais alimentaires de supermarché), **germes vers le haut à 10–12 cm**, tous les **35–40 cm** (2 rangs / 80 cm).
-- **Soin** : compost mûr OK, **jamais de fumier frais** (gale commune, *Streptomyces scabiei*) ; **buttez** dès 20 cm de feuillage ([chapitres 6.2](/cours/tuteurage-taille-irrigation) & [13.1](/cours/maitrise-solanacees)).
+- **Pré-germination** : 3 à 4 semaines en clayette à la **lumière fraîche (10–15 °C)** pour obtenir des **germes courts (1–2 cm), trapus et vert-violacé** *(éviter les longs germes blancs cassants qui filent dans le noir)*.
+- **Plantation** : **plants certifiés bio** uniquement (jamais de pommes de terre alimentaires de supermarché), **germes vers le haut à 10–12 cm**, tous les **35–40 cm** (2 rangs sur 80 cm).
+- **Soin** : compost mûr bienvenu, **jamais de fumier frais** (gale commune, *Streptomyces scabiei*) ; **buttez** dès 20 cm de feuillage ([chapitres 6.2](/cours/tuteurage-taille-irrigation) & [13.1](/cours/maitrise-solanacees)).
 
 ---
 image: carte-tubercule-ail.webp
@@ -64,11 +64,11 @@ alt: Coupe de sol aquarelle d'un caïeu d'ail planté pointe vers le haut sur pe
 badge: Caïeu extérieur
 ton: slate
 titre: 2. Ail (*Allium sativum*)
-meta: Oct.–déc. (blanc/violet) · fév.–mars (rose)
+meta: Octobre–décembre (blanc/violet) · février–mars (rose)
 
 - **Sélection** : plants certifiés sains ; choisissez les **plus gros caïeux extérieurs** de la tête.
-- **Plantation** : **pointe vers le haut** (plateau plat en bas) à **2–3 cm sous terre** *(affleurante sur petite butte / billon drainant en terre argileuse)*, tous les **12–15 cm** (3 rangs / 80 cm).
-- **Froid & sol** : l'ail blanc/violet a besoin du froid hivernal pour se diviser en 8–12 gousses. **Zéro compost frais, zéro fumier frais et zéro eau stagnante**.
+- **Plantation** : **pointe vers le haut** (plateau plat en bas) à **2–3 cm sous terre** *(affleurante sur petite butte / billon drainant en terre argileuse)*, tous les **12–15 cm** (3 rangs sur 80 cm).
+- **Froid & sol** : l'ail blanc ou violet a besoin du froid hivernal pour se diviser en 8 à 12 gousses. **Zéro compost frais, zéro fumier frais et zéro eau stagnante**.
 
 ---
 image: carte-tubercule-oignon.webp
@@ -76,30 +76,30 @@ alt: Coupe de sol aquarelle comparant un petit bulbille d'oignon idéal (10–16
 badge: Bulbille
 ton: terracotta
 titre: 3. Oignon & échalote
-meta: Mars–avril (fév.–mars doux ; oct.–nov. échalote grise)
+meta: Mars–avril (février–mars en climat doux ; octobre–novembre pour l'échalote grise)
 
-- **Plantation** : enfoncez **pointe affleurant tout juste la surface (0,5–1 cm max)**, tous les **10–12 cm** (15–18 cm pour l'échalote), 3–4 rangs / 80 cm *(l'**échalote grise**, A. oschaninii, se plante à l'automne)*.
+- **Plantation** : enfoncez **pointe affleurant tout juste la surface (0,5 à 1 cm au maximum)**, tous les **10–12 cm** (15–18 cm pour l'échalote), 3–4 rangs sur 80 cm *(l'**échalote grise**, Allium oschaninii, se plante à l'automne)*.
 - **Triez vos calibres** : gardez les **petits calibres fermes (10–16 mm)** pour la garde ! Les gros (**> 18–20 mm**) vernalisent au froid printanier et montent en fleurs ([chapitre 13.2](/cours/maitrise-racines-alliacees) — mangez-les en oignons frais).
 - **Sol & eau** : **zéro compost frais ni fumier**, stoppez l'arrosage dès que le feuillage jaunit et se couche.
 :::
 
-## Le panier express des 8 légumes « victoire garantie » dès l'Année 1
+## Le panier express des 8 légumes « victoire garantie » dès la première année
 
 Inutile d'attendre le [chapitre 8.1](/cours/calendrier-premiere-saison) (où nous bâtirons votre calendrier complet mois par mois) pour savoir quoi cultiver dès cette semaine : ces **8 valeurs sûres** pardonnent les petites erreurs de débutant, donnent des récoltes généreuses sur 2 à 4 planches et couvrent toute l'année :
 
-| Légume facile | Mode idéal en An 1 | Récolte après semis/plant | Pourquoi c'est un champion débutant |
+| Légume facile | Mode idéal en année 1 | Récolte après semis / plantation | Pourquoi c'est un champion débutant |
 | :--- | :--- | :--- | :--- |
-| **Radis (de 18 jours ou rond)** | Semis direct (mars–sept.) | **3 à 4 semaines** | Première victoire ultra-rapide qui libère vite la planche ! |
+| **Radis (de 18 jours ou rond)** | Semis direct (mars–septembre) | **3 à 4 semaines** | Première victoire ultra-rapide qui libère vite la planche ! |
 | **Laitue à couper / Batavia** | Semis direct ou plants bio | **5 à 7 semaines** | Repousse après cueillette feuille à feuille (jusqu'à 3–4 récoltes). |
 | **Épinard / Mâche** | Semis direct (printemps & automne) | **6 à 8 semaines** | Adorent le frais, quasi zéro ravageur et couvrent le sol l'hiver. |
 | **Haricot vert nain** | Semis direct (dès sol ≥ 15 °C) | **8 semaines** | Grosse graine facile à semer ; fixe une part de son propre azote (transformation du `N₂` de l'air en `NH₄⁺` par symbiose) et laisse un reliquat si l'on laisse les racines en terre. |
 | **Courgette non coureuse** | 1–2 plants bio ou semis godet | **6 à 8 semaines** | **2 pieds suffisent** largement pour une famille de 4 personnes ! |
 | **Tomate cerise ou précoce** | 4–6 plants bio locaux (mai) | **8 à 10 semaines** | Les tomates cerises et variétés précoces mûrissent vite et résistent mieux aux aléas. |
-| **Betterave ou Carotte nantaise** | Semis direct (après faux-semis) | **10 à 12 semaines** | La betterave lève sans caprice et ses jeunes feuilles se mangent aussi en salade. |
+| **Betterave ou carotte nantaise** | Semis direct (après faux-semis) | **10 à 12 semaines** | La betterave lève sans caprice et ses jeunes feuilles se mangent aussi en salade. |
 | **Aromatiques (basilic, persil, ciboulette)** | 3 godets bio en bordure | **Continu** | Parfument la cuisine chaque jour et attirent les insectes alliés en fleurs. |
 
 :::retenir L'erreur du collectionneur pressé
-En Année 1, mieux vaut réussir magnifiquement **6 à 8 espèces simples** que de semer 25 légumes exigeants (chou-fleur, melon, céleri-rave, artichaut) dont les soins complexes vous décourageraient. Pour calibrer le nombre exact de pieds ou de mètres de rang selon la taille de votre foyer (1–2 pers. vs 4 pers.), consultez notre tableau de dimensionnement au [chapitre 4.2](/cours/plan-potager-associations-vivaces) — et élargissez tranquillement votre palette dès la saison 2 grâce au [Répertoire des 48 légumes](/legumes) !
+La première année, mieux vaut réussir magnifiquement **6 à 8 espèces simples** que de semer 25 légumes exigeants (chou-fleur, melon, céleri-rave, artichaut) dont les soins complexes vous décourageraient. Pour calibrer le nombre exact de pieds ou de mètres de rang selon la taille de votre foyer (1–2 personnes ou 4 personnes), consultez notre tableau de dimensionnement au [chapitre 4.2](/cours/plan-potager-associations-vivaces) — et élargissez tranquillement votre palette dès la saison 2 grâce au [Répertoire des 70 légumes](/legumes) !
 :::
 
 ## Le kit de survie des 15 premiers jours (ravageurs, météo & arrosage)
@@ -142,7 +142,7 @@ Provoquée par *Pythium* ou *Rhizoctonia* en terreau saturé d'eau : arrosez tou
 :::
 
 :::cartes id=kit-survie-quinze-jours cols=3
-@titre B. Les 3 parades bio immédiates (dès le jour du semis ou repiquage)
+@titre B. Les 3 parades bio immédiates (dès le jour du semis ou du repiquage)
 @soustitre Des gestes préventifs simples qui divisent les pertes par cinq dès la première quinzaine.
 
 ---
@@ -151,7 +151,7 @@ alt: Jeune laitue entourée d'un cercle de terre nue de 5 cm dégageant le paill
 badge: Parade 1
 ton: forest
 titre: Anti-limaces : cercle nu + planche-piège
-meta: 5 min à la lampe frontale le soir humide
+meta: 5 min à la lampe frontale par soirée humide
 
 - **Écartez le paillis sur 5 cm** autour des jeunes collets et posez une **planche-piège** (ou tuile humide) à relever au matin.
 - En cas de forte invasion : **phosphate ferrique** utilisable en bio (à dose fine, jamais de métaldéhyde).
@@ -185,7 +185,7 @@ Avant de maîtriser tout le pilotage estival au [chapitre 6.1](/cours/pailler-et
 
 | Stade sur la planche | Fréquence par temps sec (hors pluie ≥ 10 mm) | Le bon geste |
 | :--- | :--- | :--- |
-| **Semis direct en cours de levée** *(avant la sortie des pousses)* | **Tous les 1 à 2 jours** *(voire matin et soir par vent sec/chaud sur carottes)* | Pluie ultra-fine à la **pomme vers le haut** (ou à travers une toile de jute) pour garder les 2 premiers centimètres constamment frais. |
+| **Semis direct en cours de levée** *(avant la sortie des pousses)* | **Tous les 1 à 2 jours** *(voire matin et soir par vent sec ou temps chaud sur carottes)* | Pluie ultra-fine à la **pomme vers le haut** (ou à travers une toile de jute) pour garder les 2 premiers centimètres constamment frais. |
 | **Jeune plant fraîchement repiqué** *(J1 à J7–J10)* | **Tous les 2 à 3 jours** (1 L au pied dans la cuvette) | Le temps que les racines quittent la motte et explorent la terre autour. |
 | **Plant installé** *(au-delà de 15 jours, sol paillé)* | **1 à 2 fois par semaine seulement** (arrosage copieux : 10–15 L/m²) | Faites toujours le **test du doigt à 5 cm** : si la terre est fraîche dessous, **n'arrosez pas !** |
 

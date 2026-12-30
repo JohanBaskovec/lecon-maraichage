@@ -54,7 +54,7 @@ id = "aut-hab-q5"
 kind = "order"
 prompt = "Replacez ces 4 maillons d'une chaîne solaire autonome dans le bon ordre (du soleil jusqu'au tableau maison) :"
 steps = [
-  "Panneaux photovoltaïques orientés Sud (inclinaison lat. +10–15° en site isolé)",
+  "Panneaux photovoltaïques orientés Sud (inclinaison latitude +10–15° en site isolé)",
   "Coffret de protection DC (sectionneur + parafoudre) puis régulateur MPPT",
   "Parc de batteries LiFePO₄ (+ BMS et fusible principal < 15 cm du positif)",
   "Convertisseur pur sinus 230 V puis tableau AC (30 mA + terre ≤ 100 Ω)"

@@ -13,7 +13,7 @@ options = [
   "Installer une haie brise-vent dense de conifères au Sud pour protéger les planches des vents chauds."
 ]
 correct_index = 1
-explanation = "Les porte-greffes nanisants ou semi-nanisants (M9, M26, Cognassier Adams) conduits en espalier ou axe Nord–Sud procurent une ombre mobile tamisée bienvenue en canicule (−3 à −5 °C) tout en préservant l'ensoleillement et sans concurrencer les légumes."
+explanation = "Les porte-greffes nanisants ou semi-nanisants (M9, M26, cognassier Adams) conduits en espalier ou axe Nord–Sud procurent une ombre mobile tamisée bienvenue en canicule (−3 à −5 °C) tout en préservant l'ensoleillement et sans concurrencer les légumes."
 
 [[questions]]
 id = "agr-q2"
@@ -81,7 +81,7 @@ kind = "choice"
 prompt = "À quoi sert le cernage racinaire hivernal initial (coupe à la bêche ou sous-soleuse sur 30–35 cm en limite de bande tampon les 3–4 premières années) le long d'arbres vigoureux bordant des planches ?"
 options = [
   "À tuer définitivement l'arbre pour le remplacer par des tomates",
-  "À couper les racines traçantes superficielles côté légumes afin de forcer l'arbre à enraciner en profondeur (> 50 cm), limitant la concurrence en surface et créant un filet de sécurité minéral",
+  "À couper les racines traçantes superficielles côté légumes afin de forcer l'arbre à s'enraciner en profondeur (> 50 cm), limitant la concurrence en surface et créant un filet de sécurité minéral",
   "À empêcher les mycorhizes de s'installer dans le sol",
   "À augmenter la largeur d'ombre projetée sur le potager"
 ]

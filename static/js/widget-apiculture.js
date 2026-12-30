@@ -45,7 +45,7 @@ if (host) {
       alerts.push("Plantez une trame mellifère 9 mois (saule, phacélie, bourrache, trèfle, thym, lierre) pour éviter les disettes d'août et soutenir tous les pollinisateurs.");
     }
     alerts.push("Obligatoire dès la 1ʳᵉ ruche : déclaration annuelle NAPI (sept.–déc.) et protocole sanitaire bio contre Varroa destructor.");
-    alerts.push("Sécurité alimentaire (ANSES / OMS) : ne JAMAIS donner de miel aux nourrissons de moins de 1 an (risque de botulisme infantile).");
+    alerts.push("Sécurité alimentaire (ANSES / OMS) : ne JAMAIS donner de miel aux nourrissons de moins d'un an (risque de botulisme infantile).");
 
     return { honeyKg, waxG, capex, alerts, verdict };
   }
@@ -65,7 +65,7 @@ if (host) {
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Récolte douce estimée (hausse)</span>
-            <strong class="calc-kpi-val">~${r.honeyKg.toLocaleString("fr-FR")} kg miel / an</strong>
+            <strong class="calc-kpi-val">~${r.honeyKg.toLocaleString("fr-FR")} kg de miel / an</strong>
             <small>En laissant les réserves hivernales dans le corps</small>
           </div>
           <div class="calc-kpi">
@@ -74,7 +74,7 @@ if (host) {
             <small>Baume outils bois/acier &amp; mastic de greffage</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Budget matériel départ</span>
+            <span class="calc-kpi-label">Budget matériel de départ</span>
             <strong class="calc-kpi-val">~${r.capex.toLocaleString("fr-FR")} €</strong>
             <small>Ruches, essaims, combinaison, enfumoir (hors extracteur)</small>
           </div>

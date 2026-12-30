@@ -23,7 +23,7 @@ const CASES = [
   },
   {
     id: "myt-2",
-    title: "« Le marc de café pur sur le semis protège des limaces et booste les jeunes pousses »",
+    title: "« Le marc de café pur sur le semis protège des limaces et stimule les jeunes pousses »",
     scene:
       "Vous récupérez 2 kg de marc de café au bureau et hésitez entre le répandre en couche épaisse sur votre sillon de radis ou le mettre au compost.",
     options: [

@@ -19,7 +19,7 @@ const SCALE_ADVICE = {
   "balcon-pot":
     "En pots profonds (30 à 60 L percés et drainés), misez sur les petits fruits compacts, les agrumes à hiverner au frais (4–10 °C) et les variétés naines autofertiles : arrosage régulier et apport de compost chaque printemps font toute la différence.",
   "petit-jardin":
-    "Dans un petit jardin, privilégiez les porte-greffes nanisants ou semi-nanisants (M9, Gisela 5, Saint-Julien, cognassier), les formes palissées le long d'un mur et une bande de petits fruits qui produisent dès la 1re ou 2e année.",
+    "Dans un petit jardin, privilégiez les porte-greffes nanisants ou semi-nanisants (M9, Gisela 5, Saint-Julien, cognassier), les formes palissées le long d'un mur et une bande de petits fruits qui produisent dès la 1ʳᵉ ou 2ᵉ année.",
   verger:
     "Sur 200 à 1 000 m², combinez arbres demi-tige orientés Nord–Sud, lianes sur pergola et haie fruitière brise-vent côté vent dominant (noisetier, sureau, amélanchier, argousier) pour étaler les récoltes de mai à décembre.",
   "grand-verger":
@@ -353,7 +353,7 @@ function initFruitsDirectory() {
         </div>
         <p class="animal-guide-advice">${escapeHtml(SCALE_ADVICE[scale] || "")}</p>
         <div class="fruit-coverage-strip" aria-label="Nombre de fruitiers en récolte par mois">
-          <span class="fruit-cov-label">Étalement des récoltes (nb d'espèces / mois) :</span>
+          <span class="fruit-cov-label">Étalement des récoltes (nombre d'espèces / mois) :</span>
           <div class="fruit-cov-months">${monthStripHtml}</div>
         </div>
         ${

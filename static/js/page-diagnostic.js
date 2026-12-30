@@ -105,7 +105,7 @@ function initDiagnosticPage() {
 
     if (!wizPlant) {
       wizMount.innerHTML = `
-        <p class="wiz-step-label"><strong>Étape 1 / 3 :</strong> Quelle culture est touchée (ou observez-vous un insecte) ?</p>
+        <p class="wiz-step-label"><strong>Étape 1 / 3 :</strong> Quelle culture, quel animal ou quelle zone du jardin est concerné ?</p>
         <div class="wiz-btn-grid">
           ${PLANT_GROUPS.map(
             (p) =>
@@ -135,7 +135,7 @@ function initDiagnosticPage() {
       const availableZones = Array.from(new Set(plantMatches.map((c) => c.category)));
       const plantLabel = PLANT_GROUPS.find((p) => p.id === wizPlant)?.label || wizPlant;
       wizMount.innerHTML = `
-        <p class="wiz-crumb">Culture choisie : <strong>${escapeHtml(plantLabel)}</strong></p>
+        <p class="wiz-crumb">Domaine choisi : <strong>${escapeHtml(plantLabel)}</strong></p>
         <p class="wiz-step-label"><strong>Étape 2 / 3 :</strong> Où observez-vous le problème ?</p>
         <div class="wiz-btn-grid">
           ${availableZones

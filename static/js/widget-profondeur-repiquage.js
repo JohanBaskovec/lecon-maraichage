@@ -52,7 +52,7 @@ if (host) {
         "Trop profond ! À cette hauteur, vous enterrez le feuillage actif et le bourgeon terminal : les feuilles humides pourrissent au contact de la terre et le plant étouffe.",
       callouts: [
         { y: 78, label: "Bourgeon apical" },
-        { y: 136, label: "1res vraies feuilles" },
+        { y: 136, label: "1ʳᵉˢ vraies feuilles" },
         { y: 158, label: "Cotylédons" },
         { y: 184, label: "Collet" },
         { y: 222, label: "Motte & racines" },
@@ -116,7 +116,7 @@ if (host) {
         "Trop profond ! Ne recouvrez jamais le bourgeon central (le cœur) du chou : enseveli sous la terre humide, il devient borgne et ne pourra plus former de pomme.",
       callouts: [
         { y: 96, label: "Cœur (à dégager)" },
-        { y: 138, label: "1res feuilles" },
+        { y: 138, label: "1ʳᵉˢ feuilles" },
         { y: 154, label: "Cotylédons" },
         { y: 184, label: "Collet" },
         { y: 224, label: "Motte & racines" },
@@ -260,7 +260,7 @@ if (host) {
           <h3>Atelier repiquage : à quelle hauteur enterrer la tige ?</h3>
         </div>
         <span class="lab-badge ${completed ? "is-done" : ""}" aria-live="polite">
-          ${completed ? `✓ Maîtrisé (${solvedCount}/${CROPS.length})` : `${solvedCount} / ${CROPS.length} plantes réussies`}
+          ${completed ? `✓ Maîtrisé (${solvedCount}/${CROPS.length})` : `${solvedCount} / ${CROPS.length} plante${solvedCount > 1 ? "s" : ""} réussie${solvedCount > 1 ? "s" : ""}`}
         </span>
       </div>
 
@@ -305,7 +305,7 @@ if (host) {
 
       <div class="lab-actions-row">
         <button type="button" class="btn ${solved.has(crop.id) ? "btn-completed" : "btn-primary"}" data-plant>
-          ${solved.has(crop.id) ? "✓ Repiquage réussi — Re-tester" : `Planter ce légume (${escapeHtml(crop.name)}) !`}
+          ${solved.has(crop.id) ? "✓ Repiquage réussi — Retester" : `Planter ce légume (${escapeHtml(crop.name)}) !`}
         </button>
         ${
           fb && fb.ok && nextUnsolvedIdx !== -1

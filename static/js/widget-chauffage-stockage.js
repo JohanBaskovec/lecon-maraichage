@@ -42,7 +42,7 @@ if (host) {
       if (el) el.textContent = txt;
     };
     setTxt("[data-v-surfaceM2]", `${state.surfaceM2} m²`);
-    setTxt("[data-v-people]", `${state.people} pers.`);
+    setTxt("[data-v-people]", `${state.people} personne${state.people > 1 ? "s" : ""}`);
     setTxt("[data-v-months]", `${state.months} mois`);
 
     const out = host.querySelector("[data-output]");
@@ -73,7 +73,7 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Équivalent PAC (SCOP 3,5)</span>
-            <strong class="calc-kpi-val">${elecPacKwh.toLocaleString("fr-FR")} kWh élec</strong>
+            <strong class="calc-kpi-val">${elecPacKwh.toLocaleString("fr-FR")} kWh électriques</strong>
             <small>Exige raccordement réseau</small>
           </div>
         </div>
@@ -96,16 +96,16 @@ if (host) {
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Placard sec (verre / métal)</span>
-            <strong class="calc-kpi-val">${grainsKg} kg céréales</strong>
-            <small>+ ${legumesKg} kg légumineuses · ${oilL} L d'huile</small>
+            <strong class="calc-kpi-val">${grainsKg} kg de céréales</strong>
+            <small>+ ${legumesKg} kg de légumineuses · ${oilL} L d'huile</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Caveau / cellier (10–16 °C)</span>
             <strong class="calc-kpi-val">${jars} bocaux</strong>
-            <small>+ ~${rootsKg} kg racines / pommes de terre / courges</small>
+            <small>+ ~${rootsKg} kg de racines / pommes de terre / courges</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Réserve eau potable (7 j)</span>
+            <span class="calc-kpi-label">Réserve d'eau potable (7 j)</span>
             <strong class="calc-kpi-val">${waterEmergencyL} L</strong>
             <small>3 L/pers./jour (rotation régulière)</small>
           </div>

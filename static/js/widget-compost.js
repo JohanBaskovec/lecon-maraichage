@@ -206,7 +206,7 @@ function mountCompostWidget() {
 
       <div class="compost-ingredients">
         <p style="margin:0 0 0.65rem;font-size:0.92rem;color:var(--ink-soft);">
-          Ajoutez ou retirez des seaux (max ${MAX_BUCKETS} par matière ; vert = azote, brun = carbone) pour amener le tas dans la zone idéale <strong>C/N 25 à 35</strong> :
+          Ajoutez ou retirez des seaux (${MAX_BUCKETS} maximum par matière ; vert = azote, brun = carbone) pour amener le tas dans la zone idéale <strong>C/N 25 à 35</strong> :
         </p>
         <div class="ing-list" id="compost-ing-list"></div>
       </div>

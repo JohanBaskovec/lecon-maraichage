@@ -39,7 +39,7 @@ if (host) {
       minGround: -11,
       minPot: -6,
       rootstockGround: "Bouture franche de pied ou greffé sur oléastre ; associer 2 variétés (pollinisation par le vent)",
-      rootstockPot: "Bouture franche en très grand bac drainé (min. 60–80 L)",
+      rootstockPot: "Bouture franche en très grand bac drainé (minimum 60–80 L)",
       winter: "Pleine terre zones 8b–9b (et 8a abrité) ; besoin de 200–400 h sous 7 °C pour induire la floraison !",
       care: "Drainage ABSOLU (planter sur butte en sol argileux), taille en gobelet aéré en mars-avril sur bois d'1 an, kaolin 30–50 g/L + pièges dès juin contre Bactrocera oleae.",
       alert: "L'olivier meurt plus souvent d'asphyxie racinaire hivernale que du gel sec !",
@@ -77,7 +77,7 @@ if (host) {
   };
 
   const ZONES = {
-    "7a": { label: "Zone 7a — Continental / Est / altitude (min. −15 à −17 °C)", minT: -16 },
+    "7a": { label: "Zone 7a — Continental / Est / altitude (minimum −15 à −17 °C)", minT: -16 },
     "7b": { label: "Zone 7b — Bassin parisien, Centre, plaines froides (−12 à −15 °C)", minT: -13 },
     "8a": { label: "Zone 8a — Ouest intérieur, Rhône, Sud-Ouest intérieur (−9 à −12 °C)", minT: -10 },
     "8b": { label: "Zone 8b — Littoral Atlantique, Languedoc intérieur, Garonne (−6 à −9 °C)", minT: -7 },
@@ -156,10 +156,10 @@ if (host) {
         verdict = `Pleine terre très favorable en zone ${state.zone} (marge de sécurité ≈ +${margin} °C face aux minimums moyens de ${z.minT} °C).`;
       } else if (margin >= -1) {
         status = "warn";
-        verdict = `Pleine terre limite en zone ${state.zone} : exige impérativement un microclimat abrité (mur Sud, sol ultra-drainé) et un voile P30 doublé lors des vagues de froid !`;
+        verdict = `Pleine terre limite en zone ${state.zone} : exige impérativement un microclimat abrité (mur sud, sol ultra-drainé) et un voile P30 doublé lors des vagues de froid !`;
       } else {
         status = "warn";
-        verdict = `Pleine terre trop risquée en zone ${state.zone} (${z.minT} °C vs seuil ≈ ${threshold} °C) : passez en culture en pot + orangerie froide lumineuse (+5/+10 °C) ou choisissez un sujet plus rustique (Asiminier, Kaki, Yuzu sur Poncirus).`;
+        verdict = `Pleine terre trop risquée en zone ${state.zone} (${z.minT} °C contre un seuil d'environ ${threshold} °C) : passez en culture en pot + orangerie froide lumineuse (+5/+10 °C) ou choisissez un sujet plus rustique (asiminier, kaki, yuzu sur Poncirus).`;
       }
     } else {
       status = sp.minGround <= -15 ? "warn" : "ok";

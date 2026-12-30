@@ -115,8 +115,8 @@
           <button type="button" class="pill-btn is-active" aria-pressed="true" data-fruit-trait="all">Pollinisation &amp; sol : tous</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="autofertile">Autofertile (seul)</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="croisee">Pollinisation croisée</button>
-          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="calcaire">Tolère calcaire / sec</button>
-          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="acide">Aime sol acide</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="calcaire">Tolère le calcaire / sec</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="acide">Aime les sols acides</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-fruit-trait="rustique">Très rustique (≤ −20 °C)</button>
         </div>
 
@@ -175,7 +175,7 @@
         </div>
 
         <dl class="crop-specs">
-          <div><dt>Espace min.</dt><dd>{{ f.scale_label }}</dd></div>
+          <div><dt>Espace minimum</dt><dd>{{ f.scale_label }}</dd></div>
           <div><dt>Rusticité</dt><dd>{{ f.hardiness_label }}</dd></div>
           <div><dt>Porte-greffe &amp; forme</dt><dd>{{ f.rootstock_form }}</dd></div>
           <div><dt>Espacement</dt><dd>{{ f.spacing }}</dd></div>
@@ -204,7 +204,7 @@
           </div>
         </div>
 
-        <a class="glossary-link" href="/cours/{{ f.chapter_slug }}">Approfondir au Chapitre {{ f.chapter_number }} →</a>
+        <a class="glossary-link" href="/cours/{{ f.chapter_slug }}">Approfondir au chapitre {{ f.chapter_number }} →</a>
       </article>
       {% endfor %}
     </div>

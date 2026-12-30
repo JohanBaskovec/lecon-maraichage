@@ -139,9 +139,9 @@ if (host) {
         <label class="lab-field">
           <span>Fenêtre de semis</span>
           <select class="season-select" data-f="season">
-            <option value="ete" ${state.season === "ete" ? "selected" : ""}>Interculture d'été (juin–août, 6–8 sem.)</option>
-            <option value="automne_tot" ${state.season === "automne_tot" ? "selected" : ""}>Fin d'été / début automne (fin août–sept.)</option>
-            <option value="automne_tardif" ${state.season === "automne_tardif" ? "selected" : ""}>Automne tardif (oct. → plantation mai)</option>
+            <option value="ete" ${state.season === "ete" ? "selected" : ""}>Interculture d'été (juin–août, 6–8 semaines)</option>
+            <option value="automne_tot" ${state.season === "automne_tot" ? "selected" : ""}>Fin d'été / début automne (fin août–septembre)</option>
+            <option value="automne_tardif" ${state.season === "automne_tardif" ? "selected" : ""}>Automne tardif (octobre → plantation mai)</option>
           </select>
         </label>
 

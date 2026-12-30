@@ -11,7 +11,7 @@ const CASES = [
         label: "Semer les aubergines (lentes) 12 jours avant le porte-greffe tomate, et prévoir un second mini-semis de porte-greffe 4 jours plus tard en filet de sécurité",
         ok: true,
         feedback:
-          "Méthode de pro ! L'avance de 10–14 jours compense la lenteur de l'aubergine et le double semis de porte-greffe assure 100 % de diamètres assortis.",
+          "Méthode éprouvée ! L'avance de 10–14 jours compense la lenteur de l'aubergine et le double semis de porte-greffe assure 100 % de diamètres assortis.",
       },
       {
         label: "Semer le porte-greffe tomate 15 jours avant l'aubergine pour qu'il soit bien gros",
@@ -34,7 +34,7 @@ const CASES = [
           "Impeccable ! L'absence de soleil direct évite la surchauffe mortelle et ferme les stomates pendant que le cal cicatriciel démarre.",
       },
       {
-        label: "En plein soleil derrière la vitre Sud de la serre à 36 °C pour accélérer la pousse",
+        label: "En plein soleil derrière la vitre sud de la serre à 36 °C pour accélérer la pousse",
         ok: false,
         feedback:
           "Sous un rayon de soleil direct en boîte fermée, la température grimpe à 45 °C en 10 minutes : vos greffons cuisent instantanément !",

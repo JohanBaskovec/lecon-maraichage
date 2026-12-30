@@ -138,7 +138,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Grain propre attendu</span>
             <strong class="calc-kpi-val">≈ ${r.grainKg.toFixed(1).replace(".", ",")} kg</strong>
-            <small>≈ ${r.flourKg.toFixed(1).replace(".", ",")} kg farine · ${Math.round(r.kcal / 1000)} Mcal</small>
+            <small>≈ ${r.flourKg.toFixed(1).replace(".", ",")} kg de farine · ${Math.round(r.kcal / 1000)} Mcal</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Équivalent assiette</span>
@@ -148,7 +148,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Paille bonus &amp; temps manuel</span>
             <strong class="calc-kpi-val">≈ ${Math.round(r.strawKg)} kg · ${r.laborH.toFixed(1).replace(".", ",")} h</strong>
-            <small>Paille ~${r.mulchM2} m² de potager</small>
+            <small>Paille pour ~${r.mulchM2} m² de potager</small>
           </div>
         </div>
         <div class="lab-diagnosis ${r.sp.hulled ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">

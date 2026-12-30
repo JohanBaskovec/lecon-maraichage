@@ -6,7 +6,7 @@ id = "myt-q1"
 kind = "choice"
 prompt = "Face au calendrier lunaire, quels critères déterminent réellement la réussite d'un semis selon les essais agronomiques ?"
 options = [
-  "L'alternance lune montante et descendante combinée à la température nocturne de l'air.",
+  "L'alternance entre lune montante et lune descendante combinée à la température nocturne de l'air.",
   "La température du sol, son ressuyage, la profondeur du semis et la météo des jours suivants.",
   "La teneur en azote minéral immédiat et l'apport d'un purin d'ortie dilué dès le premier arrosage.",
   "L'orientation nord-sud des rangs et la durée exacte d'ensoleillement lors du jour de mise en terre."
@@ -31,7 +31,7 @@ explanation = "Dilué à 10 %, l'extrait de consoude ne délivre que ~0,05–0,1
 [[questions]]
 id = "myt-q3"
 kind = "boolean"
-prompt = "Vrai ou Faux : Étaler une couche épaisse de marc de café frais directement sur un semis de carottes booste la germination et bloque à coup sûr toutes les limaces."
+prompt = "Vrai ou Faux : Étaler une couche épaisse de marc de café frais directement sur un semis de carottes stimule la germination et bloque à coup sûr toutes les limaces."
 answer = false
 explanation = "Faux ! Le marc de café frais contient de la caféine qui freine la germination de nombreuses graines (effet allélopathique) et n'arrête pas les limaces dès qu'il pleut. Sa vraie place idéale est dans le tas de compost."
 

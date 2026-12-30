@@ -65,13 +65,13 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Pasteurisation cible</span>
-            <strong class="calc-kpi-val">78 – 80 °C</strong>
+            <strong class="calc-kpi-val">78–80 °C</strong>
             <small>2 à 3 min · jamais d'ébullition (100 °C = goût cuit)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Conservation</span>
-            <strong class="calc-kpi-val">12 – 24 mois</strong>
-            <small>Embout. brûlant à ras bord + coucher 5 min</small>
+            <strong class="calc-kpi-val">12–24 mois</strong>
+            <small>Embouteillage brûlant à ras bord + coucher 5 min</small>
           </div>
         </div>
         <div class="lab-diagnosis ${state.ripeness === "blette" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
@@ -112,7 +112,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Bouteilles champenoises</span>
             <strong class="calc-kpi-val">${bottles75} × 75 cL</strong>
-            <small>Verre épais pression + bouchon solide</small>
+            <small>Verre épais spécial pression + bouchon solide</small>
           </div>
         </div>
         <div class="lab-diagnosis ${bombRisk ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
@@ -140,13 +140,13 @@ if (host) {
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Sucre &amp; jus de citron</span>
-            <strong class="calc-kpi-val">${sugarG} g sucre</strong>
-            <small>+ ~${lemonMl} mL jus de citron (cible pH 2,8–3,3)</small>
+            <strong class="calc-kpi-val">${sugarG} g de sucre</strong>
+            <small>+ ~${lemonMl} mL de jus de citron (cible pH 2,8–3,3)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Cuisson &amp; pots 350 g</span>
-            <strong class="calc-kpi-val">104 – 105 °C</strong>
-            <small>≈ ${jars} pots (test de l'assiette froide)</small>
+            <strong class="calc-kpi-val">104–105 °C</strong>
+            <small>≈ ${jars} pot${jars > 1 ? "s" : ""} (test de l'assiette froide)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Pectine naturelle</span>
@@ -156,8 +156,8 @@ if (host) {
         <div class="lab-diagnosis ${lowSugar ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
           <ul style="margin:0;padding-left:1.2rem;">
             ${lowSugar
-              ? `<li><strong>⚠ Confiture allégée (${state.sugarPct} %) :</strong> délicieuse et très fruitée, mais l'activité de l'eau reste trop élevée pour le placard sans traitement → <strong>conservez impérativement au réfrigérateur (2–3 sem.) ou pasteurisez les pots fermés 20 min à 85–90 °C au bain-marie !</strong></li>`
-              : `<li><strong>✓ Conservation longue :</strong> taux de sucre suffisant (~60–65 % sucres totaux après évaporation) pour 12 à 24 mois au placard frais en pots ébouillantés remplis brûlants.</li>`}
+              ? `<li><strong>⚠ Confiture allégée (${state.sugarPct} %) :</strong> délicieuse et très fruitée, mais l'activité de l'eau reste trop élevée pour le placard sans traitement → <strong>conservez impérativement au réfrigérateur (2–3 semaines) ou pasteurisez les pots fermés 20 min à 85–90 °C au bain-marie !</strong></li>`
+              : `<li><strong>✓ Conservation longue :</strong> taux de sucre suffisant (~60–65 % de sucres totaux après évaporation) pour 12 à 24 mois au placard frais en pots ébouillantés remplis brûlants.</li>`}
             <li>Astuce bio anti-gaspillage : un petit nouet en gaze contenant pépins et trognons de pommes/coings libère gratuitement sa pectine pendant la cuisson !</li>
           </ul>
         </div>

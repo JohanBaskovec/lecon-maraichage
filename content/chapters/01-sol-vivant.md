@@ -15,7 +15,7 @@ Un sol fertile est un équilibre subtil entre quatre éléments. Si l'on observa
 - **45 % de matière minérale** : de minuscules morceaux de roche réduits au fil des millénaires en trois tailles différentes — le **sable** (grossier), le **limon** (fin) et l'**argile** (microscopique).
 - **25 % d'air** : indispensable ! Les racines et la majorité des micro-organismes utiles ont besoin de respirer. Un sol tassé ou noyé s'asphyxie vite.
 - **25 % d'eau** : retenue comme dans une éponge à l'intérieur des petits grumeaux de terre.
-- **5 % de matière organique et d'humus** : des débris végétaux (feuilles mortes, racines mortes, **compost** — c'est-à-dire des déchets végétaux décomposés en terreau noir et stable, dont nous verrons la fabrication complète aux [chapitres 3.2](/cours/reussir-son-compost) et [12.2](/cours/compostage-avance-brf-bokashi)) lentement transformés par la vie du sol en **humus** (une matière sombre, stable et souple capable de retenir 4 à 5 fois son poids en eau et de stocker les minéraux). C'est un petit pourcentage en volume, mais c'est le véritable moteur de la fertilité.
+- **5 % de matière organique et d'humus** : des débris végétaux (feuilles mortes, racines mortes, **compost** — des déchets végétaux décomposés en terreau noir et stable, dont nous verrons la fabrication complète aux [chapitres 3.2](/cours/reussir-son-compost) et [12.2](/cours/compostage-avance-brf-bokashi)) lentement transformés par la vie du sol en **humus**. Cette matière sombre, stable et souple retient 4 à 5 fois son poids en eau et stocke les minéraux : un petit pourcentage en volume, mais le véritable moteur de la fertilité.
 
 :::retenir L'image de l'éponge
 Un bon sol maraîcher ressemble à du **couscous sombre et humide**, ou à une éponge souple. Quand il pleut fort, l'eau pénètre sans former de flaques ; quand le soleil tape, l'éponge garde la fraîcheur plusieurs jours pour les racines.
@@ -40,7 +40,7 @@ Le sol idéal pour le maraîchage s'appelle un **sol limono-sableux** ou **franc
 Avant même de sortir un bocal, vos doigts savent déjà lire la plasticité réelle de votre terre — c'est le **test tactile du boudin** (ou test du ruban), pratiqué par tous les agronomes sur le terrain :
 
 1. Prélevez une petite poignée de terre entre **5 et 15 cm de profondeur** (ôtez cailloux et racines).
-2. Ajoutez quelques gouttes d'eau et malaxez-la dans votre paume pour obtenir une pâte humide qui ne dégouline pas, puis essayez successivement de former une **boule**, un **boudin d'environ 1 cm d'épaisseur**, et enfin de **courber ce boudin en anneau** :
+2. Ajoutez quelques gouttes d'eau et malaxez-la dans votre paume pour obtenir une pâte humide qui ne dégouline pas. Essayez ensuite successivement de former une **boule**, un **boudin d'environ 1 cm d'épaisseur**, puis de **courber ce boudin en anneau** :
 
 :::cartes id=test-boudin-textures cols=2
 @titre Lire sa terre dans la paume (4 textures types)
@@ -64,7 +64,7 @@ titre: 2. Sol limoneux
 meta: Soyeux / farineux · boule fragile
 
 - **Au toucher** : doux comme de la farine humide ; forme une boule fragile qui se brise dès qu'on tente de la rouler en boudin.
-- **Réflexe** : très fertile mais sensible à la **croûte de battance** → ne jamais laisser nu sous la pluie (paillis ou couverts végétaux).
+- **Réflexe** : très fertile mais sensible à la **croûte de battance** — ne jamais le laisser nu sous la pluie (paillis ou couverts végétaux).
 
 ---
 image: carte-boudin-franc.webp
@@ -75,7 +75,7 @@ titre: 3. Sol franc / limono-argileux
 meta: Boudin souple qui se fendille au pliage
 
 - **Au toucher** : forme un beau boudin souple de 1 cm qui **se fendille légèrement** lorsqu'on tente de le plier en U ou en anneau.
-- **Réflexe** : l'équilibre idéal ! Retient eau et cations tout en restant bien drainant — entretien sobre au compost mûr et paillage.
+- **Réflexe** : l'équilibre idéal ! Retient l'eau et les minéraux (cations) tout en restant bien drainant — entretien sobre au compost mûr et paillage.
 
 ---
 image: carte-boudin-argile.webp
@@ -85,10 +85,10 @@ titre: 4. Sol très argileux
 meta: Collant · anneau fermé lisse sans fissure
 
 - **Au toucher** : pâte lisse, brillante et collante (comme de la pâte à modeler) qui se courbe en **anneau fermé complet sans aucune fissure**.
-- **Réflexe** : très riche, mais interdit d'y entrer mouillé ! Grelinette d'automne avant les gelées, planches légèrement bombées + compost tamisé sur les semis fins.
+- **Réflexe** : très fertile, mais interdiction absolue de le travailler mouillé ! Grelinette d'automne avant les gelées, planches légèrement bombées et compost tamisé sur les semis fins.
 
 ===
-**Deux tests complémentaires — jamais contradictoires :** le **test du boudin** (2 min) révèle la plasticité réelle de l'argile dans vos mains ; le **test du bocal** ci-dessous (24–48 h) mesure les proportions relatives de sable, limon et argile.
+**Deux tests complémentaires — jamais contradictoires :** le **test du boudin** (2 min) révèle la plasticité réelle de l'argile dans vos mains ; le **test du bocal** ci-dessous (24 à 48 h) mesure les proportions relatives de sable, limon et argile.
 :::
 
 ## Faire le « test du bocal » chez soi
@@ -101,12 +101,12 @@ En complément du test tactile, un simple bocal en verre transparent (type pot d
 
 1. Prélevez une poignée de terre **sous les 3 premiers centimètres** (retirez herbes et cailloux).
 2. Remplissez le bocal au **tiers de sa hauteur** avec cette terre finement émiettée.
-3. Complétez avec de l'eau claire jusqu'à 3 cm du bord (une demi-cuillère à café de **poudre lave-vaisselle non moussante** — ou, mieux, une pincée d'hexamétaphosphate de sodium ou de carbonate de sodium — sert d'agent dispersant pour défloculer chimiquement les agrégats d'argile sans faire mousser le bocal, contrairement au liquide vaisselle ordinaire).
+3. Complétez avec de l'eau claire jusqu'à 3 cm du bord. Ajoutez une demi-cuillère à café de **poudre lave-vaisselle non moussante** — ou, mieux, une pincée d'hexamétaphosphate de sodium ou de carbonate de sodium — comme agent dispersant : elle sépare chimiquement les agrégats d'argile sans faire mousser le bocal, contrairement au liquide vaisselle ordinaire.
 4. Fermez et **secouez énergiquement pendant 2 minutes** jusqu'à ce qu'il n'y ait plus de motte au fond.
 5. Posez le bocal à plat sans plus le bouger :
    - Au bout de **1 minute**, tout le **sable** est déjà tombé au fond. Faites une marque au feutre.
    - Au bout de **2 à 6 heures**, l'essentiel du **limon** (gros puis fins limons) s'est déposé au-dessus du sable. Seconde marque.
-   - Au bout de **24 à 48 heures**, l'essentiel de l'**argile** s'est déposé en haut (les plus fines particules d'argile colloïdale peuvent toutefois garder l'eau légèrement trouble plusieurs jours). Troisième marque *(remarque : le bocal compare des **volumes** de couches sédimentées — l'argile gonflant dans l'eau, ce test simple surestime légèrement la part d'argile par rapport à une analyse granulométrique en masse au laboratoire, mais reste un excellent repère de terrain)*.
+   - Au bout de **24 à 48 heures**, l'essentiel de l'**argile** s'est déposé en haut (les plus fines particules d'argile colloïdale peuvent toutefois garder l'eau légèrement trouble plusieurs jours) : faites la troisième marque. *Remarque : le bocal compare des **volumes** de couches sédimentées ; comme l'argile gonfle dans l'eau, ce test simple surestime légèrement sa proportion par rapport à une analyse granulométrique en masse au laboratoire, mais il reste un excellent repère de terrain.*
 
 {{schema:test-bocal-textures}}
 
@@ -118,9 +118,9 @@ Essayez l'atelier interactif ci-dessous pour apprendre à interpréter n'importe
 
 Dès que votre bocal révèle une texture marquée, adaptez vos gestes dès la première saison :
 
-- **Si votre sol est très argileux (lourd, collant)** : aérer à la **grelinette** (grande fourche à deux manches qui soulève et fissure la terre sans la retourner, présentée au [chapitre 2.1](/cours/les-six-outils-manuels)) à l'**automne avant les gelées** afin que le gel fragmente naturellement les mottes durant l'hiver ; former des **planches légèrement surélevées** (10 à 15 cm) pour faciliter le drainage ; **ne jamais poser un pied ni un outil sur terre mouillée** ; recouvrir vos sillons de semis fins (carottes, laitues) d'un léger voile de **compost tamisé** (un compost bien mûr passé à travers une grille fine pour retirer bâtons et cailloux, afin que la croûte ne durcisse pas sur les jeunes pousses).
-- **Si votre sol est limoneux ou franc (équilibré, doux au toucher)** : maintenir une **couverture permanente** (paillis ou engrais vert) pour empêcher la **croûte de battance** sous la pluie battante, entretenir sobrement au **compost mûr en surface** et pratiquer le **zéro labour** pour préserver les galeries de vers de terre.
-- **Si votre sol est très sableux (léger, filtrant)** : **fractionner les apports de compost** en plusieurs petites doses dans l'année (car la matière organique s'y minéralise vite) ; faire d'un **paillage épais et permanent** votre priorité absolue ; arroser **plus fréquemment par quantités plus modestes** pour ne pas laisser l'eau percoler (et lessiver les nutriments) sous les racines.
+- **Si votre sol est très argileux (lourd, collant)** : aérez-le à la **grelinette** (grande fourche à deux manches qui soulève et fissure la terre sans la retourner, présentée au [chapitre 2.1](/cours/les-six-outils-manuels)) à l'**automne avant les gelées**, afin que le gel fragmente naturellement les mottes durant l'hiver. Formez des **planches légèrement surélevées** (10 à 15 cm) pour faciliter le drainage et **ne posez jamais un pied ni un outil sur terre mouillée**. Recouvrez vos sillons de semis fins (carottes, laitues) d'un léger voile de **compost tamisé** (un compost bien mûr passé à la grille fine pour retirer bâtons et cailloux) afin d'éviter qu'une croûte ne durcisse sur les jeunes pousses.
+- **Si votre sol est limoneux ou franc (équilibré, doux au toucher)** : maintenez une **couverture permanente** (paillis ou engrais vert) pour empêcher la **croûte de battance** sous la pluie battante, entretenez-le sobrement au **compost mûr en surface** et pratiquez le **zéro labour** pour préserver les galeries de vers de terre.
+- **Si votre sol est très sableux (léger, filtrant)** : **fractionnez les apports de compost** en plusieurs petites doses dans l'année, car la matière organique s'y minéralise vite. Faites d'un **paillage épais et permanent** votre priorité absolue, et arrosez **plus fréquemment par petites quantités** pour éviter que l'eau ne percole sous les racines en lessivant les nutriments.
 
 ### Deux vérifications rapides avant de planter : profondeur utile et drainage
 
@@ -136,10 +136,10 @@ alt: Coupe de sol graduée de 0 à 30 cm comparant un sol mince sur roche (< 15-
 badge: 5 min · sol frais
 ton: ochre
 titre: 1. Sonder la profondeur utile
-meta: Fourche-bêche ou tige en 3–4 points après une pluie
+meta: Fourche-bêche ou tige en 3 à 4 points après une pluie
 
-- **Moins de 15–20 cm** avant de buter sur la roche, des gravats ou un remblai compact : privilégiez d'abord les racines courtes (laitues, radis, épinards, aromatiques) ou montez des **planches surélevées / bacs** ([Ch. 12.3](/cours/rehabiliter-sols-difficiles) et [Ch. 14.3](/cours/potager-bacs-balcon-terrasse)).
-- **25–30 cm et plus** : profondeur idéale pour tous les légumes, y compris carottes, poireaux et tomates.
+- **Moins de 15 à 20 cm** avant de buter sur la roche, des gravats ou un remblai compact : privilégiez d'abord les racines courtes (laitues, radis, épinards, aromatiques) ou montez des **planches surélevées ou des bacs** ([Ch. 12.3](/cours/rehabiliter-sols-difficiles) et [Ch. 14.3](/cours/potager-bacs-balcon-terrasse)).
+- **25 à 30 cm et plus** : profondeur idéale pour tous les légumes, y compris carottes, poireaux et tomates.
 - *Ne jamais forcer sur terre sèche durcie : le sondage ne vaut que sur sol frais !*
 
 ---
@@ -148,12 +148,12 @@ alt: Coupe de trois trous d'eau de 20-25 cm comparant bon drainage (< 1-2 h), dr
 badge: 2ᵉ remplissage !
 ton: slate
 titre: 2. Test du trou d'eau (drainage)
-meta: Trou de prof. 20–25 cm × Ø 15–20 cm, pré-humecté
+meta: Trou de 20–25 cm de profondeur (Ø 15–20 cm), pré-humidifié
 
-- **Étape clé** : remplissez une **1ʳᵉ fois** et laissez vider *(une terre sèche absorbe vite par capillarité et masque un mauvais drainage)*, puis remplissez une **2ᵉ fois** et chronométrez :
-- **< 1 à 2 h** : bon drainage *(si < 15–30 min : très filtrant → paillage épais & arrosages fractionnés)*.
-- **2 à 6 h** *(lent jusqu'à 12 h)* : drainage modéré, typique limono-argileux frais.
-- **> 12 à 24 h** : sol **hydromorphe** ou tassé (risque d'**asphyxie racinaire**) → évitez les points bas, montez des planches bombées (+15–20 cm), jamais d'outil sur terre mouillée *(test calibré [Ch. 20.2](/cours/microbiologie-sol-test-vess))*.
+- **Étape clé** : remplissez une **1ʳᵉ fois** et laissez l'eau s'infiltrer *(une terre sèche absorbe vite par capillarité et masque un mauvais drainage)*, puis remplissez une **2ᵉ fois** et chronométrez :
+- **< 1 à 2 h** : bon drainage *(si < 15 à 30 min : sol très filtrant → paillage épais et arrosages fractionnés)*.
+- **2 à 6 h** *(lent jusqu'à 12 h)* : drainage modéré, typique d'un sol limono-argileux frais.
+- **> 12 à 24 h** : sol **hydromorphe** ou tassé (risque d'**asphyxie racinaire**) → évitez les points bas, montez des planches bombées (+15 à 20 cm) et ne travaillez jamais sur terre mouillée *(test calibré au [Ch. 20.2](/cours/microbiologie-sol-test-vess))*.
 :::
 
 ## Pourquoi ne retourne-t-on pas la terre en maraîchage bio ?
@@ -162,11 +162,11 @@ Pendant des générations, on a appris qu'un « jardin propre » devait être b�
 
 Dans un sol non retourné :
 - **De 0 à 10 cm** vivent des milliards de micro-organismes **aérobies** (qui ont besoin d'oxygène) et des champignons qui décomposent les feuilles mortes et le compost.
-- **Plus bas** (au-delà de 10 cm, alors que la lumière ne dépasse déjà pas 1 à 2 mm de profondeur) vivent d'autres communautés microbiennes adaptées à moins de matière organique fraîche et à une disponibilité en oxygène progressivement plus faible (voire à des zones anoxiques dans les horizons profonds ou tassés).
+- **Plus bas** (au-delà de 10 cm — sachant que la lumière ne pénètre déjà plus passé 1 à 2 mm) vivent d'autres communautés microbiennes, adaptées à moins de matière organique fraîche et à un air plus pauvre en oxygène, voire à des zones dépourvues d'oxygène (anoxiques) dans les horizons profonds ou tassés.
 - **Entre les deux**, les vers de terre anéciques creusent des galeries verticales qui servent à la fois de tuyaux d'arrosage naturel et d'autoroutes pour les racines de vos carottes ou tomates.
 
 :::cartes id=beche-vs-grelinette cols=2
-@titre Retournement à la bêche vs aération douce à la grelinette
+@titre Retournement à la bêche ou aération douce à la grelinette ?
 @soustitre Pourquoi l'aération verticale préserve les étages biologiques du sol vivant.
 
 ---
@@ -177,7 +177,7 @@ ton: terracotta
 titre: Retournement à la bêche
 meta: Inverse les horizons et perturbe la biologie
 
-- **Enfouit la vie de surface** loin de sa litière et de la rhizosphère, dans un horizon plus froid et moins oxygéné (risque de fermentation anaérobie si matière organique fraîche enfouie en sol lourd/humide).
+- **Enfouit la vie de surface** loin de sa litière et de la rhizosphère, dans un horizon plus froid et moins oxygéné (risque de fermentation anaérobie si de la matière organique fraîche est enfouie en sol lourd ou humide).
 - **Ramène à la lumière** des milliers de graines de mauvaises herbes qui dormaient en profondeur — elles germent toutes d'un coup !
 - **Brise les galeries** de vers de terre et le réseau de mycélium, avec risque de **semelle compactée** en sol argileux humide.
 
@@ -203,7 +203,7 @@ Un réflexe essentiel du débutant : **ne travaillez jamais un sol détrempé**,
 {{figure:test-boule-main.webp|Planche 4 — Le test de la boule dans la paume : à gauche, une terre gorgée d'eau qui colle et brille (interdit d'y toucher) ; à droite, une terre « ressuyée » qui s'effrite en beaux grumeaux sous le pouce (prête à être aérée).|Illustration aquarelle de deux mains comparant une boule de terre trop mouillée et collante avec une terre ressuyée grumeleuse}}
 
 :::retenir Vous cultivez uniquement en bacs ou sur balcon (ou vous êtes pressé de semer) ?
-- **Balcon & terrasse** : en pot ou en bac hors-sol, **n'utilisez jamais de terre de jardin pure** (elle se tasse en bloc et dépasse vite la charge admissible d'un balcon) — filez directement vers nos mélanges vivants allégés aux [chapitre 4.2](/cours/plan-potager-associations-vivaces) et [chapitre 14.3](/cours/potager-bacs-balcon-terrasse) !
+- **Balcon & terrasse** : en pot ou en bac hors-sol, **n'utilisez jamais de terre de jardin pure** (elle se tasse en bloc et dépasse vite la charge admissible d'un balcon) — filez directement vers nos mélanges vivants allégés au [chapitre 4.2](/cours/plan-potager-associations-vivaces) et au [chapitre 14.3](/cours/potager-bacs-balcon-terrasse) !
 - **En pleine terre** : le chapitre suivant ([1.3 — Chimie & vie du sol](/cours/chimie-vie-du-sol)) soulève le capot scientifique (ions, CAH, pH, mycorhizes). Si vous préférez d'abord agir au jardin et revenir à la chimie plus tard, vous pouvez parfaitement sauter directement à l'observation du terrain ([1.5](/cours/observer-son-terrain)) ou au démarrage express ([3.1](/cours/tracer-une-planche)).
 :::
 

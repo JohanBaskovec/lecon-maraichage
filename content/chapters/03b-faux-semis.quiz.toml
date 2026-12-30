@@ -31,7 +31,7 @@ explanation = "Tout l'intérêt du faux-semis est de vider la couche 0–2 cm sa
 kind = "boolean"
 id = "faux-q3"
 image = "faux-semis-trois-etapes.webp"
-prompt = "Vrai ou faux : pour qu'un sarclage au stade « fil blanc » soit efficace, il vaut mieux intervenir par un après-midi sec et ensoleillé plutôt qu'avant une averse."
+prompt = "Vrai ou Faux : Pour qu'un sarclage au stade « fil blanc » soit efficace, il vaut mieux intervenir par un après-midi sec et ensoleillé plutôt qu'avant une averse."
 answer = true
 explanation = "Vrai ! Par temps sec et ensoleillé, les minuscules pousses coupées ou déchaussées à 1–2 cm dessèchent et meurent en deux heures. Juste avant la pluie, leurs petites racines risquent au contraire de se repiquer aussitôt."
 

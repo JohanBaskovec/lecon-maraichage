@@ -34,7 +34,7 @@ if (host) {
     vinaigre: {
       label: "Vinaigre maison (cidre / vin)",
       kind: "liquide",
-      unit: "L de cidre ou vin non sulfité (5–8 % alc.)",
+      unit: "L de cidre ou vin non sulfité (5–8 % d'alcool)",
       defaultQty: 2,
       minQty: 1,
       maxQty: 10,
@@ -55,11 +55,11 @@ if (host) {
           alerts.push("Température excessive (> 32 °C) : risque d'évaporation de l'alcool et de stress des bactéries acétiques.");
         }
         alerts.push("Fermentation STRICTEMENT AÉROBIE (C₂H₅OH + O₂ → CH₃COOH + H₂O) : bocal large couvert d'un linge respirant anti-drosophiles, JAMAIS hermétique !");
-        alerts.push("Sécurité pickles (Ch. 20.3) : un vinaigre artisanal titre souvent < 5 % d'acidité → pour les pickles conservés hors frigo, utilisez un vinaigre titré à ≥ 5–8 %.");
+        alerts.push("Sécurité pickles (Ch. 20.3) : un vinaigre artisanal titre souvent < 5 % d'acidité → pour les pickles conservés hors réfrigérateur, utilisez un vinaigre titré à ≥ 5–8 %.");
         return {
           kpis: [
-            { label: "Base alcoolisée (5–8 °)", val: `${qty} L`, sub: "Cidre ou vin non sulfité (zéro SO₂)" },
-            { label: "Pied de cuve vivant", val: `${starterMl} mL`, sub: "Vinaigre non pasteurisé (+ mère si dispo)" },
+            { label: "Base alcoolisée (5–8°)", val: `${qty} L`, sub: "Cidre ou vin non sulfité (zéro SO₂)" },
+            { label: "Pied de cuve vivant", val: `${starterMl} mL`, sub: "Vinaigre non pasteurisé (+ mère si disponible)" },
             { label: "Durée estimée", val: weeks, sub: "À l'ombre, sans secouer la mère" },
           ],
           alerts,
@@ -94,7 +94,7 @@ if (host) {
         return {
           kpis: [
             { label: "Grains de kéfir", val: `${grainsG} g`, sub: "Symbiose bactéries lactiques + levures" },
-            { label: "Sucre + fruits", val: `${sugarG} g sucre`, sub: `+ ${figs} figue(s) sèche(s) & ${qty * 2} rondelles citron bio` },
+            { label: "Sucre + fruits", val: `${sugarG} g de sucre`, sub: `+ ${figs} figue${figs > 1 ? "s" : ""} sèche${figs > 1 ? "s" : ""} & ${qty * 2} rondelles de citron bio` },
             { label: "1ʳᵉ fermentation", val: hours, sub: "Puis filtrage et 24 h en bouteille" },
           ],
           alerts,
@@ -126,9 +126,9 @@ if (host) {
         alerts.push("Le miel est pauvre en azote assimilable : ajoutez une petite poignée de raisins secs bio ou un peu de pollen/nutriment levurien pour une fermentation propre.");
         return {
           kpis: [
-            { label: "Miel brut", val: `${honeyKg.toLocaleString("fr-FR")} kg`, sub: "~250 g/L de moût → objectif ~11–12 % alc." },
+            { label: "Miel brut", val: `${honeyKg.toLocaleString("fr-FR")} kg`, sub: "~250 g/L de moût → objectif ~11–12 % d'alcool" },
             { label: "Eau non chlorée", val: `${waterL.toLocaleString("fr-FR")} L`, sub: "Compléter jusqu'au volume cible" },
-            { label: "Fermentation + garde", val: "4–8 sem. + 6 mois", sub: "Soutirages à l'abri de l'air" },
+            { label: "Fermentation + garde", val: "4–8 semaines + 6 mois", sub: "Soutirages à l'abri de l'air" },
           ],
           alerts,
           verdict,
@@ -165,7 +165,7 @@ if (host) {
         return {
           kpis: [
             { label: "Graines (jaunes / brunes)", val: `${seedsG} g`, sub: "Plus de graines brunes = plus piquant" },
-            { label: "Vinaigre + eau + sel", val: `${liquidMl} mL + ${saltG} g sel`, sub: "Ex. moitié vinaigre cidre, moitié eau" },
+            { label: "Vinaigre + eau + sel", val: `${liquidMl} mL + ${saltG} g de sel`, sub: "Ex. moitié vinaigre de cidre, moitié eau" },
             { label: "Profil enzymatique", val: temp >= 60 ? "Douce" : temp >= 40 ? "Modérée" : "Piquante", sub: heatLevel },
           ],
           alerts,
@@ -174,7 +174,7 @@ if (host) {
       },
     },
     fumage: {
-      label: "Fumoir artisanal (froid vs chaud)",
+      label: "Fumoir artisanal (froid ou chaud)",
       kind: "fumage",
       unit: "kg de produit (poisson / fromage / viande)",
       defaultQty: 2,
@@ -201,7 +201,7 @@ if (host) {
           alerts.push("ALERTE SÉCURITÉ : entre 26 et 64 °C, la température est trop chaude pour un fumage à froid (les graisses fondent et les bactéries prolifèrent !) et trop basse pour cuire l'aliment. Redescendez sous 25 °C ou montez à 65–85 °C !");
         } else if (temp <= 85) {
           mode = "Fumage à chaud (65–85 °C)";
-          shelf = "Produit cuit et fumé : consommer sous 3–5 j au frais";
+          shelf = "Produit cuit et fumé : consommer sous 3–5 jours au frais";
           alerts.push("Fumage à chaud (65–85 °C) : vérifiez la cuisson à cœur au thermomètre sonde et placez un bac récupérateur de graisses pour éviter les flambées et les HAP.");
         } else {
           verdict = "warn";
@@ -266,7 +266,7 @@ if (host) {
       alerts.push("Cuisine fraîche (< 18 °C) : fermentation lente, utilisez de l'eau légèrement tiède (~26–28 °C) pour viser une pâte autour de 24 °C.");
     } else if (s.roomTemp > 26) {
       verdict = "warn";
-      alerts.push("Cuisine chaude (> 26 °C) : fermentation très rapide, surveillez le pointage pour éviter la sur-fermentation (ou passez en pointage froid à 4 °C).");
+      alerts.push("Cuisine chaude (> 26 °C) : fermentation très rapide, surveillez le pointage pour éviter la surfermentation (ou passez en pointage froid à 4 °C).");
     }
     alerts.push(fl.advice);
     alerts.push("Cuisson vapeur : préchauffez une cocotte en fonte à 240–250 °C, cuisez 20 min couvercle fermé puis 20–25 min découvert (grignage à 45° juste avant d'enfourner).");
@@ -315,8 +315,8 @@ if (host) {
 
         <div class="calc-kpi-grid" style="margin-top:0.85rem;">
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Recette exacte (pour ${state.flourG} g farine)</span>
-            <strong class="calc-kpi-val">${b.waterG} g eau • ${b.starterG} g levain</strong>
+            <span class="calc-kpi-label">Recette exacte (pour ${state.flourG} g de farine)</span>
+            <strong class="calc-kpi-val">${b.waterG} g d'eau • ${b.starterG} g de levain</strong>
             <small>Sel non raffiné : ${b.saltG.toLocaleString("fr-FR")} g</small>
           </div>
           <div class="calc-kpi">

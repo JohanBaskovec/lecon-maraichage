@@ -36,13 +36,13 @@ const CASES = [
     options: [
       {
         label:
-          "Laver abondamment à l'eau et au savon, désinfecter à la chlorhexidine et consulter un médecin dès aujourd'hui pour vérifier le statut tétanos (rappel / séro-vaccination)",
+          "Laver abondamment à l'eau et au savon, désinfecter à la chlorhexidine et consulter un médecin dès aujourd'hui pour vérifier le statut tétanos (rappel / sérovaccination)",
         ok: true,
         feedback:
-          "Parfait ! Les spores de Clostridium tetani abondent dans la terre et les fumiers d'herbivores (indépendamment de la rouille). Un rappel DTP est recommandé à 25, 45, 65 ans puis tous les 10 ans : après 24 ans sur plaie souillée, un avis médical rapide s'impose.",
+          "Parfait ! Les spores de Clostridium tetani abondent dans la terre et les fumiers d'herbivores (indépendamment de la rouille). Un rappel DTP est recommandé à 25, 45, 65 ans puis tous les 10 ans : après 24 ans sur une plaie souillée, un avis médical rapide s'impose.",
       },
       {
-        label: "Rincer rapidement au jet du jardin : si le fil n'était pas rouillé il n'y aurait aucun risque",
+        label: "Rincer rapidement au jet du jardin : si le fil n'était pas rouillé, il n'y aurait aucun risque",
         ok: false,
         feedback:
           "Mythe dangereux ! Le tétanos ne vient pas de la rouille mais des spores présentes dans la terre et le fumier. Un lavage soigneux au savon + vérification médicale de votre rappel DTP sont indispensables.",
@@ -90,10 +90,10 @@ const CASES = [
     options: [
       {
         label:
-          "Urgence vitale (choc anaphylactique) : appeler le 15 / 112 immédiatement, installer en position confortable (demi-assise si gêne respiratoire) et injecter son stylo d'adrénaline prescrit s'il en a un",
+          "Urgence vitale (choc anaphylactique) : appeler le 15 / 112 immédiatement, l'installer en position confortable (demi-assise si gêne respiratoire) et injecter son stylo d'adrénaline prescrit s'il en a un",
         ok: true,
         feedback:
-          "Réflexe qui sauve une vie ! Gonflement du visage/gorge, voix rauque, gêne respiratoire ou malaise après une piqûre sont des signes d'anaphylaxie nécessitant le 15/112 sans une seconde d'hésitation.",
+          "Réflexe qui sauve une vie ! Gonflement du visage/gorge, voix rauque, gêne respiratoire ou malaise après une piqûre sont des signes d'anaphylaxie nécessitant le 15 / 112 sans une seconde d'hésitation.",
       },
       {
         label: "Lui donner un grand verre d'eau et attendre une heure à l'ombre que ça passe",

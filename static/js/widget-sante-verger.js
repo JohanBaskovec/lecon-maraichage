@@ -8,10 +8,10 @@ if (host) {
       label: "Cloque du pêcher",
       latin: "Taphrina deformans",
       symptom: "Feuilles boursouflées, épaisses, rouge-rose dès avril–mai, suivies d'une chute foliaire.",
-      winter: "Spores cachées sur les écailles des bourgeons ; contamination UNIQUEMENT au gonflement des bourgeons (fév.–mars) par pluie fraîche (< 15 °C).",
+      winter: "Spores cachées sur les écailles des bourgeons ; contamination UNIQUEMENT au gonflement des bourgeons (février–mars) par pluie fraîche (< 15 °C).",
       cal: {
         hiver: "Choisir des variétés tolérantes (Avalon Pride, Bénédicte, Revita) ou palisser sous abri-pluie.",
-        printemps: "Au stade gonflement / pointe verte (fév.–mars) : décoction de prêle (ou 1 micro-dose cuivre hors feuillage en cas grave uniquement).",
+        printemps: "Au stade gonflement / pointe verte (février–mars) : décoction de prêle (ou 1 micro-dose de cuivre hors feuillage en cas grave uniquement).",
         ete: "Si touché en mai : NE PAS traiter ! Retirer les feuilles très atteintes avant blanchiment et soutenir la 2ᵉ pousse saine dès > 20 °C.",
         automne: "À la chute totale des feuilles : ramassage propre et aération de la ramure.",
       },
@@ -24,7 +24,7 @@ if (host) {
       winter: "Le champignon hiverne presque exclusivement sur les FEUILLES MORTES au sol et projette ses spores aux pluies de mars–mai.",
       cal: {
         hiver: "Taille d'aération du centre de l'arbre pour un séchage rapide du feuillage après chaque averse.",
-        printemps: "Surveillance météo (pluies prolongées mars–mai) ; privilégier variétés résistantes (Topaz, Santana, Ariane, Florina).",
+        printemps: "Surveillance météo (pluies prolongées mars–mai) ; privilégier des variétés résistantes (Topaz, Santana, Ariane, Florina).",
         ete: "Éclaircissage de juin (supprimer les premiers fruits tavelés pour stopper les contaminations secondaires).",
         automne: "LEVIER N° 1 (−80 % d'inoculum !) : ramasser ou broyer à la tondeuse 100 % des feuilles mortes et composter à chaud loin des arbres.",
       },
@@ -51,7 +51,7 @@ if (host) {
       cal: {
         hiver: "Poser 1 nichoir à mésanges tous les 3–5 arbres (28–32 mm) et préserver les gîtes à chauves-souris.",
         printemps: "Suspendre 1 piège delta à phéromones dès fin avril (suivi des vols) ; carpovirusine (CpGV) au pic d'éclosion si pression forte.",
-        ete: "Poser des bandes de carton ondulé sur le tronc (juin–oct.) et ramasser les pommes véreuses tombées 2×/semaine ; kaolin possible.",
+        ete: "Poser des bandes de carton ondulé sur le tronc (juin–octobre) et ramasser les pommes véreuses tombées 2×/semaine ; kaolin possible.",
         automne: "Retirer et détruire les bandes de carton en novembre ; nématodes Steinernema feltiae sur tronc humide (10–15 °C) si forte attaque.",
       },
       trap: "Oublier la bande de carton ondulé sur le tronc jusqu'en mai suivant la transforme en hôtel cinq étoiles pour les carpocapses !",
@@ -63,21 +63,21 @@ if (host) {
       winter: "Œufs noirs brillants sur rameaux (cendré) ou colonies cachées au collet/crevasses (lanigère).",
       cal: {
         hiver: "Modérer l'azote (zéro engrais rapide !) ; porte-greffes résistants au lanigère (MM106, MM111).",
-        printemps: "Si historique sévère de cendré : huile végétale blanche au débourrement AVANT fleurs ; installer pots à paille à perce-oreilles !",
+        printemps: "Si historique sévère de cendré : huile végétale blanche au débourrement AVANT la floraison ; installer des pots à paille pour perce-oreilles !",
         ete: "Bande fleurie pérenne (syrphes, coccinelles, chrysopes) ; brosser les foyers de lanigère au savon noir dilué ou alcool à 70°.",
         automne: "Tailler proprement sans laisser de chicots crevassés qui abritent le lanigère.",
       },
       trap: "Pulvériser un insecticide même « naturel » (pyrèthre) dès les premiers pucerons détruit coccinelles, syrphes et perce-oreilles et déclenche un rebond encore pire !",
     },
     mouches: {
-      label: "Mouche cerise & D. suzukii",
+      label: "Mouche de la cerise & D. suzukii",
       latin: "Rhagoletis cerasi / Drosophila suzukii",
-      symptom: "Petit asticot blanc dans cerises tardives (Rhagoletis) ou piqûres affaissant cerises/baies encore saines (suzukii).",
+      symptom: "Petit asticot blanc dans les cerises tardives (Rhagoletis) ou piqûres affaissant cerises/baies encore saines (suzukii).",
       winter: "Pupe dans les 5 premiers cm de sol sous le cerisier (Rhagoletis) ou adultes cachés dans haies/abris (suzukii).",
       cal: {
-        hiver: "Planter des variétés précoces (Burlat, Summit) récoltées avant le pic des mouches ; préférer porte-greffe compact (Gisela 5) pour filets.",
-        printemps: "Poser un filet anti-insectes maille ≤ 0,8 mm dès la fin de floraison/véraison, ou argile kaolinite blanche ; pièges jaunes retirés après récolte.",
-        ete: "Récolte sanitaire fréquente (ZÉRO fruit trop mûr laissé sur l'arbre ou au sol !) ; pièges appâts vinaigre+vin placés en PÉRIPHÉRIE du verger.",
+        hiver: "Planter des variétés précoces (Burlat, Summit) récoltées avant le pic des mouches ; préférer un porte-greffe compact (Gisela 5) pour poser des filets.",
+        printemps: "Poser un filet anti-insectes à maille ≤ 0,8 mm dès la fin de floraison/véraison, ou argile kaolinite blanche ; pièges jaunes retirés après récolte.",
+        ete: "Récolte sanitaire fréquente (ZÉRO fruit trop mûr laissé sur l'arbre ou au sol !) ; pièges-appâts vinaigre + vin placés en PÉRIPHÉRIE du verger.",
         automne: "Laisser les poules gratter sous les cerisiers en automne/hiver pour dévorer les pupes hivernantes !",
       },
       trap: "Accrocher des pièges liquides au vinaigre en plein cœur du cerisier attire les Drosophila suzukii de tout le quartier droit sur vos fruits !",
@@ -100,7 +100,7 @@ if (host) {
           <p class="lab-kicker">Santé du verger bio • Chapitre 16.5</p>
           <h3>Clinique &amp; calendrier prophylactique des 6 menaces majeures</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : `${visited.size}/3 fiches explorées`}</span>
+        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : `${visited.size}/3 fiche${visited.size > 1 ? "s" : ""} explorée${visited.size > 1 ? "s" : ""}`}</span>
       </div>
       <div class="lab-tabs" role="tablist" aria-label="Choisir une maladie ou un ravageur du verger" style="margin-bottom:0.85rem;">
         ${Object.entries(THREATS).map(([k, v]) => {

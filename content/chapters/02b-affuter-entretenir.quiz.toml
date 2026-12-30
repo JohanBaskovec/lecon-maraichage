@@ -17,7 +17,7 @@ explanation = "Un sarcloir oscillant coupe en poussant et en tirant : on affûte
 [[questions]]
 kind = "boolean"
 id = "ent-q2"
-prompt = "Vrai ou faux : pour affûter correctement un outil à la lime plate, on n'appuie qu'en poussant vers l'avant et on soulève la lime au retour."
+prompt = "Vrai ou Faux : Pour affûter correctement un outil à la lime plate, on n'appuie qu'en poussant vers l'avant et on soulève la lime au retour."
 answer = true
 explanation = "Vrai ! Les dents d'une lime sont taillées pour couper uniquement à la poussée. Frotter en appuyant au retour émousse rapidement la lime sans mieux affûter la lame."
 

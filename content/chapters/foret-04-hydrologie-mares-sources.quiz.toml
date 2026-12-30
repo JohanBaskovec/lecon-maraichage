@@ -26,7 +26,7 @@ options = [
   "À chaque fois qu'on souhaite planter des fruitiers en aval"
 ]
 correct_index = 1
-explanation = "Infiltrer massivement de l'eau en ligne sur un versant argileux pentu (> 15 %) chute la résistance au cisaillement du sous-sol et peut déclencher un glissement de terrain : privilégiez haies et couverture végétale."
+explanation = "Infiltrer massivement de l'eau en ligne sur un versant argileux pentu (> 15 %) fait chuter la résistance au cisaillement du sous-sol et peut déclencher un glissement de terrain : privilégiez haies et couverture végétale."
 
 [[questions]]
 id = "for4-q3"

@@ -27,7 +27,7 @@ if (host) {
       uNorth: 0,
       infilPerM2: 1.1,
       soilGain: 0.65,
-      note: "Très lumineuse toute l'année, mais pertes nocturnes élevées sur la moitié Nord non isolée : prévoyez P30 interne lors des nuits < −3 °C.",
+      note: "Très lumineuse toute l'année, mais pertes nocturnes élevées sur la moitié Nord non isolée : prévoyez un voile P30 interne lors des nuits < −3 °C.",
     },
     tunnel: {
       label: "Tunnel maraîcher classique (arceaux)",
@@ -51,8 +51,8 @@ if (host) {
 
   const GLAZINGS = {
     pc16: { label: "Polycarbonate alvéolaire 16 mm (U ≈ 2,1 · PAR 68 %)", u: 2.1, par: "62–72 %", hail: "Quasi incassable" },
-    pc10: { label: "Polycarbonate alvéolaire 10 mm (U ≈ 3,0 · PAR 76 %)", u: 3.0, par: "72–80 %", hail: "Très résistante" },
-    verre4: { label: "Verre trempé Sécurit 4 mm (U ≈ 5,8 · PAR 90 %)", u: 5.8, par: "88–91 %", hail: "Bonne (trempé)" },
+    pc10: { label: "Polycarbonate alvéolaire 10 mm (U ≈ 3,0 · PAR 76 %)", u: 3.0, par: "72–80 %", hail: "Très bonne" },
+    verre4: { label: "Verre trempé Sécurit 4 mm (U ≈ 5,8 · PAR 90 %)", u: 5.8, par: "88–91 %", hail: "Bonne (verre trempé)" },
     pe200: { label: "Film PE thermique 200 µm simple (U ≈ 6,2 · PAR 88 %)", u: 6.2, par: "85–90 %", hail: "Souple (4–7 ans)" },
     dv: { label: "Double vitrage 4/16/4 réemploi (U ≈ 1,8 · PAR 74 %)", u: 1.8, par: "70–78 %", hail: "Très élevée" },
   };
@@ -162,7 +162,7 @@ if (host) {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
-      badge.textContent = done ? "✓ Atelier validé" : "Calculateur thermique serre";
+      badge.textContent = done ? "✓ Atelier validé" : "Calculateur thermique de serre";
     }
 
     const r = compute();
@@ -179,9 +179,9 @@ if (host) {
       out.innerHTML = `
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Angle optimal vitrage Sud (hiver)</span>
+            <span class="calc-kpi-label">Angle optimal du vitrage sud (hiver)</span>
             <strong class="calc-kpi-val">${r.optTiltMin}–${r.optTiltMax}°</strong>
-            <small>Soleil 21 déc. à ${r.sunWinterDeg.toFixed(1).replace(".", ",")}° (lat. ${r.lat.toFixed(1).replace(".", ",")}° N)</small>
+            <small>Soleil le 21 décembre à ${r.sunWinterDeg.toFixed(1).replace(".", ",")}° (latitude ${r.lat.toFixed(1).replace(".", ",")}° N)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Pertes nocturnes globales (UA)</span>
@@ -190,8 +190,8 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Hors-gel passif (nuit 14 h, après jour clair)</span>
-            <strong class="calc-kpi-val ${r.minOutTempFrostFree > -2 ? "is-danger" : ""}">jusqu'à ${r.minOutTempFrostFree.toFixed(1).replace(".", ",")} °C</strong>
-            <small>Écart moyen maintenu : +${r.holdableDeltaT.toFixed(1).replace(".", ",")} °C vs extérieur</small>
+            <strong class="calc-kpi-val ${r.minOutTempFrostFree > -2 ? "is-danger" : ""}">jusqu'à ${r.minOutTempFrostFree.toFixed(1).replace(".", ",").replace("-", "−")} °C</strong>
+            <small>Écart moyen maintenu : +${r.holdableDeltaT.toFixed(1).replace(".", ",")} °C par rapport à l'extérieur</small>
           </div>
         </div>
 
@@ -202,8 +202,8 @@ if (host) {
               : `<p style="margin:0 0 0.5rem 0;"><strong>✓ Bilan bioclimatique cohérent :</strong> l'enveloppe et la masse thermique s'équilibrent pour sécuriser les nuits froides après journée ensoleillée (hors série de 5+ jours sans soleil).</p>`
           }
           <p style="margin:0 0 0.45rem 0;"><strong>Architecture :</strong> ${escapeHtml(r.t.note)}</p>
-          <p style="margin:0 0 0.45rem 0;"><strong>Vitrage :</strong> transmission PAR ${escapeHtml(r.g.par)} · grêle : ${escapeHtml(r.g.hail)} · surface vitrée estimée ≈ ${Math.round(r.glazedArea)} m².</p>
-          <p style="margin:0;"><strong>Aération anti-surchauffe (≥ 22 % sol) :</strong> prévoir au moins <strong>${r.ventAreaM2.toFixed(1).replace(".", ",")} m²</strong> d'ouvrants hauts + bas (idéalement avec vérins à cire automatiques).</p>
+          <p style="margin:0 0 0.45rem 0;"><strong>Vitrage :</strong> transmission PAR ${escapeHtml(r.g.par)} · résistance à la grêle : ${escapeHtml(r.g.hail)} · surface vitrée estimée ≈ ${Math.round(r.glazedArea)} m².</p>
+          <p style="margin:0;"><strong>Aération anti-surchauffe (≥ 22 % de la surface au sol) :</strong> prévoir au moins <strong>${r.ventAreaM2.toFixed(1).replace(".", ",")} m²</strong> d'ouvrants hauts + bas (idéalement avec vérins à cire automatiques).</p>
         </div>
       `;
     }
@@ -247,7 +247,7 @@ if (host) {
         <input type="range" min="8" max="45" step="2" value="${state.areaM2}" data-r="areaM2" />
       </label>
       <label class="lab-field">
-        <span>Masse thermique eau (fûts sombres) : <strong data-v-water></strong></span>
+        <span>Masse thermique d'eau (fûts sombres) : <strong data-v-water></strong></span>
         <input type="range" min="0" max="2500" step="100" value="${state.waterL}" data-r="waterL" />
       </label>
       <label class="lab-field">

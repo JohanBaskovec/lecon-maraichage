@@ -112,7 +112,7 @@ if (host) {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
-      badge.textContent = done ? "✓ Atelier validé" : "Auditeur de Masterplan";
+      badge.textContent = done ? "✓ Atelier validé" : "Auditeur de plan directeur";
     }
 
     const r = compute();
@@ -166,7 +166,7 @@ if (host) {
         </div>
 
         <div class="lab-subpanel" style="margin-top:0.85rem;">
-          <h4>Check-list cartes publiques gratuites avant travaux : ${state.checkedMaps.size} / ${MAPS.length}</h4>
+          <h4>Liste de contrôle des cartes publiques gratuites avant travaux : ${state.checkedMaps.size} / ${MAPS.length}</h4>
           <div style="display:grid;gap:0.45rem;margin-top:0.45rem;">
             ${MAPS.map(
               (m) => `
@@ -200,8 +200,8 @@ if (host) {
   host.innerHTML = `
     <div class="lab-header">
       <div>
-        <p class="lab-kicker">Design global &amp; flux • Chapitre 11.3</p>
-        <h3>Auditeur de Masterplan : distances, kilomètres annuels, zonage &amp; cartes IGN/BRGM</h3>
+        <p class="lab-kicker">Conception globale &amp; flux • Chapitre 11.3</p>
+        <h3>Auditeur de plan directeur : distances, kilomètres annuels, zonage &amp; cartes IGN/BRGM</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>
     </div>

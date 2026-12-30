@@ -31,7 +31,7 @@ explanation = "Même si la récolte des haricots exporte une bonne part de l'azo
 [[questions]]
 kind = "boolean"
 id = "rot-q3"
-prompt = "Vrai ou faux : il est conseillé d'apporter une épaisse couche de fumier frais juste avant de semer des carottes."
+prompt = "Vrai ou Faux : Il est conseillé d'apporter une épaisse couche de fumier frais juste avant de semer des carottes."
 answer = false
 explanation = "Faux ! Le fumier ou le compost frais fait fourcher et éclater les racines de carottes et favorise un feuillage excessif au détriment de la racine (ainsi que les pourritures racinaires). Les légumes-racines se placent en Année 2, après les cultures très gourmandes, sur un sol dont la matière organique est déjà bien digérée."
 
@@ -47,7 +47,7 @@ options = [
   "Parce qu'elle n'est cousine d'aucun légume courant, structure le sol et se détruit facilement"
 ]
 correct_index = 3
-explanation = "La phacélie n'appartient à aucune grande famille potagère (zéro souci de rotation), crée un fin couscous de grumeaux, nourrit les pollinisateurs et gèle généralement vers −6 °C (ou se fauche/s'occulte simplement à la main avant montée en graines lors d'un hiver doux)."
+explanation = "La phacélie n'appartient à aucune grande famille potagère (zéro souci de rotation), crée un fin couscous de grumeaux, nourrit les pollinisateurs et gèle généralement vers −6 °C (ou se fauche/s'occulte simplement à la main avant la montée en graines lors d'un hiver doux)."
 
 [[questions]]
 kind = "order"

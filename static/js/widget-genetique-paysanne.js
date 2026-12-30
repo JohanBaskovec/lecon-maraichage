@@ -196,7 +196,7 @@ if (host) {
           <small>16 combinaisons équiprobables</small>
         </div>
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Rouge · Feuille PdT / Jaune · Norm.</span>
+          <span class="calc-kpi-label">Rouge · feuille pomme de terre / Jaune · normale</span>
           <strong class="calc-kpi-val">18,75 % chacun</strong>
           <small>3 cases sur 16 pour chaque recombinaison</small>
         </div>
@@ -233,7 +233,7 @@ if (host) {
     if (state.gen === 1) {
       stageMsg = "Génération F1 : 100 % uniforme (vigueur hybride). Récoltez simplement les graines d'un fruit bien mûr pour ouvrir la boîte à surprises F2 !";
     } else if (state.gen === 2) {
-      stageMsg = `Génération F2 (explosion de diversité) : c'est l'année clé ! Pour cumuler ${state.traitsCount} caractère(s) récessif(s) visé(s) (proba ${(f2Prob * 100).toFixed(2).replace(".", ",")} %), semez idéalement ≈ ${f2MinPlants} plants et ne gardez les graines que des 2 à 4 perles rares.`;
+      stageMsg = `Génération F2 (explosion de diversité) : c'est l'année clé ! Pour cumuler ${state.traitsCount} caractère(s) récessif(s) visé(s) (probabilité ${(f2Prob * 100).toFixed(2).replace(".", ",")} %), semez idéalement ≈ ${f2MinPlants} plants et ne gardez les graines que des 2 à 4 perles rares.`;
     } else if (state.gen <= 5) {
       stageMsg = `Génération F${state.gen} (stabilisation en cours) : semez 6 à 12 pieds par lignée issue de vos meilleurs F${state.gen - 1}, éliminez les hors-types et gardez la lignée la plus savoureuse et saine.`;
     } else {
@@ -267,7 +267,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Effectif conseillé en F2 (95 % de succès)</span>
           <strong class="calc-kpi-val">≈ ${f2MinPlants} pieds</strong>
-          <small>Proba combinée récessive en F2 : 1 / ${Math.round(1 / f2Prob)}</small>
+          <small>Probabilité combinée récessive en F2 : 1 / ${Math.round(1 / f2Prob)}</small>
         </div>
       </div>
 
@@ -335,7 +335,7 @@ if (host) {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
-      badge.textContent = done ? "✓ Atelier validé" : "Labo génétique potagère";
+      badge.textContent = done ? "✓ Atelier validé" : "Laboratoire de génétique potagère";
     }
 
     host.querySelectorAll("[data-tab]").forEach((btn) => {

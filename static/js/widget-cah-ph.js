@@ -733,7 +733,7 @@ if (host) {
         nuts.p < 48
           ? ` Le phosphore est lui aussi bloqué (P à ${nuts.p} %) par précipitation en phosphates de calcium peu solubles.`
           : "";
-      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Alerte chlorose ferrique (Fer à ${nuts.fe} %) :</strong> au-dessus de pH 7,6 en sol calcaire, la solubilité du fer (Fe) devient trop faible et les bicarbonates (HCO₃⁻) bloquent son absorption.${extraP} Montez l'humus chélateur (≥ 6 %) et privilégiez un pH proche de 6,2–7,2 lorsque le sol n'est pas fortement calcaire.</div>`;
+      alertBox.innerHTML = `<div class="cah-alert"><strong>⚠ Alerte chlorose ferrique (fer à ${nuts.fe} %) :</strong> au-dessus de pH 7,6 en sol calcaire, la solubilité du fer (Fe) devient trop faible et les bicarbonates (HCO₃⁻) bloquent son absorption.${extraP} Montez l'humus chélateur (≥ 6 %) et privilégiez un pH proche de 6,2–7,2 lorsque le sol n'est pas fortement calcaire.</div>`;
     } else if (state.ph > 7.6 && nuts.fe < 72) {
       alertBox.innerHTML = `<div class="cah-alert is-mid"><strong>⚠ Fer freiné en sol calcaire (${nuts.fe} %) :</strong> l'humus élevé chélate partiellement le fer et limite la chlorose aiguë, mais le pH alcalin reste contraignant pour les plantes acidophiles.</div>`;
     } else if (nuts.p < 48) {
@@ -759,7 +759,7 @@ if (host) {
       {
         done: state.missions.unlockIron,
         title: "2. Limiter la chlorose en sol calcaire (pH ≥ 7,5)",
-        hint: "En sol calcaire (pH ≥ 7,5), montez l'humus chélateur à ≥ 6 % pour remonter le Fer ≥ 48 % (ou ramenez vers pH 7,3–7,5 avec ≥ 5 % d'humus).",
+        hint: "En sol calcaire (pH ≥ 7,5), montez l'humus chélateur à ≥ 6 % pour remonter le fer ≥ 48 % (ou ramenez vers pH 7,3–7,5 avec ≥ 5 % d'humus).",
       },
       {
         done: state.missions.fertilePantry,
@@ -797,7 +797,7 @@ if (host) {
         }</small>
       </div>
       <div class="calc-kpi">
-        <span class="calc-kpi-label">Disponibilité du Fer (Fe)</span>
+        <span class="calc-kpi-label">Disponibilité du fer (Fe)</span>
         <strong class="calc-kpi-val ${nuts.fe < 48 ? "is-danger" : ""}">${nuts.fe} %</strong>
         <small>${
           nuts.fe < 48

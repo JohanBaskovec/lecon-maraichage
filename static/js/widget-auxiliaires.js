@@ -109,7 +109,7 @@ const CASES = [
     id: "pieride",
     title: "Cas 5 — Un papillon blanc se pose sous vos jeunes choux",
     scene:
-      "Un papillon blanc à pointes d'ailes noires inspecte vos jeunes choux tout juste repiqués et commence à déposer des petits amas d'œufs jaunes sous les feuilles.",
+      "Un papillon blanc à pointes d'ailes noires inspecte vos jeunes choux tout juste repiqués et commence à déposer de petits amas d'œufs jaunes sous les feuilles.",
     options: [
       {
         label: "Piéride du chou : je retire les pontes et pose un filet sur arceaux",
@@ -147,7 +147,7 @@ const CASES = [
         label: "Pucerons : je pulvérise du savon noir sur le sol",
         ok: false,
         feedback:
-          "Les pucerons piquent la sève sans couper les feuilles nettes ni laisser de mucus brillant : c'est bien la signature des limaces.",
+          "Les pucerons piquent la sève sans couper les feuilles net ni laisser de mucus brillant : c'est bien la signature des limaces.",
       },
       {
         label: "Oiseaux : je mets un épouvantail",

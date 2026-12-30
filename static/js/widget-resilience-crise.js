@@ -28,7 +28,7 @@ if (host) {
       freezerSub = "Gardé fermé (+ couette jusqu'à ~60 h)";
     } else if (state.freezer === "mi_plein") {
       freezerHours = "18 à 24 h";
-      freezerSub = "Comblez les vides avec bouteilles gelées !";
+      freezerSub = "Comblez les vides avec des bouteilles gelées !";
     }
 
     const batteryWh = d <= 3 ? 500 : d <= 7 ? 1000 : 1500;
@@ -36,20 +36,20 @@ if (host) {
 
     const notes = [];
     notes.push(
-      `Eau potable : ${drinkingL} L au total pour ${p} pers. sur ${d} j (3 L/p/j) — gardez au moins ${buffer72hL} L en stock tampon rotatif (jerricans PEHD renouvelés tous les 6 mois) + filtre céramique / ébullition 1 min pour la suite (+ ~${hygieneL} L d'eau non potable pour hygiène).`
+      `Eau potable : ${drinkingL} L au total pour ${p} personne${p > 1 ? "s" : ""} sur ${d} jours (3 L/pers./jour) — gardez au moins ${buffer72hL} L en stock tampon rotatif (jerricans PEHD renouvelés tous les 6 mois) + filtre céramique / ébullition 1 min pour la suite (+ ~${hygieneL} L d'eau non potable pour l'hygiène).`
     );
 
     if (state.housing === "maison_bois") {
       notes.push(
-        "Chauffage & cuisson : votre poêle à bois ramoné assure le chauffage sans électricité ; complétez par réchaud gaz/bois STRICTEMENT dehors + marmite norvégienne (−60 % combustible) et détecteur CO à piles (EN 50291)."
+        "Chauffage & cuisson : votre poêle à bois ramoné assure le chauffage sans électricité ; complétez par un réchaud à gaz/bois STRICTEMENT dehors + marmite norvégienne (−60 % de combustible) et détecteur de CO à piles (EN 50291)."
       );
     } else if (state.housing === "maison_elec") {
       notes.push(
-        "Attention chauffage : sans poêle à bois, une coupure arrête PAC et chaudières (circulateur 230 V). Regroupez le foyer dans une petite pièce Sud isolée (laine, sacs de couchage) ; JAMAIS de barbecue, braséro ni groupe électrogène en garage/intérieur (CO mortel !)."
+        "Attention chauffage : sans poêle à bois, une coupure arrête PAC et chaudières (circulateur 230 V). Regroupez le foyer dans une petite pièce isolée au sud (laine, sacs de couchage) ; JAMAIS de barbecue, brasero ni groupe électrogène en garage/intérieur (CO mortel !)."
       );
     } else {
       notes.push(
-        "En appartement : ZÉRO groupe électrogène ni réchaud charbon/bois sur balcon ou dedans (CO mortel). Privilégiez station batterie LiFePO₄ (utilisable en intérieur), repas froids/bocaux prêts à manger, vêtements chauds et radio FM."
+        "En appartement : ZÉRO groupe électrogène ni réchaud charbon/bois sur balcon ou dedans (CO mortel). Privilégiez une station batterie LiFePO₄ (utilisable en intérieur), repas froids/bocaux prêts à manger, vêtements chauds et radio FM."
       );
     }
 
@@ -61,7 +61,7 @@ if (host) {
 
     if (state.meds === "vital") {
       notes.push(
-        "Continuité médicale PRIORITAIRE : maintenez toujours 15 jours d'avance + copies papier d'ordonnances, pochette isotherme sans contact gel direct pour médicaments frais, et inscrivez-vous dès maintenant sur le registre communal / PHRV Enedis !"
+        "Continuité médicale PRIORITAIRE : maintenez toujours 15 jours d'avance + copies papier d'ordonnances, pochette isotherme sans contact direct avec le gel pour les médicaments frais, et inscrivez-vous dès maintenant sur le registre communal / PHRV Enedis !"
       );
     }
 
@@ -87,10 +87,10 @@ if (host) {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
-      badge.textContent = done ? "✓ Atelier validé" : "Auditeur résilience";
+      badge.textContent = done ? "✓ Atelier validé" : "Auditeur de résilience";
     }
     const vP = host.querySelector("[data-v-people]");
-    if (vP) vP.textContent = `${state.people} pers.`;
+    if (vP) vP.textContent = `${state.people} personne${state.people > 1 ? "s" : ""}`;
 
     const r = compute();
     const out = host.querySelector("[data-output]");
@@ -98,19 +98,19 @@ if (host) {
       out.innerHTML = `
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Eau potable (3 L/p/j)</span>
+            <span class="calc-kpi-label">Eau potable (3 L/pers./jour)</span>
             <strong class="calc-kpi-val">${r.drinkingL} L</strong>
             <small>+ ~${r.hygieneL} L non potable (hygiène)</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Autonomie congélateur</span>
+            <span class="calc-kpi-label">Autonomie du congélateur</span>
             <strong class="calc-kpi-val">${escapeHtml(r.freezerHours)}</strong>
             <small>${escapeHtml(r.freezerSub)}</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Secours électrique sobre</span>
             <strong class="calc-kpi-val">LiFePO₄ ${r.batteryWh} Wh</strong>
-            <small>${r.fuelL > 0 ? `Ou groupe dehors (2×2 h/j) · ~${r.fuelL} L` : "100 % intérieur sans CO (appartement)"}</small>
+            <small>${r.fuelL > 0 ? `Ou groupe dehors (2 × 2 h/jour) · ~${r.fuelL} L` : "100 % intérieur sans CO (appartement)"}</small>
           </div>
         </div>
         <div class="lab-diagnosis ${r.ok ? "is-ok" : "is-warn"}" style="margin-top:0.85rem;" aria-live="polite">

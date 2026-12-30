@@ -46,7 +46,7 @@ const GOAL_CHECK = {
 const GOAL_ADVICE = {
   all: "Croisez toujours 3 critères botaniques indépendants (feuille, tige/pétiole, fleur ou odeur) et ne prélevez jamais plus de 20 à 30 % d'une station sauvage.",
   cuisine:
-    "Pour la cueillette alimentaire, commencez par les espèces faciles sans sosie mortel (ortie, pissenlit, plantain, alliaire, stellaire, mauve, ronce) et cuisez > 65 °C en zone d'échinococcose.",
+    "Pour la cueillette alimentaire, commencez par les espèces faciles sans sosie mortel (ortie, pissenlit, plantain, alliaire, stellaire, mauve, ronce) et cuisez à plus de 65 °C en zone d'échinococcose.",
   soin:
     "Séchez soigneusement les plantes destinées aux macérats huileux (l'eau fait moisir l'huile !) et respectez les précautions strictes : consoude en externe uniquement, millepertuis photosensibilisant et inducteur CYP450.",
   vannerie:
@@ -54,7 +54,7 @@ const GOAL_ADVICE = {
   "feu-lessive":
     "Privilégiez toujours le bois mort sec (lierre, clématite, saule, amadouvier) et les pellicules externes déjà décollées du bouleau sans jamais blesser un arbre vivant.",
   toxiques:
-    "Mémorisez ces 12 espèces toxiques, mortelles ou invasives AVANT toute cueillette : plusieurs (colchique, muguet, grande ciguë, digitale, sureau yèble) poussent dans les mêmes milieux que leurs sosies comestibles ! En cas d'ingestion suspecte, appelez immédiatement un Centre Antipoison (ou le 15 / 112) en conservant un échantillon.",
+    "Mémorisez ces 12 espèces toxiques, mortelles ou invasives AVANT toute cueillette : plusieurs (colchique, muguet, grande ciguë, digitale, sureau yèble) poussent dans les mêmes milieux que leurs sosies comestibles ! En cas d'ingestion suspecte, appelez immédiatement un centre antipoison (ou le 15 / 112) en conservant un échantillon.",
 };
 
 function initWildPlantsDirectory() {

@@ -1,6 +1,6 @@
 Jusqu'ici, nous avons surtout cultivé des légumes **annuels** : on sème au printemps, on récolte quelques mois plus tard, puis la plante meurt et tout recommence l'année suivante. C'est le cœur du potager productif, mais cela demande du travail chaque saison.
 
-Les **petits fruits, aromatiques et légumes vivaces** suivent une tout autre logique : vous les plantez **une seule fois** dans une zone calme en bordure du potager (hors de la rotation annuelle), et ils reviennent fidèlement pendant **3 à 15 ans** ! Pour un débutant, c'est le meilleur investissement temps/plaisir du jardin : des récoltes dès le mois d'avril (rhubarbe, ciboulette, oseille), puis des fraises et framboises tout l'été jusqu'aux gelées.
+Les **petits fruits, aromatiques et légumes vivaces** suivent une tout autre logique : vous les plantez **une seule fois** dans une zone calme en bordure du potager (hors de la rotation annuelle), et ils reviennent fidèlement pendant **3 à 15 ans** ! Pour un débutant, c'est le meilleur équilibre entre temps investi et plaisir au jardin : des récoltes dès le mois d'avril (rhubarbe, ciboulette, oseille), puis des fraises et framboises tout l'été jusqu'aux gelées.
 
 {{figure:petits-fruits-vivaces.webp|Planche 1 — Trois piliers vivaces du potager manuel : à gauche un fraisier émettant un stolon qui s'enracine en jeune plant ; au centre un framboisier associant une vieille canne fruitière boisée et une jeune pousse verte de l'année ; à droite une touffe de ciboulette en fleur à côté du thym ligneux.|Illustration aquarelle botanique d'un fraisier avec stolon, d'un framboisier avec canne fruitière et jeune pousse, et de ciboulette avec thym}}
 
@@ -19,15 +19,15 @@ Dans la nature, framboisiers, groseilliers et fraisiers des bois poussent à la 
 ## Fraisiers : collet affleurant, paillage sec et stolons gratuits
 
 Le fraisier (*Fragaria × ananassa*) produit généreusement pendant **3 à 4 ans** avant de s'essouffler. Deux grandes familles existent :
-- **Non remontants** (ex. *Gariguette*, *Ciflorette*) : une grosse vague sucrée en mai–juin, idéale pour se régaler ou faire des confitures.
-- **Remontants** (ex. *Charlotte*, *Mara des Bois*) : des récoltes étalées de juin jusqu'aux premières gelées d'automne.
+- **Non remontants** (par exemple *Gariguette*, *Ciflorette*) : une grosse vague sucrée en mai–juin, idéale pour se régaler ou faire des confitures.
+- **Remontants** (par exemple *Charlotte*, *Mara des Bois*) : des récoltes étalées de juin jusqu'aux premières gelées d'automne.
 
 Trois gestes scientifiques font toute la différence :
-1. **Planter le collet strictement au ras du sol** : le « cœur » (bourgeon central) ne doit jamais être enterré sous terre (risque de pourriture immédiate), ni les racines laissées à l'air libre.
+1. **Planter le collet strictement au ras du sol** : le « cœur » (bourgeon central) ne doit jamais être enterré (risque de pourriture immédiate), ni les racines laissées à l'air libre.
 2. **Pailler avec un matériau sec et propre** (paille sèche, paillette de lin ou aiguilles de pin) : les fruits ne touchent plus la terre humide, ce qui bloque la **pourriture grise (*Botrytis*)**.
-3. **Multiplier gratuitement par stolons** : en été, le pied mère lance de longues tiges rampantes (les **stolons**) portant des plantules. Glissez un petit godet rempli de terreau sous 2 ou 3 beaux stolons : dès qu'ils sont enracinés (3 semaines), coupez le cordon ombilical — vous avez de nouveaux plants gratuits pour renouveler votre planche tous les 3 ans !
+3. **Multiplier gratuitement par stolons** : en été, le pied-mère lance de longues tiges rampantes (les **stolons**) portant des plantules. Glissez un petit godet rempli de terreau sous 2 ou 3 beaux stolons : dès qu'ils sont enracinés (3 semaines), coupez ce « cordon ombilical » — vous obtenez de nouveaux plants gratuits pour renouveler votre planche tous les 3 ans !
 
-## Framboisiers & groseilliers : comprendre la taille en 30 secondes
+## Framboisiers et groseilliers : comprendre la taille en 30 secondes
 
 La taille des framboisiers intimide souvent les débutants, alors que sa biologie est limpide : la souche vit 10 à 15 ans, mais chaque tige (appelée **canne**) ne vit que **1 à 2 ans** puis sèche.
 
@@ -43,8 +43,8 @@ ton: ochre
 titre: 1. Framboisier non remontant
 meta: Fructifie sur les cannes de l'année précédente
 
-- **À couper à ras du sol** : toutes les **vieilles cannes de 2 ans**, sèches, grisâtres et cassantes qui ont déjà fructifié.
-- **À conserver intactes** : les **jeunes cannes de l'année** (vertes en été, puis brun clair souples et garnies de bourgeons vivants en hiver) — elles porteront toute la récolte de juin–juillet suivant.
+- **À couper à ras du sol** : toutes les **vieilles cannes de 2 ans**, sèches, grisâtres et cassantes, qui ont déjà fructifié.
+- **À conserver intactes** : les **jeunes cannes de l'année** (vertes en été, puis souples, brun clair et garnies de bourgeons vivants en hiver) — elles porteront toute la récolte de juin–juillet suivant.
 - **Conduite** : palisser les cannes gardées entre deux fils tendus au-dessus d'un paillis forestier de BRF et de feuilles mortes.
 
 ---
@@ -60,14 +60,14 @@ meta: Sommet en août–octobre · bourgeons du bas dès juin
 - **Nettoyage** : supprimez aussi au ras du sol les vieilles cannes grises de 2 ans arrivées en fin de cycle.
 
 ===
-**Et les groseilliers / cassissiers ?** Taillez chaque hiver (hors gel) en **gobelet aéré** en supprimant à la base le tiers des rameaux les plus âgés et sombres (> 3–4 ans) pour renouveler le jeune bois productif.
+**Et les groseilliers et cassissiers ?** Taillez chaque hiver (hors gel) en **gobelet aéré** en supprimant à la base le tiers des rameaux les plus âgés et sombres (> 3–4 ans) pour renouveler le jeune bois productif.
 :::
 
-- **Framboisiers non remontants** : ils fructifient une seule fois en juin–juillet sur les **cannes de l'année précédente** (bois brun). Après la récolte (ou en hiver), on coupe simplement au ras du sol toutes les vieilles cannes sèches et grisâtres qui ont donné, et on conserve les jeunes cannes de l'année (vertes en été, puis souples et brun clair aoûtées avec des bourgeons vivants en hiver) pour l'été suivant.
-- **Framboisiers remontants** : les jeunes cannes de l'année donnent une première récolte à leur sommet en **août–octobre**, puis fructifient plus bas en **juin** l'année d'après ! En hiver, raccourcissez simplement la pointe sèche du haut (qui a déjà donné en automne) et supprimez au ras du sol les vieilles cannes grises de 2 ans.
-- **Groseilliers et cassissiers** : ces arbustes en touffe se taillent chaque hiver (hors gel) en **gobelet aéré** en supprimant à la base le tiers des rameaux les plus âgés et sombres (> 3–4 ans) afin de renouveler en permanence du jeune bois productif (le cassis fructifie surtout sur le bois de 1 an, le groseillier sur le bois de 2–3 ans).
+- **Framboisiers non remontants** : ils fructifient une seule fois en juin–juillet sur les **cannes de l'année précédente** (bois brun). Après la récolte (ou en hiver), on coupe simplement au ras du sol toutes les vieilles cannes sèches et grisâtres qui ont donné, et on conserve les jeunes cannes de l'année (vertes en été, puis aoûtées, souples, brun clair et garnies de bourgeons vivants en hiver) pour l'été suivant.
+- **Framboisiers remontants** : les jeunes cannes de l'année donnent une première récolte à leur sommet en **août–octobre**, puis fructifient plus bas en **juin** l'année suivante ! En hiver, raccourcissez simplement la pointe sèche du haut (qui a déjà donné en automne) et supprimez au ras du sol les vieilles cannes grises de 2 ans.
+- **Groseilliers et cassissiers** : ces arbustes en touffe se taillent chaque hiver (hors gel) en **gobelet aéré** en supprimant à la base le tiers des rameaux les plus âgés et sombres (> 3–4 ans) afin de renouveler en permanence du jeune bois productif (le cassissier fructifie surtout sur le bois de 1 an, le groseillier sur le bois de 2–3 ans).
 
-{{figure:fruits-rouges-palissage-taille.webp|Planche 2 — Conduite des petits fruits sur leur bande vivace : framboisiers palissés entre deux fils tendus sur piquets de châtaignier, groseilliers rouges et cassis taillés en gobelet aéré au-dessus d'un paillage forestier de BRF et de feuilles mortes.|Illustration botanique aquarelle de framboisiers palissés entre fils tendus et de groseilliers rouges paillés au BRF}}
+{{figure:fruits-rouges-palissage-taille.webp|Planche 2 — Conduite des petits fruits sur leur bande vivace : framboisiers palissés entre deux fils tendus sur piquets de châtaignier, groseilliers rouges et cassissiers taillés en gobelet aéré au-dessus d'un paillage forestier de BRF et de feuilles mortes.|Illustration botanique aquarelle de framboisiers palissés entre fils tendus et de groseilliers rouges paillés au BRF}}
 
 :::terrain Planter ses arbustes à racines nues en hiver
 Entre **novembre et mars** (hors jours de gel), les pépiniéristes vendent framboisiers, groseilliers et cassissiers « à racines nues » : deux fois moins chers qu'en pot, zéro plastique, et une reprise racinaire spectaculaire au printemps grâce aux pluies d'hiver !
@@ -77,17 +77,17 @@ Entre **novembre et mars** (hors jours de gel), les pépiniéristes vendent fram
 
 En plus des petits fruits, quelques légumes vivaces offrent un rendement surprenant avec presque zéro entretien :
 
-{{figure:legumes-vivaces-rhubarbe.webp|Planche 3 — Quatre légumes vivaces fidèles : à gauche la rhubarbe aux pétioles rouges (seuls les pétioles se consomment — partie de la feuille, la vraie tige étant un rhizome souterrain — jamais les limbes verts riches en acide oxalique) ; au centre l'artichaut au feuillage argenté découpé ; à droite l'oseille fraîche et l'oignon rocambole portant ses bulbilles aériennes.|Illustration aquarelle botanique d'une rhubarbe, d'un artichaut, d'une touffe d'oseille et d'oignons rocamboles}}
+{{figure:legumes-vivaces-rhubarbe.webp|Planche 3 — Quatre légumes vivaces fidèles : à gauche la rhubarbe aux pétioles rouges (seuls les pétioles se consomment — partie de la feuille, la vraie tige étant un rhizome souterrain — jamais les limbes verts riches en acide oxalique) ; au centre l'artichaut au feuillage argenté découpé ; à droite l'oseille fraîche et l'oignon rocambole portant ses bulbilles aériens.|Illustration aquarelle botanique d'une rhubarbe, d'un artichaut, d'une touffe d'oseille et d'oignons rocamboles}}
 
-| Plante vivace | Longévité | Sol & exposition | Geste d'entretien clé |
+| Plante vivace | Longévité | Sol et exposition | Geste d'entretien clé |
 | :--- | :--- | :--- | :--- |
-| **Rhubarbe** | 8–10 ans | Sol riche, profond, frais, mi-ombre acceptée | Ne pas récolter l'an 1 ; détacher les **pétioles** en tordant (ne jamais manger les **limbes verts**, toxiques) |
-| **Artichaut** | 4–5 ans | Sol riche et drainé, plein soleil | Butter et pailler épais en hiver dès que les gelées descendent sous **−5 °C** (les souches peuvent geler entre −5 et −8 °C en sol humide) ; multiplier par œilletons |
-| **Ciboulette & oseille** | 5–10 ans | Sol frais, mi-ombre ou soleil doux | Diviser la touffe à la bêche tous les 3 ans ; fleurs de ciboulette comestibles |
-| **Thym, romarin, sauge, origan** | 5–15 ans | Sol **sec, pauvre, très drainant**, plein sud | Ne jamais sur-arroser ; sur les aromatiques ligneuses (**thym, romarin, sauge**), ne pas couper dans le vieux bois nu sans feuilles (l'origan, herbacé, repart en revanche de la souche au ras du sol) |
+| **Rhubarbe** | 8–10 ans | Sol riche, profond, frais, mi-ombre acceptée | Ne pas récolter la première année ; détacher les **pétioles** en tordant (ne jamais manger les **limbes verts**, toxiques) |
+| **Artichaut** | 4–5 ans | Sol riche et drainé, plein soleil | Butter et pailler généreusement en hiver dès que les gelées descendent sous **−5 °C** (les souches peuvent geler entre −5 et −8 °C en sol humide) ; multiplier par œilletons |
+| **Ciboulette et oseille** | 5–10 ans | Sol frais, mi-ombre ou soleil doux | Diviser la touffe à la bêche tous les 3 ans ; fleurs de ciboulette comestibles |
+| **Thym, romarin, sauge, origan** | 5–15 ans | Sol **sec, pauvre, très drainant**, plein sud | Ne jamais trop arroser ; sur les aromatiques ligneuses (**thym, romarin, sauge**), ne pas couper dans le vieux bois nu sans feuilles (l'origan, herbacé, repart en revanche de la souche au ras du sol) |
 
 :::attention Ne mélangez jamais deux climats dans la même jardinière !
-L'erreur la plus classique sur un balcon ou en bordure : planter ensemble **persil / ciboulette / menthe** (qui aiment la fraîcheur et l'humus) avec **thym / romarin / sarriette** (qui pourrissent dès que leurs racines baignent dans l'eau). Séparez toujours le coin « frais et humifère » du coin « sec et ensoleillé ».
+L'erreur la plus classique sur un balcon ou en bordure : planter ensemble **persil, ciboulette et menthe** (qui aiment la fraîcheur et l'humus) avec **thym, romarin et sarriette** (qui pourrissent dès que leurs racines baignent dans l'eau). Séparez toujours le coin « frais et humifère » du coin « sec et ensoleillé ».
 :::
 
 ## Atelier pratique : 5 décisions d'expert sur les petits fruits et vivaces

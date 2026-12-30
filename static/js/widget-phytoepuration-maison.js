@@ -37,14 +37,14 @@ if (host) {
     const alerts = [];
     if (isGrey) {
       alerts.push(
-        `Voie A (Toilettes sèches + eaux grises) : autorisée en France (arrêté 7 sept. 2009) avec toilettes sèches étanches sans jus, compostage dédié et filtre vertical en 2 casiers (${fmt(bedArea1)} m² chacun, alternance 1 fois/semaine) + finition ${fmt(stage2)} m².`
+        `Voie A (Toilettes sèches + eaux grises) : autorisée en France (arrêté du 7 septembre 2009) avec toilettes sèches étanches sans jus, compostage dédié et filtre vertical en 2 casiers (${fmt(bedArea1)} m² chacun, alternance 1 fois/semaine) + finition ${fmt(stage2)} m².`
       );
       alerts.push(
         "Prétraitement recommandé : panier dégrilleur accessible (cheveux, débris) ou bac à graisse (200–500 L) nettoyé tous les 3 à 6 mois."
       );
     } else {
       alerts.push(
-        `Voie B (Eaux totales — modèle français 2 étages sans fosse septique) : 1ᵉʳ étage vertical divisé en 3 casiers de ${fmt(bedArea1)} m² chacun (alternance stricte 3,5 jours alimentation / 7 jours repos), suivi d'un 2ᵉ étage de ${fmt(stage2)} m².`
+        `Voie B (Eaux totales — modèle français 2 étages sans fosse septique) : 1ᵉʳ étage vertical divisé en 3 casiers de ${fmt(bedArea1)} m² chacun (alternance stricte 3,5 jours d'alimentation / 7 jours de repos), suivi d'un 2ᵉ étage de ${fmt(stage2)} m².`
       );
       alerts.push(
         "Zéro vidange de camion hydrocureur : les boues brutes sèchent et se compostent à la surface du 1ᵉʳ étage (~1,5–2 cm/an → curage seulement tous les 10–15 ans)."
@@ -77,7 +77,7 @@ if (host) {
       gravelM3,
       budgetMin: Math.max(4000, budgetMin + pumpCost),
       budgetMax: Math.max(6500, budgetMax + pumpCost),
-      altText: isGrey ? "2 casiers · 1× / sem." : "3 casiers · 3,5 j / 7 j repos",
+      altText: isGrey ? "2 casiers · 1× / semaine" : "3 casiers · 3,5 jours / 7 jours de repos",
       hydroText: gravity ? "Chasse à auget (0 W)" : "Poste de relevage requis",
       alerts,
     };

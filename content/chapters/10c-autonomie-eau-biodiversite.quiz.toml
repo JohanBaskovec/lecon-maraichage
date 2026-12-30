@@ -68,7 +68,7 @@ kind = "choice"
 prompt = "Pour accueillir efficacement mésanges bleues, mésanges charbonnières, osmies pollinisatrices et hérissons, quelles cotes calibrées devez-vous respecter ?"
 options = [
   "Trou de 60 mm pour toutes les mésanges, tubes de 25 mm pour les osmies et clôture hermétique jusqu'au sol",
-  "Trou Ø 28 mm (mésange bleue) et Ø 32 mm (mésange charbonnière), tiges/trous lisses Ø 6–8 mm (osmies) et passages 13 × 13 cm sous les clôtures (hérisson)",
+  "Trou Ø 28 mm (mésange bleue) et Ø 32 mm (mésange charbonnière), tiges creuses ou trous lisses Ø 6–8 mm (osmies) et passages 13 × 13 cm sous les clôtures (hérisson)",
   "Nichoir orienté plein Ouest à 50 cm du sol et hôtel à insectes géant posé en plein vent sans abri de pluie",
   "Trou de 15 mm pour les mésanges et gîte à chauves-souris orienté plein Nord en plein courant d'air"
 ]

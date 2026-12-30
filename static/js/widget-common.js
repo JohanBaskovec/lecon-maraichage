@@ -86,7 +86,7 @@ export function mountCaseQuizWidget({
           <h3>${escapeHtml(heading)}</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Atelier validé" : `${score} / ${cases.length} justes`}
+          ${done ? "✓ Atelier validé" : `${score} / ${cases.length} juste${score > 1 ? "s" : ""}`}
         </span>
       </div>
 

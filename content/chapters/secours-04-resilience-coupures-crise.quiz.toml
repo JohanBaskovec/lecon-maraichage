@@ -21,7 +21,7 @@ kind = "choice"
 prompt = "En cas de panne d'électricité, comment maximiser l'autonomie d'un congélateur coffre et dans quel ordre consommer les aliments sans risque sanitaire ?"
 options = [
   "Ouvrir le congélateur toutes les 2 heures pour vérifier la température, puis recongeler la viande décongelée quand le courant revient",
-  "Garder le congélateur strictement fermé et plein (bouteilles d'eau gelées dans les vides → 36–48 h), consommer d'abord le frigo (4–6 h), puis cuire/stériliser ce qui dégèle encore < 4 °C, puis vivre sur les bocaux et denrées sèches",
+  "Garder le congélateur strictement fermé et plein (bouteilles d'eau gelées dans les vides → 36–48 h), consommer d'abord le réfrigérateur (4–6 h), puis cuire/stériliser ce qui dégèle encore < 4 °C, puis vivre sur les bocaux et denrées sèches",
   "Transférer immédiatement tout le contenu du congélateur dans le réfrigérateur",
   "Un congélateur à moitié vide tient toujours deux fois plus longtemps qu'un congélateur plein"
 ]
@@ -56,7 +56,7 @@ prompt = "Ordonnez ces 4 priorités concrètes dans les premières heures d'une 
 steps = [
   "Sécuriser immédiatement les personnes et couper les risques (rester à l'abri, zéro câble tombé, détecteur CO actif, vérifier vannes si besoin)",
   "Écouter les consignes officielles sur la radio FM à piles/dynamo (France Inter / ICI) et contacter les proches sur le créneau convenu (PMR446 / contact hors département)",
-  "Protéger la chaîne du froid (ne plus ouvrir le congélateur, consommer d'abord les denrées fragiles du réfrigérateur) et organiser la ration d'eau potable (3 L/p/j)",
+  "Protéger la chaîne du froid (ne plus ouvrir le congélateur, consommer d'abord les denrées fragiles du réfrigérateur) et organiser la ration d'eau potable (3 L/pers./j)",
   "Prendre des nouvelles des voisins âgés, isolés ou vulnérables dès que les conditions extérieures sont sûres"
 ]
 explanation = "Sécurité immédiate → information officielle radio → protection froid/eau → entraide de voisinage : quatre réflexes calmes et efficaces."

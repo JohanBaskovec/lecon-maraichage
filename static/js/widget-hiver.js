@@ -52,7 +52,7 @@ if (host) {
 
   // Base cutoff dates in days from July 1 (day 1 = 1 juil, 32 = 1 août, 63 = 1 sept, 93 = 1 oct)
   const CROPS = [
-    { name: "Carotte de garde (Colmar)", baseDay: 10, hardyC: -8, harvest: "Nov. → Mars", note: "Couvrir de 20 cm de feuilles dès nov." },
+    { name: "Carotte de garde (Colmar)", baseDay: 10, hardyC: -8, harvest: "Nov. → Mars", note: "Couvrir de 20 cm de feuilles dès novembre" },
     { name: "Chicorée scarole / Pain de sucre", baseDay: 22, hardyC: -6, harvest: "Oct. → Janv.", note: "Blanchir au sec ou sous cloche" },
     { name: "Navet boule d'or / Radis noir", baseDay: 42, hardyC: -6, harvest: "Oct. → Févr.", note: "Filet anti-altise indispensable à la levée" },
     { name: "Épinard Géant d'Hiver", baseDay: 72, hardyC: -12, harvest: "Nov. → Avril", note: "Semer au frais en fin de journée" },
@@ -91,7 +91,7 @@ if (host) {
           <h3>Dates butoirs de semis d'hiver avant les jours courts (&lt; 10 h)</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">
-          ${done ? "✓ Plan d'hiver validé" : `${z.darkWeeks} sem. de Perséphone`}
+          ${done ? "✓ Plan d'hiver validé" : `${z.darkWeeks} semaines de Perséphone`}
         </span>
       </div>
 
@@ -124,7 +124,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Froid typique ressenti sous abri</span>
           <strong class="calc-kpi-val">${effectiveMin > 0 ? "+" : effectiveMin < 0 ? "−" : ""}${Math.abs(effectiveMin)} °C</strong>
-          <small>Min. ext. ${z.minWinter < 0 ? "−" : ""}${Math.abs(z.minWinter)} °C + abri (+${sh.gainC} °C)</small>
+          <small>Minimum extérieur ${z.minWinter < 0 ? "−" : ""}${Math.abs(z.minWinter)} °C + abri (+${sh.gainC} °C)</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Marge de semis gagnée</span>

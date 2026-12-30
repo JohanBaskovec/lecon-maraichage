@@ -58,4 +58,4 @@ steps = [
   "Interpréter les résultats par rapport aux seuils (Pb < 100 sûr ; 100–300 vigilance ; > 300 hors-sol) en vérifiant aussi Cd, As et HAP",
   "Mettre en œuvre le protocole adapté : maintien du pH 6,5–7,5 + paillage + cultures adaptées, ou bacs isolés ≥ 40 cm sur géotextile et allées couvertes"
 ]
-explanation = "L'enquête documentaire guide l'échantillonnage, l'analyse labo objective les concentrations exactes, et les seuils dictent calmement entre pleine terre sécurisée et bacs hors-sol isolés."
+explanation = "L'enquête documentaire guide l'échantillonnage, l'analyse en laboratoire objective les concentrations exactes, et les seuils dictent calmement entre pleine terre sécurisée et bacs hors-sol isolés."

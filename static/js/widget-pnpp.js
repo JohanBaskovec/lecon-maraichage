@@ -28,7 +28,7 @@ const CASES = [
       "Vous observez un foyer de pucerons noirs à la cime des fèves, mais de nombreuses larves gris-orangé de coccinelles et de petites larves de syrphes sont déjà en train de festoyer.",
     options: [
       {
-        label: "Ne RIEN pulvériser (même pas de savon noir !) : pincer juste l'extrémité très infestée si besoin et laisser les auxiliaires nettoyer tout en 5–7 jours",
+        label: "Ne RIEN pulvériser (même pas de savon noir !) : pincer juste l'extrémité très infestée si besoin et laisser les auxiliaires tout nettoyer en 5–7 jours",
         ok: true,
         feedback:
           "Réflexe d'agroécologue ! Une seule larve de coccinelle dévore 50 à 100 pucerons par jour : pulvériser du savon noir ou du pyrèthre tuerait vos alliés !",
@@ -97,7 +97,7 @@ const CASES = [
         label: "Arroser et pulvériser les tomates au purin d'ortie pur chaque semaine jusqu'en septembre",
         ok: false,
         feedback:
-          "Le purin d'ortie fermenté pur (alcalin, pH 7,5–8,2) brûle tissus et racines par sa salinité élevée et sa teneur en ammonium/ammoniac libre ; diluez-le toujours à 10 % au sol à la reprise et évitez les passages inutiles sur tomates déjà vigoureuses !",
+          "Le purin d'ortie fermenté pur (alcalin, pH 7,5–8,2) brûle les tissus et les racines par sa salinité élevée et sa teneur en ammonium/ammoniac libre ; diluez-le toujours à 10 % au sol à la reprise et évitez les passages inutiles sur tomates déjà vigoureuses !",
       },
     ],
   },

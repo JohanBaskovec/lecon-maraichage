@@ -21,9 +21,9 @@ L'erreur la plus fréquente consiste à obtenir péniblement une belle braise…
   - **Tissu carbonisé (*char cloth*)** : carrés de tissu **100 % coton ou lin** (jamais de polyester ni de mélange synthétique qui fond !) placés dans une petite boîte métallique fermée percée d'un trou de 2 mm. Posée sur des braises, la boîte laisse échapper une fumée blanche (pyrolyse sans O₂) ; dès que la fumée cesse, on retire la boîte et on bouche le trou jusqu'au **refroidissement complet** avant d'ouvrir. Le tissu noir et fragile obtenu s'embrase à la plus petite étincelle.
   - **Allume-feux naturels pour le nid** : fine pellicule externe d'**écorce de bouleau** (riche en **bétuline**, un triterpène hydrophobe qui brûle même après la pluie), **bois gras** (*fatwood*, cœur de souche de pin gorgé de résine), herbes très sèches froissées entre les mains, fibres internes d'écorce de tilleul ou de clématite, ou aigrettes sèches de chardon.
 - **Les trois calibres de bois préparés en tas séparés** :
-  1. **Calibre 1 (allumette à mine de crayon)** : brindilles mortes prélevées **sur les branches basses des arbres**, jamais au sol humide — elles doivent se rompre avec un **« clac » net**.
-  2. **Calibre 2 (crayon à pouce)** : bois mort sec ou petites bûchettes fendues (le cœur d'une branche fendue reste sec même après trois jours de pluie !).
-  3. **Calibre 3 (poignet)** : bûches sèches fendues qui alimenteront les braises.
+  1. **Calibre 1 (d'une allumette à une mine de crayon)** : brindilles mortes prélevées **sur les branches basses des arbres**, jamais au sol humide — elles doivent se rompre avec un **« clac » net**.
+  2. **Calibre 2 (du crayon au pouce)** : bois mort sec ou petites bûchettes fendues (le cœur d'une branche fendue reste sec même après trois jours de pluie !).
+  3. **Calibre 3 (de l'épaisseur du poignet)** : bûches sèches fendues qui alimenteront les braises.
 
 :::terrain Le test du « clac » et le tapis isolant
 Sur sol humide ou gelé, n'allumez jamais directement sur la terre : posez d'abord un petit radeau de 4 ou 5 bâtons secs côte à côte pour isoler votre nid d'amadou du froid et de la capillarité du sol. Et vérifiez chaque brindille au son : si elle plie mollement sans casser net, elle est trop humide pour démarrer.
@@ -31,14 +31,14 @@ Sur sol humide ou gelé, n'allumez jamais directement sur la terre : posez d'abo
 
 ## 3. Allumer un feu sans allumettes : percussion, friction et soleil
 
-| Méthode | Température étincelle / braise | Amadou indispensable | Tolérance à l'humidité | Difficulté & remarque physique clé |
+| Méthode | Température étincelle / braise | Amadou indispensable | Tolérance à l'humidité | Difficulté et remarque physique clé |
 | --- | --- | --- | --- | --- |
 | **Silex + silex** | **Aucune étincelle chaude** (triboluminescence froide) | **Ne fonctionne pas !** | Nulle | **Mythe tenace** : deux silex entrechoqués émettent une faible lueur froide incapable d'allumer quoi que ce soit. |
 | **Silex + marcassite / pyrite (FeS₂)** | ~600–800 °C (étincelles brèves) | Amadouvier (trama) très sec ou *char cloth* | Faible | Méthode préhistorique réelle : oxydation exothermique de particules de sulfure de fer arrachées au choc. |
-| **Silex + briquet en acier au carbone** | **~800–1 000 °C** | *Char cloth* ou amadouvier traité | Moyenne (amadou au sec) | Le bord dur du silex (Mohs 7) arrache des micro-copeaux d'**acier** qui s'oxydent dans l'air (l'inox ne marche pas !). |
+| **Silex + briquet en acier au carbone** | **~800–1 000 °C** | *Char cloth* ou amadouvier traité | Moyenne (amadou au sec) | Le bord dur du silex (Mohs 7) arrache des micro-copeaux d'**acier** qui s'oxydent dans l'air (l'inox ne fonctionne pas !). |
 | **Barre de ferrocérium (*firesteel*)** | **~3 000 °C** | Écorce de bouleau grattée, bois gras, herbe sèche | **Élevée** (fonctionne mouillée) | Alliage moderne cérium/fer raclé par un dos de lame à angle vif (90°) : méthode de secours la plus fiable. |
-| **Friction bois (archet / drille à main)** | **~380–420 °C** (auto-inflammation sciure) | Nid d'herbes/fibres très sèches autour de la braise | Faible (bois bien sec exigé) | Exige technique, bois sec non résineux et encoche en V précise ; l'archet est nettement plus accessible que la drille à main. |
-| **Allumage solaire (loupe / parabole)** | > 400–600 °C au point focal | Amadou **sombre** (*char cloth*, amadouvier, bois noirci) | Bonne si amadou sec | Zéro effort mécanique, mais 100 % dépendant d'un soleil franc sans nuages. |
+| **Friction bois (archet / drille à main)** | **~380–420 °C** (auto-inflammation sciure) | Nid d'herbes ou de fibres très sèches autour de la braise | Faible (bois bien sec exigé) | Exige de la technique, un bois sec non résineux et une encoche en V précise ; l'archet est nettement plus accessible que la drille à main. |
+| **Allumage solaire (loupe / parabole)** | > 400–600 °C au point focal | Amadou **sombre** (*char cloth*, amadouvier, bois noirci) | Bonne si amadou sec | Zéro effort mécanique, mais totalement dépendant d'un soleil franc sans nuages. |
 
 ### Percussion minérale et métallique : distinguer le mythe de la chimie
 
@@ -54,12 +54,12 @@ Pour obtenir de vraies particules incandescentes par percussion, il faut arrache
 La friction transforme l'énergie mécanique des bras en chaleur concentrée jusqu'à créer une braise sans métal ni pierre :
 
 1. **Anatomie de l'archet (*bow drill*)** :
-   - Une **planchette** sèche (1,5 à 2 cm d'épaisseur) dans laquelle on pré-fore une petite cupule reliée au bord par une **encoche en V** (environ un huitième de camembert dont la pointe frôle le centre de la cupule).
+   - Une **planchette** sèche (1,5 à 2 cm d'épaisseur) dans laquelle on préfore une petite cupule reliée au bord par une **encoche en V** (un secteur d'environ un huitième de cercle dont la pointe frôle le centre de la cupule).
    - Une **drille** (foret droit de ~1,8 à 2,2 cm de diamètre et 20–25 cm de long) dont la pointe inférieure est émoussée et la pointe supérieure taillée en cône fin.
    - Une **paumelle** (pierre creusée ou morceau de bois dur) qui maintient la drille par le haut : **lubrifiez son creux** avec une feuille verte écrasée, un peu de cire ou de suif pour minimiser le frottement en haut (sans jamais graisser le bas !).
    - Un **archet** rigide (60–80 cm) muni d'une cordelette solide faisant un tour autour de la drille.
 2. **Choisir le bon couple d'essences** : privilégiez des bois **parfaitement secs, tendres à mi-tendres et NON résineux** — **saule, tilleul, lierre, clématite vigne-blanche, noisetier ou peuplier** (une même essence pour la drille et la planchette donne d'excellents résultats). **Évitez les résineux** (pin, épicéa, sapin) : sous la chaleur, leur résine fond, lustre et « glace » la cupule comme un vernis, faisant chuter le frottement !
-3. **La physique de la braise** : les allers-retours amples et réguliers râpent une **fine sciure brun-noir** qui tombe et s'entasse dans l'encoche en V (posée sur une feuille ou une écorce sèche). Lorsque la vitesse et la pression montent sur la fin, cette poussière confinée atteint son point d'auto-inflammation (**~380–420 °C**) et se soude en un petit cône fumant de lui-même. Laissez la braise se stabiliser 15 à 20 secondes sans la bousculer, faites-la glisser au cœur du nid d'amadou, puis soufflez longuement et doucement jusqu'à l'apparition des flammes.
+3. **La physique de la braise** : les allers-retours amples et réguliers râpent une **fine sciure brun-noir** qui tombe et s'entasse dans l'encoche en V (au-dessus d'une feuille ou d'une écorce sèche). Lorsque la vitesse et la pression montent sur la fin, cette poussière confinée atteint son point d'auto-inflammation (**~380–420 °C**) et se soude en un petit cône fumant de lui-même. Laissez la braise se stabiliser 15 à 20 secondes sans la bousculer, faites-la glisser au cœur du nid d'amadou, puis soufflez longuement et doucement jusqu'à l'apparition des flammes.
 4. **La drille à main (*hand drill*)** : même physique mais sans archet ni paumelle, en roulant une tige longue et droite (molène, sureau, clématite) entre les paumes ; elle demande nettement plus d'endurance et des mains très sèches.
 
 ### Allumage solaire : lentille ou miroir parabolique
@@ -78,7 +78,7 @@ Un réchaud **TLUD** se fabrique même avec deux boîtes de conserve de diamètr
 - On remplit la chambre centrale de petits morceaux de bois très sec ou de granulés et on **allume par le haut**.
 - De l'**air primaire** en débit modéré entre par le fond : le front de pyrolyse descend lentement, transformant le bois en gaz combustibles.
 - Ces gaz chauds remontent et rencontrent, sous la couronne supérieure, des jets d'**air secondaire préchauffé** qui a circulé entre les deux parois métalliques.
-- Résultat : une **double combustion** propre à flammes bleues/jaunes stables, **quasiment sans fumée**, qui divise par **2 à 3 la consommation de bois** — et permet même de récupérer du **biochar** si l'on éteint les braises à l'eau dès que les flammes cessent !
+- Résultat : une **double combustion** propre à flammes bleues et jaunes stables, **quasiment sans fumée**, qui divise par **2 à 3 la consommation de bois** — et permet même de récupérer du **biochar** si l'on éteint les braises à l'eau dès que les flammes cessent !
 
 ### Rocket Stove (poêle-fusée)
 
@@ -87,12 +87,12 @@ Le **Rocket Stove** associe un foyer en L et une courte cheminée interne fortem
 ### Réchaud à alcool : simplicité silencieuse et sécurité absolue
 
 Qu'il s'agisse d'un brûleur en laiton à mèche (type Trangia) ou d'un réchaud ultraléger façonné dans deux fonds de canettes en aluminium, le réchaud à alcool est silencieux, léger et ne produit aucune suie :
-- **Combustible recommandé** : **éthanol dénaturé ≥ 90°** (alcool ménager / bioéthanol sans méthanol). **Proscrivez le méthanol** (alcool de bois), hautement toxique par inhalation de vapeurs et absorption cutanée (risque d'intoxication grave et de lésions oculaires).
-- **Sécurité critique — la flamme invisible** : en plein jour et particulièrement au soleil, la flamme bleu pâle de l'éthanol est **pratiquement invisible**. **NE RECHARGEZ JAMAIS un réchaud à alcool tant qu'il n'est pas totalement éteint ET refroidi** (vérifiez toujours en présentant un brin d'herbe sèche ou le dos de la main à distance au-dessus du brûleur). Verser de l'alcool sur une flamme invisible ou un brûleur brûlant provoque un retour de flamme explosif dans la bouteille ! Posez-le toujours sur un support minéral parfaitement stable et utilisez un pare-vent (en laissant de l'air pour ne pas faire bouillir le réservoir).
+- **Combustible recommandé** : **éthanol dénaturé ≥ 90°** (alcool ménager ou bioéthanol sans méthanol). **Proscrivez le méthanol** (alcool de bois), hautement toxique par inhalation de vapeurs et absorption cutanée (risque d'intoxication grave et de lésions oculaires).
+- **Sécurité critique — la flamme invisible** : en plein jour et particulièrement au soleil, la flamme bleu pâle de l'éthanol est **pratiquement invisible**. **NE RECHARGEZ JAMAIS un réchaud à alcool tant qu'il n'est pas totalement éteint ET refroidi** (vérifiez toujours en présentant un brin d'herbe sèche ou le dos de la main à distance au-dessus du brûleur). Verser de l'alcool sur une flamme invisible ou un brûleur brûlant provoque un retour de flamme explosif dans la bouteille ! Posez-le toujours sur un support minéral parfaitement stable et utilisez un pare-vent (en laissant suffisamment d'air pour ne pas faire bouillir le réservoir).
 
 :::attention Sécurité incendie, monoxyde de carbone (CO) et réglementation française (Code forestier)
 - **Risque mortel d'intoxication au monoxyde de carbone (CO)** : n'utilisez **JAMAIS** de réchaud à bois (TLUD, Rocket Stove), de braises ni de réchaud à alcool **en intérieur, sous tente, en serre fermée ou dans un abri non ventilé** (le CO est un gaz inodore, incolore et mortel, même avec une flamme propre ou des braises sans fumée).
-- **Code forestier (art. L.131-1 et L.131-6)** : en France, il est **formellement interdit à toute personne autre que le propriétaire ou ses ayants droit (et à tous en période à risque par arrêté préfectoral) de porter ou d'allumer du feu à l'intérieur et jusqu'à une distance de 200 mètres des bois, forêts, plantations, landes, maquis et garrigues**, en dehors d'aménagements spécifiquement autorisés. Vérifiez systématiquement les **arrêtés préfectoraux sécheresse / risque incendie** en vigueur dans votre département (qui interdisent aussi les réchauds ouverts en été). Sur terrain privé autorisé : dégagez toujours le sol jusqu'à la terre minérale (jamais sur humus, tourbe ou racines), gardez un seau d'eau ou de sable à portée immédiate, et **noyez puis brassez les cendres jusqu'à pouvoir y poser la main nue** avant de quitter les lieux.
+- **Code forestier (art. L.131-1 et L.131-6)** : en France, il est **formellement interdit à toute personne autre que le propriétaire ou ses ayants droit (et à tous en période à risque par arrêté préfectoral) de porter ou d'allumer du feu à l'intérieur et jusqu'à une distance de 200 mètres des bois, forêts, plantations, landes, maquis et garrigues**, en dehors d'aménagements spécifiquement autorisés. Vérifiez systématiquement les **arrêtés préfectoraux sécheresse ou risque incendie** en vigueur dans votre département (qui interdisent aussi les réchauds ouverts en été). Sur terrain privé autorisé : dégagez toujours le sol jusqu'à la terre minérale (jamais sur humus, tourbe ou racines), gardez un seau d'eau ou de sable à portée immédiate, et **noyez puis brassez les cendres jusqu'à pouvoir y poser la main nue** avant de quitter les lieux.
 :::
 
 :::retenir Les 5 réflexes du feu autonome
@@ -100,10 +100,10 @@ Qu'il s'agisse d'un brûleur en laiton à mèche (type Trangia) ou d'un réchaud
 2. **Ne pas confondre mythe et chimie** : silex + silex ne fait rien ; il faut **silex + pyrite/marcassite (FeS₂)**, **silex + acier au carbone** ou **ferrocérium**.
 3. **Friction = bois sec non résineux** : saule, tilleul, lierre, clématite ou noisetier — jamais de résineux qui glacent la cupule.
 4. **Cuisiner sobrement** : la double combustion d'un **TLUD** ou d'un **Rocket Stove** divise par 2 à 3 le bois nécessaire et supprime la fumée.
-5. **Respecter la sécurité** : **jamais de réchaud ou braises en espace clos (CO mortel)**, éthanol ≥ 90° rechargé **uniquement à froid**, et respect strict de la règle des **200 m des forêts** et des arrêtés préfectoraux.
+5. **Respecter la sécurité** : **jamais de réchaud ou de braises en espace clos (CO mortel)**, éthanol ≥ 90° rechargé **uniquement à froid**, et respect strict de la règle des **200 m des forêts** et des arrêtés préfectoraux.
 :::
 
-## Atelier pratique : simulateur Feu & Réchauds
+## Atelier pratique : simulateur Feu et Réchauds
 
 Testez différentes combinaisons d'allumage (méthode, bois ou amadou, météo) puis comparez les besoins en combustible et les règles de sécurité des réchauds autonomes pour porter de l'eau à ébullition :
 

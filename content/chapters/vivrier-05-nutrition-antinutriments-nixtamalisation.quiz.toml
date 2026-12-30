@@ -72,7 +72,7 @@ id = "nutri-q6"
 kind = "boolean"
 prompt = "Vrai ou Faux : Boire un grand bol de thé noir ou de café pendant un repas de lentilles améliore l'absorption du fer végétal."
 answer = false
-explanation = "Faux ! Les tanins et polyphénols du thé et du café chélatent le fer non-héminique et réduisent son absorption de 50 à 70 %. À l'inverse, c'est la vitamine C (choucroute crue, persil, agrumes, chou) qui réduit Fe³⁺ en Fe²⁺ et multiplie son absorption par 3 à 4."
+explanation = "Faux ! Les tanins et polyphénols du thé et du café chélatent le fer non héminique et réduisent son absorption de 50 à 70 %. À l'inverse, c'est la vitamine C (choucroute crue, persil, agrumes, chou) qui réduit Fe³⁺ en Fe²⁺ et multiplie son absorption par 3 à 4."
 
 [[questions]]
 id = "nutri-q7"
@@ -84,7 +84,7 @@ explanation = "Faux — DANGER MORTEL ! Toutes les aiguilles, écorces et graine
 [[questions]]
 id = "nutri-q8"
 kind = "order"
-prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés de la nixtamalisation sûre d'1 kg de maïs grain sec :"
+prompt = "Replacez dans l'ordre chronologique ces 4 étapes clés de la nixtamalisation sûre de 1 kg de maïs grain sec :"
 steps = [
   "Peser 1 kg de maïs grain entier sec, 3 L d'eau propre et 10 g (1 %) de chaux éteinte ALIMENTAIRE Ca(OH)₂ dans une marmite en inox (jamais d'aluminium)",
   "Cuire à frémissement doux (85–95 °C) pendant 35 à 50 min jusqu'à ce que la peau (péricarpe) glisse facilement sous le doigt",

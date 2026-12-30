@@ -13,7 +13,7 @@ options = [
   "En utilisant une application photo sur smartphone"
 ]
 correct_index = 1
-explanation = "La différence anatomique plis épais fourchus au sol (girolle) vs vraies lames fines serrées en touffe sur bois (clitocybe de l'olivier) est infaillible — contrairement aux mythes et aux applis !"
+explanation = "La différence anatomique plis épais fourchus au sol (girolle) vs vraies lames fines serrées en touffe sur bois (clitocybe de l'olivier) est infaillible — contrairement aux mythes et aux applications !"
 
 [[questions]]
 id = "myco-q2"
@@ -46,7 +46,7 @@ id = "myco-q4"
 kind = "boolean"
 prompt = "Vrai ou Faux : Une cuisson longue de 20 minutes à la poêle détruit aussi bien les hémolysines des morilles crues que les amatoxines mortelles de l'amanite phalloïde."
 answer = false
-explanation = "Faux et mortel ! Si la cuisson longue (15–20 min à cœur) est obligatoire pour détruire les hémolysines thermolabiles des morilles ou bolets à pied rouge (toxiques crus !), elle ne détruit JAMAIS les amatoxines (amanite phalloïde, galère marginée) ni l'orellanine (cortinaire rocou)."
+explanation = "Faux et mortel ! Si la cuisson longue (15–20 min à cœur) est obligatoire pour détruire les hémolysines thermolabiles des morilles ou bolets à pied rouge (toxiques crus !), elle ne détruit JAMAIS les amatoxines (amanite phalloïde, galère marginée) ni l'orellanine (cortinaire couleur de rocou)."
 
 [[questions]]
 id = "myco-q5"

@@ -26,14 +26,14 @@ Regardez la physique du levier qui se joue à chaque caisse de courgettes ou sea
 - **Équilibrez les charges bilatérales** : mieux vaut **deux arrosoirs de 6–8 L** (un dans chaque main, dos droit symétrique !) qu'un seul gros arrosoir de 12 L qui vous tord la colonne sur le côté à chaque pas !
 - **Tournez les pieds, JAMAIS le tronc sous charge !** Le pire geste de toute la biomécanique humaine est la **flexion + torsion combinée** (par exemple pelleter du compost et le balancer sur le côté en faisant pivoter la taille alors que les pieds restent plantés au sol !). Déplacez toujours vos deux pieds d'un quart de tour pour faire face à l'endroit où vous déposez la charge.
 
-### Principe 2 : La juste longueur de manche & le tranchant rasoir ( effort ÷ 3 )
+### Principe 2 : La juste longueur de manche & le tranchant rasoir (effort ÷ 3)
 Pourquoi tant de jardiniers rentrent-ils le dos cassé après 40 minutes de désherbage ? À cause de manches standard de jardinerie beaucoup trop courts (1,20 m ou 1,30 m) qui obligent un adulte d'1,75 m à travailler courbé à 30° en continu !
 - **Règle d'or des manches longs** (râteau, sarcloir oscillant, binette, houe maraîchère) : le haut du manche posé au sol doit arriver **entre votre épaule et votre menton** (souvent **1,50 m à 1,70 m**, voire 1,80 m pour les personnes grandes !). Vous travaillez alors **parfaitement droit**, les épaules relâchées, en faisant glisser l'outil par balancement du corps.
 - **Un tranchant affûté divise l'effort par trois** : une binette, un couteau de récolte ou un sécateur émoussé vous oblige à forcer sur les poignets, les coudes et les épaules des centaines de fois par heure. Cinq minutes d'affûtage doux (lime ou pierre, voir [Ch. 2.2](/cours/affuter-et-entretenir)) épargnent des mois de tendinite !
 - **Outils à manche ergonomique** : préférez les poignées en bois (frêne qui absorbe les vibrations) d'un diamètre confortable (~30–35 mm) plutôt que les tubes métalliques fins qui cisaillent la paume et favorisent le syndrome du canal carpien.
 
 ### Principe 3 : Protéger ses genoux et varier les gestes contre les TMS
-Les **Troubles Musculo-Squelettiques (TMS)** — tendinites de l'épaule (coiffe des rotateurs), épicondylite du coude (*tennis elbow*), syndrome du canal carpien au poignet, bursite du genou — ne naissent pas d'un seul gros effort, mais de **micro-contraintes répétées à l'identique** pendant des heures !
+Les **troubles musculo-squelettiques (TMS)** — tendinites de l'épaule (coiffe des rotateurs), épicondylite du coude (*tennis elbow*), syndrome du canal carpien au poignet, bursite du genou — ne naissent pas d'un seul gros effort, mais de **micro-contraintes répétées à l'identique** pendant des heures !
 - **Travail au sol (repiquage, semis, désherbage fin, récolte de radis ou fraises)** : ne travaillez **JAMAIS** plié en deux jambes tendues ! Alternez entre :
   1. **Un genou au sol (fente chevalier)** sur un **tapis de mousse haute densité (3–4 cm)** ou de vraies **genouillères souples à mousse épaisse** (évitez les sangles serrées qui coupent la circulation derrière le genou),
   2. **Le squat profond reposé** (talons au sol si votre mobilité de cheville le permet) ou un **petit banc / tabouret bas roulant** sur les passe-pieds,
@@ -43,7 +43,7 @@ Les **Troubles Musculo-Squelettiques (TMS)** — tendinites de l'épaule (coiffe
 Une grande règle d'organisation maraîchère se résume en une phrase : **« Tout ce qui pèse plus de 10 kg et fait plus de 5 mètres doit rouler ! »**
 - **Brouette à 2 roues ou charrette maraîchère à grandes roues de vélo** : contrairement à la brouette classique à 1 roue qui demande un effort constant des poignets et des lombaires pour éviter qu'elle ne bascule dans les ornières, une **charrette à 2 grandes roues équilibrées sur l'essieu** supporte 90 % du poids à votre place — vous ne faites presque que pousser droit !
 - **Plafonnez vos caisses à 12–15 kg maximum** : mieux vaut deux caisses légères qu'une grosse caisse de 25 kg de pommes de terre ou de courges qui vous cisaille le dos à chaque chargement.
-- **Tables de semis, rempotage, lavage et conditionnement à la bonne hauteur** : réglez tous vos plans de travail (établi d'atelier, table de semis, poste de lavage légumes) à **hauteur de vos coudes fléchis moins 5 à 10 cm** (soit environ **88 à 95 cm** pour un adulte de taille moyenne, au niveau des poignets bras relâchés — légèrement plus bas ~80–85 cm pour les travaux lourds de rabotage ou découpe exigeant d'appuyer avec le poids du corps). Fini le lavage de carottes courbé au-dessus d'une bassine posée par terre !
+- **Tables de semis, rempotage, lavage et conditionnement à la bonne hauteur** : réglez tous vos plans de travail (établi d'atelier, table de semis, poste de lavage des légumes) à **hauteur de vos coudes fléchis moins 5 à 10 cm** (soit environ **88 à 95 cm** pour un adulte de taille moyenne, au niveau des poignets bras relâchés — légèrement plus bas ~80–85 cm pour les travaux lourds de rabotage ou découpe exigeant d'appuyer avec le poids du corps). Fini le lavage de carottes courbé au-dessus d'une bassine posée par terre !
 - **Planches standardisées de 75 à 80 cm** : vous atteignez le centre depuis chaque passe-pieds sans jamais vous étirer à bout de bras dans le vide.
 
 ### Principe 5 : Échauffement express, hydratation & respect des signaux d'alerte
@@ -60,7 +60,7 @@ Un sportif ne sprinte jamais à froid au sortir du lit ; pourtant beaucoup empoi
 
 La grande majorité des accidents graves au jardin et à l'atelier (faux mouvement qui bloque le dos, coup de sécateur, glissade, entorse, erreur sur une machine) survient **dans la dernière demi-heure de la journée**, quand la fatigue neuromusculaire émousse la coordination et que l'on veut « juste finir cette dernière planche ».
 
-- **Rythme estival décalé** : en été, calquez-vous sur les anciens paysans — démarrez tôt à la fraîche (**6 h – 11 h**), basculez sur les tâches calmes à l'ombre ou au frais l'après-midi (préparation graines, entretien outils, administratif, sieste !), puis reprenez en fin de journée (**17 h 30 – 20 h**).
+- **Rythme estival décalé** : en été, calquez-vous sur les anciens paysans — démarrez tôt à la fraîche (**6 h – 11 h**), basculez sur les tâches calmes à l'ombre ou au frais l'après-midi (préparation des graines, entretien des outils, administratif, sieste !), puis reprenez en fin de journée (**17 h 30 – 20 h**).
 - **Hydratation régulière avant la soif** : buvez **0,5 à 1 L d'eau par heure** d'effort par temps chaud, par petites gorgées régulières, avec chapeau large ventilé et vêtements amples en coton/lin clair (et connaissez les signes du coup de chaleur, [Ch. 31.3](/cours/premiers-secours-terrain-atelier-trousse)).
 - **Signaux d'alerte médicaux à ne JAMAIS ignorer** : une simple courbature musculaire disparaît en 48 h ; en revanche, une douleur aiguë qui **irradie dans la fesse ou la jambe** (sciatique/cruralgie), des **fourmillements persistants** dans les doigts (canal carpien), une **douleur d'épaule qui réveille la nuit** ou une perte de force imposent une pause immédiate et un avis médical ou kinésithérapeutique avant que la lésion ne devienne chronique.
 
@@ -74,6 +74,6 @@ La grande majorité des accidents graves au jardin et à l'atelier (faux mouveme
 
 ## Atelier pratique : simulateur biomécanique lombaire & réglages ergonomiques
 
-Ajustez le poids de votre charge, la distance à votre corps, votre posture (dos rond jambes tendues vs fente/squat dos neutre) et votre taille pour visualiser l'effort réel encaissé par votre disque **L5–S1** ainsi que vos hauteurs idéales d'établi et de manches d'outils :
+Ajustez le poids de votre charge, la distance à votre corps, votre posture (dos rond jambes tendues contre fente/squat dos neutre) et votre taille pour visualiser l'effort réel encaissé par votre disque **L5–S1** ainsi que vos hauteurs idéales d'établi et de manches d'outils :
 
 {{widget:atelier-ergonomie-corps|Simulateur biomécanique L5–S1 : charge, bras de levier & hauteurs ergonomiques}}

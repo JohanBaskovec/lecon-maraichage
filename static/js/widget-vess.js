@@ -7,7 +7,7 @@ const VESS_PROFILES = {
     tone: "is-ok",
     summary:
       "Grumeaux poreux de 1 à 10 mm qui s'effritent sans effort, racines partout et odeur de sous-bois.",
-    plan: "Zéro travail mécanique ! Continuez simplement paillage organique + compost mûr en surface.",
+    plan: "Zéro travail mécanique ! Continuez simplement le paillage organique et le compost mûr en surface.",
   },
   2: {
     code: "Sq2 — Intact (Très bon)",
@@ -82,9 +82,9 @@ const FB_TARGETS = {
     const fb = FB_TARGETS[state.target];
     const cottonHint =
       state.cotton === "intact"
-        ? "Test du coton intact à 60 j : activité microbienne faible (sol trop froid, sec ou appauvri — nourrissez en compost mûr et gardez frais sous paillis)."
+        ? "Test du coton intact à 60 jours : activité microbienne faible (sol trop froid, sec ou appauvri — nourrissez en compost mûr et gardez frais sous paillis)."
         : state.cotton === "dentelle"
-          ? "Test du coton en dentelle à 60 j : très bonne activité cellulolytique !"
+          ? "Test du coton en dentelle à 60 jours : très bonne activité cellulolytique !"
           : "Test du coton digéré (seul l'élastique reste) : vie biologique exceptionnelle !";
 
     host.innerHTML = `

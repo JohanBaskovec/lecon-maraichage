@@ -143,7 +143,7 @@ if (host) {
   function computeWell(s) {
     const suctionPossible = s.wellDepthM <= 7.5;
     const pumpChoice = suctionPossible
-      ? "Pompe à bras aspirante OK"
+      ? "Pompe à bras aspirante adaptée"
       : "Pompe immergée à tringle ou pompe à corde obligatoire";
 
     // Hydraulic ram pump: efficiency ~60% -> Q_out = Q_in * (H_drive / H_lift) * 0.60, capped at 20%
@@ -175,7 +175,7 @@ if (host) {
 
     alerts.push("SÉCURITÉ VITALE CREUSEMENT : risque MORTEL d'éboulement au-delà de 1,3 m sans blindage/cuvelage (buses descendues par havage), et risque d'asphyxie CO₂/H₂S au fond (ventilation forcée + détecteur multigaz).");
     alerts.push("Loi France : déclaration obligatoire Cerfa 13837*03 (ou téléservice DUPLOS) en mairie ≥ 1 mois avant travaux (+ achèvement) ; analyse en laboratoire agréé ARS obligatoire pour tout usage alimentaire. Ne vous fiez jamais à la radiesthésie/baguette (prouvée équivalente au hasard en double aveugle) : consultez le BRGM.");
-    alerts.push(`Cycle sanitaire TLB (${s.householdSize} pers.) : compostage 18–24 mois sur aire étanche réservé aux fruitiers/haies ; urine (~${urineLDay.toLocaleString("fr-FR")} L/j) diluée 1:10 à 1:20 (≈ ${dilutedFertLDay} L/j d'arrosage nutritif au pied des cultures gourmandes, arrêt 3–4 sem. avant récolte, hors traitements médicamenteux lourds).`);
+    alerts.push(`Cycle sanitaire TLB (${s.householdSize} personne${s.householdSize > 1 ? "s" : ""}) : compostage 18–24 mois sur aire étanche réservé aux fruitiers/haies ; urine (~${urineLDay.toLocaleString("fr-FR")} L/j) diluée 1:10 à 1:20 (≈ ${dilutedFertLDay} L/j d'arrosage nutritif au pied des cultures gourmandes, arrêt 3–4 semaines avant récolte, hors traitements médicamenteux lourds).`);
 
     return { suctionPossible, pumpChoice, ramOutLMin, ramDayL, waterSavedLYear, urineLDay, dilutedFertLDay, alerts, verdict };
   }
@@ -207,7 +207,7 @@ if (host) {
     setTxt("[data-v-ramFlowLMin]", `${state.ramFlowLMin} L/min`);
     setTxt("[data-v-ramHeadM]", `${state.ramHeadM.toFixed(1).replace(".", ",")} m`);
     setTxt("[data-v-ramLiftM]", `${state.ramLiftM} m`);
-    setTxt("[data-v-householdSize]", `${state.householdSize} pers.`);
+    setTxt("[data-v-householdSize]", `${state.householdSize} personne${state.householdSize > 1 ? "s" : ""}`);
 
     const out = host.querySelector("[data-output]");
     if (out) {
@@ -249,8 +249,8 @@ if (host) {
             </div>
             <div class="calc-kpi">
               <span class="calc-kpi-label">TLB &amp; urine (${state.householdSize} pers.)</span>
-              <strong class="calc-kpi-val">${Math.round(r.waterSavedLYear / 1000).toLocaleString("fr-FR")} m³ eau / an</strong>
-              <small>Urine diluée 1:15 : ~${r.dilutedFertLDay} L/j d'arrosage N</small>
+              <strong class="calc-kpi-val">${Math.round(r.waterSavedLYear / 1000).toLocaleString("fr-FR")} m³ d'eau / an</strong>
+              <small>Urine diluée 1:15 : ~${r.dilutedFertLDay} L/j d'arrosage azoté</small>
             </div>
           </div>
           <div class="lab-diagnosis ${r.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">

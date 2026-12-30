@@ -359,12 +359,12 @@ function evaluatePair(a, b) {
       reasons.length === 0
     ) {
       reasons.push(
-        "Exploration complémentaire du sol et de la lumière (racines profondes ou bulbe vs feuillage de surface) : faible concurrence directe."
+        "Exploration complémentaire du sol et de la lumière (racines profondes ou bulbe face au feuillage de surface) : faible concurrence directe."
       );
     }
     if (reasons.length === 0) {
       reasons.push(
-        "Familles botaniques distinctes sans incompatibilité démontrée : vérifiez simplement que le légume le plus haut (placé au Nord) n'ombre pas son voisin."
+        "Familles botaniques distinctes sans incompatibilité démontrée : vérifiez simplement que le légume le plus haut (placé au nord) n'ombre pas son voisin."
       );
     }
   }

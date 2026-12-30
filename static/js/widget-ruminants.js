@@ -80,7 +80,7 @@ if (host) {
     }
     if (s.pastureM2 < neededM2) {
       verdict = "warn";
-      alerts.push(`Surface insuffisante (${s.pastureM2.toLocaleString("fr-FR")} m² vs ${neededM2.toLocaleString("fr-FR")} m² conseillés) : risque fort de surpâturage, parasites et achat massif de foin.`);
+      alerts.push(`Surface insuffisante (${s.pastureM2.toLocaleString("fr-FR")} m² contre ${neededM2.toLocaleString("fr-FR")} m² conseillés) : risque fort de surpâturage, parasites et achat massif de foin.`);
     }
     if (s.rotationalPaddocks < 8) {
       verdict = "warn";
@@ -88,9 +88,9 @@ if (host) {
       const maxRest = (s.rotationalPaddocks - 1) * 4;
       const restDetail =
         s.rotationalPaddocks === 1
-          ? "avec 1 seul parc en pâturage continu, l'herbe n'a aucun temps de repos au lieu des 25–40 j souhaités pour sa repousse"
-          : `avec ${s.rotationalPaddocks} paddocks et 3–4 j de séjour, le repos n'est que de ${minRest}–${maxRest} j au lieu des 25–40 j souhaités pour la repousse de l'herbe`;
-      alerts.push(`Divisez idéalement en 8 à 12 paddocks tournants (${restDetail}) ; pour vraiment couper le cycle des strongles, laissez au moins 6–8 cm d'herbe au départ et combinez avec ≥ 60–90 j de repos sec en été, une fauche à foin ou une alternance bovins/équidés (ovins et caprins partagent les mêmes strongles).`);
+          ? "avec 1 seul parc en pâturage continu, l'herbe n'a aucun temps de repos au lieu des 25–40 jours souhaités pour sa repousse"
+          : `avec ${s.rotationalPaddocks} paddocks et 3–4 jours de séjour, le repos n'est que de ${minRest}–${maxRest} jours au lieu des 25–40 jours souhaités pour la repousse de l'herbe`;
+      alerts.push(`Divisez idéalement en 8 à 12 paddocks tournants (${restDetail}) ; pour vraiment couper le cycle des strongles, laissez au moins 6–8 cm d'herbe au départ et combinez avec ≥ 60–90 jours de repos sec en été, une fauche à foin ou une alternance bovins/équidés (ovins et caprins partagent les mêmes strongles).`);
     }
     if (!s.treeGuards) {
       verdict = "warn";
@@ -152,7 +152,7 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Astreinte quotidienne</span>
-            <strong class="calc-kpi-val">~${r.dailyMin} min / j</strong>
+            <strong class="calc-kpi-val">~${r.dailyMin} min / jour</strong>
             <small>365 jours par an (eau, clôtures${r.milkYear > 0 ? ", traite" : ""})</small>
           </div>
         </div>

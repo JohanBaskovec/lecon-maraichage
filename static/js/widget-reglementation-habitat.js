@@ -25,7 +25,7 @@ if (host) {
       steps.push("Aménagement 100 % amovible et sanglé sans gaz fixe → reste en utilitaire CTTE.");
       steps.push("Stationnement sur voie publique : roues au sol sans cales, auvent ni table dehors (sinon = camping interdit).");
       steps.push("Domiciliation administrative possible via CCAS ou association agréée.");
-      return { status: "ok", headline, permit: "VASP / Code route", steps };
+      return { status: "ok", headline, permit: "VASP / Code de la route", steps };
     }
 
     if (state.habitat === "rml") {
@@ -53,7 +53,7 @@ if (host) {
         const perm = state.surface <= 40 ? "Déclaration préalable (DP)" : "Permis d'aménager / PC";
         headline = `Possible en pastille STECAL — ${perm}`;
         steps.push("La pastille STECAL du PLU autorise explicitement les résidences démontables permanentes (loi ALUR, R.111-51).");
-        steps.push("Consuel (si raccordement élec) et SPANC obligatoires pour les eaux grises même avec toilettes sèches.");
+        steps.push("Consuel (si raccordement électrique) et SPANC obligatoires pour les eaux grises même avec toilettes sèches.");
         return { status: "ok", headline, permit: perm, steps };
       }
       if (state.zone === "A" || state.zone === "N") {
@@ -71,7 +71,7 @@ if (host) {
       headline = "STECAL : construction fixe strictement encadrée par le règlement du PLU";
       steps.push("Une pastille STECAL en zone A ou N n'est pas une zone constructible ordinaire : le PLU y définit strictement la nature (souvent résidences démontables ou petits équipements), l'emprise et la hauteur autorisées.");
       steps.push("Pour une maison ou une cabane sur fondations durables, vérifiez le règlement exact du STECAL via un Certificat d'Urbanisme opérationnel (CUb) avant tout achat.");
-      return { status, headline, permit: "Selon règlement STECAL (CUb)", steps };
+      return { status, headline, permit: "Selon le règlement STECAL (CUb)", steps };
     }
 
     if (state.zone === "A" || state.zone === "N") {
@@ -172,7 +172,7 @@ if (host) {
         <span>Type d'habitat</span>
         <select class="season-select" data-s="habitat">
           <option value="maison">Maison fixe</option>
-          <option value="cabane">Cabane bois / atelier clos</option>
+          <option value="cabane">Cabane en bois / atelier clos</option>
           <option value="tiny">Tiny house sur remorque</option>
           <option value="yourte">Yourte / roulotte démontable</option>
           <option value="rml">Mobile home (RML)</option>

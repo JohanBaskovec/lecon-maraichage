@@ -14,7 +14,7 @@ if (host) {
       label: "Arbre penché en arrière (contre le sens visé)",
       risk: "eleve",
       splitTip: "Une fois tronçonné, le bois de tension (face convexe) peut coincer la lame : tronçonnez d'abord du côté comprimé puis finissez par la tension.",
-      fellingNote: "Coins plastique ou aluminium INDISPENSABLES (jamais d'acier près de la chaîne !) dès que le guide-chaîne a la place, afin d'éviter le pincement et de soulever l'arbre dans le sens voulu. Au-delà de 35 cm Ø ou forte pente arrière : treuil/tirfor ou bûcheron pro.",
+      fellingNote: "Coins plastique ou aluminium INDISPENSABLES (jamais d'acier près de la chaîne !) dès que le guide-chaîne a la place, afin d'éviter le pincement et de soulever l'arbre dans le sens voulu. Au-delà de 35 cm Ø ou forte pente arrière : treuil manuel (type Tirfor) ou bûcheron professionnel.",
     },
     penche_avant: {
       label: "Fort penchant avant (risque d'éclatement / « barber chair »)",
@@ -50,7 +50,7 @@ if (host) {
     const stepUpCm = state.diamCm >= 40 ? "3 à 5 cm" : "2 à 3 cm";
 
     const missingEpi = [];
-    if (!state.epiPantalon) missingEpi.push("pantalon anticoupure classe 1 min (fibres qui bloquent la chaîne en < 0,1 s)");
+    if (!state.epiPantalon) missingEpi.push("pantalon anticoupure classe 1 minimum (fibres qui bloquent la chaîne en < 0,1 s)");
     if (!state.epiCasque) missingEpi.push("casque forestier + visière grillagée + coquilles antibruit");
     if (!state.epiBottes) missingEpi.push("chaussures/bottes anticoupure coquées");
     if (!state.epiBinome) missingEpi.push("binôme hors zone de chute (2× hauteur d'arbre) + trousse garrot");
@@ -60,7 +60,7 @@ if (host) {
     if (missingEpi.length > 0) {
       alerts.push(`STOP EPI INCOMPLET — ne démarrez jamais la tronçonneuse sans : ${missingEpi.join(" ; ")}.`);
     } else {
-      alerts.push("Checklist EPI complète : vérifiez le frein de chaîne avant coupe et dégagez deux couloirs de repli à 45° vers l'arrière (zéro ronce ni souche au sol).");
+      alerts.push("Liste de contrôle EPI complète : vérifiez le frein de chaîne avant coupe et dégagez deux couloirs de repli à 45° vers l'arrière (zéro ronce ni souche au sol).");
     }
     if (state.diamCm >= 55) {
       alerts.push(`Diamètre important (${state.diamCm} cm) : dépasse souvent la longueur utile du guide-chaîne et multiplie les forces en jeu — formation pratique certifiée ou bûcheron professionnel indispensable.`);

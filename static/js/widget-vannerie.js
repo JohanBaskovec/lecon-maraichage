@@ -75,7 +75,7 @@ if (host) {
     roulee_31: {
       label: "Bordure roulée classique (3 derrière 1, 2 devant)",
       extraRodCm: 28,
-      rigidity: "Très haute (idéale panier de récolte lourd)",
+      rigidity: "Très haute (idéale pour un panier de récolte lourd)",
     },
     roulee_simple: {
       label: "Bordure torche simple (2 derrière 1, 1 devant)",
@@ -108,7 +108,7 @@ if (host) {
 
     // Temps de trempage
     let soakLabel = "Aucun trempage (bois frais)";
-    let moiteLabel = "Ressuyage 4–7 j à l'ombre conseillé";
+    let moiteLabel = "Ressuyage de 4–7 jours à l'ombre conseillé";
     if (s.material === "osier_brut") {
       const baseDays = (rodLenM * 100) / 30; // ~1 j / 30 cm
       const tempFactor = s.waterTempC <= 6 ? 1.45 : s.waterTempC <= 12 ? 1.05 : s.waterTempC <= 18 ? 0.8 : 0.65;
@@ -134,7 +134,7 @@ if (host) {
       const clotureBrins = Math.round(montants * (s.size >= 36 ? 2.4 : 2.0));
       const anseBrins = s.addHandle ? 7 : 0;
       totalBrins = croisee + fondBrins + montants + torcheBrins + clotureBrins + anseBrins;
-      detailBrins = `Croisée ${croisee / 2}×${croisee / 2} (${croisee}) • Fond (~${fondBrins}) • Montants (${montants}) • Torche (${torcheBrins}) • Clôture (~${clotureBrins})${s.addHandle ? " • Anse (1 gros + 6 fins)" : ""}`;
+      detailBrins = `Croisée ${croisee / 2} × ${croisee / 2} (${croisee}) • Fond (~${fondBrins}) • Montants (${montants}) • Torche (${torcheBrins}) • Clôture (~${clotureBrins})${s.addHandle ? " • Anse (1 gros + 6 fins)" : ""}`;
     } else if (s.project === "panier_arceaux") {
       const arceaux = 2;
       const cotes = s.size >= 40 ? 14 : 10;
@@ -161,7 +161,7 @@ if (host) {
     }
     if (s.project === "panier_rond" && s.border === "ligature_arceau") {
       verdict = "warn";
-      alerts.push("Pour un panier rond sur montants, utilisez une bordure roulée (ex. 3 derrière 1, 2 devant) qui bloque la clôture sans glissement.");
+      alerts.push("Pour un panier rond sur montants, utilisez une bordure roulée (par ex. 3 derrière 1, 2 devant) qui bloque la clôture sans glissement.");
     }
     if (s.project === "plessis" && s.material === "osier_blanc") {
       verdict = "warn";
@@ -245,7 +245,7 @@ if (host) {
       <div class="lab-header">
         <div>
           <p class="lab-kicker">Planificateur vannerie • Chapitre 28.1</p>
-          <h3>Planificateur de Vannerie : essence, trempage, brins &amp; bordure</h3>
+          <h3>Planificateur de vannerie : essence, trempage, brins &amp; bordure</h3>
         </div>
         <span class="lab-badge ${done ? "is-done" : ""}" data-badge aria-live="polite"></span>
       </div>

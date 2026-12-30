@@ -13,7 +13,7 @@ options = [
   "Le paillis retient la chaleur du sol : il faut le dégager et apporter de l'engrais azoté."
 ]
 correct_index = 1
-explanation = "Au-delà de 32–34 °C, la coulure thermique (pollen temporairement stérile) est purement physiologique. Un voile d'ombrage 30–50 % sur arceaux baisse la température foliaire de 4 à 6 °C, un paillis de 10 cm garde le sol frais, et vérifier la turgescence à 7 h du matin évite de sur-arroser inutilement."
+explanation = "Au-delà de 32–34 °C, la coulure thermique (pollen temporairement stérile) est purement physiologique. Un voile d'ombrage 30–50 % sur arceaux baisse la température foliaire de 4 à 6 °C, un paillis de 10 cm garde le sol frais, et vérifier la turgescence à 7 h du matin évite de surarroser inutilement."
 
 [[questions]]
 id = "cli-q2"

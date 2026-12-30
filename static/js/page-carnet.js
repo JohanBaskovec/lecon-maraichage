@@ -301,7 +301,7 @@ function initBedCalculatorAndShoppingList() {
         <span class="bed-calc-note">≈ ${fmtFr(stats.compostMaintB)} brouette${stats.compostMaintB >= 2 ? "s" : ""} de 60 L (dose annuelle sobre sans surcharge en P₂O₅)</span>
       </div>
       <div class="bed-calc-tile">
-        <span class="bed-calc-label">Compost création / An 1 (2 cm)</span>
+        <span class="bed-calc-label">Compost de création / An 1 (2 cm)</span>
         <strong class="bed-calc-val">${fmtFr(stats.compostCreateL, 0)} L</strong>
         <span class="bed-calc-note">≈ ${fmtFr(stats.compostCreateB)} brouette${stats.compostCreateB >= 2 ? "s" : ""} de 60 L — création de planche ou 1 fois tous les 4 ans sur sol pauvre</span>
       </div>
@@ -808,7 +808,7 @@ function initOfflineDownload() {
 
   btn.addEventListener("click", async () => {
     if (!("caches" in window)) {
-      if (statusEl) statusEl.textContent = "Le stockage hors-ligne n'est pas disponible dans ce navigateur.";
+      if (statusEl) statusEl.textContent = "Le stockage hors ligne n'est pas disponible dans ce navigateur.";
       return;
     }
     let urls = [];
@@ -835,14 +835,14 @@ function initOfflineDownload() {
           }
         } catch {}
         if (statusEl) {
-          statusEl.textContent = `Téléchargement hors-ligne : ${i + 1} / ${urls.length} ressources…`;
+          statusEl.textContent = `Téléchargement hors ligne : ${i + 1} / ${urls.length} ressources…`;
         }
       }
       if (statusEl) {
-        statusEl.textContent = `✓ ${okCount} pages et ateliers enregistrés dans cet appareil pour le mode hors-ligne au jardin !`;
+        statusEl.textContent = `✓ ${okCount} ressource${okCount > 1 ? "s" : ""} (pages et ateliers) enregistrée${okCount > 1 ? "s" : ""} sur cet appareil pour le mode hors ligne au jardin !`;
       }
     } catch {
-      if (statusEl) statusEl.textContent = "Impossible d'enregistrer le cache hors-ligne.";
+      if (statusEl) statusEl.textContent = "Impossible d'enregistrer le cache hors ligne.";
     } finally {
       btn.disabled = false;
     }

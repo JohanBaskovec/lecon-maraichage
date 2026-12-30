@@ -4,8 +4,8 @@ const host = document.querySelector('[data-widget="atelier-foncier-safer"]');
 
 if (host) {
   const PROJECTS = {
-    loisir: { label: "Potager vivrier / jardin de loisir (non pro)" },
-    microferme: { label: "Installation maraîchère pro (vente directe)" },
+    loisir: { label: "Potager vivrier / jardin de loisir (non professionnel)" },
+    microferme: { label: "Installation maraîchère professionnelle (vente directe)" },
     habitat_jardin: { label: "Habitat + grand jardin ou micro-ferme sur place" },
   };
 
@@ -56,9 +56,9 @@ if (host) {
           : "Sans diplôme agricole ni expérience validée, la SAFER ou le contrôle des structures peuvent freiner un achat seul.";
       }
       checks.push("Prendre contact en amont avec la SAFER (dossier de projet 3–5 pages) et vérifier si le contrôle des structures s'applique.");
-      checks.push("Exiger un bail rural écrit (9 ans min., état des lieux contradictoire) ou un BRE (clauses bio/haies) — jamais de serre lourde sur un commodat !");
+      checks.push("Exiger un bail rural écrit (9 ans minimum, état des lieux contradictoire) ou un BRE (clauses bio/haies) — jamais de serre lourde sur un commodat !");
       checks.push("Vérifier le débit d'eau en plein mois d'août (borne ASA, forage déclaré ou droit d'eau) + analyse potabilité.");
-      checks.push("Effectuer 3–4 sondages à la tarière (profondeur ≥ 40–50 cm, absence de taches rouille/bleu d'hydromorphie) + audit Géorisques / BASIAS / dérives phyto.");
+      checks.push("Effectuer 3–4 sondages à la tarière (profondeur ≥ 40–50 cm, absence de taches rouille/bleu d'hydromorphie) + audit Géorisques / BASIAS / dérives phytosanitaires.");
       checks.push("Inscrire en condition suspensive chez le notaire : CUb positif, accès utilitaire notarié, absence de PPRI bloquant et non-préemption SAFER.");
     } else {
       // habitat_jardin
@@ -70,7 +70,7 @@ if (host) {
         vehicle = "Achat d'un bâti déjà à usage d'habitation (zone U ou hameau) + terres attenantes en bail rural ou achat";
         secondary = "Toujours acheter un logement déjà légalement existant plutôt que de parier sur un changement de destination en zone A !";
       }
-      checks.push("Exiger un Certificat d'Urbanisme opérationnel (CUb) en condition suspensive confirmant la destination officielle d'habitation du bâti.");
+      checks.push("Exiger un certificat d'urbanisme opérationnel (CUb) en condition suspensive confirmant la destination officielle d'habitation du bâti.");
       checks.push("Si terres agricoles jointes : anticiper la notification SAFER (2 mois) et la possible préemption partielle sur les parcelles nues.");
       checks.push("Vérifier l'assainissement autonome (SPANC), la servitude d'accès notariée, le PPRI (inondation) et le microclimat (poche de gel).");
       checks.push("Sonder le sol à la tarière, tester le débit d'eau d'été et vérifier l'historique polluant BASIAS / BASOL sur Géorisques.");

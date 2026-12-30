@@ -54,10 +54,10 @@ const CASES = [
           "Exact ! Les feuilles percées continuent de nourrir la plante, un gourmand remplacera la tête des tomates, et éviter l'azote évite les champignons sur les plaies.",
       },
       {
-        label: "J'arrache toutes les feuilles trouées dès la fin de l'averse et j'arrose avec un engrais azoté rapide (sang séché ou engrais liquide) pour booster la repousse",
+        label: "J'arrache toutes les feuilles trouées dès la fin de l'averse et j'arrose avec un engrais azoté rapide (sang séché ou engrais liquide) pour stimuler la repousse",
         ok: false,
         feedback:
-          "Double erreur : défolier prive la plante d'énergie de cicatrisation et un boost azoté sur plaies humides ouvre la porte aux maladies.",
+          "Double erreur : défolier prive la plante d'énergie de cicatrisation et un coup de fouet azoté sur plaies humides ouvre la porte aux maladies.",
       },
     ],
   },

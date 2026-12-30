@@ -10,7 +10,7 @@ if (host) {
     {
       id: "carotte",
       name: "Carotte",
-      diamLabel: "ép. ~1,5 mm",
+      diamLabel: "~1,5 mm",
       diamMm: 1.5,
       evalDay: "J+18",
       minDepth: 0.4,
@@ -20,14 +20,14 @@ if (host) {
       needsFineRain: true,
       seedColor: "#9c7e4e",
       canopyRadius: 7.5,
-      tip: "Graine minuscule (~1,5 mm) à levée lente (14–21 j) : enfouissement très superficiel (0,4–1 cm), plombage léger et humidité constante en pluie fine (voire toile de jute humide jusqu'à la levée), sur 3 à 5 rangs sur 80 cm !",
+      tip: "Graine minuscule (~1,5 mm) à levée lente (14–21 jours) : enfouissement très superficiel (0,4–1 cm), plombage léger et humidité constante en pluie fine (voire toile de jute humide jusqu'à la levée), sur 3 à 5 rangs sur 80 cm !",
       initDepth: 2.5,
       initRows: 2,
     },
     {
       id: "radis",
       name: "Radis",
-      diamLabel: "ép. ~2,5–3 mm",
+      diamLabel: "~2,5–3 mm",
       diamMm: 3,
       evalDay: "J+5",
       minDepth: 0.8,
@@ -44,7 +44,7 @@ if (host) {
     {
       id: "laitue",
       name: "Laitue",
-      diamLabel: "ép. < 1 mm (fine)",
+      diamLabel: "< 1 mm, fine",
       diamMm: 1.5,
       evalDay: "J+10",
       minDepth: 0.1,
@@ -61,7 +61,7 @@ if (host) {
     {
       id: "haricot",
       name: "Haricot nain",
-      diamLabel: "long. ~12 mm (ép. 6 mm)",
+      diamLabel: "~12 × 6 mm",
       diamMm: 12,
       evalDay: "J+10",
       minDepth: 2.5,
@@ -78,7 +78,7 @@ if (host) {
     {
       id: "feve",
       name: "Fève",
-      diamLabel: "long. ~20 mm (ép. 8 mm)",
+      diamLabel: "~20 × 8 mm",
       diamMm: 20,
       evalDay: "J+14",
       minDepth: 4.0,
@@ -544,7 +544,7 @@ if (host) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
       badge.textContent = done
         ? `✓ Atelier validé (${state.mastered.size}/5)`
-        : `${state.mastered.size} / 5 graines réussies (objectif : 4)`;
+        : `${state.mastered.size} / 5 graine${state.mastered.size > 1 ? "s" : ""} réussie${state.mastered.size > 1 ? "s" : ""} (objectif : 4)`;
     }
 
     const tabs = host.querySelector("[data-ps-tabs]");

@@ -55,11 +55,12 @@ if (host) {
         alerts.push("Oies déconseillées sur < 150 m² : une oie a besoin de 150–250 m² d'herbe tournante, sinon elle transforme la pelouse en boue !");
       } else {
         const count = Math.max(2, Math.min(25, Math.floor(SURFACES[state.surface].sqm / 220)));
+        const geese = Math.max(1, count - 1);
         recs.push({
           name: "Oies fermières (Toulouse sans bavette, Normande, Alsace)",
-          qty: `${count} sujets (ex. 1 jars + ${Math.max(1, count - 1)} oies)`,
-          why: "Seule volaille vraie herbivore (80 % herbe). Tonte rase de verger et désherbage sélectif des fraisiers (sortir dès la floraison !).",
-          rule: "Abreuvoir profond 15–20 cm obligatoire (rinçage narines/yeux) + rentrée en abri fermé chaque soir contre le renard.",
+          qty: `${count} sujets (ex. 1 jars + ${geese} oie${geese > 1 ? "s" : ""})`,
+          why: "Seule volaille vraie herbivore (80 % d'herbe). Tonte rase de verger et désherbage sélectif des fraisiers (sortir dès la floraison !).",
+          rule: "Abreuvoir profond 15–20 cm obligatoire (rinçage des narines et des yeux) + rentrée en abri fermé chaque soir contre le renard.",
           warn: state.neighborsClose ? "Vigilance voisinage : les oies lancent des alarmes sonores fortes dès qu'un inconnu passe." : "",
         });
       }
@@ -81,7 +82,7 @@ if (host) {
           name: "Dindes rustiques (Noire de Sologne, Rouge des Ardennes)",
           qty: `${Math.max(3, Math.min(15, Math.floor(SURFACES[state.surface].sqm / 180)))} sujets`,
           why: "Grandes marcheuses mangeuses de sauterelles, criquets et insectes de prairie ; chair fermière réputée.",
-          rule: "Garder les dindonneaux au sec strict + 26–28 % protéines jusqu'à la « crise du rouge » (8–10 semaines).",
+          rule: "Garder les dindonneaux au sec strict + 26–28 % de protéines jusqu'à la « crise du rouge » (8–10 semaines).",
           warn: state.hasChickens
             ? "🚨 ALERTE SANITAIRE HISTOMONOSE : des poules sont présentes ! Séparation TOTALE obligatoire (parcours sans poules depuis 24–36 mois + changement de bottes), sinon mortalité de 50–90 % !"
             : "",
@@ -94,7 +95,7 @@ if (host) {
         name: "Cailles du Japon (Coturnix japonica)",
         qty: "6 à 12 femelles (ou 1 mâle pour 4–5 femelles)",
         why: "Zéro nuisance sonore (femelles seules), ponte dès 6–7 semaines (250–300 œufs/an) sur 1,5 à 2 m².",
-        rule: "Volière basse à plafond SOUPLE (filet à 40–45 cm max anti-traumatisme envol vertical) + maille ≤ 10×10 mm anti-rats/belettes + aliment 20–24 % protéines.",
+        rule: "Volière basse à plafond SOUPLE (filet à 40–45 cm maximum contre les traumatismes liés à l'envol vertical) + maille ≤ 10 × 10 mm anti-rats/belettes + aliment à 20–24 % de protéines.",
         warn: "",
       });
     }
@@ -104,8 +105,8 @@ if (host) {
         name: "Pigeons de colombier (Carneau, Cauchois, Texan)",
         qty: "4 à 8 couples fidèles en pigeonnier + volière",
         why: "Pigeonneaux prêts en 28–30 jours + colombine ultra-concentrée (3–5 % N, 2 % P₂O₅, 1,5 % K₂O).",
-        rule: "NE JAMAIS épandre la colombine fraîche (brûlure racinaire) : composter à chaud 4–6 mois avec 3–4 volumes de paille/broyat ! Vérifier distances RSD/PLU.",
-        warn: state.neighborsClose ? "Volière fermée obligatoire près des voisins pour éviter fientes sur les toitures alentour." : "",
+        rule: "NE JAMAIS épandre la colombine fraîche (brûlure racinaire) : composter à chaud 4–6 mois avec 3–4 volumes de paille/broyat ! Vérifier les distances RSD/PLU.",
+        warn: state.neighborsClose ? "Volière fermée obligatoire près des voisins pour éviter les fientes sur les toitures alentour." : "",
       });
     }
 
@@ -113,29 +114,29 @@ if (host) {
     let dogStatus = "is-ok";
     let dogTitle = "Aucun chien de travail sélectionné";
     let dogBody = "Pour sécuriser une basse-cour ou un petit parcours, un filet électrifié haute puissance (≥ 4 500 V) + un poulailler étanche avec trappe crépusculaire automatique reste la solution la plus économique et la plus silencieuse.";
-    let dogBudget = "0 €/an (ou ~350 € one-shot filet + trappe auto)";
+    let dogBudget = "0 €/an (ou ~350 € à l'achat : filet + trappe automatique)";
 
     if (state.dogNeed === "conduite") {
       dogBudget = "900–1 300 €/an + stages troupeau";
       if (state.surface === "micro" || state.surface === "petit") {
         dogStatus = "is-warn";
         dogTitle = "Surface trop petite pour justifier un chien de conduite";
-        dogBody = "Un Border Collie ou Berger des Pyrénées a besoin d'un vrai travail quotidien sur troupeau (ovins/caprins/oies sur plusieurs milliers de m²). Sur une petite parcelle, un seau de grain suffit à déplacer vos animaux sans créer de frustration chez un chien hyper-actif !";
+        dogBody = "Un Border Collie ou Berger des Pyrénées a besoin d'un vrai travail quotidien sur troupeau (ovins/caprins/oies sur plusieurs milliers de m²). Sur une petite parcelle, un seau de grain suffit à déplacer vos animaux sans créer de frustration chez un chien hyperactif !";
       } else {
         dogStatus = "is-ok";
         dogTitle = "Chien de CONDUITE recommandé (Border Collie, Berger des Pyrénées, Kelpie)";
         dogBody = "Instinct de prédation canalisé sous vos ordres (voix/sifflet) pour déplacer et trier le troupeau en pâturage tournant sans stress. Prévoir impérativement une formation du binôme humain-chien en stage troupeau ; rappel : un chien de conduite NE protège PAS seul le troupeau la nuit !";
       }
     } else if (state.dogNeed === "protection") {
-      dogBudget = "1 200–1 800 €/an (+ 800–1 400 € chiot lignée travail)";
+      dogBudget = "1 200–1 800 €/an (+ 800–1 400 € pour un chiot de lignée travail)";
       if (state.surface !== "ferme" || state.neighborsClose) {
         dogStatus = "is-warn";
         dogTitle = "⚠ Chien de protection (Patou / Montagne des Pyrénées) FORTEMENT DÉCONSEILLÉ ici !";
-        dogBody = `${state.surface !== "ferme" ? "Surface inférieure à 1 hectare" : ""}${state.surface !== "ferme" && state.neighborsClose ? " ET " : ""}${state.neighborsClose ? "voisinage proche (< 150 m)" : ""} : les aboiements graves nocturnes d'un CPT déclenchent quasi toujours des conflits de voisinage, et son coût annuel (1 200–1 800 €/an) + la responsabilité civile intégrale (art. 1243 Code civil) sont disproportionnés. Privilégiez un filet électrifié performant + abri nocturne blindé !`;
+        dogBody = `${state.surface !== "ferme" ? "Surface inférieure à 1 hectare" : ""}${state.surface !== "ferme" && state.neighborsClose ? " et " : ""}${state.neighborsClose ? (state.surface !== "ferme" ? "voisinage proche (< 150 m)" : "Voisinage proche (< 150 m)") : ""} : les aboiements graves nocturnes d'un CPT déclenchent quasi toujours des conflits de voisinage, et son coût annuel (1 200–1 800 €/an) + la responsabilité civile intégrale (art. 1243 Code civil) sont disproportionnés. Privilégiez un filet électrifié performant + abri nocturne blindé !`;
       } else {
         dogStatus = "is-ok";
         dogTitle = "Chien de PROTECTION de troupeau (CPT : Montagne des Pyrénées, Berger d'Anatolie, Maremme)";
-        dogBody = "Cadre adapté (> 1 ha, loin des voisins). Protocole obligatoire : chiot issu de LIGNÉE DE TRAVAIL introduit dès 8–10 semaines en parc clos avec le troupeau (jamais chien de canapé !), surveillance étroite du jeu brutal de 6 à 18 mois, maturité à 18–24 mois, extension RC Pro agricole (art. 1243 Code civil), clôtures étanches et panneaux randonneurs.";
+        dogBody = "Cadre adapté (> 1 ha, loin des voisins). Protocole obligatoire : chiot issu de LIGNÉE DE TRAVAIL introduit dès 8–10 semaines en parc clos avec le troupeau (jamais chien de canapé !), surveillance étroite du jeu brutal de 6 à 18 mois, maturité à 18–24 mois, extension RC professionnelle agricole (art. 1243 Code civil), clôtures étanches et panneaux pour les randonneurs.";
       }
     }
 
@@ -146,7 +147,7 @@ if (host) {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
-      badge.textContent = done ? "✓ Atelier validé" : "Sélecteur volailles & chien";
+      badge.textContent = done ? "✓ Atelier validé" : "Sélecteur de volailles & chien";
     }
 
     host.querySelectorAll("[data-goal]").forEach((btn) => {

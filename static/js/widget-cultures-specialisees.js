@@ -51,7 +51,7 @@ if (host) {
 
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Semences nécessaires (1 800–2 000 gr./m²)</span>
+          <span class="calc-kpi-label">Semences nécessaires (1 800–2 000 graines/m²)</span>
           <strong class="calc-kpi-val">${seedG} g</strong>
           <small>≈ 13,5 g/m² · variété fibre pure (rotation 6–7 ans)</small>
         </div>
@@ -68,7 +68,7 @@ if (host) {
       </div>
 
       <div class="lab-diagnosis is-ok" style="margin-top:0.85rem;" aria-live="polite">
-        <p style="margin:0 0 0.45rem 0;"><strong>Séquence exacte :</strong> semis serré mars–avril (1–2 cm) → <strong>arrachage avec racine</strong> à ~100 jours (JAMAIS fauchage) → égrugage des graines → <strong>rouissage à terre 3–6 sem.</strong> (pectinolyse) → broyage → teillage → sérançage.</p>
+        <p style="margin:0 0 0.45rem 0;"><strong>Séquence exacte :</strong> semis serré mars–avril (1–2 cm) → <strong>arrachage avec racine</strong> à ~100 jours (JAMAIS fauchage) → égrugeage des graines → <strong>rouissage à terre 3–6 semaines</strong> (pectinolyse) → broyage → teillage → sérançage.</p>
         <p style="margin:0;"><strong>Rappel légal chanvre (France) :</strong> la culture du chanvre textile est réservée aux agriculteurs actifs (catalogue UE &lt; 0,3 % THC, semences certifiées, déclaration) ; au jardin familial, choisissez le <strong>lin textile</strong> !</p>
       </div>
     `;
@@ -94,7 +94,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Cônes secs récoltés (8–10 % HR)</span>
           <strong class="calc-kpi-val">${(dryMin / 1000).toFixed(2).replace(".", ",")}–${(dryMax / 1000).toFixed(2).replace(".", ",")} kg</strong>
-          <small>Soit ${freshMin}–${freshMax} kg de cônes frais (fin août–sept.)</small>
+          <small>Soit ${freshMin}–${freshMax} kg de cônes frais (fin août–septembre)</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Brassins de 20 L couverts (~60–80 g/brassin)</span>
@@ -103,7 +103,7 @@ if (host) {
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Séchage maximal lupuline</span>
-          <strong class="calc-kpi-val">40–45 °C max</strong>
+          <strong class="calc-kpi-val">40–45 °C maximum</strong>
           <small>Tige centrale cassante → sous vide à −18 °C</small>
         </div>
       </div>
@@ -135,12 +135,12 @@ if (host) {
 
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Safran sec estimé (an 2–3 · 150–200 fl./g)</span>
+          <span class="calc-kpi-label">Safran sec estimé (an 2–3 · 150–200 fleurs/g)</span>
           <strong class="calc-kpi-val">${dryMin.toFixed(1).replace(".", ",")}–${dryMax.toFixed(1).replace(".", ",")} g</strong>
           <small>Pour ${flowersMin} à ${flowersMax} fleurs en octobre</small>
         </div>
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Travail concentré sur 15–20 j d'octobre</span>
+          <span class="calc-kpi-label">Travail concentré sur 15–20 jours d'octobre</span>
           <strong class="calc-kpi-val">≈ ${hoursMin}–${hoursMax} h</strong>
           <small>Cueillette à l'aube + émondage des 3 stigmates le jour même</small>
         </div>
@@ -192,7 +192,7 @@ if (host) {
         ? { cls: "is-ok", title: "Terrain compatible (score " + score + "/10)", text: "Votre profil répond aux exigences strictes de Tuber melanosporum. Faites confirmer le calcaire actif par analyse de laboratoire, achetez UNIQUEMENT des plants certifiés CTIFL/INRAE, comptez 7–12 ans d'attente et un rendement réaliste moyen de 10–30 kg/ha/an (30–50 % d'arbres producteurs)." }
         : score >= 5
         ? { cls: "is-warn", title: "Terrain fragile / risqué (score " + score + "/10)", text: "Plusieurs facteurs limitent fortement la réussite. Ne plantez pas à grande échelle sans analyse pédologique complète (pH, calcaire actif, texture, C/N) et sans solution d'arrosage estival." }
-        : { cls: "is-warn", title: "Terrain NON adapté à la truffe noire (score " + score + "/10)", text: "N'engagez pas d'argent dans des plants truffiers sur ce sol : 90 % des échecs viennent d'un sol trop acide, trop lourd ou déjà forestier. Orientez-vous vers des champignons cultivés sûrs (shiitakés, strophaires, Ch. 18.4) ou un verger classique !" };
+        : { cls: "is-warn", title: "Terrain NON adapté à la truffe noire (score " + score + "/10)", text: "N'engagez pas d'argent dans des plants truffiers sur ce sol : 90 % des échecs viennent d'un sol trop acide, trop lourd ou déjà forestier. Orientez-vous vers des champignons cultivés sûrs (shiitakés, strophaires, chap. 18.4) ou un verger classique !" };
 
     return `
       <div class="lab-controls-grid">

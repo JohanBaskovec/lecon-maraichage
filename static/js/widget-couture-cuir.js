@@ -102,10 +102,10 @@ if (host) {
         kpi2Val: "Coton/lin 350–450 g/m²",
         kpi2Sub: "Insister sur épaules, coudes et coutures",
         kpi3Label: "Durabilité",
-        kpi3Val: "Ré-imperméable à vie",
+        kpi3Val: "Réimperméabilisable à vie",
         kpi3Sub: "Zéro PFAS · retouche aux plis tous les 1–2 ans",
         notes: [
-          `Mélange au bain-marie doux (80–85 °C) : ${waxG} g cire d'abeille + ${baseG} g cire dure/paraffine (ou huile de lin) + ${rosinG} g colophane de pin finement pilée.`,
+          `Mélange au bain-marie doux (80–85 °C) : ${waxG} g de cire d'abeille + ${baseG} g de cire dure/paraffine (ou huile de lin) + ${rosinG} g de colophane de pin finement pilée.`,
           "La colophane renforce l'adhérence mécanique sur les fibres et limite les traces blanches aux pliures sous la pluie battante.",
           "Ne lavez jamais à l'eau chaude ni au détergent : brossez la boue sèche, rincez à l'éponge froide et réactivez au sèche-cheveux.",
         ],
@@ -122,7 +122,7 @@ if (host) {
         ok: true,
         kpi1Label: "Baume cuir maison (30/70)",
         kpi1Val: `${balmG} g de baume`,
-        kpi1Sub: `${waxG} g cire d'abeille + ${fatG} g suif fondu / huile`,
+        kpi1Sub: `${waxG} g de cire d'abeille + ${fatG} g de suif fondu / huile`,
         kpi2Label: "Point sellier (si couture)",
         kpi2Val: `Fil ≈ ${threadCm} cm`,
         kpi2Sub: `Règle 4× pour ~${seamCm} cm de couture · pas 4–5 mm`,
@@ -131,8 +131,8 @@ if (host) {
         kpi3Sub: "JAMAIS près d'un radiateur ou poêle !",
         notes: [
           "Séchage des bottes mouillées : brossez la boue à l'eau tiède, retirez les semelles, bourrez de papier journal froissé (changé après 3–4 h) et séchez loin de toute chaleur (> 45 °C détruit définitivement le collagène du cuir !).",
-          `Appliquez une noisette de baume (${waxG} g cire + ${fatG} g suif/huile) sur cuir propre et sec toutes les 4–8 semaines (évitez la cire lourde sur membranes respirantes type Gore-Tex).`,
-          "Pour étuis, sangles et harnais : percez à l'alêne losange à 45° et cousez au point sellier à 2 aiguilles bout rond — chaque point verrouillé en « 8 » résiste aux ronces sans jamais se dézipper.",
+          `Appliquez une noisette de baume (${waxG} g de cire + ${fatG} g de suif/huile) sur cuir propre et sec toutes les 4–8 semaines (évitez la cire lourde sur membranes respirantes type Gore-Tex).`,
+          "Pour étuis, sangles et harnais : percez à l'alêne losange à 45° et cousez au point sellier à 2 aiguilles bout rond — chaque point verrouillé en « 8 » résiste aux ronces sans jamais se découdre.",
         ],
       };
     }
@@ -162,7 +162,7 @@ if (host) {
     return {
       ok: true,
       kpi1Label: "Technique structurelle",
-      kpi1Val: isJean ? "Pièce +3–4 cm + Sashiko" : "Curseur zip / Queue fil",
+      kpi1Val: isJean ? "Pièce +3–4 cm + Sashiko" : "Curseur / Queue de fil",
       kpi1Sub: isJean ? "Répartit l'effort au-delà des fibres usées" : "Sauve 80 % des vestes en 5 min",
       kpi2Label: "Aiguille & machine",
       kpi2Val: t.needle,

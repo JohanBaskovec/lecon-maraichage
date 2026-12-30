@@ -100,7 +100,7 @@ if (host) {
             <small>Miroir d'eau ≈ ${r.surfaceM2.toFixed(1).replace(".", ",")} m²</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Besoin étanchéité</span>
+            <span class="calc-kpi-label">Besoin d'étanchéité</span>
             <strong class="calc-kpi-val">${linerVal}</strong>
             <small>${escapeHtml(linerSub)}</small>
           </div>
@@ -137,15 +137,15 @@ if (host) {
     </div>
     <div class="lab-controls-grid">
       <label class="lab-field">
-        <span>Longueur mare : <strong data-v-lengthM></strong></span>
+        <span>Longueur de la mare : <strong data-v-lengthM></strong></span>
         <input type="range" min="2" max="12" step="0.5" value="${state.lengthM}" data-r="lengthM" />
       </label>
       <label class="lab-field">
-        <span>Largeur mare : <strong data-v-widthM></strong></span>
+        <span>Largeur de la mare : <strong data-v-widthM></strong></span>
         <input type="range" min="1.5" max="8" step="0.5" value="${state.widthM}" data-r="widthM" />
       </label>
       <label class="lab-field">
-        <span>Profondeur fosse : <strong data-v-depthM></strong></span>
+        <span>Profondeur de la fosse : <strong data-v-depthM></strong></span>
         <input type="range" min="0.5" max="1.4" step="0.1" value="${state.depthM}" data-r="depthM" />
       </label>
       <label class="lab-field">

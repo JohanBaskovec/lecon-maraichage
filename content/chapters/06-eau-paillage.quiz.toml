@@ -31,7 +31,7 @@ explanation = "Un arrosage copieux (10–15 L/m²) humecte le sol sur 15–20 cm
 [[questions]]
 kind = "boolean"
 id = "eau-q3"
-prompt = "Vrai ou faux : pour éviter une « faim d'azote » sur vos légumes, un paillis très carboné comme la paille ou le BRF doit toujours rester posé en surface sans être enfoui."
+prompt = "Vrai ou Faux : Pour éviter une « faim d'azote » sur vos légumes, un paillis très carboné comme la paille ou le BRF doit toujours rester posé en surface sans être enfoui."
 answer = true
 explanation = "Vrai ! Si on enfouit du bois ou de la paille dans la terre, les micro-organismes mobilisent temporairement l'azote minéral (NH₄⁺, NO₃⁻) du sol pour digérer ce carbone, ce qui prive les racines voisines. Posés en surface, paille et BRF se décomposent lentement sans provoquer de faim d'azote."
 

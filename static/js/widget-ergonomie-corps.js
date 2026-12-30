@@ -7,7 +7,7 @@ if (host) {
     dos_rond: {
       label: "Dos rond · jambes tendues (à éviter)",
       trunkMomentKgCm: 880, // ~35 kg upper body × ~25 cm lever
-      shearNote: "Flexion arrondie : cisaillement postérieur élevé sur le disque L5–S1 (risque sciatique / hernie).",
+      shearNote: "Flexion arrondie : cisaillement postérieur élevé sur le disque L5–S1 (risque de sciatique / hernie).",
     },
     dos_neutre: {
       label: "Dos neutre · fente / squat (recommandé)",
@@ -104,7 +104,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Table semis / lavage légumes</span>
             <strong class="calc-kpi-val">≈ ${r.tableLightCm} cm</strong>
-            <small>À hauteur de poignets / coudes −8 cm</small>
+            <small>À hauteur des poignets / coudes −8 cm</small>
           </div>
         </div>
         <div class="lab-diagnosis ${r.isWarn ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">

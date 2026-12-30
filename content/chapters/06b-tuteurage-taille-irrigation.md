@@ -1,4 +1,4 @@
-Un potager bien paillé et bien arrosé démarre sur des bases solides. Mais entre mai et août, la croissance s'accélère brusquement : les tomates s'allongent de vingt centimètres par semaine, les pois grimpants cherchent un appui, les pommes de terre poussent leurs tubercules vers la lumière et l'arrosoir devient lourd dès que l'on dépasse trente mètres carrés. Ce chapitre rassemble les **gestes d'entretien quotidien** qui transforment une planche en jungle humide ou, au contraire, en culture aérée, saine et facile à récolter.
+Un potager bien paillé et bien arrosé démarre sur des bases solides. Mais entre mai et août, la croissance s'accélère brusquement : les tomates s'allongent de vingt centimètres par semaine, les pois grimpants cherchent un appui, les pommes de terre poussent leurs tubercules vers la lumière et l'arrosoir devient lourd dès que l'on dépasse trente mètres carrés. Ce chapitre rassemble les **gestes d'entretien quotidien** qui font la différence entre une jungle humide et une culture aérée, saine et facile à récolter.
 
 ## Tuteurer et tailler la tomate : comprendre la dominance apicale
 
@@ -24,7 +24,7 @@ Retirer les gourmands sur une tomate indéterminée poursuit trois objectifs con
 
 ### Trois règles d'or pour une taille sans risque sanitaire
 
-- **Pincez tôt, par temps sec et ensoleillé** : un gourmand de 3 à 5 cm se casse net par simple flexion entre le pouce et l'index le matin d'une journée sèche. La micro-plaie sèche en deux heures. Évitez le sécateur non désinfecté (et lavez-vous les mains entre deux plants suspects : une lame comme des doigts souillés de sève peuvent transmettre virus ou bactéries d'un plant à l'autre) et ne taillez jamais juste avant une pluie.
+- **Pincez tôt, par temps sec et ensoleillé** : un gourmand de 3 à 5 cm se casse net par simple flexion entre le pouce et l'index le matin d'une journée sèche. La micro-plaie sèche en deux heures. Évitez le sécateur non désinfecté (et lavez-vous les mains entre deux plants suspects : une lame ou des doigts souillés de sève peuvent transmettre des virus ou des bactéries d'un plant à l'autre) et ne taillez jamais juste avant une pluie.
 - **Effeuillez le bas du pied, pas le sommet** : à partir de juillet, supprimez progressivement les feuilles les plus basses (sur les 25–30 premiers centimètres) qui touchent le paillis ou jaunissent. En revanche, **laissez les feuilles autour et au-dessus des grappes** : ce sont elles qui nourrissent les fruits en sucres et les protègent des coups de soleil (*échaudure*).
 - **Étêtez en fin d'été (en climat frais)** : une fleur de tomate mettant **45 à 60 jours** à donner un fruit mûr, coupez l'**apex** (le bourgeon terminal tout en haut de la tige) deux feuilles au-dessus du dernier bouquet **déjà noué** vers le 20–31 août (ou au-dessus du dernier bouquet fleuri dès la mi-août, 6 à 8 semaines avant les premières gelées) : cela stoppe la croissance verticale et redirige toute l'énergie vers le mûrissement des derniers fruits verts.
 
@@ -48,8 +48,8 @@ Sur une planche de 80 cm de large, cultiver à la verticale multiplie par deux o
 
 **Butter** consiste à ramener de la terre meuble (ou un mélange terre + compost/paillis) en butte au pied d'une culture à l'aide de la houe ou du râteau. Deux légumes en dépendent directement :
 
-1. **La pomme de terre (Solanacées)** : ses tubercules ne sont pas des racines, mais des **extrémités renflées de tiges souterraines** (*stolons*) qui naissent sur les premiers nœuds juste au-dessus du tubercule-mère. Butter en deux fois (quand les tiges atteignent 15–20 cm, puis 2 semaines plus tard pour former une butte de 15–20 cm de hauteur) garde les stolons dans l'obscurité (sans qu'ils ne virent en tiges vertes), **filtre les spores de mildiou** lessivées par la pluie depuis le feuillage et surtout **bloque la lumière** — augmentant nettement la récolte saine (sans toutefois empiler de multiples « étages » de tubercules comme dans le mythe de la tour à patates). Une pomme de terre exposée au soleil verdit (production de chlorophylle, signal d'alerte visuel) et synthétise en parallèle des **glycoalcaloïdes incolores toxiques** (**α-solanine** et **α-chaconine**), amers et résistants à la cuisson.
-2. **Le poireau (Amaryllidacées — sous-famille des Allioïdées, ex-Alliacées)** : privé de lumière, le bas des feuilles engainantes cesse de produire de la chlorophylle et reste **tendre, doux et blanc** (*blanchiment*). En plantant d'abord le poireau profondément au plantoir en T (10–12 cm, voir [Chapitre 5.2](/cours/semis-en-godets)) — ou au fond d'un sillon de 12–15 cm comblé progressivement au fil de l'été sans jamais faire tomber de terre dans le cœur des feuilles —, on obtient un long fût blanc sans effort.
+1. **La pomme de terre (Solanacées)** : ses tubercules ne sont pas des racines, mais des **extrémités renflées de tiges souterraines** (*stolons*) qui naissent sur les premiers nœuds juste au-dessus du tubercule-mère. Butter en deux fois — quand les tiges atteignent 15–20 cm, puis deux semaines plus tard pour former une butte de 15 à 20 cm de hauteur — maintient les stolons dans l'obscurité (afin qu'ils ne virent pas en tiges vertes), **filtre les spores de mildiou** entraînées par la pluie depuis le feuillage et **bloque la lumière**. Ce geste augmente nettement la récolte saine (sans toutefois empiler de multiples « étages » de tubercules comme dans le mythe de la tour à patates). Une pomme de terre exposée au soleil verdit (production de chlorophylle, signal d'alerte visuel) et synthétise en parallèle des **glycoalcaloïdes incolores toxiques** (**α-solanine** et **α-chaconine**), amers et résistants à la cuisson.
+2. **Le poireau (Amaryllidacées — sous-famille des Allioïdées, ex-Alliacées)** : privé de lumière, le bas des feuilles engainantes cesse de produire de la chlorophylle et reste **tendre, doux et blanc** (*blanchiment*). En plantant d'abord le poireau profondément au plantoir en T (10–12 cm, voir [chapitre 5.2](/cours/semis-en-godets)) — ou au fond d'un sillon de 12–15 cm comblé progressivement au fil de l'été sans jamais faire tomber de terre dans le cœur des feuilles —, on obtient un long fût blanc sans effort.
 
 {{figure:ramage-buttage-planche.webp|Planche 2 — À gauche : tipis et rames en noisetier permettant aux pois et haricots de produire à la verticale. À droite : coupe du buttage des pommes de terre (tubercules protégés de la lumière) et du blanchiment des fûts de poireaux.|Illustration botanique comparant le ramage en noisetier des légumineuses grimpantes et le buttage des pommes de terre et poireaux}}
 
@@ -93,7 +93,7 @@ meta: Zéro installation · idéal au démarrage
 
 - **Usages clés** : irremplaçable pour les **semis fins** (pomme fine vers le haut), les jeunes plants repiqués et les potagers de moins de 30 m².
 - **Geste sanitaire** : versez au **goulot au pied** sous le paillis (tomates, courges) pour garder tout le feuillage sec.
-- **Limite** : au-delà de 40–50 m², porter 75 à 400 arrosoirs/semaine en juillet devient vite lourd.
+- **Limite** : au-delà de 40–50 m², porter 75 à 400 arrosoirs par semaine en juillet devient vite lourd.
 
 ---
 image: carte-irrig-oyas.webp
@@ -116,8 +116,8 @@ titre: 3. Goutte-à-goutte gravitaire
 meta: Sans électricité · cuve surélevée (60–100 cm)
 
 - **Installation** : cuve surélevée (**0,06–0,1 bar**) + **filtre à tamis** + tuyaux percés **basse pression** sous le paillis *(les goutteurs autorégulants 1 bar ne coulent pas)*.
-- **Atouts** : feuillage 100 % sec, zéro évaporation au soleil, et 2 min de geste (vanne ouverte **30–45 min** tous les 3–4 jours).
-- **Besoin d'été** : compter **15–20 L/m²/semaine** sur sol paillé (contre 30–35 L sur sol nu).
+- **Atouts** : feuillage 100 % sec, zéro évaporation au soleil, et 2 minutes de manipulation (vanne ouverte **30 à 45 min** tous les 3–4 jours).
+- **Besoin d'été** : compter **15 à 20 L par m² et par semaine** sur sol paillé (contre 30–35 L sur sol nu).
 
 ===
 **Dimensionner sa cuve** : sur **50 m²** paillés (750–1 000 L/semaine en été sec), une cuve de **300 L** offre 2 à 3 jours d'autonomie, tandis qu'une cuve de **1 000 L** couvre une semaine complète sans pluie (ou trois semaines sur 15 m²).

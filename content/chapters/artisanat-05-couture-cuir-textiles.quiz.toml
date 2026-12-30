@@ -35,7 +35,7 @@ image = "couture-utilitaire-cuir-toile-ciree.webp"
 prompt = "Pourquoi le point sellier à la main (2 aiguilles à bout rond sur un seul fil poissé) est-il bien plus durable qu'une couture machine pour les étuis d'outils, courroies et sangles en cuir ?"
 options = [
   "Parce qu'il utilise deux fois moins de fil",
-  "Parce que les deux extrémités du fil se croisent en « 8 » verrouillé dans chaque trou d'alêne : même si un point est tranché par une ronce, les points voisins restent solidement bloqués sans jamais se dézipper",
+  "Parce que les deux extrémités du fil se croisent en « 8 » verrouillé dans chaque trou d'alêne : même si un point est tranché par une ronce, les points voisins restent solidement bloqués sans jamais se défaire",
   "Parce qu'il permet de coller le cuir sans percer aucun trou",
   "Uniquement parce que le fil de coton fin du grenier est plus solide à la main"
 ]

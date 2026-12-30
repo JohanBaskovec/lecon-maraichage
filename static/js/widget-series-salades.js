@@ -11,7 +11,7 @@ if (host) {
   };
   let done = isExerciseCompletedLocal("atelier-series-salades");
 
-  const MONTHS = ["Jan", "Fév", "Mar", "Avr", "Mai", "Juin", "Juil", "Août", "Sept", "Oct", "Nov", "Déc"];
+  const MONTHS = ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"];
 
   function buildPlan(s) {
     const shiftSpring = s.climate === "mediterraneen" ? -1 : s.climate === "continental" ? 1 : 0;
@@ -42,10 +42,10 @@ if (host) {
       },
       {
         num: 4,
-        name: "Été 2 (Romaine / Sucrine + semis Scarole d'automne)",
+        name: "Été 2 (Romaine / Sucrine + semis de scarole d'automne)",
         sowMonth: s.climate === "continental" ? 7 : 6,
         harvestMonth: s.climate === "continental" ? 9 : 8,
-        tip: "Astuce frigo 24 h si > 25 °C ; la scarole semée en juillet se récolte d'octobre à décembre",
+        tip: "Astuce réfrigérateur 24 h si > 25 °C ; la scarole semée en juillet se récolte d'octobre à décembre",
       },
       {
         num: 5,
@@ -64,7 +64,7 @@ if (host) {
           s.climate === "continental"
             ? "Sol ferme plombé + voile P17 dès octobre (avant la période de Perséphone)"
             : s.climate === "oceanique"
-              ? "Semis impératif en septembre avant les jours courts (< 10 h début nov.), récolte déc.–fév."
+              ? "Semis impératif en septembre avant les jours courts (< 10 h début novembre), récolte de décembre à février"
               : "Sol ferme plombé + voile P17 dès novembre",
       },
     ];
@@ -75,20 +75,20 @@ if (host) {
             label: "Série Haricot 1 (Nain précoce)",
             window:
               s.climate === "continental"
-                ? "Fin mai → Récolte fin juil."
+                ? "Fin mai → Récolte fin juillet"
                 : s.climate === "mediterraneen"
                   ? "Début mai (sol ≥ 15 °C) → Récolte fin juin"
-                  : "Mi-mai (sol ≥ 15 °C) → Récolte juil.",
+                  : "Mi-mai (sol ≥ 15 °C) → Récolte en juillet",
           },
-          { label: "Série Haricot 2 (À rames sur tipi)", window: "Début juin → Récolte continue août–oct." },
+          { label: "Série Haricot 2 (À rames sur tipi)", window: "Début juin → Récolte continue août–octobre" },
           {
             label: "Série Haricot 3 (Nain tardif)",
             window:
               s.climate === "continental"
-                ? "Début juillet → Récolte sept."
+                ? "Début juillet → Récolte en septembre"
                 : s.climate === "oceanique" || s.climate === "mediterraneen"
-                  ? "Fin juillet → Récolte sept.–nov."
-                  : "Mi-juillet → Récolte sept.–oct.",
+                  ? "Fin juillet → Récolte septembre–novembre"
+                  : "Mi-juillet → Récolte septembre–octobre",
           },
         ]
       : [];

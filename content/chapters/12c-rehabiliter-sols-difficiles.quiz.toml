@@ -8,7 +8,7 @@ image = "sol-remblai-renaissance.webp"
 prompt = "Vous héritez d'une terre de remblai grisâtre, compactée par les engins de chantier (MO < 1 %). Quelle stratégie la régénère le plus sûrement sur 24 mois sans labour destructeur ?"
 options = [
   "Semer d'emblée des légumes-racines longs (carottes, panais) sur sol nu pour fissurer la croûte.",
-  "Planches sans piétinement, grelinette, compost et paillis, pionnières puis couvert biomax.",
+  "Arrêter le piétinement, passer la grelinette, apporter compost et paillis, puis installer des pionnières et un couvert biomax.",
   "Passer la fraise rotative deux fois par an puis enfouir du bois broyé frais sur 20 cm de fond.",
   "Apporter de la chaux vive et des engrais liquides chaque mois afin de relancer la fertilité."
 ]

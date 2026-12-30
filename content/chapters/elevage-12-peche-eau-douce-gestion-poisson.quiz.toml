@@ -13,7 +13,7 @@ options = [
   "Parce que la pêche de la truite ferme officiellement le 15 juin partout en France"
 ]
 correct_index = 1
-explanation = "Une eau à 10 °C dissout ~11,3 mg/L de O₂ contre seulement ~7,8 mg/L à 28 °C. Au-delà de 19–20 °C, la truite fario est déjà en stress respiratoire sévère : la pêcher en canicule ou étiage la condamne souvent même en no-kill."
+explanation = "Une eau à 10 °C dissout ~11,3 mg/L d'O₂ contre seulement ~7,8 mg/L à 28 °C. Au-delà de 19–20 °C, la truite fario est déjà en stress respiratoire sévère : la pêcher en canicule ou étiage la condamne souvent même en no-kill."
 
 [[questions]]
 id = "elev12-q2"
@@ -39,14 +39,14 @@ options = [
   "Ne pêcher qu'avec une seule balance par pêcheur pendant le mois d'août uniquement"
 ]
 correct_index = 1
-explanation = "Les écrevisses exotiques envahissantes propagent la peste de l'écrevisse qui tue nos espèces indigènes protégées. Leur capture à la balance (jusqu'à 6 balances) est utile et libre en 2ᵉ catégorie, mais leur transport VIVANT est strictement interdit (art. L432-10 Code env.)."
+explanation = "Les écrevisses exotiques envahissantes propagent la peste de l'écrevisse qui tue nos espèces indigènes protégées. Leur capture à la balance (jusqu'à 6 balances) est utile et libre en 2ᵉ catégorie, mais leur transport VIVANT est strictement interdit (art. L. 432-10 du Code de l'environnement)."
 
 [[questions]]
 id = "elev12-q4"
 kind = "boolean"
 prompt = "Vrai ou Faux : Un pêcheur amateur titulaire de sa carte FNPF a le droit de vendre ses surplus de perches ou de truites sauvages sur son étal de marché ou à un restaurateur local."
 answer = false
-explanation = "Faux ! L'article L436-15 du Code de l'environnement interdit formellement la vente du produit de la pêche de loisir (seuls les pêcheurs professionnels titulaires d'une licence pro ou les pisciculteurs déclarés peuvent commercialiser du poisson)."
+explanation = "Faux ! L'article L. 436-15 du Code de l'environnement interdit formellement la vente du produit de la pêche de loisir (seuls les pêcheurs professionnels titulaires d'une licence professionnelle ou les pisciculteurs déclarés peuvent commercialiser du poisson)."
 
 [[questions]]
 id = "elev12-q5"
@@ -68,7 +68,7 @@ kind = "choice"
 prompt = "Vous souhaitez préparer un gravlax (poisson cru salé-sucré) ou un ceviche au citron à partir de filets de perche ou de truite d'eau douce. Quelle mesure sanitaire est OBLIGATOIRE contre le ténia du poisson (Dibothriocephalus latus) ?"
 options = [
   "Rincer simplement les filets au jus de citron frais pendant 30 minutes",
-  "Congeler le poisson à cœur à −20 °C pendant au moins 24 heures (48–72 h dans un congélateur domestique ****) avant la préparation crue ou fumée à froid",
+  "Congeler le poisson à cœur à −20 °C pendant au moins 24 heures (48–72 h dans un congélateur domestique 4 étoiles (****)) avant la préparation crue ou fumée à froid",
   "Laisser reposer le poisson 48 heures à température ambiante dans du gros sel",
   "Aucun traitement n'est nécessaire car les parasites n'existent qu'en eau de mer"
 ]

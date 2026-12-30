@@ -66,7 +66,7 @@ const CASES = [
           "Dégager la paille sur 5 cm autour de chaque collet, poser une planchette-piège et faire une tournée express de 5 min à la lampe frontale ce soir",
         ok: true,
         feedback:
-          "Réflexe de pro ! La paille humide collée aux collets abrite les limaces à 2 cm du festin. Dégager le pied + piéger/ramasser pendant les 15 premiers jours sauve toute la planche.",
+          "Réflexe d'expert ! La paille humide collée aux collets abrite les limaces à 2 cm du festin. Dégager le pied + piéger/ramasser pendant les 15 premiers jours sauve toute la planche.",
       },
       {
         label: "Tasser encore plus de paille humide contre les feuilles pour faire barrage",
@@ -84,7 +84,7 @@ const CASES = [
   },
   {
     id: "cueillette-laitue-couper",
-    title: "Situation 4 — Votre première belle laitue à couper (et vos épinards) sont prêts !",
+    title: "Situation 4 — Votre première belle laitue à couper et vos épinards sont prêts !",
     scene:
       "Il est 7 h 30, les feuilles sont bien fraîches et croquantes. Comment récolter pour manger de la salade plusieurs semaines sur le même rang ?",
     options: [

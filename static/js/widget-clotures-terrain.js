@@ -37,7 +37,7 @@ if (host) {
       baseJ: 1.0,
       postStep: 5.0,
       heights: "Vaches : 2 fils à 55 et 90 cm. Chevaux : 2 à 3 RUBANS LARGES 20–40 mm à 60 / 105 / 135 cm (haute visibilité obligatoire !).",
-      conductor: "Ruban 20–40 mm cuivre-inox pour chevaux (jamais de fil fin coupant !) ; fil galva Ø 2,2 mm pour bovins.",
+      conductor: "Ruban 20–40 mm cuivre-inox pour chevaux (jamais de fil fin coupant !) ; fil galvanisé Ø 2,2 mm pour bovins.",
       tip: "Piquets d'angle en robinier ou châtaignier écorcé (enterrés 80–90 cm) bloqués en portique H-brace + panneaux jaunes bord de chemin.",
     },
     porcs_sangliers: {
@@ -131,7 +131,7 @@ if (host) {
           <p style="margin:0 0 0.45rem 0;"><strong>Hauteurs de fils / grillage :</strong> ${escapeHtml(r.a.heights)}</p>
           <p style="margin:0 0 0.45rem 0;"><strong>Conducteur conseillé :</strong> ${escapeHtml(r.a.conductor)}</p>
           <p style="margin:0 0 0.45rem 0;"><strong>Conseil terrain :</strong> ${escapeHtml(r.a.tip)}</p>
-          <p style="margin:0;font-size:0.9rem;"><strong>Obligation légale bord de chemin public :</strong> prévoir ~${r.signs} panneaux jaunes « Clôture électrique » (tous les 50–100 m) et 0 % fil barbelé électrifié.</p>
+          <p style="margin:0;font-size:0.9rem;"><strong>Obligation légale bord de chemin public :</strong> prévoir ~${r.signs} panneaux jaunes « Clôture électrique » (tous les 50–100 m) et aucun fil barbelé électrifié.</p>
         </div>
       `;
     }
@@ -141,7 +141,7 @@ if (host) {
     <div class="lab-header">
       <div>
         <p class="lab-kicker">Clôtures &amp; aménagement • Chapitre 24.5</p>
-        <h3>Dimensionneur de clôture mécanique &amp; électrique (Joules, terre &amp; piquets)</h3>
+        <h3>Dimensionneur de clôture mécanique &amp; électrique (joules, terre &amp; piquets)</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>
     </div>

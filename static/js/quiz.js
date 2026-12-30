@@ -355,7 +355,7 @@ function mountQuiz() {
         let actionRowHtml = "";
         if (!alreadyRead) {
           const ctaLabel = nextIsChapter
-            ? "✓ Marquer comme lu & chapitre suivant →"
+            ? "✓ Marquer comme lu et passer au chapitre suivant →"
             : "✓ Marquer ce chapitre comme lu";
           actionRowHtml = `<div class="quiz-next-row"><button type="button" class="btn btn-primary btn-sm" id="quiz-mark-next-btn">${escapeHtml(
             ctaLabel
@@ -371,7 +371,7 @@ function mountQuiz() {
         summaryEl.innerHTML =
           (perfect
             ? `<strong>Score parfait : ${score} / ${total} !</strong> Toutes les notions clés de ce chapitre sont acquises.`
-            : `<strong>Résultat : ${score} / ${total}.</strong> Relisez les explications ci-dessus — les questions à consolider sont enregistrées dans votre <a href="/carnet">Carnet de bord</a>.`) +
+            : `<strong>Résultat : ${score} / ${total}.</strong> Relisez les explications ci-dessus — les questions à consolider sont enregistrées dans votre <a href="/carnet">carnet de bord</a>.`) +
           actionRowHtml;
 
         const markNextBtn = summaryEl.querySelector("#quiz-mark-next-btn");

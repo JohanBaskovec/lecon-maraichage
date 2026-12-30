@@ -25,7 +25,7 @@ if (host) {
       tip: "Plus lourd mouillé (~0,95–1,05 kg/L) : privilégiez 20 % de perlite sur balcon suspendu.",
     },
     terre: {
-      label: "Terre de jardin majoritaire (déconseillé sur balcon !)",
+      label: "Terre de jardin majoritaire (déconseillée sur balcon !)",
       wetKgPerL: 1.55,
       tip: "Danger de surcharge (1,5–1,6 kg/L mouillée) et d'asphyxie racinaire en bac fermé !",
     },
@@ -113,15 +113,15 @@ if (host) {
             <small>Surface au sol : ${r.areaM2.toFixed(2).replace(".", ",")} m²</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Charge au m² (Eurocode 1 : 350 max total)</span>
+            <span class="calc-kpi-label">Charge au m² (Eurocode 1 : 350 maximum au total)</span>
             <strong class="calc-kpi-val ${r.status === "danger" ? "is-danger" : ""}">${r.loadKgM2} kg/m²</strong>
-            <small>${r.status === "ok" ? "Sécurité balcon OK" : r.status === "warn" ? "Contre mur porteur" : "Surcharge !"}</small>
+            <small>${r.status === "ok" ? "Sécurité balcon conforme" : r.status === "warn" ? "Contre mur porteur" : "Surcharge !"}</small>
           </div>
         </div>
 
         <div class="lab-feedback ${r.status === "ok" ? "is-ok" : "is-warn"}" role="status">
           <strong>Sécurité &amp; drainage :</strong> ${escapeHtml(r.statusMsg)}<br />
-          <strong>Recette allégée 50/30/20 pour ce bac :</strong> ${r.terreauL} L terreau fibreux bio + ${r.compostL} L compost mûr <em>(ou max 15–20 % lombricompost)</em> + ${r.perliteL} L perlite légère.<br />
+          <strong>Recette allégée 50/30/20 pour ce bac :</strong> ${r.terreauL} L de terreau fibreux bio + ${r.compostL} L de compost mûr <em>(ou 15–20 % maximum de lombricompost)</em> + ${r.perliteL} L de perlite légère.<br />
           <strong>Irrigation autonome conseillée :</strong> ${escapeHtml(r.ollaSize)} + 3 cm de paillage fin.
         </div>
 
@@ -170,9 +170,9 @@ if (host) {
         <label class="lab-field">
           <span>Exposition du balcon / terrasse</span>
           <select class="season-select" data-s="exposure">
-            <option value="sud" ${state.exposure === "sud" ? "selected" : ""}>Sud / Sud-Ouest (&gt; 6 h soleil)</option>
-            <option value="est_ouest" ${state.exposure === "est_ouest" ? "selected" : ""}>Est / Ouest (3 à 5 h soleil)</option>
-            <option value="nord" ${state.exposure === "nord" ? "selected" : ""}>Nord / Cour ombragée (&lt; 3 h soleil)</option>
+            <option value="sud" ${state.exposure === "sud" ? "selected" : ""}>Sud / Sud-Ouest (&gt; 6 h de soleil)</option>
+            <option value="est_ouest" ${state.exposure === "est_ouest" ? "selected" : ""}>Est / Ouest (3 à 5 h de soleil)</option>
+            <option value="nord" ${state.exposure === "nord" ? "selected" : ""}>Nord / Cour ombragée (&lt; 3 h de soleil)</option>
           </select>
         </label>
         <label class="lab-field">

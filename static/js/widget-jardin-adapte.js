@@ -122,7 +122,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Dimensions optimales du bac</span>
             <strong class="calc-kpi-val">${state.lengthCm} × ${widthCm} cm</strong>
-            <small>Hauteur : ${escapeHtml(p.height.split("·")[0].trim())} · Prof. terre : ${p.depthCm} cm</small>
+            <small>Hauteur : ${escapeHtml(p.height.split("·")[0].trim())} · Profondeur de terre : ${p.depthCm} cm</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Volume de substrat allégé</span>
@@ -132,7 +132,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Poids total arrosé estimé</span>
             <strong class="calc-kpi-val ${heavyTerrace ? "is-danger" : ""}">≈ ${wetWeightKg} kg</strong>
-            <small>≈ ${loadKgM2} kg/m² au sol ${heavyTerrace ? "(⚠ vérifier dalle balcon !)" : "(ok en pleine terre/terrasse standard)"}</small>
+            <small>≈ ${loadKgM2} kg/m² au sol ${heavyTerrace ? "(⚠ vérifier dalle balcon !)" : "(adapté en pleine terre / terrasse standard)"}</small>
           </div>
         </div>
 
@@ -146,7 +146,7 @@ if (host) {
         </div>
 
         <div class="lab-subpanel" style="margin-top:0.85rem;">
-          <h4>Check-list sécurité &amp; confort inclusif : ${state.checked.size} / ${SAFETY.length}</h4>
+          <h4>Liste de contrôle sécurité &amp; confort inclusif : ${state.checked.size} / ${SAFETY.length}</h4>
           <div style="display:grid;gap:0.45rem;margin-top:0.45rem;">
             ${SAFETY.map(
               (s) => `
@@ -159,7 +159,7 @@ if (host) {
           <p style="margin:0.55rem 0 0 0;font-size:0.88rem;color:var(--muted);">
             ${
               allSafe
-                ? "✓ Configuration validée : votre potager allie accessibilité, sécurité toxique (Centre Antipoison 01 45 42 59 59) et plaisir durable !"
+                ? "✓ Configuration validée : votre potager allie accessibilité, sécurité toxique (centre antipoison 01 45 42 59 59) et plaisir durable !"
                 : "⚠ Cochez les 4 vérifications — notamment l'inventaire des plantes toxiques (laurier-rose, if, ricin, datura, muguet, digitale) et la portance si terrasse."
             }
           </p>

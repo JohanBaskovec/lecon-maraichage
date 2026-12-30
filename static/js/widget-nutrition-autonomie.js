@@ -29,7 +29,7 @@ if (host) {
 
   const RESERVES = [
     { id: "vitc", label: "Choucroute crue, choux kale/hiver, cynorrhodons ou graines germées quotidiens" },
-    { id: "uv_mush", label: "Poissons gras d'hiver OU champignons séchés après exposition UV solaire (vit. D)" },
+    { id: "uv_mush", label: "Poissons gras d'hiver OU champignons séchés après exposition UV solaire (vitamine D)" },
     { id: "iode", label: "Sel marin iodé (ou algues alimentaires dosées hors excès de kombu)" },
     { id: "omega3", label: "Graines de lin moulues, huile de cameline froide ou noix chaque jour" },
     { id: "levain", label: "Pain au levain long (12–18 h) & trempage/ébullition franche ≥ 10 min des haricots" },
@@ -70,7 +70,7 @@ if (host) {
         status: has("vitc") ? "ok" : "danger",
         msg: has("vitc")
           ? "Couverte par sources vivantes hivernales (choucroute crue, kale, cynorrhodons, germes)."
-          : "Risque de déficit hivernal : les pommes de terre perdent 50–70 % de vit. C avant mars ! Lancez bocaux de graines germées + choucroute crue.",
+          : "Risque de déficit hivernal : les pommes de terre perdent 50–70 % de vitamine C avant mars ! Lancez des bocaux de graines germées + choucroute crue.",
       },
       {
         name: "Vitamine B₁₂ (4 µg/j)",
@@ -96,7 +96,7 @@ if (host) {
         status: has("omega3") ? "ok" : "warn",
         msg: has("omega3")
           ? "Ratio ω6/ω3 protégé (lin fraîchement moulu, cameline froide, noix)."
-          : "Ajoutez 1 c. à s./j de lin moulu ou d'huile de cameline froide + noix pour éviter l'excès inflammatoire d'oméga-6.",
+          : "Ajoutez 1 cuillère à soupe par jour de lin moulu ou d'huile de cameline froide + noix pour éviter l'excès inflammatoire d'oméga-6.",
       },
       {
         name: "Fer & Calcium (biodisponibilité)",
@@ -107,7 +107,7 @@ if (host) {
             ? "danger"
             : "warn",
         msg: state.teaWithMeals
-          ? "ALERTE : thé/café pris au repas réduisent de 50–70 % l'absorption du fer ! Espacez de 1 h 30–2 h et associez vitamine C + levain long."
+          ? "ALERTE : le thé et le café pris au repas réduisent de 50–70 % l'absorption du fer ! Espacez de 1 h 30–2 h et associez vitamine C + levain long."
           : has("calcium") && has("levain")
           ? "Excellente biodisponibilité : phytates dégradés au levain long + calcium assimilable (choux, laitages ou nixtamal)."
           : "Activez le levain long (dégrade 60–90 % de l'acide phytique), associez vitamine C au fer végétal et sécurisez le calcium (choux/laitages/nixtamal).",
@@ -161,12 +161,12 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Alertes critiques</span>
           <strong class="calc-kpi-val ${a.dangerCount > 0 ? "is-danger" : ""}">${a.dangerCount}</strong>
-          <small>${a.dangerCount === 0 ? "Aucun angle mort majeur" : "Points à corriger avant l'hiver"}</small>
+          <small>${a.dangerCount === 0 ? "Aucun angle mort majeur" : a.dangerCount === 1 ? "1 point à corriger avant l'hiver" : "Points à corriger avant l'hiver"}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Sécurité lectines</span>
           <strong class="calc-kpi-val">100 °C · ≥ 10 min</strong>
-          <small>Jamais haricots crus en mijoteuse 80 °C !</small>
+          <small>Jamais de haricots crus en mijoteuse à 80 °C !</small>
         </div>
       </div>
 
@@ -206,14 +206,14 @@ if (host) {
 
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
-          <span class="calc-kpi-label">${isLime ? "Chaux éteinte alimentaire Ca(OH)₂" : "Cendre blanche feuillus tamisée"}</span>
+          <span class="calc-kpi-label">${isLime ? "Chaux éteinte alimentaire Ca(OH)₂" : "Cendre blanche de feuillus tamisée"}</span>
           <strong class="calc-kpi-val">${agentG} g</strong>
-          <small>${isLime ? "Additif E526 / cal (JAMAIS chaux NHL !)" : "Bois 100 % non traité uniquement"}</small>
+          <small>${isLime ? "Additif E526 / cal (JAMAIS de chaux NHL !)" : "Bois 100 % non traité uniquement"}</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Eau de cuisson (ratio 3:1)</span>
           <strong class="calc-kpi-val">${waterL.toFixed(1).replace(".", ",")} L</strong>
-          <small>Marmite inox ou émail (JAMAIS aluminium !)</small>
+          <small>Marmite inox ou émail (JAMAIS d'aluminium !)</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Pâte masa fraîche estimée</span>
@@ -225,7 +225,7 @@ if (host) {
       <div class="lab-diagnosis is-ok" style="margin-top:0.85rem;" aria-live="polite">
         <p style="margin:0 0 0.45rem 0;"><strong>Protocole exact :</strong> dissolvez ${agentG} g ${isLime ? "de Ca(OH)₂ alimentaire" : "de cendre fine tamisée"} dans ${waterL.toFixed(1).replace(".", ",")} L d'eau (inox), ajoutez ${state.cornKg.toFixed(1).replace(".", ",")} kg de maïs sec entier, puis maintenez un <strong>frémissement doux (${isLime ? "35–50 min" : "45–65 min"})</strong> jusqu'à ce que la peau glisse entre deux doigts.</p>
         <p style="margin:0 0 0.45rem 0;"><strong>Repos &amp; rinçage :</strong> laissez tremper <strong>10 à 14 h</strong> hors du feu dans le bain (<em>nejayote</em>), puis frottez sous 2–3 eaux fraîches pour enlever 80–90 % du péricarpe.</p>
-        <p style="margin:0;"><strong>Bénéfices biochimiques :</strong> libération complète de la <strong>niacine (vit. B₃ anti-pellagre)</strong>, calcium <strong>${escapeHtml(caGain)}</strong> et réduction de <strong>70 à 90 % des mycotoxines</strong> !</p>
+        <p style="margin:0;"><strong>Bénéfices biochimiques :</strong> libération complète de la <strong>niacine (vitamine B₃ contre la pellagre)</strong>, calcium <strong>${escapeHtml(caGain)}</strong> et réduction de <strong>70 à 90 % des mycotoxines</strong> !</p>
       </div>
     `;
   }
@@ -241,8 +241,8 @@ if (host) {
       </div>
 
       <div class="choice-pills" style="margin-bottom:0.95rem;">
-        <button type="button" class="pill-btn ${state.tab === "audit" ? "is-active" : ""}" data-tab="audit">1. Audit 6 micronutriments d'hiver</button>
-        <button type="button" class="pill-btn ${state.tab === "nixtamal" ? "is-active" : ""}" data-tab="nixtamal">2. Calculateur nixtamalisation (Ca(OH)₂ / cendre)</button>
+        <button type="button" class="pill-btn ${state.tab === "audit" ? "is-active" : ""}" data-tab="audit">1. Audit des 6 micronutriments d'hiver</button>
+        <button type="button" class="pill-btn ${state.tab === "nixtamal" ? "is-active" : ""}" data-tab="nixtamal">2. Calculateur de nixtamalisation (Ca(OH)₂ / cendre)</button>
       </div>
 
       ${state.tab === "audit" ? renderAudit() : renderNixtamal()}

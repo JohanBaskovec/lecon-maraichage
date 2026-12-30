@@ -28,10 +28,10 @@ const CASES = [
       "Vous venez de déterrer de superbes patates douces orangées avant la première gelée. Comment les garder jusqu'en avril ?",
     options: [
       {
-        label: "Pratiquer un curing de 7–10 jours au chaud humide (25–28 °C) pour cicatriser la peau et sucrer la chair, puis stocker à 13–15 °C dans un local tempéré pas trop sec (80–90 % HR, jamais au frigo !)",
+        label: "Pratiquer un affinage (curing) de 7–10 jours au chaud humide (25–28 °C) pour cicatriser la peau et sucrer la chair, puis stocker à 13–15 °C dans un local tempéré pas trop sec (80–90 % HR, jamais au réfrigérateur !)",
         ok: true,
         feedback:
-          "Geste d'expert ! Sans curing et sous 10 °C, la patate douce pourrit et durcit au cœur ; bien affinée à 14 °C, elle se conserve 6 à 8 mois et devient confite !",
+          "Geste d'expert ! Sans affinage (curing) et sous 10 °C, la patate douce pourrit et durcit au cœur ; bien affinée à 14 °C, elle se conserve 6 à 8 mois et devient confite !",
       },
       {
         label: "Les laver à grande eau froide et les ranger immédiatement au réfrigérateur à 4 °C",
@@ -117,5 +117,5 @@ mountCaseQuizWidget({
   passMessage: (score, total) =>
     `${score}/${total} : votre bordure de légumes perpétuels et insolites est prête pour une décennie de récoltes !`,
   failMessage: (score, total, min) =>
-    `${score}/${total} — visez ${min}/${total} en révisant le repos des asperges en An 1–2, le curing de la patate douce et la différence topinambour vs yacon.`,
+    `${score}/${total} — visez ${min}/${total} en révisant le repos des asperges en An 1–2, l'affinage (curing) de la patate douce et la différence entre topinambour et yacon.`,
 });

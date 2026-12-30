@@ -8,7 +8,7 @@ if (host) {
       id: "potager",
       label: "Potager / verger",
       items: [
-        "Compresses stériles 10×10 cm (×20) + bande extensible + sparadrap tissé",
+        "Compresses stériles 10 × 10 cm (×20) + bande extensible + sparadrap tissé",
         "Antiseptique aqueux incolore (chlorhexidine) + dosettes de sérum physiologique",
         "2 crochets tire-tiques (petit + grand) + pince à écharde fine inox + ciseaux bouts ronds",
         "Gants nitrile + couverture de survie + fiche adresse / GPS / 15-18-112-114",
@@ -27,7 +27,7 @@ if (host) {
       id: "savonnerie",
       label: "Savonnerie (NaOH) / chaux vive",
       items: [
-        "Flacon lave-œil 500 ml (ou accès robinet eau courante en < 3 secondes, rinçage ≥ 20–30 min !)",
+        "Flacon lave-œil 500 mL (ou accès robinet d'eau courante en < 3 secondes, rinçage ≥ 20–30 min !)",
         "Fiche de sécurité du produit + rappel visible « ZÉRO VINAIGRE sur brûlure NaOH ! »",
         "Lunettes-masque étanches + gants nitrile/néoprène longs dédiés (prévention avant accident)",
       ],
@@ -45,9 +45,9 @@ if (host) {
       id: "chantier",
       label: "Chantier bricolage / électricité",
       items: [
-        "10 dosettes sérum physiologique supplémentaires (poussières bois/pierre/chaux dans l'œil)",
+        "10 dosettes de sérum physiologique supplémentaires (poussières bois/pierre/chaux dans l'œil)",
         "Bandelettes de suture adhésives (Steri-Strip) pour petites coupures franches propres",
-        "Extincteur adapté à l'atelier + numéro Centre Antipoison affiché près du téléphone",
+        "Extincteur adapté à l'atelier + numéro du Centre antipoison affiché près du téléphone",
       ],
     },
   ];
@@ -57,7 +57,7 @@ if (host) {
       q: "1. Hémorragie forte sur un avant-bras (sans objet planté) :",
       options: [
         { label: "Compression manuelle directe FORTE + allonger + 15/18", ok: true },
-        { label: "Garrot ficelle fine d'emblée puis relâcher toutes les 5 min", ok: false },
+        { label: "Garrot en ficelle fine d'emblée puis relâcher toutes les 5 min", ok: false },
       ],
       tip: "La compression manuelle directe forte (victime allongée !) est toujours le premier geste ; le garrot large homologué ne sert qu'en cas d'échec et ne se desserre jamais.",
     },
@@ -73,14 +73,14 @@ if (host) {
       q: "3. Projection de soude caustique (NaOH) sur la peau ou l'œil :",
       options: [
         { label: "Verser du vinaigre pour neutraliser la soude", ok: false },
-        { label: "Rinçage eau courante ≥ 20–30 min (œil vers l'extérieur) + 15/112", ok: true },
+        { label: "Rinçage à l'eau courante ≥ 20–30 min (œil vers l'extérieur) + 15/112", ok: true },
       ],
       tip: "JAMAIS de vinaigre sur NaOH : la réaction exothermique brûle thermiquement la peau déjà lésée ! Eau abondante prolongée uniquement.",
     },
     {
       q: "4. Doigt sectionné proprement à la scie :",
       options: [
-        { label: "Comprimer le moignon ; doigt en compresse + sac étanche posé SUR sac de glace", ok: true },
+        { label: "Comprimer le moignon ; doigt dans une compresse + sac étanche posé SUR sac de glace", ok: true },
         { label: "Plonger le doigt directement au milieu des glaçons", ok: false },
       ],
       tip: "Le contact direct avec la glace gèle les cellules et empêche la réimplantation chirurgicale.",
@@ -88,7 +88,7 @@ if (host) {
     {
       q: "5. Collègue confus, peau brûlante et sèche (> 40 °C) sous une serre en été :",
       options: [
-        { label: "Le faire boire 1 L d'eau glacée de force puis le laisser se reposer seul", ok: false },
+        { label: "Lui faire boire 1 L d'eau glacée de force puis le laisser se reposer seul", ok: false },
         { label: "Coup de chaleur (urgence vitale) : 15/112, ombre, déshabiller, mouiller + ventiler", ok: true },
       ],
       tip: "On ne fait jamais boire une personne confuse (fausse route !) : priorité absolue au refroidissement externe par évaporation + appel 15/112.",

@@ -89,7 +89,7 @@ prompt = "Replacez dans l'ordre logique ces 4 étapes d'adaptation progressive d
 steps = [
   "Identifier son analogue climatique (+2 à +4 °C), sécuriser le paillage clair épais et supprimer les micro-gîtes d'eau stagnante",
   "Planter en priorité la haie brise-vent perméable et les arbres fruitiers d'avenir (règle des 3 tiers, porte-greffes vigoureux profonds)",
-  "Augmenter le stockage intersaisonnier d'eau de pluie (cuves moustiquairées et noues) et basculer vers un calendrier potager à deux saisons (printemps tôt + automne-hiver)",
+  "Augmenter le stockage intersaisonnier d'eau de pluie (cuves munies de moustiquaires et noues) et basculer vers un calendrier potager à deux saisons (printemps tôt + automne-hiver)",
   "Installer des filets calibrés (ombrage 35 % et maille fine 0,8–1 mm) et sélectionner ses semences les plus sobres en réseau local"
 ]
 explanation = "On commence par diagnostiquer son analogue et couvrir le sol, on plante vite les ligneux (qui mettent des années à pousser), on structure la réserve d'eau et le calendrier à deux saisons, puis on affine la protection par filets et la sélection locale."

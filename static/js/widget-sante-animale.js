@@ -14,7 +14,7 @@ if (host) {
           warn: true,
           steps: [
             "Confirmation nocturne : frottez une feuille de papier blanc sous les perchoirs 1 h après la nuit tombée — traînées rouge-brun = poux rouges.",
-            "Assainissement : vider/brûler la litière, passer eau bouillante ou chalumeau sécurisé dans les fentes du bois, puis saupoudrer de la terre de diatomée amorphe alimentaire (avec masque P2 !) dans les recoins et offrir un bain de poussière sec (cendre tamisée + terre fine).",
+            "Assainissement : vider/brûler la litière, passer de l'eau bouillante ou un chalumeau sécurisé dans les fentes du bois, puis saupoudrer de la terre de diatomée amorphe alimentaire (avec masque P2 !) dans les recoins et offrir un bain de poussière sec (cendre tamisée + terre fine).",
             "Vérifier l'état des poules très pâles (anémie sévère = avis vétérinaire).",
           ],
         },
@@ -32,7 +32,7 @@ if (host) {
         coccidiose: {
           label: "Jeunes volailles en boule, plumes ébouriffées, fientes diarrhéiques ou sanglantes",
           cause: "Suspicion de coccidiose (protozoaires Eimeria favorisés par la litière humide)",
-          urgency: "Vétérinaire rapide (risque mortalité jeunes sujets)",
+          urgency: "Vétérinaire rapide (risque de mortalité des jeunes sujets)",
           warn: true,
           steps: [
             "Isoler les sujets atteints au chaud et au sec, eau propre accessible en permanence.",
@@ -73,7 +73,7 @@ if (host) {
           urgency: "Coproscopie + vermifugation ciblée vétérinaire",
           warn: true,
           steps: [
-            "Réalisez une coproscopie (analyse des crottes chez le vétérinaire) pour identifier précisément le parasite (strongles vs douve vs coccidies).",
+            "Réalisez une coproscopie (analyse des crottes chez le vétérinaire) pour identifier précisément le parasite (strongles, douve ou coccidies).",
             "Vermifugez uniquement sur prescription et dose exacte au poids (éviter le sous-dosage créant des résistances et éviter l'ivermectine en période active des bousiers si une alternative existe).",
             "Prévention : pâturage tournant dynamique avec temps de repos suffisant (40–60 jours) et hauteur d'herbe > 6–8 cm.",
           ],
@@ -101,7 +101,7 @@ if (host) {
           warn: true,
           steps: [
             "Dès le retrait des hausses (fin juillet – août), appliquer un traitement bio disposant d'une AMM (lanières/plaquettes à base de thymol ou d'acide formique en respectant strictement la plage de température indiquée sur la notice !).",
-            "Règle absolue : ne jamais traiter avec des hausses à miel en place (risque résidus).",
+            "Règle absolue : ne jamais traiter avec des hausses à miel en place (risque de résidus).",
             "Recompter les chutes sur lange graissé après traitement et prévoir le contrôle hivernal.",
           ],
         },
@@ -111,7 +111,7 @@ if (host) {
           urgency: "Protocole ciblé strictement HORS COUVAIN",
           warn: false,
           steps: [
-            "L'acide oxalique (dégouttement sirop tiède ou sublimation avec masque FFP3 + lunettes) ne tue PAS les varroas protégés sous les opercules de couvain : il doit impérativement être appliqué en période HORS COUVAIN (ou après encagement de reine).",
+            "L'acide oxalique (dégouttement de sirop tiède ou sublimation avec masque FFP3 + lunettes) ne tue PAS les varroas protégés sous les opercules de couvain : il doit impérativement être appliqué en période HORS COUVAIN (ou après encagement de reine).",
             "Ne faire qu'une seule application en dégouttement par hiver (une répétition brûle/affaiblit les abeilles).",
             "Utiliser uniquement un médicament vétérinaire avec AMM apicole inscrit au registre d'élevage.",
           ],
@@ -123,11 +123,11 @@ if (host) {
       symptoms: {
         ballonnement: {
           label: "Lapereau prostré, ventre gonflé, diarrhée liquide, arrêt d'alimentation",
-          cause: "Entéropathie / coccidiose digestive (excès herbe mouillée, pain ou changement brusque)",
+          cause: "Entéropathie / coccidiose digestive (excès d'herbe mouillée, pain ou changement brusque)",
           urgency: "Vétérinaire urgent (déshydratation mortelle rapide)",
           warn: true,
           steps: [
-            "Mettre immédiatement au régime strict foin sec de très bonne qualité + eau propre (zéro verdure fraîche, zéro pain, zéro fruit).",
+            "Mettre immédiatement au régime strict de foin sec de très bonne qualité + eau propre (zéro verdure fraîche, zéro pain, zéro fruit).",
             "Consulter rapidement un vétérinaire (anticoccidien / réhydratation).",
             "Prévention : foin sec à volonté 24 h/24, faner l'herbe fraîche 24 h avant distribution, hygiène stricte des clapiers.",
           ],

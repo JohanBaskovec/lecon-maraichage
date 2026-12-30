@@ -8,7 +8,7 @@ image = "jardin-sec-mediterraneen.webp"
 prompt = "Pourquoi un paillis clair (paille dorée, foin blond) sur 12–15 cm surpasse-t-il largement une toile plastique noire ou un compost noir nu en plein été caniculaire ?"
 options = [
   "Parce qu'une toile noire empêche toute infiltration de pluie et bloque les échanges gazeux du sol.",
-  "Son albédo élevé réfléchit le soleil et garde le sol 8 à 12 °C plus frais qu'une surface sombre.",
+  "Parce que son albédo élevé réfléchit le soleil et garde le sol 8 à 12 °C plus frais qu'une surface sombre.",
   "Parce que le compost noir immobilise l'azote en surface et bloque l'absorption racinaire de l'eau.",
   "Parce que les paillis végétaux clairs captent l'humidité nocturne et la restituent aux racines."
 ]
@@ -36,7 +36,7 @@ prompt = "Quelle est la condition indispensable pour réussir des tomates ou des
 options = [
   "Un sol sableux très filtrant pour forcer les racines à descendre dès la plantation.",
   "Maintenir de légers arrosages quotidiens de surface pendant tout juin avant d'arrêter en juillet.",
-  "Sol profond (≥ 60 cm) rechargé l'hiver, sevrage progressif et rupture de capillarité en surface.",
+  "Un sol profond (≥ 60 cm) rechargé l'hiver, un sevrage progressif et une rupture de capillarité en surface.",
   "Planter très densément sous ombrière permanente afin de réduire la transpiration foliaire estivale."
 ]
 correct_index = 2

@@ -34,7 +34,7 @@ kind = "choice"
 prompt = "Pourquoi le millepertuis perforé (Hypericum perforatum) pris par voie interne représente-t-il un danger pharmacologique majeur pour les personnes sous traitement médical ?"
 options = [
   "Il provoque uniquement une légère somnolence sans aucune interaction médicamenteuse",
-  "C'est un puissant inducteur enzymatique hépatique (CYP450) capable d'accélérer l'élimination et d'annuler l'efficacité de médicaments vitaux : pilule contraceptive, anticoagulants oraux, antirejets de greffe, antirétroviraux…",
+  "C'est un puissant inducteur enzymatique hépatique (CYP450) capable d'accélérer l'élimination et d'annuler l'efficacité de médicaments vitaux : pilule contraceptive, anticoagulants oraux, traitements antirejet de greffe, antirétroviraux…",
   "Il contient de la caféine à haute dose interdite en France",
   "Il transforme le vinaigre de cidre en acide chlorhydrique dans l'estomac"
 ]
@@ -47,7 +47,7 @@ kind = "choice"
 prompt = "Quelle règle stricte de sécurité s'applique à la consoude officinale (Symphytum officinale) et à la bourrache (Borago officinalis) en raison de leurs alcaloïdes pyrrolizidiniques (AP) ?"
 options = [
   "Les consommer chaque matin en tisane prolongée pour renforcer le foie",
-  "Usage STRICTEMENT EXTERNE (cataplasme/macérât court) sur peau INTACTE uniquement — jamais en tisane, jamais en teinture interne ni sur plaie ouverte, à cause de leur hépatotoxicité et cancérogénicité !",
+  "Usage STRICTEMENT EXTERNE (cataplasme/macérat court) sur peau INTACTE uniquement — jamais en tisane, jamais en teinture interne ni sur plaie ouverte, à cause de leur hépatotoxicité et cancérogénicité",
   "Les réserver exclusivement aux femmes enceintes et aux nourrissons",
   "Les faire bouillir 5 minutes suffit à rendre les alcaloïdes totalement inoffensifs par voie interne"
 ]
@@ -80,7 +80,7 @@ id = "cueil7-q7"
 kind = "boolean"
 prompt = "Vrai ou Faux : Mélanger de l'eau de Javel (NaClO) avec du vinaigre blanc, de l'acide citrique ou un détartrant WC acide provoque un dégagement immédiat de dichlore gazeux (Cl₂), potentiellement mortel par œdème pulmonaire."
 answer = true
-explanation = "Vrai ! NaClO + acide libère instantanément du dichlore (Cl₂), gaz jaune-vert suffocant et corrosif pour les poumons. Ne mélangez JAMAIS la Javel avec aucun acide (ni ammoniaque, ni eau chaude) — ou remplacez-la par le percarbonate de sodium sans chlore !"
+explanation = "Vrai ! NaClO + acide libère instantanément du dichlore (Cl₂), gaz jaune-vert suffocant et corrosif pour les poumons. Ne mélangez JAMAIS la Javel avec un acide (ni ammoniaque, ni eau chaude) — ou remplacez-la par le percarbonate de sodium sans chlore !"
 
 [[questions]]
 id = "cueil7-q8"

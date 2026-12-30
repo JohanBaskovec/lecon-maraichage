@@ -49,7 +49,7 @@ if (host) {
       alerts.push(`Résistance thermique R = ${R.toFixed(2).replace(".", ",")} m²·K/W : conforme au repère RE2020 ${t.label.toLowerCase()} (≥ ${t.rMin.toFixed(1).replace(".", ",")}).`);
     } else {
       const needCm = Math.ceil(t.rMin * m.lambda * 100);
-      alerts.push(`Isolation insuffisante pour un(e) ${t.label.toLowerCase()} (cible ≥ ${t.rMin.toFixed(1).replace(".", ",")} m²·K/W) : il faudrait ~${needCm} cm de ce matériau ou un complément isolant.`);
+      alerts.push(`Isolation insuffisante pour ${state.target === "combles" ? "une toiture / des combles" : `un ${t.label.toLowerCase()}`} (cible ≥ ${t.rMin.toFixed(1).replace(".", ",")} m²·K/W) : il faudrait ~${needCm} cm de ce matériau ou un complément isolant.`);
     }
     if (state.target !== "sol") {
       if (dephasageH >= 10) {
@@ -79,7 +79,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Résistance thermique (R = e / λ)</span>
             <strong class="calc-kpi-val">${r.R.toFixed(2).replace(".", ",")} m²·K/W</strong>
-            <small>U_paroi ≈ ${r.U.toFixed(2).replace(".", ",")} W/(m²·K)</small>
+            <small>U<sub>paroi</sub> ≈ ${r.U.toFixed(2).replace(".", ",")} W/(m²·K)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Déphasage estival</span>
@@ -127,7 +127,7 @@ if (host) {
       <label class="lab-field">
         <span>Matériau principal</span>
         <select class="season-select" data-s="mat">
-          ${Object.entries(MATERIALS).map(([k, v]) => `<option value="${k}" ${state.mat === k ? "selected" : ""}>${escapeHtml(v.label)} (λ=${v.lambda.toString().replace(".", ",")})</option>`).join("")}
+          ${Object.entries(MATERIALS).map(([k, v]) => `<option value="${k}" ${state.mat === k ? "selected" : ""}>${escapeHtml(v.label)} (λ = ${v.lambda.toString().replace(".", ",")})</option>`).join("")}
         </select>
       </label>
       <label class="lab-field">

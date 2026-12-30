@@ -11,7 +11,7 @@ const CASES = [
         label: "Prendre les bûches de chêne/charme abattues il y a 2 semaines avec écorce intacte, percer, inoculer et sceller chaque trou à la cire fondue",
         ok: true,
         feedback:
-          "Choix parfait ! Bois feuillu sain, frais (2–4 semaines max) et écorce intacte garantissent une colonisation sans rivaux pendant 5 ans.",
+          "Choix parfait ! Bois feuillu sain, frais (2 à 4 semaines maximum) et écorce intacte garantissent une colonisation sans rivaux pendant 5 ans.",
       },
       {
         label: "Prendre le pin frais ou le vieux chêne abattu il y a 2 ans",

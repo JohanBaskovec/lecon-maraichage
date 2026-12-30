@@ -7,8 +7,8 @@ if (host) {
     abri_bois: {
       label: "Abri à bois ouvert",
       bracing: "Jambes de force diagonales à 45° (50–70 cm) sur chaque poteau dans les 2 axes X et Y.",
-      wood: "Poteaux douglas hors aubier / mélèze / chêne sur pieds galva ≥ 15 cm au-dessus du sol ; côtés ouverts pour ventiler les bûches.",
-      windNote: "Ancrage crucial contre le soulèvement au vent (plots béton 35×35×50 cm mini + liaison haute boulonnée).",
+      wood: "Poteaux douglas hors aubier / mélèze / chêne sur pieds galvanisés ≥ 15 cm au-dessus du sol ; côtés ouverts pour ventiler les bûches.",
+      windNote: "Ancrage crucial contre le soulèvement au vent (plots béton 35×35×50 cm minimum + liaison haute boulonnée).",
     },
     poulailler: {
       label: "Poulailler bois surélevé",
@@ -23,8 +23,8 @@ if (host) {
       windNote: "Prévoir ouvrants hauts (≥ 15–20 % de surface) et visserie 100 % inox A2/A4.",
     },
     carport: {
-      label: "Préau d'atelier / carport",
-      bracing: "Fort contreventement par jambes de force en chêne/douglas embrévées + chevillées ou boulonnées dans les 2 axes.",
+      label: "Préau d'atelier / abri voiture",
+      bracing: "Fort contreventement par jambes de force en chêne/douglas embrevées + chevillées ou boulonnées dans les 2 axes.",
       wood: "Poteaux 120×120 à 150×150 mm en douglas/chêne sur pieds de poteaux réglables lourds hors zone d'éclaboussure.",
       windNote: "Effet « aile d'avion » maximal : exige un calcul de charpente précis si portée > 4 m ou zone de neige lourde !",
     },
@@ -136,7 +136,7 @@ if (host) {
             <li><strong>Contreventement :</strong> ${escapeHtml(b.bracing)}</li>
             <li><strong>Durabilité bois &amp; hors sol :</strong> ${escapeHtml(b.wood)}</li>
             <li><strong>Couverture &amp; condensation :</strong> ${escapeHtml(c.tip)}</li>
-            <li><strong>Vent &amp; visserie :</strong> ${escapeHtml(b.windNote)} Vis de charpente structurelles (inox A2/A4 si chêne ou extérieur — zéro vis à placo !).</li>
+            <li><strong>Vent &amp; visserie :</strong> ${escapeHtml(b.windNote)} Vis de charpente structurelles (inox A2/A4 si chêne ou extérieur — zéro vis à plaques de plâtre !).</li>
           </ul>
         </div>
       `;
@@ -159,7 +159,7 @@ if (host) {
     <div class="lab-header">
       <div>
         <p class="lab-kicker">Menuiserie &amp; petite charpente • Chapitre 30.3</p>
-        <h3>Dimensionneur repère : portée sur chant, pente &amp; checklist anti-pourriture</h3>
+        <h3>Dimensionneur repère : portée sur chant, pente &amp; liste de contrôle anti-pourriture</h3>
       </div>
       <span class="lab-badge" data-badge aria-live="polite"></span>
     </div>

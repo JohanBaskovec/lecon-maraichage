@@ -31,7 +31,7 @@ if (host) {
         "Un ami vous tend un grand champignon au chapeau vert-olive pâle, à lames blanches et anneau en jupe. Il a coupé le pied proprement au couteau à 3 cm au-dessus de la mousse et affirme : « Regarde, les limaces l'ont grignoté et il sent bon, c'est forcément comestible ! »",
       options: [
         {
-          label: "Jeter immédiatement et rejeter l'argument : lames blanches + anneau + chapeau vert-olive évoquent l'Amanite phalloïde MORTELLE ! En coupant le pied, il a laissé la volve en sac dans la mousse, et les limaces mangent les amanites mortelles !",
+          label: "Jeter immédiatement et rejeter l'argument : lames blanches + anneau + chapeau vert-olive évoquent l'amanite phalloïde MORTELLE ! En coupant le pied, il a laissé la volve en sac dans la mousse, et les limaces mangent les amanites mortelles !",
           ok: true,
           feedback:
             "Vital ! On cueille TOUJOURS un champignon ENTIER avec sa base intacte pour dépister une volve cachée dans la mousse. Les limaces sont insensibles aux amatoxines, et l'amanite phalloïde a une odeur et un goût doux trompeurs !",
@@ -51,7 +51,7 @@ if (host) {
         "Vous récoltez de jeunes vesses-de-loup perlées blanches. En appliquant la règle de coupe verticale, la cinquième boule révèle à l'intérieur non pas une chair uniforme blanche, mais le dessin miniature d'un petit chapeau et d'un pied enveloppés dans une coque blanche.",
       options: [
         {
-          label: "REJETER IMMÉDIATEMENT et isoler : une silhouette de chapeau/pied dans un œuf blanc est une jeune Amanite en œuf (possiblement phalloïde ou vireuse, MORTELLE !). Seule une chair 100 % blanche uniforme est une jeune vesse-de-loup sûre.",
+          label: "REJETER IMMÉDIATEMENT et isoler : une silhouette de chapeau/pied dans un œuf blanc est une jeune amanite en œuf (possiblement phalloïde ou vireuse, MORTELLE !). Seule une chair 100 % blanche uniforme est une jeune vesse-de-loup sûre.",
           ok: true,
           feedback:
             "C'est exactement pourquoi la coupe verticale de CHAQUE vesse-de-loup est obligatoire ! Elle écarte à la fois les jeunes amanites mortelles en œuf et les sclérodermes toxiques à cœur violet-noir.",
@@ -71,7 +71,7 @@ if (host) {
         "Vous trouvez 2 kg de superbes cèpes de Bordeaux (tubes jaune-olive, réseau blanc fin sur le pied ventru, chair blanche ferme immuable). Vous n'avez pris qu'un sac plastique étanche dans votre sac à dos, et vous croisez aussi une belle poussée le long d'une route nationale très fréquentée.",
       options: [
         {
-          label: "Renoncer aux cèpes du bord de route (bio-accumulation de métaux lourds) et NE PAS fermer les autres dans un sac plastique : utiliser un contenant rigide aéré (panier osier/caisse) pour éviter la putréfaction bactérienne, puis photographier le panier avant cuisson.",
+          label: "Renoncer aux cèpes du bord de route (bioaccumulation de métaux lourds) et NE PAS fermer les autres dans un sac plastique : utiliser un contenant rigide aéré (panier osier/caisse) pour éviter la putréfaction bactérienne, puis photographier le panier avant cuisson.",
           ok: true,
           feedback:
             "Protocole 100 % exemplaire ! Le sac plastique fait macérer et pourrir même les meilleurs cèpes en quelques heures, et les champignons concentrent plomb, cadmium et polluants à moins de 50–100 m des routes.",
@@ -80,7 +80,7 @@ if (host) {
           label: "Tout ramasser dans le sac plastique bien noué pour garder l'humidité, y compris ceux du fossé routier qu'il suffira de bien laver sous l'eau.",
           ok: false,
           feedback:
-            "Triple erreur : le lavage ne retire pas les métaux lourds bio-accumulés dans la chair, tremper les cèpes les gorge d'eau, et le sac plastique fermé provoque des intoxications bactériennes sérieuses.",
+            "Triple erreur : le lavage ne retire pas les métaux lourds bioaccumulés dans la chair, tremper les cèpes les gorge d'eau, et le sac plastique fermé provoque des intoxications bactériennes sérieuses.",
         },
       ],
     },
@@ -91,7 +91,7 @@ if (host) {
         "Au printemps, un voisin vous offre des morilles fraîches bien identifiées (et en automne des bolets à pied rouge Neoboletus erythropus à chair bleuissant instantanément à la coupe). Vous envisagez de les émincer crus en carpaccio ou de les saisir 2 minutes à la poêle pour garder leur croquant.",
       options: [
         {
-          label: "INTERDIT CRUS OU MI-CUITS ! Morilles et bolets à pied rouge contiennent des hémolysines thermolabiles toxiques crus : une cuisson longue à cœur de 15 à 20 minutes (> 70–80 °C) est strictement obligatoire !",
+          label: "INTERDITS CRUS OU MI-CUITS ! Morilles et bolets à pied rouge contiennent des hémolysines thermolabiles toxiques crus : une cuisson longue à cœur de 15 à 20 minutes (> 70–80 °C) est strictement obligatoire !",
           ok: true,
           feedback:
             "Exact ! Ces excellents comestibles détruisent les globules rouges s'ils sont consommés crus ou insuffisamment cuits. Quinze à vingt minutes de cuisson complète à cœur rendent le plat parfaitement sûr.",
@@ -111,16 +111,16 @@ if (host) {
         "Un convive qui a mangé hier soir à 20 h une poêlée de petits champignons bruns ramassés sur une souche de bois mort (pris pour des pholiotes changeantes) est pris de vomissements et diarrhées violentes le lendemain matin à 7 h (11 heures après le repas).",
       options: [
         {
-          label: "URGENCE VITALE ABSOLUE : appeler immédiatement le 15 (SAMU) ou le Centre Antipoison avec l'heure du repas, la photo du panier et les épluchures — une latence > 6 h sur petits champignons bruns sur bois évoque la Galère marginée (amatoxines mortelles) !",
+          label: "URGENCE VITALE ABSOLUE : appeler immédiatement le 15 (SAMU) ou le centre antipoison avec l'heure du repas, la photo du panier et les épluchures — une latence > 6 h sur petits champignons bruns sur bois évoque la galère marginée (amatoxines mortelles) !",
           ok: true,
           feedback:
             "Réflexe qui sauve une vie ! Toute intoxication survenant plus de 6 heures après un repas de champignons fait craindre un syndrome phalloïdien (amanite phalloïde ou galère marginée sur bois mort) nécessitant une hospitalisation immédiate.",
         },
         {
-          label: "Lui donner un médicament anti-diarrhéique, une tisane et attendre demain pour voir si ça passe tout seul comme une petite gastro.",
+          label: "Lui donner un médicament antidiarrhéique, une tisane et attendre demain pour voir si ça passe tout seul comme une petite gastro-entérite.",
           ok: false,
           feedback:
-            "Erreur tragique ! Le syndrome phalloïdien connaît parfois une fausse accalmie trompeuse au 2ᵉ jour pendant que le foie se détruit silencieusement. Une latence > 6 h impose l'appel IMMÉDIAT au 15 / Centre Antipoison !",
+            "Erreur tragique ! Le syndrome phalloïdien connaît parfois une fausse accalmie trompeuse au 2ᵉ jour pendant que le foie se détruit silencieusement. Une latence > 6 h impose l'appel IMMÉDIAT au 15 ou au centre antipoison !",
         },
       ],
     },

@@ -34,7 +34,7 @@ kind = "choice"
 prompt = "Comment protéger efficacement un enclos à poules contre le renard qui mordille le fil fin et creuse sous les clôtures ?"
 options = [
   "Un grillage hexagonal fin à poules (0,7 mm) simplement posé au ras de l'herbe",
-  "Un grillage soudé rigide (fil ≥ 1,4–1,6 mm, maille ≤ 50 × 50 mm) haut d'1,80 m, enterré sur 40 cm OU rabattu au sol en retour en L de 50 cm vers l'extérieur (+ fil électrique bas dissuasif)",
+  "Un grillage soudé rigide (fil ≥ 1,4–1,6 mm, maille ≤ 50 × 50 mm) haut de 1,80 m, enterré sur 40 cm OU rabattu au sol en retour en L de 50 cm vers l'extérieur (+ fil électrique bas dissuasif)",
   "Une simple cordelette blanche tendue à 80 cm du sol",
   "Un fil barbelé relié à un électrificateur 12 V"
 ]

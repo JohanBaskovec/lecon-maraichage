@@ -40,7 +40,7 @@ if (host) {
       smokeC: 215,
       use: "Cuisson quotidienne, poêle & friture douce (acide oléique > 80 %)",
       storage: "9–12 mois · verre ambré, cave fraîche et sombre",
-      cakeUse: "Complément protéiné volaille (20–30 % prot.) ou engrais azoté",
+      cakeUse: "Complément protéiné volaille (20–30 % de protéines) ou engrais azoté",
       pressNote: "Attention aux oiseaux (mésanges, chardonnerets) à la maturité ! Protégez les capitules avec des sacs de tulle ou récoltez dès que le dos jaunit.",
       fragile: false,
     },
@@ -52,7 +52,7 @@ if (host) {
       cakeRatio: 0.67,
       smokeC: 190,
       use: "Assaisonnement à froid (bon ratio oméga-6/oméga-3) ; éviter friture vive",
-      storage: "6–8 mois · verre ambré au frais (frigo conseillé après ouverture)",
+      storage: "6–8 mois · verre ambré au frais (réfrigérateur conseillé après ouverture)",
       cakeUse: "Alimentation animale ou engrais organique azoté",
       pressNote: "Vigilance en bio sans insecticides : très sensible aux altises à l'automne et aux méligèthes au printemps — plus délicat que la cameline.",
       fragile: true,
@@ -65,7 +65,7 @@ if (host) {
       cakeRatio: 0.73,
       smokeC: 155,
       use: "CRU STRICTEMENT (~35 % oméga-3 ALA — ne JAMAIS chauffer !)",
-      storage: "3–5 mois · petit flacon ambré AU FRIGO dès décantation",
+      storage: "3–5 mois · petit flacon ambré AU RÉFRIGÉRATEUR dès décantation",
       cakeUse: "Volaille (enrichit les œufs en oméga-3 !) ou engrais azoté",
       pressNote: "Championne du zéro intrant : pousse sur sol pauvre, résiste aux ravageurs et sert de tuteur naturel aux lentilles (Ch. 17.3) !",
       fragile: true,
@@ -91,7 +91,7 @@ if (host) {
       cakeRatio: 0.80,
       smokeC: 210,
       use: "Cru, cuisson quotidienne & savonnerie à froid (SAP 0,134, Ch. 27.3)",
-      storage: "12–18 mois · bidon inox ou verre ambré à 14–18 °C (hors frigo)",
+      storage: "12–18 mois · bidon inox ou verre ambré à 14–18 °C (hors réfrigérateur)",
       cakeUse: "Grignons compostés (attention acidité/polyphénols : composter 6+ mois)",
       pressNote: "Ne se presse pas dans une petite presse à vis sèche (Piteba) : exige un moulin à huile (broyage + malaxage + presse ou décanteur).",
       fragile: false,
@@ -163,7 +163,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Huile vierge pressée à froid</span>
             <strong class="calc-kpi-val">${r.oilL.toFixed(2).replace(".", ",")} L</strong>
-            <small>≈ ${r.bottles75} bouteilles de 75 cL (${r.adultYearPct} % besoin 1 adulte/an)</small>
+            <small>≈ ${r.bottles75} bouteille${r.oilL / 0.75 >= 2 ? "s" : ""} de 75 cL (${r.adultYearPct} % du besoin annuel d'un adulte)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Tourteau valorisable</span>
@@ -173,7 +173,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Point de fumée &amp; garde</span>
             <strong class="calc-kpi-val">≈ ${r.o.smokeC} °C</strong>
-            <small>${r.o.fragile ? "⚠ Oméga-3 / cru + frigo" : "✓ Stable / cuisson possible"}</small>
+            <small>${r.o.fragile ? "⚠ Oméga-3 / cru + réfrigérateur" : "✓ Stable / cuisson possible"}</small>
           </div>
         </div>
         <div class="lab-diagnosis ${r.o.fragile ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">

@@ -749,7 +749,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Diagnostics sans faute</span>
             <strong class="calc-kpi-val">${cleanCount} / ${solvedCount}</strong>
-            <small>Repérage mobile vs immobile acquis</small>
+            <small>Repérage mobile / immobile acquis</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Règle d'or à retenir</span>

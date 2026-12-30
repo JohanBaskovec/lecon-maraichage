@@ -31,7 +31,7 @@ explanation = "L'automne est la saison royale pour démarrer ! Poser une occulta
 [[questions]]
 kind = "boolean"
 id = "dem-q3"
-prompt = "Vrai ou faux : si l'on commence le potager au mois de juillet, il est trop tard pour semer le moindre légume avant l'année suivante."
+prompt = "Vrai ou Faux : Si l'on commence le potager au mois de juillet, il est trop tard pour semer le moindre légume avant l'année suivante."
 answer = false
 explanation = "Faux ! Juillet-août ouvre la seconde saison des semis de relais : haricots nains (jusqu'à mi-juillet), radis noirs, navets, épinards, roquette et mâche poussent très bien pour l'automne-hiver — et la chaleur estivale permet aussi d'occulter une pelouse en seulement 6 à 8 semaines."
 

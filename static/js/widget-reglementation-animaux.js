@@ -25,7 +25,7 @@ if (host) {
     }
 
     if (s.abeilles) {
-      steps.push("Abeilles : déclaration annuelle NAPI obligatoire dès la 1ʳᵉ ruche (1ᵉʳ sept.–31 déc.), traitement Varroa autorisé et distances préfectorales (ou haie/palissade continue ≥ 2 m).");
+      steps.push("Abeilles : déclaration annuelle NAPI obligatoire dès la 1ʳᵉ ruche (1ᵉʳ septembre–31 décembre), traitement Varroa autorisé et distances préfectorales (ou haie/palissade continue ≥ 2 m).");
       if (isSale) {
         steps.push("Vente de miel : numéro SIRET, miellerie propre conforme hygiène, cahier de miellerie et étiquetage complet (poids net, DDM, lot, origine, adresse) — rappel ANSES/OMS : jamais de miel aux nourrissons < 1 an (botulisme infantile).");
       } else {
@@ -48,12 +48,12 @@ if (host) {
     }
 
     if (s.ruminants) {
-      steps.push("Ovins / caprins / bovins / porcs : déclaration obligatoire à l'EDE dès le 1ᵉʳ animal, identification (2 boucles dont 1 électronique + recensement annuel pour ovins/caprins ; 2 boucles + passeport pour bovins ; tatouage/boucle pour porcs) et registre d'élevage ; vétérinaire sanitaire obligatoire dès le 1ᵉʳ bovin, ovin ou caprin (et dès 1 porc reproducteur ou 2 porcs charcutiers, arrêté du 23 juil. 2012) ; prophylaxies obligatoires dès le 1ᵉʳ bovin, dès 6 ovins/caprins de plus de 6 mois — ou dès le 1ᵉʳ ovin/caprin en cas de vente de lait/fromages (brucellose, arrêté du 10 oct. 2013).");
+      steps.push("Ovins / caprins / bovins / porcs : déclaration obligatoire à l'EDE dès le 1ᵉʳ animal, identification (2 boucles dont 1 électronique + recensement annuel pour ovins/caprins ; 2 boucles + passeport pour bovins ; tatouage/boucle pour porcs) et registre d'élevage ; vétérinaire sanitaire obligatoire dès le 1ᵉʳ bovin, ovin ou caprin (et dès 1 porc reproducteur ou 2 porcs charcutiers, arrêté du 23 juillet 2012) ; prophylaxies obligatoires dès le 1ᵉʳ bovin, dès 6 ovins/caprins de plus de 6 mois — ou dès le 1ᵉʳ ovin/caprin en cas de vente de lait/fromages (brucellose, arrêté du 10 octobre 2013).");
       if (isSale) {
         steps.push("Vente de lait cru / fromages : déclaration DDPP (plus autorisation préfectorale spécifique, cheptel officiellement indemne, refroidissement < 4 °C et DLC 72 h pour le lait cru liquide ; voire agrément sanitaire), fromagerie conforme Paquet Hygiène (CE 852/853), PMS et autocontrôles Listeria / Salmonella / E. coli / Staphylococcus.");
         steps.push("Vente de viande (agneaux, chevreaux, veaux, porcs) : passage en abattoir agréé 100 % obligatoire.");
       } else {
-        steps.push("Abattage familial (Code rural art. R. 214-73) : strictement INTERDIT pour les bovins (abattoir agréé obligatoire même en autoconsommation !) ; autorisé uniquement pour ovins, caprins et porcins élevés sur place, pour la consommation stricte du foyer (zéro vente ni don à des tiers), avec étourdissement + saignée immédiate obligatoires (règl. CE 1099/2009).");
+        steps.push("Abattage familial (Code rural art. R. 214-73) : strictement INTERDIT pour les bovins (abattoir agréé obligatoire même en autoconsommation !) ; autorisé uniquement pour ovins, caprins et porcins élevés sur place, pour la consommation stricte du foyer (zéro vente ni don à des tiers), avec étourdissement + saignée immédiate obligatoires (règlement CE 1099/2009).");
         warnings.push("Ruminants : même en autoconsommation, les obligations EDE, bouclage, registre d'élevage et désignation d'un vétérinaire sanitaire s'appliquent dès le 1ᵉʳ bovin, ovin ou caprin (prophylaxie brucellose dès 6 ovins/caprins > 6 mois) ; gardez toujours au moins 2 animaux (espèce grégaire).");
       }
     }
@@ -64,7 +64,7 @@ if (host) {
 
     const hasLivestockWithManure = s.poules || s.ruminants || s.equides;
     if (!s.poules && !s.abeilles && !s.ruminants && !s.equides) {
-      warnings.push("Cochez au moins une espèce ci-dessus pour générer votre checklist réglementaire et sanitaire.");
+      warnings.push("Cochez au moins une espèce ci-dessus pour générer votre liste de contrôle réglementaire et sanitaire.");
     } else if (hasLivestockWithManure) {
       steps.push("Fumiers & bien-être : stockage des fumiers à ≥ 35 m des cours d'eau/puits (RSD), eau propre, abri sec et soins vétérinaires obligatoires.");
     } else {
@@ -83,7 +83,7 @@ if (host) {
           <p class="lab-kicker">Assistant réglementaire • Chapitre 25.9</p>
           <h3>Assistant réglementaire &amp; sanitaire (France)</h3>
         </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : "Checklist interactive"}</span>
+        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : "Liste de contrôle interactive"}</span>
       </div>
 
       <div class="lab-checks-row" style="display:flex;flex-wrap:wrap;gap:0.75rem 1.25rem;margin:0.5rem 0 0.9rem;">
@@ -129,7 +129,7 @@ if (host) {
 
       <div class="lab-footer-actions" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
         <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate" ${!hasSpecies && !done ? "disabled" : ""}>
-          ${done ? "✓ Checklist réglementaire validée" : "Valider ma checklist réglementaire"}
+          ${done ? "✓ Liste de contrôle réglementaire validée" : "Valider ma liste de contrôle réglementaire"}
         </button>
       </div>
     `;

@@ -22,7 +22,7 @@ if (host) {
       actives: "Thymol, carvacrol, acide rosmarinique, résines aromatiques.",
       medRisk: "Faible en tisane/oxymel (prudence fortes doses avec anticoagulants ou hypertension sévère pour le romarin).",
       internalAllowed: true,
-      pregWarn: "Infusion alimentaire ponctuelle OK ; éviter extraits concentrés et teintures alcooliques en grossesse/jeunes enfants.",
+      pregWarn: "Infusion alimentaire ponctuelle possible ; éviter extraits concentrés et teintures alcooliques en grossesse/jeunes enfants.",
     },
     guimauve: {
       label: "Guimauve officinale / Mauve (riches en mucilages)",
@@ -48,9 +48,9 @@ if (host) {
       label: "Millepertuis perforé (Hypericum perforatum) — VIGILANCE CYP450",
       alcDry: 60,
       alcFresh: 70,
-      bestWater: "Macérât huileux externe (huile rouge) ou teinture 60° (l'eau extrait mal l'hyperforine/hypéricine).",
+      bestWater: "Macérat huileux externe (huile rouge) ou teinture 60° (l'eau extrait mal l'hyperforine/hypéricine).",
       actives: "Hyperforine, hypéricine (photosensibilisante !), flavonoïdes.",
-      medRisk: "🚨 INTERACTION MAJEURE (CYP450 / P-gp) : peut ANNULER l'efficacité de la pilule contraceptive, anticoagulants oraux, antirejets de greffe, antirétroviraux et interagir gravement avec les antidépresseurs !",
+      medRisk: "🚨 INTERACTION MAJEURE (CYP450 / P-gp) : peut ANNULER l'efficacité de la pilule contraceptive, anticoagulants oraux, antirejet de greffe, antirétroviraux et interagir gravement avec les antidépresseurs !",
       internalAllowed: true,
       highMedDanger: true,
       pregWarn: "Contre-indiqué en grossesse, allaitement et chez l'enfant ; photosensibilisant au soleil (même en huile externe !).",
@@ -59,7 +59,7 @@ if (host) {
       label: "Reine-des-prés / Écorce de saule blanc (dérivés salicylés)",
       alcDry: 45,
       alcFresh: 70,
-      bestWater: "Infusion à 85 °C max pour la reine-des-prés (ne pas bouillir : l'acide salicylique s'évapore !) ; décoction 10 min pour l'écorce de saule.",
+      bestWater: "Infusion à 85 °C maximum pour la reine-des-prés (ne pas bouillir : l'acide salicylique s'évapore !) ; décoction 10 min pour l'écorce de saule.",
       actives: "Salicine, salicylate de méthyle (précurseurs de l'aspirine).",
       medRisk: "🚨 INTERACTION & ALLERGIE ASPIRINE : risque hémorragique avec anticoagulants/antiagrégants, contre-indiqué en cas d'ulcère gastrique ou d'allergie aux salicylés !",
       internalAllowed: true,
@@ -100,10 +100,10 @@ if (host) {
   const CHEMICALS = {
     vinaigre: { label: "Vinaigre blanc (CH₃COOH, 8–10°)", formula: "CH₃COOH", ph: "2,4–2,8", kind: "acid", ok: "Robinetterie, douche, WC, bouilloire, vitres", ban: "Marbre, travertin, pierre calcaire, joints ciment fragiles" },
     citrique: { label: "Acide citrique (C₆H₈O₇)", formula: "C₆H₈O₇", ph: "2,0–2,5", kind: "acid", ok: "Détartrage puissant sans odeur (bouilloire, cafetière, lave-linge 60 °C, rouille)", ban: "Marbre, pierres calcaires, aluminium brut, émail abîmé" },
-    bicarb: { label: "Bicarbonate de sodium (NaHCO₃)", formula: "NaHCO₃", ph: "8,3–8,5", kind: "weak_base", ok: "Récurage doux anti-rayure, désodorisation frigo/tapis, rinçage", ban: "Aluminium à chaud, laine/soie en trempage long" },
+    bicarb: { label: "Bicarbonate de sodium (NaHCO₃)", formula: "NaHCO₃", ph: "8,3–8,5", kind: "weak_base", ok: "Récurage doux anti-rayure, désodorisation du réfrigérateur et des tapis, rinçage", ban: "Aluminium à chaud, laine/soie en trempage long" },
     cristaux: { label: "Cristaux de soude (Na₂CO₃)", formula: "Na₂CO₃", ph: "11,2–11,5", kind: "strong_base", ok: "Dégraissage fort (hotte, four, murs, sols très gras), renfort lessive (gants !)", ban: "Aluminium (corrode !), chêne/bois ciré, laine, soie" },
     percarb: { label: "Percarbonate de sodium (2 Na₂CO₃·3 H₂O₂)", formula: "2 Na₂CO₃·3 H₂O₂", ph: "10,5", kind: "oxy_base", ok: "Blanchiment & détachage oxygéné actif dès 40–60 °C (linge, joints, planches bois)", ban: "Laine, soie, aluminium, bois ciré/laqué" },
-    savon: { label: "Savon noir potassique (R−COO⁻ K⁺)", formula: "R−COO⁻ K⁺", ph: "9,5–10,5", kind: "soap", ok: "Sols (carrelage, tomettes, lino), vaisselle grasse, spray dégraissant, pinceaux", ban: "Surdosage (laisse un film gras si > 2 c. à s. / 5 L)" },
+    savon: { label: "Savon noir potassique (R−COO⁻ K⁺)", formula: "R−COO⁻ K⁺", ph: "9,5–10,5", kind: "soap", ok: "Sols (carrelage, tomettes, linoléum), vaisselle grasse, spray dégraissant, pinceaux", ban: "Surdosage (laisse un film gras si > 2 c. à s. / 5 L)" },
     javel: { label: "Eau de Javel (NaClO — test sécurité)", formula: "NaClO", ph: "11,5–12,5", kind: "bleach", ok: "Usage exceptionnel dilué UNIQUEMENT dans l'eau FROIDE seule (jamais mélangée !)", ban: "TOUT mélange (acides → Cl₂ mortel ! ammoniaque → chloramines ! eau chaude → vapeurs toxiques !)" },
   };
 
@@ -148,7 +148,7 @@ if (host) {
       solventQty = `≈ ${liters} L d'eau peu minéralisée (base 20 g/L)`;
       solventSpec = p.bestWater;
       duration = state.plant === "guimauve" ? "4 à 12 h à froid" : "10 à 15 min couvert";
-      storage = "24 h max au réfrigérateur";
+      storage = "24 h maximum au réfrigérateur";
     } else if (state.form === "tm_seche") {
       const ml = state.grams * 5;
       solventQty = `${ml} mL d'alcool alimentaire à ${p.alcDry}° (ratio 1:5)`;
@@ -171,7 +171,7 @@ if (host) {
       const totalMl = state.grams * 5;
       const vinMl = Math.round(totalMl * 0.5);
       const mielMl = totalMl - vinMl;
-      solventQty = `${vinMl} mL vinaigre de cidre bio + ${mielMl} mL miel brut`;
+      solventQty = `${vinMl} mL de vinaigre de cidre bio + ${mielMl} mL de miel brut`;
       solventSpec = "Mélange 50/50 vinaigre de cidre non pasteurisé + miel cru dans un bocal à couvercle NON MÉTALLIQUE (l'acide corrode le métal).";
       duration = "3 à 4 semaines à l'abri de la lumière";
       storage = "6 à 12 mois au frais (⛔ JAMAIS de miel chez l'enfant < 1 an : botulisme infantile !)";
@@ -190,7 +190,7 @@ if (host) {
         warns.push("⚠ Alcool présent : une teinture mère est déconseillée pendant la grossesse/allaitement et chez les enfants (préférez infusion douce ou oxymel > 1 an).");
       }
       if (state.form === "oxymel") {
-        warns.push("⚠ Rappel nourrissons : le miel de l'oxymel est STRICTEMENT INTERDIT avant l'âge de 1 an (risque de botulisme infantile).");
+        warns.push("⚠ Rappel nourrissons : le miel de l'oxymel est STRICTEMENT INTERDIT avant l'âge d'un an (risque de botulisme infantile).");
       }
       warns.push("Profil sensible : " + p.pregWarn);
     }

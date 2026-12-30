@@ -9,7 +9,7 @@ options = [
   "Au-delà de 65 °C, les bactéries lactiques prennent le dessus et bloquent l'activité des champignons.",
   "Au-delà de 70 °C, la diversité thermophile bénéfique s'effondre, l'azote fuit en ammoniac (NH₃) et le tas s'assèche.",
   "Au-delà de 65 °C, les graines d'adventices entrent en dormance profonde au lieu d'être détruites.",
-  "Au-delà de 65 °C, le carbone se transforme en acide oxalique qui rend le compost toxique aux semis."
+  "Au-delà de 65 °C, le carbone se transforme en acide oxalique qui rend le compost toxique pour les semis."
 ]
 correct_index = 1
 explanation = "La fenêtre d'or thermophile est 55–65 °C : assez chaude pour détruire graines et pathogènes, mais pas trop pour préserver la flore thermophile et éviter la volatilisation d'azote."

@@ -77,10 +77,10 @@ explanation = "HR (High Resistance) et IR (Intermediate Resistance) précisent l
 [[questions]]
 id = "var-q7"
 kind = "choice"
-prompt = "Selon la règle de Harrington sur la conservation des semences, quel lieu domestique préserve le mieux la durée de vie de vos sachets (jusqu'à 7–10 ans pour tomates et courges) ?"
+prompt = "Selon la règle de Harrington sur la conservation des semences, quel lieu domestique préserve le mieux la longévité de vos graines (jusqu'à 7–10 ans pour tomates et courges) ?"
 options = [
   "Dans une serre chaude en plein été à 42 °C et 75 % d'humidité",
-  "Dans un bocal hermétique avec sachet dessiccant (silice/riz sec) placé au frais et à l'ombre (10–15 °C, 30–40 % HR : somme T°F + HR% < 100)",
+  "Dans un bocal hermétique avec sachet dessiccant (silice/riz sec) placé au frais et à l'ombre (10–15 °C, 30–40 % HR : somme T (°F) + HR (%) < 100)",
   "Dans un tiroir ouvert juste au-dessus du four ou d'un radiateur",
   "Directement au congélateur sur des graines maison encore humides à 12 % d'eau"
 ]

@@ -8,7 +8,7 @@ if (host) {
       label: "PIWI Blanc de cuve (Solaris, Johanniter, Souvignier Gris, Floréal)",
       yieldMin: 0.65,
       yieldMax: 0.72,
-      mode: "Pressurage direct dès vendange → débourbage 12–24 h au frais → fermentation jus clair seul.",
+      mode: "Pressurage direct dès la vendange → débourbage 12–24 h au frais → fermentation du jus clair seul.",
       temp: "18–22 °C (préserve les arômes fruités)",
       pruning: "Taille Guyot simple en rang (1 baguette 6–8 yeux + 1 courson 2 yeux) ou Cordon de Royat si sol vigoureux.",
       sprays: "0 à 1 traitement/an (résistance polygénique mildiou/oïdium) + effeuillage côté Est.",
@@ -17,10 +17,10 @@ if (host) {
       label: "PIWI Rouge de cuve (Regent, Artaban)",
       yieldMin: 0.68,
       yieldMax: 0.75,
-      mode: "Égrappage + foulage + macération jus et peaux 5–10 j avec pigeage 1–2×/j (chapeau toujours immergé !), puis pressurage.",
+      mode: "Égrappage + foulage + macération du jus et des peaux 5–10 jours avec pigeage 1–2×/jour (chapeau toujours immergé !), puis pressurage.",
       temp: "22–26 °C (jamais > 32 °C sinon arrêt des levures)",
       pruning: "Taille Guyot simple (6–8 yeux) pour équilibrer charge et concentration en anthocyanes.",
-      sprays: "0 à 2 traitements/an max ; porte-greffe SO4, 3309C ou Fercal (calcaire) contre le phylloxéra.",
+      sprays: "0 à 2 traitements/an maximum ; porte-greffe SO4, 3309C ou Fercal (calcaire) contre le phylloxéra.",
     },
     piwi_table: {
       label: "PIWI Raisin de table (Muscat Bleu — aussi vinifiable en rosé léger)",
@@ -35,10 +35,10 @@ if (host) {
       label: "Vitis vinifera classique sensible (Chasselas, Chardonnay, Pinot…)",
       yieldMin: 0.66,
       yieldMax: 0.73,
-      mode: "Selon couleur : pressurage direct (blanc) ou cuvaison 5–10 j avec pigeage (rouge).",
+      mode: "Selon couleur : pressurage direct (blanc) ou cuvaison 5–10 jours avec pigeage (rouge).",
       temp: "18–22 °C (blanc) / 22–26 °C (rouge)",
       pruning: "Guyot simple en rang ou Cordon de Royat ; travaux en vert (ébourgeonnage, relevage, rognage, effeuillage Est) vitaux.",
-      sprays: "⚠ Très sensible mildiou & oïdium (8–15 traitements cuivre/soufre/an) : préférez un cépage PIWI au jardin bio !",
+      sprays: "⚠ Très sensible au mildiou & à l'oïdium (8–15 traitements cuivre/soufre/an) : préférez un cépage PIWI au jardin bio !",
     },
   };
 
@@ -115,11 +115,11 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Alcool potentiel estimé</span>
             <strong class="calc-kpi-val">≈ ${r.abv.toFixed(1).replace(".", ",")} % vol.</strong>
-            <small>Densité moût ≈ ${r.density} g/L</small>
+            <small>Densité du moût ≈ ${r.density} g/L</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Fermentation cible</span>
-            <strong class="calc-kpi-val">${escapeHtml(r.t.temp.split(" ")[0])}</strong>
+            <strong class="calc-kpi-val">${escapeHtml(r.t.temp.split(" ")[0])} °C</strong>
             <small>${escapeHtml(r.t.temp)}</small>
           </div>
         </div>
@@ -132,7 +132,7 @@ if (host) {
         </div>
 
         <div style="margin-top:0.85rem;padding:0.75rem 0.9rem;border:1px solid var(--border);border-radius:10px;background:var(--surface);">
-          <p style="margin:0 0 0.5rem 0;font-weight:700;">Check-list anti-piqûre acétique (Acetobacter) : ${state.checked.size} / ${CHECKS.length}</p>
+          <p style="margin:0 0 0.5rem 0;font-weight:700;">Liste de contrôle anti-piqûre acétique (Acetobacter) : ${state.checked.size} / ${CHECKS.length}</p>
           <div style="display:grid;gap:0.4rem;">
             ${CHECKS.map(
               (c) => `

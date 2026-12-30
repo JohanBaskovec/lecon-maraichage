@@ -8,11 +8,11 @@ if (host) {
     facade: { label: "Cour d'immeuble d'avant 1950 (peintures)", note: "Forte probabilité de plomb (Pb) sur 1–3 m au pied des façades et volets anciens." },
     route: { label: "Proche axe routier ancien (< 30 m)", note: "Dépôts historiques d'essence plombée (Pb) et d'hydrocarbures (HAP) en surface." },
     verger: { label: "Ancien verger ou bois traités CCA", note: "Risque combiné arséniate de plomb (Pb + As) et chrome/cuivre près des anciens poteaux." },
-    remblai: { label: "Ancien remblai / faubourg industriel (CASIAS)", note: "Hétérogénéité forte (Pb, Cd, HAP, mâchefers) : analyse labo indispensable avant culture." },
+    remblai: { label: "Ancien remblai / faubourg industriel (CASIAS)", note: "Hétérogénéité forte (Pb, Cd, HAP, mâchefers) : analyse en laboratoire indispensable avant culture." },
   };
 
   const PRESETS = {
-    custom: { label: "Réglage libre (mes valeurs labo)", pb: 140, cd: 0.6, as: 15, ph: 6.2, history: "facade" },
+    custom: { label: "Réglage libre (mes valeurs de laboratoire)", pb: 140, cd: 0.6, as: 15, ph: 6.2, history: "facade" },
     sain: { label: "Scénario A — Sol urbain propre", pb: 55, cd: 0.4, as: 10, ph: 7.0, history: "recent" },
     vigilance: { label: "Scénario B — Cour ancienne (vigilance)", pb: 190, cd: 0.9, as: 18, ph: 6.0, history: "facade" },
     arsenic: { label: "Scénario C — Ancien verger (Pb + As)", pb: 210, cd: 0.7, as: 40, ph: 7.7, history: "verger" },
@@ -101,7 +101,7 @@ if (host) {
       }
     }
     if (state.kids && (isMed || isHigh)) {
-      steps.push("Présence de jeunes enfants (< 6 ans) : aucune zone de terre nue accessible au jeu (couvrez pelouse/copeaux propres), lavage de mains systématique et privilégiez les bacs isolés dès 250 mg/kg de Pb.");
+      steps.push("Présence de jeunes enfants (< 6 ans) : aucune zone de terre nue accessible au jeu (couvrez de pelouse ou de copeaux propres), lavage des mains systématique et privilégiez les bacs isolés dès 250 mg/kg de Pb.");
     }
 
     return { levelLabel, levelClass, dangerVal, phStatus, phWarn, safeCrops, avoidCrops, steps };
@@ -134,7 +134,7 @@ if (host) {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
-      badge.textContent = done ? "✓ Atelier validé" : "Diagnostiqueur sol urbain";
+      badge.textContent = done ? "✓ Atelier validé" : "Diagnostiqueur de sol urbain";
     }
 
     const fmt = (n, d = 0) => n.toFixed(d).replace(".", ",");
@@ -201,7 +201,7 @@ if (host) {
 
     <div class="lab-controls-grid">
       <label class="lab-field">
-        <span>Scénario rapide (ou valeurs labo)</span>
+        <span>Scénario rapide (ou valeurs de laboratoire)</span>
         <select class="season-select" data-s="preset">
           ${Object.entries(PRESETS)
             .map(([k, v]) => `<option value="${k}" ${state.preset === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)

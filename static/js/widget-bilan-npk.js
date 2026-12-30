@@ -55,7 +55,7 @@ if (host) {
           ? "Jamais d'engrais azoté (corne/farine de plumes) sur des Fabacées ! Mettez la corne à 0 g/m² pour laisser leurs nodosités fixer gratuitement le diazote de l'air."
           : s.compostKgM2 > 0
             ? "Trop d'azote sur des légumineuses ! Réduisez le compost à zéro pour stimuler leurs nodosités fixatrices d'azote."
-            : "Le sol seul (MO élevée et/ou précédent légumineux) fournit déjà beaucoup d'azote : décochez le précédent engrais vert légumineux avant haricots/pois ou placez une culture gourmande sur cette planche.";
+            : "Le sol seul (matière organique élevée et/ou précédent légumineux) fournit déjà beaucoup d'azote : décochez le précédent engrais vert légumineux avant haricots/pois ou placez une culture gourmande sur cette planche.";
     } else if (!nOk) {
       advice = pctN < 85
         ? `Déficit en azote (${pctN} %) : activez un engrais vert légumineux ou complétez avec de la corne/farine de plume.`
@@ -162,7 +162,7 @@ if (host) {
         </label>
 
         <label class="lab-field">
-          <span>Patentkali (K + Mg) ou équiv. consoude (K seul) : <strong data-v-kaliGM2>${state.kaliGM2} g/m²</strong></span>
+          <span>Patentkali (K + Mg) ou équivalent consoude (K seul) : <strong data-v-kaliGM2>${state.kaliGM2} g/m²</strong></span>
           <input type="range" min="0" max="60" step="5" value="${state.kaliGM2}" data-r="kaliGM2" />
         </label>
 

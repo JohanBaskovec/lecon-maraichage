@@ -31,7 +31,7 @@ explanation = "Le cotisant solidaire est parfait pour démarrer en pluriactivit�
 [[questions]]
 id = "fonc2-q3"
 kind = "choice"
-prompt = "Au régime fiscal du Micro-BA, quel est l'abattement forfaitaire appliqué sur la moyenne triennale des recettes agricoles ?"
+prompt = "Au régime fiscal du micro-BA, quel est l'abattement forfaitaire appliqué sur la moyenne triennale des recettes agricoles ?"
 options = [
   "34 % (comme les BNC)",
   "50 % (comme les services BIC)",
@@ -39,7 +39,7 @@ options = [
   "87 % (seuls 13 % du chiffre d'affaires moyen constituent le bénéfice imposable)"
 ]
 correct_index = 3
-explanation = "Le Micro-BA applique un abattement forfaitaire de 87 % sur la moyenne des recettes HT des 3 dernières années : seuls 13 % forment le bénéfice imposable, ce qui en fait un régime très avantageux pour le maraîchage manuel à faibles intrants."
+explanation = "Le micro-BA applique un abattement forfaitaire de 87 % sur la moyenne des recettes HT des 3 dernières années : seuls 13 % forment le bénéfice imposable, ce qui en fait un régime très avantageux pour le maraîchage manuel à faibles intrants."
 
 [[questions]]
 id = "fonc2-q4"
@@ -54,7 +54,7 @@ id = "fonc2-q5"
 kind = "order"
 prompt = "Rangez dans l'ordre chronologique les 4 étapes officielles pour obtenir la certification Agriculture Biologique (AB / Eurofeuille) sur une parcelle de maraîchage annuel :"
 steps = [
-  "Notifier son activité en ligne auprès de l'Agence Bio et signer un contrat avec un Organisme Certificateur (OC) agréé",
+  "Notifier son activité en ligne auprès de l'Agence Bio et signer un contrat avec un organisme certificateur (OC) agréé",
   "Conduire les cultures selon le cahier des charges bio (semences bio, intrants autorisés, cahier d'enregistrement) et recevoir le premier audit sur site",
   "Au bout de 12 mois, possibilité d'indiquer « produit en conversion vers l'agriculture biologique » (sans logo AB/Eurofeuille)",
   "Après 2 ans complets de conversion avant ensemencement, commercialiser ses légumes certifiés avec les logos AB et Eurofeuille"

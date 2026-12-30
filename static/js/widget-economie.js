@@ -54,13 +54,13 @@ if (host) {
     const basketsEq = Math.round(ca / (22 * Math.min(42, s.weeksWorked - 2)));
 
     let verdict = "ok";
-    let msg = `Modèle équilibré et durable : ~${basketsEq} paniers/sem. équivalents, ${netMonthly.toLocaleString("fr-FR")} € nets/mois (après charges, amortissements et MSA) et ${52 - s.weeksWorked} semaines de coupure hivernale !`;
+    let msg = `Modèle équilibré et durable : ~${basketsEq} paniers/semaine équivalents, ${netMonthly.toLocaleString("fr-FR")} € nets/mois (après charges, amortissements et MSA) et ${52 - s.weeksWorked} semaines de coupure hivernale !`;
     if (netAnnual <= 0) {
       verdict = "warn";
-      msg = `DÉFICIT D'EXPLOITATION (${netMonthly.toLocaleString("fr-FR")} €/mois, soit ${netAnnual.toLocaleString("fr-FR")} €/an après charges et MSA ~${msa.toLocaleString("fr-FR")} €) ! Augmentez la surface sous tunnels, passez sur une gamme à forte marge horaire ou sécurisez une trésorerie/aide au démarrage (ARE, DJA).`;
+      msg = `DÉFICIT D'EXPLOITATION (${netMonthly.toLocaleString("fr-FR")} €/mois, soit ${netAnnual.toLocaleString("fr-FR")} €/an après charges et MSA ~${msa.toLocaleString("fr-FR")} €) ! Augmentez la surface sous tunnels, optez pour une gamme à forte marge horaire ou sécurisez une trésorerie/aide au démarrage (ARE, DJA).`;
     } else if (peakSummerHours > 58) {
       verdict = "warn";
-      msg = `RISQUE DE BURN-OUT (${peakSummerHours} h/sem. en pic d'été pour 1 personne) ! Réduisez la surface cultivée, embauchez un saisonnier d'été ou basculez vers une gamme à plus haute marge horaire.`;
+      msg = `RISQUE D'ÉPUISEMENT (${peakSummerHours} h/semaine en pic d'été pour 1 personne) ! Réduisez la surface cultivée, embauchez un saisonnier d'été ou basculez vers une gamme à plus haute marge horaire.`;
     } else if (s.weeksWorked >= 50) {
       verdict = "warn";
       msg = `Attention : seulement ${52 - s.weeksWorked} semaine${52 - s.weeksWorked > 1 ? "s" : ""} de pause par an ! Bloquez au moins 4 à 6 semaines sans vente en hiver (Perséphone) pour tenir sur 10 ans.`;
@@ -68,7 +68,7 @@ if (host) {
       verdict = "warn";
       msg =
         s.yearPhase === "an1"
-          ? `Démarrage prudent en Année 1 (${netMonthly.toLocaleString("fr-FR")} € nets/mois après MSA) : prévoyez une trésorerie de sécurité ou un complément de revenu le temps d'atteindre le régime de croisière.`
+          ? `Démarrage prudent en année 1 (${netMonthly.toLocaleString("fr-FR")} € nets/mois après MSA) : prévoyez une trésorerie de sécurité ou un complément de revenu le temps d'atteindre le régime de croisière.`
           : `Revenu modeste (${netMonthly.toLocaleString("fr-FR")} € nets/mois en croisière après MSA) : augmentez la part de tunnels froids (très haute valeur au m²) ou orientez la gamme vers les cultures à forte marge horaire (mesclun, primeurs, herbes).`;
     }
 
@@ -98,7 +98,7 @@ if (host) {
         </label>
 
         <label class="lab-field">
-          <span>Semaines travaillées / an : <strong data-v-weeksWorked>${state.weeksWorked} sem.</strong> <span data-v-pause>(${52 - state.weeksWorked} sem. pause)</span></span>
+          <span>Semaines travaillées / an : <strong data-v-weeksWorked>${state.weeksWorked} semaines</strong> <span data-v-pause>(${52 - state.weeksWorked} semaine${52 - state.weeksWorked > 1 ? "s" : ""} de pause)</span></span>
           <input type="range" min="38" max="51" step="1" value="${state.weeksWorked}" data-r="weeksWorked" />
         </label>
 
@@ -171,9 +171,9 @@ if (host) {
     const vTun = host.querySelector("[data-v-tunnelM2]");
     if (vTun) vTun.textContent = `${state.tunnelM2} m²`;
     const vWk = host.querySelector("[data-v-weeksWorked]");
-    if (vWk) vWk.textContent = `${state.weeksWorked} sem.`;
+    if (vWk) vWk.textContent = `${state.weeksWorked} semaines`;
     const vPause = host.querySelector("[data-v-pause]");
-    if (vPause) vPause.textContent = `(${52 - state.weeksWorked} sem. pause)`;
+    if (vPause) vPause.textContent = `(${52 - state.weeksWorked} semaine${52 - state.weeksWorked > 1 ? "s" : ""} de pause)`;
 
     const out = host.querySelector("[data-output]");
     if (out) {
@@ -182,7 +182,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Chiffre d'affaires estimé</span>
             <strong class="calc-kpi-val">${r.ca.toLocaleString("fr-FR")} €</strong>
-            <small>~${r.basketsEq} paniers/sem. (${r.totalM2.toLocaleString("fr-FR")} m² utiles)</small>
+            <small>~${r.basketsEq} paniers/semaine (${r.totalM2.toLocaleString("fr-FR")} m² utiles)</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Revenu net mensuel (après charges &amp; MSA)</span>

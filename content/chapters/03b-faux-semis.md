@@ -10,7 +10,7 @@ Mais rassurez-vous : **la grande majorité des petites graines d'adventices annu
 
 {{figure:banque-graines-sol-coupe.webp|Planche 1 — Coupe d'une planche vivante : en profondeur (5 à 20 cm), des centaines de petites graines d'adventices restent dormantes faute de flash lumineux et d'écarts thermiques. L'immense majorité des levées provient des 2 premiers centimètres de surface, stimulés par le ratissage, l'eau et les variations de température jour/nuit.|Coupe aquarelle du sol illustrant la banque de graines dormantes en profondeur et la zone active de germination dans les 2 premiers centimètres}}
 
-Vous comprenez maintenant le piège mortel du bêchage et du motoculteur : **chaque fois qu'on retourne la terre sur 20 cm, on remonte en pleine lumière des milliers de graines endormies qui n'attendaient que ça pour germer !** Le faux-semis fait exactement l'inverse : il vide la fine couche de 2 cm sans jamais réveiller le stock du dessous.
+Vous comprenez maintenant le piège mortel du bêchage et du motoculteur : **chaque fois qu'on retourne la terre sur 20 cm, on remonte en pleine lumière des milliers de graines endormies qui n'attendaient que cela pour germer !** Le faux-semis fait exactement l'inverse : il vide la fine couche de 2 cm sans jamais réveiller le stock du dessous.
 
 ## Les 3 étapes du faux-semis en 15 jours
 
@@ -36,7 +36,7 @@ alt: Coupe de sol aquarelle montrant les adventices germant uniquement dans la c
 badge: Jours 8 à 12
 ton: ochre
 titre: 2. Levée des adventices (0–2 cm)
-meta: 8–14 j en belle saison · jusqu'à 21 j au printemps frais
+meta: 8 à 14 jours en belle saison · jusqu'à 21 jours au printemps frais
 
 Sous l'effet de l'eau, de l'oxygène et de la chaleur, la première vague de graines non dormantes des **2 premiers centimètres** germe au **stade « fil blanc »** puis au **stade cotylédons** *(ou 1ʳᵉ feuille fine chez les graminées)*.
 
@@ -48,7 +48,7 @@ ton: forest
 titre: 3. Scalpage ultra-superficiel à 2 cm
 meta: Graines profondes laissées endormies
 
-Par **après-midi sec et ensoleillé**, passez le sarcloir oscillant sur **1 à 2 cm max**. Les jeunes pousses sèchent et meurent en 2 heures au soleil sans remonter aucune graine enfouie !
+Par **après-midi sec et ensoleillé**, passez le sarcloir oscillant sur **1 à 2 cm au maximum**. Les jeunes pousses sèchent et meurent en 2 heures au soleil sans remonter aucune graine enfouie !
 
 ---
 image: carte-faux-semis-j15.webp
@@ -64,7 +64,7 @@ Semez enfin vos carottes, radis ou oignons dans cette fine couche superficielle 
 {{figure:faux-semis-trois-etapes.webp|Planche 2 — Le faux-semis en 3 temps sur la même planche : lit de semence fin arrosé à vide (J0), levée dense des adventices de surface (J10–14), puis passage ultra-superficiel du sarcloir à 2 cm par temps sec qui laisse une terre propre prête pour le vrai semis.|Illustration aquarelle en trois étapes du faux-semis : arrosage à vide, levée des adventices, puis sarclage superficiel}}
 
 :::terrain Faux-semis express sous bâche noire (l'occultation chaude)
-Vous pouvez aussi réaliser un faux-semis sans sarcler : après avoir ratissé et arrosé votre planche nue, posez une **bâche opaque sombre** pendant **14 à 21 jours au début du printemps frais** (ou **10 jours en été chaud**). Comment les herbes germent-elles sous une bâche noire si elles ont besoin de lumière ? D'abord, le passage du râteau en plein jour a déjà donné le bref flash lumineux déclencheur aux graines de surface ; ensuite, de nombreuses adventices germent à la seule faveur de la chaleur et de l'humidité sous la bâche, puis s'étiolent et meurent faute de lumière avant de pouvoir verdir !
+Vous pouvez aussi réaliser un faux-semis sans sarcler : après avoir ratissé et arrosé votre planche nue, posez une **bâche opaque sombre** pendant **14 à 21 jours au début du printemps frais** (ou **10 jours en été chaud**). Comment les herbes germent-elles sous une bâche noire si elles ont besoin de lumière ? D'abord, le passage du râteau en plein jour a déjà donné le bref flash lumineux déclencheur aux graines de surface ; ensuite, de nombreuses adventices germent grâce à la seule chaleur et à l'humidité sous la bâche, puis s'étiolent et meurent faute de lumière avant de pouvoir verdir !
 :::
 
 ## Quand faire un faux-semis… et quand s'en passer !
@@ -79,7 +79,7 @@ Il arrive que 4 ou 5 jours de pluie bloquent le sarclage au moment clé et que l
 :::
 
 :::cartes id=stade-fil-blanc-sarclage cols=3
-@titre Le timing du sarclage : stade « fil blanc » vs trop tard
+@titre Le bon moment pour sarcler : du stade « fil blanc » au stade trop tardif
 @soustitre Pourquoi passer 5 minutes au sarcloir oscillant au bon stade remplace 2 heures de désherbage à genoux.
 
 ---
@@ -88,7 +88,7 @@ alt: Coupe de sol aquarelle montrant de minuscules germes blancs filiformes just
 badge: Fenêtre idéale
 ton: forest
 titre: 1. Stade « fil blanc » (J8–J12)
-meta: Lame à 1–2 cm max · efficacité proche de 100 %
+meta: Lame à 1–2 cm maximum · efficacité proche de 100 %
 
 - Minuscules germes blancs filiformes juste sous ou au ras de la croûte (avant l'ouverture des feuilles).
 - La lame du sarcloir glisse à **1–2 cm** en reculant : aucune graine profonde n'est remontée. *Astuce : grattez 1 cm au doigt à J10 pour vérifier !*
@@ -113,7 +113,7 @@ titre: 3. Plantule 5–8 cm (après pluie)
 meta: Risque de repiquage au simple sarclage
 
 - Racines déjà ramifiées retenant une motte humide : un simple passage de sarcloir les repique !
-- **Action** : dès que le sol ressuie, tranchez superficiellement puis **ramassez au râteau** — ne laissez jamais monter en graines (10 000+ graines/pied).
+- **Action** : dès que le sol ressuie, tranchez superficiellement puis **ramassez au râteau** — ne laissez jamais monter en graines (plus de 10 000 graines par pied).
 :::
 
 ## Lire son sol grâce aux adventices : 4 plantes « bio-indicatrices »
@@ -122,17 +122,17 @@ Les herbes sauvages ne poussent jamais par hasard : chaque espèce possède des 
 
 {{figure:adventices-bioindicatrices.webp|Planche 3 — Quatre adventices très courantes et leur système racinaire, de gauche à droite : le pissenlit (long pivot qui décompacte), le mouron blanc (tapis tendre de sol fertile), le chiendent (longs rhizomes blancs traçants) et le liseron des champs (tiges volubiles et racines profondes).|Planche botanique aquarelle de quatre adventices communes avec leurs racines : pissenlit, mouron blanc, chiendent et liseron}}
 
-- **Le mouron blanc (*Stellaria media*)** : excellente nouvelle ! Ce petit tapis vert tendre aux minuscules fleurs blanches en étoile pousse dans une terre **équilibrée, humifère et très fertile**. Il s'arrache sans effort et se mange même en salade *(vigilance botanique : ne jamais le confondre avec le **mouron rouge ou bleu**, *Lysimachia arvensis*, **toxique** ! Le mouron blanc comestible possède une tige **ronde** parcourue d'une **unique ligne longitudinale de poils fins** et des fleurs blanches, tandis que le mouron rouge a une tige **carrée glabre** et des fleurs rouge-orangé ou bleues)*.
-- **Le pissenlit (*Taraxacum officinale*)** : sa grosse **racine pivotante** (une longue racine centrale qui plonge verticalement en profondeur) révèle souvent un sol **légèrement tassé** mais riche — il travaille en fait pour vous en perçant des canaux profonds ! Pour l'éliminer durablement, extrayez le pivot le plus entier possible sur terre fraîche avant qu'il ne forme ses boules à graines : comme sa racine pivotante peut régénérer de nouvelles rosettes sur presque toute sa longueur à partir de simples fragments ([chapitre 3.1](/cours/tracer-une-planche)), une coupe au couteau désherbeur à 10–15 cm sous le collet affaiblit et retarde bien la repousse par rapport à une coupe superficielle, mais oblige souvent à répéter l'opération jusqu'à épuisement des réserves.
+- **Le mouron blanc (*Stellaria media*)** : excellente nouvelle ! Ce petit tapis vert tendre aux minuscules fleurs blanches en étoile pousse dans une terre **équilibrée, humifère et très fertile**. Il s'arrache sans effort et se mange même en salade. *Vigilance botanique* : ne le confondez jamais avec le **mouron rouge ou bleu** (*Lysimachia arvensis*), qui est **toxique** ! Le mouron blanc comestible possède une tige **ronde** parcourue d'une **unique ligne longitudinale de poils fins** et des fleurs blanches, tandis que le mouron rouge a une tige **carrée glabre** et des fleurs rouge-orangé ou bleues.
+- **Le pissenlit (*Taraxacum officinale*)** : sa grosse **racine pivotante** (une longue racine centrale qui plonge verticalement en profondeur) révèle souvent un sol **légèrement tassé** mais riche — il travaille en fait pour vous en perçant des canaux profonds ! Pour l'éliminer durablement, extrayez le pivot le plus entier possible sur terre fraîche avant qu'il ne forme ses boules à graines. Comme sa racine peut régénérer de nouvelles rosettes sur presque toute sa longueur à partir de simples fragments ([chapitre 3.1](/cours/tracer-une-planche)), une coupe au couteau désherbeur à 10–15 cm sous le collet affaiblit et retarde bien la repousse par rapport à une coupe superficielle, mais oblige souvent à répéter l'opération jusqu'à épuisement des réserves.
 - **Le chiendent (*Elymus repens*)** : cette graminée colonise souvent les sols **tassés, mis à nu ou récemment travaillés**, où ses rhizomes vigoureux profitent de l'absence de concurrence et se multiplient à chaque passage d'outil. Attention à ses **rhizomes blancs articulés** sous terre : si vous les coupez en petits morceaux à la bêche ou au motoculteur, **chaque tronçon de 3 cm donne une nouvelle plante** ! Retirez les rhizomes entiers à la grelinette sur terre fraîche, ou étouffez-les par occultation longue en belle saison ([chapitre 3.1](/cours/tracer-une-planche)).
 - **Le liseron des champs (*Convolvulus arvensis*)** : sa présence signale surtout un sol **ensoleillé, régulièrement travaillé ou compacté en profondeur** (à ne pas confondre avec le liseron des haies, *Calystegia sepium*, qui préfère les sols frais et très riches en azote). Lui aussi se multiplie par fragments de racines traçantes très profondes (jusqu'à 1,5 à 2 m, voire davantage) : ne creusez jamais pour tenter de tout sortir ; contentez-vous d'arracher régulièrement ses tiges vertes dès qu'elles sortent (ou de combiner avec une occultation longue) pour épuiser peu à peu ses réserves souterraines.
 
-:::retenir La règle d'or : sarclage vs binage (« Un binage vaut deux arrosages »)
+:::retenir La règle d'or : sarclage ou binage (« Un binage vaut deux arrosages »)
 On confond souvent les deux gestes : **sarcler** consiste à couper les jeunes herbes juste sous la surface (1 à 2 cm), tandis que **biner** consiste à émietter la fine croûte de terre durcie par la pluie *(voir ces deux gestes illustrés sur [Premiers gestes](/premiers-gestes))*. Pourquoi dit-on qu'un binage économise l'eau ? D'une part, vous **supprimez les herbes concurrentes** qui transpiraient activement l'eau de votre planche ; d'autre part, en **brisant la croûte superficielle**, vous facilitez la pénétration de la pluie ou de l'arrosage suivant et limitez l'évaporation par remontée capillaire **sur un sol nu croûté encore humide en profondeur** (sans jamais égaler l'efficacité anti-évaporation d'un vrai paillage organique). Dans les deux cas, ne grattez **jamais plus profond que 2 cm**, et agissez toujours **par temps sec et ensoleillé** (si vous sarclez juste avant la pluie, les jeunes pousses se repiquent toutes seules !).
 :::
 
 ## Atelier interactif : simulez un faux-semis sur votre planche de carottes
 
-Comparez ce qui se passe sur une planche de carottes selon que vous faites un **faux-semis** ou non, selon la **profondeur de votre sarcloir** (2 cm vs 15 cm) et la **météo du jour du sarclage** !
+Comparez ce qui se passe sur une planche de carottes selon que vous faites un **faux-semis** ou non, selon la **profondeur de votre sarcloir** (2 cm contre 15 cm) et la **météo du jour du sarclage** !
 
 {{widget:simulateur-faux-semis|Simulateur interactif : testez l'effet du faux-semis et de la profondeur de travail}}

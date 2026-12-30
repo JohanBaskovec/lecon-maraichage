@@ -48,7 +48,7 @@ const CASES = [
       "Vos sillons de 5 mm sèchent en trois heures chaque après-midi alors que les carottes mettent 18 jours à germer.",
     options: [
       {
-        label: "Faux-semis préalable + toile de jute humide posée sur le rang (brumisée tous les 2 j), inspectée chaque matin dès J+8 pour la retirer pile à l'émergence",
+        label: "Faux-semis préalable + toile de jute humide posée sur le rang (brumisée tous les 2 jours), inspectée chaque matin dès J+8 pour la retirer pile à l'émergence",
         ok: true,
         feedback:
           "Technique incontournable ! La toile de jute maintient une humidité parfaite dans les 5 mm de surface sans former de croûte de battance.",
@@ -68,10 +68,10 @@ const CASES = [
       "Fin juillet, les deux tiers des fanes de vos oignons jaunissent et se couchent naturellement. Comment optimiser la conservation jusqu'en avril ?",
     options: [
       {
-        label: "Arrosage stoppé 3 semaines avant, arrachage par jour sec, curing 10–15 j à l'ombre ventilée jusqu'à collet papier, puis stockage au froid sec (0–4 °C, 65–70 % HR)",
+        label: "Arrosage stoppé 3 semaines avant, arrachage par jour sec, affinage (curing) 10–15 jours à l'ombre ventilée jusqu'au collet papier, puis stockage au froid sec (0–4 °C, 65–70 % HR)",
         ok: true,
         feedback:
-          "Zéro perte ! Le curing scelle le collet contre Botrytis, et le froid sec (0–4 °C, 65–70 % HR) assure 9 mois de garde : l'oignon germe au contraire le plus vite entre 10 et 15 °C (à la différence des courges d'hiver à 12–16 °C et de l'ail au sec à 15–18 °C hors chambre froide à −1/0 °C, car la dormance de l'ail se lève entre 4 et 10 °C).",
+          "Zéro perte ! L'affinage (curing) scelle le collet contre Botrytis, et le froid sec (0–4 °C, 65–70 % HR) assure 9 mois de garde : l'oignon germe au contraire le plus vite entre 10 et 15 °C (à la différence des courges d'hiver à 12–16 °C et de l'ail au sec à 15–18 °C hors chambre froide à −1/0 °C, car la dormance de l'ail se lève entre 4 et 10 °C).",
       },
       {
         label: "Arroser abondamment avant d'arracher, laver les bulbes au jet et les ranger dans du sable humide à 6 °C",
@@ -114,6 +114,6 @@ mountCaseQuizWidget({
   resetLabel: "Recommencer les 5 cas",
   minPassScore: 4,
   passMessage: (s, t) => `Impeccable (${s}/${t}) ! Vos levées lentes et vos bulbes de garde sont sécurisés.`,
-  failMessage: (s, t, m) => `${s}/${t} — relisez photopériode, habillage et curing pour décrocher ${m}/${t}.`,
+  failMessage: (s, t, m) => `${s}/${t} — relisez photopériode, habillage et affinage (curing) pour décrocher ${m}/${t}.`,
   cases: CASES,
 });

@@ -12,7 +12,7 @@
     </header>
 
     <div class="wild-safety-banner" role="note" aria-label="Règles vitales de sécurité en cueillette sauvage">
-      <strong>Règle absolue du cueilleur prudent :</strong> ne consommez <em>jamais</em> une plante sans l'avoir identifiée à 100 % sur au moins <strong>3 critères botaniques indépendants</strong> (feuille, tige/pétiole, fleur/odeur). Le moindre doute = on laisse sur place. En zone d'<strong>échinococcose alvéolaire</strong> (Est/Nord-Est, baies/plantes &lt; 50 cm) ou sur plantes de zones humides (douve du foie), une <strong>cuisson &gt; 65 °C</strong> est indispensable.
+      <strong>Règle absolue du cueilleur prudent :</strong> ne consommez <em>jamais</em> une plante sans l'avoir identifiée à 100 % sur au moins <strong>3 critères botaniques indépendants</strong> (feuille, tige/pétiole, fleur/odeur). Au moindre doute, laissez sur place. En zone d'<strong>échinococcose alvéolaire</strong> (Est/Nord-Est, baies et plantes &lt; 50 cm) ou sur plantes de zones humides (douve du foie), une <strong>cuisson &gt; 65 °C</strong> est indispensable.
     </div>
 
     <section class="companion-matrix-card" id="wild-guide-card" aria-labelledby="wild-guide-title">
@@ -94,11 +94,11 @@
         </div>
 
         <div class="choice-pills" role="group" aria-label="Filtrer par statut de consommation">
-          <button type="button" class="pill-btn is-active" aria-pressed="true" data-wild-edibility="all">Tous statuts</button>
+          <button type="button" class="pill-btn is-active" aria-pressed="true" data-wild-edibility="all">Tous les statuts</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="comestible">Comestible direct</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="cuisson-obligatoire">Cuisson / lessivage requis</button>
           <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="externe-utilitaire">Usage externe / artisanal</button>
-          <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="toxique">☠ Toxique / Invasive</button>
+          <button type="button" class="pill-btn" aria-pressed="false" data-wild-edibility="toxique">☠ Toxique / invasive</button>
         </div>
 
         <div class="choice-pills" role="group" aria-label="Filtrer par niveau d'identification">
@@ -133,7 +133,7 @@
             <div class="animal-pill-row">
               <span class="crop-family-pill">{{ p.category_label }}</span>
               <span class="wild-edibility-pill {% if p.edibility == "comestible" %}is-edible{% else if p.edibility == "cuisson-obligatoire" %}is-cook{% else if p.edibility == "toxique" %}is-toxic{% else %}is-external{% endif %}">
-                {% if p.edibility == "comestible" %}Comestible{% else if p.edibility == "cuisson-obligatoire" %}Cuisson / traitement{% else if p.edibility == "toxique" %}{% if p.slug == "berce-du-caucase" || p.slug == "ambroisie-armoise" || p.slug == "renouee-du-japon" %}☠ Invasive / Toxique{% else %}☠ Toxique / Mortelle{% endif %}{% else %}Externe / utilitaire{% endif %}
+                {% if p.edibility == "comestible" %}Comestible{% else if p.edibility == "cuisson-obligatoire" %}Cuisson / traitement{% else if p.edibility == "toxique" %}{% if p.slug == "berce-du-caucase" || p.slug == "ambroisie-armoise" || p.slug == "renouee-du-japon" %}☠ Invasive / toxique{% else %}☠ Toxique / mortelle{% endif %}{% else %}Externe / utilitaire{% endif %}
               </span>
             </div>
             <h2>{{ p.name }}</h2>
@@ -174,7 +174,7 @@
           </div>
         </div>
 
-        <a class="glossary-link" href="/cours/{{ p.chapter_slug }}">Approfondir au Chapitre {{ p.chapter_number }} →</a>
+        <a class="glossary-link" href="/cours/{{ p.chapter_slug }}">Approfondir au chapitre {{ p.chapter_number }} →</a>
       </article>
       {% endfor %}
     </div>

@@ -31,7 +31,7 @@ explanation = "Le xylème fait monter la sève brute (eau et ions minéraux diss
 kind = "boolean"
 id = "plante-q3"
 image = "graines-comparaison-taille.webp"
-prompt = "Vrai ou faux : une minuscule graine de carotte ou de laitue doit être enterrée à 5 cm de profondeur pour rester bien protégée du sec."
+prompt = "Vrai ou Faux : Une minuscule graine de carotte ou de laitue doit être enterrée à 5 cm de profondeur pour rester bien protégée du sec."
 answer = false
 explanation = "Faux ! Une petite graine ne possède qu'une minuscule réserve nutritive (dans son albumen chez la carotte ou ses cotylédons chez la laitue). Enterrée à 5 cm, elle épuise tout son carburant dans l'obscurité avant d'atteindre la lumière. On sème toujours à 2 à 3 fois l'épaisseur de la graine."
 

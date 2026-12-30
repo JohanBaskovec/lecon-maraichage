@@ -51,7 +51,7 @@ const CASES = [
         label: "Palissage vertical sur treillis/ficelle (1,80 m), suppression des 3 premiers fruits des 40 cm bas pour bâtir les racines, et arrosage régulier au pied sous paillis",
         ok: true,
         feedback:
-          "Méthode pro ! Les fruits restent droits, propres, sans amertume hydrique, et l'air circule librement entre les feuilles.",
+          "Méthode éprouvée ! Les fruits restent droits, propres, sans amertume hydrique, et l'air circule librement entre les feuilles.",
       },
       {
         label: "Laisser courir au sol sans paillage et espacer les arrosages de 12 jours",

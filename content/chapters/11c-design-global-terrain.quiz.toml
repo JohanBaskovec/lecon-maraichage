@@ -1,4 +1,4 @@
-title = "Contrôle du chapitre 11.3 — Design global du lieu (Masterplan), zonage, flux & cartes IGN/BRGM"
+title = "Contrôle du chapitre 11.3 — Design global du lieu (masterplan), zonage, flux & cartes IGN/BRGM"
 intro = "Huit questions pratiques sur l'échelle de permanence de Yeomans, le zonage 0 à 5, le dimensionnement des allées, l'ombre hivernale des arbres et la lecture des cartes publiques gratuites en France."
 
 [[questions]]
@@ -56,7 +56,7 @@ explanation = "On calibre chaque voie à son usage maximal réel : 0,35–0,45 m
 [[questions]]
 id = "masterplan-q5"
 kind = "choice"
-prompt = "Quel portail cartographique public gratuit français permet de vérifier simultanément les risques d'inondation (PPRI) et l'aléa de Retrait-Gonflement des Argiles (RGA) qui fissure citernes en béton et serres en verre ?"
+prompt = "Quel portail cartographique public gratuit français permet de vérifier simultanément les risques d'inondation (PPRI) et l'aléa de retrait-gonflement des argiles (RGA) qui fissure citernes en béton et serres en verre ?"
 options = [
   "Géorisques (georisques.gouv.fr)",
   "Uniquement un géomètre-expert payant",
@@ -64,7 +64,7 @@ options = [
   "Le registre des marques de l'INPI"
 ]
 correct_index = 0
-explanation = "Géorisques centralise gratuitement les cartes d'inondation (PPRI/ZIP), de Retrait-Gonflement des Argiles (RGA), de feux de forêt (OLD), de mouvements de terrain et de radon — indispensable avant d'implanter serres, bâtiments ou citernes."
+explanation = "Géorisques centralise gratuitement les cartes d'inondation (PPRI/ZIP), de retrait-gonflement des argiles (RGA), de feux de forêt (OLD), de mouvements de terrain et de radon — indispensable avant d'implanter serres, bâtiments ou citernes."
 
 [[questions]]
 id = "masterplan-q6"
@@ -77,7 +77,7 @@ options = [
   "Elle remplace la déclaration préalable en mairie"
 ]
 correct_index = 1
-explanation = "L'historique photographique IGN (combiné à InfoTerre BRGM / BASIAS) dévoile la mémoire cachée du terrain : zones remblayées, anciennes mares où l'eau reviendra en hiver, anciens vergers ou activités polluantes passées."
+explanation = "L'historique photographique IGN (combiné à InfoTerre BRGM / CASIAS (ex-BASIAS)) dévoile la mémoire cachée du terrain : zones remblayées, anciennes mares où l'eau reviendra en hiver, anciens vergers ou activités polluantes passées."
 
 [[questions]]
 id = "masterplan-q7"

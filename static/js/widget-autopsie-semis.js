@@ -63,10 +63,10 @@ const CASES = [
     options: [
       {
         label:
-          "Triple piège (trop profond + sol sec + chaleur > 25 °C = thermodormance) → ressemer quasi en surface (1–2 mm), à la fraîche ou mi-ombre, et garder humide",
+          "Triple piège (trop profond + sol sec + chaleur > 25 °C = thermodormance) → ressemer presque en surface (1–2 mm), à la fraîche ou à mi-ombre, et garder humide",
         ok: true,
         feedback:
-          "Bravo ! La laitue réclame quasi la surface (1–2 mm, un peu de lumière), une fraîcheur continue et entre en thermodormance dès 22–25 °C. En été, semez-la le soir à l'ombre légère !",
+          "Bravo ! La laitue réclame un semis presque en surface (1–2 mm, un peu de lumière), une fraîcheur continue et entre en thermodormance dès 22–25 °C. En été, semez-la le soir à l'ombre légère !",
       },
       {
         label: "Attendre encore trois semaines sans arroser : la laitue adore la grande chaleur sèche",

@@ -120,8 +120,8 @@ if (host) {
 
   const CHECKS = [
     { id: "paillis", label: "Paillis clair épais (10–15 cm) + objectif +1 à +2 % d'humus (sol-éponge)" },
-    { id: "ombre", label: "Haie brise-vent perméable + filet d'ombrage 30–40 % prêt pour pics > 33 °C" },
-    { id: "eau", label: "Stockage d'eau de pluie moustiquairé (cible 80–120 L/m² de potager) et/ou noues" },
+    { id: "ombre", label: "Haie brise-vent perméable + filet d'ombrage 30–40 % prêt pour les pics > 33 °C" },
+    { id: "eau", label: "Stockage d'eau de pluie muni d'une moustiquaire (cible 80–120 L/m² de potager) et/ou noues" },
     { id: "filet", label: "Filet anti-insectes (0,8–1 mm) + routine hebdomadaire zéro micro-gîte moustique tigre" },
   ];
 
@@ -168,7 +168,7 @@ if (host) {
     let chillNote = `Dormance encore suffisante (${futureChill} h) pour la plupart des fruitiers, mais privilégiez les porte-greffes vigoureux et floraisons tardives.`;
     if (futureChill < 650) {
       chillWarn = "danger";
-      chillNote = `Alerte heures de froid (${futureChill} h, −${chillPct} %) : cassissiers, cerisiers et pommiers exigeants (> 800 h) souffriront de débourrement erratique ! Basculez vers figuier, kaki, grenadier, amandier, olivier et variétés bas-froid.`;
+      chillNote = `Alerte heures de froid (${futureChill} h, −${chillPct} %) : cassissiers, cerisiers et pommiers exigeants (> 800 h) souffriront de débourrement erratique ! Basculez vers figuier, kaki, grenadier, amandier, olivier et variétés peu exigeantes en froid.`;
     } else if (futureChill < 850) {
       chillWarn = "warn";
       chillNote = `Zone charnière (${futureChill} h, −${chillPct} %) : évitez les variétés très exigeantes en froid (cassissier en plein soleil, certains pommiers nordiques) et anticipez les gelées tardives sur floraisons avancées.`;
@@ -195,7 +195,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Heures de froid estimées (0–7,2 °C)</span>
             <strong class="calc-kpi-val ${chillWarn === "danger" ? "is-danger" : ""}">≈ ${futureChill} h</strong>
-            <small>−${sc.chillLoss} h (−${chillPct} %) vs ~${reg.baseChill} h historiques</small>
+            <small>−${sc.chillLoss} h (−${chillPct} %) contre ~${reg.baseChill} h historiques</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Jours très chauds (&gt; 35 °C / an)</span>
@@ -218,7 +218,7 @@ if (host) {
         </div>
 
         <div class="lab-subpanel" style="margin-top:0.85rem;">
-          <h4>Check-list résilience eau, ombre &amp; protection : ${state.checked.size} / ${CHECKS.length}</h4>
+          <h4>Liste de contrôle résilience eau, ombre &amp; protection : ${state.checked.size} / ${CHECKS.length}</h4>
           <div style="display:grid;gap:0.45rem;margin-top:0.45rem;">
             ${CHECKS.map(
               (c) => `

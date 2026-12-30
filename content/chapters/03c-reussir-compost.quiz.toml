@@ -1,11 +1,11 @@
 title = "Contrôle de connaissances — Réussir son compost domestique"
-intro = "Vérifiez que vous maîtrisez l'équilibre Carbone/Azote (C/N), le compostage à chaud et à froid, le dépannage du bac et la vigilance herbicides."
+intro = "Vérifiez que vous maîtrisez l'équilibre carbone/azote (C/N), le compostage à chaud et à froid, le dépannage du bac et la vigilance herbicides."
 
 [[questions]]
 kind = "boolean"
 id = "compost-q1"
 image = "tas-compost-couches.webp"
-prompt = "Vrai ou faux : un tas de compost composé uniquement de tontes de gazon fraîches se transforme vite en un compost inodore et aéré."
+prompt = "Vrai ou Faux : Un tas de compost composé uniquement de tontes de gazon fraîches se transforme vite en un compost inodore et aéré."
 answer = false
 explanation = "Faux ! Trop d'azote et d'humidité sans matières brunes carbonées (C/N trop bas) tasse le tas, chasse l'oxygène et déclenche une fermentation anaérobie malodorante (ammoniac NH₃, œuf pourri H₂S). On suit toujours la règle pratique des seaux : 1 vert pour 1 à 2 bruns."
 
@@ -38,7 +38,7 @@ explanation = "Une odeur d'œuf pourri (H₂S) et un aspect gluant signalent un 
 [[questions]]
 kind = "choice"
 id = "compost-q4"
-prompt = "Quelle précaution indispensable prendre avant d'épandre gratuitement de la paille, du foin ou du fumier de cheval provenant d'une ferme NON biologique ?"
+prompt = "Quelle précaution indispensable faut-il prendre avant d'épandre gratuitement de la paille, du foin ou du fumier de cheval provenant d'une ferme NON biologique ?"
 options = [
   "S'assurer de l'absence d'herbicides persistants (aminopyralide, clopyralide, piclorame), au besoin par un bio-essai sur graines de haricot",
   "Le laisser simplement deux semaines au soleil pour détruire tous les résidus",
@@ -56,6 +56,6 @@ steps = [
   "Installer le bac à mi-ombre directement sur la terre nue (avec grillage ≤ 10–13 mm dessous si rongeurs)",
   "Alterner chaque seau de matières vertes avec 1 à 2 seaux de matières brunes sèches",
   "Recouvrir chaque apport de cuisine d'un peu de brun sec et brasser légèrement une fois par mois",
-  "Laisser mûrir 4 à 6 mois jusqu'à obtenir un terreau sombre, froid et parfumé au sous-bois"
+  "Laisser mûrir 4 à 6 mois jusqu'à obtenir un terreau sombre, froid et à l'odeur de sous-bois"
 ]
 explanation = "Posé sur terre nue à mi-ombre, équilibré en C/N (1 vert pour 1–2 bruns), couvert après chaque apport et mûri jusqu'à refroidissement complet, le composteur produit un amendement sûr et totalement inodore."

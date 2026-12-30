@@ -44,7 +44,7 @@ if (host) {
     }
     if (s.yardM2 < minYardM2 && minYardM2 > 0) {
       verdict = "warn";
-      alerts.push(`Parcours trop petit (${s.yardM2} m² vs ~${minYardM2} m² conseillés) : l'herbe disparaîtra vite, créant boue, odeurs et parasitisme.`);
+      alerts.push(`Parcours trop petit (${s.yardM2} m² contre environ ${minYardM2} m² conseillés) : l'herbe disparaîtra vite, créant boue, odeurs et parasitisme.`);
     }
     if (!s.hasFence && totalBirds > 0) {
       verdict = "warn";
@@ -62,7 +62,7 @@ if (host) {
       alerts.push("Poules : mettez toujours à disposition eau fraîche, grit siliceux (pour le gésier) et coquilles broyées (calcium de ponte).");
     }
     if (s.ducks > 0) {
-      alerts.push("Canards coureurs : prévoyez un bassin profond de 15–20 cm renouvelé chaque jour sur caillebotis (jamais de mare naturelle à amphibiens !) et un sex-ratio de 1 mâle pour 3 à 5 femelles (ou que des femelles).");
+      alerts.push("Canards coureurs : prévoyez un bassin profond de 15–20 cm renouvelé chaque jour sur caillebotis (jamais de mare naturelle à amphibiens !) et une proportion de 1 mâle pour 3 à 5 femelles (ou uniquement des femelles).");
     }
     if (s.rabbits > 0) {
       alerts.push("Lapins : foin sec à volonté et INTERDICTION absolue de tontes de pelouse (fermentation rapide mortelle) ; distinguez crottes sèches pures (directes en surface) et litière urinée (à composter).");
@@ -111,7 +111,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Budget grain bio &amp; temps</span>
             <strong class="calc-kpi-val">~${r.grainCostYear.toLocaleString("fr-FR")} € / an</strong>
-            <small>~${r.dailyMin} min/jour · surface min. ${r.minYardM2.toLocaleString("fr-FR")} m²</small>
+            <small>~${r.dailyMin} min/jour · surface minimale : ${r.minYardM2.toLocaleString("fr-FR")} m²</small>
           </div>
         </div>
 

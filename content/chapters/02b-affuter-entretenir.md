@@ -16,7 +16,7 @@ Supprimez l'un des deux et la rouille devient chimiquement impossible ! La méth
 Si vous venez de couper des feuilles touchées par une maladie avant de passer à un plant sain, adaptez simplement le nettoyage :
 - **Après le mildiou** (tomates, pommes de terre — [chapitre 7.2](/cours/maladies-et-diagnostics)) : un **lavage soigneux à l'eau savonneuse suivi d'un séchage complet** suffit efficacement à éliminer ses sporanges fragiles.
 - **Après une bactériose** : essuyez la lame propre à l'**alcool à 70°** (au moins 30 secondes de contact).
-- **En cas de suspicion de virus ou de champignon persistant** : après lavage au savon, trempez la lame **1 à 5 minutes** dans de l'**eau de Javel diluée** (~0,5–1 % de chlore actif, soit 1 volume de Javel ménagère à 2,6 % pour 2 à 4 volumes d'eau), puis **rincez aussitôt à l'eau claire, séchez et huilez** pour éviter la corrosion *(les protocoles avancés anti-virus en pépinière sont détaillés aux [chapitres 7.2](/cours/maladies-et-diagnostics) et [19.1](/cours/pepiniere-professionnelle-plants))*.
+- **En cas de suspicion de virus ou de champignon persistant** : après lavage au savon, trempez la lame **1 à 5 minutes** dans de l'**eau de Javel diluée** (environ 0,5 à 1 % de chlore actif, soit 1 volume de Javel ménagère à 2,6 % pour 2 à 4 volumes d'eau), puis **rincez aussitôt à l'eau claire, séchez et huilez** pour éviter la corrosion *(les protocoles avancés anti-virus en pépinière sont détaillés aux [chapitres 7.2](/cours/maladies-et-diagnostics) et [19.1](/cours/pepiniere-professionnelle-plants))*.
 
 **Ne passez jamais la lame à la flamme** : la chaleur fait perdre sa trempe à l'acier (voir ci-dessous) ! Pensez aussi à vous laver les mains au savon avant de toucher vos plants sains.
 :::
@@ -42,7 +42,7 @@ alt: Coupe aquarelle d'une lame de sarcloir émoussée et arrondie qui écrase l
 badge: À affûter
 ton: terracotta
 titre: Lame émoussée
-meta: Écrase les tiges · demande 2× plus d'effort
+meta: Écrase les tiges · demande deux fois plus d'effort
 
 Une arête arrondie glisse sur les jeunes pousses au lieu de les trancher net et fatigue vite les épaules.
 
@@ -98,7 +98,7 @@ ton: forest
 titre: 2. Biseau extérieur seul (0 jeu)
 meta: Les 4 étapes exactes d'affûtage
 
-1. Nettoyer sève et résine au savon *(ou alcool 70° pendant 30 s si bactériose)*.
+1. Nettoyer sève et résine au savon *(ou à l'alcool à 70° pendant 30 s en cas de bactériose)*.
 2. Suivre le **biseau extérieur à 20–25°** en poussant du talon vers la pointe.
 3. Passer 1 coup **100 % à plat** côté interne uniquement pour ôter le morfil.
 4. Huiler le pivot et les lames.
@@ -120,16 +120,16 @@ image: carte-secateur-coupes.webp
 alt: Comparaison aquarelle entre un rameau coupé franchement et lisse et une tige mâchée et écorchée
 badge: Résultat
 ton: ochre
-titre: 4. Coupe franche vs tige mâchée
+titre: 4. Coupe franche ou tige mâchée
 meta: Santé de la plante après la taille
 
-- **Coupe franche & lisse** : cicatrisation (subérisation) rapide.
-- **Tige mâchée / écorchée** : porte d'entrée directe aux champignons et bactéries.
+- **Coupe franche et lisse** : cicatrisation (subérisation) rapide.
+- **Tige mâchée ou écorchée** : porte d'entrée directe pour les champignons et les bactéries.
 :::
 
 ## Nourrir ses manches en frêne : bois vivant, zéro ampoule
 
-Pourquoi les meilleurs outils traditionnels (grelinette, râteau, sarcloir) ont-ils des manches en **frêne** (*Fraxinus excelsior*) ? Parce que les fibres longues et droites du frêne absorbent les vibrations et résistent remarquablement à la flexion sans casser sec. Mais le bois est une matière hygroscopique : exposé au soleil puis à la pluie, il gonfle, se rétracte, **grise et forme des échardes** qui blessent les mains.
+Pourquoi les meilleurs outils traditionnels (grelinette, râteau, sarcloir) ont-ils des manches en **frêne** (*Fraxinus excelsior*) ? Parce que les fibres longues et droites du frêne absorbent les vibrations et résistent remarquablement à la flexion sans casser net. Mais le bois est une matière hygroscopique : exposé au soleil puis à la pluie, il gonfle, se rétracte, **grise et forme des échardes** qui blessent les mains.
 
 Une fois par an (à l'automne ou avant le printemps), offrez-leur un soin de 5 minutes :
 - **Poncez légèrement** au papier de verre fin (grain 120–180) les zones devenues rugueuses.
@@ -139,14 +139,14 @@ Une fois par an (à l'automne ou avant le printemps), offrez-leur un soin de 5 m
 {{figure:manche-frene-huile-lin.webp|Planche 3 — À gauche, un manche en frêne oublié dehors, grisé, fendu et source d'échardes. À droite, un manche nourri une fois par an à l'huile de lin : bois souple, doré, imperméable et doux dans la paume.|Comparaison aquarelle d'un manche en bois fissuré non entretenu et d'un manche en frêne nourri à l'huile de lin}}
 
 :::attention Sécurité incendie avec les chiffons d'huile de lin !
-L'huile de lin sèche par oxydation (réaction exothermique qui dégage de la chaleur). **Ne roulez jamais en boule un chiffon imbibé d'huile de lin dans une poubelle ou un tas** : il peut s'échauffer jusqu'à s'enflammer spontanément ! Étendez-le toujours bien à plat dehors (à l'écart de tout matériau combustible) jusqu'à ce qu'il soit parfaitement sec et durci, OU maintenez-le totalement immergé dans un récipient métallique ou en verre fermé rempli d'eau (un simple rinçage ne suffit pas : l'oxydation reprend dès que l'eau s'évapore !).
+L'huile de lin sèche par oxydation (réaction exothermique qui dégage de la chaleur). **Ne roulez jamais en boule un chiffon imbibé d'huile de lin dans une poubelle ou un tas** : il peut s'échauffer jusqu'à s'enflammer spontanément ! Étendez-le toujours bien à plat dehors (à l'écart de tout matériau combustible) jusqu'à ce qu'il soit parfaitement sec et durci, **ou** maintenez-le totalement immergé dans un récipient métallique ou en verre fermé rempli d'eau (un simple rinçage ne suffit pas : l'oxydation reprend dès que l'eau s'évapore !).
 :::
 
 ## Rangement au sec et hivernage hors gel
 
 Deux derniers réflexes prolongent la vie de tout votre matériel sans effort :
 
-- **Suspendre hors du sol humide** : rangez vos outils sur des crochets muraux ou un râtelier dans un abri ventilé (jamais posés directement sur une terre battue humide ou un béton qui condense, qui pourrissent les manches et piquent l'acier).
+- **Suspendre hors du sol humide** : rangez vos outils sur des crochets muraux ou un râtelier dans un abri ventilé — jamais posés directement sur une terre battue humide ou un béton sujet à la condensation, qui font pourrir les manches et piquent l'acier.
 - **Vidanger tout circuit d'eau avant les premières gelées (< 0 °C)** : en passant à l'état de glace, l'eau augmente d'environ **9 % de volume** — une dilatation irrésistible qui fend arrosoirs pleins, raccords, robinets, tuyaux, oyas exposées et cuves d'eau de pluie. Videz-les complètement à l'automne et laissez les robinets de cuve ouverts (ou démontés à l'abri) jusqu'au printemps.
 
 ## Atelier pratique : 5 diagnostics d'entretien d'outils

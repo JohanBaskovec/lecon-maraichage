@@ -4,10 +4,10 @@ const host = document.querySelector('[data-widget="atelier-viabilisation-couts"]
 
 if (host) {
   const ANC_OPTIONS = {
-    collectif: { label: "Tout-à-l'égout (PFAC + raccord)", baseMin: 2500, baseMax: 7500 },
+    collectif: { label: "Tout-à-l'égout (PFAC + raccordement)", baseMin: 2500, baseMax: 7500 },
     epandage: { label: "ANC : Fosse toutes eaux + épandage", baseMin: 6000, baseMax: 9500 },
-    filtre_plante: { label: "ANC : Filtre planté agréé (zéro élec)", baseMin: 9000, baseMax: 14500 },
-    micro_station: { label: "ANC : Micro-station (conso 24h/24)", baseMin: 8000, baseMax: 13000 },
+    filtre_plante: { label: "ANC : Filtre planté agréé (zéro électricité)", baseMin: 9000, baseMax: 14500 },
+    micro_station: { label: "ANC : Micro-station (consommation 24 h/24)", baseMin: 8000, baseMax: 13000 },
   };
 
   const state = {
@@ -51,7 +51,7 @@ if (host) {
     if (state.soilType === "roche") {
       notes.push("Sol rocheux : majoration brise-roche hydraulique (BRH) incluse sur la tranchée VRD.");
     }
-    notes.push("Codes couleur gaines : Rouge (élec ≥ 50 cm / 85 cm carrossable) · Vert (télécom, écart ≥ 20 cm) · Bleu (eau hors gel 0,8–1,0 m) · Marron (EU pente 2 %, toujours sous l'eau potable).");
+    notes.push("Codes couleur des gaines : Rouge (électricité ≥ 50 cm / 85 cm sous zone carrossable) · Vert (télécom, écart ≥ 20 cm) · Bleu (eau hors gel 0,8–1,0 m) · Marron (EU pente 2 %, toujours sous l'eau potable).");
     notes.push("Conformités : Consuel (NF C 15-100, terre ≤ 100 Ω, 30 mA) + SPANC (si ANC) obligatoires avant emménagement.");
     return { trenchMin, trenchMax, totalMin, totalMax, notes, verdict };
   }
@@ -78,7 +78,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Assainissement choisi</span>
             <strong class="calc-kpi-val">${ANC_OPTIONS[state.sanitation].baseMin.toLocaleString("fr-FR")} – ${ANC_OPTIONS[state.sanitation].baseMax.toLocaleString("fr-FR")} €</strong>
-            <small>${state.sanitation === "collectif" ? "PFAC + raccordement privé" : "Étude sol & SPANC inclus"}</small>
+            <small>${state.sanitation === "collectif" ? "PFAC + raccordement privé" : "Étude de sol & SPANC inclus"}</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Budget global indicatif</span>

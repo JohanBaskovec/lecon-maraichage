@@ -34,7 +34,7 @@ const GROUPS = [
   {
     id: "legum",
     label: "Légumineuses",
-    short: "Légum. (+N)",
+    short: "Légumineuses (+N)",
     family: "Fabacées",
     example: "Haricot, pois",
     cls: "rot-legum",
@@ -156,7 +156,7 @@ function mountRotationWidget() {
       <p class="lab-intro">
         Cliquez sur n'importe quelle case pour changer le groupe de légumes.
         <strong>Deux règles d'or :</strong> chaque planche doit accueillir les <strong>4 groupes différents</strong> en 4 ans,
-        et chaque année doit récolter les <strong>4 catégories</strong> sur vos 4 planches !
+        et vous devez récolter chaque année les <strong>4 catégories</strong> sur vos 4 planches !
       </p>
 
       <div class="rot-legend" aria-label="Légende des 4 groupes">

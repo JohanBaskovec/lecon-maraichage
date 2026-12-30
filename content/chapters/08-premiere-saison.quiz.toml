@@ -31,7 +31,7 @@ explanation = "Biologiquement, la plante produit des fleurs dans le but de forme
 [[questions]]
 kind = "boolean"
 id = "saison-q3"
-prompt = "Vrai ou faux : pour récolter de la mâche et des épinards en hiver, il faut les semer dès la fin août ou septembre, alors que l'été n'est pas encore fini."
+prompt = "Vrai ou Faux : Pour récolter de la mâche et des épinards en hiver, il faut les semer dès la fin août ou septembre, alors que l'été n'est pas encore fini."
 answer = true
 explanation = "Vrai ! C'est le grand secret des récoltes hivernales : mâche (Caprifoliacées) et épinards (Amaranthacées) profitent de la douceur et de la lumière de fin d'été pour s'enraciner avant le raccourcissement des jours et les premiers froids."
 

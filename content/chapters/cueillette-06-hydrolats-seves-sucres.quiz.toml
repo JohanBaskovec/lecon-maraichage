@@ -47,7 +47,7 @@ id = "hydro-q4"
 kind = "boolean"
 prompt = "Vrai ou Faux : À l'intérieur des terres, on peut facilement remplacer le sel marin (NaCl) en lactofermentation et dans l'alimentation par de la cendre végétale tamisée (K₂CO₃)."
 answer = false
-explanation = "Faux ! Les cendres végétales apportent surtout du carbonate de potassium (K₂CO₃), très alcalin, et presque aucun sodium (NaCl) : elles ne couvrent pas le besoin physiologique en sodium et font rater les lactofermentations. Le sel marin pur non iodé sans anti-agglomérant coûte ~1 €/kg, ne périme jamais et se stocke facilement au sec (2–3 kg/personne/an)."
+explanation = "Faux ! Les cendres végétales apportent surtout du carbonate de potassium (K₂CO₃), très alcalin, et presque aucun sodium (NaCl) : elles ne couvrent pas le besoin physiologique en sodium et font rater les lactofermentations. Le sel marin pur non iodé sans antiagglomérant coûte ~1 €/kg, ne périme jamais et se stocke facilement au sec (2–3 kg/personne/an)."
 
 [[questions]]
 id = "hydro-q5"

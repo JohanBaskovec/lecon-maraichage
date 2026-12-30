@@ -28,10 +28,10 @@ const CASES = [
       "Votre chambre froide (ou réfrigérateur) est réglée à 3 °C pour les salades et carottes.",
     options: [
       {
-        label: "Dans un local frais à 11–14 °C (Zone 2), hors du frigo à 3 °C qui casse irréversiblement les arômes des tomates et noircit le basilic !",
+        label: "Dans un local frais à 11–14 °C (Zone 2), hors du réfrigérateur à 3 °C qui casse irréversiblement les arômes des tomates et noircit le basilic !",
         ok: true,
         feedback:
-          "Exact ! Le froid du frigo (2–4 °C) détruit les composés volatils de la tomate, noircit le basilic (< 10 °C) et provoque des piqûres de froid (chilling injury) sous 10 °C sur concombres/aubergines, sous 7 °C sur courgettes et sous 4–5 °C sur haricots verts (plages optimales : 10–14 °C tomates/basilic, 7–10 °C courgettes, 5–7 °C haricots verts).",
+          "Exact ! Le froid du réfrigérateur (2–4 °C) détruit les composés volatils de la tomate, noircit le basilic (< 10 °C) et provoque des piqûres de froid (chilling injury) sous 10 °C sur concombres/aubergines, sous 7 °C sur courgettes et sous 4–5 °C sur haricots verts (plages optimales : 10–14 °C tomates/basilic, 7–10 °C courgettes, 5–7 °C haricots verts).",
       },
       {
         label: "Tout mettre à 3 °C avec les carottes pour que ça tienne trois semaines",
@@ -91,7 +91,7 @@ const CASES = [
         label: "Botteler directement au champ (principe de la touche unique), rouler les caisses sur chariot, et installer une table de lavage grillagée à hauteur de hanches (90 cm)",
         ok: true,
         feedback:
-          "C'est le secret de longévité des maraîchers pros : supprimer les gestes doublons et travailler dos droit à hauteur de hanches préserve votre dos ET votre rentabilité !",
+          "C'est le secret de longévité des maraîchers professionnels : supprimer les gestes doublons et travailler dos droit à hauteur de hanches préserve votre dos ET votre rentabilité !",
       },
       {
         label: "Travailler deux heures de plus chaque soir pour compenser",
