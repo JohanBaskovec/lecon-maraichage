@@ -73,7 +73,7 @@ L'erreur classique de première année consiste à acheter 30 sachets à 4 € (
 - **2 racines de fond** : carotte de type *Nantaise* (demi-longue, tolère mieux les sols moyennement profonds), betterave *Détroit* ou *Chioggia*.
 - **3 cultures de saison fraîche et d'hiver** : petit pois nain précoce (*Petit Provençal*), épinard d'hiver (*Géant d'Hiver*), mâche rustique d'hiver (*Coquille de Louviers*, à petite graine — ou *Grosse Graine* pour une récolte plus rapide en automne).
 
-Pour les espèces exigeantes en chaleur dès février-mars (**tomate, poivron, aubergine, basilic**), acheter **4 à 8 plants bio chez un maraîcher local** la première année reste souvent plus économique et plus sûr que d'investir dans des lampes horticoles et des sachets entiers ([Ch. 5.3](/cours/plants-legumes-premieres-recoltes)). Consultez le [répertoire complet des 48 légumes](/legumes) pour ajuster les variétés à votre zone climatique.
+Pour les espèces exigeantes en chaleur dès février-mars (**tomate, poivron, aubergine, basilic**), acheter **4 à 8 plants bio chez un maraîcher local** la première année reste souvent plus économique et plus sûr que d'investir dans des lampes horticoles et des sachets entiers ([Ch. 5.3](/cours/plants-legumes-premieres-recoltes)). Consultez le [répertoire complet des 70 légumes](/legumes) pour ajuster les variétés à votre zone climatique.
 
 ## 4. Durée germinative, règle de Harrington et test sur essuie-tout
 
@@ -83,10 +83,10 @@ Une graine est un embryon vivant qui respire très lentement ([Ch. 1.4](/cours/c
 
 | Durée moyenne de germination viable | Espèces potagères concernées | Conseil pratique d'achat |
 | --- | --- | --- |
-| **Très courte (1 à 2 ans)** | **Panais**, **oignon**, **ciboule**, **salsifis**, **scorsonère**, **cerfeuil**, **poireau** (2 ans), **persil** (2–3 ans) | **Acheter frais chaque année ou tous les 2 ans au maximum** ; test sur essuie-tout systématique dès la deuxième année. |
-| **Moyenne (3 à 4 ans)** | **Carotte**, **haricot**, **petit pois**, **fève**, **maïs doux**, **épinard**, **poivron**, **piment**, **aneth**, **fenouil** | Bien stocker au frais et au sec ; semer légèrement plus dense en année 4. |
-| **Longue (5 à 6 ans)** | **Laitue**, **mâche**, **betterave**, **blette**, **radis**, **navet**, **choux** (tous), **basilic**, **aubergine**, **céleri** | Un sachet familial sert facilement 4 à 5 saisons sans perte de vigueur ! |
-| **Très longue (7 à 10 ans)** | **Tomate**, **courgette**, **courge et potimarron**, **concombre**, **melon**, **chicorée et scarole** | Excellentes graines de collection paysanne : encore > 80 % de germination à 6–8 ans si le stockage est sec et frais. |
+| **Très courte (1 à 2 ans)** | **Panais**, **oignon**, **ciboule**, **maïs doux**, **salsifis**, **scorsonère**, **cerfeuil**, **poireau** (1–2 ans courant, jusqu'à 2–3 ans au frais/sec), **persil** (2–3 ans), **poivron / piment** (2–3 ans) | **Acheter frais chaque année ou tous les 2 ans au maximum** ; test sur essuie-tout systématique dès la deuxième année. |
+| **Moyenne (3 à 4 ans)** | **Carotte**, **haricot**, **petit pois**, **fève**, **épinard**, **aneth**, **fenouil**, **laitue** (3–5 ans), **radis** (4–5 ans) | Bien stocker au frais et au sec ; semer légèrement plus dense en année 4. |
+| **Longue (5 à 6 ans)** | **Mâche**, **betterave**, **blette**, **navet**, **choux** (tous), **basilic**, **aubergine**, **céleri**, **tomate** (5–7 ans) | Un sachet familial sert facilement 4 à 5 saisons sans perte de vigueur ! |
+| **Très longue (6 à 10 ans)** | **Courgette**, **courge et potimarron**, **concombre**, **melon**, **chicorée et scarole** (et **tomate** bien stockée au frais/sec) | Excellentes graines de collection paysanne : encore > 80 % de germination à 6–8 ans si le stockage est sec et frais. |
 
 ### La règle de Harrington : mathématique simple de la conservation
 

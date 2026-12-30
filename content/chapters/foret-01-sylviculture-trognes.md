@@ -4,7 +4,7 @@ On imagine souvent l'autonomie rurale à travers le potager, le verger et le pou
 
 ## 1. Gérer un petit bois (0,5–3 ha) sans jamais l'appauvrir
 
-Une forêt tempérée en bonne santé fabrique chaque année de la biomasse ligneuse grâce à la photosynthèse (6 CO₂ + 6 H₂O + lumière → C₆H₁₂O₆ + 6 O₂), qui fixe environ **0,9 tonne de carbone par mètre cube de bois sec** stocké. En France, un petit bois feuillu produit en moyenne **4 à 7 stères par hectare et par an** selon la fertilité du sol, la pluviométrie et les essences. Toute la sylviculture paysanne tient en une règle mathématique simple : **ne prélevez jamais davantage que l'accroissement annuel biologique**. Ainsi, votre forêt reste indéfiniment debout, fraîche, fertile et productive.
+Une forêt tempérée en bonne santé fabrique chaque année de la biomasse ligneuse grâce à la photosynthèse (6 CO₂ + 6 H₂O + lumière → C₆H₁₂O₆ + 6 O₂), qui stocke environ **0,9 à 1 tonne de CO₂ par mètre cube de bois sec** (soit **~0,25 à 0,30 tonne de carbone élémentaire**, la masse molaire du CO₂ étant 3,67 fois celle du carbone). En France, un petit bois feuillu produit en moyenne **4 à 7 stères par hectare et par an** selon la fertilité du sol, la pluviométrie et les essences. Toute la sylviculture paysanne tient en une règle mathématique simple : **ne prélevez jamais davantage que l'accroissement annuel biologique**. Ainsi, votre forêt reste indéfiniment debout, fraîche, fertile et productive.
 
 Trois grands modes de conduite s'offrent à un petit propriétaire — avec des effets écologiques très différents :
 

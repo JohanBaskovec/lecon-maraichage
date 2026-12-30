@@ -118,40 +118,9 @@ if (host) {
     return { items, okCount, dangerCount };
   }
 
-  function renderAudit() {
+  function renderAuditResults() {
     const a = buildAudit();
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Régime alimentaire du foyer</span>
-          <select class="season-select" data-s="diet">
-            ${Object.entries(DIETS)
-              .map(([k, v]) => `<option value="${k}" ${state.diet === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-              .join("")}
-          </select>
-        </label>
-        <div class="lab-field">
-          <span>Habitude thé / café aux repas</span>
-          <div class="choice-pills">
-            <button type="button" class="pill-btn ${!state.teaWithMeals ? "is-active" : ""}" data-tea="0">Espacé ≥ 1 h 30 des repas</button>
-            <button type="button" class="pill-btn ${state.teaWithMeals ? "is-active" : ""}" data-tea="1">Pris pendant le repas</button>
-          </div>
-        </div>
-      </div>
-
-      <div style="margin-top:0.8rem;padding:0.75rem 0.9rem;border:1px solid var(--border);border-radius:10px;background:var(--surface);">
-        <p style="margin:0 0 0.5rem 0;font-weight:700;">Cochez vos réserves &amp; pratiques hivernales réelles :</p>
-        <div style="display:grid;gap:0.42rem;">
-          ${RESERVES.map(
-            (r) => `
-            <label style="display:flex;gap:0.5rem;align-items:flex-start;cursor:pointer;font-size:0.94rem;">
-              <input type="checkbox" data-chk="${r.id}" ${state.reserves.has(r.id) ? "checked" : ""} style="margin-top:0.2rem;" />
-              <span>${escapeHtml(r.label)}</span>
-            </label>`
-          ).join("")}
-        </div>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.85rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Piliers couverts</span>
@@ -181,7 +150,7 @@ if (host) {
     `;
   }
 
-  function renderNixtamal() {
+  function renderNixtamalResults() {
     const isLime = state.alkali === "chaux";
     const waterL = +(state.cornKg * 3.0).toFixed(1);
     const agentG = Math.round(state.cornKg * (isLime ? 10 : 28));
@@ -190,20 +159,6 @@ if (host) {
     const caGain = isLime ? "≈ 120–150 mg Ca / 100 g (×15–20 !)" : "≈ 40–65 mg Ca / 100 g (selon cendre)";
 
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Poids de maïs grain sec entier : <strong>${state.cornKg.toFixed(1).replace(".", ",")} kg</strong></span>
-          <input type="range" min="0.5" max="10" step="0.5" value="${state.cornKg}" data-r="cornKg" />
-        </label>
-        <div class="lab-field">
-          <span>Agent alcalin (pH 11–12)</span>
-          <div class="choice-pills">
-            <button type="button" class="pill-btn ${isLime ? "is-active" : ""}" data-alkali="chaux">Chaux alimentaire Ca(OH)₂ (1 %)</button>
-            <button type="button" class="pill-btn ${!isLime ? "is-active" : ""}" data-alkali="cendre">Cendre de feuillus tamisée (2,8 %)</button>
-          </div>
-        </div>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">${isLime ? "Chaux éteinte alimentaire Ca(OH)₂" : "Cendre blanche de feuillus tamisée"}</span>
@@ -230,73 +185,154 @@ if (host) {
     `;
   }
 
-  function update() {
-    host.innerHTML = `
-      <div class="lab-header">
-        <div>
-          <p class="lab-kicker">Nutrition vivrière &amp; biochimie culinaire • Chapitre 17.5</p>
-          <h3>Auditeur nutritionnel d'hiver &amp; Calculateur de nixtamalisation du maïs</h3>
-        </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : "Outil interactif"}</span>
-      </div>
-
-      <div class="choice-pills" style="margin-bottom:0.95rem;">
-        <button type="button" class="pill-btn ${state.tab === "audit" ? "is-active" : ""}" data-tab="audit">1. Audit des 6 micronutriments d'hiver</button>
-        <button type="button" class="pill-btn ${state.tab === "nixtamal" ? "is-active" : ""}" data-tab="nixtamal">2. Calculateur de nixtamalisation (Ca(OH)₂ / cendre)</button>
-      </div>
-
-      ${state.tab === "audit" ? renderAudit() : renderNixtamal()}
-    `;
-
-    host.querySelectorAll("[data-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.tab = btn.dataset.tab;
-        markInteracted();
-        update();
-      });
+  function updateResults() {
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Outil interactif";
+    }
+    const cornVal = host.querySelector("[data-v-corn]");
+    if (cornVal) cornVal.textContent = `${state.cornKg.toFixed(1).replace(".", ",")} kg`;
+    host.querySelectorAll("[data-tea]").forEach((btn) => {
+      btn.classList.toggle("is-active", (btn.dataset.tea === "1") === state.teaWithMeals);
     });
+    host.querySelectorAll("[data-alkali]").forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.alkali === state.alkali);
+    });
+    const out = host.querySelector("[data-results]");
+    if (out) {
+      out.innerHTML = state.tab === "audit" ? renderAuditResults() : renderNixtamalResults();
+    }
+  }
 
-    host.querySelectorAll("[data-s]").forEach((sel) => {
+  function renderControls() {
+    host.querySelectorAll("[data-tab]").forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.tab === state.tab);
+    });
+    const controls = host.querySelector("[data-controls]");
+    if (!controls) return;
+
+    if (state.tab === "audit") {
+      controls.innerHTML = `
+        <div class="lab-controls-grid">
+          <label class="lab-field">
+            <span>Régime alimentaire du foyer</span>
+            <select class="season-select" data-s="diet">
+              ${Object.entries(DIETS)
+                .map(([k, v]) => `<option value="${k}" ${state.diet === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+                .join("")}
+            </select>
+          </label>
+          <div class="lab-field">
+            <span>Habitude thé / café aux repas</span>
+            <div class="choice-pills">
+              <button type="button" class="pill-btn ${!state.teaWithMeals ? "is-active" : ""}" data-tea="0">Espacé ≥ 1 h 30 des repas</button>
+              <button type="button" class="pill-btn ${state.teaWithMeals ? "is-active" : ""}" data-tea="1">Pris pendant le repas</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:0.8rem;padding:0.75rem 0.9rem;border:1px solid var(--border);border-radius:10px;background:var(--surface);">
+          <p style="margin:0 0 0.5rem 0;font-weight:700;">Cochez vos réserves &amp; pratiques hivernales réelles :</p>
+          <div style="display:grid;gap:0.42rem;">
+            ${RESERVES.map(
+              (r) => `
+              <label style="display:flex;gap:0.5rem;align-items:flex-start;cursor:pointer;font-size:0.94rem;">
+                <input type="checkbox" data-chk="${r.id}" ${state.reserves.has(r.id) ? "checked" : ""} style="margin-top:0.2rem;" />
+                <span>${escapeHtml(r.label)}</span>
+              </label>`
+            ).join("")}
+          </div>
+        </div>
+      `;
+    } else {
+      const isLime = state.alkali === "chaux";
+      controls.innerHTML = `
+        <div class="lab-controls-grid">
+          <label class="lab-field">
+            <span>Poids de maïs grain sec entier : <strong data-v-corn>${state.cornKg.toFixed(1).replace(".", ",")} kg</strong></span>
+            <input type="range" min="0.5" max="10" step="0.5" value="${state.cornKg}" data-r="cornKg" />
+          </label>
+          <div class="lab-field">
+            <span>Agent alcalin (pH 11–12)</span>
+            <div class="choice-pills">
+              <button type="button" class="pill-btn ${isLime ? "is-active" : ""}" data-alkali="chaux">Chaux alimentaire Ca(OH)₂ (1 %)</button>
+              <button type="button" class="pill-btn ${!isLime ? "is-active" : ""}" data-alkali="cendre">Cendre de feuillus tamisée (2,8 %)</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    controls.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
         markInteracted();
-        update();
+        updateResults();
       });
     });
 
-    host.querySelectorAll("[data-tea]").forEach((btn) => {
+    controls.querySelectorAll("[data-tea]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.teaWithMeals = btn.dataset.tea === "1";
         markInteracted();
-        update();
+        updateResults();
       });
     });
 
-    host.querySelectorAll("[data-alkali]").forEach((btn) => {
+    controls.querySelectorAll("[data-alkali]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.alkali = btn.dataset.alkali;
         markInteracted();
-        update();
+        updateResults();
       });
     });
 
-    host.querySelectorAll("[data-chk]").forEach((cb) => {
+    controls.querySelectorAll("[data-chk]").forEach((cb) => {
       cb.addEventListener("change", () => {
         if (cb.checked) state.reserves.add(cb.dataset.chk);
         else state.reserves.delete(cb.dataset.chk);
         markInteracted();
-        update();
+        updateResults();
       });
     });
 
-    host.querySelectorAll("[data-r]").forEach((inp) => {
+    controls.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
         markInteracted();
-        update();
+        updateResults();
       });
     });
+
+    updateResults();
   }
 
-  update();
+  host.innerHTML = `
+    <div class="lab-header">
+      <div>
+        <p class="lab-kicker">Nutrition vivrière &amp; biochimie culinaire • Chapitre 17.5</p>
+        <h3>Auditeur nutritionnel d'hiver &amp; Calculateur de nixtamalisation du maïs</h3>
+      </div>
+      <span class="lab-badge" data-badge aria-live="polite"></span>
+    </div>
+
+    <div class="choice-pills" style="margin-bottom:0.95rem;">
+      <button type="button" class="pill-btn is-active" data-tab="audit">1. Audit des 6 micronutriments d'hiver</button>
+      <button type="button" class="pill-btn" data-tab="nixtamal">2. Calculateur de nixtamalisation (Ca(OH)₂ / cendre)</button>
+    </div>
+
+    <div data-controls></div>
+    <div data-results></div>
+  `;
+
+  host.querySelectorAll("[data-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.tab = btn.dataset.tab;
+      markInteracted();
+      renderControls();
+    });
+  });
+
+  renderControls();
 }

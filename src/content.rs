@@ -658,6 +658,7 @@ pub struct CourseCatalog {
     pub calendar_json: String,
     pub diagnostics_json: String,
     pub offline_urls_json: String,
+    pub lexicon_matcher: LexiconMatcher,
 }
 
 pub fn escape_json_for_script(raw: &str) -> String {
@@ -1329,16 +1330,19 @@ impl CourseCatalog {
         }
 
         // Strict validation of every internal Markdown link across all published chapters.
+        let link_targets = LinkValidationTargets {
+            chapters: &valid_chapters,
+            glossary: &seen_glossary_slugs,
+            crops: &seen_crop_slugs,
+            fruits: &seen_fruit_slugs,
+            animals: &seen_animal_slugs,
+            wild_plants: &seen_wild_slugs,
+            mushrooms: &seen_mush_slugs,
+            diagnostics: &seen_diag_cases,
+            sheets: &seen_sheet_ids,
+        };
         for (ch_slug, md_raw) in &chapter_raw_markdowns {
-            validate_internal_markdown_links(
-                md_raw,
-                ch_slug,
-                &valid_chapters,
-                &seen_glossary_slugs,
-                &seen_crop_slugs,
-                &seen_diag_cases,
-                &seen_sheet_ids,
-            )?;
+            validate_internal_markdown_links(md_raw, ch_slug, &link_targets)?;
         }
 
         // Link previous / next published chapters.
@@ -1723,6 +1727,7 @@ impl CourseCatalog {
             calendar_json,
             diagnostics_json,
             offline_urls_json,
+            lexicon_matcher,
         })
     }
 
@@ -1734,15 +1739,23 @@ impl CourseCatalog {
     }
 }
 
+struct LinkValidationTargets<'a> {
+    chapters: &'a HashSet<String>,
+    glossary: &'a HashSet<&'a str>,
+    crops: &'a HashSet<String>,
+    fruits: &'a HashSet<String>,
+    animals: &'a HashSet<String>,
+    wild_plants: &'a HashSet<String>,
+    mushrooms: &'a HashSet<String>,
+    diagnostics: &'a HashSet<String>,
+    sheets: &'a HashSet<&'a str>,
+}
+
 /// Validates every internal Markdown link `[...](/...)` inside chapter prose so dead links fail fast.
 fn validate_internal_markdown_links(
     md: &str,
     chapter_slug: &str,
-    valid_chapters: &HashSet<String>,
-    glossary_slugs: &HashSet<&str>,
-    crop_slugs: &HashSet<String>,
-    diag_ids: &HashSet<String>,
-    sheet_ids: &HashSet<&str>,
+    targets: &LinkValidationTargets<'_>,
 ) -> Result<(), String> {
     let mut rest = md;
     while let Some(pos) = rest.find("](/") {
@@ -1758,7 +1771,7 @@ fn validate_internal_markdown_links(
         let path_no_query = path.split('?').next().unwrap_or(path);
 
         if let Some(slug) = path_no_query.strip_prefix("/cours/") {
-            if !valid_chapters.contains(slug) {
+            if !targets.chapters.contains(slug) {
                 return Err(format!(
                     "Lien interne cassé dans le chapitre {chapter_slug} : {target}"
                 ));
@@ -1766,7 +1779,7 @@ fn validate_internal_markdown_links(
         } else if path_no_query == "/glossaire" {
             if let Some(f) = frag {
                 if let Some(slug) = f.strip_prefix("terme-") {
-                    if !glossary_slugs.contains(slug) {
+                    if !targets.glossary.contains(slug) {
                         return Err(format!(
                             "Lien glossaire cassé dans le chapitre {chapter_slug} : {target}"
                         ));
@@ -1776,9 +1789,49 @@ fn validate_internal_markdown_links(
         } else if path_no_query == "/legumes" {
             if let Some(f) = frag {
                 if let Some(slug) = f.strip_prefix("legume-") {
-                    if !crop_slugs.contains(slug) {
+                    if !targets.crops.contains(slug) {
                         return Err(format!(
                             "Lien légume cassé dans le chapitre {chapter_slug} : {target}"
+                        ));
+                    }
+                }
+            }
+        } else if path_no_query == "/fruits" {
+            if let Some(f) = frag {
+                if let Some(slug) = f.strip_prefix("fruit-") {
+                    if !targets.fruits.contains(slug) {
+                        return Err(format!(
+                            "Lien fruit cassé dans le chapitre {chapter_slug} : {target}"
+                        ));
+                    }
+                }
+            }
+        } else if path_no_query == "/animaux" {
+            if let Some(f) = frag {
+                if let Some(slug) = f.strip_prefix("animal-") {
+                    if !targets.animals.contains(slug) {
+                        return Err(format!(
+                            "Lien animal cassé dans le chapitre {chapter_slug} : {target}"
+                        ));
+                    }
+                }
+            }
+        } else if path_no_query == "/plantes-sauvages" {
+            if let Some(f) = frag {
+                if let Some(slug) = f.strip_prefix("sauvage-") {
+                    if !targets.wild_plants.contains(slug) {
+                        return Err(format!(
+                            "Lien plante sauvage cassé dans le chapitre {chapter_slug} : {target}"
+                        ));
+                    }
+                }
+            }
+        } else if path_no_query == "/champignons" {
+            if let Some(f) = frag {
+                if let Some(slug) = f.strip_prefix("champignon-") {
+                    if !targets.mushrooms.contains(slug) {
+                        return Err(format!(
+                            "Lien champignon cassé dans le chapitre {chapter_slug} : {target}"
                         ));
                     }
                 }
@@ -1786,7 +1839,7 @@ fn validate_internal_markdown_links(
         } else if path_no_query == "/diagnostic" {
             if let Some(f) = frag {
                 if let Some(id) = f.strip_prefix("cas-") {
-                    if !diag_ids.contains(id) {
+                    if !targets.diagnostics.contains(id) {
                         return Err(format!(
                             "Lien diagnostic cassé dans le chapitre {chapter_slug} : {target}"
                         ));
@@ -1795,7 +1848,7 @@ fn validate_internal_markdown_links(
             }
         } else if path_no_query == "/fiches" {
             if let Some(f) = frag {
-                if !sheet_ids.contains(f) {
+                if !targets.sheets.contains(f) {
                     return Err(format!(
                         "Lien fiche cassé dans le chapitre {chapter_slug} : {target}"
                     ));
@@ -1812,9 +1865,6 @@ fn validate_internal_markdown_links(
                 | "/bases-sciences"
                 | "/premiers-gestes"
                 | "/examen"
-                | "/fruits"
-                | "/animaux"
-                | "/plantes-sauvages"
         ) {
             return Err(format!(
                 "Route interne inconnue dans le chapitre {chapter_slug} : {target}"
@@ -2340,6 +2390,7 @@ struct CompiledLexiconRule {
     is_verb_single: bool,
 }
 
+#[derive(Debug, Clone)]
 pub struct LexiconMatcher {
     by_first_word: HashMap<String, Vec<CompiledLexiconRule>>,
 }
@@ -2479,6 +2530,9 @@ impl LexiconMatcher {
                 let is_skip_tag = matches!(
                     tag_name,
                     "a" | "title"
+                        | "header"
+                        | "nav"
+                        | "footer"
                         | "h1"
                         | "h2"
                         | "h3"
@@ -2605,8 +2659,10 @@ fn is_token_char(c: char) -> bool {
     c.is_alphanumeric() || c == '-' || c == 'µ'
 }
 
-/// Short acronyms stay case-sensitive (`pH`, `CAH`, `AB`). Ordinary short nouns
-/// (`Fer`, `eau`, `ion`) match regardless of capitalisation so chapter prose can link them.
+/// Short acronyms (`pH`, `CAH`, `AB`) and 1–2 letter chemical/scientific symbols
+/// (`Ca`, `Cl`, `Fe`, `Aw`, `Bt`, `F1`) stay case-sensitive so `CA` (chiffre d'affaires)
+/// or `cL`/`CL` never false-link. Ordinary 3+ letter nouns (`Fer`, `eau`, `ion`) match
+/// regardless of capitalisation so chapter prose can link them.
 fn is_case_sensitive_short_pattern(raw: &str) -> bool {
     let letters: Vec<char> = raw.chars().filter(|c| c.is_alphabetic()).collect();
     if letters.is_empty() {
@@ -2614,8 +2670,9 @@ fn is_case_sensitive_short_pattern(raw: &str) -> bool {
     }
     let all_upper = letters.iter().all(|c| c.is_uppercase());
     let capitalized = letters[0].is_uppercase() && letters.iter().skip(1).all(|c| c.is_lowercase());
+    let short_symbol = capitalized && letters.len() <= 2;
     let mixed_acronym = letters.iter().any(|c| c.is_uppercase()) && !all_upper && !capitalized;
-    all_upper || mixed_acronym
+    all_upper || short_symbol || mixed_acronym
 }
 
 fn html_entity_len(s: &str) -> Option<usize> {
@@ -2810,7 +2867,10 @@ fn expand_french_verb_forms(infinitive: &str) -> Vec<String> {
         };
         let pres_stem = accented_stem.as_deref().unwrap_or(stem);
 
-        let avoid_bare_e = matches!(infinitive, "bêcher" | "pailler");
+        let avoid_bare_e = matches!(
+            infinitive,
+            "bêcher" | "pailler" | "borner" | "butter" | "pincer"
+        );
         if !avoid_bare_e {
             forms.push(format!("{pres_stem}e"));
             forms.push(format!("{pres_stem}es"));
@@ -3968,5 +4028,48 @@ mod tests {
         assert!(annotated.contains(
             "<span class=\"callout-title-text\">Attention à la putréfaction (<button type=\"button\" class=\"glossary-inline-term glossary-kind-glossary\" data-ref-kind=\"glossary\" data-ref-slug=\"fermentation\">fermentation</button> putride) !</span></div>"
         ));
+    }
+
+    #[test]
+    fn lexicon_matcher_skips_chrome_homonyms_and_case_mismatched_symbols() {
+        let mk = |slug: &str, term: &str, aliases: &[&str]| GlossaryEntry {
+            slug: slug.into(),
+            term: term.into(),
+            category_key: "sol".into(),
+            category_label: "Sol".into(),
+            definition: "Def.".into(),
+            chapter_number: "1.1".into(),
+            chapter_slug: "le-sol-vivant".into(),
+            image: String::new(),
+            image_url: String::new(),
+            aliases: aliases.iter().map(|s| (*s).into()).collect(),
+            initial_letter: "A".into(),
+            definition_html: String::new(),
+        };
+        let glossary = vec![
+            mk("borner", "Borner", &[]),
+            mk("buttage", "Buttage", &["butter"]),
+            mk("pincement-etetage", "Pincement", &["pincer"]),
+            mk("calcium", "Calcium (Ca²⁺)", &["Ca"]),
+            mk("chlorure", "Chlorure", &["Cl⁻"]),
+            mk("compost", "Compost", &[]),
+        ];
+        let matcher = LexiconMatcher::new(&glossary, &[], &[], &[], &[], &[]);
+        let html = "<header><p>Compost</p></header><nav>Compost</nav><main><p>La borne positive, une pince à sertir, une butte de culture, un CA de 40 k€, 25 cL d'eau, chaux CL 90, mais on peut borner, butter, pincer, Ca et du compost.</p></main><footer><p>Compost</p></footer>";
+        let out = matcher.annotate_html(html, None);
+        assert!(out.contains("<header><p>Compost</p></header>"));
+        assert!(out.contains("<nav>Compost</nav>"));
+        assert!(out.contains("<footer><p>Compost</p></footer>"));
+        assert!(!out.contains(">borne</button>"));
+        assert!(!out.contains(">pince</button>"));
+        assert!(!out.contains(">butte</button>"));
+        assert!(!out.contains(">CA</button>"));
+        assert!(!out.contains(">cL</button>"));
+        assert!(!out.contains(">CL</button>"));
+        assert!(out.contains("data-ref-slug=\"borner\">borner</button>"));
+        assert!(out.contains("data-ref-slug=\"buttage\">butter</button>"));
+        assert!(out.contains("data-ref-slug=\"pincement-etetage\">pincer</button>"));
+        assert!(out.contains("data-ref-slug=\"calcium\">Ca</button>"));
+        assert!(out.contains("data-ref-slug=\"compost\">compost</button>"));
     }
 }

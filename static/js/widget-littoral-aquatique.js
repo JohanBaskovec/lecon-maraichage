@@ -85,28 +85,13 @@ if (host) {
     }
   }
 
-  function renderLittoral() {
+  function renderLittoralResults() {
     const e = EXPOSURES[state.exposure];
     const protMin = Math.round(state.hedgeH * 10);
     const protMax = Math.round(state.hedgeH * 15);
     const wallProt = Math.round(state.hedgeH * 4);
 
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Exposition aux embruns &amp; vents marins</span>
-          <select class="season-select" data-s="exposure">
-            ${Object.entries(EXPOSURES)
-              .map(([k, v]) => `<option value="${k}" ${state.exposure === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-              .join("")}
-          </select>
-        </label>
-        <label class="lab-field">
-          <span>Hauteur adulte de votre haie perméable : <strong>${state.hedgeH.toFixed(1).replace(".", ",")} m</strong></span>
-          <input type="range" min="1.5" max="6" step="0.5" value="${state.hedgeH}" data-r="hedgeH" />
-        </label>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Zone calmée (haie 40–50 % poreuse)</span>
@@ -135,7 +120,7 @@ if (host) {
     `;
   }
 
-  function renderAquatique() {
+  function renderAquatiqueResults() {
     const w = WATER_SITES[state.waterSite];
     // Azolla conservative harvest in warm season (May-Sept ~20 weeks): ~0.8 to 1.4 kg fresh / m² / week
     const weeklyFreshMin = +(state.azollaM2 * 0.8).toFixed(1);
@@ -143,21 +128,6 @@ if (host) {
     const hensFed = Math.max(1, Math.round(state.azollaM2 * 3));
 
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Type de point d'eau disponible</span>
-          <select class="season-select" data-s="waterSite">
-            ${Object.entries(WATER_SITES)
-              .map(([k, v]) => `<option value="${k}" ${state.waterSite === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-              .join("")}
-          </select>
-        </label>
-        <label class="lab-field">
-          <span>Surface du bassin clos d'Azolla : <strong>${state.azollaM2} m²</strong></span>
-          <input type="range" min="1" max="20" step="1" value="${state.azollaM2}" data-r="azollaM2" />
-        </label>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Sécurité cresson CRU (anti-douve)</span>
@@ -185,48 +155,109 @@ if (host) {
     `;
   }
 
-  function update() {
-    host.innerHTML = `
-      <div class="lab-header">
-        <div>
-          <p class="lab-kicker">Milieux spécialisés • Chapitre 18.5</p>
-          <h3>Planificateur Potager Littoral &amp; Bassin comestible sécurisé</h3>
-        </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : "Planificateur interactif"}</span>
-      </div>
+  function updateResults() {
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Planificateur interactif";
+    }
+    const hedgeVal = host.querySelector("[data-v-hedge]");
+    if (hedgeVal) hedgeVal.textContent = `${state.hedgeH.toFixed(1).replace(".", ",")} m`;
+    const azollaVal = host.querySelector("[data-v-azolla]");
+    if (azollaVal) azollaVal.textContent = `${state.azollaM2} m²`;
+    const out = host.querySelector("[data-results]");
+    if (out) {
+      out.innerHTML = state.tab === "littoral" ? renderLittoralResults() : renderAquatiqueResults();
+    }
+  }
 
-      <div class="choice-pills" style="margin-bottom:0.95rem;">
-        <button type="button" class="pill-btn ${state.tab === "littoral" ? "is-active" : ""}" data-tab="littoral">1. Potager littoral &amp; haie anti-embruns</button>
-        <button type="button" class="pill-btn ${state.tab === "aquatique" ? "is-active" : ""}" data-tab="aquatique">2. Cressonnière, berges &amp; Azolla</button>
-      </div>
-
-      ${state.tab === "littoral" ? renderLittoral() : renderAquatique()}
-    `;
-
+  function renderControls() {
     host.querySelectorAll("[data-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.tab = btn.dataset.tab;
-        markInteracted();
-        update();
-      });
+      btn.classList.toggle("is-active", btn.dataset.tab === state.tab);
     });
+    const controls = host.querySelector("[data-controls]");
+    if (!controls) return;
 
-    host.querySelectorAll("[data-s]").forEach((sel) => {
+    if (state.tab === "littoral") {
+      controls.innerHTML = `
+        <div class="lab-controls-grid">
+          <label class="lab-field">
+            <span>Exposition aux embruns &amp; vents marins</span>
+            <select class="season-select" data-s="exposure">
+              ${Object.entries(EXPOSURES)
+                .map(([k, v]) => `<option value="${k}" ${state.exposure === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+                .join("")}
+            </select>
+          </label>
+          <label class="lab-field">
+            <span>Hauteur adulte de votre haie perméable : <strong data-v-hedge>${state.hedgeH.toFixed(1).replace(".", ",")} m</strong></span>
+            <input type="range" min="1.5" max="6" step="0.5" value="${state.hedgeH}" data-r="hedgeH" />
+          </label>
+        </div>
+      `;
+    } else {
+      controls.innerHTML = `
+        <div class="lab-controls-grid">
+          <label class="lab-field">
+            <span>Type de point d'eau disponible</span>
+            <select class="season-select" data-s="waterSite">
+              ${Object.entries(WATER_SITES)
+                .map(([k, v]) => `<option value="${k}" ${state.waterSite === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+                .join("")}
+            </select>
+          </label>
+          <label class="lab-field">
+            <span>Surface du bassin clos d'Azolla : <strong data-v-azolla>${state.azollaM2} m²</strong></span>
+            <input type="range" min="1" max="20" step="1" value="${state.azollaM2}" data-r="azollaM2" />
+          </label>
+        </div>
+      `;
+    }
+
+    controls.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
         markInteracted();
-        update();
+        updateResults();
       });
     });
 
-    host.querySelectorAll("[data-r]").forEach((inp) => {
+    controls.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
         markInteracted();
-        update();
+        updateResults();
       });
     });
+
+    updateResults();
   }
 
-  update();
+  host.innerHTML = `
+    <div class="lab-header">
+      <div>
+        <p class="lab-kicker">Milieux spécialisés • Chapitre 18.5</p>
+        <h3>Planificateur Potager Littoral &amp; Bassin comestible sécurisé</h3>
+      </div>
+      <span class="lab-badge" data-badge aria-live="polite"></span>
+    </div>
+
+    <div class="choice-pills" style="margin-bottom:0.95rem;">
+      <button type="button" class="pill-btn is-active" data-tab="littoral">1. Potager littoral &amp; haie anti-embruns</button>
+      <button type="button" class="pill-btn" data-tab="aquatique">2. Cressonnière, berges &amp; Azolla</button>
+    </div>
+
+    <div data-controls></div>
+    <div data-results></div>
+  `;
+
+  host.querySelectorAll("[data-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.tab = btn.dataset.tab;
+      markInteracted();
+      renderControls();
+    });
+  });
+
+  renderControls();
 }

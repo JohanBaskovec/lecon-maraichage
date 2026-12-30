@@ -3886,3 +3886,81 @@ async fn audit_regression_patch_profile_rate_limit_logout_and_tables() {
         "missing legacy logout cookie: {set_cookies:?}"
     );
 }
+
+#[tokio::test]
+async fn course_integrity_quiz_ids_glossary_aliases_and_bases_sciences_chrome() {
+    let catalog = CourseCatalog::load().expect("load embedded course");
+
+    // 1. Every quiz question ID across all 150 chapters must be globally unique
+    let mut seen_qids = std::collections::HashMap::<&str, &str>::new();
+    for ch in catalog.chapters_by_slug.values() {
+        if let Some(quiz) = &ch.quiz {
+            for q in &quiz.questions {
+                if let Some(prev_slug) = seen_qids.insert(q.id(), ch.summary.slug.as_str()) {
+                    panic!(
+                        "Duplicate quiz question ID '{}' in chapters '{}' and '{}'",
+                        q.id(),
+                        prev_slug,
+                        ch.summary.slug
+                    );
+                }
+            }
+        }
+    }
+    assert!(seen_qids.len() >= 840, "expected >= 840 unique quiz IDs");
+
+    // 2. No two glossary entries may collide on the same normalized base term or alias
+    let normalize = |raw: &str| -> String {
+        raw.trim()
+            .to_lowercase()
+            .replace(['à', 'â', 'ä'], "a")
+            .replace(['é', 'è', 'ê', 'ë'], "e")
+            .replace(['î', 'ï'], "i")
+            .replace(['ô', 'ö'], "o")
+            .replace(['ù', 'û', 'ü'], "u")
+            .replace('ç', "c")
+            .replace('œ', "oe")
+    };
+    let mut seen_aliases = std::collections::HashMap::<String, &str>::new();
+    for entry in &catalog.glossary {
+        let base = entry.term.split('(').next().unwrap_or(&entry.term);
+        let mut keys = vec![normalize(base)];
+        for alias in &entry.aliases {
+            keys.push(normalize(alias));
+        }
+        keys.sort();
+        keys.dedup();
+        for key in keys {
+            if let Some(prev_slug) = seen_aliases.insert(key.clone(), entry.slug.as_str()) {
+                if prev_slug != entry.slug {
+                    panic!(
+                        "Glossary alias collision on '{key}' between '{prev_slug}' and '{}'",
+                        entry.slug
+                    );
+                }
+            }
+        }
+    }
+
+    // 3. /bases-sciences must annotate prose without injecting glossary buttons into header/nav/footer
+    let app = test_app();
+    let res = app
+        .clone()
+        .oneshot(Request::get("/bases-sciences").body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    assert_eq!(res.status(), StatusCode::OK);
+    let html = body_text(res).await;
+    if let (Some(h_start), Some(h_end)) = (html.find("<header"), html.find("</header>")) {
+        assert!(
+            !html[h_start..h_end].contains("glossary-inline-term"),
+            "/bases-sciences header must not receive inline glossary buttons"
+        );
+    }
+    if let (Some(f_start), Some(f_end)) = (html.find("<footer"), html.find("</footer>")) {
+        assert!(
+            !html[f_start..f_end].contains("glossary-inline-term"),
+            "/bases-sciences footer must not receive inline glossary buttons"
+        );
+    }
+}

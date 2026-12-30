@@ -148,20 +148,65 @@ function initMushroomsDirectory() {
     `;
   }
 
-  hymSel?.addEventListener("change", renderGuide);
-  modeSel?.addEventListener("change", renderGuide);
-  monthSel?.addEventListener("change", renderGuide);
+  function highlightFromHash() {
+    const hash = window.location.hash;
+    if (!hash || !hash.startsWith("#champignon-")) return;
+    const target = document.getElementById(hash.slice(1));
+    if (!target) return;
+    if (target.hidden) resetFilters();
+    cards.forEach((c) => c.classList.remove("is-highlighted"));
+    target.classList.add("is-highlighted");
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function syncPresetState(activeBtn) {
+    presetBtns.forEach((b) => {
+      const isAct = b === activeBtn;
+      b.classList.toggle("is-active", isAct);
+      b.setAttribute("aria-pressed", isAct ? "true" : "false");
+    });
+  }
+
+  outEl?.addEventListener("click", (e) => {
+    const link = e.target.closest('a[href^="#champignon-"]');
+    if (!link) return;
+    const targetId = link.getAttribute("href").slice(1);
+    const target = document.getElementById(targetId);
+    if (target && target.hidden) {
+      resetFilters();
+    }
+    if (target) {
+      cards.forEach((c) => c.classList.remove("is-highlighted"));
+      target.classList.add("is-highlighted");
+    }
+  });
+
+  hymSel?.addEventListener("change", () => {
+    syncPresetState(null);
+    renderGuide();
+  });
+  modeSel?.addEventListener("change", () => {
+    syncPresetState(null);
+    renderGuide();
+  });
+  monthSel?.addEventListener("change", () => {
+    syncPresetState(null);
+    renderGuide();
+  });
   presetBtns.forEach((btn) =>
     btn.addEventListener("click", () => {
       const [hym, mode] = (btn.getAttribute("data-mush-preset") || "all,all").split(",");
       if (hymSel) hymSel.value = hym;
       if (modeSel) modeSel.value = mode;
       if (monthSel) monthSel.value = "all";
+      syncPresetState(btn);
       renderGuide();
     })
   );
 
+  window.addEventListener("hashchange", highlightFromHash);
   renderGuide();
+  highlightFromHash();
 }
 
 initMushroomsDirectory();

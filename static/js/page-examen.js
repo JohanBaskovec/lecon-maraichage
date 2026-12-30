@@ -176,11 +176,11 @@ function loadTrackBests() {
       Object.assign(map, rawV2);
     }
   } catch {}
-  // Migrate legacy v1 express score if present
+  // Migrate legacy v1 express score if present (only 32-question express runs)
   if (!map.express) {
     try {
       const legacy = JSON.parse(localStorage.getItem(EXAM_BEST_KEY) || "null");
-      if (legacy && Number.isFinite(Number(legacy.score)) && Number(legacy.total) > 0) {
+      if (legacy && Number.isFinite(Number(legacy.score)) && Number(legacy.total) === 32) {
         map.express = {
           score: Number(legacy.score),
           total: Number(legacy.total),
@@ -201,7 +201,7 @@ function saveTrackBest(trackId, entry) {
     map[trackId] = entry;
     try {
       localStorage.setItem(EXAM_TRACKS_BEST_KEY, JSON.stringify(map));
-      if (trackId === "express" || trackId === "grand") {
+      if (trackId === "express") {
         localStorage.setItem(EXAM_BEST_KEY, JSON.stringify(entry));
       }
     } catch {}

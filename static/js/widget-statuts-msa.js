@@ -95,9 +95,9 @@ if (host) {
             <small>${escapeHtml(r.tierDetail)}</small>
           </div>
           <div class="calc-kpi">
-            <span class="calc-kpi-label">Base imposable Micro-BA (13 %)</span>
-            <strong class="calc-kpi-val">${r.microBaBase.toLocaleString("fr-FR")} €</strong>
-            <small>Après abattement forfaitaire 87 %</small>
+            <span class="calc-kpi-label">${state.revenueEur > 120000 ? "Régime fiscal applicable" : "Base imposable Micro-BA (13 %)"}</span>
+            <strong class="calc-kpi-val">${state.revenueEur > 120000 ? "Régime réel obligatoire" : `${r.microBaBase.toLocaleString("fr-FR")} €`}</strong>
+            <small>${state.revenueEur > 120000 ? "Plafond Micro-BA (120 000 € HT) dépassé" : "Après abattement forfaitaire 87 %"}</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Budget certification / an</span>

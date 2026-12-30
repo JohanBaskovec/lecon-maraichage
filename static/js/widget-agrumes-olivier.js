@@ -142,7 +142,7 @@ if (host) {
     }
   }
 
-  function renderVerger() {
+  function renderVergerResults() {
     const sp = SPECIES[state.species];
     const z = ZONES[state.zone];
     const threshold = state.mode === "terre" ? sp.minGround : sp.minPot;
@@ -172,32 +172,6 @@ if (host) {
     const rootstock = state.mode === "terre" ? sp.rootstockGround : sp.rootstockPot;
 
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Espèce fruitière</span>
-          <select class="season-select" data-s="species">
-            ${Object.entries(SPECIES)
-              .map(([k, v]) => `<option value="${k}" ${state.species === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-              .join("")}
-          </select>
-        </label>
-        <label class="lab-field">
-          <span>Votre zone climatique USDA</span>
-          <select class="season-select" data-s="zone">
-            ${Object.entries(ZONES)
-              .map(([k, v]) => `<option value="${k}" ${state.zone === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-              .join("")}
-          </select>
-        </label>
-        <div class="lab-field">
-          <span>Mode de culture</span>
-          <div class="choice-pills">
-            <button type="button" class="pill-btn ${state.mode === "terre" ? "is-active" : ""}" data-mode="terre">Pleine terre</button>
-            <button type="button" class="pill-btn ${state.mode === "pot" ? "is-active" : ""}" data-mode="pot">En pot / orangerie</button>
-          </div>
-        </div>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Rusticité adulte (${state.mode === "terre" ? "pleine terre" : "en pot"})</span>
@@ -226,7 +200,7 @@ if (host) {
     `;
   }
 
-  function renderSaumure() {
+  function renderSaumureResults() {
     const m = BRINE_METHODS[state.method];
     const isDry = state.method === "sel_sec";
     const waterL = isDry ? 0 : +(state.olivesKg * m.waterRatio).toFixed(2);
@@ -235,21 +209,6 @@ if (host) {
     const ashWaterL = m.ashGPerKg ? +(state.olivesKg * 1.0).toFixed(1) : 0;
 
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Méthode naturelle (sans soude NaOH)</span>
-          <select class="season-select" data-s="method">
-            ${Object.entries(BRINE_METHODS)
-              .map(([k, v]) => `<option value="${k}" ${state.method === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-              .join("")}
-          </select>
-        </label>
-        <label class="lab-field">
-          <span>Poids d'olives saines récoltées : <strong>${state.olivesKg.toFixed(1).replace(".", ",")} kg</strong></span>
-          <input type="range" min="0.5" max="15" step="0.5" value="${state.olivesKg}" data-r="olivesKg" />
-        </label>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">${isDry ? "Gros sel marin non iodé (18 %)" : `Sel marin non iodé (${m.saltGPerL} g/L)`}</span>
@@ -276,56 +235,129 @@ if (host) {
     `;
   }
 
-  function update() {
-    host.innerHTML = `
-      <div class="lab-header">
-        <div>
-          <p class="lab-kicker">Arboriculture méditerranéenne &amp; orangerie • Chapitre 16.9</p>
-          <h3>Guide Agrumes, Olivier &amp; Doseur de saumure naturelle d'olives</h3>
-        </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : "Simulateur interactif"}</span>
-      </div>
-
-      <div class="choice-pills" style="margin-bottom:0.95rem;">
-        <button type="button" class="pill-btn ${state.tab === "verger" ? "is-active" : ""}" data-tab="verger">1. Choix porte-greffe &amp; hivernage</button>
-        <button type="button" class="pill-btn ${state.tab === "saumure" ? "is-active" : ""}" data-tab="saumure">2. Doseur saumure d'olives (sans soude)</button>
-      </div>
-
-      ${state.tab === "verger" ? renderVerger() : renderSaumure()}
-    `;
-
-    host.querySelectorAll("[data-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.tab = btn.dataset.tab;
-        markInteracted();
-        update();
-      });
-    });
-
+  function updateResults() {
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Simulateur interactif";
+    }
+    const olivesVal = host.querySelector("[data-v-olives]");
+    if (olivesVal) olivesVal.textContent = `${state.olivesKg.toFixed(1).replace(".", ",")} kg`;
     host.querySelectorAll("[data-mode]").forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.mode === state.mode);
+    });
+    const out = host.querySelector("[data-results]");
+    if (out) {
+      out.innerHTML = state.tab === "verger" ? renderVergerResults() : renderSaumureResults();
+    }
+  }
+
+  function renderControls() {
+    host.querySelectorAll("[data-tab]").forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.tab === state.tab);
+    });
+    const controls = host.querySelector("[data-controls]");
+    if (!controls) return;
+
+    if (state.tab === "verger") {
+      controls.innerHTML = `
+        <div class="lab-controls-grid">
+          <label class="lab-field">
+            <span>Espèce fruitière</span>
+            <select class="season-select" data-s="species">
+              ${Object.entries(SPECIES)
+                .map(([k, v]) => `<option value="${k}" ${state.species === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+                .join("")}
+            </select>
+          </label>
+          <label class="lab-field">
+            <span>Votre zone climatique USDA</span>
+            <select class="season-select" data-s="zone">
+              ${Object.entries(ZONES)
+                .map(([k, v]) => `<option value="${k}" ${state.zone === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+                .join("")}
+            </select>
+          </label>
+          <div class="lab-field">
+            <span>Mode de culture</span>
+            <div class="choice-pills">
+              <button type="button" class="pill-btn ${state.mode === "terre" ? "is-active" : ""}" data-mode="terre">Pleine terre</button>
+              <button type="button" class="pill-btn ${state.mode === "pot" ? "is-active" : ""}" data-mode="pot">En pot / orangerie</button>
+            </div>
+          </div>
+        </div>
+      `;
+    } else {
+      controls.innerHTML = `
+        <div class="lab-controls-grid">
+          <label class="lab-field">
+            <span>Méthode naturelle (sans soude NaOH)</span>
+            <select class="season-select" data-s="method">
+              ${Object.entries(BRINE_METHODS)
+                .map(([k, v]) => `<option value="${k}" ${state.method === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+                .join("")}
+            </select>
+          </label>
+          <label class="lab-field">
+            <span>Poids d'olives saines récoltées : <strong data-v-olives>${state.olivesKg.toFixed(1).replace(".", ",")} kg</strong></span>
+            <input type="range" min="0.5" max="15" step="0.5" value="${state.olivesKg}" data-r="olivesKg" />
+          </label>
+        </div>
+      `;
+    }
+
+    controls.querySelectorAll("[data-mode]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.mode = btn.dataset.mode;
         markInteracted();
-        update();
+        updateResults();
       });
     });
 
-    host.querySelectorAll("[data-s]").forEach((sel) => {
+    controls.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
         markInteracted();
-        update();
+        updateResults();
       });
     });
 
-    host.querySelectorAll("[data-r]").forEach((inp) => {
+    controls.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
         markInteracted();
-        update();
+        updateResults();
       });
     });
+
+    updateResults();
   }
 
-  update();
+  host.innerHTML = `
+    <div class="lab-header">
+      <div>
+        <p class="lab-kicker">Arboriculture méditerranéenne &amp; orangerie • Chapitre 16.9</p>
+        <h3>Guide Agrumes, Olivier &amp; Doseur de saumure naturelle d'olives</h3>
+      </div>
+      <span class="lab-badge" data-badge aria-live="polite"></span>
+    </div>
+
+    <div class="choice-pills" style="margin-bottom:0.95rem;">
+      <button type="button" class="pill-btn is-active" data-tab="verger">1. Choix porte-greffe &amp; hivernage</button>
+      <button type="button" class="pill-btn" data-tab="saumure">2. Doseur saumure d'olives (sans soude)</button>
+    </div>
+
+    <div data-controls></div>
+    <div data-results></div>
+  `;
+
+  host.querySelectorAll("[data-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.tab = btn.dataset.tab;
+      markInteracted();
+      renderControls();
+    });
+  });
+
+  renderControls();
 }

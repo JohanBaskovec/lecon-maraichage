@@ -91,7 +91,7 @@ Toutes les lignées de CPT n'ont pas le même tempérament face au public :
 
 ### Responsabilités légales, randonneurs et budget réel
 
-En droit français (art. 1243 du Code civil), **le propriétaire est entièrement responsable civilement et pénalement de tout dommage causé par son chien** (morsure d'un randonneur, cycliste ou chien de promeneur, accident routier), même en action de protection ! Il faut donc :
+En droit français, **le propriétaire est responsable de plein droit sur le plan civil** de tout dommage causé par son chien (art. 1243 du Code civil : morsure d'un randonneur, cycliste ou chien de promeneur, accident routier), et peut aussi engager sa **responsabilité pénale** en cas de blessures involontaires ou de divagation (Code pénal, art. 222-19-2, 222-20-2 et R. 622-2), même en action de protection ! Il faut donc :
 - Déclarer les chiens dans une **extension RC Pro agricole spécifique CPT** ;
 - Entretenir des **clôtures fiables** (zéro divagation sur route) et poser des **panneaux officiels d'information** en bordure des sentiers (*« Chien de protection au travail : ne pas courir, descendre de vélo, tenir votre chien en laisse, contourner largement »*) ;
 - Assumer le **coût réel d'entretien : 1 200 à 1 800 €/an** (alimentation 650–900 €, vétérinaire 250–350 €, assurance et imprévus 200 €, hors achat du chiot de 800–1 400 € — des aides publiques FEADER/État n'existent que dans les cercles officiels de prédation du loup).

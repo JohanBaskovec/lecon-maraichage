@@ -50,9 +50,17 @@ if (host) {
         return { status, headline, permit: "Sans DP (≤ 3 mois/an)", steps };
       }
       if (state.zone === "STECAL") {
-        const perm = state.surface <= 40 ? "Déclaration préalable (DP)" : "Permis d'aménager / PC";
+        const perm =
+          state.surface <= 20
+            ? "Déclaration préalable (DP)"
+            : state.surface <= 40
+              ? "PC (1 résidence > 20 m²) ou DP (terrain ≥ 2 résidences ≤ 40 m²)"
+              : "Permis de construire / Permis d'aménager";
         headline = `Possible en pastille STECAL — ${perm}`;
-        steps.push("La pastille STECAL du PLU autorise explicitement les résidences démontables permanentes (loi ALUR, R.111-51).");
+        steps.push("La pastille STECAL du PLU autorise explicitement les résidences démontables permanentes (loi ALUR, R.111-51). Pour 1 seule résidence démontable : DP de 5 à 20 m², PC au-delà de 20 m² ; le seuil spécifique de 40 m² (DP / Permis d'aménager, R.421-23 l & R.421-19 m) concerne un terrain accueillant au moins 2 résidences démontables.");
+        if (state.protectedArea) {
+          steps.push("Secteur protégé (ABF / monument historique < 500 m) : avis obligatoire de l'Architecte des Bâtiments de France, matériaux/teintes imposés et délais rallongés.");
+        }
         steps.push("Consuel (si raccordement électrique) et SPANC obligatoires pour les eaux grises même avec toilettes sèches.");
         return { status: "ok", headline, permit: perm, steps };
       }

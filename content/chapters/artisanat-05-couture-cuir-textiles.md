@@ -45,7 +45,7 @@ Partez impérativement d'une **toile 100 % coton ou lin lourde à tissage très 
 
 ### Deux recettes éprouvées & pose à chaud
 - **Formule souple 100 % naturelle (tabliers, sacs de récolte, trousses)** : **65 % cire d'abeille pure** ([Ch. 25.5](/cours/apiculture-abeilles-miel-cire)) + **35 % huile de lin cuite sans plomb** (`~90–110 g/m²`).
-- **Formule « pluie battante » (vestes, guêtres, bâches)** : **50 % cire d'abeille** + **35 % cire dure / paraffine** (ou 25 % huile de lin) + **15 % colophane** (résine de pin pilée qui durcit le film, améliore l'accroche et limite les marques blanches aux plis ; `~110–130 g/m²`).
+- **Formule « pluie battante » (vestes, guêtres, bâches)** : **50 % cire d'abeille** + **35 % cire dure / paraffine** + **15 % colophane** *(ou variante 100 % sans paraffine : **60 % cire d'abeille + 25 % huile de lin + 15 % colophane**)* (résine de pin pilée qui durcit le film, améliore l'accroche et limite les marques blanches aux plis ; `~110–130 g/m²`).
 - **Imprégnation thermique** : badigeonnez au pinceau en **2 couches fines** sur toile tendue, puis passez un **sèche-cheveux chaud** (ou un vieux fer tiède sur papier sulfurisé) pour que la cire pénètre au cœur du fil par capillarité. Laissez durcir **24 à 72 h**, toile suspendue.
 - **Entretien** : **zéro machine, zéro eau chaude, zéro lessive !** Brossez la boue sèche, rincez à l'éponge froide et retouchez les plis usés tous les 1–2 ans.
 

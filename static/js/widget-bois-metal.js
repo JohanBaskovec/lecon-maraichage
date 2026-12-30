@@ -94,19 +94,17 @@ if (host) {
     }
   }
 
-  function update() {
+  function updateResults() {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
       badge.textContent = done ? "✓ Atelier validé" : "Calculateur Bois & Métal";
     }
+    const vDrill = host.querySelector("[data-v-drillD]");
+    if (vDrill) vDrill.textContent = `Ø ${state.drillD.toFixed(1).replace(".", ",")} mm`;
 
-    host.querySelectorAll("[data-tab]").forEach((btn) => {
-      btn.classList.toggle("is-active", btn.dataset.tab === state.mode);
-    });
-
-    const body = host.querySelector("[data-body]");
-    if (!body) return;
+    const res = host.querySelector("[data-results]");
+    if (!res) return;
 
     if (state.mode === "metal") {
       const th = ISO_THREADS[state.thread];
@@ -115,32 +113,8 @@ if (host) {
       const rpmMin = Math.max(120, Math.round(rpm * 0.85));
       const rpmMax = Math.round(rpm * 1.15);
       const needsPilot = state.drillD >= 8;
-      const isDangerSpeed = state.metal === "inox" && rpm > 900;
 
-      body.innerHTML = `
-        <div class="lab-controls-grid">
-          <label class="lab-field">
-            <span>Filetage métrique ISO visé</span>
-            <select class="season-select" data-s="thread">
-              ${Object.entries(ISO_THREADS)
-                .map(([k, v]) => `<option value="${k}" ${state.thread === k ? "selected" : ""}>${k} × ${String(v.pitch).replace(".", ",")} mm (avant-trou ${String(v.drill).replace(".", ",")} mm)</option>`)
-                .join("")}
-            </select>
-          </label>
-          <label class="lab-field">
-            <span>Métal percé / taraudé</span>
-            <select class="season-select" data-s="metal">
-              ${Object.entries(METALS)
-                .map(([k, v]) => `<option value="${k}" ${state.metal === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-                .join("")}
-            </select>
-          </label>
-          <label class="lab-field">
-            <span>Diamètre du foret : <strong>Ø ${state.drillD.toFixed(1).replace(".", ",")} mm</strong></span>
-            <input type="range" min="2.0" max="16.0" step="0.1" value="${state.drillD}" data-r="drillD" />
-          </label>
-        </div>
-
+      res.innerHTML = `
         <div class="calc-kpi-grid" style="margin-top:0.85rem;">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Avant-trou taraudage ${escapeHtml(state.thread)}</span>
@@ -149,7 +123,7 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Vitesse de coupe perçage (Ø ${state.drillD.toFixed(1).replace(".", ",")})</span>
-            <strong class="calc-kpi-val ${isDangerSpeed ? "is-danger" : ""}">${rpmMin}–${rpmMax} tr/min</strong>
+            <strong class="calc-kpi-val">${rpmMin}–${rpmMax} tr/min</strong>
             <small>Cible ≈ ${rpm} tr/min (Vc = ${mt.vc} m/min)</small>
           </div>
           <div class="calc-kpi">
@@ -166,39 +140,9 @@ if (host) {
           <p style="margin:0;"><strong>Règle taraudage ${escapeHtml(state.thread)} :</strong> chanfrein d'entrée 45°, alignement d'équerre, puis rythme strict <strong>½ tour avant → ¼ tour arrière</strong> (bris de copeau net). Pièce bridée en étau, zéro gant ample !</p>
         </div>
       `;
-
-      body.querySelectorAll("[data-s]").forEach((sel) => {
-        sel.addEventListener("change", () => {
-          state[sel.dataset.s] = sel.value;
-          if (sel.dataset.s === "thread") {
-            state.drillD = ISO_THREADS[sel.value].drill;
-          }
-          markInteracted();
-          update();
-        });
-      });
-
-      body.querySelectorAll("[data-r]").forEach((inp) => {
-        inp.addEventListener("input", () => {
-          state[inp.dataset.r] = Number(inp.value);
-          markInteracted();
-          update();
-        });
-      });
     } else {
       const wt = WOOD_TOOLS[state.woodTool];
-      body.innerHTML = `
-        <div class="lab-controls-grid">
-          <label class="lab-field">
-            <span>Outil tranchant bois à affûter</span>
-            <select class="season-select" data-s="woodTool">
-              ${Object.entries(WOOD_TOOLS)
-                .map(([k, v]) => `<option value="${k}" ${state.woodTool === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-                .join("")}
-            </select>
-          </label>
-        </div>
-
+      res.innerHTML = `
         <div class="calc-kpi-grid" style="margin-top:0.85rem;">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Biseau primaire</span>
@@ -223,15 +167,87 @@ if (host) {
           <p style="margin:0;"><strong>Rappel vital :</strong> aplanissez régulièrement vos pierres à eau avant la séance, ne soulevez jamais la planche (dos plat) lors du retrait du morfil, et rabotez toujours <strong>en montant le fil du bois</strong>.</p>
         </div>
       `;
+    }
+  }
 
-      body.querySelectorAll("[data-s]").forEach((sel) => {
+  function renderControls() {
+    host.querySelectorAll("[data-tab]").forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.tab === state.mode);
+    });
+
+    const ctrl = host.querySelector("[data-controls]");
+    if (!ctrl) return;
+
+    if (state.mode === "metal") {
+      ctrl.innerHTML = `
+        <div class="lab-controls-grid">
+          <label class="lab-field">
+            <span>Filetage métrique ISO visé</span>
+            <select class="season-select" data-s="thread">
+              ${Object.entries(ISO_THREADS)
+                .map(([k, v]) => `<option value="${k}" ${state.thread === k ? "selected" : ""}>${k} × ${String(v.pitch).replace(".", ",")} mm (avant-trou ${String(v.drill).replace(".", ",")} mm)</option>`)
+                .join("")}
+            </select>
+          </label>
+          <label class="lab-field">
+            <span>Métal percé / taraudé</span>
+            <select class="season-select" data-s="metal">
+              ${Object.entries(METALS)
+                .map(([k, v]) => `<option value="${k}" ${state.metal === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+                .join("")}
+            </select>
+          </label>
+          <label class="lab-field">
+            <span>Diamètre du foret : <strong data-v-drillD>Ø ${state.drillD.toFixed(1).replace(".", ",")} mm</strong></span>
+            <input type="range" min="2.0" max="16.0" step="0.1" value="${state.drillD}" data-r="drillD" />
+          </label>
+        </div>
+      `;
+
+      ctrl.querySelectorAll("[data-s]").forEach((sel) => {
+        sel.addEventListener("change", () => {
+          state[sel.dataset.s] = sel.value;
+          if (sel.dataset.s === "thread") {
+            state.drillD = ISO_THREADS[sel.value].drill;
+            const drillInp = ctrl.querySelector('[data-r="drillD"]');
+            if (drillInp) drillInp.value = String(state.drillD);
+          }
+          markInteracted();
+          updateResults();
+        });
+      });
+
+      ctrl.querySelectorAll("[data-r]").forEach((inp) => {
+        inp.addEventListener("input", () => {
+          state[inp.dataset.r] = Number(inp.value);
+          markInteracted();
+          updateResults();
+        });
+      });
+    } else {
+      ctrl.innerHTML = `
+        <div class="lab-controls-grid">
+          <label class="lab-field">
+            <span>Outil tranchant bois à affûter</span>
+            <select class="season-select" data-s="woodTool">
+              ${Object.entries(WOOD_TOOLS)
+                .map(([k, v]) => `<option value="${k}" ${state.woodTool === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+                .join("")}
+            </select>
+          </label>
+        </div>
+      `;
+
+      ctrl.querySelectorAll("[data-s]").forEach((sel) => {
         sel.addEventListener("change", () => {
           state[sel.dataset.s] = sel.value;
           markInteracted();
-          update();
+          updateResults();
         });
       });
     }
+
+    updateResults();
   }
 
   host.innerHTML = `
@@ -246,16 +262,17 @@ if (host) {
       <button type="button" class="pill-btn is-active" data-tab="metal">Perçage &amp; taraudage ISO (Métal)</button>
       <button type="button" class="pill-btn" data-tab="bois">Affûtage fin &amp; réglage (Bois)</button>
     </div>
-    <div data-body></div>
+    <div data-controls></div>
+    <div data-results></div>
   `;
 
   host.querySelectorAll("[data-tab]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.mode = btn.dataset.tab;
       markInteracted();
-      update();
+      renderControls();
     });
   });
 
-  update();
+  renderControls();
 }

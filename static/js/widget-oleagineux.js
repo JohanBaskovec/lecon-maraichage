@@ -173,7 +173,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Point de fumée &amp; garde</span>
             <strong class="calc-kpi-val">≈ ${r.o.smokeC} °C</strong>
-            <small>${r.o.fragile ? "⚠ Oméga-3 / cru + réfrigérateur" : "✓ Stable / cuisson possible"}</small>
+            <small>${r.o.fragile ? "⚠ Polyinsaturée (oméga-3/6) / cru + au frais" : "✓ Stable / cuisson possible"}</small>
           </div>
         </div>
         <div class="lab-diagnosis ${r.o.fragile ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">

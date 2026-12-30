@@ -48,10 +48,14 @@ if (host) {
     const maxDeltaU = (state.maxDropPct / 100) * state.voltage;
     const rawS = (2 * rho * state.lengthM * I) / maxDeltaU;
 
-    // Select smallest standard section satisfying BOTH voltage drop and safe ampacity (+ NF C 15-100 floors for 230V)
+    // Select smallest standard section satisfying voltage drop, safe ampacity, AND admitting a standard fuse <= maxA
     const minByAmpacity = isAC && I > 16 ? 2.5 : 1.5;
     let chosen = STANDARD_SECTIONS.find(
-      (s) => s.mm2 >= rawS && s.maxA >= I * 1.15 && s.mm2 >= minByAmpacity
+      (s) =>
+        s.mm2 >= rawS &&
+        s.maxA >= I * 1.15 &&
+        s.mm2 >= minByAmpacity &&
+        FUSE_CALIBERS.some((c) => c >= I * 1.15 && c <= s.maxA)
     );
     const extremeLoad = !chosen;
     if (!chosen) chosen = STANDARD_SECTIONS[STANDARD_SECTIONS.length - 1];
@@ -60,11 +64,11 @@ if (host) {
     const realDropPct = (realDeltaU / state.voltage) * 100;
     const powerLossW = realDeltaU * I;
 
-    // Recommended fuse/breaker: >= 1.25 * I (continuous margin) and <= chosen.maxA
-    let protectionA = FUSE_CALIBERS.find((c) => c >= I * 1.2 && c <= chosen.maxA);
-    if (!protectionA) {
-      protectionA = FUSE_CALIBERS.find((c) => c >= I * 1.15) || Math.ceil(I * 1.25);
-    }
+    // Recommended fuse/breaker: >= 1.2 * I (or >= 1.15 * I) and STRICTLY <= chosen.maxA
+    let protectionA =
+      FUSE_CALIBERS.find((c) => c >= I * 1.2 && c <= chosen.maxA) ||
+      FUSE_CALIBERS.find((c) => c >= I * 1.15 && c <= chosen.maxA) ||
+      chosen.maxA;
     if (isAC) {
       if (chosen.mm2 === 1.5) protectionA = Math.min(protectionA, 16);
       else if (chosen.mm2 === 2.5) protectionA = Math.min(protectionA, 20);

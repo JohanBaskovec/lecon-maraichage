@@ -61,7 +61,7 @@ Sur 12 arbres plantés aujourd'hui : **1/3 d'essences locales éprouvées** (pom
 
 ## 3. Sols-éponges, stockage intersaisonnier et ombrage dynamique
 
-Un sol nu compacté n'absorbe que **5 à 10 mm/h** (un orage de 40 mm ruisselle à 80 %), alors qu'un sol vivant non retourné perforé par les vers anéciques infiltre **60 à 120 mm/h** ([Ch. 1.2](/cours/le-sol-vivant)). Surtout, chaque **+1 % de matière organique** gagné dans les 30 premiers centimètres stocke **15 à 20 L d'eau utile par m²** (**150 à 200 m³/ha** !). Sur 200 m², passer de 2 % à 5 % d'humus en 4–5 ans (compost, engrais verts, BRF) revient à stocker **9 000 à 12 000 L d'eau** au pied des racines.
+Un sol nu compacté n'absorbe que **5 à 10 mm/h** (un orage de 40 mm ruisselle à 80 %), alors qu'un sol vivant non retourné perforé par les vers anéciques infiltre **60 à 120 mm/h** ([Ch. 1.2](/cours/le-sol-vivant)). En parallèle, chaque **+1 % de matière organique** gagné dans les 30 premiers centimètres accroît la réserve utile d'environ **1,5 à 2 L d'eau utile par m² en moyenne** (fourchette réaliste de **1 à 3,5 L/m²**, soit **10 à 35 m³/ha**, plus marquée en sol sableux selon les méta-analyses Minasny & McBratney). Sur 200 m², passer de 2 % à 5 % d'humus en 4–5 ans (compost, engrais verts, BRF) stocke ainsi **900 à 1 200 L** supplémentaires (jusqu'à ~2 000 L en sol sableux) — mais le gain décisif vient surtout de la **vitesse d'infiltration ×10** et du **paillage** qui évitent le ruissellement et l'évaporation !
 
 Pour traverser 45 jours secs sur 100 m² de potager paillé au goutte-à-goutte (**15–20 L/m²/semaine**), visez **8 000 à 12 000 L** de stockage de pluie couvert (0,85 L/m² de toit par mm, [Ch. 10.3](/cours/autonomie-eau-biodiversite)). En pente (> 3–4 %), ajoutez des **noues en courbe de niveau** pour infiltrer les trop-pleins vers le sous-sol des arbres ([Ch. 24.4](/cours/hydrologie-keyline-mares-sources)).
 
@@ -91,7 +91,7 @@ Les hivers sans gel prolongé et les échanges mondiaux permettent à des ravage
 ### Quatre réflexes de terrain indispensables
 
 1. **Filets calibrés contre punaise diabolique et *D. suzukii*** : les purins et le savon noir échouent sur ces deux espèces (carapace épaisse ou larve abritée dans le fruit). Posez un filet **0,8 × 0,8 mm** sur petits fruits dès la véraison et **1 × 1 mm** sur tomates et poivrons ; pour *D. suzukii*, solarisez 48 h en sac noir fermé (> 45 °C) tous les fruits piqués plutôt que de les jeter au compost froid.
-2. **Moustique tigre : gardez la mare, videz les coupelles !** Une mare vivante héberge libellules, notonectes et tritons qui dévorent les larves ([Ch. 1.5](/cours/observer-son-terrain)). *Aedes albopictus* privilégie les micro-gîtes sans prédateurs : sable humide dans les soucoupes, moustiquaire < 1 mm sur cuves, arrosoirs retournés, et *Bti* uniquement sur regards impossibles à vider.
+2. **Moustique tigre : gardez la mare, videz les coupelles !** Une mare vivante héberge libellules, notonectes et tritons qui dévorent les larves ([Ch. 10.3](/cours/autonomie-eau-biodiversite)). *Aedes albopictus* privilégie les micro-gîtes sans prédateurs : sable humide dans les soucoupes, moustiquaire < 1 mm sur cuves, arrosoirs retournés, et *Bti* uniquement sur regards impossibles à vider.
 3. **Scarabée japonais : réflexe quarantaine** : déjà implanté au nord de l'Italie, en Suisse et détecté en Alsace, il impose un signalement FREDON/SRAL dès le repérage des 5 touffes blanches latérales ; au jardin, ramassage à l'aube et nématodes *Heterorhabditis bacteriophora* fin août sur pelouses humides.
 4. **Renouée et ambroisie** : la renouée (vivace) s'épuise sans fragmenter ses rhizomes (géomembrane opaque débordant de 2 m durant 3–5 ans, ou fauche manuelle sans fil nylon toutes les 2–3 semaines complétée par un ombrage de saules ou d'aulnes). L'ambroisie (annuelle) s'arrache avant floraison et disparaît dès qu'on supprime toute terre remuée nue.
 
@@ -111,7 +111,7 @@ Les hivers sans gel prolongé et les échanges mondiaux permettent à des ravage
 :::retenir Les 5 clés pour jardiner sereinement à +2 / +4 °C
 1. **Lire son analogue 2050** (300–600 km au sud) pour planter juste dès aujourd'hui.
 2. **Anticiper la perte d'heures de froid** : porte-greffes vigoureux profonds, floraisons tardives et diversification (figuier, kaki, grenadier, amandier, jujubier, pistachier).
-3. **Sol-éponge et ombrage** : +1 % d'humus = +15–20 L d'eau/m² ; haie brise-vent, paillis clair et filet 35 % divisent la soif estivale par deux.
+3. **Sol-éponge et ombrage** : infiltration ×10 grâce au sol vivant et +1,5 à 2 L/m² de réserve utile par +1 % d'humus (10–35 m³/ha) ; haie brise-vent, paillis clair et filet 35 % divisent la soif estivale par deux.
 4. **Calendrier à deux saisons** : printemps précoce et automne-hiver productif plutôt que de forcer des cultures à 40 °C.
 5. **Parades ciblées anti-invasives** : filets à maille fine, zéro micro-gîte (mare préservée), signalement *Popillia*, zéro broyage sur renouée, arrachage préfloral de l'ambroisie.
 :::

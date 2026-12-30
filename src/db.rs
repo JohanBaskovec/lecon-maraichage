@@ -1744,7 +1744,7 @@ impl Db {
             .take(64)
             .collect();
         let action_kind = match input.action_kind.trim() {
-            "semis" | "plantation" | "paillage" | "arrosage" | "recolte" | "soin"
+            "semis" | "plantation" | "paillage" | "compost" | "arrosage" | "recolte" | "soin"
             | "observation" => input.action_kind.trim().to_string(),
             _ => "observation".to_string(),
         };

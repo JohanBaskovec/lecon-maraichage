@@ -118,7 +118,7 @@ if (host) {
         <div class="lab-diagnosis ${bombRisk ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
           <ul style="margin:0;padding-left:1.2rem;">
             ${bombRisk
-              ? `<li><strong>⚠ DANGER BOUTEILLE-BOMBE :</strong> à densité ${dfSafe}, il reste beaucoup de sucres fermentescibles (~${Math.round((dfSafe - 1000) / 4)} bars potentiels !). Ne mettez en bouteille qu'après stabilisation vérifiée sur 7 jours (1000–1005) ou avec protocole de pasteurisation / chapeau brun maîtrisé !</li>`
+              ? `<li><strong>⚠ DANGER BOUTEILLE-BOMBE :</strong> à densité ${dfSafe}, il reste beaucoup de sucres fermentescibles (~${(((dfSafe - 1000) * 2.6) / 4).toFixed(1).replace(".", ",")} bars potentiels !). Ne mettez en bouteille qu'après stabilisation vérifiée sur 7 jours (1000–1005) ou avec protocole de pasteurisation / chapeau brun maîtrisé !</li>`
               : `<li><strong>✓ Embouteillage sûr :</strong> vérifiez que la densité ${dfSafe} ne bouge plus sur 7 jours, ajoutez ${primeSugarG} g de sucre dissous pour ${state.ciderL} L et fermez en bouteilles épaisses à cidre.</li>`}
             <li><strong>Fermentation fraîche :</strong> 8–14 °C sous barboteur anaérobie (sans O₂ pour éviter la piqûre acétique / vinaigre) ; assemblage idéal ~40 % douces · 20 % acidulées · 40 % amères/tanniques.</li>
           </ul>

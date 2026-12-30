@@ -11,7 +11,7 @@ if (host) {
       pellicle: "Séchage ventilé 12–18 h à 8–12 °C jusqu'à surface mate légèrement collante.",
       wood: "Aulne (référence poisson), hêtre ou pommier — JAMAIS de résineux !",
       cycles: "1 à 2 cycles de 4–6 h (repos 12 h entre cycles), puis 24–48 h de maturation au frais sous papier.",
-      safety: "Congelez le poisson sauvage −20 °C / 24–48 h au préalable (parasites Anisakis) et gardez < 4 °C.",
+      safety: "Congelez le poisson sauvage à −20 °C (≥ 24 h à cœur en congélateur pro ou ≥ 7 jours en congélateur domestique 4 étoiles, ANSES — parasites Anisakis / Diphyllobothrium) et gardez < 4 °C.",
     },
     magret_froid: {
       label: "Magret / poitrine / jambon (fumage à froid < 25 °C)",
@@ -95,7 +95,22 @@ if (host) {
     }
   }
 
-  function renderFour() {
+  function renderFourControls() {
+    return `
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Hauteur intérieure de voûte : <strong data-v-domeH>${state.domeH} cm</strong></span>
+          <input type="range" min="35" max="60" step="1" value="${state.domeH}" data-r="domeH" />
+        </label>
+        <label class="lab-field">
+          <span>Diamètre intérieur de la sole : <strong data-v-ovenDiam>${state.ovenDiam} cm</strong></span>
+          <input type="range" min="65" max="120" step="5" value="${state.ovenDiam}" data-r="ovenDiam" />
+        </label>
+      </div>
+    `;
+  }
+
+  function renderFourResults() {
     const doorH = Math.round(state.domeH * 0.63);
     const doorW = Math.round(Math.max(36, Math.min(52, state.ovenDiam * 0.45)));
     const areaM2 = Math.PI * Math.pow(state.ovenDiam / 200, 2);
@@ -103,17 +118,6 @@ if (host) {
     const woodKg = Math.round(areaM2 * 14 + 4);
 
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Hauteur intérieure de voûte : <strong>${state.domeH} cm</strong></span>
-          <input type="range" min="35" max="60" step="1" value="${state.domeH}" data-r="domeH" />
-        </label>
-        <label class="lab-field">
-          <span>Diamètre intérieur de la sole : <strong>${state.ovenDiam} cm</strong></span>
-          <input type="range" min="65" max="120" step="5" value="${state.ovenDiam}" data-r="ovenDiam" />
-        </label>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Hauteur de porte (règle 63 %)</span>
@@ -143,8 +147,7 @@ if (host) {
     `;
   }
 
-  function renderFumage() {
-    const p = SMOKE_PROFILES[state.smokeType];
+  function renderFumageControls() {
     return `
       <div class="lab-controls-grid">
         <label class="lab-field">
@@ -156,7 +159,12 @@ if (host) {
           </select>
         </label>
       </div>
+    `;
+  }
 
+  function renderFumageResults() {
+    const p = SMOKE_PROFILES[state.smokeType];
+    return `
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Plage thermique cible</span>
@@ -184,23 +192,28 @@ if (host) {
     `;
   }
 
-  function renderShoyu() {
+  function renderShoyuControls() {
+    return `
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Poids total de grains secs (50 % soja/légumineuse + 50 % blé) : <strong data-v-shoyuDryKg>${state.shoyuDryKg.toFixed(1).replace(".", ",")} kg</strong></span>
+          <input type="range" min="0.5" max="5" step="0.5" value="${state.shoyuDryKg}" data-r="shoyuDryKg" />
+        </label>
+      </div>
+    `;
+  }
+
+  function renderShoyuResults() {
     const soyG = Math.round(state.shoyuDryKg * 500);
     const wheatG = Math.round(state.shoyuDryKg * 500);
     const sporesG = +(state.shoyuDryKg * 2.5).toFixed(1);
     const waterL = +(state.shoyuDryKg * 2.2).toFixed(2);
-    const saltG = Math.round(waterL * 170); // 17% brine -> ~15% final moromi
+    // ~240 g sel / L d'eau = saumure 19,4 % m/m -> ~15,8 % dans la phase liquide du moromi (avec eau du koji)
+    const saltG = Math.round(waterL * 240);
     const yieldL = +(state.shoyuDryKg * 1.9).toFixed(1);
     const jarL = Math.ceil(state.shoyuDryKg * 4.5);
 
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Poids total de grains secs (50 % soja/légumineuse + 50 % blé) : <strong>${state.shoyuDryKg.toFixed(1).replace(".", ",")} kg</strong></span>
-          <input type="range" min="0.5" max="5" step="0.5" value="${state.shoyuDryKg}" data-r="shoyuDryKg" />
-        </label>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Grains secs + spores</span>
@@ -208,9 +221,9 @@ if (host) {
           <small>Soja/pois chiches + blé torréfié concassé + ${sporesG.toFixed(1).replace(".", ",")} g A. oryzae</small>
         </div>
         <div class="calc-kpi">
-          <span class="calc-kpi-label">Saumure moromi (17 % NaCl)</span>
+          <span class="calc-kpi-label">Saumure moromi (~19,4 % m/m)</span>
           <strong class="calc-kpi-val">${waterL.toFixed(2).replace(".", ",")} L + ${saltG} g de sel</strong>
-          <small>Eau non chlorée · jarre grès/verre ≥ ${jarL} L</small>
+          <small>Eau non chlorée · salinité liquide finale ~15–16 % · jarre ≥ ${jarL} L</small>
         </div>
         <div class="calc-kpi">
           <span class="calc-kpi-label">Shoyu pressé estimé (6–12 mois)</span>
@@ -221,20 +234,16 @@ if (host) {
 
       <div class="lab-diagnosis is-ok" style="margin-top:0.85rem;" aria-live="polite">
         <p style="margin:0 0 0.45rem 0;"><strong>Koji (44–48 h à 28–32 °C) :</strong> cuisez le soja tendre, torréfiez le blé entier jusqu'à brun-noisette puis concassez-le, mélangez et inoculez avec <em>Aspergillus oryzae</em> (brasser à 18 h et 30 h).</p>
-        <p style="margin:0;"><strong>Moromi (6–12 mois) :</strong> noyez le koji dans la saumure 17 % (salinité finale ~15 % anti-pathogènes), brassez tous les jours le 1ᵉʳ mois puis 1×/semaine, pressez en toile de lin et pasteurisez 20 min à 70–75 °C (ou gardez cru au frais).</p>
+        <p style="margin:0;"><strong>Moromi (6–12 mois) :</strong> noyez le koji dans la saumure 19–20 % m/m (~240 g sel/L d'eau, donnant ~15–16 % de sel dans la phase liquide du moût contre les pathogènes), brassez tous les jours le 1ᵉʳ mois puis 1×/semaine, pressez en toile de lin et pasteurisez 20 min à 70–75 °C (ou gardez cru au frais).</p>
       </div>
     `;
   }
 
-  function renderMalt() {
-    const ms = MALT_STYLES[state.maltStyle];
-    const maltOut = +(state.maltKg * 0.82).toFixed(1);
-    const beerL = Math.round(maltOut * 4.2);
-
+  function renderMaltControls() {
     return `
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>Poids d'orge vêtue (2 rangs) ou blé à malter : <strong>${state.maltKg} kg</strong></span>
+          <span>Poids d'orge vêtue (2 rangs) ou blé à malter : <strong data-v-maltKg>${state.maltKg} kg</strong></span>
           <input type="range" min="1" max="15" step="1" value="${state.maltKg}" data-r="maltKg" />
         </label>
         <label class="lab-field">
@@ -246,7 +255,15 @@ if (host) {
           </select>
         </label>
       </div>
+    `;
+  }
 
+  function renderMaltResults() {
+    const ms = MALT_STYLES[state.maltStyle];
+    const maltOut = +(state.maltKg * 0.82).toFixed(1);
+    const beerL = Math.round(maltOut * 4.2);
+
+    return `
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Malt sec dégermé obtenu (~82 %)</span>
@@ -273,58 +290,95 @@ if (host) {
     `;
   }
 
-  function update() {
-    host.innerHTML = `
-      <div class="lab-header">
-        <div>
-          <p class="lab-kicker">Cuisine d'autonomie &amp; transformation • Chapitre 23.5</p>
-          <h3>Pilote de four à pain (règle 63 %) &amp; calculateur fumage / shoyu / maltage</h3>
-        </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : "Atelier 4-en-1"}</span>
-      </div>
+  function updateResults() {
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Atelier 4-en-1";
+    }
+    const vDome = host.querySelector("[data-v-domeH]");
+    if (vDome) vDome.textContent = `${state.domeH} cm`;
+    const vDiam = host.querySelector("[data-v-ovenDiam]");
+    if (vDiam) vDiam.textContent = `${state.ovenDiam} cm`;
+    const vShoyu = host.querySelector("[data-v-shoyuDryKg]");
+    if (vShoyu) vShoyu.textContent = `${state.shoyuDryKg.toFixed(1).replace(".", ",")} kg`;
+    const vMalt = host.querySelector("[data-v-maltKg]");
+    if (vMalt) vMalt.textContent = `${state.maltKg} kg`;
 
-      <div class="choice-pills" style="margin-bottom:0.95rem;">
-        <button type="button" class="pill-btn ${state.tab === "four" ? "is-active" : ""}" data-tab="four">Four à pain (63 %)</button>
-        <button type="button" class="pill-btn ${state.tab === "fumage" ? "is-active" : ""}" data-tab="fumage">Fumage sûr</button>
-        <button type="button" class="pill-btn ${state.tab === "shoyu" ? "is-active" : ""}" data-tab="shoyu">Doseur Shoyu</button>
-        <button type="button" class="pill-btn ${state.tab === "malt" ? "is-active" : ""}" data-tab="malt">Maltage maison</button>
-      </div>
-
-      ${
+    const resEl = host.querySelector("[data-results]");
+    if (resEl) {
+      resEl.innerHTML =
         state.tab === "four"
-          ? renderFour()
+          ? renderFourResults()
           : state.tab === "fumage"
-          ? renderFumage()
+          ? renderFumageResults()
           : state.tab === "shoyu"
-          ? renderShoyu()
-          : renderMalt()
-      }
-    `;
+          ? renderShoyuResults()
+          : renderMaltResults();
+    }
+  }
 
+  function renderControls() {
     host.querySelectorAll("[data-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.tab = btn.dataset.tab;
-        markInteracted();
-        update();
-      });
+      btn.classList.toggle("is-active", btn.dataset.tab === state.tab);
     });
+    const ctrlEl = host.querySelector("[data-controls]");
+    if (!ctrlEl) return;
+    ctrlEl.innerHTML =
+      state.tab === "four"
+        ? renderFourControls()
+        : state.tab === "fumage"
+        ? renderFumageControls()
+        : state.tab === "shoyu"
+        ? renderShoyuControls()
+        : renderMaltControls();
 
-    host.querySelectorAll("[data-s]").forEach((sel) => {
+    ctrlEl.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
         markInteracted();
-        update();
+        updateResults();
       });
     });
 
-    host.querySelectorAll("[data-r]").forEach((inp) => {
+    ctrlEl.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
         markInteracted();
-        update();
+        updateResults();
       });
     });
+
+    updateResults();
   }
 
-  update();
+  host.innerHTML = `
+    <div class="lab-header">
+      <div>
+        <p class="lab-kicker">Cuisine d'autonomie &amp; transformation • Chapitre 23.5</p>
+        <h3>Pilote de four à pain (règle 63 %) &amp; calculateur fumage / shoyu / maltage</h3>
+      </div>
+      <span class="lab-badge" data-badge aria-live="polite"></span>
+    </div>
+
+    <div class="choice-pills" style="margin-bottom:0.95rem;">
+      <button type="button" class="pill-btn is-active" data-tab="four">Four à pain (63 %)</button>
+      <button type="button" class="pill-btn" data-tab="fumage">Fumage sûr</button>
+      <button type="button" class="pill-btn" data-tab="shoyu">Doseur Shoyu</button>
+      <button type="button" class="pill-btn" data-tab="malt">Maltage maison</button>
+    </div>
+
+    <div data-controls></div>
+    <div data-results></div>
+  `;
+
+  host.querySelectorAll("[data-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.tab = btn.dataset.tab;
+      markInteracted();
+      renderControls();
+    });
+  });
+
+  renderControls();
 }

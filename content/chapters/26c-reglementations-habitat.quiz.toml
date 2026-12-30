@@ -2,7 +2,7 @@ title = "Contrôle du chapitre 29.3 — Réglementations d'urbanisme, habitats l
 intro = "Cinq questions pour éviter les pièges coûteux du zonage PLU, des seuils de permis, des pastilles STECAL et de l'homologation van."
 
 [[questions]]
-id = "reg-q1"
+id = "reghab-q1"
 kind = "choice"
 image = "reglementation-terrain-plan.webp"
 prompt = "Quel document officiel faut-il exiger avant d'acheter un terrain (en condition suspensive) pour connaître précisément sa constructibilité et l'accès aux réseaux ?"
@@ -16,7 +16,7 @@ correct_index = 1
 explanation = "Le CUb engage juridiquement la commune sur le zonage, les servitudes et l'état des équipements publics (eau, électricité, assainissement) — indispensable avant tout achat !"
 
 [[questions]]
-id = "reg-q2"
+id = "reghab-q2"
 kind = "choice"
 image = "reglementation-terrain-plan.webp"
 prompt = "En France, hors secteur protégé, à partir de quelle surface de plancher le recours à un architecte est-il légalement obligatoire pour une maison neuve ?"
@@ -30,7 +30,7 @@ correct_index = 2
 explanation = "Entre 5 et 20 m² : déclaration préalable (DP). Entre 20 et 150 m² : permis de construire (PC). Au-delà de 150 m² de surface de plancher : architecte inscrit à l'Ordre obligatoire, même en autoconstruction."
 
 [[questions]]
-id = "reg-q3"
+id = "reghab-q3"
 kind = "choice"
 prompt = "Quelle condition permet de vivre légalement toute l'année en yourte, roulotte ou tiny house démontable en zone agricole (A) ou naturelle (N) ?"
 options = [
@@ -43,14 +43,14 @@ correct_index = 2
 explanation = "Hors pastille STECAL ou terrain autorisé (camping/PRL), la règle générale des 3 mois/an s'applique aux habitats mobiles et un logement permanent en zone A/N est refusé."
 
 [[questions]]
-id = "reg-q4"
+id = "reghab-q4"
 kind = "boolean"
 prompt = "Vrai ou Faux : Un fourgon utilitaire (carte grise CTTE) dans lequel on installe un lit fixe, un meuble cuisine permanent et un circuit gaz doit être homologué en VASP caravane via la DREAL."
 answer = true
 explanation = "Vrai ! Sans homologation VASP caravane, un véhicule aménagé de façon fixe risque le refus au contrôle technique et un défaut d'indemnisation de l'assurance en cas d'accident."
 
 [[questions]]
-id = "reg-q5"
+id = "reghab-q5"
 kind = "order"
 prompt = "Classez ces projets neufs (hors secteur protégé) du niveau d'autorisation le plus léger au plus exigeant :"
 steps = [

@@ -12,7 +12,7 @@ Pour un adulte actif moyen en climat tempéré, les besoins quotidiens et annuel
 
 - **Énergie totale** : **2 200 à 2 500 kcal/jour** (un travailleur manuel de plein air monte à 2 700–3 000 kcal/jour ; un enfant de 6 à 10 ans a besoin d'environ 1 600 à 1 800 kcal/jour). Sur 365 jours, un adulte consomme donc **800 000 à 910 000 kcal/an** — retenons le repère rond de **850 000 kcal/an**.
 - **Protéines** : environ **0,8 à 1,0 g par kg de poids corporel et par jour**, soit **60 à 75 g/jour** (environ **22 à 27 kg de protéines pures par an**). Un gramme de protéine apporte `4 kcal` et fournit surtout les acides aminés indispensables au renouvellement cellulaire, musculaire et immunitaire.
-- **Lipides (matières grasses)** : environ **55 à 75 g/jour** (environ 25 à 30 % de l'énergie totale, car 1 g de lipide apporte `9 kcal`, soit plus du double d'un gramme de glucide ou de protéine !). Sur un an, cela représente **20 à 27 kg de lipides purs** — l'équivalent de **18 à 25 litres d'huile** par adulte et par an (en comptant les graisses cachées dans les noix, graines, œufs ou laitages).
+- **Lipides (matières grasses)** : environ **55 à 75 g/jour** (environ 25 à 30 % de l'énergie totale, car 1 g de lipide apporte `9 kcal`, soit plus du double d'un gramme de glucide ou de protéine !). Sur un an, cela représente **20 à 27 kg de lipides purs** — soit l'équivalent de **22 à 29 litres d'huile** par adulte et par an (la densité d'une huile végétale étant d'environ `0,92 kg/L`, en comptant les graisses cachées dans les noix, graines, œufs ou laitages).
 - **Glucides complexes** : le reste du carburant quotidien (environ **50 à 60 %** des calories, à `4 kcal/g`), fournis par l'amidon des tubercules, des céréales, des courges et des légumineuses.
 
 ### Pourquoi tomates, salades et courgettes ne peuvent pas nourrir en calories
@@ -77,7 +77,7 @@ En écologie, chaque étage supplémentaire de la chaîne alimentaire subit une 
 
 ## 4. Complémentarité protéique : le mariage universel céréales et légumineuses
 
-Produire des calories ne suffit pas si la qualité des protéines fait défaut. Les protéines humaines sont assemblées à partir de **20 acides aminés**, dont **8 sont dits essentiels** (9 chez l'enfant) parce que notre foie ne sait pas les synthétiser : ils doivent impérativement provenir de l'alimentation.
+Produire des calories ne suffit pas si la qualité des protéines fait défaut. Les protéines humaines sont assemblées à partir de **20 acides aminés**, dont **9 sont essentiels** (y compris l'histidine chez l'adulte comme chez l'enfant, selon l'OMS/ANSES) parce que notre organisme ne sait pas les synthétiser : ils doivent impérativement provenir de l'alimentation.
 
 Or les deux grandes familles de cultures vivrières présentent des profils d'acides aminés **exactement miroirs** :
 - Les **céréales** (blé, seigle, maïs, riz, avoine, orge) sont riches en acides aminés soufrés (**méthionine** et cystéine), mais pauvres en **lysine**.
@@ -104,7 +104,7 @@ Voici la **hiérarchie rationnelle** par ordre décroissant de retour énergéti
 5. **Le levier malin en dessous de 1 000 m²** : concentrez votre jardin sur les priorités 1, 2 et 3 ainsi que vos légumes frais, et **achetez directement à un paysan-meunier ou moulin bio local vos céréales en sacs de 25 kg** (blé, seigle, flocons d'avoine — environ 25 à 45 € le sac, qui se conserve 2 ans en fût hermétique et se moud frais pour votre levain au [Ch. 27.2](/cours/pain-levain-farines-boissons)) ainsi que vos huiles vierges en bidons de 5 L. Vous obtenez ainsi **80 % de résilience réelle avec 20 % de l'effort**, tout en soutenant une filière paysanne voisine !
 
 :::retenir L'essentiel du bilan calorique vivrier
-1. **Un adulte = environ 850 000 kcal/an**, 60 à 75 g de protéines par jour et environ 18 à 25 L d'huile par an : un potager classique de légumes verts couvre rarement plus de **10 à 15 % des calories** (mais il reste vital pour les vitamines, les minéraux et les fibres).
+1. **Un adulte = environ 850 000 kcal/an**, 60 à 75 g de protéines par jour et environ 22 à 29 L d'équivalent huile par an (20–27 kg de lipides, toutes sources confondues) : un potager classique de légumes verts couvre rarement plus de **10 à 15 % des calories** (mais il reste vital pour les vitamines, les minéraux et les fibres).
 2. **Hiérarchie énergétique (`kcal/m²`)** : tubercules (`2 000–2 800`) > maïs grain (`1 400–2 100`) > blé et seigle (`1 000–1 500`) et noix ou châtaignes (`800–1 500`) > courges (`600–1 000`) et légumineuses sèches (`500–850`, championnes en protéines avec `35–55 g/m²`) > légumes verts (`350–650`).
 3. **Surfaces réalistes** : environ **350 à 600 m² par personne** pour un socle bio-intensif de tubercules, courges et légumes secs ; **1 000 à 1 500 m² par personne** dès que l'on produit aussi ses céréales panifiables et ses huiles (davantage si l'on nourrit un élevage au grain).
 4. **Complémentarité protéique** : associer **céréales** (méthionine) et **légumineuses sèches** (lysine) sur la journée assure tous les acides aminés essentiels.

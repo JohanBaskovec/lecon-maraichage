@@ -25,7 +25,7 @@ if (host) {
       risk: "Très faible sensibilité ; mélangez un nombre égal de graines de 15–20 pieds pour conserver la plasticité de la variété.",
     },
     courge: {
-      label: "Courge / Potiron / Melon (Cucurbita — entomophile)",
+      label: "Courge / Potiron / Melon (Cucurbitacées — entomophiles)",
       minAbs: 6,
       rec: 20,
       mode: "Allogame modéré (insectes)",
@@ -77,7 +77,31 @@ if (host) {
     return a === a.toUpperCase() ? a + b : b + a;
   }
 
-  function renderPunnett() {
+  function renderPunnettControls() {
+    if (state.modeTraits !== 1) return "";
+    return `
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Parent 1 (Mère)</span>
+          <select class="season-select" data-s="p1">
+            ${Object.entries(GENO_1)
+              .map(([k, v]) => `<option value="${k}" ${state.p1 === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+              .join("")}
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Parent 2 (Père)</span>
+          <select class="season-select" data-s="p2">
+            ${Object.entries(GENO_1)
+              .map(([k, v]) => `<option value="${k}" ${state.p2 === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+              .join("")}
+          </select>
+        </label>
+      </div>
+    `;
+  }
+
+  function renderPunnettResults() {
     if (state.modeTraits === 1) {
       const g1 = GENO_1[state.p1].alleles;
       const g2 = GENO_1[state.p2].alleles;
@@ -97,25 +121,6 @@ if (host) {
       const fixedPct = ((counts.RR + counts.rr) / 4) * 100;
 
       return `
-        <div class="lab-controls-grid">
-          <label class="lab-field">
-            <span>Parent 1 (Mère)</span>
-            <select class="season-select" data-s="p1">
-              ${Object.entries(GENO_1)
-                .map(([k, v]) => `<option value="${k}" ${state.p1 === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-                .join("")}
-            </select>
-          </label>
-          <label class="lab-field">
-            <span>Parent 2 (Père)</span>
-            <select class="season-select" data-s="p2">
-              ${Object.entries(GENO_1)
-                .map(([k, v]) => `<option value="${k}" ${state.p2 === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-                .join("")}
-            </select>
-          </label>
-        </div>
-
         <div class="calc-kpi-grid" style="margin-top:0.85rem;">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Phénotype Rouge (R_)</span>
@@ -203,7 +208,7 @@ if (host) {
         <div class="calc-kpi">
           <span class="calc-kpi-label">Double récessif (rrcc — déjà fixé !)</span>
           <strong class="calc-kpi-val">6,25 % (1 / 16)</strong>
-          <small>Jaune + feuille pomme de terre : semez ≥ 30–40 pieds F2 !</small>
+          <small>Jaune + feuille pomme de terre : semez ≥ 47 pieds F2 (95 % de succès) !</small>
         </div>
       </div>
 
@@ -222,18 +227,34 @@ if (host) {
     `;
   }
 
-  function renderDehybrid() {
+  function renderDehybridControls() {
+    return `
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Génération en cours : <strong data-v-gen>F${state.gen}</strong></span>
+          <input type="range" min="1" max="8" step="1" value="${state.gen}" data-r="gen" />
+        </label>
+        <label class="lab-field">
+          <span>Caractères indépendants visés : <strong data-v-traitsCount>${state.traitsCount}</strong></span>
+          <input type="range" min="1" max="4" step="1" value="${state.traitsCount}" data-r="traitsCount" />
+        </label>
+      </div>
+    `;
+  }
+
+  function renderDehybridResults() {
     const homoSingle = (1 - Math.pow(0.5, state.gen - 1)) * 100;
     const homoAll = Math.pow(1 - Math.pow(0.5, state.gen - 1), state.traitsCount) * 100;
     const f2Prob = Math.pow(0.25, state.traitsCount);
-    const f2MinPlants = Math.min(400, Math.ceil(3 / f2Prob)); // ~95% chance of seeing ≥ 1 individual
+    // Exact sample size for 95% probability of observing >= 1 multi-recessive individual: ceil(ln(0.05) / ln(1 - p))
+    const f2MinPlants = Math.ceil(Math.log(0.05) / Math.log(1 - f2Prob));
 
     let stageMsg = "";
     let ok = false;
     if (state.gen === 1) {
       stageMsg = "Génération F1 : 100 % uniforme (vigueur hybride). Récoltez simplement les graines d'un fruit bien mûr pour ouvrir la boîte à surprises F2 !";
     } else if (state.gen === 2) {
-      stageMsg = `Génération F2 (explosion de diversité) : c'est l'année clé ! Pour cumuler ${state.traitsCount} caractère(s) récessif(s) visé(s) (probabilité ${(f2Prob * 100).toFixed(2).replace(".", ",")} %), semez idéalement ≈ ${f2MinPlants} plants et ne gardez les graines que des 2 à 4 perles rares.`;
+      stageMsg = `Génération F2 (explosion de diversité) : c'est l'année clé ! Pour cumuler ${state.traitsCount} caractère(s) récessif(s) visé(s) (probabilité ${(f2Prob * 100).toFixed(2).replace(".", ",")} %), semez idéalement ≈ ${f2MinPlants} plants (95 % de chances d'obtenir au moins un individu conforme) et ne gardez les graines que des 2 à 4 perles rares.`;
     } else if (state.gen <= 5) {
       stageMsg = `Génération F${state.gen} (stabilisation en cours) : semez 6 à 12 pieds par lignée issue de vos meilleurs F${state.gen - 1}, éliminez les hors-types et gardez la lignée la plus savoureuse et saine.`;
     } else {
@@ -242,17 +263,6 @@ if (host) {
     }
 
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Génération en cours : <strong>F${state.gen}</strong></span>
-          <input type="range" min="1" max="8" step="1" value="${state.gen}" data-r="gen" />
-        </label>
-        <label class="lab-field">
-          <span>Caractères indépendants visés : <strong>${state.traitsCount}</strong></span>
-          <input type="range" min="1" max="4" step="1" value="${state.traitsCount}" data-r="traitsCount" />
-        </label>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.85rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Homozygotie par gène (autogamie)</span>
@@ -277,7 +287,26 @@ if (host) {
     `;
   }
 
-  function renderPop() {
+  function renderPopControls() {
+    return `
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Espèce multipliée pour ses graines</span>
+          <select class="season-select" data-s="species">
+            ${Object.entries(SPECIES_NE)
+              .map(([k, v]) => `<option value="${k}" ${state.species === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+              .join("")}
+          </select>
+        </label>
+        <label class="lab-field">
+          <span>Nombre de pieds porte-graines : <strong data-v-plants>${state.plants} pieds</strong></span>
+          <input type="range" min="1" max="220" step="1" value="${state.plants}" data-r="plants" />
+        </label>
+      </div>
+    `;
+  }
+
+  function renderPopResults() {
     const sp = SPECIES_NE[state.species];
     let verdict = "ok";
     let msg = `Effectif confortable (${state.plants} pieds ≥ ${sp.rec} recommandés) : la diversité génétique de votre lot de semences est bien préservée sur le long terme ! Récoltez un nombre similaire de graines sur chaque pied.`;
@@ -291,21 +320,6 @@ if (host) {
     }
 
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Espèce multipliée pour ses graines</span>
-          <select class="season-select" data-s="species">
-            ${Object.entries(SPECIES_NE)
-              .map(([k, v]) => `<option value="${k}" ${state.species === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-              .join("")}
-          </select>
-        </label>
-        <label class="lab-field">
-          <span>Nombre de pieds porte-graines : <strong>${state.plants} pieds</strong></span>
-          <input type="range" min="1" max="220" step="1" value="${state.plants}" data-r="plants" />
-        </label>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.85rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Régime de reproduction</span>
@@ -331,13 +345,31 @@ if (host) {
     `;
   }
 
-  function update() {
+  function updateResults() {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
       badge.textContent = done ? "✓ Atelier validé" : "Laboratoire de génétique potagère";
     }
+    const vGen = host.querySelector("[data-v-gen]");
+    if (vGen) vGen.textContent = `F${state.gen}`;
+    const vTraits = host.querySelector("[data-v-traitsCount]");
+    if (vTraits) vTraits.textContent = String(state.traitsCount);
+    const vPlants = host.querySelector("[data-v-plants]");
+    if (vPlants) vPlants.textContent = `${state.plants} pieds`;
 
+    const res = host.querySelector("[data-results]");
+    if (res) {
+      res.innerHTML =
+        state.tab === "punnett"
+          ? renderPunnettResults()
+          : state.tab === "dehybrid"
+          ? renderDehybridResults()
+          : renderPopResults();
+    }
+  }
+
+  function renderControls() {
     host.querySelectorAll("[data-tab]").forEach((btn) => {
       const active = btn.dataset.tab === state.tab;
       btn.classList.toggle("is-active", active);
@@ -354,30 +386,31 @@ if (host) {
       });
     }
 
-    const out = host.querySelector("[data-output]");
-    if (out) {
-      out.innerHTML =
-        state.tab === "punnett"
-          ? renderPunnett()
-          : state.tab === "dehybrid"
-          ? renderDehybrid()
-          : renderPop();
+    const ctrl = host.querySelector("[data-controls]");
+    if (!ctrl) return;
+    ctrl.innerHTML =
+      state.tab === "punnett"
+        ? renderPunnettControls()
+        : state.tab === "dehybrid"
+        ? renderDehybridControls()
+        : renderPopControls();
 
-      out.querySelectorAll("[data-s]").forEach((sel) => {
-        sel.addEventListener("change", () => {
-          state[sel.dataset.s] = sel.value;
-          markInteracted();
-          update();
-        });
+    ctrl.querySelectorAll("[data-s]").forEach((sel) => {
+      sel.addEventListener("change", () => {
+        state[sel.dataset.s] = sel.value;
+        markInteracted();
+        updateResults();
       });
-      out.querySelectorAll("[data-r]").forEach((inp) => {
-        inp.addEventListener("input", () => {
-          state[inp.dataset.r] = Number(inp.value);
-          markInteracted();
-          update();
-        });
+    });
+    ctrl.querySelectorAll("[data-r]").forEach((inp) => {
+      inp.addEventListener("input", () => {
+        state[inp.dataset.r] = Number(inp.value);
+        markInteracted();
+        updateResults();
       });
-    }
+    });
+
+    updateResults();
   }
 
   host.innerHTML = `
@@ -399,14 +432,15 @@ if (host) {
         <button type="button" class="pill-btn" data-traits="2">2 caractères (16 cases · 9 : 3 : 3 : 1)</button>
       </div>
     </div>
-    <div data-output></div>
+    <div data-controls></div>
+    <div data-results></div>
   `;
 
   host.querySelectorAll("[data-tab]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.tab = btn.dataset.tab;
       markInteracted();
-      update();
+      renderControls();
     });
   });
 
@@ -414,9 +448,9 @@ if (host) {
     btn.addEventListener("click", () => {
       state.modeTraits = Number(btn.dataset.traits);
       markInteracted();
-      update();
+      renderControls();
     });
   });
 
-  update();
+  renderControls();
 }

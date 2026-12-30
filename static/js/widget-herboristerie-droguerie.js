@@ -230,10 +230,19 @@ if (host) {
     } else if (has("acid") && (has("weak_base") || has("strong_base") || has("oxy_base"))) {
       level = "is-warn";
       title = "⚠ NEUTRALISATION CHIMIQUE INUTILE (mythe du « spray effervescent »)";
-      eq =
-        state.chemA === "vinaigre" || state.chemB === "vinaigre"
-          ? "CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂ ↑ (eau salée peu active !)"
-          : "Acide + Base → Sel neutre + H₂O + CO₂ ↑ (perte d'efficacité des deux produits)";
+      const hasVinegar = state.chemA === "vinaigre" || state.chemB === "vinaigre";
+      const hasBicarb = state.chemA === "bicarb" || state.chemB === "bicarb";
+      const hasCristaux = state.chemA === "cristaux" || state.chemB === "cristaux";
+      const hasPercarb = state.chemA === "percarb" || state.chemB === "percarb";
+      if (hasVinegar && hasBicarb) {
+        eq = "CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂ ↑ (eau salée peu active !)";
+      } else if (hasVinegar && hasCristaux) {
+        eq = "2 CH₃COOH + Na₂CO₃ → 2 CH₃COONa + H₂O + CO₂ ↑ (perte d'efficacité des deux produits)";
+      } else if (hasPercarb) {
+        eq = "Acide + 2 Na₂CO₃·3 H₂O₂ → neutralisation du carbonate + décomposition rapide du peroxyde H₂O₂";
+      } else {
+        eq = "Acide + Base → Sel neutre + H₂O + CO₂ ↑ (perte d'efficacité des deux produits)";
+      }
       detail =
         "La mousse spectaculaire consomme vos réactifs : vous détruisez le pouvoir détartrant acide ET le pouvoir alcalin dégraissant ! Travaillez toujours en DEUX temps séparés (base pour dégraisser, rinçage, puis acide pour détartrer).";
     } else if (has("acid") && has("soap")) {

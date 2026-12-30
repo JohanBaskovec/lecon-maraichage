@@ -74,24 +74,27 @@ if (host) {
     }
   }
 
-  function update() {
+  function updateResults() {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
       badge.textContent = done ? "✓ Atelier validé" : "Doseur Chaux & Zinguerie";
     }
 
-    host.querySelectorAll("[data-tab]").forEach((btn) => {
-      btn.classList.toggle("is-active", btn.dataset.tab === state.tab);
-    });
+    const areaVal = host.querySelector("[data-v-area]");
+    if (areaVal) areaVal.textContent = `${state.areaM2} m²`;
+    const roofVal = host.querySelector("[data-v-roof]");
+    if (roofVal) roofVal.textContent = `${state.roofM2} m²`;
+    const gutterVal = host.querySelector("[data-v-gutter]");
+    if (gutterVal) gutterVal.textContent = `${state.gutterLen} m`;
 
-    const body = host.querySelector("[data-body]");
-    if (!body) return;
+    const out = host.querySelector("[data-results]");
+    if (!out) return;
 
     if (state.tab === "chaux") {
       const ly = LAYERS[state.layer];
       const bn = BINDERS[state.binder];
-      // Total compacted mortar volume in liters (+15% dry-to-wet compaction/loss allowance)
+      // Total compacted mortar volume in liters (+25% dry-to-wet compaction/loss allowance)
       const wetVolL = state.areaM2 * ly.thicknessMm;
       const drySumL = wetVolL * 1.25;
       const limeL = drySumL / (1 + ly.sandRatio);
@@ -106,30 +109,7 @@ if (host) {
           ? "⚠ Attention : la chaux aérienne CL 90 seule ne fait pas de prise hydraulique (trop lente/tendre pour un gobetis extérieur ou une dalle au sol) ! Préférez une NHL 3,5 pure."
           : "";
 
-      body.innerHTML = `
-        <div class="lab-controls-grid">
-          <label class="lab-field">
-            <span>Ouvrage ou couche à réaliser</span>
-            <select class="season-select" data-s="layer">
-              ${Object.entries(LAYERS)
-                .map(([k, v]) => `<option value="${k}" ${state.layer === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-                .join("")}
-            </select>
-          </label>
-          <label class="lab-field">
-            <span>Chaux naturelle choisie (pure EN 459-1)</span>
-            <select class="season-select" data-s="binder">
-              ${Object.entries(BINDERS)
-                .map(([k, v]) => `<option value="${k}" ${state.binder === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
-                .join("")}
-            </select>
-          </label>
-          <label class="lab-field">
-            <span>Surface à couvrir : <strong>${state.areaM2} m²</strong></span>
-            <input type="range" min="4" max="80" step="2" value="${state.areaM2}" data-r="areaM2" />
-          </label>
-        </div>
-
+      out.innerHTML = `
         <div class="calc-kpi-grid" style="margin-top:0.85rem;">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Chaux nécessaire (1 vol.)</span>
@@ -156,50 +136,18 @@ if (host) {
           <p style="margin:0;"><strong>EPI obligatoires (pH 12,5) :</strong> lunettes fermées, gants étanches nitrile/néoprène, masque FFP2 au versement des sacs et eau de rinçage à portée.</p>
         </div>
       `;
-
-      body.querySelectorAll("[data-s]").forEach((sel) => {
-        sel.addEventListener("change", () => {
-          state[sel.dataset.s] = sel.value;
-          markInteracted();
-          update();
-        });
-      });
-      body.querySelectorAll("[data-r]").forEach((inp) => {
-        inp.addEventListener("input", () => {
-          state[inp.dataset.r] = Number(inp.value);
-          markInteracted();
-          update();
-        });
-      });
     } else {
       const dev = state.roofM2 <= 45 ? "Développé 25 cm (Ø ~115 mm)" : state.roofM2 <= 100 ? "Développé 33 cm (Ø ~150 mm)" : "Développé 33 cm × 2 descentes (ou 40 cm)";
       const pipe = state.roofM2 <= 45 ? "Ø 80 mm" : state.roofM2 <= 100 ? "Ø 80 ou 100 mm" : "2 × Ø 80–100 mm";
       const dropMmMin = Math.round(state.gutterLen * 3);
       const dropMmMax = Math.round(state.gutterLen * 5);
       const hooks = Math.ceil(state.gutterLen / 0.45) + 1;
-      const expansionMm = Math.round(state.gutterLen * (state.material === "pvc" ? 2.0 : 1.0));
+      // Linear thermal expansion for ΔT ≈ 30 °C (PVC ~0.07 mm/m/°C → 2.1, zinc ~0.025–0.030 → 0.9, alu ~0.024 → 0.72)
+      const expFactor = state.material === "pvc" ? 2.1 : state.material === "alu" ? 0.75 : 0.9;
+      const expansionMm = Math.round(state.gutterLen * expFactor);
       const needsExpJoint = state.material === "zinc" && state.gutterLen > 10;
 
-      body.innerHTML = `
-        <div class="lab-controls-grid">
-          <label class="lab-field">
-            <span>Surface projetée du pan de toiture : <strong>${state.roofM2} m²</strong></span>
-            <input type="range" min="15" max="140" step="5" value="${state.roofM2}" data-r="roofM2" />
-          </label>
-          <label class="lab-field">
-            <span>Longueur de gouttière : <strong>${state.gutterLen} m</strong></span>
-            <input type="range" min="3" max="20" step="1" value="${state.gutterLen}" data-r="gutterLen" />
-          </label>
-          <label class="lab-field">
-            <span>Matériau de gouttière</span>
-            <select class="season-select" data-s="material">
-              <option value="zinc" ${state.material === "zinc" ? "selected" : ""}>Zinc naturel (durée de vie 40–60 ans)</option>
-              <option value="alu" ${state.material === "alu" ? "selected" : ""}>Aluminium laqué (sans soudure, léger)</option>
-              <option value="pvc" ${state.material === "pvc" ? "selected" : ""}>PVC (économique, forte dilatation)</option>
-            </select>
-          </label>
-        </div>
-
+      out.innerHTML = `
         <div class="calc-kpi-grid" style="margin-top:0.85rem;">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Gouttière (DTU 60.11)</span>
@@ -219,27 +167,86 @@ if (host) {
         </div>
 
         <div class="lab-diagnosis ${needsExpJoint || state.roofM2 > 100 ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
-          <p style="margin:0 0 0.4rem 0;"><strong>Dilatation thermique estimée (ΔT 30 °C) :</strong> ≈ <strong>${expansionMm} mm</strong> sur ${state.gutterLen} m.${needsExpJoint ? " <strong>Joint de dilatation obligatoire</strong> au-delà de 10–12 m en zinc soudé !" : " Laissez les extrémités libres de coulisser (raccords à bague souple en PVC)."}</p>
+          <p style="margin:0 0 0.4rem 0;"><strong>Dilatation thermique estimée (ΔT 30 °C) :</strong> ≈ <strong>${expansionMm} mm</strong> sur ${state.gutterLen} m (doublée sur l'amplitude été/hiver ΔT 60 °C).${needsExpJoint ? " <strong>Joint de dilatation obligatoire</strong> au-delà de 10–12 m en zinc soudé !" : " Laissez les extrémités libres de coulisser (raccords à bague souple en PVC)."}</p>
           <p style="margin:0 0 0.4rem 0;"><strong>Récupération d'eau de pluie :</strong> installez une <strong>crapaudine</strong> dans la naissance pour stopper feuilles et mousses avant la descente.</p>
           <p style="margin:0;"><strong>Sécurité hauteur :</strong> échelle attachée dépassant l'égout de 1 m, zéro pied sur toit humide/moussu ou fibrociment (risque de chute + amiante avant 1997).</p>
         </div>
       `;
-
-      body.querySelectorAll("[data-s]").forEach((sel) => {
-        sel.addEventListener("change", () => {
-          state[sel.dataset.s] = sel.value;
-          markInteracted();
-          update();
-        });
-      });
-      body.querySelectorAll("[data-r]").forEach((inp) => {
-        inp.addEventListener("input", () => {
-          state[inp.dataset.r] = Number(inp.value);
-          markInteracted();
-          update();
-        });
-      });
     }
+  }
+
+  function renderControls() {
+    host.querySelectorAll("[data-tab]").forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.tab === state.tab);
+    });
+
+    const controls = host.querySelector("[data-controls]");
+    if (!controls) return;
+
+    if (state.tab === "chaux") {
+      controls.innerHTML = `
+        <div class="lab-controls-grid">
+          <label class="lab-field">
+            <span>Ouvrage ou couche à réaliser</span>
+            <select class="season-select" data-s="layer">
+              ${Object.entries(LAYERS)
+                .map(([k, v]) => `<option value="${k}" ${state.layer === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+                .join("")}
+            </select>
+          </label>
+          <label class="lab-field">
+            <span>Chaux naturelle choisie (pure EN 459-1)</span>
+            <select class="season-select" data-s="binder">
+              ${Object.entries(BINDERS)
+                .map(([k, v]) => `<option value="${k}" ${state.binder === k ? "selected" : ""}>${escapeHtml(v.label)}</option>`)
+                .join("")}
+            </select>
+          </label>
+          <label class="lab-field">
+            <span>Surface à couvrir : <strong data-v-area>${state.areaM2} m²</strong></span>
+            <input type="range" min="4" max="80" step="2" value="${state.areaM2}" data-r="areaM2" />
+          </label>
+        </div>
+      `;
+    } else {
+      controls.innerHTML = `
+        <div class="lab-controls-grid">
+          <label class="lab-field">
+            <span>Surface projetée du pan de toiture : <strong data-v-roof>${state.roofM2} m²</strong></span>
+            <input type="range" min="15" max="140" step="5" value="${state.roofM2}" data-r="roofM2" />
+          </label>
+          <label class="lab-field">
+            <span>Longueur de gouttière : <strong data-v-gutter>${state.gutterLen} m</strong></span>
+            <input type="range" min="3" max="20" step="1" value="${state.gutterLen}" data-r="gutterLen" />
+          </label>
+          <label class="lab-field">
+            <span>Matériau de gouttière</span>
+            <select class="season-select" data-s="material">
+              <option value="zinc" ${state.material === "zinc" ? "selected" : ""}>Zinc naturel (durée de vie 40–60 ans)</option>
+              <option value="alu" ${state.material === "alu" ? "selected" : ""}>Aluminium laqué (sans soudure, léger)</option>
+              <option value="pvc" ${state.material === "pvc" ? "selected" : ""}>PVC (économique, forte dilatation)</option>
+            </select>
+          </label>
+        </div>
+      `;
+    }
+
+    controls.querySelectorAll("[data-s]").forEach((sel) => {
+      sel.addEventListener("change", () => {
+        state[sel.dataset.s] = sel.value;
+        markInteracted();
+        updateResults();
+      });
+    });
+    controls.querySelectorAll("[data-r]").forEach((inp) => {
+      inp.addEventListener("input", () => {
+        state[inp.dataset.r] = Number(inp.value);
+        markInteracted();
+        updateResults();
+      });
+    });
+
+    updateResults();
   }
 
   host.innerHTML = `
@@ -254,16 +261,17 @@ if (host) {
       <button type="button" class="pill-btn is-active" data-tab="chaux">Doseur chaux (enduit 3 couches &amp; dalle)</button>
       <button type="button" class="pill-btn" data-tab="gouttiere">Dimensionnement gouttière &amp; pente</button>
     </div>
-    <div data-body></div>
+    <div data-controls></div>
+    <div data-results></div>
   `;
 
   host.querySelectorAll("[data-tab]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.tab = btn.dataset.tab;
       markInteracted();
-      update();
+      renderControls();
     });
   });
 
-  update();
+  renderControls();
 }

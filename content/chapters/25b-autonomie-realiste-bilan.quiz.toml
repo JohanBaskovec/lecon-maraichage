@@ -2,7 +2,7 @@ title = "Contrôle du chapitre 32.2 — Autonomie réaliste, feuille de route su
 intro = "Cinq questions de synthèse pour distinguer autonomie choisie et mythe autarcique, prioriser les savoir-faire à fort levier et ancrer les lignes rouges de sécurité."
 
 [[questions]]
-id = "aut-q1"
+id = "autb-q1"
 kind = "choice"
 image = "autonomie-realiste-atelier-collectif.webp"
 prompt = "Pourquoi le mythe de l'autarcie individuelle complète (produire seul 100 % de sa nourriture, ses vêtements, ses outils et son énergie) est-il irréaliste et historiquement faux ?"
@@ -16,7 +16,7 @@ correct_index = 0
 explanation = "Aucun paysan n'a jamais vécu en autarcie solitaire ! La résilience durable repose sur l'autonomie choisie (maîtriser chez soi les gestes à fort levier) combinée à un réseau local d'entraide et de mutualisation."
 
 [[questions]]
-id = "aut-q2"
+id = "autb-q2"
 kind = "choice"
 image = "autonomie-realiste-atelier-collectif.webp"
 prompt = "Parmi ces combinaisons de savoir-faire, laquelle offre le meilleur rapport gain d'autonomie / temps investi et sécurité pour démarrer dès l'Année 1 ?"
@@ -30,9 +30,9 @@ correct_index = 1
 explanation = "Ces 5 piliers d'Année 1 (eau, 4 planches paillées, levain/lactofermentation, marmite norvégienne, entretien des 6 outils) offrent un levier considérable pour seulement 3 à 5 h par semaine et sans risque majeur."
 
 [[questions]]
-id = "aut-q3"
+id = "autb-q3"
 kind = "choice"
-prompt = "Parmi ces règles de sécurité du Cycle 4, laquelle est strictement exacte et non négociable ?"
+prompt = "Parmi ces règles de sécurité d'autonomie (Cycles 3 à 5), laquelle est strictement exacte et non négociable ?"
 options = [
   "En savonnerie à froid, il faut toujours verser l'eau froide sur les perles de soude caustique (NaOH) sèches",
   "Pour les légumes peu acides (pH > 4,6), la stérilisation exige un autoclave sous pression (116–121 °C) car le bain-marie à 100 °C ne détruit pas les spores de Clostridium botulinum",
@@ -43,14 +43,14 @@ correct_index = 1
 explanation = "La ligne rouge du pH 4,6 est absolue contre le botulisme ! En revanche : on verse toujours la soude DANS l'eau froide (jamais l'inverse), la congélation à −18 °C ne tue PAS les œufs d'échinococcose (cuisson ≥ 60–70 °C requise), et la flamme d'alcool est quasi invisible en plein jour."
 
 [[questions]]
-id = "aut-q4"
+id = "autb-q4"
 kind = "boolean"
 prompt = "Vrai ou Faux : Mutualiser avec 4 ou 5 voisins un autoclave, un pressoir à pommes, un broyeur ou un four à pain partagé réduit à la fois les coûts, l'encombrement et le risque d'épuisement tout en renforçant la résilience locale."
 answer = true
 explanation = "Vrai ! La mutualisation d'équipements utilisés quelques jours par an (et le partage des chauffes de four à pain ou des journées de chantier) est l'un des leviers les plus intelligents de l'autonomie réaliste."
 
 [[questions]]
-id = "aut-q5"
+id = "autb-q5"
 kind = "order"
 prompt = "Classez ces étapes dans l'ordre logique de la feuille de route progressive sur 3 ans proposée dans le chapitre :"
 steps = [

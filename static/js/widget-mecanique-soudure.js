@@ -79,37 +79,23 @@ if (host) {
     return { rod, ampMin, ampMax, ampMid, note };
   }
 
-  function update() {
+  function updateResults() {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
       badge.textContent = done ? "✓ Atelier validé" : "Atelier mécanique & MMA";
     }
 
-    host.querySelectorAll("[data-mode]").forEach((btn) => {
-      btn.classList.toggle("is-active", btn.dataset.mode === state.mode);
-    });
+    const thickVal = host.querySelector("[data-v-thickness]");
+    if (thickVal) thickVal.textContent = `${state.thicknessMm.toFixed(1).replace(".", ",")} mm`;
 
-    const body = host.querySelector("[data-body]");
-    if (!body) return;
+    const out = host.querySelector("[data-results]");
+    if (!out) return;
 
     if (state.mode === "mma") {
       const m = computeMma();
       const isGalva = state.galva === "oui";
-      body.innerHTML = `
-        <div class="lab-controls-grid">
-          <label class="lab-field">
-            <span>Épaisseur d'acier doux : <strong>${state.thicknessMm.toFixed(1).replace(".", ",")} mm</strong></span>
-            <input type="range" min="1.5" max="8.0" step="0.5" value="${state.thicknessMm}" data-r="thicknessMm" />
-          </label>
-          <label class="lab-field">
-            <span>Acier galvanisé (revêtement zinc) ?</span>
-            <select class="season-select" data-s="galva">
-              <option value="non" ${state.galva === "non" ? "selected" : ""}>Non — acier noir / brut décapé</option>
-              <option value="oui" ${state.galva === "oui" ? "selected" : ""}>Oui — acier galvanisé (tube de serre, etc.)</option>
-            </select>
-          </label>
-        </div>
+      out.innerHTML = `
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Électrode rutile 6013</span>
@@ -137,7 +123,42 @@ if (host) {
       `;
     } else {
       const sym = SYMPTOMS[state.symptom];
-      body.innerHTML = `
+      out.innerHTML = `
+        <div class="lab-diagnosis is-ok" style="margin-top:0.65rem;" aria-live="polite">
+          <p><strong>Cause probable :</strong> ${escapeHtml(sym.cause)}</p>
+          <p style="margin-top:0.45rem;"><strong>Dépannage concret :</strong> ${escapeHtml(sym.fix)}</p>
+          <p style="margin-top:0.45rem;"><strong>Prévention durable :</strong> ${escapeHtml(sym.prevent)}</p>
+        </div>
+      `;
+    }
+  }
+
+  function renderControls() {
+    host.querySelectorAll("[data-mode]").forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.mode === state.mode);
+    });
+
+    const controls = host.querySelector("[data-controls]");
+    if (!controls) return;
+
+    if (state.mode === "mma") {
+      controls.innerHTML = `
+        <div class="lab-controls-grid">
+          <label class="lab-field">
+            <span>Épaisseur d'acier doux : <strong data-v-thickness>${state.thicknessMm.toFixed(1).replace(".", ",")} mm</strong></span>
+            <input type="range" min="1.5" max="8.0" step="0.5" value="${state.thicknessMm}" data-r="thicknessMm" />
+          </label>
+          <label class="lab-field">
+            <span>Acier galvanisé (revêtement zinc) ?</span>
+            <select class="season-select" data-s="galva">
+              <option value="non" ${state.galva === "non" ? "selected" : ""}>Non — acier noir / brut décapé</option>
+              <option value="oui" ${state.galva === "oui" ? "selected" : ""}>Oui — acier galvanisé (tube de serre, etc.)</option>
+            </select>
+          </label>
+        </div>
+      `;
+    } else {
+      controls.innerHTML = `
         <div class="lab-controls-grid">
           <label class="lab-field">
             <span>Symptôme constaté à l'atelier</span>
@@ -146,28 +167,25 @@ if (host) {
             </select>
           </label>
         </div>
-        <div class="lab-diagnosis is-ok" style="margin-top:0.65rem;" aria-live="polite">
-          <p><strong>Cause probable :</strong> ${escapeHtml(sym.cause)}</p>
-          <p style="margin-top:0.45rem;"><strong>Dépannage concret :</strong> ${escapeHtml(sym.fix)}</p>
-          <p style="margin-top:0.45rem;"><strong>Prévention durable :</strong> ${escapeHtml(sym.prevent)}</p>
-        </div>
       `;
     }
 
-    body.querySelectorAll("[data-s]").forEach((sel) => {
+    controls.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
         markInteracted();
-        update();
+        updateResults();
       });
     });
-    body.querySelectorAll("[data-r]").forEach((inp) => {
+    controls.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
         markInteracted();
-        update();
+        updateResults();
       });
     });
+
+    updateResults();
   }
 
   function markInteracted() {
@@ -190,16 +208,17 @@ if (host) {
       <button type="button" class="pill-btn" data-mode="mma">Calculateur soudure MMA</button>
       <button type="button" class="pill-btn" data-mode="diag">Dépanneur moteur / vélo</button>
     </div>
-    <div data-body></div>
+    <div data-controls></div>
+    <div data-results></div>
   `;
 
   host.querySelectorAll("[data-mode]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.mode = btn.dataset.mode;
       markInteracted();
-      update();
+      renderControls();
     });
   });
 
-  update();
+  renderControls();
 }

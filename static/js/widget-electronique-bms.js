@@ -52,8 +52,8 @@ if (host) {
       vMin: 2.5,
       vLowWarn: 2.9,
       vNom: 3.2,
-      vStoreMin: 3.25,
-      vStoreMax: 3.33,
+      vStoreMin: 3.27,
+      vStoreMax: 3.30,
       vMax: 3.65,
       defaultS: 4,
       sOptions: [1, 4, 8, 15, 16],
@@ -64,8 +64,8 @@ if (host) {
       vMin: 2.8,
       vLowWarn: 3.2,
       vNom: 3.65,
-      vStoreMin: 3.7,
-      vStoreMax: 3.85,
+      vStoreMin: 3.70,
+      vStoreMax: 3.82,
       vMax: 4.2,
       defaultS: 10,
       sOptions: [1, 3, 5, 7, 10, 13],
@@ -78,7 +78,7 @@ if (host) {
     symptom: "dead_power",
     chem: "lifepo4",
     series: 4,
-    packV: 13.2,
+    packV: 13.1,
     tempC: 15,
   };
 
@@ -102,37 +102,38 @@ if (host) {
     if (chemKey === "lifepo4") {
       if (vCell <= 2.5) return 0;
       if (vCell <= 3.0) return Math.round(((vCell - 2.5) / 0.5) * 10);
-      if (vCell <= 3.2) return Math.round(10 + ((vCell - 3.0) / 0.2) * 15);
-      if (vCell <= 3.33) return Math.round(25 + ((vCell - 3.2) / 0.13) * 65);
-      if (vCell <= 3.45) return Math.round(90 + ((vCell - 3.33) / 0.12) * 10);
+      if (vCell <= 3.2) return Math.round(10 + ((vCell - 3.0) / 0.2) * 10);
+      if (vCell <= 3.27) return Math.round(20 + ((vCell - 3.2) / 0.07) * 20);
+      if (vCell <= 3.30) return Math.round(40 + ((vCell - 3.27) / 0.03) * 20);
+      if (vCell <= 3.34) return Math.round(60 + ((vCell - 3.30) / 0.04) * 30);
+      if (vCell <= 3.45) return Math.round(90 + ((vCell - 3.34) / 0.11) * 10);
       return 100;
     }
     if (vCell <= 3.0) return 0;
-    if (vCell >= 4.2) return 100;
-    return Math.round(((vCell - 3.0) / 1.2) * 100);
+    if (vCell <= 3.5) return Math.round(((vCell - 3.0) / 0.5) * 15);
+    if (vCell <= 3.7) return Math.round(15 + ((vCell - 3.5) / 0.2) * 25);
+    if (vCell <= 3.82) return Math.round(40 + ((vCell - 3.7) / 0.12) * 20);
+    if (vCell <= 4.0) return Math.round(60 + ((vCell - 3.82) / 0.18) * 20);
+    if (vCell < 4.2) return Math.round(80 + ((vCell - 4.0) / 0.2) * 20);
+    return 100;
   }
 
-  function update() {
+  function updateResults() {
     const badge = host.querySelector("[data-badge]");
     if (badge) {
       badge.className = `lab-badge ${done ? "is-done" : ""}`;
       badge.textContent = done ? "✓ Atelier validé" : "Diagnostic & Simulateur BMS";
     }
+    const vPack = host.querySelector("[data-v-packV]");
+    if (vPack) vPack.textContent = `${state.packV.toFixed(1).replace(".", ",")} V`;
+    const vTemp = host.querySelector("[data-v-tempC]");
+    if (vTemp) vTemp.textContent = `${state.tempC} °C`;
 
-    host.querySelectorAll("[data-tab]").forEach((btn) => {
-      btn.classList.toggle("is-active", btn.dataset.tab === state.tab);
-    });
-
-    const body = host.querySelector("[data-body]");
-    if (!body) return;
+    const res = host.querySelector("[data-results]");
+    if (!res) return;
 
     if (state.tab === "bms") {
       const ch = CHEM[state.chem];
-      const vMinSlider = +(ch.vMin * 0.8 * state.series).toFixed(1);
-      const vMaxSlider = +(ch.vMax * 1.1 * state.series).toFixed(1);
-      if (state.packV < vMinSlider) state.packV = vMinSlider;
-      if (state.packV > vMaxSlider) state.packV = vMaxSlider;
-
       const vCell = state.packV / state.series;
       const soc = estimateSoc(state.chem, vCell);
 
@@ -167,7 +168,65 @@ if (host) {
       const nomPackV = +(ch.vNom * state.series).toFixed(1);
       const fullPackV = +(ch.vMax * state.series).toFixed(1);
 
-      body.innerHTML = `
+      res.innerHTML = `
+        <div class="calc-kpi-grid" style="margin-top:0.85rem;">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Tension moyenne / cellule</span>
+            <strong class="calc-kpi-val ${status === "danger" ? "is-danger" : ""}">${vCell.toFixed(2).replace(".", ",")} V</strong>
+            <small>Plage sûre : ${String(ch.vMin).replace(".", ",")}–${String(ch.vMax).replace(".", ",")} V (pack ${String(nomPackV).replace(".", ",")} V / maximum ${String(fullPackV).replace(".", ",")} V)</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">État de charge estimé (SoC)</span>
+            <strong class="calc-kpi-val">≈ ${soc} %</strong>
+            <small>${goodStorage ? "✓ Zone idéale de stockage longue durée !" : "Stockage idéal : 40–60 % SoC entre 10 et 22 °C"}</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Statut BMS</span>
+            <strong class="calc-kpi-val ${status !== "ok" ? "is-danger" : ""}" style="font-size:1.02rem;">${escapeHtml(bmsState)}</strong>
+            <small>Sonde NTC : ${state.tempC} °C</small>
+          </div>
+        </div>
+
+        <div class="lab-diagnosis ${status === "ok" ? "is-ok" : "is-warn"}" style="margin-top:0.85rem;" aria-live="polite">
+          ${
+            alerts.length
+              ? alerts.map((a) => `<p style="margin:0 0 0.45rem 0;"><strong>${escapeHtml(a)}</strong></p>`).join("")
+              : `<p style="margin:0 0 0.45rem 0;"><strong>✓ Paramètres sains :</strong> tension et température dans la fenêtre nominale du BMS (équilibrage actif en fin de charge vers ${String(fullPackV).replace(".", ",")} V).</p>`
+          }
+          <p style="margin:0 0 0.4rem 0;"><strong>Stockage longue durée :</strong> viser <strong>40–60 % SoC</strong> (${(ch.vStoreMin * state.series).toFixed(1).replace(".", ",")}–${(ch.vStoreMax * state.series).toFixed(1).replace(".", ",")} V pour ce pack ${state.series}S) au sec à 10–22 °C.</p>
+          <p style="margin:0;"><strong>Profil sécurité :</strong> ${escapeHtml(ch.fireNote)}</p>
+        </div>
+      `;
+    } else {
+      const sym = SYMPTOMS[state.symptom];
+      res.innerHTML = `
+        <div class="lab-diagnosis is-ok" style="margin-top:0.85rem;" aria-live="polite">
+          <p style="margin:0 0 0.5rem 0;"><strong>Protocole de diagnostic pas à pas (80 % des pannes résolues) :</strong></p>
+          ${sym.steps.map((st) => `<p style="margin:0 0 0.35rem 0;">${escapeHtml(st)}</p>`).join("")}
+        </div>
+        <div class="lab-diagnosis is-warn" style="margin-top:0.7rem;">
+          <p style="margin:0;"><strong>⚠ Verrou sécurité :</strong> ${escapeHtml(sym.safety)}</p>
+        </div>
+      `;
+    }
+  }
+
+  function renderControls() {
+    host.querySelectorAll("[data-tab]").forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.tab === state.tab);
+    });
+
+    const ctrl = host.querySelector("[data-controls]");
+    if (!ctrl) return;
+
+    if (state.tab === "bms") {
+      const ch = CHEM[state.chem];
+      const vMinSlider = +(ch.vMin * 0.8 * state.series).toFixed(1);
+      const vMaxSlider = +(ch.vMax * 1.1 * state.series).toFixed(1);
+      if (state.packV < vMinSlider) state.packV = vMinSlider;
+      if (state.packV > vMaxSlider) state.packV = vMaxSlider;
+
+      ctrl.innerHTML = `
         <div class="lab-controls-grid">
           <label class="lab-field">
             <span>Chimie de batterie</span>
@@ -186,70 +245,42 @@ if (host) {
             </select>
           </label>
           <label class="lab-field">
-            <span>Tension pack mesurée : <strong>${state.packV.toFixed(1).replace(".", ",")} V</strong></span>
+            <span>Tension pack mesurée : <strong data-v-packV>${state.packV.toFixed(1).replace(".", ",")} V</strong></span>
             <input type="range" min="${vMinSlider}" max="${vMaxSlider}" step="0.1" value="${state.packV}" data-r="packV" />
           </label>
           <label class="lab-field">
-            <span>Température des cellules : <strong>${state.tempC} °C</strong></span>
+            <span>Température des cellules : <strong data-v-tempC>${state.tempC} °C</strong></span>
             <input type="range" min="-15" max="55" step="1" value="${state.tempC}" data-r="tempC" />
           </label>
         </div>
-
-        <div class="calc-kpi-grid" style="margin-top:0.85rem;">
-          <div class="calc-kpi">
-            <span class="calc-kpi-label">Tension moyenne / cellule</span>
-            <strong class="calc-kpi-val ${status === "danger" ? "is-danger" : ""}">${vCell.toFixed(2).replace(".", ",")} V</strong>
-            <small>Plage sûre : ${String(ch.vMin).replace(".", ",")}–${String(ch.vMax).replace(".", ",")} V (pack ${String(nomPackV).replace(".", ",")} V / maximum ${String(fullPackV).replace(".", ",")} V)</small>
-          </div>
-          <div class="calc-kpi">
-            <span class="calc-kpi-label">État de charge estimé (SoC)</span>
-            <strong class="calc-kpi-val">≈ ${soc} %</strong>
-            <small>${goodStorage ? "✓ Zone idéale de stockage longue durée !" : "Stockage idéal : 40–60 % SoC entre 10 et 20 °C"}</small>
-          </div>
-          <div class="calc-kpi">
-            <span class="calc-kpi-label">Statut BMS</span>
-            <strong class="calc-kpi-val ${status !== "ok" ? "is-danger" : ""}" style="font-size:1.02rem;">${escapeHtml(bmsState)}</strong>
-            <small>Sonde NTC : ${state.tempC} °C</small>
-          </div>
-        </div>
-
-        <div class="lab-diagnosis ${status === "ok" ? "is-ok" : "is-warn"}" style="margin-top:0.85rem;" aria-live="polite">
-          ${
-            alerts.length
-              ? alerts.map((a) => `<p style="margin:0 0 0.45rem 0;"><strong>${escapeHtml(a)}</strong></p>`).join("")
-              : `<p style="margin:0 0 0.45rem 0;"><strong>✓ Paramètres sains :</strong> tension et température dans la fenêtre nominale du BMS (équilibrage actif en fin de charge vers ${String(fullPackV).replace(".", ",")} V).</p>`
-          }
-          <p style="margin:0 0 0.4rem 0;"><strong>Stockage longue durée :</strong> viser <strong>40–60 % SoC</strong> (${(ch.vStoreMin * state.series).toFixed(1).replace(".", ",")}–${(ch.vStoreMax * state.series).toFixed(1).replace(".", ",")} V pour ce pack ${state.series}S) au sec à 10–20 °C.</p>
-          <p style="margin:0;"><strong>Profil sécurité :</strong> ${escapeHtml(ch.fireNote)}</p>
-        </div>
       `;
 
-      body.querySelectorAll("[data-s]").forEach((sel) => {
+      ctrl.querySelectorAll("[data-s]").forEach((sel) => {
         sel.addEventListener("change", () => {
           if (sel.dataset.s === "chem") {
             state.chem = sel.value;
             const nextC = CHEM[state.chem];
             state.series = nextC.defaultS;
-            state.packV = +(nextC.vNom * state.series).toFixed(1);
+            state.packV = +(((nextC.vStoreMin + nextC.vStoreMax) / 2) * state.series).toFixed(1);
           } else if (sel.dataset.s === "series") {
             state.series = Number(sel.value);
-            state.packV = +(CHEM[state.chem].vNom * state.series).toFixed(1);
+            const curC = CHEM[state.chem];
+            state.packV = +(((curC.vStoreMin + curC.vStoreMax) / 2) * state.series).toFixed(1);
           }
           markInteracted();
-          update();
+          renderControls();
         });
       });
 
-      body.querySelectorAll("[data-r]").forEach((inp) => {
+      ctrl.querySelectorAll("[data-r]").forEach((inp) => {
         inp.addEventListener("input", () => {
           state[inp.dataset.r] = Number(inp.value);
           markInteracted();
-          update();
+          updateResults();
         });
       });
     } else {
-      const sym = SYMPTOMS[state.symptom];
-      body.innerHTML = `
+      ctrl.innerHTML = `
         <div class="lab-controls-grid">
           <label class="lab-field">
             <span>Symptôme observé sur votre appareil en panne</span>
@@ -260,24 +291,18 @@ if (host) {
             </select>
           </label>
         </div>
-
-        <div class="lab-diagnosis is-ok" style="margin-top:0.85rem;" aria-live="polite">
-          <p style="margin:0 0 0.5rem 0;"><strong>Protocole de diagnostic pas à pas (80 % des pannes résolues) :</strong></p>
-          ${sym.steps.map((st) => `<p style="margin:0 0 0.35rem 0;">${escapeHtml(st)}</p>`).join("")}
-        </div>
-        <div class="lab-diagnosis is-warn" style="margin-top:0.7rem;">
-          <p style="margin:0;"><strong>⚠ Verrou sécurité :</strong> ${escapeHtml(sym.safety)}</p>
-        </div>
       `;
 
-      body.querySelectorAll("[data-s]").forEach((sel) => {
+      ctrl.querySelectorAll("[data-s]").forEach((sel) => {
         sel.addEventListener("change", () => {
           state.symptom = sel.value;
           markInteracted();
-          update();
+          updateResults();
         });
       });
     }
+
+    updateResults();
   }
 
   host.innerHTML = `
@@ -292,16 +317,17 @@ if (host) {
       <button type="button" class="pill-btn is-active" data-tab="bms">Simulateur Batteries Li-ion / LiFePO₄ &amp; BMS</button>
       <button type="button" class="pill-btn" data-tab="diag">Arbre de diagnostic de panne d'appareil</button>
     </div>
-    <div data-body></div>
+    <div data-controls></div>
+    <div data-results></div>
   `;
 
   host.querySelectorAll("[data-tab]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.tab = btn.dataset.tab;
       markInteracted();
-      update();
+      renderControls();
     });
   });
 
-  update();
+  renderControls();
 }

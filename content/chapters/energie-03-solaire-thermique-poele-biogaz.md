@@ -52,7 +52,7 @@ Un poêle de masse ou un Rocket Mass Heater mal dimensionné n'est pas un jouet 
 
 :::attention Les 5 lignes rouges absolues sur un poêle de masse / RMH
 1. **Température des fumées en sortie de banc > 100–120 °C** : ne rallongez jamais excessivement le banc thermique pour « récupérer la dernière calorie » ! Si les fumées descendent sous ~90 °C avant d'entrer dans la cheminée, la vapeur d'eau de combustion se condense en **bistre / créosote acide** (corrosif et hautement inflammable = feu de cheminée) et le tirage s'effondre.
-2. **Trappes de ramonage et entretien légal** : prévoyez des trappes étanches accessibles à chaque coude du banc pour inspecter et nettoyer les cendres volantes, et faites effectuer un **ramonage mécanique 2 fois par an** (obligation réglementaire).
+2. **Trappes de ramonage et entretien légal** : prévoyez des trappes étanches accessibles à chaque coude du banc pour inspecter et nettoyer les cendres volantes, et faites effectuer un **ramonage mécanique 1 à 2 fois par an** (minimum **1 fois/an** par un professionnel qualifié au niveau national depuis le décret n° 2023-641, et souvent **2 fois/an** — dont une en période de chauffe — selon l'arrêté local ou votre contrat d'assurance).
 3. **Distances de sécurité au feu (DTU 24.1)** : respectez scrupuleusement les écarts au feu vis-à-vis de toute boiserie, paille ou charpente (conduit de fumée double paroi isolé certifié pour toute traversée de plancher ou de toiture, jamais de tuyau simple paroi contre du bois !).
 4. **Prise d'air extérieure + détecteur de CO** : amenez l'air frais comburant directement de l'extérieur sous le foyer (vital dans un habitat bien étanche à l'air), et installez un **détecteur de monoxyde de carbone (EN 50291)** ainsi qu'un détecteur de fumée. Ne fermez jamais un clapet de conduit tant qu'il subsiste des braises rougeoyantes !
 5. **Réalité assurance habitation** : en France, un poêle autoconstruit sans norme EN 15250 ni installation par un professionnel qualifié peut entraîner un **refus d'indemnisation de l'assurance** en cas d'incendie. Pour un logement principal assuré, faites appel à un poêlier qualifié ou optez pour un poêle de masse certifié (ou en kit homologué).
@@ -82,7 +82,7 @@ Dans les années 1970 en Provence, **Jean Pain** a popularisé la récupération
 | --- | --- |
 | **Volume minimal de broyat frais** | **20 à 50 m³** (diamètre 4 à 6 m, hauteur 2 à 2,5 m) — en dessous de 10 m³, le tas refroidit trop vite dès qu'on tire de l'eau ! |
 | **Masse de bois vert à broyer et mouiller** | **10 à 25 tonnes** de broyat frais + **5 000 à 15 000 L d'eau** au montage |
-| **Puissance thermique continue réaliste** | **1 à 3 kW** (~500 à 1 500 kWh récupérables sur 6–10 mois selon la taille et l'isolation du tas) |
+| **Puissance thermique continue réaliste** | **~0,5 à 1,5 kW en moyenne continue** (pointes jusqu'à 2–3 kW), soit **~2 500 à 8 000 kWh** récupérables sur 6–10 mois selon le volume et l'isolation du tas |
 | **Charge de travail annuelle** | Plusieurs jours de broyage, montage à la fourche ou au chargeur, puis démontage complet au bout d'un an (bonus : **10 à 20 m³ d'excellent humus forestier** !) |
 
 **Verdict honnête** : le tas Jean Pain est **formidable en collectif, sur une ferme boisée ou près d'un élagueur** disposant gratuitement de dizaines de tonnes de broyat vert et d'un engin de manutention — notamment pour **maintenir une serre pépinière hors gel** ou fournir l'eau tiède d'une douche d'atelier. Dans un jardin familial ordinaire, **2 m² de capteur solaire thermique + un poêle à bois sec performant** produisent bien plus de chaleur utile pour une fraction infime du travail !
@@ -99,7 +99,7 @@ Dans les années 1970 en Provence, **Jean Pain** a popularisé la récupération
 2. **Trois sécurités ECS solaire** : antigel (**glycol alimentaire** ou ***drainback***), inclinaison **55–65°** contre la surchauffe d'été, et montée régulière **> 55–60 °C** contre la légionellose + mitigeur anti-brûlure.
 3. **Poêle de masse / RMH** : flambée vive à **800–1 000 °C** dans un *heat riser* isolé + stockage dans **1 à 3 tonnes de terre ou de briques** → **12–24 h de rayonnement doux** avec 2 à 3 fois moins de bois.
 4. **Sécurité feu non négociable** : fumées **> 100–120 °C** en sortie de banc (anti-bistre), trappes de ramonage, **DTU 24.1**, prise d'air extérieure et **détecteur CO**.
-5. **Lucidité sur biogaz et Jean Pain** : en France, le petit biodigesteur échoue l'hiver (besoin 30–38 °C et risques CH₄/H₂S), tandis que le compost Jean Pain exige **20 à 50 m³ de broyat frais** pour 1 à 3 kW basse température.
+5. **Lucidité sur biogaz et Jean Pain** : en France, le petit biodigesteur échoue l'hiver (besoin 30–38 °C et risques CH₄/H₂S), tandis que le compost Jean Pain exige **20 à 50 m³ de broyat frais** pour ~0,5 à 1,5 kW en moyenne continue basse température.
 :::
 
 ## Atelier pratique : calculateur d'énergie thermique low-tech

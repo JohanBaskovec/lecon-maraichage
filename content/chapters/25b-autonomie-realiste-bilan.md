@@ -1,4 +1,4 @@
-Au terme de ce parcours — du premier test du bocal jusqu'à l'eau hors réseau, la conservation sûre, les animaux au potager et la lecture du ciel — une tentation guette presque chaque apprenti autonome : vouloir **tout produire soi-même, seul, dès le printemps prochain**. C'est le plus sûr moyen de s'épuiser en deux ans et de tout abandonner. Dans l'esprit lucide et chiffré qui guide tout ce cours ([Ch. 9.3](/cours/mythes-et-science-potager), [Ch. 21.5](/cours/installer-microferme-economie), [Ch. 25.2](/cours/basse-cour-oeufs-et-viande), [Ch. 25.6](/cours/traction-animale-microferme)), ce chapitre final pose les comptes réels : **ce qui libère vraiment, ce qui coûte trop cher en temps ou en risque, et comment bâtir en trois ans une autonomie heureuse, sûre et collective**.
+Au terme de ce parcours — du premier test du bocal jusqu'à l'eau hors réseau, la conservation sûre, les animaux au potager et la lecture du ciel — une tentation guette presque chaque apprenti autonome : vouloir **tout produire soi-même, seul, dès le printemps prochain**. C'est le plus sûr moyen de s'épuiser en deux ans et de tout abandonner. Dans l'esprit lucide et chiffré qui guide tout ce cours ([Ch. 9.3](/cours/mythes-et-science-potager), [Ch. 21.5](/cours/installer-microferme-economie), [Ch. 25.2](/cours/basse-cour-oeufs-et-viande), [Ch. 25.6](/cours/traction-animale-microferme)), ce chapitre de synthèse pose les comptes réels : **ce qui libère vraiment, ce qui coûte trop cher en temps ou en risque, et comment bâtir en trois ans une autonomie heureuse, sûre et collective**.
 
 {{figure:autonomie-realiste-atelier-collectif.webp|Planche 1 — L'autonomie heureuse et réaliste : un four à pain partagé, des conserves sûres, du savon et du pain maison, des outils bien entretenus et une table d'échange de graines et de savoir-faire entre voisins.|Atelier rural d'autonomie réaliste et d'entraide locale}}
 
@@ -68,7 +68,7 @@ Un autoclave en inox de qualité coûte 250 à 400 € et sert 5 à 10 fois par 
 
 L'autonomie ne s'improvise jamais au détriment de la vie humaine, de la santé publique ou de la loi. Gardez ces **huit lignes rouges absolues** affichées dans votre atelier :
 
-:::attention Les 8 lignes rouges non négociables du Cycle 4
+:::attention Les 8 lignes rouges non négociables des Cycles 3 à 5
 1. **Botulisme et seuil pH 4,6** : tout bocal d'aliment peu acide (**pH > 4,6** : haricots, courgettes, soupes, viandes) exige une stérilisation à l'**autoclave sous pression (116–121 °C)** — le bain-marie à 100 °C ne tue **PAS** les spores de *Clostridium botulinum* ! Acidifiez toujours vos tomates si vous les traitez au bain-marie, jetez sans goûter tout bocal bombé ou suspect, et ne donnez **jamais de miel à un nourrisson < 1 an** ([Ch. 23.3](/cours/transformation-conservation-complete)).
 2. **Soude caustique (NaOH) en savonnerie** : versez **TOUJOURS la soude dans l'eau froide** (jamais l'inverse → projections brûlantes violentes !), portez gants nitrile + lunettes étanches en pièce ventilée, calculez votre recette avec surgraissage de sécurité et respectez **4 à 6 semaines de cure** avant usage.
 3. **Puits, tranchées > 1,3 m et eau** : ne descendez **jamais** dans une fouille ou un puits non blindé au-delà de **1,3 m de profondeur** (risque d'éboulement mortel). Déclarez tout prélèvement d'eau souterraine en mairie (**Cerfa 13837**) et maintenez une **séparation physique totale** (disconnexion par surverse) entre eau de pluie et réseau d'eau potable.
@@ -79,7 +79,7 @@ L'autonomie ne s'improvise jamais au détriment de la vie humaine, de la santé 
 8. **Déclarations d'élevage et hygiène animale** : déclaration obligatoire dès le **1ᵉʳ animal** (NAPI ruches, mairie et biosécurité pour les volailles plein air, EDE, bouclage et vétérinaire sanitaire pour les ruminants, SIRE pour les équidés) ; abattage familial strictement réservé au foyer (**zéro vente ni don gratuit**) et respect du bien-être animal ([Ch. 25.10](/cours/reglementation-elevage-sanitaire)).
 :::
 
-## Atelier final : planificateur d'autonomie réaliste sur 3 ans
+## Atelier pratique : planificateur d'autonomie réaliste sur 3 ans
 
 Indiquez votre temps libre hebdomadaire, votre surface, votre présence annuelle et vos envies : le planificateur vérifie immédiatement si votre projet reste soutenable (sans risque d'épuisement) et génère votre feuille de route réaliste Année 1 → Année 2 → Année 3 avec le levier de l'entraide locale :
 

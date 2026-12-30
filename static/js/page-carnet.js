@@ -11,6 +11,7 @@ import {
   saveGardenLogsLocal,
   saveGardenProfilePatch,
   saveLocalProgress,
+  saveMasteredQuestionsLocal,
 } from "./app.js";
 import {
   DEFAULT_ROTATION_CYCLE,
@@ -36,8 +37,10 @@ const SOIL_ADVICE = {
 const ACTION_LABELS = {
   semis: "Semis",
   plantation: "Plantation",
-  paillage: "Paillage / compost",
-  arrosage: "Arrosage / soin",
+  paillage: "Paillage",
+  compost: "Compost",
+  arrosage: "Arrosage",
+  soin: "Soin / entretien",
   recolte: "Récolte",
   observation: "Observation",
 };
@@ -864,7 +867,10 @@ function initCarnetBackup() {
   exportBtn.addEventListener("click", async () => {
     exportBtn.disabled = true;
     try {
-      let progress = loadLocalProgress();
+      let progress = {
+        ...loadLocalProgress(),
+        mastered_questions: loadMasteredQuestionsLocal(),
+      };
       let gardenProfile = loadGardenProfileLocal();
       let gardenLogs = loadGardenLogsLocal();
 
@@ -893,15 +899,17 @@ function initCarnetBackup() {
       }
 
       const payload = {
-        version: 3,
+        version: 4,
         app: "atelier-du-sol-vivant",
         exported_at: new Date().toISOString(),
         progress,
         garden_profile: gardenProfile,
         garden_logs: gardenLogs,
+        plot_plan: loadJsonLocal("maraichage_plot_plan_v1", null),
         seedbank: loadJsonLocal(SEEDBANK_KEY, []),
         orchard: loadJsonLocal(ORCHARD_KEY, []),
         autonomy_project: loadJsonLocal(AUTONOMY_KEY, null),
+        flashcards_mastered: loadJsonLocal(FLASHCARD_MASTERED_KEY, []),
       };
       const blob = new Blob([JSON.stringify(payload, null, 2)], {
         type: "application/json;charset=utf-8",
@@ -915,7 +923,7 @@ function initCarnetBackup() {
       a.click();
       a.remove();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
-      setStatus("✓ Sauvegarde JSON complète téléchargée (progression, profil, journal, grainothèque & verger).");
+      setStatus("✓ Sauvegarde JSON complète téléchargée (progression, SRS, profil, plan 4 ans, journal, grainothèque, verger & flashcards).");
     } catch {
       setStatus("Impossible de générer la sauvegarde JSON.");
     } finally {
@@ -938,7 +946,7 @@ function initCarnetBackup() {
       if (
         !data ||
         typeof data !== "object" ||
-        (!data.progress && !data.garden_profile && !Array.isArray(data.garden_logs) && !Array.isArray(data.seedbank) && !Array.isArray(data.orchard))
+        (!data.progress && !data.garden_profile && !Array.isArray(data.garden_logs) && !Array.isArray(data.seedbank) && !Array.isArray(data.orchard) && !Array.isArray(data.plot_plan) && !Array.isArray(data.flashcards_mastered))
       ) {
         setStatus("Fichier JSON non reconnu : aucun carnet ni profil potager trouvé.");
         importInput.value = "";
@@ -982,6 +990,13 @@ function initCarnetBackup() {
           for (const slug of data.progress.completed_missions) {
             if (typeof slug === "string" && slug.length > 0 && slug.length < 120) missionSet.add(slug);
           }
+        }
+        if (Array.isArray(data.progress.mastered_questions)) {
+          const masteredSet = new Set(loadMasteredQuestionsLocal());
+          for (const k of data.progress.mastered_questions) {
+            if (typeof k === "string" && k.includes("::") && k.length < 200) masteredSet.add(k);
+          }
+          saveMasteredQuestionsLocal(Array.from(masteredSet));
         }
         saveLocalProgress({
           read_chapters: Array.from(readSet),
@@ -1088,6 +1103,9 @@ function initCarnetBackup() {
         }
       }
 
+      if (Array.isArray(data.plot_plan) && data.plot_plan.length > 0 && Array.isArray(data.plot_plan[0])) {
+        saveJsonLocal("maraichage_plot_plan_v1", data.plot_plan.slice(0, 12));
+      }
       if (Array.isArray(data.seedbank)) {
         saveJsonLocal(SEEDBANK_KEY, data.seedbank.slice(0, 300));
       }
@@ -1096,6 +1114,13 @@ function initCarnetBackup() {
       }
       if (data.autonomy_project && typeof data.autonomy_project === "object") {
         saveJsonLocal(AUTONOMY_KEY, data.autonomy_project);
+      }
+      if (Array.isArray(data.flashcards_mastered)) {
+        const fcSet = new Set(loadJsonLocal(FLASHCARD_MASTERED_KEY, []));
+        for (const id of data.flashcards_mastered) {
+          if (typeof id === "string" && id.length > 0 && id.length < 160) fcSet.add(id);
+        }
+        saveJsonLocal(FLASHCARD_MASTERED_KEY, Array.from(fcSet));
       }
 
       setStatus("✓ Sauvegarde importée ! Actualisation du carnet…");
@@ -1315,6 +1340,8 @@ function initSeedBank() {
   if (!form || !listEl) return;
 
   const currentYear = new Date().getFullYear();
+  const sbYearInit = document.getElementById("sb-year");
+  if (sbYearInit) sbYearInit.value = String(currentYear);
   let filter = "all";
   let items = loadJsonLocal(SEEDBANK_KEY, []);
   if (!Array.isArray(items)) items = [];
@@ -1436,6 +1463,8 @@ function initOrchardLog() {
   if (!form || !listEl) return;
 
   const currentYear = new Date().getFullYear();
+  const orYearInit = document.getElementById("or-year");
+  if (orYearInit) orYearInit.value = String(currentYear);
   let trees = loadJsonLocal(ORCHARD_KEY, []);
   if (!Array.isArray(trees)) trees = [];
 
@@ -1564,7 +1593,7 @@ function initAutonomyDashboard() {
       actions.push({
         label: `Augmenter le stockage d'eau de pluie vers ${fmtFr(targetWater, 0)} L + paillage 10 cm`,
         href: "/cours/autonomie-eau-biodiversite",
-        ch: "Ch. 10.3 & 26.3",
+        ch: "Ch. 10.3 & 26.4",
       });
     }
     if (vegPct < 60) {
@@ -1592,7 +1621,7 @@ function initAutonomyDashboard() {
       actions.push({
         label: "Consolider sobriété thermique, bois sec (< 20 %), DTU 24.1 et secours LiFePO₄",
         href: "/cours/securite-incendie-ramonage-old-inondations",
-        ch: "Ch. 26.1 & 31.5",
+        ch: "Ch. 26.2 & 31.5",
       });
     }
 
@@ -1613,7 +1642,7 @@ function initAutonomyDashboard() {
                 .slice(0, 3)
                 .map((a) => `<li>${escapeHtml(a.label)} — <a href="${a.href}">${escapeHtml(a.ch)} →</a></li>`)
                 .join("")}</ul>`
-            : `<p style="margin:0;">Équilibre remarquable sur tous les piliers ! Pensez à la mutualisation d'outils et à l'entraide de voisinage (<a href="/cours/vie-collective-ecolieux-gouvernance">Ch. 32.3 →</a>).</p>`
+            : `<p style="margin:0;">Équilibre remarquable sur tous les piliers ! Pensez à la mutualisation d'outils et à l'entraide de voisinage (<a href="/cours/vie-collective-ecolieux-gouvernance-partage">Ch. 32.3 →</a>).</p>`
         }
       </div>
     `;

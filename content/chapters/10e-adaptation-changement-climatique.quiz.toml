@@ -33,13 +33,13 @@ id = "clim2050-q3"
 kind = "choice"
 prompt = "Quel gain approximatif de réserve utile en eau obtient-on dans les 30 premiers centimètres du sol lorsqu'on augmente son taux de matière organique (humus) de +1 % ?"
 options = [
-  "Environ 1 à 2 litres par m²",
+  "Environ 1,5 à 2 litres par m² en moyenne (fourchette 1 à 3,5 L/m², soit 10 à 35 m³/ha), complétés par une infiltration ×10 grâce aux galeries biologiques",
   "Environ 15 à 20 litres par m² (soit 150 à 200 m³ par hectare)",
   "Environ 200 litres par m²",
   "Aucun gain, seul le sable retient l'eau utile"
 ]
-correct_index = 1
-explanation = "Chaque +1 % de matière organique dans les 30 premiers centimètres retient environ 15 à 20 L d'eau utile par m² (150 à 200 m³/ha) tout en multipliant la vitesse d'infiltration lors des orages violents."
+correct_index = 0
+explanation = "Selon les méta-analyses pédologiques (Minasny & McBratney), chaque +1 % de matière organique dans les 30 premiers centimètres accroît la réserve utile d'environ 1,5 à 2 L/m² en moyenne (1 à 3,5 L/m², soit 10 à 35 m³/ha, un peu plus en sol sableux — l'ancien chiffre de 15–20 L/m² surestimait le gain d'un facteur 10 !). Le gain majeur vient surtout de la vitesse d'infiltration ×10 lors des orages et du paillage."
 
 [[questions]]
 id = "clim2050-q4"

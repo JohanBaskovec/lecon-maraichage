@@ -73,6 +73,20 @@ if (host) {
       redFlags.push(
         "Clause de sortie manquante : ne remettez jamais à plus tard la formule exacte de valorisation et le délai de remboursement des parts (12–36 mois échelonnés) ni la période d'essai obligatoire de 6 à 12 mois pour tout nouvel entrant."
       );
+    } else if (!heavyScale && state.charter === "aucune") {
+      if (state.scale === "cuma_atelier") {
+        redFlags.push(
+          "Règlement d'usage manquant : dès que du matériel coûteux ou un atelier est mutualisé (association / CUMA), un cadre purement informel crée vite des frictions sur l'entretien, la casse et les cotisations — rédigez au moins une charte courte d'entretien et un carnet de prêt."
+        );
+      } else {
+        strengths.push(
+          "Entraide de voisinage souple : l'informel convient pour des coups de main ponctuels, mais posez par écrit dès que des achats communs ou prêts réguliers d'outils dépassent quelques centaines d'euros."
+        );
+      }
+    } else if (!heavyScale && state.charter === "partielle") {
+      strengths.push(
+        "Base écrite adaptée à l'échelle : une charte d'usage et d'entretien (qui répare, qui paie les consommables, carnet de prêt) suffit à sécuriser une mutualisation locale sans lourdeur."
+      );
     } else {
       strengths.push(
         "Cadre humain solide : règles écrites à froid, souveraineté de l'espace privé, reconnaissance du travail invisible, période d'essai 6–12 mois et clause de sortie claire."

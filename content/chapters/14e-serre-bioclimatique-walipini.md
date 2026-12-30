@@ -98,7 +98,7 @@ Ne creusez jamais une fosse de 2 m en terrain plat humide ! Une serre semi-enter
 5. **Ventilation traversante haute et basse** et accès de plain-pied pour la brouette (ne jamais descendre des sacs de compost par une échelle glissante !).
 :::
 
-Avant toute construction, vérifiez également les règles d'urbanisme ([Ch. 29.3](/cours/reglementations-habitat-urbanisme)) : en France, une serre dont la hauteur dépasse 1,80 m et dont la surface excède 5 m² exige généralement une **déclaration préalable** en mairie (et un permis de construire au-delà de 20 m² hors statut agricole).
+Avant toute construction, vérifiez également les règles d'urbanisme ([Ch. 29.3](/cours/reglementations-habitat-urbanisme)) : en France, une **serre indépendante** (châssis ou serre de production) comprise entre 1,80 m et 4 m de hauteur relève de la **déclaration préalable** jusqu'à 2 000 m² d'emprise au sol (Code de l'urbanisme, art. R.421-9 e, même hors statut agricole, hors secteurs protégés) ; en revanche, une **serre adossée à une habitation** (créant une extension/véranda) suit le régime des travaux sur existant (DP dès les premiers m², permis de construire au-delà de 20 m² ou 40 m² en zone U, art. R.421-17).
 
 ## Atelier pratique : calculateur de serre bioclimatique et verdict Walipini
 

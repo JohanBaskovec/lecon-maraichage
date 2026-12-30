@@ -87,7 +87,7 @@ Même avec une plante 100 % identifiée, le lieu et le mode de préparation cond
 
 ## 4. Les 10 plantes sauvages socles pour débuter sereinement
 
-Pour bâtir un socle fiable dès la première année, apprenez à fond ces **10 espèces très communes** (et explorez leurs critères botaniques complets, saisons, usages et confusions dans notre **[Répertoire des 36 plantes sauvages comestibles et utiles](/plantes-sauvages)**) :
+Pour bâtir un socle fiable dès la première année, apprenez à fond ces **10 espèces très communes** (et explorez leurs critères botaniques complets, saisons, usages et confusions dans notre **[Répertoire des 51 plantes sauvages comestibles et utiles](/plantes-sauvages)**) :
 
 1. **Ortie dioïque (*Urtica dioica*)** : jeunes sommités au printemps (cuites en soupe ou en pesto — les poils urticants s'effondrent à la chaleur ou au mixage) ; riche en protéines et minéraux.
 2. **Pissenlit (*Taraxacum officinale*)** : jeunes feuilles en salade, boutons floraux en câpres, fleurs en gelée, racines torréfiées (succédané de café).
@@ -120,7 +120,7 @@ Les glands de chêne renferment ~40–50 % d'amidon et jusqu'à 10 % de lipides,
 - **Faînes de hêtre (*Fagus sylvatica*)** : petites graines triangulaires riches en huile délicieuse (~40 % de lipides), mais provoquant à l'état cru (à forte dose) maux de tête et nausées sous l'effet de saponines, d'oxalates et d'amines (historiquement regroupées sous le nom de « fagine », correspondant surtout à la choline et à la triméthylamine) : **torréfaction ou cuisson recommandée** et consommation toujours en **quantité modérée**.
 
 :::terrain Complétez votre apprentissage sur le terrain
-Consultez notre **[Répertoire des 36 plantes sauvages comestibles et utiles](/plantes-sauvages)** pour filtrer les espèces par saison, milieu et usage (alimentaire, tisane, baume, fibres) et réviser chaque sosie toxique avant vos sorties.
+Consultez notre **[Répertoire des 51 plantes sauvages comestibles et utiles](/plantes-sauvages)** pour filtrer les espèces par saison, milieu et usage (alimentaire, tisane, baume, fibres) et réviser chaque sosie toxique avant vos sorties.
 :::
 
 :::retenir Les 5 règles d'or de la cueillette sauvage sûre

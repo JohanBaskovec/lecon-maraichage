@@ -31,14 +31,15 @@ if (host) {
     pmr: {
       label: "Fauteuil roulant (PMR — accès frontal)",
       height: "75 à 85 cm (cible idéale : 80 cm)",
-      knee: "≥ 65 à 70 cm sous le bac × ≥ 35–40 cm de profondeur libre (accès frontal !)",
-      depthCm: 30,
+      knee: "≥ 65 à 70 cm sous les bords × ≥ 35–40 cm de profondeur libre (fond incliné en V pour 25–30 cm de terre au centre !)",
+      depthCm: 22,
+      depthLabel: "15–18 cm bords · 25–30 cm centre (fond en V)",
       maxReachCm: 60,
       alley: "≥ 120–140 cm, pente ≤ 5 %, dévers ≤ 2 %, aire de rotation Ø 150 cm ; dalles nid d'abeille ou platelage bois (jamais gravier libre !)",
       tools: "Transplantoir et griffe à manche télescopique + poignée en T / repose-avant-bras, sécateur à crémaillère, semoir manuel, bac à outils fixé sur le côté.",
       water: "Robinet à levier à 80–85 cm (aire de rotation devant), micro-aspersion ou goutte-à-goutte programmé + réserve d'eau par capillarité.",
-      crops: "80 % des légumes du quotidien dans 30 cm : radis, laitues, épinards, carottes courtes (Marché de Paris), haricots nains, fraises, tomates naines, aromatiques.",
-      substrateNote: "Substrat impérativement allégé (~1,0 kg/L mouillé) + fond percé/géotextile ; pieds robustes (section 7×7 à 9×9 cm).",
+      crops: "80 % des légumes du quotidien : radis, laitues, épinards, carottes courtes (Marché de Paris), haricots nains, fraises, tomates naines, aromatiques.",
+      substrateNote: "Substrat impérativement allégé (~0,85 kg/L mouillé) + fond percé protégé par simple grille/géotextile (sans couche de billes d'argile) ; pieds robustes (section 7×7 à 9×9 cm).",
     },
     enfants: {
       label: "Famille / Enfants (3 à 12 ans)",
@@ -105,10 +106,10 @@ if (host) {
     const widthCm = state.sides === 1 ? p.maxReachCm : p.maxReachCm * 2;
     const areaM2 = (state.lengthCm / 100) * (widthCm / 100);
     const volLiters = Math.round(areaM2 * (p.depthCm / 100) * 1000);
-    // Allégé humide ≈ 1.05 kg/L + structure bois ~35 kg/m²
-    const wetWeightKg = Math.round(volLiters * 1.05 + areaM2 * 35);
+    // Substrat allégé humide ≈ 0,85 kg/L + structure bois ~30 kg/m² (seuil balcon Eurocode 1 : 350 kg/m²)
+    const wetWeightKg = Math.round(volLiters * 0.85 + areaM2 * 30);
     const loadKgM2 = Math.round(wetWeightKg / areaM2);
-    const heavyTerrace = loadKgM2 > 300;
+    const heavyTerrace = loadKgM2 > 350;
 
     const vLen = host.querySelector("[data-v-len]");
     if (vLen) vLen.textContent = `${(state.lengthCm / 100).toFixed(2).replace(".", ",")} m`;
@@ -122,7 +123,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Dimensions optimales du bac</span>
             <strong class="calc-kpi-val">${state.lengthCm} × ${widthCm} cm</strong>
-            <small>Hauteur : ${escapeHtml(p.height.split("·")[0].trim())} · Profondeur de terre : ${p.depthCm} cm</small>
+            <small>Hauteur : ${escapeHtml(p.height.split("·")[0].trim())} · Profondeur : ${escapeHtml(p.depthLabel || `${p.depthCm} cm`)}</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Volume de substrat allégé</span>
@@ -132,7 +133,7 @@ if (host) {
           <div class="calc-kpi">
             <span class="calc-kpi-label">Poids total arrosé estimé</span>
             <strong class="calc-kpi-val ${heavyTerrace ? "is-danger" : ""}">≈ ${wetWeightKg} kg</strong>
-            <small>≈ ${loadKgM2} kg/m² au sol ${heavyTerrace ? "(⚠ vérifier dalle balcon !)" : "(adapté en pleine terre / terrasse standard)"}</small>
+            <small>≈ ${loadKgM2} kg/m² au sol ${heavyTerrace ? "(⚠ > 350 kg/m² : vérifier dalle balcon !)" : "(adapté en pleine terre / terrasse standard ≤ 350 kg/m²)"}</small>
           </div>
         </div>
 

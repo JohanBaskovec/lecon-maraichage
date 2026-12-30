@@ -7,7 +7,7 @@ if (host) {
     robinier: {
       label: "Robinier faux-acacia",
       pci: 2150,
-      durClass: "Classe 4 naturelle (25–40 ans en terre)",
+      durClass: "Durabilité EN 350 : Classe 1–2 (très durable — emploi cl. 4 en terre : 25–40 ans)",
       yieldFactor: 1.05,
       brfNote: "Très calorifique mais épineux : idéal surtout en piquets imputrescibles et bois de feu très dense.",
       trogneOk: true,
@@ -15,7 +15,7 @@ if (host) {
     chataignier: {
       label: "Châtaignier",
       pci: 1750,
-      durClass: "Classe 3–4 naturelle (15–25 ans en terre, riche en tanins)",
+      durClass: "Durabilité EN 350 : Classe 2 (durable — emploi cl. 3–4 en terre : 15–25 ans, riche en tanins)",
       yieldFactor: 1.15,
       brfNote: "Éclate au feu ouvert (préférer poêle fermé), excellent en taillis, piquets, bardeaux et vannerie.",
       trogneOk: true,
@@ -23,7 +23,7 @@ if (host) {
     chene: {
       label: "Chêne (cœur hors aubier)",
       pci: 2100,
-      durClass: "Classe 3.2–4 (cœur 15–20 ans, aubier périssable)",
+      durClass: "Durabilité EN 350 : Classe 2 (duramen durable — emploi cl. 3.2–4 : 15–20 ans ; aubier cl. 5 périssable)",
       yieldFactor: 0.95,
       brfNote: "Séchage 24 mois minimum (pluie d'abord pour laver les tanins, puis abri ventilé).",
       trogneOk: true,
@@ -31,7 +31,7 @@ if (host) {
     frene: {
       label: "Frêne commun",
       pci: 2050,
-      durClass: "Classe 5 (non durable en terre : 2–4 ans)",
+      durClass: "Durabilité EN 350 : Classe 5 (non durable en terre : 2–4 ans)",
       yieldFactor: 1.05,
       brfNote: "Roi des trognes : excellent bois de feu, manches d'outils, BRF équilibré et fourrage foliaire d'été !",
       trogneOk: true,
@@ -39,7 +39,7 @@ if (host) {
     charme: {
       label: "Charme",
       pci: 2200,
-      durClass: "Classe 5 (2–3 ans en terre)",
+      durClass: "Durabilité EN 350 : Classe 5 (non durable en terre : 2–3 ans)",
       yieldFactor: 1.0,
       brfNote: "Meilleur pouvoir calorifique de nos feuillus + BRF de très haute qualité mycorhizienne.",
       trogneOk: true,
@@ -47,7 +47,7 @@ if (host) {
     saule: {
       label: "Saule blanc / osier",
       pci: 1350,
-      durClass: "Classe 5 (2–3 ans en terre)",
+      durClass: "Durabilité EN 350 : Classe 5 (non durable en terre : 2–3 ans)",
       yieldFactor: 1.35,
       brfNote: "Croissance éclair en sol frais : champion des trognes de fond de vallée, vannerie, fourrage d'été et BRF.",
       trogneOk: true,
@@ -55,7 +55,7 @@ if (host) {
     hetre: {
       label: "Hêtre",
       pci: 2000,
-      durClass: "Classe 5 (pourrit en 2–3 ans au sol)",
+      durClass: "Durabilité EN 350 : Classe 5 (non durable — pourrit en 2–3 ans au sol)",
       yieldFactor: 1.0,
       brfNote: "Excellent bois de chauffage, mais rejette mal en trogne âgée : préférer la futaie irrégulière ou jardinée.",
       trogneOk: false,
@@ -63,7 +63,7 @@ if (host) {
     resineux: {
       label: "Résineux (sapin / épicéa)",
       pci: 1550,
-      durClass: "Classe 4–5 (2–5 ans sans traitement, sauf mélèze/douglas hors sol)",
+      durClass: "Durabilité EN 350 : Classe 4 (peu durable — 2–5 ans sans traitement ; mélèze/douglas cl. 3 hors sol)",
       yieldFactor: 1.25,
       brfNote: "Ne rejette pas de souche (zéro trogne), BRF à limiter (< 20 % du mélange) sur sol déjà acide.",
       trogneOk: false,

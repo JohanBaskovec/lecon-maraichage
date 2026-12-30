@@ -2,7 +2,7 @@
 
 Cours encyclopédique de maraîchage biologique à la main, pensé pour accompagner un lecteur **de débutant absolu jusqu'au maraîcher bio-intensif autonome**, sans aucune machine lourde.
 
-Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **150 chapitres Markdown (32 modules, 5 cycles, ~360 000 mots)**, les **150 contrôles de connaissances TOML (~840+ questions)**, les **135 planches didactiques annotées** et **53 jeux de cartes visuelles responsives (`:::cartes`)**, les **159 ateliers/calculateurs JavaScript interactifs** (accessibles par chapitre ou via `/ateliers`, plus le simulateur `/defi` à **4 scénarios**, les **7 parcours diplômants** sur `/examen` avec diplôme A4 imprimable, et le `/carnet` enrichi de 4 nouveaux outils de terrain) et **plus de 1 250 planches illustrées WebP** (`rust-embed`, planches sur l'ensemble des 150 chapitres, 5 répertoires illustrés, 76 diagnostics, glossaire **100 % illustré**, 16 planches sciences et 20 gestes fondamentaux), avec base SQLite intégrée (`rusqlite`).
+Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **150 chapitres Markdown (32 modules, 5 cycles, ~360 000 mots)**, les **150 contrôles de connaissances TOML (843 questions)**, les **135 planches didactiques annotées** et **65 jeux de cartes visuelles responsives (`:::cartes`)**, les **159 ateliers/calculateurs JavaScript interactifs** (accessibles par chapitre ou via `/ateliers`, plus le simulateur `/defi` à **4 scénarios**, les **7 parcours diplômants** sur `/examen` avec diplôme A4 imprimable, et le `/carnet` enrichi de 4 nouveaux outils de terrain) et **plus de 1 250 planches illustrées WebP** (`rust-embed`, planches sur l'ensemble des 150 chapitres, 5 répertoires illustrés, 76 diagnostics, glossaire **100 % illustré**, 16 planches sciences et 20 gestes fondamentaux), avec base SQLite intégrée (`rusqlite`).
 
 ## Lancer en local
 
@@ -51,10 +51,10 @@ node --test tests/js/agronomy.test.mjs
 - `content/chapters/*.md` : chapitres en Markdown enrichi de directives (validées strictement au démarrage) :
   - `{{figure:fichier.webp|Légende|Texte alternatif}}`
   - `{{svg:identifiant}}` / `{{schema:identifiant}}` (**135 planches didactiques annotées** enregistrées dans `src/diagrams.rs`)
-  - `:::cartes id=... cols=2|3` (**53 jeux de cartes visuelles responsives** HTML + vignettes aquarelles)
+  - `:::cartes id=... cols=2|3` (**65 jeux de cartes visuelles responsives** HTML + vignettes aquarelles)
   - `{{widget:identifiant|Titre}}` (modules ES dans `static/js/`)
   - `:::retenir Titre` / `:::terrain Titre` / `:::attention Titre` ... `:::`
-- `content/chapters/*.quiz.toml` : **150 contrôles de connaissances** (`choice`, `boolean`, `order`) totalisant plus de **840 questions**.
+- `content/chapters/*.quiz.toml` : **150 contrôles de connaissances** (`choice`, `boolean`, `order`) totalisant **843 questions**.
 
 ## Direction artistique & conventions
 

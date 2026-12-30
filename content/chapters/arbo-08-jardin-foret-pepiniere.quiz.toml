@@ -46,7 +46,7 @@ id = "jfor-q4"
 kind = "boolean"
 prompt = "Vrai ou Faux : Sous un noyer commun (Juglans regia), on peut installer sans problème des pommiers, tomates et rhubarbes car le noyer enrichit simplement le sol en humus."
 answer = false
-explanation = "Faux ! Le noyer libère de la juglone (molécule allélopathique) qui inhibe ou tue pommiers, poiriers, tomates, pommes de terre et rhubarbes. On n'y associe que des espèces tolérantes (sureau, groseillier, framboisier, consoude, ail des ours)."
+explanation = "Faux ! Les noyers produisent de la juglone (molécule allélopathique surtout concentrée chez le noyer noir Juglans nigra, plus modérée mais réelle chez le noyer commun Juglans regia) qui gêne ou inhibe les Solanacées (tomates, pommes de terre), les pommiers et la rhubarbe dans la zone racinaire. On y associe plutôt des espèces tolérantes (poirier, sureau, groseillier, framboisier, consoude, ail des ours)."
 
 [[questions]]
 id = "jfor-q5"

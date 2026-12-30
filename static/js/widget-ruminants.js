@@ -107,7 +107,7 @@ if (host) {
       alerts.push("Urgence ovins — CUIVRE LÉTAL : ne donnez jamais de pierre à lécher pour bovins/caprins ni d'herbe sous bouillie bordelaise aux moutons (intoxication mortelle au cuivre).");
     }
     alerts.push("Urgences létales au jardin : évitez trèfle/luzerne jeunes et mouillés (météorisation), pain/grains/fruits tombés en excès (acidose/entérotoxémie) et toute taille d'if, laurier-cerise, rhododendron ou thuya.");
-    alerts.push("Déclaration obligatoire dès le 1ᵉʳ animal à l'EDE (bouclage auriculaire + registre d'élevage — voir Ch. 21.6).");
+    alerts.push("Déclaration obligatoire dès le 1ᵉʳ animal à l'EDE (bouclage auriculaire + registre d'élevage — voir Ch. 25.10).");
 
     return { sp, totalUgb, neededM2, milkYear, cheeseKg, woolKg, woolMulchM2, hayKg, dailyMin, alerts, verdict };
   }

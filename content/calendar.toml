@@ -53,7 +53,7 @@ tasks = [
   "Lancez un faux-semis de 15 jours sur la future planche de carottes, puis scalpez au stade fil blanc.",
   "Semez en pleine terre : radis, épinards, petits pois, fèves, laitues rustiques, navets primeurs et premières carottes.",
   "Plantez les oignons en bulbilles sur sol bien drainé et les fraisiers de printemps.",
-  "[Verger & vigne] Réalisez vos greffes ligneuses (fente, couronne, anglaise) dès la montée de sève et effectuez la taille tardive de la vigne (Guyot simple ou cordon de Royat) pour retarder le débourrement face au gel.",
+  "[Verger & vigne] Réalisez vos greffes ligneuses (fente, couronne, anglaise) dès la montée de sève, intervenez au stade bourgeon gonflé contre la cloque du pêcher (jamais une fois les feuilles ouvertes !) et effectuez la taille tardive de la vigne (Guyot simple ou cordon de Royat) pour retarder le débourrement face au gel.",
   "[Vivrier & forêt] Semez lentilles, pois chiches et avoine/blé de printemps sur sol ressuyé, et récoltez la sève de bouleau en montée de sève (puis rebouchez avec un tourillon de bois).",
   "[Élevage & ruches] Effectuez le parage de printemps des onglons, faites une première visite sanitaire rapide des ruches par journée douce (> 14 °C) et lancez éventuellement les premières couvaisons (mirage à J7).",
   "[Atelier & sécurité] Planifiez le 2ᵉ ramonage mécanique de fin de saison de chauffe, testez vos détecteurs de fumée (DAAF) et de monoxyde de carbone (CO) et contrôlez la date d'ouverture de la pêche en 1ʳᵉ catégorie (2ᵉ samedi de mars)."
@@ -73,7 +73,7 @@ tasks = [
   "Sarclez toutes les semaines au sarcloir oscillant par journée sèche : 10 minutes maintenant évitent 3 heures en mai.",
   "Posez des filets anti-insectes dès le semis des carottes et le repiquage des premiers choux.",
   "Gardez un voile P17 prêt près des jeunes plants pour contrer les gelées blanches nocturnes.",
-  "[Verger & vigne] Surveillez les gelées radiatives sur les fruitiers en fleurs (voile ou aspersion fine) et intervenez au stade bourgeon gonflé contre la cloque du pêcher (jamais une fois les feuilles ouvertes).",
+  "[Verger & vigne] Surveillez les gelées radiatives sur les fruitiers en fleurs (voile ou aspersion fine) ; en climat froid ou tardif uniquement, intervenez au stade bourgeon gonflé contre la cloque du pêcher (jamais sur feuilles ouvertes).",
   "[Vivrier & forêt] Semez les graines d'arbres sorties de stratification froide en pépinière, paillez les jeunes plantations de haies et surveillez les bourgeons des jeunes arbres face aux rongeurs.",
   "[Élevage & ruches] Surveillez le démarrage de la fièvre d'essaimage (pose des hausses à temps) et introduisez les ruminants très progressivement à l'herbe jeune riche en trèfle (foin sec le matin contre la météorisation).",
   "[Verger & atelier] Sortez progressivement les agrumes d'orangerie à mi-ombre hors gel, lancez les enduits/joints à la chaux (température douce 10–25 °C) et préparez vos contrats saisonniers TESA si besoin."
@@ -93,7 +93,7 @@ tasks = [
   "Semez les premiers haricots verts en sol bien réchauffé (> 15 °C) et les betteraves/blettes.",
   "Installez tuteurs, rames de pois/haricots et vérifiez sous les feuilles de pommes de terre l'arrivée des premiers doryphores.",
   "Arrosez généreusement puis posez votre paillage (8–10 cm) une fois la terre bien réchauffée.",
-  "[Verger & vigne] Éclaircissez les jeunes pommes, poires et pêches (1 fruit par bouquet) après la chute physiologique pour éviter l'alternance et la casse de branches, et épamprez la base des ceps de vigne.",
+  "[Verger & vigne] Éclaircissez les jeunes pêches et abricots (1 fruit tous les 10–15 cm) dès le calibre noisette/noix pour améliorer le calibre et éviter la casse de branches, et épamprez la base des ceps de vigne.",
   "[Vivrier & forêt] Semez les cultures vivrières de chaleur dès que le sol dépasse 12–15 °C : maïs grain, haricots secs à rames/nains, sarrasin et tournesol oléagineux.",
   "[Élevage & ruches] Contrôlez les cadres de couvain tous les 7–9 jours (division préventive si cellules royales) et vérifiez la tension des clôtures électriques (> 4 000 V, en dégageant l'herbe sous le fil bas).",
   "[Verger & spécialités] Conduisez les 3–4 lianes femelles du houblon sur leurs fils (sens horaire), paillez le lin textile levé et surveillez les pontes de punaise diabolique et de drosophile suzukii."
@@ -113,7 +113,7 @@ tasks = [
   "Repiquez les poireaux d'hiver au plantoir dans un sillon et les choux/brocolis d'automne sous filet anti-insectes.",
   "Semez une nouvelle série de haricots verts, les carottes de garde, les fenouils (après le 21 juin) et des laitues d'été à mi-ombre.",
   "Récoltez régulièrement fraises, pois, fèves, courgettes jeunes et pommes de terre primeurs.",
-  "[Verger & vigne] Posez les bandes-pièges en carton ondulé contre les larves de carpocapse sur les troncs, effectuez la taille en vert des fruitiers à noyaux (cerisier, prunier, pêcher) et relevez les rameaux de vigne.",
+  "[Verger & vigne] Éclaircissez les pommes et poires (1 fruit par bouquet) après la chute physiologique de juin pour casser l'alternance, posez les bandes-pièges en carton ondulé contre le carpocapse, effectuez la taille en vert des fruitiers à noyaux et relevez les rameaux de vigne.",
   "[Vivrier & forêt] Fauchez les prairies à la rosée (faux battue à l'enclumette) et fanez au sec jusqu'à descendre sous 15 % d'humidité avant de rentrer le foin (prévention de l'auto-combustion).",
   "[Élevage & ruches] Surveillez le pou rouge dans les recoins du poulailler (terre de diatomée, huile de cade, perchoirs isolés) et contrôlez la chute naturelle de Varroa sur lange graissé.",
   "[Sécurité & climat] Avant les canicules, posez vos voiles d'ombrage 30–40 %, terminez l'entretien de la bande 0–10 m anti-brandons autour des bâtis et vérifiez l'absence d'eau stagnante (moustique tigre)."

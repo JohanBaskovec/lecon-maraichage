@@ -55,7 +55,7 @@ if (host) {
           alerts.push("Température excessive (> 32 °C) : risque d'évaporation de l'alcool et de stress des bactéries acétiques.");
         }
         alerts.push("Fermentation STRICTEMENT AÉROBIE (C₂H₅OH + O₂ → CH₃COOH + H₂O) : bocal large couvert d'un linge respirant anti-drosophiles, JAMAIS hermétique !");
-        alerts.push("Sécurité pickles (Ch. 20.3) : un vinaigre artisanal titre souvent < 5 % d'acidité → pour les pickles conservés hors réfrigérateur, utilisez un vinaigre titré à ≥ 5–8 %.");
+        alerts.push("Sécurité pickles (Ch. 23.3) : un vinaigre artisanal titre souvent < 5 % d'acidité → pour les pickles conservés hors réfrigérateur, utilisez un vinaigre titré à ≥ 5–8 %.");
         return {
           kpis: [
             { label: "Base alcoolisée (5–8°)", val: `${qty} L`, sub: "Cidre ou vin non sulfité (zéro SO₂)" },
@@ -122,7 +122,7 @@ if (host) {
           verdict = "warn";
           alerts.push("Plage idéale des levures œnologiques : 18 à 22 °C (trop froid = arrêt de fermentation ; trop chaud = faux goûts alcoolisés).");
         }
-        alerts.push("Fermentation ANAÉROBIE stricte en dame-jeanne munie d'un barboteur (lien Ch. 21.4).");
+        alerts.push("Fermentation ANAÉROBIE stricte en dame-jeanne munie d'un barboteur (lien Ch. 25.5).");
         alerts.push("Le miel est pauvre en azote assimilable : ajoutez une petite poignée de raisins secs bio ou un peu de pollen/nutriment levurien pour une fermentation propre.");
         return {
           kpis: [
@@ -274,14 +274,98 @@ if (host) {
     return { fl, waterG, starterG, saltG, doughG, bakedG, bulkHours, alerts, verdict };
   }
 
-  function render() {
-    const badgeCls = `lab-badge ${done ? "is-done" : ""}`;
-    const badgeTxt = done ? "✓ Atelier validé" : "Calculateur interactif";
+  function updateResults() {
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Calculateur interactif";
+    }
+    const valBtn = host.querySelector('[data-action="validate"]');
+    if (valBtn) {
+      valBtn.className = `btn ${done ? "btn-completed" : "btn-primary"}`;
+      valBtn.textContent = done ? "✓ Atelier fermentations validé" : "Valider mes calculs de fermentation";
+    }
 
-    let bodyHtml = "";
+    const setTxt = (sel, txt) => {
+      const el = host.querySelector(sel);
+      if (el) el.textContent = txt;
+    };
+    setTxt("[data-v-flourG]", `${state.flourG} g`);
+    setTxt("[data-v-hydrationPct]", `${state.hydrationPct} %`);
+    setTxt("[data-v-starterPct]", `${state.starterPct} %`);
+    setTxt("[data-v-saltPct]", `${state.saltPct.toFixed(1).replace(".", ",")} %`);
+    setTxt("[data-v-roomTemp]", `${state.roomTemp} °C`);
+    setTxt("[data-v-fermentQty]", String(state.fermentQty));
+    setTxt("[data-v-fermentTemp]", `${state.fermentTemp} °C`);
+
+    const resEl = host.querySelector("[data-results]");
+    if (!resEl) return;
+
     if (state.tab === "pain") {
       const b = computeBread(state);
-      bodyHtml = `
+      resEl.innerHTML = `
+        <div class="calc-kpi-grid" style="margin-top:0.85rem;">
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Recette exacte (pour ${state.flourG} g de farine)</span>
+            <strong class="calc-kpi-val">${b.waterG} g d'eau • ${b.starterG} g de levain</strong>
+            <small>Sel non raffiné : ${b.saltG.toLocaleString("fr-FR")} g</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Poids pâte / pain cuit</span>
+            <strong class="calc-kpi-val">${b.doughG.toLocaleString("fr-FR")} g → ~${b.bakedG.toLocaleString("fr-FR")} g</strong>
+            <small>Perte d'eau au four ≈ 15 %</small>
+          </div>
+          <div class="calc-kpi">
+            <span class="calc-kpi-label">Pointage estimé à ${state.roomTemp} °C</span>
+            <strong class="calc-kpi-val">~${b.bulkHours.toLocaleString("fr-FR")} h</strong>
+            <small>Ou 12–16 h au froid à 4 °C après rabats</small>
+          </div>
+        </div>
+
+        <div class="lab-diagnosis ${b.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
+          <ul style="margin:0;padding-left:1.2rem;">
+            ${b.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}
+          </ul>
+        </div>
+      `;
+    } else {
+      const f = FERMENTS[state.fermentKey];
+      const res = f.compute(state.fermentQty, state.fermentTemp);
+      resEl.innerHTML = `
+        <div class="calc-kpi-grid" style="margin-top:0.85rem;">
+          ${res.kpis
+            .map(
+              (k) => `
+            <div class="calc-kpi">
+              <span class="calc-kpi-label">${escapeHtml(k.label)}</span>
+              <strong class="calc-kpi-val">${escapeHtml(k.val)}</strong>
+              <small>${escapeHtml(k.sub)}</small>
+            </div>`
+            )
+            .join("")}
+        </div>
+
+        <div class="lab-diagnosis ${res.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
+          <ul style="margin:0;padding-left:1.2rem;">
+            ${res.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}
+          </ul>
+        </div>
+      `;
+    }
+  }
+
+  function renderControls() {
+    host.querySelectorAll("[data-tab]").forEach((btn) => {
+      const active = btn.dataset.tab === state.tab;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+
+    const ctrl = host.querySelector("[data-controls]");
+    if (!ctrl) return;
+
+    if (state.tab === "pain") {
+      ctrl.innerHTML = `
         <div class="lab-controls-grid">
           <label class="lab-field">
             <span>Céréale / type de farine</span>
@@ -312,35 +396,10 @@ if (host) {
             <input type="range" min="16" max="28" step="1" value="${state.roomTemp}" data-r="roomTemp" />
           </label>
         </div>
-
-        <div class="calc-kpi-grid" style="margin-top:0.85rem;">
-          <div class="calc-kpi">
-            <span class="calc-kpi-label">Recette exacte (pour ${state.flourG} g de farine)</span>
-            <strong class="calc-kpi-val">${b.waterG} g d'eau • ${b.starterG} g de levain</strong>
-            <small>Sel non raffiné : ${b.saltG.toLocaleString("fr-FR")} g</small>
-          </div>
-          <div class="calc-kpi">
-            <span class="calc-kpi-label">Poids pâte / pain cuit</span>
-            <strong class="calc-kpi-val">${b.doughG.toLocaleString("fr-FR")} g → ~${b.bakedG.toLocaleString("fr-FR")} g</strong>
-            <small>Perte d'eau au four ≈ 15 %</small>
-          </div>
-          <div class="calc-kpi">
-            <span class="calc-kpi-label">Pointage estimé à ${state.roomTemp} °C</span>
-            <strong class="calc-kpi-val">~${b.bulkHours.toLocaleString("fr-FR")} h</strong>
-            <small>Ou 12–16 h au froid à 4 °C après rabats</small>
-          </div>
-        </div>
-
-        <div class="lab-diagnosis ${b.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
-          <ul style="margin:0;padding-left:1.2rem;">
-            ${b.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}
-          </ul>
-        </div>
       `;
     } else {
       const f = FERMENTS[state.fermentKey];
-      const res = f.compute(state.fermentQty, state.fermentTemp);
-      bodyHtml = `
+      ctrl.innerHTML = `
         <div class="lab-controls-grid">
           <label class="lab-field">
             <span>Atelier fermentation / conservation</span>
@@ -359,102 +418,82 @@ if (host) {
             <input type="range" min="${f.minTemp}" max="${f.maxTemp}" step="1" value="${state.fermentTemp}" data-r="fermentTemp" />
           </label>
         </div>
-
-        <div class="calc-kpi-grid" style="margin-top:0.85rem;">
-          ${res.kpis
-            .map(
-              (k) => `
-            <div class="calc-kpi">
-              <span class="calc-kpi-label">${escapeHtml(k.label)}</span>
-              <strong class="calc-kpi-val">${escapeHtml(k.val)}</strong>
-              <small>${escapeHtml(k.sub)}</small>
-            </div>`
-            )
-            .join("")}
-        </div>
-
-        <div class="lab-diagnosis ${res.verdict === "warn" ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
-          <ul style="margin:0;padding-left:1.2rem;">
-            ${res.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}
-          </ul>
-        </div>
       `;
     }
 
-    host.innerHTML = `
-      <div class="lab-header">
-        <div>
-          <p class="lab-kicker">Calculateur Boulangerie &amp; Fermentations • Chapitre 27.2</p>
-          <h3>Pain au levain (pourcentages boulangers), vinaigre, boissons &amp; fumage</h3>
-        </div>
-        <span class="${badgeCls}" data-badge aria-live="polite">${badgeTxt}</span>
-      </div>
-
-      <div class="lab-tabs" role="tablist" aria-label="Choisir un calculateur">
-        <button type="button" class="pill-btn ${state.tab === "pain" ? "is-active" : ""}" data-tab="pain" role="tab" aria-selected="${state.tab === "pain" ? "true" : "false"}">
-          Pain au levain (boulanger)
-        </button>
-        <button type="button" class="pill-btn ${state.tab === "ferment" ? "is-active" : ""}" data-tab="ferment" role="tab" aria-selected="${state.tab === "ferment" ? "true" : "false"}">
-          Vinaigre, boissons, moutarde &amp; fumage
-        </button>
-      </div>
-
-      ${bodyHtml}
-
-      <div class="lab-actions-row">
-        <button type="button" class="btn ${done ? "btn-completed" : "btn-primary"}" data-action="validate">
-          ${done ? "✓ Atelier fermentations validé" : "Valider mes calculs de fermentation"}
-        </button>
-      </div>
-    `;
-
-    host.querySelectorAll("[data-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.tab = btn.dataset.tab;
-        interactions += 1;
-        render();
-      });
-    });
-
-    host.querySelectorAll("[data-s]").forEach((sel) => {
+    ctrl.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         const key = sel.dataset.s;
         state[key] = sel.value;
+        interactions += 1;
         if (key === "fermentKey") {
           const f = FERMENTS[state.fermentKey];
           state.fermentQty = f.defaultQty;
           state.fermentTemp = f.defaultTemp;
+          renderControls();
+        } else {
+          updateResults();
         }
-        interactions += 1;
-        render();
       });
     });
 
-    host.querySelectorAll("[data-r]").forEach((inp) => {
+    ctrl.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
         interactions += 1;
-        // Mise à jour ciblée pour garder le focus sur le curseur pendant le glissement
-        const activeName = inp.dataset.r;
-        render();
-        const nextInp = host.querySelector(`[data-r="${activeName}"]`);
-        if (nextInp) nextInp.focus({ preventScroll: true });
+        updateResults();
       });
     });
 
-    host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
-      if (!done) {
-        done = true;
-        recordExerciseComplete("atelier-levain-fermentations", {
-          tab: state.tab,
-          flourType: state.flourType,
-          fermentKey: state.fermentKey,
-          interactions,
-        });
-        render();
-      }
-    });
+    updateResults();
   }
 
-  render();
+  host.innerHTML = `
+    <div class="lab-header">
+      <div>
+        <p class="lab-kicker">Calculateur Boulangerie &amp; Fermentations • Chapitre 27.2</p>
+        <h3>Pain au levain (pourcentages boulangers), vinaigre, boissons &amp; fumage</h3>
+      </div>
+      <span class="lab-badge" data-badge aria-live="polite"></span>
+    </div>
+
+    <div class="lab-tabs" role="tablist" aria-label="Choisir un calculateur">
+      <button type="button" class="pill-btn is-active" data-tab="pain" role="tab" aria-selected="true">
+        Pain au levain (boulanger)
+      </button>
+      <button type="button" class="pill-btn" data-tab="ferment" role="tab" aria-selected="false">
+        Vinaigre, boissons, moutarde &amp; fumage
+      </button>
+    </div>
+
+    <div data-controls></div>
+    <div data-results></div>
+
+    <div class="lab-actions-row">
+      <button type="button" class="btn btn-primary" data-action="validate"></button>
+    </div>
+  `;
+
+  host.querySelectorAll("[data-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.tab = btn.dataset.tab;
+      interactions += 1;
+      renderControls();
+    });
+  });
+
+  host.querySelector('[data-action="validate"]')?.addEventListener("click", () => {
+    if (!done) {
+      done = true;
+      recordExerciseComplete("atelier-levain-fermentations", {
+        tab: state.tab,
+        flourType: state.flourType,
+        fermentKey: state.fermentKey,
+        interactions,
+      });
+      updateResults();
+    }
+  });
+
+  renderControls();
 }

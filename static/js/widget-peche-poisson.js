@@ -195,14 +195,14 @@ if (host) {
         safetyMsg =
           "Les écrevisses d'eau douce ne se consomment JAMAIS crues (risque parasitaire et bactérien grave) : châtrez sur place, rincez et plongez 4 à 5 minutes dans un court-bouillon à gros bouillons.";
       } else {
-        safetyTitle = "⚠ CONGÉLATION OBLIGATOIRE À −20 °C (≥ 24 h à cœur / 48–72 h en congélateur domestique)";
-        safetyMsg = `Risque parasitaire (${sp.parasiteRisk}) : le citron, le sel du gravlax et le fumage à froid (< 60 °C) NE TUENT PAS les larves de ténia du poisson (Dibothriocephalus latus). La congélation assainissante à −20 °C est strictement obligatoire avant toute consommation crue ! ${sp.pcbNote}`;
+        safetyTitle = "⚠ CONGÉLATION OBLIGATOIRE À −20 °C (≥ 24 h à cœur en pro / ≥ 7 jours en congélateur domestique 4 étoiles)";
+        safetyMsg = `Risque parasitaire (${sp.parasiteRisk}) : le citron, le sel du gravlax et le fumage à froid (< 60 °C) NE TUENT PAS les larves de ténia du poisson (Dibothriocephalus latus). La congélation assainissante (≥ 24 h à −20 °C à cœur en congélateur professionnel, ou au moins 7 jours en congélateur domestique 4 étoiles selon l'ANSES) est strictement obligatoire avant toute consommation crue ! ${sp.pcbNote}`;
       }
     } else if (state.prep === "bocal") {
       safetyTone = "warn";
       safetyTitle = "⚠ AUTOCLAVE OBLIGATOIRE (≥ 115–121 °C) — JAMAIS AU SIMPLE BAIN-MARIE !";
       safetyMsg =
-        "Le poisson a un pH peu acide (6,2–6,6 > 4,5) : les spores de Clostridium botulinum survivent à 100 °C. Pour des bocaux de rillettes ou filets longue conservation à température ambiante, seule la stérilisation sous pression à l'autoclave selon barème validé est sûre (sinon, consommez frais sous 48 h à +4 °C ou congelez).";
+        "Le poisson a un pH peu acide (6,2–6,6 ≥ 4,6) : les spores de Clostridium botulinum survivent à 100 °C. Pour des bocaux de rillettes ou filets longue conservation à température ambiante, seule la stérilisation sous pression à l'autoclave selon barème validé est sûre (sinon, consommez frais sous 48 h à +4 °C ou congelez).";
     }
 
     const ikejime =

@@ -190,7 +190,7 @@ meta: Plus fibreux & nourrissant · pour rempotage & bacs de balcon
 - **✗ Erreur à éviter** : fuyez les sacs premier prix à 3 € remplis d'écorces crues (risque de faim d'azote et de levées ratées).
 
 ===
-**À retenir — Amendement ≠ Engrais :** l'**amendement** (compost, feuilles mortes, BRF) nourrit la vie du sol et bâtit l'éponge d'humus pour des années ; l'**engrais** (corne, sang séché, guano) donne un coup de pouce ponctuel à la plante sans créer d'humus ([Ch. 9.3](/cours/mythes-et-science-potager)).
+**À retenir — Amendement ≠ Engrais :** l'**amendement** (compost, feuilles mortes, BRF) nourrit la vie du sol et bâtit l'éponge d'humus pour des années ; l'**engrais** (corne, sang séché, guano) donne un coup de pouce ponctuel à la plante sans créer d'humus ([Ch. 21.4](/cours/bilan-fertilisation-organique-pro) et [Ch. 25.1](/cours/fumiers-et-amendements-animaux)).
 :::
 
 :::terrain Défi express Semaine 1 : votre première récolte en 21 jours !

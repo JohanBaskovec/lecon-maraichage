@@ -87,7 +87,7 @@ if (host) {
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Autonomie sèche (${r.tankOversized ? "stock réel" : "cuve pleine"})</span>
-            <strong class="calc-kpi-val">${weeksFr} ${r.dryWeeks >= 2 ? "semaines" : "semaine"}</strong>
+            <strong class="calc-kpi-val">${weeksFr} ${r.autonomyWeeks >= 2 ? "semaines" : "semaine"}</strong>
             <small>Couverture estivale estimée : ${r.coveragePct} %</small>
           </div>
           <div class="calc-kpi">

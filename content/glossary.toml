@@ -344,7 +344,7 @@ definition = "Lors de l'affûtage à la lime, le biseau est la pente du tranchan
 chapter_number = "2.2"
 chapter_slug = "affuter-et-entretenir"
 image = "glossaire-biseau-morfil.webp"
-aliases = ["morfil", "trempe", "angle d'origine du biseau"]
+aliases = ["morfil", "angle d'origine du biseau"]
 
 [[entries]]
 slug = "blanchiment"
@@ -515,7 +515,7 @@ definition = "Organe fructifère visible du champignon (pied et chapeau) produit
 chapter_number = "18.4"
 chapter_slug = "mycoculture-potager-champignons"
 image = "mycoculture-potager-champignons.webp"
-aliases = ["volée", "flush"]
+aliases = ["volée de champignons", "flush"]
 
 [[entries]]
 slug = "carre-potager"
@@ -569,7 +569,7 @@ definition = "Un atome est normalement neutre : il a autant de charges positives
 chapter_number = "1.3"
 chapter_slug = "chimie-vie-du-sol"
 image = "science-ions-charges.webp"
-aliases = ["charge", "charges", "charge électrique", "charges électriques", "charge d'un atome"]
+aliases = ["charge électrique", "charges électriques", "charge d'un atome"]
 
 [[entries]]
 slug = "chassis-froid"
@@ -1193,14 +1193,14 @@ aliases = ["fusariose"]
 
 [[entries]]
 slug = "fut-poireau"
-term = "Fût (du poireau)"
+term = "Fût du poireau"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Partie cylindrique inférieure du poireau formée par l'emboîtement serré des gaines foliaires. Plus on repique le poireau profondément avant de le butter à l'abri de la lumière, plus le fût reste long, blanc et tendre."
 chapter_number = "13.2"
 chapter_slug = "maitrise-racines-alliacees"
 image = "glossaire-fut-poireau.webp"
-aliases = ["fût blanc", "fûts"]
+aliases = ["fût blanc", "fût du poireau", "fûts de poireaux"]
 
 [[entries]]
 slug = "t-tape"
@@ -1243,18 +1243,18 @@ definition = "Sucre simple fabriqué dans les feuilles lors de la photosynthèse
 chapter_number = "1.4"
 chapter_slug = "comment-pousse-une-plante"
 image = "science-molecules-plante.webp"
-aliases = ["sucre", "sucres", "sucre simple"]
+aliases = ["sucre simple", "sucres simples"]
 
 [[entries]]
 slug = "gourmand"
-term = "Gourmand (bourgeon axillaire)"
+term = "Gourmand de tomate (bourgeon axillaire)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
 definition = "Pousse latérale naissant à l'angle de 45° entre la tige principale et une feuille de tomate. On la pince tôt sur les tomates à port indéterminé, mais on la laisse sur les variétés déterminées."
 chapter_number = "6.2"
 chapter_slug = "tuteurage-taille-irrigation"
 image = "geste-pincer-gourmand.webp"
-aliases = ["gourmand", "gourmands"]
+aliases = ["gourmand de tomate", "gourmands de tomate", "bourgeon axillaire", "pincer les gourmands"]
 
 [[entries]]
 slug = "gousse-silique"
@@ -1363,7 +1363,7 @@ definition = "Une huile siccative (comme l'huile de lin) durcit et polymérise a
 chapter_number = "2.2"
 chapter_slug = "affuter-et-entretenir"
 image = "entretien-outils-huile.webp"
-aliases = ["siccative", "non siccative", "huile non siccative", "exothermique", "polymérisation", "polymérise"]
+aliases = ["siccative", "non siccative", "huile non siccative", "polymérisation", "polymérise"]
 
 [[entries]]
 slug = "humus"
@@ -1470,7 +1470,7 @@ definition = "Extraction douce des principes volatils d'une plante tendre ou aro
 chapter_number = "19.3"
 chapter_slug = "biocontrole-pnpp-preuves"
 image = "glossaire-decoction-infusion.webp"
-aliases = ["infusion"]
+aliases = ["infusion de plantes"]
 
 [[entries]]
 slug = "inversion-thermique"
@@ -1514,7 +1514,7 @@ definition = "Conservation naturelle sans cuisson ni énergie (choux, carottes, 
 chapter_number = "10.4"
 chapter_slug = "conservation-lactofermentation"
 image = "lactofermentation-bocaux.webp"
-aliases = ["lacto-fermentation", "salage à sec"]
+aliases = ["lacto-fermentation"]
 
 [[entries]]
 slug = "lactoserum"
@@ -1823,7 +1823,7 @@ definition = "Fossé peu profond creusé strictement à l'horizontale le long d'
 chapter_number = "18.2"
 chapter_slug = "maraichage-climat-chaud-sec"
 image = "schema-maraichage-xeric.webp"
-aliases = ["swale", "noue"]
+aliases = ["swale", "noue d'infiltration", "noues d'infiltration"]
 
 [[entries]]
 slug = "occultation"
@@ -2339,7 +2339,7 @@ definition = "Phase de séchage contrôlé de 10 à 15 jours après récolte (oi
 chapter_number = "13.2"
 chapter_slug = "maitrise-racines-alliacees"
 image = "glossaire-curing.webp"
-aliases = ["curing", "ressuyage", "affinage"]
+aliases = ["curing", "ressuyage"]
 
 [[entries]]
 slug = "rhizome"
@@ -2789,7 +2789,7 @@ definition = "Organes souterrains de réserve d'amidon et de sucres : le tubercu
 chapter_number = "4.1"
 chapter_slug = "grandes-familles-legumes"
 image = "glossaire-tubercule-bulbe.webp"
-aliases = ["tubercule", "bulbe"]
+aliases = ["tubercule"]
 
 [[entries]]
 slug = "tunnel-chenille"
@@ -2945,7 +2945,7 @@ aliases = ["clavette", "virole"]
 
 [[entries]]
 slug = "vivace-adventice"
-term = "Vivace (adventice)"
+term = "Adventice vivace"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
 definition = "Herbe sauvage survivant plusieurs années grâce à des réserves souterraines puissantes (chiendent, liseron, rumex, chardon). Elle demande une extraction douce ou un épuisement patient plutôt qu'un simple sarclage."
@@ -3073,7 +3073,7 @@ definition = "Molécule aromatique naturelle produite par les ferments lactiques
 chapter_number = "27.1"
 chapter_slug = "beurre-creme-fromages-maison"
 image = "laiterie-beurre-baratte.webp"
-aliases = ["diacétyle", "inversion de phase", "babeurre", "ghee"]
+aliases = ["diacétyle"]
 
 [[entries]]
 slug = "phytase"
@@ -3139,7 +3139,7 @@ definition = "Le plessis est un tressage horizontal de rameaux souples (noisetie
 chapter_number = "28.1"
 chapter_slug = "vannerie-osier-paniers-plessis"
 image = "vannerie-osier-panier-plessis.webp"
-aliases = ["plessis", "torche"]
+aliases = ["plessis", "bordure torche", "torche de vannerie"]
 
 [[entries]]
 slug = "trempe-revenu-curie"
@@ -3150,7 +3150,7 @@ definition = "En forge d'acier carboné, le point de Curie (~770 °C) marque la 
 chapter_number = "28.2"
 chapter_slug = "bois-vert-outils-manches-forge"
 image = "bois-vert-manches-forge.webp"
-aliases = ["point de Curie", "martensite", "revenu"]
+aliases = ["point de Curie", "martensite", "revenu au four", "revenu de l'acier", "trempe et revenu", "trempe de l'acier"]
 
 [[entries]]
 slug = "toronnage-inverse"
@@ -3172,7 +3172,7 @@ definition = "La lévigation purifie une argile brute par décantation dans l'ea
 chapter_number = "28.4"
 chapter_slug = "terre-crue-poterie-pierre-colles"
 image = "terre-crue-poterie-pierre.webp"
-aliases = ["lévigation", "bauge", "torchis", "adobe", "colle de caséine"]
+aliases = ["lévigation", "bauge", "torchis", "adobe"]
 
 [[entries]]
 slug = "gelee-radiative"
@@ -3183,7 +3183,7 @@ definition = "Une gelée radiative survient par nuit claire sans nuages ni vent 
 chapter_number = "32.1"
 chapter_slug = "meteo-terrain-orientation-sans-gps"
 image = "meteo-ciel-orientation-soleil.webp"
-aliases = ["gelée radiative", "diffusion de Rayleigh", "point de rosée"]
+aliases = ["gelée radiative", "diffusion de Rayleigh"]
 # ---------- Articles scindés & ajouts du Chapitre 1 ----------
 
 [[entries]]
@@ -3250,7 +3250,7 @@ definition = "Engrais organique azoté naturel (13 à 14 % N) issu de kératine 
 chapter_number = "21.4"
 chapter_slug = "bilan-fertilisation-organique-pro"
 image = "amendements-plumes-compost-cendres.webp"
-aliases = ["corne broyée", "corne torréfiée", "corne"]
+aliases = ["corne broyée", "corne torréfiée"]
 
 [[entries]]
 slug = "patentkali"
@@ -3448,7 +3448,7 @@ definition = "Méthode de culture sur petites surfaces combinant agriculture bio
 chapter_number = "1.1"
 chapter_slug = "bien-demarrer-sol-vivant"
 image = "microferme-marche-paniers.webp"
-aliases = ["bio-intensif", "bio-intensive", "maraîchage bio-intensif", "MSV", "maraîchage sur sol vivant"]
+aliases = ["bio-intensif", "bio-intensive", "maraîchage bio-intensif"]
 
 [[entries]]
 slug = "inrae"
@@ -3700,7 +3700,7 @@ category_label = "Botanique & Graines"
 definition = "Organe de réserve souterrain formé de tuniques charnues (oignon, ail, échalote) ou d'écailles. On plante soit un jeune plant, soit un bulbe ou une bulbille déjà formés : le calibre, le froid hivernal et la durée du jour décident ensuite si la plante grossit ou monte à graines."
 chapter_number = "5.3"
 chapter_slug = "plants-legumes-premieres-recoltes"
-aliases = ["bulbe", "bulbes", "bulbilles", "bulbaison"]
+aliases = ["bulbe", "bulbes", "bulbaison"]
 image = "glossaire-bulbe.webp"
 
 [[entries]]
@@ -3712,7 +3712,7 @@ definition = "Race d'élevage sélectionnée pour sa robustesse plutôt que pour
 chapter_number = "25.2"
 chapter_slug = "basse-cour-oeufs-et-viande"
 image = "animal-poule-pondeuse.webp"
-aliases = ["race rustique", "races rustiques", "poule rustique", "poules rustiques", "poule pondeuse rustique", "rustiques européennes", "brebis rustique", "brebis rustiques", "mouton rustique", "moutons rustiques", "vache rustique", "vaches rustiques", "vache laitière rustique", "cheval rustique", "conduite rustique"]
+aliases = ["race rustique", "races rustiques", "poule rustique", "poules rustiques", "rustiques européennes", "brebis rustique", "brebis rustiques", "mouton rustique", "moutons rustiques", "vache rustique", "vaches rustiques", "cheval rustique", "conduite rustique"]
 
 [[entries]]
 slug = "coryza"
@@ -3932,7 +3932,7 @@ definition = "Terre dont l'eau contient beaucoup d'ions hydrogène H⁺, donc un
 chapter_number = "1.3"
 chapter_slug = "chimie-vie-du-sol"
 image = "science-echelle-ph.webp"
-aliases = ["sol acide", "sols acides", "terre acide", "acidité"]
+aliases = ["sol acide", "sols acides", "terre acide"]
 
 [[entries]]
 slug = "oxydes-fer-aluminium"
@@ -4030,7 +4030,7 @@ category_label = "Sol & Chimie"
 definition = "Terre riche en carbonate de calcium, souvent à pH supérieur à 7,5. Elle bloque le fer et parfois le bore ou le manganèse : les jeunes feuilles jaunissent (chlorose). Le calcaire a un fort pouvoir tampon : vinaigre ou terre de bruyère ne l'acidifient pas durablement."
 chapter_number = "12.3"
 chapter_slug = "rehabiliter-sols-difficiles"
-aliases = ["calcaire", "sol calcaire", "sols calcaires", "terre calcaire"]
+aliases = ["sol calcaire", "sols calcaires", "terre calcaire"]
 image = "glossaire-sol-calcaire.webp"
 
 [[entries]]
@@ -4464,14 +4464,14 @@ aliases = ["sclérotiniose", "sclérote", "sclérotes"]
 
 [[entries]]
 slug = "moustique-tigre"
-term = "Moustique tigre (Aedes albopictus)"
+term = "Prévention moustique tigre (gîtes larvaires)"
 category_key = "ecologie"
 category_label = "Écologie, Eau & Santé"
-definition = "Moustique noir et blanc qui pond dans toute petite réserve d'eau stagnante : soucoupe, seau, cuve ouverte. On ferme le récupérateur d'eau de pluie, on filtre gouttière et trop-plein avec une moustiquaire, et on vide les soucoupes."
+definition = "Ensemble des gestes de lutte physique contre les gîtes larvaires d'Aedes albopictus (soucoupes, seaux, cuves ouvertes, gouttières bouchées) : couvrir hermétiquement le récupérateur d'eau de pluie, poser une moustiquaire fine sur l'arrivée et le trop-plein, et vider toute eau stagnante chaque semaine (voir aussi la fiche animale dédiée)."
 chapter_number = "1.5"
 chapter_slug = "observer-son-terrain"
 image = "glossaire-moustique-tigre.webp"
-aliases = ["moustique tigre", "Aedes albopictus", "Aedes"]
+aliases = ["gîtes larvaires", "prévention moustique tigre", "lutte anti-moustique tigre"]
 
 [[entries]]
 slug = "bande-fleurie"
@@ -4607,7 +4607,7 @@ definition = "Aptitude des matériaux lourds placés à l'intérieur de l'envelo
 chapter_number = "29.6"
 chapter_slug = "chauffage-ventilation-stockage-alimentaire"
 image = "glossaire-inertie-thermique-bati.webp"
-aliases = ["inertie du bâti", "masse thermique", "effusivité thermique"]
+aliases = ["inertie du bâti"]
 
 [[entries]]
 slug = "vmc-simple-double-flux"
@@ -4695,7 +4695,7 @@ definition = "Batterie Lithium Fer Phosphate devenue la référence en autonomie
 chapter_number = "29.5"
 chapter_slug = "produire-eau-electricite-autonomie"
 image = "glossaire-batterie-lifepo4.webp"
-aliases = ["LiFePO4", "LiFePO₄", "batterie LFP", "BMS"]
+aliases = ["LiFePO4", "LiFePO₄", "batterie LFP"]
 
 [[entries]]
 slug = "regulateur-mppt"
@@ -4807,7 +4807,7 @@ definition = "Tendance d'un arbre fruitier (pommier, poirier, olivier) à porter
 chapter_number = "16.3"
 chapter_slug = "taille-fruitiere-pepins-et-noyaux"
 image = "glossaire-alternance-fruitiere.webp"
-aliases = ["alternance fruitière", "alternance", "éclaircissage des fruits", "éclaircissage fruitier"]
+aliases = ["alternance fruitière", "éclaircissage des fruits", "éclaircissage fruitier"]
 
 [[entries]]
 slug = "acrotonie"
@@ -4840,7 +4840,7 @@ definition = "Organes reproducteurs précieux des pommiers et poiriers à reconn
 chapter_number = "16.3"
 chapter_slug = "taille-fruitiere-pepins-et-noyaux"
 image = "glossaire-dard-lambourde-bourse.webp"
-aliases = ["dard", "lambourde", "bourse fruitière", "bouton à fleur"]
+aliases = ["dard fruitier", "dards fruitiers", "lambourde", "bourse fruitière", "bouton à fleur"]
 
 [[entries]]
 slug = "greffe-ligneux-fente-couronne-ecusson"
@@ -4919,7 +4919,7 @@ definition = "Approche agronomique française centrée sur le zéro travail méc
 chapter_number = "9.4"
 chapter_slug = "ecoles-agronomiques-comparatif"
 image = "glossaire-maraichage-sol-vivant-msv.webp"
-aliases = ["mulch massif", "zéro travail du sol"]
+aliases = ["MSV", "maraîchage sur sol vivant", "mulch massif", "zéro travail du sol"]
 
 [[entries]]
 slug = "biodynamie"
@@ -5097,7 +5097,7 @@ definition = "Moisissure noble domestiquée depuis des millénaires en Asie, cul
 chapter_number = "23.4"
 chapter_slug = "fermentations-avancees-proteines-boissons"
 image = "glossaire-koji-aspergillus-oryzae.webp"
-aliases = ["koji", "Aspergillus oryzae", "miso", "shoyu"]
+aliases = ["koji", "Aspergillus oryzae", "miso"]
 
 [[entries]]
 slug = "tempeh-rhizopus"
@@ -5220,7 +5220,7 @@ definition = "Soin régulier (2 à 3 fois par an chez les ovins et caprins) cons
 chapter_number = "25.7"
 chapter_slug = "sante-animale-soins-parasites-varroa"
 image = "glossaire-parage-onglons.webp"
-aliases = ["parage des onglons", "piétin", "parage"]
+aliases = ["parage des onglons", "piétin"]
 
 [[entries]]
 slug = "ppa-trichine"
@@ -5264,7 +5264,7 @@ definition = "Dispositif vital du tableau électrique qui compare en permanence 
 chapter_number = "30.1"
 chapter_slug = "electricite-pratique-tableau-solaire-dc"
 image = "glossaire-interrupteur-differentiel-30ma.webp"
-aliases = ["interrupteur différentiel", "différentiel 30 mA", "disjoncteur différentiel"]
+aliases = ["interrupteur différentiel", "différentiel 30 mA"]
 
 [[entries]]
 slug = "ballon-surpresseur-vessie"
@@ -5308,7 +5308,7 @@ definition = "Dans un mur ancien en pierre ou terre sans coupure de capillarité
 chapter_number = "30.5"
 chapter_slug = "renovation-ecologique-bati-ancien"
 image = "glossaire-salpetre-remontees-capillaires.webp"
-aliases = ["salpêtre", "remontées capillaires", "chaux NHL"]
+aliases = ["salpêtre", "remontées capillaires"]
 
 [[entries]]
 slug = "trouble-musculo-squelettique-tms"
@@ -5330,7 +5330,7 @@ definition = "Infection bactérienne (Borrelia) transmise par piqûre de tique (
 chapter_number = "31.2"
 chapter_slug = "risques-biologiques-tiques-tetanos-plantes"
 image = "glossaire-maladie-lyme-erytheme-migrant.webp"
-aliases = ["maladie de Lyme", "érythème migrant", "tire-tique", "Borrelia"]
+aliases = ["maladie de Lyme", "érythème migrant", "Borrelia"]
 
 [[entries]]
 slug = "leptospirose-hantavirus"
@@ -5363,7 +5363,7 @@ definition = "Réaction cutanée sévère (rougeurs, cloques douloureuses appara
 chapter_number = "31.2"
 chapter_slug = "risques-biologiques-tiques-tetanos-plantes"
 image = "glossaire-phototoxicite-vegetale.webp"
-aliases = ["phototoxicité", "furocoumarines", "berce du Caucase"]
+aliases = ["phototoxicité", "furocoumarines"]
 
 [[entries]]
 slug = "regle-des-15-brulure"
@@ -5561,7 +5561,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Intoxication mycologique la plus meurtrière (causée par les amatoxines thermostables de l'amanite phalloïde, l'amanite vireuse, la galère marginée et certaines petites lépiotes), caractérisée par une latence trompeuse de 6 à 24 heures avant des troubles digestifs violents, suivis d'une fausse accalmie puis d'une destruction hépatique grave. La cuisson ne détruit pas la toxine : urgence vitale absolue (15 ou centre antipoison)."
 chapter_number = "27.5"
 chapter_slug = "champignons-sauvages-securite-mycologique"
-aliases = ["syndrome phalloïdien", "amanite phalloïde", "amatoxines"]
+aliases = ["syndrome phalloïdien", "amatoxines"]
 
 [[entries]]
 slug = "hydrolat-entrainement-vapeur"
@@ -5591,7 +5591,7 @@ image = "glossaire-seve-de-bouleau.webp"
 term = "Sève de bouleau (récolte de montée de sève)"
 category_key = "botanique"
 category_label = "Botanique & Graines"
-definition = "Sève brute claire et légèrement sucrée pompée par les racines du bouleau (Betula pendula) en fin d'hiver (fin février à mars) juste avant l'ouverture des bourgeons. Elle se récolte proprement par un seul petit perçage (Ø 6–8 mm, profondeur 3–4 cm) sur un arbre mature (> 25 cm de diamètre), limité à 3–5 L par arbre et soigneusement rebouché au tourillon de bois sec en fin de prélèvement."
+definition = "Sève brute claire et légèrement sucrée pompée par les racines du bouleau (Betula pendula) en fin d'hiver (fin février à mars) juste avant l'ouverture des bourgeons. Elle se récolte proprement par un seul petit perçage (Ø 6–8 mm, profondeur 3–4 cm) sur un arbre mature (> 25 cm de diamètre), limité à 1–2 L/jour pendant 2 à 3 semaines maximum (soit ≈ 15–25 L/saison sur un grand arbre sain, 3–5 L/saison pour un sujet plus modeste) et soigneusement rebouché au tourillon de bois sec en fin de prélèvement."
 chapter_number = "27.6"
 chapter_slug = "distillation-hydrolats-seves-sucres-sel"
 aliases = ["sève de bouleau", "montée de sève"]
@@ -5627,7 +5627,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Filière d'assainissement écologique par bassins étanches remplis de graviers et sables de granulométries croissantes, plantés de roseaux communs (Phragmites australis) et généralement montés en 2 étages (vertical puis horizontal). Ce sont surtout les bactéries aérobies fixées sur les graviers et autour des rhizomes oxygénés qui minéralisent la matière organique ; tout système domestique exige étude de sol et validation SPANC."
 chapter_number = "29.7"
 chapter_slug = "phytoepuration-habitat-eaux-grises-spanc"
-aliases = ["filtre planté de roseaux", "phytoépuration", "Phragmites australis"]
+aliases = ["filtre planté de roseaux", "Phragmites australis"]
 
 [[entries]]
 slug = "bac-a-graisse-eaux-grises"
@@ -5783,7 +5783,7 @@ category_label = "Botanique & Graines"
 definition = "Processus de sélection paysanne consistant à ressemer les graines fertiles d'un hybride F1 (explosion de diversité en F2 : ratio 3:1 ou 9:3:3:1), puis à autoféconder et sélectionner ses meilleurs pieds génération après génération. Chez une autogame (tomate, haricot), l'homozygotie progresse selon 1 − (1/2)^(n−1) pour atteindre 98,4 % (variété fixée) dès la F7."
 chapter_number = "15.5"
 chapter_slug = "genetique-potagere-selection-paysanne"
-aliases = ["dé-hybridation", "fixation F7", "F2"]
+aliases = ["dé-hybridation", "fixation F7", "génération F2"]
 
 [[entries]]
 slug = "landrace-grex"
@@ -5948,7 +5948,7 @@ category_label = "Outils & Gestes"
 definition = "Trésorerie d'avance indispensable pour payer les dépenses qui tombent AVANT les recettes (semences, terreau, compost, assurances, gasoil entre janvier et mai en maraîchage). Beaucoup de fermes rentables sur le papier échouent faute de BFR ; les abonnements AMAP prépayés réduisent fortement ce creux printanier."
 chapter_number = "22.4"
 chapter_slug = "tresorerie-bfr-comptabilite-aides-retraite"
-aliases = ["BFR", "besoin en fonds de roulement", "fonds de roulement"]
+aliases = ["BFR", "besoin en fonds de roulement"]
 
 [[entries]]
 slug = "ebe-excedent-brut"
@@ -5959,7 +5959,7 @@ category_label = "Outils & Gestes"
 definition = "Indicateur clé de santé économique d'une ferme : EBE = Chiffre d'affaires + aides d'exploitation − achats − charges externes − impôts et taxes − salaires et cotisations MSA. L'EBE doit suffire à couvrir trois postes : les annuités d'emprunts, les prélèvements privés (votre revenu de vie !) et l'autofinancement des remplacements."
 chapter_number = "22.4"
 chapter_slug = "tresorerie-bfr-comptabilite-aides-retraite"
-aliases = ["EBE", "excédent brut d'exploitation", "revenu disponible"]
+aliases = ["EBE", "excédent brut d'exploitation"]
 
 [[entries]]
 slug = "pcae-aide-investissement"
@@ -6080,7 +6080,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Chien de lignée spécialisée (Montagne des Pyrénées « Patou », Berger d'Anatolie, Maremme) imprégné au troupeau dès 8 semaines pour dissuader seul 24 h/24 loups, renards et chiens divagants. À ne jamais confondre avec un chien de conduite (Border Collie) guidé à la voix : le CPT vit en permanence au pré avec ses protégés et exige signalétique et socialisation."
 chapter_number = "25.11"
 chapter_slug = "volailles-rustiques-oies-dindes-chiens-protection"
-aliases = ["CPT", "chien de protection", "Patou", "chien de conduite"]
+aliases = ["CPT"]
 
 [[entries]]
 slug = "zonation-de-huet"
@@ -6146,7 +6146,7 @@ category_label = "Écologie, Eau & Santé"
 definition = "Toxine présente dans la fausse morille (Gyromitra esculenta), hydrolysée dans l'organisme en monométhylhydrazine (MMH), poison violent du foie, du système nerveux et des globules rouges. Même séché ou cuit (vapeurs toxiques !), le gyromitre reste dangereux et interdit à la vente : distinguer impérativement son chapeau cérébriforme brun-rouge des alvéoles régulières de la vraie morille."
 chapter_number = "27.5"
 chapter_slug = "champignons-sauvages-securite-mycologique"
-aliases = ["gyromitrine", "fausse morille", "Gyromitra esculenta", "MMH"]
+aliases = ["gyromitrine", "MMH"]
 
 [[entries]]
 slug = "teinture-mere"
@@ -6220,7 +6220,7 @@ image = "glossaire-chaux-aerienne-cl90.webp"
 term = "Chaux aérienne (CL 90 — carbonatation)"
 category_key = "sol"
 category_label = "Sol & Chimie"
-definition = "Chaux grasse très pure (Ca(OH)₂ ≥ 90 %) qui durcit uniquement au contact du dioxyde de carbone de l'air (carbonatation : Ca(OH)₂ + CO₂ → CaCO₃ + H₂O) sur plusieurs semaines à mois. Très blanche, souple et hautement perméable à la vapeur d'eau : idéale pour badigeons, enduits de finition intérieurs et maçonnerie de pierre tendre hors forte humidité."
+definition = "Chaux aérienne calcique très pure (CaO + MgO ≥ 90 % selon EN 459-1, issue d'un calcaire très pur puis éteinte en Ca(OH)₂) qui durcit uniquement au contact du dioxyde de carbone de l'air (carbonatation : Ca(OH)₂ + CO₂ → CaCO₃ + H₂O) sur plusieurs semaines à mois. Très blanche, souple et hautement perméable à la vapeur d'eau : idéale pour badigeons, enduits de finition intérieurs et maçonnerie de pierre tendre hors forte humidité."
 chapter_number = "30.6"
 chapter_slug = "maconnerie-chaux-couverture-zinguerie"
 aliases = ["chaux aérienne", "CL 90", "chaux grasse", "carbonatation"]
@@ -6234,7 +6234,7 @@ category_label = "Sol & Chimie"
 definition = "Chaux issue de calcaire légèrement argileux qui fait d'abord une prise hydraulique rapide au contact de l'eau (silicates et aluminates), puis une prise aérienne au CO₂. Classée par résistance mécanique (MPa) : NHL 2 (supports tendres, torchis et chanvre), NHL 3,5 (polyvalente : pierres, enduits extérieurs), NHL 5 (soubassements humides, fondations, dalles respirantes)."
 chapter_number = "30.6"
 chapter_slug = "maconnerie-chaux-couverture-zinguerie"
-aliases = ["chaux hydraulique", "NHL 2", "NHL 3.5", "NHL 5"]
+aliases = ["chaux hydraulique", "chaux NHL", "NHL 2", "NHL 3,5", "NHL 3.5", "NHL 5"]
 
 [[entries]]
 slug = "gobetis-enduit-chaux"

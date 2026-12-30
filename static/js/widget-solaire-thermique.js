@@ -38,15 +38,15 @@ if (host) {
     // Comparaison réaliste compost Jean Pain & biogaz
     const jpViable = state.jeanPainM3 >= 20;
     const jpMassT = Math.round(state.jeanPainM3 * 0.45); // ~450 kg/m³ broyat frais humide
-    const jpPowerKw = jpViable ? (state.jeanPainM3 * 0.065) : (state.jeanPainM3 * 0.03);
-    const jpMonths = state.jeanPainM3 < 10 ? 2 : state.jeanPainM3 < 20 ? 4 : Math.min(12, Math.round(state.jeanPainM3 * 0.25));
+    const jpPowerKw = jpViable ? (state.jeanPainM3 * 0.032) : (state.jeanPainM3 * 0.02);
+    const jpMonths = state.jeanPainM3 < 10 ? 2 : state.jeanPainM3 < 20 ? 4 : Math.min(10, Math.round(state.jeanPainM3 * 0.22));
 
     const notes = [];
     notes.push(`Solaire thermique (${state.collectorM2.toFixed(1).replace(".", ",")} m² plein Sud à 55–65°) : ~${dailyHotLiters} L/jour d'eau à 55 °C par belle journée (~${annualSolarKwh.toLocaleString("fr-FR")} kWh/an gratuits, rendement ~50–60 % contre ~20 % en PV).`);
     notes.push("Sécurités CESI thermosiphon : ballon IMPÉRATIVEMENT plus haut que le capteur (Δh ≥ 30–50 cm), pente montante continue, circuit glycol alimentaire ou drainback contre le gel, et montée régulière > 55–60 °C (anti-légionelles) + mitigeur thermostatique.");
     notes.push(`Poêle de masse / RMH (${state.stoveMassT.toFixed(1).replace(".", ",")} t) : pour ${state.woodHeatNeedKwh.toLocaleString("fr-FR")} kWh/an, il ne faut que ~${steresMass.toFixed(1).replace(".", ",")} stères de bois sec (< 20 % H) contre ~${steresClassic.toFixed(1).replace(".", ",")} stères dans un poêle étouffé, avec ~${autonomyH} h de restitution douce. Maintenir les fumées > 100–120 °C, DTU 24.1, prise d'air extérieure et détecteur de CO.`);
     if (jpViable) {
-      notes.push(`Compost Jean Pain (${state.jeanPainM3} m³ ≈ ${jpMassT} tonnes de broyat vert) : peut fournir ~${jpPowerKw.toFixed(1).replace(".", ",")} kW d'eau tiède (45–55 °C) pendant ~${jpMonths} mois — pertinent uniquement en collectif / ressource en bois broyé abondante et gratuite.`);
+      notes.push(`Compost Jean Pain (${state.jeanPainM3} m³ ≈ ${jpMassT} tonnes de broyat vert) : peut fournir ~${jpPowerKw.toFixed(1).replace(".", ",")} kW en moyenne continue d'eau tiède (45–55 °C) pendant ~${jpMonths} mois — pertinent uniquement en collectif / ressource en bois broyé abondante et gratuite.`);
     } else {
       notes.push(`⚠ Compost Jean Pain de ${state.jeanPainM3} m³ trop petit : sous 20 m³ (~10 t de broyat), le tas refroidit en ${jpMonths} mois dès qu'on prélève de la chaleur ! Quant au biogaz domestique en France, son bilan net hivernal est quasi nul (bactéries mésophiles exigeant 30–38 °C + risques CH₄/H₂S).`);
     }

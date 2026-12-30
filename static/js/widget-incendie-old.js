@@ -121,9 +121,12 @@ if (host) {
 
     let level = "ok";
     let verdict = "Habitat bien sécurisé — maintenez le calendrier annuel !";
-    if (criticals.length > 0 || score < 60) {
+    if (criticals.length > 0) {
       level = "danger";
       verdict = `${criticals.length} point${criticals.length > 1 ? "s" : ""} critique${criticals.length > 1 ? "s" : ""} à corriger prioritairement !`;
+    } else if (score < 60) {
+      level = "danger";
+      verdict = "Score insuffisant (< 60 %) — plusieurs mesures préventives importantes restent à activer !";
     } else if (score < 85) {
       level = "warn";
       verdict = "Base saine, mais quelques points de protection restent à verrouiller.";

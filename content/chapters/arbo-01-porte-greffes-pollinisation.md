@@ -111,7 +111,7 @@ En verger biologique, **la génétique fait 70 % du travail sanitaire**. Planter
 - **Pommiers robustes et savoureux** : *Topaz* (croquante, acidulée, dotée du gène de résistance à la tavelure *Rvi6* et de bonne conservation), *Santana* (peu allergène, résistante à la tavelure), *Ariane*, *Florina*, *Patte de Loup* (variété ancienne rustique à chair fine), *Belle de Boskoop* (triploïde, excellente cuite comme crue l'hiver), *Court-Pendu Gris* (floraison très tardive évitant les gelées).
 - **Poiriers fiables en bio** : *Conférence* (très productive, partiellement parthénocarpique en cas de gel), *Louise Bonne d'Avranches*, *Doyenné du Comice* (saveur remarquable, sol riche), *Harrow Sweet* (très tolérante au feu bactérien et au psylle).
 - **Pêchers tolérants à la cloque** : *Avalon Pride*, *Bénédicte*, *Revita*, *Pêche de vigne* (semis locaux rustiques — jamais invulnérables à 100 %, mais capables de repartir sous une pression bien moindre).
-- **Cerisiers précoces** : variétés hâtives (*Burlat*, *Summit*, *Bigarreau Moreau*), mûres fin mai ou début juin, **avant le pic d'émergence de la mouche de la cerise** ([Ch. 16.5](/cours/sante-verger-bio-maladies-ravageurs)).
+- **Cerisiers précoces** : variétés véritablement hâtives (*Burlat*, *Early Lory*, *Bigarreau Moreau*), mûres fin mai ou tout début juin, **avant le pic d'émergence de la mouche de la cerise** ([Ch. 16.5](/cours/sante-verger-bio-maladies-ravageurs)).
 - **Pruniers faciles** : *Mirabelle de Nancy*, *Quetsche d'Alsace*, *Reine-Claude Dorée* (à polliniser par *Reine-Claude d'Oullins* ou *Mirabelle de Nancy*).
 
 :::retenir Les 5 règles d'or avant d'acheter un arbre fruitier

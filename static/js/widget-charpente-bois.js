@@ -108,7 +108,12 @@ if (host) {
     const rafterH = pickRafterHeight(rawRafterH);
     const rafterW = rafterH >= 150 ? 63 : 50;
 
-    const heavyCase = state.spanM >= 4.2 || (state.snow === "montagne" && state.spanM >= 3.2) || (state.covering === "tuile" && state.spanM >= 3.8);
+    const beamExceeded = rawBeamH > 300;
+    const heavyCase =
+      beamExceeded ||
+      state.spanM >= 4.2 ||
+      (state.snow === "montagne" && state.spanM >= 3.2) ||
+      (state.covering === "tuile" && state.spanM >= 3.8);
 
     const out = host.querySelector("[data-output]");
     if (out) {
@@ -116,8 +121,8 @@ if (host) {
         <div class="calc-kpi-grid">
           <div class="calc-kpi">
             <span class="calc-kpi-label">Panne / poutre sur chant</span>
-            <strong class="calc-kpi-val">${beamW} × ${beamH} mm</strong>
-            <small>Repère portée ${state.spanM.toFixed(1).replace(".", ",")} m (bois C24)</small>
+            <strong class="calc-kpi-val">${beamExceeded ? `> 300 mm (${Math.ceil(rawBeamH)} mm)` : `${beamW} × ${beamH} mm`}</strong>
+            <small>${beamExceeded ? "Hors bois massif courant — bureau d'études / lamellé-collé ou poteau intermédiaire requis" : `Repère portée ${state.spanM.toFixed(1).replace(".", ",")} m (bois C24)`}</small>
           </div>
           <div class="calc-kpi">
             <span class="calc-kpi-label">Chevron (entraxe 50–60 cm)</span>
@@ -132,7 +137,7 @@ if (host) {
         </div>
         <div class="lab-diagnosis ${heavyCase ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
           <ul style="margin:0;padding-left:1.2rem;">
-            ${heavyCase ? `<li><strong>Vigilance portée / charge lourde :</strong> ajoutez un poteau intermédiaire ou faites valider le dimensionnement par un charpentier (neige lourde ou tuiles sur grande portée).</li>` : ""}
+            ${heavyCase ? `<li><strong>Vigilance portée / charge lourde :</strong> ajoutez un poteau intermédiaire ou faites valider le dimensionnement par un charpentier / bureau d'études (neige lourde, tuiles ou section > 300 mm).</li>` : ""}
             <li><strong>Contreventement :</strong> ${escapeHtml(b.bracing)}</li>
             <li><strong>Durabilité bois &amp; hors sol :</strong> ${escapeHtml(b.wood)}</li>
             <li><strong>Couverture &amp; condensation :</strong> ${escapeHtml(c.tip)}</li>

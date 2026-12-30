@@ -39,7 +39,7 @@ options = [
   "Ne pêcher qu'avec une seule balance par pêcheur pendant le mois d'août uniquement"
 ]
 correct_index = 1
-explanation = "Les écrevisses exotiques envahissantes propagent la peste de l'écrevisse qui tue nos espèces indigènes protégées. Leur capture à la balance (jusqu'à 6 balances) est utile et libre en 2ᵉ catégorie, mais leur transport VIVANT est strictement interdit (art. L. 432-10 du Code de l'environnement)."
+explanation = "Les écrevisses exotiques envahissantes propagent la peste de l'écrevisse qui tue nos espèces indigènes protégées. Leur capture à la balance (jusqu'à 6 balances) est utile et libre en 2ᵉ catégorie, mais leur transport VIVANT est strictement interdit (art. L. 411-6 du Code de l'environnement et arrêté du 14 février 2018 ; leur introduction en eau libre relève de l'art. L. 432-10)."
 
 [[questions]]
 id = "elev12-q4"
@@ -68,19 +68,19 @@ kind = "choice"
 prompt = "Vous souhaitez préparer un gravlax (poisson cru salé-sucré) ou un ceviche au citron à partir de filets de perche ou de truite d'eau douce. Quelle mesure sanitaire est OBLIGATOIRE contre le ténia du poisson (Dibothriocephalus latus) ?"
 options = [
   "Rincer simplement les filets au jus de citron frais pendant 30 minutes",
-  "Congeler le poisson à cœur à −20 °C pendant au moins 24 heures (48–72 h dans un congélateur domestique 4 étoiles (****)) avant la préparation crue ou fumée à froid",
+  "Congeler le poisson à cœur à −20 °C pendant ≥ 24 h en cellule pro — soit au moins 7 jours dans un congélateur domestique 3 ou 4 étoiles (recommandation ANSES) — avant la préparation crue ou fumée à froid",
   "Laisser reposer le poisson 48 heures à température ambiante dans du gros sel",
   "Aucun traitement n'est nécessaire car les parasites n'existent qu'en eau de mer"
 ]
 correct_index = 1
-explanation = "Ni le citron, ni le vinaigre, ni le sel du gravlax, ni le fumage à froid (< 60 °C) ne tuent les larves de Dibothriocephalus latus ! Seule une cuisson complète à cœur (≥ 63–65 °C) ou une congélation assainissante à −20 °C (≥ 24 h à cœur, soit 48–72 h au congélateur domestique) protège efficacement."
+explanation = "Ni le citron, ni le vinaigre, ni le sel du gravlax, ni le fumage à froid (< 60 °C) ne tuent les larves de Dibothriocephalus latus ! Seule une cuisson complète à cœur (≥ 63–65 °C) ou une congélation assainissante à −20 °C (≥ 24 h à cœur en cellule pro, soit ≥ 7 jours en congélateur domestique selon l'ANSES) protège efficacement."
 
 [[questions]]
 id = "elev12-q7"
 kind = "boolean"
 prompt = "Vrai ou Faux : Pour conserver durablement à température ambiante des bocaux de rillettes de gardon ou de brochet, une simple pasteurisation au bain-marie à 100 °C est insuffisante : il faut impérativement stériliser sous pression à l'autoclave (≥ 115–121 °C) contre le risque de botulisme."
 answer = true
-explanation = "Vrai ! La chair de poisson a un pH élevé (≈ 6,2–6,6, bien au-dessus du seuil acide pH 4,5) : les spores de Clostridium botulinum survivent à 100 °C et exigent une stérilisation sous pression à l'autoclave (≥ 115–121 °C) pour toute conserve longue durée."
+explanation = "Vrai ! La chair de poisson a un pH élevé (≈ 6,2–6,6, bien au-dessus du seuil acide pH 4,6) : les spores de Clostridium botulinum survivent à 100 °C et exigent une stérilisation sous pression à l'autoclave (≥ 115–121 °C) pour toute conserve longue durée."
 
 [[questions]]
 id = "elev12-q8"

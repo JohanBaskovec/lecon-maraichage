@@ -176,7 +176,7 @@ ton: ochre
 titre: 3. Sol nu, caillouteux ou terre de chantier
 meta: Sonder le remblai + grelinette douce + humus
 
-- **Marche à suivre** : sonder la profondeur utile ([Ch. 1.2](/cours/le-sol-vivant)). Si le sol est profond : **grelinette en 2 passages croisés doux** sur sol ressuyé, ôter seulement les **gros cailloux (> 4–5 cm)** et débris, puis étaler 3 à 5 cm de compost mûr et un paillis. Si la terre fait moins de 15 cm sur un remblai bétonné ou douteux : montez une **planche surélevée (25 à 30 cm)** et faites une analyse des métaux lourds ([Ch. 12.3](/cours/rehabiliter-sols-difficiles)).
+- **Marche à suivre** : sonder la profondeur utile ([Ch. 1.2](/cours/le-sol-vivant)). Si le sol est profond : **grelinette en 2 passages croisés doux** sur sol ressuyé, ôter seulement les **gros cailloux (> 4–5 cm)** et débris, puis étaler 3 à 5 cm de compost mûr et un paillis. Si la terre fait moins de 15 cm sur un remblai bétonné sain : montez une planche surélevée (25–30 cm) ; sur un **remblai urbain douteux ou potentiellement pollué**, faites analyser les métaux lourds et isolez le sol d'origine par un géotextile sous **≥ 40 cm de substrat sain** ([Ch. 12.3](/cours/rehabiliter-sols-difficiles) et [Ch. 12.4](/cours/sols-urbains-pollution-metaux-lourds)).
 - **Piège à éviter** : tamiser 20 cm de terre pour retirer chaque petit gravier (les graviers aèrent et réchauffent le sol !).
 
 ---
@@ -187,7 +187,7 @@ ton: slate
 titre: 4. Ancien potager abandonné ou labouré
 meta: Repérer les vivaces + relancer la vie + faux-semis
 
-- **Marche à suivre** : repérer et sortir entiers **chiendent, liseron et rumex**, couper les vieilles tiges au ras, tracer vos planches permanentes de 80 cm avec **2 à 3 cm de compost mûr**, puis enchaîner sur un **faux-semis** ([Ch. 3.3](/cours/faux-semis)).
+- **Marche à suivre** : repérer et extraire à la fourche le **chiendent** (rhizomes superficiels) et le **rumex** (pivot), épuiser le **liseron** par coupes répétées sans jamais le bêcher ni le fragmenter ([Ch. 20.3](/cours/vaincre-adventices-vivaces)), couper les vieilles tiges au ras, tracer vos planches permanentes de 80 cm avec **2 à 3 cm de compost mûr**, puis enchaîner sur un **faux-semis** ([Ch. 3.3](/cours/faux-semis)).
 - **Piège à éviter** : relabourer une parcelle déjà remuée par l'ancien propriétaire (cela multiplie les rhizomes de vivaces).
 :::
 

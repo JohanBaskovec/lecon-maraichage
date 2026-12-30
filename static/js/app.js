@@ -38,6 +38,12 @@ export function loadMasteredQuestionsLocal() {
   }
 }
 
+export function saveMasteredQuestionsLocal(arr) {
+  try {
+    localStorage.setItem(SRS_KEY, JSON.stringify(Array.isArray(arr) ? arr : []));
+  } catch {}
+}
+
 export function recordRevisionAnswerLocal(chapterSlug, questionId, correct) {
   const key = `${chapterSlug}::${questionId}`;
   const set = new Set(loadMasteredQuestionsLocal());

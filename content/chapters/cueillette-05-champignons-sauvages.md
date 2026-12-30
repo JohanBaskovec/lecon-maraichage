@@ -103,7 +103,7 @@ Posez un chapeau mûr face fertile en bas sous un verre sur une feuille **mi-bla
 
 ## 5. Cuisson obligatoire, pollution et conduite d'urgence
 
-- **Cuisson longue à cœur obligatoire (15–20 minutes, > 70–80 °C) — JAMAIS CRUS !** Des comestibles célèbres — **morilles**, **bolets à pied rouge** (*Neoboletus erythropus*), **armillaires**, **amanite rougissante**, **lépiotes** — contiennent des **hémolysines thermolabiles** qui détruisent les globules rouges s'ils sont crus ou mi-cuits ! *(Attention : la cuisson neutralise ces hémolysines mais ne détruit JAMAIS les amatoxines des espèces mortelles.)*
+- **Cuisson longue à cœur obligatoire (15–20 minutes, > 70–80 °C) — JAMAIS CRUS !** Des comestibles célèbres — **morilles**, **bolets à pied rouge** (*Neoboletus erythropus*), **armillaires**, **amanite rougissante**, **grande lépiote / coulemelle** (*Macrolepiota procera* — **attention : ne jamais cueillir les petites lépiotes < 10 cm du genre *Lepiota*, mortelles par amatoxines thermostables !**) — contiennent des **hémolysines thermolabiles** qui détruisent les globules rouges s'ils sont crus ou mi-cuits ! *(Attention : la cuisson neutralise ces hémolysines mais ne détruit JAMAIS les amatoxines des espèces mortelles.)*
 - **Zéro cueillette polluée** : les champignons **bioaccumulent** métaux lourds (Pb, Cd, Hg) et césium-137 → proscrivez les bords de routes (< 50–100 m), friches industrielles, parcs urbains et vergers traités.
 - **Urgence symptômes post-repas** : en cas de nausées, vomissements, diarrhées ou sueurs → **appelez IMMÉDIATEMENT le 15 (SAMU) ou le centre antipoison (01 40 05 48 48)**, indiquez l'heure du repas (**latence > 6 h = urgence vitale absolue !**) et présentez la **photo du panier** ainsi que les épluchures ou les restes.
 

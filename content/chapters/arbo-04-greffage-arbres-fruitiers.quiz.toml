@@ -10,7 +10,7 @@ options = [
   "La moelle centrale du cœur de la branche",
   "L'écorce morte externe (le liège)",
   "Le cambium, fine pellicule vert tendre génératrice située juste sous l'écorce",
-  "Uniquement le bois dur central (aubier)"
+  "Uniquement le bois dur central mort (bois de cœur / duramen)"
 ]
 correct_index = 2
 explanation = "Seul le cambium (zone génératrice de quelques cellules d'épaisseur située entre l'écorce/liber et l'aubier) fabrique le cal cicatriciel et les nouveaux vaisseaux conducteurs. Attention : sur un gros porte-greffe à écorce épaisse, rentrez légèrement le greffon pour aligner les cambiums !"

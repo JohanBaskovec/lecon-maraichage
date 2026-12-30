@@ -1273,7 +1273,7 @@ function buildCrise15jTurns() {
         {
           label:
             "Laisser le congélateur FERMÉ (couvert d'une couverture isolante : il tient 36–48 h), couper les appareils sensibles au disjoncteur contre la surtension au retour, et sortir la radio FM à piles",
-          effects: { soil: 6, water: 10, bio: 8, harvest: 1.3 },
+          effects: { soil: 6, water: 10, bio: 8, harvest: 1.2 },
           lesson:
             "Réflexes parfaits H+2 (Ch. 31.4) : un congélateur coffre plein et fermé garde ses aliments congelés 36–48 h ; ouvrir toutes les 2 heures divise son autonomie par trois.",
         },
@@ -1304,23 +1304,23 @@ function buildCrise15jTurns() {
         {
           label:
             "Réserver les jerricans propres à la boisson/cuisine (3 L/p/j), utiliser l'eau de pluie pour les sanitaires, et préparer un filtre gravitaire céramique 0,2 µm + ébullition franche 1 min (ou pastille chlore) pour renouveler l'eau potable",
-          effects: { soil: 14, water: 4, bio: 8, harvest: 1.3 },
+          effects: { soil: 14, water: 4, bio: 8, harvest: 1.2 },
           lesson:
-            "Protocole sanitaire exact (Ch. 26.3 & 31.4) : l'eau de pluie brute de toiture contient bactéries/fientes ; filtrer puis faire bouillir 1 min à gros bouillons la rend potable sans risque de gastro-entérite.",
+            "Protocole sanitaire exact (Ch. 26.4 & 31.4) : l'eau de pluie brute de toiture contient bactéries/fientes ; filtrer puis faire bouillir 1 min à gros bouillons la rend potable sans risque de gastro-entérite.",
         },
         {
           label:
             "Boire directement l'eau de pluie de la cuve sans filtration ni ébullition en gardant l'eau en bouteille pour la vaisselle",
           effects: { soil: -14, water: 0, bio: -14, harvest: 0.3 },
           lesson:
-            "Risque majeur de diarrhée infectieuse et déshydratation en pleine coupure sans secours rapides (Ch. 26.3).",
+            "Risque majeur de diarrhée infectieuse et déshydratation en pleine coupure sans secours rapides (Ch. 26.4).",
         },
         {
           label:
             "Ajouter une grosse rasade d'eau de Javel parfumée au pif dans un seau d'eau trouble non filtrée",
           effects: { soil: -10, water: 0, bio: -12, harvest: 0.4 },
           lesson:
-            "Double erreur : jamais de Javel parfumée/avec tensioactifs, et le chlore est inactivé par la matière organique d'une eau trouble non filtrée ! (Ch. 26.3).",
+            "Double erreur : jamais de Javel parfumée/avec tensioactifs, et le chlore est inactivé par la matière organique d'une eau trouble non filtrée ! (Ch. 26.4).",
         },
       ],
     },
@@ -1335,16 +1335,16 @@ function buildCrise15jTurns() {
         {
           label:
             "Concentrer la vie dans la pièce du poêle (portes fermées, rideaux épais), brûler uniquement du bois sec < 20 % à feu vif en top-down, vérifier l'arrivée d'air frais et le détecteur CO EN 50291",
-          effects: { soil: 4, water: 14, bio: 10, harvest: 1.3 },
+          effects: { soil: 4, water: 14, bio: 10, harvest: 1.2 },
           lesson:
-            "Chaleur sûre et sobre (Ch. 26.1 & 31.5) : une pièce refuge divise par 3 la consommation de bois, et un feu vif sur bois sec évite bistre et monoxyde de carbone.",
+            "Chaleur sûre et sobre (Ch. 26.2 & 31.5) : une pièce refuge divise par 3 la consommation de bois, et un feu vif sur bois sec évite bistre et monoxyde de carbone.",
         },
         {
           label:
             "Boucher toutes les grilles d'aération de la pièce et faire couver des bûches humides au ralenti toute la nuit",
           effects: { soil: 0, water: -6, bio: -18, harvest: 0.2 },
           lesson:
-            "Combinaison mortelle (Ch. 26.1 & 31.5) : manque d'oxygène + feu couvé = production massive de monoxyde de carbone CO et dépôt rapide de bistre inflammable dans le conduit !",
+            "Combinaison mortelle (Ch. 26.2 & 31.5) : manque d'oxygène + feu couvé = production massive de monoxyde de carbone CO et dépôt rapide de bistre inflammable dans le conduit !",
         },
         {
           label:
@@ -1366,7 +1366,7 @@ function buildCrise15jTurns() {
         {
           label:
             "Refuser catégoriquement le câble mâle-mâle (danger mortel !) : alimenter les appareils essentiels uniquement par rallonge directe dédiée ou via un inverseur de source I-0-II conforme, et recharger la station LiFePO₄ à > 5 °C",
-          effects: { soil: 2, water: 12, bio: 12, harvest: 1.3 },
+          effects: { soil: 2, water: 12, bio: 12, harvest: 1.2 },
           lesson:
             "Sécurité électrique vitale (Ch. 30.7 & 31.4) : un câble mâle-mâle réinjecte 20 000 V sur le réseau Enedis (électrocutant les techniciens) et expose à des broches 230 V mortelles ; une LiFePO₄ ne se charge JAMAIS sous 0 °C.",
         },
@@ -1397,7 +1397,7 @@ function buildCrise15jTurns() {
         {
           label:
             "Écouter les bulletins officiels (France Inter / radio locale FM), convenir d'un canal et d'horaires fixes en PMR446 avec deux voisins et aller vérifier la chaleur, l'eau et les médicaments de la voisine isolée",
-          effects: { soil: 6, water: 6, bio: 12, harvest: 1.4 },
+          effects: { soil: 6, water: 6, bio: 12, harvest: 1.2 },
           lesson:
             "Cœur de la résilience (Ch. 31.4 & 32.2) : l'information vérifiée évite la panique, des rendez-vous radio PMR446 économisent les piles, et l'entraide de voisinage sauve les personnes vulnérables.",
         },
@@ -1427,8 +1427,8 @@ function buildCrise15jTurns() {
       choices: [
         {
           label:
-            "Cuisiner aussitôt les denrées encore froides (< 4 °C) pour un repas partagé au hameau, saler/lactofermenter les légumes compatibles et n'appertiser viandes/légumes peu acides (pH > 4,6) QU'à l'autoclave 116–121 °C (sinon consommer sous 48 h)",
-          effects: { soil: 8, water: 6, bio: 10, harvest: 1.4 },
+            "Cuisiner aussitôt les denrées encore froides (< 4 °C) pour un repas partagé au hameau, saler/lactofermenter les légumes compatibles et n'appertiser viandes/légumes peu acides (pH ≥ 4,6) QU'à l'autoclave 116–121 °C (sinon consommer sous 48 h)",
+          effects: { soil: 8, water: 6, bio: 10, harvest: 1.2 },
           lesson:
             "Règle sanitaire absolue (Ch. 23.3 & 31.4) : jamais de recongélation d'un produit décongelé, et jamais de bocaux de viande/haricots au simple bain-marie à 100 °C (risque mortel de Clostridium botulinum !).",
         },
@@ -1437,7 +1437,7 @@ function buildCrise15jTurns() {
             "Mettre viandes et haricots verts décongelés en bocaux et les bouillir 45 minutes dans une simple marmite d'eau (100 °C) pour les garder 6 mois",
           effects: { soil: -6, water: -4, bio: -18, harvest: 0.2 },
           lesson:
-            "DANGER MORTEL (Ch. 23.3) : les spores de Clostridium botulinum survivent à 100 °C en milieu pH > 4,6 et produisent une neurotoxine mortelle dans le bocal !",
+            "DANGER MORTEL (Ch. 23.3) : les spores de Clostridium botulinum survivent à 100 °C en milieu pH ≥ 4,6 et produisent une neurotoxine mortelle dans le bocal !",
         },
         {
           label:
@@ -1552,7 +1552,7 @@ function buildCrise15jTurns() {
         {
           label:
             "Associer céréales + légumineuses trempées 12–24 h (réduction des phytates + protéines complètes), ajouter chaque jour choucroute crue / choux du jardin (vitamine C) et noix/huile de colza (oméga-3)",
-          effects: { soil: 8, water: 6, bio: 10, harvest: 1.4 },
+          effects: { soil: 8, water: 6, bio: 10, harvest: 1.3 },
           lesson:
             "Nutrition d'autonomie maîtrisée (Ch. 17.5) : le trempage divise l'acide phytique et les temps de cuisson au bois, tandis que les légumes lactofermentés crus fournissent la vitamine C cruciale en hiver.",
         },
@@ -1583,7 +1583,7 @@ function buildCrise15jTurns() {
         {
           label:
             "Fermer immédiatement tous les tirages d'air du poêle, éloigner tout combustible du conduit, évacuer et alerter les pompiers (18/112) — SANS JAMAIS jeter un seau d'eau froide dans le foyer ou le conduit !",
-          effects: { soil: 4, water: 6, bio: 14, harvest: 1.4 },
+          effects: { soil: 4, water: 6, bio: 14, harvest: 1.3 },
           lesson:
             "Réflexe vital incendie (Ch. 31.5) : de l'eau jetée dans un conduit à 1 000 °C se vaporise instantanément (×1 700 en volume) et fait exploser la maçonnerie de la cheminée !",
         },
@@ -1614,7 +1614,7 @@ function buildCrise15jTurns() {
         {
           label:
             "Réenclencher les circuits progressivement (éviter l'appel de courant simultané), laisser couler l'eau froide quelques minutes (vérifier l'avis mairie de potabilité), recharger les stocks d'eau/piles et noter 3 améliorations en réunion de hameau",
-          effects: { soil: 10, water: 10, bio: 10, harvest: 1.5 },
+          effects: { soil: 10, water: 10, bio: 10, harvest: 1.3 },
           lesson:
             "Clôture exemplaire (Ch. 31.4 & 32.2) : remise sous tension progressive, vigilance potabilité de l'eau après remise en pression des conduites et apprentissage collectif rendent tout le hameau plus serein pour l'avenir.",
         },
@@ -1998,11 +1998,13 @@ function initChallenge() {
         const picked = turn.choices[idx];
         lastChoice = idx;
         lastDelta = picked.effects;
+        const scCur = SCENARIOS[selectedScenario] || SCENARIOS.potager;
+        const rawHarvest = Math.max(0, Number((state.harvest + picked.effects.harvest).toFixed(1)));
         state = {
           soil: clamp(state.soil + picked.effects.soil, 0, 100),
           water: clamp(state.water + picked.effects.water, 0, 100),
           bio: clamp(state.bio + picked.effects.bio, 0, 100),
-          harvest: Math.max(0, Number((state.harvest + picked.effects.harvest).toFixed(1))),
+          harvest: selectedScenario === "crise15j" ? Math.min(scCur.harvestMax, rawHarvest) : rawHarvest,
         };
         history.push({
           month: turn.month,
@@ -2068,8 +2070,8 @@ function initChallenge() {
       if (r.soilScore < 70) {
         advice.push({
           text: "Consolider votre protocole eau potable (3 L/p/j, filtration 0,2 µm, ébullition) et toilettes sèches",
-          href: "/cours/eau-autonome-potabilisation-pompes",
-          label: "Revoir Ch. 26.3 & 29.5",
+          href: "/cours/eau-potable-filtration-puits-sanitaire",
+          label: "Revoir Ch. 26.4 & 29.5",
         });
       }
       if (r.waterScore < 70) {

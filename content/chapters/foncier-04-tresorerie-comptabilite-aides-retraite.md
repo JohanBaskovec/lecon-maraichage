@@ -123,11 +123,11 @@ Affilié comme **chef d'exploitation** (≥ 1 SMA ou ≥ 1 200 h/an, [Ch. 22.2](
 ### Accident du travail (ATEXA), maladie (AMEXA) et prévoyance vitale
 
 - **ATEXA (accident du travail / maladie professionnelle)** : soins pris en charge à 100 %, mais **indemnités journalières (IJ)** seulement après **7 jours de carence** (~25 €/jour du 8ᵉ au 28ᵉ jour, puis ~34 €/jour à partir du 29ᵉ jour ; rente si incapacité ≥ 30 %).
-- **AMEXA (maladie non professionnelle)** : IJ d'environ **24–25 €/jour** (sous condition d'au moins 1 an d'affiliation, après 3 jours de carence en hospitalisation ou 7 jours hors hospitalisation). En congé maternité ou paternité, la MSA finance une **allocation de remplacement** par un salarié agricole.
+- **AMEXA (maladie non professionnelle)** : IJ d'environ **24–25 €/jour** (sous condition d'au moins 1 an d'affiliation, après **3 jours de carence dans tous les cas** depuis la réforme de 2022, avec ou sans hospitalisation). En congé maternité ou paternité, la MSA finance une **allocation de remplacement** par un salarié agricole.
 
 Avec 25 à 34 €/jour, impossible de payer vos charges personnelles ni un remplaçant (~150–200 €/jour chargé) si vous vous cassez un poignet en mai ! Deux filets s'imposent dès la première année :
 1. **Une prévoyance complémentaire agricole** (IJ complémentaires, invalidité et décès, en grande partie déductible au réel via la **loi Madelin agricole**, art. 154 bis-0 A CGI).
-2. **L'adhésion au service de remplacement départemental** (~80–150 €/an), qui ouvre aussi droit au **crédit d'impôt remplacement congés** (60 % des dépenses, voire 70 % en élevage, dans la limite de 17 jours/an).
+2. **L'adhésion au service de remplacement départemental** (~80–150 €/an), qui ouvre aussi droit au **crédit d'impôt remplacement** (art. 200 undecies CGI : **60 %** des dépenses pour congés dans la limite de 17 jours/an, porté à **80 %** en cas de maladie, d'accident du travail ou de formation professionnelle).
 
 ### Le calcul réel de la retraite agricole
 

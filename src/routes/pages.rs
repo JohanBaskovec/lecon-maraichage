@@ -2,8 +2,8 @@ use crate::assets::{asset_url, import_map_json};
 use crate::auth::current_user;
 use crate::content::{
     escape_json_for_script, AnimalEntry, ChapterPage, ClimateZone, CropEntry, DiagnosticCase,
-    DiagnosticCategory, FruitEntry, GlossaryEntry, LexiconMatcher, MemoSheet, ModuleView,
-    MonthGuide, MushroomEntry, QuizQuestion, WildPlantEntry,
+    DiagnosticCategory, FruitEntry, GlossaryEntry, MemoSheet, ModuleView, MonthGuide,
+    MushroomEntry, QuizQuestion, WildPlantEntry,
 };
 use crate::db::{ChallengeSummary, GardenProfile, User, UserProgress};
 use crate::AppState;
@@ -930,7 +930,11 @@ pub async fn dashboard(State(state): State<AppState>, jar: CookieJar) -> Respons
 
         let quiz_best = quiz_info.map(|q| q.best_score);
         let quiz_perfect = quiz_best
-            .map(|s| s >= 0 && (s as usize) == ch.summary.quiz_question_count)
+            .map(|s| {
+                ch.summary.quiz_question_count > 0
+                    && s >= 0
+                    && (s as usize) >= ch.summary.quiz_question_count
+            })
             .unwrap_or(false);
 
         rows.push(DashboardChapterRow {
@@ -1096,17 +1100,7 @@ pub async fn bases_sciences(State(state): State<AppState>, jar: CookieJar) -> Re
         glossary_count: state.catalog.glossary.len(),
     };
     match tmpl.render() {
-        Ok(html) => {
-            let matcher = LexiconMatcher::new(
-                &state.catalog.glossary,
-                &state.catalog.crops,
-                &state.catalog.fruits,
-                &state.catalog.animals,
-                &state.catalog.wild_plants,
-                &state.catalog.mushrooms,
-            );
-            Html(matcher.annotate_html(&html, None)).into_response()
-        }
+        Ok(html) => Html(state.catalog.lexicon_matcher.annotate_html(&html, None)).into_response(),
         Err(err) => {
             tracing::error!("Erreur de rendu template: {err}");
             (
@@ -1123,7 +1117,7 @@ pub async fn premiers_gestes(State(state): State<AppState>, jar: CookieJar) -> R
     let canonical_url = abs_url(&state.config.site_origin, "/premiers-gestes");
     render_template(PremiersGestesTemplate {
         page_title: "Les 20 gestes fondamentaux (Potager, Verger & Atelier) & Guide Jour 1 — L'Atelier du Sol Vivant",
-        meta_description: "Guide illustré sans prérequis en 20 planches : 10 gestes du potager bio + 10 gestes essentiels du verger et de l'atelier (taille, pralinage, affûtage, faux, nœuds, coupe droite, VAT multimètre, perçage, étanchéité et port de charge).",
+        meta_description: "Guide illustré sans prérequis en 20 planches : 10 gestes du potager bio + 10 gestes essentiels du verger et de l'atelier (taille, pralinage, affûtage, faux, nœuds, coupe droite, VAT, perçage, étanchéité et port de charge).",
         canonical_url,
         og_image: abs_url(
             &state.config.site_origin,
@@ -1183,9 +1177,9 @@ pub async fn exam(State(state): State<AppState>, jar: CookieJar) -> Response {
 fn atelier_theme_for_module(module_number: usize) -> (&'static str, &'static str) {
     match module_number {
         1 | 3 | 12 | 20 => ("sol", "Sol, Compost & Chimie"),
-        4 | 9 | 15 | 19 => ("semis", "Semis, Plants & Greffage"),
+        5 | 9 | 15 | 19 => ("semis", "Semis, Plants & Greffage"),
         6 | 10 | 14 | 18 => ("eau", "Eau, Climat & Abris"),
-        2 | 5 | 7 | 8 | 13 => ("plan", "Outils, Plan & Santé"),
+        2 | 4 | 7 | 8 | 13 => ("plan", "Outils, Plan & Santé"),
         16 | 17 | 24 => ("verger", "Verger, Vivrier & Forêt"),
         25 => ("animaux", "Animaux & Élevage"),
         26..=28 | 32 => ("autonomie", "Autonomie & Savoir-Faire"),

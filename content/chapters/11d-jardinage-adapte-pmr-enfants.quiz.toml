@@ -8,12 +8,12 @@ image = "potager-adapte-pmr-enfants.webp"
 prompt = "Quelles dimensions précises permettent à une personne en fauteuil roulant (PMR) de jardiner confortablement de face sur une table de culture surélevée accessible des deux côtés ?"
 options = [
   "Hauteur 110 cm, bac plein jusqu'au sol (sans espace sous la table), largeur 180 cm",
-  "Hauteur supérieure 75–85 cm, dégagement genoux sous le bac ≥ 65–70 cm, profondeur de terre 25–35 cm et largeur maximale 110–120 cm (portée ≤ 60 cm par côté)",
+  "Hauteur supérieure 75–85 cm, dégagement genoux sous le bac ≥ 65–70 cm, fond incliné en V offrant 25–35 cm au centre (15–18 cm sur les bords) et largeur maximale 110–120 cm (portée ≤ 60 cm par côté)",
   "Hauteur 45 cm, profondeur de terre 10 cm et largeur 200 cm",
   "Hauteur 95 cm, dégagement genoux 40 cm et largeur 160 cm"
 ]
 correct_index = 1
-explanation = "Pour passer les genoux et accoudoirs sous la table sans forcer sur les épaules, on vise 75–85 cm de haut (cible 80 cm), ≥ 65–70 cm de vide dessous, 25–35 cm de substrat et une portée de bras maximale de 60 cm (soit 120 cm max accessible des deux côtés)."
+explanation = "Pour passer les genoux et accoudoirs sous la table sans forcer sur les épaules, on vise 75–85 cm de haut (cible 80 cm), ≥ 65–70 cm de vide dessous, un fond incliné en V (15–18 cm au-dessus des genoux, 25–35 cm au centre) et une portée de bras maximale de 60 cm (soit 120 cm max accessible des deux côtés)."
 
 [[questions]]
 id = "adapte-q2"

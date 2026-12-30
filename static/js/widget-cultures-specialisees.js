@@ -30,7 +30,18 @@ if (host) {
     }
   }
 
-  function renderLin() {
+  function renderLinControls() {
+    return `
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Surface semée en lin textile (variété fibre) : <strong data-v-flaxM2>${state.flaxM2} m²</strong></span>
+          <input type="range" min="5" max="100" step="5" value="${state.flaxM2}" data-r="flaxM2" />
+        </label>
+      </div>
+    `;
+  }
+
+  function renderLinResults() {
     const seedG = Math.round(state.flaxM2 * 13.5);
     const strawMin = +(state.flaxM2 * 0.6).toFixed(1);
     const strawMax = +(state.flaxM2 * 0.8).toFixed(1);
@@ -42,13 +53,6 @@ if (host) {
     const hoursMax = Math.round(state.flaxM2 * 6);
 
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Surface semée en lin textile (variété fibre) : <strong>${state.flaxM2} m²</strong></span>
-          <input type="range" min="5" max="100" step="5" value="${state.flaxM2}" data-r="flaxM2" />
-        </label>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Semences nécessaires (1 800–2 000 graines/m²)</span>
@@ -74,7 +78,18 @@ if (host) {
     `;
   }
 
-  function renderHoublon() {
+  function renderHoublonControls() {
+    return `
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Nombre de pieds FEMELLES adultes (an 3+) : <strong data-v-hopPlants>${state.hopPlants} pied${state.hopPlants > 1 ? "s" : ""}</strong></span>
+          <input type="range" min="1" max="15" step="1" value="${state.hopPlants}" data-r="hopPlants" />
+        </label>
+      </div>
+    `;
+  }
+
+  function renderHoublonResults() {
     const dryMin = Math.round(state.hopPlants * 400);
     const dryMax = Math.round(state.hopPlants * 900);
     const freshMin = +((dryMin * 4) / 1000).toFixed(1);
@@ -83,13 +98,6 @@ if (host) {
     const brewsMax = Math.round(dryMax / 60);
 
     return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Nombre de pieds FEMELLES adultes (an 3+) : <strong>${state.hopPlants} pied${state.hopPlants > 1 ? "s" : ""}</strong></span>
-          <input type="range" min="1" max="15" step="1" value="${state.hopPlants}" data-r="hopPlants" />
-        </label>
-      </div>
-
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Cônes secs récoltés (8–10 % HR)</span>
@@ -115,7 +123,18 @@ if (host) {
     `;
   }
 
-  function renderSafran() {
+  function renderSafranControls() {
+    return `
+      <div class="lab-controls-grid">
+        <label class="lab-field">
+          <span>Nombre de cormes (calibre 8/9+ plantés à 15 cm) : <strong data-v-saffronBulbs>${state.saffronBulbs} bulbes</strong></span>
+          <input type="range" min="50" max="2000" step="50" value="${state.saffronBulbs}" data-r="saffronBulbs" />
+        </label>
+      </div>
+    `;
+  }
+
+  function renderSafranResults() {
     // Year 2-3 mature beds: ~1.5 flowers/bulb avg → 175 flowers per dry gram
     const flowersMin = Math.round(state.saffronBulbs * 1.1);
     const flowersMax = Math.round(state.saffronBulbs * 2.0);
@@ -125,14 +144,14 @@ if (host) {
     const hoursMax = +((flowersMax / 100) * 1.0).toFixed(1);
     const areaM2 = +(state.saffronBulbs / 35).toFixed(1);
 
-    return `
-      <div class="lab-controls-grid">
-        <label class="lab-field">
-          <span>Nombre de cormes (calibre 8/9+ plantés à 15 cm) : <strong>${state.saffronBulbs} bulbes</strong></span>
-          <input type="range" min="50" max="2000" step="50" value="${state.saffronBulbs}" data-r="saffronBulbs" />
-        </label>
-      </div>
+    const saffronMsg =
+      state.saffronBulbs <= 300
+        ? "✓ Échelle idéale pour un foyer : autonomie totale en safran gastronomique sans surcharge en octobre !"
+        : state.saffronBulbs <= 1000
+        ? "✓ Échelle intermédiaire (partage / petit complément) : prévoyez 30 à 90 min chaque matin d'octobre pour la cueillette et l'émondage le jour même."
+        : "⚠ Attention au pic de main-d'œuvre : au-delà de 1 000 cormes, la cueillette matinale et l'émondage le jour même mobilisent plusieurs heures CHAQUE jour pendant 2–3 semaines !";
 
+    return `
       <div class="calc-kpi-grid" style="margin-top:0.9rem;">
         <div class="calc-kpi">
           <span class="calc-kpi-label">Safran sec estimé (an 2–3 · 150–200 fleurs/g)</span>
@@ -153,51 +172,16 @@ if (host) {
 
       <div class="lab-diagnosis ${state.saffronBulbs > 1000 ? "is-warn" : "is-ok"}" style="margin-top:0.85rem;" aria-live="polite">
         <p style="margin:0 0 0.45rem 0;"><strong>Séchage &amp; affinage :</strong> séchez à <strong>45–50 °C (20–40 min)</strong> jusqu'à 80 % de perte de poids, puis laissez <strong>affiner 1 à 2 mois</strong> en bocal hermétique opaque pour développer le safranal.</p>
-        <p style="margin:0;">${
-          state.saffronBulbs <= 300
-            ? "✓ Échelle idéale pour un foyer : autonomie totale en safran gastronomique sans surcharge en octobre !"
-            : "⚠ Attention au pic de main-d'œuvre : au-delà de 1 000 cormes, la cueillette matinale et l'émondage le jour même mobilisent plusieurs heures CHAQUE jour pendant 2–3 semaines !"
-        }</p>
+        <p style="margin:0;">${saffronMsg}</p>
       </div>
     `;
   }
 
-  function renderTruffe() {
-    let score = 0;
-    const issues = [];
-    if (state.trufflePh >= 7.5 && state.trufflePh <= 8.3) score += 3;
-    else if (state.trufflePh >= 7.2 && state.trufflePh <= 8.5) {
-      score += 1;
-      issues.push("pH limite : Tuber melanosporum exige idéalement pH 7,5–8,3 avec calcaire actif naturel (un chaulage artificiel ne corrige pas durablement un sol acide profond).");
-    } else {
-      issues.push("⛔ pH INCOMPATIBLE (< 7,2 ou > 8,5) : n'investissez PAS dans une truffière à Tuber melanosporum sur ce terrain !");
-    }
-
-    if (state.truffleDrain === "bon") score += 3;
-    else if (state.truffleDrain === "moyen") {
-      score += 1;
-      issues.push("Drainage moyen : risque d'asphyxie du mycélium en hiver pluvieux.");
-    } else {
-      issues.push("⛔ Sol argileux compact / hydromorphe : éliminatoire pour la truffe noire !");
-    }
-
-    if (state.truffleSummer === "arrose") score += 2;
-    else issues.push("⚠ Sans orages réguliers ni possibilité d'irrigation estivale (juillet–août), les jeunes truffettes avortent lors des canicules.");
-
-    if (state.truffleHistory === "prairie") score += 2;
-    else issues.push("⚠ Précédent forestier récent : sol déjà colonisé par d'autres champignons ectomycorhiziens concurrents (risque élevé d'échec).");
-
-    const verdict =
-      score >= 8
-        ? { cls: "is-ok", title: "Terrain compatible (score " + score + "/10)", text: "Votre profil répond aux exigences strictes de Tuber melanosporum. Faites confirmer le calcaire actif par analyse de laboratoire, achetez UNIQUEMENT des plants certifiés CTIFL/INRAE, comptez 7–12 ans d'attente et un rendement réaliste moyen de 10–30 kg/ha/an (30–50 % d'arbres producteurs)." }
-        : score >= 5
-        ? { cls: "is-warn", title: "Terrain fragile / risqué (score " + score + "/10)", text: "Plusieurs facteurs limitent fortement la réussite. Ne plantez pas à grande échelle sans analyse pédologique complète (pH, calcaire actif, texture, C/N) et sans solution d'arrosage estival." }
-        : { cls: "is-warn", title: "Terrain NON adapté à la truffe noire (score " + score + "/10)", text: "N'engagez pas d'argent dans des plants truffiers sur ce sol : 90 % des échecs viennent d'un sol trop acide, trop lourd ou déjà forestier. Orientez-vous vers des champignons cultivés sûrs (shiitakés, strophaires, chap. 18.4) ou un verger classique !" };
-
+  function renderTruffeControls() {
     return `
       <div class="lab-controls-grid">
         <label class="lab-field">
-          <span>pH eau mesuré du sol : <strong>pH ${state.trufflePh.toFixed(1).replace(".", ",")}</strong></span>
+          <span>pH eau mesuré du sol : <strong data-v-trufflePh>pH ${state.trufflePh.toFixed(1).replace(".", ",")}</strong></span>
           <input type="range" min="5.5" max="8.6" step="0.1" value="${state.trufflePh}" data-r="trufflePh" />
         </label>
         <label class="lab-field">
@@ -223,7 +207,47 @@ if (host) {
           </select>
         </label>
       </div>
+    `;
+  }
 
+  function renderTruffeResults() {
+    let score = 0;
+    const issues = [];
+    const badPh = state.trufflePh < 7.2 || state.trufflePh > 8.5;
+    const badDrain = state.truffleDrain === "mauvais";
+    const disqualified = badPh || badDrain;
+
+    if (state.trufflePh >= 7.5 && state.trufflePh <= 8.3) score += 3;
+    else if (!badPh) {
+      score += 1;
+      issues.push("pH limite : Tuber melanosporum exige idéalement pH 7,5–8,3 avec calcaire actif naturel (un chaulage artificiel ne corrige pas durablement un sol acide profond).");
+    } else {
+      issues.push("⛔ pH INCOMPATIBLE (< 7,2 ou > 8,5) : n'investissez PAS dans une truffière à Tuber melanosporum sur ce terrain !");
+    }
+
+    if (state.truffleDrain === "bon") score += 3;
+    else if (state.truffleDrain === "moyen") {
+      score += 1;
+      issues.push("Drainage moyen : risque d'asphyxie du mycélium en hiver pluvieux.");
+    } else {
+      issues.push("⛔ Sol argileux compact / hydromorphe : éliminatoire pour la truffe noire !");
+    }
+
+    if (state.truffleSummer === "arrose") score += 2;
+    else issues.push("⚠ Sans orages réguliers ni possibilité d'irrigation estivale (juillet–août), les jeunes truffettes avortent lors des canicules.");
+
+    if (state.truffleHistory === "prairie") score += 2;
+    else issues.push("⚠ Précédent forestier récent : sol déjà colonisé par d'autres champignons ectomycorhiziens concurrents (risque élevé d'échec).");
+
+    const verdict = disqualified
+      ? { cls: "is-warn", title: "Terrain NON adapté à la truffe noire (critère éliminatoire)", text: "N'engagez pas d'argent dans des plants truffiers sur ce sol : un pH hors plage (< 7,2 ou > 8,5) ou un sol hydromorphe est rédhibitoire malgré les autres critères. Orientez-vous vers des champignons cultivés sûrs (shiitakés, strophaires, chap. 18.4) ou un verger classique !" }
+      : score >= 8
+      ? { cls: "is-ok", title: "Terrain compatible (score " + score + "/10)", text: "Votre profil répond aux exigences strictes de Tuber melanosporum. Faites confirmer le calcaire actif par analyse de laboratoire, achetez UNIQUEMENT des plants certifiés CTIFL/INRAE, comptez 7–12 ans d'attente et un rendement réaliste moyen de 10–30 kg/ha/an (30–50 % d'arbres producteurs)." }
+      : score >= 5
+      ? { cls: "is-warn", title: "Terrain fragile / risqué (score " + score + "/10)", text: "Plusieurs facteurs limitent fortement la réussite. Ne plantez pas à grande échelle sans analyse pédologique complète (pH, calcaire actif, texture, C/N) et sans solution d'arrosage estival." }
+      : { cls: "is-warn", title: "Terrain NON adapté à la truffe noire (score " + score + "/10)", text: "N'engagez pas d'argent dans des plants truffiers sur ce sol : 90 % des échecs viennent d'un sol trop acide, trop lourd ou déjà forestier. Orientez-vous vers des champignons cultivés sûrs (shiitakés, strophaires, chap. 18.4) ou un verger classique !" };
+
+    return `
       <div class="lab-diagnosis ${verdict.cls}" style="margin-top:0.9rem;" aria-live="polite">
         <p style="margin:0 0 0.5rem 0;"><strong>${escapeHtml(verdict.title)} :</strong> ${escapeHtml(verdict.text)}</p>
         ${issues.map((i) => `<p style="margin:0 0 0.35rem 0;">• ${escapeHtml(i)}</p>`).join("")}
@@ -231,58 +255,95 @@ if (host) {
     `;
   }
 
-  function update() {
-    host.innerHTML = `
-      <div class="lab-header">
-        <div>
-          <p class="lab-kicker">Cultures spécialisées paysannes • Chapitre 18.6</p>
-          <h3>Calculateur Lin textile, Houblonnière, Safran &amp; Audit sol truffier</h3>
-        </div>
-        <span class="lab-badge ${done ? "is-done" : ""}" aria-live="polite">${done ? "✓ Atelier validé" : "Calculateur 4-en-1"}</span>
-      </div>
+  function updateResults() {
+    const badge = host.querySelector("[data-badge]");
+    if (badge) {
+      badge.className = `lab-badge ${done ? "is-done" : ""}`;
+      badge.textContent = done ? "✓ Atelier validé" : "Calculateur 4-en-1";
+    }
+    const vFlax = host.querySelector("[data-v-flaxM2]");
+    if (vFlax) vFlax.textContent = `${state.flaxM2} m²`;
+    const vHop = host.querySelector("[data-v-hopPlants]");
+    if (vHop) vHop.textContent = `${state.hopPlants} pied${state.hopPlants > 1 ? "s" : ""}`;
+    const vSaf = host.querySelector("[data-v-saffronBulbs]");
+    if (vSaf) vSaf.textContent = `${state.saffronBulbs} bulbes`;
+    const vPh = host.querySelector("[data-v-trufflePh]");
+    if (vPh) vPh.textContent = `pH ${state.trufflePh.toFixed(1).replace(".", ",")}`;
 
-      <div class="choice-pills" style="margin-bottom:0.95rem;">
-        <button type="button" class="pill-btn ${state.tab === "lin" ? "is-active" : ""}" data-tab="lin">Lin textile</button>
-        <button type="button" class="pill-btn ${state.tab === "houblon" ? "is-active" : ""}" data-tab="houblon">Houblonnière</button>
-        <button type="button" class="pill-btn ${state.tab === "safran" ? "is-active" : ""}" data-tab="safran">Safran</button>
-        <button type="button" class="pill-btn ${state.tab === "truffe" ? "is-active" : ""}" data-tab="truffe">Audit sol truffier</button>
-      </div>
-
-      ${
+    const res = host.querySelector("[data-results]");
+    if (res) {
+      res.innerHTML =
         state.tab === "lin"
-          ? renderLin()
+          ? renderLinResults()
           : state.tab === "houblon"
-          ? renderHoublon()
+          ? renderHoublonResults()
           : state.tab === "safran"
-          ? renderSafran()
-          : renderTruffe()
-      }
-    `;
+          ? renderSafranResults()
+          : renderTruffeResults();
+    }
+  }
 
+  function renderControls() {
     host.querySelectorAll("[data-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.tab = btn.dataset.tab;
-        markInteracted();
-        update();
-      });
+      btn.classList.toggle("is-active", btn.dataset.tab === state.tab);
     });
+    const ctrl = host.querySelector("[data-controls]");
+    if (!ctrl) return;
+    ctrl.innerHTML =
+      state.tab === "lin"
+        ? renderLinControls()
+        : state.tab === "houblon"
+        ? renderHoublonControls()
+        : state.tab === "safran"
+        ? renderSafranControls()
+        : renderTruffeControls();
 
-    host.querySelectorAll("[data-s]").forEach((sel) => {
+    ctrl.querySelectorAll("[data-s]").forEach((sel) => {
       sel.addEventListener("change", () => {
         state[sel.dataset.s] = sel.value;
         markInteracted();
-        update();
+        updateResults();
       });
     });
 
-    host.querySelectorAll("[data-r]").forEach((inp) => {
+    ctrl.querySelectorAll("[data-r]").forEach((inp) => {
       inp.addEventListener("input", () => {
         state[inp.dataset.r] = Number(inp.value);
         markInteracted();
-        update();
+        updateResults();
       });
     });
+
+    updateResults();
   }
 
-  update();
+  host.innerHTML = `
+    <div class="lab-header">
+      <div>
+        <p class="lab-kicker">Cultures spécialisées paysannes • Chapitre 18.6</p>
+        <h3>Calculateur Lin textile, Houblonnière, Safran &amp; Audit sol truffier</h3>
+      </div>
+      <span class="lab-badge" data-badge aria-live="polite"></span>
+    </div>
+
+    <div class="choice-pills" style="margin-bottom:0.95rem;">
+      <button type="button" class="pill-btn is-active" data-tab="lin">Lin textile</button>
+      <button type="button" class="pill-btn" data-tab="houblon">Houblonnière</button>
+      <button type="button" class="pill-btn" data-tab="safran">Safran</button>
+      <button type="button" class="pill-btn" data-tab="truffe">Audit sol truffier</button>
+    </div>
+
+    <div data-controls></div>
+    <div data-results></div>
+  `;
+
+  host.querySelectorAll("[data-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.tab = btn.dataset.tab;
+      markInteracted();
+      renderControls();
+    });
+  });
+
+  renderControls();
 }
