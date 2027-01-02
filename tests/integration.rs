@@ -1408,7 +1408,7 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     let catalog = CourseCatalog::load().expect("catalog");
     assert_eq!(catalog.modules.len(), 36);
     assert_eq!(catalog.published_order.len(), 171);
-    assert!(catalog.glossary.len() >= 600);
+    assert!(catalog.glossary.len() >= 712);
     assert!(
         catalog.glossary.iter().all(|e| !e.image.is_empty()),
         "expected 100% of glossary entries to have an illustration"
@@ -2015,10 +2015,10 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
     assert!(exam_html.contains("/static/js/page-examen.js?v="));
     assert!(!exam_html.contains("onclick="));
 
-    // Every glossary entry (600+) uses one of the 4 canonical filter categories and has an initial letter
+    // Every glossary entry (712+) uses one of the 4 canonical filter categories and has an initial letter
     assert!(
-        catalog.glossary.len() >= 600,
-        "expected >= 600 glossary entries, found {}",
+        catalog.glossary.len() >= 712,
+        "expected >= 712 glossary entries, found {}",
         catalog.glossary.len()
     );
     for entry in &catalog.glossary {
@@ -2590,9 +2590,9 @@ async fn pages_assets_glossary_crops_seo_pwa_and_security_headers() {
         );
     }
 
-    // Every embedded WebP illustration (1405 total) is served AND referenced by the course (zero orphans)
+    // Every embedded WebP illustration (1421 total) is served AND referenced by the course (zero orphans)
     let all_webps = all_img_webp_files();
-    assert_eq!(all_webps.len(), 1405, "expected 1405 botanical WebP plates");
+    assert_eq!(all_webps.len(), 1421, "expected 1421 botanical WebP plates");
     for img in &all_webps {
         assert!(
             catalog.referenced_images.contains(img),
@@ -4297,11 +4297,109 @@ async fn audit_regression_36_modules_ateliers_diagrams_arbres_and_no_stale_count
             .unwrap();
         assert_eq!(res.status(), StatusCode::OK, "page {path} failed");
         let html = body_text(res).await;
-        for stale in ["150 chapitres", "32 modules", "30 fiches", "159 ateliers"] {
+        for stale in [
+            "150 chapitres",
+            "32 modules",
+            "30 fiches",
+            "159 ateliers",
+            "600 termes",
+        ] {
             assert!(
                 !html.contains(stale),
                 "page {path} still contains stale count '{stale}'"
             );
         }
     }
+}
+
+#[tokio::test]
+async fn glossary_completeness_171_chapters_new_entries_and_fixed_aliases() {
+    let catalog = CourseCatalog::load().expect("load embedded course");
+
+    // 1. Every single published chapter (171/171) is referenced by at least one glossary entry
+    let covered_chapters: HashSet<&str> = catalog
+        .glossary
+        .iter()
+        .map(|g| g.chapter_slug.as_str())
+        .collect();
+    for slug in &catalog.published_order {
+        assert!(
+            covered_chapters.contains(slug.as_str()),
+            "chapter '{slug}' has zero glossary entries"
+        );
+    }
+
+    // 2. Key newly added entries exist in glossary and lexicon index
+    let glossary_slugs: HashSet<&str> = catalog.glossary.iter().map(|g| g.slug.as_str()).collect();
+    for slug in [
+        "atome-molecule",
+        "dioxyde-de-carbone-co2",
+        "dioxygene-o2",
+        "npk-formule-engrais",
+        "cuivre",
+        "plomb",
+        "monoxyde-de-carbone-co",
+        "cellule-vegetale",
+        "dioique-hermaphrodite",
+        "parasitoide",
+        "pehd-per-pvc-epdm",
+        "cuve-ibc",
+        "hmt-pertes-de-charge",
+        "filasse-ptfe-plomberie",
+        "vat-multimetre-condensateur",
+        "amm-eaj",
+        "anses-ars-dgccrf-fredon",
+        "phytohemagglutinine-lectines",
+        "toilettes-seches-tlb",
+        "marmite-norvegienne-four-solaire",
+        "kombucha-scoby-kefir",
+        "chambre-froide-coolbot",
+        "barometre-pression-cumulonimbus",
+        "epi-masques-ffp",
+        "solarisation",
+        "motobineuse",
+        "plu-dp-pc-abf-dtu",
+        "servitude-mitoyennete-tour-echelle",
+        "gfa-gaec-earl-sci-scic",
+        "amexa-rfa-tva-wwoofing",
+        "tipburn-collerette-chou",
+        "pourriture-blanche-alliacees",
+    ] {
+        assert!(
+            glossary_slugs.contains(slug),
+            "missing newly added glossary slug '{slug}'"
+        );
+    }
+
+    // 3. Fixed aliases and new terms link inline cleanly (case-sensitive acronyms never collide)
+    let sample = "<p>Le botulisme, la kaolinite, 80 % HR, les saprotrophes, le plomb (Pb), le cuivre (Cu), le PEHD, le CO et le CO₂, la HMT, la VAT, l'AMM et l'EAJ, les chloroplastes, la pluie et le PLUi.</p>";
+    let annotated = catalog.lexicon_matcher.annotate_html(sample, None);
+    for expected in [
+        "data-ref-kind=\"glossary\" data-ref-slug=\"botulisme\">botulisme</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"kaolinite\">kaolinite</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"hygrometrie\">HR</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"champignon-saprophyte\">saprotrophes</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"plomb\">plomb</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"plomb\">Pb</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"cuivre\">cuivre</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"cuivre\">Cu</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"pehd-per-pvc-epdm\">PEHD</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"monoxyde-de-carbone-co\">CO</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"dioxyde-de-carbone-co2\">CO₂</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"hmt-pertes-de-charge\">HMT</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"vat-multimetre-condensateur\">VAT</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"amm-eaj\">AMM</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"amm-eaj\">EAJ</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"cellule-vegetale\">chloroplastes</button>",
+        "data-ref-kind=\"glossary\" data-ref-slug=\"plu-dp-pc-abf-dtu\">PLUi</button>",
+    ] {
+        assert!(
+            annotated.contains(expected),
+            "expected inline glossary link '{expected}' in: {annotated}"
+        );
+    }
+    assert!(
+        !annotated.contains("data-ref-slug=\"plu-dp-pc-abf-dtu\">pluie</button>"),
+        "PLUi must stay case-sensitive and never match 'pluie'"
+    );
 }

@@ -2,7 +2,7 @@
 
 Cours encyclopédique de maraîchage biologique à la main, pensé pour accompagner un lecteur **de débutant absolu jusqu'au maraîcher bio-intensif autonome**, sans aucune machine lourde.
 
-Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **171 chapitres Markdown (36 modules, 7 cycles, ~434 000 mots)**, les **171 contrôles de connaissances TOML (1 011 questions)**, les **156 planches didactiques annotées** et **65 jeux de cartes visuelles responsives (`:::cartes`)**, les **180 ateliers/calculateurs JavaScript interactifs** (accessibles par chapitre ou via `/ateliers`, plus le simulateur `/defi` à **4 scénarios**, les **9 parcours diplômants** sur `/examen` avec diplôme A4 imprimable, et le `/carnet` enrichi de 4 outils de terrain + flashcards visuelles) et **1 405 planches illustrées WebP** (`rust-embed`, planches sur l'ensemble des 171 chapitres, **6 répertoires / atlas illustrés**, 90 diagnostics, glossaire **100 % illustré** de 600 termes, 16 planches sciences et 20 gestes fondamentaux), avec base SQLite intégrée (`rusqlite`).
+Application web **tout-en-un en Rust** : un seul binaire embarquant le serveur HTTP (`axum`), les templates (`askama`), les **171 chapitres Markdown (36 modules, 7 cycles, ~434 000 mots)**, les **171 contrôles de connaissances TOML (1 011 questions)**, les **156 planches didactiques annotées** et **65 jeux de cartes visuelles responsives (`:::cartes`)**, les **180 ateliers/calculateurs JavaScript interactifs** (accessibles par chapitre ou via `/ateliers`, plus le simulateur `/defi` à **4 scénarios**, les **9 parcours diplômants** sur `/examen` avec diplôme A4 imprimable, et le `/carnet` enrichi de 4 outils de terrain + flashcards visuelles) et **1 421 planches illustrées WebP** (`rust-embed`, planches sur l'ensemble des 171 chapitres, **6 répertoires / atlas illustrés**, 90 diagnostics, glossaire **100 % illustré** de 712 termes, 16 planches sciences et 20 gestes fondamentaux), avec base SQLite intégrée (`rusqlite`).
 
 ## Lancer en local
 
@@ -33,7 +33,7 @@ node --test tests/js/agronomy.test.mjs
 ## Structure du contenu
 
 - `content/course.toml` : plan complet des **36 modules (7 cycles)**, **171 chapitres** (`published = true`), **171 missions terrain (15–30 min)** et **180 ateliers/calculateurs** (`script`).
-- `content/glossary.toml` : glossaire scientifique de **600 termes (100 % illustrés — planches WebP dédiées)**, filtrables sur 4 catégories canoniques ; alimente `/glossaire` et les infobulles illustrées en ligne avec gestion des pluriels et acronymes scientifiques.
+- `content/glossary.toml` : glossaire scientifique de **712 termes (100 % illustrés — planches WebP dédiées)**, filtrables sur 4 catégories canoniques ; alimente `/glossaire` et les infobulles illustrées en ligne avec gestion des pluriels et acronymes scientifiques.
 - **6 répertoires & atlas naturalistes illustrés (279 fiches)** :
   - `content/crops.toml` : **70 légumes, vivaces, aromatiques, céréales & oléagineux** avec portraits botaniques dédiés (`/legumes`) et les 4 zones climatiques (décalages printemps et automne séparés).
   - `content/fruits.toml` : **46 fruits & arbres fruitiers** (petits fruits, lianes, pépins, noyaux, méditerranéens, agrumes et fruits à coque) avec portraits aquarelles dédiés, sélecteur de verger et liens directs vers le module Arboriculture (`/fruits`).
